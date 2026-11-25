@@ -7,6 +7,7 @@ import { arcTo, carve, circleCircle, disc, lineCircle, nearest, onPage, seg, toP
 import type { Placing, Region, V } from "../construct/compass.ts";
 import { wariBishiBuild } from "./drawn/families.ts";
 import { mitsuInazumaBuild, yotsuInazumaBuild } from "./drawn/inazuma.ts";
+import { maruNiDakiNamiBuild, nakaTachiNamiBuild } from "./drawn/nami.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 
@@ -234,5 +235,45 @@ export const yotsuInazuma = defineCrest({
   },
   build(c) {
     yotsuInazumaBuild(c, "lightning");
+  },
+});
+
+export const nakaTachiNami = defineCrest({
+  id: "naka-tachi-nami",
+  measured: "The 中立ち波 of the 1892 crest book (frame 23, left page, row 4, second cell from the right), its lines taken from the book in the cell's own units, the ring's outer circle 96: a wave of curling lines that rises in the middle, three curls to a side above and two sweeping folds below, with a small pool of nested lines at the foot. The left half is outlined in arcs and ruled lines to within about a unit, and the right half is its mirror image, since the book's two halves differ a little by hand. The book's ring is a band of about 0.11 of the radius; ours is the package's thin ring. No Wikimedia Commons number was taken.",
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, fourth row, second cell from the right: 中立ち波 (the lines vectorised from the book, the ring drawn with compass and ruler)", ja: "左頁、四段目の右から二つめ「中立ち波」（線は本から写し取り、輪はコンパスと定規で描いたもの）" }, read: READ_TODAY },
+  name: { en: "Middle standing wave", ja: "中立ち波" },
+  reading: "なかたちなみ",
+  romaji: "naka tachi nami",
+  frame: "ring-thin",
+  motifs: [{ motif: "wave", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["standing wave", "wave in a ring", "naka tachi nami", "立波"],
+  construction: {
+    en: "A thin ring, and inside it a wave of curling lines, the book's own brush lines outlined in arcs of circles struck in full and in ruled lines. The left half is outlined first; the right half is the same mirrored, built where it stands, and the two overlap a little on the middle so that no seam shows.",
+    ja: "細い輪の中に、巻き上がる波の線を描きます。線は本の筆の線で、全部の円を描いたうえで、その弧と直線でなぞります。先に左半分をなぞり、右半分は同じものを左右に裏返して、その場で作図します。真ん中では少し重ねて、継ぎ目が出ないようにします。",
+  },
+  build(c) {
+    nakaTachiNamiBuild(c, "wave");
+  },
+});
+
+export const maruNiDakiNami = defineCrest({
+  id: "maru-ni-daki-nami",
+  measured: "The 丸に抱き波 of the 1892 crest book (frame 23, left page, row 3, second cell from the right), its lines taken from the book in the cell's own units, the ring's outer circle 96: two great waves, one to each side, that rise and curl over towards the middle in three curls each, with a nested pool of lines below them that opens upwards. The left half is outlined in arcs and ruled lines to within about a unit, and the right half is its mirror image, since the book's two halves differ a little by hand. The book's ring is a band of about 0.11 of the radius; ours is the package's thin ring. No Wikimedia Commons number was taken.",
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, third row, second cell from the right: 丸に抱き波 (the lines vectorised from the book, the ring drawn with compass and ruler)", ja: "左頁、三段目の右から二つめ「丸に抱き波」（線は本から写し取り、輪はコンパスと定規で描いたもの）" }, read: READ_TODAY },
+  name: { en: "Embracing waves in a circle", ja: "丸に抱き波" },
+  reading: "まるにだきなみ",
+  romaji: "maru ni daki nami",
+  frame: "ring-thin",
+  motifs: [{ motif: "wave", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["embracing wave", "waves in a ring", "maru ni daki nami", "抱波"],
+  construction: {
+    en: "A thin ring, and inside it two waves that rise on either side and curl in towards each other, the book's own brush lines outlined in arcs of circles struck in full and in ruled lines. The left wave is outlined first; the right wave is the same mirrored, built where it stands, and the two overlap a little on the middle so that no seam shows.",
+    ja: "細い輪の中に、左右から立ち上がって中へ巻き込む二つの波を描きます。線は本の筆の線で、全部の円を描いたうえで、その弧と直線でなぞります。先に左の波をなぞり、右の波は同じものを左右に裏返して、その場で作図します。真ん中では少し重ねて、継ぎ目が出ないようにします。",
+  },
+  build(c) {
+    maruNiDakiNamiBuild(c, "wave");
   },
 });

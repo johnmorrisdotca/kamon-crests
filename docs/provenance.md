@@ -827,6 +827,30 @@ A thin crescent: the disc of the layout circle with a slightly smaller circle cu
 
 2 guides, 1 shapes, 8 steps.
 
+## Middle standing wave · 中立ち波 (`naka-tachi-nami`)
+
+A thin ring, and inside it a wave of curling lines, the book's own brush lines outlined in arcs of circles struck in full and in ruled lines. The left half is outlined first; the right half is the same mirrored, built where it stands, and the two overlap a little on the middle so that no seam shows.
+
+細い輪の中に、巻き上がる波の線を描きます。線は本の筆の線で、全部の円を描いたうえで、その弧と直線でなぞります。先に左半分をなぞり、右半分は同じものを左右に裏返して、その場で作図します。真ん中では少し重ねて、継ぎ目が出ないようにします。
+
+Measured: The 中立ち波 of the 1892 crest book (frame 23, left page, row 4, second cell from the right), its lines taken from the book in the cell's own units, the ring's outer circle 96: a wave of curling lines that rises in the middle, three curls to a side above and two sweeping folds below, with a small pool of nested lines at the foot. The left half is outlined in arcs and ruled lines to within about a unit, and the right half is its mirror image, since the book's two halves differ a little by hand. The book's ring is a band of about 0.11 of the radius; ours is the package's thin ring. No Wikimedia Commons number was taken.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, left page, fourth row, second cell from the right: 中立ち波 (the lines vectorised from the book, the ring drawn with compass and ruler) (左頁、四段目の右から二つめ「中立ち波」（線は本から写し取り、輪はコンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-25.
+
+126 guides, 3 shapes, 212 steps.
+
+## Embracing waves in a circle · 丸に抱き波 (`maru-ni-daki-nami`)
+
+A thin ring, and inside it two waves that rise on either side and curl in towards each other, the book's own brush lines outlined in arcs of circles struck in full and in ruled lines. The left wave is outlined first; the right wave is the same mirrored, built where it stands, and the two overlap a little on the middle so that no seam shows.
+
+細い輪の中に、左右から立ち上がって中へ巻き込む二つの波を描きます。線は本の筆の線で、全部の円を描いたうえで、その弧と直線でなぞります。先に左の波をなぞり、右の波は同じものを左右に裏返して、その場で作図します。真ん中では少し重ねて、継ぎ目が出ないようにします。
+
+Measured: The 丸に抱き波 of the 1892 crest book (frame 23, left page, row 3, second cell from the right), its lines taken from the book in the cell's own units, the ring's outer circle 96: two great waves, one to each side, that rise and curl over towards the middle in three curls each, with a nested pool of lines below them that opens upwards. The left half is outlined in arcs and ruled lines to within about a unit, and the right half is its mirror image, since the book's two halves differ a little by hand. The book's ring is a band of about 0.11 of the radius; ours is the package's thin ring. No Wikimedia Commons number was taken.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, left page, third row, second cell from the right: 丸に抱き波 (the lines vectorised from the book, the ring drawn with compass and ruler) (左頁、三段目の右から二つめ「丸に抱き波」（線は本から写し取り、輪はコンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-25.
+
+126 guides, 3 shapes, 227 steps.
+
 ## Three stars · 三つ星 (`mitsu-boshi`)
 
 Three discs of one size set like the character 品, one above two: their centres are alternate points of the circle of 0.56, the compass stepped round it from the top, and each disc is 0.44 across the radius, so a narrow white lies between neighbours and all three touch the outer circle.
