@@ -102,6 +102,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `nail-puller` about | 釘を抜く大工道具で、角で立てた正方形に四角い穴をあけた形で表されます。 | A carpenter's tool for drawing nails, shown as a square on its corner with a square hole. |
 | term `bar` | 一文字 (いちもんじ) | Bar |
 | term `bar` about | 横に一本引いた線で、「一」の字の形です。 | A single horizontal line, the character 一. |
+| term `character` | 文字 (もじ) | Character |
+| term `character` about | 書いた文字そのものを紋にしたもので、筆で書いた形に描きます。願いのこもった言葉や、名前を表します。 | A written character set as the design itself, drawn as the brush writes it; the crests of characters are a good wish or a name. |
 | term `line` | 引両 (ひきりょう) | Pulled lines |
 | term `line` about | 輪の中を横に貫く太い線です。 | Bars drawn straight across a ring. |
 | term `linked-rings` | 輪違い (わちがい) | Linked rings |
@@ -230,6 +232,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `meyui` | 目結 (めゆい) | Knot-eye |
 | family `wa` | 輪 (わ) | Ring |
 | family `wachigai` | 輪違い (わちがい) | Linked rings |
+| family `dai` | 大 (だい) | Character "great" |
 | `mitsuba-aoi` name | 三つ葉葵 (みつばあおい) | Three hollyhock leaves |
 | `mitsuba-aoi` construction | 心形の葉を三枚、120度ずつ離し、葉先を中心に、二つの丸い葉の耳を外側に向けて置き、葉の間を白い茎で分けます。すべての縁はコンパスの円の弧か、定規の直線です。葉の耳は一つの円、まっすぐな辺は二つの格子点を通る直線、葉脈は幅1.7の弧と直線で、縁の同じ点に向かって枝分かれします。二つの耳の間には、中心近くから葉の軸に沿って黒い紡錘形が伸び、切れ込みで尖って終わります。その横で、葉の輪郭が鉤のついた渦に巻き込みます。 | Three heart-shaped leaves a third of a turn apart, each with its point at the centre and its two round lobes outside, white stems between them. Every edge is an arc of a compass circle or a ruled line: each lobe is one circle, its straight side a line through two grid points, and its veins arcs and lines 1.7 wide that fork towards shared points on the edge. Between the two lobes a black spindle runs up the leaf's axis from near the centre and ends in a point at the notch; beside it the outline rolls into a curl with a hook. |
 | `mitsuba-aoi` family | 徳川 (とくがわ) | Tokugawa |
@@ -648,6 +651,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-wachigai` name | 丸に輪違い (まるにわちがい) | Linked rings in a circle |
 | `maru-ni-wachigai` construction | 直径の約10分の1の太さの輪の中に輪違いを収め、二つの輪の左右の端を、外の輪から細い白線一本分だけ離します。 | The linked rings inside a ring about a tenth of the diameter thick, the two rings a narrow white line from it at the sides. |
 | `maru-ni-wachigai` source, place | 右頁、二段目の四列目「丸に輪ちがひ」（寸法を測り、コンパスと定規で描いたもの） | right page, second row, fourth column: 丸に輪ちがひ (measured, and drawn with compass and ruler) |
+| `daiichi-daiman-daikichi` name | 大一大万大吉 (だいいちだいまんだいきち) | Great one, great ten thousand, great luck |
+| `daiichi-daiman-daikichi` construction | 筆で書いた六つの字「大一大万大吉」を、輪なしで、品の字のようにひとかたまりに組みます。上に「大一」、左下に「大万」、右下に「大吉」です。字は七つの形で、一つの字の中では画がつながっています。どの辺も、定規で引いた直線か、整数の幅で描いた円の弧です。 | The six characters 大一大万大吉 as the brush writes them, set in a block like the character 品: 大一 above, 大万 lower left and 大吉 lower right, with no ring. They are seven shapes, the strokes of a character running into one another, and every edge is a ruled line or an arc of a circle struck with a whole-number width. |
+| `daiichi-daiman-daikichi` family | 石田 (いしだ) | Ishida |
 | demo `pitch` | 日本の家紋を、割付（コンパスと定規の作図）から描いたSVGで収録しました。構成部品で検索でき、どの家紋も作図の過程をアニメーションで見られます。 | Japanese family crests as SVG, drawn from their compass-and-ruler construction, broken into parts you can search, with every crest able to draw itself step by step. |
 | demo `name` | 家紋（かもん）は、日本の家々の紋章です。 | Kamon 家紋 are the crests of Japan's families. |
 | demo `nameLink` | 名前について（英語） | About the name |

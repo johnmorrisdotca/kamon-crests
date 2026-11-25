@@ -1446,3 +1446,13 @@ Measured: The ringed linked rings of the 1892 crest book (frame 15, 丸に輪ち
 Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, right page, second row, fourth column: 丸に輪ちがひ (measured, and drawn with compass and ruler) (右頁、二段目の四列目「丸に輪ちがひ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
 
 12 guides, 3 shapes, 27 steps.
+
+## Great one, great ten thousand, great luck · 大一大万大吉 (`daiichi-daiman-daikichi`)
+
+The six characters 大一大万大吉 as the brush writes them, set in a block like the character 品: 大一 above, 大万 lower left and 大吉 lower right, with no ring. They are seven shapes, the strokes of a character running into one another, and every edge is a ruled line or an arc of a circle struck with a whole-number width.
+
+筆で書いた六つの字「大一大万大吉」を、輪なしで、品の字のようにひとかたまりに組みます。上に「大一」、左下に「大万」、右下に「大吉」です。字は七つの形で、一つの字の中では画がつながっています。どの辺も、定規で引いた直線か、整数の幅で描いた円の弧です。
+
+Measured: The Wikimedia Commons picture 大一大万大吉.svg, read as the outline's positions in its own pixels and set so that its farthest ink touches the layout circle (the ink's smallest enclosing circle, 858 px across a 1280 by 1543 picture). Each stroke's edge was read as a run of positions and cut where it turns a corner; every run is a ruled line when its positions lie within half a unit of it, and otherwise an arc through its two ends, whose radius is the nearest whole number to that of the circle through three of its positions. The Commons picture Japanese Crest Daiichi Daiman Daikichi (1) sets the same six characters in the same block in a slimmer hand, and was looked at to check that this one reads as it does.
+
+112 guides, 7 shapes, 187 steps.
