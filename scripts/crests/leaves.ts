@@ -6,6 +6,7 @@ import { TACHI_AOI, TACHI_AOI_RINGED, tachiAoiBuild } from "./drawn/tachi-aoi.ts
 import { chojiBuild } from "./drawn/choji.ts";
 import { kajiBuild } from "./drawn/kaji.ts";
 import { ichoBuild } from "./drawn/icho.ts";
+import { fukushimaBuild } from "./drawn/fukushima.ts";
 import { kashiwaBuild as kashiwa3, momijiBuild, omodakaBuild as omodaka3 } from "./drawn/leafy.ts";
 import { myogaBuild } from "./drawn/myoga.ts";
 import { matsuBuild } from "./drawn/matsu.ts";
@@ -151,6 +152,25 @@ export const omodaka = defineCrest({
   },
   build(c) {
     omodakaBuild(c, R);
+  },
+});
+
+export const fukushimaOmodaka = defineCrest({
+  id: "fukushima-omodaka",
+  measured: "Two pictures of the Fukushima crest on Wikimedia Commons (Alex K Hiroshima Fukushima kamon.svg, the one ja.wikipedia shows under 沢瀉紋, and Fukushima-omodaka.png), read on a grid in units where the leaf's tip stands at 100 and the stems end at -99; the standing water plantain of the 1892 crest book (frame 14, 立ちおもだか) and this package's 立ち沢瀉 were read the same way for the differences, and nothing of the pictures is traced. The upright lobe is 0.45 as wide as it is long (the standing one 0.55), widest 42 up, each edge one circle of 82. A lower lobe's tip stands 62 out and 74 down, 40 degrees from straight down (the standing one 45); its outer edge is one circle of 101 and its under edge one of 107, so the lobes are not the upright lobe turned. The three white veins are 3 wide and fork from one point with no ring at the centre; the upright one ends in a point 6 short of the tip, and each lower one bows towards the outer edge and stops 7 short of the tip. The middle stem is 6 wide with a pointed top and ends 4 short of the outer two, which are 6 wide, bow out a little and end together at -99. Each side's spray is two five-petalled flowers about 28 across, the upper over the lower with a white line between them, and a stalk with five buds, each a round body 13 across and 16 long that narrows to its twig, with three round-tipped fingers at its mouth and a white slit between each two, where the standing form has five flowers of three round petals on twigs. The two Commons pictures differ in the flowers' marks and the buds' length; the spray is set out as the first one has it.",
+  name: { en: "Fukushima water plantain", ja: "福島沢瀉" },
+  reading: "ふくしまおもだか",
+  romaji: "fukushima omodaka",
+  frame: "none",
+  motifs: [{ motif: "sword-leaf", count: 1, arrangement: "single" }],
+  families: [fam("Fukushima", "福島", "ふくしま")],
+  aliases: ["fukushima", "fukushima arrowhead", "fukushima masanori", "福島正則", "ふくしまおもだか"],
+  construction: {
+    en: "A leaf of three pointed lobes: the upright one is the lens between two circles of 82, and each lower one the lens between a bowed outer circle of 101 and a straighter under circle of 107, so that its tip stands 62 out and 74 down from the centre. Three white veins, each 3 wide, fork from one point at the centre with no ring: the upright one ends in a long point, and each lower one is the band between two circles of 192 and 195. Three stems hang under the leaf, the middle one the shortest, each cut a white line short of the lobe over it. A spray stands against the leaf on each side: two five-petalled flowers, the upper over the lower, and a stalk with five buds. Each flower has thin white marks between its petals. Each bud is a round body that narrows to its twig, with three round tips at its mouth and a white slit between each two. The right spray is built in full and the left where it stands.",
+    ja: "葉は、先のとがった三枚の裂片でできています。上の裂片は、半径82の二つの円にはさまれた形です。下の裂片は、外側のふくらんだ半径101の円と、内側のゆるやかな半径107の円にはさまれた形で、先は中心から外へ62、下へ74のところにあります。幅3の白い葉脈が三本、輪はなく、中心の一点から分かれます。上の葉脈は長くとがって終わり、下の二本は、半径192と195の二つの円にはさまれた帯です。葉の下には茎を三本垂らします。真ん中の茎がいちばん短く、どれも上の裂片から白い線一本ぶん離して切ります。葉の左右には、花の枝が一本ずつ立ちます。枝には、花びら五枚の花が二つ（上の花が下の花に重なります）と、つぼみが五つつきます。花には、花びらの間に細い白いすじがあります。つぼみは丸い胴が枝に向かって細くなる形で、口には丸い先が三つ並び、その間に白い切れ目が二つあります。右の枝を先に作図し、左の枝はその場で作図します。",
+  },
+  build(c) {
+    fukushimaBuild(c, "sword-leaf", R * 0.95);
   },
 });
 

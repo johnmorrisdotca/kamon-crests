@@ -149,4 +149,5 @@ export const NUMBERS: Record<string, number> = {
   "kaji-no-ha": 146,
   "fukura-suzume": 147,
   "takara-musubi": 148,
+  "fukushima-omodaka": 149,
 };

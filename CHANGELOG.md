@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **福島沢瀉 (`fukushima-omodaka`), the Fukushima water plantain, the first house's variant of 沢瀉.** A leaf of three pointed lobes with no ring at the centre: the upright lobe is the lens between two circles of 82, and each lower lobe the lens between a bowed outer circle of 101 and a straighter under circle of 107, so that it points 40 degrees from straight down, not 45. Three white veins 3 wide fork from one point, three stems hang under the leaf with the middle one the shortest, and on each side a spray of two five-petalled flowers and five buds, each a round body that narrows to its twig with three round tips and two white slits at its mouth, stands against the leaf. It is measured from two pictures of the crest on Wikimedia Commons, read for numbers only, and set against the 1892 crest book's 立ちおもだか (frame 14), which it differs from in the lobes, the veins, the stems and the spray.
+
 ## [0.20.0] - 2026-11-25
 
 ### Added
