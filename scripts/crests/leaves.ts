@@ -10,6 +10,7 @@ import { kashiwaBuild as kashiwa3, momijiBuild, omodakaBuild as omodaka3 } from 
 import { myogaBuild } from "./drawn/myoga.ts";
 import { matsuBuild } from "./drawn/matsu.ts";
 import { kumaiZasaBuild } from "./drawn/sasa.ts";
+import { narabiHiiragiBuild } from "./drawn/hiiragi.ts";
 import { sendaiZasaBuild } from "./drawn/sendai.ts";
 import { tsutaBuild } from "./drawn/tsuta.ts";
 import { RING_GAP } from "../construct/builder.ts";
@@ -311,6 +312,27 @@ export const sendaiZasa = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "right page, first row, second column: 仙臺さゝ (measured, and drawn with compass and ruler)", ja: "右頁、一段目の二列目「仙臺さゝ」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-25", measured: true },
   build(c) {
     sendaiZasaBuild(c, "bamboo-grass", "sparrow", R);
+  },
+});
+
+export const maruNiNarabiHiiragi = defineCrest({
+  id: "maru-ni-narabi-hiiragi",
+  measured: "The 丸にならび柊 of the 1892 crest book (frame 44, right page, row 4, column 2), measured as numbers only, in units of the ring's outer radius. Two leaves stand side by side, their midribs 0.40 either side of the axis, each 0.78 in half height with its stem, its point 0.75 up and its stem's foot 0.80 down, where the ring cuts it. The ring also cuts each leaf's outer side, and the inner spines of the two all but meet on the axis. On a leaf's clear side four spines stand 0.30, 0.46, 0.49 and 0.50 of its half height from the midrib, with a round bay over each; five veins a side leave the midrib, each with a branch. The book draws it in outline, the leaves a little uneven; ours is solid, as a crest is worn, the left leaf the mirror of the right, the midribs and veins straight white lines.",
+  name: { en: "Two holly leaves side by side in a circle", ja: "丸に並び柊" },
+  reading: "まるにならびひいらぎ",
+  romaji: "maru ni narabi hiiragi",
+  frame: "ring-medium",
+  motifs: [{ motif: "holly", count: 2, arrangement: "rows" }],
+  families: [],
+  aliases: ["hiiragi", "holly", "holly osmanthus", "two holly leaves", "柊", "ひいらぎ", "並び柊"],
+  construction: {
+    en: "Two holly leaves standing side by side in a ring, each upright on a short stem: a sharp point at the top and, down each side, four round lobes that each end in a spine pointing up, with a round bay cut over it. The point is the lens between two circles that cross on the leaf's midrib. Each lobe's edge is one circle and its bay another, and the spine stands where the two cross; the bays reach in to one ruled line. A white midrib runs the whole length, and five white veins leave it on each side, each with a branch. The circle of the room inside the ring cuts the outer side of each leaf and the foot of its stem. The right leaf is built first: the half toward the axis, the stem, then the outer half; the left leaf is built where it stands.",
+    ja: "輪の中に、柊の葉を二枚、左右に並べて立てます。葉は短い柄の上にまっすぐ立ち、上の先はとがり、両側に丸い裂片が四つずつあります。裂片の先は上を向いたとげで、その上に丸い切れ込みがあります。葉の先は、葉のまん中の線の上で交わる二つの円の間の形です。裂片の縁は円一つ、切れ込みは別の円一つで、二つの円が交わるところがとげの先です。切れ込みの奥は、一本の直線までです。白い葉脈は、まん中に上から下まで一本、その両側に五本ずつあり、どれも途中で二つに分かれます。葉の外側と柄の下は、輪の内側の円で切ります。右の葉から作図します。中心線に近い半分、柄、外側の半分の順です。左の葉は、その場で作図します。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, fourth row, second column: 丸にならび柊 (measured, and drawn with compass and ruler)", ja: "右頁、四段目の二列目「丸にならび柊」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-25", measured: true },
+  build(c) {
+    const inner = c.ring("ring-medium");
+    narabiHiiragiBuild(c, "holly", inner - RING_GAP);
   },
 });
 

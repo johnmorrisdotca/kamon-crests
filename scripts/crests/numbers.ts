@@ -153,4 +153,5 @@ export const NUMBERS: Record<string, number> = {
   "maru-ni-kaji-no-ha": 150,
   "chigai-masakari": 151,
   "sendai-zasa": 152,
+  "maru-ni-narabi-hiiragi": 153,
 };
