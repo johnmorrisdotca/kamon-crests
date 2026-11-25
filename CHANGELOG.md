@@ -9,6 +9,7 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **違い鉞 (`chigai-masakari`), the crossed battle axes, the first of a new family, 鉞 (`masakari`), with a new motif, `axe`.** Two axes as mirror images, their heads up and out and their long handles crossed below, as the 1892 crest book draws them (frame 30, 違ひまさかり). A head is the ground between four circles and a ruled line, with a white saw-toothed line along its bevel and three white strokes on its blade; the handles are 12 wide at half a right angle, each going under its own head and the rising one over the falling one at the crossing, a white gap of 2 beside each. Measured as numbers from the book's strokes.
+- **仙台笹 (`sendai-zasa`), the Sendai bamboo and sparrows, the 竹に雀 of the Date of Sendai.** A ring of bamboo, open at the top round a small knot, with the cut ends of its two stalks under it, leaves on a thin stem outside it, eleven a side, and two sparrows in profile inside, beak to beak, as the 1892 crest book draws it (frame 38, 仙臺さゝ). The ring is the band between two circles with white joints ruled across it; a leaf is the lens between two circles of one width; each sparrow lies between two circles, with a band of white-dot scales round its head and white lines ruled between its feathers.
 
 ## [0.21.0] - 2026-11-25
 
