@@ -13,6 +13,7 @@ All notable changes to this project are written here. The format follows
 - **痩せ桔梗 (`yase-kikyo`), the thin balloon flower.** Five narrow pointed lenses with white stamens, measured from frame 40 of the 1892 crest book.
 - **八重桔梗 (`yae-kikyo`), the double balloon flower.** Five angular petals show behind the five broad petals of the front, measured from frame 40 of the 1892 crest book.
 - **丸に違い鉞 (`maru-ni-chigai-masakari`), the crossed battle axes in a ring.** The axes of the ringed cell of the 1892 crest book (frame 30, 丸にちがひまさかり), a different drawing from 違い鉞: bigger heads that sweep down and out to a point, a white wavy line along each blade's lower edge, three white strokes on each blade, and slimmer handles leaning 42 degrees, in the medium ring. Measured as numbers from the book's strokes; the left head is mirrored to the right.
+- **仙台笹 (`sendai-zasa`), the Sendai bamboo and sparrows, the 竹に雀 of the Date of Sendai.** A ring of bamboo, open at the top round a small knot, with the cut ends of its two stalks under it, leaves on a thin stem outside it, eleven a side, and two sparrows in profile inside, beak to beak, as the 1892 crest book draws it (frame 38, 仙臺さゝ). The ring is the band between two circles with white joints ruled across it; a leaf is the lens between two circles of one width; each sparrow lies between two circles, with a band of white-dot scales round its head and white lines ruled between its feathers.
 
 ## [0.22.0] - 2026-11-25
 
