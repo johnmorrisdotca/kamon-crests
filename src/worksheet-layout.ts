@@ -58,10 +58,10 @@ const mm = (units: number): string => (units * MM_PER_UNIT).toFixed(1);
 const T = {
   kicker: { en: "Kamon Crests 家紋 · How to draw", ja: "Kamon Crests 家紋 · 描き方" },
   setOut: { en: "How it is set out", ja: "作図の方法" },
-  view: { en: "The construction, centres numbered by compass width", ja: "作図の全体：中心に、コンパスの幅の番号をつけています" },
+  view: { en: "The construction, centres numbered by compass width", ja: "作図の全体：中心ごとにコンパスの幅の番号つき" },
   scale: {
     en: `Print at 100% ("Actual size"; never "Fit to page"). The picture is the size you draw at: one unit of the crest's 200-unit page is ${MM_PER_UNIT} mm, so its layout circle is ${mm(96 * 2)} mm across.`,
-    ja: `「実際のサイズ」（100%）で印刷してください。「ページに合わせる」は使わないでください。この図は、描くときと同じ大きさです。家紋の200単位の紙の1単位が${MM_PER_UNIT} mmで、割り付けの円の直径は${mm(96 * 2)} mmです。`,
+    ja: `「実際のサイズ」（100%）で印刷してください。「ページに合わせる」は使わないでください。この図は、描くときと同じ大きさです。家紋の200単位四方のページで、1単位が${MM_PER_UNIT} mm、割付の円の直径は${mm(96 * 2)} mmです。`,
   },
   key: {
     en: "A number is a compass width: put the compass point on each mark that has it. Colours repeat; the numbers do not. The finished crest is the pale grey.",
@@ -77,18 +77,18 @@ const T = {
   draw: { en: "Draw here", ja: "ここに描く" },
   drawNote: {
     en: `The dashed circle is the layout circle, ${mm(96 * 2)} mm across; the cross is the centre.`,
-    ja: `点線の円は割り付けの円（直径${mm(96 * 2)} mm）、十字は中心です。`,
+    ja: `点線の円は割付の円（直径${mm(96 * 2)} mm）、十字は中心です。`,
   },
   pending: {
     en: "The construction of this crest is not drawn yet: it is being redrawn as a compass construction. Its finished picture is above, and the last page is for drawing it by eye.",
-    ja: "この家紋の作図は、まだ描き終わっていません（コンパスと定規の作図に描き直しているところです）。できあがりの絵は上にあります。最後のページには、見ながら描いてみてください。",
+    ja: "この家紋の作図は、まだできていません（コンパスと定規の作図に描き直している最中です）。できあがりの絵は上にあります。最後のページで、見ながら描いてみてください。",
   },
   continued: { en: "continued", ja: "続き" },
   turns: {
     en: "These steps draw the first place. A later step builds each of the others the same way.",
     ja: "この手順は、最初の位置を描くものです。ほかの位置は、あとの手順で、同じように作ります。",
   },
-  gap: { en: "These circles bound the gap where one piece passes under another.", ja: "この円は、一方がもう一方の下を通るところのすき間をはさみます。" },
+  gap: { en: "These circles bound the gap where one piece passes under another.", ja: "この円が、一方がもう一方の下をくぐるところのすき間の両端を決める" },
 } as const;
 
 const say = (key: keyof typeof T, lang: Lang): string => T[key][lang];
@@ -218,7 +218,7 @@ const barItem = (x: number, y: number, width: number, units: number, right: numb
   const items = [textItem(x, y + 1.2, String(width), SIZE.head, { bold: true }), textItem(x + 9, y + 1.1, `${len.toFixed(1)} mm`, SIZE.label, { fill: "#444" })];
   const x1 = x + BAR_X;
   if (len > right - x1) {
-    items.push(textItem(x1, y + 1.1, lang === "ja" ? `${len.toFixed(1)} mmは、このページより長い幅です。定規かひもで測ってください。` : `${len.toFixed(1)} mm is longer than this page: measure it along a ruler or a string.`, SIZE.small, { fill: "#444" }));
+    items.push(textItem(x1, y + 1.1, lang === "ja" ? `${len.toFixed(1)} mmは、このページに収まらない長さです。定規かひもで測ってください。` : `${len.toFixed(1)} mm is longer than this page: measure it along a ruler or a string.`, SIZE.small, { fill: "#444" }));
 
     return items;
   }
@@ -297,7 +297,7 @@ export const instructionsOf = (construction: Construction, lang: Lang): Instruct
   const lines = guides.filter((g) => g.type === "line");
   const through = lines.filter(centred).length;
   const ruling = ja
-    ? `直線${lines.length}本を、円の端から端まで引きます${through === lines.length ? "（すべて中心を通る）" : through === 0 ? "（中心を通らない平行な線）" : `（中心を通る線${through}本、ほかは平行な線）`}。時計回り、縦の線から。平行な線は上から順に`
+    ? `直線${lines.length}本を、円の端から端まで引く${through === lines.length ? "（すべて中心を通る）" : through === 0 ? "（中心を通らない平行な線）" : `（中心を通る線${through}本、ほかは平行な線）`}。縦の線から時計回りに、平行な線は上から順に引く`
     : `Rule ${lines.length === 1 ? "the line" : `the ${lines.length} lines`}, each from edge to edge of the layout circle${through === lines.length ? " (all through the centre)" : through === 0 ? " (parallel sets, none through the centre)" : ` (${through} through the centre, the rest in parallel sets)`}. Work clockwise from upright; a parallel set from the top down.`;
   let skip = 0;
   let ruled = false;

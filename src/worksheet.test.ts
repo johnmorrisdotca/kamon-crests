@@ -137,7 +137,7 @@ describe("the worksheet", () => {
       expect(en, id).toContain("The construction of this crest is not drawn yet");
       expect(en, id).not.toContain("data-bar=");
       expect(en, id).toContain("Draw here");
-      expect(worksheet(await crestOf(id), { lang: "ja" }), id).toContain("この家紋の作図は、まだ描き終わっていません");
+      expect(worksheet(await crestOf(id), { lang: "ja" }), id).toContain("この家紋の作図は、まだできていません");
     }
   });
 
