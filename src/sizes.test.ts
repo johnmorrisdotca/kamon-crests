@@ -27,6 +27,11 @@ describe("the built entries", () => {
     for (const file of ["dist/index.js", "dist/load.js", "dist/element.js", "dist/element-controls.js"]) expect(readFileSync(file, "utf8"), file).not.toContain("<path");
   });
 
+  it("keep the worksheet, an entry of its own that the element never loads, under 28 KB", () => {
+    expect(size("dist/worksheet.js")).toBeLessThan(28 * KB);
+    expect(readFileSync("dist/element.js", "utf8")).not.toContain("worksheet");
+  });
+
   it("make each crest's module its SVG and a line, no larger than the ceiling", () => {
     const files = readdirSync("dist/crests").filter((file) => file.endsWith(".js"));
     expect(files).toHaveLength(MANIFEST.length);

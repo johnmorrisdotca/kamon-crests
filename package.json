@@ -89,6 +89,10 @@
       "types": "./dist/animate.d.ts",
       "default": "./dist/animate.js"
     },
+    "./worksheet": {
+      "types": "./dist/worksheet.d.ts",
+      "default": "./dist/worksheet.js"
+    },
     "./element": {
       "types": "./dist/element.d.ts",
       "default": "./dist/element.js"

@@ -75,6 +75,7 @@ import { FRAMES, MOTIFS, term } from "${pkg.name}/parts";
 import { findCrests, facets } from "${pkg.name}/search";
 import { animatedSvg, durationOf, staticSvg } from "${pkg.name}/animate";
 import { crestName } from "${pkg.name}/names";
+import { crestWorksheet, worksheet, WORKSHEET_PAPERS } from "${pkg.name}/worksheet";
 import { defineCrest, CREST_ELEMENT_NAME } from "${pkg.name}/element";
 import "${pkg.name}/element/define";
 const wanted = ${JSON.stringify(janome)};
@@ -88,6 +89,8 @@ if ((await crestConstruction("janome"))?.ja.endsWith("。") !== true || json.cre
 if (!paint(janome, { color: "red" }).includes("red") || !toDataUri(janome).startsWith("data:image/svg+xml,")) throw new Error("the helpers answered wrongly");
 if (crestName("mitsuba-aoi", "ja") !== "三つ葉葵" || term("tomoe")?.ja !== "巴" || FRAMES.length < 4 || MOTIFS.length < 30) throw new Error("/names or /parts answered wrongly");
 if (findCrests({ motif: "paulownia" }).length !== 3 || facets().frames.none < 10) throw new Error("/search answered wrongly");
+const sheet = await crestWorksheet("janome", { paper: "letter", lang: "ja" });
+if (!sheet?.includes("@page{size:215.9mm 279.4mm") || !sheet.includes("蛇の目") || sheet !== worksheet({ id: "janome", no: manifest("janome").no, name: manifest("janome").name, construction, text: await crestConstruction("janome"), stats: manifest("janome").stats }, { paper: "letter", lang: "ja" }) || WORKSHEET_PAPERS.length !== 2 || (await crestWorksheet("nope")) !== null) throw new Error("/worksheet answered wrongly");
 if (CREST_ELEMENT_NAME !== "kamon-crest" || typeof defineCrest !== "function") throw new Error("/element is wrong");
 // The element loads its controls when first wanted: the file it asks for is beside it in the installed package, and loads.
 const elementFile = import.meta.resolve("${pkg.name}/element");
@@ -99,7 +102,7 @@ const file = readFileSync(createRequire(import.meta.url).resolve("${pkg.name}/sv
 if (file !== wanted) throw new Error("svg/janome.svg is not the module's SVG");
 const required = createRequire(import.meta.url)("${pkg.name}/crests/janome");
 if (required.default !== wanted) throw new Error("require() of crests/janome gave " + typeof required.default);
-console.log("every entry, crests/janome, steps/janome, /load, /animate, /parts, /search, /names, /element and the controls it loads, svg/janome.svg, manifest.json and require()");
+console.log("every entry, crests/janome, steps/janome, /load, /animate, /parts, /search, /names, /worksheet, /element and the controls it loads, svg/janome.svg, manifest.json and require()");
 `,
 );
 console.log(`ok   ${run(process.execPath, ["esm.mjs"], project).trim()}`);
@@ -116,6 +119,7 @@ import { term, type Term } from "${pkg.name}/parts";
 import { findCrests, type CrestQuery } from "${pkg.name}/search";
 import { animatedSvg, stepCaption, type AnimateOptions, type Construction } from "${pkg.name}/animate";
 import { crestName } from "${pkg.name}/names";
+import { crestWorksheet, type WorksheetOptions } from "${pkg.name}/worksheet";
 import { defineCrest, type KamonCrestElement } from "${pkg.name}/element";
 
 const id: CrestId | null = crestId("janome");
@@ -134,9 +138,10 @@ const play: AnimateOptions = { loop: true };
 const svg: string = animatedSvg(construction, play);
 const caption: string = stepCaption(construction.steps[0], construction, "ja");
 const name: string | null = crestName("janome", "ja");
+const sheet: Promise<string | null> = crestWorksheet("janome", { paper: "a4", lang: "en" } satisfies WorksheetOptions);
 const define: (name?: string) => void = defineCrest;
 type Element = KamonCrestElement;
-export { caption, define, first, found, id, later, name, painted, record, steps, animated, svg, url, word };
+export { caption, define, first, found, id, later, name, painted, record, sheet, steps, animated, svg, url, word };
 export type { Element };
 `,
 );

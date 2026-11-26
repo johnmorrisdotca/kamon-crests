@@ -26,6 +26,7 @@ const entries = [
   ["@johnmorrisdotca/kamon-crests/search", "search.d.ts"],
   ["@johnmorrisdotca/kamon-crests/animate", "animate.d.ts"],
   ["@johnmorrisdotca/kamon-crests/names", "names.d.ts"],
+  ["@johnmorrisdotca/kamon-crests/worksheet", "worksheet.d.ts"],
   ["@johnmorrisdotca/kamon-crests/element", "element.d.ts"],
   ["@johnmorrisdotca/kamon-crests/element/define", "element-define.d.ts"],
   ...crests.map((file) => [`@johnmorrisdotca/kamon-crests/crests/${file.slice(0, -5)}`, `crests/${file}`]),
