@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- **The paulownia's veins sweep down from the joint and its florets stand clear on a stalk** (五三桐, 五七桐, 丸に五三桐). The leaves had a straight midrib with short sideways veins; now three white veins on each side leave the leaf's base and sweep out and down toward the tip, one inside the other. Each spike was a packed, toothed cone; now it is a thin upright stalk with a three-lobed bud on its top and pairs of buds below it on short side stems. Both were measured from the 五七きり and 丸に五三きり of the 1892 crest book (frame 38), and the floret places no longer rest on any other book.
+
 ## [0.24.0] - 2026-11-26
 
 ### Added
