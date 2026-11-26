@@ -85,7 +85,7 @@
 | 45 | `maru-ni-shichiyo` | 丸に七曜 | Seven luminaries in a circle | shichiyo | frame | ring-medium | star ×7 | 989 |
 | 46 | `mikazuki` | 三日月 | Crescent moon | tsuki | base | none | crescent ×1 | 314 |
 | 170 | `naka-tachi-nami` | 中立ち波 | Middle standing wave | nami | base | ring-thin | wave ×1 | 5401 |
-| 171 | `maru-ni-daki-nami` | 丸に抱き波 | Embracing waves in a circle | nami | arrangement | ring-thin | wave ×2 | 5853 |
+| 171 | `maru-ni-daki-nami` | 丸に抱き波 | Embracing waves in a circle | nami | arrangement | ring-thin | wave ×2 | 5223 |
 | 47 | `mitsu-boshi` | 三つ星 | Three stars | hoshi | base | none | star ×3 | 471 |
 | 48 | `maru-ni-mitsu-boshi` | 丸に三つ星 | Three stars in a circle | hoshi | frame | ring-medium | star ×3 | 603 |
 | 49 | `ichimonji-mitsuboshi` | 一文字に三つ星 | One bar over three stars | hoshi | combination | none | star ×3, bar ×1 | 646 |
