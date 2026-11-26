@@ -136,7 +136,7 @@ export const maruNiYahazu = defineCrest({
 export const chigaiMasakari = defineCrest({
   id: "chigai-masakari",
   measured: "The crossed battle axes of the 1892 crest book (frame 30, right page, row 3, the cell at the page's left edge, 違ひまさかり), measured from a skeleton of the drawing's strokes in the drawing's own units, the pair about 200 across: each head's top arc a circle of 45, the blade's round 37, the notch under the stub of the handle 37, the arch both heads share over the crossing 66, each handle 12 across with round ends, the two handles crossing 8 below the middle. The book's two handles lean 45 and 40 degrees, its heads meet 5 off the page's middle and the heads differ a little, so the pair is the average of the two, as a mirror image. The saw-toothed line along each bevel has nine teeth (the book's has about nine to twelve), 2 each side of its line; the three strokes on a blade are two straight and one arc of 41. From the Wikimedia Commons picture of the ringed crest only the count (two axes) and the handles' half right angle were taken.",
-  source: { ...SHINSEN_MONCHO, frame: 30, place: { en: "right page, third row, the cell at the page's left edge: 違ひまさかり (measured, and drawn with compass and ruler)", ja: "右頁、三段目の左はしの「ちがひまさかり」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 30, place: { en: "right page, third row, fourth column from the right: ちがひまさかり (measured, and drawn with compass and ruler)", ja: "右頁、三段目、右から四列目「ちがひまさかり」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
   name: { en: "Crossed battle axes", ja: "違い鉞" },
   reading: "ちがいまさかり",
   romaji: "chigai masakari",
@@ -156,7 +156,7 @@ export const chigaiMasakari = defineCrest({
 export const maruNiChigaiMasakari = defineCrest({
   id: "maru-ni-chigai-masakari",
   measured: "The crossed battle axes in a ring of the 1892 crest book (frame 30, right page, row 4, the cell at the page's left edge, 丸にちがひまさかり), measured from a skeleton of the drawing's strokes in the cell's own units, the ring's inner circle 79: the top of each bevel a circle of 47, the blade's round 39, the lower outer curve 26, the arch both heads share over the crossing 62, the heads' back 49.5 out and their foot 10 down, the wavy line from the point of the blade to the foot in seven teeth, three strokes on the blade, each handle 8 wide leaning 42 degrees. The book's axes stand 3 left of the ring's middle and its two heads differ a little by hand; the left head is taken, set on the middle and mirrored. The ring is the package's medium ring. No Wikimedia Commons number was taken.",
-  source: { ...SHINSEN_MONCHO, frame: 30, place: { en: "right page, fourth row, the cell at the page's left edge: 丸にちがひまさかり (measured, and drawn with compass and ruler)", ja: "右頁、四段目の左はしの「丸にちがひまさかり」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 30, place: { en: "right page, fourth row, fourth column from the right: 丸ニちがひまさかり (measured, and drawn with compass and ruler)", ja: "右頁、四段目、右から四列目「丸ニちがひまさかり」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
   name: { en: "Crossed battle axes in a circle", ja: "丸に違い鉞" },
   reading: "まるにちがいまさかり",
   romaji: "maru ni chigai masakari",

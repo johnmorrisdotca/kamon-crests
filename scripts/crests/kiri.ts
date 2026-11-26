@@ -48,7 +48,7 @@ export const goshichiNoKiri = defineCrest({
     ja: "五三桐と同じ構図で、花を小さくして数を増やし、中央の花穂に七つ、左右の花穂に五つずつつけます。いちばん上の花の下に、中央は三対、左右は二対の花が並びます。花穂は五三桐より少し高くなります。左半分を先に作図し、右半分は左右反転させて、その場で作図します。",
   },
   measured: MEASURED,
-  source: { ...BOOK, frame: 38, place: { en: "right page, first row, the leftmost cell: 五七きり", ja: "右頁、一段目、右から四列目（いちばん左）「五七きり」" }, read: READ, measured: true },
+  source: { ...BOOK, frame: 38, place: { en: "right page, first row, fourth column from the right: 五七きり", ja: "右頁、一段目、右から四列目「五七きり」" }, read: READ, measured: true },
   build(c) {
     kiriBuild(c, GOSHICHI);
   },

@@ -91,7 +91,7 @@ export const maruNiTachiAoi = defineCrest({
     en: "The standing hollyhock inside a ring about a tenth of the diameter thick. The leaves stand closer to the centre than in the crest on its own and the branches are shorter, so that the three leaves fill the ring. The white line between the upright stem and the right branch is 4 wide. The left branch's upper edge touches the upright stem, so the white between the two closes to a point.",
     ja: "立ち葵を、直径の約10分の1の太さの輪の中に収めます。輪のない立ち葵より葉を中心に寄せ、枝を短くして、三枚の葉で輪の中を埋めます。まっすぐな茎と右の枝の間の白い線は、幅4です。左の枝の上の縁は、まっすぐな茎に接します。そのため、二つの間の白は一点で閉じます。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 36, place: { en: "right page, fourth row, fourth column: 丸に左りはなれ葵 (measured, and drawn with compass and ruler)", ja: "右頁、四段目の四列目「丸に左りはなれ葵」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ, measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 36, place: { en: "right page, fourth row, fourth column from the right: 丸ニ左りはなれ葵 (measured, and drawn with compass and ruler)", ja: "右頁、四段目、右から四列目「丸ニ左りはなれ葵」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ, measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
     tachiAoiBuild(c, "hollyhock", inner - RING_GAP, TACHI_AOI_RINGED);
@@ -269,7 +269,7 @@ export const dakiMyoga = defineCrest({
     en: "Two buds stand face to face, their backs one circle, with a white slit between them that opens into a drop; each ends in a round foot. A bud is three inner scales and four outer ones along its back, a white line between any two and a white lens outline on each, with a flower of four round petals on top. The right bud is built in full, then the left where it stands.",
     ja: "二つのつぼみを向かい合わせに置きます。二つの背中は一つの円になり、間の白いすき間は、下の方でしずく形に広がります。つぼみの下の端は丸いこぶです。つぼみのうろこは、内側に三枚、背中に沿って四枚で、間を白い線で分け、どのうろこにも白い線でレンズ形を一つ描きます。上には丸い花びら四枚の花を置きます。右のつぼみを作図し、左のつぼみはその場で作図します。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "right page, fourth row, third column: だきめうが (measured, and drawn with compass and ruler)", ja: "右頁、四段目の三列目「だきめうが」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ, measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "right page, fourth row, third column from the right: だきめうが (measured, and drawn with compass and ruler)", ja: "右頁、四段目、右から三列目「だきめうが」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ, measured: true },
   build(c) {
     myogaBuild(c, "ginger", R);
   },

@@ -76,7 +76,7 @@ const stood = ([u, v]: V): V => [(u - 29 + (v - 29)) / Math.SQRT2, (u - 29 - (v 
 export const chigaiKuginuki = defineCrest({
   id: "chigai-kuginuki",
   measured: "The Wikimedia Commons picture Chigai kuginuki, read from the numbers it is drawn with: a bracket 42 across, its spine and arms 10 thick, its tabs 4 deep and 10 wide, and the second bracket the first turned half a turn about (29, 29), the whole stood on its corner at half a right angle; so the pair is 58 across the grid and 82 along its diagonal. The 1892 crest book draws the same two interlocked brackets, with thicker bars and the diamond a little wider than high (frame 26, left page, row 3, column 4: 違ひ釘ぬき). The drawing takes the picture's, with the two outermost corners on the outer circle.",
-  source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "left page, third row, fourth column: 違ひ釘ぬき (measured, and drawn with compass and ruler)", ja: "左頁、三段目の四列目「違ひ釘ぬき」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "left page, third row, fourth column from the right: 違ひ打抜 (measured, and drawn with compass and ruler)", ja: "左頁、三段目、右から四列目「違ひ打抜」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
   name: { en: "Crossed nail pullers", ja: "違い釘抜" },
   reading: "ちがいくぎぬき",
   romaji: "chigai kuginuki",
@@ -132,7 +132,7 @@ const suhamaBuild = (c: Builder, o: Lobes): void => {
 export const suhama = defineCrest({
   id: "suhama",
   measured: "The Wikimedia Commons picture Japanese Crest Suhama, read in its own units from the circles its outline is made of: the upper lobe 160.4 across the radius about a point 126.6 above the lower lobes' centres, the lower lobes 106 across the radius and 220.9 apart, so the slit between them is 8.9 wide, with a small roof at 78.1 under the upper lobe's centre; that is 0.661, 0.790 and 0.689 of the upper radius. The 1892 crest book draws it in a ring as 丸にすはま (frame 45, left page, row 1, column 3) with the same three lobes and the slit, the lobes a little wider apart; its plain 州浜 beside it (column 4) has no slit, its three lobes run together. The drawing takes 67, 44 and 46, so every width is a whole number.",
-  source: { ...SHINSEN_MONCHO, frame: 45, place: { en: "left page, first row, third column: 丸にすはま, the same three lobes in a ring (measured, and drawn with compass and ruler)", ja: "左頁、一段目の三列目「丸にすはま」、輪の中の同じ三つの丸（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 45, place: { en: "left page, first row, third column from the right: 丸ニすはま, the same three lobes in a ring (measured, and drawn with compass and ruler)", ja: "左頁、一段目、右から三列目「丸ニすはま」、輪の中の同じ三つの丸（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
   name: { en: "Sandbar tray", ja: "州浜" },
   reading: "すはま",
   romaji: "suhama",
@@ -205,7 +205,7 @@ export const maruNiSuhama = defineCrest({
 export const mitsuInazuma = defineCrest({
   id: "mitsu-inazuma",
   measured: "The 三ッいなづま of the 1892 crest book (frame 6, left page, row 3, third cell from the right), measured from the book's strokes mapped into the top face's own coordinates (one step along each of its two edges; the cube is a regular hexagon, so the faces are rhombi with a 120 degree angle at the middle): the spiral's runs lie at 0.20, 0.835, 0.87, 0.225, 0.425, 0.685 and 0.69 of an edge, ending 0.40 along, and the double line that draws each run is about 0.04 of an edge apart. The three faces are the same spiral turned a third of a turn. No picture of the crest was found on Wikimedia Commons.",
-  source: { ...SHINSEN_MONCHO, frame: 6, place: { en: "left page, third row, third cell from the right: 三ッいなづま (measured, and drawn with compass and ruler)", ja: "左頁、三段目の右から三つめ「三ッいなづま」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 6, place: { en: "left page, third row, third column from the right: 三ッいなづま (measured, and drawn with compass and ruler)", ja: "左頁、三段目、右から三列目「三ッいなづま」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
   name: { en: "Three lightning spirals", ja: "三つ稲妻" },
   reading: "みついなづま",
   romaji: "mitsu inazuma",
@@ -225,7 +225,7 @@ export const mitsuInazuma = defineCrest({
 export const yotsuInazuma = defineCrest({
   id: "yotsu-inazuma",
   measured: "The 四ッいなづま of the 1892 crest book (frame 6, left page, row 1, leftmost cell), measured as numbers from the book's strokes, the block 132 across: each cell 64 across with 4 between them, a thin frame 2 wide, and in the top left cell the spiral band 5 wide, its runs at 10 to 15, 46 to 51, 48 to 53, 31 to 36, 23 to 28 and 21 to 26 from the cell's edges, ending 40 across. The other three cells are the first turned a quarter turn each time. No picture of the crest was found on Wikimedia Commons.",
-  source: { ...SHINSEN_MONCHO, frame: 6, place: { en: "left page, first row, fourth cell from the right (the leftmost): 四ッいなづま (measured, and drawn with compass and ruler)", ja: "左頁、一段目の右から四つめ（いちばん左）「四ッいなづま」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 6, place: { en: "left page, first row, fourth column from the right: 四ッいなづま (measured, and drawn with compass and ruler)", ja: "左頁、一段目、右から四列目「四ッいなづま」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
   name: { en: "Four lightning spirals", ja: "四つ稲妻" },
   reading: "よついなづま",
   romaji: "yotsu inazuma",
@@ -245,7 +245,7 @@ export const yotsuInazuma = defineCrest({
 export const maruNiDakiNami = defineCrest({
   id: "maru-ni-daki-nami",
   measured: "The 丸に抱き波 of the 1892 crest book (frame 23, left page, row 3, second cell from the right), taken from the book in the cell's own units, the ring's outer circle 96: two great waves, one to each side, that rise and curl over towards the middle in three curls each, with a pool of nested lines below them that opens upwards. The book draws them in thin lines; ours is solid, like the other crests: the body of each wave, chosen by hand as the space inside its outline, is ink, and the book's lines are white gaps of their own width. The white between the curls, above the top curls and below the lowest line of the pool stays white. The left half is outlined in arcs and ruled lines to within about a unit, and the right half is its mirror image, since the book's two halves differ by hand. The book's ring is a band of about 0.11 of the radius; ours is the package's thin ring. No Wikimedia Commons number was taken.",
-  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, third row, second cell from the right: 丸に抱き波 (the wave's lines vectorised from the book and made the white lines in solid ink, the ring drawn with compass and ruler)", ja: "左頁、三段目の右から二つめ「丸に抱き波」（波の線は本から写し取って墨の中の白い線にし、輪はコンパスと定規で描いたもの）" }, read: READ_TODAY },
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, third row, second column from the right: 丸ニ抱浪 (the wave's lines vectorised from the book and made the white lines in solid ink, the ring drawn with compass and ruler)", ja: "左頁、三段目、右から二列目「丸ニ抱浪」（波の線は本から写し取って墨の中の白い線にし、輪はコンパスと定規で描いたもの）" }, read: READ_TODAY },
   name: { en: "Embracing waves in a circle", ja: "丸に抱き波" },
   reading: "まるにだきなみ",
   romaji: "maru ni daki nami",
@@ -265,7 +265,7 @@ export const maruNiDakiNami = defineCrest({
 export const amaGumo = defineCrest({
   id: "ama-gumo",
   measured: "The 雨くも of the 1892 crest book (frame 27, right page, second row, the leftmost cell), taken from the book in the cell's own units, the layout circle 96: two clouds that chase each other round an open middle, each ending in a curling head, the one at the top and the other at the foot, with streaks of cloud along them. The book draws them in thin lines; ours is solid, like the other crests: the clouds, chosen by hand as the space inside their outline, are ink, and the book's lines are white gaps of their own width. The open middle is closed by four short arcs, each struck through the two ends it joins and bowed a little into the cloud, where the book leaves the clouds' inner side open. The outline is the book's lines vectorised and outlined in arcs and ruled lines to within about a unit. The reading あまぐも: the label 雨くも gives くも for 雲 and no kana for 雨, and a standard dictionary gives the word 雨雲 the one reading あまぐも. No Wikimedia Commons number was taken.",
-  source: { ...SHINSEN_MONCHO, frame: 27, place: { en: "right page, second row, the leftmost cell: 雨くも (the clouds' lines vectorised from the book and made the white lines in solid ink)", ja: "右頁、二段目の左はし「雨くも」（雲の線は本から写し取って墨の中の白い線にしたもの）" }, read: "2026-11-26" },
+  source: { ...SHINSEN_MONCHO, frame: 27, place: { en: "right page, second row, fourth column from the right: 雨くも (the clouds' lines vectorised from the book and made the white lines in solid ink)", ja: "右頁、二段目、右から四列目「雨くも」（雲の線は本から写し取って墨の中の白い線にしたもの）" }, read: "2026-11-26" },
   name: { en: "Rain clouds", ja: "雨雲" },
   reading: "あまぐも",
   romaji: "ama gumo",
@@ -285,7 +285,7 @@ export const amaGumo = defineCrest({
 export const mitsuChigaiKuwagata = defineCrest({
   id: "mitsu-chigai-kuwagata",
   measured: "The 三ッ違ひくはがた of the 1892 crest book (frame 28, right page, second row, the rightmost cell), measured in units of the layout circle 96, the cell 1.7 pixels to a unit, the middle where the three bars' axes cross: the book's three horns laid on one another a third of a turn apart, each with its mirror image, give one horn, and its edges were read as circles and rounded to whole numbers on grid points: the bowl a circle of 31 about a point 54 above the middle, cut at its centre's level; the flares 34 about (63, 38) to each side, touching the bowl on the line through their centres; the horns' upper edges 22 about (41, 54); the lobes over the circle 19 about (12, 60); the circle 18 about (0, 56), its white line out to 21. The horns' points reach 90 from the middle. The bars are 8 wide and run from 50 out on the far side of the middle to under their horn's foot; the white lines are 3 wide, the book's own line. The book's horns differ by hand (its lower two stand a little further out than the top one, and their circles are a little long); ours are the one horn turned. The reading みつちがいくわがた: the label gives くはがた (くわがた) in kana; 三ッ is みつ, and 違ひ, the kanji 違 with the kana ひ, is the word 違い, which a standard dictionary (大辞林) reads one way, ちがい, as in 違ひ矢. No picture of the crest was found on Wikimedia Commons.",
-  source: { ...SHINSEN_MONCHO, frame: 28, place: { en: "right page, second row, the rightmost cell: 三ッ違ひくはがた (measured, and drawn with compass and ruler)", ja: "右頁、二段目、右から一列目「三ッ違ひくはがた」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 28, place: { en: "right page, second row, first column from the right: 三ッ違ひくワがた (measured, and drawn with compass and ruler)", ja: "右頁、二段目、右から一列目「三ッ違ひくワがた」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
   name: { en: "Three crossed helmet horns", ja: "三つ違い鍬形" },
   reading: "みつちがいくわがた",
   romaji: "mitsu chigai kuwagata",
@@ -305,7 +305,7 @@ export const mitsuChigaiKuwagata = defineCrest({
 export const yatsuYaguruma = defineCrest({
   id: "yatsu-yaguruma",
   measured: "The 八ッ矢車 of the 1892 crest book (frame 29, left page, fourth row, second cell from the right), measured in units of the layout circle 96, the cell 1.7 pixels to a unit, the middle at the hub's centre (the point about which the cell's eight arrows best fall on one another a quarter turn round). The eight arrows were laid on one another to read one: the shaft's lines 2 to each side of its axis, the shaft ending 94 out; each vane between the shaft's line and an outer edge ruled through (32, 93) leaning 15 degrees off the shaft, its top end and its foot ruled at 30 degrees across the shaft through 76 and 22 up it, and two sets of three stripes at the same slant through 67, 63 and 59, and 46, 42 and 38. The hub is a disc of 12 with its white line out to 14. The white lines are 1.6 wide, the book's line. Each arrow's left vane lies over the right vane of the arrow before it, as the book draws them; the book's arrows differ by hand, and ours are the one arrow turned an eighth of a turn at a time. The reading やつやぐるま: 八ッ is やつ, and 矢車 is a word a standard dictionary reads one way, やぐるま. No picture of the crest was found on Wikimedia Commons.",
-  source: { ...SHINSEN_MONCHO, frame: 29, place: { en: "left page, fourth row, second cell from the right: 八ッ矢車 (measured, and drawn with compass and ruler)", ja: "左頁、四段目、右から二列目「八ッ矢車」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 29, place: { en: "left page, fourth row, second column from the right: 八ッ矢車 (measured, and drawn with compass and ruler)", ja: "左頁、四段目、右から二列目「八ッ矢車」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
   name: { en: "Eight-arrow wheel", ja: "八つ矢車" },
   reading: "やつやぐるま",
   romaji: "yatsu yaguruma",
@@ -325,7 +325,7 @@ export const yatsuYaguruma = defineCrest({
 export const dakiTakanoha = defineCrest({
   id: "daki-takanoha",
   measured: "The だき鷹 of the 1892 crest book (frame 21, right page, fourth row, third cell from the right), measured in units of the layout circle 96, the cell 1.61 pixels to a unit, the middle the centre of the feathers' outer edge. The two feathers are a band about the middle: the outer vane from 80 to 95, the shaft from 72 to 78, the inner vane from 53 to 70 round the round hole, the white lines between them 2 wide. Each feather's tip is a circle of 21, half the band, its centre on the band's middle circle 17 degrees to its side of the top; the vanes end 165 degrees round from the top, and the quill runs on from the shaft across the axis to a rounded end 91 below the middle and 15 to the other side, the left quill over the right. Each vane is striped by pairs of white lines 9 apart at 38 and 102 degrees from the top, and the outer vane again at 158, leaning 30 degrees off the radius so that from the shaft out they run towards the tip. The left feather is built and the right one is its mirror image; the book's two differ by hand. The book writes 鷹 (or たか) for 鷹の羽 throughout: on the same page 丸に一本たか is 丸に一つ鷹の羽 and 丸に二本たか is 丸に並び鷹の羽, so the label だき鷹 is 抱き鷹の羽, read だきたかのは. No picture of the crest was found on Wikimedia Commons.",
-  source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "right page, fourth row, third cell from the right: だき鷹 (measured, and drawn with compass and ruler)", ja: "右頁、四段目、右から三列目「だき鷹」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "right page, fourth row, third column from the right: だき鷹 (measured, and drawn with compass and ruler)", ja: "右頁、四段目、右から三列目「だき鷹」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
   name: { en: "Embracing hawk feathers", ja: "抱き鷹の羽" },
   reading: "だきたかのは",
   romaji: "daki taka no ha",
