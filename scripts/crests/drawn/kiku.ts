@@ -9,7 +9,7 @@ const at = (r: number, direction: number): V => [r * Math.sin(direction * DEG), 
 const mirror = ([x, y]: V): V => [-x, y];
 
 /** The rounded tip is the circle tangent to both sides of a petal's sector. */
-const chrysanthemumPetal = (base: number, reach: number, halfAngle: number): { region: Region; cap: Circle } => {
+export const chrysanthemumPetal = (base: number, reach: number, halfAngle: number): { region: Region; cap: Circle } => {
   const angle = halfAngle * DEG;
   const sin = Math.sin(angle);
   const gap = 0.9;
@@ -158,7 +158,7 @@ export const jurokuUragikuBuild = (c: Builder, reach: number): void => {
 };
 
 /** Two circles through the tip and foot, with the compass centre of each on the perpendicular bisector. */
-const pointedPetal = (base: number, reach: number, halfWidth: number): Region => {
+export const pointedPetal = (base: number, reach: number, halfWidth: number): Region => {
   const from: V = [0, base];
   const tip: V = [0, reach];
   const halfLength = (reach - base) / 2;
@@ -368,4 +368,46 @@ export const kikuWaBuild = (c: Builder, reach: number): void => {
   c.group(() => {
     turns.forEach((turn, i) => c.fill("chrysanthemum", toPath(petals[i], { k: scale, turn })));
   });
+};
+
+export const maruNiFutatsuWariKikuBuild= (c: Builder): void => {
+  c.precision(3);
+  const reaches = [81, 84, 85, 84, 84, 84, 85, 84, 81];
+  const petals = reaches.map((reach) => chrysanthemumPetal(18, reach, 10));
+  const heart = [arcTo({ c: CENTRE, r: 15 }, [15, 0], [-15, 0], true), seg([-15, 0], [15, 0])];
+  const flowers: Placing[] = [{ at: [13, 19], k: 0.57 }, { at: [-16, -43], k: 0.57 }];
+
+  c.ring("ring-medium");
+  for (const flower of flowers) {
+    c.guideCircle(onPage(CENTRE, flower), 84 * flower.k);
+    c.guideCircle(onPage(CENTRE, flower), 15 * flower.k);
+    c.guideLine(onPage([-85, 0], flower), onPage([85, 0], flower));
+    const half = petals.map(({ region, cap }, i) => {
+      const turn = i * 20 - 80;
+      c.guideCircle(onPage(cap.c, { ...flower, turn }), cap.r * flower.k);
+      return positioned(region, turn);
+    });
+    c.fill("chrysanthemum", toPath([...half, heart], flower));
+  }
+};
+
+export const kaburoYaeGikuBuild= (c: Builder): void => {
+  c.precision(3);
+  const flower: Placing = { at: [0, 42], k: 1 };
+  const frontReaches = [49, 51, 70, 93, 112, 125, 98, 125, 112, 93, 70, 51];
+  const rearReaches = [49, 53, 56, 69, 78, 87, 96, 102, 112, 125, 133, 135];
+  const foreground = frontReaches.map((reach, i) => positioned(pointedPetal(4.5, reach, Math.min(6.5, reach * 0.084)), i * 30));
+  const gaps = frontReaches.map((reach, i) => positioned(pointedPetal(0.8, reach + 2, Math.min(6.5, reach * 0.084) + 1.5), i * 30));
+  const hubGap = disc(CENTRE, 13);
+  const outer = Array.from({ length: 24 }, (_, i) => {
+    const reach = rearReaches[Math.min(i, 23 - i)];
+    return positioned(pointedPetal(18, reach, Math.min(7.2, reach * 0.093)), 7.5 + i * 15);
+  });
+
+  const hub = onPage(CENTRE, flower);
+  c.guideCircle([100, 100], 96);
+  for (const radius of [49, 93, 135]) c.guideCircle(hub, radius);
+  frontReaches.forEach((reach, i) => c.guideLine(hub, onPage(at(reach, i * 30), flower)));
+  c.group(() => outer.forEach((petal) => c.fill("chrysanthemum", toPath(carve([petal], [hubGap, ...gaps]), flower))));
+  c.group(() => foreground.forEach((petal) => c.fill("chrysanthemum", toPath([petal], flower))));
 };

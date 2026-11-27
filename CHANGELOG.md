@@ -6,9 +6,118 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **捩じ巴 (`neji-tomoe`).** Five hooks and their smaller inward curls turn around a round opening. Measured from frame 11 of the 1892 crest book.
+- **蝶巴 (`cho-domoe`).** Three butterflies have dotted bands that curl around their upper wings. Measured from frame 34 of the 1892 crest book.
+- **四つ目花菱 (`yotsume-hanabishi`).** Four pointed petals with white eyes sit around a narrow diagonal cross. Measured from frame 8 of the 1892 crest book.
+- **四方蔓花菱 (`shiho-tsuru-hanabishi`).** Four flower petals leave room for paired curled vine tips. Measured from frame 8 of the 1892 crest book.
+- **三つ寄せ花菱 (`mitsu-yose-hanabishi`).** Three fans of petals share a small round centre. Measured from frame 8 of the 1892 crest book.
+- **三つ割り結び花菱 (`mitsu-wari-musubi-hanabishi`).** Three open loops tie into the thin rim between inward-facing petals. Measured from frame 8 of the 1892 crest book.
+- **三つ割り花菱 (`mitsu-wari-hanabishi`).** Three broad inward petals and their shoulders leave a three-way opening. Measured from frame 9 of the 1892 crest book.
+- **隅立て割り四花菱 (`sumi-tate-wari-yotsu-hanabishi`).** Four inward petals and scalloped shoulders fill the corners of a lozenge. Measured from frame 9 of the 1892 crest book.
+- **糸輪に亀甲崩し (`itowa-ni-kikko-kuzushi`).** Two flower lozenges and two double hexagons leave clear gaps inside a thread ring. Measured from frame 40 of the 1892 crest book.
+- **三つ割り組合せ亀甲 (`mitsuwari-kumiawase-kikko`).** Three cropped shells with layered bands and flowers leave a Y-shaped opening. Measured from frame 40 of the 1892 crest book.
+
 ### Changed
 
-- **Complexity follows the work of drawing.** The score combines estimated working time and the precision each crest requires. The catalogue ranks working steps, estimated time and difficulty separately, and the drawing player labels its animation steps.
+- **Complexity follows the work of drawing.** The score combines estimated working time and the precision each crest requires. Cards show the Complexity score and grade, Steps, Estimated time and Difficulty. The drawing player labels its animation steps.
+
+## [0.34.0] - 2026-11-27
+
+### Added
+
+
+- **三つ割り立ち葵 (`mitsu-wari-tachi-aoi`).** The leaves leave paper between their shoulders, and the curved stems reach the rim. Measured from frame 36 of the 1892 crest book.
+
+- **中三つ雁金 (`chu-mitsu-karigane`).** Three joined geese fill a fine ring, with one wing tip set just left of the upright axis. Measured from frame 18 of the 1892 crest book.
+- **剣三つ葵 (`ken-mitsu-aoi`).** The flared blades are narrower through the shoulders to leave clear white seams between the leaves. Measured from frame 36 of the 1892 crest book.
+- **六つ葵車 (`mutsu-aoi-guruma`).** The ruled stems and six leaves retain the printed radial layout. Each leaf inks in one step. Measured from frame 36 of the 1892 crest book.
+- **松葉葵 (`matsuba-aoi`).** The curved stalks retain their narrow opening, and the unequal leaf silhouettes fit inside the layout. Measured from frame 31 of the 1892 crest book.
+- **雪持ち根笹 (`yukimochi-ne-zasa`).** The five roots, leaf ribs and small marks in the snow fit inside the ruled layout. Measured from frame 38 of the 1892 crest book.
+- **雪持ち熊笹 (`yukimochi-kuma-zasa`).** The scalloped snow spans the leaf fan and the stalks all stay within the guide circle. Measured from frame 38 of the 1892 crest book.
+- **結び笹 (`musubi-sasa`).** The six joined leaves stay on their common circle and the outer tips meet the two axes. Measured from frame 37 of the 1892 crest book.
+- **笹車 (`sasa-guruma`).** The five forked stalks and five leaves share one ruled layout within the guide circle. Measured from frame 38 of the 1892 crest book.
+- **六角九枚笹 (`rokkaku-kumai-zasa`).** The compass steps six corners before the ruler draws the frame. Six side leaves keep their curved separations. Measured from frame 38 of the 1892 crest book.
+- **大内菊車 (`ouchi-kiku-guruma`).** The three oval flowers and three alternating leaves leave clear paper channels. Measured from frame 39 of the 1892 crest book.
+- **葉付き菊車 (`hatsuki-kiku-guruma`).** Longer outer petals take up the open sectors and keep a narrow gap beside the leaf sprays. Measured from frame 39 of the 1892 crest book.
+- **三つ葉裏本菊 (`mitsuba-ura-hon-giku`).** The three leaf sprays match the paper reach around the broad rear flower. Measured from frame 39 of the 1892 crest book.
+- **三つ蔓葵 (`mitsu-tsuru-aoi`).** Three larger leaf shoulders and longer roots narrow the paper channels beside the vines. Measured from frame 36 of the 1892 crest book.
+- **三つ蔓葵丸 (`mitsu-tsuru-aoi-maru`).** The vines and leaf tips sit inside the curved perimeter. Measured from frame 36 of the 1892 crest book.
+- **笹菱 (`sasa-bishi`).** The two ruled diamonds and all of the leaf points sit inside the outer circle. Measured from frame 37 of the 1892 crest book.
+
+- **糸輪に丁子車 (`itowa-ni-choji-guruma`).** Three upright buds join a fan of three large cloves inside a thread ring. Measured from frame 12 of the 1892 crest book.
+
+### Added
+- **右三つ丁子巴 (`migi-mitsu-choji-tomoe`).** Three right-turning commas enclose clove petals separated by white seams. Measured from frame 12 of the 1892 crest book.
+- **丁子蔓菱 (`choji-tsuru-bishi`).** Bowed vines with pointed white openings frame two outward cloves. Measured from frame 12 of the 1892 crest book.
+
+- **丸に違い丁子 (`maru-ni-chigai-choji`).** Two crossed cloves retain their central opening and the seam at their pointed feet inside a ring. Measured from frame 12 of the 1892 crest book.
+- **丸に一つ松葉 (`maru-ni-hitotsu-matsuba`).** A folded pine needle crosses the level shaft and continues to the inner rim. Measured from frame 31 of the 1892 crest book.
+- **四つ割り松 (`yotsu-wari-matsu`).** Four banks of diagonal pine needles surround a cross with hooked feet. Measured from frame 30 of the 1892 crest book.
+- **中輪五つ松 (`chuwa-itsutsu-matsu`).** Five pines fill the medium ring and meet around one round joint. Measured from frame 30 of the 1892 crest book.
+- **左一つ丁子巴 (`hidari-hitotsu-choji-tomoe`).** A left-turning comma wraps around three round clove petals. Measured from frame 12 of the 1892 crest book.
+- **細輪三つ松 (`hosowa-mitsu-matsu`).** Three broad pine crowns face inward inside a fine ring. Measured from frame 30 of the 1892 crest book.
+- **丸に二つ割り菊 (`maru-ni-futatsu-wari-kiku`).** A medium ring encloses two staggered half chrysanthemums with nine petals each. Measured from frame 39 of the 1892 crest book.
+- **三つ松葉松笠 (`mitsu-matsuba-matsukasa`).** Three scaled pine cones sit inside paired needle scrolls. Measured from frame 31 of the 1892 crest book.
+- **禿八重菊 (`kaburo-yae-giku`).** Two tiers of pointed petals spread from a high centre. The lower petals reach further and leave fine seams where the tiers overlap. Measured from frame 39 of the 1892 crest book.
+- **三つ割り黒松 (`mitsu-wari-kuro-matsu`).** Three crowded fans of needles open from small white joints. Measured from frame 30 of the 1892 crest book.
+- **結び巴 (`musubi-tomoe`).** Three bands weave around a triangular opening, with large curled heads. Measured from frame 11 of the 1892 crest book.
+- **石持ち橘 (`kokumochi-tachibana`).** A white tachibana fruit, five pointed leaves and a forked stem open in a solid round field. Measured from frame 20 of the 1892 crest book.
+- **花桐 (`hana-kiri`).** Three starred stalks join long ribbed paulownia leaves. Measured from frame 39 of the 1892 crest book.
+- **向かい桐菱 (`mukai-kiri-bishi`).** Two opposed paulownias leave an open lozenge around their small facing blossoms. Measured from frame 38 of the 1892 crest book.
+- **石持ち五三桐 (`kokumochi-gosan-no-kiri`).** Rounded paulownia sprays and veined leaves open in a solid disc. Measured from frame 38 of the 1892 crest book.
+- **中陰鬼桐 (`chukage-oni-kiri`).** The open serrated leaves keep their three white fields, with the construction contained inside the guide circle. Measured from frame 39 of the 1892 crest book.
+- **中陰桐 (`chukage-kiri`).** The three scalloped flower spikes now meet the upper edge of the hollow leaf band. Measured from frame 38 of the 1892 crest book.
+- **五七鬼桐 (`goshichi-oni-kiri`).** The pointed leaves and flower spikes sit wholly inside the outer guide circle. Measured from frame 38 of the 1892 crest book.
+- **総角桐 (`agemaki-kiri`).** Four cord loops cross at a narrow knot under two small flowers. Measured from frame 38 of the 1892 crest book.
+- **中輪に三つ四つ目菱 (`chuwa-ni-mitsu-yotsume-bishi`).** Three lozenges each contain four little pierced eyes in a medium ring. Measured from frame 20 of the 1892 crest book.
+
+- **剣梅蛇の目 (`ken-ume-janome`).** Five swords with flared tips alternate with five round eyes around a smaller centre. Measured from frame 42 of the 1892 crest book.
+- **折り井桁 (`ori-igeta`).** Four interwoven beams leave a small lozenge open between their short folded ends. Measured from frame 6 of the 1892 crest book.
+- **金輪巴 (`kanawa-tomoe`).** Three linked rings with large curled heads weave around a small opening. Measured from frame 11 of the 1892 crest book.
+- **丸に中陰桐 (`maru-ni-chukage-kiri`).** The stems meet the three hollow leaves while the short notches around the joint remain open. Measured from frame 39 of the 1892 crest book.
+- **桐菱 (`kiri-bishi`).** Veined leaves and three broad clusters of flowers form a lozenge. Measured from frame 38 of the 1892 crest book.
+
+- **五つ唐鐶に井桁 (`itsutsu-karakan-ni-igeta`).** Five continuous curled arches encircle an open well frame. Measured from frame 27 of the 1892 crest book.
+- **鍵菱 (`kagi-bishi`).** Two pierced keys turn inward and enclose a small white lozenge. Measured from frame 17 of the 1892 crest book.
+
+- **丸に十の字 (`maru-ni-ju-no-ji`).** A brush-shaped ten stands in the thin ring shown in frame 42 of the 1892 crest book.
+- **兜貝 (`kabuto-gai`).** Smooth and ribbed shells overlap around a high hinge. Measured from frame 16 of the 1892 crest book.
+- **クルス菱 (`kurusu-bishi`).** Four flared leaves surround a round centre in a lozenge with three-lobed caps. Measured from frame 28 of the 1892 crest book.
+
+- **柴田藤 (`shibata-fuji`).** Two hanging wisteria sprays enclose a solid bar that flares at its rounded ends. Measured from frame 32 of the 1892 crest book.
+- **丸に三つ輪宝崩し (`maru-ni-mitsu-rinpo-kuzushi`).** Three long blades with pierced necks alternate with three shorter tips inside a ring. Measured from frame 13 of the 1892 crest book.
+- **輪宝菱 (`rinpo-bishi`).** Four axial blades and twelve rim points carry fine white facets around a lozenge. Measured from frame 13 of the 1892 crest book.
+- **環輪つなぎ (`kan-wa-tsunagi`).** Four open bands curl inward around a shared space. Measured from frame 27 of the 1892 crest book.
+- **抱き帆の丸 (`daki-ho-no-maru`).** Two facing sails meet under a pair of joined yards. Two fine seams divide each cloth. Measured from frame 10 of the 1892 crest book.
+- **浮線井筒 (`fusen-izutsu`).** Two inward scrolls and six small openings surround a round knot and folded skirt. Measured from frame 6 of the 1892 crest book.
+- **細輪に星付き三つ鍬形 (`hosowa-ni-hoshitsuki-mitsu-kuwagata`).** Three curled helmet horns and three stars sit within a thin ring. Measured from frame 28 of the 1892 crest book.
+- **組合せ三つ井桁 (`kumiawase-mitsu-igeta`).** Nine projecting beams form an open perspective lattice. Measured from frame 6 of the 1892 crest book.
+- **重ね井桁 (`kasane-igeta`).** Three pierced lozenges separate two notched openings in a stack of well frames. Measured from frame 6 of the 1892 crest book.
+- **三つ井桁 (`mitsu-igeta`).** Three interwoven well faces meet at an isometric corner. Measured from frame 6 of the 1892 crest book.
+- **三本並び矢 (`sanbon-narabi-ya`).** Three straight shafts share a baseline, with matched diagonal bars across their fletching. Measured from frame 29 of the 1892 crest book.
+- **石持ち違い鷹の羽 (`kokumochi-chigai-takanoha`).** Two crossed feathers open in a black disc, with black shafts and angled bars. Measured from frame 21 of the 1892 crest book.
+- **糸輪に三つ割り井桁 (`itowa-ni-mitsuwari-igeta`).** Three stepped planes and three angled rim cuts turn around a hexagonal opening. Measured from frame 6 of the 1892 crest book.
+
+### Changed
+
+- **轡菱 (`kutsuwa-bishi`).** Four triangular eyes leave a broad cross in a ruled lozenge. Measured from frame 26 of the 1892 crest book.
+- **四つ入れ子山菱 (`yotsu-ireko-yamabishi`).** Three nested chevrons face each point of a lozenge. Diagonal white gaps separate the groups. Measured from frame 28 of the 1892 crest book.
+- **桜井桜 (`sakurai-sakura`).** Five sharply notched cherry petals open from a round heart, with a branching white seam in each petal. Measured from frame 37 of the 1892 crest book.
+- **三つ割り山桜 (`mitsu-wari-yamazakura`).** Three solid half blossoms turn inwards from the rim, with short white rays around their round hearts. Measured from frame 37 of the 1892 crest book.
+- **中陰分銅 (`chukage-fundo`).** A broad outline with round side notches frames the open centre of a scale weight. Measured from frame 33 of the 1892 crest book.
+- **丸に抱き角 (`maru-ni-daki-tsuno`).** White spots and fine basal cuts mark the broad antlers inside a thin ring. Measured from frame 23 of the 1892 crest book.
+- **違い丁子 (`chigai-choji`).** Two clove buds cross at their curved feet, with a white seam between them. Measured from frame 12 of the 1892 crest book.
+- **州浜切り口 (`suhama-kirikuchi`).** Twelve pairs of white ribs spread toward the rim of a black disc with an open centre. Measured from frame 45 of the 1892 crest book.
+- **葉敷き桜 (`hashiki-sakura`).** Five notched petals with white stamens partly cover five pointed leaves. Measured from frame 37 of the 1892 crest book.
+- **組合せ三つ雁金 (`kumiawase-mitsu-karigane`).** Three paired wings meet at their tips around three inward-facing heads. Measured from frame 18 of the 1892 crest book.
+- **中輪に一つ錨 (`chuwa-ni-hitotsu-ikari`).** Four curved flukes spread above a round eye inside a narrow ring. Measured from frame 7 of the 1892 crest book.
+- **六角茶の実 (`rokkaku-cha-no-mi`).** Three broad leaves and three tea fruits sit inside a ruled hexagon. Measured from frame 7 of the 1892 crest book.
+- **割り入り三つ山 (`wari-iri-mitsu-yama`).** Three solid facets meet at forked white seams around an open centre. Measured from frame 29 of the 1892 crest book.
+- **祇園守菱 (`gion-mamori-bishi`).** Two tied scrolls cross a horizontal bar inside a decorated lozenge. Measured from frame 31 of the 1892 crest book.
+- **四つ環ふくら雀 (`yotsu-kan-fukura-suzume`).** Four filled curled bands surround a plump sparrow with white feather dividers. Measured from frame 27 of the 1892 crest book.
+- **唐草輪 (`karakusa-wa`).** A bold vine makes sixteen round scrolls, alternating inside and outside a wide opening. Measured from frame 15 of the 1892 crest book.
 
 ## [0.33.1] - 2026-11-27
 
@@ -1115,7 +1224,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v0.33.1...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v0.34.0...HEAD
+[0.34.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v0.33.1...v0.34.0
 [0.33.1]: https://github.com/johnmorrisdotca/kamon-crests/compare/v0.33.0...v0.33.1
 [0.33.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v0.32.0...v0.33.0
 [0.32.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v0.31.0...v0.32.0

@@ -22,6 +22,7 @@ import * as natural from "./natural.ts";
 import * as awaSprays from "./awa-sprays.ts";
 import * as nanten from "./nanten.ts";
 import * as usagiVariants from "./usagi-variants.ts";
+import * as choTomoe from "./cho-tomoe.ts";
 import * as choVariants from "./cho-variants.ts";
 import * as yama from "./yama.ts";
 import * as kuginukiForms from "./kuginuki-forms.ts";
@@ -29,7 +30,10 @@ import * as ya from "./ya.ts";
 import * as yaWheels from "./ya-wheels.ts";
 import * as takanohaArrangements from "./takanoha-arrangements.ts";
 import * as izutsuForms from "./izutsu-forms.ts";
+import * as fusenIzutsu from "./fusen-izutsu.ts";
+import * as igetaArrangements from "./igeta-arrangements.ts";
 import * as kuwagata from "./kuwagata.ts";
+import * as hoshiKuwagata from "./hoshi-kuwagata.ts";
 import * as yamamichi from "./yamamichi.ts";
 import * as yamagataPairs from "./yamagata-pairs.ts";
 import * as yotsuYamagata from "./yotsu-yamagata.ts";
@@ -60,9 +64,11 @@ import * as jigami from "./jigami.ts";
 import * as maribasami from "./maribasami.ts";
 import * as paddles from "./paddles.ts";
 import * as kotoji from "./kotoji.ts";
+import * as kagi from "./kagi.ts";
 import * as itomaki from "./itomaki.ts";
 import * as ho from "./ho.ts";
 import * as fundo from "./fundo.ts";
+import * as ikari from "./ikari.ts";
 import * as masu from "./masu.ts";
 import * as kama from "./kama.ts";
 import * as ogi from "./ogi.ts";
@@ -78,10 +84,22 @@ import * as hishiClusters from "./hishi-clusters.ts";
 import * as ishidatami from "./ishidatami.ts";
 import * as tomoe from "./tomoe.ts";
 import * as tomoeRings from "./tomoe-rings.ts";
+import * as tomoeTwists from "./tomoe-twists.ts";
+import * as tomoeLinks from "./tomoe-links.ts";
+import * as juNoJi from "./ju-no-ji.ts";
+import * as kurusuBishi from "./kurusu-bishi.ts";
+import * as hanabishiEyes from "./hanabishi-eyes.ts";
 import * as tier1 from "./tier1.ts";
+import * as kikkoWithFlowers from "./kikko-with-flowers.ts";
+import * as kikkoShellPanels from "./kikko-shell-panels.ts";
 import * as kikkoVariants from "./kikko-variants.ts";
 import * as kikkoArrangements from "./kikko-arrangements.ts";
 import * as urokoForms from "./uroko-forms.ts";
+import * as hanabishiVines from "./hanabishi-vines.ts";
+import * as hanabishiFans from "./hanabishi-fans.ts";
+import * as hanabishiRingKnots from "./hanabishi-ring-knots.ts";
+import * as hanabishiPanels from "./hanabishi-panels.ts";
+import * as hanabishiCornerPanels from "./hanabishi-corner-panels.ts";
 import * as hanabishiForms from "./hanabishi-forms.ts";
 import * as greatLeaves from "./great-leaves.ts";
 import * as variants from "./variants.ts";
@@ -105,6 +123,7 @@ import * as yukiwa from "./yukiwa.ts";
 import * as manji from "./manji.ts";
 
 import * as kai from "./kai.ts";
+import * as kabutoGai from "./kabuto-gai.ts";
 import * as kaiVariants from "./kai-variants.ts";
 import * as iori from "./iori.ts";
 
@@ -114,12 +133,14 @@ import * as kikyoCurled from "./kikyo-curled.ts";
 
 import * as rinpo from "./rinpo.ts";
 
-const modules: Record<string, unknown>[] = [geometric, fuji, kai, shapes, plainForms, tomoe, flowers, kiku, ume, karahana, mokko, leaves, kiri, objects, arms, natural, birds, tier1, kikkoVariants, greatLeaves, variants, kakuMeyui, hikiryo, lattice, meyui, ogi, iori, inazuma, uchiwa, gaku, wachigai, shippo, kaku, yukiwa, sakura, kikyo, kikyoKnots, zeni, kaiVariants, manji, kuruma, kikyoCurled, fundo, kariganeVariants, masu, usagiVariants, choVariants, mokkoVariants, kikyoProfile, yama, kama, meyuiVariants, ringedCharacters, inazumaVariants, masakariVariants, wachigaiFlowers, kakuMore, kotoji, itomaki, gentianWheels, kan, katabami, suzumeMore, ho, gentianLeaves, inazumaFrets, gentianThread, icho, shogiKoma, goRingo, kariganeWheels, kame, ishidatami, kakuCorners, jigami, omodaka, yamamichi, maribasami, paddles, kamashiki, mapleStream, meyuiSets, chigiri, myoga, dianthus, mokkoArrangements, kutsuwa, kakuWoven, kashiwa, kashiwaLeaves, kase, peonyFaces, tsuta, janome, horns, koma, tsutaArrangements, nashi, tachibanaBoughs, peonyOrbits, suhama, yamagataPairs, hyotan, kotoNoTsume, fumi, chinaPink, tessen, yumi, awaSprays, kuchinashi, heishi, teaFruit, asaArrangements, spatterdock, fukuro, kurumi, warabi, sugi, sumire, renge, asaTail, mamezo, hoju, zukin, gotoku, futowaKoma, shamigoma, spoolToy, tsuzumi, noshi, chigaiMitsuYamagata, chochin, hansho, hane, tsuchi, yuiwata, sanNoJi, mitsuwariKurusu, mitsuTsuruMakuwa, yotsuYamagata, nanten, hoshi, kuyoArrangements, aoiVariants, ya, yaWheels, kikkoArrangements, waClassA, takanohaArrangements, waAndKanawa, kasaneMitsuBoshi, urokoForms, aoiWheels, tsukiClassA, tsuruClassA, hishiForms, hishiClusters, kiriVariants, komochiWa, izutsuForms, hanabishiForms, kuginukiForms, yuiwataBishi, nejiWa, kiriStanding, kiriRosettes, wellLattice, tomoeRings, hanabishiDetail, kiriSplit, kiriWheels, wellProjection, hanabishiClusters, hanabishiDivisions, wellKnots, foldedWells, hanabishiKage, sasaGroups, sasaGeometry, takanohaFramed, sasaStems, kuwagata, matsuFolded, matsuLinked, matsuCurled, matsuCrowns, chojiCircles, chojiSpokes, chojiShaped, rinpo, ogiLattices, spatterdockLozenge, uchiwaPine];
+const modules: Record<string, unknown>[] = [geometric, fuji, kai, shapes, plainForms, tomoe, flowers, kiku, ume, karahana, mokko, leaves, kiri, objects, arms, natural, birds, tier1, kikkoVariants, greatLeaves, variants, kakuMeyui, hikiryo, lattice, meyui, ogi, iori, inazuma, uchiwa, gaku, wachigai, shippo, kaku, yukiwa, sakura, kikyo, kikyoKnots, zeni, kaiVariants, manji, kuruma, kikyoCurled, fundo, kariganeVariants, masu, usagiVariants, choVariants, mokkoVariants, kikyoProfile, yama, kama, meyuiVariants, ringedCharacters, inazumaVariants, masakariVariants, wachigaiFlowers, kakuMore, kotoji, itomaki, gentianWheels, kan, katabami, suzumeMore, ho, gentianLeaves, inazumaFrets, gentianThread, icho, shogiKoma, goRingo, kariganeWheels, kame, ishidatami, kakuCorners, jigami, omodaka, yamamichi, maribasami, paddles, kamashiki, mapleStream, meyuiSets, chigiri, myoga, dianthus, mokkoArrangements, kutsuwa, kakuWoven, kashiwa, kashiwaLeaves, kase, peonyFaces, tsuta, janome, horns, koma, tsutaArrangements, nashi, tachibanaBoughs, peonyOrbits, suhama, yamagataPairs, hyotan, kotoNoTsume, fumi, chinaPink, tessen, yumi, awaSprays, kuchinashi, heishi, teaFruit, asaArrangements, spatterdock, fukuro, kurumi, warabi, sugi, sumire, renge, asaTail, mamezo, hoju, zukin, gotoku, futowaKoma, shamigoma, spoolToy, tsuzumi, noshi, chigaiMitsuYamagata, chochin, hansho, hane, tsuchi, yuiwata, sanNoJi, mitsuwariKurusu, mitsuTsuruMakuwa, yotsuYamagata, nanten, hoshi, kuyoArrangements, aoiVariants, ya, yaWheels, kikkoArrangements, waClassA, takanohaArrangements, waAndKanawa, kasaneMitsuBoshi, urokoForms, aoiWheels, tsukiClassA, tsuruClassA, hishiForms, hishiClusters, kiriVariants, komochiWa, izutsuForms, hanabishiForms, kuginukiForms, yuiwataBishi, nejiWa, kiriStanding, kiriRosettes, wellLattice, tomoeRings, hanabishiDetail, kiriSplit, kiriWheels, wellProjection, hanabishiClusters, hanabishiDivisions, wellKnots, foldedWells, hanabishiKage, sasaGroups, sasaGeometry, takanohaFramed, sasaStems, kuwagata, matsuFolded, matsuLinked, matsuCurled, matsuCrowns, chojiCircles, chojiSpokes, chojiShaped, rinpo, ogiLattices, spatterdockLozenge, uchiwaPine, kutsuwaBishi, ikari, gionBishi, chojiTomoe, tomoeLinks, kagi, fusenIzutsu, hoshiKuwagata, igetaArrangements, juNoJi, kabutoGai, kurusuBishi, hanabishiEyes, tomoeTwists, choTomoe, hanabishiVines, hanabishiFans, hanabishiRingKnots, hanabishiPanels, hanabishiCornerPanels, kikkoWithFlowers, kikkoShellPanels];
 import * as ogiLattices from "./ogi-lattices.ts";
 
 import * as spatterdockLozenge from "./spatterdock-lozenge.ts";
 
 import * as uchiwaPine from "./uchiwa-pine.ts";
+
+import * as kutsuwaBishi from "./kutsuwa-bishi.ts";
 
 import * as matsuLinked from "./matsu-linked.ts";
 
@@ -132,6 +153,7 @@ import * as chojiCircles from "./choji-circles.ts";
 import * as chojiSpokes from "./choji-spokes.ts";
 
 import * as chojiShaped from "./choji-shaped.ts";
+import * as chojiTomoe from "./choji-tomoe.ts";
 
 import * as kiriRosettes from "./kiri-rosettes.ts";
 
@@ -198,6 +220,7 @@ import * as hoju from "./hoju.ts";
 import * as zukin from "./zukin.ts";
 
 import * as gotoku from "./gotoku.ts";
+import * as gionBishi from "./gion-bishi.ts";
 
 import * as futowaKoma from "./futowa-koma.ts";
 

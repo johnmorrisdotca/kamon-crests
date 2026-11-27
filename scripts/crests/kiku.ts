@@ -1,6 +1,9 @@
 import { SHINSEN_MONCHO } from "./books.ts";
-import { kikuSuiBuild, uraGikuBuild, kikuBishiBuild, jurokuUragikuBuild, yaeUragikuBuild, uraKikuBishiBuild, kokonoeGikuBuild, kokumochiJushiGikuBuild, mitsuKikuBishiBuild, kikuIchiBuild, mitsuWariGikuBuild, kikuGurumaBuild } from "./drawn/kiku.ts";
+import { maruNiFutatsuWariKikuBuild, kikuSuiBuild, uraGikuBuild, kikuBishiBuild, jurokuUragikuBuild, yaeUragikuBuild, uraKikuBishiBuild, kokonoeGikuBuild, kokumochiJushiGikuBuild, mitsuKikuBishiBuild, kikuIchiBuild, mitsuWariGikuBuild, kikuGurumaBuild, kaburoYaeGikuBuild } from "./drawn/kiku.ts";
 import { defineCrest } from "./util.ts";
+import { ouchiKikuGurumaBuild } from "./drawn/kiku-ouchi.ts";
+import { hatsukiKikuGurumaBuild } from "./drawn/kiku-leaf-wheel.ts";
+import { mitsubaUraHonGikuBuild } from "./drawn/kiku-reverse-leaves.ts";
 
 export const kikuSui = defineCrest({
   id: "kiku-sui",
@@ -241,4 +244,92 @@ export const kikuGuruma = defineCrest({
   build(c) {
     kikuGurumaBuild(c, 90);
   },
+});
+
+export const maruNiFutatsuWariKiku= defineCrest({
+  id: "maru-ni-futatsu-wari-kiku",
+  name: { en: "Two half chrysanthemums in a circle", ja: "丸に二つ割り菊" },
+  reading: "まるにふたつわりぎく",
+  romaji: "maru ni futatsu wari-giku",
+  frame: "ring-medium",
+  motifs: [{ motif: "chrysanthemum", count: 2, arrangement: "stacked" }],
+  families: [],
+  aliases: ["丸ニ二ッワリきく"],
+  construction: {
+    en: "Set two nine-petal half chrysanthemums on parallel horizontal lines, with the upper flower to the right of the lower one. Round each petal end with a circle tangent to its sides, and enclose both flowers in the measured band of the enclosing ring.",
+    ja: "花弁が九枚の半菊を平行な水平線に一つずつ置き、上の花を下の花より右に寄せます。花弁の先は両側に接する円で丸く収め、二つの花を輪に収めます。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 39, place: { en: "right page, second row, third column from the right: 丸ニ二ッワリきく", ja: "右頁、二段目、右から三列目「丸ニ二ッワリきく」" }, read: "2026-11-27", measured: true },
+  build(c) { maruNiFutatsuWariKikuBuild(c); },
+});
+
+export const kaburoYaeGiku= defineCrest({
+  id: "kaburo-yae-giku",
+  name: { en: "Layered chrysanthemum with drooping petals", ja: "禿八重菊" },
+  reading: "かぶろやえぎく",
+  romaji: "kaburo yae-giku",
+  frame: "none",
+  motifs: [{ motif: "chrysanthemum", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["かふろ八重きく", "かむろやえぎく"],
+  construction: {
+    en: "Set the hub above the middle and draw pointed petals with two arcs meeting at each tip. Lengthen the lower petals and leave thin paper divisions where the second row shows between them.",
+    ja: "中心を中央より上にとり、先で交わる二つの弧で花弁をとがらせます。下の花弁を長くとり、その間から見える二重目との境に細い白いすき間をあけます。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 39, place: { en: "left page, third row, second column from the right: かふろ八重きく", ja: "左頁、三段目、右から二列目「かふろ八重きく」" }, read: "2026-11-27", measured: true },
+  build(c) { kaburoYaeGikuBuild(c); },
+});
+
+export const ouchiKikuGuruma = defineCrest({
+  id: "ouchi-kiku-guruma",
+  name: { en: "Ōuchi chrysanthemum wheel", ja: "大内菊車" },
+  reading: "おおうちきくぐるま",
+  romaji: "ōuchi kiku guruma",
+  frame: "none",
+  motifs: [{ motif: "chrysanthemum", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["大内きく車"],
+  construction: {
+    en: "Around a round hub, alternate three scalloped, veined leaves with three stalks. Place a flower head with round-tipped petals at the end of each stalk.",
+    ja: "丸い中心のまわりに、丸い切れ込みと葉脈のある葉を三枚、茎を三本、交互に並べます。各茎の先に、先を丸く収めた花弁の花を置きます。",
+  },
+  measured: "The heads and leaves repeat in three turns. The drawing makes their proportions regular and uses three pairs of leaf veins.",
+  source: { ...SHINSEN_MONCHO, frame: 39, place: { en: "right page, second row, second column from the right: 大内きく車", ja: "右頁、二段目、右から二列目「大内きく車」" }, read: "2026-11-27", measured: true },
+  build: ouchiKikuGurumaBuild,
+});
+
+export const hatsukiKikuGuruma = defineCrest({
+  id: "hatsuki-kiku-guruma",
+  name: { en: "Chrysanthemum wheel with leaves", ja: "葉付き菊車" },
+  reading: "はつききくぐるま",
+  romaji: "hatsuki kiku guruma",
+  frame: "none",
+  motifs: [{ motif: "chrysanthemum", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["葉つききく車"],
+  construction: {
+    en: "Alternate three scalloped leaves with three stems around a round centre. At each stem tip fan out pointed petals made from two arcs each.",
+    ja: "丸い中心のまわりに、丸い切れ込みのある葉を三枚、茎を三本、交互に並べます。各茎の先で、二つの弧でとがらせた花弁を扇形に開きます。",
+  },
+  measured: "The radial fans are equalised and their ruled stems are straighter than the stems of the printed cell.",
+  source: { ...SHINSEN_MONCHO, frame: 39, place: { en: "left page, third row, first column from the right: 葉つききく車", ja: "左頁、三段目、右から一列目「葉つききく車」" }, read: "2026-11-27", measured: true },
+  build: hatsukiKikuGurumaBuild,
+});
+
+export const mitsubaUraHonGiku = defineCrest({
+  id: "mitsuba-ura-hon-giku",
+  name: { en: "Back-view chrysanthemum with three leaf sprays", ja: "三つ葉裏本菊" },
+  reading: "みつばうらほんぎく",
+  romaji: "mitsuba ura hon-giku",
+  frame: "none",
+  motifs: [{ motif: "chrysanthemum", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["三ッ葉うら本きく"],
+  construction: {
+    en: "Place a broad round centre inside the row of petals. Lay three sprays of scalloped leaves behind the flower, with a long middle leaf and two shorter side leaves on each spray.",
+    ja: "花弁の列の内側に幅の広い丸い中心を置きます。花の後ろに丸い切れ込みのある葉の集まりを三組置き、各組は中央の葉を長く、両側の葉を短くとります。",
+  },
+  measured: "The drawing evens out the three sprays and makes the broad central field circular.",
+  source: { ...SHINSEN_MONCHO, frame: 39, place: { en: "right page, third row, fourth column from the right: 三ッ葉うら本きく", ja: "右頁、三段目、右から四列目「三ッ葉うら本きく」" }, read: "2026-11-27", measured: true },
+  build: mitsubaUraHonGikuBuild,
 });

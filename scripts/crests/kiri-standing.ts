@@ -1,4 +1,4 @@
-import { uzumiKiriBuild, oribeKiriBuild } from "./drawn/kiri-standing.ts";
+import { uzumiKiriBuild, oribeKiriBuild, kokumochiGosanKiriBuild, kiriBishiBuild } from "./drawn/kiri-standing.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
@@ -34,4 +34,38 @@ export const oribeKiri = defineCrest({
   build(c) {
     oribeKiriBuild(c);
   },
+});
+
+export const kokumochiGosanKiri = defineCrest({
+  id: "kokumochi-gosan-no-kiri",
+  name: { en: "Five-three-five paulownia on a black disc", ja: "石持ち五三桐" },
+  reading: "こくもちごさんのきり",
+  romaji: "kokumochi gosan no kiri",
+  frame: "none",
+  motifs: [{ motif: "paulownia", count: 3, arrangement: "upright" }, { motif: "black-disc", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["こくもち五三きり"],
+  construction: { en: "The five-three-five paulownia opens in a solid disc. The flower stalks and scalloped leaves are cut out in white, leaving the veins dark.", ja: "黒い円から五三桐を白く抜きます。花の茎と丸く刻んだ葉を白くし、葉脈を黒く残します。" },
+  measured: "The paper shows the white form reaching near the round field. The centred spike bears five flowers and each side spike three. The three leaves retain their dark veins.",
+  source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "left page, second row, second column from the right: こくもち五三きり", ja: "左頁、二段目、右から二列目「こくもち五三きり」" }, read: "2026-11-26", measured: true },
+  build(c) {
+    kokumochiGosanKiriBuild(c);
+  },
+});
+
+export const kiriBishi = defineCrest({
+  id: "kiri-bishi",
+  name: { en: "Paulownia lozenge", ja: "桐菱" },
+  reading: "きりびし",
+  romaji: "kiri bishi",
+  frame: "none",
+  motifs: [{ motif: "paulownia", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["桐びし"],
+  construction: {
+    en: "Spread two veined leaves to the sides and point the third down. Three broad clusters of flowers rise behind the joint and form the upper sides of a lozenge.",
+    ja: "葉脈のある葉を左右に広げ、三枚目を下に向けます。葉の付け根の後ろに幅広い花の房を三つ立て、菱の上辺をつくります。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "left page, fourth row, third column from the right: 桐びし", ja: "左頁、四段目、右から三列目「桐びし」" }, read: "2026-11-27", measured: true },
+  build: kiriBishiBuild,
 });

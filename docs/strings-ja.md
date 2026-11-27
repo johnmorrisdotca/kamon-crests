@@ -156,8 +156,12 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `sacred-jewel` about | 先のとがった丸い玉です。重なる曲線や炎をつけて描くこともあります。 | A rounded jewel with a pointed crown, sometimes drawn with nested curves or flames. |
 | term `well-frame` | 井桁 (いげた) | Well frame |
 | term `well-frame` about | 井戸の周りの木枠で、「井」の字の形に組まれます。 | The wooden frame round a well, laid like the character 井. |
+| term `key` | 鍵 (かぎ) | Key |
+| term `key` about | 太い持ち手から内側へ折れ曲がる軸を伸ばした鍵です。 | A key with a wide grip and an angled shaft that turns inward. |
 | term `weight` | 分銅 (ふんどう) | Scale weight |
 | term `weight` about | 秤（はかり）の重りで、円盤の左右に丸い欠けをつけた形です。 | The weight of a balance, a disc with a round bite out of each side. |
+| term `anchor` | 錨 (いかり) | Anchor |
+| term `anchor` about | 弧を描く爪と丸い環のある錨です。綱を添えて描くこともあります。 | An anchor with curved flukes and a round eye, sometimes drawn with its rope. |
 | term `sake-flask` | 瓶子 (へいし) | Sake flask |
 | term `sake-flask` about | 神前に酒を供える瓶です。紙や布をかぶせて紐で結びます。 | A flask for a sake offering, shown with a tied paper or cloth cover. |
 | term `skein-frame` | 桛 (かせ) | Skein-winding frame |
@@ -276,6 +280,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `manji` about | 先を折り曲げた四本の腕をもつ仏教のしるしで、古くから日本の家紋に使われてきました。 | A Buddhist sign of four arms bent at their ends, used as a Japanese family crest for centuries. |
 | term `cross` | 十字 (じゅうじ) | Cross |
 | term `cross` about | 二本の線が直角に交わった形です。 | Two bars crossing at right angles. |
+| term `ju-no-ji` | 十の字 (じゅうのじ) | Character ten |
+| term `ju-no-ji` about | 幅の広い横画ととがった上端を持つ「十」の字です。 | The character 十 drawn with a broad crossbar and a pointed top. |
 | term `go-no-ji` | 五の字 (ごのじ) | Character five |
 | term `go-no-ji` about | 交差する帯と上下の横棒で表した「五」の字です。 | The character 五 shaped with crossed bands and horizontal caps. |
 | term `san-no-ji` | 三の字 (さんのじ) | Character three |
@@ -394,10 +400,12 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `yama` | 山 (やま) | Mountain |
 | family `yamagata` | 山形 (やまがた) | Mountain form |
 | family `yukiwa` | 雪輪 (ゆきわ) | Snow ring |
+| family `ikari` | 錨 (いかり) | Anchor |
 | family `itomaki` | 糸巻 (いとまき) | Thread spool |
 | family `uchiwa` | 団扇 (うちわ) | Round fan |
 | family `ogi` | 扇 (おうぎ) | Folding fan |
 | family `kai-paddle` | 櫂 (かい) | Oar |
+| family `kagi` | 鍵 (かぎ) | Key |
 | family `gaku` | 額 (がく) | Framed plaque |
 | family `kase` | 桛 (かせ) | Thread reel |
 | family `kanawa` | 金輪 (かなわ) | Metal ring |
@@ -465,6 +473,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `wachigai` | 輪違い (わちがい) | Linked rings |
 | family `go-no-ji` | 五の字 (ごのじ) | Character "five" |
 | family `san-no-ji` | 三の字 (さんのじ) | Character "three" |
+| family `ju-no-ji` | 十の字 (じゅうのじ) | Character ten |
 | family `hon-no-ji` | 本 (ほん) | Character "origin" |
 | family `yama-no-ji` | 山 (やま) | Character "mountain" |
 | `mitsuba-aoi` name | 三つ葉葵 (みつばあおい) | Three hollyhock leaves |
@@ -472,17 +481,32 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsuba-aoi` source, place | 右頁、一段目、右から一列目「三ツあふひ」（葉脈だけ。寸法を測り、コンパスと定規で描いたもの。本の図は、三枚の葉先が外を向きます） | right page, first row, first column from the right: 三ツあふひ (the leaf's veins only: measured, and drawn with compass and ruler; the book draws its three leaves with their tips outwards) |
 | `mitsuba-aoi` family | 徳川 (とくがわ) | Tokugawa |
 | `mitsuba-aoi` family | 松平 (まつだいら) | Matsudaira |
+| `mitsu-tsuru-aoi` name | 三つ蔓葵 (みつつるあおい) | Three vining hollyhocks |
+| `mitsu-tsuru-aoi` construction | 丸い中心のまわりに葵の葉を三枚置き、葉先を外へ向けます。となり合う葉の間から長い蔓を伸ばし、その先を輪のように巻きます。 | Three pointed leaves face outwards around a round centre. Between each pair, a long curved vine ends in an open curl. |
+| `mitsu-tsuru-aoi` source, place | 左頁、四段目、右から二列目「三ッつるあふひ」 | left page, fourth row, second column from the right: 三ッつるあふひ |
+| `mitsu-tsuru-aoi-maru` name | 三つ蔓葵丸 (みつつるあおいまる) | Round of three vining hollyhocks |
+| `mitsu-tsuru-aoi-maru` construction | 葵の葉を三枚、開いた中心のまわりに横向きに回します。葉から長い茎を伸ばし、丸い外縁には先を巻いた短い蔓を添えます。 | Three hollyhock leaves turn sideways around an open centre. Each leaf has a sweeping stem and a short curling tendril by the round outer edge. |
+| `mitsu-tsuru-aoi-maru` source, place | 左頁、四段目、右から四列目「三ッつるあふひ丸」 | left page, fourth row, fourth column from the right: 三ッつるあふひ丸 |
 | `mitsu-wari-aoi` name | 三つ割り葵 (みつわりあおい) | Three-part split hollyhock |
 | `mitsu-wari-aoi` construction | 葵の片葉を三枚、丸い輪郭の中で回して置きます。それぞれの広い根元に巻き目を一つ置き、細い葉先へ葉脈を広げます。 | Three long halves of hollyhock leaves turn inside a circular edge. Each half has one eye at the broad end and a fan of veins toward its tapering tip. |
 | `mitsu-wari-aoi` source, place | 左頁、一段目、右から三列目「三ッワリあふひ」 | left page, first row, third column from the right: 三ッワリあふひ |
+| `mitsu-wari-tachi-aoi` name | 三つ割り立ち葵 (みつわりたちあおい) | Three-part split standing hollyhock |
+| `mitsu-wari-tachi-aoi` construction | 葵の葉を三枚置き、葉先を中央で合わせます。丸い外縁の内側には切り分けた片葉と曲がった茎を交互に置きます。 | Three hollyhock leaves meet at their points in the middle. The outer portions alternate clipped leaves with curved stalks inside the round edge. |
+| `mitsu-wari-tachi-aoi` source, place | 左頁、二段目、右から四列目「三ッワリ立葵」 | left page, second row, fourth column from the right: 三ッワリ立葵 |
 | `aoi-guruma` name | 葵車 (あおいぐるま) | Hollyhock wheel |
 | `aoi-guruma` construction | 葵の葉を六枚、葉先を軸に向けて置きます。茎をとなり合う葉の間に通し、外側で巻き返して葉の根元へつなぎます。 | Six veined hollyhock leaves point toward the hub. Every stem bends through the channel between two leaves and turns back into a leaf at the outer edge. |
 | `aoi-guruma` source, place | 右頁、二段目、右から四列目「葵くるま」 | right page, second row, fourth column from the right: 葵くるま |
+| `mutsu-aoi-guruma` name | 六つ葵車 (むつあおいぐるま) | Six hollyhocks in a wheel |
+| `mutsu-aoi-guruma` construction | 六枚の葵の葉を、丸い軸のまわりに葉先を外へ向けて置きます。葉の根元から細い茎を二本ずつ伸ばし、車の輻のように軸へつなぎます。 | Six hollyhock leaves point outward around a round hub. Two slender stalks from each leaf form the spokes of the wheel. |
+| `mutsu-aoi-guruma` source, place | 左頁、一段目、右から一列目「六ッ葵車」 | left page, first row, first column from the right: 六ッ葵車 |
 | `maru-ni-mitsuba-aoi` name | 丸に三つ葉葵 (まるにみつばあおい) | Three hollyhock leaves in a circle |
 | `maru-ni-mitsuba-aoi` construction | 三つ葉葵を、直径の約10分の1の太さの輪（中心から100と81の円）の中に収めます。各葉の黒い紡錘形は、切れ込みの上でくさび形に広がって輪につながり、その両側、葉の耳と輪の間に白い角の形が残ります。 | The three hollyhock leaves inside a ring about a tenth of the diameter thick (100 and 81 about the centre). Each leaf's black spindle widens above the notch into a wedge that joins the ring, with a white horn either side of it between the lobe and the ring. |
 | `maru-ni-mitsuba-aoi` source, place | 右頁、一段目、右から一列目「三ツあふひ」（葉脈だけ。寸法を測り、コンパスと定規で描いたもの。本の図は、三枚の葉先が外を向きます） | right page, first row, first column from the right: 三ツあふひ (the leaf's veins only: measured, and drawn with compass and ruler; the book draws its three leaves with their tips outwards) |
 | `maru-ni-mitsuba-aoi` family | 徳川 (とくがわ) | Tokugawa |
 | `maru-ni-mitsuba-aoi` family | 松平 (まつだいら) | Matsudaira |
+| `matsuba-aoi` name | 松葉葵 (まつばあおい) | Pine-needle hollyhock |
+| `matsuba-aoi` construction | 心形の葉を二枚、葉先を外に向けて置きます。交差する茎の間を松葉のように細長く白く抜き、根元から短い枝を二本広げます。 | Two heart-shaped leaves face away from each other. Their crossing stems enclose a long pine-needle opening and spread into two short branches at the foot. |
+| `matsuba-aoi` source, place | 左頁、一段目、右から一列目「松葉あふひ」 | left page, first row, first column from the right: 松葉あふひ |
 | `tachi-aoi` name | 立ち葵 (たちあおい) | Standing hollyhock |
 | `tachi-aoi` construction | 葵の葉を三枚、一つの根元から立ち上がる茎につけます。一枚は上にまっすぐ立て、残りの二枚は左右に90度ずつ回して置きます。葉先は三枚とも外の円の上にあり、切れ込みは中心を向きます。葉は三つ葉葵と同じで、白い葉脈と渦があります。幅6の茎が二つの耳の間から入り、そのまま黒い紡錘形につながります。上の葉の茎は、根元までまっすぐ下ります。左の枝は、二つの弧にはさまれて葉から出て、まっすぐな茎に合わさります。右の枝は、まっすぐな茎の後ろを通るので、二つの間に幅3の白い線が根元まで残ります。枝の下で幹は左右に広がり、水平な線の上に立つ根元になります。広がりの両側は、幅100の円の弧です。上の葉を作図し、右の葉、左の葉の順に、時計回りにその場で作図して、最後に茎を作図します。 | Three hollyhock leaves on stems that rise from one foot: one leaf upright at the top and one a quarter turn to each side, their tips on the layout circle and their notches towards the centre. The leaf is the three-leaf hollyhock's, with its white veins and its curls. A stem 6 wide comes in between a leaf's two lobes and runs on as the black spindle. The top leaf's stem goes straight down to the base. The left branch leaves its leaf between two arcs and joins the upright stem; the right branch passes behind it, so a white line 3 wide parts the two all the way down. Below the branches the trunk flares into a foot that stands on a level line, each side an arc of a circle 100 wide. The top leaf is built first, then the right leaf and the left leaf where they stand, clockwise, and the stems last. |
 | `tachi-aoi` source, place | 左頁、三段目、右から三列目「立あふひ」（寸法を測り、コンパスと定規で描いたもの） | left page, third row, third column counted from the right: 立あふひ (measured, and drawn with compass and ruler) |
@@ -494,6 +518,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `itowa-ni-itsutsu-ura-aoi` name | 糸輪に五つ裏葵 (いとわにいつつうらあおい) | Five reverse hollyhocks in a thread ring |
 | `itowa-ni-itsutsu-ura-aoi` construction | 先のとがった葉を五枚、丸い中心のまわりに回して置きます。葉の根元を内へ巻く形に二つずつ白く抜き、葉と中心を細い茎二本でつなぎ、全体を糸輪に収めます。 | Five pointed leaves turn around a round centre, with twin curled cuts at each leaf’s base. Two fine stems connect each leaf to the centre, and a thread ring encloses the design. |
 | `itowa-ni-itsutsu-ura-aoi` source, place | 右頁、二段目、右から一列目「糸ワニ五ッうらあふひ」 | right page, second row, first column from the right: 糸ワニ五ッうらあふひ |
+| `ken-mitsu-aoi` name | 剣三つ葵 (けんみつあおい) | Three hollyhock leaves with swords |
+| `ken-mitsu-aoi` construction | 丸い中心のまわりに葵の葉を三枚置き、葉先を外に向けます。となり合う葉の間には、先が広がった剣を一本ずつ伸ばします。 | Three pointed hollyhock leaves face outwards around a round centre. A flared blade projects between each pair of leaves. |
+| `ken-mitsu-aoi` source, place | 左頁、一段目、右から二列目「けん三ッあふひ」 | left page, first row, second column from the right: けん三ッあふひ |
 | `asa-no-ha` name | 麻の葉 (あさのは) | Hemp leaf |
 | `asa-no-ha` construction | 六つの先を持つ星形に、中心から各先と各切れ込みへ細い白線を引き、十二の凧形に分けます。 | A six-pointed star, with a thin white line from the centre to each point and to each notch, so that it is twelve kites. |
 | `mitsuwari-asa-no-ha` name | 三つ割り麻の葉 (みつわりあさのは) | Three-part hemp leaf |
@@ -744,9 +771,24 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yae-uragiku` name | 八重裏菊 (やえうらぎく) | Double chrysanthemum from behind |
 | `yae-uragiku` construction | がくのまわりに、先のとがった花びらを八枚ずつ二重に並べます。花びらの両脇は円弧で描き、手前の花びらの間から奥の花びらの先を見せます。 | Two rows of eight pointed petals spread out around the calyx. Each petal is bounded by two compass arcs, and the back row shows between the front points. |
 | `yae-uragiku` source, place | 右頁、四段目、右から三列目「八重うらきく」 | right page, fourth row, third column from the right: 八重うらきく |
+| `kaburo-yae-giku` name | 禿八重菊 (かぶろやえぎく) | Layered chrysanthemum with drooping petals |
+| `kaburo-yae-giku` construction | 中心を中央より上にとり、先で交わる二つの弧で花弁をとがらせます。下の花弁を長くとり、その間から見える二重目との境に細い白いすき間をあけます。 | Set the hub above the middle and draw pointed petals with two arcs meeting at each tip. Lengthen the lower petals and leave thin paper divisions where the second row shows between them. |
+| `kaburo-yae-giku` source, place | 左頁、三段目、右から二列目「かふろ八重きく」 | left page, third row, second column from the right: かふろ八重きく |
+| `mitsuba-ura-hon-giku` name | 三つ葉裏本菊 (みつばうらほんぎく) | Back-view chrysanthemum with three leaf sprays |
+| `mitsuba-ura-hon-giku` construction | 花弁の列の内側に幅の広い丸い中心を置きます。花の後ろに丸い切れ込みのある葉の集まりを三組置き、各組は中央の葉を長く、両側の葉を短くとります。 | Place a broad round centre inside the row of petals. Lay three sprays of scalloped leaves behind the flower, with a long middle leaf and two shorter side leaves on each spray. |
+| `mitsuba-ura-hon-giku` source, place | 右頁、三段目、右から四列目「三ッ葉うら本きく」 | right page, third row, fourth column from the right: 三ッ葉うら本きく |
+| `hatsuki-kiku-guruma` name | 葉付き菊車 (はつききくぐるま) | Chrysanthemum wheel with leaves |
+| `hatsuki-kiku-guruma` construction | 丸い中心のまわりに、丸い切れ込みのある葉を三枚、茎を三本、交互に並べます。各茎の先で、二つの弧でとがらせた花弁を扇形に開きます。 | Alternate three scalloped leaves with three stems around a round centre. At each stem tip fan out pointed petals made from two arcs each. |
+| `hatsuki-kiku-guruma` source, place | 左頁、三段目、右から一列目「葉つききく車」 | left page, third row, first column from the right: 葉つききく車 |
 | `mitsu-kiku-bishi` name | 三つ菊菱 (みつきくびし) | Three chrysanthemum lozenges |
 | `mitsu-kiku-bishi` construction | 菱形の菊を三つ、三角形を作るように組み合わせます。それぞれ丸い中心を先の丸い花びら十六枚で囲み、菱の長い軸に沿う花びらを最も長くします。 | Three flower lozenges fit together on a triangle. Each one has sixteen rounded petals, with a round centre and the longest petals on its broad axis. |
 | `mitsu-kiku-bishi` source, place | 左頁、四段目、右から三列目「三ッきくひし」 | left page, fourth row, third column from the right: 三ッきくひし |
+| `ouchi-kiku-guruma` name | 大内菊車 (おおうちきくぐるま) | Ōuchi chrysanthemum wheel |
+| `ouchi-kiku-guruma` construction | 丸い中心のまわりに、丸い切れ込みと葉脈のある葉を三枚、茎を三本、交互に並べます。各茎の先に、先を丸く収めた花弁の花を置きます。 | Around a round hub, alternate three scalloped, veined leaves with three stalks. Place a flower head with round-tipped petals at the end of each stalk. |
+| `ouchi-kiku-guruma` source, place | 右頁、二段目、右から二列目「大内きく車」 | right page, second row, second column from the right: 大内きく車 |
+| `maru-ni-futatsu-wari-kiku` name | 丸に二つ割り菊 (まるにふたつわりぎく) | Two half chrysanthemums in a circle |
+| `maru-ni-futatsu-wari-kiku` construction | 花弁が九枚の半菊を平行な水平線に一つずつ置き、上の花を下の花より右に寄せます。花弁の先は両側に接する円で丸く収め、二つの花を輪に収めます。 | Set two nine-petal half chrysanthemums on parallel horizontal lines, with the upper flower to the right of the lower one. Round each petal end with a circle tangent to its sides, and enclose both flowers in the measured band of the enclosing ring. |
+| `maru-ni-futatsu-wari-kiku` source, place | 右頁、二段目、右から三列目「丸ニ二ッワリきく」 | right page, second row, third column from the right: 丸ニ二ッワリきく |
 | `kiku-ichi` name | 菊一 (きくいち) | Chrysanthemum and bar |
 | `kiku-ichi` construction | 先の丸い花びら九枚で菊の上半分を作ります。その下に、両端が少し広がり、角に小さな弧のある横一文字を置きます。 | Nine rounded petals form the top half of a chrysanthemum. Below is a horizontal brushstroke with slightly flared ends and small corner arcs. |
 | `kiku-ichi` source, place | 左頁、二段目、右から三列目「きく一」 | left page, second row, third column from the right: きく一 |
@@ -761,17 +803,35 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `gosan-no-kiri` source, place | 左頁、三段目、右から四列目（いちばん左）「丸に五三きり」（輪は除く） | left page, third row, the leftmost cell: 丸に五三きり, its ring left out |
 | `gosan-no-kiri` family | 豊臣 (とよとみ) | Toyotomi |
 | `gosan-no-kiri` family | 足利 (あしかが) | Ashikaga (granted) |
+| `agemaki-kiri` name | 総角桐 (あげまきぎり) | Paulownia cord knot |
+| `agemaki-kiri` construction | 結び目から紐を左右と下に輪にして広げます。斜めの茎についた小さな花二つの間に、もう一つの輪を立てます。 | A cord loops to each side and hangs below the knot. Another loop rises between two small flowers on slanting stems. |
+| `agemaki-kiri` source, place | 左頁、二段目、右から一列目「あげまきぎり」 | left page, second row, first column from the right: あげまきぎり |
+| `chukage-kiri` name | 中陰桐 (ちゅうかげぎり) | Mid-shadow paulownia |
+| `chukage-kiri` construction | 白く抜いた葉を三枚広げ、その上に花穂を三本立てます。葉の縁を丸く刻み、三枚の葉が集まるところに丸い節を置きます。 | Three flower spikes rise above three hollow leaves. The leaf edges are scalloped, with a round joint where all three leaves meet. |
+| `chukage-kiri` source, place | 右頁、二段目、右から四列目「中かげ桐」 | right page, second row, fourth column from the right: 中かげ桐 |
+| `chukage-oni-kiri` name | 中陰鬼桐 (ちゅうかげおにきり) | Mid-shadow serrated paulownia |
+| `chukage-oni-kiri` construction | 鋭く刻んだ葉を三枚、節のまわりに広げます。それぞれの葉の内側をとがった形に白く抜きます。葉の上では、三本の花穂に立ち上がる茎を通します。 | Three toothed leaves surround the joint. Each has a large hollow interior with a jagged edge. Above the leaves, upright stems divide the three jagged spikes. |
+| `chukage-oni-kiri` source, place | 右頁、四段目、右から一列目「中陰おに桐」 | right page, fourth row, first column from the right: 中陰おに桐 |
 | `goshichi-no-kiri` name | 五七桐 (ごしちのきり) | Paulownia, seven-five-seven |
 | `goshichi-no-kiri` construction | 五三桐と同じ構図で、花を小さくして数を増やし、中央の花穂に七つ、左右の花穂に五つずつつけます。いちばん上の花の下に、中央は三対、左右は二対の花が並びます。花穂は五三桐より少し高くなります。左半分を先に作図し、右半分は左右反転させて、その場で作図します。 | The same plan as the five-three paulownia with more and smaller florets: seven on the middle spike and five on each of the others. Below the top floret the middle spike has three pairs and each side spike two. The spikes stand a little taller than the five-three paulownia's. The left half is struck first and the right half is struck in place as its mirror. |
 | `goshichi-no-kiri` source, place | 右頁、一段目、右から四列目（いちばん左）「五七きり」 | right page, first row, the leftmost cell: 五七きり |
 | `goshichi-no-kiri` family | 日本政府 (にほんせいふ) | The Government of Japan |
 | `goshichi-no-kiri` family | 豊臣 (とよとみ) | Toyotomi |
+| `goshichi-oni-kiri` name | 五七鬼桐 (ごしちおにきり) | Serrated paulownia, five-seven-five |
+| `goshichi-oni-kiri` construction | 鋭く刻んだ葉を三枚広げ、その上に先のとがった花穂を三本立てます。中央の花穂を高くして段を増やし、葉には細い弧の葉脈を入れます。 | Three sharp-toothed leaves spread below three jagged flower spikes. The centre spike is taller and more deeply divided, and the leaves have fine bowed veins. |
+| `goshichi-oni-kiri` source, place | 左頁、二段目、右から三列目「五七おに桐」 | left page, second row, third column from the right: 五七おに桐 |
+| `hana-kiri` name | 花桐 (はなぎり) | Star-flowered paulownia |
+| `hana-kiri` construction | 先のとがった葉を丸い節の下に三枚広げ、上には花穂を三本立てます。星形の花を中央に五つ、左右に三つずつ置きます。 | Three pointed leaves meet at a round joint and spread below three stalks. The flowers are small stars, with five in the middle and three on each side. |
+| `hana-kiri` source, place | 右頁、二段目、右から一列目「花きり」 | right page, second row, first column from the right: 花きり |
 | `kiri-cho` name | 桐蝶 (きりちょう) | Paulownia butterfly |
 | `kiri-cho` construction | 白抜きの葉を三枚、蝶の翅のように広げます。丸い節の上から先を巻いた触角を左右に伸ばし、その間に三つに分かれた花を一つ立てます。 | The three hollow leaves spread like wings. Two curly feelers spread above the round join, with one three-lobed flower between them. |
 | `kiri-cho` source, place | 右頁、一段目、右から一列目「きりてふ」 | right page, first row, first column from the right: きりてふ |
 | `korin-kiri` name | 光琳桐 (こうりんぎり) | Korin paulownia |
 | `korin-kiri` construction | 小さな丸い節を中心に、なめらかな葉を三枚広げ、一枚ずつ内側を白く抜きます。その上に花穂を三本立て、中央に五つ、左右に三つずつ丸いつぼみをつけます。 | Three smooth wings curve around a small round joint, with a white opening inside each. Above them stand three branches with five round buds in the middle and three on each side. |
 | `korin-kiri` source, place | 左頁、四段目、右から二列目「こうりんきり」 | left page, fourth row, second column from the right: こうりんきり |
+| `maru-ni-chukage-kiri` name | 丸に中陰桐 (まるにちゅうかげぎり) | Mid-shadow paulownia in a circle |
+| `maru-ni-chukage-kiri` construction | 白く抜いた葉を三枚、小さな節のまわりに広げます。節のわきに短いすき間を置き、その上に花穂を三本立てます。全体を丸い輪に収めます。 | Three hollow scalloped leaves spread around a small joint. Short channels sit beside the joint and three flower spikes rise above it. A round frame encloses the plant. |
+| `maru-ni-chukage-kiri` source, place | 右頁、三段目、右から一列目「丸ニ中かげきり」 | right page, third row, first column from the right: 丸ニ中かげきり |
 | `oribe-kiri` name | 織部桐 (おりべぎり) | Oribe paulownia |
 | `oribe-kiri` construction | 葉脈を太く抜いた葉を三枚広げ、その上に丸い裂片をもつ花穂を三本立てます。中央には花を七つ、左右には五つずつ置きます。 | Three heavily veined leaves spread under three spikes of round-lobed flowers. The middle spike has seven flowers and each side has five. |
 | `oribe-kiri` source, place | 左頁、三段目、右から二列目「織部きり」 | left page, third row, second column from the right: 織部きり |
@@ -781,6 +841,12 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-gosan-no-kiri` name | 丸に五三桐 (まるにごさんのきり) | Paulownia in a circle |
 | `maru-ni-gosan-no-kiri` construction | 五三桐を縮めて、直径の約10分の1の太さの輪の中に、狭く均一な隙間を残して収めます。 | The five-three paulownia scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it. |
 | `maru-ni-gosan-no-kiri` source, place | 左頁、三段目、右から四列目（いちばん左）「丸に五三きり」（輪は除く） | left page, third row, the leftmost cell: 丸に五三きり, its ring left out |
+| `kiri-bishi` name | 桐菱 (きりびし) | Paulownia lozenge |
+| `kiri-bishi` construction | 葉脈のある葉を左右に広げ、三枚目を下に向けます。葉の付け根の後ろに幅広い花の房を三つ立て、菱の上辺をつくります。 | Spread two veined leaves to the sides and point the third down. Three broad clusters of flowers rise behind the joint and form the upper sides of a lozenge. |
+| `kiri-bishi` source, place | 左頁、四段目、右から三列目「桐びし」 | left page, fourth row, third column from the right: 桐びし |
+| `mukai-kiri-bishi` name | 向かい桐菱 (むかいきりびし) | Facing paulownias in a lozenge |
+| `mukai-kiri-bishi` construction | 桐の房を二つ、互いに向けます。広げた葉で菱の長い辺をつくり、中心のすき間に小さな花を向かい合わせます。 | Two paulownia sprays turn towards each other. Their leaves define the long sides of a lozenge and a pair of small flowers faces across its centre. |
+| `mukai-kiri-bishi` source, place | 右頁、四段目、右から四列目「向ひ桐びし」 | right page, fourth row, fourth column from the right: 向ひ桐びし |
 | `kiri-guruma` name | 桐車 (きりぐるま) | Serrated paulownia wheel |
 | `kiri-guruma` construction | 刻みと葉脈のある葉三枚と花穂三本を、丸い軸のまわりに交互に置きます。花穂の先にはとがったつぼみをつけます。 | Three toothed and veined leaves alternate with three sprigs around a round hub. The sprigs end in pointed buds. |
 | `kiri-guruma` source, place | 左頁、四段目、右から一列目「きり車」 | left page, fourth row, first column from the right: きり車 |
@@ -793,6 +859,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hana-kiri-guruma` name | 花桐車 (はなきりぐるま) | Paulownia flower wheel |
 | `hana-kiri-guruma` construction | 葉脈のある葉を六枚、小さな丸い軸のまわりに回して置きます。細長い葉の先を外へ向け、葉脈は丸く刻んだ縁の手前で止めます。 | Six veined leaves turn around a small circular hub. The narrow lobes point outward and the white veins stop before the scalloped edges. |
 | `hana-kiri-guruma` source, place | 左頁、三段目、右から一列目「花きりぐるま」 | left page, third row, first column from the right: 花きりぐるま |
+| `kokumochi-gosan-no-kiri` name | 石持ち五三桐 (こくもちごさんのきり) | Five-three-five paulownia on a black disc |
+| `kokumochi-gosan-no-kiri` construction | 黒い円から五三桐を白く抜きます。花の茎と丸く刻んだ葉を白くし、葉脈を黒く残します。 | The five-three-five paulownia opens in a solid disc. The flower stalks and scalloped leaves are cut out in white, leaving the veins dark. |
+| `kokumochi-gosan-no-kiri` source, place | 左頁、二段目、右から二列目「こくもち五三きり」 | left page, second row, second column from the right: こくもち五三きり |
 | `mitsuwari-kuchinashi` name | 三つ割り梔子 (みつわりくちなし) | Three-part gardenia |
 | `mitsuwari-kuchinashi` construction | 丸の中を三つの曲がった菱で分け、縁の三か所を白く抜きます。 | Three curved diamonds divide the roundel and three small cuts open at its rim. |
 | `mitsuwari-kuchinashi` source, place | 左頁、二段目、右から四列目「三ッ割くちなし」 | left page, second row, fourth column from the right: 三ッ割くちなし |
@@ -828,15 +897,24 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `edo-sakura` name | 江戸桜 (えどざくら) | Edo cherry blossom |
 | `edo-sakura` construction | 幅広い花びら五枚が中心を囲みます。花びらが出会うところに円弧の小さな輪を置きます。雄しべのうち三本の先は丸く、二本の先は葉形です。 | Five broad petals enclose the heart. Small arc loops mark the points where the petals meet. Three stamens have round tips and two have leaf-shaped tips. |
 | `edo-sakura` source, place | 右頁、四段目、右から一列目「江戸さくら」 | right page, fourth row, first column from the right: 江戸さくら |
+| `hashiki-sakura` name | 葉敷き桜 (はしきざくら) | Cherry blossom with leaves beneath |
+| `hashiki-sakura` construction | 丸い花びら五枚の間から、とがった葉が五枚見えます。葉にはまっすぐな白い葉脈を、花びらには先のとがった白い雄しべを置きます。 | Five pointed leaves show between the five rounded petals. Each leaf has a straight white midrib, and each petal a pointed white stamen. |
+| `hashiki-sakura` source, place | 右頁、三段目、右から四列目「葉しきさくら」 | right page, third row, fourth column from the right: 葉しきさくら |
 | `kasane-sakura` name | 重ね桜 (かさねざくら) | Layered cherry blossom |
 | `kasane-sakura` construction | 五枚ずつの花びらを三重に重ね、その間に細い空きを残します。 | Three five-petalled outlines sit one inside another, with fine gaps between them. |
 | `kasane-sakura` source, place | 右頁、一段目、右から四列目「かさねさくら」 | right page, first row, fourth column from the right: かさねさくら |
 | `sakura` name | 桜 (さくら) | Cherry blossom |
 | `sakura` construction | 先の割れた幅広い花びら五枚を、丸い中心のまわりに並べます。花びらの上に先のとがった短い雄しべを一本ずつ置きます。 | Five broad, notched petals enclose a round centre. A short pointed stamen stands on each petal. |
 | `sakura` source, place | 右頁、一段目、右から三列目「さくら」 | right page, first row, third column from the right: さくら |
+| `sakurai-sakura` name | 桜井桜 (さくらいざくら) | Sakurai cherry blossom |
+| `sakurai-sakura` construction | 先が鋭く割れた細長い花びらを、丸い中心から五枚開きます。各花びらの内側で、二本の曲がった筋と短い直線の葉脈が白く合流します。 | Five narrow, sharply notched petals open from a circular centre. Inside each, two curved seams meet a short straight midrib in white. |
+| `sakurai-sakura` source, place | 左頁、一段目、右から一列目「櫻井さくら」 | left page, first row, first column from the right: 櫻井さくら |
 | `yae-sakura` name | 八重桜 (やえざくら) | Double cherry blossom |
 | `yae-sakura` construction | 先のとがった雄しべを持つ五枚の花びらを、奥の五枚に重ねます。手前の先が割れた花びらの間から、奥の花びらが見えます。 | Five front petals with pointed stamens cover a second row of five petals. The rear petals show between the notched front ones. |
 | `yae-sakura` source, place | 右頁、四段目、右から三列目「八重ざくら」 | right page, fourth row, third column from the right: 八重ざくら |
+| `mitsu-wari-yamazakura` name | 三つ割り山桜 (みつわりやまざくら) | Three split mountain cherry blossoms |
+| `mitsu-wari-yamazakura` construction | 外縁から内側に向けて、三つの山桜を塗りつぶします。各花の丸い中心から白い筋を十三本広げます。 | Three filled mountain cherry blossoms open inwards from the rim. Thirteen white rays spread from the rounded heart of each blossom. |
+| `mitsu-wari-yamazakura` source, place | 右頁、二段目、右から二列目「三ッワリ山ざくら」 | right page, second row, second column from the right: 三ッワリ山ざくら |
 | `maru-ni-yamazakura` name | 丸に山桜 (まるにやまざくら) | Mountain cherry in a circle |
 | `maru-ni-yamazakura` construction | 直径の約10分の1の太さの輪の中に山桜を収めます。 | The mountain cherry inside a ring about a tenth of the diameter thick. |
 | `chiri-sakura` name | 散り桜 (ちりざくら) | Scattered cherry blossoms |
@@ -851,6 +929,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `sanmai-kuma-zasa` name | 三枚熊笹 (さんまいくまざさ) | Three bear bamboo-grass leaves |
 | `sanmai-kuma-zasa` construction | 幅広く先のとがった三枚の熊笹を一つの節から下向きに開きます。左右の短い葉を後ろに置き、上に枝先を三つ出します。 | Three broad pointed blades fan down from a single joint, above two shorter shoulder blades and below three projecting prongs. |
 | `sanmai-kuma-zasa` source, place | 右頁、一段目、右から二列目「三まいくまささ」 | right page, first row, second column from the right: 三まいくまささ |
+| `sasa-guruma` name | 笹車 (ささぐるま) | Bamboo-grass wheel |
+| `sasa-guruma` construction | 白い葉脈を抜いた五枚のとがった笹の葉と、先の分かれた五本の枝を、丸い軸のまわりに交互に置きます。 | Five pointed leaves with white midribs alternate with five forked twigs round a small hub. |
+| `sasa-guruma` source, place | 右頁、二段目、右から一列目「笹くるま」 | right page, second row, first column from the right: 笹くるま |
 | `itowa-rokumai-zasa` name | 糸輪六枚笹 (いとわろくまいざさ) | Six bamboo-grass leaves in a thread ring |
 | `itowa-rokumai-zasa` construction | 葉脈のある幅広い笹の葉を二枚、縦軸に沿って外へ向けます。斜めの四枚は細い輪の左右へ向けます。 | Two broad veined leaves face out along the upright axis. Four slanting leaves turn toward the left and right sides of a fine ring. |
 | `itowa-rokumai-zasa` source, place | 右頁、三段目、右から一列目「糸ワ六枚ささ」 | right page, third row, first column from the right: 糸ワ六枚ささ |
@@ -860,9 +941,24 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-kumai-zasa` name | 丸に九枚笹 (まるにくまいざさ) | Nine bamboo-grass leaves in a circle |
 | `maru-ni-kumai-zasa` construction | 直径の約10分の1の太さの輪の内側に、九枚笹を収め、葉の先を輪から細い白線一本分だけ離します。 | The nine bamboo-grass leaves inside a ring about a tenth of the diameter thick, their tips a narrow white line from it. |
 | `maru-ni-kumai-zasa` source, place | 左頁、四段目、右から四列目（いちばん左）「丸に九枚笹」 | left page, fourth row, fourth column counted from the right (the leftmost): 丸に九枚笹 |
+| `yukimochi-kuma-zasa` name | 雪持ち熊笹 (ゆきもちくまざさ) | Snow-laden bear bamboo grass |
+| `yukimochi-kuma-zasa` construction | 葉脈を抜いた幅広い葉の房に、丸く刻んだ雪を載せます。下へ数本の平行な茎を出します。 | A scalloped snow cap rests above a broad fan of ribbed leaves. Several parallel stalks extend below it. |
+| `yukimochi-kuma-zasa` source, place | 右頁、一段目、右から一列目「ゆきもちくまささ」 | right page, first row, first column from the right: ゆきもちくまささ |
+| `yukimochi-ne-zasa` name | 雪持ち根笹 (ゆきもちねざさ) | Snow-laden root bamboo grass |
+| `yukimochi-ne-zasa` construction | 丸い刻みのある雪を、斜めに長く伸びる笹の葉の後ろに置きます。下には細い茎を出します。 | A scalloped snow cap rises behind long diagonal leaves. Narrow exposed stalks extend below them. |
+| `yukimochi-ne-zasa` source, place | 右頁、四段目、右から一列目「ゆきもち根さゝ」 | right page, fourth row, first column from the right: ゆきもち根さゝ |
+| `musubi-sasa` name | 結び笹 (むすびささ) | Tied bamboo-grass leaves |
+| `musubi-sasa` construction | 葉脈のある幅広い葉二枚を縦軸の中央で合わせます。細い葉四枚は、外縁が丸く回る左右の点に二枚ずつ合わせます。 | Two broad veined leaves meet along the upright axis. Four narrow leaves meet in pairs at the sides where the outline turns around the motif. |
+| `musubi-sasa` source, place | 左頁、四段目、右から三列目「むすびささ」 | left page, fourth row, third column from the right: むすびささ |
+| `sasa-bishi` name | 笹菱 (ささびし) | Bamboo-grass lozenge |
+| `sasa-bishi` construction | 菱形の縦軸に、中央を割った幅広い笹の葉を二枚立てます。細い葉と弧の縁を四隅に向けます。 | Two broad split leaves stand on the vertical axis of a lozenge. Narrow leaves and curved edge strips point into the four corners. |
+| `sasa-bishi` source, place | 左頁、三段目、右から四列目「さゝひし」 | left page, third row, fourth column from the right: さゝひし |
 | `maru-ni-kumai-zasa-kuzushi` name | 丸に九枚笹崩し (まるにくまいざさくずし) | Stylized nine bamboo-grass leaves in a ring |
 | `maru-ni-kumai-zasa-kuzushi` construction | 葉脈のある三枚の主葉と六枚の細い笹の葉を輪の中に置き、中央の広い葉の間に小さな空きを残します。 | Three veined leaves and their six narrow companions stand in a ring, with a small open space between the broad leaves. |
 | `maru-ni-kumai-zasa-kuzushi` source, place | 左頁、三段目、右から三列目「丸ニ九まいさゝくづし」 | left page, third row, third column from the right: 丸ニ九まいさゝくづし |
+| `rokkaku-kumai-zasa` name | 六角九枚笹 (ろっかくくまいざさ) | Nine bamboo-grass leaves in a hexagon |
+| `rokkaku-kumai-zasa` construction | 細い葉脈のある笹の葉を、六角形の一つおきの角に三枚向けます。六枚の曲がった葉を辺に沿わせます。 | Three narrow veined leaves radiate to alternate corners of a hexagon. Six curved leaves follow the sides. |
+| `rokkaku-kumai-zasa` source, place | 右頁、二段目、右から二列目「六角九枚ささ」 | right page, second row, second column from the right: 六角九枚ささ |
 | `maru-ni-ippon-sugi` name | 丸に一本杉 (まるにいっぽんすぎ) | One cedar in a circle |
 | `maru-ni-ippon-sugi` construction | 輪を打ち、中心線に幹を引きます。樹冠を左右反転した弧で塗り、斜め下へ伸びる枝の切れ込みを白く残します。 | Strike the ring and rule the trunk on its centre line. Fill the crown in mirrored arcs and leave the descending branch cuts white. |
 | `maru-ni-ippon-sugi` source, place | 左頁、一段目、右から一列目「丸ニ一本杉」（寸法を測り、コンパスと定規で描いたもの） | left page, row 1, first column from the right: 丸ニ一本杉 (measured, and drawn with compass and ruler) |
@@ -894,6 +990,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tachibana` construction | 丸い実の上部を蔕のまわりで房に分け、その上に尖った葉を一枚立て、左右に一枚ずつ、下にも二枚の葉と短い枝をつけます。左半分を紋帳から写し取り、中心線で左右対称に返します。 | A round fruit whose top is parted into segments round its calyx, a pointed leaf standing above it and a leaf to each side, two more leaves below, and a short stem. The left half is drawn from the book and mirrored about the axis. |
 | `tachibana` source, place | 左頁、三段目、右から三列目「たちばな」 | left page, third row, third column counted from the right: たちばな |
 | `tachibana` family | 橘 (たちばな) | Tachibana |
+| `kokumochi-tachibana` name | 石持ち橘 (こくもちたちばな) | Tachibana in a filled roundel |
+| `kokumochi-tachibana` construction | 黒い円から、折り目のある橘の実と、先をとがらせた葉五枚、先が分かれた短い茎を白く抜きます。葉脈と折り目を黒く残します。 | Cut a folded tachibana fruit, five pointed leaves and a short forked foot out of a black disc. The remaining veins and folds show in black. |
+| `kokumochi-tachibana` source, place | 右頁、二段目、右から四列目「石持橘」 | right page, second row, fourth column from the right: 石持橘 |
 | `korin-tachibana` name | 光琳橘 (こうりんたちばな) | Kōrin tachibana |
 | `korin-tachibana` construction | 幅広い実の後ろに三枚のとがった葉を立てます。左手前の葉が実の一部に重なり、下の二枚の葉の間から枝が斜めに下がります。 | Three pointed leaves rise behind a broad fruit. A forward leaf partly covers the fruit on the left, and the branch slants down between the two lower leaves. |
 | `korin-tachibana` source, place | 右頁、四段目、右から四列目「光林橘」 | right page, fourth row, fourth column from the right: 光林橘 |
@@ -921,6 +1020,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `futowa-ni-katamomi-cha-no-mi` name | 太輪に片もみ茶の実 (ふとわにかたもみちゃのみ) | Katamomi tea fruit in a thick ring |
 | `futowa-ni-katamomi-cha-no-mi` construction | 太輪に収めた丸い中心のまわりに、丸いふくらみを六つ置きます。ふくらみ二つの間を長く白く抜き、それぞれに折れた形の短い白い切り込みを二つずつ入れます。 | Six rounded lobes turn around a round centre inside a thick ring. Each pair opens into a long central cut and two shorter folded cuts. |
 | `futowa-ni-katamomi-cha-no-mi` source, place | 左頁、三段目、右から四列目「太ワニ片もみ茶の実」 | left page, third row, fourth column from the right: 太ワニ片もみ茶の実 |
+| `rokkaku-cha-no-mi` name | 六角茶の実 (ろっかくちゃのみ) | Hexagonal tea fruit |
+| `rokkaku-cha-no-mi` construction | 定規で引いた六角形から、幅広く曲がった葉が三枚内側へ伸びます。葉に白い葉脈を一本ずつ入れ、茎の集まる所に丸い実を三つ置きます。 | Three broad curved leaves sweep in from a ruled hexagon. Each has a white vein, and three round fruits sit where the stems meet. |
+| `rokkaku-cha-no-mi` source, place | 左頁、四段目、右から四列目「六角ちやの実」 | left page, fourth row, fourth column from the right: 六角ちやの実 |
 | `hitotsu-choji` name | 一つ丁子 (ひとつちょうじ) | One clove |
 | `hitotsu-choji` construction | しずくの形のつぼみです。丸い頭から、下のとがった先へ細くなります。頭の上に丸い花びらを三枚のせ、まん中の一枚をほかの二枚の上に重ねます。花びらには、頭の中心から花びらの中心へ向かう白いしべを一本ずつ入れます。つぼみは花びらの上に重ね、まわりに白い線を残します。つぼみの両わきは、頭のいちばん広いところに接する長い弧一本ずつです。まん中の花びら、右の花びら、つぼみを作図し、左の花びらはその場で作図します。 | A drop-shaped bud, a round head that narrows to a point at the foot, with three round petals standing on the head, the middle one over the other two. A white stamen lies along each petal, on the line from the head's centre through the petal's, and the bud lies over the petals with a white line round it. Each side of the bud is one long arc that touches the head at its widest. The middle petal, the right petal and the bud are built in full, then the left petal where it stands. |
 | `hitotsu-choji` source, place | 右頁、一段目、右から一列目「丸に一ッ丁子」の輪を除いたもの（寸法を測り、コンパスと定規で描いたもの） | right page, first row, first column counted from the right: 丸に一ッ丁子, without its ring (measured, and drawn with compass and ruler) |
@@ -951,9 +1053,27 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chuwa-ni-mutsu-choji` name | 中輪に六つ丁子 (ちゅうわにむつちょうじ) | Six cloves in a medium ring |
 | `chuwa-ni-mutsu-choji` construction | 中輪の内側に丁子を六つ均等に置きます。とがった根元は丸い節のまわりに集めます。 | Six cloves form an even rosette within a medium ring. All their pointed feet meet around the joint. |
 | `chuwa-ni-mutsu-choji` source, place | 右頁、四段目、右から四列目「中ワニ六ッ丁子」 | right page, fourth row, fourth column from the right: 中ワニ六ッ丁子 |
+| `chigai-choji` name | 違い丁子 (ちがいちょうじ) | Crossed cloves |
+| `chigai-choji` construction | 曲がった丁子のつぼみ二つを、とがった根元で交差させます。手前のつぼみに沿って白い線を残し、それぞれの上に丸い花びらを三枚開きます。 | Two bent clove buds cross at their pointed bases. A white seam follows the bud in front, and three round petals open above each bud. |
+| `chigai-choji` source, place | 右頁、三段目、右から一列目「ちがひ丁子」 | right page, third row, first column from the right: ちがひ丁子 |
+| `maru-ni-chigai-choji` name | 丸に違い丁子 (まるにちがいちょうじ) | Crossed cloves in a ring |
+| `maru-ni-chigai-choji` construction | 根元で交差する丁子二つを輪で囲みます。白いすき間で下の交差と二つの頭の間を見せます。 | A ring surrounds two cloves with crossing feet. The white seam keeps the lower crossing and the gap between the two heads visible. |
+| `maru-ni-chigai-choji` source, place | 右頁、四段目、右から一列目「丸ニちがひ丁子」 | right page, fourth row, first column from the right: 丸ニちがひ丁子 |
+| `choji-tsuru-bishi` name | 丁子蔓菱 (ちょうじつるびし) | Clove and vine lozenge |
+| `choji-tsuru-bishi` construction | 外向きの丁子二つを、曲がった蔓の組の間に置きます。蔓は菱の左右の先で細くなり、一本ずつ先のとがった白いすき間を残します。 | Two outward-facing cloves lie between bowed vine pairs. The vines taper to the side points of the lozenge, leaving a pointed white opening in each. |
+| `choji-tsuru-bishi` source, place | 左頁、一段目、右から二列目「丁子つるびし」 | left page, first row, second column from the right: 丁子つるびし |
+| `itowa-ni-choji-guruma` name | 糸輪に丁子車 (いとわにちょうじぐるま) | Clove wheel in a thread ring |
+| `itowa-ni-choji-guruma` construction | 丸い節から大きな丁子三つを下へ開きます。節と両脇の丁子から小さなつぼみを三つ立て、糸輪の内側に収めます。 | Three large cloves fan downward from a round joint. Three smaller buds rise from the joint and the two side cloves inside a thread ring. |
+| `itowa-ni-choji-guruma` source, place | 右頁、一段目、右から二列目「糸ワニ丁子くるま」 | right page, first row, second column from the right: 糸ワニ丁子くるま |
+| `hidari-hitotsu-choji-tomoe` name | 左一つ丁子巴 (ひだりひとつちょうじともえ) | Left single clove comma |
+| `hidari-hitotsu-choji-tomoe` construction | 左へ回る巴が丸い丁子の花びら三枚を巻きます。花びらと巴の間の両側に、白いすき間を残します。 | A left-turning comma wraps around three rounded clove petals. A white seam separates the petals from both sides of the horn. |
+| `hidari-hitotsu-choji-tomoe` source, place | 右頁、二段目、右から一列目「左り一ッ丁子ともへ」 | right page, second row, first column from the right: 左り一ッ丁子ともへ |
 | `ken-ni-mitsu-choji` name | 剣に三つ丁子 (けんにみつちょうじ) | Three cloves and swords |
 | `ken-ni-mitsu-choji` construction | 丁子三つと先の広がった剣三本を、小さな節のまわりに交互に置きます。 | Three cloves and three flared blades alternate round a small joint. |
 | `ken-ni-mitsu-choji` source, place | 右頁、一段目、右から三列目「釼ニ三ッ丁子」 | right page, first row, third column from the right: 釼ニ三ッ丁子 |
+| `migi-mitsu-choji-tomoe` name | 右三つ丁子巴 (みぎみつちょうじともえ) | Right trio of clove commas |
+| `migi-mitsu-choji-tomoe` construction | 右へ回る三つの巴で丁子の花を三組囲み、中央では花びらの間に白いすき間を残します。 | Three right-turning commas enclose three clove flower groups, with white seams separating the petals at the centre. |
+| `migi-mitsu-choji-tomoe` source, place | 右頁、四段目、右から二列目「右三ッ丁子ともへ」 | right page, fourth row, second column from the right: 右三ッ丁子ともへ |
 | `tsuta` name | 蔦 (つた) | Ivy |
 | `tsuta` construction | 小さな輪のまわりに、縁が波打つ丸い裂片を五つ置きます。いちばん大きい裂片を下に向け、左右に一つずつ、上に二つ並べ、上の二つの間は白い線で分けます。裂片はどれも、丸い本体の円と、縁に並べた小さな円でできています。下の裂片は左右の裂片の上に、左右の裂片は上の二つの上に重なり、境目に白い線を残します。白い葉脈は、輪から、そしてまっすぐな中央の葉脈の両側から伸び、本体の円の上で終わります。右半分、下の裂片の順に作図し、左半分はその場で作図します。 | Five round lobes with scalloped edges about a small ring: the largest points down, one reaches out to each side, and two stand above with a white line between them. Each lobe is a round body with smaller circles on grid points along its edge. The lower lobe lies over the side lobes and they over the upper two, with a white line round each. White veins run from the ring and beside each straight middle vein, and end on the lobe's round body. The right half is built in full, then the lower lobe, then the left half where it stands. |
 | `tsuta` source, place | 右頁、四段目、右から四列目「つた」（寸法を測り、コンパスと定規で描いたもの） | right page, fourth row, fourth column counted from the right: つた (measured, and drawn with compass and ruler) |
@@ -1028,6 +1148,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hana-fuji` name | 花藤 (はなふじ) | Wisteria flower |
 | `hana-fuji` construction | 二つの垂れた花房の間に、幅広い心形の花を置きます。花の肩の上から、二枚の幅広い葉が外へ曲がります。 | A broad heart-shaped flower rises between two hanging sprays. Two wide leaves curve out above its shoulders. |
 | `hana-fuji` source, place | 右頁、二段目、右から三列目「花ふぢ」 | right page, second row, third column from the right: 花ふぢ |
+| `shibata-fuji` name | 柴田藤 (しばたふじ) | Shibata wisteria |
+| `shibata-fuji` construction | 丸みのある葉から二つの藤の花房が垂れます。萼の下には、中央がくびれ、両端が丸く広がる棒を置きます。 | Two wisteria sprays hang from rounded leaves. Below the calyx, a narrow-waisted bar flares to rounded ends. |
+| `shibata-fuji` source, place | 右頁、二段目、右から二列目「柴田ふぢ」 | right page, second row, second column from the right: 柴田ふぢ |
 | `maru-ni-sagari-fuji` name | 丸に下がり藤 (まるにさがりふじ) | Hanging wisteria in a circle |
 | `maru-ni-sagari-fuji` construction | 下がり藤を縮めて、直径の約10分の1の太さの輪の中に、狭く均一な隙間を残して収めます。 | The hanging wisteria scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it. |
 | `maru-ni-sagari-fuji` source, place | 右頁、四段目、右から二列目「下り藤」 | right page, fourth row, second column counted from the right: 下り藤 |
@@ -1074,24 +1197,42 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-matsuba` name | 三つ松葉 (みつまつば) | Three curved pine needles |
 | `mitsu-matsuba` construction | 付け根が広がった、長く曲がる松葉を三本、同じ中心のまわりに回します。 | Three long curved needles with flared ends turn about the same centre. |
 | `mitsu-matsuba` source, place | 右頁、一段目、右から二列目「三ッまつば」 | right page, first row, second column from the right: 三ッまつば |
+| `mitsu-matsuba-matsukasa` name | 三つ松葉松笠 (みつまつばまつかさ) | Three pine needles and cones |
+| `mitsu-matsuba-matsukasa` construction | うろこのある松笠三つを小さな節でつなぎます。曲がった松葉を二本ずつまわりに回し、円周につなぎます。 | Three scaled pine cones share a small joint. Pairs of curved needles turn around them and meet the circular boundary. |
+| `mitsu-matsuba-matsukasa` source, place | 右頁、四段目、右から一列目「三ッ松葉まつかさ」 | right page, fourth row, first column from the right: 三ッ松葉まつかさ |
+| `mitsu-wari-kuro-matsu` name | 三つ割り黒松 (みつわりくろまつ) | Three divided black pines |
+| `mitsu-wari-kuro-matsu` construction | 密に並ぶまっすぐな松葉の扇を三つ、丸い場に広げます。扇ごとの根元に白い小さな節を三つ残します。 | Three dense fans of straight pine needles cover the round field. Three small white joints stand at the base of each fan. |
+| `mitsu-wari-kuro-matsu` source, place | 左頁、三段目、右から四列目「三ッワリくろまつ」 | left page, third row, fourth column from the right: 三ッワリくろまつ |
 | `rokkaku-matsuba` name | 六角松葉 (ろっかくまつば) | Hexagonal pine needles |
 | `rokkaku-matsuba` construction | 浅く内側へ曲がる六本の弧で細い六角形を作り、一つおきの角に松葉の広がった付け根を置きます。 | Six shallow inward arcs make a thin six-sided outline. A flared pine-needle foot stands at every other corner. |
 | `rokkaku-matsuba` source, place | 右頁、三段目、右から三列目「六角まつば」 | right page, third row, third column from the right: 六角まつば |
 | `tsunagi-matsuba` name | 繋ぎ松葉 (つなぎまつば) | Linked pine needles |
 | `tsunagi-matsuba` construction | 開いたまん中の外側で、松葉の曲がった付け根三つと葉形の輪三つを、細い曲線で交互につなぎます。 | A thin curved outline joins three hooked feet and three almond-shaped loops around an open centre. |
 | `tsunagi-matsuba` source, place | 右頁、四段目、右から三列目「つなぎまつば」 | right page, fourth row, third column from the right: つなぎまつば |
+| `yotsu-wari-matsu` name | 四つ割り松 (よつわりまつ) | Four divided pine sections |
+| `yotsu-wari-matsu` construction | 定規で引いた松葉の列を十字のまわりに四つ置き、円形にまとめます。軸の端ごとに先の曲がった付け根を置きます。 | Four banks of ruled pine needles fill a circular layout around a cross. A small hooked foot stands at the end of each axis. |
+| `yotsu-wari-matsu` source, place | 左頁、四段目、右から三列目「四ッワリまつ」 | left page, fourth row, third column from the right: 四ッワリまつ |
 | `itsutsu-matsuba` name | 五つ松葉 (いつつまつば) | Five pine needles |
 | `itsutsu-matsuba` construction | 弧で結んだ星の先に曲がった松葉の付け根を五つ置きます。まん中に小さな空きを五つ開け、花の形にします。 | Five hooked pine-needle feet stand at the points of a curved star. Five small openings form a flower in its centre. |
 | `itsutsu-matsuba` source, place | 右頁、一段目、右から四列目「五ッまつ葉」 | right page, first row, fourth column from the right: 五ッまつ葉 |
 | `kuro-matsu` name | 黒松 (くろまつ) | Black pine |
 | `kuro-matsu` construction | 丸い刻みのある松の冠と弧の枝を、まっすぐ並ぶ幹の上に置きます。 | A scalloped pine canopy and curved branch stand above a row of straight trunks. |
 | `kuro-matsu` source, place | 左頁、一段目、右から二列目「くろ松」 | left page, first row, second column from the right: くろ松 |
+| `maru-ni-hitotsu-matsuba` name | 丸に一つ松葉 (まるにひとつまつば) | Single pine needle in a ring |
+| `maru-ni-hitotsu-matsuba` construction | 折った松葉が水平の軸を横切り、右下の輪まで続きます。左には広がった付け根を置きます。 | A folded pine needle crosses a level shaft and continues to the lower-right ring. A flared foot sits at the left. |
+| `maru-ni-hitotsu-matsuba` source, place | 右頁、四段目、右から二列目「丸ニ一ッまつ葉」 | right page, fourth row, second column from the right: 丸ニ一ッまつ葉 |
 | `matsuba-bishi` name | 松葉菱 (まつばびし) | Pine-needle lozenge |
 | `matsuba-bishi` construction | 向かい合う二対の松葉を、横に広い菱形の上下で交差させます。 | Two opposed needle pairs cross above and below the middle of a broad leaf-shaped lozenge. |
 | `matsuba-bishi` source, place | 右頁、三段目、右から四列目「松葉ひし」 | right page, third row, fourth column from the right: 松葉ひし |
 | `ori-matsuba-bishi` name | 折り松葉菱 (おりまつばびし) | Folded pine-needle lozenge |
 | `ori-matsuba-bishi` construction | 向かい合う二本の松葉の先を、定規で引いた横長の菱形のまん中で合わせます。横の軸に細い空きを残します。 | Two opposite pine-needle ends meet along the centre of a long ruled lozenge. A narrow division follows the horizontal axis. |
 | `ori-matsuba-bishi` source, place | 右頁、一段目、右から三列目「をり松葉びし」 | right page, first row, third column from the right: をり松葉びし |
+| `hosowa-mitsu-matsu` name | 細輪三つ松 (ほそわみつまつ) | Three pines in a fine ring |
+| `hosowa-mitsu-matsu` construction | 細い輪の内側に、松の冠を三つ内向きに並べます。幹は輪へ向け、幅広い冠を中央で近づけます。 | Three pine crowns turn inward inside a fine ring. The trunks face the ring and the broad crowns nearly meet at the centre. |
+| `hosowa-mitsu-matsu` source, place | 左頁、四段目、右から四列目「細ワ三ッ松」 | left page, fourth row, fourth column from the right: 細ワ三ッ松 |
+| `chuwa-itsutsu-matsu` name | 中輪五つ松 (ちゅうわいつつまつ) | Five pines in a medium ring |
+| `chuwa-itsutsu-matsu` construction | 中輪の内側を松の冠五つで満たします。裾の広がった幹を一つの丸い節のまわりに寄せ、木の間に細いすき間を残します。 | Five pine crowns fill a medium ring. Their flared trunks meet around a single round joint, with narrow openings between the trees. |
+| `chuwa-itsutsu-matsu` source, place | 左頁、二段目、右から三列目「中ワ五ッまつ」 | left page, second row, third column from the right: 中ワ五ッまつ |
 | `daki-myoga` name | 抱き茗荷 (だきみょうが) | Embracing myoga |
 | `daki-myoga` construction | 二つのつぼみを向かい合わせに置きます。二つの背中は一つの円になり、間の白いすき間は、下の方でしずく形に広がります。つぼみの下の端は丸いこぶです。つぼみのうろこは、内側に三枚、背中に沿って四枚で、間を白い線で分け、どのうろこにも白い線でレンズ形を一つ描きます。上には丸い花びら四枚の花を置きます。右のつぼみを作図し、左のつぼみはその場で作図します。 | Two buds stand face to face, their backs one circle, with a white slit between them that opens into a drop; each ends in a round foot. A bud is three inner scales and four outer ones along its back, a white line between any two and a white lens outline on each, with a flower of four round petals on top. The right bud is built in full, then the left where it stands. |
 | `daki-myoga` source, place | 右頁、四段目の三列目「だきめうが」（寸法を測り、コンパスと定規で描いたもの） | right page, fourth row, third column: だきめうが (measured, and drawn with compass and ruler) |
@@ -1194,6 +1335,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-kumiawase-itayagai` name | 三つ組合せ板屋貝 (みつくみあわせいたやがい) | Three scallop shells joined together |
 | `mitsu-kumiawase-itayagai` construction | 板屋貝を三つ、蝶番から中心へ向けて広げます。端の筋を長くし、貝の間に三角形の空きを残します。 | Three scallop shells open from their hinges towards the centre. The outer ribs are longer, leaving a three-sided opening between the shells. |
 | `mitsu-kumiawase-itayagai` source, place | 右頁、三段目、右から一列目「三ッ組合いたや貝」 | right page, third row, first column from the right: 三ッ組合いたや貝 |
+| `kabuto-gai` name | 兜貝 (かぶとがい) | Helmet shell |
+| `kabuto-gai` construction | なめらかな貝と筋のある貝を七枚ずつ交互に置き、高い位置の蝶番から広げます。手前の貝を奥の貝に重ね、細い白いすき間で分けます。 | Seven smooth shells alternate with seven ribbed shells. The shells fan out from a high hinge, with the front shells overlapping the ones behind along fine white seams. |
+| `kabuto-gai` source, place | 右頁、一段目、右から三列目「かぶと貝」 | right page, first row, third column from the right: かぶと貝 |
 | `chuwa-ni-hitotsu-itayagai` name | 中輪に一つ板屋貝 (ちゅうわにひとついたやがい) | One scallop in a medium ring |
 | `chuwa-ni-hitotsu-itayagai` construction | 中輪の中に、丸いちょうつがいから上へ広がる八本のすじを収めます。すじは丸い先に向かって広がります。左右には耳が下がり、それぞれ三本の細い弧の溝を入れます。 | Eight plain ribs spread upwards from a rounded hinge inside a medium ring. Each rib widens towards a rounded end. A grooved ear hangs below the ribs at either side, with three narrow arc-shaped cuts in each ear. |
 | `chuwa-ni-hitotsu-itayagai` source, place | 右頁、一段目、右から一列目「中ワニ一ッいたや貝」（寸法を測り、コンパスと定規で描いたもの） | right page, row 1, first column from the right: 中ワニ一ッいたや貝 (measured, and drawn with compass and ruler) |
@@ -1220,12 +1364,18 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kanawa-karigane` name | 金輪雁金 (かなわかりがね) | Interlaced wild geese |
 | `kanawa-karigane` construction | 中心をずらした円で胴を描き、内側を太く、外側を細くします。帯に頭を添え、隣の帯の下になる所に白いすき間を残します。 | Use offset circles to make each goose body broad inside and fine along the outside. Give a band its own head, then leave a white crossing gap under the next band. |
 | `kanawa-karigane` source, place | 右頁、四段目、右から三列目「金輪雁金」（金輪の脇に「かなわ」）（寸法を測り、コンパスと定規で描いたもの） | right page, row 4, third column from the right: 金輪雁金, with かなわ beside 金輪 (measured, and drawn with compass and ruler) |
+| `kumiawase-mitsu-karigane` name | 組合せ三つ雁金 (くみあわせみつかりがね) | Three wild geese joined together |
+| `kumiawase-mitsu-karigane` construction | 四つの円弧をつないで一対の翼を作り、内側に丸い目のある頭を添えます。頭の境と定規で引いたくちばしに細い白線を残します。同じ一組を三分の一回転ずつ回して置きます。 | Join four compass arcs to make a pair of wings and set a round-eyed head against their inner edges. Leave a fine white seam at the head and through the ruled bill. Turn that unit through thirds of a turn. |
+| `kumiawase-mitsu-karigane` source, place | 右頁、一段目、右から三列目「組合三ッかりがね」（寸法を測り、コンパスと定規で描いたもの） | right page, row 1, third column from the right: 組合三ッかりがね (measured, and drawn with compass and ruler) |
 | `itsutsu-karigane` name | 五つ雁金 (いつつかりがね) | Five wild geese |
 | `itsutsu-karigane` construction | 同じ雁金を5分の1回転ずつ回して五羽置きます。翼は中央に集まり、先を外側へそらします。翼が曲がる内側に小さな頭が入ります。 | Five copies of one goose turn a fifth of a turn apart. Each wing rises from the shared centre to a swept tip. A small head fits into the bend below the tip. |
 | `itsutsu-karigane` source, place | 右頁、三段目、右から三列目「五ッ雁金」（寸法を測り、コンパスと定規で描いたもの） | right page, row 3, third column from the right: 五ッ雁金 (measured, and drawn with compass and ruler) |
 | `maru-ni-karigane` name | 丸に雁金 (まるにかりがね) | Wild goose in a circle |
 | `maru-ni-karigane` construction | 翼の左右の先から肩に向かって弧を描き、下は二本の弧をしぼって尾の先で合わせます。折り返した襟の上の頭は左を向き、目に輪、頬に弧、くちばしに直線の切れ込みを入れます。 | Two compass arcs rise to the shoulders from the wing tips. Two lower arcs run in to the pointed tail. The head looks left over the folded collar, with a ring around its eye, an arc through the cheek and a ruled division in the beak. |
 | `maru-ni-karigane` source, place | 右頁、一段目、右から一列目「丸ニ雁金」（寸法を測り、コンパスと定規で描いたもの） | right page, row 1, first column from the right: 丸ニ雁金 (measured, and drawn with compass and ruler) |
+| `chu-mitsu-karigane` name | 中三つ雁金 (ちゅうみつかりがね) | Medium three wild geese |
+| `chu-mitsu-karigane` construction | 三つの組合せ雁金を細輪に入れます。翼の先と輪の間を白くあけます。本の図に合わせて上の先を中心線の少し左に置きます。 | Place three joined geese inside a fine ring. Leave a white gap around the wing tips. Set the upper tip just left of the upright axis as the book shows. |
+| `chu-mitsu-karigane` source, place | 右頁、三段目、右から二列目「中三ッ雁金」（寸法を測り、コンパスと定規で描いたもの） | right page, row 3, second column from the right: 中三ッ雁金 (measured, and drawn with compass and ruler) |
 | `mukai-hashiai-karigane` name | 向かい嘴合い雁金 (むかいはしあいかりがね) | Facing geese, beaks joined |
 | `mukai-hashiai-karigane` construction | 雁金を縦に立て、左右対称に向かい合わせて、くちばしを中心で合わせます。翼は上下に伸びます。横から描いた円が、相手側の翼の縁になり、それより幅の広い円が翼の後ろのくぼみになって、二つのくぼみは、横にある尾の先で出会います。頭は横の中心線の上の円で、相手の頭にほとんど触れます。引いた直線のくちばしの上に、輪のある目を置き、襟は白い線二本です。左の雁を先に描き、右の雁は、その場所に左右対称に描きます。 | The wild goose stood on end and set against its mirror image, so that the two beaks join on the centre. Each goose's wings run up and down: a circle struck from the side gives each wing's edge toward the other goose, and a wider one the hollow behind it, the two hollows meeting in the point of the tail at the side. The head is a circle on the level axis that all but touches the other head, with a ringed eye above a ruled beak, and the collar is two white lines. The left goose is struck first and the right one in its place as its mirror image. |
 | `sanba-karigane` name | 三羽雁金 (さんばかりがね) | Three geese in flight |
@@ -1237,9 +1387,15 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tsuru-suzume` name | 蔓雀 (つるすずめ) | Vine sparrow |
 | `tsuru-suzume` construction | コンパスの弧三本をつないで、巻いた帯を一つ作ります。二つの丸いふくらみの上に、幅の広いふくらみを置きます。下の両端を中央のそばで上へ曲げ、先を丸くします。 | Three compass arcs make a single curled band. One broad lobe rises above two round lower lobes. The lower ends curve up beside the middle and finish in two rounded tips. |
 | `tsuru-suzume` source, place | 左頁、四段目、右から三列目「つるすゞめ」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, third column from the right: つるすゞめ (measured, and drawn with compass and ruler) |
+| `yotsu-kan-fukura-suzume` name | 四つ環ふくら雀 (よつかんふくらすずめ) | Puffed sparrow in four curled bands |
+| `yotsu-kan-fukura-suzume` construction | 丸い雀を塗り、羽の間に細い白線を残します。円弧をつないで四つの環を塗ります。上下の環を浅く、左右の環を深くします。 | Fill the round sparrow and leave fine white lines between its feathers. Join compass arcs to make four solid curled bands, with shallower bands above and below and deeper bands at the sides. |
+| `yotsu-kan-fukura-suzume` source, place | 左頁、二段目、右から三列目「四ッくワんふくらすゞめ」（寸法を測り、コンパスと定規で描いたもの） | left page, row 2, third column from the right: 四ッくワんふくらすゞめ (measured, and drawn with compass and ruler) |
 | `chigai-takanoha` name | 違い鷹の羽 (ちがいたかのは) | Crossed hawk feathers |
 | `chigai-takanoha` construction | 同じ大きさの鷹の羽を二枚、直角に交差させ、それぞれ垂直から45度傾け、先が右上を向く羽を手前にします。羽は、定規で引いた二本の辺と、羽と同じ幅の半円二つでできます。両側に白線のついた黒い羽軸が全長を通り、根元の先まで出ます。羽を横切る斑は二か所で、それぞれ羽軸の上に頂点を置いた三本の白い山形です。根元の外側には、細い弧の綿毛を三本添えます。 | Two feathers of one size crossed at right angles, each half a right angle from upright, the one whose tip is at the upper right in front. A feather is two ruled sides and two half circles of its own width; a black shaft with a white line each side runs its length and out past the quill end; two bars cross it, each three white chevrons with their points on the shaft; and three fine arcs of down stand outside the quill end. |
 | `chigai-takanoha` family | 浅野 (あさの) | Asano |
+| `kokumochi-chigai-takanoha` name | 石持ち違い鷹の羽 (こくもちちがいたかのは) | Crossed hawk feathers in a solid disc |
+| `kokumochi-chigai-takanoha` construction | 地の円を打ち、交差する二枚の鷹の羽を引きます。羽を白く抜き、斜めの筋と軸の線を黒く残します。手前の羽が奥の羽を分けます。 | Strike a solid disc and rule two crossed feathers in it. Leave the feathers white and keep the diagonal bars and shaft lines in ink. The front feather interrupts the one behind. |
+| `kokumochi-chigai-takanoha` source, place | 右頁、三段目、右から二列目「石持違鷹」 | right page, third row, second column from the right: 石持違鷹 |
 | `sanmai-chigai-takanoha` name | 三枚違い鷹の羽 (さんまいちがいたかのは) | Three crossed hawk feathers |
 | `sanmai-chigai-takanoha` construction | 二枚の斜めの羽の前に一枚を立てます。羽の両端は円弧とし、羽軸の左右に白い筋を入れます。交差に細い白を残して前後を示します。 | One feather stands upright above an inclined pair. Each vane ends in two compass rounds and has a white line on either side of its shaft. The white parting at the crossing shows which feather is in front. |
 | `sanmai-chigai-takanoha` source, place | 右頁、一段目、右から四列目「三枚ちがひ鷹」 | right page, first row, fourth column from the right: 三枚ちがひ鷹 |
@@ -1277,12 +1433,18 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `musubicho` name | 結び蝶 (むすびちょう) | Knotted butterfly |
 | `musubicho` construction | コンパスの弧で描いた帯を縦の直線に交差させ、左右に広い羽を二枚、下に小さな羽を二枚作ります。上には、外側の渦を二つと、それより短い内側の渦を二つ置きます。 | Bands of compass arcs cross a ruled upright stem and loop round to form two broad wings and two smaller lower wings. Two outer curls and two shorter inner curls spread above them. |
 | `musubicho` source, place | 左頁、二段目、右から二列目「むすびてふ」（寸法を測り、コンパスと定規で描いたもの） | left page, row 2, second column from the right: むすびてふ (measured, and drawn with compass and ruler) |
+| `cho-domoe` name | 蝶巴 (ちょうどもえ) | Butterflies in a tomoe |
+| `cho-domoe` construction | 中心のまわりに三羽の蝶を回して置きます。外羽に沿う帯の縁を波形にして斑点を入れ、羽のすじと二本の触角は弧で描きます。 | Three butterflies turn around the centre. Scalloped, dotted bands follow the outer wings, and arcs cut the veins and draw the two antennae on each butterfly. |
+| `cho-domoe` source, place | 右頁、三段目、右から三列目「てふともゑ」 | right page, third row, third column from the right: てふともゑ |
 | `maru-ni-agehacho` name | 丸に揚羽蝶 (まるにあげはちょう) | Swallowtail butterfly in a circle |
 | `maru-ni-agehacho` construction | 同じ揚羽蝶を、同じ円を縮めて描き、直径の約10分の1の太さの輪の中に、狭い隙間を残して収めます。 | The same swallowtail, struck from the same circles made smaller, inside a ring about a tenth of the diameter thick with a narrow gap inside it. |
 | `maru-ni-agehacho` family | 池田 (いけだ) | Ikeda |
 | `hoso-daki-tsuno` name | 細抱き角 (ほそだきつの) | Thin embracing antlers |
 | `hoso-daki-tsuno` construction | 丸い根元から外側の枝を通って頂部へ向かう短い円弧をつなぎます。内側の枝を中心線へ返し、もう一方の角を左右反転して置きます。 | Join short compass arcs from the rounded base through the outer tines and inward towards the top. Turn the inner tines back to the centre line. Mirror the antler across the upright axis. |
 | `hoso-daki-tsuno` source, place | 右頁、三段目、右から二列目「細だき角」（寸法を測り、コンパスと定規で描いたもの） | right page, row 3, second column from the right: 細だき角 (measured, and drawn with compass and ruler) |
+| `maru-ni-daki-tsuno` name | 丸に抱き角 (まるにだきつの) | Embracing antlers in a circle |
+| `maru-ni-daki-tsuno` construction | 円弧をつないで角の形を塗ります。斑点と根元の細い切れ目を白く抜き、細輪の中で中心線を軸にもう一方の角を左右反転して置きます。 | Join the compass arcs into a solid antler. Leave the spots and fine cuts at the base white, then mirror the antler across the upright axis inside the thin ring. |
+| `maru-ni-daki-tsuno` source, place | 右頁、四段目、右から一列目「丸にだき角」（寸法を測り、コンパスと定規で描いたもの） | right page, row 4, first column from the right: 丸にだき角 (measured, and drawn with compass and ruler) |
 | `tsuru-no-maru` name | 鶴の丸 (つるのまる) | Crane in a circle |
 | `tsuru-no-maru` construction | 正面から見た鶴です。翼を上げて丸い窓を囲み、翼の先は窓の上で交差します。窓の中の頭は左を向きます。頭は円で、目は輪と点、後ろの冠羽は白い細い切れ込み三本です。くちばしは定規で引いた二本の辺で、間に口の白い線が一本あります。首は、同じ中心の二つの円の間の帯で、内側の円は頭に接します。首の前には、胸まで白い線が一本伸びます。片方の翼の長い羽の間の白い線は、中心線の反対側の一点を中心とする四本の弧で、羽は外の円に沿います。それぞれの翼から羽が一枚ずつ、窓の上を越えて反対側へ渡ります。下の羽を横切る六本の線は、反対側の高い一点を中心とする弧で、上の羽を横切る一本の線は、反対側の低い一点を中心とする弧です。胸は、窓の中心のまわりに並ぶ丸いうろこ六列で、上の列が下の列に重なり、うろこにはそれぞれ白い切れ込みが一つあります。尾は下の端のレンズ形で、中に白い線が一本あります。右半分を作図してから、頭と首を作図し、左半分はその場で作図します。 | A crane seen from the front, its wings raised round a round window so that their tips cross over the top of it. In the window the head looks to the left: a circle with a ringed eye and three white slivers at its back for its crest of feathers, a beak of two ruled edges with the white line of the mouth between them, and a neck that is the band between two circles about one point, the inner one touching the head, with a white line down its front into the breast. The white lines between a wing's long feathers are four arcs about one point on the other side of the axis, so that the feathers follow the rim, and one feather of each wing crosses over the window to the other side. Six lines across the lower feathers are arcs about a point high on the other side, and one across the upper feathers an arc about a point low on the other side. The breast is six rows of round scales about the window's centre, each row over the next, with a white tick on each scale, and the tail is a lens at the foot with a white line down it. The right half is built in full, then the head and the neck, and the left half where it stands. |
 | `tsuru-no-maru` source, place | 左頁、三段目、右から四列目「鶴の丸」（寸法を測り、コンパスと定規で描いたもの） | left page, third row, fourth column counted from the right: 鶴の丸 (measured, and drawn with compass and ruler) |
@@ -1388,6 +1550,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-yama` name | 三つ山 (みつやま) | Three mountains |
 | `mitsu-yama` construction | 小さな三角の白を囲んで、同じ大きさの山を三つ円に収めます。各山の外はコンパスの弧、両脇は直線で描き、白に面する辺にも小さな弧を使います。 | Three equal facets fill a circle around a small triangular opening. Each facet has an outer compass arc and two ruled sides. A smaller arc makes one side of the opening. |
 | `mitsu-yama` source, place | 右頁、三段目、右から一列目「三ッ山」（寸法を測り、コンパスと定規で描いたもの） | right page, row 3, first column from the right: 三ッ山 (measured, and drawn with compass and ruler) |
+| `wari-iri-mitsu-yama` name | 割り入り三つ山 (わりいりみつやま) | Three mountains with open divisions |
+| `wari-iri-mitsu-yama` construction | 塗った山の間に定規で引いた白いすき間を残します。すき間を二本の白い円弧に分け、分かれ目を小さな円弧で結んで中央を白く残します。 | Leave a ruled white seam between the solid facets. Split each seam into two white curved branches and link the forks with small compass arcs around the open centre. |
+| `wari-iri-mitsu-yama` source, place | 右頁、一段目、右から二列目「ワリ入三ッ山」（寸法を測り、コンパスと定規で描いたもの） | right page, row 1, second column from the right: ワリ入三ッ山 (measured, and drawn with compass and ruler) |
 | `itsutsu-yama` name | 五つ山 (いつつやま) | Five mountains |
 | `itsutsu-yama` construction | 同じ大きさの山を五つ円に収めます。細い直線のすき間が五辺の白へ伸びます。白に面する五辺はコンパスの弧で描き、上の山をわずかに右へ振ります。 | Five equal facets fill the circle. Narrow ruled seams lead towards a five-sided opening. The five inner edges are compass arcs, and the upper facet turns slightly towards the right. |
 | `itsutsu-yama` source, place | 右頁、四段目、右から一列目「五ッ山」（寸法を測り、コンパスと定規で描いたもの） | right page, row 4, first column from the right: 五ッ山 (measured, and drawn with compass and ruler) |
@@ -1400,6 +1565,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chigai-mitsu-yamagata` name | 違い三つ山形 (ちがいみつやまがた) | Crossed three mountain forms |
 | `chigai-mitsu-yamagata` construction | 上向きの帯を二つと下向きの帯を一つ引きます。交差する所では、上になる帯の辺に沿って細い白いすき間を残します。 | Rule the two upward bands and one downward band. At every crossing keep a thin gap parallel to the edge of the band that passes over it. |
 | `chigai-mitsu-yamagata` source, place | 左頁、二段目、右から三列目「ちがひ三ッ山がた」（寸法を測り、コンパスと定規で描いたもの） | left page, row 2, third column from the right: ちがひ三ッ山がた (measured, and drawn with compass and ruler) |
+| `yotsu-ireko-yamabishi` name | 四つ入れ子山菱 (よついれこやまびし) | Four nested mountain groups |
+| `yotsu-ireko-yamabishi` construction | 中心をそろえた菱形を二つずつ、三組作ります。辺の中央に直線のすき間を四つ残し、それぞれの頂点に三つの山形を入れ子にします。 | Rule three pairs of concentric lozenges. Cut each band at the side midpoints with four straight gaps so that every point of the lozenge contains three nested chevrons. |
+| `yotsu-ireko-yamabishi` source, place | 左頁、一段目、右から四列目「四ッ入子山びし」（寸法を測り、コンパスと定規で描いたもの） | left page, first row, fourth column from the right: 四ッ入子山びし (measured, and drawn with compass and ruler) |
 | `yotsu-yamagata` name | 四つ山形 (よつやまがた) | Four mountain forms |
 | `yotsu-yamagata` construction | 等しい太さの帯になるよう、菱形を二つ引きます。各辺の中央に細い白いすき間を置き、外を向く四つの山形に分けます。 | Rule two nested lozenges with equal band thickness. Mark a narrow gap halfway along each side to leave four solid chevrons, all pointing outward. |
 | `yotsu-yamagata` source, place | 左頁、四段目、右から三列目「四ッ山形」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, third column from the right: 四ッ山形 (measured, and drawn with compass and ruler) |
@@ -1424,6 +1592,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kokumochi-yukiwa` name | 石持ち雪輪 (こくもちゆきわ) | Snow ring on a black disc |
 | `kokumochi-yukiwa` construction | 黒い円を打ちます。弧でふくらんだ雪の裂片を六つ並べ、その形を白く抜きます。六つの先でも細い黒い縁が途切れないようにします。 | Strike a black disc. Build one scalloped snow lobe from compass arcs, repeat it around the centre and leave its silhouette white. Keep a fine rim continuous at all six tips. |
 | `kokumochi-yukiwa` source, place | 左頁、一段目、右から一列目「石持ゆきワ」（寸法を測り、コンパスと定規で描いたもの） | left page, row 1, first column from the right: 石持ゆきワ (measured, and drawn with compass and ruler) |
+| `chuwa-ni-hitotsu-ikari` name | 中輪に一つ錨 (ちゅうわにひとついかり) | Anchor in a ring |
+| `chuwa-ni-hitotsu-ikari` construction | 縦の柄の上部から、弧を描く爪を左右一対ずつ上下二段に広げます。柄の下端に白く抜いた丸い環をつけ、錨を細い輪で囲みます。 | Two pairs of curved flukes spread from the top of an upright shank. An open round eye sits below them, and a thin ring encloses the anchor. |
+| `chuwa-ni-hitotsu-ikari` source, place | 右頁、三段目、右から四列目「中ワニ一ッいかり」 | right page, third row, fourth column from the right: 中ワニ一ッいかり |
 | `mitsu-ireko-itomaki` name | 三つ入れ子糸巻 (みついれこいとまき) | Three nested thread spools |
 | `mitsu-ireko-itomaki` construction | 辺のくぼんだ糸巻の輪郭を、中心をそろえて入れ子にします。内側へ曲がる辺の間に四つの角が出ます。 | Concave-sided spool outlines nest about one centre. Their inward-bowing sides sit between four outward points. |
 | `mitsu-ireko-itomaki` source, place | 左頁、二段目、右から二列目「三ッ入子いとまき」 | left page, second row, second column from the right: 三ッ入子いとまき |
@@ -1508,6 +1679,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `itowa-ni-chigai-kai` name | 糸輪に違い櫂 (いとわにちがいかい) | Crossed paddles in a thread ring |
 | `itowa-ni-chigai-kai` construction | 二本の櫂を羽根の付け根で交差させ、糸輪の中に収めて、T字形の柄を下へ向けます。 | Two paddles cross at the base of the blades. Their transverse grips face down inside the thin ring. |
 | `itowa-ni-chigai-kai` source, place | 右頁、三段目、右から三列目「糸ワニちがひかい」 | right page, third row, third column from the right: 糸ワニちがひかい |
+| `kagi-bishi` name | 鍵菱 (かぎびし) | Key lozenge |
+| `kagi-bishi` construction | 横長の菱に沿って、一本目の鍵の軸を内側へ折り、外側の太い持ち手に穴をあけます。二本目は中心から半回転させて置きます。内側の先端が互いの軸に合い、白い菱を囲みます。 | Rule the first key's shaft inward along a broad lozenge and pierce its wide outer grip. Turn the second key halfway around the centre. The two inner tips meet the opposite shafts and enclose a white lozenge. |
+| `kagi-bishi` source, place | 右頁、一段目、右から四列目「かぎびし」 | right page, first row, fourth column from the right: かぎびし |
 | `sonobe-gaku` name | 園部額 (そのべがく) | Sonobe plaque |
 | `sonobe-gaku` construction | 輪の中に額を収めます。外縁の浅い波を、接するコンパスの弧でつなぎます。四隅の継ぎ目には白いすき間を入れます。三つの長方形を重ね、内側の帯と中央の空きを作ります。 | A plaque in a ring. Tangent compass arcs form the shallow waves around the outside. Four white seams mark the mitred corners. Three nested rectangles set out the inner band and the empty centre. |
 | `sonobe-gaku` source, place | 右頁、二段目、右から二列目「そのべがく」 | right page, second row, second column from the right: そのべがく |
@@ -1555,6 +1729,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `gion-mamori` construction | 輪の上に、二本の巻物を直角に交差させて置きます。そのまわりを、丸い頭のある帯、鉤の形の帯、雲、銀杏の葉が囲みます。巻物は、中心を通る斜め45度の線に沿って置き、幅は27です。上側が巻いた部分、下側がそれより短い紙の部分で、間に白い線があります。両端には、巻物の幅いっぱいの部分があります。上の端の外には、巻いた部分の丸い面と四角いつまみがあり、下の端の外には、小さいつまみがあります。右上がりの巻物が上に重なります。交差するところに白い線を四本入れて、結びひもの三本の帯を残します。もう一本の巻物は、そこから3だけ離して切ります。輪は中心から59と40の円で、巻物の間に見えます。下には銀杏の葉を置きます。細い中央の葉と、左右に一枚ずつの葉があり、白い葉脈が入ります。葉の下の縁は外の円で、二か所を平らに切り、丸い渦を一つ入れます。左には幅24の帯があり、先に丸い頭があります。上の帯は、尖った先から始まり、一段下がって、右の巻物のつまみの横で鉤の形に終わります。右の雲は、上と下に丸い山が三つずつあり、中に白い渦が二つあります。輪、巻物、葉の順に作図し、左の葉はその場で作図します。そのあと、左の帯、上の帯、雲を時計回りに作図します。 | Two scrolls crossed at right angles on a ring, with a band with a round head, a hooked band, a cloud and a ginkgo leaf round them. A scroll lies along a line through the centre at half a right angle and is 27 wide: a roll on its upper side and a shorter sheet on its lower side, with a white line between them, and at each end a block the scroll's whole width. Beyond the upper end stand the roll's round face and a square knob, and beyond the lower end a smaller knob. The scroll that rises to the right lies on top, and four white lines across it where the two cross leave the three bands of the tie; the other scroll is cut back 3 from it. The ring is 59 and 40 about the centre and shows between the scrolls. Below is a ginkgo leaf, a narrow blade and a wing each side with white veins; its lower edge is the layout circle, cut flat twice, with a round curl. On the left is a band 24 wide with a round head. The band over the top begins in a point, steps down once, and ends in a hook beside the right scroll's knob. The cloud on the right has three bumps above and three below, and two white curls. The ring is built first, then the scrolls, then the leaf with its left wing where it stands, and then the left band, the hooked band and the cloud, clockwise. |
 | `gion-mamori` source, place | 左頁、三段目、右から三列目「ぎおんまもり」（寸法を測り、コンパスと定規で描いたもの） | left page, third row, third column counted from the right: ぎおんまもり (measured, and drawn with compass and ruler) |
 | `gion-mamori` family | 立花 (たちばな) | Tachibana |
+| `gion-mamori-bishi` name | 祇園守菱 (ぎおんまもりびし) | Gion amulet in a lozenge |
+| `gion-mamori-bishi` construction | 横長の菱と中央の横棒を引き、その上に巻物を二本交差させます。上端には巻いた紙が見えるようにし、交差する所には結び目の細い筋を入れます。 | Rule the sides of a broad lozenge and the crossbar through its middle. Place two crossed scrolls above the bar. Show the curled paper at their upper ends and the narrow threads of their tie at the crossing. |
+| `gion-mamori-bishi` source, place | 左頁、一段目、右から四列目「きおん守ひし」 | left page, first row, fourth column from the right: きおん守ひし |
 | `kuginuki` name | 釘抜 (くぎぬき) | Nail-puller |
 | `kuginuki` construction | 正方形を角で立てます。四つの角は、中心を通る縦の線と横の線が外円と交わる点です。真ん中に小さな四角い穴をあけ、穴の四つの角は、同じ二本の線の上、中心から半径の0.2の距離に置きます。辺はどれも端から端まで引いた直線です。 | A square stood on its corner, its four corners on the outer circle where the upright and the level line through the centre meet it, with a small square hole in the middle whose corners lie 0.2 of the way out on the same two lines. Each side is a line ruled full length. |
 | `maru-ni-kuginuki` name | 丸に釘抜 (まるにくぎぬき) | Nail-puller in a circle |
@@ -1577,6 +1754,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kaku-kutsuwa` name | 角轡 (かくくつわ) | Square horse bit |
 | `kaku-kutsuwa` construction | 角を丸めた四角に、小さな四角を四つ白く抜きます。定規で引いた二本の軸に沿って二つずつ並べます。 | A rounded square contains four small square openings. Two ruled axes align the openings in pairs. |
 | `kaku-kutsuwa` source, place | 左頁、一段目、右から三列目「角くつわ」 | left page, first row, third column from the right: 角くつわ |
+| `kutsuwa-bishi` name | 轡菱 (くつわびし) | Horse bit on a lozenge |
+| `kutsuwa-bishi` construction | 外の菱形を引き、内側に同じ大きさの直角三角形を四つ配します。短い辺を縦横にそろえ、長い辺を外の菱の辺と平行にします。中央の十字を黒く残します。 | Rule the outer lozenge and four equal right triangles. Set their shorter edges along the upright and horizontal directions, with their long edges parallel to the outer sides. Leave the cross in ink. |
+| `kutsuwa-bishi` source, place | 左頁、四段目、右から三列目「くつわびし」 | left page, fourth row, third column from the right: くつわびし |
 | `maru-ni-kutsuwa` name | 丸に轡 (まるにくつわ) | Horse bit in a circle |
 | `maru-ni-kutsuwa` construction | 丸みのある四つの穴を持つ轡を輪の中に収めます。二つの円の縁に沿って細い白いすき間を残します。 | A circular bit with four rounded openings sits inside a ring. The narrow white space follows the edges of both circles. |
 | `maru-ni-kutsuwa` source, place | 左頁、三段目、右から三列目「丸にくつわ」 | left page, third row, third column from the right: 丸にくつわ |
@@ -1612,6 +1792,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `oawase-mitsu-kuwagata` name | 尾合わせ三つ鍬形 (おあわせみつくわがた) | Three helmet horns tail to tail |
 | `oawase-mitsu-kuwagata` construction | 丸い鍬形を三つ、3分の1回転ずつ外に向けます。丸い底を中央の白いところへ寄せ、丸い飾りと左右に反る角は同じ円弧の割り付けを使います。 | Three rounded helmet horns point outwards a third of a turn apart. The feet approach a white opening at the centre. The circular boss and flared points use the existing compass construction. |
 | `oawase-mitsu-kuwagata` source, place | 右頁、一段目、右から一列目「尾合せ三ッくわがた」 | right page, first row, first column from the right: 尾合せ三ッくわがた |
+| `hosowa-ni-hoshitsuki-mitsu-kuwagata` name | 細輪に星付き三つ鍬形 (ほそわにほしつきみつくわがた) | Three starred helmet horns in a thin ring |
+| `hosowa-ni-hoshitsuki-mitsu-kuwagata` construction | 幅の広い鍬形と内側の丸い形を弧で引きます。内側の形と丸い星のまわりに細い白筋を残します。鍬形を三分の一回転ずつ二度回し、となりの先を合わせます。外側に細輪を打ちます。 | Strike the arcs of the broad horn and its rounded panel. Leave a narrow white clearance around the panel and its round star. Turn the horn twice by a third of a turn so its points meet the other horns. Add the thin enclosing ring. |
+| `hosowa-ni-hoshitsuki-mitsu-kuwagata` source, place | 右頁、三段目、右から一列目「細ワニほし付三ッくわがた」 | right page, third row, first column from the right: 細ワニほし付三ッくわがた |
 | `gotoku` name | 五徳 (ごとく) | Brazier trivet |
 | `gotoku` construction | 丸い縁から、先のかぎ形に曲がった三本の支えが内側に出ます。 | Three hooked rests point inward from a circular wall. |
 | `gotoku` source, place | 左頁、二段目、右から二列目「五とく」 | left page, second row, second column from the right: 五とく |
@@ -1651,6 +1834,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hanagata-suhama` name | 花形州浜 (はながたすはま) | Flower-shaped sandbar tray |
 | `hanagata-suhama` construction | 丸いふくらみのある形を三つ、墨を入れた中心のまわりで合わせます。それぞれ真ん中を大きく、両脇を小さくします。 | Three rounded crowns meet around a filled centre. Each crown has a large middle lobe and two smaller shoulders. |
 | `hanagata-suhama` source, place | 左頁、二段目、右から三列目「花がたすは濱」 | left page, second row, third column from the right: 花がたすは濱 |
+| `suhama-kirikuchi` name | 州浜切り口 (すはまきりくち) | Cut face of a sandbar tray |
+| `suhama-kirikuchi` construction | 黒い円の中心を丸く抜きます。中心と縁の間に白い筋を二本ずつ十二組抜き、縁に近づくほど広げます。 | Open a round centre in the black disc. Set twelve pairs of white ribs between the centre and rim, each pair spreading towards the rim. |
+| `suhama-kirikuchi` source, place | 左頁、二段目、右から四列目「すはま切くち」 | left page, second row, fourth column from the right: すはま切くち |
 | `maru-ni-suhama` name | 丸に州浜 (まるにすはま) | Sandbar tray in a circle |
 | `maru-ni-suhama` construction | 直径の約10分の1の太さの輪の中に、州浜を小さめに、中央に収め、まわりに十分な白を残します。円は三つ。中心の9上の点を中心にした半径48の円と、中心から左右に33、下に25の二点を中心にした半径32の円です。すき間の屋根は二本の直線です。 | The sandbar tray inside a ring about a tenth of the diameter thick, smaller than the plain tray and centred, a good white all round it. Its three circles are 48 about a point 9 above the centre and 32 about the two points 33 either side and 25 below it; the roof of the slit is two ruled lines. |
 | `maru-ni-suhama` source, place | 左頁、一段目、右から三列目「丸にすはま」（寸法を測り、コンパスと定規で描いたもの） | left page, first row, third column counted from the right: 丸にすはま (measured, and drawn with compass and ruler) |
@@ -1731,6 +1917,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-hana-fundo` name | 丸に花分銅 (まるにはなふんどう) | Flower scale weight in a circle |
 | `maru-ni-hana-fundo` construction | 上下に円弧の花弁を並べ、左右を円で欠き取った分銅を、丸い輪の中に収めます。 | A balance weight with circular scallops above and below and a rounded notch on either side sits inside a plain ring. |
 | `maru-ni-hana-fundo` source, place | 右頁、二段目、右から一列目「丸に花ふんどう」 | right page, second row, first column from the right: 丸に花ふんどう |
+| `chukage-fundo` name | 中陰分銅 (ちゅうかげふんどう) | Outlined scale weight |
+| `chukage-fundo` construction | 円盤の左右を円で欠き取り、外周と二つの欠けに沿って内側を大きく白く抜き、太い輪郭を残します。 | Cut a round notch into each side of the disc. Leave a large white opening inside, following the outer circle and the two notches to form a broad black outline. |
+| `chukage-fundo` source, place | 右頁、一段目、右から一列目「中かげふん銅」 | right page, first row, first column from the right: 中かげふん銅 |
 | `kokumochi-mitsu-fundo` name | 石持ち三つ分銅 (こくもちみつふんどう) | Three scale weights on a black disc |
 | `kokumochi-mitsu-fundo` construction | 黒い円を打ち、その中に同じ大きさの白い円を上に一つ、下に二つ抜きます。白い円の間と外周に細い黒地を残します。 | Strike a black disc. Open three equal white circles inside it, one above two, leaving narrow black joins between the circles and around the outside. |
 | `kokumochi-mitsu-fundo` source, place | 右頁、四段目、右から一列目「石持三ッふん銅」 | right page, fourth row, first column from the right: 石持三ッふん銅 |
@@ -1749,6 +1938,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `itsutsu-yose-ho` name | 五つ寄せ帆 (いつつよせほ) | Five sails gathered at the centre |
 | `itsutsu-yose-ho` construction | 弧を描く五枚の帆を一点へ寄せ、外側にそれぞれ短い帆桁と帆柱を置きます。 | Five curved sails lead to one point, each with a short yard and mast at the outside. |
 | `itsutsu-yose-ho` source, place | 左頁、三段目、右から二列目「五ッよせ帆」 | left page, third row, second column from the right: 五ッよせ帆 |
+| `daki-ho-no-maru` name | 抱き帆の丸 (だきほのまる) | Facing sails in a round |
+| `daki-ho-no-maru` construction | 二本の帆桁を左右対称に引き、中央で合わせます。左右の帆の輪郭と二本ずつの縫い目を弧で描き、下端で合わせます。帆桁の上に帆柱と支えの直線を引きます。 | Rule two mirror-image yards which meet halfway up the sails. Strike the curved sides and two seams on each cloth, meeting at the lower tip. The masts and their ties rise from the joined yards. |
+| `daki-ho-no-maru` source, place | 左頁、二段目、右から二列目「だき帆の丸」 | left page, second row, second column from the right: だき帆の丸 |
 | `itsutsu-tama` name | 五つ玉 (いつつたま) | Five sacred jewels |
 | `itsutsu-tama` construction | 曲がった白線のある五つの幅広い玉を、中心のまわりに回します。 | Five broad jewels turn around a centre, with curved white bands inside each one. |
 | `itsutsu-tama` source, place | 左頁、四段目、右から二列目「五ッたま」 | left page, fourth row, second column from the right: 五ッたま |
@@ -1828,6 +2020,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-mitsu-chigai-ya` name | 丸に三つ違い矢 (まるにみつちがいや) | Three crossed arrows in a circle |
 | `maru-ni-mitsu-chigai-ya` construction | 輪の中心より下で三本の矢を交差させます。真ん中の矢羽を上に向け、両脇の矢は同じ角度に傾けます。短く塗りつぶした矢尻は輪の下側に向きます。 | Three arrows cross below the centre of the ring. The upright arrow's feathered end points up, and those beside it stand at equal diagonal angles. Short, solid heads point to the lower edge of the ring. |
 | `maru-ni-mitsu-chigai-ya` source, place | 左頁、三段目、右から四列目「丸ニ三ッちがひ矢」 | left page, third row, fourth column from the right: 丸ニ三ッちがひ矢 |
+| `sanbon-narabi-ya` name | 三本並び矢 (さんぼんならびや) | Three arrows side by side |
+| `sanbon-narabi-ya` construction | 三本の矢の軸を立て、上下をそろえます。白い線はそれぞれの羽の外側に向かって上がり、隣り合う羽の上の角を近づけます。 | Three upright feathered shafts share a top and bottom. The white bands rise towards the outer edges of each vane, while neighbouring vanes reach towards each other at their top corners. |
+| `sanbon-narabi-ya` source, place | 左頁、三段目、右から二列目「三本並矢」 | left page, third row, second column from the right: 三本並矢 |
 | `yatsu-yaguruma` name | 八つ矢車 (やつやぐるま) | Eight-arrow wheel |
 | `yatsu-yaguruma` construction | 小さな丸い軸のまわりに、八本の矢を描きます。矢は、棒の左右に羽が一枚ずつつきます。羽は、棒と外側の直線の間にあり、上のはしと下のはしは、棒に対して30度にななめに引いた直線です。羽には、同じ向きの白いすじを三本ずつ、二か所に入れます。上の矢を先に作図し、同じ矢を8分の1回転ずつまわした位置に、時計回りに、その場で作図します。軸の近くでは、どの矢も、左の羽が一つ前の矢の右の羽の上になり、間に白い線を残します。軸の円とそのまわりの白い線のほかは、ふちはどれも、端から端まで引いた直線です。 | Eight arrows round a small hub, each a shaft with a vane to either side. A vane lies between the shaft and a ruled outer edge, its top end and its foot ruled across at 30 degrees, and two sets of three white stripes cross it at the same slant. The arrow at the top is built first, then the same arrow where it stands each eighth of a turn round, clockwise. Near the hub each arrow's left vane lies over the right vane of the arrow before it, with a white line between. Every edge is a ruled line, full length, but the hub's circle and its white line. |
 | `yatsu-yaguruma` source, place | 左頁、四段目、右から二列目「八ッ矢車」（寸法を測り、コンパスと定規で描いたもの） | left page, fourth row, second cell from the right: 八ッ矢車 (measured, and drawn with compass and ruler) |
@@ -1867,6 +2062,12 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mutsu-rinpo-kuzushi` name | 六つ輪宝崩し (むつりんぽうくずし) | Six-spoked altered Dharma wheel |
 | `mutsu-rinpo-kuzushi` construction | 輪を六等分し、各半径に直線の輻と弧の肩を置きます。六つの大きいとがりを引き、その間に小さいとがりを二つずつ置きます。 | Divide the rim into six. Set one curved shoulder and ruled stem on each radius. Rule the six large tips with two smaller ones between each pair. |
 | `mutsu-rinpo-kuzushi` source, place | 左頁、二段目、右から一列目「六ッりんぼうくづし」 | left page, second row, first column from the right: 六ッりんぼうくづし |
+| `rinpo-bishi` name | 輪宝菱 (りんぽうびし) | Dharma wheel lozenge |
+| `rinpo-bishi` construction | 菱形を引き、中央に丸い軸を打ちます。縦横に大きな刃を四つ、その間に小さな刃を四つ引きます。菱形の各辺の外に小さなとがりを三つずつ置きます。大きい刃と外側のとがりに細い白線を残します。 | Rule the lozenge and strike its round hub. Rule four large blades on the axes and four small blades between them. Place three small points outside each sloping edge. Leave narrow white facets in the four main blades and the outer points. |
+| `rinpo-bishi` source, place | 左頁、三段目、右から二列目「りんぼうひし」 | left page, third row, second column from the right: りんぼうひし |
+| `maru-ni-mitsu-rinpo-kuzushi` name | 丸に三つ輪宝崩し (まるにみつりんぽうくずし) | Three altered wheel blades in a circle |
+| `maru-ni-mitsu-rinpo-kuzushi` construction | 軸のまわりに長い刃と短い刃を三つずつ交互に引きます。広い刃の付け根を白く菱形に抜き、両脇に黒地を残します。三つの長い刃先の外側に輪を打ちます。 | Rule three long pointed blades and three short ones round the hub. Cut a white lozenge within the neck of each broad blade, leaving black connections on both sides. Strike the enclosing ring beyond the three long tips. |
+| `maru-ni-mitsu-rinpo-kuzushi` source, place | 左頁、一段目、右から二列目「丸ニ三ッりんぼう崩」（「くづし」の傍訓） | left page, first row, second column from the right: 丸ニ三ッりんぼう崩, with くづし gloss |
 | `iori` name | 庵 (いおり) | Hermitage |
 | `iori` construction | 定規で引いた二本の斜線を、水平な軒の上の中心線で合わせます。二本の長方形の柱を同じ高さまで下ろし、屋根の下に空きを残します。 | Two ruled slopes meet on the centre line above a level eave. Two rectangular posts descend to a common level, leaving the space under the roof open. |
 | `iori` source, place | 左頁、四段目、右から二列目「いほり」 | left page, fourth row, second column from the right: いほり |
@@ -1876,11 +2077,29 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `igeta` family | 筒井 (つつい) | Tsutsui |
 | `igeta` used by | 住友グループ | Sumitomo Group |
 | `igeta` used by, note | 住友の商標は井桁（井戸の木枠のような菱形の格子）で、1590年に蘇我理右衛門が京都で始めた銅の商いに用いたのが最初です。1913年に住友独自の比率で描き直したものが現在のマークです。 | The Sumitomo trademark is an igeta, a diamond-shaped grid like a well's wooden frame, first used for Riemon Soga's Kyoto copper business in 1590; in 1913 Sumitomo drew its own version with proportions of its own, which is the mark in use. |
+| `ori-igeta` name | 折り井桁 (おりいげた) | Folded well frame |
+| `ori-igeta` construction | 斜めの帯を二組交差させ、中央の菱のまわりで交互に上と下を通します。外側の各帯に短い折り返しを添えます。 | Cross two pairs of sloping bands. Let the bands alternate over and under around the central lozenge. Place a short folded return beside each outer run. |
+| `ori-igeta` source, place | 右頁、三段目、右から三列目「折いげた」（寸法を測り、コンパスと定規で描いたもの） | right page, third row, third column from the right: 折いげた (measured, and drawn with compass and ruler) |
+| `mitsu-igeta` name | 三つ井桁 (みついげた) | Three well frames |
+| `mitsu-igeta` construction | 三つの開いた井桁で等角図の一つの角を分け合います。三つの面で材が交わり、その外に短い端が出ます。 | Three open well frames share the corner of an isometric figure. Their straight rails overlap in three planes, with short ends extending past the crossings. |
+| `mitsu-igeta` source, place | 右頁、二段目、右から四列目「三ッいげた」 | right page, second row, fourth column from the right: 三ッいげた |
 | `maru-ni-igeta` name | 丸に井桁 (まるにいげた) | Well frame in a circle |
 | `maru-ni-igeta` construction | 角で立てた井桁を、直径の約10分の1の太さの輪の中に収めます。 | The well frame, stood on its corner, inside a ring about a tenth of the diameter thick. |
+| `kasane-igeta` name | 重ね井桁 (かさねいげた) | Overlapping well frames |
+| `kasane-igeta` construction | 隅を立てた井桁を縦の軸にそろえて二つ重ねます。中央には小さな菱を横に三つ抜き、上下には角を欠いた大きな空きを残します。 | Two corner-up well frames overlap along one upright axis. Open three small lozenges along the centre. Rule two larger notched openings above and below. |
+| `kasane-igeta` source, place | 右頁、一段目、右から四列目「重ねいげた」 | right page, first row, fourth column from the right: 重ねいげた |
+| `itowa-ni-mitsuwari-igeta` name | 糸輪に三つ割り井桁 (いとわにみつわりいげた) | Three-part well frame in a thread ring |
+| `itowa-ni-mitsuwari-igeta` construction | 段になった三つの形で小さな六角形の空きを囲みます。内側の辺はかみ合い、それぞれの外側は糸輪の近くまで広げ、浅い角形の白筋で分けます。 | Three broad stepped figures share a small hexagonal opening. Their matching edges interlock around the opening and a shallow angled seam separates each rounded edge at the thread ring. |
+| `itowa-ni-mitsuwari-igeta` source, place | 右頁、三段目、右から四列目「糸ワニ三ッ割いげた」 | right page, third row, fourth column from the right: 糸ワニ三ッ割いげた |
+| `kumiawase-mitsu-igeta` name | 組合せ三つ井桁 (くみあわせみついげた) | Three combined well frames |
+| `kumiawase-mitsu-igeta` construction | 縦の梁を三本、斜め二方向にも三本ずつ引きます。立方体の見える辺に置き、梁の端を伸ばします。交わるところでは下の梁を切り、細い白筋で上下を分けます。 | Rule three upright bars and two groups of three diagonal bars. Set them along the visible edges of a cube and extend their ends. Obscure the lower bars at each crossing and leave a thin white clearance. |
+| `kumiawase-mitsu-igeta` source, place | 右頁、四段目、右から二列目「組合三ッいげた」 | right page, fourth row, second column from the right: 組合三ッいげた |
 | `maru-ni-kumiawase-igeta` name | 丸に組合せ井桁 (まるにくみあわせいげた) | Combined well frames in a circle |
 | `maru-ni-kumiawase-igeta` construction | 交わる二方向に三本ずつ梁を引きます。下の開いた目に沿う二本を短くし、残る三つの目の外に梁の端を突き出します。そのまわりに輪を打ちます。 | Rule three beams in each of two crossing directions. Shorten the two beams beside the open lower eye and leave the projecting ends outside the other three eyes. Strike the ring around the lattice. |
 | `maru-ni-kumiawase-igeta` source, place | 右頁、四段目、右から三列目「丸に組合いげた」 | right page, fourth row, third column from the right: 丸に組合いげた |
+| `itsutsu-karakan-ni-igeta` name | 五つ唐鐶に井桁 (いつつからかんにいげた) | Well frame inside five curled bands |
+| `itsutsu-karakan-ni-igeta` construction | 中央の菱を囲む四本の斜めの梁を引きます。両端を内へ巻いた弧を五つ井桁のまわりに並べ、となり合う弧の外側をつないで波形の帯にします。 | Rule four sloping bars around a central lozenge. Set five arches with inward-curled ends around the lattice and join their outer shoulders into one scalloped band. |
+| `itsutsu-karakan-ni-igeta` source, place | 左頁、一段目、右から三列目「五ッ唐環井げた」（寸法を測り、コンパスと定規で描いたもの） | left page, first row, third column from the right: 五ッ唐環井げた (measured, and drawn with compass and ruler) |
 | `izutsu` name | 井筒 (いづつ) | Well curb |
 | `izutsu` construction | 縦の棒二本と横の棒二本を、直角に組みます。棒の端から中心までの長さを1とすると、棒の幅は0.54（半分強）、内側の辺は中心から0.275の位置にあり、真ん中に小さな四角い穴が残ります。棒の端は、交わるところから0.185ほど（約5分の1）外に出し、いちばん外の角は外円の上に置きます。 | Two upright bars and two level bars crossing square, each 0.54 of the length from a bar's end to the centre (a little over half of it), their inner edges 0.275 from the centre, so a small square is left open in the middle; the ends stand out a fifth past the crossings. The outermost corners stand on the outer circle. |
 | `hanagata-izutsu` name | 花形井筒 (はながたいづつ) | Flower-shaped well curb |
@@ -1900,6 +2119,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `sumitate-izutsu` source, place | 右頁、三段目、右から一列目「角立いづつ」 | right page, third row, first column from the right: 角立いづつ |
 | `maru-ni-izutsu` name | 丸に井筒 (まるにいづつ) | Well curb in a circle |
 | `maru-ni-izutsu` construction | 辺を縦横にそろえた井筒を、直径の約10分の1の太さの輪の中に、いちばん外の角が輪に触れないよう少し離して収めます。 | The well curb, standing square, inside a ring about a tenth of the diameter thick, its outermost corners a narrow white from the ring. |
+| `fusen-izutsu` name | 浮線井筒 (ふせんいづつ) | Floating-line well curb |
+| `fusen-izutsu` construction | 大きな空きと両側の曲がった帯を弧で打ちます。それぞれの先を内へ巻きます。丸い結び目、外の丸いふち、小さな六つの目を打ち、下のひだに筋を引きます。 | Strike the large opening and the curved bands along its sides. Add one curled end to each band. Strike the round knot, the rounded outline and the six small eyes. Rule the pleat lines in the lower field. |
+| `fusen-izutsu` source, place | 右頁、一段目、右から一列目「ふせんいづつ」 | right page, first row, first column from the right: ふせんいづつ |
 | `kara-izutsu` name | 唐井筒 (からいづつ) | Chinese-style well curb |
 | `kara-izutsu` construction | 斜めの四本の梁で枠を二段に引きます。四隅の上の梁の下に柱を立てます。手前の木が重なるところに細い白筋を残します。 | Rule a pair of diagonal four-beam frames at two levels. Set four posts at their corners, under the upper beams. Leave fine white seams where the front timbers overlap the others. |
 | `kara-izutsu` source, place | 右頁、二段目、右から二列目「唐いづつ」 | right page, second row, second column from the right: 唐いづつ |
@@ -2008,6 +2230,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `itsutsu-kan` name | 五つ環 (いつつかん) | Five curled bands |
 | `itsutsu-kan` construction | コンパスで五つの帯を描いて外形を作ります。開いた方を共通の白い中心へ向け、各帯の両端を丸く巻き込みます。 | Five compass bands crown the outline. Their openings face a common white centre. A pair of rounded curls turns inwards at either end of each band. |
 | `itsutsu-kan` source, place | 左頁、四段目、右から一列目「五ッくワん」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, first column from the right: 五ッくワん (measured, and drawn with compass and ruler) |
+| `kan-wa-tsunagi` name | 環輪つなぎ (かんわつなぎ) | Linked curled bands |
+| `kan-wa-tsunagi` construction | 上下には幅の広い帯を、左右には深く曲がる帯を弧で描きます。それぞれの両端を接する弧で丸く巻き、隣の帯との間に細いすき間を残します。 | Strike two broad compass bands above and below the centre and two deeper bends at the sides. Round their ends with tangent arcs and leave a short gap where the bands approach one another. |
+| `kan-wa-tsunagi` source, place | 左頁、二段目、右から二列目「くワんわつなぎ」 | left page, second row, second column from the right: くワんわつなぎ |
 | `yotsu-kara-kan-bishi` name | 四つ唐環菱 (よつからかんびし) | Lozenge of four Kara bands |
 | `yotsu-kara-kan-bishi` construction | 一つの帯は、中央の山と両肩の巻きを接する弧でつないで作ります。帯を中央のまわりに四つ置き、左右の帯は少し外側に寄せます。 | Strike a crown and two curled shoulders for each curved band, joining them with tangent arcs. Turn four copies about the open centre, placing the two side bands a little farther out. |
 | `yotsu-kara-kan-bishi` source, place | 左頁、三段目、右から二列目「四ッ唐くワんひし」 | left page, third row, second column from the right: 四ッ唐くワんひし |
@@ -2030,6 +2255,12 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsuyori-kikko-mochi` name | 三つ寄り亀甲持ち (みつよりきっこうもち) | Three gathered tortoise shells with round openings |
 | `mitsuyori-kikko-mochi` construction | 三本の割付線に正六角形を一つずつ置き、三つ葉の外形を作ります。境に細い白線を残し、各六角形の中央を丸く抜きます。 | Place a hexagon on each of three equal spokes. The outer edges form a trefoil and thin white seams divide the tiles. Each hexagon has a round white opening at its centre. |
 | `mitsuyori-kikko-mochi` source, place | 左頁、四段目、右から三列目「三ッよりきつかう持」 | left page, fourth row, third column from the right: 三ッよりきつかう持 |
+| `itowa-ni-kikko-kuzushi` name | 糸輪に亀甲崩し (いとわにきっこうくずし) | Stylised tortoise shell in a thread ring |
+| `itowa-ni-kikko-kuzushi` construction | 糸輪の中央に二重の六角形を二つ並べます。上下には花菱を一つずつ置き、花弁のまわりに細いすき間を残します。 | Two double hexagons sit across the middle of a thread ring. A flower lozenge sits above and below, with narrow white gaps around their lobes. |
+| `itowa-ni-kikko-kuzushi` source, place | 左頁、二段目、右から四列目「糸に亀甲くづし」 | left page, second row, fourth column from the right: 糸に亀甲くづし |
+| `mitsuwari-kumiawase-kikko` name | 三つ割り組合せ亀甲 (みつわりくみあわせきっこう) | Three-way split joined tortoise shells |
+| `mitsuwari-kumiawase-kikko` construction | 三方に分かれる広い空きのまわりに、亀甲の一部を三つ置きます。折れ曲がる帯と外側の花菱は、同じ円に沿って切り取ります。 | Three part-shells meet around a broad Y-shaped opening. Their angled bands and the small flower at each outer end are clipped by the same circle. |
+| `mitsuwari-kumiawase-kikko` source, place | 左頁、三段目、右から三列目「三ッワリ組合亀甲」 | left page, third row, third column from the right: 三ッワリ組合亀甲 |
 | `shippo` name | 七宝 (しっぽう) | Seven treasures |
 | `shippo` construction | 一つの円に、斜めの方向の外側から、より大きな円の弧を四つ引きます。弧はそれぞれ円からレンズ形を切り出し、四つのレンズ形は上下左右で先を合わせ、そこに小さな円を置きます。中央には、辺のくぼんだ四つ先の星形が白く残ります。 | A circle, and four arcs of a wider circle struck from outside it on the diagonals. Each cuts a lens from the circle, and the four lenses meet point to point at the top, the bottom and the two sides, where a small disc stands; the middle is left as a four-pointed star with hollow sides. |
 | `mitsu-shippo-tsunagi-wachigai` name | 三つ七宝繋ぎ輪違い (みつしっぽうつなぎわちがい) | Three joined seven treasures |
@@ -2047,6 +2278,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `nanatsu-janome` name | 七つ蛇の目 (ななつじゃのめ) | Seven snake's eyes |
 | `nanatsu-janome` construction | 中央の一つを囲んで六つの蛇の目を並べ、それぞれの中を丸く白く抜きます。 | Six round eyes gather around a seventh, each with its round hole. |
 | `nanatsu-janome` source, place | 左頁、一段目、右から二列目「七ッじやの目」 | left page, first row, second column from the right: 七ッじやの目 |
+| `ken-ume-janome` name | 剣梅蛇の目 (けんうめじゃのめ) | Sword plum snake's eyes |
+| `ken-ume-janome` construction | 外の五つの蛇の目を短い軸で中央の小さな蛇の目につなぎます。外の蛇の目の間に、先が広がって角のある剣を五本置きます。 | Join five pierced eyes to a sixth, smaller eye with short straight stems. Between the outer eyes place five curved blades with flared, angular tips. |
+| `ken-ume-janome` source, place | 左頁、二段目、右から二列目「けんむめじやの目」（寸法を測り、コンパスと定規で描いたもの） | left page, second row, second column from the right: けんむめじやの目 (measured, and drawn with compass and ruler) |
 | `jumonji` name | 十文字 (じゅうもんじ) | Plain cross |
 | `jumonji` construction | 同じ太さの二本の棒を直角に交わらせます。棒の太さは全長の約5分の1です。腕の縁に沿う直線四本と、腕の先に沿う直線四本を端から端まで引き、腕の先の角は外円の上に置きます。 | Two bars crossing square, each about a fifth of the cross's length across. Four lines along the arms' edges and four across their ends are ruled full length; the corners of the arm ends stand on the outer circle. |
 | `mitsuwari-kurusu` name | 三つ割りクルス (みつわりくるす) | Three divided floral crosses |
@@ -2058,11 +2292,17 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-jumonji` name | 丸に十文字 (まるにじゅうもんじ) | Plain cross in a circle |
 | `maru-ni-jumonji` construction | 直径の約10分の1の太さの輪の中に、腕の太さ32の十字を置きます。腕の先の角は輪の内側の半径の0.9の円の上にあり、輪との間に白いすき間が残ります。 | A cross inside a ring about a tenth of the diameter thick, its arms 32 across, the corners of their ends on a circle 0.9 of the ring's inner radius, so a white gap is left between each arm and the ring. |
 | `maru-ni-jumonji` family | 島津 (しまづ) | Shimazu |
+| `kurusu-bishi` name | クルス菱 (くるすびし) | Floral cross in a lozenge |
+| `kurusu-bishi` construction | 菱の四つの角の外に、三つのふくらみのある飾りを置きます。内側には花形の十字を収め、四本の腕の間に広がる葉を置き、中心を丸くします。 | A lozenge has a three-lobed cap outside each corner. A floral cross fills the middle, with flared leaves between its four arms and a round centre. |
+| `kurusu-bishi` source, place | 左頁、四段目、右から一列目「くるすひし」 | left page, fourth row, first column from the right: くるすひし |
 | `hidari-hitotsu-tomoe` name | 左一つ巴 (ひだりひとつどもえ) | Left one-comma tomoe |
 | `hidari-hitotsu-tomoe` construction | 巴一つで外円をいっぱいに使います。尾は頭のまわりをぐるりと回り、右上で細くなって、外円の上で尖ります。外円は欠けず、白い部分は角の形が一本だけです。円の大きさは、どれも外円の半径に対する割合で表します。まず、尾の先の点で外円に内側から接する円を二つ置きます。大きい円は0.75、小さい円は0.70です。次に、大きい円のいちばん下の点で内側から接するかぎの円（0.51）と、小さい円の右下で内側から接する頭の円（0.53）を置きます。白い角の外側の縁は、尾の先から大きい円に沿っていちばん下まで下り、そこからかぎの円に沿って左側を上がります。内側の縁は、小さい円に沿い、続けて頭の円に沿います。かぎの円と頭の円は左上で交わり、そこが角のもう一方の先になります。 | One comma fills the outer circle: its tail wraps all the way round its own head and thins to a point on the outer circle, at the upper right. The outer circle stays whole, and the white is one horn. Two circles touch the outer circle from inside at the tail's tip: the sweep, 0.75 of the radius, and the back, 0.70. The hook, 0.51, touches the sweep from inside at its lowest point, and the head, 0.53, touches the back from inside at the lower right. The horn's outer edge is the sweep, from the tip down to its lowest point, and then the hook, up the left. Its inner edge is the back and then the head. The hook and the head cross at the upper left, and that is the horn's other point. |
 | `hidari-hitotsu-tomoe` source, place | 右頁、二段目、右から一列目「左り一ツ巴」（寸法を測り、コンパスと定規で描いたもの） | right page, second row, first column counted from the right: 左り一ツ巴 (measured, and drawn with compass and ruler) |
 | `migi-hitotsu-tomoe` name | 右一つ巴 (みぎひとつどもえ) | Right one-comma tomoe |
 | `migi-hitotsu-tomoe` construction | 左一つ巴と同じ円を、左右に返して同じ位置に描いたものです。尾は頭のまわりを逆向きに回り、左上で細くなって、外円の上で尖ります。 | The left one-comma tomoe turned the other way: the same circles, struck in place the other way round, so that the tail wraps round the head the other way and thins to a point on the outer circle at the upper left. |
+| `neji-tomoe` name | 捩じ巴 (ねじともえ) | Twisted tomoe |
+| `neji-tomoe` construction | 丸い空きのまわりに太い鉤形を五つ置きます。各鉤形のとなりに内向きの小さな巻きを添え、肩が近づく箇所に細い白いすき間を残します。 | Five broad hooks turn around a round opening. A smaller inward curl sits beside each hook, and a fine white gap separates neighbouring hooks at their shoulders. |
+| `neji-tomoe` source, place | 左頁、一段目、右から一列目「ねぢ巴」 | left page, first row, first column from the right: ねぢ巴 |
 | `hidari-futatsu-tomoe` name | 左二つ巴 (ひだりふたつどもえ) | Left two-comma tomoe |
 | `hidari-futatsu-tomoe` construction | 180度離れた二本の線の上に、線の端で外円に内側から接する円を二つずつ置きます。頭の円は半径の0.48、渦の円は0.66です。巴一つは三つの弧でできます。もう一方の線の端から自分の線の端までの外円、頭の円、そしてもう一方の線の渦の円です。白い部分は二本の角の形で、それぞれ渦の円と頭の円の間の三日月です。尾は二つの円が離れるところで細くなって尖り、外円は欠けません。 | On each of two spokes half a turn apart stand two circles that touch the outer circle from inside at the spoke's end: the head, 0.48 of the radius, and the swirl, 0.66. A comma is three arcs: the outer circle from the end of the other spoke round to its own, its head, and the swirl of the other spoke. The white is two horns, each the crescent between a swirl and a head, and each tail thins to a point where the circles part; the outer circle stays whole. |
 | `migi-futatsu-tomoe` name | 右二つ巴 (みぎふたつどもえ) | Right two-comma tomoe |
@@ -2083,9 +2323,15 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `wachigai-tomoe` name | 輪違い巴 (わちがいともえ) | Two interlaced tomoe rings |
 | `wachigai-tomoe` construction | 二つの丸い巴を組み、交差する二か所で上下を入れ替えます。輪の端はそれぞれ広く巻く頭になります。 | Two round tomoe exchange which band is above at the two crossings. Each ring ends in a broad curling head. |
 | `wachigai-tomoe` source, place | 右頁、一段目、右から二列目「ワちがひともゑ」 | right page, first row, second column from the right: ワちがひともゑ |
+| `kanawa-tomoe` name | 金輪巴 (かなわともえ) | Three interlaced metal-ring tomoe |
+| `kanawa-tomoe` construction | 大きく巻いた頭を持つ輪を三つ、中央の小さな空きのまわりに組みます。それぞれの帯が下を通る箇所に白いすき間を残します。 | Three linked rings with large curled heads weave around a small central opening. White gaps mark the places where each band passes under another. |
+| `kanawa-tomoe` source, place | 右頁、四段目、右から二列目「金ワともゑ」 | right page, fourth row, second column from the right: 金ワともゑ |
 | `mitsuyori-hitotsu-tomoe` name | 三つ寄り一つ巴 (みつよりひとつどもえ) | Three gathered single-comma tomoe |
 | `mitsuyori-hitotsu-tomoe` construction | 円周を三等分し、上に一つ、下に二つの一つ巴を置きます。三つとも同じ向きで、尾は右下へ向かいます。 | Set three equal one-comma tomoe on a circle, with one at the top and two below. Turn their tails to the lower right, keeping all three units parallel. |
 | `mitsuyori-hitotsu-tomoe` source, place | 右頁、三段目、右から三列目「三ッより一ッ巴」 | right page, third row, third column from the right: 三ッより一ッ巴 |
+| `musubi-tomoe` name | 結び巴 (むすびともえ) | Knotted tomoe |
+| `musubi-tomoe` construction | 三角形の空きのまわりに、広い頭を持つ曲がった帯を三つ置きます。それぞれの帯は片方のとなりの帯の上、もう片方の下を通り、交差する箇所に白いすき間を残します。 | Three curved bands with broad comma heads surround a triangular opening. Each band passes over one neighbour and under the other, with white gaps at the crossings. |
+| `musubi-tomoe` source, place | 右頁、三段目、右から四列目「むすびともゑ」 | right page, third row, fourth column from the right: むすびともゑ |
 | `tomoe-shichiyo` name | 巴七曜 (ともえしちよう) | Seven luminaries of single-comma tomoe |
 | `tomoe-shichiyo` construction | 中央の一つ巴のまわりに、同寸、同じ向きの一つ巴を六つ並べます。外の六つは上から始めて等間隔に置きます。 | Set six tomoe at equal intervals around a seventh. All seven are the same size and turn the same way, with one of the outer six at the top. |
 | `tomoe-shichiyo` source, place | 右頁、四段目、右から四列目「ともゑ七ッほし」 | right page, fourth row, fourth column from the right: ともゑ七ッほし |
@@ -2106,9 +2352,15 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `shiho-hanabishi` name | 四方花菱 (しほうはなびし) | Four-way flower lozenge |
 | `shiho-hanabishi` construction | 花菱の花びら四枚を同じ大きさにして、四分の一回転ずつずらして置いた形です。花全体は菱形ではなく、円におさまります。中心を通る右上がりと右下がりの二本の線（幅2の白い線）が、花びらを分けます。花びらの先は三つの丸い山です。まん中の山は半径25で、先が外の円にとどきます。左右の山は半径18で、となりの白い線につながります。となりの花びらとは、中心のまわりの半径64の円の上の切れ込みで出会います。花びらには、芯から白いしべが一本ずつ伸びます。芯は花菱と同じで、半径10の円の中に白い点があり、まわりを白い輪が囲みます。上の花びらを作図し、残りの三枚は時計回りにその場で作図します。 | The flower lozenge with four petals of one size, a quarter turn apart, so that the flower fills a circle and not a lozenge. Two lines through the centre, one rising and one falling one in one, part the petals, each a white line 2 wide. A petal is three round lobes: a middle one of 25 with its tip on the outer circle, and a shoulder of 18 each side that runs into the line beside it; two petals meet in a notch on a circle of 64 about the centre. A white stamen lies along each petal from the middle, and the middle is the flower lozenge's own: a disc of 10 with a white dot in it and a white ring round it. The petal that points up is built in full, and the other three where they stand, clockwise. |
 | `shiho-hanabishi` source, place | 左頁、一段目、右から三列目「四方花びし」（寸法を測り、コンパスと定規で描いたもの） | left page, first row, third column counted from the right: 四方花びし (measured, and drawn with compass and ruler) |
+| `shiho-tsuru-hanabishi` name | 四方蔓花菱 (しほうつるはなびし) | Four-way vine flower lozenge |
+| `shiho-tsuru-hanabishi` construction | 丸い中心のまわりに同じ大きさの花弁を四枚置きます。花弁の間から細い蔓が伸び、先は二つに分かれて巻きます。 | Four equal petals surround a round centre. A thin vine rises between each pair of petals and forks into two open curls. |
+| `shiho-tsuru-hanabishi` source, place | 左頁、四段目、右から二列目「四方つる花びし」 | left page, fourth row, second column from the right: 四方つる花びし |
 | `ura-hanabishi` name | 裏花菱 (うらはなびし) | Reverse flower lozenge |
 | `ura-hanabishi` construction | 四方花菱の花びらの奥に小さな花びらを並べ、手前の花びらの間からのぞかせます。 | The front four-way flower stands over a rear scalloped row that shows between its petals. |
 | `ura-hanabishi` source, place | 左頁、四段目、右から四列目「うら花びし」 | left page, fourth row, fourth column from the right: うら花びし |
+| `yotsume-hanabishi` name | 四つ目花菱 (よつめはなびし) | Four-eye flower lozenge |
+| `yotsume-hanabishi` construction | 細い斜めの十字をはさんで、とがった花びらを四枚置きます。それぞれの中の小さな白い目は、中心へ向かって細くなります。 | Four pointed petals meet around a narrow diagonal cross. A small white eye narrows toward the centre inside each petal. |
+| `yotsume-hanabishi` source, place | 左頁、三段目、右から四列目「四ッ目花びし」 | left page, third row, fourth column from the right: 四ッ目花びし |
 | `chu-kage-hanabishi-kuzushi` name | 中陰花菱崩し (ちゅうかげはなびしくずし) | Freely drawn flower lozenge in medium shadow |
 | `chu-kage-hanabishi-kuzushi` construction | 大きな波形の花びらの前に、輪郭で描いた四方の花を置きます。四本のしべと花心は白く抜きます。 | An outlined four-way flower stands in front of a larger scalloped row. The four stamens and the heart are open. |
 | `chu-kage-hanabishi-kuzushi` source, place | 右頁、四段目、右から二列目「中かげ花びし崩」 | right page, fourth row, second column from the right: 中かげ花びし崩 |
@@ -2118,6 +2370,18 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-hanabishi` name | 三つ花菱 (みつはなびし) | Three flower lozenges |
 | `mitsu-hanabishi` construction | 中心のまわりを三等分し、各位置に花菱を一つずつ置きます。上の一つを正立させ、下の二つは割付線に合わせて外へ向けます。 | Set one full flower at each third of a turn, the first upright. The lower two face outward as the whole flower-lozenge unit turns with its spoke. |
 | `mitsu-hanabishi` source, place | 右頁、一段目、右から一列目「三ッ花びし」 | right page, first row, first column from the right: 三ッ花びし |
+| `mitsu-wari-hanabishi` name | 三つ割り花菱 (みつわりはなびし) | Three-part flower lozenge |
+| `mitsu-wari-hanabishi` construction | 細い丸い縁から広い花弁を三枚、内向きに置きます。花弁の両側には丸い張り出しがあり、中央には三方に分かれる空きが残ります。 | Three broad petals grow inward from a thin circular edge. Each has two scalloped shoulders, and the three groups leave a branched opening at the centre. |
+| `mitsu-wari-hanabishi` source, place | 右頁、二段目、右から一列目「三ッ割花びし」 | right page, second row, first column from the right: 三ッ割花びし |
+| `mitsu-wari-musubi-hanabishi` name | 三つ割り結び花菱 (みつわりむすびはなびし) | Three-part knotted flower lozenge |
+| `mitsu-wari-musubi-hanabishi` construction | 細い輪から三枚の花弁が内を向きます。花弁の間では空きのある結び目が輪につながります。 | Three petals face inward from a thin round rim. An open knotted loop joins the rim between each pair of petals. |
+| `mitsu-wari-musubi-hanabishi` source, place | 左頁、一段目、右から四列目「三ッワリむすび花びし」 | left page, first row, fourth column from the right: 三ッワリむすび花びし |
+| `mitsu-yose-hanabishi` name | 三つ寄せ花菱 (みつよせはなびし) | Three gathered flower lozenges |
+| `mitsu-yose-hanabishi` construction | 丸い中心のまわりに扇形の花を三つ置きます。それぞれの花弁を細い線で分け、根元に先のとがった小さな萼を置きます。 | Three fans of petals share a round centre. Thin lines separate the petals of each fan, and a small pointed collar sits at its root. |
+| `mitsu-yose-hanabishi` source, place | 左頁、二段目、右から四列目「三ッよせ花びし」 | left page, second row, fourth column from the right: 三ッよせ花びし |
+| `sumi-tate-wari-yotsu-hanabishi` name | 隅立て割り四花菱 (すみたてわりよつはなびし) | Corner-up four split flower lozenges |
+| `sumi-tate-wari-yotsu-hanabishi` construction | 菱形の四隅から広い花弁を内向きに置きます。花弁の丸い張り出しが直線の縁でつながり、中央のまわりに空きが残ります。 | A lozenge has a broad inward petal at each corner. The scalloped shoulders meet along the ruled rim and leave an opening around the centre. |
+| `sumi-tate-wari-yotsu-hanabishi` source, place | 右頁、三段目、右から一列目「角立ワリ四花びし」 | right page, third row, first column from the right: 角立ワリ四花びし |
 | `hanabishi-fusen-ryo` name | 花菱浮線綾 (はなびしふせんりょう) | Flower lozenge with a floating figured border |
 | `hanabishi-fusen-ryo` construction | 円の中心に四方花菱を置き、縁に割り花を並べ、その間に小さな巻き形を入れます。 | A four-way flower fills the centre of the round field, with split flower panels at the rim and little curled figures between them. |
 | `hanabishi-fusen-ryo` source, place | 右頁、一段目、右から三列目「花びしふせんりやう」 | right page, first row, third column from the right: 花びしふせんりやう |
@@ -2294,6 +2558,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-yotsume` source, place | 左頁、四段目、右から三列目「丸ニ四ッ目」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, third column from the right: 丸ニ四ッ目 (measured, and drawn with compass and ruler) |
 | `hira-yotsume` name | 平四つ目 (ひらよつめ) | Flat four eyes |
 | `hira-yotsume` construction | 四つの正方形を、辺を縦横にそろえて二つずつ並べ、それぞれの真ん中に四角い穴をあけます。全体の幅を7とすると、正方形の一辺は3、穴の一辺は1、となり合う正方形の間の白は1です。中心から左右・上下に0.5、1.5、2.5、3.5の位置に、縦の直線と横の直線を八本ずつ、端から端まで引き、いちばん外の角は外円の上に置きます。 | Four squares set two by two with their sides upright and level, a square hole in the middle of each. Across the crest it is seven parts: a square is three, its hole one, and the white between neighbours one. Sixteen lines are ruled full length, eight upright and eight level, at 0.5, 1.5, 2.5 and 3.5 parts either side of the centre, and the outer corners stand on the outer circle. |
+| `chuwa-ni-mitsu-yotsume-bishi` name | 中輪に三つ四つ目菱 (ちゅうわにみつよつめびし) | Three four-eye lozenges in a medium ring |
+| `chuwa-ni-mitsu-yotsume-bishi` construction | 細長い菱を三つ、内側の先が中心に近づくように置きます。それぞれを二本の直線の白いすき間で四つに分け、一つずつ小さな菱の穴を抜きます。 | Place three slender lozenges with their inner tips near the centre. Divide each with two ruled white seams and open a small lozenge in the centre of each of its four eyes. |
+| `chuwa-ni-mitsu-yotsume-bishi` source, place | 右頁、一段目、右から二列目「中ワニ三ッ四ッ目びし」（寸法を測り、コンパスと定規で描いたもの） | right page, first row, second column from the right: 中ワニ三ッ四ッ目びし (measured, and drawn with compass and ruler) |
 | `itowa` name | 糸輪 (いとわ) | Thread ring |
 | `itowa` construction | 同じ中心に円を二つ描きます。外側は割付の円、内側はそこから2.4内側の円で、幅は直径の80分の1です。帯ではなく、線のような輪です。 | Two circles about the centre, the outer the layout circle and the inner struck 2.4 inside it, an eightieth of the diameter: a line, not a band. |
 | `gangi-wa` name | 雁木輪 (がんぎわ) | Stepped ring |
@@ -2314,6 +2581,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chuwa` construction | 同じ中心に円を二つ描きます。外側は割付の円、内側はそこから16.8内側の円で、幅は直径の約10分の1です。 | Two circles about the centre, the outer the layout circle and the inner struck 16.8 inside it, about a tenth of the diameter. |
 | `kokumochi` name | 石持ち (こくもち) | Black disc |
 | `kokumochi` construction | 割付の円を中心に描き、その中を黒く塗ります。 | The layout circle, struck about the centre and filled in black. |
+| `karakusa-wa` name | 唐草輪 (からくさわ) | Arabesque vine ring |
+| `karakusa-wa` construction | 内外に曲がる太い円弧を十六本つなぎ、一本の蔓を作ります。曲がり目ごとに先の丸い巻きを、蔓の外と内へ交互に付けます。 | Join sixteen broad alternating arcs into a continuous vine. Place a scroll with a round tip at each turn, alternating outside and inside the vine. |
+| `karakusa-wa` source, place | 左頁、三段目、右から二列目「から草輪」（寸法を測り、コンパスと定規で描いたもの） | left page, row 3, second column from the right: から草輪 (measured, and drawn with compass and ruler) |
 | `kiku-wa` name | 菊輪 (きくわ) | Chrysanthemum ring |
 | `kiku-wa` construction | 中央の空きの円を打ち、その縁に丸い花びらを十六枚配します。花びらの根元は内円に沿わせ、となりとの間を細く白く空けます。 | Strike the circle of the opening. Build sixteen rounded petals around it, with their curved feet on the opening and a white seam at each side. |
 | `kiku-wa` source, place | 左頁、二段目、右から二列目「菊輪」（寸法を測り、コンパスと定規で描いたもの） | left page, row 2, second column from the right: 菊輪 (measured, and drawn with compass and ruler) |
@@ -2360,6 +2630,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `sumikiri-kaku-ni-san-no-ji` name | 隅切り角に三の字 (すみきりかくにさんのじ) | Character three in a cut-corner square |
 | `sumikiri-kaku-ni-san-no-ji` construction | 内外に角を切った四角形を描き、八辺の枠を作ります。その中に、下が最も長く、中央が最も短い三本の横画を置きます。 | Two cut-corner squares form an eight-sided frame. Inside it, three horizontal strokes have the longest at the foot and the shortest in the middle. |
 | `sumikiri-kaku-ni-san-no-ji` source, place | 右頁、四段目、右から一列目「角切三」 | right page, fourth row, first column from the right: 角切三 |
+| `maru-ni-ju-no-ji` name | 丸に十の字 (まるにじゅうのじ) | Character ten in a circle |
+| `maru-ni-ju-no-ji` construction | 細い輪の中に二つの筆画をつないで「十」の字を作ります。縦画はふくらんだとがりから始まり、丸い足で終わります。斜めの縁は定規で引き、横画の両端と二画が交わる四つの角はコンパスの弧で丸く収めます。 | Two joined brush strokes form the character 十 inside a thin ring. The upright stroke starts in a flared point and ends in a round foot. The sloping sides are ruled, and compass arcs round the ends of the crossbar and the four corners where the strokes meet. |
+| `maru-ni-ju-no-ji` source, place | 左頁、一段目、右から三列目「丸ニ十の字」 | left page, first row, third column from the right: 丸ニ十の字 |
 | `maru-ni-hon-no-ji` name | 丸に本の字 (まるにほんのじ) | Character hon in a circle |
 | `maru-ni-hon-no-ji` construction | 「本」の縦画は、頭を曲線にして下端をはねさせます。長い横画の下から斜めの二画を広げ、短い下の横画を縦画につなげます。 | The centre stroke of 本 is upright, with a curved head and a hooked foot. The long bar crosses above two slanting strokes. The short lower bar joins the upright. |
 | `maru-ni-hon-no-ji` source, place | 右頁、一段目、右から三列目「丸ニ本の字」 | right page, first row, third column from the right: 丸ニ本の字 |
@@ -2504,13 +2777,12 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `latest_more` | 以前の更新を表示 | Show older |
 | demo `latest_empty` | 家紋の更新はまだありません。 | No crest updates yet. |
 | demo `blurb_catalogue` | 家紋を、枠・図柄・数・配置といった構成部品から探せます。開くと、描かれていく様子が見られます。 | Find a crest by what it is made of: its frame, its motif, how many of it there are and how they are set out. Open one to watch it drawn. |
-| demo `blurb_complexity` | すべての家紋を、簡単なものから複雑なものへ並べます。複雑さは作図の推定時間に難しさを少し加え、0から100の目盛りと入門から達人までの五つの級で表します。手数は補助線を引く、輪郭に墨を入れる、面を塗る作業の数です。分で示す時間は目安です。難しさは形を描くときに必要な精度を表します。どの数でも並べ替えられ、部品で絞り込めます。コンパスと定規で描き直している家紋は最後に並べます。 | Every crest from the simplest to the most complex. Complexity adds a small difficulty adjustment to the estimated working time and puts the result on a fixed scale of 0 to 100, from Simple to Master. Steps count guides, inked outlines and filled regions. The time in minutes is an estimate. Difficulty describes how precisely the shapes must be drawn. Sort by any measure and filter by part. Crests being redrawn as compass constructions appear last. |
+| demo `blurb_complexity` | すべての家紋を、簡単なものから複雑なものへ並べます。複雑さの点数は、作図の推定時間に難しさを少し加えて求めます。棒の目盛りは0から100までで、級は入門から達人までの五つです。手数は補助線を引く、輪郭に墨を入れる、面を塗る作業の数です。分で示す時間は目安です。難しさは形を描くときに必要な精度を表します。どの数でも並べ替えられ、部品で絞り込めます。コンパスと定規で描き直している家紋は最後に並べます。 | Every crest from the simplest to the most complex. The Complexity score combines estimated working time with a small difficulty adjustment. The bar uses a fixed scale of 0 to 100, and grades run from Simple to Master. Steps count guides, inked outlines and filled regions. The time in minutes is an estimate. Difficulty describes how precisely the shapes must be drawn. Sort by any measure and filter by part. Crests being redrawn as compass constructions appear last. |
 | demo `sort` | 並べ方 | Rank by |
 | demo `order` | 順番 | Order |
 | demo `order_asc` | 簡単な順 | Simplest first |
 | demo `order_desc` | 複雑な順 | Most complex first |
 | demo `being_redrawn` | 描き直し中 | Being redrawn |
-| demo `stat_score` | 点数 | Score |
 | demo `complexity` | 複雑さ | Complexity |
 | demo `blurb_parts` | 家紋を説明する部品の一覧です。種類と部品を選ぶと、それを持つ家紋がすべて見つかります。 | The parts a crest is described in. Pick a kind, then a part, to see every crest that has it. |
 | demo `search` | 検索 | Search |

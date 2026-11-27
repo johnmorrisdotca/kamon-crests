@@ -1,6 +1,6 @@
 import type { Builder } from "../../construct/builder.ts";
 import { DEG, carve, circleThrough, disc, mirrored, shortArc, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
-import { C0, R } from "../../construct/geo.ts";
+import { C0, R, circle } from "../../construct/geo.ts";
 import type { Piece, Region, V } from "../../construct/compass.ts";
 import { paulowniaLeaf } from "./kiri.ts";
 
@@ -74,4 +74,46 @@ export function oribeKiriBuild(c: Builder): void {
   ];
   for (const shoot of shoots) c.fill("paulownia", toPath(shoot, { k: 1 }), "evenodd");
   standingLeaves(c, [0, 4]);
+}
+
+export function kokumochiGosanKiriBuild(c: Builder): void {
+  c.precision(3);
+  c.guideCircle(C0, R);
+  const cut = circle(C0, 91.2);
+  const smallLeaf = paulowniaLeaf(false);
+  const largeLeaf = toPath(paulowniaLeaf(true), { k: 0.97, at: [0, -5] });
+  const mainSpike = toPath(floweringSpike(0, 7, 76, [25, 46], 0.92, 20), { k: 1 });
+  const details = [largeLeaf, mainSpike, toPath([disc([0, 2], 6.4)], { k: 1 })];
+  for (const sign of [-1, 1]) {
+    details.push(toPath(smallLeaf, { k: 0.9, at: [9 * sign, 2], turn: -68 * sign }));
+    details.push(toPath(floweringSpike(55 * sign, 12, 51, [24], 0.76, 14.3), { k: 1 }));
+  }
+  c.fill("black-disc", circle(C0, R).join(circle(C0, 91.2)), "evenodd");
+  c.fill("paulownia", cut.join(...details), "evenodd");
+}
+
+export function kiriBishiBuild(c: Builder): void {
+  c.precision(3);
+  c.guideCircle(C0, R);
+  const centre = [
+    disc([0, 73], 9.2), disc([0, 64], 11.1), disc([-7, 51], 11.7),
+    disc([7, 51], 11.7), disc([-9, 38], 14.7), disc([9, 38], 14.7),
+    disc([0, 28], 15.2),
+  ];
+  const right = [
+    disc([37, 49], 10.6), disc([46, 43], 11.9), disc([52, 35], 12.9),
+    disc([63, 26], 11.2), disc([67, 19], 9.4), disc([37, 26], 12.1),
+  ];
+  const stem = thickSeg([0, 12], [0, 67], 2.75);
+  const rib = ribbon([22, 15], [43, 44], 58, [72, 11], 2.65);
+  const centreWing = ribbon([0, 37], [13, 54], 51, [45, 22], 1.8);
+  c.fill("paulownia", toPath(carve(centre, [stem, centreWing, centreWing.map(mirrored)]), { k: 1 }), "evenodd");
+  const branch = carve(right, [rib]);
+  for (const side of [-1, 1]) {
+    const mirror = side === -1;
+    c.fill("paulownia", toPath(branch, { k: 1, mirror }), "evenodd");
+    c.fill("paulownia", toPath(paulowniaLeaf(false), { k: 0.94, at: [3 * side, 5], turn: -91 * side }));
+  }
+  c.fill("paulownia", toPath(paulowniaLeaf(true), { k: 0.96, at: [0, -1] }));
+  c.fill("paulownia", toPath([disc([0, 5], 8.4)], { k: 1 }));
 }

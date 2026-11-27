@@ -1,7 +1,7 @@
 // The Complexity tab: every crest ranked by what there is to draw, with its counts under it.
 import { expect, test } from "@playwright/test";
 
-const scores = (page) => page.getByTestId("grid").locator(".tile:not(.redrawing) .counts").evaluateAll((lines) => lines.map((line) => Number(/\d+/.exec(line.textContent)[0])));
+const scores = (page) => page.getByTestId("grid").locator(".grade").evaluateAll((labels) => labels.map((label) => Number(/\d+/.exec(label.textContent)[0])));
 
 test("ranks every crest from the simplest, each with its counts under it, without hiding any ranked crests", async ({ page }) => {
   await page.goto("/");
@@ -16,10 +16,11 @@ test("ranks every crest from the simplest, each with its counts under it, withou
   const waiting = await page.getByTestId("grid").locator("li button.redrawing").count();
   expect(waiting, "some crests are still being redrawn").toBeGreaterThan(0);
   await expect(page.getByTestId("grid").locator(".counts")).toHaveCount(all - waiting);
-  await expect(page.getByTestId("tile-janome").locator(".counts")).toHaveText("Score 9 · Steps 5 · Circles 2 · Ruled lines 0 · Arcs 2");
+  await expect(page.getByTestId("tile-janome").locator(".metric")).toHaveText(["Steps 5", "Estimated time 0.86 min", "Difficulty 0"]);
+  await expect(page.getByTestId("grid").locator(".rank-count")).toHaveCount(0);
   // Each has its meter, a bar as long as its complexity out of 100, and its grade in words.
   await expect(page.getByTestId("grid").locator(".meter")).toHaveCount(all - waiting);
-  await expect(page.getByTestId("tile-janome").locator(".grade")).toHaveText("Complexity 24 · Simple");
+  await expect(page.getByTestId("tile-janome").locator(".grade")).toHaveText("Complexity 9 · Simple");
   expect(await page.getByTestId("tile-janome").locator(".meter i").evaluate((bar) => bar.style.width)).toBe("24%");
   await expect(page.getByTestId("tile-tachibana").locator(".meter")).toHaveCount(0);
   const ranked = await scores(page);
@@ -41,7 +42,7 @@ test("ranks by any count, either way, and narrows by the parts chips", async ({ 
   await page.getByTestId("order-row").getByRole("button", { name: "Most complex first" }).click();
   await expect(page).toHaveURL(/by=circles/);
   await expect(page).toHaveURL(/order=desc/);
-  const circles = await page.getByTestId("grid").locator(".tile:not(.redrawing) .counts").evaluateAll((lines) => lines.map((line) => Number(/Circles (\d+)/.exec(line.textContent)[1])));
+  const circles = await page.getByTestId("grid").locator(".rank-count").evaluateAll((lines) => lines.map((line) => Number(/Circles (\d+)/.exec(line.textContent)[1])));
   expect(circles.length).toBeGreaterThan(40);
   expect(circles).toEqual([...circles].sort((a, b) => b - a));
   await page.getByTestId("frame-row").getByRole("button", { name: /^Ring/ }).click();
@@ -59,7 +60,8 @@ test("ranks by any count, either way, and narrows by the parts chips", async ({ 
   await page.goto("/?tab=complexity&by=workSteps&order=desc&lang=ja");
   await expect(page.getByRole("tab", { name: "複雑さ" })).toHaveAttribute("aria-selected", "true");
   await expect(page.getByTestId("sort-row").getByRole("button", { name: "手数" })).toHaveAttribute("aria-pressed", "true");
-  await expect(page.getByTestId("tile-janome").locator(".counts")).toHaveText("点数 9・手数 5・円 2・直線 0・弧 2");
+  await expect(page.getByTestId("tile-janome").locator(".grade")).toHaveText("複雑さ 9・入門");
+  await expect(page.getByTestId("tile-janome").locator(".metric")).toHaveText(["手数 5", "推定時間 0.86分", "難しさ 0"]);
 });
 
 test("opens a ranked crest's card and draws it", async ({ page }) => {

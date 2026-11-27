@@ -1,4 +1,4 @@
-import { sakuraBuild, edoSakuraBuild, yaeSakuraBuild, hosokawaSakuraBuild, kasaneSakuraBuild, chuKageSakuraBuild, chuKageUraSakuraBuild, chiriSakuraBuild, chuKageKaraZakuraBuild } from "./drawn/sakura.ts";
+import { sakuraBuild, edoSakuraBuild, yaeSakuraBuild, hosokawaSakuraBuild, kasaneSakuraBuild, chuKageSakuraBuild, chuKageUraSakuraBuild, chiriSakuraBuild, chuKageKaraZakuraBuild, sakuraiSakuraBuild, mitsuWariYamazakuraBuild, hashikiSakuraBuild } from "./drawn/sakura.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
@@ -154,4 +154,49 @@ export const chuKageKaraZakura = defineCrest({
   build(c) {
     chuKageKaraZakuraBuild(c);
   },
+});
+
+export const sakuraiSakura = defineCrest({
+  id: "sakurai-sakura",
+  name: { en: "Sakurai cherry blossom", ja: "桜井桜" },
+  reading: "さくらいざくら",
+  romaji: "Sakurai zakura",
+  frame: "none",
+  motifs: [{ motif: "cherry", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["櫻井さくら"],
+  construction: { en: "Five narrow, sharply notched petals open from a circular centre. Inside each, two curved seams meet a short straight midrib in white.", ja: "先が鋭く割れた細長い花びらを、丸い中心から五枚開きます。各花びらの内側で、二本の曲がった筋と短い直線の葉脈が白く合流します。" },
+  measured: "The pointed notch, shoulder, branching seams and round centre are measured from the cell. The small variations in the five printed petals are evened into one petal repeated by fifth turns.",
+  source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "left page, first row, first column from the right: 櫻井さくら", ja: "左頁、一段目、右から一列目「櫻井さくら」" }, read: "2026-11-27", measured: true },
+  build: sakuraiSakuraBuild,
+});
+
+export const mitsuWariYamazakura = defineCrest({
+  id: "mitsu-wari-yamazakura",
+  name: { en: "Three split mountain cherry blossoms", ja: "三つ割り山桜" },
+  reading: "みつわりやまざくら",
+  romaji: "mitsu wari yamazakura",
+  frame: "none",
+  motifs: [{ motif: "cherry", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッワリ山ざくら"],
+  construction: { en: "Three filled mountain cherry blossoms open inwards from the rim. Thirteen white rays spread from the rounded heart of each blossom.", ja: "外縁から内側に向けて、三つの山桜を塗りつぶします。各花の丸い中心から白い筋を十三本広げます。" },
+  measured: "The rim, five-lobed flower edges, rounded hearts and fan of thirteen rays are measured from the cell. The flowers are spaced by exact third turns, with equal open seams between them.",
+  source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "right page, second row, second column from the right: 三ッワリ山ざくら", ja: "右頁、二段目、右から二列目「三ッワリ山ざくら」" }, read: "2026-11-27", measured: true },
+  build: mitsuWariYamazakuraBuild,
+});
+
+export const hashikiSakura = defineCrest({
+  id: "hashiki-sakura",
+  name: { en: "Cherry blossom with leaves beneath", ja: "葉敷き桜" },
+  reading: "はしきざくら",
+  romaji: "hashiki zakura",
+  frame: "none",
+  motifs: [{ motif: "cherry", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["葉しきさくら"],
+  construction: { en: "Five pointed leaves show between the five rounded petals. Each leaf has a straight white midrib, and each petal a pointed white stamen.", ja: "丸い花びら五枚の間から、とがった葉が五枚見えます。葉にはまっすぐな白い葉脈を、花びらには先のとがった白い雄しべを置きます。" },
+  measured: "The petal notch and breadth, leaf tips and round centre are measured from the cell. The leaves sit at the same depth behind each pair of petals, with narrow white gaps along the overlap.",
+  source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "right page, third row, fourth column from the right: 葉しきさくら", ja: "右頁、三段目、右から四列目「葉しきさくら」" }, read: "2026-11-27", measured: true },
+  build: hashikiSakuraBuild,
 });

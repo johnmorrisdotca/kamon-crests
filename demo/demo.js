@@ -29,22 +29,23 @@ const say = (key, values) => {
 const ja = () => language.lang === "ja";
 const nameOf = (record) => (ja() ? record.name.ja : record.name.en);
 const termName = (one) => (ja() ? one.ja : one.en);
-const COUNTS = ["workSteps", "estimatedSeconds", "difficulty", "circles", "lines", "arcs", "widths", "fills"];
+const CARD_COUNTS = ["workSteps", "estimatedSeconds", "difficulty"];
+const COUNTS = [...CARD_COUNTS, "circles", "lines", "arcs", "widths", "fills"];
 const RANKINGS = ["score", ...COUNTS, "steps"];
 const rankingName = (key) => say(key === "score" ? "complexity" : `stat_${key}`);
 const minutes = (seconds) => say("estimated_minutes", { n: (seconds / 60).toFixed(2) });
+const statValue = (stats, key) => key === "estimatedSeconds" ? minutes(stats.estimatedSeconds) : `${stats[key]}${key === "widths" && ja() ? "種" : ""}`;
 // A crest's counts in words: 円 12・直線 6・手順 23・コンパス幅 3種.
 const statsText = (stats, keys = [...COUNTS, "symmetry"]) =>
   keys
     .map((key) => {
-      if (key === "estimatedSeconds") return `${say("stat_estimatedSeconds")} ${minutes(stats.estimatedSeconds)}`;
-      if (key !== "symmetry") return `${say(`stat_${key}`)} ${stats[key]}${key === "widths" && ja() ? "種" : ""}`;
+      if (key !== "symmetry") return `${say(`stat_${key}`)} ${statValue(stats, key)}`;
       const bits = [stats.symmetry.turns === 0 ? say("sym_any") : stats.symmetry.turns > 1 ? say("sym_turns", { n: stats.symmetry.turns }) : "", stats.symmetry.mirror ? say("sym_mirror") : ""].filter(Boolean);
       return `${say("stat_symmetry")} ${bits.length === 0 ? say("sym_none") : bits.join(ja() ? "・" : ", ")}`;
     })
     .join(ja() ? "・" : " · ");
 // A crest's complexity in words: Complexity 59 · Moderate.
-const complexityText = (stats) => `${say("complexity")} ${stats.meter}${ja() ? "・" : " · "}${termName(GRADES[stats.grade - 1])}`;
+const complexityText = (stats, value = stats.meter) => `${say("complexity")} ${value}${ja() ? "・" : " · "}${termName(GRADES[stats.grade - 1])}`;
 const KINDS = ["plant", "animal", "object", "shape", "sky"];
 const FRAME_CHOICES = ["all", "none", "ring", "hexagon", "mokko"];
 const TABS = ["catalogue", "samurai", "latest", "book", "complexity", "parts"];
@@ -302,11 +303,23 @@ const crestTile = (record, ranked, inFrames = 0) => {
   tile.append(make("span", { className: "no", textContent: say("no_label", { n: record.no }) }));
   if (inFrames > 0) tile.append(make("span", { className: "in-frames", textContent: say("frames_badge", { n: inFrames }) }));
   if (ranked && !redrawing) {
+    const label = tile.querySelector(".label");
     const bar = make("span", { className: "meter" }, make("i"));
     bar.firstChild.style.width = `${record.stats.meter}%`;
-    tile.querySelector(".label").append(bar, make("small", { className: "grade", textContent: complexityText(record.stats) }));
+    const counts = make("small", { className: "counts" }, ...CARD_COUNTS.map((key) =>
+      make("span", { className: "metric" },
+        make("span", { textContent: say(`stat_${key}`) }), " ",
+        make("span", { textContent: statValue(record.stats, key) }),
+      ),
+    ));
+    label.append(bar,
+      make("small", { className: "grade", textContent: complexityText(record.stats, record.stats.score) }),
+      counts,
+    );
+    if (state.by !== "score" && !CARD_COUNTS.includes(state.by)) {
+      label.append(make("small", { className: "rank-count", textContent: statsText(record.stats, [state.by]) }));
+    }
   }
-  if (ranked && !redrawing) tile.querySelector(".label").append(make("small", { className: "counts", textContent: statsText(record.stats, [...new Set(["score", "workSteps", state.by, "circles", "lines", "arcs"])]) }));
   if (redrawing) tile.querySelector(".label").append(make("small", { className: "note", textContent: say("being_redrawn") }));
   if (!ranked && record.redrawing !== true) previewTile(tile, picture, "catalogue");
   tile.addEventListener("click", () => openCrest(record.id));

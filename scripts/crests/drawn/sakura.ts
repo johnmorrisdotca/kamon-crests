@@ -140,6 +140,27 @@ const traceEdges = (loop: Region, width: number): Region[] => loop.map((piece) =
   ? thickArc(piece.c, piece.r, width, piece.a0, piece.a1)
   : thickSeg(piece.a, piece.b, width));
 
+/** One notched petal has a pair of bowed seams that meet its short, ruled midrib. */
+export const sakuraiSakuraBuild = (c: Builder): void => {
+  c.precision(3);
+  const k = 0.97;
+  const tip: V = [-13.2, 96];
+  const shoulder: V = [-22.2, 67.4];
+  const cleft: V = [0, 88.3];
+  const root: V = [0, 8];
+  const seamFork: V = [0, 31];
+  const flank = [struck(root, shoulder, 62, [36, 45]), struck(shoulder, tip, 48, [22, 82]), seg(tip, cleft)];
+  const outline = [...flank, ...reversedRun(flank.map(mirrored))];
+  const seam = struck(seamFork, [-22.5, 56], 23.6, [-20, 38]);
+  const white = [...traceEdges([seam, mirrored(seam)], 2.1), thickSeg(root, seamFork, 1.8)];
+  const petal = carve([outline], [...white, disc(ORIGIN, 11.2)]);
+
+  c.guideCircle(C0, 96);
+  c.guideSpokes(5, 0, 96);
+  for (const turn of TURNS) c.fill(PART, toPath(petal, { k, turn }));
+  c.fill(PART, toPath([disc(ORIGIN, 9)], { k }));
+};
+
 /** The outer outline follows the five notches and joins across the shoulders. */
 const cherryShadow = (width: number): Region[] => {
   const valley = at(72.8, -36);
@@ -235,4 +256,61 @@ export const chuKageKaraZakuraBuild = (c: Builder): void => {
   for (const turn of TURNS) c.fill(PART, toPath(rimBands, { k, turn }));
   for (const turn of TURNS) c.fill(PART, toPath(inner, { k, turn }));
   c.fill(PART, toPath([disc(ORIGIN, 14.15), disc(ORIGIN, 11.5)], { k }), "evenodd");
+};
+
+/** A half flower opens inward from the layout circle. Two turns put the other flowers in place. */
+export const mitsuWariYamazakuraBuild = (c: Builder): void => {
+  c.precision(3);
+  const radius = 96;
+  const layout = { c: ORIGIN, r: radius };
+  const left = at(radius, -59.1);
+  const right = at(radius, 59.1);
+  const scallops = [
+    struck(left, [-69, 32], 24, [-83, 48]),
+    struck([-69, 32], [-34, 43], 41, [-53, 66]),
+    struck([-34, 43], [-14, 12], 32, [-3, 39]),
+    struck([-14, 12], [0, 22], 27, [-10, 40]),
+  ];
+  const outline = [...scallops, ...reversedRun(scallops.map(mirrored)), shortArc(layout, right, left)];
+
+  const heartEdge = 19;
+  const heartHeight = Math.sqrt(radius ** 2 - heartEdge ** 2);
+  const heartLeft: V = [-heartEdge, heartHeight];
+  const heartRight: V = [heartEdge, heartHeight];
+  const cap = struck(heartLeft, heartRight, 22, [0, 109]);
+  const heart = [cap, shortArc(layout, heartRight, heartLeft)];
+  const rays = Array.from({ length: 13 }, (_, index) => {
+    const offset = index - 6;
+    const angle = offset * 9.2 * DEG;
+    const mark = (reach: number): V => [reach * Math.sin(angle), 95 - reach * Math.cos(angle)];
+    return thickSeg(mark(7), mark(52.5 - 1.14 * Math.abs(offset)), 1.65);
+  });
+  const seams = [...traceEdges([cap], 2.1), ...carve(rays, [heart])];
+  const flower = carve([outline], seams);
+
+  c.guideCircle(C0, radius);
+  c.guideSpokes(3, 0, radius);
+  for (const turn of [0, 120, 240]) c.fill(PART, toPath(flower, { k: 1, turn }));
+};
+
+/** Pointed leaves and their white midribs show between five notched petals. */
+export const hashikiSakuraBuild = (c: Builder): void => {
+  c.precision(3);
+  const k = 0.98;
+  const outline = cherryPetal(84.2, 44.3, 27.4, 67.5);
+  const petals = carve(frontPetal(outline, 0.95, 16), resized([arrow], 0.75));
+  const overlap = frontPetal(cherryPetal(85.7, 45.8, 28.5, 68.2), -0.8, 13);
+
+  const root: V = [0, 41];
+  const tip: V = [0, 97];
+  const side = struck(root, tip, 43, [48, 68]);
+  const blade = [side, mirrored(reversed(side))];
+  const midrib = thickSeg(root, tip, 1.8);
+  const leaf = carve([blade], [midrib, ...turned(overlap, -36), ...turned(overlap, 36)]);
+
+  c.guideCircle(C0, 96);
+  c.guideSpokes(10, 0, 96);
+  for (const turn of TURNS) c.fill(PART, toPath(leaf, { k, turn: turn + 36 }));
+  for (const turn of TURNS) c.fill(PART, toPath(petals, { k, turn }));
+  c.fill(PART, toPath([disc(ORIGIN, 13.8)], { k }));
 };

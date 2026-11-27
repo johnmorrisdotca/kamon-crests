@@ -4,6 +4,21 @@ The code of this package is under the MIT licence (see [LICENSE](LICENSE)). So i
 
 | What | Made from | Terms |
 | --- | --- | --- |
+| `neji-tomoe` | 11 | left page, first row, first column from the right: ねぢ巴 |
+| `cho-domoe` | 34 | right page, third row, third column from the right: てふともゑ |
+| `shiho-tsuru-hanabishi` | 8 | left page, fourth row, second column from the right: 四方つる花びし |
+| `mitsu-yose-hanabishi` | 8 | left page, second row, fourth column from the right: 三ッよせ花びし |
+| `mitsu-wari-musubi-hanabishi` | 8 | left page, first row, fourth column from the right: 三ッワリむすび花びし |
+| `mitsu-wari-hanabishi` | 9 | right page, second row, first column from the right: 三ッ割花びし |
+| `sumi-tate-wari-yotsu-hanabishi` | 9 | right page, third row, first column from the right: 角立ワリ四花びし |
+| `itowa-ni-kikko-kuzushi` | 40 | left page, second row, fourth column from the right: 糸に亀甲くづし |
+| `mitsuwari-kumiawase-kikko` | 40 | left page, third row, third column from the right: 三ッワリ組合亀甲 |
+| `musubi-tomoe` | 11 | right page, third row, fourth column from the right: むすびともゑ |
+| `kanawa-tomoe` | 11 | right page, fourth row, second column from the right: 金ワともゑ |
+| `maru-ni-ju-no-ji` | 42 | left page, first row, third column from the right: 丸ニ十の字 |
+| `kabuto-gai` | 16 | right page, first row, third column from the right: かぶと貝 |
+| `kurusu-bishi` | 28 | left page, fourth row, first column from the right: くるすひし |
+| `yotsume-hanabishi` | 8 | left page, third row, fourth column from the right: 四ッ目花びし |
 | The crests' drawings | Each geometric crest's traditional construction (割付), struck with circles, arcs and lines, written as code in `scripts/crests/` | MIT, this package's own |
 | The leaf and flower crests listed below | Vectorised from a public-domain Meiji crest book at the National Diet Library, cleaned and made symmetric, stored as paths in `scripts/crests/traced/` | The book is public domain; the cleaned paths are MIT, this package's own |
 | The parts vocabulary (frames, motifs, arrangements, turns), in English and Japanese | Written for this package | MIT |
@@ -31,6 +46,21 @@ at a time, and through the same scan's public-domain copy on Wikimedia Commons (
 
 | Crest | Frame | Place on the frame, and the book's name for it |
 | --- | --- | --- |
+| `chuwa-ni-hitotsu-ikari` | 7 | right page, third row, fourth column from the right: 中ワニ一ッいかり |
+| `gion-mamori-bishi` | 31 | left page, first row, fourth column from the right: きおん守ひし |
+| `maru-ni-mitsu-rinpo-kuzushi` | 13 | left page, first row, second column from the right: 丸ニ三ッりんぼう崩 |
+| `rinpo-bishi` | 13 | left page, third row, second column from the right: りんぼうひし |
+| `kagi-bishi` | 17 | right page, first row, fourth column from the right: かぎびし |
+| `kan-wa-tsunagi` | 27 | left page, second row, second column from the right: くワんわつなぎ |
+| `daki-ho-no-maru` | 10 | left page, second row, second column from the right: だき帆の丸 |
+| `fusen-izutsu` | 6 | right page, first row, first column from the right: ふせんいづつ |
+| `hosowa-ni-hoshitsuki-mitsu-kuwagata` | 28 | right page, third row, first column from the right: 細ワニほし付三ッくわがた |
+| `kumiawase-mitsu-igeta` | 6 | right page, fourth row, second column from the right: 組合三ッいげた |
+| `kasane-igeta` | 6 | right page, first row, fourth column from the right: 重ねいげた |
+| `mitsu-igeta` | 6 | right page, second row, fourth column from the right: 三ッいげた |
+| `sanbon-narabi-ya` | 29 | left page, third row, second column from the right: 三本並矢 |
+| `kokumochi-chigai-takanoha` | 21 | right page, third row, second column from the right: 石持違鷹 |
+| `itowa-ni-mitsuwari-igeta` | 6 | right page, third row, fourth column from the right: 糸ワニ三ッ割いげた |
 | `kake-mitsu-chigiri` | 11 | left page, first row, second column from the right: かけ三ッ千切 |
 | `kokumochi-mitsu-fundo` | 33 | right page, fourth row, first column from the right: 石持三ッふん銅 |
 | `mutsu-musubi-kamashiki` | 18 | left page, third row, third column from the right: 六ッ結びかましき |
@@ -64,6 +94,7 @@ at a time, and through the same scan's public-domain copy on Wikimedia Commons (
 | `kage-no-kutsuwa` | 26 | left page, fourth row, second column from the right: かげのくつワ |
 | `muko-botan` | 9 | right page, first row, fourth column from the right: むかふ牡丹 |
 | `neji-kutsuwa` | 26 | left page, first row, second column from the right: 捻ぢくつワ |
+| `kutsuwa-bishi` | 26 | left page, fourth row, third column from the right: くつわびし |
 | `tsuzumi` | 22 | right page, fourth row, third column from the right: つづみ |
 | `mutsu-ogi` | 36 | right page, third row, first column from the right: 六ッあふぎ |
 | `mitsu-mamezo` | 30 | left page, third row, first column from the right: 三ッまめぞう |
@@ -237,6 +268,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 三つ山 (`mitsu-yama`) was measured from frame 29 of the 1892 crest book (right page, third row, first column from the right: 三ッ山).
 
 五つ山 (`itsutsu-yama`) was measured from frame 29 of the 1892 crest book (right page, fourth row, first column from the right: 五ッ山).
+
+割り入り三つ山 (`wari-iri-mitsu-yama`) was measured from frame 29 of the 1892 crest book (right page, first row, second column from the right, ワリ入三ッ山).
 掛け四つ目 (`kake-yotsume`) was measured from frame 19 of the 1892 crest book (left page, second row, fourth column from the right: かけ四ッ目).
 
 四つ目崩し (`yotsume-kuzushi`) was measured from frame 20 of the 1892 crest book (right page, fourth row, first column from the right: 四ッ目くづし).
@@ -266,6 +299,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 大膳雁金 (`daizen-karigane`) was measured from frame 18 of the 1892 crest book (right page, third row, first column from the right: 大ぜんかりがね).
 
 五つ雁金 (`itsutsu-karigane`) was measured from frame 18 of the 1892 crest book (right page, third row, third column from the right: 五ッ雁金).
+
+組合せ三つ雁金 (`kumiawase-mitsu-karigane`) was measured from frame 18 of the 1892 crest book (right page, first row, third column from the right, 組合三ッかりがね).
 古文字亀 (`komonji-kame`) was measured from frame 19 of the 1892 crest book (left page, first row, second column from the right: 古文字亀).
 石畳車 (`ishidatami-guruma`) was measured from frame 7 of the 1892 crest book (right page, second row, third column from the right: 石たたみ車).
 
@@ -481,6 +516,35 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 河骨菱 (`kohone-bishi`) was measured from frame 33 of the 1892 crest book (right page, first row, fourth column from the right).
 
+柴田藤 (`shibata-fuji`) was measured from frame 32 of the 1892 crest book (right page, second row, second column from the right).
+桜井桜 (`sakurai-sakura`) was measured from frame 37 of the 1892 crest book (left page, first row, first column from the right).
+三つ割り山桜 (`mitsu-wari-yamazakura`) was measured from frame 37 of the 1892 crest book (right page, second row, second column from the right).
+違い丁子 (`chigai-choji`) was measured from frame 12 of the 1892 crest book (right page, third row, first column from the right).
+葉敷き桜 (`hashiki-sakura`) was measured from frame 37 of the 1892 crest book (right page, third row, fourth column from the right).
+
+糸輪に丁子車 (`itowa-ni-choji-guruma`) was measured from frame 12 of the 1892 crest book (right page, first row, second column from the right).
+六角茶の実 (`rokkaku-cha-no-mi`) was measured from frame 7 of the 1892 crest book (left page, fourth row, fourth column from the right).
+
+右三つ丁子巴 (`migi-mitsu-choji-tomoe`) was measured from frame 12 of the 1892 crest book (right page, fourth row, second column from the right).
+
+丁子蔓菱 (`choji-tsuru-bishi`) was measured from frame 12 of the 1892 crest book (left page, first row, second column from the right).
+
+丸に違い丁子 (`maru-ni-chigai-choji`) was measured from frame 12 of the 1892 crest book (right page, fourth row, first column from the right).
+
+丸に一つ松葉 (`maru-ni-hitotsu-matsuba`) was measured from frame 31 of the 1892 crest book (right page, fourth row, second column from the right).
+
+四つ割り松 (`yotsu-wari-matsu`) was measured from frame 30 of the 1892 crest book (left page, fourth row, third column from the right).
+
+中輪五つ松 (`chuwa-itsutsu-matsu`) was measured from frame 30 of the 1892 crest book (left page, second row, third column from the right).
+
+左一つ丁子巴 (`hidari-hitotsu-choji-tomoe`) was measured from frame 12 of the 1892 crest book (right page, second row, first column from the right).
+
+細輪三つ松 (`hosowa-mitsu-matsu`) was measured from frame 30 of the 1892 crest book (left page, fourth row, fourth column from the right).
+
+三つ松葉松笠 (`mitsu-matsuba-matsukasa`) was measured from frame 31 of the 1892 crest book (right page, fourth row, first column from the right).
+
+三つ割り黒松 (`mitsu-wari-kuro-matsu`) was measured from frame 30 of the 1892 crest book (left page, third row, fourth column from the right).
+
 Proportions of some crests were measured, as numbers only, from public pictures; no picture, drawing or outline from any of them is included, and no share-alike material is in the package. Each construction is struck afresh from its circles and lines.
 
 丸に六つ目 (`maru-ni-mutsume`) was measured from frame 20 of the 1892 crest book (right page, first row, third column from the right).
@@ -574,6 +638,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 
 細抱き角 (`hoso-daki-tsuno`) was measured from frame 23 of the 1892 crest book (right page, third row, second column from the right, 細だき角).
 
+丸に抱き角 (`maru-ni-daki-tsuno`) was measured from frame 23 of the 1892 crest book (right page, fourth row, first column from the right, 丸にだき角).
+
 
 石持ち瓜 (`kokumochi-uri`) was measured from frame 28 of the 1892 crest book (right page, third row, second column from the right, 石持瓜).
 花山形 (`hana-yamagata`) was measured from frame 28 of the 1892 crest book (left page, second row, fourth column from the right, 花山がた).
@@ -605,6 +671,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 半鐘 (`hansho`) was measured from frame 8 of the 1892 crest book (right page, third row, fourth column from the right, はんしやう).
 三つ蔓真桑 (`mitsu-tsuru-makuwa`) was measured from frame 28 of the 1892 crest book (right page, third row, fourth column from the right, 三ッつるまくワ). The modern listing of the ringed variant is evidence for the name only. [丸に三つ蔓真桑瓜, 家紋ずかん](https://kamon.shop-pro.jp/?pid=155068981)
 四つ山形 (`yotsu-yamagata`) was measured from frame 28 of the 1892 crest book (left page, fourth row, third column from the right, 四ッ山形).
+
+四つ入れ子山菱 (`yotsu-ireko-yamabishi`) was measured from frame 28 of the 1892 crest book (left page, first row, fourth column from the right, 四ッ入子山びし).
 三つ南天 (`mitsu-nanten`) was measured from frame 23 of the 1892 crest book (left page, second row, third column from the right, 三ッなんてん).
 三つ星崩し (`mitsu-boshi-kuzushi`) was measured from frame 10 of the 1892 crest book (right page, first row, second column from the right, 三ッほしくづし).
 中輪に五つ星 (`chuwa-ni-itsutsu-boshi`) was measured from frame 10 of the 1892 crest book (right page, second row, second column from the right, 中ワニ五ッ星).
@@ -623,6 +691,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 二つ帆巴 (`futatsu-ho-tomoe`) was measured from frame 10 of the 1892 crest book (left page, first row, second column from the right, 二ッ帆ともゑ).
 陰重ね九曜 (`kage-kasane-kuyo`) was measured from frame 10 of the 1892 crest book (right page, second row, third column from the right, 陰かさね九よう).
 朧輪 (`oboro-wa`) was measured from frame 15 of the 1892 crest book (left page, third row, first column from the right, おぼろ輪).
+
+唐草輪 (`karakusa-wa`) was measured from frame 15 of the 1892 crest book (left page, third row, second column from the right, から草輪).
 反り形亀甲崩し (`sorikata-kikko-kuzushi`) was measured from frame 41 of the 1892 crest book (right page, second row, third column from the right, そりかた亀甲崩).
 
 春風の雪輪 (`harukaze-no-yukiwa`) was measured from frame 41 of the 1892 crest book (left page, first row, third column from the right, 春風の雪ワ).
@@ -631,6 +701,40 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 桛四つ目菱 (`kase-yotsume-bishi`) was measured from frame 20 of the 1892 crest book (right page, third row, first column from the right, かせ四ッ目びし).
 違い金輪 (`chigai-kanawa`) was measured from frame 16 of the 1892 crest book (left page, fourth row, first column from the right, 違ひ金輪).
 卍鎌 (`manjigama`) was measured from frame 19 of the 1892 crest book (right page, first row, first column from the right, まんじ鎌).
+
+四つ環ふくら雀 (`yotsu-kan-fukura-suzume`) was measured from frame 27 of the 1892 crest book (left page, second row, third column from the right, 四ッくワんふくらすゞめ).
+丸に二つ割り菊 (`maru-ni-futatsu-wari-kiku`) was measured from frame 39 of the 1892 crest book (right page, second row, third column from the right, 丸ニ二ッワリきく).
+禿八重菊 (`kaburo-yae-giku`) was measured from frame 39 of the 1892 crest book (left page, third row, second column from the right, かふろ八重きく).
+石持ち橘 (`kokumochi-tachibana`) was measured from frame 20 of the 1892 crest book (right page, second row, fourth column from the right, 石持橘).
+花桐 (`hana-kiri`) was measured from frame 39 of the 1892 crest book (right page, second row, first column from the right, 花きり).
+向かい桐菱 (`mukai-kiri-bishi`) was measured from frame 38 of the 1892 crest book (right page, fourth row, fourth column from the right, 向ひ桐びし).
+石持ち五三桐 (`kokumochi-gosan-no-kiri`) was measured from frame 38 of the 1892 crest book (left page, second row, second column from the right, こくもち五三きり).
+中陰鬼桐 (`chukage-oni-kiri`) was measured from frame 39 of the 1892 crest book (right page, fourth row, first column from the right, 中陰おに桐).
+中陰桐 (`chukage-kiri`) was measured from frame 38 of the 1892 crest book (right page, second row, fourth column from the right, 中かげ桐).
+五七鬼桐 (`goshichi-oni-kiri`) was measured from frame 38 of the 1892 crest book (left page, second row, third column from the right, 五七おに桐).
+総角桐 (`agemaki-kiri`) was measured from frame 38 of the 1892 crest book (left page, second row, first column from the right, あげまきぎり).
+三つ割り立ち葵 (`mitsu-wari-tachi-aoi`) was measured from frame 36 of the 1892 crest book (left page, second row, fourth column from the right, 三ッワリ立葵).
+中三つ雁金 (`chu-mitsu-karigane`) was measured from frame 18 of the 1892 crest book (right page, third row, second column from the right, 中三ッ雁金).
+中輪に三つ四つ目菱 (`chuwa-ni-mitsu-yotsume-bishi`) was measured from frame 20 of the 1892 crest book (right page, first row, second column from the right, 中ワニ三ッ四ッ目びし).
+剣梅蛇の目 (`ken-ume-janome`) was measured from frame 42 of the 1892 crest book (left page, second row, second column from the right, けんむめじやの目).
+折り井桁 (`ori-igeta`) was measured from frame 6 of the 1892 crest book (right page, third row, third column from the right, 折いげた).
+剣三つ葵 (`ken-mitsu-aoi`) was measured from frame 36 of the 1892 crest book (left page, first row, second column from the right, けん三ッあふひ).
+六つ葵車 (`mutsu-aoi-guruma`) was measured from frame 36 of the 1892 crest book (left page, first row, first column from the right, 六ッ葵車).
+松葉葵 (`matsuba-aoi`) was measured from frame 31 of the 1892 crest book (left page, first row, first column from the right, 松葉あふひ).
+雪持ち根笹 (`yukimochi-ne-zasa`) was measured from frame 38 of the 1892 crest book (right page, fourth row, first column from the right, ゆきもち根さゝ).
+雪持ち熊笹 (`yukimochi-kuma-zasa`) was measured from frame 38 of the 1892 crest book (right page, first row, first column from the right, ゆきもちくまささ).
+結び笹 (`musubi-sasa`) was measured from frame 37 of the 1892 crest book (left page, fourth row, third column from the right, むすびささ).
+笹車 (`sasa-guruma`) was measured from frame 38 of the 1892 crest book (right page, second row, first column from the right, 笹くるま).
+六角九枚笹 (`rokkaku-kumai-zasa`) was measured from frame 38 of the 1892 crest book (right page, second row, second column from the right, 六角九枚ささ).
+大内菊車 (`ouchi-kiku-guruma`) was measured from frame 39 of the 1892 crest book (right page, second row, second column from the right, 大内きく車).
+葉付き菊車 (`hatsuki-kiku-guruma`) was measured from frame 39 of the 1892 crest book (left page, third row, first column from the right, 葉つききく車).
+三つ葉裏本菊 (`mitsuba-ura-hon-giku`) was measured from frame 39 of the 1892 crest book (right page, third row, fourth column from the right, 三ッ葉うら本きく).
+三つ蔓葵 (`mitsu-tsuru-aoi`) was measured from frame 36 of the 1892 crest book (left page, fourth row, second column from the right, 三ッつるあふひ).
+丸に中陰桐 (`maru-ni-chukage-kiri`) was measured from frame 39 of the 1892 crest book (right page, third row, first column from the right, 丸ニ中かげきり).
+三つ蔓葵丸 (`mitsu-tsuru-aoi-maru`) was measured from frame 36 of the 1892 crest book (left page, fourth row, fourth column from the right, 三ッつるあふひ丸).
+桐菱 (`kiri-bishi`) was measured from frame 38 of the 1892 crest book (left page, fourth row, third column from the right, 桐びし).
+笹菱 (`sasa-bishi`) was measured from frame 37 of the 1892 crest book (left page, third row, fourth column from the right, さゝひし).
+五つ唐鐶に井桁 (`itsutsu-karakan-ni-igeta`) was measured from frame 27 of the 1892 crest book (left page, first row, third column from the right, 五ッ唐環井げた).
 
 ## Not copyright: two notes on the crests themselves
 

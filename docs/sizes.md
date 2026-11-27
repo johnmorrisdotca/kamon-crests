@@ -9,11 +9,16 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | Crest | Bytes | Why |
 | --- | --- | --- |
 | `mitsuba-aoi` | 11356 | leaves of many small cells between their veins: many arcs |
+| `mitsu-tsuru-aoi` | 14642 | leaves of many small cells between their veins: many arcs |
+| `mitsu-tsuru-aoi-maru` | 12259 | leaves of many small cells between their veins: many arcs |
+| `mitsu-wari-tachi-aoi` | 17033 | leaves of many small cells between their veins: many arcs |
 | `aoi-guruma` | 23873 | leaves of many small cells between their veins: many arcs |
+| `mutsu-aoi-guruma` | 22704 | leaves of many small cells between their veins: many arcs |
 | `maru-ni-mitsuba-aoi` | 11599 | leaves of many small cells between their veins: many arcs |
 | `tachi-aoi` | 11506 | leaves of many small cells between their veins: many arcs |
 | `maru-ni-tachi-aoi` | 11658 | leaves of many small cells between their veins: many arcs |
 | `itowa-ni-itsutsu-ura-aoi` | 6417 | leaves of many small cells between their veins: many arcs |
+| `ken-mitsu-aoi` | 13385 | leaves of many small cells between their veins: many arcs |
 | `awa-no-maru` | 6715 | many fine details |
 | `muko-neji-ume` | 8182 | many fine details |
 | `mitsu-yose-ura-ume` | 6382 | many fine details |
@@ -24,11 +29,15 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `maru-ni-mitsu-gashiwa` | 8302 | scalloped leaves with fine veins cut out: many curves |
 | `hosowa-ni-imo-kashiwa` | 6314 | many fine details |
 | `kokonoe-giku` | 6874 | many fine details |
+| `mitsuba-ura-hon-giku` | 11281 | many fine details |
 | `mitsu-kiku-bishi` | 6728 | many fine details |
+| `ouchi-kiku-guruma` | 7411 | many fine details |
 | `goshichi-no-kiri` | 7180 | scalloped leaves with fine veins cut out: many curves |
 | `oribe-kiri` | 8370 | scalloped leaves with fine veins cut out: many curves |
 | `uzumi-kiri` | 6451 | scalloped leaves with fine veins cut out: many curves |
+| `kiri-bishi` | 6477 | scalloped leaves with fine veins cut out: many curves |
 | `hana-kiri-guruma` | 7563 | scalloped leaves with fine veins cut out: many curves |
+| `kokumochi-gosan-no-kiri` | 7348 | scalloped leaves with fine veins cut out: many curves |
 | `mitsu-kohone` | 7351 | many fine details |
 | `futatsu-tsuru-kohone` | 6772 | many fine details |
 | `kohone-bishi` | 6155 | many fine details |
@@ -51,18 +60,23 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `okubo-fuji` | 8000 | many fine details |
 | `muko-botan` | 8037 | many fine details |
 | `ura-botan` | 7487 | many fine details |
+| `hosowa-mitsu-matsu` | 10961 | many fine details |
+| `chuwa-itsutsu-matsu` | 17630 | many fine details |
 | `sasa-rindo` | 13599 | many fine details |
 | `mitsu-kumiawase-itayagai` | 12449 | many fine details |
+| `kabuto-gai` | 10906 | many fine details |
 | `mukai-itayagai` | 9153 | many fine details |
 | `yotsu-itayagai` | 11829 | many fine details |
 | `yatsu-takanoha` | 10150 | many fine details |
 | `agehacho` | 9429 | many fine details |
+| `cho-domoe` | 16419 | many fine details |
 | `maru-ni-agehacho` | 11579 | many fine details |
 | `tsuru-no-maru` | 15852 | many fine details |
 | `mitsu-ken-kara-uchiwa` | 6218 | many fine details |
 | `mutsu-musubi-kamashiki` | 6347 | many fine details |
 | `yatsu-yaguruma` | 7033 | many fine details |
 | `mitsu-yuiwata` | 6569 | many fine details |
+| `karakusa-wa` | 8607 | many fine details |
 
 ## Worth knowing
 
