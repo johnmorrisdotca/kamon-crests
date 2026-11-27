@@ -76,21 +76,26 @@ Every crest's record carries `stats`: what a compass and a ruler do to draw it. 
 | `circles` | 円 | The compass circles struck, each in full: the unit's, and the unit's again at each other place a turn or a mirror builds. A circle that lands on one already struck, as one about the crest's centre does at every place, counts once. |
 | `lines` | 直線 | The straight lines ruled, counted the same way: at every place, and once where one lands on a line already ruled. A guide of several edges, such as a square, counts each edge. |
 | `arcs` | 弧 | The arcs inked, at every place. Arcs that follow one another along one struck circle are one arc, so a whole circle is one. A curve of a crest still traced from a book counts as one, so those crests have several hundred. |
-| `steps` | 手順 | The steps of the construction: each guide, each shape or unit drawn, each turn, and the rubbing out. |
+| `steps` | アニメーションの手順 | Steps in the animation, including stages such as fading the guides. |
+| `workSteps` | 手数 | Guides struck or ruled, outline runs inked, and regions filled. |
+| `estimatedSeconds` | 推定時間 | Estimated working seconds, using fixed drawing rates. |
+| `difficulty` | 難しさ | The precision needed for short outlines, small parts and fine spacing, among other features. |
+| `inkedLines`, `inkedArcs` | 墨を入れる直線と弧 | Continuous straight and curved ink runs. A run along the same line or circle in the same direction counts once. |
+| `regionsFilled` | 塗る面 | Regions shaded, including separate filled regions within one shape. |
 | `widths` | コンパス幅 | The distinct compass widths: the radii of the circles. A width used at five places is one width. |
 | `fills` | 塗り | The solid shapes. |
-| `score` | 点数 | Three for each arc, two for each circle, one for each line, five for each compass width after the first: see Complexity below. |
+| `score` | 点数 | Estimated working time divided by six seconds and rounded, plus difficulty. |
 | `meter` | 複雑さ | The score on a fixed scale of 0 to 100. |
 | `grade` | 級 | The score in five grades, 1 (Simple) to 5 (Master). |
 | `symmetry` | 対称 | `turns`: how many places the finished crest can be turned to and look the same (1 is none, 0 is any: a circle). `mirror`: whether it has a mirror line. |
 
-The demo's card says them in a line, `Circles 12 · Ruled lines 6 · Steps 23 · Compass widths 3`, and in Japanese `円 12・直線 6・手順 23・コンパス幅 3種`.
+The demo card shows working steps, estimated time, difficulty and construction counts.
 
 ```ts
 import { manifest } from "@johnmorrisdotca/kamon-crests/manifest";
 import { findCrests } from "@johnmorrisdotca/kamon-crests/search";
 
-manifest("janome")?.stats;                          // { score: 15, meter: 29, grade: 1, circles: 2, lines: 0, arcs: 2, steps: 8, widths: 2, fills: 1, symmetry: { turns: 0, mirror: true } }
+manifest("janome")?.stats.workSteps;                       // 5
 findCrests({ circles: 5 });                         // every crest of exactly five circles
 findCrests({ circles: { min: 10 } });               // of ten circles or more; `max` is the other end
 findCrests({ sort: "strokes" });                    // fewest strokes first, as a dictionary orders kanji by 画数
@@ -101,7 +106,7 @@ findCrests({ ring: true, sort: "arcs", order: "desc" });
 
 ## Complexity
 
-A crest's **score** is `3 × arcs + 2 × circles + lines + 5 × (compass widths − 1)`: an arc is the most careful work, and resetting the compass is the slowest move. Its **meter** puts the score on a fixed scale of 0 to 100 (25 for each tenfold), and its **grade** is the score in five bands at round numbers (25, 100, 300, 1000), 1 (Simple) to 5 (Master). They are `stats.score`, `stats.meter` and `stats.grade` in the record; [Complexity](complexity.md) gives the reasons. Crests of one score are ordered by their `steps`, fewest first, and then as the catalogue has them. The snake's eye scores 15 (meter 29); the hollyhock in a ring scores 1249 (meter 77).
+The **score** combines estimated working time with difficulty. The **meter** puts it on a fixed scale from 0 to 100 and the **grade** places it in one of five bands from Simple to Master. Crests with the same score rank by estimated time and then by catalogue order. [Complexity](complexity.md)
 
 ```ts
 import { findCrests, rankCrests, topCrests } from "@johnmorrisdotca/kamon-crests/search";

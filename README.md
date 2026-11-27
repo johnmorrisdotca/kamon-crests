@@ -338,7 +338,7 @@ Every export has a summary, its parameters and what it returns, and an example, 
 | `crestConstruction(id)` | `/load` | The line of text about how it is set out, `{ en, ja }`; not on the manifest's records. |
 | `animatedCrest(id, options?)` | `/load` | Its animated SVG. |
 | `findCrests(query)` | `/search` | Crests by parts, names, houses, users and counts (circles, lines, arcs, steps), sorted by any of them. |
-| `rankCrests(options?, records?)` | `/search` | Crests from the simplest to the most complex: by score (weighted towards arcs and compass widths), or any count. |
+| `rankCrests(options?, records?)` | `/search` | Crests from the simplest to the most complex by default, with rankings for working steps, estimated time and other measures. |
 | `topCrests(n?, records?)` | `/search` | The `n` most complex crests. `GRADES` names the five grades of `stats.grade`. |
 | `facets(records?)` | `/search` | How many crests have each part. |
 | `isolated(construction, part, show?)` | `/animate` | One part's steps, the rest of the crest faint: what `<kamon-crest>.isolate(part)` shows. |

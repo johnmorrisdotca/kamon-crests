@@ -121,6 +121,8 @@ describe("findCrests by the counts", () => {
       expect(record.stats.lines).toBe(0);
     }
     expect(ids({ widths: { min: 1000 } })).toEqual([]);
+    expect(ids({ workSteps: 3 })).toEqual(["kokumochi"]);
+    for (const record of findCrests({ estimatedSeconds: { max: 60 } })) expect(record.stats.estimatedSeconds).toBeLessThanOrEqual(60);
   });
 
   it("sorts by a count or by strokes, as kanji are by theirs, fewest first unless asked, ties in the catalogue's order", () => {
@@ -139,7 +141,7 @@ describe("findCrests by the counts", () => {
     const scores = findCrests({ sort: "score" }).map((record) => record.stats.score);
     expect(scores).toEqual([...scores].sort((a, b) => a - b));
     expect(ids({ score: { max: 15 } })).toContain("janome");
-    expect(findCrests({ grade: 4 }).every((record) => record.stats.score >= 300 && record.stats.score < 1000)).toBe(true);
+    expect(findCrests({ grade: 4 }).every((record) => record.stats.score >= 225 && record.stats.score < 700)).toBe(true);
     expect(findCrests({ grade: 4 }).length).toBeGreaterThan(0);
     expect(findCrests({ meter: { min: 70 } }).map((record) => record.stats.meter).every((meter) => meter >= 70)).toBe(true);
     expect(ids({ meter: { min: 70 } })).toContain("mitsuba-aoi");
@@ -147,11 +149,7 @@ describe("findCrests by the counts", () => {
 });
 
 describe("rankCrests", () => {
-  it("scores a crest three for an arc, two for a circle, one for a line and five for each compass width after the first", () => {
-    for (const record of MANIFEST) expect(record.stats.score, record.id).toBe(3 * record.stats.arcs + 2 * record.stats.circles + record.stats.lines + 5 * Math.max(0, record.stats.widths - 1));
-  });
-
-  it("ranks every crest from the simplest, ties by the steps and then by the catalogue", () => {
+  it("ranks every crest from the simplest, ties by estimated time and then by the catalogue", () => {
     const ranked = rankCrests({ redrawing: true });
     expect(ranked).toHaveLength(MANIFEST.length);
     expect(new Set(ranked).size).toBe(MANIFEST.length);
@@ -160,12 +158,12 @@ describe("rankCrests", () => {
       const before = ranked[i - 1];
       expect(before.stats.score).toBeLessThanOrEqual(record.stats.score);
       if (before.stats.score !== record.stats.score) return;
-      expect(before.stats.steps).toBeLessThanOrEqual(record.stats.steps);
-      if (before.stats.steps === record.stats.steps) expect(MANIFEST.indexOf(before)).toBeLessThan(MANIFEST.indexOf(record));
+      expect(before.stats.estimatedSeconds).toBeLessThanOrEqual(record.stats.estimatedSeconds);
+      if (before.stats.estimatedSeconds === record.stats.estimatedSeconds) expect(MANIFEST.indexOf(before)).toBeLessThan(MANIFEST.indexOf(record));
     });
-    // Two crests of one score that differ in their steps, put in the catalogue the other way round.
+    // Two crests of one score that differ in their estimated time, put in the catalogue the other way round.
     const base = MANIFEST[0];
-    const more = { ...base, id: "more", stats: { ...base.stats, steps: base.stats.steps + 1 } };
+    const more = { ...base, id: "more", stats: { ...base.stats, estimatedSeconds: base.stats.estimatedSeconds + 1 } };
     expect(rankCrests({}, [more, base]).map((record) => record.id)).toEqual([base.id, "more"]);
     expect(rankCrests({ order: "desc" }, [base, more]).map((record) => record.id)).toEqual(["more", base.id]);
   });

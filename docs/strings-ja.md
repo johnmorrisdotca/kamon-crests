@@ -2504,7 +2504,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `latest_more` | 以前の更新を表示 | Show older |
 | demo `latest_empty` | 家紋の更新はまだありません。 | No crest updates yet. |
 | demo `blurb_catalogue` | 家紋を、枠・図柄・数・配置といった構成部品から探せます。開くと、描かれていく様子が見られます。 | Find a crest by what it is made of: its frame, its motif, how many of it there are and how they are set out. Open one to watch it drawn. |
-| demo `blurb_complexity` | すべての家紋を、簡単なものから複雑なものへ並べます。点数は、弧一つを3、円一つを2、直線一本を1、コンパスの幅を変えるごとに5として数えます。複雑さは、その点数を0から100の決まった目盛りに直したもので、入門から達人までの五つの級に分かれます。同じ点数の家紋は手順の少ない順です。どの数でも並べ替えられ、部品で絞り込めます。開くと、描かれていく様子が見られます。昔の紋帳からなぞった家紋は、コンパスと定規で描き直しているところです。それまでは数が実際より多く出てしまうので、色をうすくして最後に並べています。 | Every crest from the simplest to the most complex. A crest's score is three for each arc inked, two for each circle struck, one for each ruled line and five for each compass width after the first; the meter puts it on a fixed scale of 0 to 100, in five grades from Simple to Master. Crests of one score are ordered by their steps. Rank by any count, narrow by the parts, and open one to watch it drawn. The crests still traced from the crest book are being redrawn with compass and ruler: until then their counts say too much, so they are greyed and come last. |
+| demo `blurb_complexity` | すべての家紋を、簡単なものから複雑なものへ並べます。複雑さは作図の推定時間に難しさを少し加え、0から100の目盛りと入門から達人までの五つの級で表します。手数は補助線を引く、輪郭に墨を入れる、面を塗る作業の数です。分で示す時間は目安です。難しさは形を描くときに必要な精度を表します。どの数でも並べ替えられ、部品で絞り込めます。コンパスと定規で描き直している家紋は最後に並べます。 | Every crest from the simplest to the most complex. Complexity adds a small difficulty adjustment to the estimated working time and puts the result on a fixed scale of 0 to 100, from Simple to Master. Steps count guides, inked outlines and filled regions. The time in minutes is an estimate. Difficulty describes how precisely the shapes must be drawn. Sort by any measure and filter by part. Crests being redrawn as compass constructions appear last. |
 | demo `sort` | 並べ方 | Rank by |
 | demo `order` | 順番 | Order |
 | demo `order_asc` | 簡単な順 | Simplest first |
@@ -2558,7 +2558,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `player_play` | 再生 | Play |
 | demo `player_pause` | 一時停止 | Pause |
 | demo `player_forward` | 次の手順 | Step forward |
-| demo `player_scrub` | 手順 | Step |
+| demo `player_scrub` | アニメーションの手順 | Animation steps |
 | demo `options` | オプション | Options |
 | demo `colours` | 色 | Colours |
 | demo `ink` | 家紋の色 | Ink |
@@ -2574,7 +2574,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `colour_white` | 白 | White |
 | demo `colour_cream` | クリーム色 | Cream |
 | demo `colour_tan` | ベージュ | Tan |
-| demo `step_of` | {total}手順中の{n} | Step {n} of {total} |
+| demo `step_of` | アニメーションの手順 {n} / {total} | Animation step {n} of {total} |
 | demo `done` | 完成 | Finished |
 | demo `parts` | 構成部品 | Parts |
 | demo `part_hint` | 部品を押すと、その部品だけが見え、説明が出ます。もう一度押すか Esc で、家紋全体に戻ります。 | Press a part to see it alone and what it is. Press it again, or Esc, for the whole crest. |
@@ -2593,7 +2593,11 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `stat_circles` | 円 | Circles |
 | demo `stat_lines` | 直線 | Ruled lines |
 | demo `stat_arcs` | 弧 | Arcs |
-| demo `stat_steps` | 手順 | Steps |
+| demo `stat_steps` | アニメーションの手順 | Animation steps |
+| demo `stat_workSteps` | 手数 | Steps |
+| demo `stat_estimatedSeconds` | 推定時間 | Estimated time |
+| demo `stat_difficulty` | 難しさ | Difficulty |
+| demo `estimated_minutes` | {n}分 | {n} min |
 | demo `stat_widths` | コンパス幅 | Compass widths |
 | demo `stat_fills` | 塗り | Fills |
 | demo `stat_symmetry` | 対称 | Symmetry |

@@ -2,32 +2,30 @@
 title: Complexity
 section: concept
 order: 10
-description: A crest's score, its meter of 0 to 100 and its grade, and why arcs and compass widths weigh most.
+description: How working steps, estimated time and difficulty give a crest its complexity score, meter and grade.
 ---
-# Complexity: the score, the meter and the grade
 
-How hard a crest is to draw, as one number a page can sort by and show. It is made from the crest's counts and nothing else, so it is never typed by hand. The Japanese is in [ja/complexity.md](ja/complexity.md).
+# Complexity
+
+Complexity combines estimated working time with the precision each crest requires. The catalogue also ranks by Steps, Estimated time and Difficulty independently. [日本語](ja/complexity.md)
 
 ## The formula
 
 ```
-score = 3 × arcs + 2 × circles + 1 × lines + 5 × (compass widths − 1)
-meter = round(25 × log10(score)), kept between 0 and 100
-grade = 1 to 5, in bands of the score: under 25, 25 to 99, 100 to 299, 300 to 999, 1000 and over
+score = round(estimated working seconds ÷ 6) + difficulty
+meter = round(25 × log10(max(1, score))), kept between 0 and 100
+grade = 1 to 5, with minimum scores of 0, 25, 75, 225 and 700
 ```
 
-The counts are what the animation does, over every place a turn or a mirror builds ([the counts](parts-and-search.md)): the arcs inked, the circles struck, the lines ruled, and the distinct compass widths.
+## What each measure counts
 
-## Why these weights
-
-- **An arc is 3.** Inking an arc is the most careful work in a crest: the pen follows the circle only between two crossings, and must start and stop exactly on them.
-- **A circle is 2.** A circle is struck in one sweep, but its point has to be set on the right centre first.
-- **A line is 1.** A ruled line is the quickest stroke: two points and the ruler.
-- **A compass width after the first is 5.** Resetting the compass is the slowest move of all: the width is measured again, and every circle of the old width has to be done before it. A crest of thirty widths is far more work than one of three with as many circles.
+- **Steps** counts guides struck or ruled, outline runs inked and regions filled, including the work at each turned or mirrored place. A full circle is one run. Black disc takes three working steps. Its animation uses six steps to show the work.
+- **Estimated time** gives each action a setup cost and adds smaller amounts for travel, inked area and compass changes. The time shown in minutes is an estimate.
+- **Difficulty** estimates the precision needed for short outline runs, small parts, tight joins and curves, very fine spaces, diagonal lines and distinct compass settings. A long stroke can take more time while requiring less precision.
 
 ## The meter
 
-The meter is only the bar: the score on a scale of 0 to 100, for showing. It is fixed, not relative to the other crests: a crest keeps its meter as crests are added. It goes up 25 for each tenfold of the score.
+The meter shows the score on a fixed scale from 0 to 100. It goes up by 25 for each tenfold increase in score.
 
 | Score | 1 | 10 | 100 | 1000 | 10000 |
 | --- | --- | --- | --- | --- | --- |
@@ -40,12 +38,12 @@ The grades are bands of the score, at round numbers. They are fixed too, so a cr
 | Grade | Score | English | 日本語 |
 | --- | --- | --- | --- |
 | 1 | under 25 | Simple | 入門 |
-| 2 | 25 to 99 | Easy | 初級 |
-| 3 | 100 to 299 | Moderate | 中級 |
-| 4 | 300 to 999 | Hard | 上級 |
-| 5 | 1000 and over | Master | 達人 |
+| 2 | 25 to 74 | Easy | 初級 |
+| 3 | 75 to 224 | Moderate | 中級 |
+| 4 | 225 to 699 | Hard | 上級 |
+| 5 | 700 and over | Master | 達人 |
 
-The Japanese names have not yet been checked by a native reader. Today the snake's eye scores 15 (Simple, meter 29) and the hollyhock in a ring 1249 (Master, meter 77); every grade is in use.
+Snake’s eye takes five working steps. It scores 9, with a meter of 24 and a grade of Simple.
 
 ## In code
 
@@ -53,11 +51,12 @@ The Japanese names have not yet been checked by a native reader. Today the snake
 import { GRADES, findCrests, rankCrests, topCrests } from "@johnmorrisdotca/kamon-crests/search";
 import { manifest } from "@johnmorrisdotca/kamon-crests/manifest";
 
-const stats = manifest("maru-ni-kikyo")?.stats;
-console.log(stats?.score, stats?.meter, stats?.grade);   // 216 58 3
+const stats = manifest("janome")?.stats;
+console.log(stats?.workSteps, stats?.score);           // 5 9
 console.log(GRADES[2].en, GRADES[2].ja);                 // "Moderate" "中級"
 
 rankCrests();                        // every crest by its score, the simplest first
+rankCrests({ by: "workSteps" });     // every crest by its working steps
 topCrests(5);                        // the five most complex
 findCrests({ grade: 4 });            // every Hard crest
 findCrests({ meter: { min: 70 } });  // by the meter, like any count

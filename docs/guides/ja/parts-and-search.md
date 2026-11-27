@@ -76,21 +76,26 @@ findCrests({ motifFamily: "fuji" });                          // その種類だ
 | `circles` | Circles | コンパスで描く円（どれも一周分）。アニメーションが実際に描く数で、回したり裏返したりして作る位置では、その位置でも数えます。すでに描いた円と重なる円（家紋の中心を中心とする円など）は一つと数えます。 |
 | `lines` | Ruled lines | 定規で引く直線。円と同じ数え方で、どの位置でも数え、すでに引いた直線と重なるものは一つです。四角のように辺がいくつもある補助線は、辺ごとに数えます。 |
 | `arcs` | Arcs | 墨を入れる弧（どの位置でも数えます）。同じ円の上で続く弧は一つと数えるので、円一周は一つです。まだ本からなぞっている家紋は曲線一つを一つと数えるため、数百になります。 |
-| `steps` | Steps | 作図の手順の数。補助線、描く形、回して写す手順、補助線を消す手順を数えます。 |
+| `steps` | Animation steps | 補助線を消すなどの段階も含む、アニメーションの手順の数。 |
+| `workSteps` | Steps | 補助線を引く、輪郭に墨を入れる、面を塗る作業の数。 |
+| `estimatedSeconds` | Estimated time | 決まった作業時間をもとに見積もった秒数。 |
+| `difficulty` | Difficulty | 短い輪郭、小さな部品や細いすき間などから見積もった、作図に必要な精度。 |
+| `inkedLines`・`inkedArcs` | Inked lines and arcs | 墨を入れる直線と弧の数。同じ線や円に沿って同じ向きに続く箇所は一つです。 |
+| `regionsFilled` | Filled regions | 塗る面の数。一つの形に別々の面があれば、それぞれを数えます。 |
 | `widths` | Compass widths | コンパスの幅の種類。円の半径が何種類あるかです。 |
 | `fills` | Fills | 塗りつぶした形の数。 |
-| `score` | Score | 点数。弧一つを3、円一つを2、直線一本を1、コンパスの幅を変えるごとに5と数えます。下の「複雑さ」を見てください。 |
+| `score` | Score | 推定時間を6秒で1点として四捨五入し、難しさを加えた点数。 |
 | `meter` | Complexity | 点数を0から100の決まった目盛りに直したもの。 |
 | `grade` | Grade | 点数を五つに分けた級。1（入門）から5（達人）まで。 |
 | `symmetry` | Symmetry | `turns`：仕上がりの家紋を回して同じに見える位置の数（1はなし、0は円のようにどの向きでも同じ）。`mirror`：線対称かどうか。 |
 
-デモのカードには `円 12・直線 6・手順 23・コンパス幅 3種` のように一行で出ます。英語では `Circles 12 · Ruled lines 6 · Steps 23 · Compass widths 3` です。
+デモのカードには作図の手数、推定時間、難しさなどが並びます。
 
 ```ts
 import { manifest } from "@johnmorrisdotca/kamon-crests/manifest";
 import { findCrests } from "@johnmorrisdotca/kamon-crests/search";
 
-manifest("janome")?.stats;                          // { score: 15, meter: 29, grade: 1, circles: 2, lines: 0, arcs: 2, steps: 8, widths: 2, fills: 1, symmetry: { turns: 0, mirror: true } }
+manifest("janome")?.stats.workSteps;                       // 5
 findCrests({ circles: 5 });                         // 円がちょうど五つの家紋すべて
 findCrests({ circles: { min: 10 } });               // 円が十以上。`max` で上の端を決めます
 findCrests({ sort: "strokes" });                    // 画数の少ない順。漢字を画数で並べるのと同じです
@@ -101,7 +106,7 @@ findCrests({ ring: true, sort: "arcs", order: "desc" });
 
 ## 複雑さ
 
-家紋の**点数**（`score`）は `3 × 弧 + 2 × 円 + 直線 + 5 ×（コンパスの幅の種類 − 1）` です。弧がいちばん気を使う作業で、コンパスの幅を変えるのがいちばん時間のかかる動きだからです。**複雑さ**（`meter`）は点数を0から100の決まった目盛りに直したもの、**級**（`grade`）は点数をきりのよい数（25、100、300、1000）で五つに分けたものです。レコードの `stats.score`、`stats.meter`、`stats.grade` に入っています。くわしくは[複雑さ](complexity.md)を見てください。同じ点数の家紋は `steps`（手順）の少ない順、その次は一覧の順に並びます。蛇の目は15点（目盛り29）、丸に三つ葉葵は1249点（目盛り77）です。
+点数（`score`）は、作図の推定時間と難しさを合わせたものです。目盛り（`meter`）は0から100で、級（`grade`）は入門から達人までの五段階です。同じ点数の家紋は、推定時間の短い順、その次は一覧の順に並びます。[複雑さ](complexity.md)
 
 ```ts
 import { findCrests, rankCrests, topCrests } from "@johnmorrisdotca/kamon-crests/search";

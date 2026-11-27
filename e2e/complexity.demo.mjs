@@ -16,11 +16,11 @@ test("ranks every crest from the simplest, each with its counts under it, withou
   const waiting = await page.getByTestId("grid").locator("li button.redrawing").count();
   expect(waiting, "some crests are still being redrawn").toBeGreaterThan(0);
   await expect(page.getByTestId("grid").locator(".counts")).toHaveCount(all - waiting);
-  await expect(page.getByTestId("tile-janome").locator(".counts")).toHaveText("Score 15 · Circles 2 · Ruled lines 0 · Arcs 2 · Steps 8");
+  await expect(page.getByTestId("tile-janome").locator(".counts")).toHaveText("Score 9 · Steps 5 · Circles 2 · Ruled lines 0 · Arcs 2");
   // Each has its meter, a bar as long as its complexity out of 100, and its grade in words.
   await expect(page.getByTestId("grid").locator(".meter")).toHaveCount(all - waiting);
-  await expect(page.getByTestId("tile-janome").locator(".grade")).toHaveText("Complexity 29 · Simple");
-  expect(await page.getByTestId("tile-janome").locator(".meter i").evaluate((bar) => bar.style.width)).toBe("29%");
+  await expect(page.getByTestId("tile-janome").locator(".grade")).toHaveText("Complexity 24 · Simple");
+  expect(await page.getByTestId("tile-janome").locator(".meter i").evaluate((bar) => bar.style.width)).toBe("24%");
   await expect(page.getByTestId("tile-tachibana").locator(".meter")).toHaveCount(0);
   const ranked = await scores(page);
   expect(ranked).toEqual([...ranked].sort((a, b) => a - b));
@@ -56,10 +56,10 @@ test("ranks by any count, either way, and narrows by the parts chips", async ({ 
   await page.getByRole("tab", { name: "Catalogue" }).click();
   await expect(page.getByTestId("grid").locator("li")).toHaveCount(ids.length);
   await expect(page.getByTestId("sort-row")).toBeHidden();
-  await page.goto("/?tab=complexity&by=steps&order=desc&lang=ja");
+  await page.goto("/?tab=complexity&by=workSteps&order=desc&lang=ja");
   await expect(page.getByRole("tab", { name: "複雑さ" })).toHaveAttribute("aria-selected", "true");
-  await expect(page.getByTestId("sort-row").getByRole("button", { name: "手順" })).toHaveAttribute("aria-pressed", "true");
-  await expect(page.getByTestId("tile-janome").locator(".counts")).toHaveText("点数 15・手順 8・円 2・直線 0・弧 2");
+  await expect(page.getByTestId("sort-row").getByRole("button", { name: "手数" })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByTestId("tile-janome").locator(".counts")).toHaveText("点数 9・手数 5・円 2・直線 0・弧 2");
 });
 
 test("opens a ranked crest's card and draws it", async ({ page }) => {
@@ -67,7 +67,7 @@ test("opens a ranked crest's card and draws it", async ({ page }) => {
   await page.getByTestId("tile-mikazuki").click();
   await expect(page.getByTestId("detail")).toBeVisible();
   await expect(page.getByTestId("stats")).toContainText("Circles 2");
-  await expect(page.getByTestId("caption")).toContainText(/Step \d+ of \d+/);
+  await expect(page.getByTestId("caption")).toContainText(/Animation step \d+ of \d+/);
   await expect(page.getByTestId("caption")).toHaveText("Finished", { timeout: 20000 });
 });
 

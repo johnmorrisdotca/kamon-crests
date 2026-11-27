@@ -1,5 +1,6 @@
 // The entry @johnmorrisdotca/kamon-crests/search: find crests by their parts, their names, their families and who uses them.
 
+import { GRADE_MINIMA } from "./complexity-grades.js";
 import { MANIFEST, MOTIF_FAMILIES, manifest } from "./manifest.js";
 import type { CrestRecord, CrestStats, MotifFamily } from "./manifest.js";
 import { motifTerm, term } from "./parts.js";
@@ -69,16 +70,15 @@ export interface CrestQuery extends Partial<Record<CrestCount, CountRange>> {
   /** True for crests that have a present-day user; a kind ("company", "government", "shrine-temple", "town", "team", "other") for crests used by that kind. */
   usedBy?: boolean | "company" | "government" | "shrine-temple" | "town" | "team" | "other";
   /**
-   * Put the crests found in order of a count rather than of the catalogue: `score`, `meter`, `grade`, `circles`, `lines`, `arcs`, `steps`,
-   * `widths` or `fills`. `strokes` is circles, lines and arcs together, as a dictionary orders kanji by their strokes. Crests that
-   * tie keep the catalogue's order; `rankCrests()` breaks ties by the steps.
+   * Put the crests found in order of a numeric stat, such as `score`, `workSteps`, `estimatedSeconds` or `difficulty`.
+   * `strokes` is circles, lines and arcs together, as a dictionary orders kanji by their strokes. Crests that tie keep the catalogue's order.
    */
   sort?: CrestCount | "strokes";
   /** With `sort`: `asc` (the default) puts the fewest first, `desc` the most. */
   order?: "asc" | "desc";
 }
 
-const COUNTS: CrestCount[] = ["score", "meter", "grade", "circles", "lines", "arcs", "steps", "widths", "fills"];
+const COUNTS: CrestCount[] = ["score", "meter", "grade", "circles", "lines", "arcs", "steps", "widths", "fills", "workSteps", "estimatedSeconds", "difficulty", "inkedLines", "inkedArcs", "regionsFilled"];
 
 /**
  * Folds case, accents and macrons, katakana to hiragana, long vowels written out ("ou", "oo", "uu") to one vowel, and drops
@@ -230,16 +230,16 @@ export const findCrests = (query: CrestQuery = {}): CrestRecord[] => {
  * ```
  */
 export const GRADES: readonly { grade: 1 | 2 | 3 | 4 | 5; from: number; en: string; ja: string }[] = [
-  { grade: 1, from: 0, en: "Simple", ja: "入門" },
-  { grade: 2, from: 25, en: "Easy", ja: "初級" },
-  { grade: 3, from: 100, en: "Moderate", ja: "中級" },
-  { grade: 4, from: 300, en: "Hard", ja: "上級" },
-  { grade: 5, from: 1000, en: "Master", ja: "達人" },
+  { grade: 1, from: GRADE_MINIMA[0], en: "Simple", ja: "入門" },
+  { grade: 2, from: GRADE_MINIMA[1], en: "Easy", ja: "初級" },
+  { grade: 3, from: GRADE_MINIMA[2], en: "Moderate", ja: "中級" },
+  { grade: 4, from: GRADE_MINIMA[3], en: "Hard", ja: "上級" },
+  { grade: 5, from: GRADE_MINIMA[4], en: "Master", ja: "達人" },
 ];
 
 /**
- * Crests in order of how much there is to draw: by their complexity score (`stats.score`, weighted towards arcs) from the simplest,
- * unless another count or the other order is asked for. Crests that tie are ordered by their score, then by their steps, then as
+ * Crests in order of how much there is to draw: by their complexity score (`stats.score`, time and precision) from the simplest,
+ * unless another count or the other order is asked for. Crests that tie are ordered by their score, then by estimated time, then as
  * the catalogue has them. The crests still being redrawn (`redrawing` in the record: traced from a crest book, so their arcs are
  * many more than there is to draw) are ranked among themselves and come last, either way.
  *
@@ -262,7 +262,7 @@ export const rankCrests = (options: { by?: CrestCount; order?: "asc" | "desc"; r
   const way = options.order === "desc" ? -1 : 1;
   const last = (record: CrestRecord): number => (options.redrawing !== true && record.redrawing === true ? 1 : 0);
 
-  return [...records].sort((a, b) => last(a) - last(b) || way * (a.stats[by] - b.stats[by] || a.stats.score - b.stats.score || a.stats.steps - b.stats.steps) || MANIFEST.indexOf(a) - MANIFEST.indexOf(b));
+  return [...records].sort((a, b) => last(a) - last(b) || way * (a.stats[by] - b.stats[by] || a.stats.score - b.stats.score || a.stats.estimatedSeconds - b.stats.estimatedSeconds) || MANIFEST.indexOf(a) - MANIFEST.indexOf(b));
 };
 
 /**

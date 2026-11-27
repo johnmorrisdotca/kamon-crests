@@ -29,11 +29,15 @@ const say = (key, values) => {
 const ja = () => language.lang === "ja";
 const nameOf = (record) => (ja() ? record.name.ja : record.name.en);
 const termName = (one) => (ja() ? one.ja : one.en);
-const COUNTS = ["circles", "lines", "arcs", "steps", "widths", "fills"];
+const COUNTS = ["workSteps", "estimatedSeconds", "difficulty", "circles", "lines", "arcs", "widths", "fills"];
+const RANKINGS = ["score", ...COUNTS, "steps"];
+const rankingName = (key) => say(key === "score" ? "complexity" : `stat_${key}`);
+const minutes = (seconds) => say("estimated_minutes", { n: (seconds / 60).toFixed(2) });
 // A crest's counts in words: 円 12・直線 6・手順 23・コンパス幅 3種.
 const statsText = (stats, keys = [...COUNTS, "symmetry"]) =>
   keys
     .map((key) => {
+      if (key === "estimatedSeconds") return `${say("stat_estimatedSeconds")} ${minutes(stats.estimatedSeconds)}`;
       if (key !== "symmetry") return `${say(`stat_${key}`)} ${stats[key]}${key === "widths" && ja() ? "種" : ""}`;
       const bits = [stats.symmetry.turns === 0 ? say("sym_any") : stats.symmetry.turns > 1 ? say("sym_turns", { n: stats.symmetry.turns }) : "", stats.symmetry.mirror ? say("sym_mirror") : ""].filter(Boolean);
       return `${say("stat_symmetry")} ${bits.length === 0 ? say("sym_none") : bits.join(ja() ? "・" : ", ")}`;
@@ -56,7 +60,7 @@ const initialTab = pick(asked.get("tab"), TABS, "catalogue");
 const browse = ["catalogue", "complexity"].includes(initialTab) ? asked : new URLSearchParams();
 const state = {
   tab: initialTab,
-  by: pick(browse.get("by"), ["score", ...COUNTS], "score"),
+  by: pick(browse.get("by"), RANKINGS, "score"),
   order: pick(browse.get("order"), ["asc", "desc"], "asc"),
   query: (browse.get("q") ?? "").slice(0, 80),
   frame: pick(browse.get("frame"), FRAME_CHOICES, FILTER_DEFAULTS.frame),
@@ -153,7 +157,7 @@ const paintActiveFilters = (ranked) => {
     ["arrangement", state.arrangement !== FILTER_DEFAULTS.arrangement, ARRANGEMENTS.find((one) => one.id === state.arrangement)?.[language.lang] ?? say("arrangement"), FILTER_DEFAULTS.arrangement],
     ["used", state.used, say("used_yes"), FILTER_DEFAULTS.used],
     ["grouped", !ranked && state.grouped, say("group_motif"), FILTER_DEFAULTS.grouped],
-    ["by", ranked && state.by !== "score", say(`stat_${state.by}`), "score"],
+    ["by", ranked && state.by !== "score", rankingName(state.by), "score"],
     ["order", ranked && state.order !== "asc", say(`order_${state.order}`), "asc"],
   ].filter(([, chosen]) => chosen);
   const list = $("active-filters");
@@ -181,7 +185,7 @@ const renderCatalogue = () => {
   $("catalogue-panel").setAttribute("aria-labelledby", `tab-${state.tab}`);
   $("sort-row").parentElement.hidden = !ranked;
   $("order-row").parentElement.hidden = !ranked;
-  choiceRow($("sort-row"), ["score", ...COUNTS].map((key) => [key, say(`stat_${key}`), undefined]), state.by, (value) => {
+  choiceRow($("sort-row"), RANKINGS.map((key) => [key, rankingName(key), undefined]), state.by, (value) => {
     state.by = value;
     refresh();
   });
@@ -302,7 +306,7 @@ const crestTile = (record, ranked, inFrames = 0) => {
     bar.firstChild.style.width = `${record.stats.meter}%`;
     tile.querySelector(".label").append(bar, make("small", { className: "grade", textContent: complexityText(record.stats) }));
   }
-  if (ranked && !redrawing) tile.querySelector(".label").append(make("small", { className: "counts", textContent: statsText(record.stats, [...new Set(["score", state.by, "circles", "lines", "arcs", "steps"])]) }));
+  if (ranked && !redrawing) tile.querySelector(".label").append(make("small", { className: "counts", textContent: statsText(record.stats, [...new Set(["score", "workSteps", state.by, "circles", "lines", "arcs"])]) }));
   if (redrawing) tile.querySelector(".label").append(make("small", { className: "note", textContent: say("being_redrawn") }));
   if (!ranked && record.redrawing !== true) previewTile(tile, picture, "catalogue");
   tile.addEventListener("click", () => openCrest(record.id));

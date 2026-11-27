@@ -64,7 +64,7 @@ test("opens a crest, draws it step by step, and ends on the finished crest", asy
   await expect(page.getByTestId("construction-note")).toHaveText(/^[^ぁ-んァ-ヶ一-龠]{30,}$/);
   const crest = page.getByTestId("detail-crest");
   await expect(crest.locator("svg style")).toHaveCount(1);
-  await expect(page.getByTestId("caption")).toContainText(/Step \d+ of \d+/);
+  await expect(page.getByTestId("caption")).toContainText(/Animation step \d+ of \d+/);
   // The caption names what is being drawn, and the drawing ends.
   await expect(page.getByTestId("caption")).toHaveText("Finished", { timeout: 20000 });
   // Draw it again.
@@ -88,7 +88,7 @@ test("has the player on the card: pause and play, a step back and forward, a scr
   const at = await crest.evaluate((e) => e.at);
   // The caption says the step it is held at, and the scrubber stands on it.
   await expect(page.getByTestId("caption")).toHaveAttribute("data-step", String(at + 1));
-  await expect(page.getByTestId("caption")).toContainText(new RegExp(`Step ${at + 1} of \\d+ · \\S`));
+  await expect(page.getByTestId("caption")).toContainText(new RegExp(`Animation step ${at + 1} of \\d+ · \\S`));
   await expect(page.getByTestId("scrub")).toHaveValue(String(at + 1));
   await player.getByRole("button", { name: "Step back" }).click();
   await expect(page.getByTestId("caption")).toHaveAttribute("data-step", String(at));
@@ -107,7 +107,7 @@ test("has the player on the card: pause and play, a step back and forward, a scr
   await expect(player.getByRole("button", { name: "Pause" })).toBeVisible();
   await player.getByRole("button", { name: "Pause" }).click();
   await player.getByRole("button", { name: "Step forward" }).click();
-  await expect(page.getByTestId("caption")).toContainText(/Step \d+ of 8/);
+  await expect(page.getByTestId("caption")).toContainText(/Animation step \d+ of 8/);
 });
 
 // The crest's shapes as they are shown: "1" at full strength, "0.12" faint. The guides, which are not filled, are left out.
@@ -200,10 +200,10 @@ test("draws one part alone: only its steps, and stepping keeps the rest of the c
   await expect.poll(() => guideCount(page)).toBeGreaterThan(0);
   await page.getByTestId("draw-part").click();
   await expect(crest.locator("svg style")).toHaveCount(1);
-  await expect(page.getByTestId("caption")).toContainText(new RegExp(`Step \\d+ of ${total} · `));
+  await expect(page.getByTestId("caption")).toContainText(new RegExp(`Animation step \\d+ of ${total} · `));
   // The drawing never shows more than the part's steps, and ends back on the part alone with its guides.
   await expect(crest.locator("svg style")).toHaveCount(0, { timeout: 20000 });
-  await expect(page.getByTestId("caption")).toContainText(`Step ${total - 1} of ${total} · Fill the cross`);
+  await expect(page.getByTestId("caption")).toContainText(`Animation step ${total - 1} of ${total} · Fill the cross`);
   await expect.poll(() => strengths(page)).toEqual(["0.12", "1"]);
   await expect.poll(() => guideCount(page)).toBeGreaterThan(0);
   // Draw it (the whole crest) lets the part go.
@@ -331,7 +331,7 @@ test("keeps the choices in the address", async ({ page }) => {
 
 test("says a crest's counts on its card, in English and in Japanese", async ({ page }) => {
   await page.goto("/?open=janome");
-  await expect(page.getByTestId("stats")).toHaveText("Complexity 29 · Simple · Circles 2 · Ruled lines 0 · Arcs 2 · Steps 8 · Compass widths 2 · Fills 1 · Symmetry any turn, mirror");
+  await expect(page.getByTestId("stats")).toHaveText("Complexity 24 · Simple · Steps 5 · Estimated time 0.86 min · Difficulty 0 · Circles 2 · Ruled lines 0 · Arcs 2 · Compass widths 2 · Fills 1 · Symmetry any turn, mirror");
   await page.goto("/?lang=ja&open=mitsuba-aoi");
   await expect(page.getByTestId("stats")).toContainText(/^複雑さ 82・達人・円 \d+・直線 \d+・弧 \d+・手順 \d+・コンパス幅 \d+種・塗り 9・対称 3回対称・線対称$/);
 });

@@ -91,6 +91,7 @@ for (const dir of ["src/crests", "src/steps"]) {
 const bytesOf = (text: string): number => Buffer.byteLength(text, "utf8");
 const lines: string[] = [];
 const records: unknown[] = [];
+const workCounts: [number, number, number, number, number, number][] = [];
 
 for (const { def, construction, made, redrawing, svg } of built) {
   writeFileSync(
@@ -150,6 +151,8 @@ export { construction, description };
 `,
   );
   const secondsGuide = construction.guides.length;
+  const { workSteps, estimatedSeconds, difficulty, inkedLines, inkedArcs, regionsFilled, ...stats } = statsOf(made);
+  workCounts.push([workSteps, estimatedSeconds, difficulty, inkedLines, inkedArcs, regionsFilled]);
   records.push({
     id: def.id,
     no: numbers[def.id],
@@ -169,7 +172,7 @@ export { construction, description };
     guides: secondsGuide,
     shapes: construction.shapes.length,
     steps: construction.steps.length,
-    stats: statsOf(made),
+    stats,
     ...(redrawing ? { redrawing: true } : {}),
   });
   const place = placeOf(def.id);
@@ -224,7 +227,21 @@ writeFileSync(
   "src/data/families.data.ts",
   `${HEADER}import type { Chapter, MotifFamily } from "../manifest.types";\n\n/** The seven chapters of the crest books, in their order. */\nexport const CHAPTER_LIST: readonly Chapter[] = ${JSON.stringify(CHAPTERS)};\n\n/** Every motif family, in the books' order: by chapter, then by the reading of its name. */\nexport const FAMILY_LIST: readonly MotifFamily[] = ${JSON.stringify(familyOrder.map((one) => ({ id: one.id, chapter: one.chapter, ja: one.ja, reading: one.reading, en: one.en, base: one.base })))};\n`,
 );
-writeFileSync("src/data/records.data.ts", `${HEADER}import type { CrestRecord } from "../manifest.types";\n\n/** Every crest's record: names, parts, families, who uses it, and how big its drawing is. */\nexport const RECORDS: readonly CrestRecord[] = ${JSON.stringify(records)};\n`);
+writeFileSync("src/data/records.data.ts", `${HEADER}import type { CrestRecord, CrestStats } from "../manifest.types";
+
+type WorkKey = "workSteps" | "estimatedSeconds" | "difficulty" | "inkedLines" | "inkedArcs" | "regionsFilled";
+type StoredRecord = Omit<CrestRecord, "stats"> & { stats: Omit<CrestStats, WorkKey> };
+
+const CRESTS: readonly StoredRecord[] = ${JSON.stringify(records)};
+// Keep the six new measures compact in the manifest by writing the property names once.
+const WORK: readonly (readonly [number, number, number, number, number, number])[] = ${JSON.stringify(workCounts)};
+
+/** Every crest's record: names, parts, families, who uses it, and how much work the drawing takes. */
+export const RECORDS: readonly CrestRecord[] = CRESTS.map((record, index) => {
+  const [workSteps, estimatedSeconds, difficulty, inkedLines, inkedArcs, regionsFilled] = WORK[index];
+  return { ...record, stats: { ...record.stats, workSteps, estimatedSeconds, difficulty, inkedLines, inkedArcs, regionsFilled } };
+});
+`);
 
 mkdirSync("docs", { recursive: true });
 const over = built.filter(({ svg }) => bytesOf(svg) > BUDGET_BYTES);

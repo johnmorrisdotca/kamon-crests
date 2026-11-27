@@ -91,16 +91,16 @@ export interface UsedBy {
  *
  * const stats: CrestStats | undefined = manifest("janome")?.stats;
  * console.log(stats?.circles, stats?.widths); // 2 2: two circles, two compass widths
- * console.log(stats?.score);                  // 15: three for each arc, two for each circle, five for the second compass width
- * console.log(stats?.meter, stats?.grade);    // 29 1: the score on a fixed scale of 0 to 100, and its grade of 1 to 5
+ * console.log(stats?.workSteps, stats?.steps); // 5 8: working actions and animation steps
+ * console.log(stats?.score);                  // 9: estimated working time and difficulty
  * ```
  */
 export interface CrestStats {
-  /** Its complexity: three for each arc inked, two for each circle struck, one for each line ruled, and five for each compass width after the first. Crests of one score are ordered by their `steps`. */
+  /** Its complexity: estimated working seconds divided by six and rounded, plus difficulty. Crests of one score are ordered by estimated time. */
   score: number;
   /** The score on a fixed scale of 0 to 100, 25 for each tenfold: a score of 10 is 25, of 100 is 50, of 1000 is 75. It does not change as crests are added. */
   meter: number;
-  /** The score in five grades, at round numbers: 1 under 25, 2 from 25, 3 from 100, 4 from 300, 5 from 1000. `GRADES` in `/search` names them. */
+  /** The score in five grades, at round numbers: 1 under 25, 2 from 25, 3 from 75, 4 from 225, 5 from 700. `GRADES` in `/search` names them. */
   grade: 1 | 2 | 3 | 4 | 5;
   /** The compass circles struck, each in full, at every place a turn or a mirror builds; one that lands on a circle already struck counts once. */
   circles: number;
@@ -108,8 +108,20 @@ export interface CrestStats {
   lines: number;
   /** The arcs inked, at every place. Arcs that follow one another along one struck circle are one, so a whole circle is one. */
   arcs: number;
-  /** The steps of its construction. */
+  /** Steps of the construction animation, including stages such as thickening and fading. */
   steps: number;
+  /** Working actions: guides struck or ruled, outline runs inked, and regions filled. */
+  workSteps: number;
+  /** Estimated working time in seconds, using fixed drawing rates. */
+  estimatedSeconds: number;
+  /** The precision adjustment for short or tight runs, small parts, narrow spacing, diagonals, and compass widths. */
+  difficulty: number;
+  /** Continuous outlines inked with the ruler, counting adjacent collinear segments once. */
+  inkedLines: number;
+  /** Continuous outlines inked with the compass, counting a whole circle drawn in one sweep once. */
+  inkedArcs: number;
+  /** Regions shaded, counting separately filled regions of a single shape and ignoring its holes. */
+  regionsFilled: number;
   /** The distinct compass widths: the radii of its circles. */
   widths: number;
   /** Its solid shapes. */

@@ -1,5 +1,7 @@
 // A crest's counts, taken from its construction and from nothing else: the circles struck, the lines ruled, the arcs inked, the
 // steps, the compass widths, the fills, and the symmetry of the finished outline. `pnpm data` writes them into each record.
+import { GRADE_MINIMA } from "../../src/complexity-grades.ts";
+import { pointAt, workStats } from "./work-stats.ts";
 import type { CrestStats } from "../../src/manifest.types.ts";
 import type { Construction } from "../../src/render.ts";
 
@@ -82,15 +84,6 @@ export const edgesOf = (d: string): Edge[] => {
   return out;
 };
 
-const pointAt = (e: Edge, t: number): XY => {
-  if (e.c !== undefined) return [e.c[0] + e.r! * Math.cos(e.a0! + e.da! * t), e.c[1] + e.r! * Math.sin(e.a0! + e.da! * t)];
-  if (e.via === undefined) return [e.a[0] + (e.b[0] - e.a[0]) * t, e.a[1] + (e.b[1] - e.a[1]) * t];
-  const s = 1 - t;
-  const w = [s * s * s, 3 * s * s * t, 3 * s * t * t, t * t * t];
-
-  return [0, 1].map((x) => w[0] * e.a[x] + w[1] * e.via![0][x] + w[2] * e.via![1][x] + w[3] * e.b[x]) as XY;
-};
-
 const offLine = (a: XY, b: XY, p: XY): number => {
   const t = Math.min(1, Math.max(0, ((p[0] - a[0]) * (b[0] - a[0]) + (p[1] - a[1]) * (b[1] - a[1])) / ((b[0] - a[0]) ** 2 + (b[1] - a[1]) ** 2)));
 
@@ -136,21 +129,13 @@ const symmetryOf = (edges: Edge[]): CrestStats["symmetry"] => {
   return { turns: folds.includes(32) && folds.includes(9) && folds.includes(7) ? 0 : (folds[0] ?? 1), mirror: angles.some((deg) => same(deg, true)) };
 };
 
-/**
- * A crest's complexity, from its counts.
- *
- * - `score`: three for each arc inked, two for each circle struck, one for each line ruled, and five for each time the compass is
- *   set to a new width after the first. An arc is the most careful work, and resetting the compass is the slowest move.
- * - `meter`: the score on a fixed scale of 0 to 100, 25 for each tenfold: a score of 10 is 25, of 100 is 50, of 1000 is 75. It is
- *   not relative to the other crests, so a crest keeps its meter as crests are added.
- * - `grade`: 1 to 5, in bands of the score at round numbers: under 25, 25 to 99, 100 to 299, 300 to 999, and 1000 or more. Like
- *   the meter it is fixed, so a crest's grade never moves.
- */
-export const complexityOf = (counts: Pick<CrestStats, "circles" | "lines" | "arcs" | "widths">): Pick<CrestStats, "score" | "meter" | "grade"> => {
-  const score = 3 * counts.arcs + 2 * counts.circles + counts.lines + 5 * Math.max(0, counts.widths - 1);
+/** Estimate working time in six-second points, then add the precision adjustment. */
+export const complexityOf = ({ estimatedSeconds, difficulty }: Pick<CrestStats, "estimatedSeconds" | "difficulty">): Pick<CrestStats, "score" | "meter" | "grade"> => {
+  const score = Math.round(estimatedSeconds / 6) + difficulty;
   const meter = Math.min(100, Math.max(0, Math.round(25 * Math.log10(Math.max(1, score)))));
+  const grade = GRADE_MINIMA.filter((from) => score >= from).length as CrestStats["grade"];
 
-  return { score, meter, grade: ([25, 100, 300, 1000].filter((from) => score >= from).length + 1) as CrestStats["grade"] };
+  return { score, meter, grade };
 };
 
 /** How near two circles or two lines are to be one: guides are written to a hundredth of a unit. */
@@ -164,9 +149,9 @@ const SAME = 0.05;
  * - `lines`: the straight lines ruled, counted the same way (a guide of several edges, such as a square, counts each edge).
  * - `arcs`: the arcs inked, at every place. Arcs that follow one another along one struck circle are one arc, so a whole circle
  *   is one; a curve of a crest still traced from a book counts as one.
- * - `steps`: the steps of its construction.
+ * - `steps`: the steps of its animation. `workSteps` counts actual guide, outline and fill actions.
  * - `widths`: the distinct compass widths, the radii of its circles as they are written: a width used at five places is one width.
- * - `fills`: its solid shapes.
+ * - `fills`: its solid shapes. `regionsFilled` counts separate ink regions within those shapes.
  * - `symmetry`: how many places the finished outline can be turned to and look the same (1: none; 0: any, a circle), and whether it
  *   has a mirror line.
  * - `score`, `meter`, `grade`: its complexity (`complexityOf`).
@@ -177,6 +162,8 @@ export const statsOf = (construction: Construction): CrestStats => {
   // again, flipped over and turned with it. One that lands on a circle or a line already there is the same one, and counts once.
   const struck: { c: XY; r: number }[] = [];
   const ruled: [XY, XY][] = [];
+  let priorWidth: number | undefined;
+  let widthChanges = 0;
   const near = (p: XY, q: XY): boolean => Math.hypot(p[0] - q[0], p[1] - q[1]) < SAME;
   const strike = (guide: Construction["guides"][number], place?: { turn?: number; flip?: boolean }): void => {
     const a = ((place?.turn ?? 0) * Math.PI) / 180;
@@ -190,7 +177,11 @@ export const statsOf = (construction: Construction): CrestStats => {
     if (guide.type === "circle") {
       // A circle is written as two half turns, from its top to its foot and back: its centre is half way between them.
       const [c, r] = [there([(edges[0].a[0] + edges[0].b[0]) / 2, (edges[0].a[1] + edges[0].b[1]) / 2]), edges[0].r!];
-      if (!struck.some((one) => near(one.c, c) && Math.abs(one.r - r) < SAME)) struck.push({ c, r });
+      if (!struck.some((one) => near(one.c, c) && Math.abs(one.r - r) < SAME)) {
+        if (priorWidth !== undefined && Math.abs(r - priorWidth) >= 0.0001) widthChanges += 1;
+        priorWidth = r;
+        struck.push({ c, r });
+      }
 
       return;
     }
@@ -201,16 +192,30 @@ export const statsOf = (construction: Construction): CrestStats => {
   };
   for (const guide of construction.guides) {
     if (guide.type === "circle") radii.add(/a([\d.]+) /.exec(guide.d)?.[1] ?? "");
-    strike(guide);
   }
   const stepped = new Set(construction.steps.flatMap((step) => (step.op === "guide" ? [step.guide] : [])));
+  // A recorded place strikes its guides in sequence. A traced crest may have guides without animation steps.
+  construction.guides.forEach((guide, i) => {
+    if (!stepped.has(i)) strike(guide);
+  });
   for (const step of construction.steps) {
+    if (step.op === "guide") strike(construction.guides[step.guide]);
     if (step.op !== "turn") continue;
     const places = new Map(step.shapes.map((i) => construction.shapes[i]).map((shape) => [`${shape.part} ${shape.turn} ${shape.flip === true}`, shape]));
     for (const shape of places.values()) construction.guides.forEach((guide, i) => stepped.has(i) && guide.unit === 0 && guide.part === shape.part && strike(guide, shape));
   }
   const lines = ruled.length;
-  const inked = construction.shapes.flatMap((shape, at) => edgesOf(shape.d).map((e) => ({ ...e, sub: e.sub + 1e3 * at })));
+  const outlines = construction.shapes.map((shape, index) => {
+    const contours = new Map<number, Edge[]>();
+    for (const edge of edgesOf(shape.d)) {
+      edge.sub += 1e3 * index;
+      const contour = contours.get(edge.sub) ?? [];
+      if (contour.length === 0) contours.set(edge.sub, contour);
+      contour.push(edge);
+    }
+    return { shape, contours: [...contours.values()] };
+  });
+  const inked = outlines.flatMap(({ contours }) => contours.flat());
   const curved = inked.filter((e) => e.c !== undefined || e.via !== undefined);
   // The struck circle an inked arc is taken from: the one its ends and its middle stand on, the nearest where two would do; -1 where none does.
   const taken = new Map(inked.map((e) => {
@@ -235,8 +240,11 @@ export const statsOf = (construction: Construction): CrestStats => {
 
   const circles = struck.length;
 
+  const work = workStats(outlines, { circles: struck, lines: ruled, widths: radii.size, widthChanges }, taken);
+
   return {
-    ...complexityOf({ circles, lines, arcs, widths: radii.size }),
+    ...complexityOf(work),
+    ...work,
     circles,
     lines,
     arcs,

@@ -7,9 +7,10 @@ import { animatedSvg } from "./animate";
 import { CREST_IDS } from "./data/ids.data";
 import { STEP_LOADERS } from "./data/loaders.data";
 import { MANIFEST, manifest } from "./manifest";
+import type { CrestStats } from "./manifest";
 import { stepsOf } from "./render";
 import type { Shape } from "./render";
-import { GRADES, topCrests } from "./search";
+import { GRADES, rankCrests, topCrests } from "./search";
 
 // A crest still being redrawn has no steps; its counts are of the traced drawing and the card does not show them.
 const constructions = (await Promise.all(CREST_IDS.map(async (id) => [id, (await STEP_LOADERS[id]()).default] as const))).filter(([, construction]) => construction.redrawing !== true);
@@ -25,6 +26,7 @@ describe("every crest's counts", () => {
       expect(stats.circles).toBeGreaterThanOrEqual(circles.length);
       expect(stats.circles).toBeLessThanOrEqual(circles.length * construction.shapes.length);
       expect(stats).toMatchObject(complexityOf(stats));
+      expect(stats.workSteps).toBe(stats.circles + stats.lines + stats.inkedArcs + stats.inkedLines + stats.regionsFilled);
       expect(stats.lines).toBeGreaterThanOrEqual(struck.length - circles.length);
       expect(stats.widths).toBe(new Set(circles.map((guide) => /a([\d.]+) /.exec(guide.d)?.[1])).size);
       expect(stats.steps).toBe(construction.steps.length);
@@ -105,28 +107,48 @@ describe("every crest's counts are the animation's", () => {
 });
 
 describe("complexityOf", () => {
-  const of = (circles: number, lines: number, arcs: number, widths: number): ReturnType<typeof complexityOf> => complexityOf({ circles, lines, arcs, widths });
+  const of = (estimatedSeconds: number, difficulty = 0): ReturnType<typeof complexityOf> => complexityOf({ estimatedSeconds, difficulty });
 
-  it("scores three for an arc, two for a circle, one for a line and five for each compass width after the first", () => {
-    expect(of(0, 0, 1, 1).score).toBe(3);
-    expect(of(1, 0, 0, 1).score).toBe(2);
-    expect(of(0, 1, 0, 0).score).toBe(1);
-    expect(of(0, 0, 0, 3).score).toBe(10);
-    expect(of(26, 30, 33, 8).score).toBe(3 * 33 + 2 * 26 + 30 + 5 * 7);
-    expect(of(0, 0, 0, 0)).toEqual({ score: 0, meter: 0, grade: 1 });
+  it("scores one point per six estimated seconds, rounded, plus the precision adjustment", () => {
+    expect(of(8.99).score).toBe(1);
+    expect(of(9).score).toBe(2);
+    expect(of(9, 4).score).toBe(6);
+    expect(of(0)).toEqual({ score: 0, meter: 0, grade: 1 });
   });
 
   it("puts the score on a fixed meter: 25 for each tenfold, from 0 to 100", () => {
-    expect([1, 10, 100, 1000, 10000, 1e9].map((score) => of(0, score, 0, 1).meter)).toEqual([0, 25, 50, 75, 100, 100]);
-    expect(of(0, 216, 0, 1).meter).toBe(58);
+    expect([1, 10, 100, 1000, 10000, 1e9].map((score) => of(score * 6).meter)).toEqual([0, 25, 50, 75, 100, 100]);
+    expect(of(216 * 6).meter).toBe(58);
   });
 
-  it("grades the score in bands at round numbers: under 25, from 25, from 100, from 300, and from 1000", () => {
-    expect([0, 24, 25, 99, 100, 299, 300, 999, 1000, 1e6].map((score) => of(0, score, 0, 1).grade)).toEqual([1, 1, 2, 2, 3, 3, 4, 4, 5, 5]);
-    expect(GRADES.map((one) => one.from)).toEqual([0, 25, 100, 300, 1000]);
+  it("grades the score in bands at round numbers", () => {
+    expect([0, 24, 25, 74, 75, 224, 225, 699, 700, 1e6].map((score) => of(score * 6).grade)).toEqual([1, 1, 2, 2, 3, 3, 4, 4, 5, 5]);
+    expect(GRADES.map((one) => one.from)).toEqual([0, 25, 75, 225, 700]);
     for (const record of MANIFEST) expect([...GRADES].reverse().find((one) => record.stats.score >= one.from)!.grade, record.id).toBe(record.stats.grade);
-    // Every grade is in use among the crests drawn by compass.
     expect(new Set(MANIFEST.filter((record) => record.redrawing !== true).map((record) => record.stats.grade)).size).toBe(5);
+  });
+
+  it("keeps Black disc first and Snake's eye ahead of every construction with six or more ruled lines", () => {
+    const eye = manifest("janome")!.stats;
+    for (const by of ["score", "workSteps", "estimatedSeconds"] as const) {
+      expect(rankCrests({ by })[0].id).toBe("kokumochi");
+      for (const { id, stats } of MANIFEST.filter((record) => record.redrawing !== true && record.stats.lines >= 6)) {
+        expect(stats[by], `${id} ${by}`).toBeGreaterThan(eye[by]);
+      }
+    }
+    expect(manifest("kokumochi")!.stats).toMatchObject({ steps: 6, workSteps: 3 });
+  });
+
+  it("distinguishes near-twins without letting the precision adjustment dominate", () => {
+    const stat = (id: string): CrestStats => manifest(id)!.stats;
+    expect(stat("itsutsu-ishi").score).toBeLessThan(stat("tsunagi-bishi").score);
+    expect(stat("sumitate-hoso-izutsu").score).toBeLessThan(stat("sumitate-izutsu").score);
+    expect(Math.abs(stat("izutsu").score - stat("sumitate-hoso-izutsu").score)).toBeLessThanOrEqual(2);
+    expect(stat("hidari-manji").difficulty).toBeGreaterThan(stat("sumitate-izutsu").difficulty);
+    for (const [a, b] of [["futatsu-hikiryo", "mitsu-hikiryo"], ["hitotsu-bishi", "futatsu-bishi"], ["itowa", "hosowa"]]) {
+      expect(Math.abs(stat(a).difficulty - stat(b).difficulty)).toBeLessThanOrEqual(3);
+    }
+    expect(stat("mikazuki").difficulty).toBeLessThanOrEqual(2);
   });
 
   it("ranks the five most complex crests", () => {
@@ -146,12 +168,17 @@ describe("statsOf", () => {
   const ring = "M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0z";
 
   it("counts a whole circle as one arc, one circle and one width, turned any way and mirrored", () => {
-    expect(count([{ type: "circle", d: ring }], [fill(ring)])).toEqual({ score: 5, meter: 17, grade: 1, circles: 1, lines: 0, arcs: 1, steps: 5, widths: 1, fills: 1, symmetry: { turns: 0, mirror: true } });
+    expect(count([{ type: "circle", d: ring }], [fill(ring)])).toMatchObject({ score: 5, circles: 1, lines: 0, arcs: 1, inkedArcs: 1, inkedLines: 0, workSteps: 3, steps: 5, widths: 1, fills: 1, regionsFilled: 1, symmetry: { turns: 0, mirror: true } });
   });
 
   it("counts each edge of a ruled square, and finds its four turns and its mirror", () => {
     const square = "M60 60h80v80h-80z";
-    expect(count([{ type: "line", d: square }], [fill(square)])).toEqual({ score: 4, meter: 15, grade: 1, circles: 0, lines: 4, arcs: 0, steps: 5, widths: 0, fills: 1, symmetry: { turns: 4, mirror: true } });
+    expect(count([{ type: "line", d: square }], [fill(square)])).toMatchObject({ circles: 0, lines: 4, arcs: 0, inkedArcs: 0, inkedLines: 4, workSteps: 9, steps: 5, widths: 0, fills: 1, regionsFilled: 1, symmetry: { turns: 4, mirror: true } });
+  });
+
+  it("counts continuous straight runs and separate filled regions in a compound path", () => {
+    const compound = "M30 30h20h20v40h-40zM40 40h20v20h-20zM130 130h40v40h-40z";
+    expect(count([], [fill(compound, { rule: "evenodd" })])).toMatchObject({ fills: 1, regionsFilled: 2, inkedLines: 12, workSteps: 14 });
   });
 
   it("counts a cap as one arc and one line, with a mirror and no turn, and two caps of two widths apart", () => {
@@ -174,7 +201,7 @@ describe("statsOf", () => {
   });
 
   it("gives the crests their known symmetry", () => {
-    expect(manifest("janome")!.stats).toEqual({ score: 15, meter: 29, grade: 1, circles: 2, lines: 0, arcs: 2, steps: 8, widths: 2, fills: 1, symmetry: { turns: 0, mirror: true } });
+    expect(manifest("janome")!.stats).toMatchObject({ score: 9, meter: 24, grade: 1, circles: 2, lines: 0, arcs: 2, workSteps: 5, steps: 8, widths: 2, fills: 1, regionsFilled: 1, symmetry: { turns: 0, mirror: true } });
     expect(manifest("mitsuba-aoi")!.stats.symmetry).toEqual({ turns: 3, mirror: true });
     expect(manifest("hidari-mitsu-tomoe")!.stats.symmetry).toEqual({ turns: 3, mirror: false });
     expect(manifest("kikyo")!.stats.symmetry).toEqual({ turns: 5, mirror: true });

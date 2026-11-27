@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **Complexity follows the work of drawing.** The score combines estimated working time and the precision each crest requires. The catalogue ranks working steps, estimated time and difficulty separately, and the drawing player labels its animation steps.
+
 ## [0.33.1] - 2026-11-27
 
 ### Fixed

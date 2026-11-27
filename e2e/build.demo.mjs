@@ -71,7 +71,7 @@ test("plays the crest with the card's player: restart, step back and forward, pl
   await expect(page.getByTestId("bld-toggle")).toHaveAccessibleName("Play");
   await page.getByTestId("bld-forward").click();
   const at = Number(await scrub.inputValue());
-  await expect(page.getByTestId("bld-caption")).toContainText(`Step ${at} of ${total}`);
+  await expect(page.getByTestId("bld-caption")).toContainText(`Animation step ${at} of ${total}`);
   await page.getByTestId("bld-forward").click();
   await expect(scrub).toHaveValue(String(at + 1));
   await page.getByTestId("bld-back").click();

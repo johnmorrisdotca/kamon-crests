@@ -114,7 +114,7 @@ test("opens the card with a row of the family's crests, the current one marked, 
   await expect(page.getByTestId("variant-sagari-fuji")).not.toHaveAttribute("aria-current", "true");
   await expect(page.getByTestId("detail-crest")).toHaveAttribute("crest", "maru-ni-sagari-fuji");
   // A crest still being redrawn has no steps to play, and says so; one drawn by construction plays.
-  await expect(page.getByTestId("caption")).toContainText(/Step \d+ of \d+|Being redrawn/);
+  await expect(page.getByTestId("caption")).toContainText(/Animation step \d+ of \d+|Being redrawn/);
   // Pressing the current one does nothing; the card's controls still work after a switch.
   await page.getByTestId("variant-maru-ni-sagari-fuji").click();
   await expect(page.getByTestId("detail-title")).toHaveText("Hanging wisteria in a circle");
