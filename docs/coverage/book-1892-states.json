@@ -4784,7 +4784,10 @@
       "status": "missing"
     },
     "38-R-3-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kamei-zasa"
+      ]
     },
     "38-R-3-4": {
       "status": "held"
@@ -5937,8 +5940,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 678,
-      "missing": 534,
+      "drawn": 679,
+      "missing": 533,
       "held": 84
     },
     "frames": {
@@ -6142,8 +6145,8 @@
       },
       "38": {
         "cells": 32,
-        "drawn": 20,
-        "missing": 9,
+        "drawn": 21,
+        "missing": 8,
         "held": 3
       },
       "39": {
@@ -6582,8 +6585,8 @@
       },
       "38R": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 6,
+        "drawn": 10,
+        "missing": 5,
         "held": 1
       },
       "38L": {

@@ -2103,6 +2103,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 22 guides, 10 shapes, 37 steps.
 
+## Kamei bamboo grass · 亀井笹 (`kamei-zasa`)
+
+Two sparrows perch on a forked bamboo trunk. A sprig with five leaf pairs rises between them within two fine rings.
+
+二羽の雀を枝分かれした竹の幹に止まらせます。二重の細い輪の中で、五対の葉をつけた笹を二羽の間に伸ばします。
+
+Measured: Two fine circular rules surround the five-leaf canopy, smaller side sprays and seated profile sparrows. Eight ruled stems form the broad trunk below the perch, and five leaf pairs rise through the divide.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, right page, third row, third column from the right: 龜井ささ (右頁、三段目、右から三列目「龜井ささ」); public domain (保護期間満了); read 2026-11-27.
+
+192 guides, 37 shapes, 261 steps.
+
 ## One cedar in a circle · 丸に一本杉 (`maru-ni-ippon-sugi`)
 
 Strike the ring and rule the trunk on its centre line. Fill the crown in mirrored arcs and leave the descending branch cuts white.
