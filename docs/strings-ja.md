@@ -104,6 +104,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `holly` about | 葉の縁にとげがある柊の葉です。柊は、とげが悪いものを寄せつけないとされ、門のそばに植える木です。 | The spiny leaf of the holly osmanthus, a tree planted at the gate because its spines are said to keep evil out. |
 | term `clove` | 丁子 (ちょうじ) | Clove |
 | term `clove` about | 丁子の木の花のつぼみを干した香料です。遠い国から届く貴重な品で、宝物の一つに数えられました。 | The dried flower bud of the clove tree, a spice once brought from far away and counted among the treasures. |
+| term `chili-pepper` | 唐辛子 (とうがらし) | Chili pepper |
+| term `chili-pepper` about | 先のとがった細長い唐辛子の実です。縦に筋があり、先が曲がります。とがった葉を添えて描きます。 | The long pointed pod of the chili pepper, ridged along its length and curved at the tip, drawn with the plant's pointed leaves. |
 | term `orchid` | 蘭 (らん) | Orchid |
 | term `orchid` about | 付け根から細長く曲がる葉を広げて描くことのある花です。 | A flowering plant often drawn with long, curved leaves spreading at the foot. |
 | term `paper-mulberry` | 梶の葉 (かじのは) | Paper-mulberry leaf |
@@ -372,6 +374,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `choji` | 丁子 (ちょうじ) | Clove |
 | family `tsuta` | 蔦 (つた) | Ivy |
 | family `tessen` | 鉄線 (てっせん) | Clematis |
+| family `togarashi` | 唐辛子 (とうがらし) | Chili pepper |
 | family `nashi` | 梨 (なし) | Pear |
 | family `nadeshiko` | 撫子 (なでしこ) | Pink (dianthus) |
 | family `nanten` | 南天 (なんてん) | Nandina |
@@ -1185,6 +1188,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-tachi-tessen` name | 三つ立ち鉄線 (みつたちてっせん) | Three upright clematis |
 | `mitsu-tachi-tessen` construction | 白い直線の筋のある三枚のとがった葉と、先が三つに丸く分かれた三枚の花びらを交互に置きます。六つの根元を小さな丸い中心の周りに集めます。 | Three pointed blades with ruled white veins alternate with three rounded, three-lobed petals. The six stems gather around a small round heart. |
 | `mitsu-tachi-tessen` source, place | 左頁、一段目、右から四列目「三ッたちてつせん」 | left page, first row, fourth column from the right: 三ッたちてつせん |
+| `mitsu-togarashi` name | 三つ唐辛子 (みつとうがらし) | Three chili peppers |
+| `mitsu-togarashi` construction | 小さな丸い芯から唐辛子の実を三つ出し、左へ曲げて、先を糸輪につけます。実の中には、先のとがった形とその中央の筋を白く残します。実と実の間に、先が三つに分かれた葉を一枚ずつ置きます。 | Three chili pods leave a small round hub and turn to the left, each tail's tip on the thread ring. A pointed inner shape and a line along its middle are left white in each pod. A three-pointed leaf stands between each pair of pods. |
+| `mitsu-togarashi` source, place | 左頁、二段目、右から三列目「三ッたうがらし」 | left page, second row, third column from the right: 三ッたうがらし |
 | `nashi-no-kiriguchi` name | 梨の切り口 (なしのきりくち) | Pear cross-section |
 | `nashi-no-kiriguchi` construction | 丸い切り口の中心から、長い四つのふくらみと短い四つのふくらみを開きます。 | Four long lobes and four shorter lobes spread around the cut pear's round centre. |
 | `nashi-no-kiriguchi` source, place | 右頁、一段目、右から二列目「なしの切口」 | right page, first row, second column from the right: なしの切口 |
