@@ -837,6 +837,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 
 三つ唐辛子 (`mitsu-togarashi`) was measured from frame 21 of the 1892 crest book (left page, second row, third column from the right).
 
+五つ唐辛子 (`itsutsu-togarashi`) was measured from frame 21 of the 1892 crest book (left page, third row, third column from the right).
+
 ## Not copyright: two notes on the crests themselves
 
 These are stated as facts, not as legal advice, and the licence of this package cannot grant a right that a law withholds.
