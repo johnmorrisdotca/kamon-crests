@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { angleOf, arcTo, carve, disc, seg, thickArc, thickSeg, toPath, vdist, vsub } from "../../construct/compass.ts";
+import { DEG, angleOf, arcTo, carve, disc, rotated, seg, thickArc, thickSeg, toPath, vdist, vsub } from "../../construct/compass.ts";
 import type { Circle, Piece, Region, V } from "../../construct/compass.ts";
 
 const chili = "chili-pepper";
@@ -84,47 +84,34 @@ function podOutline(pod: Pod): Region {
   return [...pod.edge, ...corners.slice(1).map((p, i) => seg(corners[i], p))];
 }
 
-/** Three chili pods turn about a round hub, each tail's tip on the thread ring, with a three-pointed leaf between each pair. */
+/** One pod and one leaf, turned a third of a turn three times about a round hub, each tail's tip on the thread ring. */
 export function mitsuTogarashiBuild(c: Builder): void {
   c.precision(3);
   c.ring("ring-thread");
   const k = 0.96;
-  const topSide = curve([9, 7], [27, 24], [36, 50], [31, 73]);
-  const leftSide = curve([-11, 0], [-28, 5], [-47, 14], [-76, 8]);
-  const lowSide = curve([3, -11], [5, -40], [13, -67], [34, -82]);
-  const pods: Pod[] = [
-    {
-      edge: [...curve([6, 9], [20, 30], [27, 59]), ...curve([27, 59], [9, 83], [-33, 93]), ...curve([-33, 93], [5, 88], [30, 79], [59, 37], [46, -2])],
-      foot: [[43, -8], [8, -8]],
-      ribs: [topSide, curve([11, 2], [33, 14], [41, 33], [40, 52]), curve([43, -8], [51, 28], along(topSide[1], 0.5))],
-    },
-    {
-      edge: [...curve([-11, -3], [-40, 4], [-64, 8]), ...curve([-64, 8], [-82, -4], [-94, -26]), ...curve([-94, -26], [-87, 10], [-64, 32], [-30, 38])],
-      foot: [[-2, 11]],
-      ribs: [leftSide, curve([-9, 5], [-28, 21], [-47, 23], [-57, 20]), curve([-3, 10], [-37, 31], along(leftSide[1], 0.55))],
-    },
-    {
-      edge: [...curve([7, -9], [13, -32], [14, -52], [28, -71]), ...curve([28, -71], [45, -75], [62, -77]), ...curve([62, -77], [40, -87], [12, -88], [-18, -73], [-30, -48], [-27, -16])],
-      foot: [[-22, -10], [-8, -8]],
-      ribs: [lowSide, curve([-2.5, -11], [-10, -35], [1, -67], [12, -75]), curve([-7, -9], [-23, -40], [0, -74], along(lowSide[1], 0.8))],
-    },
-  ];
-  const leaves: V[][] = [
-    [[0, 0], [-12, 16], [-29, 44], [-3, 36], [-6, 60], [12, 42], [30, 60], [24, 30]],
-    [[0, 0], [-70, 10], [-82, -1], [-61, -6], [-62, -39], [-56, -27], [-42, -26], [-31, -46]],
-    [[0, 0], [43, -6], [57, -8], [37, -26], [53, -47], [29, -45], [24, -64], [25, -74], [8, -50]],
-  ];
-  const outlines = pods.map(podOutline);
+  const side = curve([-11, 0], [-28, 5], [-47, 14], [-76, 8]);
+  const pod: Pod = {
+    edge: [...curve([-11, -3], [-40, 4], [-64, 8]), ...curve([-64, 8], [-83, -8], [-89, -40]), ...curve([-89, -40], [-89, 6], [-64, 32], [-30, 38])],
+    foot: [[-2, 11]],
+    ribs: [side, curve([-9, 5], [-28, 21], [-47, 23], [-57, 20]), curve([-3, 10], [-37, 31], along(side[1], 0.55))],
+  };
+  const corners: V[] = [[0, 0], [-70, 10], [-82, -1], [-61, -6], [-62, -39], [-56, -27], [-42, -26], [-31, -46]];
+  const outline = podOutline(pod);
   const hubRoom = disc(origin, HUB + LINE);
   const leafRoom = disc(origin, HUB + 2 * LINE);
-  const kept = outlines.flatMap((loop) => [loop, ...margin(loop, LINE)]);
+  const kept = [0, 120, 240].flatMap((deg) => {
+    const loop = outline.map((piece) => rotated(piece, deg * DEG));
 
-  for (const corners of leaves) {
-    const leaf = corners.map((p, i) => seg(p, corners[(i + 1) % corners.length]));
-    c.fill(chili, toPath(carve([leaf], [leafRoom, ...kept]), { k }), "evenodd");
-  }
-  for (const [i, pod] of pods.entries()) {
-    c.fill(chili, toPath(carve([outlines[i]], [hubRoom, ...pod.ribs.flatMap((rib) => lineOf(rib, LINE))]), { k }), "evenodd");
+    return [loop, ...margin(loop, LINE)];
+  });
+  const leaf = carve([corners.map((p, i) => seg(p, corners[(i + 1) % corners.length]))], [leafRoom, ...kept]);
+  const body = carve([outline], [hubRoom, ...pod.ribs.flatMap((rib) => lineOf(rib, LINE))]);
+
+  for (const turn of [0, 120, 240]) {
+    c.group(() => {
+      c.fill(chili, toPath(leaf, { k, turn }), "evenodd");
+      c.fill(chili, toPath(body, { k, turn }), "evenodd");
+    });
   }
   c.fill(chili, toPath([disc(origin, HUB), disc(origin, 2.2)], { k }), "evenodd");
 }

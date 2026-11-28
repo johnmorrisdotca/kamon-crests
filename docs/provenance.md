@@ -2703,11 +2703,11 @@ Three chili pods leave a small round hub and turn to the left, each tail's tip o
 
 小さな丸い芯から唐辛子の実を三つ出し、左へ曲げて、先を糸輪につけます。実の中には、先のとがった形とその中央の筋を白く残します。実と実の間に、先が三つに分かれた葉を一枚ずつ置きます。
 
-Measured: The cell's hand-drawn pods differ, so each pod's edges, tail and white lines are measured on their own. The tails end about 107, 196 and 309 degrees round from the right. The cell's outlines between the pods, the leaves and the hub are white gaps here.
+Measured: The cell's three hand-drawn pods are uneven: their tails sweep about 73, 36 and 27 degrees past their bodies. Here one pod and one leaf are turned a third of a turn three times. The pod and the leaf are the cell's left-hand ones, the pod nearest the three's middle, with its tail lengthened to their mean sweep of 45 degrees. The cell's outlines between the pods, the leaves and the hub are white gaps here.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, left page, second row, third column from the right: 三ッたうがらし (左頁、二段目、右から三列目「三ッたうがらし」); public domain (保護期間満了); read 2026-11-28.
 
-97 guides, 8 shapes, 175 steps.
+32 guides, 8 shapes, 63 steps.
 
 ## Pear cross-section · 梨の切り口 (`nashi-no-kiriguchi`)
 
