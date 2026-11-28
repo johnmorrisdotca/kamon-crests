@@ -1820,6 +1820,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-ireko-itomaki` name | 三つ入れ子糸巻 (みついれこいとまき) | Three nested thread spools |
 | `mitsu-ireko-itomaki` construction | 辺のくぼんだ糸巻の輪郭を、中心をそろえて入れ子にします。内側へ曲がる辺の間に四つの角が出ます。 | Concave-sided spool outlines nest about one centre. Their inward-bowing sides sit between four outward points. |
 | `mitsu-ireko-itomaki` source, place | 左頁、二段目、右から二列目「三ッ入子いとまき」 | left page, second row, second column from the right: 三ッ入子いとまき |
+| `maru-ni-mitsu-yose-ito` name | 丸に三つ寄せ糸 (まるにみつよせいと) | Three gathered skeins in a circle |
+| `maru-ni-mitsu-yose-ito` construction | まっすぐな辺の糸の束を三つ、三分の一回転ずつ、輪から丸い結び目へ向けて置きます。結び目の三つのつまみは束の間に出ます。 | Three straight-sided skeins of thread point in from a ring to a round knot, a third of a turn apart. The knot's three tabs stand out between them. |
+| `maru-ni-mitsu-yose-ito` source, place | 左頁、一段目、右から三列目「丸ニ三ッよせいと」 | left page, first row, third column from the right: 丸ニ三ッよせいと |
 | `mutsu-itomaki` name | 六つ糸巻 (むついとまき) | Six thread-spool plates |
 | `mutsu-itomaki` construction | 六枚の糸巻の板を、丸い芯と六枚のレンズ形の花びらのまわりに風車のように回して置きます。どの板も一枚の花びらの先から次の花びらの先まで広がり、外の辺は二つの角の間でくぼみ、時計回り側の角がより外に出ます。 | Six spool plates turn like a pinwheel about a flower of six lens petals on a round boss. Each plate runs out from the tip of one petal to the tip of the next, its outer edge drawn in between two horns, the clockwise horn farther out. |
 | `mutsu-itomaki` source, place | 左頁、一段目、右から二列目「六ッ糸巻」 | left page, first row, second column from the right: 六ッ糸巻 |
@@ -2197,6 +2200,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `itowa-ni-tsuchi` name | 糸輪に槌 (いとわにつち) | Mallet in a thread ring |
 | `itowa-ni-tsuchi` construction | 幅の広い木の槌を糸輪に収めます。重なる弧で打面を分け、胴には折れ曲がる木目を並べます。 | A broad wooden mallet fills a thread ring. Nested curves define the striking face, with angled grain lines across the other side. |
 | `itowa-ni-tsuchi` source, place | 右頁、二段目、右から一列目「糸ワニつち」 | right page, second row, first column from the right: 糸ワニつち |
+| `itsutsu-tsuchi` name | 五つ槌 (いつつづち) | Five mallets |
+| `itsutsu-tsuchi` construction | 五つの槌を五分の一回転ずつ回して置きます。どの頭も半径に直角に置き、丸い面を反時計回り側の端に見せ、柄は頭を貫いて両側に平たいつまみとして出ます。 | Five mallets turn a fifth of a turn apart. Each head lies across the radius, its round face on its anticlockwise end, and the handle runs through it, showing as a flat tab on either side. |
+| `itsutsu-tsuchi` source, place | 右頁、一段目、右から一列目「五ッつち」 | right page, first row, first column from the right: 五ッつち |
 | `tsuchi-guruma` name | 槌車 (つちぐるま) | Wheel of mallets |
 | `tsuchi-guruma` construction | 八本の輻と輪と轂の車のまわりに、八つの槌を置きます。どの槌も柄が輪から外へ出て頭を横に貫き、先が少し出ます。頭の丸い面は反時計回り側の端にあります。 | A wheel of eight spokes, a rim and a hub, with eight mallets round it. Each mallet's handle runs out from the rim through its head, which lies across it, and shows a little beyond. The round face of each head is on its anticlockwise end. |
 | `tsuchi-guruma` source, place | 左頁、三段目、右から四列目「つち車」 | left page, third row, fourth column from the right: つち車 |

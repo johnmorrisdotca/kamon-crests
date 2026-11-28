@@ -5135,6 +5135,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 19 guides, 2 shapes, 30 steps.
 
+## Three gathered skeins in a circle · 丸に三つ寄せ糸 (`maru-ni-mitsu-yose-ito`)
+
+Three straight-sided skeins of thread point in from a ring to a round knot, a third of a turn apart. The knot's three tabs stand out between them.
+
+まっすぐな辺の糸の束を三つ、三分の一回転ずつ、輪から丸い結び目へ向けて置きます。結び目の三つのつまみは束の間に出ます。
+
+Measured: The book's crest, in its pixels from the ring's centre: the ring from 125.5 to 149.5, drawn at that width (0.16 of its radius); each skein's outer corners 121 out and 20 degrees either side of its middle, its inner corners 50 out and 40 degrees either side (the book's lower two lean a little); the knot a disc of 20, its tabs 15 wide and reaching 52 out. The book's knot also shows two small loops of cord beside the lower tab, left out here.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 7, left page, first row, third column from the right: 丸ニ三ッよせいと (左頁、一段目、右から三列目「丸ニ三ッよせいと」); public domain (保護期間満了); read 2026-11-28.
+
+25 guides, 8 shapes, 41 steps.
+
 ## Six thread-spool plates · 六つ糸巻 (`mutsu-itomaki`)
 
 Six spool plates turn like a pinwheel about a flower of six lens petals on a round boss. Each plate runs out from the tip of one petal to the tip of the next, its outer edge drawn in between two horns, the clockwise horn farther out.
@@ -6638,6 +6650,18 @@ Measured: The large rounded wood body nearly touches the thin frame. Its offset 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, right page, second row, first column from the right: 糸ワニつち (右頁、二段目、右から一列目「糸ワニつち」); public domain (保護期間満了); read 2026-11-26.
 
 129 guides, 2 shapes, 150 steps.
+
+## Five mallets · 五つ槌 (`itsutsu-tsuchi`)
+
+Five mallets turn a fifth of a turn apart. Each head lies across the radius, its round face on its anticlockwise end, and the handle runs through it, showing as a flat tab on either side.
+
+五つの槌を五分の一回転ずつ回して置きます。どの頭も半径に直角に置き、丸い面を反時計回り側の端に見せ、柄は頭を貫いて両側に平たいつまみとして出ます。
+
+Measured: The book's mallets, in its pixels from their middle: the heads' middles 91 to 106 out (97.5 here), each 115 long and 70 deep with ends rounded on arcs of 40 and a face 25 in from its end; the outer tabs 60 by 17 and the inner 47 by 20. The book turns the five 16.7 degrees anticlockwise of upright, and so does this; its spacing varies from 71 to 73 degrees.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, right page, first row, first column from the right: 五ッつち (右頁、一段目、右から一列目「五ッつち」); public domain (保護期間満了); read 2026-11-28.
+
+47 guides, 10 shapes, 67 steps.
 
 ## Wheel of mallets · 槌車 (`tsuchi-guruma`)
 
