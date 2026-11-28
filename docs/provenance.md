@@ -7663,6 +7663,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 196 guides, 1 shapes, 206 steps.
 
+## Dharma wheel with six knobs · 三つ輪宝 (`mitsu-rinpo`)
+
+Strike a ring and a hub, and divide them into six. Rule six narrow spokes from the hub, each forking near the ring into two straight cheeks, so that the windows between the spokes are straight-sided, like hexagons, and a three-sided opening lies in each fork. Between each pair of spokes stand a pointed knob on the ring.
+
+輪と軸を打ち、六等分します。軸から細い輻を六本、直線で引き、輪の近くでそれぞれ二本のまっすぐな肩に分けます。輻と輻の間の窓は六角形のような直線の形になり、肩の分かれ目には三角のすき間ができます。輻と輻の間ごとに、とがった突起を輪の上に立てます。
+
+Measured: The book's cell, in its pixels from the hub's centre: the ring from 107 to 133 out (the book draws it as two lines, 107 to 112 and 126 to 133); the hub about 21.5 in radius; the spokes about 8 wide, each running straight to a fork about 62 out, whose two straight cheeks meet the ring 8 degrees either side of the middle of the window beside them; in each fork an opening from about 72 out to the ring; the six knobs standing on the ring, out to corners about 31 to either side at 138 and to a point at 157. The book's knobs and spokes differ a little from one to the next and are drawn alike.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, left page, row 3, first column from the right: 三ッりんぼう (measured, and drawn with compass and ruler) (左頁、三段目、右から一列目「三ッりんぼう」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-28.
+
+58 guides, 1 shapes, 66 steps.
+
 ## Six-spoked altered Dharma wheel · 六つ輪宝崩し (`mutsu-rinpo-kuzushi`)
 
 Divide the rim into six. Set one curved shoulder and ruled stem on each radius. Rule the six large tips with two smaller ones between each pair.
