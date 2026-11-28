@@ -53,6 +53,6 @@ export const mitsuMaribasami = defineCrest({
     ja: "六つの角のある鞠挟みを三つ、上に一つ、下に二つ置き、それぞれ白い線の内に鞠を挟みます。どの鞠挟みも真ん中へ向く角が真ん中に立ち、となり合う角は一つに重なるので、間にレンズ形のすき間ができます。",
   },
   measured: "The book's cell, in its pixels from the middle: each ball's centre about 81 out (here 80, so the three inner points meet), each holder's points about 80 from its ball's centre and its sides bowing about 16 in; each ball about 37 in radius to the middle of its line.",
-  source: { ...SHINSEN_MONCHO, frame: 30, place: { en: "right page, fourth row, third column from the right: 三ッまりばさみ", ja: "右頁、四段目、右から三列目「三ッまりばさみ」" }, read: "2026-11-29", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 30, place: { en: "right page, fourth row, third column from the right: 三ッまりばさみ", ja: "右頁、四段目、右から三列目「三ッまりばさみ」" }, read: "2026-11-28", measured: true },
   build: mitsuMaribasamiBuild,
 });

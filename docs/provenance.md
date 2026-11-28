@@ -6751,7 +6751,7 @@ Three six-point ball holders, one above two, each holding a ball inside a white 
 
 Measured: The book's cell, in its pixels from the middle: each ball's centre about 81 out (here 80, so the three inner points meet), each holder's points about 80 from its ball's centre and its sides bowing about 16 in; each ball about 37 in radius to the middle of its line.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, right page, fourth row, third column from the right: 三ッまりばさみ (右頁、四段目、右から三列目「三ッまりばさみ」); public domain (保護期間満了); read 2026-11-29.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, right page, fourth row, third column from the right: 三ッまりばさみ (右頁、四段目、右から三列目「三ッまりばさみ」); public domain (保護期間満了); read 2026-11-28.
 
 9 guides, 6 shapes, 18 steps.
 
