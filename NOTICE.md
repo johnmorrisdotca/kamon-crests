@@ -635,6 +635,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 一つ鎌 (`hitotsu-kama`) was measured from frame 18 of the 1892 crest book (left page, second row, fourth column from the right).
 槌車 (`tsuchi-guruma`) was measured from frame 22 of the 1892 crest book (left page, third row, fourth column from the right).
 五つ槌 (`itsutsu-tsuchi`) was measured from frame 23 of the 1892 crest book (right page, first row, first column from the right).
+三つ地紙 (`mitsu-jigami`) was measured from frame 36 of the 1892 crest book (right page, third row, third column from the right).
+
 丸に地紙 (`maru-ni-jigami`) was measured from frame 36 of the 1892 crest book (right page, second row, third column from the right).
 
 五つ松皮菱 (`itsutsu-matsukawa-bishi`) was measured from frame 43 of the 1892 crest book (left page, third row, second column from the right).

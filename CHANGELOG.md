@@ -38,6 +38,7 @@ All notable changes to this project are written here. The format follows
 - **一つ鎌 (`hitotsu-kama`).** An upright sickle, its blade sweeping out to the left, with a cord looped beside its handle and threaded through its eye. Measured from frame 18 of the 1892 crest book.
 - **槌車 (`tsuchi-guruma`).** A spoked wheel with eight mallets round it, each handle running out through its head. Measured from frame 22 of the 1892 crest book.
 - **五つ槌 (`itsutsu-tsuchi`).** Five mallets turn a fifth of a turn apart, each head across the radius with its handle showing on either side. Measured from frame 23 of the 1892 crest book.
+- **三つ地紙 (`mitsu-jigami`).** Three fan papers a third of a turn apart, their broad edges bowing in towards the middle. Measured from frame 36 of the 1892 crest book.
 - **丸に地紙 (`maru-ni-jigami`).** One fan paper, its broad edge up, inside a ring drawn at the cell's width. Measured from frame 36 of the 1892 crest book.
 - **三つ盛り三階菱 (`mitsumori-sangai-bishi`).** Three equal three-tier lozenges stand as a pyramid, one above and two below, the lower pair's tops on the upper one's widest corners, with thin white seams between. Measured from frame 43 of the 1892 crest book.
 - **違い菱 (`chigai-bishi`).** Two equal lozenge rings stand side by side and link, the right ring over the left at the upper crossing and under it at the lower, with narrow white gaps. Measured from frame 43 of the 1892 crest book.
