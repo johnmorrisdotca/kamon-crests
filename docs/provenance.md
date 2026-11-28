@@ -2841,6 +2841,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 32 guides, 8 shapes, 63 steps.
 
+## Five chili peppers · 五つ唐辛子 (`itsutsu-togarashi`)
+
+Five pods stand on straight stalks about a small round hub, one of them upright. Each pod is a pointed fruit in a cup with three points, with a pointed line left white inside the fruit. A narrow leaf with a white line down its middle stands between each pair of pods.
+
+小さな丸い芯のまわりに、まっすぐな柄のついた唐辛子の実を五つ置き、一つを真上に向けます。実は先のとがった形で、三つの山のあるがくに入れ、中に先のとがった白い線を残します。実と実の間に、中央に白い筋のある細い葉を一枚ずつ置きます。
+
+Measured: Measured in hundredths of the reach of the leaves' tips, the five pods and the five leaves each averaged: the hub 13 out; the stalk 9 wide; the cup's foot 52 up and its rim 18.5 out at 70 up; the fruit's tip 98 up; the leaf 31 wide at its middle. The cell's pods stand between 69 and 78 degrees apart, lean a little, and the upright one is the smallest; here they are a fifth of a turn apart, alike, and the same on both sides. The cell's outlines are white gaps here.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, left page, third row, third column from the right: 五ッたうがらし (左頁、三段目、右から三列目「五ッたうがらし」); public domain (保護期間満了); read 2026-11-28.
+
+29 guides, 21 shapes, 47 steps.
+
 ## Pear cross-section · 梨の切り口 (`nashi-no-kiriguchi`)
 
 Four long lobes and four shorter lobes spread around the cut pear's round centre.

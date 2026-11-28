@@ -1,4 +1,6 @@
 import type { Builder } from "../../construct/builder.ts";
+import { C0, R } from "../../construct/geo.ts";
+import { leafLens } from "../library/leaf-lens.ts";
 import { DEG, angleOf, arcTo, carve, disc, rotated, seg, thickArc, thickSeg, toPath, vdist, vsub } from "../../construct/compass.ts";
 import type { Circle, Piece, Region, V } from "../../construct/compass.ts";
 
@@ -114,4 +116,44 @@ export function mitsuTogarashiBuild(c: Builder): void {
     });
   }
   c.fill(chili, toPath([disc(origin, HUB), disc(origin, 2.2)], { k }), "evenodd");
+}
+
+/** The foot of the stalked pods' hub, the stalk's half width and the white kept between the pieces, in hundredths of the layout radius. */
+const BOSS = 13;
+const STALK = 4.5;
+
+/**
+ * Five stalked pods stand about a round hub, one upright, with a lens leaf between each pair (frame 21, left page, third row, third
+ * column from the right: 五ッたうがらし). Measured in hundredths of the reach of the leaves' tips: the five pods and the
+ * five leaves are each averaged, and made the same on both sides of each axis.
+ */
+export function itsutsuTogarashiBuild(c: Builder): void {
+  c.precision(3);
+  c.guideCircle(C0, R);
+  const k = R / 100;
+  const room = disc(origin, BOSS + LINE);
+  const zigzag: V[] = [[-18.5, 70], [-6.5, 64.5], [0, 74], [6.5, 64.5], [18.5, 70]];
+  const parting = zigzag.slice(1).map((p, i) => thickSeg(zigzag[i], p, 2 * LINE));
+  const cup = curve([18.5, 70], [0, 52], [-18.5, 70]);
+  const calyx: Region = [...cup, ...zigzag.slice(1).map((p, i) => seg(zigzag[i], p))];
+  const left = curve([-16, 68.85], [-11, 86], [0, 98]);
+  const right = curve([0, 98], [11, 86], [16, 68.85]);
+  const under: V[] = [[16, 68.85], [6.5, 64.5], [0, 74], [-6.5, 64.5], [-16, 68.85]];
+  const fruit: Region = [...left, ...right, ...under.slice(1).map((p, i) => seg(under[i], p))];
+  const inner = [...lineOf(curve([-9, 61], [-7, 81], [0, 90]), LINE), ...lineOf(curve([0, 90], [7, 81], [9, 61]), LINE)];
+  const stalk: Region = [seg([-STALK, 0], [-STALK, 56]), seg([-STALK, 56], [STALK, 56]), seg([STALK, 56], [STALK, 0]), seg([STALK, 0], [-STALK, 0])];
+  const stem = carve([stalk], [room, disc([0, 70.5], 18.5 + LINE)]);
+  const body = carve([fruit], [...parting, ...inner]);
+
+  for (const turn of [0, 72, 144, 216, 288]) {
+    c.group(() => {
+      c.fill(chili, toPath(stem, { k, turn }), "evenodd");
+      c.fill(chili, toPath([calyx], { k, turn }), "evenodd");
+      c.fill(chili, toPath(body, { k, turn }), "evenodd");
+    });
+    const lean = (turn + 36) * DEG;
+    const mid = ((BOSS + LINE + 100) / 2) * k;
+    leafLens.build(c, [mid * Math.sin(lean), mid * Math.cos(lean)], turn + 36, (100 - BOSS - LINE) * k, { motif: chili, width: 0.36, midrib: "full", paper: LINE * k });
+  }
+  c.fill(chili, toPath([disc(origin, BOSS)], { k }), "evenodd");
 }
