@@ -71,6 +71,24 @@ export const itowaNiHitotsuChaNoMi = defineCrest({
   build: drawn.itowaHitotsuTeaFruitBuild,
 });
 
+export const maruNiMukaiChaNoMi = defineCrest({
+  id: "maru-ni-mukai-cha-no-mi",
+  name: { en: "Facing tea fruits in a circle", ja: "丸に向かい茶の実" },
+  reading: "まるにむかいちゃのみ",
+  romaji: "maru ni mukai cha no mi",
+  frame: "ring-medium",
+  motifs: [{ motif: "tea-fruit", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["丸に向ひ茶のみ"],
+  construction: {
+    en: "Two tea fruits face each other inside a ring. Each cup has three narrow arches in white and two leaves that curve out to the sides.",
+    ja: "輪の中で茶の実を二つ向かい合わせます。実の表には細い弧の筋を三本白く抜き、左右に弧を描く葉を一枚ずつ置きます。",
+  },
+  measured: "The labelled cell supplies the broad cups, outer stalks and four swept leaves. Exact half-turn symmetry balances the pair, and the standard ring is separated from the leaves by a narrow paper gap.",
+  source: { ...SHINSEN_MONCHO, frame: 12, place: { en: "left page, first row, fourth column from the right: 丸に向ひ茶のみ", ja: "左頁、一段目、右から四列目「丸に向ひ茶のみ」" }, read: "2026-11-28", measured: true },
+  build: drawn.maruNiMukaiChaNoMiBuild,
+});
+
 export const mitsuYaseChaNoMi = defineCrest({
   id: "mitsu-yase-cha-no-mi",
   name: { en: "Thin three tea fruits", ja: "三つ痩せ茶の実" },

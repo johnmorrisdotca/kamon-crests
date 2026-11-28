@@ -2363,6 +2363,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 18 guides, 5 shapes, 38 steps.
 
+## Facing tea fruits in a circle · 丸に向かい茶の実 (`maru-ni-mukai-cha-no-mi`)
+
+Two tea fruits face each other inside a ring. Each cup has three narrow arches in white and two leaves that curve out to the sides.
+
+輪の中で茶の実を二つ向かい合わせます。実の表には細い弧の筋を三本白く抜き、左右に弧を描く葉を一枚ずつ置きます。
+
+Measured: The labelled cell supplies the broad cups, outer stalks and four swept leaves. Exact half-turn symmetry balances the pair, and the standard ring is separated from the leaves by a narrow paper gap.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, left page, first row, fourth column from the right: 丸に向ひ茶のみ (左頁、一段目、右から四列目「丸に向ひ茶のみ」); public domain (保護期間満了); read 2026-11-28.
+
+46 guides, 11 shapes, 71 steps.
+
 ## Hexagonal tea fruit · 六角茶の実 (`rokkaku-cha-no-mi`)
 
 Three broad curved leaves sweep in from a ruled hexagon. Each has a white vein, and three round fruits sit where the stems meet.
