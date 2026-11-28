@@ -7079,6 +7079,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 13 guides, 5 shapes, 27 steps.
 
+## Sacred jewel in a medium ring · 中輪に玉 (`chuwa-ni-tama`)
+
+One sacred jewel fills a ring, round below and rising to a point. Three loops inside it close on the point, each smaller and higher than the last.
+
+宝珠を一つ、輪いっぱいに置きます。下は丸く、上はとがります。中の三つの輪は先で閉じ、内側ほど小さく高くなります。
+
+Measured: The book's crest, in its pixels from the ring's centre: the ring from 142.5 to 152.75, drawn at that width (0.07 of its radius); the jewel a circle of 121.5 with its point rising to 140, just under the ring. Its three loops close on a point at 134, below the tip: the smallest a circle of 28.5 about 100.5 up (its foot 72 up, 24.5 to either side at 85 up, 28.5 at its widest), with straight lines from that point touching it; those lines run on down, and the two larger loops, circles of 54.1 about 82.1 up and 84.6 about 56.1 up, run up into them. The book's loops bend into the lines in curves; here they meet them at an angle.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, left page, third row, second column from the right: 中ワニ玉 (左頁、三段目、右から二列目「中ワニ玉」); public domain (保護期間満了); read 2026-11-28.
+
+21 guides, 2 shapes, 36 steps.
+
 ## Three sacred jewels in a medium ring · 中輪に三つ玉 (`chuwa-ni-mitsu-tama`)
 
 Three jewels point outward within a medium ring.
