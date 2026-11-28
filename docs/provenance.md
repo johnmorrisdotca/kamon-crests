@@ -2985,6 +2985,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 14 guides, 2 shapes, 27 steps.
 
+## Tied gourds · 結び瓢箪 (`musubi-hyotan`)
+
+Two gourds stand back to back, their narrow tops joined in a band over the middle. Each bulges out at its upper and lower rounds and is hollowed on its inner side, the two hollows nearly meeting at the foot.
+
+瓢箪を二つ背中合わせに立て、細い上の端を真ん中の上で帯のようにつなぎます。どちらも上と下のふくらみで外へ張り出し、内側はくぼんで、二つのくぼみは下の端で近づきます。
+
+Measured: The book's cell, in its pixels from the middle of the pair: the band over the middle from 134 to 146 up; each gourd's outside out to 52 at 125 up, 133 at 48 up and 139 at 80 down, its foot to 158 down; its hollow side in to 33 at 90 up, out to 61 at 5 down, and in to 4 at 118 down.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, right page, third row, third column from the right: むすびひようたん (右頁、三段目、右から三列目「むすびひようたん」); public domain (保護期間満了); read 2026-11-28.
+
+13 guides, 2 shapes, 30 steps.
+
 ## Hanging wisteria · 下がり藤 (`sagari-fuji`)
 
 Three leaves and their knot stand at the top. Two mirrored clusters hang around a circle, with tapered rows of florets on each side of the white stem.
