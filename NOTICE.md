@@ -642,6 +642,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 蕗の雪輪 (`fuki-no-yukiwa`) was measured from frame 41 of the 1892 crest book (left page, third row, third column from the right).
 水に葵 (`mizu-ni-aoi`) was measured from frame 36 of the 1892 crest book (right page, third row, fourth column from the right).
 亀井笹 (`kamei-zasa`) was measured from frame 38 of the 1892 crest book (right page, third row, third column from the right).
+丸に唐花浮線綾 (`maru-ni-karahana-fusen-ryo`) was measured from frame 18 of the 1892 crest book (left page, second row, first column from the right).
 
 Proportions of some crests were measured, as numbers only, from public pictures; no picture, drawing or outline from any of them is included, and no share-alike material is in the package. Each construction is struck afresh from its circles and lines.
 
