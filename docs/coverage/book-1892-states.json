@@ -3704,7 +3704,10 @@
       ]
     },
     "30-R-4-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-kumiawase-manji-kuzushi"
+      ]
     },
     "30-R-4-3": {
       "status": "missing"
@@ -6045,8 +6048,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 714,
-      "missing": 498,
+      "drawn": 715,
+      "missing": 497,
       "held": 84
     },
     "frames": {
@@ -6202,8 +6205,8 @@
       },
       "30": {
         "cells": 32,
-        "drawn": 23,
-        "missing": 9,
+        "drawn": 24,
+        "missing": 8,
         "held": 0
       },
       "31": {
@@ -6594,8 +6597,8 @@
       },
       "30R": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 3,
+        "drawn": 14,
+        "missing": 2,
         "held": 0
       },
       "30L": {

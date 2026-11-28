@@ -2787,6 +2787,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-hidari-manji` construction | 直径の約10分の1の太さの輪の内側に左万字を置きます。角は輪から細い白線一本分だけ離し、その場で描きます。 | The left manji inside a ring about a tenth of the diameter thick, its corners a narrow white from the ring, struck in place. |
 | `maru-ni-hidari-manji` note | 卍（まんじ）は仏教のしるしで、古くから日本の家紋に使われてきました。ナチスのハーケンクロイツとは関係がありません。 | The manji (卍) is a Buddhist sign used as a Japanese family crest for centuries; it is unrelated to the Nazi swastika. |
 | `maru-ni-hidari-manji` family | 蜂須賀 (はちすか) | Hachisuka |
+| `mitsu-kumiawase-manji-kuzushi` name | 三つ組合せ卍崩し (みつくみあわせまんじくずし) | Three joined loose manji |
+| `mitsu-kumiawase-manji-kuzushi` construction | 角を立てた正方形を三つ、一つの角の下に二つ並べて、大きな正方形の四分の三の形に組みます。どの正方形にも各辺から切れ込みが入り、辺の真ん中から同じ向きにずらします。二つの正方形が分け合う辺では、二本の切れ込みを辺に沿ってつなぎ、ジグザグにします。 | Join three squares on their corners, two side by side under the corner of the third, as three quarters of one larger square. Each square has a slit entering every side, set off from the side's middle the same way round; where two squares share a side, their two slits are joined along it into a zigzag. |
+| `mitsu-kumiawase-manji-kuzushi` note | 卍（まんじ）は仏教のしるしで、古くから日本の家紋に使われてきました。ナチスのハーケンクロイツとは関係がありません。 | The manji (卍) is a Buddhist sign used as a Japanese family crest for centuries; it is unrelated to the Nazi swastika. |
+| `mitsu-kumiawase-manji-kuzushi` source, place | 右頁、四段目、右から二列目「三ッ組合まんじくづし」 | right page, fourth row, second column from the right: 三ッ組合まんじくづし |
 | `yotsu-kumiai-manji` name | 四つ組み合い万字 (よつくみあいまんじ) | Four joined manji |
 | `yotsu-kumiai-manji` construction | 同じ大きさの太い腕を四つ、中央でつなぎます。縁に細い切れ込みを入れ、直角に曲がる形をくり返します。中央の白抜きは4分の1回転ずつ直角に曲がる直線の形です。 | Four equal, broad arms meet at the centre. Narrow slots cut their edges into repeating square bends. The central opening follows four ruled bends, one each quarter turn. |
 | `yotsu-kumiai-manji` note | 卍（まんじ）は仏教のしるしで、古くから日本の家紋に使われてきました。ナチスのハーケンクロイツとは関係がありません。 | The manji (卍) is a Buddhist sign used as a Japanese family crest for centuries; it is unrelated to the Nazi swastika. |
