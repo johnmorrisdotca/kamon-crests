@@ -2885,7 +2885,7 @@ Two gourds stand back to back, their narrow tops joined in a band over the middl
 
 Measured: The book's cell, in its pixels from the middle of the pair: the band over the middle from 134 to 146 up; each gourd's outside out to 52 at 125 up, 133 at 48 up and 139 at 80 down, its foot to 158 down; its hollow side in to 33 at 90 up, out to 61 at 5 down, and in to 4 at 118 down.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, right page, third row, third column from the right: むすびひようたん (右頁、三段目、右から三列目「むすびひようたん」); public domain (保護期間満了); read 2026-11-29.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, right page, third row, third column from the right: むすびひようたん (右頁、三段目、右から三列目「むすびひようたん」); public domain (保護期間満了); read 2026-11-28.
 
 13 guides, 2 shapes, 30 steps.
 
