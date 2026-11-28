@@ -1058,6 +1058,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kamei-zasa` name | 亀井笹 (かめいざさ) | Kamei bamboo grass |
 | `kamei-zasa` construction | 二羽の雀を枝分かれした竹の幹に止まらせます。二重の細い輪の中で、五対の葉をつけた笹を二羽の間に伸ばします。 | Two sparrows perch on a forked bamboo trunk. A sprig with five leaf pairs rises between them within two fine rings. |
 | `kamei-zasa` source, place | 右頁、三段目、右から三列目「龜井ささ」 | right page, third row, third column from the right: 龜井ささ |
+| `yonezu-zasa` name | 米津笹 (よねづざさ) | Yonezu bamboo grass |
+| `yonezu-zasa` construction | 二羽の雀が九枚の笹の葉の下でくちばしを合わせます。段をなす風切羽を二重の輪の内側いっぱいに広げます。 | Two sparrows meet beak to beak beneath nine bamboo-grass blades. Their tiered flight feathers spread against the inner ring of a double border. |
+| `yonezu-zasa` source, place | 右頁、四段目、右から二列目「米津ささ」 | right page, fourth row, second column from the right: 米津ささ |
 | `maru-ni-ippon-sugi` name | 丸に一本杉 (まるにいっぽんすぎ) | One cedar in a circle |
 | `maru-ni-ippon-sugi` construction | 輪を打ち、中心線に幹を引きます。樹冠を左右反転した弧で塗り、斜め下へ伸びる枝の切れ込みを白く残します。 | Strike the ring and rule the trunk on its centre line. Fill the crown in mirrored arcs and leave the descending branch cuts white. |
 | `maru-ni-ippon-sugi` source, place | 左頁、一段目、右から一列目「丸ニ一本杉」（寸法を測り、コンパスと定規で描いたもの） | left page, row 1, first column from the right: 丸ニ一本杉 (measured, and drawn with compass and ruler) |

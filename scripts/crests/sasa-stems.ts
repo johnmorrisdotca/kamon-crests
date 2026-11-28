@@ -1,3 +1,4 @@
+import { yonezuZasaBuild } from "./drawn/yonezu-zasa.ts";
 import { kameiZasaBuild } from "./drawn/kamei-zasa.ts";
 import { yukimochiNeZasaBuild } from "./drawn/sasa-snow-roots.ts";
 import { sanmaiKumaZasaBuild } from "./drawn/sasa-stems.ts";
@@ -76,4 +77,27 @@ export const kameiZasa = defineCrest({
   measured: "Two fine circular rules surround the five-leaf canopy, smaller side sprays and seated profile sparrows. Eight ruled stems form the broad trunk below the perch, and five leaf pairs rise through the divide.",
   source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "right page, third row, third column from the right: 龜井ささ", ja: "右頁、三段目、右から三列目「龜井ささ」" }, read: "2026-11-27", measured: true },
   build: kameiZasaBuild,
+});
+
+export const yonezuZasa = defineCrest({
+  id: "yonezu-zasa",
+  name: { en: "Yonezu bamboo grass", ja: "米津笹" },
+  reading: "よねづざさ",
+  romaji: "yonezu zasa",
+  frame: "none",
+  motifs: [
+    { motif: "bamboo-grass", count: 9, arrangement: "ring" },
+    { motif: "sparrow", count: 2, arrangement: "facing" },
+    { motif: "plain-ring", count: 2, arrangement: "stacked" },
+  ],
+  families: [],
+  aliases: ["米津ささ"],
+  construction: {
+    en: "Two sparrows meet beak to beak beneath nine bamboo-grass blades. Their tiered flight feathers spread against the inner ring of a double border.",
+    ja: "二羽の雀が九枚の笹の葉の下でくちばしを合わせます。段をなす風切羽を二重の輪の内側いっぱいに広げます。",
+  },
+  measured: "The printed cell gives a rounded central blade with a width of 0.63 of its length and eight side blades with a width of 0.44 of their length. The outer thread ring and inner band follow the cell. The sparrows mirror each other, with layered flight feathers and staggered flank coverts.",
+  source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "right page, fourth row, second column from the right: 米津ささ", ja: "右頁、四段目、右から二列目「米津ささ」" }, read: "2026-11-28", measured: true },
+  placementBuild: { module: new URL("./drawn/yonezu-zasa.ts", import.meta.url), export: "yonezuZasaBuild" },
+  build: yonezuZasaBuild,
 });
