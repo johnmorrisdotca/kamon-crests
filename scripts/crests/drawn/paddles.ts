@@ -40,9 +40,10 @@ export const sanbonKaiBuild = (c: Builder): void => {
     const g: V = [grip[0] * Math.cos(a) - grip[1] * Math.sin(a), grip[0] * Math.sin(a) + grip[1] * Math.cos(a)];
     return turned.map((region) => region.map((p) => moved(p, [at[0] - g[0], at[1] - g[1]])));
   };
-  const lift = 28 / unit;
-  const upright = (margin = 0): Region[] => place(paddle(margin), [0, -116 / unit - lift], 0);
-  const slant = (side: 1 | -1, margin = 0): Region[] => place(paddle(margin), [(side * -119.5) / unit, 97.5 / unit - lift], side * -121.1);
+  // Set 28 lower than the gathering point, the three stand centred in the circle from the upright grip's foot to its blade's tip.
+  const centring = 28 / unit;
+  const upright = (margin = 0): Region[] => place(paddle(margin), [0, -116 / unit - centring], 0);
+  const slant = (side: 1 | -1, margin = 0): Region[] => place(paddle(margin), [(side * -119.5) / unit, 97.5 / unit - centring], side * -121.1);
   const placing = { k: R / 112 };
   c.guideCircle([100, 100], R);
   c.fill("paddle", toPath(carve(slant(-1), [...upright(2.2), ...slant(1, 2.2)]), placing), "evenodd");
