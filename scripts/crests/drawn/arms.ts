@@ -302,3 +302,24 @@ export const ringedCrossedYahazuBuild = (c: Builder, reach: number, measures?: N
   c.group(() => c.fill("arrow-nock", toPath(carve(sets[0], sets[1]), placing)));
   c.group(() => c.fill("arrow-nock", toPath(sets[2], placing)));
 };
+
+/**
+ * Three upright nocks side by side in a ring (frame 29, left r4c3), the book's three averaged in its pixels, the origin halfway
+ * between the point and the prongs' tips: the sides 30.64 out at the middle, leaning out 0.040 for each unit up; the notch's foot
+ * 71.9 up, its lines rising 0.485 outwards; the point 88.5 down, its lines rising 0.457. The nocks stand 71.7 apart, so that
+ * neighbouring prongs come a narrow white apart.
+ */
+const ROW_YAHAZU: Nock = [30.64, 0.0401, 0.485, 0.457, 71.9, -88.5];
+
+const ROW_APART = 71.7;
+
+/** The book's group sits 3.5 below the ring's centre. */
+const ROW_DOWN = -3.5;
+
+export const ringedRowYahazuBuild = (c: Builder, reach: number): void => {
+  const nock = yahazuOutline(ROW_YAHAZU);
+  const { sets, placing } = centred([[-ROW_APART, 0, ROW_APART].map((x) => put(nock, 0, [x, ROW_DOWN]))], reach, true);
+  c.guideCircle(C0, reach);
+  for (const x of [-ROW_APART, 0, ROW_APART]) c.guideLine(onPage([x, -100], placing), onPage([x, 100], placing));
+  for (const one of sets[0]) c.fill("arrow-nock", toPath([one], placing));
+};
