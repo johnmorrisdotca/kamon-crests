@@ -1,4 +1,4 @@
-import { DEG, arcA, bowedArc, carve, disc, moved, onCircle, rotated, seg, thickArc, thickSeg } from "../../construct/compass.ts";
+import { DEG, arcA, bowedArc, carve, moved, onCircle, rotated, seg, thickArc, thickSeg } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { fillPart } from "./layers.ts";
 import { PAPER, definePart } from "./part.ts";
@@ -34,6 +34,15 @@ const face = outline([
   [64.7, 84.9, -.43],
 ]);
 
+const brow = mark(57.7, 77.6);
+const eyeCorner = mark(64.3, 78.15);
+const eyeBase = mark(60.4, 81.8);
+const eye: Region = [
+  seg(brow, eyeCorner),
+  bowedArc(eyeCorner, eyeBase, .9 / span),
+  bowedArc(eyeBase, brow, .4 / span),
+];
+
 const upperField = outline([
   [69, 50.9, .69], [60, 51.7, .66], [50, 56.1, .7], [40.4, 64.4, .92],
   [35.8, 73.5, .85], [36.5, 79.3, .64], [43.4, 76.9, .45], [49.4, 72.6, .64],
@@ -55,8 +64,8 @@ const lowerField: Region = [
     [39.9, 95.6, .45], [45.9, 98.15, .59], [52.2, 97.7, .63],
     [57.4, 95.6, -.49], [62.1, 94.9, -.47], [63.1, 104.6, -.62],
   ]).slice(0, -1),
-  bowedArc(mark(63.1, 104.6), onCircle(bank, bankRadius, 266 * DEG), -.7 / span),
-  arcA(bank, bankRadius, 266 * DEG, 219 * DEG),
+  bowedArc(mark(63.1, 104.6), onCircle(bank, bankRadius, 270 * DEG), -.7 / span),
+  arcA(bank, bankRadius, 270 * DEG, 219 * DEG),
   bowedArc(onCircle(bank, bankRadius, 219 * DEG), mark(39.9, 95.6), .58 / span),
 ];
 
@@ -86,31 +95,33 @@ const covertField = outline([
   [37.8, 87.1, .72], [38.2, 79.2, .7],
 ]);
 
-const shields = [
-  [72.6, [43.9, 47.2, 50.5]], [76.1, [39.2, 42.0, 45.5, 48.6]],
-  [79.7, [38.0, 40.9, 44.2, 47.5]], [83.3, [37.7, 40.5, 43.8, 47.1]],
-  [86.9, [38.0, 40.6, 44.0, 47.4]], [90.5, [39.2, 41.8, 45.2, 48.5]],
-  [94.1, [41.3, 43.6, 46.9, 50.2]], [97.6, [43.5, 46.8, 50.2, 53.6, 57.0]],
-  [101.1, [46.7, 49.8, 53.2, 56.6, 60.0]], [104.5, [50.6, 53.9, 57.4, 60.9]],
+const shieldRows = [
+  [72.6, 47.2, 3], [76.1, 43.825, 4],
+  [79.7, 42.65, 4], [83.3, 42.275, 4],
+  [86.9, 42.5, 4], [90.5, 43.675, 4],
+  [94.1, 45.5, 4], [97.6, 50.22, 5],
+  [101.1, 53.26, 5], [104.5, 55.7, 4],
 ] as const;
 
 function bodyFeathers(paper: number): Region[] {
   const cheek = mark(59, 80);
-  const radius = (3.7 / span - paper) / 2;
-  const root = -.77 * radius;
+  const radius = (3.8 / span - paper) / 2;
+  const root = -.9 * radius;
   const left: V = [-radius, root];
   const right: V = [radius, root];
   const tile: Region = [
     arcA([0, 0], radius, 0, Math.PI),
     seg([-radius, 0], left),
-    bowedArc(left, right, .53 * radius),
+    bowedArc(left, right, .4 * radius),
     seg(right, [radius, 0]),
   ];
-  return shields.flatMap(([y, row]) => row.map((x) => {
-    const centre = mark(x, y);
-    const outside = Math.atan2(centre[1] - cheek[1], centre[0] - cheek[0]);
-    return tile.map((side) => moved(rotated(side, outside - Math.PI / 2), centre));
-  }));
+  return shieldRows.flatMap(([y, middle, count]) => (
+    Array.from({ length: count }, (_, index) => {
+      const centre = mark(middle + (index - (count - 1) / 2) * 3.6, y);
+      const outside = Math.atan2(centre[1] - cheek[1], centre[0] - cheek[0]);
+      return tile.map((side) => moved(rotated(side, outside - Math.PI / 2), centre));
+    })
+  ));
 }
 
 /** The placement centre is the tip of the beak; size runs from the beak to the far wing. */
@@ -151,7 +162,7 @@ export const sparrowOrnamented = definePart<OrnamentedOptions>({
       carve([sideField], [covertField, ...outerCuts]),
       carve([lowerField], [covertField, ...lowerTiers]),
       small,
-      [...carve([head], [face]), disc(mark(60.75, 79.1), 2.2 / span)],
+      [...carve([head], [face]), eye],
     ];
     const placing = { at, turn, k: size, mirror };
     for (const feather of layers) fillPart(c, motif, feather, placing, keyline);
