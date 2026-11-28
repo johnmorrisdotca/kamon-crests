@@ -96,6 +96,9 @@ export const maruNiMitsuHaneBuild = (c: Builder): void => {
   const ring = [thickArc([0, 0], thread, 2.5, 0, Math.PI), thickArc([0, 0], thread, 2.5, Math.PI, 2 * Math.PI)];
   const spoke = thickSeg([0, 0], [15, 117.5], 7.5);
   const vane = [arcVia([10, 117.5], [-37.5, 87.5], [-67.5, 0]), arcVia([-67.5, 0], [-22.5, 57.5], [17.5, 110]), seg([17.5, 110], [10, 117.5])];
+  // The skirt: from the spoke at 95 out, a thin line sweeping out through 108 at 35 degrees to the thread ring at 58 degrees.
+  const sweep = arcVia([12.2, 95.2], [61.9, 88.5], [102.6, 64.1]);
+  const skirt = sweep.t === "A" ? thickArc(sweep.c, sweep.r, 2.5, sweep.a0, sweep.a1) : [];
   c.group(() => {
     c.fill("shuttlecock", toPath(ring, { k }));
     c.fill("shuttlecock", toPath([disc([0, 0], 16)], { k }));
@@ -104,6 +107,7 @@ export const maruNiMitsuHaneBuild = (c: Builder): void => {
     c.group(() => {
       c.fill("shuttlecock", toPath([spoke], { k, turn }));
       c.fill("shuttlecock", toPath([vane], { k, turn }));
+      c.fill("shuttlecock", toPath([skirt], { k, turn }));
     });
   }
 };

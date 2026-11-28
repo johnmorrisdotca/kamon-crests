@@ -47,10 +47,10 @@ export const maruNiMitsuHane = defineCrest({
   families: [],
   aliases: ["丸に三ッ羽根"],
   construction: {
-    en: "A shuttlecock seen from above in a ring: a round bead, three spokes out to a thin inner ring, and from the end of each spoke a curved vane sweeping round towards the middle.",
-    ja: "上から見た羽根を輪に収めます。丸い玉から三本の軸が内側の細い輪へ伸び、それぞれの軸の先から曲がった羽が中心へ向かって回り込みます。",
+    en: "A shuttlecock seen from above in a ring: a round bead, three spokes out to a thin inner ring, and from the end of each spoke a curved vane sweeping round towards the middle; a thin skirt line sweeps from each spoke out to the inner ring.",
+    ja: "上から見た羽根を輪に収めます。丸い玉から三本の軸が内側の細い輪へ伸び、それぞれの軸の先から曲がった羽が中心へ向かって回り込みます。それぞれの軸から内側の輪へ、細いすその線が回ります。",
   },
-  measured: "The book's crest, in its pixels from the bead's centre: the ring from 128 to 150, drawn at that width (0.15 of its radius), and a thin ring inside it at 121; the bead 16 in radius; the spokes 7.5 wide, the first 7.3 degrees clockwise of upright; each vane's outer edge an arc from the spoke's end through (-37.5, 87.5) to its tip at (-67.5, 0), its inner edge back through (-22.5, 57.5). The book's spokes are a little irregular; here they are a third of a turn apart. The book also draws three straight-ish lines of the skirt between the vanes' roots, left out here.",
+  measured: "The book's crest, in its pixels from the bead's centre: the ring from 128 to 150, drawn at that width (0.15 of its radius), and a thin ring inside it at 121; the bead 16 in radius; the spokes 7.5 wide, the first 7.3 degrees clockwise of upright; each vane's outer edge an arc from the spoke's end through (-37.5, 87.5) to its tip at (-67.5, 0), its inner edge back through (-22.5, 57.5). The book's spokes are a little irregular; here they are a third of a turn apart. Three thin skirt lines, at the inner ring's weight, each sweep from a spoke at 95 out through 108 at 35 degrees past it to the inner ring at 58 degrees past it.",
   source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "right page, second row, first column from the right: 丸に三ッ羽根", ja: "右頁、二段目、右から一列目「丸に三ッ羽根」" }, read: "2026-11-28", measured: true },
   build: maruNiMitsuHaneBuild,
 });
