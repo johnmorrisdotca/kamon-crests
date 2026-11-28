@@ -842,4 +842,5 @@ export const NUMBERS: Record<string, number> = {
   "yamakaze-no-yukiwa": 839,
   "oboro-suhama": 840,
   "yama-no-ji-bishi": 841,
+  "hidari-futatsu-choji-tomoe": 842,
 };
