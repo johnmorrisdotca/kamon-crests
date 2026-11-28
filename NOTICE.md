@@ -618,6 +618,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 山の字菱 (`yama-no-ji-bishi`) was measured from frame 29 of the 1892 crest book (right page, first row, third column from the right).
 六つ糸巻 (`mutsu-itomaki`) was measured from frame 7 of the 1892 crest book (left page, first row, second column from the right).
 小の字菱 (`sho-no-ji-bishi`) was measured from frame 43 of the 1892 crest book (left page, first row, third column from the right).
+丸に瓶子 (`maru-ni-heishi`) was measured from frame 10 of the 1892 crest book (left page, first row, third column from the right).
 
 五つ松皮菱 (`itsutsu-matsukawa-bishi`) was measured from frame 43 of the 1892 crest book (left page, third row, second column from the right).
 違い菱 (`chigai-bishi`) was measured from frame 43 of the 1892 crest book (left page, fourth row, second column from the right).
