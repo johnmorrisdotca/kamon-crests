@@ -9467,6 +9467,20 @@ Measured: The Wikimedia Commons picture Japanese Crest Maru ni Hidari Mannji, re
 
 14 guides, 2 shapes, 22 steps.
 
+## Three joined loose manji · 三つ組合せ卍崩し (`mitsu-kumiawase-manji-kuzushi`)
+
+Join three squares on their corners, two side by side under the corner of the third, as three quarters of one larger square. Each square has a slit entering every side, set off from the side's middle the same way round; where two squares share a side, their two slits are joined along it into a zigzag.
+
+角を立てた正方形を三つ、一つの角の下に二つ並べて、大きな正方形の四分の三の形に組みます。どの正方形にも各辺から切れ込みが入り、辺の真ん中から同じ向きにずらします。二つの正方形が分け合う辺では、二本の切れ込みを辺に沿ってつなぎ、ジグザグにします。
+
+Note: The manji (卍) is a Buddhist sign used as a Japanese family crest for centuries; it is unrelated to the Nazi swastika. (卍（まんじ）は仏教のしるしで、古くから日本の家紋に使われてきました。ナチスのハーケンクロイツとは関係がありません。)
+
+Measured: The book's cell, on squares of side 1: each slit set off about 0.15 from its side's middle and running 0.17 to 0.32 in, here 0.27 for all; the joined slits' middle stroke along the shared side about 0.33 long. The print is skewed: its outline's sides lean at about 37 and 42 degrees and its slits disagree by 5 to 10 pixels; here the squares are true and stand at 45 degrees.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, right page, fourth row, second column from the right: 三ッ組合まんじくづし (右頁、四段目、右から二列目「三ッ組合まんじくづし」); public domain (保護期間満了); read 2026-11-29.
+
+39 guides, 1 shapes, 44 steps.
+
 ## Four joined manji · 四つ組み合い万字 (`yotsu-kumiai-manji`)
 
 Four equal, broad arms meet at the centre. Narrow slots cut their edges into repeating square bends. The central opening follows four ruled bends, one each quarter turn.
