@@ -612,6 +612,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 蛇の目輪 (`janome-wa`) was measured from frame 15 of the 1892 crest book (right page, fourth row, third column from the right).
 剣四つ目 (`ken-yotsume`) was measured from frame 20 of the 1892 crest book (right page, second row, second column from the right).
 熨斗の丸 (`noshi-no-maru`) was measured from frame 26 of the 1892 crest book (right page, second row, fourth column from the right).
+束ね熨斗 (`tabane-noshi`) was measured from frame 26 of the 1892 crest book (right page, third row, third column from the right).
 
 五つ松皮菱 (`itsutsu-matsukawa-bishi`) was measured from frame 43 of the 1892 crest book (left page, third row, second column from the right).
 違い菱 (`chigai-bishi`) was measured from frame 43 of the 1892 crest book (left page, fourth row, second column from the right).

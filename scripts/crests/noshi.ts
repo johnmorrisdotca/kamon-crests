@@ -3,6 +3,7 @@ import { noshiChoBuild } from "./drawn/noshi-cho.ts";
 import { mitsuTabaneNoshiBuild } from "./drawn/noshi.ts";
 import { noshiNoMaruBuild } from "./drawn/noshi-no-maru.ts";
 import { defineCrest } from "./util.ts";
+import { tabaneNoshiBuild } from "./drawn/tabane-noshi.ts";
 
 export const mitsuTabaneNoshi = defineCrest({
   id: "mitsu-tabane-noshi",
@@ -56,4 +57,22 @@ export const noshiNoMaru = defineCrest({
   measured: "The book's crest, in its pixels from its middle. The six lines of the loops are circles on the upright, each fitted to its top and its width 4 below the middle: radii 148.9, 133.4, 116.1, 96, 79.6 and 59.2, their centres 2.9, 11.4, 18.1, 32, 36.1 and 36.7 below the middle, so the strips narrow from about 22 to 35 at the top to nothing at the tie. Each fold is a triangle 34 across on the strip's inner line. The tie is 56 across, from 98 to 148 below the middle, its two white lines at its thirds (the book's at 15.5 and 35 across). The ends of the innermost strips fan up 52 above the tie, two each side.",
   source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "right page, second row, fourth column from the right: のし丸", ja: "右頁、二段目、右から四列目「のし丸」" }, read: "2026-11-28", measured: true },
   build: noshiNoMaruBuild,
+});
+
+export const tabaneNoshi = defineCrest({
+  id: "tabane-noshi",
+  name: { en: "Bundled noshi", ja: "束ね熨斗" },
+  reading: "たばねのし",
+  romaji: "tabane noshi",
+  frame: "none",
+  motifs: [{ motif: "noshi", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["たば糸のし"],
+  construction: {
+    en: "Strips of noshi paper are gathered at the middle by a striped tie and spread out above and below it into a round, each ending in an outward arc. The outermost strips at each side curl round an open loop.",
+    ja: "熨斗の紙を真ん中で縞の結びに束ね、上と下に丸く広げます。どの端も外へふくらむ弧で終わります。左右のいちばん外側は、空いた輪のまわりを巻きます。",
+  },
+  measured: "The book's crest, in its pixels from the middle of its tie. Its four quarters differ by up to 13 (the lower half reaches 157 below the tie, the upper 144 above it), so each point is the average of the upper and lower right quarters and the crest is mirrored both ways: the rim's cusps 150.5 up on the upright, then 46 out at 138.6 up, 96 out at 120 up and 124.6 out at 80.8 up, to the loop's tip 147.5 out; the strips' lines leaving the tie 6.8, 21 and 28.2 out; the loop's inner edge from the tie's corner through 95.4 out at 52.2 up. The tie is 70 across and 48 high, with four white lines 9.2 apart.",
+  source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "right page, third row, third column from the right: たば糸のし", ja: "右頁、三段目、右から三列目「たば糸のし」" }, read: "2026-11-28", measured: true },
+  build: tabaneNoshiBuild,
 });
