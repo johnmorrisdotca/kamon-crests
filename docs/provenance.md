@@ -2283,6 +2283,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 66 guides, 3 shapes, 87 steps.
 
+## Crossed radishes · 違い大根 (`chigai-daikon`)
+
+Two equal radishes stand side by side with their leaves up, and their roots cross near the bottom. Each root has a round shoulder with two curved lines left white, and narrows to a thin tail that sweeps under the other radish. A tall lobed leaf rises from each crown, with a smaller leaf on each side of it and two small leaves hanging over the shoulder. Every leaf has a white midrib and a white vein in each lobe. The radish whose leaves stand on the left lies over the other, with a narrow paper line on both sides.
+
+同じ形の大根を二本、葉を上にして左右に並べ、根を下のほうで交差させます。根は丸い肩に曲がった白い線を二本残し、細くなった先を相手の下へ流します。根の頭から切れ込みのある大きな葉を一枚立て、その左右に小さな葉を一枚ずつ、肩にかかる小さな葉を二枚置きます。どの葉にも白い主脈と、裂片ごとの白い葉脈を入れます。葉が左にある大根を上に重ね、その両側に細い白い線を残します。
+
+Measured: Frame 20, in hundredths of a reach of about 172 pixels, for the radish on top: its crown is about 57 left and 3 above the middle, the shoulder about 41 wide, the roots cross about 57 below the middle and the tail's tip is about 49 right and 81 below. The tall leaf's tip is about 30 left and 93 up. The print's right-hand radish stands about 10 nearer the middle than its left-hand one and its root is thinner; here the crown stands 54 out, nearer the left-hand one, which lies on top. The other radish is its mirror image. The cell's leaves are frilled by hand and differ from one another; here each leaf is the same regular lobed leaf, sized and turned to the cell's. The cell's outlines are white gaps here.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, second row, fourth column from the right: ちがひ大根 (左頁、二段目、右から四列目「ちがひ大根」); public domain (保護期間満了); read 2026-11-29.
+
+136 guides, 12 shapes, 191 steps.
+
 ## Tachibana orange · 橘 (`tachibana`)
 
 A round fruit whose top is parted into segments round its calyx, a pointed leaf standing above it and a leaf to each side, two more leaves below, and a short stem. The left half is drawn from the book and mirrored about the axis.

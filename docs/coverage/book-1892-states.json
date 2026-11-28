@@ -2360,7 +2360,10 @@
       "status": "missing"
     },
     "20-L-2-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "chigai-daikon"
+      ]
     },
     "20-L-3-1": {
       "status": "drawn",
@@ -6189,8 +6192,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 762,
-      "missing": 450,
+      "drawn": 763,
+      "missing": 449,
       "held": 84
     },
     "frames": {
@@ -6286,8 +6289,8 @@
       },
       "20": {
         "cells": 32,
-        "drawn": 18,
-        "missing": 14,
+        "drawn": 19,
+        "missing": 13,
         "held": 0
       },
       "21": {
@@ -6624,8 +6627,8 @@
       },
       "20L": {
         "cells": 16,
-        "drawn": 2,
-        "missing": 14,
+        "drawn": 3,
+        "missing": 13,
         "held": 0
       },
       "21R": {

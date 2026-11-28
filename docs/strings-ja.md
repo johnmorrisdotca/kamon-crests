@@ -104,6 +104,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `holly` about | 葉の縁にとげがある柊の葉です。柊は、とげが悪いものを寄せつけないとされ、門のそばに植える木です。 | The spiny leaf of the holly osmanthus, a tree planted at the gate because its spines are said to keep evil out. |
 | term `clove` | 丁子 (ちょうじ) | Clove |
 | term `clove` about | 丁子の木の花のつぼみを干した香料です。遠い国から届く貴重な品で、宝物の一つに数えられました。 | The dried flower bud of the clove tree, a spice once brought from far away and counted among the treasures. |
+| term `radish` | 大根 (だいこん) | Radish |
+| term `radish` about | 白く長い大根の根です。頭に切れ込みのある葉をつけて描きます。 | The long white root of the radish, drawn with its lobed leaves at the crown. |
 | term `orchid` | 蘭 (らん) | Orchid |
 | term `orchid` about | 付け根から細長く曲がる葉を広げて描くことのある花です。 | A flowering plant often drawn with long, curved leaves spreading at the foot. |
 | term `paper-mulberry` | 梶の葉 (かじのは) | Paper-mulberry leaf |
@@ -371,6 +373,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `sugi` | 杉 (すぎ) | Cedar |
 | family `sumire` | 菫 (すみれ) | Violet |
 | family `sekichiku` | 石竹 (せきちく) | China pink |
+| family `daikon` | 大根 (だいこん) | Radish (daikon) |
 | family `tachibana` | 橘 (たちばな) | Tachibana citrus |
 | family `cha-no-mi` | 茶の実 (ちゃのみ) | Tea fruit |
 | family `choji` | 丁子 (ちょうじ) | Clove |
@@ -1085,6 +1088,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `nozoki-sekichiku` name | 覗き石竹 (のぞきせきちく) | Peeping China pink |
 | `nozoki-sekichiku` construction | 輪の底に見える花芯から、縁に刻みのある花びらを三枚立てます。長い白い筋を花びらに向けて扇状に広げます。 | Three toothed petals rise from part of a flower heart at the foot of a circle. Long white veins fan upwards into the petals. |
 | `nozoki-sekichiku` source, place | 右頁、四段目、右から四列目「のぞき石竹」 | right page, fourth row, fourth column from the right: のぞき石竹 |
+| `chigai-daikon` name | 違い大根 (ちがいだいこん) | Crossed radishes |
+| `chigai-daikon` construction | 同じ形の大根を二本、葉を上にして左右に並べ、根を下のほうで交差させます。根は丸い肩に曲がった白い線を二本残し、細くなった先を相手の下へ流します。根の頭から切れ込みのある大きな葉を一枚立て、その左右に小さな葉を一枚ずつ、肩にかかる小さな葉を二枚置きます。どの葉にも白い主脈と、裂片ごとの白い葉脈を入れます。葉が左にある大根を上に重ね、その両側に細い白い線を残します。 | Two equal radishes stand side by side with their leaves up, and their roots cross near the bottom. Each root has a round shoulder with two curved lines left white, and narrows to a thin tail that sweeps under the other radish. A tall lobed leaf rises from each crown, with a smaller leaf on each side of it and two small leaves hanging over the shoulder. Every leaf has a white midrib and a white vein in each lobe. The radish whose leaves stand on the left lies over the other, with a narrow paper line on both sides. |
+| `chigai-daikon` source, place | 左頁、二段目、右から四列目「ちがひ大根」 | left page, second row, fourth column from the right: ちがひ大根 |
 | `tachibana` name | 橘 (たちばな) | Tachibana orange |
 | `tachibana` construction | 丸い実の上部を蔕のまわりで房に分け、その上に尖った葉を一枚立て、左右に一枚ずつ、下にも二枚の葉と短い枝をつけます。左半分を紋帳から写し取り、中心線で左右対称に返します。 | A round fruit whose top is parted into segments round its calyx, a pointed leaf standing above it and a leaf to each side, two more leaves below, and a short stem. The left half is drawn from the book and mirrored about the axis. |
 | `tachibana` source, place | 左頁、三段目、右から三列目「たちばな」 | left page, third row, third column counted from the right: たちばな |
