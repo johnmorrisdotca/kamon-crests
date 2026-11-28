@@ -1598,6 +1598,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `ori-zuru` name | 折り鶴 (おりづる) | Folded paper crane |
 | `ori-zuru` construction | 首を立て、右に高い尾を置いた折り紙の輪郭を直線で引きます。翼やくちばし、首の折り目を白い直線で表します。 | Rule the angular paper outline, with its neck upright and one tail point high on the right. White ruled seams describe the folded wings, beak and neck. |
 | `ori-zuru` source, place | 右頁、二段目、右から一列目「折つる」（寸法を測り、コンパスと定規で描いたもの） | right page, row 2, first column from the right: 折つる (measured, and drawn with compass and ruler) |
+| `tobi-zuru` name | 飛び鶴 (とびづる) | Flying crane |
+| `tobi-zuru` construction | 重ねた胸の羽の両側に同じ形の翼を広げます。その上に先のとがった尾羽を開き、曲がった足を二本伸ばします。羽のすき間は同じ幅です。 | Spread matching wings around the layered breast. Above it, fan pointed tail feathers and extend two curved legs. Cut the feather divisions in one paper width. |
+| `tobi-zuru` source, place | 右頁、三段目、右から二列目「飛鶴」 | right page, third row, second column from the right: 飛鶴 |
 | `mitsu-uroko-zuru` name | 三つ鱗鶴 (みつうろこづる) | Three-scale crane |
 | `mitsu-uroko-zuru` construction | 先のとがった鶴の翼を三角に三つ配します。翼の下に曲がった首と左向きの頭を出し、翼の先に細い筋を入れます。 | Set three pointed crane wings in a triangle. Each has one curved neck and a small head facing left below the wing's base, with a fine stroke inside the point. |
 | `mitsu-uroko-zuru` source, place | 右頁、四段目、右から一列目「三ッうろこ鶴」（寸法を測り、コンパスと定規で描いたもの） | right page, row 4, first column from the right: 三ッうろこ鶴 (measured, and drawn with compass and ruler) |

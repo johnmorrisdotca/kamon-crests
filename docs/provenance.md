@@ -4285,6 +4285,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 54 guides, 1 shapes, 59 steps.
 
+## Flying crane · 飛び鶴 (`tobi-zuru`)
+
+Spread matching wings around the layered breast. Above it, fan pointed tail feathers and extend two curved legs. Cut the feather divisions in one paper width.
+
+重ねた胸の羽の両側に同じ形の翼を広げます。その上に先のとがった尾羽を開き、曲がった足を二本伸ばします。羽のすき間は同じ幅です。
+
+Measured: The span, wing notches, beak and branching toes were set from the same 1892 cell, using its centre at (164, 174) and 0.56 page units per scan pixel. The two wings are exact mirrors. The pointed tail feathers and the chest are placed from the printed overlap, with the crane's head below and to the left.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, right page, third row, second column from the right: 飛鶴 (右頁、三段目、右から二列目「飛鶴」); public domain (保護期間満了); read 2026-11-28.
+
+292 guides, 19 shapes, 398 steps.
+
 ## Three-scale crane · 三つ鱗鶴 (`mitsu-uroko-zuru`)
 
 Set three pointed crane wings in a triangle. Each has one curved neck and a small head facing left below the wing's base, with a fine stroke inside the point.
