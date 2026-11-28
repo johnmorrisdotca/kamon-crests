@@ -1,7 +1,7 @@
 // Jewel figures measured from frame 21 left of the 1892 crest book.
 import type { Builder } from "../../construct/builder.ts";
 import { C0, circle } from "../../construct/geo.ts";
-import { DEG, carve, circleThrough, disc, mirrored, onCircle, reversedRun, seg, shortArc, thickArc, toPath, type Region, type V } from "../../construct/compass.ts";
+import { DEG, carve, circleThrough, disc, mirrored, onCircle, reversedRun, seg, shortArc, thickArc, thickSeg, toPath, type Region, type V } from "../../construct/compass.ts";
 
 /** Five broad jewel faces turn around the same point. */
 export const itsutsuTamaBuild = (c: Builder): void => {
@@ -55,8 +55,10 @@ export const chuwaNiMitsuTamaBuild = (c: Builder, reach: number): void => {
 
 /**
  * 中輪に玉 (frame 21, left r3c2): one jewel filling a ring drawn at the cell's width. In the book's pixels from the ring's centre:
- * the ring from 142.5 to 152.75; the jewel a circle of 121.5 with a small point at 134.5 up; inside it three loops, circles that
- * rise to the point (radii 84.6, 54.1 and 33.75, their centres 56.1, 82.1 and 100.75 up), drawn as white lines.
+ * the ring from 142.5 to 152.75; the jewel a circle of 121.5 with its point rising to 140, just under the ring; inside it three
+ * loops drawn as white lines, closing on a point at 134, below the tip. The smallest is a circle of 28.5 about 100.5 up, with lines
+ * from that point touching it; those lines run on down, and the two larger loops, circles of 54.1 about 82.1 up and 84.6 about
+ * 56.1 up, run up into them.
  */
 export const chuwaNiTamaBuild = (c: Builder): void => {
   const [outer, inner] = [152.75, 142.5];
@@ -65,7 +67,7 @@ export const chuwaNiTamaBuild = (c: Builder): void => {
   c.guideCircle(C0, inner * k);
   c.fill("frame", circle(C0, 96).join(circle(C0, inner * k)), "evenodd");
   const body = 121.5;
-  const tip: V = [0, 134.5];
+  const tip: V = [0, 140];
   // The point: ruled from the tip to where the lines touch the body's circle.
   const touch = (side: 1 | -1): V => {
     const d = Math.hypot(...tip);
@@ -73,7 +75,26 @@ export const chuwaNiTamaBuild = (c: Builder): void => {
     return onCircle([0, 0], body, angle);
   };
   const point: Region = [seg(tip, touch(-1)), seg(touch(-1), touch(1)), seg(touch(1), tip)];
-  const ring = (y: number, r: number): Region[] => [thickArc([0, y], r, 4, 0, Math.PI), thickArc([0, y], r, 4, Math.PI, 2 * Math.PI)];
-  const loops = [ring(56.1, 84.6), ring(82.1, 54.1), ring(100.75, 33.75)].flat();
-  c.fill("sacred-jewel", toPath(carve([disc([0, 0], body), point], loops), { k }));
+  const apex: V = [0, 134];
+  const [small, middle, large] = [{ c: [0, 100.5] as V, r: 28.5 }, { c: [0, 82.1] as V, r: 54.1 }, { c: [0, 56.1] as V, r: 84.6 }];
+  const LINE = 4;
+  // Where the line from the apex, leaning `lean` from straight down to the left, leaves a circle.
+  const leaves = (lean: number, loop: { c: V; r: number }): number => {
+    const [dx, dy] = [-Math.sin(lean), -Math.cos(lean)];
+    const [ox, oy] = [apex[0] - loop.c[0], apex[1] - loop.c[1]];
+    const b = ox * dx + oy * dy;
+    const t = -b + Math.sqrt(b * b - (ox * ox + oy * oy - loop.r ** 2));
+    return Math.atan2(oy + t * dy, ox + t * dx);
+  };
+  const lean = Math.asin(small.r / (apex[1] - small.c[1]));
+  const sides = [-1, 1].map((side) => {
+    const angle = leaves(lean, large);
+    const end = onCircle(large.c, large.r, angle);
+    return thickSeg(apex, [side * end[0], end[1]], LINE);
+  });
+  const loops = [small, middle, large].map((loop) => {
+    const from = loop === small ? Math.PI / 2 + Math.acos(loop.r / (apex[1] - loop.c[1])) : leaves(lean, loop);
+    return thickArc(loop.c, loop.r, LINE, from, 3 * Math.PI - from);
+  });
+  c.fill("sacred-jewel", toPath(carve([disc([0, 0], body), point], [...loops, ...sides]), { k }));
 };
