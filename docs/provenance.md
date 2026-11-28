@@ -7473,11 +7473,11 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Crossed arrow nocks in a circle · 丸に違い矢筈 (`maru-ni-chigai-yahazu`)
 
-Two broad, notched pieces cross on diagonals inside the ring. The piece that rises to the right passes over the other with a narrow line of white between them.
+Two broad, notched pieces cross on diagonals inside the ring. The piece that rises to the right passes over the other with a narrow line of white between them. The tips of the prongs join the ring.
 
-幅の広い矢筈を二つ斜めにして輪の中で交差させます。右上がりの矢筈を手前に置き、重なりに細い白を残します。
+幅の広い矢筈を二つ斜めにして輪の中で交差させます。右上がりの矢筈を手前に置き、重なりに細い白を残します。先は輪につなげます。
 
-Measured: The two nocks lean half a right angle from upright and cross in the middle of the field. They reuse the package's existing ruled nock, scaled together to the field of the original ring.
+Measured: Measured from the cell in units of the ring's outer radius, to the outer edge of the book's outline. The ring's band is 0.135 of that radius. The printed nocks lean 51.3 degrees to the right and 45.1 to the left of upright and differ a little; here they are one shape, mirrored, each leaning their mean of 48.2 degrees: the sides 34.85 out at the centre, leaning out 0.078 for each unit up; the notch's foot 57.9 up, its lines rising 0.59 outwards; the point 86 down, its lines rising 0.84. The prongs' tips reach into the ring, as the book's touch its inner line.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, first row, fourth column from the right: 丸ニちがひ矢はづ (左頁、一段目、右から四列目「丸ニちがひ矢はづ」); public domain (保護期間満了); read 2026-11-27.
 

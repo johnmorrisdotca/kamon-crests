@@ -267,8 +267,9 @@ export const chigaiYaWholeBuild = (c: Builder, part: string, reach: number): voi
 
 /**
  * The arrow's nock, 矢筈: the end of the arrow that takes the string, drawn as one broad vane with a notch in its top and a point
- * at its foot. Measured from a public picture of the ringed crest in units of the ring's outer radius: its sides 29.65 out at the
- * middle, leaning out 0.098 for each unit up; the notch's foot 52.9 up and the point 78.4 down, their lines rising 0.48 outwards.
+ * at its foot. The defaults are measured from the Wikimedia Commons picture Japanese crest Maru ni Yahazu, the source of 矢筈 and
+ * 丸に矢筈, in units of its ring's outer radius: its sides 29.65 out at the middle, leaning out 0.098 for each unit up; the notch's
+ * foot 52.9 up and the point 78.4 down, their lines rising 0.48 outwards.
  */
 type Nock = [number, number, number, number, number, number];
 const yahazuOutline = ([wide, lean, notch, point, top, bottom]: Nock = [29.65, 0.098, 0.48, 0.48, 52.9, -78.4]): Region => {
@@ -290,6 +291,32 @@ export const yahazuBuild = (c: Builder, part: string, reach: number, keep = fals
  * and the point's 0.705, so the notch is deeper and the point blunter.
  */
 export const BOOK_YAHAZU: Nock = [30.7, 0.101, 0.61, 0.705, 47.3, -78.5];
+
+/**
+ * The nock of the ringed pair (frame 29, left page, first row, fourth column from the right: 丸ニちがひ矢はづ), in units of the ring's
+ * outer radius (155.6 of the book's pixels), measured along each nock's own axis from the ring's centre and to the outer edge of
+ * the book's outline. The two printed nocks are averaged: the sides 34.85 out at the centre, leaning out 0.078 for each unit up;
+ * the notch's foot 57.9 up, its lines rising 0.59 outwards; the point 86 down, its lines rising 0.84.
+ */
+export const RINGED_CROSSED_YAHAZU: Nock = [34.85, 0.078, 0.59, 0.84, 57.9, -86];
+
+/** The printed nocks lean 51.3 degrees to the right and 45.1 to the left of upright; the pair is drawn as mirror images at their mean. */
+const RINGED_CROSSED_LEAN = 48.2;
+
+/**
+ * The ringed pair at its printed size: the prongs' tips reach into the ring, as the book's touch its inner line, and the nock
+ * that rises to the right is in front.
+ */
+export const printedCrossedYahazuBuild = (c: Builder, outer: number): void => {
+  const nock = yahazuOutline(RINGED_CROSSED_YAHAZU);
+  const placing: Placing = { k: outer / 100 };
+  const front = put(nock, RINGED_CROSSED_LEAN);
+  const back = put(nock, -RINGED_CROSSED_LEAN);
+  const screen = [-1.45, 0, 1.45].map((x) => put(nock, RINGED_CROSSED_LEAN, [x, 0]));
+  crossLines(c, placing, RINGED_CROSSED_LEAN, 0);
+  c.group(() => c.fill("arrow-nock", toPath(carve([back], screen), placing)));
+  c.group(() => c.fill("arrow-nock", toPath([front], placing)));
+};
 
 /** The ringed pair crosses at its centre, with the upper-right nock in front (frame 29, left r1c4). */
 export const ringedCrossedYahazuBuild = (c: Builder, reach: number, measures?: Nock): void => {
