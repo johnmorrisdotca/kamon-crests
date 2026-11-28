@@ -7519,6 +7519,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 116 guides, 10 shapes, 139 steps.
 
+## Crossed bows · 違い弓 (`chigai-yumi`)
+
+Two strung bows cross, mirror images of each other, the one from the upper left in front. Each stave is a broad band, level at its upper tip, running straight down through the crossing and hooked straight down at its lower tip, both tips cut blunt; the string is a straight line.
+
+弦を張った弓を二張り、左右対称に交差させ、左上からの弓を手前にします。どちらの弓も幅のある帯で、上の端は水平に出て、交差のところはまっすぐ下り、下の端はまっすぐ下へ折れ、両端は切り落とした形です。弦はまっすぐな線です。
+
+Measured: The book's bows, in its pixels from the middle of the crossing, for the front one: its stave between the outer edges of its two lines, the upper edge from the tip at (-125, 113) level through (-70, 110), straight down through the crossing from (-30, 80) to (80, -16), round the hook through (102, -36) to (109, -75), straight down to the lower tip at (109, -109); the lower edge back from (97, -109) through (90, -70) to (74, -45), straight up to (-30, 45.5), and through (-80, 84.5) to (-112, 92), about 25 across; the string 7 wide, the book's line weight, from (-123, 111) to (103, -104). The back bow is its mirror image (the book's tips agree to about 8). The book's bindings, groups of short bars near each end, are left out.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, right page, first row, first column from the right: ちがひ弓 (右頁、一段目、右から一列目「ちがひ弓」); public domain (保護期間満了); read 2026-11-28.
+
+22 guides, 4 shapes, 34 steps.
+
 ## String-spun spool · 輪鼓 (`ryugo`)
 
 Two wide, straight-sided ends taper to a short joined waist. The two end lines are horizontal and equal.

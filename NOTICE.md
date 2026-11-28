@@ -647,6 +647,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 三つ鞠挟み (`mitsu-maribasami`) was measured from frame 30 of the 1892 crest book (right page, fourth row, third column from the right).
 三つ組合せ卍崩し (`mitsu-kumiawase-manji-kuzushi`) was measured from frame 30 of the 1892 crest book (right page, fourth row, second column from the right).
 柳生笠 (`yagyu-gasa`) was measured from frame 16 of the 1892 crest book (right page, second row, fourth column from the right).
+違い弓 (`chigai-yumi`) was measured from frame 42 of the 1892 crest book (right page, first row, first column from the right).
 
 五つ松皮菱 (`itsutsu-matsukawa-bishi`) was measured from frame 43 of the 1892 crest book (left page, third row, second column from the right).
 違い菱 (`chigai-bishi`) was measured from frame 43 of the 1892 crest book (left page, fourth row, second column from the right).
