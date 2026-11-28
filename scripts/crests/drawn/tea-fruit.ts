@@ -4,6 +4,7 @@ import {
 } from "../../construct/compass.ts";
 import type { Piece, Placing, Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
+import { leafLens } from "../library/leaf-lens.ts";
 
 function roundedRun(points: V[], middle: V, bend = 1.45): Piece[] {
   return points.slice(1).map((point, i) => {
@@ -144,6 +145,30 @@ export function mitsuYaseTeaFruitBuild(c: Builder): void {
     head(c, { k: .32, turn, at: polar(turn, 54) });
   }
   paint(c, [disc([0, 0], 12)], { k: 1 });
+}
+
+/** Three fruits gathered close to the hub with two pointed leaves in each interval. */
+export function mitsuYoseChaNoMiBuild(c: Builder): void {
+  c.precision(3);
+  c.guideCircle(C0, R);
+  c.guideSpokes(3);
+
+  const stem = thickSeg([0, 17.5], [0, 35], 9.5);
+  const leafRoot = 17.5;
+  const leafTip = 95;
+  const leafCentre = (leafRoot + leafTip) / 2;
+  for (const turn of [0, 120, 240]) {
+    c.group(() => {
+      for (const angle of [turn + 47, turn + 73]) {
+        leafLens.build(c, polar(angle, leafCentre), angle, leafTip - leafRoot, {
+          motif: "tea-fruit", width: .20,
+        });
+      }
+      paint(c, [stem], { k: 1, turn });
+      head(c, { k: .58, turn, at: polar(turn, 36) });
+    });
+  }
+  paint(c, [disc([0, 0], 15.8)], { k: 1 });
 }
 
 // The plate gives three reflected pairs of lobes. Each lobe and each fold has compass-arc edges.

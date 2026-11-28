@@ -2363,6 +2363,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 79 guides, 13 shapes, 122 steps.
 
+## Three tea fruits drawn together · 三つ寄せ茶の実 (`mitsu-yose-cha-no-mi`)
+
+Three tea fruits gather around a round hub on short stalks. A pair of pointed leaves fills each space between the fruit heads, with a white vein in each leaf.
+
+丸い中心に短い茎を三本集め、先に茶の実を置きます。実と実の間には、とがった葉を二枚ずつ添え、葉脈を白く抜きます。
+
+Measured: The labelled cell gives the compact hub, short stalks and three pairs of long leaves. The leaves are equalised within each pair and repeated in exact thirds.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, left page, fourth row, third column from the right: 三ッよせ茶のみ (左頁、四段目、右から三列目「三ッよせ茶のみ」); public domain (保護期間満了); read 2026-11-28.
+
+82 guides, 16 shapes, 121 steps.
+
 ## One tea fruit in a thin ring · 糸輪に一つ茶の実 (`itowa-ni-hitotsu-cha-no-mi`)
 
 One upright tea fruit and its two leaves stand in a thread ring. Three cuts arch down the fruit and two long veins run across the leaves.
