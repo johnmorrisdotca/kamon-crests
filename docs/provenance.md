@@ -5995,15 +5995,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Three spinning tops · 三つ独楽 (`mitsu-goma`)
 
-Three spinning tops seen side on turn a third of a turn apart, their points and spindles meeting in the middle. Each has a thin face, a deep band and a short cone.
+Three spinning tops round a middle where their spindles meet. The upper one stands side on, with a thin face, a deep band and a short cone; the lower two are seen more from the face, broad and squared, with facet lines down their faces, mirror-wise to each other.
 
-横から見た独楽を三つ、三分の一回転ずつ回し、先と心棒を中心で合わせます。どれも薄い面、深い帯、短い円すいでできています。
+心棒が真ん中で合う三つの独楽です。上の独楽は横から見て、薄い面、深い帯、短い円すいでできています。下の二つは面のほうから見て幅広く角ばり、面に筋が入り、左右で向きが逆です。
 
-Measured: The book's tops, in its pixels from the point where they meet: each face's corners 76.5 to either side and 117 out, bowing to 134.5 with its lower edge through 106.5; the band's foot 76.75 out, its edge through 68; the cone's sides through (46.9, 53.1) to the point 37.5 out; the spindles 3.5 wide, in to the middle and out to 162.5. The book's lower tops lie 238 and 122 degrees round; here a third of a turn.
+Measured: The book's tops, in its pixels from the point where they meet. The upper one: its face's corners 76.5 to either side and 117 up, bowing to 134.5 with its lower edge through 106.5; the band's foot 76.75 up, its edge through 68; the cone's sides through (46.9, 53.1) to the point 37.5 up; the spindle 3.5 wide, in to the middle and out to 162.5. The lower left one: its top edge from (-95, 16) to the middle, its inner side down through (-11.7, -46.7) to (-13.3, -95), its foot through (-55, -116.7), its outer side up to (-130, -6.7), and its spindle out to (-135, -88.3). The lower right one: its top from (31, -10.6) over (89, 21.5) and (118, 23) to (139, 3.9), its outer side down to (134.4, -66), its foot through (75.6, -112.8), and its spindle out to (160, -79.4). Each lower top has three facet lines measured on its own.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, left page, second row, third column from the right: 三ッこま (左頁、二段目、右から三列目「三ッこま」); public domain (保護期間満了); read 2026-11-28.
 
-30 guides, 6 shapes, 47 steps.
+66 guides, 4 shapes, 99 steps.
 
 ## Three tiers of fan paper · 三階地紙 (`sangai-jigami`)
 

@@ -66,10 +66,13 @@ export const hitotsuGomaBuild = (c: Builder): void => {
 };
 
 /**
- * 三つ独楽 (frame 33, left r2c3): three tops seen side on, a third of a turn apart, their points and spindles meeting in the
- * middle. In the book's pixels from that point, for the upper top: its face's corners 76.5 to either side and 117 up, the face
- * bowing up to 134.5 and its lower edge through 106.5; the band's foot 76.75 up, its edge through 68; the cone's sides through
- * (46.9, 53.1) to the point 37.5 up; the spindle 3.5 wide, in to the middle and out to 162.5.
+ * 三つ独楽 (frame 33, left r2c3): three tops round a middle where their spindles meet. The upper one stands side on: in the
+ * book's pixels from the middle, its face's corners 76.5 to either side and 117 up, the face bowing up to 134.5 and its lower edge
+ * through 106.5; the band's foot 76.75 up, its edge through 68; the cone's sides through (46.9, 53.1) to the point 37.5 up; the
+ * spindle 3.5 wide, in to the middle and out to 162.5. The lower two are drawn as the book prints them, seen more from the face
+ * and mirror images of each other: the left one's outline from its top corner (-95, 16) to the middle, down its inner side
+ * through (-11.7, -46.7) to (-13.3, -95), round its foot through (-55, -116.7) and up its outer side to (-130, -6.7); three facet
+ * lines down its face; its spindle out to (-135, -88.3).
  */
 export const mitsuGomaBuild = (c: Builder): void => {
   const face: V = [76.5, 117];
@@ -85,12 +88,42 @@ export const mitsuGomaBuild = (c: Builder): void => {
   ];
   const lines = [lineVia(face, [0, 106.5], mirror(face), 3), lineVia(foot, [0, 68], mirror(foot), 3)];
   const spindles = [thickSeg([0, 40], [0, 0], 3.5), thickSeg([0, 130], [0, 162.5], 3.5)];
-  const k = R / 164;
+  const lower: Region = [
+    seg([-95, 16], [-3.3, 0.7]),
+    seg([-3.3, 0.7], [-18.3, -10.7]),
+    arcVia([-18.3, -10.7], [-11.7, -46.7], [-13.3, -95]),
+    arcVia([-13.3, -95], [-23.3, -105], [-55, -116.7]),
+    arcVia([-55, -116.7], [-86.7, -96.7], [-120, -78.3]),
+    seg([-120, -78.3], [-123.3, -70]),
+    arcVia([-123.3, -70], [-127, -38], [-130, -6.7]),
+    seg([-130, -6.7], [-95, 16]),
+  ];
+  const facets = [
+    lineVia([-95, 16], [-40, -60], [-20, -100], 3),
+    lineVia([-130, -6.7], [-100, -43.3], [-55, -116.7], 3),
+    lineVia([-123, -27], [-100, -63], [-80, -100], 3),
+  ];
+  const lowerLeft = [...carve([lower], facets), thickSeg([-135, -88.3], [-119, -77.5], 3.5)];
+  const right: Region = [
+    seg([31, -10.6], [89, 21.5]),
+    seg([89, 21.5], [118, 23]),
+    seg([118, 23], [139, 3.9]),
+    seg([139, 3.9], [134.4, -66]),
+    arcVia([134.4, -66], [105, -80], [75.6, -112.8]),
+    arcVia([75.6, -112.8], [36.7, -75], [31, -10.6]),
+  ];
+  const rightFacets = [
+    lineVia([89, 21.5], [51, -52.8], [47, -95], 3),
+    lineVia([138, 3], [100, -40], [79, -108], 3),
+    lineVia([123.3, -20.6], [97.8, -59.4], [95.6, -86], 3),
+  ];
+  const lowerRight = [...carve([right], rightFacets), thickSeg([2, 1], [31, -10.6], 3.5), thickSeg([134, -66], [160, -79.4], 3.5)];
+  // The lower right top's spindle reaches 178.6 from the middle.
+  const k = R / 180;
   c.guideCircle(C0, R);
-  for (const turn of [0, 120, 240]) {
-    c.group(() => {
-      c.fill("spinning-top", toPath(carve([body], lines), { k, turn }));
-      c.fill("spinning-top", toPath(spindles, { k, turn }));
-    });
-  }
+  c.group(() => {
+    c.fill("spinning-top", toPath(carve([body], lines), { k }));
+    c.fill("spinning-top", toPath(spindles, { k }));
+  });
+  for (const top of [lowerLeft, lowerRight]) c.fill("spinning-top", toPath(top, { k }));
 };
