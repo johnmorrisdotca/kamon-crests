@@ -2514,7 +2514,10 @@
       "status": "missing"
     },
     "21-L-2-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-togarashi"
+      ]
     },
     "21-L-2-4": {
       "status": "missing"
@@ -6228,8 +6231,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 775,
-      "missing": 437,
+      "drawn": 776,
+      "missing": 436,
       "held": 84
     },
     "frames": {
@@ -6331,8 +6334,8 @@
       },
       "21": {
         "cells": 32,
-        "drawn": 18,
-        "missing": 13,
+        "drawn": 19,
+        "missing": 12,
         "held": 1
       },
       "22": {
@@ -6675,8 +6678,8 @@
       },
       "21L": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 7,
+        "drawn": 10,
+        "missing": 6,
         "held": 0
       },
       "22R": {
