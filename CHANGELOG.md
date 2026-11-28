@@ -42,6 +42,7 @@ All notable changes to this project are written here. The format follows
 - **丸に地紙 (`maru-ni-jigami`).** One fan paper, its broad edge up, inside a ring drawn at the cell's width. Measured from frame 36 of the 1892 crest book.
 - **六つ瓢箪 (`mutsu-hyotan`).** Six gourds turning like a pinwheel, as 六ッ瓢箪 in frame 44 of the 1892 book Measured from frame 44 of the 1892 crest book.
 - **結び瓢箪 (`musubi-hyotan`).** Two gourds back to back, joined at the top, as むすびひようたん in frame 44 of the 1892 book Measured from frame 44 of the 1892 crest book.
+- **三つ鞠挟み (`mitsu-maribasami`).** Three six-point ball holders meeting at the middle, as 三ッまりばさみ in frame 30 of the 1892 book Measured from frame 30 of the 1892 crest book.
 - **三つ盛り三階菱 (`mitsumori-sangai-bishi`).** Three equal three-tier lozenges stand as a pyramid, one above and two below, the lower pair's tops on the upper one's widest corners, with thin white seams between. Measured from frame 43 of the 1892 crest book.
 - **違い菱 (`chigai-bishi`).** Two equal lozenge rings stand side by side and link, the right ring over the left at the upper crossing and under it at the lower, with narrow white gaps. Measured from frame 43 of the 1892 crest book.
 - **三つ黒松 (Three black pines).** Three oval sprays turn about the centre. Thirty ruled needles leave each round hub, which has three small paper eyes. Measured from frame 30 of the 1892 crest book.

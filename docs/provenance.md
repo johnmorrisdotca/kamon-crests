@@ -7199,6 +7199,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 9 guides, 2 shapes, 19 steps.
 
+## Three ball holders · 三つ鞠挟み (`mitsu-maribasami`)
+
+Three six-point ball holders, one above two, each holding a ball inside a white line. Each holder's point toward the middle stands on the middle, and the facing points of neighbours are one, so open lenses lie between them.
+
+六つの角のある鞠挟みを三つ、上に一つ、下に二つ置き、それぞれ白い線の内に鞠を挟みます。どの鞠挟みも真ん中へ向く角が真ん中に立ち、となり合う角は一つに重なるので、間にレンズ形のすき間ができます。
+
+Measured: The book's cell, in its pixels from the middle: each ball's centre about 81 out (here 80, so the three inner points meet), each holder's points about 80 from its ball's centre and its sides bowing about 16 in; each ball about 37 in radius to the middle of its line.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, right page, fourth row, third column from the right: 三ッまりばさみ (右頁、四段目、右から三列目「三ッまりばさみ」); public domain (保護期間満了); read 2026-11-28.
+
+9 guides, 6 shapes, 18 steps.
+
 ## Angular folded letter · たまづさ (`tamazusa`)
 
 A narrow strip crosses the top and opens into two slanting tails. Straight white seams show the folds.

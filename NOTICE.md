@@ -640,6 +640,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 丸に地紙 (`maru-ni-jigami`) was measured from frame 36 of the 1892 crest book (right page, second row, third column from the right).
 六つ瓢箪 (`mutsu-hyotan`) was measured from frame 44 of the 1892 crest book (right page, first row, fourth column from the right).
 結び瓢箪 (`musubi-hyotan`) was measured from frame 44 of the 1892 crest book (right page, third row, third column from the right).
+三つ鞠挟み (`mitsu-maribasami`) was measured from frame 30 of the 1892 crest book (right page, fourth row, third column from the right).
 
 五つ松皮菱 (`itsutsu-matsukawa-bishi`) was measured from frame 43 of the 1892 crest book (left page, third row, second column from the right).
 違い菱 (`chigai-bishi`) was measured from frame 43 of the 1892 crest book (left page, fourth row, second column from the right).

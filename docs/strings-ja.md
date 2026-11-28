@@ -2337,6 +2337,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-maribasami` name | 丸に鞠挟み (まるにまりばさみ) | Ball holder in a circle |
 | `maru-ni-maribasami` construction | 弧を描く鞠挟みの六つの角を輪に向けます。中央には丸い穴を残します。 | Six points of a curved holder reach toward a circle. A round opening sits at the centre. |
 | `maru-ni-maribasami` source, place | 右頁、三段目、右から三列目「丸にまりばさみ」 | right page, third row, third column from the right: 丸にまりばさみ |
+| `mitsu-maribasami` name | 三つ鞠挟み (みつまりばさみ) | Three ball holders |
+| `mitsu-maribasami` construction | 六つの角のある鞠挟みを三つ、上に一つ、下に二つ置き、それぞれ白い線の内に鞠を挟みます。どの鞠挟みも真ん中へ向く角が真ん中に立ち、となり合う角は一つに重なるので、間にレンズ形のすき間ができます。 | Three six-point ball holders, one above two, each holding a ball inside a white line. Each holder's point toward the middle stands on the middle, and the facing points of neighbours are one, so open lenses lie between them. |
+| `mitsu-maribasami` source, place | 右頁、四段目、右から三列目「三ッまりばさみ」 | right page, fourth row, third column from the right: 三ッまりばさみ |
 | `tamazusa` name | たまづさ (たまづさ) | Angular folded letter |
 | `tamazusa` construction | 細い帯を上で折り重ね、両端を斜め下に開きます。折り目は細い直線を白く抜いて表します。 | A narrow strip crosses the top and opens into two slanting tails. Straight white seams show the folds. |
 | `tamazusa` source, place | 左頁、四段目、右から二列目「たまづさ」 | left page, fourth row, second column from the right: たまづさ |
