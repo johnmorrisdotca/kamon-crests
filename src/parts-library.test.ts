@@ -8,8 +8,10 @@ import { berry } from "../scripts/crests/library/berry.ts";
 import { branchTaper } from "../scripts/crests/library/branch-taper.ts";
 import { layerParts } from "../scripts/crests/library/layers.ts";
 import { leafLens } from "../scripts/crests/library/leaf-lens.ts";
+import { openBambooCane } from "../scripts/crests/library/open-bamboo-cane.ts";
 import { describePartsLibrary, loadPartsLibrary } from "../scripts/parts-library.ts";
 import type { CrestPartUsage } from "../scripts/parts-library.ts";
+import { offGuides, piecesOf } from "../scripts/test-helpers.ts";
 
 describe("the geometric parts library", () => {
   const usage: CrestPartUsage[] = [];
@@ -86,6 +88,23 @@ describe("the geometric parts library", () => {
     expect(c.shapes[0].d.match(/[mM]/g)).toHaveLength(2);
     expect(c.shapes[0].d).not.toMatch(/[aA ]1 1 /);
     expect(c.shapes[0].d).toMatch(/[vV]/);
+  });
+
+  it("refuses a cane too small to leave an open interior", () => {
+    const c = new Builder();
+    expect(() => openBambooCane.build(c, [0, 0], 0, 11.5, { motif: "bamboo-grass" })).toThrow(/no open interior/);
+    expect(c.shapes).toHaveLength(0);
+  });
+
+  it("strikes the cane's four circular edges at the stated radii", () => {
+    const cane = make({ build(c) {
+      c.precision(3);
+      openBambooCane.build(c, [0, 0], 0, 96, { motif: "bamboo-grass" });
+    } });
+    const radii = piecesOf(cane.shapes[0].d).flatMap((piece) => piece.t === "A" ? [piece.r] : []);
+
+    expect(radii).toEqual([96, 64.32, 94.1, 66.22]);
+    expect(offGuides(cane)).toEqual({ arcs: 0, edges: 0, ends: 0, curves: 0 });
   });
 
   it("keeps the page and its drawings in sync with the library and its crests", () => {
