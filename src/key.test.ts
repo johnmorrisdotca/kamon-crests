@@ -290,15 +290,22 @@ describe("every place in full", () => {
       expect(full.steps[full.steps.length - 1]).toEqual({ op: "fade" });
       // The step count is the unit's steps plus, for each place, its guides' steps, its traces, its thickening and its fills.
       const placed = full.steps.filter((step) => step.place !== undefined);
-      let pairs = 0;
+      const shapeKey = (i: number): string => {
+        const { part, turn, flip } = construction.shapes[i];
+        return `${part} ${turn} ${flip === true}`;
+      };
+      const expectedRuns: string[] = [];
       let expected = construction.steps.length - construction.steps.filter((step) => step.op === "turn").length;
       const places = new Set<string>();
       for (const step of construction.steps) {
         if (step.op !== "turn") continue;
         const keys = new Map<string, number[]>();
-        for (const i of step.shapes) keys.set(`${construction.shapes[i].part} ${construction.shapes[i].turn} ${construction.shapes[i].flip === true}`, [...(keys.get(`${construction.shapes[i].part} ${construction.shapes[i].turn} ${construction.shapes[i].flip === true}`) ?? []), i]);
+        for (const i of step.shapes) {
+          const key = shapeKey(i);
+          keys.set(key, [...(keys.get(key) ?? []), i]);
+        }
         for (const [key, shapes] of keys) {
-          pairs += 1;
+          expectedRuns.push(key);
           const again = places.has(key);
           places.add(key);
           const part = construction.shapes[shapes[0]].part;
@@ -311,15 +318,22 @@ describe("every place in full", () => {
       expect(places.size).toBeGreaterThan(0);
       expect(full.steps.length).toBe(expected);
       // Every place has the unit's own guide steps, in the same order and kinds, then trace, thicken and draw; the places go clockwise and each is done before the next.
-      const key = (step: (typeof full.steps)[number]): string => (step.place ?? []).join("/");
+      const placeNumber = (step: (typeof full.steps)[number]): string => (step.place ?? []).join("/");
       const runs: (typeof full.steps)[] = [];
       full.steps.forEach((step, n) => {
         if (step.place === undefined) return;
-        if (runs.length > 0 && full.steps[n - 1]?.place !== undefined && key(runs[runs.length - 1][0]) === key(step)) runs[runs.length - 1].push(step);
+        const active = runs.at(-1);
+        // Two parts can share a place number. After its fills, the next setup or trace starts a new part's run.
+        const startsRun = active?.at(-1)?.op === "draw" && step.op !== "draw";
+        if (active !== undefined && !startsRun && full.steps[n - 1]?.place !== undefined && placeNumber(active[0]) === placeNumber(step)) active.push(step);
         else runs.push([step]);
       });
-      expect(runs.length).toBe(pairs);
+      expect(runs.length).toBe(expectedRuns.length);
+      const observedRuns: string[] = [];
       for (const mine of runs) {
+        const keys = new Set(mine.flatMap((step) => ("shapes" in step ? step.shapes.map(shapeKey) : [])));
+        expect([...keys], `shape identity at place ${placeNumber(mine[0])}`).toHaveLength(1);
+        observedRuns.push(...keys);
         const kinds = mine.map((step) => step.op);
         expect(kinds.indexOf("trace")).toBeGreaterThan(kinds.lastIndexOf("guide"));
         expect(kinds.filter((op) => op === "thicken")).toHaveLength(1);
@@ -332,6 +346,7 @@ describe("every place in full", () => {
           expect(full.guides[step.guide].d.startsWith(`M${x} ${Math.round((y - radius(full.guides[step.guide].d)) * 1000) / 1000}a`)).toBe(true);
         }
       }
+      expect(observedRuns.sort()).toEqual(expectedRuns.sort());
       // Counting from 1 at the unit, a part's places are numbered one after another.
       const numbers = placed.map((step) => step.place!).filter((place, k, all) => k === 0 || place.join() !== all[k - 1].join());
       for (const [n, total] of numbers) {
