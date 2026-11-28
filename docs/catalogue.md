@@ -470,7 +470,7 @@
 | 266 | `gaku-ni-nihachi` | 額に二八 | Plaque with the characters two and eight | gaku | form | none | framed-plaque ×1 | 2088 |
 | 736 | `hanagasa-yonezawa` | 花笠米沢 | Yonezawa flower hat | kasa | base | none | conical-hat ×1 | 5908 |
 | 777 | `maru-ni-kasa` | 丸に笠 | Woven hat in a circle | kasa | form | ring-thin | conical-hat ×1 | 1721 |
-| 850 | `yagyu-gasa` | 柳生笠 | Yagyū hats | kasa | arrangement | none | conical-hat ×2 | 1065 |
+| 850 | `yagyu-gasa` | 柳生笠 | Yagyū hats | kasa | arrangement | none | conical-hat ×2 | 2099 |
 | 403 | `kase` | 桛 | Skein-winding frame | kase | base | none | skein-frame ×1 | 333 |
 | 534 | `mitsu-narabi-kanawa` | 三つ並び金輪 | Three metal rings in a row | kanawa | base | none | linked-rings ×3 | 908 |
 | 630 | `chigai-kanawa` | 違い金輪 | Crossed metal rings | kanawa | arrangement | none | linked-rings ×2 | 645 |
