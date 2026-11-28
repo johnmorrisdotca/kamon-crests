@@ -3741,6 +3741,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 42 guides, 1 shapes, 55 steps.
 
+## Three-part bracken · 三つ割り蕨 (`mitsuwari-warabi`)
+
+Three fern forks point inward from round feet. Behind each foot, an arc follows the ring and curls inward at both ends. The three units turn by equal thirds.
+
+丸い根元から三つの蕨を内側へ向けます。それぞれの根元の後ろを輪に沿う弧が通り、その両端を内へ巻きます。同じ形を三分の一回転ずつ置きます。
+
+Measured: The labelled cell supplies the thin circumference, three rounded feet, inward forked stems and six hooks at the ends of the inner arcs. The drawing evens the thirds and leaves paper around the feet.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, right page, first row, third column from the right: 三ッわりワらび (右頁、一段目、右から三列目「三ッわりワらび」); public domain (保護期間満了); read 2026-11-28.
+
+29 guides, 10 shapes, 50 steps.
+
 ## Front-facing rabbit · 真向き兎 (`usagi`)
 
 A rabbit crouched and seen from the front. Its body is two equal circles side by side, which cross on the axis and leave a notch under the chin, with two ruled lines from the point of the back touching them. Each ear is the lens between two equal arcs, leaning out. The face is a circle drawn as a white line, with ringed eyes, the line of the nose, four ruled whiskers a side, and an arm coming round to a three-clawed paw.

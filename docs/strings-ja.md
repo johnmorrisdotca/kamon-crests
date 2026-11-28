@@ -1462,6 +1462,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hana-warabi` name | 花蕨 (はなわらび) | Bracken blossom |
 | `hana-warabi` construction | 幅広く曲がる二つの蕨を、小さな中心の左右に置きます。 | Two broad curved fronds sit opposite one another around a small centre. |
 | `hana-warabi` source, place | 右頁、三段目、右から二列目「花ワらび」 | right page, third row, second column from the right: 花ワらび |
+| `mitsuwari-warabi` name | 三つ割り蕨 (みつわりわらび) | Three-part bracken |
+| `mitsuwari-warabi` construction | 丸い根元から三つの蕨を内側へ向けます。それぞれの根元の後ろを輪に沿う弧が通り、その両端を内へ巻きます。同じ形を三分の一回転ずつ置きます。 | Three fern forks point inward from round feet. Behind each foot, an arc follows the ring and curls inward at both ends. The three units turn by equal thirds. |
+| `mitsuwari-warabi` source, place | 右頁、一段目、右から三列目「三ッわりワらび」 | right page, first row, third column from the right: 三ッわりワらび |
 | `usagi` name | 真向き兎 (まむきうさぎ) | Front-facing rabbit |
 | `usagi` construction | 正面から見た、うずくまる兎です。体は同じ大きさの円を二つ並べ、中心線上で交わらせて顎の下に切れ込みを作り、背の頂点から二本の直線を円に接するように引きます。耳は同じ半径の二つの弧にはさまれた形で、外へ傾けます。顔は白い線の円で、輪の目、鼻筋の線、左右四本ずつの直線のひげ、三本爪の前足へ回る腕の線を入れます。 | A rabbit crouched and seen from the front. Its body is two equal circles side by side, which cross on the axis and leave a notch under the chin, with two ruled lines from the point of the back touching them. Each ear is the lens between two equal arcs, leaning out. The face is a circle drawn as a white line, with ringed eyes, the line of the nose, four ruled whiskers a side, and an arm coming round to a three-clawed paw. |
 | `mitsu-usagi` name | 三つ兎 (みつうさぎ) | Three rabbits |

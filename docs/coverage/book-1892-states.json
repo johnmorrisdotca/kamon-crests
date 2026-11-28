@@ -1469,7 +1469,10 @@
       "status": "missing"
     },
     "15-R-1-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsuwari-warabi"
+      ]
     },
     "15-R-1-4": {
       "status": "missing"
@@ -6189,8 +6192,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 762,
-      "missing": 450,
+      "drawn": 763,
+      "missing": 449,
       "held": 84
     },
     "frames": {
@@ -6256,8 +6259,8 @@
       },
       "15": {
         "cells": 32,
-        "drawn": 19,
-        "missing": 9,
+        "drawn": 20,
+        "missing": 8,
         "held": 4
       },
       "16": {
@@ -6558,8 +6561,8 @@
       },
       "15R": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 7,
+        "drawn": 10,
+        "missing": 6,
         "held": 0
       },
       "15L": {
