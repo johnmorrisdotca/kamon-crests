@@ -53,6 +53,7 @@ All notable changes to this project are written here. The format follows
 - **三つ横槌 (`mitsu-yoko-tsuchi`).** Three rounded mallet heads meet at their feet, one up and two pointing down to either side, each with its face and a stub of its handle. Measured from frame 23 of the 1892 crest book.
 - **中輪に玉 (`chuwa-ni-tama`).** One sacred jewel fills a ring, three loops inside it rising to its point. Measured from frame 21 of the 1892 crest book.
 - **三つ輪宝 (`mitsu-rinpo`).** A six-spoked wheel in a ring, with a large pointed knob on the rim between each pair of spokes. Measured from frame 13 of the 1892 crest book.
+- **霞月 (`kasumi-zuki`).** Three offset rounded bars joined into one haze, with a thin crescent cut out of it. Measured from frame 23 of the 1892 crest book.
 - **三つ盛り三階菱 (`mitsumori-sangai-bishi`).** Three equal three-tier lozenges stand as a pyramid, one above and two below, the lower pair's tops on the upper one's widest corners, with thin white seams between. Measured from frame 43 of the 1892 crest book.
 - **違い菱 (`chigai-bishi`).** Two equal lozenge rings stand side by side and link, the right ring over the left at the upper crossing and under it at the lower, with narrow white gaps. Measured from frame 43 of the 1892 crest book.
 - **三つ黒松 (Three black pines).** Three oval sprays turn about the centre. Thirty ruled needles leave each round hub, which has three small paper eyes. Measured from frame 30 of the 1892 crest book.
