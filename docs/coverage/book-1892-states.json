@@ -4895,7 +4895,10 @@
       ]
     },
     "38-R-4-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "yonezu-zasa"
+      ]
     },
     "38-R-4-3": {
       "status": "missing"
@@ -6054,8 +6057,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 717,
-      "missing": 495,
+      "drawn": 718,
+      "missing": 494,
       "held": 84
     },
     "frames": {
@@ -6259,8 +6262,8 @@
       },
       "38": {
         "cells": 32,
-        "drawn": 21,
-        "missing": 8,
+        "drawn": 22,
+        "missing": 7,
         "held": 3
       },
       "39": {
@@ -6699,8 +6702,8 @@
       },
       "38R": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 5,
+        "drawn": 11,
+        "missing": 4,
         "held": 1
       },
       "38L": {
