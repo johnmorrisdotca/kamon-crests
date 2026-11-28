@@ -25,6 +25,7 @@ All notable changes to this project are written here. The format follows
 - **三つ瓶子 (`mitsu-heishi`).** Three broad sake flasks stand one above two, the upper one in front. Measured from frame 10 of the 1892 crest book.
 - **丸に瓶子 (`maru-ni-heishi`).** A broad sake flask with a cap of folded silk and two tasselled cords, in a ring drawn at the cell's width. Measured from frame 10 of the 1892 crest book.
 - **三つ羽根 (`mitsu-hane`).** A shuttlecock seen from the side, three curved vanes on its stem and a bead at its foot. Measured from frame 8 of the 1892 crest book.
+- **三つ独楽 (`mitsu-goma`).** Three spinning tops seen side on turn a third of a turn apart, their points meeting in the middle. Measured from frame 33 of the 1892 crest book.
 - **一つ独楽 (`hitotsu-goma`).** A spinning top seen from a little above: a lens-shaped face with lenses inside it, a band and a cone to its spindle. Measured from frame 33 of the 1892 crest book.
 - **開き文 (`hiraki-bumi`).** An opened letter, its sheet spread to the left and the rest still rolled up on the right. Measured from frame 32 of the 1892 crest book.
 - **三つ笠の丸 (`mitsu-kasa-no-maru`).** Three hats seen from below, their brims meeting tip to tip on one round, as 三ッかさの丸 in frame 16 of the 1892 book Measured from frame 16 of the 1892 crest book.
