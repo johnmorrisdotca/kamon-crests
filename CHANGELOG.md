@@ -28,6 +28,7 @@ All notable changes to this project are written here. The format follows
 - **三つ笠の丸 (`mitsu-kasa-no-maru`).** Three hats seen from below, their brims meeting tip to tip on one round, as 三ッかさの丸 in frame 16 of the 1892 book Measured from frame 16 of the 1892 crest book.
 - **丸に三本傘 (`maru-ni-sanbon-gasa`).** Three closed umbrellas crossed in a ring, as 丸ニ三本傘 in frame 16 of the 1892 book Measured from frame 16 of the 1892 crest book.
 - **丸に三つ帆 (`maru-ni-mitsu-ho`).** Three turning sails in a ring, as 丸に三ッ帆 in frame 10 of the 1892 book Measured from frame 10 of the 1892 crest book.
+- **糸輪に帆菱 (`itowa-ni-hobishi`).** Two sails filling a round in a thread ring, as 糸ワニ帆ひし in frame 10 of the 1892 book Measured from frame 10 of the 1892 crest book.
 - **三つ盛り三階菱 (`mitsumori-sangai-bishi`).** Three equal three-tier lozenges stand as a pyramid, one above and two below, the lower pair's tops on the upper one's widest corners, with thin white seams between. Measured from frame 43 of the 1892 crest book.
 - **違い菱 (`chigai-bishi`).** Two equal lozenge rings stand side by side and link, the right ring over the left at the upper crossing and under it at the lower, with narrow white gaps. Measured from frame 43 of the 1892 crest book.
 - **三つ黒松 (Three black pines).** Three oval sprays turn about the centre. Thirty ruled needles leave each round hub, which has three small paper eyes. Measured from frame 30 of the 1892 crest book.
