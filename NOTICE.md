@@ -632,6 +632,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 角切り千切 (`kakugiri-chigiri`) was measured from frame 11 of the 1892 crest book (left page, second row, second column from the right).
 角桛 (`kaku-kase`) was measured from frame 16 of the 1892 crest book (right page, first row, fourth column from the right).
 三本櫂 (`sanbon-kai`) was measured from frame 16 of the 1892 crest book (right page, second row, third column from the right).
+一つ鎌 (`hitotsu-kama`) was measured from frame 18 of the 1892 crest book (left page, second row, fourth column from the right).
 
 五つ松皮菱 (`itsutsu-matsukawa-bishi`) was measured from frame 43 of the 1892 crest book (left page, third row, second column from the right).
 違い菱 (`chigai-bishi`) was measured from frame 43 of the 1892 crest book (left page, fourth row, second column from the right).
