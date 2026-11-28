@@ -5,6 +5,7 @@
 import { describe, expect, it } from "vitest";
 
 import { RING_GAP as BUILDER_GAP, RING_WEIGHT as BUILDER_WEIGHT } from "../scripts/construct/builder.ts";
+import { Path } from "../scripts/construct/geo.ts";
 import { offGuides, unstruck } from "../scripts/test-helpers";
 import { WORDS } from "../demo/words.js";
 import { ARRANGEMENT_COUNTS, COUNTS, FRAME_IDS, RING_GAP, RING_WEIGHT, canBuild, compose, layOut, nameOf, parsePath, placePath, placings, reachOf, ringOf, roomOf, sameDrawing, sameParts, unitFor, unitsOf, writePath } from "../demo/compose.js";
@@ -33,6 +34,22 @@ describe("path data", () => {
       }
     }
     expect(held).toBeGreaterThan(2000);
+  });
+
+  it.each([0.004, 0.005, 0.006])("preserves the representable vertical run %s", (run) => {
+    const d = `M38.399 107.299l11.258-6.5 0.249-0.144v${run}z`;
+    const path = new Path().M([38.399, 107.299]).L([49.657, 100.799]).L([49.906, 100.655])
+      .L([49.906, 100.655 + run]).Z();
+
+    expect(placePath(d, { k: 1 })).toBe(d);
+    expect(writePath(parsePath(d))).toBe(d);
+    expect(path.d(3)).toBe(writePath(parsePath(d), 3));
+  });
+
+  it("uses the same shorthand at the ruler tolerance after translation", () => {
+    const d = "M38.399 107.299l1 0.005";
+
+    expect(placePath(d, { k: 1, dx: 80 })).toBe("M118.399 107.299l1 0.005");
   });
 
   it("places by mirroring, scaling, moving and turning, and a mirror turns every arc the other way round", () => {
