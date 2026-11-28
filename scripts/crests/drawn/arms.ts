@@ -267,8 +267,9 @@ export const chigaiYaWholeBuild = (c: Builder, part: string, reach: number): voi
 
 /**
  * The arrow's nock, 矢筈: the end of the arrow that takes the string, drawn as one broad vane with a notch in its top and a point
- * at its foot. Measured from a public picture of the ringed crest in units of the ring's outer radius: its sides 29.65 out at the
- * middle, leaning out 0.098 for each unit up; the notch's foot 52.9 up and the point 78.4 down, their lines rising 0.48 outwards.
+ * at its foot. The defaults are measured from the Wikimedia Commons picture Japanese crest Maru ni Yahazu, the source of 矢筈 and
+ * 丸に矢筈, in units of its ring's outer radius: its sides 29.65 out at the middle, leaning out 0.098 for each unit up; the notch's
+ * foot 52.9 up and the point 78.4 down, their lines rising 0.48 outwards.
  */
 type Nock = [number, number, number, number, number, number];
 const yahazuOutline = ([wide, lean, notch, point, top, bottom]: Nock = [29.65, 0.098, 0.48, 0.48, 52.9, -78.4]): Region => {
@@ -290,6 +291,14 @@ export const yahazuBuild = (c: Builder, part: string, reach: number, keep = fals
  * and the point's 0.705, so the notch is deeper and the point blunter.
  */
 export const BOOK_YAHAZU: Nock = [30.7, 0.101, 0.61, 0.705, 47.3, -78.5];
+
+/**
+ * The nock of the ringed pair (frame 29, left page, first row, fourth column from the right: 丸ニちがひ矢はづ), the front one, in units
+ * of the ring's outer radius (154 of the book's pixels): its sides 34.7 out at the middle, leaning out 0.073 for each unit up; the
+ * notch's foot 58.5 up, its lines rising 0.615 outwards; the point 84.3 down, its lines rising 0.9. The print is a little skewed,
+ * its two sides leaning 0.058 and 0.088; here they are averaged.
+ */
+export const RINGED_CROSSED_YAHAZU: Nock = [34.7, 0.073, 0.615, 0.9, 58.5, -84.3];
 
 /** The ringed pair crosses at its centre, with the upper-right nock in front (frame 29, left r1c4). */
 export const ringedCrossedYahazuBuild = (c: Builder, reach: number, measures?: Nock): void => {

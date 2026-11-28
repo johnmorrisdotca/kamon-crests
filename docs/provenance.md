@@ -7357,7 +7357,7 @@ Two broad, notched pieces cross on diagonals inside the ring. The piece that ris
 
 幅の広い矢筈を二つ斜めにして輪の中で交差させます。右上がりの矢筈を手前に置き、重なりに細い白を残します。
 
-Measured: The two nocks lean half a right angle from upright and cross in the middle of the field. They reuse the package's existing ruled nock, scaled together to the field of the original ring.
+Measured: The two nocks lean half a right angle from upright and cross in the middle of the field. Each nock is the book's, measured from the front one in units of the ring's outer radius: its sides 34.7 out at the middle, leaning out 0.073 for each unit up; the notch's foot 58.5 up, its lines rising 0.615 outwards; the point 84.3 down, its lines rising 0.9. The book's print is a little skewed; its two sides are averaged.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, first row, fourth column from the right: 丸ニちがひ矢はづ (左頁、一段目、右から四列目「丸ニちがひ矢はづ」); public domain (保護期間満了); read 2026-11-27.
 
