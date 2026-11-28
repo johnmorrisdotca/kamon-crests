@@ -2397,7 +2397,10 @@
       "status": "missing"
     },
     "21-L-1-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "itowa-ni-takara-musubi"
+      ]
     },
     "21-L-1-2": {
       "status": "missing"
@@ -4569,7 +4572,10 @@
       "status": "missing"
     },
     "36-R-3-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mizu-ni-aoi"
+      ]
     },
     "36-R-4-1": {
       "status": "drawn",
@@ -4874,7 +4880,10 @@
       "status": "missing"
     },
     "38-R-3-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kamei-zasa"
+      ]
     },
     "38-R-3-4": {
       "status": "held"
@@ -6045,8 +6054,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 714,
-      "missing": 498,
+      "drawn": 717,
+      "missing": 495,
       "held": 84
     },
     "frames": {
@@ -6148,8 +6157,8 @@
       },
       "21": {
         "cells": 32,
-        "drawn": 16,
-        "missing": 15,
+        "drawn": 17,
+        "missing": 14,
         "held": 1
       },
       "22": {
@@ -6238,8 +6247,8 @@
       },
       "36": {
         "cells": 32,
-        "drawn": 18,
-        "missing": 13,
+        "drawn": 19,
+        "missing": 12,
         "held": 1
       },
       "37": {
@@ -6250,8 +6259,8 @@
       },
       "38": {
         "cells": 32,
-        "drawn": 20,
-        "missing": 9,
+        "drawn": 21,
+        "missing": 8,
         "held": 3
       },
       "39": {
@@ -6492,8 +6501,8 @@
       },
       "21L": {
         "cells": 16,
-        "drawn": 7,
-        "missing": 9,
+        "drawn": 8,
+        "missing": 8,
         "held": 0
       },
       "22R": {
@@ -6666,8 +6675,8 @@
       },
       "36R": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 5,
+        "drawn": 12,
+        "missing": 4,
         "held": 0
       },
       "36L": {
@@ -6690,8 +6699,8 @@
       },
       "38R": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 6,
+        "drawn": 10,
+        "missing": 5,
         "held": 1
       },
       "38L": {
