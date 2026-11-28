@@ -19,6 +19,7 @@ All notable changes to this project are written here. The format follows
 - **左二つ丁子巴 (`hidari-futatsu-choji-tomoe`).** Two left-turning commas fill the circle, and three round clove petals open from each head into the white channel between them. Measured from frame 12 of the 1892 crest book.
 - **組合せ二つ丁子 (`kumiawase-futatsu-choji`).** Two comma-shaped cloves lock together and fill the circle, and three wavy-edged petals open from each head over the other clove. Measured from frame 12 of the 1892 crest book.
 - **六つ糸巻 (`mutsu-itomaki`).** Six spool plates turn like a pinwheel about a flower of six lens petals on a round boss. Measured from frame 7 of the 1892 crest book.
+- **小の字菱 (`sho-no-ji-bishi`).** A lozenge cut into three by two bowed white lines, the stem and side strokes of 小. Measured from frame 43 of the 1892 crest book.
 - **三つ盛り三階菱 (`mitsumori-sangai-bishi`).** Three equal three-tier lozenges stand as a pyramid, one above and two below, the lower pair's tops on the upper one's widest corners, with thin white seams between. Measured from frame 43 of the 1892 crest book.
 - **違い菱 (`chigai-bishi`).** Two equal lozenge rings stand side by side and link, the right ring over the left at the upper crossing and under it at the lower, with narrow white gaps. Measured from frame 43 of the 1892 crest book.
 - **三つ黒松 (Three black pines).** Three oval sprays turn about the centre. Thirty ruled needles leave each round hub, which has three small paper eyes. Measured from frame 30 of the 1892 crest book.
