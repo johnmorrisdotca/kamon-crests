@@ -1,0 +1,28 @@
+import { SHINSEN_MONCHO } from "./books.ts";
+import { tobiZuruBuild } from "./drawn/tobi-zuru.ts";
+import { defineCrest } from "./util.ts";
+
+export const tobiZuru = defineCrest({
+  id: "tobi-zuru",
+  name: { en: "Flying crane", ja: "飛び鶴" },
+  reading: "とびづる",
+  romaji: "tobi zuru",
+  frame: "none",
+  motifs: [{ motif: "crane", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["飛鶴"],
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 22,
+    place: { en: "right page, third row, second column from the right: 飛鶴", ja: "右頁、三段目、右から二列目「飛鶴」" },
+    read: "2026-11-28",
+    measured: true,
+  },
+  measured: "The span, wing notches, beak and branching toes were set from the same 1892 cell, using its centre at (164, 174) and 0.56 page units per scan pixel. The two wings are exact mirrors. The pointed tail feathers and the chest are placed from the printed overlap, with the crane's head below and to the left.",
+  construction: {
+    en: "Spread matching wings around the layered breast. Above it, fan pointed tail feathers and extend two curved legs. Cut the feather divisions in one paper width.",
+    ja: "重ねた胸の羽の両側に同じ形の翼を広げます。その上に先のとがった尾羽を開き、曲がった足を二本伸ばします。羽のすき間は同じ幅です。",
+  },
+  placementBuild: { module: new URL("./drawn/tobi-zuru.ts", import.meta.url), export: "tobiZuruBuild" },
+  build: tobiZuruBuild,
+});
