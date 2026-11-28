@@ -2361,7 +2361,10 @@
       "status": "missing"
     },
     "21-L-1-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "itowa-ni-takara-musubi"
+      ]
     },
     "21-L-1-2": {
       "status": "missing"
@@ -5937,8 +5940,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 678,
-      "missing": 534,
+      "drawn": 679,
+      "missing": 533,
       "held": 84
     },
     "frames": {
@@ -6040,8 +6043,8 @@
       },
       "21": {
         "cells": 32,
-        "drawn": 15,
-        "missing": 16,
+        "drawn": 16,
+        "missing": 15,
         "held": 1
       },
       "22": {
@@ -6384,8 +6387,8 @@
       },
       "21L": {
         "cells": 16,
-        "drawn": 7,
-        "missing": 9,
+        "drawn": 8,
+        "missing": 8,
         "held": 0
       },
       "22R": {

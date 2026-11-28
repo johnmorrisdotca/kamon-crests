@@ -6003,6 +6003,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 38 guides, 13 shapes, 54 steps.
 
+## Angular treasure knot in a thread ring · 糸輪に宝結び (`itowa-ni-takara-musubi`)
+
+A thread ring encloses the six mitred returns and nine alternating crossings of the angular treasure knot. The paper gaps keep their width inside the ring.
+
+角宝結びの六つの折り返しと九つの交差を糸輪で囲みます。輪の中でも、交差の白いすき間は同じ幅です。
+
+Measured: The printed knot spans about 286 across a ring 312 across. The angular knot from the fourth row is scaled to this reach, with its paper keylines kept at their physical width.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, left page, first row, first column from the right: 糸ワニ宝結び (左頁、一段目、右から一列目「糸ワニ宝結び」); public domain (保護期間満了); read 2026-11-28.
+
+66 guides, 13 shapes, 74 steps.
+
 ## Three joined weaving beams · 三つ千切 (`mitsu-chigiri`)
 
 Three slanting square heads fit together. Small right-angled cuts at the joins keep the three forms readable.

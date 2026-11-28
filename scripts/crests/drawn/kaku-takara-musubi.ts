@@ -6,7 +6,7 @@ import { fillPart } from "../library/layers.ts";
 import { PAPER } from "../library/part.ts";
 
 const motif = "knot";
-const width = 10.5;
+const cordWidth = 10.5;
 const slope = .8;
 const spacing = 33;
 const lead = 9;
@@ -37,7 +37,7 @@ const courses = [...positive, ...positive.map(([a, b]): [V, V] => [flipX(a), fli
 // The first course passes over the second, with paper along both of its edges.
 const crossings: [number, number][] = [[0, 5], [4, 0], [0, 3], [3, 1], [1, 4], [5, 1], [2, 5], [4, 2], [2, 3]];
 
-function ruledTurn(c: Builder, points: V[]): void {
+function ruledTurn(c: Builder, points: V[], width: number): void {
   let heading = 0;
   let firstHeading = 0;
   const runs = points.slice(1).map(([x, y], index) => {
@@ -53,14 +53,17 @@ function ruledTurn(c: Builder, points: V[]): void {
   cordBand.build(c, points[0], 90 - firstHeading, length, { motif, width, paper: PAPER, runs });
 }
 
-export const kakuTakaraMusubiBuild = (c: Builder): void => {
+export const kakuTakaraMusubiBuild = (c: Builder, scale = 1): void => {
+  const width = cordWidth * scale;
+  const sizePoint = (p: V): V => vmul(p, scale);
+  const sizedCourses = courses.map(([a, b]): [V, V] => [sizePoint(a), sizePoint(b)]);
   c.precision(3);
   c.group(() => {
-    for (const [index, [a, b]] of courses.entries()) {
+    for (const [index, [a, b]] of sizedCourses.entries()) {
       const over = crossings.filter(([, under]) => under === index).map(([strand]) =>
-        thickSeg(...courses[strand], width + 2 * PAPER));
+        thickSeg(...sizedCourses[strand], width + 2 * PAPER));
       fillPart(c, motif, carve([thickSeg(a, b, width)], over), { k: 1 });
     }
-    for (const turn of turns) ruledTurn(c, turn);
+    for (const turn of turns) ruledTurn(c, turn.map(sizePoint), width);
   });
 };
