@@ -1173,6 +1173,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `futowa-ni-choji-giri` name | 太輪に丁子桐 (ふとわにちょうじぎり) | Clove paulownia in a thick ring |
 | `futowa-ni-choji-giri` construction | 太い輪の中に、丁子のつぼみを桐の葉のように三つ並べ、先のとがった中央のつぼみを手前に置きます。それぞれのつぼみに白い抜きを入れ、上に五つの角の星形の花を一つずつのせます。 | Three clove buds stand side by side like the leaves of a paulownia inside a broad ring, the pointed middle bud in front. Each bud has a white opening, and a five-pointed star flower sits above each. |
 | `futowa-ni-choji-giri` source, place | 左頁、二段目、右から一列目「太ワニ丁子きり」 | left page, second row, first column from the right: 太ワニ丁子きり |
+| `maru-ni-mitsumori-choji` name | 丸に三つ盛り丁子 (まるにみつもりちょうじ) | Three gathered cloves in a ring |
+| `maru-ni-mitsumori-choji` construction | 輪の中に丁子を三つ置きます。中央に一つをまっすぐ立て、その下で曲がった丁子二つを、とがった根元で交差させます。右の丁子が手前です。 | A ring surrounds three cloves. One stands upright in the middle, and two bent cloves cross at their pointed feet below it, the right one in front. |
+| `maru-ni-mitsumori-choji` source, place | 右頁、四段目、右から三列目「丸ニ三ッもり丁子」 | right page, fourth row, third column from the right: 丸ニ三ッもり丁子 |
 | `itowa-ni-choji-guruma` name | 糸輪に丁子車 (いとわにちょうじぐるま) | Clove wheel in a thread ring |
 | `itowa-ni-choji-guruma` construction | 丸い節から大きな丁子三つを下へ開きます。節と両脇の丁子から小さなつぼみを三つ立て、糸輪の内側に収めます。 | Three large cloves fan downward from a round joint. Three smaller buds rise from the joint and the two side cloves inside a thread ring. |
 | `itowa-ni-choji-guruma` source, place | 右頁、一段目、右から二列目「糸ワニ丁子くるま」 | right page, first row, second column from the right: 糸ワニ丁子くるま |
@@ -1967,6 +1970,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-kasa-no-maru` name | 三つ笠の丸 (みつかさのまる) | Three hats in a round |
 | `mitsu-kasa-no-maru` construction | 円を打ち、円周を三つに分ける点を取ります。隣り合う点を、内側へ反る笠のつばの縁でつなぎ、その下にもっと深く反る笠の裏の縁を引いて、間に紐を二本下げます。それぞれの笠の真ん中の上に、小さな頂を円の外へ立てます。 | Strike a round and mark three points on it, a third of a turn apart. Join each pair with a brim's front edge bowing in, and under it the lower edge of the hat's hollow bowing in farther, with two cords hanging between. Stand a small crown on the round over the middle of each hat. |
 | `mitsu-kasa-no-maru` source, place | 左頁、二段目、右から一列目「三ッかさの丸」 | left page, second row, first column from the right: 三ッかさの丸 |
+| `yagyu-gasa` name | 柳生笠 (やぎゅうがさ) | Yagyū hats |
+| `yagyu-gasa` construction | 広い笠を二つ、右の笠を左の笠の手前に重ねます。どちらも上の平らな頂にふちと三本の折り目があり、その下に三日月形のつばがあります。つばの前の縁の下に笠の裏の内側が開いて見え、中に紐が輪になってかかり、紐が下がります。 | Two broad hats, the right one in front of the left. Each is a crescent of brim under a flat-topped crown with a rim and three pleats; under the brim's front edge the hollow of the hat shows open, with cords looped in it, and ties hang from it. |
+| `yagyu-gasa` source, place | 右頁、二段目、右から四列目「柳生笠」 | right page, second row, fourth column from the right: 柳生笠 |
 | `kase` name | 桛 (かせ) | Skein-winding frame |
 | `kase` construction | 幅の広い二本の棒を中心の軸に沿って交差させます。中央の四角の四隅に、小さな四角を白く抜きます。 | Two wide bars cross on the centre axes. Their central square has a smaller pierced square at each corner. |
 | `kase` source, place | 右頁、四段目、右から三列目「かせ」 | right page, fourth row, third column from the right: かせ |
@@ -2215,6 +2221,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `itowa-ni-tsuchi` name | 糸輪に槌 (いとわにつち) | Mallet in a thread ring |
 | `itowa-ni-tsuchi` construction | 幅の広い木の槌を糸輪に収めます。重なる弧で打面を分け、胴には折れ曲がる木目を並べます。 | A broad wooden mallet fills a thread ring. Nested curves define the striking face, with angled grain lines across the other side. |
 | `itowa-ni-tsuchi` source, place | 右頁、二段目、右から一列目「糸ワニつち」 | right page, second row, first column from the right: 糸ワニつち |
+| `mitsu-yoko-tsuchi` name | 三つ横槌 (みつよこづち) | Three rounded mallet heads |
+| `mitsu-yoko-tsuchi` construction | 丸い槌の頭を三つ、根元で合わせます。一つは上に立ち、二つは左右の下を向きます。どれも端の丸い面と柄の先を見せます。 | Three rounded mallet heads meet at their feet, one standing up and two pointing down to either side. Each shows the round face of its end and a stub of its handle. |
+| `mitsu-yoko-tsuchi` source, place | 右頁、三段目、右から一列目「三ッよこつち」 | right page, third row, first column from the right: 三ッよこつち |
 | `itsutsu-tsuchi` name | 五つ槌 (いつつづち) | Five mallets |
 | `itsutsu-tsuchi` construction | 五つの槌を五分の一回転ずつ回して置きます。どの頭も半径に直角に置き、丸い面を反時計回り側の端に見せ、柄は頭を貫いて両側に平たいつまみとして出ます。 | Five mallets turn a fifth of a turn apart. Each head lies across the radius, its round face on its anticlockwise end, and the handle runs through it, showing as a flat tab on either side. |
 | `itsutsu-tsuchi` source, place | 右頁、一段目、右から一列目「五ッつち」 | right page, first row, first column from the right: 五ッつち |

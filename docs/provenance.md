@@ -2627,6 +2627,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 24 guides, 7 shapes, 50 steps.
 
+## Three gathered cloves in a ring · 丸に三つ盛り丁子 (`maru-ni-mitsumori-choji`)
+
+A ring surrounds three cloves. One stands upright in the middle, and two bent cloves cross at their pointed feet below it, the right one in front.
+
+輪の中に丁子を三つ置きます。中央に一つをまっすぐ立て、その下で曲がった丁子二つを、とがった根元で交差させます。右の丁子が手前です。
+
+Measured: The ring, the three buds, the crossing of the two feet and the nine petals are measured from the cell. The left clove is the right one mirrored, which the cell draws about 4 units further out, and the cell's ring, 0.076 of the diameter, is drawn at the usual 0.087.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, right page, fourth row, third column from the right: 丸ニ三ッもり丁子 (右頁、四段目、右から三列目「丸ニ三ッもり丁子」); public domain (保護期間満了); read 2026-11-28.
+
+53 guides, 4 shapes, 83 steps.
+
 ## Clove wheel in a thread ring · 糸輪に丁子車 (`itowa-ni-choji-guruma`)
 
 Three large cloves fan downward from a round joint. Three smaller buds rise from the joint and the two side cloves inside a thread ring.
@@ -5723,6 +5735,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 16 guides, 15 shapes, 31 steps.
 
+## Yagyū hats · 柳生笠 (`yagyu-gasa`)
+
+Two broad hats, the right one in front of the left. Each is a crescent of brim under a flat-topped crown with a rim and three pleats; under the brim's front edge the hollow of the hat shows open, with cords looped in it, and ties hang from it.
+
+広い笠を二つ、右の笠を左の笠の手前に重ねます。どちらも上の平らな頂にふちと三本の折り目があり、その下に三日月形のつばがあります。つばの前の縁の下に笠の裏の内側が開いて見え、中に紐が輪になってかかり、紐が下がります。
+
+Measured: The book's hats, in its pixels from the foot of the front hat's crown: the brim's tips 99 to either side and 73 down, its top through 57.5 out and 21.5 down; the crown's foot 24 out, its rim's corners 25 out and 22 up, its top face bowing to 31 and the rim's front edge to 13.7, with pleats 15 left, 2 left and 11 right; the brim's front edge through 45 down; the hollow from 76 to either side at 60 down, its lower edge bowing to 86; two cords looped in it, down to 82; the ties 7 wide, to about 117 down. The back hat stands 106.5 to the left and 7 up, its brim reaching 116 to its left, one cord in its hollow and its one tie hanging down to the left. The book's many cord lines are drawn as two loops in the front hat and one in the back.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, right page, second row, fourth column from the right: 柳生笠 (右頁、二段目、右から四列目「柳生笠」); public domain (保護期間満了); read 2026-11-28.
+
+67 guides, 10 shapes, 92 steps.
+
 ## Skein-winding frame · 桛 (`kase`)
 
 Two wide bars cross on the centre axes. Their central square has a smaller pierced square at each corner.
@@ -6710,6 +6734,18 @@ Measured: The large rounded wood body nearly touches the thin frame. Its offset 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, right page, second row, first column from the right: 糸ワニつち (右頁、二段目、右から一列目「糸ワニつち」); public domain (保護期間満了); read 2026-11-26.
 
 129 guides, 2 shapes, 150 steps.
+
+## Three rounded mallet heads · 三つ横槌 (`mitsu-yoko-tsuchi`)
+
+Three rounded mallet heads meet at their feet, one standing up and two pointing down to either side. Each shows the round face of its end and a stub of its handle.
+
+丸い槌の頭を三つ、根元で合わせます。一つは上に立ち、二つは左右の下を向きます。どれも端の丸い面と柄の先を見せます。
+
+Measured: The book's crest, in its pixels from the point where the heads meet: the upright head's foot from 62.5 to either side, bowing 7.5 down through that point; its sides through 57.5 out at 62.5 up to its end's corners 37.5 out at 92.5 up; its end bowing to 101 and its face to 77.5; its stub 32 wide, to 130 up. The lower heads meet on the upright 105 below, and the left one runs out through (-102.5, -15) to its end's corner (-125, -52.5), its end through (-122, -85), its face through (-87.5, -62.5); its stub stands out from the end, from (-112.5, -80) and (-108.75, -101.25) out to (-143.75, -88.75) and (-137.5, -108.75). The crest is the same left and right, as printed, but not turned: the upright head's foot runs nearly straight across. The book's two halves differ by about 5.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, right page, third row, first column from the right: 三ッよこつち (右頁、三段目、右から一列目「三ッよこつち」); public domain (保護期間満了); read 2026-11-28.
+
+28 guides, 5 shapes, 48 steps.
 
 ## Five mallets · 五つ槌 (`itsutsu-tsuchi`)
 

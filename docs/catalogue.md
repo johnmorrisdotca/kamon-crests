@@ -1,6 +1,6 @@
 # The catalogue
 
-867 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. Written by `pnpm data`; do not edit it by hand.
+880 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -190,6 +190,7 @@
 | 588 | `maru-ni-kumai-zasa-kuzushi` | 丸に九枚笹崩し | Stylized nine bamboo-grass leaves in a ring | sasa | arrangement | ring-medium | bamboo-grass ×9 | 2214 |
 | 693 | `rokkaku-kumai-zasa` | 六角九枚笹 | Nine bamboo-grass leaves in a hexagon | sasa | arrangement | hexagon | bamboo-grass ×9 | 1094 |
 | 822 | `kamei-zasa` | 亀井笹 | Kamei bamboo grass | sasa | combination | none | bamboo-grass ×4, sparrow ×2, plain-ring ×2 | 10116 |
+| 880 | `yonezu-zasa` | 米津笹 | Yonezu bamboo grass | sasa | combination | none | bamboo-grass ×9, sparrow ×2, plain-ring ×2 | 21447 |
 | 454 | `maru-ni-ippon-sugi` | 丸に一本杉 | One cedar in a circle | sugi | base | ring-thin | cedar ×1 | 3532 |
 | 455 | `itowa-ni-sugi` | 糸輪に杉 | Cedar in a thin ring | sugi | form | ring-thread | cedar ×1 | 3521 |
 | 456 | `maru-ni-nihon-sugi` | 丸に二本杉 | Two cedars in a circle | sugi | arrangement | ring-thin | cedar ×2 | 7009 |
@@ -210,6 +211,7 @@
 | 443 | `mitsu-yase-cha-no-mi` | 三つ痩せ茶の実 | Thin three tea fruits | cha-no-mi | count | none | tea-fruit ×3 | 5495 |
 | 442 | `itowa-ni-hitotsu-cha-no-mi` | 糸輪に一つ茶の実 | One tea fruit in a thin ring | cha-no-mi | frame | ring-thread | tea-fruit ×1 | 2732 |
 | 494 | `futowa-ni-katamomi-cha-no-mi` | 太輪に片もみ茶の実 | Katamomi tea fruit in a thick ring | cha-no-mi | arrangement | ring-thick | tea-fruit ×1 | 2774 |
+| 879 | `maru-ni-mukai-cha-no-mi` | 丸に向かい茶の実 | Facing tea fruits in a circle | cha-no-mi | arrangement | ring-medium | tea-fruit ×2 | 2603 |
 | 653 | `rokkaku-cha-no-mi` | 六角茶の実 | Hexagonal tea fruit | cha-no-mi | arrangement | hexagon | tea-fruit ×3 | 1730 |
 | 145 | `hitotsu-choji` | 一つ丁子 | One clove | choji | base | none | clove ×1 | 909 |
 | 855 | `futowa-ni-tsuru-choji` | 太輪に蔓丁子 | Vine cloves in a thick ring | choji | form | ring-thick | clove ×3 | 5475 |
@@ -225,7 +227,8 @@
 | 647 | `chigai-choji` | 違い丁子 | Crossed cloves | choji | arrangement | none | clove ×2 | 1794 |
 | 658 | `maru-ni-chigai-choji` | 丸に違い丁子 | Crossed cloves in a ring | choji | frame | ring-medium | clove ×2 | 2196 |
 | 655 | `choji-tsuru-bishi` | 丁子蔓菱 | Clove and vine lozenge | choji | arrangement | none | clove ×2 | 2538 |
-| 856 | `futowa-ni-choji-giri` | 太輪に丁子桐 | Clove paulownia in a thick ring | choji | arrangement | ring-thick | clove ×3 | 1982 |
+| 856 | `futowa-ni-choji-giri` | 太輪に丁子桐 | Clove paulownia in a thick ring | choji | arrangement | ring-thick | clove ×3 | 1546 |
+| 878 | `maru-ni-mitsumori-choji` | 丸に三つ盛り丁子 | Three gathered cloves in a ring | choji | arrangement | ring-medium | clove ×3 | 3015 |
 | 651 | `itowa-ni-choji-guruma` | 糸輪に丁子車 | Clove wheel in a thread ring | choji | arrangement | ring-thread | clove ×6 | 5571 |
 | 663 | `hidari-hitotsu-choji-tomoe` | 左一つ丁子巴 | Left single clove comma | choji | combination | none | clove ×1, tomoe ×1 | 1210 |
 | 843 | `hidari-futatsu-choji-tomoe` | 左二つ丁子巴 | Left pair of clove commas | choji | combination | none | clove ×2, tomoe ×2 | 1491 |
@@ -380,6 +383,7 @@
 | 124 | `tsuru-no-maru` | 鶴の丸 | Crane in a circle | tsuru | base | none | crane ×1 | 15852 |
 | 545 | `cho-no-ji-tsuru` | 長の字鶴 | Crane in the character 長 | tsuru | form | none | crane ×1 | 697 |
 | 546 | `ori-zuru` | 折り鶴 | Folded paper crane | tsuru | form | none | crane ×1 | 904 |
+| 881 | `tobi-zuru` | 飛び鶴 | Flying crane | tsuru | form | none | crane ×1 | 14511 |
 | 547 | `mitsu-uroko-zuru` | 三つ鱗鶴 | Three-scale crane | tsuru | arrangement | none | crane ×3 | 1012 |
 | 40 | `tonbo` | 蜻蛉 | Dragonfly | tonbo | base | none | dragonfly ×1 | 952 |
 | 159 | `mitsu-inazuma` | 三つ稲妻 | Three lightning spirals | inazuma | base | none | lightning ×3 | 1025 |
@@ -392,6 +396,7 @@
 | 163 | `yotsu-inazuma` | 四つ稲妻 | Four lightning spirals | inazuma | arrangement | none | lightning ×4 | 641 |
 | 338 | `itsutsu-inazuma` | 五つ稲妻 | Five lightning spirals | inazuma | arrangement | none | lightning ×5 | 1496 |
 | 183 | `ama-gumo` | 雨雲 | Rain clouds | kumo | base | none | cloud ×2 | 4378 |
+| 877 | `kasumi-zuki` | 霞月 | Moon in the haze | kumo | arrangement | none | cloud ×1 | 828 |
 | 41 | `kuyo` | 九曜 | Nine luminaries | kuyo | base | none | star ×9 | 720 |
 | 636 | `kage-kasane-kuyo` | 陰重ね九曜 | Overlapping outlined nine luminaries | kuyo | form | none | star ×9 | 1936 |
 | 516 | `oboro-kuyo` | 朧九曜 | Hazy nine luminaries | kuyo | form | none | star ×9 | 829 |
@@ -490,6 +495,7 @@
 | 736 | `hanagasa-yonezawa` | 花笠米沢 | Yonezawa flower hat | kasa | base | none | conical-hat ×1 | 5908 |
 | 777 | `maru-ni-kasa` | 丸に笠 | Woven hat in a circle | kasa | form | ring-thin | conical-hat ×1 | 1721 |
 | 851 | `mitsu-kasa-no-maru` | 三つ笠の丸 | Three hats in a round | kasa | count | none | conical-hat ×3 | 1675 |
+| 871 | `yagyu-gasa` | 柳生笠 | Yagyū hats | kasa | arrangement | none | conical-hat ×2 | 2099 |
 | 403 | `kase` | 桛 | Skein-winding frame | kase | base | none | skein-frame ×1 | 333 |
 | 859 | `kaku-kase` | 角桛 | Square skein-winding frame | kase | form | none | skein-frame ×1 | 587 |
 | 534 | `mitsu-narabi-kanawa` | 三つ並び金輪 | Three metal rings in a row | kanawa | base | none | linked-rings ×3 | 908 |
@@ -539,6 +545,7 @@
 | 813 | `kotoji-ni-tsume` | 琴柱に爪 | Koto bridge with plectra | kotoji | combination | none | koto-bridge ×1, koto-plectrum ×3 | 2779 |
 | 412 | `itsutsu-goma` | 五つ独楽 | Five angular tops | koma | base | none | spinning-top ×5 | 546 |
 | 849 | `hitotsu-goma` | 一つ独楽 | One spinning top | koma | count | none | spinning-top ×1 | 868 |
+| 870 | `mitsu-goma` | 三つ独楽 | Three spinning tops | koma | count | none | spinning-top ×3 | 1599 |
 | 379 | `sangai-jigami` | 三階地紙 | Three tiers of fan paper | jigami | base | none | fan-paper ×3 | 496 |
 | 864 | `maru-ni-jigami` | 丸に地紙 | Fan paper in a circle | jigami | arrangement | ring-medium | fan-paper ×1 | 381 |
 | 865 | `mitsu-jigami` | 三つ地紙 | Three fan papers | jigami | arrangement | none | fan-paper ×3 | 457 |
@@ -572,6 +579,7 @@
 | 485 | `maru-ni-chochin` | 丸に提灯 | Paper lantern in a circle | chochin | frame | ring-medium | paper-lantern ×1 | 1837 |
 | 507 | `futowa-ni-chochin` | 太輪に提灯 | Paper lantern in a thick ring | chochin | arrangement | ring-thick | paper-lantern ×1 | 1692 |
 | 490 | `itowa-ni-tsuchi` | 糸輪に槌 | Mallet in a thread ring | tsuchi | base | ring-thread | mallet ×1 | 2137 |
+| 874 | `mitsu-yoko-tsuchi` | 三つ横槌 | Three rounded mallet heads | tsuchi | count | none | mallet ×3 | 1120 |
 | 863 | `itsutsu-tsuchi` | 五つ槌 | Five mallets | tsuchi | count | none | mallet ×5 | 1867 |
 | 862 | `tsuchi-guruma` | 槌車 | Wheel of mallets | tsuchi | count | none | mallet ×8 | 3389 |
 | 474 | `himotsuki-tsuzumi` | 紐付き鼓 | Hand drum with cord | tsuzumi | base | none | hand-drum ×1 | 3313 |
@@ -585,6 +593,7 @@
 | 828 | `noshi-no-maru` | 熨斗の丸 | Noshi strips in a ring | noshi | arrangement | none | noshi ×5 | 2218 |
 | 489 | `mitsuwari-hane` | 三つ割り羽根 | Three divided shuttlecock vanes | hane | base | none | shuttlecock ×3 | 1744 |
 | 848 | `mitsu-hane` | 三つ羽根 | Shuttlecock with three vanes | hane | count | none | shuttlecock ×1 | 547 |
+| 872 | `maru-ni-mitsu-hane` | 丸に三つ羽根 | Shuttlecock from above in a circle | hane | arrangement | ring-medium | shuttlecock ×3 | 1492 |
 | 449 | `fukuro` | 袋 | Bag | fukuro | base | none | bag ×1 | 1462 |
 | 769 | `chuwa-ni-tachi-fukuro` | 中輪に立ち袋 | Upright drawstring bag in a circle | fukuro | form | ring-medium | bag ×1 | 16688 |
 | 482 | `itowa-ni-kaku-fukuro` | 糸輪に角袋 | Square bag in a thread ring | fukuro | form | ring-thread | bag ×1 | 3534 |
@@ -606,6 +615,7 @@
 | 706 | `daki-ho-no-maru` | 抱き帆の丸 | Facing sails in a round | ho | arrangement | none | sail ×2 | 1278 |
 | 854 | `itowa-ni-hobishi` | 糸輪に帆菱 | Two sails in a thread ring | ho | arrangement | ring-thread | sail ×2 | 1599 |
 | 464 | `itsutsu-tama` | 五つ玉 | Five sacred jewels | hoju | base | none | sacred-jewel ×5 | 2652 |
+| 875 | `chuwa-ni-tama` | 中輪に玉 | Sacred jewel in a medium ring | hoju | count | ring-medium | sacred-jewel ×1 | 1227 |
 | 465 | `chuwa-ni-mitsu-tama` | 中輪に三つ玉 | Three sacred jewels in a medium ring | hoju | arrangement | ring-medium | sacred-jewel ×3 | 2425 |
 | 151 | `chigai-masakari` | 違い鉞 | Crossed battle axes | masakari | base | none | axe ×2 | 2195 |
 | 167 | `maru-ni-chigai-masakari` | 丸に違い鉞 | Crossed battle axes in a circle | masakari | frame | ring-medium | axe ×2 | 1949 |
@@ -643,6 +653,7 @@
 | 564 | `yuiwata-bishi` | 結綿菱 | Knotted cotton lozenge | yuiwata | form | none | cotton-bundle ×1 | 2571 |
 | 492 | `mitsu-yuiwata` | 三つ結綿 | Three knotted cotton bundles | yuiwata | count | none | cotton-bundle ×3 | 6569 |
 | 435 | `itsutsu-yumi` | 五つ弓 | Five bows | yumi | base | none | bow ×5 | 1635 |
+| 873 | `chigai-yumi` | 違い弓 | Crossed bows | yumi | arrangement | none | bow ×2 | 876 |
 | 471 | `ryugo` | 輪鼓 | String-spun spool | ryugo | base | none | spool-toy ×1 | 198 |
 | 836 | `mutsu-kasane-ryugo` | 六つ重ね輪鼓 | Six string-spun spools in a hexagon | ryugo | count | none | spool-toy ×6 | 640 |
 | 477 | `maru-ni-ryugo` | 丸に輪鼓 | String-spun spool in a circle | ryugo | frame | ring-thin | spool-toy ×1 | 338 |
@@ -653,6 +664,7 @@
 | 610 | `rinpo-kuzushi` | 輪宝崩し | Altered Dharma wheel | rinpo | base | none | dharma-wheel ×1 | 3084 |
 | 612 | `itsutsu-rinpo` | 五つ輪宝 | Five-spoked Dharma wheel | rinpo | form | none | dharma-wheel ×1 | 1993 |
 | 629 | `ken-rinpo` | 剣輪宝 | Sword Dharma wheel | rinpo | form | none | dharma-wheel ×1 | 4296 |
+| 876 | `mitsu-rinpo` | 三つ輪宝 | Dharma wheel with six knobs | rinpo | form | none | dharma-wheel ×1 | 1688 |
 | 611 | `mutsu-rinpo-kuzushi` | 六つ輪宝崩し | Six-spoked altered Dharma wheel | rinpo | form | none | dharma-wheel ×1 | 2311 |
 | 703 | `rinpo-bishi` | 輪宝菱 | Dharma wheel lozenge | rinpo | form | none | dharma-wheel ×1 | 2871 |
 | 672 | `maru-ni-mitsu-rinpo-kuzushi` | 丸に三つ輪宝崩し | Three altered wheel blades in a circle | rinpo | arrangement | ring-medium | dharma-wheel ×3 | 1080 |
@@ -818,6 +830,7 @@
 | 306 | `maru-ni-sumitate-manji` | 丸に隅立て万字 | Corner-up manji in a circle | manji | form | ring-thin | manji ×1 | 504 |
 | 106 | `migi-manji` | 右万字 | Right manji | manji | form | none | manji ×1 | 280 |
 | 107 | `maru-ni-hidari-manji` | 丸に左万字 | Left manji in a circle | manji | frame | ring-medium | manji ×1 | 402 |
+| 869 | `mitsu-kumiawase-manji-kuzushi` | 三つ組合せ卍崩し | Three joined loose manji | manji | arrangement | none | manji ×3 | 877 |
 | 305 | `yotsu-kumiai-manji` | 四つ組み合い万字 | Four joined manji | manji | arrangement | none | manji ×4 | 577 |
 | 108 | `yotsume-yui` | 四つ目結 | Four eyes | meyui | base | none | four-eyes ×4 | 637 |
 | 193 | `mitsume` | 三つ目 | Three eyes | meyui | form | none | knot-eye ×3 | 361 |
