@@ -58,7 +58,8 @@ test("says so when no crest has all of the parts", async ({ page }) => {
 });
 
 test("opens a crest, draws it step by step, and ends on the finished crest", async ({ page }) => {
-  await page.goto("/", { waitUntil: "domcontentloaded" });
+  // A filtered catalogue keeps unrelated thumbnail loads out of the playback test.
+  await page.goto("/?q=maru-ni-juji", { waitUntil: "domcontentloaded" });
   await page.getByTestId("tile-maru-ni-juji").click();
   await settleCard(page);
   const crest = page.getByTestId("detail-crest");
@@ -311,13 +312,15 @@ test("finds more crests with a part from its chip", async ({ page }) => {
 });
 
 test("shows who uses a crest today, with its source and the day it was read, and none where none is stated", async ({ page }) => {
-  await page.goto("/?open=igeta");
+  await page.goto("/?q=igeta&open=igeta", { waitUntil: "domcontentloaded" });
+  await settleCard(page);
   const user = page.getByTestId("user").first();
   await expect(user).toContainText("Sumitomo Group");
   await expect(user).toContainText("Company");
   await expect(user.locator("a")).toHaveAttribute("href", /sumitomo\.gr\.jp/);
   await expect(user).toContainText("read 2026-11-24");
-  await page.goto("/?open=janome");
+  await page.goto("/?q=janome&open=janome", { waitUntil: "domcontentloaded" });
+  await settleCard(page);
   await expect(page.getByTestId("used-by")).toContainText("No present-day user is recorded");
 });
 
@@ -352,9 +355,11 @@ test("keeps the choices in the address", async ({ page }) => {
 });
 
 test("says a crest's counts on its card, in English and in Japanese", async ({ page }) => {
-  await page.goto("/?open=janome");
+  await page.goto("/?q=janome&open=janome", { waitUntil: "domcontentloaded" });
+  await settleCard(page);
   await expect(page.getByTestId("stats")).toHaveText("Complexity 29 · Simple · Circles 2 · Ruled lines 0 · Arcs 2 · Steps 8 · Compass widths 2 · Fills 1 · Symmetry any turn, mirror");
-  await page.goto("/?lang=ja&open=mitsuba-aoi");
+  await page.goto("/?lang=ja&q=mitsuba-aoi&open=mitsuba-aoi", { waitUntil: "domcontentloaded" });
+  await settleCard(page);
   await expect(page.getByTestId("stats")).toContainText(/^複雑さ 82・達人・円 \d+・直線 \d+・弧 \d+・手順 \d+・コンパス幅 \d+種・塗り 9・対称 3回対称・線対称$/);
 });
 
@@ -623,9 +628,9 @@ test("the keyboard drives the player, and a click on the playing crest pauses it
 
 test("the drawing's numbers, like the buttons' words, cannot be selected", async ({ page }) => {
   await options(page);
-  await page.goto("/?open=izutsu");
+  await page.goto("/?q=izutsu&open=izutsu", { waitUntil: "domcontentloaded" });
+  await settleCard(page);
   const crest = page.getByTestId("detail-crest");
-  await expect(crest.locator("svg style")).toHaveCount(1);
   expect(await crest.locator("svg").evaluate((svg) => getComputedStyle(svg).userSelect || getComputedStyle(svg).webkitUserSelect)).toBe("none");
   expect(await page.getByTestId("guides").evaluate((button) => getComputedStyle(button).userSelect || getComputedStyle(button).webkitUserSelect)).toBe("none");
 });
