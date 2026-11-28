@@ -22,14 +22,16 @@ export const kasumiZukiBuild = (c: Builder): void => {
   const top = bar(-50.4, 27.7, 51.2, 62.2, 12);
   const middle = bar(-73.1, -21.8, 73.1, 19.3, 20);
   const bottom = bar(-54.6, -62.2, 50.4, -27.7, 14);
-  const upperJoin = bar(-21, 18.8, 51.2, 28.2, 0.4);
+  // The top bar joins the middle one between two short round-ended slots, the left one opening to the left and the right one to the right.
+  const upperJoin = bar(-21, 18.8, 19, 28.2, 0.4);
   const lowerJoin = bar(-29, -28.2, 24, -21.3, 0.4);
   const upperSlit = disc([-21, 23.5], 4.2);
+  const upperRightSlit = disc([19, 23.5], 4.2);
   const lowerLeftSlit = disc([-29, -24.75], 2.95);
   const lowerRightSlit = disc([24, -24.75], 2.95);
   const centreA: V = [-11.1, 26.4];
   const centreB: V = [-14.2, 31.5];
   const moon = carve([disc(centreA, 48.8)], [disc(centreB, 49.1)]);
-  const haze = carve([top, middle, bottom, upperJoin, lowerJoin], [upperSlit, lowerLeftSlit, lowerRightSlit]);
+  const haze = carve([top, middle, bottom, upperJoin, lowerJoin], [upperSlit, upperRightSlit, lowerLeftSlit, lowerRightSlit]);
   c.fill("cloud", toPath(carve(haze, moon), { k: 1 }), "evenodd");
 };

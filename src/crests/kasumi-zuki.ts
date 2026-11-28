@@ -2,7 +2,7 @@
 
 /**
  * The crest 霞月 (Moon in the haze), `kasumi-zuki`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 1 shapes, 788 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 1 shapes, 828 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M61.6 72.3h17.4a4.2 4.2 0 0 1 4.2 4.2 4.2 4.2 0 0 1-4.2 4.2h-32.1a20 20 0 0 0-20 20v1.1a20 20 0 0 0 20 20h24.1a2.95 2.95 0 0 1 2.95 2.95 2.95 2.95 0 0 1-2.95 2.95h-11.6a14 14 0 0 0-14 14v6.5a14 14 0 0 0 14 14h77a14 14 0 0 0 14-14v-6.5a14 14 0 0 0-14-14h-12.4a2.95 2.95 0 0 1-2.95-2.95 2.95 2.95 0 0 1 2.95-2.95h29.1a20 20 0 0 0 20-20v-1.1a20 20 0 0 0-20-20h-1.9v-8.5a0.4 0.4 0 0 0-0.4-0.4h-8.172a12 12 0 0 0 8.572-11.5v-10.5a12 12 0 0 0-12-12h-77.6a12 12 0 0 0-12 12v10.5a12 12 0 0 0 12 12zm68.726-24.493a48.8 48.8 0 0 1 7.374 25.793 48.8 48.8 0 0 1-90.77 24.899 49.1 49.1 0 0 0 87.97-29.999 49.1 49.1 0 0 0-4.574-20.693z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M61.6 72.3h17.4a4.2 4.2 0 0 1 4.2 4.2 4.2 4.2 0 0 1-4.2 4.2h-32.1a20 20 0 0 0-20 20v1.1a20 20 0 0 0 20 20h24.1a2.95 2.95 0 0 1 2.95 2.95 2.95 2.95 0 0 1-2.95 2.95h-11.6a14 14 0 0 0-14 14v6.5a14 14 0 0 0 14 14h77a14 14 0 0 0 14-14v-6.5a14 14 0 0 0-14-14h-12.4a2.95 2.95 0 0 1-2.95-2.95 2.95 2.95 0 0 1 2.95-2.95h29.1a20 20 0 0 0 20-20v-1.1a20 20 0 0 0-20-20h-15.919a48.8 48.8 0 0 1-90.251 17.799 49.1 49.1 0 0 0 86.43-17.799h-14.36a4.2 4.2 0 0 1-4.2-4.2 4.2 4.2 0 0 1 4.2-4.2h15.753a49.1 49.1 0 0 0 0.147-3.8 49.1 49.1 0 0 0-4.574-20.693 48.8 48.8 0 0 1 7.357 24.493h1.517a12 12 0 0 0 12-12v-10.5a12 12 0 0 0-12-12h-77.6a12 12 0 0 0-12 12v10.5a12 12 0 0 0 12 12z\"/></svg>";
 
 export default svg;
 export { svg };
