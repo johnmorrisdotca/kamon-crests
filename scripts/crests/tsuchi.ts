@@ -3,6 +3,7 @@ import { itowaNiTsuchiBuild } from "./drawn/tsuchi.ts";
 import { tsuchiGurumaBuild } from "./drawn/tsuchi-guruma.ts";
 import { defineCrest } from "./util.ts";
 import { itsutsuTsuchiBuild } from "./drawn/itsutsu-tsuchi.ts";
+import { mitsuYokoTsuchiBuild } from "./drawn/mitsu-yoko-tsuchi.ts";
 
 export const itowaNiTsuchi = defineCrest({
   id: "itowa-ni-tsuchi",
@@ -56,4 +57,22 @@ export const itsutsuTsuchi = defineCrest({
   measured: "The book's mallets, in its pixels from their middle: the heads' middles 91 to 106 out (97.5 here), each 115 long and 70 deep with ends rounded on arcs of 40 and a face 25 in from its end; the outer tabs 60 by 17 and the inner 47 by 20. The book turns the five 16.7 degrees anticlockwise of upright, and so does this; its spacing varies from 71 to 73 degrees.",
   source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "right page, first row, first column from the right: 五ッつち", ja: "右頁、一段目、右から一列目「五ッつち」" }, read: "2026-11-28", measured: true },
   build: itsutsuTsuchiBuild,
+});
+
+export const mitsuYokoTsuchi = defineCrest({
+  id: "mitsu-yoko-tsuchi",
+  name: { en: "Three rounded mallet heads", ja: "三つ横槌" },
+  reading: "みつよこづち",
+  romaji: "mitsu yoko zuchi",
+  frame: "none",
+  motifs: [{ motif: "mallet", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッよこつち"],
+  construction: {
+    en: "Three rounded mallet heads meet at their feet, one standing up and two pointing down to either side. Each shows the round face of its end and a stub of its handle.",
+    ja: "丸い槌の頭を三つ、根元で合わせます。一つは上に立ち、二つは左右の下を向きます。どれも端の丸い面と柄の先を見せます。",
+  },
+  measured: "The book's crest, in its pixels from the point where the heads meet: the upright head's foot from 62.5 to either side, bowing 7.5 down through that point; its sides through 57.5 out at 62.5 up to its end's corners 37.5 out at 92.5 up; its end bowing to 101 and its face to 77.5; its stub 32 wide, to 130 up. The lower heads meet on the upright 105 below, and the left one runs out through (-102.5, -15) to its end's corner (-125, -52.5), its end through (-122, -85), its face through (-87.5, -62.5); its stub stands out from the end, from (-112.5, -80) and (-108.75, -101.25) out to (-143.75, -88.75) and (-137.5, -108.75). The crest is the same left and right, as printed, but not turned: the upright head's foot runs nearly straight across. The book's two halves differ by about 5.",
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "right page, third row, first column from the right: 三ッよこつち", ja: "右頁、三段目、右から一列目「三ッよこつち」" }, read: "2026-11-28", measured: true },
+  build: mitsuYokoTsuchiBuild,
 });
