@@ -56,6 +56,7 @@ All notable changes to this project are written here. The format follows
 - **霞月 (`kasumi-zuki`).** Three offset rounded bars joined into one haze, with a thin crescent cut out of it. Measured from frame 23 of the 1892 crest book.
 - **丸に三つ盛り丁子 (`maru-ni-mitsumori-choji`).** A ring surrounds three cloves: one stands upright, and two bent cloves cross at their feet below it. Measured from frame 12 of the 1892 crest book.
 - **米津笹 (`yonezu-zasa`).** Two sparrows meet beak to beak below nine bamboo-grass leaves, with tiered flight feathers inside two rings. Measured from frame 38 of the 1892 crest book.
+- **三つ唐辛子 (`mitsu-togarashi`).** Three chili pods turn to the left about a small round hub inside a thread ring, each with a pointed inner shape and a middle line left white, and a three-pointed leaf stands between each pair. Measured from frame 21 of the 1892 crest book.
 - **三つ盛り三階菱 (`mitsumori-sangai-bishi`).** Three equal three-tier lozenges stand as a pyramid, one above and two below, the lower pair's tops on the upper one's widest corners, with thin white seams between. Measured from frame 43 of the 1892 crest book.
 - **違い菱 (`chigai-bishi`).** Two equal lozenge rings stand side by side and link, the right ring over the left at the upper crossing and under it at the lower, with narrow white gaps. Measured from frame 43 of the 1892 crest book.
 - **三つ黒松 (Three black pines).** Three oval sprays turn about the centre. Thirty ruled needles leave each round hub, which has three small paper eyes. Measured from frame 30 of the 1892 crest book.
