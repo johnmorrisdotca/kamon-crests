@@ -1,3 +1,4 @@
+import { kameiZasaBuild } from "./drawn/kamei-zasa.ts";
 import { yukimochiNeZasaBuild } from "./drawn/sasa-snow-roots.ts";
 import { sanmaiKumaZasaBuild } from "./drawn/sasa-stems.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
@@ -53,4 +54,26 @@ export const yukimochiKumaZasa = defineCrest({
   build(c) {
     yukimochiKumaZasaBuild(c);
   },
+});
+
+export const kameiZasa = defineCrest({
+  id: "kamei-zasa",
+  name: { en: "Kamei bamboo grass", ja: "亀井笹" },
+  reading: "かめいざさ",
+  romaji: "kamei zasa",
+  frame: "none",
+  motifs: [
+    { motif: "bamboo-grass", count: 4, arrangement: "rows" },
+    { motif: "sparrow", count: 2, arrangement: "facing" },
+    { motif: "plain-ring", count: 2, arrangement: "stacked" },
+  ],
+  families: [],
+  aliases: ["龜井ささ"],
+  construction: {
+    en: "Two sparrows perch on a forked bamboo trunk. A sprig with five leaf pairs rises between them within two fine rings.",
+    ja: "二羽の雀を枝分かれした竹の幹に止まらせます。二重の細い輪の中で、五対の葉をつけた笹を二羽の間に伸ばします。",
+  },
+  measured: "Two fine circular rules surround the five-leaf canopy, smaller side sprays and seated profile sparrows. Eight ruled stems form the broad trunk below the perch, and five leaf pairs rise through the divide.",
+  source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "right page, third row, third column from the right: 龜井ささ", ja: "右頁、三段目、右から三列目「龜井ささ」" }, read: "2026-11-27", measured: true },
+  build: kameiZasaBuild,
 });
