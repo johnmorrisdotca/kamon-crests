@@ -20,6 +20,24 @@ export const mukoChaNoMi = defineCrest({
   build: drawn.mukoTeaFruitBuild,
 });
 
+export const itowaNiMitsuKenChaNoMi = defineCrest({
+  id: "itowa-ni-mitsu-ken-cha-no-mi",
+  name: { en: "Three sword tea fruits in a thread ring", ja: "糸輪に三つ剣茶の実" },
+  reading: "いとわにみつけんちゃのみ",
+  romaji: "itowa ni mitsu ken cha no mi",
+  frame: "ring-thread",
+  motifs: [{ motif: "tea-fruit", count: 3, arrangement: "radial" }, { motif: "sword", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["糸に三ッけん茶のみ"],
+  construction: {
+    en: "Three rounded tea fruits alternate with three ruled points about a round centre. The blades narrow towards the stalks, with paper between the shapes inside the thread ring.",
+    ja: "細い輪の中で、丸い中心のまわりに茶の実と剣先を三つずつ交互に置きます。剣は茎に近づくほど細くなり、隣り合う形の間には白いすき間を残します。",
+  },
+  measured: "The labelled cell supplies the round hub, the broad blade shoulders and the alternating fruit positions. The drawings use exact thirds and a regular paper gap around the motifs.",
+  source: { ...SHINSEN_MONCHO, frame: 12, place: { en: "left page, second row, fourth column from the right: 糸に三ッけん茶のみ", ja: "左頁、二段目、右から四列目「糸に三ッけん茶のみ」" }, read: "2026-11-28", measured: true },
+  build: drawn.itowaNiMitsuKenChaNoMiBuild,
+});
+
 export const rokkakuChaNoMi = defineCrest({
   id: "rokkaku-cha-no-mi",
   name: { en: "Hexagonal tea fruit", ja: "六角茶の実" },

@@ -1118,7 +1118,10 @@
       ]
     },
     "12-L-2-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "itowa-ni-mitsu-ken-cha-no-mi"
+      ]
     },
     "12-L-3-1": {
       "status": "drawn",
@@ -6189,8 +6192,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 762,
-      "missing": 450,
+      "drawn": 763,
+      "missing": 449,
       "held": 84
     },
     "frames": {
@@ -6238,8 +6241,8 @@
       },
       "12": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 6,
+        "drawn": 26,
+        "missing": 5,
         "held": 1
       },
       "13": {
@@ -6528,8 +6531,8 @@
       },
       "12L": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 4,
+        "drawn": 13,
+        "missing": 3,
         "held": 0
       },
       "13R": {
