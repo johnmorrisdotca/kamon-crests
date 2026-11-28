@@ -719,6 +719,12 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tsuru-karahana` name | 蔓唐花 (つるからはな) | Vine arabesque flower |
 | `tsuru-karahana` construction | 五枚の花びらの唐花を、一枚目を真上に向けて置きます。花びらと花びらの間ごとに、中心から蔓を一本伸ばし、花びらの外で二本に分けて、丸い先まで巻き戻します。蔓が花びらに重なるところには、細い白い線を残します。 | The five-petalled arabesque flower stands with its first petal upright. A vine runs out from the heart along each gap between two petals and parts beyond them into two arms that roll back to round ends. A narrow paper line keeps each vine clear of the petals it crosses. |
 | `tsuru-karahana` source, place | 左頁、四段目、右から一列目「つる唐花」 | left page, fourth row, first column from the right: つる唐花 |
+| `yokomi-karahana` name | 横見唐花 (よこみからはな) | Arabesque flower seen from the side |
+| `yokomi-karahana` construction | がくの上に、花びら三枚を扇のように開きます。中央の立った花びらは、低い左肩と丸い右肩の間に高い先を立て、レンズ形のしべを入れます。左の花びらはその後ろ、右の花びらは手前に重ねます。どちらも長い腹を外側のとがった角まで上げ、上の縁に切れ込みを一つ入れ、付け根から短い筋を入れます。立った花びらの手前に、とがったがくを一枚置きます。茎はがくの下で細くなり、丸い曲線で右へ曲がって、かかとと小さなつま先で終わります。どの縁も、版の角と角の間を一本の弧で描きます。 | Three petals open like a fan above a calyx. The upright petal rises to a tall tip between a low left shoulder and a round right one, with a lens-shaped stamen. The left petal lies behind it and the right petal before it. Each has a long belly that rises to an outer point, a dip in its top edge and a short vein from its root. One pointed sepal stands before the upright petal. The stalk narrows below the calyx, bends to the right in round curves and ends in a heel and a small toe. Every edge is one arc between two corners of the print. |
+| `yokomi-karahana` source, place | 左頁、二段目、右から三列目「よこ見から花」 | left page, second row, third column from the right: よこ見から花 |
+| `maru-ni-karahana-fusen-ryo` name | 丸に唐花浮線綾 (まるにからはなふせんりょう) | Arabesque flower with a floating figured border in a circle |
+| `maru-ni-karahana-fusen-ryo` construction | 輪の中央に、五枚の花びらの小さな唐花を、一枚目を真上に向けて置きます。各花びらの先から、先が二つに分かれて巻く短い蔓を伸ばします。蔓と蔓の間には、輪の内側に半分の花を五つ置き、中央に向けて開きます。半分の花は、内へ向く丸いふくらみのある花びら一枚と、輪に沿って隣の花の近くまで伸びる長い花びら二枚でできています。 | A small five-petalled arabesque flower stands in the middle of a ring, its first petal upright. A short forked vine with two rolled ends grows from the tip of each petal. Five half flowers stand on the inside of the ring between the vines and open towards the middle. Each has one scalloped petal pointing inwards and two long side petals that run along the ring until they almost meet the next flower. |
+| `maru-ni-karahana-fusen-ryo` source, place | 左頁、二段目、右から一列目「丸ニ唐花ふせんりやう」 | left page, second row, first column from the right: 丸ニ唐花ふせんりやう |
 | `mitsumori-karahana` name | 三つ盛り唐花 (みつもりからはな) | Three clustered arabesque flowers |
 | `mitsumori-karahana` construction | 先に丸いふくらみのある小さな唐花を三角形の頂点に三つ並べ、花びらどうしの間に細いすき間を空けます。上の一つを作図し、下の二か所にも同じ向きで作図します。 | Three small scalloped arabesque flowers stand on the corners of a triangle, with a narrow gap between their petals. The upper flower is laid out in full and drawn upright again at the two places below. |
 | `mitsumori-karahana` source, place | 左頁、一段目、右から二列目「三ッもりから花」 | left page, first row, second column from the right: 三ッもりから花 |
@@ -1158,6 +1164,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hidari-futatsu-choji-tomoe` name | 左二つ丁子巴 (ひだりふたつちょうじともえ) | Left pair of clove commas |
 | `hidari-futatsu-choji-tomoe` construction | 左へ回る二つの巴で円を埋めます。巴の間の白いすき間に、それぞれの頭から丸い丁子の花びらを三枚開きます。 | Two left-turning commas fill the circle. Three rounded clove petals open from each head into the white channel between them. |
 | `hidari-futatsu-choji-tomoe` source, place | 右頁、三段目、右から二列目「左り二ッ丁子巴」 | right page, third row, second column from the right: 左り二ッ丁子巴 |
+| `kumiawase-futatsu-choji` name | 組合せ二つ丁子 (くみあわせふたつちょうじ) | Two joined cloves |
+| `kumiawase-futatsu-choji` construction | 巴の形をした丁子二つを組み合わせて円を埋め、それぞれの尾を相手の頭の後ろへ回します。それぞれの頭から、ふちが波の形の花びらを三枚、相手の上に開きます。 | Two comma-shaped cloves lock together and fill the circle, each tail running round behind the other's head. Three petals with wavy edges open from each head over the other clove. |
+| `kumiawase-futatsu-choji` source, place | 右頁、二段目、右から二列目「組合二ッちやうじ」 | right page, second row, second column from the right: 組合二ッちやうじ |
 | `ken-ni-mitsu-choji` name | 剣に三つ丁子 (けんにみつちょうじ) | Three cloves and swords |
 | `ken-ni-mitsu-choji` construction | 丁子三つと先の広がった剣三本を、小さな節のまわりに交互に置きます。 | Three cloves and three flared blades alternate round a small joint. |
 | `ken-ni-mitsu-choji` source, place | 右頁、一段目、右から三列目「釼ニ三ッ丁子」 | right page, first row, third column from the right: 釼ニ三ッ丁子 |
@@ -1700,6 +1709,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `musubi-kuyo` name | 結び九曜 (むすびくよう) | Knotted kuyo circles |
 | `musubi-kuyo` construction | 半径が外円の半分の細い円の輪郭を七つ描きます。一つは中心に置き、残りの六つは、その輪の上に、真上から六分の一回転ずつ中心を置きます。どの円も中心を通り、いちばん遠い点が外円の上に来ます。輪郭は交わったままにし、どれも糸の太さの帯です。 | Seven equal thin circle outlines, each of radius half the layout radius. One stands on the middle, and six stand with their centres on that one's rim, at sixths of a turn from the top, so every circle passes through the middle and the farthest points stand on the outer circle. The outlines cross freely, each a band of the package's thread weight. |
 | `musubi-kuyo` source, place | 右頁、四段目、右から三列目「結び九よう」（中心で交わる同じ大きさの七つの円の輪郭。寸法を測り、コンパスと定規で描いたもの） | right page, fourth row, third column counted from the right: 結び九よう (seven equal circle outlines crossing at the middle; measured, and drawn with compass and ruler) |
+| `hosokawa-kuyo` name | 細川九曜 (ほそかわくよう) | Hosokawa nine luminaries |
+| `hosokawa-kuyo` construction | 中心に大きな円を一つ置き、そのまわりの円周の上に、真上から八分の一回転ずつ、小さな円を八つ置きます。八つの円は中心の円からも、となり同士からも離れます。中心の円の半径は外円の半径の0.43、小さな円は0.21、その中心は中心から0.79のところにあり、小さな円の外側が外円に届きます。 | A large disc on the middle and eight smaller ones on a circle round it at eighths of a turn from the top, the eight standing clear of the middle disc and of each other. The middle disc's radius is 0.43 of the layout radius, each small disc's 0.21 and their centres 0.79 out, so the small discs' outer edges stand on the outer circle. |
+| `hosokawa-kuyo` source, place | 右頁、三段目、右から三列目「細川九よう」（大きな円と、そのまわりの小さな八つの円。寸法を測り、コンパスと定規で描いたもの） | right page, third row, third column counted from the right: 細川九よう (a large disc with eight small ones round it; measured, and drawn with compass and ruler) |
 | `ichimonji-mitsuboshi` name | 一文字に三つ星 (いちもんじにみつぼし) | One bar over three stars |
 | `ichimonji-mitsuboshi` construction | 筆で書いた「一」の字を上に置き、その下に同じ大きさの円を三つ、品の字に並べます（上に一つ、下に二つ）。一の字は、上が定規の直線、下が大きな弧です。左の端は下の円と同じ大きさの円で、上を斜めの直線で切ります。右の端は少し小さい円で、下に斜めの直線を引きます。上の線は、両端でとがって上がります。 | The character 一 as the brush writes it, over three discs of one size set like the character 品, one above two. The stroke's top is a ruled line and its underside a wide arc; its left end is a circle as large as a disc, cut slantwise above, and its right end a smaller circle with a slanting line under it; the top rises to a point at each end, in a hollow arc. |
 | `ichimonji-mitsuboshi` family | 毛利 (もうり) | Mori (Choshu) |
@@ -1772,6 +1784,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tsurara-yukiwa` name | つらら雪輪 (つららゆきわ) | Icicle snow ring |
 | `tsurara-yukiwa` construction | 丸い中心を太い六角形の帯で囲みます。六つの角からまっすぐな軸を一本ずつ伸ばし、三本に分け、それぞれの先に小さな丸を置きます。枝と丸は6分の1回転ずつ回したところに作ります。 | A broad hexagonal band surrounds a central disc. One straight stem rises from each corner and forks into three branches, each tipped with a small disc. The branches and discs repeat at intervals of a sixth of a turn. |
 | `tsurara-yukiwa` source, place | 左頁、四段目、右から二列目「つららゆきワ」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, second column from the right: つららゆきワ (measured, and drawn with compass and ruler) |
+| `yamakaze-no-yukiwa` name | 山風の雪輪 (やまかぜのゆきわ) | Mountain-wind snow ring |
+| `yamakaze-no-yukiwa` construction | 丸い胴に、幅の広い六つの張り出しを、一つ目を真上に向けてつけます。張り出しの先は三つのとがった歯で、中央の一つを高く、左右に一つずつ置きます。その縁はどれも、先と切れ込みの間を、わずかにへこむ一本の弧で描きます。張り出しと張り出しの間には、胴の中にしずく形を白く抜きます。丸い方を中央へ向け、二本の直線の辺を縁のすぐ内側で一点に合わせます。 | A round body carries six broad lobes, the first upright. Each lobe ends in three pointed teeth, a tall one in the middle and one each side, and every edge of it is one slightly hollow arc between a tip and a notch. Half way between each pair of lobes a teardrop is left white in the body: a round end towards the middle and two ruled sides that meet in a point just inside the rim. |
+| `yamakaze-no-yukiwa` source, place | 左頁、三段目、右から四列目「山風の雪ワ」 | left page, third row, fourth column from the right: 山風の雪ワ |
 | `fuki-no-yukiwa` name | 蕗の雪輪 (ふきのゆきわ) | Butterbur snow ring |
 | `fuki-no-yukiwa` construction | 中心を通る継ぎ目を、6等分の位置に六本引き、それぞれに細い白いすき間を残します。継ぎ目と継ぎ目の間の扇形ごとに、半径24の同じ円を二つ、中心を71離し、扇形の真ん中から左右に13.7度ずつ離して描き、扇形をその円のところまで塗ります。それぞれの継ぎ目の後ろには、半径45の丸い山を、中心を49離して描き、手前の花びらとの間に細い白を残します。中心には半径13.3の円を白く抜きます。 | Rule six seams through the centre at every sixth of the way round, with a narrow white gap along each. In each wedge between two seams strike two equal circles of 24 across the radius, centred 71 out and 13.7 degrees either side of the wedge's middle, and fill the wedge out to them. Strike a round lobe of 45 across the radius behind each seam, centred 49 out, and leave a narrow white between it and the petals in front. Leave a hub of 13.3 across the radius white. |
 | `fuki-no-yukiwa` source, place | 左頁、三段目、右から三列目「ふきの雪ワ」（寸法を測り、コンパスと定規で描いたもの） | left page, row 3, third column from the right: ふきの雪ワ (measured, and drawn with compass and ruler) |
@@ -2146,6 +2161,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chigai-kodo` name | 違い鼓胴 (ちがいこどう) | Crossed drum bodies |
 | `chigai-kodo` construction | 皮を張らない鼓の胴を二つ、斜めに交差させ、右上がりの胴を手前にします。どれも両端に椀形があり、その間に長く少しふくらんだ胴があります。 | Two drum bodies without their heads cross on the diagonals, the one rising to the right in front. Each has a cup at either end and a long, slightly waisted barrel between. |
 | `chigai-kodo` source, place | 右頁、一段目、右から四列目「ちがひつゞみどう」 | right page, first row, fourth column from the right: ちがひつゞみどう |
+| `chigai-tsuzumi` name | 違い鼓 (ちがいつづみ) | Crossed hand drums |
+| `chigai-tsuzumi` construction | 鼓を二つ交差させます。どれも丸い椀二つを胴でつないだ形です。上の二つの椀には皮の縁を見せます。左上からの鼓を手前にし、その胴をもう一方の胴の上に重ね、椀は胴の上に置きます。 | Two hand drums cross, each a pair of rounded bells joined by a barrel. The rims of the two upper heads show across their bells. The drum from the upper left lies in front, its barrel over the other's, and the bells lie over the barrels. |
+| `chigai-tsuzumi` source, place | 右頁、三段目、右から四列目「違ひつゞみ」 | right page, third row, fourth column from the right: 違ひつゞみ |
 | `narabi-kodo` name | 並び鼓胴 (ならびこどう) | Two drum bodies side by side |
 | `narabi-kodo` construction | 皮を張らない鼓の胴を二つ並べて立て、平らな端の角を合わせます。どれも両端に椀形があり、その間のふくらんだ胴とは鋭いくびれでつながります。 | Two drum bodies without their heads stand side by side, the corners of their flat ends meeting. Each has a cup at either end and a waisted barrel between, joined at sharp necks. |
 | `narabi-kodo` source, place | 右頁、二段目、右から四列目「ならびつゞみどう」 | right page, second row, fourth column from the right: ならびつゞみどう |
@@ -2155,6 +2173,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `noshi-cho` name | 熨斗蝶 (のしちょう) | Butterfly of folded paper |
 | `noshi-cho` construction | 紙の帯の曲がった両側を打ち、外側の広い端は斜めに切ります。細い端を結び目に集め、その後ろに紐を巻きます。結び目の下に短い帯を二本出します。 | Strike the curved sides of the paper strips, with an angled cut at the wide ends. Set their narrower ends at the knot and curl the cords behind them. Let two short tails leave the knot below. |
 | `noshi-cho` source, place | 右頁、四段目、右から三列目「のしてふ」 | right page, fourth row, third column from the right: のしてふ |
+| `tabane-noshi` name | 束ね熨斗 (たばねのし) | Bundled noshi |
+| `tabane-noshi` construction | 熨斗の紙を真ん中で縞の結びに束ね、上と下に丸く広げます。どの端も外へふくらむ弧で終わります。左右のいちばん外側は、空いた輪のまわりを巻きます。 | Strips of noshi paper are gathered at the middle by a striped tie and spread out above and below it into a round, each ending in an outward arc. The outermost strips at each side curl round an open loop. |
+| `tabane-noshi` source, place | 右頁、三段目、右から三列目「たば糸のし」 | right page, third row, third column from the right: たば糸のし |
 | `noshi-no-maru` name | 熨斗の丸 (のしのまる) | Noshi strips in a ring |
 | `noshi-no-maru` construction | 五本の熨斗の紙を入れ子の輪に曲げ、それぞれ上で小さな三角に折り返します。下で結びにまとめ、いちばん内側の端は中で扇のように立ち上がります。 | Five strips of noshi paper are bent into nested loops, each folded over at the top in a small triangle. A tie gathers them at the foot, and the ends of the innermost strips fan up inside. |
 | `noshi-no-maru` source, place | 右頁、二段目、右から四列目「のし丸」 | right page, second row, fourth column from the right: のし丸 |
@@ -2264,6 +2285,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chigai-yahazu` name | 違い矢筈 (ちがいやはず) | Crossed arrow nocks |
 | `chigai-yahazu` construction | 幅の広い矢筈を二つ斜めにして交差させ、輪は付けません。右上がりの矢筈を手前に置き、重なりに細い白を残します。 | Two broad, notched pieces cross on diagonals with no ring. The piece that rises to the right passes over the other with a narrow line of white between them. |
 | `chigai-yahazu` source, place | 左頁、三段目、右から三列目「違ひ矢筈」 | left page, third row, third column from the right: 違ひ矢筈 |
+| `chuwa-ni-mitsu-yahazu` name | 中輪に三つ矢筈 (ちゅうわにみつやはず) | Three arrow nocks in a medium ring |
+| `chuwa-ni-mitsu-yahazu` construction | 中輪の中に細い矢筈を三つ、まっすぐに並べます。どれも上に切れ込み、下はとがらせます。左右の辺は下へ行くほど少し狭くなるので、隣の矢筈とは上の角が近づき、下ではすき間が開きます。外側の角は輪から細い白線一本分離します。 | Three slender nocks stand upright side by side inside a medium ring, each notched at the top and pointed at the foot. Their sides narrow a little downwards, so neighbouring prongs almost meet at the top and the gaps open towards the foot. The outer prongs come a narrow white line from the ring. |
+| `chuwa-ni-mitsu-yahazu` source, place | 左頁、四段目、右から三列目「中三ッ矢はづ」 | left page, fourth row, third column from the right: 中三ッ矢はづ |
 | `mitsu-ya-chigai` name | 三つ矢違い (みつやちがい) | Three crossed arrows |
 | `mitsu-ya-chigai` construction | 三本の矢を等しい角度で交差させ、矢尻の一つを真上に向けます。葉形の矢尻に白い穴を入れ、矢尻と矢羽を交互に置きます。 | Three whole arrows cross on equally spaced axes, with the upper arrowhead directly above the crossing. Each leaf-shaped head has a white eye, and the feathered ends alternate with the heads. |
 | `mitsu-ya-chigai` source, place | 左頁、二段目、右から二列目「三ッ矢違」 | left page, second row, second column from the right: 三ッ矢違 |

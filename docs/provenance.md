@@ -887,6 +887,30 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 41 guides, 11 shapes, 69 steps.
 
+## Arabesque flower seen from the side · 横見唐花 (`yokomi-karahana`)
+
+Three petals open like a fan above a calyx. The upright petal rises to a tall tip between a low left shoulder and a round right one, with a lens-shaped stamen. The left petal lies behind it and the right petal before it. Each has a long belly that rises to an outer point, a dip in its top edge and a short vein from its root. One pointed sepal stands before the upright petal. The stalk narrows below the calyx, bends to the right in round curves and ends in a heel and a small toe. Every edge is one arc between two corners of the print.
+
+がくの上に、花びら三枚を扇のように開きます。中央の立った花びらは、低い左肩と丸い右肩の間に高い先を立て、レンズ形のしべを入れます。左の花びらはその後ろ、右の花びらは手前に重ねます。どちらも長い腹を外側のとがった角まで上げ、上の縁に切れ込みを一つ入れ、付け根から短い筋を入れます。立った花びらの手前に、とがったがくを一枚置きます。茎はがくの下で細くなり、丸い曲線で右へ曲がって、かかとと小さなつま先で終わります。どの縁も、版の角と角の間を一本の弧で描きます。
+
+Measured: Frame 18, in the page's units from its middle: the upright petal's tip stands about (-4, 81), its left shoulder about (-33, 57) and its right bump about (18, 60), with the notch between at (8, 52). The left petal's outer point is about (-91, 39) and the right petal's about (83, 46); the dips in their tops are about (-62, 33) and (63, 41). The sepal's point is about (-2, 11). The stalk is about 66 wide at the calyx, bends about 40 below the middle and ends in a heel about (24, -73) and a toe about (45, -66). The two side petals are drawn as the print has them, not as a mirrored pair, and the print's blot in the left petal is left out.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, second row, third column from the right: よこ見から花 (左頁、二段目、右から三列目「よこ見から花」); public domain (保護期間満了); read 2026-11-28.
+
+42 guides, 4 shapes, 73 steps.
+
+## Arabesque flower with a floating figured border in a circle · 丸に唐花浮線綾 (`maru-ni-karahana-fusen-ryo`)
+
+A small five-petalled arabesque flower stands in the middle of a ring, its first petal upright. A short forked vine with two rolled ends grows from the tip of each petal. Five half flowers stand on the inside of the ring between the vines and open towards the middle. Each has one scalloped petal pointing inwards and two long side petals that run along the ring until they almost meet the next flower.
+
+輪の中央に、五枚の花びらの小さな唐花を、一枚目を真上に向けて置きます。各花びらの先から、先が二つに分かれて巻く短い蔓を伸ばします。蔓と蔓の間には、輪の内側に半分の花を五つ置き、中央に向けて開きます。半分の花は、内へ向く丸いふくらみのある花びら一枚と、輪に沿って隣の花の近くまで伸びる長い花びら二枚でできています。
+
+Measured: Frame 18: the ring is about 6 percent of the outer diameter and is drawn at that width, 11.5 on the layout circle's 192, with a narrow paper line between it and the flowers. With the room inside the ring as 100, the central flower reaches about 42 and its heart about 7. The vines run from the petal tips to about 68 and spread about 15 either side. The five rim flowers stand 36 degrees off upright and 72 apart. Their inward petal reaches about 41 from the rim, and their side petals taper along the rim to meet the next flower about 63 away.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, second row, first column from the right: 丸ニ唐花ふせんりやう (左頁、二段目、右から一列目「丸ニ唐花ふせんりやう」); public domain (保護期間満了); read 2026-11-28.
+
+75 guides, 12 shapes, 109 steps.
+
 ## Three clustered arabesque flowers · 三つ盛り唐花 (`mitsumori-karahana`)
 
 Three small scalloped arabesque flowers stand on the corners of a triangle, with a narrow gap between their petals. The upper flower is laid out in full and drawn upright again at the two places below.
@@ -2590,6 +2614,18 @@ Measured: The outer circle, the two heads, the tail edges and the petal sizes ar
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, right page, third row, second column from the right: 左り二ッ丁子巴 (右頁、三段目、右から二列目「左り二ッ丁子巴」); public domain (保護期間満了); read 2026-11-28.
 
 22 guides, 7 shapes, 36 steps.
+
+## Two joined cloves · 組合せ二つ丁子 (`kumiawase-futatsu-choji`)
+
+Two comma-shaped cloves lock together and fill the circle, each tail running round behind the other's head. Three petals with wavy edges open from each head over the other clove.
+
+巴の形をした丁子二つを組み合わせて円を埋め、それぞれの尾を相手の頭の後ろへ回します。それぞれの頭から、ふちが波の形の花びらを三枚、相手の上に開きます。
+
+Measured: The outer circle, the two heads, the tail edges and the size and place of the six petals are measured from the cell. The cell's lines between the cloves and around the petals are white gaps in ours, and the two halves are an exact half turn of each other.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, right page, second row, second column from the right: 組合二ッちやうじ (右頁、二段目、右から二列目「組合二ッちやうじ」); public domain (保護期間満了); read 2026-11-28.
+
+61 guides, 7 shapes, 85 steps.
 
 ## Three cloves and swords · 剣に三つ丁子 (`ken-ni-mitsu-choji`)
 
@@ -4685,6 +4721,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 5 guides, 7 shapes, 16 steps.
 
+## Hosokawa nine luminaries · 細川九曜 (`hosokawa-kuyo`)
+
+A large disc on the middle and eight smaller ones on a circle round it at eighths of a turn from the top, the eight standing clear of the middle disc and of each other. The middle disc's radius is 0.43 of the layout radius, each small disc's 0.21 and their centres 0.79 out, so the small discs' outer edges stand on the outer circle.
+
+中心に大きな円を一つ置き、そのまわりの円周の上に、真上から八分の一回転ずつ、小さな円を八つ置きます。八つの円は中心の円からも、となり同士からも離れます。中心の円の半径は外円の半径の0.43、小さな円は0.21、その中心は中心から0.79のところにあり、小さな円の外側が外円に届きます。
+
+Measured: In the printed cell the middle disc is about 120 pixels across and the eight small ones about 58 across (read to the middle of the printed line), their centres 110 from the middle (the eight measure 105 to 114), so the figure is about 278 across. Each is drawn as one outline, read as a solid disc. The printed small discs are hand-set a few pixels off their eighths and a few off their size, and the drawing makes them even.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, right page, third row, third column counted from the right: 細川九よう (a large disc with eight small ones round it; measured, and drawn with compass and ruler) (右頁、三段目、右から三列目「細川九よう」（大きな円と、そのまわりの小さな八つの円。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-28.
+
+8 guides, 9 shapes, 19 steps.
+
 ## One bar over three stars · 一文字に三つ星 (`ichimonji-mitsuboshi`)
 
 The character 一 as the brush writes it, over three discs of one size set like the character 品, one above two. The stroke's top is a ruled line and its underside a wide arc; its left end is a circle as large as a disc, cut slantwise above, and its right end a smaller circle with a slanting line under it; the top rises to a point at each end, in a hollow arc.
@@ -4966,6 +5014,18 @@ Measured: The outer hexagon in the print reaches about 94 pixels from the middle
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, left page, row 4, second column from the right: つららゆきワ (measured, and drawn with compass and ruler) (左頁、四段目、右から二列目「つららゆきワ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
 25 guides, 8 shapes, 39 steps.
+
+## Mountain-wind snow ring · 山風の雪輪 (`yamakaze-no-yukiwa`)
+
+A round body carries six broad lobes, the first upright. Each lobe ends in three pointed teeth, a tall one in the middle and one each side, and every edge of it is one slightly hollow arc between a tip and a notch. Half way between each pair of lobes a teardrop is left white in the body: a round end towards the middle and two ruled sides that meet in a point just inside the rim.
+
+丸い胴に、幅の広い六つの張り出しを、一つ目を真上に向けてつけます。張り出しの先は三つのとがった歯で、中央の一つを高く、左右に一つずつ置きます。その縁はどれも、先と切れ込みの間を、わずかにへこむ一本の弧で描きます。張り出しと張り出しの間には、胴の中にしずく形を白く抜きます。丸い方を中央へ向け、二本の直線の辺を縁のすぐ内側で一点に合わせます。
+
+Measured: Frame 41, in a reach of 96: the valleys between the lobes stand about 65 out. The middle tooth of a lobe reaches 96 and its side teeth about 89, about 17 degrees either side, with the notches between about 82 out. The teardrops' round ends are about 14 across, centred about 42 out, and their points reach about 68, where they touch the outline; ours stop at 61 so that the opening stays a hole. The print has six lobes and six teardrops but is not regular: its teardrops stand about 22, 90 and 150 degrees either side of upright and its top and bottom lobes are narrower. Ours is regular, a sixth of a turn apart.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, left page, third row, fourth column from the right: 山風の雪ワ (左頁、三段目、右から四列目「山風の雪ワ」); public domain (保護期間満了); read 2026-11-28.
+
+56 guides, 1 shapes, 66 steps.
 
 ## Butterbur snow ring · 蕗の雪輪 (`fuki-no-yukiwa`)
 
@@ -6459,6 +6519,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 11 guides, 2 shapes, 19 steps.
 
+## Crossed hand drums · 違い鼓 (`chigai-tsuzumi`)
+
+Two hand drums cross, each a pair of rounded bells joined by a barrel. The rims of the two upper heads show across their bells. The drum from the upper left lies in front, its barrel over the other's, and the bells lie over the barrels.
+
+鼓を二つ交差させます。どれも丸い椀二つを胴でつないだ形です。上の二つの椀には皮の縁を見せます。左上からの鼓を手前にし、その胴をもう一方の胴の上に重ね、椀は胴の上に置きます。
+
+Measured: The book's crest, in its pixels from the middle, mirrored about the upright (its two halves agree to about 6). Each upper bell is three arcs through its corners 140 up and 63 out, 55 up and 138 out, and 21.5 up and 53 out, and through 105 up and 128 out, 25 up and 98 out, and 77.5 up and 33 out between them; the rim of its head is an arc from the outer corner through 87.5 up and 83 out to the top. Each lower bell is three arcs through its corners 60 down and 138 out, 52.5 down and 25.5 out, and 140 down and 58 out. The barrel is a band 57.6 wide with round ends, 74.4 between their centres, about a point 5 to the side and 12 below the middle, 39.8 degrees from level. The book's lower bells come to a sharper point at the foot than these arcs give.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, right page, third row, fourth column from the right: 違ひつゞみ (右頁、三段目、右から四列目「違ひつゞみ」); public domain (保護期間満了); read 2026-11-28.
+
+24 guides, 6 shapes, 39 steps.
+
 ## Two drum bodies side by side · 並び鼓胴 (`narabi-kodo`)
 
 Two drum bodies without their heads stand side by side, the corners of their flat ends meeting. Each has a cup at either end and a waisted barrel between, joined at sharp necks.
@@ -6494,6 +6566,18 @@ Measured: The cell is about 291 pixels wide and 285 high. The two tallest strips
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, right page, fourth row, third column from the right: のしてふ (右頁、四段目、右から三列目「のしてふ」); public domain (保護期間満了); read 2026-11-27.
 
 54 guides, 4 shapes, 71 steps.
+
+## Bundled noshi · 束ね熨斗 (`tabane-noshi`)
+
+Strips of noshi paper are gathered at the middle by a striped tie and spread out above and below it into a round, each ending in an outward arc. The outermost strips at each side curl round an open loop.
+
+熨斗の紙を真ん中で縞の結びに束ね、上と下に丸く広げます。どの端も外へふくらむ弧で終わります。左右のいちばん外側は、空いた輪のまわりを巻きます。
+
+Measured: The book's crest, in its pixels from the middle of its tie. Its four quarters differ by up to 13 (the lower half reaches 157 below the tie, the upper 144 above it), so each point is the average of the upper and lower right quarters and the crest is mirrored both ways: the rim's cusps 150.5 up on the upright, then 46 out at 138.6 up, 96 out at 120 up and 124.6 out at 80.8 up, to the loop's tip 147.5 out; the strips' lines leaving the tie 6.8, 21 and 28.2 out; the loop's inner edge from the tie's corner through 95.4 out at 52.2 up. The tie is 70 across and 48 high, with four white lines 9.2 apart.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, right page, third row, third column from the right: たば糸のし (右頁、三段目、右から三列目「たば糸のし」); public domain (保護期間満了); read 2026-11-28.
+
+69 guides, 2 shapes, 87 steps.
 
 ## Noshi strips in a ring · 熨斗の丸 (`noshi-no-maru`)
 
@@ -6932,6 +7016,18 @@ Measured: The book's two nocks, each in its own frame from its point to its pron
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, third row, third column from the right: 違ひ矢筈 (左頁、三段目、右から三列目「違ひ矢筈」); public domain (保護期間満了); read 2026-11-27.
 
 17 guides, 2 shapes, 24 steps.
+
+## Three arrow nocks in a medium ring · 中輪に三つ矢筈 (`chuwa-ni-mitsu-yahazu`)
+
+Three slender nocks stand upright side by side inside a medium ring, each notched at the top and pointed at the foot. Their sides narrow a little downwards, so neighbouring prongs almost meet at the top and the gaps open towards the foot. The outer prongs come a narrow white line from the ring.
+
+中輪の中に細い矢筈を三つ、まっすぐに並べます。どれも上に切れ込み、下はとがらせます。左右の辺は下へ行くほど少し狭くなるので、隣の矢筈とは上の角が近づき、下ではすき間が開きます。外側の角は輪から細い白線一本分離します。
+
+Measured: The book's three nocks averaged, in its pixels: from the point to the prongs' tips 177, the tips 34.2 out, the notch's foot 160.4 up from the point, the corners beside the point 27.6 out and 12.6 up. So the sides lean in 0.040 for each unit down, the notch's lines rise 0.485 and the point's 0.457. The nocks stand 71.7 apart, their group on the ring's centre, and the outer prongs' tips about 132 from the centre against the inner ring's 136. The book draws the ring as two lines 0.1226 of its radius apart, its inner edge 136 from the centre against the outer 155, and the ring here is drawn at that width; the group sits 3.5 below the ring's centre, its outer prongs a white of about 4 inside the ring, as in the cell.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, fourth row, third column from the right: 中三ッ矢はづ (左頁、四段目、右から三列目「中三ッ矢はづ」); public domain (保護期間満了); read 2026-11-27.
+
+24 guides, 4 shapes, 37 steps.
 
 ## Three crossed arrows · 三つ矢違い (`mitsu-ya-chigai`)
 

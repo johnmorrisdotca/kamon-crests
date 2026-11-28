@@ -325,7 +325,10 @@
       "status": "missing"
     },
     "7-L-1-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mutsu-itomaki"
+      ]
     },
     "7-L-1-3": {
       "status": "missing"
@@ -727,7 +730,10 @@
       "status": "missing"
     },
     "10-R-3-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hosokawa-kuyo"
+      ]
     },
     "10-R-3-4": {
       "status": "missing"
@@ -742,7 +748,10 @@
       ]
     },
     "10-R-4-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "musubi-kuyo"
+      ]
     },
     "10-R-4-4": {
       "status": "missing"
@@ -989,7 +998,10 @@
       ]
     },
     "12-R-2-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kumiawase-futatsu-choji"
+      ]
     },
     "12-R-2-3": {
       "status": "held"
@@ -1007,7 +1019,10 @@
       ]
     },
     "12-R-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hidari-futatsu-choji-tomoe"
+      ]
     },
     "12-R-3-3": {
       "status": "drawn",
@@ -1256,7 +1271,10 @@
       ]
     },
     "13-L-3-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mutsu-kasane-ryugo"
+      ]
     },
     "13-L-4-1": {
       "status": "drawn",
@@ -1481,7 +1499,10 @@
       "status": "missing"
     },
     "15-R-4-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "janome-wa"
+      ]
     },
     "15-R-4-4": {
       "status": "missing"
@@ -1952,7 +1973,10 @@
       ]
     },
     "18-L-2-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-karahana-fusen-ryo"
+      ]
     },
     "18-L-2-2": {
       "status": "drawn",
@@ -1961,7 +1985,10 @@
       ]
     },
     "18-L-2-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "yokomi-karahana"
+      ]
     },
     "18-L-2-4": {
       "status": "missing"
@@ -2204,7 +2231,10 @@
       ]
     },
     "20-R-2-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "ken-yotsume"
+      ]
     },
     "20-R-2-3": {
       "status": "drawn",
@@ -2478,7 +2508,10 @@
       "status": "missing"
     },
     "22-R-1-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "chigai-kodo"
+      ]
     },
     "22-R-2-1": {
       "status": "drawn",
@@ -2496,7 +2529,10 @@
       "status": "missing"
     },
     "22-R-2-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "narabi-kodo"
+      ]
     },
     "22-R-3-1": {
       "status": "missing"
@@ -2511,7 +2547,10 @@
       ]
     },
     "22-R-3-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "chigai-tsuzumi"
+      ]
     },
     "22-R-4-1": {
       "status": "drawn",
@@ -3048,7 +3087,10 @@
       ]
     },
     "26-R-2-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "noshi-no-maru"
+      ]
     },
     "26-R-3-1": {
       "status": "drawn",
@@ -3060,7 +3102,10 @@
       "status": "held"
     },
     "26-R-3-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "tabane-noshi"
+      ]
     },
     "26-R-3-4": {
       "status": "missing"
@@ -3488,7 +3533,10 @@
       ]
     },
     "29-R-1-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "yama-no-ji-bishi"
+      ]
     },
     "29-R-1-4": {
       "status": "missing"
@@ -3626,7 +3674,10 @@
       ]
     },
     "29-L-4-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "chuwa-ni-mitsu-yahazu"
+      ]
     },
     "29-L-4-4": {
       "status": "missing"
@@ -5440,7 +5491,10 @@
       ]
     },
     "41-L-3-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "yamakaze-no-yukiwa"
+      ]
     },
     "41-L-4-1": {
       "status": "drawn",
@@ -5810,10 +5864,16 @@
       ]
     },
     "44-L-1-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kan-mokko"
+      ]
     },
     "44-L-1-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsuwari-mokko"
+      ]
     },
     "44-L-1-4": {
       "status": "drawn",
@@ -5988,7 +6048,10 @@
       ]
     },
     "45-L-1-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "oboro-suhama"
+      ]
     },
     "45-L-2-1": {
       "status": "drawn",
@@ -6054,8 +6117,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 717,
-      "missing": 495,
+      "drawn": 738,
+      "missing": 474,
       "held": 84
     },
     "frames": {
@@ -6073,8 +6136,8 @@
       },
       "7": {
         "cells": 32,
-        "drawn": 20,
-        "missing": 6,
+        "drawn": 21,
+        "missing": 5,
         "held": 6
       },
       "8": {
@@ -6091,8 +6154,8 @@
       },
       "10": {
         "cells": 32,
-        "drawn": 14,
-        "missing": 18,
+        "drawn": 16,
+        "missing": 16,
         "held": 0
       },
       "11": {
@@ -6103,14 +6166,14 @@
       },
       "12": {
         "cells": 32,
-        "drawn": 21,
-        "missing": 10,
+        "drawn": 23,
+        "missing": 8,
         "held": 1
       },
       "13": {
         "cells": 32,
-        "drawn": 21,
-        "missing": 10,
+        "drawn": 22,
+        "missing": 9,
         "held": 1
       },
       "14": {
@@ -6121,8 +6184,8 @@
       },
       "15": {
         "cells": 32,
-        "drawn": 18,
-        "missing": 10,
+        "drawn": 19,
+        "missing": 9,
         "held": 4
       },
       "16": {
@@ -6139,8 +6202,8 @@
       },
       "18": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 8,
+        "drawn": 26,
+        "missing": 6,
         "held": 0
       },
       "19": {
@@ -6151,8 +6214,8 @@
       },
       "20": {
         "cells": 32,
-        "drawn": 17,
-        "missing": 15,
+        "drawn": 18,
+        "missing": 14,
         "held": 0
       },
       "21": {
@@ -6163,8 +6226,8 @@
       },
       "22": {
         "cells": 32,
-        "drawn": 13,
-        "missing": 19,
+        "drawn": 16,
+        "missing": 16,
         "held": 0
       },
       "23": {
@@ -6187,8 +6250,8 @@
       },
       "26": {
         "cells": 32,
-        "drawn": 19,
-        "missing": 11,
+        "drawn": 21,
+        "missing": 9,
         "held": 2
       },
       "27": {
@@ -6205,8 +6268,8 @@
       },
       "29": {
         "cells": 32,
-        "drawn": 19,
-        "missing": 9,
+        "drawn": 21,
+        "missing": 7,
         "held": 4
       },
       "30": {
@@ -6277,8 +6340,8 @@
       },
       "41": {
         "cells": 32,
-        "drawn": 14,
-        "missing": 14,
+        "drawn": 15,
+        "missing": 13,
         "held": 4
       },
       "42": {
@@ -6295,14 +6358,14 @@
       },
       "44": {
         "cells": 32,
-        "drawn": 17,
-        "missing": 15,
+        "drawn": 19,
+        "missing": 13,
         "held": 0
       },
       "45": {
         "cells": 32,
-        "drawn": 23,
-        "missing": 8,
+        "drawn": 24,
+        "missing": 7,
         "held": 1
       }
     },
@@ -6333,8 +6396,8 @@
       },
       "7L": {
         "cells": 16,
-        "drawn": 7,
-        "missing": 5,
+        "drawn": 8,
+        "missing": 4,
         "held": 4
       },
       "8R": {
@@ -6363,8 +6426,8 @@
       },
       "10R": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 8,
+        "drawn": 10,
+        "missing": 6,
         "held": 0
       },
       "10L": {
@@ -6387,8 +6450,8 @@
       },
       "12R": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 5,
+        "drawn": 12,
+        "missing": 3,
         "held": 1
       },
       "12L": {
@@ -6405,8 +6468,8 @@
       },
       "13L": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 3,
+        "drawn": 14,
+        "missing": 2,
         "held": 0
       },
       "14R": {
@@ -6423,8 +6486,8 @@
       },
       "15R": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 8,
+        "drawn": 9,
+        "missing": 7,
         "held": 0
       },
       "15L": {
@@ -6465,8 +6528,8 @@
       },
       "18L": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 3,
+        "drawn": 15,
+        "missing": 1,
         "held": 0
       },
       "19R": {
@@ -6483,8 +6546,8 @@
       },
       "20R": {
         "cells": 16,
-        "drawn": 15,
-        "missing": 1,
+        "drawn": 16,
+        "missing": 0,
         "held": 0
       },
       "20L": {
@@ -6507,8 +6570,8 @@
       },
       "22R": {
         "cells": 16,
-        "drawn": 6,
-        "missing": 10,
+        "drawn": 9,
+        "missing": 7,
         "held": 0
       },
       "22L": {
@@ -6555,8 +6618,8 @@
       },
       "26R": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 5,
+        "drawn": 12,
+        "missing": 3,
         "held": 1
       },
       "26L": {
@@ -6591,14 +6654,14 @@
       },
       "29R": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 7,
+        "drawn": 9,
+        "missing": 6,
         "held": 1
       },
       "29L": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 2,
+        "drawn": 12,
+        "missing": 1,
         "held": 3
       },
       "30R": {
@@ -6741,8 +6804,8 @@
       },
       "41L": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 7,
+        "drawn": 9,
+        "missing": 6,
         "held": 1
       },
       "42R": {
@@ -6777,8 +6840,8 @@
       },
       "44L": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 5,
+        "drawn": 13,
+        "missing": 3,
         "held": 0
       },
       "45R": {
@@ -6789,8 +6852,8 @@
       },
       "45L": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 5,
+        "drawn": 12,
+        "missing": 4,
         "held": 0
       }
     }
