@@ -608,6 +608,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 違い鼓 (`chigai-tsuzumi`) was measured from frame 22 of the 1892 crest book (right page, third row, fourth column from the right).
 
 並び鼓胴 (`narabi-kodo`) was measured from frame 22 of the 1892 crest book (right page, second row, fourth column from the right).
+細川九曜 (`hosokawa-kuyo`) was measured from frame 10 of the 1892 crest book (right page, third row, third column from the right).
 
 五つ松皮菱 (`itsutsu-matsukawa-bishi`) was measured from frame 43 of the 1892 crest book (left page, third row, second column from the right).
 違い菱 (`chigai-bishi`) was measured from frame 43 of the 1892 crest book (left page, fourth row, second column from the right).
