@@ -46,6 +46,7 @@ All notable changes to this project are written here. The format follows
 - **水に葵 (Hollyhock in running water).** Three veined hollyhock leaves stand on the upper bank of a stream. Two ribbons make the same round turns beneath them. Measured from frame 36 of the 1892 crest book.
 - **亀井笹 (Kamei bamboo grass).** Two sparrows perch on a forked bamboo trunk. A sprig with five leaf pairs rises between them within two fine rings. Measured from frame 38 of the 1892 crest book.
 - **丸に唐花浮線綾 (`maru-ni-karahana-fusen-ryo`).** A small arabesque flower in a ring sends a forked vine from each petal tip, between five half flowers that stand on the inside of the ring. Measured from frame 18 of the 1892 crest book. The forked vine is a new part of the parts library (`vine-fork`).
+- **横見唐花 (`yokomi-karahana`).** An arabesque flower seen from the side: three petals open above a pointed sepal and a bent stalk. Measured from frame 18 of the 1892 crest book.
 - **葉敷き菊 (Chrysanthemum on leaves).** Six narrow leaves rise inside a thin ring. A straight stalk supports twenty-four petals that cover the upper rim. Measured from frame 39 of the 1892 crest book.
 - **五つ松皮菱 (`itsutsu-matsukawa-bishi`).** Five stepped lozenges meet at the centre as a star, each side stepping in once, with a white seam and a white arrow cut from the centre to every inner corner. Measured from frame 43 of the 1892 crest book.
 
