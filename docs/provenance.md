@@ -2961,6 +2961,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 15 guides, 3 shapes, 26 steps.
 
+## Six gourds · 六つ瓢箪 (`mutsu-hyotan`)
+
+Six gourds turn about the centre like a pinwheel, a sixth of a turn apart. Each is a round bulb narrowing to the middle, and every two side by side share the curved line between them.
+
+瓢箪を六つ、六分の一回りずつずらして、風車のように真ん中のまわりに回します。どれも丸いふくらみが真ん中へ細くなり、となり合う二つは間の曲線を分け合います。
+
+Measured: The book's cell, in its pixels from the centre: each line between two gourds from the centre through 61.7 across at 48.3 up to 92.9 across at 67.1 up; each bulb round through 149.2 and 123.3 up at 45 and 97 across, reaching about 158 from the centre.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, right page, first row, fourth column from the right: 六ッ瓢箪 (右頁、一段目、右から四列目「六ッ瓢箪」); public domain (保護期間満了); read 2026-11-28.
+
+7 guides, 6 shapes, 17 steps.
+
 ## Gourd in a circle · 丸に瓢箪 (`maru-ni-hyotan`)
 
 One upright bottle gourd sits nearly the full height inside the ring.

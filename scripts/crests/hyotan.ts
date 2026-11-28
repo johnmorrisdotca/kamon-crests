@@ -1,5 +1,6 @@
 import { itsutsuHyotanBuild, maruNiHyotanBuild, mitsuChigaiHyotanBuild } from "./drawn/hyotan.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
+import { mutsuHyotanBuild } from "./drawn/mutsu-hyotan.ts";
 import { defineCrest } from "./util.ts";
 
 export const itsutsuHyotan = defineCrest({
@@ -51,4 +52,22 @@ export const mitsuChigaiHyotan = defineCrest({
   build(c) {
     mitsuChigaiHyotanBuild(c);
   },
+});
+
+export const mutsuHyotan = defineCrest({
+  id: "mutsu-hyotan",
+  name: { en: "Six gourds", ja: "六つ瓢箪" },
+  reading: "むつひょうたん",
+  romaji: "mutsu hyōtan",
+  frame: "none",
+  motifs: [{ motif: "bottle-gourd", count: 6, arrangement: "radial" }],
+  families: [],
+  aliases: ["六ッ瓢箪"],
+  construction: {
+    en: "Six gourds turn about the centre like a pinwheel, a sixth of a turn apart. Each is a round bulb narrowing to the middle, and every two side by side share the curved line between them.",
+    ja: "瓢箪を六つ、六分の一回りずつずらして、風車のように真ん中のまわりに回します。どれも丸いふくらみが真ん中へ細くなり、となり合う二つは間の曲線を分け合います。",
+  },
+  measured: "The book's cell, in its pixels from the centre: each line between two gourds from the centre through 61.7 across at 48.3 up to 92.9 across at 67.1 up; each bulb round through 149.2 and 123.3 up at 45 and 97 across, reaching about 158 from the centre.",
+  source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, first row, fourth column from the right: 六ッ瓢箪", ja: "右頁、一段目、右から四列目「六ッ瓢箪」" }, read: "2026-11-28", measured: true },
+  build: mutsuHyotanBuild,
 });
