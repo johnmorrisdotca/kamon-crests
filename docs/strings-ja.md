@@ -1230,6 +1230,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-hyotan` name | 丸に瓢箪 (まるにひょうたん) | Gourd in a circle |
 | `maru-ni-hyotan` construction | 輪の内側のほぼいっぱいの高さに、瓢箪を一つ立てて収めます。 | One upright bottle gourd sits nearly the full height inside the ring. |
 | `maru-ni-hyotan` source, place | 右頁、四段目、右から三列目「丸にひようたん」 | right page, fourth row, third column from the right: 丸にひようたん |
+| `musubi-hyotan` name | 結び瓢箪 (むすびひょうたん) | Tied gourds |
+| `musubi-hyotan` construction | 瓢箪を二つ背中合わせに立て、細い上の端を真ん中の上で帯のようにつなぎます。どちらも上と下のふくらみで外へ張り出し、内側はくぼんで、二つのくぼみは下の端で近づきます。 | Two gourds stand back to back, their narrow tops joined in a band over the middle. Each bulges out at its upper and lower rounds and is hollowed on its inner side, the two hollows nearly meeting at the foot. |
+| `musubi-hyotan` source, place | 右頁、三段目、右から三列目「むすびひようたん」 | right page, third row, third column from the right: むすびひようたん |
 | `sagari-fuji` name | 下がり藤 (さがりふじ) | Hanging wisteria |
 | `sagari-fuji` construction | 上に三枚の葉と結び目を置きます。左右反転した二つの花房が円に沿って垂れ、白い花軸の両側に並ぶ小花の列が、先へ向かって細くなります。 | Three leaves and their knot stand at the top. Two mirrored clusters hang around a circle, with tapered rows of florets on each side of the white stem. |
 | `sagari-fuji` source, place | 右頁、四段目、右から二列目「下り藤」 | right page, fourth row, second column counted from the right: 下り藤 |
