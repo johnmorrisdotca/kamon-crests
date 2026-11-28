@@ -3,6 +3,7 @@ import { hanagasaYonezawaBuild } from "./drawn/kasa.ts";
 import { maruNiKasaBuild } from "./drawn/maru-ni-kasa.ts";
 import { mitsuKasaNoMaruBuild } from "./drawn/mitsu-kasa-no-maru.ts";
 import { defineCrest } from "./util.ts";
+import { yagyuGasaBuild } from "./drawn/yagyu-gasa.ts";
 
 export const hanagasaYonezawa = defineCrest({
   id: "hanagasa-yonezawa",
@@ -56,4 +57,22 @@ export const mitsuKasaNoMaru = defineCrest({
   measured: "The book's round, in its pixels from the centre: its outside 153 out, the brims' tips on it 60 degrees either side of each hat's middle; each brim's front edge bowing to 100 out and the hollow's lower edge to 44.5; each crown a disc of about 23 standing on the round at 148 out; two cords in each hollow, from 92 to 60 to 103 and from 103 to 51 to 95. The book's three hats are about 4 degrees off a third of a turn apart and are drawn evenly here; its cords are double lines, drawn here as single ones.",
   source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "left page, second row, first column from the right: 三ッかさの丸", ja: "左頁、二段目、右から一列目「三ッかさの丸」" }, read: "2026-11-28", measured: true },
   build: mitsuKasaNoMaruBuild,
+});
+
+export const yagyuGasa = defineCrest({
+  id: "yagyu-gasa",
+  name: { en: "Yagyū hats", ja: "柳生笠" },
+  reading: "やぎゅうがさ",
+  romaji: "yagyū gasa",
+  frame: "none",
+  motifs: [{ motif: "conical-hat", count: 2, arrangement: "rows" }],
+  families: [],
+  aliases: ["柳生笠"],
+  construction: {
+    en: "Two broad hats, the right one in front of the left. Each is a crescent of brim under a flat-topped crown with a rim and three pleats; under the brim's front edge the hollow of the hat shows open, with cords looped in it, and ties hang from it.",
+    ja: "広い笠を二つ、右の笠を左の笠の手前に重ねます。どちらも上の平らな頂にふちと三本の折り目があり、その下に三日月形のつばがあります。つばの前の縁の下に笠の裏の内側が開いて見え、中に紐が輪になってかかり、紐が下がります。",
+  },
+  measured: "The book's hats, in its pixels from the foot of the front hat's crown: the brim's tips 99 to either side and 73 down, its top through 57.5 out and 21.5 down; the crown's foot 24 out, its rim's corners 25 out and 22 up, its top face bowing to 31 and the rim's front edge to 13.7, with pleats 15 left, 2 left and 11 right; the brim's front edge through 45 down; the hollow from 76 to either side at 60 down, its lower edge bowing to 86; two cords looped in it, down to 82; the ties 7 wide, to about 117 down. The back hat stands 106.5 to the left and 7 up, its brim reaching 116 to its left, one cord in its hollow and its one tie hanging down to the left. The book's many cord lines are drawn as two loops in the front hat and one in the back.",
+  source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "right page, second row, fourth column from the right: 柳生笠", ja: "右頁、二段目、右から四列目「柳生笠」" }, read: "2026-11-28", measured: true },
+  build: yagyuGasaBuild,
 });
