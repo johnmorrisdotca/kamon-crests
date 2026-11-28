@@ -464,6 +464,27 @@ export const kakuTakaraMusubi = defineCrest({
   build: kakuTakaraMusubiBuild,
 });
 
+export const itowaNiTakaraMusubi = defineCrest({
+  id: "itowa-ni-takara-musubi",
+  name: { en: "Angular treasure knot in a thread ring", ja: "糸輪に宝結び" },
+  reading: "いとわにたからむすび",
+  romaji: "itowa ni takara musubi",
+  frame: "ring-thread",
+  motifs: [{ motif: "knot", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["糸ワニ宝結び", "糸に宝結び"],
+  construction: {
+    en: "A thread ring encloses the six mitred returns and nine alternating crossings of the angular treasure knot. The paper gaps keep their width inside the ring.",
+    ja: "角宝結びの六つの折り返しと九つの交差を糸輪で囲みます。輪の中でも、交差の白いすき間は同じ幅です。",
+  },
+  measured: "The printed knot spans about 286 across a ring 312 across. The angular knot from the fourth row is scaled to this reach, with its paper keylines kept at their physical width.",
+  source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "left page, first row, first column from the right: 糸ワニ宝結び", ja: "左頁、一段目、右から一列目「糸ワニ宝結び」" }, read: "2026-11-28", measured: true },
+  build(c) {
+    c.ring("ring-thread");
+    kakuTakaraMusubiBuild(c, .96);
+  },
+});
+
 export const maruNiTakaraMusubi = defineCrest({
   id: "maru-ni-takara-musubi",
   name: { en: "Rounded treasure knot in a circle", ja: "丸に宝結び" },

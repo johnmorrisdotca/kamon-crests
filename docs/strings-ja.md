@@ -2089,6 +2089,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-takara-musubi` name | 丸に宝結び (まるにたからむすび) | Rounded treasure knot in a circle |
 | `maru-ni-takara-musubi` construction | 六つの曲がりと六本の直線で結び目を作り、輪で囲みます。左右の輪を上下の輪より広くします。 | Six rounded turns and six straight runs form a knot inside a ring. The loops on either side are wider than the upper and lower ones. |
 | `maru-ni-takara-musubi` source, place | 左頁、二段目、右から一列目「丸に宝むすび」 | left page, second row, first column from the right: 丸に宝むすび |
+| `itowa-ni-takara-musubi` name | 糸輪に宝結び (いとわにたからむすび) | Angular treasure knot in a thread ring |
+| `itowa-ni-takara-musubi` construction | 角宝結びの六つの折り返しと九つの交差を糸輪で囲みます。輪の中でも、交差の白いすき間は同じ幅です。 | A thread ring encloses the six mitred returns and nine alternating crossings of the angular treasure knot. The paper gaps keep their width inside the ring. |
+| `itowa-ni-takara-musubi` source, place | 左頁、一段目、右から一列目「糸ワニ宝結び」 | left page, first row, first column from the right: 糸ワニ宝結び |
 | `mitsu-chigiri` name | 三つ千切 (みつちぎり) | Three joined weaving beams |
 | `mitsu-chigiri` construction | 傾けた四角い頭を三つ組み合わせます。継ぎ目に小さな直角の切り込みを残し、三つの形を見せます。 | Three slanting square heads fit together. Small right-angled cuts at the joins keep the three forms readable. |
 | `mitsu-chigiri` source, place | 左頁、三段目、右から一列目「三ッ千切」 | left page, third row, first column from the right: 三ッ千切 |
