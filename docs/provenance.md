@@ -3181,6 +3181,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 86 guides, 9 shapes, 123 steps.
 
+## Mistletoe · 寄生木 (`hoya`)
+
+A round rosette of two rows of nine petals about an open middle, one petal of each row upright. Each inner petal ends in one bulging arc and has three radial veins left white. Each outer petal starts a line's width outside that arc, has five radial veins left white, and ends in six shallow scallops, so the rim is frilled. A narrow paper line parts each petal from the next.
+
+開いた中心のまわりに、花びらを九枚ずつ二段に並べた丸い形です。どちらの段も一枚を真上に向けます。内側の花びらは先を一本のふくらんだ弧で閉じ、白い筋を三本、放射状に残します。外側の花びらはその弧の線一本ぶん外から始まり、白い筋を五本残し、先を浅い弧六つで閉じて、縁を波形にします。となりの花びらとの間に細い白い線を残します。
+
+Measured: Frame 10, in hundredths of a reach of about 152 pixels: the open middle is about 14 out, the inner row ends about 42 to 46 out and the wavy rim stands about 94 to 97 out. The cell's outer row has nine petals drawn by hand: five on the right about 45 degrees wide and four on the left about 26 to 36 degrees wide, their edges a little off the radius. Here the nine are alike, 40 degrees each, with radial edges, and the inner row follows them. The cell's six or seven veins a petal are five here and three in the inner row. The cell's outlines are white gaps here.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, right page, third row, fourth column from the right: ほや (右頁、三段目、右から四列目「ほや」); public domain (保護期間満了); read 2026-11-29.
+
+42 guides, 18 shapes, 52 steps.
+
 ## Three vining makuwa melons · 三つ蔓真桑 (`mitsu-tsuru-makuwa`)
 
 Strike arcs for three fruits and leave four curved stripes on each one. Rule a stem between each pair and give it two curled ends. Leave a small white opening at the hub.

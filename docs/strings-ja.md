@@ -104,6 +104,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `holly` about | 葉の縁にとげがある柊の葉です。柊は、とげが悪いものを寄せつけないとされ、門のそばに植える木です。 | The spiny leaf of the holly osmanthus, a tree planted at the gate because its spines are said to keep evil out. |
 | term `clove` | 丁子 (ちょうじ) | Clove |
 | term `clove` about | 丁子の木の花のつぼみを干した香料です。遠い国から届く貴重な品で、宝物の一つに数えられました。 | The dried flower bud of the clove tree, a spice once brought from far away and counted among the treasures. |
+| term `mistletoe` | 寄生木 (ほや) | Mistletoe |
+| term `mistletoe` about | ほかの木の枝に生える植物です。上から見た形で、縁が波形の葉を丸く重ねて描きます。 | A plant that grows on the branches of other trees, drawn from above as a round rosette of frilled leaves. |
 | term `orchid` | 蘭 (らん) | Orchid |
 | term `orchid` about | 付け根から細長く曲がる葉を広げて描くことのある花です。 | A flowering plant often drawn with long, curved leaves spreading at the foot. |
 | term `paper-mulberry` | 梶の葉 (かじのは) | Paper-mulberry leaf |
@@ -384,6 +386,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `hyotan` | 瓢箪 (ひょうたん) | Gourd |
 | family `fuji` | 藤 (ふじ) | Wisteria |
 | family `botan` | 牡丹 (ぼたん) | Peony |
+| family `hoya` | 寄生木 (ほや) | Mistletoe |
 | family `makuwa` | 真桑 (まくわ) | Makuwa melon |
 | family `matsu` | 松 (まつ) | Pine |
 | family `myoga` | 茗荷 (みょうが) | Myoga ginger |
@@ -1317,6 +1320,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `ura-botan` name | 裏牡丹 (うらぼたん) | Back-view peony |
 | `ura-botan` construction | とがったがくのまわりに、幅の広い裂片を四枚並べます。各裂片には細い弧の筋が扇のように広がり、間から外側の小さな裂片がのぞきます。がくの茎には弧を描く白い切れ込みを入れます。 | Four broad lobes turn round a pointed calyx. Fine arcing veins fan out along each lobe, and small outer lobes show through the gaps. A curved white cut marks the calyx stalk. |
 | `ura-botan` source, place | 左頁、三段目、右から二列目「うらぼたん」 | left page, third row, second column from the right: うらぼたん |
+| `hoya` name | 寄生木 (ほや) | Mistletoe |
+| `hoya` construction | 開いた中心のまわりに、花びらを九枚ずつ二段に並べた丸い形です。どちらの段も一枚を真上に向けます。内側の花びらは先を一本のふくらんだ弧で閉じ、白い筋を三本、放射状に残します。外側の花びらはその弧の線一本ぶん外から始まり、白い筋を五本残し、先を浅い弧六つで閉じて、縁を波形にします。となりの花びらとの間に細い白い線を残します。 | A round rosette of two rows of nine petals about an open middle, one petal of each row upright. Each inner petal ends in one bulging arc and has three radial veins left white. Each outer petal starts a line's width outside that arc, has five radial veins left white, and ends in six shallow scallops, so the rim is frilled. A narrow paper line parts each petal from the next. |
+| `hoya` source, place | 右頁、三段目、右から四列目「ほや」 | right page, third row, fourth column from the right: ほや |
 | `mitsu-tsuru-makuwa` name | 三つ蔓真桑 (みつつるまくわ) | Three vining makuwa melons |
 | `mitsu-tsuru-makuwa` construction | 三つの実を弧で作り、それぞれ四本の曲がった筋を白く残します。実の間に蔓を引いて先を二つに巻き、中央の小さな円を白く残します。 | Strike arcs for three fruits and leave four curved stripes on each one. Rule a stem between each pair and give it two curled ends. Leave a small white opening at the hub. |
 | `mitsu-tsuru-makuwa` source, place | 右頁、三段目、右から四列目「三ッつるまくワ」（寸法を測り、コンパスと定規で描いたもの） | right page, row 3, fourth column from the right: 三ッつるまくワ (measured, and drawn with compass and ruler) |
