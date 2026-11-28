@@ -40,8 +40,8 @@ export function chigaiChojiBuild(c: Builder, k = 1): void {
   ];
   const front = [bud, ...crown];
   const rear = carve(front.map((loop) => loop.map(mirrored)), [bud, ...clearance]);
-  c.fill(clove, toPath(rear, { k, at: [-2, -2] }), "evenodd");
-  c.fill(clove, toPath(front, { k, at: [-2, -2] }), "evenodd");
+  c.fill(clove, toPath(rear, { k }), "evenodd");
+  c.fill(clove, toPath(front, { k }), "evenodd");
 }
 
 export function chojiBishiBuild(c: Builder): void {

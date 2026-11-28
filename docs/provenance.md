@@ -2505,7 +2505,7 @@ Measured: The book cell sets the bend and reach of the pointed bases and the thr
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, right page, third row, first column from the right: ちがひ丁子 (右頁、三段目、右から一列目「ちがひ丁子」); public domain (保護期間満了); read 2026-11-27.
 
-37 guides, 2 shapes, 55 steps.
+20 guides, 2 shapes, 37 steps.
 
 ## Crossed cloves in a ring · 丸に違い丁子 (`maru-ni-chigai-choji`)
 
@@ -2517,7 +2517,7 @@ Measured: The labelled cell gives the ring and the spacing of the clove pair. Th
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, right page, fourth row, first column from the right: 丸ニちがひ丁子 (右頁、四段目、右から一列目「丸ニちがひ丁子」); public domain (保護期間満了); read 2026-11-27.
 
-38 guides, 3 shapes, 59 steps.
+21 guides, 3 shapes, 41 steps.
 
 ## Clove and vine lozenge · 丁子蔓菱 (`choji-tsuru-bishi`)
 
