@@ -1227,6 +1227,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-chigai-hyotan` name | 三つ違い瓢箪 (みつちがいひょうたん) | Three angled gourds |
 | `mitsu-chigai-hyotan` construction | 幅広の瓢箪を三つ並べ、細い茎を同じ中心へ向けます。 | Three broad bottle gourds turn their narrow stems in toward the same point. |
 | `mitsu-chigai-hyotan` source, place | 右頁、二段目、右から三列目「三ッちがひひようたん」 | right page, second row, third column from the right: 三ッちがひひようたん |
+| `mutsu-hyotan` name | 六つ瓢箪 (むつひょうたん) | Six gourds |
+| `mutsu-hyotan` construction | 瓢箪を六つ、六分の一回りずつずらして、風車のように真ん中のまわりに回します。どれも丸いふくらみが真ん中へ細くなり、となり合う二つは間の曲線を分け合います。 | Six gourds turn about the centre like a pinwheel, a sixth of a turn apart. Each is a round bulb narrowing to the middle, and every two side by side share the curved line between them. |
+| `mutsu-hyotan` source, place | 右頁、一段目、右から四列目「六ッ瓢箪」 | right page, first row, fourth column from the right: 六ッ瓢箪 |
 | `maru-ni-hyotan` name | 丸に瓢箪 (まるにひょうたん) | Gourd in a circle |
 | `maru-ni-hyotan` construction | 輪の内側のほぼいっぱいの高さに、瓢箪を一つ立てて収めます。 | One upright bottle gourd sits nearly the full height inside the ring. |
 | `maru-ni-hyotan` source, place | 右頁、四段目、右から三列目「丸にひようたん」 | right page, fourth row, third column from the right: 丸にひようたん |

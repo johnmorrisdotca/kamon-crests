@@ -5744,7 +5744,10 @@
       ]
     },
     "44-R-1-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mutsu-hyotan"
+      ]
     },
     "44-R-2-1": {
       "status": "drawn",
@@ -6045,8 +6048,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 714,
-      "missing": 498,
+      "drawn": 715,
+      "missing": 497,
       "held": 84
     },
     "frames": {
@@ -6286,8 +6289,8 @@
       },
       "44": {
         "cells": 32,
-        "drawn": 17,
-        "missing": 15,
+        "drawn": 18,
+        "missing": 14,
         "held": 0
       },
       "45": {
@@ -6762,8 +6765,8 @@
       },
       "44R": {
         "cells": 16,
-        "drawn": 6,
-        "missing": 10,
+        "drawn": 7,
+        "missing": 9,
         "held": 0
       },
       "44L": {
