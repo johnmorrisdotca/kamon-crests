@@ -58,6 +58,7 @@ All notable changes to this project are written here. The format follows
 - **違い鼓胴 (`chigai-kodo`).** Two drum bodies cross on the diagonals, the one rising to the right in front. Measured from frame 22 of the 1892 crest book.
 - **違い鼓 (`chigai-tsuzumi`).** Two hand drums cross, each a pair of rounded bells joined by a barrel, the rims of the upper heads showing. Measured from frame 22 of the 1892 crest book.
 - **結び九曜 (`musubi-kuyo`).** Seven equal thin circle outlines, one on the middle and six round it, every circle passing through the middle. Measured from frame 10 of the 1892 crest book.
+- **熨斗の丸 (`noshi-no-maru`).** Five strips of noshi paper bent into nested loops, each folded over at the top, gathered at the foot by a tie. Measured from frame 26 of the 1892 crest book.
 - **葉敷き菊 (Chrysanthemum on leaves).** Six narrow leaves rise inside a thin ring. A straight stalk supports twenty-four petals that cover the upper rim. Measured from frame 39 of the 1892 crest book.
 - **五つ松皮菱 (`itsutsu-matsukawa-bishi`).** Five stepped lozenges meet at the centre as a star, each side stepping in once, with a white seam and a white arrow cut from the centre to every inner corner. Measured from frame 43 of the 1892 crest book.
 
