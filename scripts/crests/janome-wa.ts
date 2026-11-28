@@ -10,7 +10,7 @@ export const janomeWa = defineCrest({
   frame: "none",
   motifs: [{ motif: "plain-ring", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["蛇の目輪"],
+  aliases: [],
   source: { ...SHINSEN_MONCHO, frame: 15, place: { en: "right page, row 4, third column from the right: 蛇の目輪 (measured, and drawn with compass and ruler)", ja: "右頁、四段目、右から三列目「蛇の目輪」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-28", measured: true },
   measured: "A wide ring: two circles about one centre, the black between them. In the printed cell the outer circle is about 147 across the radius and the inner one about 66, so the inner circle is 0.45 of the outer and the ring is 0.55 of the radius across, about 0.27 of the diameter.",
   construction: {
