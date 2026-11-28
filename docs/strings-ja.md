@@ -1119,6 +1119,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `futowa-ni-katamomi-cha-no-mi` name | 太輪に片もみ茶の実 (ふとわにかたもみちゃのみ) | Katamomi tea fruit in a thick ring |
 | `futowa-ni-katamomi-cha-no-mi` construction | 太輪に収めた丸い中心のまわりに、丸いふくらみを六つ置きます。ふくらみ二つの間を長く白く抜き、それぞれに折れた形の短い白い切り込みを二つずつ入れます。 | Six rounded lobes turn around a round centre inside a thick ring. Each pair opens into a long central cut and two shorter folded cuts. |
 | `futowa-ni-katamomi-cha-no-mi` source, place | 左頁、三段目、右から四列目「太ワニ片もみ茶の実」 | left page, third row, fourth column from the right: 太ワニ片もみ茶の実 |
+| `maru-ni-mukai-cha-no-mi` name | 丸に向かい茶の実 (まるにむかいちゃのみ) | Facing tea fruits in a circle |
+| `maru-ni-mukai-cha-no-mi` construction | 輪の中で茶の実を二つ向かい合わせます。実の表には細い弧の筋を三本白く抜き、左右に弧を描く葉を一枚ずつ置きます。 | Two tea fruits face each other inside a ring. Each cup has three narrow arches in white and two leaves that curve out to the sides. |
+| `maru-ni-mukai-cha-no-mi` source, place | 左頁、一段目、右から四列目「丸に向ひ茶のみ」 | left page, first row, fourth column from the right: 丸に向ひ茶のみ |
 | `rokkaku-cha-no-mi` name | 六角茶の実 (ろっかくちゃのみ) | Hexagonal tea fruit |
 | `rokkaku-cha-no-mi` construction | 定規で引いた六角形から、幅広く曲がった葉が三枚内側へ伸びます。葉に白い葉脈を一本ずつ入れ、茎の集まる所に丸い実を三つ置きます。 | Three broad curved leaves sweep in from a ruled hexagon. Each has a white vein, and three round fruits sit where the stems meet. |
 | `rokkaku-cha-no-mi` source, place | 左頁、四段目、右から四列目「六角ちやの実」 | left page, fourth row, fourth column from the right: 六角ちやの実 |

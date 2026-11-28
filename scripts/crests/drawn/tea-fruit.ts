@@ -4,6 +4,7 @@ import {
 } from "../../construct/compass.ts";
 import type { Piece, Placing, Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
+import { PAPER } from "../library/part.ts";
 
 function roundedRun(points: V[], middle: V, bend = 1.45): Piece[] {
   return points.slice(1).map((point, i) => {
@@ -155,6 +156,45 @@ function foldArc(from: V, middle: V, to: V): Piece {
   const centre = lineLine(...bisector(from, middle), ...bisector(middle, to));
   const ccw = (middle[0] - from[0]) * (to[1] - from[1]) > (middle[1] - from[1]) * (to[0] - from[0]);
   return arcTo({ c: centre, r: vdist(centre, from) }, from, to, ccw);
+}
+
+/** One broad tea fruit and two swept leaves, with the whole unit repeated face to face. */
+export function maruNiMukaiChaNoMiBuild(c: Builder): void {
+  c.precision(3);
+  c.ring("ring-medium");
+
+  const point: V = [-75.7, -1.5];
+  const heel: V = [-20.5, -70];
+  const leaf = [foldArc(point, [-59, -41], heel), foldArc(heel, [-44, -27], point)];
+  const stem = polygon([
+    [-7.5, -50], [7.5, -50], [8.5, -67], [21, -70], [20, -73],
+    [-20, -73], [-21, -70], [-8.5, -67],
+  ]);
+
+  const half = [
+    foldArc([0, -54], [23, -49], [35, -30]),
+    foldArc([35, -30], [34, -16], [25, -8]),
+    foldArc([25, -8], [11, -9], [0, -15.5]),
+  ];
+  const shell = [...half, ...reversedRun(half.map(mirrored))];
+  const cuts = [[0, 5.4, -25], [-16.5, 6.3, -26], [16.5, 6.3, -26]].flatMap(([x, radius, crown]) => [
+    thickArc([x, crown], radius, PAPER, 0, Math.PI),
+    thickSeg([x - radius, crown + PAPER / 4], [x - radius, -39], PAPER),
+    thickSeg([x + radius, crown + PAPER / 4], [x + radius, -39], PAPER),
+  ]);
+  const fruit = carve([shell], cuts);
+  const cap = carve([disc([0, -12.5], 10.2)], [shell]);
+
+  for (const turn of [0, 180]) {
+    const place = { k: 1, turn };
+    c.group(() => {
+      paint(c, [leaf], place);
+      paint(c, [leaf.map(mirrored)], place);
+      paint(c, [stem], place);
+      paint(c, cap, place);
+      paint(c, fruit, place);
+    });
+  }
 }
 
 export function futowaNiKatamomiChaNoMiBuild(c: Builder): void {
