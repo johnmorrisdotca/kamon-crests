@@ -35,8 +35,8 @@ const A: V = [-62.5, 7.5];
 const C: V = [0, -105];
 /** The upright head: its sides through 57.5 out at 62.5 up to its end's corners 37.5 out at 92.5 up; its end bowing to 101; its face through 77.5 up; its stub 32 wide to 130 up. */
 const TOP = { side: [-57.5, 62.5] as V, corner: [-37.5, 92.5] as V, end: 101, face: 77.5, stub: [16, 130] as const };
-/** The lower left head: its upper side through (-102.5, -15) to its end's corner (-125, -52.5); its end through (-140, -85) to (-85, -115); its lower side through (-52.5, -120) to C; its face through (-87.5, -62.5). */
-const LOW = { side: [-102.5, -15] as V, c1: [-125, -52.5] as V, end: [-140, -85] as V, c2: [-85, -115] as V, foot: [-52.5, -120] as V, face: [-87.5, -62.5] as V };
+/** The lower left head: its upper side through (-102.5, -15) to its end's corner (-125, -52.5); its end through (-122, -85) to (-85, -115); its lower side through (-52.5, -120) to C; its face through (-87.5, -62.5). */
+const LOW = { side: [-102.5, -15] as V, c1: [-125, -52.5] as V, end: [-122, -85] as V, c2: [-85, -115] as V, foot: [-52.5, -120] as V, face: [-87.5, -62.5] as V };
 const LINE = 2.5;
 
 export const mitsuYokoTsuchiBuild = (c: Builder): void => {
@@ -51,13 +51,18 @@ export const mitsuYokoTsuchiBuild = (c: Builder): void => {
   // The white between the heads: along the upright head's foot, and up the upright between the lower two.
   const parting = [line3(A, O, B, LINE), thickSeg(C, O, LINE)];
   const stubTop: Region = [seg([-TOP.stub[0], TOP.end - 4], [TOP.stub[0], TOP.end - 4]), seg([TOP.stub[0], TOP.end - 4], [TOP.stub[0], TOP.stub[1]]), seg([TOP.stub[0], TOP.stub[1]], [-TOP.stub[0], TOP.stub[1]]), seg([-TOP.stub[0], TOP.stub[1]], [-TOP.stub[0], TOP.end - 4])];
-  // The lower left stub, as printed: a slanting oblong on the end of its head.
-  const lowerStub: Region = [[-140, -87.5], [-115, -80], [-107.5, -105], [-135, -112.5]].map((p, i, all) => seg(p as V, all[(i + 1) % all.length] as V));
+  // The lower left stub, as printed: a slanting oblong standing out from the end of its head, parted from it by a white line.
+  const lowerStub: Region = [[-143.75, -88.75], [-112.5, -80], [-108.75, -101.25], [-137.5, -108.75]].map((p, i, all) => seg(p as V, all[(i + 1) % all.length] as V));
+  const endLine = line3(LOW.c1, LOW.end, LOW.c2, 2 * LINE);
   // The crest's box stands 5 above the meeting point; its farthest corners, the lower stubs', 183 from the box's middle.
   const k = R / 184;
   const placing = { k, at: [0, -5 * k] as V };
   c.guideCircle(C0, R);
-  for (const [region, stub, face] of [[top, stubTop, faces[0]], [lowLeft, lowerStub, faces[1]], [lowRight, flip(lowerStub), faces[2]]] as [Region, Region, Region][]) {
-    c.group(() => c.fill("mallet", toPath(carve([region, stub], [face, ...parting]), placing)));
+  c.group(() => c.fill("mallet", toPath(carve([top, stubTop], [faces[0], ...parting]), placing)));
+  for (const [region, stub, face, end] of [[lowLeft, lowerStub, faces[1], endLine], [lowRight, flip(lowerStub), faces[2], flip(endLine)]] as [Region, Region, Region, Region][]) {
+    c.group(() => {
+      c.fill("mallet", toPath(carve([region], [face, ...parting]), placing));
+      c.fill("mallet", toPath(carve([stub], [region, end]), placing));
+    });
   }
 };
