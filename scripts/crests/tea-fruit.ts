@@ -89,6 +89,24 @@ export const mitsuYaseChaNoMi = defineCrest({
   build: drawn.mitsuYaseTeaFruitBuild,
 });
 
+export const itsutsuChaNoMi = defineCrest({
+  id: "itsutsu-cha-no-mi",
+  name: { en: "Five tea fruits", ja: "五つ茶の実" },
+  reading: "いつつちゃのみ",
+  romaji: "itsutsu cha no mi",
+  frame: "none",
+  motifs: [{ motif: "tea-fruit", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["五ッ茶のみ"],
+  construction: {
+    en: "Five broad tea fruits grow on short stems from a round centre. Five pointed leaves alternate with them, each with a straight vein and a narrow paper line where it meets a fruit.",
+    ja: "丸い中心から短い茎を五本伸ばして、幅の広い茶の実を置きます。実の間に先のとがった葉を一枚ずつ置き、まっすぐな葉脈と実との境に細い白を残します。",
+  },
+  measured: "The labelled cell supplies the round centre, alternating fruit heads and long leaves. The drawing evens the five turns and uses the same paper width beside every leaf.",
+  source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "right page, first row, first column from the right: 五ッ茶のみ", ja: "右頁、一段目、右から一列目「五ッ茶のみ」" }, read: "2026-11-28", measured: true },
+  build: drawn.itsutsuChaNoMiBuild,
+});
+
 export const futowaNiKatamomiChaNoMi = defineCrest({
   id: "futowa-ni-katamomi-cha-no-mi",
   name: { en: "Katamomi tea fruit in a thick ring", ja: "太輪に片もみ茶の実" },

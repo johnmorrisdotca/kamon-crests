@@ -1163,7 +1163,10 @@
       ]
     },
     "13-R-1-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "itsutsu-cha-no-mi"
+      ]
     },
     "13-R-1-2": {
       "status": "drawn",
@@ -6189,8 +6192,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 762,
-      "missing": 450,
+      "drawn": 763,
+      "missing": 449,
       "held": 84
     },
     "frames": {
@@ -6244,8 +6247,8 @@
       },
       "13": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 9,
+        "drawn": 23,
+        "missing": 8,
         "held": 1
       },
       "14": {
@@ -6534,8 +6537,8 @@
       },
       "13R": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 7,
+        "drawn": 9,
+        "missing": 6,
         "held": 1
       },
       "13L": {

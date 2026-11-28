@@ -2387,6 +2387,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 79 guides, 13 shapes, 122 steps.
 
+## Five tea fruits · 五つ茶の実 (`itsutsu-cha-no-mi`)
+
+Five broad tea fruits grow on short stems from a round centre. Five pointed leaves alternate with them, each with a straight vein and a narrow paper line where it meets a fruit.
+
+丸い中心から短い茎を五本伸ばして、幅の広い茶の実を置きます。実の間に先のとがった葉を一枚ずつ置き、まっすぐな葉脈と実との境に細い白を残します。
+
+Measured: The labelled cell supplies the round centre, alternating fruit heads and long leaves. The drawing evens the five turns and uses the same paper width beside every leaf.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, right page, first row, first column from the right: 五ッ茶のみ (右頁、一段目、右から一列目「五ッ茶のみ」); public domain (保護期間満了); read 2026-11-28.
+
+91 guides, 21 shapes, 124 steps.
+
 ## One tea fruit in a thin ring · 糸輪に一つ茶の実 (`itowa-ni-hitotsu-cha-no-mi`)
 
 One upright tea fruit and its two leaves stand in a thread ring. Three cuts arch down the fruit and two long veins run across the leaves.
