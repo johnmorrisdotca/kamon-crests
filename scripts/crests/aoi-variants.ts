@@ -1,3 +1,4 @@
+import { mizuNiAoiBuild } from "./drawn/mizu-ni-aoi.ts";
 import { kenMitsuAoiBuild } from "./drawn/aoi-three-swords.ts";
 import { itowaNiItsutsuUraAoiBuild } from "./drawn/aoi-variants.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
@@ -81,4 +82,25 @@ export const mitsuTsuruAoi = defineCrest({
   measured: "The three branches turn with the intervening leaves. Each has a long bowed reach and an open curl about one leaf’s shoulder wide. The drawing uses the older hollyhock leaf and turns the three vine units equally around the centre.",
   source: { ...SHINSEN_MONCHO, frame: 36, place: { en: "left page, fourth row, second column from the right: 三ッつるあふひ", ja: "左頁、四段目、右から二列目「三ッつるあふひ」" }, read: "2026-11-27", measured: true },
   build: mitsuTsuruAoiBuild,
+});
+
+export const mizuNiAoi = defineCrest({
+  id: "mizu-ni-aoi",
+  name: { en: "Hollyhock in running water", ja: "水に葵" },
+  reading: "みずにあおい",
+  romaji: "mizu ni aoi",
+  frame: "none",
+  motifs: [
+    { motif: "hollyhock", count: 3, arrangement: "triangle" },
+    { motif: "stream", count: 1, arrangement: "single" },
+  ],
+  families: [],
+  aliases: ["水ニあふひ"],
+  construction: {
+    en: "Three veined hollyhock leaves stand on the upper bank of a stream. Two ribbons make the same round turns beneath them.",
+    ja: "葉脈のある葵の葉を三枚、水の流れの上の岸に立てます。その下で水の帯二本が同じ円弧を通って折り返します。",
+  },
+  measured: "The three leaf stations, rooted stalks and two bends were measured from the 1892 cell. The side leaves mirror one another. Every stem joins the top rail, and all four stream rails carry through both turns.",
+  source: { ...SHINSEN_MONCHO, frame: 36, place: { en: "right page, third row, fourth column from the right: 水ニあふひ", ja: "右頁、三段目、右から四列目「水ニあふひ」" }, read: "2026-11-27", measured: true },
+  build: mizuNiAoiBuild,
 });

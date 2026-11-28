@@ -4479,7 +4479,10 @@
       "status": "missing"
     },
     "36-R-3-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mizu-ni-aoi"
+      ]
     },
     "36-R-4-1": {
       "status": "drawn",
@@ -5937,8 +5940,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 678,
-      "missing": 534,
+      "drawn": 679,
+      "missing": 533,
       "held": 84
     },
     "frames": {
@@ -6130,8 +6133,8 @@
       },
       "36": {
         "cells": 32,
-        "drawn": 18,
-        "missing": 13,
+        "drawn": 19,
+        "missing": 12,
         "held": 1
       },
       "37": {
@@ -6558,8 +6561,8 @@
       },
       "36R": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 5,
+        "drawn": 12,
+        "missing": 4,
         "held": 0
       },
       "36L": {
