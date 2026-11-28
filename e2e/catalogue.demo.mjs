@@ -57,7 +57,7 @@ test("says so when no crest has all of the parts", async ({ page }) => {
   await expect(page.getByTestId("grid").locator("li")).toHaveCount(0);
 });
 
-test("opens a crest, draws it step by step, and ends on the finished crest", async ({ page }) => {
+test("opens a crest and starts drawing it step by step", async ({ page }) => {
   // A filtered catalogue keeps unrelated thumbnail loads out of the playback test.
   await page.goto("/?q=maru-ni-juji", { waitUntil: "domcontentloaded" });
   await page.getByTestId("tile-maru-ni-juji").click();
@@ -70,11 +70,27 @@ test("opens a crest, draws it step by step, and ends on the finished crest", asy
   await expect(page.getByTestId("detail-title")).toHaveText("Cross in a circle");
   await expect(page.getByTestId("detail-other")).toContainText("丸に十字");
   await expect(page.getByTestId("construction-note")).toHaveText(/^[^ぁ-んァ-ヶ一-龠]{30,}$/);
-  // Wait for this drawing to finish before checking what the card says.
+});
+
+test("finishes drawing a crest and draws it again on request", async ({ page }) => {
+  await page.goto("/?q=maru-ni-juji&open=maru-ni-juji", { waitUntil: "domcontentloaded" });
+  await settleCard(page);
+  const crest = page.getByTestId("detail-crest");
+  const caption = page.getByTestId("caption");
+  const animation = crest.locator("svg > style:not([data-disc])");
+  const total = Number(await page.getByTestId("scrub").getAttribute("max"));
+  expect(total).toBeGreaterThan(2);
+  // Hold the penultimate step so Play only has the last step left to draw.
+  const penultimate = total - 2;
+  expect(await crest.evaluate((element, step) => element.step(step), penultimate)).toBe(penultimate);
+  await expect(caption).toHaveAttribute("data-step", String(penultimate + 1));
+  const play = page.getByTestId("play-pause");
+  await expect(play).toHaveAttribute("aria-label", "Play");
+  await play.click();
+  await settleCard(page);
   await crest.evaluate((e) => e.finished);
   await expect(caption).toHaveText("Finished");
   // Draw it again with a fresh set of keyframes.
-  await settleCard(page);
   const previous = await animation.textContent();
   await page.getByTestId("draw").click();
   await settleCard(page);
