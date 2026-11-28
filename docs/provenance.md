@@ -2541,7 +2541,7 @@ Measured: The two circles of the ring, the three buds and their openings, and th
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, left page, second row, first column from the right: 太ワニ丁子きり (左頁、二段目、右から一列目「太ワニ丁子きり」); public domain (保護期間満了); read 2026-11-28.
 
-36 guides, 7 shapes, 62 steps.
+24 guides, 7 shapes, 50 steps.
 
 ## Clove wheel in a thread ring · 糸輪に丁子車 (`itowa-ni-choji-guruma`)
 
