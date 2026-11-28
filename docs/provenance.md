@@ -171,6 +171,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 66 guides, 16 shapes, 125 steps.
 
+## Hollyhock in running water · 水に葵 (`mizu-ni-aoi`)
+
+Three veined hollyhock leaves stand on the upper bank of a stream. Two ribbons make the same round turns beneath them.
+
+葉脈のある葵の葉を三枚、水の流れの上の岸に立てます。その下で水の帯二本が同じ円弧を通って折り返します。
+
+Measured: The three leaf stations, rooted stalks and two bends were measured from the 1892 cell. The side leaves mirror one another. Every stem joins the top rail, and all four stream rails carry through both turns.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, right page, third row, fourth column from the right: 水ニあふひ (右頁、三段目、右から四列目「水ニあふひ」); public domain (保護期間満了); read 2026-11-27.
+
+163 guides, 14 shapes, 226 steps.
+
 ## Hemp leaf · 麻の葉 (`asa-no-ha`)
 
 A six-pointed star, with a thin white line from the centre to each point and to each notch, so that it is twelve kites.

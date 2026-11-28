@@ -530,6 +530,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `ken-mitsu-aoi` name | 剣三つ葵 (けんみつあおい) | Three hollyhock leaves with swords |
 | `ken-mitsu-aoi` construction | 丸い中心のまわりに葵の葉を三枚置き、葉先を外に向けます。となり合う葉の間には、先が広がった剣を一本ずつ伸ばします。 | Three pointed hollyhock leaves face outwards around a round centre. A flared blade projects between each pair of leaves. |
 | `ken-mitsu-aoi` source, place | 左頁、一段目、右から二列目「けん三ッあふひ」 | left page, first row, second column from the right: けん三ッあふひ |
+| `mizu-ni-aoi` name | 水に葵 (みずにあおい) | Hollyhock in running water |
+| `mizu-ni-aoi` construction | 葉脈のある葵の葉を三枚、水の流れの上の岸に立てます。その下で水の帯二本が同じ円弧を通って折り返します。 | Three veined hollyhock leaves stand on the upper bank of a stream. Two ribbons make the same round turns beneath them. |
+| `mizu-ni-aoi` source, place | 右頁、三段目、右から四列目「水ニあふひ」 | right page, third row, fourth column from the right: 水ニあふひ |
 | `asa-no-ha` name | 麻の葉 (あさのは) | Hemp leaf |
 | `asa-no-ha` construction | 六つの先を持つ星形に、中心から各先と各切れ込みへ細い白線を引き、十二の凧形に分けます。 | A six-pointed star, with a thin white line from the centre to each point and to each notch, so that it is twelve kites. |
 | `mitsuwari-asa-no-ha` name | 三つ割り麻の葉 (みつわりあさのは) | Three-part hemp leaf |
