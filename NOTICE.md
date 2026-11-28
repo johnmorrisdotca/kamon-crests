@@ -605,6 +605,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 環木瓜 (`kan-mokko`) was measured from frame 44 of the 1892 crest book (left page, first row, second column from the right).
 三つ割り木瓜 (`mitsuwari-mokko`) was measured from frame 44 of the 1892 crest book (left page, first row, third column from the right).
 違い鼓胴 (`chigai-kodo`) was measured from frame 22 of the 1892 crest book (right page, first row, fourth column from the right).
+違い鼓 (`chigai-tsuzumi`) was measured from frame 22 of the 1892 crest book (right page, third row, fourth column from the right).
 
 並び鼓胴 (`narabi-kodo`) was measured from frame 22 of the 1892 crest book (right page, second row, fourth column from the right).
 

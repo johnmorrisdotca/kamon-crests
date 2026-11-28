@@ -53,6 +53,7 @@ All notable changes to this project are written here. The format follows
 - **六つ重ね輪鼓 (`mutsu-kasane-ryugo`).** Six spools fill a hexagon about a small hexagon in the middle, their waists drawn in towards it. Measured from frame 13 of the 1892 crest book.
 - **並び鼓胴 (`narabi-kodo`).** Two drum bodies stand side by side, each a cup at either end and a waisted barrel between. Measured from frame 22 of the 1892 crest book.
 - **違い鼓胴 (`chigai-kodo`).** Two drum bodies cross on the diagonals, the one rising to the right in front. Measured from frame 22 of the 1892 crest book.
+- **違い鼓 (`chigai-tsuzumi`).** Two hand drums cross, each a pair of rounded bells joined by a barrel, the rims of the upper heads showing. Measured from frame 22 of the 1892 crest book.
 - **葉敷き菊 (Chrysanthemum on leaves).** Six narrow leaves rise inside a thin ring. A straight stalk supports twenty-four petals that cover the upper rim. Measured from frame 39 of the 1892 crest book.
 - **五つ松皮菱 (`itsutsu-matsukawa-bishi`).** Five stepped lozenges meet at the centre as a star, each side stepping in once, with a white seam and a white arrow cut from the centre to every inner corner. Measured from frame 43 of the 1892 crest book.
 
