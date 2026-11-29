@@ -47,6 +47,7 @@ Why so strict: one traced crest can force every user of the package to change li
 
 - A crest is circles of whole-number widths on grid points (or placed touching circles already struck) and ruled lines, cut and joined with `scripts/construct/compass.ts`. No Bézier curves, no strokes.
 - A white line is a gap between two fills, never something drawn on top.
+- The white gap between two inked pieces is measured from the middle of one printed line to the middle of the next: each piece owns its printed line up to the line's middle.
 - The guides are struck first, then the shapes in the order they would be inked, because the animation is made from that order.
 - Everything stays inside the 200 by 200 page, and the line weights are the package's (`scripts/construct/builder.ts`).
 - Every name and note is in English and Japanese, with the reading in hiragana. If you cannot write the Japanese, say so in the pull request and we will.
