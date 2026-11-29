@@ -1,6 +1,6 @@
 // Kerria, measured from the labelled cells in the 1892 crest book.
 import { SHINSEN_MONCHO } from "./books.ts";
-import { mitsuYamabukiBuild, uraYamabukiBuild, yamabukiNoMaruBuild } from "./drawn/yamabuki.ts";
+import { hanaYamabukiBuild, mitsuYamabukiBuild, uraYamabukiBuild, yamabukiNoMaruBuild } from "./drawn/yamabuki.ts";
 import { defineCrest } from "./util.ts";
 
 export const uraYamabuki = defineCrest({
@@ -55,4 +55,22 @@ export const yamabukiNoMaru = defineCrest({
   measured: "Frame 29, in hundredths of the ring's radius of about 154 pixels, with the centre of the ring as the middle. The flower's heart is 8 right and 12 down; its outer petals reach about 45 from the heart and its inner petals about 25. The left leaf runs from (-87, 47) to (-52, -27), the lower-left leaf from the foot to (-78, -34), and the right leaf from about (57, -75) to (83, 18); each is about 17 to a side. The half-open flowers hang from (8, 66) and (60, 66), their longest petals about 50 and 31. The top leaf lies along the ring from 22 degrees left of the top to 42 degrees right. In the cell everything is drawn freehand: the ring is a little wider than tall, the petals and the leaves' teeth are uneven, the three large leaves differ in size and outline, and the half-open flowers have pointed calyxes. Here the ring is round, the flower's petals are evenly spaced and alike, each large leaf has three teeth and two veins on each side, the right leaf is the lower-left leaf mirrored and turned a tenth of a turn, so it stands about 10 inside the cell's, and each half-open flower is a fan of narrow petals from a round calyx. The cell's outlines are white gaps here.",
   source: { ...SHINSEN_MONCHO, frame: 29, place: { en: "right page, first row, fourth column from the right: 山吹の丸", ja: "右頁、一段目、右から四列目「山吹の丸」" }, read: "2026-11-29", measured: true },
   build: yamabukiNoMaruBuild,
+});
+
+export const hanaYamabuki = defineCrest({
+  id: "hana-yamabuki",
+  name: { en: "Flower kerria", ja: "花山吹" },
+  reading: "はなやまぶき",
+  romaji: "hana yamabuki",
+  frame: "none",
+  motifs: [{ motif: "kerria", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: [],
+  construction: {
+    en: "A kerria flower in full bloom among its leaves, the same on the left and the right. The double flower stands at the middle: twelve pointed petals, twelve shorter ones between them, and a round heart with seven dots. Above it an upright leaf rises to the top, narrow, with two teeth on each side and a white midrib. A long leaf sweeps round each side from the foot to the top, seven teeth on its outer edge and three long white veins along it. The flower stands in an open space between the leaves, round above and narrowing to a point at the foot, and five stalks run down it from the flower to the foot. A small tie of two loops and a knot closes the foot. White lines part the upright leaf from the side leaves.",
+    ja: "葉に囲まれた満開の山吹の花で、左右は同じ形です。中央に八重の花を置きます。先のとがった花びらが十二枚、その間に短い花びらが十二枚、中央に点が七つある丸い芯があります。花の上に、細い立ち葉が上まで伸び、左右に二つずつぎざぎざがあり、中央に白い筋が通ります。左右には、長い葉が下から上まで回り、外側の縁にぎざぎざが七つ、葉に沿って長い白い葉脈が三本あります。花は葉の間の空きに置きます。空きは上が丸く、下へ細くなって先がとがり、その中を花から下まで茎が五本通ります。いちばん下を、輪が二つと結び目一つの小さな結びで留めます。立ち葉と左右の葉は白い線で分けます。",
+  },
+  measured: "Frame 29, in hundredths of 150 pixels about the flower's heart; the drawing reaches about 109 at the tie's loops. The flower's outer petals reach about 46 and its inner petals about 27, in a space 49 out above them. The side leaves' outer edge is about 103 out, and each tooth steps in about 10. The upright leaf's teeth are about 80 and 60 up, and it is about 26 to each side where it meets the open space. The stalks start 12 apart under the flower and close to 3 apart at the foot. In the cell the flower is wider than tall with about fourteen uneven outer petals, the teeth are uneven and differ left and right, the side leaves' veins are broken freehand lines and each side leaf has a further lobe near the foot, the stalk lines are uneven and number about six, and the tie hangs about 12 below the leaves. Here the flower is round with twelve petals in each row, the teeth are evenly spaced, the veins are arcs about the middle, the two sides are mirror images, the stalks are five straight lines, and the tie is drawn smaller and close under the foot. The cell's outlines are white gaps here.",
+  source: { ...SHINSEN_MONCHO, frame: 29, place: { en: "right page, second row, third column from the right: 花山吹", ja: "右頁、二段目、右から三列目「花山吹」" }, read: "2026-11-29", measured: true },
+  build: hanaYamabukiBuild,
 });

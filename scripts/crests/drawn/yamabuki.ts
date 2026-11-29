@@ -206,3 +206,46 @@ export function yamabukiNoMaruBuild(c: Builder): void {
     ink(carve([disc(heart, 8.5)], [0, 120, 240].map((deg) => disc(from(4.6, deg), 1.3))));
   });
 }
+
+/**
+ * The flower in full bloom among its leaves: a double flower at the middle, an upright toothed leaf above it, a long toothed leaf
+ * round each side, five stalks below and a small tie at the foot.
+ */
+export function hanaYamabukiBuild(c: Builder): void {
+  c.precision(2);
+  c.guideCircle(C0, R);
+  const k = R / 109;
+  const ink = (regions: Region[]): void => { c.fill(kerria, toPath(regions, { k }), "evenodd"); };
+  const flip = (p: V): V => [-p[0], p[1]];
+  const notches = [208, 232, 256, 280, 302, 323, 343];
+  const side: Region = [];
+  let last = up(99, 186);
+  for (const deg of notches) {
+    side.push(bowedArc(last, up(103, deg), 4), seg(up(103, deg), up(93, deg + 2)));
+    last = up(93, deg + 2);
+  }
+  side.push(bowedArc(last, [0, 102], 4));
+  const outline: Region = [...side, ...side.map((p) => reversed(mirrored(p))).reverse(), seg(flip(up(99, 186)), up(99, 186))];
+  const edge: V[] = [[0, 106], [-3, 84], [-14, 80], [-5, 76], [-9, 65], [-20, 60], [-8, 57], [-26, 39]];
+  const cuts: Region[] = [[arcA(origin, 49, (90 - 239.7) * DEG, (90 - 480.3) * DEG), seg(up(49, 120.3), [0, -97]), seg([0, -97], up(49, 239.7))], thickSeg([0, 52], [0, 90], VEIN)];
+  for (const mirror of [false, true]) {
+    const place = (p: V): V => (mirror ? flip(p) : p);
+    const turned = (a0: number, a1: number): [number, number] => (mirror ? [(90 + a1 - 360) * DEG, (90 + a0 - 360) * DEG] : [(90 - a1) * DEG, (90 - a0) * DEG]);
+    cuts.push(band(edge.map(place), LINE));
+    for (const [r, a0, a1] of [[62, 225, 331], [76, 205, 345], [89, 215, 345]]) cuts.push(thickArc(origin, r, VEIN, ...turned(a0, a1)));
+  }
+  c.group(() => {
+    ink(carve([outline], cuts));
+    for (const x of [-24, -12, 0, 12, 24]) ink([thickSeg([x, -38], [x / 4, -93], 2.4)]);
+    for (const mirror of [false, true]) ink([lens([mirror ? 3 : -3, -100], [mirror ? 32 : -32, -104], 3.5)]);
+    ink([disc([0, -101], 5)]);
+  });
+  for (let i = 0; i < 12; i += 1) {
+    const turn = 30 * i;
+    c.group(() => {
+      c.fill(kerria, toPath([[bowedArc(up(29, -13), up(46, 0), 3.4), bowedArc(up(46, 0), up(29, 13), 3.4), arcA(origin, 29, (90 - 13) * DEG, (90 + 13) * DEG)]], { k, turn }));
+      c.fill(kerria, toPath([[bowedArc(up(13.5, -11), up(27, 0), 2.6), bowedArc(up(27, 0), up(13.5, 11), 2.6), arcA(origin, 13.5, (90 - 11) * DEG, (90 + 11) * DEG)]], { k, turn: turn + 15 }));
+    });
+  }
+  c.fill(kerria, toPath(carve([disc(origin, 11.5)], [disc(origin, 1.4), ...[0, 60, 120, 180, 240, 300].map((deg) => disc(up(6.5, deg), 1.4))]), { k }), "evenodd");
+}

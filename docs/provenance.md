@@ -3681,6 +3681,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 113 guides, 14 shapes, 125 steps.
 
+## Flower kerria · 花山吹 (`hana-yamabuki`)
+
+A kerria flower in full bloom among its leaves, the same on the left and the right. The double flower stands at the middle: twelve pointed petals, twelve shorter ones between them, and a round heart with seven dots. Above it an upright leaf rises to the top, narrow, with two teeth on each side and a white midrib. A long leaf sweeps round each side from the foot to the top, seven teeth on its outer edge and three long white veins along it. The flower stands in an open space between the leaves, round above and narrowing to a point at the foot, and five stalks run down it from the flower to the foot. A small tie of two loops and a knot closes the foot. White lines part the upright leaf from the side leaves.
+
+葉に囲まれた満開の山吹の花で、左右は同じ形です。中央に八重の花を置きます。先のとがった花びらが十二枚、その間に短い花びらが十二枚、中央に点が七つある丸い芯があります。花の上に、細い立ち葉が上まで伸び、左右に二つずつぎざぎざがあり、中央に白い筋が通ります。左右には、長い葉が下から上まで回り、外側の縁にぎざぎざが七つ、葉に沿って長い白い葉脈が三本あります。花は葉の間の空きに置きます。空きは上が丸く、下へ細くなって先がとがり、その中を花から下まで茎が五本通ります。いちばん下を、輪が二つと結び目一つの小さな結びで留めます。立ち葉と左右の葉は白い線で分けます。
+
+Measured: Frame 29, in hundredths of 150 pixels about the flower's heart; the drawing reaches about 109 at the tie's loops. The flower's outer petals reach about 46 and its inner petals about 27, in a space 49 out above them. The side leaves' outer edge is about 103 out, and each tooth steps in about 10. The upright leaf's teeth are about 80 and 60 up, and it is about 26 to each side where it meets the open space. The stalks start 12 apart under the flower and close to 3 apart at the foot. In the cell the flower is wider than tall with about fourteen uneven outer petals, the teeth are uneven and differ left and right, the side leaves' veins are broken freehand lines and each side leaf has a further lobe near the foot, the stalk lines are uneven and number about six, and the tie hangs about 12 below the leaves. Here the flower is round with twelve petals in each row, the teeth are evenly spaced, the veins are arcs about the middle, the two sides are mirror images, the stalks are five straight lines, and the tie is drawn smaller and close under the foot. The cell's outlines are white gaps here.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, right page, second row, third column from the right: 花山吹 (右頁、二段目、右から三列目「花山吹」); public domain (保護期間満了); read 2026-11-29.
+
+120 guides, 34 shapes, 154 steps.
+
 ## Kerria in a ring · 山吹の丸 (`yamabuki-no-maru`)
 
 A spray of kerria inside a thin ring that is the branch itself. A double flower stands a little right of and below the middle: ten pointed petals, eight shorter ones inside them, and a round heart with three dots. Its stout stalk rises from the foot of the ring. Three toothed leaves with white veins spread from the ring: one on the left pointing down, one from the foot to the lower left and one from the foot up the right side, with a narrow leaf beside the flower and a narrow leaf along the ring on each side of the foot. The two leaves from the foot are one leaf and its mirror image, and each lies over the narrow leaves beside it, with a white line round it. At the top a toothed leaf lies along the ring, a branch runs under it, and two half-open flowers hang from it, their narrow petals fanned to the lower left. A short branch curves down inside the upper left, and a branch and a tendril leave the ring on the upper right.
