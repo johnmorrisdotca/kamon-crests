@@ -2,7 +2,7 @@
 
 /**
  * The crest 隅立て井筒 (Well curb on point), `sumitate-izutsu`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 1 shapes, 528 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 1 shapes, 549 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M138.15 32.91l-28.42-28.42-9.73 9.74-9.73-9.74-28.42 28.42 9.74 9.73-28.95 28.95-9.73-9.74-28.42 28.42 9.74 9.73-9.74 9.73 28.42 28.42 9.73-9.74 28.95 28.95-9.74 9.73 28.42 28.42 9.73-9.74 9.73 9.74 28.42-28.42-9.74-9.73 28.95-28.95 9.73 9.74 28.42-28.42-9.74-9.73 9.74-9.73-28.42-28.42-9.73 9.74-28.95-28.95 9.74-9.73zm-67.09 67.09l28.94-28.94 28.94 28.94-28.94 28.94-28.94-28.94z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M139.84 33.3l-28.65-28.65-11.19 11.2-11.19-11.2-28.65 28.65 11.19 11.19-26.86 26.86-11.19-11.19-28.65 28.65 11.2 11.19-11.2 11.19 28.65 28.65 11.19-11.19 26.86 26.86-11.19 11.19 28.65 28.65 11.19-11.2 11.19 11.2 28.65-28.65-11.19-11.19 26.86-26.86 11.19 11.19 28.65-28.65-11.2-11.19 11.2-11.19-28.65-28.65-11.19 11.19-26.86-26.86 11.19-11.19zm-66.7 66.7l26.86-26.86 26.86 26.86-26.86 26.86-26.86-26.86z\"/></svg>";
 
 export default svg;
 export { svg };
