@@ -871,7 +871,10 @@
       ]
     },
     "11-R-2-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-migi-mitsu-tomoe"
+      ]
     },
     "11-R-2-3": {
       "status": "missing"
@@ -6297,8 +6300,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 798,
-      "missing": 413,
+      "drawn": 799,
+      "missing": 412,
       "held": 85
     },
     "frames": {
@@ -6340,8 +6343,8 @@
       },
       "11": {
         "cells": 32,
-        "drawn": 19,
-        "missing": 7,
+        "drawn": 20,
+        "missing": 6,
         "held": 6
       },
       "12": {
@@ -6618,8 +6621,8 @@
       },
       "11R": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 7,
+        "drawn": 9,
+        "missing": 6,
         "held": 1
       },
       "11L": {

@@ -5,6 +5,7 @@ import type { Circle, Placing, Region, V } from "../construct/compass.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { READ, SHINSEN_MONCHO } from "./books.ts";
 import { rightThreeTomoe, tomoePlateBuild } from "./drawn/tomoe-plate.ts";
+import { ringedThreeTomoe, tomoeRimBuild } from "./drawn/tomoe-rim.ts";
 import { defineCrest, fam } from "./util.ts";
 
 // The three-comma tomoe as the compass lays it out, the outer circle 100 about the centre and one unit a hundredth of its radius.
@@ -226,7 +227,8 @@ export const migiHitotsuTomoe = defineCrest({
 
 export const maruNiMigiMitsuTomoe = defineCrest({
   id: "maru-ni-migi-mitsu-tomoe",
-  measured: "None of its own: it is the right three-comma tomoe set inside the package's measured ring and white, as the left one is. Read against the Wikimedia Commons pictures Migi mitsudomoe (a right three-comma tomoe whose head is 153 over a radius of 344, 0.445, as in ours) and Tomoe Variations, third of four, turned left to right (a thin ring of 0.028 of the diameter, against the package's 0.087).",
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, second row, second column from the right: 丸に三ッともゑ, reflected left to right", ja: "右頁、二段目、右から二列目「丸に三ッともゑ」を左右反転" }, read: "2026-11-29", measured: true },
+  measured: "Measured on the period cell and reflected left to right. The enclosing ring measures about 8 page units wide with 6 units of paper inside it. Relative to the inner motif radius of 100, the rounded head is 36 with its centre 47 above the middle. The rim contact is about 46 degrees from upright. The equal third-turn taper uses a 73-unit circle inside the rim.",
   name: { en: "Right three-comma tomoe in a circle", ja: "丸に右三つ巴" },
   reading: "まるにみぎみつどもえ",
   romaji: "maru ni migi mitsudomoe",
@@ -235,12 +237,12 @@ export const maruNiMigiMitsuTomoe = defineCrest({
   families: [],
   aliases: ["mitsudomoe in ring", "migi mitsudomoe in a ring"],
   construction: {
-    en: "The right three-comma tomoe laid out in the room inside a ring about a tenth of the diameter thick, a narrow white line between them.",
-    ja: "直径の約10分の1の太さの輪の内側に、細い白線を残して右三つ巴を割り付けます。",
+    en: "Reflect the printed three-comma arrangement inside the ring. Join each round head to the motif rim with a tangent shoulder. The tail follows an inner compass circle, leaving a pointed paper channel round the next head.",
+    ja: "本の三つ巴を左右に返して輪の中に収めます。丸い頭と内側の外円を、両方に接する肩の弧で結びます。尾の内側を円弧で引き、次の頭のまわりに先のとがった白いすき間を残します。",
   },
   build(c) {
-    const inner = c.ring("ring-medium");
-    tomoeBuild(c, inner - RING_GAP, true);
+    const inner = c.ring("ring-medium", R, 8);
+    tomoeRimBuild(c, ringedThreeTomoe, false, inner - 6);
   },
 });
 
