@@ -709,7 +709,10 @@
       ]
     },
     "10-R-2-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-mitsu-boshi"
+      ]
     },
     "10-R-2-2": {
       "status": "drawn",
@@ -6280,8 +6283,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 792,
-      "missing": 419,
+      "drawn": 793,
+      "missing": 418,
       "held": 85
     },
     "frames": {
@@ -6317,8 +6320,8 @@
       },
       "10": {
         "cells": 32,
-        "drawn": 21,
-        "missing": 11,
+        "drawn": 22,
+        "missing": 10,
         "held": 0
       },
       "11": {
@@ -6589,8 +6592,8 @@
       },
       "10R": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 5,
+        "drawn": 12,
+        "missing": 4,
         "held": 0
       },
       "10L": {
