@@ -22,8 +22,8 @@ function bundle(source: string): string {
   }).outputFiles[0].text;
 }
 
-/** Keep the usual literal steps unless a library placement drawing needs more room. */
-export async function stepsModuleSource(header: string, def: CrestDef, construction: Construction, usesLibrary: boolean): Promise<string> {
+/** Keep the literal steps unless a drawing with a replay export needs more room. */
+export async function stepsModuleSource(header: string, def: CrestDef, construction: Construction): Promise<string> {
   const render = (expression: string, imports = ""): string => `${header}import type { Construction } from "../render";
 ${imports}
 /**
@@ -58,7 +58,7 @@ export { construction, description };
   const serialized = JSON.stringify(construction);
   const literal = render(serialized);
   const placement = def.placementBuild;
-  if (!placement || !usesLibrary || construction.redrawing || Buffer.byteLength(bundle(literal)) < LIMIT) return literal;
+  if (!placement || construction.redrawing || Buffer.byteLength(bundle(literal)) < LIMIT) return literal;
 
   const source = relative("src/steps", fileURLToPath(placement.module)).replaceAll("\\", "/");
   const module = source.startsWith(".") ? source : `./${source}`;
