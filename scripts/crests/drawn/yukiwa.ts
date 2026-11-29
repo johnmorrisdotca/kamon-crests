@@ -1,19 +1,19 @@
 // The snow ring, 雪輪, struck and ruled in its own frame: the centre at (0, 0), x to the right, y up, the layout circle at 100.
-// Its proportions were measured from the 1892 crest book (伊呂波分新撰紋帳, frame 15, ゆきわ) and a public picture of the crest.
+// Its proportions were measured from the 1892 crest book (伊呂波分新撰紋帳, frame 15, ゆきわ).
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
 import { DEG, carveWhere, disc, rotated, seg, toPath, vdist } from "../../construct/compass.ts";
 import type { Piece, Placing, V } from "../../construct/compass.ts";
 
 /** The big bump, which holds the ear: its circle's distance from the centre along its axis, and its radius. */
-const BIG = { out: 53, r: 45 };
+const BIG = { out: 35, r: 63 };
 /** The small bump between two big ones. */
 const SMALL = { out: 73, r: 27 };
 /** The band's width, inside every bump's circle. */
-const WIDTH = 9;
+const WIDTH = 11;
 /** The ear: a round curl at the foot of the big bump's axis, with a white drop in it that points out. */
-const CURL = { out: 87, r: 12 };
-const DROP = { out: 88, r: 5, tip: 96 };
+const CURL = { out: 81, r: 13 };
+const DROP = { out: 84, r: 5, tip: 96 };
 /** The first unit runs from the notch before its small bump to the notch after its big one, with a little to spare so that the next unit overlaps. */
 const FROM = -14;
 const TO = 50;

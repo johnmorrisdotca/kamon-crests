@@ -452,7 +452,7 @@
 | 509 | `yotsu-yamagata` | 四つ山形 | Four mountain forms | yamagata | form | none | mountain ×4 | 534 |
 | 797 | `itsutsu-yamagata` | 五つ山形 | Five mountain forms | yamagata | form | none | mountain ×5 | 636 |
 | 800 | `itsutsu-yamagata-guruma` | 五つ山形車 | Five mountain forms in a wheel | yamagata | form | none | mountain ×5 | 661 |
-| 121 | `yukiwa` | 雪輪 | Snow ring | yukiwa | base | none | snow-ring ×1 | 2959 |
+| 121 | `yukiwa` | 雪輪 | Snow ring | yukiwa | base | none | snow-ring ×1 | 2821 |
 | 779 | `hanaguruma-yukiwa` | 花車雪輪 | Flower wheel snow ring | yukiwa | form | none | snow-ring ×1 | 2957 |
 | 616 | `haru-no-yuki` | 春の雪 | Spring snow | yukiwa | form | none | snow-ring ×1 | 1698 |
 | 615 | `harukaze-no-yukiwa` | 春風の雪輪 | Spring wind snow ring | yukiwa | form | none | snow-ring ×1 | 2972 |
