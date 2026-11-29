@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **祇園守 (`gion-mamori`).** Redrawn from the 1892 crest book's frame 31, with narrower scrolls, a curved tie, a fine-veined ginkgo fan and the cell's hooked bands.
+
 ## [0.36.0] - 2026-11-28
 
 ### Added
