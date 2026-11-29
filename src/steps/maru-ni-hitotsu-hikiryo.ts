@@ -11,7 +11,7 @@ import type { Construction } from "../render";
  * console.log(construction.steps.length); // 12
  * ```
  */
-const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96 0 1 1 0 192 96 96 0 1 1 0-192z","part":"frame","unit":0,"at":[100,100],"width":2},{"type":"circle","d":"M100 20.8a79.2 79.2 0 1 1 0 158.4 79.2 79.2 0 1 1 0-158.4z","part":"frame","unit":0,"at":[100,100],"width":1},{"type":"line","d":"M5.56 82.75h188.88","part":"line","unit":0},{"type":"line","d":"M5.56 117.25h188.88","part":"line","unit":0}],"shapes":[{"part":"frame","kind":"fill","d":"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-16.8 0a79.2 79.2 0 1 1-158.4 0 79.2 79.2 0 1 1 158.4 0z","rule":"evenodd","group":1,"unit":0},{"part":"line","kind":"fill","d":"M5.56 82.75h188.88a96 96 0 0 1 0 34.5h-188.88a96 96 0 0 1 0-34.5z","group":2,"unit":0}],"steps":[{"op":"centres","guides":[0]},{"op":"guide","guide":0},{"op":"centres","guides":[1]},{"op":"guide","guide":1},{"op":"guide","guide":2},{"op":"guide","guide":3},{"op":"trace","shapes":[0]},{"op":"trace","shapes":[1]},{"op":"thicken","shapes":[0,1]},{"op":"draw","part":"frame","shapes":[0]},{"op":"draw","part":"line","shapes":[1]},{"op":"fade"}]};
+const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96 0 1 1 0 192 96 96 0 1 1 0-192z","part":"frame","unit":0,"at":[100,100],"width":2},{"type":"circle","d":"M100 27a73 73 0 1 1 0 146 73 73 0 1 1 0-146z","part":"frame","unit":0,"at":[100,100],"width":1},{"type":"line","d":"M6.73 77.25h186.54","part":"line","unit":0},{"type":"line","d":"M6.73 122.75h186.54","part":"line","unit":0}],"shapes":[{"part":"frame","kind":"fill","d":"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-23 0a73 73 0 1 1-146 0 73 73 0 1 1 146 0z","rule":"evenodd","group":1,"unit":0},{"part":"line","kind":"fill","d":"M6.73 77.25h186.54a96 96 0 0 1 0 45.5h-186.54a96 96 0 0 1 0-45.5z","group":2,"unit":0}],"steps":[{"op":"centres","guides":[0]},{"op":"guide","guide":0},{"op":"centres","guides":[1]},{"op":"guide","guide":1},{"op":"guide","guide":2},{"op":"guide","guide":3},{"op":"trace","shapes":[0]},{"op":"trace","shapes":[1]},{"op":"thicken","shapes":[0,1]},{"op":"draw","part":"frame","shapes":[0]},{"op":"draw","part":"line","shapes":[1]},{"op":"fade"}]};
 
 /**
  * How One bar in a circle (`maru-ni-hitotsu-hikiryo`) is constructed, in a line in each language: the text a crest's card shows beside its steps.
@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"One level bar across the middle of a ring about a tenth of the diameter thick, the bar twice as thick as the ring.","ja":"直径の約10分の1の太さの輪に、真ん中を通る横棒を一本渡します。棒の太さは輪の2倍です。"};
+const description: { en: string; ja: string } = {"en":"One level bar across the middle of a ring about an eighth of the diameter thick, the bar twice as thick as the ring. The bar runs into the ring, so the two are one black piece.","ja":"直径の約8分の1の太さの輪に、真ん中を通る横棒を一本渡します。棒の太さは輪の約2倍です。棒は輪までのびて、輪と一つの黒い形になります。"};
 
 export default construction;
 export { construction, description };

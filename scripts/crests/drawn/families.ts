@@ -27,10 +27,11 @@ export const discsBuild = (c: Builder, part: string, reach: number, o: { n: numb
 
 /**
  * Bars pulled across a ring (引両). Each bar is the space between two level lines ruled the full width of the layout circle, and
- * it ends on that circle, under the ring. `offsets` are the bars' centres from the middle, `h` the thickness of one.
+ * it ends on that circle, under the ring. `offsets` are the bars' centres from the middle, `h` the thickness of one, `ring` the
+ * ring's width where the crest's own cell prints it, in place of the package's medium ring.
  */
-export const hikiryoBuild = (c: Builder, part: string, offsets: number[], h: number): void => {
-  c.ring("ring-medium");
+export const hikiryoBuild = (c: Builder, part: string, offsets: number[], h: number, ring?: number): void => {
+  c.ring("ring-medium", R, ring);
   // Half of the chord the layout circle cuts from a level line at height `y`.
   const half = (y: number): number => Math.sqrt(R * R - (y - CY) ** 2);
   for (const dy of offsets) {

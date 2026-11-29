@@ -421,6 +421,7 @@ export const maruNiKuyo = defineCrest({
 
 export const maruNiHitotsuHikiryo = defineCrest({
   id: "maru-ni-hitotsu-hikiryo",
+  measured: "Measured from the book's cell, the outer edge of the outer circle 158.2 pixels from the centre: the ring 0.24 of the outer radius from its outer edge to the middle of its inner line (thicker than the package's 0.175), and the bar 75 pixels across between the middle of its two lines, 0.474 of the outer radius. The bar runs into the ring, as printed, so the ring and the bar are one black piece.",
   name: { en: "One bar in a circle", ja: "丸に一つ引両" },
   reading: "まるにひとつひきりょう",
   romaji: "maru ni hitotsu hikiryō",
@@ -429,12 +430,12 @@ export const maruNiHitotsuHikiryo = defineCrest({
   families: [],
   aliases: ["hitotsu-hikiryo", "one line", "one bar"],
   construction: {
-    en: "One level bar across the middle of a ring about a tenth of the diameter thick, the bar twice as thick as the ring.",
-    ja: "直径の約10分の1の太さの輪に、真ん中を通る横棒を一本渡します。棒の太さは輪の2倍です。",
+    en: "One level bar across the middle of a ring about an eighth of the diameter thick, the bar twice as thick as the ring. The bar runs into the ring, so the two are one black piece.",
+    ja: "直径の約8分の1の太さの輪に、真ん中を通る横棒を一本渡します。棒の太さは輪の約2倍です。棒は輪までのびて、輪と一つの黒い形になります。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "left page, first row, fourth column counted from the right: 丸ニ一ッ引 (measured, and drawn with compass and ruler)", ja: "左頁、一段目、右から四列目「丸ニ一ッ引」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   build(c) {
-    // Measured from a public picture of the crest (Wikimedia Commons, Marunihitotsuhiki): the bar is 0.36 of the radius thick.
-    hikiryoBuild(c, "line", [0], 34.5);
+    hikiryoBuild(c, "line", [0], 45.5, 23);
   },
 });
 

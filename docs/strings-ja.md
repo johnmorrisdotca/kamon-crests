@@ -2858,7 +2858,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `futatsu-hikiryo` construction | 横棒を二本並べます。棒の太さは全体の幅の0.30、間の白は0.24です。縦の直線二本と横の直線四本を端から端まで引き、外側の角は外円の上に置きます。 | Two level bars, each 0.30 of the crest's width high, the white between them 0.24. Two upright and four level lines are ruled full length; the outer corners stand on the outer circle. |
 | `futatsu-hikiryo` family | 足利 (あしかが) | Ashikaga |
 | `maru-ni-hitotsu-hikiryo` name | 丸に一つ引両 (まるにひとつひきりょう) | One bar in a circle |
-| `maru-ni-hitotsu-hikiryo` construction | 直径の約10分の1の太さの輪に、真ん中を通る横棒を一本渡します。棒の太さは輪の2倍です。 | One level bar across the middle of a ring about a tenth of the diameter thick, the bar twice as thick as the ring. |
+| `maru-ni-hitotsu-hikiryo` construction | 直径の約8分の1の太さの輪に、真ん中を通る横棒を一本渡します。棒の太さは輪の約2倍です。棒は輪までのびて、輪と一つの黒い形になります。 | One level bar across the middle of a ring about an eighth of the diameter thick, the bar twice as thick as the ring. The bar runs into the ring, so the two are one black piece. |
+| `maru-ni-hitotsu-hikiryo` source, place | 左頁、一段目、右から四列目「丸ニ一ッ引」（寸法を測り、コンパスと定規で描いたもの） | left page, first row, fourth column counted from the right: 丸ニ一ッ引 (measured, and drawn with compass and ruler) |
 | `mitsu-hikiryo` name | 三つ引両 (みつひきりょう) | Three bars |
 | `mitsu-hikiryo` construction | 横棒を三本並べます。真ん中の棒の太さは幅の0.26、外の二本は0.27で、間に0.018の細い白を残します。縦の直線二本と横の直線六本を端から端まで引き、外側の角は外円の上に置きます。 | Three level bars, the middle one 0.26 of the width high and the outer two 0.27, a white of 0.018 between them. Two upright and six level lines are ruled full length; the outer corners stand on the outer circle. |
 | `ni-hikiryo` name | 丸に二つ引両 (まるにふたつひきりょう) | Two bars in a circle |
