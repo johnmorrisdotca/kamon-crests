@@ -112,7 +112,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `fusen-cho-bishi` | 11198 | many fine details |
 | `joge-no-musubicho` | 13612 | many fine details |
 | `mitsu-hana-cho` | 8771 | many fine details |
-| `tsuru-no-maru` | 15852 | many fine details |
+| `tsuru-no-maru` | 18228 | many fine details |
 | `tobi-zuru` | 14511 | many fine details |
 | `mitsu-tsuna-ikari` | 10023 | many fine details |
 | `kuwana-uchiwa` | 9253 | many fine details |
