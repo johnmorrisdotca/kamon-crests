@@ -923,6 +923,17 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 一つ杜若 (`hitotsu-kakitsubata`) was measured from frame 17 of the 1892 crest book (left page, third row, first column from the right).
 杜若花の丸 (`kakitsubata-hana-no-maru`) was measured from frame 17 of the 1892 crest book (left page, second row, first column from the right).
 
+三つ寄せ茶の実 (`mitsu-yose-cha-no-mi`) was measured from frame 12 of the 1892 crest book (left page, fourth row, third column from the right).
+糸輪に三つ剣茶の実 (`itowa-ni-mitsu-ken-cha-no-mi`) was measured from frame 12 of the 1892 crest book (left page, second row, fourth column from the right).
+五つ茶の実 (`itsutsu-cha-no-mi`) was measured from frame 13 of the 1892 crest book (right page, first row, first column from the right).
+三つ割り蕨 (`mitsuwari-warabi`) was measured from frame 15 of the 1892 crest book (right page, first row, third column from the right).
+丸に向かい茶の実 (`maru-ni-mukai-cha-no-mi`) was measured from frame 12 of the 1892 crest book (left page, first row, fourth column from the right).
+飛び鶴 (`tobi-zuru`) was measured from frame 22 of the 1892 crest book (right page, third row, second column from the right).
+一つ菱 (`hitotsu-bishi`) was measured from frame 43 of the 1892 crest book (left page, first row, first column from the right). It was redrawn from that cell.
+丸に一つ菱 (`maru-ni-hitotsu-bishi`) was measured from frame 43 of the 1892 crest book (left page, first row, first column from the right, the lozenge only; the book prints no ringed one). It was redrawn from that cell.
+十文字 (`jumonji`) was measured from frame 42 of the 1892 crest book (left page, fourth row, second column from the right). It was redrawn from that cell.
+丸に十文字 (`maru-ni-jumonji`) was measured from frame 42 of the 1892 crest book (left page, fourth row, second column from the right). It was redrawn from that cell.
+
 ## Not copyright: two notes on the crests themselves
 
 These are stated as facts, not as legal advice, and the licence of this package cannot grant a right that a law withholds.
