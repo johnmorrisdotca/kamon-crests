@@ -10,6 +10,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **丸に三本杉 (`maru-ni-sanbon-sugi`).** Three cedars in a ring drawn at the cell's width: a tall one on the centre line and a shorter one on each side, the middle crown lying over the side crowns with a white line round it. Measured from frame 45 of the 1892 crest book.
 - **環木瓜 (`kan-mokko`).** A four-petalled flower inside four broad curled bands, long ones above and below and deeper ones at the sides. Measured from frame 44 of the 1892 crest book.
 - **三つ割り木瓜 (`mitsuwari-mokko`).** Three quinces with their hearts on one circle, each cut in half by it: half a flower, its curled band, one broad inward lobe and the inner halves of two side lobes. Measured from frame 44 of the 1892 crest book.
 - **細川九曜 (`hosokawa-kuyo`).** A large disc with eight smaller ones clear of it on a circle round it. Measured from frame 10 of the 1892 crest book.

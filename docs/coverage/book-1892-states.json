@@ -6165,7 +6165,10 @@
       ]
     },
     "45-L-4-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-sanbon-sugi"
+      ]
     },
     "45-L-4-2": {
       "status": "drawn",
@@ -6189,8 +6192,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 762,
-      "missing": 450,
+      "drawn": 763,
+      "missing": 449,
       "held": 84
     },
     "frames": {
@@ -6436,8 +6439,8 @@
       },
       "45": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 7,
+        "drawn": 25,
+        "missing": 6,
         "held": 1
       }
     },
@@ -6924,8 +6927,8 @@
       },
       "45L": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 4,
+        "drawn": 13,
+        "missing": 3,
         "held": 0
       }
     }
