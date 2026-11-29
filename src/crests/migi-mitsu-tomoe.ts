@@ -2,7 +2,7 @@
 
 /**
  * The crest 右三つ巴 (Right three-comma tomoe), `migi-mitsu-tomoe`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 3 shapes, 523 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 3 shapes, 633 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M183.14 148a96 96 0 0 0-83.14-144 43.2 43.2 0 0 0-33.06 71.01 43.2 43.2 0 0 0 75.62-20.42 63.36 63.36 0 0 1 40.58 93.41z\"/><path d=\"M100 4a96 96 0 0 0-83.14 144 43.2 43.2 0 0 0 78.03-6.88 43.2 43.2 0 0 0-55.49-55.28 63.36 63.36 0 0 1 60.6-81.84z\"/><path d=\"M16.86 148a96 96 0 0 0 166.28 0 43.2 43.2 0 0 0-44.97-64.13 43.2 43.2 0 0 0-20.13 75.69 63.36 63.36 0 0 1-101.18-11.56z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M116.67 5.46a96 96 0 0 1 56.87 156.25 62.4 62.4 0 0 0-38.37-99.01 35.52 35.52 0 0 1-37.65 30.49 35.52 35.52 0 0 1-33.04-35.43 52.3 52.3 0 0 1 52.19-52.3z\"/><path d=\"M173.54 161.71a96 96 0 0 1-163.75-28.88 62.4 62.4 0 0 0 104.92 16.28 35.52 35.52 0 0 1-7.58-47.85 35.52 35.52 0 0 1 47.21-10.9 52.3 52.3 0 0 1 19.2 71.35z\"/><path d=\"M9.79 132.83a96 96 0 0 1 106.88-127.37 62.4 62.4 0 0 0-66.56 82.73 35.52 35.52 0 0 1 45.23 17.36 35.52 35.52 0 0 1-14.16 46.33 52.3 52.3 0 0 1-71.39-19.05z\"/></svg>";
 
 export default svg;
 export { svg };

@@ -2,16 +2,16 @@
 import type { Construction } from "../render";
 
 /**
- * How Right three-comma tomoe (`migi-mitsu-tomoe`) is constructed: its 6 layout guides, its 3 shapes and the 14 steps that draw them in order.
+ * How Right three-comma tomoe (`migi-mitsu-tomoe`) is constructed: its 7 layout guides, its 3 shapes and the 16 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/migi-mitsu-tomoe";
  *
- * console.log(construction.steps.length); // 14
+ * console.log(construction.steps.length); // 16
  * ```
  */
-const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96 0 1 1 0 192 96 96 0 1 1 0-192z","part":"tomoe","unit":0,"at":[100,100],"width":3},{"type":"circle","d":"M100 4a43.2 43.2 0 1 1 0 86.4 43.2 43.2 0 1 1 0-86.4z","part":"tomoe","unit":0,"at":[100,47.2],"width":1},{"type":"circle","d":"M128.27 52.96a63.36 63.36 0 1 1 0 126.72 63.36 63.36 0 1 1 0-126.72z","part":"tomoe","unit":0,"at":[128.27,116.32],"width":2},{"type":"line","d":"M100 4v192","part":"tomoe","unit":0},{"type":"line","d":"M183.14 52l-166.28 96","part":"tomoe","unit":0},{"type":"line","d":"M16.86 52l166.28 96","part":"tomoe","unit":0}],"shapes":[{"part":"tomoe","kind":"fill","d":"M183.14 148a96 96 0 0 0-83.14-144 43.2 43.2 0 0 0-33.06 71.01 43.2 43.2 0 0 0 75.62-20.42 63.36 63.36 0 0 1 40.58 93.41z","group":1,"unit":0},{"part":"tomoe","kind":"fill","d":"M100 4a96 96 0 0 0-83.14 144 43.2 43.2 0 0 0 78.03-6.88 43.2 43.2 0 0 0-55.49-55.28 63.36 63.36 0 0 1 60.6-81.84z","group":2,"unit":1,"turn":-120},{"part":"tomoe","kind":"fill","d":"M16.86 148a96 96 0 0 0 166.28 0 43.2 43.2 0 0 0-44.97-64.13 43.2 43.2 0 0 0-20.13 75.69 63.36 63.36 0 0 1-101.18-11.56z","group":3,"unit":2,"turn":120}],"steps":[{"op":"centres","guides":[0]},{"op":"guide","guide":0},{"op":"centres","guides":[1]},{"op":"guide","guide":1},{"op":"centres","guides":[2]},{"op":"guide","guide":2},{"op":"guide","guide":3},{"op":"guide","guide":4},{"op":"guide","guide":5},{"op":"trace","shapes":[0]},{"op":"thicken","shapes":[0]},{"op":"draw","part":"tomoe","shapes":[0]},{"op":"turn","shapes":[1,2]},{"op":"fade"}]};
+const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96 0 1 1 0 192 96 96 0 1 1 0-192z","part":"tomoe","unit":0,"at":[100,100],"width":4},{"type":"circle","d":"M100 22.24a35.52 35.52 0 1 1 0 71.04 35.52 35.52 0 1 1 0-71.04z","part":"tomoe","unit":0,"at":[100,57.76],"width":1},{"type":"circle","d":"M116.78 5.46a52.3 52.3 0 1 1 0 104.6 52.3 52.3 0 1 1 0-104.6z","part":"tomoe","unit":0,"at":[116.78,57.76],"width":2},{"type":"circle","d":"M123.78 61.65a62.4 62.4 0 1 1 0 124.8 62.4 62.4 0 1 1 0-124.8z","part":"tomoe","unit":0,"at":[123.78,124.05],"width":3},{"type":"line","d":"M116.67 5.46l-33.34 189.08","part":"tomoe","unit":0},{"type":"line","d":"M190.21 67.17l-180.42 65.66","part":"tomoe","unit":0},{"type":"line","d":"M26.46 38.29l147.08 123.42","part":"tomoe","unit":0}],"shapes":[{"part":"tomoe","kind":"fill","d":"M116.67 5.46a96 96 0 0 1 56.87 156.25 62.4 62.4 0 0 0-38.37-99.01 35.52 35.52 0 0 1-37.65 30.49 35.52 35.52 0 0 1-33.04-35.43 52.3 52.3 0 0 1 52.19-52.3z","group":1,"unit":0},{"part":"tomoe","kind":"fill","d":"M173.54 161.71a96 96 0 0 1-163.75-28.88 62.4 62.4 0 0 0 104.92 16.28 35.52 35.52 0 0 1-7.58-47.85 35.52 35.52 0 0 1 47.21-10.9 52.3 52.3 0 0 1 19.2 71.35z","group":2,"unit":1,"turn":120},{"part":"tomoe","kind":"fill","d":"M9.79 132.83a96 96 0 0 1 106.88-127.37 62.4 62.4 0 0 0-66.56 82.73 35.52 35.52 0 0 1 45.23 17.36 35.52 35.52 0 0 1-14.16 46.33 52.3 52.3 0 0 1-71.39-19.05z","group":3,"unit":2,"turn":-120}],"steps":[{"op":"centres","guides":[0]},{"op":"guide","guide":0},{"op":"centres","guides":[1]},{"op":"guide","guide":1},{"op":"centres","guides":[2]},{"op":"guide","guide":2},{"op":"centres","guides":[3]},{"op":"guide","guide":3},{"op":"guide","guide":4},{"op":"guide","guide":5},{"op":"guide","guide":6},{"op":"trace","shapes":[0]},{"op":"thicken","shapes":[0]},{"op":"draw","part":"tomoe","shapes":[0]},{"op":"turn","shapes":[1,2]},{"op":"fade"}]};
 
 /**
  * How Right three-comma tomoe (`migi-mitsu-tomoe`) is constructed, in a line in each language: the text a crest's card shows beside its steps.
@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"The left three-comma tomoe turned the other way: the same compass circles, mirrored, so that the heads lead counter-clockwise and the tails flow clockwise behind them.","ja":"左三つ巴と同じコンパスの円を左右に返したもので、頭が反時計回りに進み、尾がそのあとを時計回りに流れます。"};
+const description: { en: string; ja: string } = {"en":"Divide the outer circle into three equal arcs. Join each round head to the rim with a tangent shoulder. Sweep the inner tail from the next rim point to the head, leaving a pointed paper channel. Repeat the same comma at each third turn.","ja":"外円を三等分します。丸い頭を、頭に接する肩の弧で外円につなぎます。次の外円上の点から尾の内側の弧を頭まで引き、先のとがった白いすき間を残します。同じ巴を三分の一回転ずつ回して置きます。"};
 
 export default construction;
 export { construction, description };

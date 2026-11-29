@@ -8967,11 +8967,15 @@ On each of three spokes a third of a turn apart stand two circles that touch the
 
 ## Right three-comma tomoe · 右三つ巴 (`migi-mitsu-tomoe`)
 
-The left three-comma tomoe turned the other way: the same compass circles, mirrored, so that the heads lead counter-clockwise and the tails flow clockwise behind them.
+Divide the outer circle into three equal arcs. Join each round head to the rim with a tangent shoulder. Sweep the inner tail from the next rim point to the head, leaving a pointed paper channel. Repeat the same comma at each third turn.
 
-左三つ巴と同じコンパスの円を左右に返したもので、頭が反時計回りに進み、尾がそのあとを時計回りに流れます。
+外円を三等分します。丸い頭を、頭に接する肩の弧で外円につなぎます。次の外円上の点から尾の内側の弧を頭まで引き、先のとがった白いすき間を残します。同じ巴を三分の一回転ずつ回して置きます。
 
-6 guides, 3 shapes, 14 steps.
+Measured: In hundredths of the printed outer radius, the upper head rounds to about 37 around a point 44 above the centre. The shoulder meets the rim about 10 degrees clockwise from upright. The inner tail reads as an arc of about 65, ending at a pointed notch against the head. A tangent circle joins the shoulder smoothly to the head. The three outer spans are regularized to equal thirds.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, third row, second column from the right: 右三ッともゑ (右頁、三段目、右から二列目「右三ッともゑ」); public domain (保護期間満了); read 2026-11-29.
+
+7 guides, 3 shapes, 16 steps.
 
 ## Left two-comma tomoe in a circle · 丸に左二つ巴 (`maru-ni-hidari-futatsu-tomoe`)
 
