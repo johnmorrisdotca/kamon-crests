@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Changed
 
+- **糸輪に沢瀉 (`itowa-ni-omodaka`).** Redrawn from frame 14 of the 1892 crest book, with its 3.2-unit ring and long upright lobe.
 - **丸に立ち沢瀉 (`maru-ni-omodaka`).** Redrawn from frame 14 of the 1892 crest book, with the cell's ring and wide-sweeping lower lobes.
 
 ### Added
