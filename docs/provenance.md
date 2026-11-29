@@ -9537,9 +9537,13 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Pine-bark lozenge · 松皮菱 (`matsukawa-bishi`)
 
-Three lozenges stood one on another, the middle one the largest, so that the two sides step in where they meet. The middle lozenge's corners are 1 to the left and right of the centre and 0.57 above and below it; the other two have their centres 0.43 above and below the centre, and their corners 0.54 to the left and right and 0.35 above and below their own centres.
+Three lozenges stood one on another, the middle one the largest, so that the two sides step in where they meet. The middle lozenge's corners are 1 to the left and right of the centre and 0.61 above and below it; the other two have their centres 0.44 above and below the centre, and their corners 0.53 to the left and right and 0.36 above and below their own centres.
 
-三つの菱形を縦に重ね、真ん中を最も大きくして、重なるところで両側が内へ切れ込むようにします。中央の菱の角は、中心から左右に1、上下に0.57の距離にあります。上の菱と下の菱は、中心から0.43上と下に中心を置き、その角はそれぞれの中心から左右に0.54、上下に0.35の距離にあります。
+三つの菱形を縦に重ね、真ん中を最も大きくして、重なるところで両側が内へ切れ込むようにします。中央の菱の角は、中心から左右に1、上下に0.61の距離にあります。上の菱と下の菱は、中心から0.44上と下に中心を置き、その角はそれぞれの中心から左右に0.53、上下に0.36の距離にあります。
+
+Measured: Measured from the book's cell, in its pixels, the outer edge of the outline: the middle lozenge's side corners 151.7 from the middle, its sides rising 0.61 of the way across (0.65 above and 0.57 below in the print, read as even); the other two lozenges alike, their side corners 80.5 from the upright line and 67 above and below the middle, their sides 0.68 of the way across (the print's 0.69 above, 0.67 below), their far corners 122 above and below (the print's 126 and 118). In parts of 100 for the middle lozenge's corner: centres 44.2 out, corners 53.1 wide, 36.3 high, the middle one 61.0 high.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, third row, third column counted from the right: 松川菱 (measured, and drawn with compass and ruler) (右頁、三段目、右から三列目「松川菱」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 17 guides, 1 shapes, 24 steps.
 
@@ -9619,11 +9623,11 @@ Set one stepped pine-bark lozenge above two others. Their long diagonals all run
 
 松皮菱を一つ上、二つ下に並べ、三つとも長い対角線を横にします。上の菱は下の二つの内側の段と重なり、間に細い白線を残します。
 
-Measured: The group on the selected plate is about 320 wide and 164 high. Equalised positions on the package layout keep the same broad, flat cluster.
+Measured: Measured from the book's cell, in its pixels, the outer edge of the outline: three alike pine-bark lozenges, each 156 across (78 from the middle to a long corner, the print's 77, 76 and 81), the small lozenges at their sides 0.55 of the half-width out and 0.40 up, their far corners 0.68 of the half-width above and below, the long sides rising 0.61. The lowest two stand left and right with their near corners meeting at a point, the third over them with its lower corner on that point, so the group is 312 across and 160 high, the layout circle 162 from the middle of the group's box, so the long corners stand inside it. The printed white between them is 4.4 across; the drawing makes the three alike and the left and right ones level.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, left page, third row, first column from the right: 三ッ松川ひし (左頁、三段目、右から一列目「三ッ松川ひし」); public domain (保護期間満了); read 2026-11-27.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, left page, third row, first column counted from the right: 三ッ松川ひし (measured, and drawn with compass and ruler) (左頁、三段目、右から一列目「三ッ松川ひし」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
-45 guides, 3 shapes, 54 steps.
+41 guides, 3 shapes, 50 steps.
 
 ## Three gathered three-tier lozenges · 三つ盛り三階菱 (`mitsumori-sangai-bishi`)
 

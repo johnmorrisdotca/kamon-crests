@@ -2,7 +2,7 @@
 
 /**
  * The crest 三つ松皮菱 (Three gathered pine-bark lozenges), `mitsu-matsukawa-bishi`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 3 shapes, 733 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 3 shapes, 705 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M74.06 93.65l-20.06-10.29-25.92 13.3 6.61 3.39-28.69 12.95 28.69 12.95-6.61 3.39 25.92 13.3 25.92-13.3-6.61-3.39 25.67-11.59-2.98-1.36 2.98-1.36-25.67-11.59 5.52-2.83-5.83-3.02 1.06-0.55z\"/><path fill-rule=\"evenodd\" d=\"M171.92 96.66l-25.92-13.3-20.06 10.29 1.06 0.55-5.83 3.02 5.52 2.83-28.69 12.95 28.69 12.95-6.61 3.39 25.92 13.3 25.92-13.3-6.61-3.39 28.69-12.95-28.69-12.95 6.61-3.39z\"/><path fill-rule=\"evenodd\" d=\"M125.92 60.66l-25.92-13.3-25.92 13.3 6.61 3.39-28.69 12.95 28.69 12.95-6.61 3.39 25.92 13.3 25.92-13.3-6.61-3.39 28.69-12.95-28.69-12.95 6.61-3.39z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M52.71 84.8l-24.41 12.3 5.42 2.73-26.12 15.93 26.12 15.93-5.42 2.73 25.5 12.85 25.5-12.85-5.42-2.73 24.91-15.19-25.4-12.79 3.76-1.89-3.27-1.99 1.9-0.96-23.07-14.07z\"/><path fill-rule=\"evenodd\" d=\"M171.7 97.1l-24.41-12.3-23.07 14.07 1.9 0.96-3.27 1.99 3.76 1.89-25.4 12.79 24.91 15.19-5.42 2.73 25.5 12.85 25.5-12.85-5.42-2.73 26.12-15.93-26.12-15.93 5.42-2.73z\"/><path fill-rule=\"evenodd\" d=\"M125.5 65.58l-25.5-12.85-25.5 12.85 5.42 2.73-26.12 15.93 26.12 15.93-5.42 2.73 25.5 12.85 25.5-12.85-5.42-2.73 26.12-15.93-26.12-15.93 5.42-2.73z\"/></svg>";
 
 export default svg;
 export { svg };
