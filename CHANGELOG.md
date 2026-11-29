@@ -10,6 +10,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **花山吹 (`hana-yamabuki`).** A kerria flower in full bloom among its leaves: a double flower on five stalks, an upright toothed leaf above it, a long toothed leaf with three white veins round each side, and a small tie at the foot. Measured from frame 29 of the 1892 crest book.
 - **山吹の丸 (`yamabuki-no-maru`).** A spray of kerria in a thin ring that is its own branch: a double flower on a stout stalk, three broad toothed leaves with white veins that lie over the narrow leaves along the ring, a toothed leaf along the top and two half-open flowers hanging under it. Measured from frame 29 of the 1892 crest book.
 - **三つ山吹 (`mitsu-yamabuki`).** Three kerria flowers seen from the side, their feet at the middle: each a cup with nine round bumps on its rim, a zigzag line across it, a crown of three points and a winged calyx, with a three-armed piece between the cups. Measured from frame 29 of the 1892 crest book.
 - **裏山吹 (`ura-yamabuki`).** A kerria flower seen from behind: a toothed rim of twelve petal points, a pointed sepal in each notch, and six creases from a six-pointed calyx. Measured from frame 29 of the 1892 crest book.

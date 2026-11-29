@@ -3602,7 +3602,10 @@
       "status": "missing"
     },
     "29-R-2-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hana-yamabuki"
+      ]
     },
     "29-R-2-4": {
       "status": "drawn",
@@ -6198,8 +6201,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 765,
-      "missing": 447,
+      "drawn": 766,
+      "missing": 446,
       "held": 84
     },
     "frames": {
@@ -6349,8 +6352,8 @@
       },
       "29": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 4,
+        "drawn": 25,
+        "missing": 3,
         "held": 4
       },
       "30": {
@@ -6735,8 +6738,8 @@
       },
       "29R": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 3,
+        "drawn": 13,
+        "missing": 2,
         "held": 1
       },
       "29L": {
