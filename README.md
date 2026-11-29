@@ -140,7 +140,7 @@ The crests of Japan's famous samurai, drawing themselves: Oda Nobunaga's quince,
 | What | How many |
 | --- | --- |
 | Crests | 869 |
-| Crests in a ring | 200 |
+| Crests in a ring | 201 |
 | Crests of a plant | 329 |
 | Crests of an animal | 54 |
 | Crests of a made thing | 314 |

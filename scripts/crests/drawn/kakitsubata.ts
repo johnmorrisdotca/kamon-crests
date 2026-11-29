@@ -1,7 +1,7 @@
 // Rock irises (kakitsubata) from the 1892 book.
 import type { Builder } from "../../construct/builder.ts";
 import { C0, R } from "../../construct/geo.ts";
-import { DEG, arcA, bowedArc, carve, circleCircle, disc, mirrored, nearest, onCircle, reversed, seg, shortArc, toPath, vadd, vmul, vsub } from "../../construct/compass.ts";
+import { DEG, arcA, bowedArc, carve, disc, mirrored, onCircle, reversed, seg, shortArc, toPath, vadd, vmul, vsub } from "../../construct/compass.ts";
 import type { Circle, Piece, Region, V } from "../../construct/compass.ts";
 
 const iris = "rock-iris";
@@ -103,22 +103,21 @@ function heartAt(x: number, y: number, half: number, r: number, point: number): 
   return [...right, ...flipped(right)].map((p) => (p.t === "L" ? seg(vadd(p.a, [x, 0]), vadd(p.b, [x, 0])) : arcA(vadd(p.c, [x, 0]), p.r, p.a0, p.a1)));
 }
 
-/** An iris bent into a roundel: leaves along the ring, a flower right of the middle and a hanging bud at the top. */
+/** An iris bent into a roundel: leaves inside the ring, a flower right of the middle and a hanging bud at the top. */
 function roundelParts(): Region[][] {
   const O: V = [0, 0];
-  const tipL: V = onCircle(O, 96, -113 * DEG);
-  const tipR: V = onCircle(O, 96, -68 * DEG);
-  const crown: V = [0, 84];
-  const band: Region = [arcA(O, 96, Math.atan2(tipL[1], tipL[0]), Math.atan2(tipR[1], tipR[0]) - 2 * Math.PI), shortArc(through(tipR, [82.5, 0], crown), tipR, crown), shortArc(through(crown, [-84.5, 0], tipL), crown, tipL)];
-
+  const at = (deg: number, r = 91.1): V => onCircle(O, r, deg * DEG);
+  const along = (from: number, to: number, inn: V): Region => [arcA(O, 91.1, from * DEG, to * DEG), shortArc(through(at(to), inn, at(from)), at(to), at(from))];
+  const outerLeft = along(-115, -252, [-84.3, 5.2]);
+  const outerRight = along(70, -14, [72.8, 38.7]);
   const body = heartAt(30, -22, 8, 11.5, -50);
   const bodyRoom = heartAt(30, -22, 8, 13.3, -53.5);
   const left = disc([-6, -30], 18.5);
   const leftRoom = disc([-6, -30], 20.3);
   const right = lens([47, -15], [81, -21], 9, 4);
   const rightRoom = lens([44, -14], [83.5, -21.5], 10.8, 5.8);
-  const knot = lens([82.5, -23], [92, -25.5], 2.2);
-  const knotRoom = lens([80, -22.4], [94.5, -26.1], 4.2);
+  const knot = lens([82, -23], [91, -25.3], 2.2);
+  const knotRoom = lens([79.5, -22.4], [93.5, -25.9], 4.2);
   const feet = [lens([-26, -60], [-9, -52], 2.6), lens([20, -62.5], [28, -53], 2.4)];
   const feetRooms = [lens([-28.5, -61.2], [-6.5, -50.8], 4.4), lens([18.4, -64.4], [29.6, -51.1], 4.2)];
   const fingers = [[9, 5], [19.5, 10], [30, 13], [40.5, 12], [51, 10]].map(([x, top]) => lens([x, -16], [x, top], 3.3));
@@ -136,15 +135,9 @@ function roundelParts(): Region[][] {
 
   const mid = leaf([-10, 70], [-73, 0], [-40, -57], [-66, 0], [-10, 56]);
   const up = leaf([78, -15], [70.5, 20], [27, 64], [61, 20]);
-  const lowTip: V = onCircle(O, 96, -82 * DEG);
-  const low = leaf([81, -24], [57, -57], lowTip, [51, -51]);
-  const lowIn = through(lowTip, [51, -51], [81, -24]);
-  const lowOff: Circle = { c: lowIn.c, r: lowIn.r + 1.8 };
-  const under = through(tipL, [0, -77], [17, -68]);
-  const land: V = nearest(circleCircle(O, 96, lowOff.c, lowOff.r), lowTip);
-  const endLow: V = nearestOn(lowOff, [77, -22]);
-  const endUnder: V = nearestOn(under, [70, -13]);
-  const bottom: Region = [arcA(O, 96, Math.atan2(tipL[1], tipL[0]), Math.atan2(land[1], land[0])), shortArc(lowOff, land, endLow), seg(endLow, endUnder), shortArc(under, endUnder, tipL)];
+  const sweeps = [leaf([84, -27.5], [66.9, -60.2], [35, -80], [63.5, -57.2]), leaf([80, -27.5], [55.3, -62.5], [17, -83], [52.3, -59.2]), leaf([76, -27.5], [46.3, -61.5], [5, -80], [43.6, -57.9])];
+  const sweepRooms = [leaf([81, -25], [56.5, -63.8], [14, -85.2], [51, -57.8]), leaf([77, -25], [47.5, -62.8], [2, -81.5], [42.3, -56.4])];
+  const bottom = leaf(at(-111), [0, -87], [20, -67], [0, -77]);
   const curlOut = through([12, -2], [-22, 19], [-44, -8]);
   const curlIn: Circle = { c: curlOut.c, r: curlOut.r - 7.5 };
   const turnIn: V = vadd(curlIn.c, vmul(vsub([-44, -8], curlOut.c), curlIn.r / curlOut.r));
@@ -158,8 +151,8 @@ function roundelParts(): Region[][] {
   const stalk = [blade([45, 4], [36, 44], 4, 1.6), lens([37, 43], [26, 53], 2.2), lens([38.5, 39], [27, 38], 2)];
 
   return [
-    carve([band], [knotRoom, ...sepalRooms]),
-    [...carve([bottom], flowerRooms), ...carve([low], flowerRooms)],
+    [outerLeft, ...carve([outerRight], [knotRoom])],
+    [...carve([bottom], [...sweepRooms, ...flowerRooms]), ...sweeps.flatMap((one) => carve([one], flowerRooms))],
     [...carve([mid], budRooms), ...carve([up], flowerRooms), ...carve([curl], [...flowerRooms, fingerRooms[0]])],
     stalk,
     [...carve([left], [bodyRoom, blade([-11, -39], [5, -23], 3.6, 1.8)]), ...carve([right], [bodyRoom]), knot, ...feet],
@@ -171,6 +164,6 @@ function roundelParts(): Region[][] {
 /** An iris bent into a roundel inside a thin ring. */
 export function kakitsubataHanaNoMaruBuild(c: Builder): void {
   c.precision(2);
-  c.guideCircle(C0, R);
+  c.ring("ring-thread", R, 3.1);
   for (const part of roundelParts()) c.group(() => c.fill(iris, toPath(part, { k: 1 }), "evenodd"));
 }
