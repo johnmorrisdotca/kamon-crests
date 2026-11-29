@@ -30,16 +30,27 @@ function irisParts(edge: (along: number, inward: number) => V): Region[][] {
   const fingers = [-18, -12, -6, 0, 6, 12, 18].map((x): Region => [seg([x - 2.1, -19], [x - 2.1, -7.6]), arcA([x, -7.6], 2.1, Math.PI, 0), seg([x + 2.1, -7.6], [x + 2.1, -19]), seg([x + 2.1, -19], [x - 2.1, -19])]);
   const body = carve([heart(9, [0, -52.5])], [lens([0, -22], [0, -43], 4.2)]);
   const room = heart(10.8, [0, -55.5]);
-  const fall = lens([-4, -29.5], [40.5, -33.5], 9.5, 6.5);
-  const mark = lens([19.5, -28.6], [35.5, -32.4], 3.5);
-  const drop = lens([22, -29.3], [33, -31.9], 1.8);
-  const along = lens([4.5, -59.5], [32.5, -40], 2.6);
-  const side: Region = [seg(edge(7, 1.6), edge(110, 1.6)), bowedArc(edge(110, 1.6), edge(7, 1.6), -3)];
-  const right = [lens([29, -17], [51, -2.5], 3.2), lens([40, -22.5], [73, -2.5], 4)];
-  const left = [blade([-66, -3], [-16, -57.5], 7.2, 4.2), blade([-54, -13.5], [-37, -25.5], 3, 0.5), blade([-57, -3], [-30, -21.5], 5.5, 1.5), lens([-7, -56.5], [-28, -41.5], 2.3)];
+  const fall = lens([-6, -30], [44, -32.5], 10.5, 7.5);
+  const over = lens([-9, -30], [46.6, -32.6], 12.4, 9.4);
+  const mark = lens([20.5, -28.6], [38.5, -32.2], 3.8);
+  const drop = lens([23.5, -29.3], [35.5, -31.7], 1.9);
+  const rooms = [room, over, flipped(over)];
+  const side: Region = [seg(edge(7, 1.6), edge(112, 1.6)), bowedArc(edge(112, 1.6), edge(7, 1.6), -3.6)];
+  const tip: Region = [seg(edge(75, 1.6), edge(112, 1.6)), bowedArc(edge(112, 1.6), edge(75, 1.6), -2.4)];
+  const leaves = [
+    side,
+    flipped(tip),
+    lens([4, -57], [36, -35], 2.8),
+    blade([-66, -3], [-13, -59], 7.4, 2),
+    blade([-55, -13.5], [-30, -33], 3.2, 0),
+    lens([-57, -3], [-24, -27], -1, 4.5),
+    lens([-8, -55], [-33, -34.5], 3.4),
+    lens([26, -19], [51, -2], 3.4),
+    lens([36, -25], [73, -2.5], 4.4),
+  ];
 
   return [
-    [side, along, ...left, ...right],
+    leaves.flatMap((leaf) => carve([leaf], rooms)),
     [...carve([fall], [room, mark]), drop, ...carve([flipped(fall)], [room, flipped(mark)]), flipped(drop)],
     [...body, lens([0, -28.5], [0, -40.5], 2.3), lens([-10, -64.5], [-2, -56.5], 2.4)],
     fingers,
