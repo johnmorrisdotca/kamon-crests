@@ -6,6 +6,22 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **丸に三つ羽根 (`maru-ni-mitsu-hane`).** A shuttlecock seen from above in a ring: a bead, three spokes and three curved vanes sweeping round towards the middle. Measured from frame 8 of the 1892 crest book.
+- **三つ独楽 (`mitsu-goma`).** Three spinning tops seen side on turn a third of a turn apart, their points meeting in the middle. Measured from frame 33 of the 1892 crest book.
+- **三つ組合せ卍崩し (`mitsu-kumiawase-manji-kuzushi`).** Three loose-manji squares joined on a slant, as 三ッ組合まんじくづし in frame 30 of the 1892 book Measured from frame 30 of the 1892 crest book.
+- **柳生笠 (`yagyu-gasa`).** Two broad Yagyū hats side by side, the back one half hidden, as 柳生笠 in frame 16 of the 1892 book Measured from frame 16 of the 1892 crest book.
+- **違い弓 (`chigai-yumi`).** Two strung bows cross as mirror images, the one from the upper left in front. Measured from frame 42 of the 1892 crest book.
+- **三つ横槌 (`mitsu-yoko-tsuchi`).** Three rounded mallet heads meet at their feet, one up and two pointing down to either side, each with its face and a stub of its handle. Measured from frame 23 of the 1892 crest book.
+- **中輪に玉 (`chuwa-ni-tama`).** One sacred jewel fills a ring, three loops inside it rising to its point. Measured from frame 21 of the 1892 crest book.
+- **三つ輪宝 (`mitsu-rinpo`).** A six-spoked wheel in a ring, with a large pointed knob on the rim between each pair of spokes. Measured from frame 13 of the 1892 crest book.
+- **霞月 (`kasumi-zuki`).** Three offset rounded bars joined into one haze, with a thin crescent cut out of it. Measured from frame 23 of the 1892 crest book.
+- **丸に三つ盛り丁子 (`maru-ni-mitsumori-choji`).** A ring surrounds three cloves: one stands upright, and two bent cloves cross at their feet below it. Measured from frame 12 of the 1892 crest book.
+- **米津笹 (`yonezu-zasa`).** Two sparrows meet beak to beak below nine bamboo-grass leaves, with tiered flight feathers inside two rings. Measured from frame 38 of the 1892 crest book.
+- **五つ唐辛子 (`itsutsu-togarashi`).** Five stalked chili pods about a round hub, one upright, with a lens leaf between each pair. Measured from frame 21 of the 1892 crest book.
+- **三つ唐辛子 (`mitsu-togarashi`).** Three chili pods turn to the left about a small round hub inside a thread ring, each with a pointed inner shape and a middle line left white, and a three-pointed leaf stands between each pair. Measured from frame 21 of the 1892 crest book.
+
 ## [0.36.0] - 2026-11-28
 
 ### Added
@@ -24,9 +40,7 @@ All notable changes to this project are written here. The format follows
 - **小の字菱 (`sho-no-ji-bishi`).** A lozenge cut into three by two bowed white lines, the stem and side strokes of 小. Measured from frame 43 of the 1892 crest book.
 - **三つ瓶子 (`mitsu-heishi`).** Three broad sake flasks stand one above two, the upper one in front. Measured from frame 10 of the 1892 crest book.
 - **丸に瓶子 (`maru-ni-heishi`).** A broad sake flask with a cap of folded silk and two tasselled cords, in a ring drawn at the cell's width. Measured from frame 10 of the 1892 crest book.
-- **丸に三つ羽根 (`maru-ni-mitsu-hane`).** A shuttlecock seen from above in a ring: a bead, three spokes and three curved vanes sweeping round towards the middle. Measured from frame 8 of the 1892 crest book.
 - **三つ羽根 (`mitsu-hane`).** A shuttlecock seen from the side, three curved vanes on its stem and a bead at its foot. Measured from frame 8 of the 1892 crest book.
-- **三つ独楽 (`mitsu-goma`).** Three spinning tops seen side on turn a third of a turn apart, their points meeting in the middle. Measured from frame 33 of the 1892 crest book.
 - **一つ独楽 (`hitotsu-goma`).** A spinning top seen from a little above: a lens-shaped face with lenses inside it, a band and a cone to its spindle. Measured from frame 33 of the 1892 crest book.
 - **開き文 (`hiraki-bumi`).** An opened letter, its sheet spread to the left and the rest still rolled up on the right. Measured from frame 32 of the 1892 crest book.
 - **三つ笠の丸 (`mitsu-kasa-no-maru`).** Three hats seen from below, their brims meeting tip to tip on one round, as 三ッかさの丸 in frame 16 of the 1892 book Measured from frame 16 of the 1892 crest book.
@@ -47,17 +61,6 @@ All notable changes to this project are written here. The format follows
 - **六つ瓢箪 (`mutsu-hyotan`).** Six gourds turning like a pinwheel, as 六ッ瓢箪 in frame 44 of the 1892 book Measured from frame 44 of the 1892 crest book.
 - **結び瓢箪 (`musubi-hyotan`).** Two gourds back to back, joined at the top, as むすびひようたん in frame 44 of the 1892 book Measured from frame 44 of the 1892 crest book.
 - **三つ鞠挟み (`mitsu-maribasami`).** Three six-point ball holders meeting at the middle, as 三ッまりばさみ in frame 30 of the 1892 book Measured from frame 30 of the 1892 crest book.
-- **三つ組合せ卍崩し (`mitsu-kumiawase-manji-kuzushi`).** Three loose-manji squares joined on a slant, as 三ッ組合まんじくづし in frame 30 of the 1892 book Measured from frame 30 of the 1892 crest book.
-- **柳生笠 (`yagyu-gasa`).** Two broad Yagyū hats side by side, the back one half hidden, as 柳生笠 in frame 16 of the 1892 book Measured from frame 16 of the 1892 crest book.
-- **違い弓 (`chigai-yumi`).** Two strung bows cross as mirror images, the one from the upper left in front. Measured from frame 42 of the 1892 crest book.
-- **三つ横槌 (`mitsu-yoko-tsuchi`).** Three rounded mallet heads meet at their feet, one up and two pointing down to either side, each with its face and a stub of its handle. Measured from frame 23 of the 1892 crest book.
-- **中輪に玉 (`chuwa-ni-tama`).** One sacred jewel fills a ring, three loops inside it rising to its point. Measured from frame 21 of the 1892 crest book.
-- **三つ輪宝 (`mitsu-rinpo`).** A six-spoked wheel in a ring, with a large pointed knob on the rim between each pair of spokes. Measured from frame 13 of the 1892 crest book.
-- **霞月 (`kasumi-zuki`).** Three offset rounded bars joined into one haze, with a thin crescent cut out of it. Measured from frame 23 of the 1892 crest book.
-- **丸に三つ盛り丁子 (`maru-ni-mitsumori-choji`).** A ring surrounds three cloves: one stands upright, and two bent cloves cross at their feet below it. Measured from frame 12 of the 1892 crest book.
-- **米津笹 (`yonezu-zasa`).** Two sparrows meet beak to beak below nine bamboo-grass leaves, with tiered flight feathers inside two rings. Measured from frame 38 of the 1892 crest book.
-- **五つ唐辛子 (`itsutsu-togarashi`).** Five stalked chili pods about a round hub, one upright, with a lens leaf between each pair. Measured from frame 21 of the 1892 crest book.
-- **三つ唐辛子 (`mitsu-togarashi`).** Three chili pods turn to the left about a small round hub inside a thread ring, each with a pointed inner shape and a middle line left white, and a three-pointed leaf stands between each pair. Measured from frame 21 of the 1892 crest book.
 - **三つ盛り三階菱 (`mitsumori-sangai-bishi`).** Three equal three-tier lozenges stand as a pyramid, one above and two below, the lower pair's tops on the upper one's widest corners, with thin white seams between. Measured from frame 43 of the 1892 crest book.
 - **違い菱 (`chigai-bishi`).** Two equal lozenge rings stand side by side and link, the right ring over the left at the upper crossing and under it at the lower, with narrow white gaps. Measured from frame 43 of the 1892 crest book.
 - **三つ黒松 (Three black pines).** Three oval sprays turn about the centre. Thirty ruled needles leave each round hub, which has three small paper eyes. Measured from frame 30 of the 1892 crest book.
