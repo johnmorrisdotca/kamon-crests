@@ -2,7 +2,7 @@
 
 /**
  * The crest 十文字 (Plain cross), `jumonji`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 1 shapes, 215 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 1 shapes, 217 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M80 6.11h40v73.89h73.89v40h-73.89v73.89h-40v-73.89h-73.89v-40h73.89z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M79.5 6.21h41v73.29h73.29v41h-73.29v73.29h-41v-73.29h-73.29v-41h73.29z\"/></svg>";
 
 export default svg;
 export { svg };

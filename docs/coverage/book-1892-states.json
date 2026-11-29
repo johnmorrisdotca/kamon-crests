@@ -5741,7 +5741,11 @@
       "status": "held"
     },
     "42-L-4-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "jumonji",
+        "maru-ni-jumonji"
+      ]
     },
     "42-L-4-3": {
       "status": "missing"
@@ -6234,8 +6238,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 777,
-      "missing": 435,
+      "drawn": 778,
+      "missing": 434,
       "held": 84
     },
     "frames": {
@@ -6463,8 +6467,8 @@
       },
       "42": {
         "cells": 32,
-        "drawn": 11,
-        "missing": 17,
+        "drawn": 12,
+        "missing": 16,
         "held": 4
       },
       "43": {
@@ -6933,8 +6937,8 @@
       },
       "42L": {
         "cells": 16,
-        "drawn": 4,
-        "missing": 8,
+        "drawn": 5,
+        "missing": 7,
         "held": 4
       },
       "43R": {

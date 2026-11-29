@@ -4,6 +4,8 @@
 // docs/provenance.md.
 import { RING_GAP, RING_WEIGHT } from "../construct/builder.ts";
 import type { Builder } from "../construct/builder.ts";
+import { carve, disc, onPage as framePoint, seg, toPath } from "../construct/compass.ts";
+import type { Placing, Region } from "../construct/compass.ts";
 import { C0, CX, CY, R, circle, poly } from "../construct/geo.ts";
 import type { Pt } from "../construct/geo.ts";
 import { SHINSEN_MONCHO, READ } from "./books.ts";
@@ -125,9 +127,29 @@ const crossBuild = (c: Builder, part: string, w: number, tip: number): void => {
   c.fill(part, poly(onPage([[-h, reach], [h, reach], [h, h], [reach, h], [reach, -h], [h, -h], [h, -reach], [-h, -reach], [-h, -h], [-reach, -h], [-reach, h], [-h, h]])));
 };
 
+/**
+ * The cross of the ringed 十文字 as the 1892 book prints it, in the crest's own frame (the centre at 0, y up, the layout circle at
+ * 100): the ring and the cross are one piece of black, the four arms running out into the ring, so what is left white is four
+ * quadrants, each bounded by two arm edges and an arc of the ring's inner circle. Each arm edge is a line ruled full length. The ring
+ * is struck first; the cross is the layout circle with the four corners between the arms cut out of it, and overlaps the ring.
+ */
+const crossInRingBuild = (c: Builder, part: string, ring: number, arm: number): void => {
+  const placing: Placing = { k: R / 100 };
+  const h = arm / 2;
+  c.ring("ring-medium", R, ring * placing.k);
+  for (const side of [-1, 1]) {
+    c.guideLine(framePoint([side * h, -100], placing), framePoint([side * h, 100], placing));
+    c.guideLine(framePoint([-100, side * h], placing), framePoint([100, side * h], placing));
+  }
+  const corner = (sx: number, sy: number): Region => [seg([sx * h, sy * h], [sx * 200, sy * h]), seg([sx * 200, sy * h], [sx * 200, sy * 200]), seg([sx * 200, sy * 200], [sx * h, sy * 200]), seg([sx * h, sy * 200], [sx * h, sy * h])];
+  c.fill(part, toPath(carve([disc([0, 0], 100)], [corner(1, 1), corner(-1, 1), corner(-1, -1), corner(1, -1)]), placing));
+};
+
+const JUMONJI_PLACE = { en: "left page, fourth row, second column counted from the right: 丸ニ十文字 (measured, and drawn with compass and ruler)", ja: "左頁、四段目、右から二列目「丸ニ十文字」（寸法を測り、コンパスと定規で描いたもの）" };
+
 export const jumonji = defineCrest({
   id: "jumonji",
-  measured: "Three public pictures of the ringed cross, read along the level line through the centre and across an arm, in each picture's own units (the Wikimedia Commons pictures Japanese Crest maru ni jyuji, Maru ni Jūmonji - Hongō and Maru ni Jūmonji - Hongō Miyakonojō Shimazu): an arm is 0.212, 0.245 and 0.202 of the length from one arm's end to the opposite one's, the median 0.212. No unringed picture was found, so the cross is the ringed crest's.",
+  measured: "Measured from the cell of the ringed cross (the book prints no plain one), at the middle of its printed lines: an arm is 57.5 pixels across, the cross 261 pixels from one arm's end to the opposite one's (the diameter of the ring's inner circle), so an arm is 0.22 of the length.",
   name: { en: "Plain cross", ja: "十文字" },
   reading: "じゅうもんじ",
   romaji: "jūmonji",
@@ -139,15 +161,16 @@ export const jumonji = defineCrest({
     en: "Two bars crossing square, each about a fifth of the cross's length across. Four lines along the arms' edges and four across their ends are ruled full length; the corners of the arm ends stand on the outer circle.",
     ja: "同じ太さの二本の棒を直角に交わらせます。棒の太さは全長の約5分の1です。腕の縁に沿う直線四本と、腕の先に沿う直線四本を端から端まで引き、腕の先の角は外円の上に置きます。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 42, place: JUMONJI_PLACE, read: "2026-11-29", measured: true },
   build(c) {
-    // 40 across an arm and the end's corners on the layout circle: an arm 0.213 of the cross's length, the pictures' median being 0.212.
-    crossBuild(c, "cross", 40, R);
+    // 41 across an arm and the end's corners on the layout circle: an arm 0.219 of the cross's length, the cell's being 0.22.
+    crossBuild(c, "cross", 41, R);
   },
 });
 
 export const maruNiJumonji = defineCrest({
   id: "maru-ni-jumonji",
-  measured: "The same three pictures, read along the level line through the centre as parts of the ring's inner width: ring 0.081, 0.081 and 0.089 of the outer diameter (the package's 0.087), the cross's length 0.963, 0.837 and 0.876 of the inner width (median 0.876) and an arm 0.204, 0.206 and 0.177 of it (median 0.204), so a white gap is left between each arm's end and the ring, 0.015, 0.068 and 0.052 of the diameter. The third picture is the Miyakonojō Shimazu crest.",
+  measured: "Measured from the book's cell on the frame's pixels, outer edge of the outer circle 157.9 from the centre: the ring 0.175 of the outer radius from its outer edge to the middle of its inner line (the package's 0.175), the arms 57.5 across between the middle of their lines, 0.364 of the outer radius. The arms end in the ring, as printed, so the ring and the cross are one black piece. The print is a little uneven (the vertical arm 59 across, the level one 56); the drawing makes the arms equal.",
   name: { en: "Plain cross in a circle", ja: "丸に十文字" },
   reading: "まるにじゅうもんじ",
   romaji: "maru ni jūmonji",
@@ -156,13 +179,12 @@ export const maruNiJumonji = defineCrest({
   families: [fam("Shimazu", "島津", "しまづ")],
   aliases: ["丸に十の字", "ringed cross"],
   construction: {
-    en: "A cross inside a ring about a tenth of the diameter thick, its arms 32 across, the corners of their ends on a circle 0.9 of the ring's inner radius, so a white gap is left between each arm and the ring.",
-    ja: "直径の約10分の1の太さの輪の中に、腕の太さ32の十字を置きます。腕の先の角は輪の内側の半径の0.9の円の上にあり、輪との間に白いすき間が残ります。",
+    en: "A cross whose four arms run out into a ring about a tenth of the diameter thick, so the ring and the cross are one black piece and four white quadrants are left, each between two arm edges and an arc of the ring's inner circle. The arms are 0.36 of the outer radius across.",
+    ja: "直径の約10分の1の太さの輪に、四本の腕が輪までのびる十字を置きます。輪と十字は一つの黒い形になり、腕の縁二本と輪の内側の円の弧にかこまれた白い四つの部分が残ります。腕の太さは外円の半径の約0.36です。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 42, place: JUMONJI_PLACE, read: "2026-11-29", measured: true },
   build(c) {
-    c.ring("ring-medium");
-    // The pictures' medians: the cross 0.876 of the ring's inner width long and an arm 0.204, that is 138.8 and 32.3 of the inner width 158.4.
-    crossBuild(c, "cross", 32, 71);
+    crossInRingBuild(c, "cross", 17.5, 36.5);
   },
 });
 
