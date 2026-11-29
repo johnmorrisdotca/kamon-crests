@@ -2,7 +2,6 @@
 import { C0, R } from "../construct/geo.ts";
 import { DEG, arcTo, circleCircle, nearest, onPage, toPath, touch } from "../construct/compass.ts";
 import type { Circle, Placing, Region, V } from "../construct/compass.ts";
-import { RING_GAP } from "../construct/builder.ts";
 import { READ, SHINSEN_MONCHO } from "./books.ts";
 import { rightThreeTomoe, tomoePlateBuild } from "./drawn/tomoe-plate.ts";
 import { itakuraTomoeUnit, ringedThreeTomoe, tomoeRimBuild } from "./drawn/tomoe-rim.ts";
@@ -27,15 +26,6 @@ export const comma = (deg: number): Region => {
   const cut = nearest(circleCircle(head(deg).c, 45, swirl(deg - 120).c, 66), spoke(40, deg - 75));
 
   return [arcTo(RIM, behind, own, false), arcTo(head(deg), own, cut, false), arcTo(swirl(deg - 120), cut, behind, true)];
-};
-
-/** Lays out the tomoe in the circle of radius `ro` on the page: the outer circle, the three spokes, each spoke's head and swirl, then the commas one by one. The heads lead clockwise; `mirror` turns the whole the other way. */
-const tomoeBuild = (c: Parameters<(typeof hidariMitsuTomoe)["build"]>[0], ro: number, mirror: boolean): void => {
-  const placing: Placing = { k: ro / RIM.r, mirror };
-  c.guideCircle(C0, ro);
-  c.guideSpokes(3, 0, ro);
-  for (const circ of [head(0), swirl(0)]) c.guideCircle(onPage(circ.c, placing), circ.r * placing.k);
-  for (const deg of [0, 120, 240]) c.fill("tomoe", toPath([comma(deg)], placing));
 };
 
 export const hidariMitsuTomoe = defineCrest({
