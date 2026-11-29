@@ -3761,10 +3761,17 @@
       ]
     },
     "29-L-4-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hidari-manji",
+        "migi-manji"
+      ]
     },
     "30-R-1-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-hidari-manji"
+      ]
     },
     "30-R-1-2": {
       "status": "drawn",
@@ -6231,8 +6238,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 776,
-      "missing": 435,
+      "drawn": 778,
+      "missing": 433,
       "held": 85
     },
     "frames": {
@@ -6382,14 +6389,14 @@
       },
       "29": {
         "cells": 32,
-        "drawn": 21,
-        "missing": 7,
+        "drawn": 22,
+        "missing": 6,
         "held": 4
       },
       "30": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 7,
+        "drawn": 26,
+        "missing": 6,
         "held": 0
       },
       "31": {
@@ -6774,14 +6781,14 @@
       },
       "29L": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 1,
+        "drawn": 13,
+        "missing": 0,
         "held": 3
       },
       "30R": {
         "cells": 16,
-        "drawn": 15,
-        "missing": 1,
+        "drawn": 16,
+        "missing": 0,
         "held": 0
       },
       "30L": {

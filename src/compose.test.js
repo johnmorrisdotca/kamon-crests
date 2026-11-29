@@ -150,7 +150,7 @@ describe("composing", () => {
       if (sameDrawing(made.shapes, (await construction(ringed.id)).shapes, 0.05)) same.push(ringed.id);
     }
     expect(same.length).toBeGreaterThanOrEqual(20);
-    for (const id of ["maru-ni-ume-bachi", "maru-ni-katabami", "maru-ni-kikyo", "maru-ni-mitsu-icho", "maru-ni-omodaka", "maru-ni-hidari-mitsu-tomoe", "maru-ni-hidari-manji", "maru-ni-agehacho"]) expect(same).toContain(id);
+    for (const id of ["maru-ni-ume-bachi", "maru-ni-katabami", "maru-ni-kikyo", "maru-ni-mitsu-icho", "maru-ni-omodaka", "maru-ni-hidari-mitsu-tomoe", "maru-ni-agehacho"]) expect(same).toContain(id);
   });
 
   const COMBOS = [

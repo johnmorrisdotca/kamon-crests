@@ -9529,13 +9529,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Left manji · 左万字 (`hidari-manji`)
 
-A square of nine equal cells, three by three, with four narrow white slits: from each side a slit one cell long runs in beside the middle cell, all four turning the same way, so the top arm bends left. A cell is 0.31 of the width and a slit 0.03. Twelve lines are ruled full length; the outer corners stand on the outer circle.
+A square of nine equal cells, three by three, with four narrow white slits: from each side a slit one cell long runs in beside the middle cell, all four turning the same way, so the top arm bends left. A cell is 0.31 of the width and a slit 0.04. Twelve lines are ruled full length; the outer corners stand on the outer circle.
 
-同じ大きさのマス目を縦横に三つずつ並べた正方形に、細い白いすき間を四つ入れます。すき間は各辺からマス目一つ分の長さで、中央のマス目の横まで入ります。四つとも同じ向きにそろえるので、いちばん上の腕は左に曲がります。マス目は正方形の幅の0.31、すき間は0.03です。直線十二本を端から端まで引き、外側の角は外円の上に置きます。
+同じ大きさのマス目を縦横に三つずつ並べた正方形に、細い白いすき間を四つ入れます。すき間は各辺からマス目一つ分の長さで、中央のマス目の横まで入ります。四つとも同じ向きにそろえるので、いちばん上の腕は左に曲がります。マス目は正方形の幅の0.31、すき間は0.04です。直線十二本を端から端まで引き、外側の角は外円の上に置きます。
 
 Note: The manji (卍) is a Buddhist sign used as a Japanese family crest for centuries; it is unrelated to the Nazi swastika. (卍（まんじ）は仏教のしるしで、古くから日本の家紋に使われてきました。ナチスのハーケンクロイツとは関係がありません。)
 
-Measured: The Wikimedia Commons picture Japanese Crest Maru ni Hidari Mannji, read along the level line through the centre and the rows above it in its own pixels (688 across): the square 326 across, every cell 102 and every slit 10 (0.314 and 0.031 of the width), and read against the ringed manji of the 1892 crest book (frame 30, right page, first row, fourth column: 丸にまんじ), where the square is 0.555 of the ring's outer width, the picture's being 0.586. No unringed picture was found, so the manji is the ringed crest's, its corners on the outer circle.
+Measured: Measured from the book's cell, in its pixels, between the middles of its lines: the square 235.8 across and 226.5 high, read as 231; the four slits 8.7 across (8.5 to 9), the slit lengths 72 to 92, read as one cell; so a cell is 71.2 (0.31 of the width) and a slit 0.122 of a cell (0.038 of the width). The slits sit 26 to 45 from the middle, read as even. The drawing takes the square's corners on the outer circle.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, fourth row, fourth column counted from the right: 左まんぢ (measured, and drawn with compass and ruler) (左頁、四段目、右から四列目「左まんぢ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 13 guides, 1 shapes, 18 steps.
 
@@ -9617,19 +9619,23 @@ The left manji turned the other way: the same cells and slits, mirrored, so the 
 
 Note: The manji (卍) is a Buddhist sign used as a Japanese family crest for centuries; it is unrelated to the Nazi swastika. (卍（まんじ）は仏教のしるしで、古くから日本の家紋に使われてきました。ナチスのハーケンクロイツとは関係がありません。)
 
-Measured: The same picture as the left manji, turned the other way: the same cells and slits, mirrored about the upright line through the centre.
+Measured: The left manji of the book's cell (frame 29, left page, fourth row, fourth column), mirrored about the upright line through the centre: the same cells and slits.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, fourth row, fourth column counted from the right: 左まんぢ, turned the other way (measured, and drawn with compass and ruler) (左頁、四段目、右から四列目「左まんぢ」を左右反転（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 13 guides, 1 shapes, 18 steps.
 
 ## Left manji in a circle · 丸に左万字 (`maru-ni-hidari-manji`)
 
-The left manji inside a ring about a tenth of the diameter thick, its corners a narrow white from the ring, struck in place.
+The left manji inside a ring about a tenth of the diameter thick, its corners on the ring's inner edge, a slit 0.135 of a cell, struck in place.
 
-直径の約10分の1の太さの輪の内側に左万字を置きます。角は輪から細い白線一本分だけ離し、その場で描きます。
+直径の約10分の1の太さの輪の内側に左万字を置きます。角は輪の内側の縁に置き、すき間はマス目の0.135にして、その場で描きます。
 
 Note: The manji (卍) is a Buddhist sign used as a Japanese family crest for centuries; it is unrelated to the Nazi swastika. (卍（まんじ）は仏教のしるしで、古くから日本の家紋に使われてきました。ナチスのハーケンクロイツとは関係がありません。)
 
-Measured: The Wikimedia Commons picture Japanese Crest Maru ni Hidari Mannji, read along the level line through the centre in its own pixels (688 across): the ring 556 across and 40 thick (0.072 of the diameter; the package's ring is 0.087, which is kept), the square 326 across, so its corners stand 7.5 inside the ring's inner edge, every cell 102 and every slit 10. The 1892 crest book's 丸にまんじ (frame 30, right page, first row, fourth column) draws the same square in a ring.
+Measured: Measured from the book's cell, in its pixels, the outer edge of the outer circle 153.4 from the centre: the ring 25.7 wide (0.167 of the outer radius, as the package's ring), the square read as even, 182 across between the middles of its lines (the print is 187 across and 177 high), its corners standing on the inner circle, where the print has them touch the ring; the four slits 7.5 across and one cell long, a cell 55.7, so a slit is 0.135 of a cell.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, right page, first row, first column counted from the right: 丸にまんじ (measured, and drawn with compass and ruler) (右頁、一段目、右から一列目「丸にまんじ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 14 guides, 2 shapes, 22 steps.
 

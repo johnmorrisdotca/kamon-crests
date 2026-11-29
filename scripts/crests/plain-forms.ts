@@ -2,7 +2,7 @@
 // the manji. Each is the space between full-length ruled lines, or a disc or ring struck about the centre. The proportions are numbers
 // measured from public pictures and from the 1892 crest book, never traced; the sources are named beside each build and in
 // docs/provenance.md.
-import { RING_GAP, RING_WEIGHT } from "../construct/builder.ts";
+import { RING_WEIGHT } from "../construct/builder.ts";
 import type { Builder } from "../construct/builder.ts";
 import { C0, CX, CY, R, circle, poly } from "../construct/geo.ts";
 import type { Pt } from "../construct/geo.ts";
@@ -277,13 +277,12 @@ export const sumikiriKaku = defineCrest({
  * manji. From each side a slit one cell long runs in beside the middle cell; the four turn the same way. In the crest's own frame
  * (x to the right and y up) the cells are `c` across and a slit `s`, so the square is 3c + 2s across; the twelve lines through the
  * cells' edges, six upright and six level, are ruled full length, and the outline is the space between them, with the slits cut in.
- * `hand` is 1 for the left manji (the top arm bends to the left) and -1 for the right one, its mirror image.
+ * `slitOfCell` is the slit's width as a part of a cell. `hand` is 1 for the left manji (the top arm bends to the left) and -1 for the right one, its mirror image.
  */
-const manjiBuild = (c: Builder, part: string, tip: number, hand: 1 | -1): void => {
-  // The picture's cell is 102 and its slit 10: a slit is 0.098 of a cell.
+const manjiBuild = (c: Builder, part: string, tip: number, hand: 1 | -1, slitOfCell: number): void => {
   const a = tip / Math.SQRT2;
-  const cell = a / (1.5 + 10 / 102);
-  const slit = (cell * 10) / 102;
+  const cell = a / (1.5 + slitOfCell);
+  const slit = cell * slitOfCell;
   const [near, far] = [cell / 2, cell / 2 + slit];
   c.guideCircle(C0, R);
   for (const side of [-1, 1]) {
@@ -300,8 +299,9 @@ const manjiBuild = (c: Builder, part: string, tip: number, hand: 1 | -1): void =
 
 export const hidariManji = defineCrest({
   id: "hidari-manji",
-  measured: "The Wikimedia Commons picture Japanese Crest Maru ni Hidari Mannji, read along the level line through the centre and the rows above it in its own pixels (688 across): the square 326 across, every cell 102 and every slit 10 (0.314 and 0.031 of the width), and read against the ringed manji of the 1892 crest book (frame 30, right page, first row, fourth column: 丸にまんじ), where the square is 0.555 of the ring's outer width, the picture's being 0.586. No unringed picture was found, so the manji is the ringed crest's, its corners on the outer circle.",
+  measured: "Measured from the book's cell, in its pixels, between the middles of its lines: the square 235.8 across and 226.5 high, read as 231; the four slits 8.7 across (8.5 to 9), the slit lengths 72 to 92, read as one cell; so a cell is 71.2 (0.31 of the width) and a slit 0.122 of a cell (0.038 of the width). The slits sit 26 to 45 from the middle, read as even. The drawing takes the square's corners on the outer circle.",
   note: MANJI_NOTE,
+  source: { ...SHINSEN_MONCHO, frame: 29, place: { en: "left page, fourth row, fourth column counted from the right: 左まんぢ (measured, and drawn with compass and ruler)", ja: "左頁、四段目、右から四列目「左まんぢ」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   name: { en: "Left manji", ja: "左万字" },
   reading: "ひだりまんじ",
   romaji: "hidari manji",
@@ -310,18 +310,19 @@ export const hidariManji = defineCrest({
   families: [],
   aliases: ["manji", "卍", "左卍"],
   construction: {
-    en: "A square of nine equal cells, three by three, with four narrow white slits: from each side a slit one cell long runs in beside the middle cell, all four turning the same way, so the top arm bends left. A cell is 0.31 of the width and a slit 0.03. Twelve lines are ruled full length; the outer corners stand on the outer circle.",
-    ja: "同じ大きさのマス目を縦横に三つずつ並べた正方形に、細い白いすき間を四つ入れます。すき間は各辺からマス目一つ分の長さで、中央のマス目の横まで入ります。四つとも同じ向きにそろえるので、いちばん上の腕は左に曲がります。マス目は正方形の幅の0.31、すき間は0.03です。直線十二本を端から端まで引き、外側の角は外円の上に置きます。",
+    en: "A square of nine equal cells, three by three, with four narrow white slits: from each side a slit one cell long runs in beside the middle cell, all four turning the same way, so the top arm bends left. A cell is 0.31 of the width and a slit 0.04. Twelve lines are ruled full length; the outer corners stand on the outer circle.",
+    ja: "同じ大きさのマス目を縦横に三つずつ並べた正方形に、細い白いすき間を四つ入れます。すき間は各辺からマス目一つ分の長さで、中央のマス目の横まで入ります。四つとも同じ向きにそろえるので、いちばん上の腕は左に曲がります。マス目は正方形の幅の0.31、すき間は0.04です。直線十二本を端から端まで引き、外側の角は外円の上に置きます。",
   },
   build(c) {
-    manjiBuild(c, "manji", R, 1);
+    manjiBuild(c, "manji", R, 1, 8.7 / 71.2);
   },
 });
 
 export const migiManji = defineCrest({
   id: "migi-manji",
-  measured: "The same picture as the left manji, turned the other way: the same cells and slits, mirrored about the upright line through the centre.",
+  measured: "The left manji of the book's cell (frame 29, left page, fourth row, fourth column), mirrored about the upright line through the centre: the same cells and slits.",
   note: MANJI_NOTE,
+  source: { ...SHINSEN_MONCHO, frame: 29, place: { en: "left page, fourth row, fourth column counted from the right: 左まんぢ, turned the other way (measured, and drawn with compass and ruler)", ja: "左頁、四段目、右から四列目「左まんぢ」を左右反転（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   name: { en: "Right manji", ja: "右万字" },
   reading: "みぎまんじ",
   romaji: "migi manji",
@@ -334,14 +335,15 @@ export const migiManji = defineCrest({
     ja: "左万字を左右反転した形です。マス目もすき間も同じで、いちばん上の腕が右に曲がります。直線はどれもその場で引きます。",
   },
   build(c) {
-    manjiBuild(c, "manji", R, -1);
+    manjiBuild(c, "manji", R, -1, 8.7 / 71.2);
   },
 });
 
 export const maruNiHidariManji = defineCrest({
   id: "maru-ni-hidari-manji",
-  measured: "The Wikimedia Commons picture Japanese Crest Maru ni Hidari Mannji, read along the level line through the centre in its own pixels (688 across): the ring 556 across and 40 thick (0.072 of the diameter; the package's ring is 0.087, which is kept), the square 326 across, so its corners stand 7.5 inside the ring's inner edge, every cell 102 and every slit 10. The 1892 crest book's 丸にまんじ (frame 30, right page, first row, fourth column) draws the same square in a ring.",
+  measured: "Measured from the book's cell, in its pixels, the outer edge of the outer circle 153.4 from the centre: the ring 25.7 wide (0.167 of the outer radius, as the package's ring), the square read as even, 182 across between the middles of its lines (the print is 187 across and 177 high), its corners standing on the inner circle, where the print has them touch the ring; the four slits 7.5 across and one cell long, a cell 55.7, so a slit is 0.135 of a cell.",
   note: MANJI_NOTE,
+  source: { ...SHINSEN_MONCHO, frame: 30, place: { en: "right page, first row, first column counted from the right: 丸にまんじ (measured, and drawn with compass and ruler)", ja: "右頁、一段目、右から一列目「丸にまんじ」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   name: { en: "Left manji in a circle", ja: "丸に左万字" },
   reading: "まるにひだりまんじ",
   romaji: "maru ni hidari manji",
@@ -350,11 +352,11 @@ export const maruNiHidariManji = defineCrest({
   families: [fam("Hachisuka", "蜂須賀", "はちすか")],
   aliases: ["丸に卍", "丸に左卍", "ringed manji"],
   construction: {
-    en: "The left manji inside a ring about a tenth of the diameter thick, its corners a narrow white from the ring, struck in place.",
-    ja: "直径の約10分の1の太さの輪の内側に左万字を置きます。角は輪から細い白線一本分だけ離し、その場で描きます。",
+    en: "The left manji inside a ring about a tenth of the diameter thick, its corners on the ring's inner edge, a slit 0.135 of a cell, struck in place.",
+    ja: "直径の約10分の1の太さの輪の内側に左万字を置きます。角は輪の内側の縁に置き、すき間はマス目の0.135にして、その場で描きます。",
   },
   build(c) {
     const inner = c.ring("ring-medium");
-    manjiBuild(c, "manji", inner - RING_GAP, 1);
+    manjiBuild(c, "manji", inner, 1, 7.5 / 55.7);
   },
 });
