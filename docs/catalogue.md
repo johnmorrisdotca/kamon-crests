@@ -1,6 +1,6 @@
 # The catalogue
 
-882 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. Written by `pnpm data`; do not edit it by hand.
+896 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -54,6 +54,9 @@
 | 781 | `mitsu-momiji` | 三つ紅葉 | Three maple leaves | kaede | count | none | maple ×3 | 3497 |
 | 742 | `kaede-eda-maru` | 楓枝丸 | Maple bough in a thin ring | kaede | count | ring-thin | maple ×4 | 6038 |
 | 387 | `tatsutagawa` | 立田川 | Tatsuta River maple | kaede | combination | none | maple ×1, stream ×1 | 2695 |
+| 891 | `mukai-kakitsubata-bishi` | 向かい杜若菱 | Facing iris lozenge | kakitsubata | base | none | rock-iris ×2, diamond ×1 | 4684 |
+| 892 | `hitotsu-kakitsubata` | 一つ杜若 | Single iris | kakitsubata | arrangement | none | rock-iris ×1 | 4104 |
+| 893 | `kakitsubata-hana-no-maru` | 杜若花の丸 | Iris flower roundel | kakitsubata | arrangement | ring-thread | rock-iris ×1 | 3288 |
 | 146 | `kaji-no-ha` | 梶の葉 | Paper-mulberry leaf | kaji | base | none | paper-mulberry ×1 | 3742 |
 | 739 | `mitsuba-kaji-no-ha` | 三つ梶の葉 | Three paper-mulberry leaves | kaji | count | none | paper-mulberry ×3 | 10847 |
 | 150 | `maru-ni-kaji-no-ha` | 丸に梶の葉 | Paper-mulberry leaf in a circle | kaji | frame | ring-medium | paper-mulberry ×1 | 3840 |
@@ -194,6 +197,7 @@
 | 454 | `maru-ni-ippon-sugi` | 丸に一本杉 | One cedar in a circle | sugi | base | ring-thin | cedar ×1 | 3532 |
 | 455 | `itowa-ni-sugi` | 糸輪に杉 | Cedar in a thin ring | sugi | form | ring-thread | cedar ×1 | 3521 |
 | 456 | `maru-ni-nihon-sugi` | 丸に二本杉 | Two cedars in a circle | sugi | arrangement | ring-thin | cedar ×2 | 7009 |
+| 890 | `maru-ni-sanbon-sugi` | 丸に三本杉 | Three cedars in a circle | sugi | arrangement | ring-thin | cedar ×3 | 10647 |
 | 457 | `daki-sumire` | 抱き菫 | Embracing violets | sumire | base | none | violet ×2 | 3189 |
 | 429 | `sekichiku` | 石竹 | China pink | sekichiku | base | none | china-pink ×1 | 4787 |
 | 433 | `fusen-sekichiku` | 浮線石竹 | Floating-line China pink | sekichiku | form | none | china-pink ×1 | 3922 |
@@ -209,10 +213,13 @@
 | 440 | `muko-cha-no-mi` | 向こう茶の実 | Front-facing tea fruit | cha-no-mi | base | none | tea-fruit ×1 | 1552 |
 | 441 | `hitotsu-cha-no-mi` | 一つ茶の実 | One tea fruit | cha-no-mi | form | none | tea-fruit ×1 | 2283 |
 | 443 | `mitsu-yase-cha-no-mi` | 三つ痩せ茶の実 | Thin three tea fruits | cha-no-mi | count | none | tea-fruit ×3 | 5495 |
+| 894 | `mitsu-yose-cha-no-mi` | 三つ寄せ茶の実 | Three tea fruits drawn together | cha-no-mi | count | none | tea-fruit ×3 | 7433 |
+| 896 | `itsutsu-cha-no-mi` | 五つ茶の実 | Five tea fruits | cha-no-mi | count | none | tea-fruit ×5 | 10499 |
 | 442 | `itowa-ni-hitotsu-cha-no-mi` | 糸輪に一つ茶の実 | One tea fruit in a thin ring | cha-no-mi | frame | ring-thread | tea-fruit ×1 | 2732 |
 | 494 | `futowa-ni-katamomi-cha-no-mi` | 太輪に片もみ茶の実 | Katamomi tea fruit in a thick ring | cha-no-mi | arrangement | ring-thick | tea-fruit ×1 | 2774 |
 | 879 | `maru-ni-mukai-cha-no-mi` | 丸に向かい茶の実 | Facing tea fruits in a circle | cha-no-mi | arrangement | ring-medium | tea-fruit ×2 | 2603 |
 | 653 | `rokkaku-cha-no-mi` | 六角茶の実 | Hexagonal tea fruit | cha-no-mi | arrangement | hexagon | tea-fruit ×3 | 1730 |
+| 895 | `itowa-ni-mitsu-ken-cha-no-mi` | 糸輪に三つ剣茶の実 | Three sword tea fruits in a thread ring | cha-no-mi | combination | ring-thread | tea-fruit ×3, sword ×3 | 6626 |
 | 145 | `hitotsu-choji` | 一つ丁子 | One clove | choji | base | none | clove ×1 | 909 |
 | 855 | `futowa-ni-tsuru-choji` | 太輪に蔓丁子 | Vine cloves in a thick ring | choji | form | ring-thick | clove ×3 | 5475 |
 | 603 | `mitsu-choji` | 三つ丁子 | Three cloves | choji | count | none | clove ×3 | 2398 |
@@ -251,6 +258,7 @@
 | 417 | `maru-ni-nashi-no-kiriguchi` | 丸に梨の切り口 | Pear cross-section in a circle | nashi | frame | ring-medium | pear-section ×1 | 2341 |
 | 391 | `nadeshiko` | 撫子 | Pink | nadeshiko | base | none | dianthus ×5 | 5681 |
 | 392 | `edo-nadeshiko` | 江戸撫子 | Edo pink | nadeshiko | form | none | dianthus ×5 | 3964 |
+| 889 | `nadeshiko-no-maru` | 撫子の丸 | Pink in a ring | nadeshiko | count | ring-thread | dianthus ×1 | 6346 |
 | 510 | `mitsu-nanten` | 三つ南天 | Three nandina | nanten | base | none | nanten ×3 | 4236 |
 | 757 | `eda-maru-nanten` | 枝丸南天 | Nandina branch in a ring | nanten | form | ring-thin | nanten ×1 | 17393 |
 | 753 | `eda-nanten` | 枝南天 | Nandina spray | nanten | count | none | nanten ×1 | 12580 |
@@ -280,6 +288,7 @@
 | 420 | `neji-botan` | 捻じ牡丹 | Twisted peony | botan | form | none | peony ×1 | 4822 |
 | 406 | `owari-botan` | 大割り牡丹 | Large split peony | botan | form | none | peony ×1 | 5804 |
 | 405 | `ura-botan` | 裏牡丹 | Back-view peony | botan | form | none | peony ×1 | 7487 |
+| 884 | `hoya` | 寄生木 | Mistletoe | hoya | base | none | mistletoe ×1 | 8979 |
 | 503 | `mitsu-tsuru-makuwa` | 三つ蔓真桑 | Three vining makuwa melons | makuwa | base | none | makuwa-melon ×3 | 5386 |
 | 123 | `hitotsu-matsu` | 一つ松 | One pine | matsu | base | none | pine ×1 | 3128 |
 | 788 | `mitsu-kuromatsu` | 三つ黒松 | Three black pines | matsu | count | none | pine ×3 | 10098 |
@@ -315,6 +324,10 @@
 | 393 | `tsuru-mokko` | 蔓木瓜 | Quince blossom with vines | mokko | arrangement | none | quince-lobes ×4, karahana ×1 | 5063 |
 | 620 | `uri-ni-chigai-takanoha` | 瓜に違い鷹の羽 | Crossed hawk feathers in a melon | mokko | combination | mokko | hawk-feather ×2 | 5953 |
 | 157 | `hotta-mokko` | 堀田木瓜 | Hotta quince blossom | mokko | house | none | black-disc ×1, quince-lobes ×4, karahana ×1 | 4173 |
+| 885 | `ura-yamabuki` | 裏山吹 | Back-view kerria | yamabuki | base | none | kerria ×1 | 4078 |
+| 888 | `hana-yamabuki` | 花山吹 | Flower kerria | yamabuki | form | none | kerria ×1 | 5936 |
+| 887 | `yamabuki-no-maru` | 山吹の丸 | Kerria in a ring | yamabuki | form | none | kerria ×1 | 8329 |
+| 886 | `mitsu-yamabuki` | 三つ山吹 | Three kerria | yamabuki | count | none | kerria ×3 | 4337 |
 | 746 | `ran-no-eda` | 蘭の枝 | Orchid branch | ran | base | none | orchid ×1 | 8033 |
 | 748 | `ran-no-maru` | 蘭の丸 | Orchid round | ran | form | ring-thin | orchid ×1 | 10203 |
 | 31 | `sasa-rindo` | 笹竜胆 | Bamboo grass and gentian | rindo | base | none | bamboo-grass ×5, gentian ×3 | 13599 |
@@ -327,6 +340,7 @@
 | 352 | `asagao-rindo` | 朝顔竜胆 | Morning-glory gentian | rindo | arrangement | none | gentian ×8 | 5569 |
 | 452 | `mitsu-tachi-warabi` | 三つ立ち蕨 | Three upright bracken fronds | warabi | base | none | bracken ×3 | 5085 |
 | 453 | `hana-warabi` | 花蕨 | Bracken blossom | warabi | arrangement | none | bracken ×1 | 2117 |
+| 897 | `mitsuwari-warabi` | 三つ割り蕨 | Three-part bracken | warabi | arrangement | ring-thin | bracken ×3 | 4416 |
 | 32 | `usagi` | 真向き兎 | Front-facing rabbit | usagi | base | none | rabbit ×1 | 4016 |
 | 323 | `mitsu-usagi` | 三つ兎 | Three rabbits | usagi | arrangement | none | rabbit ×3 | 1208 |
 | 236 | `mitsu-hamaguri` | 三つ蛤 | Three clams | kai | base | none | shell ×3 | 2859 |

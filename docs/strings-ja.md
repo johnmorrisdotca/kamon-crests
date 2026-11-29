@@ -106,6 +106,12 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `clove` about | 丁子の木の花のつぼみを干した香料です。遠い国から届く貴重な品で、宝物の一つに数えられました。 | The dried flower bud of the clove tree, a spice once brought from far away and counted among the treasures. |
 | term `chili-pepper` | 唐辛子 (とうがらし) | Chili pepper |
 | term `chili-pepper` about | 先のとがった細長い唐辛子の実です。縦に筋があり、先が曲がります。とがった葉を添えて描きます。 | The long pointed pod of the chili pepper, ridged along its length and curved at the tip, drawn with the plant's pointed leaves. |
+| term `mistletoe` | 寄生木 (ほや) | Mistletoe |
+| term `mistletoe` about | ほかの木の枝に生える植物です。上から見た形で、縁が波形の葉を丸く重ねて描きます。 | A plant that grows on the branches of other trees, drawn from above as a round rosette of frilled leaves. |
+| term `kerria` | 山吹 (やまぶき) | Kerria |
+| term `kerria` about | 春に黄色い花を咲かせる山吹です。五枚または八重の花びらと、縁がぎざぎざの葉で描きます。 | The yellow spring flower of the kerria bush, drawn with five or many petals and its saw-edged leaves. |
+| term `rock-iris` | 杜若 (かきつばた) | Rock iris |
+| term `rock-iris` about | 水辺に咲く杜若です。垂れた広い花びらと、その間の小さな立った花びら、剣の形の長い葉で描きます。 | The iris of wet ground, drawn with broad hanging petals, a small upright petal between them and long sword-shaped leaves. |
 | term `orchid` | 蘭 (らん) | Orchid |
 | term `orchid` about | 付け根から細長く曲がる葉を広げて描くことのある花です。 | A flowering plant often drawn with long, curved leaves spreading at the foot. |
 | term `paper-mulberry` | 梶の葉 (かじのは) | Paper-mulberry leaf |
@@ -358,6 +364,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `ume` | 梅 (うめ) | Plum |
 | family `omodaka` | 沢瀉 (おもだか) | Arrowhead (omodaka) |
 | family `kaede` | 楓 (かえで) | Maple |
+| family `kakitsubata` | 杜若 (かきつばた) | Rock iris (kakitsubata) |
 | family `kaji` | 梶 (かじ) | Paper mulberry (kaji) |
 | family `kashiwa` | 柏 (かしわ) | Oak leaf (kashiwa) |
 | family `katabami` | 片喰 (かたばみ) | Wood sorrel |
@@ -387,10 +394,12 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `hyotan` | 瓢箪 (ひょうたん) | Gourd |
 | family `fuji` | 藤 (ふじ) | Wisteria |
 | family `botan` | 牡丹 (ぼたん) | Peony |
+| family `hoya` | 寄生木 (ほや) | Mistletoe |
 | family `makuwa` | 真桑 (まくわ) | Makuwa melon |
 | family `matsu` | 松 (まつ) | Pine |
 | family `myoga` | 茗荷 (みょうが) | Myoga ginger |
 | family `mokko` | 木瓜 (もっこう) | Quince blossom (mokko) |
+| family `yamabuki` | 山吹 (やまぶき) | Kerria |
 | family `ran` | 蘭 (らん) | Orchid |
 | family `rindo` | 竜胆 (りんどう) | Gentian |
 | family `warabi` | 蕨 (わらび) | Bracken |
@@ -650,6 +659,15 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tatsutagawa` name | 立田川 (たつたがわ) | Tatsuta River maple |
 | `tatsutagawa` construction | 斜めを向いた紅葉を、三本の平行な水の帯の上に重ねます。葉の付け根には浅い弧を引き、そこから各裂片に葉脈を伸ばします。水は二か所で丸く折り返し、定規で引いた三本の流れになります。 | An angled maple leaf lies across three parallel bands of a stream. A shallow arc marks the leaf's foot, and the veins spread from the arc to its lobes. The stream turns through two round bends and opens into three ruled tails. |
 | `tatsutagawa` source, place | 右頁、二段目、右から一列目「立田川」 | right page, second row, first column from the right: 立田川 |
+| `mukai-kakitsubata-bishi` name | 向かい杜若菱 (むかいかきつばたびし) | Facing iris lozenge |
+| `mukai-kakitsubata-bishi` construction | 細い線一本の菱の中に、杜若を二つ向かい合わせに置きます。上の杜若は、下の杜若を上下に裏返した形です。花は、中央側に先の丸い筋を七本並べ、その後ろにハート形の花びらを置き、切れ込みに小さなとがった花びらを入れます。左右にとがった花びらを一枚ずつ出し、中にしずく形を入れます。ハート形の先の下に、小さなとがった付け根を置きます。幅の広い葉は付け根から広がり、花びらの後ろを通ります。左では、長い葉が菱の辺に沿って上へ曲がり、内側に短い曲がった葉が二枚、横の角の近くに辺に沿う短い葉が一枚あります。右では、まっすぐな葉が二枚外へ向き、葉が一枚、辺に沿います。左右の花びらの下にも短い葉を一枚ずつ置きます。小さな花びら、しずく形、ハート形のまわりの線は白く残します。 | Two irises face each other inside a lozenge of one thin line, the upper one the lower one turned over top to bottom. Each flower has a row of seven round-topped fingers toward the middle, a heart-shaped petal behind them with a small pointed petal in its notch, and a pointed petal to each side that holds a teardrop. A small pointed foot stands under the heart's point. Broad leaves spread from the foot and pass behind the petals: on the left a long leaf curves up along the lozenge's edge with two shorter curved leaves inside it and a short blade along the edge near the side tip, on the right two straight leaves point outward and a blade lies along the edge, and a short leaf lies under each side petal. The lines round the small petal, the teardrops and the heart are left white. |
+| `mukai-kakitsubata-bishi` source, place | 左頁、一段目、右から一列目「向い杜若菱」 | left page, first row, first column from the right: 向い杜若菱 |
+| `hitotsu-kakitsubata` name | 一つ杜若 (ひとつかきつばた) | Single iris |
+| `hitotsu-kakitsubata` construction | 長い葉二枚で輪を作り、葉の先を上と下で合わせます。その中に杜若を一つ置きます。下に丸い花びらを三枚並べます。中央はハート形で、切れ込みにしずく形を入れます。左右は丸い花びらで、中に小さなとがった形を入れます。その上に、先のとがった葉を五枚、扇のように立て、後ろに背の高いとがった葉を置きます。左右には、細い葉、幅の広い葉、長い葉を立てて内側へ曲げます。いちばん長い葉は上で折れ、先が中央へ下がります。その外に、細い茎が輪に沿って上がり、先にとがった花びら三枚のつぼみを付けます。左右の花びらの下には、輪に沿う短い葉を置きます。左半分は右半分を裏返した形です。 | One iris stands inside a ring of two long leaves whose points meet at the top and at the foot. Three round petals lie low: a heart-shaped petal in the middle with a drop in its notch, and a round petal to each side that holds a small pointed mark. Above them stands a fan of five pointed blades, with a tall pointed leaf behind. To each side a narrow leaf, a broad leaf and a longer leaf rise and curve inward, and the longest folds over at its top so that its tip points down to the middle. Outside them a thin stalk follows the ring up to a bud of three pointed petals, and a short leaf lies along the ring under each side petal. The left half is the right half mirrored. |
+| `hitotsu-kakitsubata` source, place | 左頁、三段目、右から一列目「一ッかきつばた」 | left page, third row, first column from the right: 一ッかきつばた |
+| `kakitsubata-hana-no-maru` name | 杜若花の丸 (かきつばたはなのまる) | Iris flower roundel |
+| `kakitsubata-hana-no-maru` construction | 細い輪の中に、杜若を丸く曲げて置きます。輪の内側では、細い葉が一枚、左下のとがった先から輪に沿って左側を上がります。もう一枚は、上から輪に沿って右側を結び目まで下がります。結び目からは細い葉を三枚、底に沿って流し、それぞれの先をとがらせます。底には、左下の先から花へ向かう少し幅の広い葉を置きます。花は中央より右にあります。ハート形の花びらを置き、切れ込みから下へ白い線を一本入れます。その上に先のとがった筋を五本並べます。左に大きな丸い花びら、右にとがった花びらを出し、右の花びらの先には、輪のそばに小さな結び目を置きます。下の二枚の花びらの下に、小さなレンズ形を一つずつ置きます。上には半分開いたつぼみを下げます。丸い形の上に小さなとがった花びらを三枚、下にとがった花びらを二枚付けます。葉は、つぼみから左側を下がってとがる一枚、花から左の花びらの上を巻いて下がる一枚、結び目からつぼみへ上がる一枚です。筋の上には、小さな葉を二枚付けた細い茎を立てます。 | An iris is bent into a roundel inside a thin ring. Inside the ring a narrow leaf follows it up the left side from a point at the lower left, another follows it from the top down the right side to the knot, three narrow leaves sweep from the knot along the foot to their own points, and a broader leaf lies along the foot from the lower-left point toward the flower. The flower sits right of the middle: a heart-shaped petal with a white line down from its notch, five pointed fingers above it, a large round petal to the left, a pointed petal to the right that ends in a small knot beside the ring, and a small lens under each of the two lower petals. A half-open bud hangs at the top, with three small pointed petals above its round cup and two pointed petals below. A leaf curves from the bud down the left side to a point, a leaf curls from the flower over the left petal and down to a point, a leaf rises from the knot toward the bud, and a thin stalk with two small leaves stands above the fingers. |
+| `kakitsubata-hana-no-maru` source, place | 左頁、二段目、右から一列目「杜若花の丸」 | left page, second row, first column from the right: 杜若花の丸 |
 | `kaji-no-ha` name | 梶の葉 (かじのは) | Paper-mulberry leaf |
 | `kaji-no-ha` construction | 短い柄のついた、丸い裂片が五つある葉です。裂片は上に一つ、左右に一つずつ、下に二つあり、まん中の丸い部分につながります。裂片の間の切れ込みは、その円までです。裂片の縁は、小さな円九つでできた波の形です。中心線の上の一点から、それぞれの裂片へ白い葉脈を一本引き、その両側に白い葉脈を出します。上の裂片は四本ずつ、ほかの裂片は三本ずつです。白い葉脈はどれも、裂片の縁より少し内側の円で終わります。柄は葉の上に重ね、まわりに白い線を残します。右半分、柄の順に作図し、左半分はその場で作図します。 | A leaf of five round lobes on a short stem: one at the top, one to each side and two below, standing on a round middle that the bays between them reach in to. A lobe's edge is nine scallops, circles two fifths of the lobe wide on the grid points nearest a ring about its middle. A white rib runs along each lobe from the point on the axis where the ribs meet, with white veins leaving it on both sides: four a side in the top lobe and three a side in the others. Every rib and vein ends on a circle a little inside its lobe's edge. The stem lies over the leaf with a white line round it. The right half is built in full, then the stem, then the left half where it stands. |
 | `kaji-no-ha` source, place | 左頁、二段目、右から二列目「梶の葉」（寸法を測り、コンパスと定規で描いたもの） | left page, second row, second column counted from the right: 梶の葉 (measured, and drawn with compass and ruler) |
@@ -1124,6 +1142,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-yose-cha-no-mi` name | 三つ寄せ茶の実 (みつよせちゃのみ) | Three tea fruits drawn together |
 | `mitsu-yose-cha-no-mi` construction | 丸い中心に短い茎を三本集め、先に茶の実を置きます。実と実の間には、とがった葉を二枚ずつ添え、葉脈を白く抜きます。 | Three tea fruits gather around a round hub on short stalks. A pair of pointed leaves fills each space between the fruit heads, with a white vein in each leaf. |
 | `mitsu-yose-cha-no-mi` source, place | 左頁、四段目、右から三列目「三ッよせ茶のみ」 | left page, fourth row, third column from the right: 三ッよせ茶のみ |
+| `itsutsu-cha-no-mi` name | 五つ茶の実 (いつつちゃのみ) | Five tea fruits |
+| `itsutsu-cha-no-mi` construction | 丸い中心から短い茎を五本伸ばして、幅の広い茶の実を置きます。実の間に先のとがった葉を一枚ずつ置き、まっすぐな葉脈と実との境に細い白を残します。 | Five broad tea fruits grow on short stems from a round centre. Five pointed leaves alternate with them, each with a straight vein and a narrow paper line where it meets a fruit. |
+| `itsutsu-cha-no-mi` source, place | 右頁、一段目、右から一列目「五ッ茶のみ」 | right page, first row, first column from the right: 五ッ茶のみ |
 | `itowa-ni-hitotsu-cha-no-mi` name | 糸輪に一つ茶の実 (いとわにひとつちゃのみ) | One tea fruit in a thin ring |
 | `itowa-ni-hitotsu-cha-no-mi` construction | 実一つと二枚の葉を糸輪に収めます。実の表には三本の弧の切り込みを、二枚の葉には長い筋を入れます。 | One upright tea fruit and its two leaves stand in a thread ring. Three cuts arch down the fruit and two long veins run across the leaves. |
 | `itowa-ni-hitotsu-cha-no-mi` source, place | 左頁、一段目、右から三列目「糸ワニ一ッ茶のみ」 | left page, first row, third column from the right: 糸ワニ一ッ茶のみ |
@@ -1346,6 +1367,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `ura-botan` name | 裏牡丹 (うらぼたん) | Back-view peony |
 | `ura-botan` construction | とがったがくのまわりに、幅の広い裂片を四枚並べます。各裂片には細い弧の筋が扇のように広がり、間から外側の小さな裂片がのぞきます。がくの茎には弧を描く白い切れ込みを入れます。 | Four broad lobes turn round a pointed calyx. Fine arcing veins fan out along each lobe, and small outer lobes show through the gaps. A curved white cut marks the calyx stalk. |
 | `ura-botan` source, place | 左頁、三段目、右から二列目「うらぼたん」 | left page, third row, second column from the right: うらぼたん |
+| `hoya` name | 寄生木 (ほや) | Mistletoe |
+| `hoya` construction | 開いた中心のまわりに、花びらを八枚ずつ二段に並べた丸い形です。どちらの段も一枚を真上に向けます。内側の花びらは先を一本のふくらんだ弧で閉じ、白い筋を三本、放射状に残します。外側の花びらはその弧の線一本ぶん外から始まり、白い筋を七本残し、先を浅い弧六つで閉じて、縁を波形にします。外側の花びらの両側は内へ反る弧で、となりどうしは縁で出会い、中心へ向かって離れます。その間の細いくさび形は、下に重なる花びらです。 | A round rosette of two rows of eight petals about an open middle, one petal of each row upright. Each inner petal ends in one bulging arc and has three radial veins left white. Each outer petal starts a line's width outside that arc, has seven radial veins left white, and ends in six shallow scallops, so the rim is wavy. The outer petals' sides are arcs that bow into the petal: neighbours meet at the rim and part towards the middle, and the narrow wedge between them is the petal beneath. |
+| `hoya` source, place | 右頁、三段目、右から四列目「ほや」 | right page, third row, fourth column from the right: ほや |
 | `mitsu-tsuru-makuwa` name | 三つ蔓真桑 (みつつるまくわ) | Three vining makuwa melons |
 | `mitsu-tsuru-makuwa` construction | 三つの実を弧で作り、それぞれ四本の曲がった筋を白く残します。実の間に蔓を引いて先を二つに巻き、中央の小さな円を白く残します。 | Strike arcs for three fruits and leave four curved stripes on each one. Rule a stem between each pair and give it two curled ends. Leave a small white opening at the hub. |
 | `mitsu-tsuru-makuwa` source, place | 右頁、三段目、右から四列目「三ッつるまくワ」（寸法を測り、コンパスと定規で描いたもの） | right page, row 3, fourth column from the right: 三ッつるまくワ (measured, and drawn with compass and ruler) |
@@ -1453,6 +1477,18 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hotta-mokko` construction | 黒い円の中に四つの白い抜きを入れ、木瓜を縦長に描きます。上下の裂片は外円の近くまで伸びます。四つの巻いた帯の間には、円い中心を持つ縦長の花を置きます。 | An upright quince with four white cutouts in a black disc. The end lobes reach almost to the outer circle. Between the four curled bands is a tall flower with a round centre. |
 | `hotta-mokko` source, place | 左頁、一段目、右から一列目「堀田木瓜」 | left page, first row, first column from the right: 堀田木瓜 |
 | `hotta-mokko` family | 堀田 (ほった) | Hotta |
+| `ura-yamabuki` name | 裏山吹 (うらやまぶき) | Back-view kerria |
+| `ura-yamabuki` construction | 山吹の花を裏から見た形です。縁はぎざぎざで、両側がまっすぐな花びらのとがった先が十二あり、その間が切れ込みになります。切れ込みごとに、両側が少しへこんだ小さなとがった萼を置き、先を花びらの先の少し外に出すので、外形の先は二十四になります。中央に六つの先がある星形の萼を置き、その先から縁の近くまで、白い筋を一本ずつ残します。中央の萼と小さな萼のまわりに細い白い線を残します。 | A kerria flower seen from behind. Its rim is toothed: twelve straight-sided petal points, and a notch between each two. A small pointed sepal with slightly hollow sides stands in each notch, its point just outside the petal points, so the outline has twenty-four points. In the middle is the calyx, a star of six points, and a crease left white runs from each point most of the way to the rim. A narrow paper line surrounds the calyx and each sepal. |
+| `ura-yamabuki` source, place | 右頁、二段目、右から四列目「うら山吹」 | right page, second row, fourth column from the right: うら山吹 |
+| `hana-yamabuki` name | 花山吹 (はなやまぶき) | Flower kerria |
+| `hana-yamabuki` construction | 葉に囲まれた満開の山吹の花で、左右は同じ形です。中央に八重の花を置きます。先のとがった花びらが十二枚、その間に短い花びらが十二枚、中央に点が七つある丸い芯があります。花の上に、細い立ち葉が上まで伸び、左右に二つずつぎざぎざがあり、中央に白い筋が通ります。左右には、長い葉が下から上まで回り、外側の縁にぎざぎざが七つ、葉に沿って長い白い葉脈が三本あります。花は葉の間の空きに置きます。空きは上が丸く、下へ細くなって先がとがり、その中を花から下まで茎が五本通ります。いちばん下を、輪が二つと結び目一つの小さな結びで留めます。立ち葉と左右の葉は白い線で分けます。 | A kerria flower in full bloom among its leaves, the same on the left and the right. The double flower stands at the middle: twelve pointed petals, twelve shorter ones between them, and a round heart with seven dots. Above it an upright leaf rises to the top, narrow, with two teeth on each side and a white midrib. A long leaf sweeps round each side from the foot to the top, seven teeth on its outer edge and three long white veins along it. The flower stands in an open space between the leaves, round above and narrowing to a point at the foot, and five stalks run down it from the flower to the foot. A small tie of two loops and a knot closes the foot. White lines part the upright leaf from the side leaves. |
+| `hana-yamabuki` source, place | 右頁、二段目、右から三列目「花山吹」 | right page, second row, third column from the right: 花山吹 |
+| `yamabuki-no-maru` name | 山吹の丸 (やまぶきのまる) | Kerria in a ring |
+| `yamabuki-no-maru` construction | 細い輪の中に山吹の枝を入れます。輪は枝そのものです。中央の少し右下に八重の花を置きます。先のとがった花びらが十枚、その内側に短い花びらが八枚、中央に点が三つある丸い芯があります。太い花の柄は輪の下から立ちます。白い葉脈のあるぎざぎざの葉を三枚、輪から出します。左に下向きの葉、下から左下へ向かう葉、下から右側を上る葉です。花の横に細い葉を一枚、下の左右に輪に沿う細い葉を一枚ずつ置きます。下から出る二枚の葉は同じ形の裏返しで、となりの細い葉の上に重なり、まわりに白い線を残します。上では、ぎざぎざの葉が輪に沿い、その下に枝が一本通り、半開きの花が二つ下がって、細い花びらを左下へ広げます。左上の内側に短い枝が下へ曲がり、右上では枝と蔓が輪から出ます。 | A spray of kerria inside a thin ring that is the branch itself. A double flower stands a little right of and below the middle: ten pointed petals, eight shorter ones inside them, and a round heart with three dots. Its stout stalk rises from the foot of the ring. Three toothed leaves with white veins spread from the ring: one on the left pointing down, one from the foot to the lower left and one from the foot up the right side, with a narrow leaf beside the flower and a narrow leaf along the ring on each side of the foot. The two leaves from the foot are one leaf and its mirror image, and each lies over the narrow leaves beside it, with a white line round it. At the top a toothed leaf lies along the ring, a branch runs under it, and two half-open flowers hang from it, their narrow petals fanned to the lower left. A short branch curves down inside the upper left, and a branch and a tendril leave the ring on the upper right. |
+| `yamabuki-no-maru` source, place | 右頁、一段目、右から四列目「山吹の丸」 | right page, first row, fourth column from the right: 山吹の丸 |
+| `mitsu-yamabuki` name | 三つ山吹 (みつやまぶき) | Three kerria |
+| `mitsu-yamabuki` construction | 横から見た山吹の花を三つ、付け根を中央に向け、三分の一回転ずつ離して置き、一つを真上に向けます。花は広い杯の形で、縁に丸い山が九つあり、縁の両端から付け根へ、まっすぐな辺が二本下ります。杯の中をぎざぎざの線が横切り、その中央に先が三つある冠の形を置き、付け根の上に、小さな先が三つと、とがった羽が二つある萼を重ねます。三つの杯の間は、腕が三本ある形で埋めます。ぎざぎざの線、冠の輪郭、萼の輪郭、杯と杯の間の線は白く残します。 | Three kerria flowers seen from the side, their feet at the middle and a third of a turn apart, one upright. Each flower is a wide cup: nine round bumps on its rim, and two straight sides that fall from the ends of the rim to its foot. A zigzag line crosses the cup, a crown of three points stands on the zigzag's middle, and a calyx with three small points and two pointed wings sits over the foot. A three-armed piece fills the space between the three cups. The zigzag, the crown's outline, the calyx's outline and the lines between the cups are left white. |
+| `mitsu-yamabuki` source, place | 右頁、四段目、右から三列目「三ッ山吹」 | right page, fourth row, third column from the right: 三ッ山吹 |
 | `ran-no-eda` name | 蘭の枝 (らんのえだ) | Orchid branch |
 | `ran-no-eda` construction | 短い斜めの茎から九枚の蘭の葉を広げます。同じ形の葉をまっすぐ、または円弧に沿って曲げ、すべてに中央の主脈を通します。 | Nine orchid blades spread from a short diagonal stem. One lens is placed straight or bent around a circular axis, with a centered midrib on every blade. |
 | `ran-no-eda` source, place | 右頁、二段目、右から四列目「蘭のえだ」 | right page, second row, fourth column from the right: 蘭のえだ |

@@ -617,6 +617,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 64 guides, 11 shapes, 114 steps.
 
+## Iris flower roundel · 杜若花の丸 (`kakitsubata-hana-no-maru`)
+
+An iris is bent into a roundel inside a thin ring. Inside the ring a narrow leaf follows it up the left side from a point at the lower left, another follows it from the top down the right side to the knot, three narrow leaves sweep from the knot along the foot to their own points, and a broader leaf lies along the foot from the lower-left point toward the flower. The flower sits right of the middle: a heart-shaped petal with a white line down from its notch, five pointed fingers above it, a large round petal to the left, a pointed petal to the right that ends in a small knot beside the ring, and a small lens under each of the two lower petals. A half-open bud hangs at the top, with three small pointed petals above its round cup and two pointed petals below. A leaf curves from the bud down the left side to a point, a leaf curls from the flower over the left petal and down to a point, a leaf rises from the knot toward the bud, and a thin stalk with two small leaves stands above the fingers.
+
+細い輪の中に、杜若を丸く曲げて置きます。輪の内側では、細い葉が一枚、左下のとがった先から輪に沿って左側を上がります。もう一枚は、上から輪に沿って右側を結び目まで下がります。結び目からは細い葉を三枚、底に沿って流し、それぞれの先をとがらせます。底には、左下の先から花へ向かう少し幅の広い葉を置きます。花は中央より右にあります。ハート形の花びらを置き、切れ込みから下へ白い線を一本入れます。その上に先のとがった筋を五本並べます。左に大きな丸い花びら、右にとがった花びらを出し、右の花びらの先には、輪のそばに小さな結び目を置きます。下の二枚の花びらの下に、小さなレンズ形を一つずつ置きます。上には半分開いたつぼみを下げます。丸い形の上に小さなとがった花びらを三枚、下にとがった花びらを二枚付けます。葉は、つぼみから左側を下がってとがる一枚、花から左の花びらの上を巻いて下がる一枚、結び目からつぼみへ上がる一枚です。筋の上には、小さな葉を二枚付けた細い茎を立てます。
+
+Measured: Frame 17, in units of the page: the cell's ink is about 305 pixels across, drawn here as 192, so a unit is about 1.59 pixels. The outer line is about 3 wide and a second line runs about 12 inside it; the left lines cross the level line at 84, 73 and 66 left of the middle and the innermost pair ends in a point near (-40, -57). The curled leaf is 7 to 8 wide and ends near (-30, -52). The heart is about 39 wide, from 10 below the middle to its point at 50 below, on an upright line about 30 right of the middle; the fingers' tips stand 5 to 13 above the middle from 8 to 55 right; the left petal is about 37 across, the right petal runs from 50 to 80 right, and the knot lies 82 to 92 right and 22 to 26 below. The bud hangs from 88 to 30 above the middle. The lower leaf's upper edge passes (0, -77) and (17, -68). The cell is freehand: three thin leaf lines run from the knot along the foot and end free near (5, -80), (17, -83) and (35, -80), and the leaves are of uneven width. Here the outer line is a ring 3.1 wide, the space between it and the line inside it is a narrow leaf on each side that stops 1.8 short of the ring, each leaf is a blade between two compass arcs that share its tip, the three thin lines at the lower right are three narrow leaves with their tips where the cell's lines end, and the cell's outlines are white gaps.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, left page, second row, first column from the right: 杜若花の丸 (左頁、二段目、右から一列目「杜若花の丸」); public domain (保護期間満了); read 2026-11-29.
+
+78 guides, 8 shapes, 153 steps.
+
 ## Paper-mulberry leaf · 梶の葉 (`kaji-no-ha`)
 
 A leaf of five round lobes on a short stem: one at the top, one to each side and two below, standing on a round middle that the bays between them reach in to. A lobe's edge is nine scallops, circles two fifths of the lobe wide on the grid points nearest a ring about its middle. A white rib runs along each lobe from the point on the axis where the ribs meet, with white veins leaving it on both sides: four a side in the top lobe and three a side in the others. Every rib and vein ends on a circle a little inside its lobe's edge. The stem lies over the leaf with a white line round it. The right half is built in full, then the stem, then the left half where it stands.
@@ -2444,6 +2456,18 @@ Measured: The labelled cell gives the compact hub, short stalks and three pairs 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, left page, fourth row, third column from the right: 三ッよせ茶のみ (左頁、四段目、右から三列目「三ッよせ茶のみ」); public domain (保護期間満了); read 2026-11-28.
 
 82 guides, 16 shapes, 121 steps.
+
+## Five tea fruits · 五つ茶の実 (`itsutsu-cha-no-mi`)
+
+Five broad tea fruits grow on short stems from a round centre. Five pointed leaves alternate with them, each with a straight vein and a narrow paper line where it meets a fruit.
+
+丸い中心から短い茎を五本伸ばして、幅の広い茶の実を置きます。実の間に先のとがった葉を一枚ずつ置き、まっすぐな葉脈と実との境に細い白を残します。
+
+Measured: The labelled cell supplies the round centre, alternating fruit heads and long leaves. The drawing evens the five turns and uses the same paper width beside every leaf.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, right page, first row, first column from the right: 五ッ茶のみ (右頁、一段目、右から一列目「五ッ茶のみ」); public domain (保護期間満了); read 2026-11-28.
+
+91 guides, 21 shapes, 124 steps.
 
 ## One tea fruit in a thin ring · 糸輪に一つ茶の実 (`itowa-ni-hitotsu-cha-no-mi`)
 

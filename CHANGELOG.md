@@ -8,6 +8,16 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **寄生木 (`hoya`).** A round mistletoe rosette: two rows of eight petals about an open middle, with radial veins left white and a wavy rim. Measured from frame 10 of the 1892 crest book.
+- **花山吹 (`hana-yamabuki`).** A kerria flower in full bloom among its leaves: a double flower on five stalks, an upright toothed leaf above it, a long toothed leaf with three white veins round each side, and a small tie at the foot. Measured from frame 29 of the 1892 crest book.
+- **山吹の丸 (`yamabuki-no-maru`).** A spray of kerria in a thin ring that is its own branch: a double flower on a stout stalk, three broad toothed leaves with white veins that lie over the narrow leaves along the ring, a toothed leaf along the top and two half-open flowers hanging under it. Measured from frame 29 of the 1892 crest book.
+- **三つ山吹 (`mitsu-yamabuki`).** Three kerria flowers seen from the side, their feet at the middle: each a cup with nine round bumps on its rim, a zigzag line across it, a crown of three points and a winged calyx, with a three-armed piece between the cups. Measured from frame 29 of the 1892 crest book.
+- **裏山吹 (`ura-yamabuki`).** A kerria flower seen from behind: a toothed rim of twelve petal points, a pointed sepal in each notch, and six creases from a six-pointed calyx. Measured from frame 29 of the 1892 crest book.
+- **撫子の丸 (`nadeshiko-no-maru`).** A spray of pinks in a thin ring with the branch as a second line inside its left side: a five-petalled toothed flower on a stalk, a second flower hanging in side view, and long leaves round them. Measured from frame 24 of the 1892 crest book.
+- **丸に三本杉 (`maru-ni-sanbon-sugi`).** Three cedars in a ring drawn at the cell's width: a tall one on the centre line and a shorter one on each side, the middle crown lying over the side crowns with a white line round it. Measured from frame 45 of the 1892 crest book.
+- **一つ杜若 (`hitotsu-kakitsubata`).** One iris with three round petals, a fan of leaves and two buds, in a ring of two leaves. Measured from frame 17 of the 1892 crest book.
+- **杜若花の丸 (`kakitsubata-hana-no-maru`).** An iris bent into a roundel, with leaves along the edge, a flower right of the middle and a hanging bud at the top. Measured from frame 17 of the 1892 crest book.
+- **向かい杜若菱 (`mukai-kakitsubata-bishi`).** Two irises face each other inside a lozenge of one thin line, the upper one the lower one turned over: each has a row of seven round-topped fingers, a heart-shaped petal with a small pointed petal in its notch, a pointed side petal each way holding a teardrop, and leaves that curve along the left edge and point straight out on the right. Measured from frame 17 of the 1892 crest book.
 - **丸に三つ羽根 (`maru-ni-mitsu-hane`).** A shuttlecock seen from above in a ring: a bead, three spokes and three curved vanes sweeping round towards the middle. Measured from frame 8 of the 1892 crest book.
 - **三つ独楽 (`mitsu-goma`).** Three spinning tops seen side on turn a third of a turn apart, their points meeting in the middle. Measured from frame 33 of the 1892 crest book.
 - **三つ組合せ卍崩し (`mitsu-kumiawase-manji-kuzushi`).** Three loose-manji squares joined on a slant, as 三ッ組合まんじくづし in frame 30 of the 1892 book Measured from frame 30 of the 1892 crest book.
@@ -28,16 +38,6 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
-- **寄生木 (`hoya`).** A round mistletoe rosette: two rows of eight petals about an open middle, with radial veins left white and a wavy rim. Measured from frame 10 of the 1892 crest book.
-- **花山吹 (`hana-yamabuki`).** A kerria flower in full bloom among its leaves: a double flower on five stalks, an upright toothed leaf above it, a long toothed leaf with three white veins round each side, and a small tie at the foot. Measured from frame 29 of the 1892 crest book.
-- **山吹の丸 (`yamabuki-no-maru`).** A spray of kerria in a thin ring that is its own branch: a double flower on a stout stalk, three broad toothed leaves with white veins that lie over the narrow leaves along the ring, a toothed leaf along the top and two half-open flowers hanging under it. Measured from frame 29 of the 1892 crest book.
-- **三つ山吹 (`mitsu-yamabuki`).** Three kerria flowers seen from the side, their feet at the middle: each a cup with nine round bumps on its rim, a zigzag line across it, a crown of three points and a winged calyx, with a three-armed piece between the cups. Measured from frame 29 of the 1892 crest book.
-- **裏山吹 (`ura-yamabuki`).** A kerria flower seen from behind: a toothed rim of twelve petal points, a pointed sepal in each notch, and six creases from a six-pointed calyx. Measured from frame 29 of the 1892 crest book.
-- **撫子の丸 (`nadeshiko-no-maru`).** A spray of pinks in a thin ring with the branch as a second line inside its left side: a five-petalled toothed flower on a stalk, a second flower hanging in side view, and long leaves round them. Measured from frame 24 of the 1892 crest book.
-- **丸に三本杉 (`maru-ni-sanbon-sugi`).** Three cedars in a ring drawn at the cell's width: a tall one on the centre line and a shorter one on each side, the middle crown lying over the side crowns with a white line round it. Measured from frame 45 of the 1892 crest book.
-- **一つ杜若 (`hitotsu-kakitsubata`).** One iris with three round petals, a fan of leaves and two buds, in a ring of two leaves. Measured from frame 17 of the 1892 crest book.
-- **杜若花の丸 (`kakitsubata-hana-no-maru`).** An iris bent into a roundel, with leaves along the edge, a flower right of the middle and a hanging bud at the top. Measured from frame 17 of the 1892 crest book.
-- **向かい杜若菱 (`mukai-kakitsubata-bishi`).** Two irises face each other inside a lozenge of one thin line, the upper one the lower one turned over: each has a row of seven round-topped fingers, a heart-shaped petal with a small pointed petal in its notch, a pointed side petal each way holding a teardrop, and leaves that curve along the left edge and point straight out on the right. Measured from frame 17 of the 1892 crest book.
 - **環木瓜 (`kan-mokko`).** A four-petalled flower inside four broad curled bands, long ones above and below and deeper ones at the sides. Measured from frame 44 of the 1892 crest book.
 - **三つ割り木瓜 (`mitsuwari-mokko`).** Three quinces with their hearts on one circle, each cut in half by it: half a flower, its curled band, one broad inward lobe and the inner halves of two side lobes. Measured from frame 44 of the 1892 crest book.
 - **細川九曜 (`hosokawa-kuyo`).** A large disc with eight smaller ones clear of it on a circle round it. Measured from frame 10 of the 1892 crest book.
