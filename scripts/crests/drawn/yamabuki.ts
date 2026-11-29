@@ -56,13 +56,13 @@ function grown(loop: Region, d: number): Region {
   });
 }
 
-/** The flower seen from behind: twelve round lobes on the rim, a pointed sepal over each notch, six creases and the six-pointed calyx. */
+/** The flower seen from behind: twelve petal points on the rim, a pointed sepal in each notch between two of them, six creases and the six-pointed calyx. */
 export function uraYamabukiBuild(c: Builder): void {
   c.precision(2);
   c.guideCircle(C0, R);
   const k = R / 100;
-  const notches = Array.from({ length: 12 }, (_, i) => up(86, 15 + 30 * i));
-  const rim: Region = notches.map((from, i) => bowedArc(from, notches[(i + 1) % 12], 7.5));
+  const edge = Array.from({ length: 24 }, (_, i) => up(i % 2 === 0 ? 80.5 : 96, 15 + 15 * i));
+  const rim: Region = edge.map((from, i) => seg(from, edge[(i + 1) % 24]));
   const creases = [30, 90, 150, 210, 270, 330].map((deg) => thickSeg(up(20, deg), up(64, deg), LINE));
   const star: Region = Array.from({ length: 12 }, (_, i) => seg(up(i % 2 === 0 ? 13 : 28, 30 * i), up(i % 2 === 0 ? 28 : 13, 30 * (i + 1))));
   const tip: V[] = [[0, 98], [9, 85], [0, 72], [-9, 85]];

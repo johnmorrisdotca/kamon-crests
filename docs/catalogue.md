@@ -310,7 +310,7 @@
 | 393 | `tsuru-mokko` | 蔓木瓜 | Quince blossom with vines | mokko | arrangement | none | quince-lobes ×4, karahana ×1 | 5063 |
 | 620 | `uri-ni-chigai-takanoha` | 瓜に違い鷹の羽 | Crossed hawk feathers in a melon | mokko | combination | mokko | hawk-feather ×2 | 5953 |
 | 157 | `hotta-mokko` | 堀田木瓜 | Hotta quince blossom | mokko | house | none | black-disc ×1, quince-lobes ×4, karahana ×1 | 4173 |
-| 869 | `ura-yamabuki` | 裏山吹 | Back-view kerria | yamabuki | base | none | kerria ×1 | 4168 |
+| 869 | `ura-yamabuki` | 裏山吹 | Back-view kerria | yamabuki | base | none | kerria ×1 | 4078 |
 | 746 | `ran-no-eda` | 蘭の枝 | Orchid branch | ran | base | none | orchid ×1 | 8033 |
 | 748 | `ran-no-maru` | 蘭の丸 | Orchid round | ran | form | ring-thin | orchid ×1 | 10203 |
 | 31 | `sasa-rindo` | 笹竜胆 | Bamboo grass and gentian | rindo | base | none | bamboo-grass ×5, gentian ×3 | 13599 |
