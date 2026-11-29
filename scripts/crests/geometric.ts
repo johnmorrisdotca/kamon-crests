@@ -479,6 +479,7 @@ export const maruNiWariBishi = defineCrest({
 
 export const matsukawaBishi = defineCrest({
   id: "matsukawa-bishi",
+  measured: "Measured from the book's cell, in its pixels, the outer edge of the outline: the middle lozenge's side corners 151.7 from the middle, its sides rising 0.61 of the way across (0.65 above and 0.57 below in the print, read as even); the other two lozenges alike, their side corners 80.5 from the upright line and 67 above and below the middle, their sides 0.68 of the way across (the print's 0.69 above, 0.67 below), their far corners 122 above and below (the print's 126 and 118). In parts of 100 for the middle lozenge's corner: centres 44.2 out, corners 53.1 wide, 36.3 high, the middle one 61.0 high.",
   name: { en: "Pine-bark lozenge", ja: "松皮菱" },
   reading: "まつかわびし",
   romaji: "matsukawa-bishi",
@@ -487,12 +488,12 @@ export const matsukawaBishi = defineCrest({
   families: [],
   aliases: ["pine bark", "stacked lozenges", "three lozenges"],
   construction: {
-    en: "Three lozenges stood one on another, the middle one the largest, so that the two sides step in where they meet. The middle lozenge's corners are 1 to the left and right of the centre and 0.57 above and below it; the other two have their centres 0.43 above and below the centre, and their corners 0.54 to the left and right and 0.35 above and below their own centres.",
-    ja: "三つの菱形を縦に重ね、真ん中を最も大きくして、重なるところで両側が内へ切れ込むようにします。中央の菱の角は、中心から左右に1、上下に0.57の距離にあります。上の菱と下の菱は、中心から0.43上と下に中心を置き、その角はそれぞれの中心から左右に0.54、上下に0.35の距離にあります。",
+    en: "Three lozenges stood one on another, the middle one the largest, so that the two sides step in where they meet. The middle lozenge's corners are 1 to the left and right of the centre and 0.61 above and below it; the other two have their centres 0.44 above and below the centre, and their corners 0.53 to the left and right and 0.36 above and below their own centres.",
+    ja: "三つの菱形を縦に重ね、真ん中を最も大きくして、重なるところで両側が内へ切れ込むようにします。中央の菱の角は、中心から左右に1、上下に0.61の距離にあります。上の菱と下の菱は、中心から0.44上と下に中心を置き、その角はそれぞれの中心から左右に0.53、上下に0.36の距離にあります。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "right page, third row, third column counted from the right: 松川菱 (measured, and drawn with compass and ruler)", ja: "右頁、三段目、右から三列目「松川菱」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   build(c) {
-    // Measured from a public picture of the crest (Wikimedia Commons, Japanese Crest Matukawa Hisi).
-    matsukawaBuild(c, "diamond", R);
+    matsukawaBuild(c, "diamond", R, { cy: 44.2, w: 53.1, h: 36.3, mid: 61 });
   },
 });
 

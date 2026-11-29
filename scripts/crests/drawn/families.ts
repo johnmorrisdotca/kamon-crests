@@ -79,25 +79,27 @@ export const wariBishiBuild = (c: Builder, part: string, reach: number): void =>
 
 /**
  * The pine-bark lozenge 松皮菱: three lozenges stood one on another, the middle one the largest, so that the sides step in where
- * they meet. The middle one's corners are at 100 and 57; the top and the bottom one stand 43 off the centre, 54 wide and 35 high,
- * and their outer corners at 78. The outline is the three taken together: twelve ruled lines, the white of the notches between.
+ * they meet. The middle one's corners are at 100 and `mid`; the top and the bottom one stand `cy` off the centre, `w` wide and
+ * `h` high. The outline is the three taken together: twelve ruled lines, the white of the notches between.
  */
-const matsukawaLozenges = (): V[][] => {
+interface Matsukawa { cy: number; w: number; h: number; mid: number }
+const matsukawaLozenges = (m: Matsukawa): V[][] => {
   const lozenge = (cy: number, w: number, h: number): V[] => [[0, cy + h], [w, cy], [0, cy - h], [-w, cy]];
-  return [lozenge(43, 54, 35), lozenge(0, 100, 57), lozenge(-43, 54, 35)];
+  return [lozenge(m.cy, m.w, m.h), lozenge(0, 100, m.mid), lozenge(-m.cy, m.w, m.h)];
 };
 
-export const matsukawaOutline = (): Region[] => carve(matsukawaLozenges().map(polygon), []);
+export const matsukawaOutline = (m: Matsukawa): Region[] => carve(matsukawaLozenges(m).map(polygon), []);
 
-export const matsukawaBuild = (c: Builder, part: string, reach: number): void => {
+export const matsukawaBuild = (c: Builder, part: string, reach: number, m: Matsukawa): void => {
   const placing: Placing = { k: reach / 100 };
+  const tip = m.cy + m.h;
   c.guideCircle(C0, reach);
-  c.guideCircle(C0, 78 * placing.k);
-  c.guideCircle(C0, 57 * placing.k);
+  c.guideCircle(C0, tip * placing.k);
+  c.guideCircle(C0, m.mid * placing.k);
   c.guideLine(onPage([-100, 0], placing), onPage([100, 0], placing));
-  c.guideLine(onPage([0, -78], placing), onPage([0, 78], placing));
-  for (const shape of matsukawaLozenges()) for (let i = 0; i < 4; i += 1) c.guideLine(onPage(shape[i], placing), onPage(shape[(i + 1) % 4], placing));
-  c.fill(part, toPath(matsukawaOutline(), placing));
+  c.guideLine(onPage([0, -tip], placing), onPage([0, tip], placing));
+  for (const shape of matsukawaLozenges(m)) for (let i = 0; i < 4; i += 1) c.guideLine(onPage(shape[i], placing), onPage(shape[(i + 1) % 4], placing));
+  c.fill(part, toPath(matsukawaOutline(m), placing));
 };
 
 /**

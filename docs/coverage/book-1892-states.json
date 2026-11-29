@@ -5846,7 +5846,10 @@
       ]
     },
     "43-R-3-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "matsukawa-bishi"
+      ]
     },
     "43-R-3-4": {
       "status": "drawn",
@@ -6297,8 +6300,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 798,
-      "missing": 413,
+      "drawn": 799,
+      "missing": 412,
       "held": 85
     },
     "frames": {
@@ -6532,8 +6535,8 @@
       },
       "43": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 8,
+        "drawn": 23,
+        "missing": 7,
         "held": 2
       },
       "44": {
@@ -7002,8 +7005,8 @@
       },
       "43R": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 6,
+        "drawn": 9,
+        "missing": 5,
         "held": 2
       },
       "43L": {
