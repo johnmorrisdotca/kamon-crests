@@ -46,7 +46,7 @@ function incision(from: V, to: V, radius: number, centreSide: V, width: number):
 }
 
 function paint(c: Builder, loops: Region[], placing: Placing): void {
-  c.fill("tea-fruit", toPath(loops, placing), "evenodd");
+  fillPart(c, "tea-fruit", loops, placing);
 }
 
 function head(c: Builder, placing: Placing): void {
