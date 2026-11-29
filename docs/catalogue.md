@@ -571,11 +571,11 @@
 | 469 | `futowa-ni-hitotsu-koma` | 太輪に一つ駒 | One shogi piece in a thick ring | shogi-koma | arrangement | ring-thick | promoted-shogi-pawn ×1 | 506 |
 | 466 | `mitsu-jin-zukin` | 三つ陣頭巾 | Three campaign hoods | zukin | base | none | hood ×3 | 2337 |
 | 467 | `chuwa-ni-hitotsu-zukin` | 中輪に一つ頭巾 | One hood in a medium ring | zukin | arrangement | ring-medium | hood ×1 | 850 |
-| 129 | `suhama` | 州浜 | Sandbar tray | suhama | base | none | sandbar ×1 | 320 |
+| 129 | `suhama` | 州浜 | Sandbar tray | suhama | base | none | sandbar ×1 | 347 |
 | 421 | `hanagata-suhama` | 花形州浜 | Flower-shaped sandbar tray | suhama | form | none | sandbar ×1 | 944 |
 | 841 | `oboro-suhama` | 朧洲浜 | Soft sandbar tray | suhama | form | none | sandbar ×1 | 389 |
 | 648 | `suhama-kirikuchi` | 州浜切り口 | Cut face of a sandbar tray | suhama | form | none | sandbar ×1 | 2202 |
-| 131 | `maru-ni-suhama` | 丸に州浜 | Sandbar tray in a circle | suhama | frame | ring-medium | sandbar ×1 | 457 |
+| 131 | `maru-ni-suhama` | 丸に州浜 | Sandbar tray in a circle | suhama | frame | ring-medium | sandbar ×1 | 470 |
 | 59 | `roku-mon-sen` | 六文銭 | Six coins | zeni | base | none | coin ×6 | 1486 |
 | 152 | `eiraku-sen` | 永楽銭 | Yongle coin | zeni | form | ring-thin | coin ×1 | 4820 |
 | 297 | `ni-mon-sen` | 二文銭 | Two coins | zeni | count | none | coin ×2 | 843 |

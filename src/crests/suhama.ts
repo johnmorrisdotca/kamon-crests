@@ -2,7 +2,7 @@
 
 /**
  * The crest 州浜 (Sandbar tray), `suhama`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 1 shapes, 320 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 1 shapes, 347 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M165.6 84.61a67 67 0 0 0-65.6-80.61 67 67 0 0 0-65.6 80.61 44 44 0 0 0 3.75 80.44 44 44 0 0 0 56.84-57.04l5.01-4.01 5.01 4.01a44 44 0 0 0 56.84 57.04 44 44 0 0 0 3.75-80.44z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M165.88 77.85a66.3 66.3 0 0 0-65.88-73.75 66.3 66.3 0 0 0-65.88 73.75 44.5 44.5 0 0 0 0.17 81.57 44.5 44.5 0 0 0 59.68-55.6l6.03-10.52 6.03 10.52a44.5 44.5 0 0 0 59.68 55.6 44.5 44.5 0 0 0 0.17-81.57z\"/></svg>";
 
 export default svg;
 export { svg };
