@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M79.54 25.58h-40.19v13.77h-13.77v40.19h13.77v40.92h-13.77v40.19h13.77v13.77h40.19v-13.77h40.92v13.77h40.19v-13.77h13.77v-40.19h-13.77v-40.92h13.77v-40.19h-13.77v-13.77h-40.19v13.77h-40.92v-13.77zm0 94.88v-40.92h40.92v40.92h-40.92z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M81.09 26.25h-42.55v12.29h-12.29v42.55h12.29v37.82h-12.29v42.55h12.29v12.29h42.55v-12.29h37.82v12.29h42.55v-12.29h12.29v-42.55h-12.29v-37.82h12.29v-42.55h-12.29v-12.29h-42.55v12.29h-37.82v-12.29zm0 92.66v-37.82h37.82v37.82h-37.82z\"/></svg>";
 
 export default svg;
 export { svg };
