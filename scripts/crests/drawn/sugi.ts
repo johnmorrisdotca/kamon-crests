@@ -1,6 +1,6 @@
 // Cedar silhouettes and branching cuts measured from frame 45 of the 1892 book.
 import type { Builder } from "../../construct/builder.ts";
-import { arcTo, carve, lineLine, mirrored, reversedRun, seg, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
+import { arcTo, carve, lineLine, mirrored, moved, reversedRun, seg, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Piece, Region, V } from "../../construct/compass.ts";
 import { dist, mid } from "../../construct/geo.ts";
 
@@ -32,7 +32,7 @@ const profile = ([from, through, to]: [V, V, V], width: number): Region => {
   return thickArc(c, r, width, a0, a1);
 };
 
-const cedar = (tree: Tree): { crown: Region; ink: Region[] } => {
+const cedar = (tree: Tree, cuts: Region[] = []): { crown: Region; ink: Region[] } => {
   const point = (x: number, proportion: number): V => [x * tree.width, tree.bottom + proportion * (tree.top - tree.bottom)];
   const tip = point(0, 1);
   const notches: [inner: number, base: number, outer: number, rise: number][] = [
@@ -72,7 +72,7 @@ const cedar = (tree: Tree): { crown: Region; ink: Region[] } => {
   const stemFloor = tree.foot;
   const stem: Region = polygon([[-tree.trunk / 2, stemFloor], [tree.trunk / 2, stemFloor], [0.9, tree.top - 6], [-0.9, tree.top - 6]]);
   const gap = polygon([[-tree.trunk / 2 - 1.5, stemFloor - 2], [tree.trunk / 2 + 1.5, stemFloor - 2], [2.25, tree.top - 3], [-2.25, tree.top - 3]]);
-  return { crown, ink: [...carve([crown], [...branches, gap]), stem] };
+  return { crown, ink: [...carve([crown], [...branches, gap, ...cuts]), stem] };
 };
 
 const treeAt = (c: Builder, tree: Tree): void => {
@@ -99,4 +99,16 @@ export const maruNiNihonSugiBuild = (c: Builder): void => {
   const tree: Tree = { x: -41, top: 67, bottom: -65, foot: -76, width: 39, trunk: 4.5 };
   treeAt(c, tree);
   treeAt(c, { ...tree, x: -tree.x });
+};
+
+export const maruNiSanbonSugiBuild = (c: Builder): void => {
+  c.precision(3);
+  c.ring("ring-thin", undefined, 11.1);
+  const middle: Tree = { x: 0, top: 79, bottom: -62, foot: -81.5, width: 31, trunk: 6.8 };
+  const side: Tree = { x: -51, top: 63, bottom: -54.5, foot: -63.5, width: 26, trunk: 4.5 };
+  const room = cedar({ ...middle, top: middle.top + 2, bottom: middle.bottom - 2, width: middle.width + 2 }).crown.map((piece) => moved(piece, [-side.x, 0]));
+  const beside = cedar(side, [room]).ink;
+  c.fill("cedar", toPath(beside, { k: 1, at: [side.x, 0] }));
+  treeAt(c, middle);
+  c.fill("cedar", toPath(beside, { k: 1, mirror: true, at: [-side.x, 0] }));
 };

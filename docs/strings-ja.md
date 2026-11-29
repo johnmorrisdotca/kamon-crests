@@ -1072,6 +1072,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-nihon-sugi` name | 丸に二本杉 (まるににほんすぎ) | Two cedars in a circle |
 | `maru-ni-nihon-sugi` construction | 二本のまっすぐな幹を囲む輪を打ちます。同じ形の細長い樹冠を並べ、その間に細いすき間を残します。 | Strike a ring outside the two vertical trunks. Give both cedars the same lance-shaped crown and leave a narrow opening between them. |
 | `maru-ni-nihon-sugi` source, place | 左頁、三段目、右から一列目「丸ニ二本杉」（寸法を測り、コンパスと定規で描いたもの） | left page, row 3, first column from the right: 丸ニ二本杉 (measured, and drawn with compass and ruler) |
+| `maru-ni-sanbon-sugi` name | 丸に三本杉 (まるにさんぼんすぎ) | Three cedars in a circle |
+| `maru-ni-sanbon-sugi` construction | 輪を打ちます。中心線に高い杉を一本立て、左右に低い杉を一本ずつ、同じ形を裏返して立てます。中央の樹冠は左右の樹冠の上に重なり、まわりに白い線を残します。斜め下へ伸びる枝の切れ込みを白く残します。 | Strike the ring. Stand a tall cedar on the centre line and a shorter one on each side, the same tree mirrored. The middle crown lies over the side crowns with a white line round it. Leave the descending branch cuts white. |
+| `maru-ni-sanbon-sugi` source, place | 左頁、四段目、右から一列目「丸に三本杉」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, first column from the right: 丸に三本杉 (measured, and drawn with compass and ruler) |
 | `daki-sumire` name | 抱き菫 (だきすみれ) | Embracing violets |
 | `daki-sumire` construction | 菫を二輪向かい合わせ、上に伸びる先を中心で合わせます。長い葉に白い葉脈を引き、下の茎が交差する所に白いすき間を残します。 | Make two opposed violet flowers and meet their upper curls at the centre. Draw a white vein inside each long leaf and leave a gap where the lower stems cross. |
 | `daki-sumire` source, place | 左頁、四段目、右から二列目「だき菫」（「すみれ」の振り仮名）（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, second column from the right: だき菫, with すみれ as the side reading (measured, and drawn with compass and ruler) |

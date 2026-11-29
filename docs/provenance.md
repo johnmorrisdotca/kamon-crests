@@ -2221,6 +2221,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 139 guides, 3 shapes, 178 steps.
 
+## Three cedars in a circle · 丸に三本杉 (`maru-ni-sanbon-sugi`)
+
+Strike the ring. Stand a tall cedar on the centre line and a shorter one on each side, the same tree mirrored. The middle crown lies over the side crowns with a white line round it. Leave the descending branch cuts white.
+
+輪を打ちます。中心線に高い杉を一本立て、左右に低い杉を一本ずつ、同じ形を裏返して立てます。中央の樹冠は左右の樹冠の上に重なり、まわりに白い線を残します。斜め下へ伸びる枝の切れ込みを白く残します。
+
+Measured: Frame 45, in units where the ring's outer edge is 96 (about 159 pixels). The ring is drawn as two lines about 11 apart from outer edge to inner edge, 0.058 of the diameter. The middle cedar is about 3 left of the centre line in the cell; its tip is 79 up, its crown ends 62 down and is about 30 to each side, and its trunk runs to the ring. The side cedars stand about 51 to each side, with tips 63 up and crowns about 25 to a side. In the cell the crowns' toothed edges cross each other between the trees. Here the middle cedar stands on the centre line and in front, the side cedars are one tree and its mirror image with a white line round the middle crown, and the trunks stop a little short of the ring.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, left page, row 4, first column from the right: 丸に三本杉 (measured, and drawn with compass and ruler) (左頁、四段目、右から一列目「丸に三本杉」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+
+278 guides, 4 shapes, 354 steps.
+
 ## Embracing violets · 抱き菫 (`daki-sumire`)
 
 Make two opposed violet flowers and meet their upper curls at the centre. Draw a white vein inside each long leaf and leave a gap where the lower stems cross.

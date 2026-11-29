@@ -1,4 +1,4 @@
-import { itowaNiSugiBuild, maruNiIpponSugiBuild, maruNiNihonSugiBuild } from "./drawn/sugi.ts";
+import { itowaNiSugiBuild, maruNiIpponSugiBuild, maruNiNihonSugiBuild, maruNiSanbonSugiBuild } from "./drawn/sugi.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
 
@@ -54,4 +54,22 @@ export const maruNiNihonSugi = defineCrest({
     ja: "二本のまっすぐな幹を囲む輪を打ちます。同じ形の細長い樹冠を並べ、その間に細いすき間を残します。",
   },
   build: maruNiNihonSugiBuild,
+});
+
+export const maruNiSanbonSugi = defineCrest({
+  id: "maru-ni-sanbon-sugi",
+  name: { en: "Three cedars in a circle", ja: "丸に三本杉" },
+  reading: "まるにさんぼんすぎ",
+  romaji: "maru ni sanbon sugi",
+  frame: "ring-thin",
+  motifs: [{ motif: "cedar", count: 3, arrangement: "rows" }],
+  families: [],
+  aliases: [],
+  source: cell(45, "left page, row 4, first column from the right: 丸に三本杉", "左頁、四段目、右から一列目「丸に三本杉」"),
+  measured: "Frame 45, in units where the ring's outer edge is 96 (about 159 pixels). The ring is drawn as two lines about 11 apart from outer edge to inner edge, 0.058 of the diameter. The middle cedar is about 3 left of the centre line in the cell; its tip is 79 up, its crown ends 62 down and is about 30 to each side, and its trunk runs to the ring. The side cedars stand about 51 to each side, with tips 63 up and crowns about 25 to a side. In the cell the crowns' toothed edges cross each other between the trees. Here the middle cedar stands on the centre line and in front, the side cedars are one tree and its mirror image with a white line round the middle crown, and the trunks stop a little short of the ring.",
+  construction: {
+    en: "Strike the ring. Stand a tall cedar on the centre line and a shorter one on each side, the same tree mirrored. The middle crown lies over the side crowns with a white line round it. Leave the descending branch cuts white.",
+    ja: "輪を打ちます。中心線に高い杉を一本立て、左右に低い杉を一本ずつ、同じ形を裏返して立てます。中央の樹冠は左右の樹冠の上に重なり、まわりに白い線を残します。斜め下へ伸びる枝の切れ込みを白く残します。",
+  },
+  build: maruNiSanbonSugiBuild,
 });
