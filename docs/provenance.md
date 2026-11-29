@@ -7931,9 +7931,13 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Well curb · 井筒 (`izutsu`)
 
-Two upright bars and two level bars crossing square, each 0.54 of the length from a bar's end to the centre (a little over half of it), their inner edges 0.275 from the centre, so a small square is left open in the middle; the ends stand out a fifth past the crossings. The outermost corners stand on the outer circle.
+Two upright bars and two level bars crossing square, each 0.58 of the length from a bar's end to the centre, their inner edges 0.26 from the centre, so a small square is left open in the middle; the ends stand out a sixth past the crossings. The outermost corners stand on the outer circle.
 
-縦の棒二本と横の棒二本を、直角に組みます。棒の端から中心までの長さを1とすると、棒の幅は0.54（半分強）、内側の辺は中心から0.275の位置にあり、真ん中に小さな四角い穴が残ります。棒の端は、交わるところから0.185ほど（約5分の1）外に出し、いちばん外の角は外円の上に置きます。
+縦の棒二本と横の棒二本を、直角に組みます。棒の端から中心までの長さを1とすると、棒の幅は0.58、内側の辺は中心から0.26の位置にあり、真ん中に小さな四角い穴が残ります。棒の端は、交わるところから6分の1ほど外に出し、いちばん外の角は外円の上に置きます。
+
+Measured: Measured from the book's cell, in its pixels: the two upright bars 71 and 74.5 across and the two level bars 72.5 and 70, taken as 72; the square hole between their inner edges 65 across and 62.5 high, taken as 64; the level bars' ends 255 apart and the upright bars' ends 244 apart, taken as square, 249.6; so, from the middle, hole 32, bars' outer edges 104 and ends 124.8. The outermost corners stand on the outer circle.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 6, right page, second row, first column counted from the right: 平井筒 (measured, and drawn with compass and ruler) (右頁、二段目、右から一列目「平井筒」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 13 guides, 1 shapes, 18 steps.
 

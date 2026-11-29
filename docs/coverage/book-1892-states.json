@@ -85,7 +85,10 @@
       ]
     },
     "6-R-2-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "izutsu"
+      ]
     },
     "6-R-2-2": {
       "status": "drawn",
@@ -6231,8 +6234,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 776,
-      "missing": 435,
+      "drawn": 777,
+      "missing": 434,
       "held": 85
     },
     "frames": {
@@ -6244,8 +6247,8 @@
       },
       "6": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 7,
+        "drawn": 26,
+        "missing": 6,
         "held": 0
       },
       "7": {
@@ -6492,8 +6495,8 @@
       },
       "6R": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 4,
+        "drawn": 13,
+        "missing": 3,
         "held": 0
       },
       "6L": {

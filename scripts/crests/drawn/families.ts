@@ -114,9 +114,8 @@ const izutsuRails = (inner: number, outer: number, end: number): Region[] => {
   return bars;
 };
 
-/** The same well curb set square or stood on a corner. The narrow form changes the width of its four rails. */
-export const izutsuBuild = (c: Builder, part: string, reach: number, { turn = 0, inner = 27.5, outer = 81.5 } = {}): void => {
-  const end = 100;
+/** The same well curb set square or stood on a corner. The narrow form changes the width of its four rails; `end` is how far the rails' ends stand out. */
+export const izutsuBuild = (c: Builder, part: string, reach: number, { turn = 0, inner = 27.5, outer = 81.5, end = 100 } = {}): void => {
   const placing: Placing = { k: reach / Math.hypot(outer, end), turn };
   c.guideCircle(C0, reach);
   c.fill(part, toPath(carve(izutsuRails(inner, outer, end), []), placing));
