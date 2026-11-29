@@ -150,8 +150,8 @@ export const kakuKuyo = defineCrest({
  * Upright bars across a ring 竪引両: each bar is the space between two upright lines ruled the full height of the layout circle,
  * and it ends on that circle, under the ring. `offsets` are the bars' centres from the middle, `w` the width of one.
  */
-const tateHikiryoBuild = (c: Builder, part: string, offsets: number[], w: number): void => {
-  c.ring("ring-medium");
+const tateHikiryoBuild = (c: Builder, part: string, offsets: number[], w: number, ring?: number): void => {
+  c.ring("ring-medium", R, ring);
   // Half of the chord the layout circle cuts from an upright line at `x`.
   const half = (x: number): number => Math.sqrt(R * R - (x - CX) ** 2);
   for (const dx of offsets) {
@@ -184,7 +184,7 @@ export const maruNiTateFutatsuHikiryo = defineCrest({
 
 export const maruNiTateMitsuHikiryo = defineCrest({
   id: "maru-ni-tate-mitsu-hikiryo",
-  measured: "The Wikimedia Commons picture Maru ni tate mitu Hiki, as numbers in its own units: bars 80 wide, their centres 164 apart, the ring's outer radius 343: of the ring's radius, bars 0.233 wide and 0.478 apart. Its ring is thicker (0.102 of the diameter) than the package's 0.087, which is kept.",
+  measured: "Measured from the book's cell, in its pixels, the outer edge of the outer circle 157 from the centre: the ring 23.1 wide (0.147 of the outer radius, thinner than the package's 0.175) from its outer edge to the middle of its inner line. Five lines are printed across the bars, at 690, 764, 811, 846 and 889 (a span of 199 pixels); one more, the left bar's right-hand line near 729, is read as missing from the print. The two bars measured whole are 46.5 and 42.7 across and the two whites between the bars 35 and 35.3. The drawing makes the three bars alike, 43 across, and the two whites 35, centred on the ring; the bars run into the ring at the top and bottom and stand clear of its sides.",
   name: { en: "Three upright bars in a circle", ja: "丸に竪三つ引両" },
   reading: "まるにたてみつひきりょう",
   romaji: "maru ni tate mitsu hikiryō",
@@ -193,12 +193,12 @@ export const maruNiTateMitsuHikiryo = defineCrest({
   families: [],
   aliases: ["tate mitsu hikiryo", "three upright lines", "three vertical bars", "丸に立三つ引両", "丸に縦三つ引両"],
   construction: {
-    en: "Three upright bars across a ring about a tenth of the diameter thick, each bar a little narrower than the white between them.",
-    ja: "直径の約10分の1の太さの輪に、縦棒を三本渡します。棒は、間の白より少し細くします。",
+    en: "Three upright bars across a ring about a fourteenth of the diameter thick, each bar a little wider than the white between them. The bars run into the ring at the top and the bottom and leave a white space on each side.",
+    ja: "直径の約14分の1の太さの輪に、縦棒を三本渡します。棒は、間の白より少し太くします。棒は上と下で輪につながり、左右には白い部分が残ります。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "left page, second row, third column counted from the right: 丸ニ立三ッ引 (three upright bars in a ring; measured, and drawn with compass and ruler)", ja: "左頁、二段目、右から三列目「丸ニ立三ッ引」（輪の中に縦の棒三本。寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   build(c) {
-    // Measured as numbers from a public picture of the crest (Wikimedia Commons, Maru ni tate mitu Hiki): of the ring's radius, bars 0.233 wide, 0.478 apart.
-    tateHikiryoBuild(c, "line", [-45.9, 0, 45.9], 22.4);
+    tateHikiryoBuild(c, "line", [-47.7, 0, 47.7], 26.3, 14.1);
   },
 });
 

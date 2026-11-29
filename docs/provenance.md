@@ -9273,11 +9273,13 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Three upright bars in a circle · 丸に竪三つ引両 (`maru-ni-tate-mitsu-hikiryo`)
 
-Three upright bars across a ring about a tenth of the diameter thick, each bar a little narrower than the white between them.
+Three upright bars across a ring about a fourteenth of the diameter thick, each bar a little wider than the white between them. The bars run into the ring at the top and the bottom and leave a white space on each side.
 
-直径の約10分の1の太さの輪に、縦棒を三本渡します。棒は、間の白より少し細くします。
+直径の約14分の1の太さの輪に、縦棒を三本渡します。棒は、間の白より少し太くします。棒は上と下で輪につながり、左右には白い部分が残ります。
 
-Measured: The Wikimedia Commons picture Maru ni tate mitu Hiki, as numbers in its own units: bars 80 wide, their centres 164 apart, the ring's outer radius 343: of the ring's radius, bars 0.233 wide and 0.478 apart. Its ring is thicker (0.102 of the diameter) than the package's 0.087, which is kept.
+Measured: Measured from the book's cell, in its pixels, the outer edge of the outer circle 157 from the centre: the ring 23.1 wide (0.147 of the outer radius, thinner than the package's 0.175) from its outer edge to the middle of its inner line. Five lines are printed across the bars, at 690, 764, 811, 846 and 889 (a span of 199 pixels); one more, the left bar's right-hand line near 729, is read as missing from the print. The two bars measured whole are 46.5 and 42.7 across and the two whites between the bars 35 and 35.3. The drawing makes the three bars alike, 43 across, and the two whites 35, centred on the ring; the bars run into the ring at the top and bottom and stand clear of its sides.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, left page, second row, third column counted from the right: 丸ニ立三ッ引 (three upright bars in a ring; measured, and drawn with compass and ruler) (左頁、二段目、右から三列目「丸ニ立三ッ引」（輪の中に縦の棒三本。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 8 guides, 4 shapes, 20 steps.
 
