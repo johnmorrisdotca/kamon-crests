@@ -9,6 +9,8 @@ import { kajiBuild } from "./drawn/kaji.ts";
 import { ichoBuild } from "./drawn/icho.ts";
 import { dakiHiiragiBuild, narabiHiiragiBuild } from "./drawn/hiiragi.ts";
 import { kashiwaBuild as kashiwa3, momijiBuild, omodakaBuild as omodaka3 } from "./drawn/leafy.ts";
+import { standingOmodakaBuild } from "./drawn/standing-omodaka.ts";
+import type { OmodakaPlate } from "./drawn/standing-omodaka.ts";
 import { myogaBuild } from "./drawn/myoga.ts";
 import { matsuBuild } from "./drawn/matsu.ts";
 import { kumaiZasaBuild } from "./drawn/sasa.ts";
@@ -159,10 +161,35 @@ export const omodaka = defineCrest({
   },
 });
 
+// The leaf, sprays and stems of the labelled 14 R3 C3 丸ニふと沢瀉 alone.
+const MEDIUM_RING_PLANTAIN: OmodakaPlate = {
+  hub: [-1, 0],
+  top: 78,
+  shoulder: [29, 9],
+  sideTip: [64, -48],
+  cleft: -18,
+  outlineRadii: [78, 58, 120],
+  sideVein: [[60, -45], 106],
+  veinWidth: 1.8,
+  sprigRoot: [37, -10],
+  sprigScale: .78,
+  flowers: [
+    { centre: [36, 17], direction: 120 },
+    { centre: [47, 31], direction: 108 },
+    { centre: [64, 32], direction: 40 },
+    { centre: [64, 16], direction: 15 },
+    { centre: [57, 5], direction: -16 },
+  ],
+  stemTop: [23, -33],
+  stemFoot: [13, -77],
+  stemRadius: 77,
+  stemWidths: [6, 4.6],
+};
+
 export const maruNiOmodaka = defineCrest({
   id: "maru-ni-omodaka",
-  measured: "The ringed water plantain of the 1892 crest book (frame 14, 丸ニふと沢瀉) and a present-day drawing of 丸に立ち沢瀉 for comparison, measured as the standing water plantain with no ring is. The ring and the white inside it are the package's measured ones; the leaf reaches the same 0.79 of the radius as every ringed crest.",
-  source: { ...SHINSEN_MONCHO, frame: 14, place: { en: "right page, third row, third column counted from the right: 丸ニふと沢瀉 (measured, and drawn afresh with compass and ruler)", ja: "右頁、三段目、右から三列目「丸ニふと沢瀉」（寸法を測り、コンパスと定規で描き直したもの）" }, read: READ },
+  measured: "伊呂波分新撰紋帳 (1892), NDL 780550, frame 14, right page, third row, third column from the right, 丸ニふと沢瀉. The ring at an outer radius of 96 is 11.6 units thick. The point of the upright lobe stands 78 units above the hub and its shoulders sit 29 units out. The two low tips stand 64 out and 48 down, and the three foot ends are 77 below the hub. The florets and veins follow the separate positions in this cell, with the two sides averaged and reflected.",
+  source: { ...SHINSEN_MONCHO, frame: 14, place: { en: "right page, third row, third column from the right: 丸ニふと沢瀉", ja: "右頁、三段目、右から三列目「丸ニふと沢瀉」" }, read: "2026-11-29", measured: true },
   name: { en: "Standing water plantain in a circle", ja: "丸に立ち沢瀉" },
   reading: "まるにたちおもだか",
   romaji: "maru ni tachi omodaka",
@@ -171,12 +198,12 @@ export const maruNiOmodaka = defineCrest({
   families: [fam("Mizuno", "水野", "みずの")],
   aliases: ["omodaka ring"],
   construction: {
-    en: "The standing water plantain inside a ring about a tenth of the diameter thick.",
-    ja: "直径の約10分の1の太さの輪の中に立ち沢瀉を収めます。",
+    en: "The 1892 cell's 丸ニふと沢瀉 places a broad water-plantain leaf, five small flowers on each spray and three curved or straight stems inside a ring. The top lobe almost reaches the inner edge, and the lower lobes sweep low from the small ring at the hub. The containing ring and its white space are sized from this cell.",
+    ja: "明治25年の紋帳の「丸ニふと沢瀉」です。輪の内側に幅の広い沢瀉の葉、五つずつの小花を付けた左右の枝、そして中央が直線で外側が弧の三本の茎を置きます。上の裂片は輪の内縁の近くまで伸び、左右の裂片は中央の小さな輪から低く広がります。外の輪の太さと内側のすき間は、この図で測りました。",
   },
   build(c) {
-    const inner = c.ring("ring-medium");
-    omodakaBuild(c, inner - RING_GAP);
+    c.ring("ring-medium", R, 11.6);
+    standingOmodakaBuild(c, "sword-leaf", MEDIUM_RING_PLANTAIN);
   },
 });
 

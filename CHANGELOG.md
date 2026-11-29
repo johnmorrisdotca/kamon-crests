@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **丸に立ち沢瀉 (`maru-ni-omodaka`).** Redrawn from frame 14 of the 1892 crest book, with the cell's ring and wide-sweeping lower lobes.
+
 ### Added
 
 - **寄生木 (`hoya`).** A round mistletoe rosette: two rows of eight petals about an open middle, with radial veins left white and a wavy rim. Measured from frame 10 of the 1892 crest book.

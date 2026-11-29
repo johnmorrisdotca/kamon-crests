@@ -150,7 +150,7 @@ describe("composing", () => {
       if (sameDrawing(made.shapes, (await construction(ringed.id)).shapes, 0.05)) same.push(ringed.id);
     }
     expect(same.length).toBeGreaterThanOrEqual(20);
-    for (const id of ["maru-ni-ume-bachi", "maru-ni-katabami", "maru-ni-kikyo", "maru-ni-mitsu-icho", "maru-ni-omodaka", "maru-ni-agehacho"]) expect(same).toContain(id);
+    for (const id of ["maru-ni-ume-bachi", "maru-ni-katabami", "maru-ni-kikyo", "maru-ni-mitsu-icho", "maru-ni-agehacho"]) expect(same).toContain(id);
   });
 
   it("keeps maru-ni-hidari-manji drawn from its own cell, not as the plain manji in a ring", async () => {
@@ -164,6 +164,18 @@ describe("composing", () => {
     const ringed = compose({ unit, frame: "ring-medium", arrangement: "single", count: 1 }, TOOLS);
     expect(record(id).variantKind).toBe("form");
     expect(sameDrawing(ringed.shapes, (await construction(id)).shapes, 0.05)).toBe(false);
+  });
+
+  it("keeps the independently drawn book form of the water plantain in a circle", async () => {
+    const ringed = record("maru-ni-omodaka");
+    const plain = await construction(ringed.base);
+    const made = compose({ unit: plain, frame: ringed.frame, arrangement: "single", count: 1 }, TOOLS);
+    const motif = (shapes) => shapes.filter((shape) => shape.part !== "frame");
+    const drawn = await construction(ringed.id);
+
+    expect(ringed.variantKind).toBe("form");
+    expect(sameDrawing(made.shapes, drawn.shapes, 0.05)).toBe(false);
+    expect(sameDrawing(motif(made.shapes), motif(drawn.shapes), 0.05)).toBe(false);
   });
 
   const COMBOS = [

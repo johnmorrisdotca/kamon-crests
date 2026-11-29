@@ -622,13 +622,13 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `omodaka` source, place | 右頁、二段目、右から三列目「立ちおもだか」（寸法を測り、コンパスと定規で描き直したもの） | right page, second row, third column counted from the right: 立ちおもだか (measured, and drawn afresh with compass and ruler) |
 | `omodaka` family | 水野 (みずの) | Mizuno |
 | `omodaka` family | 福島 (ふくしま) | Fukushima |
+| `maru-ni-omodaka` name | 丸に立ち沢瀉 (まるにたちおもだか) | Standing water plantain in a circle |
+| `maru-ni-omodaka` construction | 明治25年の紋帳の「丸ニふと沢瀉」です。輪の内側に幅の広い沢瀉の葉、五つずつの小花を付けた左右の枝、そして中央が直線で外側が弧の三本の茎を置きます。上の裂片は輪の内縁の近くまで伸び、左右の裂片は中央の小さな輪から低く広がります。外の輪の太さと内側のすき間は、この図で測りました。 | The 1892 cell's 丸ニふと沢瀉 places a broad water-plantain leaf, five small flowers on each spray and three curved or straight stems inside a ring. The top lobe almost reaches the inner edge, and the lower lobes sweep low from the small ring at the hub. The containing ring and its white space are sized from this cell. |
+| `maru-ni-omodaka` source, place | 右頁、三段目、右から三列目「丸ニふと沢瀉」 | right page, third row, third column from the right: 丸ニふと沢瀉 |
+| `maru-ni-omodaka` family | 水野 (みずの) | Mizuno |
 | `itowa-ni-omodaka` name | 糸輪に沢瀉 (いとわにおもだか) | Water plantain in a thin ring |
 | `itowa-ni-omodaka` construction | 細い輪の内側に、立ち沢瀉を収め、輪とのあいだに細い白線を残します。 | The standing water plantain inside a thin ring, a narrow white line between them. |
 | `itowa-ni-omodaka` source, place | 右頁、一段目、右から三列目「糸ワニおもだか」（細い輪に入った立ち沢瀉。寸法を測り、コンパスと定規で描いたもの） | right page, first row, third column counted from the right: 糸ワニおもだか (the standing water plantain in a thin ring; measured, and drawn with compass and ruler) |
-| `maru-ni-omodaka` name | 丸に立ち沢瀉 (まるにたちおもだか) | Standing water plantain in a circle |
-| `maru-ni-omodaka` construction | 直径の約10分の1の太さの輪の中に立ち沢瀉を収めます。 | The standing water plantain inside a ring about a tenth of the diameter thick. |
-| `maru-ni-omodaka` source, place | 右頁、三段目、右から三列目「丸ニふと沢瀉」（寸法を測り、コンパスと定規で描き直したもの） | right page, third row, third column counted from the right: 丸ニふと沢瀉 (measured, and drawn afresh with compass and ruler) |
-| `maru-ni-omodaka` family | 水野 (みずの) | Mizuno |
 | `dakiawase-omodaka` name | 抱き合わせ沢瀉 (だきあわせおもだか) | Pair of embracing arrowheads |
 | `dakiawase-omodaka` construction | 曲がった二枚の沢瀉で花の枝を抱き、下で茎を交差させます。 | Two curved arrowhead leaves cup one flowering spray. Their stalks cross below. |
 | `dakiawase-omodaka` source, place | 右頁、二段目、右から四列目「抱合せおもだか」 | right page, second row, fourth column from the right: 抱合せおもだか |
