@@ -3611,6 +3611,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 113 guides, 14 shapes, 125 steps.
 
+## Three kerria · 三つ山吹 (`mitsu-yamabuki`)
+
+Three kerria flowers seen from the side, their feet at the middle and a third of a turn apart, one upright. Each flower is a wide cup: nine round bumps on its rim, and two straight sides that fall from the ends of the rim to its foot. A zigzag line crosses the cup, a crown of three points stands on the zigzag's middle, and a calyx with three small points and two pointed wings sits over the foot. A three-armed piece fills the space between the three cups. The zigzag, the crown's outline, the calyx's outline and the lines between the cups are left white.
+
+横から見た山吹の花を三つ、付け根を中央に向け、三分の一回転ずつ離して置き、一つを真上に向けます。花は広い杯の形で、縁に丸い山が九つあり、縁の両端から付け根へ、まっすぐな辺が二本下ります。杯の中をぎざぎざの線が横切り、その中央に先が三つある冠の形を置き、付け根の上に、小さな先が三つと、とがった羽が二つある萼を重ねます。三つの杯の間は、腕が三本ある形で埋めます。ぎざぎざの線、冠の輪郭、萼の輪郭、杯と杯の間の線は白く残します。
+
+Measured: Frame 29, in hundredths of 150 pixels, the three flowers averaged; the drawing reaches about 104. The rim's hollows are about 97 out and its bumps about 104, nine to a flower. The cup's sides run from the rim's ends, a third of a turn apart, to a foot about 25 out. The zigzag runs between about 61 and 72 out, twelve strokes across the cup. The crown's points reach about 89 out and 18 to each side. The calyx runs from about 10 to 52 out, and its wings reach 28 to each side at 46 out. In the cell the three flowers differ: the lower two are larger than the upper, the calyxes end in different hooks at the middle, the bumps and strokes are uneven, and the two lower flowers meet on one line toward the bottom where the upper pairs part in a narrow wedge. Here one flower is drawn the same on both sides and turned three times, each calyx ends in a point, and the same wedge lies between each pair. The cell's outlines are white gaps here.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, right page, fourth row, third column from the right: 三ッ山吹 (右頁、四段目、右から三列目「三ッ山吹」); public domain (保護期間満了); read 2026-11-29.
+
+86 guides, 7 shapes, 103 steps.
+
 ## Orchid branch · 蘭の枝 (`ran-no-eda`)
 
 Nine orchid blades spread from a short diagonal stem. One lens is placed straight or bent around a circular axis, with a centered midrib on every blade.

@@ -3641,7 +3641,10 @@
       ]
     },
     "29-R-4-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-yamabuki"
+      ]
     },
     "29-R-4-4": {
       "status": "drawn",
@@ -6192,8 +6195,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 763,
-      "missing": 449,
+      "drawn": 764,
+      "missing": 448,
       "held": 84
     },
     "frames": {
@@ -6343,8 +6346,8 @@
       },
       "29": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 6,
+        "drawn": 23,
+        "missing": 5,
         "held": 4
       },
       "30": {
@@ -6729,8 +6732,8 @@
       },
       "29R": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 5,
+        "drawn": 11,
+        "missing": 4,
         "held": 1
       },
       "29L": {
