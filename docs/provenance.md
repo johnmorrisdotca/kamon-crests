@@ -525,15 +525,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Maple leaf · 紅葉 (`momiji`)
 
-Seven pointed lobes about a small ring low on the leaf, each the lens between two arcs of one radius: the top one the longest, and each pair shorter down to the lowest two, with deep, narrow gaps between them. A straight white vein runs from the ring towards every tip. A short stem hangs under the ring, a little wider at its flat end.
+Seven pointed lobes open about a shallow white crescent. A straight vein rises from the crescent into the longest lobe, with two bowed veins on each side. A broad stem widens to a flat foot below the leaf.
 
-葉の下の方にある小さな輪のまわりに、先のとがった七つの裂片を広げます。裂片はどれも、同じ半径の二つの弧にはさまれた形です。一番上が一番長く、左右の組は下へいくほど短くなり、裂片の間は深く細く切れこみます。輪からそれぞれの裂片の先へ、まっすぐな白い葉脈を一本ずつ通します。輪の下に短い茎を垂らし、平らな切り口の方を少し太くします。
+浅い弧に白く抜いた付け根から、先のとがった七つの裂片を広げます。最も長い裂片にまっすぐな葉脈を通し、両側に弧を描く葉脈を二本ずつ入れます。葉の下には先が広く平らな茎を付けます。
 
-Measured: The leaf's proportions are measured, as numbers only, from a present-day drawing of 一つ楓; no drawing or outline from it is included. In units of the top lobe's length from the small ring where the veins meet: the lobes stand 0, 48, 93 and 132 degrees from upright and are 1, 0.85, 0.61 and 0.45 long, each about a third as wide as it is long and fuller on its upper side; the gaps between them reach in to 0.44, 0.35 and 0.33 from the ring, and the lowest two lobes meet 0.16 under it. The ring is 0.07 across with a white line round it, and the stem hangs to 0.4 under it, widening to its flat end. Ours is within 0.02 of each of these, every lobe the lens between two circles of 87; its veins run straight from the ring to every tip, where the drawing's bow upward, by up to 0.09 in the upper lobes. The crest's period source is the 1892 crest book (frame 44, 紅葉), measured the same way for comparison: its lobes stand 0, 41, 74 and 123 degrees from upright and are 1, 0.89, 0.75 and 0.55 long, and it has a white arc across the foot, veins that start from that arc, and a broad stem.
+Measured: The labelled 紅葉 in the 1892 crest book (NDL 780550, frame 44, left page, third row, fourth column from the right) supplies the seven lobes, the white crescent at their foot and the broad stalk. Five veins start above the crescent. The drawing mirrors each pair of side lobes and keeps the printed open spaces between them.
 
-Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, third row, fourth column counted from the right: 紅葉 (measured, and drawn afresh with compass and ruler) (左頁、三段目、右から四列目「紅葉」（寸法を測り、コンパスと定規で描き直したもの）); public domain (保護期間満了); read 2026-11-24.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, third row, fourth column from the right: 紅葉 (左頁、三段目、右から四列目「紅葉」); public domain (保護期間満了); read 2026-11-29.
 
-33 guides, 5 shapes, 48 steps.
+38 guides, 2 shapes, 56 steps.
 
 ## Maple branch · 枝紅葉 (`eda-momiji`)
 

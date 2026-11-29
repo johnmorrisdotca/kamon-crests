@@ -18,10 +18,16 @@ interface MapleEyeOptions {
   seams?: boolean;
 }
 
+interface MapleCrescentOptions {
+  profile: "crescent";
+  /** The upper and side veins' bows, as fractions of the upright lobe. */
+  veinBow?: readonly [upper: number, side: number];
+}
+
 type MapleOptions = PartOptions & {
   /** Omit the standalone stalk when the leaf is attached to a separate bough. */
   stalk?: boolean;
-} & (MapleEyeOptions | { profile: "crescent" });
+} & (MapleEyeOptions | MapleCrescentOptions);
 
 /** Turns and eye-to-tip lengths from the seven lobes of 紅葉. */
 const lobesInPrint = [[-123, .55], [-74, .75], [-41, .89], [0, 1], [41, .89], [74, .75], [123, .55]] as const;
@@ -63,9 +69,8 @@ const heelCircle = circleThrough(heelRight, heelLeft, .40, [0, -.55]);
 const heel = shortArc(heelCircle, heelRight, heelLeft);
 const veinFoot = onCircle(heelCircle.c, heelCircle.r, Math.PI / 2);
 const veinTip: V = [0, .87];
-const crescentVeins = [bowedArc(veinFoot, [.52, .55], .036), bowedArc(veinFoot, [.63, .13], .028)];
-
-function crescentInk(paper: number, stalk: boolean): Region[] {
+function crescentInk(paper: number, stalk: boolean, [upper, side]: NonNullable<MapleCrescentOptions["veinBow"]> = [.036, .028]): Region[] {
+  const crescentVeins = [bowedArc(veinFoot, [.52, .55], upper), bowedArc(veinFoot, [.63, .13], side)];
   const sideVeins = [...crescentVeins, ...crescentVeins.map(mirrored)];
   const cuts = [heel, ...sideVeins].map((edge) => edge.t === "A"
     ? thickArc(edge.c, edge.r, paper, Math.min(edge.a0, edge.a1), Math.max(edge.a0, edge.a1))
@@ -95,7 +100,7 @@ export const leafMaple = definePart<MapleOptions>({
     const { motif, keyline, paper = PAPER, stalk = true } = options;
     const line = paper / size;
     if (options.profile === "crescent") {
-      fillPart(c, motif, crescentInk(line, stalk), { k: size, at: centre, turn }, keyline);
+      fillPart(c, motif, crescentInk(line, stalk, options.veinBow), { k: size, at: centre, turn }, keyline);
       return;
     }
     const { lobes = 7, folded, spread = 1, seams = false } = options;
