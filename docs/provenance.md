@@ -9079,9 +9079,11 @@ Nine three-comma tomoe: one in the middle, and eight round it, each set out on i
 
 三つ巴を九つ並べます。一つは真ん中、あとの八つはそのまわりです。どれもその場で、同じ向きの三つ巴を作図します。八つは、中心を同じくする半径69の円の上に、上から時計回りに八分の一周ごとに置き、半径はどれも26です。となりとの間には細い白いすき間を残します。真ん中の一つは半径35です。
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, left page, second row, first column counted from the right: 板倉ともゑ (nine three-comma tomoe, one in the middle and eight round it; measured, and drawn with compass and ruler) (左頁、二段目、右から一列目「板倉ともゑ」（真ん中に一つ、まわりに八つの三つ巴。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+Measured: The central comma group has the best-preserved lines in the printed cell. Its rounded head measures about 36 in hundredths of the unit radius, on a centre 46 above the middle. The tapered paper channels join the heads near their shoulders. Use a 70-unit tangent tail circle and repeat the same unit on all nine centres. The middle and eight outer circles are 35 and 26 in hundredths of the full layout radius, with the outer centres on a radius of 69.
 
-58 guides, 27 shapes, 98 steps.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, left page, second row, first column from the right: 板倉ともゑ (左頁、二段目、右から一列目「板倉ともゑ」); public domain (保護期間満了); read 2026-11-29.
+
+112 guides, 27 shapes, 174 steps.
 
 ## Flower lozenge · 花菱 (`hanabishi`)
 

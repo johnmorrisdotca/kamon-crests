@@ -5,6 +5,7 @@ import type { Circle, Placing, Region, V } from "../construct/compass.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { READ, SHINSEN_MONCHO } from "./books.ts";
 import { rightThreeTomoe, tomoePlateBuild } from "./drawn/tomoe-plate.ts";
+import { itakuraTomoeUnit, tomoeRimBuild } from "./drawn/tomoe-rim.ts";
 import { defineCrest, fam } from "./util.ts";
 
 // The three-comma tomoe as the compass lays it out, the outer circle 100 about the centre and one unit a hundredth of its radius.
@@ -253,6 +254,7 @@ const CLUSTER_RING = 69;
 
 export const itakuraTomoe = defineCrest({
   id: "itakura-tomoe",
+  measured: "The central comma group has the best-preserved lines in the printed cell. Its rounded head measures about 36 in hundredths of the unit radius, on a centre 46 above the middle. The tapered paper channels join the heads near their shoulders. Use a 70-unit tangent tail circle and repeat the same unit on all nine centres. The middle and eight outer circles are 35 and 26 in hundredths of the full layout radius, with the outer centres on a radius of 69.",
   name: { en: "Itakura tomoe", ja: "板倉巴" },
   reading: "いたくらともえ",
   romaji: "Itakura tomoe",
@@ -264,18 +266,12 @@ export const itakuraTomoe = defineCrest({
     en: "Nine three-comma tomoe: one in the middle, and eight round it, each set out on its own centre in the same way, none turned. The eight stand on a ring of 69 about the centre at every eighth of a turn, from the top clockwise, each of radius 26 and a narrow white gap from the next; the middle one has radius 35.",
     ja: "三つ巴を九つ並べます。一つは真ん中、あとの八つはそのまわりです。どれもその場で、同じ向きの三つ巴を作図します。八つは、中心を同じくする半径69の円の上に、上から時計回りに八分の一周ごとに置き、半径はどれも26です。となりとの間には細い白いすき間を残します。真ん中の一つは半径35です。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "left page, second row, first column counted from the right: 板倉ともゑ (nine three-comma tomoe, one in the middle and eight round it; measured, and drawn with compass and ruler)", ja: "左頁、二段目、右から一列目「板倉ともゑ」（真ん中に一つ、まわりに八つの三つ巴。寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-26", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "left page, second row, first column from the right: 板倉ともゑ", ja: "左頁、二段目、右から一列目「板倉ともゑ」" }, read: "2026-11-29", measured: true },
   build(c) {
-    const unit = (at: V, ro: number): void => {
-      const placing: Placing = { k: ro / RIM.r, at };
-      const centre = onPage([0, 0], placing);
-      c.guideCircle(centre, ro);
-      c.guideSpokes(3, 0, ro, centre);
-      for (const circ of [head(0), swirl(0)]) c.guideCircle(onPage(circ.c, placing), circ.r * placing.k);
-      for (const deg of [0, 120, 240]) c.fill("tomoe", toPath([comma(deg)], placing));
-    };
-    unit([0, 0], CLUSTER_MIDDLE);
-    for (let i = 0; i < 8; i += 1) unit([CLUSTER_RING * Math.sin(i * 45 * DEG), CLUSTER_RING * Math.cos(i * 45 * DEG)], CLUSTER_SIDE);
+    tomoeRimBuild(c, itakuraTomoeUnit, true, CLUSTER_MIDDLE);
+    for (let i = 0; i < 8; i += 1) {
+      tomoeRimBuild(c, itakuraTomoeUnit, true, CLUSTER_SIDE, spoke(CLUSTER_RING, i * 45));
+    }
   },
 });
 
