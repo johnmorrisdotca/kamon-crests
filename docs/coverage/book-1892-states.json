@@ -712,7 +712,10 @@
       ]
     },
     "10-R-2-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-mitsu-boshi"
+      ]
     },
     "10-R-2-2": {
       "status": "drawn",
@@ -871,7 +874,10 @@
       ]
     },
     "11-R-2-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-hidari-mitsu-tomoe"
+      ]
     },
     "11-R-2-3": {
       "status": "missing"
@@ -885,6 +891,7 @@
     "11-R-3-2": {
       "status": "drawn",
       "crestIds": [
+        "hidari-mitsu-tomoe",
         "migi-mitsu-tomoe"
       ]
     },
@@ -3815,10 +3822,17 @@
       ]
     },
     "29-L-4-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hidari-manji",
+        "migi-manji"
+      ]
     },
     "30-R-1-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-hidari-manji"
+      ]
     },
     "30-R-1-2": {
       "status": "drawn",
@@ -6301,8 +6315,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 799,
-      "missing": 412,
+      "drawn": 803,
+      "missing": 408,
       "held": 85
     },
     "frames": {
@@ -6338,14 +6352,14 @@
       },
       "10": {
         "cells": 32,
-        "drawn": 21,
-        "missing": 11,
+        "drawn": 22,
+        "missing": 10,
         "held": 0
       },
       "11": {
         "cells": 32,
-        "drawn": 19,
-        "missing": 7,
+        "drawn": 20,
+        "missing": 6,
         "held": 6
       },
       "12": {
@@ -6452,14 +6466,14 @@
       },
       "29": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 3,
+        "drawn": 26,
+        "missing": 2,
         "held": 4
       },
       "30": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 7,
+        "drawn": 26,
+        "missing": 6,
         "held": 0
       },
       "31": {
@@ -6610,8 +6624,8 @@
       },
       "10R": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 5,
+        "drawn": 12,
+        "missing": 4,
         "held": 0
       },
       "10L": {
@@ -6622,8 +6636,8 @@
       },
       "11R": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 7,
+        "drawn": 9,
+        "missing": 6,
         "held": 1
       },
       "11L": {
@@ -6844,14 +6858,14 @@
       },
       "29L": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 1,
+        "drawn": 13,
+        "missing": 0,
         "held": 3
       },
       "30R": {
         "cells": 16,
-        "drawn": 15,
-        "missing": 1,
+        "drawn": 16,
+        "missing": 0,
         "held": 0
       },
       "30L": {
