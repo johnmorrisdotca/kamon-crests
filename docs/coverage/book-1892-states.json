@@ -4746,10 +4746,7 @@
       ]
     },
     "36-R-4-4": {
-      "status": "drawn",
-      "crestIds": [
-        "maru-ni-tachi-aoi"
-      ]
+      "status": "held"
     },
     "36-L-1-1": {
       "status": "drawn",
@@ -6234,9 +6231,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 777,
+      "drawn": 776,
       "missing": 435,
-      "held": 84
+      "held": 85
     },
     "frames": {
       "5": {
@@ -6427,9 +6424,9 @@
       },
       "36": {
         "cells": 32,
-        "drawn": 21,
+        "drawn": 20,
         "missing": 10,
-        "held": 1
+        "held": 2
       },
       "37": {
         "cells": 32,
@@ -6855,9 +6852,9 @@
       },
       "36R": {
         "cells": 16,
-        "drawn": 14,
+        "drawn": 13,
         "missing": 2,
-        "held": 0
+        "held": 1
       },
       "36L": {
         "cells": 16,
