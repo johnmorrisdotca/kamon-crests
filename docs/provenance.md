@@ -2899,6 +2899,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 51 guides, 6 shapes, 65 steps.
 
+## Pink in a ring · 撫子の丸 (`nadeshiko-no-maru`)
+
+A spray of pinks inside a thin ring. A second thin line runs just inside the ring down the left side and joins it at the foot: it is the branch. A flower of five toothed petals with white veins and a round heart stands a little right of the middle on a stalk that rises from the foot. A second flower hangs in side view on the upper left, a fan of petals under a cup and a long tube. Four leaves spread from above the flower toward the upper right, one hangs beside them, two long leaves climb the right side, one leaf lies under the flower and others lie along the left and the foot of the ring. A small pointed bract and a tendril stand on the right.
+
+細い輪の中に撫子の枝を入れます。輪の左側のすぐ内側に細い線がもう一本通り、下で輪につながります。これが枝です。中央の少し右に、縁に刻みのある花びら五枚と白い筋、丸い花芯の花を置き、下から茎を立てます。左上には横向きの花が下がり、長い筒と萼の下に花びらを扇形に広げます。花の上から右上へ葉を四枚広げ、その左に葉を一枚下げます。右側に長い葉を二枚、花の下に葉を一枚、輪の左と下に沿って葉を置きます。右には小さなとがった葉と蔓があります。
+
+Measured: Frame 24, in units where the ring's outer edge is 96 (about 158 pixels), with the centre of the ring as the middle. The ring and the branch line are each about 2.4 wide, with the branch line about 90 from the middle. The flower's heart is 10.5 right and 1 down, and its petals reach about 39 from the heart. The hanging flower's fan runs from about (-72, 24) and (-45, 26) down to (-80, 3) and (-31, 8). The top leaf runs from (-22, 41) to (31, 83), the right leaf from (40, -52) to (91, 10) and the leaf under the flower from (-30, -38) to (10, -63). The cell is drawn freehand: the ring is a little wider than tall, the petals are unequal and their teeth uneven. Here the ring is round, the five petals are alike and evenly turned with five teeth each, the hanging flower is the same on both sides of its axis, every leaf is two or three compass arcs, and thin stems taper to a point. The cell's outlines are white gaps here, and the single lines are thin black.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, first row, third column from the right: なでしこ丸 (右頁、一段目、右から三列目「なでしこ丸」); public domain (保護期間満了); read 2026-11-29.
+
+203 guides, 37 shapes, 286 steps.
+
 ## Three nandina · 三つ南天 (`mitsu-nanten`)
 
 Strike three narrow leaves around a round heart. Rule a white vein through each leaf and place one compact cluster of berries in each gap.
