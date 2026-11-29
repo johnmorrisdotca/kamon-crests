@@ -150,7 +150,7 @@ describe("composing", () => {
       if (sameDrawing(made.shapes, (await construction(ringed.id)).shapes, 0.05)) same.push(ringed.id);
     }
     expect(same.length).toBeGreaterThanOrEqual(15);
-    for (const id of ["maru-ni-ume-bachi", "maru-ni-katabami", "maru-ni-kikyo", "maru-ni-mitsu-icho", "maru-ni-agehacho"]) expect(same).toContain(id);
+    for (const id of ["maru-ni-ume-bachi", "maru-ni-katabami", "maru-ni-kikyo", "maru-ni-mitsu-icho"]) expect(same).toContain(id);
   });
 
   it("keeps maru-ni-hidari-manji drawn from its own cell, not as the plain manji in a ring", async () => {
@@ -166,7 +166,7 @@ describe("composing", () => {
     expect(sameDrawing(ringed.shapes, (await construction(id)).shapes, 0.05)).toBe(false);
   });
 
-  it.each(["maru-ni-omodaka", "itowa-ni-omodaka"])("keeps the independently drawn book form of %s", async (id) => {
+  it.each(["maru-ni-omodaka", "itowa-ni-omodaka", "maru-ni-agehacho"])("keeps the independently drawn book form of %s", async (id) => {
     const ringed = record(id);
     const plain = await construction(ringed.base);
     const made = compose({ unit: plain, frame: ringed.frame, arrangement: "single", count: 1 }, TOOLS);

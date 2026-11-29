@@ -4526,7 +4526,10 @@
       "status": "missing"
     },
     "34-L-1-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-agehacho"
+      ]
     },
     "34-L-1-2": {
       "status": "missing"
@@ -6315,8 +6318,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 803,
-      "missing": 408,
+      "drawn": 804,
+      "missing": 407,
       "held": 85
     },
     "frames": {
@@ -6496,8 +6499,8 @@
       },
       "34": {
         "cells": 32,
-        "drawn": 12,
-        "missing": 19,
+        "drawn": 13,
+        "missing": 18,
         "held": 1
       },
       "35": {
@@ -6918,8 +6921,8 @@
       },
       "34L": {
         "cells": 16,
-        "drawn": 6,
-        "missing": 9,
+        "drawn": 7,
+        "missing": 8,
         "held": 1
       },
       "35R": {
