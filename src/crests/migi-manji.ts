@@ -2,7 +2,7 @@
 
 /**
  * The crest 右万字 (Right manji), `migi-manji`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 1 shapes, 280 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 1 shapes, 277 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M167.88 74.6h-42.48v4.16h42.48v89.12h-42.48v-42.48h-4.16v42.48h-89.12v-42.48h42.48v-4.16h-42.48v-89.12h42.48v42.48h4.16v-42.48h89.12z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M167.88 73.96h-41.84v5.12h41.84v88.8h-41.84v-41.84h-5.12v41.84h-88.8v-41.84h41.84v-5.12h-41.84v-88.8h41.84v41.84h5.12v-41.84h88.8z\"/></svg>";
 
 export default svg;
 export { svg };

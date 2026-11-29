@@ -838,14 +838,14 @@
 | 229 | `tsunagi-bishi` | 繋ぎ菱 | Linked lozenges | hishi | arrangement | none | diamond ×5 | 355 |
 | 550 | `itowa-ni-mitsu-sangai-bishi` | 糸輪に三つ三階菱 | Three folded three-tier lozenges in a thread ring | hishi | arrangement | ring-thread | diamond ×9 | 852 |
 | 551 | `saizuchi-bishi` | 才槌菱 | Mallet lozenge with a flower | hishi | combination | none | diamond ×1, flower-lozenge ×1 | 2805 |
-| 105 | `hidari-manji` | 左万字 | Left manji | manji | base | none | manji ×1 | 279 |
+| 105 | `hidari-manji` | 左万字 | Left manji | manji | base | none | manji ×1 | 275 |
 | 810 | `itowa-ni-musubi-manji` | 糸輪に結び万字 | Knotted manji in a thread ring | manji | form | ring-thread | manji ×1 | 1204 |
 | 804 | `manji-bishi` | 卍菱 | Manji lozenge | manji | form | none | manji ×1 | 407 |
 | 304 | `manji-kuzushi` | 万字崩し | Loose manji | manji | form | none | manji ×1 | 578 |
 | 303 | `manji-maru` | 万字丸 | Round manji | manji | form | none | manji ×1 | 472 |
 | 306 | `maru-ni-sumitate-manji` | 丸に隅立て万字 | Corner-up manji in a circle | manji | form | ring-thin | manji ×1 | 504 |
-| 106 | `migi-manji` | 右万字 | Right manji | manji | form | none | manji ×1 | 280 |
-| 107 | `maru-ni-hidari-manji` | 丸に左万字 | Left manji in a circle | manji | frame | ring-medium | manji ×1 | 402 |
+| 106 | `migi-manji` | 右万字 | Right manji | manji | form | none | manji ×1 | 277 |
+| 107 | `maru-ni-hidari-manji` | 丸に左万字 | Left manji in a circle | manji | frame | ring-medium | manji ×1 | 407 |
 | 869 | `mitsu-kumiawase-manji-kuzushi` | 三つ組合せ卍崩し | Three joined loose manji | manji | arrangement | none | manji ×3 | 877 |
 | 305 | `yotsu-kumiai-manji` | 四つ組み合い万字 | Four joined manji | manji | arrangement | none | manji ×4 | 577 |
 | 108 | `yotsume-yui` | 四つ目結 | Four eyes | meyui | base | none | four-eyes ×4 | 637 |

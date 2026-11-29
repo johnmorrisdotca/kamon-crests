@@ -2,7 +2,7 @@
 
 /**
  * The crest 丸に左万字 (Left manji in a circle), `maru-ni-hidari-manji`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 2 shapes, 402 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 2 shapes, 407 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-16.8 0a79.2 79.2 0 1 1-158.4 0 79.2 79.2 0 1 1 158.4 0z\"/><path d=\"M46.47 46.47h70.28v33.5h3.28v-33.5h33.5v70.28h-33.5v3.28h33.5v33.5h-70.28v-33.5h-3.28v33.5h-33.5v-70.28h33.5v-3.28h-33.5z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-16.8 0a79.2 79.2 0 1 1-158.4 0 79.2 79.2 0 1 1 158.4 0z\"/><path d=\"M44 44h73.13v34.26h4.61v-34.26h34.26v73.13h-34.26v4.61h34.26v34.26h-73.13v-34.26h-4.61v34.26h-34.26v-73.13h34.26v-4.61h-34.26z\"/></svg>";
 
 export default svg;
 export { svg };
