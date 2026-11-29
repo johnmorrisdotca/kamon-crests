@@ -75,13 +75,14 @@ export const maruNiKuginuki = defineCrest({
 });
 
 /**
- * The flat four eyes 平四つ目: four squares, two by two, with their sides upright and level, each with a square hole. Seven
- * units across: a square is 3, its hole 1, and the white between two squares 1, so the sixteen lines through the crossings stand
- * 0.5, 1.5, 2.5 and 3.5 units either side of the centre, eight upright and eight level. The outer corners stand on the layout circle.
+ * The flat four eyes 平四つ目: four squares, two by two, with their sides upright and level, each with a square hole. Across the
+ * crest it is 225 parts: a square is 109.75, its hole 22 and the white between the squares 5.5, so the eight lines through the
+ * crossings stand 2.75, 46.6, 68.6 and 112.5 parts either side of the centre, four upright and four level either side. The outer
+ * corners stand on the layout circle.
  */
 export const hiraYotsume = defineCrest({
   id: "hira-yotsume",
-  measured: "The Wikimedia Commons picture Nanatsuwari-hira-yotsume, as numbers in its own units: each square 4150 across, each hole 1380, the white between squares 1382; that is 3, 1 and 1 in seven parts, and the same in ours to a thousandth of the width.",
+  measured: "Measured from the book's cell, in its pixels, the outer edge of each outline: the four squares 106, 106, 103 and 108 across and 115, 114, 112 and 110 high, read as even squares of 109.75; the white between them 5.5 (6 across, 4.5 up and down); the four holes 22 across, to the middle of their lines (27 by 26, 15 by 23, 26 by 22 and 16 by 21 in the print). So across the crest 225 parts, a square 109.75, a hole 22.",
   name: { en: "Flat four eyes", ja: "平四つ目" },
   reading: "ひらよつめ",
   romaji: "hira yotsume",
@@ -90,14 +91,16 @@ export const hiraYotsume = defineCrest({
   families: [],
   aliases: ["four squares", "yotsume", "nanatsuwari hira yotsume", "七つ割平四つ目"],
   construction: {
-    en: "Four squares set two by two with their sides upright and level, a square hole in the middle of each. Across the crest it is seven parts: a square is three, its hole one, and the white between neighbours one. Sixteen lines are ruled full length, eight upright and eight level, at 0.5, 1.5, 2.5 and 3.5 parts either side of the centre, and the outer corners stand on the outer circle.",
-    ja: "四つの正方形を、辺を縦横にそろえて二つずつ並べ、それぞれの真ん中に四角い穴をあけます。全体の幅を7とすると、正方形の一辺は3、穴の一辺は1、となり合う正方形の間の白は1です。中心から左右・上下に0.5、1.5、2.5、3.5の位置に、縦の直線と横の直線を八本ずつ、端から端まで引き、いちばん外の角は外円の上に置きます。",
+    en: "Four squares set two by two with their sides upright and level, a small square hole in the middle of each. Across the crest it is 225 parts: a square is 110, its hole 22, and the white between neighbours 5.5. Sixteen lines are ruled full length, eight upright and eight level, at 2.75, 46.6, 68.6 and 112.5 parts either side of the centre, and the outer corners stand on the outer circle.",
+    ja: "四つの正方形を、辺を縦横にそろえて二つずつ並べ、それぞれの真ん中に小さな四角い穴をあけます。全体の幅を225とすると、正方形の一辺は110、穴の一辺は22、となり合う正方形の間の白は5.5です。中心から左右・上下に2.75、46.6、68.6、112.5の位置に、縦の直線と横の直線を八本ずつ、端から端まで引き、いちばん外の角は外円の上に置きます。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 19, place: { en: "left page, third row, fourth column counted from the right: 平四ッ目 (measured, and drawn with compass and ruler)", ja: "左頁、三段目、右から四列目「平四ッ目」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   build(c) {
-    // Measured as numbers from a public picture of the crest (Wikimedia Commons, Nanatsuwari-hira-yotsume): the square 4150 across, its hole 1380, the white between 1382: 3, 1 and 1.
     const placing: Placing = { k: R / 100 };
-    const u = 100 / Math.hypot(3.5, 3.5);
-    const lines = [0.5, 1.5, 2.5, 3.5];
+    const [outer, gap, hole] = [112.5, 2.75, 11];
+    const mid = (outer + gap) / 2;
+    const u = 100 / Math.hypot(outer, outer);
+    const lines = [gap, mid - hole, mid + hole, outer];
     c.guideCircle(C0, R);
     for (const n of lines) for (const side of [-1, 1]) {
       c.guideLine(onPage([side * n * u, -100], placing), onPage([side * n * u, 100], placing));
@@ -105,7 +108,7 @@ export const hiraYotsume = defineCrest({
     }
     const box = (cx: number, cy: number, h: number): Region => polygon([[(cx - h) * u, (cy + h) * u], [(cx + h) * u, (cy + h) * u], [(cx + h) * u, (cy - h) * u], [(cx - h) * u, (cy - h) * u]]);
     // Clockwise from the top: the upper right, the lower right, the lower left, the upper left.
-    for (const [x, y] of [[2, 2], [2, -2], [-2, -2], [-2, 2]]) c.fill("four-eyes", toPath(carve([box(x, y, 1.5)], [box(x, y, 0.5)]), placing));
+    for (const [x, y] of [[mid, mid], [mid, -mid], [-mid, -mid], [-mid, mid]]) c.fill("four-eyes", toPath(carve([box(x, y, mid - gap)], [box(x, y, hole)]), placing));
   },
 });
 
