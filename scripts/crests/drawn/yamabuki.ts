@@ -145,7 +145,7 @@ function stem(a: V, b: V, bow: number, w: number): Region {
 }
 
 /** A toothed leaf from its base to its tip, `w` to each side, with a midrib and pairs of side veins left white. */
-function leaf(base: V, tip: V, w: number, veins: number[]): Region[] {
+function leaf(base: V, tip: V, w: number, veins: number[]): { rim: Region; cuts: Region[] } {
   const length = Math.hypot(tip[0] - base[0], tip[1] - base[1]);
   const along = vunit(vsub(tip, base));
   const at = (t: number, s: number): V => vadd(vadd(base, vmul(along, t * length)), [-along[1] * s, along[0] * s]);
@@ -155,11 +155,8 @@ function leaf(base: V, tip: V, w: number, veins: number[]): Region[] {
   const cuts = [lens(at(0.07, 0), at(0.9, 0), VEIN / 2)];
   for (const t of veins) for (const side of [1, -1]) cuts.push(lens(at(t, side * 2.4), at(t + 0.14, side * w * 0.52), VEIN / 2));
 
-  return carve([[...left, ...right]], cuts);
+  return { rim: [...left, ...right], cuts };
 }
-
-/** A plain narrow leaf with a white midrib. */
-const blade = (base: V, tip: V, bow: number): Region[] => carve([lens(base, tip, bow)], [lens(vadd(base, vmul(vsub(tip, base), 0.12)), vadd(base, vmul(vsub(tip, base), 0.85)), VEIN / 2)]);
 
 /** A half-open flower: narrow petals fanned from a round calyx. */
 function bud(base: V, petals: [number, number][]): Region[] {
@@ -176,23 +173,27 @@ export function yamabukiNoMaruBuild(c: Builder): void {
 
   c.group(() => {
     ink([thickArc(origin, 100.5, 3, -248 * DEG, 35 * DEG)]);
-    const top: [number, number, number][] = [[42, 102, 0], [31, 90, 1], [27, 94.5, 0], [13, 88, 1], [9, 93, 0], [-5, 88, 1], [-9, 93, 0], [-22, 95, 1], [-22, 102, 0]];
-    ink(carve([[arcA(origin, 102, 112 * DEG, 48 * DEG), ...top.slice(1).map(([deg, r, bow], i) => bowedArc(up(top[i][1], top[i][0]), up(r, deg), bow))]], [thickArc(origin, 97, VEIN, 62 * DEG, 100 * DEG)]));
+    const top: [number, number, number][] = [[44, 102, 0], [26, 86, 1.5], [22, 93.5, 0], [6, 85, 1.5], [2, 93, 0], [-12, 86, 1.5], [-15, 93.5, 0], [-24, 98, 1], [-24, 102, 0]];
+    ink(carve([[arcA(origin, 102, 114 * DEG, 46 * DEG), ...top.slice(1).map(([deg, r, bow], i) => bowedArc(up(top[i][1], top[i][0]), up(r, deg), bow))]], [thickArc(origin, 97, VEIN, 62 * DEG, 100 * DEG)]));
     ink([stem([64, 76], [6, 71], -2, 2.5)]);
     ink([stem([73, 69], [60, 66], 0.5, 2.5)]);
     ink([stem([-46, 87], [-46, 36], -9, 2.5)]);
     ink([stem([86, 50], [58, 30], -4, 2.5)]);
     ink([stem([86, 20], [60, 17], 3, 2.5)]);
     ink([disc([58, 19.5], 3)]);
-    ink([stem([2, -97], [44, -66], 3, 2.5)]);
+    ink([stem([2, -97], [56, -76], 3, 2.5)]);
     for (const part of bud([8, 66], [[261, 50], [241, 47], [221, 41], [201, 35], [181, 29]])) ink([part]);
     for (const part of bud([60, 66], [[262, 30], [239, 31], [216, 30], [193, 27]])) ink([part]);
-    ink(leaf([-87, 47], [-52, -27], 16, [0.16, 0.44]));
-    ink(leaf([-2, -94], [-78, -34], 11, [0.16, 0.44]));
-    ink(leaf([44, -66], [94, 17], 11, [0.16, 0.44]));
-    ink(blade([-10, -72], [-28, -40], 4.5));
-    ink([[arcA(origin, 96, (90 - 193) * DEG, (90 - 228) * DEG), bowedArc(up(96, 228), up(96, 193), -1)]]);
-    ink([[arcA(origin, 96, (90 - 105) * DEG, (90 - 163) * DEG), bowedArc(up(96, 163), up(96, 105), -5.5)]]);
+    const left = leaf([-87, 47], [-52, -27], 17, [0.16, 0.44]);
+    ink(carve([left.rim], left.cuts));
+    const unit = leaf([-2, -94], [-78, -34], 17, [0.16, 0.44]);
+    ink(carve([unit.rim], unit.cuts));
+    c.fill(kerria, toPath(carve([unit.rim], unit.cuts), { k, turn: -36, mirror: true }), "evenodd");
+    const over = grown(unit.rim, LINE);
+    const overRight = grown(unit.rim.map((p) => rotated(mirrored(p), 36 * DEG)), LINE);
+    ink(carve([lens([-12, -74], [-30, -42], 5)], [over, lens([-14.2, -70.2], [-27.3, -46.8], VEIN / 2)]));
+    ink(carve([[arcA(origin, 97, (90 - 190) * DEG, (90 - 232) * DEG), bowedArc(up(97, 232), up(97, 190), 3)]], [over]));
+    ink(carve([[arcA(origin, 97, (90 - 100) * DEG, (90 - 165) * DEG), bowedArc(up(97, 165), up(97, 100), -3)]], [overRight]));
     ink(carve([[bowedArc([1, -98], [-2, -52], 1), seg([-2, -52], [17, -52]), bowedArc([17, -52], [1, -98], 5)]], [disc(heart, 47.5)]));
     for (let i = 0; i < 10; i += 1) {
       const turn = 18 + 36 * i;
