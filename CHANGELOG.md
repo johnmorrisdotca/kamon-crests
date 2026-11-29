@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **真向き兎 (`usagi`).** Redrawn from frame 25 of the 1892 crest book, with low ears, open cheek marks and tucked forepaws.
+
 ### Added
 
 - **寄生木 (`hoya`).** A round mistletoe rosette: two rows of eight petals about an open middle, with radial veins left white and a wavy rim. Measured from frame 10 of the 1892 crest book.

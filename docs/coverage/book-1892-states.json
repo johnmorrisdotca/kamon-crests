@@ -3102,7 +3102,10 @@
       ]
     },
     "25-L-2-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "usagi"
+      ]
     },
     "25-L-2-2": {
       "status": "missing"
@@ -6297,8 +6300,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 798,
-      "missing": 413,
+      "drawn": 799,
+      "missing": 412,
       "held": 85
     },
     "frames": {
@@ -6424,8 +6427,8 @@
       },
       "25": {
         "cells": 32,
-        "drawn": 14,
-        "missing": 17,
+        "drawn": 15,
+        "missing": 16,
         "held": 1
       },
       "26": {
@@ -6792,8 +6795,8 @@
       },
       "25L": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 6,
+        "drawn": 11,
+        "missing": 5,
         "held": 0
       },
       "26R": {
