@@ -6,6 +6,9 @@
 //
 // Every function is pure and takes what it needs, so a test runs it on the built package and the page runs it on the same files.
 
+import { writePath } from "./path-writer.js";
+export { writePath };
+
 const C = 100;
 /** The radius of the layout circle every crest is set out in. */
 export const R = 96;
@@ -26,13 +29,6 @@ export const COUNTS = [1, 2, 3, 4, 5, 6, 7, 8];
 const DEG = Math.PI / 180;
 
 // ---- Numbers and path data, written as the package writes them: a move, then relative lines and arcs.
-
-const fmt = (n, decimals) => {
-  const unit = 10 ** decimals;
-  const text = (Math.round(n * unit) / unit).toFixed(decimals).replace(/\.?0+$/, "");
-
-  return text === "-0" || text === "" ? "0" : text;
-};
 
 /** Path data as segments with absolute points: `M`, `L`, `C`, `A` (`r`, `large`, `sweep`) and `Z`. */
 export const parsePath = (d) => {
@@ -96,55 +92,6 @@ export const parsePath = (d) => {
       y = oy + take();
       out.push({ c: "A", r, large, sweep, p: [x, y] });
     } else throw new Error(`unknown path command ${command}`);
-  }
-
-  return out;
-};
-
-/** Segments as compact relative path data, from points rounded first so that rounding never drifts (as the package's own `Path.d`). */
-export const writePath = (segments, decimals = 3, snap = false) => {
-  const unit = 10 ** decimals;
-  const q = (p) => [Math.round(p[0] * unit) / unit, Math.round(p[1] * unit) / unit];
-  let out = "";
-  let last = "";
-  let cur = [0, 0];
-  let start = [0, 0];
-  const emit = (letter, numbers) => {
-    const body = numbers.map((n) => fmt(n, decimals)).reduce((text, n) => (text === "" ? n : /^-/.test(n) ? `${text}${n}` : `${text} ${n}`), "");
-    if (letter === last && letter !== "m" && letter !== "z") out += /^-/.test(body) ? body : ` ${body}`;
-    else out += `${letter}${body}`;
-    last = letter;
-  };
-  for (const s of segments) {
-    if (s.c === "Z") {
-      out += "z";
-      last = "z";
-      cur = start;
-      continue;
-    }
-    const p = q(s.p);
-    const dx = p[0] - cur[0];
-    const dy = p[1] - cur[1];
-    if (s.c === "M") {
-      emit(out === "" ? "M" : "m", out === "" ? p : [dx, dy]);
-      start = p;
-    } else if (s.c === "L") {
-      if (Math.abs(dy) < 0.005) emit("h", [dx]);
-      else if (Math.abs(dx) < 0.005) emit("v", [dy]);
-      else emit("l", [dx, dy]);
-    } else if (s.c === "C") {
-      const a = q(s.a);
-      const b = q(s.b);
-      emit("c", [a[0] - cur[0], a[1] - cur[1], b[0] - cur[0], b[1] - cur[1], dx, dy]);
-    } else {
-      // A half circle's ends are 2r apart, and rounded they are 2r to within the rounding: the arc's centre then wanders far (a chord a hair
-      // short of 2r puts it off the middle by the root of the shortfall). When the ends are 2r apart to within a hundredth, r is set to
-      // half the chord, rounded down, so that the centre is the middle of the chord.
-      const chord = Math.hypot(dx, dy);
-      const flat = snap && Math.abs(2 * s.r - chord) < 0.01;
-      emit("a", [flat ? Math.floor((chord / 2) * unit) / unit : s.r, flat ? Math.floor((chord / 2) * unit) / unit : s.r, 0, s.large, s.sweep, dx, dy]);
-    }
-    cur = p;
   }
 
   return out;

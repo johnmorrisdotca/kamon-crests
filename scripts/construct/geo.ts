@@ -5,6 +5,9 @@
 // The page is 200 by 200 with the crest's centre at (100, 100). Angles are clock angles: 0 is straight up and 90 is
 // to the right, so "rotate by 120" turns a motif a third of the way clockwise, as a kamon is turned.
 
+import { writePath } from "../../demo/path-writer.js";
+import type { PathSegment } from "../../demo/path-writer.js";
+
 export type Pt = [number, number];
 
 export const CX = 100;
@@ -37,28 +40,14 @@ export const turn = (p: Pt, deg: number, c: Pt = C0): Pt => {
 /** `p` reflected across the vertical line x = `x`. */
 export const flipX = (p: Pt, x = CX): Pt => [2 * x - p[0], p[1]];
 
-type Cmd =
-  | { k: "M"; p: Pt }
-  | { k: "L"; p: Pt }
-  | { k: "C"; a: Pt; b: Pt; p: Pt }
-  | { k: "A"; r: number; large: 0 | 1; sweep: 0 | 1; p: Pt }
-  | { k: "Z" };
-
-const fmt = (n: number, decimals = 2): string => {
-  const unit = 10 ** decimals;
-  const text = (Math.round(n * unit) / unit).toFixed(decimals).replace(/\.?0+$/, "");
-
-  return text === "-0" || text === "" ? "0" : text;
-};
-
 /** A path of lines, cubic curves and circular arcs, kept as numbers so that it can be turned, mirrored and repeated exactly. */
 export class Path {
-  cmds: Cmd[] = [];
+  cmds: PathSegment[] = [];
   private cur: Pt = [0, 0];
   private start: Pt = [0, 0];
 
   M(p: Pt): this {
-    this.cmds.push({ k: "M", p });
+    this.cmds.push({ c: "M", p });
     this.cur = p;
     this.start = p;
 
@@ -66,14 +55,14 @@ export class Path {
   }
 
   L(p: Pt): this {
-    this.cmds.push({ k: "L", p });
+    this.cmds.push({ c: "L", p });
     this.cur = p;
 
     return this;
   }
 
   C(a: Pt, b: Pt, p: Pt): this {
-    this.cmds.push({ k: "C", a, b, p });
+    this.cmds.push({ c: "C", a, b, p });
     this.cur = p;
 
     return this;
@@ -88,14 +77,14 @@ export class Path {
 
   /** A circular arc of radius `r` to `p`; `sweep` 1 goes clockwise on the page. */
   A(r: number, large: 0 | 1, sweep: 0 | 1, p: Pt): this {
-    this.cmds.push({ k: "A", r, large, sweep, p });
+    this.cmds.push({ c: "A", r, large, sweep, p });
     this.cur = p;
 
     return this;
   }
 
   Z(): this {
-    this.cmds.push({ k: "Z" });
+    this.cmds.push({ c: "Z" });
     this.cur = this.start;
 
     return this;
@@ -109,10 +98,10 @@ export class Path {
   private mapped(f: (p: Pt) => Pt, scale: number, mirror: boolean): Path {
     const out = new Path();
     for (const c of this.cmds) {
-      if (c.k === "M") out.M(f(c.p));
-      else if (c.k === "L") out.L(f(c.p));
-      else if (c.k === "C") out.C(f(c.a), f(c.b), f(c.p));
-      else if (c.k === "A") out.A(c.r * scale, c.large, mirror ? ((1 - c.sweep) as 0 | 1) : c.sweep, f(c.p));
+      if (c.c === "M") out.M(f(c.p));
+      else if (c.c === "L") out.L(f(c.p));
+      else if (c.c === "C") out.C(f(c.a), f(c.b), f(c.p));
+      else if (c.c === "A") out.A(c.r * scale, c.large, mirror ? ((1 - c.sweep) as 0 | 1) : c.sweep, f(c.p));
       else out.Z();
     }
 
@@ -156,69 +145,13 @@ export class Path {
 
   /** The same path run backwards: the first subpath's way round reversed. Needed to cut a hole with the non-zero rule. */
   get points(): Pt[] {
-    return this.cmds.flatMap((c) => (c.k === "Z" ? [] : [c.p]));
+    return this.cmds.flatMap((c) => (c.c === "Z" ? [] : [c.p]));
   }
 
   /** The path as compact relative SVG path data, from the points rounded first so that rounding never drifts. */
   d(decimals = 2): string {
-    const unit = 10 ** decimals;
-    const q = (p: Pt): Pt => [Math.round(p[0] * unit) / unit, Math.round(p[1] * unit) / unit];
-    let out = "";
-    let last = "";
-    let cur: Pt = [0, 0];
-    let start: Pt = [0, 0];
-    let move: Pt | undefined;
-    const emit = (letter: string, nums: number[]): void => {
-      const body = nums.map((n) => fmt(n, decimals)).reduce((text, n) => (text === "" ? n : /^-/.test(n) ? `${text}${n}` : `${text} ${n}`), "");
-      if (letter === last && letter !== "m" && letter !== "z") out += /^-/.test(body) ? body : ` ${body}`;
-      else out += `${letter}${body}`;
-      last = letter;
-    };
-    for (const c of this.cmds) {
-      if (c.k === "Z") {
-        if (move === undefined) {
-          out += "z";
-          last = "z";
-        }
-        cur = start;
-        continue;
-      }
-      const p = q(c.p);
-      const dx = p[0] - cur[0];
-      const dy = p[1] - cur[1];
-      if (c.k === "M") {
-        // Keep the offset of an empty subpath for the next visible move.
-        move = move === undefined ? [dx, dy] : [move[0] + dx, move[1] + dy];
-        start = cur = p;
-        continue;
-      }
-      const samePoint = dx === 0 && dy === 0;
-      const emptyCurve = c.k !== "C" || [c.a, c.b].map(q).every(([x, y]) => x === cur[0] && y === cur[1]);
-      // A nearly level line may encode no motion, but the next segment still
-      // uses the rounded point for its relative coordinates.
-      const emptyRuler = c.k === "L" && dx === 0 && Math.abs(dy) < 0.005;
-      if ((samePoint && emptyCurve) || emptyRuler) {
-        cur = p;
-        continue;
-      }
-      // Delay the move so an entire collapsed loop leaves no empty subpath.
-      if (move !== undefined) {
-        emit(out === "" ? "M" : "m", move);
-        move = undefined;
-      }
-      if (c.k === "L") {
-        if (Math.abs(dy) < 0.005) emit("h", [dx]);
-        else if (Math.abs(dx) < 0.005) emit("v", [dy]);
-        else emit("l", [dx, dy]);
-      } else if (c.k === "C") {
-        const a = q(c.a);
-        const b = q(c.b);
-        emit("c", [a[0] - cur[0], a[1] - cur[1], b[0] - cur[0], b[1] - cur[1], dx, dy]);
-      } else emit("a", [c.r, c.r, 0, c.large, c.sweep, dx, dy]);
-      cur = p;
-    }
-
-    return out;
+    if (this.cmds.length === 1 && this.cmds[0].c === "M") return "";
+    return writePath(this.cmds, decimals);
   }
 }
 
