@@ -375,8 +375,8 @@ export const ichimonji = defineCrest({
 /**
  * The stacked three-storey lozenge 重ね三階菱: three whole lozenges set one over another down the upright line, each larger than
  * the one above and lying under it, a narrow white left between neighbours. In the crest's own frame (the centre at 0, y up, the
- * layout circle at 100, on which the side corners of the lowest lozenge stand): the lozenges' top corners are at 86.05, 58.65
- * and 31.23, their side corners 57.25, 77 and 96 out at 51.13, 12 and -27.4, and the white is 1.85 across. The white round a lozenge is the same lozenge struck larger about its own centre, so that its sides run parallel to
+ * layout circle at 100, on which the side corners of the lowest lozenge stand): the lozenges' top corners are at 81.4, 52.35
+ * and 23.49, their side corners 52.5, 74.1 and 95.7 out at 52.6, 11.7 and -29.01, and the white is 2.6 across. The white round a lozenge is the same lozenge struck larger about its own centre, so that its sides run parallel to
  * the lozenge's at that distance; the lozenge beneath is cut by it.
  */
 export const kasaneSangaiBishi = defineCrest({
@@ -389,13 +389,14 @@ export const kasaneSangaiBishi = defineCrest({
   families: [],
   aliases: ["kasane sangaibishi", "layered three-tier lozenge", "stacked lozenges", "重ね三階菱"],
   construction: {
-    en: "Three whole lozenges, one over another on the upright line through the centre, each larger than the one above and lying under it, with a narrow white between neighbours. Their side corners stand 0.57, 0.77 and 0.96 of the radius out, and the white is the lozenge above struck a little larger about its own centre, so that its sides run parallel to the lozenge's at that distance. Every side is a line ruled full length.",
-    ja: "三つの菱形を、中心を通る縦の線の上に、一つずつ下に重ねて置きます。下の菱ほど大きく、上の菱の下に隠れ、となり合う菱の間に細い白を残します。横の角は、上の菱から順に、中心を通る縦の線から左右に、半径の0.57、0.77、0.96の距離にあります。白は、上の菱を、その中心はそのままに少し大きく広げた形で、辺はもとの菱の辺と平行に、一定の間隔を置いて走ります。辺はどれも端から端まで引いた直線です。",
+    en: "Three whole lozenges, one over another on the upright line through the centre, each larger than the one above and lying under it, with a narrow white between neighbours. Their side corners stand 0.53, 0.74 and 0.96 of the radius out, and the white is the lozenge above struck a little larger about its own centre, so that its sides run parallel to the lozenge's at that distance. Every side is a line ruled full length.",
+    ja: "三つの菱形を、中心を通る縦の線の上に、一つずつ下に重ねて置きます。下の菱ほど大きく、上の菱の下に隠れ、となり合う菱の間に細い白を残します。横の角は、上の菱から順に、中心を通る縦の線から左右に、半径の0.53、0.74、0.96の距離にあります。白は、上の菱を、その中心はそのままに少し大きく広げた形で、辺はもとの菱の辺と平行に、一定の間隔を置いて走ります。辺はどれも端から端まで引いた直線です。",
   },
-  measured: "The Wikimedia Commons picture Japanese Crest kasane Sanngai Hisi, read row by row in its own pixels (the crest 808 across): the three lozenges' side corners 240, 324 and 404 out at 285, 449 and 615 down, their top corners at 138, 253 and 368 (the lowest one's bottom corner then 861, as far below the middle as the top is above it), their sides all at the same slope (1.65 across to 1), and the white 15 across the level, 7.8 at right angles to the sides.",
+  measured: "Measured from the book's cell, in its pixels, the outer edge of the outline: the three lozenges alike, their height 0.549 of their width, the half-widths 88.8, 127.2 and 161.7 (read as even steps, 88.8, 125.25 and 161.7), their centres 315.8, 385.35 and 453.9 down (read as 69.05 apart), the whole 276 high between the top and bottom corners and the lowest lozenge's side corners 169 from the middle of it, which is where the layout circle stands; the printed line between neighbours 4.4 across, 2.6 of 100 in the drawing. The print's lowest lozenge sits 9 to the right of the others; the drawing sets them on one upright line.",
+  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "left page, first row, second column counted from the right: 重ね三ッひし (three lozenges one over another; measured, and drawn with compass and ruler)", ja: "左頁、一段目、右から二列目「重ね三ッひし」（ひし形三つの重なり。寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   build(c) {
     const placing: Placing = { k: R / 100 };
-    const lozenges = [lozenge(86.05, 57.25, 51.13, 16.21), lozenge(58.65, 77, 12, -34.65), lozenge(31.23, 96, -27.4, -86.03)];
+    const lozenges = [lozenge(81.4, 52.5, 52.6, 23.8), lozenge(52.35, 74.1, 11.7, -28.95), lozenge(23.49, 95.7, -29.01, -81.51)];
     // A lozenge struck larger about its own centre, by `g` out at right angles to its sides.
     const grown = (top: number, w: number, y: number, g: number): V[] => {
       const h = top - y;
@@ -405,7 +406,7 @@ export const kasaneSangaiBishi = defineCrest({
     };
     c.guideCircle(C0, R);
     c.guideLine(onPage([0, -100], placing), onPage([0, 100], placing));
-    const white = [grown(86.05, 57.25, 51.13, 1.85), grown(58.65, 77, 12, 1.85)];
+    const white = [grown(81.4, 52.5, 52.6, 2.6), grown(52.35, 74.1, 11.7, 2.6)];
     for (const shape of [...lozenges, ...white]) c.guidePath(toPath([polygon(shape)], placing));
     c.fill("diamond", toPath([polygon(lozenges[0])], placing));
     c.fill("diamond", toPath(carve([polygon(lozenges[1])], [polygon(white[0])]), placing));

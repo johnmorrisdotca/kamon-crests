@@ -5879,7 +5879,10 @@
       ]
     },
     "43-L-1-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kasane-sangai-bishi"
+      ]
     },
     "43-L-1-3": {
       "status": "drawn",
@@ -6297,8 +6300,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 798,
-      "missing": 413,
+      "drawn": 799,
+      "missing": 412,
       "held": 85
     },
     "frames": {
@@ -6532,8 +6535,8 @@
       },
       "43": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 8,
+        "drawn": 23,
+        "missing": 7,
         "held": 2
       },
       "44": {
@@ -7008,8 +7011,8 @@
       },
       "43L": {
         "cells": 16,
-        "drawn": 14,
-        "missing": 2,
+        "drawn": 15,
+        "missing": 1,
         "held": 0
       },
       "44R": {
