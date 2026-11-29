@@ -33,8 +33,8 @@ export const mitsuMatsukawaBishi = defineCrest({
     en: "Set one stepped pine-bark lozenge above two others. Their long diagonals all run horizontally. The top lozenge crosses the two lower ones at their inside steps, with narrow white seams.",
     ja: "松皮菱を一つ上、二つ下に並べ、三つとも長い対角線を横にします。上の菱は下の二つの内側の段と重なり、間に細い白線を残します。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "left page, third row, first column from the right: 三ッ松川ひし", ja: "左頁、三段目、右から一列目「三ッ松川ひし」" }, read: "2026-11-27", measured: true },
-  measured: "The group on the selected plate is about 320 wide and 164 high. Equalised positions on the package layout keep the same broad, flat cluster.",
+  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "left page, third row, first column counted from the right: 三ッ松川ひし (measured, and drawn with compass and ruler)", ja: "左頁、三段目、右から一列目「三ッ松川ひし」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
+  measured: "Measured from the book's cell, in its pixels, the outer edge of the outline: three alike pine-bark lozenges, each 156 across (78 from the middle to a long corner, the print's 77, 76 and 81), the small lozenges at their sides 0.55 of the half-width out and 0.40 up, their far corners 0.68 of the half-width above and below, the long sides rising 0.61. The lowest two stand left and right with their near corners meeting at a point, the third over them with its lower corner on that point, so the group is 312 across and 160 high, the layout circle 162 from the middle of the group's box, so the long corners stand inside it. The printed white between them is 4.4 across; the drawing makes the three alike and the left and right ones level.",
   build: drawn.mitsuMatsukawaBishiBuild,
 });
 

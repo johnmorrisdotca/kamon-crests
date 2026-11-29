@@ -30,14 +30,14 @@ export function saizuchiBishiBuild(c: Builder): void {
 }
 
 export function mitsuMatsukawaBishiBuild(c: Builder): void {
-  const outline = matsukawaOutline();
+  const outline = matsukawaOutline({ cy: 40.4, w: 55.2, h: 27.8, mid: 61 });
   const set = ([cx, cy]: V, grow = 0) => outline.map((loop) => polygon(loop.map((edge) => {
     const [x, y] = pieceStart(edge);
-    return [cx + x * (.48 + grow), cy + y * (.38 + grow)];
+    return [cx + x * (.462 + grow), cy + y * (.462 + grow)];
   })));
-  const above: V = [0, 23];
-  const left: V = [-46, -13];
-  const right: V = [46, -13];
+  const above: V = [0, 15.76];
+  const left: V = [-46.2, -15.76];
+  const right: V = [46.2, -15.76];
   c.guideCircle(C0, R);
   c.guideSpokes(4);
   c.fill("diamond", toPath(carve(set(left), [...set(above, .02), ...set(right, .02)]), plain), "evenodd");

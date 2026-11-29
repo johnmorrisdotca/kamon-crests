@@ -2,7 +2,7 @@
 
 /**
  * The crest 松皮菱 (Pine-bark lozenge), `matsukawa-bishi`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 1 shapes, 298 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 1 shapes, 302 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M151.84 58.72l-51.84-33.6-51.84 33.6 13.22 8.57-57.38 32.71 57.38 32.71-13.22 8.57 51.84 33.6 51.84-33.6-13.22-8.57 57.38-32.71-57.38-32.71 13.22-8.57z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M150.98 57.57l-50.98-34.85-50.98 34.85 11.57 7.91-56.59 34.52 56.59 34.52-11.57 7.91 50.98 34.85 50.98-34.85-11.57-7.91 56.59-34.52-56.59-34.52 11.57-7.91z\"/></svg>";
 
 export default svg;
 export { svg };
