@@ -807,7 +807,7 @@
 | 172 | `ken-hanabishi` | 剣花菱 | Sword flower lozenge | hanabishi | combination | none | flower-lozenge ×1, sword ×4 | 2565 |
 | 174 | `maru-ni-ken-hanabishi` | 丸に剣花菱 | Sword flower lozenge in a circle | hanabishi | frame | ring-thin | flower-lozenge ×1, sword ×4 | 2670 |
 | 91 | `futatsu-hikiryo` | 二つ引両 | Two bars | hikiryo | base | none | line ×2 | 228 |
-| 92 | `maru-ni-hitotsu-hikiryo` | 丸に一つ引両 | One bar in a circle | hikiryo | count | ring-medium | line ×1 | 346 |
+| 92 | `maru-ni-hitotsu-hikiryo` | 丸に一つ引両 | One bar in a circle | hikiryo | count | ring-medium | line ×1 | 332 |
 | 93 | `mitsu-hikiryo` | 三つ引両 | Three bars | hikiryo | count | none | line ×3 | 272 |
 | 94 | `ni-hikiryo` | 丸に二つ引両 | Two bars in a circle | hikiryo | frame | ring-medium | line ×2 | 427 |
 | 232 | `maru-ni-hanare-mitsu-hikiryo` | 丸に離れ三つ引両 | Three separate bars in a circle | hikiryo | frame | ring-medium | line ×3 | 533 |

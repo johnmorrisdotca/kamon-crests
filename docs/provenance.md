@@ -9375,9 +9375,13 @@ Measured: The Wikimedia Commons picture Japanese Crest soroi Futatu Hiki, read a
 
 ## One bar in a circle · 丸に一つ引両 (`maru-ni-hitotsu-hikiryo`)
 
-One level bar across the middle of a ring about a tenth of the diameter thick, the bar twice as thick as the ring.
+One level bar across the middle of a ring about an eighth of the diameter thick, the bar twice as thick as the ring. The bar runs into the ring, so the two are one black piece.
 
-直径の約10分の1の太さの輪に、真ん中を通る横棒を一本渡します。棒の太さは輪の2倍です。
+直径の約8分の1の太さの輪に、真ん中を通る横棒を一本渡します。棒の太さは輪の約2倍です。棒は輪までのびて、輪と一つの黒い形になります。
+
+Measured: Measured from the book's cell, the outer edge of the outer circle 158.2 pixels from the centre: the ring 0.24 of the outer radius from its outer edge to the middle of its inner line (thicker than the package's 0.175), and the bar 75 pixels across between the middle of its two lines, 0.474 of the outer radius. The bar runs into the ring, as printed, so the ring and the bar are one black piece.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, left page, first row, fourth column counted from the right: 丸ニ一ッ引 (measured, and drawn with compass and ruler) (左頁、一段目、右から四列目「丸ニ一ッ引」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 4 guides, 2 shapes, 12 steps.
 
