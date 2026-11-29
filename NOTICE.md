@@ -915,7 +915,7 @@ These are stated as facts, not as legal advice, and the licence of this package 
 
 ## Crests measured from present-day pictures
 
-The shapes of these crests were measured, as numbers only, from present-day pictures, because the 1892 crest book has no cell for them. They are kept until the owner decides; no picture, drawing or outline from any of the pictures is included.
+The shapes of these crests were measured, as numbers only, from present-day pictures, because the 1892 crest book has no cell for them in the same form. They are kept until the owner decides; no picture, drawing or outline from any of the pictures is included.
 
 - 鳥居 (`torii`)
 - 三つ葉葵 (`mitsuba-aoi`) and 丸に三つ葉葵 (`maru-ni-mitsuba-aoi`): the book's 37 right page, first row, first column faces the other way.
@@ -930,6 +930,8 @@ The shapes of these crests were measured, as numbers only, from present-day pict
 - 丸に井筒 (`maru-ni-izutsu`)
 - 千鳥 (`chidori`)
 - 丸に九曜 (`maru-ni-kuyo`) and 角九曜 (`kaku-kuyo`): the book's 10 right page, first row, third column is plain, eight round discs about one.
+- 丸に抱き茗荷 (`maru-ni-daki-myoga`): the plant comes from the book's 42 right page, fourth row, third column, but the book has no ringed cell; its ring was measured from a present-day picture.
+- 丸に三つ盛り亀甲に花菱 (`maru-ni-mitsumori-kikko-ni-hanabishi`): the book's 41 right page, first row, second column is the form without a ring, and the book has no ringed cell; its bands and ring were measured from a present-day picture.
 
 ## Third-party development tools
 
