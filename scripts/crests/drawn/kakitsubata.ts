@@ -1,7 +1,7 @@
 // Rock irises (kakitsubata) from the 1892 book.
 import type { Builder } from "../../construct/builder.ts";
 import { C0, R } from "../../construct/geo.ts";
-import { DEG, arcA, bowedArc, carve, mirrored, onCircle, reversed, seg, toPath, vadd, vmul } from "../../construct/compass.ts";
+import { DEG, arcA, bowedArc, carve, disc, mirrored, onCircle, reversed, seg, thickArc, toPath, vadd, vmul } from "../../construct/compass.ts";
 import type { Piece, Region, V } from "../../construct/compass.ts";
 
 const iris = "rock-iris";
@@ -16,10 +16,8 @@ const blade = (a: V, b: V, outer: number, inner: number): Region => [bowedArc(a,
 const flipped = (region: Region): Region => region.map((p) => reversed(mirrored(p))).reverse();
 
 /** A heart of two round lobes that meet in a notch on the upright line, with bowed sides down to its point. */
-function heart(r: number, point: V): Region {
-  const centre: V = [7, -30];
-  const notch = Math.atan2(Math.sqrt(r * r - 49), -7);
-  const side = -20 * DEG;
+function heart(r: number, point: V, centre: V = [7, -30], side = -20 * DEG): Region {
+  const notch = Math.atan2(Math.sqrt(r * r - centre[0] * centre[0]), -centre[0]);
   const right: Piece[] = [arcA(centre, r, notch, side), bowedArc(onCircle(centre, r, side), point, 2)];
 
   return [...right, ...flipped(right)];
@@ -73,4 +71,61 @@ export function mukaiKakitsubataBishiBuild(c: Builder): void {
   for (const place of [{ k: 1 }, { k: 1, turn: 180, mirror: true }]) {
     for (const part of irisParts(edge)) c.group(() => c.fill(iris, toPath(part, place), "evenodd"));
   }
+}
+
+/** One iris standing in a ring of two leaves: the right half of each paired part, back to front, and the parts on the upright line. */
+function singleIrisParts(): { side: Region[][]; middle: Region[][] } {
+  const O: V = [0, 0];
+  const lobe: V = [12, -37];
+  const body = heart(15, [0, -84], lobe, -40 * DEG);
+  const bodyRoom = heart(16.8, [0, -87.5], lobe, -40 * DEG);
+  const petal = disc([49, -40], 21.5);
+  const petalRoom = disc([49, -40], 23.3);
+  const mark = lens([27, -30], [49, -39.5], 4.4);
+  const front = [bodyRoom, petalRoom];
+
+  const top = Math.acos(0.9 / 96);
+  const join = 80 * DEG;
+  const tip: V = onCircle(O, 96, top);
+  const foot: V = onCircle(O, 96, -top);
+  const ring: Region = [arcA(O, 96, top, -top), bowedArc(foot, onCircle(O, 86.5, -join), 1.5), arcA(O, 86.5, -join, join), bowedArc(onCircle(O, 86.5, join), tip, 1.5)];
+
+  const stalk = thickArc(O, 72.2, 3.4, -40 * DEG, 54 * DEG);
+  const budRoom = lens([45, 57], [10, 68.5], 5.4);
+  const bud = [lens([42, 58], [13, 67.5], 3.6), ...carve([lens([41, 60], [23, 79], 3), lens([40, 57], [17, 56], 2.6)], [budRoom])];
+
+  const fold: Region = [seg([37.5, 45.5], [7, 12]), seg([7, 12], [43.5, 38]), seg([43.5, 38], [37.5, 45.5])];
+  const foldRoom: Region = [seg([37.5, 48.5], [3.5, 10]), seg([3.5, 10], [46.5, 37.2]), seg([46.5, 37.2], [37.5, 48.5])];
+  const upright: Region = [bowedArc([60.5, -36], [39, 44], -8.5), seg([39, 44], [42.5, 35]), bowedArc([42.5, 35], [52, -36], 3.4), seg([52, -36], [60.5, -36])];
+  const inner: Region = [bowedArc([40.5, 35.5], [50, -36], 3.4), seg([50, -36], [40, -36]), bowedArc([40, -36], [30, 31], -4.6), seg([30, 31], [40.5, 35.5])];
+  const narrow: Region = [bowedArc([38, -36], [26.5, 23], -5), bowedArc([26.5, 23], [30, -36], 1.8), seg([30, -36], [38, -36])];
+  const narrowRoom: Region = [bowedArc([39.8, -36], [26.3, 27], -5.4), bowedArc([26.3, 27], [28.2, -36], 2), seg([28.2, -36], [39.8, -36])];
+  const fans = [lens([13, -40], [11.5, 6], 4), lens([24, -40], [21.5, 8], 3.8)];
+  const fanRooms = [lens([13, -44], [11.4, 9.5], 5.8), lens([24, -44], [21.3, 11.5], 5.6)];
+  const blade0 = lens([0, -40], [0, 9], 6.5);
+  const blade0Room = lens([0, -44], [0, 12.5], 8.3);
+  const sepal = blade([4, -83.5], [60, -57], 6, 0.5);
+
+  const rooms = [foldRoom, narrowRoom, ...fanRooms];
+  const leaf = carve([lens([0, 57], [0, -30], 24)], [...rooms, ...rooms.map(flipped), blade0Room, bodyRoom]);
+
+  return {
+    side: [
+      [ring, ...carve([stalk], front), ...carve([sepal], front)],
+      bud,
+      [...[upright, inner, narrow].flatMap((one) => carve([one], [foldRoom, ...front])), ...fans.flatMap((fan) => carve([fan], front)), fold],
+      [...carve([petal], [bodyRoom, mark]), lens([31, -32], [46, -38.3], 2.2)],
+    ],
+    middle: [leaf, carve([blade0], [bodyRoom]), [...carve([body], [lens([0, -27.5], [0, -55], 5.2)]), lens([0, -31.5], [0, -51.5], 3)]],
+  };
+}
+
+/** One iris with three round petals low, a fan of leaves above and two buds, in a ring of two leaves. */
+export function hitotsuKakitsubataBuild(c: Builder): void {
+  c.precision(2);
+  c.guideCircle(C0, R);
+  const { side, middle } = singleIrisParts();
+  for (const part of side) c.group(() => c.fill(iris, toPath(part, { k: 1 }), "evenodd"));
+  for (const part of middle) c.group(() => c.fill(iris, toPath(part, { k: 1 }), "evenodd"));
+  for (const part of side) c.group(() => c.fill(iris, toPath(part, { k: 1, mirror: true }), "evenodd"));
 }

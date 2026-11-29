@@ -605,6 +605,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 79 guides, 9 shapes, 117 steps.
 
+## Single iris · 一つ杜若 (`hitotsu-kakitsubata`)
+
+One iris stands inside a ring of two long leaves whose points meet at the top and at the foot. Three round petals lie low: a heart-shaped petal in the middle with a drop in its notch, and a round petal to each side that holds a small pointed mark. Above them stands a fan of five pointed blades, with a tall pointed leaf behind. To each side a narrow leaf, a broad leaf and a longer leaf rise and curve inward, and the longest folds over at its top so that its tip points down to the middle. Outside them a thin stalk follows the ring up to a bud of three pointed petals, and a short leaf lies along the ring under each side petal. The left half is the right half mirrored.
+
+長い葉二枚で輪を作り、葉の先を上と下で合わせます。その中に杜若を一つ置きます。下に丸い花びらを三枚並べます。中央はハート形で、切れ込みにしずく形を入れます。左右は丸い花びらで、中に小さなとがった形を入れます。その上に、先のとがった葉を五枚、扇のように立て、後ろに背の高いとがった葉を置きます。左右には、細い葉、幅の広い葉、長い葉を立てて内側へ曲げます。いちばん長い葉は上で折れ、先が中央へ下がります。その外に、細い茎が輪に沿って上がり、先にとがった花びら三枚のつぼみを付けます。左右の花びらの下には、輪に沿う短い葉を置きます。左半分は右半分を裏返した形です。
+
+Measured: Frame 17, in units of the page: the cell's ring is taller than wide, about 150 pixels to each side and 154 up and down, drawn here as a circle of 96, so a unit is about 1.58 pixels. The ring's leaves are about 10 wide. The middle petal is about 51 wide, from 20 below the middle to its point near 85, and its drop runs from 28 to 54 below; the side petals are about 40 to 50 across, centred about 50 out and 40 below. The fan's tips stand 5 to 8 above the middle and the tall leaf's tip at 57. The folding leaves are about 9 wide and cross the level line 51 to 60 out, their corners near 38 out and 44 up, and their tips near 7 out and 12 up; the broad leaves inside them are 11 to 13 wide. The stalks cross the level line about 72 out and the buds lie 13 to 42 out and 55 to 79 up. The cell is freehand and uneven: its ring is flattened, its right petal is larger than its left, the right bud curls over more than the left, and the leaf lines differ from side to side. Here the ring is a circle, the left half is the right half mirrored, every leaf is a blade of two compass arcs, the folded tips are ruled, and the cell's outlines are white gaps.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, left page, third row, first column from the right: 一ッかきつばた (左頁、三段目、右から一列目「一ッかきつばた」); public domain (保護期間満了); read 2026-11-29.
+
+64 guides, 11 shapes, 114 steps.
+
 ## Paper-mulberry leaf · 梶の葉 (`kaji-no-ha`)
 
 A leaf of five round lobes on a short stem: one at the top, one to each side and two below, standing on a round middle that the bays between them reach in to. A lobe's edge is nine scallops, circles two fifths of the lobe wide on the grid points nearest a ring about its middle. A white rib runs along each lobe from the point on the axis where the ribs meet, with white veins leaving it on both sides: four a side in the top lobe and three a side in the others. Every rib and vein ends on a circle a little inside its lobe's edge. The stem lies over the leaf with a white line round it. The right half is built in full, then the stem, then the left half where it stands.
