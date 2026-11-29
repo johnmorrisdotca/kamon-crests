@@ -16,10 +16,8 @@ const blade = (a: V, b: V, outer: number, inner: number): Region => [bowedArc(a,
 const flipped = (region: Region): Region => region.map((p) => reversed(mirrored(p))).reverse();
 
 /** A heart of two round lobes that meet in a notch on the upright line, with bowed sides down to its point. */
-function heart(r: number, point: V): Region {
-  const centre: V = [7, -30];
-  const notch = Math.atan2(Math.sqrt(r * r - 49), -7);
-  const side = -20 * DEG;
+function heart(r: number, point: V, centre: V = [7, -30], side = -20 * DEG): Region {
+  const notch = Math.atan2(Math.sqrt(r * r - centre[0] * centre[0]), -centre[0]);
   const right: Piece[] = [arcA(centre, r, notch, side), bowedArc(onCircle(centre, r, side), point, 2)];
 
   return [...right, ...flipped(right)];
@@ -72,5 +70,32 @@ export function mukaiKakitsubataBishiBuild(c: Builder): void {
   c.fill(diamond, toPath(carve([lozenge(1)], [lozenge(inner)]), { k: 1 }), "evenodd");
   for (const place of [{ k: 1 }, { k: 1, turn: 180, mirror: true }]) {
     for (const part of irisParts(edge)) c.group(() => c.fill(iris, toPath(part, place), "evenodd"));
+  }
+}
+
+/** One iris of the three: a row of fingers at the ring, a heart behind them, a round petal to each side and a small lens across the foot. */
+function ringIrisParts(): Region[][] {
+  const fingers = [-28.5, -19, -9.5, 0, 9.5, 19, 28.5].map((x): Region => {
+    const top = Math.sqrt(82.8 * 82.8 - x * x);
+
+    return [seg([x - 3.4, 69], [x - 3.4, top]), arcA([x, top], 3.4, Math.PI, 0), seg([x + 3.4, top], [x + 3.4, 69]), seg([x + 3.4, 69], [x - 3.4, 69])];
+  });
+  const lobe: V = [14, 51];
+  const body = carve([heart(16.5, [0, 19.5], lobe, -25 * DEG)], [lens([0, 62], [0, 35], 1.1)]);
+  const room = heart(18.3, [0, 16], lobe, -25 * DEG);
+  const petal = lens([26, 67], [68, 45], 13, 12);
+  const crease = blade([36, 65], [47, 52], 3.6, 1.8);
+  const knot = lens([53, 42.5], [68, 40.5], 2.8);
+  const side = [...carve([petal], [room, crease, lens([49, 43], [72, 40], 5.4)]), knot];
+
+  return [[...side, ...side.map(flipped)], body, fingers, [lens([-11.5, 14], [11.5, 14], 3.2)]];
+}
+
+/** Three irises in a thin ring, their fingers toward the ring and their feet toward the middle. */
+export function hosoMitsuKakitsubataBuild(c: Builder): void {
+  c.precision(2);
+  c.ring("ring-thin", R, 8);
+  for (const turn of [0, 120, 240]) {
+    for (const part of ringIrisParts()) c.group(() => c.fill(iris, toPath(part, { k: 1, turn }), "evenodd"));
   }
 }

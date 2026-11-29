@@ -607,6 +607,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 79 guides, 9 shapes, 117 steps.
 
+## Three irises in a thin ring · 細三つ杜若 (`hoso-mitsu-kakitsubata`)
+
+Three irises stand inside a thin ring, their fingers toward the ring and their feet toward the middle, each a third of a turn from the last. Each flower has a row of seven round-topped fingers along the ring, a wide heart-shaped petal behind them with a thin white line down from its notch, and a round petal to each side with a short curved white line in it. A small pointed knot lies at the outer end of each side petal, so two knots meet between each pair of flowers, and a small lens lies across the foot under the heart's point.
+
+細い輪の中に杜若を三つ置きます。花は三分の一回転ずつ回し、筋を輪の側へ、付け根を中央へ向けます。花は、輪に沿って先の丸い筋を七本並べ、その後ろに幅の広いハート形の花びらを置き、切れ込みから下へ細い白い線を一本入れます。左右に丸い花びらを一枚ずつ出し、中に短い曲がった白い線を入れます。左右の花びらの外の端に小さなとがった結び目を置くので、花と花の間で結び目が二つ出会います。ハート形の先の下に、小さなレンズ形を横に置きます。
+
+Measured: Frame 17, in units of the page: the cell's ring is two lines, the outer edge about 144.5 pixels from the centre and the inner edge about 132.5, drawn here as one black ring from 96 to 88, so a unit is about 1.5 pixels. In the upper flower the row of fingers is about 65 wide and runs from 68 to 90 above the middle, the heart is about 62 wide from 67 down to its point at 20, the side petals reach 62 to 73 out and from about 30 to 70 up, and the foot lens is about 24 long near 15 above the middle. In the cell the flowers are freehand and unevenly spaced, the upper one leans to the left, the fingers reach the ring's inner line, and the knots between two flowers lie past the line halfway between them. Here each flower is the same on both sides and the three are a third of a turn apart, so the fingers stop 1.8 short of the ring, each side petal ends at the line halfway to the next flower and is shallower than the cell's, and the two knots there mirror each other. The cell's outlines are white gaps here.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, fourth row, fourth column from the right: 細三ッ杜若 (右頁、四段目、右から四列目「細三ッ杜若」); public domain (保護期間満了); read 2026-11-29.
+
+50 guides, 13 shapes, 77 steps.
+
 ## Paper-mulberry leaf · 梶の葉 (`kaji-no-ha`)
 
 A leaf of five round lobes on a short stem: one at the top, one to each side and two below, standing on a round middle that the bays between them reach in to. A lobe's edge is nine scallops, circles two fifths of the lobe wide on the grid points nearest a ring about its middle. A white rib runs along each lobe from the point on the axis where the ribs meet, with white veins leaving it on both sides: four a side in the top lobe and three a side in the others. Every rib and vein ends on a circle a little inside its lobe's edge. The stem lies over the leaf with a white line round it. The right half is built in full, then the stem, then the left half where it stands.

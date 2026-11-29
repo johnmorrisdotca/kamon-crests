@@ -1841,7 +1841,10 @@
       "status": "missing"
     },
     "17-R-4-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hoso-mitsu-kakitsubata"
+      ]
     },
     "17-L-1-1": {
       "status": "drawn",
@@ -6192,8 +6195,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 763,
-      "missing": 449,
+      "drawn": 764,
+      "missing": 448,
       "held": 84
     },
     "frames": {
@@ -6271,8 +6274,8 @@
       },
       "17": {
         "cells": 32,
-        "drawn": 12,
-        "missing": 19,
+        "drawn": 13,
+        "missing": 18,
         "held": 1
       },
       "18": {
@@ -6585,8 +6588,8 @@
       },
       "17R": {
         "cells": 16,
-        "drawn": 6,
-        "missing": 9,
+        "drawn": 7,
+        "missing": 8,
         "held": 1
       },
       "17L": {
