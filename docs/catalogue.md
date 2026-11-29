@@ -829,7 +829,7 @@
 | 549 | `mitsu-matsukawa-bishi` | 三つ松皮菱 | Three gathered pine-bark lozenges | hishi | arrangement | none | diamond ×3 | 733 |
 | 786 | `mitsumori-sangai-bishi` | 三つ盛り三階菱 | Three gathered three-tier lozenges | hishi | arrangement | none | diamond ×3 | 682 |
 | 101 | `sangai-bishi` | 三階菱 | Three-storey lozenge | hishi | arrangement | none | diamond ×3 | 304 |
-| 102 | `kasane-sangai-bishi` | 重ね三階菱 | Stacked three-storey lozenge | hishi | arrangement | none | diamond ×3 | 402 |
+| 102 | `kasane-sangai-bishi` | 重ね三階菱 | Stacked three-storey lozenge | hishi | arrangement | none | diamond ×3 | 395 |
 | 103 | `takeda-bishi` | 武田菱 | Takeda lozenges | hishi | arrangement | none | diamond ×4 | 431 |
 | 127 | `wari-bishi` | 割菱 | Split lozenge | hishi | arrangement | none | diamond ×4 | 406 |
 | 104 | `maru-ni-wari-bishi` | 丸に割菱 | Split lozenge in a circle | hishi | frame | ring-medium | diamond ×4 | 558 |
