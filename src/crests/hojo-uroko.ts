@@ -2,7 +2,7 @@
 
 /**
  * The crest 北条鱗 (Hojo scales), `hojo-uroko`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 3 shapes, 247 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 3 shapes, 291 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M100 67l-45 33h90l-45-33z\"/><path d=\"M145 100l-45 33h90l-45-33z\"/><path d=\"M55 100l-45 33h90l-45-33z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M100 61.5l-43.95 38.5h87.9l-43.95-38.5z\"/><path d=\"M143.95 100l-43.95 38.5h87.9l-43.95-38.5z\"/><path d=\"M56.05 100l-43.95 38.5h87.9l-43.95-38.5z\"/></svg>";
 
 export default svg;
 export { svg };
