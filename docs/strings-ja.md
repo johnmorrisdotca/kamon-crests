@@ -1796,7 +1796,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-boshi-kuzushi` construction | 円を打ち、中央から外縁まで同じ曲がり方の白いすき間を三本残します。 | Strike a circle. Leave three equal curved white seams running from the centre to the edge. |
 | `mitsu-boshi-kuzushi` source, place | 右頁、一段目、右から二列目「三ッほしくづし」（寸法を測り、コンパスと定規で描いたもの） | right page, row 1, second column from the right: 三ッほしくづし (measured, and drawn with compass and ruler) |
 | `chuwa-ni-itsutsu-boshi` name | 中輪に五つ星 (ちゅうわにいつつぼし) | Five stars in a medium ring |
-| `chuwa-ni-itsutsu-boshi` construction | 中輪を打ち、中央の円の上下左右に同じ大きさの円を置きます。円どうしと輪の内側は細く白く空けます。 | Strike the medium ring. Set four discs around the central disc on the upright and level axes and keep narrow white gaps around them. |
+| `chuwa-ni-itsutsu-boshi` construction | 直径の約19分の1の太さの輪を打ち、中央の円の上下左右に同じ大きさの円を、中央の円に接するように置きます。円の組と輪の間は白く空けます。 | Strike a ring about a nineteenth of the diameter thick. Set four discs around the central disc on the upright and level axes, each touching it, and keep a white space between the cross and the ring. |
 | `chuwa-ni-itsutsu-boshi` source, place | 右頁、二段目、右から二列目「中ワニ五ッ星」（寸法を測り、コンパスと定規で描いたもの） | right page, row 2, second column from the right: 中ワニ五ッ星 (measured, and drawn with compass and ruler) |
 | `inyo-nanatsu-boshi` name | 陰陽七つ星 (いんようななつぼし) | Seven overlapping outlined stars |
 | `inyo-nanatsu-boshi` construction | 中央の円を打ち、その円周をコンパスで六等分して外側の中心を取ります。七つの円を細い線で描きます。 | Strike the middle circle and step the compass around it for the six outer centres. Draw the seven equal outlines at thread weight. |

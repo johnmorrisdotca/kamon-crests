@@ -1,5 +1,5 @@
 // Three star arrangements from frame 10 of the 1892 crest book.
-import { RING_GAP, WEIGHT, type Builder } from "../../construct/builder.ts";
+import { WEIGHT, type Builder } from "../../construct/builder.ts";
 import { DEG, angleOf, carve, circleThrough, disc, onCircle, rotated, thickArc, toPath, type V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { outline } from "./eiraku.ts";
@@ -18,8 +18,8 @@ export const mitsuBoshiKuzushiBuild = (c: Builder): void => {
 };
 
 export const chuwaNiItsutsuBoshiBuild = (c: Builder): void => {
-  const reach = c.ring("ring-medium") - RING_GAP;
-  discsBuild(c, "star", reach, { n: 4, ring: 67.6, r: 32.4, centre: 32.4 });
+  c.ring("ring-medium", R, 10);
+  discsBuild(c, "star", 80, { n: 4, ring: 67, r: 33, centre: 33 });
 };
 
 export const inyoNanatsuBoshiBuild = (c: Builder): void => {
