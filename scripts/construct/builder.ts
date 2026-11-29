@@ -52,9 +52,9 @@ const piecesOf = (path: Path): Piece[] => {
   let at: Pt = [0, 0];
   let start: Pt = [0, 0];
   for (const cmd of path.cmds) {
-    const to = cmd.k === "Z" ? start : cmd.p;
-    if (cmd.k === "M") start = to;
-    else if (cmd.k === "A") {
+    const to = cmd.c === "Z" ? start : cmd.p;
+    if (cmd.c === "M") start = to;
+    else if (cmd.c === "A") {
       const chord = dist(at, to);
       const r = Math.max(cmd.r, chord / 2);
       const u: Pt = [(at[1] - to[1]) / chord, (to[0] - at[0]) / chord];
@@ -261,7 +261,7 @@ export class Builder {
    * marked as turned, and the animation shows the unit turned there.
    */
   private layOut(path: Path): { turn?: number; flip?: true } {
-    if (path.cmds.some((cmd) => cmd.k === "C")) return {};
+    if (path.cmds.some((cmd) => cmd.c === "C")) return {};
     const pieces = piecesOf(path);
     const home = { turn: 0, flip: false };
     // A shape of ruled lines only is never a unit turned: each of its lines is ruled, full length, in the underdrawing.

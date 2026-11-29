@@ -87,10 +87,10 @@ describe("the compact path writer", () => {
     expect(path.d(3)).toBe("M11 12h3m4 3v0.006z");
   });
 
-  it("keeps the relative geometry after removing a line that would write h0", () => {
+  it("keeps a representable near-zero line and the next point", () => {
     const path = new Path().M([2, 3]).L([2, 3.003]).L([4, 5]).Z();
 
-    expect(path.d(3)).toBe("M2 3l2 1.997z");
+    expect(path.d(3)).toBe("M2 3v0.003l2 1.997z");
   });
 
   it("keeps the two arcs of a full circle and a cubic that returns to its start", () => {
