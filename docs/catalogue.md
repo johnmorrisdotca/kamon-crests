@@ -581,7 +581,7 @@
 | 297 | `ni-mon-sen` | 二文銭 | Two coins | zeni | count | none | coin ×2 | 843 |
 | 299 | `shi-mon-sen` | 四文銭 | Four-mon coin | zeni | arrangement | none | coin ×1 | 1588 |
 | 298 | `hasebe-zeni` | 長谷部銭 | Hasebe coins | zeni | arrangement | none | coin ×9 | 1274 |
-| 148 | `takara-musubi` | 宝結び | Treasure knot | takara-musubi | base | none | knot ×1 | 1207 |
+| 148 | `takara-musubi` | 宝結び | Treasure knot | takara-musubi | base | none | knot ×1 | 1682 |
 | 783 | `kaku-takara-musubi` | 角宝結び | Angular treasure knot | takara-musubi | form | none | knot ×1 | 2266 |
 | 778 | `maru-ni-takara-musubi` | 丸に宝結び | Rounded treasure knot in a circle | takara-musubi | form | ring-thin | knot ×1 | 2617 |
 | 823 | `itowa-ni-takara-musubi` | 糸輪に宝結び | Angular treasure knot in a thread ring | takara-musubi | frame | ring-thread | knot ×1 | 2391 |
