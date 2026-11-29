@@ -150,12 +150,20 @@ describe("composing", () => {
       if (sameDrawing(made.shapes, (await construction(ringed.id)).shapes, 0.05)) same.push(ringed.id);
     }
     expect(same.length).toBeGreaterThanOrEqual(20);
-    for (const id of ["maru-ni-ume-bachi", "maru-ni-katabami", "maru-ni-kikyo", "maru-ni-mitsu-icho", "maru-ni-omodaka", "maru-ni-hidari-mitsu-tomoe", "maru-ni-agehacho"]) expect(same).toContain(id);
+    for (const id of ["maru-ni-ume-bachi", "maru-ni-katabami", "maru-ni-kikyo", "maru-ni-mitsu-icho", "maru-ni-omodaka", "maru-ni-agehacho"]) expect(same).toContain(id);
   });
 
   it("keeps maru-ni-hidari-manji drawn from its own cell, not as the plain manji in a ring", async () => {
     const made = compose({ unit: await construction("hidari-manji"), frame: "ring-medium", arrangement: "single", count: 1 }, TOOLS);
     expect(sameDrawing(made.shapes, (await construction("maru-ni-hidari-manji")).shapes, 0.05)).toBe(false);
+  });
+
+  it("draws the ringed left three-comma tomoe from its own proportions", async () => {
+    const id = "maru-ni-hidari-mitsu-tomoe";
+    const unit = await construction("hidari-mitsu-tomoe");
+    const ringed = compose({ unit, frame: "ring-medium", arrangement: "single", count: 1 }, TOOLS);
+    expect(record(id).variantKind).toBe("form");
+    expect(sameDrawing(ringed.shapes, (await construction(id)).shapes, 0.05)).toBe(false);
   });
 
   const COMBOS = [

@@ -6,6 +6,7 @@ import { RING_GAP } from "../construct/builder.ts";
 import { READ, SHINSEN_MONCHO } from "./books.ts";
 import { rightThreeTomoe, tomoePlateBuild } from "./drawn/tomoe-plate.ts";
 import { defineCrest, fam } from "./util.ts";
+import { ringedThreeTomoe, tomoeRimBuild } from "./drawn/tomoe-rim.ts";
 
 // The three-comma tomoe as the compass lays it out, the outer circle 100 about the centre and one unit a hundredth of its radius.
 // On each of three spokes a third of a turn apart stand two circles that touch the outer circle from inside at the spoke's end:
