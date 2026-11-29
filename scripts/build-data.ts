@@ -39,10 +39,8 @@ const built = ALL.map((def) => {
     if (!arrangements.has(use.arrangement)) problems.push(`${def.id}: unknown arrangement ${use.arrangement}`);
     if (use.turn !== undefined && !turns.has(use.turn)) problems.push(`${def.id}: unknown turn ${use.turn}`);
   }
-  let usesLibrary = false;
   const made = make(def, (parts) => {
-    usesLibrary = parts.size > 0;
-    if (usesLibrary) libraryUsage.push({ id: def.id, name: def.name, parts });
+    if (parts.size > 0) libraryUsage.push({ id: def.id, name: def.name, parts });
   });
   // Still traced: a stroke, or a curve that is not an arc. Such a crest has no construction to show yet, so it gives its finished
   // shapes only: no guides and no steps.
@@ -52,7 +50,7 @@ const built = ALL.map((def) => {
   for (const shape of construction.shapes) if (!allowed.has(shape.part)) problems.push(`${def.id}: a shape belongs to ${shape.part}, which the crest does not list`);
   for (const part of allowed) if (!construction.shapes.some((shape) => shape.part === part)) problems.push(`${def.id}: part ${part} has no shape`);
 
-  return { def, construction, made, redrawing, usesLibrary, svg: staticSvg(construction) };
+  return { def, construction, made, redrawing, svg: staticSvg(construction) };
 });
 const { places, problems: placing } = placeAll(ALL);
 problems.push(...placing);
@@ -103,7 +101,7 @@ const bytesOf = (text: string): number => Buffer.byteLength(text, "utf8");
 const lines: string[] = [];
 const records: CrestRecord[] = [];
 
-for (const { def, construction, made, redrawing, usesLibrary, svg } of built) {
+for (const { def, construction, made, redrawing, svg } of built) {
   writeFileSync(
     `src/crests/${def.id}.ts`,
     `${HEADER}
@@ -127,7 +125,7 @@ export default svg;
 export { svg };
 `,
   );
-  writeFileSync(`src/steps/${def.id}.ts`, await stepsModuleSource(HEADER, def, construction, usesLibrary));
+  writeFileSync(`src/steps/${def.id}.ts`, await stepsModuleSource(HEADER, def, construction));
   const secondsGuide = construction.guides.length;
   records.push({
     id: def.id,

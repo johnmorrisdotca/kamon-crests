@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 
 import { make } from "../scripts/construct/make";
 import type { CrestDef } from "../scripts/crests/types";
-import { repeatedPlacement, singlePlacement } from "../scripts/fixtures/repeated-placement";
+import { repeatedCircles, repeatedPlacement, singlePlacement } from "../scripts/fixtures/repeated-placement";
 import { stepsModuleSource } from "../scripts/steps-module";
 
 const fixture: CrestDef = {
@@ -21,28 +21,38 @@ const fixture: CrestDef = {
   },
 };
 
-describe("library placement steps", () => {
+describe("placement steps", () => {
   it("keeps a smaller steps module byte-identical to the ordinary literal", async () => {
     const single = { ...fixture, build: singlePlacement };
     const construction = make(single);
-    const literal = await stepsModuleSource("", { ...single, placementBuild: undefined }, construction, true);
+    const literal = await stepsModuleSource("", { ...single, placementBuild: undefined }, construction);
 
-    await expect(stepsModuleSource("", single, construction, true)).resolves.toBe(literal);
+    await expect(stepsModuleSource("", single, construction)).resolves.toBe(literal);
   });
 
   it("bundles and verifies an exact replay when the literal library construction exceeds the ceiling", async () => {
     const construction = make(fixture);
     expect(Buffer.byteLength(JSON.stringify(construction))).toBeGreaterThan(50 * 1024);
-    const compact = await stepsModuleSource("", fixture, construction, true);
+    const compact = await stepsModuleSource("", fixture, construction);
 
     expect(compact).toContain('make({ build: placement["repeatedPlacement"] })');
     expect(compact).not.toContain(JSON.stringify(construction));
-    await expect(stepsModuleSource("", fixture, construction, false)).resolves.toContain(JSON.stringify(construction));
+    await expect(stepsModuleSource("", { ...fixture, placementBuild: undefined }, construction)).resolves.toContain(JSON.stringify(construction));
+  });
+
+  it("also replays an explicit drawing that uses no stock parts", async () => {
+    const circles = { ...fixture, build: repeatedCircles, placementBuild: { ...fixture.placementBuild!, export: "repeatedCircles" } };
+    const construction = make(circles, (parts) => expect(parts.size).toBe(0));
+
+    expect(Buffer.byteLength(JSON.stringify(construction))).toBeGreaterThan(50 * 1024);
+    const compact = await stepsModuleSource("", circles, construction);
+    expect(compact).toContain('make({ build: placement["repeatedCircles"] })');
+    expect(compact).not.toContain(JSON.stringify(construction));
   });
 
   it("rejects a placement export that replays a different construction", async () => {
     const different = { ...fixture, placementBuild: { ...fixture.placementBuild!, export: "singlePlacement" } };
 
-    await expect(stepsModuleSource("", different, make(fixture), true)).rejects.toThrow("its placement replay changed the construction");
+    await expect(stepsModuleSource("", different, make(fixture))).rejects.toThrow("its placement replay changed the construction");
   });
 });
