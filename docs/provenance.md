@@ -2937,6 +2937,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 60 guides, 4 shapes, 83 steps.
 
+## Holly leaves in a tomoe · 柊巴 (`hiiragi-tomoe`)
+
+Three holly leaves wind round a small disc in the middle, a third of a turn apart, like the commas of a tomoe. Each leaf's outer edge is a row of flames like a saw's teeth: a flame's round back is an arc of a large circle whose top is its point, and under the point a small circle hollows the edge and crosses the back before it at the foot of a notch. The first back leaves the rim, four flames follow, and the hollow after the last is the notch where the next leaf's tip ends. From there the edge runs on inside the crest as a white line: along a large round, past two small flames that point back, and down another round to the white ring about the disc. On that last round sits a bud, the lens that two circles share, with white about it. The midrib is a white line up an upright line from the disc, round a corner circle that touches the line, and along a large circle that touches the corner, as far as a circle about the centre. Ten white veins leave it, ruled through grid points, each as long as the space between two circles about one centre. The top leaf is built first, then the other two where they stand, then the disc.
+
+柊の葉三枚が、まん中の小さい丸のまわりを、巴のように回る紋です。葉は三分の一回転ずつ離して置きます。葉の外の縁には、のこぎりの歯のような、炎の形のとげが並びます。とげの丸い背は大きい円の弧で、その円のいちばん上がとげの先です。先の下は小さい円でえぐります。その小さい円は、一つ前のとげの背と、切れ込みの底で交わります。最初の背は外の円から始まり、そのあとにとげが四つ続きます。最後のとげの次のえぐりは、となりの葉の先が終わる切れ込みです。そこから縁は、紋の中を白い線として進みます。大きい円の弧に沿い、後ろ向きの小さいとげ二つを通り、もう一つの円の弧に沿って、丸のまわりの白い輪まで下ります。その弧の上に、つぼみを一つ置きます。つぼみは二つの円が重なる部分の形で、まわりを白く残します。まん中の白い葉脈は、丸から縦の直線に沿って上がり、その直線に接する角の円を回り、角の円に接する大きい円に沿って進み、中心のまわりの円のところで終わります。そこから白い葉脈が十本出ます。どれも格子点を通るまっすぐな線で、長さは同じ中心の二つの円の間です。上の葉を先に作図し、残りの二枚をその場で作図してから、丸を作図します。
+
+Measured: The 柊ともゑ of the 1892 crest book (frame 44, right page, row 1, column 2 from the right), measured as numbers only, in units of the crest's radius. Three holly leaves wind round a small circle 0.14 across its radius, a third of a turn apart. Each leaf's midrib leaves the circle, runs straight out to about 0.5, turns, and follows a round of radius about 0.76 to the tail. The outer edge is a row of spines like a saw's teeth, their points about 17 degrees apart at the rim, with a notch about 0.15 deep under each point; the three leaves show four, five and six. Each leaf's tip ends in the notch after the last spine of the leaf before it. From that notch the leaf's edge runs on inside the crest to the circle: two small lobes point back from it about 0.6 and 0.75 out, and nearer the circle, about 0.4 out, it carries a bud. The book draws it in outline, uneven, the three buds unlike (a pointed bud, a round one, and two drops under a heart) and the veins forked; ours is solid, as a crest is worn, the three leaves the same, each with four spines after the smooth tail, the bud a lens, and ten straight white veins.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, right page, first row, second column counted from the right: 柊ともゑ (measured, and drawn with compass and ruler) (右頁、一段目、右から二列目「柊ともゑ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+64 guides, 4 shapes, 101 steps.
+
 ## Five gourds · 五つ瓢箪 (`itsutsu-hyotan`)
 
 Five rounded gourds point their narrow stems toward the open middle.
