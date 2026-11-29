@@ -162,16 +162,15 @@ export const wheelBuild = (c: Builder, part: string, reach: number): void => {
 };
 
 /** The four eyes, 四つ目結: four squares stood on their corners in a square, a narrow white cross between them, a small square eye in each. */
-export const yotsumeBuild = (c: Builder, part: string, reach: number): void => {
+export const yotsumeBuild = (c: Builder, part: string, reach: number, { out = 50, half = 46.5, eye = 8 } = {}): void => {
   const placing: Placing = { k: reach / 100 };
-  const half = 46.5;
   c.guideCircle(C0, reach);
   c.guideSpokes(4, 0, reach);
   c.guidePath(toPath([polygon([polar(100, 0), polar(100, 90), polar(100, 180), polar(100, 270)])], placing));
   for (let i = 0; i < 4; i += 1) {
-    const [x, y] = polar(50, 90 - 90 * i);
+    const [x, y] = polar(out, 90 - 90 * i);
     const square = (h: number): Region => polygon([[x + h, y], [x, y + h], [x - h, y], [x, y - h]]);
-    c.fill(part, toPath(carve([square(half)], [square(8)]), placing));
+    c.fill(part, toPath(carve([square(half)], [square(eye)]), placing));
   }
 };
 
