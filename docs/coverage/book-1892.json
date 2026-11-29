@@ -195,7 +195,7 @@
   {"frame": 11, "page": "L", "row": 1, "col": 2, "label": "かけ三ッ千切", "name": "掛け三つ千切", "reading": "かけみつちぎり", "family": "榺", "labelConfidence": "sure", "ourId": null},
   {"frame": 11, "page": "L", "row": 1, "col": 3, "label": "だんせんちやう□ん", "name": null, "reading": null, "family": null, "labelConfidence": "unsure", "ourId": null},
   {"frame": 11, "page": "L", "row": 1, "col": 4, "label": "糸ワニちやう□ん菱", "name": null, "reading": null, "family": null, "labelConfidence": "unsure", "ourId": null},
-  {"frame": 11, "page": "L", "row": 2, "col": 1, "label": "桜合ともゑ", "name": "桜合わせ巴", "reading": "さくらあわせともえ", "family": "巴", "labelConfidence": "likely", "ourId": null},
+  {"frame": 11, "page": "L", "row": 2, "col": 1, "label": "板倉ともゑ", "name": "板倉巴", "reading": "いたくらともえ", "family": "巴", "labelConfidence": "sure", "ourId": "itakura-tomoe"},
   {"frame": 11, "page": "L", "row": 2, "col": 2, "label": "角切ちぎり", "name": "角切り千切", "reading": "かくぎりちぎり", "family": "榺", "labelConfidence": "sure", "ourId": null},
   {"frame": 11, "page": "L", "row": 2, "col": 3, "label": "丸ニちやう□ん", "name": null, "reading": null, "family": null, "labelConfidence": "unsure", "ourId": null},
   {"frame": 11, "page": "L", "row": 2, "col": 4, "label": "三ッワリちやう□ん", "name": null, "reading": null, "family": null, "labelConfidence": "unsure", "ourId": null},

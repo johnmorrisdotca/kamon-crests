@@ -1,7 +1,7 @@
 import type { Builder } from "../../construct/builder.ts";
 import { arcTo, circleCircle, DEG, nearest, onCircle, onPage, shortArc, toPath, touch, vadd, vmul, vsub } from "../../construct/compass.ts";
 import type { Circle, Placing, Region, V } from "../../construct/compass.ts";
-import { C0, R } from "../../construct/geo.ts";
+import { R } from "../../construct/geo.ts";
 
 interface TomoeRimProfile {
   count: 2 | 3;
@@ -28,6 +28,11 @@ export const leftTwoTomoe: TomoeRimProfile = {
 // 11 R4 C1 丸に二ッともゑ, with the ring and the white between it and the motif struck separately.
 export const ringedTwoTomoe: TomoeRimProfile = {
   count: 2, rimAngle: 46, head: { c: [-4, 40], r: 40 }, tailRadius: 73, paperTip: -28,
+};
+
+// The middle unit in 11 L2 C1 板倉ともゑ is the clearest witness for the nine units.
+export const itakuraTomoeUnit: TomoeRimProfile = {
+  count: 3, rimAngle: 2, head: { c: [-4, 46], r: 36 }, tailRadius: 70, paperTip: 0,
 };
 
 /** A shoulder circle containing the head and touching the layout circle at the crown. */
@@ -61,8 +66,9 @@ function slitOutline(profile: TomoeRimProfile, crown: V, tailTip: V, shoulder: C
   ];
 }
 
-/** Place the measured commas at equal angles, keeping the rim and the paper tapers tangent. */
-export function tomoeRimBuild(c: Builder, profile: TomoeRimProfile, mirror: boolean, reach = R): void {
+
+/** Build one measured comma and turn it in place, keeping the rim and both sides of the taper tangent. */
+export function tomoeRimBuild(c: Builder, profile: TomoeRimProfile, mirror: boolean, reach = R, at?: V): void {
   const turn = 360 / profile.count;
   const crown = onCircle(rim.c, rim.r, (90 - profile.rimAngle) * DEG);
   const tailTip = onCircle(rim.c, rim.r, (90 - profile.rimAngle - turn) * DEG);
@@ -81,13 +87,22 @@ export function tomoeRimBuild(c: Builder, profile: TomoeRimProfile, mirror: bool
   ];
   const first = profile.slitEndAngle === undefined ? outline : slitOutline(profile, crown, tailTip, shoulder, join, profile.slitEndAngle);
 
-  const place: Placing = { k: reach / rim.r, mirror };
-  c.guideCircle(C0, reach);
-  c.guideSpokes(profile.count, mirror ? -profile.rimAngle : profile.rimAngle, reach);
-  for (const guide of [shoulder, profile.head, innerTail]) {
+  const place: Placing = { k: reach / rim.r, mirror, at };
+  const pageCentre = onPage(rim.c, place);
+  c.guideCircle(pageCentre, reach);
+  c.guideSpokes(profile.count, mirror ? -profile.rimAngle : profile.rimAngle, reach, pageCentre);
+  const initialGuides = at === undefined ? [shoulder, profile.head, innerTail] : [shoulder, innerTail];
+  for (const guide of initialGuides) {
     c.guideCircle(onPage(guide.c, place), guide.r * place.k);
   }
   for (let i = 0; i < profile.count; i++) {
-    c.fill("tomoe", toPath([i === 0 ? first : outline], { ...place, turn: i * turn }));
+    const placing = { ...place, turn: i * turn };
+    if (at !== undefined) {
+      // Strike translated heads on the saved guide grid so clockwise order holds when the guides are laid out again.
+      const [x, y] = onPage(profile.head.c, placing);
+      const centre: V = [Math.round(x * 100) / 100, Math.round(y * 100) / 100];
+      c.guideCircle(centre, profile.head.r * place.k);
+    }
+    c.fill("tomoe", toPath([i === 0 ? first : outline], placing));
   }
 }
