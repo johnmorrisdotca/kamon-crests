@@ -910,6 +910,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 
 三つ山吹 (`mitsu-yamabuki`) was measured from frame 29 of the 1892 crest book (right page, fourth row, third column from the right).
 
+山吹の丸 (`yamabuki-no-maru`) was measured from frame 29 of the 1892 crest book (right page, first row, fourth column from the right).
+
 ## Not copyright: two notes on the crests themselves
 
 These are stated as facts, not as legal advice, and the licence of this package cannot grant a right that a law withholds.

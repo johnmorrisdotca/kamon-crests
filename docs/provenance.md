@@ -3681,6 +3681,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 113 guides, 14 shapes, 125 steps.
 
+## Kerria in a ring · 山吹の丸 (`yamabuki-no-maru`)
+
+A spray of kerria inside a thin ring that is the branch itself. A double flower stands a little right of and below the middle: ten pointed petals, eight shorter ones inside them, and a round heart with three dots. Its stout stalk rises from the foot of the ring. Three toothed leaves with white veins spread from the ring: one on the left pointing down, one from the foot to the lower left and one from the foot up the right side, with a narrow leaf beside the flower and a narrow leaf along the ring on each side of the foot. The two leaves from the foot are one leaf and its mirror image, and each lies over the narrow leaves beside it, with a white line round it. At the top a toothed leaf lies along the ring, a branch runs under it, and two half-open flowers hang from it, their narrow petals fanned to the lower left. A short branch curves down inside the upper left, and a branch and a tendril leave the ring on the upper right.
+
+細い輪の中に山吹の枝を入れます。輪は枝そのものです。中央の少し右下に八重の花を置きます。先のとがった花びらが十枚、その内側に短い花びらが八枚、中央に点が三つある丸い芯があります。太い花の柄は輪の下から立ちます。白い葉脈のあるぎざぎざの葉を三枚、輪から出します。左に下向きの葉、下から左下へ向かう葉、下から右側を上る葉です。花の横に細い葉を一枚、下の左右に輪に沿う細い葉を一枚ずつ置きます。下から出る二枚の葉は同じ形の裏返しで、となりの細い葉の上に重なり、まわりに白い線を残します。上では、ぎざぎざの葉が輪に沿い、その下に枝が一本通り、半開きの花が二つ下がって、細い花びらを左下へ広げます。左上の内側に短い枝が下へ曲がり、右上では枝と蔓が輪から出ます。
+
+Measured: Frame 29, in hundredths of the ring's radius of about 154 pixels, with the centre of the ring as the middle. The flower's heart is 8 right and 12 down; its outer petals reach about 45 from the heart and its inner petals about 25. The left leaf runs from (-87, 47) to (-52, -27), the lower-left leaf from the foot to (-78, -34), and the right leaf from about (57, -75) to (83, 18); each is about 17 to a side. The half-open flowers hang from (8, 66) and (60, 66), their longest petals about 50 and 31. The top leaf lies along the ring from 22 degrees left of the top to 42 degrees right. In the cell everything is drawn freehand: the ring is a little wider than tall, the petals and the leaves' teeth are uneven, the three large leaves differ in size and outline, and the half-open flowers have pointed calyxes. Here the ring is round, the flower's petals are evenly spaced and alike, each large leaf has three teeth and two veins on each side, the right leaf is the lower-left leaf mirrored and turned a tenth of a turn, so it stands about 10 inside the cell's, and each half-open flower is a fan of narrow petals from a round calyx. The cell's outlines are white gaps here.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, right page, first row, fourth column from the right: 山吹の丸 (右頁、一段目、右から四列目「山吹の丸」); public domain (保護期間満了); read 2026-11-29.
+
+172 guides, 46 shapes, 237 steps.
+
 ## Three kerria · 三つ山吹 (`mitsu-yamabuki`)
 
 Three kerria flowers seen from the side, their feet at the middle and a third of a turn apart, one upright. Each flower is a wide cup: nine round bumps on its rim, and two straight sides that fall from the ends of the rim to its foot. A zigzag line crosses the cup, a crown of three points stands on the zigzag's middle, and a calyx with three small points and two pointed wings sits over the foot. A three-armed piece fills the space between the three cups. The zigzag, the crown's outline, the calyx's outline and the lines between the cups are left white.

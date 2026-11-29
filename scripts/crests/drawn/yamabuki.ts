@@ -1,7 +1,7 @@
 // Kerria flowers from the 1892 book.
 import type { Builder } from "../../construct/builder.ts";
 import { C0, R } from "../../construct/geo.ts";
-import { DEG, arcTo, bowedArc, carve, circleCircle, inside, lineCircle, lineLine, mirrored, nearest, onCircle, pieceEnd, reversed, rotated, seg, thickSeg, toPath, vadd, vmul, vsub, vunit } from "../../construct/compass.ts";
+import { DEG, arcA, arcTo, bowedArc, carve, circleCircle, disc, inside, lineCircle, lineLine, mirrored, nearest, onCircle, pieceEnd, reversed, rotated, seg, thickArc, thickSeg, toPath, vadd, vmul, vsub, vunit } from "../../construct/compass.ts";
 import type { Piece, Region, V } from "../../construct/compass.ts";
 
 const kerria = "kerria";
@@ -129,4 +129,80 @@ export function mitsuYamabukiBuild(c: Builder): void {
     });
   }
   c.fill(kerria, toPath(carve([star], turns.map((turn) => room.map((p) => rotated(p, -turn * DEG)))), { k }), "evenodd");
+}
+
+const VEIN = 2;
+
+/** A pointed shape of two equal arcs. */
+const lens = (a: V, b: V, bow: number): Region => [bowedArc(a, b, bow), bowedArc(b, a, bow)];
+
+/** A stem `w` wide along a bowed arc. */
+function stem(a: V, b: V, bow: number, w: number): Region {
+  const arc = bowedArc(a, b, bow);
+  if (arc.t !== "A") throw new Error("a stem is a bowed arc");
+
+  return thickArc(arc.c, arc.r, w, Math.min(arc.a0, arc.a1), Math.max(arc.a0, arc.a1));
+}
+
+/** A toothed leaf from its base to its tip, `w` to each side, with a midrib and pairs of side veins left white. */
+function leaf(base: V, tip: V, w: number, veins: number[]): { rim: Region; cuts: Region[] } {
+  const length = Math.hypot(tip[0] - base[0], tip[1] - base[1]);
+  const along = vunit(vsub(tip, base));
+  const at = (t: number, s: number): V => vadd(vadd(base, vmul(along, t * length)), [-along[1] * s, along[0] * s]);
+  const marks: [number, number, number][] = [[0, 0, 0], [0.34, 1, 0.06], [0.39, 0.62, 0], [0.62, 0.85, 0.02], [0.66, 0.5, 0], [0.84, 0.58, 0.012], [0.87, 0.32, 0], [1, 0, 0.006]];
+  const left = marks.slice(1).map(([t, s, bow], i) => bowedArc(at(marks[i][0], marks[i][1] * w), at(t, s * w), bow * length));
+  const right = marks.slice(1).map(([t, s, bow], i) => bowedArc(at(t, -s * w), at(marks[i][0], -marks[i][1] * w), bow * length)).reverse();
+  const cuts = [lens(at(0.07, 0), at(0.9, 0), VEIN / 2)];
+  for (const t of veins) for (const side of [1, -1]) cuts.push(lens(at(t, side * 2.4), at(t + 0.14, side * w * 0.52), VEIN / 2));
+
+  return { rim: [...left, ...right], cuts };
+}
+
+/** A half-open flower: narrow petals fanned from a round calyx. */
+function bud(base: V, petals: [number, number][]): Region[] {
+  return [disc(base, 5), ...petals.map(([deg, length]) => lens(vadd(base, up(8, deg)), vadd(base, up(length, deg)), 3.3))];
+}
+
+export function yamabukiNoMaruBuild(c: Builder): void {
+  c.precision(2);
+  c.guideCircle(C0, R);
+  const k = R / 102;
+  const ink = (regions: Region[]): void => { c.fill(kerria, toPath(regions, { k }), "evenodd"); };
+  const heart: V = [8, -12];
+  const from = (r: number, deg: number): V => vadd(heart, up(r, deg));
+
+  c.group(() => {
+    ink([thickArc(origin, 100.5, 3, -248 * DEG, 35 * DEG)]);
+    const top: [number, number, number][] = [[44, 102, 0], [26, 86, 1.5], [22, 93.5, 0], [6, 85, 1.5], [2, 93, 0], [-12, 86, 1.5], [-15, 93.5, 0], [-24, 98, 1], [-24, 102, 0]];
+    ink(carve([[arcA(origin, 102, 114 * DEG, 46 * DEG), ...top.slice(1).map(([deg, r, bow], i) => bowedArc(up(top[i][1], top[i][0]), up(r, deg), bow))]], [thickArc(origin, 97, VEIN, 62 * DEG, 100 * DEG)]));
+    ink([stem([64, 76], [6, 71], -2, 2.5)]);
+    ink([stem([73, 69], [60, 66], 0.5, 2.5)]);
+    ink([stem([-46, 87], [-46, 36], -9, 2.5)]);
+    ink([stem([86, 50], [58, 30], -4, 2.5)]);
+    ink([stem([86, 20], [60, 17], 3, 2.5)]);
+    ink([disc([58, 19.5], 3)]);
+    ink([stem([2, -97], [56, -76], 3, 2.5)]);
+    for (const part of bud([8, 66], [[261, 50], [241, 47], [221, 41], [201, 35], [181, 29]])) ink([part]);
+    for (const part of bud([60, 66], [[262, 30], [239, 31], [216, 30], [193, 27]])) ink([part]);
+    const left = leaf([-87, 47], [-52, -27], 17, [0.16, 0.44]);
+    ink(carve([left.rim], left.cuts));
+    const unit = leaf([-2, -94], [-78, -34], 17, [0.16, 0.44]);
+    ink(carve([unit.rim], unit.cuts));
+    c.fill(kerria, toPath(carve([unit.rim], unit.cuts), { k, turn: -36, mirror: true }), "evenodd");
+    const over = grown(unit.rim, LINE);
+    const overRight = grown(unit.rim.map((p) => rotated(mirrored(p), 36 * DEG)), LINE);
+    ink(carve([lens([-12, -74], [-30, -42], 5)], [over, lens([-14.2, -70.2], [-27.3, -46.8], VEIN / 2)]));
+    ink(carve([[arcA(origin, 97, (90 - 190) * DEG, (90 - 232) * DEG), bowedArc(up(97, 232), up(97, 190), 3)]], [over]));
+    ink(carve([[arcA(origin, 97, (90 - 100) * DEG, (90 - 165) * DEG), bowedArc(up(97, 165), up(97, 100), -3)]], [overRight]));
+    ink(carve([[bowedArc([1, -98], [-2, -52], 1), seg([-2, -52], [17, -52]), bowedArc([17, -52], [1, -98], 5)]], [disc(heart, 47.5)]));
+    for (let i = 0; i < 10; i += 1) {
+      const turn = 18 + 36 * i;
+      ink([[bowedArc(from(27, turn - 15), from(45, turn), 3.5), bowedArc(from(45, turn), from(27, turn + 15), 3.5), arcA(heart, 27, (90 - turn - 15) * DEG, (90 - turn + 15) * DEG)]]);
+    }
+    for (let i = 0; i < 8; i += 1) {
+      const turn = 22.5 + 45 * i;
+      ink([[bowedArc(from(10.5, turn - 19), from(25, turn), 3), bowedArc(from(25, turn), from(10.5, turn + 19), 3), arcA(heart, 10.5, (90 - turn - 19) * DEG, (90 - turn + 19) * DEG)]]);
+    }
+    ink(carve([disc(heart, 8.5)], [0, 120, 240].map((deg) => disc(from(4.6, deg), 1.3))));
+  });
 }

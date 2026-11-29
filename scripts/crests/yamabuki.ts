@@ -1,6 +1,6 @@
 // Kerria, measured from the labelled cells in the 1892 crest book.
 import { SHINSEN_MONCHO } from "./books.ts";
-import { mitsuYamabukiBuild, uraYamabukiBuild } from "./drawn/yamabuki.ts";
+import { mitsuYamabukiBuild, uraYamabukiBuild, yamabukiNoMaruBuild } from "./drawn/yamabuki.ts";
 import { defineCrest } from "./util.ts";
 
 export const uraYamabuki = defineCrest({
@@ -37,4 +37,22 @@ export const mitsuYamabuki = defineCrest({
   measured: "Frame 29, in hundredths of 150 pixels, the three flowers averaged; the drawing reaches about 104. The rim's hollows are about 97 out and its bumps about 104, nine to a flower. The cup's sides run from the rim's ends, a third of a turn apart, to a foot about 25 out. The zigzag runs between about 61 and 72 out, twelve strokes across the cup. The crown's points reach about 89 out and 18 to each side. The calyx runs from about 10 to 52 out, and its wings reach 28 to each side at 46 out. In the cell the three flowers differ: the lower two are larger than the upper, the calyxes end in different hooks at the middle, the bumps and strokes are uneven, and the two lower flowers meet on one line toward the bottom where the upper pairs part in a narrow wedge. Here one flower is drawn the same on both sides and turned three times, each calyx ends in a point, and the same wedge lies between each pair. The cell's outlines are white gaps here.",
   source: { ...SHINSEN_MONCHO, frame: 29, place: { en: "right page, fourth row, third column from the right: 三ッ山吹", ja: "右頁、四段目、右から三列目「三ッ山吹」" }, read: "2026-11-29", measured: true },
   build: mitsuYamabukiBuild,
+});
+
+export const yamabukiNoMaru = defineCrest({
+  id: "yamabuki-no-maru",
+  name: { en: "Kerria in a ring", ja: "山吹の丸" },
+  reading: "やまぶきのまる",
+  romaji: "yamabuki no maru",
+  frame: "none",
+  motifs: [{ motif: "kerria", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: [],
+  construction: {
+    en: "A spray of kerria inside a thin ring that is the branch itself. A double flower stands a little right of and below the middle: ten pointed petals, eight shorter ones inside them, and a round heart with three dots. Its stout stalk rises from the foot of the ring. Three toothed leaves with white veins spread from the ring: one on the left pointing down, one from the foot to the lower left and one from the foot up the right side, with a narrow leaf beside the flower and a narrow leaf along the ring on each side of the foot. The two leaves from the foot are one leaf and its mirror image, and each lies over the narrow leaves beside it, with a white line round it. At the top a toothed leaf lies along the ring, a branch runs under it, and two half-open flowers hang from it, their narrow petals fanned to the lower left. A short branch curves down inside the upper left, and a branch and a tendril leave the ring on the upper right.",
+    ja: "細い輪の中に山吹の枝を入れます。輪は枝そのものです。中央の少し右下に八重の花を置きます。先のとがった花びらが十枚、その内側に短い花びらが八枚、中央に点が三つある丸い芯があります。太い花の柄は輪の下から立ちます。白い葉脈のあるぎざぎざの葉を三枚、輪から出します。左に下向きの葉、下から左下へ向かう葉、下から右側を上る葉です。花の横に細い葉を一枚、下の左右に輪に沿う細い葉を一枚ずつ置きます。下から出る二枚の葉は同じ形の裏返しで、となりの細い葉の上に重なり、まわりに白い線を残します。上では、ぎざぎざの葉が輪に沿い、その下に枝が一本通り、半開きの花が二つ下がって、細い花びらを左下へ広げます。左上の内側に短い枝が下へ曲がり、右上では枝と蔓が輪から出ます。",
+  },
+  measured: "Frame 29, in hundredths of the ring's radius of about 154 pixels, with the centre of the ring as the middle. The flower's heart is 8 right and 12 down; its outer petals reach about 45 from the heart and its inner petals about 25. The left leaf runs from (-87, 47) to (-52, -27), the lower-left leaf from the foot to (-78, -34), and the right leaf from about (57, -75) to (83, 18); each is about 17 to a side. The half-open flowers hang from (8, 66) and (60, 66), their longest petals about 50 and 31. The top leaf lies along the ring from 22 degrees left of the top to 42 degrees right. In the cell everything is drawn freehand: the ring is a little wider than tall, the petals and the leaves' teeth are uneven, the three large leaves differ in size and outline, and the half-open flowers have pointed calyxes. Here the ring is round, the flower's petals are evenly spaced and alike, each large leaf has three teeth and two veins on each side, the right leaf is the lower-left leaf mirrored and turned a tenth of a turn, so it stands about 10 inside the cell's, and each half-open flower is a fan of narrow petals from a round calyx. The cell's outlines are white gaps here.",
+  source: { ...SHINSEN_MONCHO, frame: 29, place: { en: "right page, first row, fourth column from the right: 山吹の丸", ja: "右頁、一段目、右から四列目「山吹の丸」" }, read: "2026-11-29", measured: true },
+  build: yamabukiNoMaruBuild,
 });
