@@ -1844,7 +1844,10 @@
       "status": "missing"
     },
     "17-L-1-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mukai-kakitsubata-bishi"
+      ]
     },
     "17-L-1-2": {
       "status": "missing"
@@ -6189,8 +6192,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 762,
-      "missing": 450,
+      "drawn": 763,
+      "missing": 449,
       "held": 84
     },
     "frames": {
@@ -6268,8 +6271,8 @@
       },
       "17": {
         "cells": 32,
-        "drawn": 11,
-        "missing": 20,
+        "drawn": 12,
+        "missing": 19,
         "held": 1
       },
       "18": {
@@ -6588,8 +6591,8 @@
       },
       "17L": {
         "cells": 16,
-        "drawn": 5,
-        "missing": 11,
+        "drawn": 6,
+        "missing": 10,
         "held": 0
       },
       "18R": {

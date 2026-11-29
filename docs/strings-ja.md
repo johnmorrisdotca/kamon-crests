@@ -104,6 +104,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `holly` about | 葉の縁にとげがある柊の葉です。柊は、とげが悪いものを寄せつけないとされ、門のそばに植える木です。 | The spiny leaf of the holly osmanthus, a tree planted at the gate because its spines are said to keep evil out. |
 | term `clove` | 丁子 (ちょうじ) | Clove |
 | term `clove` about | 丁子の木の花のつぼみを干した香料です。遠い国から届く貴重な品で、宝物の一つに数えられました。 | The dried flower bud of the clove tree, a spice once brought from far away and counted among the treasures. |
+| term `rock-iris` | 杜若 (かきつばた) | Rock iris |
+| term `rock-iris` about | 水辺に咲く杜若です。垂れた広い花びらと、その間の小さな立った花びら、剣の形の長い葉で描きます。 | The iris of wet ground, drawn with broad hanging petals, a small upright petal between them and long sword-shaped leaves. |
 | term `orchid` | 蘭 (らん) | Orchid |
 | term `orchid` about | 付け根から細長く曲がる葉を広げて描くことのある花です。 | A flowering plant often drawn with long, curved leaves spreading at the foot. |
 | term `paper-mulberry` | 梶の葉 (かじのは) | Paper-mulberry leaf |
@@ -356,6 +358,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `ume` | 梅 (うめ) | Plum |
 | family `omodaka` | 沢瀉 (おもだか) | Arrowhead (omodaka) |
 | family `kaede` | 楓 (かえで) | Maple |
+| family `kakitsubata` | 杜若 (かきつばた) | Rock iris (kakitsubata) |
 | family `kaji` | 梶 (かじ) | Paper mulberry (kaji) |
 | family `kashiwa` | 柏 (かしわ) | Oak leaf (kashiwa) |
 | family `katabami` | 片喰 (かたばみ) | Wood sorrel |
@@ -648,6 +651,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tatsutagawa` name | 立田川 (たつたがわ) | Tatsuta River maple |
 | `tatsutagawa` construction | 斜めを向いた紅葉を、三本の平行な水の帯の上に重ねます。葉の付け根には浅い弧を引き、そこから各裂片に葉脈を伸ばします。水は二か所で丸く折り返し、定規で引いた三本の流れになります。 | An angled maple leaf lies across three parallel bands of a stream. A shallow arc marks the leaf's foot, and the veins spread from the arc to its lobes. The stream turns through two round bends and opens into three ruled tails. |
 | `tatsutagawa` source, place | 右頁、二段目、右から一列目「立田川」 | right page, second row, first column from the right: 立田川 |
+| `mukai-kakitsubata-bishi` name | 向かい杜若菱 (むかいかきつばたびし) | Facing iris lozenge |
+| `mukai-kakitsubata-bishi` construction | 細い線一本の菱の中に、杜若を二つ向かい合わせに置きます。上の杜若は、下の杜若を上下に裏返した形です。花は、中央側に先の丸い筋を七本並べ、その後ろにハート形の花びらを置き、切れ込みに小さなとがった花びらを入れます。左右にとがった花びらを一枚ずつ出し、中にしずく形を入れます。ハート形の先の下に、小さなとがった付け根を置きます。葉は付け根から広がります。左では、長い葉が菱の辺に沿って上へ曲がり、内側に短い曲がった葉が二枚あります。右では、まっすぐな葉が二枚外へ向き、細い葉が一枚、辺に沿います。左右の花びらの下にも短い葉を一枚ずつ置きます。小さな花びら、しずく形、ハート形のまわりの線は白く残します。 | Two irises face each other inside a lozenge of one thin line, the upper one the lower one turned over top to bottom. Each flower has a row of seven round-topped fingers toward the middle, a heart-shaped petal behind them with a small pointed petal in its notch, and a pointed petal to each side that holds a teardrop. A small pointed foot stands under the heart's point. Leaves spread from the foot: on the left a long leaf curves up along the lozenge's edge with two shorter curved leaves inside it, on the right two straight leaves point outward and a thin leaf lies along the edge, and a short leaf lies under each side petal. The lines round the small petal, the teardrops and the heart are left white. |
+| `mukai-kakitsubata-bishi` source, place | 左頁、一段目、右から一列目「向い杜若菱」 | left page, first row, first column from the right: 向い杜若菱 |
 | `kaji-no-ha` name | 梶の葉 (かじのは) | Paper-mulberry leaf |
 | `kaji-no-ha` construction | 短い柄のついた、丸い裂片が五つある葉です。裂片は上に一つ、左右に一つずつ、下に二つあり、まん中の丸い部分につながります。裂片の間の切れ込みは、その円までです。裂片の縁は、小さな円九つでできた波の形です。中心線の上の一点から、それぞれの裂片へ白い葉脈を一本引き、その両側に白い葉脈を出します。上の裂片は四本ずつ、ほかの裂片は三本ずつです。白い葉脈はどれも、裂片の縁より少し内側の円で終わります。柄は葉の上に重ね、まわりに白い線を残します。右半分、柄の順に作図し、左半分はその場で作図します。 | A leaf of five round lobes on a short stem: one at the top, one to each side and two below, standing on a round middle that the bays between them reach in to. A lobe's edge is nine scallops, circles two fifths of the lobe wide on the grid points nearest a ring about its middle. A white rib runs along each lobe from the point on the axis where the ribs meet, with white veins leaving it on both sides: four a side in the top lobe and three a side in the others. Every rib and vein ends on a circle a little inside its lobe's edge. The stem lies over the leaf with a white line round it. The right half is built in full, then the stem, then the left half where it stands. |
 | `kaji-no-ha` source, place | 左頁、二段目、右から二列目「梶の葉」（寸法を測り、コンパスと定規で描いたもの） | left page, second row, second column counted from the right: 梶の葉 (measured, and drawn with compass and ruler) |
