@@ -4,6 +4,7 @@ import { DEG, arcTo, circleCircle, nearest, onPage, toPath, touch } from "../con
 import type { Circle, Placing, Region, V } from "../construct/compass.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { READ, SHINSEN_MONCHO } from "./books.ts";
+import { rightThreeTomoe, tomoePlateBuild } from "./drawn/tomoe-plate.ts";
 import { ringedThreeTomoe, tomoeRimBuild } from "./drawn/tomoe-rim.ts";
 import { defineCrest, fam } from "./util.ts";
 
@@ -39,6 +40,8 @@ const tomoeBuild = (c: Parameters<(typeof hidariMitsuTomoe)["build"]>[0], ro: nu
 
 export const hidariMitsuTomoe = defineCrest({
   id: "hidari-mitsu-tomoe",
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, third row, second column from the right: 右三ッともゑ, reflected left to right", ja: "右頁、三段目、右から二列目「右三ッともゑ」を左右反転" }, read: "2026-11-29", measured: true },
+  measured: "The source is the full-width three-comma cell 11 R3 C2, reflected. In hundredths of its outer radius, the head is about 37 around a point 44 above the centre and the inner tail arc is about 65. The rim contact is about 10 degrees counter-clockwise from upright after reflection. The hand-drawn spans are regularized to equal thirds.",
   name: { en: "Left three-comma tomoe", ja: "左三つ巴" },
   reading: "ひだりみつどもえ",
   romaji: "hidari mitsudomoe",
@@ -47,11 +50,11 @@ export const hidariMitsuTomoe = defineCrest({
   families: [fam("Hachiman shrines", "八幡社", "はちまんしゃ")],
   aliases: ["mitsudomoe", "three tomoe"],
   construction: {
-    en: "On each of three spokes a third of a turn apart stand two circles that touch the outer circle from inside at the spoke's end: the head, 0.45 of the radius, and the swirl, 0.66. A comma is three arcs: the outer circle from the end of the spoke behind to its own, its head, and the swirl of the spoke behind. The white is three horns, each the crescent between a swirl and its head, and each tail thins to a point on the outer circle, which stays whole.",
-    ja: "120度ずつ離れた三本の線の上に、線の端で外円に内側から接する円を二つずつ置きます。頭の円は半径の0.45、渦の円は0.66です。巴一つは三つの弧でできます。後ろの線の端から自分の線の端までの外円、頭の円、そして後ろの線の渦の円です。白い部分は三本の角の形で、それぞれ渦の円と頭の円の間の三日月です。尾は外円の上で細くなって尖り、外円は欠けません。",
+    en: "Reflect the printed three-comma form. Divide the outer circle into thirds, join each round head to it with a tangent shoulder and sweep the tail from the preceding rim point to the head. The three pointed paper channels turn the other way with the commas.",
+    ja: "本の三つ巴を左右に返します。外円を三等分し、丸い頭を、頭に接する肩の弧で外円につなぎます。外円上の一つ前の点から尾の弧を頭まで引きます。先のとがった三本の白いすき間も、巴とともに向きが逆になります。",
   },
   build(c) {
-    tomoeBuild(c, R, false);
+    tomoePlateBuild(c, rightThreeTomoe, true);
   },
 });
 

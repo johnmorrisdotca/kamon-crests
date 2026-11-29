@@ -883,7 +883,10 @@
       "status": "missing"
     },
     "11-R-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hidari-mitsu-tomoe"
+      ]
     },
     "11-R-3-3": {
       "status": "drawn",
@@ -6283,8 +6286,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 793,
-      "missing": 418,
+      "drawn": 794,
+      "missing": 417,
       "held": 85
     },
     "frames": {
@@ -6326,8 +6329,8 @@
       },
       "11": {
         "cells": 32,
-        "drawn": 19,
-        "missing": 7,
+        "drawn": 20,
+        "missing": 6,
         "held": 6
       },
       "12": {
@@ -6604,8 +6607,8 @@
       },
       "11R": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 7,
+        "drawn": 9,
+        "missing": 6,
         "held": 1
       },
       "11L": {
