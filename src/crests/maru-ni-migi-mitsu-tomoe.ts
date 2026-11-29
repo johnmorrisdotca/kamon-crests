@@ -2,7 +2,7 @@
 
 /**
  * The crest 丸に右三つ巴 (Right three-comma tomoe in a circle), `maru-ni-migi-mitsu-tomoe`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 4 shapes, 692 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 4 shapes, 762 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-16.8 0a79.2 79.2 0 1 1-158.4 0 79.2 79.2 0 1 1 158.4 0z\"/><path d=\"M165.56 137.85a75.7 75.7 0 0 0-65.56-113.55 34.07 34.07 0 0 0-26.07 55.99 34.07 34.07 0 0 0 59.63-16.09 49.96 49.96 0 0 1 32 73.65z\"/><path d=\"M100 24.3a75.7 75.7 0 0 0-65.56 113.55 34.07 34.07 0 0 0 61.53-5.42 34.07 34.07 0 0 0-43.76-43.59 49.96 49.96 0 0 1 47.79-64.54z\"/><path d=\"M34.44 137.85a75.7 75.7 0 0 0 131.12 0 34.07 34.07 0 0 0-35.46-50.57 34.07 34.07 0 0 0-15.87 59.69 49.96 49.96 0 0 1-79.79-9.12z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-8 0a88 88 0 1 1-176 0 88 88 0 1 1 176 0z\"/><path d=\"M158.99 43.04a82 82 0 0 1-39.15 136.52 59.86 59.86 0 0 0 10.76-112.36 29.52 29.52 0 0 1-44.13 19.59 29.52 29.52 0 0 1-3.56-48.14 56.19 56.19 0 0 1 76.08 4.39z\"/><path d=\"M119.84 179.56a82 82 0 0 1-98.66-102.16 59.86 59.86 0 0 0 91.92 65.49 29.52 29.52 0 0 1 5.11-48 29.52 29.52 0 0 1 43.47 20.98 56.19 56.19 0 0 1-41.84 63.69z\"/><path d=\"M21.18 77.4a82 82 0 0 1 137.81-34.36 59.86 59.86 0 0 0-102.69 46.86 29.52 29.52 0 0 1 39.02 28.42 29.52 29.52 0 0 1-39.91 27.16 56.19 56.19 0 0 1-34.23-68.08z\"/></svg>";
 
 export default svg;
 export { svg };

@@ -249,6 +249,14 @@ describe("composing", () => {
     expect(sameDrawing(mirrored.shapes, (await construction("migi-hitotsu-tomoe")).shapes, 0.1)).toBe(true);
   });
 
+  it("draws the ringed right three-comma tomoe from its own proportions", async () => {
+    const id = "maru-ni-migi-mitsu-tomoe";
+    const unit = await construction("migi-mitsu-tomoe");
+    const ringed = compose({ unit, frame: "ring-medium", arrangement: "single", count: 1 }, TOOLS);
+    expect(record(id).variantKind).toBe("form");
+    expect(sameDrawing(ringed.shapes, (await construction(id)).shapes, 0.05)).toBe(false);
+  });
+
   it("gives the animation its order: the circles by compass width, and the lines after", () => {
     const made = compose({ unit: unitConstructions.get("kikyo"), frame: "ring-medium", arrangement: "ring", count: 5 }, TOOLS);
     const kinds = made.guides.map((g) => g.type);
