@@ -2890,7 +2890,6 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `wari-hanabishi` source, place | 右頁、一段目、右から二列目「ワリ花びし」 | right page, first row, second column from the right: ワリ花びし |
 | `maru-ni-mitsumori-kikko-ni-hanabishi` name | 丸に三つ盛り亀甲に花菱 (まるにみつもりきっこうにはなびし) | Flower lozenge in three hexagons in a circle |
 | `maru-ni-mitsumori-kikko-ni-hanabishi` construction | 直径の約10分の1の太さの輪の内側に、花菱の入った三つの亀甲を収め、亀甲の角を輪から細い白線一本分だけ離します。 | The three hexagons with their flower lozenges inside a ring about a tenth of the diameter thick, the corners of the hexagons a narrow white line from it. |
-| `maru-ni-mitsumori-kikko-ni-hanabishi` source, place | 右頁、一段目、右から二列目「三ッきっこう」（輪に入れた形） | right page, first row, second column counted from the right: 三ッきっこう, set inside a ring |
 | `mitsumori-kikko-ni-hanabishi` name | 三つ盛り亀甲に花菱 (みつもりきっこうにはなびし) | Flower lozenge in three hexagons |
 | `mitsumori-kikko-ni-hanabishi` construction | 角を上にした亀甲を三つ、品の字に並べます。隣どうしは細い白線一本分だけ離します。どの亀甲も、太い帯、細い白線、細い線の順に重ね、その内側に花菱を収めます。上、右下、左下の順に作図します。 | Three tortoise-shell hexagons, one corner up, one above two, each a narrow white line from the next, each with a thick band, a narrow white line, a thin line and a flower lozenge: the top one first, then the lower right and the lower left. |
 | `mitsumori-kikko-ni-hanabishi` source, place | 右頁、一段目、右から二列目「三ッきっこう」（品の字に並んだ三つの亀甲に、それぞれ花が入った形。寸法を測り、コンパスと定規で描いたもの） | right page, first row, second column counted from the right: 三ッきっこう (three hexagons, one above two, with a flower in each; measured, and drawn with compass and ruler) |

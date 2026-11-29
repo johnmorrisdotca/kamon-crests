@@ -9307,7 +9307,7 @@ The three hexagons with their flower lozenges inside a ring about a tenth of the
 
 直径の約10分の1の太さの輪の内側に、花菱の入った三つの亀甲を収め、亀甲の角を輪から細い白線一本分だけ離します。
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, right page, first row, second column counted from the right: 三ッきっこう, set inside a ring (右頁、一段目、右から二列目「三ッきっこう」（輪に入れた形）); public domain (保護期間満了); read 2026-11-25.
+Measured: The three flower-bearing shells follow 三ッきっこう in the 1892 crest book (frame 41, right page, first row, second column from the right). That cell supplies the unringed arrangement. The published ringed variant also uses measurements of the hexagonal bands and outer ring from the Wikimedia Commons drawings noted in NOTICE.
 
 128 guides, 22 shapes, 178 steps.
 
