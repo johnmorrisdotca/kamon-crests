@@ -2493,6 +2493,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 35 guides, 13 shapes, 56 steps.
 
+## Three sword tea fruits in a thread ring · 糸輪に三つ剣茶の実 (`itowa-ni-mitsu-ken-cha-no-mi`)
+
+Three rounded tea fruits alternate with three ruled points about a round centre. The blades narrow towards the stalks, with paper between the shapes inside the thread ring.
+
+細い輪の中で、丸い中心のまわりに茶の実と剣先を三つずつ交互に置きます。剣は茎に近づくほど細くなり、隣り合う形の間には白いすき間を残します。
+
+Measured: The labelled cell supplies the round hub, the broad blade shoulders and the alternating fruit positions. The drawings use exact thirds and a regular paper gap around the motifs.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, left page, second row, fourth column from the right: 糸に三ッけん茶のみ (左頁、二段目、右から四列目「糸に三ッけん茶のみ」); public domain (保護期間満了); read 2026-11-28.
+
+71 guides, 14 shapes, 107 steps.
+
 ## One clove · 一つ丁子 (`hitotsu-choji`)
 
 A drop-shaped bud, a round head that narrows to a point at the foot, with three round petals standing on the head, the middle one over the other two. A white stamen lies along each petal, on the line from the head's centre through the petal's, and the bud lies over the petals with a white line round it. Each side of the bud is one long arc that touches the head at its widest. The middle petal, the right petal and the bud are built in full, then the left petal where it stands.

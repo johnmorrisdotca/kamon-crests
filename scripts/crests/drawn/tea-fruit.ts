@@ -246,3 +246,30 @@ export function mitsuYoseChaNoMiBuild(c: Builder): void {
   }
   paint(c, [disc([0, 0], 15.8)], { k: 1 });
 }
+
+/** Three rounded fruit heads alternate with three pointed blades inside a thread ring. */
+export function itowaNiMitsuKenChaNoMiBuild(c: Builder): void {
+  c.precision(3);
+  c.ring("ring-thread");
+  c.guideSpokes(6);
+
+  const hub: V = [0, 0];
+  const hubRadius = 15.2;
+  const root: V = [-4.4, 12];
+  const shoulder: V = [-21.8, 70.5];
+  const point: V = [0, 88];
+  const edge = [foldArc(root, [-7.8, 44], shoulder), seg(shoulder, point)];
+  const blade = [...edge, ...reversedRun(edge.map(mirrored)), seg([-root[0], root[1]], root)];
+  const clearance = disc(hub, hubRadius + PAPER);
+  const sword = carve([blade], [clearance]);
+  const stalk = carve([disc([0, 18.7], 7.4)], [clearance]);
+
+  for (const turn of [0, 120, 240]) {
+    c.group(() => {
+      c.fill("sword", toPath(sword, { k: 1, turn: turn + 60 }), "evenodd");
+      paint(c, stalk, { k: 1, turn });
+      head(c, { k: .61, turn, at: polar(turn, 30) });
+    });
+  }
+  paint(c, [disc(hub, hubRadius)], { k: 1 });
+}
