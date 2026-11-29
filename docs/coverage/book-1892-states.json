@@ -876,7 +876,8 @@
     "11-R-2-2": {
       "status": "drawn",
       "crestIds": [
-        "maru-ni-hidari-mitsu-tomoe"
+        "maru-ni-hidari-mitsu-tomoe",
+        "maru-ni-migi-mitsu-tomoe"
       ]
     },
     "11-R-2-3": {
@@ -3113,7 +3114,10 @@
       ]
     },
     "25-L-2-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "usagi"
+      ]
     },
     "25-L-2-2": {
       "status": "missing"
@@ -5864,7 +5868,10 @@
       ]
     },
     "43-R-3-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "matsukawa-bishi"
+      ]
     },
     "43-R-3-4": {
       "status": "drawn",
@@ -5898,7 +5905,10 @@
       ]
     },
     "43-L-1-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kasane-sangai-bishi"
+      ]
     },
     "43-L-1-3": {
       "status": "drawn",
@@ -6316,8 +6326,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 803,
-      "missing": 408,
+      "drawn": 806,
+      "missing": 405,
       "held": 85
     },
     "frames": {
@@ -6443,8 +6453,8 @@
       },
       "25": {
         "cells": 32,
-        "drawn": 14,
-        "missing": 17,
+        "drawn": 15,
+        "missing": 16,
         "held": 1
       },
       "26": {
@@ -6551,8 +6561,8 @@
       },
       "43": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 8,
+        "drawn": 24,
+        "missing": 6,
         "held": 2
       },
       "44": {
@@ -6811,8 +6821,8 @@
       },
       "25L": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 6,
+        "drawn": 11,
+        "missing": 5,
         "held": 0
       },
       "26R": {
@@ -7021,14 +7031,14 @@
       },
       "43R": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 6,
+        "drawn": 9,
+        "missing": 5,
         "held": 2
       },
       "43L": {
         "cells": 16,
-        "drawn": 14,
-        "missing": 2,
+        "drawn": 15,
+        "missing": 1,
         "held": 0
       },
       "44R": {

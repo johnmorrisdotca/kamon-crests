@@ -2800,6 +2800,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-hidari-mitsu-tomoe` construction | 輪の中に巴を三分の一回転ずつ回して置きます。丸い頭と内側の外円を、両方に接する肩の弧で結びます。尾の内側を円弧で引き、次の頭のまわりに先のとがった白いすき間を残します。 | Turn the three commas at equal thirds inside the ring. Join each round head to the motif rim with a tangent shoulder. The tail follows an inner compass circle, leaving a pointed paper channel round the next head. |
 | `maru-ni-hidari-mitsu-tomoe` source, place | 右頁、二段目、右から二列目「丸に三ッともゑ」 | right page, second row, second column from the right: 丸に三ッともゑ |
 | `maru-ni-hidari-mitsu-tomoe` family | 八幡社 (はちまんしゃ) | Hachiman shrines |
+| `maru-ni-migi-mitsu-tomoe` name | 丸に右三つ巴 (まるにみぎみつどもえ) | Right three-comma tomoe in a circle |
+| `maru-ni-migi-mitsu-tomoe` construction | 本の三つ巴を左右に返して輪の中に収めます。丸い頭と内側の外円を、両方に接する肩の弧で結びます。尾の内側を円弧で引き、次の頭のまわりに先のとがった白いすき間を残します。 | Reflect the printed three-comma arrangement inside the ring. Join each round head to the motif rim with a tangent shoulder. The tail follows an inner compass circle, leaving a pointed paper channel round the next head. |
+| `maru-ni-migi-mitsu-tomoe` source, place | 右頁、二段目、右から二列目「丸に三ッともゑ」を左右反転 | right page, second row, second column from the right: 丸に三ッともゑ, reflected left to right |
 | `neji-tomoe` name | 捩じ巴 (ねじともえ) | Twisted tomoe |
 | `neji-tomoe` construction | 丸い空きのまわりに太い鉤形を五つ置きます。各鉤形のとなりに内向きの小さな巻きを添え、肩が近づく箇所に細い白いすき間を残します。 | Five broad hooks turn around a round opening. A smaller inward curl sits beside each hook, and a fine white gap separates neighbouring hooks at their shoulders. |
 | `neji-tomoe` source, place | 左頁、一段目、右から一列目「ねぢ巴」 | left page, first row, first column from the right: ねぢ巴 |
@@ -2817,8 +2820,6 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-hidari-futatsu-tomoe` name | 丸に左二つ巴 (まるにひだりふたつどもえ) | Left two-comma tomoe in a circle |
 | `maru-ni-hidari-futatsu-tomoe` construction | 直径の約10分の1の太さの輪の内側に、細い白線を残して二つ巴を割り付けます。 | The two-comma tomoe laid out in the room inside a ring about a tenth of the diameter thick, a narrow white line between them. |
 | `maru-ni-hidari-futatsu-tomoe` source, place | 右頁、四段目、右から一列目「丸に二ツともゑ」 | right page, fourth row, first column counted from the right: 丸に二ツともゑ |
-| `maru-ni-migi-mitsu-tomoe` name | 丸に右三つ巴 (まるにみぎみつどもえ) | Right three-comma tomoe in a circle |
-| `maru-ni-migi-mitsu-tomoe` construction | 直径の約10分の1の太さの輪の内側に、細い白線を残して右三つ巴を割り付けます。 | The right three-comma tomoe laid out in the room inside a ring about a tenth of the diameter thick, a narrow white line between them. |
 | `wachigai-tomoe` name | 輪違い巴 (わちがいともえ) | Two interlaced tomoe rings |
 | `wachigai-tomoe` construction | 二つの丸い巴を組み、交差する二か所で上下を入れ替えます。輪の端はそれぞれ広く巻く頭になります。 | Two round tomoe exchange which band is above at the two crossings. Each ring ends in a broad curling head. |
 | `wachigai-tomoe` source, place | 右頁、一段目、右から二列目「ワちがひともゑ」 | right page, first row, second column from the right: ワちがひともゑ |
