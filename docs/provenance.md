@@ -6157,21 +6157,25 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Nail-puller · 釘抜 (`kuginuki`)
 
-A square stood on its corner, its four corners on the outer circle where the upright and the level line through the centre meet it, with a small square hole in the middle whose corners lie 0.2 of the way out on the same two lines. Each side is a line ruled full length.
+A square stood on its corner, its four corners on the outer circle where the upright and the level line through the centre meet it, with a small square hole in the middle whose corners lie 0.225 of the way out on the same two lines. Each side is a line ruled full length.
 
-正方形を角で立てます。四つの角は、中心を通る縦の線と横の線が外円と交わる点です。真ん中に小さな四角い穴をあけ、穴の四つの角は、同じ二本の線の上、中心から半径の0.2の距離に置きます。辺はどれも端から端まで引いた直線です。
+正方形を角で立てます。四つの角は、中心を通る縦の線と横の線が外円と交わる点です。真ん中に小さな四角い穴をあけ、穴の四つの角は、同じ二本の線の上、中心から半径の0.225の距離に置きます。辺はどれも端から端まで引いた直線です。
 
-Measured: Two public pictures of the ringed crest, read as distances along the level line through the centre: the Wikimedia Commons picture Japanese Crest Maru ni Kuginuki (hole 0.148 of the diamond across) and the repository's reference sheet of ringed crests (0.249); the drawing takes the middle, 0.20. No unringed picture was found, so the diamond is the ringed crest's, 0.78 to 0.80 of the ring's diameter.
+Measured: Measured from the book's cell, in its pixels: the square stood on its corner, its corners 151.7 across and 148.8 high from the outer edge of its outline, read as a true square 150.3 from the middle to a corner, and the square hole 33.8 from the middle to a corner (0.225 of the way out), measured to the middle of its line. The drawing makes the square even, its corners on the outer circle.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, left page, first row, fourth column counted from the right: 釘ぬき (measured, and drawn with compass and ruler) (左頁、一段目、右から四列目「釘ぬき」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 12 guides, 1 shapes, 18 steps.
 
 ## Nail-puller in a circle · 丸に釘抜 (`maru-ni-kuginuki`)
 
-The nail-puller laid out inside a ring about a tenth of the diameter thick, its corners a narrow white from the ring.
+The nail-puller laid out inside a ring about an eighth of the radius thick, its corners a narrow white from the ring and its hole's corners 0.24 of the way out.
 
-直径の約10分の1の太さの輪の内側に、角が輪に触れないよう細い白を残して釘抜を割り付けます。
+半径の約8分の1の太さの輪の内側に、角が輪に触れないよう細い白を残して釘抜を割り付けます。穴の角は、中心から0.24のところに置きます。
 
-Measured: The same two pictures as the nail-puller, read as parts of the ring's diameter: ring 0.090 in both (the package's 0.087), white between ring and diamond 0.019 and 0.011 (the package's 0.018), diamond across 0.782 and 0.798.
+Measured: Measured from the book's cell, in its pixels, the outer edge of the outer circle 154.7 from the centre: the ring 20.5 wide (0.1325 of the outer radius, thicker than the package's 0.087 of the diameter) to the middle of its inner line; the square stood on its corner a little crooked in the print, read as true, its corners 128.6 from the middle (a white of 3.5 units from the ring, as the package keeps), and the square hole about 31 from the middle to a corner (0.24 of the way out).
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, left page, second row, fourth column counted from the right: 丸ニ釘ぬき (measured, and drawn with compass and ruler) (左頁、二段目、右から四列目「丸ニ釘ぬき」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 14 guides, 2 shapes, 24 steps.
 
