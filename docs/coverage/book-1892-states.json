@@ -3229,7 +3229,10 @@
       ]
     },
     "26-L-1-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kuginuki"
+      ]
     },
     "26-L-2-1": {
       "status": "missing"
@@ -3247,7 +3250,10 @@
       ]
     },
     "26-L-2-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-kuginuki"
+      ]
     },
     "26-L-3-1": {
       "status": "missing"
@@ -6231,8 +6237,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 776,
-      "missing": 435,
+      "drawn": 778,
+      "missing": 433,
       "held": 85
     },
     "frames": {
@@ -6364,8 +6370,8 @@
       },
       "26": {
         "cells": 32,
-        "drawn": 21,
-        "missing": 9,
+        "drawn": 23,
+        "missing": 7,
         "held": 2
       },
       "27": {
@@ -6738,8 +6744,8 @@
       },
       "26L": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 6,
+        "drawn": 11,
+        "missing": 4,
         "held": 1
       },
       "27R": {
