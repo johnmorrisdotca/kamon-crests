@@ -4,7 +4,8 @@ import { R } from "../construct/geo.ts";
 import { embraceBuild } from "./drawn/oak.ts";
 import { crossBuild } from "./drawn/oak-cross.ts";
 import { singleBuild } from "./drawn/oak-single.ts";
-import { omodakaBuild } from "./drawn/leafy.ts";
+import { standingOmodakaBuild } from "./drawn/standing-omodaka.ts";
+import type { OmodakaPlate } from "./drawn/standing-omodaka.ts";
 import { mitsuOmodakaBuild, mitsuTachiOmodakaBuild } from "./drawn/omodaka-heads.ts";
 import { kuzushiBuild, owariBuild } from "./drawn/tsuta-lobes.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
@@ -97,6 +98,31 @@ export const kuzushiTsuta = defineCrest({
   },
 });
 
+// The leaf, sprays and stems of the labelled 14 R1 C3 糸ワニおもだか alone.
+const THIN_RING_PLANTAIN: OmodakaPlate = {
+  hub: [2, 1],
+  top: 83,
+  shoulder: [21, 10],
+  sideTip: [64, -52],
+  cleft: -19,
+  outlineRadii: [67, 61, 122],
+  sideVein: [[60, -49], 116],
+  veinWidth: 1.8,
+  sprigRoot: [39, -9],
+  sprigScale: .85,
+  flowers: [
+    { centre: [35, 22], direction: 112 },
+    { centre: [48, 32], direction: 104 },
+    { centre: [65, 34], direction: 40 },
+    { centre: [69, 15], direction: 22 },
+    { centre: [60, 1], direction: -22 },
+  ],
+  stemTop: [23, -34],
+  stemFoot: [14, -82],
+  stemRadius: 86,
+  stemWidths: [8, 4.4],
+};
+
 export const itowaNiOmodaka = defineCrest({
   id: "itowa-ni-omodaka",
   name: { en: "Water plantain in a thin ring", ja: "糸輪に沢瀉" },
@@ -107,19 +133,16 @@ export const itowaNiOmodaka = defineCrest({
   families: [],
   aliases: ["standing arrowhead in a thin ring", "omodaka in a thread ring"],
   construction: {
-    en: "The standing water plantain inside a thin ring, a narrow white line between them.",
-    ja: "細い輪の内側に、立ち沢瀉を収め、輪とのあいだに細い白線を残します。",
+    en: "The 1892 cell's 糸ワニおもだか has a fine enclosing ring. Inside it the leaf has a long upright point and two low, spreading tips, with narrow veins meeting at the centre ring. Five small flowers stand on each branch, and three stems end above the inner edge of the ring.",
+    ja: "明治25年の紋帳の「糸ワニおもだか」です。細い輪の内側に、長い上の裂片と左右の下へ開く裂片を置きます。細い葉脈は中央の小さな輪で出会います。枝には左右に小花を五つずつ付け、茎を三本、輪の内縁より上でそろえます。",
   },
-  measured:
-    "The 糸ワニおもだか of the 1892 crest book (frame 14, right page, row 1, column 3 counted from the right), measured as numbers in units of the ring's outer radius (96): the standing water plantain, drawn as 立ち沢瀉 is, inside one thin ring; the leaf's tip and the foot of its stems reach 83 (read 82.9 and 81.6) and the two sprays stand 74 to 80 out. The ring is the package's thin ring, 6.4 wide, where the book's is a single thin line; the book's leaf is slightly narrower across its lower lobes than ours.",
-  source: { ...SHINSEN_MONCHO, frame: 14, place: { en: "right page, first row, third column counted from the right: 糸ワニおもだか (the standing water plantain in a thin ring; measured, and drawn with compass and ruler)", ja: "右頁、一段目、右から三列目「糸ワニおもだか」（細い輪に入った立ち沢瀉。寸法を測り、コンパスと定規で描いたもの）" }, read: READ_AT, measured: true },
+  measured: "伊呂波分新撰紋帳 (1892), NDL 780550, frame 14, right page, first row, third column from the right, 糸ワニおもだか. The ring's outer radius is 96 and its printed weight is 3.2 units. The upright point is 83 above the centre of the leaf and the two lower tips about 64 out and 52 down. The stem feet end 82 below the leaf centre. The thin veins, the five flower stations of each spray and both sides of the leaf were measured in this cell. The paired shapes are averaged and reflected.",
+  source: { ...SHINSEN_MONCHO, frame: 14, place: { en: "right page, first row, third column from the right: 糸ワニおもだか", ja: "右頁、一段目、右から三列目「糸ワニおもだか」" }, read: "2026-11-29", measured: true },
   build(c) {
-    c.ring("ring-thin");
-    // The leaf's tip and the foot of its stems reach 0.86 of the ring's outer radius in the book (83 of 96), a little under the ringed crests' 0.79 of the radius would give.
-    omodakaBuild(c, "sword-leaf", 83);
+    c.ring("ring-thin", R, 3.2);
+    standingOmodakaBuild(c, "sword-leaf", THIN_RING_PLANTAIN);
   },
 });
-
 
 export const mitsuTachiOmodaka = defineCrest({
   id: "mitsu-tachi-omodaka",

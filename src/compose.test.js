@@ -153,8 +153,8 @@ describe("composing", () => {
     for (const id of ["maru-ni-ume-bachi", "maru-ni-katabami", "maru-ni-kikyo", "maru-ni-mitsu-icho", "maru-ni-hidari-mitsu-tomoe", "maru-ni-hidari-manji", "maru-ni-agehacho"]) expect(same).toContain(id);
   });
 
-  it("keeps the independently drawn book form of the water plantain in a circle", async () => {
-    const ringed = record("maru-ni-omodaka");
+  it.each(["maru-ni-omodaka", "itowa-ni-omodaka"])("keeps the independently drawn book form of %s", async (id) => {
+    const ringed = record(id);
     const plain = await construction(ringed.base);
     const made = compose({ unit: plain, frame: ringed.frame, arrangement: "single", count: 1 }, TOOLS);
     const motif = (shapes) => shapes.filter((shape) => shape.part !== "frame");

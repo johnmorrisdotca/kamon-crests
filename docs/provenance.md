@@ -449,6 +449,18 @@ Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest boo
 
 43 guides, 9 shapes, 65 steps.
 
+## Water plantain in a thin ring · 糸輪に沢瀉 (`itowa-ni-omodaka`)
+
+The 1892 cell's 糸ワニおもだか has a fine enclosing ring. Inside it the leaf has a long upright point and two low, spreading tips, with narrow veins meeting at the centre ring. Five small flowers stand on each branch, and three stems end above the inner edge of the ring.
+
+明治25年の紋帳の「糸ワニおもだか」です。細い輪の内側に、長い上の裂片と左右の下へ開く裂片を置きます。細い葉脈は中央の小さな輪で出会います。枝には左右に小花を五つずつ付け、茎を三本、輪の内縁より上でそろえます。
+
+Measured: 伊呂波分新撰紋帳 (1892), NDL 780550, frame 14, right page, first row, third column from the right, 糸ワニおもだか. The ring's outer radius is 96 and its printed weight is 3.2 units. The upright point is 83 above the centre of the leaf and the two lower tips about 64 out and 52 down. The stem feet end 82 below the leaf centre. The thin veins, the five flower stations of each spray and both sides of the leaf were measured in this cell. The paired shapes are averaged and reflected.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, first row, third column from the right: 糸ワニおもだか (右頁、一段目、右から三列目「糸ワニおもだか」); public domain (保護期間満了); read 2026-11-29.
+
+82 guides, 7 shapes, 112 steps.
+
 ## Standing water plantain in a circle · 丸に立ち沢瀉 (`maru-ni-omodaka`)
 
 The 1892 cell's 丸ニふと沢瀉 places a broad water-plantain leaf, five small flowers on each spray and three curved or straight stems inside a ring. The top lobe almost reaches the inner edge, and the lower lobes sweep low from the small ring at the hub. The containing ring and its white space are sized from this cell.
@@ -460,18 +472,6 @@ Measured: 伊呂波分新撰紋帳 (1892), NDL 780550, frame 14, right page, thi
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, third row, third column from the right: 丸ニふと沢瀉 (右頁、三段目、右から三列目「丸ニふと沢瀉」); public domain (保護期間満了); read 2026-11-29.
 
 82 guides, 7 shapes, 112 steps.
-
-## Water plantain in a thin ring · 糸輪に沢瀉 (`itowa-ni-omodaka`)
-
-The standing water plantain inside a thin ring, a narrow white line between them.
-
-細い輪の内側に、立ち沢瀉を収め、輪とのあいだに細い白線を残します。
-
-Measured: The 糸ワニおもだか of the 1892 crest book (frame 14, right page, row 1, column 3 counted from the right), measured as numbers in units of the ring's outer radius (96): the standing water plantain, drawn as 立ち沢瀉 is, inside one thin ring; the leaf's tip and the foot of its stems reach 83 (read 82.9 and 81.6) and the two sprays stand 74 to 80 out. The ring is the package's thin ring, 6.4 wide, where the book's is a single thin line; the book's leaf is slightly narrower across its lower lobes than ours.
-
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, first row, third column counted from the right: 糸ワニおもだか (the standing water plantain in a thin ring; measured, and drawn with compass and ruler) (右頁、一段目、右から三列目「糸ワニおもだか」（細い輪に入った立ち沢瀉。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
-
-45 guides, 10 shapes, 71 steps.
 
 ## Pair of embracing arrowheads · 抱き合わせ沢瀉 (`dakiawase-omodaka`)
 

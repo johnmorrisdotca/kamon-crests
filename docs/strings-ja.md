@@ -622,13 +622,13 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `omodaka` source, place | 右頁、二段目、右から三列目「立ちおもだか」（寸法を測り、コンパスと定規で描き直したもの） | right page, second row, third column counted from the right: 立ちおもだか (measured, and drawn afresh with compass and ruler) |
 | `omodaka` family | 水野 (みずの) | Mizuno |
 | `omodaka` family | 福島 (ふくしま) | Fukushima |
+| `itowa-ni-omodaka` name | 糸輪に沢瀉 (いとわにおもだか) | Water plantain in a thin ring |
+| `itowa-ni-omodaka` construction | 明治25年の紋帳の「糸ワニおもだか」です。細い輪の内側に、長い上の裂片と左右の下へ開く裂片を置きます。細い葉脈は中央の小さな輪で出会います。枝には左右に小花を五つずつ付け、茎を三本、輪の内縁より上でそろえます。 | The 1892 cell's 糸ワニおもだか has a fine enclosing ring. Inside it the leaf has a long upright point and two low, spreading tips, with narrow veins meeting at the centre ring. Five small flowers stand on each branch, and three stems end above the inner edge of the ring. |
+| `itowa-ni-omodaka` source, place | 右頁、一段目、右から三列目「糸ワニおもだか」 | right page, first row, third column from the right: 糸ワニおもだか |
 | `maru-ni-omodaka` name | 丸に立ち沢瀉 (まるにたちおもだか) | Standing water plantain in a circle |
 | `maru-ni-omodaka` construction | 明治25年の紋帳の「丸ニふと沢瀉」です。輪の内側に幅の広い沢瀉の葉、五つずつの小花を付けた左右の枝、そして中央が直線で外側が弧の三本の茎を置きます。上の裂片は輪の内縁の近くまで伸び、左右の裂片は中央の小さな輪から低く広がります。外の輪の太さと内側のすき間は、この図で測りました。 | The 1892 cell's 丸ニふと沢瀉 places a broad water-plantain leaf, five small flowers on each spray and three curved or straight stems inside a ring. The top lobe almost reaches the inner edge, and the lower lobes sweep low from the small ring at the hub. The containing ring and its white space are sized from this cell. |
 | `maru-ni-omodaka` source, place | 右頁、三段目、右から三列目「丸ニふと沢瀉」 | right page, third row, third column from the right: 丸ニふと沢瀉 |
 | `maru-ni-omodaka` family | 水野 (みずの) | Mizuno |
-| `itowa-ni-omodaka` name | 糸輪に沢瀉 (いとわにおもだか) | Water plantain in a thin ring |
-| `itowa-ni-omodaka` construction | 細い輪の内側に、立ち沢瀉を収め、輪とのあいだに細い白線を残します。 | The standing water plantain inside a thin ring, a narrow white line between them. |
-| `itowa-ni-omodaka` source, place | 右頁、一段目、右から三列目「糸ワニおもだか」（細い輪に入った立ち沢瀉。寸法を測り、コンパスと定規で描いたもの） | right page, first row, third column counted from the right: 糸ワニおもだか (the standing water plantain in a thin ring; measured, and drawn with compass and ruler) |
 | `dakiawase-omodaka` name | 抱き合わせ沢瀉 (だきあわせおもだか) | Pair of embracing arrowheads |
 | `dakiawase-omodaka` construction | 曲がった二枚の沢瀉で花の枝を抱き、下で茎を交差させます。 | Two curved arrowhead leaves cup one flowering spray. Their stalks cross below. |
 | `dakiawase-omodaka` source, place | 右頁、二段目、右から四列目「抱合せおもだか」 | right page, second row, fourth column from the right: 抱合せおもだか |
