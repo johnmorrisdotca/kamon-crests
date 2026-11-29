@@ -9437,11 +9437,13 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Single lozenge · 一つ菱 (`hitotsu-bishi`)
 
-One lozenge wider than it is high. Its side corners are where the level line through the centre meets the outer circle, and its top and bottom corners are where the upright line meets a circle 0.69 of the radius; each side is a line ruled full length.
+One lozenge wider than it is high. Its side corners are where the level line through the centre meets the outer circle, and its top and bottom corners are where the upright line meets a circle 0.76 of the radius; each side is a line ruled full length.
 
-横の長い菱形を一つ置きます。左右の角は、中心を通る横の線が外円と交わる点、上下の角は、縦の線が半径の0.69の円と交わる点です。辺はどれも端から端まで引いた直線です。
+横の長い菱形を一つ置きます。左右の角は、中心を通る横の線が外円と交わる点、上下の角は、縦の線が半径の0.76の円と交わる点です。辺はどれも端から端まで引いた直線です。
 
-Measured: The Wikimedia Commons picture Kamon Maru ni Hitotsubishi, read along the level and upright lines through the centre as parts of the ring's diameter: the lozenge 0.798 across and 0.551 high, so 0.69; its ring 0.090. No unringed picture was found, so the lozenge is the ringed crest's.
+Measured: Measured from the book's cell at the outer edge of its outline: the lozenge is 330 pixels across and 252 high, so its top and bottom corners stand 0.76 as far from the centre as its side corners.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, left page, first row, first column counted from the right: ひし (measured, and drawn with compass and ruler) (左頁、一段目、右から一列目「ひし」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 8 guides, 1 shapes, 14 steps.
 
@@ -9507,7 +9509,9 @@ The single lozenge laid out inside a ring about a tenth of the diameter thick, i
 
 直径の約10分の1の太さの輪の内側に、左右の角が輪に触れないよう細い白を残して、一つ菱を割り付けます。
 
-Measured: The same picture as the single lozenge: ring 0.088 to 0.092 of the diameter, white between ring and lozenge 0.012, lozenge 0.798 across and 0.551 high.
+Measured: The lozenge is the book's 菱 (frame 43, left page, first row, first column from the right), 330 pixels across and 252 high at the outer edge of its outline, so 0.76; the book prints no ringed one, so the ring is the package's medium ring and the white between ring and lozenge the package's.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, the lozenge only, left page, first row, first column counted from the right: ひし (measured, and drawn with compass and ruler) (菱の形だけ。左頁、一段目、右から一列目「ひし」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 10 guides, 2 shapes, 20 steps.
 

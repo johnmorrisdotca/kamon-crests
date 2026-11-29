@@ -2895,7 +2895,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tsunagi-mitsu-hikiryo` construction | 縦の棒を三本、細い白線をはさんで並べます。真ん中の棒は両側の棒の1.5倍の幅があり、その真ん中に、全体の幅の約3分の1の丸い穴を抜きます。棒の上下の角は外円の上にあります。辺はどれも端から端まで引きます。 | Three upright bars stand side by side, parted by narrow white lines: a middle bar 0.75 as wide again as each side bar, and a round opening in the middle bar about a third of the whole width across. The bars' top and bottom corners stand on the outer circle. Every side is ruled full length. |
 | `tsunagi-mitsu-hikiryo` source, place | 左頁、二段目、右から四列目「つなぎ三ッ引」（縦の棒三本、真ん中に丸い穴。寸法を測り、コンパスと定規で描いたもの） | left page, second row, fourth column counted from the right: つなぎ三ッ引 (three upright bars, a round opening in the middle one; measured, and drawn with compass and ruler) |
 | `hitotsu-bishi` name | 一つ菱 (ひとつびし) | Single lozenge |
-| `hitotsu-bishi` construction | 横の長い菱形を一つ置きます。左右の角は、中心を通る横の線が外円と交わる点、上下の角は、縦の線が半径の0.69の円と交わる点です。辺はどれも端から端まで引いた直線です。 | One lozenge wider than it is high. Its side corners are where the level line through the centre meets the outer circle, and its top and bottom corners are where the upright line meets a circle 0.69 of the radius; each side is a line ruled full length. |
+| `hitotsu-bishi` construction | 横の長い菱形を一つ置きます。左右の角は、中心を通る横の線が外円と交わる点、上下の角は、縦の線が半径の0.76の円と交わる点です。辺はどれも端から端まで引いた直線です。 | One lozenge wider than it is high. Its side corners are where the level line through the centre meets the outer circle, and its top and bottom corners are where the upright line meets a circle 0.76 of the radius; each side is a line ruled full length. |
+| `hitotsu-bishi` source, place | 左頁、一段目、右から一列目「ひし」（寸法を測り、コンパスと定規で描いたもの） | left page, first row, first column counted from the right: ひし (measured, and drawn with compass and ruler) |
 | `dai-hishi` name | だい菱 (だいひし) | Notched lozenge |
 | `dai-hishi` construction | 中心をそろえた横長の菱を二つ引きます。内側を白く残し、外側の各辺に長方形の切れ込みを等間隔に三つ入れます。 | Rule two broad concentric lozenges. Leave the inner lozenge open. Mark three equally spaced rectangular notches along each outer side. |
 | `dai-hishi` source, place | 右頁、三段目、右から四列目「だいひし」（寸法を測り、コンパスと定規で描いたもの） | right page, third row, fourth column from the right: だいひし (measured, and drawn with compass and ruler) |
@@ -2912,6 +2913,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `itsutsu-matsukawa-bishi` source, place | 左頁、三段目、右から二列目「五ッ松川ひし」（五つの松皮菱の星。寸法を測り、コンパスと定規で描いたもの） | left page, third row, second column counted from the right: 五ッ松川ひし (five pine-bark lozenges in a star; measured, and drawn with compass and ruler) |
 | `maru-ni-hitotsu-bishi` name | 丸に一つ菱 (まるにひとつびし) | Single lozenge in a circle |
 | `maru-ni-hitotsu-bishi` construction | 直径の約10分の1の太さの輪の内側に、左右の角が輪に触れないよう細い白を残して、一つ菱を割り付けます。 | The single lozenge laid out inside a ring about a tenth of the diameter thick, its side corners a narrow white from the ring. |
+| `maru-ni-hitotsu-bishi` source, place | 菱の形だけ。左頁、一段目、右から一列目「ひし」（寸法を測り、コンパスと定規で描いたもの） | the lozenge only, left page, first row, first column counted from the right: ひし (measured, and drawn with compass and ruler) |
 | `maru-ni-sori-bishi` name | 丸に反り菱 (まるにそりびし) | Curved lozenge in a circle |
 | `maru-ni-sori-bishi` construction | 横長の菱の角を四本の内側へ反った円弧で結びます。左右の角は輪のすぐ内側まで届きます。四辺は同じコンパスの幅で引きます。 | Four circle arcs bow inward from the corners of a broad lozenge. The horizontal points nearly reach the ring. The same compass width strikes every side. |
 | `maru-ni-sori-bishi` source, place | 左頁、二段目、右から二列目「丸ニそりひし」 | left page, second row, second column from the right: 丸ニそりひし |
