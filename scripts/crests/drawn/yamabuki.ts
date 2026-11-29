@@ -1,7 +1,7 @@
-// Kerria flowers from the 1892 book, in hundredths of the reach.
+// Kerria flowers from the 1892 book.
 import type { Builder } from "../../construct/builder.ts";
 import { C0, R } from "../../construct/geo.ts";
-import { DEG, arcTo, bowedArc, carve, circleCircle, inside, lineCircle, lineLine, nearest, onCircle, pieceEnd, rotated, seg, thickSeg, toPath, vadd, vmul, vsub, vunit } from "../../construct/compass.ts";
+import { DEG, arcTo, bowedArc, carve, circleCircle, inside, lineCircle, lineLine, mirrored, nearest, onCircle, pieceEnd, reversed, rotated, seg, thickSeg, toPath, vadd, vmul, vsub, vunit } from "../../construct/compass.ts";
 import type { Piece, Region, V } from "../../construct/compass.ts";
 
 const kerria = "kerria";
@@ -73,4 +73,60 @@ export function uraYamabukiBuild(c: Builder): void {
   c.fill(kerria, toPath(carve([rim], [...creases, grown(star, LINE), ...turns.map((turn) => room.map((p) => rotated(p, -turn * DEG)))]), { k }), "evenodd");
   c.fill(kerria, toPath([star], { k }));
   for (const turn of turns) c.group(() => c.fill(kerria, toPath([sepal], { k, turn })));
+}
+
+/** The band `w` wide along a run of ruled lines, its corners mitred and its ends cut square. */
+function band(points: V[], w: number): Region {
+  const side = (d: number): V[] => {
+    const lines = points.slice(1).map((to, i): [V, V] => {
+      const along = vunit(vsub(to, points[i]));
+      const shift: V = [-along[1] * d, along[0] * d];
+
+      return [vadd(points[i], shift), vadd(to, shift)];
+    });
+
+    return [lines[0][0], ...lines.slice(1).map((line, i) => lineLine(lines[i][0], lines[i][1], line[0], line[1])), lines[lines.length - 1][1]];
+  };
+  const loop = [...side(w / 2), ...side(-w / 2).reverse()];
+
+  return loop.map((from, i) => seg(from, loop[(i + 1) % loop.length]));
+}
+
+/**
+ * Three flowers seen from the side, their feet at the middle: each is a cup with nine round bumps on its rim, a zigzag line across
+ * it, a crown of three points on the zigzag and a winged calyx at its foot. A three-armed piece fills the space between the cups.
+ */
+export function mitsuYamabukiBuild(c: Builder): void {
+  c.precision(2);
+  c.guideCircle(C0, R);
+  const k = R / 104.4;
+  const SEAM = 59.4;
+  const foot: V = [0, 25];
+  const valleys = Array.from({ length: 10 }, (_, i) => up(97, -SEAM + (2 * SEAM * i) / 9));
+  const cup: Region = [...valleys.slice(1).map((to, i) => bowedArc(valleys[i], to, 8)), seg(valleys[9], foot), seg(foot, valleys[0])];
+  const zigzag = band([-57, -45, -36, -27, -18, -9, 0, 9, 18, 27, 36, 45, 57].map((deg, i) => up(i === 0 || i === 12 ? 74 : i % 2 === 1 ? 61 : 72, deg)), LINE);
+  const crown = band([up(61, -9), [-18, 82], [-8, 77], [0, 89], [8, 77], [18, 82], up(61, 9)], LINE);
+  const half: [V, number][] = [[[0, 52], 0], [[4, 46], 0], [[9, 50], 0], [[12, 44], 1.5], [[28, 46], 1.5], [[13, 38], 0.5], [[19, 30], 2], [[0, 10], 0]];
+  const right = half.slice(1).map(([to, _], i) => bowedArc(half[i][0], to, half[i][1]));
+  const calyx: Region = [...right, ...right.map((p) => reversed(mirrored(p))).reverse()];
+  const room = grown(calyx, LINE);
+  const turns = [0, 120, 240];
+  const sides = [240, 120, 0].flatMap((turn) => [seg(valleys[9], foot), seg(foot, valleys[0])].map((p) => rotated(p, -turn * DEG)));
+  const moved = sides.map((p): [V, V] => {
+    if (p.t !== "L") throw new Error("a cup's side is a ruled line");
+    const along = vunit(vsub(p.b, p.a));
+    const shift: V = [-along[1] * LINE, along[0] * LINE];
+
+    return [vadd(p.a, shift), vadd(p.b, shift)];
+  });
+  const corners = moved.map((line, i) => { const next = moved[(i + 1) % 6]; return lineLine(line[0], line[1], next[0], next[1]); });
+  const star: Region = corners.map((from, i) => seg(from, corners[(i + 1) % 6]));
+
+  for (const turn of turns) {
+    c.group(() => {
+      c.fill(kerria, toPath(carve([cup], [zigzag, crown, room]), { k, turn }), "evenodd");
+      c.fill(kerria, toPath([calyx], { k, turn }));
+    });
+  }
+  c.fill(kerria, toPath(carve([star], turns.map((turn) => room.map((p) => rotated(p, -turn * DEG)))), { k }), "evenodd");
 }
