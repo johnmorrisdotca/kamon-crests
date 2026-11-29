@@ -2,7 +2,7 @@
 
 /**
  * The crest 丸に隅立て四つ目 (Four eyes on their corners in a circle), `maru-ni-sumitate-yotsume`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 5 shapes, 739 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 5 shapes, 698 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-16.8 0a79.2 79.2 0 1 1-158.4 0 79.2 79.2 0 1 1 158.4 0z\"/><path d=\"M135.2 62.15l-35.2-35.2-35.2 35.2 35.2 35.2 35.2-35.2zm-35.2-6.06l6.06 6.06-6.06 6.06-6.06-6.06 6.06-6.06z\"/><path d=\"M173.05 100l-35.2-35.2-35.2 35.2 35.2 35.2 35.2-35.2zm-35.2-6.06l6.06 6.06-6.06 6.06-6.06-6.06 6.06-6.06z\"/><path d=\"M135.2 137.85l-35.2-35.2-35.2 35.2 35.2 35.2 35.2-35.2zm-35.2-6.06l6.06 6.06-6.06 6.06-6.06-6.06 6.06-6.06z\"/><path d=\"M97.35 100l-35.2-35.2-35.2 35.2 35.2 35.2 35.2-35.2zm-35.2-6.06l6.06 6.06-6.06 6.06-6.06-6.06 6.06-6.06z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-8.8 0a87.2 87.2 0 1 1-174.4 0 87.2 87.2 0 1 1 174.4 0z\"/><path d=\"M137.2 58.4l-37.2-37.2-37.2 37.2 37.2 37.2 37.2-37.2zm-37.2-6.4l6.4 6.4-6.4 6.4-6.4-6.4 6.4-6.4z\"/><path d=\"M178.8 100l-37.2-37.2-37.2 37.2 37.2 37.2 37.2-37.2zm-37.2-6.4l6.4 6.4-6.4 6.4-6.4-6.4 6.4-6.4z\"/><path d=\"M137.2 141.6l-37.2-37.2-37.2 37.2 37.2 37.2 37.2-37.2zm-37.2-6.4l6.4 6.4-6.4 6.4-6.4-6.4 6.4-6.4z\"/><path d=\"M95.6 100l-37.2-37.2-37.2 37.2 37.2 37.2 37.2-37.2zm-37.2-6.4l6.4 6.4-6.4 6.4-6.4-6.4 6.4-6.4z\"/></svg>";
 
 export default svg;
 export { svg };

@@ -261,7 +261,8 @@ export const yotsumeYui = defineCrest({
 
 export const maruNiSumitateYotsume = defineCrest({
   id: "maru-ni-sumitate-yotsume",
-  measured: "The Wikimedia Commons picture Wada Maru ni Sumitate Yotsume, read along the upright and level lines through the centre as parts of the ring's diameter: the four eyes stand on their corners, the outer corners a narrow white line inside the ring. Its ring and the white inside it are the package's measured ones. The picture's title gives the house, Wada.",
+  measured: "Measured from the book's cell, in its pixels: the outer edge of the ring 158.4 from the middle, and the ring 14.6 across from there to the middle of its inner line (0.092 of the outer radius, thinner than the package's 0.175). The four eyes stand on their corners, 123 wide and 121 high at the outer corners (half 62), their middles 69 from the middle of the cross and their near corners 7.6 from it, so that the white between two of them is 10.8 across from the middle of one printed line to the middle of the other; the far corners stand 131 out, 10.7 short of the ring's inner line. A small square eye stands in the middle of each, about 21 across inside its line, turned a little differently in each. The print sets the four eyes about 6 pixels off the ring's middle and a few degrees off square; the drawing centres them and makes the eyes alike, turned like their lozenge.",
+  source: { ...SHINSEN_MONCHO, frame: 19, place: { en: "left page, fourth row, third column counted from the right: 丸ニ四ッ目 (measured, and drawn with compass and ruler)", ja: "左頁、四段目、右から三列目「丸ニ四ッ目」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   name: { en: "Four eyes on their corners in a circle", ja: "丸に隅立て四つ目" },
   reading: "まるにすみたてよつめ",
   romaji: "maru ni sumitate yotsume",
@@ -270,12 +271,12 @@ export const maruNiSumitateYotsume = defineCrest({
   families: [fam("Wada", "和田", "わだ")],
   aliases: ["four eyes in ring", "ringed four squares", "丸に四つ目", "丸に隅立て四つ目結"],
   construction: {
-    en: "The four eyes, stood on their corners, inside a ring about a tenth of the diameter thick, their outer corners a narrow white line from the ring.",
-    ja: "直径の約10分の1の太さの輪の中に、角で立てた四つ目を収め、外側の角を、輪から細い白線一本分だけ離します。",
+    en: "The four eyes, stood on their corners, inside a ring about a twentieth of the diameter thick, their near corners a little way from the middle so that a narrow white cross runs between them, and their far corners well short of the ring.",
+    ja: "直径の約20分の1の太さの輪の中に、角で立てた四つ目を収めます。四つの近い角は中心から少し離し、間に細い白い十字を残します。外側の角は輪に届かせません。",
   },
   build(c) {
-    const inner = c.ring("ring-medium");
-    yotsumeBuild(c, "four-eyes", inner - RING_GAP);
+    c.ring("ring-medium", R, 8.8);
+    yotsumeBuild(c, "four-eyes", 80, { out: 52, half: 46.5, eye: 8 });
   },
 });
 
