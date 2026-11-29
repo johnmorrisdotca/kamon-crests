@@ -3,15 +3,16 @@ import {
   DEG, angleOf, arcA, arcTo, circleCircle, nearest, onCircle, onPage, pieceEnd, pieceStart,
   reversed, shortArc, vadd, vmul, vsub,
 } from "../../construct/compass.ts";
-import type { Region, V } from "../../construct/compass.ts";
+import type { Circle, Region, V } from "../../construct/compass.ts";
 import { turn as rotate } from "../../construct/geo.ts";
 import { foamFinger } from "../library/foam-finger.ts";
 import { fillPart, layerParts } from "../library/layers.ts";
-import { RIM, comma, head, swirl } from "../tomoe.ts";
 
 const SCALE = .95;
 const PAPER = 1.15;
-const CROWN = head(0);
+const RIM: Circle = { c: [0, 0], r: 100 };
+const CROWN: Circle = { c: [0, 54], r: 46 };
+const FIRST_TURN = 2;
 const RAIL = 23;
 const CROWN_ENTRY = -7;
 const CROWN_EXIT = -150;
@@ -20,12 +21,12 @@ const FOAM_ANGLES = [-28, -72, -116];
 const FOAM_RADIUS = 12;
 const BANDS = [[6, -5], [14, -20], [23, -39]] as const;
 
-// Keep the tomoe's tail point and enlarge the circle within it to open the channel between adjacent arms.
-const [rim, commaHead, commaTail] = comma(0);
-const under = swirl(-120);
-const CHANNEL_RADIUS = 69;
-const channel = { c: vmul(under.c, (RIM.r - CHANNEL_RADIUS) / (RIM.r - under.r)), r: CHANNEL_RADIUS };
-const headEnd = nearest(circleCircle(CROWN.c, CROWN.r, channel.c, channel.r), pieceEnd(commaHead));
+// The wave at 23 L4 C1 sweeps a third of the rim. Its inside channel and the crown are struck from that cell.
+const tailTip = onCircle(RIM.c, RIM.r, -150 * DEG);
+const rim = arcTo(RIM, tailTip, [0, RIM.r], false);
+const CHANNEL_RADIUS = 72;
+const channel = { c: vmul(tailTip, (RIM.r - CHANNEL_RADIUS) / RIM.r), r: CHANNEL_RADIUS };
+const headEnd = nearest(circleCircle(CROWN.c, CROWN.r, channel.c, channel.r), [-46, 55]);
 const dot = (a: V, b: V): number => a[0] * b[0] + a[1] * b[1];
 
 function tangentArc(from: V, to: V, direction: V) {
@@ -84,14 +85,14 @@ export function namiDomoeBuild(c: Builder): void {
     arcA(CROWN.c, RAIL, entry * DEG, exit * DEG),
     ...shoulder(exit, RAIL, CROWN_EXIT, CROWN.r),
     arcTo(CROWN, onCircle(CROWN.c, CROWN.r, CROWN_EXIT * DEG), headEnd, false),
-    arcTo(channel, headEnd, pieceEnd(commaTail), true),
+    arcTo(channel, headEnd, tailTip, true),
   ];
   const ink = [arm, ...BANDS.map(([offset, end]) => band(offset, end))];
 
   c.precision(3);
   c.guideCircle(onPage(RIM.c, { k: SCALE }), RIM.r * SCALE);
-  c.guideSpokes(3, 0, RIM.r * SCALE);
-  for (const turn of [0, 120, 240]) {
+  c.guideSpokes(3, FIRST_TURN, RIM.r * SCALE);
+  for (const turn of [FIRST_TURN, FIRST_TURN + 120, FIRST_TURN + 240]) {
     const place = { k: SCALE, turn };
     c.group(() => {
       for (const circle of [CROWN, channel, { c: CROWN.c, r: RAIL }]) {
