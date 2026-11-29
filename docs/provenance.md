@@ -8949,11 +8949,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Left two-comma tomoe · 左二つ巴 (`hidari-futatsu-tomoe`)
 
-On each of two spokes half a turn apart stand two circles that touch the outer circle from inside at the spoke's end: the head, 0.48 of the radius, and the swirl, 0.66. A comma is three arcs: the outer circle from the end of the other spoke round to its own, its head, and the swirl of the other spoke. The white is two horns, each the crescent between a swirl and a head, and each tail thins to a point where the circles part; the outer circle stays whole.
+Strike the outer circle and place the heads half a turn apart. Join each round head to the rim with a tangent shoulder. Sweep the top paper channel around the upper head, and run the narrow left slit from the upper tip into the lower head.
 
-180度離れた二本の線の上に、線の端で外円に内側から接する円を二つずつ置きます。頭の円は半径の0.48、渦の円は0.66です。巴一つは三つの弧でできます。もう一方の線の端から自分の線の端までの外円、頭の円、そしてもう一方の線の渦の円です。白い部分は二本の角の形で、それぞれ渦の円と頭の円の間の三日月です。尾は二つの円が離れるところで細くなって尖り、外円は欠けません。
+外円を打ち、二つの頭を半回転ずつ離して置きます。丸い頭と外円は、両方に接する肩の弧で結びます。上の白いすき間は上の頭に沿わせ、左の細い白筋は上の頭の先から下の頭へ向けて細くします。
 
-4 guides, 2 shapes, 12 steps.
+Measured: In hundredths of the outside radius the upper head is about 40, centred about 40 above the middle. The rim contacts sit about 47 degrees from upright and opposite it. The printed left slit begins at the upper head’s point, about 25 left and 8 up from the centre, and tapers into the lower head. A circle of 71 carries the broader top channel. The two heads sit half a turn apart.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, third row, first column from the right: 左二ッともゑ (右頁、三段目、右から一列目「左二ッともゑ」); public domain (保護期間満了); read 2026-11-29.
+
+8 guides, 2 shapes, 20 steps.
 
 ## Right two-comma tomoe · 右二つ巴 (`migi-futatsu-tomoe`)
 

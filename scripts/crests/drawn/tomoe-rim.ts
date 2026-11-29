@@ -9,6 +9,7 @@ interface TomoeRimProfile {
   head: Circle;
   tailRadius: number;
   paperTip: number;
+  slitEndAngle?: number;
 }
 
 const rim: Circle = { c: [0, 0], r: 100 };
@@ -19,9 +20,9 @@ export const ringedThreeTomoe: TomoeRimProfile = {
   count: 3, rimAngle: 46, head: { c: [2, 47], r: 36 }, tailRadius: 73, paperTip: -12,
 };
 
-// 11 R3 C1 左二ッともゑ, with the two spans made exactly equal.
+// 11 R3 C1 左二ッともゑ, with the two heads placed half a turn apart and the printed narrow slit retained.
 export const leftTwoTomoe: TomoeRimProfile = {
-  count: 2, rimAngle: 47, head: { c: [0, 40], r: 40 }, tailRadius: 71, paperTip: -52,
+  count: 2, rimAngle: 47, head: { c: [0, 40], r: 40 }, tailRadius: 71, paperTip: -52, slitEndAngle: -23,
 };
 
 // 11 R4 C1 丸に二ッともゑ, with the ring and the white between it and the motif struck separately.
@@ -38,7 +39,29 @@ function shoulderAt(crown: V, head: Circle): Circle {
   return { c: vadd(crown, vmul(normal, -r)), r };
 }
 
-/** Build one measured comma and turn it in place, keeping the rim and both sides of the taper tangent. */
+function slitOutline(profile: TomoeRimProfile, crown: V, tailTip: V, shoulder: Circle, join: V, endAngle: number): Region {
+  const cutStart = onCircle(profile.head.c, profile.head.r, profile.paperTip * DEG);
+  // Continue slightly inside the lower head after the slit so the joined ink stays solid.
+  const lowerHead: Circle = { c: vmul(profile.head.c, -1), r: profile.head.r - 0.55 };
+  const lowerShoulder = shoulderAt(tailTip, lowerHead);
+  const lowerJoin = touch(lowerShoulder, lowerHead);
+  const normal = onCircle(rim.c, 1, endAngle * DEG);
+  const taper = vadd(lowerHead.c, vmul(normal, lowerHead.r));
+  const [x, y] = vsub(cutStart, taper);
+  const r = -(x * x + y * y) / (2 * (x * normal[0] + y * normal[1]));
+  const slit: Circle = { c: vadd(taper, vmul(normal, -r)), r };
+
+  return [
+    arcTo(rim, crown, tailTip, false),
+    shortArc(lowerShoulder, tailTip, lowerJoin),
+    shortArc(lowerHead, lowerJoin, taper),
+    shortArc(slit, taper, cutStart),
+    arcTo(profile.head, cutStart, join, false),
+    shortArc(shoulder, join, crown),
+  ];
+}
+
+/** Place the measured commas at equal angles, keeping the rim and the paper tapers tangent. */
 export function tomoeRimBuild(c: Builder, profile: TomoeRimProfile, mirror: boolean, reach = R): void {
   const turn = 360 / profile.count;
   const crown = onCircle(rim.c, rim.r, (90 - profile.rimAngle) * DEG);
@@ -56,6 +79,7 @@ export function tomoeRimBuild(c: Builder, profile: TomoeRimProfile, mirror: bool
     arcTo(profile.head, paperTip, join, false),
     shortArc(shoulder, join, crown),
   ];
+  const first = profile.slitEndAngle === undefined ? outline : slitOutline(profile, crown, tailTip, shoulder, join, profile.slitEndAngle);
 
   const place: Placing = { k: reach / rim.r, mirror };
   c.guideCircle(C0, reach);
@@ -64,6 +88,6 @@ export function tomoeRimBuild(c: Builder, profile: TomoeRimProfile, mirror: bool
     c.guideCircle(onPage(guide.c, place), guide.r * place.k);
   }
   for (let i = 0; i < profile.count; i++) {
-    c.fill("tomoe", toPath([outline], { ...place, turn: i * turn }));
+    c.fill("tomoe", toPath([i === 0 ? first : outline], { ...place, turn: i * turn }));
   }
 }

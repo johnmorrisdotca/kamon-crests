@@ -2,16 +2,16 @@
 import type { Construction } from "../render";
 
 /**
- * How Left two-comma tomoe (`hidari-futatsu-tomoe`) is constructed: its 4 layout guides, its 2 shapes and the 12 steps that draw them in order.
+ * How Left two-comma tomoe (`hidari-futatsu-tomoe`) is constructed: its 8 layout guides, its 2 shapes and the 20 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/hidari-futatsu-tomoe";
  *
- * console.log(construction.steps.length); // 12
+ * console.log(construction.steps.length); // 20
  * ```
  */
-const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96 0 1 1 0 192 96 96 0 1 1 0-192z","part":"tomoe","unit":0,"at":[100,100],"width":3},{"type":"circle","d":"M100 4a46.08 46.08 0 1 1 0 92.16 46.08 46.08 0 1 1 0-92.16z","part":"tomoe","unit":0,"at":[100,50.08],"width":1},{"type":"circle","d":"M100 69.28a63.36 63.36 0 1 1 0 126.72 63.36 63.36 0 1 1 0-126.72z","part":"tomoe","unit":0,"at":[100,132.64],"width":2},{"type":"line","d":"M100 4v192","part":"tomoe","unit":0}],"shapes":[{"part":"tomoe","kind":"fill","d":"M100 196a96 96 0 0 1-96-96 96 96 0 0 1 96-96 46.08 46.08 0 0 1 41.82 65.43 46.08 46.08 0 0 1-76.94 10.48 63.36 63.36 0 0 0 35.12 116.09z","group":1,"unit":0},{"part":"tomoe","kind":"fill","d":"M100 4a96 96 0 0 1 96 96 96 96 0 0 1-96 96 46.08 46.08 0 0 1-41.82-65.43 46.08 46.08 0 0 1 76.94-10.48 63.36 63.36 0 0 0-35.12-116.09z","group":2,"unit":1,"turn":180}],"steps":[{"op":"centres","guides":[0]},{"op":"guide","guide":0},{"op":"centres","guides":[1]},{"op":"guide","guide":1},{"op":"centres","guides":[2]},{"op":"guide","guide":2},{"op":"guide","guide":3},{"op":"trace","shapes":[0]},{"op":"thicken","shapes":[0]},{"op":"draw","part":"tomoe","shapes":[0]},{"op":"turn","shapes":[1]},{"op":"fade"}]};
+const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96 0 1 1 0 192 96 96 0 1 1 0-192z","part":"tomoe","unit":0,"at":[100,100],"width":7},{"type":"circle","d":"M100 100.53a37.87 37.87 0 1 1 0 75.74 37.87 37.87 0 1 1 0-75.74z","part":"tomoe","unit":0,"at":[100,138.4],"width":1},{"type":"circle","d":"M100 23.2a38.4 38.4 0 1 1 0 76.8 38.4 38.4 0 1 1 0-76.8z","part":"tomoe","unit":0,"at":[100,61.6],"width":2},{"type":"circle","d":"M117.32 74.36a56.69 56.69 0 1 1 0 113.38 56.69 56.69 0 1 1 0-113.38z","part":"tomoe","unit":0,"at":[117.32,131.05],"width":3},{"type":"circle","d":"M121.8 54.14a66.19 66.19 0 1 1 0 132.38 66.19 66.19 0 1 1 0-132.38z","part":"tomoe","unit":0,"at":[121.8,120.33],"width":4},{"type":"circle","d":"M78.54 13.33a66.66 66.66 0 1 1 0 133.32 66.66 66.66 0 1 1 0-133.32z","part":"tomoe","unit":0,"at":[78.54,79.99],"width":5},{"type":"circle","d":"M120.36 50.83a68.16 68.16 0 1 1 0 136.32 68.16 68.16 0 1 1 0-136.32z","part":"tomoe","unit":0,"at":[120.36,118.99],"width":6},{"type":"line","d":"M29.79 34.53l140.42 130.94","part":"tomoe","unit":0}],"shapes":[{"part":"tomoe","kind":"fill","d":"M29.79 34.53a96 96 0 0 0 4.74 135.68 96 96 0 0 0 135.68-4.74 66.19 66.19 0 0 1-99.37-2.9 37.87 37.87 0 0 1-5.7-9.37 56.69 56.69 0 0 1 11.22-61.34 38.4 38.4 0 0 0 51.4-3.73 38.4 38.4 0 0 0 1.4-51.52 66.66 66.66 0 0 0-99.37-2.08z","group":1,"unit":0},{"part":"tomoe","kind":"fill","d":"M170.21 165.47a96 96 0 0 0-4.74-135.68 96 96 0 0 0-135.68 4.74 68.16 68.16 0 0 1 93.4-5.95 68.16 68.16 0 0 1 11.29 92.91 38.4 38.4 0 0 0-55.6-15.16 38.4 38.4 0 0 0-8.04 57.06 66.66 66.66 0 0 0 99.37 2.08z","group":2,"unit":1,"turn":180}],"steps":[{"op":"centres","guides":[0]},{"op":"guide","guide":0},{"op":"centres","guides":[1]},{"op":"guide","guide":1},{"op":"centres","guides":[2]},{"op":"guide","guide":2},{"op":"centres","guides":[3]},{"op":"guide","guide":3},{"op":"centres","guides":[4]},{"op":"guide","guide":4},{"op":"centres","guides":[5]},{"op":"guide","guide":5},{"op":"centres","guides":[6]},{"op":"guide","guide":6},{"op":"guide","guide":7},{"op":"trace","shapes":[0]},{"op":"thicken","shapes":[0]},{"op":"draw","part":"tomoe","shapes":[0]},{"op":"turn","shapes":[1]},{"op":"fade"}]};
 
 /**
  * How Left two-comma tomoe (`hidari-futatsu-tomoe`) is constructed, in a line in each language: the text a crest's card shows beside its steps.
@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"On each of two spokes half a turn apart stand two circles that touch the outer circle from inside at the spoke's end: the head, 0.48 of the radius, and the swirl, 0.66. A comma is three arcs: the outer circle from the end of the other spoke round to its own, its head, and the swirl of the other spoke. The white is two horns, each the crescent between a swirl and a head, and each tail thins to a point where the circles part; the outer circle stays whole.","ja":"180度離れた二本の線の上に、線の端で外円に内側から接する円を二つずつ置きます。頭の円は半径の0.48、渦の円は0.66です。巴一つは三つの弧でできます。もう一方の線の端から自分の線の端までの外円、頭の円、そしてもう一方の線の渦の円です。白い部分は二本の角の形で、それぞれ渦の円と頭の円の間の三日月です。尾は二つの円が離れるところで細くなって尖り、外円は欠けません。"};
+const description: { en: string; ja: string } = {"en":"Strike the outer circle and place the heads half a turn apart. Join each round head to the rim with a tangent shoulder. Sweep the top paper channel around the upper head, and run the narrow left slit from the upper tip into the lower head.","ja":"外円を打ち、二つの頭を半回転ずつ離して置きます。丸い頭と外円は、両方に接する肩の弧で結びます。上の白いすき間は上の頭に沿わせ、左の細い白筋は上の頭の先から下の頭へ向けて細くします。"};
 
 export default construction;
 export { construction, description };
