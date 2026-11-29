@@ -3587,7 +3587,10 @@
       ]
     },
     "29-R-1-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "yamabuki-no-maru"
+      ]
     },
     "29-R-2-1": {
       "status": "drawn",
@@ -6195,8 +6198,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 764,
-      "missing": 448,
+      "drawn": 765,
+      "missing": 447,
       "held": 84
     },
     "frames": {
@@ -6346,8 +6349,8 @@
       },
       "29": {
         "cells": 32,
-        "drawn": 23,
-        "missing": 5,
+        "drawn": 24,
+        "missing": 4,
         "held": 4
       },
       "30": {
@@ -6732,8 +6735,8 @@
       },
       "29R": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 4,
+        "drawn": 12,
+        "missing": 3,
         "held": 1
       },
       "29L": {
