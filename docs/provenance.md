@@ -10067,11 +10067,13 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Flat four eyes · 平四つ目 (`hira-yotsume`)
 
-Four squares set two by two with their sides upright and level, a square hole in the middle of each. Across the crest it is seven parts: a square is three, its hole one, and the white between neighbours one. Sixteen lines are ruled full length, eight upright and eight level, at 0.5, 1.5, 2.5 and 3.5 parts either side of the centre, and the outer corners stand on the outer circle.
+Four squares set two by two with their sides upright and level, a small square hole in the middle of each. Across the crest it is 225 parts: a square is 110, its hole 22, and the white between neighbours 5.5. Sixteen lines are ruled full length, eight upright and eight level, at 2.75, 46.6, 68.6 and 112.5 parts either side of the centre, and the outer corners stand on the outer circle.
 
-四つの正方形を、辺を縦横にそろえて二つずつ並べ、それぞれの真ん中に四角い穴をあけます。全体の幅を7とすると、正方形の一辺は3、穴の一辺は1、となり合う正方形の間の白は1です。中心から左右・上下に0.5、1.5、2.5、3.5の位置に、縦の直線と横の直線を八本ずつ、端から端まで引き、いちばん外の角は外円の上に置きます。
+四つの正方形を、辺を縦横にそろえて二つずつ並べ、それぞれの真ん中に小さな四角い穴をあけます。全体の幅を225とすると、正方形の一辺は110、穴の一辺は22、となり合う正方形の間の白は5.5です。中心から左右・上下に2.75、46.6、68.6、112.5の位置に、縦の直線と横の直線を八本ずつ、端から端まで引き、いちばん外の角は外円の上に置きます。
 
-Measured: The Wikimedia Commons picture Nanatsuwari-hira-yotsume, as numbers in its own units: each square 4150 across, each hole 1380, the white between squares 1382; that is 3, 1 and 1 in seven parts, and the same in ours to a thousandth of the width.
+Measured: Measured from the book's cell, in its pixels, the outer edge of each outline: the four squares 106, 106, 103 and 108 across and 115, 114, 112 and 110 high, read as even squares of 109.75; the white between them 5.5 (6 across, 4.5 up and down); the four holes 22 across, to the middle of their lines (27 by 26, 15 by 23, 26 by 22 and 16 by 21 in the print). So across the crest 225 parts, a square 109.75, a hole 22.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, left page, third row, fourth column counted from the right: 平四ッ目 (measured, and drawn with compass and ruler) (左頁、三段目、右から四列目「平四ッ目」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 17 guides, 4 shapes, 28 steps.
 

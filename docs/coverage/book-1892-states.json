@@ -2267,7 +2267,10 @@
       "status": "held"
     },
     "19-L-3-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hira-yotsume"
+      ]
     },
     "19-L-4-1": {
       "status": "missing"
@@ -6297,8 +6300,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 798,
-      "missing": 413,
+      "drawn": 799,
+      "missing": 412,
       "held": 85
     },
     "frames": {
@@ -6388,8 +6391,8 @@
       },
       "19": {
         "cells": 32,
-        "drawn": 21,
-        "missing": 7,
+        "drawn": 22,
+        "missing": 6,
         "held": 4
       },
       "20": {
@@ -6720,8 +6723,8 @@
       },
       "19L": {
         "cells": 16,
-        "drawn": 6,
-        "missing": 7,
+        "drawn": 7,
+        "missing": 6,
         "held": 3
       },
       "20R": {

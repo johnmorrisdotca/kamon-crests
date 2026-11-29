@@ -2,7 +2,7 @@
 
 /**
  * The crest 平四つ目 (Flat four eyes), `hira-yotsume`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 4 shapes, 483 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 4 shapes, 503 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M167.88 32.12h-58.18v58.18h58.18v-58.18zm-38.79 19.39h19.4v19.4h-19.4v-19.4z\"/><path d=\"M167.88 109.7h-58.18v58.18h58.18v-58.18zm-38.79 19.39h19.4v19.4h-19.4v-19.4z\"/><path d=\"M90.3 109.7h-58.18v58.18h58.18v-58.18zm-38.79 19.39h19.4v19.4h-19.4v-19.4z\"/><path d=\"M90.3 32.12h-58.18v58.18h58.18v-58.18zm-38.79 19.39h19.4v19.4h-19.4v-19.4z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M167.88 32.12h-66.22v66.22h66.22v-66.22zm-39.75 26.47h13.28v13.28h-13.28v-13.28z\"/><path d=\"M167.88 101.66h-66.22v66.22h66.22v-66.22zm-39.75 26.47h13.28v13.28h-13.28v-13.28z\"/><path d=\"M98.34 101.66h-66.22v66.22h66.22v-66.22zm-39.75 26.47h13.28v13.28h-13.28v-13.28z\"/><path d=\"M98.34 32.12h-66.22v66.22h66.22v-66.22zm-39.75 26.47h13.28v13.28h-13.28v-13.28z\"/></svg>";
 
 export default svg;
 export { svg };
