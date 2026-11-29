@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **The pen draws a long outline as quickly as a short one, and the whole ink in about ten seconds.** With the pen drawing the ink, an outline took as long as it was long, so the outer circle of 蛇の目輪 (`janome-wa`) took more than twice its inner one (2.8 seconds to 1.2), and a crest's ink could take 20 seconds. No outline now takes longer than about 0.6 of a second: the two circles of 蛇の目輪 take 0.6 each, a shorter outline keeps the time it had, a trace or a thickening takes 0.6 to 4 seconds, and a crest's ink is held to about 10 seconds in all. No outline is drawn slower than before. The order, clockwise, and the compass arm following the pen on arcs are as they were; the finished crest, a still step and the quick fade with the pen off are the same.
+
 ## [0.36.0] - 2026-11-28
 
 ### Added

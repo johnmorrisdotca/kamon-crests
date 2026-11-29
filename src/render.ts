@@ -501,6 +501,8 @@ interface Timed {
   t0: number;
   t1: number;
   per?: number;
+  /** For a shape the pen draws, where each of its subpaths starts and ends, as shares of its time. */
+  cuts?: number[];
 }
 
 /**
@@ -622,21 +624,41 @@ const piecesOf = (d: string): { d: string; from: number; to: number }[] => {
   return pieces.map((piece, i) => ({ d: piece, from: at / total, to: (at += lengths[i]) / total }));
 };
 
-/** The pen draws about this many units of outline a second, over 2.5 to 4 seconds a step, and all the crest's inking is held to about INK_ALL seconds. */
+/**
+ * The pen's pace along an outline: about INK_SPEED units a second, 2.5 to 4 seconds a step, the crest's ink held to about PACE_ALL
+ * seconds and a step to 0.9 at least. No outline takes longer than on that pace, nor longer than OUTLINE seconds, so a long one is
+ * drawn in the time of a short one; and the crest's ink is held to about INK_ALL seconds, a step to OUTLINE at least.
+ */
 const INK_SPEED = 110;
-const INK_ALL = 20;
+const PACE_ALL = 20;
+const OUTLINE = 0.6;
+const INK_ALL = 10;
 
-/** Each step's length of outline for the pen: a trace goes over every shape, a thickening over the filled ones (a line is one weight). Zero for any other step. */
-const inkLengths = (construction: Timing): number[][] =>
-  construction.steps.map((step) => (step.op === "trace" || step.op === "thicken" ? step.shapes.map((i) => (construction.shapes?.[i] === undefined || (step.op === "thicken" && construction.shapes[i].kind !== "fill") ? 0 : lengthOf(construction.shapes[i].d))) : []));
+const sum = (list: number[]): number => list.reduce((a, b) => a + b, 0);
 
-/** The seconds the pen takes over each step's ink, 0 where it is not drawn: the quick fade stands for a step with no outline to draw, or when the ink is not drawn. */
-const inkTimes = (construction: Timing): number[] => {
-  const wanted = construction.inkDraw !== true ? [] : inkLengths(construction).map((lengths) => lengths.reduce((a, b) => a + b, 0) / INK_SPEED);
-  const clamped = wanted.map((seconds) => (seconds > 0 ? Math.min(4, Math.max(2.5, seconds)) : 0));
-  const scale = Math.min(1, INK_ALL / Math.max(1, clamped.reduce((a, b) => a + b, 0)));
+/** Each step's outlines for the pen, shape by shape, the length of each subpath: a trace goes over every shape, a thickening over the filled ones (a line is one weight). None for any other step. */
+const inkLengths = (construction: Timing): number[][][] =>
+  construction.steps.map((step) =>
+    step.op === "trace" || step.op === "thicken"
+      ? step.shapes.map((i) => {
+          const shape = construction.shapes?.[i];
+          if (shape === undefined || (step.op === "thicken" && shape.kind !== "fill")) return [];
+          const whole = lengthOf(shape.d);
 
-  return construction.steps.map((_, i) => (clamped[i] > 0 ? Math.max(0.9, clamped[i] * scale) : 0));
+          return piecesOf(shape.d).map((piece) => (piece.to - piece.from) * whole);
+        })
+      : [],
+  );
+
+/** The seconds the pen takes over each outline of each step, shape by shape, none where it is not drawn: the quick fade stands for a step with no outline to draw, or when the ink is not drawn. */
+const inkTimes = (construction: Timing): number[][][] => {
+  const lengths = inkLengths(construction).map((shapes) => (construction.inkDraw === true ? shapes : shapes.map(() => [])));
+  const clamped = lengths.map((shapes) => (sum(shapes.flat()) > 0 ? Math.min(4, Math.max(2.5, sum(shapes.flat()) / INK_SPEED)) : 0));
+  const scale = Math.min(1, PACE_ALL / Math.max(1, sum(clamped)));
+  const paced = lengths.map((shapes, i) => shapes.map((pieces) => pieces.map((length) => (clamped[i] > 0 ? Math.min(OUTLINE, (Math.max(0.9, clamped[i] * scale) * length) / sum(shapes.flat())) : 0))));
+  const brisk = Math.min(1, INK_ALL / Math.max(1, sum(paced.flat(2))));
+
+  return paced.map((shapes) => shapes.map((pieces) => pieces.map((seconds) => (seconds > 0 ? (seconds * Math.max(OUTLINE, sum(shapes.flat()) * brisk)) / sum(shapes.flat()) : 0))));
 };
 
 /** Outlining, thickening and filling: the steps whose second showing of a shape plays at REPEAT times the pace. */
@@ -662,9 +684,10 @@ const repeats = (construction: Timing): boolean[] => {
   });
 };
 
-const timeline = (construction: Timing): { at: Timed[]; fade: number; total: number; ink: number[] } => {
+const timeline = (construction: Timing): { at: Timed[]; fade: number; total: number; ink: number[]; outlines: number[][][] } => {
   const steps = construction.steps;
-  const ink = inkTimes(construction);
+  const outlines = inkTimes(construction);
+  const ink = outlines.map((shapes) => sum(shapes.flat()));
   const again = repeats(construction);
   const count = (op: string): number => steps.filter((step) => step.op === op).length;
   // A crest of many circles strikes them faster, so that the layout never takes much longer than the drawing.
@@ -696,7 +719,7 @@ const timeline = (construction: Timing): { at: Timed[]; fade: number; total: num
     return timed;
   });
 
-  return { at, fade, total: Math.max(t, end) + 0.3, ink };
+  return { at, fade, total: Math.max(t, end) + 0.3, ink, outlines };
 };
 
 /**
@@ -964,7 +987,6 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
   const set: [number, number][] = [];
   // The shapes whose outline the pen draws a second time, heavy, in the thickening.
   const inked = new Set<number>();
-  const lengths = inkLengths(construction);
   const exits = loop && options.exit !== undefined && options.exit !== false;
   const hold = exits ? EXIT_HOLD + EXIT_GO + EXIT_GAP : loop ? LOOP_HOLD : 0;
   const total = plan.total + hold;
@@ -1013,13 +1035,14 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
   construction.steps.forEach((step, i) => {
     const times = plan.at[i];
     if (step.op === "trace" || step.op === "thicken") {
-      // With the pen, each shape has its own part of the step, in order, as long as it is long; without it, they are done together.
-      const sum = lengths[i].reduce((a, b) => a + b, 0);
+      // With the pen, each shape has its own part of the step, in order, and each of its outlines its own time; without it, they are done together.
+      const seconds = plan.outlines[i].map(sum);
       let cum = 0;
       step.shapes.forEach((index, j) => {
-        const from = times.t0 + ((times.t1 - times.t0) * cum) / (sum || 1);
-        cum += lengths[i][j];
-        (step.op === "trace" ? traced : thickened).set(index, plan.ink[i] > 0 ? { t0: from, t1: times.t0 + ((times.t1 - times.t0) * cum) / sum } : times);
+        const from = times.t0 + ((times.t1 - times.t0) * cum) / (plan.ink[i] || 1);
+        cum += seconds[j];
+        const cuts = plan.outlines[i][j].map((_, k, all) => sum(all.slice(0, k)) / (seconds[j] || 1)).concat(1);
+        (step.op === "trace" ? traced : thickened).set(index, plan.ink[i] > 0 ? { t0: from, t1: times.t0 + ((times.t1 - times.t0) * cum) / plan.ink[i], cuts } : times);
         if (step.op === "thicken" && plan.ink[i] > 0 && construction.shapes[index].kind === "fill") inked.add(index);
       });
     }
@@ -1075,11 +1098,15 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
       const fill = step.op === "turn" ? { t0: trace.t1, t1: trace.t1 + (times.per ?? 0) * 0.2 } : { t0: Math.max(times.t0, trace.t1), t1: times.t1 };
       // A browser starts the dashes again at each subpath, so a shape of several (a ring, a square with a hole) is drawn a subpath at a time, each in its share of the time, as the arm goes round it.
       const pieces = piecesOf(shape.d);
-      const share = (span: Timed, piece: { from: number; to: number }): Timed => ({ t0: span.t0 + (span.t1 - span.t0) * piece.from, t1: span.t0 + (span.t1 - span.t0) * piece.to });
+      const share = (span: Timed, k: number): Timed => {
+        const [from, to] = span.cuts === undefined ? [pieces[k].from, pieces[k].to] : [span.cuts[k], span.cuts[k + 1]];
+
+        return { t0: span.t0 + (span.t1 - span.t0) * from, t1: span.t0 + (span.t1 - span.t0) * to };
+      };
       if (shape.kind === "stroke") {
         pieces.forEach((piece, k) => {
           const own = pieces.length === 1 ? name : `${name}-${k}`;
-          const span = share(trace, piece);
+          const span = share(trace, k);
           rules.push(animate(own, "stroke-dasharray:1 1;"));
           body.push(pathOf({ ...shape, d: piece.d }, `class="${prefix}-${own}" pathLength="1"`));
           keyframes.push(
@@ -1094,11 +1121,11 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
         const several = pieces.length > 1;
         // The arm follows the pen round each subpath in its turn, and the ruler marks each arc's width as it is inked.
         const follow = (whole: Timed): void => {
-          for (const piece of pieces) {
-            const span = share(whole, piece);
+          pieces.forEach((piece, k) => {
+            const span = share(whole, k);
             arm(arcsOf(piece.d), span.t0, span.t1, "", shape);
             if (step.op === "draw") setFor(arcsOf(piece.d), span.t0, span.t1);
-          }
+          });
         };
         follow(trace);
         body.push(pathOf(shape, `class="${prefix}-${name} ${prefix}-f" pathLength="1"`));
@@ -1106,7 +1133,7 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
         if (several) {
           pieces.forEach((piece, k) => {
             const own = `o${index}-${k}`;
-            const span = share(trace, piece);
+            const span = share(trace, k);
             body.push(`<path fill="none" class="${prefix}-${own} ${prefix}-o" pathLength="1" d="${piece.d}"/>`);
             rules.push(animate(own));
             keyframes.push(`@keyframes ${prefix}-${own}{0%{stroke-opacity:0;stroke-dashoffset:1}${pct(span.t0)}{stroke-opacity:1;stroke-dashoffset:1}${pct(span.t1)}{stroke-opacity:1;stroke-dashoffset:0}${pct(trace.t1)}{stroke-opacity:1;stroke-dashoffset:0}${pct(trace.t1 + 0.001)},100%{stroke-opacity:0;stroke-dashoffset:0}}`);
@@ -1116,7 +1143,7 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
           follow(thick);
           pieces.forEach((piece, k) => {
             const over = several ? `h${index}-${k}` : `h${index}`;
-            const span = share(thick, piece);
+            const span = share(thick, k);
             body.push(`<path fill="none" class="${prefix}-${over} ${prefix}-h" pathLength="1" d="${piece.d}"/>`);
             rules.push(animate(over));
             keyframes.push(`@keyframes ${prefix}-${over}{0%{stroke-opacity:0;stroke-dashoffset:1}${pct(span.t0)}{stroke-opacity:1;stroke-dashoffset:1}${pct(span.t1)}{stroke-opacity:1;stroke-dashoffset:0}${pct(fill.t0)}{stroke-opacity:1}${pct(fill.t1)},100%{stroke-opacity:0;stroke-dashoffset:0}}`);

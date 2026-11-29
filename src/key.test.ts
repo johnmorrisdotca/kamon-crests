@@ -213,17 +213,24 @@ describe("the pen's ink", () => {
     }
   }, 30_000); // one pass over every crest: it grows with the catalogue, and a hosted runner is slow
 
-  it("takes each trace and thickening 2.5 to 4 seconds (half that for a shape it has drawn already), and the quick fade with the switch off", () => {
+  it("takes each trace and thickening 0.6 to 4 seconds (half that for a shape it has drawn already), and the quick fade with the switch off", () => {
     const times = stepTimes({ ...wachigai, inkDraw: true });
     const spans = wachigai.steps.flatMap((step, n) =>
       // The step lasts until the next begins (0.2 more where the next is another kind).
       step.op === "trace" || step.op === "thicken" ? [times[n + 1] - times[n] - (wachigai.steps[n + 1].op === step.op ? 0 : 0.2)] : [],
     );
     // The first is a new shape; a step that only draws a copy of an earlier one (moved, turned or mirrored) takes half.
-    expect(spans[0]).toBeGreaterThanOrEqual(2.5 - 1e-9);
-    for (const lasts of spans) expect((lasts >= 2.5 - 1e-9 && lasts <= 4 + 1e-9) || (lasts >= 1.25 - 1e-9 && lasts <= 2 + 1e-9)).toBe(true);
-    expect(durationOf({ ...wachigai, inkDraw: false })).toBeLessThan(inked(wachigai) - 5);
+    expect(spans[0]).toBeGreaterThanOrEqual(0.6 - 1e-9);
+    for (const lasts of spans) expect((lasts >= 0.6 - 1e-9 && lasts <= 4 + 1e-9) || (lasts >= 0.3 - 1e-9 && lasts <= 2 + 1e-9)).toBe(true);
+    expect(durationOf({ ...wachigai, inkDraw: false })).toBeLessThan(inked(wachigai));
     expect(animatedSvg(wachigai, { id: "t", widthsKey: false, inkDraw: false })).not.toMatch(/t-h\d/);
+  });
+
+  it("holds a busy crest's ink to about 10 seconds in all, its tracing and thickening together", () => {
+    const busy = by["kyo-giku"];
+    const times = stepTimes({ ...busy, inkDraw: true });
+    const spans = busy.steps.flatMap((step, n) => (step.op === "trace" || step.op === "thicken" ? [times[n + 1] - times[n] - (busy.steps[n + 1].op === step.op ? 0 : 0.2)] : []));
+    expect(spans.reduce((a, b) => a + b, 0)).toBeCloseTo(10, 6);
   });
 
   it("draws each outline along its length, shape by shape in order, then the heavy outline over it, and the quick fade is what it was", () => {

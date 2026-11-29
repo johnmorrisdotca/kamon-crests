@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { animatedSvg } from "./render";
+import { animatedSvg, durationOf } from "./render";
+import janomeWa from "./steps/janome-wa";
 import ring from "./steps/maru-ni-sumitate-yotsume";
 
 /** The percentages at which a named animation's keyframes stand. */
@@ -30,5 +31,17 @@ describe("the pen on a shape of several subpaths (a ring, a square with a hole)"
     const own = new RegExp(`@keyframes t-s${frame}\\{.*?\\}\\}`).exec(svg)?.[0] ?? "";
     const [, beforeEnd] = own.split("}").filter((part) => part.includes("stroke-dashoffset:1")).map((part) => part);
     expect(beforeEnd).toContain("stroke-opacity:0");
+  });
+});
+
+describe("the pen on a long outline and a short one", () => {
+  it("draws the outer circle of 蛇の目輪 (janome-wa) in the same time as its inner one, about 0.6 seconds each", () => {
+    const svg = animatedSvg({ ...janomeWa, inkDraw: true }, { id: "t", widthsKey: false });
+    const total = durationOf({ ...janomeWa, inkDraw: true });
+    for (const name of ["o0", "h0"]) {
+      const [outer, inner] = [stops(svg, `${name}-0`), stops(svg, `${name}-1`)].map((at) => ((at[2] - at[1]) / 100) * total);
+      expect(outer).toBeCloseTo(0.6, 2);
+      expect(inner).toBeCloseTo(0.6, 2);
+    }
   });
 });
