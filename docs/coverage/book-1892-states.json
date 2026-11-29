@@ -877,7 +877,10 @@
       "status": "missing"
     },
     "11-R-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "migi-mitsu-tomoe"
+      ]
     },
     "11-R-3-3": {
       "status": "drawn",
@@ -6234,8 +6237,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 777,
-      "missing": 435,
+      "drawn": 778,
+      "missing": 434,
       "held": 84
     },
     "frames": {
@@ -6277,8 +6280,8 @@
       },
       "11": {
         "cells": 32,
-        "drawn": 18,
-        "missing": 8,
+        "drawn": 19,
+        "missing": 7,
         "held": 6
       },
       "12": {
@@ -6555,8 +6558,8 @@
       },
       "11R": {
         "cells": 16,
-        "drawn": 7,
-        "missing": 8,
+        "drawn": 8,
+        "missing": 7,
         "held": 1
       },
       "11L": {

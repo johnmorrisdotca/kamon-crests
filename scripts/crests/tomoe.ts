@@ -4,6 +4,7 @@ import { DEG, arcTo, circleCircle, nearest, onPage, toPath, touch } from "../con
 import type { Circle, Placing, Region, V } from "../construct/compass.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { READ, SHINSEN_MONCHO } from "./books.ts";
+import { rightThreeTomoe, tomoePlateBuild } from "./drawn/tomoe-plate.ts";
 import { defineCrest, fam } from "./util.ts";
 
 // The three-comma tomoe as the compass lays it out, the outer circle 100 about the centre and one unit a hundredth of its radius.
@@ -56,6 +57,8 @@ export const hidariMitsuTomoe = defineCrest({
 
 export const migiMitsuTomoe = defineCrest({
   id: "migi-mitsu-tomoe",
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, third row, second column from the right: 右三ッともゑ", ja: "右頁、三段目、右から二列目「右三ッともゑ」" }, read: "2026-11-29", measured: true },
+  measured: "In hundredths of the printed outer radius, the upper head rounds to about 37 around a point 44 above the centre. The shoulder meets the rim about 10 degrees clockwise from upright. The inner tail reads as an arc of about 65, ending at a pointed notch against the head. A tangent circle joins the shoulder smoothly to the head. The three outer spans are regularized to equal thirds.",
   name: { en: "Right three-comma tomoe", ja: "右三つ巴" },
   reading: "みぎみつどもえ",
   romaji: "migi mitsudomoe",
@@ -64,11 +67,11 @@ export const migiMitsuTomoe = defineCrest({
   families: [],
   aliases: ["mitsudomoe", "three tomoe"],
   construction: {
-    en: "The left three-comma tomoe turned the other way: the same compass circles, mirrored, so that the heads lead counter-clockwise and the tails flow clockwise behind them.",
-    ja: "左三つ巴と同じコンパスの円を左右に返したもので、頭が反時計回りに進み、尾がそのあとを時計回りに流れます。",
+    en: "Divide the outer circle into three equal arcs. Join each round head to the rim with a tangent shoulder. Sweep the inner tail from the next rim point to the head, leaving a pointed paper channel. Repeat the same comma at each third turn.",
+    ja: "外円を三等分します。丸い頭を、頭に接する肩の弧で外円につなぎます。次の外円上の点から尾の内側の弧を頭まで引き、先のとがった白いすき間を残します。同じ巴を三分の一回転ずつ回して置きます。",
   },
   build(c) {
-    tomoeBuild(c, R, true);
+    tomoePlateBuild(c, rightThreeTomoe, false);
   },
 });
 
