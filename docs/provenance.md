@@ -7695,27 +7695,27 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Arrows side by side · 並び矢 (`narabi-ya`)
 
-The feathered ends of two arrows, upright and side by side. Each is a ruled shaft with a narrow white each side and a vane beyond it: the vane's outer line leans out towards the top, and its top, its foot and its bands all rise outwards at one slope, two in three, so the top is a notch and the foot a point. Three white lines cross each vane near each end, three bindings cross the shaft, and the nock at the top is slit.
+The feathered ends of two arrows, upright and side by side. Each is a ruled shaft with a white line each side and a vane beyond it: the vane's outer line leans out towards the top, and its top, its foot and its bands all rise outwards at one slope, a little over one in two, so the top is a notch and the foot a point. Three white lines cross each vane near each end.
 
-二本の矢の羽の部分を、まっすぐ立てて横に並べます。矢は、定規で引いた軸の両側に細い白を残し、その外に羽をつけた形です。羽の外側の線は上へ行くほど外へ開きます。羽の上の端、下の端、白い線は、どれも外へ向かって同じ傾き（横3に対して縦2）で上がるので、上は切れ込み、下はとがった形になります。羽の上下の端の近くに白い線を三本ずつ入れ、軸には横の白い線を三本入れ、上の端の矢筈に切れ目を入れます。
+二本の矢の羽の部分を、まっすぐ立てて横に並べます。矢は、定規で引いた軸の両側に白い線を残し、その外に羽をつけた形です。羽の外側の線は上へ行くほど外へ開きます。羽の上の端、下の端、白い線は、どれも外へ向かって同じ傾き（横1に対して縦0.54）で上がるので、上は切れ込み、下はとがった形になります。羽の上下の端の近くに白い線を三本ずつ入れます。
 
-Measured: The Wikimedia Commons picture Japanese crest Narabi Ya, in units of half a shaft's length: the shafts 45.65 either side of the middle and 7.7 wide, a white of 1.5 each side; a vane 38.4 out at the shaft's middle, leaning out 0.058 for each unit up; its top, foot and bands rising two in three; three white lines 2 wide and 12 apart near each end; two bindings across the shaft at the vanes' top and one at their foot; the nock slit 1.6 wide. Checked against the 1892 crest book (frame 29, 二本ならび矢), which has the same arrows in outline.
+Measured: Measured from the book's cell 二本ならび矢, in units of half a shaft's length over the outer edges of its printed lines (the shaft 200 long, 276 pixels): each shaft 5.6 across between the lines of its hollow print, with a white line 3.2 wide each side; a vane 38.8 out at the shaft's middle, leaning out 0.072 for each unit up (0.047 to 0.102 in the four vanes); its top, its foot and its bands rising 0.54 outwards (0.47 on the left vanes, 0.65 on the right); two bands of three white lines 3.6 wide and 8.7 apart, the upper centred 22 above the middle and the lower 46 below; the shafts 44.2 either side of the middle. The print has no bindings or slit on the shaft. The book draws in outline; its lines are the white lines here, and the two arrows, a little uneven in the print, are drawn alike.
 
-Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, right page, fourth row, fourth column counted from the right: 二本ならび矢 (compared; measured from a public picture, and drawn with compass and ruler) (右頁、四段目、右から四列目「二本ならび矢」（見比べ用。寸法は公開されている図から測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, right page, fourth row, fourth column counted from the right: 二本ならび矢 (measured, and drawn with compass and ruler) (右頁、四段目、右から四列目「二本ならび矢」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
-84 guides, 2 shapes, 91 steps.
+73 guides, 2 shapes, 80 steps.
 
 ## Arrows side by side in a circle · 丸に並び矢 (`maru-ni-narabi-ya`)
 
-The two arrows side by side inside a ring about a tenth of the diameter thick, set a little below the middle so that the upper corners of the vanes and the feet of the shafts are a narrow white line from the ring.
+The two arrows side by side inside a ring about a seventh of the radius thick, set so that the corners of the vanes touch the ring's inner edge.
 
-直径の約10分の1の太さの輪の中に並び矢を収めます。真ん中より少し下に置き、羽の上の角と軸の下の端を、輪から細い白線一本分だけ離します。
+半径の約7分の1の太さの輪の中に並び矢を収めます。羽の角が輪の内側の縁に触れるように置きます。
 
-Measured: The ringed pair of the 1892 crest book (frame 29, 丸に二本矢), in units of its ring's radius: the shafts 38 either side of the middle and 170 long, the vanes 131 long beside the shaft and 37 out at the top, 29 at the foot: the arrows of the crest with no ring at 0.85 of their size, set a little below the middle, so the corners of the vanes and the feet of the shafts reach the ring. Here they stop a narrow white line short of it; the ring and that white are the package's measured ones.
+Measured: Measured from the book's ringed pair 丸に二本矢, in units of half a shaft's length over the outer edges of its printed lines (the shaft 200 long, 227 pixels): each shaft 6.6 across between the lines of its hollow print with a white line 3.6 wide each side; a vane 38.2 out at the shaft's middle, leaning out 0.062 for each unit up; its top, its foot and its bands rising 0.475 outwards; two bands of three white lines 3.9 wide and about 8.5 apart; the shafts 43.6 either side of the middle. The ring is 0.134 of its outer radius, from the outer edge of its outer printed line to the inner edge of the inner one, and the corners of the vanes touch it, as printed; they stand on its inner edge here. The print's arrows sit a little to the left of the ring's centre and are uneven; they are drawn alike and centred.
 
-Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, third row, first column counted from the right: 丸に二本矢 (measured, and drawn with compass and ruler) (左頁、三段目、右から一列目「丸に二本矢」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, third row, first column counted from the right: 丸に二本矢 (measured, and drawn with compass and ruler) (左頁、三段目、右から一列目「丸に二本矢」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
-86 guides, 3 shapes, 97 steps.
+74 guides, 3 shapes, 84 steps.
 
 ## Three arrows in a thread ring · 糸輪に三つ矢 (`itowa-ni-mitsu-ya`)
 
