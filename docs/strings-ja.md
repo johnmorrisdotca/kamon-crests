@@ -104,6 +104,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `holly` about | 葉の縁にとげがある柊の葉です。柊は、とげが悪いものを寄せつけないとされ、門のそばに植える木です。 | The spiny leaf of the holly osmanthus, a tree planted at the gate because its spines are said to keep evil out. |
 | term `clove` | 丁子 (ちょうじ) | Clove |
 | term `clove` about | 丁子の木の花のつぼみを干した香料です。遠い国から届く貴重な品で、宝物の一つに数えられました。 | The dried flower bud of the clove tree, a spice once brought from far away and counted among the treasures. |
+| term `kerria` | 山吹 (やまぶき) | Kerria |
+| term `kerria` about | 春に黄色い花を咲かせる山吹です。五枚または八重の花びらと、縁がぎざぎざの葉で描きます。 | The yellow spring flower of the kerria bush, drawn with five or many petals and its saw-edged leaves. |
 | term `orchid` | 蘭 (らん) | Orchid |
 | term `orchid` about | 付け根から細長く曲がる葉を広げて描くことのある花です。 | A flowering plant often drawn with long, curved leaves spreading at the foot. |
 | term `paper-mulberry` | 梶の葉 (かじのは) | Paper-mulberry leaf |
@@ -388,6 +390,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `matsu` | 松 (まつ) | Pine |
 | family `myoga` | 茗荷 (みょうが) | Myoga ginger |
 | family `mokko` | 木瓜 (もっこう) | Quince blossom (mokko) |
+| family `yamabuki` | 山吹 (やまぶき) | Kerria |
 | family `ran` | 蘭 (らん) | Orchid |
 | family `rindo` | 竜胆 (りんどう) | Gentian |
 | family `warabi` | 蕨 (わらび) | Bracken |
@@ -1424,6 +1427,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hotta-mokko` construction | 黒い円の中に四つの白い抜きを入れ、木瓜を縦長に描きます。上下の裂片は外円の近くまで伸びます。四つの巻いた帯の間には、円い中心を持つ縦長の花を置きます。 | An upright quince with four white cutouts in a black disc. The end lobes reach almost to the outer circle. Between the four curled bands is a tall flower with a round centre. |
 | `hotta-mokko` source, place | 左頁、一段目、右から一列目「堀田木瓜」 | left page, first row, first column from the right: 堀田木瓜 |
 | `hotta-mokko` family | 堀田 (ほった) | Hotta |
+| `ura-yamabuki` name | 裏山吹 (うらやまぶき) | Back-view kerria |
+| `ura-yamabuki` construction | 山吹の花を裏から見た形です。縁は丸い山が十二あり、山と山の間の切れ込みごとに、両側が少しへこんだ小さなとがった萼を重ね、先を縁の少し外に出します。中央に六つの先がある星形の萼を置き、その先から縁の近くまで、白い筋を一本ずつ残します。中央の萼と小さな萼のまわりに細い白い線を残します。 | A kerria flower seen from behind. Its rim is twelve round lobes, and a small pointed sepal with slightly hollow sides lies over each notch between two lobes, its point just outside the rim. In the middle is the calyx, a star of six points, and a crease left white runs from each point most of the way to the rim. A narrow paper line surrounds the calyx and each sepal. |
+| `ura-yamabuki` source, place | 右頁、二段目、右から四列目「うら山吹」 | right page, second row, fourth column from the right: うら山吹 |
 | `ran-no-eda` name | 蘭の枝 (らんのえだ) | Orchid branch |
 | `ran-no-eda` construction | 短い斜めの茎から九枚の蘭の葉を広げます。同じ形の葉をまっすぐ、または円弧に沿って曲げ、すべてに中央の主脈を通します。 | Nine orchid blades spread from a short diagonal stem. One lens is placed straight or bent around a circular axis, with a centered midrib on every blade. |
 | `ran-no-eda` source, place | 右頁、二段目、右から四列目「蘭のえだ」 | right page, second row, fourth column from the right: 蘭のえだ |

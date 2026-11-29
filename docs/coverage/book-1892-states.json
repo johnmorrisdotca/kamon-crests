@@ -3602,7 +3602,10 @@
       "status": "missing"
     },
     "29-R-2-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "ura-yamabuki"
+      ]
     },
     "29-R-3-1": {
       "status": "drawn",
@@ -6189,8 +6192,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 762,
-      "missing": 450,
+      "drawn": 763,
+      "missing": 449,
       "held": 84
     },
     "frames": {
@@ -6340,8 +6343,8 @@
       },
       "29": {
         "cells": 32,
-        "drawn": 21,
-        "missing": 7,
+        "drawn": 22,
+        "missing": 6,
         "held": 4
       },
       "30": {
@@ -6726,8 +6729,8 @@
       },
       "29R": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 6,
+        "drawn": 10,
+        "missing": 5,
         "held": 1
       },
       "29L": {
