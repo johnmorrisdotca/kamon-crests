@@ -68,7 +68,7 @@ export const migiMitsuTomoe = defineCrest({
     ja: "左三つ巴と同じコンパスの円を左右に返したもので、頭が反時計回りに進み、尾がそのあとを時計回りに流れます。",
   },
   build(c) {
-    tomoeBuild(c, R, true);
+    tomoeBuild(c, R * 0.99, true);
   },
 });
 
