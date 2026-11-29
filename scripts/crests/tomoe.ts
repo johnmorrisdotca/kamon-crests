@@ -5,8 +5,8 @@ import type { Circle, Placing, Region, V } from "../construct/compass.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { READ, SHINSEN_MONCHO } from "./books.ts";
 import { rightThreeTomoe, tomoePlateBuild } from "./drawn/tomoe-plate.ts";
-import { defineCrest, fam } from "./util.ts";
 import { ringedThreeTomoe, tomoeRimBuild } from "./drawn/tomoe-rim.ts";
+import { defineCrest, fam } from "./util.ts";
 
 // The three-comma tomoe as the compass lays it out, the outer circle 100 about the centre and one unit a hundredth of its radius.
 // On each of three spokes a third of a turn apart stand two circles that touch the outer circle from inside at the spoke's end:
@@ -40,6 +40,8 @@ const tomoeBuild = (c: Parameters<(typeof hidariMitsuTomoe)["build"]>[0], ro: nu
 
 export const hidariMitsuTomoe = defineCrest({
   id: "hidari-mitsu-tomoe",
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, third row, second column from the right: 右三ッともゑ, reflected left to right", ja: "右頁、三段目、右から二列目「右三ッともゑ」を左右反転" }, read: "2026-11-29", measured: true },
+  measured: "The source is the full-width three-comma cell 11 R3 C2, reflected. In hundredths of its outer radius, the head is about 37 around a point 44 above the centre and the inner tail arc is about 65. The rim contact is about 10 degrees counter-clockwise from upright after reflection. The hand-drawn spans are regularized to equal thirds.",
   name: { en: "Left three-comma tomoe", ja: "左三つ巴" },
   reading: "ひだりみつどもえ",
   romaji: "hidari mitsudomoe",
@@ -48,11 +50,11 @@ export const hidariMitsuTomoe = defineCrest({
   families: [fam("Hachiman shrines", "八幡社", "はちまんしゃ")],
   aliases: ["mitsudomoe", "three tomoe"],
   construction: {
-    en: "On each of three spokes a third of a turn apart stand two circles that touch the outer circle from inside at the spoke's end: the head, 0.45 of the radius, and the swirl, 0.66. A comma is three arcs: the outer circle from the end of the spoke behind to its own, its head, and the swirl of the spoke behind. The white is three horns, each the crescent between a swirl and its head, and each tail thins to a point on the outer circle, which stays whole.",
-    ja: "120度ずつ離れた三本の線の上に、線の端で外円に内側から接する円を二つずつ置きます。頭の円は半径の0.45、渦の円は0.66です。巴一つは三つの弧でできます。後ろの線の端から自分の線の端までの外円、頭の円、そして後ろの線の渦の円です。白い部分は三本の角の形で、それぞれ渦の円と頭の円の間の三日月です。尾は外円の上で細くなって尖り、外円は欠けません。",
+    en: "Reflect the printed three-comma form. Divide the outer circle into thirds, join each round head to it with a tangent shoulder and sweep the tail from the preceding rim point to the head. The three pointed paper channels turn the other way with the commas.",
+    ja: "本の三つ巴を左右に返します。外円を三等分し、丸い頭を、頭に接する肩の弧で外円につなぎます。外円上の一つ前の点から尾の弧を頭まで引きます。先のとがった三本の白いすき間も、巴とともに向きが逆になります。",
   },
   build(c) {
-    tomoeBuild(c, R, false);
+    tomoePlateBuild(c, rightThreeTomoe, true);
   },
 });
 
@@ -78,6 +80,8 @@ export const migiMitsuTomoe = defineCrest({
 
 export const maruNiHidariMitsuTomoe = defineCrest({
   id: "maru-ni-hidari-mitsu-tomoe",
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, second row, second column from the right: 丸に三ッともゑ", ja: "右頁、二段目、右から二列目「丸に三ッともゑ」" }, read: "2026-11-29", measured: true },
+  measured: "The enclosing ring measures about 8 page units wide with 6 units of paper inside it. Relative to the inner motif radius of 100, the rounded head is 36 with its centre 47 above the middle. The rim contact is about 46 degrees from upright. The equal third-turn taper uses a 73-unit circle inside the rim.",
   name: { en: "Left three-comma tomoe in a circle", ja: "丸に左三つ巴" },
   reading: "まるにひだりみつどもえ",
   romaji: "maru ni hidari mitsudomoe",
@@ -86,12 +90,12 @@ export const maruNiHidariMitsuTomoe = defineCrest({
   families: [fam("Hachiman shrines", "八幡社", "はちまんしゃ")],
   aliases: ["mitsudomoe in ring"],
   construction: {
-    en: "The three-comma tomoe laid out in the room inside a ring about a tenth of the diameter thick, a narrow white line between them.",
-    ja: "直径の約10分の1の太さの輪の内側に、細い白線を残して三つ巴を割り付けます。",
+    en: "Turn the three commas at equal thirds inside the ring. Join each round head to the motif rim with a tangent shoulder. The tail follows an inner compass circle, leaving a pointed paper channel round the next head.",
+    ja: "輪の中に巴を三分の一回転ずつ回して置きます。丸い頭と内側の外円を、両方に接する肩の弧で結びます。尾の内側を円弧で引き、次の頭のまわりに先のとがった白いすき間を残します。",
   },
   build(c) {
-    const inner = c.ring("ring-medium");
-    tomoeBuild(c, inner - RING_GAP, false);
+    const inner = c.ring("ring-medium", R, 8);
+    tomoeRimBuild(c, ringedThreeTomoe, true, inner - 6);
   },
 });
 
