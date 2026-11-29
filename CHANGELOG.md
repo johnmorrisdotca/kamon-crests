@@ -10,6 +10,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **杜若花の丸 (`kakitsubata-hana-no-maru`).** An iris bent into a roundel, with leaves along the edge, a flower right of the middle and a hanging bud at the top. Measured from frame 17 of the 1892 crest book.
 - **向かい杜若菱 (`mukai-kakitsubata-bishi`).** Two irises face each other inside a lozenge of one thin line, the upper one the lower one turned over: each has a row of seven round-topped fingers, a heart-shaped petal with a small pointed petal in its notch, a pointed side petal each way holding a teardrop, and leaves that curve along the left edge and point straight out on the right. Measured from frame 17 of the 1892 crest book.
 - **環木瓜 (`kan-mokko`).** A four-petalled flower inside four broad curled bands, long ones above and below and deeper ones at the sides. Measured from frame 44 of the 1892 crest book.
 - **三つ割り木瓜 (`mitsuwari-mokko`).** Three quinces with their hearts on one circle, each cut in half by it: half a flower, its curled band, one broad inward lobe and the inner halves of two side lobes. Measured from frame 44 of the 1892 crest book.
