@@ -6,6 +6,7 @@ import type { Piece, Placing, Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { PAPER } from "../library/part.ts";
 import { leafLens } from "../library/leaf-lens.ts";
+import { fillPart, layerParts } from "../library/layers.ts";
 
 function roundedRun(points: V[], middle: V, bend = 1.45): Piece[] {
   return points.slice(1).map((point, i) => {
@@ -272,4 +273,30 @@ export function itowaNiMitsuKenChaNoMiBuild(c: Builder): void {
     });
   }
   paint(c, [disc(hub, hubRadius)], { k: 1 });
+}
+
+/** Five stalked fruits alternate with veined leaves around a round centre. */
+export function itsutsuChaNoMiBuild(c: Builder): void {
+  c.precision(3);
+  c.guideCircle(C0, R);
+  c.guideSpokes(5);
+
+  const stem = thickSeg([0, 14.4], [0, 40], 8.2);
+  const root = 17.4;
+  const tip = 95;
+  const middle = (root + tip) / 2;
+  const turns = [0, 72, 144, 216, 288];
+  c.group(() => {
+    for (const turn of turns) paint(c, [stem], { k: 1, turn });
+    layerParts(c, () => {
+      for (const turn of turns) head(c, { k: .50, turn, at: polar(turn, 48.5) });
+      for (const turn of turns) {
+        const between = turn + 36;
+        leafLens.build(c, polar(between, middle), between, tip - root, {
+          motif: "tea-fruit", width: .32, keyline: PAPER,
+        });
+      }
+    });
+  });
+  paint(c, [disc([0, 0], 15.8)], { k: 1 });
 }
