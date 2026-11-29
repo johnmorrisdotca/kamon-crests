@@ -918,6 +918,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 
 丸に三本杉 (`maru-ni-sanbon-sugi`) was measured from frame 45 of the 1892 crest book (left page, fourth row, first column from the right).
 
+向かい杜若菱 (`mukai-kakitsubata-bishi`) was measured from frame 17 of the 1892 crest book (left page, first row, first column from the right).
+
 ## Not copyright: two notes on the crests themselves
 
 These are stated as facts, not as legal advice, and the licence of this package cannot grant a right that a law withholds.
