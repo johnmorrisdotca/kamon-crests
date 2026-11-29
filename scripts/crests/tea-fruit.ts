@@ -107,6 +107,24 @@ export const mitsuYaseChaNoMi = defineCrest({
   build: drawn.mitsuYaseTeaFruitBuild,
 });
 
+export const mitsuYoseChaNoMi = defineCrest({
+  id: "mitsu-yose-cha-no-mi",
+  name: { en: "Three tea fruits drawn together", ja: "三つ寄せ茶の実" },
+  reading: "みつよせちゃのみ",
+  romaji: "mitsu yose cha no mi",
+  frame: "none",
+  motifs: [{ motif: "tea-fruit", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッよせ茶のみ"],
+  construction: {
+    en: "Three tea fruits gather around a round hub on short stalks. A pair of pointed leaves fills each space between the fruit heads, with a white vein in each leaf.",
+    ja: "丸い中心に短い茎を三本集め、先に茶の実を置きます。実と実の間には、とがった葉を二枚ずつ添え、葉脈を白く抜きます。",
+  },
+  measured: "The labelled cell gives the compact hub, short stalks and three pairs of long leaves. The leaves are equalised within each pair and repeated in exact thirds.",
+  source: { ...SHINSEN_MONCHO, frame: 12, place: { en: "left page, fourth row, third column from the right: 三ッよせ茶のみ", ja: "左頁、四段目、右から三列目「三ッよせ茶のみ」" }, read: "2026-11-28", measured: true },
+  build: drawn.mitsuYoseChaNoMiBuild,
+});
+
 export const futowaNiKatamomiChaNoMi = defineCrest({
   id: "futowa-ni-katamomi-cha-no-mi",
   name: { en: "Katamomi tea fruit in a thick ring", ja: "太輪に片もみ茶の実" },
