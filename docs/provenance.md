@@ -8983,11 +8983,15 @@ Measured: None of its own: it is the left two-comma tomoe's circles (head 0.48 a
 
 ## Left three-comma tomoe · 左三つ巴 (`hidari-mitsu-tomoe`)
 
-On each of three spokes a third of a turn apart stand two circles that touch the outer circle from inside at the spoke's end: the head, 0.45 of the radius, and the swirl, 0.66. A comma is three arcs: the outer circle from the end of the spoke behind to its own, its head, and the swirl of the spoke behind. The white is three horns, each the crescent between a swirl and its head, and each tail thins to a point on the outer circle, which stays whole.
+Reflect the printed three-comma form. Divide the outer circle into thirds, join each round head to it with a tangent shoulder and sweep the tail from the preceding rim point to the head. The three pointed paper channels turn the other way with the commas.
 
-120度ずつ離れた三本の線の上に、線の端で外円に内側から接する円を二つずつ置きます。頭の円は半径の0.45、渦の円は0.66です。巴一つは三つの弧でできます。後ろの線の端から自分の線の端までの外円、頭の円、そして後ろの線の渦の円です。白い部分は三本の角の形で、それぞれ渦の円と頭の円の間の三日月です。尾は外円の上で細くなって尖り、外円は欠けません。
+本の三つ巴を左右に返します。外円を三等分し、丸い頭を、頭に接する肩の弧で外円につなぎます。外円上の一つ前の点から尾の弧を頭まで引きます。先のとがった三本の白いすき間も、巴とともに向きが逆になります。
 
-6 guides, 3 shapes, 14 steps.
+Measured: The source is the full-width three-comma cell 11 R3 C2, reflected. In hundredths of its outer radius, the head is about 37 around a point 44 above the centre and the inner tail arc is about 65. The rim contact is about 10 degrees counter-clockwise from upright after reflection. The hand-drawn spans are regularized to equal thirds.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, third row, second column from the right: 右三ッともゑ, reflected left to right (右頁、三段目、右から二列目「右三ッともゑ」を左右反転); public domain (保護期間満了); read 2026-11-29.
+
+7 guides, 3 shapes, 16 steps.
 
 ## Right three-comma tomoe · 右三つ巴 (`migi-mitsu-tomoe`)
 
