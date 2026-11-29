@@ -4,7 +4,7 @@ import { chidoriBuild } from "./drawn/chidori.ts";
 import { kariganeBuild, mukaiKariganeBuild } from "./drawn/karigane.ts";
 import { suzumeBuild } from "./drawn/suzume.ts";
 import { tsuruBuild } from "./drawn/tsuru.ts";
-import { READ, SHINSEN_MONCHO } from "./books.ts";
+import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
 export const karigane = defineCrest({
@@ -67,8 +67,18 @@ export const chidori = defineCrest({
 
 export const tsuruNoMaru = defineCrest({
   id: "tsuru-no-maru",
-  measured: "The 鶴の丸 of the 1892 crest book (frame 21, left page, row 3, column 4 from the right), read on a grid as parts of the outer radius: a crane from the front whose wings rise from the body in curved feathers that follow the rim, the outermost of each wing crossing over the other about 0.78 up; a head that looks left, its top 0.63 up, its eye 0.08 left and 0.50 up and its beak pointing down to 0.40 left and 0.24 up; a breast of scales; and a tail and feet at the foot. The book draws it by hand, in outline, and not quite alike on the two sides. A modern drawing on Wikimedia Commons (Japanese crest Tsuru no Maru.svg) was measured for comparison only, for how the crest reads: a round window of radius 0.51 about a point 0.40 above the centre; the eye 0.05 left and 0.67 up and the beak's point 0.40 left and 0.42 up; the white lines between a wing's long feathers 0.61, 0.73 and 0.86 out from the axis at 0.30 up, and lines across the lower feathers that run in from the rim nearly level. The drawing follows the two where they agree, and the modern drawing where they differ: the head stands higher and the beak nearly level, and the tips cross just over the window. It makes the two wings mirror images, sets the scales in even rows, and leaves out the feet.",
-  source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "left page, third row, fourth column counted from the right: 鶴の丸 (measured, and drawn with compass and ruler)", ja: "左頁、三段目、右から四列目「鶴の丸」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ, measured: true },
+  measured: "Measured in the labelled 1892 鶴の丸 cell at 21 L3 C4. The outer circle has a radius of 161 pixels around the centre (174, 176) in the registered crop. The low head looks to the left, with the beak inclined downward. The two wings follow different rows around the head and breast. The stepped breast scales, broad tail and short toes follow their positions in the print.",
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 21,
+    place: { en: "left page, third row, fourth column from the right: 鶴の丸", ja: "左頁、三段目、右から四列目「鶴の丸」" },
+    read: "2026-11-29",
+    measured: true,
+  },
+  note: {
+    en: "Redrawn from the labelled 鶴の丸 in the 1892 crest book, frame 21, left page, third row, fourth column from the right.",
+    ja: "一八九二年の『伊呂波分新撰紋帳』の第二十一コマ、左頁三段目、右から四列目の「鶴の丸」をもとに描き直しました。",
+  },
   name: { en: "Crane in a circle", ja: "鶴の丸" },
   reading: "つるのまる",
   romaji: "tsuru no maru",
@@ -77,12 +87,11 @@ export const tsuruNoMaru = defineCrest({
   families: [],
   aliases: ["crane", "crane circle", "tsurumaru", "鶴丸", "つるまる"],
   construction: {
-    en: "A crane seen from the front, its wings raised round a round window so that their tips cross over the top of it. In the window the head looks to the left: a circle with a ringed eye and three white slivers at its back for its crest of feathers, a beak of two ruled edges with the white line of the mouth between them, and a neck that is the band between two circles about one point, the inner one touching the head, with a white line down its front into the breast. The white lines between a wing's long feathers are four arcs about one point on the other side of the axis, so that the feathers follow the rim, and one feather of each wing crosses over the window to the other side. Six lines across the lower feathers are arcs about a point high on the other side, and one across the upper feathers an arc about a point low on the other side. The breast is six rows of round scales about the window's centre, each row over the next, with a white tick on each scale, and the tail is a lens at the foot with a white line down it. The right half is built in full, then the head and the neck, and the left half where it stands.",
-    ja: "正面から見た鶴です。翼を上げて丸い窓を囲み、翼の先は窓の上で交差します。窓の中の頭は左を向きます。頭は円で、目は輪と点、後ろの冠羽は白い細い切れ込み三本です。くちばしは定規で引いた二本の辺で、間に口の白い線が一本あります。首は、同じ中心の二つの円の間の帯で、内側の円は頭に接します。首の前には、胸まで白い線が一本伸びます。片方の翼の長い羽の間の白い線は、中心線の反対側の一点を中心とする四本の弧で、羽は外の円に沿います。それぞれの翼から羽が一枚ずつ、窓の上を越えて反対側へ渡ります。下の羽を横切る六本の線は、反対側の高い一点を中心とする弧で、上の羽を横切る一本の線は、反対側の低い一点を中心とする弧です。胸は、窓の中心のまわりに並ぶ丸いうろこ六列で、上の列が下の列に重なり、うろこにはそれぞれ白い切れ込みが一つあります。尾は下の端のレンズ形で、中に白い線が一本あります。右半分を作図してから、頭と首を作図し、左半分はその場で作図します。",
+    en: "The two wings arc around the circle and cross above the opening. The crane turns its head to the left, with a ringed eye and a downward-pointing beak. Bowed feather divisions meet the wing roots, and shallow rows of scales descend to the tail and feet.",
+    ja: "左右の翼を円に沿わせ、頭のまわりの空きの上で交差させます。鶴は左を向き、輪のある目と斜め下を向いたくちばしを置きます。弧で翼の羽を分け、胸の羽を浅い列に重ねて、尾と足につなぎます。",
   },
-  build(c) {
-    tsuruBuild(c, "crane", R);
-  },
+  placementBuild: { module: new URL("./drawn/tsuru.ts", import.meta.url), export: "tsuruBuild" },
+  build: tsuruBuild,
 });
 
 export const fukuraSuzume = defineCrest({

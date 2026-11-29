@@ -1,201 +1,181 @@
-// The crane in a circle, 鶴の丸, struck and ruled in its own frame: the centre at (0, 0), x to the right, y up, the layout circle
-// at 100. Its proportions were measured from the 1892 crest book (伊呂波分新撰紋帳, frame 21, 鶴の丸); every centre is a grid
-// point and every compass width a whole number.
 import type { Builder } from "../../construct/builder.ts";
-import { C0 } from "../../construct/geo.ts";
-import { carveWhere, disc, mirrored, seg, toPath, vdist } from "../../construct/compass.ts";
-import type { Circle, Piece, Placing, V } from "../../construct/compass.ts";
-import { longLast } from "./leafy.ts";
+import {
+  DEG, arcA, bowedArc, carve, disc, onCircle, pieceEnd, pieceStart, thickArc, thickSeg, toPath, vadd, vmul, vsub,
+} from "../../construct/compass.ts";
+import type { Piece, Region, V } from "../../construct/compass.ts";
+import { R } from "../../construct/geo.ts";
+import { PAPER } from "../library/part.ts";
 
-/** A white line: between two feathers, round a scale, and round the window. */
-const LINE = 3;
-const RIM = 100;
-/** The round window the wings leave about the head: the bird is drawn inside the inner circle, the feathers outside the outer. */
-const WINDOW: V = [0, 40];
-const WINDOW_IN = 46;
-const WINDOW_OUT = WINDOW_IN + LINE;
-/** The right wing's long feathers: the white lines between them are arcs about one point left of the axis, so they follow the rim and rise round the window. */
-const LONG: V = [-40, 10];
-const LONG_R = [92, 104, 116, 128];
-/** The lines across the right wing's feathers: arcs about one point high on the left. */
-const ACROSS: V = [20, 120];
-const ACROSS_R = [140, 151, 162, 173, 184, 195];
-/** The line across the right wing's upper feathers, from the second long line down to the rim: an arc about a point low on the left. */
-const UPPER: V = [-34, -73];
-const UPPER_R = 160;
-/** Above this level the wings' tips cross the axis, each over the other's. */
-const CROSS = 80;
-/** The breast: rows of round scales about the window's centre, each row over the next; a row is how far its scales are from the centre, the angle of its outermost scale from straight down, and the angle between two. */
-const SCALE = 10;
-const ROWS: { out: number; from: number; step: number }[] = [
-  { out: 57, from: 56, step: 16 },
-  { out: 68, from: 40.5, step: 13.5 },
-  { out: 79, from: 40.6, step: 11.6 },
-  { out: 90, from: 30.6, step: 10.2 },
-  { out: 101, from: 22.75, step: 9.1 },
-  { out: 112, from: 16.4, step: 8.2 },
-];
-/** The tail: the lens between two circles that cross on the axis at the foot of the rim, with a white line down the middle. */
-const TAIL: V = [40, -70];
-const TAIL_R = 50;
-/** The head looks to the left: a circle with a ringed eye. */
-const HEAD: Circle = { c: [4, 58], r: 20 };
-const EYE: Circle = { c: [-5, 66], r: 5 };
-const PUPIL = 2.5;
-/** The crest of feathers at the back of the head: three white slivers, each the lens between two circles of one width. */
-const CREST_R = 11;
-const CREST: [V, V][] = [
-  [[13, 72], [8, 52]],
-  [[9, 79], [13, 59]],
-  [[3, 84], [14, 67]],
-];
-/** The neck: the band between two circles about one point, the inner one touching the head. */
-const NECK: V = [48, 25];
-const NECK_R: [number, number] = [35, 47];
-/** The breast's upper edge in the window, and the white line down the front of the neck. */
-const BREAST: Circle = { c: [54, -93], r: 136 };
-const THROAT: Circle = { c: [-80, 60], r: 90 };
-/** The beak: two ruled edges that meet in its point, and the white line of the mouth between them. */
-const BEAK: V = [-40, 43];
-const BEAK_TOP: V = [-12, 60];
-const BEAK_FOOT: V = [-6, 50];
-const MOUTH: V = [-9, 55];
-const MOUTH_LINE = 1.5;
+// 鶴の丸, 1892 伊呂波分新撰紋帳 21 L3 C4. Coordinates are from the
+// 350-pixel cell crop, whose circular wing rim measures 161 pixels in radius.
+const centre: V = [174, 176];
+const rim = 161;
+const at = ([x, y]: V): V => [(x - centre[0]) / rim, (centre[1] - y) / rim];
+type Bow = readonly [x: number, y: number, bow: number];
+type Cut = readonly [from: V, to: V, bow: number];
 
-/** The grid point nearest the point `r` from `c` at `angle` degrees from straight down, positive to the right. */
-const below = (c: V, r: number, angle: number): V => [Math.round(c[0] + r * Math.sin((angle * Math.PI) / 180)), Math.round(c[1] - r * Math.cos((angle * Math.PI) / 180))];
-const scales: Circle[][] = ROWS.map((row) => {
-  const out: Circle[] = [];
-  for (let a = -row.from; a <= row.from + 1e-9; a += row.step) out.push({ c: below(WINDOW, row.out, a), r: SCALE });
+function paperLine(piece: Piece, width: number): Region {
+  if (piece.t === "L") return thickSeg(piece.a, piece.b, width);
+  const { c, r, a0, a1 } = piece;
+  const half = width / 2;
+  const swing = Math.sign(a1 - a0) * Math.PI;
 
-  return out;
-});
-/** The tick on each scale: a white sliver pointing away from the window's centre, the lens between two circles of one width on grid points either side of it. */
-const TICK_R = 9;
-const tickOf = (scale: Circle): [V, V] => {
-  const d = vdist(WINDOW, scale.c);
-  const u: V = [(scale.c[0] - WINDOW[0]) / d, (scale.c[1] - WINDOW[1]) / d];
-  const m: V = [scale.c[0] + 6 * u[0], scale.c[1] + 6 * u[1]];
-  let best: { pair: [V, V]; err: number } | undefined;
-  for (let i = -1; i <= 1; i += 1)
-    for (let j = -1; j <= 1; j += 1)
-      for (let k = -1; k <= 1; k += 1)
-        for (let l = -1; l <= 1; l += 1) {
-          const a: V = [Math.round(m[0] - 7.8 * u[1]) + i, Math.round(m[1] + 7.8 * u[0]) + j];
-          const b: V = [Math.round(m[0] + 7.8 * u[1]) + k, Math.round(m[1] - 7.8 * u[0]) + l];
-          const gap = vdist(a, b);
-          const mid: V = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
-          const along = Math.abs(((b[0] - a[0]) * u[0] + (b[1] - a[1]) * u[1]) / gap);
-          const err = Math.abs(2 * TICK_R - gap - 3.2) * 4 + vdist(mid, m) + along * 6;
-          if (best === undefined || err < best.err) best = { pair: [a, b], err };
-        }
-
-  return best!.pair;
-};
-const ticks: [V, V][][] = scales.map((row) => row.map(tickOf));
-const within = (circles: Circle[], p: V, grow = 0): boolean => circles.some((circ) => vdist(circ.c, p) < circ.r + grow);
-const flip = (p: V): V => [-p[0], p[1]];
-/** Which side of the line through `a` and `b` a point is on. */
-const side = (a: V, b: V, p: V): number => (b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0]);
-/** The ruled line through two points, long enough to cross the page. */
-const ruled = (a: V, b: V): Piece => {
-  const d = vdist(a, b);
-  const u: V = [(b[0] - a[0]) / d, (b[1] - a[1]) / d];
-
-  return seg([a[0] - u[0] * 400, a[1] - u[1] * 400], [a[0] + u[0] * 400, a[1] + u[1] * 400]);
-};
-const band = (c: V, r: number, w: number): Piece[] => [...disc(c, r - w / 2), ...disc(c, r + w / 2)];
-const onLine = (c: V, radii: number[], p: V): boolean => radii.some((r) => Math.abs(vdist(c, p) - r) < LINE / 2);
-/** Whether a point lies on a white line of the right wing: those of its long feathers, which cross over the axis above `CROSS`, and those across them below the window's centre. */
-const rightLine = (p: V): boolean => ((p[0] > 0 || p[1] > CROSS) && onLine(LONG, LONG_R, p)) || (p[0] > 0 && ((p[1] < WINDOW[1] && onLine(ACROSS, ACROSS_R, p)) || (vdist(LONG, p) > LONG_R[1] && onLine(UPPER, [UPPER_R], p))));
-
-/**
- * Whether a point of the two wings, the breast's scales and the tail is ink: the crest is mirror-symmetric in all of them, so the
- * right half is built and the left half is its mirror image.
- */
-const plumage = (p: V): boolean => {
-  if (vdist([0, 0], p) > RIM || vdist(WINDOW, p) < WINDOW_OUT) return false;
-  for (const [i, row] of scales.entries())
-    if (within(row, p, LINE)) {
-      if (!within(row, p)) return false;
-      const at = row.findIndex((circ) => vdist(circ.c, p) < circ.r);
-
-      return !(vdist(ticks[i][at][0], p) < TICK_R && vdist(ticks[i][at][1], p) < TICK_R);
-    }
-  const tail = (grow: number): boolean => vdist(TAIL, p) < TAIL_R + grow && vdist(flip(TAIL), p) < TAIL_R + grow;
-  if (tail(LINE)) return tail(0) && Math.abs(p[0]) > LINE / 2;
-
-  return !rightLine(p) && !rightLine(flip(p));
-};
-
-/** Whether a point of the head, the neck, the beak and the breast in the window is ink. */
-const bird = (p: V): boolean => {
-  if (vdist(WINDOW, p) > WINDOW_IN) return false;
-  // Below the beak the head is cut back to the front of the neck: the throat.
-  const head = vdist(HEAD.c, p) < HEAD.r && (vdist(NECK, p) < NECK_R[1] || side(BEAK, BEAK_FOOT, p) > 0);
-  const beak = p[0] < 0 && p[0] > BEAK[0] && side(BEAK, BEAK_TOP, p) < 0 && side(BEAK, BEAK_FOOT, p) > 0;
-  const n = vdist(NECK, p);
-  const body = n > NECK_R[0] && side(HEAD.c, NECK, p) < 0 && (n < NECK_R[1] || vdist(BREAST.c, p) < BREAST.r);
-  if (!head && !beak && !body) return false;
-  if (vdist(EYE.c, p) < EYE.r) return vdist(EYE.c, p) < PUPIL;
-  if (head && CREST.some(([a, b]) => vdist(a, p) < CREST_R && vdist(b, p) < CREST_R)) return false;
-  if (!head && beak) return Math.abs(side(BEAK, MOUTH, p)) / vdist(BEAK, MOUTH) > MOUTH_LINE / 2;
-  if (!head && Math.abs(vdist(THROAT.c, p) - THROAT.r) < LINE / 2) return false;
-
-  return true;
-};
-
-/**
- * The crane in a circle, 鶴の丸: a crane seen from the front with its wings raised round a round window, their tips crossing over
- * the top of it. In the window the head looks to the left, with a ringed eye and a long beak, and the neck comes down into the
- * breast. Each wing is long feathers that follow the rim, the white lines between them arcs about one point, and lines across
- * them about another; the breast is rows of round scales, and the tail a lens at the foot. The right half is built in full, then
- * the head and the neck, and the left half where it stands.
- */
-export const tsuruBuild = (c: Builder, part: string, reach: number): void => {
-  const placing: Placing = { k: reach / 100 };
-  const near = scales.flat().filter((circ) => circ.c[0] > -SCALE - LINE - 1);
-  const nearTicks = ticks.flat().filter((_, i) => scales.flat()[i].c[0] > -SCALE - LINE - 1);
-  const halfOutlines: Piece[] = [
-    ...disc([0, 0], RIM),
-    ...disc(WINDOW, WINDOW_OUT),
-    seg([-1, -200], [-1, 200]),
-    seg([0, -200], [0, 200]),
-    ...[LINE / 2, -LINE / 2].map((x) => seg([x, -200], [x, 200])),
-    ...near.flatMap((circ) => [...disc(circ.c, circ.r), ...disc(circ.c, circ.r + LINE)]),
-    ...nearTicks.flat().flatMap((at) => disc(at, TICK_R)),
-    ...[TAIL, flip(TAIL)].flatMap((t) => [...disc(t, TAIL_R), ...disc(t, TAIL_R + LINE)]),
-    ...LONG_R.flatMap((r) => [...band(LONG, r, LINE), ...band(flip(LONG), r, LINE)]),
-    ...ACROSS_R.flatMap((r) => band(ACROSS, r, LINE)),
-    ...band(UPPER, UPPER_R, LINE),
-    seg([-200, CROSS], [200, CROSS]),
-    seg([-200, WINDOW[1]], [200, WINDOW[1]]),
+  return [
+    arcA(c, r + half, a0, a1),
+    arcA(pieceEnd(piece), half, a1, a1 + swing),
+    arcA(c, r - half, a1, a0),
+    arcA(pieceStart(piece), half, a0 + Math.PI, a0 + Math.PI + swing),
   ];
-  const birdOutlines: Piece[] = [
-    ...disc(WINDOW, WINDOW_IN),
-    ...disc(HEAD.c, HEAD.r),
-    ...disc(EYE.c, EYE.r),
-    ...disc(EYE.c, PUPIL),
-    ...CREST.flat().flatMap((at) => disc(at, CREST_R)),
-    ...NECK_R.flatMap((r) => disc(NECK, r)),
-    ...disc(BREAST.c, BREAST.r),
-    ...band(THROAT.c, THROAT.r, LINE),
-    ruled(HEAD.c, NECK),
-    ruled(BEAK, BEAK_TOP),
-    ruled(BEAK, BEAK_FOOT),
-    seg([BEAK[0], -200], [BEAK[0], 200]),
-    seg([0, -200], [0, 200]),
-    ...[MOUTH_LINE / 2, -MOUTH_LINE / 2].map((o) => {
-      const d = vdist(BEAK, MOUTH);
-      const n: V = [(-(MOUTH[1] - BEAK[1]) / d) * o, ((MOUTH[0] - BEAK[0]) / d) * o];
+}
 
-      return ruled([BEAK[0] + n[0], BEAK[1] + n[1]], [MOUTH[0] + n[0], MOUTH[1] + n[1]]);
-    }),
+function cutLines(cuts: readonly Cut[], width: number): Region[] {
+  return cuts.map(([start, end, bow]) => paperLine(bowedArc(at(start), at(end), bow / rim), width));
+}
+
+// The shaft of the left-facing head overlaps the opening at the breast.
+const opening = rail([
+  [172, 43, 7], [217, 56, 7], [243, 94, 4], [246, 143, 3],
+  [231, 177, -5], [212, 190, -2], [178, 198, 4], [135, 190, 7],
+  [101, 146, 3], [107, 108, 3],
+  [122, 77, 3], [149, 53, 2], [172, 43, 0],
+]);
+
+// The two tip folds cross above the head. Below them, the upper and lower
+// feather seams meet wing-root rails at the measured stations.
+const crownCuts: readonly Cut[] = [
+  [[113, 74], [184, 16], 5], [[136, 56], [217, 57], 12],
+  [[148, 54], [197, 32], 4], [[143, 16], [99, 129], 11],
+  [[111, 22], [85, 141], 13], [[74, 35], [77, 151], 16],
+  [[216, 17], [241, 141], 13],
+];
+
+function rail(marks: readonly Bow[]): Piece[] {
+  return marks.slice(0, -1).map(([x, y, bow], i) => {
+    const [nx, ny] = marks[i + 1];
+    return bowedArc(at([x, y]), at([nx, ny]), bow / rim);
+  });
+}
+
+const leftWing = rail([[73, 153, 5], [74, 210, 7], [99, 266, 4], [133, 302, 0]]);
+const rightWing = rail([[253, 126, 6], [282, 148, 6], [268, 205, 5], [247, 255, 6], [218, 301, 0]]);
+type Station = readonly [piece: number, at: number];
+type Feather = readonly [outer: V, root: Station, bow: number];
+const leftFeathers: readonly Feather[] = [
+  [[43, 55], [0, .14], 14], [[24, 98], [0, .37], -10], [[15, 127], [0, .62], -11],
+  [[7, 161], [0, .9], -12], [[9, 199], [1, .37], -10], [[14, 229], [1, .58], -11],
+  [[30, 260], [1, .92], -9], [[45, 283], [2, .46], -8], [[69, 304], [2, .82], -6],
+];
+const rightFeathers: readonly Feather[] = [
+  [[241, 26], [0, .13], 12], [[264, 38], [0, .58], 12], [[289, 57], [1, .18], 13],
+  [[313, 80], [1, .36], 11], [[329, 108], [1, .71], 9], [[342, 137], [2, .04], 9],
+  [[346, 167], [2, .28], 8], [[347, 200], [2, .63], 8], [[336, 231], [2, .96], 6],
+  [[323, 258], [3, .37], 6], [[304, 281], [3, .63], 4], [[278, 307], [3, .86], 3.5],
+];
+
+function station(run: Piece[], [i, fraction]: Station): V {
+  const piece = run[i];
+  return piece.t === "A"
+    ? onCircle(piece.c, piece.r, piece.a0 + fraction * (piece.a1 - piece.a0))
+    : vadd(piece.a, vmul(vsub(piece.b, piece.a), fraction));
+}
+
+function railPaper(run: Piece[], width: number): Region[] {
+  return run.map((piece, i) => {
+    if (piece.t === "L") return paperLine(piece, width);
+    const { c, r, a0, a1 } = piece;
+    const overlap = Math.sign(a1 - a0) * width / (2 * r);
+    // End caps overlap at the marks so paper does not pinch at a change of bow.
+    const start = i === 0 ? a0 : a0 - overlap;
+    const end = i === run.length - 1 ? a1 : a1 + overlap;
+    return paperLine(arcA(c, r, start, end), width);
+  });
+}
+
+function joiningCut(from: V, to: V, bow: number, width: number, bothEnds: boolean): Region {
+  const arc = bowedArc(from, to, bow / rim);
+  if (arc.t !== "A") throw new Error("A joined feather cut needs a compass arc");
+  // The square ends sit inside the adjoining paper, clear of its boundary.
+  const overlap = Math.sign(arc.a1 - arc.a0) * width / (3 * arc.r);
+  const start = bothEnds ? arc.a0 - overlap : arc.a0;
+  return thickArc(arc.c, arc.r, width, start, arc.a1 + overlap);
+}
+
+function wingSeams(run: Piece[], feathers: readonly Feather[], width: number): Region[] {
+  return [
+    ...railPaper(run, width),
+    ...feathers.map(([outer, root, bow]) => joiningCut(at(outer), station(run, root), bow, width, false)),
   ];
-  const right = longLast(carveWhere(halfOutlines, (p) => p[0] > -1 && plumage(p)));
+}
 
-  c.guideCircle(C0, reach);
-  c.fill(part, toPath(right, placing));
-  c.fill(part, toPath(longLast(carveWhere(birdOutlines, bird)), placing));
-  c.fill(part, toPath(right.map((loop) => loop.map(mirrored)), placing));
-};
+const crown = arcA(at([173, 108]), 41 / rim, 177 * DEG, -23 * DEG);
+const head: Region = [
+  bowedArc(at([105, 134]), pieceStart(crown), 2.5 / rim),
+  crown,
+  bowedArc(pieceEnd(crown), at([207, 155]), -4 / rim),
+  bowedArc(at([207, 155]), at([225, 172]), 3 / rim),
+  bowedArc(at([225, 172]), at([184, 196]), 6 / rim),
+  bowedArc(at([184, 196]), at([132, 191]), 4 / rim),
+  bowedArc(at([132, 191]), at([119, 176]), 3 / rim),
+  bowedArc(at([119, 176]), at([160, 148]), 6 / rim),
+  bowedArc(at([160, 148]), at([171, 131]), -3 / rim),
+  bowedArc(at([171, 131]), at([105, 134]), -9 / rim),
+];
+const faceCuts: readonly Cut[] = [
+  [[104, 134], [149, 113], 1.7], [[181, 95], [192, 130], 6],
+  [[192, 130], [175, 176], 4.5], [[138, 186], [168, 193], -3],
+  [[190, 95], [201, 103], 2], [[192, 104], [204, 111], 2],
+  [[193, 112], [204, 120], 2],
+];
+const eye = at([162, 90]);
+
+// The shallow rows and the short offset turns between them form the scales.
+const breastRows = [
+  rail([[111, 172, 5], [139, 194, -5], [177, 201, -5], [226, 190, 0]]),
+  rail([[86, 187, 8], [131, 207, -6], [181, 218, -5], [239, 208, 0]]),
+  rail([[90, 221, 7], [133, 232, -5], [183, 243, -5], [242, 236, 0]]),
+  rail([[108, 246, 6], [156, 255, -3], [191, 266, -5], [237, 258, 0]]),
+  rail([[146, 270, 5], [192, 280, -5], [228, 274, 0]]),
+];
+
+type ScaleTurn = readonly [upper: Station, lower: Station, bow: number];
+const scaleTurns: readonly (readonly ScaleTurn[])[] = [
+  [[[1, .22], [1, .38], 3], [[1, .83], [1, .94], 4], [[2, .49], [2, .38], 3], [[2, .9], [2, .72], 2.5]],
+  [[[1, .21], [1, .24], 3], [[1, .66], [1, .65], -3], [[2, .26], [2, .19], 3], [[2, .65], [2, .56], 3.5]],
+  [[[1, .38], [1, .05], 3], [[1, .88], [1, .61], -2.5], [[2, .22], [2, .05], 3], [[2, .63], [2, .49], 4]],
+  [[[2, .29], [1, .24], 2], [[2, .69], [1, .83], 2]],
+];
+
+function breastSeams(width: number): Region[] {
+  return [
+    ...breastRows.flatMap((row) => railPaper(row, width)),
+    ...scaleTurns.flatMap((row, i) => row.map(([upper, lower, bow]) =>
+      joiningCut(station(breastRows[i], upper), station(breastRows[i + 1], lower), bow, width, true))),
+  ];
+}
+
+const tailCuts: readonly Cut[] = [
+  [[106, 287], [181, 281], 7], [[116, 298], [186, 296], 6],
+  [[208, 274], [228, 296], 6], [[155, 315], [178, 334], 3],
+  [[193, 310], [177, 334], -3], [[126, 297], [115, 321], 4],
+  [[137, 303], [126, 329], 4], [[218, 299], [232, 316], -3],
+  [[228, 293], [244, 306], -3], [[228, 297], [178, 334], 8],
+  [[105, 288], [149, 313], -7],
+];
+
+/** The crane from the labelled 1892 cell, sized by the outer wing radius. */
+export function tsuruBuild(c: Builder): void {
+  const motif = "crane";
+  const width = PAPER / R;
+  const placing = { k: R };
+  c.precision(3);
+  c.group(() => {
+    const paper = [
+      opening, ...cutLines(crownCuts, width),
+      ...wingSeams(leftWing, leftFeathers, width), ...wingSeams(rightWing, rightFeathers, width),
+      ...breastSeams(width), ...cutLines(tailCuts, width),
+    ];
+    c.fill(motif, toPath(carve([disc([0, 0], 1)], paper), placing));
+    const face = carve([head], [disc(eye, 7.1 / rim), ...cutLines(faceCuts, width)]);
+    c.fill(motif, toPath([...face, disc(eye, 2.7 / rim)], placing));
+  });
+}
