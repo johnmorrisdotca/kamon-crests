@@ -658,8 +658,8 @@
 | 64 | `maru-ni-yahazu` | 丸に矢筈 | Arrow nock in a circle | ya | frame | ring-medium | arrow-nock ×1 | 366 |
 | 519 | `maru-ni-ippon-ya` | 丸に一本矢 | One arrow in a circle | ya | arrangement | ring-medium | arrow ×1 | 1059 |
 | 521 | `maru-ni-chigai-yahazu` | 丸に違い矢筈 | Crossed arrow nocks in a circle | ya | arrangement | ring-medium | arrow-nock ×2 | 526 |
-| 65 | `narabi-ya` | 並び矢 | Arrows side by side | ya | arrangement | none | arrow ×2 | 1944 |
-| 66 | `maru-ni-narabi-ya` | 丸に並び矢 | Arrows side by side in a circle | ya | frame | ring-medium | arrow ×2 | 2043 |
+| 65 | `narabi-ya` | 並び矢 | Arrows side by side | ya | arrangement | none | arrow ×2 | 1699 |
+| 66 | `maru-ni-narabi-ya` | 丸に並び矢 | Arrows side by side in a circle | ya | frame | ring-medium | arrow ×2 | 1794 |
 | 520 | `itowa-ni-mitsu-ya` | 糸輪に三つ矢 | Three arrows in a thread ring | ya | arrangement | ring-thread | arrow ×3 | 2852 |
 | 524 | `maru-ni-mitsu-chigai-ya` | 丸に三つ違い矢 | Three crossed arrows in a circle | ya | arrangement | ring-medium | arrow ×3 | 3100 |
 | 712 | `sanbon-narabi-ya` | 三本並び矢 | Three arrows side by side | ya | arrangement | none | arrow ×3 | 2453 |

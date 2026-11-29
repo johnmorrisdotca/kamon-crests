@@ -91,20 +91,40 @@ const fletched = (f: Fletch): { black: Region[]; white: Region[] } => {
   return { black: [vane(f, 1), vane(f, -1), shaftOf(f)], white };
 };
 
-/**
- * Two arrows side by side, 並び矢. Measured from a public picture of the crest in units of half the shaft's length: the shafts
- * stand 45.65 either side of the middle and are 7.7 wide, a white of 1.5 each side; a vane is 38.4 out at the middle of the shaft
- * and leans out 0.058 for each unit up; its top, its bottom and its bands rise two in three; three white lines 2 wide, 12 apart,
- * cross it near each end; two bindings are ruled across the shaft at the vanes' top and one at their foot, and the nock is slit.
- */
-const SIDE_BY_SIDE: Fletch = { shaft: 3.85, gap: 1.5, nock: 100, foot: -100, wide: 38.4, lean: 0.058, slope: 2 / 3, top: 65.5, bottom: -89, bands: [-65, -53, -41, 13.5, 25.5, 37.5], band: 2, ties: [69, 73.6, -87], slit: [1.6, 5] };
-const APART = 45.65;
+/** Two arrows side by side: the feathered end each is drawn from, and the distance of each shaft from the middle. */
+interface Pair {
+  fletch: Fletch;
+  apart: number;
+}
 
-export const narabiYaBuild = (c: Builder, part: string, reach: number): void => {
-  const one = fletched(SIDE_BY_SIDE);
-  const { sets, placing, up } = centred([-APART, APART].flatMap((x) => [putAll(one.black, 0, [x, 0]), putAll(one.white, 0, [x, 0])]), reach);
+/**
+ * Two arrows side by side, 並び矢, from the plain print (frame 29, right page, fourth row, fourth column), in units of half a
+ * shaft's length measured over the outer edges of its printed lines: each shaft 5.6 across with a white line 3.2 wide each side
+ * (the print's shaft is a hollow rectangle and its lines are the white here); a vane 38.8 out at the shaft's middle, leaning out
+ * 0.072 for each unit up; its top, its foot and its bands rise 0.54 outwards; three white lines 3.6 wide, 8.7 apart, cross it near
+ * each end; the shafts 44.2 either side of the middle. The print draws the two arrows a little unevenly; they are drawn alike.
+ */
+const PLAIN_PAIR: Pair = {
+  fletch: { shaft: 2.8, gap: 3.2, nock: 100, foot: -100, wide: 38.8, lean: 0.072, slope: 0.54, top: 65.7, bottom: -88, bands: [-53.7, -45.9, -38.1, 13.5, 22.2, 30.9], band: 3.6 },
+  apart: 44.2,
+};
+
+/**
+ * The same pair inside a ring, from its own print (frame 29, left page, third row, first column): the vanes 38.2 out, leaning
+ * out 0.062, rising 0.475 outwards, the bands 3.9 wide and 8.1 to 8.9 apart, each shaft 6.6 across with a white line 3.6 wide each
+ * side, and the shafts 43.6 either side of the middle. The corners of the vanes touch the ring.
+ */
+const RINGED_PAIR: Pair = {
+  fletch: { shaft: 3.3, gap: 3.6, nock: 100, foot: -100, wide: 38.2, lean: 0.062, slope: 0.475, top: 63.1, bottom: -85.2, bands: [-51.6, -43.5, -35.4, 13.3, 22.2, 31], band: 3.9 },
+  apart: 43.6,
+};
+
+export const narabiYaBuild = (c: Builder, part: string, reach: number, ringed = false): void => {
+  const { fletch, apart } = ringed ? RINGED_PAIR : PLAIN_PAIR;
+  const one = fletched(fletch);
+  const { sets, placing, up } = centred([-apart, apart].flatMap((x) => [putAll(one.black, 0, [x, 0]), putAll(one.white, 0, [x, 0])]), reach);
   c.guideCircle(C0, reach);
-  for (const x of [-APART, APART]) c.guideLine(onPage([x, -100 - up], placing), onPage([x, 100 - up], placing));
+  for (const x of [-apart, apart]) c.guideLine(onPage([x, -100 - up], placing), onPage([x, 100 - up], placing));
   for (const i of [0, 2]) c.group(() => c.fill(part, toPath(carve(sets[i], sets[i + 1]), placing)));
 };
 

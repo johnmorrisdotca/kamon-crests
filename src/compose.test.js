@@ -158,6 +158,11 @@ describe("composing", () => {
     expect(sameDrawing(made.shapes, (await construction("maru-ni-hidari-manji")).shapes, 0.05)).toBe(false);
   });
 
+  it("keeps maru-ni-narabi-ya drawn from its own cell, not as the plain pair in a ring", async () => {
+    const made = compose({ unit: await construction("narabi-ya"), frame: "ring-medium", arrangement: "single", count: 1 }, TOOLS);
+    expect(sameDrawing(made.shapes, (await construction("maru-ni-narabi-ya")).shapes, 0.05)).toBe(false);
+  });
+
   it("draws the ringed left three-comma tomoe from its own proportions", async () => {
     const id = "maru-ni-hidari-mitsu-tomoe";
     const unit = await construction("hidari-mitsu-tomoe");
