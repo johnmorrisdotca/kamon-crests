@@ -8927,6 +8927,18 @@ Measured: None of its own: it is the left one-comma tomoe's circles struck the o
 
 6 guides, 1 shapes, 15 steps.
 
+## Left three-comma tomoe in a circle · 丸に左三つ巴 (`maru-ni-hidari-mitsu-tomoe`)
+
+Turn the three commas at equal thirds inside the ring. Join each round head to the motif rim with a tangent shoulder. The tail follows an inner compass circle, leaving a pointed paper channel round the next head.
+
+輪の中に巴を三分の一回転ずつ回して置きます。丸い頭と内側の外円を、両方に接する肩の弧で結びます。尾の内側を円弧で引き、次の頭のまわりに先のとがった白いすき間を残します。
+
+Measured: The enclosing ring measures about 8 page units wide with 6 units of paper inside it. Relative to the inner motif radius of 100, the rounded head is 36 with its centre 47 above the middle. The rim contact is about 46 degrees from upright. The equal third-turn taper uses a 73-unit circle inside the rim.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, second row, second column from the right: 丸に三ッともゑ (右頁、二段目、右から二列目「丸に三ッともゑ」); public domain (保護期間満了); read 2026-11-29.
+
+9 guides, 4 shapes, 22 steps.
+
 ## Twisted tomoe · 捩じ巴 (`neji-tomoe`)
 
 Five broad hooks turn around a round opening. A smaller inward curl sits beside each hook, and a fine white gap separates neighbouring hooks at their shoulders.
@@ -8982,14 +8994,6 @@ The two-comma tomoe laid out in the room inside a ring about a tenth of the diam
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, fourth row, first column counted from the right: 丸に二ツともゑ (右頁、四段目、右から一列目「丸に二ツともゑ」); public domain (保護期間満了); read 2026-11-25.
 
 6 guides, 3 shapes, 18 steps.
-
-## Left three-comma tomoe in a circle · 丸に左三つ巴 (`maru-ni-hidari-mitsu-tomoe`)
-
-The three-comma tomoe laid out in the room inside a ring about a tenth of the diameter thick, a narrow white line between them.
-
-直径の約10分の1の太さの輪の内側に、細い白線を残して三つ巴を割り付けます。
-
-8 guides, 4 shapes, 20 steps.
 
 ## Right three-comma tomoe in a circle · 丸に右三つ巴 (`maru-ni-migi-mitsu-tomoe`)
 

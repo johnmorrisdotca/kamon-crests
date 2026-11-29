@@ -154,8 +154,8 @@ describe("the catalogue numbers", () => {
     for (const [id, no] of Object.entries(SNAPSHOT)) expect(NUMBERS[id], id).toBe(no);
   });
 
-  it("began in the books' order: the first numbers go by chapter, family and variant, and a crest added later stands in its place among them", () => {
-    const first = Object.entries(SNAPSHOT).sort((a, b) => a[1] - b[1]);
+  it("keeps the original relative order of the first-numbered crests whose variant kind stayed the same", () => {
+    const first = Object.entries(SNAPSHOT).filter(([id]) => id !== "maru-ni-hidari-mitsu-tomoe").sort((a, b) => a[1] - b[1]);
     for (let i = 1; i < first.length; i += 1) expect(at(first[i][0]), first[i][0]).toBeGreaterThan(at(first[i - 1][0]));
   });
 });

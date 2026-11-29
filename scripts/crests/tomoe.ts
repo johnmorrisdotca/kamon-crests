@@ -4,6 +4,7 @@ import { DEG, arcTo, circleCircle, nearest, onPage, toPath, touch } from "../con
 import type { Circle, Placing, Region, V } from "../construct/compass.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { READ, SHINSEN_MONCHO } from "./books.ts";
+import { ringedThreeTomoe, tomoeRimBuild } from "./drawn/tomoe-rim.ts";
 import { defineCrest, fam } from "./util.ts";
 
 // The three-comma tomoe as the compass lays it out, the outer circle 100 about the centre and one unit a hundredth of its radius.
@@ -74,6 +75,8 @@ export const migiMitsuTomoe = defineCrest({
 
 export const maruNiHidariMitsuTomoe = defineCrest({
   id: "maru-ni-hidari-mitsu-tomoe",
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, second row, second column from the right: 丸に三ッともゑ", ja: "右頁、二段目、右から二列目「丸に三ッともゑ」" }, read: "2026-11-29", measured: true },
+  measured: "The enclosing ring measures about 8 page units wide with 6 units of paper inside it. Relative to the inner motif radius of 100, the rounded head is 36 with its centre 47 above the middle. The rim contact is about 46 degrees from upright. The equal third-turn taper uses a 73-unit circle inside the rim.",
   name: { en: "Left three-comma tomoe in a circle", ja: "丸に左三つ巴" },
   reading: "まるにひだりみつどもえ",
   romaji: "maru ni hidari mitsudomoe",
@@ -82,12 +85,12 @@ export const maruNiHidariMitsuTomoe = defineCrest({
   families: [fam("Hachiman shrines", "八幡社", "はちまんしゃ")],
   aliases: ["mitsudomoe in ring"],
   construction: {
-    en: "The three-comma tomoe laid out in the room inside a ring about a tenth of the diameter thick, a narrow white line between them.",
-    ja: "直径の約10分の1の太さの輪の内側に、細い白線を残して三つ巴を割り付けます。",
+    en: "Turn the three commas at equal thirds inside the ring. Join each round head to the motif rim with a tangent shoulder. The tail follows an inner compass circle, leaving a pointed paper channel round the next head.",
+    ja: "輪の中に巴を三分の一回転ずつ回して置きます。丸い頭と内側の外円を、両方に接する肩の弧で結びます。尾の内側を円弧で引き、次の頭のまわりに先のとがった白いすき間を残します。",
   },
   build(c) {
-    const inner = c.ring("ring-medium");
-    tomoeBuild(c, inner - RING_GAP, false);
+    const inner = c.ring("ring-medium", R, 8);
+    tomoeRimBuild(c, ringedThreeTomoe, true, inner - 6);
   },
 });
 
