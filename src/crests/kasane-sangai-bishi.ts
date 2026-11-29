@@ -2,7 +2,7 @@
 
 /**
  * The crest 重ね三階菱 (Stacked three-storey lozenge), `kasane-sangai-bishi`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 3 shapes, 402 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 3 shapes, 395 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M100 17.39l54.96 33.53-54.96 33.52-54.96-33.52 54.96-33.53z\"/><path d=\"M173.92 88.48l-38.7-23.45-35.22 21.49-35.22-21.49-38.7 23.45 73.92 44.78 73.92-44.78z\"/><path d=\"M192.16 126.3l-38.47-23.49-53.69 32.53-53.69-32.53-38.47 23.49 92.16 56.29 92.16-56.29z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M100 21.86l50.4 27.64-50.4 27.65-50.4-27.65 50.4-27.64z\"/><path d=\"M171.14 88.77l-43.56-23.9-27.58 15.13-27.58-15.13-43.56 23.9 71.14 39.02 71.14-39.02z\"/><path d=\"M191.87 127.85l-43.39-23.81-48.48 26.6-48.48-26.6-43.39 23.81 91.87 50.4 91.87-50.4z\"/></svg>";
 
 export default svg;
 export { svg };
