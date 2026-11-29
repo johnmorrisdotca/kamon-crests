@@ -91,11 +91,11 @@ Six veined hollyhock leaves point toward the hub. Every stem bends through the c
 
 葵の葉を六枚、葉先を軸に向けて置きます。茎をとなり合う葉の間に通し、外側で巻き返して葉の根元へつなぎます。
 
-Measured: The leaves have pointed inner tips and curled bases by the rim. Their six stalks curve in the same direction, leaving six open channels around a round centre. The leaf construction is the same as the published hollyhock.
+Measured: The labelled 葵くるま in the 1892 crest book (NDL 780550, frame 36, right page, second row, fourth column from the right) supplies the six pointed leaves, their paired rolled roots and the long curved stalks returning into each leaf. The round centre and the open channels between leaves follow the same cell.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, right page, second row, fourth column from the right: 葵くるま (右頁、二段目、右から四列目「葵くるま」); public domain (保護期間満了); read 2026-11-26.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, right page, second row, fourth column from the right: 葵くるま (右頁、二段目、右から四列目「葵くるま」); public domain (保護期間満了); read 2026-11-29.
 
-99 guides, 13 shapes, 152 steps.
+97 guides, 13 shapes, 144 steps.
 
 ## Six hollyhocks in a wheel · 六つ葵車 (`mutsu-aoi-guruma`)
 
