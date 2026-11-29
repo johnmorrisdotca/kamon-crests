@@ -5,7 +5,7 @@ import type { Circle, Placing, Region, V } from "../construct/compass.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { READ, SHINSEN_MONCHO } from "./books.ts";
 import { rightThreeTomoe, tomoePlateBuild } from "./drawn/tomoe-plate.ts";
-import { ringedThreeTomoe, tomoeRimBuild } from "./drawn/tomoe-rim.ts";
+import { leftTwoTomoe, ringedThreeTomoe, tomoeRimBuild } from "./drawn/tomoe-rim.ts";
 import { defineCrest, fam } from "./util.ts";
 
 // The three-comma tomoe as the compass lays it out, the outer circle 100 about the centre and one unit a hundredth of its radius.
@@ -124,6 +124,8 @@ export const futatsuBuild = (c: Parameters<(typeof hidariMitsuTomoe)["build"]>[0
 
 export const hidariFutatsuTomoe = defineCrest({
   id: "hidari-futatsu-tomoe",
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, third row, first column from the right: 左二ッともゑ", ja: "右頁、三段目、右から一列目「左二ッともゑ」" }, read: "2026-11-29", measured: true },
+  measured: "In hundredths of the outside radius the upper head is about 40, centred about 40 above the middle. The rim contacts sit about 47 degrees from upright and opposite it. The printed left slit begins at the upper head’s point, about 25 left and 8 up from the centre, and tapers into the lower head. A circle of 71 carries the broader top channel. The two heads sit half a turn apart.",
   name: { en: "Left two-comma tomoe", ja: "左二つ巴" },
   reading: "ひだりふたつどもえ",
   romaji: "hidari futatsudomoe",
@@ -132,11 +134,11 @@ export const hidariFutatsuTomoe = defineCrest({
   families: [],
   aliases: ["futatsudomoe", "futatsu tomoe", "two tomoe", "二つ巴"],
   construction: {
-    en: "On each of two spokes half a turn apart stand two circles that touch the outer circle from inside at the spoke's end: the head, 0.48 of the radius, and the swirl, 0.66. A comma is three arcs: the outer circle from the end of the other spoke round to its own, its head, and the swirl of the other spoke. The white is two horns, each the crescent between a swirl and a head, and each tail thins to a point where the circles part; the outer circle stays whole.",
-    ja: "180度離れた二本の線の上に、線の端で外円に内側から接する円を二つずつ置きます。頭の円は半径の0.48、渦の円は0.66です。巴一つは三つの弧でできます。もう一方の線の端から自分の線の端までの外円、頭の円、そしてもう一方の線の渦の円です。白い部分は二本の角の形で、それぞれ渦の円と頭の円の間の三日月です。尾は二つの円が離れるところで細くなって尖り、外円は欠けません。",
+    en: "Strike the outer circle and place the heads half a turn apart. Join each round head to the rim with a tangent shoulder. Sweep the top paper channel around the upper head, and run the narrow left slit from the upper tip into the lower head.",
+    ja: "外円を打ち、二つの頭を半回転ずつ離して置きます。丸い頭と外円は、両方に接する肩の弧で結びます。上の白いすき間は上の頭に沿わせ、左の細い白筋は上の頭の先から下の頭へ向けて細くします。",
   },
   build(c) {
-    futatsuBuild(c, false);
+    tomoeRimBuild(c, leftTwoTomoe, true);
   },
 });
 
