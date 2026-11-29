@@ -215,7 +215,7 @@ at a time, and through the same scan's public-domain copy on Wikimedia Commons (
 The chrysanthemum (`juroku-yae-giku`, `maru-ni-kiku`) and the tomoe (`hidari-mitsu-tomoe`, `migi-mitsu-tomoe`, `maru-ni-hidari-mitsu-tomoe`)
 are struck from their compass construction, the chrysanthemum by the book's own sixteen-division (十六割, frame 46, 紋割方之法) and checked
 against its 十六八重菊 (frame 40, right page, second row, third column). The maple (`momiji`) is no longer vectorised: it is struck
-from arcs, its proportions measured from frame 44 (left page, third row, first column: 紅葉). The paulownia (`gosan-no-kiri`,
+from arcs, its proportions measured from frame 44 (left page, third row, fourth column from the right: 紅葉). The paulownia (`gosan-no-kiri`,
 `maru-ni-gosan-no-kiri`, `goshichi-no-kiri`) is no longer vectorised either: it is struck with compass and ruler, its proportions
 measured from frame 38 (left page, third row, first column: 丸に五三きり, its ring left out; right page, first row, first column:
 五七きり). Its spikes of florets and the veins of its leaves were measured from the same two cells (how high a spike stands, how many
@@ -701,7 +701,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 米津笹 (`yonezu-zasa`) was measured from frame 38 of the 1892 crest book (right page, fourth row, second column from the right).
 
-Proportions of some crests were measured, as numbers only, from public pictures; no picture, drawing or outline from any of them is included, and no share-alike material is in the package. Each construction is struck afresh from its circles and lines.
+Crests are measured only from the 1892 crest book, cell by cell as listed here. A few earlier crests were measured, as numbers only, from present-day pictures: those with a cell in the book are being redrawn from it, and those without one are kept for now and listed under "Crests measured from present-day pictures" below. No picture, drawing or outline from any of them is included, and no share-alike material is in the package. Each construction is struck afresh from its circles and lines.
 
 丸に六つ目 (`maru-ni-mutsume`) was measured from frame 20 of the 1892 crest book (right page, first row, third column from the right).
 
@@ -912,6 +912,24 @@ These are stated as facts, not as legal advice, and the licence of this package 
   mark like it, to be registered as a trademark. `juroku-yae-giku` is in the package for reference, not for use as anyone's brand.
 - **The paulownia.** The paulownia (`gosan-no-kiri`, `goshichi-no-kiri`) is the emblem of the Government of Japan, and was borne by the
   Toyotomi. The crests are here for reference, not for use as anyone's brand.
+
+## Crests measured from present-day pictures
+
+The shapes of these crests were measured, as numbers only, from present-day pictures, because the 1892 crest book has no cell for them. They are kept until the owner decides; no picture, drawing or outline from any of the pictures is included.
+
+- 鳥居 (`torii`)
+- 三つ葉葵 (`mitsuba-aoi`) and 丸に三つ葉葵 (`maru-ni-mitsuba-aoi`): the book's 37 right page, first row, first column faces the other way.
+- 丸に立ち葵 (`maru-ni-tachi-aoi`): the book's 36 right page, fourth row, fourth column is 丸に左りはなれ葵, a different design.
+- 一文字 (`ichimonji`)
+- 矢筈 (`yahazu`) and 丸に矢筈 (`maru-ni-yahazu`)
+- 七曜 (`shichiyo`) and 丸に七曜 (`maru-ni-shichiyo`)
+- 三つ星 (`mitsu-boshi`)
+- 二つ引両 (`futatsu-hikiryo`), 三つ引両 (`mitsu-hikiryo`), 丸に三つ引両 (`maru-ni-mitsu-hikiryo`) and 丸に竪二つ引両 (`maru-ni-tate-futatsu-hikiryo`)
+- 三階菱 (`sangai-bishi`)
+- 丸に籠目 (`maru-ni-kagome`)
+- 丸に井筒 (`maru-ni-izutsu`)
+- 千鳥 (`chidori`)
+- 丸に九曜 (`maru-ni-kuyo`) and 角九曜 (`kaku-kuyo`): the book's 10 right page, first row, third column is plain, eight round discs about one.
 
 ## Third-party development tools
 

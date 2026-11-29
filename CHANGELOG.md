@@ -21,6 +21,8 @@ All notable changes to this project are written here. The format follows
 - **米津笹 (`yonezu-zasa`).** Two sparrows meet beak to beak below nine bamboo-grass leaves, with tiered flight feathers inside two rings. Measured from frame 38 of the 1892 crest book.
 - **五つ唐辛子 (`itsutsu-togarashi`).** Five stalked chili pods about a round hub, one upright, with a lens leaf between each pair. Measured from frame 21 of the 1892 crest book.
 - **三つ唐辛子 (`mitsu-togarashi`).** Three chili pods turn to the left about a small round hub inside a thread ring, each with a pointed inner shape and a middle line left white, and a three-pointed leaf stands between each pair. Measured from frame 21 of the 1892 crest book.
+- **丸に向かい茶の実 (`maru-ni-mukai-cha-no-mi`).** Two tea fruits face each other inside a ring, each cup with three narrow white arches and two leaves that curve out to the sides. Measured from frame 12 of the 1892 crest book.
+- **飛び鶴 (`tobi-zuru`).** A flying crane: matching wings spread either side of a layered breast, pointed tail feathers fanned above it and two curved legs. Measured from frame 22 of the 1892 crest book.
 
 ## [0.36.0] - 2026-11-28
 
