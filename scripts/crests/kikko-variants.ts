@@ -73,7 +73,7 @@ export const maruNiMitsumoriKikkoNiHanabishi = defineCrest({
     en: "The three hexagons with their flower lozenges inside a ring about a tenth of the diameter thick, the corners of the hexagons a narrow white line from it.",
     ja: "直径の約10分の1の太さの輪の内側に、花菱の入った三つの亀甲を収め、亀甲の角を輪から細い白線一本分だけ離します。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, first row, second column counted from the right: 三ッきっこう, set inside a ring", ja: "右頁、一段目、右から二列目「三ッきっこう」（輪に入れた形）" }, read: READ_AT, measured: true },
+  measured: "The three flower-bearing shells follow 三ッきっこう in the 1892 crest book (frame 41, right page, first row, second column from the right). That cell supplies the unringed arrangement. The published ringed variant also uses measurements of the hexagonal bands and outer ring from the Wikimedia Commons drawings noted in NOTICE.",
   build(c) {
     c.ring("ring-medium");
     for (const at of [[100, 65], [132, 120], [68, 120]] as Pt[]) kikkoHanabishi(c, at, [35, 25, 23, 21], 17);
