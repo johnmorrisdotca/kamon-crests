@@ -4991,11 +4991,11 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Five stars in a medium ring · 中輪に五つ星 (`chuwa-ni-itsutsu-boshi`)
 
-Strike the medium ring. Set four discs around the central disc on the upright and level axes and keep narrow white gaps around them.
+Strike a ring about a nineteenth of the diameter thick. Set four discs around the central disc on the upright and level axes, each touching it, and keep a white space between the cross and the ring.
 
-中輪を打ち、中央の円の上下左右に同じ大きさの円を置きます。円どうしと輪の内側は細く白く空けます。
+直径の約19分の1の太さの輪を打ち、中央の円の上下左右に同じ大きさの円を、中央の円に接するように置きます。円の組と輪の間は白く空けます。
 
-Measured: Five round discs make a cross. The upper, right, lower and left discs almost touch a disc of the same size at the centre. A separate ring follows the outside.
+Measured: Measured from the book's cell, in its pixels: the ring's outer line reaches 161.8 from the middle at its outer edge, and the ring is 16.9 across from that edge to the middle of its inner line (0.104 of the outer radius, thinner than the package's 0.175). Five discs of 44.8 to 45.5 outer radius make a cross: the four outer centres stand 84.6 to 92.0 (mean 89.3) from the middle one, so each disc touches the centre disc, and the cross reaches 134 from its middle, 10.6 short of the middle of the ring's inner line. The print sets the cross about 9 pixels right of and below the ring's middle; the drawing centres it. The drawing takes the ring 10 wide on the 96 of the layout circle and the discs 26.4 across the radius, touching, with the cross reaching 80.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, right page, row 2, second column from the right: 中ワニ五ッ星 (measured, and drawn with compass and ruler) (右頁、二段目、右から二列目「中ワニ五ッ星」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
