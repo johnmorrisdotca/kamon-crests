@@ -150,8 +150,11 @@ export const piecesOf = (d: string): Drawn[] => {
       const sweep = take();
       const to: XY = [ox + take(), oy + take()];
       const chord = Math.hypot(to[0] - at[0], to[1] - at[1]);
-      // An arc that ends where it starts draws nothing.
-      if (chord < 0.02) continue;
+      // Omit tiny arcs from the checks, but keep their endpoint for relative commands.
+      if (chord < 0.02) {
+        at = to;
+        continue;
+      }
       r = Math.max(r, chord / 2);
       const u: XY = [(at[1] - to[1]) / chord, (to[0] - at[0]) / chord];
       const h = Math.sqrt(Math.max(0, r * r - (chord * chord) / 4)) * (large === sweep ? -1 : 1);

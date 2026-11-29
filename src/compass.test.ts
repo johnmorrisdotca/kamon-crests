@@ -62,6 +62,11 @@ const longestShortRun = (d: string): number => {
 
 const constructions = await Promise.all(CREST_IDS.map(async (id) => [id, (await STEP_LOADERS[id]()).default] as const));
 
+it("keeps the endpoint after omitting two short arcs", () => {
+  const path = "M0 0a1.15 1.15 0 0 1 0.014 0.013 1.15 1.15 0 0 1 0.014-0.013h1";
+  expect(piecesOf(path)).toEqual([{ t: "L", a: [0.028, 0], b: [1.028, 0] }]);
+});
+
 /** Consecutive relative segments of the same kind share a command letter. */
 const hasZeroLengthSegment = (path: string): boolean => {
   const sizes: Record<string, number> = { h: 1, v: 1, l: 2, a: 7, c: 6 };
