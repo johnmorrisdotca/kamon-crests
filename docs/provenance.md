@@ -4459,6 +4459,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 209 guides, 14 shapes, 322 steps.
 
+## Swallowtail butterfly in a circle · 丸に揚羽蝶 (`maru-ni-agehacho`)
+
+Three ringed spots follow the near forewing. Its bowed divisions meet splayed veins above the head. The smaller forewing and the broad hindwing extend toward the ring, whose two radii are taken from the same cell.
+
+手前の前翅に輪のある目玉を三つ入れます。その下を弧で分け、頭の上で翅脈を広げます。小さい前翅と広い後翅を輪の近くまで伸ばし、輪の内側と外側の半径も同じ図から取ります。
+
+Note: Redrawn from the labelled 丸に上羽てふ in the 1892 crest book, frame 34, left page, first row, first column from the right. (一八九二年の『伊呂波分新撰紋帳』の第三十四コマ、左頁一段目、右から一列目の「丸に上羽てふ」をもとに描き直しました。)
+
+Measured: Measured from 34 L1 C1 丸に上羽てふ in the 1892 crest book. The outer and inner ring radii measure 157.5 and 129 pixels. The positions of the two forewings and rounded tails relative to the ring follow this cell.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, left page, first row, first column from the right: 丸に上羽てふ (左頁、一段目、右から一列目「丸に上羽てふ」); public domain (保護期間満了); read 2026-11-29.
+
+308 guides, 7 shapes, 518 steps.
+
 ## Swallowtail in a lobed frame · 木瓜に揚羽蝶 (`mokko-ni-agehacho`)
 
 Turn the same rounded lobe five times around a narrow ring. Raise the veined swallowtail wing and place its curled feelers and feet.
@@ -4518,14 +4532,6 @@ Measured: The scalloped trail and the broad bend into the upper wing are measure
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, right page, third row, third column from the right: てふともゑ (右頁、三段目、右から三列目「てふともゑ」); public domain (保護期間満了); read 2026-11-27.
 
 136 guides, 9 shapes, 197 steps.
-
-## Swallowtail butterfly in a circle · 丸に揚羽蝶 (`maru-ni-agehacho`)
-
-The same swallowtail, struck from the same circles made smaller, inside a ring about a tenth of the diameter thick with a narrow gap inside it.
-
-同じ揚羽蝶を、同じ円を縮めて描き、直径の約10分の1の太さの輪の中に、狭い隙間を残して収めます。
-
-227 guides, 12 shapes, 304 steps.
 
 ## Floating-line butterfly diamond · 浮線蝶菱 (`fusen-cho-bishi`)
 

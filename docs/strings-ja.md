@@ -1658,6 +1658,11 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mamuki-cho` name | 真向き蝶 (まむきちょう) | Front-view butterfly |
 | `mamuki-cho` construction | 先のとがった胴の左右に同じ羽を写します。片側に三つずつ、羽の目と曲がった脚を置きます。 | Mirror a scalloped wing on either side of the pointed body. Place three eye marks and three curved feet on each side. |
 | `mamuki-cho` source, place | 右頁、三段目、右から二列目「真むきてふ」 | right page, third row, second column from the right: 真むきてふ |
+| `maru-ni-agehacho` name | 丸に揚羽蝶 (まるにあげはちょう) | Swallowtail butterfly in a circle |
+| `maru-ni-agehacho` construction | 手前の前翅に輪のある目玉を三つ入れます。その下を弧で分け、頭の上で翅脈を広げます。小さい前翅と広い後翅を輪の近くまで伸ばし、輪の内側と外側の半径も同じ図から取ります。 | Three ringed spots follow the near forewing. Its bowed divisions meet splayed veins above the head. The smaller forewing and the broad hindwing extend toward the ring, whose two radii are taken from the same cell. |
+| `maru-ni-agehacho` note | 一八九二年の『伊呂波分新撰紋帳』の第三十四コマ、左頁一段目、右から一列目の「丸に上羽てふ」をもとに描き直しました。 | Redrawn from the labelled 丸に上羽てふ in the 1892 crest book, frame 34, left page, first row, first column from the right. |
+| `maru-ni-agehacho` source, place | 左頁、一段目、右から一列目「丸に上羽てふ」 | left page, first row, first column from the right: 丸に上羽てふ |
+| `maru-ni-agehacho` family | 池田 (いけだ) | Ikeda |
 | `mokko-ni-agehacho` name | 木瓜に揚羽蝶 (もっこうにあげはちょう) | Swallowtail in a lobed frame |
 | `mokko-ni-agehacho` construction | 丸い外形を五つまわりに置き、細い輪の中で揚羽蝶の羽を立てます。触角を巻き、曲がった脚を三つ置きます。 | Turn the same rounded lobe five times around a narrow ring. Raise the veined swallowtail wing and place its curled feelers and feet. |
 | `mokko-ni-agehacho` source, place | 右頁、四段目、右から三列目「うりニあげは蝶」 | right page, fourth row, third column from the right: うりニあげは蝶 |
@@ -1673,9 +1678,6 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `cho-domoe` name | 蝶巴 (ちょうどもえ) | Butterflies in a tomoe |
 | `cho-domoe` construction | 中心のまわりに三羽の蝶を回して置きます。外羽に沿う帯の縁を波形にして斑点を入れ、羽のすじと二本の触角は弧で描きます。 | Three butterflies turn around the centre. Scalloped, dotted bands follow the outer wings, and arcs cut the veins and draw the two antennae on each butterfly. |
 | `cho-domoe` source, place | 右頁、三段目、右から三列目「てふともゑ」 | right page, third row, third column from the right: てふともゑ |
-| `maru-ni-agehacho` name | 丸に揚羽蝶 (まるにあげはちょう) | Swallowtail butterfly in a circle |
-| `maru-ni-agehacho` construction | 同じ揚羽蝶を、同じ円を縮めて描き、直径の約10分の1の太さの輪の中に、狭い隙間を残して収めます。 | The same swallowtail, struck from the same circles made smaller, inside a ring about a tenth of the diameter thick with a narrow gap inside it. |
-| `maru-ni-agehacho` family | 池田 (いけだ) | Ikeda |
 | `fusen-cho-bishi` name | 浮線蝶菱 (ふせんちょうびし) | Floating-line butterfly diamond |
 | `fusen-cho-bishi` construction | 二つに分かれた胴の左右に羽を写し、輪の目を置きます。同じ蝶を半回転させ、向かい合わせて菱の形にします。 | Mirror a tapered wing around the two body segments and place the ringed head. Turn that butterfly halfway around to form a diamond. |
 | `fusen-cho-bishi` source, place | 左頁、四段目、右から一列目「ふせんてふひし」 | left page, fourth row, first column from the right: ふせんてふひし |
