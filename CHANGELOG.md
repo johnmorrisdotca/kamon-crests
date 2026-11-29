@@ -29,6 +29,7 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **寄生木 (`hoya`).** A round mistletoe rosette: two rows of eight petals about an open middle, with radial veins left white and a wavy rim. Measured from frame 10 of the 1892 crest book.
+- **裏山吹 (`ura-yamabuki`).** A kerria flower seen from behind: a toothed rim of twelve petal points, a pointed sepal in each notch, and six creases from a six-pointed calyx. Measured from frame 29 of the 1892 crest book.
 - **環木瓜 (`kan-mokko`).** A four-petalled flower inside four broad curled bands, long ones above and below and deeper ones at the sides. Measured from frame 44 of the 1892 crest book.
 - **三つ割り木瓜 (`mitsuwari-mokko`).** Three quinces with their hearts on one circle, each cut in half by it: half a flower, its curled band, one broad inward lobe and the inner halves of two side lobes. Measured from frame 44 of the 1892 crest book.
 - **細川九曜 (`hosokawa-kuyo`).** A large disc with eight smaller ones clear of it on a circle round it. Measured from frame 10 of the 1892 crest book.

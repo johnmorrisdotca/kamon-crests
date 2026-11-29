@@ -885,4 +885,5 @@ export const NUMBERS: Record<string, number> = {
   "mitsu-togarashi": 882,
   "itsutsu-togarashi": 883,
   "hoya": 884,
+  "ura-yamabuki": 885,
 };

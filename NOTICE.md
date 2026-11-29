@@ -906,6 +906,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 
 寄生木 (`hoya`) was measured from frame 10 of the 1892 crest book (right page, third row, fourth column from the right).
 
+裏山吹 (`ura-yamabuki`) was measured from frame 29 of the 1892 crest book (right page, second row, fourth column from the right).
+
 ## Not copyright: two notes on the crests themselves
 
 These are stated as facts, not as legal advice, and the licence of this package cannot grant a right that a law withholds.
