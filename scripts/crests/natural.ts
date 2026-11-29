@@ -283,6 +283,7 @@ export const tonbo = defineCrest({
 
 export const usagi = defineCrest({
   id: "usagi",
+  measured: "伊呂波分新撰紋帳 (1892), NDL 780550, frame 25, left page, second row, first column from the right, 真向うさぎ. The outlined animal spans approximately 305 by 237 pixels. Its paired ear tips stand 93 units out and 33 above the crest centre before the final scaling to the layout circle; the back and chin are about 75 above and below. The ringed eyes stand 20 from the axis and 34 below centre, and the printed short muzzle and three forepaw marks set the lower edge. The two sides are averaged and reflected. The short crease is set on the centre line. Two whiskers per side and the open curves of the cheeks follow the printed cell.",
   name: { en: "Front-facing rabbit", ja: "真向き兎" },
   reading: "まむきうさぎ",
   romaji: "mamuki usagi",
@@ -291,9 +292,10 @@ export const usagi = defineCrest({
   families: [],
   aliases: ["rabbit", "hare", "moon rabbit", "usagi", "makkō usagi", "真向兎", "兎"],
   construction: {
-    en: "A rabbit crouched and seen from the front. Its body is two equal circles side by side, which cross on the axis and leave a notch under the chin, with two ruled lines from the point of the back touching them. Each ear is the lens between two equal arcs, leaning out. The face is a circle drawn as a white line, with ringed eyes, the line of the nose, four ruled whiskers a side, and an arm coming round to a three-clawed paw.",
-    ja: "正面から見た、うずくまる兎です。体は同じ大きさの円を二つ並べ、中心線上で交わらせて顎の下に切れ込みを作り、背の頂点から二本の直線を円に接するように引きます。耳は同じ半径の二つの弧にはさまれた形で、外へ傾けます。顔は白い線の円で、輪の目、鼻筋の線、左右四本ずつの直線のひげ、三本爪の前足へ回る腕の線を入れます。",
+    en: "The 1892 crest book's 真向うさぎ is shown from the front, with its back rising to a point and its pointed ears spreading low to either side. A short crease runs down from the back. Between the ears are the arched brow, the ringed eyes and the curved nose bridge. The cheeks are open arcs with two short whiskers beside each. The forepaws tuck beside the chin, each with three marks. The paired forms are reflected.",
+    ja: "明治25年の紋帳の「真向うさぎ」を正面から描きました。背は上で尖り、二つの尖った耳を低く左右に広げます。背の頂点から短い折れ目を下ろします。耳の間には丸い額、輪の目、弧でつないだ鼻筋があります。頬の弧は開き、そのそばに短いひげを二本ずつ入れます。顎の左右には前足を寄せ、三本ずつ爪のしるしを入れます。左右の形は鏡写しです。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "left page, second row, first column from the right: 真向うさぎ", ja: "左頁、二段目、右から一列目「真向うさぎ」" }, read: "2026-11-29", measured: true },
   build(c) {
     usagiBuild(c, R);
   },
