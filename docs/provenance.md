@@ -27,6 +27,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 63 guides, 9 shapes, 120 steps.
 
+## Standing hollyhock in a circle · 丸に立ち葵 (`maru-ni-tachi-aoi`)
+
+The standing hollyhock inside a ring about a tenth of the diameter thick. The leaves stand closer to the centre than in the crest on its own and the branches are shorter, so that the three leaves fill the ring. The white line between the upright stem and the right branch is 4 wide. The left branch's upper edge touches the upright stem, so the white between the two closes to a point.
+
+立ち葵を、直径の約10分の1の太さの輪の中に収めます。輪のない立ち葵より葉を中心に寄せ、枝を短くして、三枚の葉で輪の中を埋めます。まっすぐな茎と右の枝の間の白い線は、幅4です。左の枝の上の縁は、まっすぐな茎に接します。そのため、二つの間の白は一点で閉じます。
+
+Measured: The 丸に左りはなれ葵 of the 1892 crest book (frame 36, right page, row 4, column 4) and a Wikimedia Commons picture of the Honda house's crest (Japanese crest Honda Tachi Aoi.svg, public domain), measured as numbers only, in the unit of the hollyhock leaf. In the Commons picture the ring is 0.086 of the diameter thick; the tips stand 104 from the centre, 0.75 of the radius; the foot's base is 92 below the centre; the stems are 7 wide and the white line beside the upright stem 4; the left branch's upper edge runs into the upright stem without a corner. Both pictures draw the leaves larger for the ring and closer to the centre than in the crest on its own. The book names its cell a hollyhock in a circle with the left one apart and draws a thin double ring; the Commons picture is the same drawing in a thick ring, named the Honda standing hollyhock. Ours has the ring of the package's ringed crests, and its leaves reach 0.79 of the radius.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, right page, fourth row, fourth column: 丸に左りはなれ葵 (measured, and drawn with compass and ruler) (右頁、四段目の四列目「丸に左りはなれ葵」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
+
+77 guides, 12 shapes, 145 steps.
+
 ## Three vining hollyhocks · 三つ蔓葵 (`mitsu-tsuru-aoi`)
 
 Three pointed leaves face outwards around a round centre. Between each pair, a long curved vine ends in an open curl.
@@ -125,27 +137,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Standing hollyhock · 立ち葵 (`tachi-aoi`)
 
-Three hollyhock leaves on stems that rise from one foot: one leaf upright at the top and one a quarter turn to each side, their tips on the layout circle and their notches towards the centre. The leaf is the three-leaf hollyhock's, with its white veins and its curls. A stem 6 wide comes in between a leaf's two lobes and runs on as the black spindle. The top leaf's stem goes straight down to the base. The left branch leaves its leaf between two arcs and joins the upright stem; the right branch passes behind it, so a white line 3 wide parts the two all the way down. Below the branches the trunk flares into a foot that stands on a level line, each side an arc of a circle 100 wide. The top leaf is built first, then the right leaf and the left leaf where they stand, clockwise, and the stems last.
+Three broad hollyhock leaves grow from a level foot. One stands upright and the two side leaves turn a little upwards. Each leaf has paired curls at its notch and bowed white veins. The branches continue from the foot to the leaves, with a narrow paper line beside the upright stem on the right.
 
-葵の葉を三枚、一つの根元から立ち上がる茎につけます。一枚は上にまっすぐ立て、残りの二枚は左右に90度ずつ回して置きます。葉先は三枚とも外の円の上にあり、切れ込みは中心を向きます。葉は三つ葉葵と同じで、白い葉脈と渦があります。幅6の茎が二つの耳の間から入り、そのまま黒い紡錘形につながります。上の葉の茎は、根元までまっすぐ下ります。左の枝は、二つの弧にはさまれて葉から出て、まっすぐな茎に合わさります。右の枝は、まっすぐな茎の後ろを通るので、二つの間に幅3の白い線が根元まで残ります。枝の下で幹は左右に広がり、水平な線の上に立つ根元になります。広がりの両側は、幅100の円の弧です。上の葉を作図し、右の葉、左の葉の順に、時計回りにその場で作図して、最後に茎を作図します。
+水平な根元から幅広い葵の葉を三枚伸ばします。一枚は上に立ち、左右の二枚は少し上を向きます。各葉の切れ込みに二つの巻きを置き、弧を描く白い葉脈を入れます。枝は根元から葉まで続き、直立する茎の右に細い白を残します。
 
-Measured: The 立あふひ of the 1892 crest book (frame 36, left page, row 3, column 3 from the right) and a Wikimedia Commons picture of 立ち葵 (Japanese crest Tachi Aoi.svg, public domain), measured as numbers only, in the unit of the hollyhock leaf (the leaf is 99.4 wide and 68.4 long). In the Commons picture the top leaf's tip stands 117 from the point the three leaves turn about and the side leaves' tips 114; the stems are 6 wide; a white line 3 wide parts the upright stem from the right branch; the trunk is 26 wide at its narrowest, and the foot is 92 wide on a base 96 below that point. The book draws the same arrangement by hand and in outline, with the side leaves tilted upwards, rounder leaves with a small curl each side of the stem, and the same white line to the right of the upright stem. Ours keeps the package's hollyhock leaf (straight sides, and large round shoulders at the notch where both pictures have small curls), sets the side leaves level as the Commons picture does, and makes them the top leaf a quarter turn about the centre, 115 out.
+Measured: The 立あふひ of the 1892 crest book (NDL 780550, frame 36, left page, third row, third column from the right) supplies the broad leaves with paired rolls, the side leaves turning upwards, and the curved branches that widen into a level foot. The drawing gives the same leaf to all three stems and regularises the two side turns at 75 degrees from upright. A narrow ruled paper line continues down the right side of the upright stem to the foot.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, third row, third column counted from the right: 立あふひ (measured, and drawn with compass and ruler) (左頁、三段目、右から三列目「立あふひ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, third row, third column from the right: 立あふひ (左頁、三段目、右から三列目「立あふひ」); public domain (保護期間満了); read 2026-11-29.
 
-76 guides, 11 shapes, 142 steps.
-
-## Standing hollyhock in a circle · 丸に立ち葵 (`maru-ni-tachi-aoi`)
-
-The standing hollyhock inside a ring about a tenth of the diameter thick. The leaves stand closer to the centre than in the crest on its own and the branches are shorter, so that the three leaves fill the ring. The white line between the upright stem and the right branch is 4 wide. The left branch's upper edge touches the upright stem, so the white between the two closes to a point.
-
-立ち葵を、直径の約10分の1の太さの輪の中に収めます。輪のない立ち葵より葉を中心に寄せ、枝を短くして、三枚の葉で輪の中を埋めます。まっすぐな茎と右の枝の間の白い線は、幅4です。左の枝の上の縁は、まっすぐな茎に接します。そのため、二つの間の白は一点で閉じます。
-
-Measured: The 丸に左りはなれ葵 of the 1892 crest book (frame 36, right page, row 4, column 4) and a Wikimedia Commons picture of the Honda house's crest (Japanese crest Honda Tachi Aoi.svg, public domain), measured as numbers only, in the unit of the hollyhock leaf. In the Commons picture the ring is 0.086 of the diameter thick; the tips stand 104 from the centre, 0.75 of the radius; the foot's base is 92 below the centre; the stems are 7 wide and the white line beside the upright stem 4; the left branch's upper edge runs into the upright stem without a corner. Both pictures draw the leaves larger for the ring and closer to the centre than in the crest on its own. The book names its cell a hollyhock in a circle with the left one apart and draws a thin double ring; the Commons picture is the same drawing in a thick ring, named the Honda standing hollyhock. Ours has the ring of the package's ringed crests, and its leaves reach 0.79 of the radius.
-
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, right page, fourth row, fourth column: 丸に左りはなれ葵 (measured, and drawn with compass and ruler) (右頁、四段目の四列目「丸に左りはなれ葵」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
-
-77 guides, 12 shapes, 145 steps.
+177 guides, 4 shapes, 211 steps.
 
 ## Five reverse hollyhocks in a thread ring · 糸輪に五つ裏葵 (`itowa-ni-itsutsu-ura-aoi`)
 

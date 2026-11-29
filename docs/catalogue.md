@@ -5,6 +5,7 @@
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | `mitsuba-aoi` | 三つ葉葵 | Three hollyhock leaves | aoi | base | none | hollyhock ×3 | 11356 |
+| 143 | `maru-ni-tachi-aoi` | 丸に立ち葵 | Standing hollyhock in a circle | aoi | form | ring-medium | hollyhock ×3 | 11658 |
 | 697 | `mitsu-tsuru-aoi` | 三つ蔓葵 | Three vining hollyhocks | aoi | form | none | hollyhock ×3 | 14642 |
 | 699 | `mitsu-tsuru-aoi-maru` | 三つ蔓葵丸 | Round of three vining hollyhocks | aoi | form | none | hollyhock ×3 | 12259 |
 | 542 | `mitsu-wari-aoi` | 三つ割り葵 | Three-part split hollyhock | aoi | form | none | hollyhock ×3 | 3114 |
@@ -13,8 +14,7 @@
 | 686 | `mutsu-aoi-guruma` | 六つ葵車 | Six hollyhocks in a wheel | aoi | count | none | hollyhock ×6 | 22704 |
 | 2 | `maru-ni-mitsuba-aoi` | 丸に三つ葉葵 | Three hollyhock leaves in a circle | aoi | frame | ring-medium | hollyhock ×3 | 11599 |
 | 687 | `matsuba-aoi` | 松葉葵 | Pine-needle hollyhock | aoi | arrangement | none | hollyhock ×2 | 2395 |
-| 142 | `tachi-aoi` | 立ち葵 | Standing hollyhock | aoi | arrangement | none | hollyhock ×3 | 11506 |
-| 143 | `maru-ni-tachi-aoi` | 丸に立ち葵 | Standing hollyhock in a circle | aoi | frame | ring-medium | hollyhock ×3 | 11658 |
+| 142 | `tachi-aoi` | 立ち葵 | Standing hollyhock | aoi | arrangement | none | hollyhock ×3 | 9102 |
 | 518 | `itowa-ni-itsutsu-ura-aoi` | 糸輪に五つ裏葵 | Five reverse hollyhocks in a thread ring | aoi | arrangement | ring-thread | hollyhock ×5 | 6417 |
 | 685 | `ken-mitsu-aoi` | 剣三つ葵 | Three hollyhock leaves with swords | aoi | combination | none | hollyhock ×3, sword ×3 | 13385 |
 | 821 | `mizu-ni-aoi` | 水に葵 | Hollyhock in running water | aoi | combination | none | hollyhock ×3, stream ×1 | 5523 |

@@ -4,6 +4,7 @@ import type { Construction } from "../render";
 /** Each crest's module, imported when it is asked for: a bundler makes a small chunk of each. */
 export const LOADERS: Record<string, () => Promise<{ default: string }>> = {
   "mitsuba-aoi": () => import("../crests/mitsuba-aoi.js"),
+  "maru-ni-tachi-aoi": () => import("../crests/maru-ni-tachi-aoi.js"),
   "mitsu-tsuru-aoi": () => import("../crests/mitsu-tsuru-aoi.js"),
   "mitsu-tsuru-aoi-maru": () => import("../crests/mitsu-tsuru-aoi-maru.js"),
   "mitsu-wari-aoi": () => import("../crests/mitsu-wari-aoi.js"),
@@ -13,7 +14,6 @@ export const LOADERS: Record<string, () => Promise<{ default: string }>> = {
   "maru-ni-mitsuba-aoi": () => import("../crests/maru-ni-mitsuba-aoi.js"),
   "matsuba-aoi": () => import("../crests/matsuba-aoi.js"),
   "tachi-aoi": () => import("../crests/tachi-aoi.js"),
-  "maru-ni-tachi-aoi": () => import("../crests/maru-ni-tachi-aoi.js"),
   "itowa-ni-itsutsu-ura-aoi": () => import("../crests/itowa-ni-itsutsu-ura-aoi.js"),
   "ken-mitsu-aoi": () => import("../crests/ken-mitsu-aoi.js"),
   "mizu-ni-aoi": () => import("../crests/mizu-ni-aoi.js"),
@@ -890,6 +890,7 @@ export const LOADERS: Record<string, () => Promise<{ default: string }>> = {
 /** Each crest's construction and its text, imported when its steps or its text are asked for. */
 export const STEP_LOADERS: Record<string, () => Promise<{ default: Construction; description: { en: string; ja: string } }>> = {
   "mitsuba-aoi": () => import("../steps/mitsuba-aoi.js"),
+  "maru-ni-tachi-aoi": () => import("../steps/maru-ni-tachi-aoi.js"),
   "mitsu-tsuru-aoi": () => import("../steps/mitsu-tsuru-aoi.js"),
   "mitsu-tsuru-aoi-maru": () => import("../steps/mitsu-tsuru-aoi-maru.js"),
   "mitsu-wari-aoi": () => import("../steps/mitsu-wari-aoi.js"),
@@ -899,7 +900,6 @@ export const STEP_LOADERS: Record<string, () => Promise<{ default: Construction;
   "maru-ni-mitsuba-aoi": () => import("../steps/maru-ni-mitsuba-aoi.js"),
   "matsuba-aoi": () => import("../steps/matsuba-aoi.js"),
   "tachi-aoi": () => import("../steps/tachi-aoi.js"),
-  "maru-ni-tachi-aoi": () => import("../steps/maru-ni-tachi-aoi.js"),
   "itowa-ni-itsutsu-ura-aoi": () => import("../steps/itowa-ni-itsutsu-ura-aoi.js"),
   "ken-mitsu-aoi": () => import("../steps/ken-mitsu-aoi.js"),
   "mizu-ni-aoi": () => import("../steps/mizu-ni-aoi.js"),
