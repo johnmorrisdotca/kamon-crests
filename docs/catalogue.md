@@ -1,6 +1,6 @@
 # The catalogue
 
-868 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. Written by `pnpm data`; do not edit it by hand.
+869 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -55,6 +55,7 @@
 | 742 | `kaede-eda-maru` | 楓枝丸 | Maple bough in a thin ring | kaede | count | ring-thin | maple ×4 | 6026 |
 | 387 | `tatsutagawa` | 立田川 | Tatsuta River maple | kaede | combination | none | maple ×1, stream ×1 | 2695 |
 | 873 | `mukai-kakitsubata-bishi` | 向かい杜若菱 | Facing iris lozenge | kakitsubata | base | none | rock-iris ×2, diamond ×1 | 4684 |
+| 875 | `hitotsu-kakitsubata` | 一つ杜若 | Single iris | kakitsubata | arrangement | none | rock-iris ×1 | 4104 |
 | 146 | `kaji-no-ha` | 梶の葉 | Paper-mulberry leaf | kaji | base | none | paper-mulberry ×1 | 3742 |
 | 739 | `mitsuba-kaji-no-ha` | 三つ梶の葉 | Three paper-mulberry leaves | kaji | count | none | paper-mulberry ×3 | 10847 |
 | 150 | `maru-ni-kaji-no-ha` | 丸に梶の葉 | Paper-mulberry leaf in a circle | kaji | frame | ring-medium | paper-mulberry ×1 | 3840 |

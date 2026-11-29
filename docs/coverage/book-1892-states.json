@@ -1877,7 +1877,10 @@
       "status": "missing"
     },
     "17-L-3-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hitotsu-kakitsubata"
+      ]
     },
     "17-L-3-2": {
       "status": "drawn",
@@ -6192,8 +6195,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 763,
-      "missing": 449,
+      "drawn": 764,
+      "missing": 448,
       "held": 84
     },
     "frames": {
@@ -6271,8 +6274,8 @@
       },
       "17": {
         "cells": 32,
-        "drawn": 12,
-        "missing": 19,
+        "drawn": 13,
+        "missing": 18,
         "held": 1
       },
       "18": {
@@ -6591,8 +6594,8 @@
       },
       "17L": {
         "cells": 16,
-        "drawn": 6,
-        "missing": 10,
+        "drawn": 7,
+        "missing": 9,
         "held": 0
       },
       "18R": {
