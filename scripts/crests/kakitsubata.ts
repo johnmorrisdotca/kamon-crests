@@ -1,6 +1,6 @@
 // Rock irises (kakitsubata), measured from the labelled cells in the 1892 crest book.
 import { SHINSEN_MONCHO } from "./books.ts";
-import { hitotsuKakitsubataBuild, mukaiKakitsubataBishiBuild } from "./drawn/kakitsubata.ts";
+import { hitotsuKakitsubataBuild, mukaiKakitsubataBishiBuild, kakitsubataHanaNoMaruBuild } from "./drawn/kakitsubata.ts";
 import { defineCrest } from "./util.ts";
 
 export const mukaiKakitsubataBishi = defineCrest({
@@ -37,4 +37,22 @@ export const hitotsuKakitsubata = defineCrest({
   measured: "Frame 17, in units of the page: the cell's ring is taller than wide, about 150 pixels to each side and 154 up and down, drawn here as a circle of 96, so a unit is about 1.58 pixels. The ring's leaves are about 10 wide. The middle petal is about 51 wide, from 20 below the middle to its point near 85, and its drop runs from 28 to 54 below; the side petals are about 40 to 50 across, centred about 50 out and 40 below. The fan's tips stand 5 to 8 above the middle and the tall leaf's tip at 57. The folding leaves are about 9 wide and cross the level line 51 to 60 out, their corners near 38 out and 44 up, and their tips near 7 out and 12 up; the broad leaves inside them are 11 to 13 wide. The stalks cross the level line about 72 out and the buds lie 13 to 42 out and 55 to 79 up. The cell is freehand and uneven: its ring is flattened, its right petal is larger than its left, the right bud curls over more than the left, and the leaf lines differ from side to side. Here the ring is a circle, the left half is the right half mirrored, every leaf is a blade of two compass arcs, the folded tips are ruled, and the cell's outlines are white gaps.",
   source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "left page, third row, first column from the right: 一ッかきつばた", ja: "左頁、三段目、右から一列目「一ッかきつばた」" }, read: "2026-11-29", measured: true },
   build: hitotsuKakitsubataBuild,
+});
+
+export const kakitsubataHanaNoMaru = defineCrest({
+  id: "kakitsubata-hana-no-maru",
+  name: { en: "Iris flower roundel", ja: "杜若花の丸" },
+  reading: "かきつばたはなのまる",
+  romaji: "kakitsubata hana no maru",
+  frame: "ring-thread",
+  motifs: [{ motif: "rock-iris", count: 1, arrangement: "ring" }],
+  families: [],
+  aliases: [],
+  construction: {
+    en: "An iris is bent into a roundel inside a thin ring. Inside the ring a narrow leaf follows it up the left side from a point at the lower left, another follows it from the top down the right side to the knot, three narrow leaves sweep from the knot along the foot to their own points, and a broader leaf lies along the foot from the lower-left point toward the flower. The flower sits right of the middle: a heart-shaped petal with a white line down from its notch, five pointed fingers above it, a large round petal to the left, a pointed petal to the right that ends in a small knot beside the ring, and a small lens under each of the two lower petals. A half-open bud hangs at the top, with three small pointed petals above its round cup and two pointed petals below. A leaf curves from the bud down the left side to a point, a leaf curls from the flower over the left petal and down to a point, a leaf rises from the knot toward the bud, and a thin stalk with two small leaves stands above the fingers.",
+    ja: "細い輪の中に、杜若を丸く曲げて置きます。輪の内側では、細い葉が一枚、左下のとがった先から輪に沿って左側を上がります。もう一枚は、上から輪に沿って右側を結び目まで下がります。結び目からは細い葉を三枚、底に沿って流し、それぞれの先をとがらせます。底には、左下の先から花へ向かう少し幅の広い葉を置きます。花は中央より右にあります。ハート形の花びらを置き、切れ込みから下へ白い線を一本入れます。その上に先のとがった筋を五本並べます。左に大きな丸い花びら、右にとがった花びらを出し、右の花びらの先には、輪のそばに小さな結び目を置きます。下の二枚の花びらの下に、小さなレンズ形を一つずつ置きます。上には半分開いたつぼみを下げます。丸い形の上に小さなとがった花びらを三枚、下にとがった花びらを二枚付けます。葉は、つぼみから左側を下がってとがる一枚、花から左の花びらの上を巻いて下がる一枚、結び目からつぼみへ上がる一枚です。筋の上には、小さな葉を二枚付けた細い茎を立てます。",
+  },
+  measured: "Frame 17, in units of the page: the cell's ink is about 305 pixels across, drawn here as 192, so a unit is about 1.59 pixels. The outer line is about 3 wide and a second line runs about 12 inside it; the left lines cross the level line at 84, 73 and 66 left of the middle and the innermost pair ends in a point near (-40, -57). The curled leaf is 7 to 8 wide and ends near (-30, -52). The heart is about 39 wide, from 10 below the middle to its point at 50 below, on an upright line about 30 right of the middle; the fingers' tips stand 5 to 13 above the middle from 8 to 55 right; the left petal is about 37 across, the right petal runs from 50 to 80 right, and the knot lies 82 to 92 right and 22 to 26 below. The bud hangs from 88 to 30 above the middle. The lower leaf's upper edge passes (0, -77) and (17, -68). The cell is freehand: three thin leaf lines run from the knot along the foot and end free near (5, -80), (17, -83) and (35, -80), and the leaves are of uneven width. Here the outer line is a ring 3.1 wide, the space between it and the line inside it is a narrow leaf on each side that stops 1.8 short of the ring, each leaf is a blade between two compass arcs that share its tip, the three thin lines at the lower right are three narrow leaves with their tips where the cell's lines end, and the cell's outlines are white gaps.",
+  source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "left page, second row, first column from the right: 杜若花の丸", ja: "左頁、二段目、右から一列目「杜若花の丸」" }, read: "2026-11-29", measured: true },
+  build: kakitsubataHanaNoMaruBuild,
 });
