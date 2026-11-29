@@ -162,12 +162,16 @@ export const itowaMitsuYaBuild = (c: Builder, reach: number): void => {
 };
 
 /**
- * Two fletched ends crossed, 違い矢, as the ringed crest has them: each half a right angle from upright, the one whose nock is
- * at the upper right in front. Measured from a public picture of the ringed crest in units of the ring's outer radius: the shaft
- * 4.8 wide, reaching 71 to the nock and 78.5 to the foot, a white of 2.3 each side of it; a vane 27.3 out at the crossing, leaning
- * out 0.05 for each unit up; three white lines 2.7 wide, 7.7 apart, near each end; and a white of 2.3 where one passes under.
+ * Two fletched ends crossed, 違い矢, from the ringed print (frame 29, left page, second row, first column), in units of half a
+ * shaft's length (the shaft's ends, over the outer edges of its printed lines, 100 either side of the crossing): the shaft 4 across
+ * between the lines of its hollow print, a white line 3.2 wide each side of it; a vane 34.6 out at the crossing, leaning out 0.075
+ * for each unit up; its top, its foot and its bands rising 0.7 outwards; three white lines 3.7 wide and about 9 apart near each end;
+ * and a white line 3.2 wide where one passes under. The shafts lean 46.7 degrees each side of upright and their ends touch the ring.
+ * The print draws the two arrows unevenly (the vane ends rise 0.5 on one and 0.85 on the other); they are drawn alike.
  */
-const CROSSED: Fletch = { shaft: 2.4, gap: 2.3, nock: 71, foot: -78.5, wide: 27.3, lean: 0.05, slope: 2 / 3, top: 46.5, bottom: -75.7, bands: [-51.7, -43.9, -36.1, 7.8, 15.6, 23.4], band: 2.7 };
+const CROSSED: Fletch = { shaft: 2, gap: 3.2, nock: 100, foot: -100, wide: 34.6, lean: 0.075, slope: 0.7, top: 60.5, bottom: -93.5, bands: [-60.5, -51.8, -43.8, 12.1, 21.2, 30.3], band: 3.7 };
+const CROSSED_PARTING = 3.2;
+const CROSSED_LEAN = 46.7;
 const PARTING = 2.3;
 
 /** The two lines the shafts of a crossed pair lie on, `deg` each side of upright, through the point `up` above the centre. */
@@ -177,10 +181,10 @@ const crossLines = (c: Builder, placing: Placing, deg: number, up: number): void
 
 export const chigaiYaBuild = (c: Builder, part: string, reach: number): void => {
   const one = fletched(CROSSED);
-  const over = [vane(CROSSED, 1, PARTING), vane(CROSSED, -1, PARTING), shaftOf(CROSSED, PARTING)];
-  const { sets, placing, up } = centred([putAll(one.black, -45), [...putAll(one.white, -45), ...putAll(over, 45)], putAll(one.black, 45), putAll(one.white, 45)], reach, true);
+  const over = [vane(CROSSED, 1, CROSSED_PARTING), vane(CROSSED, -1, CROSSED_PARTING), shaftOf(CROSSED, CROSSED_PARTING)];
+  const { sets, placing, up } = centred([putAll(one.black, -CROSSED_LEAN), [...putAll(one.white, -CROSSED_LEAN), ...putAll(over, CROSSED_LEAN)], putAll(one.black, CROSSED_LEAN), putAll(one.white, CROSSED_LEAN)], reach, true);
   c.guideCircle(C0, reach);
-  crossLines(c, placing, 45, -up);
+  crossLines(c, placing, CROSSED_LEAN, -up);
   for (const i of [0, 2]) c.group(() => c.fill(part, toPath(carve(sets[i], sets[i + 1]), placing)));
 };
 

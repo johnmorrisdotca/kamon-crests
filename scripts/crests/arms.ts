@@ -52,8 +52,8 @@ export const narabiYa = defineCrest({
 
 export const maruNiChigaiYa = defineCrest({
   id: "maru-ni-chigai-ya",
-  measured: "The Wikimedia Commons picture 家紋-丸に違い矢, in units of the ring's outer radius, along and across each shaft: the shafts half a right angle from upright, crossing on the centre, 4.8 wide, 71 to the nock and 78.5 to the foot, a white of 2.3 each side; a vane 27.3 out at the crossing, leaning out 0.05 for each unit up; three white lines 2.7 wide and 7.7 apart near each end; a white of 2.3 where one arrow passes under. Checked against the 1892 crest book (frame 29, 丸に違矢). The ring and the white inside it are the package's measured ones.",
-  source: { ...SHINSEN_MONCHO, frame: 29, place: { en: "left page, second row, first column counted from the right: 丸に違矢 (compared; measured from a public picture, and drawn with compass and ruler)", ja: "左頁、二段目、右から一列目「丸に違矢」（見比べ用。寸法は公開されている図から測り、コンパスと定規で描いたもの）" }, read: READ },
+  measured: "Measured from the book's ringed cell 丸に違矢, in units of half a shaft's length over the outer edges of its printed lines (a shaft 200 long, 269 pixels, its ends 100 either side of the crossing, on the ring's inner line): each shaft 4 across between the lines of its hollow print, with a white line 3.2 wide each side; a vane 34.6 out at the crossing, leaning out 0.075 for each unit up; its top, its foot and its bands rising 0.7 outwards (0.5 on the one arrow, 0.85 on the other in the print, which is uneven); two bands of three white lines 3.7 wide and about 9 apart; a white line 3.2 wide where one arrow passes under; the shafts 46.7 degrees each side of upright (51.8 and 41.6 in the print). The ring is 0.164 of its outer radius, from the outer edge of its outer printed line to the inner edge of the inner one. The book draws in outline; its lines are the white lines here.",
+  source: { ...SHINSEN_MONCHO, frame: 29, place: { en: "left page, second row, first column counted from the right: 丸に違矢 (measured, and drawn with compass and ruler)", ja: "左頁、二段目、右から一列目「丸に違矢」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   name: { en: "Crossed arrows in a circle", ja: "丸に違い矢" },
   reading: "まるにちがいや",
   romaji: "maru ni chigai ya",
@@ -62,12 +62,12 @@ export const maruNiChigaiYa = defineCrest({
   families: [],
   aliases: ["crossed arrows in a ring", "ringed crossed arrows"],
   construction: {
-    en: "The feathered ends of two arrows crossed on the centre inside a ring about a tenth of the diameter thick, each half a right angle from upright; the one whose nock is at the upper right passes over, a narrow white each side of it. The feet of the shafts are a narrow white line from the ring.",
-    ja: "直径の約10分の1の太さの輪の中に、二本の矢の羽の部分を、中心で交差させて収めます。どちらも垂直から45度傾け、矢筈が右上にある矢を手前にし、その両側に細い白を残します。軸の下の端は、輪から細い白線一本分だけ離します。",
+    en: "The feathered ends of two arrows crossed on the centre inside a ring about a sixth of the radius thick, each about 47 degrees from upright; the one whose nock is at the upper right passes over, a white line each side of it. The ends of the shafts touch the ring's inner edge.",
+    ja: "半径の約6分の1の太さの輪の中に、二本の矢の羽の部分を、中心で交差させて収めます。どちらも垂直から約47度傾け、矢筈が右上にある矢を手前にし、その両側に白い線を残します。軸の両端は輪の内側の縁に触れます。",
   },
   build(c) {
-    const inner = c.ring("ring-medium");
-    chigaiYaBuild(c, "arrow", inner - RING_GAP);
+    const inner = c.ring("ring-medium", R, 0.164 * R);
+    chigaiYaBuild(c, "arrow", inner);
   },
 });
 
