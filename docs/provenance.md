@@ -8831,7 +8831,9 @@ Two bars crossing square, each about a fifth of the cross's length across. Four 
 
 同じ太さの二本の棒を直角に交わらせます。棒の太さは全長の約5分の1です。腕の縁に沿う直線四本と、腕の先に沿う直線四本を端から端まで引き、腕の先の角は外円の上に置きます。
 
-Measured: Three public pictures of the ringed cross, read along the level line through the centre and across an arm, in each picture's own units (the Wikimedia Commons pictures Japanese Crest maru ni jyuji, Maru ni Jūmonji - Hongō and Maru ni Jūmonji - Hongō Miyakonojō Shimazu): an arm is 0.212, 0.245 and 0.202 of the length from one arm's end to the opposite one's, the median 0.212. No unringed picture was found, so the cross is the ringed crest's.
+Measured: Measured from the cell of the ringed cross (the book prints no plain one), at the middle of its printed lines: an arm is 57.5 pixels across, the cross 261 pixels from one arm's end to the opposite one's (the diameter of the ring's inner circle), so an arm is 0.22 of the length.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, left page, fourth row, second column counted from the right: 丸ニ十文字 (measured, and drawn with compass and ruler) (左頁、四段目、右から二列目「丸ニ十文字」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 9 guides, 1 shapes, 14 steps.
 
@@ -8857,13 +8859,15 @@ A cross whose four arms reach the ring, the arms as thick as the ring, which is 
 
 ## Plain cross in a circle · 丸に十文字 (`maru-ni-jumonji`)
 
-A cross inside a ring about a tenth of the diameter thick, its arms 32 across, the corners of their ends on a circle 0.9 of the ring's inner radius, so a white gap is left between each arm and the ring.
+A cross whose four arms run out into a ring about a tenth of the diameter thick, so the ring and the cross are one black piece and four white quadrants are left, each between two arm edges and an arc of the ring's inner circle. The arms are 0.36 of the outer radius across.
 
-直径の約10分の1の太さの輪の中に、腕の太さ32の十字を置きます。腕の先の角は輪の内側の半径の0.9の円の上にあり、輪との間に白いすき間が残ります。
+直径の約10分の1の太さの輪に、四本の腕が輪までのびる十字を置きます。輪と十字は一つの黒い形になり、腕の縁二本と輪の内側の円の弧にかこまれた白い四つの部分が残ります。腕の太さは外円の半径の約0.36です。
 
-Measured: The same three pictures, read along the level line through the centre as parts of the ring's inner width: ring 0.081, 0.081 and 0.089 of the outer diameter (the package's 0.087), the cross's length 0.963, 0.837 and 0.876 of the inner width (median 0.876) and an arm 0.204, 0.206 and 0.177 of it (median 0.204), so a white gap is left between each arm's end and the ring, 0.015, 0.068 and 0.052 of the diameter. The third picture is the Miyakonojō Shimazu crest.
+Measured: Measured from the book's cell on the frame's pixels, outer edge of the outer circle 157.9 from the centre: the ring 0.175 of the outer radius from its outer edge to the middle of its inner line (the package's 0.175), the arms 57.5 across between the middle of their lines, 0.364 of the outer radius. The arms end in the ring, as printed, so the ring and the cross are one black piece. The print is a little uneven (the vertical arm 59 across, the level one 56); the drawing makes the arms equal.
 
-11 guides, 2 shapes, 20 steps.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, left page, fourth row, second column counted from the right: 丸ニ十文字 (measured, and drawn with compass and ruler) (左頁、四段目、右から二列目「丸ニ十文字」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+6 guides, 2 shapes, 14 steps.
 
 ## Floral cross in a lozenge · クルス菱 (`kurusu-bishi`)
 

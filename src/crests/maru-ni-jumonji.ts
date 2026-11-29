@@ -2,7 +2,7 @@
 
 /**
  * The crest 丸に十文字 (Plain cross in a circle), `maru-ni-jumonji`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 2 shapes, 350 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 2 shapes, 448 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-16.8 0a79.2 79.2 0 1 1-158.4 0 79.2 79.2 0 1 1 158.4 0z\"/><path d=\"M84 30.83h32v53.17h53.17v32h-53.17v53.17h-32v-53.17h-53.17v-32h53.17z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-16.8 0a79.2 79.2 0 1 1-158.4 0 79.2 79.2 0 1 1 158.4 0z\"/><path d=\"M196 100a96 96 0 0 0-1.61-17.52h-76.87v-76.87a96 96 0 0 0-35.04 0v76.87h-76.87a96 96 0 0 0 0 35.04h76.87v76.87a96 96 0 0 0 35.04 0v-76.87h76.87a96 96 0 0 0 1.61-17.52z\"/></svg>";
 
 export default svg;
 export { svg };

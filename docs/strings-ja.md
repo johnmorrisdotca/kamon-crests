@@ -2735,6 +2735,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `ken-ume-janome` source, place | 左頁、二段目、右から二列目「けんむめじやの目」（寸法を測り、コンパスと定規で描いたもの） | left page, second row, second column from the right: けんむめじやの目 (measured, and drawn with compass and ruler) |
 | `jumonji` name | 十文字 (じゅうもんじ) | Plain cross |
 | `jumonji` construction | 同じ太さの二本の棒を直角に交わらせます。棒の太さは全長の約5分の1です。腕の縁に沿う直線四本と、腕の先に沿う直線四本を端から端まで引き、腕の先の角は外円の上に置きます。 | Two bars crossing square, each about a fifth of the cross's length across. Four lines along the arms' edges and four across their ends are ruled full length; the corners of the arm ends stand on the outer circle. |
+| `jumonji` source, place | 左頁、四段目、右から二列目「丸ニ十文字」（寸法を測り、コンパスと定規で描いたもの） | left page, fourth row, second column counted from the right: 丸ニ十文字 (measured, and drawn with compass and ruler) |
 | `mitsuwari-kurusu` name | 三つ割りクルス (みつわりくるす) | Three divided floral crosses |
 | `mitsuwari-kurusu` construction | 丸い地を打ち、その縁に置いた三つの中心からそれぞれ二本の弧を引きます。花びらの境、中央の三つのとがり、縁の三つの小さなとがりを白く残します。 | Strike the round field and draw three pairs of arcs about centres on its rim. Leave the petal seams, the three central darts and the three small rim darts white. |
 | `mitsuwari-kurusu` source, place | 左頁、一段目、右から一列目「三ッワリくるす」（寸法を測り、コンパスと定規で描いたもの） | left page, row 1, first column from the right: 三ッワリくるす (measured, and drawn with compass and ruler) |
@@ -2742,7 +2743,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-juji` construction | 十字の四本の腕を輪まで伸ばし、腕の太さを輪と同じ（直径の約10分の1）にします。 | A cross whose four arms reach the ring, the arms as thick as the ring, which is about a tenth of the diameter. |
 | `maru-ni-juji` family | 島津 (しまづ) | Shimazu |
 | `maru-ni-jumonji` name | 丸に十文字 (まるにじゅうもんじ) | Plain cross in a circle |
-| `maru-ni-jumonji` construction | 直径の約10分の1の太さの輪の中に、腕の太さ32の十字を置きます。腕の先の角は輪の内側の半径の0.9の円の上にあり、輪との間に白いすき間が残ります。 | A cross inside a ring about a tenth of the diameter thick, its arms 32 across, the corners of their ends on a circle 0.9 of the ring's inner radius, so a white gap is left between each arm and the ring. |
+| `maru-ni-jumonji` construction | 直径の約10分の1の太さの輪に、四本の腕が輪までのびる十字を置きます。輪と十字は一つの黒い形になり、腕の縁二本と輪の内側の円の弧にかこまれた白い四つの部分が残ります。腕の太さは外円の半径の約0.36です。 | A cross whose four arms run out into a ring about a tenth of the diameter thick, so the ring and the cross are one black piece and four white quadrants are left, each between two arm edges and an arc of the ring's inner circle. The arms are 0.36 of the outer radius across. |
+| `maru-ni-jumonji` source, place | 左頁、四段目、右から二列目「丸ニ十文字」（寸法を測り、コンパスと定規で描いたもの） | left page, fourth row, second column counted from the right: 丸ニ十文字 (measured, and drawn with compass and ruler) |
 | `maru-ni-jumonji` family | 島津 (しまづ) | Shimazu |
 | `kurusu-bishi` name | クルス菱 (くるすびし) | Floral cross in a lozenge |
 | `kurusu-bishi` construction | 菱の四つの角の外に、三つのふくらみのある飾りを置きます。内側には花形の十字を収め、四本の腕の間に広がる葉を置き、中心を丸くします。 | A lozenge has a three-lobed cap outside each corner. A floral cross fills the middle, with flared leaves between its four arms and a round centre. |
