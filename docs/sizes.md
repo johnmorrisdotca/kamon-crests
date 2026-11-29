@@ -64,6 +64,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `maru-ni-tachibana` | 14801 | many fine details |
 | `yatsu-choji` | 6198 | many fine details |
 | `kokonotsu-choji` | 6903 | many fine details |
+| `nadeshiko-no-maru` | 6346 | many fine details |
 | `eda-maru-nanten` | 17393 | many fine details |
 | `eda-nanten` | 12580 | many fine details |
 | `daki-nanten` | 20294 | many fine details |

@@ -10,6 +10,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **撫子の丸 (`nadeshiko-no-maru`).** A spray of pinks in a thin ring with the branch as a second line inside its left side: a five-petalled toothed flower on a stalk, a second flower hanging in side view, and long leaves round them. Measured from frame 24 of the 1892 crest book.
 - **環木瓜 (`kan-mokko`).** A four-petalled flower inside four broad curled bands, long ones above and below and deeper ones at the sides. Measured from frame 44 of the 1892 crest book.
 - **三つ割り木瓜 (`mitsuwari-mokko`).** Three quinces with their hearts on one circle, each cut in half by it: half a flower, its curled band, one broad inward lobe and the inner halves of two side lobes. Measured from frame 44 of the 1892 crest book.
 - **細川九曜 (`hosokawa-kuyo`).** A large disc with eight smaller ones clear of it on a circle round it. Measured from frame 10 of the 1892 crest book.
