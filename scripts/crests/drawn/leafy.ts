@@ -3,8 +3,9 @@
 // (伊呂波分新撰紋帳: frame 17 for the oak, frame 14 for the water plantain, frame 28 for the quince).
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
-import { DEG, arcTo, carve, carveWhere, circleCircle, circleThrough, disc, lineCircle, mirrored, nearest, onPage, reversed, rotated, seg, shortArc, thickArc, thickSeg, toPath, touch, vadd, vdist, vsub, vunit } from "../../construct/compass.ts";
+import { DEG, arcTo, carve, carveWhere, circleCircle, circleThrough, disc, mirrored, nearest, onPage, reversed, rotated, seg, shortArc, thickArc, thickSeg, toPath, touch, vdist } from "../../construct/compass.ts";
 import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
+import { leafMaple } from "../library/leaf-maple.ts";
 import { curledBand } from "./quince-band.ts";
 
 const polygon = (points: V[]): Region => points.map((p, i) => seg(p, points[(i + 1) % points.length]));
@@ -230,67 +231,15 @@ export const longLast = (loops: Region[]): Region[] => {
   return turned.sort((a, b) => long(a[a.length - 1]) - long(b[b.length - 1]));
 };
 
-/** Where the maple's veins meet: the middle of its small ring, a grid point on the axis. */
-const MAPLE_FOOT: V = [0, -42];
-/** Every lobe is the lens between two circles of this width on grid points. */
-const MAPLE_LOBE = 87;
-/** The top lobe's two circles: they cross at its tip, (0, 96), and above the ring. */
-const MAPLE_TOP: [V, V] = [[-63, 36], [63, 36]];
-/**
- * The right side's lobes, from the top down. Each lens starts across the axis, so that it leans up from its vein to its tip; the
- * lowest two run on under the leaf and meet below the ring.
- */
-const MAPLE: [V, V][] = [[[81, -51], [4, 60]], [[17, -102], [49, 33]], [[-40, -76], [57, 3]]];
-/** The veins end on this circle about the crest's centre, a little short of every tip. */
-const MAPLE_VEINS = 92;
-/** The stem's flat end, and half its width there. */
-const MAPLE_STEM: V = [4, -97];
-
-/**
- * The maple leaf, 紅葉: seven pointed lobes about a small ring low on the leaf, each the lens between two arcs of one width, the
- * top one the longest and each pair shorter down to the lowest; a straight white vein from the ring towards every tip; and a short
- * stem under the ring, wider at its flat end, cut a white line short of the lowest lobes.
- */
+/** The seven lobes of 44 L3 C4 fan from a shallow crescent above their broad stem. */
 export const momijiBuild = (c: Builder, part: string, reach: number): void => {
-  const placing: Placing = { k: reach / 100 };
-  const flip = (p: V): V => [-p[0], p[1]];
-  const [top, ...lobes] = [MAPLE_TOP, ...MAPLE].map(([a, b]) => {
-    const [one, other] = circleCircle(a, MAPLE_LOBE, b, MAPLE_LOBE);
-    const [foot, tip] = vdist(one, MAPLE_FOOT) < vdist(other, MAPLE_FOOT) ? [one, other] : [other, one];
-
-    return { tip, lens: [shortArc({ c: a, r: MAPLE_LOBE }, foot, tip), shortArc({ c: b, r: MAPLE_LOBE }, tip, foot)] as Region };
-  });
-  const tips: V[] = [top.tip, ...lobes.flatMap((lobe) => [lobe.tip, flip(lobe.tip)])];
-  // A vein: the white between two lines a line's width apart, from the ring to the circle the veins end on.
-  const sides = (tip: V): [V, V][] => {
-    const d = vunit(vsub(tip, MAPLE_FOOT));
-
-    return [1, -1].map((k): [V, V] => {
-      const from: V = [MAPLE_FOOT[0] - k * d[1], MAPLE_FOOT[1] + k * d[0]];
-
-      return [from, nearest(lineCircle(from, vadd(from, d), [0, 0], MAPLE_VEINS), tip)];
-    });
-  };
-  const veins = tips.map((tip): Region => {
-    const [[a, b], [e, f]] = sides(tip);
-
-    return [seg(a, b), shortArc({ c: [0, 0], r: MAPLE_VEINS }, b, f), seg(f, e), seg(e, a)];
-  });
-  const white = [...veins, disc(MAPLE_FOOT, 7)];
-  const right = carve(lobes.map((lobe) => lobe.lens), white);
-  const under: Circle = { c: MAPLE[2][1], r: MAPLE_LOBE + 2 };
-  const stem = carve([polygon([flip(MAPLE_STEM), vadd(MAPLE_FOOT, [0, -8]), MAPLE_STEM])], [disc(under.c, under.r), disc(flip(under.c), under.r)]);
-  for (const r of [100, MAPLE_VEINS]) c.guideCircle(C0, r * placing.k);
-  for (const r of [7, 5]) c.guideCircle(onPage(MAPLE_FOOT, placing), r * placing.k);
-  for (const at of [MAPLE_TOP, ...MAPLE].flat()) c.guideCircle(onPage(at, placing), MAPLE_LOBE * placing.k);
-  for (const at of [under.c, flip(under.c)]) c.gapCircle(onPage(at, placing), under.r * placing.k);
-  for (const tip of tips) for (const [from, to] of sides(tip)) c.guideLine(onPage(from, placing), onPage(to, placing));
-  for (const end of [MAPLE_STEM, flip(MAPLE_STEM)]) c.guideLine(onPage(MAPLE_FOOT, placing), onPage(end, placing));
-  c.guideLine(onPage(flip(MAPLE_STEM), placing), onPage(MAPLE_STEM, placing));
-  c.fill(part, toPath(longLast(carve([top.lens], white)), placing));
-  for (const loops of [right, right.map((loop) => loop.map(mirrored))]) c.fill(part, toPath(longLast(loops), placing));
+  c.precision(3);
+  c.guideCircle(C0, reach);
+  const centre: V = [0, -reach * .38];
+  const length = reach * 1.35;
+  const stem = polygon([[-.052, -.14], [.052, -.14], [.134, -.44], [-.134, -.44]]);
   c.group(() => {
-    c.fill(part, toPath(stem, placing));
-    c.fill(part, toPath([disc(MAPLE_FOOT, 5)], placing));
+    c.fill(part, toPath([stem], { k: length, at: centre }));
+    leafMaple.build(c, centre, 0, length, { motif: part, profile: "crescent", stalk: false, veinBow: [.092, .052] });
   });
 };
