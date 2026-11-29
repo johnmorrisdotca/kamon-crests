@@ -2541,8 +2541,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `sumitate-hoso-izutsu` construction | 細い材を四本組み、正方形の隅で立てます。中の穴は全体の幅の約半分を占め、材の端は交わるところから外へ出ます。 | Four narrow rails stand on the corner of a square. The space inside covers about half the width of the whole drawing, and the rail ends project well past their crossings. |
 | `sumitate-hoso-izutsu` source, place | 右頁、四段目、右から一列目「角立細いづつ」 | right page, fourth row, first column from the right: 角立細いづつ |
 | `sumitate-izutsu` name | 隅立て井筒 (すみたていづつ) | Well curb on point |
-| `sumitate-izutsu` construction | 幅のある材を四本組み、井筒を隅で立てます。中央の穴は正方形で、外へ出る材の端は対になるよう直線でそろえます。 | Four broad rails form a well curb turned onto one corner. The inner hole is square and each pair of projecting ends is cut with the same straight edges. |
-| `sumitate-izutsu` source, place | 右頁、三段目、右から一列目「角立いづつ」 | right page, third row, first column from the right: 角立いづつ |
+| `sumitate-izutsu` construction | 四本の材を直角に組んで井筒を作り、半分の直角だけ回して隅で立てます。材の幅は中央の正方形の穴の幅とほぼ同じで、材の端は、交わるところから材の半分の長さの5分の1ほど外に出ます。いちばん外の角は外円の上に置きます。 | Four rails cross square to make a well curb, turned half a right angle so that it stands on a corner. Each rail is about as wide as the square hole is across, and its ends stand out about a fifth of its half-length past the crossings. The outermost corners stand on the outer circle. |
+| `sumitate-izutsu` source, place | 右頁、三段目、右から一列目「角立いづつ」（寸法を測り、コンパスと定規で描いたもの） | right page, third row, first column counted from the right: 角立いづつ (measured, and drawn with compass and ruler) |
 | `maru-ni-izutsu` name | 丸に井筒 (まるにいづつ) | Well curb in a circle |
 | `maru-ni-izutsu` construction | 辺を縦横にそろえた井筒を、直径の約10分の1の太さの輪の中に、いちばん外の角が輪に触れないよう少し離して収めます。 | The well curb, standing square, inside a ring about a tenth of the diameter thick, its outermost corners a narrow white from the ring. |
 | `fusen-izutsu` name | 浮線井筒 (ふせんいづつ) | Floating-line well curb |

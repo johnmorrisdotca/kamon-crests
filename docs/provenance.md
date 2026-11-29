@@ -7991,13 +7991,13 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Well curb on point · 隅立て井筒 (`sumitate-izutsu`)
 
-Four broad rails form a well curb turned onto one corner. The inner hole is square and each pair of projecting ends is cut with the same straight edges.
+Four rails cross square to make a well curb, turned half a right angle so that it stands on a corner. Each rail is about as wide as the square hole is across, and its ends stand out about a fifth of its half-length past the crossings. The outermost corners stand on the outer circle.
 
-幅のある材を四本組み、井筒を隅で立てます。中央の穴は正方形で、外へ出る材の端は対になるよう直線でそろえます。
+四本の材を直角に組んで井筒を作り、半分の直角だけ回して隅で立てます。材の幅は中央の正方形の穴の幅とほぼ同じで、材の端は、交わるところから材の半分の長さの5分の1ほど外に出ます。いちばん外の角は外円の上に置きます。
 
-Measured: The axis through the opening and a pair of opposite projecting ends turns 45 degrees from the square form. The small opening retains the relative size of the printed well curb.
+Measured: Measured from the book's cell, in its pixels, with the print turned upright (its bars lie about 5 degrees past a half right angle, taken as exactly a half): the square hole 64 across from the middle of one printed line to the middle of the other (59.8 between their facing edges); the outer edges of the two upright bars 188.6 apart and of the two level bars 190 apart, taken as square, 94.3 from the middle; the bars' ends 238.4 apart, 119.1 from the middle. The print is a little off square and off round; the drawing takes the hole 30 from the middle to its edges, the bars' outer edges 94 and their ends 119, so that the bars are 64 wide and the ends stand out 25 past the crossings.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 6, right page, third row, first column from the right: 角立いづつ (右頁、三段目、右から一列目「角立いづつ」); public domain (保護期間満了); read 2026-11-27.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 6, right page, third row, first column counted from the right: 角立いづつ (measured, and drawn with compass and ruler) (右頁、三段目、右から一列目「角立いづつ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 13 guides, 1 shapes, 18 steps.
 
