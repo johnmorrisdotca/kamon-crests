@@ -5822,7 +5822,10 @@
       ]
     },
     "43-L-1-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hitotsu-bishi"
+      ]
     },
     "43-L-1-2": {
       "status": "missing"
@@ -6234,8 +6237,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 777,
-      "missing": 435,
+      "drawn": 778,
+      "missing": 434,
       "held": 84
     },
     "frames": {
@@ -6469,8 +6472,8 @@
       },
       "43": {
         "cells": 32,
-        "drawn": 19,
-        "missing": 11,
+        "drawn": 20,
+        "missing": 10,
         "held": 2
       },
       "44": {
@@ -6945,8 +6948,8 @@
       },
       "43L": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 5,
+        "drawn": 12,
+        "missing": 4,
         "held": 0
       },
       "44R": {

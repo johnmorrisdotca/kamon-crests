@@ -236,12 +236,12 @@ export const sangaiBishi = defineCrest({
 
 /**
  * A single lozenge 菱, wider than it is high: its side corners at the ends of the level line through the centre, on the circle of
- * `reach`, and its top and bottom corners on the upright line, 0.69 of that out (the proportion of a ringed lozenge measured as
- * 0.798 across the half-width and 0.551 up the half-height). Each side is a line ruled full length.
+ * `reach`, and its top and bottom corners on the upright line, 0.76 of that out (the book's 菱 is 330 pixels across and 252 high at the
+ * outer edge of its outline). Each side is a line ruled full length.
  */
 const hitotsuBishiBuild = (c: Builder, part: string, reach: number): void => {
   const placing: Placing = { k: reach / 100 };
-  const [a, b] = [100, 69];
+  const [a, b] = [100, 76];
   c.guideCircle(C0, reach);
   c.guideCircle(C0, b * placing.k);
   c.guideLine(onPage([-a, 0], placing), onPage([a, 0], placing));
@@ -251,9 +251,11 @@ const hitotsuBishiBuild = (c: Builder, part: string, reach: number): void => {
   c.fill(part, toPath([polygon(lozenge)], placing));
 };
 
+const BISHI_PLACE = { en: "left page, first row, first column counted from the right: ひし (measured, and drawn with compass and ruler)", ja: "左頁、一段目、右から一列目「ひし」（寸法を測り、コンパスと定規で描いたもの）" };
+
 export const hitotsuBishi = defineCrest({
   id: "hitotsu-bishi",
-  measured: "The Wikimedia Commons picture Kamon Maru ni Hitotsubishi, read along the level and upright lines through the centre as parts of the ring's diameter: the lozenge 0.798 across and 0.551 high, so 0.69; its ring 0.090. No unringed picture was found, so the lozenge is the ringed crest's.",
+  measured: "Measured from the book's cell at the outer edge of its outline: the lozenge is 330 pixels across and 252 high, so its top and bottom corners stand 0.76 as far from the centre as its side corners.",
   name: { en: "Single lozenge", ja: "一つ菱" },
   reading: "ひとつびし",
   romaji: "hitotsu-bishi",
@@ -262,18 +264,18 @@ export const hitotsuBishi = defineCrest({
   families: [],
   aliases: ["one lozenge", "lozenge", "hishi", "hitotsubishi", "ichimai bishi"],
   construction: {
-    en: "One lozenge wider than it is high. Its side corners are where the level line through the centre meets the outer circle, and its top and bottom corners are where the upright line meets a circle 0.69 of the radius; each side is a line ruled full length.",
-    ja: "横の長い菱形を一つ置きます。左右の角は、中心を通る横の線が外円と交わる点、上下の角は、縦の線が半径の0.69の円と交わる点です。辺はどれも端から端まで引いた直線です。",
+    en: "One lozenge wider than it is high. Its side corners are where the level line through the centre meets the outer circle, and its top and bottom corners are where the upright line meets a circle 0.76 of the radius; each side is a line ruled full length.",
+    ja: "横の長い菱形を一つ置きます。左右の角は、中心を通る横の線が外円と交わる点、上下の角は、縦の線が半径の0.76の円と交わる点です。辺はどれも端から端まで引いた直線です。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 43, place: BISHI_PLACE, read: "2026-11-29", measured: true },
   build(c) {
-    // Proportion measured from a public picture of the ringed crest (Wikimedia Commons, Kamon Maru ni Hitotsubishi): across 0.798 of the ring's diameter, up 0.551: 0.69.
     hitotsuBishiBuild(c, "diamond", R);
   },
 });
 
 export const maruNiHitotsuBishi = defineCrest({
   id: "maru-ni-hitotsu-bishi",
-  measured: "The same picture as the single lozenge: ring 0.088 to 0.092 of the diameter, white between ring and lozenge 0.012, lozenge 0.798 across and 0.551 high.",
+  measured: "The lozenge is the book's 菱 (frame 43, left page, first row, first column from the right), 330 pixels across and 252 high at the outer edge of its outline, so 0.76; the book prints no ringed one, so the ring is the package's medium ring and the white between ring and lozenge the package's.",
   name: { en: "Single lozenge in a circle", ja: "丸に一つ菱" },
   reading: "まるにひとつびし",
   romaji: "maru ni hitotsu-bishi",
@@ -285,6 +287,7 @@ export const maruNiHitotsuBishi = defineCrest({
     en: "The single lozenge laid out inside a ring about a tenth of the diameter thick, its side corners a narrow white from the ring.",
     ja: "直径の約10分の1の太さの輪の内側に、左右の角が輪に触れないよう細い白を残して、一つ菱を割り付けます。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "the lozenge only, left page, first row, first column counted from the right: ひし (measured, and drawn with compass and ruler)", ja: "菱の形だけ。左頁、一段目、右から一列目「ひし」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
     hitotsuBishiBuild(c, "diamond", inner - RING_GAP);
