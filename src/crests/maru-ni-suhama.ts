@@ -2,7 +2,7 @@
 
 /**
  * The crest 丸に州浜 (Sandbar tray in a circle), `maru-ni-suhama`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 2 shapes, 457 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 2 shapes, 470 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-16.8 0a79.2 79.2 0 1 1-158.4 0 79.2 79.2 0 1 1 158.4 0z\"/><path d=\"M147.68 96.56a48 48 0 0 0-47.68-53.56 48 48 0 0 0-47.68 53.56 32 32 0 0 0 3.75 58.52 32 32 0 0 0 40.44-42.46l3.49-2.62 3.49 2.62a32 32 0 0 0 40.44 42.46 32 32 0 0 0 3.75-58.52z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-15.07 0a80.93 80.93 0 1 1-161.86 0 80.93 80.93 0 1 1 161.86 0z\"/><path d=\"M153.35 88.73a53.7 53.7 0 0 0-53.35-59.83 53.7 53.7 0 0 0-53.35 59.83 36 36 0 0 0 0.1 65.99 36 36 0 0 0 48.32-44.95l4.93-8.57 4.93 8.57a36 36 0 0 0 48.32 44.95 36 36 0 0 0 0.1-65.99z\"/></svg>";
 
 export default svg;
 export { svg };

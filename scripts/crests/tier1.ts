@@ -112,13 +112,15 @@ const suhamaBuild = (c: Builder, o: Lobes): void => {
 
 /**
  * The sandbar tray 州浜: a round lobe above two round lobes side by side, a narrow slit between the lower two that rises to a
- * little roof. Three circles, 67 about (0, 29) and 44 about (-46, -24) and (46, -24); the top of the upper lobe stands on the outer
- * circle. The slit's roof is two ruled lines through the point (0, -4) that meet the lower circles 5 either side and 8 below the middle.
+ * little roof. Three circles, 66.3 about (0, 29.6) and 44.5 about (-48, -18.6) and (48, -18.6), the tray as the ringed print has it
+ * taken out of its ring and set on the smallest circle that holds the three lobes, so the top of the upper lobe and the outsides
+ * of the lower lobes stand on the outer circle. The slit's roof is two ruled lines through the point (0, 6.7) that meet the lower
+ * circles 6 either side and 4 below the middle.
  */
 export const suhama = defineCrest({
   id: "suhama",
-  measured: "The Wikimedia Commons picture Japanese Crest Suhama, read in its own units from the circles its outline is made of: the upper lobe 160.4 across the radius about a point 126.6 above the lower lobes' centres, the lower lobes 106 across the radius and 220.9 apart, so the slit between them is 8.9 wide, with a small roof at 78.1 under the upper lobe's centre; that is 0.661, 0.790 and 0.689 of the upper radius. The 1892 crest book draws it in a ring as 丸にすはま (frame 45, left page, row 1, column 3) with the same three lobes and the slit, the lobes a little wider apart; its plain 州浜 beside it (column 4) has no slit, its three lobes run together. The drawing takes 67, 44 and 46, so every width is a whole number.",
-  source: { ...SHINSEN_MONCHO, frame: 45, place: { en: "left page, first row, third column: 丸にすはま, the same three lobes in a ring (measured, and drawn with compass and ruler)", ja: "左頁、一段目の三列目「丸にすはま」、輪の中の同じ三つの丸（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
+  measured: "Measured from the book's cell 丸にすはま, in its pixels, at the outer edge of the printed outline, from the ring's centre (the ring's outer edge 152.1 from it): the upper lobe 85.0 across the radius about a point 27.5 above, the lower lobes 57.1 across the radius about points 61.6 either side and 34.5 below, so the slit between them is 9 wide, its roof's point 3 below. The print's lobes are a little uneven and a few pixels off the ring's middle line; they are drawn alike and centred. In the ring's units (outer radius 96) that is 53.7 about (0, 17.4), 36.0 about (±38.9, -21.7), a slit of 5.7. The plain crest is that tray without its ring, taken at 1.235 times that size and centred on the smallest circle that holds the three lobes, so the top of the upper lobe and the outsides of the lower lobes stand on the outer circle: 66.3 about (0, 29.6) and 44.5 about (±48, -18.6).",
+  source: { ...SHINSEN_MONCHO, frame: 45, place: { en: "left page, first row, third column: 丸にすはま, the same three lobes in a ring (measured without the ring, and drawn with compass and ruler)", ja: "左頁、一段目の三列目「丸にすはま」、輪の中の同じ三つの丸（輪をのぞいて寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   name: { en: "Sandbar tray", ja: "州浜" },
   reading: "すはま",
   romaji: "suhama",
@@ -127,11 +129,11 @@ export const suhama = defineCrest({
   families: [],
   aliases: ["suhama", "sandbar", "sandbank tray", "洲浜"],
   construction: {
-    en: "A round lobe above two round lobes side by side, as a sandbar is drawn. Three circles are struck: 67 about a point 29 above the centre, and 44 about the two points 46 either side of the centre and 24 below it; the top of the big lobe stands on the outer circle. The outline runs over the big lobe to where the lower circles cross it, round the outside of each lower lobe, and in along two ruled lines to a little roof over the narrow slit between them. ",
-    ja: "砂州（すなす）のように、上に丸いふくらみを一つ、その下に丸いふくらみを二つ並べます。円は三つ。中心の29上の点を中心にした半径67の円と、中心から左右に46、下に24の二点を中心にした半径44の円です。上のふくらみの頂は外円の上に置きます。輪郭は、上のふくらみを回り、下の二つの円と交わる点から、それぞれの下のふくらみの外側を回って、二本の直線で、二つの間のせまいすき間の小さな屋根へ入ります。",
+    en: "A round lobe above two round lobes side by side, as a sandbar is drawn. Three circles are struck: 66.3 about a point 29.6 above the centre, and 44.5 about the two points 48 either side of the centre and 18.6 below it; the top of the big lobe and the outsides of the lower lobes stand on the outer circle. The outline runs over the big lobe to where the lower circles cross it, round the outside of each lower lobe, and in along two ruled lines to a little roof over the narrow slit between them.",
+    ja: "砂州（すなす）のように、上に丸いふくらみを一つ、その下に丸いふくらみを二つ並べます。円は三つ。中心の29.6上の点を中心にした半径66.3の円と、中心から左右に48、下に18.6の二点を中心にした半径44.5の円です。上のふくらみの頂と、下のふくらみの外側は外円の上に置きます。輪郭は、上のふくらみを回り、下の二つの円と交わる点から、それぞれの下のふくらみの外側を回って、二本の直線で、二つの間のせまいすき間の小さな屋根へ入ります。",
   },
   build(c) {
-    suhamaBuild(c, { top: { c: [0, 29], r: 67 }, low: { x: 46, y: -24, r: 44 }, apex: [0, -4], roof: [5, -8] });
+    suhamaBuild(c, { top: { c: [0, 29.6], r: 66.3 }, low: { x: 48, y: -18.6, r: 44.5 }, apex: [0, 6.7], roof: [4.7, -1.5] });
   },
 });
 
@@ -169,8 +171,8 @@ export const hojoUroko = defineCrest({
 
 export const maruNiSuhama = defineCrest({
   id: "maru-ni-suhama",
-  measured: "The Wikimedia Commons picture Japanese Crest Maru ni Suhama, read in its own units: the ring 0.0905 of the diameter (the package's 0.087), the tray's width 0.814 of the ring's inner radius to each side and its height 0.713 above and 0.710 below the middle, so 0.874 high to wide where the plain tray is 0.91. The 1892 crest book draws it as 丸にすはま (frame 45, left page, row 1, column 3 from the right), its ring a double line. The drawing sets the tray's three lobes at 0.72 of the plain tray's size: 48 about (0, 9) and 32 about (33, -25) and (-33, -25), so the tray is 130 across and 114 high, centred in the ring.",
-  source: { ...SHINSEN_MONCHO, frame: 45, place: { en: "left page, first row, third column counted from the right: 丸にすはま (measured, and drawn with compass and ruler)", ja: "左頁、一段目、右から三列目「丸にすはま」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
+  measured: "Measured from the book's cell 丸にすはま, in its pixels: the ring's outer edge 152.1 from its centre and its inner edge 128.2, so the ring is 0.157 of the outer radius, from the outer edge of the outer printed line to the inner edge of the inner one. The tray is measured at the outer edge of its printed outline from the ring's centre: the upper lobe 85.0 across the radius about a point 27.5 above, the lower lobes 57.1 across the radius about points 61.6 either side and 34.5 below, the slit between them 9 wide with its roof's point 3 below; the outsides of the lower lobes touch the ring, as printed. In the ring's units (outer radius 96) that is 53.7 about (0, 17.4) and 36.0 about (±38.9, -21.7), the ring 15.1. The print's lobes are a little uneven and about 4 pixels right of the ring's middle line; they are drawn alike and centred.",
+  source: { ...SHINSEN_MONCHO, frame: 45, place: { en: "left page, first row, third column counted from the right: 丸にすはま (measured, and drawn with compass and ruler)", ja: "左頁、一段目、右から三列目「丸にすはま」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   name: { en: "Sandbar tray in a circle", ja: "丸に州浜" },
   reading: "まるにすはま",
   romaji: "maru ni suhama",
@@ -179,12 +181,12 @@ export const maruNiSuhama = defineCrest({
   families: [],
   aliases: ["suhama in a circle", "ringed suhama", "丸に洲浜"],
   construction: {
-    en: "The sandbar tray inside a ring about a tenth of the diameter thick, smaller than the plain tray and centred, a good white all round it. Its three circles are 48 about a point 9 above the centre and 32 about the two points 33 either side and 25 below it; the roof of the slit is two ruled lines.",
-    ja: "直径の約10分の1の太さの輪の中に、州浜を小さめに、中央に収め、まわりに十分な白を残します。円は三つ。中心の9上の点を中心にした半径48の円と、中心から左右に33、下に25の二点を中心にした半径32の円です。すき間の屋根は二本の直線です。",
+    en: "The sandbar tray inside a ring about a sixth of the radius thick, its lower lobes touching the ring. Its three circles are 53.7 about a point 17.4 above the centre and 36 about the two points 38.9 either side and 21.7 below it; the roof of the slit is two ruled lines.",
+    ja: "半径の約6分の1の太さの輪の中に州浜を収め、下の二つのふくらみを輪に触れさせます。円は三つ。中心の17.4上の点を中心にした半径53.7の円と、中心から左右に38.9、下に21.7の二点を中心にした半径36の円です。すき間の屋根は二本の直線です。",
   },
   build(c) {
-    c.ring("ring-medium");
-    suhamaBuild(c, { top: { c: [0, 9], r: 48 }, low: { x: 33, y: -25, r: 32 }, apex: [0, -10], roof: [4, -13] });
+    c.ring("ring-medium", R, 0.157 * R);
+    suhamaBuild(c, { top: { c: [0, 17.4], r: 53.7 }, low: { x: 38.9, y: -21.7, r: 36 }, apex: [0, -1.2], roof: [3.8, -7.8] });
   },
 });
 
