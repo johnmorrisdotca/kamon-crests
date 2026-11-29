@@ -460,6 +460,8 @@ export const maruNiMitsuHikiryo = defineCrest({
 
 export const maruNiWariBishi = defineCrest({
   id: "maru-ni-wari-bishi",
+  measured: "Measured from the book's cell 丸に武田ひし, in its pixels, the outer edge of the outer circle 149.6 from the centre. The ring is 20.8 wide (0.139 of the outer radius, thinner than the package's 0.175) from its outer edge to the middle of its inner line. The lozenge's side corners stand 122 from the centre and its top and bottom corners 97 (outer edges of the printed lines): 0.815 and 0.648 of the outer radius. The white between two lozenges is 7.5 across from the middle of one printed line to the middle of the other. The cell's ring and lozenge are a little off round and off square; the drawing makes both symmetric, the ring 13.3 wide on the 96 of the layout circle and the lozenge's side corners 78 from the centre.",
+  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "right page, fourth row, second column counted from the right: 丸に武田ひし, four lozenges in a ring (measured, and drawn with compass and ruler)", ja: "右頁、四段目、右から二列目「丸に武田ひし」、輪の中の四つの菱（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   name: { en: "Split lozenge in a circle", ja: "丸に割菱" },
   reading: "まるにわりびし",
   romaji: "maru ni wari-bishi",
@@ -468,12 +470,12 @@ export const maruNiWariBishi = defineCrest({
   families: [],
   aliases: ["maru ni takeda-bishi", "丸に武田菱", "four lozenges in a circle"],
   construction: {
-    en: "A lozenge four wide to three high, cut into four like lozenges by a narrow white cross that runs along its sides, laid out inside a ring about a tenth of the diameter thick.",
-    ja: "横4に対して縦3の菱形を、辺と平行な細い白い十字で、同じ形の四つの菱に分けます。これを、直径の約10分の1の太さの輪の内側に割り付けます。",
+    en: "A lozenge five wide to four high, cut into four like lozenges by a narrow white cross that runs along its sides, laid out inside a ring about a fourteenth of the diameter thick.",
+    ja: "横5に対して縦4の菱形を、辺と平行な細い白い十字で、同じ形の四つの菱に分けます。これを、直径の約14分の1の太さの輪の内側に割り付けます。",
   },
   build(c) {
-    const inner = c.ring("ring-medium");
-    wariBishiBuild(c, "diamond", inner - RING_GAP);
+    c.ring("ring-medium", R, 13.3);
+    wariBishiBuild(c, "diamond", 78);
   },
 });
 

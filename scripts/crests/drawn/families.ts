@@ -51,13 +51,13 @@ const flipY = (p: V): V => [p[0], -p[1]];
 const flipXY = (p: V): V => [-p[0], p[1]];
 
 /**
- * The split lozenge 割菱: a lozenge 4 wide to 3 high (its corners at 100 and 75), cut into four like lozenges by two narrow white
+ * The split lozenge 割菱: a lozenge 5 wide to 4 high (its corners at 100 and 80), cut into four like lozenges by two narrow white
  * bands that run along its sides, each band `gap` up the page from the centre where it leaves the corner of its lozenge. Eight
  * lines are ruled: the four sides, and the two edges of each band.
  */
 export const wariBishiBuild = (c: Builder, part: string, reach: number): void => {
   const placing: Placing = { k: reach / 100 };
-  const [a, b, gap] = [100, 75, 3];
+  const [a, b, gap] = [100, 80, 4];
   const s = b / a;
   const line = (l: Ruled): void => c.guideLine(onPage(through(l)[0], placing), onPage(through(l)[1], placing));
   // The four sides of the lozenge, then the two edges of the band that rises and of the band that falls.

@@ -9649,21 +9649,25 @@ A lozenge three wide to two high, cut into four like lozenges by a narrow white 
 
 ## Split lozenge · 割菱 (`wari-bishi`)
 
-A lozenge four wide to three high, cut into four like lozenges by a narrow white cross that runs along its sides. Its side corners stand on the outer circle, and its top and bottom corners on a circle three quarters of it. Ten lines are ruled full length: the two through the centre, the four sides, and the two edges of each white band.
+A lozenge five wide to four high, cut into four like lozenges by a narrow white cross that runs along its sides. Its side corners stand on the outer circle, and its top and bottom corners on a circle four fifths of it. Ten lines are ruled full length: the two through the centre, the four sides, and the two edges of each white band.
 
-横4に対して縦3の菱形を、辺と平行な細い白い十字で、同じ形の四つの菱に分けます。左右の角は外円の上、上下の角は外円の4分の3の円の上にあります。直線は十本、端から端まで引きます。中心を通る縦と横の線、四つの辺、二本の白い帯それぞれの両側の線です。
+横5に対して縦4の菱形を、辺と平行な細い白い十字で、同じ形の四つの菱に分けます。左右の角は外円の上、上下の角は外円の5分の4の円の上にあります。直線は十本、端から端まで引きます。中心を通る縦と横の線、四つの辺、二本の白い帯それぞれの両側の線です。
 
-Measured: The Wikimedia Commons picture Japanese Crest wari Hisi, read in its own units: the four lozenges 577 across and 437 high, so 0.757 high to wide (ours 0.75, four to three), and the white between them 16 across the upright line, 0.073 of the half-height (ours 0.08). The 1892 crest book draws the same four lozenges in a ring and names them 九こ武田ひし (frame 43, right page, row 4, column 2 from the right): 0.78 high to wide in its hand. The ringed 丸に割菱 (`maru-ni-wari-bishi`) already has this lozenge; this is it with no ring, at the full layout circle.
+Measured: Measured from the book's cell 丸に武田ひし (the same four lozenges inside a ring), in its pixels, the outer edge of the ring 149.6 from the centre. The lozenge's side corners stand 122 from the centre and its top and bottom corners 97 (outer edges of the printed lines): 0.815 and 0.648 of the ring's radius, 0.80 high to wide. The white between two lozenges is 7.5 across from the middle of one printed line to the middle of the other. The cell's ring and lozenge are a little off round and off square; the drawing makes the lozenge symmetric and, with no ring, puts its side corners on the outer circle at the same shape, four lozenges 5 wide to 4 high.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, fourth row, second column counted from the right: 九こ武田ひし, the same four lozenges in a ring (measured, and drawn with compass and ruler) (右頁、四段目、右から二列目「九こ武田ひし」、輪の中の同じ四つの菱（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-25.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, fourth row, second column counted from the right: 丸に武田ひし, the same four lozenges in a ring (measured, and drawn with compass and ruler) (右頁、四段目、右から二列目「丸に武田ひし」、輪の中の同じ四つの菱（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 12 guides, 4 shapes, 24 steps.
 
 ## Split lozenge in a circle · 丸に割菱 (`maru-ni-wari-bishi`)
 
-A lozenge four wide to three high, cut into four like lozenges by a narrow white cross that runs along its sides, laid out inside a ring about a tenth of the diameter thick.
+A lozenge five wide to four high, cut into four like lozenges by a narrow white cross that runs along its sides, laid out inside a ring about a fourteenth of the diameter thick.
 
-横4に対して縦3の菱形を、辺と平行な細い白い十字で、同じ形の四つの菱に分けます。これを、直径の約10分の1の太さの輪の内側に割り付けます。
+横5に対して縦4の菱形を、辺と平行な細い白い十字で、同じ形の四つの菱に分けます。これを、直径の約14分の1の太さの輪の内側に割り付けます。
+
+Measured: Measured from the book's cell 丸に武田ひし, in its pixels, the outer edge of the outer circle 149.6 from the centre. The ring is 20.8 wide (0.139 of the outer radius, thinner than the package's 0.175) from its outer edge to the middle of its inner line. The lozenge's side corners stand 122 from the centre and its top and bottom corners 97 (outer edges of the printed lines): 0.815 and 0.648 of the outer radius. The white between two lozenges is 7.5 across from the middle of one printed line to the middle of the other. The cell's ring and lozenge are a little off round and off square; the drawing makes both symmetric, the ring 13.3 wide on the 96 of the layout circle and the lozenge's side corners 78 from the centre.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, fourth row, second column counted from the right: 丸に武田ひし, four lozenges in a ring (measured, and drawn with compass and ruler) (右頁、四段目、右から二列目「丸に武田ひし」、輪の中の四つの菱（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 14 guides, 5 shapes, 30 steps.
 

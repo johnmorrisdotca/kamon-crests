@@ -2,7 +2,7 @@
 
 /**
  * The crest 割菱 (Split lozenge), `wari-bishi`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 4 shapes, 423 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 4 shapes, 406 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M100 28l46.08 34.56-46.08 34.56-46.08-34.56 46.08-34.56z\"/><path d=\"M149.92 65.44l46.08 34.56-46.08 34.56-46.08-34.56 46.08-34.56z\"/><path d=\"M53.92 137.44l46.08-34.56 46.08 34.56-46.08 34.56-46.08-34.56z\"/><path d=\"M96.16 100l-46.08 34.56-46.08-34.56 46.08-34.56 46.08 34.56z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M100 23.2l45.6 36.48-45.6 36.48-45.6-36.48 45.6-36.48z\"/><path d=\"M150.4 63.52l45.6 36.48-45.6 36.48-45.6-36.48 45.6-36.48z\"/><path d=\"M54.4 140.32l45.6-36.48 45.6 36.48-45.6 36.48-45.6-36.48z\"/><path d=\"M95.2 100l-45.6 36.48-45.6-36.48 45.6-36.48 45.6 36.48z\"/></svg>";
 
 export default svg;
 export { svg };
