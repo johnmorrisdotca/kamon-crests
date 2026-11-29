@@ -41,7 +41,7 @@
 | 7 | `maru-ni-ume-bachi` | 丸に梅鉢 | Plum bowl in a circle | ume | frame | ring-medium | plum ×5 | 933 |
 | 346 | `chu-kage-ebira-ume` | 中陰箙梅 | Quiver plum blossom in middle shadow | ume | arrangement | none | plum ×3 | 3481 |
 | 117 | `kaga-umebachi` | 加賀梅鉢 | Kaga plum bowl | ume | house | none | plum ×5 | 1141 |
-| 8 | `omodaka` | 立ち沢瀉 | Standing water plantain | omodaka | base | none | sword-leaf ×1 | 3331 |
+| 8 | `omodaka` | 立ち沢瀉 | Standing water plantain | omodaka | base | none | sword-leaf ×1 | 3353 |
 | 211 | `itowa-ni-omodaka` | 糸輪に沢瀉 | Water plantain in a thin ring | omodaka | form | ring-thin | sword-leaf ×1 | 3589 |
 | 9 | `maru-ni-omodaka` | 丸に立ち沢瀉 | Standing water plantain in a circle | omodaka | form | ring-medium | sword-leaf ×1 | 3678 |
 | 380 | `dakiawase-omodaka` | 抱き合わせ沢瀉 | Pair of embracing arrowheads | omodaka | arrangement | none | sword-leaf ×2 | 3131 |

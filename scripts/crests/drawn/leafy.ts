@@ -1,9 +1,9 @@
-// Three crests of leaves and lobes, struck and ruled, each in its own frame: the centre at (0, 0), x to the right, y up, the layout
+// Crests of leaves and lobes, struck and ruled, each in its own frame: the centre at (0, 0), x to the right, y up, the layout
 // circle at 100. Their proportions were measured from pictures of the crests and checked against the crest book of 1892
-// (伊呂波分新撰紋帳: frame 17 for the oak, frame 14 for the water plantain, frame 28 for the quince).
+// (伊呂波分新撰紋帳: frame 17 for the oak, frame 28 for the quince).
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
-import { DEG, arcTo, carve, carveWhere, circleCircle, circleThrough, disc, mirrored, nearest, onPage, reversed, rotated, seg, shortArc, thickArc, thickSeg, toPath, touch, vdist } from "../../construct/compass.ts";
+import { DEG, carve, carveWhere, circleCircle, circleThrough, disc, mirrored, nearest, onPage, reversed, rotated, seg, shortArc, thickArc, thickSeg, toPath, touch, vdist } from "../../construct/compass.ts";
 import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
 import { leafMaple } from "../library/leaf-maple.ts";
 import { curledBand } from "./quince-band.ts";
@@ -42,72 +42,6 @@ export const kashiwaBuild = (c: Builder, part: string, reach: number): void => {
   for (const circ of [OAK_TOP, OAK_SIDE, OAK_FOOT, ...OAK_VEINS.map(([from, to, r]) => circleThrough(from, to, r, [-60, 56]))]) c.guideCircle(onPage(circ.c, placing), circ.r * placing.k);
   for (const turn of [0, 120, 240]) c.group(() => c.fill(part, toPath(carve(turned(black, turn), [...turned(white, turn), disc([0, 0], 13)]), placing)));
   c.fill(part, toPath([disc([0, 0], 9)], placing));
-};
-
-/** A pointed blade: the lens between two arcs of radius `r` from `from` to `to`. */
-const blade = (from: V, to: V, r: number): Region => {
-  const mid: V = [(from[0] + to[0]) / 2, (from[1] + to[1]) / 2];
-  const across: V = [-(to[1] - from[1]), to[0] - from[0]];
-  const a = circleThrough(from, to, r, [mid[0] + across[0], mid[1] + across[1]]);
-  const b = circleThrough(from, to, r, [mid[0] - across[0], mid[1] - across[1]]);
-
-  return [shortArc(a, from, to), shortArc(b, to, from)];
-};
-
-/** The right edge of the water plantain's upright lobe: a circle of 87 on a grid point, through the tip at (0, 100) and the foot at (0, -26). */
-const LOBE: Circle = { c: [-60, 37], r: 87 };
-/** The lower lobes are the upright one, turned this far to each side: they point down and out, 45 degrees from straight down. */
-const LOBE_TURN = 135;
-/** A white line, and the white round a piece that passes under a lobe. */
-const LOBE_LINE = 2;
-/** The clusters of a flower spray: where each sits, and whether its odd petal points up or out. Every petal is a circle of 6 on a grid point, 5 from there. */
-const FLORETS: [V, "up" | "out"][] = [[[41, 19], "up"], [[58, 33], "up"], [[81, 32], "out"], [[79, 10], "out"], [[62, -5], "out"]];
-/** The spray's stalk and its four branches: from, to and width. The stalk runs on under the lobe; the branches leave it at (46, 2) and (60, 14). */
-const TWIGS: [V, V, number][] = [[[32, -10], [81, 32], 3], [[46, 2], [41, 19], 2], [[46, 2], [62, -5], 2], [[60, 14], [58, 33], 2], [[60, 14], [79, 10], 2]];
-/** The outer stems bow out from upright: the band between two circles about this point. */
-const STEM: V = [92, -96];
-/** The level line the three stems are cut on. */
-const STEM_END = -98;
-
-/**
- * The standing water plantain, 立ち沢瀉: a leaf of three lobes of one size, one upright and one down to each side, each the lens
- * between two arcs of one width, with a white vein from a small ring at the centre towards its tip. The upright lobe is built
- * in full and the other two where they stand. A spray of five three-petalled flowers stands each side, and three stems
- * hang under the leaf, the middle one straight and the outer two bowed, each cut a white line short of the lobe over it and all
- * three on one level line.
- */
-export const omodakaBuild = (c: Builder, part: string, reach: number): void => {
-  const placing: Placing = { k: reach / 100 };
-  const lens = blade([0, -26], [0, 100], LOBE.r);
-  const veinTop = Math.sqrt(95 * 95 - 1);
-  const vein: Region = [seg([-1, 0], [1, 0]), seg([1, 0], [1, veinTop]), arcTo({ c: [0, 0], r: 95 }, [1, veinTop], [-1, veinTop], true), seg([-1, veinTop], [-1, 0])];
-  // A lobe stops where it would run over a neighbour's vein: 80 degrees to each side of its own, half a white line short.
-  const far = (side: number): V => [side * 300 * Math.sin(80 * DEG), 1 / Math.sin(80 * DEG) + 300 * Math.cos(80 * DEG)];
-  const under = polygon([[0, 1 / Math.sin(80 * DEG)], far(1), [300, -300], [-300, -300], far(-1)]);
-  const lobe = (turn: number): Region[] => turned(carve([lens], [vein, disc([0, 0], 6), under]), -turn);
-  const stand = (p: V): V => [p[0] * Math.cos(LOBE_TURN * DEG) + p[1] * Math.sin(LOBE_TURN * DEG), -p[0] * Math.sin(LOBE_TURN * DEG) + p[1] * Math.cos(LOBE_TURN * DEG)];
-  // The right lobe's two edges, and the white beside each for what passes under it.
-  const outer: Circle = { c: stand([-LOBE.c[0], LOBE.c[1]]), r: LOBE.r + LOBE_LINE };
-  const inner: Circle = { c: stand(LOBE.c), r: LOBE.r + LOBE_LINE };
-  const petals = FLORETS.flatMap(([[x, y], way]): V[] => (way === "up" ? [[x, y + 5], [x - 4, y - 3], [x + 4, y - 3]] : [[x + 5, y], [x - 3, y + 4], [x - 3, y - 4]]));
-  const spray = carve([...TWIGS.map(([from, to, w]) => thickSeg(from, to, w)), ...petals.map((at) => disc(at, 6))], [disc(outer.c, outer.r)]);
-  const middle = carve([polygon([[-3, STEM_END], [-3, -30], [3, -30], [3, STEM_END]])], [disc(inner.c, inner.r), disc([-inner.c[0], inner.c[1]], inner.r)]);
-  const [wide, narrow] = [80, 76].map((r) => ({ c: STEM, r, at: [STEM[0] - Math.sqrt(r * r - (STEM_END - STEM[1]) ** 2), STEM_END] as V, top: [STEM[0] + r * Math.cos(150 * DEG), STEM[1] + r * Math.sin(150 * DEG)] as V }));
-  const side = longLast(carve([[seg(narrow.at, wide.at), arcTo(wide, wide.at, wide.top, false), seg(wide.top, narrow.top), arcTo(narrow, narrow.top, narrow.at, true)]], [disc(inner.c, inner.r)]));
-  for (const r of [100, 95, 6, 4]) c.guideCircle(C0, r * placing.k);
-  for (const x of [-60, 60]) c.guideCircle(onPage([x, LOBE.c[1]], placing), LOBE.r * placing.k);
-  for (const at of petals) c.guideCircle(onPage(at, placing), 6 * placing.k);
-  for (const r of [76, 80]) c.guideCircle(onPage(STEM, placing), r * placing.k);
-  for (const gap of [outer, inner, { c: [-inner.c[0], inner.c[1]] as V, r: inner.r }]) c.gapCircle(onPage(gap.c, placing), gap.r * placing.k);
-  for (const turn of [0, LOBE_TURN, -LOBE_TURN]) c.fill(part, toPath(lobe(turn), placing));
-  c.fill(part, toPath([disc([0, 0], 4)], placing));
-  for (const loops of [spray, spray.map((loop) => loop.map(mirrored))]) c.fill(part, toPath(loops, placing));
-  c.guideLine(onPage([-10, STEM_END], placing), onPage([10, STEM_END], placing));
-  c.group(() => {
-    c.fill(part, toPath(middle, placing));
-    c.fill(part, toPath(side, placing));
-  });
-  c.fill(part, toPath(side.map((loop) => loop.map(mirrored)), placing));
 };
 
 interface MelonForm {

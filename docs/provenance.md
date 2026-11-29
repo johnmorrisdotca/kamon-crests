@@ -439,15 +439,15 @@ Measured: The 加賀梅鉢 of the 1892 crest book (frame 24, row 2, column 3 fro
 
 ## Standing water plantain · 立ち沢瀉 (`omodaka`)
 
-A leaf of three pointed lobes of one size about a small ring at the centre: one upright, and one down to each side, 45 degrees from straight down. Each lobe is the lens between two arcs of one radius, with a white vein from the ring towards its tip. The upright lobe is built in full, and the other two are built the same way where they stand. A spray of five three-petalled flowers stands each side of the leaf, and three stems hang under it: the middle one straight and thickest, the outer two thin and bowed outward.
+The 1892 crest book's 立ちおもだか has one tall upright lobe and two low lobes opening wide to the sides. The three meet around a ring at the hub. A white vein runs towards each tip. Behind the shoulders are two sprays of five three-petalled florets, and below the cleft are three stems. The middle stem is straight and the outside two curve in towards the foot. The two sides are reflected and all three stems end level.
 
-真ん中の小さな輪から、先のとがった同じ大きさの裂片を三つ出します。一つはまっすぐ上、あとの二つは左右の下向きで、真下から45度ずつ開きます。裂片はどれも、同じ半径の二つの弧にはさまれた形で、輪から裂片の先へ白い葉脈を一本通します。上の裂片を先に最後まで作図し、あとの二つは、同じ作図をそれぞれ立つ場所でそのまま行います。葉の左右に、花びら三枚の花を五つ付けた枝を一本ずつ立てます。葉の下には茎を三本垂らします。真ん中の茎はまっすぐで一番太く、外の二本は細く、外へ弓なりに曲がります。
+明治25年の紋帳の「立ちおもだか」には、上に長く伸びる裂片が一つ、左右の下へ大きく開く裂片が二つあります。三つの裂片は中央の輪のまわりでつながり、それぞれの先に向けて白い葉脈を入れます。葉の左右の後ろには、三枚の花びらを持つ小花を五つずつ付けた枝を置きます。下のくぼみから茎を三本出します。真ん中の茎は直線、外側の茎は根元へ向けて内側に曲がります。左右は鏡写しにし、三本の茎の下端をそろえます。
 
-Measured: The standing water plantain of the 1892 crest book (frame 14, 立ちおもだか), with two present-day drawings of it and of the ringed crest for comparison, in units of a lobe's length from the centre ring to its tip. The three lobes are one length in all three. The upright lobe is 0.55 to 0.58 as wide as it is long, widest a little over a third of the way up, and each edge is close to one arc of 0.87. The lower lobes stand 49 to 53 degrees from straight down in the book and 41 to 45 in the present-day drawings; here they are 45. The ring at the centre is 0.07 across, the white round it and the white veins about 0.02 wide. The middle stem is 0.06 wide, the outer two 0.04 and bowed outward. In the book and in the present-day drawings the lower lobes bend outward a little and are fuller above the vein than below it; here each is the upright lobe turned.
+Measured: 伊呂波分新撰紋帳 (1892), NDL 780550, frame 14, right page, second row, third column from the right, 立ちおもだか. On the page the upright lobe reaches 94 units, the two lower tips stand 74 out and 61 down, and the cleft above the stems is 29 below the hub. The lower tips open about fifty degrees from straight down. Each side has five florets at separately measured stations. The thin lines of the veins meet the ring at the hub. The three stems end on one level. The printed left and right profiles are averaged and reflected.
 
-Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, second row, third column counted from the right: 立ちおもだか (measured, and drawn afresh with compass and ruler) (右頁、二段目、右から三列目「立ちおもだか」（寸法を測り、コンパスと定規で描き直したもの）); public domain (保護期間満了); read 2026-11-24.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, second row, third column from the right: 立ちおもだか (右頁、二段目、右から三列目「立ちおもだか」); public domain (保護期間満了); read 2026-11-29.
 
-43 guides, 9 shapes, 65 steps.
+52 guides, 6 shapes, 77 steps.
 
 ## Water plantain in a thin ring · 糸輪に沢瀉 (`itowa-ni-omodaka`)
 

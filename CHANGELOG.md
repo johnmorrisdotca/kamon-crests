@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Changed
 
+- **立ち沢瀉 (`omodaka`).** Redrawn from frame 14 of the 1892 crest book, with broad lower lobes, two sprays of five flowers and three level stems.
 - **糸輪に沢瀉 (`itowa-ni-omodaka`).** Redrawn from frame 14 of the 1892 crest book, with its 3.2-unit ring and long upright lobe.
 - **丸に立ち沢瀉 (`maru-ni-omodaka`).** Redrawn from frame 14 of the 1892 crest book, with the cell's ring and wide-sweeping lower lobes.
 - **真向き兎 (`usagi`).** Redrawn from frame 25 of the 1892 crest book, with low ears, open cheek marks and tucked forepaws.
