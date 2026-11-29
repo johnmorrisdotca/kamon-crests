@@ -363,6 +363,7 @@ export const mitsuBoshi = defineCrest({
 
 export const maruNiMitsuBoshi = defineCrest({
   id: "maru-ni-mitsu-boshi",
+  measured: "Measured from the book's cell, in its pixels, the outer edge of the outer circle 151.8 from the centre: the ring 24.4 wide (0.161 of the outer radius, near the package's 0.175, which is kept) to the middle of its inner line; the three discs 48.8 across the radius (0.32 of the outer radius), their centres 66.2 from the middle (0.436), so their outer edges reach 115 from the middle, a white of 12.4 inside the ring. The three are set 120 degrees apart, one straight up, as the print is a few degrees out.",
   name: { en: "Three stars in a circle", ja: "丸に三つ星" },
   reading: "まるにみつぼし",
   romaji: "maru ni mitsuboshi",
@@ -371,12 +372,13 @@ export const maruNiMitsuBoshi = defineCrest({
   families: [],
   aliases: ["three stars ring", "mitsuboshi in ring"],
   construction: {
-    en: "The three stars laid out in the room inside a ring about a tenth of the diameter thick, a narrow white between them and the ring.",
-    ja: "直径の約10分の1の太さの輪の内側に、細い白線を残して三つ星を割り付けます。",
+    en: "Three discs set like the character 品 inside a ring about a tenth of the diameter thick, each disc 0.42 across the radius of the circle through their outer edges, with a clear white between them and the ring.",
+    ja: "直径の約10分の1の太さの輪の内側に、三つの円を品の字に並べます。円の半径は、三つの円の外側を通る円の半径の0.42で、円と輪の間には白を広めに残します。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 10, place: { en: "right page, second row, first column counted from the right: 丸ニ三ッ星 (measured, and drawn with compass and ruler)", ja: "右頁、二段目、右から一列目「丸ニ三ッ星」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   build(c) {
-    const inner = c.ring("ring-medium");
-    discsBuild(c, "star", inner - RING_GAP, { n: 3, ring: 56, r: 44 });
+    c.ring("ring-medium");
+    discsBuild(c, "star", 72.7, { n: 3, ring: 57.6, r: 42.4 });
   },
 });
 

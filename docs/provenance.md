@@ -4941,9 +4941,13 @@ Three discs of one size set like the character 品, one above two: their centres
 
 ## Three stars in a circle · 丸に三つ星 (`maru-ni-mitsu-boshi`)
 
-The three stars laid out in the room inside a ring about a tenth of the diameter thick, a narrow white between them and the ring.
+Three discs set like the character 品 inside a ring about a tenth of the diameter thick, each disc 0.42 across the radius of the circle through their outer edges, with a clear white between them and the ring.
 
-直径の約10分の1の太さの輪の内側に、細い白線を残して三つ星を割り付けます。
+直径の約10分の1の太さの輪の内側に、三つの円を品の字に並べます。円の半径は、三つの円の外側を通る円の半径の0.42で、円と輪の間には白を広めに残します。
+
+Measured: Measured from the book's cell, in its pixels, the outer edge of the outer circle 151.8 from the centre: the ring 24.4 wide (0.161 of the outer radius, near the package's 0.175, which is kept) to the middle of its inner line; the three discs 48.8 across the radius (0.32 of the outer radius), their centres 66.2 from the middle (0.436), so their outer edges reach 115 from the middle, a white of 12.4 inside the ring. The three are set 120 degrees apart, one straight up, as the print is a few degrees out.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, right page, second row, first column counted from the right: 丸ニ三ッ星 (measured, and drawn with compass and ruler) (右頁、二段目、右から一列目「丸ニ三ッ星」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 7 guides, 4 shapes, 19 steps.
 
