@@ -312,6 +312,18 @@ describe("what the catalogue says of it", () => {
 });
 
 describe("the names", () => {
+  it("uses the rabbit motif name in combinations while keeping the published crest name", () => {
+    const three = specOf("usagi", { arrangement: "ring", count: 3 });
+    const five = specOf("usagi", { arrangement: "radial", count: 5 });
+    const pair = specOf("usagi", { arrangement: "facing", count: 2 });
+
+    expect(three.unit.name).toMatchObject({ en: "Front-facing rabbit", ja: "真向き兎" });
+    expect(nameIn(three, "en")).toBe("Rabbit, three clustered");
+    expect(nameIn(three, "ja")).toBe("三つ盛り兎");
+    expect(nameIn(five, "ja")).toBe("五つ兎");
+    expect(nameIn(pair, "en")).toBe("Rabbit, a facing pair");
+  });
+
   it("are said in the crest grammar, in English and in Japanese", () => {
     const plum = specOf("ume-bachi", { frame: "ring-medium", arrangement: "ring", count: 3 });
     expect(nameIn(plum, "ja")).toBe("丸に三つ盛り梅鉢");

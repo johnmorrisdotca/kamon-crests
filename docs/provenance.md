@@ -3969,11 +3969,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Front-facing rabbit · 真向き兎 (`usagi`)
 
-A rabbit crouched and seen from the front. Its body is two equal circles side by side, which cross on the axis and leave a notch under the chin, with two ruled lines from the point of the back touching them. Each ear is the lens between two equal arcs, leaning out. The face is a circle drawn as a white line, with ringed eyes, the line of the nose, four ruled whiskers a side, and an arm coming round to a three-clawed paw.
+The 1892 crest book's 真向うさぎ is shown from the front, with its back rising to a point and its pointed ears spreading low to either side. A short crease runs down from the back. Between the ears are the arched brow, the ringed eyes and the curved nose bridge. The cheeks are open arcs with two short whiskers beside each. The forepaws tuck beside the chin, each with three marks. The paired forms are reflected.
 
-正面から見た、うずくまる兎です。体は同じ大きさの円を二つ並べ、中心線上で交わらせて顎の下に切れ込みを作り、背の頂点から二本の直線を円に接するように引きます。耳は同じ半径の二つの弧にはさまれた形で、外へ傾けます。顔は白い線の円で、輪の目、鼻筋の線、左右四本ずつの直線のひげ、三本爪の前足へ回る腕の線を入れます。
+明治25年の紋帳の「真向うさぎ」を正面から描きました。背は上で尖り、二つの尖った耳を低く左右に広げます。背の頂点から短い折れ目を下ろします。耳の間には丸い額、輪の目、弧でつないだ鼻筋があります。頬の弧は開き、そのそばに短いひげを二本ずつ入れます。顎の左右には前足を寄せ、三本ずつ爪のしるしを入れます。左右の形は鏡写しです。
 
-101 guides, 1 shapes, 121 steps.
+Measured: 伊呂波分新撰紋帳 (1892), NDL 780550, frame 25, left page, second row, first column from the right, 真向うさぎ. The outlined animal spans approximately 305 by 237 pixels. Its paired ear tips stand 93 units out and 33 above the crest centre before the final scaling to the layout circle; the back and chin are about 75 above and below. The ringed eyes stand 20 from the axis and 34 below centre, and the printed short muzzle and three forepaw marks set the lower edge. The two sides are averaged and reflected. The short crease is set on the centre line. Two whiskers per side and the open curves of the cheeks follow the printed cell.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, left page, second row, first column from the right: 真向うさぎ (左頁、二段目、右から一列目「真向うさぎ」); public domain (保護期間満了); read 2026-11-29.
+
+105 guides, 1 shapes, 136 steps.
 
 ## Three rabbits · 三つ兎 (`mitsu-usagi`)
 
