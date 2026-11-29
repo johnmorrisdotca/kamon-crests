@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **宝結び (`takara-musubi`).** Redrawn from frame 21 of the 1892 crest book, with its broad cord, paired turns and slight tilt.
+
 ## [0.36.0] - 2026-11-28
 
 ### Added
