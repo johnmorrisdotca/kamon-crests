@@ -6184,7 +6184,10 @@
       ]
     },
     "45-R-1-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "chigai-momiji"
+      ]
     },
     "45-R-1-2": {
       "status": "drawn",
@@ -6359,8 +6362,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 817,
-      "missing": 395,
+      "drawn": 818,
+      "missing": 394,
       "held": 84
     },
     "frames": {
@@ -6606,8 +6609,8 @@
       },
       "45": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 6,
+        "drawn": 26,
+        "missing": 5,
         "held": 1
       }
     },
@@ -7088,8 +7091,8 @@
       },
       "45R": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 3,
+        "drawn": 13,
+        "missing": 2,
         "held": 1
       },
       "45L": {

@@ -1,4 +1,5 @@
 import { mitsuMomijiBuild } from "./drawn/mitsu-momiji.ts";
+import { chigaiMomijiBuild } from "./drawn/chigai-momiji.ts";
 import { kaedeOriEdaBuild } from "./drawn/kaede-ori-eda.ts";
 import { kaedeEdaMaruBuild } from "./drawn/kaede-eda-maru.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
@@ -97,4 +98,22 @@ export const mitsuMomiji = defineCrest({
   measured: "The upper foot is about 100 source pixels from the upper tip. The upper and lower feet mark the radius for the three equal turns. The triangular opening remains between the three short stems.",
   source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "left page, first row, fourth column from the right: 三ッ紅葉", ja: "左頁、一段目、右から四列目「三ッ紅葉」" }, read: "2026-11-27", measured: true },
   build: mitsuMomijiBuild,
+});
+
+export const chigaiMomiji = defineCrest({
+  id: "chigai-momiji",
+  name: { en: "Crossed maple leaves", ja: "違い紅葉" },
+  reading: "ちがいもみじ",
+  romaji: "chigai momiji",
+  frame: "none",
+  motifs: [{ motif: "maple", count: 2, arrangement: "crossed" }],
+  families: [],
+  aliases: ["ちがひもみぢ"],
+  construction: {
+    en: "Two equal seven-lobed maple leaves stand upright. A shallow arc joins the veins at each leaf's foot. Their curved stems cross below the leaves. The stem from the lower left passes in front, with a narrow line of paper on both sides of the crossing.",
+    ja: "七つの裂片をもつ同じ紅葉を二枚、まっすぐに立てます。葉の付け根では浅い弧に葉脈をつなぎます。葉の下で弓なりの茎を交差させ、左下から伸びる茎を手前に置き、交差の両側に細い白を残します。",
+  },
+  measured: "Frame 45 R1 C1 gives the two upright seven-lobed leaves and crossed stems. In the 200-unit layout the leaf centres sit 47 units to each side and 16 above the middle. The upright lobe reaches 61.8 from each centre. The stem feet reach 51 sideways and 74.5 down. Each stem is 6.2 units across where it seats in the solid leaf foot below the veins. The printed crossing puts the stem from the lower left in front.",
+  source: { ...SHINSEN_MONCHO, frame: 45, place: { en: "right page, first row, first column from the right: ちがひもみぢ", ja: "右頁、一段目、右から一列目「ちがひもみぢ」" }, read: "2026-11-29", measured: true },
+  build: chigaiMomijiBuild,
 });

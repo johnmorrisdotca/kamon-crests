@@ -7,6 +7,8 @@ import type { PartOptions } from "./part.ts";
 interface BranchOptions extends PartOptions {
   /** Full width at the base divided by length. Defaults to .10. */
   width?: number;
+  /** Full width at the tip divided by length. Defaults to a point. */
+  tipWidth?: number;
   /** The sideways bow divided by length, positive to the right. Defaults to .12. */
   bend?: number;
 }
@@ -29,15 +31,26 @@ export function branchTaperAxis(bend: number) {
   return axis;
 }
 
-/** The taper before placement, with the base at y = −.5 and the point at y = .5. */
-export function branchTaperOutline(width: number, bend: number): Region {
+/** The taper before placement, with its base at y = −.5 and its tip at y = .5. */
+export function branchTaperOutline(width: number, bend: number, tipWidth = 0): Region {
   if (!Number.isFinite(width) || width <= 0 || width >= .5 || !Number.isFinite(bend) || Math.abs(bend) >= .4) {
     throw new Error("branch-taper: width must be between zero and .5 and bend must be between -.4 and .4");
   }
+  if (!Number.isFinite(tipWidth) || tipWidth < 0 || tipWidth > width) {
+    throw new Error("branch-taper: tip width must be between zero and the base width");
+  }
+
   const right: V = [width / 2, -.5];
   const left: V = [-width / 2, -.5];
-  const tip: V = [0, .5];
-  return [edge(right, tip, bend + width / 8), reversed(edge(left, tip, bend - width / 8)), seg(left, right)];
+  const rightTip: V = [tipWidth / 2, .5];
+  const leftTip: V = [-tipWidth / 2, .5];
+  const taper = (width - tipWidth) / 8;
+  return [
+    edge(right, rightTip, bend + taper),
+    ...(tipWidth > 0 ? [seg(rightTip, leftTip)] : []),
+    reversed(edge(left, leftTip, bend - taper)),
+    seg(left, right),
+  ];
 }
 
 /** Size is the chord length from the centre of the base to the tip. */
@@ -50,8 +63,8 @@ export const branchTaper = definePart<BranchOptions>({
   stock: true,
   sampleSize: 153,
   sampleOptions: { motif: "nanten" },
-  build(c, centre, turn, size, { motif, keyline, width = .10, bend = .12 }) {
-    fillPart(c, motif, [branchTaperOutline(width, bend)], { k: size, at: centre, turn }, keyline);
+  build(c, centre, turn, size, { motif, keyline, width = .10, tipWidth = 0, bend = .12 }) {
+    fillPart(c, motif, [branchTaperOutline(width, bend, tipWidth)], { k: size, at: centre, turn }, keyline);
   },
 });
 

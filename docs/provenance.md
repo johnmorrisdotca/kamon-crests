@@ -581,6 +581,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 118 guides, 6 shapes, 163 steps.
 
+## Crossed maple leaves · 違い紅葉 (`chigai-momiji`)
+
+Two equal seven-lobed maple leaves stand upright. A shallow arc joins the veins at each leaf's foot. Their curved stems cross below the leaves. The stem from the lower left passes in front, with a narrow line of paper on both sides of the crossing.
+
+七つの裂片をもつ同じ紅葉を二枚、まっすぐに立てます。葉の付け根では浅い弧に葉脈をつなぎます。葉の下で弓なりの茎を交差させ、左下から伸びる茎を手前に置き、交差の両側に細い白を残します。
+
+Measured: Frame 45 R1 C1 gives the two upright seven-lobed leaves and crossed stems. In the 200-unit layout the leaf centres sit 47 units to each side and 16 above the middle. The upright lobe reaches 61.8 from each centre. The stem feet reach 51 sideways and 74.5 down. Each stem is 6.2 units across where it seats in the solid leaf foot below the veins. The printed crossing puts the stem from the lower left in front.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, right page, first row, first column from the right: ちがひもみぢ (右頁、一段目、右から一列目「ちがひもみぢ」); public domain (保護期間満了); read 2026-11-29.
+
+40 guides, 4 shapes, 66 steps.
+
 ## Tatsuta River maple · 立田川 (`tatsutagawa`)
 
 An angled maple leaf lies across three parallel bands of a stream. A shallow arc marks the leaf's foot, and the veins spread from the arc to its lobes. The stream turns through two round bends and opens into three ruled tails.
