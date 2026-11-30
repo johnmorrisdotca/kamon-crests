@@ -9349,11 +9349,13 @@ Measured: The three flower-bearing shells follow 三ッきっこう in the 1892 
 
 ## Flower lozenge in three hexagons · 三つ盛り亀甲に花菱 (`mitsumori-kikko-ni-hanabishi`)
 
-Three tortoise-shell hexagons, one corner up, one above two, each a narrow white line from the next, each with a thick band, a narrow white line, a thin line and a flower lozenge: the top one first, then the lower right and the lower left.
+Three tortoise-shell hexagons, one corner up, one above two, each a narrow white line from the next, each with a thick band, a narrow white line, a thin line and a rounded four-petal flower: the top one first, then the lower right and the lower left.
 
-角を上にした亀甲を三つ、品の字に並べます。隣どうしは細い白線一本分だけ離します。どの亀甲も、太い帯、細い白線、細い線の順に重ね、その内側に花菱を収めます。上、右下、左下の順に作図します。
+角を上にした亀甲を三つ、品の字に並べます。隣どうしは細い白線一本分だけ離します。どの亀甲も、太い帯、細い白線、細い線の順に重ね、その内側に丸みのある四枚の花びらの花菱を収めます。上、右下、左下の順に作図します。
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, right page, first row, second column counted from the right: 三ッきっこう (three hexagons, one above two, with a flower in each; measured, and drawn with compass and ruler) (右頁、一段目、右から二列目「三ッきっこう」（品の字に並んだ三つの亀甲に、それぞれ花が入った形。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-25.
+Measured: The 三ッきっこう of the 1892 crest book at 41 R1 C2 supplies the shell bands and flowers. With each shell at outer radius 47, the broad band ends at radius 31 and the light band stands between 26 and 23.5. The four rounded petals reach 20 sideways and 17 above and below each flower’s centre. These are the proportions of the flower in this cell, with a narrow paper gap inside the thin band. The three shell centres keep their established triangle.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, right page, first row, second column counted from the right: 三ッきっこう (three hexagons, one above two, with a flower in each; measured, and drawn with compass and ruler) (右頁、一段目、右から二列目「三ッきっこう」（品の字に並んだ三つの亀甲に、それぞれ花が入った形。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 127 guides, 21 shapes, 174 steps.
 

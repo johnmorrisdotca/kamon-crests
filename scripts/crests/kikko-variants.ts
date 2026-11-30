@@ -3,6 +3,7 @@ import type { Builder } from "../construct/builder.ts";
 import { C0, ngonPoints, poly } from "../construct/geo.ts";
 import type { Path, Pt } from "../construct/geo.ts";
 import { hanabishiBuild } from "./drawn/hanabishi.ts";
+import type { HanabishiProfile } from "./drawn/hanabishi.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 
@@ -15,10 +16,24 @@ const hexAt = (r: number, at: Pt): Path => poly(ngonPoints(6, r, 0, at));
  * A tortoise-shell hexagon about `at` on the page, built from its outside in: a thick band between the circumradii `r[0]` and
  * `r[1]`, a thin line between `r[2]` and `r[3]`, and the flower lozenge inside, its side petals reaching `reach` from the middle.
  */
-const kikkoHanabishi = (c: Builder, at: Pt, r: [number, number, number, number], reach: number): void => {
+const kikkoHanabishi = (c: Builder, at: Pt, r: [number, number, number, number], reach: number, flower?: HanabishiProfile): void => {
   c.fill("frame", hexAt(r[0], at).join(hexAt(r[1], at)), "evenodd");
   c.fill("frame", hexAt(r[2], at).join(hexAt(r[3], at)), "evenodd");
-  hanabishiBuild(c, "flower-lozenge", reach, [at[0] - C0[0], C0[1] - at[1]]);
+  hanabishiBuild(c, "flower-lozenge", reach, [at[0] - C0[0], C0[1] - at[1]], 0, flower);
+};
+
+// The four rounded petals in the shell cells at 41 R2 C2 and 41 R1 C2.
+const SHELL_FLOWER: HanabishiProfile = {
+  up: {
+    lobes: [{ c: [0, 64], r: 21 }, { c: [30, 54], r: 18 }, { c: [-30, 54], r: 18 }],
+    stamen: [{ c: [35, 21], r: 37 }, { c: [-35, 21], r: 37 }],
+  },
+  side: {
+    lobes: [{ c: [78, 0], r: 22 }, { c: [65, 33], r: 18 }, { c: [65, -33], r: 18 }],
+    stamen: [{ c: [33, 46], r: 50 }, { c: [33, -46], r: 50 }],
+  },
+  between: [50, 50],
+  notch: 77,
 };
 
 export const kikkoNiHanabishi = defineCrest({
@@ -51,12 +66,13 @@ export const mitsumoriKikkoNiHanabishi = defineCrest({
   families: [fam("Azai", "浅井", "あざい")],
   aliases: ["three hexagons with flower lozenges", "Azai crest"],
   construction: {
-    en: "Three tortoise-shell hexagons, one corner up, one above two, each a narrow white line from the next, each with a thick band, a narrow white line, a thin line and a flower lozenge: the top one first, then the lower right and the lower left.",
-    ja: "角を上にした亀甲を三つ、品の字に並べます。隣どうしは細い白線一本分だけ離します。どの亀甲も、太い帯、細い白線、細い線の順に重ね、その内側に花菱を収めます。上、右下、左下の順に作図します。",
+    en: "Three tortoise-shell hexagons, one corner up, one above two, each a narrow white line from the next, each with a thick band, a narrow white line, a thin line and a rounded four-petal flower: the top one first, then the lower right and the lower left.",
+    ja: "角を上にした亀甲を三つ、品の字に並べます。隣どうしは細い白線一本分だけ離します。どの亀甲も、太い帯、細い白線、細い線の順に重ね、その内側に丸みのある四枚の花びらの花菱を収めます。上、右下、左下の順に作図します。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, first row, second column counted from the right: 三ッきっこう (three hexagons, one above two, with a flower in each; measured, and drawn with compass and ruler)", ja: "右頁、一段目、右から二列目「三ッきっこう」（品の字に並んだ三つの亀甲に、それぞれ花が入った形。寸法を測り、コンパスと定規で描いたもの）" }, read: READ_AT, measured: true },
+  measured: "The 三ッきっこう of the 1892 crest book at 41 R1 C2 supplies the shell bands and flowers. With each shell at outer radius 47, the broad band ends at radius 31 and the light band stands between 26 and 23.5. The four rounded petals reach 20 sideways and 17 above and below each flower’s centre. These are the proportions of the flower in this cell, with a narrow paper gap inside the thin band. The three shell centres keep their established triangle.",
+  source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, first row, second column counted from the right: 三ッきっこう (three hexagons, one above two, with a flower in each; measured, and drawn with compass and ruler)", ja: "右頁、一段目、右から二列目「三ッきっこう」（品の字に並んだ三つの亀甲に、それぞれ花が入った形。寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   build(c) {
-    for (const at of [[100, 51], [142, 124], [58, 124]] as Pt[]) kikkoHanabishi(c, at, [47, 33, 30, 28], 22);
+    for (const at of [[100, 51], [142, 124], [58, 124]] as Pt[]) kikkoHanabishi(c, at, [47, 31, 26, 23.5], 20, SHELL_FLOWER);
   },
 });
 
