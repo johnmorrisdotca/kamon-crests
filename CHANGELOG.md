@@ -19,6 +19,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **梔子菱 (`kuchinashi-bishi`).** Four pointed lobes make a wide lozenge, with an egg in each arch, a lens in each side lobe and two small rings at the middle in white lines. Measured from frame 27 of the 1892 crest book.
 - **寄生木 (`hoya`).** A round mistletoe rosette: two rows of eight petals about an open middle, with radial veins left white and a wavy rim. Measured from frame 10 of the 1892 crest book.
 - **花山吹 (`hana-yamabuki`).** A kerria flower in full bloom among its leaves: a double flower on five stalks, an upright toothed leaf above it, a long toothed leaf with three white veins round each side, and a small tie at the foot. Measured from frame 29 of the 1892 crest book.
 - **山吹の丸 (`yamabuki-no-maru`).** A spray of kerria in a thin ring that is its own branch: a double flower on a stout stalk, three broad toothed leaves with white veins that lie over the narrow leaves along the ring, a toothed leaf along the top and two half-open flowers hanging under it. Measured from frame 29 of the 1892 crest book.

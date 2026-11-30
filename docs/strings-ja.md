@@ -981,6 +981,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsuwari-kuchinashi` name | 三つ割り梔子 (みつわりくちなし) | Three-part gardenia |
 | `mitsuwari-kuchinashi` construction | 丸の中を三つの曲がった菱で分け、縁の三か所を白く抜きます。 | Three curved diamonds divide the roundel and three small cuts open at its rim. |
 | `mitsuwari-kuchinashi` source, place | 左頁、二段目、右から四列目「三ッ割くちなし」 | left page, second row, fourth column from the right: 三ッ割くちなし |
+| `kuchinashi-bishi` name | 梔子菱 (くちなしびし) | Gardenia lozenge |
+| `kuchinashi-bishi` construction | とがった四つの形で横長の菱をつくります。左右には長い形、上下には短いアーチ形を置き、どれも軸の反対側に中心がある二本の弧ではさみ、くびれで小さな角をつくって出会います。白い線で、上下のアーチの中に卵形を描きます。卵形の先はアーチの先にあり、丸い端は中央に向き、両側の弧がその丸い端に接します。左右の形の中には、中央から先までの細長いレンズ形を描き、中央に小さな輪を二つ置きます。 | Four pointed lobes make a wide lozenge: long lobes out to the sides and shorter arches above and below, each between two arcs about points across its axis, meeting in a small corner at each waist. White lines draw an egg in each arch, its point at the arch's tip and its round end, which the two side arcs touch, toward the middle; a long lens in each side lobe from the middle to its tip; and two small rings at the middle. |
+| `kuchinashi-bishi` source, place | 左頁、四段目、右から四列目「くちなしびし」（寸法を測り、コンパスと定規で描いたもの） | left page, fourth row, fourth column from the right: くちなしびし (measured, and drawn with compass and ruler) |
 | `maru-ni-mitsu-kuchinashi` name | 丸に三つ梔子 (まるにみつくちなし) | Three gardenias in a circle |
 | `maru-ni-mitsu-kuchinashi` construction | 輪の中で、三つの杯を三つの広がった先と交互に並べます。 | Three cups alternate with three flared points inside a ring. |
 | `maru-ni-mitsu-kuchinashi` source, place | 左頁、一段目、右から四列目「丸に三ッくちなし」 | left page, first row, fourth column from the right: 丸に三ッくちなし |
