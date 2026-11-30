@@ -1,6 +1,6 @@
 # The catalogue
 
-911 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. Written by `pnpm data`; do not edit it by hand.
+914 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -40,6 +40,7 @@
 | 186 | `yae-ume` | 八重梅 | Double plum blossom | ume | count | none | plum ×10 | 2193 |
 | 7 | `maru-ni-ume-bachi` | 丸に梅鉢 | Plum bowl in a circle | ume | frame | ring-medium | plum ×5 | 933 |
 | 346 | `chu-kage-ebira-ume` | 中陰箙梅 | Quiver plum blossom in middle shadow | ume | arrangement | none | plum ×3 | 3481 |
+| 913 | `yokomi-ume` | 横見梅 | Side-view plum blossom | ume | arrangement | none | plum ×5 | 2268 |
 | 117 | `kaga-umebachi` | 加賀梅鉢 | Kaga plum bowl | ume | house | none | plum ×5 | 1141 |
 | 8 | `omodaka` | 立ち沢瀉 | Standing water plantain | omodaka | base | none | sword-leaf ×1 | 3353 |
 | 211 | `itowa-ni-omodaka` | 糸輪に沢瀉 | Water plantain in a thin ring | omodaka | form | ring-thin | sword-leaf ×1 | 3589 |
@@ -298,7 +299,7 @@
 | 597 | `mitsu-matsuba` | 三つ松葉 | Three curved pine needles | matsu | count | none | pine ×3 | 1241 |
 | 666 | `mitsu-matsuba-matsukasa` | 三つ松葉松笠 | Three pine needles and cones | matsu | count | none | pine ×3 | 5700 |
 | 668 | `mitsu-wari-kuro-matsu` | 三つ割り黒松 | Three divided black pines | matsu | count | none | pine ×3 | 5780 |
-| 912 | `mitsuyose-matsuba` | 三つ寄せ松葉 | Three clustered pine needles | matsu | count | none | pine ×3 | 2876 |
+| 915 | `mitsuyose-matsuba` | 三つ寄せ松葉 | Three clustered pine needles | matsu | count | none | pine ×3 | 2876 |
 | 595 | `rokkaku-matsuba` | 六角松葉 | Hexagonal pine needles | matsu | count | none | pine ×3 | 1133 |
 | 596 | `tsunagi-matsuba` | 繋ぎ松葉 | Linked pine needles | matsu | count | none | pine ×3 | 1526 |
 | 660 | `yotsu-wari-matsu` | 四つ割り松 | Four divided pine sections | matsu | count | none | pine ×4 | 5974 |
@@ -795,7 +796,7 @@
 | 669 | `musubi-tomoe` | 結び巴 | Knotted tomoe | tomoe | arrangement | none | tomoe ×3 | 1389 |
 | 515 | `tomoe-shichiyo` | 巴七曜 | Seven luminaries of single-comma tomoe | tomoe | arrangement | none | tomoe ×7 | 1626 |
 | 185 | `itakura-tomoe` | 板倉巴 | Itakura tomoe | tomoe | arrangement | none | tomoe ×9 | 3708 |
-| 912 | `chu-tomoe-bishi` | 中巴菱 | Tomoe lozenge in a ring | tomoe | combination | ring-thin | tomoe ×3, diamond ×1 | 904 |
+| 914 | `chu-tomoe-bishi` | 中巴菱 | Tomoe lozenge in a ring | tomoe | combination | ring-thin | tomoe ×3, diamond ×1 | 904 |
 | 125 | `hanabishi` | 花菱 | Flower lozenge | hanabishi | base | none | flower-lozenge ×1 | 1678 |
 | 580 | `hanabishi-kuzushi` | 花菱崩し | Freely drawn flower lozenge | hanabishi | form | none | flower-lozenge ×1 | 896 |
 | 581 | `musubi-hanabishi` | 結び花菱 | Knotted flower lozenge | hanabishi | form | none | flower-lozenge ×1 | 2556 |
@@ -881,6 +882,7 @@
 | 245 | `tsunagi-kokonotsume` | 繋ぎ九つ目 | Linked nine eyes | meyui | form | none | knot-eye ×9 | 1053 |
 | 198 | `juroku-me` | 十六目 | Sixteen eyes | meyui | form | none | knot-eye ×16 | 1920 |
 | 109 | `maru-ni-sumitate-yotsume` | 丸に隅立て四つ目 | Four eyes on their corners in a circle | meyui | frame | ring-medium | four-eyes ×4 | 698 |
+| 912 | `hosowa-ni-musubi-yotsume` | 細輪に結び四つ目 | Knotted four eyes in a thin ring | meyui | frame | ring-thin | knot-eye ×4 | 880 |
 | 219 | `maru-ni-yotsume` | 丸に四つ目 | Four eyes in a circle | meyui | frame | ring-medium | knot-eye ×4 | 637 |
 | 110 | `hira-yotsume` | 平四つ目 | Flat four eyes | meyui | arrangement | none | four-eyes ×4 | 503 |
 | 682 | `chuwa-ni-mitsu-yotsume-bishi` | 中輪に三つ四つ目菱 | Three four-eye lozenges in a medium ring | meyui | arrangement | ring-medium | knot-eye ×12 | 1809 |

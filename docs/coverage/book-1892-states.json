@@ -2263,7 +2263,10 @@
       "status": "held"
     },
     "19-L-1-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hosowa-ni-musubi-yotsume"
+      ]
     },
     "19-L-2-1": {
       "status": "missing"
@@ -3117,7 +3120,10 @@
       "status": "missing"
     },
     "25-L-1-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "yokomi-ume"
+      ]
     },
     "25-L-1-2": {
       "status": "drawn",
@@ -6377,8 +6383,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 822,
-      "missing": 390,
+      "drawn": 825,
+      "missing": 387,
       "held": 84
     },
     "frames": {
@@ -6468,8 +6474,8 @@
       },
       "19": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 6,
+        "drawn": 23,
+        "missing": 5,
         "held": 4
       },
       "20": {
@@ -6504,8 +6510,8 @@
       },
       "25": {
         "cells": 32,
-        "drawn": 15,
-        "missing": 16,
+        "drawn": 16,
+        "missing": 15,
         "held": 1
       },
       "26": {
@@ -6800,8 +6806,8 @@
       },
       "19L": {
         "cells": 16,
-        "drawn": 7,
-        "missing": 6,
+        "drawn": 8,
+        "missing": 5,
         "held": 3
       },
       "20R": {
@@ -6872,8 +6878,8 @@
       },
       "25L": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 5,
+        "drawn": 12,
+        "missing": 4,
         "held": 0
       },
       "26R": {
