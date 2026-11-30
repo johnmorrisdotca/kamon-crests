@@ -46,6 +46,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `sword-leaf` about | 矢じり形の葉をつける水辺の草で、名が「面高」に通じることから武家に好まれました。 | A marsh plant with arrow-shaped leaves; warriors liked its name, which suggests "face up" in front of a foe. |
 | term `oak` | 柏 (かしわ) | Oak |
 | term `oak` about | 長く切れ込みのある葉の木で、その葉は神に供える食物を包むのに使われました。 | A tree whose long lobed leaves wrapped food offered to the gods. |
+| term `bamboo` | 竹 (たけ) | Bamboo |
+| term `bamboo` about | 節のある茎に細長い葉を房につけます。 | Jointed canes bearing sprays of long, narrow leaves. |
 | term `bamboo-grass` | 笹 (ささ) | Bamboo grass |
 | term `bamboo-grass` about | 細長い葉をつける丈の低い竹で、葉の房として描かれます。 | Low bamboo with long narrow leaves, shown as a spray. |
 | term `dianthus` | 撫子 (なでしこ) | Pink (dianthus) |
@@ -380,6 +382,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `sugi` | 杉 (すぎ) | Cedar |
 | family `sumire` | 菫 (すみれ) | Violet |
 | family `sekichiku` | 石竹 (せきちく) | China pink |
+| family `take` | 竹 (たけ) | Bamboo |
 | family `tachibana` | 橘 (たちばな) | Tachibana citrus |
 | family `cha-no-mi` | 茶の実 (ちゃのみ) | Tea fruit |
 | family `choji` | 丁子 (ちょうじ) | Clove |
@@ -1120,6 +1123,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `nozoki-sekichiku` name | 覗き石竹 (のぞきせきちく) | Peeping China pink |
 | `nozoki-sekichiku` construction | 輪の底に見える花芯から、縁に刻みのある花びらを三枚立てます。長い白い筋を花びらに向けて扇状に広げます。 | Three toothed petals rise from part of a flower heart at the foot of a circle. Long white veins fan upwards into the petals. |
 | `nozoki-sekichiku` source, place | 右頁、四段目、右から四列目「のぞき石竹」 | right page, fourth row, fourth column from the right: のぞき石竹 |
+| `daki-take-no-maru` name | 抱き竹の丸 (だきたけのまる) | Embracing bamboo roundel |
+| `daki-take-no-maru` construction | 弧を描く二本の竹で丸を作ります。上の合わせ目には菱形の白を残し、下は三本ずつの刻みを入れた二つの節で結びます。各竹に三枚葉の扇を一つ、五枚葉の扇を二つ置きます。 | Two curved bamboo stalks make a circle. A diamond of paper marks the upper join. Two panels with three short scores each bind the lower ends. Each stalk has one fan of three leaves and two fans of five. |
+| `daki-take-no-maru` source, place | 左頁、二段目、右から二列目「だき竹の丸」 | left page, second row, second column from the right: だき竹の丸 |
 | `tachibana` name | 橘 (たちばな) | Tachibana orange |
 | `tachibana` construction | 丸い実の上部を蔕のまわりで房に分け、その上に尖った葉を一枚立て、左右に一枚ずつ、下にも二枚の葉と短い枝をつけます。左半分を紋帳から写し取り、中心線で左右対称に返します。 | A round fruit whose top is parted into segments round its calyx, a pointed leaf standing above it and a leaf to each side, two more leaves below, and a short stem. The left half is drawn from the book and mirrored about the axis. |
 | `tachibana` source, place | 左頁、三段目、右から三列目「たちばな」 | left page, third row, third column counted from the right: たちばな |

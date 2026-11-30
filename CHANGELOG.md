@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **抱き竹の丸 (`daki-take-no-maru`).** Two curved bamboo canes meet in a roundel, with a top opening, a scored lower splice and six leaf fans. Measured from frame 37 of the 1892 crest book.
+
 ## [0.37.0] - 2026-11-30
 
 ### Changed

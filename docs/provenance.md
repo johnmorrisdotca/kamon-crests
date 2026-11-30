@@ -2377,6 +2377,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 66 guides, 3 shapes, 87 steps.
 
+## Embracing bamboo roundel · 抱き竹の丸 (`daki-take-no-maru`)
+
+Two curved bamboo stalks make a circle. A diamond of paper marks the upper join. Two panels with three short scores each bind the lower ends. Each stalk has one fan of three leaves and two fans of five.
+
+弧を描く二本の竹で丸を作ります。上の合わせ目には菱形の白を残し、下は三本ずつの刻みを入れた二つの節で結びます。各竹に三枚葉の扇を一つ、五枚葉の扇を二つ置きます。
+
+Measured: Frame 37 L2 C2 gives an outer cane radius of 89.8 and an inner radius of 67.1 on the 200-unit page. The three fan roots on one cane stand at radius 72.5, turned 28, 66 and 116 degrees from the top. The other cane and its fans reflect them. One lens gives all the blades, with the longest blade along each fan's middle.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, left page, second row, second column from the right: だき竹の丸 (左頁、二段目、右から二列目「だき竹の丸」); public domain (保護期間満了); read 2026-11-29.
+
+159 guides, 7 shapes, 190 steps.
+
 ## Tachibana orange · 橘 (`tachibana`)
 
 A round fruit whose top is parted into segments round its calyx, a pointed leaf standing above it and a leaf to each side, two more leaves below, and a short stem. The left half is drawn from the book and mirrored about the axis.
