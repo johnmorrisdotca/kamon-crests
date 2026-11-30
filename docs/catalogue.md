@@ -1,6 +1,6 @@
 # The catalogue
 
-897 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. Written by `pnpm data`; do not edit it by hand.
+906 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -94,7 +94,7 @@
 | 16 | `kikyo` | 桔梗 | Bellflower | kikyo | base | none | bellflower ×5 | 1405 |
 | 287 | `chukage-ura-kikyo` | 中陰裏桔梗 | Outlined reverse bellflower | kikyo | form | none | bellflower ×5 | 972 |
 | 289 | `itsutsu-kikyo-gumi` | 五つ桔梗組み | Five interlocking bellflower petals | kikyo | form | none | bellflower ×5 | 486 |
-| 898 | `kotoji-kikyo` | 琴柱桔梗 | Koto-bridge bellflower | kikyo | form | none | bellflower ×5 | 3062 |
+| 904 | `kotoji-kikyo` | 琴柱桔梗 | Koto-bridge bellflower | kikyo | form | none | bellflower ×5 | 3062 |
 | 310 | `musubi-kikyo` | 結び桔梗 | Knotted balloon flower | kikyo | form | none | bellflower ×5 | 1272 |
 | 312 | `tsuru-kikyo` | 蔓桔梗 | Vine balloon flower | kikyo | form | none | bellflower ×5 | 5028 |
 | 165 | `yase-kikyo` | 痩せ桔梗 | Thin balloon flower | kikyo | form | none | bellflower ×5 | 1117 |
@@ -324,6 +324,7 @@
 | 835 | `mitsuwari-mokko` | 三つ割り木瓜 | Three split quince blossoms | mokko | arrangement | none | quince-lobes ×3, karahana ×3 | 6149 |
 | 393 | `tsuru-mokko` | 蔓木瓜 | Quince blossom with vines | mokko | arrangement | none | quince-lobes ×4, karahana ×1 | 5063 |
 | 620 | `uri-ni-chigai-takanoha` | 瓜に違い鷹の羽 | Crossed hawk feathers in a melon | mokko | combination | mokko | hawk-feather ×2 | 5953 |
+| 901 | `ken-uri` | 剣瓜 | Sword melon | mokko | combination | none | quince-lobes ×5, karahana ×1, sword ×5 | 4430 |
 | 157 | `hotta-mokko` | 堀田木瓜 | Hotta quince blossom | mokko | house | none | black-disc ×1, quince-lobes ×4, karahana ×1 | 4173 |
 | 885 | `ura-yamabuki` | 裏山吹 | Back-view kerria | yamabuki | base | none | kerria ×1 | 4078 |
 | 888 | `hana-yamabuki` | 花山吹 | Flower kerria | yamabuki | form | none | kerria ×1 | 5936 |
@@ -397,6 +398,7 @@
 | 411 | `hoso-daki-tsuno` | 細抱き角 | Thin embracing antlers | tsuno | base | none | horn ×2 | 4197 |
 | 807 | `chigai-tsuno` | 違い角 | Crossed antlers | tsuno | arrangement | none | horn ×2 | 3259 |
 | 646 | `maru-ni-daki-tsuno` | 丸に抱き角 | Embracing antlers in a circle | tsuno | arrangement | ring-thin | horn ×2 | 5088 |
+| 899 | `oriawase-tsuno` | 折り合わせ角 | Two horns laid across each other | tsuno | arrangement | none | horn ×2 | 2860 |
 | 124 | `tsuru-no-maru` | 鶴の丸 | Crane in a circle | tsuru | base | none | crane ×1 | 18228 |
 | 545 | `cho-no-ji-tsuru` | 長の字鶴 | Crane in the character 長 | tsuru | form | none | crane ×1 | 697 |
 | 546 | `ori-zuru` | 折り鶴 | Folded paper crane | tsuru | form | none | crane ×1 | 904 |
@@ -437,8 +439,9 @@
 | 837 | `musubi-kuyo` | 結び九曜 | Knotted kuyo circles | hoshi | arrangement | none | star ×7 | 1585 |
 | 827 | `hosokawa-kuyo` | 細川九曜 | Hosokawa nine luminaries | hoshi | arrangement | none | star ×9 | 1311 |
 | 49 | `ichimonji-mitsuboshi` | 一文字に三つ星 | One bar over three stars | hoshi | combination | none | star ×3, bar ×1 | 646 |
+| 900 | `itowa-ni-hoso-mitsu-boshi` | 糸輪に細三つ星 | Three slim stars with swords in a thread ring | hoshi | combination | ring-thread | star ×3, sword ×3 | 1118 |
 | 230 | `mitsu-boshi-ni-hitotsu-hikiryo` | 三つ星に一つ引両 | Three stars over one bar | hoshi | combination | none | star ×3, bar ×1 | 428 |
-| 898 | `nagato-mitsu-boshi-ichi-no-ji` | 長門三つ星一の字 | Nagato three stars and a brushed one | hoshi | combination | none | star ×3, bar ×1 | 531 |
+| 902 | `nagato-mitsu-boshi-ichi-no-ji` | 長門三つ星一の字 | Nagato three stars and a brushed one | hoshi | combination | none | star ×3, bar ×1 | 531 |
 | 809 | `ken-yotsu-boshi` | 剣四つ星 | Four stars with swords | hoshi | combination | none | star ×4, sword ×4 | 1175 |
 | 328 | `mitsu-yama` | 三つ山 | Three mountains | yama | base | none | mountain ×3 | 438 |
 | 656 | `wari-iri-mitsu-yama` | 割り入り三つ山 | Three mountains with open divisions | yama | form | none | mountain ×3 | 1296 |
@@ -450,6 +453,7 @@
 | 795 | `sashiawase-iri-yamagata` | 差し合わせ入り山形 | Interlocked inset mountain form | yamagata | form | none | mountain ×2 | 345 |
 | 479 | `chigai-mitsu-yamagata` | 違い三つ山形 | Crossed three mountain forms | yamagata | form | none | mountain ×3 | 755 |
 | 803 | `mitsu-chigai-yamagata` | 三つ違い山形 | Three woven mountain forms | yamagata | form | none | mountain ×3 | 521 |
+| 898 | `mitsu-kumiawase-yamagata` | 三つ組合せ山形 | Three mountain forms joined together | yamagata | form | none | mountain ×3 | 378 |
 | 642 | `yotsu-ireko-yamabishi` | 四つ入れ子山菱 | Four nested mountain groups | yamagata | form | none | mountain ×4 | 1217 |
 | 509 | `yotsu-yamagata` | 四つ山形 | Four mountain forms | yamagata | form | none | mountain ×4 | 534 |
 | 797 | `itsutsu-yamagata` | 五つ山形 | Five mountain forms | yamagata | form | none | mountain ×5 | 636 |
@@ -536,7 +540,7 @@
 | 57 | `maru-ni-kuginuki` | 丸に釘抜 | Nail-puller in a circle | kuginuki | frame | ring-medium | nail-puller ×1 | 394 |
 | 128 | `chigai-kuginuki` | 違い釘抜 | Crossed nail pullers | kuginuki | arrangement | none | nail-puller ×2 | 456 |
 | 563 | `maru-ni-chigai-kuginuki` | 丸に違い釘抜 | Crossed nail pullers in a circle | kuginuki | frame | ring-medium | nail-puller ×2 | 595 |
-| 898 | `itowa-ni-kasane-kuginuki` | 糸輪に重ね釘抜き | Layered nail pullers in a thin ring | kuginuki | arrangement | ring-thin | nail-puller ×2 | 699 |
+| 905 | `itowa-ni-kasane-kuginuki` | 糸輪に重ね釘抜き | Layered nail pullers in a thin ring | kuginuki | arrangement | ring-thin | nail-puller ×2 | 699 |
 | 562 | `kuginuki-kuzushi` | 釘抜崩し | Interlaced rectangular nail pullers | kuginuki | arrangement | none | nail-puller ×2 | 393 |
 | 394 | `futo-kutsuwa` | 太轡 | Thick horse bit | kutsuwa | base | none | horse-bit ×1 | 440 |
 | 395 | `hana-kutsuwa` | 花轡 | Flower horse bit | kutsuwa | form | none | horse-bit ×1 | 442 |
@@ -643,7 +647,7 @@
 | 341 | `itsutsu-masakari` | 五つ鉞 | Five axes around a hub | masakari | arrangement | none | axe ×5 | 4066 |
 | 320 | `kage-no-masu` | 陰の枡 | Outlined measuring box | masu | base | none | measuring-box ×1 | 377 |
 | 321 | `chuwa-ni-masu` | 中輪に枡 | Measuring box in a medium ring | masu | form | ring-medium | measuring-box ×1 | 465 |
-| 898 | `chuwa-ni-mitsu-masu` | 中三つ枡 | Three measuring boxes in a ring | masu | count | ring-thin | measuring-box ×3 | 750 |
+| 906 | `chuwa-ni-mitsu-masu` | 中三つ枡 | Three measuring boxes in a ring | masu | count | ring-thin | measuring-box ×3 | 750 |
 | 493 | `chuwa-ni-hitotsu-kasane-masu` | 中輪に一つ重ね枡 | One nested measuring box in a medium ring | masu | arrangement | ring-medium | measuring-box ×1 | 458 |
 | 322 | `itowa-ni-sangai-masu` | 糸輪に三階枡 | Three-tier measuring box in a thin ring | masu | arrangement | ring-thin | measuring-box ×3 | 890 |
 | 497 | `mitsu-masu-owari-tsuta` | 三つ枡大割蔦 | Large split ivy in three measuring boxes | masu | combination | none | measuring-box ×3, ivy ×1 | 1697 |
@@ -761,7 +765,7 @@
 | 271 | `mitsu-shippo-tsunagi-wachigai` | 三つ七宝繋ぎ輪違い | Three joined seven treasures | shippo | arrangement | none | seven-treasures ×3 | 696 |
 | 272 | `shippo-hanabishi` | 七宝花菱 | Flower lozenge in seven treasures | shippo | combination | none | seven-treasures ×1, flower-lozenge ×1 | 1541 |
 | 79 | `janome` | 蛇の目 | Snake's eye | janome | base | none | snake-eye ×1 | 267 |
-| 898 | `mitsuwari-kage-janome` | 三つ割り陰蛇の目 | Three-part shadow snake's eye | janome | count | none | snake-eye ×3 | 1654 |
+| 903 | `mitsuwari-kage-janome` | 三つ割り陰蛇の目 | Three-part shadow snake's eye | janome | count | none | snake-eye ×3 | 1654 |
 | 481 | `itsutsu-neji-janome` | 五つ捻じ蛇の目 | Five twisted snake's eyes | janome | count | none | snake-eye ×5 | 1143 |
 | 410 | `nanatsu-janome` | 七つ蛇の目 | Seven snake's eyes | janome | count | none | snake-eye ×7 | 1573 |
 | 683 | `ken-ume-janome` | 剣梅蛇の目 | Sword plum snake's eyes | janome | combination | none | snake-eye ×6, sword ×5 | 2268 |
@@ -823,7 +827,7 @@
 | 808 | `tsunagi-mitsu-hikiryo` | つなぎ三つ引両 | Three upright bars with a round opening | hikiryo | arrangement | none | line ×3 | 422 |
 | 98 | `hitotsu-bishi` | 一つ菱 | Single lozenge | hishi | base | none | diamond ×1 | 194 |
 | 632 | `dai-hishi` | だい菱 | Notched lozenge | hishi | form | none | diamond ×1 | 557 |
-| 898 | `i-no-ji-bishi` | イの字菱 | Lozenge of the character イ | hishi | form | none | diamond ×1 | 1098 |
+| 907 | `i-no-ji-bishi` | イの字菱 | Lozenge of the character イ | hishi | form | none | diamond ×1 | 1098 |
 | 789 | `kage-matsukawa-bishi` | 陰松皮菱 | Pine-bark lozenge in outline | hishi | form | none | diamond ×1 | 476 |
 | 99 | `matsukawa-bishi` | 松皮菱 | Pine-bark lozenge | hishi | form | none | diamond ×3 | 302 |
 | 790 | `uke-bishi` | うけ菱 | Lozenge in four hooks | hishi | count | none | diamond ×4 | 562 |

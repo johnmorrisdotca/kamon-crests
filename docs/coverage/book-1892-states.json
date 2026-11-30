@@ -763,7 +763,10 @@
       ]
     },
     "10-R-4-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "itowa-ni-hoso-mitsu-boshi"
+      ]
     },
     "10-R-4-2": {
       "status": "drawn",
@@ -2769,7 +2772,10 @@
       ]
     },
     "23-R-1-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "oriawase-tsuno"
+      ]
     },
     "23-R-1-3": {
       "status": "drawn",
@@ -3331,7 +3337,10 @@
       ]
     },
     "26-L-4-1": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "itowa-ni-kasane-kuginuki"
+      ]
     },
     "26-L-4-2": {
       "status": "drawn",
@@ -3563,7 +3572,10 @@
       ]
     },
     "28-R-4-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "ken-uri"
+      ]
     },
     "28-R-4-2": {
       "status": "drawn",
@@ -3593,7 +3605,10 @@
       ]
     },
     "28-L-1-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-kumiawase-yamagata"
+      ]
     },
     "28-L-1-4": {
       "status": "drawn",
@@ -6344,9 +6359,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 808,
-      "missing": 403,
-      "held": 85
+      "drawn": 817,
+      "missing": 395,
+      "held": 84
     },
     "frames": {
       "5": {
@@ -6381,8 +6396,8 @@
       },
       "10": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 10,
+        "drawn": 23,
+        "missing": 9,
         "held": 0
       },
       "11": {
@@ -6459,8 +6474,8 @@
       },
       "23": {
         "cells": 32,
-        "drawn": 15,
-        "missing": 16,
+        "drawn": 16,
+        "missing": 15,
         "held": 1
       },
       "24": {
@@ -6477,9 +6492,9 @@
       },
       "26": {
         "cells": 32,
-        "drawn": 23,
+        "drawn": 24,
         "missing": 7,
-        "held": 2
+        "held": 1
       },
       "27": {
         "cells": 32,
@@ -6489,8 +6504,8 @@
       },
       "28": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 9,
+        "drawn": 24,
+        "missing": 7,
         "held": 1
       },
       "29": {
@@ -6653,8 +6668,8 @@
       },
       "10R": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 4,
+        "drawn": 13,
+        "missing": 3,
         "held": 0
       },
       "10L": {
@@ -6809,8 +6824,8 @@
       },
       "23R": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 4,
+        "drawn": 12,
+        "missing": 3,
         "held": 1
       },
       "23L": {
@@ -6851,9 +6866,9 @@
       },
       "26L": {
         "cells": 16,
-        "drawn": 11,
+        "drawn": 12,
         "missing": 4,
-        "held": 1
+        "held": 0
       },
       "27R": {
         "cells": 16,
@@ -6869,14 +6884,14 @@
       },
       "28R": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 5,
+        "drawn": 11,
+        "missing": 4,
         "held": 1
       },
       "28L": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 4,
+        "drawn": 13,
+        "missing": 3,
         "held": 0
       },
       "29R": {
