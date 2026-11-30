@@ -2793,6 +2793,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsuyori-kikko-mochi` name | 三つ寄り亀甲持ち (みつよりきっこうもち) | Three gathered tortoise shells with round openings |
 | `mitsuyori-kikko-mochi` construction | 三本の割付線に正六角形を一つずつ置き、三つ葉の外形を作ります。境に細い白線を残し、各六角形の中央を丸く抜きます。 | Place a hexagon on each of three equal spokes. The outer edges form a trefoil and thin white seams divide the tiles. Each hexagon has a round white opening at its centre. |
 | `mitsuyori-kikko-mochi` source, place | 左頁、四段目、右から三列目「三ッよりきつかう持」 | left page, fourth row, third column from the right: 三ッよりきつかう持 |
+| `chuwa-ni-wari-kikko` name | 中輪に割り亀甲 (ちゅうわにわりきっこう) | Split tortoise shell in a medium ring |
+| `chuwa-ni-wari-kikko` construction | 輪を描き、中心の下に横の切り線を引きます。その上に、外の縁、帯の内の縁、細い線の、縦の辺と傾いた屋根の線をそれぞれ平行に引きます。切り線の上に木瓜の四弁の花を、花芯を線の上に置いて描き、線より上だけを残します。 | Strike the ring and rule the level cut below the middle. Above it rule the shell's upright sides and sloping roofs for the outer edge, the band's inner edge and the thin line, each set parallel. On the cut set the quince's four-petalled flower, its heart on the line, and keep only what lies above. |
+| `chuwa-ni-wari-kikko` source, place | 左頁、一段目、右から四列目「中ワニ割きつかう」（寸法を測り、コンパスと定規で描いたもの） | left page, first row, fourth column from the right: 中ワニ割きつかう (measured, and drawn with compass and ruler) |
 | `itowa-ni-kikko-kuzushi` name | 糸輪に亀甲崩し (いとわにきっこうくずし) | Stylised tortoise shell in a thread ring |
 | `itowa-ni-kikko-kuzushi` construction | 糸輪の中央に二重の六角形を二つ並べます。上下には花菱を一つずつ置き、花弁のまわりに細いすき間を残します。 | Two double hexagons sit across the middle of a thread ring. A flower lozenge sits above and below, with narrow white gaps around their lobes. |
 | `itowa-ni-kikko-kuzushi` source, place | 左頁、二段目、右から四列目「糸に亀甲くづし」 | left page, second row, fourth column from the right: 糸に亀甲くづし |

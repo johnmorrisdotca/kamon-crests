@@ -3,6 +3,7 @@ import type { Builder } from "../construct/builder.ts";
 import { C0, ngonPoints, poly } from "../construct/geo.ts";
 import type { Path, Pt } from "../construct/geo.ts";
 import { hanabishiBuild } from "./drawn/hanabishi.ts";
+import { chuwaNiWariKikkoBuild } from "./drawn/kikko-split.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 
@@ -195,4 +196,22 @@ export const bishamonKikko = defineCrest({
       for (const o of centres) c.fill("tortoise-shell", bar(joint, (Math.atan2(o[0] - joint[0], o[1] - joint[1]) * 180) / Math.PI, SIDE));
     }
   },
+});
+
+export const chuwaNiWariKikko = defineCrest({
+  id: "chuwa-ni-wari-kikko",
+  name: { en: "Split tortoise shell in a medium ring", ja: "中輪に割り亀甲" },
+  reading: "ちゅうわにわりきっこう",
+  romaji: "chūwa ni wari kikkō",
+  frame: "ring-thin",
+  motifs: [{ motif: "tortoise-shell", count: 1, arrangement: "single" }, { motif: "karahana", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["中ワニ割きつかう", "中輪に割り亀甲に唐花"],
+  source: { ...SHINSEN_MONCHO, frame: 40, place: { en: "left page, first row, fourth column from the right: 中ワニ割きつかう (measured, and drawn with compass and ruler)", ja: "左頁、一段目、右から四列目「中ワニ割きつかう」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-30", measured: true },
+  measured: "Measured from the book's cell, in its pixels. The ring's outer edge is 156 from its middle and its inner line 138, so the ring is 18 across (0.117 of the outer radius). A level line 56 below the middle cuts a tortoise shell across. Its outer line stands 120 to either side, its roof rising from 45 above the middle at the sides to 95 at the top, about 23 degrees; the band's inner line is 80 to the side and the thin line 68, both with roofs of the same slope. On the cut sits half a four-petalled flower: a heart of about 17, the upright petal reaching 75 and the side petals 63. On the 96 of the layout circle the drawing takes the ring 11.25 wide, the cut 34.5 below the middle, the shell's band from 74 to 49 and its thin line 2.4 wide about 41.5, roofs at a slope of 0.42, and the flower of 木瓜 at 1.21 times its size with the side petals shortened as printed.",
+  construction: {
+    en: "Strike the ring and rule the level cut below the middle. Above it rule the shell's upright sides and sloping roofs for the outer edge, the band's inner edge and the thin line, each set parallel. On the cut set the quince's four-petalled flower, its heart on the line, and keep only what lies above.",
+    ja: "輪を描き、中心の下に横の切り線を引きます。その上に、外の縁、帯の内の縁、細い線の、縦の辺と傾いた屋根の線をそれぞれ平行に引きます。切り線の上に木瓜の四弁の花を、花芯を線の上に置いて描き、線より上だけを残します。",
+  },
+  build: chuwaNiWariKikkoBuild,
 });
