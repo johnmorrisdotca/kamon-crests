@@ -1,3 +1,4 @@
+import { mitsuyoseMatsubaBuild } from "./drawn/mitsuyose-matsuba.ts";
 import { mitsuMatsubaBuild } from "./drawn/matsu-curled.ts";
 import { mitsuMatsubaMatsukasaBuild } from "./drawn/matsu-cone-scroll.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
@@ -33,4 +34,22 @@ export const mitsuMatsubaMatsukasa = defineCrest({
   measured: "The book cell gives the cone widths, paired needle sweeps and continuous round silhouette. The three cone-and-needle units repeat at equal angles.",
   source: { ...SHINSEN_MONCHO, frame: 31, place: { en: "right page, fourth row, first column from the right: 三ッ松葉まつかさ", ja: "右頁、四段目、右から一列目「三ッ松葉まつかさ」" }, read: "2026-11-27", measured: true },
   build: mitsuMatsubaMatsukasaBuild,
+});
+
+export const mitsuyoseMatsuba = defineCrest({
+  id: "mitsuyose-matsuba",
+  name: { en: "Three clustered pine needles", ja: "三つ寄せ松葉" },
+  reading: "みつよせまつば",
+  romaji: "mitsu yose matsuba",
+  frame: "none",
+  motifs: [{ motif: "pine", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッよせ松葉"],
+  construction: {
+    en: "Three round loops are set a third of a turn apart, with their outer bands meeting at the shoulders. Three smaller open feet meet near the centre, with pointed flares and a notch in the heel.",
+    ja: "丸い松葉を三分の一回転ずつ並べ、外側の帯を肩でつなぎます。中心近くに先が尖った白抜きの付け根を三つ寄せ、それぞれのかかとに切れ込みを入れます。",
+  },
+  measured: "Frame 31 R2 C4 gives the three open loops with flared feet. Their outer circles have radius 46 at a distance of 47 from the middle on the 200-unit page. The band is 4.5 units at the crown. The openings narrow towards three matching hooked feet. The three repetitions are exact turns.",
+  source: { ...SHINSEN_MONCHO, frame: 31, place: { en: "right page, second row, fourth column from the right: 三ッよせ松葉", ja: "右頁、二段目、右から四列目「三ッよせ松葉」" }, read: "2026-11-29", measured: true },
+  build: mitsuyoseMatsubaBuild,
 });

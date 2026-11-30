@@ -1397,6 +1397,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-wari-kuro-matsu` name | 三つ割り黒松 (みつわりくろまつ) | Three divided black pines |
 | `mitsu-wari-kuro-matsu` construction | 密に並ぶまっすぐな松葉の扇を三つ、丸い場に広げます。扇ごとの根元に白い小さな節を三つ残します。 | Three dense fans of straight pine needles cover the round field. Three small white joints stand at the base of each fan. |
 | `mitsu-wari-kuro-matsu` source, place | 左頁、三段目、右から四列目「三ッワリくろまつ」 | left page, third row, fourth column from the right: 三ッワリくろまつ |
+| `mitsuyose-matsuba` name | 三つ寄せ松葉 (みつよせまつば) | Three clustered pine needles |
+| `mitsuyose-matsuba` construction | 丸い松葉を三分の一回転ずつ並べ、外側の帯を肩でつなぎます。中心近くに先が尖った白抜きの付け根を三つ寄せ、それぞれのかかとに切れ込みを入れます。 | Three round loops are set a third of a turn apart, with their outer bands meeting at the shoulders. Three smaller open feet meet near the centre, with pointed flares and a notch in the heel. |
+| `mitsuyose-matsuba` source, place | 右頁、二段目、右から四列目「三ッよせ松葉」 | right page, second row, fourth column from the right: 三ッよせ松葉 |
 | `rokkaku-matsuba` name | 六角松葉 (ろっかくまつば) | Hexagonal pine needles |
 | `rokkaku-matsuba` construction | 浅く内側へ曲がる六本の弧で細い六角形を作り、一つおきの角に松葉の広がった付け根を置きます。 | Six shallow inward arcs make a thin six-sided outline. A flared pine-needle foot stands at every other corner. |
 | `rokkaku-matsuba` source, place | 右頁、三段目、右から三列目「六角まつば」 | right page, third row, third column from the right: 六角まつば |

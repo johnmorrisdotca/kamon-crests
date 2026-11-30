@@ -3455,6 +3455,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 247 guides, 1 shapes, 254 steps.
 
+## Three clustered pine needles · 三つ寄せ松葉 (`mitsuyose-matsuba`)
+
+Three round loops are set a third of a turn apart, with their outer bands meeting at the shoulders. Three smaller open feet meet near the centre, with pointed flares and a notch in the heel.
+
+丸い松葉を三分の一回転ずつ並べ、外側の帯を肩でつなぎます。中心近くに先が尖った白抜きの付け根を三つ寄せ、それぞれのかかとに切れ込みを入れます。
+
+Measured: Frame 31 R2 C4 gives the three open loops with flared feet. Their outer circles have radius 46 at a distance of 47 from the middle on the 200-unit page. The band is 4.5 units at the crown. The openings narrow towards three matching hooked feet. The three repetitions are exact turns.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 31, right page, second row, fourth column from the right: 三ッよせ松葉 (右頁、二段目、右から四列目「三ッよせ松葉」); public domain (保護期間満了); read 2026-11-29.
+
+79 guides, 1 shapes, 97 steps.
+
 ## Hexagonal pine needles · 六角松葉 (`rokkaku-matsuba`)
 
 Six shallow inward arcs make a thin six-sided outline. A flared pine-needle foot stands at every other corner.
