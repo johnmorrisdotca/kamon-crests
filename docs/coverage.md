@@ -9,7 +9,7 @@ Every named crest the crest books list (`docs/coverage/kamon.json`), by chapter,
 | Chapter | Drawn | Total | % | Missing tier 1 | Missing tier 2 |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 植物紋 Plants | 340 | 939 | 36.2% | 30 | 83 |
-| 動物紋 Animals | 61 | 248 | 24.6% | 20 | 45 |
+| 動物紋 Animals | 62 | 248 | 25.0% | 20 | 45 |
 | 自然紋・天文紋 Nature and sky | 64 | 161 | 39.8% | 10 | 12 |
 | 器物紋 Objects and tools | 225 | 752 | 29.9% | 23 | 101 |
 | 建造物紋 Buildings | 26 | 80 | 32.5% | 0 | 10 |
@@ -1352,7 +1352,7 @@ Families, the ones with the most still to draw first:
 
 ## 動物紋 Animals
 
-61 of 248 drawn (24.6%).
+62 of 248 drawn (25.0%).
 
 Families, the ones with the most still to draw first:
 
@@ -1360,7 +1360,7 @@ Families, the ones with the most still to draw first:
 | --- | ---: | ---: | ---: |
 | 蝶 Butterfly | 14 | 41 | 27 |
 | 鷹の羽 Hawk feather | 11 | 36 | 25 |
-| 鶴 Crane | 5 | 25 | 20 |
+| 鶴 Crane | 6 | 25 | 19 |
 | 雁金 Wild goose | 10 | 24 | 14 |
 | 鳩 Dove | 0 | 8 | 8 |
 | 龍 Dragon | 0 | 8 | 8 |
@@ -1477,13 +1477,14 @@ Families, the ones with the most still to draw first:
 - [ ] 丸に右重ね違い鷹の羽 (maru ni migi kasane chigai taka no ha) — Right-overlapped crossed hawk feathers in a circle · tier 3
 - [ ] 三つ並び鷹の羽 (mitsu narabi taka no ha) — Three side-by-side hawk feathers · tier 3 · houses 稲毛
 
-### 鶴 (Crane): 5 of 25
+### 鶴 (Crane): 6 of 25
 
 - [x] 鶴の丸 (tsuru no maru) — Crane in a circle · tier 1 → `tsuru-no-maru`
 - [x] 折り鶴 (ori zuru) — Folded paper crane · tier 2 → `ori-zuru`
 - [x] 長の字鶴 (chō no jizuru) — Crane in the character 長 · tier 3 → `cho-no-ji-tsuru`
 - [x] 飛び鶴 (tobizuru) — Flying crane · tier 3 → `tobi-zuru`
 - [x] 三つ鱗鶴 (mitsu urokozuru) — Three-scale crane · tier 3 → `mitsu-uroko-zuru`
+- [x] 向かい鶴 (mukaizuru) — Facing cranes · tier 3 → `mukai-zuru`
 - [ ] 対い鶴 (mukai tsuru) — Facing cranes · tier 1
 - [ ] 蒲生対い鶴 (gamō mukai zuru) — Gamo facing cranes · tier 2 · houses 蒲生
 - [ ] 鶴亀 (tsurukame) — Crane and turtle · tier 2
@@ -1501,7 +1502,6 @@ Families, the ones with the most still to draw first:
 - [ ] 舞鶴 (maizuru) — Dancing crane · tier 3
 - [ ] 丸に地抜き長の字鶴 (maru ni jinuki chō no ji tsuru) — Crane with a reserved 長 character in a circle · tier 3
 - [ ] 丸に飛び舞鶴 (maru ni tobi maizuru) — Flying dancing crane in a circle · tier 3
-- [ ] 向かい鶴 (mukaizuru) — Facing cranes · tier 3
 - [ ] 森鶴の丸 (mori tsuru no maru) — Mori crane in a circle · tier 3 · houses 森
 - [ ] 六角光琳鶴 (rokkaku kōrin tsuru) — Korin hexagon crane · tier 3
 
