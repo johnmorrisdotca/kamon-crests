@@ -6,6 +6,7 @@ import { tagsOf } from "../scripts/test-helpers";
 import { CREST_IDS } from "./data/ids.data";
 import { STEP_LOADERS } from "./data/loaders.data";
 import { stepCaption } from "./animate";
+import { manifest } from "./manifest";
 import { animatedSvg as drawnSvg, arcsOf, durationOf, fullBuilt, rulerAt, staticSvg, stepSvg as shownSvg, stepTimes } from "./render";
 import type { Construction } from "./render";
 
@@ -111,22 +112,33 @@ describe("the widths key", () => {
     expect(keyOf(below)).toEqual(keyOf(right));
   });
 
-  it("stays one ruler for a crest of many widths: a tick for every width, the numbers that have room in two rows, and a box no taller below than the ruler needs", () => {
-    const agehacho = by.agehacho;
-    const widths = widthsOf(agehacho);
+  // Take the first crest in catalogue order that exercises both a two-digit margin and the break.
+  const rulerExample = constructions.find(([, construction]) => {
+    const widths = widthsOf(construction);
+    const wide = widths.filter(([, r]) => r > 168).length;
+
+    return widths.length > 40 && widths.length < 100 && wide >= 1 && wide <= 3;
+  });
+  const exampleId = rulerExample?.[0];
+  const exampleName = exampleId === undefined ? "no qualifying crest" : `${manifest(exampleId)?.name.ja ?? exampleId} (${exampleId})`;
+
+  it(`keeps one ruler for ${exampleName} with every tick, room for two rows of numbers and a compact box below the drawing`, () => {
+    expect(rulerExample, "A published crest must have 41–99 widths, with one to three radii over 168").toBeDefined();
+    const [, example] = rulerExample!;
+    const widths = widthsOf(example);
     expect(widths.length).toBeGreaterThan(40);
     const longest = Math.max(...widths.map(([, r]) => r));
-    const [, wide, tall] = /viewBox="0 0 (\d+) (\d+)"/.exec(stepSvg(agehacho, 2))!.map(Number);
+    const [, wide, tall] = /viewBox="0 0 (\d+) (\d+)"/.exec(stepSvg(example, 2))!.map(Number);
     expect(wide).toBeLessThanOrEqual(240);
     // Never taller than the crest: a width wider than the bar holds to scale stands past a break at its top.
     expect(longest).toBeGreaterThan(168);
     expect(tall).toBe(200);
-    expect(stepSvg(agehacho, 2, { widthsKey: "below" })).toContain('viewBox="0 0 200 226"');
-    const on = animatedSvg(agehacho, { id: "t", widthsKey: "below" });
+    expect(stepSvg(example, 2, { widthsKey: "below" })).toContain('viewBox="0 0 200 226"');
+    const on = animatedSvg(example, { id: "t", widthsKey: "below" });
     expect(on).toContain('viewBox="0 0 200 226"');
     expect(on.match(/class="t-kn\d+"/g)).toHaveLength(widths.length);
     // Every width has a tick on the bar; a number only where it has room, and no two numbers in a row overlap.
-    const still = stepSvg(agehacho, 2, { widthsKey: "below" });
+    const still = stepSvg(example, 2, { widthsKey: "below" });
     const ticks = /<g opacity="\.4" stroke-width="\.5"><path fill="none" d="([^"]*)"/.exec(still)![1].match(/M/g)!;
     expect(ticks).toHaveLength(widths.length);
     const scale = [...still.matchAll(/<text x="([\d.]+)" y="([\d.]+)" text-anchor="middle" stroke="none">(\d+)<\/text>/g)].map((t) => ({ x: Number(t[1]), y: Number(t[2]), half: t[3].length * 1.4 }));
@@ -140,7 +152,7 @@ describe("the widths key", () => {
       for (let i = 1; i < row.length; i++) expect(row[i].x - row[i].half).toBeGreaterThanOrEqual(row[i - 1].x + row[i - 1].half);
     }
     // Standing beside the crest, the numbers sit level with their ticks in two columns, none overlapping the next in its column.
-    const upright = stepSvg(agehacho, 2);
+    const upright = stepSvg(example, 2);
     const bar = barOf(upright)!;
     const column = [...upright.matchAll(/<text x="([\d.]+)" y="([\d.]+)" text-anchor="start" stroke="none">(\d+)<\/text>/g)].map((t) => ({ x: Number(t[1]), y: Number(t[2]) }));
     expect(column.length).toBeGreaterThan(widths.length / 3);
