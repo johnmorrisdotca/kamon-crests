@@ -27,16 +27,6 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 63 guides, 9 shapes, 120 steps.
 
-## Standing hollyhock in a circle · 丸に立ち葵 (`maru-ni-tachi-aoi`)
-
-The standing hollyhock inside a ring about a tenth of the diameter thick. The leaves stand closer to the centre than in the crest on its own and the branches are shorter, so that the three leaves fill the ring. The white line between the upright stem and the right branch is 4 wide. The left branch's upper edge touches the upright stem, so the white between the two closes to a point.
-
-立ち葵を、直径の約10分の1の太さの輪の中に収めます。輪のない立ち葵より葉を中心に寄せ、枝を短くして、三枚の葉で輪の中を埋めます。まっすぐな茎と右の枝の間の白い線は、幅4です。左の枝の上の縁は、まっすぐな茎に接します。そのため、二つの間の白は一点で閉じます。
-
-Measured: The proportions of this published form were measured from the Wikimedia Commons picture Japanese crest Honda Tachi Aoi.svg. The picture has a ring 0.086 of the diameter thick and leaves reaching 0.75 of the radius. The published construction uses the package's medium ring and gives the leaves a reach of 0.79 of the radius. Its left branch joins the upright stem, with a four-unit white gap between the upright stem and the right branch. The 1892 book's 丸に左りはなれ葵 (frame 36, right page, fourth row, fourth column from the right) is a separate crest with the left branch detached.
-
-77 guides, 12 shapes, 145 steps.
-
 ## Three vining hollyhocks · 三つ蔓葵 (`mitsu-tsuru-aoi`)
 
 Three pointed leaves face outwards around a round centre. Between each pair, a long curved vine ends in an open curl.
@@ -91,11 +81,11 @@ Six veined hollyhock leaves point toward the hub. Every stem bends through the c
 
 葵の葉を六枚、葉先を軸に向けて置きます。茎をとなり合う葉の間に通し、外側で巻き返して葉の根元へつなぎます。
 
-Measured: The labelled 葵くるま in the 1892 crest book (NDL 780550, frame 36, right page, second row, fourth column from the right) supplies the six pointed leaves, their paired rolled roots and the long curved stalks returning into each leaf. The round centre and the open channels between leaves follow the same cell.
+Measured: The leaves have pointed inner tips and curled bases by the rim. Their six stalks curve in the same direction, leaving six open channels around a round centre. The leaf construction is the same as the published hollyhock.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, right page, second row, fourth column from the right: 葵くるま (右頁、二段目、右から四列目「葵くるま」); public domain (保護期間満了); read 2026-11-29.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, right page, second row, fourth column from the right: 葵くるま (右頁、二段目、右から四列目「葵くるま」); public domain (保護期間満了); read 2026-11-26.
 
-97 guides, 13 shapes, 144 steps.
+99 guides, 13 shapes, 152 steps.
 
 ## Six hollyhocks in a wheel · 六つ葵車 (`mutsu-aoi-guruma`)
 
@@ -135,15 +125,25 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Standing hollyhock · 立ち葵 (`tachi-aoi`)
 
-Three broad hollyhock leaves grow from a level foot. One stands upright and the two side leaves turn a little upwards. Each leaf has paired curls at its notch and bowed white veins. The branches continue from the foot to the leaves, with a narrow paper line beside the upright stem on the right.
+Three hollyhock leaves on stems that rise from one foot: one leaf upright at the top and one a quarter turn to each side, their tips on the layout circle and their notches towards the centre. The leaf is the three-leaf hollyhock's, with its white veins and its curls. A stem 6 wide comes in between a leaf's two lobes and runs on as the black spindle. The top leaf's stem goes straight down to the base. The left branch leaves its leaf between two arcs and joins the upright stem; the right branch passes behind it, so a white line 3 wide parts the two all the way down. Below the branches the trunk flares into a foot that stands on a level line, each side an arc of a circle 100 wide. The top leaf is built first, then the right leaf and the left leaf where they stand, clockwise, and the stems last.
 
-水平な根元から幅広い葵の葉を三枚伸ばします。一枚は上に立ち、左右の二枚は少し上を向きます。各葉の切れ込みに二つの巻きを置き、弧を描く白い葉脈を入れます。枝は根元から葉まで続き、直立する茎の右に細い白を残します。
+葵の葉を三枚、一つの根元から立ち上がる茎につけます。一枚は上にまっすぐ立て、残りの二枚は左右に90度ずつ回して置きます。葉先は三枚とも外の円の上にあり、切れ込みは中心を向きます。葉は三つ葉葵と同じで、白い葉脈と渦があります。幅6の茎が二つの耳の間から入り、そのまま黒い紡錘形につながります。上の葉の茎は、根元までまっすぐ下ります。左の枝は、二つの弧にはさまれて葉から出て、まっすぐな茎に合わさります。右の枝は、まっすぐな茎の後ろを通るので、二つの間に幅3の白い線が根元まで残ります。枝の下で幹は左右に広がり、水平な線の上に立つ根元になります。広がりの両側は、幅100の円の弧です。上の葉を作図し、右の葉、左の葉の順に、時計回りにその場で作図して、最後に茎を作図します。
 
-Measured: The 立あふひ of the 1892 crest book (NDL 780550, frame 36, left page, third row, third column from the right) supplies the broad leaves with paired rolls, the side leaves turning upwards, and the curved branches that widen into a level foot. The drawing gives the same leaf to all three stems and regularises the two side turns at 75 degrees from upright. A narrow ruled paper line continues down the right side of the upright stem to the foot.
+Measured: The 立あふひ of the 1892 crest book (frame 36, left page, row 3, column 3 from the right) and a Wikimedia Commons picture of 立ち葵 (Japanese crest Tachi Aoi.svg, public domain), measured as numbers only, in the unit of the hollyhock leaf (the leaf is 99.4 wide and 68.4 long). In the Commons picture the top leaf's tip stands 117 from the point the three leaves turn about and the side leaves' tips 114; the stems are 6 wide; a white line 3 wide parts the upright stem from the right branch; the trunk is 26 wide at its narrowest, and the foot is 92 wide on a base 96 below that point. The book draws the same arrangement by hand and in outline, with the side leaves tilted upwards, rounder leaves with a small curl each side of the stem, and the same white line to the right of the upright stem. Ours keeps the package's hollyhock leaf (straight sides, and large round shoulders at the notch where both pictures have small curls), sets the side leaves level as the Commons picture does, and makes them the top leaf a quarter turn about the centre, 115 out.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, third row, third column from the right: 立あふひ (左頁、三段目、右から三列目「立あふひ」); public domain (保護期間満了); read 2026-11-29.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, third row, third column counted from the right: 立あふひ (measured, and drawn with compass and ruler) (左頁、三段目、右から三列目「立あふひ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
 
-177 guides, 4 shapes, 211 steps.
+76 guides, 11 shapes, 142 steps.
+
+## Standing hollyhock in a circle · 丸に立ち葵 (`maru-ni-tachi-aoi`)
+
+The standing hollyhock inside a ring about a tenth of the diameter thick. The leaves stand closer to the centre than in the crest on its own and the branches are shorter, so that the three leaves fill the ring. The white line between the upright stem and the right branch is 4 wide. The left branch's upper edge touches the upright stem, so the white between the two closes to a point.
+
+立ち葵を、直径の約10分の1の太さの輪の中に収めます。輪のない立ち葵より葉を中心に寄せ、枝を短くして、三枚の葉で輪の中を埋めます。まっすぐな茎と右の枝の間の白い線は、幅4です。左の枝の上の縁は、まっすぐな茎に接します。そのため、二つの間の白は一点で閉じます。
+
+Measured: The proportions of this published form were measured from the Wikimedia Commons picture Japanese crest Honda Tachi Aoi.svg. The picture has a ring 0.086 of the diameter thick and leaves reaching 0.75 of the radius. The published construction uses the package's medium ring and gives the leaves a reach of 0.79 of the radius. Its left branch joins the upright stem, with a four-unit white gap between the upright stem and the right branch. The 1892 book's 丸に左りはなれ葵 (frame 36, right page, fourth row, fourth column from the right) is a separate crest with the left branch detached.
+
+77 guides, 12 shapes, 145 steps.
 
 ## Five reverse hollyhocks in a thread ring · 糸輪に五つ裏葵 (`itowa-ni-itsutsu-ura-aoi`)
 
@@ -2731,7 +2731,7 @@ Measured: The two circles of the ring, the three buds and their openings, and th
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, left page, second row, first column from the right: 太ワニ丁子きり (左頁、二段目、右から一列目「太ワニ丁子きり」); public domain (保護期間満了); read 2026-11-28.
 
-24 guides, 7 shapes, 50 steps.
+36 guides, 7 shapes, 62 steps.
 
 ## Three gathered cloves in a ring · 丸に三つ盛り丁子 (`maru-ni-mitsumori-choji`)
 
@@ -6245,15 +6245,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Gion amulet · 祇園守 (`gion-mamori`)
 
-Frame 31 of the 1892 crest book, left page, row three, column three from the right: ぎおんまもり. Two narrow scrolls cross on an inner ring. Curved roll marks, round knobs and ruled folds distinguish their ends. Three curved white clearances mark the tie on the rising scroll, and its edges set the breaks in the scroll and ring beneath. A ginkgo fan opens below, with a central spine, four fine curved veins on each side and rounded notches along both feet. A long band curls round the left, a band with a pointed tail hooks round the top, and a cloud with two curled openings meets the ring on the right. The diagonals are made perpendicular and the two fan wings are reflected.
+Two scrolls crossed at right angles on a ring, with a band with a round head, a hooked band, a cloud and a ginkgo leaf round them. A scroll lies along a line through the centre at half a right angle and is 27 wide: a roll on its upper side and a shorter sheet on its lower side, with a white line between them, and at each end a block the scroll's whole width. Beyond the upper end stand the roll's round face and a square knob, and beyond the lower end a smaller knob. The scroll that rises to the right lies on top, and four white lines across it where the two cross leave the three bands of the tie; the other scroll is cut back 3 from it. The ring is 59 and 40 about the centre and shows between the scrolls. Below is a ginkgo leaf, a narrow blade and a wing each side with white veins; its lower edge is the layout circle, cut flat twice, with a round curl. On the left is a band 24 wide with a round head. The band over the top begins in a point, steps down once, and ends in a hook beside the right scroll's knob. The cloud on the right has three bumps above and three below, and two white curls. The ring is built first, then the scrolls, then the leaf with its left wing where it stands, and then the left band, the hooked band and the cloud, clockwise.
 
-明治25年の紋帳、第31コマ左頁、三段目の右から三列目「ぎおんまもり」を作図しました。内輪の上で細い巻物を二本交差させます。巻物の端には巻き目と丸いつまみがあり、紙の折れ目は直線で引きます。右上がりの巻物には曲がった白いすき間を三本入れて結び目を表し、その縁に沿って下の巻物と輪を切り分けます。下に銀杏の葉を広げ、中央の葉脈の左右に細い曲線を四本ずつ入れ、下縁に丸い切れ込みをつけます。左には長く回り込む帯、上には尾の尖った鉤形の帯、右には二つの渦を持つ雲を置きます。巻物は直角に交差させ、銀杏の左右は鏡写しにそろえました。
+輪の上に、二本の巻物を直角に交差させて置きます。そのまわりを、丸い頭のある帯、鉤の形の帯、雲、銀杏の葉が囲みます。巻物は、中心を通る斜め45度の線に沿って置き、幅は27です。上側が巻いた部分、下側がそれより短い紙の部分で、間に白い線があります。両端には、巻物の幅いっぱいの部分があります。上の端の外には、巻いた部分の丸い面と四角いつまみがあり、下の端の外には、小さいつまみがあります。右上がりの巻物が上に重なります。交差するところに白い線を四本入れて、結びひもの三本の帯を残します。もう一本の巻物は、そこから3だけ離して切ります。輪は中心から59と40の円で、巻物の間に見えます。下には銀杏の葉を置きます。細い中央の葉と、左右に一枚ずつの葉があり、白い葉脈が入ります。葉の下の縁は外の円で、二か所を平らに切り、丸い渦を一つ入れます。左には幅24の帯があり、先に丸い頭があります。上の帯は、尖った先から始まり、一段下がって、右の巻物のつまみの横で鉤の形に終わります。右の雲は、上と下に丸い山が三つずつあり、中に白い渦が二つあります。輪、巻物、葉の順に作図し、左の葉はその場で作図します。そのあと、左の帯、上の帯、雲を時計回りに作図します。
 
-Measured: 伊呂波分新撰紋帳 (1892), NDL 780550, frame 31, left page, third row, third column from the right, ぎおんまもり. The crossing and the inside ring set the centre. On the 200-unit page the ring radii are 63 and 43, and the right cloud follows the circle at 65. The scrolls are 14 wide, with their rounded ends centred 59 either way along their axes. The tie has three curved clearances. The ginkgo reaches 64 to either side and 91 down. Its eight curved veins end at four stations measured across the fan, and its wider middle clearance follows the printed spine. The three outer bands were laid out from their separate turns, cusps and widths in this cell. The slight skew of the printed diagonals is squared to a right angle, and the two sides of the ginkgo are averaged and reflected.
+Measured: The ぎおんまもり of the 1892 crest book (frame 31, left page, row 3, column 3 from the right) and a Wikimedia Commons picture of 祇園守 (Gion Mamori (No background and Black color drawing).svg, CC BY-SA 3.0, the same drawing as Gion Mamori.svg), measured as numbers only, in hundredths of the crest's half width. In the Commons picture the ring is 59 and 40; a scroll is 27 wide with a white line 2 to 3 wide along it, and its knobs stand 68 and 70 from the centre; the left band is 24 wide with a head 28 across; the hooked band is about 20 wide over the top; the cloud begins 62 from the centre; the ginkgo leaf is 130 wide and its veins meet 30 below the centre. The book draws the same crest by hand and in outline, with the same ring, crossed scrolls, tie, left band, hooked band, cloud and leaf; its scrolls are narrower, its tie is a few curved threads, its leaf has seven or more fine veins and a wavier edge, and its cloud is smaller. The book also has a plainer cell (row 2, column 4 from the right: a ring, crossed scrolls and a level bar), which Commons does not show; the crest drawn is the one both show. Ours follows the Commons picture's proportions. Its edges are arcs and ruled lines, so the leaf's lower edge is the layout circle cut flat where the picture has shallow scallops, the tail of the hooked band is straight, and the two scrolls are mirror images.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 31, left page, third row, third column from the right: ぎおんまもり (左頁、三段目、右から三列目「ぎおんまもり」); public domain (保護期間満了); read 2026-11-29.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 31, left page, third row, third column counted from the right: ぎおんまもり (measured, and drawn with compass and ruler) (左頁、三段目、右から三列目「ぎおんまもり」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
 
-142 guides, 8 shapes, 201 steps.
+101 guides, 17 shapes, 149 steps.
 
 ## Gion amulet in a lozenge · 祇園守菱 (`gion-mamori-bishi`)
 

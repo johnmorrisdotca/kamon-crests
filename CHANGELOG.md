@@ -23,6 +23,10 @@ All notable changes to this project are written here. The format follows
 - **結び井桁 (`musubi-igeta`).** One cord tied into four equal teardrop loops round a square on its corners, over and under at the corners. Measured from frame 6 of the 1892 crest book.
 - **違い紅葉 (`chigai-momiji`).** Two upright maple leaves with curved stems crossing below, measured from frame 45 of the 1892 crest book.
 
+### Changed
+
+- **葵車 (`aoi-guruma`), 太輪に丁子桐 (`futowa-ni-choji-giri`), 祇園守 (`gion-mamori`) and 立ち葵 (`tachi-aoi`).** These four keep their earlier designs, as in 0.36.0; the redraws are not used.
+
 ## [0.37.0] - 2026-11-30
 
 ### Changed

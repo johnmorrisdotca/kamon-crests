@@ -1,9 +1,7 @@
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, arcA, carve, circleThrough, disc, onCircle, pieceEnd, pieceStart, reversedRun, seg, shortArc, thickArc, toPath } from "../../construct/compass.ts";
+import { DEG, carve, circleThrough, disc, shortArc, thickArc, toPath } from "../../construct/compass.ts";
 import { R } from "../../construct/geo.ts";
 import type { Piece, Placing, Region, V } from "../../construct/compass.ts";
-import { leafHollyhock } from "../library/leaf-hollyhock.ts";
-import { PAPER } from "../library/part.ts";
 import { AOI_LEAF } from "./aoi.ts";
 
 const arc = (from: V, to: V, radius: number, near: V): Piece => shortArc(circleThrough(from, to, radius, near), from, to);
@@ -23,42 +21,26 @@ function aoiLeafAt(c: Builder, placing: Placing): void {
   c.fill("hollyhock", right.join(left));
 }
 
-/** 葵くるま, 36 R2 C4: six inward tips surround a small hub and each curved stalk returns to a curled leaf root. */
 export function aoiGurumaBuild(c: Builder): void {
-  c.precision(3);
+  c.precision(2);
   c.guideSpokes(6, 0, R);
-  const scale = .975;
-  const width = 5.1;
-  const stalkTurns = [[42, -45], [145, 15], [14, 128], [56, 25], [4, 51]];
-  const left: Region = [];
-  const right: Region = [];
-  let station: V = [5, 10];
-  let heading = 90;
-  // The stalk first bends away from the hub, then folds back. Its next circle starts on the previous tangent.
-  for (const [radius, sweep] of stalkTurns) {
-    const side = Math.sign(sweep);
-    const start = (heading - 90 * side) * DEG;
-    const end = start + sweep * DEG;
-    const centre = onCircle(station, radius, start + Math.PI);
-    left.push(arcA(centre, radius - side * width / 2, start, end));
-    right.push(arcA(centre, radius + side * width / 2, start, end));
-    station = onCircle(centre, radius, end);
-    heading += sweep;
-  }
-  const vine = [
-    ...left,
-    seg(pieceEnd(left[left.length - 1]), pieceEnd(right[right.length - 1])),
-    ...reversedRun(right),
-    seg(pieceStart(right[0]), pieceStart(left[0])),
-  ];
-  c.zoom(scale);
+  const size = 0.63;
+  const at = 43.5 - AOI_LEAF.tip[1] * size;
+  const vine = carve([
+    curvedBand([6, 12.3], [15.4, 49], 52, [53, 26], 7),
+    curvedBand([15.4, 49], [33.7, 71.5], 37, [-1, 80], 7),
+    curvedBand([33.7, 71.5], [14, 78.1], 20, [23, 68], 7),
+    disc([15.4, 49], 3.45),
+    disc([33.7, 71.5], 3.45),
+  ], []);
   for (const turn of [0, 60, 120, 180, 240, 300]) {
+    const placing = { k: size, at: aoiLocation(turn, at), turn };
     c.group(() => {
-      c.fill("hollyhock", toPath([vine], { k: 1, turn }));
-      leafHollyhock.build(c, aoiLocation(turn, 71), turn + 180, 57.5, { motif: "hollyhock", profile: "rolled", paper: PAPER / scale });
+      c.fill("hollyhock", toPath(vine, { k: 1, turn }), "evenodd");
+      aoiLeafAt(c, placing);
     });
   }
-  c.fill("hollyhock", toPath([disc([0, 0], 12.8)], { k: 1 }));
+  c.fill("hollyhock", toPath([disc([0, 0], 15.8)], { k: 1 }));
 }
 
 export function mitsuWariAoiBuild(c: Builder): void {

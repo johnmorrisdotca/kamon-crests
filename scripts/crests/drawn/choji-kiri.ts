@@ -25,7 +25,7 @@ function drop(head: V, r: number, foot: number): Region {
 }
 
 /** A star of five points about `at`, its upper point leaning `turn` degrees clockwise. */
-function star(at: V, reach: number, turn: number): { outline: Region } {
+function star(at: V, reach: number, turn: number): { outline: Region; corner: (i: number) => V } {
   const waist = reach * Math.sin(18 * DEG) / Math.sin(54 * DEG);
   const corner = (i: number): V => {
     const angle = (turn + 36 * i) * DEG;
@@ -34,7 +34,7 @@ function star(at: V, reach: number, turn: number): { outline: Region } {
     return [at[0] + d * Math.sin(angle), at[1] + d * Math.cos(angle)];
   };
 
-  return { outline: Array.from({ length: 10 }, (_, i) => seg(corner(i), corner(i + 1))) };
+  return { outline: Array.from({ length: 10 }, (_, i) => seg(corner(i), corner(i + 1))), corner };
 }
 
 /** Three clove buds stand as a paulownia's leaves, the middle one in front, with a star flower above each, inside a broad ring. */
@@ -57,9 +57,10 @@ export function futowaNiChojiGiriBuild(c: Builder): void {
   const left = right.map((loop) => loop.map(mirrored));
 
   const flower = (at: V, reach: number, turn: number, hidden: Region[]): Region[] => {
-    const { outline } = star(at, reach, turn);
+    const { outline, corner } = star(at, reach, turn);
+    const mark = [thickSeg(at, corner(4), 1.6), thickSeg(at, corner(6), 1.6)];
 
-    return carve([outline], hidden);
+    return carve([outline], [...hidden, ...mark]);
   };
   const front = [bud, ...around(bud, gap)];
   const beside = [disc([27, -6.5], 26.5 + gap / 2)];

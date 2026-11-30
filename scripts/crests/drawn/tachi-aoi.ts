@@ -1,14 +1,14 @@
-// The standing hollyhock, 立ち葵: three leaves rise from one foot. The ringed Honda drawing uses its original layout and
-// the Tokugawa hollyhock leaf. The unframed 立あふひ below is constructed from the native print at frame 36 L3 C3.
+// The standing hollyhock, 立ち葵: three hollyhock leaves on stems that rise from one foot, struck with a compass and a ruler.
+// The leaf is the Tokugawa hollyhock's (aoi.ts), stood with its notch on its stem; the stems and the foot were measured from
+// the 1892 crest book (伊呂波分新撰紋帳, frame 36, 立あふひ) and compared with a picture of the crest as it is drawn today.
+//
+// The frame: the crest's centre at (0, 0), x to the right, y up, in the leaf's own unit. The top leaf stands on the upright
+// line through the centre and the two side leaves are the same leaf a quarter turn to each side, so the three tips stand on
+// the layout circle.
 import type { Builder } from "../../construct/builder.ts";
 import { C0, R } from "../../construct/geo.ts";
-import {
-  DEG, arcTo, bowedArc, carve, circleThrough, disc, lineCircle, mirrored, moved, nearest,
-  onCircle, onPage, reversedRun, rotated, seg, shortArc, thickArc, thickSeg, toPath,
-} from "../../construct/compass.ts";
+import { arcTo, lineCircle, mirrored, moved, nearest, onPage, reversedRun, rotated, seg, toPath } from "../../construct/compass.ts";
 import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
-import { fillPart, layerParts } from "../library/layers.ts";
-import { PAPER } from "../library/part.ts";
 import { AOI_LEAF } from "./aoi.ts";
 
 const at = (x: number, y: number, r: number): Circle => ({ c: [x, y], r });
@@ -38,6 +38,21 @@ export interface Standing {
   sideRight: number;
   footRight: Circle;
 }
+
+/** The crest on its own, measured from the 立あふひ of the 1892 book and from the crest as it is drawn today. */
+export const TACHI_AOI: Standing = {
+  far: 119,
+  gap: 3,
+  base: -96,
+  upLeft: at(-54, -52, 55),
+  lowLeft: at(-53, -44, 41),
+  sideLeft: -12,
+  footLeft: at(-62, -50, 50),
+  upRight: at(43, -34, 37),
+  lowRight: at(47, -36, 33),
+  sideRight: 14,
+  footRight: at(64, -50, 50),
+};
 
 /** The crest in a ring: the leaves stand closer to the centre and the branches are shorter, so that the three fill the ring. */
 export const TACHI_AOI_RINGED: Standing = {
@@ -155,78 +170,3 @@ export const tachiAoiBuild = (c: Builder, part: string, reach: number, s: Standi
   c.fill(part, toPath([trunk(s, over)], top));
   c.fill(part, toPath([branch(s, over)], top));
 };
-
-const leafArc = (a: V, b: V, radius: number, hint: V): Piece => shortArc(circleThrough(a, b, radius, hint), a, b);
-
-function vein(a: V, b: V, rise: number, paper: number): Region {
-  const bow = bowedArc(a, b, rise);
-  return bow.t === "A" ? thickArc(bow.c, bow.r, paper, bow.a0, bow.a1) : thickSeg(a, b, paper);
-}
-
-/** The broad leaf and paired rolled marks of 36 L3 C3. The origin is where its stem meets the notch. */
-function standingLeaf(paper: number): Region[] {
-  const half: Region = [
-    leafArc([0, 50], [29, 36], 64, [38, 65]),
-    leafArc([29, 36], [40, 2], 25, [17, 13]),
-    leafArc([40, 2], [19, -11], 25, [20, 14]),
-    leafArc([19, -11], [0, -2], 20, [10, 8]),
-  ];
-  const body = [...half, ...reversedRun(half.map(mirrored))];
-  const ribs: Region[] = [
-    vein([7, 5], [1.1, 48], 1.6, paper),
-    vein([10, 7], [37, 5], 3.5, paper),
-    vein([8, 8], [39, 15], 4.7, paper),
-    vein([7, 9], [34, 25], 4.2, paper),
-    vein([6.5, 12], [25, 34], 3.4, paper),
-    vein([6, 15], [16.2, 40], 2, paper),
-    vein([5.4, 20], [9.1, 46.6], .9, paper),
-    vein([12, 0], [26.4, -7], 2.2, paper),
-  ];
-  const roll: V = [10, 1.5];
-  const rollRadius = 6.1;
-  const rollEnd = 312 * DEG;
-  ribs.push(thickArc(roll, rollRadius, paper, 23 * DEG, rollEnd), disc(onCircle(roll, rollRadius, rollEnd), paper / 2));
-  return carve([body], [...ribs, ...ribs.map((one) => one.map(mirrored))]);
-}
-
-/** The three continuous stems, opening into the broad level foot in 36 L3 C3. */
-const standingFoot: V = [56, -86];
-
-function standingStems(paper: number): Region[] {
-  const shoulder: Circle = at(45, -34, 40);
-  const foot = standingFoot;
-  const start: V = [5, 39];
-  const join: V = [5, -34];
-  const root: V = [45, 6];
-  const lowerRoot: V = [49, -4];
-  const right: Region = [
-    seg(start, join),
-    arcTo(shoulder, join, root, false),
-    seg(root, lowerRoot),
-    leafArc(lowerRoot, foot, 45.5, [72, -42]),
-  ];
-  const flip = ([x, y]: V): V => [-x, y];
-  const stem: Region = [seg(flip(start), start), ...right, seg(foot, flip(foot)), ...reversedRun(right.map(mirrored))];
-  return carve([stem], [thickSeg([5, -32], [5, -88], paper)]);
-}
-
-/** 立あふひ has a broad foot, an upright leaf and a pair turning a little above the horizontal. */
-export function tachiAoiFromBookBuild(c: Builder): void {
-  c.precision(3);
-  c.guideCircle(C0, R);
-  c.guideLine(C0, [100, 4]);
-  const scale = (R - .1) / Math.hypot(...standingFoot);
-  const paper = PAPER / scale;
-  c.zoom(scale);
-  const leaf = standingLeaf(paper);
-  c.fill("hollyhock", toPath(standingStems(paper), { k: 1 }), "evenodd");
-  const places: Placing[] = [
-    { k: 1, at: [0, 36.5] },
-    { k: 1, turn: 75, at: [46, 0] },
-    { k: 1, turn: -75, at: [-46, 0] },
-  ];
-  c.group(() => layerParts(c, () => {
-    fillPart(c, "hollyhock", leaf, places[0]);
-    for (const placing of places.slice(1)) fillPart(c, "hollyhock", leaf, placing, paper);
-  }));
-}

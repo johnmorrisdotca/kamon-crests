@@ -293,11 +293,6 @@ describe("a frame variant", () => {
     // The crests whose parts are those of a plain crest in a frame, but which are drawn differently, are not frame variants.
     for (const id of ["maru-ni-kiku", "maru-ni-tate-futatsu-hikiryo", "maru-ni-tate-mitsu-hikiryo", "maru-ni-hitotsu-hikiryo"]) expect(record(id).variantKind, id).not.toBe("frame");
   });
-
-  it("keeps the ringed Honda hollyhock as an independent form of the book's standing hollyhock", () => {
-    expect(record("tachi-aoi")).toMatchObject({ family: "aoi", frame: "none" });
-    expect(record("maru-ni-tachi-aoi")).toMatchObject({ family: "aoi", frame: "ring-medium", variantKind: "form" });
-  });
 });
 
 describe("a search for a family", () => {
