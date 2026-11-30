@@ -1481,6 +1481,7 @@ Families, the ones with the most still to draw first:
 
 - [x] 鶴の丸 (tsuru no maru) — Crane in a circle · tier 1 → `tsuru-no-maru`
 - [x] 折り鶴 (ori zuru) — Folded paper crane · tier 2 → `ori-zuru`
+- [x] 中向かい鶴 (chū mukaizuru) — Medium facing cranes · tier 3 → `chu-mukai-zuru`
 - [x] 長の字鶴 (chō no jizuru) — Crane in the character 長 · tier 3 → `cho-no-ji-tsuru`
 - [x] 飛び鶴 (tobizuru) — Flying crane · tier 3 → `tobi-zuru`
 - [x] 三つ鱗鶴 (mitsu urokozuru) — Three-scale crane · tier 3 → `mitsu-uroko-zuru`
@@ -1497,7 +1498,6 @@ Families, the ones with the most still to draw first:
 - [ ] 光琳亀甲鶴 (kōrin kikkō tsuru) — Korin tortoiseshell crane · tier 3
 - [ ] 上下対い鶴 (jōge mukai tsuru) — Up-and-down facing cranes · tier 3
 - [ ] 中陰鶴の丸 (chū kagezuru no maru) — Medium shadow crane in a ring · tier 3
-- [ ] 中向かい鶴 (chū mukaizuru) — Medium facing cranes · tier 3
 - [ ] 鶴菱 (tsurubishi) — Crane lozenge · tier 3
 - [ ] 舞鶴 (maizuru) — Dancing crane · tier 3
 - [ ] 丸に地抜き長の字鶴 (maru ni jinuki chō no ji tsuru) — Crane with a reserved 長 character in a circle · tier 3
