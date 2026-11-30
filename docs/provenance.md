@@ -3091,6 +3091,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 60 guides, 4 shapes, 83 steps.
 
+## Three holly leaves with swords · 三つ剣柊 (`mitsu-ken-hiiragi`)
+
+Three holly leaves stand on the white ring about a disc, a third of a turn apart, and a sword points out between each two. Six lines ruled through the centre part the leaves from the swords, each a white line. A leaf's edge, from its tip down, is the tip's round back, then three spines, each a small round bay, a hook along a large circle that climbs from the bay to the point, and a round back from the point down to the next bay. The last back runs into the line beside the sword, and that spine lies over the sword with a white line about it. The midrib is a white line up the leaf's axis, and three white veins leave it on each side, ruled through grid points, each as long as a circle about its start, with a fork ruled from each to a circle about where it leaves. A sword is the space between two of the lines through the centre, and its point is ruled from a circle of 97 on each line to a circle of 112 on its axis. The upright leaf is built first, its right half then its mirror, then the other two where they stand, clockwise; then the swords, clockwise from the upper right; then the disc.
+
+三枚の柊の葉が、丸のまわりの白い輪の上に、三分の一回転ずつ離して立ち、葉と葉の間から剣が一本ずつ外へ向く紋です。中心を通る六本の直線が、葉と剣を分ける白い線になります。葉の縁は、先から下へ、葉先の丸い背、そしてとげ三つです。とげは、小さい丸いへこみ、へこみから先まで上がる大きい円の弧、先から次のへこみまで下がる丸い背でできています。最後の背は剣の横の直線までのび、そのとげは剣の上に重なり、まわりに白い線を残します。まん中の白い葉脈は葉の中心線に沿い、両側に三本ずつ白い葉脈を出します。葉脈は格子点を通る直線で引き、長さはその始まりを中心にした円までです。それぞれから一本ずつ枝分かれを引き、長さは分かれるところを中心にした円までです。剣は、中心を通る二本の直線の間の部分で、剣先は、それぞれの直線と半径97の円が交わる点から、剣の中心線と半径112の円が交わる点へ引きます。上の葉を先に作図し、右半分、その裏返しの順に作り、残りの二枚をその場で時計回りに作図します。そのあと剣を右上から時計回りに作図し、最後に丸を作図します。
+
+Measured: The 三ッけんひいらぎ of the 1892 crest book (frame 44, right page, row 2, column 2 from the right), measured as numbers only, in units of the radius at the leaves' tips. Three holly leaves stand on a disc about 0.17 across its radius, a third of a turn apart, each from the disc to its tip at about 1.0, with three spines a side about 0.2, 0.35 and 0.42 from its midrib at 1.0, 0.8 and 0.5 out, and a bay about 0.13 deep before each; three forked veins leave the midrib on each side. Between each two leaves a sword fills the 40 degrees between two lines through the centre; its corners stand about 0.97 out and its point about 1.12 on its own axis. Each leaf's last spine lies over the sword beside it. The book draws it in outline and unevenly: the upright leaf's left half is wider than its right, the lower left leaf is longer than the others, and the upper left sword reaches farther than the others. Ours is regular: three equal leaves, each the mirror of a half that averages the upright leaf's two halves, three equal swords; solid, as a crest is worn, every printed line a white line
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, right page, second row, second column counted from the right: 三ッけんひいらぎ (measured, and drawn with compass and ruler) (右頁、二段目、右から二列目「三ッけんひいらぎ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-30.
+
+39 guides, 10 shapes, 68 steps.
+
 ## Five gourds · 五つ瓢箪 (`itsutsu-hyotan`)
 
 Five rounded gourds point their narrow stems toward the open middle.

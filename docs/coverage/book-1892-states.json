@@ -6022,7 +6022,10 @@
       ]
     },
     "44-R-2-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-ken-hiiragi"
+      ]
     },
     "44-R-2-3": {
       "status": "drawn",
@@ -6329,8 +6332,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 807,
-      "missing": 404,
+      "drawn": 808,
+      "missing": 403,
       "held": 85
     },
     "frames": {
@@ -6570,8 +6573,8 @@
       },
       "44": {
         "cells": 32,
-        "drawn": 21,
-        "missing": 11,
+        "drawn": 22,
+        "missing": 10,
         "held": 0
       },
       "45": {
@@ -7046,8 +7049,8 @@
       },
       "44R": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 8,
+        "drawn": 9,
+        "missing": 7,
         "held": 0
       },
       "44L": {

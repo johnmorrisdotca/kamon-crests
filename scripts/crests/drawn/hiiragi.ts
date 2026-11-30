@@ -2,8 +2,8 @@
 // proportions were measured from one leaf of the 1892 crest book's pair (伊呂波分新撰紋帳, frame 44, 丸にならび柊).
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
-import { arcTo, carveWhere, circleCircle, disc, inside, lineCircle, mirrored, nearest, pieceEnd, pieceStart, reversedRun, seg, toPath, vdist } from "../../construct/compass.ts";
-import type { Circle, Piece, Placing, V } from "../../construct/compass.ts";
+import { DEG, arcTo, carveWhere, circleCircle, disc, inside, lineCircle, lineLine, mirrored, nearest, pieceEnd, pieceStart, reversedRun, seg, shortArc, toPath, vdist } from "../../construct/compass.ts";
+import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
 import { longLast } from "./leafy.ts";
 
 /** The white lines: the midrib and the white between the leaf and its stalk, and a vein's fork. */
@@ -238,4 +238,108 @@ export const dakiHiiragiBuild = (c: Builder, part: string, reach: number): void 
   c.fill(part, toPath(one, { k }));
   c.fill(part, toPath(flip(one), { k }));
   c.fill(part, toPath(hugStems(), { k }));
+};
+
+/**
+ * The three holly leaves and three swords, 三つ剣柊, in their own frame, the layout circle at 115: the upright leaf, from the
+ * white ring about the disc to its tip, and the sword to its right. Six lines through the centre part the leaves from the
+ * swords, each a white line.
+ */
+const KEN = { rim: 115, disc: 16, room: 18, side: 40, swordCorner: 97, swordTip: 112 };
+/**
+ * The upright leaf's right edge from the tip down: the tip's round back, then three spines, each a small round bay, a hook
+ * that climbs from it to the point, and a round back from the point down to the next bay. The last back runs into the line
+ * that parts the leaf from the sword.
+ */
+const KEN_TIP: Circle = { c: [-2, 90], r: 12 };
+const KEN_SPINES: { bay: Circle; hook: Circle; back: Circle; enter: V; leave: V; point: V }[] = [
+  { bay: { c: [14, 93], r: 5 }, hook: { c: [-68, 114], r: 89 }, back: { c: [7, 86], r: 21 }, enter: [10, 90], leave: [18, 90], point: [22, 101] },
+  { bay: { c: [27, 72], r: 6 }, hook: { c: [-39, 94], r: 75 }, back: { c: [16, 71], r: 23 }, enter: [27, 78], leave: [33, 70], point: [36, 82] },
+  { bay: { c: [31, 48], r: 6 }, hook: { c: [2, 88], r: 55 }, back: { c: [35, 44], r: 9 }, enter: [28, 53], leave: [36, 43], point: [42, 50] },
+];
+/** The veins: white lines ruled from the midrib through a grid point, each as long as a circle about its start; a fork is ruled from each to a circle about where it leaves the vein. */
+const KEN_VEINS: { line: [V, V]; fork: [V, V] }[] = [
+  { line: [[0, 28], [15, 44]], fork: [[8, 37], [21, 36]] },
+  { line: [[0, 52], [14, 69]], fork: [[5, 58], [19, 61]] },
+  { line: [[0, 72], [8, 83]], fork: [[2, 75], [16, 79]] },
+];
+/** How far along the line from `a` toward `b` a point stands. */
+const ahead = ([a, b]: [V, V], p: V): number => ((b[0] - a[0]) * (p[0] - a[0]) + (b[1] - a[1]) * (p[1] - a[1])) / vdist(a, b);
+/** The line through the centre at a clockwise angle from upright. */
+const spoke = (clock: number): [V, V] => [[0, 0], [10 * Math.sin(clock * DEG), 10 * Math.cos(clock * DEG)]];
+
+/** The right half of the upright leaf, the white midrib on the axis, its veins taken out. */
+const kenLeafHalf = (): Region[] => {
+  const room: Circle = { c: [0, 0], r: KEN.room };
+  const side = spoke(KEN.side);
+  const base = beside(side, LINE / 2);
+  const run: Piece[] = [];
+  let at: V = [0, KEN_TIP.c[1] + Math.sqrt(KEN_TIP.r ** 2 - KEN_TIP.c[0] ** 2)];
+  let back = KEN_TIP;
+  for (const { bay, hook, back: next, enter, leave, point } of KEN_SPINES) {
+    const into = nearest(circleCircle(back.c, back.r, bay.c, bay.r), enter);
+    const out = nearest(circleCircle(bay.c, bay.r, hook.c, hook.r), leave);
+    const tip = nearest(circleCircle(hook.c, hook.r, next.c, next.r), point);
+    run.push(shortArc(back, at, into), arcTo(bay, into, out, true), shortArc(hook, out, tip));
+    [at, back] = [tip, next];
+  }
+  const foot = nearest(lineCircle(pieceStart(base), pieceEnd(base), back.c, back.r), [30, 36]);
+  const inRoom = nearest(lineCircle(pieceStart(base), pieceEnd(base), room.c, room.r), [12, 13]);
+  run.push(shortArc(back, at, foot), seg(foot, inRoom), shortArc(room, inRoom, [0, KEN.room]), seg([0, KEN.room], pieceStart(run[0])));
+  const strokes = KEN_VEINS.flatMap(({ line, fork }): [V, V][] => [line, [lineLine(fork[0], fork[1], line[0], line[1]), fork[1]]]);
+  const veined = (p: V): boolean => strokes.some((s) => Math.abs(leftOf(s, p)) < FORK / 2 && ahead(s, p) > 0 && vdist(s[0], p) < vdist(s[0], s[1]));
+
+  return carveWhere(
+    [...run, ruled([LINE / 2, 0], [LINE / 2, 10]), ...strokes.flatMap((s) => [beside(s, FORK / 2), beside(s, -FORK / 2), ...disc(s[0], vdist(s[0], s[1]))])],
+    (p) => inside(run, p) && p[0] > LINE / 2 && vdist([0, 0], p) > KEN.room && !veined(p),
+  );
+};
+
+/**
+ * The sword to the right of the upright leaf, between the lines through the centre at 40 and 80 degrees: its point is ruled
+ * from a circle of 97 on each side line to a circle of 112 on its own axis. It lies behind the last spine of each leaf beside
+ * it, with a white line about the spine.
+ */
+const kenSword = (): Region[] => {
+  const axis = 60;
+  const [lo, hi] = [spoke(KEN.side), spoke(120 - KEN.side)];
+  const along = (clock: number, r: number): V => [r * Math.sin(clock * DEG), r * Math.cos(clock * DEG)];
+  const tip = along(axis, KEN.swordTip);
+  const [a, b] = [along(KEN.side, KEN.swordCorner), along(120 - KEN.side, KEN.swordCorner)];
+  const { hook, back } = KEN_SPINES[KEN_SPINES.length - 1];
+  // The last spine of the upright leaf's right half, and of the next leaf's left half where that leaf stands.
+  const next = (circ: Circle): Circle => {
+    const [x, y] = [-circ.c[0], circ.c[1]];
+    const t = 120 * DEG;
+
+    return { c: [x * Math.cos(t) + y * Math.sin(t), -x * Math.sin(t) + y * Math.cos(t)], r: circ.r };
+  };
+  // A spine's ink is inside its back and outside its hook; the white about it is that, grown.
+  const spines = [[hook, back], [next(hook), next(back)]].map(([h, k]) => [{ c: h.c, r: h.r - LINE }, { c: k.c, r: k.r + LINE }]);
+  const covered = (p: V): boolean => spines.some(([h, k]) => !within(h, p) && within(k, p));
+
+  return carveWhere(
+    [beside(lo, -LINE / 2), beside(hi, LINE / 2), ruled(a, tip), ruled(tip, b), ...disc([0, 0], KEN.room), ...spines.flat().flatMap((circ) => disc(circ.c, circ.r))],
+    (p) => leftOf(lo, p) < -LINE / 2 && leftOf(hi, p) > LINE / 2 && vdist([0, 0], p) > KEN.room && leftOf([a, tip], p) < 0 && leftOf([tip, b], p) < 0 && p[0] > 0 && !covered(p),
+  );
+};
+
+/**
+ * Three holly leaves with three swords between them, 三つ剣柊: each leaf stands on the white ring about the disc, a third of a
+ * turn apart, and a sword points out between each two. The upright leaf is built first, its right half then its left, then
+ * the others where they stand, clockwise; then the swords, clockwise from the upper right; then the disc.
+ */
+export const mitsuKenHiiragiBuild = (c: Builder, part: string, reach: number): void => {
+  const k = reach / KEN.rim;
+  const half = longLast(kenLeafHalf());
+  const flip = (loops: Region[]): Region[] => loops.map((loop) => loop.map(mirrored));
+  const sword = kenSword();
+
+  c.guideCircle(C0, reach);
+  for (const turn of [0, 120, 240]) {
+    c.fill(part, toPath(half, { k, turn }));
+    c.fill(part, toPath(flip(half), { k, turn }));
+  }
+  for (const turn of [0, 120, 240]) c.fill("sword", toPath(sword, { k, turn }));
+  c.fill(part, toPath([disc([0, 0], KEN.disc)], { k }));
 };

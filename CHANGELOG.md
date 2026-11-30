@@ -15,6 +15,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **三つ剣柊 (`mitsu-ken-hiiragi`).** Three holly leaves stand round a disc with a sword pointing out between each two, each leaf with three spines a side, a white midrib and forked white veins, its last spine over the sword beside it. Measured from frame 44 of the 1892 crest book.
 - **寄生木 (`hoya`).** A round mistletoe rosette: two rows of eight petals about an open middle, with radial veins left white and a wavy rim. Measured from frame 10 of the 1892 crest book.
 - **花山吹 (`hana-yamabuki`).** A kerria flower in full bloom among its leaves: a double flower on five stalks, an upright toothed leaf above it, a long toothed leaf with three white veins round each side, and a small tie at the foot. Measured from frame 29 of the 1892 crest book.
 - **山吹の丸 (`yamabuki-no-maru`).** A spray of kerria in a thin ring that is its own branch: a double flower on a stout stalk, three broad toothed leaves with white veins that lie over the narrow leaves along the ring, a toothed leaf along the top and two half-open flowers hanging under it. Measured from frame 29 of the 1892 crest book.
