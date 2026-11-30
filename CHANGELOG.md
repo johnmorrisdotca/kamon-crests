@@ -25,6 +25,7 @@ All notable changes to this project are written here. The format follows
 - **細輪に結び四つ目 (`hosowa-ni-musubi-yotsume`).** One broad cord tied into four square loops round a small square hole, the loops' holes the four eyes, in a thin ring. Measured from frame 19 of the 1892 crest book.
 - **横見梅 (`yokomi-ume`).** A plum blossom seen from the side, with five petals, a fan of stamens and a curved stalk. Measured from frame 25 of the 1892 crest book.
 - **中巴菱 (`chu-tomoe-bishi`).** A thin lozenge in a ring with a left three-comma tomoe inside it. Measured from frame 11 of the 1892 crest book.
+- **三つ寄せ松葉 (`mitsuyose-matsuba`).** Three round pine-needle loops meet at their flared feet. Measured from frame 31 of the 1892 crest book.
 
 ### Changed
 

@@ -298,6 +298,7 @@
 | 597 | `mitsu-matsuba` | 三つ松葉 | Three curved pine needles | matsu | count | none | pine ×3 | 1241 |
 | 666 | `mitsu-matsuba-matsukasa` | 三つ松葉松笠 | Three pine needles and cones | matsu | count | none | pine ×3 | 5700 |
 | 668 | `mitsu-wari-kuro-matsu` | 三つ割り黒松 | Three divided black pines | matsu | count | none | pine ×3 | 5780 |
+| 912 | `mitsuyose-matsuba` | 三つ寄せ松葉 | Three clustered pine needles | matsu | count | none | pine ×3 | 2876 |
 | 595 | `rokkaku-matsuba` | 六角松葉 | Hexagonal pine needles | matsu | count | none | pine ×3 | 1133 |
 | 596 | `tsunagi-matsuba` | 繋ぎ松葉 | Linked pine needles | matsu | count | none | pine ×3 | 1526 |
 | 660 | `yotsu-wari-matsu` | 四つ割り松 | Four divided pine sections | matsu | count | none | pine ×4 | 5974 |

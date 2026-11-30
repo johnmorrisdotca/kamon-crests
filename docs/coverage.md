@@ -8,7 +8,7 @@ Every named crest the crest books list (`docs/coverage/kamon.json`), by chapter,
 
 | Chapter | Drawn | Total | % | Missing tier 1 | Missing tier 2 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 植物紋 Plants | 338 | 938 | 36.0% | 30 | 83 |
+| 植物紋 Plants | 339 | 938 | 36.1% | 30 | 83 |
 | 動物紋 Animals | 61 | 248 | 24.6% | 20 | 45 |
 | 自然紋・天文紋 Nature and sky | 64 | 161 | 39.8% | 10 | 12 |
 | 器物紋 Objects and tools | 225 | 752 | 29.9% | 23 | 101 |
@@ -19,14 +19,14 @@ Every named crest the crest books list (`docs/coverage/kamon.json`), by chapter,
 
 ## 植物紋 Plants
 
-338 of 938 drawn (36.0%).
+339 of 938 drawn (36.1%).
 
 Families, the ones with the most still to draw first:
 
 | Family | Drawn | Total | Missing |
 | --- | ---: | ---: | ---: |
 | 菊 Chrysanthemum | 27 | 58 | 31 |
-| 松 Pine | 15 | 45 | 30 |
+| 松 Pine | 16 | 45 | 29 |
 | 牡丹 Peony | 5 | 33 | 28 |
 | 藤 Wisteria | 11 | 36 | 25 |
 | 葵 Aoi (hollyhock leaf) | 14 | 37 | 23 |
@@ -183,7 +183,7 @@ Families, the ones with the most still to draw first:
 - [ ] 四つ割り菊菱 (yotsu wari kiku bishi) — Four split chrysanthemum lozenges · tier 3
 - [ ] 蘭菊 (rangiku) — Orchid chrysanthemum · tier 3
 
-### 松 (Pine): 15 of 45
+### 松 (Pine): 16 of 45
 
 - [x] 折り松葉菱 (ori matsuba bishi) — Folded pine-needle lozenge · ours only, not in the list → `ori-matsuba-bishi`
 - [x] 中輪五つ松 (chūwa itsutsu matsu) — Five pines in a medium ring · ours only, not in the list → `chuwa-itsutsu-matsu`
@@ -199,6 +199,7 @@ Families, the ones with the most still to draw first:
 - [x] 松葉菱 (matsu ba bishi) — Pine-needle lozenge · tier 3 → `matsuba-bishi`
 - [x] 丸に一つ松葉 (maru ni hitotsu matsuba) — One pine needle in a circle · tier 3 → `maru-ni-hitotsu-matsuba`
 - [x] 三つ黒松 (mitsu kuromatsu) — Three black pines · tier 3 → `mitsu-kuromatsu`
+- [x] 三つ寄せ松葉 (mitsu yose matsuba) — Three pine needles drawn together · tier 3 → `mitsuyose-matsuba`
 - [x] 六角松葉 (rokkaku matsuba) — Pine needles in a hexagon · tier 3 → `rokkaku-matsuba`
 - [ ] 三階松 (san gai matsu) — Three-tier pine · tier 1
 - [ ] 三本松 (san bon matsu) — Three pines · tier 2
@@ -227,7 +228,6 @@ Families, the ones with the most still to draw first:
 - [ ] 松葉蔓 (matsuba tsuru) — Pine-needle vine · tier 3
 - [ ] 丸に左三階松 (maru ni hidari san gai matsu) — Left three-tier pine in a circle · tier 3
 - [ ] 三つ笠松 (mitsu kasa matsu) — Three pine-cone caps · tier 3
-- [ ] 三つ寄せ松葉 (mitsu yose matsuba) — Three pine needles drawn together · tier 3
 - [ ] 三つ若松 (mitsu wakamatsu) — Three young pines · tier 3
 - [ ] 四つ釣り松 (yotsu tsurimatsu) — Four hanging pines · tier 3
 

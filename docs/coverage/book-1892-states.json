@@ -4068,7 +4068,10 @@
       "status": "missing"
     },
     "31-R-2-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsuyose-matsuba"
+      ]
     },
     "31-R-3-1": {
       "status": "held"
@@ -6537,8 +6540,8 @@
       },
       "31": {
         "cells": 32,
-        "drawn": 18,
-        "missing": 10,
+        "drawn": 19,
+        "missing": 9,
         "held": 4
       },
       "32": {
@@ -6935,8 +6938,8 @@
       },
       "31R": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 5,
+        "drawn": 9,
+        "missing": 4,
         "held": 3
       },
       "31L": {
