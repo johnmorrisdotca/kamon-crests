@@ -136,6 +136,7 @@ All notable changes to this project are written here. The format follows
 - **束ね熨斗 (`tabane-noshi`).** Strips of noshi paper gathered at the middle by a striped tie and spread into a round, the outermost curling round open loops. Measured from frame 26 of the 1892 crest book.
 - **三つ組合せ山形 (`mitsu-kumiawase-yamagata`).** Three bent bands meet at the centre, each beside the next with a narrow white gap. Measured from frame 28 of the 1892 crest book.
 - **折り合わせ角 (`oriawase-tsuno`).** Two cut horns cross like an X, the one that points right over the other. Measured from frame 23 of the 1892 crest book. The horn is a new part of the parts library (`horn-cut`).
+- **糸輪に細三つ星 (`itowa-ni-hoso-mitsu-boshi`).** Three discs stand round a small hub with a pointed blade in each gap, inside a thread ring. Measured from frame 10 of the 1892 crest book.
 - **葉敷き菊 (Chrysanthemum on leaves).** Six narrow leaves rise inside a thin ring. A straight stalk supports twenty-four petals that cover the upper rim. Measured from frame 39 of the 1892 crest book.
 - **五つ松皮菱 (`itsutsu-matsukawa-bishi`).** Five stepped lozenges meet at the centre as a star, each side stepping in once, with a white seam and a white arrow cut from the centre to every inner corner. Measured from frame 43 of the 1892 crest book.
 
