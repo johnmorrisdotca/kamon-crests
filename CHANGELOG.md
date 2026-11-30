@@ -19,6 +19,10 @@ All notable changes to this project are written here. The format follows
 - **中三つ枡 (`chuwa-ni-mitsu-masu`).** Three measuring boxes stood on their corners and meeting at the middle, in a thin ring. Measured from frame 31 of the 1892 crest book.
 - **イの字菱 (`i-no-ji-bishi`).** A wide lozenge cut by white lines into four folded arms that turn half a turn about its middle. Measured from frame 6 of the 1892 crest book.
 
+### Changed
+
+- **揚羽蝶 (`agehacho`).** Redrawn from its own cell in frame 34 of the 1892 crest book, with two forked tails, a forewing with three eyes, a smaller wing with two, curved veins and bent legs.
+
 ## [0.37.0] - 2026-11-30
 
 ### Changed
