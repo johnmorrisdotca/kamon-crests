@@ -3653,7 +3653,10 @@
       ]
     },
     "28-L-3-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kurusu"
+      ]
     },
     "28-L-3-2": {
       "status": "drawn",
@@ -6383,8 +6386,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 825,
-      "missing": 387,
+      "drawn": 826,
+      "missing": 386,
       "held": 84
     },
     "frames": {
@@ -6528,8 +6531,8 @@
       },
       "28": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 7,
+        "drawn": 25,
+        "missing": 6,
         "held": 1
       },
       "29": {
@@ -6914,8 +6917,8 @@
       },
       "28L": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 3,
+        "drawn": 14,
+        "missing": 2,
         "held": 0
       },
       "29R": {

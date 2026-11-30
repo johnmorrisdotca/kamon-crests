@@ -9065,6 +9065,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 9 guides, 1 shapes, 14 steps.
 
+## Floral cross in a ring · クルス (`kurusu`)
+
+A thin ring with a crowned cap standing out from it on each of the four arms. Inside, four narrow wedge arms run from a round hub to the ring, and between them four broad petals with jagged ends, each a white line clear of the arms and split by a white lens.
+
+細い輪の外に、四本の腕の先ごとに冠の形の飾りを立てます。内側には、丸い芯から輪まで細いくさび形の腕を四本伸ばし、その間に先がぎざぎざの幅広い花びらを四枚、腕から白い線一本分離して置き、まん中を白いレンズ形で割ります。
+
+Measured: Measured from the book's cell, in its pixels, about the hub. The caps reach about 165 out and the ring's outer edge 129, its inner line 116. The hub is 19 across the middle. Each arm is a narrow wedge from the hub to the ring, about 25 wide where it meets the ring, its edges crossing on its axis 11 from the middle. Each petal stands about 8 clear of the arms beside it, and its end runs in from a corner about 81 out through a shoulder and a notch to a tip 110 out; a white lens 6 wide runs down its middle from the hub to 52 out. Each cap has two side points about 49 to the side and 145 up and a round dome 163 up between two shoulders. On the 96 of the layout circle the drawing takes the ring 73.4 out and 7.7 wide, the hub 11, the arms 7.3 degrees off their axes, a gap of 4.5, the petal tip 62 and the caps 93; the four quarters are drawn alike, where the print's side caps reach a little farther and lean.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 28, left page, third row, first column from the right: くるす (measured, and drawn with compass and ruler) (左頁、三段目、右から一列目「くるす」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-30.
+
+30 guides, 14 shapes, 59 steps.
+
 ## Three divided floral crosses · 三つ割りクルス (`mitsuwari-kurusu`)
 
 Strike the round field and draw three pairs of arcs about centres on its rim. Leave the petal seams, the three central darts and the three small rim darts white.
