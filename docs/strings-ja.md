@@ -656,6 +656,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kaede-eda-maru` name | 楓枝丸 (かえでえだまる) | Maple bough in a thin ring |
 | `kaede-eda-maru` construction | 四枚の楓の葉を輪へ向かう枝につけ、細い小枝を主枝につなぎます。 | Four maple leaves grow from bands that join the rim, with smaller twigs meeting the main branches. |
 | `kaede-eda-maru` source, place | 右頁、三段目、右から一列目「楓枝丸」 | right page, third row, first column from the right: 楓枝丸 |
+| `chigai-momiji` name | 違い紅葉 (ちがいもみじ) | Crossed maple leaves |
+| `chigai-momiji` construction | 七つの裂片をもつ同じ紅葉を二枚、まっすぐに立てます。葉の付け根では浅い弧に葉脈をつなぎます。葉の下で弓なりの茎を交差させ、左下から伸びる茎を手前に置き、交差の両側に細い白を残します。 | Two equal seven-lobed maple leaves stand upright. A shallow arc joins the veins at each leaf's foot. Their curved stems cross below the leaves. The stem from the lower left passes in front, with a narrow line of paper on both sides of the crossing. |
+| `chigai-momiji` source, place | 右頁、一段目、右から一列目「ちがひもみぢ」 | right page, first row, first column from the right: ちがひもみぢ |
 | `tatsutagawa` name | 立田川 (たつたがわ) | Tatsuta River maple |
 | `tatsutagawa` construction | 斜めを向いた紅葉を、三本の平行な水の帯の上に重ねます。葉の付け根には浅い弧を引き、そこから各裂片に葉脈を伸ばします。水は二か所で丸く折り返し、定規で引いた三本の流れになります。 | An angled maple leaf lies across three parallel bands of a stream. A shallow arc marks the leaf's foot, and the veins spread from the arc to its lobes. The stream turns through two round bends and opens into three ruled tails. |
 | `tatsutagawa` source, place | 右頁、二段目、右から一列目「立田川」 | right page, second row, first column from the right: 立田川 |
