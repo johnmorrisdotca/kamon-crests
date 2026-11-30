@@ -2,7 +2,7 @@
 // proportions were measured from one leaf of the 1892 crest book's pair (伊呂波分新撰紋帳, frame 44, 丸にならび柊).
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
-import { DEG, arcTo, carveWhere, circleCircle, disc, inside, lineCircle, mirrored, nearest, pieceEnd, pieceStart, reversedRun, rotated, seg, shortArc, toPath, vdist } from "../../construct/compass.ts";
+import { DEG, arcTo, carveWhere, circleCircle, disc, inside, lineCircle, lineLine, mirrored, nearest, pieceEnd, pieceStart, reversedRun, seg, shortArc, toPath, vdist } from "../../construct/compass.ts";
 import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
 import { longLast } from "./leafy.ts";
 
@@ -240,126 +240,136 @@ export const dakiHiiragiBuild = (c: Builder, part: string, reach: number): void 
   c.fill(part, toPath(hugStems(), { k }));
 };
 
-/** The holly tomoe, 柊巴, in its own frame: the top leaf, whose spined edge winds out from the middle disc and round the crest. */
-const EYE = { disc: 12, room: 14 };
-const RIM = 100;
-/** A point of the pattern drawn at the top of the crest, turned clockwise about the centre. */
-const round = ([x, y]: V, clock: number): V => [x * Math.cos(clock * DEG) + y * Math.sin(clock * DEG), -x * Math.sin(clock * DEG) + y * Math.cos(clock * DEG)];
+
 /**
- * One flame of the outer edge as it stands at the top, the leaf's tip to its left: its round back, a large circle whose top
- * is the flame's point, and the hollow under its point, a small circle that crosses the back before it at the foot of a notch
- * and its own back at the point. The others are this one stepped round the centre.
+ * The holly tomoe, 柊巴, in its own frame, the layout circle at 107: the right leaf, whose base is at the disc in the middle and
+ * whose tip is at the top. Its midrib winds down from the disc, round, and up to the tip; a white separator runs from the disc
+ * to the rim between it and the leaf before it, carrying a heart and two drops; its outer edge is a round tip and five spines.
  */
-const FLAME = { under: { c: [-3, 91.5] as V, r: 9 }, back: { c: [0.5, 70] as V, r: 30 }, notch: [3.7, 85.5] as V, point: [-0.1, 100] as V, rim: [-0.6, 100] as V };
-/** Where the edge leaves the rim, where the four flames stand, clockwise, and the hollow after the last, which the next leaf's tip ends at. */
-const FIRST = 296;
-const FLAMES = [313, 330, 347, 4];
-const NOTCH = 21;
-/** The edge inside the crest, from the notch in to the disc: a long round, two small flames that point back, and the round that runs in to the disc's room. */
-const IN = { glide: { c: [16, 41] as V, r: 44 }, hook2: { c: [62, 39] as V, r: 6 }, back: { c: [50, 36] as V, r: 8 }, hook1: { c: [46, 29] as V, r: 5 }, run: { c: [20, 30] as V, r: 25 } };
-/** The bud on that edge: the lens two circles share, with white round it. */
-const BUD: [V, V, number] = [[32, 18], [45, 5], 13];
-/** The midrib: a white line up an upright line, round a corner circle that touches it, and along a large circle that touches the corner. */
-const MID = { x: 9, corner: { c: [-6, 47] as V, r: 15 }, sweep: { c: [-17, -13] as V, r: 76 }, end: 85 };
-/** The veins: white lines ruled through two grid points, each as long as the space between two circles about one centre. */
-const SWIRL_VEINS: { line: [V, V]; about: V; from: number; to: number }[] = [
-  { line: [[-12, 63], [-18, 88]], about: MID.sweep.c, from: 77, to: 88 },
-  { line: [[-24, 63], [-32, 84]], about: MID.sweep.c, from: 77, to: 88 },
-  { line: [[-44, 58], [-55, 71]], about: MID.sweep.c, from: 77, to: 84 },
-  { line: [[-20, 63], [-30, 46]], about: MID.sweep.c, from: 66, to: 75 },
-  { line: [[-38, 60], [-44, 41]], about: MID.sweep.c, from: 66, to: 75 },
-  { line: [[-55, 53], [-57, 33]], about: MID.sweep.c, from: 66, to: 75 },
-  { line: [[10, 26], [22, 35]], about: [0, 0], from: 27, to: 38 },
-  { line: [[8, 26], [-4, 35]], about: [0, 0], from: 27, to: 38 },
-  { line: [[10, 44], [20, 58]], about: [0, 0], from: 45, to: 62 },
-  { line: [[5, 58], [15, 75]], about: MID.corner.c, from: 16, to: 34 },
+const TOMOE = { rim: 107, disc: 12, room: 14, ring: 60 };
+/** The separator: a long round from the disc to the heart, and a short one from the heart to the rim. */
+const SEP = { low: { c: [-4, 52] as V, r: 52 }, up: { c: [13, 71] as V, r: 32 } };
+/** The midrib: a round from the disc, and a larger one that touches it, up to the tip. */
+const MIDRIB = { low: { c: [36, -7] as V, r: 27 }, up: { c: [-24, 25] as V, r: 95 } };
+/** The tip's round back, from the separator to the first spine. */
+const TIP: Circle = { c: [42, 57], r: 35 };
+/** The spines, clockwise from the top, each built as the one drawn at the top: a round back that touches a circle of 102 at the point, and a small hook under the point. */
+const SPINES = [58, 76, 94, 112, 130];
+const SPINE = { back: { c: [0, 73] as V, r: 29 }, hook: { c: [-8, 98] as V, r: 9 }, notch: [-2, 91] as V, point: [0, 102] as V };
+/** The heart on the separator: two round lobes at its foot, each crossing a large circle that is one side of its point; the sides are cut at the level line through the lobes' centres. */
+const BUD_HEART = { lobes: [{ c: [42, 51] as V, r: 6 }, { c: [52, 51] as V, r: 6 }], sides: [{ c: [60, 51] as V, r: 23 }, { c: [34, 51] as V, r: 23 }], level: 51 };
+/** The two drops under the separator, each a round end and the lens two circles share. */
+const DROPS = [
+  { end: { c: [49, 27] as V, r: 5 }, lens: [{ c: [64, 35] as V, r: 20 }, { c: [32, 33] as V, r: 20 }] },
+  { end: { c: [38, 7] as V, r: 5 }, lens: [{ c: [52, 13] as V, r: 17 }, { c: [26, 16] as V, r: 17 }] },
+];
+/** The veins: white lines ruled through two grid points from the midrib out to a circle about the midrib's centre, through the second point; a fork leaves each, ruled from the vein to a circle through its own second point. */
+type Vein = { rib: "low" | "up"; line: [V, V]; forks: [V, V][] };
+const TOMOE_VEINS: Vein[] = [
+  { rib: "up", line: [[70, 29], [85, 35]], forks: [[[75, 31], [76, 38]]] },
+  { rib: "up", line: [[70, 13], [81, 17]], forks: [[[76, 15], [81, 25]]] },
+  { rib: "up", line: [[67, -12], [79, -10]], forks: [[[69, -11], [81, 2]]] },
+  { rib: "up", line: [[63, 63], [54, 68]], forks: [] },
+  { rib: "up", line: [[70, 29], [60, 35]], forks: [[[66, 32], [64, 40]]] },
+  { rib: "up", line: [[70, 12], [55, 20]], forks: [[[64, 15], [62, 25]]] },
+  { rib: "low", line: [[55, -27], [76, -28]], forks: [[[61, -28], [69, -21]], [[63, -28], [73, -36]]] },
+  { rib: "low", line: [[41, -34], [44, -54]], forks: [[[42, -40], [57, -51]]] },
+  { rib: "low", line: [[21, -29], [23, -45]], forks: [[[22, -37], [33, -48]]] },
+  { rib: "low", line: [[58, -20], [50, -1]], forks: [] },
+  { rib: "low", line: [[40, -33], [43, -7]], forks: [[[42, -22], [48, -12]]] },
+  { rib: "low", line: [[20, -24], [28, 0]], forks: [[[24, -18], [35, -6]]] },
 ];
 
+/** A point of the pattern drawn at the top of the crest, turned clockwise about the centre. */
+const round = ([x, y]: V, clock: number): V => [x * Math.cos(clock * DEG) + y * Math.sin(clock * DEG), -x * Math.sin(clock * DEG) + y * Math.cos(clock * DEG)];
+const turn = (circ: Circle, clock: number): Circle => ({ c: round(circ.c, clock), r: circ.r });
+const grow = (circ: Circle, d: number): Circle => ({ c: circ.c, r: circ.r + d });
+const meet = (a: Circle, b: Circle, hint: V): V => nearest(circleCircle(a.c, a.r, b.c, b.r), hint);
 /** How far along the line from `a` toward `b` a point stands. */
 const ahead = ([a, b]: [V, V], p: V): number => ((b[0] - a[0]) * (p[0] - a[0]) + (b[1] - a[1]) * (p[1] - a[1])) / vdist(a, b);
-const cross = (a: Circle, b: Circle, hint: V): V => nearest(circleCircle(a.c, a.r, b.c, b.r), hint);
-const underAt = (clock: number): Circle => ({ c: round(FLAME.under.c, clock), r: FLAME.under.r });
-const backAt = (clock: number): Circle => ({ c: round(FLAME.back.c, clock), r: FLAME.back.r });
+const O: V = [0, 0];
 
-/** The inner edge from the notch's bay in to the disc's room, with the leaf `grow` larger. */
-const inward = (grow: number): Piece[] => {
-  const notch = underAt(NOTCH);
-  const wide = (circ: Circle): Circle => ({ c: circ.c, r: circ.r + grow });
-  const tight = (circ: Circle): Circle => ({ c: circ.c, r: circ.r - grow });
-  const [glide, hook2, back, hook1, run] = [wide(IN.glide), tight(IN.hook2), wide(IN.back), tight(IN.hook1), wide(IN.run)];
-  const start = cross(notch, glide, [36.3, 80]);
-  const p2 = cross(glide, hook2, [59.9, 44.7]);
-  const q = cross(hook2, back, [56.3, 40.9]);
-  const p1 = cross(back, hook1, [50.9, 28]);
-  const r = cross(hook1, run, [44.7, 33.8]);
-  const end = cross(run, { c: [0, 0], r: EYE.room }, [13, 5.5]);
+/** Whether a point is in the heart or a drop, grown by `d`, at the separator turned clockwise by `clock`. */
+const budded = (p: V, d: number, clock: number): boolean => {
+  const q = round(p, -clock);
+  const inHeart = BUD_HEART.lobes.some((l) => within(l, q, d)) || (q[1] > BUD_HEART.level && BUD_HEART.sides.every((l) => within(l, q, d)));
 
-  return [arcTo(glide, start, p2, false), arcTo(hook2, p2, q, true), arcTo(back, q, p1, false), arcTo(hook1, p1, r, true), arcTo(run, r, end, false)];
+  return inHeart || DROPS.some((drop) => within(drop.end, q, d) || drop.lens.every((l) => within(l, q, d)));
 };
+const budCircles = (d: number, clock: number): Piece[] => [
+  ruled(round([0, BUD_HEART.level], clock), round([10, BUD_HEART.level], clock)),
+  ...[...BUD_HEART.lobes, ...BUD_HEART.sides, ...DROPS.flatMap((drop) => [drop.end, ...drop.lens])].flatMap((circ) => disc(round(circ.c, clock), circ.r + d)),
+];
 
-/** The top leaf of the tomoe: its outline, and the ink left when the midrib, the veins and the white round the buds are taken out. */
-const swirlLeaf = (): Region[] => {
-  const third = (p: Piece): Piece => rotated(p, 120 * DEG);
-  const rim: Circle = { c: [0, 0], r: RIM };
-  const own = inward(0);
-  const next = inward(LINE).map(third);
-  const gap = underAt(NOTCH + 240);
-  const tip = cross(rim, gap, round(FLAME.point, NOTCH + 240));
-  let back = backAt(FIRST);
-  let at = cross(rim, back, round(FLAME.rim, FIRST));
-  const run: Piece[] = [arcTo(rim, tip, at, false)];
-  for (const clock of [...FLAMES, NOTCH]) {
-    const under = underAt(clock);
-    const foot = cross(back, under, round(FLAME.notch, clock));
-    run.push(arcTo(back, at, foot, false));
-    if (clock === NOTCH) {
-      run.push(arcTo(under, foot, pieceStart(own[0]), true), ...own);
-      break;
-    }
-    back = backAt(clock);
-    at = cross(under, back, round(FLAME.point, clock));
-    run.push(arcTo(under, foot, at, true));
-  }
-  run.push(arcTo({ c: [0, 0], r: EYE.room }, pieceEnd(own[own.length - 1]), pieceEnd(next[next.length - 1]), true), ...reversedRun(next), arcTo(gap, pieceStart(next[0]), tip, true));
-  const budOf = (p: V, grow: number): boolean => vdist(BUD[0], p) < BUD[2] + grow && vdist(BUD[1], p) < BUD[2] + grow;
-  const [k, g] = [MID.corner, MID.sweep];
-  const along: V = [k.c[0] - g.c[0], k.c[1] - g.c[1]];
-  const side = (from: V, p: V): number => along[0] * (p[1] - from[1]) - along[1] * (p[0] - from[0]);
-  const rib = (p: V): boolean =>
-    (Math.abs(p[0] - MID.x) < LINE / 2 && p[1] > 0 && p[1] <= k.c[1]) ||
-    (Math.abs(vdist(k.c, p) - k.r) < LINE / 2 && p[1] > k.c[1] && side(k.c, p) <= 0) ||
-    (Math.abs(vdist(g.c, p) - g.r) < LINE / 2 && side(g.c, p) > 0 && vdist([0, 0], p) < MID.end);
-  const veined = (p: V): boolean => SWIRL_VEINS.some(({ line, about, from, to }) => Math.abs(leftOf(line, p)) < FORK / 2 && vdist(about, p) > from && vdist(about, p) < to && ahead(line, p) > -3 && ahead(line, p) < 40);
-  const buds = BUD.slice(0, 2).flatMap((c) => disc(c as V, BUD[2] + LINE));
+/** The right leaf: its ink, with the midrib, the veins and the white about the buds taken out; and the buds' own ink. */
+const tomoeLeaf = (): { leaf: Region[]; buds: Region[] } => {
+  const room: Circle = { c: O, r: TOMOE.room };
+  const ring: Circle = { c: O, r: TOMOE.ring };
+  const [lowB, upB] = [grow(SEP.low, LINE / 2), grow(SEP.up, LINE / 2)];
+  const [lowC, upC] = [turn(grow(SEP.low, -LINE / 2), 120), turn(grow(SEP.up, -LINE / 2), 120)];
+  const backs = SPINES.map((clock) => turn(SPINE.back, clock));
+  const hooks = SPINES.map((clock) => turn(SPINE.hook, clock));
+  const s0 = meet(room, lowB, [14, 6]);
+  const j = meet(lowB, ring, [49, 35]);
+  const k = meet(upB, ring, [39, 46]);
+  const t = meet(upB, TIP, [40, 90]);
+  const run: Piece[] = [shortArc(lowB, s0, j), shortArc(ring, j, k), shortArc(upB, k, t)];
+  let at = t;
+  let back = TIP;
+  SPINES.forEach((clock, i) => {
+    const notch = meet(back, hooks[i], round(SPINE.notch, clock));
+    run.push(shortArc(back, at, notch));
+    const last = i === SPINES.length - 1;
+    back = last ? upC : backs[i];
+    at = meet(hooks[i], back, round(SPINE.point, clock));
+    run.push(shortArc(hooks[i], notch, at));
+  });
+  const k2 = meet(upC, ring, round([37, 47], 120));
+  const j2 = meet(lowC, ring, round([47, 37], 120));
+  const s2 = meet(lowC, room, round([14, 5], 120));
+  run.push(shortArc(upC, at, k2), shortArc(ring, k2, j2), shortArc(lowC, j2, s2), shortArc(room, s2, s0));
 
-  return carveWhere(
+  const axis: [V, V] = [MIDRIB.up.c, MIDRIB.low.c];
+  const below = (p: V): boolean => leftOf(axis, p) > 0 === leftOf(axis, [36, -40]) > 0;
+  const ribbed = (p: V): boolean => (below(p) ? Math.abs(vdist(MIDRIB.low.c, p) - MIDRIB.low.r) < LINE / 2 : Math.abs(vdist(MIDRIB.up.c, p) - MIDRIB.up.r) < LINE / 2);
+  const strokes = TOMOE_VEINS.flatMap(({ rib, line, forks }) => {
+    const m = MIDRIB[rib];
+    const from = nearest(lineCircle(line[0], line[1], m.c, m.r), line[0]);
+    const main: [V, V] = [from, line[1]];
+
+    return [main, ...forks.map(([a, b]): [V, V] => [lineLine(a, b, main[0], main[1]), b])];
+  });
+  const veined = (p: V): boolean => strokes.some((s) => Math.abs(leftOf(s, p)) < FORK / 2 && ahead(s, p) > 0 && vdist(s[0], p) < vdist(s[0], s[1]));
+
+  const leaf = carveWhere(
     [
       ...run,
-      ...buds,
-      ...buds.map(third),
-      ...[-1, 1].map((s) => ruled([MID.x + (s * LINE) / 2, 0], [MID.x + (s * LINE) / 2, 10])),
-      ruled(k.c, [k.c[0] + 10, k.c[1]]),
-      ruled(g.c, k.c),
-      ...disc([0, 0], MID.end),
-      ...[k, g].flatMap((circ) => [-1, 1].flatMap((s) => disc(circ.c, circ.r + (s * LINE) / 2))),
-      ...SWIRL_VEINS.flatMap(({ line, about, from, to }) => [beside(line, FORK / 2), beside(line, -FORK / 2), ...disc(about, from), ...disc(about, to)]),
+      ...budCircles(LINE / 2, 0),
+      ...budCircles(LINE / 2, 120),
+      ruled(axis[0], axis[1]),
+      ...[-1, 1].flatMap((s) => [...disc(MIDRIB.low.c, MIDRIB.low.r + (s * LINE) / 2), ...disc(MIDRIB.up.c, MIDRIB.up.r + (s * LINE) / 2)]),
+      ...strokes.flatMap((s) => [beside(s, FORK / 2), beside(s, -FORK / 2), ...disc(s[0], vdist(s[0], s[1]))]),
     ],
-    (p) => inside(run, p) && !budOf(p, LINE) && !budOf(round(p, 120), LINE) && !rib(p) && !veined(p),
+    (p) => inside(run, p) && !budded(p, LINE / 2, 0) && !budded(p, LINE / 2, 120) && !ribbed(p) && !veined(p),
   );
+  const buds = carveWhere(budCircles(-LINE / 2, 0), (p) => budded(p, -LINE / 2, 0));
+
+  return { leaf: longLast(leaf), buds };
 };
 
 /**
- * Three holly leaves in a tomoe, 柊巴: each leaf starts at the small disc in the middle and winds round the crest, its spined
- * edge outside, to a tip that ends in the notch of the leaf before it. The top leaf is built first, then the other two where
- * they stand, a third of a turn apart, then the disc.
+ * Three holly leaves in a tomoe, 柊巴: each leaf rises from the small disc in the middle, winds round, and ends at the top of the
+ * separator before the next, a third of a turn on. The top leaf is built first, then the others where they stand, clockwise,
+ * then the disc.
  */
 export const hiiragiTomoeBuild = (c: Builder, part: string, reach: number): void => {
-  const k = reach / 100;
-  const leaf = longLast(swirlLeaf());
-  const [a, b] = circleCircle(BUD[0], BUD[2], BUD[1], BUD[2]);
-  const bud = [shortArc({ c: BUD[0], r: BUD[2] }, a, b), shortArc({ c: BUD[1], r: BUD[2] }, b, a)];
+  const k = reach / TOMOE.rim;
+  const { leaf, buds } = tomoeLeaf();
 
   c.guideCircle(C0, reach);
-  for (const turn of [0, 120, 240]) c.fill(part, toPath([...leaf, bud], { k, turn }));
-  c.fill(part, toPath([disc([0, 0], EYE.disc)], { k }));
+  for (const t of [240, 0, 120]) {
+    c.fill(part, toPath(leaf, { k, turn: t }));
+    c.fill(part, toPath(buds, { k, turn: t }));
+  }
+  c.fill(part, toPath([disc(O, TOMOE.disc)], { k }));
 };

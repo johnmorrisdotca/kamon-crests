@@ -10,7 +10,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
-- **柊巴 (`hiiragi-tomoe`).** Three holly leaves wind round a small disc like the commas of a tomoe, each with a saw-toothed edge of four flames, a white midrib and veins, and a bud where its inner edge nears the disc. Measured from frame 44 of the 1892 crest book.
+- **柊巴 (`hiiragi-tomoe`).** Three holly leaves wind round a small disc like the commas of a tomoe, each with five spines, a white midrib to its tip and forked white veins, a white separator with a heart and two drops between each leaf and the next. Measured from frame 44 of the 1892 crest book.
 - **環木瓜 (`kan-mokko`).** A four-petalled flower inside four broad curled bands, long ones above and below and deeper ones at the sides. Measured from frame 44 of the 1892 crest book.
 - **三つ割り木瓜 (`mitsuwari-mokko`).** Three quinces with their hearts on one circle, each cut in half by it: half a flower, its curled band, one broad inward lobe and the inner halves of two side lobes. Measured from frame 44 of the 1892 crest book.
 - **細川九曜 (`hosokawa-kuyo`).** A large disc with eight smaller ones clear of it on a circle round it. Measured from frame 10 of the 1892 crest book.

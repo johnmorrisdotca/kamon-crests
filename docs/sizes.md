@@ -68,6 +68,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `eda-nanten` | 12580 | many fine details |
 | `daki-nanten` | 20294 | many fine details |
 | `itsutsu-renge` | 12486 | many fine details |
+| `hiiragi-tomoe` | 10202 | many fine details |
 | `sagari-fuji` | 6560 | many fine details |
 | `maru-ni-sagari-fuji` | 6654 | many fine details |
 | `agari-fuji` | 6390 | many fine details |
