@@ -1,6 +1,6 @@
 # The catalogue
 
-906 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. Written by `pnpm data`; do not edit it by hand.
+907 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -413,6 +413,7 @@
 | 257 | `sumitate-inazuma` | 隅立て稲妻 | Lightning square on its corner | inazuma | arrangement | none | lightning ×1 | 332 |
 | 367 | `sumitate-jumonji-inazuma` | 隅立て十文字稲妻 | Lightning cross in a square on point | inazuma | arrangement | none | lightning ×1 | 1252 |
 | 163 | `yotsu-inazuma` | 四つ稲妻 | Four lightning spirals | inazuma | arrangement | none | lightning ×4 | 641 |
+| 908 | `itowa-ni-sayagata-inazuma` | 糸輪に紗綾形稲妻 | Sayagata lightning in a thread ring | inazuma | frame | ring-thin | lightning ×4 | 910 |
 | 338 | `itsutsu-inazuma` | 五つ稲妻 | Five lightning spirals | inazuma | arrangement | none | lightning ×5 | 1496 |
 | 183 | `ama-gumo` | 雨雲 | Rain clouds | kumo | base | none | cloud ×2 | 4378 |
 | 877 | `kasumi-zuki` | 霞月 | Moon in the haze | kumo | arrangement | none | cloud ×1 | 828 |
