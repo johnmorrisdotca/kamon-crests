@@ -973,6 +973,7 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 州浜 (`suhama`) was measured from frame 45 of the 1892 crest book (left page, first row, third column from the right, the lobes without the ring). It was redrawn from that cell.
 丸に州浜 (`maru-ni-suhama`) was measured from frame 45 of the 1892 crest book (left page, first row, third column from the right). It was redrawn from that cell.
 三つ組合せ山形 (`mitsu-kumiawase-yamagata`) was measured from frame 28 of the 1892 crest book (left page, first row, third column from the right).
+折り合わせ角 (`oriawase-tsuno`) was measured from frame 23 of the 1892 crest book (right page, first row, second column from the right).
 
 ## Not copyright: two notes on the crests themselves
 
