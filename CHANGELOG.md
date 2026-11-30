@@ -19,6 +19,7 @@ All notable changes to this project are written here. The format follows
 
 - **長門三つ星一の字 (`nagato-mitsu-boshi-ichi-no-ji`).** Three discs on a triangle under a brushed bar with rounded ends. Measured from frame 9 of the 1892 crest book.
 - **三つ割り陰蛇の目 (`mitsuwari-kage-janome`).** A thin-lined circle with three rings set on its rim a third of a turn apart, each ring's arcs kept inside. Measured from frame 42 of the 1892 crest book.
+- **琴柱桔梗 (`kotoji-kikyo`).** Five blunt-tipped bellflower petals with a round-bottomed slit between each, a white ring at the centre and a long and a short almond drawn in white line on every petal axis. Measured from frame 33 of the 1892 crest book.
 - **寄生木 (`hoya`).** A round mistletoe rosette: two rows of eight petals about an open middle, with radial veins left white and a wavy rim. Measured from frame 10 of the 1892 crest book.
 - **花山吹 (`hana-yamabuki`).** A kerria flower in full bloom among its leaves: a double flower on five stalks, an upright toothed leaf above it, a long toothed leaf with three white veins round each side, and a small tie at the foot. Measured from frame 29 of the 1892 crest book.
 - **山吹の丸 (`yamabuki-no-maru`).** A spray of kerria in a thin ring that is its own branch: a double flower on a stout stalk, three broad toothed leaves with white veins that lie over the narrow leaves along the ring, a toothed leaf along the top and two half-open flowers hanging under it. Measured from frame 29 of the 1892 crest book.

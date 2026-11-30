@@ -779,6 +779,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `itsutsu-kikyo-gumi` name | 五つ桔梗組み (いつつききょうぐみ) | Five interlocking bellflower petals |
 | `itsutsu-kikyo-gumi` construction | 四つの辺を持つ花びら五枚を、一点のまわりに並べます。中心から切れ込みまで定規で引いた直線に沿って、花びらの間に細い白いすき間を残します。 | Five four-sided petals meet around a point. Ruled lines from the centre to the notches separate the petals, with a narrow white gap along each line. |
 | `itsutsu-kikyo-gumi` source, place | 右頁、二段目、右から四列目「五ッききやう組」 | right page, second row, fourth column from the right: 五ッききやう組 |
+| `kotoji-kikyo` name | 琴柱桔梗 (ことじききょう) | Koto-bridge bellflower |
+| `kotoji-kikyo` construction | 同じ大きさの二つの弧が鈍い先で出会う花びらを、五分の一回転ずつずらして五枚並べます。となり合う花びらの間に、底の丸い細い切れ込みを入れます。中心は白い輪で表し、どの花びらにも、軸に沿って長いアーモンド形と短いアーモンド形を白い線で描きます。 | Five petals, each two equal compass arcs meeting in a blunt tip, are turned a fifth of a turn apart. A narrow slit with a round bottom runs in between neighbours. A white circle marks the centre, and every petal has a long and a short almond drawn in white line on its axis. |
+| `kotoji-kikyo` source, place | 左頁、一段目、右から一列目「ことぢききやう」 | left page, first row, first column from the right: ことぢききやう |
 | `musubi-kikyo` name | 結び桔梗 (むすびききょう) | Knotted balloon flower |
 | `musubi-kikyo` construction | 先のとがった帯を五本、中心のまわりに並べます。それぞれ次の帯の上を通り、花の中心に向かって巻きます。巻いた先と帯の間に白いすき間を残します。 | Five pointed bands turn around the centre. Each band passes over the next and rolls in towards the heart, with white left between the two ends of its curl. |
 | `musubi-kikyo` source, place | 右頁、四段目、右から三列目「むすびききやう」 | right page, fourth row, third column from the right: むすびききやう |

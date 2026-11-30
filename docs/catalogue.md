@@ -94,6 +94,7 @@
 | 16 | `kikyo` | 桔梗 | Bellflower | kikyo | base | none | bellflower ×5 | 1405 |
 | 287 | `chukage-ura-kikyo` | 中陰裏桔梗 | Outlined reverse bellflower | kikyo | form | none | bellflower ×5 | 972 |
 | 289 | `itsutsu-kikyo-gumi` | 五つ桔梗組み | Five interlocking bellflower petals | kikyo | form | none | bellflower ×5 | 486 |
+| 898 | `kotoji-kikyo` | 琴柱桔梗 | Koto-bridge bellflower | kikyo | form | none | bellflower ×5 | 3062 |
 | 310 | `musubi-kikyo` | 結び桔梗 | Knotted balloon flower | kikyo | form | none | bellflower ×5 | 1272 |
 | 312 | `tsuru-kikyo` | 蔓桔梗 | Vine balloon flower | kikyo | form | none | bellflower ×5 | 5028 |
 | 165 | `yase-kikyo` | 痩せ桔梗 | Thin balloon flower | kikyo | form | none | bellflower ×5 | 1117 |

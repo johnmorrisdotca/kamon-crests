@@ -1049,6 +1049,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 21 guides, 5 shapes, 34 steps.
 
+## Koto-bridge bellflower · 琴柱桔梗 (`kotoji-kikyo`)
+
+Five petals, each two equal compass arcs meeting in a blunt tip, are turned a fifth of a turn apart. A narrow slit with a round bottom runs in between neighbours. A white circle marks the centre, and every petal has a long and a short almond drawn in white line on its axis.
+
+同じ大きさの二つの弧が鈍い先で出会う花びらを、五分の一回転ずつずらして五枚並べます。となり合う花びらの間に、底の丸い細い切れ込みを入れます。中心は白い輪で表し、どの花びらにも、軸に沿って長いアーモンド形と短いアーモンド形を白い線で描きます。
+
+Measured: Frame 33, in the cell's own pixels from the middle of its ring. The five printed tips stand 148 to 158 from the middle on axes about 72 degrees apart; here they are 153 on exact fifths of a turn. Each printed rim falls to about 128 at 26 degrees off the axis, and is drawn as an arc of radius 192. The slits lie halfway between the axes and end in a round bottom about 9 across. The printed slits end 62 to 75 from the middle in three places and shallower, in a curled hook, in two; all five are drawn 69 deep. The long almond runs from 68 to 148 on the axis and is 23.5 across its outer lines, the short one from 18 to 62 and 18 across. The ring's printed line is centred 18.4 out. The printed lines are about 5 wide and are drawn as white lines of that width.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, left page, first row, first column from the right: ことぢききやう (左頁、一段目、右から一列目「ことぢききやう」); public domain (保護期間満了); read 2026-11-29.
+
+78 guides, 1 shapes, 92 steps.
+
 ## Knotted balloon flower · 結び桔梗 (`musubi-kikyo`)
 
 Five pointed bands turn around the centre. Each band passes over the next and rolls in towards the heart, with white left between the two ends of its curl.

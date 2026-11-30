@@ -8,7 +8,7 @@ Every named crest the crest books list (`docs/coverage/kamon.json`), by chapter,
 
 | Chapter | Drawn | Total | % | Missing tier 1 | Missing tier 2 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 植物紋 Plants | 334 | 937 | 35.6% | 30 | 83 |
+| 植物紋 Plants | 335 | 938 | 35.7% | 30 | 83 |
 | 動物紋 Animals | 60 | 247 | 24.3% | 20 | 45 |
 | 自然紋・天文紋 Nature and sky | 61 | 159 | 38.4% | 10 | 12 |
 | 器物紋 Objects and tools | 223 | 752 | 29.7% | 23 | 101 |
@@ -19,7 +19,7 @@ Every named crest the crest books list (`docs/coverage/kamon.json`), by chapter,
 
 ## 植物紋 Plants
 
-334 of 937 drawn (35.6%).
+335 of 938 drawn (35.7%).
 
 Families, the ones with the most still to draw first:
 
@@ -48,7 +48,7 @@ Families, the ones with the most still to draw first:
 | 梶 Paper mulberry (kaji) | 4 | 15 | 11 |
 | 楓 Maple | 4 | 15 | 11 |
 | 片喰 Wood sorrel | 7 | 16 | 9 |
-| 桔梗 Balloon flower | 18 | 27 | 9 |
+| 桔梗 Balloon flower | 19 | 28 | 9 |
 | 稲 Rice | 1 | 9 | 8 |
 | 蔦 Ivy | 8 | 16 | 8 |
 | 丁子 Clove | 22 | 30 | 8 |
@@ -840,9 +840,10 @@ Families, the ones with the most still to draw first:
 - [ ] 菱に片喰 (hishi ni katabami) — Wood sorrel in a lozenge · tier 3
 - [ ] 丸に離れ剣片喰 (maru ni hanare ken katabami) — Separated sword wood sorrel in a circle · tier 3
 
-### 桔梗 (Balloon flower): 18 of 27
+### 桔梗 (Balloon flower): 19 of 28
 
 - [x] 桔梗の散る枝 (kikyō no chiru eda) — Bellflower sprig · ours only, not in the list → `kikyo-no-chiru-eda`
+- [x] 琴柱桔梗 (kotoji kikyō) — Koto-bridge bellflower · ours only, not in the list → `kotoji-kikyo`
 - [x] 桔梗 (kikyō) — Balloon flower · tier 1 → `kikyo`
 - [x] 丸に桔梗 (maru ni kikyō) — Balloon flower in a circle · tier 1 → `maru-ni-kikyo`
 - [x] 土岐桔梗 (toki kikyō) — Toki balloon flower · tier 2 → `toki-kikyo`
