@@ -178,7 +178,10 @@
       ]
     },
     "6-L-2-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "i-no-ji-bishi"
+      ]
     },
     "6-L-2-3": {
       "status": "drawn",
@@ -6354,8 +6357,8 @@
       },
       "6": {
         "cells": 32,
-        "drawn": 26,
-        "missing": 6,
+        "drawn": 27,
+        "missing": 5,
         "held": 0
       },
       "7": {
@@ -6608,8 +6611,8 @@
       },
       "6L": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 3,
+        "drawn": 14,
+        "missing": 2,
         "held": 0
       },
       "7R": {
