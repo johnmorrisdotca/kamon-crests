@@ -975,6 +975,7 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 三つ組合せ山形 (`mitsu-kumiawase-yamagata`) was measured from frame 28 of the 1892 crest book (left page, first row, third column from the right).
 折り合わせ角 (`oriawase-tsuno`) was measured from frame 23 of the 1892 crest book (right page, first row, second column from the right).
 糸輪に細三つ星 (`itowa-ni-hoso-mitsu-boshi`) was measured from frame 10 of the 1892 crest book (right page, fourth row, first column from the right).
+剣瓜 (`ken-uri`) was measured from frame 28 of the 1892 crest book (right page, fourth row, first column from the right).
 
 ## Not copyright: two notes on the crests themselves
 
