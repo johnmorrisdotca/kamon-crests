@@ -993,6 +993,7 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 丸に違い柊 (`maru-ni-chigai-hiiragi`) was measured from frame 44 of the 1892 crest book (right page, third row, second column from the right).
 
 太閤桐 (`taiko-kiri`) was measured from frame 38 of the 1892 crest book (left page, second row, fourth column from the right).
+中輪に割り亀甲 (`chuwa-ni-wari-kikko`) was measured from frame 40 of the 1892 crest book (left page, first row, fourth column from the right).
 
 ## Not copyright: two notes on the crests themselves
 

@@ -3235,7 +3235,7 @@ Families, the ones with the most still to draw first:
 
 | Family | Drawn | Total | Missing |
 | --- | ---: | ---: | ---: |
-| 亀甲 Tortoise shell | 11 | 58 | 47 |
+| 亀甲 Tortoise shell | 12 | 59 | 47 |
 | 菱 Lozenge | 21 | 60 | 39 |
 | 巴 Tomoe | 17 | 52 | 35 |
 | 目結 Knot-eye | 21 | 51 | 30 |
@@ -3266,8 +3266,9 @@ Families, the ones with the most still to draw first:
 | 石畳 Paving stones | 5 | 5 | 0 |
 | 環 Curled band | 8 | 8 | 0 |
 
-### 亀甲 (Tortoise shell): 11 of 58
+### 亀甲 (Tortoise shell): 12 of 59
 
+- [x] 中輪に割り亀甲 (chūwa ni wari kikkō) — Split tortoise shell in a medium ring · ours only, not in the list → `chuwa-ni-wari-kikko`
 - [x] 三つ割り組合せ亀甲 (mitsuwari kumiawase kikkō) — Three-way split joined tortoise shells · ours only, not in the list → `mitsuwari-kumiawase-kikko`
 - [x] 亀甲 (kikkō) — Tortoise shell · tier 1 → `kikko`
 - [x] 亀甲に花菱 (kikkō ni hanabishi) — Flower lozenge in tortoise shell · tier 2 → `kikko-ni-hanabishi`
