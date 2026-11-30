@@ -134,6 +134,7 @@ All notable changes to this project are written here. The format follows
 - **結び九曜 (`musubi-kuyo`).** Seven equal thin circle outlines, one on the middle and six round it, every circle passing through the middle. Measured from frame 10 of the 1892 crest book.
 - **熨斗の丸 (`noshi-no-maru`).** Five strips of noshi paper bent into nested loops, each folded over at the top, gathered at the foot by a tie. Measured from frame 26 of the 1892 crest book.
 - **束ね熨斗 (`tabane-noshi`).** Strips of noshi paper gathered at the middle by a striped tie and spread into a round, the outermost curling round open loops. Measured from frame 26 of the 1892 crest book.
+- **三つ組合せ山形 (`mitsu-kumiawase-yamagata`).** Three bent bands meet at the centre, each beside the next with a narrow white gap. Measured from frame 28 of the 1892 crest book.
 - **葉敷き菊 (Chrysanthemum on leaves).** Six narrow leaves rise inside a thin ring. A straight stalk supports twenty-four petals that cover the upper rim. Measured from frame 39 of the 1892 crest book.
 - **五つ松皮菱 (`itsutsu-matsukawa-bishi`).** Five stepped lozenges meet at the centre as a star, each side stepping in once, with a white seam and a white arrow cut from the centre to every inner corner. Measured from frame 43 of the 1892 crest book.
 

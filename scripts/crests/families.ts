@@ -212,6 +212,7 @@ const FAMILY_OF: Record<string, string> = {
   "itsutsu-yamagata": "yamagata",
   "itsutsu-yamagata-guruma": "yamagata",
   "mitsu-chigai-yamagata": "yamagata",
+  "mitsu-kumiawase-yamagata": "yamagata",
   "hana-yamagata": "yamagata",
   "chigai-mitsu-yamagata": "yamagata",
   "yotsu-yamagata": "yamagata",
