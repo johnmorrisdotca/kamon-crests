@@ -1,4 +1,5 @@
 import { SHINSEN_MONCHO } from "./books.ts";
+import { mukaiZuruBuild } from "./drawn/mukai-zuru.ts";
 import { tobiZuruBuild } from "./drawn/tobi-zuru.ts";
 import { defineCrest } from "./util.ts";
 
@@ -25,4 +26,29 @@ export const tobiZuru = defineCrest({
   },
   placementBuild: { module: new URL("./drawn/tobi-zuru.ts", import.meta.url), export: "tobiZuruBuild" },
   build: tobiZuruBuild,
+});
+
+export const mukaiZuru = defineCrest({
+  id: "mukai-zuru",
+  name: { en: "Facing cranes", ja: "向かい鶴" },
+  reading: "むかいづる",
+  romaji: "mukaizuru",
+  frame: "none",
+  motifs: [{ motif: "crane", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["向ひ鶴"],
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 22,
+    place: { en: "right page, first row, second column from the right, 向ひ鶴", ja: "右頁、一段目、右から二列目「向ひ鶴」" },
+    read: "2026-11-29",
+    measured: true,
+  },
+  measured: "The round wing, breast rows and lower crossing follow the labelled 22 R1 C2 cell. The necks keep the same cell's crown and shoulder stations. Their long bills meet at the sprig, and printed feather lines are reserved as paper.",
+  construction: {
+    en: "Open white feather lines in a round field of ink. Set two long crane bills at the sprig, and cross the tails below.",
+    ja: "丸い黒地に羽の白い筋を入れます。長いくちばしで中央の枝をくわえ、下で尾を交差させます。",
+  },
+  placementBuild: { module: new URL("./drawn/mukai-zuru.ts", import.meta.url), export: "mukaiZuruBuild" },
+  build: mukaiZuruBuild,
 });

@@ -4739,6 +4739,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 292 guides, 19 shapes, 398 steps.
 
+## Facing cranes · 向かい鶴 (`mukai-zuru`)
+
+Open white feather lines in a round field of ink. Set two long crane bills at the sprig, and cross the tails below.
+
+丸い黒地に羽の白い筋を入れます。長いくちばしで中央の枝をくわえ、下で尾を交差させます。
+
+Measured: The round wing, breast rows and lower crossing follow the labelled 22 R1 C2 cell. The necks keep the same cell's crown and shoulder stations. Their long bills meet at the sprig, and printed feather lines are reserved as paper.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, right page, first row, second column from the right, 向ひ鶴 (右頁、一段目、右から二列目「向ひ鶴」); public domain (保護期間満了); read 2026-11-29.
+
+536 guides, 6 shapes, 702 steps.
+
 ## Three-scale crane · 三つ鱗鶴 (`mitsu-uroko-zuru`)
 
 Set three pointed crane wings in a triangle. Each has one curved neck and a small head facing left below the wing's base, with a fine stroke inside the point.
