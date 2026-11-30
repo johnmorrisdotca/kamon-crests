@@ -1780,7 +1780,10 @@
       ]
     },
     "16-L-2-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "itsutsu-kanawa-naka"
+      ]
     },
     "16-L-2-3": {
       "status": "drawn",
@@ -6359,8 +6362,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 817,
-      "missing": 395,
+      "drawn": 818,
+      "missing": 394,
       "held": 84
     },
     "frames": {
@@ -6432,8 +6435,8 @@
       },
       "16": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 6,
+        "drawn": 25,
+        "missing": 5,
         "held": 2
       },
       "17": {
@@ -6746,8 +6749,8 @@
       },
       "16L": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 4,
+        "drawn": 12,
+        "missing": 3,
         "held": 1
       },
       "17R": {

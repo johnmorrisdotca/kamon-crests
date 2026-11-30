@@ -982,6 +982,7 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 糸輪に重ね釘抜き (`itowa-ni-kasane-kuginuki`) was measured from frame 26 of the 1892 crest book (left page, fourth row, first column from the right).
 中三つ枡 (`chuwa-ni-mitsu-masu`) was measured from frame 31 of the 1892 crest book (left page, fourth row, second column from the right).
 イの字菱 (`i-no-ji-bishi`) was measured from frame 6 of the 1892 crest book (left page, second row, second column from the right).
+中入り五つ金輪 (`itsutsu-kanawa-naka`) was measured from frame 16 of the 1892 crest book (left page, second row, second column from the right).
 
 ## Not copyright: two notes on the crests themselves
 

@@ -10495,6 +10495,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 8 guides, 5 shapes, 18 steps.
 
+## Five linked rings, one in the middle · 中入り五つ金輪 (`itsutsu-kanawa-naka`)
+
+Strike a circle about the middle for the four centres, and the upright and level lines through the middle. Five equal rings, one about the middle and four on the circle above, right, below and left, each of the four passing over the middle of the crest. Every two rings cross twice and are linked: one lies over at one crossing and under at the other, with a narrow white gap on both sides of the upper band. The top ring is over the middle ring on its right, over the ring to its right at the crossing nearer the middle, over the ring below on its left and over the ring to its left at the outer crossing; the other three turn this a quarter at a time.
+
+中心のまわりに、四つの輪の中心を置く円を描き、中心を通る縦と横の線を引きます。同じ大きさの輪を五つ、一つは中心に、四つはその円の上・右・下・左に置きます。四つの輪はどれも中心を通ります。どの二つの輪も二か所で交わり、片方で上、もう片方で下を通ってつながります。上を通る帯の両側に細い白いすき間を残します。上の輪は、中の輪の上を右側で、右の輪の上を中心に近い交わりで、下の輪の上を左側で、左の輪の上を外の交わりで通ります。ほかの三つの輪は、これを四分の一ずつ回したものです。
+
+Measured: Measured from the book's cell, in its pixels. Five rings of the same size, printed in outline: the middles of each ring's two lines about 82.6 and 69.6 from its centre, the lines about 4.5 thick, so the band is about 17 from its outer edge to its inner. The four outer centres stand 67.5 above, 69 right, 69 left and 61.5 below the middle ring's centre (the lower ring is drawn smaller and higher in the print); the drawing takes 68.5 for all four. The over-and-under was read at each of the twenty crossings from which ring's lines run on through it; sixteen agree with the one rule drawn, turned a quarter at a time; at two crossings the print shows the right ring wholly over the middle one and the middle one wholly over the lower one. The drawing takes the centres 43 from the middle on the 96 of the layout circle, the rings 52.5 to their outer edge and 41.5 to their inner, and a gap of 1.2.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, second row, second column counted from the right: 五ッかなワ (one ring in the middle and four round it; measured, and drawn with compass and ruler) (左頁、二段目、右から二列目「五ッかなワ」（中の輪一つとまわりの四つ。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+18 guides, 5 shapes, 34 steps.
+
 ## Flower ring · 花輪違い (`hana-wachigai`)
 
 Four compass lenses fill the circle and leave a curved diamond between them. A four-petalled flower sits in the opening, with a short white stamen in each petal and a small round heart.
