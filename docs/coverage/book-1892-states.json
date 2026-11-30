@@ -685,7 +685,10 @@
       "status": "missing"
     },
     "9-L-4-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "nagato-mitsu-boshi-ichi-no-ji"
+      ]
     },
     "9-L-4-4": {
       "status": "missing"
@@ -6329,8 +6332,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 807,
-      "missing": 404,
+      "drawn": 808,
+      "missing": 403,
       "held": 85
     },
     "frames": {
@@ -6360,8 +6363,8 @@
       },
       "9": {
         "cells": 32,
-        "drawn": 15,
-        "missing": 12,
+        "drawn": 16,
+        "missing": 11,
         "held": 5
       },
       "10": {
@@ -6632,8 +6635,8 @@
       },
       "9L": {
         "cells": 16,
-        "drawn": 4,
-        "missing": 9,
+        "drawn": 5,
+        "missing": 8,
         "held": 3
       },
       "10R": {

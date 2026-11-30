@@ -5101,6 +5101,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 7 guides, 4 shapes, 18 steps.
 
+## Nagato three stars and a brushed one · 長門三つ星一の字 (`nagato-mitsu-boshi-ichi-no-ji`)
+
+Set three equal discs on an equilateral triangle, one above two, about 6 of white between them. Over them put a bar with a shallow sagging top, a rising bottom edge and rounded ends, wider than the discs and clear of the top disc.
+
+同じ大きさの円を、正三角形の頂点に、上に一つ、下に二つ置きます。円と円の間は約6の白を空けます。その上に、上の辺が浅くたわみ、下の辺が中ほどで上がり、両端が丸い棒を、円の幅より長く、上の円からは離して置きます。
+
+Measured: Measured from the book's cell in its pixels, at the middle of the printed lines. Three circles 91.8 across (outer edge 96.6) stand with their centres 98 to 103 apart (mean 100.7), one above two; the print's upper circle sits a little left of the middle of the lower two. Above them a brushed 一 is 223 long and 63 high at its ends, 36 in the middle where its top edge sags 10 and its bottom edge rises 7; its left end is round and its right end slants. The drawing makes the three circles equal on an equilateral triangle, sets the bar over their middle with both ends alike, and puts the crest's centre on the smallest circle that holds it, 0.653 of the print's size.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, left page, row 4, third column from the right: 長門三ッ星一の字 (measured, and drawn with compass and ruler) (左頁、四段目、右から三列目「長門三ッ星一の字」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+7 guides, 4 shapes, 21 steps.
+
 ## Four stars with swords · 剣四つ星 (`ken-yotsu-boshi`)
 
 Strike a hub, and four equal discs round it at the top, bottom, left and right. In each corner between them rule a blade that starts at the hub's edge, widens along two arcs bowed in towards its middle line, and ends in a point on the layout circle. Turn the first disc and the first blade a quarter of the way round three times.
