@@ -1,6 +1,6 @@
 # The catalogue
 
-907 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. Written by `pnpm data`; do not edit it by hand.
+910 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -53,7 +53,7 @@
 | 749 | `kaede-ori-eda` | 楓折り枝 | Snapped branch of maple | kaede | count | none | maple ×1 | 4616 |
 | 781 | `mitsu-momiji` | 三つ紅葉 | Three maple leaves | kaede | count | none | maple ×3 | 3497 |
 | 742 | `kaede-eda-maru` | 楓枝丸 | Maple bough in a thin ring | kaede | count | ring-thin | maple ×4 | 6038 |
-| 908 | `chigai-momiji` | 違い紅葉 | Crossed maple leaves | kaede | arrangement | none | maple ×2 | 2637 |
+| 911 | `chigai-momiji` | 違い紅葉 | Crossed maple leaves | kaede | arrangement | none | maple ×2 | 2637 |
 | 387 | `tatsutagawa` | 立田川 | Tatsuta River maple | kaede | combination | none | maple ×1, stream ×1 | 2695 |
 | 891 | `mukai-kakitsubata-bishi` | 向かい杜若菱 | Facing iris lozenge | kakitsubata | base | none | rock-iris ×2, diamond ×1 | 4684 |
 | 892 | `hitotsu-kakitsubata` | 一つ杜若 | Single iris | kakitsubata | arrangement | none | rock-iris ×1 | 4104 |
@@ -269,6 +269,7 @@
 | 179 | `maru-ni-narabi-hiiragi` | 丸に並び柊 | Two holly leaves side by side in a circle | hiiragi | base | ring-medium | holly ×2 | 4185 |
 | 180 | `daki-hiiragi` | 抱き柊 | Embracing holly leaves | hiiragi | arrangement | none | holly ×2 | 4146 |
 | 181 | `maru-ni-daki-hiiragi` | 丸に抱き柊 | Embracing holly leaves in a circle | hiiragi | frame | ring-medium | holly ×2 | 4158 |
+| 909 | `mitsu-ken-hiiragi` | 三つ剣柊 | Three holly leaves with swords | hiiragi | combination | none | holly ×3, sword ×3 | 5387 |
 | 424 | `itsutsu-hyotan` | 五つ瓢箪 | Five gourds | hyotan | base | none | bottle-gourd ×5 | 1518 |
 | 426 | `mitsu-chigai-hyotan` | 三つ違い瓢箪 | Three angled gourds | hyotan | count | none | bottle-gourd ×3 | 929 |
 | 866 | `mutsu-hyotan` | 六つ瓢箪 | Six gourds | hyotan | count | none | bottle-gourd ×6 | 1141 |
@@ -696,7 +697,7 @@
 | 672 | `maru-ni-mitsu-rinpo-kuzushi` | 丸に三つ輪宝崩し | Three altered wheel blades in a circle | rinpo | arrangement | ring-medium | dharma-wheel ×3 | 1080 |
 | 251 | `iori` | 庵 | Hermitage | iori | base | none | hermitage ×1 | 195 |
 | 67 | `igeta` | 井桁 | Well frame | igeta | base | none | well-frame ×1 | 429 |
-| 908 | `musubi-igeta` | 結び井桁 | Knotted well frame | igeta | form | none | well-frame ×1 | 1711 |
+| 910 | `musubi-igeta` | 結び井桁 | Knotted well frame | igeta | form | none | well-frame ×1 | 1711 |
 | 684 | `ori-igeta` | 折り井桁 | Folded well frame | igeta | form | none | well-frame ×1 | 854 |
 | 711 | `mitsu-igeta` | 三つ井桁 | Three well frames | igeta | count | none | well-frame ×3 | 1346 |
 | 68 | `maru-ni-igeta` | 丸に井桁 | Well frame in a circle | igeta | frame | ring-medium | well-frame ×1 | 561 |
