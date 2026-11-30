@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **六角竹笹折り蔓 (`rokkaku-take-sasa-ori-tsuru`).** Six faces of a folded cane surround a raised inner fold. Measured from frame 37 of the 1892 crest book.
+
 ## [0.37.0] - 2026-11-30
 
 ### Changed

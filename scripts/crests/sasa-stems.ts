@@ -2,6 +2,7 @@ import { yonezuZasaBuild } from "./drawn/yonezu-zasa.ts";
 import { kameiZasaBuild } from "./drawn/kamei-zasa.ts";
 import { yukimochiNeZasaBuild } from "./drawn/sasa-snow-roots.ts";
 import { sanmaiKumaZasaBuild } from "./drawn/sasa-stems.ts";
+import { rokkakuTakeSasaOriTsuruBuild } from "./drawn/rokkaku-take-sasa-ori-tsuru.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 import { yukimochiKumaZasaBuild } from "./drawn/sasa-snow.ts";
@@ -100,4 +101,22 @@ export const yonezuZasa = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "right page, fourth row, second column from the right: 米津ささ", ja: "右頁、四段目、右から二列目「米津ささ」" }, read: "2026-11-28", measured: true },
   placementBuild: { module: new URL("./drawn/yonezu-zasa.ts", import.meta.url), export: "yonezuZasaBuild" },
   build: yonezuZasaBuild,
+});
+
+export const rokkakuTakeSasaOriTsuru = defineCrest({
+  id: "rokkaku-take-sasa-ori-tsuru",
+  name: { en: "Folded bamboo in a hexagon", ja: "六角竹笹折り蔓" },
+  reading: "ろっかくたけささおりつる",
+  romaji: "rokkaku take sasa ori tsuru",
+  frame: "none",
+  motifs: [{ motif: "bamboo-grass", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["六角竹ささ折つる"],
+  construction: {
+    en: "Rule two equal upright cane faces and meet them with two folds above and two below. Curl the right foot under and set a short folded coil in front of the lower faces.",
+    ja: "幅の等しい竹の面を左右に立て、上下に二つずつ折れた面を合わせます。右下の端を丸め、下の面の手前に短い折り蔓を置きます。",
+  },
+  measured: "Frame 37 L1 C3 supplies the six outer faces, narrow open joints and raised three-part inner fold. The paired uprights use equal sections.",
+  source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "left page, first row, third column from the right: 六角竹ささ折つる", ja: "左頁、一段目、右から三列目「六角竹ささ折つる」" }, read: "2026-11-29", measured: true },
+  build: rokkakuTakeSasaOriTsuruBuild,
 });

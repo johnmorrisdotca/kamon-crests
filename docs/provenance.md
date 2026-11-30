@@ -2103,6 +2103,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 6 guides, 6 shapes, 16 steps.
 
+## Folded bamboo in a hexagon · 六角竹笹折り蔓 (`rokkaku-take-sasa-ori-tsuru`)
+
+Rule two equal upright cane faces and meet them with two folds above and two below. Curl the right foot under and set a short folded coil in front of the lower faces.
+
+幅の等しい竹の面を左右に立て、上下に二つずつ折れた面を合わせます。右下の端を丸め、下の面の手前に短い折り蔓を置きます。
+
+Measured: Frame 37 L1 C3 supplies the six outer faces, narrow open joints and raised three-part inner fold. The paired uprights use equal sections.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, left page, first row, third column from the right: 六角竹ささ折つる (左頁、一段目、右から三列目「六角竹ささ折つる」); public domain (保護期間満了); read 2026-11-29.
+
+261 guides, 2 shapes, 276 steps.
+
 ## Three bear bamboo-grass leaves · 三枚熊笹 (`sanmai-kuma-zasa`)
 
 Three broad pointed blades fan down from a single joint, above two shorter shoulder blades and below three projecting prongs.
