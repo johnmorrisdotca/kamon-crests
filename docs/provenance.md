@@ -427,6 +427,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 97 guides, 3 shapes, 124 steps.
 
+## Side-view plum blossom · 横見梅 (`yokomi-ume`)
+
+Two rounded rear petals carry a fan of nine white stamens. Three nearer petals overlap them. A pointed calyx rests against the front petal and its stalk curves down to the right.
+
+後ろの丸い花びら二枚に、白い雄しべ九本を扇形に置きます。その手前に花びら三枚を重ねます。尖ったがくが正面の花びらに重なり、茎は右下へ曲がります。
+
+Measured: Frame 25 L1 C1 shows a fan of nine stamens above three near petals. The outer petals reach nearly 90 units from the centre on both sides. The front petal is 78 units wide and 58 high. The rear lobes and near side petals are balanced by reflection. The stalk, deliberately inclined to the right in the print, retains that turn.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, left page, first row, first column from the right: 横見むめ (左頁、一段目、右から一列目「横見むめ」); public domain (保護期間満了); read 2026-11-29.
+
+55 guides, 5 shapes, 80 steps.
+
 ## Kaga plum bowl · 加賀梅鉢 (`kaga-umebachi`)
 
 Five equal discs on a circle round the centre, and in the middle a disc with ten short blocks round it that widen outwards, the five that point between the petals the longer.

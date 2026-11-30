@@ -1,3 +1,4 @@
+import { yokomiUmeBuild } from "./drawn/yokomi-ume.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { yaeUmeBuild, utenaPlumBuild, nozokiPlumBuild, nejiPlumBuild, yaeMukoUmeBuild, mitsumoriUmeBuild, mitsuYoseUraUmeBuild, kageNejiUmeBuild, chuKageEbiraUmeBuild } from "./drawn/ume.ts";
 import { defineCrest } from "./util.ts";
@@ -174,4 +175,22 @@ export const chuKageEbiraUme = defineCrest({
   build(c) {
     chuKageEbiraUmeBuild(c);
   },
+});
+
+export const yokomiUme = defineCrest({
+  id: "yokomi-ume",
+  name: { en: "Side-view plum blossom", ja: "横見梅" },
+  reading: "よこみうめ",
+  romaji: "yokomi ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "rows" }],
+  families: [],
+  aliases: ["横見むめ"],
+  construction: {
+    en: "Two rounded rear petals carry a fan of nine white stamens. Three nearer petals overlap them. A pointed calyx rests against the front petal and its stalk curves down to the right.",
+    ja: "後ろの丸い花びら二枚に、白い雄しべ九本を扇形に置きます。その手前に花びら三枚を重ねます。尖ったがくが正面の花びらに重なり、茎は右下へ曲がります。",
+  },
+  measured: "Frame 25 L1 C1 shows a fan of nine stamens above three near petals. The outer petals reach nearly 90 units from the centre on both sides. The front petal is 78 units wide and 58 high. The rear lobes and near side petals are balanced by reflection. The stalk, deliberately inclined to the right in the print, retains that turn.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "left page, first row, first column from the right: 横見むめ", ja: "左頁、一段目、右から一列目「横見むめ」" }, read: "2026-11-29", measured: true },
+  build: yokomiUmeBuild,
 });
