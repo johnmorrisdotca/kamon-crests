@@ -5217,7 +5217,10 @@
       ]
     },
     "38-L-2-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "taiko-kiri"
+      ]
     },
     "38-L-3-1": {
       "status": "drawn",
@@ -6383,8 +6386,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 825,
-      "missing": 387,
+      "drawn": 826,
+      "missing": 386,
       "held": 84
     },
     "frames": {
@@ -6588,8 +6591,8 @@
       },
       "38": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 7,
+        "drawn": 23,
+        "missing": 6,
         "held": 3
       },
       "39": {
@@ -7034,8 +7037,8 @@
       },
       "38L": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 3,
+        "drawn": 12,
+        "missing": 2,
         "held": 2
       },
       "39R": {

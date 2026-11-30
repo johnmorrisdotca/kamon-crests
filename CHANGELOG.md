@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **太閤桐 (`taiko-kiri`).** Three rounded paulownia leaves, each with a white line round its veined blade, under three spikes of oval buds on stems, seven in the middle and five each side. Measured from frame 38 of the 1892 crest book.
+
 ## [0.37.0] - 2026-11-30
 
 ### Changed
