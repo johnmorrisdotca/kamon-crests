@@ -984,6 +984,7 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 イの字菱 (`i-no-ji-bishi`) was measured from frame 6 of the 1892 crest book (left page, second row, second column from the right).
 糸輪に紗綾形稲妻 (`itowa-ni-sayagata-inazuma`) was measured from frame 6 of the 1892 crest book (left page, fourth row, fourth column from the right).
 三つ剣柊 (`mitsu-ken-hiiragi`) was measured from frame 44 of the 1892 crest book (right page, second row, second column from the right: 三ッけんひいらぎ).
+結び井桁 (`musubi-igeta`) was measured from frame 6 of the 1892 crest book (right page, second row, third column from the right).
 
 ## Not copyright: two notes on the crests themselves
 

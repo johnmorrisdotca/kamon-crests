@@ -8145,6 +8145,18 @@ Four bars laid as a square stood on its corner, like the character 井 turned an
 
 13 guides, 4 shapes, 24 steps.
 
+## Knotted well frame · 結び井桁 (`musubi-igeta`)
+
+Rule the four sides of a square on its corners and run each on past its corners. Past each corner the two sides bend outward through a small circle, open a little and close round a half circle, so the cord makes four equal teardrop loops. At each corner the side that rises to the right passes over, with a narrow white gap on both sides of it.
+
+隅立ての四角の四辺を引き、それぞれを角の先までのばします。角の先で二本の辺は小さな円に沿って外へ曲がり、少し開きながら進み、半円で閉じて、同じしずく形の輪を四つ作ります。どの角でも、右上がりの辺が上を通り、その両側に細い白いすき間を残します。
+
+Measured: Measured from the book's cell, in its pixels. One cord printed in outline, its two lines about 11 to 14 apart between their middles, so the cord is about 15 to 18 across. In the middle the cord makes the four sides of a square on its corners: each side's middle line is about 22 from the centre. Past each corner the two sides run on into a loop: the loops' outer edges are about 57 to 62 across and reach 124 to 155 from the centre, the two side loops longer than the upper and lower. At each corner the side that rises to the right lies over the other. Taking the classic knot, the drawing makes the four loops the same, at the mean reach: on the 96 of the layout circle the cord is 10 across and its sides 15 from the centre; past each corner it bends through a circle of 20 to open at 10 degrees either side of the loop's axis, and closes round a half circle of 15.5 whose outer edge is 95 out; the gap at the crossings is 1.2.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 6, right page, second row, third column from the right: むすびいげた (measured, and drawn with compass and ruler) (右頁、二段目、右から三列目「むすびいげた」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+67 guides, 1 shapes, 78 steps.
+
 ## Folded well frame · 折り井桁 (`ori-igeta`)
 
 Cross two pairs of sloping bands. Let the bands alternate over and under around the central lozenge. Place a short folded return beside each outer run.

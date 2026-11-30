@@ -695,6 +695,7 @@
 | 672 | `maru-ni-mitsu-rinpo-kuzushi` | 丸に三つ輪宝崩し | Three altered wheel blades in a circle | rinpo | arrangement | ring-medium | dharma-wheel ×3 | 1080 |
 | 251 | `iori` | 庵 | Hermitage | iori | base | none | hermitage ×1 | 195 |
 | 67 | `igeta` | 井桁 | Well frame | igeta | base | none | well-frame ×1 | 429 |
+| 908 | `musubi-igeta` | 結び井桁 | Knotted well frame | igeta | form | none | well-frame ×1 | 1711 |
 | 684 | `ori-igeta` | 折り井桁 | Folded well frame | igeta | form | none | well-frame ×1 | 854 |
 | 711 | `mitsu-igeta` | 三つ井桁 | Three well frames | igeta | count | none | well-frame ×3 | 1346 |
 | 68 | `maru-ni-igeta` | 丸に井桁 | Well frame in a circle | igeta | frame | ring-medium | well-frame ×1 | 561 |

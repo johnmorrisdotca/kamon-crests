@@ -20,6 +20,7 @@ All notable changes to this project are written here. The format follows
 - **イの字菱 (`i-no-ji-bishi`).** A wide lozenge cut by white lines into four folded arms that turn half a turn about its middle. Measured from frame 6 of the 1892 crest book.
 - **糸輪に紗綾形稲妻 (`itowa-ni-sayagata-inazuma`).** A sayagata fret in a thread ring: a lozenge parted by white lines into four hooked pieces that turn about the middle. Measured from frame 6 of the 1892 crest book.
 - **三つ剣柊 (`mitsu-ken-hiiragi`).** Three holly leaves stand round a disc with a sword pointing out between each two, each leaf with three spines a side, a white midrib and forked white veins, its last spine over the sword beside it. Measured from frame 44 of the 1892 crest book.
+- **結び井桁 (`musubi-igeta`).** One cord tied into four equal teardrop loops round a square on its corners, over and under at the corners. Measured from frame 6 of the 1892 crest book.
 
 ## [0.37.0] - 2026-11-30
 

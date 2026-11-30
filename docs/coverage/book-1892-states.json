@@ -97,7 +97,10 @@
       ]
     },
     "6-R-2-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "musubi-igeta"
+      ]
     },
     "6-R-2-4": {
       "status": "drawn",
@@ -6623,8 +6626,8 @@
       },
       "6R": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 3,
+        "drawn": 14,
+        "missing": 2,
         "held": 0
       },
       "6L": {
