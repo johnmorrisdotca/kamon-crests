@@ -88,3 +88,15 @@ export const mitsuMasuOwariTsutaBuild = (c: Builder): void => {
   }
   owariBuild(c, "ivy", 32.8, [0, -6]);
 };
+
+/** Three measuring boxes stood on their corners, the corners meeting at the middle and the boxes a third of a turn apart, in a ring. */
+export const chuwaNiMitsuMasuBuild = (c: Builder): void => {
+  c.precision(3);
+  c.ring("ring-thin", R, 10.4);
+  const [outer, inner, brace] = [40, 25, 3];
+  const box = (half: number): V[] => [[0, 40 - half], [half, 40], [0, 40 + half], [-half, 40]];
+  const edges = [...polygon(box(outer)), ...polygon(box(inner)), seg([-outer, 40 - brace / 2], [outer, 40 - brace / 2]), seg([-outer, 40 + brace / 2], [outer, 40 + brace / 2])];
+  const inked = (p: V): boolean => inside(polygon(box(outer)), p) && (!inside(polygon(box(inner)), p) || Math.abs(p[1] - 40) <= brace / 2);
+  const loops = carveWhere(edges, inked);
+  for (const turn of [0, 120, 240]) c.fill("measuring-box", toPath(loops, { k: 1, turn }));
+};

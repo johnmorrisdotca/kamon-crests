@@ -2421,6 +2421,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chuwa-ni-masu` name | 中輪に枡 (ちゅうわにます) | Measuring box in a medium ring |
 | `chuwa-ni-masu` construction | 上の横木の下に正方形の枡と隅の斜めの帯を置き、全体を中輪で囲みます。全体を中輪で囲みます。 | Set a square measuring box and its corner brace below the upper crosspiece, then enclose them in a ring. |
 | `chuwa-ni-masu` source, place | 左頁、一段目、右から三列目「中ワニ升」 | left page, first row, third column from the right: 中ワニ升 |
+| `chuwa-ni-mitsu-masu` name | 中三つ枡 (ちゅうみつます) | Three measuring boxes in a ring |
+| `chuwa-ni-mitsu-masu` construction | 細い輪を打ち、中心から三方向、三分の一回転ごとに向きを取ります。枡の角を中心に合わせ、向かい合う角をその向きに立てて置きます。枡は、四角い穴のまわりの帯で、穴には、横の角から横の角へ細い棒を渡します。同じ枡を三分の一回転ずつ二度回して置きます。 | Strike a thin ring and mark three points on its inside a third of a turn apart. Stand a square box on its corner with that corner at the middle and the opposite corner toward each point, its wall a band round a smaller square opening, with a narrow bar across the opening from side corner to side corner. Turn it a third of the way round twice. |
+| `chuwa-ni-mitsu-masu` source, place | 左頁、四段目、右から二列目「中三ッ升」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, second column from the right: 中三ッ升 (measured, and drawn with compass and ruler) |
 | `chuwa-ni-hitotsu-kasane-masu` name | 中輪に一つ重ね枡 (ちゅうわにひとつかさねます) | One nested measuring box in a medium ring |
 | `chuwa-ni-hitotsu-kasane-masu` construction | 辺を上下左右に向けた正方形の枡の縁を重ね、中輪に収めます。 | Nested square rims sit upright within the medium ring. |
 | `chuwa-ni-hitotsu-kasane-masu` source, place | 左頁、三段目、右から二列目「中ワニ一ッかさね升」 | left page, third row, second column from the right: 中ワニ一ッかさね升 |
