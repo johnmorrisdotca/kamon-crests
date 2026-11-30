@@ -67,12 +67,13 @@ export const mitsumoriKikkoNiHanabishi = defineCrest({
   families: [fam("Azai", "浅井", "あざい")],
   aliases: ["three hexagons with flower lozenges", "Azai crest"],
   construction: {
-    en: "Three tortoise-shell hexagons, one corner up, one above two, each a narrow white line from the next, each with a thick band, a narrow white line, a thin line and a flower lozenge: the top one first, then the lower right and the lower left.",
-    ja: "角を上にした亀甲を三つ、品の字に並べます。隣どうしは細い白線一本分だけ離します。どの亀甲も、太い帯、細い白線、細い線の順に重ね、その内側に花菱を収めます。上、右下、左下の順に作図します。",
+    en: "Three tortoise-shell hexagons, one corner up, one above two, each a narrow white line from the next, each with a thick band, a narrow white line, a thin line and a rounded four-petal flower: the top one first, then the lower right and the lower left.",
+    ja: "角を上にした亀甲を三つ、品の字に並べます。隣どうしは細い白線一本分だけ離します。どの亀甲も、太い帯、細い白線、細い線の順に重ね、その内側に丸みのある四枚の花びらの花菱を収めます。上、右下、左下の順に作図します。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, first row, second column counted from the right: 三ッきっこう (three hexagons, one above two, with a flower in each; measured, and drawn with compass and ruler)", ja: "右頁、一段目、右から二列目「三ッきっこう」（品の字に並んだ三つの亀甲に、それぞれ花が入った形。寸法を測り、コンパスと定規で描いたもの）" }, read: READ_AT, measured: true },
+  measured: "The 三ッきっこう of the 1892 crest book at 41 R1 C2 supplies the shell bands and flowers. With each shell at outer radius 47, the broad band ends at radius 31 and the light band stands between 26 and 23.5. The four rounded petals reach 20 sideways and 17 above and below each flower’s centre. These are the proportions of the flower in this cell, with a narrow paper gap inside the thin band. The three shell centres keep their established triangle.",
+  source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, first row, second column counted from the right: 三ッきっこう (three hexagons, one above two, with a flower in each; measured, and drawn with compass and ruler)", ja: "右頁、一段目、右から二列目「三ッきっこう」（品の字に並んだ三つの亀甲に、それぞれ花が入った形。寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   build(c) {
-    for (const at of [[100, 51], [142, 124], [58, 124]] as Pt[]) kikkoHanabishi(c, at, [47, 33, 30, 28], 22);
+    for (const at of [[100, 51], [142, 124], [58, 124]] as Pt[]) kikkoHanabishi(c, at, [47, 31, 26, 23.5], 20, SHELL_FLOWER);
   },
 });
 

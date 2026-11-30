@@ -21,6 +21,7 @@ All notable changes to this project are written here. The format follows
 
 ### Changed
 
+- **三つ盛り亀甲に花菱 (`mitsumori-kikko-ni-hanabishi`).** Redrawn with the inset band weights and rounded flowers measured from its own three-shell cell in frame 41 of the 1892 crest book.
 - **亀甲に花菱 (`kikko-ni-hanabishi`).** Redrawn with the shell bands and rounded four-petal flower measured from its own cell in frame 41 of the 1892 crest book.
 
 ## [0.37.0] - 2026-11-30
