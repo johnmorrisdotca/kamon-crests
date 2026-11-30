@@ -335,6 +335,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 78 guides, 2 shapes, 93 steps.
 
+## Stylised front-facing plum blossom · 向こう梅崩し (`muko-ume-kuzushi`)
+
+Five pointed petals stand at equal angles. Each petal has an open face. A round centre lies over their roots, with thirty-two straight rays about a small round eye.
+
+尖った花びらを等間隔に五枚並べ、その内側を白く抜きます。花びらの根元に丸い中心を重ね、小さな丸い目から三十二本の直線を放射状に伸ばします。
+
+Measured: Frame 25 R3 C1 gives a petal reach of 96 and a circular face radius of 49.4 on the 200-unit page. The petals repeat at five equal turns. Thirty-two rays cross each of the four clear measuring circles in the print. The ray ends reach 40 from the middle.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, third row, first column from the right: むかふ梅くづし (右頁、三段目、右から一列目「むかふ梅くづし」); public domain (保護期間満了); read 2026-11-29.
+
+89 guides, 3 shapes, 103 steps.
+
 ## Calyx plum bowl · うてな梅鉢 (`utena-umebachi`)
 
 Five separate oval petals lie around the star of the calyx. Four tangent arcs make each oval, with a shorter oval in the lower pair. A short curved stalk leaves the calyx below.

@@ -1,7 +1,8 @@
 import { yokomiUmeBuild } from "./drawn/yokomi-ume.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
-import { yaeUmeBuild, utenaPlumBuild, nozokiPlumBuild, nejiPlumBuild, yaeMukoUmeBuild, mitsumoriUmeBuild, mitsuYoseUraUmeBuild, kageNejiUmeBuild, chuKageEbiraUmeBuild } from "./drawn/ume.ts";
+import { chuKageEbiraUmeBuild, kageNejiUmeBuild, mitsumoriUmeBuild, mitsuYoseUraUmeBuild, nejiPlumBuild, nozokiPlumBuild, utenaPlumBuild, yaeMukoUmeBuild, yaeUmeBuild } from "./drawn/ume.ts";
 import { defineCrest } from "./util.ts";
+import { mukoUmeKuzushiBuild } from "./drawn/muko-ume-kuzushi.ts";
 
 export const yaeUme = defineCrest({
   id: "yae-ume",
@@ -193,4 +194,22 @@ export const yokomiUme = defineCrest({
   measured: "Frame 25 L1 C1 shows a fan of nine stamens above three near petals. The outer petals reach nearly 90 units from the centre on both sides. The front petal is 78 units wide and 58 high. The rear lobes and near side petals are balanced by reflection. The stalk, deliberately inclined to the right in the print, retains that turn.",
   source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "left page, first row, first column from the right: 横見むめ", ja: "左頁、一段目、右から一列目「横見むめ」" }, read: "2026-11-29", measured: true },
   build: yokomiUmeBuild,
+});
+
+export const mukoUmeKuzushi = defineCrest({
+  id: "muko-ume-kuzushi",
+  name: { en: "Stylised front-facing plum blossom", ja: "向こう梅崩し" },
+  reading: "むこううめくずし",
+  romaji: "mukō ume kuzushi",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["むかふ梅くづし"],
+  construction: {
+    en: "Five pointed petals stand at equal angles. Each petal has an open face. A round centre lies over their roots, with thirty-two straight rays about a small round eye.",
+    ja: "尖った花びらを等間隔に五枚並べ、その内側を白く抜きます。花びらの根元に丸い中心を重ね、小さな丸い目から三十二本の直線を放射状に伸ばします。",
+  },
+  measured: "Frame 25 R3 C1 gives a petal reach of 96 and a circular face radius of 49.4 on the 200-unit page. The petals repeat at five equal turns. Thirty-two rays cross each of the four clear measuring circles in the print. The ray ends reach 40 from the middle.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, third row, first column from the right: むかふ梅くづし", ja: "右頁、三段目、右から一列目「むかふ梅くづし」" }, read: "2026-11-29", measured: true },
+  build: mukoUmeKuzushiBuild,
 });

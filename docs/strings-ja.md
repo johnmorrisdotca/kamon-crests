@@ -590,6 +590,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `muko-neji-ume` name | 向こう捻じ梅 (むこうねじうめ) | Twisted front-facing plum blossom |
 | `muko-neji-ume` construction | 小さな丸い中心のまわりに、五枚の丸い花びらを同じ向きにひねって並べます。曲がった白い線で花びらを分け、中心のまわりに、同じ向きに曲がる細いしべを二十本、等間隔に入れます。 | Five rounded petals turn about a small disc. Curved white lines part them, and twenty fine stamens curve in the same direction at even intervals around the disc. |
 | `muko-neji-ume` source, place | 右頁、四段目、右から三列目「むかふねぢ梅」 | right page, fourth row, third column from the right: むかふねぢ梅 |
+| `muko-ume-kuzushi` name | 向こう梅崩し (むこううめくずし) | Stylised front-facing plum blossom |
+| `muko-ume-kuzushi` construction | 尖った花びらを等間隔に五枚並べ、その内側を白く抜きます。花びらの根元に丸い中心を重ね、小さな丸い目から三十二本の直線を放射状に伸ばします。 | Five pointed petals stand at equal angles. Each petal has an open face. A round centre lies over their roots, with thirty-two straight rays about a small round eye. |
+| `muko-ume-kuzushi` source, place | 右頁、三段目、右から一列目「むかふ梅くづし」 | right page, third row, first column from the right: むかふ梅くづし |
 | `utena-umebachi` name | うてな梅鉢 (うてなうめばち) | Calyx plum bowl |
 | `utena-umebachi` construction | 星形のがくのまわりに、離れた楕円形の花びらを五枚並べます。花びらは接する四つの円弧で作図し、下の二枚を短くします。がくの下から短い曲がった柄を伸ばします。 | Five separate oval petals lie around the star of the calyx. Four tangent arcs make each oval, with a shorter oval in the lower pair. A short curved stalk leaves the calyx below. |
 | `utena-umebachi` source, place | 左頁、四段目、右から二列目「うてなむめばち」 | left page, fourth row, second column from the right: うてなむめばち |

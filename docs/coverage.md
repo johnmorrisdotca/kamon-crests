@@ -555,6 +555,7 @@ Families, the ones with the most still to draw first:
 - [x] 中陰箙梅 (chū kage ebira ume) — Quiver plum blossom in middle shadow · ours only, not in the list → `chu-kage-ebira-ume`
 - [x] 三つ盛り梅 (mitsumori ume) — Three clustered plum blossoms · ours only, not in the list → `mitsumori-ume`
 - [x] 三つ寄せ裏梅 (mitsu yose ura ume) — Three back-view plums drawn together · ours only, not in the list → `mitsu-yose-ura-ume`
+- [x] 向こう梅崩し (mukō ume kuzushi) — Stylised front-facing plum blossom · ours only, not in the list → `muko-ume-kuzushi`
 - [x] 木瓜に梅鉢 (mokkō ni umebachi) — Plum bowl in a lobed frame · ours only, not in the list → `mokko-ni-ume-bachi`
 - [x] 八重向こう梅 (yae mukō ume) — Double front-facing plum blossom · ours only, not in the list → `yae-muko-ume`
 - [x] 横見梅 (yokomi ume) — Side-view plum blossom · ours only, not in the list → `yokomi-ume`
