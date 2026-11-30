@@ -1,7 +1,7 @@
 import type { Builder } from "../../construct/builder.ts";
-import { arcTo, circleCircle, DEG, nearest, onCircle, onPage, shortArc, toPath, touch, vadd, vmul, vsub } from "../../construct/compass.ts";
+import { arcTo, carveWhere, circleCircle, DEG, nearest, onCircle, onPage, seg, shortArc, toPath, touch, vadd, vmul, vsub } from "../../construct/compass.ts";
 import type { Circle, Placing, Region, V } from "../../construct/compass.ts";
-import { R } from "../../construct/geo.ts";
+import { C0, CX, CY, R } from "../../construct/geo.ts";
 
 interface TomoeRimProfile {
   count: 2 | 3;
@@ -80,4 +80,30 @@ export function tomoeRimBuild(c: Builder, profile: TomoeRimProfile, mirror: bool
     }
     c.fill("tomoe", toPath([outline], placing));
   }
+}
+
+/**
+ * A ring, a thin lozenge in it with its corners on the level and upright lines through the middle, and the left three-comma
+ * tomoe inside the lozenge. `across` and `high` are the lozenge's half diagonals to the middle of its line.
+ */
+export function tomoeBishiBuild(c: Builder, ring: number, across: number, high: number, line: number, reach: number, turn: number): void {
+  c.precision(3);
+  c.ring("ring-thin", R, ring);
+  c.guideLine([CX - R, CY], [CX + R, CY]);
+  c.guideLine([CX, CY - R], [CX, CY + R]);
+  c.guideCircle(C0, across);
+  c.guideCircle(C0, high);
+  const side = Math.hypot(across, high);
+  const fromSide = ([x, y]: V): number => (Math.abs(x) * high + Math.abs(y) * across - across * high) / side;
+  const edges = [-1, 1].flatMap((d) => {
+    const [a, b] = [across + (d * line * side) / (2 * high), high + (d * line * side) / (2 * across)];
+
+    return [seg([-2 * a, -b], [a, 2 * b]), seg([2 * a, -b], [-a, 2 * b]), seg([-2 * a, b], [a, -2 * b]), seg([2 * a, b], [-a, -2 * b])];
+  });
+  c.fill("diamond", toPath(carveWhere(edges, (p) => Math.abs(fromSide(p)) <= line / 2), { k: 1 }));
+  // The commas turned `turn` degrees clockwise on the page: the profile's head and rim point turned together.
+  const head = ringedThreeTomoe.head;
+  const a = -turn * DEG;
+  const turned = { ...ringedThreeTomoe, rimAngle: ringedThreeTomoe.rimAngle + turn, head: { ...head, c: [head.c[0] * Math.cos(a) - head.c[1] * Math.sin(a), head.c[0] * Math.sin(a) + head.c[1] * Math.cos(a)] as V } };
+  tomoeRimBuild(c, turned, true, reach);
 }

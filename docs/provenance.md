@@ -9279,6 +9279,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 112 guides, 27 shapes, 174 steps.
 
+## Tomoe lozenge in a ring · 中巴菱 (`chu-tomoe-bishi`)
+
+Strike the ring. Inside it strike two circles about the middle; where they cut the level and upright lines are the lozenge's corners, wider than high. Rule its four sides through them as a thin line. Inside the lozenge lay the left three-comma tomoe on the circle that fits in it.
+
+輪を打ちます。その中に中心のまわりの円を二つ描き、横と縦の線と交わるところを、横に長い菱形の角にします。その角を通る四辺を細い線で引きます。菱形の中にちょうど入る円に、左三つ巴を置きます。
+
+Measured: Measured from the book's cell, in its pixels. The ring's outer edge is 148.9 from its middle and its inner line's middle 137.5, so the ring is 11.4 across (0.077 of the outer radius). A lozenge drawn in one thin line, about 4 across, stands in it with its corners on the level and upright lines through the middle: 130.5 out to the side corners and 98 up to the top and bottom ones (0.75 as high as wide), its side corners almost touching the ring. Inside it a left three-comma tomoe of the same hand as 丸に三ッともゑ beside it fills the circle that fits in the lozenge, about 74 out. On the 96 of the layout circle the drawing takes the ring 7.4 wide, the lozenge 84 and 63 to the middle of a line 2.4 wide, and the tomoe of 丸に左三つ巴 47 out, turned 40 degrees clockwise as printed.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, second row, fourth column from the right: 中巴びし (measured, and drawn with compass and ruler) (右頁、二段目、右から四列目「中巴びし」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+21 guides, 5 shapes, 38 steps.
+
 ## Flower lozenge · 花菱 (`hanabishi`)
 
 Four petals about a round middle, the two at the sides longer than the two above and below, so that the flower fills a lozenge. Two lines through the centre part the petals, each a white line 2 wide. A petal is three round lobes: the lobes' circles stand beyond a circle of 58 about the centre, on which two petals meet in a notch. A white stamen lies along each petal from the middle, the space where two circles of one width cross. The middle is a disc of 10 with a white dot, in a white ring. The petal that points up and the one that points right are built in full, and the other two where they stand.
