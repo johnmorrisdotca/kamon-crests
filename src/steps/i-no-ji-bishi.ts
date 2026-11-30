@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"A wide lozenge is cut by straight white lines into four folded arms, each with a spike at one corner of the lozenge. The arms turn half a turn about its middle, so the right half is the left half turned. Every line runs on a ruled line, and the horizontal and upright ones are level and upright.","ja":"横に広い菱形を、まっすぐな白い線で、四つの折れた腕に分けます。腕はどれも菱形の角の一つに先をとがらせます。右半分は左半分を半回転させた形です。線はすべて定規で引き、横の線は水平に、縦の線は垂直にします。"};
+const description: { en: string; ja: string } = {"en":"A wide lozenge is cut by straight white lines into four folded arms, each with a spike at one corner of the lozenge. The arms turn half a turn about its middle, so the right half is the left half turned. Every line runs on a ruled line, and the horizontal and upright ones are level and upright.","ja":"横に広い菱形を、まっすぐな白い線で、四つの折れた腕に分けます。腕はどれも、菱形の角の一つで先がとがります。右半分は左半分を半回転させた形です。線はすべて定規で引き、横の線は水平に、縦の線は垂直にします。"};
 
 export default construction;
 export { construction, description };

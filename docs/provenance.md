@@ -3131,7 +3131,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Three holly leaves stand on the white ring about a disc, a third of a turn apart, and a sword points out between each two. Six lines ruled through the centre part the leaves from the swords, each a white line. A leaf's edge, from its tip down, is the tip's round back, then three spines, each a small round bay, a hook along a large circle that climbs from the bay to the point, and a round back from the point down to the next bay. The last back runs into the line beside the sword, and that spine lies over the sword with a white line about it. The midrib is a white line up the leaf's axis, and three white veins leave it on each side, ruled through grid points, each as long as a circle about its start, with a fork ruled from each to a circle about where it leaves. A sword is the space between two of the lines through the centre, and its point is ruled from a circle of 97 on each line to a circle of 112 on its axis. The upright leaf is built first, its right half then its mirror, then the other two where they stand, clockwise; then the swords, clockwise from the upper right; then the disc.
 
-三枚の柊の葉が、丸のまわりの白い輪の上に、三分の一回転ずつ離して立ち、葉と葉の間から剣が一本ずつ外へ向く紋です。中心を通る六本の直線が、葉と剣を分ける白い線になります。葉の縁は、先から下へ、葉先の丸い背、そしてとげ三つです。とげは、小さい丸いへこみ、へこみから先まで上がる大きい円の弧、先から次のへこみまで下がる丸い背でできています。最後の背は剣の横の直線までのび、そのとげは剣の上に重なり、まわりに白い線を残します。まん中の白い葉脈は葉の中心線に沿い、両側に三本ずつ白い葉脈を出します。葉脈は格子点を通る直線で引き、長さはその始まりを中心にした円までです。それぞれから一本ずつ枝分かれを引き、長さは分かれるところを中心にした円までです。剣は、中心を通る二本の直線の間の部分で、剣先は、それぞれの直線と半径97の円が交わる点から、剣の中心線と半径112の円が交わる点へ引きます。上の葉を先に作図し、右半分、その裏返しの順に作り、残りの二枚をその場で時計回りに作図します。そのあと剣を右上から時計回りに作図し、最後に丸を作図します。
+三枚の柊の葉が、丸のまわりの白い輪の上に、三分の一回転ずつ離して立ち、葉と葉の間から剣が一本ずつ外へ向く紋です。中心を通る六本の直線が、葉と剣を分ける白い線になります。葉の縁は、先から下へ、葉先の丸い背、そしてとげ三つです。とげは、小さい丸いへこみ、へこみから先まで上がる大きい円の弧、先から次のへこみまで下がる丸い背でできています。最後の背は剣の横の直線までのび、そのとげは剣の上に重なり、まわりに白い線を残します。まん中の白い葉脈は葉の中心線に沿い、両側に三本ずつ白い葉脈を出します。葉脈は格子点を通る直線で引き、長さはその始まりを中心にした円までです。それぞれから一本ずつ枝分かれを引き、長さは分かれるところを中心にした円までです。剣は、中心を通る二本の直線の間の部分で、剣先は、それぞれの直線と半径97の円が交わる点から、剣の中心線と半径112の円が交わる点へ引きます。上の葉を先に作図し、右半分、それを左右反転した左半分の順に作り、残りの二枚をその場で時計回りに作図します。そのあと剣を右上から時計回りに作図し、最後に丸を作図します。
 
 Measured: The 三ッけんひいらぎ of the 1892 crest book (frame 44, right page, row 2, column 2 from the right), measured as numbers only, in units of the radius at the leaves' tips. Three holly leaves stand on a disc about 0.17 across its radius, a third of a turn apart, each from the disc to its tip at about 1.0, with three spines a side about 0.2, 0.35 and 0.42 from its midrib at 1.0, 0.8 and 0.5 out, and a bay about 0.13 deep before each; three forked veins leave the midrib on each side. Between each two leaves a sword fills the 40 degrees between two lines through the centre; its corners stand about 0.97 out and its point about 1.12 on its own axis. Each leaf's last spine lies over the sword beside it. The book draws it in outline and unevenly: the upright leaf's left half is wider than its right, the lower left leaf is longer than the others, and the upper left sword reaches farther than the others. Ours is regular: three equal leaves, each the mirror of a half that averages the upright leaf's two halves, three equal swords; solid, as a crest is worn, every printed line a white line
 
@@ -6351,11 +6351,11 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 23 guides, 3 shapes, 34 steps.
 
-## Layered nail pullers in a thin ring · 糸輪に重ね釘抜き (`itowa-ni-kasane-kuginuki`)
+## Layered nail pullers in a thin ring · 糸輪に重ね釘抜 (`itowa-ni-kasane-kuginuki`)
 
 Strike a thin ring. Set a square nail puller upright, with a small square hole, and over it one stood on its corner, larger and with a small diamond hole. The one on top leaves a narrow white line round its edges, and where the two holes meet, a small eight-sided space is left clear.
 
-細い輪を打ち、その中に、小さな四角い穴のある四角の釘抜を正しく立てて置きます。その上に、一回り大きく、小さな菱形の穴のある釘抜を角で立てて重ねます。上の釘抜の縁には細い白を残し、二つの穴が重なるところは、八つ角の小さな白を抜きます。
+細い輪を打ち、その中に、小さな四角い穴のある四角の釘抜を辺を水平と垂直にして置きます。その上に、一回り大きく、小さな菱形の穴のある釘抜を角で立てて重ねます。上の釘抜の縁には細い白を残し、二つの穴が重なるところは、八つ角の小さな白を抜きます。
 
 Measured: Measured from the book's cell, in its pixels. The ring's outer edge is 168.3 from the middle and the ring 16.7 across from that edge to the middle of its inner line (0.099 of the outer radius). A square with an upright hole and a larger one on its corner lie one over the other: the upright square is 201 to 208 across with a hole 52 across, the one on its corner 270 to 282 corner to corner with a hole 84 corner to corner; the corner one lies over the upright one, so only the upright one's four corners and the part showing through the corner one's hole are printed. The print sets the pair about 5 pixels left of the ring's middle; the drawing centres it. The drawing takes the ring 9.5 wide on the 96 of the layout circle, the upright square 58 out from the middle with its hole 15, and the corner one 79 out with its hole 24, with a 1.6 white line where one lies over the other.
 
@@ -9729,7 +9729,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 A wide lozenge is cut by straight white lines into four folded arms, each with a spike at one corner of the lozenge. The arms turn half a turn about its middle, so the right half is the left half turned. Every line runs on a ruled line, and the horizontal and upright ones are level and upright.
 
-横に広い菱形を、まっすぐな白い線で、四つの折れた腕に分けます。腕はどれも菱形の角の一つに先をとがらせます。右半分は左半分を半回転させた形です。線はすべて定規で引き、横の線は水平に、縦の線は垂直にします。
+横に広い菱形を、まっすぐな白い線で、四つの折れた腕に分けます。腕はどれも、菱形の角の一つで先がとがります。右半分は左半分を半回転させた形です。線はすべて定規で引き、横の線は水平に、縦の線は垂直にします。
 
 Measured: Frame 6, in the cell's own pixels from the middle of the lozenge. The lozenge is 160 from the middle to each side corner and 111 to each upright corner, to the outer edge of its printed line. The printed lines are about 4.4 wide and are drawn as white lines of that width. The print is turned about 1.5 degrees and its two halves differ by up to 4 from an exact half turn; the lines are measured and then averaged with their half-turned partners, and the near-level and near-upright ones set level and upright.
 
