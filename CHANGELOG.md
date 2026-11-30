@@ -6,31 +6,6 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
-### Added
-
-- **三つ組合せ山形 (`mitsu-kumiawase-yamagata`).** Three bent bands meet at the centre, each beside the next with a narrow white gap. Measured from frame 28 of the 1892 crest book.
-- **折り合わせ角 (`oriawase-tsuno`).** Two cut horns cross like an X, the one that points right over the other. Measured from frame 23 of the 1892 crest book. The horn is a new part of the parts library (`horn-cut`).
-- **糸輪に細三つ星 (`itowa-ni-hoso-mitsu-boshi`).** Three discs stand round a small hub with a pointed blade in each gap, inside a thread ring. Measured from frame 10 of the 1892 crest book.
-- **剣瓜 (`ken-uri`).** Five melon lobes with curled bands stand about a five-petalled flower, with a ruled sword point between each pair. Measured from frame 28 of the 1892 crest book.
-- **長門三つ星一の字 (`nagato-mitsu-boshi-ichi-no-ji`).** Three discs on a triangle under a brushed bar with rounded ends. Measured from frame 9 of the 1892 crest book.
-- **三つ割り陰蛇の目 (`mitsuwari-kage-janome`).** A thin-lined circle with three rings set on its rim a third of a turn apart, each ring's arcs kept inside. Measured from frame 42 of the 1892 crest book.
-- **琴柱桔梗 (`kotoji-kikyo`).** Five blunt-tipped bellflower petals with a round-bottomed slit between each, a white ring at the centre and a long and a short almond drawn in white line on every petal axis. Measured from frame 33 of the 1892 crest book.
-- **糸輪に重ね釘抜き (`itowa-ni-kasane-kuginuki`).** A square nail puller on its corner laid over an upright one in a thin ring, each with a small hole. Measured from frame 26 of the 1892 crest book.
-- **中三つ枡 (`chuwa-ni-mitsu-masu`).** Three measuring boxes stood on their corners and meeting at the middle, in a thin ring. Measured from frame 31 of the 1892 crest book.
-- **イの字菱 (`i-no-ji-bishi`).** A wide lozenge cut by white lines into four folded arms that turn half a turn about its middle. Measured from frame 6 of the 1892 crest book.
-- **糸輪に紗綾形稲妻 (`itowa-ni-sayagata-inazuma`).** A sayagata fret in a thread ring: a lozenge parted by white lines into four hooked pieces that turn about the middle. Measured from frame 6 of the 1892 crest book.
-- **三つ剣柊 (`mitsu-ken-hiiragi`).** Three holly leaves stand round a disc with a sword pointing out between each two, each leaf with three spines a side, a white midrib and forked white veins, its last spine over the sword beside it. Measured from frame 44 of the 1892 crest book.
-- **結び井桁 (`musubi-igeta`).** One cord tied into four equal teardrop loops round a square on its corners, over and under at the corners. Measured from frame 6 of the 1892 crest book.
-- **違い紅葉 (`chigai-momiji`).** Two upright maple leaves with curved stems crossing below, measured from frame 45 of the 1892 crest book.
-- **細輪に結び四つ目 (`hosowa-ni-musubi-yotsume`).** One broad cord tied into four square loops round a small square hole, the loops' holes the four eyes, in a thin ring. Measured from frame 19 of the 1892 crest book.
-- **横見梅 (`yokomi-ume`).** A plum blossom seen from the side, with five petals, a fan of stamens and a curved stalk. Measured from frame 25 of the 1892 crest book.
-- **中巴菱 (`chu-tomoe-bishi`).** A thin lozenge in a ring with a left three-comma tomoe inside it. Measured from frame 11 of the 1892 crest book.
-- **三つ寄せ松葉 (`mitsuyose-matsuba`).** Three round pine-needle loops meet at their flared feet. Measured from frame 31 of the 1892 crest book.
-
-### Changed
-
-- **葵車 (`aoi-guruma`), 太輪に丁子桐 (`futowa-ni-choji-giri`), 祇園守 (`gion-mamori`) and 立ち葵 (`tachi-aoi`).** These four keep their earlier designs, as in 0.36.0; the redraws are not used.
-
 ## [0.37.0] - 2026-11-30
 
 ### Changed
@@ -39,6 +14,8 @@ All notable changes to this project are written here. The format follows
 - **糸輪に沢瀉 (`itowa-ni-omodaka`).** Redrawn from frame 14 of the 1892 crest book, with its 3.2-unit ring and long upright lobe.
 - **丸に立ち沢瀉 (`maru-ni-omodaka`).** Redrawn from frame 14 of the 1892 crest book, with the cell's ring and wide-sweeping lower lobes.
 - **真向き兎 (`usagi`).** Redrawn from frame 25 of the 1892 crest book, with low ears, open cheek marks and tucked forepaws.
+- **宝結び (`takara-musubi`).** Redrawn from frame 21 of the 1892 crest book, with its broad cord, paired turns and slight tilt.
+- **葵車 (`aoi-guruma`), 太輪に丁子桐 (`futowa-ni-choji-giri`), 祇園守 (`gion-mamori`) and 立ち葵 (`tachi-aoi`).** These four keep their earlier designs, as in 0.36.0; the redraws are not used.
 
 ### Added
 
@@ -67,11 +44,24 @@ All notable changes to this project are written here. The format follows
 - **三つ唐辛子 (`mitsu-togarashi`).** Three chili pods turn to the left about a small round hub inside a thread ring, each with a pointed inner shape and a middle line left white, and a three-pointed leaf stands between each pair. Measured from frame 21 of the 1892 crest book.
 - **丸に向かい茶の実 (`maru-ni-mukai-cha-no-mi`).** Two tea fruits face each other inside a ring, each cup with three narrow white arches and two leaves that curve out to the sides. Measured from frame 12 of the 1892 crest book.
 - **飛び鶴 (`tobi-zuru`).** A flying crane: matching wings spread either side of a layered breast, pointed tail feathers fanned above it and two curved legs. Measured from frame 22 of the 1892 crest book.
-### Changed
-
-- **祇園守 (`gion-mamori`).** Redrawn from the 1892 crest book's frame 31, with narrower scrolls, a curved tie, a fine-veined ginkgo fan and the cell's hooked bands.
-
-- **宝結び (`takara-musubi`).** Redrawn from frame 21 of the 1892 crest book, with its broad cord, paired turns and slight tilt.
+- **三つ組合せ山形 (`mitsu-kumiawase-yamagata`).** Three bent bands meet at the centre, each beside the next with a narrow white gap. Measured from frame 28 of the 1892 crest book.
+- **折り合わせ角 (`oriawase-tsuno`).** Two cut horns cross like an X, the one that points right over the other. Measured from frame 23 of the 1892 crest book. The horn is a new part of the parts library (`horn-cut`).
+- **糸輪に細三つ星 (`itowa-ni-hoso-mitsu-boshi`).** Three discs stand round a small hub with a pointed blade in each gap, inside a thread ring. Measured from frame 10 of the 1892 crest book.
+- **剣瓜 (`ken-uri`).** Five melon lobes with curled bands stand about a five-petalled flower, with a ruled sword point between each pair. Measured from frame 28 of the 1892 crest book.
+- **長門三つ星一の字 (`nagato-mitsu-boshi-ichi-no-ji`).** Three discs on a triangle under a brushed bar with rounded ends. Measured from frame 9 of the 1892 crest book.
+- **三つ割り陰蛇の目 (`mitsuwari-kage-janome`).** A thin-lined circle with three rings set on its rim a third of a turn apart, each ring's arcs kept inside. Measured from frame 42 of the 1892 crest book.
+- **琴柱桔梗 (`kotoji-kikyo`).** Five blunt-tipped bellflower petals with a round-bottomed slit between each, a white ring at the centre and a long and a short almond drawn in white line on every petal axis. Measured from frame 33 of the 1892 crest book.
+- **糸輪に重ね釘抜 (`itowa-ni-kasane-kuginuki`).** A square nail puller on its corner laid over an upright one in a thin ring, each with a small hole. Measured from frame 26 of the 1892 crest book.
+- **中三つ枡 (`chuwa-ni-mitsu-masu`).** Three measuring boxes stood on their corners and meeting at the middle, in a thin ring. Measured from frame 31 of the 1892 crest book.
+- **イの字菱 (`i-no-ji-bishi`).** A wide lozenge cut by white lines into four folded arms that turn half a turn about its middle. Measured from frame 6 of the 1892 crest book.
+- **糸輪に紗綾形稲妻 (`itowa-ni-sayagata-inazuma`).** A sayagata fret in a thread ring: a lozenge parted by white lines into four hooked pieces that turn about the middle. Measured from frame 6 of the 1892 crest book.
+- **三つ剣柊 (`mitsu-ken-hiiragi`).** Three holly leaves stand round a disc with a sword pointing out between each two, each leaf with three spines a side, a white midrib and forked white veins, its last spine over the sword beside it. Measured from frame 44 of the 1892 crest book.
+- **結び井桁 (`musubi-igeta`).** One cord tied into four equal teardrop loops round a square on its corners, over and under at the corners. Measured from frame 6 of the 1892 crest book.
+- **違い紅葉 (`chigai-momiji`).** Two upright maple leaves with curved stems crossing below, measured from frame 45 of the 1892 crest book.
+- **細輪に結び四つ目 (`hosowa-ni-musubi-yotsume`).** One broad cord tied into four square loops round a small square hole, the loops' holes the four eyes, in a thin ring. Measured from frame 19 of the 1892 crest book.
+- **横見梅 (`yokomi-ume`).** A plum blossom seen from the side, with five petals, a fan of stamens and a curved stalk. Measured from frame 25 of the 1892 crest book.
+- **中巴菱 (`chu-tomoe-bishi`).** A thin lozenge in a ring with a left three-comma tomoe inside it. Measured from frame 11 of the 1892 crest book.
+- **三つ寄せ松葉 (`mitsuyose-matsuba`).** Three round pine-needle loops meet at their flared feet. Measured from frame 31 of the 1892 crest book.
 
 ## [0.36.0] - 2026-11-28
 
