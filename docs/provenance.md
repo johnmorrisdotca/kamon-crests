@@ -7553,6 +7553,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 14 guides, 3 shapes, 24 steps.
 
+## Three measuring boxes in a ring · 中三つ枡 (`chuwa-ni-mitsu-masu`)
+
+Strike a thin ring and mark three points on its inside a third of a turn apart. Stand a square box on its corner with that corner at the middle and the opposite corner toward each point, its wall a band round a smaller square opening, with a narrow bar across the opening from side corner to side corner. Turn it a third of the way round twice.
+
+細い輪を打ち、中心から三方向、三分の一回転ごとに向きを取ります。枡の角を中心に合わせ、向かい合う角をその向きに立てて置きます。枡は、四角い穴のまわりの帯で、穴には、横の角から横の角へ細い棒を渡します。同じ枡を三分の一回転ずつ二度回して置きます。
+
+Measured: Measured from the book's cell, in its pixels. The ring's outer edge is 164.4 from the middle and the ring 17.9 across from that edge to the middle of its inner line (0.109 of the outer radius). Three boxes stand on their corners with the three lower corners meeting at the middle: each box is 68 from corner to middle of its diagonal, its opening 42.5, so the wall is 25.5 along the diagonal; a brace about 5 wide joins the two side corners of each opening, across the line to the middle. The print turns the lower two boxes about 15 degrees from upright, which is the upper box turned a third of a turn each way, and meets about 5 pixels left of the ring's middle. The drawing takes the ring 10.4 wide on the 96 of the layout circle, each box 40 out and its opening 25, and the brace 3.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 31, left page, row 4, second column from the right: 中三ッ升 (measured, and drawn with compass and ruler) (左頁、四段目、右から二列目「中三ッ升」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+32 guides, 4 shapes, 44 steps.
+
 ## One nested measuring box in a medium ring · 中輪に一つ重ね枡 (`chuwa-ni-hitotsu-kasane-masu`)
 
 Nested square rims sit upright within the medium ring.

@@ -643,6 +643,7 @@
 | 341 | `itsutsu-masakari` | 五つ鉞 | Five axes around a hub | masakari | arrangement | none | axe ×5 | 4066 |
 | 320 | `kage-no-masu` | 陰の枡 | Outlined measuring box | masu | base | none | measuring-box ×1 | 377 |
 | 321 | `chuwa-ni-masu` | 中輪に枡 | Measuring box in a medium ring | masu | form | ring-medium | measuring-box ×1 | 465 |
+| 898 | `chuwa-ni-mitsu-masu` | 中三つ枡 | Three measuring boxes in a ring | masu | count | ring-thin | measuring-box ×3 | 750 |
 | 493 | `chuwa-ni-hitotsu-kasane-masu` | 中輪に一つ重ね枡 | One nested measuring box in a medium ring | masu | arrangement | ring-medium | measuring-box ×1 | 458 |
 | 322 | `itowa-ni-sangai-masu` | 糸輪に三階枡 | Three-tier measuring box in a thin ring | masu | arrangement | ring-thin | measuring-box ×3 | 890 |
 | 497 | `mitsu-masu-owari-tsuta` | 三つ枡大割蔦 | Large split ivy in three measuring boxes | masu | combination | none | measuring-box ×3, ivy ×1 | 1697 |

@@ -4149,7 +4149,10 @@
       "status": "missing"
     },
     "31-L-4-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "chuwa-ni-mitsu-masu"
+      ]
     },
     "31-L-4-3": {
       "status": "missing"
@@ -6501,8 +6504,8 @@
       },
       "31": {
         "cells": 32,
-        "drawn": 17,
-        "missing": 11,
+        "drawn": 18,
+        "missing": 10,
         "held": 4
       },
       "32": {
@@ -6905,8 +6908,8 @@
       },
       "31L": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 6,
+        "drawn": 10,
+        "missing": 5,
         "held": 1
       },
       "32R": {
