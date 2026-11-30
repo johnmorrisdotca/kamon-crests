@@ -972,6 +972,7 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 丸に違い矢 (`maru-ni-chigai-ya`) was measured from frame 29 of the 1892 crest book (left page, second row, first column from the right). It was redrawn from that cell.
 州浜 (`suhama`) was measured from frame 45 of the 1892 crest book (left page, first row, third column from the right, the lobes without the ring). It was redrawn from that cell.
 丸に州浜 (`maru-ni-suhama`) was measured from frame 45 of the 1892 crest book (left page, first row, third column from the right). It was redrawn from that cell.
+長門三つ星一の字 (`nagato-mitsu-boshi-ichi-no-ji`) was measured from frame 9 of the 1892 crest book (left page, fourth row, third column from the right).
 
 ## Not copyright: two notes on the crests themselves
 

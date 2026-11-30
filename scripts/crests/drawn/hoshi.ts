@@ -52,3 +52,16 @@ export const chuwaNiMitsuBoshiIchiBuild = (c: Builder): void => {
   ]);
   c.fill("bar", toPath([stroke], { k: 1 }));
 };
+
+export const nagatoMitsuBoshiIchiBuild = (c: Builder): void => {
+  c.precision(3);
+  c.guideCircle(C0, R);
+  for (const centre of [[0, 0], [-33, -57.1], [33, -57.1]] as V[]) c.fill("star", toPath([disc(centre, 30)], { k: 1 }));
+  const stroke = outline([
+    "-60,74.8 60,74.8 0,67.7",
+    "60,74.8 62.7,37.7 72.8,55.9",
+    "62.7,37.7 -62.7,37.7 0,42.2",
+    "-62.7,37.7 -60,74.8 -72.8,55.9",
+  ]);
+  c.fill("bar", toPath([stroke], { k: 1 }));
+};

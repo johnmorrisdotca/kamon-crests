@@ -1,4 +1,5 @@
-import { chuwaNiItsutsuBoshiBuild, chuwaNiMitsuBoshiIchiBuild, inyoNanatsuBoshiBuild, mitsuBoshiKuzushiBuild } from "./drawn/hoshi.ts";
+import { chuwaNiItsutsuBoshiBuild, chuwaNiMitsuBoshiIchiBuild, inyoNanatsuBoshiBuild, mitsuBoshiKuzushiBuild, nagatoMitsuBoshiIchiBuild } from "./drawn/hoshi.ts";
+import { SHINSEN_MONCHO } from "./books.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
 
@@ -72,4 +73,28 @@ export const chuwaNiMitsuBoshiNiIchiNoJi = defineCrest({
     ja: "中輪の中に同じ大きさの円を上に一つ、下に二つ並べます。その下に、上辺が浅く曲がって両端が丸い、筆書きの一の字を置きます。",
   },
   build: chuwaNiMitsuBoshiIchiBuild,
+});
+
+export const nagatoMitsuBoshiIchiNoJi = defineCrest({
+  id: "nagato-mitsu-boshi-ichi-no-ji",
+  name: { en: "Nagato three stars and a brushed one", ja: "長門三つ星一の字" },
+  reading: "ながとみつぼしいちのじ",
+  romaji: "Nagato mitsuboshi ichi no ji",
+  frame: "none",
+  motifs: [{ motif: "star", count: 3, arrangement: "triangle" }, { motif: "bar", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["長門三ッ星一の字", "長門三つ星に一の字"],
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 9,
+    place: { en: "left page, row 4, third column from the right: 長門三ッ星一の字 (measured, and drawn with compass and ruler)", ja: "左頁、四段目、右から三列目「長門三ッ星一の字」（寸法を測り、コンパスと定規で描いたもの）" },
+    read: "2026-11-29",
+    measured: true,
+  },
+  measured: "Measured from the book's cell in its pixels, at the middle of the printed lines. Three circles 91.8 across (outer edge 96.6) stand with their centres 98 to 103 apart (mean 100.7), one above two; the print's upper circle sits a little left of the middle of the lower two. Above them a brushed 一 is 223 long and 63 high at its ends, 36 in the middle where its top edge sags 10 and its bottom edge rises 7; its left end is round and its right end slants. The drawing makes the three circles equal on an equilateral triangle, sets the bar over their middle with both ends alike, and puts the crest's centre on the smallest circle that holds it, 0.653 of the print's size.",
+  construction: {
+    en: "Set three equal discs on an equilateral triangle, one above two, about 6 of white between them. Over them put a bar with a shallow sagging top, a rising bottom edge and rounded ends, wider than the discs and clear of the top disc.",
+    ja: "同じ大きさの円を、正三角形の頂点に、上に一つ、下に二つ置きます。円と円の間は約6の白を空けます。その上に、上の辺が浅くたわみ、下の辺が中ほどで上がり、両端が丸い棒を、円の幅より長く、上の円からは離して置きます。",
+  },
+  build: nagatoMitsuBoshiIchiBuild,
 });
