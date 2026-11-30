@@ -1,7 +1,7 @@
 // The open curled bands from frame 27 of the 1892 crest book.
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, angleOf, carve, circleThrough, disc, mirrored, tangentCircle, thickArc, toPath, touch } from "../../construct/compass.ts";
-import type { Region, V } from "../../construct/compass.ts";
+import { DEG, angleOf, arcTo, carve, circleCircle, circleThrough, disc, mirrored, nearest, reversedRun, seg, tangentCircle, thickArc, toPath, touch } from "../../construct/compass.ts";
+import type { Circle, Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { curledBand } from "./quince-band.ts";
 
@@ -85,4 +85,38 @@ export const yotsuKaraKanBishiBuild = (c: Builder): void => {
   c.fill("curled-band", toPath(lobe, { k: 1, turn: 180 }));
   c.fill("curled-band", toPath(lobe, { k: 1, at: [8, 0], turn: 90 }));
   c.fill("curled-band", toPath(lobe, { k: 1, at: [-8, 0], turn: 270 }));
+};
+
+/**
+ * 三つ唐環: three Kara bands a third of a turn apart, each a deep bowl towards the middle whose two shoulders step out into large
+ * curls. A curl's outer edge runs on into a smaller circle and then the round knob it ends in, each touching the last from inside;
+ * the knob cuts into the curl's round opening. The opening sits on the level line through the bowl's centre, which closes it below
+ * and ends at the bowl's inner circle.
+ */
+export const mitsuKaraKanBuild = (c: Builder): void => {
+  const level = 42;
+  const bowlIn: Circle = { c: [0, level], r: 22 };
+  const bowlOut: Circle = { c: [0, level], r: 33 };
+  const curl: Circle = { c: [36.5, 56], r: 29 };
+  const opening: Circle = { c: [40, level + 16], r: 16 };
+  const knob: Circle = { c: [25, 65], r: 9 };
+  const bend = tangentCircle(curl, -1, knob, -1, 14, [27, 68]);
+  const step = nearest(circleCircle(bowlOut.c, bowlOut.r, curl.c, curl.r), [32, 28]);
+  const cusp = nearest(circleCircle(knob.c, knob.r, opening.c, opening.r), [33, 70]);
+  const onCurl = touch(curl, bend);
+  const onKnob = touch(bend, knob);
+  const right = [
+    arcTo(bowlOut, [0, level - bowlOut.r], step, true),
+    arcTo(curl, step, onCurl, true),
+    arcTo(bend, onCurl, onKnob, true),
+    arcTo(knob, onKnob, cusp, true),
+    arcTo(opening, cusp, [opening.c[0], level], false),
+    seg([opening.c[0], level], [bowlIn.r, level]),
+    arcTo(bowlIn, [bowlIn.r, level], [0, level - bowlIn.r], false),
+  ];
+  const band = [[...right, ...reversedRun(right.map(mirrored))]];
+
+  c.precision(3);
+  c.guideCircle(C0, R);
+  for (const turn of [0, 120, 240]) c.fill("curled-band", toPath(band, { k: 1, turn }));
 };

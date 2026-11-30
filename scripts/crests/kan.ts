@@ -1,5 +1,5 @@
 import { SHINSEN_MONCHO } from "./books.ts";
-import { itsutsuKanBuild, kanBishiBuild, kanWaTsunagiBuild, mitsuKanBuild, yotsuKaraKanBishiBuild } from "./drawn/kan.ts";
+import { itsutsuKanBuild, kanBishiBuild, kanWaTsunagiBuild, mitsuKanBuild, mitsuKaraKanBuild, yotsuKaraKanBishiBuild } from "./drawn/kan.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
 
@@ -91,4 +91,22 @@ export const kanWaTsunagi = defineCrest({
     ja: "上下には幅の広い帯を、左右には深く曲がる帯を弧で描きます。それぞれの両端を接する弧で丸く巻き、隣の帯との間に細いすき間を残します。",
   },
   build: kanWaTsunagiBuild,
+});
+
+export const mitsuKaraKan = defineCrest({
+  id: "mitsu-kara-kan",
+  name: { en: "Three Kara bands", ja: "三つ唐環" },
+  reading: "みつからかん",
+  romaji: "mitsu kara kan",
+  frame: "none",
+  motifs: [{ motif: "curled-band", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッ唐くワん", "三つ唐鐶"],
+  source: { ...SHINSEN_MONCHO, frame: 27, place: { en: "left page, first row, second column from the right: 三ッ唐くワん (measured, and drawn with compass and ruler)", ja: "左頁、一段目、右から二列目「三ッ唐くワん」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-30", measured: true },
+  measured: "Measured from the book's cell, in its pixels, about the point the three bands turn round. The farthest ink is about 163 out. The upper band's bowl is the ring between circles of 37 and 55 about a centre 71 above the middle. Its curls are circles of 49 about centres 62 to either side and 95 up, each with a round opening of about 27 that sits on the level line through the bowl's centre. Each curl ends in a knob of about 15, near 42 to the side and 110 up. On the 96 of the layout circle the drawing takes the bowl 22 and 33 about a centre 42 up, the curls 29 about centres 36.5 aside and 56 up with openings of 16, a bend of 14 and knobs of 9. The three bands are drawn alike a third of a turn apart; the print's lower two are rougher than the upper one.",
+  construction: {
+    en: "Strike the bowl's two circles on the upright line and the level line through their centre. Strike a large curl circle at either shoulder, a round opening inside each resting on the level line, and a knob near the bowl. Join each curl to its knob by a smaller circle touching both from inside. Ink the band from the bowl round the curl to the knob, and turn it to the other two places.",
+    ja: "縦の線の上に鉢の二つの円を描き、その中心を通る横の線を引きます。両肩に大きな巻きの円を、その中に横の線に乗る丸い抜きを、鉢の近くに小さな玉を描きます。巻きと玉を、両方に内側から接する小さな円でつなぎます。鉢から巻きを回って玉までを一つの帯として墨を入れ、残りの二か所に回して描きます。",
+  },
+  build: mitsuKaraKanBuild,
 });
