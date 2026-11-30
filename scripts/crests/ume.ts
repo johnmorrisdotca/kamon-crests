@@ -1,3 +1,4 @@
+import { mukoUmeKuzushiBuild } from "./drawn/muko-ume-kuzushi.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { yaeUmeBuild, utenaPlumBuild, nozokiPlumBuild, nejiPlumBuild, yaeMukoUmeBuild, mitsumoriUmeBuild, mitsuYoseUraUmeBuild, kageNejiUmeBuild, chuKageEbiraUmeBuild } from "./drawn/ume.ts";
 import { defineCrest } from "./util.ts";
@@ -174,4 +175,22 @@ export const chuKageEbiraUme = defineCrest({
   build(c) {
     chuKageEbiraUmeBuild(c);
   },
+});
+
+export const mukoUmeKuzushi = defineCrest({
+  id: "muko-ume-kuzushi",
+  name: { en: "Stylised front-facing plum blossom", ja: "向こう梅崩し" },
+  reading: "むこううめくずし",
+  romaji: "mukō ume kuzushi",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["むかふ梅くづし"],
+  construction: {
+    en: "Five pointed petals stand at equal angles. Each petal has an open face. A round centre lies over their roots, with thirty-two straight rays about a small round eye.",
+    ja: "尖った花びらを等間隔に五枚並べ、その内側を白く抜きます。花びらの根元に丸い中心を重ね、小さな丸い目から三十二本の直線を放射状に伸ばします。",
+  },
+  measured: "Frame 25 R3 C1 gives a petal reach of 96 and a circular face radius of 49.4 on the 200-unit page. The petals repeat at five equal turns. Thirty-two rays cross each of the four clear measuring circles in the print. The ray ends reach 40 from the middle.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, third row, first column from the right: むかふ梅くづし", ja: "右頁、三段目、右から一列目「むかふ梅くづし」" }, read: "2026-11-29", measured: true },
+  build: mukoUmeKuzushiBuild,
 });
