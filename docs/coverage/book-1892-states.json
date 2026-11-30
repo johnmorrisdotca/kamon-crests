@@ -2583,7 +2583,10 @@
       ]
     },
     "21-L-2-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "chu-mukai-zuru"
+      ]
     },
     "21-L-3-1": {
       "status": "drawn",
@@ -6383,8 +6386,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 825,
-      "missing": 387,
+      "drawn": 826,
+      "missing": 386,
       "held": 84
     },
     "frames": {
@@ -6486,8 +6489,8 @@
       },
       "21": {
         "cells": 32,
-        "drawn": 20,
-        "missing": 11,
+        "drawn": 21,
+        "missing": 10,
         "held": 1
       },
       "22": {
@@ -6830,8 +6833,8 @@
       },
       "21L": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 5,
+        "drawn": 12,
+        "missing": 4,
         "held": 0
       },
       "22R": {

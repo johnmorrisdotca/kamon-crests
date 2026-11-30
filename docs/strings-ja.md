@@ -1730,6 +1730,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tobi-zuru` name | 飛び鶴 (とびづる) | Flying crane |
 | `tobi-zuru` construction | 重ねた胸の羽の両側に同じ形の翼を広げます。その上に先のとがった尾羽を開き、曲がった足を二本伸ばします。羽のすき間は同じ幅です。 | Spread matching wings around the layered breast. Above it, fan pointed tail feathers and extend two curved legs. Cut the feather divisions in one paper width. |
 | `tobi-zuru` source, place | 右頁、三段目、右から二列目「飛鶴」 | right page, third row, second column from the right: 飛鶴 |
+| `chu-mukai-zuru` name | 中向かい鶴 (ちゅうむかいづる) | Medium facing cranes |
+| `chu-mukai-zuru` construction | 輪の中に鶴を二羽置き、肩と胸の羽に白い筋を入れます。長いくちばしを合わせ、二つの尾の先を内へ向けます。 | Open white feather lines along the shoulders and breasts of two cranes inside a ring. Bring their long bills together, and turn the two tail points toward the middle. |
+| `chu-mukai-zuru` source, place | 左頁、二段目、右から四列目「中向ひ鶴」 | left page, second row, fourth column from the right, 中向ひ鶴 |
 | `mitsu-uroko-zuru` name | 三つ鱗鶴 (みつうろこづる) | Three-scale crane |
 | `mitsu-uroko-zuru` construction | 先のとがった鶴の翼を三角に三つ配します。翼の下に曲がった首と左向きの頭を出し、翼の先に細い筋を入れます。 | Set three pointed crane wings in a triangle. Each has one curved neck and a small head facing left below the wing's base, with a fine stroke inside the point. |
 | `mitsu-uroko-zuru` source, place | 右頁、四段目、右から一列目「三ッうろこ鶴」（寸法を測り、コンパスと定規で描いたもの） | right page, row 4, first column from the right: 三ッうろこ鶴 (measured, and drawn with compass and ruler) |

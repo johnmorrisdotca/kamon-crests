@@ -1,4 +1,5 @@
 import { SHINSEN_MONCHO } from "./books.ts";
+import { chuMukaiZuruBuild } from "./drawn/chu-mukai-zuru.ts";
 import { tobiZuruBuild } from "./drawn/tobi-zuru.ts";
 import { defineCrest } from "./util.ts";
 
@@ -25,4 +26,29 @@ export const tobiZuru = defineCrest({
   },
   placementBuild: { module: new URL("./drawn/tobi-zuru.ts", import.meta.url), export: "tobiZuruBuild" },
   build: tobiZuruBuild,
+});
+
+export const chuMukaiZuru = defineCrest({
+  id: "chu-mukai-zuru",
+  name: { en: "Medium facing cranes", ja: "中向かい鶴" },
+  reading: "ちゅうむかいづる",
+  romaji: "chū mukaizuru",
+  frame: "ring-thin",
+  motifs: [{ motif: "crane", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["中向ひ鶴"],
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 21,
+    place: { en: "left page, second row, fourth column from the right, 中向ひ鶴", ja: "左頁、二段目、右から四列目「中向ひ鶴」" },
+    read: "2026-11-29",
+    measured: true,
+  },
+  measured: "The ring spans 309 pixels in the labelled 21 L2 C4 cell, with 14 pixels between the printed rim lines. The crown opening, bills, breast arcs and lower tail points are measured in the same cell. Exact reflection places the second crane.",
+  construction: {
+    en: "Open white feather lines along the shoulders and breasts of two cranes inside a ring. Bring their long bills together, and turn the two tail points toward the middle.",
+    ja: "輪の中に鶴を二羽置き、肩と胸の羽に白い筋を入れます。長いくちばしを合わせ、二つの尾の先を内へ向けます。",
+  },
+  placementBuild: { module: new URL("./drawn/chu-mukai-zuru.ts", import.meta.url), export: "chuMukaiZuruBuild" },
+  build: chuMukaiZuruBuild,
 });

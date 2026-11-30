@@ -4739,6 +4739,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 292 guides, 19 shapes, 398 steps.
 
+## Medium facing cranes · 中向かい鶴 (`chu-mukai-zuru`)
+
+Open white feather lines along the shoulders and breasts of two cranes inside a ring. Bring their long bills together, and turn the two tail points toward the middle.
+
+輪の中に鶴を二羽置き、肩と胸の羽に白い筋を入れます。長いくちばしを合わせ、二つの尾の先を内へ向けます。
+
+Measured: The ring spans 309 pixels in the labelled 21 L2 C4 cell, with 14 pixels between the printed rim lines. The crown opening, bills, breast arcs and lower tail points are measured in the same cell. Exact reflection places the second crane.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, left page, second row, fourth column from the right, 中向ひ鶴 (左頁、二段目、右から四列目「中向ひ鶴」); public domain (保護期間満了); read 2026-11-29.
+
+433 guides, 6 shapes, 579 steps.
+
 ## Three-scale crane · 三つ鱗鶴 (`mitsu-uroko-zuru`)
 
 Set three pointed crane wings in a triangle. Each has one curved neck and a small head facing left below the wing's base, with a fine stroke inside the point.
