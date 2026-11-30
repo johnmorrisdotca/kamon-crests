@@ -2891,7 +2891,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `itowa-ni-hanabishi` construction | 花菱を小さく割り付け、外を糸輪で囲みます。長い二枚の花びらは左右を向きます。 | Take the standard flower lozenge at reduced reach and surround it with the thread ring. Its long pair of petals points to either side. |
 | `itowa-ni-hanabishi` source, place | 左頁、二段目、右から一列目「糸ワニ花びし」 | left page, second row, first column from the right: 糸ワニ花びし |
 | `kikko-ni-hanabishi` name | 亀甲に花菱 (きっこうにはなびし) | Flower lozenge in a hexagon |
-| `kikko-ni-hanabishi` construction | 角を上にした亀甲です。太い帯、細い白線、細い線の順に重ね、その内側に花菱を収めます。左右の花びらの先は、細い線から白線一本分だけ離します。 | A tortoise-shell hexagon, one corner up: a thick band, a narrow white line, a thin line, and inside it the flower lozenge, its side petals a narrow white line from the thin one. |
+| `kikko-ni-hanabishi` construction | 角を上にした亀甲です。太い帯、細い白線、細い線の順に重ね、その内側に花菱を収めます。丸みのある四枚の花びらが細い帯の内側を満たし、まわりに細い白を残します。 | A tortoise-shell hexagon, one corner up: a thick band, a narrow white line, a thin line, and inside it the flower lozenge, four round petals filling the opening inside the thin band, leaving a narrow line of paper. |
 | `kikko-ni-hanabishi` source, place | 右頁、二段目、右から二列目「亀甲」（太い線一本と細い線二本の六角形に、四枚の花びらの花が入った形。寸法を測り、コンパスと定規で描いたもの） | right page, second row, second column counted from the right: 亀甲, a hexagon of one thick and two thin lines round a four-petalled flower (measured, and drawn with compass and ruler) |
 | `maru-ni-oni-hanabishi` name | 丸に鬼花菱 (まるにおにはなびし) | Rough flower lozenge in a circle |
 | `maru-ni-oni-hanabishi` construction | 輪の内側に四枚の角のある花びらを置き、しべを白く抜いて、丸い花心を囲みます。 | Four angular petals and their pointed white cuts sit around a round heart inside the enclosing ring. |
