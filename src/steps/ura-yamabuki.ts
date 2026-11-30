@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"A kerria flower seen from behind. Its rim is toothed: twelve straight-sided petal points, and a notch between each two. A small pointed sepal with slightly hollow sides stands in each notch, its point just outside the petal points, so the outline has twenty-four points. In the middle is the calyx, a star of six points, and a crease left white runs from each point most of the way to the rim. A narrow paper line surrounds the calyx and each sepal.","ja":"山吹の花を裏から見た形です。縁はぎざぎざで、両側がまっすぐな花びらのとがった先が十二あり、その間が切れ込みになります。切れ込みごとに、両側が少しへこんだ小さなとがった萼を置き、先を花びらの先の少し外に出すので、外形の先は二十四になります。中央に六つの先がある星形の萼を置き、その先から縁の近くまで、白い筋を一本ずつ残します。中央の萼と小さな萼のまわりに細い白い線を残します。"};
+const description: { en: string; ja: string } = {"en":"A kerria flower seen from behind. Its rim is toothed: twelve straight-sided petal points, and a notch between each two. A small pointed sepal with slightly hollow sides stands in each notch, its point just outside the petal points, so the outline has twenty-four points. In the middle is the calyx, a star of six points, and a crease left white runs from each point most of the way to the rim. A narrow paper line surrounds the calyx and each sepal.","ja":"山吹の花を裏から見た形です。縁はぎざぎざで、両側がまっすぐな花びらのとがった先が十二あり、その間が切れ込みになります。切れ込みごとに、両側が少しへこんだ小さなとがったがくを置き、先を花びらの先の少し外に出すので、外形の先は二十四になります。中央に六つの先がある星形のがくを置き、その先から縁の近くまで、白い筋を一本ずつ残します。中央のがくと小さながくのまわりに細い白い線を残します。"};
 
 export default construction;
 export { construction, description };

@@ -37,7 +37,7 @@ export const sumitateIzutsu = defineCrest({
   aliases: ["角立いづつ"],
   construction: {
     en: "Four rails cross square to make a well curb, turned half a right angle so that it stands on a corner. Each rail is about as wide as the square hole is across, and its ends stand out about a fifth of its half-length past the crossings. The outermost corners stand on the outer circle.",
-    ja: "四本の材を直角に組んで井筒を作り、半分の直角だけ回して隅で立てます。材の幅は中央の正方形の穴の幅とほぼ同じで、材の端は、交わるところから材の半分の長さの5分の1ほど外に出ます。いちばん外の角は外円の上に置きます。",
+    ja: "四本の材を直角に組んで井筒を作り、45度回して隅で立てます。材の幅は中央の正方形の穴の幅とほぼ同じで、材の端は、交わるところから材の半分の長さの5分の1ほど外に出ます。いちばん外の角は外円の上に置きます。",
   },
   measured: "Measured from the book's cell, in its pixels, with the print turned upright (its bars lie about 5 degrees past a half right angle, taken as exactly a half): the square hole 64 across from the middle of one printed line to the middle of the other (59.8 between their facing edges); the outer edges of the two upright bars 188.6 apart and of the two level bars 190 apart, taken as square, 94.3 from the middle; the bars' ends 238.4 apart, 119.1 from the middle. The print is a little off square and off round; the drawing takes the hole 30 from the middle to its edges, the bars' outer edges 94 and their ends 119, so that the bars are 64 wide and the ends stand out 25 past the crossings.",
   source: { ...SHINSEN_MONCHO, frame: 6, place: { en: "right page, third row, first column counted from the right: 角立いづつ (measured, and drawn with compass and ruler)", ja: "右頁、三段目、右から一列目「角立いづつ」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },

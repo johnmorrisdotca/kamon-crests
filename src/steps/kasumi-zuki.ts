@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Rule three bars with round corners, the middle one the widest, and fill the gap between each pair except at its slot, which is closed at its inner end with a half-round. Strike two circles through the same two points, 49 across the radius, so that the space between them is a crescent 5.5 across at its widest, and cut it out of the haze.","ja":"角を丸めた棒を三本、中の棒をいちばん長く引きます。棒と棒のすき間は、スロットのところを除いてふさぎ、スロットの奥は半円で閉じます。同じ二点を通る半径約49の円を二つ描いて、その間にできる、いちばん広いところで5.5の三日月を、霞から切り抜きます。"};
+const description: { en: string; ja: string } = {"en":"Rule three bars with round corners, the middle one the widest, and fill the gap between each pair except at its slot, which is closed at its inner end with a half-round. Strike two circles through the same two points, 49 across the radius, so that the space between them is a crescent 5.5 across at its widest, and cut it out of the haze.","ja":"角を丸めた棒を三本、中の棒をいちばん長く引きます。棒と棒のすき間は、あけておく切れ込みのところを除いてふさぎ、切れ込みの奥は半円で閉じます。同じ二点を通る半径約49の円を二つ描いて、その間にできる、いちばん広いところで5.5の三日月を、霞から切り抜きます。"};
 
 export default construction;
 export { construction, description };

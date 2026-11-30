@@ -2987,7 +2987,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 A spray of pinks inside a thin ring. A second thin line runs just inside the ring down the left side and joins it at the foot: it is the branch. A flower of five toothed petals with white veins and a round heart stands a little right of the middle on a stalk that rises from the foot. A second flower hangs in side view on the upper left, a fan of petals under a cup and a long tube. Four leaves spread from above the flower toward the upper right, one hangs beside them, two long leaves climb the right side, one leaf lies under the flower and others lie along the left and the foot of the ring. A small pointed bract and a tendril stand on the right.
 
-細い輪の中に撫子の枝を入れます。輪の左側のすぐ内側に細い線がもう一本通り、下で輪につながります。これが枝です。中央の少し右に、縁に刻みのある花びら五枚と白い筋、丸い花芯の花を置き、下から茎を立てます。左上には横向きの花が下がり、長い筒と萼の下に花びらを扇形に広げます。花の上から右上へ葉を四枚広げ、その左に葉を一枚下げます。右側に長い葉を二枚、花の下に葉を一枚、輪の左と下に沿って葉を置きます。右には小さなとがった葉と蔓があります。
+細い輪の中に撫子の枝を入れます。輪の左側のすぐ内側に細い線がもう一本通り、下で輪につながります。これが枝です。中央の少し右に、縁に刻みのある花びら五枚と白い筋、丸い花芯の花を置き、下から茎を立てます。左上には横向きの花が下がり、長い筒とがくの下に花びらを扇形に広げます。花の上から右上へ葉を四枚広げ、その左に葉を一枚下げます。右側に長い葉を二枚、花の下に葉を一枚、輪の左と下に沿って葉を置きます。右には小さなとがった葉と蔓があります。
 
 Measured: Frame 24, in units where the ring's outer edge is 96 (about 158 pixels), with the centre of the ring as the middle. The ring and the branch line are each about 2.4 wide, with the branch line about 90 from the middle. The flower's heart is 10.5 right and 1 down, and its petals reach about 39 from the heart. The hanging flower's fan runs from about (-72, 24) and (-45, 26) down to (-80, 3) and (-31, 8). The top leaf runs from (-22, 41) to (31, 83), the right leaf from (40, -52) to (91, 10) and the leaf under the flower from (-30, -38) to (10, -63). The cell is drawn freehand: the ring is a little wider than tall, the petals are unequal and their teeth uneven. Here the ring is round, the five petals are alike and evenly turned with five teeth each, the hanging flower is the same on both sides of its axis, every leaf is two or three compass arcs, and thin stems taper to a point. The cell's outlines are white gaps here, and the single lines are thin black.
 
@@ -3769,7 +3769,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 A kerria flower seen from behind. Its rim is toothed: twelve straight-sided petal points, and a notch between each two. A small pointed sepal with slightly hollow sides stands in each notch, its point just outside the petal points, so the outline has twenty-four points. In the middle is the calyx, a star of six points, and a crease left white runs from each point most of the way to the rim. A narrow paper line surrounds the calyx and each sepal.
 
-山吹の花を裏から見た形です。縁はぎざぎざで、両側がまっすぐな花びらのとがった先が十二あり、その間が切れ込みになります。切れ込みごとに、両側が少しへこんだ小さなとがった萼を置き、先を花びらの先の少し外に出すので、外形の先は二十四になります。中央に六つの先がある星形の萼を置き、その先から縁の近くまで、白い筋を一本ずつ残します。中央の萼と小さな萼のまわりに細い白い線を残します。
+山吹の花を裏から見た形です。縁はぎざぎざで、両側がまっすぐな花びらのとがった先が十二あり、その間が切れ込みになります。切れ込みごとに、両側が少しへこんだ小さなとがったがくを置き、先を花びらの先の少し外に出すので、外形の先は二十四になります。中央に六つの先がある星形のがくを置き、その先から縁の近くまで、白い筋を一本ずつ残します。中央のがくと小さながくのまわりに細い白い線を残します。
 
 Measured: Frame 29, in hundredths of a reach of about 160 pixels: the petal edge between two sepals rises to one point about 96 out and falls about 10 to meet each sepal at its side corner, about 86 out; the twelve sepals stand a twelfth of a turn apart, from about 72 to 98 out and about 18 wide; the calyx's points reach about 28 out and its hollows about 13; the creases run to about 64 out. In the cell the flower is wider than it is tall, it is turned about 10 degrees from this, its sepals and petal points are uneven, some points lean to one side, and its creases wave; here it is round, and a crease lies level on each side so the flower is the same left and right. The cell's outlines are white gaps here.
 
@@ -3805,7 +3805,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Three kerria flowers seen from the side, their feet at the middle and a third of a turn apart, one upright. Each flower is a wide cup: nine round bumps on its rim, and two straight sides that fall from the ends of the rim to its foot. A zigzag line crosses the cup, a crown of three points stands on the zigzag's middle, and a calyx with three small points and two pointed wings sits over the foot. A three-armed piece fills the space between the three cups. The zigzag, the crown's outline, the calyx's outline and the lines between the cups are left white.
 
-横から見た山吹の花を三つ、付け根を中央に向け、三分の一回転ずつ離して置き、一つを真上に向けます。花は広い杯の形で、縁に丸い山が九つあり、縁の両端から付け根へ、まっすぐな辺が二本下ります。杯の中をぎざぎざの線が横切り、その中央に先が三つある冠の形を置き、付け根の上に、小さな先が三つと、とがった羽が二つある萼を重ねます。三つの杯の間は、腕が三本ある形で埋めます。ぎざぎざの線、冠の輪郭、萼の輪郭、杯と杯の間の線は白く残します。
+横から見た山吹の花を三つ、付け根を中央に向け、三分の一回転ずつ離して置き、一つを真上に向けます。花は広い杯の形で、縁に丸い山が九つあり、縁の両端から付け根へ、まっすぐな辺が二本下ります。杯の中をぎざぎざの線が横切り、その中央に先が三つある冠の形を置き、付け根の上に、小さな先が三つと、とがった羽が二つあるがくを重ねます。三つの杯の間は、腕が三本ある形で埋めます。ぎざぎざの線、冠の輪郭、がくの輪郭、杯と杯の間の線は白く残します。
 
 Measured: Frame 29, in hundredths of 150 pixels, the three flowers averaged; the drawing reaches about 104. The rim's hollows are about 97 out and its bumps about 104, nine to a flower. The cup's sides run from the rim's ends, a third of a turn apart, to a foot about 25 out. The zigzag runs between about 61 and 72 out, twelve strokes across the cup. The crown's points reach about 89 out and 18 to each side. The calyx runs from about 10 to 52 out, and its wings reach 28 to each side at 46 out. In the cell the three flowers differ: the lower two are larger than the upper, the calyxes end in different hooks at the middle, the bumps and strokes are uneven, and the two lower flowers meet on one line toward the bottom where the upper pairs part in a narrow wedge. Here one flower is drawn the same on both sides and turned three times, each calyx ends in a point, and the same wedge lies between each pair. The cell's outlines are white gaps here.
 
@@ -4799,7 +4799,7 @@ Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest boo
 
 Rule three bars with round corners, the middle one the widest, and fill the gap between each pair except at its slot, which is closed at its inner end with a half-round. Strike two circles through the same two points, 49 across the radius, so that the space between them is a crescent 5.5 across at its widest, and cut it out of the haze.
 
-角を丸めた棒を三本、中の棒をいちばん長く引きます。棒と棒のすき間は、スロットのところを除いてふさぎ、スロットの奥は半円で閉じます。同じ二点を通る半径約49の円を二つ描いて、その間にできる、いちばん広いところで5.5の三日月を、霞から切り抜きます。
+角を丸めた棒を三本、中の棒をいちばん長く引きます。棒と棒のすき間は、あけておく切れ込みのところを除いてふさぎ、切れ込みの奥は半円で閉じます。同じ二点を通る半径約49の円を二つ描いて、その間にできる、いちばん広いところで5.5の三日月を、霞から切り抜きます。
 
 Measured: Three round-ended bars lie one above the next, the top and bottom ones shifted a little in, and are joined into one haze: the top and middle bars are joined between two short slots, one opening to the left and one to the right, and the middle and bottom bars are open at both ends with a narrow slot at each. A thin crescent is cut out of the haze, curving round its right and lower side from the top bar down to the middle bar. In the printed cell the haze is about 870 wide and 740 high, the bars about 205 to 245 high, and the crescent about 580 from tip to tip and about 33 across at its widest. The printed bars are uneven at their ends, and the drawing makes them plain rounded bars.
 
@@ -6781,7 +6781,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Frame 21 of the 1892 crest book, left page, row three, first column from the right: 宝むすび. One broad cord makes two curled end loops and four rounded hairpins. Three parallel runs rise, and three fall. Each turn is tangent to its runs, and the whole knot keeps the cell's slight tilt. At the nine crossings the cord alternates over and under. A narrow ruled clearance on either side of the upper run cuts the one underneath.
 
-明治25年の紋帳、第21コマ左頁、三段目の右から一列目「宝むすび」を作図しました。幅のある一本のひもで、左右に二つの輪をつくり、四か所で丸く折り返します。右上がりと右下がりの平行な直線を三本ずつ引き、曲がりの円弧を直線に接するようにつなぎます。全体は本の図と同じようにわずかに傾けます。九つの交差では、ひもが上下を交互に通ります。上を通るひもの両側に平行な線を引き、下のひもとの間に細い白を残します。
+明治25年の紋帳、第21コマ左頁、三段目の右から一列目「宝むすび」を作図しました。幅のある一本の紐で、左右に二つの輪をつくり、四か所で丸く折り返します。右上がりと右下がりの平行な直線を三本ずつ引き、曲がりの円弧を直線に接するようにつなぎます。全体は本の図と同じようにわずかに傾けます。九つの交差では、紐が上下を交互に通ります。上を通る紐の両側に平行な線を引き、下の紐との間に細い白を残します。
 
 Measured: 伊呂波分新撰紋帳 (1892), NDL 780550, frame 21, left page, third row, first column from the right, 宝むすび. The printed knot is about 275 pixels wide and 180 high. The cord is about 19 pixels wide through its straights, which gives 13 units on the 200-unit page. The two line directions are about 38 and 34 degrees to the horizontal, read as a pair at 36 degrees with the whole knot turned two degrees. The hairpin centres stand about 31 units out to either side. The turns are rounded to middle radii 14.5 at the four hairpins and 15 at the two end loops. The three runs in each direction are spaced at the width of a hairpin, so their edges meet each turn tangentially. The narrow white clearances name the visible overpass at each of the nine crossings.
 
@@ -8181,7 +8181,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Four rails cross square to make a well curb, turned half a right angle so that it stands on a corner. Each rail is about as wide as the square hole is across, and its ends stand out about a fifth of its half-length past the crossings. The outermost corners stand on the outer circle.
 
-四本の材を直角に組んで井筒を作り、半分の直角だけ回して隅で立てます。材の幅は中央の正方形の穴の幅とほぼ同じで、材の端は、交わるところから材の半分の長さの5分の1ほど外に出ます。いちばん外の角は外円の上に置きます。
+四本の材を直角に組んで井筒を作り、45度回して隅で立てます。材の幅は中央の正方形の穴の幅とほぼ同じで、材の端は、交わるところから材の半分の長さの5分の1ほど外に出ます。いちばん外の角は外円の上に置きます。
 
 Measured: Measured from the book's cell, in its pixels, with the print turned upright (its bars lie about 5 degrees past a half right angle, taken as exactly a half): the square hole 64 across from the middle of one printed line to the middle of the other (59.8 between their facing edges); the outer edges of the two upright bars 188.6 apart and of the two level bars 190 apart, taken as square, 94.3 from the middle; the bars' ends 238.4 apart, 119.1 from the middle. The print is a little off square and off round; the drawing takes the hole 30 from the middle to its edges, the bars' outer edges 94 and their ends 119, so that the bars are 64 wide and the ends stand out 25 past the crossings.
 

@@ -419,7 +419,7 @@ export const takaraMusubi = defineCrest({
   aliases: ["takara musubi", "takaramusubi", "treasure knot", "endless knot", "宝むすび", "結び"],
   construction: {
     en: "Frame 21 of the 1892 crest book, left page, row three, first column from the right: 宝むすび. One broad cord makes two curled end loops and four rounded hairpins. Three parallel runs rise, and three fall. Each turn is tangent to its runs, and the whole knot keeps the cell's slight tilt. At the nine crossings the cord alternates over and under. A narrow ruled clearance on either side of the upper run cuts the one underneath.",
-    ja: "明治25年の紋帳、第21コマ左頁、三段目の右から一列目「宝むすび」を作図しました。幅のある一本のひもで、左右に二つの輪をつくり、四か所で丸く折り返します。右上がりと右下がりの平行な直線を三本ずつ引き、曲がりの円弧を直線に接するようにつなぎます。全体は本の図と同じようにわずかに傾けます。九つの交差では、ひもが上下を交互に通ります。上を通るひもの両側に平行な線を引き、下のひもとの間に細い白を残します。",
+    ja: "明治25年の紋帳、第21コマ左頁、三段目の右から一列目「宝むすび」を作図しました。幅のある一本の紐で、左右に二つの輪をつくり、四か所で丸く折り返します。右上がりと右下がりの平行な直線を三本ずつ引き、曲がりの円弧を直線に接するようにつなぎます。全体は本の図と同じようにわずかに傾けます。九つの交差では、紐が上下を交互に通ります。上を通る紐の両側に平行な線を引き、下の紐との間に細い白を残します。",
   },
   source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "left page, third row, first column from the right: 宝むすび", ja: "左頁、三段目、右から一列目「宝むすび」" }, read: "2026-11-29", measured: true },
   build(c) {
