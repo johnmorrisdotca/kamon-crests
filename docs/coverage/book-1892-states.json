@@ -3448,7 +3448,10 @@
       "status": "missing"
     },
     "27-L-1-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-kara-kan"
+      ]
     },
     "27-L-1-3": {
       "status": "drawn",
@@ -6383,8 +6386,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 825,
-      "missing": 387,
+      "drawn": 826,
+      "missing": 386,
       "held": 84
     },
     "frames": {
@@ -6522,8 +6525,8 @@
       },
       "27": {
         "cells": 32,
-        "drawn": 19,
-        "missing": 13,
+        "drawn": 20,
+        "missing": 12,
         "held": 0
       },
       "28": {
@@ -6902,8 +6905,8 @@
       },
       "27L": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 5,
+        "drawn": 12,
+        "missing": 4,
         "held": 0
       },
       "28R": {
