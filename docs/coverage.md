@@ -70,7 +70,6 @@ Families, the ones with the most still to draw first:
 | 茄子 Eggplant | 0 | 3 | 3 |
 | 柿 Persimmon | 0 | 3 | 3 |
 | 大根 Radish (daikon) | 0 | 3 | 3 |
-| 梔子 Gardenia | 2 | 5 | 3 |
 | 茶の実 Tea fruit | 10 | 13 | 3 |
 | 杏葉 Apricot leaf | 0 | 2 | 2 |
 | 水仙 Narcissus | 0 | 2 | 2 |
@@ -82,6 +81,7 @@ Families, the ones with the most still to draw first:
 | 薺 Shepherd's purse | 0 | 2 | 2 |
 | 蓮 Lotus | 1 | 3 | 2 |
 | 蕨 Bracken | 3 | 5 | 2 |
+| 梔子 Gardenia | 3 | 5 | 2 |
 | 荻 Silver grass | 0 | 1 | 1 |
 | 花勝見 Hanagatsumi | 0 | 1 | 1 |
 | 葛 Kudzu | 0 | 1 | 1 |
@@ -1101,14 +1101,6 @@ Families, the ones with the most still to draw first:
 - [ ] 割り大根 (wari daikon) — Split daikon · tier 1
 - [ ] 違い大根 (chigai daikon) — Crossed daikon · tier 2
 
-### 梔子 (Gardenia): 2 of 5
-
-- [x] 丸に三つ梔子 (maru ni mitsu kuchinashi) — Three gardenias in a circle · tier 3 → `maru-ni-mitsu-kuchinashi`
-- [x] 三つ割り梔子 (mitsu wari kuchinashi) — Three-part gardenia · tier 3 → `mitsuwari-kuchinashi`
-- [ ] 梔子 (kuchinashi) — Gardenia · tier 3
-- [ ] 梔子菱 (kuchinashibishi) — Gardenia lozenge · tier 3
-- [ ] 三つ組み梔子 (mitsugumi kuchinashi) — Three linked gardenias · tier 3
-
 ### 茶の実 (Tea fruit): 10 of 13
 
 - [x] 太輪に片もみ茶の実 (futowa ni katamomi cha no mi) — Katamomi tea fruit in a thick ring · ours only, not in the list → `futowa-ni-katamomi-cha-no-mi`
@@ -1178,6 +1170,14 @@ Families, the ones with the most still to draw first:
 - [x] 三つ割り蕨 (mitsu wari warabi) — Three-part bracken · ours only, not in the list → `mitsuwari-warabi`
 - [ ] 蕨 (warabi) — Bracken · tier 2
 - [ ] 五つ蕨 (itsutsu warabi) — Five bracken fronds · tier 3
+
+### 梔子 (Gardenia): 3 of 5
+
+- [x] 梔子菱 (kuchinashibishi) — Gardenia lozenge · tier 3 → `kuchinashi-bishi`
+- [x] 丸に三つ梔子 (maru ni mitsu kuchinashi) — Three gardenias in a circle · tier 3 → `maru-ni-mitsu-kuchinashi`
+- [x] 三つ割り梔子 (mitsu wari kuchinashi) — Three-part gardenia · tier 3 → `mitsuwari-kuchinashi`
+- [ ] 梔子 (kuchinashi) — Gardenia · tier 3
+- [ ] 三つ組み梔子 (mitsugumi kuchinashi) — Three linked gardenias · tier 3
 
 ### 荻 (Silver grass): 0 of 1
 

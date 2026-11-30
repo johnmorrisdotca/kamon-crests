@@ -3532,7 +3532,10 @@
       ]
     },
     "27-L-4-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kuchinashi-bishi"
+      ]
     },
     "28-R-1-1": {
       "status": "drawn",
