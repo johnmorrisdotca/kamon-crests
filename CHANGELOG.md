@@ -23,6 +23,7 @@ All notable changes to this project are written here. The format follows
 
 - **三つ盛り亀甲に花菱 (`mitsumori-kikko-ni-hanabishi`).** Redrawn with the inset band weights and rounded flowers measured from its own three-shell cell in frame 41 of the 1892 crest book.
 - **亀甲に花菱 (`kikko-ni-hanabishi`).** Redrawn with the shell bands and rounded four-petal flower measured from its own cell in frame 41 of the 1892 crest book.
+- **揚羽蝶 (`agehacho`).** Redrawn from its own cell in frame 34 of the 1892 crest book, with two forked tails, a forewing with three eyes, a smaller wing with two, curved veins and bent legs.
 
 ## [0.37.0] - 2026-11-30
 
