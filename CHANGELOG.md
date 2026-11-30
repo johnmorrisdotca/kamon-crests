@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **結び井桁 (`musubi-igeta`).** One cord tied into four equal teardrop loops round a square on its corners, over and under at the corners. Measured from frame 6 of the 1892 crest book.
 - **三つ組合せ山形 (`mitsu-kumiawase-yamagata`).** Three bent bands meet at the centre, each beside the next with a narrow white gap. Measured from frame 28 of the 1892 crest book.
 - **折り合わせ角 (`oriawase-tsuno`).** Two cut horns cross like an X, the one that points right over the other. Measured from frame 23 of the 1892 crest book. The horn is a new part of the parts library (`horn-cut`).
 - **糸輪に細三つ星 (`itowa-ni-hoso-mitsu-boshi`).** Three discs stand round a small hub with a pointed blade in each gap, inside a thread ring. Measured from frame 10 of the 1892 crest book.
