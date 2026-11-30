@@ -1,4 +1,4 @@
-// 中輪に割り亀甲 from frame 40 of the 1892 crest book: a tortoise shell cut across below the middle of a ring, with the quince's
+// 中輪に割り亀甲 from frame 40 of the 1892 crest book: a regular tortoise shell halved below the middle of a ring, with the quince's
 // four-petalled flower cut in half on the same line.
 import type { Builder } from "../../construct/builder.ts";
 import { arcA, carveWhere, disc, inside, rotated, seg, toPath, vadd, vmul } from "../../construct/compass.ts";
@@ -62,8 +62,11 @@ export const chuwaNiWariKikkoBuild = (c: Builder): void => {
   c.precision(3);
   c.ring("ring-thin", 96, 11.25);
   const cut = -34.5;
-  const slope = 0.42;
+  // A regular hexagon with a corner up, halved through its middle on the cut: its roof rises at 30 degrees to twice its
+  // half-width over the square root of three above the cut.
+  const slope = 1 / Math.sqrt(3);
+  const shell = (a: number): Shell => ({ a, top: cut + (2 * a) / Math.sqrt(3) });
   // The flower first, so that the cut is ruled for it: the shell, inked after, ends on the same line.
-  splitFlower(c, cut, 1.21, UP, SHORT);
-  splitShell(c, cut, slope, { a: 74, top: 58.6 }, { a: 49, top: 29 }, { a: 41.5, top: 21.1 }, 2.4);
+  splitFlower(c, cut, 1.12, UP, SHORT);
+  splitShell(c, cut, slope, shell(74), shell(49), shell(41.5), 2.4);
 };

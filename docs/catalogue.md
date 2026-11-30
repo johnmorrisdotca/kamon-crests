@@ -765,7 +765,7 @@
 | 184 | `bishamon-kikko` | 毘沙門亀甲 | Bishamon tortoise shell | kikko | arrangement | none | tortoise-shell ×3 | 2086 |
 | 526 | `mitsu-kikko-kuzushi` | 三つ亀甲崩し | Three open tortoise shells | kikko | arrangement | none | tortoise-shell ×3 | 319 |
 | 527 | `mitsuyori-kikko-mochi` | 三つ寄り亀甲持ち | Three gathered tortoise shells with round openings | kikko | arrangement | none | tortoise-shell ×3 | 529 |
-| 917 | `chuwa-ni-wari-kikko` | 中輪に割り亀甲 | Split tortoise shell in a medium ring | kikko | combination | ring-thin | tortoise-shell ×1, karahana ×1 | 1138 |
+| 917 | `chuwa-ni-wari-kikko` | 中輪に割り亀甲 | Split tortoise shell in a medium ring | kikko | combination | ring-thin | tortoise-shell ×1, karahana ×1 | 1142 |
 | 726 | `itowa-ni-kikko-kuzushi` | 糸輪に亀甲崩し | Stylised tortoise shell in a thread ring | kikko | combination | ring-thread | tortoise-shell ×2, flower-lozenge ×2 | 3211 |
 | 727 | `mitsuwari-kumiawase-kikko` | 三つ割り組合せ亀甲 | Three-way split joined tortoise shells | kikko | combination | none | tortoise-shell ×3, flower-lozenge ×3 | 3825 |
 | 78 | `shippo` | 七宝 | Seven treasures | shippo | base | none | seven-treasures ×4 | 853 |
