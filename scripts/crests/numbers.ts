@@ -909,4 +909,5 @@ export const NUMBERS: Record<string, number> = {
   "chuwa-ni-mitsu-masu": 906,
   "i-no-ji-bishi": 907,
   "itowa-ni-sayagata-inazuma": 908,
+  "mitsu-ken-hiiragi": 909,
 };
