@@ -23,6 +23,7 @@ All notable changes to this project are written here. The format follows
 - **結び井桁 (`musubi-igeta`).** One cord tied into four equal teardrop loops round a square on its corners, over and under at the corners. Measured from frame 6 of the 1892 crest book.
 - **違い紅葉 (`chigai-momiji`).** Two upright maple leaves with curved stems crossing below, measured from frame 45 of the 1892 crest book.
 - **細輪に結び四つ目 (`hosowa-ni-musubi-yotsume`).** One broad cord tied into four square loops round a small square hole, the loops' holes the four eyes, in a thin ring. Measured from frame 19 of the 1892 crest book.
+- **横見梅 (`yokomi-ume`).** A plum blossom seen from the side, with five petals, a fan of stamens and a curved stalk. Measured from frame 25 of the 1892 crest book.
 
 ### Changed
 
