@@ -21,6 +21,13 @@ export interface HanabishiPetal {
   lobes: Circle[];
   stamen: [Circle, Circle];
 }
+export interface HanabishiProfile {
+  up: HanabishiPetal;
+  side: HanabishiPetal;
+  between: V;
+  notch: number;
+}
+
 /** The petal that points up: the short one. */
 export const HANABISHI_UP: HanabishiPetal = {
   lobes: [{ c: [0, 53], r: 19 }, { c: [30, 47], r: 16 }, { c: [-30, 47], r: 16 }],
@@ -56,13 +63,16 @@ const beside = (to: V, off: number): Piece => {
   return ruled(n, [to[0] + n[0], to[1] + n[1]]);
 };
 
+const HANABISHI: HanabishiProfile = { up: HANABISHI_UP, side: HANABISHI_SIDE, between: BETWEEN, notch: NOTCH };
+
 /**
  * The flower lozenge, 花菱: four petals about a round middle, the two at the sides longer than the two above and below, so
  * that the flower fills a lozenge. A petal is three round lobes on a circle about the centre; a white line runs between any
  * two petals, a white stamen lies along each from the middle, and the middle is a disc with a white dot in a white ring.
  * The petal that points up and the one that points right are built in full, and the other two where they stand.
  */
-export const hanabishiBuild = (c: Builder, part: string, reach: number, at: V = [0, 0], turn = 0): void => flowerBuild(c, part, reach, at, HANABISHI_UP, HANABISHI_SIDE, BETWEEN, NOTCH, turn);
+export const hanabishiBuild = (c: Builder, part: string, reach: number, at: V = [0, 0], turn = 0, profile = HANABISHI): void =>
+  flowerBuild(c, part, reach, at, profile.up, profile.side, profile.between, profile.notch, turn);
 
 /** The petal a quarter turn clockwise. */
 const quarter = (one: HanabishiPetal): HanabishiPetal => {

@@ -3,6 +3,7 @@ import type { Builder } from "../construct/builder.ts";
 import { C0, ngonPoints, poly } from "../construct/geo.ts";
 import type { Path, Pt } from "../construct/geo.ts";
 import { hanabishiBuild } from "./drawn/hanabishi.ts";
+import type { HanabishiProfile } from "./drawn/hanabishi.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 
@@ -15,10 +16,24 @@ const hexAt = (r: number, at: Pt): Path => poly(ngonPoints(6, r, 0, at));
  * A tortoise-shell hexagon about `at` on the page, built from its outside in: a thick band between the circumradii `r[0]` and
  * `r[1]`, a thin line between `r[2]` and `r[3]`, and the flower lozenge inside, its side petals reaching `reach` from the middle.
  */
-const kikkoHanabishi = (c: Builder, at: Pt, r: [number, number, number, number], reach: number): void => {
+const kikkoHanabishi = (c: Builder, at: Pt, r: [number, number, number, number], reach: number, flower?: HanabishiProfile): void => {
   c.fill("frame", hexAt(r[0], at).join(hexAt(r[1], at)), "evenodd");
   c.fill("frame", hexAt(r[2], at).join(hexAt(r[3], at)), "evenodd");
-  hanabishiBuild(c, "flower-lozenge", reach, [at[0] - C0[0], C0[1] - at[1]]);
+  hanabishiBuild(c, "flower-lozenge", reach, [at[0] - C0[0], C0[1] - at[1]], 0, flower);
+};
+
+// The four rounded petals in the shell cells at 41 R2 C2 and 41 R1 C2.
+const SHELL_FLOWER: HanabishiProfile = {
+  up: {
+    lobes: [{ c: [0, 64], r: 21 }, { c: [30, 54], r: 18 }, { c: [-30, 54], r: 18 }],
+    stamen: [{ c: [35, 21], r: 37 }, { c: [-35, 21], r: 37 }],
+  },
+  side: {
+    lobes: [{ c: [78, 0], r: 22 }, { c: [65, 33], r: 18 }, { c: [65, -33], r: 18 }],
+    stamen: [{ c: [33, 46], r: 50 }, { c: [33, -46], r: 50 }],
+  },
+  between: [50, 50],
+  notch: 77,
 };
 
 export const kikkoNiHanabishi = defineCrest({
@@ -31,13 +46,14 @@ export const kikkoNiHanabishi = defineCrest({
   families: [],
   aliases: ["hanabishi in a tortoise shell", "kikko hanabishi"],
   construction: {
-    en: "A tortoise-shell hexagon, one corner up: a thick band, a narrow white line, a thin line, and inside it the flower lozenge, its side petals a narrow white line from the thin one.",
-    ja: "角を上にした亀甲です。太い帯、細い白線、細い線の順に重ね、その内側に花菱を収めます。左右の花びらの先は、細い線から白線一本分だけ離します。",
+    en: "A tortoise-shell hexagon, one corner up: a thick band, a narrow white line, a thin line, and inside it the flower lozenge, four round petals filling the opening inside the thin band, leaving a narrow line of paper.",
+    ja: "角を上にした亀甲です。太い帯、細い白線、細い線の順に重ね、その内側に花菱を収めます。丸みのある四枚の花びらが細い帯の内側を満たし、まわりに細い白を残します。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, second row, second column counted from the right: 亀甲, a hexagon of one thick and two thin lines round a four-petalled flower (measured, and drawn with compass and ruler)", ja: "右頁、二段目、右から二列目「亀甲」（太い線一本と細い線二本の六角形に、四枚の花びらの花が入った形。寸法を測り、コンパスと定規で描いたもの）" }, read: READ_AT, measured: true },
+  measured: "The labelled 亀甲 in the 1892 crest book at 41 R2 C2 gives the shell and flower sizes. With the outer corner radius set to 92, the inner edge of the broad band is at 59 and the narrow band runs between radii 52 and 49.5. The four-petal flower is about 0.85 as high as it is wide. It reaches 40.5 sideways and 34.4 above and below its centre, with the petal lobes set from the print and a narrow paper gap inside the thin band. The two sides of the shell are averaged and set out as regular hexagons.",
+  source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, second row, second column counted from the right: 亀甲, a hexagon of one thick and two thin lines round a four-petalled flower (measured, and drawn with compass and ruler)", ja: "右頁、二段目、右から二列目「亀甲」（太い線一本と細い線二本の六角形に、四枚の花びらの花が入った形。寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   build(c) {
     c.stepRound(92);
-    kikkoHanabishi(c, C0, [92, 64, 59, 54], 44);
+    kikkoHanabishi(c, C0, [92, 59, 52, 49.5], 40.5, SHELL_FLOWER);
   },
 });
 
