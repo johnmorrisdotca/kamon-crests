@@ -54,7 +54,7 @@ Families, the ones with the most still to draw first:
 | 丁子 Clove | 22 | 30 | 8 |
 | 芦 Reed | 0 | 7 | 7 |
 | 菖蒲 Iris (shobu) | 0 | 7 | 7 |
-| 竹 Bamboo | 0 | 7 | 7 |
+| 竹 Bamboo | 1 | 7 | 6 |
 | 鉄線 Clematis | 2 | 8 | 6 |
 | 杜若 Rock iris (kakitsubata) | 3 | 9 | 6 |
 | 粟 Millet | 1 | 6 | 5 |
@@ -957,13 +957,13 @@ Families, the ones with the most still to draw first:
 - [ ] 丸に菖蒲 (maru ni shōbu) — Iris in a circle · tier 3
 - [ ] 丸に菖蒲革 (maru ni shōbu gawa) — Iris-leather pattern in a circle · tier 3
 
-### 竹 (Bamboo): 0 of 7
+### 竹 (Bamboo): 1 of 7
 
+- [x] 抱き竹の丸 (daki take no maru) — Embracing bamboo in a ring · tier 3 → `daki-take-no-maru`
 - [ ] 竹 (take) — Bamboo · tier 1
 - [ ] 竹に雀 (take ni suzume) — Sparrows on bamboo · tier 1 · houses 伊達
 - [ ] 切り竹 (kiri take) — Cut bamboo · tier 2
 - [ ] 切竹矢筈十字 (kiri take yahazu jū ji) — Cut bamboo, notch and cross · tier 3
-- [ ] 抱き竹の丸 (daki take no maru) — Embracing bamboo in a ring · tier 3
 - [ ] 二本竹 (nihon take) — Two bamboo stalks · tier 3
 - [ ] 三つ竹輪違い (mitsu take wa chigai) — Three linked bamboo rings · tier 3
 

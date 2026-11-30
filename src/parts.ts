@@ -90,6 +90,7 @@ export const MOTIFS: readonly MotifTerm[] = [
   m("plant", t("bellflower", "Bellflower", "桔梗", "ききょう", "kikyō", "A star-shaped flower of five pointed petals; the Toki and Akechi's crest.", "五枚の尖った花びらを持つ星形の花で、土岐氏・明智氏の紋です。")),
   m("plant", t("sword-leaf", "Water plantain", "沢瀉", "おもだか", "omodaka", "A marsh plant with arrow-shaped leaves; warriors liked its name, which suggests \"face up\" in front of a foe.", "矢じり形の葉をつける水辺の草で、名が「面高」に通じることから武家に好まれました。")),
   m("plant", t("oak", "Oak", "柏", "かしわ", "kashiwa", "A tree whose long lobed leaves wrapped food offered to the gods.", "長く切れ込みのある葉の木で、その葉は神に供える食物を包むのに使われました。")),
+  m("plant", t("bamboo", "Bamboo", "竹", "たけ", "take", "Jointed canes bearing sprays of long, narrow leaves.", "節のある茎に細長い葉を房につけます。")),
   m("plant", t("bamboo-grass", "Bamboo grass", "笹", "ささ", "sasa", "Low bamboo with long narrow leaves, shown as a spray.", "細長い葉をつける丈の低い竹で、葉の房として描かれます。")),
   m("plant", t("dianthus", "Pink (dianthus)", "撫子", "なでしこ", "nadeshiko", "A flower with five broad, finely toothed petals.", "細かい刻みのある幅広い花びらを五枚持つ花です。")),
   m("plant", t("china-pink", "China pink", "石竹", "せきちく", "sekichiku", "A flower with five sharply toothed petals around a round heart.", "縁にとがった刻みのある五枚の花びらが、丸い花芯を囲む花です。")),

@@ -1,3 +1,4 @@
+import { dakiTakeNoMaruBuild } from "./drawn/daki-take-no-maru.ts";
 import { yonezuZasaBuild } from "./drawn/yonezu-zasa.ts";
 import { kameiZasaBuild } from "./drawn/kamei-zasa.ts";
 import { yukimochiNeZasaBuild } from "./drawn/sasa-snow-roots.ts";
@@ -100,4 +101,22 @@ export const yonezuZasa = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "right page, fourth row, second column from the right: 米津ささ", ja: "右頁、四段目、右から二列目「米津ささ」" }, read: "2026-11-28", measured: true },
   placementBuild: { module: new URL("./drawn/yonezu-zasa.ts", import.meta.url), export: "yonezuZasaBuild" },
   build: yonezuZasaBuild,
+});
+
+export const dakiTakeNoMaru = defineCrest({
+  id: "daki-take-no-maru",
+  name: { en: "Embracing bamboo roundel", ja: "抱き竹の丸" },
+  reading: "だきたけのまる",
+  romaji: "daki take no maru",
+  frame: "none",
+  motifs: [{ motif: "bamboo", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["だき竹の丸"],
+  construction: {
+    en: "Two curved bamboo stalks make a circle. A diamond of paper marks the upper join. Two panels with three short scores each bind the lower ends. Each stalk has one fan of three leaves and two fans of five.",
+    ja: "弧を描く二本の竹で丸を作ります。上の合わせ目には菱形の白を残し、下は三本ずつの刻みを入れた二つの節で結びます。各竹に三枚葉の扇を一つ、五枚葉の扇を二つ置きます。",
+  },
+  measured: "Frame 37 L2 C2 gives an outer cane radius of 89.8 and an inner radius of 67.1 on the 200-unit page. The three fan roots on one cane stand at radius 72.5, turned 28, 66 and 116 degrees from the top. The other cane and its fans reflect them. One lens gives all the blades, with the longest blade along each fan's middle.",
+  source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "left page, second row, second column from the right: だき竹の丸", ja: "左頁、二段目、右から二列目「だき竹の丸」" }, read: "2026-11-29", measured: true },
+  build: dakiTakeNoMaruBuild,
 });
