@@ -986,6 +986,7 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 三つ剣柊 (`mitsu-ken-hiiragi`) was measured from frame 44 of the 1892 crest book (right page, second row, second column from the right: 三ッけんひいらぎ).
 結び井桁 (`musubi-igeta`) was measured from frame 6 of the 1892 crest book (right page, second row, third column from the right).
 違い紅葉 (`chigai-momiji`) was measured from frame 45 of the 1892 crest book (right page, first row, first column from the right).
+中巴菱 (`chu-tomoe-bishi`) was measured from frame 11 of the 1892 crest book (right page, second row, fourth column from the right).
 
 ## Not copyright: two notes on the crests themselves
 

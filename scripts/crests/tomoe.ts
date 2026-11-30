@@ -4,7 +4,7 @@ import { DEG, arcTo, circleCircle, nearest, onPage, toPath, touch } from "../con
 import type { Circle, Placing, Region, V } from "../construct/compass.ts";
 import { READ, SHINSEN_MONCHO } from "./books.ts";
 import { rightThreeTomoe, tomoePlateBuild } from "./drawn/tomoe-plate.ts";
-import { itakuraTomoeUnit, ringedThreeTomoe, tomoeRimBuild } from "./drawn/tomoe-rim.ts";
+import { itakuraTomoeUnit, ringedThreeTomoe, tomoeBishiBuild, tomoeRimBuild } from "./drawn/tomoe-rim.ts";
 import { defineCrest, fam } from "./util.ts";
 
 // The three-comma tomoe as the compass lays it out, the outer circle 100 about the centre and one unit a hundredth of its radius.
@@ -312,5 +312,25 @@ export const tomoeShichiyo = defineCrest({
     c.guideSpokes(6, 0, 65);
     hitotsuBuild(c, false, 31, [0, 0], 94);
     for (const angle of [0, 60, 120, 180, 240, 300]) hitotsuBuild(c, false, 31, spoke(65, angle), 94);
+  },
+});
+
+export const chuTomoeBishi = defineCrest({
+  id: "chu-tomoe-bishi",
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, second row, fourth column from the right: 中巴びし (measured, and drawn with compass and ruler)", ja: "右頁、二段目、右から四列目「中巴びし」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
+  measured: "Measured from the book's cell, in its pixels. The ring's outer edge is 148.9 from its middle and its inner line's middle 137.5, so the ring is 11.4 across (0.077 of the outer radius). A lozenge drawn in one thin line, about 4 across, stands in it with its corners on the level and upright lines through the middle: 130.5 out to the side corners and 98 up to the top and bottom ones (0.75 as high as wide), its side corners almost touching the ring. Inside it a left three-comma tomoe of the same hand as 丸に三ッともゑ beside it fills the circle that fits in the lozenge, about 74 out. On the 96 of the layout circle the drawing takes the ring 7.4 wide, the lozenge 84 and 63 to the middle of a line 2.4 wide, and the tomoe of 丸に左三つ巴 47 out, turned 40 degrees clockwise as printed.",
+  name: { en: "Tomoe lozenge in a ring", ja: "中巴菱" },
+  reading: "ちゅうともえびし",
+  romaji: "chū tomoebishi",
+  frame: "ring-thin",
+  motifs: [{ motif: "tomoe", count: 3, arrangement: "radial", turn: "left" }, { motif: "diamond", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["中巴びし", "中輪に巴菱"],
+  construction: {
+    en: "Strike the ring. Inside it strike two circles about the middle; where they cut the level and upright lines are the lozenge's corners, wider than high. Rule its four sides through them as a thin line. Inside the lozenge lay the left three-comma tomoe on the circle that fits in it.",
+    ja: "輪を打ちます。その中に中心のまわりの円を二つ描き、横と縦の線と交わるところを、横に長い菱形の角にします。その角を通る四辺を細い線で引きます。菱形の中にちょうど入る円に、左三つ巴を置きます。",
+  },
+  build(c) {
+    tomoeBishiBuild(c, 7.4, 84, 63, 2.4, 47, 40);
   },
 });
