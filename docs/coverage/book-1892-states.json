@@ -4492,7 +4492,10 @@
       "status": "missing"
     },
     "34-R-2-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "agehacho"
+      ]
     },
     "34-R-2-4": {
       "status": "missing"
@@ -6329,8 +6332,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 807,
-      "missing": 404,
+      "drawn": 808,
+      "missing": 403,
       "held": 85
     },
     "frames": {
@@ -6510,8 +6513,8 @@
       },
       "34": {
         "cells": 32,
-        "drawn": 13,
-        "missing": 18,
+        "drawn": 14,
+        "missing": 17,
         "held": 1
       },
       "35": {
@@ -6926,8 +6929,8 @@
       },
       "34R": {
         "cells": 16,
-        "drawn": 6,
-        "missing": 10,
+        "drawn": 7,
+        "missing": 9,
         "held": 0
       },
       "34L": {

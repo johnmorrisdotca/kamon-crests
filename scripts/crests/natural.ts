@@ -2,8 +2,8 @@
 import { C0, CX, Path, R, circle, curveThrough, lens, polar } from "../construct/geo.ts";
 import { slit } from "../construct/motifs.ts";
 import type { Pt } from "../construct/geo.ts";
+import { agehaBookBuild } from "./drawn/ageha-book.ts";
 import { maruNiAgehaBookBuild } from "./drawn/ageha-ring-book.ts";
-import { agehaBuild } from "./drawn/ageha.ts";
 import { sagariFujiBuild } from "./drawn/fuji.ts";
 import { usagiBuild } from "./drawn/usagi.ts";
 import { defineCrest, fam } from "./util.ts";
@@ -230,14 +230,24 @@ export const agehacho = defineCrest({
   motifs: [{ motif: "butterfly", count: 1, arrangement: "single" }],
   families: [fam("Taira (Heike)", "平家", "へいけ"), fam("Ikeda", "池田", "いけだ")],
   aliases: ["butterfly", "swallowtail", "taira", "cho"],
-  measured: "Proportions measured, as numbers only, from a present-day drawing of 丸に揚羽蝶 and checked against the 1892 crest book (frame 34, 上羽てふ and 丸に上羽てふ); no drawing or outline from either is included. In the drawing the butterfly reaches 0.79 to 0.81 of its ring's outer radius in most directions, as ours does at 0.79. Its tails are two mittens: a finger about 0.08 of that radius wide with a round end and a thumb about 0.07 across, the lower finger's thumb on its outer side; a white bay between the tails, and a round white hole in the lower palm. Its three legs bend at the knee, the shin about 0.11 of the radius long, the thigh short. The book's hindwing rim is wavy, in several scallops; ours has three, cut in deep.",
+  measured: "Measured from 34 R2 C3 上羽てふ in the 1892 crest book. The two forked tails, the forward wing with three eyes, the smaller wing with two, the curved veins and the bent legs follow their positions in the labelled cell.",
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 34,
+    place: { en: "right page, second row, third column from the right: 上羽てふ", ja: "右頁、二段目、右から三列目「上羽てふ」" },
+    read: "2026-11-29",
+    measured: true,
+  },
+  note: {
+    en: "Redrawn from the labelled 上羽てふ in the 1892 crest book, frame 34, right page, second row, third column from the right.",
+    ja: "一八九二年の『伊呂波分新撰紋帳』の第三十四コマ、右頁二段目、右から三列目の「上羽てふ」をもとに描き直しました。",
+  },
   construction: {
-    en: "Seen from the side, every edge an arc of a struck circle or a ruled line. The near forewing stands upright behind a ruled front edge: a band of four round lobes with three eyes, each a ring with two white arcs under it, and at the band's foot three scallops, each a pair of white lines. Below the band the veins are white lines ruled from the centre of the head, a long one to each point of the scallops and a short one between. The far forewing shows at the left with two eyes and a pointed tip. The hindwing lies behind at the right: its veins are arcs of one compass width, their centres stepped along a line, its rim is cut in three deep scallops, and above it stand two mitten tails, each a long finger and a short thumb, a white hole in the lower palm. One feeler curls above the far wing, its stem down the front edge; the other runs along the far wing's foot to a small hook. The head is a dome inside two rings, with a ringed eye; three legs bent at the knee, two blades and three bars are drawn below. Each part is built in turn where it stands: the far forewing first, then the hindwing and the near forewing, then the feelers, the legs, the blades and bars, and the head last.",
-    ja: "横から見た姿で、どの辺も、コンパスで描いた円の弧か、定規で引いた直線です。手前の前翅は、直線の前縁の後ろに立てます。丸い山を四つ並べた帯に目玉模様を三つ（輪と、その下の白い弧二本）入れ、帯の下の縁は、白い線二本ずつの波形を三つ並べます。帯の下の翅脈は、頭の中心から引いた白い線で、波形の角へ長い線を一本ずつ、その間に短い線を入れます。左に、目玉模様二つと尖った先のある奥の前翅がのぞきます。右奥の後翅の翅脈は、同じコンパス幅の弧で、中心を一本の線に沿ってずらして描き、縁を深い波形三つに切り、上に、長い指と短い親指のあるミトンの形の尾を二つつけます。下の尾の手のひらには、丸い白い穴をあけます。触角は、一本を奥の翅の上で巻いて、軸を前縁に沿わせ、もう一本を奥の翅の下の縁に沿わせて小さく曲げます。頭は二重の輪の中の半円で、輪のある目を入れます。下に、ひざで曲がった脚三本、葉の形を二つ、棒を三本描きます。奥の前翅、後翅、手前の前翅の順に、それぞれその場で作図します。そのあと、触角、脚、葉の形、棒を作図し、頭は最後に作図します。",
+    en: "The upright forewing has three ringed spots above bowed divisions and fanned veins. The smaller wing carries another pair of spots. Two forked tails rise above the curved hindwing, and the feelers and bent legs frame the head.",
+    ja: "立てた前翅に輪のある目玉を三つ入れ、その下を弧で分け、翅脈を開きます。小さい前翅にも目玉を二つ入れます。後翅の上に二股の尾を二つ出し、頭のまわりに触角と曲がった脚を置きます。",
   },
-  build(c) {
-    agehaBuild(c, R);
-  },
+  placementBuild: { module: new URL("./drawn/ageha-book.ts", import.meta.url), export: "agehaBookBuild" },
+  build: agehaBookBuild,
 });
 
 export const maruNiAgehacho = defineCrest({
