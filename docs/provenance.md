@@ -9533,6 +9533,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 42 guides, 1 shapes, 50 steps.
 
+## Lozenge of the character イ · イの字菱 (`i-no-ji-bishi`)
+
+A wide lozenge is cut by straight white lines into four folded arms, each with a spike at one corner of the lozenge. The arms turn half a turn about its middle, so the right half is the left half turned. Every line runs on a ruled line, and the horizontal and upright ones are level and upright.
+
+横に広い菱形を、まっすぐな白い線で、四つの折れた腕に分けます。腕はどれも菱形の角の一つに先をとがらせます。右半分は左半分を半回転させた形です。線はすべて定規で引き、横の線は水平に、縦の線は垂直にします。
+
+Measured: Frame 6, in the cell's own pixels from the middle of the lozenge. The lozenge is 160 from the middle to each side corner and 111 to each upright corner, to the outer edge of its printed line. The printed lines are about 4.4 wide and are drawn as white lines of that width. The print is turned about 1.5 degrees and its two halves differ by up to 4 from an exact half turn; the lines are measured and then averaged with their half-turned partners, and the near-level and near-upright ones set level and upright.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 6, left page, second row, second column from the right: イの字ひし (左頁、二段目、右から二列目「イの字ひし」); public domain (保護期間満了); read 2026-11-29.
+
+61 guides, 1 shapes, 66 steps.
+
 ## Pine-bark lozenge in outline · 陰松皮菱 (`kage-matsukawa-bishi`)
 
 A pine-bark lozenge drawn as a band: the band between a stepped lozenge and a smaller one inside it. The outer lozenge's side corners stand on the layout circle, and each of its four sides steps in once, 0.45 of the way from the top or bottom to the side corner. The inner lozenge has the same four steps at the same heights, and every side of both is ruled full length.
