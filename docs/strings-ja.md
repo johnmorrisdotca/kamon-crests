@@ -2105,6 +2105,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-chigai-kuginuki` name | 丸に違い釘抜 (まるにちがいくぎぬき) | Crossed nail pullers in a circle |
 | `maru-ni-chigai-kuginuki` construction | 二つの斜めのかぎ形を輪の中で組みます。それぞれの短く曲がった端が相手の開きに入り、外側の角は輪に近づきます。 | Two diagonal hooked brackets interlock inside a ring. Each one's short turned ends enter the opening of the other, and the outer corners approach the ring. |
 | `maru-ni-chigai-kuginuki` source, place | 右頁、三段目、右から一列目「丸ニ違くぎ抜」 | right page, third row, first column from the right: 丸ニ違くぎ抜 |
+| `itowa-ni-kasane-kuginuki` name | 糸輪に重ね釘抜き (いとわにかさねくぎぬき) | Layered nail pullers in a thin ring |
+| `itowa-ni-kasane-kuginuki` construction | 細い輪を打ち、その中に、小さな四角い穴のある四角の釘抜を正しく立てて置きます。その上に、一回り大きく、小さな菱形の穴のある釘抜を角で立てて重ねます。上の釘抜の縁には細い白を残し、二つの穴が重なるところは、八つ角の小さな白を抜きます。 | Strike a thin ring. Set a square nail puller upright, with a small square hole, and over it one stood on its corner, larger and with a small diamond hole. The one on top leaves a narrow white line round its edges, and where the two holes meet, a small eight-sided space is left clear. |
+| `itowa-ni-kasane-kuginuki` source, place | 左頁、四段目、右から一列目「糸にかさね釘抜」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, first column from the right: 糸にかさね釘抜 (measured, and drawn with compass and ruler) |
 | `kuginuki-kuzushi` name | 釘抜崩し (くぎぬきくずし) | Interlaced rectangular nail pullers |
 | `kuginuki-kuzushi` construction | 横長の輪を縦長の輪に通します。四つの交わりでは上下を交互にし、上の輪の縁に細い白を残します。 | A wide horizontal loop passes through a narrower upright loop. At the four crossings the over-and-under order alternates, leaving a narrow white gap beside each upper edge. |
 | `kuginuki-kuzushi` source, place | 右頁、一段目、右から二列目「釘抜くづし」 | right page, first row, second column from the right: 釘抜くづし |

@@ -3325,7 +3325,10 @@
       ]
     },
     "26-L-4-1": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "itowa-ni-kasane-kuginuki"
+      ]
     },
     "26-L-4-2": {
       "status": "drawn",
@@ -6329,9 +6332,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 807,
+      "drawn": 808,
       "missing": 404,
-      "held": 85
+      "held": 84
     },
     "frames": {
       "5": {
@@ -6462,9 +6465,9 @@
       },
       "26": {
         "cells": 32,
-        "drawn": 23,
+        "drawn": 24,
         "missing": 7,
-        "held": 2
+        "held": 1
       },
       "27": {
         "cells": 32,
@@ -6836,9 +6839,9 @@
       },
       "26L": {
         "cells": 16,
-        "drawn": 11,
+        "drawn": 12,
         "missing": 4,
-        "held": 1
+        "held": 0
       },
       "27R": {
         "cells": 16,

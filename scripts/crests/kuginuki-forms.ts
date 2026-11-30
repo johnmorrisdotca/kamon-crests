@@ -50,7 +50,7 @@ export const itowaNiKasaneKuginuki = defineCrest({
   reading: "いとわにかさねくぎぬき",
   romaji: "itowa ni kasane kuginuki",
   frame: "ring-thin",
-  motifs: [{ motif: PART, count: 2, arrangement: "layered" }],
+  motifs: [{ motif: PART, count: 2, arrangement: "stacked" }],
   families: [],
   aliases: ["糸にかさね釘抜", "糸輪に重ね釘抜"],
   source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "left page, row 4, first column from the right: 糸にかさね釘抜 (measured, and drawn with compass and ruler)", ja: "左頁、四段目、右から一列目「糸にかさね釘抜」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
