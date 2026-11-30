@@ -3103,6 +3103,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 60 guides, 4 shapes, 83 steps.
 
+## Crossed holly leaves in a circle · 丸に違い柊 (`maru-ni-chigai-hiiragi`)
+
+Two holly leaves crossed in a ring, each on a short stalk that runs on to the ring. A leaf's edge, from its tip down, is one circle about a point on the far side of the midrib, the tip's back, then four spines like flames: each a small round bay, a hook along a large circle that climbs from the bay to the point, and a round back from the point down to the next bay. The last back is the foot's round, which meets the midrib under it. The midrib is a white line, and four straight white veins leave it on each side, ruled through grid points, each as long as a circle about its start. The stalk is the space between two upright lines under a level line. Each leaf is turned 49 degrees from upright, and the two cross on the axis. The leaf whose tip is on the right lies over the other, with a white line about it, bounded by circles and lines offset from its edge and by small circles about the points where its pieces meet. The leaf on top is built first, its left half, its stalk, then its right half; then the leaf beneath where it stands.
+
+輪の中に、柊の葉を二枚、交差させて置く紋です。どちらの葉にも短い柄があり、柄は輪までのびます。葉の縁は、先から下へ、まず葉先の背で、これはまん中の線の反対側に中心がある円一つです。そのあと、炎のようなとげが四つ続きます。とげは、小さい丸いへこみ、へこみから先まで上がる大きい円の弧、先から次のへこみまで下がる丸い背でできています。最後の背は葉の下の丸みで、葉の下の端でまん中の線に届きます。まん中の白い葉脈の両側に、まっすぐな白い葉脈を四本ずつ引きます。葉脈は格子点を通る直線で、長さはその始まりを中心にした円までです。柄は、横の直線の下の、二本の縦の直線の間です。葉はどちらも縦から49度かたむけ、二枚は中心線の上で交わります。先が右にある葉を上に重ね、まわりに白い線を残します。白い線は、葉の縁からずらした円と直線、そして縁の部分と部分が出会う点を中心にした小さい円ではさみます。上の葉から作図し、左半分、柄、右半分の順に作ります。そのあと下の葉を、その場で作図します。
+
+Measured: The 丸にちがひ柊 of the 1892 crest book (frame 44, right page, row 3, column 2 from the right), measured as numbers only, in units of the radius of the ring's outer line. The ring's inner line is 0.83 of it. Two holly leaves cross 0.03 under the centre, their midribs about 38 and 43 degrees above level, the leaf whose tip is on the right over the other; each is about 1.4 long, from its tip at the ring's inner line to its foot about 0.6 out, and a short stalk runs on from the foot to the ring. Each side of a leaf has four spines like flames, each curled up toward the tip, about 0.25, 0.34, 0.39 and 0.42 from the midrib, with a round bay about 0.12 deep under each; straight veins leave the midrib on both sides. The book draws it in outline and unevenly: the midrib bows, the spines differ in size from one to the next, and the lines of the leaf beneath run on under the one on top. Ours is regular: the two leaves are the same, the one beneath the mirror of the one on top, each 49 degrees from upright and the same on both sides, its spines 0.24, 0.33, 0.38 and 0.40 out; each leaf is 1.3 long, so that its tip stays inside the ring; solid, as a crest is worn, every printed line a white line, with a white line about the leaf on top.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, right page, third row, second column counted from the right: 丸にちがひ柊 (measured, and drawn with compass and ruler) (右頁、三段目、右から二列目「丸にちがひ柊」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-30.
+
+106 guides, 7 shapes, 141 steps.
+
 ## Five gourds · 五つ瓢箪 (`itsutsu-hyotan`)
 
 Five rounded gourds point their narrow stems toward the open middle.
