@@ -5795,7 +5795,10 @@
       "status": "missing"
     },
     "42-L-3-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsuwari-kage-janome"
+      ]
     },
     "42-L-3-2": {
       "status": "drawn",
@@ -6329,8 +6332,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 807,
-      "missing": 404,
+      "drawn": 808,
+      "missing": 403,
       "held": 85
     },
     "frames": {
@@ -6558,8 +6561,8 @@
       },
       "42": {
         "cells": 32,
-        "drawn": 12,
-        "missing": 16,
+        "drawn": 13,
+        "missing": 15,
         "held": 4
       },
       "43": {
@@ -7028,8 +7031,8 @@
       },
       "42L": {
         "cells": 16,
-        "drawn": 5,
-        "missing": 7,
+        "drawn": 6,
+        "missing": 6,
         "held": 4
       },
       "43R": {

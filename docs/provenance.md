@@ -8837,6 +8837,18 @@ A thick ring: a disc with a round hole in the middle, the hole four tenths of th
 
 2 guides, 1 shapes, 8 steps.
 
+## Three-part shadow snake's eye · 三つ割り陰蛇の目 (`mitsuwari-kage-janome`)
+
+Strike a circle and mark three points on it a third of a turn apart. About each point strike two circles, a large one and a small one, and ink all three circles as thin lines, the large and small ones only inside the first.
+
+円を描き、その円周に三分の一回転ごとに三つの点を取ります。それぞれの点を中心に大小二つの円を描き、三つの円をすべて細い線で墨入れします。大小の円は、はじめの円の内側だけを描きます。
+
+Measured: Measured from the book's cell, in its pixels, at the middle of the printed lines: the outer circle is 165.3 in radius, and its line about 5.4 wide. Three snake's eyes are centred on that circle a third of a turn apart (the fits stand 161 to 170 out and 117, 121 and 1 degrees round), each a circle 148 in radius (0.90 of the outer one) with a second, 56 in radius (0.34), about the same centre; only the parts inside the outer circle are printed, as thin lines. The drawing sets the three centres on the circle at exact thirds, the radii 94.5, 84.5 and 32.5 on the 96 of the layout circle, and the lines 3 wide.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, left page, row 3, first column from the right: 三ッワリ陰じやの目 (measured, and drawn with compass and ruler) (左頁、三段目、右から一列目「三ッワリ陰じやの目」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+14 guides, 1 shapes, 24 steps.
+
 ## Five twisted snake's eyes · 五つ捻じ蛇の目 (`itsutsu-neji-janome`)
 
 Five pierced eyes overlap in a turning arrangement, each masking part of the eye behind it.

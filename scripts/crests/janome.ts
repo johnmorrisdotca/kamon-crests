@@ -1,6 +1,6 @@
 import { cell } from "./kaku-meyui.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
-import { itsutsuNejiJanomeBuild, kenUmeJanomeBuild, nanatsuJanomeBuild } from "./drawn/janome.ts";
+import { itsutsuNejiJanomeBuild, kenUmeJanomeBuild, mitsuwariKageJanomeBuild, nanatsuJanomeBuild } from "./drawn/janome.ts";
 import { defineCrest } from "./util.ts";
 
 export const nanatsuJanome = defineCrest({
@@ -54,4 +54,28 @@ export const kenUmeJanome = defineCrest({
     ja: "外の五つの蛇の目を短い軸で中央の小さな蛇の目につなぎます。外の蛇の目の間に、先が広がって角のある剣を五本置きます。",
   },
   build: kenUmeJanomeBuild,
+});
+
+export const mitsuwariKageJanome = defineCrest({
+  id: "mitsuwari-kage-janome",
+  name: { en: "Three-part shadow snake's eye", ja: "三つ割り陰蛇の目" },
+  reading: "みつわりかげじゃのめ",
+  romaji: "mitsuwari kage janome",
+  frame: "none",
+  motifs: [{ motif: "snake-eye", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッワリ陰じやの目", "三つ割り蛇の目"],
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 42,
+    place: { en: "left page, row 3, first column from the right: 三ッワリ陰じやの目 (measured, and drawn with compass and ruler)", ja: "左頁、三段目、右から一列目「三ッワリ陰じやの目」（寸法を測り、コンパスと定規で描いたもの）" },
+    read: "2026-11-29",
+    measured: true,
+  },
+  measured: "Measured from the book's cell, in its pixels, at the middle of the printed lines: the outer circle is 165.3 in radius, and its line about 5.4 wide. Three snake's eyes are centred on that circle a third of a turn apart (the fits stand 161 to 170 out and 117, 121 and 1 degrees round), each a circle 148 in radius (0.90 of the outer one) with a second, 56 in radius (0.34), about the same centre; only the parts inside the outer circle are printed, as thin lines. The drawing sets the three centres on the circle at exact thirds, the radii 94.5, 84.5 and 32.5 on the 96 of the layout circle, and the lines 3 wide.",
+  construction: {
+    en: "Strike a circle and mark three points on it a third of a turn apart. About each point strike two circles, a large one and a small one, and ink all three circles as thin lines, the large and small ones only inside the first.",
+    ja: "円を描き、その円周に三分の一回転ごとに三つの点を取ります。それぞれの点を中心に大小二つの円を描き、三つの円をすべて細い線で墨入れします。大小の円は、はじめの円の内側だけを描きます。",
+  },
+  build: mitsuwariKageJanomeBuild,
 });
