@@ -2254,7 +2254,10 @@
       "status": "held"
     },
     "19-L-1-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hosowa-ni-musubi-yotsume"
+      ]
     },
     "19-L-2-1": {
       "status": "missing"
@@ -6359,8 +6362,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 817,
-      "missing": 395,
+      "drawn": 818,
+      "missing": 394,
       "held": 84
     },
     "frames": {
@@ -6450,8 +6453,8 @@
       },
       "19": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 6,
+        "drawn": 23,
+        "missing": 5,
         "held": 4
       },
       "20": {
@@ -6782,8 +6785,8 @@
       },
       "19L": {
         "cells": 16,
-        "drawn": 7,
-        "missing": 6,
+        "drawn": 8,
+        "missing": 5,
         "held": 3
       },
       "20R": {
