@@ -7,8 +7,6 @@ import type { HanabishiProfile } from "./drawn/hanabishi.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 
-const READ_AT = "2026-11-25";
-
 /** A hexagon with a corner up about `at`: `r` is its circumradius. */
 const hexAt = (r: number, at: Pt): Path => poly(ngonPoints(6, r, 0, at));
 
