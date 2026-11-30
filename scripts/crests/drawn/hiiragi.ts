@@ -117,11 +117,12 @@ export const narabiHiiragiBuild = (c: Builder, part: string, room: number): void
  * The crossed pair's leaf, 違い柊, in its own frame, the two leaves crossing at its centre: the right edge from the tip down. The
  * tip's back is one circle about a point left of the midrib. Then four spines like flames, each a small round bay, a hook along
  * a large circle that climbs from the bay to the point, and a round back from the point down to the next bay; the last back is
- * the round of the foot, which meets the midrib under it. `enter`, `leave` and `point` are near where the edge enters a bay,
+ * the foot, one large circle about a point across the midrib, which narrows the leaf to its stalk's width at an upright line and
+ * a level line closes it there. `enter`, `leave` and `point` are near where the edge enters a bay,
  * leaves it and turns at the point.
  */
 const CROSS_TIP: Circle = { c: [-28, 59], r: 41 };
-const CROSS_FOOT: Circle = { c: [8, -23], r: 40 };
+const CROSS_FOOT: Circle = { c: [-14, -17], r: 60 };
 const CROSS_SPINES: { bay: Circle; hook: Circle; back: Circle; enter: V; leave: V; point: V }[] = [
   { bay: { c: [17, 59], r: 5 }, hook: { c: [-13, 81], r: 42 }, back: { c: [9, 57], r: 25 }, enter: [13, 62], leave: [21, 57], point: [28, 73] },
   { bay: { c: [26, 33], r: 5 }, hook: { c: [0, 55], r: 39 }, back: { c: [16, 32], r: 26 }, enter: [22, 36], leave: [30, 31], point: [38, 46] },
@@ -130,13 +131,15 @@ const CROSS_SPINES: { bay: Circle; hook: Circle; back: Circle; enter: V; leave: 
 ];
 /** The veins: white lines ruled from the midrib through a grid point in the spine's root, each as long as a circle about its start. */
 const CROSS_VEINS: [V, V][] = [
+  [[0, 56], [8, 68]],
   [[0, 30], [20, 46]],
   [[0, 6], [27, 22]],
   [[0, -20], [32, -6]],
   [[0, -46], [34, -30]],
+  [[0, -62], [20, -50]],
 ];
 /** The stalk: between two upright lines, from a level line under the foot down to the room's edge. */
-const CROSS_STEM = { half: 4, top: -64, foot: -110 };
+const CROSS_STEM = { half: 4, top: -76, foot: -110 };
 /** The crossed pair's leaves are drawn 1.1 times the room's hundredths, each turned 49 degrees from upright, crossing on the axis 4 under the centre. */
 const CROSS = { k: 1.1, turn: 49, y: -4 };
 
@@ -152,7 +155,9 @@ const crossEdge = (): Piece[] => {
     run.push(shortArc(back, at, into), arcTo(bay, into, out, true), shortArc(hook, out, tip));
     [at, back] = [tip, next];
   }
-  run.push(shortArc(back, at, [0, CROSS_FOOT.c[1] - Math.sqrt(CROSS_FOOT.r ** 2 - CROSS_FOOT.c[0] ** 2)]));
+  const h = CROSS_STEM.half;
+  const narrow: V = [h, CROSS_FOOT.c[1] - Math.sqrt(CROSS_FOOT.r ** 2 - (h - CROSS_FOOT.c[0]) ** 2)];
+  run.push(shortArc(back, at, narrow), seg(narrow, [0, narrow[1]]));
 
   return run;
 };
