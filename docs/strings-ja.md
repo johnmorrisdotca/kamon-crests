@@ -2780,6 +2780,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `janome` name | 蛇の目 (じゃのめ) | Snake's eye |
 | `janome` construction | 太い輪です。円の中央に丸い穴をあけ、穴の直径を円の10分の4にします。 | A thick ring: a disc with a round hole in the middle, the hole four tenths of the disc across. |
 | `janome` family | 加藤 (かとう) | Kato |
+| `mitsuwari-kage-janome` name | 三つ割り陰蛇の目 (みつわりかげじゃのめ) | Three-part shadow snake's eye |
+| `mitsuwari-kage-janome` construction | 円を描き、その円周に三分の一回転ごとに三つの点を取ります。それぞれの点を中心に大小二つの円を描き、三つの円をすべて細い線で墨入れします。大小の円は、はじめの円の内側だけを描きます。 | Strike a circle and mark three points on it a third of a turn apart. About each point strike two circles, a large one and a small one, and ink all three circles as thin lines, the large and small ones only inside the first. |
+| `mitsuwari-kage-janome` source, place | 左頁、三段目、右から一列目「三ッワリ陰じやの目」（寸法を測り、コンパスと定規で描いたもの） | left page, row 3, first column from the right: 三ッワリ陰じやの目 (measured, and drawn with compass and ruler) |
 | `itsutsu-neji-janome` name | 五つ捻じ蛇の目 (いつつねじじゃのめ) | Five twisted snake's eyes |
 | `itsutsu-neji-janome` construction | 丸い穴のある五つの蛇の目を、隣の一部を隠しながら回るように重ねます。 | Five pierced eyes overlap in a turning arrangement, each masking part of the eye behind it. |
 | `itsutsu-neji-janome` source, place | 左頁、三段目、右から二列目「捻ぢじやの目」 | left page, third row, second column from the right: 捻ぢじやの目 |

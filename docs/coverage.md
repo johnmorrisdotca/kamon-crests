@@ -13,7 +13,7 @@ Every named crest the crest books list (`docs/coverage/kamon.json`), by chapter,
 | 自然紋・天文紋 Nature and sky | 61 | 159 | 38.4% | 10 | 12 |
 | 器物紋 Objects and tools | 223 | 752 | 29.7% | 23 | 101 |
 | 建造物紋 Buildings | 25 | 80 | 31.3% | 0 | 10 |
-| 文様紋・図形紋 Patterns and shapes | 186 | 574 | 32.4% | 14 | 50 |
+| 文様紋・図形紋 Patterns and shapes | 187 | 575 | 32.5% | 14 | 50 |
 | 文字紋 Characters and writing | 8 | 76 | 10.5% | 7 | 13 |
 | **All** | **897** | **2825** | **31.8%** | **104** | **314** |
 
@@ -3223,7 +3223,7 @@ Families, the ones with the most still to draw first:
 
 ## 文様紋・図形紋 Patterns and shapes
 
-186 of 574 drawn (32.4%).
+187 of 575 drawn (32.5%).
 
 Families, the ones with the most still to draw first:
 
@@ -3243,7 +3243,7 @@ Families, the ones with the most still to draw first:
 | 鱗 Scale | 6 | 22 | 16 |
 | 輪違い Linked rings | 9 | 25 | 16 |
 | 七宝 Seven treasures | 3 | 18 | 15 |
-| 蛇の目 Snake's eye | 4 | 13 | 9 |
+| 蛇の目 Snake's eye | 5 | 14 | 9 |
 | 雪輪 Snow ring | 0 | 8 | 8 |
 | 唐花 Chinese flower | 4 | 11 | 7 |
 | 十字 Cross | 5 | 11 | 6 |
@@ -3802,8 +3802,9 @@ Families, the ones with the most still to draw first:
 - [ ] 持ち合い四つ七宝 (mochiai yotsu shippō) — Four joined seven treasures · tier 3
 - [ ] 割り七宝に花菱 (wari shippō ni hanabishi) — Flower lozenge in split seven treasures · tier 3
 
-### 蛇の目 (Snake's eye): 4 of 13
+### 蛇の目 (Snake's eye): 5 of 14
 
+- [x] 三つ割り陰蛇の目 (mitsuwari kage janome) — Three-part shadow snake's eye · ours only, not in the list → `mitsuwari-kage-janome`
 - [x] 蛇の目 (janome) — Snake's eye · tier 1 → `janome`
 - [x] 五つ捻じ蛇の目 (itsutsu neji janome) — Five twisted snake's eyes · tier 3 → `itsutsu-neji-janome`
 - [x] 剣梅蛇の目 (ken ume janome) — Sword plum snake's eyes · tier 3 → `ken-ume-janome`

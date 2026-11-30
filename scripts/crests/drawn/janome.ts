@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, carve, circleThrough, disc, onCircle, seg, shortArc, thickSeg, toPath } from "../../construct/compass.ts";
+import { DEG, carve, carveWhere, circleThrough, disc, onCircle, seg, shortArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 
@@ -58,4 +58,19 @@ export const kenUmeJanomeBuild = (c: Builder): void => {
   }
   // Draw the five eyes and the five blades as separate clockwise runs.
   for (const turn of places) c.fill("sword", toPath([sword], { k: 1, turn: turn + 36 }));
+};
+
+/** A circle, a band of paper-line width about it, three discs' worth of rings set on the rim at thirds of a turn, all clipped to the outer circle. */
+export const mitsuwariKageJanomeBuild = (c: Builder): void => {
+  c.precision(3);
+  c.guideCircle(C0, R);
+  const rim = 94.5;
+  const big = 84.5;
+  const small = 32.5;
+  const half = 1.5;
+  const centres: V[] = [0, 120, 240].map((a) => onCircle([0, 0], rim, (90 - a) * DEG));
+  const rings: [V, number][] = [[[0, 0], rim], ...centres.flatMap((at): [V, number][] => [[at, big], [at, small]])];
+  const outlines = rings.flatMap(([at, r]) => [disc(at, r + half)[0], disc(at, r - half)[0]]);
+  const inked = (p: V): boolean => Math.hypot(p[0], p[1]) <= rim + half && rings.some(([at, r]) => Math.abs(Math.hypot(p[0] - at[0], p[1] - at[1]) - r) <= half);
+  c.fill("snake-eye", toPath(carveWhere(outlines, inked), { k: 1 }), "evenodd");
 };

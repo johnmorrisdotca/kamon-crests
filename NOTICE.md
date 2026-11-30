@@ -977,6 +977,7 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 糸輪に細三つ星 (`itowa-ni-hoso-mitsu-boshi`) was measured from frame 10 of the 1892 crest book (right page, fourth row, first column from the right).
 剣瓜 (`ken-uri`) was measured from frame 28 of the 1892 crest book (right page, fourth row, first column from the right).
 長門三つ星一の字 (`nagato-mitsu-boshi-ichi-no-ji`) was measured from frame 9 of the 1892 crest book (left page, fourth row, third column from the right).
+三つ割り陰蛇の目 (`mitsuwari-kage-janome`) was measured from frame 42 of the 1892 crest book (left page, third row, first column from the right).
 
 ## Not copyright: two notes on the crests themselves
 
