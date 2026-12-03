@@ -41,6 +41,7 @@ export const EXIT_NAMES: readonly Exit[] = ["fade", "scatter", "spin", "twirl", 
  * - `guides`: `off` leaves the layout guides out of the animation.
  * - `widths-key`: `on` adds the widths key (a ruler standing upright in a narrow margin beside the crest, marking the width the compass is set to, so the element's box is a little wider); `below` puts it under the crest instead (the box is taller). Left out, there is none. Read on the element or on anything it is in; set on the element, a change draws the animation again from where it is, not from the start.
  * - `ink-draw`: `on` has the pen draw every outline along its length over a few seconds; left out, the ink fades in quickly (changing it draws again from where it is).
+ * - `rub-out-seconds`: the seconds the guides take to be rubbed out at the end, after they flash: 0 (gone at once) to 10; left out, 0.7 (changing it draws again from where it is).
  * - `full-build`: `on` builds every place a motif is turned or mirrored to as the first was, one place after another, clockwise (the steps grow by them; see `fullBuilt`). Left out, a place is built in one quick step.
  * - `replay`: `off` stops a click or a press of Enter replaying the animation (it replays by default when `animate` is set).
  * - `controls`: shows play and pause, step back and step forward, a scrubber across the steps, and the step's caption, under the crest.
@@ -189,7 +190,7 @@ const languageOf = (element: HTMLElement): "en" | "ja" => {
 
 const build = (): CustomElementConstructor => {
   const element = class KamonCrest extends HTMLElement {
-    static observedAttributes = [...CREST_ELEMENT_ATTRIBUTES, "widths-key", "ink-draw", "full-build"];
+    static observedAttributes = [...CREST_ELEMENT_ATTRIBUTES, "widths-key", "ink-draw", "rub-out-seconds", "full-build"];
     private drawing = 0;
     private watcher: IntersectionObserver | null = null;
     private timer: ReturnType<typeof setTimeout> | null = null;
@@ -243,7 +244,7 @@ const build = (): CustomElementConstructor => {
       if (name === "invert") return void this.inverted();
       // Held, by a pause or a step, a new speed changes nothing on screen: the next play goes on at it.
       if (name === "speed" && (this.held !== null || this.stepped !== null)) return;
-      if (name === "widths-key" || name === "ink-draw" || name === "exit" || name === "speed" || name === "guides" || name === "loop") {
+      if (name === "widths-key" || name === "ink-draw" || name === "rub-out-seconds" || name === "exit" || name === "speed" || name === "guides" || name === "loop") {
         if (this.construction === null) return;
         if (this.stepped !== null) void this.step(this.stepped);
         else if (this.held !== null) void this.step(this.at);
@@ -401,7 +402,10 @@ const build = (): CustomElementConstructor => {
       const one = whole === null || this.alone === null ? whole : tools.isolated(whole, ...this.alone);
       const built = one !== null && this.option("full-build") === "on" ? tools.fullBuilt(one) : one;
 
-      return built !== null && this.option("ink-draw") === "on" ? { ...built, inkDraw: true } : built;
+      const inked = built !== null && this.option("ink-draw") === "on" ? { ...built, inkDraw: true } : built;
+      const rub = Number.parseFloat(this.option("rub-out-seconds") ?? "");
+
+      return inked !== null && Number.isFinite(rub) ? { ...inked, rubOutSeconds: rub } : inked;
     }
 
     // NaN is the step a part shown alone rests at.

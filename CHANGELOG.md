@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **`rubOutSeconds` and `rub-out-seconds`.** The seconds the guides take to be rubbed out at the end can be set, from 0 to 10, on a construction, in `animatedSvg`'s options or on `<kamon-crest>`. Left out it is 0.7, as before. `durationOf`, `stepTimes` and `stepAt` count it, so the drawing and the timings agree.
+
 ## [0.37.0] - 2026-11-30
 
 ### Changed

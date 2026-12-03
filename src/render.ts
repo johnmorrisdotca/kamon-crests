@@ -113,6 +113,8 @@ export interface Construction {
   rest?: number;
   /** For a construction played with the pen drawing the ink, as `ink-draw="on"` asks (the element sets it): `durationOf`, `stepTimes` and `stepAt` then count that pace. Left out, the ink fades in quickly. */
   inkDraw?: boolean;
+  /** For a construction whose guides are rubbed out over this many seconds at the end (after they flash), as `rub-out-seconds` asks (the element sets it): `durationOf`, `stepTimes` and `stepAt` then count that time. 0 to 10; left out, 0.7. */
+  rubOutSeconds?: number;
   /** For a crest still traced from a crest book and being redrawn as a compass construction: it has no guides and no steps, and is shown finished. */
   redrawing?: true;
 }
@@ -304,6 +306,8 @@ export interface AnimateOptions {
   widthsKey?: boolean | "right" | "below";
   /** `true` has the pen draw the ink: every outline along its length, one after another, clockwise, over a few seconds, the tracing and then the thickening, and the compass arm follows it on the arcs. Left out or `false`, the ink fades in quickly, under a second a step. A still step shows the finished ink either way. */
   inkDraw?: boolean;
+  /** The seconds the guides take to be rubbed out at the end, after they flash: 0 (gone at once) to 10. Left out, 0.7. `durationOf`, `stepTimes` and `stepAt` count the same time when it is set on the construction. */
+  rubOutSeconds?: number;
   /** `true` builds every place the unit is turned or mirrored to as the first unit was: its circles struck one by one, its lines ruled, its outline traced and thickened, then filled, one place after another, clockwise (see `fullBuilt`). Left out, a place is built in one quick step. */
   fullBuild?: boolean;
 }
@@ -546,20 +550,29 @@ export const loopSeconds = (construction: Timing, exit = false): number => durat
 const GUIDE_TRACE = 0.45;
 const GUIDE_GAP = 0.16;
 const GUIDE_ALL = 7;
+/** The seconds the guides take to be rubbed out at the end, after they flash, when none is asked for; and the most that can be asked for. */
 const FADE = 0.7;
+const FADE_MOST = 10;
 /** Before the guides are rubbed out they flash: brighter, at their own width, for this long, so the eye sees what is about to go. */
 const FLASH = 0.3;
 /** A turn goes round the other places one at a time: the seconds for a place (its guides struck, then its shapes inked), and for the whole turn when there are many. */
 const PLACE = 0.7;
 const PLACES = 4.5;
 /** How long each other kind of step lasts, and how long until the next of its kind starts. */
-const PACE: Record<string, [number, number]> = { centres: [0.3, 0.3], mark: [0.6, 0.6], trace: [0.9, 0.42], thicken: [0.5, 0.5], draw: [0.4, 0.25], fade: [FLASH + FADE, FLASH + FADE] };
+const PACE: Record<string, [number, number]> = { centres: [0.3, 0.3], mark: [0.6, 0.6], trace: [0.9, 0.42], thicken: [0.5, 0.5], draw: [0.4, 0.25] };
 
 /** Which place a turned shape is at: shapes of one part, one turn and one flip are one place. */
 const placeKey = (shape: Shape): string => `${shape.part} ${shape.turn} ${shape.flip === true}`;
 
 /** What the pace of a construction is read from: its steps, and (for the pen's ink) its shapes and whether the ink is drawn. */
-type Timing = Pick<Construction, "steps"> & Partial<Pick<Construction, "shapes" | "inkDraw">>;
+type Timing = Pick<Construction, "steps"> & Partial<Pick<Construction, "shapes" | "inkDraw" | "rubOutSeconds">>;
+
+/** The seconds the guides take to be rubbed out: what was asked for, held between 0 and FADE_MOST, or FADE when none (or no number) was. */
+const rubOf = (construction: Timing): number => {
+  const asked = construction.rubOutSeconds;
+
+  return asked === undefined || !Number.isFinite(asked) ? FADE : Math.min(FADE_MOST, Math.max(0, asked));
+};
 
 /** How many numbers a path command takes (the package writes moves, lines, arcs and curves). */
 const ARITY: Record<string, number> = { m: 2, l: 2, h: 1, v: 1, a: 7, c: 6, z: 0 };
@@ -662,9 +675,10 @@ const repeats = (construction: Timing): boolean[] => {
   });
 };
 
-const timeline = (construction: Timing): { at: Timed[]; fade: number; total: number; ink: number[] } => {
+const timeline = (construction: Timing): { at: Timed[]; fade: number; rub: number; total: number; ink: number[] } => {
   const steps = construction.steps;
   const ink = inkTimes(construction);
+  const rub = rubOf(construction);
   const again = repeats(construction);
   const count = (op: string): number => steps.filter((step) => step.op === op).length;
   // A crest of many circles strikes them faster, so that the layout never takes much longer than the drawing.
@@ -686,7 +700,7 @@ const timeline = (construction: Timing): { at: Timed[]; fade: number; total: num
 
       return { t0: end - places * per, t1: end, per };
     }
-    const [full, after] = ink[i] > 0 ? [ink[i], ink[i]] : step.op === "guide" ? [GUIDE_TRACE, gap] : step.op === "centres" ? [PACE.centres[0], mark] : PACE[step.op];
+    const [full, after] = ink[i] > 0 ? [ink[i], ink[i]] : step.op === "guide" ? [GUIDE_TRACE, gap] : step.op === "centres" ? [PACE.centres[0], mark] : step.op === "fade" ? [FLASH + rub, FLASH + rub] : PACE[step.op];
     const [lasts, next] = again[i] ? [full / REPEAT, after / REPEAT] : [full, after];
     if (step.op === "fade") fade = t;
     const timed = { t0: t, t1: t + lasts };
@@ -696,7 +710,7 @@ const timeline = (construction: Timing): { at: Timed[]; fade: number; total: num
     return timed;
   });
 
-  return { at, fade, total: Math.max(t, end) + 0.3, ink };
+  return { at, fade, rub, total: Math.max(t, end) + 0.3, ink };
 };
 
 /**
@@ -953,7 +967,7 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
   if (source.redrawing === true) return staticSvg(source, { fill: options.fill });
   // With every place in full, the steps are those of `fullBuilt`.
   const built = options.fullBuild === true ? fullBuilt(source) : source;
-  const construction = options.inkDraw === undefined ? built : { ...built, inkDraw: options.inkDraw };
+  const construction = { ...built, ...(options.inkDraw === undefined ? {} : { inkDraw: options.inkDraw }), ...(options.rubOutSeconds === undefined ? {} : { rubOutSeconds: options.rubOutSeconds }) };
   const speed = options.speed !== undefined && options.speed > 0 ? options.speed : 1;
   const loop = options.loop === true;
   const prefix = sanitize(options.id ?? "k");
@@ -983,7 +997,7 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
   const strike = (name: string, at: number, trace: number): void => {
     rules.push(animate(name));
     keyframes.push(
-      `@keyframes ${prefix}-${name}{0%{opacity:0;stroke-dashoffset:1}${pct(at)}{opacity:1;stroke-dashoffset:1;${ease}}${pct(at + trace)}{opacity:1;stroke-dashoffset:0}${pct(plan.fade + FLASH)}{opacity:1;${ease}}${pct(plan.fade + FLASH + FADE)}{opacity:0;stroke-dashoffset:0}100%{opacity:0;stroke-dashoffset:0}}`,
+      `@keyframes ${prefix}-${name}{0%{opacity:0;stroke-dashoffset:1}${pct(at)}{opacity:1;stroke-dashoffset:1;${ease}}${pct(at + trace)}{opacity:1;stroke-dashoffset:0}${pct(plan.fade + FLASH)}{opacity:1;${ease}}${pct(plan.fade + FLASH + plan.rub)}{opacity:0;stroke-dashoffset:0}100%{opacity:0;stroke-dashoffset:0}}`,
     );
   };
   const marks: string[] = [];
@@ -1195,7 +1209,7 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
     const runs = set.filter((one, j) => j === 0 || one[1] !== set[j - 1][1]);
     const first = runs[0]?.[0] ?? 0;
     rules.push(animate("k"));
-    keyframes.push(`@keyframes ${prefix}-k{0%,${pct(Math.max(0, first - 0.001))}{opacity:0}${pct(first)},${pct(plan.fade + FLASH)}{opacity:1}${pct(plan.fade + FLASH + FADE)},100%{opacity:0}}`);
+    keyframes.push(`@keyframes ${prefix}-k{0%,${pct(Math.max(0, first - 0.001))}{opacity:0}${pct(first)},${pct(plan.fade + FLASH)}{opacity:1}${pct(plan.fade + FLASH + plan.rub)},100%{opacity:0}}`);
     const marks = [...new Set(runs.map(([, width]) => width))].map((width) => {
       rules.push(animate(`kn${width}`));
       const stops = runs.flatMap(([at, one], j) => (one !== width ? [] : [`${pct(Math.max(0, at - 0.001))}{opacity:0}${pct(at)}{opacity:1}${runs[j + 1] === undefined ? "" : `${pct(runs[j + 1][0] - 0.001)}{opacity:1}${pct(runs[j + 1][0])}{opacity:0}`}`]));
@@ -1208,7 +1222,7 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
   // The flash: the guides' group goes from its usual faintness to bright, and back once they are gone.
   if (guideBody.length > 0 && plan.fade >= 0) {
     rules.push(animate("gs"));
-    keyframes.push(`@keyframes ${prefix}-gs{0%,${pct(plan.fade)}{opacity:.55;${ease}}${pct(plan.fade + FLASH * 0.4)},${pct(plan.fade + FLASH + FADE)}{opacity:.85}100%{opacity:.55}}`);
+    keyframes.push(`@keyframes ${prefix}-gs{0%,${pct(plan.fade)}{opacity:.55;${ease}}${pct(plan.fade + FLASH * 0.4)},${pct(plan.fade + FLASH + plan.rub)}{opacity:.85}100%{opacity:.55}}`);
   }
   const base = `${key === null ? "" : `${classOf("k")}{opacity:0}`}${classOf("h")}{fill:none;stroke:currentColor;stroke-width:1.3;stroke-opacity:0;stroke-dasharray:1 1}${classOf("o")}{fill:none;stroke:currentColor;stroke-width:.5;stroke-opacity:0;stroke-dasharray:1 1}${classOf("g")}{fill:none;stroke:currentColor;stroke-width:.8;stroke-dasharray:1 1;opacity:0}${classOf("f")}{stroke:currentColor;stroke-width:1.1;stroke-opacity:0;stroke-dasharray:1 1}${classOf("c")},${classOf("w")},${classOf("a")}{opacity:0;font:5px sans-serif;stroke:currentColor;stroke-width:.5}`;
   // The switches: an option here, or `centres`, `widths` or `fill` set to `off` on the element (or anything else) the drawing is in.

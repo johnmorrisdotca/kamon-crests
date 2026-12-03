@@ -332,6 +332,17 @@ test("steps through a still drawing for a reader who asks for less motion", asyn
   expect(await crest.locator("svg style").count()).toBe(0);
 });
 
+test("rubs the guides out over rub-out-seconds: 0.7 left out, and a change draws it again", async ({ page }) => {
+  await host(page, '<kamon-crest id="a" crest="janome" size="120" animate speed="0.2" loading="eager"></kamon-crest><kamon-crest id="b" crest="janome" size="120" animate speed="0.2" rub-out-seconds="3.7" loading="eager"></kamon-crest>');
+  const seconds = (id) => page.locator(`#${id} svg style`).evaluate((s) => Number(/animation:[\w-]+ ([\d.]+)s/.exec(s.textContent)[1]));
+  await expect(page.locator("#a svg style")).toHaveCount(1);
+  await expect(page.locator("#b svg style")).toHaveCount(1);
+  // Speed 0.2 stretches every second five times, so three more seconds of rubbing out is fifteen on screen.
+  expect((await seconds("b")) - (await seconds("a"))).toBeCloseTo(15, 1);
+  await page.locator("#b").evaluate((e) => e.setAttribute("rub-out-seconds", "0.7"));
+  await expect.poll(() => seconds("b")).toBeCloseTo(await seconds("a"), 1);
+});
+
 test("has no widths key and quick ink unless asked: widths-key and ink-draw are opt-in, and the crest keeps its size with the key", async ({ page }) => {
   await host(page, '<kamon-crest id="a" crest="izutsu" size="120" animate speed="0.2" loading="eager"></kamon-crest><kamon-crest id="b" crest="izutsu" size="120" animate speed="0.2" widths-key="on" ink-draw="on" loading="eager"></kamon-crest><kamon-crest id="c" crest="izutsu" size="120" animate speed="0.2" widths-key="below" loading="eager"></kamon-crest>');
   for (const id of ["a", "b", "c"]) await expect(page.locator(`#${id} svg style`)).toHaveCount(1);
