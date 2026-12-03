@@ -29,7 +29,7 @@ const CDN = `https://cdn.jsdelivr.net/npm/@johnmorrisdotca/kamon-crests@${VERSIO
 export interface CrestUrlOptions {
   /**
    * The folder's address, with or without a trailing slash. Left out, it is this major version on the jsDelivr CDN,
-   * `https://cdn.jsdelivr.net/npm/@johnmorrisdotca/kamon-crests@0/dist/svg`. A page that copies
+   * `https://cdn.jsdelivr.net/npm/@johnmorrisdotca/kamon-crests@1/dist/svg`. A page that copies
    * `node_modules/@johnmorrisdotca/kamon-crests/dist/svg` into its own files names that folder, such as `"/crests"`.
    */
   base?: string;
@@ -86,7 +86,7 @@ export const crestId = (input: string): CrestId | null => {
  * ```ts
  * import { crestUrl } from "@johnmorrisdotca/kamon-crests";
  *
- * console.log(crestUrl("janome"));                        // "https://cdn.jsdelivr.net/npm/@johnmorrisdotca/kamon-crests@0/dist/svg/janome.svg"
+ * console.log(crestUrl("janome"));                        // "https://cdn.jsdelivr.net/npm/@johnmorrisdotca/kamon-crests@1/dist/svg/janome.svg"
  * console.log(crestUrl("Maru ni Juji", { base: "/c/" })); // "/c/maru-ni-juji.svg"
  * console.log(crestUrl("nope"));                          // null
  * ```

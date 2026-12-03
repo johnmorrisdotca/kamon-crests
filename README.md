@@ -106,7 +106,7 @@ await crest("nope");                              // null: not the id of a crest
 ```
 
 ```html
-<script type="module" src="https://cdn.jsdelivr.net/npm/@johnmorrisdotca/kamon-crests@0/dist/element-define.js"></script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@johnmorrisdotca/kamon-crests@1/dist/element-define.js"></script>
 <kamon-crest crest="kikyo" size="96" animate></kamon-crest>
 ```
 
@@ -259,7 +259,7 @@ The demo's catalogue is in this order, each family under a header, with an optio
 ### 4. Embed it anywhere
 
 ```html
-<script type="module" src="https://cdn.jsdelivr.net/npm/@johnmorrisdotca/kamon-crests@0/dist/element-define.js"></script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@johnmorrisdotca/kamon-crests@1/dist/element-define.js"></script>
 
 <kamon-crest crest="mitsuba-aoi" size="96"></kamon-crest>
 <kamon-crest crest="maru-ni-kikyo" size="160" color="#2b5f9e"></kamon-crest>

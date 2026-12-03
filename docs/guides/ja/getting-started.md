@@ -36,7 +36,7 @@ const svg = await crest("maru-ni-juji", { color: "#8a1c1c" });
 ## タグ一つで置く
 
 ```html
-<script type="module" src="https://cdn.jsdelivr.net/npm/@johnmorrisdotca/kamon-crests@0/dist/element-define.js"></script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@johnmorrisdotca/kamon-crests@1/dist/element-define.js"></script>
 <kamon-crest crest="kikyo" size="96" animate></kamon-crest>
 ```
 

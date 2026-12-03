@@ -36,7 +36,7 @@ Use the root for the ids and helpers, `/load` for an id chosen at run time, `/ma
 ## In a page with one tag
 
 ```html
-<script type="module" src="https://cdn.jsdelivr.net/npm/@johnmorrisdotca/kamon-crests@0/dist/element-define.js"></script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@johnmorrisdotca/kamon-crests@1/dist/element-define.js"></script>
 <kamon-crest crest="kikyo" size="96" animate></kamon-crest>
 ```
 

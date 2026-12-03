@@ -21,7 +21,7 @@ describe("the ids", () => {
   });
 
   it("have a URL on the CDN at this major version, or in a folder of your own", () => {
-    expect(crestUrl("janome")).toBe("https://cdn.jsdelivr.net/npm/@johnmorrisdotca/kamon-crests@0/dist/svg/janome.svg");
+    expect(crestUrl("janome")).toBe("https://cdn.jsdelivr.net/npm/@johnmorrisdotca/kamon-crests@1/dist/svg/janome.svg");
     expect(crestUrl("Janome", { base: "/c/" })).toBe("/c/janome.svg");
     expect(crestUrl("nope")).toBeNull();
     expect(VERSION).toMatch(/^\d+\.\d+\.\d+$/); // a plain release: this package never publishes a pre-release
