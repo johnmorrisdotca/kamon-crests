@@ -2,6 +2,8 @@
 // present-day users and the size of its drawing. Heavier than the main entry; load it when a page lists or searches.
 
 import { CHAPTER_LIST, FAMILY_LIST } from "./data/families.data";
+import { currentId } from "./current";
+import { RENAMED } from "./data/renamed.data";
 import { RECORDS } from "./data/records.data";
 import { mustBeString } from "./svg";
 import type { Chapter, CrestRecord, MotifFamily } from "./manifest.types";
@@ -38,7 +40,22 @@ const BY_ID: ReadonlyMap<string, CrestRecord> = new Map(RECORDS.map((record) => 
  * console.log(record?.frame);        // "none"
  * ```
  */
-export const manifest = (id: string): CrestRecord | null => BY_ID.get(mustBeString(id, "id").trim().toLowerCase().replace(/[\s_]+/g, "-")) ?? null;
+export const manifest = (id: string): CrestRecord | null => BY_ID.get(currentId(mustBeString(id, "id").trim().toLowerCase().replace(/[\s_]+/g, "-"))) ?? null;
+
+/**
+ * The crests that were renamed, each old id with the id it became. An id is never removed: an old id keeps working, and `manifest()`,
+ * `crestId()`, `crest()`, `crestSteps()`, `crestName()`, the element and the files `crests/<old>`, `steps/<old>` and `svg/<old>.svg` all give the new crest.
+ * These are not `aliases`, which are search words. Empty until a crest is renamed.
+ *
+ * @example
+ * ```ts
+ * import { RENAMED_IDS } from "@johnmorrisdotca/kamon-crests/manifest";
+ *
+ * const saved = "an-id-you-stored";
+ * console.log(RENAMED_IDS[saved] ?? saved); // the crest's id now, however it was named when you stored it
+ * ```
+ */
+export const RENAMED_IDS: Readonly<Record<string, string>> = RENAMED;
 
 /**
  * The seven chapters of the crest books, in their order.
@@ -105,4 +122,4 @@ export const variantsOf = (id: string): CrestRecord[] => {
   return record === null ? [] : RECORDS.filter((other) => other.family === record.family);
 };
 
-export type { Chapter, CrestName, CrestRecord, CrestStats, FamilyUse, MotifFamily, MotifUse, UsedBy, VariantKind } from "./manifest.types";
+export type { Chapter, CrestName, CrestRecord, CrestRevision, CrestStats, FamilyUse, MotifFamily, MotifUse, RevisionsFile, UsedBy, VariantKind } from "./manifest.types";

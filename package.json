@@ -73,6 +73,7 @@
       "default": "./dist/manifest.js"
     },
     "./manifest.json": "./dist/manifest.json",
+    "./revisions.json": "./dist/revisions.json",
     "./parts": {
       "types": "./dist/parts.d.ts",
       "default": "./dist/parts.js"

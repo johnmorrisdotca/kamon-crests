@@ -5,7 +5,7 @@ import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 
 import { BUDGET_BYTES, CEILING_BYTES } from "../scripts/data-config";
-import { MANIFEST } from "./manifest";
+import { MANIFEST, RENAMED_IDS } from "./manifest";
 
 const KB = 1024;
 const size = (path: string): number => {
@@ -30,7 +30,7 @@ describe("the built entries", () => {
 
   it("make each crest's module its SVG and a line, no larger than the ceiling", () => {
     const files = readdirSync("dist/crests").filter((file) => file.endsWith(".js"));
-    expect(files).toHaveLength(MANIFEST.length);
+    expect(files).toHaveLength(MANIFEST.length + Object.keys(RENAMED_IDS).length);
     for (const record of MANIFEST) {
       const bytes = size(`dist/crests/${record.id}.js`);
       expect(bytes, record.id).toBeLessThan(record.bytes + 200);

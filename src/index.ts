@@ -4,6 +4,7 @@
 //
 // Every function is pure and works on strings: no DOM, no network, the same answer on a server and in a browser.
 
+import { currentId } from "./current";
 import { CREST_IDS } from "./data/ids.data";
 import type { CrestId } from "./data/ids.data";
 import { mustBeString, paint, toDataUri } from "./svg";
@@ -55,7 +56,7 @@ export const isCrestId = (value: unknown): value is CrestId => typeof value === 
  * surrounding space ("Mitsuba Aoi", " maru_ni_juji ").
  *
  * @param input - An id, loosely written.
- * @returns The id as this package writes it, or `null` when it is not one. Names and aliases are `findCrests`'s to resolve.
+ * @returns The id as this package writes it, or `null` when it is not one. An id that was renamed gives the id it became (`RENAMED_IDS` in `/manifest` lists them). Names and aliases are `findCrests`'s to resolve.
  * @throws TypeError when `input` is not a string.
  *
  * @example
@@ -67,7 +68,7 @@ export const isCrestId = (value: unknown): value is CrestId => typeof value === 
  * ```
  */
 export const crestId = (input: string): CrestId | null => {
-  const written = mustBeString(input, "id").trim().toLowerCase().replace(/[\s_]+/g, "-");
+  const written = currentId(mustBeString(input, "id").trim().toLowerCase().replace(/[\s_]+/g, "-"));
 
   return isCrestId(written) ? written : null;
 };

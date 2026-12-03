@@ -1,5 +1,6 @@
 // The entry @johnmorrisdotca/kamon-crests/names: a crest's name in English or Japanese, without the manifest.
 
+import { currentId } from "./current";
 import { NAMES } from "./data/names.data";
 import { mustBeString } from "./svg";
 
@@ -20,7 +21,7 @@ import { mustBeString } from "./svg";
  * ```
  */
 export const crestName = (id: string, lang: "en" | "ja" = "en"): string | null => {
-  const written = mustBeString(id, "id").trim().toLowerCase().replace(/[\s_]+/g, "-");
+  const written = currentId(mustBeString(id, "id").trim().toLowerCase().replace(/[\s_]+/g, "-"));
   const row = Object.hasOwn(NAMES, written) ? NAMES[written] : undefined;
 
   return row === undefined ? null : row[lang === "ja" ? 1 : 0];

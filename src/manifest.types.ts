@@ -195,6 +195,13 @@ export interface CrestRecord {
    * never changed. A crest added later takes the next number, wherever it stands in the order.
    */
   no: number;
+  /**
+   * Which drawing of the crest this is: 1 for its first, and one more each time a release redraws it. It is counted from the drawing's own
+   * fingerprint by `pnpm data`, never typed. `revisions.json` lists every revision.
+   */
+  revision: number;
+  /** The package version this revision first shipped in. A crest not yet released says "next". */
+  revisedIn: string;
   name: CrestName;
   /** The id of its motif family (`MotifFamily`): "fuji" for every wisteria. Not `families`, which are the houses that bore the crest. */
   family: string;
@@ -233,4 +240,44 @@ export interface CrestRecord {
   stats: CrestStats;
   /** Set on a crest still traced from a period crest book, with curves that are not arcs: it is being redrawn with compass and ruler, and until then its counts say more than there is to draw. */
   redrawing?: true;
+}
+
+/**
+ * One drawing of a crest, as `revisions.json` lists it.
+ *
+ * @example
+ * ```ts
+ * import type { CrestRevision } from "@johnmorrisdotca/kamon-crests/manifest";
+ *
+ * const first: CrestRevision = { revision: 1, version: "1.0.0", hash: "735b69e81d003ad8" };
+ * console.log(first.version); // "1.0.0"
+ * ```
+ */
+export interface CrestRevision {
+  /** 1 for the first drawing, then 2, 3 and on. */
+  revision: number;
+  /** The package version this drawing first shipped in. */
+  version: string;
+  /** A fingerprint of the finished SVG (the first 16 hex digits of its SHA-256): it changes when the drawing does, and for nothing else. */
+  hash: string;
+}
+
+/**
+ * The file `@johnmorrisdotca/kamon-crests/revisions.json`: for every crest, the revision it is at now, the version that revision first
+ * shipped in, and every revision it has had. A release that redraws a crest adds a revision, and the changelog names the crest.
+ *
+ * @example
+ * ```ts
+ * import type { RevisionsFile } from "@johnmorrisdotca/kamon-crests/manifest";
+ *
+ * const address = "https://cdn.jsdelivr.net/npm/@johnmorrisdotca/kamon-crests@1/dist/revisions.json";
+ * const file: RevisionsFile = await (await fetch(address)).json();
+ * const janome = file.crests["janome"];
+ * console.log(janome.revision, janome.revisedIn, janome.history.length); // 1 "0.1.0" 1
+ * ```
+ */
+export interface RevisionsFile {
+  /** The package version the file belongs to. */
+  version: string;
+  crests: Record<string, { revision: number; revisedIn: string; history: CrestRevision[] }>;
 }

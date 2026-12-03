@@ -1,12 +1,13 @@
 // The entry @johnmorrisdotca/kamon-crests/load: a crest by its id, fetched when it is wanted. Each crest is its own
 // dynamic import, so a bundler makes a small chunk of each and a page downloads only the crests it shows.
 
+import { currentId } from "./current";
 import { LOADERS, STEP_LOADERS } from "./data/loaders.data";
 import type { Construction } from "./render";
 import { mustBeString, paint, toDataUri } from "./svg";
 import type { PaintOptions } from "./svg";
 
-const idOf = (id: string): string => mustBeString(id, "id").trim().toLowerCase().replace(/[\s_]+/g, "-");
+const idOf = (id: string): string => currentId(mustBeString(id, "id").trim().toLowerCase().replace(/[\s_]+/g, "-"));
 
 const isEmpty = (options: PaintOptions | undefined): boolean => options === undefined || (options.color === undefined && options.background === undefined && options.title === undefined);
 

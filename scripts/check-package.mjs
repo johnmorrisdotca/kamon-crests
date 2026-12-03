@@ -33,6 +33,8 @@ function fail(message) {
 }
 
 const { CREST_IDS } = await import(new URL("../dist/index.js", import.meta.url).href);
+const { RENAMED_IDS } = await import(new URL("../dist/manifest.js", import.meta.url).href);
+const renamedIds = Object.keys(RENAMED_IDS);
 
 // 1. Pack, with npm.
 const packed = JSON.parse(run("npm", ["pack", "--json", "--ignore-scripts", "--pack-destination", scratch], root, true));
@@ -45,7 +47,8 @@ console.log("ok   nothing from src/, docs/ or scripts/ and no raster picture is 
 
 // 2. Everything package.json points at is in the tarball; a wildcard is checked through every crest.
 const targets = (entry) => (typeof entry === "string" ? [entry] : Object.values(entry).flatMap(targets));
-const pointed = [pkg.main, pkg.module, pkg.types, ...Object.values(pkg.exports).flatMap(targets)].flatMap((file) => (file.includes("*") ? CREST_IDS.map((id) => file.replace("*", file.includes("/svg/") ? `${id}.svg` : id)) : [file]));
+const pointed = [pkg.main, pkg.module, pkg.types, ...Object.values(pkg.exports).flatMap(targets)].flatMap((file) => (file.includes("*") ? [...CREST_IDS, ...renamedIds].map((id) => file.replace("*", file.includes("/svg/") ? `${id}.svg` : id)) : [file]));
+if (!inTarball.has("dist/revisions.json")) fail("dist/revisions.json is not in the tarball");
 for (const file of new Set(pointed)) if (!inTarball.has(file.replace(/^\.\//, ""))) fail(`package.json points at ${file}, which is not in the tarball`);
 console.log(`ok   every file package.json points at is in the tarball (${new Set(pointed).size}, every crest's module, construction, types and SVG among them)`);
 for (const named of pkg.files) {
@@ -69,8 +72,9 @@ import { CREST_IDS, crestId, crestUrl, paint, toDataUri, VERSION } from "${pkg.n
 import janome, { svg } from "${pkg.name}/crests/janome";
 import construction from "${pkg.name}/steps/janome";
 import { crest, crestSteps, crestConstruction, animatedCrest } from "${pkg.name}/load";
-import { manifest, MANIFEST } from "${pkg.name}/manifest";
+import { manifest, MANIFEST, RENAMED_IDS } from "${pkg.name}/manifest";
 import json from "${pkg.name}/manifest.json" with { type: "json" };
+import revisions from "${pkg.name}/revisions.json" with { type: "json" };
 import { FRAMES, MOTIFS, term } from "${pkg.name}/parts";
 import { findCrests, facets } from "${pkg.name}/search";
 import { animatedSvg, durationOf, staticSvg } from "${pkg.name}/animate";
@@ -95,6 +99,15 @@ if (!readFileSync(new URL(elementFile), "utf8").includes('import("./element-cont
 const more = await import(new URL("./element-controls.js", elementFile).href);
 if (typeof more.bar !== "function" || typeof more.step !== "function" || typeof more.press !== "function") throw new Error("the element's controls did not load from the installed package");
 if (manifest("janome")?.id !== "janome" || MANIFEST.length !== CREST_IDS.length || json.crests.length !== MANIFEST.length) throw new Error("the manifest is wrong");
+if (revisions.version !== ${JSON.stringify(pkg.version)} || Object.keys(revisions.crests).length !== CREST_IDS.length) throw new Error("revisions.json is wrong");
+for (const id of CREST_IDS) {
+  const one = revisions.crests[id];
+  if (one === undefined || one.revision !== one.history.at(-1).revision || one.revision !== manifest(id).revision || one.revisedIn !== manifest(id).revisedIn) throw new Error("revisions.json does not agree with the manifest for " + id);
+}
+for (const [old, now] of Object.entries(RENAMED_IDS)) {
+  const [oldCrest, nowCrest] = [await import("${pkg.name}/crests/" + old), await import("${pkg.name}/crests/" + now)];
+  if (oldCrest.default !== nowCrest.default || manifest(old)?.id !== now || crestId(old) !== now) throw new Error(old + " does not give " + now);
+}
 const file = readFileSync(createRequire(import.meta.url).resolve("${pkg.name}/svg/janome.svg"), "utf8").trim();
 if (file !== wanted) throw new Error("svg/janome.svg is not the module's SVG");
 const required = createRequire(import.meta.url)("${pkg.name}/crests/janome");

@@ -447,7 +447,7 @@ writeFileSync("site/samurai/index.html", redirectTab("samurai", `${WORDS.en.page
 // The API reference, made from the source: every export of every entry point, and a word on the crests' own entries.
 const api = apiBody();
 api.html = `<section class="api-entry" id="crests-"><h2><code>@johnmorrisdotca/kamon-crests/crests/&lt;id&gt;</code></h2>
-        <p>One module for each of the ${MANIFEST.length} crests, named by its id: <code>/crests/mitsuba-aoi</code>, <code>/crests/janome</code>. Each exports the crest's SVG string as its default export and as <code>svg</code>. The same SVG is a file at <code>@johnmorrisdotca/kamon-crests/svg/&lt;id&gt;.svg</code>, and every crest's record is in <code>@johnmorrisdotca/kamon-crests/manifest.json</code>. <code>/steps/&lt;id&gt;</code> is the crest's construction, loaded only when it is drawn step by step.</p>
+        <p>One module for each of the ${MANIFEST.length} crests, named by its id: <code>/crests/mitsuba-aoi</code>, <code>/crests/janome</code>. Each exports the crest's SVG string as its default export and as <code>svg</code>. The same SVG is a file at <code>@johnmorrisdotca/kamon-crests/svg/&lt;id&gt;.svg</code>, every crest's record is in <code>@johnmorrisdotca/kamon-crests/manifest.json</code>, and each crest's revisions are in <code>@johnmorrisdotca/kamon-crests/revisions.json</code>. <code>/steps/&lt;id&gt;</code> is the crest's construction, loaded only when it is drawn step by step.</p>
         <pre>import aoi from "@johnmorrisdotca/kamon-crests/crests/mitsuba-aoi";
 import construction from "@johnmorrisdotca/kamon-crests/steps/mitsuba-aoi";</pre>
       </section>\n${api.html}`;
