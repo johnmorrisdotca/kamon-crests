@@ -88,7 +88,8 @@ later to build, because its data scripts are TypeScript that Node runs as it is.
 pnpm exec playwright install chromium   # once: the browser that pnpm test:demo, pnpm pictures and the preview script drive
 pnpm check            # lint, types, build, every export's documentation, tests (sizes included), the packed package
 pnpm test:demo        # build the demo and play it in a real browser (port 8851)
-pnpm data             # rebuild src/crests, src/steps, src/data and the lists in docs/ from scripts/crests (no network)
+pnpm data             # rebuild src/crests, src/steps, src/data and the lists in docs/ from scripts/crests (no network); keeps the revision ledger
+pnpm data --release   # at a release only: as pnpm data, and stamps the revisions marked next with package.json's new version
 pnpm dev              # build the demo and serve it on port 8850
 pnpm pictures         # take the README's pictures from the built demo
 pnpm coverage         # write docs/coverage.md: the crests the books name, drawn and still to draw
@@ -137,3 +138,17 @@ and CI checks that it does.
   writes it. Where the parts cannot say (a crest drawn differently from its plain twin, two plain twins), name the kind or the twin in that file.
 - **The README's counts.** `src/readme-counts.test.ts` holds the table under *What's in it* and the number in "N crests" to the data, so a new crest changes them: change the numbers the test names, and the crest count wherever else the README states it, in the same pull request.
 - **The guides.** Each guide in `docs/guides/` has a Japanese twin in `docs/guides/ja/`, with the same front matter and the same number of code blocks; `src/docs.test.js` holds it, and checks every relative link. Change both together, and say in the pull request if you cannot write the Japanese. The same test refuses any file that names a tool that wrote something.
+
+### Versions, revisions and ids
+
+From 1.0.0 the package follows [semantic versioning](https://semver.org/):
+
+- **Patch**: fixes that do not change any drawing.
+- **Minor**: new crests, crests redrawn (always listed in `CHANGELOG.md` and in `revisions.json`), and new options.
+- **Major**: removing an id or an export, or a breaking change to the API.
+
+Anyone who needs a frozen look pins an exact version. Old versions stay on npm and on the CDN, and old drawings are not kept inside the package.
+
+- **A crest id is permanent.** Never remove one or rename one away. To rename a crest, change its id in its definition and add the old id to `scripts/crests/renamed.ts` (old id, then new id). The old id then loads the same crest, `manifest()` finds it, `RENAMED_IDS` in `/manifest` lists it, and `crests/<old>`, `steps/<old>` and `svg/<old>.svg` are written beside the new files. Its catalogue number and its revisions move to the new id. `pnpm data` refuses a released id that is neither a crest nor in that file. `aliases` on a crest are search words and are not the same.
+- **Revisions are counted, not typed.** `scripts/crests/revisions.json` is the ledger: for each id, a list of `{ revision, version, hash }`, where the hash is a fingerprint of the crest's finished SVG. `pnpm data` adds a revision when a drawing's hash changes, marked `next`, and a drawing changed again before the release is still the one revision. Commit the ledger with the redraw, never edit it by hand, and list the redrawn crest under **Changed** in the changelog. A change that leaves the SVG as it was (a doc, a word, a step's timing) changes no revision.
+- **At a release**, after the version is bumped and *Unreleased* is moved in `CHANGELOG.md`, run `pnpm data --release`: it stamps each revision marked `next` with the new version, and a test fails until it is done. `pnpm build` writes the ledger into the package as `revisions.json`, with each crest's current revision, the version it first shipped in, and its history.

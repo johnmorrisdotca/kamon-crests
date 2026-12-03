@@ -182,13 +182,13 @@ Node 24 or later on a server; any current browser. The package has no runtime de
 | `@johnmorrisdotca/kamon-crests/crests/<id>` | One crest's SVG, as the default export. |
 | `@johnmorrisdotca/kamon-crests/steps/<id>` | One crest's construction: guides, shapes and steps; and `description`, its line of text about how it is set out, in English and Japanese. |
 | `@johnmorrisdotca/kamon-crests/load` | `crest`, `crestDataUri`, `crestSteps`, `crestConstruction` and `animatedCrest`: a crest by its id, fetched when wanted. |
-| `@johnmorrisdotca/kamon-crests/manifest` | Every crest's record: names, readings, parts, houses, present-day users, size, catalogue number and family; the families and chapters, and `variantsOf`. |
+| `@johnmorrisdotca/kamon-crests/manifest` | Every crest's record: names, readings, parts, houses, present-day users, size, catalogue number, revision and family; the families and chapters, `variantsOf`, and `RENAMED_IDS` (old ids that still work). |
 | `@johnmorrisdotca/kamon-crests/parts` | The vocabulary: frames, motifs, arrangements, turns, and counts; `term` finds a part by its id. |
 | `@johnmorrisdotca/kamon-crests/search` | `findCrests`, `rankCrests`, `topCrests`, `GRADES`, `facets` and `partsOf`. |
 | `@johnmorrisdotca/kamon-crests/animate` | The construction animation as a string: `animatedSvg`, `staticSvg`, `stepSvg`, `stepCaption`, `isolated` and `fullBuilt`. |
 | `@johnmorrisdotca/kamon-crests/names` | `crestName(id, lang)`: a crest's name in English or Japanese, without the manifest. |
 | `@johnmorrisdotca/kamon-crests/element`, `/element/define` | `<kamon-crest>`'s types and `defineCrest()`; importing `/element/define` registers the tag, and is all a page needs. |
-| `@johnmorrisdotca/kamon-crests/svg/<id>.svg`, `/manifest.json` | The files, for an image element and for tools. |
+| `@johnmorrisdotca/kamon-crests/svg/<id>.svg`, `/manifest.json`, `/revisions.json` | The files, for an image element and for tools. `revisions.json` lists each crest's current revision and every revision it has had. |
 
 ### Which guide do I need?
 
@@ -350,6 +350,29 @@ Every export has a summary, its parameters and what it returns, and an example, 
 ## Theming
 
 A crest is drawn in the colour of the text around it (`currentColor`), with no background. Set `color` on the crest or on a parent, or give `paint()` or the element a `color`. A page with a dark theme needs nothing more: the crest follows its text. `background` puts a square of a colour behind a crest. The line weights are fixed, so that crests sit together: a thin ring is a thirtieth of the diameter, a medium ring a tenth.
+
+## Versions
+
+From 1.0.0 the package follows [semantic versioning](https://semver.org/):
+
+| Version | What changes in it |
+| --- | --- |
+| Patch (1.0.**1**) | Fixes that do not change any drawing. |
+| Minor (1.**1**.0) | New crests, crests redrawn, and new options. A redrawn crest is always named in the [changelog](./CHANGELOG.md) and its `revision` goes up in `revisions.json`. |
+| Major (**2**.0.0) | Removing a crest id or an export, or a breaking change to the API. |
+
+A crest id is a promise: it is never removed, and never renamed so that it stops working. If a crest is renamed, the old id loads the same crest and `RENAMED_IDS` (in `/manifest`) lists it.
+
+Each crest has a `revision` (1, 2, 3 and on) and `revisedIn`, the version where its current drawing first shipped. Both are on the crest's record, and `@johnmorrisdotca/kamon-crests/revisions.json` holds the whole history:
+
+```ts
+import { manifest } from "@johnmorrisdotca/kamon-crests/manifest";
+
+const record = manifest("janome");
+console.log(record?.revision, record?.revisedIn); // 1 "0.1.0"
+```
+
+If your pages need a crest to look exactly as it does today, pin an exact version (`"@johnmorrisdotca/kamon-crests": "1.0.0"`, or `kamon-crests@1.0.0` in a CDN address) rather than a range or `@1`. Old versions stay on npm and on the CDN. The package does not keep old drawings inside itself.
 
 ## Limits
 

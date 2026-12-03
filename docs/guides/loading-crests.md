@@ -37,3 +37,24 @@ image.src = (await crestDataUri("janome", { color: "#8a1c1c" })) ?? ""; // paint
 ## Loose ids
 
 An id may be written loosely: `"Mitsuba Aoi"`, `" maru_ni_juji "`. A name, a clan or an alias is a search, not an id: use `findCrests({ text })` and take the record's `id`. `crestId(" Mitsuba Aoi ")` gives the id as the package writes it (`"mitsuba-aoi"`), or `null`; `isCrestId(value)` is true only for an id written exactly. A value that is not a string throws a `TypeError`.
+
+## Ids and versions
+
+An id is a promise: from 1.0.0 no id is removed, and none is renamed so that it stops working. If a crest is renamed, its old id loads the same crest, `manifest()` and `crestId()` find it, and `RENAMED_IDS` in `/manifest` lists it. A crest's `aliases` are search words, which is a different thing.
+
+The package follows semantic versioning:
+
+- Patch (1.0.1): fixes that do not change any drawing.
+- Minor (1.1.0): new crests, crests redrawn, and new options.
+- Major (2.0.0): removing an id or an export, or a breaking change to the API.
+
+A crest's drawing changes only in a minor version, and the changelog names it. Each time it does, its `revision` goes up by one and `revisedIn` says the version. Every revision is listed in `@johnmorrisdotca/kamon-crests/revisions.json`.
+
+```ts
+import { manifest } from "@johnmorrisdotca/kamon-crests/manifest";
+
+const record = manifest("janome");
+console.log(record?.revision, record?.revisedIn); // 1 "0.1.0"
+```
+
+To keep a crest looking exactly as it does now, pin one exact version of the package. Old versions stay on npm and on the CDN, and the package does not carry old drawings.

@@ -37,3 +37,24 @@ image.src = (await crestDataUri("janome", { color: "#8a1c1c" })) ?? ""; // 赤�
 ## ゆるいID
 
 IDは、`"Mitsuba Aoi"` や `" maru_ni_juji "` のようにゆるく書けます。名前・家・別名は検索の対象で、IDではありません。`findCrests({ text })` を使い、見つかった記録の `id` を取ります。`crestId(" Mitsuba Aoi ")` は、パッケージが書く形のID（`"mitsuba-aoi"`）を返し、IDでなければ `null` を返します。`isCrestId(value)` は、ちょうどその書き方のIDだけが真になります。文字列でない値は `TypeError` になります。
+
+## IDとバージョン
+
+IDは約束です。1.0.0からは、IDを消しません。名前を変えて、前のIDが使えなくなることもありません。家紋の名前を変えても、古いIDは今までどおり同じ家紋を読み込みます。`manifest()` と `crestId()` も古いIDを見つけます。一覧は `/manifest` の `RENAMED_IDS` にあります。家紋の `aliases` は検索用の言葉で、別のものです。
+
+バージョンの付け方は、セマンティックバージョニングです。
+
+- パッチ（1.0.1）：絵が変わらない修正。
+- マイナー（1.1.0）：新しい家紋、描き直した家紋、新しいオプション。
+- メジャー（2.0.0）：IDや公開している機能を消すこと、使い方が変わる変更。
+
+家紋の絵が変わるのは、マイナーバージョンのときだけで、変更履歴にその家紋の名前を書きます。絵が変わるたびに、その家紋の `revision`（改訂）が一つ増え、`revisedIn` にそのバージョンが入ります。すべての改訂は `@johnmorrisdotca/kamon-crests/revisions.json` で見られます。
+
+```ts
+import { manifest } from "@johnmorrisdotca/kamon-crests/manifest";
+
+const record = manifest("janome");
+console.log(record?.revision, record?.revisedIn); // 1 "0.1.0"
+```
+
+見た目を今のまま変えたくないときは、パッケージのバージョンを一つに決めて入れてください。古いバージョンはnpmとCDNに残ります。パッケージの中に古い絵は入れません。
