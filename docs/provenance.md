@@ -65,15 +65,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Three-part split standing hollyhock · 三つ割り立ち葵 (`mitsu-wari-tachi-aoi`)
 
-Three hollyhock leaves meet at their points in the middle. The outer portions alternate clipped leaves with curved stalks inside the round edge.
+Three hollyhock leaves stand inside a thread ring with their tips together at the centre, a third of a turn apart. Each leaf is two round lobes with a bud on its middle line, a curl beside the notch on each side, and six veins ruled from each curl to the edge. From beside each notch a stalk runs out and sweeps round to the left as a horn that ends in a point. A branch runs the other way along the ring to a half leaf clipped by the ring, its lobe hanging inward.
 
-葵の葉を三枚置き、葉先を中央で合わせます。丸い外縁の内側には切り分けた片葉と曲がった茎を交互に置きます。
+細い輪の中に、葵の葉を三枚、葉先を中心に集めて、三分の一回転ずつずらして置きます。葉は丸い二つの裂片からなり、中央の線の上につぼみ形を置き、切れ込みの両わきに渦を一つずつ、それぞれの渦から縁へ葉脈を六本引きます。切れ込みのわきから茎が外へ出て、左へ回り込み、先のとがった角の形で終わります。枝が反対の向きに輪に沿って伸び、輪で切られた片葉につながります。片葉の裂片は内側を向きます。
 
-Measured: Three heart leaves occupy the centre of the print, with three small veined leaf portions tucked along the edge. Curved stems separate the broad outer openings.
+Measured: Measured from the book's cell at the frame's full size, in grid units of 1.5 pixels, the outer edge of the ring 98 units from the centre. The cell is drawn freehand and printed turned about 4 degrees, and its three parts differ; the drawing takes the part whose leaf points down, stood upright, and repeats it by thirds of a turn. In those units a leaf has its tip 5 from the centre and its notch 55. Each half is a round lobe of 21.5 about a point 16 to the side and 41 out, with a side ruled from the tip to touch it. The bud on the middle line runs from 10 to 45 out and is 5 wide either side, between two circles of 33 about points 28 to either side and 27.5 out. A curl of 6 stands 12 to the side and 48 out, open at 80 degrees below the level line and hooked at 215 degrees into an eye of half its size, and six veins run from it to the edge, ruled 70 long so that each passes it: the book bows them, the drawing rules them straight, 26 degrees apart from 17 degrees off the line to the tip. The stalk leaves beside the notch as a neck from 3.5 to 10.5 right of the middle line and sweeps left as a horn between a circle of 43 about the point 16.5 left and 52 down and a circle of 33.5 about the point 21.5 left and 55 down, to a point on the outer one 146 degrees round from the level line on the right. The halves of a leaf lap 0.3 over the middle line and the stalk's foot laps 1.5 into the branch, so that no hairline shows between them. A branch 6 wide runs along the ring from straight below the centre to 33 degrees further round, with a thinner 4 wide tail 12 degrees back the other way under the stalk's foot, to the clipped half leaf, whose tip and notch stand 95 from the centre, just inside the ring, 30 and 57 degrees below the level line on the right: the same half leaf at 0.88 of the size, without the bud. The ring is 2.5 wide in the cell and is drawn solid with the branches, which run into it, so it is not the package's separate ring and the crest's frame stays none. Every white line is 1.6, the package's hair weight, because the book prints the crest in outline and shows no width for them.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, second row, fourth column from the right: 三ッワリ立葵 (左頁、二段目、右から四列目「三ッワリ立葵」); public domain (保護期間満了); read 2026-11-26.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, second row, fourth column from the right: 三ッワリ立葵 (左頁、二段目、右から四列目「三ッワリ立葵」); public domain (保護期間満了); read 2026-12-06.
 
-132 guides, 10 shapes, 220 steps.
+73 guides, 16 shapes, 114 steps.
 
 ## Hollyhock wheel · 葵車 (`aoi-guruma`)
 
