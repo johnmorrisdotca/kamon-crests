@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **五本骨扇 (`gohonbone-ogi`) and 丸に五本骨扇 (`maru-ni-gohonbone-ogi`).** Redrawn from the fan of 五本骨日の丸扇 in frame 35 of the 1892 crest book (right page, third row, fourth column from the right), without its sun disc, in place of the proportions of present-day pictures: the bones stand 28 degrees apart, the guard is broader, the butts are longer with round ends, and there is no rivet hole. The ringed fan is the same fan in the package's ring.
+
 ## [1.1.0] - 2026-12-06
 
 ### Added
