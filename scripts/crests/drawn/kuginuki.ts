@@ -1,27 +1,54 @@
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
-import { carveWhere, inside, seg, toPath } from "../../construct/compass.ts";
-import type { Region, V } from "../../construct/compass.ts";
+import { carveWhere, inside, onPage, seg, toPath } from "../../construct/compass.ts";
+import type { Placing, Region, V } from "../../construct/compass.ts";
 import { interleave } from "./kaku.ts";
 
 const PART = "nail-puller";
 const polygon = (corners: V[]): Region => corners.map((point, i) => seg(point, corners[(i + 1) % corners.length]));
 const box = (x: number, y: number): Region => polygon([[-x, y], [x, y], [x, -y], [-x, -y]]);
 
-/** The two interlocking brackets in 違い釘抜, in their original square grid. */
-const BRACKET: V[] = [[0, 0], [42, 0], [42, 14], [32, 14], [32, 10], [10, 10], [10, 32], [32, 32], [32, 28], [42, 28], [42, 42], [0, 42]];
-const stood = ([u, v]: V): V => [(u - 29 + (v - 29)) / Math.SQRT2, (u - 29 - (v - 29)) / Math.SQRT2];
+/** Two linked square nail pullers, in the crest's own frame (the centre at 0, y up, the layout circle at 100, drawn with `reach` for that 100). */
+export interface Linked {
+  /** The page radius the frame's 100 is drawn at. */
+  reach: number;
+  /** How far each square's middle stands from the centre, on the level line. */
+  apart: number;
+  /** From a square's middle to each of its corners. */
+  corner: number;
+  /** From a square's middle to each corner of its hole. */
+  hole: number;
+  /** The white left beside the edges of the square that passes over. */
+  paper: number;
+}
 
-/** The published pair of hooked brackets, at full scale or placed in a ring. */
-export const chigaiKuginukiBuild = (c: Builder, reach: number): void => {
-  const placing = { k: reach / (29 * Math.SQRT2) };
-  const first = BRACKET.map(stood);
-  const second = first.map(([x, y]): V => [-x, -y]);
-  c.guideCircle(C0, reach);
-  c.guidePath(toPath([polygon(first)], placing));
-  c.guidePath(toPath([polygon(second)], placing));
-  c.fill(PART, toPath([polygon(first)], placing));
-  c.fill(PART, toPath([polygon(second)], placing));
+/**
+ * 違い釘抜: two equal square nail pullers stood on their corners, side by side on the level line and linked like two links of a
+ * chain. Above the level line the right one passes over the left one, below it the left one over the right one, and the one
+ * beneath stops a narrow white short of the other's edges.
+ */
+export const chigaiKuginukiBuild = (c: Builder, o: Linked): void => {
+  const placing: Placing = { k: o.reach / 100 };
+  const reach = o.apart + o.corner;
+  const grow = o.paper * Math.SQRT2;
+  const lozenge = (x: number, half: number): Region => polygon([[x, half], [x + half, 0], [x, -half], [x - half, 0]]);
+  const band = (x: number, outer: number, inner: number) => ([px, py]: V): boolean => {
+    const d = Math.abs(px - x) + Math.abs(py);
+    return d < outer && d > inner;
+  };
+  const [left, right] = [band(-o.apart, o.corner, o.hole), band(o.apart, o.corner, o.hole)];
+  const [leftWide, rightWide] = [band(-o.apart, o.corner + grow, o.hole - grow), band(o.apart, o.corner + grow, o.hole - grow)];
+  const level = seg([-reach, 0], [reach, 0]);
+  const outlines = (x: number): Region => [...lozenge(x, o.corner), ...lozenge(x, o.hole)];
+  const cuts = (x: number): Region => [...lozenge(x, o.corner + grow), ...lozenge(x, o.hole - grow)];
+  c.guideCircle(C0, reach * placing.k);
+  c.guideLine(onPage([-reach, 0], placing), onPage([reach, 0], placing));
+  for (const x of [-o.apart, o.apart]) {
+    c.guideLine(onPage([x, -o.corner], placing), onPage([x, o.corner], placing));
+    for (const half of [o.corner, o.hole]) c.guidePath(toPath([lozenge(x, half)], placing));
+  }
+  c.fill(PART, toPath(carveWhere([...outlines(-o.apart), ...cuts(o.apart), level], (p) => left(p) && !(p[1] > 0 && rightWide(p))), placing), "evenodd");
+  c.fill(PART, toPath(carveWhere([...outlines(o.apart), ...cuts(-o.apart), level], (p) => right(p) && !(p[1] < 0 && leftWide(p))), placing), "evenodd");
 };
 
 /** Frame 27, right r1c2. Two rectangular frames alternate above and below at their four crossings. */

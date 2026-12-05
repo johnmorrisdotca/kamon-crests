@@ -149,7 +149,7 @@ describe("composing", () => {
       const made = compose({ unit: await construction(base.id), frame: ringed.frame, arrangement: "single", count: 1 }, TOOLS);
       if (sameDrawing(made.shapes, (await construction(ringed.id)).shapes, 0.05)) same.push(ringed.id);
     }
-    expect(same.length).toBeGreaterThanOrEqual(15);
+    expect(same.length).toBeGreaterThanOrEqual(14);
     for (const id of ["maru-ni-ume-bachi", "maru-ni-katabami", "maru-ni-kikyo", "maru-ni-mitsu-icho"]) expect(same).toContain(id);
   });
 

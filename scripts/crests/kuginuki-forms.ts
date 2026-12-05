@@ -1,4 +1,4 @@
-import { RING_GAP } from "../construct/builder.ts";
+import { R } from "../construct/geo.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { chigaiKuginukiBuild, itowaNiKasaneKuginukiBuild, kuginukiKuzushiBuild } from "./drawn/kuginuki.ts";
 import { defineCrest } from "./util.ts";
@@ -34,13 +34,14 @@ export const maruNiChigaiKuginuki = defineCrest({
   families: [],
   aliases: ["丸ニ違くぎ抜"],
   construction: {
-    en: "Two diagonal hooked brackets interlock inside a ring. Each one's short turned ends enter the opening of the other, and the outer corners approach the ring.",
-    ja: "二つの斜めのかぎ形を輪の中で組みます。それぞれの短く曲がった端が相手の開きに入り、外側の角は輪に近づきます。",
+    en: "Strike a ring an eighth of the outer radius wide. Inside it, two equal squares stood on their corners are linked like two links of a chain. Taking the outer radius as 100, the middle of each square stands 23 from the centre on the level line, its corners are 58 from its middle, and the corners of its square hole 36.5. Above the level line the right square passes over the left one, and below it the left one passes over the right one; the square beneath stops a narrow white short of the other's edges.",
+    ja: "外円の半径の8分の1の太さの輪を打ちます。その中に、同じ大きさの正方形を二つ、角で立てて横に並べ、鎖の輪のように組みます。外円の半径を100とすると、それぞれの正方形の中心は、横の線の上、全体の中心から23のところにあり、角は正方形の中心から58、四角い穴の角は、同じ中心から36.5です。横の線より上では右の正方形が左の上を通り、下では左の正方形が右の上を通ります。下になる正方形は、上になる正方形の縁の手前に細い白を残して止めます。",
   },
-  measured: "The opposed, interlocking brackets in the book use the same ruled form as the plain crossed pair. Their common scale fills the medium ring with the standard white clearance.",
-  source: { ...SHINSEN_MONCHO, frame: 27, place: { en: "right page, third row, first column from the right: 丸ニ違くぎ抜", ja: "右頁、三段目、右から一列目「丸ニ違くぎ抜」" }, read: READ, measured: true },
+  measured: "Measured from the book's cell at the frame's full size, in grid units of 1.45 pixels. The outer edge of the ring's outer line is 107.5 units from the centre and the middle of its inner line 94, so the ring is an eighth of the outer radius. Inside it are two square nail pullers stood on their corners and linked like two links of a chain, the right one over the left one above the level line and the left one over the right one below it; the pair is printed turned about 3 degrees and the drawing stands it level. In the same units the squares' corners are 61.5 to 64 from their middles, the holes' corners 37 to 40.5, and the middles 47.5 to 50.5 apart. Divided by 1.075, so that the outer radius is 100, the drawing takes true squares with corners 58 from the middle, the holes' corners 36.5 and the middles 23 either side of the centre. The white beside the square that passes over is 1.6, the package's hair weight, because the book prints the crest in outline and shows no width for it.",
+  source: { ...SHINSEN_MONCHO, frame: 27, place: { en: "right page, third row, first column from the right: 丸ニ違くぎ抜", ja: "右頁、三段目、右から一列目「丸ニ違くぎ抜」" }, read: "2026-12-05", measured: true },
   build(c) {
-    chigaiKuginukiBuild(c, c.ring("ring-medium") - RING_GAP);
+    c.ring("ring-medium", R, 0.125 * R);
+    chigaiKuginukiBuild(c, { reach: R, apart: 23, corner: 58, hole: 36.5, paper: 1.6 });
   },
 });
 
