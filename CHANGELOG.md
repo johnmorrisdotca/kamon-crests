@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **違い鷹の羽 (`chigai-takanoha`) and 丸に違い鷹の羽 (`maru-ni-chigai-takanoha`).** Redrawn from their own cells in frame 21 of the 1892 crest book (right page, fourth row and first row, first column from the right), in place of the proportions of a present-day picture: the feathers are broader, the chevrons of a bar stand closer together, the shaft is two white lines and ends in a short bar past the quill, and the down is two white arcs inside the quill end where it was three fine arcs outside it. In the ring it is the shaft ends, not the tips, that stand a white line from the ring, so the feathers are a little smaller there than before.
+
 ## [1.0.0] - 2026-12-03
 
 This is the first stable version. From here the package follows semantic versioning: a patch fixes without changing any drawing, a minor adds crests, redraws crests (always listed here and in `revisions.json`) and adds options, and a major removes an id or an export or breaks the API. A crest id is never removed. To keep a crest looking exactly as it does, pin an exact version: old versions stay on npm and on the CDN.
