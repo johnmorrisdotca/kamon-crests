@@ -6791,6 +6791,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 28 guides, 9 shapes, 50 steps.
 
+## Six hoods in a thin ring · 糸輪に六つ頭巾 (`itowa-ni-mutsu-zukin`)
+
+Strike a thin ring and a round in the middle, and rule six lines through the centre: three through the middles of the hoods and three between them. Half a channel either side of each line between two hoods, rule the sides of the hoods. Each hood is a five-sided cap whose point reaches toward the ring, with a small square tab at its neck. Under the tab a chin band runs along the round and rises on either side of the tab, with a small white eyelet at each end. A white cut parts the cap from the band, and a white line goes round the tab.
+
+細い輪と真ん中の丸を打ちます。中心を通る線を六本引きます。三本は頭巾の真ん中を通り、三本は頭巾と頭巾の間を通ります。間を通る線の両側に、すき間の半分ずつ離して、頭巾の両側の線を引きます。頭巾の頭は五角形で、とがった先を輪のほうへ向け、首のところに小さな四角い出っぱりがあります。出っぱりの下には、丸に沿ってあごひもが通り、出っぱりの両側を上がります。両端には小さな白い穴があります。頭とあごひもの間は白く抜き、出っぱりのまわりにも白い線を残します。
+
+Measured: From the cell, with the outer edge of its ring at 96: the ring is two printed lines about 7 apart at their outer edges (ours the package's thin ring, 6.4). The round in the middle is about 37.6 in radius at the middle of its line (ours 37.5). A cap's point reaches about 85.5 and touches the ring's inner line (ours 86, which leaves 3.6 inside the ring, the package's gap), its roof corners stand about 75 to 77.5 out, 76.5 on average (ours on a circle of 77), and its foot about 59.5 out (ours the same). The channel between two hoods is about 9 from the middle of one line to the middle of the next, 7.5 to 11 in the print (ours 9 everywhere), and each hood's two sides run on past the cap as the outer edges of its band, down to the round. The tab is about 23 across and its foot about 46 out, both at the middle of its printed line (ours the same); the band's top is about 54.5 out (ours the same). The printed line round the tab, which the tab and the band share, is 2.2 to 3.2 wide in this cell; ours is left white at 2.5, centred on the line, so the tab is inked to 47.25. Each eyelet is a small loop of line about 7 across, its middle 18 to 20 to either side of the hood's middle and about 50 out (ours a white round 6 across, 18 to either side and 49.5 out, so that black stays on both sides of it). The print's six hoods differ from one another by up to 3 units (a tab is 19 to 26 across) and stand up to a degree off the sixths; ours are one hood stepped round exactly. The small prick at the centre and the few broken dashes along the round are printing marks and are left out.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, right page, fourth row, third column from the right: 糸ワニ六ッづきん (右頁、四段目、右から三列目「糸ワニ六ッづきん」); public domain (保護期間満了); read 2026-12-06.
+
+25 guides, 7 shapes, 38 steps.
+
 ## One hood in a medium ring · 中輪に一つ頭巾 (`chuwa-ni-hitotsu-zukin`)
 
 Strike a medium ring. Draw the crown and shoulders in paired arcs with a shallow hem and one white fold on each side.

@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **糸輪に六つ頭巾 (`itowa-ni-mutsu-zukin`).** Six hoods about a white round in a thin ring: each a five-sided cap with a tab at its neck and a chin band under the tab, with a small eyelet at each end. Measured from frame 23 of the 1892 crest book.
+
 ## [1.1.0] - 2026-12-06
 
 ### Added
