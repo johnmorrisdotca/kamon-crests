@@ -6,6 +6,11 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **梔子菱 (`kuchinashi-bishi`).** A gardenia lozenge: four pointed lobes, long ones to the sides and shorter arches above and below, a white egg in each arch, a white lens in each side lobe and two small white rings at the middle. Measured from frame 27 of the 1892 crest book.
+- **五つ裏河骨 (`itsutsu-ura-kohone`).** Five spatterdock leaves seen from behind: five heart-shaped leaves, points outward, round a small disc, each with a stalk from the disc that widens to a point lying over its leaf. Measured from frame 33 of the 1892 crest book.
+
 ### Fixed
 
 - **The upright widths ruler stays inside the picture.** For a crest with four or more compass widths wider than the ruler holds to scale, the top of the bar and its highest numbers ran off the top of the picture. The ticks past the break now stand closer together, the last one at 188 or under, so the bar and the widest width's number are always shown. A crest with exactly three such widths was not cut off, and its last two ticks move a little (the last from 190 to 188); a crest with two or fewer is unchanged. No crest's drawing changes.
