@@ -9,8 +9,8 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | Crest | Bytes | Why |
 | --- | --- | --- |
 | `mitsuba-aoi` | 11356 | leaves of many small cells between their veins: many arcs |
-| `mitsu-tsuru-aoi` | 8582 | leaves of many small cells between their veins: many arcs |
-| `mitsu-tsuru-aoi-maru` | 7154 | leaves of many small cells between their veins: many arcs |
+| `mitsu-tsuru-aoi` | 12274 | leaves of many small cells between their veins: many arcs |
+| `mitsu-tsuru-aoi-maru` | 9956 | leaves of many small cells between their veins: many arcs |
 | `mitsu-wari-tachi-aoi` | 17033 | leaves of many small cells between their veins: many arcs |
 | `aoi-guruma` | 23873 | leaves of many small cells between their veins: many arcs |
 | `mutsu-aoi-guruma` | 11888 | leaves of many small cells between their veins: many arcs |
