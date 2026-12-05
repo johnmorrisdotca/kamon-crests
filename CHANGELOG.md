@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **石持ち片喰 (`kokumochi-katabami`).** The wood sorrel on a black disc: three heart-shaped leaves and three blades left white in a black disc. Measured from frame 16 of the 1892 crest book.
+
 ## [1.1.0] - 2026-12-06
 
 ### Added
