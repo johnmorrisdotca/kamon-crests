@@ -1,6 +1,7 @@
 // Crests of arms and tools, ruled and struck: arrows, the arrow's nock, axes and sickles. Each is set out in its own frame, the
-// centre at (0, 0), x to the right and y up, and scaled so that its farthest point stands on the layout circle. Their proportions
-// were measured from the crest book of 1892 (伊呂波分新撰紋帳) and from public pictures of the crests; the drawing is this construction.
+// centre at (0, 0), x to the right and y up, and scaled so that its farthest point stands on the layout circle. The arrows
+// and the crossed nocks are measured from their own cells in the crest book of 1892 (伊呂波分新撰紋帳, frame 29), named beside each;
+// the single nock's default proportions are from a public picture, named beside it. The drawing is this construction.
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
 import { DEG, arcTo, carve, circleCircle, circleThrough, disc, lineLine, moved, nearest, onCircle, onPage, rotated, seg, shortArc, thickSeg, toPath } from "../../construct/compass.ts";

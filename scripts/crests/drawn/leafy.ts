@@ -1,6 +1,6 @@
 // Crests of leaves and lobes, struck and ruled, each in its own frame: the centre at (0, 0), x to the right, y up, the layout
-// circle at 100. Their proportions were measured from pictures of the crests and checked against the crest book of 1892
-// (伊呂波分新撰紋帳: frame 17 for the oak, frame 28 for the quince).
+// circle at 100. The oak and the quince were measured from pictures of the crests and checked against the crest book
+// of 1892 (伊呂波分新撰紋帳: frame 17 for the oak, frame 28 for the quince); the maple is from its own cell in that book, named beside it.
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
 import { DEG, carve, carveWhere, circleCircle, circleThrough, disc, mirrored, nearest, onPage, reversed, rotated, seg, shortArc, thickArc, thickSeg, toPath, touch, vdist } from "../../construct/compass.ts";
