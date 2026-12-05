@@ -3093,7 +3093,10 @@
       ]
     },
     "25-R-3-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "muko-ume-kuzushi"
+      ]
     },
     "25-R-3-2": {
       "status": "missing"
@@ -6386,8 +6389,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 826,
-      "missing": 386,
+      "drawn": 827,
+      "missing": 385,
       "held": 84
     },
     "frames": {
@@ -6513,8 +6516,8 @@
       },
       "25": {
         "cells": 32,
-        "drawn": 16,
-        "missing": 15,
+        "drawn": 17,
+        "missing": 14,
         "held": 1
       },
       "26": {
@@ -6875,8 +6878,8 @@
       },
       "25R": {
         "cells": 16,
-        "drawn": 4,
-        "missing": 11,
+        "drawn": 5,
+        "missing": 10,
         "held": 1
       },
       "25L": {

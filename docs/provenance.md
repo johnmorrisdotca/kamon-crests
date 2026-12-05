@@ -335,6 +335,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 78 guides, 2 shapes, 93 steps.
 
+## Stylised front-facing plum blossom · 向こう梅崩し (`muko-ume-kuzushi`)
+
+Five pointed petals stand round a large disc, the first straight up. Each petal is what two equal circles share, and is drawn as a band along its edge with the inside left white. The disc is drawn as a ring, which the petals' bands run into. Inside it, thirty-two rays are ruled out from near the middle at equal angles, and a small ring lies in the middle. One petal is struck and stepped round the centre by fifths of a turn until there are five.
+
+大きな円のまわりに、先のとがった花びらを五枚並べます。一枚目は真上に置きます。各花びらは、同じ大きさの二つの円が重なった部分の形です。縁に沿った帯だけを描き、内側は白く残します。大きな円は輪として描き、花びらの帯をその輪につなげます。輪の中には、中央の近くから外へ、線を等しい角度で32本、定規で引きます。中央には小さな輪を置きます。花びらを一枚作図し、5分の1回転ずつ回して、中心のまわりに五枚並べます。
+
+Measured: The 1892 crest book's むかふ梅くづし (frame 25, right page, row 3, first column from the right), printed in outline: five pointed petals, each drawn with a double outline, round a large circle filled with fine rays about a small circle. Here the band between a petal's two outlines is solid ink, so that the petals read as the print's do, open inside; the large circle and the small one are rings 2 wide, and the rays are ink lines 2 wide on the white between them, as in the print. Scale: the five petal points stand 157 to 166 pixels from the centre in the full-size scan, four of them 163 to 166; they are set here at 94, 1.745 pixels to the unit. The outer outline of the top petal, the average of its two sides, stands 30.4, 26.5, 21.6, 15.6 and 8.6 from its axis at heights 50, 60, 70, 80 and 88; here each side lies on a circle of radius 73 about a point 40 to the far side of the axis and 33 up, which gives 31.0, 27.8, 22.9, 15.9 and 8.0. The print's top petal leans about 4 units to the left; here every petal is upright on its axis. The outlines of neighbouring petals meet 55 to 60 from the centre in the print and 54.7 here. A petal's inner outline runs 8 to 9 inside the outer one and comes to its own point about 82 up; here the band is 8 wide and the inner point is 84 up. The large circle has radius 47 in the print; here it is a ring from 45 to 47, which the petals' bands run into. The small circle has radius 13; here it is a ring from 12 to 14. The print has 31 or 32 rays, ruled by hand at uneven angles from about 16 to about 37; here there are 32 at equal angles, from 18 to 37, begun a little farther out so that white is left between them. The dot printed at the centre is left out. No other drawing was looked at for this crest.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, third row, first column from the right: むかふ梅くづし (measured, and drawn with compass and ruler) (右頁、三段目、右から一列目「むかふ梅くづし」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-06.
+
+126 guides, 3 shapes, 141 steps.
+
 ## Calyx plum bowl · うてな梅鉢 (`utena-umebachi`)
 
 Five separate oval petals lie around the star of the calyx. Four tangent arcs make each oval, with a shorter oval in the lower pair. A short curved stalk leaves the calyx below.
