@@ -87,6 +87,8 @@ const stepped = (region: Region, turn: number): Region => region.map((piece) => 
 export const kokumochiKatabamiBuild = (c: Builder): void => {
   c.guideCircle(C0, 96);
   c.guideCircle(C0, DISC);
+  c.guideCircle(C0, CLEAR);
+  c.guideCircle(C0, LOZENGE_TO);
   c.guideSpokes(6, 0, 96);
   const white = carve([...LEAF_TURNS.map((turn) => stepped(leaf, turn)), ...BLADE_TURNS.map((turn) => stepped(blade, turn))], [disc(CENTRE, CLEAR)]);
   c.fill("black-disc", toPath(carve([disc(CENTRE, DISC)], [...white, disc(CENTRE, ROUND)]), PLACING));

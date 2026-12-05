@@ -80,6 +80,7 @@
 | 15 | `kikko-ni-katabami` | 亀甲に片喰 | Wood sorrel in a hexagon | katabami | frame | hexagon | wood-sorrel ×3 | 1353 |
 | 168 | `ken-katabami` | 剣片喰 | Sword wood sorrel | katabami | combination | none | wood-sorrel ×3, sword ×3 | 1345 |
 | 169 | `maru-ni-ken-katabami` | 丸に剣片喰 | Sword wood sorrel in a circle | katabami | frame | ring-medium | wood-sorrel ×3, sword ×3 | 1412 |
+| 916 | `kokumochi-katabami` | 石持ち片喰 | Wood sorrel on a black disc | katabami | combination | none | wood-sorrel ×3, black-disc ×1 | 1530 |
 | 357 | `sakai-katabami` | 酒井片喰 | Sakai wood sorrel | katabami | house | ring-medium | wood-sorrel ×3 | 1325 |
 | 171 | `karahana` | 唐花 | Arabesque flower | karahana | base | none | karahana ×1 | 1340 |
 | 178 | `ken-karahana-kuzushi` | 剣唐花崩し | Stylized sword arabesque flower | karahana | form | none | karahana ×1 | 1863 |
@@ -890,7 +891,6 @@
 | 528 | `gangi-wa` | 雁木輪 | Stepped ring | wa | form | none | plain-ring ×1 | 459 |
 | 529 | `genji-wa` | 源氏輪 | Genji ring | wa | form | none | plain-ring ×1 | 2177 |
 | 838 | `janome-wa` | 蛇の目輪 | Snake's-eye ring | wa | form | none | plain-ring ×1 | 267 |
-| 916 | `kokumochi-katabami` | 石持ち片喰 | Wood sorrel on a black disc | wa | form | none | black-disc ×1, wood-sorrel ×3 | 1530 |
 | 565 | `neji-wa` | 捻じ輪 | Twisted ring | wa | form | none | plain-ring ×1 | 3266 |
 | 638 | `oboro-wa` | 朧輪 | Misty ring | wa | form | none | plain-ring ×1 | 790 |
 | 112 | `hosowa` | 細輪 | Thin ring | wa | form | none | plain-ring ×1 | 268 |
