@@ -211,6 +211,19 @@ at a time, and through the same scan's public-domain copy on Wikimedia Commons (
 | `sagari-fuji`, `maru-ni-sagari-fuji` | 32 | right page, fourth row, third column: 下り藤 |
 | `tachibana`, `maru-ni-tachibana` | 20 | left page, third row, second column: たちばな |
 | `sasa-rindo` | 13 | right page, third row, fourth column: 笹りんどう |
+| `igeta` | 6 | right page, first row, third column from the right: 井げた |
+| `janome` | 42 | left page, second row, first column from the right: じやの目 |
+| `maru-ni-juji` | 42 | left page, fourth row, second column from the right: 丸ニ十文字 (the cell of `maru-ni-jumonji` too) |
+| `mitsu-uroko` | 25 | left page, second row, second column from the right: 三ッうろこ |
+| `maru-ni-mitsu-uroko` | 25 | left page, third row, second column from the right: 丸に三ッ鱗 |
+| `ni-hikiryo` | 43 | left page, fourth row, third column from the right: 七ッワリ二ッ引 |
+| `takeda-bishi` | 43 | right page, fourth row, second column from the right: 丸に武田ひし (the lozenges without the ring) |
+| `wachigai` | 15 | right page, second row, first column from the right: 丸に輪ちがひ (the two rings without the outer ring) |
+| `kikko` | 41 | right page, second row, second column from the right: 亀甲 (the hexagon only; the cell also has a flower inside) |
+| `shippo` | 14 | left page, second row, third column from the right: 七宝 |
+| `yotsume-yui` | 19 | left page, third row, third column from the right: □ん四ッ目 (the first character is not read for certain) |
+| `kuyo` | 10 | right page, first row, third column from the right: 九よう |
+| `asa-no-ha` | 35 | right page, second row, first column from the right: あさの葉 |
 
 The chrysanthemum (`juroku-yae-giku`, `maru-ni-kiku`)
 is struck from its compass construction, by the book's own sixteen-division (十六割, frame 46, 紋割方之法) and checked
@@ -1006,6 +1019,7 @@ The shapes of these crests were measured, as numbers only, from present-day pict
 - 三つ葉葵 (`mitsuba-aoi`) and 丸に三つ葉葵 (`maru-ni-mitsuba-aoi`): the book's 37 right page, first row, first column faces the other way.
 - 丸に立ち葵 (`maru-ni-tachi-aoi`): the book's 36 right page, fourth row, fourth column is 丸に左りはなれ葵, a different design.
 - 一文字 (`ichimonji`)
+- 一文字に三つ星 (`ichimonji-mitsuboshi`): the book's 9 left page, fourth row, third column is 長門三ッ星一の字 (Nagato mitsuboshi ichi no ji), the same crest; a redraw from that cell is a candidate.
 - 矢筈 (`yahazu`) and 丸に矢筈 (`maru-ni-yahazu`)
 - 七曜 (`shichiyo`) and 丸に七曜 (`maru-ni-shichiyo`)
 - 三つ星 (`mitsu-boshi`)

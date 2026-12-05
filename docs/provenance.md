@@ -187,6 +187,10 @@ A six-pointed star, with a thin white line from the centre to each point and to 
 
 六つの先を持つ星形に、中心から各先と各切れ込みへ細い白線を引き、十二の凧形に分けます。
 
+Measured: The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the mean of its six points (149.7 px = 96 units): a notch is 54.2 from the middle (published 55.4), and a notch to a point 0.565 (0.577); the print's six points vary from 91.7 to 99.5 by hand. Within the working line of 3 units or 10%.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, right page, second row, first column counted from the right: あさの葉 (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) (右頁、二段目、右から一列目「あさの葉」（同じ紋。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）); public domain (保護期間満了); read 2026-12-06.
+
 32 guides, 1 shapes, 39 steps.
 
 ## Three-part hemp leaf · 三つ割り麻の葉 (`mitsuwari-asa-no-ha`)
@@ -4909,6 +4913,10 @@ A large disc with eight smaller discs round it, each a little clear of its neigh
 
 大きな円のまわりに小さな円を八つ並べ、隣どうしも大きな円とも、わずかに離します。
 
+Measured: The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the outer reach of the eight discs (156.9 px = 95 units, the published reach): the middle disc is 42.9 across the radius (published 44.0), the eight discs 26.7 (23.5) and stand 68.3 from the middle (71.5). The print's discs touch their neighbours and the middle one, where the published ones stand a white of 4.0 and 7.7 apart. Over the working line of 3 units: a redraw candidate.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, right page, first row, third column counted from the right: 九よう (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) (右頁、一段目、右から三列目「九よう」（同じ紋。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）); public domain (保護期間満了); read 2026-12-06.
+
 8 guides, 9 shapes, 19 steps.
 
 ## Overlapping outlined nine luminaries · 陰重ね九曜 (`kage-kasane-kuyo`)
@@ -8179,6 +8187,10 @@ Four bars laid as a square stood on its corner, like the character 井 turned an
 
 四本の棒を、井の字を45度回したように、角で立つ正方形に組みます。二本ずつ左右に45度傾け、棒の端は、交わるところから棒の太さほど外に出します。
 
+Measured: The book's cell was read on 2026-12-06 for comparison only; none of the published numbers was taken from it. In its pixels, registered by its left and right outer corners (306 px = 169 units, the published width): the bars lean 36 to 38 degrees, not 45, and the whole is 1.19 wide to 1 high; a bar is 29.2 across (published 20.2) and the opening 64.5 wide and 50.7 high (published 85.6 both). Over the working line of 3 units or 10%: a redraw candidate.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 6, right page, first row, third column counted from the right: 井げた (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) (右頁、一段目、右から三列目「井げた」（同じ紋。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）); public domain (保護期間満了); read 2026-12-06.
+
 13 guides, 4 shapes, 24 steps.
 
 ## Knotted well frame · 結び井桁 (`musubi-igeta`)
@@ -8523,6 +8535,10 @@ An equilateral triangle halved on each side; the three corner triangles are draw
 
 正三角形の各辺の中点を結び、三つの角の三角形だけを描いて、中央の逆三角形は空けておきます。
 
+Measured: The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the circle through its three corners (153 px = 92 units): the base is 163.6 (published 159.3), the height 134.1 (published 138.0) and the base angles 58.6 degrees (60). Just over the working line of 3 units (4.3 and 3.9, 3%): a marginal redraw candidate; the print's triangle may be a little flat by hand.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, left page, second row, second column counted from the right: 三ッうろこ (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) (左頁、二段目、右から二列目「三ッうろこ」（同じ紋。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）); public domain (保護期間満了); read 2026-12-06.
+
 8 guides, 3 shapes, 19 steps.
 
 ## Three scales in a circle · 丸に三つ鱗 (`maru-ni-mitsu-uroko`)
@@ -8530,6 +8546,10 @@ An equilateral triangle halved on each side; the three corner triangles are draw
 The three scales set inside a ring of about a tenth of the diameter, the triangle's corners a finger's width off it.
 
 直径の約10分の1の太さの輪の中に、三つ鱗を、角が輪に触れないよう少し離して収めます。
+
+Measured: The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the outer edge of its ring (155.7 px = 96 units): the triangle's base is 144.3 (published 121.6), its height 116.0 (published 105.3) and the circle through its corners 80.4 (published 70.2); the ring is 10.6 to the middle of its inner line (published 16.8, the package's shared ring weight, not counted). Over the working line of 3 units or 10%: a redraw candidate.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, left page, third row, second column counted from the right: 丸に三ッ鱗 (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) (左頁、三段目、右から二列目「丸に三ッ鱗」（同じ紋。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）); public domain (保護期間満了); read 2026-12-06.
 
 9 guides, 4 shapes, 23 steps.
 
@@ -8881,6 +8901,10 @@ A regular hexagon with one corner up: a thick line, and a thin line inside it.
 
 角を上にした正六角形です。太い線の内側に、細い線をもう一本入れます。
 
+Measured: The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the outer edge of its outer hexagon's corners (156.4 px = 92 units): the outer hexagon is one line, 83.8 from the middle flat to flat (the published band's outer edge 79.7); inside it stand three nested lines, at corner distances of 42 to 61 around the flower, where the published thick band and thin line stand at 68 to 78. Over the working line of 3 units or 10%: a redraw candidate.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, right page, second row, second column counted from the right: 亀甲 (the hexagon only; the printed cell also holds a flower inside it; the drawing was compared with this cell on 2026-12-06, not measured from it) (右頁、二段目、右から二列目「亀甲」（六角形だけ。枠の中には花もあります。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）); public domain (保護期間満了); read 2026-12-06.
+
 26 guides, 2 shapes, 35 steps.
 
 ## Flower lozenge in a roundel and tortoise shell · 亀甲花菱 (`kikko-hanabishi`)
@@ -8971,6 +8995,10 @@ A circle, and four arcs of a wider circle struck from outside it on the diagonal
 
 一つの円に、斜めの方向の外側から、より大きな円の弧を四つ引きます。弧はそれぞれ円からレンズ形を切り出し、四つのレンズ形は上下左右で先を合わせ、そこに小さな円を置きます。中央には、辺のくぼんだ四つ先の星形が白く残ります。
 
+Measured: The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the outer edge of its circle (140.8 px = 88.3 units): the discs are 11.9 across the radius (published 7.7) and stand 83.4 from the middle (published 88.3); the star's waist is 38.0 from the middle (published 44.7) and the arcs about 98 across the radius (published 119.2). Over the working line of 3 units or 10%: a redraw candidate.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, left page, second row, third column counted from the right: 七宝 (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) (左頁、二段目、右から三列目「七宝」（同じ紋。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）); public domain (保護期間満了); read 2026-12-06.
+
 9 guides, 5 shapes, 20 steps.
 
 ## Three joined seven treasures · 三つ七宝繋ぎ輪違い (`mitsu-shippo-tsunagi-wachigai`)
@@ -9002,6 +9030,10 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 A thick ring: a disc with a round hole in the middle, the hole four tenths of the disc across.
 
 太い輪です。円の中央に丸い穴をあけ、穴の直径を円の10分の4にします。
+
+Measured: The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the outer edge of its outer circle (160.5 px = 96 units): the hole's radius to the middle of its line is 37.5 (published 38.4), 0.39 of the disc across (0.40 published); the print's hole stands 2.9 units off the middle of its disc. Within the working line of 3 units or 10%.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, left page, second row, first column counted from the right: じやの目 (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) (左頁、二段目、右から一列目「じやの目」（同じ紋。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）); public domain (保護期間満了); read 2026-12-06.
 
 2 guides, 1 shapes, 8 steps.
 
@@ -9082,6 +9114,10 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 A cross whose four arms reach the ring, the arms as thick as the ring, which is about a tenth of the diameter.
 
 十字の四本の腕を輪まで伸ばし、腕の太さを輪と同じ（直径の約10分の1）にします。
+
+Measured: The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the outer edge of its ring (157.8 px = 96 units): the arms are 35.0 across (published 17.0) and the ring 16.7 to the middle of its inner line (published 16.8). The same cell is the source of maru-ni-jumonji, drawn with the thick arms. Over the working line of 3 units or 10%: a redraw candidate.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, left page, fourth row, second column counted from the right: 丸ニ十文字 (the same crest; this cell is also the source of maru-ni-jumonji; the drawing was compared with this cell on 2026-12-06, not measured from it) (左頁、四段目、右から二列目「丸ニ十文字」（同じ紋。この枠は丸に十文字の出典でもあります。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）); public domain (保護期間満了); read 2026-12-06.
 
 12 guides, 2 shapes, 20 steps.
 
@@ -9633,6 +9669,10 @@ Two level bars across a ring about a tenth of the diameter thick, each bar a lit
 
 直径の約10分の1の太さの輪に、横棒を二本渡します。棒は、間の白より少し太くします。
 
+Measured: The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the outer edge of its ring (158.8 px = 96 units): a bar is 31.4 across (published 26.0), the bars' middles stand 30.2 from the middle (published 23.5) and the white between the bars is 29.0 (published 21.0); the ring is 26.9 to the middle of its inner line (published 16.8, the shared ring weight, not counted). The print's bars and whites are not equal sevenths. Over the working line of 3 units or 10%: a redraw candidate.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, left page, fourth row, third column counted from the right: 七ッワリ二ッ引 (the same crest, a ring divided in seven; the drawing was compared with this cell on 2026-12-06, not measured from it) (左頁、四段目、右から三列目「七ッワリ二ッ引」（同じ紋。七つに割った輪。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）); public domain (保護期間満了); read 2026-12-06.
+
 6 guides, 3 shapes, 16 steps.
 
 ## Three separate bars in a circle · 丸に離れ三つ引両 (`maru-ni-hanare-mitsu-hikiryo`)
@@ -9883,6 +9923,10 @@ A lozenge three wide to two high, cut into four like lozenges by a narrow white 
 
 横3に対して縦2の菱形を、辺と平行な細い白い十字で、同じ形の四つの菱に分けます。
 
+Measured: The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the lozenge's side corners (126 px = 93 units, the published width): the half height is 72.3 (published 61.5), so the lozenge is 0.78 high to wide where the published one is 0.66; the book's lozenge is five wide to four high, as wari-bishi's. Over the working line of 3 units or 10%: a redraw candidate.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, fourth row, second column counted from the right: 丸に武田ひし (the lozenges without the ring; the same motif as wari-bishi; the drawing was compared with this cell on 2026-12-06, not measured from it) (右頁、四段目、右から二列目「丸に武田ひし」（輪を除いた菱の部分。割菱と同じ図柄。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）); public domain (保護期間満了); read 2026-12-06.
+
 16 guides, 4 shapes, 28 steps.
 
 ## Split lozenge · 割菱 (`wari-bishi`)
@@ -10108,6 +10152,10 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 Four squares stood on their corners in a square, a narrow white cross between them, and a small square eye in the middle of each.
 
 角で立てた正方形を四つ、細い白い十字で分けて正方形に並べ、それぞれの中央に小さな四角い目をあけます。
+
+Measured: The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by its outer corners (145 px = 92.5 units): a square's half diagonal is 43.2 (published 44.6), the squares' middles stand 51.0 from the cross (published 48.0), the white between two squares is 9.2 across (published 4.75) and an eye's half diagonal is 9.2 (published 7.7). Over the working line of 3 units: a marginal redraw candidate, for the white between the squares.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, left page, third row, third column counted from the right: □ん四ッ目 (label's first character not read for certain: □ん四ッ目; the drawing was compared with this cell on 2026-12-06, not measured from it) (左頁、三段目、右から三列目「□ん四ッ目」（最初の一文字は読み切れていません。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）); public domain (保護期間満了); read 2026-12-06.
 
 23 guides, 4 shapes, 34 steps.
 
@@ -10516,6 +10564,10 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 Two equal rings whose centres are a little over a third of the diameter apart; each passes over the other at one crossing and under it at the other.
 
 同じ大きさの輪を二つ、中心を直径の3分の1強だけ離して重ね、二か所の交点で、一方は上、もう一方は下を通します。
+
+Measured: The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the two rings' outer left and right edges (261.8 px = 186 units, the published width): the centres are 45.9 apart (published 55.7), the outer radius 68.3 (65.3), the inner radius 47.1 (51.8) and the band 21.2 (13.4). Over the working line of 3 units or 10%: a redraw candidate.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, right page, second row, first column counted from the right: 丸に輪ちがひ (the two rings without the outer ring; the drawing was compared with this cell on 2026-12-06, not measured from it) (右頁、二段目、右から一列目「丸に輪ちがひ」（外の輪を除いた二つの輪。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）); public domain (保護期間満了); read 2026-12-06.
 
 10 guides, 2 shapes, 21 steps.
 

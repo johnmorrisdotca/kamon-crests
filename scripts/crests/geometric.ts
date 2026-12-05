@@ -27,6 +27,8 @@ export const janome = defineCrest({
     en: "A thick ring: a disc with a round hole in the middle, the hole four tenths of the disc across.",
     ja: "太い輪です。円の中央に丸い穴をあけ、穴の直径を円の10分の4にします。",
   },
+  measured: "The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the outer edge of its outer circle (160.5 px = 96 units): the hole's radius to the middle of its line is 37.5 (published 38.4), 0.39 of the disc across (0.40 published); the print's hole stands 2.9 units off the middle of its disc. Within the working line of 3 units or 10%.",
+  source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "left page, second row, first column counted from the right: じやの目 (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it)", ja: "左頁、二段目、右から一列目「じやの目」（同じ紋。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）" }, read: "2026-12-06" },
   build(c) {
     c.guideCircle(C0, R);
     c.guideCircle(C0, R * 0.4);
@@ -47,6 +49,8 @@ export const maruNiJuji = defineCrest({
     en: "A cross whose four arms reach the ring, the arms as thick as the ring, which is about a tenth of the diameter.",
     ja: "十字の四本の腕を輪まで伸ばし、腕の太さを輪と同じ（直径の約10分の1）にします。",
   },
+  measured: "The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the outer edge of its ring (157.8 px = 96 units): the arms are 35.0 across (published 17.0) and the ring 16.7 to the middle of its inner line (published 16.8). The same cell is the source of maru-ni-jumonji, drawn with the thick arms. Over the working line of 3 units or 10%: a redraw candidate.",
+  source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "left page, fourth row, second column counted from the right: 丸ニ十文字 (the same crest; this cell is also the source of maru-ni-jumonji; the drawing was compared with this cell on 2026-12-06, not measured from it)", ja: "左頁、四段目、右から二列目「丸ニ十文字」（同じ紋。この枠は丸に十文字の出典でもあります。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）" }, read: "2026-12-06" },
   build(c) {
     c.ring("ring-medium");
     const w = 17;
@@ -145,6 +149,8 @@ export const takedaBishi = defineCrest({
     en: "A lozenge three wide to two high, cut into four like lozenges by a narrow white cross that runs parallel to its sides.",
     ja: "横3に対して縦2の菱形を、辺と平行な細い白い十字で、同じ形の四つの菱に分けます。",
   },
+  measured: "The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the lozenge's side corners (126 px = 93 units, the published width): the half height is 72.3 (published 61.5), so the lozenge is 0.78 high to wide where the published one is 0.66; the book's lozenge is five wide to four high, as wari-bishi's. Over the working line of 3 units or 10%: a redraw candidate.",
+  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "right page, fourth row, second column counted from the right: 丸に武田ひし (the lozenges without the ring; the same motif as wari-bishi; the drawing was compared with this cell on 2026-12-06, not measured from it)", ja: "右頁、四段目、右から二列目「丸に武田ひし」（輪を除いた菱の部分。割菱と同じ図柄。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）" }, read: "2026-12-06" },
   build(c) {
     takedaBuild(c, "diamond", R);
   },
@@ -163,6 +169,8 @@ export const mitsuUroko = defineCrest({
     en: "An equilateral triangle halved on each side; the three corner triangles are drawn and the middle one is left open.",
     ja: "正三角形の各辺の中点を結び、三つの角の三角形だけを描いて、中央の逆三角形は空けておきます。",
   },
+  measured: "The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the circle through its three corners (153 px = 92 units): the base is 163.6 (published 159.3), the height 134.1 (published 138.0) and the base angles 58.6 degrees (60). Just over the working line of 3 units (4.3 and 3.9, 3%): a marginal redraw candidate; the print's triangle may be a little flat by hand.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "left page, second row, second column counted from the right: 三ッうろこ (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it)", ja: "左頁、二段目、右から二列目「三ッうろこ」（同じ紋。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）" }, read: "2026-12-06" },
   build(c) {
     const pts = ngonPoints(3, 92, 0);
     const [a, b, d] = pts;
@@ -187,6 +195,8 @@ export const maruNiMitsuUroko = defineCrest({
     en: "The three scales set inside a ring of about a tenth of the diameter, the triangle's corners a finger's width off it.",
     ja: "直径の約10分の1の太さの輪の中に、三つ鱗を、角が輪に触れないよう少し離して収めます。",
   },
+  measured: "The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the outer edge of its ring (155.7 px = 96 units): the triangle's base is 144.3 (published 121.6), its height 116.0 (published 105.3) and the circle through its corners 80.4 (published 70.2); the ring is 10.6 to the middle of its inner line (published 16.8, the package's shared ring weight, not counted). Over the working line of 3 units or 10%: a redraw candidate.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "left page, third row, second column counted from the right: 丸に三ッ鱗 (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it)", ja: "左頁、三段目、右から二列目「丸に三ッ鱗」（同じ紋。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）" }, read: "2026-12-06" },
   build(c) {
     const inner = c.ring("ring-medium");
     const pts = ngonPoints(3, inner - 9, 0);
@@ -212,6 +222,8 @@ export const niHikiryo = defineCrest({
     en: "Two level bars across a ring about a tenth of the diameter thick, each bar a little thicker than the white between them.",
     ja: "直径の約10分の1の太さの輪に、横棒を二本渡します。棒は、間の白より少し太くします。",
   },
+  measured: "The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the outer edge of its ring (158.8 px = 96 units): a bar is 31.4 across (published 26.0), the bars' middles stand 30.2 from the middle (published 23.5) and the white between the bars is 29.0 (published 21.0); the ring is 26.9 to the middle of its inner line (published 16.8, the shared ring weight, not counted). The print's bars and whites are not equal sevenths. Over the working line of 3 units or 10%: a redraw candidate.",
+  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "left page, fourth row, third column counted from the right: 七ッワリ二ッ引 (the same crest, a ring divided in seven; the drawing was compared with this cell on 2026-12-06, not measured from it)", ja: "左頁、四段目、右から三列目「七ッワリ二ッ引」（同じ紋。七つに割った輪。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）" }, read: "2026-12-06" },
   build(c) {
     c.ring("ring-medium");
     const h = 26;
@@ -239,6 +251,8 @@ export const igeta = defineCrest({
     en: "Four bars laid as a square stood on its corner, like the character 井 turned an eighth of a turn: two lean each way half a right angle, and their ends stand out past the crossings by about a bar's width.",
     ja: "四本の棒を、井の字を45度回したように、角で立つ正方形に組みます。二本ずつ左右に45度傾け、棒の端は、交わるところから棒の太さほど外に出します。",
   },
+  measured: "The book's cell was read on 2026-12-06 for comparison only; none of the published numbers was taken from it. In its pixels, registered by its left and right outer corners (306 px = 169 units, the published width): the bars lean 36 to 38 degrees, not 45, and the whole is 1.19 wide to 1 high; a bar is 29.2 across (published 20.2) and the opening 64.5 wide and 50.7 high (published 85.6 both). Over the working line of 3 units or 10%: a redraw candidate.",
+  source: { ...SHINSEN_MONCHO, frame: 6, place: { en: "right page, first row, third column counted from the right: 井げた (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it)", ja: "右頁、一段目、右から三列目「井げた」（同じ紋。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）" }, read: "2026-12-06" },
   build(c) {
     igetaBuild(c, "well-frame", R);
   },
@@ -294,6 +308,8 @@ export const wachigai = defineCrest({
     en: "Two equal rings whose centres are a little over a third of the diameter apart; each passes over the other at one crossing and under it at the other.",
     ja: "同じ大きさの輪を二つ、中心を直径の3分の1強だけ離して重ね、二か所の交点で、一方は上、もう一方は下を通します。",
   },
+  measured: "The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the two rings' outer left and right edges (261.8 px = 186 units, the published width): the centres are 45.9 apart (published 55.7), the outer radius 68.3 (65.3), the inner radius 47.1 (51.8) and the band 21.2 (13.4). Over the working line of 3 units or 10%: a redraw candidate.",
+  source: { ...SHINSEN_MONCHO, frame: 15, place: { en: "right page, second row, first column counted from the right: 丸に輪ちがひ (the two rings without the outer ring; the drawing was compared with this cell on 2026-12-06, not measured from it)", ja: "右頁、二段目、右から一列目「丸に輪ちがひ」（外の輪を除いた二つの輪。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）" }, read: "2026-12-06" },
   build(c) {
     wachigaiBuild(c, "linked-rings", R);
   },
