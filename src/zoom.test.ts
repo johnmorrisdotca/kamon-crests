@@ -1,4 +1,4 @@
-// The zoom is an option: off, the drawing is what it always was; on, the view eases in on the part a run of steps builds and
+// The zoom is an option: off, the drawing is the one pinned here; on, the view eases in on the part a run of steps builds and
 // back out, cuts off nothing that is being drawn, changes no time, and ends whole.
 import { createHash } from "node:crypto";
 
@@ -37,10 +37,18 @@ const viewsOf = (svg: string, seconds: number): { at: number; scale: number; x: 
 };
 
 describe("the zoom, off", () => {
-  it("leaves a drawing byte for byte what it was before there was a zoom or a quickening run", () => {
-    expect(sha(animatedSvg(written, { id: "t" }))).toBe("9c4b1e27ab4b13ec8d9d1f46fad08d836c65e01e8c15075180572a49d9609f11");
-    expect(sha(animatedSvg(written, { id: "t", loop: true, exit: "spin", widthsKey: true }))).toBe("dd70d4d684750ebebdbdb99763887b6c063f3ffd17628fa9cdd0d601d0b372a5");
-    expect(sha(animatedSvg(written, { id: "t", inkDraw: true, fullBuild: true }))).toBe("c4095dfd8b387eecf071a11b2714fa6ef9953c47fc007b9731e7c5cb1d55602c");
+  it("leaves a drawing byte for byte as it is pinned here, with no zoom and no quickening run", () => {
+    expect(sha(animatedSvg(written, { id: "t" }))).toBe("7547ddde5a2e2e36d64966dda5d92cc36aec58f51fb58444cbf1f984638ad27c");
+    expect(sha(animatedSvg(written, { id: "t", loop: true, exit: "spin", widthsKey: true }))).toBe("b35805caec475f9b679fd9f2078352f94a741e01f562a35fc4d339c4a9c56677");
+    expect(sha(animatedSvg(written, { id: "t", inkDraw: true, fullBuild: true }))).toBe("0e40530590ed7e5e15769a8b1944d1710f43b67ee013da43b60f90a93db85f98");
+  });
+
+  it("differs from the drawing of 1.0.0 in one thing only: a centre's dot and its number are unseen until their own step", () => {
+    // In 1.0.0 a mark was whole when its step began, having come up from the first second; put that one stop back, and the drawing is 1.0.0's, byte for byte.
+    const before = (svg: string): string => svg.replace(/(@keyframes t-c\d+\{0%\{opacity:0;stroke-dashoffset:1\}[\d.]+%\{opacity:)0;/g, "$11;");
+    expect(sha(before(animatedSvg(written, { id: "t" })))).toBe("9c4b1e27ab4b13ec8d9d1f46fad08d836c65e01e8c15075180572a49d9609f11");
+    expect(sha(before(animatedSvg(written, { id: "t", loop: true, exit: "spin", widthsKey: true })))).toBe("dd70d4d684750ebebdbdb99763887b6c063f3ffd17628fa9cdd0d601d0b372a5");
+    expect(sha(before(animatedSvg(written, { id: "t", inkDraw: true, fullBuild: true })))).toBe("c4095dfd8b387eecf071a11b2714fa6ef9953c47fc007b9731e7c5cb1d55602c");
   });
 
   it("is off unless it is asked for, and `false` is the same as left out", () => {

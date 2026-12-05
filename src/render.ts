@@ -318,8 +318,8 @@ export interface AnimateOptions {
    */
   zoom?: boolean;
   /**
-   * `true` brings the marks in as a run, off unless it is asked for. Left out, every centre's dot and width number comes up slowly from the first second, all of them together, and is whole when its step begins. With it, a mark is not seen until its own step,
-   * and when one step brings in more than four at once (the centre dots of a run of circles, the points a compass steps round a circle, the outlines of one group traced together) the first few arrive one by one and the rest faster and faster, in the order the construction strikes them.
+   * `true` brings many marks in as a quickening run, off unless it is asked for. Left out, the marks of one step arrive together, when the step begins. With it,
+   * when one step brings in more than four at once (the centre dots of a run of circles, the points a compass steps round a circle, the outlines of one group traced together) the first few arrive one by one and the rest faster and faster, in the order the construction strikes them.
    * The stepped points and the outlines arrive inside their own step. The centre dots go on arriving while the first circles of their run are struck, and a dot is never later than its own circle, and the times are the same (`durationOf`, `stepTimes` and `stepAt` do not change). With `inkDraw` the pen already draws the outlines one after another.
    */
   stagger?: boolean;
@@ -1200,8 +1200,7 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
     if (step.op === "centres" || step.op === "mark") {
       const name = `c${i}`;
       const own = marksOf(construction, construction.steps.slice(0, i + 1)).filter((one) => one.step === step);
-      // As a run, no mark is seen before it arrives (left as they are, the dots and numbers come up slowly from the first second, all together), and
-      // many marks in one step arrive in a quickening run: the points stepped off inside their step, a centre's dot never later than its own circle (the run
+      // No mark is seen before its own step. As a run, many marks in one step arrive one after another, faster and faster: the points stepped off inside their step, a centre's dot never later than its own circle (the run
       // goes on while the first circles are struck, and a dot whose circle comes sooner arrives just before it).
       const struck = (k: number): number => (step.op === "centres" ? construction.steps.findIndex((one, j) => j > i && one.op === "guide" && one.guide === step.guides[k]) : -1);
       const run =
@@ -1210,7 +1209,7 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
           : step.op === "mark" || own.some((_, k) => struck(k) === -1)
             ? quickening(own.length, times.t1 - times.t0 - MARK_IN)
             : quickening(own.length).map((offset, k) => Math.max(0, Math.min(offset, plan.at[struck(k)].t0 - times.t0 - 0.02)));
-      if (run === null) strike(name, times.t0, MARK_IN, options.stagger === true ? 0 : 1);
+      if (run === null) strike(name, times.t0, MARK_IN, 0);
       else busy[i] = Math.max(busy[i], times.t0 + run[run.length - 1] + MARK_IN);
       own.forEach((mark, k) => {
         const one = run === null ? name : `${name}-${k}`;

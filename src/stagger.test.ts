@@ -1,5 +1,5 @@
-// The quickening run is an option: off, the drawing is what it always was; on, no mark is seen before its own step, and a step
-// that brings in many marks brings them in one after another, faster and faster, without changing any time.
+// No mark is seen before its own step, with the run or without it. The quickening run is an option: off, a step's marks arrive
+// together; on, a step that brings in many marks brings them in one after another, faster and faster, without changing any time.
 import { describe, expect, it } from "vitest";
 
 import { animatedSvg, durationOf, stepTimes } from "./render";
@@ -27,11 +27,23 @@ describe("the quickening run, off", () => {
     }
   });
 
-  it("left out, a step's marks share one animation, and come up from the first second", () => {
-    const svg = animatedSvg(maruNiMaribasami, { id: "t" });
-    const step = many(maruNiMaribasami, "centres");
-    expect(arrivals(svg, step, 1)).toEqual([]);
-    expect(svg).toMatch(new RegExp(`@keyframes t-c${step}\\{0%\\{opacity:0;stroke-dashoffset:1\\}[\\d.]+%\\{opacity:1;`));
+  it("left out, a step's marks share one animation, and none is seen before the step begins", () => {
+    for (const construction of [kagome, maruNiMaribasami, ogi, edaMaruNanten]) {
+      const svg = animatedSvg(construction, { id: "t" });
+      const seconds = durationOf(construction);
+      const times = stepTimes(construction);
+      expect(svg).not.toMatch(/@keyframes t-c\d+-\d+\{/);
+      let marked = 0;
+      construction.steps.forEach((step, i) => {
+        if (step.op !== "centres" && step.op !== "mark") return;
+        // Unseen from the first second to the step's own, then whole 0.15 of a second on.
+        const [, from, to] = new RegExp(`@keyframes t-c${i}\\{0%\\{opacity:0;stroke-dashoffset:1\\}([\\d.]+)%\\{opacity:0;[^}]*\\}([\\d.]+)%\\{opacity:1;`).exec(svg) ?? [];
+        expect((Number(from) / 100) * seconds).toBeCloseTo(times[i], 2);
+        expect((Number(to) / 100) * seconds).toBeCloseTo(times[i] + 0.15, 2);
+        marked += 1;
+      });
+      expect(marked).toBeGreaterThan(0);
+    }
   });
 });
 
