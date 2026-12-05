@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **橘 (`tachibana`).** Redrawn from frame 20 of the 1892 crest book as a compass-and-ruler construction, so it now draws itself step by step: the fruit is a circle with two shoulder circles inside it, and every leaf edge and segment line is an arc. It stands a little larger and exactly symmetric, the fruit is rounder, and the space between the stem, each twig and each lower leaf is now open where it was filled. It is no longer marked `redrawing`.
+
 ## [1.1.0] - 2026-12-06
 
 ### Added

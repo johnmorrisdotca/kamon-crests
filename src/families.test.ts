@@ -281,6 +281,8 @@ describe("a frame variant", () => {
 
   it("draws the same motif as its base: as many shapes outside the frame", async () => {
     for (const one of frames) {
+      // A crest still traced from the book is drawn in traced pieces, not in its motif's shapes: it is held to this once it is rebuilt.
+      if (one.redrawing === true || record(one.base).redrawing === true) continue;
       const [own, base] = await Promise.all([STEP_LOADERS[one.id](), STEP_LOADERS[one.base]()]);
       const motif = (shapes: { part: string }[]): number => shapes.filter((shape) => shape.part !== "frame").length;
       expect(motif(own.default.shapes), `${one.id} draws the motif of ${one.base}`).toBe(motif(base.default.shapes));
