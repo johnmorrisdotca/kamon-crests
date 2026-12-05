@@ -2,7 +2,7 @@
 
 /**
  * The crest 七つ割り二つ引両 (Two bars in a ring, divided in seven), `nanatsuwari-futatsu-hikiryo`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 3 shapes, 454 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 3 shapes, 455 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M196 100a96 96 0 0 0-144-83.14 96 96 0 0 0 0 166.28 96 96 0 0 0 144-83.14zm-27 0a69 69 0 0 1-103.5 59.76 69 69 0 0 1 0-119.52 69 69 0 0 1 103.5 59.76z\"/><path d=\"M32.65 85h134.7a69 69 0 0 0-15.92-31h-102.86a69 69 0 0 0-15.92 31z\"/><path d=\"M48.57 146h102.86a69 69 0 0 0 15.92-31h-134.7a69 69 0 0 0 15.92 31z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M196 100a96 96 0 0 0-144-83.14 96 96 0 0 0 0 166.28 96 96 0 0 0 144-83.14zm-27 0a69 69 0 0 1-103.5 59.76 69 69 0 0 1 0-119.52 69 69 0 0 1 103.5 59.76z\"/><path d=\"M5.03 86h189.94a96 96 0 0 0-10.71-32h-168.52a96 96 0 0 0-10.71 32z\"/><path d=\"M15.74 146h168.52a96 96 0 0 0 10.71-32h-189.94a96 96 0 0 0 10.71 32z\"/></svg>";
 
 export default svg;
 export { svg };

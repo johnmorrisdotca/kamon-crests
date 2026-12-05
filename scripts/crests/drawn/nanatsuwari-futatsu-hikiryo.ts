@@ -13,24 +13,24 @@ const PLACING: Placing = { k: 1 };
 const OUTER: Circle = { c: [0, 0], r: 96 };
 const INNER: Circle = { c: [0, 0], r: 69 };
 /** Each bar lies between these two heights, above and below the level line through the centre. */
-const NEAR = 15;
+const NEAR = 14;
 const FAR = 46;
 
-/** The two ends of the level line at a given height, on the ring's inner edge. */
+/** The two ends of the level line at a given height, on the ring's outer edge. */
 const across = (height: number): [V, V] => {
-  const half = Math.sqrt(INNER.r * INNER.r - height * height);
+  const half = Math.sqrt(OUTER.r * OUTER.r - height * height);
 
   return [[-half, height], [half, height]];
 };
-/** A bar: the band of the round inside the ring between two level lines. */
+/** A bar: the band between two level lines, run out under the ring to its outer edge so that no seam shows where bar and ring meet. */
 const bar = (low: number, high: number): Region => {
   const [lowLeft, lowRight] = across(low);
   const [highLeft, highRight] = across(high);
 
-  return [seg(lowLeft, lowRight), arcTo(INNER, lowRight, highRight, true), seg(highRight, highLeft), arcTo(INNER, highLeft, lowLeft, true)];
+  return [seg(lowLeft, lowRight), arcTo(OUTER, lowRight, highRight, true), seg(highRight, highLeft), arcTo(OUTER, highLeft, lowLeft, true)];
 };
 
-/** Strikes the ring's two edges and inks the ring, then rules the four level lines and inks the two bars between them. */
+/** Strikes the ring's two edges and inks the ring, then inks the two bars, each between two level lines. */
 export const nanatsuwariFutatsuHikiryoBuild = (c: Builder): void => {
   c.guideCircle(C0, OUTER.r);
   c.guideCircle(C0, INNER.r);

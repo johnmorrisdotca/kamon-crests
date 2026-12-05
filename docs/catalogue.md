@@ -826,7 +826,7 @@
 | 92 | `maru-ni-hitotsu-hikiryo` | 丸に一つ引両 | One bar in a circle | hikiryo | count | ring-medium | line ×1 | 332 |
 | 93 | `mitsu-hikiryo` | 三つ引両 | Three bars | hikiryo | count | none | line ×3 | 272 |
 | 94 | `ni-hikiryo` | 丸に二つ引両 | Two bars in a circle | hikiryo | frame | ring-medium | line ×2 | 427 |
-| 916 | `nanatsuwari-futatsu-hikiryo` | 七つ割り二つ引両 | Two bars in a ring, divided in seven | hikiryo | frame | ring-thick | line ×2 | 454 |
+| 916 | `nanatsuwari-futatsu-hikiryo` | 七つ割り二つ引両 | Two bars in a ring, divided in seven | hikiryo | frame | ring-thick | line ×2 | 455 |
 | 232 | `maru-ni-hanare-mitsu-hikiryo` | 丸に離れ三つ引両 | Three separate bars in a circle | hikiryo | frame | ring-medium | line ×3 | 533 |
 | 95 | `maru-ni-mitsu-hikiryo` | 丸に三つ引両 | Three bars in a circle | hikiryo | frame | ring-medium | line ×3 | 511 |
 | 96 | `maru-ni-tate-futatsu-hikiryo` | 丸に竪二つ引両 | Two upright bars in a circle | hikiryo | arrangement | ring-medium | line ×2 | 427 |
