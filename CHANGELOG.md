@@ -9,7 +9,11 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **Zoom in on the part each step builds, as an option.** `zoom: true` in `animatedSvg`'s options, `zoom="on"` on `<kamon-crest>` and a Zoom in on each part switch on the demo's card (off to begin with). Where a run of steps draws in one part of the crest, the view eases in on it, at most two and a half times and with a margin kept round what is drawn, and eases back out to the whole crest when the drawing moves on. Steps that span the crest, the finished crest, the rubbing out, a loop's exit and a still step are whole, the widths key stays where it is, and a reader who asks for less motion sees no zoom. Off, a drawing is byte for byte what it was. `durationOf`, `stepTimes` and `stepAt` do not change.
-- **Many dots and circles arrive in a quickening run, as an option.** `stagger: true`, `stagger="on"` and a Dots arrive in a run switch on the demo's card (off to begin with). Left out, every centre's dot and width number comes up slowly from the first second, all of them together, as before. With it, no mark is seen before its own step, and where one step brings in more than four (the centres of a run of circles, the points stepped round a circle, outlines traced together) the first few arrive one by one and the rest faster and faster. A centre's dot is never later than its own circle, and no time changes.
+- **Many dots and circles arrive in a quickening run, as an option.** `stagger: true`, `stagger="on"` and a Dots arrive in a run switch on the demo's card (off to begin with). Where one step brings in more than four marks (the centres of a run of circles, the points stepped round a circle, outlines traced together) the first few arrive one by one and the rest faster and faster. Left out, a step's marks arrive together when the step begins. A centre's dot is never later than its own circle, and no time changes.
+
+### Changed
+
+- **Each centre dot and compass-width number appears at its own step.** In the construction animation they used to fade in together from the first second, each whole by the time its step began. Now none is seen before its own step, where it comes in over 0.15 of a second. Every animated drawing that shows centres changes in this and in nothing else: the guides, the ink, a still step and the finished crest are the same, and so is every time (`durationOf`, `stepTimes` and `stepAt`).
 
 ## [1.0.0] - 2026-12-03
 
