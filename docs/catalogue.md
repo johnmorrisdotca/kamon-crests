@@ -582,7 +582,7 @@
 | 371 | `shogi-koma` | 将棋駒 | Shogi piece | shogi-koma | base | none | shogi-piece ×1 | 1800 |
 | 469 | `futowa-ni-hitotsu-koma` | 太輪に一つ駒 | One shogi piece in a thick ring | shogi-koma | arrangement | ring-thick | promoted-shogi-pawn ×1 | 506 |
 | 466 | `mitsu-jin-zukin` | 三つ陣頭巾 | Three campaign hoods | zukin | base | none | hood ×3 | 2337 |
-| 916 | `itowa-ni-mutsu-zukin` | 糸輪に六つ頭巾 | Six hoods in a thin ring | zukin | count | ring-thin | hood ×6 | 2628 |
+| 916 | `itowa-ni-mutsu-zukin` | 糸輪に六つ頭巾 | Six hoods in a thin ring | zukin | count | ring-thin | hood ×6 | 2624 |
 | 467 | `chuwa-ni-hitotsu-zukin` | 中輪に一つ頭巾 | One hood in a medium ring | zukin | arrangement | ring-medium | hood ×1 | 850 |
 | 129 | `suhama` | 州浜 | Sandbar tray | suhama | base | none | sandbar ×1 | 347 |
 | 421 | `hanagata-suhama` | 花形州浜 | Flower-shaped sandbar tray | suhama | form | none | sandbar ×1 | 944 |

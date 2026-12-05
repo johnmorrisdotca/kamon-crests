@@ -3,8 +3,8 @@
 // band's two ends rising beside the tab, each with a small round eyelet.
 //
 // The frame: the centre at (0, 0), x to the right, y up, in the page's own units. One hood is struck pointing up and stepped round
-// the centre six times. Its sides are ruled parallel to the two lines through the centre a sixth of a turn either side of it, half
-// a channel away from each, and run from the roof down to the round, so that the cap and the band lie between the same two lines.
+// the centre six times. Its sides are ruled parallel to the two lines between it and its neighbours, half a channel away from
+// each, and run from the roof down to the round, so that the cap and the band lie between the same two lines.
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
 import { DEG, arcTo, carve, disc, lineCircle, rotated, seg, toPath } from "../../construct/compass.ts";
@@ -16,7 +16,7 @@ const TURNS = [0, 60, 120, 180, 240, 300];
 /** The point of a cap's roof, on the circle the motif reaches inside the ring. */
 const APEX = 86;
 /** The roof's corners stand on this circle, where it crosses the sides. */
-const CORNER = 78;
+const CORNER = 77;
 /** The white round in the middle: the bands' inner edges are arcs of it. */
 const ROUND = 37.5;
 /** Half the white channel between two hoods. */
