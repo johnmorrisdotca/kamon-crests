@@ -68,21 +68,21 @@ const polygon = (points: V[]): Region => points.map((p, i) => seg(p, points[(i +
 
 export const chigaiKuginuki = defineCrest({
   id: "chigai-kuginuki",
-  measured: "The Wikimedia Commons picture Chigai kuginuki, read from the numbers it is drawn with: a bracket 42 across, its spine and arms 10 thick, its tabs 4 deep and 10 wide, and the second bracket the first turned half a turn about (29, 29), the whole stood on its corner at half a right angle; so the pair is 58 across the grid and 82 along its diagonal. The 1892 crest book draws the same two interlocked brackets, with thicker bars and the diamond a little wider than high (frame 26, left page, row 3, column 4: 違ひ釘ぬき). The drawing takes the picture's, with the two outermost corners on the outer circle.",
-  source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "left page, third row, fourth column: 違ひ釘ぬき (measured, and drawn with compass and ruler)", ja: "左頁、三段目の四列目「違ひ釘ぬき」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
+  measured: "Measured from the book's cell at the frame's full size, where the 100 of the outer circle is 145 pixels. The cell prints, in outline, two square nail pullers stood on their corners and linked like two links of a chain: above the level line the right one passes over the left one, and below it the left one over the right one. The double lines inside each hole are the edge of the hole and the edge of the other square seen through it, and the short turned ends are the corners of the holes showing beside the other square. The left square is printed smaller than the right: its corners are 72 and 71.5 from its middle against 77.5 and 75.5, and its hole's corners 34 and 33.5 against 35.5 and 35.5; the middles stand 50.5 to 51.5 apart. The drawing takes both as true squares of the mean, as 釘抜 on the same page is taken: corners 74 from the middle, the hole's corners 34.5, the middles 26 either side of the centre so that the two outermost corners stand on the outer circle, and a white of 1.6 beside the square that passes over: the package's hair weight, because the book prints the crest in outline and shows no width for it.",
+  source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "left page, third row, fourth column counted from the right: 違ひ釘ぬき (measured, and drawn with compass and ruler)", ja: "左頁、三段目、右から四列目「違ひ釘ぬき」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-05", measured: true },
   name: { en: "Crossed nail pullers", ja: "違い釘抜" },
   reading: "ちがいくぎぬき",
   romaji: "chigai kuginuki",
   frame: "none",
   motifs: [{ motif: "nail-puller", count: 2, arrangement: "crossed" }],
   families: [],
-  aliases: ["crossed nail-pullers", "chigai-kuginuki", "interlocked nail pullers"],
+  aliases: ["crossed nail-pullers", "chigai-kuginuki", "interlocked nail pullers", "linked nail pullers"],
   construction: {
-    en: "Two hooked brackets stood on their corner, one hooked into the other. A bracket is a spine and two arms of one thickness, each arm ending in a short tab turned in; the second is the first turned half a turn about the middle. Twenty lines are ruled full length, eight one way and twelve the other, and the two outermost corners stand on the outer circle. The first bracket is built in full, the second where it stands.",
-    ja: "かぎ形の金具を二つ、角で立て、一方をもう一方に引っかけます。金具は、同じ太さの背と二本の腕でできていて、腕の先は内側へ短く折れています。二つめは、一つめを中心のまわりに半回転させた形です。直線は、斜めの二つの向きに八本と十二本、合わせて二十本を端から端まで引き、いちばん外の二つの角は外円の上に置きます。一つめの金具を先に作図し、二つめはその場で作図します。",
+    en: "Two equal squares stood on their corners, side by side and linked like two links of a chain. Taking the radius of the outer circle as 100, the middle of each square stands 26 from the centre on the level line; its corners are 74 from its middle, so the two outermost corners stand on the outer circle, and the corners of its square hole are 34.5 from the same middle. Twenty-three lines are ruled: the level line, an upright through the middle of each square, eight for the edges of each square and its hole, and four for the white beside the square that passes over. Above the level line the right square passes over the left one, and below it the left one passes over the right one; the square beneath stops a narrow white short of the other's edges.",
+    ja: "同じ大きさの正方形を二つ、角で立てて横に並べ、鎖の輪のように組みます。外円の半径を100とすると、それぞれの正方形の中心は、横の線の上、全体の中心から26のところにあります。角は正方形の中心から74にあり、いちばん外の二つの角は外円の上に来ます。四角い穴の角は、同じ中心から34.5です。直線は二十三本引きます。横の線、それぞれの正方形の中心を通る縦の線、正方形とその穴の辺が一つにつき八本、上になる正方形のわきの白のための四本です。横の線より上では右の正方形が左の上を通り、下では左の正方形が右の上を通ります。下になる正方形は、上になる正方形の縁の手前に細い白を残して止めます。",
   },
   build(c) {
-    chigaiKuginukiBuild(c, R);
+    chigaiKuginukiBuild(c, { reach: R, apart: 26, corner: 74, hole: 34.5, paper: 1.6 });
   },
 });
 

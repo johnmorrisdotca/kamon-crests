@@ -2,7 +2,7 @@
 
 /**
  * The crest 違い釘抜 (Crossed nail pullers), `chigai-kuginuki`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 2 shapes, 456 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 2 shapes, 503 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 100l69.52-69.52 23.17 23.18-16.55 16.55-6.62-6.62-36.42 36.41 36.42 36.41 36.41-36.41-6.62-6.62 16.55-16.55 23.17 23.17-69.51 69.52-69.52-69.52z\"/><path d=\"M196 100l-69.52 69.52-23.17-23.18 16.55-16.55 6.62 6.62 36.42-36.41-36.42-36.41-36.41 36.41 6.62 6.62-16.55 16.55-23.17-23.17 69.51-69.52 69.52 69.52z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M98.91 52.83l-23.87-23.87-71.04 71.04 71.04 71.04 71.04-71.04-26.03-26.03-18.96 18.96 7.07 7.07-33.12 33.12-33.12-33.12 33.12-33.12 4.91 4.91 18.96-18.96z\"/><path fill-rule=\"evenodd\" d=\"M196 100l-71.04-71.04-71.04 71.04 26.03 26.03 18.96-18.96-7.07-7.07 33.12-33.12 33.12 33.12-33.12 33.12-4.91-4.91-18.96 18.96 23.87 23.87 71.04-71.04z\"/></svg>";
 
 export default svg;
 export { svg };

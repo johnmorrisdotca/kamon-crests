@@ -2,7 +2,7 @@
 
 /**
  * The crest 丸に違い釘抜 (Crossed nail pullers in a circle), `maru-ni-chigai-kuginuki`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 3 shapes, 595 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 3 shapes, 634 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-16.8 0a79.2 79.2 0 1 1-158.4 0 79.2 79.2 0 1 1 158.4 0z\"/><path d=\"M24.3 100l54.82-54.82 18.27 18.28-13.05 13.05-5.22-5.22-28.72 28.71 28.72 28.71 28.71-28.71-5.22-5.22 13.05-13.05 18.27 18.27-54.81 54.82-54.82-54.82z\"/><path d=\"M175.7 100l-54.82 54.82-18.27-18.28 13.05-13.05 5.22 5.22 28.72-28.71-28.72-28.71-28.71 28.71 5.22 5.22-13.05 13.05-18.27-18.27 54.81-54.82 54.82 54.82z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-12 0a84 84 0 1 1-168 0 84 84 0 1 1 168 0z\"/><path fill-rule=\"evenodd\" d=\"M98.91 65.31l-20.99-20.99-55.68 55.68 55.68 55.68 55.68-55.68-22.19-22.19-10.32 10.32 11.87 11.87-35.04 35.04-35.04-35.04 35.04-35.04 10.67 10.67 10.32-10.32z\"/><path fill-rule=\"evenodd\" d=\"M177.76 100l-55.68-55.68-55.68 55.68 22.19 22.19 10.32-10.32-11.87-11.87 35.04-35.04 35.04 35.04-35.04 35.04-10.67-10.67-10.32 10.32 20.99 20.99 55.68-55.68z\"/></svg>";
 
 export default svg;
 export { svg };

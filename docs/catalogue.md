@@ -543,8 +543,8 @@
 | 735 | `tsuru-kuzushi-gion-mamori` | 蔓崩し祇園守 | Gion amulet amid curling vines | gion-mamori | form | none | gion-amulet ×1 | 3785 |
 | 56 | `kuginuki` | 釘抜 | Nail-puller | kuginuki | base | none | nail-puller ×1 | 231 |
 | 57 | `maru-ni-kuginuki` | 丸に釘抜 | Nail-puller in a circle | kuginuki | frame | ring-medium | nail-puller ×1 | 394 |
-| 128 | `chigai-kuginuki` | 違い釘抜 | Crossed nail pullers | kuginuki | arrangement | none | nail-puller ×2 | 456 |
-| 563 | `maru-ni-chigai-kuginuki` | 丸に違い釘抜 | Crossed nail pullers in a circle | kuginuki | frame | ring-medium | nail-puller ×2 | 595 |
+| 128 | `chigai-kuginuki` | 違い釘抜 | Crossed nail pullers | kuginuki | arrangement | none | nail-puller ×2 | 503 |
+| 563 | `maru-ni-chigai-kuginuki` | 丸に違い釘抜 | Crossed nail pullers in a circle | kuginuki | frame | ring-medium | nail-puller ×2 | 634 |
 | 905 | `itowa-ni-kasane-kuginuki` | 糸輪に重ね釘抜 | Layered nail pullers in a thin ring | kuginuki | arrangement | ring-thin | nail-puller ×2 | 699 |
 | 562 | `kuginuki-kuzushi` | 釘抜崩し | Interlaced rectangular nail pullers | kuginuki | arrangement | none | nail-puller ×2 | 393 |
 | 394 | `futo-kutsuwa` | 太轡 | Thick horse bit | kutsuwa | base | none | horse-bit ×1 | 440 |

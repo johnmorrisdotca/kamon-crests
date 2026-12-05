@@ -6,6 +6,11 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **違い釘抜 (`chigai-kuginuki`).** Redrawn from frame 26 of the 1892 crest book (left page, third row, fourth column from the right): two square nail pullers stood on their corners and linked like two links of a chain, in place of the two hooked brackets measured from a present-day picture. It leaves the list of crests measured from present-day pictures in `NOTICE.md`.
+- **丸に違い釘抜 (`maru-ni-chigai-kuginuki`).** Redrawn from its own cell, frame 27 (right page, third row, first column from the right): the same two linked squares with wider holes, in the cell's ring an eighth of the outer radius wide.
+
 ## [1.1.0] - 2026-12-06
 
 ### Added
