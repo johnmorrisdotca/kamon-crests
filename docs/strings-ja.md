@@ -561,6 +561,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hosowa-ni-asa-no-ha` name | 細輪に麻の葉 (ほそわにあさのは) | Hemp foliage in a fine ring |
 | `hosowa-ni-asa-no-ha` construction | 細輪の中に細かいとがりと白い筋のある幅広の麻の葉を置きます。 | A fine ring encloses a broad sawtoothed hemp leaf with white veins. |
 | `hosowa-ni-asa-no-ha` source, place | 右頁、二段目、右から二列目「細ワニあさの葉」 | right page, second row, second column from the right: 細ワニあさの葉 |
+| `asa-no-ha-guruma` name | 麻の葉車 (あさのはぐるま) | Hemp-leaf wheel |
+| `asa-no-ha-guruma` construction | 中心で交わる細い線を三本、6分の1回転ずつ回して引きます。さらに六本の線で六つの先を持つ星形を作り、その線を先の外まで延ばします。先ごとに線を二本足して、輻の先に凧形を閉じます。 | Three thin lines cross at the centre, a sixth of a turn apart. Six more make a six-pointed star about the centre and run on past its points, and two more at each point close a kite on the end of every spoke. |
+| `asa-no-ha-guruma` source, place | 右頁、一段目、右から二列目「あさの葉くるま」 | right page, first row, second column from the right: あさの葉くるま |
 | `awa-no-maru` name | 粟の丸 (あわのまる) | Millet circle |
 | `awa-no-maru` construction | 開いた円に沿って長い茎と葉を曲げます。小さく立った穂の上にほぼ水平の穂を置き、右側の葉先の間を白く残します。 | Curve long stems and leaves around an open circle. Place a nearly level seed head above the smaller upright head. Leave a clear space between the leaf tips on the right. |
 | `awa-no-maru` source, place | 右頁、四段目、右から二列目「あわの丸」（寸法を測り、コンパスと定規で描いたもの） | right page, row 4, second column from the right: あわの丸 (measured, and drawn with compass and ruler) |
