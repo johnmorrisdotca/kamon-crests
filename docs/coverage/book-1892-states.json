@@ -1435,7 +1435,10 @@
       "status": "missing"
     },
     "14-R-4-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "daki-omodaka"
+      ]
     },
     "14-R-4-3": {
       "status": "missing"
@@ -6386,8 +6389,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 826,
-      "missing": 386,
+      "drawn": 827,
+      "missing": 385,
       "held": 84
     },
     "frames": {
@@ -6447,8 +6450,8 @@
       },
       "14": {
         "cells": 32,
-        "drawn": 13,
-        "missing": 18,
+        "drawn": 14,
+        "missing": 17,
         "held": 1
       },
       "15": {
@@ -6743,8 +6746,8 @@
       },
       "14R": {
         "cells": 16,
-        "drawn": 6,
-        "missing": 10,
+        "drawn": 7,
+        "missing": 9,
         "held": 0
       },
       "14L": {
