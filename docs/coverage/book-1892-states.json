@@ -1939,7 +1939,10 @@
       "status": "missing"
     },
     "17-L-2-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "musubi-karigane"
+      ]
     },
     "17-L-3-1": {
       "status": "drawn",
@@ -1960,7 +1963,10 @@
       ]
     },
     "17-L-3-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-musubi-karigane"
+      ]
     },
     "17-L-4-1": {
       "status": "missing"
@@ -2008,7 +2014,10 @@
       ]
     },
     "18-R-2-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kokumochi-musubi-karigane"
+      ]
     },
     "18-R-2-4": {
       "status": "drawn",
@@ -6383,8 +6392,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 825,
-      "missing": 387,
+      "drawn": 828,
+      "missing": 384,
       "held": 84
     },
     "frames": {
@@ -6462,14 +6471,14 @@
       },
       "17": {
         "cells": 32,
-        "drawn": 14,
-        "missing": 17,
+        "drawn": 16,
+        "missing": 15,
         "held": 1
       },
       "18": {
         "cells": 32,
-        "drawn": 27,
-        "missing": 5,
+        "drawn": 28,
+        "missing": 4,
         "held": 0
       },
       "19": {
@@ -6782,14 +6791,14 @@
       },
       "17L": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 8,
+        "drawn": 10,
+        "missing": 6,
         "held": 0
       },
       "18R": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 5,
+        "drawn": 12,
+        "missing": 4,
         "held": 0
       },
       "18L": {

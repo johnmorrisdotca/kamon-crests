@@ -1,6 +1,6 @@
 # The catalogue
 
-914 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. Written by `pnpm data`; do not edit it by hand.
+917 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -361,12 +361,15 @@
 | 375 | `komonji-kame` | 古文字亀 | Turtle in an old character form | kame | base | ring-thin | turtle ×1 | 947 |
 | 771 | `kawari-kame-no-maru` | 変わり亀の丸 | Variant turtle circle | kame | form | none | turtle ×1 | 13853 |
 | 33 | `karigane` | 雁金 | Wild goose | karigane | base | none | goose ×1 | 1131 |
+| 918 | `kokumochi-musubi-karigane` | 石持ち結び雁金 | Knotted wild goose on a black disc | karigane | form | none | goose ×1 | 915 |
+| 916 | `musubi-karigane` | 結び雁金 | Knotted wild goose | karigane | form | none | goose ×1 | 1005 |
 | 317 | `tobi-gan` | 飛び雁 | Flying goose | karigane | form | none | goose ×1 | 866 |
 | 373 | `daizen-karigane` | 大膳雁金 | Daizen wild geese | karigane | count | none | goose ×2 | 1659 |
 | 475 | `kanawa-karigane` | 金輪雁金 | Interlaced wild geese | karigane | count | none | goose ×3 | 2374 |
 | 650 | `kumiawase-mitsu-karigane` | 組合せ三つ雁金 | Three wild geese joined together | karigane | count | none | goose ×3 | 2678 |
 | 374 | `itsutsu-karigane` | 五つ雁金 | Five wild geese | karigane | count | none | goose ×5 | 2930 |
 | 316 | `maru-ni-karigane` | 丸に雁金 | Wild goose in a circle | karigane | frame | ring-medium | goose ×1 | 887 |
+| 917 | `maru-ni-musubi-karigane` | 丸に結び雁金 | Knotted wild goose in a circle | karigane | frame | ring-medium | goose ×1 | 1071 |
 | 681 | `chu-mitsu-karigane` | 中三つ雁金 | Medium three wild geese | karigane | frame | ring-thin | goose ×3 | 3082 |
 | 34 | `mukai-hashiai-karigane` | 向かい嘴合い雁金 | Facing geese, beaks joined | karigane | arrangement | none | goose ×2 | 2025 |
 | 318 | `sanba-karigane` | 三羽雁金 | Three geese in flight | karigane | arrangement | none | goose ×3 | 2280 |
