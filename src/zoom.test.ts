@@ -70,7 +70,7 @@ describe("the zoom, on", () => {
       const inside = views.filter((view) => view.scale !== 1);
       expect(inside.length).toBeGreaterThanOrEqual(2);
       for (const view of inside) {
-        expect(view.scale).toBeGreaterThanOrEqual(1.25);
+        expect(view.scale).toBeGreaterThanOrEqual(1.4);
         expect(view.scale).toBeLessThanOrEqual(2.5);
         expect(view.x).toBeGreaterThanOrEqual(0);
         expect(view.y).toBeGreaterThanOrEqual(0);

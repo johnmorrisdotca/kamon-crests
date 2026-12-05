@@ -311,7 +311,7 @@ export interface AnimateOptions {
   /** `true` builds every place the unit is turned or mirrored to as the first unit was: its circles struck one by one, its lines ruled, its outline traced and thickened, then filled, one place after another, clockwise (see `fullBuilt`). Left out, a place is built in one quick step. */
   fullBuild?: boolean;
   /**
-   * `true` zooms in on the part each step builds, off unless it is asked for: when a run of steps draws in one part of the crest (about a quadrant, up to roughly half), the view eases in
+   * `true` zooms in on the part each step builds, off unless it is asked for: when a run of steps draws in one part of the crest (about a quadrant, up to roughly a third), the view eases in
    * until that part fills more of the square, at most two and a half times, with a margin kept round what is drawn; when the drawing moves on, the view eases back out to the whole crest, and in again on the next part if that is small too.
    * Steps that span the crest are shown whole, and so are the finished crest, the rubbing out and a loop's exit. The times are the same (`durationOf`, `stepTimes` and `stepAt` do not change), the widths key stays where it is, and
    * a reader who asks for less motion sees no zoom. A still step (`stepSvg`) is always whole.
@@ -959,7 +959,7 @@ const faint = (construction: Construction): string => {
 const WHOLE_VIEW = "translate(0px,0px) scale(1)";
 /** The zoom: never more than ZOOM_MOST times, not worth a move under ZOOM_LEAST, with ZOOM_MARGIN units kept round what is drawn; the view takes ZOOM_MOVE seconds to ease in or out, and stays in at least ZOOM_HOLD. */
 const ZOOM_MOST = 2.5;
-const ZOOM_LEAST = 1.25;
+const ZOOM_LEAST = 1.4;
 const ZOOM_MARGIN = 12;
 const ZOOM_MOVE = 0.6;
 const ZOOM_HOLD = 0.4;
