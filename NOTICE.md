@@ -221,7 +221,7 @@ measured from frame 38 (left page, third row, first column: 丸に五三きり, 
 florets it has and where they sit, how the veins sweep from the joint toward a leaf's tip).
 
 Every other crest is a compass-and-ruler construction too, checked against the same book where it prints the crest (frames 6, 10, 13 to
-19, 22, 23, 25, 27, 28, 30, 35, 37, 40 to 43 and 45) and against pictures of the crests. The hollyhock (`mitsuba-aoi`, `maru-ni-mitsuba-aoi`), the tomoe, the crossed hawk feathers (`chigai-takanoha`, `maru-ni-chigai-takanoha`),
+19, 22, 23, 25, 27, 28, 30, 35, 37, 40 to 43 and 45) and against pictures of the crests. The hollyhock (`mitsuba-aoi`, `maru-ni-mitsuba-aoi`), the crossed hawk feathers (`chigai-takanoha`, `maru-ni-chigai-takanoha`),
 the three ginkgo leaves (`mitsu-icho`, `maru-ni-mitsu-icho`) are compass-and-ruler constructions written for
 this package: every edge is an arc of a circle of the layout or a ruled line (`scripts/construct/compass.ts`, `scripts/crests/drawn/`).
 Their proportions (how large a head, a lobe or a bar is, and where it stands) were measured from pictures of the crests; no outline or
@@ -965,6 +965,7 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 丸に隅立て四つ目 (`maru-ni-sumitate-yotsume`) was measured from frame 19 of the 1892 crest book (left page, fourth row, third column from the right). It was redrawn from that cell.
 
 丸に揚羽蝶 (`maru-ni-agehacho`) was measured from frame 34 of the 1892 crest book (left page, first row, first column from the right). It was redrawn from that cell.
+左二つ巴 (`hidari-futatsu-tomoe`) was measured from frame 11 of the 1892 crest book (right page, third row, first column from the right: 左り二ッともゑ) and redrawn from that cell. 右二つ巴 (`migi-futatsu-tomoe`) is that cell reflected left to right; the book has no cell for it. 丸に左二つ巴 (`maru-ni-hidari-futatsu-tomoe`) was measured from the same frame (right page, fourth row, first column from the right: 丸に二ッともゑ), which draws the same commas in a ring; the ring is the package's.
 並び矢 (`narabi-ya`) was measured from frame 29 of the 1892 crest book (right page, fourth row, fourth column from the right). It was redrawn from that cell.
 丸に並び矢 (`maru-ni-narabi-ya`) was measured from frame 29 of the 1892 crest book (left page, third row, first column from the right). It was redrawn from that cell.
 丸に違い矢 (`maru-ni-chigai-ya`) was measured from frame 29 of the 1892 crest book (left page, second row, first column from the right). It was redrawn from that cell.

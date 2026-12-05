@@ -2,16 +2,16 @@
 import type { Construction } from "../render";
 
 /**
- * How Right two-comma tomoe (`migi-futatsu-tomoe`) is constructed: its 4 layout guides, its 2 shapes and the 12 steps that draw them in order.
+ * How Right two-comma tomoe (`migi-futatsu-tomoe`) is constructed: its 8 layout guides, its 2 shapes and the 18 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/migi-futatsu-tomoe";
  *
- * console.log(construction.steps.length); // 12
+ * console.log(construction.steps.length); // 18
  * ```
  */
-const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96 0 1 1 0 192 96 96 0 1 1 0-192z","part":"tomoe","unit":0,"at":[100,100],"width":3},{"type":"circle","d":"M100 4a46.08 46.08 0 1 1 0 92.16 46.08 46.08 0 1 1 0-92.16z","part":"tomoe","unit":0,"at":[100,50.08],"width":1},{"type":"circle","d":"M100 69.28a63.36 63.36 0 1 1 0 126.72 63.36 63.36 0 1 1 0-126.72z","part":"tomoe","unit":0,"at":[100,132.64],"width":2},{"type":"line","d":"M100 4v192","part":"tomoe","unit":0}],"shapes":[{"part":"tomoe","kind":"fill","d":"M100 196a96 96 0 0 0 96-96 96 96 0 0 0-96-96 46.08 46.08 0 0 0-41.82 65.43 46.08 46.08 0 0 0 76.94 10.48 63.36 63.36 0 0 1-35.12 116.09z","group":1,"unit":0},{"part":"tomoe","kind":"fill","d":"M100 4a96 96 0 0 0-96 96 96 96 0 0 0 96 96 46.08 46.08 0 0 0 41.82-65.43 46.08 46.08 0 0 0-76.94-10.48 63.36 63.36 0 0 1 35.12-116.09z","group":2,"unit":1,"turn":180}],"steps":[{"op":"centres","guides":[0]},{"op":"guide","guide":0},{"op":"centres","guides":[1]},{"op":"guide","guide":1},{"op":"centres","guides":[2]},{"op":"guide","guide":2},{"op":"guide","guide":3},{"op":"trace","shapes":[0]},{"op":"thicken","shapes":[0]},{"op":"draw","part":"tomoe","shapes":[0]},{"op":"turn","shapes":[1]},{"op":"fade"}]};
+const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96 0 1 1 0 192 96 96 0 1 1 0-192z","part":"tomoe","unit":0,"at":[100,100],"width":4},{"type":"circle","d":"M100 17.44a41.28 41.28 0 1 1 0 82.56 41.28 41.28 0 1 1 0-82.56z","part":"tomoe","unit":0,"at":[100,58.72],"width":1},{"type":"circle","d":"M100 100a41.28 41.28 0 1 1 0 82.56 41.28 41.28 0 1 1 0-82.56z","part":"tomoe","unit":0,"at":[100,141.28],"width":1},{"type":"circle","d":"M121.72 14.6a63.68 63.68 0 1 1 0 127.36 63.68 63.68 0 1 1 0-127.36z","part":"tomoe","unit":0,"at":[121.72,78.28],"width":2},{"type":"circle","d":"M78.28 58.04a63.68 63.68 0 1 1 0 127.36 63.68 63.68 0 1 1 0-127.36z","part":"tomoe","unit":0,"at":[78.28,121.72],"width":2},{"type":"circle","d":"M121.72 13a65.28 65.28 0 1 1 0 130.56 65.28 65.28 0 1 1 0-130.56z","part":"tomoe","unit":0,"at":[121.72,78.28],"width":3},{"type":"circle","d":"M78.28 56.44a65.28 65.28 0 1 1 0 130.56 65.28 65.28 0 1 1 0-130.56z","part":"tomoe","unit":0,"at":[78.28,121.72],"width":3},{"type":"line","d":"M167.88 32.12l-135.76 135.76","part":"tomoe","unit":0}],"shapes":[{"part":"tomoe","kind":"fill","d":"M167.88 32.12l-1.13 1.13a63.68 63.68 0 0 0-107.44 32.4 41.28 41.28 0 0 0 72.75 19.07 65.28 65.28 0 0 1-12.03 87.18 65.28 65.28 0 0 1-87.91-4.02 96 96 0 0 0 135.76 0 96 96 0 0 0 0-135.76z","group":1,"unit":0},{"part":"tomoe","kind":"fill","d":"M32.12 167.88l1.13-1.13a63.68 63.68 0 0 0 107.44-32.4 41.28 41.28 0 0 0-72.75-19.07 65.28 65.28 0 0 1 12.03-87.18 65.28 65.28 0 0 1 87.91 4.02 96 96 0 0 0-135.76 0 96 96 0 0 0 0 135.76z","group":2,"unit":0}],"steps":[{"op":"centres","guides":[0]},{"op":"guide","guide":0},{"op":"centres","guides":[1,2]},{"op":"guide","guide":1},{"op":"guide","guide":2},{"op":"centres","guides":[3,4]},{"op":"guide","guide":3},{"op":"guide","guide":4},{"op":"centres","guides":[5,6]},{"op":"guide","guide":5},{"op":"guide","guide":6},{"op":"guide","guide":7},{"op":"trace","shapes":[0]},{"op":"trace","shapes":[1]},{"op":"thicken","shapes":[0,1]},{"op":"draw","part":"tomoe","shapes":[0]},{"op":"draw","part":"tomoe","shapes":[1]},{"op":"fade"}]};
 
 /**
  * How Right two-comma tomoe (`migi-futatsu-tomoe`) is constructed, in a line in each language: the text a crest's card shows beside its steps.
@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"The left two-comma tomoe turned the other way: the same compass circles, struck in place the other way round, so that the heads lead counter-clockwise and the tails flow clockwise behind them.","ja":"左二つ巴と同じコンパスの円を、左右に返して同じ位置に描いたもので、頭が反時計回りに進み、尾がそのあとを時計回りに流れます。"};
+const description: { en: string; ja: string } = {"en":"The left two-comma tomoe reflected left to right: the same circles struck in mirrored places, so that the heads lead counter-clockwise and the tails follow clockwise behind them, their tips at the upper right and the lower left.","ja":"左二つ巴を左右に返したものです。同じ円を左右逆の位置に描くので、頭が反時計回りに進み、尾がそのあとを時計回りに流れます。尾の先は右上と左下です。"};
 
 export default construction;
 export { construction, description };

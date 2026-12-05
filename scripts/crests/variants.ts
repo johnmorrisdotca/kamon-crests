@@ -94,6 +94,7 @@ export const maruNiAsaNoHa = defineCrest({
 
 export const maruNiHidariFutatsuTomoe = defineCrest({
   id: "maru-ni-hidari-futatsu-tomoe",
+  measured: "Measured from 丸に二ッともゑ in frame 11 of the 1892 crest book (right page, fourth row, first column from the right), at the frame's full size. The cell draws the same two commas as 左り二ッともゑ above it, in a ring: heads that touch at the centre, tails that end at the upper left and the lower right, and two short horns. Its commas were compared with that cell by eye and not measured again; its freehand horns differ a little, the left one more peaked. So the commas are those of 左り二ッともゑ (right page, third row, first column from the right), every number as in that crest's note, scaled to the room inside the ring, where the white hair line is 1.26 on the page. The book's ring is two thin lines close together. Ours is the package's medium ring, 16.8 of 96, with the package's white of 3.5 inside it. No measure of the ring comes from the book.",
   name: { en: "Left two-comma tomoe in a circle", ja: "丸に左二つ巴" },
   reading: "まるにひだりふたつどもえ",
   romaji: "maru ni hidari futatsudomoe",
@@ -102,10 +103,10 @@ export const maruNiHidariFutatsuTomoe = defineCrest({
   families: [],
   aliases: ["futatsudomoe in a ring"],
   construction: {
-    en: "The two-comma tomoe laid out in the room inside a ring about a tenth of the diameter thick, a narrow white line between them.",
-    ja: "直径の約10分の1の太さの輪の内側に、細い白線を残して二つ巴を割り付けます。",
+    en: "The left two-comma tomoe laid out in the room inside a ring about a tenth of the diameter thick, a narrow white line between them.",
+    ja: "直径の約10分の1の太さの輪の内側に、細い白線を残して左二つ巴を割り付けます。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, fourth row, first column counted from the right: 丸に二ツともゑ", ja: "右頁、四段目、右から一列目「丸に二ツともゑ」" }, read: READ_AT, measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, fourth row, first column from the right: 丸に二ッともゑ", ja: "右頁、四段目、右から一列目「丸に二ッともゑ」" }, read: "2026-12-06", measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
     futatsuBuild(c, false, inner - RING_GAP);

@@ -2,7 +2,7 @@
 
 /**
  * The crest 丸に左二つ巴 (Left two-comma tomoe in a circle), `maru-ni-hidari-futatsu-tomoe`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 3 shapes, 592 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 3 shapes, 678 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-16.8 0a79.2 79.2 0 1 1-158.4 0 79.2 79.2 0 1 1 158.4 0z\"/><path d=\"M100 175.7a75.7 75.7 0 0 1-75.7-75.7 75.7 75.7 0 0 1 75.7-75.7 36.34 36.34 0 0 1 32.98 51.6 36.34 36.34 0 0 1-60.68 8.26 49.96 49.96 0 0 0 27.7 91.54z\"/><path d=\"M100 24.3a75.7 75.7 0 0 1 75.7 75.7 75.7 75.7 0 0 1-75.7 75.7 36.34 36.34 0 0 1-32.98-51.6 36.34 36.34 0 0 1 60.68-8.26 49.96 49.96 0 0 0-27.7-91.54z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-16.8 0a79.2 79.2 0 1 1-158.4 0 79.2 79.2 0 1 1 158.4 0z\"/><path d=\"M46.47 46.47l0.89 0.89a50.21 50.21 0 0 1 84.73 25.56 32.55 32.55 0 0 1-57.37 15.03 51.48 51.48 0 0 0 9.48 68.75 51.48 51.48 0 0 0 69.33-3.17 75.7 75.7 0 0 1-107.06 0 75.7 75.7 0 0 1 0-107.06z\"/><path d=\"M153.53 153.53l-0.89-0.89a50.21 50.21 0 0 1-84.73-25.56 32.55 32.55 0 0 1 57.37-15.03 51.48 51.48 0 0 0-9.48-68.75 51.48 51.48 0 0 0-69.33 3.17 75.7 75.7 0 0 1 107.06 0 75.7 75.7 0 0 1 0 107.06z\"/></svg>";
 
 export default svg;
 export { svg };

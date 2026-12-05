@@ -905,7 +905,11 @@
       ]
     },
     "11-R-3-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hidari-futatsu-tomoe",
+        "migi-futatsu-tomoe"
+      ]
     },
     "11-R-3-2": {
       "status": "drawn",
@@ -6383,8 +6387,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 825,
-      "missing": 387,
+      "drawn": 826,
+      "missing": 386,
       "held": 84
     },
     "frames": {
@@ -6426,8 +6430,8 @@
       },
       "11": {
         "cells": 32,
-        "drawn": 21,
-        "missing": 5,
+        "drawn": 22,
+        "missing": 4,
         "held": 6
       },
       "12": {
@@ -6704,8 +6708,8 @@
       },
       "11R": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 5,
+        "drawn": 11,
+        "missing": 4,
         "held": 1
       },
       "11L": {
