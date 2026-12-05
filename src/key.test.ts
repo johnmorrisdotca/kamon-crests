@@ -111,6 +111,30 @@ describe("the widths key", () => {
     expect(keyOf(below)).toEqual(keyOf(right));
   });
 
+  it("keeps the upright ruler inside the picture however many widths stand past the break: the bar, every number and the widest's", () => {
+    let most = 0;
+    for (const [id, construction] of constructions) {
+      const widths = widthsOf(construction);
+      const over = widths.filter(([, r]) => r > 168);
+      if (over.length === 0) continue;
+      most = Math.max(most, over.length);
+      const upright = stepSvg(construction, 2);
+      const bar = barOf(upright)!;
+      expect(bar.upright, id).toBe(true);
+      expect(bar.y - bar.length, id).toBeGreaterThanOrEqual(0);
+      const numbers = [...upright.slice(upright.indexOf(KEY)).matchAll(/<text x="[\d.]+" y="(-?[\d.]+)" text-anchor="(?:start|end)"[^>]*>(\d+)<\/text>/g)].map((t) => ({ y: Number(t[1]), width: Number(t[2]) }));
+      // A number's digits stand 3.6 above its line.
+      for (const number of numbers) expect(number.y - 3.6, `${id}: ${number.width}`).toBeGreaterThanOrEqual(0);
+      const widest = widths.reduce((a, b) => (b[1] > a[1] || (b[1] === a[1] && b[0] > a[0]) ? b : a));
+      expect(numbers.map((number) => number.width), id).toContain(widest[0]);
+      // Past the break the ticks still stand in the order of their widths.
+      const place = rulerAt(new Map(widths)).at;
+      const sorted = [...over].sort((a, b) => a[1] - b[1] || a[0] - b[0]).map(([width]) => place.get(width)!);
+      for (let i = 1; i < sorted.length; i++) expect(sorted[i], id).toBeGreaterThan(sorted[i - 1]);
+    }
+    expect(most).toBeGreaterThan(10);
+  });
+
   it("stays one ruler for a crest of many widths: a tick for every width, the numbers that have room in two rows, and a box no taller below than the ruler needs", () => {
     const agehacho = by.agehacho;
     const widths = widthsOf(agehacho);

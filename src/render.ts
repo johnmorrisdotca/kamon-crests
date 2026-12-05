@@ -416,11 +416,14 @@ const UPRIGHT_HALF = 2;
  * break in the bar, its number true but its place not to scale, so the drawing's box never grows for it.
  */
 const TO_SCALE = 168;
+/** How far past that radius the last tick may stand, so that the upright ruler and its top number stay inside the picture. */
+const PAST_BREAK = 20;
 
 /** Where each width's tick stands along the ruler, and whether the bar is broken. */
 export const rulerAt = (radii: Map<number, number>): { at: Map<number, number>; broken: boolean } => {
   const over = [...radii].filter(([, r]) => r > TO_SCALE).sort((a, b) => a[1] - b[1] || a[0] - b[0]);
-  const step = Math.min(6, 22 / Math.max(1, over.length));
+  // The upright bar starts 192 below the picture's top, and a number is 3.6 tall above its tick: the last tick stands at 188 or under.
+  const step = Math.min(6, (PAST_BREAK - 10) / Math.max(1, over.length - 1));
   const at = new Map([...radii].map(([width, r]) => [width, r <= TO_SCALE ? r : TO_SCALE + 10 + over.findIndex(([one]) => one === width) * step]));
 
   return { at, broken: over.length > 0 };

@@ -10,6 +10,10 @@ All notable changes to this project are written here. The format follows
 
 - **揚羽蝶 (`agehacho`).** Redrawn from its own cell in frame 34 of the 1892 crest book (上羽てふ), in place of a drawing whose proportions were measured from a present-day picture: the near forewing is a band with three ringed eyes over veins ruled from the head, with the narrow far forewing at its left, the hindwing and its two tails behind at the right, a curled feeler, and the head, tongue, legs and blades below. It is drawn the way 丸に揚羽蝶 already is, from marks read on the cell. 木瓜に揚羽蝶 keeps its own butterfly, from frame 28. Whether this replaces the published drawing is the owner's choice.
 
+### Fixed
+
+- **The upright widths ruler stays inside the picture.** For a crest with four or more compass widths wider than the ruler holds to scale, the top of the bar and its highest numbers ran off the top of the picture. The ticks past the break now stand closer together, the last one at 188 or under, so the bar and the widest width's number are always shown. A crest with three or fewer such widths is unchanged, and no crest's drawing changes.
+
 ## [1.1.0] - 2026-12-06
 
 ### Added
