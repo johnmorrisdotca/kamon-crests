@@ -7673,6 +7673,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 45 guides, 7 shapes, 78 steps.
 
+## Cherry blossom in three measuring boxes · 三つ枡桜 (`mitsu-masu-zakura`)
+
+Three square bands stand upright one inside another, a narrow white between each and the next, their corners on circles struck about the centre. In the white square inside them, a cherry blossom of five notched petals, each two round lobes, is parted by white lines, with a white rib down each petal and a small round at the middle.
+
+正方形の枡の枠を三重に、辺を上下左右に向けて置き、枠と枠の間に細い白をあけます。角は中心のまわりに打った円の上に置きます。内側の白い四角に桜を一輪置きます。花びらは五枚で、先が二つの丸にくぼみ、花びらの間を白い線で分けます。花びらの中ほどにも白い線を一本ずつ入れ、真ん中に小さな丸を置きます。
+
+Measured: From the cell, with the outer square's corners on the layout circle (its outer edge 67.9 from the centre): the bands' edges stand about 67.9 and 56.8, 53.7 and 44.0, 40.7 and 30.9 from the centre (ours 67.9 and 57.3, 53.7 and 43.8, 41.0 and 31.1, their corners on circles of 96 and 81, 76 and 62, 58 and 44), so the bands are about 10 wide with about 3 of white between. In the print the inner two squares are taller than wide by up to 8 units and sit a little low; ours are square and about the centre. The blossom is about 2 units right of the squares' middle in the print; ours is on it. Its petals' notches are about 25.5 out and their lobes about 30 out at the middle of the line, the lobes' widest about 17 to 24 degrees either side of each petal's line, and the petals are parted on lines 36 degrees either side (ours: lobes of radius 9 whose centres stand 21 out and 17 degrees either side, so the notch is at 26.5 and the lobes reach 30). The ribs run from the middle round to about 19 out (ours 19). The round's line is about 4.5 from the centre (ours a white ring from 3.5 to 5.5 about a black round). The print's lines are 2 to 2.5 wide; the white lines are 2. The five petals of the print differ by 1 or 2 units; ours are one petal stepped round.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 31, left page, fourth row, first column from the right: 三ッ升さくら (左頁、四段目、右から一列目「三ッ升さくら」); public domain (保護期間満了); read 2026-12-06.
+
+46 guides, 9 shapes, 69 steps.
+
 ## Three balancing dolls · 三つ豆蔵 (`mitsu-mamezo`)
 
 Three balancing dolls turn around the centre. Each has a triangular hat, a flared cloak and two curved arms carrying round weights.

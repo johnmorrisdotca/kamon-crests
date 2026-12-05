@@ -4182,7 +4182,10 @@
       ]
     },
     "31-L-4-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-masu-zakura"
+      ]
     },
     "31-L-4-2": {
       "status": "drawn",
@@ -6383,8 +6386,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 825,
-      "missing": 387,
+      "drawn": 826,
+      "missing": 386,
       "held": 84
     },
     "frames": {
@@ -6546,8 +6549,8 @@
       },
       "31": {
         "cells": 32,
-        "drawn": 19,
-        "missing": 9,
+        "drawn": 20,
+        "missing": 8,
         "held": 4
       },
       "32": {
@@ -6950,8 +6953,8 @@
       },
       "31L": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 5,
+        "drawn": 11,
+        "missing": 4,
         "held": 1
       },
       "32R": {

@@ -2469,6 +2469,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-masu-owari-tsuta` name | 三つ枡大割蔦 (みつますおおわりつた) | Large split ivy in three measuring boxes |
 | `mitsu-masu-owari-tsuta` construction | 正方形の枡の枠を三重に置き、角を上下左右に向けます。内側に先が五つに分かれた大割蔦を収め、丸い継ぎ目を葉の中心より少し上に置きます。 | Turn three nested square bands to stand on their corners. A large split ivy leaf with five lobes sits inside, its small round joint just above the leaf's middle. |
 | `mitsu-masu-owari-tsuta` source, place | 左頁、一段目、右から二列目「三ッ升大割つた」 | left page, first row, second column from the right: 三ッ升大割つた |
+| `mitsu-masu-zakura` name | 三つ枡桜 (みつますざくら) | Cherry blossom in three measuring boxes |
+| `mitsu-masu-zakura` construction | 正方形の枡の枠を三重に、辺を上下左右に向けて置き、枠と枠の間に細い白をあけます。角は中心のまわりに打った円の上に置きます。内側の白い四角に桜を一輪置きます。花びらは五枚で、先が二つの丸にくぼみ、花びらの間を白い線で分けます。花びらの中ほどにも白い線を一本ずつ入れ、真ん中に小さな丸を置きます。 | Three square bands stand upright one inside another, a narrow white between each and the next, their corners on circles struck about the centre. In the white square inside them, a cherry blossom of five notched petals, each two round lobes, is parted by white lines, with a white rib down each petal and a small round at the middle. |
+| `mitsu-masu-zakura` source, place | 左頁、四段目、右から一列目「三ッ升さくら」 | left page, fourth row, first column from the right: 三ッ升さくら |
 | `mitsu-mamezo` name | 三つ豆蔵 (みつまめぞう) | Three balancing dolls |
 | `mitsu-mamezo` construction | 三つの釣合い人形を中心のまわりに回して置きます。各人形に三角の笠と裾の広がる合羽を置き、弧を描く両腕の先に丸い重りを添えます。 | Three balancing dolls turn around the centre. Each has a triangular hat, a flared cloak and two curved arms carrying round weights. |
 | `mitsu-mamezo` source, place | 左頁、三段目、右から一列目「三ッまめぞう」 | left page, third row, first column from the right: 三ッまめぞう |

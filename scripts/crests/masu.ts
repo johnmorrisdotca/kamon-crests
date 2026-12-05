@@ -1,3 +1,4 @@
+import { mitsuMasuZakuraBuild } from "./drawn/mitsu-masu-zakura.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { chuwaNiMasuBuild, itowaNiSangaiMasuBuild, kageNoMasuBuild, chuwaNiHitotsuKasaneMasuBuild, mitsuMasuOwariTsutaBuild, chuwaNiMitsuMasuBuild } from "./drawn/masu.ts";
 import { defineCrest } from "./util.ts";
@@ -106,4 +107,25 @@ export const chuwaNiMitsuMasu = defineCrest({
     ja: "細い輪を打ち、中心から三方向、三分の一回転ごとに向きを取ります。枡の角を中心に合わせ、向かい合う角をその向きに立てて置きます。枡は、四角い穴のまわりの帯で、穴には、横の角から横の角へ細い棒を渡します。同じ枡を三分の一回転ずつ二度回して置きます。",
   },
   build: chuwaNiMitsuMasuBuild,
+});
+
+export const mitsuMasuZakura = defineCrest({
+  id: "mitsu-masu-zakura",
+  name: { en: "Cherry blossom in three measuring boxes", ja: "三つ枡桜" },
+  reading: "みつますざくら",
+  romaji: "mitsu masu zakura",
+  frame: "none",
+  motifs: [{ motif: "measuring-box", count: 3, arrangement: "stacked" }, { motif: "cherry", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["三ッ升さくら", "三つ升桜"],
+  construction: {
+    en: "Three square bands stand upright one inside another, a narrow white between each and the next, their corners on circles struck about the centre. In the white square inside them, a cherry blossom of five notched petals, each two round lobes, is parted by white lines, with a white rib down each petal and a small round at the middle.",
+    ja: "正方形の枡の枠を三重に、辺を上下左右に向けて置き、枠と枠の間に細い白をあけます。角は中心のまわりに打った円の上に置きます。内側の白い四角に桜を一輪置きます。花びらは五枚で、先が二つの丸にくぼみ、花びらの間を白い線で分けます。花びらの中ほどにも白い線を一本ずつ入れ、真ん中に小さな丸を置きます。",
+  },
+  measured:
+    "From the cell, with the outer square's corners on the layout circle (its outer edge 67.9 from the centre): the bands' edges stand about 67.9 and 56.8, 53.7 and 44.0, 40.7 and 30.9 from the centre (ours 67.9 and 57.3, 53.7 and 43.8, 41.0 and 31.1, their corners on circles of 96 and 81, 76 and 62, 58 and 44), so the bands are about 10 wide with about 3 of white between. In the print the inner two squares are taller than wide by up to 8 units and sit a little low; ours are square and about the centre. The blossom is about 2 units right of the squares' middle in the print; ours is on it. Its petals' notches are about 25.5 out and their lobes about 30 out at the middle of the line, the lobes' widest about 17 to 24 degrees either side of each petal's line, and the petals are parted on lines 36 degrees either side (ours: lobes of radius 9 whose centres stand 21 out and 17 degrees either side, so the notch is at 26.5 and the lobes reach 30). The ribs run from the middle round to about 19 out (ours 19). The round's line is about 4.5 from the centre (ours a white ring from 3.5 to 5.5 about a black round). The print's lines are 2 to 2.5 wide; the white lines are 2. The five petals of the print differ by 1 or 2 units; ours are one petal stepped round.",
+  source: { ...SHINSEN_MONCHO, frame: 31, place: { en: "left page, fourth row, first column from the right: 三ッ升さくら", ja: "左頁、四段目、右から一列目「三ッ升さくら」" }, read: "2026-12-06", measured: true },
+  build(c) {
+    mitsuMasuZakuraBuild(c);
+  },
 });
