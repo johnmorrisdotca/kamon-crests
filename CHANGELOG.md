@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **左二つ巴 (`hidari-futatsu-tomoe`), 右二つ巴 (`migi-futatsu-tomoe`) and 丸に左二つ巴 (`maru-ni-hidari-futatsu-tomoe`).** Redrawn from 左り二ッともゑ in frame 11 of the 1892 crest book (right page, third row, first column from the right), in place of proportions taken from between two present-day pictures: the two heads touch at the centre, the commas are fuller, the white is two short horns that meet at the centre, and a white hair line runs from each horn's tip to the outer circle, at the upper left and the lower right. The right-turning crest is the same cell reflected.
+
 ## [1.1.0] - 2026-12-06
 
 ### Added

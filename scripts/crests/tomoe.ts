@@ -1,32 +1,16 @@
 // The tomoe 巴: a comma whose round head leads and whose tail follows round the edge of the circle it is laid in.
 import { C0, R } from "../construct/geo.ts";
-import { DEG, arcTo, circleCircle, nearest, onPage, toPath, touch } from "../construct/compass.ts";
+import { WEIGHT } from "../construct/builder.ts";
+import { DEG, arcTo, circleCircle, nearest, onPage, seg, toPath, touch } from "../construct/compass.ts";
 import type { Circle, Placing, Region, V } from "../construct/compass.ts";
 import { READ, SHINSEN_MONCHO } from "./books.ts";
 import { rightThreeTomoe, tomoePlateBuild } from "./drawn/tomoe-plate.ts";
 import { itakuraTomoeUnit, ringedThreeTomoe, tomoeBishiBuild, tomoeRimBuild } from "./drawn/tomoe-rim.ts";
 import { defineCrest, fam } from "./util.ts";
 
-// The three-comma tomoe as the compass lays it out, the outer circle 100 about the centre and one unit a hundredth of its radius.
-// On each of three spokes a third of a turn apart stand two circles that touch the outer circle from inside at the spoke's end:
-// the head, 45, on the grid point 55 out, and the swirl, 66, on the grid point 34 out. A comma is three arcs: the outer circle
-// from the end of the spoke behind to the end of its own; its head, from there round its leading side to where the swirl of the
-// spoke behind cuts it; and that swirl back. So the white is one shape of three horns, each the crescent between a swirl and its
-// head, pinched to nothing where both touch the outer circle, and each tail thins to a point there too; the outer edge stays whole.
-// The proportions (head 0.45 of the radius, swirl 0.66) were measured from pictures of the solid crest.
+// The outer circle is 100 about the centre, one unit a hundredth of its radius.
 export const RIM: Circle = { c: [0, 0], r: 100 };
 const spoke = (r: number, deg: number): V => [r * Math.cos((90 - deg) * DEG), r * Math.sin((90 - deg) * DEG)];
-export const head = (deg: number): Circle => ({ c: spoke(55, deg), r: 45 });
-export const swirl = (deg: number): Circle => ({ c: spoke(34, deg), r: 66 });
-
-/** The comma whose head stands on the spoke at clock angle `deg`: its tail runs back, counter-clockwise, to the end of the spoke behind. */
-export const comma = (deg: number): Region => {
-  const own = spoke(100, deg);
-  const behind = spoke(100, deg - 120);
-  const cut = nearest(circleCircle(head(deg).c, 45, swirl(deg - 120).c, 66), spoke(40, deg - 75));
-
-  return [arcTo(RIM, behind, own, false), arcTo(head(deg), own, cut, false), arcTo(swirl(deg - 120), cut, behind, true)];
-};
 
 export const hidariMitsuTomoe = defineCrest({
   id: "hidari-mitsu-tomoe",
@@ -89,31 +73,40 @@ export const maruNiHidariMitsuTomoe = defineCrest({
   },
 });
 
-// The two-comma tomoe, laid out like the three-comma one but with two spokes, half a turn apart: on each stand a head circle and
-// a swirl circle that touch the outer circle from inside at the spoke's end. The comma's three arcs are the outer circle from the
-// end of the other spoke round to its own, its head, and the swirl of the other spoke. The proportions were measured from two
-// public pictures of the crest, read off as distances along its axis and across its horns (never traced): the head is 0.45 of the
-// radius in one and 0.49 in the other, the swirl 0.62 and 0.75; the drawing takes 0.48 and 0.66, between them.
-const head2 = (deg: number): Circle => ({ c: spoke(52, deg), r: 48 });
-const swirl2 = (deg: number): Circle => ({ c: spoke(34, deg), r: 66 });
+// The two-comma tomoe, 左二ッともゑ of the 1892 crest book (frame 11, right page, third row, first column from the right), the outer
+// circle 100 about the centre. The two heads are circles of 43 that touch one another at the centre. A comma's tail runs between the
+// outer circle and its swirl, a circle of 68 that touches the outer circle from inside where the tail ends, an eighth of a turn
+// before the other head's spoke. The book draws one line from there to the other head; ours keeps a white hair line along it.
+const HEAD2 = 43;
+const SWIRL2 = 68;
+const TAIL2 = -45;
+const HAIR2 = (WEIGHT.hair * RIM.r) / R;
+const head2 = (deg: number): Circle => ({ c: spoke(HEAD2, deg), r: HEAD2 });
+const swirl2 = (deg: number, inset = 0): Circle => ({ c: spoke(RIM.r - SWIRL2, deg + TAIL2), r: SWIRL2 - inset });
+/** The comma whose head stands on the spoke at clock angle `deg`: the other comma's tail ends at `deg + TAIL2`, its own half a turn on. */
 const comma2 = (deg: number): Region => {
-  const own = spoke(100, deg);
-  const behind = spoke(100, deg - 180);
-  const cut = nearest(circleCircle(head2(deg).c, 48, swirl2(deg - 180).c, 66), spoke(40, deg - 112.5));
+  const other = spoke(RIM.r, deg + TAIL2);
+  const step = spoke(RIM.r - HAIR2, deg + TAIL2);
+  const own = spoke(RIM.r, deg + TAIL2 + 180);
+  const parting = swirl2(deg, HAIR2);
+  const tail = swirl2(deg + 180);
+  const horn = nearest(circleCircle(head2(deg).c, HEAD2, parting.c, parting.r), spoke(70, deg + 35));
+  const notch = nearest(circleCircle(head2(deg).c, HEAD2, tail.c, tail.r), spoke(30, deg - 70));
 
-  return [arcTo(RIM, behind, own, false), arcTo(head2(deg), own, cut, false), arcTo(swirl2(deg - 180), cut, behind, true)];
+  return [seg(other, step), arcTo(parting, step, horn, false), arcTo(head2(deg), horn, notch, false), arcTo(tail, notch, own, true), arcTo(RIM, own, other, false)];
 };
 
 export const futatsuBuild = (c: Parameters<(typeof hidariMitsuTomoe)["build"]>[0], mirror: boolean, ro = R): void => {
   const placing: Placing = { k: ro / RIM.r, mirror };
   c.guideCircle(C0, ro);
-  c.guideSpokes(2, 0, ro);
-  for (const circ of [head2(0), swirl2(0)]) c.guideCircle(onPage(circ.c, placing), circ.r * placing.k);
+  c.guideSpokes(2, mirror ? -TAIL2 : TAIL2, ro);
+  for (const deg of [0, 180]) for (const circ of [head2(deg), swirl2(deg), swirl2(deg, HAIR2)]) c.guideCircle(onPage(circ.c, placing), circ.r * placing.k);
   for (const deg of [0, 180]) c.fill("tomoe", toPath([comma2(deg)], placing));
 };
 
 export const hidariFutatsuTomoe = defineCrest({
   id: "hidari-futatsu-tomoe",
+  measured: "Measured from 左り二ッともゑ in frame 11 of the 1892 crest book (right page, third row, first column from the right), at the frame's full size, in hundredths of the outer circle's radius, 1.47 pixels each. The book prints the crest in outline. The edge of the upper head was read at nine points, down its right side, along its underside and over its top. The line between the two heads passes through the centre, so the head is taken as a circle through the centre about a point straight above it; the nine points lie 39 to 46 from the point 43 above the centre, most of them 43 to 44: the heads are drawn as circles of 43 that touch at the centre. The inner edge of the lower comma's tail, read at seven points from the outer circle round to the notch at its head, fits a circle of 68 about a point 31 from the centre, to within 5 either way, and that circle comes within 1 of touching the outer circle: it is drawn as a circle of 68 that touches it, centred 32 out. It meets the outer circle 44 to 46 degrees left of upright: drawn 45. Two points are not measured but fall where the circles cut; each pair of circles cuts twice, and the build names a point near the book's (70 out at 35 degrees right of upright, 30 out at 70 degrees left) only to choose which crossing. The notch, where a tail's edge meets its own head, falls 33.4 right of the centre and 15.9 below it, where the book has it 35 right and 16 below. The horn's tip, where the white line inside the swirl meets the other head, falls 42 right and 36 above; in the book the horn's two lines are by then 3 apart and run on to join 40 right and 58 above. From there to the outer circle the book draws a single line between the tail and the other comma. It is drawn as a white line of the package's hair weight, 1.6 on the page and 1.67 in these units, inside the swirl, because an outline shows no width for it; it ends square at the outer circle, on the line ruled through the two tail tips, a ruled edge 1.67 long. Over the top the book's line runs up to 5 inside ours. The second comma is the first turned half a turn; the book's two, drawn freehand, differ by up to 6.",
   name: { en: "Left two-comma tomoe", ja: "左二つ巴" },
   reading: "ひだりふたつどもえ",
   romaji: "hidari futatsudomoe",
@@ -122,9 +115,10 @@ export const hidariFutatsuTomoe = defineCrest({
   families: [],
   aliases: ["futatsudomoe", "futatsu tomoe", "two tomoe", "二つ巴"],
   construction: {
-    en: "On each of two spokes half a turn apart stand two circles that touch the outer circle from inside at the spoke's end: the head, 0.48 of the radius, and the swirl, 0.66. A comma is three arcs: the outer circle from the end of the other spoke round to its own, its head, and the swirl of the other spoke. The white is two horns, each the crescent between a swirl and a head, and each tail thins to a point where the circles part; the outer circle stays whole.",
-    ja: "180度離れた二本の線の上に、線の端で外円に内側から接する円を二つずつ置きます。頭の円は半径の0.48、渦の円は0.66です。巴一つは三つの弧でできます。もう一方の線の端から自分の線の端までの外円、頭の円、そしてもう一方の線の渦の円です。白い部分は二本の角の形で、それぞれ渦の円と頭の円の間の三日月です。尾は二つの円が離れるところで細くなって尖り、外円は欠けません。",
+    en: "Two commas fill the outer circle. Their heads are two circles of 0.43 of the radius, one above the centre and one below, that touch at the centre. Each tail runs between the outer circle and a swirl circle of 0.68 of the radius, which touches the outer circle from inside at the tail's tip; the two tips stand at the upper left and the lower right, half a right angle from upright. A comma is four arcs and one short ruled end: the outer circle from the other tail's tip half-way round to its own, its swirl back to its head, its head round through the centre, and the other comma's swirl out to the outer circle, with a white hair line left inside that swirl, cut square at the outer circle. The white is two short horns that meet at the centre, each between the two heads and a swirl, and the hair line from each horn's tip to the outer circle.",
+    ja: "二つの巴で外円を埋めます。頭は半径の0.43の円二つで、中心の上と下に置き、中心で接します。尾は、外円と渦の円の間を通ります。渦の円は半径の0.68で、尾の先で外円に内側から接します。尾の先は左上と右下にあり、真上と真下からそれぞれ45度のところです。巴一つは、四つの弧と短い直線一本でできます。相手の尾の先から自分の尾の先までの外円の半分、頭へ戻る自分の渦の円、中心を通る頭の円、そして外円まで出る相手の渦の円です。相手の渦の円の内側には、細い白線を一本残し、外円のところでまっすぐに切ります。白い部分は、中心で出会う二本の短い角と、角の先から外円までの細い白線です。それぞれの角は、二つの頭と渦の円に囲まれます。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, third row, first column from the right: 左り二ッともゑ", ja: "右頁、三段目、右から一列目「左り二ッともゑ」" }, read: "2026-12-06", measured: true },
   build(c) {
     futatsuBuild(c, false);
   },
@@ -183,7 +177,7 @@ export const hidariHitotsuTomoe = defineCrest({
 
 export const migiFutatsuTomoe = defineCrest({
   id: "migi-futatsu-tomoe",
-  measured: "None of its own: it is the left two-comma tomoe's circles (head 0.48 and swirl 0.66 of the radius) struck the other way round, which that crest took from between two public pictures. Read against both, turned left to right (Wikimedia Commons, Tomoe Variations second of four, and Japanese Crest Hidarifutatsudomoe 1): along the level line through the centre the white is 0.565 of the diameter across in ours, 0.452 in the first and 0.702 in the second.",
+  measured: "The 1892 crest book has no cell for the right two-comma tomoe. This is its 左り二ッともゑ (frame 11, right page, third row, first column from the right) reflected left to right, with every number as in that crest's note.",
   name: { en: "Right two-comma tomoe", ja: "右二つ巴" },
   reading: "みぎふたつどもえ",
   romaji: "migi futatsudomoe",
@@ -192,9 +186,10 @@ export const migiFutatsuTomoe = defineCrest({
   families: [],
   aliases: ["futatsudomoe", "futatsu tomoe", "two tomoe", "二つ巴"],
   construction: {
-    en: "The left two-comma tomoe turned the other way: the same compass circles, struck in place the other way round, so that the heads lead counter-clockwise and the tails flow clockwise behind them.",
-    ja: "左二つ巴と同じコンパスの円を、左右に返して同じ位置に描いたもので、頭が反時計回りに進み、尾がそのあとを時計回りに流れます。",
+    en: "The left two-comma tomoe reflected left to right: the same circles struck in mirrored places, so that the heads lead counter-clockwise and the tails follow clockwise behind them, their tips at the upper right and the lower left.",
+    ja: "左二つ巴を左右に返したものです。同じ円を左右逆の位置に描くので、頭が反時計回りに進み、尾がそのあとを時計回りに流れます。尾の先は右上と左下です。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, third row, first column from the right: 左り二ッともゑ, reflected left to right", ja: "右頁、三段目、右から一列目「左り二ッともゑ」を左右反転" }, read: "2026-12-06", measured: true },
   build(c) {
     futatsuBuild(c, true);
   },
