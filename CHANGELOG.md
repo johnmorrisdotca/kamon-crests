@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **丸に橘 (`maru-ni-tachibana`).** Redrawn from its own cell in frame 20 of the 1892 crest book as a compass-and-ruler construction, so it now draws itself step by step. It was the plain 橘 set in a ring; it is now the drawing the book gives under 丸にたちばな: a fruit with two shoulders and three segments, a calyx between the shoulders, a folded leaf to each side, a stem in the shape of a cross, and a ring 6 wide, as the cell has it, where it was 16.8. It is no longer marked `redrawing`.
+
 ## [1.1.0] - 2026-12-06
 
 ### Added
