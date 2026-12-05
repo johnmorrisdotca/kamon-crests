@@ -1,6 +1,6 @@
 # The catalogue
 
-915 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. Written by `pnpm data`; do not edit it by hand.
+916 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -655,6 +655,7 @@
 | 906 | `chuwa-ni-mitsu-masu` | 中三つ枡 | Three measuring boxes in a ring | masu | count | ring-thin | measuring-box ×3 | 750 |
 | 493 | `chuwa-ni-hitotsu-kasane-masu` | 中輪に一つ重ね枡 | One nested measuring box in a medium ring | masu | arrangement | ring-medium | measuring-box ×1 | 458 |
 | 322 | `itowa-ni-sangai-masu` | 糸輪に三階枡 | Three-tier measuring box in a thin ring | masu | arrangement | ring-thin | measuring-box ×3 | 890 |
+| 917 | `kasane-masu-ni-ume` | 重ね枡に梅 | Plum blossom in two stacked measuring boxes | masu | combination | none | measuring-box ×2, plum ×1 | 1638 |
 | 497 | `mitsu-masu-owari-tsuta` | 三つ枡大割蔦 | Large split ivy in three measuring boxes | masu | combination | none | measuring-box ×3, ivy ×1 | 1697 |
 | 916 | `mitsu-masu-zakura` | 三つ枡桜 | Cherry blossom in three measuring boxes | masu | combination | none | measuring-box ×3, cherry ×1 | 1542 |
 | 463 | `mitsu-mamezo` | 三つ豆蔵 | Three balancing dolls | mamezo | base | none | mamezo-doll ×3 | 3642 |

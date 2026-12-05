@@ -9,6 +9,7 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **三つ枡桜 (`mitsu-masu-zakura`).** A cherry blossom in three nested square bands: five notched petals parted by white lines, with a white rib down each. Measured from frame 31 of the 1892 crest book.
+- **重ね枡に梅 (`kasane-masu-ni-ume`).** A plum blossom in two square bands, one upright and one turned, woven over and under; the plum's calyx and stalk are left white. Measured from frame 31 of the 1892 crest book.
 
 ## [1.1.0] - 2026-12-06
 

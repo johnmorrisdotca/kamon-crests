@@ -4146,7 +4146,10 @@
       "status": "missing"
     },
     "31-L-2-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kasane-masu-ni-ume"
+      ]
     },
     "31-L-2-3": {
       "status": "drawn",
@@ -6386,8 +6389,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 826,
-      "missing": 386,
+      "drawn": 827,
+      "missing": 385,
       "held": 84
     },
     "frames": {
@@ -6549,8 +6552,8 @@
       },
       "31": {
         "cells": 32,
-        "drawn": 20,
-        "missing": 8,
+        "drawn": 21,
+        "missing": 7,
         "held": 4
       },
       "32": {
@@ -6953,8 +6956,8 @@
       },
       "31L": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 4,
+        "drawn": 12,
+        "missing": 3,
         "held": 1
       },
       "32R": {

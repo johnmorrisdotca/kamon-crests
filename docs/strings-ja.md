@@ -2466,6 +2466,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `itowa-ni-sangai-masu` name | 糸輪に三階枡 (いとわにさんがいます) | Three-tier measuring box in a thin ring |
 | `itowa-ni-sangai-masu` construction | 大きさの違う三つの枡を、大きい順に下から重ねます。上面に斜めの継ぎ目を、左右の側面の間に縦の継ぎ目を引きます。 | Stack three square measuring boxes in decreasing sizes. Rule the sloping seams for their top faces and the upright seam where their two sides meet. |
 | `itowa-ni-sangai-masu` source, place | 左頁、二段目、右から三列目「糸ワニ三がい升」 | left page, second row, third column from the right: 糸ワニ三がい升 |
+| `kasane-masu-ni-ume` name | 重ね枡に梅 (かさねますにうめ) | Plum blossom in two stacked measuring boxes |
+| `kasane-masu-ni-ume` construction | 同じ大きさの正方形の枡の枠を二つ、一つは辺を上下左右に、もう一つは八分の一回して角を上下左右に向けて置きます。角はどちらも同じ二つの円の上にあります。二つの枠は交わるところで上と下を交互に組み、下になる枠は上の枠の手前で細い白をあけて止めます。内側に、丸い花びら五枚の梅を一輪置き、五つにとがったがくと、短く曲がった柄を白く抜きます。 | Two square bands of one size, one upright and one turned an eighth of a turn, their corners on the same two circles, are woven over and under: going round, each lies on top at every other crossing, and the band beneath stops a narrow white short of it. Inside them a plum blossom of five round petals has its five-pointed calyx and a short curved stalk left white. |
+| `kasane-masu-ni-ume` source, place | 左頁、二段目、右から二列目「かさね升ニ梅」 | left page, second row, second column from the right: かさね升ニ梅 |
 | `mitsu-masu-owari-tsuta` name | 三つ枡大割蔦 (みつますおおわりつた) | Large split ivy in three measuring boxes |
 | `mitsu-masu-owari-tsuta` construction | 正方形の枡の枠を三重に置き、角を上下左右に向けます。内側に先が五つに分かれた大割蔦を収め、丸い継ぎ目を葉の中心より少し上に置きます。 | Turn three nested square bands to stand on their corners. A large split ivy leaf with five lobes sits inside, its small round joint just above the leaf's middle. |
 | `mitsu-masu-owari-tsuta` source, place | 左頁、一段目、右から二列目「三ッ升大割つた」 | left page, first row, second column from the right: 三ッ升大割つた |
