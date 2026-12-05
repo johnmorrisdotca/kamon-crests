@@ -2775,7 +2775,10 @@
       ]
     },
     "22-L-4-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "tsuchi"
+      ]
     },
     "23-R-1-1": {
       "status": "drawn",
@@ -6383,8 +6386,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 825,
-      "missing": 387,
+      "drawn": 826,
+      "missing": 386,
       "held": 84
     },
     "frames": {
@@ -6492,8 +6495,8 @@
       },
       "22": {
         "cells": 32,
-        "drawn": 18,
-        "missing": 14,
+        "drawn": 19,
+        "missing": 13,
         "held": 0
       },
       "23": {
@@ -6842,8 +6845,8 @@
       },
       "22L": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 8,
+        "drawn": 9,
+        "missing": 7,
         "held": 0
       },
       "23R": {
