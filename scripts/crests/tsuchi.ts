@@ -4,6 +4,7 @@ import { tsuchiGurumaBuild } from "./drawn/tsuchi-guruma.ts";
 import { defineCrest } from "./util.ts";
 import { itsutsuTsuchiBuild } from "./drawn/itsutsu-tsuchi.ts";
 import { mitsuYokoTsuchiBuild } from "./drawn/mitsu-yoko-tsuchi.ts";
+import { tsuchiBuild } from "./drawn/tsuchi-plain.ts";
 
 export const itowaNiTsuchi = defineCrest({
   id: "itowa-ni-tsuchi",
@@ -75,4 +76,22 @@ export const mitsuYokoTsuchi = defineCrest({
   measured: "The book's crest, in its pixels from the point where the heads meet: the upright head's foot from 62.5 to either side, bowing 7.5 down through that point; its sides through 57.5 out at 62.5 up to its end's corners 37.5 out at 92.5 up; its end bowing to 101 and its face to 77.5; its stub 32 wide, to 130 up. The lower heads meet on the upright 105 below, and the left one runs out through (-102.5, -15) to its end's corner (-125, -52.5), its end through (-122, -85), its face through (-87.5, -62.5); its stub stands out from the end, from (-112.5, -80) and (-108.75, -101.25) out to (-143.75, -88.75) and (-137.5, -108.75). The crest is the same left and right, as printed, but not turned: the upright head's foot runs nearly straight across. The book's two halves differ by about 5.",
   source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "right page, third row, first column from the right: 三ッよこつち", ja: "右頁、三段目、右から一列目「三ッよこつち」" }, read: "2026-11-28", measured: true },
   build: mitsuYokoTsuchiBuild,
+});
+
+export const tsuchi = defineCrest({
+  id: "tsuchi",
+  name: { en: "Mallet", ja: "槌" },
+  reading: "つち",
+  romaji: "tsuchi",
+  frame: "none",
+  motifs: [{ motif: "mallet", count: 1, arrangement: "single" }],
+  families: [],
+  source: { ...SHINSEN_MONCHO, frame: 22, place: { en: "left page, fourth row, fourth column from the right: つち (measured, and drawn with compass and ruler)", ja: "左頁、四段目、右から四列目「つち」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-05", measured: true },
+  measured:
+    "The 1892 crest book's つち (frame 22, left page, row 4, the leftmost cell), printed in outline; here the mallet is solid ink and each printed line inside it is a white line 2 wide. The whole crest, lobed pieces and all, is set inside the layout circle with the lower lobed piece's far ear on it, 0.58 of a unit to the pixel of the full-size scan, where the head is about 296 pixels across. Circles were fitted to the middle of the printed outline and rounded to whole numbers on the page's grid: the left side a circle of radius 71 about (-16, 0), the right side 72 about (16, 0), the top 158 about (6, -89), the bottom 135 about (0, 66), and the edge of the end face 81 about (-97, 0). The rings on the end face are three circles in the print, fitted at radius 12 about (-51, 45), 23 about (-50, 33) and 32 about (-50, 17); the print lets them run into the outline at the upper left, and its smallest is an upright oval. In the print each ring stops where the one before it begins, so that they lie like discs one over the next. Here they are round, of radius 10, 21 and 30 about (-51, 40), (-50, 33) and (-50, 17), each hidden where the ring before it lies over it; their white lines lie about 3 inside the print's, and the smallest is 5 lower and shorter than the print's oval, so that ink is left between each ring and the outline. The grain is drawn by hand in the print: about eighteen lines in three rows of chevrons, with slopes from 0.3 to 0.55 and uneven spacing, the points of the upper and lower rows near 9, 28, 48 and 72 to the right of the centre at about 41 above and below it, and those of the middle row near -11, 18, 43 and 69 on the level of the centre. Here the grain is regular, twelve chevrons of two arms each: every arm is ruled 3 along for 1 up or down, the points of the upper and lower rows are at 0, 25, 50 and 75 on the levels 40 above and below, and those of the middle row at -8, 17, 42 and 67. The print has a lobed piece above the head and one below it, drawn by hand as wavy outlines with a pointed end at each side; the print does not show what they are. Here each is three lobes and two ruled ears: above, circles of radius 13, 27 and 12 about (-33, 66), (6, 61) and (35, 64), with ears to (-52, 73) and (57, 70); below, 13, 25 and 12 about (-33, -70), (5, -64) and (35, -68), with ears to (-46, -80) and (57, -77). These follow the print's lobes to within about 4 units and are the least exact part of the drawing. No other drawing was looked at for this crest.",
+  construction: {
+    en: "The head of a wooden mallet seen from one end. Its outline is four circles: one for each side, and a wide one across the top and across the bottom. A fifth circle parts the round end face on the left from the side on the right, with a white line between them. Three circles toward the top of the end face, each lying over the next larger one, are the rings of the wood. On the side the grain is ruled as white chevrons in three rows: the upper and lower rows open to the left, the middle row opens to the right, and every arm has the same slope. Above and below the head is a piece of three lobes with a ruled ear at each end, a white line clear of the head.",
+    ja: "木の槌の頭を、片方の端から見た形です。輪郭は四つの円で、左右に一つずつ、上と下に大きな円を一つずつ使います。五つ目の円で、左の丸い木口と右の胴を分け、間に白い線を入れます。木口には、上に寄せた三つの円で年輪を表します。小さい円が、次に大きい円の上に重なります。胴には、木目を白い山形の線で三段に引きます。上と下の段は左に開き、中の段は右に開き、線の傾きはすべて同じです。頭の上と下には、丸いふくらみを三つ並べ、両端に直線でとがった耳を付けた飾りを置きます。頭との間には白い線を残します。",
+  },
+  build: tsuchiBuild,
 });
