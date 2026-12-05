@@ -6,6 +6,11 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **麻の葉車 (`asa-no-ha-guruma`).** The hemp-leaf wheel: three thin lines through the centre, a six-pointed star of thin lines, and a kite on the end of every spoke. Measured from frame 35 of the 1892 crest book.
+- **三つ割り梅鉢 (`mitsuwari-umebachi`).** Three split plum bowls: three plum bowls with their middles on the enclosing circle, each cut in half by it. Measured from frame 24 of the 1892 crest book.
+
 ## [1.1.0] - 2026-12-06
 
 ### Added

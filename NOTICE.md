@@ -988,6 +988,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 横見梅 (`yokomi-ume`) was measured from frame 25 of the 1892 crest book (left page, first row, first column from the right).
 中巴菱 (`chu-tomoe-bishi`) was measured from frame 11 of the 1892 crest book (right page, second row, fourth column from the right).
 三つ寄せ松葉 (`mitsuyose-matsuba`) was measured from frame 31 of the 1892 crest book (right page, second row, fourth column from the right).
+麻の葉車 (`asa-no-ha-guruma`) was measured from frame 35 of the 1892 crest book (right page, first row, second column from the right).
+三つ割り梅鉢 (`mitsuwari-umebachi`) was measured from frame 24 of the 1892 crest book (left page, first row, third column from the right).
 
 ## Not copyright: two notes on the crests themselves
 

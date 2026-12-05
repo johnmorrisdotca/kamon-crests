@@ -223,6 +223,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 103 guides, 2 shapes, 121 steps.
 
+## Hemp-leaf wheel · 麻の葉車 (`asa-no-ha-guruma`)
+
+Three thin lines cross at the centre, a sixth of a turn apart. Six more make a six-pointed star about the centre and run on past its points, and two more at each point close a kite on the end of every spoke.
+
+中心で交わる細い線を三本、6分の1回転ずつ回して引きます。さらに六本の線で、中心のまわりに六つの先を持つ星形を作り、その線を先の外まで延ばします。先ごとに線を二本足して、輻の先に凧形を閉じます。
+
+Measured: From the cell: the star's points stand 42 to 55 units from the centre (ours 47), the kites' side corners 69 to 77 (ours 73) and their tips 90 to 96 (ours 92). The print is wider than it is tall; ours is the same six ways. The print's lines are about 2 wide; ours are 3.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, right page, first row, second column from the right: あさの葉くるま (右頁、一段目、右から二列目「あさの葉くるま」); public domain (保護期間満了); read 2026-12-06.
+
+46 guides, 1 shapes, 54 steps.
+
 ## Millet circle · 粟の丸 (`awa-no-maru`)
 
 Curve long stems and leaves around an open circle. Place a nearly level seed head above the smaller upright head. Leave a clear space between the leaf tips on the right.
@@ -370,6 +382,18 @@ Measured: Frame 24: the three flowers stay upright, even at the lower corners. T
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, fourth row, fourth column from the right: 三ッ盛むめ (左頁、四段目、右から四列目「三ッ盛むめ」); public domain (保護期間満了); read 2026-11-26.
 
 66 guides, 3 shapes, 79 steps.
+
+## Three split plum bowls · 三つ割り梅鉢 (`mitsuwari-umebachi`)
+
+Three plum bowls stand with their middles on the enclosing circle, a third of a turn apart, and the circle cuts each in half. Of each bowl three petal discs show, the one that points inward and one to each side of it, with half of its middle disc and of the ring of ten small tiles round it. The three petals that point inward stand together round the centre.
+
+梅鉢を三つ、それぞれの真ん中を外の円の上に置いて、3分の1回転ずつ回して並べます。外の円で、それぞれを半分に切ります。梅鉢ごとに見えるのは、丸い花びら三枚、つまり内側を向く一枚と、その両側に一枚ずつ、それに真ん中の円と、そのまわりの十個の小さなタイルの輪です。真ん中の円と輪は、どちらも半分だけ見えます。内側を向く三つの花びらが、中心のまわりに集まります。
+
+Measured: From the cell, where the enclosing circle is 94: the three inner petals are discs of radius 31.0 to 32.7 (ours 31.5) with their centres 37.6 to 39.8 from the centre (ours 38.5), and the middle of each bowl stands on the enclosing circle. The middle disc is about 11 (ours 11). The tiles reach from about 12 to 23, where they share a line with the petal; ours reach from 13.5 to 21.5, a white line short of it. Their points reach about 26 (ours 26). The ring has ten tiles, as the print's does: a level one on each petal's own line and a pointed one between each two petals, parted by white lines that stand about 15 to 20 degrees to each side of a petal's line in the print (ours 15). A white line between tiles and round the middle disc is 2.5 wide, the width of the print's ruled line; the white between two petals of one bowl comes to 2.2, and between the three inner petals to 3.7. The print's bowls and tiles are uneven; ours is the same three ways.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, first row, third column from the right: 三ッワリむめばち (左頁、一段目、右から三列目「三ッワリむめばち」); public domain (保護期間満了); read 2026-12-06.
+
+27 guides, 3 shapes, 37 steps.
 
 ## Peeping plum bowl · 覗き梅鉢 (`nozoki-umebachi`)
 
