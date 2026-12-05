@@ -575,7 +575,7 @@ test("the Draw the ink and Every place in full switches: on and off as they shou
   await expect(crest).toHaveAttribute("ink-draw", "on");
 });
 
-test("the Zoom in on each part switch: off to begin with, and it sets its attribute on the crest, which is drawn so", async ({ page }) => {
+test("the Zoom in on each part and Dots arrive in a run switches: off to begin with, and each sets its attribute on the crest, which is drawn so", async ({ page }) => {
   await options(page);
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto("/?open=maru-ni-mokko");
@@ -583,6 +583,7 @@ test("the Zoom in on each part switch: off to begin with, and it sets its attrib
   const crest = page.getByTestId("detail-crest");
   const switches = [
     ["zoom", "Zoom in on each part", /@keyframes kc\d+-z\{/],
+    ["stagger", "Dots arrive in a run", /@keyframes kc\d+-c\d+-\d+\{/],
   ];
   for (const [name, words, drawn] of switches) {
     const button = page.getByTestId(name);

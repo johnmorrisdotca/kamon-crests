@@ -3444,6 +3444,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `ink_draw` | ペンで墨入れ | Draw the ink |
 | demo `full_build` | 各位置を一から描く | Every place in full |
 | demo `zoom` | 描いている部分を拡大 | Zoom in on each part |
+| demo `stagger` | 点を順に出す | Dots arrive in a run |
 | demo `player` | 再生の操作 | Player |
 | demo `player_restart` | 最初から描く | Draw from the start |
 | demo `player_back` | 前の手順 | Step back |

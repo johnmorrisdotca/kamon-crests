@@ -7,7 +7,7 @@ import { expect, test } from "@playwright/test";
 import { WORDS } from "../demo/words.js";
 import { settleCard } from "./card-ready.mjs";
 
-const SWITCHES = ["guides", "centres", "widths", "fill", "compass-arm", "widths-key", "ink-draw", "full-build", "zoom", "exits", "invert"];
+const SWITCHES = ["guides", "centres", "widths", "fill", "compass-arm", "widths-key", "ink-draw", "full-build", "zoom", "stagger", "exits", "invert"];
 
 const openCard = async (page, query = "?open=maru-ni-mitsuba-aoi") => {
   await page.goto(`/${query}`, { waitUntil: "domcontentloaded" });

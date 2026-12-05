@@ -131,6 +131,7 @@ const dialog = `<dialog id="detail" class="detail" data-testid="detail" aria-lab
                 <button type="button" class="fam-button" id="ink-draw" data-testid="ink-draw" aria-pressed="true" data-say="ink_draw"></button>
                 <button type="button" class="fam-button" id="full-build" data-testid="full-build" aria-pressed="false" data-say="full_build"></button>
                 <button type="button" class="fam-button" id="zoom" data-testid="zoom" aria-pressed="false" data-say="zoom"></button>
+                <button type="button" class="fam-button" id="stagger" data-testid="stagger" aria-pressed="false" data-say="stagger"></button>
                 <button type="button" class="fam-button" id="exits" data-testid="exits" aria-pressed="true" data-say="exits"></button>
                 <button type="button" class="fam-button" id="invert" data-testid="invert" aria-pressed="false" data-say="invert"></button>
               </div>

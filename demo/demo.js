@@ -526,12 +526,12 @@ const render = () => {
 let timer = null;
 const detail = { id: null, construction: null, view: null, part: null, playing: false, speed: 1, loop: false, exits: true, guides: true };
 // The switches beside Guides: the centre dots, the compass-width numbers, the fill, the compass arm, the widths key, the pen's ink, every place built in full,
-// and the zoom on the part each step builds (the last two are off to begin with). The page starts with the key and the pen's ink on, though the element has them off unless asked. Kept for the session, where the browser lets it.
-const SWITCHES = ["centres", "widths", "fill", "compass-arm", "widths-key", "ink-draw", "full-build", "zoom"];
-const switches = { centres: true, widths: true, fill: true, "compass-arm": true, "widths-key": true, "ink-draw": true, "full-build": false, zoom: false };
+// the zoom on the part each step builds, and the marks arriving in a quickening run (the last three are off to begin with). The page starts with the key and the pen's ink on, though the element has them off unless asked. Kept for the session, where the browser lets it.
+const SWITCHES = ["centres", "widths", "fill", "compass-arm", "widths-key", "ink-draw", "full-build", "zoom", "stagger"];
+const switches = { centres: true, widths: true, fill: true, "compass-arm": true, "widths-key": true, "ink-draw": true, "full-build": false, zoom: false, stagger: false };
 // The switches that are an attribute set to `on` (the key's may be `below`), and none when they are off; and those of them that are off unless asked for.
-const ASKED = ["widths-key", "ink-draw", "full-build", "zoom"];
-const OPT_IN = ["full-build", "zoom"];
+const ASKED = ["widths-key", "ink-draw", "full-build", "zoom", "stagger"];
+const OPT_IN = ["full-build", "zoom", "stagger"];
 const isOn = (name) => (OPT_IN.includes(name) ? switches[name] === true : switches[name] !== false);
 try {
   Object.assign(switches, JSON.parse(sessionStorage.getItem("kamon-switches") ?? "{}"));
@@ -1082,7 +1082,7 @@ const init = () => {
         // Not kept, then.
       }
       setSwitches();
-      // A drawing that is playing, or has played, takes the switch at once; a still one is drawn again. The key, the ink, the places and the zoom change the drawing's size, pace or motion, and the element draws them again itself, from where it was or from the start.
+      // A drawing that is playing, or has played, takes the switch at once; a still one is drawn again. The key, the ink, the places, the zoom and the run change the drawing's size, pace or motion, and the element draws them again itself, from where it was or from the start.
       const element = crestElement();
       if (ASKED.includes(name)) {
         if (name === "full-build") void playDetail();

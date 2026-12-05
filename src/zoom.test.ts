@@ -37,7 +37,7 @@ const viewsOf = (svg: string, seconds: number): { at: number; scale: number; x: 
 };
 
 describe("the zoom, off", () => {
-  it("leaves a drawing byte for byte what it was before there was a zoom", () => {
+  it("leaves a drawing byte for byte what it was before there was a zoom or a quickening run", () => {
     expect(sha(animatedSvg(written, { id: "t" }))).toBe("9c4b1e27ab4b13ec8d9d1f46fad08d836c65e01e8c15075180572a49d9609f11");
     expect(sha(animatedSvg(written, { id: "t", loop: true, exit: "spin", widthsKey: true }))).toBe("dd70d4d684750ebebdbdb99763887b6c063f3ffd17628fa9cdd0d601d0b372a5");
     expect(sha(animatedSvg(written, { id: "t", inkDraw: true, fullBuild: true }))).toBe("c4095dfd8b387eecf071a11b2714fa6ef9953c47fc007b9731e7c5cb1d55602c");

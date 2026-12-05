@@ -317,6 +317,12 @@ export interface AnimateOptions {
    * a reader who asks for less motion sees no zoom. A still step (`stepSvg`) is always whole.
    */
   zoom?: boolean;
+  /**
+   * `true` brings the marks in as a run, off unless it is asked for. Left out, every centre's dot and width number comes up slowly from the first second, all of them together, and is whole when its step begins. With it, a mark is not seen until its own step,
+   * and when one step brings in more than four at once (the centre dots of a run of circles, the points a compass steps round a circle, the outlines of one group traced together) the first few arrive one by one and the rest faster and faster, in the order the construction strikes them.
+   * The stepped points and the outlines arrive inside their own step. The centre dots go on arriving while the first circles of their run are struck, and a dot is never later than its own circle, and the times are the same (`durationOf`, `stepTimes` and `stepAt` do not change). With `inkDraw` the pen already draws the outlines one after another.
+   */
+  stagger?: boolean;
 }
 
 /** An arc: its centre, where it starts, how far it turns (degrees, clockwise) and where along its path it runs (0 to 1). */
@@ -555,6 +561,8 @@ const EXIT_GAP = 0.4;
 export const loopSeconds = (construction: Timing, exit = false): number => durationOf(construction) + (exit ? EXIT_HOLD + EXIT_GO + EXIT_GAP : LOOP_HOLD);
 
 const GUIDE_TRACE = 0.45;
+/** The seconds a centre's dot, or a point stepped off, takes to come in. */
+const MARK_IN = 0.15;
 const GUIDE_GAP = 0.16;
 const GUIDE_ALL = 7;
 /** The seconds the guides take to be rubbed out at the end, after they flash, when none is asked for; and the most that can be asked for. */
@@ -1054,6 +1062,25 @@ const zoomsOf = (construction: Construction, plan: { at: Timed[]; total: number 
   });
 };
 
+/** A step brings its marks in as a quickening run when it has more than STAGGER_OVER of them: the first STAGGER_FEW a STAGGER_PACE apart (seconds), then the rest closer and closer, over STAGGER_REST at most. */
+const STAGGER_OVER = 4;
+const STAGGER_FEW = 3;
+const STAGGER_PACE = 0.22;
+const STAGGER_REST = 1.2;
+
+/**
+ * When each of a step's marks arrives, in seconds after the step starts: the first at once, the next few at an even pace, the rest faster and faster
+ * (each gap shorter than the one before, down to nothing at the last). With `within`, the whole run is played as much faster as it takes to end by then, so the gaps keep their shape.
+ */
+const quickening = (count: number, within?: number): number[] => {
+  const rest = count - STAGGER_FEW;
+  const span = Math.min(STAGGER_REST, (STAGGER_PACE * rest) / 2);
+  const offsets = Array.from({ length: count }, (_, k) => (k < STAGGER_FEW ? k * STAGGER_PACE : (STAGGER_FEW - 1) * STAGGER_PACE + span * (1 - (1 - (k - STAGGER_FEW + 1) / rest) ** 2)));
+  const pace = within === undefined ? 1 : Math.min(1, Math.max(0, within) / offsets[count - 1]);
+
+  return offsets.map((offset) => offset * pace);
+};
+
 /**
  * The crest drawn as it is constructed, as an SVG with its own CSS animation: first the layout (the compass circles
  * and ruler lines, drawn thin, every circle in full), then each shape traced as an outline in order and filled in, a unit
@@ -1108,10 +1135,10 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
   const body: string[] = [];
   const guideBody: string[] = [];
   // A guide is struck at its time, stays, and is rubbed out with the rest.
-  const strike = (name: string, at: number, trace: number): void => {
+  const strike = (name: string, at: number, trace: number, seen = 1): void => {
     rules.push(animate(name));
     keyframes.push(
-      `@keyframes ${prefix}-${name}{0%{opacity:0;stroke-dashoffset:1}${pct(at)}{opacity:1;stroke-dashoffset:1;${ease}}${pct(at + trace)}{opacity:1;stroke-dashoffset:0}${pct(plan.fade + FLASH)}{opacity:1;${ease}}${pct(plan.fade + FLASH + plan.rub)}{opacity:0;stroke-dashoffset:0}100%{opacity:0;stroke-dashoffset:0}}`,
+      `@keyframes ${prefix}-${name}{0%{opacity:0;stroke-dashoffset:1}${pct(at)}{opacity:${seen};stroke-dashoffset:1;${ease}}${pct(at + trace)}{opacity:1;stroke-dashoffset:0}${pct(plan.fade + FLASH)}{opacity:1;${ease}}${pct(plan.fade + FLASH + plan.rub)}{opacity:0;stroke-dashoffset:0}100%{opacity:0;stroke-dashoffset:0}}`,
     );
   };
   const marks: string[] = [];
@@ -1138,7 +1165,7 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
   // When each shape is traced, thickened and filled.
   const traced = new Map<number, Timed>();
   const thickened = new Map<number, Timed>();
-  // When each step's own drawing is done, for the zoom.
+  // When each step's own drawing is done, for the zoom: later than the step's end where its marks arrive in a run.
   const busy = plan.at.map((timed) => timed.t1);
   construction.steps.forEach((step, i) => {
     const times = plan.at[i];
@@ -1150,6 +1177,12 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
         const from = times.t0 + ((times.t1 - times.t0) * cum) / (sum || 1);
         cum += lengths[i][j];
         (step.op === "trace" ? traced : thickened).set(index, plan.ink[i] > 0 ? { t0: from, t1: times.t0 + ((times.t1 - times.t0) * cum) / sum } : times);
+        // Many outlines traced together, without the pen: each takes half the step, and they start in a quickening run over the other half.
+        if (options.stagger === true && step.op === "trace" && plan.ink[i] === 0 && step.shapes.length > STAGGER_OVER) {
+          const half = (times.t1 - times.t0) / 2;
+          const start = times.t0 + quickening(step.shapes.length, half)[j];
+          traced.set(index, { t0: start, t1: start + half });
+        }
         if (step.op === "thicken" && plan.ink[i] > 0 && construction.shapes[index].kind === "fill") inked.add(index);
       });
     }
@@ -1166,10 +1199,24 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
     }
     if (step.op === "centres" || step.op === "mark") {
       const name = `c${i}`;
-      strike(name, times.t0, 0.15);
-      for (const mark of marksOf(construction, construction.steps.slice(0, i + 1)).filter((one) => one.step === step)) {
-        marks.push(`<circle class="${prefix}-${name} ${prefix}-c" cx="${mark.x}" cy="${mark.y}" r=".9"/><text class="${prefix}-${name} ${prefix}-w" x="${mark.tx}" y="${mark.ty}">${mark.width}</text>`);
-      }
+      const own = marksOf(construction, construction.steps.slice(0, i + 1)).filter((one) => one.step === step);
+      // As a run, no mark is seen before it arrives (left as they are, the dots and numbers come up slowly from the first second, all together), and
+      // many marks in one step arrive in a quickening run: the points stepped off inside their step, a centre's dot never later than its own circle (the run
+      // goes on while the first circles are struck, and a dot whose circle comes sooner arrives just before it).
+      const struck = (k: number): number => (step.op === "centres" ? construction.steps.findIndex((one, j) => j > i && one.op === "guide" && one.guide === step.guides[k]) : -1);
+      const run =
+        options.stagger !== true || own.length <= STAGGER_OVER
+          ? null
+          : step.op === "mark" || own.some((_, k) => struck(k) === -1)
+            ? quickening(own.length, times.t1 - times.t0 - MARK_IN)
+            : quickening(own.length).map((offset, k) => Math.max(0, Math.min(offset, plan.at[struck(k)].t0 - times.t0 - 0.02)));
+      if (run === null) strike(name, times.t0, MARK_IN, options.stagger === true ? 0 : 1);
+      else busy[i] = Math.max(busy[i], times.t0 + run[run.length - 1] + MARK_IN);
+      own.forEach((mark, k) => {
+        const one = run === null ? name : `${name}-${k}`;
+        if (run !== null) strike(one, times.t0 + run[k], MARK_IN, 0);
+        marks.push(`<circle class="${prefix}-${one} ${prefix}-c" cx="${mark.x}" cy="${mark.y}" r=".9"/><text class="${prefix}-${one} ${prefix}-w" x="${mark.tx}" y="${mark.ty}">${mark.width}</text>`);
+      });
     }
   });
   let placed = 0;
