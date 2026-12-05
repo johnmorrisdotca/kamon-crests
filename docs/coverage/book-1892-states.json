@@ -6034,7 +6034,10 @@
       ]
     },
     "43-L-4-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "nanatsuwari-futatsu-hikiryo"
+      ]
     },
     "43-L-4-4": {
       "status": "drawn",
@@ -6383,8 +6386,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 825,
-      "missing": 387,
+      "drawn": 826,
+      "missing": 386,
       "held": 84
     },
     "frames": {
@@ -6618,8 +6621,8 @@
       },
       "43": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 6,
+        "drawn": 25,
+        "missing": 5,
         "held": 2
       },
       "44": {
@@ -7094,8 +7097,8 @@
       },
       "43L": {
         "cells": 16,
-        "drawn": 15,
-        "missing": 1,
+        "drawn": 16,
+        "missing": 0,
         "held": 0
       },
       "44R": {
