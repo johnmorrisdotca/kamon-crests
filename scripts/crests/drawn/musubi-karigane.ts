@@ -27,7 +27,7 @@ const LOOP_R = 45;
 const LOOP_LEVEL = -31;
 const LOOP: Circle = { c: [BAND.c[0] - Math.sqrt((BAND.r - LOOP_R) ** 2 - (LOOP_LEVEL - BAND.c[1]) ** 2), LOOP_LEVEL], r: LOOP_R };
 /** Where the loop touches the band's circle. */
-const joins = touch(LOOP, BAND);
+const joins = touch(BAND, LOOP);
 /** The eye of the knot. */
 const KNOT: Circle = { c: [8, -22], r: 9 };
 /** The left wing's upper edge, and the hollow under it. */
