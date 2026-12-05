@@ -1,6 +1,6 @@
 // Plain crests of squares, discs and bars, the second round: each is the space between full-length ruled lines, or discs struck
-// on the crossings of them. The proportions are numbers measured from public pictures of the crests, never traced; the sources
-// are named beside each build and in docs/provenance.md.
+// on the crossings of them. The proportions are numbers, never traced: some crests are measured from their own cell in the
+// 1892 crest book and some from a public picture. Which one is named in each crest's own note and in docs/provenance.md.
 import { RING_GAP } from "../construct/builder.ts";
 import { discsBuild } from "./drawn/families.ts";
 import type { Builder } from "../construct/builder.ts";
