@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- **The upright widths ruler stays inside the picture.** For a crest with four or more compass widths wider than the ruler holds to scale, the top of the bar and its highest numbers ran off the top of the picture. The ticks past the break now stand closer together, the last one at 188 or under, so the bar and the widest width's number are always shown. A crest with three or fewer such widths is unchanged, and no crest's drawing changes.
+
 ## [1.1.0] - 2026-12-06
 
 ### Added
