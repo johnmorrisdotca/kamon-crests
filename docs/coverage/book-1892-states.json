@@ -3051,7 +3051,10 @@
       ]
     },
     "24-L-4-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "wari-umebachi"
+      ]
     },
     "24-L-4-4": {
       "status": "drawn",
@@ -3090,7 +3093,10 @@
       ]
     },
     "25-R-3-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "muko-ume-kuzushi"
+      ]
     },
     "25-R-3-2": {
       "status": "missing"
@@ -6383,8 +6389,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 825,
-      "missing": 387,
+      "drawn": 827,
+      "missing": 385,
       "held": 84
     },
     "frames": {
@@ -6504,14 +6510,14 @@
       },
       "24": {
         "cells": 32,
-        "drawn": 14,
-        "missing": 16,
+        "drawn": 15,
+        "missing": 15,
         "held": 2
       },
       "25": {
         "cells": 32,
-        "drawn": 16,
-        "missing": 15,
+        "drawn": 17,
+        "missing": 14,
         "held": 1
       },
       "26": {
@@ -6866,14 +6872,14 @@
       },
       "24L": {
         "cells": 16,
-        "drawn": 6,
-        "missing": 8,
+        "drawn": 7,
+        "missing": 7,
         "held": 2
       },
       "25R": {
         "cells": 16,
-        "drawn": 4,
-        "missing": 11,
+        "drawn": 5,
+        "missing": 10,
         "held": 1
       },
       "25L": {
