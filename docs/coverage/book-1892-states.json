@@ -4414,7 +4414,10 @@
       "status": "missing"
     },
     "33-R-4-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "itsutsu-ura-kohone"
+      ]
     },
     "33-R-4-4": {
       "status": "drawn",
@@ -6386,8 +6389,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 826,
-      "missing": 386,
+      "drawn": 827,
+      "missing": 385,
       "held": 84
     },
     "frames": {
@@ -6561,8 +6564,8 @@
       },
       "33": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 7,
+        "drawn": 25,
+        "missing": 6,
         "held": 1
       },
       "34": {
@@ -6971,8 +6974,8 @@
       },
       "33R": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 6,
+        "drawn": 11,
+        "missing": 5,
         "held": 0
       },
       "33L": {
