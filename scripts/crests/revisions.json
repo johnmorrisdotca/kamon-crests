@@ -822,6 +822,7 @@
   "tatsutagawa": [{"revision":1,"version":"0.35.0","hash":"17f4873f53e031a8"}],
   "teasobi-uchiwa": [{"revision":1,"version":"0.31.0","hash":"1114b0c5a1c2720d"}],
   "teppo-kaku": [{"revision":1,"version":"0.30.0","hash":"57e6ccc341eca4ef"}],
+  "tessen": [{"revision":1,"version":"next","hash":"6f5cb6413c1a2c29"}],
   "tobi-gan": [{"revision":1,"version":"0.29.0","hash":"9773d8262f06151d"}],
   "tobi-zuru": [{"revision":1,"version":"0.37.0","hash":"756cef9039727494"}],
   "todo-tsuta": [{"revision":1,"version":"0.30.0","hash":"f302c22b89558d1f"}],
