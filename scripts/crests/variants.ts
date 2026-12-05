@@ -3,7 +3,7 @@ import { RING_GAP } from "../construct/builder.ts";
 import { kajiBuild } from "./drawn/kaji.ts";
 import { asanohaBuild } from "./drawn/plain.ts";
 import { kumaiZasaBuild } from "./drawn/sasa.ts";
-import { uprightTakanohaBuild } from "./drawn/takanoha.ts";
+import { bookUprightTakanohaBuild } from "./drawn/takanoha.ts";
 import { myogaBuild } from "./drawn/myoga.ts";
 import { tsutaBuild } from "./drawn/tsuta.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
@@ -121,14 +121,15 @@ export const maruNiHitotsuTakanoha = defineCrest({
   motifs: [{ motif: "hawk-feather", count: 1, arrangement: "single" }],
   families: [],
   aliases: ["single hawk feather in a ring"],
+  measured: "Measured from 丸に一本鷹 in frame 21 of the 1892 crest book (right page, second row, second column from the right), at the frame's full size. The book prints the crest in outline; each of its lines is drawn here as a white line in black feathers, 1.26 wide on the page: the package's hair weight, 1.6, at the size the feather has inside the ring. The unit is a hundredth of the radius of the book's ring, 1.5 pixels of the frame. The feather stands upright, 172 long and 83 wide: half its width is drawn 41.5, with straight sides. Its tip is an arc of radius 46 and its quill end an arc of radius 42.5, each a little flatter than a half circle, so the sides meet them at a small corner as in the book. The quill end's arc is struck twice more inside the feather, 4 and 8 nearer the tip, as two white lines of down that stop a tenth short of the sides. The shaft is two lines 9 apart from end to end; it does not run out past the quill end. A bar of three chevrons crosses the feather above its middle and a bar of four below it, their points on the shaft 8.5 apart: 28, 36.5 and 45 above the middle, and 21.5, 30, 38.5 and 47 below it. Their arms rise 0.6 towards the tip for each unit out. The ring is the package's, much heavier than the thin ring the book draws. In the book the feather nearly touches its ring; here it stands the package's usual white line inside the heavier ring, so it is smaller in the ring than the book's.",
   construction: {
-    en: "One hawk feather standing upright, tip up, inside a ring about a tenth of the diameter thick: the feather of the crossed pair, turned to stand.",
-    ja: "直径の約10分の1の太さの輪の内側に、鷹の羽を一枚、先を上にして立てます。羽は違い鷹の羽の一枚を、立てたものです。",
+    en: "One hawk feather standing upright, tip up, inside a ring about a tenth of the diameter thick. The feather is two ruled sides and two arcs a little flatter than half circles. Its shaft is two white lines from end to end. A bar of three white chevrons crosses it above the middle and a bar of four below, their points on the shaft and their arms rising towards the tip. The quill end's arc is struck twice more inside the feather, as two white arcs of down.",
+    ja: "直径の約10分の1の太さの輪の内側に、鷹の羽を一枚、先を上にして立てます。羽は、定規で引いた二本の辺と、半円より少し平たい二つの弧でできます。羽軸は、端から端まで通る二本の白線で表します。斑は二か所で、真ん中より上に三本、下に四本の白い山形を、頂点を羽軸の上に置き、腕を羽先のほうへ上げて入れます。根元の弧を羽の内側にあと二回描き、その二本の弧を綿毛として白く抜きます。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "right page, second row, second column counted from the right: 丸に一本鷹", ja: "右頁、二段目、右から二列目「丸に一本鷹」" }, read: READ_AT, measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "right page, second row, second column counted from the right: 丸に一本鷹", ja: "右頁、二段目、右から二列目「丸に一本鷹」" }, read: "2026-12-06", measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
-    uprightTakanohaBuild(c, inner - RING_GAP, 1, [0]);
+    bookUprightTakanohaBuild(c, inner - RING_GAP, 1);
   },
 });
 
@@ -141,14 +142,15 @@ export const maruNiNarabiTakanoha = defineCrest({
   motifs: [{ motif: "hawk-feather", count: 2, arrangement: "rows" }],
   families: [],
   aliases: ["two upright hawk feathers in a ring"],
+  measured: "Measured from 丸に二本鷹 in frame 21 of the 1892 crest book (right page, second row, first column from the right), at the frame's full size. The book prints the crest in outline; each of its lines is drawn here as a white line in black feathers, 1.26 wide on the page: the package's hair weight, 1.6, at the size the feathers have inside the ring. The unit is a hundredth of the radius of the book's ring, 1.5 pixels of the frame. The book's two feathers are 65 and 54 wide and lean a little; they are drawn alike and upright, 60 wide, the mean, their shafts 32 either side of the middle, which leaves 4 between them. Each is 133 long from tip to quill end. The tip is a flat arc of radius 41 and the quill end a flatter one of radius 78, with one white line of down 4 inside it that stops a tenth short of the sides. The shaft is two lines 7 apart, and runs 10 past the quill end as a bar. Two bars of three chevrons cross the feather, their points on the shaft 8.5 apart above the feather's middle (2, 10.5 and 19) and 8 apart below it (29.5, 37.5 and 45.5), their arms rising 0.65 towards the tip for each unit out. The ring is the package's, much heavier than the thin ring the book draws, so the pair is smaller in it than the book's: its farthest points, the outer corners of the quill ends, stand the package's usual white line inside the ring.",
   construction: {
-    en: "Two hawk feathers standing upright side by side, tips up, inside a ring about a tenth of the diameter thick, each the feather of the crossed pair, turned to stand.",
-    ja: "直径の約10分の1の太さの輪の内側に、鷹の羽を二枚、先を上にして並べて立てます。羽はどちらも、違い鷹の羽の一枚を立てたものです。",
+    en: "Two hawk feathers standing upright side by side, tips up, a narrow white apart, inside a ring about a tenth of the diameter thick. Each feather is two ruled sides, a flat arc at the tip and a flatter one at the quill end. Its shaft is two white lines, and comes out past the quill end as a short bar. Two bars of three white chevrons cross it, their points on the shaft and their arms rising towards the tip. One white arc of down follows the quill end inside it.",
+    ja: "直径の約10分の1の太さの輪の内側に、鷹の羽を二枚、先を上にして、細い白をあけて並べて立てます。羽は、定規で引いた二本の辺と、羽先の平たい弧、根元のさらに平たい弧でできます。羽軸は二本の白線で表し、根元の外へ短い棒となって出ます。斑は二か所で、それぞれ三本の白い山形を、頂点を羽軸の上に置き、腕を羽先のほうへ上げて入れます。根元の内側に、根元の弧に沿った白い弧を一本、綿毛として抜きます。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "right page, second row, first column counted from the right: 丸に二本鷹", ja: "右頁、二段目、右から一列目「丸に二本鷹」" }, read: READ_AT, measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "right page, second row, first column counted from the right: 丸に二本鷹", ja: "右頁、二段目、右から一列目「丸に二本鷹」" }, read: "2026-12-06", measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
-    uprightTakanohaBuild(c, inner - RING_GAP, 0.85, [-30, 30]);
+    bookUprightTakanohaBuild(c, inner - RING_GAP, 2);
   },
 });
 
