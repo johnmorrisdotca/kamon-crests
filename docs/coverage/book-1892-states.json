@@ -4771,7 +4771,10 @@
       "status": "missing"
     },
     "35-L-4-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-ogi"
+      ]
     },
     "35-L-4-2": {
       "status": "drawn",
@@ -6389,8 +6392,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 827,
-      "missing": 385,
+      "drawn": 828,
+      "missing": 384,
       "held": 84
     },
     "frames": {
@@ -6576,8 +6579,8 @@
       },
       "35": {
         "cells": 32,
-        "drawn": 14,
-        "missing": 16,
+        "drawn": 15,
+        "missing": 15,
         "held": 2
       },
       "36": {
@@ -7004,8 +7007,8 @@
       },
       "35L": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 4,
+        "drawn": 11,
+        "missing": 3,
         "held": 2
       },
       "36R": {

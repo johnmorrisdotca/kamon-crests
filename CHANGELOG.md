@@ -10,6 +10,7 @@ All notable changes to this project are written here. The format follows
 
 - **太閤桐 (`taiko-kiri`).** The Taikō paulownia of the 1892 crest book: three long leaves hanging side by side, each with a panel of veins, and a flower stalk with paired buds on each. Measured from frame 38.
 - **抱き沢瀉 (`daki-omodaka`).** Embracing arrowheads: two arrowhead leaves closing a round about an upright flowering stem. Measured from frame 14 of the 1892 crest book.
+- **三つ扇 (`mitsu-ogi`).** Three folding fans turned about the centre inside a fine ring, their outer sticks meeting on the ring. Measured from frame 35 of the 1892 crest book.
 
 ## [1.0.0] - 2026-12-03
 
