@@ -15,14 +15,14 @@ const size = (path: string): number => {
 };
 
 describe("the built entries", () => {
-  it("keep the main entry under 2.5 KB and 20 bytes a crest, /load under 3.5 KB and 140 bytes a crest, the element (with its exits picked at random, the inverted colours and the guides' rubbing-out time) under 17.5 KB and the controls it loads when wanted under 6 KB, /animate (with a part shown alone, the six phases, the centre marks, the compass arm, the stepped marks, the switches, the widths key, the pen's ink, every place built in full, the flash before the fade, the widths key as a ruler, repeats played twice as fast, the pen keeping to the arm on rings and holed shapes, the six exits a looping crest can take, the ruler standing upright beside the crest and the guides' rubbing-out time) under 46.5 KB, and /names under 0.5 KB and 72 bytes a crest, with no crest in any of the first four", () => {
+  it("keep the main entry under 2.5 KB and 20 bytes a crest, /load under 3.5 KB and 140 bytes a crest, the element (with its exits picked at random, the inverted colours and the guides' rubbing-out time) under 18 KB and the controls it loads when wanted under 6 KB, /animate (with a part shown alone, the six phases, the centre marks, the compass arm, the stepped marks, the switches, the widths key, the pen's ink, every place built in full, the flash before the fade, the widths key as a ruler, repeats played twice as fast, the pen keeping to the arm on rings and holed shapes, the six exits a looping crest can take, the ruler standing upright beside the crest and the guides' rubbing-out time) under 55 KB, and /names under 0.5 KB and 72 bytes a crest, with no crest in any of the first four", () => {
     // The main entry holds every crest's id and no crest: it grows with the crests, and by no more than an id.
     expect(size("dist/index.js")).toBeLessThan(2.5 * KB + 20 * MANIFEST.length);
     // /load is the table of every crest's two loaders: it may grow with the crests, and by no more than a crest's two lines.
     expect(size("dist/load.js")).toBeLessThan(3.5 * KB + 140 * MANIFEST.length);
-    expect(size("dist/element.js")).toBeLessThan(17.5 * KB);
+    expect(size("dist/element.js")).toBeLessThan(18 * KB);
     expect(size("dist/element-controls.js")).toBeLessThan(6 * KB);
-    expect(size("dist/animate.js")).toBeLessThan(46.5 * KB);
+    expect(size("dist/animate.js")).toBeLessThan(55 * KB);
     // /names is the table of every crest's two names: it too grows with the crests, and by no more than a crest's id and names.
     expect(size("dist/names.js")).toBeLessThan(0.5 * KB + 72 * MANIFEST.length);
     for (const file of ["dist/index.js", "dist/load.js", "dist/element.js", "dist/element-controls.js"]) expect(readFileSync(file, "utf8"), file).not.toContain("<path");

@@ -10,6 +10,12 @@ All notable changes to this project are written here. The format follows
 
 - **祇園守 (`gion-mamori`).** Redrawn from frame 31 of the 1892 crest book (left page, third row, third column from the right), with every proportion read from that cell in place of the proportions of a present-day picture: a larger ring, round faces and knobs on the scrolls, three veins to each wing of the leaf, a round hook and a pointed cloud.
 
+## [1.1.0] - 2026-12-06
+
+### Added
+
+- **Step captions, part names and the controls in eight languages.** `stepCaption`, the new `termName(id, lang)` and the `<kamon-crest>` player's buttons now speak Chinese (Simplified and Traditional), German, French, Spanish and Korean as well as English and Japanese; `Lang` is the type of the eight codes. The element reads the page's language (`zh-CN` and `zh-SG` are Simplified, `zh-TW`, `zh-HK` and `zh-MO` Traditional). A crest's own name stays English or Japanese. `docs/strings-captions.md` lists every string beside its English.
+
 ## [1.0.0] - 2026-12-03
 
 This is the first stable version. From here the package follows semantic versioning: a patch fixes without changing any drawing, a minor adds crests, redraws crests (always listed here and in `revisions.json`) and adds options, and a major removes an id or an export or breaks the API. A crest id is never removed. To keep a crest looking exactly as it does, pin an exact version: old versions stay on npm and on the CDN.
@@ -1432,7 +1438,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v0.37.0...v1.0.0
 [0.37.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v0.36.0...v0.37.0
 [0.36.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v0.35.0...v0.36.0
