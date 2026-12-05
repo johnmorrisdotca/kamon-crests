@@ -1939,7 +1939,10 @@
       "status": "missing"
     },
     "17-L-2-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "musubi-karigane"
+      ]
     },
     "17-L-3-1": {
       "status": "drawn",
@@ -6383,8 +6386,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 825,
-      "missing": 387,
+      "drawn": 826,
+      "missing": 386,
       "held": 84
     },
     "frames": {
@@ -6462,8 +6465,8 @@
       },
       "17": {
         "cells": 32,
-        "drawn": 14,
-        "missing": 17,
+        "drawn": 15,
+        "missing": 16,
         "held": 1
       },
       "18": {
@@ -6782,8 +6785,8 @@
       },
       "17L": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 8,
+        "drawn": 9,
+        "missing": 7,
         "held": 0
       },
       "18R": {
