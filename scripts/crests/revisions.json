@@ -776,7 +776,7 @@
   "sanmai-kuma-zasa": [{"revision":1,"version":"0.32.0","hash":"e643946d659d7774"}],
   "sasa-bishi": [{"revision":1,"version":"0.34.0","hash":"c795a2d2ee6e3aad"}],
   "sasa-guruma": [{"revision":1,"version":"0.34.0","hash":"3bc2bd602f9e9aa4"}],
-  "sasa-rindo": [{"revision":1,"version":"0.1.0","hash":"39d1cd673e52ef32"}],
+  "sasa-rindo": [{"revision":1,"version":"0.1.0","hash":"39d1cd673e52ef32"},{"revision":2,"version":"next","hash":"adb062d3b8afdacf"}],
   "sashiawase-iri-yamagata": [{"revision":1,"version":"0.36.0","hash":"6af89de7021bcbbf"}],
   "seimei-uroko": [{"revision":1,"version":"0.32.0","hash":"252a22339036e462"}],
   "sekichiku": [{"revision":1,"version":"0.30.0","hash":"f8cecb9b075b38b5"}],

@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **笹竜胆 (`sasa-rindo`).** Redrawn from frame 13 of the 1892 crest book as a compass-and-ruler construction, so it now draws itself step by step: the leaves' sides are arcs of circles (an outer leaf's under side is ruled), and the flowers' petals are ruled between measured tips and corners. It is exactly symmetric, where the tracing kept one half of the book's free drawing; the leaves are a little fuller and the side flowers sit a little further out. It is no longer marked `redrawing`.
+
 ## [1.0.0] - 2026-12-03
 
 This is the first stable version. From here the package follows semantic versioning: a patch fixes without changing any drawing, a minor adds crests, redraws crests (always listed here and in `revisions.json`) and adds options, and a major removes an id or an export or breaks the API. A crest id is never removed. To keep a crest looking exactly as it does, pin an exact version: old versions stay on npm and on the CDN.
