@@ -5,7 +5,7 @@ import { CX, Path, R, ngonPoints, poly } from "../construct/geo.ts";
 import { asanohaBuild, fanBuild, katabamiBuild, mikazukiBuild, shippoBuild, wheelBuild as genjiWheel, yotsumeBuild } from "./drawn/plain.ts";
 import { gohonOgiBuild, uchiwaBuild } from "./drawn/fans.ts";
 import { mokkoBuild } from "./drawn/leafy.ts";
-import { takanohaBuild } from "./drawn/takanoha.ts";
+import { chigaiTakanohaBuild } from "./drawn/takanoha.ts";
 import { toriiBuild } from "./drawn/torii.ts";
 import { gionMamoriBuild } from "./drawn/gion.ts";
 import { takaraBuild } from "./drawn/takara.ts";
@@ -18,6 +18,7 @@ const rect = (x0: number, y0: number, x1: number, y1: number): Path => poly([[x0
 
 export const chigaiTakanoha = defineCrest({
   id: "chigai-takanoha",
+  measured: "Measured from 違鷹 in frame 21 of the 1892 crest book (right page, fourth row, first column from the right), at the frame's full size. The book prints the crest in outline; each of its lines is drawn here as a white line of the package's hair weight, 1.6 on the page and so 1.75 in the units below, in black feathers, because an outline shows no width for it. The numbers are read from the feather in front, the only one in full view. The unit is a hundredth of half its length, from its tip to the outermost line of its quill end: 1.62 pixels of the frame. The two shafts lie 44 to 45 degrees from level: drawn 45. In the book the crossing stands 5 nearer the tip than the middle on the feather in front and 5 nearer the quill on the one behind: drawn at the middle of both, the tip at 100 and the quill end at -100. The feather is 93 to 95 wide, its sides straight and its ends round: half its width is drawn 46.5, and each end is a half circle of that radius. The quill end is three lines, 8 apart where they cross the shaft: the end's circle is struck at -53.5, -45.5 and -37.5, the outermost the feather's edge and the other two white arcs that stop 10 degrees short of the sides. The shaft is two lines about 5 apart: drawn 2.6 each side of the middle, from 1 inside the quill end to the tip (ruled to 101 and cut off by the feather's edge). It runs 5 past the quill end, to 105, drawn there as a bar 5.2 wide that starts 3 inside the edge. Each bar is three lines 5.7 apart along the shaft; the middle lines meet the shaft 75 and 141 from the tip, at 25 and -41. Their arms stand upright and level on the page, half a right angle to the shaft, and run to the feather's edge (ruled 70 out and cut off by it). The feather behind is cut away one hair line clear of the one in front. On the book's feather behind, the bars stand nearer the tip (about 60 and 105 from it); ours carries the front feather's bars on both. In this crest the shaft ends, 105, are drawn at the layout circle, 96.",
   name: { en: "Crossed hawk feathers", ja: "違い鷹の羽" },
   reading: "ちがいたかのは",
   romaji: "chigai takanoha",
@@ -26,16 +27,18 @@ export const chigaiTakanoha = defineCrest({
   families: [fam("Asano", "浅野", "あさの")],
   aliases: ["hawk feathers", "takanoha", "asano", "crossed feathers"],
   construction: {
-    en: "Two feathers of one size crossed at right angles, each half a right angle from upright, the one whose tip is at the upper right in front. A feather is two ruled sides and two half circles of its own width; a black shaft with a white line each side runs its length and out past the quill end; two bars cross it, each three white chevrons with their points on the shaft; and three fine arcs of down stand outside the quill end.",
-    ja: "同じ大きさの鷹の羽を二枚、直角に交差させ、それぞれ垂直から45度傾け、先が右上を向く羽を手前にします。羽は、定規で引いた二本の辺と、羽と同じ幅の半円二つでできます。両側に白線のついた黒い羽軸が全長を通り、根元の先まで出ます。羽を横切る斑は二か所で、それぞれ羽軸の上に頂点を置いた三本の白い山形です。根元の外側には、細い弧の綿毛を三本添えます。",
+    en: "Two feathers of one size crossed at right angles at their middles, each half a right angle from upright, the one whose tip is at the upper right in front. A feather is two ruled sides and two half circles of its own width. Its shaft is two white lines along its whole length, and comes out past the quill end as a short bar. Two bars cross the feather, each three white chevrons with their points on the shaft, their arms upright and level on the page. The quill end's circle is struck twice more inside the feather, as two white arcs of down.",
+    ja: "同じ大きさの鷹の羽を二枚、真ん中で直角に交差させ、それぞれ垂直から45度傾け、先が右上を向く羽を手前にします。羽は、定規で引いた二本の辺と、羽と同じ幅の半円二つでできます。羽軸は羽の全長に沿った二本の白線で表し、根元の外へ短い棒となって出ます。羽を横切る斑は二か所で、それぞれ羽軸の上に頂点を置いた三本の白い山形です。山形の腕は、紙面の縦と横に合わせます。根元の円を羽の内側にあと二回描き、その二本の弧を綿毛として白く抜きます。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "right page, fourth row, first column from the right: 違鷹", ja: "右頁、四段目、右から一列目「違鷹」" }, read: "2026-12-06", measured: true },
   build(c) {
-    takanohaBuild(c, R);
+    chigaiTakanohaBuild(c, R);
   },
 });
 
 export const maruNiChigaiTakanoha = defineCrest({
   id: "maru-ni-chigai-takanoha",
+  measured: "Measured from 丸にちがひ鷹 in frame 21 of the 1892 crest book (right page, first row, first column from the right), at the frame's full size. The cell draws the same pair as 違鷹 on the same page, in a ring: its front feather is 195 long and 90 wide in grid units of 1.27 pixels, 0.46 as wide as long where the plain cell's is 0.47, with the same two bars of three lines, three lines at the quill end and the shaft running past it. So the feathers are those of 違鷹 (right page, fourth row, first column from the right), every number as in that crest's note, but drawn with the shaft ends at 75.7, the ring's inner edge less the white, so that its white lines are 1.26 on the page. The book's ring is about a tenth of its outer radius thick and the shaft ends nearly touch it. Ours is the package's medium ring, 16.8 of 96, with the package's white of 3.5 inside it, so the feathers are smaller in the ring than the book's. No measure of the ring comes from the book.",
   name: { en: "Crossed hawk feathers in a circle", ja: "丸に違い鷹の羽" },
   reading: "まるにちがいたかのは",
   romaji: "maru ni chigai takanoha",
@@ -43,10 +46,11 @@ export const maruNiChigaiTakanoha = defineCrest({
   motifs: [{ motif: "hawk-feather", count: 2, arrangement: "crossed" }],
   families: [fam("Asano", "浅野", "あさの")],
   aliases: ["asano ring"],
-  construction: { en: "The crossed feathers inside a ring about a tenth of the diameter thick, their tips and the ends of their shafts a narrow white line from it.", ja: "直径の約10分の1の太さの輪の中に違い鷹の羽を収め、羽の先と羽軸の端を、輪から細い白線一本分だけ離します。" },
+  construction: { en: "The crossed feathers inside a ring about a tenth of the diameter thick, the ends of their shafts a narrow white line from it and their tips a little further in.", ja: "直径の約10分の1の太さの輪の中に違い鷹の羽を収め、羽軸の端を輪から細い白線一本分だけ離します。羽の先はそれより少し内側です。" },
+  source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "right page, first row, first column from the right: 丸にちがひ鷹", ja: "右頁、一段目、右から一列目「丸にちがひ鷹」" }, read: "2026-12-06", measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
-    takanohaBuild(c, inner - RING_GAP);
+    chigaiTakanohaBuild(c, inner - RING_GAP);
   },
 });
 
