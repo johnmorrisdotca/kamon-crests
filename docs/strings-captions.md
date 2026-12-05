@@ -12,48 +12,48 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | caption | `under` | Underdrawing:  | 底稿： |
 | caption | `centreOne` | mark the centre for width {width} | 标出宽度{width}的圆心 |
 | caption | `centreMany` | mark the centres for width {width} | 标出宽度{width}的各圆心 |
-| caption | `mark` | keep the compass at width {width} and step it round the circle from the top, clockwise, to mark the six corners | 圆规保持宽度{width}，从最上端起顺时针沿圆前进，在六个角上做记号 |
-| caption | `ruleCentre` | rule the lines through the centre, edge to edge, clockwise | 用直尺画通过圆心的直线，从一端到另一端，顺时针 |
+| caption | `mark` | keep the compass at width {width} and step it round the circle from the top, clockwise, to mark the six corners | 圆规保持宽度{width}不变，从最上端起顺时针沿圆周依次截取，标出六个角点 |
+| caption | `ruleCentre` | rule the lines through the centre, edge to edge, clockwise | 用直尺画经过圆心的直线，从边到边，顺时针 |
 | caption | `ruleParallel` | rule the parallel lines, edge to edge, from the top down | 用直尺画平行直线，从一端到另一端，从上到下 |
 | caption | `circle` | strike a circle with the compass | 用圆规画圆 |
-| caption | `gap` | strike the gap circles, where one piece passes under another (compass at width {width}, its point on {width}) | 画重叠处的间隙圆，一件从另一件下面穿过（圆规为宽度{width}，针尖放在{width}） |
-| caption | `strike` | set the compass to width {width}, put its point on {width}, strike the circle | 把圆规调到宽度{width}，针尖放在{width}，画圆 |
+| caption | `gap` | strike the gap circles, where one piece passes under another (compass at width {width}, its point on {width}) | 画重叠处的间隙圆，一件从另一件下面穿过（圆规宽度{width}，针尖放在标有{width}的点上） |
+| caption | `strike` | set the compass to width {width}, put its point on {width}, strike the circle | 把圆规调到宽度{width}，针尖放在标有{width}的圆心上，画圆 |
 | caption | `trace` | Trace only what is needed: the {name} | 只描需要的部分：{name} |
 | caption | `thicken` | Thicken the outline | 把轮廓加粗 |
 | caption | `fade` | Finished: rub out the underdrawing | 完成：擦去底稿 |
-| caption | `mirror` | Build its mirror on the other side: the same circles and lines, then the ink | 在另一侧做出它的镜像：同样的圆和直线，然后上墨 |
-| caption | `turn` | Build it at each other place, clockwise: the same circles and lines, then the ink | 按顺时针在其余每个位置各做一次：同样的圆和直线，然后上墨 |
-| caption | `fill` | Fill the {name} | 上色：{name} |
+| caption | `mirror` | Build its mirror on the other side: the same circles and lines, then the ink | 在另一侧画出它的镜像：同样的圆和直线，然后上墨 |
+| caption | `turn` | Build it at each other place, clockwise: the same circles and lines, then the ink | 按顺时针方向，在其余每个位置各画一次：同样的圆和直线，然后上墨 |
+| caption | `fill` | Fill the {name} | 填色：{name} |
 | control | `back` | Step back | 上一步 |
 | control | `play` | Play | 播放 |
 | control | `pause` | Pause | 暂停 |
 | control | `forward` | Step forward | 下一步 |
 | control | `step` | Step | 步骤 |
 | part | `none` | No frame | 无框 |
-| part | `ring-thread` | Thread ring | 丝轮 |
-| part | `ring-thin` | Thin ring | 细轮 |
-| part | `ring-medium` | Medium ring | 中粗轮 |
-| part | `ring-thick` | Thick ring | 粗轮 |
+| part | `ring-thread` | Thread ring | 丝线圆框 |
+| part | `ring-thin` | Thin ring | 细圆框 |
+| part | `ring-medium` | Medium ring | 中粗圆框 |
+| part | `ring-thick` | Thick ring | 粗圆框 |
 | part | `hexagon` | Hexagon | 六角框 |
-| part | `iori` | Hut frame | 庵框 |
-| part | `mokko` | Lobed frame | 木瓜框 |
+| part | `iori` | Hut frame | 草庵框 |
+| part | `mokko` | Lobed frame | 木瓜纹框 |
 | part | `paulownia` | Paulownia | 泡桐 |
 | part | `chrysanthemum` | Chrysanthemum | 菊花 |
 | part | `peony` | Peony | 牡丹 |
-| part | `quince-lobes` | Quince lobes | 木瓜裂片 |
+| part | `quince-lobes` | Quince lobes | 木瓜纹裂片 |
 | part | `plum` | Plum blossom | 梅花 |
 | part | `cherry` | Cherry blossom | 樱花 |
 | part | `wisteria` | Wisteria | 紫藤 |
 | part | `wood-sorrel` | Wood sorrel | 酢浆草 |
-| part | `hollyhock` | Hollyhock | 葵（蜀葵） |
+| part | `hollyhock` | Hollyhock | 葵（双叶葵） |
 | part | `gentian` | Gentian | 龙胆 |
 | part | `bellflower` | Bellflower | 桔梗 |
 | part | `sword-leaf` | Water plantain | 泽泻 |
-| part | `oak` | Oak | 槲 |
+| part | `oak` | Oak | 槲树 |
 | part | `bamboo-grass` | Bamboo grass | 细竹 |
 | part | `dianthus` | Pink (dianthus) | 瞿麦 |
 | part | `china-pink` | China pink | 石竹 |
-| part | `tea-fruit` | Tea fruit | 茶果 |
+| part | `tea-fruit` | Tea fruit | 茶籽 |
 | part | `spatterdock` | Spatterdock | 萍蓬草 |
 | part | `tachibana` | Tachibana orange | 橘 |
 | part | `rice` | Rice | 稻 |
@@ -63,38 +63,38 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `ginkgo` | Ginkgo leaf | 银杏叶 |
 | part | `maple` | Maple leaf | 枫叶 |
 | part | `hemp-foliage` | Hemp foliage | 麻叶 |
-| part | `ivy` | Ivy leaf | 常春藤叶 |
+| part | `ivy` | Ivy leaf | 地锦叶 |
 | part | `gardenia` | Gardenia | 栀子 |
 | part | `bracken` | Bracken | 蕨 |
 | part | `pear-section` | Pear cross-section | 梨的切面 |
 | part | `pear-blossom` | Pear blossom | 梨花 |
 | part | `bottle-gourd` | Bottle gourd | 葫芦 |
 | part | `clematis` | Clematis | 铁线莲 |
-| part | `ginger` | Myoga ginger | 茗荷 |
-| part | `walnut` | Walnut | 胡桃 |
+| part | `ginger` | Myoga ginger | 蘘荷 |
+| part | `walnut` | Walnut | 核桃 |
 | part | `cedar` | Cedar | 柳杉 |
-| part | `violet` | Violet | 堇 |
+| part | `violet` | Violet | 堇菜 |
 | part | `lotus` | Lotus | 莲 |
 | part | `pine` | Pine | 松 |
-| part | `karahana` | Arabesque flower | 唐花 |
-| part | `holly` | Holly leaf | 柊 |
+| part | `karahana` | Arabesque flower | 唐花纹 |
+| part | `holly` | Holly leaf | 柊树叶（异叶木犀） |
 | part | `clove` | Clove | 丁香 |
 | part | `chili-pepper` | Chili pepper | 辣椒 |
-| part | `mistletoe` | Mistletoe | 寄生木 |
+| part | `mistletoe` | Mistletoe | 槲寄生 |
 | part | `kerria` | Kerria | 棣棠 |
-| part | `rock-iris` | Rock iris | 杜若 |
+| part | `rock-iris` | Rock iris | 燕子花 |
 | part | `orchid` | Orchid | 兰 |
-| part | `paper-mulberry` | Paper-mulberry leaf | 楮叶 |
+| part | `paper-mulberry` | Paper-mulberry leaf | 构树叶 |
 | part | `tortoise-shell` | Tortoise shell | 龟甲纹 |
-| part | `shell` | Shell | 贝 |
+| part | `shell` | Shell | 贝壳 |
 | part | `butterfly` | Swallowtail butterfly | 凤蝶 |
 | part | `dragonfly` | Dragonfly | 蜻蜓 |
 | part | `rabbit` | Rabbit | 兔 |
 | part | `goose` | Wild goose | 雁 |
-| part | `horn` | Horn | 角 |
+| part | `horn` | Horn | 兽角 |
 | part | `turtle` | Turtle | 龟 |
 | part | `sparrow` | Sparrow | 雀 |
-| part | `plover` | Plover | 千鸟 |
+| part | `plover` | Plover | 鸻（千鸟） |
 | part | `crane` | Crane | 鹤 |
 | part | `tomoe` | Tomoe | 巴纹 |
 | part | `hawk-feather` | Hawk feather | 鹰羽 |
@@ -102,89 +102,89 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `arrow` | Arrow | 箭 |
 | part | `arrow-nock` | Arrow nock | 箭括 |
 | part | `hood` | Hood | 头巾 |
-| part | `fire-bell` | Fire bell | 半钟 |
-| part | `conical-hat` | Conical hat | 笠 |
+| part | `fire-bell` | Fire bell | 火警钟 |
+| part | `conical-hat` | Conical hat | 斗笠 |
 | part | `umbrella` | Umbrella | 伞 |
 | part | `round-fan` | Round fan | 团扇 |
 | part | `kara-uchiwa` | Chinese round fan | 唐团扇 |
 | part | `fan` | Folding fan | 折扇 |
 | part | `wheel` | Cart wheel | 车轮 |
 | part | `ship` | Ship | 船 |
-| part | `coin` | Coin | 钱 |
+| part | `coin` | Coin | 铜钱 |
 | part | `sacred-jewel` | Sacred jewel | 宝珠 |
-| part | `well-frame` | Well frame | 井桁 |
+| part | `well-frame` | Well frame | 井栏（井字形） |
 | part | `key` | Key | 钥匙 |
-| part | `weight` | Scale weight | 秤砣 |
+| part | `weight` | Scale weight | 砝码 |
 | part | `anchor` | Anchor | 锚 |
-| part | `sake-flask` | Sake flask | 瓶子 |
-| part | `skein-frame` | Skein-winding frame | 绞纱架 |
+| part | `sake-flask` | Sake flask | 酒瓶 |
+| part | `skein-frame` | Skein-winding frame | 绕线架 |
 | part | `spinning-top` | Spinning top | 陀螺 |
-| part | `brazier-trivet` | Brazier trivet | 五德 |
-| part | `noshi` | Folded gift strip | 熨斗 |
-| part | `mallet` | Mallet | 槌 |
-| part | `pot-stand` | Pot stand | 釜垫 |
-| part | `folded-letter` | Folded letter | 结文 |
-| part | `cotton-bundle` | Knotted cotton bundle | 结绵 |
+| part | `brazier-trivet` | Brazier trivet | 炉架 |
+| part | `noshi` | Folded gift strip | 折纸礼条（熨斗） |
+| part | `mallet` | Mallet | 木槌 |
+| part | `pot-stand` | Pot stand | 锅垫 |
+| part | `folded-letter` | Folded letter | 打结书信 |
+| part | `cotton-bundle` | Knotted cotton bundle | 扎结棉束 |
 | part | `bow` | Bow | 弓 |
-| part | `bag` | Bag | 袋 |
-| part | `mamezo-doll` | Balancing doll | 豆藏人形 |
-| part | `spool-toy` | String-spun spool | 轮鼓 |
+| part | `bag` | Bag | 布袋 |
+| part | `mamezo-doll` | Balancing doll | 平衡人偶 |
+| part | `spool-toy` | String-spun spool | 空竹 |
 | part | `paper-lantern` | Paper lantern | 灯笼 |
 | part | `weaving-beam` | Weaving beam | 卷经轴 |
 | part | `horse-bit` | Horse bit | 马衔 |
-| part | `promoted-shogi-pawn` | Promoted shogi pawn | 步兵成金 |
+| part | `promoted-shogi-pawn` | Promoted shogi pawn | と金（升变的步兵） |
 | part | `shogi-piece` | Shogi piece | 将棋棋子 |
 | part | `fan-paper` | Fan paper | 扇面 |
-| part | `ball-holder` | Ball holder | 鞠夹 |
+| part | `ball-holder` | Ball holder | 夹球架 |
 | part | `paddle` | Paddle | 桨 |
 | part | `shuttlecock` | Shuttlecock | 毽子 |
 | part | `thread-spool` | Thread spool | 线轴 |
 | part | `sail` | Sail | 帆 |
-| part | `measuring-box` | Measuring box | 升 |
-| part | `sickle` | Sickle | 镰 |
+| part | `measuring-box` | Measuring box | 方升 |
+| part | `sickle` | Sickle | 镰刀 |
 | part | `koto-plectrum` | Koto plectrum | 琴爪 |
-| part | `shamisen-bridge` | Shamisen bridge | 三味线驹 |
-| part | `hand-drum` | Hand drum | 鼓 |
+| part | `shamisen-bridge` | Shamisen bridge | 三味线琴马 |
+| part | `hand-drum` | Hand drum | 细腰鼓 |
 | part | `koto-bridge` | Koto bridge | 琴柱 |
-| part | `sandbar` | Sandbar tray | 洲滨盘 |
-| part | `gion-amulet` | Gion amulet | 祇园守 |
+| part | `sandbar` | Sandbar tray | 沙洲形盘 |
+| part | `gion-amulet` | Gion amulet | 祇园护身符 |
 | part | `torii` | Torii gate | 鸟居 |
 | part | `hermitage` | Hermitage | 草庵 |
 | part | `framed-plaque` | Framed plaque | 匾额 |
 | part | `dharma-wheel` | Dharma wheel | 轮宝 |
 | part | `nail-puller` | Nail-puller | 起钉器 |
-| part | `knot` | Knot | 结 |
+| part | `knot` | Knot | 绳结 |
 | part | `axe` | Battle axe | 钺 |
-| part | `helmet-horn` | Helmet horns | 锹形 |
+| part | `helmet-horn` | Helmet horns | 锹形盔饰 |
 | part | `mountain-path` | Mountain path | 山道 |
-| part | `lightning` | Lightning | 闪电 |
+| part | `lightning` | Lightning | 雷纹 |
 | part | `stream` | Flowing water | 流水 |
-| part | `wave` | Wave | 波 |
+| part | `wave` | Wave | 波浪 |
 | part | `cloud` | Cloud | 云 |
 | part | `bar` | Bar | 一字 |
-| part | `line` | Pulled lines | 引两 |
+| part | `line` | Pulled lines | 横条 |
 | part | `linked-rings` | Linked rings | 套环 |
-| part | `seven-treasures` | Seven treasures | 七宝 |
+| part | `seven-treasures` | Seven treasures | 七宝纹 |
 | part | `snake-eye` | Snake's eye | 蛇目 |
 | part | `plain-ring` | Plain ring | 圆环 |
 | part | `black-disc` | Black disc | 黑圆 |
-| part | `cut-corner-square` | Cut-corner square | 切角方 |
-| part | `paving-square` | Paving square | 石叠 |
+| part | `cut-corner-square` | Cut-corner square | 切角方形 |
+| part | `paving-square` | Paving square | 铺石方砖 |
 | part | `square-frame` | Square | 方形 |
-| part | `knot-eye` | Knot-eye | 目结 |
+| part | `knot-eye` | Knot-eye | 绞缬方目 |
 | part | `curled-band` | Curled band | 卷环 |
 | part | `manji` | Manji | 卍 |
 | part | `cross` | Cross | 十字 |
-| part | `ju-no-ji` | Character ten | 十的字 |
-| part | `go-no-ji` | Character five | 五的字 |
-| part | `sho-no-ji` | Character small | 小的字 |
-| part | `san-no-ji` | Character three | 三的字 |
-| part | `hon-no-ji` | Character origin | 本的字 |
-| part | `yama-no-ji` | Character mountain | 山的字 |
+| part | `ju-no-ji` | Character ten | “十”字形 |
+| part | `go-no-ji` | Character five | “五”字形 |
+| part | `sho-no-ji` | Character small | “小”字形 |
+| part | `san-no-ji` | Character three | “三”字形 |
+| part | `hon-no-ji` | Character origin | “本”字形 |
+| part | `yama-no-ji` | Character mountain | “山”字形 |
 | part | `star` | Star | 星 |
 | part | `diamond` | Diamond | 菱形 |
 | part | `scale` | Scale | 鳞 |
-| part | `hexagram` | Hexagram | 笼目 |
+| part | `hexagram` | Hexagram | 六芒星（笼目） |
 | part | `flower-lozenge` | Flower lozenge | 花菱 |
 | part | `hemp-leaf` | Hemp leaf | 麻叶纹 |
 | part | `four-eyes` | Four eyes | 四目 |
@@ -215,48 +215,48 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | caption | `under` | Underdrawing:  | 底稿： |
 | caption | `centreOne` | mark the centre for width {width} | 標出寬度{width}的圓心 |
 | caption | `centreMany` | mark the centres for width {width} | 標出寬度{width}的各圓心 |
-| caption | `mark` | keep the compass at width {width} and step it round the circle from the top, clockwise, to mark the six corners | 圓規保持寬度{width}，從最上端起順時針沿圓前進，在六個角上做記號 |
-| caption | `ruleCentre` | rule the lines through the centre, edge to edge, clockwise | 用直尺畫通過圓心的直線，從一端到另一端，順時針 |
+| caption | `mark` | keep the compass at width {width} and step it round the circle from the top, clockwise, to mark the six corners | 圓規保持寬度{width}不變，從最上端起順時針沿圓周依次截取，標出六個角點 |
+| caption | `ruleCentre` | rule the lines through the centre, edge to edge, clockwise | 用直尺畫經過圓心的直線，從邊到邊，順時針 |
 | caption | `ruleParallel` | rule the parallel lines, edge to edge, from the top down | 用直尺畫平行直線，從一端到另一端，從上到下 |
 | caption | `circle` | strike a circle with the compass | 用圓規畫圓 |
-| caption | `gap` | strike the gap circles, where one piece passes under another (compass at width {width}, its point on {width}) | 畫重疊處的間隙圓，一件從另一件下面穿過（圓規為寬度{width}，針尖放在{width}） |
-| caption | `strike` | set the compass to width {width}, put its point on {width}, strike the circle | 把圓規調到寬度{width}，針尖放在{width}，畫圓 |
+| caption | `gap` | strike the gap circles, where one piece passes under another (compass at width {width}, its point on {width}) | 畫重疊處的間隙圓，一件從另一件下面穿過（圓規寬度{width}，針尖放在標有{width}的點上） |
+| caption | `strike` | set the compass to width {width}, put its point on {width}, strike the circle | 把圓規調到寬度{width}，針尖放在標有{width}的圓心上，畫圓 |
 | caption | `trace` | Trace only what is needed: the {name} | 只描需要的部分：{name} |
 | caption | `thicken` | Thicken the outline | 把輪廓加粗 |
 | caption | `fade` | Finished: rub out the underdrawing | 完成：擦去底稿 |
-| caption | `mirror` | Build its mirror on the other side: the same circles and lines, then the ink | 在另一側做出它的鏡像：同樣的圓和直線，然後上墨 |
-| caption | `turn` | Build it at each other place, clockwise: the same circles and lines, then the ink | 按順時針在其餘每個位置各做一次：同樣的圓和直線，然後上墨 |
-| caption | `fill` | Fill the {name} | 上色：{name} |
+| caption | `mirror` | Build its mirror on the other side: the same circles and lines, then the ink | 在另一側畫出它的鏡像：同樣的圓和直線，然後上墨 |
+| caption | `turn` | Build it at each other place, clockwise: the same circles and lines, then the ink | 依順時針方向，在其餘每個位置各畫一次：同樣的圓和直線，然後上墨 |
+| caption | `fill` | Fill the {name} | 填色：{name} |
 | control | `back` | Step back | 上一步 |
 | control | `play` | Play | 播放 |
 | control | `pause` | Pause | 暫停 |
 | control | `forward` | Step forward | 下一步 |
 | control | `step` | Step | 步驟 |
 | part | `none` | No frame | 無框 |
-| part | `ring-thread` | Thread ring | 絲輪 |
-| part | `ring-thin` | Thin ring | 細輪 |
-| part | `ring-medium` | Medium ring | 中粗輪 |
-| part | `ring-thick` | Thick ring | 粗輪 |
+| part | `ring-thread` | Thread ring | 絲線圓框 |
+| part | `ring-thin` | Thin ring | 細圓框 |
+| part | `ring-medium` | Medium ring | 中粗圓框 |
+| part | `ring-thick` | Thick ring | 粗圓框 |
 | part | `hexagon` | Hexagon | 六角框 |
-| part | `iori` | Hut frame | 庵框 |
-| part | `mokko` | Lobed frame | 木瓜框 |
+| part | `iori` | Hut frame | 草庵框 |
+| part | `mokko` | Lobed frame | 木瓜紋框 |
 | part | `paulownia` | Paulownia | 泡桐 |
 | part | `chrysanthemum` | Chrysanthemum | 菊花 |
 | part | `peony` | Peony | 牡丹 |
-| part | `quince-lobes` | Quince lobes | 木瓜裂片 |
+| part | `quince-lobes` | Quince lobes | 木瓜紋裂片 |
 | part | `plum` | Plum blossom | 梅花 |
 | part | `cherry` | Cherry blossom | 櫻花 |
 | part | `wisteria` | Wisteria | 紫藤 |
 | part | `wood-sorrel` | Wood sorrel | 酢漿草 |
-| part | `hollyhock` | Hollyhock | 葵（蜀葵） |
+| part | `hollyhock` | Hollyhock | 葵（雙葉葵） |
 | part | `gentian` | Gentian | 龍膽 |
 | part | `bellflower` | Bellflower | 桔梗 |
 | part | `sword-leaf` | Water plantain | 澤瀉 |
-| part | `oak` | Oak | 槲 |
+| part | `oak` | Oak | 槲樹 |
 | part | `bamboo-grass` | Bamboo grass | 細竹 |
 | part | `dianthus` | Pink (dianthus) | 瞿麥 |
 | part | `china-pink` | China pink | 石竹 |
-| part | `tea-fruit` | Tea fruit | 茶果 |
+| part | `tea-fruit` | Tea fruit | 茶籽 |
 | part | `spatterdock` | Spatterdock | 萍蓬草 |
 | part | `tachibana` | Tachibana orange | 橘 |
 | part | `rice` | Rice | 稻 |
@@ -266,38 +266,38 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `ginkgo` | Ginkgo leaf | 銀杏葉 |
 | part | `maple` | Maple leaf | 楓葉 |
 | part | `hemp-foliage` | Hemp foliage | 麻葉 |
-| part | `ivy` | Ivy leaf | 常春藤葉 |
+| part | `ivy` | Ivy leaf | 地錦葉 |
 | part | `gardenia` | Gardenia | 梔子 |
 | part | `bracken` | Bracken | 蕨 |
 | part | `pear-section` | Pear cross-section | 梨的切面 |
 | part | `pear-blossom` | Pear blossom | 梨花 |
 | part | `bottle-gourd` | Bottle gourd | 葫蘆 |
 | part | `clematis` | Clematis | 鐵線蓮 |
-| part | `ginger` | Myoga ginger | 茗荷 |
+| part | `ginger` | Myoga ginger | 蘘荷 |
 | part | `walnut` | Walnut | 胡桃 |
 | part | `cedar` | Cedar | 柳杉 |
-| part | `violet` | Violet | 堇 |
+| part | `violet` | Violet | 堇菜 |
 | part | `lotus` | Lotus | 蓮 |
 | part | `pine` | Pine | 松 |
-| part | `karahana` | Arabesque flower | 唐花 |
-| part | `holly` | Holly leaf | 柊 |
+| part | `karahana` | Arabesque flower | 唐花紋 |
+| part | `holly` | Holly leaf | 柊樹葉（異葉木犀） |
 | part | `clove` | Clove | 丁香 |
 | part | `chili-pepper` | Chili pepper | 辣椒 |
-| part | `mistletoe` | Mistletoe | 寄生木 |
+| part | `mistletoe` | Mistletoe | 槲寄生 |
 | part | `kerria` | Kerria | 棣棠 |
-| part | `rock-iris` | Rock iris | 杜若 |
+| part | `rock-iris` | Rock iris | 燕子花 |
 | part | `orchid` | Orchid | 蘭 |
-| part | `paper-mulberry` | Paper-mulberry leaf | 楮葉 |
+| part | `paper-mulberry` | Paper-mulberry leaf | 構樹葉 |
 | part | `tortoise-shell` | Tortoise shell | 龜甲紋 |
-| part | `shell` | Shell | 貝 |
+| part | `shell` | Shell | 貝殼 |
 | part | `butterfly` | Swallowtail butterfly | 鳳蝶 |
 | part | `dragonfly` | Dragonfly | 蜻蜓 |
 | part | `rabbit` | Rabbit | 兔 |
 | part | `goose` | Wild goose | 雁 |
-| part | `horn` | Horn | 角 |
+| part | `horn` | Horn | 獸角 |
 | part | `turtle` | Turtle | 龜 |
 | part | `sparrow` | Sparrow | 雀 |
-| part | `plover` | Plover | 千鳥 |
+| part | `plover` | Plover | 鴴（千鳥） |
 | part | `crane` | Crane | 鶴 |
 | part | `tomoe` | Tomoe | 巴紋 |
 | part | `hawk-feather` | Hawk feather | 鷹羽 |
@@ -305,89 +305,89 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `arrow` | Arrow | 箭 |
 | part | `arrow-nock` | Arrow nock | 箭括 |
 | part | `hood` | Hood | 頭巾 |
-| part | `fire-bell` | Fire bell | 半鐘 |
-| part | `conical-hat` | Conical hat | 笠 |
+| part | `fire-bell` | Fire bell | 火警鐘 |
+| part | `conical-hat` | Conical hat | 斗笠 |
 | part | `umbrella` | Umbrella | 傘 |
 | part | `round-fan` | Round fan | 團扇 |
 | part | `kara-uchiwa` | Chinese round fan | 唐團扇 |
 | part | `fan` | Folding fan | 摺扇 |
 | part | `wheel` | Cart wheel | 車輪 |
 | part | `ship` | Ship | 船 |
-| part | `coin` | Coin | 錢 |
+| part | `coin` | Coin | 銅錢 |
 | part | `sacred-jewel` | Sacred jewel | 寶珠 |
-| part | `well-frame` | Well frame | 井桁 |
+| part | `well-frame` | Well frame | 井欄（井字形） |
 | part | `key` | Key | 鑰匙 |
-| part | `weight` | Scale weight | 秤砣 |
+| part | `weight` | Scale weight | 砝碼 |
 | part | `anchor` | Anchor | 錨 |
-| part | `sake-flask` | Sake flask | 瓶子 |
-| part | `skein-frame` | Skein-winding frame | 絞紗架 |
+| part | `sake-flask` | Sake flask | 酒瓶 |
+| part | `skein-frame` | Skein-winding frame | 繞線架 |
 | part | `spinning-top` | Spinning top | 陀螺 |
-| part | `brazier-trivet` | Brazier trivet | 五德 |
-| part | `noshi` | Folded gift strip | 熨斗 |
-| part | `mallet` | Mallet | 槌 |
-| part | `pot-stand` | Pot stand | 釜墊 |
-| part | `folded-letter` | Folded letter | 結文 |
-| part | `cotton-bundle` | Knotted cotton bundle | 結綿 |
+| part | `brazier-trivet` | Brazier trivet | 爐架 |
+| part | `noshi` | Folded gift strip | 摺紙禮條（熨斗） |
+| part | `mallet` | Mallet | 木槌 |
+| part | `pot-stand` | Pot stand | 鍋墊 |
+| part | `folded-letter` | Folded letter | 打結書信 |
+| part | `cotton-bundle` | Knotted cotton bundle | 紮結棉束 |
 | part | `bow` | Bow | 弓 |
-| part | `bag` | Bag | 袋 |
-| part | `mamezo-doll` | Balancing doll | 豆藏人形 |
-| part | `spool-toy` | String-spun spool | 輪鼓 |
+| part | `bag` | Bag | 布袋 |
+| part | `mamezo-doll` | Balancing doll | 平衡人偶 |
+| part | `spool-toy` | String-spun spool | 扯鈴 |
 | part | `paper-lantern` | Paper lantern | 燈籠 |
 | part | `weaving-beam` | Weaving beam | 捲經軸 |
 | part | `horse-bit` | Horse bit | 馬銜 |
-| part | `promoted-shogi-pawn` | Promoted shogi pawn | 步兵成金 |
+| part | `promoted-shogi-pawn` | Promoted shogi pawn | と金（升變的步兵） |
 | part | `shogi-piece` | Shogi piece | 將棋棋子 |
 | part | `fan-paper` | Fan paper | 扇面 |
-| part | `ball-holder` | Ball holder | 鞠夾 |
+| part | `ball-holder` | Ball holder | 夾球架 |
 | part | `paddle` | Paddle | 槳 |
 | part | `shuttlecock` | Shuttlecock | 毽子 |
 | part | `thread-spool` | Thread spool | 線軸 |
 | part | `sail` | Sail | 帆 |
-| part | `measuring-box` | Measuring box | 升 |
-| part | `sickle` | Sickle | 鐮 |
+| part | `measuring-box` | Measuring box | 方升 |
+| part | `sickle` | Sickle | 鐮刀 |
 | part | `koto-plectrum` | Koto plectrum | 琴爪 |
-| part | `shamisen-bridge` | Shamisen bridge | 三味線駒 |
-| part | `hand-drum` | Hand drum | 鼓 |
+| part | `shamisen-bridge` | Shamisen bridge | 三味線琴馬 |
+| part | `hand-drum` | Hand drum | 細腰鼓 |
 | part | `koto-bridge` | Koto bridge | 琴柱 |
-| part | `sandbar` | Sandbar tray | 洲濱盤 |
-| part | `gion-amulet` | Gion amulet | 祇園守 |
+| part | `sandbar` | Sandbar tray | 沙洲形盤 |
+| part | `gion-amulet` | Gion amulet | 祇園御守 |
 | part | `torii` | Torii gate | 鳥居 |
 | part | `hermitage` | Hermitage | 草庵 |
 | part | `framed-plaque` | Framed plaque | 匾額 |
 | part | `dharma-wheel` | Dharma wheel | 輪寶 |
 | part | `nail-puller` | Nail-puller | 起釘器 |
-| part | `knot` | Knot | 結 |
+| part | `knot` | Knot | 繩結 |
 | part | `axe` | Battle axe | 鉞 |
-| part | `helmet-horn` | Helmet horns | 鍬形 |
+| part | `helmet-horn` | Helmet horns | 鍬形盔飾 |
 | part | `mountain-path` | Mountain path | 山道 |
-| part | `lightning` | Lightning | 閃電 |
+| part | `lightning` | Lightning | 雷紋 |
 | part | `stream` | Flowing water | 流水 |
-| part | `wave` | Wave | 波 |
+| part | `wave` | Wave | 波浪 |
 | part | `cloud` | Cloud | 雲 |
 | part | `bar` | Bar | 一字 |
-| part | `line` | Pulled lines | 引兩 |
+| part | `line` | Pulled lines | 橫條 |
 | part | `linked-rings` | Linked rings | 套環 |
-| part | `seven-treasures` | Seven treasures | 七寶 |
+| part | `seven-treasures` | Seven treasures | 七寶紋 |
 | part | `snake-eye` | Snake's eye | 蛇目 |
 | part | `plain-ring` | Plain ring | 圓環 |
 | part | `black-disc` | Black disc | 黑圓 |
-| part | `cut-corner-square` | Cut-corner square | 切角方 |
-| part | `paving-square` | Paving square | 石疊 |
+| part | `cut-corner-square` | Cut-corner square | 切角方形 |
+| part | `paving-square` | Paving square | 鋪石方磚 |
 | part | `square-frame` | Square | 方形 |
-| part | `knot-eye` | Knot-eye | 目結 |
+| part | `knot-eye` | Knot-eye | 絞纈方目 |
 | part | `curled-band` | Curled band | 捲環 |
 | part | `manji` | Manji | 卍 |
 | part | `cross` | Cross | 十字 |
-| part | `ju-no-ji` | Character ten | 十的字 |
-| part | `go-no-ji` | Character five | 五的字 |
-| part | `sho-no-ji` | Character small | 小的字 |
-| part | `san-no-ji` | Character three | 三的字 |
-| part | `hon-no-ji` | Character origin | 本的字 |
-| part | `yama-no-ji` | Character mountain | 山的字 |
+| part | `ju-no-ji` | Character ten | 「十」字形 |
+| part | `go-no-ji` | Character five | 「五」字形 |
+| part | `sho-no-ji` | Character small | 「小」字形 |
+| part | `san-no-ji` | Character three | 「三」字形 |
+| part | `hon-no-ji` | Character origin | 「本」字形 |
+| part | `yama-no-ji` | Character mountain | 「山」字形 |
 | part | `star` | Star | 星 |
 | part | `diamond` | Diamond | 菱形 |
 | part | `scale` | Scale | 鱗 |
-| part | `hexagram` | Hexagram | 籠目 |
+| part | `hexagram` | Hexagram | 六芒星（籠目） |
 | part | `flower-lozenge` | Flower lozenge | 花菱 |
 | part | `hemp-leaf` | Hemp leaf | 麻葉紋 |
 | part | `four-eyes` | Four eyes | 四目 |
@@ -418,18 +418,18 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | caption | `under` | Underdrawing:  | Vorzeichnung:  |
 | caption | `centreOne` | mark the centre for width {width} | die Mitte für Breite {width} markieren |
 | caption | `centreMany` | mark the centres for width {width} | die Mitten für Breite {width} markieren |
-| caption | `mark` | keep the compass at width {width} and step it round the circle from the top, clockwise, to mark the six corners | den Zirkel auf Breite {width} lassen und ihn von oben im Uhrzeigersinn um den Kreis führen, um die sechs Ecken zu markieren |
+| caption | `mark` | keep the compass at width {width} and step it round the circle from the top, clockwise, to mark the six corners | den Zirkel auf Breite {width} lassen und ihn von oben im Uhrzeigersinn auf dem Kreis abtragen, um die sechs Ecken zu markieren |
 | caption | `ruleCentre` | rule the lines through the centre, edge to edge, clockwise | mit dem Lineal die Geraden durch die Mitte ziehen, von Rand zu Rand, im Uhrzeigersinn |
 | caption | `ruleParallel` | rule the parallel lines, edge to edge, from the top down | mit dem Lineal die parallelen Geraden ziehen, von Rand zu Rand, von oben nach unten |
 | caption | `circle` | strike a circle with the compass | mit dem Zirkel einen Kreis schlagen |
-| caption | `gap` | strike the gap circles, where one piece passes under another (compass at width {width}, its point on {width}) | die Zwischenkreise schlagen, wo ein Teil unter einem anderen hindurchgeht (Zirkel auf Breite {width}, seine Spitze auf {width}) |
+| caption | `gap` | strike the gap circles, where one piece passes under another (compass at width {width}, its point on {width}) | die Lückenkreise schlagen, wo ein Teil unter einem anderen hindurchgeht (Zirkel auf Breite {width}, seine Spitze auf {width}) |
 | caption | `strike` | set the compass to width {width}, put its point on {width}, strike the circle | den Zirkel auf Breite {width} stellen, die Spitze auf {width} setzen, den Kreis schlagen |
 | caption | `trace` | Trace only what is needed: the {name} | Nur das Nötige nachziehen: {name} |
 | caption | `thicken` | Thicken the outline | Die Kontur verdicken |
 | caption | `fade` | Finished: rub out the underdrawing | Fertig: die Vorzeichnung ausradieren |
-| caption | `mirror` | Build its mirror on the other side: the same circles and lines, then the ink | Auf der anderen Seite das Spiegelbild bauen: dieselben Kreise und Geraden, dann die Tusche |
-| caption | `turn` | Build it at each other place, clockwise: the same circles and lines, then the ink | An jeder weiteren Stelle im Uhrzeigersinn bauen: dieselben Kreise und Geraden, dann die Tusche |
-| caption | `fill` | Fill the {name} | Ausfüllen: {name} |
+| caption | `mirror` | Build its mirror on the other side: the same circles and lines, then the ink | Auf der anderen Seite das Spiegelbild konstruieren: dieselben Kreise und Geraden, dann mit Tusche nachziehen |
+| caption | `turn` | Build it at each other place, clockwise: the same circles and lines, then the ink | Es an jeder weiteren Stelle im Uhrzeigersinn konstruieren: dieselben Kreise und Geraden, dann mit Tusche nachziehen |
+| caption | `fill` | Fill the {name} | Ausmalen: {name} |
 | control | `back` | Step back | Schritt zurück |
 | control | `play` | Play | Wiedergabe |
 | control | `pause` | Pause | Pause |
@@ -453,8 +453,8 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `wood-sorrel` | Wood sorrel | Sauerklee |
 | part | `hollyhock` | Hollyhock | Stockrose (Aoi) |
 | part | `gentian` | Gentian | Enzian |
-| part | `bellflower` | Bellflower | Glockenblume |
-| part | `sword-leaf` | Water plantain | Froschlöffel |
+| part | `bellflower` | Bellflower | Ballonblume (Kikyō) |
+| part | `sword-leaf` | Water plantain | Pfeilkraut |
 | part | `oak` | Oak | Eiche |
 | part | `bamboo-grass` | Bamboo grass | Bambusgras |
 | part | `dianthus` | Pink (dianthus) | Nelke |
@@ -465,14 +465,14 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `rice` | Rice | Reis |
 | part | `millet` | Millet | Hirse |
 | part | `makuwa-melon` | Makuwa melon | Makuwa-Melone |
-| part | `nanten` | Nandina | Nandine |
+| part | `nanten` | Nandina | Himmelsbambus (Nanten) |
 | part | `ginkgo` | Ginkgo leaf | Ginkgoblatt |
 | part | `maple` | Maple leaf | Ahornblatt |
-| part | `hemp-foliage` | Hemp foliage | Hanfblattwerk |
+| part | `hemp-foliage` | Hemp foliage | Hanfblatt |
 | part | `ivy` | Ivy leaf | Efeublatt |
 | part | `gardenia` | Gardenia | Gardenie |
 | part | `bracken` | Bracken | Adlerfarn |
-| part | `pear-section` | Pear cross-section | Birnenschnitt |
+| part | `pear-section` | Pear cross-section | Birnen-Querschnitt |
 | part | `pear-blossom` | Pear blossom | Birnblüte |
 | part | `bottle-gourd` | Bottle gourd | Flaschenkürbis |
 | part | `clematis` | Clematis | Waldrebe |
@@ -483,7 +483,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `lotus` | Lotus | Lotos |
 | part | `pine` | Pine | Kiefer |
 | part | `karahana` | Arabesque flower | Arabeskenblüte |
-| part | `holly` | Holly leaf | Stechpalmen-Osmanthus |
+| part | `holly` | Holly leaf | Osmanthusblatt (Hiiragi) |
 | part | `clove` | Clove | Gewürznelke |
 | part | `chili-pepper` | Chili pepper | Chilischote |
 | part | `mistletoe` | Mistletoe | Mistel |
@@ -512,7 +512,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `conical-hat` | Conical hat | Kegelhut |
 | part | `umbrella` | Umbrella | Schirm |
 | part | `round-fan` | Round fan | Runder Fächer |
-| part | `kara-uchiwa` | Chinese round fan | Chinesischer Rundfächer |
+| part | `kara-uchiwa` | Chinese round fan | Chinesischer runder Fächer |
 | part | `fan` | Folding fan | Faltfächer |
 | part | `wheel` | Cart wheel | Wagenrad |
 | part | `ship` | Ship | Schiff |
@@ -525,7 +525,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `sake-flask` | Sake flask | Sakegefäß |
 | part | `skein-frame` | Skein-winding frame | Strähnenhaspel |
 | part | `spinning-top` | Spinning top | Kreisel |
-| part | `brazier-trivet` | Brazier trivet | Feuertopf-Gestell |
+| part | `brazier-trivet` | Brazier trivet | Kesselständer |
 | part | `noshi` | Folded gift strip | Noshi |
 | part | `mallet` | Mallet | Schlägel |
 | part | `pot-stand` | Pot stand | Topfuntersetzer |
@@ -533,11 +533,11 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `cotton-bundle` | Knotted cotton bundle | Baumwollbündel |
 | part | `bow` | Bow | Bogen |
 | part | `bag` | Bag | Beutel |
-| part | `mamezo-doll` | Balancing doll | Stehaufpuppe |
-| part | `spool-toy` | String-spun spool | Fadenspule |
+| part | `mamezo-doll` | Balancing doll | Balancierpuppe |
+| part | `spool-toy` | String-spun spool | Diabolo |
 | part | `paper-lantern` | Paper lantern | Papierlaterne |
 | part | `weaving-beam` | Weaving beam | Kettbaum |
-| part | `horse-bit` | Horse bit | Gebiss |
+| part | `horse-bit` | Horse bit | Pferdegebiss |
 | part | `promoted-shogi-pawn` | Promoted shogi pawn | Beförderter Bauer |
 | part | `shogi-piece` | Shogi piece | Shogi-Stein |
 | part | `fan-paper` | Fan paper | Fächerblatt |
@@ -546,17 +546,17 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `shuttlecock` | Shuttlecock | Federball |
 | part | `thread-spool` | Thread spool | Garnspule |
 | part | `sail` | Sail | Segel |
-| part | `measuring-box` | Measuring box | Messbecher |
+| part | `measuring-box` | Measuring box | Messkasten |
 | part | `sickle` | Sickle | Sichel |
 | part | `koto-plectrum` | Koto plectrum | Koto-Plektrum |
 | part | `shamisen-bridge` | Shamisen bridge | Shamisen-Steg |
-| part | `hand-drum` | Hand drum | Handtrommel |
+| part | `hand-drum` | Hand drum | Sanduhrtrommel (Tsuzumi) |
 | part | `koto-bridge` | Koto bridge | Koto-Steg |
 | part | `sandbar` | Sandbar tray | Sandbankschale |
 | part | `gion-amulet` | Gion amulet | Gion-Amulett |
 | part | `torii` | Torii gate | Torii |
 | part | `hermitage` | Hermitage | Einsiedelei |
-| part | `framed-plaque` | Framed plaque | Ziertafel |
+| part | `framed-plaque` | Framed plaque | Gerahmte Tafel |
 | part | `dharma-wheel` | Dharma wheel | Dharmarad |
 | part | `nail-puller` | Nail-puller | Nagelzieher |
 | part | `knot` | Knot | Knoten |
@@ -574,11 +574,11 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `snake-eye` | Snake's eye | Schlangenauge |
 | part | `plain-ring` | Plain ring | Schlichter Ring |
 | part | `black-disc` | Black disc | Schwarze Scheibe |
-| part | `cut-corner-square` | Cut-corner square | Quadrat mit Schnittkanten |
+| part | `cut-corner-square` | Cut-corner square | Quadrat mit abgeschnittenen Ecken |
 | part | `paving-square` | Paving square | Pflasterquadrat |
 | part | `square-frame` | Square | Quadrat |
 | part | `knot-eye` | Knot-eye | Knotenauge |
-| part | `curled-band` | Curled band | Geringeltes Band |
+| part | `curled-band` | Curled band | Eingerolltes Band |
 | part | `manji` | Manji | Manji |
 | part | `cross` | Cross | Kreuz |
 | part | `ju-no-ji` | Character ten | Schriftzeichen Zehn |
@@ -592,7 +592,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `scale` | Scale | Schuppe |
 | part | `hexagram` | Hexagram | Hexagramm |
 | part | `flower-lozenge` | Flower lozenge | Blütenraute |
-| part | `hemp-leaf` | Hemp leaf | Hanfblatt |
+| part | `hemp-leaf` | Hemp leaf | Hanfblattmuster (Asa-no-ha) |
 | part | `four-eyes` | Four eyes | Vier Augen |
 | part | `crescent` | Crescent moon | Mondsichel |
 | part | `mountain` | Mountain peak | Bergspitze |
@@ -608,7 +608,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `hanging` | Hanging | Hängend |
 | part | `ring` | In a ring | Im Ring |
 | part | `stacked` | Stacked | Gestapelt |
-| part | `facing` | Facing | Gegenüber |
+| part | `facing` | Facing | Einander zugewandt |
 | part | `left` | Left | Links |
 | part | `right` | Right | Rechts |
 | part | `frame` | frame | Rahmen |
@@ -617,34 +617,34 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 
 | Kind | Key | English | French |
 | --- | --- | --- | --- |
-| caption | `place` | Place {n} of {total}, clockwise:  | Place {n} sur {total}, dans le sens des aiguilles d'une montre :  |
-| caption | `under` | Underdrawing:  | Tracé préparatoire :  |
+| caption | `place` | Place {n} of {total}, clockwise:  | Position {n} sur {total}, dans le sens horaire :  |
+| caption | `under` | Underdrawing:  | Tracé de construction :  |
 | caption | `centreOne` | mark the centre for width {width} | marquer le centre pour la largeur {width} |
 | caption | `centreMany` | mark the centres for width {width} | marquer les centres pour la largeur {width} |
-| caption | `mark` | keep the compass at width {width} and step it round the circle from the top, clockwise, to mark the six corners | garder le compas à la largeur {width} et le mener sur le cercle depuis le haut, dans le sens des aiguilles d'une montre, pour marquer les six coins |
-| caption | `ruleCentre` | rule the lines through the centre, edge to edge, clockwise | à la règle, tirer les droites par le centre, d'un bord à l'autre, dans le sens des aiguilles d'une montre |
+| caption | `mark` | keep the compass at width {width} and step it round the circle from the top, clockwise, to mark the six corners | garder le compas à la largeur {width} et le reporter sur le cercle, à partir du haut, dans le sens horaire, pour marquer les six sommets |
+| caption | `ruleCentre` | rule the lines through the centre, edge to edge, clockwise | à la règle, tirer les droites passant par le centre, d'un bord à l'autre, dans le sens horaire |
 | caption | `ruleParallel` | rule the parallel lines, edge to edge, from the top down | à la règle, tirer les droites parallèles, d'un bord à l'autre, de haut en bas |
 | caption | `circle` | strike a circle with the compass | tracer un cercle au compas |
-| caption | `gap` | strike the gap circles, where one piece passes under another (compass at width {width}, its point on {width}) | tracer les cercles de l'intervalle, là où une pièce passe sous une autre (compas à la largeur {width}, sa pointe sur {width}) |
-| caption | `strike` | set the compass to width {width}, put its point on {width}, strike the circle | régler le compas à la largeur {width}, poser sa pointe sur {width}, tracer le cercle |
-| caption | `trace` | Trace only what is needed: the {name} | Ne tracer au propre que le nécessaire : {name} |
+| caption | `gap` | strike the gap circles, where one piece passes under another (compass at width {width}, its point on {width}) | tracer les cercles de coupure, là où une pièce passe sous une autre (compas à la largeur {width}, sa pointe sur {width}) |
+| caption | `strike` | set the compass to width {width}, put its point on {width}, strike the circle | régler le compas à la largeur {width}, poser la pointe sur {width}, tracer le cercle |
+| caption | `trace` | Trace only what is needed: the {name} | Repasser à l'encre seulement ce qui est nécessaire : {name} |
 | caption | `thicken` | Thicken the outline | Épaissir le contour |
-| caption | `fade` | Finished: rub out the underdrawing | Terminé : effacer le tracé préparatoire |
-| caption | `mirror` | Build its mirror on the other side: the same circles and lines, then the ink | Construire son miroir de l'autre côté : les mêmes cercles et droites, puis l'encre |
-| caption | `turn` | Build it at each other place, clockwise: the same circles and lines, then the ink | Le construire à chaque autre place, dans le sens des aiguilles d'une montre : les mêmes cercles et droites, puis l'encre |
-| caption | `fill` | Fill the {name} | Remplir : {name} |
+| caption | `fade` | Finished: rub out the underdrawing | Terminé : effacer le tracé de construction |
+| caption | `mirror` | Build its mirror on the other side: the same circles and lines, then the ink | Construire son symétrique de l'autre côté : mêmes cercles et mêmes droites, puis l'encrage |
+| caption | `turn` | Build it at each other place, clockwise: the same circles and lines, then the ink | Le construire à chacune des autres positions, dans le sens horaire : mêmes cercles et mêmes droites, puis l'encrage |
+| caption | `fill` | Fill the {name} | Remplir : {name} |
 | control | `back` | Step back | Étape précédente |
 | control | `play` | Play | Lecture |
 | control | `pause` | Pause | Pause |
 | control | `forward` | Step forward | Étape suivante |
 | control | `step` | Step | Étape |
 | part | `none` | No frame | Sans cadre |
-| part | `ring-thread` | Thread ring | Anneau fil |
+| part | `ring-thread` | Thread ring | Anneau filiforme |
 | part | `ring-thin` | Thin ring | Anneau fin |
 | part | `ring-medium` | Medium ring | Anneau moyen |
 | part | `ring-thick` | Thick ring | Anneau épais |
 | part | `hexagon` | Hexagon | Hexagone |
-| part | `iori` | Hut frame | Cadre en hutte |
+| part | `iori` | Hut frame | Cadre en forme de hutte |
 | part | `mokko` | Lobed frame | Cadre lobé |
 | part | `paulownia` | Paulownia | Paulownia |
 | part | `chrysanthemum` | Chrysanthemum | Chrysanthème |
@@ -656,8 +656,8 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `wood-sorrel` | Wood sorrel | Oxalide |
 | part | `hollyhock` | Hollyhock | Rose trémière (aoi) |
 | part | `gentian` | Gentian | Gentiane |
-| part | `bellflower` | Bellflower | Campanule |
-| part | `sword-leaf` | Water plantain | Plantain d'eau |
+| part | `bellflower` | Bellflower | Campanule ballon (kikyō) |
+| part | `sword-leaf` | Water plantain | Sagittaire (omodaka) |
 | part | `oak` | Oak | Chêne |
 | part | `bamboo-grass` | Bamboo grass | Bambou nain |
 | part | `dianthus` | Pink (dianthus) | Œillet |
@@ -675,7 +675,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `ivy` | Ivy leaf | Feuille de lierre |
 | part | `gardenia` | Gardenia | Gardénia |
 | part | `bracken` | Bracken | Fougère aigle |
-| part | `pear-section` | Pear cross-section | Coupe de poire |
+| part | `pear-section` | Pear cross-section | Section de poire |
 | part | `pear-blossom` | Pear blossom | Fleur de poirier |
 | part | `bottle-gourd` | Bottle gourd | Calebasse |
 | part | `clematis` | Clematis | Clématite |
@@ -685,18 +685,18 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `violet` | Violet | Violette |
 | part | `lotus` | Lotus | Lotus |
 | part | `pine` | Pine | Pin |
-| part | `karahana` | Arabesque flower | Fleur arabesque |
-| part | `holly` | Holly leaf | Osmanthus à feuilles de houx |
+| part | `karahana` | Arabesque flower | Fleur d'arabesque (karahana) |
+| part | `holly` | Holly leaf | Feuille d'osmanthe (hiiragi) |
 | part | `clove` | Clove | Clou de girofle |
 | part | `chili-pepper` | Chili pepper | Piment |
 | part | `mistletoe` | Mistletoe | Gui |
 | part | `kerria` | Kerria | Corête du Japon |
-| part | `rock-iris` | Rock iris | Iris du Japon |
+| part | `rock-iris` | Rock iris | Iris lisse (kakitsubata) |
 | part | `orchid` | Orchid | Orchidée |
 | part | `paper-mulberry` | Paper-mulberry leaf | Feuille de mûrier à papier |
 | part | `tortoise-shell` | Tortoise shell | Écaille de tortue |
 | part | `shell` | Shell | Coquillage |
-| part | `butterfly` | Swallowtail butterfly | Porte-queue |
+| part | `butterfly` | Swallowtail butterfly | Papillon porte-queue |
 | part | `dragonfly` | Dragonfly | Libellule |
 | part | `rabbit` | Rabbit | Lapin |
 | part | `goose` | Wild goose | Oie sauvage |
@@ -719,7 +719,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `fan` | Folding fan | Éventail pliant |
 | part | `wheel` | Cart wheel | Roue de char |
 | part | `ship` | Ship | Navire |
-| part | `coin` | Coin | Pièce |
+| part | `coin` | Coin | Pièce de monnaie |
 | part | `sacred-jewel` | Sacred jewel | Joyau sacré |
 | part | `well-frame` | Well frame | Cadre de puits |
 | part | `key` | Key | Clé |
@@ -733,10 +733,10 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `mallet` | Mallet | Maillet |
 | part | `pot-stand` | Pot stand | Dessous de marmite |
 | part | `folded-letter` | Folded letter | Lettre pliée |
-| part | `cotton-bundle` | Knotted cotton bundle | Ballot de coton |
+| part | `cotton-bundle` | Knotted cotton bundle | Coton noué |
 | part | `bow` | Bow | Arc |
 | part | `bag` | Bag | Sac |
-| part | `mamezo-doll` | Balancing doll | Poupée équilibre |
+| part | `mamezo-doll` | Balancing doll | Poupée d'équilibre |
 | part | `spool-toy` | String-spun spool | Diabolo à ficelle |
 | part | `paper-lantern` | Paper lantern | Lanterne en papier |
 | part | `weaving-beam` | Weaving beam | Ensouple |
@@ -744,7 +744,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `promoted-shogi-pawn` | Promoted shogi pawn | Pion promu |
 | part | `shogi-piece` | Shogi piece | Pièce de shogi |
 | part | `fan-paper` | Fan paper | Feuille d'éventail |
-| part | `ball-holder` | Ball holder | Porte-ballon |
+| part | `ball-holder` | Ball holder | Porte-balle |
 | part | `paddle` | Paddle | Pagaie |
 | part | `shuttlecock` | Shuttlecock | Volant |
 | part | `thread-spool` | Thread spool | Bobine de fil |
@@ -753,9 +753,9 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `sickle` | Sickle | Faucille |
 | part | `koto-plectrum` | Koto plectrum | Onglet de koto |
 | part | `shamisen-bridge` | Shamisen bridge | Chevalet de shamisen |
-| part | `hand-drum` | Hand drum | Tambour à main |
+| part | `hand-drum` | Hand drum | Tambour en sablier (tsuzumi) |
 | part | `koto-bridge` | Koto bridge | Chevalet de koto |
-| part | `sandbar` | Sandbar tray | Plateau en banc de sable |
+| part | `sandbar` | Sandbar tray | Plateau suhama (banc de sable) |
 | part | `gion-amulet` | Gion amulet | Amulette de Gion |
 | part | `torii` | Torii gate | Torii |
 | part | `hermitage` | Hermitage | Ermitage |
@@ -767,7 +767,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `helmet-horn` | Helmet horns | Cornes de casque |
 | part | `mountain-path` | Mountain path | Sentier de montagne |
 | part | `lightning` | Lightning | Éclair |
-| part | `stream` | Flowing water | Eau courante |
+| part | `stream` | Flowing water | Eau vive |
 | part | `wave` | Wave | Vague |
 | part | `cloud` | Cloud | Nuage |
 | part | `bar` | Bar | Barre |
@@ -784,12 +784,12 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `curled-band` | Curled band | Bande enroulée |
 | part | `manji` | Manji | Manji |
 | part | `cross` | Cross | Croix |
-| part | `ju-no-ji` | Character ten | Caractère dix |
-| part | `go-no-ji` | Character five | Caractère cinq |
-| part | `sho-no-ji` | Character small | Caractère petit |
-| part | `san-no-ji` | Character three | Caractère trois |
-| part | `hon-no-ji` | Character origin | Caractère origine |
-| part | `yama-no-ji` | Character mountain | Caractère montagne |
+| part | `ju-no-ji` | Character ten | Caractère « dix » |
+| part | `go-no-ji` | Character five | Caractère « cinq » |
+| part | `sho-no-ji` | Character small | Caractère « petit » |
+| part | `san-no-ji` | Character three | Caractère « trois » |
+| part | `hon-no-ji` | Character origin | Caractère « origine » |
+| part | `yama-no-ji` | Character mountain | Caractère « montagne » |
 | part | `star` | Star | Étoile |
 | part | `diamond` | Diamond | Losange |
 | part | `scale` | Scale | Écaille |
@@ -805,12 +805,12 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `radial` | Turned about the centre | Tourné autour du centre |
 | part | `triangle` | In a triangle | En triangle |
 | part | `rows` | In rows | En rangées |
-| part | `quartered` | Quartered | En quatre |
+| part | `quartered` | Quartered | Divisé en quatre |
 | part | `crossed` | Crossed | Croisé |
 | part | `upright` | Upright | Dressé |
 | part | `hanging` | Hanging | Pendant |
 | part | `ring` | In a ring | En anneau |
-| part | `stacked` | Stacked | Empilé |
+| part | `stacked` | Stacked | Superposé |
 | part | `facing` | Facing | Face à face |
 | part | `left` | Left | Gauche |
 | part | `right` | Right | Droite |
@@ -820,31 +820,31 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 
 | Kind | Key | English | Spanish |
 | --- | --- | --- | --- |
-| caption | `place` | Place {n} of {total}, clockwise:  | Lugar {n} de {total}, en el sentido de las agujas del reloj:  |
+| caption | `place` | Place {n} of {total}, clockwise:  | Posición {n} de {total}, en sentido horario:  |
 | caption | `under` | Underdrawing:  | Dibujo preparatorio:  |
 | caption | `centreOne` | mark the centre for width {width} | marcar el centro para la anchura {width} |
 | caption | `centreMany` | mark the centres for width {width} | marcar los centros para la anchura {width} |
-| caption | `mark` | keep the compass at width {width} and step it round the circle from the top, clockwise, to mark the six corners | dejar el compás en la anchura {width} y llevarlo por el círculo desde arriba, en el sentido de las agujas del reloj, para marcar las seis esquinas |
-| caption | `ruleCentre` | rule the lines through the centre, edge to edge, clockwise | con la regla, trazar las rectas por el centro, de borde a borde, en el sentido de las agujas del reloj |
+| caption | `mark` | keep the compass at width {width} and step it round the circle from the top, clockwise, to mark the six corners | dejar el compás en la anchura {width} y llevarlo por el círculo desde arriba, en sentido horario, para marcar las seis esquinas |
+| caption | `ruleCentre` | rule the lines through the centre, edge to edge, clockwise | con la regla, trazar las rectas por el centro, de borde a borde, en sentido horario |
 | caption | `ruleParallel` | rule the parallel lines, edge to edge, from the top down | con la regla, trazar las rectas paralelas, de borde a borde, de arriba abajo |
 | caption | `circle` | strike a circle with the compass | trazar un círculo con el compás |
 | caption | `gap` | strike the gap circles, where one piece passes under another (compass at width {width}, its point on {width}) | trazar los círculos del hueco, donde una pieza pasa bajo otra (compás en la anchura {width}, su punta en {width}) |
 | caption | `strike` | set the compass to width {width}, put its point on {width}, strike the circle | poner el compás en la anchura {width}, apoyar su punta en {width}, trazar el círculo |
-| caption | `trace` | Trace only what is needed: the {name} | Calcar solo lo necesario: {name} |
+| caption | `trace` | Trace only what is needed: the {name} | Repasar solo lo necesario: {name} |
 | caption | `thicken` | Thicken the outline | Engrosar el contorno |
 | caption | `fade` | Finished: rub out the underdrawing | Terminado: borrar el dibujo preparatorio |
-| caption | `mirror` | Build its mirror on the other side: the same circles and lines, then the ink | Construir su reflejo al otro lado: los mismos círculos y rectas, y luego la tinta |
-| caption | `turn` | Build it at each other place, clockwise: the same circles and lines, then the ink | Construirlo en cada otro lugar, en el sentido de las agujas del reloj: los mismos círculos y rectas, y luego la tinta |
+| caption | `mirror` | Build its mirror on the other side: the same circles and lines, then the ink | Construir su simétrico en el otro lado: los mismos círculos y rectas, y luego pasarlo a tinta |
+| caption | `turn` | Build it at each other place, clockwise: the same circles and lines, then the ink | Construirlo en cada uno de los demás lugares, en sentido horario: los mismos círculos y rectas, y luego pasarlo a tinta |
 | caption | `fill` | Fill the {name} | Rellenar: {name} |
-| control | `back` | Step back | Paso atrás |
+| control | `back` | Step back | Paso anterior |
 | control | `play` | Play | Reproducir |
 | control | `pause` | Pause | Pausa |
-| control | `forward` | Step forward | Paso adelante |
+| control | `forward` | Step forward | Paso siguiente |
 | control | `step` | Step | Paso |
 | part | `none` | No frame | Sin marco |
 | part | `ring-thread` | Thread ring | Anillo de hilo |
 | part | `ring-thin` | Thin ring | Anillo fino |
-| part | `ring-medium` | Medium ring | Anillo medio |
+| part | `ring-medium` | Medium ring | Anillo mediano |
 | part | `ring-thick` | Thick ring | Anillo grueso |
 | part | `hexagon` | Hexagon | Hexágono |
 | part | `iori` | Hut frame | Marco de cabaña |
@@ -859,8 +859,8 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `wood-sorrel` | Wood sorrel | Acederilla |
 | part | `hollyhock` | Hollyhock | Malva real (aoi) |
 | part | `gentian` | Gentian | Genciana |
-| part | `bellflower` | Bellflower | Campanilla |
-| part | `sword-leaf` | Water plantain | Llantén de agua |
+| part | `bellflower` | Bellflower | Campanilla china |
+| part | `sword-leaf` | Water plantain | Sagitaria (omodaka) |
 | part | `oak` | Oak | Roble |
 | part | `bamboo-grass` | Bamboo grass | Bambú enano |
 | part | `dianthus` | Pink (dianthus) | Clavelina |
@@ -874,7 +874,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `nanten` | Nandina | Nandina |
 | part | `ginkgo` | Ginkgo leaf | Hoja de ginkgo |
 | part | `maple` | Maple leaf | Hoja de arce |
-| part | `hemp-foliage` | Hemp foliage | Follaje de cáñamo |
+| part | `hemp-foliage` | Hemp foliage | Hoja de cáñamo |
 | part | `ivy` | Ivy leaf | Hoja de hiedra |
 | part | `gardenia` | Gardenia | Gardenia |
 | part | `bracken` | Bracken | Helecho |
@@ -889,8 +889,8 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `lotus` | Lotus | Loto |
 | part | `pine` | Pine | Pino |
 | part | `karahana` | Arabesque flower | Flor arabesca |
-| part | `holly` | Holly leaf | Osmanto acebo |
-| part | `clove` | Clove | Clavo |
+| part | `holly` | Holly leaf | Hoja de osmanto (hiiragi) |
+| part | `clove` | Clove | Clavo de olor |
 | part | `chili-pepper` | Chili pepper | Chile |
 | part | `mistletoe` | Mistletoe | Muérdago |
 | part | `kerria` | Kerria | Kerria |
@@ -899,7 +899,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `paper-mulberry` | Paper-mulberry leaf | Hoja de morera de papel |
 | part | `tortoise-shell` | Tortoise shell | Caparazón de tortuga |
 | part | `shell` | Shell | Concha |
-| part | `butterfly` | Swallowtail butterfly | Cola de golondrina |
+| part | `butterfly` | Swallowtail butterfly | Mariposa cola de golondrina |
 | part | `dragonfly` | Dragonfly | Libélula |
 | part | `rabbit` | Rabbit | Conejo |
 | part | `goose` | Wild goose | Ganso salvaje |
@@ -930,11 +930,11 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `anchor` | Anchor | Ancla |
 | part | `sake-flask` | Sake flask | Frasco de sake |
 | part | `skein-frame` | Skein-winding frame | Devanadera |
-| part | `spinning-top` | Spinning top | Peonza |
+| part | `spinning-top` | Spinning top | Trompo |
 | part | `brazier-trivet` | Brazier trivet | Trípode de brasero |
 | part | `noshi` | Folded gift strip | Noshi |
 | part | `mallet` | Mallet | Mazo |
-| part | `pot-stand` | Pot stand | Base de olla |
+| part | `pot-stand` | Pot stand | Soporte para olla |
 | part | `folded-letter` | Folded letter | Carta plegada |
 | part | `cotton-bundle` | Knotted cotton bundle | Haz de algodón |
 | part | `bow` | Bow | Arco |
@@ -944,19 +944,19 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `paper-lantern` | Paper lantern | Farol de papel |
 | part | `weaving-beam` | Weaving beam | Enjulio |
 | part | `horse-bit` | Horse bit | Bocado |
-| part | `promoted-shogi-pawn` | Promoted shogi pawn | Peón promocionado |
+| part | `promoted-shogi-pawn` | Promoted shogi pawn | Peón promovido |
 | part | `shogi-piece` | Shogi piece | Pieza de shogi |
 | part | `fan-paper` | Fan paper | Hoja de abanico |
 | part | `ball-holder` | Ball holder | Sujeta-pelota |
 | part | `paddle` | Paddle | Remo |
-| part | `shuttlecock` | Shuttlecock | Volante |
+| part | `shuttlecock` | Shuttlecock | Volante de bádminton |
 | part | `thread-spool` | Thread spool | Carrete de hilo |
 | part | `sail` | Sail | Vela |
-| part | `measuring-box` | Measuring box | Medida |
+| part | `measuring-box` | Measuring box | Caja medidora |
 | part | `sickle` | Sickle | Hoz |
 | part | `koto-plectrum` | Koto plectrum | Púa de koto |
 | part | `shamisen-bridge` | Shamisen bridge | Puente de shamisen |
-| part | `hand-drum` | Hand drum | Tambor de mano |
+| part | `hand-drum` | Hand drum | Tambor de reloj de arena (tsuzumi) |
 | part | `koto-bridge` | Koto bridge | Puente de koto |
 | part | `sandbar` | Sandbar tray | Bandeja de banco de arena |
 | part | `gion-amulet` | Gion amulet | Amuleto de Gion |
@@ -998,13 +998,13 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `scale` | Scale | Escama |
 | part | `hexagram` | Hexagram | Hexagrama |
 | part | `flower-lozenge` | Flower lozenge | Rombo floral |
-| part | `hemp-leaf` | Hemp leaf | Hoja de cáñamo |
+| part | `hemp-leaf` | Hemp leaf | Patrón de hoja de cáñamo (asa-no-ha) |
 | part | `four-eyes` | Four eyes | Cuatro ojos |
 | part | `crescent` | Crescent moon | Luna creciente |
 | part | `mountain` | Mountain peak | Cima |
 | part | `snow-ring` | Snow ring | Anillo de nieve |
 | part | `sun-disc` | Sun disc | Disco solar |
-| part | `single` | Single | Solo |
+| part | `single` | Single | Individual |
 | part | `radial` | Turned about the centre | Girado alrededor del centro |
 | part | `triangle` | In a triangle | En triángulo |
 | part | `rows` | In rows | En hileras |
@@ -1023,22 +1023,22 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 
 | Kind | Key | English | Korean |
 | --- | --- | --- | --- |
-| caption | `place` | Place {n} of {total}, clockwise:  | {n}번째 자리, 모두 {total}곳, 시계 방향:  |
+| caption | `place` | Place {n} of {total}, clockwise:  | {total}곳 중 {n}번째, 시계 방향:  |
 | caption | `under` | Underdrawing:  | 밑그림:  |
-| caption | `centreOne` | mark the centre for width {width} | 너비 {width}의 중심을 표시한다 |
-| caption | `centreMany` | mark the centres for width {width} | 너비 {width}의 중심들을 표시한다 |
-| caption | `mark` | keep the compass at width {width} and step it round the circle from the top, clockwise, to mark the six corners | 컴퍼스를 너비 {width}로 유지하고, 원의 맨 위에서 시계 방향으로 돌려 여섯 모서리를 표시한다 |
+| caption | `centreOne` | mark the centre for width {width} | 너비 {width}인 원의 중심을 표시한다 |
+| caption | `centreMany` | mark the centres for width {width} | 너비 {width}인 원들의 중심을 표시한다 |
+| caption | `mark` | keep the compass at width {width} and step it round the circle from the top, clockwise, to mark the six corners | 컴퍼스 너비는 {width} 그대로 두고, 원 둘레를 맨 위에서부터 시계 방향으로 차례로 옮기며 여섯 꼭짓점을 표시한다 |
 | caption | `ruleCentre` | rule the lines through the centre, edge to edge, clockwise | 자로, 중심을 지나는 직선을 끝에서 끝까지 시계 방향으로 긋는다 |
 | caption | `ruleParallel` | rule the parallel lines, edge to edge, from the top down | 자로, 평행한 직선을 끝에서 끝까지 위에서부터 차례로 긋는다 |
 | caption | `circle` | strike a circle with the compass | 컴퍼스로 원을 그린다 |
-| caption | `gap` | strike the gap circles, where one piece passes under another (compass at width {width}, its point on {width}) | 한 부분이 다른 부분 아래로 지나는 틈의 원을 그린다 (컴퍼스는 너비 {width}, 침은 {width}의 표시) |
+| caption | `gap` | strike the gap circles, where one piece passes under another (compass at width {width}, its point on {width}) | 한 조각이 다른 조각 아래를 지나는 곳의 틈 원을 그린다 (컴퍼스 너비 {width}, 침은 {width} 표시에) |
 | caption | `strike` | set the compass to width {width}, put its point on {width}, strike the circle | 컴퍼스를 너비 {width}에 맞추고, 침을 {width}의 표시에 놓아 원을 그린다 |
 | caption | `trace` | Trace only what is needed: the {name} | 필요한 부분만 따라 그린다: {name} |
-| caption | `thicken` | Thicken the outline | 윤곽을 굵게 한다 |
-| caption | `fade` | Finished: rub out the underdrawing | 마침: 밑그림을 지운다 |
-| caption | `mirror` | Build its mirror on the other side: the same circles and lines, then the ink | 반대쪽에도 같은 원과 직선을 그려 만든다 |
-| caption | `turn` | Build it at each other place, clockwise: the same circles and lines, then the ink | 다른 위치에도 시계 방향으로 하나씩, 같은 원과 직선을 그려 만든다 |
-| caption | `fill` | Fill the {name} | 칠한다: {name} |
+| caption | `thicken` | Thicken the outline | 윤곽을 굵게 그린다 |
+| caption | `fade` | Finished: rub out the underdrawing | 완성: 밑그림을 지운다 |
+| caption | `mirror` | Build its mirror on the other side: the same circles and lines, then the ink | 반대쪽에 거울상을 만든다: 같은 원과 직선을 그린 다음 잉크로 그린다 |
+| caption | `turn` | Build it at each other place, clockwise: the same circles and lines, then the ink | 나머지 자리마다 시계 방향으로 만든다: 같은 원과 직선을 그린 다음 잉크로 그린다 |
+| caption | `fill` | Fill the {name} | 색을 칠한다: {name} |
 | control | `back` | Step back | 이전 단계 |
 | control | `play` | Play | 재생 |
 | control | `pause` | Pause | 일시 정지 |
@@ -1047,7 +1047,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `none` | No frame | 테두리 없음 |
 | part | `ring-thread` | Thread ring | 실테 |
 | part | `ring-thin` | Thin ring | 가는 테 |
-| part | `ring-medium` | Medium ring | 중간 테 |
+| part | `ring-medium` | Medium ring | 중간 굵기 테 |
 | part | `ring-thick` | Thick ring | 굵은 테 |
 | part | `hexagon` | Hexagon | 육각 테 |
 | part | `iori` | Hut frame | 암자 테 |
@@ -1055,7 +1055,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `paulownia` | Paulownia | 오동나무 |
 | part | `chrysanthemum` | Chrysanthemum | 국화 |
 | part | `peony` | Peony | 모란 |
-| part | `quince-lobes` | Quince lobes | 모과 열편 |
+| part | `quince-lobes` | Quince lobes | 모과 갈래 |
 | part | `plum` | Plum blossom | 매화 |
 | part | `cherry` | Cherry blossom | 벚꽃 |
 | part | `wisteria` | Wisteria | 등나무 |
@@ -1066,9 +1066,9 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `sword-leaf` | Water plantain | 택사 |
 | part | `oak` | Oak | 떡갈나무 |
 | part | `bamboo-grass` | Bamboo grass | 조릿대 |
-| part | `dianthus` | Pink (dianthus) | 패랭이꽃 |
-| part | `china-pink` | China pink | 석죽 |
-| part | `tea-fruit` | Tea fruit | 차 열매 |
+| part | `dianthus` | Pink (dianthus) | 술패랭이꽃 |
+| part | `china-pink` | China pink | 패랭이꽃 |
+| part | `tea-fruit` | Tea fruit | 차나무 열매 |
 | part | `spatterdock` | Spatterdock | 개연꽃 |
 | part | `tachibana` | Tachibana orange | 다치바나 |
 | part | `rice` | Rice | 벼 |
@@ -1091,8 +1091,8 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `violet` | Violet | 제비꽃 |
 | part | `lotus` | Lotus | 연꽃 |
 | part | `pine` | Pine | 소나무 |
-| part | `karahana` | Arabesque flower | 당화 |
-| part | `holly` | Holly leaf | 히이라기 |
+| part | `karahana` | Arabesque flower | 당화문(唐花紋) |
+| part | `holly` | Holly leaf | 구골나무 잎 |
 | part | `clove` | Clove | 정향 |
 | part | `chili-pepper` | Chili pepper | 고추 |
 | part | `mistletoe` | Mistletoe | 겨우살이 |
@@ -1100,7 +1100,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `rock-iris` | Rock iris | 제비붓꽃 |
 | part | `orchid` | Orchid | 난초 |
 | part | `paper-mulberry` | Paper-mulberry leaf | 닥나무잎 |
-| part | `tortoise-shell` | Tortoise shell | 귀갑 |
+| part | `tortoise-shell` | Tortoise shell | 귀갑문 |
 | part | `shell` | Shell | 조개 |
 | part | `butterfly` | Swallowtail butterfly | 호랑나비 |
 | part | `dragonfly` | Dragonfly | 잠자리 |
@@ -1117,11 +1117,11 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `arrow` | Arrow | 화살 |
 | part | `arrow-nock` | Arrow nock | 오늬 |
 | part | `hood` | Hood | 두건 |
-| part | `fire-bell` | Fire bell | 반종 |
+| part | `fire-bell` | Fire bell | 반종(半鐘, 작은 경종) |
 | part | `conical-hat` | Conical hat | 삿갓 |
 | part | `umbrella` | Umbrella | 우산 |
 | part | `round-fan` | Round fan | 둥근 부채 |
-| part | `kara-uchiwa` | Chinese round fan | 당선 |
+| part | `kara-uchiwa` | Chinese round fan | 중국식 둥근 부채 |
 | part | `fan` | Folding fan | 접부채 |
 | part | `wheel` | Cart wheel | 수레바퀴 |
 | part | `ship` | Ship | 배 |
@@ -1131,8 +1131,8 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `key` | Key | 열쇠 |
 | part | `weight` | Scale weight | 저울추 |
 | part | `anchor` | Anchor | 닻 |
-| part | `sake-flask` | Sake flask | 제병 |
-| part | `skein-frame` | Skein-winding frame | 실타래 틀 |
+| part | `sake-flask` | Sake flask | 술병(헤이시) |
+| part | `skein-frame` | Skein-winding frame | 얼레 |
 | part | `spinning-top` | Spinning top | 팽이 |
 | part | `brazier-trivet` | Brazier trivet | 화로 받침 |
 | part | `noshi` | Folded gift strip | 노시 |
@@ -1147,9 +1147,9 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `paper-lantern` | Paper lantern | 초롱 |
 | part | `weaving-beam` | Weaving beam | 베틀 도투마리 |
 | part | `horse-bit` | Horse bit | 재갈 |
-| part | `promoted-shogi-pawn` | Promoted shogi pawn | 승급한 졸 |
+| part | `promoted-shogi-pawn` | Promoted shogi pawn | 도킨(승급한 보병) |
 | part | `shogi-piece` | Shogi piece | 쇼기 말 |
-| part | `fan-paper` | Fan paper | 부채 바탕 |
+| part | `fan-paper` | Fan paper | 부채 종이 |
 | part | `ball-holder` | Ball holder | 공 받침대 |
 | part | `paddle` | Paddle | 노 |
 | part | `shuttlecock` | Shuttlecock | 제기 |
@@ -1158,9 +1158,9 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `measuring-box` | Measuring box | 되 |
 | part | `sickle` | Sickle | 낫 |
 | part | `koto-plectrum` | Koto plectrum | 고토 손톱 |
-| part | `shamisen-bridge` | Shamisen bridge | 샤미센 안족 |
+| part | `shamisen-bridge` | Shamisen bridge | 샤미센 다리 |
 | part | `hand-drum` | Hand drum | 장구 |
-| part | `koto-bridge` | Koto bridge | 고토 기둥 |
+| part | `koto-bridge` | Koto bridge | 고토 안족 |
 | part | `sandbar` | Sandbar tray | 모래톱 쟁반 |
 | part | `gion-amulet` | Gion amulet | 기온 부적 |
 | part | `torii` | Torii gate | 도리이 |
@@ -1176,9 +1176,9 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `stream` | Flowing water | 흐르는 물 |
 | part | `wave` | Wave | 파도 |
 | part | `cloud` | Cloud | 구름 |
-| part | `bar` | Bar | 한 획 |
-| part | `line` | Pulled lines | 가로 막대 |
-| part | `linked-rings` | Linked rings | 겹고리 |
+| part | `bar` | Bar | 가로 막대 |
+| part | `line` | Pulled lines | 가로줄(히키료) |
+| part | `linked-rings` | Linked rings | 맞물린 고리 |
 | part | `seven-treasures` | Seven treasures | 칠보 |
 | part | `snake-eye` | Snake's eye | 뱀눈 |
 | part | `plain-ring` | Plain ring | 민고리 |
@@ -1190,31 +1190,31 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | part | `curled-band` | Curled band | 말린 띠 |
 | part | `manji` | Manji | 만자 |
 | part | `cross` | Cross | 십자 |
-| part | `ju-no-ji` | Character ten | 십 자 |
-| part | `go-no-ji` | Character five | 오 자 |
-| part | `sho-no-ji` | Character small | 소 자 |
-| part | `san-no-ji` | Character three | 삼 자 |
-| part | `hon-no-ji` | Character origin | 본 자 |
-| part | `yama-no-ji` | Character mountain | 산 자 |
+| part | `ju-no-ji` | Character ten | '十' 자 |
+| part | `go-no-ji` | Character five | '五' 자 |
+| part | `sho-no-ji` | Character small | '小' 자 |
+| part | `san-no-ji` | Character three | '三' 자 |
+| part | `hon-no-ji` | Character origin | '本' 자 |
+| part | `yama-no-ji` | Character mountain | '山' 자 |
 | part | `star` | Star | 별 |
 | part | `diamond` | Diamond | 마름모 |
 | part | `scale` | Scale | 비늘 |
-| part | `hexagram` | Hexagram | 바구니눈 |
+| part | `hexagram` | Hexagram | 육망성(가고메) |
 | part | `flower-lozenge` | Flower lozenge | 꽃마름모 |
 | part | `hemp-leaf` | Hemp leaf | 삼잎무늬 |
 | part | `four-eyes` | Four eyes | 네 눈 |
 | part | `crescent` | Crescent moon | 초승달 |
 | part | `mountain` | Mountain peak | 산봉우리 |
 | part | `snow-ring` | Snow ring | 눈고리 |
-| part | `sun-disc` | Sun disc | 해 원반 |
+| part | `sun-disc` | Sun disc | 해 원(히노마루) |
 | part | `single` | Single | 하나 |
 | part | `radial` | Turned about the centre | 가운데를 도는 배치 |
-| part | `triangle` | In a triangle | 품자 배치 |
+| part | `triangle` | In a triangle | '品' 자 배치 |
 | part | `rows` | In rows | 늘어선 배치 |
 | part | `quartered` | Quartered | 네 등분 |
 | part | `crossed` | Crossed | 엇갈림 |
-| part | `upright` | Upright | 곧추 |
-| part | `hanging` | Hanging | 늘어짐 |
+| part | `upright` | Upright | 곧게 세움 |
+| part | `hanging` | Hanging | 드리움 |
 | part | `ring` | In a ring | 고리 배치 |
 | part | `stacked` | Stacked | 포갬 |
 | part | `facing` | Facing | 마주 봄 |
