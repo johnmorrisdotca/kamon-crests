@@ -1133,6 +1133,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tachibana-kuzushi` name | 橘崩し (たちばなくずし) | Stylized tachibana |
 | `tachibana-kuzushi` construction | 広がる茎の両側から三日月形の枝を上に伸ばし、実の上で先を細くします。実の後ろには、上に一枚、左右に二枚のとがった葉を置きます。実の表面に弧の切れ込みで房を入れ、がくを小さな三つの印で表します。 | Two crescent boughs extend from beside the flared stem and taper to a point above the fruit. A pointed leaf and two side leaves rise behind the fruit. Curved cuts on its face show the segments and three small marks show its calyx. |
 | `tachibana-kuzushi` source, place | 左頁、三段目、右から一列目「橘くづし」 | left page, third row, first column from the right: 橘くづし |
+| `yae-muko-tachibana` name | 八重向こう橘 (やえむこうたちばな) | Double tachibana from the front |
+| `yae-muko-tachibana` construction | 無地の丸のまわりに、とがった花びらを六枚並べます。花びらには丸から先の近くまで白い筋を入れ、丸の上には萼を表す短い白い弧を三つ入れます。花びらは同じ幅の二つの円が重なるレンズ形で、どちらの円も花びらの先から描きます。どの花びらも時計回りに次の花びらの上に重なり、白い線一本分あけるので、一枚を作図して時計回りに六回まわして置きます。 | Six pointed petals round a plain disc, each with a white rib from the disc nearly to its tip, and three short white arcs on the disc for the calyx. A petal is the lens two circles of one width share, each struck from the petal's tip. Each petal lies over the next one clockwise, a white line clear of it, so one petal is drawn and stepped round six times, clockwise. |
+| `yae-muko-tachibana` source, place | 左頁、一段目、右から三列目「八重向ふ立ばな」 | left page, first row, third column from the right: 八重向ふ立ばな |
 | `maru-ni-tachibana` name | 丸に橘 (まるにたちばな) | Tachibana orange in a circle |
 | `maru-ni-tachibana` construction | 橘を縮めて、直径の約10分の1の太さの輪の中に、狭く均一な隙間を残して収めます。 | The tachibana scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it. |
 | `maru-ni-tachibana` source, place | 左頁、三段目、右から三列目「たちばな」 | left page, third row, third column counted from the right: たちばな |

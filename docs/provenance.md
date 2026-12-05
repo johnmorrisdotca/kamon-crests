@@ -2423,6 +2423,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 69 guides, 7 shapes, 119 steps.
 
+## Double tachibana from the front · 八重向こう橘 (`yae-muko-tachibana`)
+
+Six pointed petals round a plain disc, each with a white rib from the disc nearly to its tip, and three short white arcs on the disc for the calyx. A petal is the lens two circles of one width share, each struck from the petal's tip. Each petal lies over the next one clockwise, a white line clear of it, so one petal is drawn and stepped round six times, clockwise.
+
+無地の丸のまわりに、とがった花びらを六枚並べます。花びらには丸から先の近くまで白い筋を入れ、丸の上には萼を表す短い白い弧を三つ入れます。花びらは同じ幅の二つの円が重なるレンズ形で、どちらの円も花びらの先から描きます。どの花びらも時計回りに次の花びらの上に重なり、白い線一本分あけるので、一枚を作図して時計回りに六回まわして置きます。
+
+Measured: From the cell, in its pixels (1.656 to a unit, the petals' tips on the layout circle). The disc's line is a circle 74.3 pixels about its centre, 44.9 units (ours: the white line round the disc runs from 43.5 to 46). The six ribs stand at 1, 62, 124, 180, 245 and 304 degrees, within 5 degrees of exact sixths (ours on them), and the tips at 157 to 160.5 pixels out (ours all on the layout circle). The half-width of a petal, the mean of the six, is 25.5 degrees at 115 pixels out, 18.3 at 125, 11.7 at 135 and 5.6 at 145; taking the print's lines to be 1.8 units wide, the circle through the tip that best fits those edges, and the line between the petals at 95 and 105 pixels out, has a radius of 83.5 and stands 52.5 from the centre (ours 82, struck from the tip where it cuts a circle of 52); ours is then within 2 degrees of the mean edge from 63 units out to the tip, and the top and bottom petals of the print are about 2 degrees wider than ours and the four side petals about 2 degrees narrower. Near the disc the petals run into each other; in four of the five places where it can be seen, the line between two petals is the edge of the one counter-clockwise, so ours lays each petal over the next one clockwise (in the print the top petal also lies over the one to its left). The three marks on the disc bow towards the centre, about 12 units out and 30 units long, at about 0, 112 and 248 degrees (ours on thirds), each about a circle of radius 21. The print's lines are about 3 pixels wide.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, first row, third column from the right: 八重向ふ立ばな (左頁、一段目、右から三列目「八重向ふ立ばな」); public domain (保護期間満了); read 2026-12-06.
+
+21 guides, 7 shapes, 39 steps.
+
 ## Tachibana orange in a circle · 丸に橘 (`maru-ni-tachibana`)
 
 The tachibana scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.
