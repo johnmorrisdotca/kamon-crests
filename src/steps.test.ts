@@ -8,7 +8,7 @@ import { LOADERS, STEP_LOADERS } from "./data/loaders.data";
 import { MANIFEST } from "./manifest";
 import { stepCaption } from "./animate";
 import { CREST_ELEMENT_ATTRIBUTES } from "./element";
-import { animatedSvg as drawnSvg, durationOf, staticSvg, stepSvg as shownSvg, stepsOf, stepTimes } from "./render";
+import { animatedSvg as drawnSvg, durationOf, fullBuilt, staticSvg, stepSvg as shownSvg, stepsOf, stepTimes } from "./render";
 import { animatedSvg as playedSvg, stepSvg as heldSvg } from "./render";
 
 // The widths key, the pen's ink and the places built in full have their own tests (key.test.ts): these hold the rest of the drawing as it was, with them off.
@@ -472,6 +472,32 @@ describe("the animated SVG", () => {
     const large = constructions.find(([id]) => id === "mitsuba-aoi")![1];
     expect(durationOf(large)).toBeGreaterThan(durationOf(small));
     expect(durationOf({ ...large, inkDraw: true })).toBeGreaterThan(durationOf({ ...small, inkDraw: true }));
+  });
+});
+
+describe("captions in every language", () => {
+  const langs = ["en", "ja", "zh-Hans", "zh-Hant", "de", "fr", "es", "ko"] as const;
+  const numbers = (text: string): string[] => (text.match(/\d+(?:\.\d+)?/g) ?? []).sort();
+
+  it("names every step, with the same numbers as the English caption", () => {
+    for (const [id, construction] of constructions) {
+      const built = fullBuilt(construction);
+      for (const one of built === construction ? [construction] : [construction, built]) {
+        for (const [index, step] of one.steps.entries()) {
+          const englishNumbers = numbers(stepCaption(step, one, "en"));
+          for (const lang of langs) {
+            const caption = stepCaption(step, one, lang);
+            if (caption.trim() === "" || caption.includes("undefined") || numbers(caption).join() !== englishNumbers.join()) {
+              const mode = built !== construction && one === built ? "full build" : "standard";
+              const context = `${id}, ${mode}, step ${index + 1}, ${lang}`;
+              expect(caption.trim(), context).not.toBe("");
+              expect(caption, context).not.toContain("undefined");
+              expect(numbers(caption), `${context}: ${caption}`).toEqual(englishNumbers);
+            }
+          }
+        }
+      }
+    }
   });
 });
 

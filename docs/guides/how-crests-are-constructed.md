@@ -39,7 +39,7 @@ console.log(text?.en, text?.ja);
 
 ## The animation
 
-Every crest can draw itself, like a kanji's stroke order, in the six phases a crest painter works by, each named in the step's caption (`stepCaption`, in English and Japanese):
+Every crest can draw itself, like a kanji's stroke order, in the six phases a crest painter works by, each named in the step's caption (`stepCaption`, in English, Japanese, Chinese (Simplified and Traditional), German, French, Spanish and Korean):
 
 1. **The underdrawing**, compass width by compass width. The crest's widths are numbered from 1, the smallest first. Before the circles of one width are struck, their centres are marked: a dot, and beside it the width's number. Then each circle: "set the compass to width 2, put its point on 2, strike the circle". Where one piece passes over another, the circles that bound the gap in the piece beneath are captioned "strike the gap circles".
    A hexagon's or a triangle's corners are marked here too: the compass is kept at the circle's width and stepped round it from the top, clockwise (a `mark` step).
