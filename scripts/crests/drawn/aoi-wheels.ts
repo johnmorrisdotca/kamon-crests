@@ -122,7 +122,7 @@ const MARU_LEAF_K = 0.98 * MARU_K;
 const MARU_VINE_LAP = 0.5;
 /**
  * The first leaf's stem and tendril, read from the cell on the page's scale. The stem is the space between two circles, radius 70
- * about (35, 0) above and 68 about (41, -6) below, from inside the leaf into the ring: 11 wide at the leaf and 6.5 by the ring. Under
+ * about (35, 0) above and 68 about (41, -6) below, from inside the leaf into the ring: 10.6 wide at the leaf and 6.1 by the ring. Under
  * it the tendril leaves the ring as a band 6 wide on a circle about that same lower point, its top on the stem's lower circle; where
  * a circle of radius 10 touches it inside, 55 from that point, the band turns down, and a circle of radius 6 touching that one at its
  * left carries it round into the hook, to 30 degrees above its own level line. The white line between the stem and the tendril runs
@@ -174,7 +174,7 @@ export function mitsuTsuruAoiMaruBuild(c: Builder): void {
   const turnC = onCircle(band.c, MARU_TURN.out, bend);
   const hookC = onCircle(turnC, MARU_TURN.r - MARU_HOOK.r, Math.PI);
   const root: Region = [arcA(MARU_BELOW.c, MARU_BELOW.r, bend, angleOf(MARU_BELOW.c, atRim(MARU_BELOW))), arcTo(rim, atRim(MARU_BELOW), atRim(low), false), arcA(low.c, low.r, angleOf(low.c, atRim(low)), bend), seg(onCircle(low.c, low.r, bend), onCircle(MARU_BELOW.c, MARU_BELOW.r, bend))];
-  const parting = thickArc(MARU_BELOW.c, MARU_BELOW.r - WEIGHT.hair / 2, WEIGHT.hair, Math.acos((MARU_PARTING[1] - MARU_BELOW.c[0]) / MARU_BELOW.r), Math.acos((MARU_PARTING[0] - MARU_BELOW.c[0]) / MARU_BELOW.r));
+  const parting = thickArc(MARU_BELOW.c, MARU_BELOW.r - WEIGHT.hair / 2, WEIGHT.hair, Math.acos((MARU_PARTING[1] - MARU_BELOW.c[0]) / (MARU_BELOW.r - WEIGHT.hair / 2)), Math.acos((MARU_PARTING[0] - MARU_BELOW.c[0]) / (MARU_BELOW.r - WEIGHT.hair / 2)));
   const vine = carve([
     stem,
     root,
