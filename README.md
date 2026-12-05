@@ -297,6 +297,11 @@ Three more things can show while it is drawn, each an attribute of `<kamon-crest
 - **Rubbing out the guides**: `rub-out-seconds="2"` (`rubOutSeconds: 2`) sets the seconds the guides take to be rubbed out at the end, after they flash, from 0 (gone at once) to 10. Left out, 0.7. `durationOf`, `stepTimes` and `stepAt` count it when it is set on the construction.
 - **Every place in full**, off by default: a crest that repeats a unit builds its other places in one quick step. `full-build="on"` builds each place as the first was, one after another, clockwise: its circles struck, its lines ruled, then its outline traced, thickened and filled, each in its own position (`fullBuild: true`; `fullBuilt(construction)` gives the longer list of steps for a scrubber or captions).
 
+Two more change only how the drawing moves, each an attribute of `<kamon-crest>` and an option of `animatedSvg`, off unless asked for. Neither changes what is drawn or any time (`durationOf`, `stepTimes` and `stepAt` are the same), and a reader who asks for less motion sees neither:
+
+- **Zoom in on each part**: with `zoom="on"` (`zoom: true`), where a run of steps draws in one part of the crest (about a quarter, up to roughly half), the view eases in on that part, at most two and a half times and with a margin kept round what is drawn, and eases back out to the whole crest when the drawing moves on. Steps that span the crest are shown whole, and so are the finished crest, the rubbing out, a loop's exit and any still step. The widths key stays where it is.
+- **Marks in a run**: left out, every centre's dot and width number comes up slowly from the first second, all of them together. With `stagger="on"` (`stagger: true`) no mark is seen before its own step, and where one step brings in more than four (the centres of a run of circles, the points stepped round a circle, outlines traced together) the first few arrive one by one and the rest faster and faster. A centre's dot is never later than its own circle.
+
 ### 6. In React
 
 ```tsx
