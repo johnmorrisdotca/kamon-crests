@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **揚羽蝶 (`agehacho`).** Redrawn from its own cell in frame 34 of the 1892 crest book (上羽てふ), in place of a drawing whose proportions were measured from a present-day picture: the near forewing is a band with three ringed eyes over veins ruled from the head, with the narrow far forewing at its left, the hindwing and its two tails behind at the right, a curled feeler, and the head, tongue, legs and blades below. It is drawn the way 丸に揚羽蝶 already is, from marks read on the cell. 木瓜に揚羽蝶 keeps its own butterfly, from frame 28. Whether this replaces the published drawing is the owner's choice.
+
 ## [1.1.0] - 2026-12-06
 
 ### Added

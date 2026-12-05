@@ -385,7 +385,7 @@
 | 796 | `sanbon-narabi-takanoha` | 三本並び鷹の羽 | Three hawk feathers side by side | takanoha | arrangement | none | hawk-feather ×3 | 4633 |
 | 531 | `yatsu-takanoha` | 八つ鷹の羽 | Eight hawk feathers | takanoha | arrangement | none | hawk-feather ×8 | 10150 |
 | 37 | `chidori` | 千鳥 | Plover | chidori | base | none | plover ×1 | 1466 |
-| 38 | `agehacho` | 揚羽蝶 | Swallowtail butterfly | cho | base | none | butterfly ×1 | 9373 |
+| 38 | `agehacho` | 揚羽蝶 | Swallowtail butterfly | cho | base | none | butterfly ×1 | 6814 |
 | 762 | `bizen-cho` | 備前蝶 | Bizen butterfly | cho | form | none | butterfly ×1 | 7681 |
 | 755 | `fusen-cho` | 浮線蝶 | Floating-line butterfly | cho | form | none | butterfly ×1 | 9636 |
 | 325 | `kocho` | 小蝶 | Small butterfly | cho | form | none | butterfly ×1 | 3020 |

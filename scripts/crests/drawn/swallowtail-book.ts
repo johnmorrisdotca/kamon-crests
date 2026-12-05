@@ -10,7 +10,8 @@ import { PAPER } from "../library/part.ts";
 type MarkPoint = readonly [x: number, y: number];
 export type Mark = readonly [x: number, y: number, bow: number];
 export type Stroke = readonly [from: MarkPoint, to: MarkPoint, bow: number];
-export type Eye = readonly [centre: MarkPoint, radius: number, inner: number, turn: number];
+/** An eye: a white round with a black pupil. With a `turn`, two white arcs lie under it, turned that many degrees. */
+export type Eye = readonly [centre: MarkPoint, radius: number, inner: number, turn?: number];
 export type Stem = readonly [stroke: Stroke, ink: number];
 export type Curl = readonly [centre: MarkPoint, radius: number, start: number, end: number, ink: number];
 
@@ -59,6 +60,7 @@ export function drawSwallowtail(c: Builder, cell: SwallowtailCell, innerRim?: nu
   const pupil = ([centre, , inner]: Eye): Region => disc(at(centre), inner * unit);
   const eyeMarks = ([centre, radius, , turn]: Eye): Region[] => {
     const spot = at(centre);
+    if (turn === undefined) return [disc(spot, radius * unit)];
     const angle = turn * DEG;
     return [
       disc(spot, radius * unit),
