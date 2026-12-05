@@ -4609,7 +4609,10 @@
       "status": "missing"
     },
     "34-L-2-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "tessen"
+      ]
     },
     "34-L-3-1": {
       "status": "missing"
@@ -6383,8 +6386,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 825,
-      "missing": 387,
+      "drawn": 826,
+      "missing": 386,
       "held": 84
     },
     "frames": {
@@ -6564,8 +6567,8 @@
       },
       "34": {
         "cells": 32,
-        "drawn": 13,
-        "missing": 18,
+        "drawn": 14,
+        "missing": 17,
         "held": 1
       },
       "35": {
@@ -6986,8 +6989,8 @@
       },
       "34L": {
         "cells": 16,
-        "drawn": 7,
-        "missing": 8,
+        "drawn": 8,
+        "missing": 7,
         "held": 1
       },
       "35R": {
