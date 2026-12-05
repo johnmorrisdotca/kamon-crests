@@ -4,7 +4,7 @@ import { circleThrough, disc, shortArc, thickSeg, toPath } from "../../construct
 import type { V } from "../../construct/compass.ts";
 import { C0 } from "../../construct/geo.ts";
 import { curledBand } from "./quince-band.ts";
-import { takanohaBuild } from "./takanoha.ts";
+import { chigaiTakanohaBuild } from "./takanoha.ts";
 
 const curve = (from: V, to: V, radius: number, centreSide: V) => shortArc(circleThrough(from, to, radius, centreSide), from, to);
 const centre: V = [0, 0];
@@ -37,5 +37,5 @@ export const mokkoNiUmeBachiBuild = (c: Builder): void => {
 export const uriNiChigaiTakanohaBuild = (c: Builder): void => {
   c.precision(3);
   lobedFrame(c);
-  takanohaBuild(c, 49);
+  chigaiTakanohaBuild(c, 49);
 };
