@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **笹竜胆 (`sasa-rindo`).** Redrawn from frame 13 of the 1892 crest book as a compass-and-ruler construction, so it now draws itself step by step: the leaves' sides are arcs of circles (an outer leaf's under side is ruled), and the flowers' petals are ruled between measured tips and corners. It is exactly symmetric, where the tracing kept one half of the book's free drawing; the leaves are a little fuller and the side flowers sit a little further out. It is no longer marked `redrawing`.
+
 ## [1.1.0] - 2026-12-06
 
 ### Added

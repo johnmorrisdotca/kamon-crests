@@ -18,7 +18,6 @@ const PENDING: Record<string, string> = {
   "fuji-no-maru": "Bézier curves through points, and slits",
   tachibana: "Bézier outline vectorised from the 1892 crest book",
   "maru-ni-tachibana": "Bézier outline vectorised from the 1892 crest book",
-  "sasa-rindo": "Bézier outline vectorised from the 1892 crest book",
   "hokake-bune": "Bézier hull",
 };
 
