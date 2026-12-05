@@ -127,7 +127,7 @@ The crests of Japan's famous samurai, drawing themselves: Oda Nobunaga's quince,
 ## Features
 
 - <!-- count:catalogue -->914 crests<!-- /count -->: clan crests (Tokugawa, Takeda, Sanada, Oda, Shimazu, Hojo, Mori, Ashikaga and others), the paulownia and chrysanthemum, and the plants, animals, objects and plain shapes the crests are made of.
-- A vocabulary of parts, in English and Japanese with readings, and every crest described by it.
+- A vocabulary of parts, in English and Japanese with readings, and every crest described by it. Each part's name is also given in Chinese (Simplified and Traditional), German, French, Spanish and Korean.
 - A construction animation for every crest but the few still being redrawn, which are shown finished. It is plain SVG and CSS.
 - One module per crest, a lookup that loads a crest by its id, and a manifest with names, readings, houses and present-day users.
 - A search by parts, names, readings, houses and users, and by a motif family's name (`fuji`, `藤`, `wisteria`), which finds the family first.
@@ -183,7 +183,7 @@ Node 24 or later on a server; any current browser. The package has no runtime de
 | `@johnmorrisdotca/kamon-crests/steps/<id>` | One crest's construction: guides, shapes and steps; and `description`, its line of text about how it is set out, in English and Japanese. |
 | `@johnmorrisdotca/kamon-crests/load` | `crest`, `crestDataUri`, `crestSteps`, `crestConstruction` and `animatedCrest`: a crest by its id, fetched when wanted. |
 | `@johnmorrisdotca/kamon-crests/manifest` | Every crest's record: names, readings, parts, houses, present-day users, size, catalogue number, revision and family; the families and chapters, `variantsOf`, and `RENAMED_IDS` (old ids that still work). |
-| `@johnmorrisdotca/kamon-crests/parts` | The vocabulary: frames, motifs, arrangements, turns, and counts; `term` finds a part by its id. |
+| `@johnmorrisdotca/kamon-crests/parts` | The vocabulary: frames, motifs, arrangements, turns, and counts. `term` finds a part by its id, and `termName(id, lang)` gives its name in one of the eight languages. |
 | `@johnmorrisdotca/kamon-crests/search` | `findCrests`, `rankCrests`, `topCrests`, `GRADES`, `facets` and `partsOf`. |
 | `@johnmorrisdotca/kamon-crests/animate` | The construction animation as a string: `animatedSvg`, `staticSvg`, `stepSvg`, `stepCaption`, `isolated` and `fullBuilt`. |
 | `@johnmorrisdotca/kamon-crests/names` | `crestName(id, lang)`: a crest's name in English or Japanese, without the manifest. |
@@ -392,7 +392,7 @@ Any current browser: the element needs custom elements, `IntersectionObserver` i
 
 ## Languages
 
-Every word a person reads in the data is in English and in Japanese: the parts, the crests' names with their readings in hiragana and romaji, the construction notes, the houses and the present-day users. The demo and the documentation are in both. The Japanese has not yet been read by a native reader: [docs/strings-ja.md](./docs/strings-ja.md) lists every Japanese string beside its English, and corrections are welcome.
+The crests' names, with their readings in hiragana and romaji, the construction notes, the houses and the present-day users are in English and in Japanese. The part names, the step captions and the controls are also in Chinese (Simplified and Traditional), German, French, Spanish and Korean. A crest's read-out name stays English or Japanese. The demo and the documentation are in English and Japanese. The Japanese has not yet been read by a native reader: [docs/strings-ja.md](./docs/strings-ja.md) lists every Japanese string beside its English. The captions, part names and control words in the other languages are in [docs/strings-captions.md](./docs/strings-captions.md). Corrections are welcome.
 
 ## Roadmap
 

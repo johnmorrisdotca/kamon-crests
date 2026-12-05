@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 
 import { describe, expect, it } from "vitest";
 
-import { ARRANGEMENTS, FRAMES, MOTIFS, TURNS, countName, countReading, motifTerm, term } from "./parts";
+import { ARRANGEMENTS, FRAMES, MOTIFS, TURNS, countName, countReading, motifTerm, term, termName } from "./parts";
 import { ALL } from "../scripts/crests/index";
 import { crestConstruction } from "./load";
 import { MANIFEST } from "./manifest";
@@ -34,6 +34,17 @@ describe("the vocabulary", () => {
       expect(one.about.ja, one.id).toMatch(JAPANESE);
       expect(one.about.ja.endsWith("。"), `${one.id}'s Japanese line ends with a full stop`).toBe(true);
       expect(one.about.en.endsWith("."), `${one.id}'s English line ends with a full stop`).toBe(true);
+    }
+  });
+
+  it("names every term in every language", () => {
+    const langs = ["en", "ja", "zh-Hans", "zh-Hant", "de", "fr", "es", "ko"] as const;
+    for (const id of [...all.map((one) => one.id), "frame"]) {
+      for (const lang of langs) {
+        const name = termName(id, lang);
+        expect(name.trim(), `${id} ${lang}`).not.toBe("");
+        expect(name, `${id} ${lang}`).not.toContain("undefined");
+      }
     }
   });
 
