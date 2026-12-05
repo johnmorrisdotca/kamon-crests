@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **三つ割り立ち葵 (`mitsu-wari-tachi-aoi`).** Redrawn from frame 36 of the 1892 crest book (left page, second row, fourth column from the right) with a leaf measured from that cell, in place of the shared hollyhock leaf whose outline came from a present-day picture: three leaves with their tips at the centre, each with a horned stalk and a branch to a half leaf at the ring. It leaves the list of crests measured from present-day pictures in `NOTICE.md`.
+
 ## [1.0.0] - 2026-12-03
 
 This is the first stable version. From here the package follows semantic versioning: a patch fixes without changing any drawing, a minor adds crests, redraws crests (always listed here and in `revisions.json`) and adds options, and a major removes an id or an export or breaks the API. A crest id is never removed. To keep a crest looking exactly as it does, pin an exact version: old versions stay on npm and on the CDN.

@@ -937,6 +937,7 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 丸に竪三つ引両 (`maru-ni-tate-mitsu-hikiryo`) was measured from frame 43 of the 1892 crest book (left page, second row, third column from the right). It was redrawn from that cell.
 釘抜 (`kuginuki`) was measured from frame 26 of the 1892 crest book (left page, first row, fourth column from the right). It was redrawn from that cell.
 丸に釘抜 (`maru-ni-kuginuki`) was measured from frame 26 of the 1892 crest book (left page, second row, fourth column from the right). It was redrawn from that cell.
+三つ割り立ち葵 (`mitsu-wari-tachi-aoi`) was measured from frame 36 of the 1892 crest book (left page, second row, fourth column from the right). It was redrawn from that cell, with its own leaf.
 井筒 (`izutsu`) was measured from frame 6 of the 1892 crest book (right page, second row, first column from the right). It was redrawn from that cell.
 
 紅葉 (`momiji`) was measured from frame 44 of the 1892 crest book (left page, third row, fourth column from the right). It was redrawn from that cell.
@@ -1016,7 +1017,6 @@ The shapes of these crests were measured, as numbers only, from present-day pict
 - 千鳥 (`chidori`)
 - 丸に九曜 (`maru-ni-kuyo`) and 角九曜 (`kaku-kuyo`): the book's 10 right page, first row, third column is plain, eight round discs about one.
 - 違い釘抜 (`chigai-kuginuki`): the book's 26 left page, third row, fourth column cannot be read after two attempts, because its brackets are printed with double lines and its slits and tabs do not close, and the two brackets differ by about 10%; the published drawing stays, measured from a present-day picture.
-- 三つ割り立ち葵 (`mitsu-wari-tachi-aoi`): a redraw from the book's 36 left page, second row, fourth column is held; its leaf was measured from a present-day picture.
 - 丸に抱き茗荷 (`maru-ni-daki-myoga`): the plant comes from the book's 42 right page, fourth row, third column, but the book has no ringed cell; its ring was measured from a present-day picture.
 - 丸に三つ盛り亀甲に花菱 (`maru-ni-mitsumori-kikko-ni-hanabishi`): the book's 41 right page, first row, second column is the form without a ring, and the book has no ringed cell; its bands and ring were measured from a present-day picture.
 
