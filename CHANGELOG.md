@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **立ち葵 (`tachi-aoi`).** Redrawn from frame 36 of the 1892 crest book (left page, third row, third column from the right), with its own leaf and every proportion read from that cell in place of a present-day picture and the shared hollyhock leaf: the side leaves tilt upwards, the upright stem is 16 wide and the branches sweep into a broad trunk. 丸に立ち葵 (`maru-ni-tachi-aoi`) is not changed.
+
 ## [1.1.0] - 2026-12-06
 
 ### Added
