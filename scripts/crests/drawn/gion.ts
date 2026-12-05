@@ -1,216 +1,188 @@
-// The Gion amulet, 祇園守: two crossed scrolls on a ring, tied where they cross, inside a hooked band, a cloud and a ginkgo
-// leaf. Struck and ruled in its own frame: the centre at (0, 0), x to the right, y up, the layout circle at 100. Its
-// proportions were measured from the 1892 crest book (伊呂波分新撰紋帳, frame 31, ぎおんまもり) and from a picture of the
-// crest as it is drawn today.
+// The Gion amulet, 祇園守: two crossed scrolls on a ring, tied where they cross, inside a band with a round head, a hooked
+// band, a cloud and a ginkgo leaf. Struck and ruled in its own frame: the centre at (0, 0), x to the right, y up, the layout
+// circle at 100. Every measure is read from the crest's cell in the 1892 crest book (伊呂波分新撰紋帳, frame 31, left page,
+// third row, third column from the right: ぎおんまもり).
 //
-// A scroll lies along a line through the centre at half a right angle, so its edges are lines through grid points that
-// rise or fall one in one. A point is placed along the scroll that rises to the right by x + y, and across it by y - x.
+// A scroll lies along a line through the centre at half a right angle. A point is placed along the scroll that rises to the
+// right by `U`, and across it by `V`.
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
-import { carveWhere, disc, mirrored, seg, toPath, vdist } from "../../construct/compass.ts";
+import { DEG, carveWhere, disc, mirrored, onCircle, seg, toPath, vdist } from "../../construct/compass.ts";
 import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
 import { longLast } from "./leafy.ts";
 
 const at = (x: number, y: number, r: number): Circle => ({ c: [x, y], r });
 const O: V = [0, 0];
+const ROOT = Math.SQRT2;
 const within = (circ: Circle, p: V, grow = 0): boolean => vdist(circ.c, p) < circ.r + grow;
 const round = (circ: Circle, grow = 0): Piece[] => disc(circ.c, circ.r + grow);
 /** The endless line through two points, as a piece long enough to cross the whole crest. */
 const ruled = (a: V, b: V): Piece => seg([a[0] - (b[0] - a[0]) * 300, a[1] - (b[1] - a[1]) * 300], [a[0] + (b[0] - a[0]) * 300, a[1] + (b[1] - a[1]) * 300]);
 const upright = (x: number): Piece => ruled([x, 0], [x, 1]);
 const level = (y: number): Piece => ruled([0, y], [1, y]);
-/** The line across the rising scroll at `d` along it: x + y = d. */
-const across = (d: number): Piece => ruled([d, 0], [d - 1, 1]);
-/** The line along the rising scroll, `c` across it: y - x = c. */
-const along = (c: number): Piece => ruled([0, c], [1, c + 1]);
-const D = (p: V): number => p[0] + p[1];
-const C = (p: V): number => p[1] - p[0];
+const U = (p: V): number => (p[0] + p[1]) / ROOT;
+const W = (p: V): number => (p[1] - p[0]) / ROOT;
+/** The point `u` along the rising scroll and `w` across it. */
+const placed = (u: number, w = 0): V => [(u - w) / ROOT, (u + w) / ROOT];
+/** The line across the rising scroll, `u` along it. */
+const across = (u: number): Piece => ruled(placed(u, 0), placed(u, 1));
+/** The line along the rising scroll, `w` across it. */
+const along = (w: number): Piece => ruled(placed(0, w), placed(1, w));
 const flip = (p: V): V => [-p[0], p[1]];
+const flipped = (circ: Circle): Circle => ({ c: flip(circ.c), r: circ.r });
 
-/** A white line between two pieces, and round a piece that lies over another. */
-const GAP = 3;
+/** A white line round a piece that lies beside or over another. */
+const GAP = 2.5;
+/** A white line drawn inside a piece: the book's own line, which has no width, at the hair weight. */
+const HAIR = 1.6;
 
 // The ring behind the scrolls.
-const RING_OUT = 59;
-const RING_IN = 40;
+const RING_OUT = 64;
+const RING_IN = 42;
 
-// A scroll, as the one that rises to the right.
-/** Half its width, across. */
-const HALF = 19;
-/** The white line along it, between the roll and the sheet: from here to 1 across. */
-const SHEET = -3;
-/** The roll's round face at the upper end, and the hollow in the scroll's end that it sits in. */
-const FACE = at(52, 52, 18);
-/** The face ends on this line across, and the knob stands beyond it. */
-const FACE_END = 89;
-/** The round lower end. */
-const END = at(-33, -35, 17);
-/** The roll's swell under the face, where the sheet leaves it. */
-const SWELL = at(40, 30, 11);
-/** The sheet's round lower end; the roll's lower block is hollowed round it. */
-const LAP = at(-10, -15, 25);
-/** The knobs: squares on the scroll's line, each in a white frame. */
-const KNOB_UP = { from: 92, to: 102, half: 5, frame: 3 };
-const KNOB_LOW = { from: -103, to: -95, half: 4, frame: 3 };
+// A scroll, as the one that rises to the right: a roll on its upper side and a shorter sheet on its lower side.
+/** Half its width. */
+const HALF = 13.5;
+/** The sheet runs this far either way from the centre; beyond a white line the roll takes the scroll's whole width. */
+const SHEET_END = 40;
+const BLOCK = SHEET_END + 2;
+/** The scroll's body ends here. */
+const BODY_END = 62;
+/** The roll's round face at the upper end: the part of a circle beyond a line across, with a white eye. */
+const FACE_FROM = 64;
+const FACE = { c: placed(56.3), r: 15.5 };
+const EYE = { c: placed(68), r: 2 };
+/** The round lower end, and the knob that stands on it. */
+const END = { c: placed(-54.5), r: 15.5 };
+const KNOB = { c: placed(-73.5), r: 3.5 };
 /** The tie: four white lines across the scroll where the two cross, which leave three bands. */
-const TIE: [number, number][] = [[-11, -9], [-4, -2], [2, 4], [9, 11]];
+const TIE: [number, number][] = [[-8, -6.4], [-3.2, -1.6], [1.6, 3.2], [6.4, 8]];
 
-const inFrame = (knob: typeof KNOB_UP, p: V): boolean => Math.abs(C(p)) < knob.half + knob.frame && D(p) > knob.from - knob.frame && D(p) < knob.to + knob.frame;
-const frameLines = (knob: typeof KNOB_UP): Piece[] => [along(knob.half + knob.frame), along(-knob.half - knob.frame), across(knob.from - knob.frame), across(knob.to + knob.frame)];
-const tied = (p: V): boolean => TIE.some(([from, to]) => D(p) > from && D(p) < to);
+const tied = (u: number): boolean => TIE.some(([from, to]) => u > from && u < to);
 const tieLines = TIE.flatMap(([from, to]) => [across(from), across(to)]);
+const inScroll = (p: V): boolean => {
+  const u = U(p);
+  const w = W(p);
+  if (Math.abs(w) >= HALF || tied(u) || u >= BODY_END) return false;
+  if (u <= -BODY_END) return within(END, p);
+  if (Math.abs(u) > BLOCK) return true;
 
-/** The roll: the long strip on the upper side, with a block the scroll's whole width at each end. */
-const inRoll = (p: V): boolean => {
-  const c = C(p);
-  const d = D(p);
-  if (Math.abs(c) >= HALF || d > D(FACE.c) || within(FACE, p, GAP) || tied(p)) return false;
-  if (!(d > D(END.c) || within(END, p))) return false;
-  if (c > 1) return true;
-
-  return within(SWELL, p) || d > D(SWELL.c) || (d < D(LAP.c) && !within(LAP, p, GAP));
+  return w > HAIR / 2 || (w < -HAIR / 2 && Math.abs(u) < SHEET_END);
 };
-/** The sheet: the shorter strip on the lower side, between the two blocks. */
-const inSheet = (p: V): boolean => {
-  const c = C(p);
-  const d = D(p);
-
-  return c > -HALF && c < SHEET && !tied(p) && d < D(SWELL.c) && !within(SWELL, p, GAP) && (d > D(LAP.c) || within(LAP, p));
-};
-const inFace = (p: V): boolean => within(FACE, p) && D(p) < FACE_END;
-const inKnob = (knob: typeof KNOB_UP, p: V): boolean => Math.abs(C(p)) < knob.half && D(p) > knob.from && D(p) < knob.to;
-/** Everything the rising scroll covers, with the white line round it: what lies under it is cut back to here. */
-const underRising = (p: V): boolean => Math.abs(C(p)) < HALF + GAP;
-const underFalling = (p: V): boolean => Math.abs(D(p)) < HALF + GAP;
-
-const rollLines: Piece[] = [along(HALF), along(-HALF), along(1), ...round(FACE, GAP), ...round(END), ...round(SWELL), ...round(LAP, GAP), ...tieLines];
-const sheetLines: Piece[] = [along(-HALF), along(SHEET), ...round(SWELL, GAP), ...round(LAP), ...tieLines];
-const knobLines = (knob: typeof KNOB_UP): Piece[] => [along(knob.half), along(-knob.half), across(knob.from), across(knob.to)];
+const scrollLines: Piece[] = [
+  along(HALF), along(-HALF), along(HAIR / 2), along(-HAIR / 2), across(SHEET_END), across(-SHEET_END), across(BLOCK), across(-BLOCK), across(BODY_END), across(-BODY_END), ...round(END),
+];
+const inFace = (p: V): boolean => within(FACE, p) && U(p) > FACE_FROM && !within(EYE, p);
+const faceLines: Piece[] = [...round(FACE), across(FACE_FROM), ...round(EYE)];
+/** Everything a scroll covers, with the white line round it: what lies under or beside it is cut back to here. */
+const CLEAR = HALF + GAP;
+const underRising = (p: V): boolean => Math.abs(W(p)) < CLEAR;
+const underFalling = (p: V): boolean => Math.abs(U(p)) < CLEAR;
 
 // The ginkgo leaf below: a blade on the upright line and a wing each side.
-/** The white line between the blade and a wing: from here to `WING`. */
-const BLADE = 3;
-const WING = 5.5;
-/** A wing's upper edge. */
-const WING_TOP = at(72, -2, 73);
-/** The long white vein: between two lines through grid points, down to this level. */
-const VEIN_A: [V, V] = [[9, -36], [15, -88]];
-const VEIN_A_END = -88;
-/** The curved white vein: between two circles about one centre, from one upright line to another. */
-const VEIN_B = at(110, 21, 122);
-const VEIN_B_FROM = 13;
-const VEIN_B_TO = 41;
-/** The lower edge is the layout circle, cut flat twice, with a round curl. */
-const FLAT_OUT = { y: -84, x: 47 };
-const FLAT_IN = { y: -95, x: 14 };
-const CURL = at(33, -87, 4.5);
-const SLOT: [number, number] = [29.5, 32];
-/** The small leaf between a scroll and a wing: the part of a circle beyond the scroll's white line. */
-const SLIVER = at(28, -38, 12);
+const BLADE = 2.5;
+const WING = 4.5;
+/** A wing's upper edge, beyond the scroll's end. */
+const WING_TOP = at(80, 13, 80);
+/** The veins meet here, under the crossing. */
+const ROOT_POINT: V = [0, -28];
+/** Two ruled veins, by their angle from the upright line, and how far from the meeting point each runs. */
+const VEINS = [14, 37];
+const VEIN_RUN: [number, number] = [15, 60];
+/** A curved vein, about the centre of the wing's upper edge, between two upright lines. */
+const VEIN_ARC = 88;
+const VEIN_ARC_RUN: [number, number] = [20, 56];
+/** Two round bites in the lower edge, by their angle from the upright line. */
+const BITES = [25, 39].map((angle) => ({ c: onCircle(O, 100, (angle - 90) * DEG), r: 3.5 }));
 
-const leftOf = (line: [V, V], p: V): number => (line[1][0] - line[0][0]) * (p[1] - line[0][1]) - (line[1][1] - line[0][1]) * (p[0] - line[0][0]);
-const veinA2: [V, V] = [[VEIN_A[0][0] + 2, VEIN_A[0][1]], [VEIN_A[1][0] + 2, VEIN_A[1][1]]];
+const veinWay = (angle: number): { d: V; n: V } => ({ d: [Math.sin(angle * DEG), -Math.cos(angle * DEG)], n: [Math.cos(angle * DEG), Math.sin(angle * DEG)] });
+const onVein = (p: V): boolean => VEINS.some((angle) => {
+  const { d, n } = veinWay(angle);
+  const q: V = [p[0] - ROOT_POINT[0], p[1] - ROOT_POINT[1]];
+  const far = q[0] * d[0] + q[1] * d[1];
+
+  return Math.abs(q[0] * n[0] + q[1] * n[1]) < HAIR / 2 && far > VEIN_RUN[0] && far < VEIN_RUN[1];
+});
+const veinLines: Piece[] = VEINS.flatMap((angle) => {
+  const { d, n } = veinWay(angle);
+  const point = (far: number, off: number): V => [ROOT_POINT[0] + d[0] * far + n[0] * off, ROOT_POINT[1] + d[1] * far + n[1] * off];
+
+  return [ruled(point(0, HAIR / 2), point(1, HAIR / 2)), ruled(point(0, -HAIR / 2), point(1, -HAIR / 2)), ...VEIN_RUN.map((far) => ruled(point(far, 0), point(far, 1)))];
+});
+/** What the scroll that falls to the right covers, with its end, its knob and the white line round them. */
+const underFallingEnd = (p: V): boolean => (underFalling(p) && W(p) > -BODY_END) || within(flipped(END), p, GAP) || within(flipped(KNOB), p, GAP);
 const inWing = (p: V): boolean => {
-  const [x, y] = p;
-  if (within(SLIVER, p)) return D(p) < -(HALF + GAP);
-  if (!(vdist(O, p) < 100 && x > WING && y < -25 && !within(WING_TOP, p) && !(D(p) > -(HALF + GAP) && x - y < 68))) return false;
-  if (y < FLAT_OUT.y && x > FLAT_OUT.x) return false;
-  if (y < FLAT_IN.y && x > FLAT_IN.x) return false;
-  if (within(CURL, p) || (x > SLOT[0] && x < SLOT[1] && y < CURL.c[1] && y > FLAT_IN.y - 1)) return false;
-  if (y > VEIN_A_END && leftOf(VEIN_A, p) > 0 && leftOf(veinA2, p) < 0) return false;
-  if (x > VEIN_B_FROM && x < VEIN_B_TO && Math.abs(vdist(VEIN_B.c, p) - VEIN_B.r) < 1) return false;
+  if (!(vdist(O, p) < 100 && p[0] > WING && p[1] < 0 && !within(WING_TOP, p) && !underFallingEnd(p))) return false;
+  if (BITES.some((bite) => within(bite, p)) || onVein(p)) return false;
 
-  return true;
+  return !(Math.abs(vdist(WING_TOP.c, p) - VEIN_ARC) < HAIR / 2 && p[0] > VEIN_ARC_RUN[0] && p[0] < VEIN_ARC_RUN[1]);
 };
 const wingLines: Piece[] = [
-  ...disc(O, 100), upright(WING), ...round(WING_TOP), across(-(HALF + GAP)), level(FLAT_OUT.y), upright(FLAT_OUT.x), level(FLAT_IN.y), upright(FLAT_IN.x),
-  ...round(CURL), upright(SLOT[0]), upright(SLOT[1]), ruled(VEIN_A[0], VEIN_A[1]), ruled(veinA2[0], veinA2[1]), level(VEIN_A_END),
-  ...round(VEIN_B, 1), ...round(VEIN_B, -1), upright(VEIN_B_FROM), upright(VEIN_B_TO), ...round(SLIVER),
+  ...disc(O, 100), upright(WING), ...round(WING_TOP), across(-CLEAR), along(-BODY_END), ...round(flipped(END), GAP), ...round(flipped(KNOB), GAP),
+  ...BITES.flatMap((bite) => round(bite)), ...veinLines,
+  ...disc(WING_TOP.c, VEIN_ARC + HAIR / 2), ...disc(WING_TOP.c, VEIN_ARC - HAIR / 2), ...VEIN_ARC_RUN.map(upright),
 ];
 
 // The band on the left, with its round head.
-const BAND_IN = 76;
-/** Below the level line through the centre the band's outer edge leaves the layout circle: it touches it at (-100, 0). */
-const BAND_LOW = at(-30, 0, 70);
-const HEAD = at(-69, 42, 14);
-const HEAD_TOP = 56;
-/** The band's foot: level across its top and its bottom, with a round end about the lower knob. */
-const FOOT_TOP = -37;
-const FOOT_BASE = -62;
-const FOOT_END = at(-49, -50, 13);
+const BAND_IN = 77;
+const HEAD = at(-66, 44, 13);
+/** The head stands on a level line. */
+const HEAD_BASE = 33;
+/** The band ends against the leaf's left wing, a white line from its upper edge. */
+const BAND_LOW = at(-WING_TOP.c[0], WING_TOP.c[1], WING_TOP.r - GAP);
 const inBand = (p: V): boolean => {
   const [x, y] = p;
-  if (y > HEAD_TOP || y < FOOT_BASE || within(END, p, GAP) || inFrame(KNOB_LOW, p)) return false;
-  if (within(HEAD, p) || within(FOOT_END, p)) return true;
-  if (y >= 0) return vdist(O, p) < 100 && vdist(O, p) > BAND_IN && (x < HEAD.c[0] || (x < 0 && y < HEAD.c[1] - HEAD.r));
+  const r = vdist(O, p);
+  if (!(x < 0 && r < 100) || within(flipped(FACE), p, GAP) || within(KNOB, p, GAP)) return false;
+  if (within(HEAD, p) && y > HEAD_BASE) return true;
+  if (y >= HEAD_BASE) return r > BAND_IN && x < HEAD.c[0] && y < HEAD.c[1] + HEAD.r;
 
-  return within(BAND_LOW, p) && (vdist(O, p) > BAND_IN || (y < FOOT_TOP && x < FOOT_END.c[0]));
+  return r > BAND_IN && within(BAND_LOW, p);
 };
 const bandLines: Piece[] = [
-  ...disc(O, 100), ...disc(O, BAND_IN), ...round(BAND_LOW), ...round(HEAD), level(HEAD_TOP), level(FOOT_TOP), level(FOOT_BASE), ...round(FOOT_END), ...round(END, GAP), ...frameLines(KNOB_LOW),
+  ...disc(O, 100), ...disc(O, BAND_IN), ...round(HEAD), level(HEAD_BASE), level(HEAD.c[1] + HEAD.r), upright(HEAD.c[0]), ...round(BAND_LOW), ...round(flipped(FACE), GAP), ...round(KNOB, GAP),
 ];
 
 // The hooked band over the top.
-/** The tail's lower edge: a line through two grid points. */
-const TAIL: [V, V] = [[-80, 60], [-50, 68]];
-/** The hollow under the band. */
-const HOLLOW = at(9, 42, 38);
-/** The hook's outer edge: it touches the layout circle at (500/13, 1200/13). */
-const HOOK = at(20, 48, 48);
-/** The step in the tail, and the line the band follows from it into the hollow. */
-const STEP = -30;
-const STEP_LINE = 84;
-/** The hook ends across the rising scroll, beside its upper knob, and its outer side runs along the scroll. */
-const HOOK_END = 94;
-const HOOK_SIDE = -18;
+const HOOK_IN = 75;
+/** The tail's lower edge: a line through two grid points, as far as the step. */
+const TAIL: [V, V] = [[-80, 61], [-34, 78]];
+const STEP = -38;
+/** The hook's round end, which wraps the right scroll's face. */
+const HOOK_END = at(58.5, 56, 20);
+const aboveTail = (p: V): boolean => (TAIL[1][0] - TAIL[0][0]) * (p[1] - TAIL[0][1]) - (TAIL[1][1] - TAIL[0][1]) * (p[0] - TAIL[0][0]) > 0;
 const inHook = (p: V): boolean => {
-  const [x, y] = p;
-  const c = C(p);
-  const d = D(p);
-  if (!(vdist(O, p) < 100 && (12 * x - 5 * y < 0 || within(HOOK, p)) && !within(HOLLOW, p) && c > HOOK_SIDE && !inFrame(KNOB_UP, p))) return false;
-  if (x <= STEP) return leftOf(TAIL, p) > 0;
-  if (d < 68) return c > STEP_LINE;
-  if (d < HOOK_END) return x < 30 && y > HOLLOW.c[1];
+  const r = vdist(O, p);
+  if (!(r < 100 && p[1] > 0) || within(FACE, p, GAP)) return false;
+  if (within(HOOK_END, p)) return true;
+  if (!(r > HOOK_IN && HOOK_END.c[0] * p[1] - HOOK_END.c[1] * p[0] > 0)) return false;
 
-  return true;
+  return p[0] > STEP || aboveTail(p);
 };
-const hookLines: Piece[] = [...disc(O, 100), ...round(HOOK), ...round(HOLLOW), ruled(TAIL[0], TAIL[1]), upright(STEP), along(STEP_LINE), along(HOOK_SIDE), across(HOOK_END), ...frameLines(KNOB_UP)];
+const hookLines: Piece[] = [...disc(O, 100), ...disc(O, HOOK_IN), ...round(HOOK_END), ...round(FACE, GAP), ruled(TAIL[0], TAIL[1]), upright(STEP)];
 
 // The cloud on the right, the same above and below the level line through the centre.
-const CLOUD_IN = RING_OUT + GAP;
-/** The cloud is hollowed towards the hook, and the same below. */
-const CLOUD_HOLLOW = at(29, 60, 46);
-/** Its body touches the layout circle at (100, 0); a bump and a horn stand on it above, and the same below. */
-const CLOUD_BODY = at(59, 0, 41);
-const BUMP = at(82, 33, 12);
-const HORN = at(72, 51, 12);
-/**
- * The curl: a white line 3 wide that leaves an upright white stem, goes over the top of one circle and rolls into a smaller
- * one that touches it from inside. The line through the two centres, which falls 3 in 4, is where the one ends and the
- * other begins, and where the smaller one ends.
- */
-const CURL_OUT = at(86, 9, 9);
-const CURL_IN = at(90, 6, 4);
-const CURL_STEM: [number, number] = [75.5, 78.5];
-/** How far a point stands above the line through the curl's two centres. */
-const overCurl = (p: V): number => 3 * (p[0] - CURL_OUT.c[0]) + 4 * (p[1] - CURL_OUT.c[1]);
+const CLOUD_IN = 70;
+/** The cloud is hollowed round the hook's end, and the same below. */
+const HOLLOW = at(HOOK_END.c[0], HOOK_END.c[1], HOOK_END.r + GAP);
+/** A round bite in its outer edge, this far round from the level line, and the same below. */
+const DENT = { c: onCircle(O, 100, 20 * DEG), r: 3.5 };
+/** The curls: a white stem on the level line, and a white circle standing on it, above and below. */
+const CURL = at(90, 5.3, 4.5);
+const STEM_FROM = 88;
 const up = (p: V): V => [p[0], Math.abs(p[1])];
 const inCloud = (p: V): boolean => {
   const q = up(p);
-  if (!(vdist(O, p) < 100 && vdist(O, p) > CLOUD_IN && p[0] > 40 && !within(CLOUD_HOLLOW, q))) return false;
-  if (!(within(CLOUD_BODY, p) || within(BUMP, q) || within(HORN, q))) return false;
-  // The outer curl, from its stem over the top and down to the line; the inner one, from there round its lower side and back up to the line.
-  if (Math.abs(vdist(CURL_OUT.c, q) - CURL_OUT.r) < 1.5 && (overCurl(q) > 0 || (q[0] < CURL_OUT.c[0] && q[1] > CURL_OUT.c[1]))) return false;
-  if (Math.abs(vdist(CURL_IN.c, q) - CURL_IN.r) < 1.5 && overCurl(q) < 0) return false;
-  if (q[0] > CURL_STEM[0] && q[0] < CURL_STEM[1] && q[1] < CURL_OUT.c[1]) return false;
+  const r = vdist(O, p);
+  if (!(r < 100 && r > CLOUD_IN && HOOK_END.c[1] * q[0] - HOOK_END.c[0] * q[1] > 0) || within(HOLLOW, q) || within(DENT, q)) return false;
+  if (q[1] < HAIR / 2 && q[0] > STEM_FROM) return false;
 
-  return true;
+  return !(Math.abs(vdist(CURL.c, q) - CURL.r) < HAIR / 2);
 };
 const both = (circ: Circle, grow = 0): Piece[] => [...round(circ, grow), ...round(at(circ.c[0], -circ.c[1], circ.r), grow)];
 const cloudLines: Piece[] = [
-  ...disc(O, 100), ...disc(O, CLOUD_IN), ...both(CLOUD_HOLLOW), ...round(CLOUD_BODY), ...both(BUMP), ...both(HORN),
-  ...both(CURL_OUT, 1.5), ...both(CURL_OUT, -1.5), ...both(CURL_IN, 1.5), ...both(CURL_IN, -1.5),
-  level(CURL_OUT.c[1]), level(-CURL_OUT.c[1]), upright(CURL_OUT.c[0]), ruled(CURL_OUT.c, CURL_IN.c), ruled([CURL_OUT.c[0], -CURL_OUT.c[1]], [CURL_IN.c[0], -CURL_IN.c[1]]), upright(CURL_STEM[0]), upright(CURL_STEM[1]),
+  ...disc(O, 100), ...disc(O, CLOUD_IN), ...both(HOLLOW), ...both(DENT), ...both(CURL, HAIR / 2), ...both(CURL, -HAIR / 2),
+  level(HAIR / 2), level(-HAIR / 2), upright(STEM_FROM),
 ];
 
 /**
@@ -222,41 +194,34 @@ export const gionMamoriBuild = (c: Builder, part: string, reach: number): void =
   const placing: Placing = { k: reach / 100 };
   const carved = (lines: Piece[], inked: (p: V) => boolean): Region[] => longLast(carveWhere(lines, inked));
   const draw = (loops: Region[], mirror = false): void => c.fill(part, toPath(loops, { ...placing, ...(mirror ? { mirror: true } : {}) }));
-  const cut = [along(HALF + GAP), along(-HALF - GAP)];
-  const cutFalling = [across(HALF + GAP), across(-HALF - GAP)];
+  const cut = [along(CLEAR), along(-CLEAR)];
+  const cutFalling = [across(CLEAR), across(-CLEAR)];
 
   c.guideCircle(C0, reach);
   for (const r of [RING_OUT, RING_IN]) c.guideCircle(C0, r * placing.k);
 
-  // The ring, where no scroll lies over it; below, only what shows between the leaf's blade and wings.
-  draw(carved([...disc(O, RING_OUT), ...disc(O, RING_IN), ...cut, ...cutFalling, upright(BLADE), upright(-BLADE)], (p) => {
+  // The ring, where no scroll lies over it and above the leaf.
+  draw(carved([...disc(O, RING_OUT), ...disc(O, RING_IN), ...cut, ...cutFalling], (p) => {
     const r = vdist(O, p);
-    if (!(r < RING_OUT && r > RING_IN) || underRising(p) || underFalling(p)) return false;
 
-    return !(C(p) < 0 && D(p) < 0) || Math.abs(p[0]) < BLADE;
+    return r < RING_OUT && r > RING_IN && !underRising(p) && !underFalling(p) && !(U(p) < 0 && W(p) < 0);
   }));
 
   // The scroll that rises to the right.
   c.group(() => {
-    draw(carved(rollLines, inRoll));
-    draw(carved(sheetLines, inSheet));
-    draw(carved([...round(FACE), across(FACE_END)], inFace));
-    draw(carved(knobLines(KNOB_UP), (p) => inKnob(KNOB_UP, p)));
-    draw(carved(knobLines(KNOB_LOW), (p) => inKnob(KNOB_LOW, p)));
+    draw(carved([...scrollLines, ...tieLines], inScroll));
+    draw(carved(faceLines, inFace));
+    draw([round(KNOB)]);
   });
   // The scroll that falls to the right: the same scroll mirrored, cut where the first lies over it.
   c.group(() => {
-    draw(carved([...rollLines.map(mirrored), ...cut], (p) => inRoll(flip(p)) && !underRising(p)));
-    draw(carved([...sheetLines.map(mirrored), ...cut], (p) => inSheet(flip(p)) && !underRising(p)));
-  });
-  c.group(() => {
-    draw(carved([...round(FACE), across(FACE_END)], inFace), true);
-    draw(carved(knobLines(KNOB_UP), (p) => inKnob(KNOB_UP, p)), true);
-    draw(carved(knobLines(KNOB_LOW), (p) => inKnob(KNOB_LOW, p)), true);
+    draw(carved([...scrollLines.map(mirrored), ...cut], (p) => inScroll(flip(p)) && !underRising(p)));
+    draw(carved(faceLines, inFace), true);
+    draw([round(KNOB)], true);
   });
 
   // The ginkgo leaf: the blade, the right wing, and the left wing where it stands.
-  draw(carved([...disc(O, 100), ...disc(O, RING_OUT + GAP), upright(BLADE), upright(-BLADE)], (p) => vdist(O, p) < 100 && vdist(O, p) > RING_OUT + GAP && Math.abs(p[0]) < BLADE && p[1] < 0));
+  draw(carved([...disc(O, 100), upright(BLADE), upright(-BLADE), along(-CLEAR), across(-CLEAR)], (p) => vdist(O, p) < 100 && Math.abs(p[0]) < BLADE && U(p) < -CLEAR && W(p) < -CLEAR));
   const wing = carved(wingLines, inWing);
   draw(wing);
   draw(wing, true);

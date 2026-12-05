@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **祇園守 (`gion-mamori`).** Redrawn from frame 31 of the 1892 crest book (left page, third row, third column from the right), with every proportion read from that cell in place of the proportions of a present-day picture: a larger ring, round faces and knobs on the scrolls, three veins to each wing of the leaf, a round hook and a pointed cloud.
+
 ## [1.1.0] - 2026-12-06
 
 ### Added
