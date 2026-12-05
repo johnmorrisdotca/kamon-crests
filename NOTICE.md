@@ -965,6 +965,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 丸に隅立て四つ目 (`maru-ni-sumitate-yotsume`) was measured from frame 19 of the 1892 crest book (left page, fourth row, third column from the right). It was redrawn from that cell.
 
 丸に揚羽蝶 (`maru-ni-agehacho`) was measured from frame 34 of the 1892 crest book (left page, first row, first column from the right). It was redrawn from that cell.
+
+五本骨扇 (`gohonbone-ogi`) was measured from the fan of 五本骨日の丸扇 in frame 35 of the 1892 crest book (right page, third row, fourth column from the right), without its sun disc: the book has no cell for the plain fan. It was redrawn from that cell. 丸に五本骨扇 (`maru-ni-gohonbone-ogi`) is that fan in the package's ring; the book has no cell for it.
 並び矢 (`narabi-ya`) was measured from frame 29 of the 1892 crest book (right page, fourth row, fourth column from the right). It was redrawn from that cell.
 丸に並び矢 (`maru-ni-narabi-ya`) was measured from frame 29 of the 1892 crest book (left page, third row, first column from the right). It was redrawn from that cell.
 丸に違い矢 (`maru-ni-chigai-ya`) was measured from frame 29 of the 1892 crest book (left page, second row, first column from the right). It was redrawn from that cell.

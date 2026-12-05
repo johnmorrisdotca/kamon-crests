@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **五本骨扇 (`gohonbone-ogi`) and 丸に五本骨扇 (`maru-ni-gohonbone-ogi`).** Redrawn from the fan of 五本骨日の丸扇 in frame 35 of the 1892 crest book (right page, third row, fourth column from the right), without its sun disc, in place of the proportions of present-day pictures: the bones stand 28 degrees apart, the guard is broader, the butts are longer with round ends, and there is no rivet hole. The ringed fan is the same fan in the package's ring.
+
 ## [1.0.0] - 2026-12-03
 
 This is the first stable version. From here the package follows semantic versioning: a patch fixes without changing any drawing, a minor adds crests, redraws crests (always listed here and in `revisions.json`) and adds options, and a major removes an id or an export or breaks the API. A crest id is never removed. To keep a crest looking exactly as it does, pin an exact version: old versions stay on npm and on the CDN.
