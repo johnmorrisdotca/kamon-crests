@@ -29,27 +29,27 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Three vining hollyhocks · 三つ蔓葵 (`mitsu-tsuru-aoi`)
 
-Three pointed leaves face outwards around a round centre. Between each pair, a long curved vine ends in an open curl.
+Three hollyhock leaves point outward around a round centre, a third of a turn apart, each on a short stalk. Between each pair a long curved tendril leaves the centre and ends in an open curl, a white line between it and the leaves. A leaf is a heart: a round lobe each side of the stem and a side ruled from the tip to touch each lobe. A small curl stands beside the stem in each lobe, white veins are ruled from the curl to the edge, and a bud lies on the middle line.
 
-丸い中心のまわりに葵の葉を三枚置き、葉先を外へ向けます。となり合う葉の間から長い蔓を伸ばし、その先を輪のように巻きます。
+丸い中心のまわりに葵の葉を三枚、3分の1回転ずつ向きを変えて置き、葉先を外へ向け、短い茎で中心につなぎます。となり合う葉の間に、中心から長い蔓を伸ばし、先を巻いて開いた渦にし、葉との間に細い白線を残します。葉はハート形で、茎の両側に丸い裂片を一つずつ描き、葉先からそれぞれの裂片に接する直線を定規で引きます。それぞれの裂片の中の茎のそばに小さな渦を一つずつ置き、渦から葉の縁へ白い葉脈を引き、中央の線の上につぼみ形を置きます。
 
-Measured: The three branches turn with the intervening leaves. Each has a long bowed reach and an open curl about one leaf’s shoulder wide. The drawing uses the older hollyhock leaf and turns the three vine units equally around the centre.
+Measured: Measured from 三ッつるあふひ in frame 36 of the 1892 crest book (left page, fourth row, second column from the right), at the frame's full size. The unit is a hundredth of the leaf tips' reach from the middle, 1.58 pixels of the frame. Three leaves point outward at even thirds of a turn, the first upright, about a round middle; between them three tendrils leave the middle and end in open curls, drawn in the book as bold bands with a line down the middle and here as one black band each. The tendrils, the stalks and the middle are as they were, except that a tendril now stops a white line short of the lobes it passes and a stalk ends 1 past the foot of the notch between the lobes, in the leaf's ink. The book's crest stands off the centre of its cell and its three leaves differ a little; they are drawn alike. The leaf is read from the top leaf, about the point between its two curls, which stands 44 from the middle. Its tip is 56 above that point. Each lobe is a circle of radius 25 about a point 20 to the side and 2 up. The curl is read as about 6.5 in radius about a point 7 to the side, and struck 6 about a point 8.3 to the side so that the curls' white lines stay clear of each other and of the bud. The cell's bud runs from about 6 to 53 above the point between the curls and is 12 wide; here it is drawn from 7 to 50, so that the white line round it stays inside the tip and clear of the curls. Six veins a side leave the curl 15, 35, 55, 75, 95 and 118 degrees from the middle line. The book draws each vein as a small pointed blade and each curl as an open scroll; here a vein is one white line ruled from the curl to the edge, the veins read as evenly spread, and the curl is a struck arc with a hook, every white line the package's hair weight, 1.6 on the page.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, fourth row, second column from the right: 三ッつるあふひ (左頁、四段目、右から二列目「三ッつるあふひ」); public domain (保護期間満了); read 2026-11-27.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, fourth row, second column from the right: 三ッつるあふひ (左頁、四段目、右から二列目「三ッつるあふひ」); public domain (保護期間満了); read 2026-12-06.
 
-74 guides, 16 shapes, 139 steps.
+56 guides, 16 shapes, 92 steps.
 
 ## Round of three vining hollyhocks · 三つ蔓葵丸 (`mitsu-tsuru-aoi-maru`)
 
-Three hollyhock leaves turn sideways around an open centre. Each leaf has a sweeping stem and a short curling tendril by the round outer edge.
+Three hollyhock leaves lie sideways around an open centre inside a thin ring, a third of a turn apart, each turned the same way so that they chase one another round. Each leaf has a sweeping stem and a short curling tendril by the ring. A leaf is a heart: a round lobe each side of the stem and a side ruled from the tip to touch each lobe. A small curl stands beside the stem in each lobe, white veins are ruled from the curl to the edge, and a bud lies on the middle line.
 
-葵の葉を三枚、開いた中心のまわりに横向きに回します。葉から長い茎を伸ばし、丸い外縁には先を巻いた短い蔓を添えます。
+細い輪の内側に、葵の葉を三枚、開いた中心のまわりに3分の1回転ずつ向きを変えて横向きに置きます。三枚とも同じ向きに倒れ、輪に沿って互いを追いかけるように回ります。葉から長い茎を伸ばし、輪のそばには先を巻いた短い蔓を添えます。葉はハート形で、茎の両側に丸い裂片を一つずつ描き、葉先からそれぞれの裂片に接する直線を定規で引きます。それぞれの裂片の中の茎のそばに小さな渦を一つずつ置き、渦から葉の縁へ白い葉脈を引き、中央の線の上につぼみ形を置きます。
 
-Measured: The sideways leaves lie nearer the round edge, with curling tips following the enclosing curve. The printed centre is open. There is no separate hub.
+Measured: Measured from 三ッつるあふひ丸 in frame 36 of the 1892 crest book (left page, fourth row, fourth column from the right), at the frame's full size. The unit is a hundredth of the ring's outer radius, 1.57 pixels of the frame. Three leaves lie sideways inside a thin ring, chasing one another round it, each with a sweeping stem and a short curling tendril by the ring; the printed centre is open. The ring, the stems and the tendrils are as they were, except that a stem now ends half a unit inside its leaf's lobes. The cell is drawn freehand and its three leaves differ, so each number of a leaf's place and size is the mean of the three. The point between a leaf's curls stands 52.8, 48 and 61.3 from the middle: drawn 54, their mean. The three stand 13, 1.5 and 7 degrees short of even thirds of a turn from upright: drawn 7 short, a third of a turn apart. The tips are 60.2, 63.9 and 68.2 from that point: drawn 64, their mean. The leaves lie 92, 100.5 and 121 degrees round from the line out to them: drawn 104.5. Each lobe is drawn as a circle of radius 27.5 about a point 21.5 to the side and 2 up, read across the three leaves. The curl, the veins and the bud's width are not read from this cell but taken from 三ッつるあふひ, second column of the same row of the same page, whose leaf this cell's agree with: the curl 6 in radius, read there about a point 7 to the side and struck here 8.2 to the side so that its white line stays clear of the bud's, six veins a side 15, 35, 55, 75, 95 and 118 degrees from the middle line, and a bud 12 wide. The bud is drawn from 8 to 57 above the point between the curls, so that the white line round it stays inside the tip and clear of the curls. In the book the leaves' lobes run under the thin ring. Here the leaves and their places are drawn nine tenths of that size, so that a white line stands between the leaves and the ring. The book draws each vein as a small pointed blade and each curl as an open scroll; here a vein is one white line ruled from the curl to the edge, the veins read as evenly spread, and the curl is a struck arc with a hook, every white line the package's hair weight, 1.6 on the page.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, fourth row, fourth column from the right: 三ッつるあふひ丸 (左頁、四段目、右から四列目「三ッつるあふひ丸」); public domain (保護期間満了); read 2026-11-26.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, fourth row, fourth column from the right: 三ッつるあふひ丸 (左頁、四段目、右から四列目「三ッつるあふひ丸」); public domain (保護期間満了); read 2026-12-06.
 
-97 guides, 7 shapes, 149 steps.
+64 guides, 13 shapes, 92 steps.
 
 ## Three-part split hollyhock · 三つ割り葵 (`mitsu-wari-aoi`)
 
@@ -89,15 +89,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Six hollyhocks in a wheel · 六つ葵車 (`mutsu-aoi-guruma`)
 
-Six hollyhock leaves point outward around a round hub. Two slender stalks from each leaf form the spokes of the wheel.
+Six hollyhock leaves point outward around a round hub, a sixth of a turn apart, a white line between neighbours. Two slender spokes run from the hub to each leaf. A leaf is a heart: a round lobe each side of the stem and a side ruled from the tip to touch each lobe. A small curl stands beside the stem in each lobe, white veins are ruled from the curl to the edge, and a bud lies on the middle line.
 
-六枚の葵の葉を、丸い軸のまわりに葉先を外へ向けて置きます。葉の根元から細い茎を二本ずつ伸ばし、車の輻のように軸へつなぎます。
+六枚の葵の葉を、丸い中心のまわりに6分の1回転ずつ向きを変えて、葉先を外へ向けて置きます。となり合う葉の間には細い白線を残します。中心から葉ごとに細いスポークを二本ずつ伸ばします。葉はハート形で、茎の両側に丸い裂片を一つずつ描き、葉先からそれぞれの裂片に接する直線を定規で引きます。それぞれの裂片の中の茎のそばに小さな渦を一つずつ置き、渦から葉の縁へ白い葉脈を引き、中央の線の上につぼみ形を置きます。
 
-Measured: The print has six leaves at even turns and two narrow lines for each spoke. The leaf tips define the outer circle, with no enclosing ring. The drawing retains both stems for each of the six spokes.
+Measured: Measured from 六ッ葵車 in frame 36 of the 1892 crest book (left page, first row, first column from the right), at the frame's full size. The unit is 1.63 pixels of the frame: the leaf tips stand 97 from the middle. Six leaves point outward at even sixths of a turn, the first upright, about a round middle of radius 16, with two thin spokes to each leaf; the spokes and the middle are as they were, each spoke ending on the circle of the lobe it meets. The leaf is read from the top leaf, about the point between its two curls, which stands 63.5 from the middle. Its tip is 33.5 above that point. Each lobe is a circle about a point 17.5 to the side and 4.5 up; the book's is about 19 in radius and touches its neighbour's, and it is struck 18 so that a white line parts one leaf from the next. The side ruled from the tip to touch the lobe leaves the middle line at about 63 degrees, as the cell's does. The curl is a circle of radius 5, read about a point 8 to the side and 1.5 down and struck about a point 8.5 to the side and 1 down. The cell's bud is white and runs from about 2.5 to 31.5 above the point between the curls, about 9 wide; here it is drawn from 4 to 29 and 9 wide, so that the white line round it stays inside the tip and clear of the curls. Five veins a side leave the curl 22, 45, 68, 92 and 120 degrees from the middle line. The book draws each vein as a small pointed blade and each curl as an open scroll; here a vein is one white line ruled from the curl to the edge, the veins read as evenly spread, and the curl is a struck arc with a hook, every white line the package's hair weight, 1.6 on the page.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, first row, first column from the right: 六ッ葵車 (左頁、一段目、右から一列目「六ッ葵車」); public domain (保護期間満了); read 2026-11-27.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, first row, first column from the right: 六ッ葵車 (左頁、一段目、右から一列目「六ッ葵車」); public domain (保護期間満了); read 2026-12-06.
 
-133 guides, 13 shapes, 193 steps.
+37 guides, 25 shapes, 56 steps.
 
 ## Three hollyhock leaves in a circle · 丸に三つ葉葵 (`maru-ni-mitsuba-aoi`)
 
@@ -159,15 +159,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Three hollyhock leaves with swords · 剣三つ葵 (`ken-mitsu-aoi`)
 
-Three pointed hollyhock leaves face outwards around a round centre. A flared blade projects between each pair of leaves.
+Three hollyhock leaves point outward around a round centre, a third of a turn apart, each on a short stalk. A flared blade projects between each pair of leaves, a white line between it and the leaves. A leaf is a heart: a round lobe each side of the stem and a side ruled from the tip to touch each lobe. A small curl stands beside the stem in each lobe, white veins are ruled from the curl to the edge, and a bud lies on the middle line.
 
-丸い中心のまわりに葵の葉を三枚置き、葉先を外に向けます。となり合う葉の間には、先が広がった剣を一本ずつ伸ばします。
+丸い中心のまわりに葵の葉を三枚、3分の1回転ずつ向きを変えて置き、葉先を外に向け、短い茎で中心につなぎます。となり合う葉の間には、先が広がった剣を一本ずつ伸ばし、葉との間に細い白線を残します。葉はハート形で、茎の両側に丸い裂片を一つずつ描き、葉先からそれぞれの裂片に接する直線を定規で引きます。それぞれの裂片の中の茎のそばに小さな渦を一つずつ置き、渦から葉の縁へ白い葉脈を引き、中央の線の上につぼみ形を置きます。
 
-Measured: The three point-out leaves surround a small hub. Between them are three blades with narrow necks and wide shoulders near their outer points. The drawing reuses the published hollyhock leaf and aligns the leaves and blade points at equal turns.
+Measured: Measured from けん三ッあふひ in frame 36 of the 1892 crest book (left page, first row, second column from the right), at the frame's full size. The unit is a hundredth of the leaf tips' reach from the middle, 1.6 pixels of the frame. Three leaves point outward at even thirds of a turn, the first upright, about a round middle; between them are three blades with narrow necks and wide shoulders. The blades, the stalks and the middle are as they were, except that a blade now stops a white line short of the lobes either side of it and a stalk ends 1 past the foot of the notch between the lobes, in the leaf's ink. The leaf is read from the top leaf, about the point between its two curls, which stands 43 from the middle. Its tip is 57 above that point. Each lobe is a circle of radius 27 about a point 22 to the side and 10 up. The curl is a circle of radius 6, read about a point 9 to the side and struck 9.5 to the side. The cell's bud runs from about 2 to 53 above the point between the curls and is 10 wide; here it is drawn from 5 to 51, so that the white line round it stays inside the tip and clear of the curls. Six veins a side leave the curl 15, 35, 55, 75, 95 and 120 degrees from the middle line. The book draws each vein as a small pointed blade and each curl as an open scroll; here a vein is one white line ruled from the curl to the edge, the veins read as evenly spread, and the curl is a struck arc with a hook, every white line the package's hair weight, 1.6 on the page.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, first row, second column from the right: けん三ッあふひ (左頁、一段目、右から二列目「けん三ッあふひ」); public domain (保護期間満了); read 2026-11-27.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, first row, second column from the right: けん三ッあふひ (左頁、一段目、右から二列目「けん三ッあふひ」); public domain (保護期間満了); read 2026-12-06.
 
-66 guides, 16 shapes, 125 steps.
+51 guides, 16 shapes, 81 steps.
 
 ## Hollyhock in running water · 水に葵 (`mizu-ni-aoi`)
 
