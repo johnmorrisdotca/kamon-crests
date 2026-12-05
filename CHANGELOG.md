@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Changed
 
+- **六つ葵車 (`mutsu-aoi-guruma`), 剣三つ葵 (`ken-mitsu-aoi`), 三つ蔓葵 (`mitsu-tsuru-aoi`) and 三つ蔓葵丸 (`mitsu-tsuru-aoi-maru`).** The leaves are redrawn from each crest's own cell in frame 36 of the 1892 crest book, in place of a hollyhock leaf whose proportions came from a present-day picture: each is now a heart with a pointed tip, two round lobes, a curl beside the stem, veins ruled from the curl and a bud on the middle line, with its own cell's size and number of veins. The spokes, stalks, blades, tendrils and ring are as they were, but a blade or tendril now stops a white line short of the leaves, and in 三つ蔓葵丸 the leaves stand a white line inside the ring where the book's run under it. One leaf (`scripts/crests/drawn/aoi-book-leaf.ts`) serves the four.
 - **立ち葵 (`tachi-aoi`).** Redrawn from frame 36 of the 1892 crest book (left page, third row, third column from the right), with its own leaf and every proportion read from that cell in place of a present-day picture and the shared hollyhock leaf: the side leaves tilt upwards, the upright stem is 16 wide and the branches sweep into a broad trunk. 丸に立ち葵 (`maru-ni-tachi-aoi`) is not changed.
 
 ## [1.1.0] - 2026-12-06
