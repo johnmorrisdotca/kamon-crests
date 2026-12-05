@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **祇園守 (`gion-mamori`).** Redrawn from frame 31 of the 1892 crest book (left page, third row, third column from the right), with every proportion read from that cell in place of the proportions of a present-day picture: a larger ring, round faces and knobs on the scrolls, three veins to each wing of the leaf, a round hook and a pointed cloud.
+
 ## [1.0.0] - 2026-12-03
 
 This is the first stable version. From here the package follows semantic versioning: a patch fixes without changing any drawing, a minor adds crests, redraws crests (always listed here and in `revisions.json`) and adds options, and a major removes an id or an export or breaks the API. A crest id is never removed. To keep a crest looking exactly as it does, pin an exact version: old versions stay on npm and on the CDN.
