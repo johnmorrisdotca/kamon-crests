@@ -1,6 +1,6 @@
 import { WEIGHT } from "../../construct/builder.ts";
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, carve, circleThrough, disc, shortArc, thickArc, toPath } from "../../construct/compass.ts";
+import { DEG, angleOf, carve, circleThrough, disc, onCircle, shortArc, thickArc, toPath } from "../../construct/compass.ts";
 import { R } from "../../construct/geo.ts";
 import type { Piece, Placing, Region, V } from "../../construct/compass.ts";
 import { AOI_LEAF } from "./aoi.ts";
@@ -101,10 +101,10 @@ export function mitsuWariTachiAoiBuild(c: Builder): void {
 /**
  * 三ッつるあふひ丸 (frame 36, left page, fourth row, fourth column from the right), in hundredths of the ring's outer radius. The cell
  * is drawn freehand and its three leaves differ; the numbers are the mean of the three. The leaf's tip stands 64 above the point
- * between its curls, with a lobe of radius 27.5 and six veins a side. That point stands 54 from the middle, and the leaf lies
+ * between its curls, with a lobe of radius 27.5 and five blades a side. That point stands 54 from the middle, and the leaf lies
  * 104.5 degrees round from the line out to it, so the three chase one another round the ring.
  */
-const MARU_LEAF: BookLeaf = { tip: 64, lobe: { c: [21.5, 2], r: 27.5 }, curl: { c: [8.2, 0], r: 6 }, bud: { low: 8, high: 57, half: 6 }, veins: [15, 35, 55, 75, 95, 118] };
+const MARU_LEAF: BookLeaf = { tip: 64, lobe: { c: [21.5, 2], r: 27.5 }, curl: { c: [8.2, 0], r: 6 }, bud: { low: 8, high: 57, half: 6 }, veins: [16, 48, 70, 92, 114], blade: { share: 0.22, from: 6 } };
 const MARU_OUT = 54;
 /**
  * The first leaf's place, clockwise from upright: the book's three stand 13, 1.5 and 7 degrees short of even thirds of a turn, 7 in the
@@ -112,33 +112,60 @@ const MARU_OUT = 54;
  */
 const MARU_AT = -7;
 const MARU_LIE = -104.5;
-/** In the book the leaves' lobes run under the ring. Here the leaves and their places are drawn nine tenths of that size, so that a white line stands between them and the ring. */
-const MARU_K = (0.9 * R) / 100;
+/** The leaves are the book's size, and as in the book their outer lobes run under the ring: a leaf ends a white line short of the ring's inside. */
+const MARU_K = R / 100;
+const MARU_RING = 91.1;
+/** A leaf is drawn a fiftieth smaller than the mean of the book's three, in its place, so that a white line stands between it and the next. */
+const MARU_LEAF_K = 0.98 * MARU_K;
 /** The stems and tendrils are drawn this size, and a stem runs this far into its leaf's ink. */
 const MARU_VINE = 0.93;
 const MARU_VINE_LAP = 0.5;
+/**
+ * The stem's width, the radii of its tighter arc and its hook, and where the hook begins on the tighter arc: the angle that stands
+ * the hook nearest where it stood before the three arcs were made to touch. These are in the stem's own units, 0.93 of the cell's.
+ */
+const MARU_STEM = 5.5;
+const MARU_TIGHT = 15;
+const MARU_HOOK = 6.4;
+const MARU_HOOK_AT = 36.8 * DEG;
 
 export function mitsuTsuruAoiMaruBuild(c: Builder): void {
   c.precision(2);
   c.guideSpokes(3, 0, R);
-  const outer = [disc([0, 0], 96), disc([0, 0], 91.1)];
-  const parts = bookLeaf(MARU_LEAF, WEIGHT.hair / MARU_K);
-  // The stem ends a little inside its leaf's lobes, so that none of it shows through the leaf's white lines.
-  const at = aoiLocation(MARU_AT, MARU_OUT * MARU_K);
-  const lie = (MARU_AT + MARU_LIE) * DEG;
-  const under = parts.lobes.map((lobe) => {
-    const [x, y] = [lobe.c[0] * MARU_K, lobe.c[1] * MARU_K];
+  const outer = [disc([0, 0], 96), disc([0, 0], MARU_RING)];
+  // The ring lies over the leaves. In a leaf's own units the crest's middle stands at `middle`, and everything from a white line
+  // inside the ring outward is cut from the leaf; the left half is drawn mirrored, so its ring is mirrored too.
+  const lies = (MARU_AT + MARU_LIE) * DEG;
+  const from = aoiLocation(MARU_AT, MARU_OUT * MARU_K);
+  const middle: V = [(-from[0] * Math.cos(lies) + from[1] * Math.sin(lies)) / MARU_LEAF_K, (-from[0] * Math.sin(lies) - from[1] * Math.cos(lies)) / MARU_LEAF_K];
+  const ringOver = (centre: V): Region[] => {
+    const inside = (MARU_RING - WEIGHT.hair) / MARU_LEAF_K;
+    // Only the part of the ring's round that faces the leaf is needed: 100 degrees either side of the line to it.
+    const toLeaf = Math.atan2(-centre[1], -centre[0]);
 
-    return disc([(at[0] + x * Math.cos(lie) + y * Math.sin(lie)) / MARU_VINE, (at[1] - x * Math.sin(lie) + y * Math.cos(lie)) / MARU_VINE], (lobe.r * MARU_K - MARU_VINE_LAP) / MARU_VINE);
+    return [thickArc(centre, (inside + 200) / 2, 200 - inside, toLeaf - 100 * DEG, toLeaf + 100 * DEG)];
+  };
+  const parts = bookLeaf(MARU_LEAF, WEIGHT.hair / MARU_LEAF_K, ringOver(middle));
+  const left = bookLeaf(MARU_LEAF, WEIGHT.hair / MARU_LEAF_K, ringOver([-middle[0], middle[1]]));
+  // The stem ends a little inside its leaf's lobes, so that none of it shows through the leaf's white lines.
+  const under = parts.lobes.map((lobe) => {
+    const [x, y] = [lobe.c[0] * MARU_LEAF_K, lobe.c[1] * MARU_LEAF_K];
+
+    return disc([(from[0] + x * Math.cos(lies) + y * Math.sin(lies)) / MARU_VINE, (from[1] - x * Math.sin(lies) + y * Math.cos(lies)) / MARU_VINE], (lobe.r * MARU_LEAF_K - MARU_VINE_LAP) / MARU_VINE);
   });
+  // The stem is three arcs of one width, each touching the next: the long arc from the leaf, a tighter one, and the hook.
+  const long = circleThrough([-7, 52], [52, 65.5], 89, [22, -28]);
+  const bend = angleOf(long.c, [52, 65.5]);
+  const tight = onCircle(long.c, long.r - MARU_TIGHT, bend);
+  const hook = onCircle(tight, MARU_TIGHT - MARU_HOOK, MARU_HOOK_AT);
   const vine = carve([
-    curvedBand([-7, 52], [52, 65.5], 89, [22, -28], 3.9),
-    curvedBand([52, 65.5], [62, 62.2], 15, [54, 52], 3.9),
-    thickArc([58.7, 57], 6.4, 3.55, -151 * DEG, 58 * DEG),
+    thickArc(long.c, long.r, MARU_STEM, bend, angleOf(long.c, [-7, 52])),
+    thickArc(tight, MARU_TIGHT, MARU_STEM, MARU_HOOK_AT, bend),
+    thickArc(hook, MARU_HOOK, MARU_STEM, MARU_HOOK_AT - 209 * DEG, MARU_HOOK_AT),
   ], under);
   c.fill("hollyhock", toPath(outer, { k: 1 }), "evenodd");
   for (const turn of [0, 120, 240]) {
     c.fill("hollyhock", toPath(vine, { k: MARU_VINE, turn }), "evenodd");
-    fillBookLeaf(c, parts, { k: MARU_K, at: aoiLocation(turn + MARU_AT, MARU_OUT * MARU_K), turn: turn + MARU_AT + MARU_LIE });
+    fillBookLeaf(c, parts, { k: MARU_LEAF_K, at: aoiLocation(turn + MARU_AT, MARU_OUT * MARU_K), turn: turn + MARU_AT + MARU_LIE }, left);
   }
 }
