@@ -3178,6 +3178,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `janome-wa` name | 蛇の目輪 (じゃのめわ) | Snake's-eye ring |
 | `janome-wa` construction | 同じ中心に円を二つ描きます。外側は割付の円、内側は半径43.2で、外側の0.45倍です。二つの円の間が輪で、幅は52.8です。 | Two circles about the centre, the outer the layout circle and the inner of 43.2 across the radius, 0.45 of the outer: the ring is the black between them, 52.8 across. |
 | `janome-wa` source, place | 右頁、四段目、右から三列目「蛇の目輪」（寸法を測り、コンパスと定規で描いたもの） | right page, row 4, third column from the right: 蛇の目輪 (measured, and drawn with compass and ruler) |
+| `kokumochi-katabami` name | 石持ち片喰 (こくもちかたばみ) | Wood sorrel on a black disc |
+| `kokumochi-katabami` construction | 黒い円を打ち、そこから剣片喰を白く抜きます。ハート形の葉を三枚、その間に、縁を内側へ反らせて先を直線でとがらせた剣を三本、真ん中の小さな白い丸のまわりに置きます。丸と、葉や剣との間には、黒い線を残します。葉の付け根ごとに、小さな菱形を黒い線で引きます。 | Strike the black disc and cut a sword wood sorrel out of it in white: three heart-shaped leaves and, between them, three blades with hollow sides and ruled points, about a small white round. A black line parts the round from the leaves and blades. At the foot of each leaf a small lozenge is ruled in black line. |
+| `kokumochi-katabami` source, place | 右頁、四段目、右から一列目「石持片ばみ」 | right page, fourth row, first column from the right: 石持片ばみ |
 | `neji-wa` name | 捻じ輪 (ねじわ) | Twisted ring |
 | `neji-wa` construction | 中央に細い輪を打ち、その両側に丸みを帯びた斜めのひだを十六ずつ配します。各ひだの間を細く白く残し、外のひだは外へ、内のひだは中央の空きへ向けます。 | Strike the narrow central strip. Set sixteen slanted, rounded folds on each side, with white breaks between the folds. The outer caps face out and the inner caps face the opening. |
 | `neji-wa` source, place | 左頁、四段目、右から二列目「ねぢ輪」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, second column from the right: ねぢ輪 (measured, and drawn with compass and ruler) |
