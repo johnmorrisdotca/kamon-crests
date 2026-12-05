@@ -13,6 +13,7 @@
 import { crestName } from "./names.js";
 import { crest, crestSteps } from "./load.js";
 import type { Host } from "./element-controls.js";
+import type { Lang } from "./parts.js";
 import type { Construction, Exit } from "./render.js";
 
 /**
@@ -47,8 +48,8 @@ export const EXIT_NAMES: readonly Exit[] = ["fade", "scatter", "spin", "twirl", 
  * - `controls`: shows play and pause, step back and step forward, a scrubber across the steps, and the step's caption, under the crest.
  * - `color`: a CSS colour for the crest; left out, the text colour.
  * - `background`: a CSS colour for a square behind the crest.
- * - `label`: what a screen reader says. Left out, the crest's name, in English or Japanese by `lang`.
- * - `lang`: `en` or `ja`, the language of the name read out. Left out, the page's language where the element is.
+ * - `label`: what a screen reader says. Left out, the crest's name: Japanese when `lang` is Japanese, and English for every other language.
+ * - `lang`: `en`, `ja`, `zh-Hans`, `zh-Hant`, `de`, `fr`, `es` or `ko`, for the controls and the step caption. The name read out stays English or Japanese. Left out, the page's language where the element is. `zh-Hans`, `zh-CN`, `zh-SG` and `zh` are read as `zh-Hans`; `zh-Hant`, `zh-TW`, `zh-HK` and `zh-MO` as `zh-Hant`; `de`, `fr`, `es` and `ko` include their regional tags.
  * - `loading`: `lazy` (the default: loaded when it comes near the screen) or `eager`.
  *
  * @example
@@ -182,11 +183,35 @@ const warned = new Set<string>();
 let made: CustomElementConstructor | null = null;
 let counter = 0;
 
-const languageOf = (element: HTMLElement): "en" | "ja" => {
-  const tag = element.getAttribute("lang") || element.closest("[lang]")?.getAttribute("lang") || document.documentElement.lang || "en";
+/**
+ * The language a BCP 47 tag selects for the controls and the step caption.
+ *
+ * @param tag - A language tag, such as "fr-CA", "zh-TW" or "zh-Hans".
+ * @returns One of the eight languages; English when the tag is none of them.
+ *
+ * @example
+ * ```ts
+ * import { langOf } from "@johnmorrisdotca/kamon-crests/element";
+ *
+ * console.log(langOf("zh-TW")); // "zh-Hant"
+ * console.log(langOf("de-AT")); // "de"
+ * console.log(langOf("pt"));    // "en"
+ * ```
+ */
+export const langOf = (tag: string): Lang => {
+  const token = tag.trim().toLowerCase().replaceAll("_", "-");
+  if (token === "zh-hant" || token.startsWith("zh-hant-") || /^(zh-tw|zh-hk|zh-mo)\b/.test(token)) return "zh-Hant";
+  if (token === "zh" || token === "zh-hans" || token.startsWith("zh-hans-") || /^(zh-cn|zh-sg)\b/.test(token)) return "zh-Hans";
+  if (/^ja\b/.test(token)) return "ja";
+  if (/^de\b/.test(token)) return "de";
+  if (/^fr\b/.test(token)) return "fr";
+  if (/^es\b/.test(token)) return "es";
+  if (/^ko\b/.test(token)) return "ko";
 
-  return /^ja\b/i.test(tag) ? "ja" : "en";
+  return "en";
 };
+
+const languageOf = (element: HTMLElement): Lang => langOf(element.getAttribute("lang") || element.closest("[lang]")?.getAttribute("lang") || document.documentElement.lang || "en");
 
 const build = (): CustomElementConstructor => {
   const element = class KamonCrest extends HTMLElement {
@@ -489,7 +514,8 @@ const build = (): CustomElementConstructor => {
       if (this.hasAttribute("animate") && this.getAttribute("replay") !== "off" && !this.hasAttribute("tabindex")) this.setAttribute("tabindex", "0");
       const wantsMotion = this.hasAttribute("animate") && !(typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches);
       const load = async (): Promise<void> => {
-        const name = crestName(crestId, languageOf(this));
+        const spoken = languageOf(this);
+        const name = crestName(crestId, spoken === "ja" ? "ja" : "en");
         if (name === null) {
           this.missing(crestId, `no crest for the id "${crestId}" in this version of @johnmorrisdotca/kamon-crests`);
           return;
