@@ -27,9 +27,8 @@ const EDGE_CENTRE = nearest(circleCircle([0, REACH], EDGE, onCircle(CENTRE, NOTC
 const BEHIND = 57.5;
 const BEHIND_ASIDE = 24.5;
 const BEHIND_OUT = 42;
-/** The white round in the middle, and the dot left in it. */
-const ROUND = 5;
-const DOT = 2.5;
+/** The white round in the middle. */
+const ROUND = 4;
 /** A rib stops this far short of its tip. */
 const RIB_SHORT = 7;
 
@@ -64,8 +63,7 @@ export const mukoOmodakaBuild = (c: Builder): void => {
   c.guideCircle(C0, 96);
   c.guideCircle(C0, REACH);
   c.guideCircle(C0, NOTCH);
-  c.guideSpokes(6, 90, 96);
+  c.guideSpokes(6, 0, 96);
   c.fill("sword-leaf", toPath(carve([leaf(0)], [disc(CENTRE, ROUND), ...THIRDS.map((turn) => stepped(rib, turn))]), PLACING));
-  c.fill("sword-leaf", toPath([disc(CENTRE, DOT)], PLACING));
   c.fill("sword-leaf", toPath(carve(THIRDS.map((turn) => stepped(behind, turn)), [leaf(GAP), ...THIRDS.map((turn) => stepped(behindRib, turn))]), PLACING));
 };
