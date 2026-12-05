@@ -50,7 +50,7 @@ console.log(crest.at, crest.paused); // 3 true
 
 `step(n)` shows a still drawing: every guide struck so far and every shape drawn so far, with nothing half done. It resolves to the step it landed on. `play()` after it goes on with the next step, and from the last step it starts again. `at` is the index of the step the drawing is at, and `paused` says whether it is held.
 
-With `controls`, the same things are under the crest: a play and pause button, step back and step forward, a scrubber with one stop for each step (the first is the empty page), and the step's caption while the drawing is held. The words are English or Japanese by `lang`.
+With `controls`, the same things are under the crest: a play and pause button, step back and step forward, a scrubber with one stop for each step (the first is the empty page), and the step's caption while the drawing is held. The words follow `lang`: English, Japanese, Chinese (Simplified or Traditional), German, French, Spanish or Korean. The name read aloud stays English or Japanese.
 
 Keys, when the element has focus: Space holds the drawing or lets it go on, the left and right arrows step back and forward, and Enter draws it again from the start.
 
