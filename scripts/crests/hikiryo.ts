@@ -1,5 +1,6 @@
 // Bar crests (引両) from the 1892 crest book: bars across an eight-sided frame, and two bars crossed. Every shape is the space between full-length ruled lines, and every
 // proportion is a number measured from the book's own cell, never traced.
+import { nanatsuwariFutatsuHikiryoBuild } from "./drawn/nanatsuwari-futatsu-hikiryo.ts";
 import type { Builder } from "../construct/builder.ts";
 import { C0, CX, CY, Path, R, poly } from "../construct/geo.ts";
 import type { Pt } from "../construct/geo.ts";
@@ -152,4 +153,23 @@ export const maruNiHanareMitsuHikiryo = defineCrest({
       c.fill("line", new Path().M([CX - half(near), top]).L([CX + half(near), top]).A(clip, 0, 1, [CX + half(far), foot]).L([CX - half(far), foot]).A(clip, 0, 1, [CX - half(near), top]).Z());
     }
   },
+});
+
+export const nanatsuwariFutatsuHikiryo = defineCrest({
+  id: "nanatsuwari-futatsu-hikiryo",
+  name: { en: "Two bars in a ring, divided in seven", ja: "七つ割り二つ引両" },
+  reading: "ななつわりふたつひきりょう",
+  romaji: "nanatsuwari futatsu hikiryō",
+  frame: "ring-thick",
+  motifs: [{ motif: "line", count: 2, arrangement: "rows" }],
+  families: [],
+  aliases: ["七つ割二つ引", "七つ割二つ引両", "七つ割り二つ引き", "七ッワリ二ッ引"],
+  source: { ...cell(43, "left page, row 4, third column from the right: 七ッワリ二ッ引", "左頁、四段目、右から三列目「七ッワリ二ッ引」"), read: "2026-12-06" },
+  measured:
+    "The 1892 crest book's 七ッワリ二ッ引 (frame 43, left page, row 4, third column from the right), printed in outline: two circles and four level lines across the inner one. Here the ring between the two circles and the two bars between the lines are solid ink, and the bars run into the ring. Scale: the outer circle's middle line has radius 155 to 163 pixels in the full-size scan, 159 on average, set here at 96, 1.66 pixels to the unit. The inner circle has radius 112 to 117 pixels, 114 on average, 68.8 units; here it is 69, so the ring is 27 wide, a seventh of the whole crest across, which is what the name says, and 3 wider than the package's standard thick ring. The four lines stand 78, 24.5, 23 and 74.5 pixels above and below the centre, which is 47.1, 14.8, 13.9 and 45.0 units; here they are at 46 and 15 above and below, so each bar is 31 wide, the white between them 30, and the white caps above and below 23. The print is a little wider than it is tall, by about 3 units, and its lines slope down to the left by about 1 degree; here the circles are round and the lines level. If the round inside the ring were divided into five equal strips, the lines would stand at 13.8 and 41.4; the print's bars are wider than that and its caps narrower, and the print is followed. No other drawing was looked at for this crest.",
+  construction: {
+    en: "A broad ring, a seventh of the whole crest across. Four level lines are ruled across the round inside it, two above the centre and two the same distances below. The two bands between each pair are inked as bars and run into the ring; the middle band and the two caps are left white. The bars are a little wider than the white between them.",
+    ja: "太い輪を描きます。太さは家紋全体の幅の7分の1です。輪の内側の円を横切るように、定規で水平な線を四本引きます。中心の上に二本、下にも同じ距離のところに二本です。上の二本の間と、下の二本の間を塗って二本の棒にし、棒の両端は輪につなげます。真ん中の白と、いちばん上と下の白は、そのまま残します。棒は、間の白より少し太くします。",
+  },
+  build: nanatsuwariFutatsuHikiryoBuild,
 });
