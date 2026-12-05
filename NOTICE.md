@@ -882,9 +882,9 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 大内菊車 (`ouchi-kiku-guruma`) was measured from frame 39 of the 1892 crest book (right page, second row, second column from the right, 大内きく車).
 葉付き菊車 (`hatsuki-kiku-guruma`) was measured from frame 39 of the 1892 crest book (left page, third row, first column from the right, 葉つききく車).
 三つ葉裏本菊 (`mitsuba-ura-hon-giku`) was measured from frame 39 of the 1892 crest book (right page, third row, fourth column from the right, 三ッ葉うら本きく).
-三つ蔓葵 (`mitsu-tsuru-aoi`) was measured from frame 36 of the 1892 crest book (left page, fourth row, second column from the right, 三ッつるあふひ). Its leaf was redrawn from that cell.
+三つ蔓葵 (`mitsu-tsuru-aoi`) was measured from frame 36 of the 1892 crest book (left page, fourth row, second column from the right, 三ッつるあふひ). Its leaf, stalks, tendrils and round middle were redrawn from that cell.
 丸に中陰桐 (`maru-ni-chukage-kiri`) was measured from frame 39 of the 1892 crest book (right page, third row, first column from the right, 丸ニ中かげきり).
-三つ蔓葵丸 (`mitsu-tsuru-aoi-maru`) was measured from frame 36 of the 1892 crest book (left page, fourth row, fourth column from the right, 三ッつるあふひ丸). Its leaf was redrawn from that cell, with the curl, the veins and the bud's width of 三ッつるあふひ in the same row (second column from the right).
+三つ蔓葵丸 (`mitsu-tsuru-aoi-maru`) was measured from frame 36 of the 1892 crest book (left page, fourth row, fourth column from the right, 三ッつるあふひ丸). Its leaf, ring, stems and tendrils were redrawn from that cell, with the curl, the veins and the bud's width of 三ッつるあふひ in the same row (second column from the right).
 桐菱 (`kiri-bishi`) was measured from frame 38 of the 1892 crest book (left page, fourth row, third column from the right, 桐びし).
 笹菱 (`sasa-bishi`) was measured from frame 37 of the 1892 crest book (left page, third row, fourth column from the right, さゝひし).
 五つ唐鐶に井桁 (`itsutsu-karakan-ni-igeta`) was measured from frame 27 of the 1892 crest book (left page, first row, third column from the right, 五ッ唐環井げた).
