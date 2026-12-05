@@ -411,6 +411,15 @@ describe("a construction held at a step", () => {
     expect(stepCaption(step, icho, "ja")).toBe("ほかの位置にも時計回りに一つずつ、同じ円と線を描いて作る");
     expect(CREST_ELEMENT_ATTRIBUTES).toContain("controls");
   });
+
+  it("names a part in lower case after the colon in English, Spanish and French, and in its own case in German", () => {
+    const step = icho.steps.find((one) => one.op === "trace")!;
+    const name = (lang: "en" | "es" | "fr" | "de"): string => stepCaption(step, icho, lang).split(": ")[1];
+    expect(name("en")).toBe(name("en").toLowerCase());
+    expect(name("es")).toBe(name("es").charAt(0).toLowerCase() + name("es").slice(1));
+    expect(name("fr")).toBe(name("fr").charAt(0).toLowerCase() + name("fr").slice(1));
+    expect(name("de")).toBe(name("de").charAt(0).toUpperCase() + name("de").slice(1));
+  });
 });
 
 describe("the animated SVG", () => {

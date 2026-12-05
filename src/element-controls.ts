@@ -41,7 +41,7 @@ const WORDS: Record<Lang, { back: string; play: string; pause: string; forward: 
   "zh-Hant": { back: "上一步", play: "播放", pause: "暫停", forward: "下一步", step: "步驟" },
   de: { back: "Schritt zurück", play: "Wiedergabe", pause: "Pause", forward: "Schritt vor", step: "Schritt" },
   fr: { back: "Étape précédente", play: "Lecture", pause: "Pause", forward: "Étape suivante", step: "Étape" },
-  es: { back: "Paso atrás", play: "Reproducir", pause: "Pausa", forward: "Paso adelante", step: "Paso" },
+  es: { back: "Paso anterior", play: "Reproducir", pause: "Pausa", forward: "Paso siguiente", step: "Paso" },
   ko: { back: "이전 단계", play: "재생", pause: "일시 정지", forward: "다음 단계", step: "단계" },
 };
 

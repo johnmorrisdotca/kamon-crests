@@ -86,18 +86,18 @@ const CAPTIONS: Record<Lang, Record<CaptionKey, string>> = {
     under: "Vorzeichnung: ",
     centreOne: "die Mitte für Breite {width} markieren",
     centreMany: "die Mitten für Breite {width} markieren",
-    mark: "den Zirkel auf Breite {width} lassen und ihn von oben im Uhrzeigersinn um den Kreis führen, um die sechs Ecken zu markieren",
+    mark: "den Zirkel auf Breite {width} lassen und ihn von oben im Uhrzeigersinn auf dem Kreis abtragen, um die sechs Ecken zu markieren",
     ruleCentre: "mit dem Lineal die Geraden durch die Mitte ziehen, von Rand zu Rand, im Uhrzeigersinn",
     ruleParallel: "mit dem Lineal die parallelen Geraden ziehen, von Rand zu Rand, von oben nach unten",
     circle: "mit dem Zirkel einen Kreis schlagen",
-    gap: "die Zwischenkreise schlagen, wo ein Teil unter einem anderen hindurchgeht (Zirkel auf Breite {width}, seine Spitze auf {width})",
+    gap: "die Lückenkreise schlagen, wo ein Teil unter einem anderen hindurchgeht (Zirkel auf Breite {width}, seine Spitze auf {width})",
     strike: "den Zirkel auf Breite {width} stellen, die Spitze auf {width} setzen, den Kreis schlagen",
     trace: "Nur das Nötige nachziehen: {name}",
     thicken: "Die Kontur verdicken",
     fade: "Fertig: die Vorzeichnung ausradieren",
-    mirror: "Auf der anderen Seite das Spiegelbild bauen: dieselben Kreise und Geraden, dann die Tusche",
-    turn: "An jeder weiteren Stelle im Uhrzeigersinn bauen: dieselben Kreise und Geraden, dann die Tusche",
-    fill: "Ausfüllen: {name}",
+    mirror: "Auf der anderen Seite das Spiegelbild konstruieren: dieselben Kreise und Geraden, dann mit Tusche nachziehen",
+    turn: "Es an jeder weiteren Stelle im Uhrzeigersinn konstruieren: dieselben Kreise und Geraden, dann mit Tusche nachziehen",
+    fill: "Ausmalen: {name}",
   },
   fr: {
     place: "Place {n} sur {total}, dans le sens des aiguilles d'une montre : ",
@@ -118,21 +118,21 @@ const CAPTIONS: Record<Lang, Record<CaptionKey, string>> = {
     fill: "Remplir : {name}",
   },
   es: {
-    place: "Lugar {n} de {total}, en el sentido de las agujas del reloj: ",
+    place: "Posición {n} de {total}, en sentido horario: ",
     under: "Dibujo preparatorio: ",
     centreOne: "marcar el centro para la anchura {width}",
     centreMany: "marcar los centros para la anchura {width}",
-    mark: "dejar el compás en la anchura {width} y llevarlo por el círculo desde arriba, en el sentido de las agujas del reloj, para marcar las seis esquinas",
-    ruleCentre: "con la regla, trazar las rectas por el centro, de borde a borde, en el sentido de las agujas del reloj",
+    mark: "dejar el compás en la anchura {width} y llevarlo por el círculo desde arriba, en sentido horario, para marcar las seis esquinas",
+    ruleCentre: "con la regla, trazar las rectas por el centro, de borde a borde, en sentido horario",
     ruleParallel: "con la regla, trazar las rectas paralelas, de borde a borde, de arriba abajo",
     circle: "trazar un círculo con el compás",
     gap: "trazar los círculos del hueco, donde una pieza pasa bajo otra (compás en la anchura {width}, su punta en {width})",
     strike: "poner el compás en la anchura {width}, apoyar su punta en {width}, trazar el círculo",
-    trace: "Calcar solo lo necesario: {name}",
+    trace: "Repasar solo lo necesario: {name}",
     thicken: "Engrosar el contorno",
     fade: "Terminado: borrar el dibujo preparatorio",
-    mirror: "Construir su reflejo al otro lado: los mismos círculos y rectas, y luego la tinta",
-    turn: "Construirlo en cada otro lugar, en el sentido de las agujas del reloj: los mismos círculos y rectas, y luego la tinta",
+    mirror: "Construir su simétrico en el otro lado: los mismos círculos y rectas, y luego pasarlo a tinta",
+    turn: "Construirlo en cada uno de los demás lugares, en sentido horario: los mismos círculos y rectas, y luego pasarlo a tinta",
     fill: "Rellenar: {name}",
   },
   ko: {
@@ -188,7 +188,9 @@ export const stepCaption = (step: Step, construction: Construction, lang: Lang =
   const named = (part: string): string => {
     const name = termName(part, lang);
 
-    return lang === "en" ? name.toLowerCase() : name;
+    if (lang === "en") return name.toLowerCase();
+
+    return lang === "es" || lang === "fr" ? name.charAt(0).toLowerCase() + name.slice(1) : name;
   };
   const under = (key: CaptionKey, values: Record<string, string | number | undefined> = {}): string => say("under") + say(key, values);
   if (step.op === "centres") {
