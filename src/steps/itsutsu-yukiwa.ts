@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"A band about a plain round of white, its outer edge rising and falling in ten round bumps, a big one and a small one in turn. Every bump is a circle: the big ones reach the layout circle and the small ones stop a little inside it. Each big bump holds a small white round. One unit, a big bump with half a small bump either side, is built in full and stepped round five times, clockwise.","ja":"白い丸のまわりの帯で、外の縁には大小の丸い山が、かわるがわる十個並びます。山はどれも一つの円で、大きい山は外の円に届き、小さい山はそれより少し内側で止めます。大きい山には、それぞれ小さな丸を白く抜きます。大きい山一つと、その両側の小さい山の半分ずつを一組として作図し、時計回りに五回まわして置きます。"};
+const description: { en: string; ja: string } = {"en":"A band about a plain round of white, its outer edge rising and falling in ten round bumps, a big one and a small one in turn. Every bump is a circle: the big ones reach the layout circle and the small ones stop a little inside it. Each big bump holds a small white round. One unit, a big bump with half a small bump either side, is built in full and set round the centre a fifth of a turn apart, clockwise, five in all.","ja":"白い丸のまわりを帯が囲み、その外の縁には、大小の丸い山がかわるがわる十個並びます。山はどれも一つの円で、大きい山は外の円に届き、小さい山はそれより少し内側で止めます。大きい山には、それぞれ小さな丸を白く抜きます。大きい山一つと、その両側の小さい山の半分ずつを一組として作図し、時計回りに72度ずつまわして、全部で五組を並べます。"};
 
 export default construction;
 export { construction, description };
