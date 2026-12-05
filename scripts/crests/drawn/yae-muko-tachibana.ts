@@ -2,8 +2,8 @@
 // third column from the right): six pointed petals round a plain disc, a rib from the disc to the tip of each, and three short
 // arcs on the disc for the calyx.
 //
-// The frame: the centre at (0, 0), x to the right, y up, in the page's own units. A petal is the lens two circles share; each
-// circle is struck at the compass width EDGE from the petal's tip, where it cuts the circle of HUB about the centre. Each petal
+// The frame: the centre at (0, 0), x to the right, y up, in the page's own units. A petal is the lens two circles of width EDGE
+// share; each circle's centre is where the compass, set at EDGE on the petal's tip, cuts the circle of HUB about the centre. Each petal
 // lies over the next one clockwise, a white line clear of it, so one petal, cut by the one before it, is stepped round six times.
 // A white line is 2.5 wide.
 import type { Builder } from "../../construct/builder.ts";

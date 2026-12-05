@@ -23,7 +23,7 @@
 | 138 | `maru-ni-asa-no-ha` | 丸に麻の葉 | Hemp leaf in a circle | asa | frame | ring-medium | hemp-leaf ×6 | 849 |
 | 444 | `hosowa-ni-asa-no-ha` | 細輪に麻の葉 | Hemp foliage in a fine ring | asa | arrangement | ring-thin | hemp-foliage ×1 | 2237 |
 | 436 | `awa-no-maru` | 粟の丸 | Millet circle | awa | base | none | millet ×2 | 6715 |
-| 917 | `mitsu-awa` | 三つ粟 | Three millet heads | awa | arrangement | none | millet ×3 | 1014 |
+| 917 | `mitsu-awa` | 三つ粟 | Three millet heads | awa | arrangement | none | millet ×3 | 1011 |
 | 4 | `mitsu-icho` | 三つ銀杏 | Three ginkgo leaves | icho | base | none | ginkgo ×3 | 5633 |
 | 370 | `rokkaku-icho` | 六角銀杏 | Hexagonal ginkgo | icho | form | none | ginkgo ×3 | 5151 |
 | 369 | `itsutsu-icho` | 五つ銀杏 | Five ginkgo leaves | icho | count | none | ginkgo ×5 | 5764 |

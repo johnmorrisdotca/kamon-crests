@@ -5,8 +5,8 @@
 // The frame: the centre at (0, 0), x to the right, y up, in the page's own units. Each loaf is a white inside a band W wide: the
 // white of every loaf has a half-round top of radius TOP, and the band's outer edge is the circle W further out. A side loaf's
 // white is wider below its spur than above it; the step between is a flare, a circle touching the upper side. The band's spur
-// is where two circles cross, each touching one of the band's two outer sides. The left loaf is built, the middle one, and the
-// left loaf mirrored to the right.
+// is where two circles cross, each touching one of the band's two outer sides. The middle loaf, the topmost, is built first,
+// then the right one, then the right one mirrored to the left.
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
 import { carveWhere, disc, mirrored, seg, toPath, vdist } from "../../construct/compass.ts";
@@ -78,13 +78,13 @@ const outlines = (): Piece[] => {
 };
 
 const all = outlines();
-const leftLoaf = carveWhere(all, (p) => p[0] < SEAM + OVERLAP && ink(p));
+const rightLoaf = carveWhere(all, (p) => p[0] > -SEAM - OVERLAP && ink(p));
 const middleLoaf = carveWhere(all, (p) => Math.abs(p[0]) < -SEAM + OVERLAP && ink(p));
 
-/** Strikes the layout, inks the left loaf, the middle one, and the left one mirrored to the right. */
+/** Strikes the layout, inks the middle loaf, the right one, and the right one mirrored to the left. */
 export const mitsuAwaBuild = (c: Builder): void => {
   c.guideCircle(C0, 96);
-  c.fill("millet", toPath(leftLoaf, PLACING));
   c.fill("millet", toPath(middleLoaf, PLACING));
-  c.fill("millet", toPath(leftLoaf.map((loop) => loop.map(mirrored)), PLACING));
+  c.fill("millet", toPath(rightLoaf, PLACING));
+  c.fill("millet", toPath(rightLoaf.map((loop) => loop.map(mirrored)), PLACING));
 };

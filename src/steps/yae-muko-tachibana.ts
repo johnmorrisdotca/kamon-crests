@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Six pointed petals round a plain disc, each with a white rib from the disc nearly to its tip, and three short white arcs on the disc for the calyx. A petal is the lens two circles of one width share, each struck from the petal's tip. Each petal lies over the next one clockwise, a white line clear of it, so one petal is drawn and stepped round six times, clockwise.","ja":"無地の丸のまわりに、とがった花びらを六枚並べます。花びらには丸から先の近くまで白い筋を入れ、丸の上には萼を表す短い白い弧を三つ入れます。花びらは同じ幅の二つの円が重なるレンズ形で、どちらの円も花びらの先から描きます。どの花びらも時計回りに次の花びらの上に重なり、白い線一本分あけるので、一枚を作図して時計回りに六回まわして置きます。"};
+const description: { en: string; ja: string } = {"en":"Six pointed petals round a plain disc, each with a white rib from the disc nearly to its tip, and three short white arcs on the disc for the calyx. A petal is the lens two circles of one width share; each circle's centre is found with the compass set at that width on the petal's tip, where it cuts a circle about the crest's centre. Each petal lies over the next one clockwise, a white line clear of it, so one petal is drawn and stepped round six times, clockwise. The three marks are cut into the one disc.","ja":"無地の丸のまわりに、とがった花びらを六枚並べます。花びらには丸から先の近くまで白い筋を入れ、丸の上には萼を表す短い白い弧を三つ入れます。花びらは同じ幅の二つの円が重なるレンズ形です。それぞれの円の中心は、コンパスをその幅に開いて花びらの先に当て、家紋の中心のまわりの円と交わるところに取ります。どの花びらも時計回りに次の花びらの上に重なり、白い線一本分あけるので、一枚を作図して時計回りに六回まわして置きます。三つの印は、一枚の丸の中に白く抜きます。"};
 
 export default construction;
 export { construction, description };

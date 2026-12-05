@@ -2,7 +2,7 @@
 
 /**
  * The crest 三つ粟 (Three millet heads), `mitsu-awa`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 3 shapes, 1014 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 3 shapes, 1011 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M47 93.5a15.5 15.5 0 0 1 15.5-15.5 15.5 15.5 0 0 1 15.5 15.5v66a8 8 0 0 1-8 8h-18.5a8 8 0 0 1-8-8v-36.89a8 8 0 0 0 3.5-6.61v-22.5zm31-15.61a22 22 0 0 0-37.5 15.61v7a35 35 0 0 1-10.57 25.06 12 12 0 0 1 7.07 10.94v23a14.5 14.5 0 0 0 14.5 14.5h18.5a14.5 14.5 0 0 0 12-6.36v-136.79a22 22 0 0 0-4 12.65v34.39z\"/><path d=\"M80.5 169.5a14.5 14.5 0 0 0 4-10v-35.39a22 22 0 0 0 31 0v35.39a14.5 14.5 0 0 0 4 10v-136.19a22 22 0 0 0-39 0v136.19zm4-61v-65a15.5 15.5 0 0 1 15.5-15.5 15.5 15.5 0 0 1 15.5 15.5v65a15.5 15.5 0 0 1-15.5 15.5 15.5 15.5 0 0 1-15.5-15.5z\"/><path d=\"M153 93.5a15.5 15.5 0 0 0-15.5-15.5 15.5 15.5 0 0 0-15.5 15.5v66a8 8 0 0 0 8 8h18.5a8 8 0 0 0 8-8v-36.89a8 8 0 0 1-3.5-6.61v-22.5zm-31-15.61a22 22 0 0 1 37.5 15.61v7a35 35 0 0 0 10.57 25.06 12 12 0 0 0-7.07 10.94v23a14.5 14.5 0 0 1-14.5 14.5h-18.5a14.5 14.5 0 0 1-12-6.36v-136.79a22 22 0 0 1 4 12.65v34.39z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M80.5 169.5a14.5 14.5 0 0 0 4-10v-35.39a22 22 0 0 0 31 0v35.39a14.5 14.5 0 0 0 4 10v-136.19a22 22 0 0 0-39 0v136.19zm4-61v-65a15.5 15.5 0 0 1 15.5-15.5 15.5 15.5 0 0 1 15.5 15.5v65a15.5 15.5 0 0 1-15.5 15.5 15.5 15.5 0 0 1-15.5-15.5z\"/><path d=\"M130 167.5a8 8 0 0 1-8-8v-66a15.5 15.5 0 0 1 15.5-15.5 15.5 15.5 0 0 1 15.5 15.5v22.5a8 8 0 0 0 3.5 6.61v36.89a8 8 0 0 1-8 8h-18.5zm0 6.5h18.5a14.5 14.5 0 0 0 14.5-14.5v-23a12 12 0 0 1 7.07-10.94 35 35 0 0 1-10.57-25.06v-7a22 22 0 0 0-37.5-15.61v-34.39a22 22 0 0 0-4-12.65v136.79a14.5 14.5 0 0 0 12 6.36z\"/><path d=\"M70 167.5a8 8 0 0 0 8-8v-66a15.5 15.5 0 0 0-15.5-15.5 15.5 15.5 0 0 0-15.5 15.5v22.5a8 8 0 0 1-3.5 6.61v36.89a8 8 0 0 0 8 8h18.5zm0 6.5h-18.5a14.5 14.5 0 0 1-14.5-14.5v-23a12 12 0 0 0-7.07-10.94 35 35 0 0 0 10.57-25.06v-7a22 22 0 0 1 37.5-15.61v-34.39a22 22 0 0 1 4-12.65v136.79a14.5 14.5 0 0 1-12 6.36z\"/></svg>";
 
 export default svg;
 export { svg };
