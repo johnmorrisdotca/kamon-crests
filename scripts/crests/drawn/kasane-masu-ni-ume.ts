@@ -4,8 +4,8 @@
 //
 // The frame: the centre at (0, 0), x to the right, y up, in the page's own units. Both squares' corners stand on the same two
 // circles: the upright square's on the diagonals, the turned one's on the upright and level lines. Where they cross, the band
-// beneath stops a white gap short of the band on top; going round clockwise from the top, the turned band is on top at the
-// first crossing, the upright band at the next, and so on.
+// beneath stops a white gap short of the band on top; going round clockwise from the top, the upright band is on top at the
+// first crossing, the turned band at the next, and so on.
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
 import { DEG, carve, carveWhere, circleThrough, disc, seg, shortArc, thickArc, toPath } from "../../construct/compass.ts";

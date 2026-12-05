@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Two square bands of one size, one upright and one turned an eighth of a turn, their corners on the same two circles, are woven over and under: going round, each lies on top at every other crossing, and the band beneath stops a narrow white short of it. Inside them a plum blossom of five round petals has its five-pointed calyx and a short curved stalk left white.","ja":"同じ大きさの正方形の枡の枠を二つ、一つは辺を上下左右に、もう一つは八分の一回して角を上下左右に向けて置きます。角はどちらも同じ二つの円の上にあります。二つの枠は交わるところで上と下を交互に組み、下になる枠は上の枠の手前で細い白をあけて止めます。内側に、丸い花びら五枚の梅を一輪置き、五つにとがったがくと、短く曲がった柄を白く抜きます。"};
+const description: { en: string; ja: string } = {"en":"Two square bands of one size, one upright and one turned an eighth of a turn, their corners on the same two circles, are woven over and under: going round, each lies on top at every other crossing, and the band beneath stops a narrow white short of it. Inside them a plum blossom of five round petals has its five-pointed calyx and a short curved stalk left white.","ja":"同じ大きさの正方形の枡の枠を二つ、一つは辺を上下左右に向け、もう一つは八分の一回転させて角を上下左右に向けて置きます。どちらの枠も、角は同じ二つの円の上にあります。二つの枠は、交わるところごとに上と下が入れかわるように組み、下になる枠は、上の枠の縁から細い白を残して止めます。内側に、丸い花びら五枚の梅を一輪置き、五つの先がとがったがくと、短く曲がった柄を白く抜きます。"};
 
 export default construction;
 export { construction, description };
