@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **向こう沢瀉 (`muko-omodaka`).** The front-facing water plantain: a leaf of three pointed lobes with a rib to each tip, and the tip of a leaf behind in each notch. Measured from frame 14 of the 1892 crest book.
+
 ## [1.1.0] - 2026-12-06
 
 ### Added
