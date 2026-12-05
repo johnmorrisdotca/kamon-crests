@@ -6,6 +6,11 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **八重向こう橘 (`yae-muko-tachibana`).** A double tachibana seen from the front: six pointed petals round a plain disc, a white rib in each, three short white marks on the disc for the calyx. Measured from frame 20 of the 1892 crest book.
+- **三つ粟 (`mitsu-awa`).** Three millet heads: three upright loaves in one band, the middle one tall, the two at the sides lower and wider below, each side one with a sharp spur on its outer edge. Measured from frame 35 of the 1892 crest book.
+
 ### Fixed
 
 - **The upright widths ruler stays inside the picture.** For a crest with four or more compass widths wider than the ruler holds to scale, the top of the bar and its highest numbers ran off the top of the picture. The ticks past the break now stand closer together, the last one at 188 or under, so the bar and the widest width's number are always shown. A crest with exactly three such widths was not cut off, and its last two ticks move a little (the last from 190 to 188); a crest with two or fewer is unchanged. No crest's drawing changes.
