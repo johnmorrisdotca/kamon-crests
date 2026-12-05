@@ -375,6 +375,7 @@
   "kokumochi-jushi-giku": [{"revision":1,"version":"0.26.0","hash":"daba92878bd74239"}],
   "kokumochi-kikyo": [{"revision":1,"version":"0.29.0","hash":"daaaa1077adef680"}],
   "kokumochi-mitsu-fundo": [{"revision":1,"version":"0.33.0","hash":"b37bd12264507b35"}],
+  "kokumochi-musubi-karigane": [{"revision":1,"version":"next","hash":"c00a22208a088535"}],
   "kokumochi-tachibana": [{"revision":1,"version":"0.34.0","hash":"bbb2190bd68a6fe4"}],
   "kokumochi-tsuta": [{"revision":1,"version":"0.30.0","hash":"200d6e9638286cf9"}],
   "kokumochi-uri": [{"revision":1,"version":"0.30.0","hash":"eb53920b4fda9a01"}],

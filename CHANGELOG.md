@@ -10,6 +10,7 @@ All notable changes to this project are written here. The format follows
 
 - **結び雁金 (`musubi-karigane`).** The Sanada house's knotted wild goose: its right wing runs on over the left, down and round as one band, and tucks back under itself, with a small round eye in the knot. Measured from frame 17 of the 1892 crest book.
 - **丸に結び雁金 (`maru-ni-musubi-karigane`).** The knotted wild goose in a ring, from its own cell: its wings lie almost level and run into the ring, and the loop of its knot is an upright oval. Measured from frame 17 of the 1892 crest book.
+- **石持ち結び雁金 (`kokumochi-musubi-karigane`).** The knotted wild goose left white on a black disc, from its own cell: a large head, and three white pieces with black ground between them. Measured from frame 18 of the 1892 crest book.
 
 ## [1.0.0] - 2026-12-03
 

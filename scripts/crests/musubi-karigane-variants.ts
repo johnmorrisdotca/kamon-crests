@@ -1,5 +1,6 @@
 // More knotted wild geese of the 1892 crest book, each struck from its own cell.
 import { SHINSEN_MONCHO } from "./books.ts";
+import { kokumochiMusubiKariganeBuild } from "./drawn/kokumochi-musubi-karigane.ts";
 import { maruNiMusubiKariganeBuild } from "./drawn/maru-ni-musubi-karigane.ts";
 import type { CrestDef } from "./types.ts";
 import { defineCrest } from "./util.ts";
@@ -30,4 +31,23 @@ export const maruNiMusubiKarigane = defineCrest({
     ja: "本の図と同じ太さの輪の中に、体を一回結んだ形の飛ぶ雁を入れます。翼はほぼ水平で、先は輪につながります。一つの円が右の翼の上の縁になり、そのまま首の上を通ります。そこへ結び目の輪の左側の円が内側から接し、縁はそこからその円の弧に切り替わります。結び目の輪は三つの円でできた卵形で、左右の円と、その両方に内側から接する下の円です。右の翼の下の縁が結び目の輪に入る点から、結び目の小さな丸い穴に触れるまで、白い線を定規で引きます。穴は、この線の先に下がる形になります。左の翼は別の二つの円の間にあり、帯の手前で白い線を残して止まります。頭は両方の翼の後ろにある円で、目は白い輪、頬は弧です。くちばしは直線で引き、付け根と口に白い線を入れます。",
   },
   build: maruNiMusubiKariganeBuild,
+});
+
+export const kokumochiMusubiKarigane = defineCrest({
+  id: "kokumochi-musubi-karigane",
+  name: { en: "Knotted wild goose on a black disc", ja: "石持ち結び雁金" },
+  reading: "こくもちむすびかりがね",
+  romaji: "kokumochi musubi karigane",
+  frame: "none",
+  motifs: [{ motif: "goose", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["石持結び雁金", "石持むすび雁金"],
+  source: cell(18, "right page, row 2, third column from the right: 石持むすび雁金", "右頁、二段目、右から三列目「石持むすび雁金」"),
+  measured:
+    "The 1892 crest book's 石持むすび雁金 (frame 18, right page, row 2, third column from the right), printed in outline. Its disc is about 307 pixels across between the middles of its printed line, which is set on the layout circle, 0.63 of a unit to the pixel. 石持ち is a black disc with the crest left white on it, so the disc is ink here and the goose is paper, and each printed line inside the goose is a black line 2 wide. The goose is measured from this cell alone: its head is large and it is in three pieces. Circles were fitted to the middle of the printed lines and rounded to whole numbers on the page's grid: the band's upper edge a circle of radius 82 about (31, -47), the right wing's lower edge 49 about (63, -33), the loop 52 with its centre 34 below the disc's and placed so that it touches the band's circle from inside (about 4 to the right of the axis), the eye of the knot 9 about (2, -29), the left wing's upper edge 77 about (-29, -47), the head 43 about (-1, 38) and the hollow under it 54 about (26, -13). The left wing's two lower edges and the line under the throat are straight in the print and are ruled through (-92, -5) and (-46, 5), (-42, 5) and (-17, 27), and (-31, 36) and (-9, 31). The print draws the seam from the wing's lower edge to the eye of the knot as two lines side by side, and the eye of the knot as a drop; here the seam is one ruled black line and the eye a round dot of the drop's width. The black ground between the three pieces is as wide as the print leaves it between their outlines, 4 to 6 units; it comes from the pieces' own measured edges. The eye is a black ring of radius 7 and 2 wide about a dot of radius 3 at (-11, 62), as printed. The beak is ruled from its point at (-62, 40) to the head's circle and to (-34, 37) under the throat. The print hatches it; here it is left white, with black lines from the corner of the mouth at (-26, 46) to where the beak's edges leave the head, and a black line for the mouth that ends at (-52, 42). No other drawing was looked at for this crest.",
+  construction: {
+    en: "A black disc, with a wild goose left white on it whose body is tied in one turn of a knot. The goose is in three pieces with black ground between them. One circle gives the upper edge of the right wing; it runs on over the left side, where the circle of the loop touches it from inside and takes over. A second circle gives the right wing's lower edge. From the point where that edge enters the loop, a black seam is ruled to touch the small round eye of the knot, so that the eye hangs from the seam's end. The left wing lies under a circle and above two ruled lines that meet in a corner. The head is a large circle, hollowed underneath by another circle and cut by a line ruled under the throat. Its eye is a black ring about a dot. The beak is ruled, with a black line at its root and one for the mouth.",
+    ja: "黒い円の中に、体を一回結んだ形の雁を白く抜きます。雁は三つに分かれ、間に黒地が残ります。一つの円が右の翼の上の縁になり、そのまま左側へ回ります。そこへ結び目の輪の円が内側から接し、縁はそこから輪の円の弧に切り替わります。もう一つの円が右の翼の下の縁です。その縁が輪に入る点から、結び目の小さな丸い穴に触れるまで、黒い線を定規で引きます。穴は、この線の先に下がる形になります。左の翼は一つの円の下にあり、下側は角で交わる二本の直線です。頭は大きな円で、下を別の円でくぼませ、のどの下を直線で切ります。目は黒い輪と点です。くちばしは直線で引き、付け根と口に黒い線を入れます。",
+  },
+  build: kokumochiMusubiKariganeBuild,
 });

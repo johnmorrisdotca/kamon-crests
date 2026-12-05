@@ -2014,7 +2014,10 @@
       ]
     },
     "18-R-2-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kokumochi-musubi-karigane"
+      ]
     },
     "18-R-2-4": {
       "status": "drawn",
@@ -6389,8 +6392,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 827,
-      "missing": 385,
+      "drawn": 828,
+      "missing": 384,
       "held": 84
     },
     "frames": {
@@ -6474,8 +6477,8 @@
       },
       "18": {
         "cells": 32,
-        "drawn": 27,
-        "missing": 5,
+        "drawn": 28,
+        "missing": 4,
         "held": 0
       },
       "19": {
@@ -6794,8 +6797,8 @@
       },
       "18R": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 5,
+        "drawn": 12,
+        "missing": 4,
         "held": 0
       },
       "18L": {
