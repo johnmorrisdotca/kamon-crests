@@ -383,6 +383,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 66 guides, 3 shapes, 79 steps.
 
+## Three split plum bowls · 三つ割り梅鉢 (`mitsuwari-umebachi`)
+
+Three plum bowls stand with their middles on the enclosing circle, a third of a turn apart, and the circle cuts each in half. Of each bowl three petal discs show, the one that points inward and one to each side of it, with half of its middle disc and of the ring of small tiles round it. The three petals that point inward meet round the centre.
+
+梅鉢を三つ、真ん中を外の円の上に置いて、3分の1回転ずつ回して並べます。外の円で、それぞれを半分に切ります。梅鉢ごとに見えるのは、内側を向く花びらの円と、その両側の花びらの円、それに真ん中の円と、そのまわりの小さな板の輪の半分です。内側を向く三つの花びらが、中心のまわりに集まります。
+
+Measured: From the cell, where the enclosing circle is 94: the three inner petals are discs of radius 31.0 to 32.7 (ours 31.5) with their centres 37.6 to 39.8 from the centre (ours 38.5), and the middle of each bowl stands on the enclosing circle. The middle disc is about 11 (ours 11). The tiles reach from about 12 to 23, where they share a line with the petal; ours reach from 13.5 to 21.5, a white line short of it. Their points reach about 26 (ours 26). The print's bowls and tiles are uneven; ours is the same three ways.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, first row, third column from the right: 三ッワリむめばち (左頁、一段目、右から三列目「三ッワリむめばち」); public domain (保護期間満了); read 2026-12-06.
+
+27 guides, 3 shapes, 37 steps.
+
 ## Peeping plum bowl · 覗き梅鉢 (`nozoki-umebachi`)
 
 Three petals peek up above the lower rim. The middle petal is a disc and the next two are clipped by the circle inside the ring. Only the top of the heart and a few short rays show.

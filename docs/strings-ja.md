@@ -602,6 +602,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsumori-ume` name | 三つ盛り梅 (みつもりうめ) | Three clustered plum blossoms |
 | `mitsumori-ume` construction | 三つの梅を、どれも上向きのまま三角形の頂点に置きます。梅は一つずつ、上に三つの丸いふくらみ、下に二枚の小さな花びらを置き、細い白いしべを扇状に九本広げます。 | Three upright plums stand on a triangle. Each has a crown of three rounded lobes, two smaller petals below, and nine white rays that open like a fan. |
 | `mitsumori-ume` source, place | 左頁、四段目、右から四列目「三ッ盛むめ」 | left page, fourth row, fourth column from the right: 三ッ盛むめ |
+| `mitsuwari-umebachi` name | 三つ割り梅鉢 (みつわりうめばち) | Three split plum bowls |
+| `mitsuwari-umebachi` construction | 梅鉢を三つ、真ん中を外の円の上に置いて、3分の1回転ずつ回して並べます。外の円で、それぞれを半分に切ります。梅鉢ごとに見えるのは、内側を向く花びらの円と、その両側の花びらの円、それに真ん中の円と、そのまわりの小さな板の輪の半分です。内側を向く三つの花びらが、中心のまわりに集まります。 | Three plum bowls stand with their middles on the enclosing circle, a third of a turn apart, and the circle cuts each in half. Of each bowl three petal discs show, the one that points inward and one to each side of it, with half of its middle disc and of the ring of small tiles round it. The three petals that point inward meet round the centre. |
+| `mitsuwari-umebachi` source, place | 左頁、一段目、右から三列目「三ッワリむめばち」 | left page, first row, third column from the right: 三ッワリむめばち |
 | `nozoki-umebachi` name | 覗き梅鉢 (のぞきうめばち) | Peeping plum bowl |
 | `nozoki-umebachi` construction | 輪の下の縁から花びらを三枚のぞかせます。中央の花びらは円で、両脇の花びらは輪の内側の円で切ります。丸い中心の上端と短いしべだけを見せます。 | Three petals peek up above the lower rim. The middle petal is a disc and the next two are clipped by the circle inside the ring. Only the top of the heart and a few short rays show. |
 | `nozoki-umebachi` source, place | 左頁、二段目、右から三列目「のぞきむめばち」 | left page, second row, third column from the right: のぞきむめばち |
