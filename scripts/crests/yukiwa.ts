@@ -1,3 +1,5 @@
+import { SHINSEN_MONCHO } from "./books.ts";
+import { itsutsuYukiwaBuild } from "./drawn/itsutsu-yukiwa.ts";
 import { kokumochiYukiwaBuild } from "./drawn/kokumochi-yukiwa.ts";
 import { hanagurumaYukiwaBuild } from "./drawn/hanaguruma-yukiwa.ts";
 import { harukazeSnow, iwakazeSnow, kumoSnow, springSnow, tsuraraSnow } from "./drawn/yukiwa-variants.ts";
@@ -127,4 +129,23 @@ export const haruNoYuki = defineCrest({
     ja: "幅の広い雪の裂片を六つ並べ、先を丸くします。裂片の間は内へ曲げ、中央には丸い穴を残します。",
   },
   build: springSnow,
+});
+
+export const itsutsuYukiwa = defineCrest({
+  id: "itsutsu-yukiwa",
+  name: { en: "Snow ring of five", ja: "五つ雪輪" },
+  reading: "いつつゆきわ",
+  romaji: "itsutsu yukiwa",
+  frame: "none",
+  motifs: [{ motif: "snow-ring", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["五ッ雪輪", "snow ring of five ears"],
+  construction: {
+    en: "A band about a plain round of white, its outer edge rising and falling in ten round bumps, a big one and a small one in turn. Every bump is a circle: the big ones reach the layout circle and the small ones stop a little inside it. Each big bump holds a small white round. One unit, a big bump with half a small bump either side, is built in full and stepped round five times, clockwise.",
+    ja: "白い丸のまわりの帯で、外の縁には大小の丸い山が、かわるがわる十個並びます。山はどれも一つの円で、大きい山は外の円に届き、小さい山はそれより少し内側で止めます。大きい山には、それぞれ小さな丸を白く抜きます。大きい山一つと、その両側の小さい山の半分ずつを一組として作図し、時計回りに五回まわして置きます。",
+  },
+  measured:
+    "From the cell, in its pixels (1.567 to a unit, the big bumps' outer edge on the layout circle), with the band inked from the outer edge of its outer line to the middle of its inner line, as for 雪輪. The inner line is a circle 110.7 from its centre, so 70.6 (ours 70.5). The outer line's own centre is about 6.4 pixels, 4 units, above the inner circle's; ours are one centre. About its own centre the outer edge rises and falls in five big bumps and five small ones in turn: the big bumps 41 to 50 degrees wide (mean 46, ours 46.6), reaching 95 to 96.9 (ours 96); the small ones 23 to 29 degrees wide (mean 26, ours 25.4), reaching 93.1 to 96.6 (mean 94.6, ours 94.5); the notches 87.7 to 91.8 out (mean 88.7, ours 89.7). Fitted one by one, the big bumps are circles of radius 46.5 to 57.7 whose centres stand 38.6 to 50.5 out (ours 53 at 43), and the small ones of radius 27.4 to 38.5 standing 56 to 65.6 out (ours 31 at 63.5). Each big bump holds a small loop of line whose inside is white: 83.5 to 84.5 out (ours 84), about 11.8 across from line middle to line middle (ours a white round of radius 6), the five within 4.3 degrees of exact fifths (ours on them). The print's lines are about 3 wide.",
+  source: { ...SHINSEN_MONCHO, frame: 15, place: { en: "right page, first row, fourth column from the right: 五ッ雪輪", ja: "右頁、一段目、右から四列目「五ッ雪輪」" }, read: "2026-12-06", measured: true },
+  build: itsutsuYukiwaBuild,
 });

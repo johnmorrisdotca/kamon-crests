@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **五つ雪輪 (`itsutsu-yukiwa`).** A snow ring of five: a band about a round of white, its outer edge in five big bumps and five small ones, a small white round in each big bump. Measured from frame 15 of the 1892 crest book.
+
 ## [1.1.0] - 2026-12-06
 
 ### Added

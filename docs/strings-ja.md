@@ -1905,6 +1905,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `harukaze-no-yukiwa` name | 春風の雪輪 (はるかぜのゆきわ) | Spring wind snow ring |
 | `harukaze-no-yukiwa` construction | 弧をつないで細い葉形を六つ作ります。それぞれ肩を少しふくらませ、となりとの間の丸いくぼみに向かって細くします。 | Shape six narrow leaf-like lobes with compass arcs. Each broadens at the shoulder and narrows to the rounded inlet between neighbouring lobes. |
 | `harukaze-no-yukiwa` source, place | 左頁、一段目、右から三列目「春風の雪ワ」（寸法を測り、コンパスと定規で描いたもの） | left page, first row, third column from the right: 春風の雪ワ (measured, and drawn with compass and ruler) |
+| `itsutsu-yukiwa` name | 五つ雪輪 (いつつゆきわ) | Snow ring of five |
+| `itsutsu-yukiwa` construction | 白い丸のまわりの帯で、外の縁には大小の丸い山が、かわるがわる十個並びます。山はどれも一つの円で、大きい山は外の円に届き、小さい山はそれより少し内側で止めます。大きい山には、それぞれ小さな丸を白く抜きます。大きい山一つと、その両側の小さい山の半分ずつを一組として作図し、時計回りに五回まわして置きます。 | A band about a plain round of white, its outer edge rising and falling in ten round bumps, a big one and a small one in turn. Every bump is a circle: the big ones reach the layout circle and the small ones stop a little inside it. Each big bump holds a small white round. One unit, a big bump with half a small bump either side, is built in full and stepped round five times, clockwise. |
+| `itsutsu-yukiwa` source, place | 右頁、一段目、右から四列目「五ッ雪輪」 | right page, first row, fourth column from the right: 五ッ雪輪 |
 | `iwakaze-no-yukiwa` name | 岩風の雪輪 (いわかぜのゆきわ) | Iwakaze snow ring |
 | `iwakaze-no-yukiwa` construction | 丸い中心のまわりに、コンパスで作るレンズ形と、直線で作る細い棒を三つずつ交互に置きます。レンズ形の先は外円に届かせ、丸い中心との間に細い白いすき間を残します。いちばん上は直線の棒です。 | Three compass lenses alternate with three straight spokes around a round centre. Each lens reaches the outer circle, and a thin white gap parts it from the centre. The uppermost arm is a straight spoke. |
 | `iwakaze-no-yukiwa` source, place | 左頁、二段目、右から三列目「岩風のゆきワ」（寸法を測り、コンパスと定規で描いたもの） | left page, row 2, third column from the right: 岩風のゆきワ (measured, and drawn with compass and ruler) |
