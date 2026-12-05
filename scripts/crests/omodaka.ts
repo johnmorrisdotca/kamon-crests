@@ -1,3 +1,4 @@
+import { dakiOmodakaBuild } from "./drawn/daki-omodaka.ts";
 import { dakiawaseOmodakaBuild, nagatoOmodakaBuild } from "./drawn/omodaka.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
@@ -34,4 +35,23 @@ export const nagatoOmodaka = defineCrest({
   build(c) {
     nagatoOmodakaBuild(c);
   },
+});
+
+export const dakiOmodaka = defineCrest({
+  id: "daki-omodaka",
+  name: { en: "Embracing arrowheads", ja: "抱き沢瀉" },
+  reading: "だきおもだか",
+  romaji: "daki omodaka",
+  frame: "none",
+  motifs: [{ motif: "sword-leaf", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["だき沢瀉", "抱き澤瀉"],
+  source: { ...SHINSEN_MONCHO, frame: 14, place: { en: "right page, fourth row, second column from the right: だき沢瀉 (measured, and drawn with compass and ruler)", ja: "右頁、四段目、右から二列目「だき沢瀉」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-05", measured: true },
+  measured:
+    "The 1892 crest book's だき沢瀉 (frame 14, right page, row 4, second column from the right), printed in outline; here the leaves, stem and blossoms are solid ink and the ribs printed on each leaf are white lines 2 wide. Scale: 1.57 pixels of the full-size scan to the unit, with the stem upright through the centre; in the print the stem stands about 2.5 units left of the middle of the round. The two leaves' outer edges lie on one round, 92 to 97 from the centre in the print and 94 here; the print's round has a small dent at mid-height on each side, left out here. Circles were fitted to the middle of the printed lines of the left leaf and rounded to whole numbers: the inner edge of the long upper lobe has radius 102 about (46, 3), which meets the round on the stem's line at the top, so the two leaves' tips touch there as they do in the print; in the print that edge wanders up to 5 units from the circle about halfway down; the upper edge of the barb that turns inward has radius 86 about (-93, -68), and the two meet in a corner at about (-56, 10). That barb's point is 58 from the centre, about (-8, -58); its lower edge is ruled to the notch at (-48, -45), and the other barb's inner edge is ruled from the notch through (-41, -85) to the round. In the print those two edges bend a unit or two. The right leaf is the mirror of the left; in the print it differs by 2 to 4 units. Each leaf has three ribs meeting in a small circle at about (-68, -5): the long one follows a circle of radius 93 about (25, 7) to the leaf's tip, and one is ruled to each barb's point; in the print the one to the lower barb is slightly bowed. In the print that is a small outlined circle about 4 in radius; here it is a plain white round of radius 3. The stem is about 5 wide in the print and here, and a stalk 4 wide runs from each notch to the stem at (0, -80); the print has a few more short strokes about the foot of the stem, left out here. The blossoms are drawn by hand in the print and each is a little different: a bud of three lobes on top of the stem, about 21 across; two pairs of small blossoms of four lobes, about 14 across, about (-15, 60), (21, 61), (-19, 40) and (23, 40) on short branches; and one pair of large blossoms of five or six lobes, about 30 wide and 26 tall, about (-17, 5) and (19, 5), each with a short curved stroke inside it and a small shape below it. Here circles stand in for those hand-drawn outlines: their count, place and overall size are the print's, and the lobes' own shapes are not. The bud is three circles of radius 6 about (-5, 77), (5, 77) and (0, 83), 22 across, on a stem that ends at 72. A small blossom is a middle circle of radius 4 with four more of radius 4 in a ring 4 out from it, the first at 45 degrees, 16 across, at (18, 60) and (21, 40) and their mirrors, each on a branch 2 wide ruled from the stem at 50 and at 28. A large blossom is a middle circle of radius 7 with five more of radius 7 in a ring 8 out from it, the first straight up, 30 across, at (18, 5) and its mirror, lying against the stem. The ring distances and first angles are chosen to give the print's lobe counts and sizes. The strokes inside the large blossoms and the small shapes below them are left out. No other drawing was looked at for this crest.",
+  construction: {
+    en: "Two arrowhead leaves close a round about an upright flowering stem. Each leaf's outer edge lies on the round. Its long upper lobe narrows to a tip at the top, where the two leaves' tips touch; below, one barb turns in toward the stem and the other runs on down the round, with a notch between them. Three white ribs run from a small white round near the outer edge: a long curved one to the tip, and one ruled to each barb's point. A stalk is ruled from each notch down to the foot of the stem. On the stem are a bud of three circles at the top, two pairs of small blossoms of four circles on short branches, and one pair of large blossoms of five circles. The left leaf is struck and the right leaf is its mirror.",
+    ja: "二枚の沢瀉の葉で、まっすぐ立つ花の茎を丸く囲みます。それぞれの葉の外側の縁は、一つの円の上にあります。葉の長い上の裂片は、上へ行くほど細くなり、いちばん上で二枚の葉先が合います。下では、二つの裂片のうち一方の先が茎の方へ曲がり、もう一方は円に沿って下へ伸びます。二つの間は切れ込みにします。外側の縁の近くに小さな白い丸を置き、そこから白い葉脈を三本引きます。長い一本は弧を描いて葉先まで、残りの二本は定規でそれぞれの裂片の先まで引きます。切れ込みから茎の根元へ、定規で葉の柄を引きます。茎には、先に三つの円でできたつぼみを一つ、短い枝の先に四つの円でできた小さな花を二対、五つの円でできた大きな花を一対付けます。左の葉を作図し、右の葉はその鏡写しにします。",
+  },
+  build: dakiOmodakaBuild,
 });

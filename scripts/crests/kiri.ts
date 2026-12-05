@@ -4,6 +4,7 @@
 import { R } from "../construct/geo.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { GOSAN, GOSHICHI, kiriBuild } from "./drawn/kiri.ts";
+import { taikoKiriBuild } from "./drawn/taiko-kiri.ts";
 import { defineCrest, fam } from "./util.ts";
 import type { BookSource } from "./types.ts";
 import { READ, SHINSEN_MONCHO as BOOK } from "./books.ts";
@@ -71,4 +72,23 @@ export const maruNiGosanNoKiri = defineCrest({
     c.zoom((inner - RING_GAP) / R);
     kiriBuild(c, GOSAN);
   },
+});
+
+export const taikoKiri = defineCrest({
+  id: "taiko-kiri",
+  name: { en: "Taikō paulownia", ja: "太閤桐" },
+  reading: "たいこうぎり",
+  romaji: "taikō giri",
+  frame: "none",
+  motifs: [{ motif: "paulownia", count: 3, arrangement: "upright" }],
+  families: [],
+  aliases: ["Taiko paulownia", "taiko giri", "たいこうきり"],
+  source: { ...BOOK, frame: 38, place: { en: "left page, second row, fourth column from the right: たいこうきり (measured, and drawn with compass and ruler)", ja: "左頁、二段目、右から四列目「たいこうきり」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-05", measured: true },
+  measured:
+    "The 1892 crest book's たいこうきり (frame 38, left page, row 2, fourth column from the right, the leftmost on its page), printed in outline; here the leaves, stems and buds are solid ink and each printed line inside a leaf is a white line 2 wide. Scale: 1.81 pixels of the full-size scan to the unit, with the middle leaf's axis upright through the centre, which sets the side leaves' far ends just inside the layout circle. The middle leaf in the print has a flat top at about 9, round shoulders reaching 28 to 30 either side between 2 and -18, sides that draw in to 23 by -40 and run straight to about -65, and a round foot reaching -86; here it is a shoulder circle of radius 19 about (11, -9) and its mirror, a top ruled at 10, sides ruled at 23, a hollow of radius 14 between each shoulder and its side, and a foot of radius 23 about (0, -63). Its panel of veins in the print is 17 to 20 either side at the top, with two low lobes at the top, the right one a little taller, and tapers to a round end at -78; here it is a taut band round three circles of radius 10 about (-9, -8), (9, -8) and (0, -68), so its top is level and the two lobes are left out. The print's midrib is two lines about 4 apart, and it has eight or nine veins a side, drawn by hand, sloping back from the midrib and unevenly spaced, at about 45 degrees on the right of the middle leaf and flatter, 25 to 30 degrees from level, on its left; here the midrib is two white lines 4 apart and there are eight veins a side, 9 apart, at 45 degrees. The two side leaves differ in the print: the left one is a band about 32 wide lying 48 degrees from level with its round foot about (-74, -40), and the right one is narrower at its stalk end, lies 70 degrees from level and has its foot about (58, -43). Here the two are mirror images, a taut band round a circle of radius 17 about (66, -42) and one of 14 about (40, 1), 59 degrees from level, so each is turned about 11 degrees from the print's and the left one ends 8 units nearer the middle. Their panels are a band round circles of 10 and 8, with the same midrib and six veins a side, 8 apart; the print's have six to eight veins, some upright. The middle stalk in the print is a stem about 4 wide to 66, an egg-shaped bud 10 wide from 66 to 86 on top, and three pairs of buds, each about 14 long and 7 wide on a branch that leaves the stem at 14 to 17, 31 to 33 and 45 to 47. Here every side bud is what two circles of radius 9 share, their centres 10 apart, 8 wide and 15 long, set 17 out and 14 up from where its branch leaves the stem at 14, 32 and 46; the top bud is the same shape from circles of radius 13, 16 apart, 10 wide and 20 long with its middle at (0, 76), so pointed at both ends where the print's is round on top. The side stalks stand at 49.5 and 51.5 in the print, here at 50 and its mirror, with a top bud about (50, 52), about 8 wide and 18 long in the print and here what two circles of radius 13 share, 18 apart, and two pairs of buds 15 out and 12 up from branches at 13 and 27. So the buds are of three sizes here. The print's buds differ in size and angle by 2 or 3 units. A short line that runs from the left leaf's stalk end across to the middle leaf in the print is left out. No other drawing was looked at for this crest.",
+  construction: {
+    en: "Three long leaves hang side by side, and a flower stalk stands on each. The middle leaf has a flat top, a round shoulder each side, straight sides below a hollow, and a round foot. Each side leaf is a taut band round a larger circle at its foot and a smaller one at its stalk end, leaning outward, with the middle leaf lying over its stalk end; a white line parts them. On each leaf a panel is opened by a white line, and inside it run a midrib of two white lines and white veins ruled back from the midrib toward the foot. Each stalk is a ruled stem with a pointed bud on top and pairs of buds on short ruled branches, three pairs on the middle stalk and two on the others; a bud is what two equal circles share. The right half is struck and the left half is its mirror.",
+    ja: "細長い葉を三枚、垂らして並べ、それぞれの葉の上に花穂を一本ずつ立てます。中央の葉は、上が平らで、左右に丸い肩があります。肩の下はくぼみで、その下はまっすぐな辺になり、下の端は丸くなります。左右の葉は、外側の大きい円と付け根の小さい円を二本の直線でつないだ形で、外へ傾けます。付け根の上に中央の葉を重ね、間に細い白を残します。それぞれの葉に、白い線で囲んだ、葉脈を入れる部分を作ります。その中に、二本の白い線で中肋を通し、中肋から葉先の方へ斜めに、白い葉脈を定規で引きます。花穂の茎は定規で引きます。茎の先にとがったつぼみを一つ、その下の左右に、短い枝の先のつぼみを一つずつ付けます。この左右一対が、中央の茎では三段、左右の茎では二段です。つぼみは、同じ大きさの二つの円が重なる部分です。右半分を作図し、左半分はその鏡写しにします。",
+  },
+  build: taikoKiriBuild,
 });
