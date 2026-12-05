@@ -218,6 +218,8 @@ export const shippo = defineCrest({
     en: "A circle, and four arcs of a wider circle struck from outside it on the diagonals. Each cuts a lens from the circle, and the four lenses meet point to point at the top, the bottom and the two sides, where a small disc stands; the middle is left as a four-pointed star with hollow sides.",
     ja: "一つの円に、斜めの方向の外側から、より大きな円の弧を四つ引きます。弧はそれぞれ円からレンズ形を切り出し、四つのレンズ形は上下左右で先を合わせ、そこに小さな円を置きます。中央には、辺のくぼんだ四つ先の星形が白く残ります。",
   },
+  measured: "The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the outer edge of its circle (140.8 px = 88.3 units): the discs are 11.9 across the radius (published 7.7) and stand 83.4 from the middle (published 88.3); the star's waist is 38.0 from the middle (published 44.7) and the arcs about 98 across the radius (published 119.2). Over the working line of 3 units or 10%: a redraw candidate.",
+  source: { ...SHINSEN_MONCHO, frame: 14, place: { en: "left page, second row, third column counted from the right: 七宝 (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it)", ja: "左頁、二段目、右から三列目「七宝」（同じ紋。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）" }, read: "2026-12-06" },
   build(c) {
     shippoBuild(c, "seven-treasures", R);
   },
@@ -236,6 +238,8 @@ export const asaNoHa = defineCrest({
     en: "A six-pointed star, with a thin white line from the centre to each point and to each notch, so that it is twelve kites.",
     ja: "六つの先を持つ星形に、中心から各先と各切れ込みへ細い白線を引き、十二の凧形に分けます。",
   },
+  measured: "The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the mean of its six points (149.7 px = 96 units): a notch is 54.2 from the middle (published 55.4), and a notch to a point 0.565 (0.577); the print's six points vary from 91.7 to 99.5 by hand. Within the working line of 3 units or 10%.",
+  source: { ...SHINSEN_MONCHO, frame: 35, place: { en: "right page, second row, first column counted from the right: あさの葉 (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it)", ja: "右頁、二段目、右から一列目「あさの葉」（同じ紋。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）" }, read: "2026-12-06" },
   build(c) {
     asanohaBuild(c, "hemp-leaf", R);
   },
@@ -254,6 +258,8 @@ export const yotsumeYui = defineCrest({
     en: "Four squares stood on their corners in a square, a narrow white cross between them, and a small square eye in the middle of each.",
     ja: "角で立てた正方形を四つ、細い白い十字で分けて正方形に並べ、それぞれの中央に小さな四角い目をあけます。",
   },
+  measured: "The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by its outer corners (145 px = 92.5 units): a square's half diagonal is 43.2 (published 44.6), the squares' middles stand 51.0 from the cross (published 48.0), the white between two squares is 9.2 across (published 4.75) and an eye's half diagonal is 9.2 (published 7.7). Over the working line of 3 units: a marginal redraw candidate, for the white between the squares.",
+  source: { ...SHINSEN_MONCHO, frame: 19, place: { en: "left page, third row, third column counted from the right: □ん四ッ目 (label's first character not read for certain: □ん四ッ目; the drawing was compared with this cell on 2026-12-06, not measured from it)", ja: "左頁、三段目、右から三列目「□ん四ッ目」（最初の一文字は読み切れていません。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）" }, read: "2026-12-06" },
   build(c) {
     yotsumeBuild(c, "four-eyes", R);
   },
@@ -296,6 +302,8 @@ export const kikko = defineCrest({
     en: "A regular hexagon with one corner up: a thick line, and a thin line inside it.",
     ja: "角を上にした正六角形です。太い線の内側に、細い線をもう一本入れます。",
   },
+  measured: "The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the outer edge of its outer hexagon's corners (156.4 px = 92 units): the outer hexagon is one line, 83.8 from the middle flat to flat (the published band's outer edge 79.7); inside it stand three nested lines, at corner distances of 42 to 61 around the flower, where the published thick band and thin line stand at 68 to 78. Over the working line of 3 units or 10%: a redraw candidate.",
+  source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, second row, second column counted from the right: 亀甲 (the hexagon only; the printed cell also holds a flower inside it; the drawing was compared with this cell on 2026-12-06, not measured from it)", ja: "右頁、二段目、右から二列目「亀甲」（六角形だけ。枠の中には花もあります。2026年12月6日にこの枠と見比べたもので、寸法をここから測ったものではありません）" }, read: "2026-12-06" },
   build(c) {
     c.stepRound(92);
     c.fill("tortoise-shell", hexagon(92, 0).join(hexagon(78, 0)), "evenodd");
