@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Three plum bowls stand with their middles on the enclosing circle, a third of a turn apart, and the circle cuts each in half. Of each bowl three petal discs show, the one that points inward and one to each side of it, with half of its middle disc and of the ring of small tiles round it. The three petals that point inward meet round the centre.","ja":"梅鉢を三つ、真ん中を外の円の上に置いて、3分の1回転ずつ回して並べます。外の円で、それぞれを半分に切ります。梅鉢ごとに見えるのは、内側を向く花びらの円と、その両側の花びらの円、それに真ん中の円と、そのまわりの小さな板の輪の半分です。内側を向く三つの花びらが、中心のまわりに集まります。"};
+const description: { en: string; ja: string } = {"en":"Three plum bowls stand with their middles on the enclosing circle, a third of a turn apart, and the circle cuts each in half. Of each bowl three petal discs show, the one that points inward and one to each side of it, with half of its middle disc and of the ring of ten small tiles round it. The three petals that point inward stand together round the centre.","ja":"梅鉢を三つ、それぞれの真ん中を外の円の上に置いて、3分の1回転ずつ回して並べます。外の円で、それぞれを半分に切ります。梅鉢ごとに見えるのは、丸い花びら三枚、つまり内側を向く一枚と、その両側に一枚ずつ、それに真ん中の円と、そのまわりの十個の小さなタイルの輪です。真ん中の円と輪は、どちらも半分だけ見えます。内側を向く三つの花びらが、中心のまわりに集まります。"};
 
 export default construction;
 export { construction, description };

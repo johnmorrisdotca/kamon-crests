@@ -3,7 +3,7 @@
 // petals that point inward meet round the centre.
 //
 // The frame: the centre at (0, 0), x to the right, y up, in the page's own units. One bowl is struck with its middle at the top
-// of the circle and stepped round the centre three times. A white line is 2.5 wide.
+// of the circle and stepped round the centre three times. A white line between tiles and round a middle disc is 2.5 wide.
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
 import { DEG, carve, disc, onCircle, rotated, seg, thickSeg, toPath, vadd } from "../../construct/compass.ts";

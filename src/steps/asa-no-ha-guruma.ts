@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Three thin lines cross at the centre, a sixth of a turn apart. Six more make a six-pointed star about the centre and run on past its points, and two more at each point close a kite on the end of every spoke.","ja":"中心で交わる細い線を三本、6分の1回転ずつ回して引きます。さらに六本の線で六つの先を持つ星形を作り、その線を先の外まで延ばします。先ごとに線を二本足して、輻の先に凧形を閉じます。"};
+const description: { en: string; ja: string } = {"en":"Three thin lines cross at the centre, a sixth of a turn apart. Six more make a six-pointed star about the centre and run on past its points, and two more at each point close a kite on the end of every spoke.","ja":"中心で交わる細い線を三本、6分の1回転ずつ回して引きます。さらに六本の線で、中心のまわりに六つの先を持つ星形を作り、その線を先の外まで延ばします。先ごとに線を二本足して、輻の先に凧形を閉じます。"};
 
 export default construction;
 export { construction, description };
