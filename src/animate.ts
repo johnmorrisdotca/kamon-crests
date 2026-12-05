@@ -1,9 +1,159 @@
 // The entry @johnmorrisdotca/kamon-crests/animate: the construction animation, for a site that draws a crest's steps
 // itself or wants the SVG of the animation as a string. Pure functions on strings; the animation is SVG and CSS, no script.
 
-import { term } from "./parts.js";
+import { termName } from "./parts.js";
+import type { Lang } from "./parts.js";
 import { animatedSvg, durationOf, EXITS, fullBuilt, loopSeconds, staticSvg, stepSvg, stepsOf, stepTimes } from "./render";
 import type { AnimateOptions, Construction, Exit, Guide, Shape, Step } from "./render";
+
+type CaptionKey = "place" | "under" | "centreOne" | "centreMany" | "mark" | "ruleCentre" | "ruleParallel" | "circle" | "gap" | "strike" | "trace" | "thicken" | "fade" | "mirror" | "turn" | "fill";
+
+const CAPTIONS: Record<Lang, Record<CaptionKey, string>> = {
+  en: {
+    place: "Place {n} of {total}, clockwise: ",
+    under: "Underdrawing: ",
+    centreOne: "mark the centre for width {width}",
+    centreMany: "mark the centres for width {width}",
+    mark: "keep the compass at width {width} and step it round the circle from the top, clockwise, to mark the six corners",
+    ruleCentre: "rule the lines through the centre, edge to edge, clockwise",
+    ruleParallel: "rule the parallel lines, edge to edge, from the top down",
+    circle: "strike a circle with the compass",
+    gap: "strike the gap circles, where one piece passes under another (compass at width {width}, its point on {width})",
+    strike: "set the compass to width {width}, put its point on {width}, strike the circle",
+    trace: "Trace only what is needed: the {name}",
+    thicken: "Thicken the outline",
+    fade: "Finished: rub out the underdrawing",
+    mirror: "Build its mirror on the other side: the same circles and lines, then the ink",
+    turn: "Build it at each other place, clockwise: the same circles and lines, then the ink",
+    fill: "Fill the {name}",
+  },
+  ja: {
+    place: "{total}か所の{n}か所目、時計回り：",
+    under: "下書き：",
+    centreOne: "幅{width}の円の中心に印をつける",
+    centreMany: "幅{width}の円の中心に印をつける",
+    mark: "コンパスを幅{width}のまま、円の上をいちばん上から時計回りに進めて、六つの角に印をつける",
+    ruleCentre: "定規で、中心を通る直線を端から端まで、時計回りに引く",
+    ruleParallel: "定規で、平行な直線を端から端まで、上から順に引く",
+    circle: "コンパスで円を描く",
+    gap: "重なりのすき間の円を描く（コンパスは幅{width}、針は{width}の印）",
+    strike: "コンパスを幅{width}に合わせ、{width}の印に針を置いて、円を描く",
+    trace: "必要な部分だけなぞる：{name}",
+    thicken: "線を太くする",
+    fade: "仕上げ：下書きを消す",
+    mirror: "反対側にも、同じ円と線を描いて作る",
+    turn: "ほかの位置にも時計回りに一つずつ、同じ円と線を描いて作る",
+    fill: "色を塗る：{name}",
+  },
+  "zh-Hans": {
+    place: "第{n}处，共{total}处，顺时针：",
+    under: "底稿：",
+    centreOne: "标出宽度{width}的圆心",
+    centreMany: "标出宽度{width}的各圆心",
+    mark: "圆规保持宽度{width}，从最上端起顺时针沿圆前进，在六个角上做记号",
+    ruleCentre: "用直尺画通过圆心的直线，从一端到另一端，顺时针",
+    ruleParallel: "用直尺画平行直线，从一端到另一端，从上到下",
+    circle: "用圆规画圆",
+    gap: "画重叠处的间隙圆，一件从另一件下面穿过（圆规为宽度{width}，针尖放在{width}）",
+    strike: "把圆规调到宽度{width}，针尖放在{width}，画圆",
+    trace: "只描需要的部分：{name}",
+    thicken: "把轮廓加粗",
+    fade: "完成：擦去底稿",
+    mirror: "在另一侧做出它的镜像：同样的圆和直线，然后上墨",
+    turn: "按顺时针在其余每个位置各做一次：同样的圆和直线，然后上墨",
+    fill: "上色：{name}",
+  },
+  "zh-Hant": {
+    place: "第{n}處，共{total}處，順時針：",
+    under: "底稿：",
+    centreOne: "標出寬度{width}的圓心",
+    centreMany: "標出寬度{width}的各圓心",
+    mark: "圓規保持寬度{width}，從最上端起順時針沿圓前進，在六個角上做記號",
+    ruleCentre: "用直尺畫通過圓心的直線，從一端到另一端，順時針",
+    ruleParallel: "用直尺畫平行直線，從一端到另一端，從上到下",
+    circle: "用圓規畫圓",
+    gap: "畫重疊處的間隙圓，一件從另一件下面穿過（圓規為寬度{width}，針尖放在{width}）",
+    strike: "把圓規調到寬度{width}，針尖放在{width}，畫圓",
+    trace: "只描需要的部分：{name}",
+    thicken: "把輪廓加粗",
+    fade: "完成：擦去底稿",
+    mirror: "在另一側做出它的鏡像：同樣的圓和直線，然後上墨",
+    turn: "按順時針在其餘每個位置各做一次：同樣的圓和直線，然後上墨",
+    fill: "上色：{name}",
+  },
+  de: {
+    place: "Stelle {n} von {total}, im Uhrzeigersinn: ",
+    under: "Vorzeichnung: ",
+    centreOne: "die Mitte für Breite {width} markieren",
+    centreMany: "die Mitten für Breite {width} markieren",
+    mark: "den Zirkel auf Breite {width} lassen und ihn von oben im Uhrzeigersinn um den Kreis führen, um die sechs Ecken zu markieren",
+    ruleCentre: "mit dem Lineal die Geraden durch die Mitte ziehen, von Rand zu Rand, im Uhrzeigersinn",
+    ruleParallel: "mit dem Lineal die parallelen Geraden ziehen, von Rand zu Rand, von oben nach unten",
+    circle: "mit dem Zirkel einen Kreis schlagen",
+    gap: "die Zwischenkreise schlagen, wo ein Teil unter einem anderen hindurchgeht (Zirkel auf Breite {width}, seine Spitze auf {width})",
+    strike: "den Zirkel auf Breite {width} stellen, die Spitze auf {width} setzen, den Kreis schlagen",
+    trace: "Nur das Nötige nachziehen: {name}",
+    thicken: "Die Kontur verdicken",
+    fade: "Fertig: die Vorzeichnung ausradieren",
+    mirror: "Auf der anderen Seite das Spiegelbild bauen: dieselben Kreise und Geraden, dann die Tusche",
+    turn: "An jeder weiteren Stelle im Uhrzeigersinn bauen: dieselben Kreise und Geraden, dann die Tusche",
+    fill: "Ausfüllen: {name}",
+  },
+  fr: {
+    place: "Place {n} sur {total}, dans le sens des aiguilles d'une montre : ",
+    under: "Tracé préparatoire : ",
+    centreOne: "marquer le centre pour la largeur {width}",
+    centreMany: "marquer les centres pour la largeur {width}",
+    mark: "garder le compas à la largeur {width} et le mener sur le cercle depuis le haut, dans le sens des aiguilles d'une montre, pour marquer les six coins",
+    ruleCentre: "à la règle, tirer les droites par le centre, d'un bord à l'autre, dans le sens des aiguilles d'une montre",
+    ruleParallel: "à la règle, tirer les droites parallèles, d'un bord à l'autre, de haut en bas",
+    circle: "tracer un cercle au compas",
+    gap: "tracer les cercles de l'intervalle, là où une pièce passe sous une autre (compas à la largeur {width}, sa pointe sur {width})",
+    strike: "régler le compas à la largeur {width}, poser sa pointe sur {width}, tracer le cercle",
+    trace: "Ne tracer au propre que le nécessaire : {name}",
+    thicken: "Épaissir le contour",
+    fade: "Terminé : effacer le tracé préparatoire",
+    mirror: "Construire son miroir de l'autre côté : les mêmes cercles et droites, puis l'encre",
+    turn: "Le construire à chaque autre place, dans le sens des aiguilles d'une montre : les mêmes cercles et droites, puis l'encre",
+    fill: "Remplir : {name}",
+  },
+  es: {
+    place: "Lugar {n} de {total}, en el sentido de las agujas del reloj: ",
+    under: "Dibujo preparatorio: ",
+    centreOne: "marcar el centro para la anchura {width}",
+    centreMany: "marcar los centros para la anchura {width}",
+    mark: "dejar el compás en la anchura {width} y llevarlo por el círculo desde arriba, en el sentido de las agujas del reloj, para marcar las seis esquinas",
+    ruleCentre: "con la regla, trazar las rectas por el centro, de borde a borde, en el sentido de las agujas del reloj",
+    ruleParallel: "con la regla, trazar las rectas paralelas, de borde a borde, de arriba abajo",
+    circle: "trazar un círculo con el compás",
+    gap: "trazar los círculos del hueco, donde una pieza pasa bajo otra (compás en la anchura {width}, su punta en {width})",
+    strike: "poner el compás en la anchura {width}, apoyar su punta en {width}, trazar el círculo",
+    trace: "Calcar solo lo necesario: {name}",
+    thicken: "Engrosar el contorno",
+    fade: "Terminado: borrar el dibujo preparatorio",
+    mirror: "Construir su reflejo al otro lado: los mismos círculos y rectas, y luego la tinta",
+    turn: "Construirlo en cada otro lugar, en el sentido de las agujas del reloj: los mismos círculos y rectas, y luego la tinta",
+    fill: "Rellenar: {name}",
+  },
+  ko: {
+    place: "{n}번째 자리, 모두 {total}곳, 시계 방향: ",
+    under: "밑그림: ",
+    centreOne: "너비 {width}의 중심을 표시한다",
+    centreMany: "너비 {width}의 중심들을 표시한다",
+    mark: "컴퍼스를 너비 {width}로 유지하고, 원의 맨 위에서 시계 방향으로 돌려 여섯 모서리를 표시한다",
+    ruleCentre: "자로, 중심을 지나는 직선을 끝에서 끝까지 시계 방향으로 긋는다",
+    ruleParallel: "자로, 평행한 직선을 끝에서 끝까지 위에서부터 차례로 긋는다",
+    circle: "컴퍼스로 원을 그린다",
+    gap: "한 부분이 다른 부분 아래로 지나는 틈의 원을 그린다 (컴퍼스는 너비 {width}, 침은 {width}의 표시)",
+    strike: "컴퍼스를 너비 {width}에 맞추고, 침을 {width}의 표시에 놓아 원을 그린다",
+    trace: "필요한 부분만 따라 그린다: {name}",
+    thicken: "윤곽을 굵게 한다",
+    fade: "마침: 밑그림을 지운다",
+    mirror: "반대쪽에도 같은 원과 직선을 그려 만든다",
+    turn: "다른 위치에도 시계 방향으로 하나씩, 같은 원과 직선을 그려 만든다",
+    fill: "칠한다: {name}",
+  },
+};
 
 /**
  * The words that say what a step does, for a caption under the drawing, naming the phase it belongs to: the underdrawing
@@ -15,7 +165,7 @@ import type { AnimateOptions, Construction, Exit, Guide, Shape, Step } from "./r
  *
  * @param step - One of a construction's `steps`.
  * @param construction - The construction it belongs to.
- * @param lang - `en` or `ja`; English when left out.
+ * @param lang - `en`, `ja`, `zh-Hans`, `zh-Hant`, `de`, `fr`, `es` or `ko`; English when left out.
  * @returns A short sentence.
  *
  * @example
@@ -27,25 +177,29 @@ import type { AnimateOptions, Construction, Exit, Guide, Shape, Step } from "./r
  * console.log(construction && stepCaption(construction.steps[1], construction, "en")); // "Underdrawing: set the compass to width 1, put its point on 1, strike the circle"
  * ```
  */
-export const stepCaption = (step: Step, construction: Construction, lang: "en" | "ja" = "en"): string => {
-  const ja = lang === "ja";
-  // A step of a place built in full says which place it is, then what the step does as the unit's did.
-  if (step.place !== undefined) return (ja ? `${step.place[1]}か所の${step.place[0]}か所目、時計回り：` : `Place ${step.place[0]} of ${step.place[1]}, clockwise: `) + stepCaption({ ...step, place: undefined }, construction, lang);
-  const named = (part: string): string => {
-    const name = part === "frame" ? { en: "frame", ja: "枠" } : term(part);
+export const stepCaption = (step: Step, construction: Construction, lang: Lang = "en"): string => {
+  const say = (key: CaptionKey, values: Record<string, string | number | undefined> = {}): string => CAPTIONS[lang][key].replace(/\{([a-z]+)\}/g, (_slot, name: string) => {
+    const value = values[name];
 
-    return ja ? (name?.ja ?? part) : (name?.en.toLowerCase() ?? part);
+    return value === undefined ? "undefined" : String(value);
+  });
+  // A step of a place built in full says which place it is, then what the step does as the unit's did.
+  if (step.place !== undefined) return say("place", { n: step.place[0], total: step.place[1] }) + stepCaption({ ...step, place: undefined }, construction, lang);
+  const named = (part: string): string => {
+    const name = termName(part, lang);
+
+    return lang === "en" ? name.toLowerCase() : name;
   };
-  const under = ja ? "下書き：" : "Underdrawing: ";
+  const under = (key: CaptionKey, values: Record<string, string | number | undefined> = {}): string => say("under") + say(key, values);
   if (step.op === "centres") {
     const width = construction.guides[step.guides[0]]?.width;
 
-    return under + (ja ? `幅${width}の円の中心に印をつける` : `mark the ${step.guides.length === 1 ? "centre" : "centres"} for width ${width}`);
+    return under(step.guides.length === 1 ? "centreOne" : "centreMany", { width });
   }
   if (step.op === "mark") {
     const width = construction.guides[step.guide]?.width;
 
-    return under + (ja ? `コンパスを幅${width}のまま、円の上をいちばん上から時計回りに進めて、六つの角に印をつける` : `keep the compass at width ${width} and step it round the circle from the top, clockwise, to mark the six corners`);
+    return under("mark", { width });
   }
   if (step.op === "guide") {
     const guide = construction.guides[step.guide];
@@ -55,23 +209,21 @@ export const stepCaption = (step: Step, construction: Construction, lang: "en" |
       const across = /h/.test(guide?.d ?? "") ? [dx, 0] : /v/.test(guide?.d ?? "") ? [0, dx] : [dx, dy];
       const centred = Math.abs((x - 100) * across[1] - (y - 100) * across[0]) < 0.05 * Math.hypot(across[0], across[1]);
 
-      return under + (centred ? (ja ? "定規で、中心を通る直線を端から端まで、時計回りに引く" : "rule the lines through the centre, edge to edge, clockwise") : ja ? "定規で、平行な直線を端から端まで、上から順に引く" : "rule the parallel lines, edge to edge, from the top down");
+      return under(centred ? "ruleCentre" : "ruleParallel");
     }
-    if (guide.width === undefined) return under + (ja ? "コンパスで円を描く" : "strike a circle with the compass");
-    if (guide.gap === true) return under + (ja ? `重なりのすき間の円を描く（コンパスは幅${guide.width}、針は${guide.width}の印）` : `strike the gap circles, where one piece passes under another (compass at width ${guide.width}, its point on ${guide.width})`);
+    if (guide.width === undefined) return under("circle");
+    if (guide.gap === true) return under("gap", { width: guide.width });
 
-    return under + (ja ? `コンパスを幅${guide.width}に合わせ、${guide.width}の印に針を置いて、円を描く` : `set the compass to width ${guide.width}, put its point on ${guide.width}, strike the circle`);
+    return under("strike", { width: guide.width });
   }
-  if (step.op === "trace") return ja ? `必要な部分だけなぞる：${named(construction.shapes[step.shapes[0]]?.part ?? "")}` : `Trace only what is needed: the ${named(construction.shapes[step.shapes[0]]?.part ?? "")}`;
-  if (step.op === "thicken") return ja ? "線を太くする" : "Thicken the outline";
-  if (step.op === "fade") return ja ? "仕上げ：下書きを消す" : "Finished: rub out the underdrawing";
+  if (step.op === "trace") return say("trace", { name: named(construction.shapes[step.shapes[0]]?.part ?? "") });
+  if (step.op === "thicken") return say("thicken");
+  if (step.op === "fade") return say("fade");
   if (step.op === "turn") {
-    return step.shapes.every((i) => construction.shapes[i]?.flip === true && construction.shapes[i].turn === 0)
-      ? ja ? "反対側にも、同じ円と線を描いて作る" : "Build its mirror on the other side: the same circles and lines, then the ink"
-      : ja ? "ほかの位置にも時計回りに一つずつ、同じ円と線を描いて作る" : "Build it at each other place, clockwise: the same circles and lines, then the ink";
+    return step.shapes.every((i) => construction.shapes[i]?.flip === true && construction.shapes[i].turn === 0) ? say("mirror") : say("turn");
   }
 
-  return ja ? `色を塗る：${named(step.part)}` : `Fill the ${named(step.part)}`;
+  return say("fill", { name: named(step.part) });
 };
 
 /**
