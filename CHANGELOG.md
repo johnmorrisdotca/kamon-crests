@@ -9,6 +9,7 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **八重向こう橘 (`yae-muko-tachibana`).** A double tachibana seen from the front: six pointed petals round a plain disc, a white rib in each, three short white marks on the disc for the calyx. Measured from frame 20 of the 1892 crest book.
+- **三つ粟 (`mitsu-awa`).** Three millet heads: three upright loaves in one band, the middle one tall, the two at the sides lower and wider below, each side one with a sharp spur on its outer edge. Measured from frame 35 of the 1892 crest book.
 
 ### Fixed
 
