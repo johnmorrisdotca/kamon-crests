@@ -310,6 +310,13 @@ export interface AnimateOptions {
   rubOutSeconds?: number;
   /** `true` builds every place the unit is turned or mirrored to as the first unit was: its circles struck one by one, its lines ruled, its outline traced and thickened, then filled, one place after another, clockwise (see `fullBuilt`). Left out, a place is built in one quick step. */
   fullBuild?: boolean;
+  /**
+   * `true` zooms in on the part each step builds, off unless it is asked for: when a run of steps draws in one part of the crest (about a quadrant, up to roughly half), the view eases in
+   * until that part fills more of the square, at most two and a half times, with a margin kept round what is drawn; when the drawing moves on, the view eases back out to the whole crest, and in again on the next part if that is small too.
+   * Steps that span the crest are shown whole, and so are the finished crest, the rubbing out and a loop's exit. The times are the same (`durationOf`, `stepTimes` and `stepAt` do not change), the widths key stays where it is, and
+   * a reader who asks for less motion sees no zoom. A still step (`stepSvg`) is always whole.
+   */
+  zoom?: boolean;
 }
 
 /** An arc: its centre, where it starts, how far it turns (degrees, clockwise) and where along its path it runs (0 to 1). */
@@ -940,6 +947,113 @@ const faint = (construction: Construction): string => {
   return construction.shapes.map((shape, i) => (drawn.has(i) ? "" : pathOf(shape, 'opacity=".12"'))).join("");
 };
 
+/** The page's edge to edge, and no zoom: the view every drawing starts and ends in. */
+const WHOLE_VIEW = "translate(0px,0px) scale(1)";
+/** The zoom: never more than ZOOM_MOST times, not worth a move under ZOOM_LEAST, with ZOOM_MARGIN units kept round what is drawn; the view takes ZOOM_MOVE seconds to ease in or out, and stays in at least ZOOM_HOLD. */
+const ZOOM_MOST = 2.5;
+const ZOOM_LEAST = 1.25;
+const ZOOM_MARGIN = 12;
+const ZOOM_MOVE = 0.6;
+const ZOOM_HOLD = 0.4;
+
+const joinBoxes = (a: number[], b: number[]): number[] => [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[2], b[2]), Math.max(a[3], b[3])];
+
+/** The box a path draws in: its lines' ends, its arcs' whole sweep, and a curve's control points (which hold the curve). */
+const extentOf = (d: string): number[] => {
+  let box = [Infinity, Infinity, -Infinity, -Infinity];
+  const add = (px: number, py: number): void => {
+    box = joinBoxes(box, [px, py, px, py]);
+  };
+  let [x, y, sx, sy] = [0, 0, 0, 0];
+  for (const [, letter, args] of d.matchAll(/([a-z])([^a-z]*)/gi)) {
+    const k = letter.toLowerCase();
+    const n = ARITY[k] ?? 0;
+    const numbers = (args.match(/-?\d*\.?\d+/g) ?? []).map(Number);
+    if (k === "z") [x, y] = [sx, sy];
+    for (let i = 0; n > 0 && i + n <= numbers.length; i += n) {
+      const p = numbers.slice(i, i + n);
+      const [ox, oy] = letter === k ? [x, y] : [0, 0];
+      const [nx, ny] = k === "h" ? [ox + p[0], y] : k === "v" ? [x, oy + p[0]] : [ox + p[n - 2], oy + p[n - 1]];
+      const chord = Math.hypot(nx - x, ny - y);
+      if (k === "m" && i === 0) [sx, sy] = [nx, ny];
+      if (k === "c") add(ox + p[0], oy + p[1]);
+      if (k === "c") add(ox + p[2], oy + p[3]);
+      if (k === "a" && p[0] > 0 && chord >= 0.02) {
+        const r = Math.max(p[0], chord / 2);
+        const h = (Math.sqrt(Math.max(0, r * r - (chord * chord) / 4)) * (p[3] === p[4] ? -1 : 1)) / chord;
+        const [cx, cy] = [(x + nx) / 2 + h * (y - ny), (y + ny) / 2 + h * (nx - x)];
+        const turns = (angle: number): number => ((angle % 360) + 360) % 360;
+        const from = (Math.atan2(y - cy, x - cx) * 180) / Math.PI;
+        const round = turns((Math.atan2(ny - cy, nx - cx) * 180) / Math.PI - from);
+        // The arc reaches the circle's top, bottom, left or right where its sweep passes it.
+        for (const quarter of [0, 90, 180, 270]) if (p[4] === 1 ? turns(quarter - from) <= round : turns(quarter - from) >= round) add(cx + r * Math.cos((quarter * Math.PI) / 180), cy + r * Math.sin((quarter * Math.PI) / 180));
+      }
+      add(nx, ny);
+      [x, y] = [nx, ny];
+    }
+  }
+
+  return box;
+};
+
+/** The box each step draws in: its centres' dots, its circle or line, the points stepped off, or its shapes (and, for a turn, the guides struck at each place). The rubbing out is the whole page's. */
+const stepBoxes = (construction: Construction): number[][] =>
+  construction.steps.map((step) => {
+    let box = [Infinity, Infinity, -Infinity, -Infinity];
+    // A centre off the page is not seen, and draws nothing there.
+    const point = (at: [number, number] | undefined): void => {
+      if (at !== undefined && at.every((n) => n >= 0 && n <= 200)) box = joinBoxes(box, [at[0], at[1], at[0], at[1]]);
+    };
+    if (step.op === "centres") for (const i of step.guides) point(construction.guides[i].at);
+    else if (step.op === "guide") box = extentOf(construction.guides[step.guide].d);
+    else if (step.op === "mark") (construction.guides[step.guide].marks ?? []).forEach(point);
+    else if (step.op === "fade") box = [0, 0, 200, 200];
+    else {
+      for (const i of step.shapes) if (construction.shapes[i] !== undefined) box = joinBoxes(box, extentOf(construction.shapes[i].d));
+      for (const place of placesOf(construction, step)) {
+        const { turn = 0, flip } = construction.shapes[place.shapes[0]];
+        for (const guide of place.guides) box = joinBoxes(box, extentOf(guideAt(guide, turn, flip === true).d));
+      }
+    }
+
+    return box;
+  });
+
+/** The view that shows a box as large as the square allows: how many times larger, and the corner of the page the square then starts at. Null when the box is empty, or too much of the crest to be worth a move. */
+const viewOf = (box: number[]): [number, number, number] | null => {
+  const [x0, y0, x1, y1] = [Math.max(0, box[0]), Math.max(0, box[1]), Math.min(200, box[2]), Math.min(200, box[3])];
+  if (!(x0 <= x1 && y0 <= y1)) return null;
+  const scale = Math.min(ZOOM_MOST, 200 / (Math.max(x1 - x0, y1 - y0) + 2 * ZOOM_MARGIN));
+  if (scale < ZOOM_LEAST) return null;
+  // The square never leaves the page: a part at the edge is shown from the edge.
+  const corner = (a: number, b: number): number => Math.min(200 - 200 / scale, Math.max(0, (a + b) / 2 - 100 / scale));
+
+  return [scale, corner(x0, x1), corner(y0, y1)];
+};
+
+/**
+ * Where the view zooms in: runs of steps that draw in one part of the crest, each with the seconds it eases in from and is whole again by, and its view.
+ * Steps follow one view for as long as it holds them all; a step that spans the crest, or one in another part, ends it. The view eases in once every earlier step is done
+ * (`busy`, when each step's own drawing ends), so nothing still being drawn is ever cut off, and is whole again when the next run starts. A run too short to ease in, hold and ease out is shown whole.
+ */
+const zoomsOf = (construction: Construction, plan: { at: Timed[]; total: number }, busy: number[]): { from: number; to: number; view: [number, number, number] }[] => {
+  const runs: { first: number; box: number[]; view: [number, number, number] | null }[] = [];
+  stepBoxes(construction).forEach((box, i) => {
+    const last = runs[runs.length - 1];
+    const joined = last === undefined || last.view === null ? null : viewOf(joinBoxes(last.box, box));
+    const own = viewOf(box);
+    if (last !== undefined && joined !== null) [last.box, last.view] = [joinBoxes(last.box, box), joined];
+    else if (last === undefined || last.view !== null || own !== null) runs.push({ first: i, box, view: own });
+  });
+
+  return runs.flatMap((run, n) => {
+    const from = Math.max(plan.at[run.first].t0, ...busy.slice(0, run.first));
+    const to = runs[n + 1] === undefined ? plan.total : plan.at[runs[n + 1].first].t0;
+
+    return run.view === null || to - from < 2 * ZOOM_MOVE + ZOOM_HOLD ? [] : [{ from, to, view: run.view }];
+  });
+};
+
 /**
  * The crest drawn as it is constructed, as an SVG with its own CSS animation: first the layout (the compass circles
  * and ruler lines, drawn thin, every circle in full), then each shape traced as an outline in order and filled in, a unit
@@ -1024,6 +1138,8 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
   // When each shape is traced, thickened and filled.
   const traced = new Map<number, Timed>();
   const thickened = new Map<number, Timed>();
+  // When each step's own drawing is done, for the zoom.
+  const busy = plan.at.map((timed) => timed.t1);
   construction.steps.forEach((step, i) => {
     const times = plan.at[i];
     if (step.op === "trace" || step.op === "thicken") {
@@ -1224,6 +1340,28 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
     rules.push(animate("gs"));
     keyframes.push(`@keyframes ${prefix}-gs{0%,${pct(plan.fade)}{opacity:.55;${ease}}${pct(plan.fade + FLASH * 0.4)},${pct(plan.fade + FLASH + plan.rub)}{opacity:.85}100%{opacity:.55}}`);
   }
+  // The zoom: one group round everything but the widths key, eased in on each part that is built alone and out again. Its base style is no transform:
+  // the finished crest, and what a reader who asks for less motion sees, is whole.
+  const zooms = options.zoom === true ? zoomsOf(construction, plan, busy) : [];
+  const zoomed = (inner: string): string => {
+    if (zooms.length === 0) return inner;
+    rules.push(animate("z"));
+    keyframes.push(
+      `@keyframes ${prefix}-z{0%{transform:${WHOLE_VIEW}}${zooms.map(({ from, to, view: [scale, x, y] }) => {
+        const view = `translate(${n3(-x * scale)}px,${n3(-y * scale)}px) scale(${n3(scale)})`;
+
+        return `${pct(from)}{transform:${WHOLE_VIEW};${ease}}${pct(from + ZOOM_MOVE)}{transform:${view}}${pct(to - ZOOM_MOVE)}{transform:${view};${ease}}${pct(to)}{transform:${WHOLE_VIEW}}`;
+      }).join("")}100%{transform:${WHOLE_VIEW}}}`,
+    );
+    if (key === null) return `<g class="${prefix}-z">${inner}</g>`;
+    // Beside the widths key the crest's square is not the drawing's edge: while the view is in, what leaves the square is cut off there, not drawn over the key.
+    const [open, square] = ["polygon(-999px -999px,999px -999px,999px 999px,-999px 999px) view-box", "polygon(0px 0px,200px 0px,200px 200px,0px 200px) view-box"];
+    rules.push(animate("zc"));
+    keyframes.push(`@keyframes ${prefix}-zc{0%{clip-path:${open}}${zooms.map(({ from, to }) => `${pct(from - 0.001)}{clip-path:${open}}${pct(from)},${pct(to)}{clip-path:${square}}${pct(to + 0.001)}{clip-path:${open}}`).join("")}100%{clip-path:${open}}}`);
+
+    return `<g class="${prefix}-zc"><g class="${prefix}-z">${inner}</g></g>`;
+  };
+  const page = zoomed(`${guideBody.length === 0 ? "" : `<g class="${prefix}-gs" opacity=".55">${guideBody.join("")}</g>`}${marks.join("")}${drawn}${arms.join("")}`);
   const base = `${key === null ? "" : `${classOf("k")}{opacity:0}`}${classOf("h")}{fill:none;stroke:currentColor;stroke-width:1.3;stroke-opacity:0;stroke-dasharray:1 1}${classOf("o")}{fill:none;stroke:currentColor;stroke-width:.5;stroke-opacity:0;stroke-dasharray:1 1}${classOf("g")}{fill:none;stroke:currentColor;stroke-width:.8;stroke-dasharray:1 1;opacity:0}${classOf("f")}{stroke:currentColor;stroke-width:1.1;stroke-opacity:0;stroke-dasharray:1 1}${classOf("c")},${classOf("w")},${classOf("a")}{opacity:0;font:5px sans-serif;stroke:currentColor;stroke-width:.5}`;
   // The switches: an option here, or `centres`, `widths` or `fill` set to `off` on the element (or anything else) the drawing is in.
   // With the fill off the crest stays line art: each shape's own outline, never filled.
@@ -1236,5 +1374,5 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
   // Strokes drawn as lines take dashes to be drawn in; their finished state is whole.
   const css = `${base}${rules.join("")}${exitCss.join("")}${held}${keyframes.join("")}${reduced}${switches}`;
   // Guides come first in the document, so that the shapes sit on top of them.
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${key?.box ?? VIEW_BOX}" fill="currentColor" stroke-linecap="round" stroke-linejoin="round"${chosen === "" ? "" : ` data-exit="${chosen}"`}><style>${escapeText(css)}</style>${guideBody.length === 0 ? "" : `<g class="${prefix}-gs" opacity=".55">${guideBody.join("")}</g>`}${marks.join("")}${drawn}${arms.join("")}${keyed}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${key?.box ?? VIEW_BOX}" fill="currentColor" stroke-linecap="round" stroke-linejoin="round"${chosen === "" ? "" : ` data-exit="${chosen}"`}><style>${escapeText(css)}</style>${page}${keyed}</svg>`;
 };

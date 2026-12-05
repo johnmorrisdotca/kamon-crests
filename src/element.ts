@@ -43,6 +43,7 @@ export const EXIT_NAMES: readonly Exit[] = ["fade", "scatter", "spin", "twirl", 
  * - `ink-draw`: `on` has the pen draw every outline along its length over a few seconds; left out, the ink fades in quickly (changing it draws again from where it is).
  * - `rub-out-seconds`: the seconds the guides take to be rubbed out at the end, after they flash: 0 (gone at once) to 10; left out, 0.7 (changing it draws again from where it is).
  * - `full-build`: `on` builds every place a motif is turned or mirrored to as the first was, one place after another, clockwise (the steps grow by them; see `fullBuilt`). Left out, a place is built in one quick step.
+ * - `zoom`: `on` zooms in on the part each step builds: where a run of steps draws in one part of the crest, the view eases in on it (at most two and a half times, with a margin kept) and back out to the whole crest when the drawing moves on. Left out, the crest is always shown whole. The times do not change (changing it draws again from where it is).
  * - `replay`: `off` stops a click or a press of Enter replaying the animation (it replays by default when `animate` is set).
  * - `controls`: shows play and pause, step back and step forward, a scrubber across the steps, and the step's caption, under the crest.
  * - `color`: a CSS colour for the crest; left out, the text colour.
@@ -190,7 +191,7 @@ const languageOf = (element: HTMLElement): "en" | "ja" => {
 
 const build = (): CustomElementConstructor => {
   const element = class KamonCrest extends HTMLElement {
-    static observedAttributes = [...CREST_ELEMENT_ATTRIBUTES, "widths-key", "ink-draw", "rub-out-seconds", "full-build"];
+    static observedAttributes = [...CREST_ELEMENT_ATTRIBUTES, "widths-key", "ink-draw", "rub-out-seconds", "full-build", "zoom"];
     private drawing = 0;
     private watcher: IntersectionObserver | null = null;
     private timer: ReturnType<typeof setTimeout> | null = null;
@@ -244,7 +245,7 @@ const build = (): CustomElementConstructor => {
       if (name === "invert") return void this.inverted();
       // Held, by a pause or a step, a new speed changes nothing on screen: the next play goes on at it.
       if (name === "speed" && (this.held !== null || this.stepped !== null)) return;
-      if (name === "widths-key" || name === "ink-draw" || name === "rub-out-seconds" || name === "exit" || name === "speed" || name === "guides" || name === "loop") {
+      if (name === "widths-key" || name === "ink-draw" || name === "rub-out-seconds" || name === "zoom" || name === "exit" || name === "speed" || name === "guides" || name === "loop") {
         if (this.construction === null) return;
         if (this.stepped !== null) void this.step(this.stepped);
         else if (this.held !== null) void this.step(this.at);
@@ -501,7 +502,7 @@ const build = (): CustomElementConstructor => {
           const [whole, animate] = await Promise.all([crestSteps(crestId), import("./animate.js")]);
           if (turn !== this.drawing) return;
           const construction = this.seen(whole, animate);
-          svg = construction === null ? null : animate.animatedSvg(construction, { speed: this.pace, loop: (this as unknown as KamonCrestElement).loop, exit: this.exiting(), guides: this.getAttribute("guides") !== "off", widthsKey: this.keyed(), id: `kc${(counter += 1)}` });
+          svg = construction === null ? null : animate.animatedSvg(construction, { speed: this.pace, loop: (this as unknown as KamonCrestElement).loop, exit: this.exiting(), guides: this.getAttribute("guides") !== "off", widthsKey: this.keyed(), zoom: this.option("zoom") === "on", id: `kc${(counter += 1)}` });
           if (construction !== null) duration = (animate.durationOf(construction) - from) / this.pace;
           this.construction = construction;
           this.tools = animate;

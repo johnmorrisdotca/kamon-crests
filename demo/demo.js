@@ -525,11 +525,14 @@ const render = () => {
 // ---- The panel that draws one crest ----
 let timer = null;
 const detail = { id: null, construction: null, view: null, part: null, playing: false, speed: 1, loop: false, exits: true, guides: true };
-// The switches beside Guides: the centre dots, the compass-width numbers, the fill, the compass arm, the widths key, the pen's ink, and every place built in full
-// (the one that is off to begin with). The page starts with the key and the pen's ink on, though the element has them off unless asked. Kept for the session, where the browser lets it.
-const SWITCHES = ["centres", "widths", "fill", "compass-arm", "widths-key", "ink-draw", "full-build"];
-const switches = { centres: true, widths: true, fill: true, "compass-arm": true, "widths-key": true, "ink-draw": true, "full-build": false };
-const isOn = (name) => (name === "full-build" ? switches[name] === true : switches[name] !== false);
+// The switches beside Guides: the centre dots, the compass-width numbers, the fill, the compass arm, the widths key, the pen's ink, every place built in full,
+// and the zoom on the part each step builds (the last two are off to begin with). The page starts with the key and the pen's ink on, though the element has them off unless asked. Kept for the session, where the browser lets it.
+const SWITCHES = ["centres", "widths", "fill", "compass-arm", "widths-key", "ink-draw", "full-build", "zoom"];
+const switches = { centres: true, widths: true, fill: true, "compass-arm": true, "widths-key": true, "ink-draw": true, "full-build": false, zoom: false };
+// The switches that are an attribute set to `on` (the key's may be `below`), and none when they are off; and those of them that are off unless asked for.
+const ASKED = ["widths-key", "ink-draw", "full-build", "zoom"];
+const OPT_IN = ["full-build", "zoom"];
+const isOn = (name) => (OPT_IN.includes(name) ? switches[name] === true : switches[name] !== false);
 try {
   Object.assign(switches, JSON.parse(sessionStorage.getItem("kamon-switches") ?? "{}"));
 } catch {
@@ -550,8 +553,8 @@ const reserveBox = (element) => {
 const setSwitches = () => {
   for (const name of SWITCHES) {
     $(name).setAttribute("aria-pressed", String(isOn(name)));
-    // Each switch is an attribute of the crest: `off` for the first four, and for the last three, `on` (the key is `on` or `below`), and none when they are off.
-    const value = !isOn(name) ? (["widths-key", "ink-draw", "full-build"].includes(name) ? null : "off") : name === "widths-key" ? keyPlace() : name === "ink-draw" || name === "full-build" ? "on" : null;
+    // Each switch is an attribute of the crest: `off` for the first four, and for the rest, `on` (the key is `on` or `below`), and none when they are off.
+    const value = !isOn(name) ? (ASKED.includes(name) ? null : "off") : name === "widths-key" ? keyPlace() : ASKED.includes(name) ? "on" : null;
     if (crestElement().getAttribute(name) !== value) {
       if (value === null) crestElement().removeAttribute(name);
       else crestElement().setAttribute(name, value);
@@ -1079,9 +1082,9 @@ const init = () => {
         // Not kept, then.
       }
       setSwitches();
-      // A drawing that is playing, or has played, takes the switch at once; a still one is drawn again. The key, the ink and the places change the drawing's size or pace, and the element draws them again itself, from where it was or from the start.
+      // A drawing that is playing, or has played, takes the switch at once; a still one is drawn again. The key, the ink, the places and the zoom change the drawing's size, pace or motion, and the element draws them again itself, from where it was or from the start.
       const element = crestElement();
-      if (["widths-key", "ink-draw", "full-build"].includes(name)) {
+      if (ASKED.includes(name)) {
         if (name === "full-build") void playDetail();
         return;
       }

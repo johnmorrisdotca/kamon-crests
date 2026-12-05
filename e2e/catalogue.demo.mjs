@@ -575,6 +575,33 @@ test("the Draw the ink and Every place in full switches: on and off as they shou
   await expect(crest).toHaveAttribute("ink-draw", "on");
 });
 
+test("the Zoom in on each part switch: off to begin with, and it sets its attribute on the crest, which is drawn so", async ({ page }) => {
+  await options(page);
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto("/?open=maru-ni-mokko");
+  await settleCard(page);
+  const crest = page.getByTestId("detail-crest");
+  const switches = [
+    ["zoom", "Zoom in on each part", /@keyframes kc\d+-z\{/],
+  ];
+  for (const [name, words, drawn] of switches) {
+    const button = page.getByTestId(name);
+    await expect(button).toHaveAttribute("aria-pressed", "false");
+    await expect(button).toHaveText(words);
+    await expect(crest).not.toHaveAttribute(name, /./);
+    await button.click();
+    await expect(button).toHaveAttribute("aria-pressed", "true");
+    await expect(crest).toHaveAttribute(name, "on");
+    await crest.evaluate((e) => void e.play());
+    await expect.poll(() => crest.evaluate((e) => e.querySelector("svg style")?.textContent ?? "")).toMatch(drawn);
+    await button.click();
+    await expect(button).toHaveAttribute("aria-pressed", "false");
+    await expect(crest).not.toHaveAttribute(name, /./);
+    await crest.evaluate((e) => void e.play());
+    await expect.poll(() => crest.evaluate((e) => e.querySelector("svg style")?.textContent ?? "")).not.toMatch(drawn);
+  }
+});
+
 test("a still crest's parts answer a tap: it shows that part alone, as its chip does; a second tap, or play, shows the whole crest", async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto("/?open=maru-ni-mitsu-gashiwa", { waitUntil: "domcontentloaded" });
