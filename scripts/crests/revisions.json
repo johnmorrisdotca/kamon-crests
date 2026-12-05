@@ -813,7 +813,7 @@
   "tabane-noshi": [{"revision":1,"version":"0.36.0","hash":"3f6a1b581d7649d7"}],
   "tabane-zakura": [{"revision":1,"version":"0.35.0","hash":"17c32ef82cb18f85"}],
   "tachi-aoi": [{"revision":1,"version":"0.24.0","hash":"9fda807d698f86c9"}],
-  "tachibana": [{"revision":1,"version":"0.1.0","hash":"304ae8402731149d"}],
+  "tachibana": [{"revision":1,"version":"0.1.0","hash":"304ae8402731149d"},{"revision":2,"version":"next","hash":"22cdad6a1077c18d"}],
   "tachibana-kuzushi": [{"revision":1,"version":"0.30.0","hash":"02b5416b86acb7cd"}],
   "takara-musubi": [{"revision":1,"version":"0.37.0","hash":"fbf4a60054a7abb5"}],
   "takeda-bishi": [{"revision":1,"version":"0.1.0","hash":"54ccf5616b1f71d2"}],

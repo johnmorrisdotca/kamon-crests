@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **橘 (`tachibana`).** Redrawn from frame 20 of the 1892 crest book as a compass-and-ruler construction, so it now draws itself step by step: the fruit is a circle with two shoulder circles inside it, and every leaf edge and segment line is an arc. It stands a little larger and exactly symmetric, the fruit is rounder, and the space between the stem, each twig and each lower leaf is now open where it was filled. It is no longer marked `redrawing`.
+
 ## [1.0.0] - 2026-12-03
 
 This is the first stable version. From here the package follows semantic versioning: a patch fixes without changing any drawing, a minor adds crests, redraws crests (always listed here and in `revisions.json`) and adds options, and a major removes an id or an export or breaks the API. A crest id is never removed. To keep a crest looking exactly as it does, pin an exact version: old versions stay on npm and on the CDN.
