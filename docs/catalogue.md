@@ -1,6 +1,6 @@
 # The catalogue
 
-957 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+961 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -47,6 +47,7 @@
 | 346 | `chu-kage-ebira-ume` | 中陰箙梅 | Quiver plum blossom in middle shadow | ume | arrangement | none | plum ×3 | 3481 |
 | 913 | `yokomi-ume` | 横見梅 | Side-view plum blossom | ume | arrangement | none | plum ×5 | 2268 |
 | 920 | `ken-umebachi` | 剣梅鉢 | Sword plum bowl | ume | combination | none | plum ×5, sword ×5 | 1835 |
+| 959 | `maru-ni-ken-umebachi` *variant* | 丸に剣梅鉢 | Sword plum bowl in a circle | ume | frame | ring-medium | plum ×5, sword ×5 | 2223 |
 | 117 | `kaga-umebachi` | 加賀梅鉢 | Kaga plum bowl | ume | house | none | plum ×5 | 1141 |
 | 8 | `omodaka` | 立ち沢瀉 | Standing water plantain | omodaka | base | none | sword-leaf ×1 | 3353 |
 | 211 | `itowa-ni-omodaka` | 糸輪に沢瀉 | Water plantain in a thin ring | omodaka | form | ring-thin | sword-leaf ×1 | 3589 |
@@ -82,6 +83,7 @@
 | 401 | `hosowa-ni-imo-kashiwa` | 細輪にいも柏 | Three small-scaled oak leaves in a fine ring | kashiwa | frame | ring-thin | oak ×3 | 6314 |
 | 223 | `chigai-gashiwa` | 違い柏 | Crossed oak leaves | kashiwa | arrangement | none | oak ×2 | 2765 |
 | 207 | `daki-gashiwa` | 抱き柏 | Embracing oak leaves | kashiwa | arrangement | none | oak ×2 | 3223 |
+| 960 | `maru-ni-daki-gashiwa` *variant* | 丸に抱き柏 | Embracing oak leaves in a circle | kashiwa | frame | ring-medium | oak ×2 | 3389 |
 | 737 | `mitsuba-gashiwa` | 三つ葉柏 | Three notched oak leaves | kashiwa | arrangement | none | oak ×3 | 4421 |
 | 13 | `katabami` | 片喰 | Wood sorrel | katabami | base | none | wood-sorrel ×3 | 980 |
 | 358 | `mitsu-wari-katabami` | 三つ割り片喰 | Three split wood-sorrel leaves | katabami | form | none | wood-sorrel ×3 | 1887 |
@@ -204,6 +206,7 @@
 | 644 | `mitsu-wari-yamazakura` | 三つ割り山桜 | Three split mountain cherry blossoms | sakura | count | none | cherry ×3 | 3976 |
 | 772 | `tabane-zakura` | 束ね桜 | Tied cherry sprigs | sakura | count | none | cherry ×4 | 23275 |
 | 24 | `maru-ni-yamazakura` *variant* | 丸に山桜 | Mountain cherry in a circle | sakura | frame | ring-medium | cherry ×5 | 4429 |
+| 961 | `maru-ni-sakura` *variant* | 丸に桜 | Cherry blossom in a circle | sakura | frame | ring-medium | cherry ×1 | 2292 |
 | 460 | `chiri-sakura` | 散り桜 | Scattered cherry blossoms | sakura | arrangement | none | cherry ×3 | 4474 |
 | 283 | `hosokawa-sakura` | 細川桜 | Hosokawa cherry blossom | sakura | house | none | cherry ×1 | 3822 |
 | 122 | `kumai-zasa` *variant* | 九枚笹 | Nine bamboo-grass leaves | sasa | base | none | bamboo-grass ×9 | 1245 |
@@ -365,6 +368,7 @@
 | 748 | `ran-no-maru` | 蘭の丸 | Orchid round | ran | form | ring-thin | orchid ×1 | 10203 |
 | 31 | `sasa-rindo` | 笹竜胆 | Bamboo grass and gentian | rindo | base | none | bamboo-grass ×5, gentian ×3 | 2353 |
 | 366 | `shippo-rindo` | 七宝竜胆 | Gentian in seven treasures | rindo | form | none | gentian ×5, seven-treasures ×4 | 2357 |
+| 962 | `maru-ni-sasa-rindo` *variant* | 丸に笹竜胆 | Bamboo grass and gentian in a circle | rindo | frame | ring-medium | bamboo-grass ×5, gentian ×3 | 2718 |
 | 353 | `rindo-bishi` | 竜胆菱 | Gentian lozenge | rindo | arrangement | none | gentian ×2 | 1811 |
 | 354 | `maru-ni-futatsu-rindo` | 丸に二つ竜胆 | Two gentians in a circle | rindo | frame | ring-medium | gentian ×2 | 1749 |
 | 368 | `itowa-ni-mitsu-wari-rindo` | 糸輪に三つ割り竜胆 | Three-part gentian in a thread ring | rindo | arrangement | ring-thread | gentian ×3 | 2649 |

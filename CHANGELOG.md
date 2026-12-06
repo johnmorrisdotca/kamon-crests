@@ -8,6 +8,14 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **丸に桜 (`maru-ni-sakura`), a variant.** 桜 (frame 37, さくら) in the package's medium ring, its petal tips at the ring's white. The 1892 crest book rings no cherry.
+
+- **丸に笹竜胆 (`maru-ni-sasa-rindo`), a variant.** 笹竜胆 (frame 13, 笹りんどう) in the package's medium ring. The book rings two gentians (丸に二ッりんだう) but not the bamboo-grass gentian.
+
+- **丸に剣梅鉢 (`maru-ni-ken-umebachi`), a variant.** 剣梅鉢 (frame 24, けんむめばち) in the package's medium ring. The book rings only the plain plum bowl.
+
+- **丸に抱き柏 (`maru-ni-daki-gashiwa`), a variant.** 抱き柏 (frame 17, 抱かしは) in the package's medium ring, as 丸に一枚柏 sets its leaf. The book rings one oak leaf and three, not two embracing.
+
 - **一本幣 (`ippon-hei`).** A single gohei wand: a staff in front of a tall five-sided head, two stepped bands of paper spread from the head on each side, and three paper streamers hanging under them, each folded into four blocks. Measured from frame 10 of the 1892 crest book.
 
 - **五つ中啓扇 (`itsutsu-chukei-ogi`).** Five half-open fans round a round pivot: each a long lens of closed guards over five ribs and a toothed paper edge. Measured from frame 35 of the 1892 crest book.

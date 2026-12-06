@@ -525,6 +525,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 20 guides, 16 shapes, 41 steps.
 
+## Sword plum bowl in a circle · 丸に剣梅鉢 (`maru-ni-ken-umebachi`)
+
+The sword plum bowl scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+剣梅鉢を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, first row, second column from the right: けんむめばち (measured, and drawn with compass and ruler) (左頁、一段目、右から二列目「けんむめばち」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-05.
+
+Variant: No cell of its own in the 1892 crest book: frame 24, where the book prints its plum bowls, has the plain plum bowl in a ring (丸にむめばち, left page, fourth row, first column) but not the sword plum bowl. The motif is the package's 剣梅鉢 ken-umebachi, measured from its cell, frame 24, left page, first row, second column from the right (けんむめばち), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). (1892年の紋帳に、この紋そのものの図はありません。紋帳の梅鉢が並ぶ24コマには、輪に入ったふつうの梅鉢（「丸にむめばち」、左頁、四段目、右から一列目）はありますが、輪に入った剣梅鉢はありません。図柄は、紋帳の24コマ、左頁、一段目、右から二列目の「けんむめばち」から測った、このパッケージの「剣梅鉢」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。)
+
+22 guides, 17 shapes, 47 steps.
+
 ## Kaga plum bowl · 加賀梅鉢 (`kaga-umebachi`)
 
 Five equal discs on a circle round the centre, and in the middle a disc with ten short blocks round it that widen outwards, the five that point between the petals the longer.
@@ -938,6 +950,18 @@ Measured: The 抱き柏 of the 1892 crest book (frame 17, right page, row 1, col
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, first row, first column counted from the right: 抱かしは (two leaves face to face; measured, and drawn with compass and ruler) (右頁、一段目、右から一列目「抱かしは」（向かい合う二枚の葉。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
 65 guides, 4 shapes, 103 steps.
+
+## Embracing oak leaves in a circle · 丸に抱き柏 (`maru-ni-daki-gashiwa`)
+
+The embracing oak leaves scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it, as 丸に一枚柏 sets its leaf.
+
+抱き柏を縮めて、「丸に一枚柏」の葉と同じように、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, first row, first column counted from the right: 抱かしは (two leaves face to face; measured, and drawn with compass and ruler) (右頁、一段目、右から一列目「抱かしは」（向かい合う二枚の葉。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+
+Variant: No cell of its own in the 1892 crest book: frame 17, where the book prints its oak leaves, has one leaf and three leaves in a ring (丸に一枚かしは, frame 16, and 丸に三ッ柏, frame 17) but not two leaves embracing. The motif is the package's 抱き柏 daki-gashiwa, measured from its cell, frame 17, right page, first row, first column from the right (抱かしは), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). (1892年の紋帳に、この紋そのものの図はありません。紋帳の柏が並ぶ16コマと17コマには、輪に入った一枚の柏（「丸に一枚かしは」、16コマ）と三つ柏（「丸に三ッ柏」、17コマ）はありますが、輪に入った抱き柏はありません。図柄は、紋帳の17コマ、右頁、一段目、右から一列目の「抱かしは」から測った、このパッケージの「抱き柏」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。)
+
+66 guides, 5 shapes, 107 steps.
 
 ## Three notched oak leaves · 三つ葉柏 (`mitsuba-gashiwa`)
 
@@ -2376,6 +2400,18 @@ Measured: The flower is the 山桜 above, measured from its cell in frame 37 (ri
 Variant: No cell of its own in the 1892 crest book: frame 37 has no cherry in a ring. Its cherry is the package's 山桜 yamazakura, measured from its cell, frame 37, right page, third row, third column (山さくら), set in the package's medium ring (rule 6). (1892年の紋帳に、この紋そのものの図はありません。37コマに、輪に入った桜はありません。桜はこのパッケージの「山桜」で、紋帳の「山さくら」（37コマ、右頁、三段目、右から三列目）から測った形です。このパッケージの中輪（ルール6）に入れています。)
 
 110 guides, 3 shapes, 126 steps.
+
+## Cherry blossom in a circle · 丸に桜 (`maru-ni-sakura`)
+
+The cherry blossom scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.
+
+桜を縮めて、直径の約10分の1の太さの輪の中に、狭く均一なすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, right page, first row, third column from the right: さくら (右頁、一段目、右から三列目「さくら」); public domain (保護期間満了); read 2026-11-26.
+
+Variant: No cell of its own in the 1892 crest book: frame 37, where the book prints its cherries, has no plain cherry in a ring. The motif is the package's 桜 sakura, measured from its cell, frame 37, right page, first row, third column from the right (さくら), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). (1892年の紋帳に、この紋そのものの図はありません。紋帳の桜が並ぶ37コマに、輪に入った桜はありません。図柄は、紋帳の37コマ、右頁、一段目、右から三列目の「さくら」から測った、このパッケージの「桜」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。)
+
+22 guides, 7 shapes, 38 steps.
 
 ## Scattered cherry blossoms · 散り桜 (`chiri-sakura`)
 
@@ -4300,6 +4336,18 @@ Measured: The outer circle is about 301 pixels across and the four border flower
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, right page, fourth row, second column from the right: 七宝りんだう (右頁、四段目、右から二列目「七宝りんだう」); public domain (保護期間満了); read 2026-11-26.
 
 72 guides, 14 shapes, 103 steps.
+
+## Bamboo grass and gentian in a circle · 丸に笹竜胆 (`maru-ni-sasa-rindo`)
+
+The bamboo grass and gentian scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.
+
+笹竜胆を縮めて、直径の約10分の1の太さの輪の中に、狭く均一なすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, right page, third row, first column counted from the right: 笹りんどう (measured, and drawn with compass and ruler) (右頁、三段目、右から一列目「笹りんどう」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-05.
+
+Variant: No cell of its own in the 1892 crest book: frame 13, where the book prints its gentians, has two gentians in a ring (丸に二ッりんだう, right page, third row, second column) but no bamboo-grass gentian in one. The motif is the package's 笹竜胆 sasa-rindo, measured from its cell, frame 13, right page, third row, first column from the right (笹りんどう), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). (1892年の紋帳に、この紋そのものの図はありません。紋帳の竜胆が並ぶ13コマには、輪に入った二つの竜胆（「丸に二ッりんだう」、右頁、三段目、右から二列目）はありますが、輪に入った笹竜胆はありません。図柄は、紋帳の13コマ、右頁、三段目、右から一列目の「笹りんどう」から測った、このパッケージの「笹竜胆」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。)
+
+81 guides, 10 shapes, 117 steps.
 
 ## Gentian lozenge · 竜胆菱 (`rindo-bishi`)
 
