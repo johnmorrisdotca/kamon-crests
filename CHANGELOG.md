@@ -20,6 +20,10 @@ All notable changes to this project are written here. The format follows
 
 - **山桜 (`yamazakura`) and 丸に山桜 (`maru-ni-yamazakura`).** Redrawn from the cell of 山桜 in frame 37 of the 1892 crest book (山さくら, right page, third row, third column from the right): five notched petals that meet where their large circles cross, with thirty thin rays ending in dots round a ringed middle, in place of round petals with three dotted stamens each.
 
+### Added
+
+- **一本幣 (`ippon-hei`).** A single gohei wand: a staff in front of a tall five-sided head, two stepped bands of paper spread from the head on each side, and three paper streamers hanging under them, each folded into four blocks. Measured from frame 10 of the 1892 crest book.
+
 ## [1.3.0] - 2026-12-06
 
 ### Added

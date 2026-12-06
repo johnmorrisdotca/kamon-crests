@@ -234,6 +234,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `koto-plectrum` about | 琴の弦をはじくための短い爪です。 | A short finger pick for playing the koto. |
 | term `shamisen-bridge` | 三味駒 (しゃみごま) | Shamisen bridge |
 | term `shamisen-bridge` about | 三味線の三本の弦を支える短い駒です。 | The short bridge that supports the three strings of the shamisen. |
+| term `hei` | 幣 (へい) | Ritual paper streamer |
+| term `hei` about | 木の棒に、ぎざぎざに折った紙をつけた、神社で神様にささげる道具です。 | A wooden wand hung with zigzag streamers of folded paper, offered to the gods at a Shinto shrine. |
 | term `hand-drum` | 鼓 (つづみ) | Hand drum |
 | term `hand-drum` about | くびれた胴に皮を張り、紐で締めた鼓です。 | An hourglass drum with skin heads tightened by ties. |
 | term `koto-bridge` | 琴柱 (ことじ) | Koto bridge |
@@ -462,6 +464,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `fukuro` | 袋 (ふくろ) | Bag |
 | family `fune` | 船 (ふね) | Boat |
 | family `fundo` | 分銅 (ふんどう) | Scale weight |
+| family `hei` | 幣 (へい) | Ritual paper streamer |
 | family `heishi` | 瓶子 (へいし) | Sake flask |
 | family `ho` | 帆 (ほ) | Sail |
 | family `hoju` | 宝珠 (ほうじゅ) | Sacred jewel |
@@ -2482,6 +2485,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kokumochi-mitsu-fundo` name | 石持ち三つ分銅 (こくもちみつふんどう) | Three scale weights on a black disc |
 | `kokumochi-mitsu-fundo` construction | 黒い円を打ち、その中に同じ大きさの白い円を上に一つ、下に二つ抜きます。白い円の間と外周に細い黒地を残します。 | Strike a black disc. Open three equal white circles inside it, one above two, leaving narrow black joins between the circles and around the outside. |
 | `kokumochi-mitsu-fundo` source, place | 右頁、四段目、右から一列目「石持三ッふん銅」 | right page, fourth row, first column from the right: 石持三ッふん銅 |
+| `ippon-hei` name | 一本幣 (いっぽんへい) | Single gohei wand |
+| `ippon-hei` construction | 背の高い五角形の頭の前に、串がまっすぐ立ちます。頭の左右それぞれに、段々になった二枚の紙が広がり、その下に紙垂（しで）が左右三本ずつ下がります。どの紙垂も、四つに折りたたまれています。頭の先は、紋全体を収める円のいちばん上にあります。高さは中心から上へ測ります。肩は中心の縦の線から左右に18.5、高さ82.5、下の角は左右に12.5、高さ17.5です。串は幅8で、頭の中の高さ55から、下は-87までです。二枚の紙は、頭の先を中心にした半径34.5、56.5、76.5の三つの円で作ります。上の紙は一つ目と二つ目の円の間にあり、(47, 74)と(34, 78.5)を通る直線より下です。その端は、(47, 74)から二つ目の円まで引いた直線です。外側の紙は二つ目と三つ目の円の間にあり、(66.5, 61.5)と(49, 66)を通る直線より下です。この直線が三つ目の円と交わるところが、紙の先です。紙垂は三つ目の円から下がり、四つの四角形でできています。折り目は、紋帳の図から読んだ二つの角を結ぶ直線です（外側の角を先に書きます）。外側の紙垂の折り目は(70, 32.5)と(58.5, 18.5)、(88.5, 12)と(72, 4)、(89, -11.5)と(73.5, -15)を結ぶ線で、下の端は(91, -29.5)と(75, -31)を結ぶ線です。真ん中の紙垂の折り目は(52.5, 10)と(37, 3.5)、(63, -8)と(45.5, -14)、(65, -29)と(46.5, -34)、下の端は(68.5, -47.5)と(49, -52.5)です。内側の紙垂の折り目は(30, 0.5)と(13.5, -3)、(36.5, -21)と(17.5, -22)、(32.5, -41)と(13, -41.5)、下の端は(29, -60.5)と(10, -61.5)です。紙垂の両側の線は、中心の縦の線から53と42、40と24.5、23のところで三つ目の円に交わります。内側の紙垂のいちばん内側の線は、頭の下の辺の下、縦の線から6.5のところから始まります。本に刷られた線は、すべて幅2.5の白い線にします。最初に頭を塗り、次に右側（二枚の紙と紙垂）を塗り、それを左右反転した左側を塗り、最後に串を塗ります。 | A staff stands up the middle in front of a tall five-sided head; two stepped bands of paper spread from the head on each side, and three paper streamers hang under them, each folded into four blocks. The head's tip stands on the top of the layout circle; heights are measured up from the centre. Its shoulders stand 18.5 either side at 82.5 and its foot 12.5 either side at 17.5. The staff is 8 wide, from 55, inside the head, down to -87. The bands are cut from three circles struck from the head's tip, of 34.5, 56.5 and 76.5. The upper band lies between the first two, under a line ruled through (47, 74) and (34, 78.5); its end is ruled from (47, 74) down to the middle circle. The outer band lies between the last two, under a line ruled through (66.5, 61.5) and (49, 66); where that line meets the outer circle is the band's tip. Each streamer hangs from the outer circle and is four four-sided blocks; each fold is a line ruled across it between two corners read from the cell, the outer corner first. The outer streamer folds at (70, 32.5) to (58.5, 18.5), (88.5, 12) to (72, 4) and (89, -11.5) to (73.5, -15), and ends at (91, -29.5) to (75, -31); the middle one folds at (52.5, 10) to (37, 3.5), (63, -8) to (45.5, -14) and (65, -29) to (46.5, -34), and ends at (68.5, -47.5) to (49, -52.5); the inner one folds at (30, 0.5) to (13.5, -3), (36.5, -21) to (17.5, -22) and (32.5, -41) to (13, -41.5), and ends at (29, -60.5) to (10, -61.5). Their sides meet the outer circle 53 and 42, 40 and 24.5, and 23 out from the upright, and the inner streamer's inner side starts under the head's foot, 6.5 out. Every printed line is a white line 2.5 wide. The head is inked first, then the right side (its two bands and its streamers), then the left side, the same mirrored, and the staff last. |
+| `ippon-hei` source, place | 左頁、二段目、右から四列目「一本幣」 | left page, second row, fourth column from the right: 一本幣 |
 | `futatsu-heishi` name | 二つ瓶子 (ふたつへいし) | Two sake flasks |
 | `futatsu-heishi` construction | 布をかぶせた瓶子を二つ並べます。丸い肩から平らな底へ向かって細くし、結んだ紐を両脇に垂らします。 | Two covered offering flasks stand side by side. Their round shoulders narrow to flat bases and the tied cords hang down at both sides. |
 | `futatsu-heishi` source, place | 左頁、三段目、右から三列目「二ッ瓶子」 | left page, third row, third column from the right: 二ッ瓶子 |
