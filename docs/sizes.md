@@ -98,12 +98,13 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `yotsu-itayagai` | 11829 | many fine details |
 | `kawari-kame-no-maru` | 13853 | many fine details |
 | `yatsu-takanoha` | 7115 | many fine details |
-| `agehacho` | 6819 | many fine details |
+| `agehacho` | 8770 | many fine details |
 | `bizen-cho` | 7681 | many fine details |
 | `fusen-cho` | 9636 | many fine details |
 | `mamuki-cho` | 12133 | many fine details |
 | `maru-ni-agehacho` | 14234 | many fine details |
 | `mokko-ni-agehacho` | 9363 | many fine details |
+| `ogura-cho` | 6819 | many fine details |
 | `suo-cho` | 11697 | many fine details |
 | `tsukihoshi-cho` | 10806 | many fine details |
 | `cho-domoe` | 16419 | many fine details |

@@ -4648,11 +4648,14 @@
     "34-R-2-2": {
       "status": "drawn",
       "crestIds": [
-        "agehacho"
+        "ogura-cho"
       ]
     },
     "34-R-2-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "agehacho"
+      ]
     },
     "34-R-2-4": {
       "status": "missing"
@@ -6546,8 +6549,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 877,
-      "missing": 336,
+      "drawn": 878,
+      "missing": 335,
       "held": 83
     },
     "frames": {
@@ -6727,8 +6730,8 @@
       },
       "34": {
         "cells": 32,
-        "drawn": 16,
-        "missing": 15,
+        "drawn": 17,
+        "missing": 14,
         "held": 1
       },
       "35": {
@@ -7143,8 +7146,8 @@
       },
       "34R": {
         "cells": 16,
-        "drawn": 7,
-        "missing": 9,
+        "drawn": 8,
+        "missing": 8,
         "held": 0
       },
       "34L": {
