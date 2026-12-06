@@ -766,7 +766,10 @@
       ]
     },
     "10-R-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "itsutsu-boshi"
+      ]
     },
     "10-R-3-3": {
       "status": "drawn",
@@ -6579,8 +6582,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 881,
-      "missing": 333,
+      "drawn": 882,
+      "missing": 332,
       "held": 82
     },
     "frames": {
@@ -6616,8 +6619,8 @@
       },
       "10": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 7,
+        "drawn": 26,
+        "missing": 6,
         "held": 0
       },
       "11": {
@@ -6888,8 +6891,8 @@
       },
       "10R": {
         "cells": 16,
-        "drawn": 14,
-        "missing": 2,
+        "drawn": 15,
+        "missing": 1,
         "held": 0
       },
       "10L": {

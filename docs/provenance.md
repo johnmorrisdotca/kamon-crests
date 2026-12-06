@@ -5691,6 +5691,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 6 guides, 6 shapes, 19 steps.
 
+## Five stars · 五つ星 (`itsutsu-boshi`)
+
+Five equal discs stand round a slightly smaller middle disc, the first at the top and the rest stepped round at equal fifths, each touching the middle disc. The label counts the five; the middle disc makes six in all.
+
+少し小さい円を中央に一つ置き、そのまわりに同じ大きさの円を五つ置きます。一つ目を真上に置き、残りは中央の円を中心にした円周を五等分した位置に置きます。外側の円はどれも、中央の円に接します。名前は外側の五つを数えたもので、中央の円を含めると円は六つです。
+
+Measured: Measured from its own cell, in the scan's pixels, at the middle of the printed lines: five circles of radius 45.9 to 47.2 (outer edge 48.3 to 50.1) stand round a smaller middle circle of radius 42.6 (outer edge 45.9). The five centres lie 94.5 to 97.0 (mean 95.6) from their own mean point, the top one 4 degrees off the upright, and the print's middle circle sits 6 to the right of that point, so two outer circles nearly touch it and the others stand up to 15 clear. Drawn exact (rule 16): the five are equal and stepped round at equal fifths from the top, the middle disc is on their centre, and every disc reaches the outer edge of its printed line, the crest's whole reach (144.5) set to the layout circle. In hundredths of the reach the outer edges give the five discs 33.4 to 34.7 (mean 34.0) across the radius and the middle one 31.8, with the five centres 66.2 out, so each outer disc comes within half a hundredth of the middle one, and two of the print's lines meet it: they are read as touching, as in 中輪に五つ星 (rule 16). Drawn: the five centres 66 out, the five discs 34, the middle one 32, each outer disc touching the middle one. The label counts five stars; the cell draws them round a sixth, smaller one in the middle.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, right page, third row, second column from the right: 五ッほし (右頁、三段目、右から二列目「五ッほし」); public domain (保護期間満了); read 2026-12-07.
+
+9 guides, 6 shapes, 20 steps.
+
 ## Seven overlapping outlined stars · 陰陽七つ星 (`inyo-nanatsu-boshi`)
 
 Strike the middle circle and step the compass around it for the six outer centres. Draw the seven equal outlines at thread weight.
