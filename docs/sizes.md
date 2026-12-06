@@ -49,6 +49,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `ouchi-kiku-guruma` | 7411 | many fine details |
 | `goshichi-no-kiri` | 7180 | scalloped leaves with fine veins cut out: many curves |
 | `kage-gosan-no-kiri` | 9300 | scalloped leaves with fine veins cut out: many curves |
+| `kage-goshichi-no-kiri` | 12802 | scalloped leaves with fine veins cut out: many curves |
 | `oribe-kiri` | 8370 | scalloped leaves with fine veins cut out: many curves |
 | `uzumi-kiri` | 6451 | scalloped leaves with fine veins cut out: many curves |
 | `maru-ni-goshichi-no-kiri` | 7407 | scalloped leaves with fine veins cut out: many curves |
@@ -149,5 +150,6 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 - The element is now held to 18 KB (it is 17.7 KB), and `/animate` to 55 KB (it is 54.0 KB): the captions and part names in eight languages add their words to the built entries.
 - The manifest is held to 4 KB and 800 bytes a crest, down from 1,350: a record no longer carries its `construction` text (English and Japanese, 54% of the records' field data), which now loads with the crest's steps through `crestConstruction(id)`, so no page that lists, searches or sorts the crests pays for it. The manifest fell from 164,515 to 96,371 bytes, about 775 bytes a crest, so the 800 leaves about 3% of headroom.
 - A crest's `/steps/<id>` module is held to 50 KB, up from 48 KB: it now also holds the crest's construction text, up to about 1.4 KB, and the largest (`agehacho`) went from about 48.6 KB to 50.0 KB. The text rides in the steps module, not in a chunk of its own, because the card already loads the steps, and a second table of loaders would have added to `/load` for every crest.
+- A crest's `/steps/<id>` module stays held to 50 KB, and its guides are now written in short form when that is smaller: a circle as its centre, radius, width number, part and unit (its path follows, since every circle is struck from its top), a line as its path, part and unit, and the steps left to `stepsOf` when they are the ones it lays out. Each module opens into exactly the construction it was written from, which the build checks, so no crest looks or plays differently. The largest fell from 49.9 KB (`kiku-no-eda`) to 39.0 KB, and all of them together from 11.3 MB to 7.4 MB.
 - `/names` is the table of every crest's id and its two names, so it grows about 64 bytes with each crest (a short name about 35, a long framed one about 90), and its flat 6 KB limit would have failed near 95 crests. Its budget is counted by the crest too: 0.5 KB for its own code and 72 bytes a crest. That still catches a table that gains a third string per crest.
 - The main entry holds every crest's id, so it grows about 18 bytes with each crest, and its flat 6 KB limit was reached at 225 crests. It is now held to 2.5 KB and 20 bytes a crest (it is 6.0 KB at 225 crests); it still carries no crest.

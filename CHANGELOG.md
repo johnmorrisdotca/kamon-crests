@@ -18,6 +18,12 @@ All notable changes to this project are written here. The format follows
 
 - **丸に三つ輪違い (`maru-ni-mitsu-wachigai`), a variant.** The three linked rings of 太輪に三つ輪違い (frame 15, 太ワニ三ッワちがひ), enlarged to the package's medium ring's white. The book has them only in a thick ring.
 
+- **陰五七桐 (`kage-goshichi-no-kiri`), a variant.** 五七桐 drawn all in outline, the way 陰五三桐 is: every leaf, bud and the joint a thread-weight line inside its own edge, each bud outlined as one shape, the midribs and veins lines of the same width. The book has no paulownia in outline. Its steps were over the 50 KB limit before the smaller steps modules below.
+
+### Changed
+
+- **Smaller steps modules.** Each crest's `/steps/<id>` module now writes its guides in short form when that is smaller (a circle as its centre, radius, width number, part and unit; a line as its path, part and unit) and leaves its steps to `stepsOf` when they are the ones it lays out. The construction a module exports is the same, record for record: the build opens each module and checks it, and every crest's finished picture and every frame of its steps are unchanged. The steps modules together fell from 11.3 MB to 7.4 MB, and the largest from 49.9 KB to 39.0 KB, under the 50 KB limit with room to spare.
+
 ## [1.8.0] - 2026-12-07
 
 ### Added
