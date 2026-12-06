@@ -51,7 +51,8 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `uzumi-kiri` | 6451 | scalloped leaves with fine veins cut out: many curves |
 | `maru-ni-goshichi-no-kiri` | 7407 | scalloped leaves with fine veins cut out: many curves |
 | `kiri-bishi` | 6477 | scalloped leaves with fine veins cut out: many curves |
-| `mitsu-oni-kiri` | 18449 | scalloped leaves with fine veins cut out: many curves |
+| `wari-giri` | 11868 | many fine details |
+| `mitsu-oni-kiri` | 19729 | scalloped leaves with fine veins cut out: many curves |
 | `hana-kiri-guruma` | 7563 | scalloped leaves with fine veins cut out: many curves |
 | `kokumochi-gosan-no-kiri` | 7348 | scalloped leaves with fine veins cut out: many curves |
 | `kokumochi-jinuki-goshichi-no-kiri` | 7442 | scalloped leaves with fine veins cut out: many curves |
@@ -79,6 +80,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `sagari-fuji` | 6560 | many fine details |
 | `maru-ni-sagari-fuji` | 6654 | many fine details |
 | `agari-fuji` | 6390 | many fine details |
+| `maru-ni-agari-fuji` | 6429 | many fine details |
 | `fuji-no-maru` | 13550 | many fine details |
 | `futatsu-fuji` | 7911 | many fine details |
 | `musubi-fuji` | 13059 | many fine details |
@@ -125,6 +127,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `akita-hana-ogi` | 9383 | many fine details |
 | `chuwa-ni-tachi-fukuro` | 16688 | many fine details |
 | `yatsu-yaguruma` | 7033 | many fine details |
+| `maru-ni-yatsu-yaguruma` | 7073 | many fine details |
 | `mitsu-yuiwata` | 6569 | many fine details |
 | `karakusa-wa` | 8607 | many fine details |
 

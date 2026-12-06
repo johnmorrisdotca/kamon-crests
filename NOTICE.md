@@ -768,6 +768,12 @@ Crests are measured only from the 1892 crest book, cell by cell as listed here. 
 
 くもの雪輪 (`kumo-no-yukiwa`) was measured from frame 41 of the 1892 crest book (left page, fourth row, first column from the right).
 
+りょう三つ鱗 (`ryo-mitsu-uroko`) was measured from frame 14 of the 1892 crest book (right page, fourth row, first column from the right, りやう三ッうろこ).
+
+三つ星 (`mitsu-boshi`) was measured from frame 9 of the 1892 crest book (left page, second row, fourth column from the right, 三ッほし). It was redrawn from that cell.
+
+一文字に三つ星 (`ichimonji-mitsuboshi`) was measured from frame 9 of the 1892 crest book (left page, fourth row, third column from the right, 長門三ッ星一の字), the same cell as 長門三つ星一の字 (`nagato-mitsu-boshi-ichi-no-ji`), and the two share one drawing.
+
 ## Names, readings and houses
 
 The Japanese names, their readings and the houses recorded as bearing each crest are historical facts, written here in the package's
@@ -1059,6 +1065,7 @@ The other hawk-feather crests were redrawn from their own cells of the 1892 cres
 五つ中啓扇 (`itsutsu-chukei-ogi`) was measured from frame 35 of the 1892 crest book (right page, fourth row, fourth column from the right, 五ツちうけいあふぎ).
 松葉車 (`matsuba-guruma`) was measured from frame 31 of the 1892 crest book (right page, second row, third column from the right, 松葉くるま).
 一本幣 (`ippon-hei`) was measured from frame 10 of the 1892 crest book (left page, second row, fourth column from the right, 一本幣).
+割り桐 (`wari-giri`) was measured from frame 38 of the 1892 crest book (left page, first row, third column from the right, わりきり).
 
 ## Not copyright: two notes on the crests themselves
 
@@ -1077,10 +1084,8 @@ The shapes of these crests were measured, as numbers only, from present-day pict
 - 三つ葉葵 (`mitsuba-aoi`) and 丸に三つ葉葵 (`maru-ni-mitsuba-aoi`): the book's 37 right page, first row, first column faces the other way.
 - 丸に立ち葵 (`maru-ni-tachi-aoi`): the book's 36 right page, fourth row, fourth column is 丸に左りはなれ葵, a different design.
 - 一文字 (`ichimonji`)
-- 一文字に三つ星 (`ichimonji-mitsuboshi`): its proportions were measured from pictures of the Mōri crest. The book's 9 left page, fourth row, third column holds the crest as 長門三ッ星一の字 (Nagato mitsuboshi ichi no ji), and a redraw from that cell is a candidate.
 - 矢筈 (`yahazu`) and 丸に矢筈 (`maru-ni-yahazu`)
 - 七曜 (`shichiyo`) and 丸に七曜 (`maru-ni-shichiyo`)
-- 三つ星 (`mitsu-boshi`)
 - 二つ引両 (`futatsu-hikiryo`), 三つ引両 (`mitsu-hikiryo`), 丸に三つ引両 (`maru-ni-mitsu-hikiryo`) and 丸に竪二つ引両 (`maru-ni-tate-futatsu-hikiryo`)
 - 三階菱 (`sangai-bishi`)
 - 丸に籠目 (`maru-ni-kagome`)

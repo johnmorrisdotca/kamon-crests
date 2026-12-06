@@ -2,7 +2,7 @@
 
 /**
  * The crest 三つ星 (Three stars), `mitsu-boshi`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 3 shapes, 471 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 3 shapes, 470 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M142.24 46.24a42.24 42.24 0 0 0-63.36-36.58 42.24 42.24 0 0 0 0 73.16 42.24 42.24 0 0 0 63.36-36.58z\"/><path d=\"M188.8 126.88a42.24 42.24 0 0 0-63.36-36.58 42.24 42.24 0 0 0 0 73.16 42.24 42.24 0 0 0 63.36-36.58z\"/><path d=\"M95.68 126.88a42.24 42.24 0 0 0-63.36-36.58 42.24 42.24 0 0 0 0 73.16 42.24 42.24 0 0 0 63.36-36.58z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M144.55 48.55a44.55 44.55 0 0 0-66.83-38.58 44.55 44.55 0 0 0 0 77.17 44.55 44.55 0 0 0 66.83-38.59z\"/><path d=\"M189.11 125.72a44.55 44.55 0 0 0-66.83-38.58 44.55 44.55 0 0 0 0 77.17 44.55 44.55 0 0 0 66.83-38.59z\"/><path d=\"M100 125.72a44.55 44.55 0 0 0-66.83-38.58 44.55 44.55 0 0 0 0 77.17 44.55 44.55 0 0 0 66.83-38.59z\"/></svg>";
 
 export default svg;
 export { svg };

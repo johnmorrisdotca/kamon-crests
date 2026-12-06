@@ -10,6 +10,50 @@ All notable changes to this project are written here. The format follows
 
 - **三つ鬼桐 (`mitsu-oni-kiri`), three serrated paulownias,** drawn from its own cell in frame 38 of the 1892 crest book (left page, third row, third column from the right, 三ツ鬼桐): three paulownias with toothed leaves turned round the centre, their spikes pointing inward, black leaves and spikes with white veins on the paper.
 
+- **丸に違い柏 (`maru-ni-chigai-gashiwa`), a variant.** 違い柏 (frame 17, ちがひかしは) in the package's medium ring, the front leaf's tip at the ring's white. The 1892 crest book rings three oak leaves, not two crossed.
+
+- **丸に剣木瓜 (`maru-ni-ken-mokko`), a variant.** 剣木瓜 (frame 44, 釼木瓜) in the package's medium ring. The book rings the plain quince only.
+
+- **丸に源氏車 (`maru-ni-genji-guruma`), a variant.** 源氏車 (frame 27, 源氏車) in the package's medium ring, its rim at the ring's white. The book has the wheel whole and split, but never in a ring.
+
+- **丸に八つ矢車 (`maru-ni-yatsu-yaguruma`), a variant.** 八つ矢車 (frame 29, 八ッ矢車) in the package's medium ring, the vanes' outer corners at the ring's white. The book rings crossed arrows, not the arrow wheel.
+
+- **りょう三つ鱗 (`ryo-mitsu-uroko`).** Three equal crown-shaped scales stacked like 三つ鱗, one in front of two, each ruled with a level foot, flaring sides and a top edge that dips and rises to a point, with a white upright triangle and three white ribs a side inside. Measured from its cell in frame 14 of the 1892 crest book (りやう三ッうろこ, right page, fourth row, first column from the right).
+
+### Changed
+
+- **三つ星 (`mitsu-boshi`) is redrawn from its own cell** in frame 9 of the 1892 crest book (三ッほし, left page, second row, fourth column from the right): the three discs now touch one another, as the print's three circles do, where a narrow white lay between them, and their proportions come from the book in place of a present-day picture.
+
+- **一文字に三つ星 (`ichimonji-mitsuboshi`) is redrawn from the book.** The 1892 crest book draws the Mōri crest as 長門三ッ星一の字 (frame 9, left page, fourth row, third column from the right), the cell 長門三つ星一の字 (`nagato-mitsu-boshi-ichi-no-ji`) is drawn from, so this crest now uses that drawing: three equal discs, one above two, under a brushed 一. It replaces proportions measured from present-day pictures.
+
+## [1.5.0] - 2026-12-07
+
+### Added
+
+- **丸に桜 (`maru-ni-sakura`), a variant.** 桜 (frame 37, さくら) in the package's medium ring, its petal tips at the ring's white. The 1892 crest book rings no cherry.
+
+- **丸に笹竜胆 (`maru-ni-sasa-rindo`), a variant.** 笹竜胆 (frame 13, 笹りんだう) in the package's medium ring. The book rings two gentians (丸に二ッりんだう) but not the bamboo-grass gentian.
+
+- **丸に剣梅鉢 (`maru-ni-ken-umebachi`), a variant.** 剣梅鉢 (frame 24, けんむめばち) in the package's medium ring. The book rings only the plain plum bowl.
+
+- **丸に抱き柏 (`maru-ni-daki-gashiwa`), a variant.** 抱き柏 (frame 17, 抱かしは) in the package's medium ring, as 丸に一枚柏 sets its leaf. The book rings one oak leaf and three, not two embracing.
+
+- **丸に花菱 (`maru-ni-hanabishi`), a variant.** 花菱 (frame 8, 花びし) in the package's medium ring. The 1892 crest book rings the plain flower lozenge only in a thread ring.
+
+- **丸に上がり藤 (`maru-ni-agari-fuji`), a variant.** 上がり藤 (frame 32, 上り藤) in the package's medium ring, scaled as 丸に下がり藤 is. The book rings no wisteria.
+
+- **丸に違い鎌 (`maru-ni-chigai-kama`), a variant.** 違い鎌 (frame 18, ちがひ鎌) in the package's medium ring, its blade tips at the ring's white. The book rings one sickle, not two crossed.
+
+- **丸に抱き沢瀉 (`maru-ni-daki-omodaka`), a variant.** 抱き沢瀉 (frame 14, だき沢瀉) in the package's medium ring. The book rings a single arrowhead, not two embracing.
+
+### Fixed
+
+- **笹竜胆 (`sasa-rindo`) quotes its cell as printed.** The label at frame 13 (right page, third row, first column) reads 笹りんだう in the print and the book index; the notes had 笹りんどう.
+
+## [1.4.0] - 2026-12-07
+
+### Added
+
 - **一本幣 (`ippon-hei`).** A single gohei wand: a staff in front of a tall five-sided head, two stepped bands of paper spread from the head on each side, and three paper streamers hanging under them, each folded into four blocks. Measured from frame 10 of the 1892 crest book.
 
 - **五つ中啓扇 (`itsutsu-chukei-ogi`).** Five half-open fans round a round pivot: each a long lens of closed guards over five ribs and a toothed paper edge. Measured from frame 35 of the 1892 crest book.
@@ -22,7 +66,7 @@ All notable changes to this project are written here. The format follows
 
 - **糸輪に菊菱 (`itowa-ni-kiku-bishi`), a variant.** The chrysanthemum lozenge in the package's thread ring. The 1892 crest book has no cell for it; the lozenge is 菊菱's, measured from frame 39, unchanged but for its size.
 
-- **陰菊菱 (`kage-kiku-bishi`), a variant.** The chrysanthemum lozenge in outline (陰): 菊菱's sixteen petals and round centre at the same size, each redrawn as a thread-weight line set in on the same compass centres, the narrow petal feet solid. The 1892 crest book has only the plain 菊びし, which the package draws solid.
+- **陰菊菱 (`kage-kiku-bishi`), a variant.** The chrysanthemum lozenge in outline (陰): 菊菱's sixteen petals and round centre at the same size, each redrawn as a thread-weight line set in on the same compass centres, the narrow petal feet solid. The 1892 crest book has only the plain 菊ひし (frame 39), which the package draws solid.
 
 - **丸に三つ割り菊 (`maru-ni-mitsu-wari-giku`), a variant.** The three half chrysanthemums of 三つ割り菊 (frame 39) in the package's medium ring, each petal stopped where the book cell's thin ring begins and the halves scaled to stand the package's white inside the ring. The book has them only in their thin ring.
 
@@ -51,6 +95,8 @@ All notable changes to this project are written here. The format follows
 
 - **小倉蝶 (`ogura-cho`).** The Ogura butterfly, measured from おぐらてふ in frame 34 of the 1892 crest book (right page, second row, second column from the right). It is the drawing that 1.3.0 published as 揚羽蝶, taken from this cell by mistake, kept as its own crest and unchanged.
 
+- **割り桐 (`wari-giri`), the split paulownia,** drawn from its own cell in frame 38 of the 1892 crest book (left page, first row, third column from the right, わりきり): a paulownia split down its middle, the halves turned to face each other in the round, black leaves and flower spikes with white veins on the paper.
+
 ### Changed
 
 - **揚羽蝶 (`agehacho`) is redrawn from its own cell.** The 1.3.0 drawing was measured from the neighbouring cell in frame 34 of the 1892 crest book, おぐらてふ (right page, second row, second column from the right); this one is measured from 上羽てふ, the third column from the right, where each label stands to the right of its cell. The near forewing is longer and plainer, with three equal ringed eyes and a dash under each, a foot of scalloped lines and seven veins; the far forewing has two eyes and a fan of lines; the hindwing has two lobed tails and four ribs; both feelers are tubes of two lines. The repeats are made equal: the three near eyes, the two far eyes and every dash. Some of the print's small marks (the second dash under each eye, a third left leg, a fifth rib) are left out to keep the crest's steps under the 50 KB ceiling. 丸に揚羽蝶 was already read from its own cell and is not changed.
@@ -67,7 +113,7 @@ All notable changes to this project are written here. The format follows
 
 - **山桜 (`yamazakura`) and 丸に山桜 (`maru-ni-yamazakura`).** Redrawn from the cell of 山桜 in frame 37 of the 1892 crest book (山さくら, right page, third row, third column from the right): five notched petals that meet where their large circles cross, with thirty thin rays ending in dots round a ringed middle, in place of round petals with three dotted stamens each.
 
-- **菊菱 (`kiku-bishi`) is redrawn to its own cell** in frame 39 of the 1892 crest book (菊びし, left page, first row, fourth column from the right): the upper and lower petals are longer and the diagonal ones are set to the print's, so the lozenge is five fourths as wide as it is high, as the print is, where it was 1.30.
+- **菊菱 (`kiku-bishi`) is redrawn to its own cell** in frame 39 of the 1892 crest book (菊ひし, left page, first row, fourth column from the right): the upper and lower petals are longer and the diagonal ones are set to the print's, so the lozenge is five fourths as wide as it is high, as the print is, where it was 1.30.
 
 ### Fixed
 
@@ -1613,7 +1659,9 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.3.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.5.0...HEAD
+[1.5.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.4.0...v1.5.0
+[1.4.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.0.0...v1.1.0

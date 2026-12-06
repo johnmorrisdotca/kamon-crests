@@ -1,6 +1,7 @@
 // Crests of the first tier that the books name and the package lacked: plain forms of circles and ruled lines, each set out in page
 // units (the centre at (0, 0), x to the right, y up, the layout circle at 96), so every compass width is a whole number and every
 // centre a grid point. Their proportions were measured from a period crest book and from public pictures, never traced.
+import { RING_GAP } from "../construct/builder.ts";
 import type { Builder } from "../construct/builder.ts";
 import { C0, R } from "../construct/geo.ts";
 import { arcTo, carve, circleCircle, disc, lineCircle, nearest, onPage, seg, toPath } from "../construct/compass.ts";
@@ -11,7 +12,7 @@ import { amaGumoBuild } from "./drawn/kumo.ts";
 import { dakiTakanohaBuild } from "./drawn/dakitaka.ts";
 import { mitsuChigaiKuwagataBuild } from "./drawn/kuwagata.ts";
 import { chigaiKuginukiBuild } from "./drawn/kuginuki.ts";
-import { yatsuYagurumaBuild } from "./drawn/yaguruma.ts";
+import { YAGURUMA_REACH, yatsuYagurumaBuild } from "./drawn/yaguruma.ts";
 import { maruNiDakiNamiBuild } from "./drawn/nami.ts";
 import { namiDomoeBuild } from "./drawn/nami-domoe.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
@@ -330,6 +331,28 @@ export const yatsuYaguruma = defineCrest({
     ja: "小さな丸い軸のまわりに、八本の矢を描きます。矢は、棒の左右に羽が一枚ずつつきます。羽は、棒と外側の直線の間にあり、上のはしと下のはしは、棒に対して30度にななめに引いた直線です。羽には、同じ向きの白いすじを三本ずつ、二か所に入れます。上の矢を先に作図し、同じ矢を8分の1回転ずつまわした位置に、時計回りに、その場で作図します。軸の近くでは、どの矢も、左の羽が一つ前の矢の右の羽の上になり、間に白い線を残します。軸の円とそのまわりの白い線のほかは、ふちはどれも、端から端まで引いた直線です。",
   },
   build(c) {
+    yatsuYagurumaBuild(c, "arrow");
+  },
+});
+
+export const maruNiYatsuYaguruma = defineCrest({
+  id: "maru-ni-yatsu-yaguruma",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 29, where the book prints its arrows, has arrows in a ring (丸に違矢, left page, second row, first column) but not the eight-arrow wheel in a ring. The motif is the package's 八つ矢車 yatsu-yaguruma, measured from its cell, frame 29, left page, fourth row, second column from the right (八ッ矢車), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The vanes' outer corners, the farthest part from the centre, meet the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の矢が並ぶ29コマには、輪に入った矢（「丸に違矢」、左頁、二段目、右から一列目）はありますが、輪に入った八つ矢車はありません。図柄は、紋帳の29コマ、左頁、四段目、右から二列目の「八ッ矢車」から測った、このパッケージの「八つ矢車」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。矢羽の外の角（中心からいちばん遠いところ）が、輪の内側の白に接しています。",
+  },
+  name: { en: "Eight-arrow wheel in a circle", ja: "丸に八つ矢車" },
+  reading: "まるにやつやぐるま",
+  romaji: "maru ni yatsu yaguruma",
+  frame: "ring-medium",
+  motifs: yatsuYaguruma.motifs,
+  families: [],
+  aliases: ["arrow wheel ring", "丸に八ッ矢車", "丸に矢車"],
+  construction: { en: "The eight-arrow wheel scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "八つ矢車を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: yatsuYaguruma.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / YAGURUMA_REACH);
     yatsuYagurumaBuild(c, "arrow");
   },
 });

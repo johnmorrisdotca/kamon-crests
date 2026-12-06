@@ -2,9 +2,9 @@
 import { RING_GAP } from "../construct/builder.ts";
 import { discsBuild, hikiryoBuild, izutsuBuild, matsukawaBuild, wariBishiBuild } from "./drawn/families.ts";
 import { igetaBuild, kagomeBuild, takedaBuild, wachigaiBuild } from "./drawn/plain.ts";
+import { nagatoMitsuBoshiIchiBuild } from "./drawn/hoshi.ts";
 import { C0, CX, CY, Path, R, circle, lerp, ngonPoints, poly } from "../construct/geo.ts";
-import { DEG, disc, lineCircle, nearest, onCircle, seg, shortArc, toPath, touch } from "../construct/compass.ts";
-import type { Circle, Placing, V } from "../construct/compass.ts";
+import type { V } from "../construct/compass.ts";
 import { SHINSEN_MONCHO, READ } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 
@@ -72,35 +72,13 @@ export const ichimonjiMitsuboshi = defineCrest({
   ],
   families: [fam("Mori (Choshu)", "毛利", "もうり")],
   aliases: ["mori", "mouri", "ichimonji mitsuboshi", "一文字三つ星"],
+  source: { ...SHINSEN_MONCHO, frame: 9, place: { en: "left page, fourth row, third column counted from the right: 長門三ッ星一の字 (the same cell as nagato-mitsu-boshi-ichi-no-ji; measured, and drawn with compass and ruler)", ja: "左頁、四段目、右から三列目「長門三ッ星一の字」（長門三つ星一の字と同じ図。寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-07", measured: true },
+  measured: "The book has this crest as 長門三ッ星一の字 (Nagato mitsuboshi ichi no ji, the three stars and one of Nagato, the Mōri house's province), and the package draws that cell as 長門三つ星一の字 (nagato-mitsu-boshi-ichi-no-ji). This crest uses the same drawing and construction; its sizes are those in the note of nagato-mitsu-boshi-ichi-no-ji, measured from this same cell. Its earlier drawing, measured from present-day pictures, is no longer used.",
   construction: {
-    en: "The character 一 as the brush writes it, over three discs of one size set like the character 品, one above two. The stroke's top is a ruled line and its underside a wide arc; its left end is a circle as large as a disc, cut slantwise above, and its right end a smaller circle with a slanting line under it; the top rises to a point at each end, in a hollow arc.",
-    ja: "筆で書いた「一」の字を上に置き、その下に同じ大きさの円を三つ、品の字に並べます（上に一つ、下に二つ）。一の字は、上が定規の直線、下が大きな弧です。左の端は下の円と同じ大きさの円で、上を斜めの直線で切ります。右の端は少し小さい円で、下に斜めの直線を引きます。上の線は、両端でとがって上がります。",
+    en: "Set three equal discs on an equilateral triangle, one above two, about 6 of white between them. Over them put a bar with a shallow sagging top, a rising bottom edge and rounded ends, wider than the discs and clear of the top disc.",
+    ja: "同じ大きさの円を三つ、正三角形の頂点に、上に一つ、下に二つ並べます。円と円のすき間は約6です。その上に、円の直径より長い棒を、上の円から離して置きます。棒は、上の辺が少し下に曲がり、下の辺が中ほどで上がり、両端は丸くします。",
   },
-  build(c) {
-    // Measured from pictures of the Mōri crest: the proportions only, set out again with the compass and the ruler.
-    const placing: Placing = { k: 0.95 };
-    const top = 75;
-    const under: Circle = { c: [0, -70], r: 109 };
-    // The left end's circle touches the arc of the underside, so the one runs into the other with no corner.
-    const left: Circle = { c: [-50.7, under.c[1] + Math.sqrt((under.r + 28) ** 2 - 50.7 ** 2)], r: 28 };
-    const right: Circle = { c: [52.3, 57], r: 23 };
-    // Where the top line runs into each end: a hollow arc that touches the line and rises to a point, on the right at the top of the end's circle.
-    const shoulder: V = [right.c[0], right.c[1] + right.r];
-    const rise: Circle = { c: [right.c[0] - Math.sqrt(159 ** 2 - (159 + top - shoulder[1]) ** 2), top + 159], r: 159 };
-    const lift: Circle = { c: [-37.7, top + 24], r: 24 };
-    const from: V = [lift.c[0], top];
-    const to: V = [rise.c[0], top];
-    // The right end's slanting line touches its circle at half a right angle; the left end's cuts its circle.
-    const slant = onCircle(right.c, right.r, -45 * DEG);
-    const tip = nearest(lineCircle(slant, [slant[0] - 1, slant[1] - 1], under.c, under.r), [54, -25]);
-    const heel = touch(left, under);
-    const cut = onCircle(left.c, left.r, 167.6 * DEG);
-    const peak = nearest(lineCircle(cut, [cut[0] + 16.2, cut[1] + 12], lift.c, lift.r), [-54, 80]);
-    c.guideCircle(C0, R);
-    c.guideLine([CX, 4], [CX, 196]);
-    c.fill("bar", toPath([[seg(from, to), shortArc(rise, to, shoulder), shortArc(right, shoulder, slant), seg(slant, tip), shortArc(under, tip, heel), shortArc(left, heel, cut), seg(cut, peak), shortArc(lift, peak, from)]], placing));
-    for (const at of [[0, 3], [-37, -53], [37, -53]] as V[]) c.fill("star", toPath([disc(at, 28)], placing));
-  },
+  build: nagatoMitsuBoshiIchiBuild,
 });
 
 export const rokumonsen = defineCrest({
@@ -372,6 +350,7 @@ export const maruNiWachigai = defineCrest({
 
 export const mitsuBoshi = defineCrest({
   id: "mitsu-boshi",
+  measured: "Measured from the book's cell, in its pixels, at the middle of the printed lines, each circle fitted by least squares: the three circles are 65.1, 65.2 and 65.3 in radius, and their centres stand 131.7, 136.8 and 131.4 apart, where two radii make 130.4, so each circle touches the other two (the widest white, 6.4, is the print's wobble). The print's lower pair leans 3 degrees. The drawing makes the three equal and each touching the other two, one straight up, so their centres are alternate points of the circle of 0.536 and each disc is 0.464 across the radius of the circle through their outer edges.",
   name: { en: "Three stars", ja: "三つ星" },
   reading: "みつぼし",
   romaji: "mitsuboshi",
@@ -380,12 +359,14 @@ export const mitsuBoshi = defineCrest({
   families: [],
   aliases: ["three stars", "three discs", "mitsuboshi"],
   construction: {
-    en: "Three discs of one size set like the character 品, one above two: their centres are alternate points of the circle of 0.56, the compass stepped round it from the top, and each disc is 0.44 across the radius, so a narrow white lies between neighbours and all three touch the outer circle.",
-    ja: "同じ大きさの円を三つ、品の字に並べます（上に一つ、下に二つ）。中心は、半径0.56の円の上に、コンパスを同じ幅のまま12時から時計回りに進めて印をつけた六つの点のうち、一つおきの三点です。円の半径は0.44で、となり合う円の間に細い白を残し、三つとも外円に接します。",
+    en: "Three discs of one size set like the character 品, one above two, each touching the other two: their centres are alternate points of a circle, the compass stepped round it from the top, and each disc's radius is half the distance between two of those points, so each pair touches at one point and all three reach the outer circle.",
+    ja: "同じ大きさの円を三つ、品の字に並べます（上に一つ、下に二つ）。どの円も、ほかの二つとふれ合います。中心は、ひとつの円周上に、コンパスを同じ幅のまま12時から時計回りに進めて印をつけた六つの点のうち、一つおきの三点です。円の半径は、その三点のうち二点の間の長さの半分なので、どの二つの円も一点で接し、三つとも外円に届きます。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 9, place: { en: "left page, second row, fourth column counted from the right: 三ッほし (measured, and drawn with compass and ruler)", ja: "左頁、二段目、右から四列目「三ッほし」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-07", measured: true },
   build(c) {
-    // Proportions measured from a public picture of the crest (Wikimedia Commons, Japanese Crest Mitu Hosi): discs 0.44 of the circle through their outer edges, their centres 0.56 out.
-    discsBuild(c, "star", R, { n: 3, ring: 56, r: 44 });
+    // Three equal circles that each touch the other two: their centres make an equilateral triangle whose side is two radii.
+    const r = 100 / (1 + 2 / Math.sqrt(3));
+    discsBuild(c, "star", R, { n: 3, ring: (2 * r) / Math.sqrt(3), r });
   },
 });
 
