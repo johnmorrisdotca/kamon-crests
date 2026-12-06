@@ -1,6 +1,6 @@
 # The catalogue
 
-962 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+966 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -54,6 +54,7 @@
 | 9 | `maru-ni-omodaka` | 丸に立ち沢瀉 | Standing water plantain in a circle | omodaka | form | ring-medium | sword-leaf ×1 | 3678 |
 | 926 | `muko-omodaka` | 向こう沢瀉 | Front-facing water plantain | omodaka | count | none | sword-leaf ×3 | 949 |
 | 937 | `daki-omodaka` | 抱き沢瀉 | Embracing arrowheads | omodaka | arrangement | none | sword-leaf ×2 | 2162 |
+| 964 | `maru-ni-daki-omodaka` *variant* | 丸に抱き沢瀉 | Embracing arrowheads in a circle | omodaka | frame | ring-medium | sword-leaf ×2 | 2729 |
 | 380 | `dakiawase-omodaka` | 抱き合わせ沢瀉 | Pair of embracing arrowheads | omodaka | arrangement | none | sword-leaf ×2 | 3131 |
 | 381 | `nagato-omodaka` | 長門沢瀉 | Nagato arrowhead | omodaka | arrangement | none | sword-leaf ×2 | 2913 |
 | 217 | `mitsu-omodaka` | 三つ沢瀉 | Three water plantains | omodaka | arrangement | none | sword-leaf ×3 | 4476 |
@@ -311,6 +312,7 @@
 | 640 | `shibata-fuji` | 柴田藤 | Shibata wisteria | fuji | form | none | wisteria ×2 | 6054 |
 | 28 | `maru-ni-sagari-fuji` | 丸に下がり藤 | Hanging wisteria in a circle | fuji | frame | ring-medium | wisteria ×2 | 6654 |
 | 242 | `agari-fuji` | 上がり藤 | Rising wisteria | fuji | arrangement | none | wisteria ×2 | 6390 |
+| 965 | `maru-ni-agari-fuji` *variant* | 丸に上がり藤 | Rising wisteria in a circle | fuji | frame | ring-medium | wisteria ×2 | 6429 |
 | 29 | `fuji-no-maru` *variant* | 藤の丸 | Wisteria wreath | fuji | arrangement | none | wisteria ×2 | 13550 |
 | 253 | `futatsu-fuji` | 二つ藤 | Two wisteria sprays | fuji | arrangement | none | wisteria ×2 | 7911 |
 | 775 | `musubi-fuji` | 結び藤 | Knotted wisteria | fuji | arrangement | none | wisteria ×2 | 13059 |
@@ -574,6 +576,7 @@
 | 637 | `manjigama` | 卍鎌 | Manji sickle | kama | count | none | sickle ×4 | 1899 |
 | 332 | `mutsu-kama` | 六つ鎌 | Six sickles turning around a hub | kama | count | none | sickle ×6 | 2488 |
 | 331 | `chigai-kama` | 違い鎌 | Crossed sickles | kama | arrangement | none | sickle ×2 | 1096 |
+| 966 | `maru-ni-chigai-kama` *variant* | 丸に違い鎌 | Crossed sickles in a circle | kama | frame | ring-medium | sickle ×2 | 1321 |
 | 386 | `tatami-kamashiki` | 畳釜敷 | Folded pot stand | kamashiki | base | none | pot-stand ×1 | 2750 |
 | 623 | `mutsu-musubi-kamashiki` | 六つ結び釜敷 | Six-knotted pot stand | kamashiki | form | none | pot-stand ×1 | 5702 |
 | 624 | `yatsu-kamashiki` | 八つ釜敷 | Eight-loop pot stand | kamashiki | form | none | pot-stand ×1 | 4946 |
@@ -859,6 +862,7 @@
 | 725 | `sumi-tate-wari-yotsu-hanabishi` | 隅立て割り四花菱 | Corner-up four split flower lozenges | hanabishi | count | none | flower-lozenge ×4 | 3529 |
 | 582 | `hanabishi-fusen-ryo` | 花菱浮線綾 | Flower lozenge with a floating figured border | hanabishi | count | none | flower-lozenge ×5 | 5827 |
 | 561 | `itowa-ni-hanabishi` | 糸輪に花菱 | Flower lozenge in a thread ring | hanabishi | frame | ring-thread | flower-lozenge ×1 | 1788 |
+| 967 | `maru-ni-hanabishi` *variant* | 丸に花菱 | Flower lozenge in a circle | hanabishi | frame | ring-medium | flower-lozenge ×1 | 1839 |
 | 133 | `kikko-ni-hanabishi` | 亀甲に花菱 | Flower lozenge in a hexagon | hanabishi | frame | hexagon | flower-lozenge ×1 | 1832 |
 | 576 | `maru-ni-oni-hanabishi` | 丸に鬼花菱 | Rough flower lozenge in a circle | hanabishi | arrangement | ring-medium | flower-lozenge ×1 | 1584 |
 | 811 | `wari-hanabishi` | 割り花菱 | Split flower lozenge | hanabishi | arrangement | none | flower-lozenge ×2 | 1556 |
