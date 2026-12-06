@@ -5252,7 +5252,9 @@
     "38-R-1-4": {
       "status": "drawn",
       "crestIds": [
-        "goshichi-no-kiri"
+        "goshichi-no-kiri",
+        "maru-ni-goshichi-no-kiri",
+        "kokumochi-jinuki-goshichi-no-kiri"
       ]
     },
     "38-R-2-1": {
@@ -5348,7 +5350,9 @@
     "38-L-2-3": {
       "status": "drawn",
       "crestIds": [
-        "goshichi-oni-kiri"
+        "goshichi-oni-kiri",
+        "gosan-oni-kiri",
+        "maru-ni-gosan-oni-kiri"
       ]
     },
     "38-L-2-4": {
@@ -5376,7 +5380,8 @@
       "status": "drawn",
       "crestIds": [
         "gosan-no-kiri",
-        "maru-ni-gosan-no-kiri"
+        "maru-ni-gosan-no-kiri",
+        "kashira-awase-mitsu-kiri"
       ]
     },
     "38-L-4-1": {
