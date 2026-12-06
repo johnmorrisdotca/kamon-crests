@@ -1,6 +1,7 @@
 // Pattern and shape crests from the 1892 crest book: squares set on their corner, and the three eyes. Every shape is the space
 // between full-length ruled lines, and every proportion is a number measured from the book's own cell, never traced.
 import type { Builder } from "../construct/builder.ts";
+import { RING_GAP } from "../construct/builder.ts";
 import { C0, CX, CY, Path, R, poly, turn } from "../construct/geo.ts";
 import type { Pt } from "../construct/geo.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
@@ -96,6 +97,28 @@ export const mitsume = defineCrest({
   },
   build(c) {
     mitsumeBuild(c, 50, 46, 8);
+  },
+});
+
+export const maruNiMitsume = defineCrest({
+  id: "maru-ni-mitsume",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frames 19 and 20, where the book prints its knot-eyes, have four eyes and six eyes in a ring (丸ニ四ッ目, frame 19, and 丸ニ六ッ目, frame 20) but not three. The motif is the package's 三つ目 mitsume, measured from its cell, frame 20, right page, first row, fourth column from the right (三ッ目), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The squares' three outer corners, on the plain crest's layout circle, meet the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の目結が並ぶ19コマと20コマには、輪に入った四つ目と六つ目（19コマの「丸ニ四ッ目」と20コマの「丸ニ六ッ目」）はありますが、輪に入った三つ目はありません。図柄は、紋帳の20コマ、右頁、一段目、右から四列目の「三ッ目」から測った、このパッケージの「三つ目」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。三つの正方形の外側の角は、もとの紋では配置円の上にあり、ここでは輪の内側の白に接しています。",
+  },
+  name: { en: "Three eyes in a circle", ja: "丸に三つ目" },
+  reading: "まるにみつめ",
+  romaji: "maru ni mitsume",
+  frame: "ring-medium",
+  motifs: mitsume.motifs,
+  families: [],
+  aliases: ["three knot-eyes ring", "丸に三つ目結", "丸に三ッ目"],
+  construction: { en: "The three eyes scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "三つ目を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: mitsume.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / R);
+    mitsume.build(c);
   },
 });
 
