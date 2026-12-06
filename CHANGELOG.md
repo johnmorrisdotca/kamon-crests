@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 - **三つ唐環 (`mitsu-kara-kan`), three Kara bands.** Three equal bands turned by thirds, each a cup whose bowl points to the middle, between two lobes that curl in to a round tip, cut from circles measured from its own cell in frame 27 of the 1892 crest book (三ッ唐くワん, left page, first row, second column from the right).
 
+- **箱亀甲 (`hako-kikko`), box tortoise shell.** A point-up hexagonal band parted by three white edges into the faces of a box, a small loop on each face at the window's corner and a four-petal flower in the window, measured from its own cell in frame 41 of the 1892 crest book (はこきつかう, right page, third row, second column from the right).
+
 ## [1.8.0] - 2026-12-07
 
 ### Added
