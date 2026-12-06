@@ -38,6 +38,8 @@ All notable changes to this project are written here. The format follows
 
 - **重ね枡に梅 (`kasane-masu-ni-ume`).** A plum blossom in two square bands, one upright and one turned, woven over and under; the plum's calyx and stalk are left white. Measured from frame 31 of the 1892 crest book.
 
+- **五つ雪輪 (`itsutsu-yukiwa`).** A snow ring of five: a band about a round of white, its outer edge in five big bumps and five small ones, a small white round in each big bump. Measured from frame 15 of the 1892 crest book.
+
 ### Changed
 
 - **The clematis family's base form is now 鉄線 (`tessen`), the plain six-petal clematis,** in place of 八重鉄線 (`yae-tessen`). The family's crests are listed and described from the plain form; no drawing changes.

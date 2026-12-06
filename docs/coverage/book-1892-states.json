@@ -1543,7 +1543,10 @@
       ]
     },
     "15-R-1-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "itsutsu-yukiwa"
+      ]
     },
     "15-R-2-1": {
       "status": "drawn",
@@ -6457,8 +6460,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 848,
-      "missing": 365,
+      "drawn": 849,
+      "missing": 364,
       "held": 83
     },
     "frames": {
@@ -6524,8 +6527,8 @@
       },
       "15": {
         "cells": 32,
-        "drawn": 20,
-        "missing": 8,
+        "drawn": 21,
+        "missing": 7,
         "held": 4
       },
       "16": {
@@ -6826,8 +6829,8 @@
       },
       "15R": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 6,
+        "drawn": 11,
+        "missing": 5,
         "held": 0
       },
       "15L": {
