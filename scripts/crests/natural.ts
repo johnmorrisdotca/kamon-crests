@@ -331,3 +331,25 @@ export const usagi = defineCrest({
     usagiBuild(c, R);
   },
 });
+
+export const maruNiSasaRindo = defineCrest({
+  id: "maru-ni-sasa-rindo",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 13, where the book prints its gentians, has two gentians in a ring (丸に二ッりんだう, right page, third row, second column) but no bamboo-grass gentian in one. The motif is the package's 笹竜胆 sasa-rindo, measured from its cell, frame 13, right page, third row, first column from the right (笹りんどう), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の竜胆が並ぶ13コマには、輪に入った二つの竜胆（「丸に二ッりんだう」、右頁、三段目、右から二列目）はありますが、輪に入った笹竜胆はありません。図柄は、紋帳の13コマ、右頁、三段目、右から一列目の「笹りんどう」から測った、このパッケージの「笹竜胆」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。",
+  },
+  name: { en: "Bamboo grass and gentian in a circle", ja: "丸に笹竜胆" },
+  reading: "まるにささりんどう",
+  romaji: "maru ni sasa rindo",
+  frame: "ring-medium",
+  motifs: sasaRindo.motifs,
+  families: [],
+  aliases: ["sasa rindo in a ring", "Minamoto crest in a ring", "丸に笹りんどう"],
+  construction: { en: "The bamboo grass and gentian scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.", ja: "笹竜胆を縮めて、直径の約10分の1の太さの輪の中に、狭く均一なすき間を残して収めます。" },
+  source: sasaRindo.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / R);
+    sasaRindoBuild(c);
+  },
+});
