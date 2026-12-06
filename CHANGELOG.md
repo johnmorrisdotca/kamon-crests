@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **槌 (`tsuchi`).** The plain mallet: the head seen from one end, with the rings of the wood on its end face, the grain in chevrons on its side, and a lobed piece above and below. Measured from frame 22 of the 1892 crest book.
+
 ### Changed
 
 - **違い鷹の羽 (`chigai-takanoha`) and 丸に違い鷹の羽 (`maru-ni-chigai-takanoha`).** Redrawn from their own cells in frame 21 of the 1892 crest book (right page, fourth row and first row, first column from the right), in place of the proportions of a present-day picture: the feathers are broader, the chevrons of a bar stand closer together, the shaft is two white lines and ends in a short bar past the quill, and the down is two white arcs inside the quill end where it was three fine arcs outside it. In the ring it is the shaft ends, not the tips, that stand a white line from the ring, so the feathers are a little smaller there than before.

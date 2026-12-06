@@ -1044,6 +1044,7 @@ The other hawk-feather crests were redrawn from their own cells of the 1892 cres
 三つ粟 (`mitsu-awa`) was measured from frame 35 of the 1892 crest book (right page, fourth row, third column from the right, 三ッあわ).
 梔子菱 (`kuchinashi-bishi`) was measured from frame 27 of the 1892 crest book (left page, fourth row, fourth column from the right, くちなしびし).
 五つ裏河骨 (`itsutsu-ura-kohone`) was measured from frame 33 of the 1892 crest book (right page, fourth row, third column from the right, 五ッうらこうほね).
+槌 (`tsuchi`) was measured from frame 22 of the 1892 crest book (left page, fourth row, fourth column from the right).
 
 ## Not copyright: two notes on the crests themselves
 

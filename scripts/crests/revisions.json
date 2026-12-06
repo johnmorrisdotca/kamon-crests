@@ -847,6 +847,7 @@
   "tomoe-shichiyo": [{"revision":1,"version":"0.32.0","hash":"7032c8ec243f5ae8"}],
   "tonbo": [{"revision":1,"version":"0.1.0","hash":"ffe8588dee6cb1f3"}],
   "torii": [{"revision":1,"version":"0.16.0","hash":"defefc16180feb1f"}],
+  "tsuchi": [{"revision":1,"version":"next","hash":"9561c8280122eecb"}],
   "tsuchi-guruma": [{"revision":1,"version":"0.36.0","hash":"fe4afc032dd4a0a2"}],
   "tsuki-hoshi": [{"revision":1,"version":"0.32.0","hash":"8f06a2874bfde5df"}],
   "tsukihoshi-cho": [{"revision":1,"version":"0.35.0","hash":"9b03ea19bba7b8a2"}],
