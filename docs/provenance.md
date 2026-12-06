@@ -6687,6 +6687,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 21 guides, 3 shapes, 33 steps.
 
+## Crossed paddles in a circle · 丸に違い櫂 (`maru-ni-chigai-kai`)
+
+The crossed paddles of the thread-ringed crest, set in a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+糸輪に違い櫂と同じ二本の櫂を、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, right page, third row, third column from the right: 糸ワニちがひかい (右頁、三段目、右から三列目「糸ワニちがひかい」); public domain (保護期間満了); read 2026-11-26.
+
+Variant: No cell of its own in the 1892 crest book: frame 16, where the book prints its paddles, has the crossed paddles only in a thread ring (糸ワニちがひかい, right page, third row, third column from the right), not in a medium ring. The paddles are that cell's, as the package's 糸輪に違い櫂 itowa-ni-chigai-kai draws them, unchanged but for their size; the thread ring is replaced by the package's medium ring with the package's white inside it (rule 6), and the blade tips, the paddles' farthest points, reach 0.79 of the radius, the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の櫂が並ぶ16コマには、糸輪に入った違い櫂（「糸ワニちがひかい」、右頁、三段目、右から三列目）はありますが、中輪に入ったものはありません。櫂は、このパッケージの「糸輪に違い櫂」が描くその図の櫂で、大きさだけを変えています。糸輪をこのパッケージの中輪（ルール6）に替え、輪の内側の白を残して、いちばん遠い櫂の先が半径の0.79倍、輪の内側の白に届くようにしています。)
+
+21 guides, 3 shapes, 33 steps.
+
 ## Three paddles · 三本櫂 (`sanbon-kai`)
 
 Three paddles gather at one point. The upright one stands in front, blade up and grip down; the other two cross behind it, each with its grip above on one side and its blade below on the other.
@@ -8750,6 +8762,18 @@ Measured: The crossing sits below the ring's centre. The two diagonal shafts are
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, third row, fourth column from the right: 丸ニ三ッちがひ矢 (左頁、三段目、右から四列目「丸ニ三ッちがひ矢」); public domain (保護期間満了); read 2026-11-27.
 
 85 guides, 4 shapes, 98 steps.
+
+## Three arrows in a circle · 丸に三つ矢 (`maru-ni-mitsu-ya`)
+
+The three arrows of the thread-ringed crest, set in a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+糸輪に三つ矢と同じ三本の矢を、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, first row, second column from the right: 糸ニ三ッ矢 (左頁、一段目、右から二列目「糸ニ三ッ矢」); public domain (保護期間満了); read 2026-11-27.
+
+Variant: No cell of its own in the 1892 crest book: frame 29, where the book prints its arrows, has the three arrows only in a thread ring (糸ニ三ッ矢, left page, first row, second column from the right), not in a medium ring. The arrows are that cell's, as the package's 糸輪に三つ矢 itowa-ni-mitsu-ya draws them, unchanged but for their size; the thread ring is replaced by the package's medium ring with the package's white inside it (rule 6), and the arrows' tips reach 0.79 of the radius, the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の矢が並ぶ29コマには、糸輪に入った三つ矢（「糸ニ三ッ矢」、左頁、一段目、右から二列目）はありますが、中輪に入ったものはありません。矢は、このパッケージの「糸輪に三つ矢」が描くその図の矢で、大きさだけを変えています。糸輪をこのパッケージの中輪（ルール6）に替え、輪の内側の白を残して、矢の先が半径の0.79倍、輪の内側の白に届くようにしています。)
+
+115 guides, 5 shapes, 131 steps.
 
 ## Three arrows side by side · 三本並び矢 (`sanbon-narabi-ya`)
 
@@ -11626,6 +11650,18 @@ A thick ring encloses three bands of equal width. Their centres are 23 from the 
 Measured: The outer ring is about 300 pixels across and 42 thick. The inner three rings are about 121 across with bands roughly 11 thick. Their centres are about 36 from the middle. The drawing uses the package's thick ring and inner rings of radius 39, width 7, with centres 23 from the middle. Each takes the over-under order from the printed intersections.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, right page, row 4, first column from the right: 太ワニ三ッワちがひ (measured, and drawn with compass and ruler) (右頁、四段目、右から一列目「太ワニ三ッワちがひ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+
+8 guides, 4 shapes, 21 steps.
+
+## Three linked rings in a circle · 丸に三つ輪違い (`maru-ni-mitsu-wachigai`)
+
+The three linked rings of the thick-ringed crest, enlarged to fill a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+太輪に三つ輪違いの三つの輪を大きくして、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, right page, row 4, first column from the right: 太ワニ三ッワちがひ (measured, and drawn with compass and ruler) (右頁、四段目、右から一列目「太ワニ三ッワちがひ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+
+Variant: No cell of its own in the 1892 crest book: frame 15, where the book prints its linked rings, has the three linked rings only in a thick ring (太ワニ三ッワちがひ, right page, fourth row, first column from the right) and split three ways by a circle (三ッワりわちがひ, right page, first row, first column from the right), but not in a medium ring. The rings are the thick-ringed cell's, as the package's 太輪に三つ輪違い futowa-ni-mitsu-wachigai draws them, unchanged but for their size; the thick ring is replaced by the package's medium ring with the package's white inside it (rule 6), and the rings, which reach 62 of the 96 radius in the thick ring, reach 0.79 of the radius, the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の輪違いが並ぶ15コマには、太輪に入った三つ輪違い（「太ワニ三ッワちがひ」、右頁、四段目、右から一列目）と、三つ割り輪違い（「三ッワりわちがひ」、右頁、一段目、右から一列目）はありますが、中輪に入ったものはありません。輪は、このパッケージの「太輪に三つ輪違い」が描く、太輪の図の三つの輪で、大きさだけを変えています。太輪をこのパッケージの中輪（ルール6）に替え、輪の内側の白を残しています。太輪の中では半径96のうち62まで届く三つの輪を、半径の0.79倍、輪の内側の白まで大きくしています。)
 
 8 guides, 4 shapes, 21 steps.
 

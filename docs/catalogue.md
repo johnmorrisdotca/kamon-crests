@@ -1,6 +1,6 @@
 # The catalogue
 
-987 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+990 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -564,6 +564,7 @@
 | 55 | `hinomaru-ogi` | 日の丸扇 | Sun-disc fan | ogi | combination | none | fan ×1, sun-disc ×1 | 1269 |
 | 981 | `maru-ni-hinomaru-ogi` *variant* | 丸に日の丸扇 | Sun-disc fan in a circle | ogi | frame | ring-medium | fan ×1, sun-disc ×1 | 1416 |
 | 385 | `itowa-ni-chigai-kai` | 糸輪に違い櫂 | Crossed paddles in a thread ring | kai-paddle | base | ring-thread | paddle ×2 | 727 |
+| 989 | `maru-ni-chigai-kai` *variant* | 丸に違い櫂 | Crossed paddles in a circle | kai-paddle | form | ring-medium | paddle ×2 | 718 |
 | 860 | `sanbon-kai` | 三本櫂 | Three paddles | kai-paddle | arrangement | none | paddle ×3 | 884 |
 | 704 | `kagi-bishi` | 鍵菱 | Key lozenge | kagi | base | none | key ×2 | 810 |
 | 732 | `maru-ni-hitotsu-kagi` | 丸に一つ鍵 | Single key with cords in a circle | kagi | count | ring-medium | key ×1 | 5748 |
@@ -736,6 +737,7 @@
 | 66 | `maru-ni-narabi-ya` | 丸に並び矢 | Arrows side by side in a circle | ya | frame | ring-medium | arrow ×2 | 1794 |
 | 520 | `itowa-ni-mitsu-ya` | 糸輪に三つ矢 | Three arrows in a thread ring | ya | arrangement | ring-thread | arrow ×3 | 2852 |
 | 524 | `maru-ni-mitsu-chigai-ya` | 丸に三つ違い矢 | Three crossed arrows in a circle | ya | arrangement | ring-medium | arrow ×3 | 3100 |
+| 990 | `maru-ni-mitsu-ya` *variant* | 丸に三つ矢 | Three arrows in a circle | ya | arrangement | ring-medium | arrow ×3 | 2875 |
 | 712 | `sanbon-narabi-ya` | 三本並び矢 | Three arrows side by side | ya | arrangement | none | arrow ×3 | 2453 |
 | 215 | `yatsu-yaguruma` | 八つ矢車 | Eight-arrow wheel | ya | arrangement | none | arrow ×8 | 7033 |
 | 971 | `maru-ni-yatsu-yaguruma` *variant* | 丸に八つ矢車 | Eight-arrow wheel in a circle | ya | frame | ring-medium | arrow ×8 | 7073 |
@@ -977,6 +979,7 @@
 | 270 | `wachigai-ju` | 輪違い十 | Linked-ring cross | wachigai | count | ring-thin | linked-rings ×4 | 1370 |
 | 116 | `maru-ni-wachigai` | 丸に輪違い | Linked rings in a circle | wachigai | frame | ring-medium | linked-rings ×2 | 786 |
 | 267 | `futowa-ni-mitsu-wachigai` | 太輪に三つ輪違い | Three linked rings in a thick circle | wachigai | arrangement | ring-thick | linked-rings ×3 | 1167 |
+| 991 | `maru-ni-mitsu-wachigai` *variant* | 丸に三つ輪違い | Three linked rings in a circle | wachigai | arrangement | ring-medium | linked-rings ×3 | 1307 |
 | 268 | `mitsu-wari-wachigai` | 三つ割り輪違い | Three-way split linked rings | wachigai | arrangement | ring-thin | linked-rings ×3 | 1068 |
 | 269 | `musubi-wachigai` | 結び輪違い | Knotted linked rings | wachigai | arrangement | none | linked-rings ×4 | 1671 |
 | 812 | `itsutsu-kanawa` | 五つ金輪 | Five linked rings in a ring | wachigai | arrangement | none | linked-rings ×5 | 2062 |

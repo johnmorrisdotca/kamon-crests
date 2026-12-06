@@ -8,6 +8,12 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **丸に三つ矢 (`maru-ni-mitsu-ya`), a variant.** The arrows of 糸輪に三つ矢 (frame 29, 糸ニ三ッ矢) in the package's medium ring, their tips at the ring's white. The 1892 crest book rings these arrows only in a thread ring.
+
+- **丸に違い櫂 (`maru-ni-chigai-kai`), a variant.** The paddles of 糸輪に違い櫂 (frame 16, 糸ワニちがひかい) in the package's medium ring, the blade tips at the ring's white. The book has them only in a thread ring.
+
+- **丸に三つ輪違い (`maru-ni-mitsu-wachigai`), a variant.** The three linked rings of 太輪に三つ輪違い (frame 15, 太ワニ三ッワちがひ), enlarged to the package's medium ring's white. The book has them only in a thick ring.
+
 - **クルス (`kurusu`), floral cross in a ring.** Four arms flaring from a round hub between mirrored arcs, four broad petals with stepped, notched ends parted from the arms by white lines of even width, a thin ring and a crowned cap outside it on each arm, measured from its own cell in frame 28 of the 1892 crest book (くるす, left page, third row, first column from the right).
 
 - **丸に五つ丁子 (`maru-ni-itsutsu-choji`), a variant.** 五つ丁子 (frame 12, 五ッちやうじ) in the package's medium ring, its lobes at the ring's white. The 1892 crest book rings one, crossed and three heaped cloves, and six in a medium ring, but not five.
