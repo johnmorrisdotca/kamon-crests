@@ -16,6 +16,8 @@ All notable changes to this project are written here. The format follows
 
 - **鉄線 (`tessen`).** The plain clematis: six pointed petals, each with a drop-shaped stamen and two creases at its tip. Measured from frame 34 of the 1892 crest book.
 
+- **剣梅鉢 (`ken-umebachi`).** The sword plum bowl: five discs round a small middle disc, a stalk to each, and a sword blade between each pair of discs. Measured from frame 24 of the 1892 crest book.
+
 ### Changed
 
 - **The clematis family's base form is now 鉄線 (`tessen`), the plain six-petal clematis,** in place of 八重鉄線 (`yae-tessen`). The family's crests are listed and described from the plain form; no drawing changes.
