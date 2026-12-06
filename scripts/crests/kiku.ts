@@ -302,6 +302,28 @@ export const mitsuWariGiku = defineCrest({
   },
 });
 
+export const maruNiMitsuWariGiku = defineCrest({
+  id: "maru-ni-mitsu-wari-giku",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 39 has 三つ割り菊 only in its own thin ring (right page, fourth row, second column, 三ッわりきく), and no medium-ringed one. Its three half chrysanthemums are the package's 三つ割り菊 mitsu-wari-giku, measured from that cell, cut where the cell's thin ring meets them and scaled so that cut stands the package's white inside the package's medium ring (rule 6).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。39コマの三つ割り菊は、細い輪に入った図（右頁、四段目、右から二列目「三ッわりきく」）だけで、中輪の図はありません。三つの半分の菊は、その図から測った、このパッケージの「三つ割り菊」です。図の細い輪に当たるところで切り、このパッケージの中輪（ルール6）の内側に、輪の内側の白を残して収まる大きさにしています。",
+  },
+  name: { en: "Three split chrysanthemums in a circle", ja: "丸に三つ割り菊" },
+  reading: "まるにみつわりぎく",
+  romaji: "maru ni mitsu wari giku",
+  frame: "ring-medium",
+  motifs: [{ motif: "chrysanthemum", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["mitsu wari giku in ring"],
+  construction: {
+    en: "Three half flowers turn inwards from a ring about a tenth of the diameter thick, each with seven rounded petals and a half-disc at the foot. They stop at a narrow even white inside the ring.",
+    ja: "直径の約10分の1の太さの輪の内側から、菊の半分を三つ、内側へ向けます。それぞれ先の丸い花びら七枚と根元の半円で作り、輪の内側に細い白をそろえて残して止めます。",
+  },
+  build(c) {
+    mitsuWariGikuBuild(c, "ring-medium");
+  },
+});
+
 export const kikuGuruma = defineCrest({
   id: "kiku-guruma",
   name: { en: "Chrysanthemum wheel", ja: "菊車" },

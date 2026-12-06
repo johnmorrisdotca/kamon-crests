@@ -1,5 +1,6 @@
 // Chrysanthemum constructions measured from the 1892 book, in a plane with y up.
-import type { Builder } from "../../construct/builder.ts";
+import { RING_GAP, RING_WEIGHT } from "../../construct/builder.ts";
+import type { Builder, RingKind } from "../../construct/builder.ts";
 import { arcA, arcTo, carve, circleThrough, DEG, disc, mirrored, moved, onCircle, onPage, reversed, rotated, seg, shortArc, thickArc, toPath } from "../../construct/compass.ts";
 import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
 
@@ -332,12 +333,23 @@ export const kikuIchiBuild = (c: Builder): void => {
   c.fill("bar", toPath([bar], { k }));
 };
 
-export const mitsuWariGikuBuild = (c: Builder): void => {
+/**
+ * 三つ割り菊: three half flowers, their feet at the rim. In the book's thin ring as the cell has it; in another ring the halves are cut
+ * where the cell's thin ring meets them and scaled so that cut stands the package's white inside the ring. With `w`, every petal and
+ * the half disc at each foot are drawn in outline, a line `w` wide.
+ */
+export const mitsuWariGikuBuild = (c: Builder, ring: RingKind = "ring-thin", w = 0): void => {
   c.precision(3);
   const foot: V = [0, 85];
-  const heart = [arcTo({ c: CENTRE, r: 12 }, [12, 0], [-12, 0], true), seg([-12, 0], [12, 0])];
+  const heart = (inset: number): Region => {
+    const r = 12 - inset;
+    const x = Math.sqrt(r * r - inset * inset);
+    return [arcTo({ c: CENTRE, r }, [x, inset], [-x, inset], true), seg([-x, inset], [x, inset])];
+  };
   const reaches = [54, 71, 80, 84, 80, 71, 54];
-  const petals = reaches.map((reach, i) => {
+  const solid: Region[] = [];
+  const hollow: Region[] = [];
+  reaches.forEach((reach, i) => {
     const angle = 180 + (i - 3) * 180 / 7;
     const direction = at(1, angle);
     const halfAngle = i === 0 || i === 6 ? 8.5 : 90 / 7;
@@ -345,14 +357,21 @@ export const mitsuWariGikuBuild = (c: Builder): void => {
     // Keep the tangent of each cap behind the line dividing its flower from the next.
     const outward = (Math.abs(direction[0]) - Math.sqrt(3) * direction[1]) / 2;
     const room = Math.sqrt(3) * foot[1] / 2 - 1;
-    const limit = (room + 0.9) * (1 + sin) / (outward + sin) - 0.9;
-    return positioned(chrysanthemumPetal(15, Math.min(reach, limit), halfAngle).region, angle);
+    const limit = Math.min(reach, (room + 0.9) * (1 + sin) / (outward + sin) - 0.9);
+    solid.push(positioned(chrysanthemumPetal(15, limit, halfAngle).region, angle));
+    if (w > 0) hollow.push(positioned(insetPetal(15, limit, halfAngle, w), angle));
   });
-  const half = [...petals, positioned(heart, 180)].map((loop) => loop.map((piece) => moved(piece, foot)));
+  solid.push(positioned(heart(0), 180));
+  if (w > 0) hollow.push(positioned(heart(w), 180));
+  const atFoot = (loops: Region[]): Region[] => loops.map((loop) => loop.map((piece) => moved(piece, foot)));
   c.guideCircle([100, 100], 96);
   c.guideSpokes(3, 0, 96);
-  c.ring("ring-thin");
-  for (const turn of [0, 120, 240]) c.fill("chrysanthemum", toPath(half, { k: 1, turn }));
+  const inner = c.ring(ring);
+  const thin = 96 - RING_WEIGHT["ring-thin"];
+  const outside: Region = [arcA(CENTRE, 200, 0, 2 * Math.PI), arcA(CENTRE, thin, 0, 2 * Math.PI)];
+  const half = ring === "ring-thin" && w === 0 ? atFoot(solid) : carve(atFoot(solid), [...atFoot(hollow), outside]);
+  const k = ring === "ring-thin" ? 1 : (inner - RING_GAP) / thin;
+  for (const turn of [0, 120, 240]) c.fill("chrysanthemum", toPath(half, { k, turn }));
 };
 
 export const kikuGurumaBuild = (c: Builder, reach: number): void => {
