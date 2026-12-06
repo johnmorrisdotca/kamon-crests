@@ -79,6 +79,9 @@ const SMALL: Leaf = {
   stops: [45, 61, 73, 80],
 };
 
+/** How far the middle leaf reaches from the joint: the far side of its tip's scallop. */
+export const LEAF_TIP = -BIG.lobes[2].c[1] + BIG.lobes[2].r;
+
 const lobesOf = (leaf: Leaf): Circle[] => [...leaf.lobes, ...leaf.lobes.slice(0, -1).map(flip)];
 /** Whether a point of the leaf's frame is within its outline, grown by `grow`. */
 const leafOutline = (leaf: Leaf, q: V, grow = 0): boolean =>

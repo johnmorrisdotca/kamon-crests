@@ -3,7 +3,7 @@
 // were measured from a public-domain Meiji crest book (see each crest's source and docs/provenance.md).
 import { R } from "../construct/geo.ts";
 import { RING_GAP } from "../construct/builder.ts";
-import { GOSAN, GOSHICHI, kiriBuild, kiriJinukiBuild } from "./drawn/kiri.ts";
+import { GOSAN, GOSHICHI, J, LEAF_TIP, kiriBuild, kiriJinukiBuild } from "./drawn/kiri.ts";
 import { taikoKiriBuild } from "./drawn/taiko-kiri.ts";
 import { defineCrest, fam } from "./util.ts";
 import type { BookSource } from "./types.ts";
@@ -137,5 +137,40 @@ export const kokumochiJinukiGoshichiNoKiri = defineCrest({
   source: goshichiSource,
   build(c) {
     kiriJinukiBuild(c, GOSHICHI, 0.95 * R, { size: 1.03 });
+  },
+});
+
+/** Where each of three stands, from the top clockwise, `d` from the centre: the turn about the centre, in degrees. */
+const THIRDS = [0, 120, 240];
+const around = (turn: number, d: number): [number, number] => [d * Math.sin((turn * Math.PI) / 180), d * Math.cos((turn * Math.PI) / 180)];
+
+/**
+ * 頭合わせ三つ桐: each paulownia's size, chosen so that the nearest buds of two neighbours keep a white as wide as the package's
+ * thread line (2.4) between them while the middle leaves' tips reach the layout circle.
+ */
+const KASHIRA_SIZE = 0.575;
+
+export const kashiraAwaseMitsuKiri = defineCrest({
+  id: "kashira-awase-mitsu-kiri",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, have three serrated paulownias with their heads together (三ッ鬼桐, frame 38, left page, third row, third column) but not the plain five-three paulownia set out so. Each of the three is the package's 五三桐 gosan-no-kiri, measured from frame 38 (丸に五三きり, left page, third row, the leftmost cell, and 五七きり, right page, first row, the leftmost cell), unchanged but for its size. The arrangement is that 三ッ鬼桐 cell's: three a third of a turn apart, the flower spikes toward the centre, the leaves out to the edge. Each is 0.575 of the plain crest's size, chosen so that the nearest buds of two neighbours keep a white as wide as the package's thread line (2.4) while the middle leaf's tip reaches the layout circle; each joint stands 0.50 of the radius from the centre (in the cell, read by eye, 0.54 to 0.64, about 0.58). The middle spikes' tops stop a little short of the centre, and the white between the three is wider than in the cell, whose serrated leaves spread further round.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の桐が並ぶ38コマと39コマには、三つの鬼桐の頭を合わせた図（「三ッ鬼桐」、38コマ、左頁、三段目、右から三列目）はありますが、ふつうの五三桐をそのように並べた図はありません。三つの桐はどれも、紋帳の38コマ（左頁、三段目、いちばん左の「丸に五三きり」と、右頁、一段目、いちばん左の「五七きり」）から測った、このパッケージの「五三桐」で、大きさだけを変えています。並べ方は、その「三ッ鬼桐」の図のとおりです。三つを三分の一回りずつ回し、花穂を中心に向け、葉を縁まで広げます。大きさは、ふつうの五三桐の0.575倍です。となり合う桐のいちばん近いつぼみの間に、このパッケージの糸輪の線と同じ幅（2.4）の白が残り、中央の葉の先が割り付けの円にとどくように決めました。節は中心から半径の0.50倍の所に来ます（紋帳の図では、目で読んで0.54倍から0.64倍、約0.58倍）。中央の花穂の先は、中心の少し手前で止まります。紋帳の鬼桐の葉はもっと広がっているので、三つの桐の間の白は、紋帳の図より広くなります。",
+  },
+  name: { en: "Three paulownias, heads together", ja: "頭合わせ三つ桐" },
+  reading: "かしらあわせみつきり",
+  romaji: "kashira awase mitsu kiri",
+  frame: "none",
+  motifs: [{ motif: "paulownia", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["three paulownias heads together", "atama awase mitsu kiri", "あたまあわせみつきり", "かしらあわせみつぎり", "頭合せ三つ桐"],
+  construction: {
+    en: "Three five-three paulownias a third of a turn apart, their flower spikes toward the centre and the middle leaves' tips on the layout circle, a thin white left between the nearest buds of two neighbours; each joint stands on a circle about the centre at half the radius. The top one is drawn first, upside down, then the others in their places, clockwise.",
+    ja: "三つの五三桐を、三分の一回りずつ回して並べます。花穂を中心に向け、中央の葉の先を割り付けの円にとどかせ、となり合う桐のいちばん近いつぼみの間に細い白を残します。どの節も、中心のまわりの、半径の半分の円の上に来ます。先に、上の桐を逆さにして作図し、ほかの二つは、時計回りにその場で作図します。",
+  },
+  source: gosanSource,
+  build(c) {
+    const k = (R / 100) * KASHIRA_SIZE;
+    const joint = R - LEAF_TIP * k;
+    for (const turn of THIRDS) kiriBuild(c, GOSAN, { size: KASHIRA_SIZE, at: around(turn, joint + J[1] * k), turn: turn + 180 });
   },
 });
