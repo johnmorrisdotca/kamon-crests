@@ -1,4 +1,6 @@
 import { chukageOniKiriBuild, goshichiOniKiriBuild, gosanOniKiriBuild } from "./drawn/kiri-serrated.ts";
+import { RING_GAP } from "../construct/builder.ts";
+import { R } from "../construct/geo.ts";
 import { mamezoKiriBuild, korinKiriBuild, kiriChoBuild, agemakiKiriBuild } from "./drawn/kiri-variants.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
@@ -166,5 +168,26 @@ export const gosanOniKiri = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "left page, second row, third column from the right: 五七おに桐 (its leaves, and the shape of its spikes)", ja: "左頁、二段目、右から三列目「五七おに桐」（葉と、花穂の形）" }, read: "2026-12-07", measured: true },
   build(c) {
     gosanOniKiriBuild(c);
+  },
+});
+
+export const maruNiGosanOniKiri = defineCrest({
+  id: "maru-ni-gosan-oni-kiri",
+  variantSource: {
+    en: `No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, ring only the plain five-three paulownia (丸に五三きり) and the mid-shadow one (丸ニ中かげきり), never a serrated one. It is the package's 五三鬼桐 gosan-oni-kiri, unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6), as the package's 丸に五三桐 is. ${GOSAN_ONI_PARTS.en}`,
+    ja: `1892年の紋帳に、この紋そのものの図はありません。紋帳の桐が並ぶ38コマと39コマで、輪に入っているのは、ふつうの五三桐（「丸に五三きり」）と中陰桐（「丸ニ中かげきり」）だけで、鬼桐はありません。このパッケージの「五三鬼桐」を、このパッケージの「丸に五三桐」と同じように、大きさだけを変え、このパッケージの中輪（ルール6）の中に、輪の内側の白を残して入れています。${GOSAN_ONI_PARTS.ja}`,
+  },
+  name: { en: "Serrated paulownia, five-three-five, in a circle", ja: "丸に五三鬼桐" },
+  reading: "まるにごさんおにきり",
+  romaji: "maru ni gosan oni kiri",
+  frame: "ring-medium",
+  motifs: [{ motif: "paulownia", count: 3, arrangement: "upright" }],
+  families: [],
+  aliases: ["丸に五三おに桐", "maru ni oni kiri"],
+  construction: { en: "The five-three serrated paulownia scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.", ja: "五三鬼桐を縮めて、直径の約10分の1の太さの輪の中に、狭く均一なすき間を残して収めます。" },
+  source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "left page, second row, third column from the right: 五七おに桐 (its leaves, and the shape of its spikes)", ja: "左頁、二段目、右から三列目「五七おに桐」（葉と、花穂の形）" }, read: "2026-12-07", measured: true },
+  build(c) {
+    const inner = c.ring("ring-medium");
+    gosanOniKiriBuild(c, (inner - RING_GAP) / R);
   },
 });
