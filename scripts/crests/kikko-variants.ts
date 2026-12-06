@@ -1,8 +1,10 @@
 // Tortoise-shell hexagons with the flower lozenge in them: one, and three in a triangle, and the three in a ring.
+import { RING_GAP } from "../construct/builder.ts";
 import type { Builder } from "../construct/builder.ts";
 import { C0, ngonPoints, poly } from "../construct/geo.ts";
 import type { Path, Pt } from "../construct/geo.ts";
 import { hanabishiBuild } from "./drawn/hanabishi.ts";
+import { mitsuGashiwaBuild } from "./drawn/mitsu-gashiwa.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 
@@ -16,10 +18,21 @@ const hexAt = (r: number, at: Pt): Path => poly(ngonPoints(6, r, 0, at));
  * `r[1]`, a thin line between `r[2]` and `r[3]`, and the flower lozenge inside, its side petals reaching `reach` from the middle.
  */
 const kikkoHanabishi = (c: Builder, at: Pt, r: [number, number, number, number], reach: number): void => {
-  c.fill("frame", hexAt(r[0], at).join(hexAt(r[1], at)), "evenodd");
-  c.fill("frame", hexAt(r[2], at).join(hexAt(r[3], at)), "evenodd");
+  kikkoShell(c, at, r);
   hanabishiBuild(c, "flower-lozenge", reach, [at[0] - C0[0], C0[1] - at[1]]);
 };
+
+/** The tortoise-shell hexagon alone: the thick band between `r[0]` and `r[1]` and the thin line between `r[2]` and `r[3]`. */
+const kikkoShell = (c: Builder, at: Pt, r: [number, number, number, number], part = "frame"): void => {
+  c.fill(part, hexAt(r[0], at).join(hexAt(r[1], at)), "evenodd");
+  c.fill(part, hexAt(r[2], at).join(hexAt(r[3], at)), "evenodd");
+};
+
+/** The three shells of 三ッきっこう (frame 41), their places on the page, their four radii and the flowers' reach. */
+const MITSUMORI: { at: Pt[]; r: [number, number, number, number]; reach: number } = { at: [[100, 51], [142, 124], [58, 124]], r: [47, 33, 30, 28], reach: 22 };
+
+/** A place on the page brought `k` of the way from the crest's centre. */
+const toward = (at: Pt, k: number): Pt => [C0[0] + (at[0] - C0[0]) * k, C0[1] + (at[1] - C0[1]) * k];
 
 export const kikkoNiHanabishi = defineCrest({
   id: "kikko-ni-hanabishi",
@@ -56,7 +69,7 @@ export const mitsumoriKikkoNiHanabishi = defineCrest({
   },
   source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, first row, second column counted from the right: 三ッきっこう (three hexagons, one above two, with a flower in each; measured, and drawn with compass and ruler)", ja: "右頁、一段目、右から二列目「三ッきっこう」（品の字に並んだ三つの亀甲に、それぞれ花が入った形。寸法を測り、コンパスと定規で描いたもの）" }, read: READ_AT, measured: true },
   build(c) {
-    for (const at of [[100, 51], [142, 124], [58, 124]] as Pt[]) kikkoHanabishi(c, at, [47, 33, 30, 28], 22);
+    for (const at of MITSUMORI.at) kikkoHanabishi(c, at, MITSUMORI.r, MITSUMORI.reach);
   },
 });
 
@@ -81,6 +94,30 @@ export const maruNiMitsumoriKikkoNiHanabishi = defineCrest({
   build(c) {
     c.ring("ring-medium");
     for (const at of [[100, 65], [132, 120], [68, 120]] as Pt[]) kikkoHanabishi(c, at, [35, 25, 23, 21], 17);
+  },
+});
+
+export const maruNiKikkoNiHanabishi = defineCrest({
+  id: "maru-ni-kikko-ni-hanabishi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frames 40 and 41 have no tortoise shell with a flower lozenge in a ring (41, right page, first row, third column is two shells interlocked round the flower, another crest). Its shell and flower are the package's 亀甲に花菱 kikko-ni-hanabishi, measured from frame 41, right page, second row, second column (亀甲), unchanged but for their size, set in the package's medium ring with the package's white inside it (rule 6).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。40コマと41コマに、花菱を入れた亀甲を輪に入れた図はありません（41コマ、右頁、一段目、右から三列目の図は、花菱のまわりに二つの亀甲を組んだ別の紋です）。亀甲と花菱は、紋帳の「亀甲」（41コマ、右頁、二段目、右から二列目）から測った、このパッケージの「亀甲に花菱」です。大きさだけを変え、このパッケージの中輪（ルール6）の中に、輪の内側の白を残して入れています。",
+  },
+  name: { en: "Flower lozenge in a hexagon in a circle", ja: "丸に亀甲に花菱" },
+  reading: "まるにきっこうにはなびし",
+  romaji: "maru ni kikkō ni hanabishi",
+  frame: "ring-medium",
+  motifs: [{ motif: "flower-lozenge", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["hanabishi in a tortoise shell in a ring", "丸に亀甲花菱"],
+  construction: {
+    en: "The tortoise-shell hexagon with its flower lozenge inside a ring about a tenth of the diameter thick, its top and bottom corners a narrow white from the ring.",
+    ja: "直径の約10分の1の太さの輪の中に、花菱の入った亀甲を収めます。亀甲の上と下の角は、輪から細い白の分だけ離します。",
+  },
+  build(c) {
+    const k = (c.ring("ring-medium") - RING_GAP) / 92;
+    c.stepRound(92 * k);
+    kikkoHanabishi(c, C0, [92 * k, 64 * k, 59 * k, 54 * k], 44 * k);
   },
 });
 
