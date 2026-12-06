@@ -31,21 +31,28 @@ const veinedOak = (reach: number): Region[] => {
   return carve([leaf, ...flanks], [...veins, disc([0, 0], 10.5)]);
 };
 
+/** The curls of 蔓柏, a pair either side of each stalk: the right one's centre (the left one's is its mirror), its radius and its width. */
+const CURL = { c: [10.9, 77.8] as V, r: 10.2, w: 3.45 };
+/** The crest is drawn at 0.982 of its measured size. */
+const TSURU_K = 0.982;
+/** How far 蔓柏 reaches: the outer edge of the left curl of a pair, whose arc runs through the point farthest out (the right one's stops short of it). */
+export const TSURU_GASHIWA_REACH = TSURU_K * (Math.hypot(...CURL.c) + CURL.r + CURL.w / 2);
+
 /** Three veined leaves alternate with paired curls. */
 export const tsuruGashiwaBuild = (c: Builder): void => {
   c.precision(3);
   const pair = [thickSeg([0, 10], [0, 77], 3.8)];
   for (const side of [-1, 1]) {
-    pair.push(thickArc([side * 10.9, 77.8], 10.2, 3.45, side === 1 ? 2.55 : 0.59, side === 1 ? 7.05 : 5.09));
+    pair.push(thickArc([side * CURL.c[0], CURL.c[1]], CURL.r, CURL.w, side === 1 ? 2.55 : 0.59, side === 1 ? 7.05 : 5.09));
   }
   const leaf = veinedOak(85.9);
   c.guideCircle(C0, 96);
   c.guideSpokes(6, 0, 96);
   for (const turn of [0, 120, 240]) {
-    c.fill("oak", toPath(leaf.map((loop) => turnOak(loop, turn)), { k: 0.982 }));
-    c.fill("oak", toPath(carve(pair, []).map((loop) => turnOak(loop, turn + 60)), { k: 0.982 }));
+    c.fill("oak", toPath(leaf.map((loop) => turnOak(loop, turn)), { k: TSURU_K }));
+    c.fill("oak", toPath(carve(pair, []).map((loop) => turnOak(loop, turn + 60)), { k: TSURU_K }));
   }
-  c.fill("oak", toPath([disc([0, 0], 8.5)], { k: 0.982 }));
+  c.fill("oak", toPath([disc([0, 0], 8.5)], { k: TSURU_K }));
 };
 
 const imoOakLeaf = (): Region[] => {
