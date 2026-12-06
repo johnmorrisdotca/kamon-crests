@@ -22,6 +22,8 @@ All notable changes to this project are written here. The format follows
 
 - **向こう梅崩し (`muko-ume-kuzushi`).** The stylised front-facing plum blossom: five pointed petals drawn as bands round a ring of thirty-two rays. Measured from frame 25 of the 1892 crest book.
 
+- **七つ割り二つ引両 (`nanatsuwari-futatsu-hikiryo`).** Two bars in a ring, divided in seven: a broad ring a seventh of the whole across, with two level bars inside it. Measured from frame 43 of the 1892 crest book.
+
 ### Changed
 
 - **The clematis family's base form is now 鉄線 (`tessen`), the plain six-petal clematis,** in place of 八重鉄線 (`yae-tessen`). The family's crests are listed and described from the plain form; no drawing changes.

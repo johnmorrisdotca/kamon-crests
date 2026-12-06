@@ -9759,6 +9759,18 @@ Compared with 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 6 guides, 3 shapes, 16 steps.
 
+## Two bars in a ring, divided in seven · 七つ割り二つ引両 (`nanatsuwari-futatsu-hikiryo`)
+
+A broad ring, a seventh of the whole crest across. Four level lines are ruled across the round inside it, two above the centre and two the same distances below. The two bands between each pair are inked as bars and run into the ring; the middle band and the two caps are left white. The bars are a little wider than the white between them.
+
+太い輪を描きます。太さは家紋全体の幅の7分の1です。輪の内側の円を横切るように、定規で水平な線を四本引きます。中心の上に二本、下にも同じ距離のところに二本です。上の二本の間と、下の二本の間を塗って二本の棒にし、棒の両端は輪につなげます。真ん中の白と、いちばん上と下の白は、そのまま残します。棒は、間の白より少し太くします。
+
+Measured: The 1892 crest book's 七ッワリ二ッ引 (frame 43, left page, row 4, third column from the right), printed in outline: two circles and four level lines across the inner one. Here the ring between the two circles and the two bars between the lines are solid ink, and the bars run into the ring. Scale: the outer circle's middle line has radius 155 to 163 pixels in the full-size scan, 159 on average, set here at 96, 1.66 pixels to the unit. The inner circle has radius 112 to 117 pixels, 114 on average, 68.8 units; here it is 69, so the ring is 27 wide, a seventh of the whole crest across, which the name suggests, and 3 wider than the package's standard thick ring; the crest's frame is recorded as the thick ring, the heaviest kind there is. The four lines stand 78, 24.5, 23 and 74.5 pixels above and below the centre, which is 47.1, 14.8, 13.9 and 45.0 units; here they are at 46 and 14 above and below, so each bar is 32 wide, the white between them 28 (28.7 in the print), and the white caps above and below 23. The bars run on under the ring. The print is a little wider than it is tall, by about 3 units, and its lines slope by about 2 degrees; here the circles are round and the lines level. If the round inside the ring were divided into five equal strips, the lines would stand at 13.8 and 41.4; the print's bars are wider than that and its caps narrower, and the print is followed. No other drawing was looked at for this crest.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, left page, row 4, third column from the right: 七ッワリ二ッ引 (measured, and drawn with compass and ruler) (左頁、四段目、右から三列目「七ッワリ二ッ引」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-06.
+
+6 guides, 3 shapes, 16 steps.
+
 ## Three separate bars in a circle · 丸に離れ三つ引両 (`maru-ni-hanare-mitsu-hikiryo`)
 
 Three level bars, the middle one 35 high and the others 32.5, 17.5 of white between them, standing clear of a ring about a tenth of the diameter thick: each bar's ends are arcs of one circle 5.7 inside the ring. Six level lines are ruled full length.
