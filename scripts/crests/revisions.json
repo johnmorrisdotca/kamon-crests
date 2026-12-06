@@ -204,7 +204,7 @@
   "hoya": [{"revision":1,"version":"0.37.0","hash":"dda2369d36b54a52"}],
   "i-no-ji-bishi": [{"revision":1,"version":"0.37.0","hash":"9a03d6bb2a28688f"}],
   "ichimonji": [{"revision":1,"version":"0.5.0","hash":"87ea710e9fe78b5d"}],
-  "ichimonji-mitsuboshi": [{"revision":1,"version":"0.1.0","hash":"5126c23b6aba1c4d"}],
+  "ichimonji-mitsuboshi": [{"revision":1,"version":"0.1.0","hash":"5126c23b6aba1c4d"},{"revision":2,"version":"next","hash":"8636639e9ecd8f4c"}],
   "ichiyo-botan": [{"revision":1,"version":"0.35.0","hash":"3326434c635640ea"}],
   "icho-zuru": [{"revision":1,"version":"0.35.0","hash":"d2a2487f7561a4dc"}],
   "igeta": [{"revision":1,"version":"0.1.0","hash":"12ae17adf7113e8b"}],

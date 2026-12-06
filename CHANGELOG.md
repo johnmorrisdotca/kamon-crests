@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **一文字に三つ星 (`ichimonji-mitsuboshi`) is redrawn from the book.** The 1892 crest book draws the Mōri crest as 長門三ッ星一の字 (frame 9, left page, fourth row, third column from the right), the cell 長門三つ星一の字 (`nagato-mitsu-boshi-ichi-no-ji`) is drawn from, so this crest now uses that drawing: three equal discs, one above two, under a brushed 一. It replaces proportions measured from present-day pictures.
+
 ## [1.5.0] - 2026-12-07
 
 ### Added
