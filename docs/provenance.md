@@ -1663,6 +1663,26 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 70 guides, 40 shapes, 102 steps.
 
+## Sixteen-petal chrysanthemum in a circle · 丸に十六八重表菊 (`maru-ni-juroku-yae-giku`)
+
+The sixteen-petal double chrysanthemum, its sixteen front petals and the tips of the sixteen behind them, scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.
+
+十六八重表菊（表の花びら16枚と、その後ろの16枚の先）を、直径の約10分の1の太さの輪の中いっぱいに縮めて収め、輪の内側に細い白をそろえて残します。
+
+Variant: No cell of its own in the 1892 crest book: frames 39 and 40 have no double chrysanthemum in a ring; the ringed 丸にきく (frame 40, right page, third row, second column) is the single row of petals, the package's 丸に菊 maru-ni-kiku. Its chrysanthemum is the package's 十六八重表菊 juroku-yae-giku, measured from frame 40, right page, second row, second column (十六八重きく), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6), as 丸に菊 is. (1892年の紋帳に、この紋そのものの図はありません。39コマと40コマに、八重の菊を輪に入れた図はありません。輪に入った「丸にきく」（40コマ、右頁、三段目、右から二列目）は花びらが一重で、このパッケージの「丸に菊」にあたります。菊は、紋帳の「十六八重きく」（40コマ、右頁、二段目、右から二列目）から測った、このパッケージの「十六八重表菊」です。大きさだけを変え、「丸に菊」と同じように、このパッケージの中輪（ルール6）の中に、輪の内側の白を残して入れています。)
+
+19 guides, 34 shapes, 38 steps.
+
+## Chrysanthemum lozenge in a circle · 丸に菊菱 (`maru-ni-kiku-bishi`)
+
+The chrysanthemum lozenge inside a ring about a tenth of the diameter thick: its level petals reach the narrow white inside the ring, and its upper and lower petals stop sooner, as in the lozenge alone.
+
+直径の約10分の1の太さの輪の中に菊菱を収めます。左右の花びらは輪の内側の細い白まで届き、上下の花びらは菊菱だけのときと同じように短く止めます。
+
+Variant: No cell of its own in the 1892 crest book: frames 39 and 40 have no chrysanthemum lozenge in a ring (39 R r2 c3 丸ニ二ッワリきく is two halved chrysanthemums in a ring, another crest). Its chrysanthemum lozenge is the package's 菊菱 kiku-bishi, measured from frame 39, left page, first row, fourth column (菊びし), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). (1892年の紋帳に、この紋そのものの図はありません。39コマと40コマに、菊菱を輪に入れた図はありません（39コマ、右頁、二段目、右から三列目の「丸ニ二ッワリきく」は、二つに割った菊を輪に入れた別の紋です）。菊菱は、紋帳の「菊びし」（39コマ、左頁、一段目、右から四列目）から測った、このパッケージの「菊菱」です。大きさだけを変え、このパッケージの中輪（ルール6）の中に、輪の内側の白を残して入れています。)
+
+45 guides, 18 shapes, 62 steps.
+
 ## Two half chrysanthemums in a circle · 丸に二つ割り菊 (`maru-ni-futatsu-wari-kiku`)
 
 Set two nine-petal half chrysanthemums on parallel horizontal lines, with the upper flower to the right of the lower one. Round each petal end with a circle tangent to its sides, and enclose both flowers in the measured band of the enclosing ring.

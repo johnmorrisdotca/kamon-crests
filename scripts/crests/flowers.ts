@@ -491,3 +491,26 @@ export const maruNiKiku = defineCrest({
     kikuBuild(c, inner - RING_GAP, false);
   },
 });
+
+export const maruNiJurokuYaeGiku = defineCrest({
+  id: "maru-ni-juroku-yae-giku",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frames 39 and 40 have no double chrysanthemum in a ring; the ringed 丸にきく (frame 40, right page, third row, second column) is the single row of petals, the package's 丸に菊 maru-ni-kiku. Its chrysanthemum is the package's 十六八重表菊 juroku-yae-giku, measured from frame 40, right page, second row, second column (十六八重きく), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6), as 丸に菊 is.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。39コマと40コマに、八重の菊を輪に入れた図はありません。輪に入った「丸にきく」（40コマ、右頁、三段目、右から二列目）は花びらが一重で、このパッケージの「丸に菊」にあたります。菊は、紋帳の「十六八重きく」（40コマ、右頁、二段目、右から二列目）から測った、このパッケージの「十六八重表菊」です。大きさだけを変え、「丸に菊」と同じように、このパッケージの中輪（ルール6）の中に、輪の内側の白を残して入れています。",
+  },
+  name: { en: "Sixteen-petal chrysanthemum in a circle", ja: "丸に十六八重表菊" },
+  reading: "まるにじゅうろくやえおもてぎく",
+  romaji: "maru ni jūroku yae omote-giku",
+  frame: "ring-medium",
+  motifs: [{ motif: "chrysanthemum", count: 16, arrangement: "radial" }],
+  families: [],
+  aliases: ["juroku yae giku in ring", "chrysanthemum seal in ring"],
+  construction: {
+    en: "The sixteen-petal double chrysanthemum, its sixteen front petals and the tips of the sixteen behind them, scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.",
+    ja: "十六八重表菊（表の花びら16枚と、その後ろの16枚の先）を、直径の約10分の1の太さの輪の中いっぱいに縮めて収め、輪の内側に細い白をそろえて残します。",
+  },
+  build(c) {
+    const inner = c.ring("ring-medium");
+    kikuBuild(c, inner - RING_GAP, true);
+  },
+});
