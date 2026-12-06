@@ -399,9 +399,11 @@ const MOTIF_FAMILY: Record<string, string> = {
  * A crest whose kind the parts cannot say. 丸に菊 is a simpler chrysanthemum than 十六八重表菊 (its motif has half the shapes), not that
  * one in a ring; the two 竪 crests set their bars upright, which the parts do not record; 丸に一つ引両 has one bar where its family
  * has two; 松皮菱 is a lozenge cut in steps, not a count of three; 加賀梅鉢 is the Maeda house's plum bowl. The rim of
- * 永楽銭 is part of the coin, whose inscription differs from 四文銭.
+ * 永楽銭 is part of the coin, whose inscription differs from 四文銭. 丸に梅鉢's own cell has a small middle disc and five small pentagons
+ * that the plain 梅鉢's has not.
  */
 const KIND_OF: Record<string, VariantKind> = {
+  "maru-ni-ume-bachi": "form",
   "maru-ni-agehacho": "form",
   "itowa-ni-musubi-manji": "form",
   "maru-ni-karahana-fusen-ryo": "form",

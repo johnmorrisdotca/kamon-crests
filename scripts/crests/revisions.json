@@ -536,7 +536,7 @@
   "maru-ni-tsuta": [{"revision":1,"version":"0.20.0","hash":"51d7b591e5fa15ca"}],
   "maru-ni-uchiwa": [{"revision":1,"version":"0.16.0","hash":"4af0f6ef6f55c98f"}],
   "maru-ni-uke": [{"revision":1,"version":"0.36.0","hash":"96a3337664f42301"}],
-  "maru-ni-ume-bachi": [{"revision":1,"version":"0.14.0","hash":"60a76708b22e423a"}],
+  "maru-ni-ume-bachi": [{"revision":1,"version":"0.14.0","hash":"60a76708b22e423a"},{"revision":2,"version":"next","hash":"5dbc8c1b4d961737"}],
   "maru-ni-wachigai": [{"revision":1,"version":"0.7.0","hash":"f2aca649f96ea439"}],
   "maru-ni-wari-bishi": [{"revision":1,"version":"0.37.0","hash":"220862a5d3af7cf9"}],
   "maru-ni-yahazu": [{"revision":1,"version":"0.10.0","hash":"b0345b4447aa7da8"}],

@@ -33,6 +33,7 @@
 | 741 | `chigai-ine` | 違い稲 | Crossed rice stalks | ine | base | none | rice ×2 | 12293 |
 | 6 | `ume-bachi` | 梅鉢 | Plum bowl | ume | base | none | plum ×5 | 729 |
 | 345 | `kage-neji-ume` | 陰捻じ梅 | Outlined twisting plum blossom | ume | form | none | plum ×5 | 5940 |
+| 7 | `maru-ni-ume-bachi` | 丸に梅鉢 | Plum bowl in a circle | ume | form | ring-medium | plum ×5 | 1264 |
 | 189 | `muko-neji-ume` | 向こう捻じ梅 | Twisted front-facing plum blossom | ume | form | none | plum ×5 | 8182 |
 | 921 | `muko-ume-kuzushi` | 向こう梅崩し | Stylised front-facing plum blossom | ume | form | none | plum ×5 | 3286 |
 | 187 | `utena-umebachi` | うてな梅鉢 | Calyx plum bowl | ume | form | none | plum ×5 | 1303 |
@@ -43,7 +44,6 @@
 | 188 | `nozoki-umebachi` | 覗き梅鉢 | Peeping plum bowl | ume | count | ring-thin | plum ×3 | 959 |
 | 190 | `yae-muko-ume` | 八重向こう梅 | Double front-facing plum blossom | ume | count | none | plum ×10 | 7417 |
 | 186 | `yae-ume` | 八重梅 | Double plum blossom | ume | count | none | plum ×10 | 2193 |
-| 7 | `maru-ni-ume-bachi` | 丸に梅鉢 | Plum bowl in a circle | ume | frame | ring-medium | plum ×5 | 933 |
 | 346 | `chu-kage-ebira-ume` | 中陰箙梅 | Quiver plum blossom in middle shadow | ume | arrangement | none | plum ×3 | 3481 |
 | 913 | `yokomi-ume` | 横見梅 | Side-view plum blossom | ume | arrangement | none | plum ×5 | 2268 |
 | 920 | `ken-umebachi` | 剣梅鉢 | Sword plum bowl | ume | combination | none | plum ×5, sword ×5 | 1835 |

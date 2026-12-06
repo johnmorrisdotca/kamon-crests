@@ -268,6 +268,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 うてな梅鉢 (`utena-umebachi`) was measured from frame 24 (left page, fourth row, second column from the right: うてなむめばち).
 
+丸に梅鉢 (`maru-ni-ume-bachi`) was measured from frame 24 (left page, fourth row, first column from the right: 丸にむめばち).
+
 覗き梅鉢 (`nozoki-umebachi`) was measured from frame 24 (left page, second row, third column from the right: のぞきむめばち).
 
 向こう捻じ梅 (`muko-neji-ume`) was measured from frame 25 (right page, fourth row, third column from the right: むかふねぢ梅).

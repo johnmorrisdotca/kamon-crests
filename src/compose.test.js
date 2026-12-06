@@ -150,12 +150,17 @@ describe("composing", () => {
       if (sameDrawing(made.shapes, (await construction(ringed.id)).shapes, 0.05)) same.push(ringed.id);
     }
     expect(same.length).toBeGreaterThanOrEqual(14);
-    for (const id of ["maru-ni-ume-bachi", "maru-ni-katabami", "maru-ni-kikyo", "maru-ni-mitsu-icho"]) expect(same).toContain(id);
+    for (const id of ["maru-ni-katabami", "maru-ni-kikyo", "maru-ni-mitsu-icho"]) expect(same).toContain(id);
   });
 
   it("keeps maru-ni-hidari-manji drawn from its own cell, not as the plain manji in a ring", async () => {
     const made = compose({ unit: await construction("hidari-manji"), frame: "ring-medium", arrangement: "single", count: 1 }, TOOLS);
     expect(sameDrawing(made.shapes, (await construction("maru-ni-hidari-manji")).shapes, 0.05)).toBe(false);
+  });
+
+  it("keeps maru-ni-ume-bachi drawn from its own cell, not as the plain plum bowl in a ring", async () => {
+    const made = compose({ unit: await construction("ume-bachi"), frame: "ring-medium", arrangement: "single", count: 1 }, TOOLS);
+    expect(sameDrawing(made.shapes, (await construction("maru-ni-ume-bachi")).shapes, 0.05)).toBe(false);
   });
 
   it("keeps maru-ni-narabi-ya drawn from its own cell, not as the plain pair in a ring", async () => {
@@ -317,8 +322,8 @@ describe("what the catalogue says of it", () => {
   });
 
   it("knows a drawing from another: a ring's twin is the same, a cluster set out its own way is not", async () => {
-    const one = compose({ unit: unitConstructions.get("ume-bachi"), frame: "ring-medium" }, TOOLS);
-    expect(sameDrawing(one.shapes, (await construction("maru-ni-ume-bachi")).shapes)).toBe(true);
+    const one = compose({ unit: unitConstructions.get("mitsu-icho"), frame: "ring-medium" }, TOOLS);
+    expect(sameDrawing(one.shapes, (await construction("maru-ni-mitsu-icho")).shapes)).toBe(true);
     const three = compose({ unit: unitConstructions.get("karahana"), arrangement: "ring", count: 3 }, TOOLS);
     expect(sameDrawing(three.shapes, (await construction("mitsumori-karahana")).shapes)).toBe(false);
   });

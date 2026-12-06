@@ -24,6 +24,8 @@ All notable changes to this project are written here. The format follows
 
 - **三つ柏 (`mitsu-gashiwa`) and 丸に三つ柏 (`maru-ni-mitsu-gashiwa`).** Redrawn from frame 17 of the 1892 crest book (right page, third row, second column from the right: 三ッかしは), in place of proportions measured from present-day pictures: each leaf now has the book's wavy edge of four lobes a side and four veins a side, and the leaves run down to the hub between white lines that part them.
 
+- **丸に梅鉢 (`maru-ni-ume-bachi`) is redrawn from its own cell** in the 1892 crest book (frame 24). It was the plain plum bowl in a ring; the book's ringed cell has a smaller middle disc and a small pentagon, point outwards, between each pair of discs, and the redraw follows it. The picture changes: the ring is the same, the discs are 35 on 65 of the reach (were 34 on 66), the middle disc is 17 of the reach (was 26), and the five pentagons are new. The crest is now a form of 梅鉢, not its twin in a ring.
+
 ## [1.2.0] - 2026-12-06
 
 ### Added

@@ -594,6 +594,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kage-neji-ume` name | 陰捻じ梅 (かげねじうめ) | Outlined twisting plum blossom |
 | `kage-neji-ume` construction | 丸い中心のまわりで五枚の花びらを同じ向きに回します。各花びらに二本の円弧と先の曲がった短い雄しべを置きます。 | Five open petals turn in one direction around a round heart. Two arcs and a short hooked stamen mark each petal. |
 | `kage-neji-ume` source, place | 右頁、一段目、右から四列目「かげ捻ぢむめ」 | right page, first row, fourth column from the right: かげ捻ぢむめ |
+| `maru-ni-ume-bachi` name | 丸に梅鉢 (まるにうめばち) | Plum bowl in a circle |
+| `maru-ni-ume-bachi` construction | 直径の約10分の1の太さの輪の中に、同じ大きさの円を五つ、中心のまわりの円の上に並べます。中央に小さな円を置き、となり合う円の間には、先を外に向けた小さな正五角形を一つずつ、中央の円から少し離して置きます。正五角形の角は、コンパスで描いた小さな円の上にとります。 | Inside a ring about a tenth of the diameter thick, five equal discs on a circle round the centre, a small disc in the middle, and between neighbouring discs a small regular pentagon pointing outwards, its corners on a small struck circle, its base a white line clear of the middle disc. |
+| `maru-ni-ume-bachi` source, place | 左頁、四段目、右から一列目「丸にむめばち」（寸法を測り、コンパスと定規で描いたもの） | left page, fourth row, first column from the right: 丸にむめばち (measured, and drawn with compass and ruler) |
+| `maru-ni-ume-bachi` family | 前田 (まえだ) | Maeda |
 | `muko-neji-ume` name | 向こう捻じ梅 (むこうねじうめ) | Twisted front-facing plum blossom |
 | `muko-neji-ume` construction | 小さな丸い中心のまわりに、五枚の丸い花びらを同じ向きにひねって並べます。曲がった白い線で花びらを分け、中心のまわりに、同じ向きに曲がる細いしべを二十本、等間隔に入れます。 | Five rounded petals turn about a small disc. Curved white lines part them, and twenty fine stamens curve in the same direction at even intervals around the disc. |
 | `muko-neji-ume` source, place | 右頁、四段目、右から三列目「むかふねぢ梅」 | right page, fourth row, third column from the right: むかふねぢ梅 |
@@ -624,9 +628,6 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yae-ume` name | 八重梅 (やえうめ) | Double plum blossom |
 | `yae-ume` construction | 丸い中心を幅広い花びら五枚で囲み、それぞれに短い白いしべを入れます。花びらの肩と肩の間から、奥の丸い花びら五枚の先を見せます。 | Five broad petals crowd around a round heart. A short white stamen rises inside each one. Between the outer shoulders, the tops of five round petals show from behind. |
 | `yae-ume` source, place | 左頁、二段目、右から四列目「八重むめ」 | left page, second row, fourth column from the right: 八重むめ |
-| `maru-ni-ume-bachi` name | 丸に梅鉢 (まるにうめばち) | Plum bowl in a circle |
-| `maru-ni-ume-bachi` construction | 直径の約10分の1の太さの輪の中に梅鉢を収めます。 | The plum bowl inside a ring about a tenth of the diameter thick. |
-| `maru-ni-ume-bachi` family | 前田 (まえだ) | Maeda |
 | `chu-kage-ebira-ume` name | 中陰箙梅 (ちゅうかげえびらうめ) | Quiver plum blossom in middle shadow |
 | `chu-kage-ebira-ume` construction | 二重の輪郭の花びら三枚の上に、浅い扇形に雄しべを広げます。開いたがくから茎を下へ、片側へ曲げます。 | Three double-edged lobes sit under a shallow fan of stamens. The calyx is open and the stalk turns down to one side. |
 | `chu-kage-ebira-ume` source, place | 右頁、二段目、右から四列目「中かげゑびら梅」 | right page, second row, fourth column from the right: 中かげゑびら梅 |

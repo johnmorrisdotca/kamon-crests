@@ -5,6 +5,7 @@ import { RING_GAP, WEIGHT } from "../construct/builder.ts";
 import { DEG, disc, onPage, toPath } from "../construct/compass.ts";
 import type { Placing, V } from "../construct/compass.ts";
 import { katabamiBuild as katabami3, kenKikyoBuild, kenKatabamiBuild, kikyoBuild as kikyo5, sakuraBuild as sakura5, yaeKikyoBuild, yaseKikyoBuild } from "./drawn/plain.ts";
+import { maruNiUmeBachiBuild } from "./drawn/maru-ni-ume-bachi.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 
@@ -94,13 +95,15 @@ export const maruNiUmeBachi = defineCrest({
   motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
   families: [fam("Maeda", "前田", "まえだ")],
   aliases: ["plum in ring"],
+  measured: "The 丸にむめばち of the 1892 crest book (frame 24, left page, row 4, column 1 from the right), its circles fitted by least squares on points read off the cell's printed lines: the five discs of radius 46.6 on a circle of radius 86.1, a middle circle of radius 23.0, the ring's two lines at 138.7 and 157.8, so in a reach of 100 the discs are 35 on 65 and the middle circle 17. Between each pair of discs the book draws a small pentagon, point outwards, its base on the middle circle's printed line. Read from the five together it is regular: a fit of its point (41.1 out on average, 38.1 to 45.1 over the five) and its base gives corners 9.7 from a point 31.8 out, and the widths across its shoulders (9.3 to 9.75 each side) give 9.4 to 10.0, so in a reach of 100 its corners are drawn on a circle of radius 7.5 struck about a point 24 out, its point 31.5 out. The five drawn pentagons differ by a few units, some taller, some tilted. In the book the pentagons' bases touch the middle circle's line; here the middle disc is that circle less half a white line, which leaves about one white line between it and each base. The book's middle circle sits 2.8 below the ring's centre (2.1 in a reach of 100); ours is centred. The book's ring is thinner than the package's: about 0.06 of the diameter between the middles of its lines (ours 0.087), and its discs reach about 0.84 of the ring's outer radius (ours 0.79, by the package's ring rule). The right-hand disc is drawn a little nearer the centre than the other four; the five are made the same. The small dots at the centres are compass marks and are left out. Wikimedia Commons pictures were looked at for comparing only; no number is taken from them.",
   construction: {
-    en: "The plum bowl inside a ring about a tenth of the diameter thick.",
-    ja: "直径の約10分の1の太さの輪の中に梅鉢を収めます。",
+    en: "Inside a ring about a tenth of the diameter thick, five equal discs on a circle round the centre, a small disc in the middle, and between neighbouring discs a small regular pentagon pointing outwards, its corners on a small struck circle, its base a white line clear of the middle disc.",
+    ja: "直径の約10分の1の太さの輪の中に、同じ大きさの円を五つ、中心のまわりの円の上に並べます。中央に小さな円を置き、となり合う円の間には、先を外に向けた小さな正五角形を一つずつ、中央の円から少し離して置きます。正五角形の角は、コンパスで描いた小さな円の上にとります。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "left page, fourth row, first column from the right: 丸にむめばち (measured, and drawn with compass and ruler)", ja: "左頁、四段目、右から一列目「丸にむめばち」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-06", measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
-    plainUmeBuild(c, inner - RING_GAP);
+    maruNiUmeBachiBuild(c, inner - RING_GAP);
   },
 });
 
