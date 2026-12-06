@@ -143,6 +143,30 @@ export const mitsumoriKikko = defineCrest({
   },
 });
 
+export const itowaNiMitsumoriKikkoNiHanabishi = defineCrest({
+  id: "itowa-ni-mitsumori-kikko-ni-hanabishi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book prints the three flower-bearing shells only without a ring, 三ッきっこう (frame 41, right page, first row, second column), the package's 三つ盛り亀甲に花菱 mitsumori-kikko-ni-hanabishi. These are that crest's shells and flowers, measured from that cell, at their places but scaled about the crest's centre so that the top corner stands the package's white inside the package's thread ring (rule 6).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳にある、花菱を入れた三つの亀甲は、輪のない「三ッきっこう」（41コマ、右頁、一段目、右から二列目。このパッケージの「三つ盛り亀甲に花菱」）だけです。その図から測った亀甲と花菱を、並べ方はそのままで、家紋の中心から縮め、いちばん上の角が、このパッケージの糸輪（ルール6）の内側に白を残して収まるようにしています。",
+  },
+  name: { en: "Flower lozenge in three hexagons in a thread ring", ja: "糸輪に三つ盛り亀甲に花菱" },
+  reading: "いとわにみつもりきっこうにはなびし",
+  romaji: "itowa ni mitsumori kikkō ni hanabishi",
+  frame: "ring-thread",
+  motifs: [{ motif: "flower-lozenge", count: 3, arrangement: "triangle" }],
+  families: [],
+  aliases: ["three hexagons with flower lozenges in a thread ring"],
+  construction: {
+    en: "The three hexagons with their flower lozenges, one above two, inside a ring as fine as a thread, the top corner a narrow white from the ring.",
+    ja: "糸のように細い輪の中に、花菱の入った三つの亀甲を品の字に収めます。いちばん上の角は、輪から細い白の分だけ離します。",
+  },
+  build(c) {
+    const k = (c.ring("ring-thread") - RING_GAP) / 96;
+    const r = MITSUMORI.r.map((one) => one * k) as [number, number, number, number];
+    for (const at of MITSUMORI.at) kikkoHanabishi(c, toward(at, k), r, MITSUMORI.reach * k);
+  },
+});
+
 // Three trefoils of the honeycomb round one hexagon. A hexagon of side A stands corner up; the other nine are laid on it in a
 // honeycomb, three round each of the three corners that stand on the vertical and the two slanted lines through its centre.
 // Everything is set out from the central hexagon's centre, `HEART`, X so that the whole
