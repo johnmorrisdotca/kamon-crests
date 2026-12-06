@@ -4762,7 +4762,11 @@
       "status": "missing"
     },
     "35-R-3-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "gohonbone-ogi",
+        "maru-ni-gohonbone-ogi"
+      ]
     },
     "35-R-4-1": {
       "status": "drawn",
@@ -6474,8 +6478,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 854,
-      "missing": 359,
+      "drawn": 855,
+      "missing": 358,
       "held": 83
     },
     "frames": {
@@ -6661,8 +6665,8 @@
       },
       "35": {
         "cells": 32,
-        "drawn": 17,
-        "missing": 13,
+        "drawn": 18,
+        "missing": 12,
         "held": 2
       },
       "36": {
@@ -7083,8 +7087,8 @@
       },
       "35R": {
         "cells": 16,
-        "drawn": 7,
-        "missing": 9,
+        "drawn": 8,
+        "missing": 8,
         "held": 0
       },
       "35L": {

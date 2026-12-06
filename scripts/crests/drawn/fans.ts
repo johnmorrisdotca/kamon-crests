@@ -1,17 +1,15 @@
 // Crests of fans, ruled and struck: the folding fan of five bones. Each is set out in its own frame, the centre at (0, 0), x to the
-// right and y up. The proportions were measured from public pictures of the crest and checked against the crest book of 1892
-// (伊呂波分新撰紋帳); the drawing is this construction.
+// right and y up. The folding fan is measured from the fan of the 1892 crest book's 五本骨日の丸扇
+// (伊呂波分新撰紋帳, frame 35, right page, third row, fourth column from the right), without its sun disc; the drawing is this construction.
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
 import { centred } from "./arms.ts";
 import { DEG, arcTo, carve, carveWhere, disc, inside, lineCircle, nearest, seg, shortArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Circle, Region, V } from "../../construct/compass.ts";
 
-/** The folding fan with five bones, 五本骨扇, in units of half the picture's width, the pivot of the bones at (0, `pivot`). */
+/** The folding fan with five bones, 五本骨扇, in the units of its cell (half the fan's width is 99), the pivot of the bones at (0, `pivot`). */
 interface Fan {
   pivot: number;
-  /** The centre of the paper's outer arc: the pivot, or a little above it. */
-  centre?: number;
   /** The paper: the band between two arcs about the pivot, between the outer edge of the left bone and the white beside the guard. */
   outer: number;
   inner: number;
@@ -20,20 +18,18 @@ interface Fan {
   guard: number;
   gap: number;
   top: number;
-  /** How far the butts of the bones reach beyond the pivot, the guard's end, the guard's top, and the rivet's radius. */
+  /** How far the butts of the bones reach beyond the pivot, the guard's end and the guard's top. */
   butt: number;
+  /** The radius of a butt's round end. */
+  knob: number;
   tail: number;
   tip: number;
-  rivet: number;
 }
 
-const FAN: Fan = { pivot: -41, outer: 94.3, inner: 43.2, bone: 3.5, guard: 3.6, gap: 0.7, top: 42.6, butt: 11.9, tail: 11.9, tip: 94, rivet: 1.1 };
-/** The fan as the ringed crest has it, in units of the ring's outer radius: its paper's outer arc is struck about a point above the pivot. */
-const RINGED: Fan = { pivot: -43.5, centre: -34, outer: 86.3, inner: 43, bone: 3.9, guard: 4, gap: 1, top: 41.3, butt: 13.7, tail: 13.7, tip: 91.2, rivet: 0 };
-
-const LEFT = -60;
-const GUARD = 60;
-const BONES = [-60, -30, 0, 30];
+const FAN: Fan = { pivot: -43, outer: 119, inner: 54, bone: 5, guard: 7, gap: 1.65, top: 52.35, butt: 32, knob: 4.5, tail: 34, tip: 119 };
+const LEFT = -56;
+const GUARD = 56;
+const BONES = [-56, -28, 0, 28];
 
 /** The direction `deg` clockwise from upright, and the direction at a right angle to it, to its right. */
 const along = (deg: number): V => [Math.sin(deg * DEG), Math.cos(deg * DEG)];
@@ -57,11 +53,11 @@ const bone = (f: Fan, p: V, deg: number): Region => {
 };
 
 /**
- * The butt of a bone beyond the pivot: a round end, a circle as wide as the bone, and the two ruled lines from the pivot that
+ * The butt of a bone beyond the pivot: a round end, a circle, and the two ruled lines from the pivot that
  * touch it, so that it is narrow at the pivot and broad at the end.
  */
 const butt = (f: Fan, p: V, deg: number): Region => {
-  const h = f.bone / 2;
+  const h = f.knob;
   const d = f.butt - h;
   const c: V = at(p, deg, -d);
   const alpha = Math.asin(h / d) / DEG;
@@ -74,7 +70,7 @@ const butt = (f: Fan, p: V, deg: number): Region => {
 /** The outline of the fan: the paper, the bones and their butts with the white round the guard cut from them, and the guard. */
 const outlines = (f: Fan): { paper: Region; bones: Region[]; white: Region[]; guard: Region[] } => {
   const p: V = [0, f.pivot];
-  const o: V = [0, f.centre ?? f.pivot];
+  const o: V = p;
   const reach = (deg: number, off: number, r: number, from: V = p): V => nearest(lineCircle(at(p, deg, 0, off), at(p, deg, 1, off), from, r), at(p, deg, Math.hypot(r, off), off));
   const [l1, l0] = [reach(LEFT, -f.bone / 2, f.outer, o), reach(LEFT, -f.bone / 2, f.inner)];
   const edge = -(f.guard / 2 + f.gap);
@@ -88,19 +84,19 @@ const outlines = (f: Fan): { paper: Region; bones: Region[]; white: Region[]; gu
   const guard: Region = [seg(bl, gl), shortArc({ c: p, r: f.tip }, gl, gr), seg(gr, br), arcVia({ c: at(p, GUARD, -tc), r: g }, br, bl, at(p, GUARD, -f.tail))];
   const white = thickSeg(at(p, GUARD, -f.tail - 2), at(p, GUARD, 104), 2 * (g + f.gap));
 
-  return { paper, bones: BONES.flatMap((deg) => [bone(f, p, deg), butt(f, p, deg)]), white: [white], guard: f.rivet > 0 ? [guard, disc(p, f.rivet)] : [guard] };
+  return { paper, bones: BONES.flatMap((deg) => [bone(f, p, deg), butt(f, p, deg)]), white: [white], guard: [guard] };
 };
 
 /**
  * The five-bone fan, 五本骨扇, open. Its pivot is the point the bones turn on. The paper is the band between two circles about the
  * pivot, from the outer edge of the left bone to the white beside the guard on the right; the guard is a plain bar on top, with a
- * white either side of it and a small round hole at the pivot, and the other four bones pass under it, showing below the paper
+ * white either side of it, and the other four bones pass under it, showing below the paper
  * and beyond the pivot as round-ended butts that are narrow where they start. Everything is ruled or struck from the pivot.
  */
-export const gohonOgiBuild = (c: Builder, part: string, reach: number, ringed = false): void => {
-  const f = ringed ? RINGED : FAN;
+export const gohonOgiBuild = (c: Builder, part: string, reach: number): void => {
+  const f = FAN;
   const o = outlines(f);
-  const { sets, placing } = centred([[o.paper], [], o.bones, o.white, o.guard], reach, ringed);
+  const { sets, placing } = centred([[o.paper], [], o.bones, o.white, o.guard], reach);
   c.guideCircle(C0, reach);
   c.fill(part, toPath(sets[0], placing));
   c.group(() => c.fill(part, toPath(carve(sets[2], sets[3]), placing)));

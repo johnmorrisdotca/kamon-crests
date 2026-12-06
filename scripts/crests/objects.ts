@@ -91,7 +91,7 @@ export const hinomaruOgi = defineCrest({
 
 export const gohonboneOgi = defineCrest({
   id: "gohonbone-ogi",
-  measured: "The Wikimedia Commons picture Japanese Crest Gohonnhone Oogi, in units of half its width: the pivot 41 below the middle with a hole of 1.1; the paper the band between circles of 43.2 and 94.3 about it; five bones 3.5 wide, at 0, 30 and 60 degrees each side of upright, those of the left and the right at the paper's edges; the guard on the right 3.6 wide with a white of 0.7 between it and the paper, running from 11.9 beyond the pivot out to 94; the other four bones passing under it, their tops 42.6 from the pivot and their butts 11.9 beyond it. The 1892 crest book (frame 35, 五本骨日の丸扇) has the same fan with a sun disc.",
+  measured: "The 1892 crest book has no cell for the plain five-bone fan. It is measured from the fan of the book's 五本骨日の丸扇 (frame 35, right page, third row, fourth column from the right), the same fan with a sun disc on its paper, and drawn without the disc. Measured at the frame's full size, in grid units of 1.6 pixels, half the fan's width 99. In those units the pivot stands 43 below the middle of the cell's fan. The paper is the band between circles of 119 and 54 about it (its top stands 120 from the pivot, its corners 116.5 and 121; its lower edge 53 to 57). The left edge of the paper lies 57 degrees from upright and the guard 55.5: drawn 56 each, with the bones 28 degrees apart, where the book has them 27 to 33. A bone is two lines 4 to 5 apart, drawn 5 wide, the middle one wider in the book; the guard is 7 wide and reaches the paper's outer edge, 119, with a tail 34 beyond the pivot. The other four bones pass under the guard and come out 30 to 34 beyond the pivot, drawn 32, as butts with a round end of 4.5 that are narrow where they start. The book shows no rivet. The white beside the guard and between the bones' tops and the paper is the package's hair weight, 1.6 on the page and so 1.65 in these units (the fan's enclosing circle, 98.7, is drawn at 96), because the book prints the crest in outline and shows no width for it; the bones' tops therefore stand at 52.35.",
   name: { en: "Five-rib fan", ja: "五本骨扇" },
   reading: "ごほんぼねおうぎ",
   romaji: "gohonbone ōgi",
@@ -100,9 +100,10 @@ export const gohonboneOgi = defineCrest({
   families: [],
   aliases: ["five-bone fan", "fan", "ogi", "gohonbone"],
   construction: {
-    en: "An open folding fan of five bones. The paper is the band between two circles about the pivot, from the outer edge of the left bone to the white beside the guard on the right; the bones stand at 30 degrees from one another, the guard a plain bar on top with a white either side of it and a small round hole at the pivot. The other four pass under the guard, showing below the paper, and come out beyond the pivot as round-ended butts that are narrow where they start.",
-    ja: "五本の骨のある、開いた扇です。地紙は、要を中心とする二つの円にはさまれた帯で、左は左端の骨の外側の縁から、右は親骨のわきの白までです。骨は30度ずつ間をあけて並べ、親骨は右に置いた平らな棒で、両側に細い白を残し、要に小さな丸い穴をあけます。ほかの四本は親骨の下を通り、地紙より下にも見えて、要を越えたところで先の丸い骨尻になり、付け根は細くなります。",
+    en: "An open folding fan of five bones. The paper is the band between two circles about the pivot, from the outer edge of the left bone to the white beside the guard on the right; the bones stand at 28 degrees from one another, the guard a plain bar on top with a white either side of it. The other four pass under the guard, showing below the paper, and come out beyond the pivot as round-ended butts that are narrow where they start.",
+    ja: "五本の骨のある、開いた扇です。地紙は、要を中心とする二つの円にはさまれた帯で、左は左端の骨の外側の縁から、右は親骨のわきの白までです。骨は28度おきに並べ、親骨は右に置いた平らな棒で、両側に細い白を残します。ほかの四本は親骨の下を通り、地紙より下にも見えて、要を越えたところで先の丸い骨尻になり、付け根は細くなります。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 35, place: { en: "right page, third row, fourth column from the right: 五本骨日の丸扇 (the fan, without its sun disc)", ja: "右頁、三段目、右から四列目「五本骨日の丸扇」（日の丸を除いた扇）" }, read: "2026-12-06", measured: true },
   build(c) {
     gohonOgiBuild(c, "fan", R);
   },
@@ -110,7 +111,7 @@ export const gohonboneOgi = defineCrest({
 
 export const maruNiGohonboneOgi = defineCrest({
   id: "maru-ni-gohonbone-ogi",
-  measured: "The Wikimedia Commons picture Japanese Crest Maru ni Gohonnhone Oogi, in units of its ring's outer radius: the fan's pivot 37 below the centre, the paper from 41 to 89.5 about it, the bones 3.4 wide and the guard 3.45, a white of 0.67 beside the guard, the bones' butts 11.3 beyond the pivot; the fan's farthest corners stand a narrow white line from the ring. The ring and that white are the package's measured ones.",
+  measured: "The 1892 crest book has no cell for the five-bone fan in a ring. This is the plain five-bone fan, measured from the fan of the book's 五本骨日の丸扇 (frame 35, right page, third row, fourth column from the right) without its sun disc, set in the package's medium ring with the package's white inside it. No measure of the ring or of the fan's place in it comes from the book.",
   name: { en: "Five-rib fan in a circle", ja: "丸に五本骨扇" },
   reading: "まるにごほんぼねおうぎ",
   romaji: "maru ni gohonbone ōgi",
@@ -119,12 +120,13 @@ export const maruNiGohonboneOgi = defineCrest({
   families: [],
   aliases: ["five-bone fan in a ring", "fan in a circle", "ringed fan"],
   construction: {
-    en: "The five-rib fan set low in a ring about a tenth of the diameter thick, its two lower paper corners and the tip of its guard a narrow white line from the ring.",
-    ja: "直径の約10分の1の太さの輪の中に、五本骨扇を低めに置きます。地紙の両端の角と親骨の先は、輪から細い白線一本分だけ離します。",
+    en: "The five-rib fan set in a ring about a tenth of the diameter thick, the smallest circle round the fan a narrow white line from the ring, so that its two paper corners stand that far from it.",
+    ja: "直径の約10分の1の太さの輪の中に、五本骨扇を置きます。扇がちょうど収まる最小の円を、輪から細い白線一本分だけ離して置くので、地紙の両端の角もその分だけ輪から離れます。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 35, place: { en: "right page, third row, fourth column from the right: 五本骨日の丸扇 (the fan, without its sun disc; the ring is the package's)", ja: "右頁、三段目、右から四列目「五本骨日の丸扇」（日の丸を除いた扇。輪はこのパッケージのもの）" }, read: "2026-12-06", measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
-    gohonOgiBuild(c, "fan", inner - RING_GAP, true);
+    gohonOgiBuild(c, "fan", inner - RING_GAP);
   },
 });
 
