@@ -125,6 +125,7 @@
 | 784 | `hashiki-giku` | 葉敷き菊 | Chrysanthemum on leaves | kiku | form | ring-thin | chrysanthemum ×1 | 13540 |
 | 751 | `kiku-eda-maru` | 菊枝丸 | Chrysanthemum branch round | kiku | form | ring-thin | chrysanthemum ×1 | 7678 |
 | 750 | `kiku-no-maru` | 菊の丸 | Chrysanthemum round | kiku | form | ring-thread | chrysanthemum ×1 | 7699 |
+| 945 | `maru-ni-mitsu-wari-giku` *variant* | 丸に三つ割り菊 | Three split chrysanthemums in a circle | kiku | form | ring-medium | chrysanthemum ×3 | 3434 |
 | 234 | `mitsu-wari-giku` | 三つ割り菊 | Three split chrysanthemums | kiku | form | ring-thin | chrysanthemum ×3 | 3178 |
 | 202 | `juroku-uragiku` | 十六裏菊 | Sixteen-petal chrysanthemum from behind | kiku | form | none | chrysanthemum ×16 | 3661 |
 | 201 | `kiku-bishi` | 菊菱 | Chrysanthemum lozenge | kiku | form | none | chrysanthemum ×16 | 2643 |
@@ -146,7 +147,6 @@
 | 752 | `mitsuba-giku` | 三つ葉菊 | Three-leaf chrysanthemum | kiku | count | none | chrysanthemum ×3 | 17424 |
 | 694 | `ouchi-kiku-guruma` | 大内菊車 | Ōuchi chrysanthemum wheel | kiku | count | none | chrysanthemum ×3 | 7411 |
 | 941 | `maru-ni-juroku-yae-giku` *variant* | 丸に十六八重表菊 | Sixteen-petal chrysanthemum in a circle | kiku | frame | ring-medium | chrysanthemum ×16 | 3789 |
-| 945 | `maru-ni-mitsu-wari-giku` *variant* | 丸に三つ割り菊 | Three split chrysanthemums in a circle | kiku | frame | ring-medium | chrysanthemum ×3 | 3434 |
 | 946 | `itowa-ni-kiku-bishi` *variant* | 糸輪に菊菱 | Chrysanthemum lozenge in a thread ring | kiku | frame | ring-thread | chrysanthemum ×16 | 2755 |
 | 942 | `maru-ni-kiku-bishi` *variant* | 丸に菊菱 | Chrysanthemum lozenge in a circle | kiku | frame | ring-medium | chrysanthemum ×16 | 2744 |
 | 665 | `maru-ni-futatsu-wari-kiku` | 丸に二つ割り菊 | Two half chrysanthemums in a circle | kiku | arrangement | ring-medium | chrysanthemum ×2 | 2741 |

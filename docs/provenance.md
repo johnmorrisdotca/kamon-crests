@@ -1449,6 +1449,16 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 214 guides, 7 shapes, 278 steps.
 
+## Three split chrysanthemums in a circle · 丸に三つ割り菊 (`maru-ni-mitsu-wari-giku`)
+
+Three half flowers turn inwards from the edge of a ring about a tenth of the diameter thick, each with seven rounded petals and a half-disc at the foot. Every petal ends in its own round tip inside a narrow even white, so no petal touches the ring; the end petals by the rim are short.
+
+直径の約10分の1の太さの輪の縁から、菊の半分を三つ、内側へ向けます。それぞれ先の丸い花びら七枚と根元の半円で作ります。どの花びらも先を丸く止め、輪の内側に同じ幅の細い白を残すので、輪に触れる花びらはありません。縁の近くの端の花びらは短くなります。
+
+Variant: No cell of its own in the 1892 crest book: frame 39 has 三つ割り菊 only in its own thin ring (right page, fourth row, second column, 三ッわりきく), and no medium-ringed one. Its three half chrysanthemums are the package's 三つ割り菊 mitsu-wari-giku, measured from that cell; each petal stops where the cell's thin ring begins (the end petals by the rim, which run into the ring in the cell, are shorter), and the halves are scaled so that circle stands the package's white inside the package's medium ring (rule 6). (1892年の紋帳に、この紋そのものの図はありません。39コマの三つ割り菊は、細い輪に入った図（右頁、四段目、右から二列目「三ッわりきく」）だけで、中輪の図はありません。半分に割った菊三つは、その図から測った、このパッケージの「三つ割り菊」です。花びらは、図の細い輪の内側の円で止め（図では輪に入りこんでいる、縁の近くの端の花びらは短くなります）、その円が、このパッケージの中輪（ルール6）の内側に、白を残して収まる大きさにしています。)
+
+29 guides, 4 shapes, 44 steps.
+
 ## Three split chrysanthemums · 三つ割り菊 (`mitsu-wari-giku`)
 
 Three half flowers turn inwards from the rim. Each has seven rounded petals and a half-disc at the foot.
@@ -1692,16 +1702,6 @@ The sixteen-petal double chrysanthemum, its sixteen front petals and the tips of
 Variant: No cell of its own in the 1892 crest book: frames 39 and 40 have no double chrysanthemum in a ring; the ringed 丸にきく (frame 40, right page, third row, second column) is the single row of petals, the package's 丸に菊 maru-ni-kiku. Its chrysanthemum is the package's 十六八重表菊 juroku-yae-giku, measured from frame 40, right page, second row, second column (十六八重きく), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6), as 丸に菊 is. (1892年の紋帳に、この紋そのものの図はありません。39コマと40コマに、八重の菊を輪に入れた図はありません。輪に入った「丸にきく」（40コマ、右頁、三段目、右から二列目）は花びらが一重で、このパッケージの「丸に菊」にあたります。菊は、紋帳の「十六八重きく」（40コマ、右頁、二段目、右から二列目）から測った、このパッケージの「十六八重表菊」です。大きさだけを変え、「丸に菊」と同じように、このパッケージの中輪（ルール6）の中に、輪の内側の白を残して入れています。)
 
 19 guides, 34 shapes, 38 steps.
-
-## Three split chrysanthemums in a circle · 丸に三つ割り菊 (`maru-ni-mitsu-wari-giku`)
-
-Three half flowers turn inwards from the edge of a ring about a tenth of the diameter thick, each with seven rounded petals and a half-disc at the foot. Every petal ends in its own round tip inside a narrow even white, so no petal touches the ring; the end petals by the rim are short.
-
-直径の約10分の1の太さの輪の縁から、菊の半分を三つ、内側へ向けます。それぞれ先の丸い花びら七枚と根元の半円で作ります。どの花びらも先を丸く止め、輪の内側に同じ幅の細い白を残すので、輪に触れる花びらはありません。縁の近くの端の花びらは短くなります。
-
-Variant: No cell of its own in the 1892 crest book: frame 39 has 三つ割り菊 only in its own thin ring (right page, fourth row, second column, 三ッわりきく), and no medium-ringed one. Its three half chrysanthemums are the package's 三つ割り菊 mitsu-wari-giku, measured from that cell; each petal stops where the cell's thin ring begins (the end petals by the rim, which run into the ring in the cell, are shorter), and the halves are scaled so that circle stands the package's white inside the package's medium ring (rule 6). (1892年の紋帳に、この紋そのものの図はありません。39コマの三つ割り菊は、細い輪に入った図（右頁、四段目、右から二列目「三ッわりきく」）だけで、中輪の図はありません。半分に割った菊三つは、その図から測った、このパッケージの「三つ割り菊」です。花びらは、図の細い輪の内側の円で止め（図では輪に入りこんでいる、縁の近くの端の花びらは短くなります）、その円が、このパッケージの中輪（ルール6）の内側に、白を残して収まる大きさにしています。)
-
-29 guides, 4 shapes, 44 steps.
 
 ## Chrysanthemum lozenge in a thread ring · 糸輪に菊菱 (`itowa-ni-kiku-bishi`)
 
