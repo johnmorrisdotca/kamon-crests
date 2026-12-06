@@ -141,6 +141,7 @@ export const FAMILIES: readonly FamilyDef[] = [
   family("masu", "objects", "枡", "ます", "Measuring box", "kage-no-masu"),
   family("kama", "objects", "鎌", "かま", "Sickle", "futatsu-kama"),
   family("shamigoma", "objects", "三味駒", "しゃみごま", "Shamisen bridge", "mitsu-shamigoma"),
+  family("hei", "objects", "幣", "へい", "Ritual paper streamer", "ippon-hei"),
   family("tsuzumi", "objects", "鼓", "つづみ", "Hand drum", "himotsuki-tsuzumi"),
   family("kotoji", "objects", "琴柱", "ことじ", "Koto bridge", "oshi-kotoji"),
   family("zukin", "objects", "頭巾", "ずきん", "Hood", "mitsu-jin-zukin"),
@@ -227,6 +228,7 @@ const FAMILY_OF: Record<string, string> = {
   "maru-ni-kuyo": "kuyo",
   "kaku-kuyo": "kuyo",
   "sasa-rindo": "rindo",
+  "maru-ni-sasa-rindo": "rindo",
   "oda-mokko": "mokko",
   "mokko-ni-ume-bachi": "mokko",
   "uri-ni-chigai-takanoha": "mokko",
@@ -347,6 +349,7 @@ const MOTIF_FAMILY: Record<string, string> = {
   "measuring-box": "masu",
   sickle: "kama",
   "shamisen-bridge": "shamigoma",
+  hei: "hei",
   "hand-drum": "tsuzumi",
   "koto-bridge": "kotoji",
   "koto-plectrum": "kotoji",
@@ -400,7 +403,7 @@ const MOTIF_FAMILY: Record<string, string> = {
  * one in a ring; the two 竪 crests set their bars upright, which the parts do not record; 丸に一つ引両 has one bar where its family
  * has two; 松皮菱 is a lozenge cut in steps, not a count of three; 加賀梅鉢 is the Maeda house's plum bowl. The rim of
  * 永楽銭 is part of the coin, whose inscription differs from 四文銭. 丸に梅鉢's own cell has a small middle disc and five small pentagons
- * that the plain 梅鉢's has not.
+ * that the plain 梅鉢's has not. 三つ割り菊 is drawn in its cell's thin ring, so 丸に三つ割り菊 has no plain twin without a frame.
  */
 const KIND_OF: Record<string, VariantKind> = {
   "maru-ni-ume-bachi": "form",
@@ -437,6 +440,8 @@ const KIND_OF: Record<string, VariantKind> = {
   "itowa-ni-mitsu-sangai-bishi": "arrangement",
   "mamezo-kiri": "arrangement",
   "futokage-hanabishi": "tone",
+  "kage-kiku-bishi": "tone",
+  "kage-mitsu-wari-giku": "tone",
   "maru-ni-mitsu-ishi": "arrangement",
   "maru-ni-sumitate-yotsume-ishi": "arrangement",
   "maru-ni-kumiawase-igeta": "arrangement",
@@ -518,6 +523,8 @@ const KIND_OF: Record<string, VariantKind> = {
   "kiku-no-maru": "form",
   "kiku-eda-maru": "form",
   "hashiki-giku": "form",
+  "maru-ni-mitsu-wari-giku": "form",
+  "maru-ni-kikko-ni-hanabishi": "form",
   "mokko-ni-agehacho": "form",
 };
 
@@ -526,13 +533,16 @@ const TWIN_OF: Record<string, string> = {
   "itowa-ni-takara-musubi": "kaku-takara-musubi",
   "chu-mitsu-karigane": "kumiawase-mitsu-karigane",
   "maru-ni-igeta": "igeta",
+  "maru-ni-kiku-bishi": "kiku-bishi",
+  "maru-ni-juroku-yae-giku": "juroku-yae-giku",
+  "itowa-ni-kiku-bishi": "kiku-bishi",
   "maru-ni-chigai-takanoha": "chigai-takanoha",
   "maru-ni-hitotsu-bishi": "hitotsu-bishi",
   "maru-ni-mitsuba-aoi": "mitsuba-aoi",
   "maru-ni-izutsu": "izutsu",
   "itowa-ni-hanabishi": "hanabishi",
   "maru-ni-chigai-kuginuki": "chigai-kuginuki",
-  "maru-ni-kuyo": "kuyo", "maru-ni-yamazakura": "yamazakura", "maru-ni-sagari-fuji": "sagari-fuji", "chuwa-ni-karahana": "karahana", "maru-ni-kikyo": "kikyo", "maru-ni-mokko": "mokko", "iori-mokko": "mokko", "maru-ni-hidari-manji": "hidari-manji", "maru-ni-gosan-no-kiri": "gosan-no-kiri", "maru-ni-goshichi-no-kiri": "goshichi-no-kiri", "maru-ni-gosan-oni-kiri": "gosan-oni-kiri", "maru-ni-gohonbone-ogi": "gohonbone-ogi", "maru-ni-ume-bachi": "ume-bachi", "maru-ni-wari-bishi": "wari-bishi", "maru-ni-mitsu-uroko": "mitsu-uroko", "kikko-ni-hanabishi": "hanabishi", "maru-ni-tsuta": "tsuta", "maru-ni-daki-myoga": "daki-myoga", "maru-ni-yotsume": "yoko-yotsume", "maru-ni-uchiwa": "uchiwa", "maru-ni-karigane": "karigane", "maru-ni-agehacho": "agehacho", "maru-ni-katabami": "katabami", "kikko-ni-katabami": "katabami", "maru-ni-mitsu-icho": "mitsu-icho", "maru-ni-mitsu-gashiwa": "mitsu-gashiwa", "hosowa-ni-imo-kashiwa": "imo-kashiwa", "maru-ni-mitsu-chigiri": "mitsu-chigiri", "maru-ni-nashi-no-kiriguchi": "nashi-no-kiriguchi", "maru-ni-tachibana": "tachibana", "maru-ni-suhama": "suhama", "maru-ni-sekichiku": "sekichiku", "maru-ni-ryugo": "ryugo", "itowa-ni-hitotsu-cha-no-mi": "hitotsu-cha-no-mi", "maru-ni-chochin": "chochin", "hosowa-ni-musubi-yotsume": "musubi-yotsume", "maru-ni-musubi-karigane": "musubi-karigane" };
+  "maru-ni-kuyo": "kuyo", "maru-ni-yamazakura": "yamazakura", "maru-ni-chigai-gashiwa": "chigai-gashiwa", "maru-ni-ken-mokko": "ken-mokko", "maru-ni-genji-guruma": "genji-guruma", "maru-ni-yatsu-yaguruma": "yatsu-yaguruma", "maru-ni-hanabishi": "hanabishi", "maru-ni-agari-fuji": "agari-fuji", "maru-ni-chigai-kama": "chigai-kama", "maru-ni-daki-omodaka": "daki-omodaka", "maru-ni-sakura": "sakura", "maru-ni-sasa-rindo": "sasa-rindo", "maru-ni-ken-umebachi": "ken-umebachi", "maru-ni-daki-gashiwa": "daki-gashiwa", "maru-ni-sagari-fuji": "sagari-fuji", "chuwa-ni-karahana": "karahana", "maru-ni-kikyo": "kikyo", "maru-ni-mokko": "mokko", "iori-mokko": "mokko", "maru-ni-hidari-manji": "hidari-manji", "maru-ni-gosan-no-kiri": "gosan-no-kiri", "maru-ni-goshichi-no-kiri": "goshichi-no-kiri", "maru-ni-gosan-oni-kiri": "gosan-oni-kiri", "maru-ni-gohonbone-ogi": "gohonbone-ogi", "maru-ni-ume-bachi": "ume-bachi", "maru-ni-wari-bishi": "wari-bishi", "maru-ni-mitsu-uroko": "mitsu-uroko", "kikko-ni-hanabishi": "hanabishi", "maru-ni-tsuta": "tsuta", "maru-ni-daki-myoga": "daki-myoga", "maru-ni-yotsume": "yoko-yotsume", "maru-ni-uchiwa": "uchiwa", "maru-ni-karigane": "karigane", "maru-ni-agehacho": "agehacho", "maru-ni-katabami": "katabami", "kikko-ni-katabami": "katabami", "maru-ni-mitsu-icho": "mitsu-icho", "maru-ni-mitsu-gashiwa": "mitsu-gashiwa", "kikko-ni-mitsu-gashiwa": "mitsu-gashiwa", "hosowa-ni-imo-kashiwa": "imo-kashiwa", "maru-ni-mitsu-chigiri": "mitsu-chigiri", "maru-ni-nashi-no-kiriguchi": "nashi-no-kiriguchi", "maru-ni-tachibana": "tachibana", "maru-ni-suhama": "suhama", "maru-ni-sekichiku": "sekichiku", "maru-ni-ryugo": "ryugo", "itowa-ni-hitotsu-cha-no-mi": "hitotsu-cha-no-mi", "maru-ni-chochin": "chochin", "hosowa-ni-musubi-yotsume": "musubi-yotsume", "maru-ni-musubi-karigane": "musubi-karigane" };
 
 /** A place among the crests of one kind and one count where the parts would put it elsewhere: the rings by their weight, the stacked lozenges plain first. */
 const ORDER_HINT: Record<string, number> = { hosowa: 1, chuwa: 2, kokumochi: 3, "sangai-bishi": 1, "kasane-sangai-bishi": 2 };

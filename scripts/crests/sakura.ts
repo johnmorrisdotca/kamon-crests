@@ -1,4 +1,5 @@
-import { sakuraBuild, edoSakuraBuild, yaeSakuraBuild, hosokawaSakuraBuild, kasaneSakuraBuild, chuKageSakuraBuild, chuKageUraSakuraBuild, chiriSakuraBuild, chuKageKaraZakuraBuild, sakuraiSakuraBuild, mitsuWariYamazakuraBuild, hashikiSakuraBuild, yaeUraSakuraBuild } from "./drawn/sakura.ts";
+import { RING_GAP } from "../construct/builder.ts";
+import { SAKURA_REACH, sakuraBuild, edoSakuraBuild, yaeSakuraBuild, hosokawaSakuraBuild, kasaneSakuraBuild, chuKageSakuraBuild, chuKageUraSakuraBuild, chiriSakuraBuild, chuKageKaraZakuraBuild, sakuraiSakuraBuild, mitsuWariYamazakuraBuild, hashikiSakuraBuild, yaeUraSakuraBuild } from "./drawn/sakura.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
@@ -217,4 +218,26 @@ export const yaeUraSakura = defineCrest({
   measured: "The outer and inner ranks each contain five petals. The lower two rays of the calyx are shorter than the upper three, and the stalk joins the central fork before curving into the lower right petal.",
   source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "right page, second row, fourth column from the right: 八重うら櫻", ja: "右頁、二段目、右から四列目「八重うら櫻」" }, read: "2026-11-27", measured: true },
   build: yaeUraSakuraBuild,
+});
+
+export const maruNiSakura = defineCrest({
+  id: "maru-ni-sakura",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 37, where the book prints its cherries, has no plain cherry in a ring. The motif is the package's 桜 sakura, measured from its cell, frame 37, right page, first row, third column from the right (さくら), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の桜が並ぶ37コマに、輪に入った桜はありません。図柄は、紋帳の37コマ、右頁、一段目、右から三列目の「さくら」から測った、このパッケージの「桜」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。",
+  },
+  name: { en: "Cherry blossom in a circle", ja: "丸に桜" },
+  reading: "まるにさくら",
+  romaji: "maru ni sakura",
+  frame: "ring-medium",
+  motifs: sakura.motifs,
+  families: [],
+  aliases: ["cherry blossom ring", "丸に櫻"],
+  construction: { en: "The cherry blossom scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.", ja: "桜を縮めて、直径の約10分の1の太さの輪の中に、狭く均一なすき間を残して収めます。" },
+  source: sakura.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / SAKURA_REACH);
+    sakuraBuild(c);
+  },
 });

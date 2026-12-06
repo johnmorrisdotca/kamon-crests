@@ -7,6 +7,8 @@ import { LINE, bar, vein } from "./oak.ts";
 
 /** The front leaf's edge: the points it turns at, from the stalk round by the upper edge to the tip, and back by the lower edge; each arc goes through the point named after the corner. */
 const CORNERS: V[] = [[-57, -57], [-4, 53], [86, 41], [52, -14], [5, -40]];
+/** The front leaf's tip, the point of the crossed oak farthest from the centre. */
+export const CROSS_TIP: V = CORNERS[2];
 const THROUGH: V[] = [[-40, 4], [40, 51], [72, 14], [32, -28], [-27, -52]];
 /** The midrib's two ends, and the veins: five each side, from the midrib to where it ends. */
 const RIB: [V, V] = [[-46, -44], [78, 40]];

@@ -1,6 +1,6 @@
 # The catalogue
 
-945 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+971 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -47,12 +47,14 @@
 | 346 | `chu-kage-ebira-ume` | 中陰箙梅 | Quiver plum blossom in middle shadow | ume | arrangement | none | plum ×3 | 3481 |
 | 913 | `yokomi-ume` | 横見梅 | Side-view plum blossom | ume | arrangement | none | plum ×5 | 2268 |
 | 920 | `ken-umebachi` | 剣梅鉢 | Sword plum bowl | ume | combination | none | plum ×5, sword ×5 | 1835 |
+| 960 | `maru-ni-ken-umebachi` *variant* | 丸に剣梅鉢 | Sword plum bowl in a circle | ume | frame | ring-medium | plum ×5, sword ×5 | 2223 |
 | 117 | `kaga-umebachi` | 加賀梅鉢 | Kaga plum bowl | ume | house | none | plum ×5 | 1141 |
 | 8 | `omodaka` | 立ち沢瀉 | Standing water plantain | omodaka | base | none | sword-leaf ×1 | 3353 |
 | 211 | `itowa-ni-omodaka` | 糸輪に沢瀉 | Water plantain in a thin ring | omodaka | form | ring-thin | sword-leaf ×1 | 3589 |
 | 9 | `maru-ni-omodaka` | 丸に立ち沢瀉 | Standing water plantain in a circle | omodaka | form | ring-medium | sword-leaf ×1 | 3678 |
 | 926 | `muko-omodaka` | 向こう沢瀉 | Front-facing water plantain | omodaka | count | none | sword-leaf ×3 | 949 |
 | 937 | `daki-omodaka` | 抱き沢瀉 | Embracing arrowheads | omodaka | arrangement | none | sword-leaf ×2 | 2162 |
+| 964 | `maru-ni-daki-omodaka` *variant* | 丸に抱き沢瀉 | Embracing arrowheads in a circle | omodaka | frame | ring-medium | sword-leaf ×2 | 2729 |
 | 380 | `dakiawase-omodaka` | 抱き合わせ沢瀉 | Pair of embracing arrowheads | omodaka | arrangement | none | sword-leaf ×2 | 3131 |
 | 381 | `nagato-omodaka` | 長門沢瀉 | Nagato arrowhead | omodaka | arrangement | none | sword-leaf ×2 | 2913 |
 | 217 | `mitsu-omodaka` | 三つ沢瀉 | Three water plantains | omodaka | arrangement | none | sword-leaf ×3 | 4476 |
@@ -78,9 +80,12 @@
 | 399 | `tsuru-gashiwa` | 蔓柏 | Trailing oak leaves | kashiwa | form | none | oak ×3 | 8496 |
 | 208 | `maru-ni-ichimai-gashiwa` | 丸に一枚柏 | One oak leaf in a circle | kashiwa | count | ring-medium | oak ×1 | 1548 |
 | 12 | `maru-ni-mitsu-gashiwa` | 丸に三つ柏 | Three oak leaves in a circle | kashiwa | frame | ring-medium | oak ×3 | 11895 |
+| 949 | `kikko-ni-mitsu-gashiwa` *variant* | 亀甲に三つ柏 | Three oak leaves in a hexagon | kashiwa | frame | hexagon | oak ×3 | 11949 |
 | 401 | `hosowa-ni-imo-kashiwa` | 細輪にいも柏 | Three small-scaled oak leaves in a fine ring | kashiwa | frame | ring-thin | oak ×3 | 6314 |
 | 223 | `chigai-gashiwa` | 違い柏 | Crossed oak leaves | kashiwa | arrangement | none | oak ×2 | 2765 |
+| 968 | `maru-ni-chigai-gashiwa` *variant* | 丸に違い柏 | Crossed oak leaves in a circle | kashiwa | frame | ring-medium | oak ×2 | 2812 |
 | 207 | `daki-gashiwa` | 抱き柏 | Embracing oak leaves | kashiwa | arrangement | none | oak ×2 | 3223 |
+| 961 | `maru-ni-daki-gashiwa` *variant* | 丸に抱き柏 | Embracing oak leaves in a circle | kashiwa | frame | ring-medium | oak ×2 | 3389 |
 | 737 | `mitsuba-gashiwa` | 三つ葉柏 | Three notched oak leaves | kashiwa | arrangement | none | oak ×3 | 4421 |
 | 13 | `katabami` | 片喰 | Wood sorrel | katabami | base | none | wood-sorrel ×3 | 980 |
 | 358 | `mitsu-wari-katabami` | 三つ割り片喰 | Three split wood-sorrel leaves | katabami | form | none | wood-sorrel ×3 | 1887 |
@@ -125,15 +130,18 @@
 | 784 | `hashiki-giku` | 葉敷き菊 | Chrysanthemum on leaves | kiku | form | ring-thin | chrysanthemum ×1 | 13540 |
 | 751 | `kiku-eda-maru` | 菊枝丸 | Chrysanthemum branch round | kiku | form | ring-thin | chrysanthemum ×1 | 7678 |
 | 750 | `kiku-no-maru` | 菊の丸 | Chrysanthemum round | kiku | form | ring-thread | chrysanthemum ×1 | 7699 |
+| 947 | `maru-ni-mitsu-wari-giku` *variant* | 丸に三つ割り菊 | Three split chrysanthemums in a circle | kiku | form | ring-medium | chrysanthemum ×3 | 3434 |
 | 234 | `mitsu-wari-giku` | 三つ割り菊 | Three split chrysanthemums | kiku | form | ring-thin | chrysanthemum ×3 | 3178 |
 | 202 | `juroku-uragiku` | 十六裏菊 | Sixteen-petal chrysanthemum from behind | kiku | form | none | chrysanthemum ×16 | 3661 |
-| 201 | `kiku-bishi` | 菊菱 | Chrysanthemum lozenge | kiku | form | none | chrysanthemum ×16 | 2647 |
+| 201 | `kiku-bishi` | 菊菱 | Chrysanthemum lozenge | kiku | form | none | chrysanthemum ×16 | 2643 |
 | 235 | `kiku-guruma` | 菊車 | Chrysanthemum wheel | kiku | form | none | chrysanthemum ×16 | 3084 |
 | 212 | `kokonoe-giku` | 九重菊 | Layered chrysanthemum | kiku | form | none | chrysanthemum ×16 | 6874 |
 | 19 | `maru-ni-kiku` | 丸に菊 | Chrysanthemum in a circle | kiku | form | ring-medium | chrysanthemum ×16 | 2049 |
 | 200 | `ura-giku` | 裏菊 | Chrysanthemum seen from behind | kiku | form | none | chrysanthemum ×16 | 3071 |
 | 204 | `ura-kiku-bishi` | 裏菊菱 | Lozenge chrysanthemum from behind | kiku | form | none | chrysanthemum ×16 | 2807 |
 | 203 | `yae-uragiku` | 八重裏菊 | Double chrysanthemum from behind | kiku | form | none | chrysanthemum ×16 | 3336 |
+| 945 | `kage-mitsu-wari-giku` *variant* | 陰三つ割り菊 | Three split chrysanthemums in outline | kiku | tone | ring-thin | chrysanthemum ×3 | 6019 |
+| 946 | `kage-kiku-bishi` *variant* | 陰菊菱 | Chrysanthemum lozenge in outline | kiku | tone | none | chrysanthemum ×16 | 4905 |
 | 667 | `kaburo-yae-giku` | 禿八重菊 | Layered chrysanthemum with drooping petals | kiku | count | none | chrysanthemum ×1 | 4403 |
 | 747 | `kiku-no-eda` | 菊の枝 | Chrysanthemum branch | kiku | count | none | chrysanthemum ×1 | 10078 |
 | 782 | `kyo-giku` | 京菊 | Kyoto chrysanthemum | kiku | count | none | chrysanthemum ×1 | 10297 |
@@ -143,6 +151,9 @@
 | 214 | `mitsu-kiku-bishi` | 三つ菊菱 | Three chrysanthemum lozenges | kiku | count | none | chrysanthemum ×3 | 6728 |
 | 752 | `mitsuba-giku` | 三つ葉菊 | Three-leaf chrysanthemum | kiku | count | none | chrysanthemum ×3 | 17424 |
 | 694 | `ouchi-kiku-guruma` | 大内菊車 | Ōuchi chrysanthemum wheel | kiku | count | none | chrysanthemum ×3 | 7411 |
+| 943 | `maru-ni-juroku-yae-giku` *variant* | 丸に十六八重表菊 | Sixteen-petal chrysanthemum in a circle | kiku | frame | ring-medium | chrysanthemum ×16 | 3789 |
+| 948 | `itowa-ni-kiku-bishi` *variant* | 糸輪に菊菱 | Chrysanthemum lozenge in a thread ring | kiku | frame | ring-thread | chrysanthemum ×16 | 2755 |
+| 944 | `maru-ni-kiku-bishi` *variant* | 丸に菊菱 | Chrysanthemum lozenge in a circle | kiku | frame | ring-medium | chrysanthemum ×16 | 2744 |
 | 665 | `maru-ni-futatsu-wari-kiku` | 丸に二つ割り菊 | Two half chrysanthemums in a circle | kiku | arrangement | ring-medium | chrysanthemum ×2 | 2741 |
 | 743 | `kiku-zuru` | 菊鶴 | Chrysanthemum crane | kiku | combination | none | chrysanthemum ×1, crane ×1 | 4636 |
 | 233 | `kiku-ichi` | 菊一 | Chrysanthemum and bar | kiku | combination | none | chrysanthemum ×9, bar ×1 | 1773 |
@@ -152,11 +163,10 @@
 | 679 | `agemaki-kiri` | 総角桐 | Paulownia cord knot | kiri | form | none | paulownia ×3 | 2820 |
 | 677 | `chukage-kiri` | 中陰桐 | Mid-shadow paulownia | kiri | form | none | paulownia ×3 | 3443 |
 | 676 | `chukage-oni-kiri` | 中陰鬼桐 | Mid-shadow serrated paulownia | kiri | form | none | paulownia ×3 | 3471 |
-| 944 | `gosan-oni-kiri` *variant* | 五三鬼桐 | Serrated paulownia, five-three-five | kiri | form | none | paulownia ×3 | 4758 |
+| 957 | `gosan-oni-kiri` *variant* | 五三鬼桐 | Serrated paulownia, five-three-five | kiri | form | none | paulownia ×3 | 4758 |
 | 21 | `goshichi-no-kiri` | 五七桐 | Paulownia, seven-five-seven | kiri | form | none | paulownia ×3 | 7180 |
 | 678 | `goshichi-oni-kiri` | 五七鬼桐 | Serrated paulownia, five-seven-five | kiri | form | none | paulownia ×3 | 5465 |
 | 673 | `hana-kiri` | 花桐 | Star-flowered paulownia | kiri | form | none | paulownia ×3 | 5011 |
-| 946 | `kage-gosan-no-kiri` *variant* | 陰五三桐 | Outlined paulownia, five-three-five | kiri | form | none | paulownia ×3 | 9583 |
 | 554 | `kiri-cho` | 桐蝶 | Paulownia butterfly | kiri | form | none | paulownia ×3 | 2254 |
 | 553 | `korin-kiri` | 光琳桐 | Korin paulownia | kiri | form | none | paulownia ×3 | 3122 |
 | 698 | `maru-ni-chukage-kiri` | 丸に中陰桐 | Mid-shadow paulownia in a circle | kiri | form | ring-medium | paulownia ×3 | 4202 |
@@ -164,17 +174,17 @@
 | 938 | `taiko-kiri` | 太閤桐 | Taikō paulownia | kiri | form | none | paulownia ×3 | 4739 |
 | 570 | `uzumi-kiri` | 埋み桐 | Buried-flower paulownia | kiri | form | none | paulownia ×3 | 6451 |
 | 22 | `maru-ni-gosan-no-kiri` | 丸に五三桐 | Paulownia in a circle | kiri | frame | ring-medium | paulownia ×3 | 5942 |
-| 945 | `maru-ni-gosan-oni-kiri` *variant* | 丸に五三鬼桐 | Serrated paulownia, five-three-five, in a circle | kiri | frame | ring-medium | paulownia ×3 | 4844 |
-| 941 | `maru-ni-goshichi-no-kiri` *variant* | 丸に五七桐 | Five-seven-five paulownia in a circle | kiri | frame | ring-medium | paulownia ×3 | 7407 |
+| 958 | `maru-ni-gosan-oni-kiri` *variant* | 丸に五三鬼桐 | Serrated paulownia, five-three-five, in a circle | kiri | frame | ring-medium | paulownia ×3 | 4844 |
+| 955 | `maru-ni-goshichi-no-kiri` *variant* | 丸に五七桐 | Five-seven-five paulownia in a circle | kiri | frame | ring-medium | paulownia ×3 | 7407 |
 | 700 | `kiri-bishi` | 桐菱 | Paulownia lozenge | kiri | arrangement | none | paulownia ×1 | 6477 |
 | 674 | `mukai-kiri-bishi` | 向かい桐菱 | Facing paulownias in a lozenge | kiri | arrangement | none | paulownia ×2 | 4584 |
-| 942 | `kashira-awase-mitsu-kiri` *variant* | 頭合わせ三つ桐 | Three paulownias, heads together | kiri | arrangement | none | paulownia ×3 | 17213 |
+| 959 | `wari-giri` | 割り桐 | Split paulownia | kiri | arrangement | none | paulownia ×2 | 11868 |
 | 577 | `kiri-guruma` | 桐車 | Serrated paulownia wheel | kiri | arrangement | none | paulownia ×3 | 5312 |
 | 552 | `mamezo-kiri` | 豆蔵桐 | Balancing-doll paulownia | kiri | arrangement | ring-thin | paulownia ×3 | 2630 |
 | 578 | `mitsu-wari-kiri` | 三つ割り桐 | Three-part divided paulownia | kiri | arrangement | none | paulownia ×3 | 5947 |
 | 569 | `hana-kiri-guruma` | 花桐車 | Paulownia flower wheel | kiri | arrangement | none | paulownia ×6 | 7563 |
 | 675 | `kokumochi-gosan-no-kiri` | 石持ち五三桐 | Five-three-five paulownia on a black disc | kiri | combination | none | paulownia ×3, black-disc ×1 | 7348 |
-| 943 | `kokumochi-jinuki-goshichi-no-kiri` *variant* | 石持ち地抜き五七桐 | Five-seven-five paulownia cut out of a black disc | kiri | combination | none | paulownia ×3, black-disc ×1 | 7442 |
+| 956 | `kokumochi-jinuki-goshichi-no-kiri` *variant* | 石持ち地抜き五七桐 | Five-seven-five paulownia cut out of a black disc | kiri | combination | none | paulownia ×3, black-disc ×1 | 7442 |
 | 437 | `mitsuwari-kuchinashi` | 三つ割り梔子 | Three-part gardenia | kuchinashi | base | none | gardenia ×3 | 729 |
 | 934 | `kuchinashi-bishi` | 梔子菱 | Gardenia lozenge | kuchinashi | form | none | gardenia ×1 | 1497 |
 | 438 | `maru-ni-mitsu-kuchinashi` | 丸に三つ梔子 | Three gardenias in a circle | kuchinashi | arrangement | ring-medium | gardenia ×3 | 2664 |
@@ -199,6 +209,7 @@
 | 644 | `mitsu-wari-yamazakura` | 三つ割り山桜 | Three split mountain cherry blossoms | sakura | count | none | cherry ×3 | 3976 |
 | 772 | `tabane-zakura` | 束ね桜 | Tied cherry sprigs | sakura | count | none | cherry ×4 | 23275 |
 | 24 | `maru-ni-yamazakura` *variant* | 丸に山桜 | Mountain cherry in a circle | sakura | frame | ring-medium | cherry ×5 | 4429 |
+| 962 | `maru-ni-sakura` *variant* | 丸に桜 | Cherry blossom in a circle | sakura | frame | ring-medium | cherry ×1 | 2292 |
 | 460 | `chiri-sakura` | 散り桜 | Scattered cherry blossoms | sakura | arrangement | none | cherry ×3 | 4474 |
 | 283 | `hosokawa-sakura` | 細川桜 | Hosokawa cherry blossom | sakura | house | none | cherry ×1 | 3822 |
 | 122 | `kumai-zasa` *variant* | 九枚笹 | Nine bamboo-grass leaves | sasa | base | none | bamboo-grass ×9 | 1245 |
@@ -302,6 +313,7 @@
 | 640 | `shibata-fuji` | 柴田藤 | Shibata wisteria | fuji | form | none | wisteria ×2 | 6054 |
 | 28 | `maru-ni-sagari-fuji` | 丸に下がり藤 | Hanging wisteria in a circle | fuji | frame | ring-medium | wisteria ×2 | 6654 |
 | 242 | `agari-fuji` | 上がり藤 | Rising wisteria | fuji | arrangement | none | wisteria ×2 | 6390 |
+| 965 | `maru-ni-agari-fuji` *variant* | 丸に上がり藤 | Rising wisteria in a circle | fuji | frame | ring-medium | wisteria ×2 | 6429 |
 | 29 | `fuji-no-maru` *variant* | 藤の丸 | Wisteria wreath | fuji | arrangement | none | wisteria ×2 | 13550 |
 | 253 | `futatsu-fuji` | 二つ藤 | Two wisteria sprays | fuji | arrangement | none | wisteria ×2 | 7911 |
 | 775 | `musubi-fuji` | 結び藤 | Knotted wisteria | fuji | arrangement | none | wisteria ×2 | 13059 |
@@ -325,6 +337,7 @@
 | 596 | `tsunagi-matsuba` | 繋ぎ松葉 | Linked pine needles | matsu | count | none | pine ×3 | 1526 |
 | 660 | `yotsu-wari-matsu` | 四つ割り松 | Four divided pine sections | matsu | count | none | pine ×4 | 5974 |
 | 594 | `itsutsu-matsuba` | 五つ松葉 | Five pine needles | matsu | count | none | pine ×5 | 2376 |
+| 942 | `matsuba-guruma` | 松葉車 | Pine-needle wheel | matsu | count | none | pine ×6 | 3237 |
 | 598 | `kuro-matsu` | 黒松 | Black pine | matsu | arrangement | none | pine ×1 | 2315 |
 | 659 | `maru-ni-hitotsu-matsuba` | 丸に一つ松葉 | Single pine needle in a ring | matsu | arrangement | ring-medium | pine ×1 | 784 |
 | 593 | `matsuba-bishi` | 松葉菱 | Pine-needle lozenge | matsu | arrangement | none | pine ×2 | 1403 |
@@ -346,6 +359,7 @@
 | 162 | `mitsu-uri` | 三つ瓜 | Three melons | mokko | count | none | quince-lobes ×3 | 2492 |
 | 155 | `iori-mokko` | 庵木瓜 | Quince blossom in a hut | mokko | frame | iori | quince-lobes ×4, karahana ×1 | 3333 |
 | 154 | `maru-ni-mokko` | 丸に木瓜 | Quince blossom in a circle | mokko | frame | ring-medium | quince-lobes ×4, karahana ×1 | 3425 |
+| 969 | `maru-ni-ken-mokko` *variant* | 丸に剣木瓜 | Sword quince blossom in a circle | mokko | frame | ring-medium | quince-lobes ×4, sword ×4 | 4996 |
 | 835 | `mitsuwari-mokko` | 三つ割り木瓜 | Three split quince blossoms | mokko | arrangement | none | quince-lobes ×3, karahana ×3 | 6149 |
 | 393 | `tsuru-mokko` | 蔓木瓜 | Quince blossom with vines | mokko | arrangement | none | quince-lobes ×4, karahana ×1 | 5063 |
 | 620 | `uri-ni-chigai-takanoha` | 瓜に違い鷹の羽 | Crossed hawk feathers in a melon | mokko | combination | mokko | hawk-feather ×2 | 5812 |
@@ -359,6 +373,7 @@
 | 748 | `ran-no-maru` | 蘭の丸 | Orchid round | ran | form | ring-thin | orchid ×1 | 10203 |
 | 31 | `sasa-rindo` | 笹竜胆 | Bamboo grass and gentian | rindo | base | none | bamboo-grass ×5, gentian ×3 | 2353 |
 | 366 | `shippo-rindo` | 七宝竜胆 | Gentian in seven treasures | rindo | form | none | gentian ×5, seven-treasures ×4 | 2357 |
+| 963 | `maru-ni-sasa-rindo` *variant* | 丸に笹竜胆 | Bamboo grass and gentian in a circle | rindo | frame | ring-medium | bamboo-grass ×5, gentian ×3 | 2718 |
 | 353 | `rindo-bishi` | 竜胆菱 | Gentian lozenge | rindo | arrangement | none | gentian ×2 | 1811 |
 | 354 | `maru-ni-futatsu-rindo` | 丸に二つ竜胆 | Two gentians in a circle | rindo | frame | ring-medium | gentian ×2 | 1749 |
 | 368 | `itowa-ni-mitsu-wari-rindo` | 糸輪に三つ割り竜胆 | Three-part gentian in a thread ring | rindo | arrangement | ring-thread | gentian ×3 | 2649 |
@@ -409,7 +424,7 @@
 | 796 | `sanbon-narabi-takanoha` | 三本並び鷹の羽 | Three hawk feathers side by side | takanoha | arrangement | none | hawk-feather ×3 | 4115 |
 | 531 | `yatsu-takanoha` | 八つ鷹の羽 | Eight hawk feathers | takanoha | arrangement | none | hawk-feather ×8 | 7115 |
 | 37 | `chidori` *variant* | 千鳥 | Plover | chidori | base | none | plover ×1 | 1466 |
-| 38 | `agehacho` | 揚羽蝶 | Swallowtail butterfly | cho | base | none | butterfly ×1 | 6819 |
+| 38 | `agehacho` | 揚羽蝶 | Swallowtail butterfly | cho | base | none | butterfly ×1 | 8770 |
 | 762 | `bizen-cho` | 備前蝶 | Bizen butterfly | cho | form | none | butterfly ×1 | 7681 |
 | 755 | `fusen-cho` | 浮線蝶 | Floating-line butterfly | cho | form | none | butterfly ×1 | 9636 |
 | 325 | `kocho` | 小蝶 | Small butterfly | cho | form | none | butterfly ×1 | 3020 |
@@ -417,6 +432,7 @@
 | 39 | `maru-ni-agehacho` | 丸に揚羽蝶 | Swallowtail butterfly in a circle | cho | form | ring-medium | butterfly ×1 | 14234 |
 | 760 | `mokko-ni-agehacho` | 木瓜に揚羽蝶 | Swallowtail in a lobed frame | cho | form | mokko | butterfly ×1 | 9363 |
 | 324 | `musubicho` | 結び蝶 | Knotted butterfly | cho | form | none | butterfly ×1 | 3899 |
+| 954 | `ogura-cho` | 小倉蝶 | Ogura butterfly | cho | form | none | butterfly ×1 | 6819 |
 | 764 | `suo-cho` | 周防蝶 | Suō butterfly | cho | form | ring-thread | butterfly ×1 | 11697 |
 | 766 | `tsukihoshi-cho` | 月星蝶 | Moon-and-star butterfly | cho | form | none | butterfly ×1 | 10806 |
 | 720 | `cho-domoe` | 蝶巴 | Butterflies in a tomoe | cho | count | none | butterfly ×3 | 16419 |
@@ -458,7 +474,7 @@
 | 544 | `tsuki-hoshi` | 月星 | Crescent and star | tsuki | combination | none | crescent ×1, star ×1 | 381 |
 | 182 | `maru-ni-daki-nami` | 丸に抱き波 | Embracing waves in a circle | nami | base | ring-thin | wave ×2 | 5219 |
 | 773 | `nami-domoe` | 波巴 | Wave tomoe | nami | arrangement | none | wave ×3 | 5740 |
-| 47 | `mitsu-boshi` | 三つ星 | Three stars | hoshi | base | none | star ×3 | 471 |
+| 47 | `mitsu-boshi` | 三つ星 | Three stars | hoshi | base | none | star ×3 | 470 |
 | 48 | `maru-ni-mitsu-boshi` | 丸に三つ星 | Three stars in a circle | hoshi | frame | ring-medium | star ×3 | 603 |
 | 631 | `chuwa-ni-mitsu-boshi-ni-ichi-no-ji` | 中輪に三つ星に一の字 | Three stars and a brushed one in a medium ring | hoshi | arrangement | ring-medium | star ×3, bar ×1 | 714 |
 | 537 | `kasane-mitsu-boshi` | 重ね三つ星 | Three overlapping stars | hoshi | arrangement | none | star ×3 | 501 |
@@ -467,7 +483,7 @@
 | 513 | `inyo-nanatsu-boshi` | 陰陽七つ星 | Seven overlapping outlined stars | hoshi | arrangement | none | star ×7 | 1618 |
 | 837 | `musubi-kuyo` | 結び九曜 | Knotted kuyo circles | hoshi | arrangement | none | star ×7 | 1585 |
 | 827 | `hosokawa-kuyo` | 細川九曜 | Hosokawa nine luminaries | hoshi | arrangement | none | star ×9 | 1311 |
-| 49 | `ichimonji-mitsuboshi` | 一文字に三つ星 | One bar over three stars | hoshi | combination | none | star ×3, bar ×1 | 646 |
+| 49 | `ichimonji-mitsuboshi` | 一文字に三つ星 | One bar over three stars | hoshi | combination | none | star ×3, bar ×1 | 531 |
 | 900 | `itowa-ni-hoso-mitsu-boshi` | 糸輪に細三つ星 | Three slim stars with swords in a thread ring | hoshi | combination | ring-thread | star ×3, sword ×3 | 1118 |
 | 230 | `mitsu-boshi-ni-hitotsu-hikiryo` | 三つ星に一つ引両 | Three stars over one bar | hoshi | combination | none | star ×3, bar ×1 | 428 |
 | 902 | `nagato-mitsu-boshi-ichi-no-ji` | 長門三つ星一の字 | Nagato three stars and a brushed one | hoshi | combination | none | star ×3, bar ×1 | 531 |
@@ -525,6 +541,7 @@
 | 730 | `nusa-ogi` | 幣扇 | Folding fan with trailing tassels | ogi | form | none | fan ×1 | 3890 |
 | 770 | `ogi-cho` | 扇蝶 | Fan butterfly | ogi | form | none | fan ×1 | 7243 |
 | 248 | `mitsu-kumiawase-ogi` | 三つ組合せ扇 | Three folding fans joined together | ogi | count | none | fan ×3 | 606 |
+| 941 | `itsutsu-chukei-ogi` | 五つ中啓扇 | Five half-open fans | ogi | count | none | fan ×5 | 5266 |
 | 462 | `mutsu-ogi` | 六つ扇 | Six fans | ogi | count | none | fan ×6 | 3122 |
 | 249 | `ogi-guruma` | 扇車 | Folding-fan wheel | ogi | count | none | fan ×8 | 1320 |
 | 54 | `maru-ni-gohonbone-ogi` *variant* | 丸に五本骨扇 | Five-rib fan in a circle | ogi | frame | ring-medium | fan ×1 | 1175 |
@@ -561,6 +578,7 @@
 | 637 | `manjigama` | 卍鎌 | Manji sickle | kama | count | none | sickle ×4 | 1899 |
 | 332 | `mutsu-kama` | 六つ鎌 | Six sickles turning around a hub | kama | count | none | sickle ×6 | 2488 |
 | 331 | `chigai-kama` | 違い鎌 | Crossed sickles | kama | arrangement | none | sickle ×2 | 1096 |
+| 966 | `maru-ni-chigai-kama` *variant* | 丸に違い鎌 | Crossed sickles in a circle | kama | frame | ring-medium | sickle ×2 | 1321 |
 | 386 | `tatami-kamashiki` | 畳釜敷 | Folded pot stand | kamashiki | base | none | pot-stand ×1 | 2750 |
 | 623 | `mutsu-musubi-kamashiki` | 六つ結び釜敷 | Six-knotted pot stand | kamashiki | form | none | pot-stand ×1 | 5702 |
 | 624 | `yatsu-kamashiki` | 八つ釜敷 | Eight-loop pot stand | kamashiki | form | none | pot-stand ×1 | 4946 |
@@ -585,6 +603,7 @@
 | 309 | `kazaguruma` | 風車 | Pinwheel | kuruma | form | none | wheel ×1 | 1247 |
 | 308 | `mutsu-wari-genji-guruma` | 六つ割り源氏車 | Six-part Genji wheel | kuruma | form | none | wheel ×1 | 1493 |
 | 307 | `mitsu-wari-genji-guruma` | 三つ割り源氏車 | Three-part Genji wheel | kuruma | count | none | wheel ×3 | 3632 |
+| 970 | `maru-ni-genji-guruma` *variant* | 丸に源氏車 | Genji cart wheel in a circle | kuruma | frame | ring-medium | wheel ×1 | 2776 |
 | 628 | `hana-guruma` | 花車 | Overlapping flower-rimmed wheels | kuruma | arrangement | none | wheel ×2 | 4862 |
 | 627 | `kinoshita-guruma` | 木下車 | Kinoshita wheel | kuruma | combination | none | wheel ×1, tomoe ×3 | 1508 |
 | 205 | `mitsu-chigai-kuwagata` | 三つ違い鍬形 | Three crossed helmet horns | kuwagata | base | none | helmet-horn ×3 | 1565 |
@@ -660,6 +679,7 @@
 | 314 | `maru-ni-hana-fundo` | 丸に花分銅 | Flower scale weight in a circle | fundo | form | ring-medium | weight ×1 | 951 |
 | 645 | `chukage-fundo` | 中陰分銅 | Outlined scale weight | fundo | tone | none | weight ×1 | 513 |
 | 622 | `kokumochi-mitsu-fundo` | 石持ち三つ分銅 | Three scale weights on a black disc | fundo | arrangement | none | weight ×3 | 515 |
+| 953 | `ippon-hei` | 一本幣 | Single gohei wand | hei | base | none | hei ×1 | 2480 |
 | 439 | `futatsu-heishi` | 二つ瓶子 | Two sake flasks | heishi | base | none | sake-flask ×2 | 3742 |
 | 846 | `maru-ni-heishi` | 丸に瓶子 | Sake flask in a circle | heishi | arrangement | ring-medium | sake-flask ×1 | 1759 |
 | 847 | `mitsu-heishi` | 三つ瓶子 | Three sake flasks | heishi | arrangement | none | sake-flask ×3 | 4420 |
@@ -707,6 +727,7 @@
 | 524 | `maru-ni-mitsu-chigai-ya` | 丸に三つ違い矢 | Three crossed arrows in a circle | ya | arrangement | ring-medium | arrow ×3 | 3100 |
 | 712 | `sanbon-narabi-ya` | 三本並び矢 | Three arrows side by side | ya | arrangement | none | arrow ×3 | 2453 |
 | 215 | `yatsu-yaguruma` | 八つ矢車 | Eight-arrow wheel | ya | arrangement | none | arrow ×8 | 7033 |
+| 971 | `maru-ni-yatsu-yaguruma` *variant* | 丸に八つ矢車 | Eight-arrow wheel in a circle | ya | frame | ring-medium | arrow ×8 | 7073 |
 | 522 | `mitsu-ken-ya` | 三つ剣矢 | Three sword arrows | ya | combination | none | arrow ×3, sword ×3 | 3130 |
 | 491 | `yuiwata` | 結綿 | Knotted cotton | yuiwata | base | none | cotton-bundle ×1 | 1988 |
 | 564 | `yuiwata-bishi` | 結綿菱 | Knotted cotton lozenge | yuiwata | form | none | cotton-bundle ×1 | 2571 |
@@ -759,6 +780,7 @@
 | 377 | `sumitate-kokonotsu-ishidatami` | 隅立て九つ石畳 | Nine paving squares on point | ishidatami | arrangement | none | paving-square ×9 | 753 |
 | 71 | `ichimonji` *variant* | 一文字 | Single bar | ichimonji | base | none | bar ×1 | 385 |
 | 72 | `mitsu-uroko` | 三つ鱗 | Three scales | uroko | base | none | scale ×3 | 251 |
+| 972 | `ryo-mitsu-uroko` | りょう三つ鱗 | Ryō three scales | uroko | form | none | scale ×3 | 1468 |
 | 73 | `maru-ni-mitsu-uroko` | 丸に三つ鱗 | Three scales in a circle | uroko | frame | ring-medium | scale ×3 | 400 |
 | 538 | `chuwa-ni-futatsu-uroko` | 中輪に二つ鱗 | Two facing scales in a medium circle | uroko | arrangement | ring-medium | scale ×2 | 335 |
 | 539 | `hosowa-ni-itsutsu-uroko` | 細輪に五つ鱗 | Five pinwheel scales in a thin circle | uroko | arrangement | ring-thin | scale ×5 | 483 |
@@ -794,6 +816,7 @@
 | 639 | `sorikata-kikko-kuzushi` | 反り形亀甲崩し | Open curved tortoise shell | kikko | form | none | tortoise-shell ×1 | 2060 |
 | 184 | `bishamon-kikko` | 毘沙門亀甲 | Bishamon tortoise shell | kikko | arrangement | none | tortoise-shell ×3 | 2086 |
 | 526 | `mitsu-kikko-kuzushi` | 三つ亀甲崩し | Three open tortoise shells | kikko | arrangement | none | tortoise-shell ×3 | 319 |
+| 950 | `mitsumori-kikko` *variant* | 三つ盛り亀甲 | Three hexagons | kikko | arrangement | none | tortoise-shell ×3 | 852 |
 | 527 | `mitsuyori-kikko-mochi` | 三つ寄り亀甲持ち | Three gathered tortoise shells with round openings | kikko | arrangement | none | tortoise-shell ×3 | 529 |
 | 726 | `itowa-ni-kikko-kuzushi` | 糸輪に亀甲崩し | Stylised tortoise shell in a thread ring | kikko | combination | ring-thread | tortoise-shell ×2, flower-lozenge ×2 | 3211 |
 | 727 | `mitsuwari-kumiawase-kikko` | 三つ割り組合せ亀甲 | Three-way split joined tortoise shells | kikko | combination | none | tortoise-shell ×3, flower-lozenge ×3 | 3825 |
@@ -829,6 +852,7 @@
 | 914 | `chu-tomoe-bishi` | 中巴菱 | Tomoe lozenge in a ring | tomoe | combination | ring-thin | tomoe ×3, diamond ×1 | 904 |
 | 125 | `hanabishi` | 花菱 | Flower lozenge | hanabishi | base | none | flower-lozenge ×1 | 1678 |
 | 580 | `hanabishi-kuzushi` | 花菱崩し | Freely drawn flower lozenge | hanabishi | form | none | flower-lozenge ×1 | 896 |
+| 951 | `maru-ni-kikko-ni-hanabishi` *variant* | 丸に亀甲に花菱 | Flower lozenge in a hexagon in a circle | hanabishi | form | ring-medium | flower-lozenge ×1 | 2011 |
 | 581 | `musubi-hanabishi` | 結び花菱 | Knotted flower lozenge | hanabishi | form | none | flower-lozenge ×1 | 2556 |
 | 149 | `shiho-hanabishi` | 四方花菱 | Four-way flower lozenge | hanabishi | form | none | flower-lozenge ×1 | 1304 |
 | 721 | `shiho-tsuru-hanabishi` | 四方蔓花菱 | Four-way vine flower lozenge | hanabishi | form | none | flower-lozenge ×1 | 4531 |
@@ -843,9 +867,11 @@
 | 725 | `sumi-tate-wari-yotsu-hanabishi` | 隅立て割り四花菱 | Corner-up four split flower lozenges | hanabishi | count | none | flower-lozenge ×4 | 3529 |
 | 582 | `hanabishi-fusen-ryo` | 花菱浮線綾 | Flower lozenge with a floating figured border | hanabishi | count | none | flower-lozenge ×5 | 5827 |
 | 561 | `itowa-ni-hanabishi` | 糸輪に花菱 | Flower lozenge in a thread ring | hanabishi | frame | ring-thread | flower-lozenge ×1 | 1788 |
+| 967 | `maru-ni-hanabishi` *variant* | 丸に花菱 | Flower lozenge in a circle | hanabishi | frame | ring-medium | flower-lozenge ×1 | 1839 |
 | 133 | `kikko-ni-hanabishi` | 亀甲に花菱 | Flower lozenge in a hexagon | hanabishi | frame | hexagon | flower-lozenge ×1 | 1832 |
 | 576 | `maru-ni-oni-hanabishi` | 丸に鬼花菱 | Rough flower lozenge in a circle | hanabishi | arrangement | ring-medium | flower-lozenge ×1 | 1584 |
 | 811 | `wari-hanabishi` | 割り花菱 | Split flower lozenge | hanabishi | arrangement | none | flower-lozenge ×2 | 1556 |
+| 952 | `itowa-ni-mitsumori-kikko-ni-hanabishi` *variant* | 糸輪に三つ盛り亀甲に花菱 | Flower lozenge in three hexagons in a thread ring | hanabishi | arrangement | ring-thread | flower-lozenge ×3 | 5577 |
 | 134 | `maru-ni-mitsumori-kikko-ni-hanabishi` *variant* | 丸に三つ盛り亀甲に花菱 | Flower lozenge in three hexagons in a circle | hanabishi | arrangement | ring-medium | flower-lozenge ×3 | 5334 |
 | 132 | `mitsumori-kikko-ni-hanabishi` | 三つ盛り亀甲に花菱 | Flower lozenge in three hexagons | hanabishi | arrangement | hexagon | flower-lozenge ×3 | 5148 |
 | 226 | `yotsu-hanabishi` | 四つ花菱 | Four flower lozenges | hanabishi | arrangement | none | flower-lozenge ×4 | 6069 |

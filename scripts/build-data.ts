@@ -175,7 +175,7 @@ export { svg };
   lines.push(`| ${numbers[def.id]} | \`${def.id}\`${def.variantSource === undefined ? "" : " *variant*"} | ${def.name.ja} | ${def.name.en} | ${place.family} | ${place.variantKind} | ${def.frame} | ${def.motifs.map((use) => `${use.motif} ×${use.count}`).join(", ")} | ${bytesOf(svg)} |`);
 }
 
-writeBookStates(built.map(({ def }) => ({ id: def.id, no: numbers[def.id], source: def.source })));
+writeBookStates(built.map(({ def }) => ({ id: def.id, no: numbers[def.id], source: def.source, origin: def.variantSource === undefined ? "book" : "variant" })));
 writeCountDocuments(records, MOTIFS);
 
 const ids = built.map(({ def }) => def.id);

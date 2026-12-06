@@ -2,7 +2,7 @@ import type { Builder } from "../../construct/builder.ts";
 import { drawSwallowtail } from "./swallowtail-book.ts";
 import type { SwallowtailCell } from "./swallowtail-book.ts";
 
-// Measurement grid of 34 R2 C2 上羽てふ: the unit is 1.63 pixels of the frame, x to the right and y down from the middle of the
+// Measurement grid of 34 R2 C2 おぐらてふ: the unit is 1.63 pixels of the frame, x to the right and y down from the middle of the
 // butterfly, whose farthest ink, the outside of the curled feeler, stands 99 from it. A mark is a point of an outline and the bow of
 // the arc on to the next point.
 
@@ -72,6 +72,6 @@ const plain: SwallowtailCell = {
   legs, legCuts: [], head, headCuts, headEye,
 };
 
-export function agehaBookBuild(c: Builder): void {
+export function oguraChoBookBuild(c: Builder): void {
   drawSwallowtail(c, plain);
 }

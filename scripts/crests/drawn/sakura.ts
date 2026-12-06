@@ -37,6 +37,10 @@ const frontPetal = (outline: Region, gap: number, centre: number): Region[] => {
 
 const arrow = polygon([[-1.1, 12], [1.1, 12], [1.1, 38], [5.2, 44], [0, 51], [-5.2, 44], [-1.1, 38]]);
 
+/** How far the petals reach from the centre: the far side of a cap's circle, at the build's scale. */
+const CAP = circleThrough([-43, 69], [0, 83], 27, [-20, 56]);
+export const SAKURA_REACH = 0.98 * (Math.hypot(...CAP.c) + CAP.r);
+
 export const sakuraBuild = (c: Builder): void => {
   c.precision(3);
   const k = 0.98;

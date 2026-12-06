@@ -1,3 +1,5 @@
+import { RING_GAP } from "../construct/builder.ts";
+import { R } from "../construct/geo.ts";
 import { agariFujiBuild, naitoFujiBuild, hanaFujiBuild, futatsuFujiBuild, okuboFujiBuild, shibataFujiBuild, yatsuFujiBuild, musubiFujiBuild } from "./drawn/fuji.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
@@ -137,4 +139,26 @@ export const musubiFuji = defineCrest({
   measured: "The printed racemes and the two central knots were measured from the 1892 cell. The racemes are exact half turns, and paper separates the raised strands where the stalks cross.",
   source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "right page, fourth row, fourth column from the right: むすびふぢ", ja: "右頁、四段目、右から四列目「むすびふぢ」" }, read: "2026-11-27", measured: true },
   build: musubiFujiBuild,
+});
+
+export const maruNiAgariFuji = defineCrest({
+  id: "maru-ni-agari-fuji",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 32, where the book prints its wisteria, has no wisteria in a ring. The motif is the package's 上がり藤 agari-fuji, measured from its cell, frame 32, right page, third row, third column from the right (上り藤), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). It is scaled as the package's 丸に下がり藤 maru-ni-sagari-fuji is, so the two read as a pair; it reaches about 0.75 of the radius rather than rule 6's 0.79.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の藤が並ぶ32コマに、輪に入った藤はありません。図柄は、紋帳の32コマ、右頁、三段目、右から三列目の「上り藤」から測った、このパッケージの「上がり藤」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。このパッケージの「丸に下がり藤」と同じ割合で縮め、二つが対になって見えるようにしています。そのため、図柄はルール6の半径の0.79倍ではなく、約0.75倍まで届きます。",
+  },
+  name: { en: "Rising wisteria in a circle", ja: "丸に上がり藤" },
+  reading: "まるにあがりふじ",
+  romaji: "maru ni agari fuji",
+  frame: "ring-medium",
+  motifs: agariFuji.motifs,
+  families: [],
+  aliases: ["rising wisteria ring", "丸に上り藤"],
+  construction: { en: "The rising wisteria scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "上がり藤を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: agariFuji.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / R);
+    agariFujiBuild(c);
+  },
 });

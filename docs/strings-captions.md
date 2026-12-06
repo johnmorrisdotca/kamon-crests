@@ -1,6 +1,6 @@
 # Caption and part-name strings
 
-The step captions, the part names and the control words in Chinese (Simplified and Traditional), German, French, Spanish and Korean, each beside its English, for review. The English wording is unchanged. A crest's own name stays English or Japanese.
+The step captions, the part names and the control words in Chinese (Simplified and Traditional), German, French, Spanish and Korean, each beside its English, for review. The English column is the package's own English, which since 1.4.0 says "Guide lines" for the underdrawing ("Finished: erase the guide lines" at the end); the other languages keep their own word for the underdrawing. A crest's own name stays English or Japanese.
 
 A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{name}` stand where a number or a part name is filled in. The part names are what `termName` returns, including `frame`, the word for a crest's frame.
 
@@ -9,7 +9,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | Kind | Key | English | Chinese (Simplified) |
 | --- | --- | --- | --- |
 | caption | `place` | Place {n} of {total}, clockwise:  | 第{n}处，共{total}处，顺时针： |
-| caption | `under` | Underdrawing:  | 底稿： |
+| caption | `under` | Guide lines:  | 底稿： |
 | caption | `centreOne` | mark the centre for width {width} | 标出宽度{width}的圆心 |
 | caption | `centreMany` | mark the centres for width {width} | 标出宽度{width}的各圆心 |
 | caption | `mark` | keep the compass at width {width} and step it round the circle from the top, clockwise, to mark the six corners | 圆规保持宽度{width}不变，从最上端起顺时针沿圆周依次截取，标出六个角点 |
@@ -20,7 +20,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | caption | `strike` | set the compass to width {width}, put its point on {width}, strike the circle | 把圆规调到宽度{width}，针尖放在标有{width}的圆心上，画圆 |
 | caption | `trace` | Trace only what is needed: the {name} | 只描需要的部分：{name} |
 | caption | `thicken` | Thicken the outline | 把轮廓加粗 |
-| caption | `fade` | Finished: rub out the underdrawing | 完成：擦去底稿 |
+| caption | `fade` | Finished: erase the guide lines | 完成：擦去底稿 |
 | caption | `mirror` | Build its mirror on the other side: the same circles and lines, then the ink | 在另一侧画出它的镜像：同样的圆和直线，然后上墨 |
 | caption | `turn` | Build it at each other place, clockwise: the same circles and lines, then the ink | 按顺时针方向，在其余每个位置各画一次：同样的圆和直线，然后上墨 |
 | caption | `fill` | Fill the {name} | 填色：{name} |
@@ -212,7 +212,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | Kind | Key | English | Chinese (Traditional) |
 | --- | --- | --- | --- |
 | caption | `place` | Place {n} of {total}, clockwise:  | 第{n}處，共{total}處，順時針： |
-| caption | `under` | Underdrawing:  | 底稿： |
+| caption | `under` | Guide lines:  | 底稿： |
 | caption | `centreOne` | mark the centre for width {width} | 標出寬度{width}的圓心 |
 | caption | `centreMany` | mark the centres for width {width} | 標出寬度{width}的各圓心 |
 | caption | `mark` | keep the compass at width {width} and step it round the circle from the top, clockwise, to mark the six corners | 圓規保持寬度{width}不變，從最上端起順時針沿圓周依次截取，標出六個角點 |
@@ -223,7 +223,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | caption | `strike` | set the compass to width {width}, put its point on {width}, strike the circle | 把圓規調到寬度{width}，針尖放在標有{width}的圓心上，畫圓 |
 | caption | `trace` | Trace only what is needed: the {name} | 只描需要的部分：{name} |
 | caption | `thicken` | Thicken the outline | 把輪廓加粗 |
-| caption | `fade` | Finished: rub out the underdrawing | 完成：擦去底稿 |
+| caption | `fade` | Finished: erase the guide lines | 完成：擦去底稿 |
 | caption | `mirror` | Build its mirror on the other side: the same circles and lines, then the ink | 在另一側畫出它的鏡像：同樣的圓和直線，然後上墨 |
 | caption | `turn` | Build it at each other place, clockwise: the same circles and lines, then the ink | 依順時針方向，在其餘每個位置各畫一次：同樣的圓和直線，然後上墨 |
 | caption | `fill` | Fill the {name} | 填色：{name} |
@@ -415,7 +415,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | Kind | Key | English | German |
 | --- | --- | --- | --- |
 | caption | `place` | Place {n} of {total}, clockwise:  | Stelle {n} von {total}, im Uhrzeigersinn:  |
-| caption | `under` | Underdrawing:  | Vorzeichnung:  |
+| caption | `under` | Guide lines:  | Vorzeichnung:  |
 | caption | `centreOne` | mark the centre for width {width} | die Mitte für Breite {width} markieren |
 | caption | `centreMany` | mark the centres for width {width} | die Mitten für Breite {width} markieren |
 | caption | `mark` | keep the compass at width {width} and step it round the circle from the top, clockwise, to mark the six corners | den Zirkel auf Breite {width} lassen und ihn von oben im Uhrzeigersinn auf dem Kreis abtragen, um die sechs Ecken zu markieren |
@@ -426,7 +426,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | caption | `strike` | set the compass to width {width}, put its point on {width}, strike the circle | den Zirkel auf Breite {width} stellen, die Spitze auf {width} setzen, den Kreis schlagen |
 | caption | `trace` | Trace only what is needed: the {name} | Nur das Nötige nachziehen: {name} |
 | caption | `thicken` | Thicken the outline | Die Kontur verdicken |
-| caption | `fade` | Finished: rub out the underdrawing | Fertig: die Vorzeichnung ausradieren |
+| caption | `fade` | Finished: erase the guide lines | Fertig: die Vorzeichnung ausradieren |
 | caption | `mirror` | Build its mirror on the other side: the same circles and lines, then the ink | Auf der anderen Seite das Spiegelbild konstruieren: dieselben Kreise und Geraden, dann mit Tusche nachziehen |
 | caption | `turn` | Build it at each other place, clockwise: the same circles and lines, then the ink | Es an jeder weiteren Stelle im Uhrzeigersinn konstruieren: dieselben Kreise und Geraden, dann mit Tusche nachziehen |
 | caption | `fill` | Fill the {name} | Ausmalen: {name} |
@@ -618,7 +618,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | Kind | Key | English | French |
 | --- | --- | --- | --- |
 | caption | `place` | Place {n} of {total}, clockwise:  | Position {n} sur {total}, dans le sens horaire :  |
-| caption | `under` | Underdrawing:  | Tracé de construction :  |
+| caption | `under` | Guide lines:  | Tracé de construction :  |
 | caption | `centreOne` | mark the centre for width {width} | marquer le centre pour la largeur {width} |
 | caption | `centreMany` | mark the centres for width {width} | marquer les centres pour la largeur {width} |
 | caption | `mark` | keep the compass at width {width} and step it round the circle from the top, clockwise, to mark the six corners | garder le compas à la largeur {width} et le reporter sur le cercle, à partir du haut, dans le sens horaire, pour marquer les six sommets |
@@ -629,7 +629,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | caption | `strike` | set the compass to width {width}, put its point on {width}, strike the circle | régler le compas à la largeur {width}, poser la pointe sur {width}, tracer le cercle |
 | caption | `trace` | Trace only what is needed: the {name} | Repasser à l'encre seulement ce qui est nécessaire : {name} |
 | caption | `thicken` | Thicken the outline | Épaissir le contour |
-| caption | `fade` | Finished: rub out the underdrawing | Terminé : effacer le tracé de construction |
+| caption | `fade` | Finished: erase the guide lines | Terminé : effacer le tracé de construction |
 | caption | `mirror` | Build its mirror on the other side: the same circles and lines, then the ink | Construire son symétrique de l'autre côté : mêmes cercles et mêmes droites, puis l'encrage |
 | caption | `turn` | Build it at each other place, clockwise: the same circles and lines, then the ink | Le construire à chacune des autres positions, dans le sens horaire : mêmes cercles et mêmes droites, puis l'encrage |
 | caption | `fill` | Fill the {name} | Remplir : {name} |
@@ -821,7 +821,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | Kind | Key | English | Spanish |
 | --- | --- | --- | --- |
 | caption | `place` | Place {n} of {total}, clockwise:  | Posición {n} de {total}, en sentido horario:  |
-| caption | `under` | Underdrawing:  | Dibujo preparatorio:  |
+| caption | `under` | Guide lines:  | Dibujo preparatorio:  |
 | caption | `centreOne` | mark the centre for width {width} | marcar el centro para la anchura {width} |
 | caption | `centreMany` | mark the centres for width {width} | marcar los centros para la anchura {width} |
 | caption | `mark` | keep the compass at width {width} and step it round the circle from the top, clockwise, to mark the six corners | dejar el compás en la anchura {width} y llevarlo por el círculo desde arriba, en sentido horario, para marcar las seis esquinas |
@@ -832,7 +832,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | caption | `strike` | set the compass to width {width}, put its point on {width}, strike the circle | poner el compás en la anchura {width}, apoyar su punta en {width}, trazar el círculo |
 | caption | `trace` | Trace only what is needed: the {name} | Repasar solo lo necesario: {name} |
 | caption | `thicken` | Thicken the outline | Engrosar el contorno |
-| caption | `fade` | Finished: rub out the underdrawing | Terminado: borrar el dibujo preparatorio |
+| caption | `fade` | Finished: erase the guide lines | Terminado: borrar el dibujo preparatorio |
 | caption | `mirror` | Build its mirror on the other side: the same circles and lines, then the ink | Construir su simétrico en el otro lado: los mismos círculos y rectas, y luego pasarlo a tinta |
 | caption | `turn` | Build it at each other place, clockwise: the same circles and lines, then the ink | Construirlo en cada uno de los demás lugares, en sentido horario: los mismos círculos y rectas, y luego pasarlo a tinta |
 | caption | `fill` | Fill the {name} | Rellenar: {name} |
@@ -1024,7 +1024,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | Kind | Key | English | Korean |
 | --- | --- | --- | --- |
 | caption | `place` | Place {n} of {total}, clockwise:  | {total}곳 중 {n}번째, 시계 방향:  |
-| caption | `under` | Underdrawing:  | 밑그림:  |
+| caption | `under` | Guide lines:  | 밑그림:  |
 | caption | `centreOne` | mark the centre for width {width} | 너비 {width}인 원의 중심을 표시한다 |
 | caption | `centreMany` | mark the centres for width {width} | 너비 {width}인 원들의 중심을 표시한다 |
 | caption | `mark` | keep the compass at width {width} and step it round the circle from the top, clockwise, to mark the six corners | 컴퍼스 너비는 {width} 그대로 두고, 원 둘레를 맨 위에서부터 시계 방향으로 차례로 옮기며 여섯 꼭짓점을 표시한다 |
@@ -1035,7 +1035,7 @@ A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{na
 | caption | `strike` | set the compass to width {width}, put its point on {width}, strike the circle | 컴퍼스를 너비 {width}에 맞추고, 침을 {width}의 표시에 놓아 원을 그린다 |
 | caption | `trace` | Trace only what is needed: the {name} | 필요한 부분만 따라 그린다: {name} |
 | caption | `thicken` | Thicken the outline | 윤곽을 굵게 그린다 |
-| caption | `fade` | Finished: rub out the underdrawing | 완성: 밑그림을 지운다 |
+| caption | `fade` | Finished: erase the guide lines | 완성: 밑그림을 지운다 |
 | caption | `mirror` | Build its mirror on the other side: the same circles and lines, then the ink | 반대쪽에 거울상을 만든다: 같은 원과 직선을 그린 다음 잉크로 그린다 |
 | caption | `turn` | Build it at each other place, clockwise: the same circles and lines, then the ink | 나머지 자리마다 시계 방향으로 만든다: 같은 원과 직선을 그린 다음 잉크로 그린다 |
 | caption | `fill` | Fill the {name} | 색을 칠한다: {name} |

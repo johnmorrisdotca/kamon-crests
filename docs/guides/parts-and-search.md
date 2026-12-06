@@ -37,7 +37,7 @@ findCrests({ text: "Tokugawa" });                 // a name, a house, a reading 
 findCrests({ family: "Tokugawa" });               // the houses that bore it, and nothing else
 ```
 
-The ids are in `/parts`: `FRAME_IDS`, `MOTIF_IDS` and `ARRANGEMENT_IDS` list them, and `term(id)` looks one up. `motifKind` is `plant`, `animal`, `object`, `shape` or `sky`. Every field that is given must match; a field with several values matches any of them. Text is folded: case, accents and macrons, katakana as hiragana, spaces and hyphens, so `kikko` finds `Kikkō` and `ともえ` finds `トモエ`. `facets()` counts how many crests have each part, and counts again for a narrowed search, `facets(findCrests({ ring: true }))`: the numbers on a page's chips. `partsOf(record)` lists one crest's parts in reading order.
+The ids are in `/parts`: `FRAME_IDS`, `MOTIF_IDS` and `ARRANGEMENT_IDS` list them, and `term(id)` looks one up. `motifKind` is `plant`, `animal`, `object`, `shape` or `sky`. Every field that is given must match; a field with several values matches any of them. `motif`, `motifKind`, `count`, `arrangement` and `turn` must match the same motif of a crest, so `{ motif: "crescent", count: 3 }` finds three crescents, not a crescent with three stars. Text is folded: case, accents and macrons, katakana as hiragana, the long-vowel mark `ー` as the vowel it lengthens, spaces and hyphens, so `kikko` finds `Kikkō`, `ともえ` finds `トモエ` and `キキョー` finds `桔梗`. `facets()` counts how many crests have each part, and counts again for a narrowed search, `facets(findCrests({ ring: true }))`: the numbers on a page's chips. `partsOf(record)` lists one crest's parts in reading order.
 
 ## Families and the books' order
 

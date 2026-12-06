@@ -33,7 +33,8 @@ export type CountRange = number | { min?: number; max?: number };
 
 /**
  * What `findCrests()` asks. Every field that is given must match (and); a field that takes several values matches
- * any of them (or). Left out, a field asks nothing.
+ * any of them (or). The motif's own fields (`motif`, `motifKind`, `count`, `arrangement`, `turn`) must match the same motif of the
+ * crest: `{ motif: "crescent", count: 3 }` is three crescents, not a crescent and three of something else. Left out, a field asks nothing.
  *
  * @example
  * ```ts
@@ -83,9 +84,9 @@ export interface CrestQuery extends Partial<Record<CrestCount, CountRange>> {
 const COUNTS: CrestCount[] = ["score", "meter", "grade", "circles", "lines", "arcs", "steps", "widths", "fills"];
 
 /**
- * Folds case, accents and macrons, katakana to hiragana, long vowels written out ("ou", "oo", "uu") to one vowel, and drops
- * spaces and punctuation (hyphens, apostrophes), so that "Kikkō" finds "kikko", "ともえ" finds "トモエ" and "Marunigosan-kiri"
- * finds "maru ni gosan no kiri" written without its "no".
+ * Folds case, accents and macrons, katakana to hiragana, long vowels written out in romaji ("ou", "oo", "uu")
+ * to one vowel, the long-vowel mark "ー" to the kana vowel it stands for ("キキョー" as "ききょう") and a long "o" written "おお" as "おう", and drops spaces and punctuation (hyphens, apostrophes), so that "Kikkō" finds "kikko", "ともえ" finds "トモエ",
+ * "キキョー" finds "桔梗" and "Marunigosan-kiri" finds "maru ni gosan no kiri" written without its "no".
  */
 const fold = (text: string): string =>
   text
@@ -95,7 +96,11 @@ const fold = (text: string): string =>
     .toLowerCase()
     .replace(/[\s'’‘"().,·・\-_‐–—]+/g, "")
     .replace(/ou|oo/g, "o")
-    .replace(/uu/g, "u");
+    .replace(/uu/g, "u")
+    .replace(/([おこそとのほもよょろをうくすつぬふむゆゅる][\u3099\u309a]?)ー/g, "$1う")
+    .replace(/([おこそとのほもよょろを][\u3099\u309a]?)お/g, "$1う")
+    .replace(/([あかさたなはまやゃらわ][\u3099\u309a]?)ー/g, "$1あ")
+    .replace(/([いきしちにひみりえけせてねへめれ][\u3099\u309a]?)ー/g, "$1い");
 
 /** A romanised name with its particle "no" left out, as names are often written in English: "gosan no kiri" as "gosan kiri". */
 const withoutNo = (text: string): string => text.replace(/[\s-]+no[\s-]+/gi, " ");
@@ -190,11 +195,18 @@ export const findCrests = (query: CrestQuery = {}): CrestRecord[] => {
     if (frames !== undefined && !frames.includes(record.frame)) return false;
     if (query.ring === true && !record.frame.startsWith("ring-")) return false;
     if (query.ring === false && record.frame.startsWith("ring-")) return false;
-    if (motifs !== undefined && !record.motifs.some((use) => motifs.includes(use.motif))) return false;
-    if (kinds !== undefined && !record.motifs.some((use) => kinds.includes(motifTerm(use.motif)?.kind as never))) return false;
-    if (query.count !== undefined && !record.motifs.some((use) => use.count === query.count)) return false;
-    if (arrangements !== undefined && !record.motifs.some((use) => arrangements.includes(use.arrangement))) return false;
-    if (query.turn !== undefined && !record.motifs.some((use) => use.turn === query.turn)) return false;
+    if (
+      (motifs !== undefined || kinds !== undefined || query.count !== undefined || arrangements !== undefined || query.turn !== undefined) &&
+      !record.motifs.some(
+        (use) =>
+          (motifs === undefined || motifs.includes(use.motif)) &&
+          (kinds === undefined || kinds.includes(motifTerm(use.motif)?.kind as never)) &&
+          (query.count === undefined || use.count === query.count) &&
+          (arrangements === undefined || arrangements.includes(use.arrangement)) &&
+          (query.turn === undefined || use.turn === query.turn),
+      )
+    )
+      return false;
     if (kin !== undefined && !kin.includes(record.family)) return false;
     if (family !== undefined && !record.families.some((one) => fold(`${one.en} ${one.ja} ${one.reading ?? ""}`).includes(family))) return false;
     if (query.origin !== undefined && record.origin !== query.origin) return false;

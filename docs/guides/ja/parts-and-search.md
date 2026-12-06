@@ -37,7 +37,7 @@ findCrests({ text: "Tokugawa" });                 // 名前・家・読み・部
 findCrests({ family: "Tokugawa" });               // その家が用いた家紋だけ
 ```
 
-IDは `/parts` にあります。`FRAME_IDS`、`MOTIF_IDS`、`ARRANGEMENT_IDS` が一覧を、`term(id)` が一つの部品を返します。`motifKind` は `plant`、`animal`、`object`、`shape`、`sky` のどれかです。指定した項目はすべて一致する必要があり、複数の値を持つ項目はそのどれかに一致します。文字は正規化されます。大文字小文字、アクセントと長音記号、カタカナとひらがな、空白とハイフンを区別しないので、`kikko` は `Kikkō` を、`ともえ` は `トモエ` を見つけます。`facets()` は各部品を持つ家紋の数を数え、絞り込みの後（`facets(findCrests({ ring: true }))`）にも数え直します。ページの選択肢に付ける数字です。`partsOf(record)` は、一つの家紋の部品を読む順に並べます。
+IDは `/parts` にあります。`FRAME_IDS`、`MOTIF_IDS`、`ARRANGEMENT_IDS` が一覧を、`term(id)` が一つの部品を返します。`motifKind` は `plant`、`animal`、`object`、`shape`、`sky` のどれかです。指定した項目はすべて一致する必要があり、複数の値を持つ項目はそのどれかに一致します。`motif`、`motifKind`、`count`、`arrangement`、`turn` は、一つの家紋の中の同じ一つの図柄について、すべて一致する必要があります。たとえば `{ motif: "crescent", count: 3 }` は、三日月が三つの家紋を見つけ、三日月が一つで星が三つの家紋は見つけません。文字は正規化されます。大文字小文字、アクセントとマクロン（ō の上の線）、カタカナとひらがな、長音の「ー」と母音の仮名（キー と きい）、空白とハイフンを区別しないので、`kikko` は `Kikkō` を、`ともえ` は `トモエ` を、`キキョー` は `桔梗` を見つけます。`facets()` は各部品を持つ家紋の数を数え、絞り込みの後（`facets(findCrests({ ring: true }))`）にも数え直します。ページの選択肢に付ける数字です。`partsOf(record)` は、一つの家紋の部品を読む順に並べます。
 
 ## 家紋帳の順と「種類」
 

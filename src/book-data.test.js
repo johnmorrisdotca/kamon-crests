@@ -63,10 +63,10 @@ describe("1892 book data", () => {
     const index = readBookFile("book-1892.json");
     const holds = readBookFile("book-1892-holds.json");
     const stored = readBookFile("book-1892-states.json");
-    const catalogue = ALL.map(({ id, source }) => ({ id, no: NUMBERS[id], source }));
+    const catalogue = ALL.map(({ id, source, variantSource }) => ({ id, no: NUMBERS[id], source, origin: variantSource === undefined ? "book" : "variant" }));
     const { cells, counts, links } = bookData(index, RECORDS, [], stored);
     const indexed = new Set(index.map(bookCellKey));
-    const cited = new Set(catalogue.flatMap((record) => {
+    const cited = new Set(catalogue.filter((record) => record.origin === "book").flatMap((record) => {
       const location = bookSourceCell(record.source);
       return location !== null && indexed.has(bookCellKey(location)) ? [bookCellKey(location)] : [];
     }));

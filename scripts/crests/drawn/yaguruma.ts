@@ -5,7 +5,7 @@
 // an eighth of a turn at a time, built where it stands.
 import type { Builder } from "../../construct/builder.ts";
 import { C0, R } from "../../construct/geo.ts";
-import { arcA, carveWhere, disc, rotated, seg, toPath, DEG } from "../../construct/compass.ts";
+import { arcA, carveWhere, disc, lineLine, rotated, seg, toPath, DEG } from "../../construct/compass.ts";
 import type { Piece, Placing, Region, V } from "../../construct/compass.ts";
 
 /** The book's arrows reach past the layout circle at their vanes' outer corners: the wheel is drawn at 0.96 of the measured size. */
@@ -45,9 +45,22 @@ const turnBack = (p: V, deg: number): V => {
   return [p[0] * Math.cos(a) - p[1] * Math.sin(a), p[0] * Math.sin(a) + p[1] * Math.cos(a)];
 };
 
+/** A point inside the left vane, to tell its lines' inner sides. */
+const VANE_INNER: V = [-20, 50];
+/** A line moved toward the vane's inside by `by`. */
+const setIn = ([a, b]: [V, V], by: number): [V, V] => {
+  const l = Math.hypot(b[0] - a[0], b[1] - a[1]);
+  const n: V = [-(b[1] - a[1]) / l, (b[0] - a[0]) / l];
+  const s = side(a, b, VANE_INNER, [a[0] + n[0], a[1] + n[1]]) * by;
+
+  return [[a[0] + n[0] * s, a[1] + n[1] * s], [b[0] + n[0] * s, b[1] + n[1] * s]];
+};
+/** How far the wheel reaches: a vane's outer corner, where its outer edge meets its top end, each set in by half a white line. */
+export const YAGURUMA_REACH = PLACING.k * Math.hypot(...lineLine(...setIn(across(TOP), GAP / 2), ...setIn(OUTER, GAP / 2)));
+
 /** Whether a point is in the left vane (with `more`, grown by that much all round), counting the stripes as white when `striped`. */
 const inLeftVane = (p: V, more = 0, striped = true): boolean => {
-  const inner: V = [-20, 50];
+  const inner = VANE_INNER;
   const half = GAP / 2 - more;
   if (p[0] > -SHAFT - half) return false;
   if (side(...across(TOP), inner, p) < half || side(...across(FOOT), inner, p) < half || side(...OUTER, inner, p) < half) return false;
