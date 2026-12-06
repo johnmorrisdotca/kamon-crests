@@ -60,6 +60,10 @@ All notable changes to this project are written here. The format follows
 
 - **笹竜胆 (`sasa-rindo`).** Redrawn from frame 13 of the 1892 crest book as a compass-and-ruler construction, so it now draws itself step by step: the leaves' sides are arcs of circles (an outer leaf's under side is ruled), and the flowers' petals are ruled between measured tips and corners. It is exactly symmetric, where the tracing kept one half of the book's free drawing; the leaves are a little fuller and the side flowers sit a little further out. It is no longer marked `redrawing`.
 
+- **違い釘抜 (`chigai-kuginuki`).** Redrawn from frame 26 of the 1892 crest book (left page, third row, fourth column from the right): two square nail pullers stood on their corners and linked like two links of a chain, in place of the two hooked brackets measured from a present-day picture. It leaves the list of crests measured from present-day pictures in `NOTICE.md`.
+
+- **丸に違い釘抜 (`maru-ni-chigai-kuginuki`).** Redrawn from its own cell, frame 27 (right page, third row, first column from the right): the same two linked squares with wider holes, in the cell's ring an eighth of the outer radius wide.
+
 ### Fixed
 
 - **The upright widths ruler stays inside the picture.** For a crest with four or more compass widths wider than the ruler holds to scale, the top of the bar and its highest numbers ran off the top of the picture. The ticks past the break now stand closer together, the last one at 188 or under, so the bar and the widest width's number are always shown. A crest with exactly three such widths was not cut off, and its last two ticks move a little (the last from 190 to 188); a crest with two or fewer is unchanged. No crest's drawing changes.
