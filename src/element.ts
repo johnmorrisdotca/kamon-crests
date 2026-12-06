@@ -153,6 +153,41 @@ export type KamonCrestElement = HTMLElement & {
 };
 
 /**
+ * The attributes `<kamon-crest>` takes, as a typed framework writes them: the type of the element's props in JSX (see
+ * `@johnmorrisdotca/kamon-crests/jsx`). The switches `animate`, `loop` and `controls` are booleans; the rest are strings or numbers, as
+ * `CREST_ELEMENT_ATTRIBUTES` and the element's other attributes (`widths-key`, `ink-draw`, `rub-out-seconds`, `full-build`) read them.
+ *
+ * @example
+ * ```ts
+ * import type { KamonCrestAttributes } from "@johnmorrisdotca/kamon-crests/element";
+ *
+ * const props: KamonCrestAttributes = { crest: "mitsuba-aoi", size: 96, animate: true, "widths-key": "below" };
+ * console.log(props.crest);
+ * ```
+ */
+export interface KamonCrestAttributes {
+  crest?: string;
+  size?: string | number;
+  animate?: boolean;
+  speed?: string | number;
+  loop?: boolean;
+  exit?: "on" | "off" | "random" | Exit;
+  invert?: "on" | "off";
+  guides?: "on" | "off";
+  replay?: "on" | "off";
+  controls?: boolean;
+  color?: string;
+  background?: string;
+  label?: string;
+  lang?: string;
+  loading?: "lazy" | "eager";
+  "widths-key"?: "on" | "below" | "off";
+  "ink-draw"?: "on" | "off";
+  "rub-out-seconds"?: string | number;
+  "full-build"?: "on" | "off";
+}
+
+/**
  * What `kamon-load`, `kamon-end`, `kamon-error`, `kamon-play`, `kamon-pause` and `kamon-step` carry in `detail`: the id as
  * asked; for an error why nothing was drawn; and for `kamon-pause` and `kamon-step` the step the drawing is held at.
  *

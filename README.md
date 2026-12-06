@@ -188,6 +188,7 @@ Node 24 or later on a server; any current browser. The package has no runtime de
 | `@johnmorrisdotca/kamon-crests/animate` | The construction animation as a string: `animatedSvg`, `staticSvg`, `stepSvg`, `stepCaption`, `isolated` and `fullBuilt`. |
 | `@johnmorrisdotca/kamon-crests/names` | `crestName(id, lang)`: a crest's name in English or Japanese, without the manifest. |
 | `@johnmorrisdotca/kamon-crests/element`, `/element/define` | `<kamon-crest>`'s types and `defineCrest()`; importing `/element/define` registers the tag, and is all a page needs. |
+| `@johnmorrisdotca/kamon-crests/jsx` | Types only: import it once to declare `<kamon-crest>` and its attributes in React's JSX. Nothing is declared until you do. |
 | `@johnmorrisdotca/kamon-crests/svg/<id>.svg`, `/manifest.json`, `/revisions.json` | The files, for an image element and for tools. `revisions.json` lists each crest's current revision and every revision it has had. |
 
 ### Which guide do I need?
@@ -301,9 +302,12 @@ Three more things can show while it is drawn, each an attribute of `<kamon-crest
 
 ```tsx
 import "@johnmorrisdotca/kamon-crests/element/define";
+import "@johnmorrisdotca/kamon-crests/jsx";
 
 export const Crest = ({ id }: { id: string }) => <kamon-crest crest={id} size="96" animate />;
 ```
+
+The second import is types only and is yours to add: it declares `<kamon-crest>` in React's JSX types (React 18.3 or 19 types), with `animate`, `loop` and `controls` as booleans, so a misspelt attribute is an error. Without it nothing is declared, so it cannot clash with a declaration your app already has. Import the package's `/element/define` as well and `document.querySelector("kamon-crest")` is typed as `KamonCrestElement`. A `ref` gives the element, and its events (`kamon-end`, `kamon-error` and the others) are listened for with `addEventListener`, as React has no `on` prop for them.
 
 ### 7. In Vue
 

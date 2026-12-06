@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **`@johnmorrisdotca/kamon-crests/jsx`: types for `<kamon-crest>` in React.** An opt-in, types-only entry (`import "@johnmorrisdotca/kamon-crests/jsx"`) that declares the element and its attributes in React's JSX, `animate`, `loop` and `controls` as booleans, so the README's React example type-checks under strict settings and a misspelt attribute is an error. Nothing is declared unless it is imported. New type `KamonCrestAttributes` in `/element`; `/element/define` also adds `"kamon-crest"` to `HTMLElementTagNameMap`. `pnpm check` now type-checks the README's React snippet.
+
 ### Fixed
 
 - **Search: the long-vowel mark.** `キキョー` and `ききょー` now find 桔梗 (`kikyo`) as `キキョウ`, `kikyou` and `kikyō` do; `ー` and the written-out long vowels of kana (`おう`, `おお`, `うう`) fold to one vowel.

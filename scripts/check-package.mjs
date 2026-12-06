@@ -81,6 +81,7 @@ import { animatedSvg, durationOf, staticSvg } from "${pkg.name}/animate";
 import { crestName } from "${pkg.name}/names";
 import { defineCrest, CREST_ELEMENT_NAME } from "${pkg.name}/element";
 import "${pkg.name}/element/define";
+import "${pkg.name}/jsx";
 const wanted = ${JSON.stringify(janome)};
 if (VERSION !== ${JSON.stringify(pkg.version)}) throw new Error("VERSION is " + VERSION);
 if (janome !== wanted || svg !== wanted) throw new Error("crests/janome is not the built SVG");
@@ -112,7 +113,7 @@ const file = readFileSync(createRequire(import.meta.url).resolve("${pkg.name}/sv
 if (file !== wanted) throw new Error("svg/janome.svg is not the module's SVG");
 const required = createRequire(import.meta.url)("${pkg.name}/crests/janome");
 if (required.default !== wanted) throw new Error("require() of crests/janome gave " + typeof required.default);
-console.log("every entry, crests/janome, steps/janome, /load, /animate, /parts, /search, /names, /element and the controls it loads, svg/janome.svg, manifest.json and require()");
+console.log("every entry, crests/janome, steps/janome, /load, /animate, /parts, /search, /names, /element and the controls it loads, /jsx, svg/janome.svg, manifest.json and require()");
 `,
 );
 console.log(`ok   ${run(process.execPath, ["esm.mjs"], project).trim()}`);
@@ -130,6 +131,7 @@ import { findCrests, type CrestQuery } from "${pkg.name}/search";
 import { animatedSvg, stepCaption, type AnimateOptions, type Construction } from "${pkg.name}/animate";
 import { crestName } from "${pkg.name}/names";
 import { defineCrest, type KamonCrestElement } from "${pkg.name}/element";
+import "${pkg.name}/element/define";
 
 const id: CrestId | null = crestId("janome");
 const first: CrestId = CREST_IDS[0];
@@ -149,7 +151,8 @@ const caption: string = stepCaption(construction.steps[0], construction, "ja");
 const name: string | null = crestName("janome", "ja");
 const define: (name?: string) => void = defineCrest;
 type Element = KamonCrestElement;
-export { caption, define, first, found, id, later, name, painted, record, steps, animated, svg, url, word };
+const tagged: KamonCrestElement = document.createElement("kamon-crest");
+export { caption, define, first, found, id, later, name, painted, record, steps, animated, svg, tagged, url, word };
 export type { Element };
 `,
 );
