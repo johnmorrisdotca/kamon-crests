@@ -34,6 +34,8 @@ All notable changes to this project are written here. The format follows
 
 ### Changed
 
+- **丸に梅鉢 (`maru-ni-ume-bachi`) is redrawn from its own cell** in the 1892 crest book (frame 24). It was the plain plum bowl in a ring; the book's ringed cell has a smaller middle disc and a small pentagon, point outwards, between each pair of discs, and the redraw follows it. The picture changes: the ring is the same, the discs are 35 on 65 of the reach (were 34 on 66), the middle disc is 17 of the reach (was 26), and the five pentagons are new. The crest is now a form of 梅鉢, not its twin in a ring.
+
 - **The clematis family's base form is now 鉄線 (`tessen`), the plain six-petal clematis,** in place of 八重鉄線 (`yae-tessen`). The family's crests are listed and described from the plain form; no drawing changes.
 
 ### Fixed

@@ -3076,7 +3076,10 @@
       "status": "held"
     },
     "24-L-4-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-ume-bachi"
+      ]
     },
     "24-L-4-2": {
       "status": "drawn",
@@ -6448,8 +6451,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 845,
-      "missing": 368,
+      "drawn": 846,
+      "missing": 367,
       "held": 83
     },
     "frames": {
@@ -6569,8 +6572,8 @@
       },
       "24": {
         "cells": 32,
-        "drawn": 17,
-        "missing": 13,
+        "drawn": 18,
+        "missing": 12,
         "held": 2
       },
       "25": {
@@ -6931,8 +6934,8 @@
       },
       "24L": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 5,
+        "drawn": 10,
+        "missing": 4,
         "held": 2
       },
       "25R": {
