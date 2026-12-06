@@ -10,6 +10,18 @@ All notable changes to this project are written here. The format follows
 
 - **三つ鬼桐 (`mitsu-oni-kiri`), three serrated paulownias,** drawn from its own cell in frame 38 of the 1892 crest book (left page, third row, third column from the right, 三ツ鬼桐): three paulownias with toothed leaves turned round the centre, their spikes pointing inward, black leaves and spikes with white veins on the paper.
 
+- **丸に蔓柏 (`maru-ni-tsuru-gashiwa`), a variant.** 蔓柏 (frame 17, 蔓かしは) in the package's medium ring, its curls at the ring's white. The 1892 crest book rings three oak leaves, not the trailing oak.
+
+- **丸に右二つ巴 (`maru-ni-migi-futatsu-tomoe`), a variant.** 丸に左二つ巴 (frame 11, 丸に二ッともゑ) reflected left to right. The book rings only the left-turning pair.
+
+- **丸に四方花菱 (`maru-ni-shiho-hanabishi`), a variant.** 四方花菱 (frame 8, 四方花びし) in the package's medium ring. The book rings the plain flower lozenge only, in a thread ring.
+
+- **丸に平四つ目 (`maru-ni-hira-yotsume`), a variant.** 平四つ目 (frame 19, 平四ッ目) in the package's medium ring, the squares' corners at the ring's white. The book rings the four eyes stood on their corners, not flat.
+
+## [1.6.0] - 2026-12-07
+
+### Added
+
 - **丸に違い柏 (`maru-ni-chigai-gashiwa`), a variant.** 違い柏 (frame 17, ちがひかしは) in the package's medium ring, the front leaf's tip at the ring's white. The 1892 crest book rings three oak leaves, not two crossed.
 
 - **丸に剣木瓜 (`maru-ni-ken-mokko`), a variant.** 剣木瓜 (frame 44, 釼木瓜) in the package's medium ring. The book rings the plain quince only.
@@ -1659,7 +1671,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.5.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.6.0...HEAD
+[1.6.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.5.0...v1.6.0
 [1.5.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.4.0...v1.5.0
 [1.4.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.2.0...v1.3.0

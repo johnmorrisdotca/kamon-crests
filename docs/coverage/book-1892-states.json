@@ -487,7 +487,8 @@
     "8-L-1-3": {
       "status": "drawn",
       "crestIds": [
-        "shiho-hanabishi"
+        "shiho-hanabishi",
+        "maru-ni-shiho-hanabishi"
       ]
     },
     "8-L-1-4": {
@@ -947,7 +948,8 @@
     "11-R-4-1": {
       "status": "drawn",
       "crestIds": [
-        "maru-ni-hidari-futatsu-tomoe"
+        "maru-ni-hidari-futatsu-tomoe",
+        "maru-ni-migi-futatsu-tomoe"
       ]
     },
     "11-R-4-2": {
@@ -1912,7 +1914,8 @@
     "17-R-2-2": {
       "status": "drawn",
       "crestIds": [
-        "tsuru-gashiwa"
+        "tsuru-gashiwa",
+        "maru-ni-tsuru-gashiwa"
       ]
     },
     "17-R-2-3": {
@@ -2367,7 +2370,8 @@
     "19-L-3-4": {
       "status": "drawn",
       "crestIds": [
-        "hira-yotsume"
+        "hira-yotsume",
+        "maru-ni-hira-yotsume"
       ]
     },
     "19-L-4-1": {

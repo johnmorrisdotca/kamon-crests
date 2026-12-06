@@ -112,6 +112,28 @@ export const hiraYotsume = defineCrest({
   },
 });
 
+export const maruNiHiraYotsume = defineCrest({
+  id: "maru-ni-hira-yotsume",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 19, where the book prints its four eyes, has the four eyes stood on their corners in a ring (丸ニ四ッ目, left page, fourth row, third column) but not the flat four eyes in a ring. The motif is the package's 平四つ目 hira-yotsume, measured from its cell, frame 19, left page, third row, fourth column from the right (平四ッ目), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The squares' outer corners, the farthest part from the centre, meet the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の四つ目が並ぶ19コマには、隅立て四つ目（角を立てた四つ目）を輪に入れたもの（「丸ニ四ッ目」、左頁、四段目、右から三列目）はありますが、輪に入った平四つ目はありません。図柄は、紋帳の19コマ、左頁、三段目、右から四列目の「平四ッ目」から測った、このパッケージの「平四つ目」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。四角の外の角（中心からいちばん遠いところ）が、輪の内側の白に接しています。",
+  },
+  name: { en: "Flat four eyes in a circle", ja: "丸に平四つ目" },
+  reading: "まるにひらよつめ",
+  romaji: "maru ni hira yotsume",
+  frame: "ring-medium",
+  motifs: hiraYotsume.motifs,
+  families: [],
+  aliases: ["flat four squares ring", "丸に平四ッ目"],
+  construction: { en: "The flat four eyes scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "平四つ目を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: hiraYotsume.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / R);
+    hiraYotsume.build(c);
+  },
+});
+
 /**
  * The nine discs in a square 角九曜: three rows of three, each disc 0.4888 of the spacing of the centres, so a narrow white lies
  * between neighbours. The six lines through the centres are ruled full length, upright and level, a circle of the spacing marks
@@ -498,6 +520,27 @@ export const shihoHanabishi = defineCrest({
   },
   build(c) {
     shihoHanabishiBuild(c, "flower-lozenge", R);
+  },
+});
+
+export const maruNiShihoHanabishi = defineCrest({
+  id: "maru-ni-shiho-hanabishi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 8, where the book prints its flower lozenges, rings the plain flower lozenge in a thread ring (糸に花びし, left page, second row, first column) but not the four-sided one. The motif is the package's 四方花菱 shiho-hanabishi, measured from its cell, frame 8, left page, first row, third column from the right (四方花びし), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). Its outermost petals, the farthest part from the centre, meet the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の花菱が並ぶ8コマには、糸輪に入った花菱（「糸に花びし」、左頁、二段目、右から一列目）はありますが、輪に入った四方花菱はありません。図柄は、紋帳の8コマ、左頁、一段目、右から三列目の「四方花びし」から測った、このパッケージの「四方花菱」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。いちばん外の花びら（中心からいちばん遠いところ）が、輪の内側の白に接しています。",
+  },
+  name: { en: "Four-way flower lozenge in a circle", ja: "丸に四方花菱" },
+  reading: "まるにしほうはなびし",
+  romaji: "maru ni shihō hanabishi",
+  frame: "ring-medium",
+  motifs: shihoHanabishi.motifs,
+  families: [],
+  aliases: ["four-way flower lozenge ring", "four-sided flower lozenge ring", "丸に四方花びし"],
+  construction: { en: "The four-way flower lozenge scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "四方花菱を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: shihoHanabishi.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    shihoHanabishiBuild(c, "flower-lozenge", inner - RING_GAP);
   },
 });
 
