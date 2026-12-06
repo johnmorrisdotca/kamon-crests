@@ -14,6 +14,17 @@ describe("every crest's SVG", () => {
     expect(Object.keys(LOADERS).sort()).toEqual([...CREST_IDS].sort());
   });
 
+  it("draws a picture of its own, but for the crests named here as one picture under two names", () => {
+    const shared = [["ichimonji-mitsuboshi", "nagato-mitsu-boshi-ichi-no-ji"]];
+    const byPicture = new Map<string, string[]>();
+    for (const [id, svg] of modules) {
+      const picture = svg.replace(/<title>[^<]*<\/title>/, "");
+      byPicture.set(picture, [...(byPicture.get(picture) ?? []), id]);
+    }
+
+    expect([...byPicture.values()].filter((ids) => ids.length > 1).map((ids) => ids.sort())).toEqual(shared);
+  });
+
   for (const [id, svg] of modules) {
     it(`${id} is a valid SVG of paths on a 200 by 200 page`, () => {
       const tags = tagsOf(svg);
