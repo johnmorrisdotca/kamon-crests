@@ -1094,7 +1094,8 @@
     "12-R-2-4": {
       "status": "drawn",
       "crestIds": [
-        "itsutsu-choji"
+        "itsutsu-choji",
+        "maru-ni-itsutsu-choji"
       ]
     },
     "12-R-3-1": {
@@ -1220,7 +1221,8 @@
     "12-L-4-2": {
       "status": "drawn",
       "crestIds": [
-        "hitotsu-cha-no-mi"
+        "hitotsu-cha-no-mi",
+        "maru-ni-hitotsu-cha-no-mi"
       ]
     },
     "12-L-4-3": {
@@ -2417,7 +2419,8 @@
     "20-R-1-4": {
       "status": "drawn",
       "crestIds": [
-        "mitsume"
+        "mitsume",
+        "maru-ni-mitsume"
       ]
     },
     "20-R-2-1": {
@@ -4598,7 +4601,8 @@
     "33-L-2-3": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-goma"
+        "mitsu-goma",
+        "maru-ni-mitsu-goma"
       ]
     },
     "33-L-2-4": {
