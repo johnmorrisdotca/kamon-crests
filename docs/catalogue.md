@@ -1,6 +1,6 @@
 # The catalogue
 
-983 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+984 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -838,6 +838,7 @@
 | 683 | `ken-ume-janome` | 剣梅蛇の目 | Sword plum snake's eyes | janome | combination | none | snake-eye ×6, sword ×5 | 2268 |
 | 80 | `jumonji` | 十文字 | Plain cross | juji | base | none | cross ×1 | 217 |
 | 984 | `kurusu` | クルス | Floral cross in a ring | juji | form | ring-thin | cross ×1 | 2228 |
+| 985 | `mitsu-kurusu` | 三つクルス | Three-armed floral cross in a ring | juji | form | ring-thin | cross ×1 | 2024 |
 | 496 | `mitsuwari-kurusu` | 三つ割りクルス | Three divided floral crosses | juji | count | none | cross ×3 | 4740 |
 | 81 | `maru-ni-juji` | 丸に十字 | Cross in a circle | juji | frame | ring-thin | cross ×1 | 342 |
 | 82 | `maru-ni-jumonji` | 丸に十文字 | Plain cross in a circle | juji | frame | ring-medium | cross ×1 | 448 |

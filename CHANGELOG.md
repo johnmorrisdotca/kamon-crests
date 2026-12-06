@@ -6,6 +6,8 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+- **三つクルス (`mitsu-kurusu`), three-armed floral cross in a ring.** クルス's build with three arms, three broad petals with notched, pointed ends and three crowned caps, its ring and petals measured from its own cell in frame 28 of the 1892 crest book (三ッくるす, left page, second row, first column from the right).
+
 - **クルス (`kurusu`), floral cross in a ring.** Four arms flaring from a round hub between mirrored arcs, four broad petals with stepped, notched ends parted from the arms by white lines of even width, a thin ring and a crowned cap outside it on each arm, measured from its own cell in frame 28 of the 1892 crest book (くるす, left page, third row, first column from the right).
 
 ## [1.7.0] - 2026-12-07

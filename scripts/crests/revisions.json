@@ -637,6 +637,7 @@
   "mitsu-kumiawase-yamagata": [{"revision":1,"version":"0.37.0","hash":"d864e278a55cae5e"}],
   "mitsu-kuromatsu": [{"revision":1,"version":"0.36.0","hash":"dfaa38bb9861c731"}],
   "mitsu-kurumi": [{"revision":1,"version":"0.31.0","hash":"b8956886126c2729"}],
+  "mitsu-kurusu": [{"revision":1,"version":"next","hash":"69c1dfd3aacd53e1"}],
   "mitsu-mamezo": [{"revision":1,"version":"0.31.0","hash":"e8d119f975f0cb06"}],
   "mitsu-maribasami": [{"revision":1,"version":"0.36.0","hash":"d22d901e12167ad3"}],
   "mitsu-masu-owari-tsuta": [{"revision":1,"version":"0.31.0","hash":"50196c4849cbb8ce"}],
