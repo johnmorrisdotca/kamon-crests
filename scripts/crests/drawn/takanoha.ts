@@ -1,8 +1,10 @@
-// Crossed hawk feathers, 違い鷹の羽, ruled and struck. Their proportions were measured from a picture of the ringed crest and
-// checked against the crest book of 1892 (伊呂波分新撰紋帳, frame 21); the drawing is this construction.
+// Hawk feathers, 鷹の羽, ruled and struck. The first feather below, shared by the upright feathers, the pair in the melon and the
+// pair in the solid disc, has proportions measured from a picture of the ringed crest and checked against the crest book of 1892
+// (伊呂波分新撰紋帳, frame 21). 違い鷹の羽 and 丸に違い鷹の羽 are drawn from their own cells by `chigaiTakanohaBuild`.
 //
 // A feather is set out lying along the x axis, its tip to the right, in units of a hundredth of its reach: the crossing at
 // (0, 0), the tip at 100 and the end of the quill at -100. Both feathers are that one feather turned an eighth of a turn each way.
+import { WEIGHT } from "../../construct/builder.ts";
 import type { Builder } from "../../construct/builder.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { DEG, arcA, carve, disc, moved, onPage, rotated, seg, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
@@ -70,6 +72,55 @@ export const takanohaBuild = (c: Builder, reach: number): void => {
   }
   c.group(() => c.fill("hawk-feather", toPath(behind, placing)));
   c.group(() => c.fill("hawk-feather", toPath(front, placing)));
+};
+
+/**
+ * 違鷹 (frame 21, right r4c1) and 丸にちがひ鷹 (right r1c1): the crossed pair of the book's own proportions, read from the feather in
+ * front, the one in full view. A hundredth of the feather's half length is the unit: the tip at 100, the outermost line of the quill end
+ * at -100, the crossing at the middle.
+ */
+const PAIR = {
+  /** Half the feather's width, and the radius of its round ends. */
+  half: 46.5,
+  /** The quill end's circle struck three times, 8 apart along the shaft: the outermost is the feather's edge, the other two white lines. */
+  quills: [-53.5, -45.5, -37.5],
+  /** The shaft's two white lines stand 2.6 each side of its middle, and it runs 5 past the quill end as a bar as wide as the lines stand apart. */
+  shaft: 2.6,
+  end: 105,
+  /** The middles of the two bars on the shaft, each three chevrons 5.7 apart along it, their arms at half a right angle. */
+  bars: [25, -41],
+  pitch: 5.7,
+};
+
+/** Draws 違い鷹の羽 from its own cell to reach `reach` from the page's centre, every white line the hair line when the pair fills the layout circle. */
+export const chigaiTakanohaBuild = (c: Builder, reach: number): void => {
+  const placing: Placing = { k: reach / PAIR.end };
+  const line = (WEIGHT.hair * PAIR.end) / R;
+  const tip: V = [100 - PAIR.half, 0];
+  const quill: V = [PAIR.quills[0], 0];
+  const ink: Region[] = [vane(0, PAIR.half, tip, quill), thickSeg([-PAIR.end, 0], [-97, 0], 2 * PAIR.shaft)];
+  const cut: Region[] = [];
+  for (const side of [-1, 1]) cut.push(thickSeg([-99, side * PAIR.shaft], [101, side * PAIR.shaft], line));
+  for (const at of PAIR.quills.slice(1)) cut.push(thickArc([at, 0], PAIR.half, line, 100 * DEG, 260 * DEG));
+  for (const bar of PAIR.bars) {
+    for (const j of [-1, 0, 1]) {
+      const point = bar + j * PAIR.pitch;
+      for (const side of [-1, 1]) cut.push(thickSeg([point + PAIR.shaft, side * PAIR.shaft], [point + 70, side * 70], line));
+    }
+  }
+  const parting = vane(line, PAIR.half, tip, quill);
+  const stub = thickSeg([-PAIR.end - line, 0], [-97, 0], 2 * PAIR.shaft + 2 * line);
+  const inFront = carve(turnAll(ink, 45), turnAll(cut, 45));
+  const behind = carve(turnAll(ink, 135), [...turnAll(cut, 135), ...turnAll([parting, stub], 45)]);
+  c.guideCircle(C0, reach);
+  for (const deg of [45, 135]) {
+    const along = (s: number, t: number): V => [s * Math.cos(deg * DEG) - t * Math.sin(deg * DEG), s * Math.sin(deg * DEG) + t * Math.cos(deg * DEG)];
+    c.guideLine(onPage(along(-PAIR.end, 0), placing), onPage(along(PAIR.end, 0), placing));
+    for (const side of [-1, 1]) c.guideLine(onPage(along(quill[0], side * PAIR.half), placing), onPage(along(tip[0], side * PAIR.half), placing));
+    for (const at of [tip[0], ...PAIR.quills]) c.guideCircle(onPage(along(at, 0), placing), PAIR.half * placing.k);
+  }
+  c.group(() => c.fill("hawk-feather", toPath(behind, placing)));
+  c.group(() => c.fill("hawk-feather", toPath(inFront, placing)));
 };
 
 /** A feather standing upright, its tip up: the feather turned a quarter, and moved `dx` across and `dy` up in the construction's units. */

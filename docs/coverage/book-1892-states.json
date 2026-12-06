@@ -2512,7 +2512,10 @@
       "status": "missing"
     },
     "21-R-1-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-chigai-takanoha"
+      ]
     },
     "21-R-1-2": {
       "status": "missing"
@@ -2569,7 +2572,10 @@
       "status": "missing"
     },
     "21-R-4-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "chigai-takanoha"
+      ]
     },
     "21-R-4-2": {
       "status": "drawn",
@@ -6482,8 +6488,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 856,
-      "missing": 357,
+      "drawn": 858,
+      "missing": 355,
       "held": 83
     },
     "frames": {
@@ -6585,8 +6591,8 @@
       },
       "21": {
         "cells": 32,
-        "drawn": 20,
-        "missing": 11,
+        "drawn": 22,
+        "missing": 9,
         "held": 1
       },
       "22": {
@@ -6923,8 +6929,8 @@
       },
       "21R": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 6,
+        "drawn": 11,
+        "missing": 4,
         "held": 1
       },
       "21L": {

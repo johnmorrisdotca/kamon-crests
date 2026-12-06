@@ -237,10 +237,11 @@ florets it has and where they sit, how the veins sweep from the joint toward a l
 
 Every other crest is a compass-and-ruler construction too, checked against the same book where it prints the crest (frames 6, 10, 13 to
 19, 22, 23, 25, 27, 28, 30, 35, 37, 40 to 43 and 45) and against pictures of the crests. The hollyhock (`mitsuba-aoi`, `maru-ni-mitsuba-aoi`), the crossed hawk feathers (`chigai-takanoha`, `maru-ni-chigai-takanoha`),
+19, 22, 23, 25, 27, 28, 30, 35, 37, 40 to 43 and 45) and against pictures of the crests. The hollyhock (`mitsuba-aoi`, `maru-ni-mitsuba-aoi`), the tomoe, the hawk feather shared by the upright feathers, the pair in the melon and the pair in the solid disc (`scripts/crests/drawn/takanoha.ts`),
 the three ginkgo leaves (`mitsu-icho`, `maru-ni-mitsu-icho`) are compass-and-ruler constructions written for
 this package: every edge is an arc of a circle of the layout or a ruled line (`scripts/construct/compass.ts`, `scripts/crests/drawn/`).
 Their proportions (how large a head, a lobe or a bar is, and where it stands) were measured from pictures of the crests; no outline or
-pixel of any picture was traced or copied. The feathers and the ginkgo were checked against the 1892 book as well (frame 21,
+pixel of any picture was traced or copied. That feather and the ginkgo were checked against the 1892 book as well (frame 21,
 right page, 違鷹 and 丸に違鷹; frame 5, left page, 三ついてふ), and the ginkgo's proportions were measured
 from that page. The hollyhock leaf's veins were measured from frame 37 (right page, first row, first column from the right: 三ツあふひ, which the book draws
 with its leaves' tips outwards) and checked against the single leaf of frame 36 (left page, second row, third column from the right: 一ツつるあふひ).. The one-comma tomoe (`hidari-hitotsu-tomoe`, `migi-hitotsu-tomoe`) was measured from frame 11 (right page, second
@@ -988,6 +989,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 
 五本骨扇 (`gohonbone-ogi`) was measured from the fan of 五本骨日の丸扇 in frame 35 of the 1892 crest book (right page, third row, fourth column from the right), without its sun disc: the book has no cell for the plain fan. It was redrawn from that cell. 丸に五本骨扇 (`maru-ni-gohonbone-ogi`) is that fan in the package's ring; the book has no cell for it.
 左二つ巴 (`hidari-futatsu-tomoe`) was measured from frame 11 of the 1892 crest book (right page, third row, first column from the right: 左り二ッともゑ) and redrawn from that cell. 右二つ巴 (`migi-futatsu-tomoe`) is that cell reflected left to right; the book has no cell for it. 丸に左二つ巴 (`maru-ni-hidari-futatsu-tomoe`) was measured from the same frame (right page, fourth row, first column from the right: 丸に二ッともゑ), which draws the same commas in a ring; the ring is the package's.
+違い鷹の羽 (`chigai-takanoha`) was measured from frame 21 of the 1892 crest book (right page, fourth row, first column from the right: 違鷹), and 丸に違い鷹の羽 (`maru-ni-chigai-takanoha`) from the same frame (right page, first row, first column from the right: 丸にちがひ鷹), which draws the same pair in a ring. Both were redrawn from those cells; the ring is the package's.
+
 並び矢 (`narabi-ya`) was measured from frame 29 of the 1892 crest book (right page, fourth row, fourth column from the right). It was redrawn from that cell.
 丸に並び矢 (`maru-ni-narabi-ya`) was measured from frame 29 of the 1892 crest book (left page, third row, first column from the right). It was redrawn from that cell.
 丸に違い矢 (`maru-ni-chigai-ya`) was measured from frame 29 of the 1892 crest book (left page, second row, first column from the right). It was redrawn from that cell.
