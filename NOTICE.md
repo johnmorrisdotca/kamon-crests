@@ -766,6 +766,8 @@ Crests are measured only from the 1892 crest book, cell by cell as listed here. 
 
 くもの雪輪 (`kumo-no-yukiwa`) was measured from frame 41 of the 1892 crest book (left page, fourth row, first column from the right).
 
+りょう三つ鱗 (`ryo-mitsu-uroko`) was measured from frame 14 of the 1892 crest book (right page, fourth row, first column from the right, りやう三ッうろこ).
+
 三つ星 (`mitsu-boshi`) was measured from frame 9 of the 1892 crest book (left page, second row, fourth column from the right, 三ッほし). It was redrawn from that cell.
 
 一文字に三つ星 (`ichimonji-mitsuboshi`) was measured from frame 9 of the 1892 crest book (left page, fourth row, third column from the right, 長門三ッ星一の字), the same cell as 長門三つ星一の字 (`nagato-mitsu-boshi-ichi-no-ji`), and the two share one drawing.

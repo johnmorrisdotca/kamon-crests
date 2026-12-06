@@ -1451,7 +1451,10 @@
       "status": "missing"
     },
     "14-R-4-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "ryo-mitsu-uroko"
+      ]
     },
     "14-R-4-2": {
       "status": "drawn",
@@ -6572,8 +6575,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 880,
-      "missing": 334,
+      "drawn": 881,
+      "missing": 333,
       "held": 82
     },
     "frames": {
@@ -6633,8 +6636,8 @@
       },
       "14": {
         "cells": 32,
-        "drawn": 16,
-        "missing": 15,
+        "drawn": 17,
+        "missing": 14,
         "held": 1
       },
       "15": {
@@ -6929,8 +6932,8 @@
       },
       "14R": {
         "cells": 16,
-        "drawn": 7,
-        "missing": 9,
+        "drawn": 8,
+        "missing": 8,
         "held": 0
       },
       "14L": {
