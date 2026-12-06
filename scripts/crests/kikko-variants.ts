@@ -62,6 +62,10 @@ export const mitsumoriKikkoNiHanabishi = defineCrest({
 
 export const maruNiMitsumoriKikkoNiHanabishi = defineCrest({
   id: "maru-ni-mitsumori-kikko-ni-hanabishi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book prints the three flower-bearing shells only without a ring, 三ッきっこう (frame 41, right page, first row, second column), the package's mitsumori-kikko-ni-hanabishi. Its shells and flowers follow that cell, set in a ring; the bands and the ring were measured from present-day pictures (NOTICE.md).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳にある、花菱を入れた三つの亀甲は、輪のない「三ッきっこう」（41コマ、右頁、一段目、右から二列目。このパッケージの「三つ盛り亀甲に花菱」）だけです。亀甲と花菱はその図のとおりに描き、輪に入れています。帯と輪は今の絵から測ったものです（NOTICE.md）。",
+  },
   name: { en: "Flower lozenge in three hexagons in a circle", ja: "丸に三つ盛り亀甲に花菱" },
   reading: "まるにみつもりきっこうにはなびし",
   romaji: "maru ni mitsumori kikkō ni hanabishi",

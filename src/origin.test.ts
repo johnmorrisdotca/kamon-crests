@@ -1,0 +1,69 @@
+// Where a crest comes from (rule 17): every crest is from the book or a variant, a variant says plainly that it has no cell of its own and
+// names the cells its parts come from, and a page can filter the variants out.
+import { describe, expect, it } from "vitest";
+
+import { bookSourceCell } from "../scripts/book-data.mjs";
+import { ALL } from "../scripts/crests/index";
+import { MANIFEST, manifest } from "./manifest";
+import { ORIGINS } from "./parts";
+import { facets, findCrests } from "./search";
+
+const variants = ALL.filter((def) => def.variantSource !== undefined);
+
+describe("a crest's origin", () => {
+  it("is book or variant on every record, and variant exactly where the definition has a variantSource", () => {
+    for (const record of MANIFEST) expect(["book", "variant"]).toContain(record.origin);
+    expect(MANIFEST.filter((record) => record.origin === "variant").map((record) => record.id).sort()).toEqual(variants.map((def) => def.id).sort());
+    expect(manifest("janome")?.origin).toBe("book");
+  });
+
+  it("marks the published crests the 1892 book has no cell for", () => {
+    const marked = ["maru-ni-igeta", "kagome", "kikko-ni-katabami", "maru-ni-yamazakura", "maru-ni-mitsu-icho", "ogi", "hokake-bune", "mikazuki", "fuji-no-maru", "tonbo", "mukai-hashiai-karigane", "maru-ni-kikyo"];
+    marked.push("maru-ni-hitotsu-bishi", "migi-futatsu-tomoe", "kumai-zasa", "gohonbone-ogi", "maru-ni-gohonbone-ogi", "maru-ni-daki-myoga", "maru-ni-mitsumori-kikko-ni-hanabishi");
+    marked.push("torii", "maru-ni-mitsuba-aoi", "maru-ni-tachi-aoi", "ichimonji", "yahazu", "maru-ni-yahazu", "shichiyo", "maru-ni-shichiyo", "futatsu-hikiryo", "mitsu-hikiryo", "maru-ni-mitsu-hikiryo");
+    marked.push("maru-ni-tate-futatsu-hikiryo", "sangai-bishi", "maru-ni-kagome", "maru-ni-izutsu", "chidori", "maru-ni-kuyo", "kaku-kuyo", "migi-hitotsu-tomoe");
+    for (const id of marked) {
+      expect(manifest(id)?.origin, id).toBe("variant");
+    }
+  });
+
+  it("has a variantSource that says plainly, in both languages, that the crest has no cell of its own", () => {
+    expect(variants.length).toBeGreaterThan(0);
+    for (const def of variants) {
+      expect(def.variantSource?.en, def.id).toMatch(/^No cell of its own in the 1892 crest book: /);
+      expect(def.variantSource?.ja, def.id).toMatch(/^1892年の紋帳に、この紋そのものの図はありません。/);
+    }
+  });
+
+  it("names in its variantSource the frame of any cell its source cites, the cell its part is measured from", () => {
+    for (const def of variants) {
+      const cell = bookSourceCell(def.source);
+      if (cell !== null) expect(def.variantSource?.en, def.id).toContain(`frame ${cell.frame}`);
+    }
+  });
+
+  it("is named in both languages, with a line on each", () => {
+    expect(ORIGINS.map((one) => one.id)).toEqual(["book", "variant"]);
+    for (const one of ORIGINS) for (const text of [one.en, one.ja, one.reading, one.romaji, one.about.en, one.about.ja]) expect(text.length).toBeGreaterThan(0);
+  });
+});
+
+describe("filtering by origin", () => {
+  it("splits the crests in two, in the catalogue's order, and combines with the other choices", () => {
+    const book = findCrests({ origin: "book" });
+    const variant = findCrests({ origin: "variant" });
+    expect(book.length + variant.length).toBe(MANIFEST.length);
+    expect(book.every((record) => record.origin === "book")).toBe(true);
+    expect(variant.every((record) => record.origin === "variant")).toBe(true);
+    expect(variant.map((record) => record.id)).toEqual(MANIFEST.filter((record) => record.origin === "variant").map((record) => record.id));
+    expect(findCrests({ origin: "book", ring: true }).some((record) => record.id === "maru-ni-kikyo")).toBe(false);
+    expect(findCrests({ origin: "variant", ring: true }).some((record) => record.id === "maru-ni-kikyo")).toBe(true);
+  });
+
+  it("counts each origin in the facets", () => {
+    const counts = facets();
+    expect(counts.origins.book + counts.origins.variant).toBe(MANIFEST.length);
+    expect(counts.origins.variant).toBe(variants.length);
+    expect(facets(findCrests({ origin: "book" })).origins.variant).toBeUndefined();
+  });
+});

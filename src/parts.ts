@@ -286,6 +286,22 @@ export const TURNS: readonly Term[] = [
   t("right", "Right", "右", "みぎ", "migi", "Named for the way the tails flow: clockwise, behind heads that lead counter-clockwise.", "尾が流れる向きで呼びます。頭が反時計回りに進み、尾がそのあとを時計回りに流れます。"),
 ];
 
+/**
+ * Where a crest comes from, a record's `origin`: `book`, a crest with its own cell in the 1892 crest book, or `variant`, one with no cell
+ * of its own there. Filter with `findCrests({ origin: "book" })` in `/search` to leave the variants out.
+ *
+ * @example
+ * ```ts
+ * import { ORIGINS } from "@johnmorrisdotca/kamon-crests/parts";
+ *
+ * console.log(ORIGINS.map((one) => `${one.id}: ${one.en}`)); // ["book: From the book", "variant: Variant"]
+ * ```
+ */
+export const ORIGINS: readonly Term[] = [
+  t("book", "From the book", "紋帳にある紋", "もんちょうにあるもん", "monchō ni aru mon", "It has its own cell in the 1892 crest book (NDL 780550).", "1892年の紋帳（国立国会図書館 780550）に、この紋そのものの図があります。"),
+  t("variant", "Variant", "紋帳にない紋", "もんちょうにないもん", "monchō ni nai mon", "It has no cell of its own in the 1892 crest book. Its parts come from the book's cells or from a plain construction, and its provenance names them.", "1892年の紋帳に、この紋そのものの図はありません。部品は紋帳の図か簡単な作図から取っていて、どこから取ったかは出典の説明に書いています。"),
+];
+
 const NUMBERS: readonly [string, string, string][] = [
   ["zero", "零", "れい"], ["one", "一", "いち"], ["two", "二", "に"], ["three", "三", "さん"], ["four", "四", "し"], ["five", "五", "ご"], ["six", "六", "ろく"], ["seven", "七", "しち"],
   ["eight", "八", "はち"], ["nine", "九", "きゅう"], ["ten", "十", "じゅう"], ["eleven", "十一", "じゅういち"], ["twelve", "十二", "じゅうに"], ["thirteen", "十三", "じゅうさん"],

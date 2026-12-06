@@ -46,8 +46,9 @@ const FRAME_CHOICES = ["all", "none", "ring", "hexagon", "mokko"];
 const TABS = ["catalogue", "samurai", "latest", "book", "complexity", "parts"];
 const BROWSE_TABS = ["catalogue", "samurai", "latest", "complexity"];
 const FILTERS_KEY = "kamon-catalogue-filters";
-const FILTER_DEFAULTS = { frame: "all", kind: "all", motif: "all", count: "any", arrangement: "any", used: false, grouped: false };
-const FILTER_PARAMS = ["by", "order", "q", "frame", "kind", "motif", "count", "arr", "used", "grouped"];
+const FILTER_DEFAULTS = { frame: "all", kind: "all", motif: "all", count: "any", arrangement: "any", used: false, origin: "all", grouped: false };
+const ORIGIN_CHOICES = ["all", "book", "variant"];
+const FILTER_PARAMS = ["by", "order", "q", "frame", "kind", "motif", "count", "arr", "used", "origin", "grouped"];
 const LATEST_IDS = new Set(LATEST_RELEASES.flatMap(({ entries }) => entries.map(({ id }) => id)));
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 
@@ -66,6 +67,7 @@ const state = {
   count: browse.get("count") ?? FILTER_DEFAULTS.count,
   arrangement: browse.get("arr") ?? FILTER_DEFAULTS.arrangement,
   used: browse.get("used") === "1",
+  origin: pick(browse.get("origin"), ORIGIN_CHOICES, FILTER_DEFAULTS.origin),
   grouped: browse.get("grouped") === "1",
   group: pick(asked.get("group"), ["frame", ...KINDS, "arrangement", "turn"], "plant"),
   release: pick(asked.get("release"), LATEST_RELEASES.map(({ version }) => version), null),
@@ -90,6 +92,7 @@ const remember = () => {
     put("count", state.count, FILTER_DEFAULTS.count);
     put("arr", state.arrangement, FILTER_DEFAULTS.arrangement);
     put("used", state.used, FILTER_DEFAULTS.used);
+    put("origin", state.origin, FILTER_DEFAULTS.origin);
     if (state.tab === "catalogue") put("grouped", state.grouped, FILTER_DEFAULTS.grouped);
   }
   if (state.tab === "latest") put("release", state.release, LATEST_RELEASES[0]?.version);
@@ -125,6 +128,7 @@ const queryOf = (skip) => ({
   ...(skip !== "count" && state.count !== "any" ? { count: Number(state.count) } : {}),
   ...(skip !== "arrangement" && state.arrangement !== "any" ? { arrangement: state.arrangement } : {}),
   ...(skip !== "used" && state.used ? { usedBy: true } : {}),
+  ...(skip !== "origin" && state.origin !== "all" ? { origin: state.origin } : {}),
 });
 
 // The family's header and footer are left alone: `familyLanguage` has filled them, from the family's own words and the page's.
@@ -155,6 +159,7 @@ const paintActiveFilters = () => {
     ["count", state.count !== FILTER_DEFAULTS.count, ja() ? countName(Number(state.count), "ja") ?? state.count : state.count, FILTER_DEFAULTS.count],
     ["arrangement", state.arrangement !== FILTER_DEFAULTS.arrangement, ARRANGEMENTS.find((one) => one.id === state.arrangement)?.[language.lang] ?? say("arrangement"), FILTER_DEFAULTS.arrangement],
     ["used", state.used, say("used_yes"), FILTER_DEFAULTS.used],
+    ["origin", state.origin !== FILTER_DEFAULTS.origin, say(`origin_${state.origin}`), FILTER_DEFAULTS.origin],
     ["grouped", state.tab === "catalogue" && state.grouped, say("group_motif"), FILTER_DEFAULTS.grouped],
     ["by", ranked && state.by !== "score", say(`stat_${state.by}`), "score"],
     ["order", ranked && state.order !== "asc", say(`order_${state.order}`), "asc"],
@@ -198,6 +203,7 @@ const renderFilters = (view, find, found, total, anyShown = found.length > 0) =>
     count: facets(find("count")),
     arrangement: facets(find("arrangement")),
     used: find("used", { usedBy: true }).length,
+    origin: facets(find("origin")).origins,
   };
   const ringTotal = Object.entries(counts.frame.frames).filter(([id]) => id.startsWith("ring-")).reduce((sum, [, n]) => sum + n, 0);
   const frameLabel = { all: say("frame_all"), none: say("frame_none"), ring: say("frame_ring"), hexagon: say("frame_hexagon"), mokko: say("frame_mokko") };
@@ -228,6 +234,10 @@ const renderFilters = (view, find, found, total, anyShown = found.length > 0) =>
   });
   choiceRow($("used-row"), [["any", say("used_any"), undefined], ["yes", say("used_yes"), counts.used]], state.used ? "yes" : "any", (value) => {
     state.used = value === "yes";
+    refresh();
+  });
+  choiceRow($("origin-row"), ORIGIN_CHOICES.map((id) => [id, say(`origin_${id}`), id === "all" ? undefined : counts.origin[id] ?? 0]), state.origin, (value) => {
+    state.origin = value;
     refresh();
   });
   $("count").textContent = say("shown", { n: found.length, total });
@@ -310,6 +320,7 @@ const crestTile = (record, ranked, inFrames = 0) => {
   tile.append(make("span", { className: "pic" }, picture), make("span", { className: "label" }, make("span", { className: "name", textContent: nameOf(record) }), make("small", { textContent: ja() ? `${record.name.reading} · ${record.name.romaji}` : `${record.name.ja} · ${record.name.romaji}` })));
   tile.append(make("span", { className: "no", textContent: say("no_label", { n: record.no }) }));
   if (inFrames > 0) tile.append(make("span", { className: "in-frames", textContent: say("frames_badge", { n: inFrames }) }));
+  if (record.origin === "variant") tile.querySelector(".label").append(make("small", { className: "variant-mark", title: say("origin_variant_about"), textContent: say("origin_variant_mark") }));
   if (ranked && !redrawing) {
     const bar = make("span", { className: "meter" }, make("i"));
     bar.firstChild.style.width = `${record.stats.meter}%`;
@@ -595,7 +606,7 @@ const pressed = () => [...document.querySelectorAll("#parts-row [data-key]")].fi
 // What a chip finds in the catalogue: the choices that show every crest with its part.
 const filterOf = ({ kind, term: id }) => (kind === "part_frame" ? { frame: id.startsWith("ring-") ? "ring" : id } : kind === "part_motif" ? { kind: MOTIFS.find((one) => one.id === id).kind, motif: id } : kind === "part_count" ? { count: id } : kind === "part_arrangement" ? { arrangement: id } : { query: term(id).en });
 const showWith = (filter) => {
-  Object.assign(state, { query: "", frame: "all", kind: "all", motif: "all", count: "any", arrangement: "any", used: false, tab: "catalogue" }, filter);
+  Object.assign(state, { query: "", frame: "all", kind: "all", motif: "all", count: "any", arrangement: "any", used: false, origin: "all", tab: "catalogue" }, filter);
   refresh();
 };
 // The chips, the words under them and the two actions, for the part shown alone (or none).
@@ -728,6 +739,8 @@ const fillDetail = async (id, play = true) => {
   // Its catalogue number and its family, and the family's crests as a row of small tiles in the books' order, this one marked: a tap shows another without closing the card.
   const family = motifFamily(record.family);
   $("detail-family").textContent = `${say("no_label", { n: record.no })} · ${ja() ? `${family.ja}（${family.reading}）· ${family.en}` : `${family.en} · ${family.ja}（${family.reading}）`}`;
+  $("detail-origin").hidden = record.origin !== "variant";
+  $("detail-origin").textContent = `${say("origin_variant_mark")}: ${say("origin_variant_about")}`;
   const book = BOOK_LINKS[id] ?? [];
   $("detail-book").hidden = book.length === 0;
   $("detail-book").replaceChildren(...book.map(({ href, frame, page, row, col }, index) => {

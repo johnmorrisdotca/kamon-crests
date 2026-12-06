@@ -54,6 +54,10 @@ export const maruNiTsuta = defineCrest({
 
 export const maruNiDakiMyoga = defineCrest({
   id: "maru-ni-daki-myoga",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book's だきめうが (frame 42, right page, fourth row, third column) is the embracing ginger buds alone, their leaves closing a round, with no ring. Its plant comes from that cell, set in the package's medium ring (rule 6); the ring's weight was measured from a present-day picture (NOTICE.md).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の「だきめうが」（42コマ、右頁、四段目、右から三列目）は、葉が丸く閉じた抱き茗荷だけで、輪はありません。茗荷はその図から取り、このパッケージの中輪（ルール6）に入れています。輪の太さは今の絵から測ったものです（NOTICE.md）。",
+  },
   name: { en: "Embracing myoga in a circle", ja: "丸に抱き茗荷" },
   reading: "まるにだきみょうが",
   romaji: "maru ni daki myōga",

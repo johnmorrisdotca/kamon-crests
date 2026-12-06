@@ -204,6 +204,10 @@ const barsBuild = (c: Builder, bars: [number, number][]): void => {
 
 export const futatsuHikiryo = defineCrest({
   id: "futatsu-hikiryo",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book's two bars are in a ring, 七ッワリ二ッ引 (frame 43, left page, fourth row, third column), and there are no two bars alone. It is a plain geometric construction of two level bars. Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の二つ引は輪に入った「七ッワリ二ッ引」（43コマ、左頁、四段目、右から三列目）だけで、二つ引だけの図はありません。横の棒を二本並べた簡単な作図です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+  },
   measured: "The Wikimedia Commons picture Japanese Crest soroi Futatu Hiki, read along the upright line through the centre and across the bars in its own pixels (688 across): the bars 167 high each, the white between them 131, the whole 556 across and 465 high, so a bar is 0.300 of the width and the white 0.236, and the four outer corners stand 362 from the centre.",
   name: { en: "Two bars", ja: "二つ引両" },
   reading: "ふたつひきりょう",
@@ -224,6 +228,10 @@ export const futatsuHikiryo = defineCrest({
 
 export const mitsuHikiryo = defineCrest({
   id: "mitsu-hikiryo",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book's three bars are in a ring or a frame, or joined (frame 43, left page, second to fourth columns), and there are no three bars alone. It is a plain geometric construction of three level bars. Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の三つ引は、輪や枠に入ったもの、つないだものだけで（43コマ、左頁、右から二列目から四列目）、三つ引だけの図はありません。横の棒を三本並べた簡単な作図です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+  },
   measured: "The Wikimedia Commons picture Japanese Crest mitu Hikiryou, read along the upright line through the centre in its own pixels (688 across): the bars 150, 145 and 150 high and the two whites 10 each, the whole 556 across and 465 high, so the middle bar is 0.261 of the width, an outer one 0.270 and a white 0.018, and the four outer corners stand 362 from the centre.",
   name: { en: "Three bars", ja: "三つ引両" },
   reading: "みつひきりょう",

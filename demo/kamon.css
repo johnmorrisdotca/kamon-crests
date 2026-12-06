@@ -168,6 +168,7 @@ html { touch-action: manipulation; }
 /* A crest's catalogue number in the corner of its tile, like the number the books print beside the name, and the frame variants counted on the plain crest. */
 .tile .no, .tile .in-frames { position: absolute; top: 6px; font-size: .65rem; line-height: 1.2; color: var(--muted); font-variant-numeric: tabular-nums; }
 .tile .no { left: 8px; }
+.tile .variant-mark { justify-self: center; margin-top: 2px; padding: 0 6px; border: 1px dashed var(--muted); border-radius: 999px; font-size: .65rem; color: var(--muted); }
 .tile .in-frames { right: 6px; padding: 1px 6px; border: 1px solid var(--rule); border-radius: 999px; color: var(--ink); background: var(--surface); }
 #grouped-row button { min-width: 44px; }
 

@@ -96,6 +96,10 @@ export const sagariFuji = defineCrest({
 
 export const fujiNoMaru = defineCrest({
   id: "fuji-no-maru",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: no cell is captioned 藤の丸, and the wisteria wreaths on frame 32's right page are other crests. Its proportions are not recorded as measured from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳に「藤の丸」と書かれた図はなく、32コマ、右頁にある、藤を丸く並べた図は別の紋です。寸法を紋帳から測った記録はありません。",
+  },
   name: { en: "Wisteria wreath", ja: "藤の丸" },
   reading: "ふじのまる",
   romaji: "fuji no maru",
@@ -275,6 +279,10 @@ export const maruNiAgehacho = defineCrest({
 
 export const tonbo = defineCrest({
   id: "tonbo",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: there is no dragonfly on the と pages (frame 11, right page) nor on any other page looked through. Its proportions are not recorded as measured from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。「と」の頁（11コマ、右頁）にも、ほかに調べた頁にも、とんぼはありません。寸法を紋帳から測った記録はありません。",
+  },
   name: { en: "Dragonfly", ja: "蜻蛉" },
   reading: "とんぼ",
   romaji: "tonbo",

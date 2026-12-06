@@ -5,7 +5,7 @@ import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "nod
 
 import type { CrestRecord } from "../src/manifest.types.ts";
 import { staticSvg } from "../src/render.ts";
-import { ARRANGEMENTS, FRAMES, MOTIFS, TURNS } from "../src/parts.ts";
+import { ARRANGEMENTS, FRAMES, MOTIFS, ORIGINS, TURNS } from "../src/parts.ts";
 import { make } from "./construct/make.ts";
 import { statsOf } from "./construct/stats.ts";
 import { stepsModuleSource } from "./steps-module.ts";
@@ -157,6 +157,7 @@ export { svg };
     base: placeOf(def.id).base,
     variantKind: placeOf(def.id).variantKind,
     variantRank: placeOf(def.id).variantRank,
+    origin: def.variantSource === undefined ? "book" : "variant",
     frame: def.frame,
     motifs: def.motifs,
     families: def.families,
@@ -171,7 +172,7 @@ export { svg };
     ...(redrawing ? { redrawing: true } : {}),
   });
   const place = placeOf(def.id);
-  lines.push(`| ${numbers[def.id]} | \`${def.id}\` | ${def.name.ja} | ${def.name.en} | ${place.family} | ${place.variantKind} | ${def.frame} | ${def.motifs.map((use) => `${use.motif} ×${use.count}`).join(", ")} | ${bytesOf(svg)} |`);
+  lines.push(`| ${numbers[def.id]} | \`${def.id}\`${def.variantSource === undefined ? "" : " *variant*"} | ${def.name.ja} | ${def.name.en} | ${place.family} | ${place.variantKind} | ${def.frame} | ${def.motifs.map((use) => `${use.motif} ×${use.count}`).join(", ")} | ${bytesOf(svg)} |`);
 }
 
 writeBookStates(built.map(({ def }) => ({ id: def.id, no: numbers[def.id], source: def.source })));
@@ -272,7 +273,7 @@ writeFileSync(
   "docs/catalogue.md",
   `# The catalogue
 
-${built.length} crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. \`No\` is a crest's catalogue number: given once, in this order, and never changed. Written by \`pnpm data\`; do not edit it by hand.
+${built.length} crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. \`No\` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (\`origin: "variant"\`); its provenance names the cells its parts come from. Written by \`pnpm data\`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -299,14 +300,14 @@ the crest's diameter, 0.087 at the median; the white between ring and motif is 0
 the motif reaches 0.77 to 0.80 of the outer radius. So a medium ring is 16.8 on the 192 of the layout circle, the white inside it 3.5,
 and a ringed motif is drawn to the ring's inside less that white. A thin ring is a thirtieth of the diameter.
 
-${built.map(({ def, construction }) => `## ${def.name.en} \u00b7 ${def.name.ja} (\`${def.id}\`)\n\n${def.construction.en}\n\n${def.construction.ja}\n\n${def.note === undefined ? "" : `Note: ${def.note.en} (${def.note.ja})\n\n`}${def.measured === undefined ? "" : `${def.source?.compared === true ? "Compared" : "Measured"}: ${def.measured}\n\n`}${def.source === undefined ? "" : `${def.source.compared === true ? "Compared with" : def.source.measured === true ? "Measured from" : "Drawn from"} ${def.source.title} (${def.source.titleEn}), [NDL ${def.source.url.split("/").pop()}](${def.source.url}), frame ${def.source.frame}, ${def.source.place.en} (${def.source.place.ja}); public domain (保護期間満了); read ${def.source.read}.\n\n`}${construction.guides.length} guides, ${construction.shapes.length} shapes, ${construction.steps.length} steps.`).join("\n\n")}
+${built.map(({ def, construction }) => `## ${def.name.en} \u00b7 ${def.name.ja} (\`${def.id}\`)\n\n${def.construction.en}\n\n${def.construction.ja}\n\n${def.note === undefined ? "" : `Note: ${def.note.en} (${def.note.ja})\n\n`}${def.measured === undefined ? "" : `${def.source?.compared === true ? "Compared" : "Measured"}: ${def.measured}\n\n`}${def.source === undefined ? "" : `${def.source.compared === true ? "Compared with" : def.source.measured === true ? "Measured from" : "Drawn from"} ${def.source.title} (${def.source.titleEn}), [NDL ${def.source.url.split("/").pop()}](${def.source.url}), frame ${def.source.frame}, ${def.source.place.en} (${def.source.place.ja}); public domain (保護期間満了); read ${def.source.read}.\n\n`}${def.variantSource === undefined ? "" : `Variant: ${def.variantSource.en} (${def.variantSource.ja})\n\n`}${construction.guides.length} guides, ${construction.shapes.length} shapes, ${construction.steps.length} steps.`).join("\n\n")}
 `,
 );
 
 // Every Japanese string in the data, with its English, for the reviewer.
 const ja: string[] = [];
 const row = (where: string, jaText: string, enText: string): void => void ja.push(`| ${where} | ${jaText.replace(/\|/g, "\\|")} | ${enText.replace(/\|/g, "\\|")} |`);
-for (const group of [FRAMES, MOTIFS, ARRANGEMENTS, TURNS]) {
+for (const group of [FRAMES, MOTIFS, ARRANGEMENTS, TURNS, ORIGINS]) {
   for (const one of group) {
     row(`term \`${one.id}\``, `${one.ja} (${one.reading})`, one.en);
     row(`term \`${one.id}\` about`, one.about.ja, one.about.en);
@@ -318,6 +319,7 @@ for (const { def } of built) {
   row(`\`${def.id}\` construction`, def.construction.ja, def.construction.en);
   if (def.note !== undefined) row(`\`${def.id}\` note`, def.note.ja, def.note.en);
   if (def.source !== undefined) row(`\`${def.id}\` source, place`, def.source.place.ja, def.source.place.en);
+  if (def.variantSource !== undefined) row(`\`${def.id}\` variant source`, def.variantSource.ja, def.variantSource.en);
   for (const family of def.families) row(`\`${def.id}\` family`, `${family.ja}${family.reading === undefined ? "" : ` (${family.reading})`}`, family.en);
   for (const user of USED_BY[def.id] ?? []) {
     row(`\`${def.id}\` used by`, user.name.ja, user.name.en);

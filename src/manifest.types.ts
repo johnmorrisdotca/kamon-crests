@@ -135,6 +135,21 @@ export interface CrestStats {
 export type VariantKind = "base" | "form" | "tone" | "count" | "frame" | "arrangement" | "combination" | "house";
 
 /**
+ * Where a crest comes from: `book` for a crest with its own cell in the 1892 crest book (NDL 780550), `variant` for one with no cell of
+ * its own there, put together from parts drawn from the book or from a plain construction. `ORIGINS` in `/parts` names them in both
+ * languages, and `findCrests({ origin })` in `/search` filters by them.
+ *
+ * @example
+ * ```ts
+ * import { manifest, type CrestOrigin } from "@johnmorrisdotca/kamon-crests/manifest";
+ *
+ * const origin: CrestOrigin | undefined = manifest("janome")?.origin;
+ * console.log(origin); // "book"
+ * ```
+ */
+export type CrestOrigin = "book" | "variant";
+
+/**
  * One of the seven chapters of the crest books: plants, animals, nature and sky, objects, buildings, patterns and shapes, characters.
  *
  * @example
@@ -216,6 +231,8 @@ export interface CrestRecord {
   variantKind: VariantKind;
   /** Its place among the crests of its family that are of its kind, from 1. */
   variantRank: number;
+  /** Where it comes from: `book` when it has its own cell in the 1892 crest book, `variant` when it has none. */
+  origin: CrestOrigin;
   /** A frame's id: "none", "ring-thin", "ring-medium", "hexagon", "mokko". */
   frame: string;
   motifs: MotifUse[];

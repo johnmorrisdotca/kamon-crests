@@ -10,7 +10,7 @@ Follow [docs/guides/draw-a-crest.md](../../../docs/guides/draw-a-crest.md); this
 ## 1. Know what you are drawing
 
 - The crest's Japanese name, romaji and tier, from `docs/coverage.md`.
-- Its cell in the 1892 book: frame, left or right page, row, column. If the person has not given it, help them find it: search `docs/provenance.md` for crests of the same family to find nearby frames. **If there is no book cell, stop and say so. It is not drawn.**
+- Its cell in the 1892 book: frame, left or right page, row, column. If the person has not given it, help them find it: search `docs/provenance.md` for crests of the same family to find nearby frames. **If there is no book cell for the crest itself, it can only be a variant:** built from parts already drawn from book cells (a book-drawn motif in the package's standard ring, rule 6) or from a plain geometric construction, and marked with `variantSource` (English and Japanese: plainly that it has no cell, and the book cells of its parts). If its parts are not in the book either, stop and say so: it is not drawn.
 - The closest crest already drawn (search `docs/catalogue.md` and `scripts/crests/`). Read its build and follow its pattern; reuse its motif's build where the crest is that motif in a frame or another count.
 
 ## 2. The source rule (a licence rule)
@@ -22,7 +22,7 @@ Follow [docs/guides/draw-a-crest.md](../../../docs/guides/draw-a-crest.md); this
 ## 3. Build
 
 - Strike the guides first (`c.guideCircle`, `c.guideLine`), then the fills in the order they would be inked. A white line is a gap between two fills. No Bézier curves, no strokes. Holes use the even-odd rule.
-- Names, reading (hiragana), houses and construction note in English and Japanese; cite the book cell in `source`.
+- Names, reading (hiragana), houses and construction note in English and Japanese; cite the book cell in `source`, or for a variant the cells of its parts in `variantSource` (a variant's `source`, if it has one, is the cell its main part is measured from, never a cell of its own).
 - `pnpm data` (never hand-edit generated files), then `pnpm pictures`, then `pnpm check`. Fix until `pnpm check` passes.
 
 ## 4. The sheet
