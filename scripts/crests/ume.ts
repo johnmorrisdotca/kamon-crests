@@ -3,6 +3,8 @@ import { yokomiUmeBuild } from "./drawn/yokomi-ume.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { yaeUmeBuild, utenaPlumBuild, nozokiPlumBuild, nejiPlumBuild, yaeMukoUmeBuild, mitsumoriUmeBuild, mitsuYoseUraUmeBuild, kageNejiUmeBuild, chuKageEbiraUmeBuild } from "./drawn/ume.ts";
 import { defineCrest } from "./util.ts";
+import { wariUmebachiBuild } from "./drawn/wari-umebachi.ts";
+import { mukoUmeKuzushiBuild } from "./drawn/muko-ume-kuzushi.ts";
 
 export const yaeUme = defineCrest({
   id: "yae-ume",
@@ -194,6 +196,44 @@ export const yokomiUme = defineCrest({
   measured: "Frame 25 L1 C1 shows a fan of nine stamens above three near petals. The outer petals reach nearly 90 units from the centre on both sides. The front petal is 78 units wide and 58 high. The rear lobes and near side petals are balanced by reflection. The stalk, deliberately inclined to the right in the print, retains that turn.",
   source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "left page, first row, first column from the right: 横見むめ", ja: "左頁、一段目、右から一列目「横見むめ」" }, read: "2026-11-29", measured: true },
   build: yokomiUmeBuild,
+});
+
+export const wariUmebachi = defineCrest({
+  id: "wari-umebachi",
+  name: { en: "Split plum bowl", ja: "割り梅鉢" },
+  reading: "わりうめばち",
+  romaji: "wari umebachi",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["divided plum bowl", "割梅鉢", "ワリむめばち"],
+  source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "left page, fourth row, third column from the right: ワリむめばち (measured, and drawn with compass and ruler)", ja: "左頁、四段目、右から三列目「ワリむめばち」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-06", measured: true },
+  measured:
+    "The 1892 crest book's ワリむめばち (frame 24, left page, row 4, third column from the right), printed in outline; here the petals, the middle disc, the stalks and the pointed bars are solid ink, with a white line 2 wide wherever two parts meet in the print. Scale: a circle fitted to the middle of the printed round has radius 151.3 pixels in the full-size scan, 1.61 pixels to the unit, which sets the round at 94. The round is parted into five petals by five lines ruled in from it, at 21, 90, 164, 242.5 and 306.5 degrees in the print; here they are a fifth of a turn apart with one straight up, so the lower left parting is 8.5 degrees from the print's and the others 3 or less. Each parting ends at a corner 61 to 67 from the centre, where two petals' inner edges meet; an inner edge bows toward the centre and comes within 39.6 to 49.1 of it, 44 on average. Here each inner edge lies on a circle of radius 102 whose centre stands 146 from the middle, which comes within 44 of the centre and meets its neighbours 63 out. The middle disc has radius 17.6 to 19.8 in the print; here it is 18 with a white line round it. From it the print rules a band to the middle of each petal, 10 to 13 wide; here each stalk is 10 wide and stops a white line short of its petal. Toward each parting the print has a short outlined shape with five sides, which the book does not name: it begins 10 to 15 wide at the middle disc, widens by about 2 to two shoulders 39 out and ends 41 to 45 out, its end blunt or slightly rounded. Here each is a pointed bar that begins 10 wide, has shoulders 14 wide at 39 and is ruled to a point at 45. These widths are between the middles of the printed lines, so the print's shapes look a line wider than ours. The stalks and bars begin 10 wide and a white line clear of the middle disc, so that white is left between them there, where the print's nearly touch. The dot printed at the centre is left out. No other drawing was looked at for this crest.",
+  construction: {
+    en: "A round is parted into five petals. Each petal's outer edge lies on the round, and its inner edge on a large circle whose centre stands outside the round, so the edge bows toward the middle; white lines ruled in from the round part the petals, one of them straight up. A small disc lies in the middle. A stalk is ruled from it to each petal, and stops a white line short of both. Toward each parting lies a short pointed bar: it begins beside the middle disc, widens a little to two shoulders and is ruled from them to a point. One petal with its stalk and one pointed bar are struck, and each is stepped round the centre by fifths of a turn until there are five.",
+    ja: "一つの円を五枚の花びらに分けます。花びらの外側の縁は、この円の上にあります。内側の縁は、この円の外に中心がある大きな円の上にあり、中央に向かってふくらみます。花びらと花びらの間は、最初の円の縁から中へ定規で引いた白い線で分け、その一本を真上に置きます。中央に小さな円を置きます。中央の円からそれぞれの花びらへ、定規で茎を引きます。茎は、中央の円からも花びらからも少し離して止め、間に細い白を残します。花びらの間の白い線に向けて、先のとがった短い棒を一本ずつ置きます。棒は中央の円のそばから始まり、少し広がって二つの肩になり、肩からとがった先まで定規で引きます。花びらと茎と棒を一つずつ作図し、5分の1回転ずつ回して、中心のまわりに五組並べます。",
+  },
+  build: wariUmebachiBuild,
+});
+
+export const mukoUmeKuzushi = defineCrest({
+  id: "muko-ume-kuzushi",
+  name: { en: "Stylised front-facing plum blossom", ja: "向こう梅崩し" },
+  reading: "むこううめくずし",
+  romaji: "mukō ume kuzushi",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["muko ume kuzushi", "むかふ梅くづし"],
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, third row, first column from the right: むかふ梅くづし (measured, and drawn with compass and ruler)", ja: "右頁、三段目、右から一列目「むかふ梅くづし」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-06", measured: true },
+  measured:
+    "The 1892 crest book's むかふ梅くづし (frame 25, right page, row 3, first column from the right), printed in outline: five pointed petals, each drawn with a double outline, round a large circle filled with fine rays about a small circle. Here the band between a petal's two outlines is solid ink, so that the petals read as the print's do, open inside; the large circle and the small one are rings 2 wide, and the rays are ink lines 2 wide on the white between them, as in the print. Scale: the five petal points stand 157 to 166 pixels from the centre in the full-size scan, four of them 163 to 166; they are set here at 94, 1.745 pixels to the unit. The outer outline of the top petal, the average of its two sides, stands 30.4, 26.5, 21.6, 15.6 and 8.6 from its axis at heights 50, 60, 70, 80 and 88; here each side lies on a circle of radius 73 about a point 40 to the far side of the axis and 33 up, which gives 31.0, 27.8, 22.9, 15.9 and 8.0. The print's top petal leans about 4 units to the left; here every petal is upright on its axis. The outlines of neighbouring petals meet 55 to 60 from the centre in the print and 54.7 here. A petal's inner outline runs 8 to 9 inside the outer one and comes to its own point about 82 up; here the band is 8 wide and the inner point is 84 up. The large circle has radius 47 in the print; here it is a ring from 45 to 47, which the petals' bands run into. The small circle has radius 13; here it is a ring from 12 to 14. The print has 31 or 32 rays, ruled by hand at uneven angles from about 16 to about 37; here there are 32 at equal angles, from 18 to 37, begun a little farther out so that white is left between them. The dot printed at the centre is left out. No other drawing was looked at for this crest.",
+  construction: {
+    en: "Five pointed petals stand round a large disc, the first straight up. Each petal is what two equal circles share, and is drawn as a band along its edge with the inside left white. The disc is drawn as a ring, which the petals' bands run into. Inside it, thirty-two rays are ruled out from near the middle at equal angles, and a small ring lies in the middle. One petal is struck and stepped round the centre by fifths of a turn until there are five.",
+    ja: "大きな円のまわりに、先のとがった花びらを五枚並べます。一枚目は真上に置きます。各花びらは、同じ大きさの二つの円が重なった部分の形です。縁に沿った帯だけを描き、内側は白く残します。大きな円は輪として描き、花びらの帯をその輪につなげます。輪の中には、中央の近くから外へ、線を等しい角度で32本、定規で引きます。中央には小さな輪を置きます。花びらを一枚作図し、5分の1回転ずつ回して、中心のまわりに五枚並べます。",
+  },
+  build: mukoUmeKuzushiBuild,
 });
 
 export const kenUmebachi = defineCrest({

@@ -18,6 +18,10 @@ All notable changes to this project are written here. The format follows
 
 - **剣梅鉢 (`ken-umebachi`).** The sword plum bowl: five discs round a small middle disc, a stalk to each, and a sword blade between each pair of discs. Measured from frame 24 of the 1892 crest book.
 
+- **割り梅鉢 (`wari-umebachi`).** The split plum bowl: a round parted into five petals, with a stalk to each petal and a short pointed bar toward each parting. Measured from frame 24 of the 1892 crest book.
+
+- **向こう梅崩し (`muko-ume-kuzushi`).** The stylised front-facing plum blossom: five pointed petals drawn as bands round a ring of thirty-two rays. Measured from frame 25 of the 1892 crest book.
+
 ### Changed
 
 - **The clematis family's base form is now 鉄線 (`tessen`), the plain six-petal clematis,** in place of 八重鉄線 (`yae-tessen`). The family's crests are listed and described from the plain form; no drawing changes.
