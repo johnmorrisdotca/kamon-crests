@@ -1,6 +1,6 @@
 # The catalogue
 
-951 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+952 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -663,6 +663,7 @@
 | 314 | `maru-ni-hana-fundo` | 丸に花分銅 | Flower scale weight in a circle | fundo | form | ring-medium | weight ×1 | 951 |
 | 645 | `chukage-fundo` | 中陰分銅 | Outlined scale weight | fundo | tone | none | weight ×1 | 513 |
 | 622 | `kokumochi-mitsu-fundo` | 石持ち三つ分銅 | Three scale weights on a black disc | fundo | arrangement | none | weight ×3 | 515 |
+| 953 | `ippon-hei` | 一本幣 | Single gohei wand | hei | base | none | hei ×1 | 2480 |
 | 439 | `futatsu-heishi` | 二つ瓶子 | Two sake flasks | heishi | base | none | sake-flask ×2 | 3742 |
 | 846 | `maru-ni-heishi` | 丸に瓶子 | Sake flask in a circle | heishi | arrangement | ring-medium | sake-flask ×1 | 1759 |
 | 847 | `mitsu-heishi` | 三つ瓶子 | Three sake flasks | heishi | arrangement | none | sake-flask ×3 | 4420 |

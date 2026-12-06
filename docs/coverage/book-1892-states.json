@@ -832,7 +832,10 @@
       ]
     },
     "10-L-2-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "ippon-hei"
+      ]
     },
     "10-L-3-1": {
       "status": "drawn",
@@ -6543,8 +6546,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 876,
-      "missing": 337,
+      "drawn": 877,
+      "missing": 336,
       "held": 83
     },
     "frames": {
@@ -6580,8 +6583,8 @@
       },
       "10": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 8,
+        "drawn": 25,
+        "missing": 7,
         "held": 0
       },
       "11": {
@@ -6858,8 +6861,8 @@
       },
       "10L": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 6,
+        "drawn": 11,
+        "missing": 5,
         "held": 0
       },
       "11R": {
