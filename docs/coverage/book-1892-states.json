@@ -4748,7 +4748,10 @@
       ]
     },
     "34-L-4-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kiku-tessen"
+      ]
     },
     "34-L-4-4": {
       "status": "held"
@@ -6527,8 +6530,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 871,
-      "missing": 342,
+      "drawn": 872,
+      "missing": 341,
       "held": 83
     },
     "frames": {
@@ -6708,8 +6711,8 @@
       },
       "34": {
         "cells": 32,
-        "drawn": 15,
-        "missing": 16,
+        "drawn": 16,
+        "missing": 15,
         "held": 1
       },
       "35": {
@@ -7130,8 +7133,8 @@
       },
       "34L": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 7,
+        "drawn": 9,
+        "missing": 6,
         "held": 1
       },
       "35R": {

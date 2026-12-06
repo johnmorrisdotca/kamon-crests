@@ -1049,6 +1049,7 @@ The other hawk-feather crests were redrawn from their own cells of the 1892 cres
 太閤桐 (`taiko-kiri`) was measured from frame 38 of the 1892 crest book (left page, second row, fourth column from the right).
 抱き沢瀉 (`daki-omodaka`) was measured from frame 14 of the 1892 crest book (right page, fourth row, second column from the right).
 三つ扇 (`mitsu-ogi`) was measured from frame 35 of the 1892 crest book (left page, fourth row, first column from the right).
+菊鉄線 (`kiku-tessen`) was measured from frame 34 of the 1892 crest book (left page, fourth row, third column from the right, きくてつせん).
 
 ## Not copyright: two notes on the crests themselves
 
