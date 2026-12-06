@@ -293,7 +293,7 @@ export class Builder {
     const places = (this.places[part] ??= []);
     const key = `${place.turn} ${place.flip}`;
     if (place.turn !== undefined && !places.includes(key)) places.push(key);
-    this.shapes.push({ part, kind: "fill", d: placed.d(this.decimals), ...(rule === undefined ? {} : { rule }), group: this.nextGroup(), unit: place.turn === undefined ? 0 : places.indexOf(key) + 1, ...place });
+    this.shapes.push({ part, kind: "fill", d: placed.clockwise(rule === "evenodd", this.decimals).d(this.decimals), ...(rule === undefined ? {} : { rule }), group: this.nextGroup(), unit: place.turn === undefined ? 0 : places.indexOf(key) + 1, ...place });
   }
 
   stroke(part: string, path: Path, width: number, cap?: "butt"): void {

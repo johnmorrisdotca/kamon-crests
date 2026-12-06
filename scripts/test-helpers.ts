@@ -1,5 +1,7 @@
 // What the tests use to look inside a crest's SVG: its paths' coordinates, with no DOM.
 
+import { Path } from "./construct/geo.ts";
+
 /** The tags and attributes of a crest's SVG, as plain data. */
 export interface Tag {
   name: string;
@@ -370,4 +372,50 @@ export const notFullLength = (construction: Pick<Laid, "guides">, within = 0.05)
   }
 
   return count;
+};
+
+/** Some path data as the builder's `Path`, every point absolute: moves, lines, circular arcs, cubic curves and closes. */
+export const pathOf = (d: string): Path => {
+  const tokens = d.match(/[A-Za-z]|-?\d*\.?\d+(?:e-?\d+)?/g) ?? [];
+  const path = new Path();
+  let i = 0;
+  let at: XY = [0, 0];
+  let start: XY = [0, 0];
+  let command = "";
+  const take = (): number => Number(tokens[i++]);
+  while (i < tokens.length) {
+    if (/^[A-Za-z]$/.test(tokens[i])) command = tokens[i++];
+    const rel = command === command.toLowerCase();
+    const k = command.toLowerCase();
+    const point = (): XY => {
+      const p: XY = [take(), take()];
+
+      return rel ? [at[0] + p[0], at[1] + p[1]] : p;
+    };
+    if (k === "z") {
+      path.Z();
+      at = start;
+    } else if (k === "m") {
+      at = point();
+      start = at;
+      path.M(at);
+      command = rel ? "l" : "L";
+    } else if (k === "l") path.L((at = point()));
+    else if (k === "h") path.L((at = [take() + (rel ? at[0] : 0), at[1]]));
+    else if (k === "v") path.L((at = [at[0], take() + (rel ? at[1] : 0)]));
+    else if (k === "a") {
+      const r = take();
+      take();
+      take();
+      const large = take() as 0 | 1;
+      const sweep = take() as 0 | 1;
+      path.A(r, large, sweep, (at = point()));
+    } else if (k === "c") {
+      const a = point();
+      const b = point();
+      path.C(a, b, (at = point()));
+    } else throw new Error(`pathOf: ${command} is not a move, a line, an arc, a curve or a close`);
+  }
+
+  return path;
 };

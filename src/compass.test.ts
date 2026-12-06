@@ -8,7 +8,7 @@
 import { describe, expect, it } from "vitest";
 
 import { Path } from "../scripts/construct/geo";
-import { clockOf, notFullLength, offGuides, piecesOf, unanchored, unstruck } from "../scripts/test-helpers";
+import { clockOf, notFullLength, offGuides, pathOf, piecesOf, unanchored, unstruck } from "../scripts/test-helpers";
 import { CREST_IDS } from "./data/ids.data";
 import { STEP_LOADERS } from "./data/loaders.data";
 import { MANIFEST } from "./manifest";
@@ -107,6 +107,25 @@ describe("the compact path writer", () => {
       [...guides, ...shapes].some(({ d }) => hasZeroLengthSegment(d))).map(([id]) => id);
 
     expect(affected).toEqual([]);
+  });
+
+  it("traces every outline clockwise on the page and its holes the other way (rule 11), leaving the fill as it was", () => {
+    const anticlockwise = new Path().M([10, 5]).A(5, 0, 0, [0, 5]).A(5, 0, 0, [10, 5]).Z();
+    expect(anticlockwise.clockwise().d()).toBe("M10 5a5 5 0 0 1-10 0 5 5 0 0 1 10 0z");
+    const ring = new Path().M([20, 10]).A(10, 0, 1, [0, 10]).A(10, 0, 1, [20, 10]).Z().M([15, 10]).A(5, 0, 0, [5, 10]).A(5, 0, 0, [15, 10]).Z();
+    expect(ring.clockwise()).toBe(ring);
+    const apart = new Path().M([0, 0]).L([10, 0]).L([10, 10]).Z().M([30, 0]).L([30, 10]).L([40, 10]).Z();
+    expect(apart.clockwise().d()).toMatch(/^M0 0h10v10z/);
+    expect(apart.clockwise().d()).not.toBe(apart.d());
+    expect(apart.clockwise().clockwise().d()).toBe(apart.clockwise().d());
+    const turned = constructions.flatMap(([id, { shapes }]) =>
+      shapes.filter((shape) => {
+        const path = pathOf(shape.d);
+
+        return shape.kind === "fill" && path.clockwise(shape.rule === "evenodd", 3) !== path;
+      }).map(() => id));
+
+    expect(turned).toEqual([]);
   });
 });
 

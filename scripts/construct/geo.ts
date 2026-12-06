@@ -143,6 +143,106 @@ export class Path {
     return out;
   }
 
+  /**
+   * The path with each outline going clockwise on the page (rule 11), its holes the other way. A subpath that goes the wrong way is
+   * run backwards from the same start.
+   */
+  clockwise(evenOdd = false, decimals = 2): Path {
+    const loops: PathSegment[][] = [];
+    for (const c of this.cmds) {
+      if (c.c === "M") loops.push([c]);
+      else loops.at(-1)?.push(c);
+    }
+    // Measured on the points as they are written, so the written path reads the same way round.
+    const k = 10 ** decimals;
+    const n = (v: number): number => Math.round(v * k) / k;
+    const rounded = (p: Pt): Pt => [n(p[0]), n(p[1])];
+    const ends = (loop: PathSegment[]): Pt[] => loop.flatMap((c) => (c.c === "Z" ? [] : [rounded(c.p)]));
+    const cross = (a: Pt, b: Pt): number => a[0] * b[1] - b[0] * a[1];
+    const area = (loop: PathSegment[]): number => {
+      const at = ends(loop);
+      let sum = cross(at.at(-1) ?? [0, 0], at[0] ?? [0, 0]);
+      loop.forEach((c, i) => {
+        if (i === 0 || c.c === "Z" || c.c === "M") return;
+        const a = at[i - 1];
+        if (c.c === "C") sum += cross(a, rounded(c.a)) + cross(rounded(c.a), rounded(c.b)) + cross(rounded(c.b), rounded(c.p));
+        else sum += cross(a, rounded(c.p));
+        if (c.c === "A") {
+          const r = c.r;
+          const half = Math.asin(Math.min(1, dist(a, rounded(c.p)) / (2 * r)));
+          const angle = c.large === 1 ? 2 * Math.PI - 2 * half : 2 * half;
+          sum += (c.sweep === 1 ? 1 : -1) * r * r * (angle - Math.sin(angle));
+        }
+      });
+
+      return sum;
+    };
+    // Loops whose boxes meet are one outline with its holes: they turn round together, so the fill never changes. Each group goes
+    // the way its largest loop should, and loops apart from it (the halves of a mirrored part) are set on their own.
+    const box = (loop: PathSegment[]): [number, number, number, number] => {
+      const at = ends(loop);
+      const pts: Pt[] = [...at];
+      loop.forEach((c, i) => {
+        if (c.c === "C") pts.push(c.a, c.b);
+        if (c.c !== "A" || i === 0) return;
+        const a = at[i - 1];
+        const h = dist(a, c.p) / 2;
+        const k = (Math.sqrt(Math.max(0, c.r * c.r - h * h)) / (h || 1)) * (c.large === c.sweep ? -1 : 1);
+        const m = mid(a, c.p);
+        const o: Pt = [m[0] - (k * (c.p[1] - a[1])) / 2, m[1] + (k * (c.p[0] - a[0])) / 2];
+        const a0 = Math.atan2(a[1] - o[1], a[0] - o[0]);
+        let sweep = Math.atan2(c.p[1] - o[1], c.p[0] - o[0]) - a0;
+        if (c.sweep === 1 && sweep < 0) sweep += 2 * Math.PI;
+        if (c.sweep === 0 && sweep > 0) sweep -= 2 * Math.PI;
+        for (let t = 1; t < 64; t += 1) pts.push([o[0] + c.r * Math.cos(a0 + (sweep * t) / 64), o[1] + c.r * Math.sin(a0 + (sweep * t) / 64)]);
+      });
+      const xs = pts.map((q) => q[0]);
+      const ys = pts.map((q) => q[1]);
+
+      return [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)].map((v) => Math.round(v * 100) / 100) as [number, number, number, number];
+    };
+    const boxes = loops.map(box);
+    const group = loops.map((_, i) => i);
+    const root = (i: number): number => (group[i] === i ? i : (group[i] = root(group[i])));
+    boxes.forEach((p, i) => boxes.forEach((q, j) => {
+      if (j > i && p[0] <= q[2] + 1 && q[0] <= p[2] + 1 && p[1] <= q[3] + 1 && q[1] <= p[3] + 1) group[root(j)] = root(i);
+    }));
+    const areas = loops.map(area);
+    const flip = new Set<number>();
+    // With the even-odd rule the way round never changes the fill, so each loop is set by how many loops hold it: none or two, an outline.
+    const inside = (i: number): number => boxes.filter((q, j) => j !== i && q[0] <= boxes[i][0] && q[1] <= boxes[i][1] && q[2] >= boxes[i][2] && q[3] >= boxes[i][3]).length;
+    if (evenOdd) loops.forEach((_, i) => (areas[i] < 0) === (inside(i) % 2 === 0) && flip.add(i));
+    else for (const r of new Set(loops.map((_, i) => root(i)))) {
+      const members = loops.map((_, i) => i).filter((i) => root(i) === r);
+      const largest = members.reduce((best, i) => (Math.abs(areas[i]) > Math.abs(areas[best]) * (1 + 1e-6) ? i : best), members[0]);
+      if (areas[largest] < 0) for (const i of members) flip.add(i);
+    }
+    if (flip.size === 0) return this;
+    const out = new Path();
+    loops.forEach((loop, n) => {
+      if (!flip.has(n)) {
+        out.cmds.push(...loop);
+        return;
+      }
+      const at = ends(loop);
+      const first = at[0];
+      const last = at.at(-1) ?? first;
+      out.M(first);
+      if (dist(first, last) > 1e-9) out.L(last);
+      for (let i = loop.length - 1; i >= 1; i -= 1) {
+        const c = loop[i];
+        if (c.c === "Z" || c.c === "M") continue;
+        const to = at[i - 1];
+        if (c.c === "C") out.C(c.b, c.a, to);
+        else if (c.c === "A") out.A(c.r, c.large, (1 - c.sweep) as 0 | 1, to);
+        else out.L(to);
+      }
+      out.Z();
+    });
+
+    return out;
+  }
+
   /** The same path run backwards: the first subpath's way round reversed. Needed to cut a hole with the non-zero rule. */
   get points(): Pt[] {
     return this.cmds.flatMap((c) => (c.c === "Z" ? [] : [c.p]));
