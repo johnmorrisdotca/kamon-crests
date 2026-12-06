@@ -400,7 +400,7 @@ const MOTIF_FAMILY: Record<string, string> = {
  * one in a ring; the two 竪 crests set their bars upright, which the parts do not record; 丸に一つ引両 has one bar where its family
  * has two; 松皮菱 is a lozenge cut in steps, not a count of three; 加賀梅鉢 is the Maeda house's plum bowl. The rim of
  * 永楽銭 is part of the coin, whose inscription differs from 四文銭. 丸に梅鉢's own cell has a small middle disc and five small pentagons
- * that the plain 梅鉢's has not.
+ * that the plain 梅鉢's has not. 三つ割り菊 is drawn in its cell's thin ring, so 丸に三つ割り菊 has no plain twin without a frame.
  */
 const KIND_OF: Record<string, VariantKind> = {
   "maru-ni-ume-bachi": "form",
@@ -437,6 +437,8 @@ const KIND_OF: Record<string, VariantKind> = {
   "itowa-ni-mitsu-sangai-bishi": "arrangement",
   "mamezo-kiri": "arrangement",
   "futokage-hanabishi": "tone",
+  "kage-kiku-bishi": "tone",
+  "kage-mitsu-wari-giku": "tone",
   "maru-ni-mitsu-ishi": "arrangement",
   "maru-ni-sumitate-yotsume-ishi": "arrangement",
   "maru-ni-kumiawase-igeta": "arrangement",
@@ -518,6 +520,7 @@ const KIND_OF: Record<string, VariantKind> = {
   "kiku-no-maru": "form",
   "kiku-eda-maru": "form",
   "hashiki-giku": "form",
+  "maru-ni-mitsu-wari-giku": "form",
   "mokko-ni-agehacho": "form",
 };
 
@@ -528,6 +531,7 @@ const TWIN_OF: Record<string, string> = {
   "maru-ni-igeta": "igeta",
   "maru-ni-kiku-bishi": "kiku-bishi",
   "maru-ni-juroku-yae-giku": "juroku-yae-giku",
+  "itowa-ni-kiku-bishi": "kiku-bishi",
   "maru-ni-chigai-takanoha": "chigai-takanoha",
   "maru-ni-hitotsu-bishi": "hitotsu-bishi",
   "maru-ni-mitsuba-aoi": "mitsuba-aoi",
