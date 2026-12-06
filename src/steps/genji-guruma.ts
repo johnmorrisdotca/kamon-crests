@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"A cart wheel: a rim in eight parts, a ring of eight felloes inside it, eight spokes that widen outwards from the hub to the felloes, and a hub. The rim's joins stand over the spokes, and each felloe carries one spoke in its middle.","ja":"牛車の車輪です。八つに分かれた外輪、その内側の八つの輪木、轂から輪木まで外へ向かって広がる八本の輻、そして轂でできます。外輪の継ぎ目は輻の真上にあり、輪木はそれぞれ真ん中に輻を一本受けます。"};
+const description: { en: string; ja: string } = {"en":"A cart wheel: a rim in eight parts, a ring of eight felloes inside it, eight spokes that widen outwards from the hub to the felloes, and a hub. The rim's joins lie on the lines of the spokes, and one spoke meets each felloe in its middle.","ja":"牛車の車輪です。八つに分かれた外輪、その内側の八つの輪木、轂から輪木へ向かって外へ広がる八本の輻、そして轂でできます。外輪の継ぎ目は輻の延長線上にあり、輪木のそれぞれの真ん中に、輻が一本つながります。"};
 
 export default construction;
 export { construction, description };

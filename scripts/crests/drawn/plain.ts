@@ -148,15 +148,15 @@ export const shippoBuild = (c: Builder, part: string, reach: number): void => {
 export const wheelBuild = (c: Builder, part: string, reach: number): void => {
   const placing: Placing = { k: reach / 100 };
   const hair = WEIGHT.hair / placing.k;
-  const [rim, felloe, hub] = [82, 62, 16];
+  const [rimIn, felloeIn, hub] = [82, 62, 16];
   c.guideCircle(C0, reach);
-  const rimJoins = Array.from({ length: 8 }, (_, i) => thickSeg(polar(rim - hair, 22.5 + 45 * i), polar(104, 22.5 + 45 * i), hair));
-  c.fill(part, toPath(carve([disc([0, 0], 100)], [disc([0, 0], rim + hair / 2), ...rimJoins]), placing));
-  c.fill(part, toPath(Array.from({ length: 8 }, (_, i) => thickArc([0, 0], (rim + felloe) / 2, rim - felloe - hair, (45 * i + 2.5) * DEG, (45 * i + 42.5) * DEG)), placing));
+  const rimJoins = Array.from({ length: 8 }, (_, i) => thickSeg(polar(rimIn - hair, 22.5 + 45 * i), polar(104, 22.5 + 45 * i), hair));
+  c.fill(part, toPath(carve([disc([0, 0], 100)], [disc([0, 0], rimIn + hair / 2), ...rimJoins]), placing));
+  c.fill(part, toPath(Array.from({ length: 8 }, (_, i) => thickArc([0, 0], (rimIn + felloeIn) / 2, rimIn - felloeIn - hair, (45 * i + 2.5) * DEG, (45 * i + 42.5) * DEG)), placing));
   c.group(() => {
     for (let i = 0; i < 8; i += 1) {
       const at = 22.5 + 45 * i;
-      c.fill(part, toPath([thickArc([0, 0], (felloe + hub) / 2, felloe - hub - hair, (at - 11.25) * DEG, (at + 11.25) * DEG)], placing));
+      c.fill(part, toPath([thickArc([0, 0], (felloeIn + hub) / 2, felloeIn - hub - hair, (at - 11.25) * DEG, (at + 11.25) * DEG)], placing));
     }
   });
   c.fill(part, toPath([disc([0, 0], hub - hair / 2)], placing));
