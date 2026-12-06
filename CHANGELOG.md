@@ -66,6 +66,8 @@ All notable changes to this project are written here. The format follows
 
 - **五本骨扇 (`gohonbone-ogi`) and 丸に五本骨扇 (`maru-ni-gohonbone-ogi`).** Redrawn from the fan of 五本骨日の丸扇 in frame 35 of the 1892 crest book (right page, third row, fourth column from the right), without its sun disc, in place of the proportions of present-day pictures: the bones stand 28 degrees apart, the guard is broader, the butts are longer with round ends, and there is no rivet hole. The ringed fan is the same fan in the package's ring.
 
+- **左二つ巴 (`hidari-futatsu-tomoe`), 右二つ巴 (`migi-futatsu-tomoe`) and 丸に左二つ巴 (`maru-ni-hidari-futatsu-tomoe`).** Redrawn from 左り二ッともゑ in frame 11 of the 1892 crest book (right page, third row, first column from the right), in place of proportions taken from between two present-day pictures: the two heads touch at the centre, the commas are fuller, the white is two short horns that meet at the centre, and a white hair line runs from each horn's tip to the outer circle, at the upper left and the lower right. The right-turning crest is the same cell reflected.
+
 ### Fixed
 
 - **The upright widths ruler stays inside the picture.** For a crest with four or more compass widths wider than the ruler holds to scale, the top of the bar and its highest numbers ran off the top of the picture. The ticks past the break now stand closer together, the last one at 188 or under, so the bar and the widest width's number are always shown. A crest with exactly three such widths was not cut off, and its last two ticks move a little (the last from 190 to 188); a crest with two or fewer is unchanged. No crest's drawing changes.

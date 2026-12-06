@@ -2,7 +2,7 @@
 
 /**
  * The crest 左二つ巴 (Left two-comma tomoe), `hidari-futatsu-tomoe`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 2 shapes, 429 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 2 shapes, 530 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M100 196a96 96 0 0 1-96-96 96 96 0 0 1 96-96 46.08 46.08 0 0 1 41.82 65.43 46.08 46.08 0 0 1-76.94 10.48 63.36 63.36 0 0 0 35.12 116.09z\"/><path d=\"M100 4a96 96 0 0 1 96 96 96 96 0 0 1-96 96 46.08 46.08 0 0 1-41.82-65.43 46.08 46.08 0 0 1 76.94-10.48 63.36 63.36 0 0 0-35.12-116.09z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M32.12 32.12l1.13 1.13a63.68 63.68 0 0 1 107.44 32.4 41.28 41.28 0 0 1-72.75 19.07 65.28 65.28 0 0 0 12.03 87.18 65.28 65.28 0 0 0 87.91-4.02 96 96 0 0 1-135.76 0 96 96 0 0 1 0-135.76z\"/><path d=\"M167.88 167.88l-1.13-1.13a63.68 63.68 0 0 1-107.44-32.4 41.28 41.28 0 0 1 72.75-19.07 65.28 65.28 0 0 0-12.03-87.18 65.28 65.28 0 0 0-87.91 4.02 96 96 0 0 1 135.76 0 96 96 0 0 1 0 135.76z\"/></svg>";
 
 export default svg;
 export { svg };

@@ -9443,21 +9443,27 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Left two-comma tomoe · 左二つ巴 (`hidari-futatsu-tomoe`)
 
-On each of two spokes half a turn apart stand two circles that touch the outer circle from inside at the spoke's end: the head, 0.48 of the radius, and the swirl, 0.66. A comma is three arcs: the outer circle from the end of the other spoke round to its own, its head, and the swirl of the other spoke. The white is two horns, each the crescent between a swirl and a head, and each tail thins to a point where the circles part; the outer circle stays whole.
+Two commas fill the outer circle. Their heads are two circles of 0.43 of the radius, one above the centre and one below, that touch at the centre. Each tail runs between the outer circle and a swirl circle of 0.68 of the radius, which touches the outer circle from inside at the tail's tip; the two tips stand at the upper left and the lower right, half a right angle from upright. A comma is four arcs and one short ruled end: the outer circle from the other tail's tip half-way round to its own, its swirl back to its head, its head round through the centre, and the other comma's swirl out to the outer circle, with a white hair line left inside that swirl, cut square at the outer circle. The white is two short horns that meet at the centre, each between the two heads and a swirl, and the hair line from each horn's tip to the outer circle.
 
-180度離れた二本の線の上に、線の端で外円に内側から接する円を二つずつ置きます。頭の円は半径の0.48、渦の円は0.66です。巴一つは三つの弧でできます。もう一方の線の端から自分の線の端までの外円、頭の円、そしてもう一方の線の渦の円です。白い部分は二本の角の形で、それぞれ渦の円と頭の円の間の三日月です。尾は二つの円が離れるところで細くなって尖り、外円は欠けません。
+二つの巴で外円を埋めます。頭は半径の0.43の円二つで、中心の上と下に置き、中心で接します。尾は、外円と渦の円の間を通ります。渦の円は半径の0.68で、尾の先で外円に内側から接します。尾の先は左上と右下にあり、真上と真下からそれぞれ45度のところです。巴一つは、四つの弧と短い直線一本でできます。相手の尾の先から自分の尾の先までの外円の半分、頭へ戻る自分の渦の円、中心を通る頭の円、そして外円まで出る相手の渦の円です。相手の渦の円の内側には、細い白線を一本残し、外円のところでまっすぐに切ります。白い部分は、中心で出会う二本の短い角と、角の先から外円までの細い白線です。それぞれの角は、二つの頭と渦の円に囲まれます。
 
-4 guides, 2 shapes, 12 steps.
+Measured: Measured from 左り二ッともゑ in frame 11 of the 1892 crest book (right page, third row, first column from the right), at the frame's full size, in hundredths of the outer circle's radius, 1.47 pixels each. The book prints the crest in outline. The edge of the upper head was read at nine points, down its right side, along its underside and over its top. The line between the two heads passes through the centre, so the head is taken as a circle through the centre about a point straight above it; the nine points lie 39 to 46 from the point 43 above the centre, most of them 43 to 44: the heads are drawn as circles of 43 that touch at the centre. The inner edge of the lower comma's tail, read at seven points from the outer circle round to the notch at its head, fits a circle of 68 about a point 31 from the centre, to within 5 either way, and that circle comes within 1 of touching the outer circle: it is drawn as a circle of 68 that touches it, centred 32 out. It meets the outer circle 44 to 46 degrees left of upright: drawn 45. Two points are not measured but fall where the circles cut; each pair of circles cuts twice, and the build names a point near the book's (70 out at 35 degrees right of upright, 30 out at 70 degrees left) only to choose which crossing. The notch, where a tail's edge meets its own head, falls 33.4 right of the centre and 15.9 below it, where the book has it 35 right and 16 below. The horn's tip, where the white line inside the swirl meets the other head, falls 42 right and 36 above; in the book the horn's two lines are by then 3 apart and run on to join 40 right and 58 above. From there to the outer circle the book draws a single line between the tail and the other comma. It is drawn as a white line of the package's hair weight, 1.6 on the page and 1.67 in these units, inside the swirl, because an outline shows no width for it; it ends square at the outer circle, on the line ruled through the two tail tips, a ruled edge 1.67 long. Over the top the book's line runs up to 5 inside ours. The second comma is the first turned half a turn; the book's two, drawn freehand, differ by up to 6.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, third row, first column from the right: 左り二ッともゑ (右頁、三段目、右から一列目「左り二ッともゑ」); public domain (保護期間満了); read 2026-12-06.
+
+8 guides, 2 shapes, 18 steps.
 
 ## Right two-comma tomoe · 右二つ巴 (`migi-futatsu-tomoe`)
 
-The left two-comma tomoe turned the other way: the same compass circles, struck in place the other way round, so that the heads lead counter-clockwise and the tails flow clockwise behind them.
+The left two-comma tomoe reflected left to right: the same circles struck in mirrored places, so that the heads lead counter-clockwise and the tails follow clockwise behind them, their tips at the upper right and the lower left.
 
-左二つ巴と同じコンパスの円を、左右に返して同じ位置に描いたもので、頭が反時計回りに進み、尾がそのあとを時計回りに流れます。
+左二つ巴を左右に返したものです。同じ円を左右逆の位置に描くので、頭が反時計回りに進み、尾がそのあとを時計回りに流れます。尾の先は右上と左下です。
 
-Measured: None of its own: it is the left two-comma tomoe's circles (head 0.48 and swirl 0.66 of the radius) struck the other way round, which that crest took from between two public pictures. Read against both, turned left to right (Wikimedia Commons, Tomoe Variations second of four, and Japanese Crest Hidarifutatsudomoe 1): along the level line through the centre the white is 0.565 of the diameter across in ours, 0.452 in the first and 0.702 in the second.
+Measured: The 1892 crest book has no cell for the right two-comma tomoe. This is its 左り二ッともゑ (frame 11, right page, third row, first column from the right) reflected left to right, with every number as in that crest's note.
 
-4 guides, 2 shapes, 12 steps.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, third row, first column from the right: 左り二ッともゑ, reflected left to right (右頁、三段目、右から一列目「左り二ッともゑ」を左右反転); public domain (保護期間満了); read 2026-12-06.
+
+8 guides, 2 shapes, 18 steps.
 
 ## Left three-comma tomoe · 左三つ巴 (`hidari-mitsu-tomoe`)
 
@@ -9485,13 +9491,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Left two-comma tomoe in a circle · 丸に左二つ巴 (`maru-ni-hidari-futatsu-tomoe`)
 
-The two-comma tomoe laid out in the room inside a ring about a tenth of the diameter thick, a narrow white line between them.
+The left two-comma tomoe laid out in the room inside a ring about a tenth of the diameter thick, a narrow white line between them.
 
-直径の約10分の1の太さの輪の内側に、細い白線を残して二つ巴を割り付けます。
+直径の約10分の1の太さの輪の内側に、細い白線を残して左二つ巴を割り付けます。
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, fourth row, first column counted from the right: 丸に二ツともゑ (右頁、四段目、右から一列目「丸に二ツともゑ」); public domain (保護期間満了); read 2026-11-25.
+Measured: Measured from 丸に二ッともゑ in frame 11 of the 1892 crest book (right page, fourth row, first column from the right), at the frame's full size. The cell draws the same two commas as 左り二ッともゑ above it, in a ring: heads that touch at the centre, tails that end at the upper left and the lower right, and two short horns. Its commas were compared with that cell by eye and not measured again; its freehand horns differ a little, the left one more peaked. So the commas are those of 左り二ッともゑ (right page, third row, first column from the right), every number as in that crest's note, scaled to the room inside the ring, where the white hair line is 1.26 on the page. The book's ring is two thin lines close together. Ours is the package's medium ring, 16.8 of 96, with the package's white of 3.5 inside it. No measure of the ring comes from the book.
 
-6 guides, 3 shapes, 18 steps.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, fourth row, first column from the right: 丸に二ッともゑ (右頁、四段目、右から一列目「丸に二ッともゑ」); public domain (保護期間満了); read 2026-12-06.
+
+10 guides, 3 shapes, 24 steps.
 
 ## Two interlaced tomoe rings · 輪違い巴 (`wachigai-tomoe`)
 
