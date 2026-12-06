@@ -1009,6 +1009,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 割り梅鉢 (`wari-umebachi`) was measured from frame 24 of the 1892 crest book (left page, fourth row, third column from the right).
 向こう梅崩し (`muko-ume-kuzushi`) was measured from frame 25 of the 1892 crest book (right page, third row, first column from the right).
 七つ割り二つ引両 (`nanatsuwari-futatsu-hikiryo`) was measured from frame 43 of the 1892 crest book (left page, fourth row, third column from the right).
+麻の葉車 (`asa-no-ha-guruma`) was measured from frame 35 of the 1892 crest book (right page, first row, second column from the right).
+三つ割り梅鉢 (`mitsuwari-umebachi`) was measured from frame 24 of the 1892 crest book (left page, first row, third column from the right).
 
 ## Not copyright: two notes on the crests themselves
 
