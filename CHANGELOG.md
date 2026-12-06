@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **葉付き菊菱 (`hatsuki-kiku-bishi`).** A chrysanthemum lozenge with leaves: a lozenge cut level through its side corners, half a chrysanthemum fanning up from the lower corner and three veined leaves above. Measured from frame 40 of the 1892 crest book, where it is labelled 菊ひし.
+
 ### Changed
 
 - **Construction rule 6: the package ring is kept.** Where the book's ringed cell draws a thinner ring with the motif touching it, the crest still takes the package's ring and the white gap inside it, and its note says how the cell differs.
