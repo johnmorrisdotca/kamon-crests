@@ -26,6 +26,14 @@ All notable changes to this project are written here. The format follows
 
 - **三つ菊菱 (`mitsu-kiku-bishi`) is found as 三つ盛り菊菱 too.** Its book cell (frame 39, 三ッきくびし) is the three lozenges stacked one over two, the crest now often called 三つ盛り菊菱 (mitsumori kiku bishi); the name is an alias, so a search finds it.
 
+- **丸に亀甲に花菱 (`maru-ni-kikko-ni-hanabishi`), a variant.** The tortoise shell with its flower lozenge, 亀甲に花菱's from frame 41, in the package's medium ring. The 1892 crest book has no ringed cell for it.
+
+- **三つ盛り亀甲 (`mitsumori-kikko`), a variant.** The three shells of 三つ盛り亀甲に花菱 (frame 41, 三ッきっこう) at the same size and places, without their flowers. The book prints them only with a flower in each.
+
+- **糸輪に三つ盛り亀甲に花菱 (`itowa-ni-mitsumori-kikko-ni-hanabishi`), a variant.** 三つ盛り亀甲に花菱 scaled into the package's thread ring, every number from its book cell. The book has it only without a ring.
+
+- **亀甲に三つ柏 (`kikko-ni-mitsu-gashiwa`), a variant.** 三つ柏's three oak leaves (frame 17) in 亀甲に花菱's shell (frame 41), the leaves' tips where that crest's flower reaches. The book has no cell for it.
+
 - **Where a crest comes from: `origin`, "book" or "variant".** Every record now says `origin: "book"` when the crest has its own cell in the 1892 crest book, or `origin: "variant"` when it has none (紋帳にない紋). A variant is still drawn only from the book: from parts already drawn from its cells (a book-drawn motif in the package's standard ring) or from a plain geometric construction, and its provenance says plainly that it has no cell and names the cells its parts come from (construction rule 17). `findCrests({ origin: "book" })` leaves the variants out, `facets().origins` counts them, `ORIGINS` in `/parts` names the two in English and Japanese, the catalogue marks a variant, and the demo has a row of choices (All, From the book, Variants) and a small mark on a variant's tile and card. Thirty-eight published crests are marked as variants: 丸に井桁, 籠目, 亀甲に片喰, 丸に山桜, 丸に三つ銀杏, 扇, 帆掛け船, 三日月, 藤の丸, 蜻蛉, 向かい嘴合い雁金, 丸に桔梗, 丸に一つ菱, 右二つ巴, 九枚笹, 五本骨扇, 丸に五本骨扇, 丸に抱き茗荷, 丸に三つ盛り亀甲に花菱, 鳥居, 丸に三つ葉葵, 丸に立ち葵, 一文字, 矢筈, 丸に矢筈, 七曜, 丸に七曜, 二つ引両, 三つ引両, 丸に三つ引両, 丸に竪二つ引両, 三階菱, 丸に籠目, 丸に井筒, 千鳥, 丸に九曜, 角九曜 and 右一つ巴.
 
 - **`@johnmorrisdotca/kamon-crests/jsx`: types for `<kamon-crest>` in React.** An opt-in, types-only entry (`import "@johnmorrisdotca/kamon-crests/jsx"`) that declares the element and its attributes in React's JSX, `animate`, `loop` and `controls` as booleans, so the README's React example type-checks under strict settings and a misspelt attribute is an error. Nothing is declared unless it is imported. New type `KamonCrestAttributes` in `/element`; `/element/define` also adds `"kamon-crest"` to `HTMLElementTagNameMap`. `pnpm check` now type-checks the README's React snippet.
