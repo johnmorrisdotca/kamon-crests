@@ -5,18 +5,18 @@
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | `mitsuba-aoi` | 三つ葉葵 | Three hollyhock leaves | aoi | base | none | hollyhock ×3 | 11356 |
-| 697 | `mitsu-tsuru-aoi` | 三つ蔓葵 | Three vining hollyhocks | aoi | form | none | hollyhock ×3 | 14642 |
-| 699 | `mitsu-tsuru-aoi-maru` | 三つ蔓葵丸 | Round of three vining hollyhocks | aoi | form | none | hollyhock ×3 | 12259 |
+| 697 | `mitsu-tsuru-aoi` | 三つ蔓葵 | Three vining hollyhocks | aoi | form | none | hollyhock ×3 | 11841 |
+| 699 | `mitsu-tsuru-aoi-maru` | 三つ蔓葵丸 | Round of three vining hollyhocks | aoi | form | none | hollyhock ×3 | 10211 |
 | 542 | `mitsu-wari-aoi` | 三つ割り葵 | Three-part split hollyhock | aoi | form | none | hollyhock ×3 | 3114 |
 | 680 | `mitsu-wari-tachi-aoi` | 三つ割り立ち葵 | Three-part split standing hollyhock | aoi | form | none | hollyhock ×3 | 17033 |
-| 541 | `aoi-guruma` | 葵車 | Hollyhock wheel | aoi | count | none | hollyhock ×6 | 23873 |
-| 686 | `mutsu-aoi-guruma` | 六つ葵車 | Six hollyhocks in a wheel | aoi | count | none | hollyhock ×6 | 22704 |
+| 541 | `aoi-guruma` | 葵車 | Hollyhock wheel | aoi | count | none | hollyhock ×6 | 17394 |
+| 686 | `mutsu-aoi-guruma` | 六つ葵車 | Six hollyhocks in a wheel | aoi | count | none | hollyhock ×6 | 16746 |
 | 2 | `maru-ni-mitsuba-aoi` | 丸に三つ葉葵 | Three hollyhock leaves in a circle | aoi | frame | ring-medium | hollyhock ×3 | 11599 |
 | 687 | `matsuba-aoi` | 松葉葵 | Pine-needle hollyhock | aoi | arrangement | none | hollyhock ×2 | 2395 |
-| 142 | `tachi-aoi` | 立ち葵 | Standing hollyhock | aoi | arrangement | none | hollyhock ×3 | 11506 |
+| 142 | `tachi-aoi` | 立ち葵 | Standing hollyhock | aoi | arrangement | none | hollyhock ×3 | 9719 |
 | 143 | `maru-ni-tachi-aoi` | 丸に立ち葵 | Standing hollyhock in a circle | aoi | frame | ring-medium | hollyhock ×3 | 11658 |
 | 518 | `itowa-ni-itsutsu-ura-aoi` | 糸輪に五つ裏葵 | Five reverse hollyhocks in a thread ring | aoi | arrangement | ring-thread | hollyhock ×5 | 6417 |
-| 685 | `ken-mitsu-aoi` | 剣三つ葵 | Three hollyhock leaves with swords | aoi | combination | none | hollyhock ×3, sword ×3 | 13385 |
+| 685 | `ken-mitsu-aoi` | 剣三つ葵 | Three hollyhock leaves with swords | aoi | combination | none | hollyhock ×3, sword ×3 | 12063 |
 | 821 | `mizu-ni-aoi` | 水に葵 | Hollyhock in running water | aoi | combination | none | hollyhock ×3, stream ×1 | 5523 |
 | 3 | `asa-no-ha` | 麻の葉 | Hemp leaf | asa | base | none | hemp-leaf ×6 | 714 |
 | 461 | `mitsuwari-asa-no-ha` | 三つ割り麻の葉 | Three-part hemp leaf | asa | count | none | hemp-leaf ×3 | 1351 |

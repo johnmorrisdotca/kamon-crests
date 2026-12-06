@@ -1,4 +1,4 @@
-// The standing hollyhock, 立ち葵: three hollyhock leaves on stems that rise from one foot, struck with a compass and a ruler.
+// The standing hollyhock in a ring, 丸に立ち葵: three hollyhock leaves on stems that rise from one foot, struck with a compass and a ruler.
 // The leaf is the Tokugawa hollyhock's (aoi.ts), stood with its notch on its stem; the stems and the foot were measured from
 // the 1892 crest book (伊呂波分新撰紋帳, frame 36, 立あふひ) and compared with a picture of the crest as it is drawn today.
 //
@@ -38,21 +38,6 @@ export interface Standing {
   sideRight: number;
   footRight: Circle;
 }
-
-/** The crest on its own, measured from the 立あふひ of the 1892 book and from the crest as it is drawn today. */
-export const TACHI_AOI: Standing = {
-  far: 119,
-  gap: 3,
-  base: -96,
-  upLeft: at(-54, -52, 55),
-  lowLeft: at(-53, -44, 41),
-  sideLeft: -12,
-  footLeft: at(-62, -50, 50),
-  upRight: at(43, -34, 37),
-  lowRight: at(47, -36, 33),
-  sideRight: 14,
-  footRight: at(64, -50, 50),
-};
 
 /** The crest in a ring: the leaves stand closer to the centre and the branches are shorter, so that the three fill the ring. */
 export const TACHI_AOI_RINGED: Standing = {
