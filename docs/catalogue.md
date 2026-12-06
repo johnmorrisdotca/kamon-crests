@@ -1,6 +1,6 @@
 # The catalogue
 
-966 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+970 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -83,6 +83,7 @@
 | 949 | `kikko-ni-mitsu-gashiwa` *variant* | 亀甲に三つ柏 | Three oak leaves in a hexagon | kashiwa | frame | hexagon | oak ×3 | 11949 |
 | 401 | `hosowa-ni-imo-kashiwa` | 細輪にいも柏 | Three small-scaled oak leaves in a fine ring | kashiwa | frame | ring-thin | oak ×3 | 6314 |
 | 223 | `chigai-gashiwa` | 違い柏 | Crossed oak leaves | kashiwa | arrangement | none | oak ×2 | 2765 |
+| 968 | `maru-ni-chigai-gashiwa` *variant* | 丸に違い柏 | Crossed oak leaves in a circle | kashiwa | frame | ring-medium | oak ×2 | 2812 |
 | 207 | `daki-gashiwa` | 抱き柏 | Embracing oak leaves | kashiwa | arrangement | none | oak ×2 | 3223 |
 | 961 | `maru-ni-daki-gashiwa` *variant* | 丸に抱き柏 | Embracing oak leaves in a circle | kashiwa | frame | ring-medium | oak ×2 | 3389 |
 | 737 | `mitsuba-gashiwa` | 三つ葉柏 | Three notched oak leaves | kashiwa | arrangement | none | oak ×3 | 4421 |
@@ -358,6 +359,7 @@
 | 162 | `mitsu-uri` | 三つ瓜 | Three melons | mokko | count | none | quince-lobes ×3 | 2492 |
 | 155 | `iori-mokko` | 庵木瓜 | Quince blossom in a hut | mokko | frame | iori | quince-lobes ×4, karahana ×1 | 3333 |
 | 154 | `maru-ni-mokko` | 丸に木瓜 | Quince blossom in a circle | mokko | frame | ring-medium | quince-lobes ×4, karahana ×1 | 3425 |
+| 969 | `maru-ni-ken-mokko` *variant* | 丸に剣木瓜 | Sword quince blossom in a circle | mokko | frame | ring-medium | quince-lobes ×4, sword ×4 | 4996 |
 | 835 | `mitsuwari-mokko` | 三つ割り木瓜 | Three split quince blossoms | mokko | arrangement | none | quince-lobes ×3, karahana ×3 | 6149 |
 | 393 | `tsuru-mokko` | 蔓木瓜 | Quince blossom with vines | mokko | arrangement | none | quince-lobes ×4, karahana ×1 | 5063 |
 | 620 | `uri-ni-chigai-takanoha` | 瓜に違い鷹の羽 | Crossed hawk feathers in a melon | mokko | combination | mokko | hawk-feather ×2 | 5812 |
@@ -601,6 +603,7 @@
 | 309 | `kazaguruma` | 風車 | Pinwheel | kuruma | form | none | wheel ×1 | 1247 |
 | 308 | `mutsu-wari-genji-guruma` | 六つ割り源氏車 | Six-part Genji wheel | kuruma | form | none | wheel ×1 | 1493 |
 | 307 | `mitsu-wari-genji-guruma` | 三つ割り源氏車 | Three-part Genji wheel | kuruma | count | none | wheel ×3 | 3632 |
+| 970 | `maru-ni-genji-guruma` *variant* | 丸に源氏車 | Genji cart wheel in a circle | kuruma | frame | ring-medium | wheel ×1 | 2776 |
 | 628 | `hana-guruma` | 花車 | Overlapping flower-rimmed wheels | kuruma | arrangement | none | wheel ×2 | 4862 |
 | 627 | `kinoshita-guruma` | 木下車 | Kinoshita wheel | kuruma | combination | none | wheel ×1, tomoe ×3 | 1508 |
 | 205 | `mitsu-chigai-kuwagata` | 三つ違い鍬形 | Three crossed helmet horns | kuwagata | base | none | helmet-horn ×3 | 1565 |
@@ -724,6 +727,7 @@
 | 524 | `maru-ni-mitsu-chigai-ya` | 丸に三つ違い矢 | Three crossed arrows in a circle | ya | arrangement | ring-medium | arrow ×3 | 3100 |
 | 712 | `sanbon-narabi-ya` | 三本並び矢 | Three arrows side by side | ya | arrangement | none | arrow ×3 | 2453 |
 | 215 | `yatsu-yaguruma` | 八つ矢車 | Eight-arrow wheel | ya | arrangement | none | arrow ×8 | 7033 |
+| 971 | `maru-ni-yatsu-yaguruma` *variant* | 丸に八つ矢車 | Eight-arrow wheel in a circle | ya | frame | ring-medium | arrow ×8 | 7073 |
 | 522 | `mitsu-ken-ya` | 三つ剣矢 | Three sword arrows | ya | combination | none | arrow ×3, sword ×3 | 3130 |
 | 491 | `yuiwata` | 結綿 | Knotted cotton | yuiwata | base | none | cotton-bundle ×1 | 1988 |
 | 564 | `yuiwata-bishi` | 結綿菱 | Knotted cotton lozenge | yuiwata | form | none | cotton-bundle ×1 | 2571 |

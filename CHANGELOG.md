@@ -6,6 +6,16 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **丸に違い柏 (`maru-ni-chigai-gashiwa`), a variant.** 違い柏 (frame 17, ちがひかしは) in the package's medium ring, the front leaf's tip at the ring's white. The 1892 crest book rings three oak leaves, not two crossed.
+
+- **丸に剣木瓜 (`maru-ni-ken-mokko`), a variant.** 剣木瓜 (frame 44, 釼木瓜) in the package's medium ring. The book rings the plain quince only.
+
+- **丸に源氏車 (`maru-ni-genji-guruma`), a variant.** 源氏車 (frame 27, 源氏車) in the package's medium ring, its rim at the ring's white. The book has the wheel whole and split, but never in a ring.
+
+- **丸に八つ矢車 (`maru-ni-yatsu-yaguruma`), a variant.** 八つ矢車 (frame 29, 八ッ矢車) in the package's medium ring, the vanes' outer corners at the ring's white. The book rings crossed arrows, not the arrow wheel.
+
 ### Changed
 
 - **三つ星 (`mitsu-boshi`) is redrawn from its own cell** in frame 9 of the 1892 crest book (三ッほし, left page, second row, fourth column from the right): the three discs now touch one another, as the print's three circles do, where a narrow white lay between them, and their proportions come from the book in place of a present-day picture.

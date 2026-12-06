@@ -209,6 +209,27 @@ export const genjiGuruma = defineCrest({
   },
 });
 
+export const maruNiGenjiGuruma = defineCrest({
+  id: "maru-ni-genji-guruma",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 27, where the book prints its cart wheels, has the whole wheel and the wheel cut into three and into six parts (三ッワリ源氏車, 六ッワリ源氏車), but no wheel in a ring. The motif is the package's 源氏車 genji-guruma, measured from its cell, frame 27, right page, fourth row, second column from the right (源氏車), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The wheel's rim, the farthest part from the centre, meets the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の源氏車が並ぶ27コマには、車輪そのものと、三つや六つに割った車輪（「三ッワリ源氏車」「六ッワリ源氏車」）はありますが、輪に入った車輪はありません。図柄は、紋帳の27コマ、右頁、四段目、右から二列目の「源氏車」から測った、このパッケージの「源氏車」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。車輪の外輪（中心からいちばん遠いところ）が、輪の内側の白に接しています。",
+  },
+  name: { en: "Genji cart wheel in a circle", ja: "丸に源氏車" },
+  reading: "まるにげんじぐるま",
+  romaji: "maru ni genji-guruma",
+  frame: "ring-medium",
+  motifs: genjiGuruma.motifs,
+  families: [],
+  aliases: ["cart wheel ring", "ox-cart wheel in a circle"],
+  construction: { en: "The cart wheel scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "源氏車を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: genjiGuruma.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    genjiWheel(c, "wheel", inner - RING_GAP);
+  },
+});
+
 export const mikazuki = defineCrest({
   id: "mikazuki",
   variantSource: {
