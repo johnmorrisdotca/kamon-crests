@@ -16,6 +16,10 @@ All notable changes to this project are written here. The format follows
 
 - **日の丸扇 (`hinomaru-ogi`).** Redrawn from its own cell in frame 35 of the 1892 crest book (五本骨日の丸扇, right page, third row, fourth column from the right): the five-bone fan of 五本骨扇 (`gohonbone-ogi`), measured from the same cell, with the sun disc inside the paper, its top just under the paper's outer edge and its foot on the inner edge, in place of an older fan with the disc standing half above the paper.
 
+### Added
+
+- **五つ中啓扇 (`itsutsu-chukei-ogi`).** Five half-open fans round a round pivot: each a long lens of closed guards over five ribs and a toothed paper edge. Measured from frame 35 of the 1892 crest book.
+
 ## [1.3.0] - 2026-12-06
 
 ### Added

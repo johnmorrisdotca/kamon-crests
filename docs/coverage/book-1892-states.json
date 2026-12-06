@@ -4831,7 +4831,10 @@
       ]
     },
     "35-R-4-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "itsutsu-chukei-ogi"
+      ]
     },
     "35-L-1-1": {
       "status": "drawn",
@@ -6534,8 +6537,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 873,
-      "missing": 340,
+      "drawn": 874,
+      "missing": 339,
       "held": 83
     },
     "frames": {
@@ -6721,8 +6724,8 @@
       },
       "35": {
         "cells": 32,
-        "drawn": 19,
-        "missing": 11,
+        "drawn": 20,
+        "missing": 10,
         "held": 2
       },
       "36": {
@@ -7143,8 +7146,8 @@
       },
       "35R": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 8,
+        "drawn": 9,
+        "missing": 7,
         "held": 0
       },
       "35L": {
