@@ -939,6 +939,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 99 guides, 4 shapes, 131 steps.
 
+## Crossed oak leaves in a circle · 丸に違い柏 (`maru-ni-chigai-gashiwa`)
+
+The crossed oak leaves scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+違い柏を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, second row, third column counted from the right: ちがひかしは (two leaves crossed; measured, and drawn with compass and ruler) (右頁、二段目、右から三列目「ちがひかしは」（交差した二枚の葉。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+
+Variant: No cell of its own in the 1892 crest book: frame 17, where the book prints its oak leaves, has three oak leaves in a ring (丸に三ッ柏, right page, second row, first column) but not two crossed. The motif is the package's 違い柏 chigai-gashiwa, measured from its cell, frame 17, right page, second row, third column from the right (ちがひかしは), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The front leaf's tip, the farthest part from the centre, meets the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の柏が並ぶ17コマには、輪に入った三枚の柏（「丸に三ッ柏」、右頁、二段目、右から一列目）はありますが、輪に入った違い柏はありません。図柄は、紋帳の17コマ、右頁、二段目、右から三列目の「ちがひかしは」から測った、このパッケージの「違い柏」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。前の葉の先（中心からいちばん遠いところ）が、輪の内側の白に接しています。)
+
+100 guides, 5 shapes, 135 steps.
+
 ## Embracing oak leaves · 抱き柏 (`daki-gashiwa`)
 
 Two oak leaves face to face, their tips together at the top with a white line between them. A leaf's outer edge is four round scallops and one wide arc across the top; its foot is cut on a slant, so that the two leaves part in a V. A white midrib curves up it, with five white veins outside the midrib and six between it and the middle, each an arc. The right leaf is built in full, then its stalk, then the left leaf and its stalk where they stand; the two stalks cross.
@@ -4193,6 +4205,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 48 guides, 10 shapes, 86 steps.
 
+## Sword quince blossom in a circle · 丸に剣木瓜 (`maru-ni-ken-mokko`)
+
+The sword quince blossom scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+剣木瓜を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, third row, second column from the right: 剣木瓜 (左頁、三段目、右から二列目「剣木瓜」); public domain (保護期間満了); read 2026-11-25.
+
+Variant: No cell of its own in the 1892 crest book: frame 44, where the book prints its quinces, has the quince in a ring (丸に木瓜, left page, third row, first column) and the sword quince (釼木瓜) beside it, but not the sword quince in a ring. The motif is the package's 剣木瓜 ken-mokko, measured from its cell, frame 44, left page, third row, second column from the right (釼木瓜), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The outer edges of its four lobes, the farthest part from the centre, meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の木瓜が並ぶ44コマには、輪に入った木瓜（「丸に木瓜」、左頁、三段目、右から一列目）と、その隣に剣木瓜（「釼木瓜」）はありますが、輪に入った剣木瓜はありません。図柄は、紋帳の44コマ、左頁、三段目、右から二列目の「釼木瓜」から測った、このパッケージの「剣木瓜」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。四つの裂片の外の縁（中心からいちばん遠いところ）が、輪の内側の白に接しています。)
+
+49 guides, 10 shapes, 86 steps.
+
 ## Three split quince blossoms · 三つ割り木瓜 (`mitsuwari-mokko`)
 
 Three quinces stand with their hearts on one circle, at the top and 120 degrees either side, and the circle cuts each in half. Of each quince the half inside the circle is drawn: half its flower, the curled band round it, the broad lobe that points to the middle and the inner halves of its two side lobes. Each quince keeps to its third of the circle, with a narrow paper line where its side lobes meet the next quince's.
@@ -7089,6 +7113,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 40 guides, 3 shapes, 52 steps.
 
+## Genji cart wheel in a circle · 丸に源氏車 (`maru-ni-genji-guruma`)
+
+The cart wheel scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+源氏車を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, right page, fourth row, second column from the right: 源氏車 (右頁、四段目、右から二列目「源氏車」); public domain (保護期間満了); read 2026-12-06.
+
+Variant: No cell of its own in the 1892 crest book: frame 27, where the book prints its cart wheels, has the whole wheel and the wheel cut into three and into six parts (三ッワリ源氏車, 六ッワリ源氏車), but no wheel in a ring. The motif is the package's 源氏車 genji-guruma, measured from its cell, frame 27, right page, fourth row, second column from the right (源氏車), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The wheel's rim, the farthest part from the centre, meets the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の源氏車が並ぶ27コマには、車輪そのものと、三つや六つに割った車輪（「三ッワリ源氏車」「六ッワリ源氏車」）はありますが、輪に入った車輪はありません。図柄は、紋帳の27コマ、右頁、四段目、右から二列目の「源氏車」から測った、このパッケージの「源氏車」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。車輪の外輪（中心からいちばん遠いところ）が、輪の内側の白に接しています。)
+
+33 guides, 12 shapes, 54 steps.
+
 ## Overlapping flower-rimmed wheels · 花車 (`hana-guruma`)
 
 Build each wheel from a hub, eight spokes and a segmented rim whose outside edge is scalloped. Place a second wheel above and beside the first, with its lower face hidden behind the front wheel.
@@ -8560,6 +8596,18 @@ Measured: The 八ッ矢車 of the 1892 crest book (frame 29, left page, fourth r
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, fourth row, second cell from the right: 八ッ矢車 (measured, and drawn with compass and ruler) (左頁、四段目、右から二列目「八ッ矢車」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-25.
 
 283 guides, 9 shapes, 306 steps.
+
+## Eight-arrow wheel in a circle · 丸に八つ矢車 (`maru-ni-yatsu-yaguruma`)
+
+The eight-arrow wheel scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+八つ矢車を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, fourth row, second cell from the right: 八ッ矢車 (measured, and drawn with compass and ruler) (左頁、四段目、右から二列目「八ッ矢車」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-25.
+
+Variant: No cell of its own in the 1892 crest book: frame 29, where the book prints its arrows, has arrows in a ring (丸に違矢, left page, second row, first column) but not the eight-arrow wheel in a ring. The motif is the package's 八つ矢車 yatsu-yaguruma, measured from its cell, frame 29, left page, fourth row, second column from the right (八ッ矢車), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The vanes' outer corners, the farthest part from the centre, meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の矢が並ぶ29コマには、輪に入った矢（「丸に違矢」、左頁、二段目、右から一列目）はありますが、輪に入った八つ矢車はありません。図柄は、紋帳の29コマ、左頁、四段目、右から二列目の「八ッ矢車」から測った、このパッケージの「八つ矢車」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。矢羽の外の角（中心からいちばん遠いところ）が、輪の内側の白に接しています。)
+
+285 guides, 10 shapes, 312 steps.
 
 ## Three sword arrows · 三つ剣矢 (`mitsu-ken-ya`)
 

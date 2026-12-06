@@ -1909,7 +1909,8 @@
     "17-R-2-3": {
       "status": "drawn",
       "crestIds": [
-        "chigai-gashiwa"
+        "chigai-gashiwa",
+        "maru-ni-chigai-gashiwa"
       ]
     },
     "17-R-2-4": {
@@ -3535,7 +3536,8 @@
     "27-R-4-2": {
       "status": "drawn",
       "crestIds": [
-        "genji-guruma"
+        "genji-guruma",
+        "maru-ni-genji-guruma"
       ]
     },
     "27-R-4-3": {
@@ -3956,7 +3958,8 @@
     "29-L-4-2": {
       "status": "drawn",
       "crestIds": [
-        "yatsu-yaguruma"
+        "yatsu-yaguruma",
+        "maru-ni-yatsu-yaguruma"
       ]
     },
     "29-L-4-3": {
@@ -6348,7 +6351,8 @@
     "44-L-3-2": {
       "status": "drawn",
       "crestIds": [
-        "ken-mokko"
+        "ken-mokko",
+        "maru-ni-ken-mokko"
       ]
     },
     "44-L-3-3": {
