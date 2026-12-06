@@ -8,7 +8,8 @@ import { chojiBuild } from "./drawn/choji.ts";
 import { kajiBuild } from "./drawn/kaji.ts";
 import { ichoBuild } from "./drawn/icho.ts";
 import { dakiHiiragiBuild, mitsuKenHiiragiBuild, narabiHiiragiBuild } from "./drawn/hiiragi.ts";
-import { kashiwaBuild as kashiwa3, momijiBuild } from "./drawn/leafy.ts";
+import { momijiBuild } from "./drawn/leafy.ts";
+import { mitsuGashiwaBuild } from "./drawn/mitsu-gashiwa.ts";
 import { standingOmodakaBuild } from "./drawn/standing-omodaka.ts";
 import type { OmodakaPlate } from "./drawn/standing-omodaka.ts";
 import { myogaBuild } from "./drawn/myoga.ts";
@@ -102,10 +103,11 @@ export const maruNiTachiAoi = defineCrest({
   },
 });
 
-const kashiwaBuild = (c: B, reach: number): void => kashiwa3(c, "oak", reach);
+const kashiwaBuild = (c: B, reach: number): void => mitsuGashiwaBuild(c, "oak", reach);
 
 export const mitsuGashiwa = defineCrest({
   id: "mitsu-gashiwa",
+  measured: "The 三ッかしは of the 1892 crest book (frame 17, right page, row 3, column 2 from the right), read on its upright leaf in units where the leaf's tip stands 91 above the hub's centre, and made symmetric: each number is the mean of the leaf's two halves, which differ by up to 4. Each circle is a least-squares fit to points read off the cell's printed lines (the middle of each line), rounded to whole numbers. A half's edge is four circles: the tip, centre (0, 73) and radius 18; the shoulder, (19, 67) and 19; the side lobe, (23, 51) and 25; the foot, (10, 42) and 29. The hub is a circle of radius 13, and the leaves meet each other on a circle of 18 about it. The midrib runs up to 87: the book's runs on to the edge at the tip, and ours stops 4 short so that the leaf stays one piece. The four veins a side are arcs of circles centred at (-27, 73) radius 67, (-28, 73) 58, (-40, 75) 60 and (-75, 86) 86, each from the midrib to 52.5, 63.5, 74.5 and 80 high. The book draws its two lower leaves a little larger than the upright one, turned a few degrees further down, with smaller scallops and five or six veins a side, some forked at their ends; ours are the upright leaf, with its four veins a side, turned exactly a third of a turn. So ours stand up to 8 inside the book's lower leaves at their outer and lower edges, and up to 4 above them along their upper edges near the hub. The whole is scaled so that the tips reach the layout circle. Wikimedia Commons pictures were looked at for comparing only; no number is taken from them.",
   name: { en: "Three oak leaves", ja: "三つ柏" },
   reading: "みつがしわ",
   romaji: "mitsu-gashiwa",
@@ -114,9 +116,10 @@ export const mitsuGashiwa = defineCrest({
   families: [fam("Yamauchi (Tosa)", "山内", "やまうち")],
   aliases: ["kashiwa", "oak", "three oak leaves"],
   construction: {
-    en: "Three oak leaves a third of a turn apart, their stalks at the centre. A leaf's smooth edge is five circles: one at the top, a shoulder each side and a foot each side. A white midrib runs up it, and three white veins each side leave the midrib low, bow out beside the edge and run up towards the top, each an arc. A small disc sits in a white ring where the leaves meet.",
-    ja: "柏の葉を三枚、葉柄を中心に集めて120度ずつ離して置きます。葉のなめらかな縁は五つの円（上に一つ、左右の肩に一つずつ、左右の下に一つずつ）でできます。白い中肋を一本通し、左右三本ずつの白い葉脈を、中肋の下の方から縁に沿ってふくらませ、上へ向かわせます。葉脈はどれも弧です。葉が集まるところに、白い輪の中の小さな円を置きます。",
+    en: "Three oak leaves a third of a turn apart, their stalks on a disc in a white ring. A leaf's wavy edge is four circles each side: the tip, a shoulder, a side lobe and a foot, and the notches are where neighbouring circles cross. Near the centre the leaf runs down to a circle about the disc, between the two white lines that part it from its neighbours. A white midrib runs up from the disc, and four white veins each side leave it, each an arc that bows out and runs up towards the edge.",
+    ja: "柏の葉を三枚、120度ずつ離して置き、葉の根元を白い輪の中の円に集めます。葉のふちの波は、左右それぞれ四つの円（葉先、肩、横の出っぱり、根元）でできていて、となり合う円が交わるところが切れ込みです。中心の近くでは、葉は左右のとなりの葉との間の白い線にはさまれ、中心の円を囲む円まで下ります。中心の円から白い中央の葉脈が上へ伸び、左右四本ずつの白い葉脈がそこから出ます。どの葉脈も、外へふくらみながらふちの方へ上がる弧です。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "right page, third row, second column from the right: 三ッかしは (measured, and drawn with compass and ruler)", ja: "右頁、三段目、右から二列目「三ッかしは」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-06", measured: true },
   build(c) {
     kashiwaBuild(c, R);
   },
@@ -124,6 +127,7 @@ export const mitsuGashiwa = defineCrest({
 
 export const maruNiMitsuGashiwa = defineCrest({
   id: "maru-ni-mitsu-gashiwa",
+  measured: "The three oak leaves of 三つ柏 (mitsu-gashiwa), measured from that crest's cell (frame 17, right page, row 3, column 2 from the right), in the package's ring, and checked against the 丸に三ッ柏 of the 1892 crest book (the same page, row 2, column 1 from the right). There the ring is drawn freehand: between the middles of its two printed lines it is about 0.09 of its diameter thick on average (the package's ring is 0.087), thinner at the top and thicker at the bottom. The leaves reach about 0.73 of the ring's outer radius (ours 0.79, by the package's ring rule), set a little low and to the left of the ring's centre, and the hub has a small dot that ours leaves out. The leaves themselves match the plain crest's to within the hand-drawing. Wikimedia Commons pictures were looked at for comparing only; no number is taken from them.",
   name: { en: "Three oak leaves in a circle", ja: "丸に三つ柏" },
   reading: "まるにみつがしわ",
   romaji: "maru ni mitsu-gashiwa",
@@ -135,6 +139,7 @@ export const maruNiMitsuGashiwa = defineCrest({
     en: "The three oak leaves inside a ring about a tenth of the diameter thick.",
     ja: "直径の約10分の1の太さの輪の中に三つ柏を収めます。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "right page, second row, first column from the right: 丸に三ッ柏 (the leaves are 三つ柏's, measured from frame 17, right page, third row, second column; drawn with compass and ruler)", ja: "右頁、二段目、右から一列目「丸に三ッ柏」（葉は同じ頁の三段目、右から二列目「三ッかしは」を測り、コンパスと定規で描いたもの）" }, read: "2026-12-06", measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
     kashiwaBuild(c, inner - RING_GAP);

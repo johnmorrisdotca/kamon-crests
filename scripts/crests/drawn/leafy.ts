@@ -1,9 +1,9 @@
 // Crests of leaves and lobes, struck and ruled, each in its own frame: the centre at (0, 0), x to the right, y up, the layout
 // circle at 100. Their proportions were measured from pictures of the crests and checked against the crest book of 1892
-// (伊呂波分新撰紋帳: frame 17 for the oak, frame 28 for the quince).
+// (伊呂波分新撰紋帳: frame 28 for the quince).
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
-import { DEG, carve, carveWhere, circleCircle, circleThrough, disc, mirrored, nearest, onPage, reversed, rotated, seg, shortArc, thickArc, thickSeg, toPath, touch, vdist } from "../../construct/compass.ts";
+import { DEG, carve, carveWhere, circleCircle, disc, mirrored, nearest, onPage, reversed, rotated, seg, shortArc, toPath, touch, vdist } from "../../construct/compass.ts";
 import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
 import { leafMaple } from "../library/leaf-maple.ts";
 import { curledBand } from "./quince-band.ts";
@@ -11,38 +11,6 @@ import { curledBand } from "./quince-band.ts";
 const polygon = (points: V[]): Region => points.map((p, i) => seg(p, points[(i + 1) % points.length]));
 const turned = (regions: Region[], deg: number): Region[] => regions.map((region) => region.map((p) => rotated(p, deg * DEG)));
 const both = (regions: Region[]): Region[] => [...regions, ...regions.map((region) => region.map(mirrored))];
-
-/** An arc of the circle of radius `r` through two points, its centre towards `hint`, inked `w` wide. */
-const vein = (from: V, to: V, r: number, hint: V, w: number): Region => {
-  const circ = circleThrough(from, to, r, hint);
-  const piece = shortArc(circ, from, to);
-
-  return piece.t === "A" ? thickArc(circ.c, circ.r, w, piece.a0, piece.a1) : thickSeg(from, to, w);
-};
-
-/** The circles of an oak leaf that stands upright from the centre: its top, and the shoulder and the foot of its right side. */
-const OAK_TOP: Circle = { c: [0, 70], r: 30 };
-const OAK_SIDE: Circle = { c: [16, 52], r: 28 };
-const OAK_FOOT: Circle = { c: [12, 30], r: 20 };
-/** The veins of the right side: where each leaves the midrib, where it ends near the leaf's top, and the radius of its arc, which bows out beside the edge. */
-const OAK_VEINS: [V, V, number][] = [[[0, 22], [20, 88], 38], [[0, 36], [13, 90], 33], [[0, 50], [7, 91], 29]];
-
-/**
- * Three oak leaves, 三つ柏. A leaf's smooth edge is five circles: one at the top, a shoulder each side and a foot each side,
- * with a ruled point at the stalk. A white midrib runs up it; three white veins each side leave the midrib low, bow out
- * beside the edge and run up towards the top. A small disc sits in a white ring where the leaves meet.
- */
-export const kashiwaBuild = (c: Builder, part: string, reach: number): void => {
-  const placing: Placing = { k: reach / 100 };
-  const black: Region[] = [disc(OAK_TOP.c, OAK_TOP.r), ...both([disc(OAK_SIDE.c, OAK_SIDE.r), disc(OAK_FOOT.c, OAK_FOOT.r)]), polygon([[0, 8], [14, 24], [0, 60], [-14, 24]])];
-  const white: Region[] = [thickSeg([0, 12], [0, 94], 2.2)];
-  for (const [from, to, r] of OAK_VEINS) white.push(...both([vein(from, to, r, [-60, 56], 1.8)]));
-  c.guideCircle(C0, reach);
-  c.guideSpokes(3, 0, reach);
-  for (const circ of [OAK_TOP, OAK_SIDE, OAK_FOOT, ...OAK_VEINS.map(([from, to, r]) => circleThrough(from, to, r, [-60, 56]))]) c.guideCircle(onPage(circ.c, placing), circ.r * placing.k);
-  for (const turn of [0, 120, 240]) c.group(() => c.fill(part, toPath(carve(turned(black, turn), [...turned(white, turn), disc([0, 0], 13)]), placing)));
-  c.fill(part, toPath([disc([0, 0], 9)], placing));
-};
 
 interface MelonForm {
   count: number;

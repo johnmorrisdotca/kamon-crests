@@ -1858,7 +1858,10 @@
       ]
     },
     "17-R-2-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-mitsu-gashiwa"
+      ]
     },
     "17-R-2-2": {
       "status": "drawn",
@@ -1879,7 +1882,10 @@
       "status": "missing"
     },
     "17-R-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-gashiwa"
+      ]
     },
     "17-R-3-3": {
       "status": "drawn",
@@ -6383,8 +6389,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 825,
-      "missing": 387,
+      "drawn": 827,
+      "missing": 385,
       "held": 84
     },
     "frames": {
@@ -6462,8 +6468,8 @@
       },
       "17": {
         "cells": 32,
-        "drawn": 14,
-        "missing": 17,
+        "drawn": 16,
+        "missing": 15,
         "held": 1
       },
       "18": {
@@ -6776,8 +6782,8 @@
       },
       "17R": {
         "cells": 16,
-        "drawn": 6,
-        "missing": 9,
+        "drawn": 8,
+        "missing": 7,
         "held": 1
       },
       "17L": {
