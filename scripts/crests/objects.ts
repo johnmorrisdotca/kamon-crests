@@ -101,6 +101,10 @@ export const hinomaruOgi = defineCrest({
 
 export const gohonboneOgi = defineCrest({
   id: "gohonbone-ogi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book has no plain five-ribbed fan. Every part of it is the fan of 五本骨日の丸扇 (frame 35, right page, third row, fourth column), measured from that cell and drawn without its sun disc.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。五本骨の扇だけの図はありません。どの部分も「五本骨日の丸扇」（35コマ、右頁、三段目、右から四列目）の扇で、その図から測り、日の丸をのぞいて描いています。",
+  },
   measured: "The 1892 crest book has no cell for the plain five-bone fan. It is measured from the fan of the book's 五本骨日の丸扇 (frame 35, right page, third row, fourth column from the right), the same fan with a sun disc on its paper, and drawn without the disc. Measured at the frame's full size, in grid units of 1.6 pixels, half the fan's width 99. In those units the pivot stands 43 below the middle of the cell's fan. The paper is the band between circles of 119 and 54 about it (its top stands 120 from the pivot, its corners 116.5 and 121; its lower edge 53 to 57). The left edge of the paper lies 57 degrees from upright and the guard 55.5: drawn 56 each, with the bones 28 degrees apart, where the book has them 27 to 33. A bone is two lines 4 to 5 apart, drawn 5 wide, the middle one wider in the book; the guard is 7 wide and reaches the paper's outer edge, 119, with a tail 34 beyond the pivot. The other four bones pass under the guard and come out 30 to 34 beyond the pivot, drawn 32, as butts with a round end of 4.5 that are narrow where they start. The book shows no rivet. The white beside the guard and between the bones' tops and the paper is the package's hair weight, 1.6 on the page and so 1.65 in these units (the fan's enclosing circle, 98.7, is drawn at 96), because the book prints the crest in outline and shows no width for it; the bones' tops therefore stand at 52.35.",
   name: { en: "Five-rib fan", ja: "五本骨扇" },
   reading: "ごほんぼねおうぎ",
@@ -121,6 +125,10 @@ export const gohonboneOgi = defineCrest({
 
 export const maruNiGohonboneOgi = defineCrest({
   id: "maru-ni-gohonbone-ogi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book has no five-ribbed fan in a ring. Its fan is the package's 五本骨扇 gohonbone-ogi, measured from the fan of 五本骨日の丸扇 (frame 35, right page, third row, fourth column) without its sun disc, set in the package's medium ring (rule 6).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。輪に入った五本骨の扇の図はありません。扇はこのパッケージの「五本骨扇」で、「五本骨日の丸扇」（35コマ、右頁、三段目、右から四列目）の扇を、日の丸をのぞいて測ったもので、このパッケージの中輪（ルール6）に入れています。",
+  },
   measured: "The 1892 crest book has no cell for the five-bone fan in a ring. This is the plain five-bone fan, measured from the fan of the book's 五本骨日の丸扇 (frame 35, right page, third row, fourth column from the right) without its sun disc, set in the package's medium ring with the package's white inside it. No measure of the ring or of the fan's place in it comes from the book.",
   name: { en: "Five-rib fan in a circle", ja: "丸に五本骨扇" },
   reading: "まるにごほんぼねおうぎ",
@@ -404,6 +412,10 @@ export const hokakeBune = defineCrest({
 
 export const torii = defineCrest({
   id: "torii",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: no torii gate is in the book's index or on the pages looked through. Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の目次にも、調べた頁にも、鳥居はありません。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+  },
   measured: "The Wikimedia Commons picture Japanese crest Torii, read in units of the circle through the tips of the lintel and the feet of the posts, taken as 100. The lintel's top is level from -49 to 49 at 62 and rises in a hollow arc to a tip at 74, 67; its end is a round belly of 24 about 50, 67, cut level at 46. The bar is 40 to 45 and 62 either side; the posts start at 39, the outer edge from 53 to 68 at the foot and the inner from 40 to 50, the foot at -73; the strut is 7 either side from 27 to 39; the crossbar is 14 to 26, 40 from the middle to the post, and its ends reach 51 to 65, each in a notch of the post with a white line round it. The picture is of the Myojin kind, with its lintel curved up at the ends. No book of the period draws it: none of its frames names a torii.",
   name: { en: "Torii gate", ja: "鳥居" },
   reading: "とりい",

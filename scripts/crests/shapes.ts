@@ -119,6 +119,10 @@ export const hiraYotsume = defineCrest({
  */
 export const kakuKuyo = defineCrest({
   id: "kaku-kuyo",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book's nine-disc crests (frame 10, right page, third column) have round discs, and there are no square ones. It is a plain geometric construction of nine squares. Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の九曜（10コマ、右頁、右から三列目）はどれも丸で、四角の九曜はありません。四角を九つ並べた簡単な作図です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+  },
   measured: "The Wikimedia Commons picture Japanese Crest kaku Kuyoh, as numbers in its own units: each disc 91.3 across the radius, the centres 186.8 apart (0.4888); the white between neighbours is 0.0075 of the crest's width.",
   name: { en: "Nine luminaries in a square", ja: "角九曜" },
   reading: "かくくよう",
@@ -168,6 +172,10 @@ const tateHikiryoBuild = (c: Builder, part: string, offsets: number[], w: number
 
 export const maruNiTateFutatsuHikiryo = defineCrest({
   id: "maru-ni-tate-futatsu-hikiryo",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book's upright bars in a ring are three, 丸ニ立三ッ引 (frame 43, left page, second row, third column), and there are no two upright bars in a ring. It is a plain geometric construction of two upright bars, set in the package's medium ring (rule 6). Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の輪に入った縦の棒は三本の「丸ニ立三ッ引」（43コマ、左頁、二段目、右から三列目）で、縦の棒二本を輪に入れた図はありません。縦の棒を二本並べた簡単な作図で、このパッケージの中輪（ルール6）に入れています。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+  },
   measured: "The Wikimedia Commons picture Maru ni tate futatsu hikiryo, read along the level line through the centre as parts of the ring's diameter: ring 0.084, each bar 0.167 wide with the same of white between, the bars' centres 0.167 either side of the middle.",
   name: { en: "Two upright bars in a circle", ja: "丸に竪二つ引両" },
   reading: "まるにたてふたつひきりょう",
@@ -215,6 +223,10 @@ export const maruNiTateMitsuHikiryo = defineCrest({
  */
 export const sangaiBishi = defineCrest({
   id: "sangai-bishi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book's three-storey lozenges are other forms: 重ね三がいひし (frame 43, left page, first row, second column) and 三ッもり三がいひし (fourth row, first column). Its lozenges are of the book's ひし (first row, first column), stacked in three storeys. Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の三階菱は、「重ね三がいひし」（43コマ、左頁、一段目、右から二列目）と「三ッもり三がいひし」（四段目、右から一列目）のような別の形です。菱は紋帳の「ひし」（一段目、右から一列目）の形で、三段に重ねています。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+  },
   measured: "Two public pictures: the Wikimedia Commons pictures Japanese crest Sanngai Hisi ni itutu Kuginuki (the three storeys read off row by row, the five nail-pullers below them left out) and Japanese crest sanngai bisi. In both the storeys' half-widths are 0.42, 0.66 and 1 of the lowest's (the two agree to 0.003), their side corners 0.15, 0.38 and 0.65 of the height down, and the height 0.83 and 0.82 of the width.",
   name: { en: "Three-storey lozenge", ja: "三階菱" },
   reading: "さんがいびし",
@@ -279,6 +291,10 @@ export const hitotsuBishi = defineCrest({
 
 export const maruNiHitotsuBishi = defineCrest({
   id: "maru-ni-hitotsu-bishi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book prints no single lozenge in a ring. Its lozenge is measured from the book's ひし (frame 43, left page, first row, first column), set in the package's medium ring (rule 6).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。輪に入った菱一つの図はありません。菱は、紋帳の「ひし」（43コマ、左頁、一段目、右から一列目）から測ったもので、このパッケージの中輪（ルール6）に入れています。",
+  },
   measured: "The lozenge is the book's 菱 (frame 43, left page, first row, first column from the right), 330 pixels across and 252 high at the outer edge of its outline, so 0.76; the book prints no ringed one, so the ring is the package's medium ring and the white between ring and lozenge the package's.",
   name: { en: "Single lozenge in a circle", ja: "丸に一つ菱" },
   reading: "まるにひとつびし",
@@ -300,6 +316,10 @@ export const maruNiHitotsuBishi = defineCrest({
 
 export const maruNiShichiyo = defineCrest({
   id: "maru-ni-shichiyo",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book has no plain seven luminaries, in a ring or not. It is a plain geometric construction of seven discs, set in the package's medium ring (rule 6). Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳には、輪があってもなくても、ふつうの七曜はありません。七つの丸を並べた簡単な作図で、このパッケージの中輪（ルール6）に入れています。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+  },
   name: { en: "Seven luminaries in a circle", ja: "丸に七曜" },
   reading: "まるにしちよう",
   romaji: "maru ni shichiyō",
@@ -358,6 +378,10 @@ const circleThrough3 = (a: V, b: V, d: V): Circle => {
 
 export const ichimonji = defineCrest({
   id: "ichimonji",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book has the bar only with stars, as in 長門三ッ星一の字 (frame 9, left page, fourth row, third column), and no bar alone. Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の一文字は、「長門三ッ星一の字」（9コマ、左頁、四段目、右から三列目）のように星と組んだものだけで、一文字だけの図はありません。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+  },
   name: { en: "Single bar", ja: "一文字" },
   reading: "いちもんじ",
   romaji: "ichimonji",

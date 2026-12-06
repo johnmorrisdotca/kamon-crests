@@ -51,6 +51,10 @@ export const mukaiHashiaiKarigane = defineCrest({
 
 export const chidori = defineCrest({
   id: "chidori",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book has the plover only with waves, 浪に千鳥 (frame 23, left page, first row, second column), and no plover alone. Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の千鳥は、波と組んだ「浪に千鳥」（23コマ、左頁、一段目、右から二列目）だけで、千鳥だけの図はありません。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+  },
   name: { en: "Plover", ja: "千鳥" },
   reading: "ちどり",
   romaji: "chidori",

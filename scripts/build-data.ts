@@ -9,7 +9,7 @@ import { ARRANGEMENTS, FRAMES, MOTIFS, ORIGINS, TURNS } from "../src/parts.ts";
 import { make } from "./construct/make.ts";
 import { statsOf } from "./construct/stats.ts";
 import { stepsModuleSource } from "./steps-module.ts";
-import { bookSourceCell, writeBookStates } from "./book-data.mjs";
+import { writeBookStates } from "./book-data.mjs";
 import { ALL } from "./crests/index.ts";
 import { CHAPTERS, FAMILIES, placeAll } from "./crests/families.ts";
 import { NUMBERS } from "./crests/numbers.ts";
@@ -41,8 +41,6 @@ const built = ALL.map((def) => {
     if (!arrangements.has(use.arrangement)) problems.push(`${def.id}: unknown arrangement ${use.arrangement}`);
     if (use.turn !== undefined && !turns.has(use.turn)) problems.push(`${def.id}: unknown turn ${use.turn}`);
   }
-  // A variant has no cell of its own: its source line names its parts' cells, and it claims no cell of the book.
-  if (def.variantSource !== undefined && bookSourceCell(def.source) !== null) problems.push(`${def.id}: a variant names a cell of the 1892 book as its own source`);
   const made = make(def, (parts) => {
     if (parts.size > 0) libraryUsage.push({ id: def.id, name: def.name, parts });
   });

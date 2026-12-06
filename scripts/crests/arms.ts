@@ -94,6 +94,10 @@ export const maruNiNarabiYa = defineCrest({
 
 export const yahazu = defineCrest({
   id: "yahazu",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book has only 違ひ矢筈 (frame 29, left page, third row, third column), two crossed nocks, and no single nock. Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは、二つの矢筈を交差させた「違ひ矢筈」（29コマ、左頁、三段目、右から三列目）だけで、矢筈一つの図はありません。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+  },
   measured: "The Wikimedia Commons picture Japanese crest Maru ni Yahazu, in units of its ring's outer radius: the sides 29.65 out at the middle, leaning out 0.098 for each unit up; the foot of the notch 52.9 up and the point 78.4 down, their lines rising 0.48 outwards. No picture of the nock with no ring was found, so this is the ringed crest's nock with its ring left out; the 1892 crest book (frame 29) has the same form three in a ring and two crossed.",
   name: { en: "Arrow nock", ja: "矢筈" },
   reading: "やはず",
@@ -113,6 +117,10 @@ export const yahazu = defineCrest({
 
 export const maruNiYahazu = defineCrest({
   id: "maru-ni-yahazu",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book has only 違ひ矢筈 (frame 29, left page, third row, third column), two crossed nocks, and no nock in a ring. Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは、二つの矢筈を交差させた「違ひ矢筈」（29コマ、左頁、三段目、右から三列目）だけで、輪に入った矢筈の図はありません。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+  },
   measured: "The Wikimedia Commons picture Japanese crest Maru ni Yahazu, in units of its ring's outer radius: the ring from 82 to 100, the nock on the ring's centre, its sides 29.65 out at the middle and leaning out 0.098 for each unit up, the notch's foot 52.9 up and the point 78.4 down, their lines rising 0.48 outwards. Here the nock's farthest corners stand a narrow white line from the ring; the ring and that white are the package's measured ones. Checked against the 1892 crest book (frame 29, 中輪に三つ矢はず), which has the same nock three in a ring.",
   name: { en: "Arrow nock in a circle", ja: "丸に矢筈" },
   reading: "まるにやはず",

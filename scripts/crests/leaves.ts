@@ -46,6 +46,10 @@ export const mitsubaAoi = defineCrest({
 
 export const maruNiMitsubaAoi = defineCrest({
   id: "maru-ni-mitsuba-aoi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book has 三ッあふひ (frame 37, right page, first row, first column) without a ring, and no three hollyhock leaves in a ring. Its leaves are the package's 三つ葉葵 mitsuba-aoi, set in the package's medium ring (rule 6). Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは輪のない「三ッあふひ」（37コマ、右頁、一段目、右から一列目）で、輪に入った三つ葉葵はありません。葉はこのパッケージの「三つ葉葵」と同じで、このパッケージの中輪（ルール6）に入れています。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+  },
   measured: "The leaf's veins only, from the 三ツあふひ of the 1892 crest book (frame 37, right page, row 1, first column from the right), checked against the single large leaf of its 一ツつるあふひ (frame 36, left page, row 2, third column from the right); counts and angles only. In each half of a leaf the book draws seven pointed cells that fan from the curl beside the notch to the edge, every line bowed, their tips about 2, 16, 36, 52, 68, 86 and 104 degrees round from the leaf's axis as seen from the curl; in the large leaf each tip is where a line from the curl meets a shorter line that branches off the next. Ours has seven veins that end 2, 16, 36, 52, 69, 88 and 109 degrees round, and six branches. The book draws black lines on white, ours white veins on black, so the book's short cells between the long ones are the pointed cells between a branch and its vein here. The book's three leaves have their notches at a centre circle and their tips outwards; neither it nor the 1891 book (NDL 780551) has a cell with the tips at the centre. The arrangement, the leaf's outline, its spindle and its curls are not from the book: they were measured from a picture of the ringed crest. Nothing is taken from Wikimedia Commons.",
   name: { en: "Three hollyhock leaves in a circle", ja: "丸に三つ葉葵" },
   reading: "まるにみつばあおい",
@@ -86,6 +90,10 @@ export const tachiAoi = defineCrest({
 
 export const maruNiTachiAoi = defineCrest({
   id: "maru-ni-tachi-aoi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book has 立あふひ (frame 36, left page, third row, third column) without a ring; its 丸ニ左り□葵 (frame 36, right page, fourth row, fourth column) is another crest. Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは輪のない「立あふひ」（36コマ、左頁、三段目、右から三列目）だけです。同じ36コマの右頁、四段目、右から四列目にある「丸ニ左り□葵」は別の紋です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+  },
   measured: "The proportions of this published form were measured from the Wikimedia Commons picture Japanese crest Honda Tachi Aoi.svg. The picture has a ring 0.086 of the diameter thick and leaves reaching 0.75 of the radius. The published construction uses the package's medium ring and gives the leaves a reach of 0.79 of the radius. Its left branch joins the upright stem, with a four-unit white gap between the upright stem and the right branch. The 1892 book's 丸に左りはなれ葵 (frame 36, right page, fourth row, fourth column from the right) is a separate crest with the left branch detached.",
   name: { en: "Standing hollyhock in a circle", ja: "丸に立ち葵" },
   reading: "まるにたちあおい",
@@ -339,6 +347,10 @@ export const dakiMyoga = defineCrest({
 
 export const kumaiZasa = defineCrest({
   id: "kumai-zasa",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book prints the nine-leaf bamboo grass only in a ring, 丸に九枚笹 (frame 37, left page, fourth row, fourth column), the package's maru-ni-kumai-zasa. This is that cell's bamboo grass without its ring.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の九枚笹は、輪に入った「丸に九枚笹」（37コマ、左頁、四段目、右から四列目。このパッケージの「丸に九枚笹」）だけです。この紋は、その図の笹を輪なしで描いたものです。",
+  },
   measured: "The 丸に九枚笹 of the 1892 crest book (frame 37, left page, row 4, column 4 from the right), measured as numbers only, in units of the radius of the room inside its ring; the book prints no nine-leaf bamboo grass without a ring. A broad leaf runs from the centre to the ring and is 0.63 across at its widest, 0.6 up. A narrow leaf comes out from under each side of it, 0.24 wide there, and ends in a point on the ring a third of the way round to the next broad leaf. The book draws the leaves in outline; ours are solid, as a crest is worn, with a white midrib in each broad leaf.",
   name: { en: "Nine bamboo-grass leaves", ja: "九枚笹" },
   reading: "くまいざさ",

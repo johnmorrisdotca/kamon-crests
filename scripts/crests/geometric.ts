@@ -325,6 +325,10 @@ export const wachigai = defineCrest({
 
 export const maruNiKagome = defineCrest({
   id: "maru-ni-kagome",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book has no basket eye, in a ring or not. It is a plain geometric construction, two equal triangles, one point up and one point down, set in the package's medium ring (rule 6). Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳には、輪があってもなくても籠目はありません。同じ大きさの正三角形を上向きと下向きに重ねた簡単な作図で、このパッケージの中輪（ルール6）に入れています。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+  },
   measured: "The Wikimedia Commons picture Japanese Crest Maru ni Kagome, read along the upright and level lines through the centre in its own units: the ring's outer radius 382 and its thickness 67 (0.088 of the diameter, the package's 0.087), the star's points 305 from the centre, 10 inside the ring, and each band 44 wide, 0.144 of the star's radius, so the inner triangles are 0.71 of the outer ones.",
   name: { en: "Basket eye in a circle", ja: "丸に籠目" },
   reading: "まるにかごめ",
@@ -408,6 +412,10 @@ export const maruNiMitsuBoshi = defineCrest({
 
 export const shichiyo = defineCrest({
   id: "shichiyo",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book's seven-disc crests are other forms, such as いんよう七ッほし (frame 10, right page, fourth row, second column) and ともゑ七ッほし (frame 11, right page, fourth row, fourth column); there is no plain seven luminaries. It is a plain geometric construction of seven discs. Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の七つの丸の紋は、「いんよう七ッほし」（10コマ、右頁、四段目、右から二列目）や「ともゑ七ッほし」（11コマ、右頁、四段目、右から四列目）のような別の形で、ふつうの七曜はありません。七つの丸を並べた簡単な作図です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+  },
   name: { en: "Seven luminaries", ja: "七曜" },
   reading: "しちよう",
   romaji: "shichiyō",
@@ -427,6 +435,10 @@ export const shichiyo = defineCrest({
 
 export const maruNiKuyo = defineCrest({
   id: "maru-ni-kuyo",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book has 九曜 (frame 10, right page, first row, third column) without a ring, and its other nine-disc crests are other forms; none is in a ring. It is a plain geometric construction of nine discs, set in the package's medium ring (rule 6). Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは輪のない「九曜」（10コマ、右頁、一段目、右から三列目）と、ほかの形の九曜だけで、輪に入った九曜はありません。九つの丸を並べた簡単な作図で、このパッケージの中輪（ルール6）に入れています。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+  },
   name: { en: "Nine luminaries in a circle", ja: "丸に九曜" },
   reading: "まるにくよう",
   romaji: "maru ni kuyō",
@@ -467,6 +479,10 @@ export const maruNiHitotsuHikiryo = defineCrest({
 
 export const maruNiMitsuHikiryo = defineCrest({
   id: "maru-ni-mitsu-hikiryo",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book's ringed three bars are 丸ニ立三ッ引 (frame 43, left page, second row, third column), upright, and 丸ニ□三ッ引 (third row, third column), its bars clear of the ring: other forms. It is a plain geometric construction of three level bars, set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の輪に入った三つ引は、縦の「丸ニ立三ッ引」（43コマ、左頁、二段目、右から三列目）と、棒が輪から離れた「丸ニ□三ッ引」（三段目、右から三列目）で、どちらも別の形です。横の棒を三本並べた簡単な作図で、このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。",
+  },
   name: { en: "Three bars in a circle", ja: "丸に三つ引両" },
   reading: "まるにみつひきりょう",
   romaji: "maru ni mitsu hikiryō",
@@ -547,6 +563,10 @@ export const izutsu = defineCrest({
 
 export const maruNiIzutsu = defineCrest({
   id: "maru-ni-izutsu",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book's well curbs, such as 平井筒 (frame 6, right page, second row, first column), have no ring, and none is in a ring. It is a plain geometric construction of four bars, set in the package's medium ring (rule 6). Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の井筒は、「平井筒」（6コマ、右頁、二段目、右から一列目）のように輪のないものだけで、輪に入った井筒はありません。棒を四本組んだ簡単な作図で、このパッケージの中輪（ルール6）に入れています。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+  },
   name: { en: "Well curb in a circle", ja: "丸に井筒" },
   reading: "まるにいづつ",
   romaji: "maru ni izutsu",

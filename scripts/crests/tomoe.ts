@@ -177,6 +177,10 @@ export const hidariHitotsuTomoe = defineCrest({
 
 export const migiFutatsuTomoe = defineCrest({
   id: "migi-futatsu-tomoe",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book has only the left-turning 左り二ッともゑ (frame 11, right page, third row, first column). This is that cell reflected left to right, every number as there.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは左向きの「左り二ッともゑ」（11コマ、右頁、三段目、右から一列目）だけです。この紋は、その図を左右反転したもので、寸法はすべてその図のとおりです。",
+  },
   measured: "The 1892 crest book has no cell for the right two-comma tomoe. This is its 左り二ッともゑ (frame 11, right page, third row, first column from the right) reflected left to right, with every number as in that crest's note.",
   name: { en: "Right two-comma tomoe", ja: "右二つ巴" },
   reading: "みぎふたつどもえ",
@@ -197,6 +201,10 @@ export const migiFutatsuTomoe = defineCrest({
 
 export const migiHitotsuTomoe = defineCrest({
   id: "migi-hitotsu-tomoe",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book has only the left-turning 左一ッ巴 (frame 11, right page, second row, first column). This is the package's left one-comma tomoe struck the other way round, its proportions as that crest's.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは左向きの「左一ッ巴」（11コマ、右頁、二段目、右から一列目）だけです。この紋は、このパッケージの「左一つ巴」を反対向きに描いたもので、寸法はその紋と同じです。",
+  },
   measured: "None of its own: it is the left one-comma tomoe's circles struck the other way round, so its proportions are that crest's (the sweep 0.75, the back 0.70, the head 0.53 and the hook 0.51 of the radius; see the left crest). The 1892 crest book's cell (frame 11, 左り一ツ巴) was read turned left to right.",
   name: { en: "Right one-comma tomoe", ja: "右一つ巴" },
   reading: "みぎひとつどもえ",

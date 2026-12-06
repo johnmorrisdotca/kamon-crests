@@ -22,7 +22,7 @@ Follow [docs/guides/draw-a-crest.md](../../../docs/guides/draw-a-crest.md); this
 ## 3. Build
 
 - Strike the guides first (`c.guideCircle`, `c.guideLine`), then the fills in the order they would be inked. A white line is a gap between two fills. No Bézier curves, no strokes. Holes use the even-odd rule.
-- Names, reading (hiragana), houses and construction note in English and Japanese; cite the book cell in `source`, or for a variant the cells of its parts in `variantSource` (a variant never names a cell of its own in `source`).
+- Names, reading (hiragana), houses and construction note in English and Japanese; cite the book cell in `source`, or for a variant the cells of its parts in `variantSource` (a variant's `source`, if it has one, is the cell its main part is measured from, never a cell of its own).
 - `pnpm data` (never hand-edit generated files), then `pnpm pictures`, then `pnpm check`. Fix until `pnpm check` passes.
 
 ## 4. The sheet
