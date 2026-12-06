@@ -16,6 +16,8 @@ All notable changes to this project are written here. The format follows
 
 - **丸に平四つ目 (`maru-ni-hira-yotsume`), a variant.** 平四つ目 (frame 19, 平四ッ目) in the package's medium ring, the squares' corners at the ring's white. The book rings the four eyes stood on their corners, not flat.
 
+- **頭合わせ三つ桐 (`kashira-awase-mitsu-kiri`), a variant.** Three 五三桐 heads together, as the 1892 crest book sets its serrated paulownias (三ッ鬼桐, frame 38), each 0.575 of the plain crest's size, so that the middle leaves reach the layout circle and a thin white stays between neighbours' buds.
+
 ## [1.6.0] - 2026-12-07
 
 ### Added
