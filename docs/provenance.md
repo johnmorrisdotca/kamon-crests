@@ -6683,11 +6683,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Genji cart wheel · 源氏車 (`genji-guruma`)
 
-A cart wheel: a rim in eight parts, a ring of eight felloes inside it, eight spokes that widen outwards, and a hub.
+A cart wheel: a rim in eight parts, a ring of eight felloes inside it, eight spokes that widen outwards from the hub to the felloes, and a hub. The rim's joins stand over the spokes, and each felloe carries one spoke in its middle.
 
-牛車の車輪です。八つに分かれた外輪、その内側の八つの輪木、外へ向かって広がる八本の輻、そして轂でできます。
+牛車の車輪です。八つに分かれた外輪、その内側の八つの輪木、轂から輪木まで外へ向かって広がる八本の輻、そして轂でできます。外輪の継ぎ目は輻の真上にあり、輪木はそれぞれ真ん中に輻を一本受けます。
 
-61 guides, 11 shapes, 76 steps.
+Measured: The 源氏車 of the 1892 crest book (frame 27, right page, fourth row, second column from the right), its circles fitted by least squares on points read off the middles of the cell's printed lines: the outside 156.7 px, the line between the rim and the felloes 128.3, the line inside the felloes 97.4 and the hub 25.0, so in a reach of 100 the rim runs from 100 to 82, the felloes from 82 to 62 and the hub is 16 (each the middle of its printed line, which is a hair of white between the pieces). The rim has eight joins drawn as single lines, so a hair of white, at 16.6 to 337.5 degrees (45 degrees apart on average, 39 to 49 in the print), about 22 degrees off the axes. The felloes have eight joins drawn as two lines, a wedge of white 3.6 to 6.5 degrees wide (5.1 on average; the eighth, at 354 degrees, is printed closed), on the axes. Sixteen lines run straight out from the hub to the felloes, 18 to 29 degrees apart (22.5 on average), about 11 degrees off the axes: like the six-part wheel beside it on the same page, they are read as the two sides of eight spokes widening outwards, each a sixteenth of the turn, with white between. The book does not show which of the sixteen sectors are inked; the spokes are put under the rim's joins and in the middle of each felloe, as the drawing published before had them. Construction rule 16: the print's joins and lines are uneven by hand; read as the intent, the joins are made exactly 45 degrees apart, the spokes' sides exactly 22.5 degrees apart and every felloe join the same 5 degrees wide (the largest moves are about 6 to 7 degrees: the felloe joins printed at 354 and 39 degrees, the first closed, and one spoke's side at 130.5). The drawing published before had the same circles but the joins turned by half an eighth, a gap between the rim and the felloes, narrower spokes that stopped short of the felloes, and a hub of 13. No number is taken from a Wikimedia Commons picture.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, right page, fourth row, second column from the right: 源氏車 (右頁、四段目、右から二列目「源氏車」); public domain (保護期間満了); read 2026-12-06.
+
+31 guides, 11 shapes, 48 steps.
 
 ## Pinwheel · 風車 (`kazaguruma`)
 

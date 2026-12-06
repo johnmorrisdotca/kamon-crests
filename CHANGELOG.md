@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **源氏車 (`genji-guruma`) is redrawn from its own cell** in the 1892 crest book (frame 27, 源氏車): the same rim, felloes and hub circles, now with no gap between the rim and the felloes, a hub of 16, the joins turned to where the book has them, and eight spokes that run as wedges from the hub to the felloes, each a sixteenth of the turn.
+
 ## [1.2.0] - 2026-12-06
 
 ### Added

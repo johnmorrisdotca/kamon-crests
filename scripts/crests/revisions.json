@@ -116,7 +116,7 @@
   "gaku-ni-nihachi": [{"revision":1,"version":"0.29.0","hash":"533f283e98d7fa7e"}],
   "gangi-ogi": [{"revision":1,"version":"0.35.0","hash":"500625e812045cc3"}],
   "gangi-wa": [{"revision":1,"version":"0.32.0","hash":"99f78f17ada71e50"}],
-  "genji-guruma": [{"revision":1,"version":"0.1.0","hash":"5537e52d4d90f787"}],
+  "genji-guruma": [{"revision":1,"version":"0.1.0","hash":"5537e52d4d90f787"},{"revision":2,"version":"next","hash":"2bfdb16d75523623"}],
   "genji-hi-ogi": [{"revision":1,"version":"0.35.0","hash":"e0c59b384ac393cb"}],
   "genji-wa": [{"revision":1,"version":"0.32.0","hash":"ca4b49a13f9e4106"}],
   "gion-mamori": [{"revision":1,"version":"0.20.0","hash":"ef4245a3c3dee7f0"}],

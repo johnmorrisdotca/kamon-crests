@@ -571,7 +571,7 @@
 | 498 | `uchida-kutsuwa` | 内田轡 | Uchida horse bit | kutsuwa | form | none | horse-bit ×1 | 1290 |
 | 500 | `kage-no-kutsuwa` | 陰の轡 | Outlined horse bit | kutsuwa | tone | none | horse-bit ×1 | 1199 |
 | 502 | `neji-kutsuwa` | 捻じ轡 | Twisted horse bits | kutsuwa | arrangement | none | horse-bit ×3 | 1373 |
-| 58 | `genji-guruma` | 源氏車 | Genji cart wheel | kuruma | base | none | wheel ×1 | 2218 |
+| 58 | `genji-guruma` | 源氏車 | Genji cart wheel | kuruma | base | none | wheel ×1 | 2607 |
 | 309 | `kazaguruma` | 風車 | Pinwheel | kuruma | form | none | wheel ×1 | 1247 |
 | 308 | `mutsu-wari-genji-guruma` | 六つ割り源氏車 | Six-part Genji wheel | kuruma | form | none | wheel ×1 | 1493 |
 | 307 | `mitsu-wari-genji-guruma` | 三つ割り源氏車 | Three-part Genji wheel | kuruma | count | none | wheel ×3 | 3632 |

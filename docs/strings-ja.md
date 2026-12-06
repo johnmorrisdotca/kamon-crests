@@ -2222,7 +2222,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `neji-kutsuwa` construction | 丸い轡を三つ、三角形に重ねます。上の十字を直立させ、下の二つの十字を互いに反対向きに傾けます。 | Three round bits overlap in a triangle. The upper cross stands upright while the two lower crosses turn in opposite directions. |
 | `neji-kutsuwa` source, place | 左頁、一段目、右から二列目「捻ぢくつワ」 | left page, first row, second column from the right: 捻ぢくつワ |
 | `genji-guruma` name | 源氏車 (げんじぐるま) | Genji cart wheel |
-| `genji-guruma` construction | 牛車の車輪です。八つに分かれた外輪、その内側の八つの輪木、外へ向かって広がる八本の輻、そして轂でできます。 | A cart wheel: a rim in eight parts, a ring of eight felloes inside it, eight spokes that widen outwards, and a hub. |
+| `genji-guruma` construction | 牛車の車輪です。八つに分かれた外輪、その内側の八つの輪木、轂から輪木まで外へ向かって広がる八本の輻、そして轂でできます。外輪の継ぎ目は輻の真上にあり、輪木はそれぞれ真ん中に輻を一本受けます。 | A cart wheel: a rim in eight parts, a ring of eight felloes inside it, eight spokes that widen outwards from the hub to the felloes, and a hub. The rim's joins stand over the spokes, and each felloe carries one spoke in its middle. |
+| `genji-guruma` source, place | 右頁、四段目、右から二列目「源氏車」 | right page, fourth row, second column from the right: 源氏車 |
 | `kazaguruma` name | 風車 (かざぐるま) | Pinwheel |
 | `kazaguruma` construction | 轂から細いふちに八本の細い輻を渡します。その外側に八枚の正方形の羽根を置き、各羽根の角を輻と同じ軸に合わせます。 | Eight fine spokes lead from the hub to a narrow rim. Outside it eight square vanes meet the same axes at their corners. |
 | `kazaguruma` source, place | 右頁、二段目、右から三列目「かざぐるま」 | right page, second row, third column from the right: かざぐるま |
