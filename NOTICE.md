@@ -730,6 +730,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 Crests are measured only from the 1892 crest book, cell by cell as listed here. A few earlier crests were measured, as numbers only, from present-day pictures: those with a cell in the book are being redrawn from it, and those without one are kept for now and listed under "Crests measured from present-day pictures" below. No picture, drawing or outline from any of them is included, and no share-alike material is in the package. Each construction is struck afresh from its circles and lines.
 
+クルス (`kurusu`) was measured from frame 28 of the 1892 crest book (left page, third row, first column from the right, くるす).
+
 丸に六つ目 (`maru-ni-mutsume`) was measured from frame 20 of the 1892 crest book (right page, first row, third column from the right).
 
 繋ぎ九つ目 (`tsunagi-kokonotsume`) was measured from frame 20 of the 1892 crest book (right page, third row, third column from the right).
