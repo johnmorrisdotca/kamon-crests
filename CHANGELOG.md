@@ -26,6 +26,8 @@ All notable changes to this project are written here. The format follows
 
 - **丸に梅鉢 (`maru-ni-ume-bachi`) is redrawn from its own cell** in the 1892 crest book (frame 24). It was the plain plum bowl in a ring; the book's ringed cell has a smaller middle disc and a small pentagon, point outwards, between each pair of discs, and the redraw follows it. The picture changes: the ring is the same, the discs are 35 on 65 of the reach (were 34 on 66), the middle disc is 17 of the reach (was 26), and the five pentagons are new. The crest is now a form of 梅鉢, not its twin in a ring.
 
+- **丸に片喰 (`maru-ni-katabami`) now names its own cell** in the 1892 crest book (frame 15, 丸に片ばミ), measured against the drawing: its leaves agree with the plain wood sorrel's cell within the book's own unevenness, and its leaves reach 0.79 of the ring, as the package's ring rule sets them, so the picture does not change. 片喰 (`katabami`) now names its cell too (frame 15, 片ばミ, fourth row, third column from the right).
+
 ## [1.2.0] - 2026-12-06
 
 ### Added

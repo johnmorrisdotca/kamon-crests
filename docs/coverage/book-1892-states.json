@@ -1668,7 +1668,10 @@
       ]
     },
     "15-L-3-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-katabami"
+      ]
     },
     "15-L-3-4": {
       "status": "held"
@@ -1686,7 +1689,10 @@
       ]
     },
     "15-L-4-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "katabami"
+      ]
     },
     "15-L-4-4": {
       "status": "held"
@@ -6506,8 +6512,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 864,
-      "missing": 349,
+      "drawn": 866,
+      "missing": 347,
       "held": 83
     },
     "frames": {
@@ -6573,8 +6579,8 @@
       },
       "15": {
         "cells": 32,
-        "drawn": 21,
-        "missing": 7,
+        "drawn": 23,
+        "missing": 5,
         "held": 4
       },
       "16": {
@@ -6881,8 +6887,8 @@
       },
       "15L": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 2,
+        "drawn": 12,
+        "missing": 0,
         "held": 4
       },
       "16R": {
