@@ -117,6 +117,30 @@ export const maruNiHidariFutatsuTomoe = defineCrest({
   },
 });
 
+export const maruNiMigiFutatsuTomoe = defineCrest({
+  id: "maru-ni-migi-futatsu-tomoe",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 11 has the left two-comma tomoe in a ring (丸に二ッともゑ, right page, fourth row, first column) but not the right one. This is that cell reflected left to right, drawn as the package's 丸に左二つ巴 maru-ni-hidari-futatsu-tomoe is: the commas of 左り二ッともゑ (right page, third row, first column), every number as there, in the package's medium ring with the package's white inside it (rule 6). The book's ringed cell draws a thin double ring with the commas close against it; ours keeps rule 6's ring and white, as 丸に左二つ巴 does.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。11コマには、輪に入った左二つ巴（「丸に二ッともゑ」、右頁、四段目、右から一列目）はありますが、右二つ巴を輪に入れたものはありません。この紋は、その図を左右反転したもので、このパッケージの「丸に左二つ巴」と同じように描いています。巴は「左り二ッともゑ」（右頁、三段目、右から一列目）のもので、寸法はすべてその図のとおりです。このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。紋帳の輪に入った図は、細い二重の輪に巴をぴったり寄せていますが、この紋は「丸に左二つ巴」と同じく、ルール6の輪と白を守っています。",
+  },
+  name: { en: "Right two-comma tomoe in a circle", ja: "丸に右二つ巴" },
+  reading: "まるにみぎふたつどもえ",
+  romaji: "maru ni migi futatsudomoe",
+  frame: "ring-medium",
+  motifs: [{ motif: "tomoe", count: 2, arrangement: "radial", turn: "right" }],
+  families: [],
+  aliases: ["right futatsudomoe in a ring"],
+  construction: {
+    en: "The right two-comma tomoe laid out in the room inside a ring about a tenth of the diameter thick, a narrow white line between them.",
+    ja: "直径の約10分の1の太さの輪の内側に、細い白線を残して右二つ巴を割り付けます。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, fourth row, first column from the right: 丸に二ッともゑ, reflected left to right", ja: "右頁、四段目、右から一列目「丸に二ッともゑ」を左右反転" }, read: "2026-12-07", measured: true },
+  build(c) {
+    const inner = c.ring("ring-medium");
+    futatsuBuild(c, true, inner - RING_GAP);
+  },
+});
+
 export const maruNiHitotsuTakanoha = defineCrest({
   id: "maru-ni-hitotsu-takanoha",
   name: { en: "One hawk feather in a circle", ja: "丸に一つ鷹の羽" },
