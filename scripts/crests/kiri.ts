@@ -3,7 +3,7 @@
 // were measured from a public-domain Meiji crest book (see each crest's source and docs/provenance.md).
 import { R } from "../construct/geo.ts";
 import { RING_GAP } from "../construct/builder.ts";
-import { GOSAN, GOSHICHI, J, kiriBuild } from "./drawn/kiri.ts";
+import { GOSAN, GOSHICHI, J, kiriBuild, kiriJinukiBuild } from "./drawn/kiri.ts";
 import { taikoKiriBuild } from "./drawn/taiko-kiri.ts";
 import { defineCrest, fam } from "./util.ts";
 import type { BookSource } from "./types.ts";
@@ -145,5 +145,28 @@ export const kashiraAwaseMitsuKiri = defineCrest({
   build(c) {
     const k = (R / 100) * KASHIRA.size;
     for (const turn of THIRDS) kiriBuild(c, GOSAN, { size: KASHIRA.size, at: around(turn, KASHIRA.joint + J[1] * k), turn: turn + 180 });
+  },
+});
+
+export const kokumochiJinukiGoshichiNoKiri = defineCrest({
+  id: "kokumochi-jinuki-goshichi-no-kiri",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, have the five-three paulownia cut out of a black disc (こくもち五三きり, frame 38, left page, second row, second column) but not the five-seven. Its paulownia is the package's 五七桐 goshichi-no-kiri, measured from frame 38, right page, first row, the leftmost cell (五七きり), unchanged but for its size, cut white out of a black disc as the こくもち五三きり cell's is: its leaves reach 0.94 of the disc's radius, near that cell's 0.95, and its veins and the thin lines between its pieces stay black.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の桐が並ぶ38コマと39コマには、黒い円から五三桐を白く抜いた図（「こくもち五三きり」、38コマ、左頁、二段目、右から二列目）はありますが、五七桐を抜いた図はありません。桐は、紋帳の「五七きり」（38コマ、右頁、一段目、いちばん左）から測った、このパッケージの「五七桐」で、大きさだけを変え、「こくもち五三きり」の図と同じように、黒い円から白く抜いています。葉は、円の半径の0.94倍まで届き（その図では0.95倍）、葉脈と、各部分の間の細い線は、黒のまま残ります。",
+  },
+  name: { en: "Five-seven-five paulownia cut out of a black disc", ja: "石持ち地抜き五七桐" },
+  reading: "こくもちじぬきごしちのきり",
+  romaji: "kokumochi jinuki goshichi no kiri",
+  frame: "none",
+  motifs: [{ motif: "paulownia", count: 3, arrangement: "upright" }, { motif: "black-disc", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["kokumochi goshichi no kiri", "石持ち五七桐", "石持地抜き五七桐"],
+  construction: {
+    en: "A black disc, and inside it the five-seven paulownia cut out in white, a little larger than the plain crest so that its leaves come close to the disc's edge. Its veins, its midribs and the narrow lines between its leaves, its spikes and its joint stay black.",
+    ja: "黒い円の中から、五七桐を白く抜きます。葉が円の縁の近くまで届くように、五七桐の紋より少し大きくします。葉脈、中肋、葉と花穂と節の間の細い線は、黒く残します。",
+  },
+  source: goshichiSource,
+  build(c) {
+    kiriJinukiBuild(c, GOSHICHI, 0.95 * R, { size: 1.03 });
   },
 });
