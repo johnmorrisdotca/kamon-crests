@@ -511,6 +511,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 花桐車 (`hana-kiri-guruma`) was measured from frame 38 of the 1892 crest book (left page, third row, first column from the right).
 
+三つ鬼桐 (`mitsu-oni-kiri`) was measured from frame 38 of the 1892 crest book (left page, third row, third column from the right, 三ツ鬼桐).
+
 埋み桐 (`uzumi-kiri`) was measured from frame 38 of the 1892 crest book (left page, first row, first column from the right).
 
 織部桐 (`oribe-kiri`) was measured from frame 38 of the 1892 crest book (left page, third row, second column from the right).
