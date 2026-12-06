@@ -1,6 +1,6 @@
 # The catalogue
 
-977 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+978 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -483,6 +483,7 @@
 | 537 | `kasane-mitsu-boshi` | 重ね三つ星 | Three overlapping stars | hoshi | arrangement | none | star ×3 | 501 |
 | 511 | `mitsu-boshi-kuzushi` | 三つ星崩し | Stylized three stars | hoshi | arrangement | none | star ×3 | 585 |
 | 512 | `chuwa-ni-itsutsu-boshi` | 中輪に五つ星 | Five stars in a medium ring | hoshi | arrangement | ring-medium | star ×5 | 760 |
+| 979 | `itsutsu-boshi` | 五つ星 | Five stars | hoshi | arrangement | none | star ×6 | 800 |
 | 513 | `inyo-nanatsu-boshi` | 陰陽七つ星 | Seven overlapping outlined stars | hoshi | arrangement | none | star ×7 | 1618 |
 | 837 | `musubi-kuyo` | 結び九曜 | Knotted kuyo circles | hoshi | arrangement | none | star ×7 | 1585 |
 | 827 | `hosokawa-kuyo` | 細川九曜 | Hosokawa nine luminaries | hoshi | arrangement | none | star ×9 | 1311 |

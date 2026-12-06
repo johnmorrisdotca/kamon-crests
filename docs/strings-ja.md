@@ -2009,6 +2009,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chuwa-ni-itsutsu-boshi` name | 中輪に五つ星 (ちゅうわにいつつぼし) | Five stars in a medium ring |
 | `chuwa-ni-itsutsu-boshi` construction | 直径の約19分の1の太さの輪を打ち、中央の円の上下左右に同じ大きさの円を、中央の円に接するように置きます。円の組と輪の間は白く空けます。 | Strike a ring about a nineteenth of the diameter thick. Set four discs around the central disc on the upright and level axes, each touching it, and keep a white space between the cross and the ring. |
 | `chuwa-ni-itsutsu-boshi` source, place | 右頁、二段目、右から二列目「中ワニ五ッ星」（寸法を測り、コンパスと定規で描いたもの） | right page, row 2, second column from the right: 中ワニ五ッ星 (measured, and drawn with compass and ruler) |
+| `itsutsu-boshi` name | 五つ星 (いつつぼし) | Five stars |
+| `itsutsu-boshi` construction | 少し小さい円を中央に一つ置き、そのまわりに同じ大きさの円を五つ置きます。一つ目を真上に置き、残りは中央の円を中心にした円周を五等分した位置に置きます。外側の円はどれも、中央の円に接します。名前は外側の五つを数えたもので、中央の円を含めると円は六つです。 | Five equal discs stand round a slightly smaller middle disc, the first at the top and the rest stepped round at equal fifths, each touching the middle disc. The label counts the five; the middle disc makes six in all. |
+| `itsutsu-boshi` source, place | 右頁、三段目、右から二列目「五ッほし」 | right page, third row, second column from the right: 五ッほし |
 | `inyo-nanatsu-boshi` name | 陰陽七つ星 (いんようななつぼし) | Seven overlapping outlined stars |
 | `inyo-nanatsu-boshi` construction | 中央の円を打ち、その円周をコンパスで六等分して外側の中心を取ります。七つの円を細い線で描きます。 | Strike the middle circle and step the compass around it for the six outer centres. Draw the seven equal outlines at thread weight. |
 | `inyo-nanatsu-boshi` source, place | 右頁、四段目、右から二列目「いんよう七ッほし」（寸法を測り、コンパスと定規で描いたもの） | right page, row 4, second column from the right: いんよう七ッほし (measured, and drawn with compass and ruler) |

@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 - **三つ鬼桐 (`mitsu-oni-kiri`), three serrated paulownias,** drawn from its own cell in frame 38 of the 1892 crest book (left page, third row, third column from the right, 三ツ鬼桐): three paulownias with toothed leaves turned round the centre, their spikes pointing inward, black leaves and spikes with white veins on the paper.
 
+- **五つ星 (`itsutsu-boshi`), five stars.** Five equal discs round a slightly smaller middle one, each touching it, measured from its own cell in frame 10 of the 1892 crest book (五ッほし, right page, third row, second column from the right).
+
 - **丸に蔓柏 (`maru-ni-tsuru-gashiwa`), a variant.** 蔓柏 (frame 17, 蔓かしは) in the package's medium ring, its curls at the ring's white. The 1892 crest book rings three oak leaves, not the trailing oak.
 
 - **丸に右二つ巴 (`maru-ni-migi-futatsu-tomoe`), a variant.** 丸に左二つ巴 (frame 11, 丸に二ッともゑ) reflected left to right. The book rings only the left-turning pair.
