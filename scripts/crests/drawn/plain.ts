@@ -372,22 +372,45 @@ export const wachigaiBuild = (c: Builder, part: string, reach: number, o: { half
 };
 
 /**
- * The mountain cherry, 山桜: five petals round a small disc, each two circles of 19 side by side and the two ruled lines from
- * the centre that touch them, so its tip is notched; on each petal three thin white stamens, each ending in a dot.
+ * The mountain cherry, 山桜, of the 1892 book: five notched petals round a small ringed disc, with thirty fine rays between.
+ * A petal is a circle of 37.3 about a point on its axis 62 out, a circle of 9.7 either side of the tip (its farthest point at
+ * the reach), and the notch: two lines from a point on the axis 89.7 out to where the tip circles cross the side circle. Neighbouring petals meet
+ * where their circles cross, and a short white line runs in from there to 52. The rays are white lines from the ring to 48,
+ * six to a petal, 12 degrees apart and clear of the axis, each ending in a small dot.
  */
 export const sakuraBuild = (c: Builder, part: string, reach: number): void => {
   const placing: Placing = { k: reach / 100 };
+  const hair = WEIGHT.hair / placing.k;
+  const side = { c: [0, 62] as V, r: 37.3 };
+  const lobe = { c: polar(90.3, 90 - 9.5), r: 9.7 };
+  const notch: V = [0, 89.7];
+  const corner = nearest(circleCircle(side.c, side.r, lobe.c, lobe.r), [10, 98]);
+  const touchAt = Math.atan2(corner[1] - notch[1], corner[0] - notch[0]);
+  const lean = Math.tan(touchAt);
+  const cusp = nearest(lineCircle([0, 0], polar(100, 90 - 36), side.c, side.r), polar(60, 90 - 36));
+  const cuspR = Math.hypot(...cusp);
+  const ring = 10.9;
+  const inFlower = (p: V): boolean => {
+    const off = ((((Math.atan2(p[1], p[0]) / DEG - 90) % 72) + 108) % 72) - 36;
+    const r = Math.hypot(p[0], p[1]);
+    const q: V = [Math.abs(r * Math.sin(off * DEG)), r * Math.cos(off * DEG)];
+    if (q[1] - notch[1] > lean * q[0]) return false;
+    return r < cuspR || Math.hypot(q[0] - side.c[0], q[1] - side.c[1]) < side.r || Math.hypot(q[0] - lobe.c[0], q[1] - lobe.c[1]) < lobe.r;
+  };
+  const turn = (v: V, deg: number): V => polar(Math.hypot(...v), Math.atan2(v[1], v[0]) / DEG + deg);
+  const outlines: Region[] = [disc([0, 0], cuspR)];
+  const white: Region[] = [disc([0, 0], ring + hair / 2)];
+  for (let i = 0; i < 5; i += 1) {
+    const by = 72 * i;
+    const far: V = [notch[0] + Math.cos(touchAt) * 30, notch[1] + Math.sin(touchAt) * 30];
+    outlines.push(disc(turn(side.c, by), side.r), disc(turn(lobe.c, by), lobe.r), disc(turn([-lobe.c[0], lobe.c[1]], by), lobe.r));
+    outlines.push([seg(turn(notch, by), turn(far, by))], [seg(turn(notch, by), turn([-far[0], far[1]], by))]);
+    white.push(thickSeg(polar(52, 90 + 36 + by), polar(cuspR + 8, 90 + 36 + by), hair));
+    for (const ray of [-30, -18, -6, 6, 18, 30]) white.push(thickSeg(polar(ring, 90 + ray + by), polar(48, 90 + ray + by), hair), disc(polar(48, 90 + ray + by), 1.1));
+  }
   c.guideCircle(C0, reach);
   c.guideSpokes(5, 0, reach);
-  for (let i = 0; i < 5; i += 1) {
-    const axis = 90 + 72 * i;
-    const lobes = [polar(79, axis - 14), polar(79, axis + 14)];
-    const far = Math.sqrt(79 * 79 - 20 * 20);
-    const lean = 14 + Math.asin(20 / 79) / DEG;
-    for (const lobe of lobes) c.guideCircle(onPage(lobe, placing), 20 * placing.k);
-    const white: Region[] = [];
-    for (const [off, to] of [[0, 56], [-13, 46], [13, 46]]) white.push(thickSeg(polar(20, axis + off), polar(to, axis + off), 1.6), disc(polar(to + 2, axis + off), 2.8));
-    c.fill(part, toPath(carve([disc(lobes[0], 20), disc(lobes[1], 20), polygon([[0, 0], polar(far, axis - lean), lobes[0], lobes[1], polar(far, axis + lean)])], white), placing));
-  }
-  c.fill(part, toPath([disc([0, 0], 7)], placing));
+  const flower = carveWhere(outlines.flat(), inFlower);
+  c.fill(part, toPath(carve(flower, white), placing));
+  c.fill(part, toPath([disc([0, 0], ring - hair / 2)], placing));
 };

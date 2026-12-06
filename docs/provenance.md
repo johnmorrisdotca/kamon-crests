@@ -2081,11 +2081,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Mountain cherry · 山桜 (`yamazakura`)
 
-Five petals, each notched at its tip, round a small disc; on each petal three thin white stamens run out from near the centre and end in a dot.
+Five petals round a small disc ringed with a white line. Each petal is a large circle centred on its axis with a small circle either side of its tip, notched by two lines from a point on the axis to where the small circles cross the large one. Neighbouring petals meet where their large circles cross, and a short white line runs in from there. Thirty thin white rays, six to a petal, run out from the ring and end in a small dot.
 
-先に切れ込みのある花弁を五枚、小さな円のまわりに並べます。各花弁に、中心の近くから伸びて先が点で終わる細い白いしべを三本入れます。
+白い線で囲んだ小さな円のまわりに、花びらを五枚並べます。花びらは、花びらの中心線の上に中心を置いた大きな円でつくり、先の両側には小さな円を一つずつ置きます。先には、中心線の上の一点から、小さな円が大きな円と交わるところへ二本の線を引いて、切れ込みを入れます。となり合う花びらは、大きな円が交わるところで出会い、そこから内側へ短い白い線を入れます。白い輪から外へ、細い白い線を三十本（花びら一枚に六本）伸ばし、それぞれの先を小さな点で終えます。
 
-24 guides, 6 shapes, 36 steps.
+Measured: The 山さくら of the 1892 crest book, in a reach of 100 (the petals' farthest point). Its outline was read from the cell, the five petals laid over each other and mirrored into one (rule 16), and the construction fitted to that one petal: the two overlap on 98.8 percent of their area. The petal's side is a circle of 37.3 about a point on its axis 62 out (least squares, rms 0.3), its tip two circles of 9.7 whose centres are 90.3 out and 9.5 degrees either side of the axis, and its notch two lines from a point on the axis 89.7 out (the fit used lines touching the tip circles; they are drawn to where the tip circles cross the side circle, which turns them by under 1 degree and leaves no stub of the side circle); the petals then meet 58 out, and the book's line between them runs in to 51 to 54 (read on two of the five), drawn to 52. The book has thirty rays (counted on circles 25 to 40 out); they end 48 out in a dot about 1.35 times the line's width, drawn as a dot of 1.1 at the end of a white line of the package's hair. The book spaces them unevenly, 7 to 16 degrees apart; they are drawn 12 degrees apart, six to a petal and mirrored about its axis. The ring in the middle is 10.9 to the middle of its line; in the book it sits 2.7 off the flower's centre, here on it. The book's five petals differ in area by up to 12 percent, the two lower ones 4 to 7 percent above the mean and the upper three 3 to 4 percent below it; each is drawn as the mean. The book's flower is turned 2 degrees; here a petal stands upright. Inside 52 the petals are one black area, so the flower is drawn as one piece (its petal's circles struck at each of the five turns), not as five pieces turned. The drawing before had three stamens ending in dots on each petal, like the book's 細川さくら, not this cell; nothing of it is kept. No number is taken from a Wikimedia Commons picture.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, right page, third row, third column from the right: 山さくら (右頁、三段目、右から三列目「山さくら」); public domain (保護期間満了); read 2026-12-06.
+
+109 guides, 2 shapes, 122 steps.
 
 ## Kara cherry blossom in middle shadow · 中陰唐桜 (`chu-kage-kara-zakura`)
 
@@ -2249,9 +2253,11 @@ The mountain cherry inside a ring about a tenth of the diameter thick.
 
 直径の約10分の1の太さの輪の中に山桜を収めます。
 
-Variant: No cell of its own in the 1892 crest book: frame 37 has no cherry in a ring. Its cherry is the package's 山桜 yamazakura, whose cell is frame 37, right page, third row, third column (山さくら), set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。37コマに輪に入った桜はありません。桜はこのパッケージの「山桜」（37コマ、右頁、三段目、右から三列目「山さくら」）と同じ形で、このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。)
+Measured: The flower is the 山桜 above, measured from its cell in frame 37 (right page, third row, third column from the right: 山さくら), inside the package's medium ring.
 
-25 guides, 7 shapes, 40 steps.
+Variant: No cell of its own in the 1892 crest book: frame 37 has no cherry in a ring. Its cherry is the package's 山桜 yamazakura, measured from its cell, frame 37, right page, third row, third column (山さくら), set in the package's medium ring (rule 6). (1892年の紋帳に、この紋そのものの図はありません。37コマに輪に入った桜はありません。桜はこのパッケージの「山桜」で、紋帳の「山さくら」（37コマ、右頁、三段目、右から三列目）から測った形です。このパッケージの中輪（ルール6）に入れています。)
+
+110 guides, 3 shapes, 126 steps.
 
 ## Scattered cherry blossoms · 散り桜 (`chiri-sakura`)
 

@@ -1053,7 +1053,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kohone-bishi` construction | 河骨の葉二枚を菱の左右へ向け、茎を伸ばして上下の花につなげます。 | Two spatterdock leaves face out along a lozenge. Stalks link them to the two blooms above and below. |
 | `kohone-bishi` source, place | 右頁、一段目、右から四列目「こうほねびし」 | right page, first row, fourth column from the right: こうほねびし |
 | `yamazakura` name | 山桜 (やまざくら) | Mountain cherry |
-| `yamazakura` construction | 先に切れ込みのある花弁を五枚、小さな円のまわりに並べます。各花弁に、中心の近くから伸びて先が点で終わる細い白いしべを三本入れます。 | Five petals, each notched at its tip, round a small disc; on each petal three thin white stamens run out from near the centre and end in a dot. |
+| `yamazakura` construction | 白い線で囲んだ小さな円のまわりに、花びらを五枚並べます。花びらは、花びらの中心線の上に中心を置いた大きな円でつくり、先の両側には小さな円を一つずつ置きます。先には、中心線の上の一点から、小さな円が大きな円と交わるところへ二本の線を引いて、切れ込みを入れます。となり合う花びらは、大きな円が交わるところで出会い、そこから内側へ短い白い線を入れます。白い輪から外へ、細い白い線を三十本（花びら一枚に六本）伸ばし、それぞれの先を小さな点で終えます。 | Five petals round a small disc ringed with a white line. Each petal is a large circle centred on its axis with a small circle either side of its tip, notched by two lines from a point on the axis to where the small circles cross the large one. Neighbouring petals meet where their large circles cross, and a short white line runs in from there. Thirty thin white rays, six to a petal, run out from the ring and end in a small dot. |
+| `yamazakura` source, place | 右頁、三段目、右から三列目「山さくら」 | right page, third row, third column from the right: 山さくら |
 | `chu-kage-kara-zakura` name | 中陰唐桜 (ちゅうかげからざくら) | Kara cherry blossom in middle shadow |
 | `chu-kage-kara-zakura` construction | 丸いふくらみが連なる輪郭の内側に、先の丸い花びらを五枚置きます。先が丸く中を白く抜いた雄しべを、小さな丸い中心に向けて並べます。 | A scalloped outline surrounds five rounded petals. Hollow, round-tipped stamens lead back towards a small circular heart. |
 | `chu-kage-kara-zakura` source, place | 左頁、四段目、右から二列目「中かげ唐さくら」 | left page, fourth row, second column from the right: 中かげ唐さくら |
@@ -1095,7 +1096,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tabane-zakura` source, place | 左頁、四段目、右から一列目「たばねさくら」 | left page, fourth row, first column from the right: たばねさくら |
 | `maru-ni-yamazakura` name | 丸に山桜 (まるにやまざくら) | Mountain cherry in a circle |
 | `maru-ni-yamazakura` construction | 直径の約10分の1の太さの輪の中に山桜を収めます。 | The mountain cherry inside a ring about a tenth of the diameter thick. |
-| `maru-ni-yamazakura` variant source | 1892年の紋帳に、この紋そのものの図はありません。37コマに輪に入った桜はありません。桜はこのパッケージの「山桜」（37コマ、右頁、三段目、右から三列目「山さくら」）と同じ形で、このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: frame 37 has no cherry in a ring. Its cherry is the package's 山桜 yamazakura, whose cell is frame 37, right page, third row, third column (山さくら), set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book. |
+| `maru-ni-yamazakura` variant source | 1892年の紋帳に、この紋そのものの図はありません。37コマに輪に入った桜はありません。桜はこのパッケージの「山桜」で、紋帳の「山さくら」（37コマ、右頁、三段目、右から三列目）から測った形です。このパッケージの中輪（ルール6）に入れています。 | No cell of its own in the 1892 crest book: frame 37 has no cherry in a ring. Its cherry is the package's 山桜 yamazakura, measured from its cell, frame 37, right page, third row, third column (山さくら), set in the package's medium ring (rule 6). |
 | `chiri-sakura` name | 散り桜 (ちりざくら) | Scattered cherry blossoms |
 | `chiri-sakura` construction | 離れた三つの桜を斜めに散らします。それぞれに先の割れた花びらを五枚と小さな中心を置き、花びらの間を細い白線で分けます。 | Three detached cherry blossoms descend diagonally. Each has five notched petals, a small centre and narrow white seams between the petals. |
 | `chiri-sakura` source, place | 左頁、二段目、右から一列目「ちり櫻」 | left page, second row, first column from the right: ちり櫻 |
