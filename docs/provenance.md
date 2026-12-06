@@ -5705,11 +5705,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## One bar over three stars · 一文字に三つ星 (`ichimonji-mitsuboshi`)
 
-The character 一 as the brush writes it, over three discs of one size set like the character 品, one above two. The stroke's top is a ruled line and its underside a wide arc; its left end is a circle as large as a disc, cut slantwise above, and its right end a smaller circle with a slanting line under it; the top rises to a point at each end, in a hollow arc.
+Set three equal discs on an equilateral triangle, one above two, about 6 of white between them. Over them put a bar with a shallow sagging top, a rising bottom edge and rounded ends, wider than the discs and clear of the top disc.
 
-筆で書いた「一」の字を上に置き、その下に同じ大きさの円を三つ、品の字に並べます（上に一つ、下に二つ）。一の字は、上が定規の直線、下が大きな弧です。左の端は下の円と同じ大きさの円で、上を斜めの直線で切ります。右の端は少し小さい円で、下に斜めの直線を引きます。上の線は、両端でとがって上がります。
+同じ大きさの円を三つ、正三角形の頂点に、上に一つ、下に二つ並べます。円と円のすき間は約6です。その上に、円の直径より長い棒を、上の円から離して置きます。棒は、上の辺が少し下に曲がり、下の辺が中ほどで上がり、両端は丸くします。
 
-12 guides, 4 shapes, 28 steps.
+Measured: The book has this crest as 長門三ッ星一の字 (Nagato mitsuboshi ichi no ji, the three stars and one of Nagato, the Mōri house's province), and the package draws that cell as 長門三つ星一の字 (nagato-mitsu-boshi-ichi-no-ji). This crest uses the same drawing and construction; its sizes are those in the note of nagato-mitsu-boshi-ichi-no-ji, measured from this same cell. Its earlier drawing, measured from present-day pictures, is no longer used.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, left page, fourth row, third column counted from the right: 長門三ッ星一の字 (the same cell as nagato-mitsu-boshi-ichi-no-ji; measured, and drawn with compass and ruler) (左頁、四段目、右から三列目「長門三ッ星一の字」（長門三つ星一の字と同じ図。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-07.
+
+7 guides, 4 shapes, 21 steps.
 
 ## Three slim stars with swords in a thread ring · 糸輪に細三つ星 (`itowa-ni-hoso-mitsu-boshi`)
 
