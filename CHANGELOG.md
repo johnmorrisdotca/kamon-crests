@@ -18,6 +18,8 @@ All notable changes to this project are written here. The format follows
 
 - **丸に平四つ目 (`maru-ni-hira-yotsume`), a variant.** 平四つ目 (frame 19, 平四ッ目) in the package's medium ring, the squares' corners at the ring's white. The book rings the four eyes stood on their corners, not flat.
 
+- **陰五三桐 (`kage-gosan-no-kiri`), a variant.** 五三桐 drawn all in outline: every leaf, each bud (outlined as one shape, the discs it is made of joined) and the joint a thread-weight line inside its own edge, the midribs and veins lines of the same width. The book has no paulownia in outline (its nearest is 中かげ桐, frame 38).
+
 ### Fixed
 
 - **`<kamon-crest>` reads a switch written "false" as off.** React 18 writes `animate={false}`, `loop={false}` and `controls={false}` as the text "false", and the element used to see only that the attribute was there, so the animation, the loop or the controls came on. Now "false", "0", "off" and "no" are off everywhere in the element, as the `animate`, `loop` and `controls` properties already read them.
