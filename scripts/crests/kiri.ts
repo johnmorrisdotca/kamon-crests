@@ -3,7 +3,7 @@
 // were measured from a public-domain Meiji crest book (see each crest's source and docs/provenance.md).
 import { R } from "../construct/geo.ts";
 import { RING_GAP } from "../construct/builder.ts";
-import { GOSAN, GOSHICHI, kiriBuild } from "./drawn/kiri.ts";
+import { GOSAN, GOSHICHI, J, kiriBuild } from "./drawn/kiri.ts";
 import { taikoKiriBuild } from "./drawn/taiko-kiri.ts";
 import { defineCrest, fam } from "./util.ts";
 import type { BookSource } from "./types.ts";
@@ -114,5 +114,36 @@ export const maruNiGoshichiNoKiri = defineCrest({
     const inner = c.ring("ring-medium");
     c.zoom((inner - RING_GAP) / R);
     kiriBuild(c, GOSHICHI);
+  },
+});
+
+/** Where each of three stands, from the top clockwise, `d` from the centre: the turn about the centre, in degrees. */
+const THIRDS = [0, 120, 240];
+const around = (turn: number, d: number): [number, number] => [d * Math.sin((turn * Math.PI) / 180), d * Math.cos((turn * Math.PI) / 180)];
+
+/** 頭合わせ三つ桐: each paulownia's size, and how far its joint stands from the crest's centre. */
+const KASHIRA = { size: 0.47, joint: 56 };
+
+export const kashiraAwaseMitsuKiri = defineCrest({
+  id: "kashira-awase-mitsu-kiri",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, have three serrated paulownias with their heads together (三ッ鬼桐, frame 38, left page, third row, third column) but not the plain five-three paulownia set out so. Each of the three is the package's 五三桐 gosan-no-kiri, measured from frame 38 (丸に五三きり, left page, third row, the leftmost cell, and 五七きり, right page, first row, the leftmost cell), unchanged but for its size. The arrangement is that 三ッ鬼桐 cell's: three a third of a turn apart, the flower spikes toward the centre, each joint about 0.58 of the radius from the centre (here 56 of 96) and the leaves reaching the edge (here 0.99 of the radius).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の桐が並ぶ38コマと39コマには、三つの鬼桐の頭を合わせた図（「三ッ鬼桐」、38コマ、左頁、三段目、右から三列目）はありますが、ふつうの五三桐をそのように並べた図はありません。三つの桐はどれも、紋帳の38コマ（左頁、三段目、いちばん左の「丸に五三きり」と、右頁、一段目、いちばん左の「五七きり」）から測った、このパッケージの「五三桐」で、大きさだけを変えています。並べ方は、その「三ッ鬼桐」の図のとおりです。三つを三分の一回りずつ回し、花穂を中心に向け、節を中心から半径の約0.58倍（ここでは96のうち56）の位置に置き、葉を縁まで届かせます（ここでは半径の0.99倍）。",
+  },
+  name: { en: "Three paulownias, heads together", ja: "頭合わせ三つ桐" },
+  reading: "かしらあわせみつきり",
+  romaji: "kashira awase mitsu kiri",
+  frame: "none",
+  motifs: [{ motif: "paulownia", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["three paulownias heads together", "atama awase mitsu kiri", "あたまあわせみつきり", "かしらあわせみつぎり", "頭合せ三つ桐"],
+  construction: {
+    en: "Three five-three paulownias a third of a turn apart, their flower spikes toward the centre and their leaves out to the edge, each joint on a circle about the centre a little over half the radius. The top one is drawn first, upside down, then the others in their places, clockwise.",
+    ja: "三つの五三桐を、三分の一回りずつ回して並べます。花穂を中心に向け、葉を縁まで広げ、どの節も、中心のまわりの、半径の半分より少し大きい円の上に置きます。先に、上の桐を逆さにして作図し、ほかの二つは、時計回りにその場で作図します。",
+  },
+  source: gosanSource,
+  build(c) {
+    const k = (R / 100) * KASHIRA.size;
+    for (const turn of THIRDS) kiriBuild(c, GOSAN, { size: KASHIRA.size, at: around(turn, KASHIRA.joint + J[1] * k), turn: turn + 180 });
   },
 });

@@ -7,7 +7,8 @@
 // numbers. A leaf is written hanging from its own base, tip down; a spike about its own upright axis. The left half is
 // constructed and the right half is its mirror image.
 import type { Builder } from "../../construct/builder.ts";
-import { C0, R } from "../../construct/geo.ts";
+import { C0, R, circle } from "../../construct/geo.ts";
+import type { Path } from "../../construct/geo.ts";
 import { arcA, carveWhere, onPage, seg, toPath, vdist, vlen } from "../../construct/compass.ts";
 import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
 
@@ -35,7 +36,7 @@ const into = (f: Frame, p: V): V => {
 const placed = (f: Frame, circ: Circle): Circle => ({ c: out(f, circ.c), r: circ.r });
 
 /** The joint the leaves hang from and the middle spike stands on: a grid point on the axis. */
-const J: V = [0, 5];
+export const J: V = [0, 5];
 /** The joint's own disc, and the white round it. */
 const KNOT = at(J[0], J[1], 6);
 const KNOT_GAP = at(J[0], J[1], 8);
@@ -186,11 +187,18 @@ export const GOSHICHI: KiriCounts = {
   side: { x: SIDE_AT, foot: 0, top: [at(0, 57, 6), at(-5, 51, 5)], florets: [floret(10, 16), floret(27, 16)] },
 };
 
-/** Draws the paulownia. The builder's zoom sets it inside a ring. */
-export const kiriBuild = (c: Builder, counts: KiriCounts): void => {
-  const k = R / 100;
-  const here: Placing = { k };
-  const there: Placing = { k, mirror: true };
+/** Where a paulownia stands on the page: its size against the layout (1 fills it), its joint's offset from the crest's centre, and its turn clockwise in degrees. */
+export interface KiriPlace {
+  size?: number;
+  at?: V;
+  turn?: number;
+}
+
+/** The paulownia's pieces, each a path on the page in the order they are inked: the middle spike and the joint, then each half's side spike, side leaf and half of the middle leaf. */
+const kiriPieces = (counts: KiriCounts, place: KiriPlace = {}): { here: Placing; steps: Path[][] } => {
+  const k = (R / 100) * (place.size ?? 1);
+  const here: Placing = { k, ...(place.at === undefined ? {} : { at: place.at }), ...(place.turn === undefined ? {} : { turn: place.turn }) };
+  const there: Placing = { ...here, mirror: true };
   const { middle, side } = counts;
   const underLeaf = (p: V): boolean => leafOutline(SMALL, into(LEFT, p), OVER);
   const sideLeafEdge = outlineCircles(SMALL).map((circ) => whole(placed(LEFT, grown(circ, OVER))));
@@ -201,20 +209,38 @@ export const kiriBuild = (c: Builder, counts: KiriCounts): void => {
   );
   const sideSpike = carveWhere([...spikeOutlines(side), ...sideLeafEdge], (p) => !underLeaf(p) && spikeInk(side, p));
 
-  c.guideCircle(C0, R);
-  c.guideLine(onPage([0, 100], here), onPage([0, -100], here));
-  c.guideCircle(onPage(J, here), KNOT.r * k);
+  return {
+    here,
+    steps: [
+      [toPath(middleSpike, here), toPath([[whole(KNOT)]], here)],
+      ...[here, there].flatMap((one) => [[toPath(sideSpike, one)], [toPath(sideLeaf, one)], [toPath(middleLeaf, one)]]),
+    ],
+  };
+};
 
+/** The paulownia's layout: the layout circle, the paulownia's own where it stands off the centre, the line through its axis and the joint's circle. */
+const kiriLayout = (c: Builder, here: Placing): void => {
+  c.guideCircle(C0, R);
+  if (here.at !== undefined) c.guideCircle(onPage([0, 0], here), 100 * here.k);
+  c.guideLine(onPage([0, 100], here), onPage([0, -100], here));
+  c.guideCircle(onPage(J, here), KNOT.r * here.k);
+};
+
+/** Draws the paulownia. The builder's zoom sets it inside a ring; `place` sets a smaller one elsewhere on the page, turned. */
+export const kiriBuild = (c: Builder, counts: KiriCounts, place: KiriPlace = {}): void => {
+  const { here, steps } = kiriPieces(counts, place);
+  kiriLayout(c, here);
   // The middle spike and the joint, on the axis; then the left side, from the top down; then the right side, struck in place as its mirror.
-  c.group(() => {
-    c.fill("paulownia", toPath(middleSpike, here));
-    c.fill("paulownia", toPath([[whole(KNOT)]], here));
-  });
-  for (const place of [here, there]) {
-    c.group(() => c.fill("paulownia", toPath(sideSpike, place)));
-    c.group(() => c.fill("paulownia", toPath(sideLeaf, place)));
-    c.group(() => c.fill("paulownia", toPath(middleLeaf, place)));
-  }
+  for (const step of steps) c.group(() => step.forEach((path) => c.fill("paulownia", path)));
+};
+
+/** The paulownia cut white out of a black disc of radius `disc`, its veins and the white between its pieces left black. */
+export const kiriJinukiBuild = (c: Builder, counts: KiriCounts, disc: number, place: KiriPlace = {}): void => {
+  const { here, steps } = kiriPieces(counts, place);
+  kiriLayout(c, here);
+  c.guideCircle(C0, disc);
+  c.fill("black-disc", circle(C0, R).join(circle(C0, disc)), "evenodd");
+  c.fill("paulownia", circle(C0, disc).join(...steps.flat()), "evenodd");
 };
 
 /** One whole leaf in its own frame, with its published rim, midrib and veins. */
