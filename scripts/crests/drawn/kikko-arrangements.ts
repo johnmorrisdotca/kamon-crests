@@ -72,7 +72,7 @@ export function sorikataKikkoKuzushiBuild(c: Builder): void {
 // はこきつかう (箱亀甲), frame 41: a box seen corner-on, its three faces a hexagonal band parted by three white edges, a loop on
 // each face at the window's corner, and a four-petal flower in the window. Local units, y up, angles clockwise from the top.
 export const HAKO_KIKKO = {
-  outer: 96, inner: 60, edge: 5, loop: [66, 2.5, 4.5], stem: 2,
+  outer: 96, inner: 60, edge: 5, loop: [66.5, 5.2, 2.4, 62, 56],
   hub: [9, 11], stamen: [21, 2.5], divider: 2, lobe: [29.2, 22, 18.5],
 } as const;
 
@@ -104,20 +104,35 @@ export function hakoKikkoBuild(c: Builder): void {
   // The top face, between the edges to the upper right and upper left corners, with its loop at the window's top corner.
   const [right, left] = [dir(60), dir(300)];
   const up = dir(0);
-  const [loopAt, loopIn, loopOut] = s.loop;
+  // The loop is a teardrop: its round head about a point on the face's middle line, its sides ruled from the head's circle to a
+  // point. The white is the outer teardrop, its point past the window's corner so its tail runs into the window, less the black core, a smaller teardrop.
+  const [loopAt, headOut, headIn, coreTip, tailTip] = s.loop;
   const loopCentre = vmul(up, loopAt);
+  const tangents = (tip: number, r: number): [V, V][] => {
+    const d = loopAt - tip;
+    const a = Math.asin(r / d);
+    const q: V = vmul(up, tip);
+    return [1, -1].map((k): [V, V] => [q, vadd(q, vmul(dir(k * a / DEG), d * Math.cos(a)))]);
+  };
+  const inTear = (p: V, tip: number, r: number): boolean => {
+    if (vdist(p, loopCentre) < r) return true;
+    const d = loopAt - tip;
+    const a = Math.asin(r / d);
+    const v = vsub(p, vmul(up, tip));
+    const along2 = dot(up, v);
+    return along2 > 0 && Math.abs(cross(up, v)) < along2 * Math.tan(a) && along2 < d * Math.cos(a) ** 2;
+  };
+  const sides = [...tangents(tailTip, headOut), ...tangents(coreTip, headIn)].map(([a, b]) => along(vunit(vsub(b, a)), 0, a));
   const face = carveWhere(
     [
       ...hexSides(s.outer), ...hexSides(s.inner),
       along(right, s.edge / 2), along(right, -s.edge / 2), along(left, s.edge / 2), along(left, -s.edge / 2),
-      along(up, s.stem / 2), along(up, -s.stem / 2), ...disc(loopCentre, loopIn), ...disc(loopCentre, loopOut),
+      ...sides, ...disc(loopCentre, headIn), ...disc(loopCentre, headOut),
     ],
     (p) => {
       if (!inHex(s.outer, p) || inHex(s.inner, p)) return false;
       if (cross(right, p) < s.edge / 2 || cross(left, p) > -s.edge / 2) return false;
-      const d = vdist(p, loopCentre);
-      if (d > loopIn && d < loopOut) return false;
-      return !(Math.abs(cross(up, p)) < s.stem / 2 && dot(up, p) < loopAt && d > loopIn);
+      return !inTear(p, tailTip, headOut) || inTear(p, coreTip, headIn);
     },
   );
 
