@@ -1479,11 +1479,11 @@ Sixteen rounded petals open from a round centre. The horizontal petals reach fur
 
 丸い中心から先の丸い花びらを十六枚伸ばします。左右は長く、上下は短くして、横に広い菱形にします。
 
-Measured: The sixteen tips mark a lozenge with a width close to four thirds of its height. Symmetry is restored across both axes while retaining the shorter upper and lower petals.
+Measured: The sixteen tips mark a lozenge about five fourths as wide as it is high (1.24 in the print). Folded over both axes and taken from the top petal round to the side one, the print's tips reach 80.3, 75.6, 76.3, 86.3 and 100 (the side petal set at 100); ours reach 80, 76, 76, 86 and 100 in every quarter, the print's four quarters made exactly equal, so the width is exactly five fourths of the height.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 39, left page, first row, fourth column from the right: 菊びし (左頁、一段目、右から四列目「菊びし」); public domain (保護期間満了); read 2026-11-26.
 
-43 guides, 17 shapes, 57 steps.
+43 guides, 17 shapes, 56 steps.
 
 ## Chrysanthemum wheel · 菊車 (`kiku-guruma`)
 
@@ -1681,7 +1681,7 @@ The chrysanthemum lozenge inside a ring about a tenth of the diameter thick: its
 
 Variant: No cell of its own in the 1892 crest book: frames 39 and 40 have no chrysanthemum lozenge in a ring (39 R r2 c3 丸ニ二ッワリきく is two halved chrysanthemums in a ring, another crest). Its chrysanthemum lozenge is the package's 菊菱 kiku-bishi, measured from frame 39, left page, first row, fourth column (菊びし), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). (1892年の紋帳に、この紋そのものの図はありません。39コマと40コマに、菊菱を輪に入れた図はありません（39コマ、右頁、二段目、右から三列目の「丸ニ二ッワリきく」は、二つに割った菊を輪に入れた別の紋です）。菊菱は、紋帳の「菊びし」（39コマ、左頁、一段目、右から四列目）から測った、このパッケージの「菊菱」です。大きさだけを変え、このパッケージの中輪（ルール6）の中に、輪の内側の白を残して入れています。)
 
-45 guides, 18 shapes, 63 steps.
+45 guides, 18 shapes, 62 steps.
 
 ## Two half chrysanthemums in a circle · 丸に二つ割り菊 (`maru-ni-futatsu-wari-kiku`)
 

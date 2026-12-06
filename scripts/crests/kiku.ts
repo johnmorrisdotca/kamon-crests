@@ -67,7 +67,7 @@ export const kikuBishi = defineCrest({
     en: "Sixteen rounded petals open from a round centre. The horizontal petals reach furthest, and the upper and lower tips stop sooner to make a broad lozenge.",
     ja: "丸い中心から先の丸い花びらを十六枚伸ばします。左右は長く、上下は短くして、横に広い菱形にします。",
   },
-  measured: "The sixteen tips mark a lozenge with a width close to four thirds of its height. Symmetry is restored across both axes while retaining the shorter upper and lower petals.",
+  measured: "The sixteen tips mark a lozenge about five fourths as wide as it is high (1.24 in the print). Folded over both axes and taken from the top petal round to the side one, the print's tips reach 80.3, 75.6, 76.3, 86.3 and 100 (the side petal set at 100); ours reach 80, 76, 76, 86 and 100 in every quarter, the print's four quarters made exactly equal, so the width is exactly five fourths of the height.",
   source: { ...SHINSEN_MONCHO, frame: 39, place: { en: "left page, first row, fourth column from the right: 菊びし", ja: "左頁、一段目、右から四列目「菊びし」" }, read: "2026-11-26", measured: true },
   build(c) {
     kikuBishiBuild(c, 96);
