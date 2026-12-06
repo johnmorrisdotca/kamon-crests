@@ -529,7 +529,7 @@
   "maru-ni-sumitate-yotsume-ishi": [{"revision":1,"version":"0.32.0","hash":"6feeb10bc83196e5"}],
   "maru-ni-tachi-aoi": [{"revision":1,"version":"0.24.0","hash":"10fddbbfc7736d9d"}],
   "maru-ni-tachi-mokko": [{"revision":1,"version":"0.22.0","hash":"dcd5c54be3bc04d7"}],
-  "maru-ni-tachibana": [{"revision":1,"version":"0.1.0","hash":"bfb99973b6274b7b"}],
+  "maru-ni-tachibana": [{"revision":1,"version":"0.1.0","hash":"bfb99973b6274b7b"},{"revision":2,"version":"next","hash":"1f1c04ddce4dc6da"}],
   "maru-ni-takara-musubi": [{"revision":1,"version":"0.35.0","hash":"441c1356c53a45d7"}],
   "maru-ni-tate-futatsu-hikiryo": [{"revision":1,"version":"0.5.0","hash":"236c3e42cb9f5ff1"}],
   "maru-ni-tate-mitsu-hikiryo": [{"revision":1,"version":"0.37.0","hash":"2cd4e8095ade045d"}],

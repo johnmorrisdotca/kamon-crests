@@ -56,6 +56,8 @@ All notable changes to this project are written here. The format follows
 
 - **橘 (`tachibana`).** Redrawn from frame 20 of the 1892 crest book as a compass-and-ruler construction, so it now draws itself step by step: the fruit is a circle with two shoulder circles inside it, and every leaf edge and segment line is an arc. It stands a little larger and exactly symmetric, the fruit is rounder, and the space between the stem, each twig and each lower leaf is now open where it was filled. It is no longer marked `redrawing`.
 
+- **丸に橘 (`maru-ni-tachibana`).** Redrawn from its own cell in frame 20 of the 1892 crest book as a compass-and-ruler construction, so it now draws itself step by step. It was the plain 橘 set in a ring; it is now the drawing the book gives under 丸にたちばな: a fruit with two shoulders and three segments, a calyx between the shoulders, a folded leaf to each side, a stem in the shape of a cross, and a ring 6 wide, as the cell has it, where it was 16.8. It is no longer marked `redrawing`.
+
 ### Fixed
 
 - **The upright widths ruler stays inside the picture.** For a crest with four or more compass widths wider than the ruler holds to scale, the top of the bar and its highest numbers ran off the top of the picture. The ticks past the break now stand closer together, the last one at 188 or under, so the bar and the widest width's number are always shown. A crest with exactly three such widths was not cut off, and its last two ticks move a little (the last from 190 to 188); a crest with two or fewer is unchanged. No crest's drawing changes.

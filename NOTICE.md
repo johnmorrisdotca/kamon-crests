@@ -873,6 +873,7 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 四つ環ふくら雀 (`yotsu-kan-fukura-suzume`) was measured from frame 27 of the 1892 crest book (left page, second row, third column from the right, 四ッくワんふくらすゞめ).
 丸に二つ割り菊 (`maru-ni-futatsu-wari-kiku`) was measured from frame 39 of the 1892 crest book (right page, second row, third column from the right, 丸ニ二ッワリきく).
 禿八重菊 (`kaburo-yae-giku`) was measured from frame 39 of the 1892 crest book (left page, third row, second column from the right, かふろ八重きく).
+丸に橘 (`maru-ni-tachibana`) was measured from frame 20 of the 1892 crest book (left page, third row, second column from the right, 丸にたちばな).
 石持ち橘 (`kokumochi-tachibana`) was measured from frame 20 of the 1892 crest book (right page, second row, fourth column from the right, 石持橘).
 橘 (`tachibana`) was measured from frame 20 of the 1892 crest book (left page, third row, third column from the right, たちばな).
 花桐 (`hana-kiri`) was measured from frame 39 of the 1892 crest book (right page, second row, first column from the right, 花きり).

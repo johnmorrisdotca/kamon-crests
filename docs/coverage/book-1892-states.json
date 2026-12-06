@@ -2481,13 +2481,15 @@
       ]
     },
     "20-L-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-tachibana"
+      ]
     },
     "20-L-3-3": {
       "status": "drawn",
       "crestIds": [
-        "tachibana",
-        "maru-ni-tachibana"
+        "tachibana"
       ]
     },
     "20-L-3-4": {
@@ -6472,8 +6474,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 853,
-      "missing": 360,
+      "drawn": 854,
+      "missing": 359,
       "held": 83
     },
     "frames": {
@@ -6569,8 +6571,8 @@
       },
       "20": {
         "cells": 32,
-        "drawn": 19,
-        "missing": 13,
+        "drawn": 20,
+        "missing": 12,
         "held": 0
       },
       "21": {
@@ -6907,8 +6909,8 @@
       },
       "20L": {
         "cells": 16,
-        "drawn": 3,
-        "missing": 13,
+        "drawn": 4,
+        "missing": 12,
         "held": 0
       },
       "21R": {
