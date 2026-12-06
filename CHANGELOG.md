@@ -22,10 +22,6 @@ All notable changes to this project are written here. The format follows
 
 - **立ち葵 (`tachi-aoi`).** Redrawn from frame 36 of the 1892 crest book (left page, third row, third column from the right), with its own leaf and every proportion read from that cell in place of a present-day picture and the shared hollyhock leaf: the side leaves tilt upwards, the upright stem is 16 wide and the branches sweep into a broad trunk. Its veins are the book's pointed blades, a white line round each, the same blade as the rest of the hollyhock family, and its leaf is built by the shared book leaf with its own numbers. 丸に立ち葵 (`maru-ni-tachi-aoi`) is not changed.
 
-### Fixed
-
-- **The upright widths ruler stays inside the picture.** For a crest with four or more compass widths wider than the ruler holds to scale, the top of the bar and its highest numbers ran off the top of the picture. The ticks past the break now stand closer together, the last one at 188 or under, so the bar and the widest width's number are always shown. A crest with three or fewer such widths is unchanged, and no crest's drawing changes.
-
 ## [1.2.0] - 2026-12-06
 
 ### Added
