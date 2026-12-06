@@ -12,7 +12,7 @@ import type { BookLeaf } from "./aoi-book-leaf.ts";
  * The leaf: its tip 33.5 above the point between its curls, a bud that stops short of the tip, five veins a side, evenly spread. The
  * book's lobes, about 19 in radius, touch their neighbours'; they are struck 18, so that a white line parts one leaf from the next.
  */
-const LEAF: BookLeaf = { tip: 33.5, lobe: { c: [17.5, 4.5], r: 18 }, curl: { c: [8.5, -1], r: 5 }, bud: { low: 4, high: 29, half: 4.5 }, veins: [22, 45, 68, 92, 120] };
+const LEAF: BookLeaf = { tip: 33.5, lobe: { c: [17.5, 4.5], r: 18 }, curl: { c: [8.5, -1], r: 5 }, bud: { low: 4, high: 29, half: 4.5 }, veins: [22, 45, 68, 92, 120], blade: { share: 0.22, from: 6 } };
 /** The point between a leaf's curls stands this far from the middle. */
 const OUT = 63.5;
 const K = R / (OUT + LEAF.tip);

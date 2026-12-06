@@ -14,7 +14,7 @@ const aoiPosition = (turn: number, reach: number): V => [reach * Math.sin(turn *
  * けん三ッあふひ (frame 36, left page, first row, second column from the right), in hundredths of the leaf tips' reach: the leaf's tip
  * 57 above the point between its curls, a lobe of radius 27, six veins a side, and that point 43 from the middle.
  */
-const LEAF: BookLeaf = { tip: 57, lobe: { c: [22, 10], r: 27 }, curl: { c: [9.5, 0], r: 6 }, bud: { low: 5, high: 51, half: 5 }, veins: [15, 35, 55, 75, 95, 120] };
+const LEAF: BookLeaf = { tip: 57, lobe: { c: [22, 10], r: 27 }, curl: { c: [9.5, 0], r: 6 }, bud: { low: 5, high: 51, half: 5 }, veins: [15, 35, 55, 75, 95, 120], blade: { share: 0.22, from: 6 } };
 const OUT = 43;
 const K = R / (OUT + LEAF.tip);
 /** A stalk runs this far past the foot of the notch, into the leaf's ink. */

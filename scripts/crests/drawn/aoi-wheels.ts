@@ -29,7 +29,7 @@ function aoiLeafAt(c: Builder, placing: Placing): void {
  * leaf's tip points at the middle, 38 from it, and stands 47 from the point between its curls, which is 85 out. Each lobe is a
  * circle of radius 16 about a point 15 to the side, with five veins a side.
  */
-const WHEEL_LEAF: BookLeaf = { tip: 47, lobe: { c: [15, 1], r: 16 }, curl: { c: [7.5, 0], r: 4 }, bud: { low: 9, high: 40, half: 4.5 }, veins: [20, 45, 70, 95, 125] };
+const WHEEL_LEAF: BookLeaf = { tip: 47, lobe: { c: [15, 1], r: 16 }, curl: { c: [7.5, 0], r: 4 }, bud: { low: 9, high: 40, half: 4.5 }, veins: [20, 45, 70, 95, 125], blade: { share: 0.22, from: 6 } };
 const WHEEL_OUT = 85;
 const WHEEL_HUB = 13;
 /** A stem's band is 7 wide. It rounds its leaf's lobe 22 from a point 22 to the side and 79 out, as far as `WHEEL_END` round. */
