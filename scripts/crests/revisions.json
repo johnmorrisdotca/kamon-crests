@@ -677,6 +677,7 @@
   "musubi-hyotan": [{"revision":1,"version":"0.36.0","hash":"a3774da40beb81f1"}],
   "musubi-igeta": [{"revision":1,"version":"0.37.0","hash":"9db93bf5edf3a47a"}],
   "musubi-kaku": [{"revision":1,"version":"0.29.0","hash":"1a01175d784ef31a"}],
+  "musubi-karigane": [{"revision":1,"version":"next","hash":"d6639e8e05945a2f"}],
   "musubi-kikyo": [{"revision":1,"version":"0.29.0","hash":"6704c11757872d13"}],
   "musubi-kuyo": [{"revision":1,"version":"0.36.0","hash":"bfe99e63edb4387f"}],
   "musubi-sasa": [{"revision":1,"version":"0.34.0","hash":"4bde30fa48855ef0"}],
