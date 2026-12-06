@@ -939,6 +939,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 33 guides, 5 shapes, 58 steps.
 
+## Trailing oak leaves in a circle · 丸に蔓柏 (`maru-ni-tsuru-gashiwa`)
+
+The trailing oak leaves scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+蔓柏を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, second row, second column from the right: 蔓かしは (右頁、二段目、右から二列目「蔓かしは」); public domain (保護期間満了); read 2026-11-26.
+
+Variant: No cell of its own in the 1892 crest book: frame 17, where the book prints its oak leaves, has three oak leaves in a ring (丸に三ッ柏, right page, second row, first column) but not the vine oak in a ring. The motif is the package's 蔓柏 tsuru-gashiwa, measured from its cell, frame 17, right page, second row, second column from the right (蔓かしは), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The outer edge of one curl of each pair, the farthest part from the centre, meets the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の柏が並ぶ17コマには、輪に入った三枚の柏（「丸に三ッ柏」、右頁、二段目、右から一列目）はありますが、輪に入った蔓柏はありません。図柄は、紋帳の17コマ、右頁、二段目、右から二列目の「蔓かしは」から測った、このパッケージの「蔓柏」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。蔓の巻きの外の縁（中心からいちばん遠いところ）が、輪の内側の白に接しています。)
+
+55 guides, 8 shapes, 78 steps.
+
 ## Crossed oak leaves · 違い柏 (`chigai-gashiwa`)
 
 Two oak leaves crossed. One broad leaf lies across from the lower left to the upper right, over a second leaf, its mirror image drawn a twentieth smaller, of which only the pointed end at the upper left and a wedge at the lower right show; a narrow white line runs round the front leaf where it passes over. A leaf's edge is a scalloped run of small arcs about 26 long, 3 high, that follow five sides meeting at its stalk, at a corner of its upper edge, at its tip and at a notch below; a white midrib is ruled up it and five white arc veins leave it each side. The back leaf is built first and cut a white line short of the front one, then the front leaf, then a short bar for each stalk.
@@ -10025,6 +10037,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 10 guides, 3 shapes, 24 steps.
 
+## Right two-comma tomoe in a circle · 丸に右二つ巴 (`maru-ni-migi-futatsu-tomoe`)
+
+The right two-comma tomoe laid out in the room inside a ring about a tenth of the diameter thick, a narrow white line between them.
+
+直径の約10分の1の太さの輪の内側に、細い白線を残して右二つ巴を割り付けます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, fourth row, first column from the right: 丸に二ッともゑ, reflected left to right (右頁、四段目、右から一列目「丸に二ッともゑ」を左右反転); public domain (保護期間満了); read 2026-12-07.
+
+Variant: No cell of its own in the 1892 crest book: frame 11 has the left two-comma tomoe in a ring (丸に二ッともゑ, right page, fourth row, first column) but not the right one. This is that cell reflected left to right, drawn as the package's 丸に左二つ巴 maru-ni-hidari-futatsu-tomoe is: the commas of 左り二ッともゑ (right page, third row, first column), every number as there, in the package's medium ring with the package's white inside it (rule 6). The book's ringed cell draws a thin double ring with the commas close against it; ours keeps rule 6's ring and white, as 丸に左二つ巴 does. (1892年の紋帳に、この紋そのものの図はありません。11コマには、輪に入った左二つ巴（「丸に二ッともゑ」、右頁、四段目、右から一列目）はありますが、右二つ巴を輪に入れたものはありません。この紋は、その図を左右反転したもので、このパッケージの「丸に左二つ巴」と同じように描いています。巴は「左り二ッともゑ」（右頁、三段目、右から一列目）のもので、寸法はすべてその図のとおりです。このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。紋帳の輪に入った図は、細い二重の輪に巴をぴったり寄せていますが、この紋は「丸に左二つ巴」と同じく、ルール6の輪と白を守っています。)
+
+10 guides, 3 shapes, 24 steps.
+
 ## Two interlaced tomoe rings · 輪違い巴 (`wachigai-tomoe`)
 
 Two round tomoe exchange which band is above at the two crossings. Each ring ends in a broad curling head.
@@ -10332,6 +10356,18 @@ A tortoise-shell hexagon, one corner up: a thick band, a narrow white line, a th
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, right page, second row, second column counted from the right: 亀甲, a hexagon of one thick and two thin lines round a four-petalled flower (measured, and drawn with compass and ruler) (右頁、二段目、右から二列目「亀甲」（太い線一本と細い線二本の六角形に、四枚の花びらの花が入った形。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-25.
 
 44 guides, 7 shapes, 70 steps.
+
+## Four-way flower lozenge in a circle · 丸に四方花菱 (`maru-ni-shiho-hanabishi`)
+
+The four-way flower lozenge scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+四方花菱を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, left page, first row, third column counted from the right: 四方花びし (measured, and drawn with compass and ruler) (左頁、一段目、右から三列目「四方花びし」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-25.
+
+Variant: No cell of its own in the 1892 crest book: frame 8, where the book prints its flower lozenges, rings the plain flower lozenge in a thread ring (糸に花びし, left page, second row, first column) but not the four-sided one. The motif is the package's 四方花菱 shiho-hanabishi, measured from its cell, frame 8, left page, first row, third column from the right (四方花びし), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). Its outermost petals, the farthest part from the centre, meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の花菱が並ぶ8コマには、糸輪に入った花菱（「糸に花びし」、左頁、二段目、右から一列目）はありますが、輪に入った四方花菱はありません。図柄は、紋帳の8コマ、左頁、一段目、右から三列目の「四方花びし」から測った、このパッケージの「四方花菱」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。いちばん外の花びら（中心からいちばん遠いところ）が、輪の内側の白に接しています。)
+
+14 guides, 6 shapes, 33 steps.
 
 ## Rough flower lozenge in a circle · 丸に鬼花菱 (`maru-ni-oni-hanabishi`)
 
@@ -11214,6 +11250,18 @@ Measured: Measured from the book's cell, in its pixels, the outer edge of each o
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, left page, third row, fourth column counted from the right: 平四ッ目 (measured, and drawn with compass and ruler) (左頁、三段目、右から四列目「平四ッ目」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 17 guides, 4 shapes, 28 steps.
+
+## Flat four eyes in a circle · 丸に平四つ目 (`maru-ni-hira-yotsume`)
+
+The flat four eyes scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+平四つ目を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, left page, third row, fourth column counted from the right: 平四ッ目 (measured, and drawn with compass and ruler) (左頁、三段目、右から四列目「平四ッ目」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+Variant: No cell of its own in the 1892 crest book: frame 19, where the book prints its four eyes, has the four eyes stood on their corners in a ring (丸ニ四ッ目, left page, fourth row, third column) but not the flat four eyes in a ring. The motif is the package's 平四つ目 hira-yotsume, measured from its cell, frame 19, left page, third row, fourth column from the right (平四ッ目), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The squares' outer corners, the farthest part from the centre, meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の四つ目が並ぶ19コマには、隅立て四つ目（角を立てた四つ目）を輪に入れたもの（「丸ニ四ッ目」、左頁、四段目、右から三列目）はありますが、輪に入った平四つ目はありません。図柄は、紋帳の19コマ、左頁、三段目、右から四列目の「平四ッ目」から測った、このパッケージの「平四つ目」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。四角の外の角（中心からいちばん遠いところ）が、輪の内側の白に接しています。)
+
+19 guides, 5 shapes, 34 steps.
 
 ## Three four-eye lozenges in a medium ring · 中輪に三つ四つ目菱 (`chuwa-ni-mitsu-yotsume-bishi`)
 

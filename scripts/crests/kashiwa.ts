@@ -1,4 +1,5 @@
-import { tsuruGashiwaBuild, imoKashiwaBuild, hosowaNiImoKashiwaBuild } from "./drawn/kashiwa.ts";
+import { RING_GAP } from "../construct/builder.ts";
+import { TSURU_GASHIWA_REACH, tsuruGashiwaBuild, imoKashiwaBuild, hosowaNiImoKashiwaBuild } from "./drawn/kashiwa.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
@@ -15,6 +16,28 @@ export const tsuruGashiwa = defineCrest({
   measured: "Each veined leaf and paired curl repeats through thirds of the circle.",
   source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "right page, second row, second column from the right: 蔓かしは", ja: "右頁、二段目、右から二列目「蔓かしは」" }, read: "2026-11-26", measured: true },
   build(c) {
+    tsuruGashiwaBuild(c);
+  },
+});
+
+export const maruNiTsuruGashiwa = defineCrest({
+  id: "maru-ni-tsuru-gashiwa",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 17, where the book prints its oak leaves, has three oak leaves in a ring (丸に三ッ柏, right page, second row, first column) but not the vine oak in a ring. The motif is the package's 蔓柏 tsuru-gashiwa, measured from its cell, frame 17, right page, second row, second column from the right (蔓かしは), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The outer edge of one curl of each pair, the farthest part from the centre, meets the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の柏が並ぶ17コマには、輪に入った三枚の柏（「丸に三ッ柏」、右頁、二段目、右から一列目）はありますが、輪に入った蔓柏はありません。図柄は、紋帳の17コマ、右頁、二段目、右から二列目の「蔓かしは」から測った、このパッケージの「蔓柏」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。蔓の巻きの外の縁（中心からいちばん遠いところ）が、輪の内側の白に接しています。",
+  },
+  name: { en: "Trailing oak leaves in a circle", ja: "丸に蔓柏" },
+  reading: "まるにつるがしわ",
+  romaji: "maru ni tsuru gashiwa",
+  frame: "ring-medium",
+  motifs: tsuruGashiwa.motifs,
+  families: [],
+  aliases: ["vine oak ring", "trailing oak ring", "丸に蔓かしは"],
+  construction: { en: "The trailing oak leaves scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "蔓柏を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: tsuruGashiwa.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / TSURU_GASHIWA_REACH);
     tsuruGashiwaBuild(c);
   },
 });
