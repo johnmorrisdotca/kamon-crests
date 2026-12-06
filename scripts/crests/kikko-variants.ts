@@ -121,6 +121,28 @@ export const maruNiKikkoNiHanabishi = defineCrest({
   },
 });
 
+export const mitsumoriKikko = defineCrest({
+  id: "mitsumori-kikko",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: its three shells, one above two, are printed only with a flower in each, 三ッきっこう (frame 41, right page, first row, second column), the package's 三つ盛り亀甲に花菱 mitsumori-kikko-ni-hanabishi. These are that crest's three shells, measured from that cell, at the same size and places, without the flowers.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。品の字に並んだ三つの亀甲は、それぞれに花の入った「三ッきっこう」（41コマ、右頁、一段目、右から二列目。このパッケージの「三つ盛り亀甲に花菱」）としてだけ載っています。その図から測った三つの亀甲を、同じ大きさ、同じ位置のまま、花を入れずに描いています。",
+  },
+  name: { en: "Three hexagons", ja: "三つ盛り亀甲" },
+  reading: "みつもりきっこう",
+  romaji: "mitsumori kikkō",
+  frame: "none",
+  motifs: [{ motif: "tortoise-shell", count: 3, arrangement: "triangle" }],
+  families: [],
+  aliases: ["three tortoise shells", "三つ亀甲"],
+  construction: {
+    en: "Three tortoise-shell hexagons, one corner up, one above two, each a narrow white line from the next, each a thick band, a narrow white line and a thin line, empty inside: the top one first, then the lower right and the lower left.",
+    ja: "角を上にした亀甲を三つ、品の字に並べます。隣どうしは細い白線一本分だけ離します。どの亀甲も、太い帯、細い白線、細い線の順に重ね、中には何も入れません。上、右下、左下の順に作図します。",
+  },
+  build(c) {
+    for (const at of MITSUMORI.at) kikkoShell(c, at, MITSUMORI.r, "tortoise-shell");
+  },
+});
+
 // Three trefoils of the honeycomb round one hexagon. A hexagon of side A stands corner up; the other nine are laid on it in a
 // honeycomb, three round each of the three corners that stand on the vertical and the two slanted lines through its centre.
 // Everything is set out from the central hexagon's centre, `HEART`, X so that the whole
