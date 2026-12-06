@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 - **Where a crest comes from: `origin`, "book" or "variant".** Every record now says `origin: "book"` when the crest has its own cell in the 1892 crest book, or `origin: "variant"` when it has none (紋帳にない紋). A variant is still drawn only from the book: from parts already drawn from its cells (a book-drawn motif in the package's standard ring) or from a plain geometric construction, and its provenance says plainly that it has no cell and names the cells its parts come from (construction rule 17). `findCrests({ origin: "book" })` leaves the variants out, `facets().origins` counts them, `ORIGINS` in `/parts` names the two in English and Japanese, the catalogue marks a variant, and the demo has a row of choices (All, From the book, Variants) and a small mark on a variant's tile and card. Thirty-eight published crests are marked as variants: 丸に井桁, 籠目, 亀甲に片喰, 丸に山桜, 丸に三つ銀杏, 扇, 帆掛け船, 三日月, 藤の丸, 蜻蛉, 向かい嘴合い雁金, 丸に桔梗, 丸に一つ菱, 右二つ巴, 九枚笹, 五本骨扇, 丸に五本骨扇, 丸に抱き茗荷, 丸に三つ盛り亀甲に花菱, 鳥居, 丸に三つ葉葵, 丸に立ち葵, 一文字, 矢筈, 丸に矢筈, 七曜, 丸に七曜, 二つ引両, 三つ引両, 丸に三つ引両, 丸に竪二つ引両, 三階菱, 丸に籠目, 丸に井筒, 千鳥, 丸に九曜, 角九曜 and 右一つ巴.
 
+- **`@johnmorrisdotca/kamon-crests/jsx`: types for `<kamon-crest>` in React.** An opt-in, types-only entry (`import "@johnmorrisdotca/kamon-crests/jsx"`) that declares the element and its attributes in React's JSX, `animate`, `loop` and `controls` as booleans, so the README's React example type-checks under strict settings and a misspelt attribute is an error. Nothing is declared unless it is imported. New type `KamonCrestAttributes` in `/element`; `/element/define` also adds `"kamon-crest"` to `HTMLElementTagNameMap`. `pnpm check` now type-checks the README's React snippet.
+
 ### Changed
 
 - **Plainer English captions.** `stepCaption` in English now begins an underdrawing step with "Guide lines: " (was "Underdrawing: ") and ends with "Finished: erase the guide lines" (was "Finished: rub out the underdrawing"). The other languages are unchanged.
@@ -43,6 +45,14 @@ All notable changes to this project are written here. The format follows
 - **山桜 (`yamazakura`) and 丸に山桜 (`maru-ni-yamazakura`).** Redrawn from the cell of 山桜 in frame 37 of the 1892 crest book (山さくら, right page, third row, third column from the right): five notched petals that meet where their large circles cross, with thirty thin rays ending in dots round a ringed middle, in place of round petals with three dotted stamens each.
 
 - **菊菱 (`kiku-bishi`) is redrawn to its own cell** in frame 39 of the 1892 crest book (菊びし, left page, first row, fourth column from the right): the upper and lower petals are longer and the diagonal ones are set to the print's, so the lozenge is five fourths as wide as it is high, as the print is, where it was 1.30.
+
+### Fixed
+
+- **README: the accessibility and fold statements.** The accessibility summary now says an element with `controls` is a `group`, not an image, and the demo's controls are no longer described as having no folds: a few small ones (Options, Parts, filters) exist.
+
+- **Search: the long-vowel mark.** `キキョー` and `ききょー` now find 桔梗 (`kikyo`) as `キキョウ`, `kikyou` and `kikyō` do; `ー` and the written-out long vowels of kana (`おう`, `おお`, `うう`) fold to one vowel.
+
+- **Search: one motif for `motif`, `count`, `arrangement`, `turn` and `motifKind`.** Given together, they must match the same motif of a crest: `findCrests({ motif: "crescent", count: 3 })` no longer finds the crescent with three stars. A query with only one of them finds what it did.
 
 ## [1.3.0] - 2026-12-06
 

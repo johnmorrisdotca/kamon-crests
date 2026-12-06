@@ -31,7 +31,7 @@ const shared = {
   esbuildPlugins: [imports],
 };
 
-const entries = { index: "src/index.ts", load: "src/load.ts", manifest: "src/manifest.ts", parts: "src/parts.ts", search: "src/search.ts", animate: "src/animate.ts", names: "src/names.ts", element: "src/element.ts", "element-define": "src/element-define.ts" };
+const entries = { index: "src/index.ts", load: "src/load.ts", manifest: "src/manifest.ts", parts: "src/parts.ts", search: "src/search.ts", animate: "src/animate.ts", names: "src/names.ts", element: "src/element.ts", "element-define": "src/element-define.ts", jsx: "src/jsx.ts" };
 
 export default defineConfig([
   {

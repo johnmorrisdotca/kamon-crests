@@ -2,12 +2,20 @@
 import { describe, expect, it } from "vitest";
 
 import { CREST_ELEMENT_ATTRIBUTES, CREST_ELEMENT_NAME, defineCrest, langOf } from "./element";
+import type { KamonCrestAttributes } from "./element";
 
 describe("the element's module", () => {
   it("names the tag and its attributes, and registers nothing without a browser", () => {
     expect(CREST_ELEMENT_NAME).toBe("kamon-crest");
     expect(CREST_ELEMENT_ATTRIBUTES).toEqual(expect.arrayContaining(["crest", "size", "animate", "speed", "loop", "color"]));
     expect(() => defineCrest()).not.toThrow();
+  });
+
+  it("types every attribute the element observes, and no other", () => {
+    type Observed = (typeof CREST_ELEMENT_ATTRIBUTES)[number] | "widths-key" | "ink-draw" | "rub-out-seconds" | "full-build";
+    const typed: Record<keyof KamonCrestAttributes, true> = {} as Record<Observed, true>;
+    const observed: Record<Observed, true> = {} as Record<keyof KamonCrestAttributes, true>;
+    expect([typed, observed]).toHaveLength(2);
   });
 
   it("reads a language tag as one of the eight languages", () => {

@@ -5,6 +5,13 @@
 //     <kamon-crest crest="mitsuba-aoi" size="96"></kamon-crest>
 
 import { defineCrest } from "./element.js";
+import type { KamonCrestElement } from "./element.js";
+
+declare global {
+  interface HTMLElementTagNameMap {
+    "kamon-crest": KamonCrestElement;
+  }
+}
 
 defineCrest();
 
