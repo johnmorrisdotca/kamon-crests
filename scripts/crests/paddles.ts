@@ -1,5 +1,6 @@
 import { SHINSEN_MONCHO } from "./books.ts";
-import { itowaNiChigaiKaiBuild, sanbonKaiBuild } from "./drawn/paddles.ts";
+import { RING_GAP } from "../construct/builder.ts";
+import { KAI_TIP, chigaiKaiBuild, itowaNiChigaiKaiBuild, sanbonKaiBuild } from "./drawn/paddles.ts";
 import { defineCrest } from "./util.ts";
 
 export const itowaNiChigaiKai = defineCrest({
@@ -18,6 +19,26 @@ export const itowaNiChigaiKai = defineCrest({
   measured: "The blades in the printed ring sit close to a right angle, and the right blade crosses in front. The upper tips and lower grips fall just inside the ring.",
   source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "right page, third row, third column from the right: 糸ワニちがひかい", ja: "右頁、三段目、右から三列目「糸ワニちがひかい」" }, read: "2026-11-26", measured: true },
   build: itowaNiChigaiKaiBuild,
+});
+
+export const maruNiChigaiKai = defineCrest({
+  id: "maru-ni-chigai-kai",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 16, where the book prints its paddles, has the crossed paddles only in a thread ring (糸ワニちがひかい, right page, third row, third column from the right), not in a medium ring. The paddles are that cell's, as the package's 糸輪に違い櫂 itowa-ni-chigai-kai draws them, unchanged but for their size; the thread ring is replaced by the package's medium ring with the package's white inside it (rule 6), and the blade tips, the paddles' farthest points, reach 0.79 of the radius, the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の櫂が並ぶ16コマには、糸輪に入った違い櫂（「糸ワニちがひかい」、右頁、三段目、右から三列目）はありますが、中輪に入ったものはありません。櫂は、このパッケージの「糸輪に違い櫂」が描くその図の櫂で、大きさだけを変えています。糸輪をこのパッケージの中輪（ルール6）に替え、輪の内側の白を残して、いちばん遠い櫂の先が半径の0.79倍、輪の内側の白に届くようにしています。",
+  },
+  name: { en: "Crossed paddles in a circle", ja: "丸に違い櫂" },
+  reading: "まるにちがいかい",
+  romaji: "maru ni chigai kai",
+  frame: "ring-medium",
+  motifs: itowaNiChigaiKai.motifs,
+  families: [],
+  aliases: ["crossed paddles in a ring", "crossed oars in a ring"],
+  construction: { en: "The crossed paddles of the thread-ringed crest, set in a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "糸輪に違い櫂と同じ二本の櫂を、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: itowaNiChigaiKai.source,
+  build(c) {
+    chigaiKaiBuild(c, (c.ring("ring-medium") - RING_GAP) / KAI_TIP);
+  },
 });
 
 export const sanbonKai = defineCrest({

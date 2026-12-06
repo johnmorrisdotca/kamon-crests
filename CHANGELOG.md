@@ -12,6 +12,12 @@ All notable changes to this project are written here. The format follows
 
 - **箱亀甲 (`hako-kikko`), box tortoise shell.** A point-up hexagonal band parted by three white edges into the faces of a box, a small loop on each face at the window's corner and a four-petal flower in the window, measured from its own cell in frame 41 of the 1892 crest book (はこきつかう, right page, third row, second column from the right).
 
+- **丸に三つ矢 (`maru-ni-mitsu-ya`), a variant.** The arrows of 糸輪に三つ矢 (frame 29, 糸ニ三ッ矢) in the package's medium ring, their tips at the ring's white. The 1892 crest book rings these arrows only in a thread ring.
+
+- **丸に違い櫂 (`maru-ni-chigai-kai`), a variant.** The paddles of 糸輪に違い櫂 (frame 16, 糸ワニちがひかい) in the package's medium ring, the blade tips at the ring's white. The book has them only in a thread ring.
+
+- **丸に三つ輪違い (`maru-ni-mitsu-wachigai`), a variant.** The three linked rings of 太輪に三つ輪違い (frame 15, 太ワニ三ッワちがひ), enlarged to the package's medium ring's white. The book has them only in a thick ring.
+
 ## [1.8.0] - 2026-12-07
 
 ### Added

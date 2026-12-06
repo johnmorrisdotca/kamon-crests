@@ -1621,7 +1621,8 @@
     "15-R-4-1": {
       "status": "drawn",
       "crestIds": [
-        "futowa-ni-mitsu-wachigai"
+        "futowa-ni-mitsu-wachigai",
+        "maru-ni-mitsu-wachigai"
       ]
     },
     "15-R-4-2": {
@@ -1780,7 +1781,8 @@
     "16-R-3-3": {
       "status": "drawn",
       "crestIds": [
-        "itowa-ni-chigai-kai"
+        "itowa-ni-chigai-kai",
+        "maru-ni-chigai-kai"
       ]
     },
     "16-R-3-4": {
@@ -3921,7 +3923,8 @@
     "29-L-1-2": {
       "status": "drawn",
       "crestIds": [
-        "itowa-ni-mitsu-ya"
+        "itowa-ni-mitsu-ya",
+        "maru-ni-mitsu-ya"
       ]
     },
     "29-L-1-3": {

@@ -4,8 +4,11 @@ import { DEG, carve, circleThrough, mirrored, moved, reversedRun, rotated, seg, 
 import type { Region, V } from "../../construct/compass.ts";
 import { R } from "../../construct/geo.ts";
 
+/** How far a paddle's blade tip stands from the crossing. */
+export const KAI_TIP = 98;
+
 const paddle = (margin = 0): Region[] => {
-  const tip: V = [0, 98 + margin];
+  const tip: V = [0, KAI_TIP + margin];
   const neck: V = [4 + margin, -13 - margin];
   const edge = shortArc(circleThrough(tip, neck, 92 - margin * 1.5, [-77, 42]), tip, neck);
   const blade = [edge, seg(neck, [-neck[0], neck[1]]), ...reversedRun([mirrored(edge)])];
@@ -16,13 +19,17 @@ const paddle = (margin = 0): Region[] => {
 
 const turn = (regions: Region[], degrees: number): Region[] => regions.map((region) => region.map((p) => rotated(p, degrees * DEG)));
 
-export const itowaNiChigaiKaiBuild = (c: Builder): void => {
-  const inner = c.ring("ring-thread") - RING_GAP;
+/** Two crossed paddles at `k` times their measured size. */
+export const chigaiKaiBuild = (c: Builder, k: number): void => {
   const lower = turn(paddle(), 46);
   const upper = turn(paddle(), -46);
   const separation = turn(paddle(2.2), -46);
-  c.fill("paddle", toPath(carve(lower, separation), { k: inner / R }), "evenodd");
-  c.fill("paddle", toPath(upper, { k: inner / R }), "evenodd");
+  c.fill("paddle", toPath(carve(lower, separation), { k }), "evenodd");
+  c.fill("paddle", toPath(upper, { k }), "evenodd");
+};
+
+export const itowaNiChigaiKaiBuild = (c: Builder): void => {
+  chigaiKaiBuild(c, (c.ring("ring-thread") - RING_GAP) / R);
 };
 
 /**

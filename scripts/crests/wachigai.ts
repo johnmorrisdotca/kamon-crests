@@ -1,4 +1,6 @@
-import { crossedWachigai, knottedWachigai, splitThreeWachigai, threeInThickRing } from "./drawn/wachigai.ts";
+import { RING_GAP, RING_WEIGHT } from "../construct/builder.ts";
+import { R } from "../construct/geo.ts";
+import { THREE_WACHIGAI_REACH, crossedWachigai, knottedWachigai, splitThreeWachigai, threeInThickRing, threeWachigaiBuild } from "./drawn/wachigai.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
 
@@ -18,6 +20,27 @@ export const futowaNiMitsuWachigai = defineCrest({
     ja: "太い輪の中に、同じ太さの輪を三つ収めます。それぞれの中心は全体の中心から23離し、上に一つ、下に二つ置きます。となり合う輪は一方の交差で上、もう一方で下を通ります。上を通る輪の両側に細い白いすき間を残します。",
   },
   build: threeInThickRing,
+});
+
+export const maruNiMitsuWachigai = defineCrest({
+  id: "maru-ni-mitsu-wachigai",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 15, where the book prints its linked rings, has the three linked rings only in a thick ring (太ワニ三ッワちがひ, right page, fourth row, first column from the right) and split three ways by a circle (三ッワりわちがひ, right page, first row, first column from the right), but not in a medium ring. The rings are the thick-ringed cell's, as the package's 太輪に三つ輪違い futowa-ni-mitsu-wachigai draws them, unchanged but for their size; the thick ring is replaced by the package's medium ring with the package's white inside it (rule 6), and the rings, which reach 62 of the 96 radius in the thick ring, reach 0.79 of the radius, the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の輪違いが並ぶ15コマには、太輪に入った三つ輪違い（「太ワニ三ッワちがひ」、右頁、四段目、右から一列目）と、三つ割り輪違い（「三ッワりわちがひ」、右頁、一段目、右から一列目）はありますが、中輪に入ったものはありません。輪は、このパッケージの「太輪に三つ輪違い」が描く、太輪の図の三つの輪で、大きさだけを変えています。太輪をこのパッケージの中輪（ルール6）に替え、輪の内側の白を残しています。太輪の中では半径96のうち62まで届く三つの輪を、半径の0.79倍、輪の内側の白まで大きくしています。",
+  },
+  name: { en: "Three linked rings in a circle", ja: "丸に三つ輪違い" },
+  reading: "まるにみつわちがい",
+  romaji: "maru ni mitsu wachigai",
+  frame: "ring-medium",
+  motifs: futowaNiMitsuWachigai.motifs,
+  families: [],
+  aliases: ["three linked rings in a ring", "丸に三つ輪ちがい", "丸に三ッ輪違い"],
+  construction: { en: "The three linked rings of the thick-ringed crest, enlarged to fill a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "太輪に三つ輪違いの三つの輪を大きくして、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: futowaNiMitsuWachigai.source,
+  build(c) {
+    const inner = R - RING_WEIGHT["ring-medium"];
+    threeWachigaiBuild(c, "ring-medium", (inner - RING_GAP) / THREE_WACHIGAI_REACH);
+  },
 });
 
 export const mitsuWariWachigai = defineCrest({

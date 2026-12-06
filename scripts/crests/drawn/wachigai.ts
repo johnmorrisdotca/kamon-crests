@@ -1,11 +1,15 @@
-import type { Builder } from "../../construct/builder.ts";
+import type { Builder, RingKind } from "../../construct/builder.ts";
 import { DEG, arcTo, carve, carveWhere, disc, inside, onPage, pieceEnd, pieceStart, reversedRun, rotated, seg, thickArc, toPath, touch } from "../../construct/compass.ts";
 import type { Circle, Region, V } from "../../construct/compass.ts";
 import { C0 } from "../../construct/geo.ts";
 
 /** Each of the inner rings crosses over its next neighbour near the middle and under it farther out. */
-export const threeInThickRing = (c: Builder): void => {
-  const room = c.ring("ring-thick");
+/** How far the three rings reach from the middle: a ring's centre, 23 out, and its outer radius, 39. */
+export const THREE_WACHIGAI_REACH = 23 + 39;
+
+/** The three linked rings inside a ring of the given kind, at `k` times the size the thick ring holds them. */
+export const threeWachigaiBuild = (c: Builder, frame: RingKind, k: number): void => {
+  const room = c.ring(frame);
   const outer = 39;
   const inner = 32;
   const gap = 1.4;
@@ -16,13 +20,15 @@ export const threeInThickRing = (c: Builder): void => {
   const unit = carve([disc(top, outer)], [disc(top, inner), halfBand(right, 120), halfBand(left, 60)]);
   c.guideCircle(C0, room);
   for (const other of [right, left]) {
-    c.gapCircle(onPage(other, { k: 1 }), outer + gap);
-    c.gapCircle(onPage(other, { k: 1 }), inner - gap);
+    c.gapCircle(onPage(other, { k }), (outer + gap) * k);
+    c.gapCircle(onPage(other, { k }), (inner - gap) * k);
   }
   for (const angle of [0, -120, -240]) {
-    c.fill("linked-rings", toPath(unit.map((loop) => loop.map((edge) => rotated(edge, angle * DEG))), { k: 1 }), "evenodd");
+    c.fill("linked-rings", toPath(unit.map((loop) => loop.map((edge) => rotated(edge, angle * DEG))), { k }), "evenodd");
   }
 };
+
+export const threeInThickRing = (c: Builder): void => threeWachigaiBuild(c, "ring-thick", 1);
 
 /** The bands of the three-way split are cropped by the enclosing circle. Each band crosses its two neighbours once inside it. */
 export const splitThreeWachigai = (c: Builder): void => {
