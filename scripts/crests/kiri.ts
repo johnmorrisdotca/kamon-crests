@@ -9,6 +9,8 @@ import { defineCrest, fam } from "./util.ts";
 import type { BookSource } from "./types.ts";
 import { READ, SHINSEN_MONCHO as BOOK } from "./books.ts";
 
+const goshichiSource: BookSource = { ...BOOK, frame: 38, place: { en: "right page, first row, the leftmost cell: 五七きり", ja: "右頁、一段目、右から四列目（いちばん左）「五七きり」" }, read: READ, measured: true };
+
 const gosanSource: BookSource = { ...BOOK, frame: 38, place: { en: "left page, third row, the leftmost cell: 丸に五三きり, its ring left out", ja: "左頁、三段目、右から四列目（いちばん左）「丸に五三きり」（輪は除く）" }, read: READ, measured: true };
 
 const MEASURED =
@@ -49,7 +51,7 @@ export const goshichiNoKiri = defineCrest({
     ja: "五三桐と同じ構図で、花を小さくして数を増やし、中央の花穂に七つ、左右の花穂に五つずつつけます。いちばん上の花の下に、中央は三対、左右は二対の花が並びます。花穂は五三桐より少し高くなります。左半分を先に作図し、右半分は左右反転させて、その場で作図します。",
   },
   measured: MEASURED,
-  source: { ...BOOK, frame: 38, place: { en: "right page, first row, the leftmost cell: 五七きり", ja: "右頁、一段目、右から四列目（いちばん左）「五七きり」" }, read: READ, measured: true },
+  source: goshichiSource,
   build(c) {
     kiriBuild(c, GOSHICHI);
   },
@@ -91,4 +93,26 @@ export const taikoKiri = defineCrest({
     ja: "細長い葉を三枚、垂らして並べ、それぞれの葉の上に花穂を一本ずつ立てます。中央の葉は、上が平らで、左右に丸い肩があります。肩の下はくぼみで、その下はまっすぐな辺になり、下の端は丸くなります。左右の葉は、外側の大きい円と付け根の小さい円を二本の直線でつないだ形で、外へ傾けます。付け根の上に中央の葉を重ね、間に細い白を残します。それぞれの葉に、白い線で囲んだ、葉脈を入れる部分を作ります。その中に、二本の白い線で中肋を通し、中肋から葉先の方へ斜めに、白い葉脈を定規で引きます。花穂の茎は定規で引きます。茎の先にとがったつぼみを一つ、その下の左右に、短い枝の先のつぼみを一つずつ付けます。この左右一対が、中央の茎では三段、左右の茎では二段です。つぼみは、同じ大きさの二つの円が重なる部分です。右半分を作図し、左半分はその鏡写しにします。",
   },
   build: taikoKiriBuild,
+});
+
+export const maruNiGoshichiNoKiri = defineCrest({
+  id: "maru-ni-goshichi-no-kiri",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, have the five-three paulownia in a ring (丸に五三きり, frame 38, left page, third row, the leftmost cell) but no five-seven paulownia in one. Its paulownia is the package's 五七桐 goshichi-no-kiri, measured from frame 38, right page, first row, the leftmost cell (五七きり), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6), as the package's 丸に五三桐 is.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の桐が並ぶ38コマと39コマには、輪に入った五三桐（「丸に五三きり」、38コマ、左頁、三段目、いちばん左）はありますが、輪に入った五七桐はありません。桐は、紋帳の「五七きり」（38コマ、右頁、一段目、いちばん左）から測った、このパッケージの「五七桐」です。このパッケージの「丸に五三桐」と同じように、大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。",
+  },
+  name: { en: "Five-seven-five paulownia in a circle", ja: "丸に五七桐" },
+  reading: "まるにごしちのきり",
+  romaji: "maru ni goshichi no kiri",
+  frame: "ring-medium",
+  motifs: [{ motif: "paulownia", count: 3, arrangement: "upright" }],
+  families: [],
+  aliases: ["paulownia ring, five-seven", "Maru-ni-goshichi-no-kiri", "丸に五七の桐"],
+  construction: { en: "The five-seven paulownia scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.", ja: "五七桐を縮めて、直径の約10分の1の太さの輪の中に、狭く均一なすき間を残して収めます。" },
+  source: goshichiSource,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / R);
+    kiriBuild(c, GOSHICHI);
+  },
 });
