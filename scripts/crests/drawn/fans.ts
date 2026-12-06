@@ -1,6 +1,7 @@
 // Crests of fans, ruled and struck: the folding fan of five bones. Each is set out in its own frame, the centre at (0, 0), x to the
 // right and y up. The folding fan is measured from the fan of the 1892 crest book's 五本骨日の丸扇
-// (伊呂波分新撰紋帳, frame 35, right page, third row, fourth column from the right), without its sun disc; the drawing is this construction.
+// (伊呂波分新撰紋帳, frame 35, right page, third row, fourth column from the right), and drawn with or without its sun disc; the drawing
+// is this construction.
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
 import { centred } from "./arms.ts";
@@ -27,6 +28,8 @@ interface Fan {
 }
 
 const FAN: Fan = { pivot: -43, outer: 119, inner: 54, bone: 5, guard: 7, gap: 1.65, top: 52.35, butt: 32, knob: 4.5, tail: 34, tip: 119 };
+/** The sun disc's radius in 五本骨日の丸扇, to the middle of its printed line, fitted on the cell in frame 35. */
+const SUN_R = 29.5;
 const LEFT = -56;
 const GUARD = 56;
 const BONES = [-56, -28, 0, 28];
@@ -93,14 +96,19 @@ const outlines = (f: Fan): { paper: Region; bones: Region[]; white: Region[]; gu
  * white either side of it, and the other four bones pass under it, showing below the paper
  * and beyond the pivot as round-ended butts that are narrow where they start. Everything is ruled or struck from the pivot.
  */
-export const gohonOgiBuild = (c: Builder, part: string, reach: number): void => {
+export const gohonOgiBuild = (c: Builder, part: string, reach: number, sun?: string): void => {
   const f = FAN;
   const o = outlines(f);
-  const { sets, placing } = centred([[o.paper], [], o.bones, o.white, o.guard], reach);
+  // The sun disc of 五本骨日の丸扇: a circle of 29.5 to the middle of its printed line, on the axis, its white ring touching the
+  // paper's inner edge (the cell's fit puts the centre 85 above the pivot, 0.7 higher, within the fit's rms of 0.7).
+  const sunAt: V = [0, f.pivot + f.inner + SUN_R + f.gap / 2];
+  const disk = (r: number): Region[] => (sun === undefined ? [] : [disc(sunAt, r)]);
+  const { sets, placing } = centred([[o.paper], disk(SUN_R + f.gap / 2), o.bones, o.white, o.guard, [], disk(SUN_R - f.gap / 2)], reach);
   c.guideCircle(C0, reach);
-  c.fill(part, toPath(sets[0], placing));
+  c.fill(part, toPath(sun === undefined ? sets[0] : carve(sets[0], sets[1]), placing));
   c.group(() => c.fill(part, toPath(carve(sets[2], sets[3]), placing)));
   c.fill(part, toPath(carve([sets[4][0]], sets[4].slice(1)), placing));
+  if (sun !== undefined) c.fill(sun, toPath(sets[6], placing));
 };
 
 /**

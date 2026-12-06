@@ -2111,7 +2111,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `akita-hana-ogi` construction | 地紙を打ち、骨と穴のある親骨を引きます。弧で丸い先につないだ同じ鷹の羽を二枚交差させ、羽枝を引きます。輪にした紐に四つの結び房を付けます。 | Strike the fan and rule the ribs and pierced guard. Cross two equal hawk feathers on the fan. Bow their sides into round ends and rule the barbs. Tie the four pendants to the looped cords. |
 | `akita-hana-ogi` source, place | 左頁、一段目、右から一列目「秋田花あふぎ」 | left page, first row, first column from the right: 秋田花あふぎ |
 | `hinomaru-ogi` name | 日の丸扇 (ひのまるおうぎ) | Sun-disc fan |
-| `hinomaru-ogi` construction | 開いた扇の地紙の上の縁に日の丸を重ね、地紙と重なるところは円のまわりを白く抜きます。 | The open fan with a sun disc standing on the upper edge of its paper, a white line round the disc where it lies over the paper. |
+| `hinomaru-ogi` construction | 五本骨の開いた扇の地紙に、日の丸を入れます。日の丸は扇の中心線の上にある円で、まわりを白い線で囲みます。その白い線は下の端で地紙の内側の縁に接し、上の端は地紙の外側の縁のすぐ下にあります。 | The open five-bone fan with a sun disc in its paper. The disc is a circle on the fan's axis, with a white line all round it; the white touches the paper's inner edge at the foot, and the top stands just under the paper's outer edge. |
+| `hinomaru-ogi` source, place | 右頁、三段目、右から四列目「五本骨日の丸扇」 | right page, third row, fourth column from the right: 五本骨日の丸扇 |
 | `hinomaru-ogi` family | 佐竹 (さたけ) | Satake |
 | `itowa-ni-chigai-kai` name | 糸輪に違い櫂 (いとわにちがいかい) | Crossed paddles in a thread ring |
 | `itowa-ni-chigai-kai` construction | 二本の櫂を羽根の付け根で交差させ、糸輪の中に収めて、T字形の柄を下へ向けます。 | Two paddles cross at the base of the blades. Their transverse grips face down inside the thin ring. |
