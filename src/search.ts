@@ -81,9 +81,9 @@ export interface CrestQuery extends Partial<Record<CrestCount, CountRange>> {
 const COUNTS: CrestCount[] = ["score", "meter", "grade", "circles", "lines", "arcs", "steps", "widths", "fills"];
 
 /**
- * Folds case, accents and macrons, katakana to hiragana, long vowels written out ("ou", "oo", "uu") to one vowel, and drops
- * spaces and punctuation (hyphens, apostrophes), so that "Kikkō" finds "kikko", "ともえ" finds "トモエ" and "Marunigosan-kiri"
- * finds "maru ni gosan no kiri" written without its "no".
+ * Folds case, accents and macrons, katakana to hiragana, long vowels written out ("ou", "oo", "uu", or in kana "おう", "おお", "うう", "ー")
+ * to one vowel, and drops spaces and punctuation (hyphens, apostrophes), so that "Kikkō" finds "kikko", "ともえ" finds "トモエ",
+ * "キキョー" finds "桔梗" and "Marunigosan-kiri" finds "maru ni gosan no kiri" written without its "no".
  */
 const fold = (text: string): string =>
   text
@@ -93,7 +93,9 @@ const fold = (text: string): string =>
     .toLowerCase()
     .replace(/[\s'’‘"().,·・\-_‐–—]+/g, "")
     .replace(/ou|oo/g, "o")
-    .replace(/uu/g, "u");
+    .replace(/uu/g, "u")
+    .replace(/([おこそとのほもよょろを][\u3099\u309a]?)[うおー]/g, "$1")
+    .replace(/([うくすつぬふむゆゅる][\u3099\u309a]?)[うー]/g, "$1");
 
 /** A romanised name with its particle "no" left out, as names are often written in English: "gosan no kiri" as "gosan kiri". */
 const withoutNo = (text: string): string => text.replace(/[\s-]+no[\s-]+/gi, " ");

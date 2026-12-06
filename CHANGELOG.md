@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- **Search: the long-vowel mark.** `キキョー` and `ききょー` now find 桔梗 (`kikyo`) as `キキョウ`, `kikyou` and `kikyō` do; `ー` and the written-out long vowels of kana (`おう`, `おお`, `うう`) fold to one vowel.
+
 ### Changed
 
 - **Construction rule 6: the package ring is kept.** Where the book's ringed cell draws a thinner ring with the motif touching it, the crest still takes the package's ring and the white gap inside it, and its note says how the cell differs.

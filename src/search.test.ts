@@ -65,6 +65,11 @@ describe("findCrests", () => {
     expect(ids({ text: "Kikkou" })).toContain("kikko");
   });
 
+  it("folds the long-vowel mark and the written-out long vowels of kana to the same key", () => {
+    for (const q of ["桔梗", "キキョー", "ききょー", "キキョウ", "ききょう", "kikyou", "kikyō"]) expect(ids({ text: q }), q).toContain("kikyo");
+    expect(ids({ text: "キキョー" })).toEqual(ids({ text: "桔梗" }));
+  });
+
   it("finds a crest by its other common names", () => {
     expect(ids({ text: "Paulownia crest" })).toContain("gosan-no-kiri");
     expect(ids({ text: "Mitsuba-aoi" })).toContain("mitsuba-aoi");
