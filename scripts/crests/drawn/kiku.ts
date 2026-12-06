@@ -133,7 +133,7 @@ export const kikuBishiBuild = (c: Builder, reach: number): void => {
   c.precision(3);
   const k = reach / 100;
   const turns = Array.from({ length: 16 }, (_, i) => 22.5 * i);
-  const reaches = [77, 75, 78, 85, 100, 85, 78, 75, 77, 75, 78, 85, 100, 85, 78, 75];
+  const reaches = [80, 76, 76, 86, 100, 86, 76, 76, 80, 76, 76, 86, 100, 86, 76, 76];
   for (const r of [100, 13, 10]) c.guideCircle([100, 100], r * k);
   c.guideSpokes(16, 11.25, reach);
   const petals = sixteenPetals(c, k, 13, turns, reaches);

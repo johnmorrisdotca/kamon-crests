@@ -355,7 +355,7 @@
   "kikko-hanabishi": [{"revision":1,"version":"0.32.0","hash":"5881098ad96abe37"}],
   "kikko-ni-hanabishi": [{"revision":1,"version":"0.20.0","hash":"6760d5aacb1b6d54"}],
   "kikko-ni-katabami": [{"revision":1,"version":"0.16.0","hash":"4f54975232e31d3a"}],
-  "kiku-bishi": [{"revision":1,"version":"0.25.0","hash":"74c68a5f1db72f1a"}],
+  "kiku-bishi": [{"revision":1,"version":"0.25.0","hash":"74c68a5f1db72f1a"},{"revision":2,"version":"next","hash":"1562ca5c711fd465"}],
   "kiku-eda-maru": [{"revision":1,"version":"0.35.0","hash":"345daa6cdfc2828b"}],
   "kiku-guruma": [{"revision":1,"version":"0.27.0","hash":"be01e732c1fbcc33"}],
   "kiku-ichi": [{"revision":1,"version":"0.27.0","hash":"47aee40afd9c452b"}],
