@@ -1,6 +1,6 @@
 # The catalogue
 
-935 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. Written by `pnpm data`; do not edit it by hand.
+938 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -52,6 +52,7 @@
 | 211 | `itowa-ni-omodaka` | 糸輪に沢瀉 | Water plantain in a thin ring | omodaka | form | ring-thin | sword-leaf ×1 | 3589 |
 | 9 | `maru-ni-omodaka` | 丸に立ち沢瀉 | Standing water plantain in a circle | omodaka | form | ring-medium | sword-leaf ×1 | 3678 |
 | 926 | `muko-omodaka` | 向こう沢瀉 | Front-facing water plantain | omodaka | count | none | sword-leaf ×3 | 949 |
+| 937 | `daki-omodaka` | 抱き沢瀉 | Embracing arrowheads | omodaka | arrangement | none | sword-leaf ×2 | 2162 |
 | 380 | `dakiawase-omodaka` | 抱き合わせ沢瀉 | Pair of embracing arrowheads | omodaka | arrangement | none | sword-leaf ×2 | 3131 |
 | 381 | `nagato-omodaka` | 長門沢瀉 | Nagato arrowhead | omodaka | arrangement | none | sword-leaf ×2 | 2913 |
 | 217 | `mitsu-omodaka` | 三つ沢瀉 | Three water plantains | omodaka | arrangement | none | sword-leaf ×3 | 4476 |
@@ -158,6 +159,7 @@
 | 553 | `korin-kiri` | 光琳桐 | Korin paulownia | kiri | form | none | paulownia ×3 | 3122 |
 | 698 | `maru-ni-chukage-kiri` | 丸に中陰桐 | Mid-shadow paulownia in a circle | kiri | form | ring-medium | paulownia ×3 | 4202 |
 | 571 | `oribe-kiri` | 織部桐 | Oribe paulownia | kiri | form | none | paulownia ×3 | 8370 |
+| 938 | `taiko-kiri` | 太閤桐 | Taikō paulownia | kiri | form | none | paulownia ×3 | 4739 |
 | 570 | `uzumi-kiri` | 埋み桐 | Buried-flower paulownia | kiri | form | none | paulownia ×3 | 6451 |
 | 22 | `maru-ni-gosan-no-kiri` | 丸に五三桐 | Paulownia in a circle | kiri | frame | ring-medium | paulownia ×3 | 5942 |
 | 700 | `kiri-bishi` | 桐菱 | Paulownia lozenge | kiri | arrangement | none | paulownia ×1 | 6477 |
@@ -519,6 +521,7 @@
 | 462 | `mutsu-ogi` | 六つ扇 | Six fans | ogi | count | none | fan ×6 | 3122 |
 | 249 | `ogi-guruma` | 扇車 | Folding-fan wheel | ogi | count | none | fan ×8 | 1320 |
 | 54 | `maru-ni-gohonbone-ogi` | 丸に五本骨扇 | Five-rib fan in a circle | ogi | frame | ring-medium | fan ×1 | 1175 |
+| 939 | `mitsu-ogi` | 三つ扇 | Three folding fans | ogi | frame | ring-thread | fan ×3 | 2491 |
 | 261 | `chigai-ogi` | 違い扇 | Two crossed folding fans | ogi | arrangement | none | fan ×2 | 773 |
 | 263 | `kasane-ogi` | 重ね扇 | Two overlapping folding fans | ogi | arrangement | none | fan ×2 | 1319 |
 | 262 | `maru-ni-nihon-ogi` | 丸に二本扇 | Two folding fans in a circle | ogi | arrangement | ring-medium | fan ×2 | 616 |

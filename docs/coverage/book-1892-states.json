@@ -1445,7 +1445,10 @@
       "status": "missing"
     },
     "14-R-4-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "daki-omodaka"
+      ]
     },
     "14-R-4-3": {
       "status": "missing"
@@ -4884,7 +4887,10 @@
       "status": "missing"
     },
     "35-L-4-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-ogi"
+      ]
     },
     "35-L-4-2": {
       "status": "drawn",
@@ -5333,7 +5339,10 @@
       ]
     },
     "38-L-2-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "taiko-kiri"
+      ]
     },
     "38-L-3-1": {
       "status": "drawn",
@@ -6515,8 +6524,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 867,
-      "missing": 346,
+      "drawn": 870,
+      "missing": 343,
       "held": 83
     },
     "frames": {
@@ -6576,8 +6585,8 @@
       },
       "14": {
         "cells": 32,
-        "drawn": 15,
-        "missing": 16,
+        "drawn": 16,
+        "missing": 15,
         "held": 1
       },
       "15": {
@@ -6702,8 +6711,8 @@
       },
       "35": {
         "cells": 32,
-        "drawn": 18,
-        "missing": 12,
+        "drawn": 19,
+        "missing": 11,
         "held": 2
       },
       "36": {
@@ -6720,8 +6729,8 @@
       },
       "38": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 7,
+        "drawn": 23,
+        "missing": 6,
         "held": 3
       },
       "39": {
@@ -6872,8 +6881,8 @@
       },
       "14R": {
         "cells": 16,
-        "drawn": 6,
-        "missing": 10,
+        "drawn": 7,
+        "missing": 9,
         "held": 0
       },
       "14L": {
@@ -7130,8 +7139,8 @@
       },
       "35L": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 4,
+        "drawn": 11,
+        "missing": 3,
         "held": 2
       },
       "36R": {
@@ -7166,8 +7175,8 @@
       },
       "38L": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 3,
+        "drawn": 12,
+        "missing": 2,
         "held": 2
       },
       "39R": {
