@@ -212,6 +212,8 @@ export const kuyo = defineCrest({
     en: "A large disc with eight smaller discs round it, each a little clear of its neighbours and of the large one.",
     ja: "大きな円のまわりに小さな円を八つ並べ、隣どうしも大きな円とも、わずかに離します。",
   },
+  measured: "The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the outer reach of the eight discs (156.9 px = 95 units, our reach): the middle disc is 42.9 across the radius (ours 44.0), the eight discs 26.7 (23.5) and stand 68.3 from the middle (71.5). The print's discs touch their neighbours and the middle one, where our ones stand a white of 4.0 and 7.7 apart. The cell's bottom disc is cut by the cell's edge, so the reach is approximate. Over the working line of 3 units: a redraw candidate.",
+  source: { ...SHINSEN_MONCHO, frame: 10, place: { en: "right page, first row, third column counted from the right: 九よう (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it)", ja: "右頁、一段目、右から三列目「九よう」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません）" }, read: "2026-12-06", compared: true },
   build(c) {
     c.guideCircle(C0, R);
     c.guideCircle(C0, 71.5);

@@ -552,6 +552,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mizu-ni-aoi` source, place | 右頁、三段目、右から四列目「水ニあふひ」 | right page, third row, fourth column from the right: 水ニあふひ |
 | `asa-no-ha` name | 麻の葉 (あさのは) | Hemp leaf |
 | `asa-no-ha` construction | 六つの先を持つ星形に、中心から各先と各切れ込みへ細い白線を引き、十二の凧形に分けます。 | A six-pointed star, with a thin white line from the centre to each point and to each notch, so that it is twelve kites. |
+| `asa-no-ha` source, place | 右頁、二段目、右から一列目「あさの葉」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | right page, second row, first column counted from the right: あさの葉 (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) |
 | `mitsuwari-asa-no-ha` name | 三つ割り麻の葉 (みつわりあさのは) | Three-part hemp leaf |
 | `mitsuwari-asa-no-ha` construction | 先のとがった葉の三つの組で、三角の空きを囲みます。 | Three groups of pointed leaves surround a triangular opening. |
 | `mitsuwari-asa-no-ha` source, place | 右頁、四段目、右から一列目「三ッわりあさの葉」 | right page, fourth row, first column from the right: 三ッわりあさの葉 |
@@ -1773,6 +1774,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kasumi-zuki` source, place | 右頁、三段目、右から三列目「かすみ月」（寸法を測り、コンパスと定規で描いたもの） | right page, row 3, third column from the right: かすみ月 (measured, and drawn with compass and ruler) |
 | `kuyo` name | 九曜 (くよう) | Nine luminaries |
 | `kuyo` construction | 大きな円のまわりに小さな円を八つ並べ、隣どうしも大きな円とも、わずかに離します。 | A large disc with eight smaller discs round it, each a little clear of its neighbours and of the large one. |
+| `kuyo` source, place | 右頁、一段目、右から三列目「九よう」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | right page, first row, third column counted from the right: 九よう (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) |
 | `kuyo` family | 細川 (ほそかわ) | Hosokawa |
 | `kuyo` family | 千葉 (ちば) | Chiba |
 | `kage-kasane-kuyo` name | 陰重ね九曜 (かげかさねくよう) | Overlapping outlined nine luminaries |
@@ -2595,6 +2597,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `iori` source, place | 左頁、四段目、右から二列目「いほり」 | left page, fourth row, second column from the right: いほり |
 | `igeta` name | 井桁 (いげた) | Well frame |
 | `igeta` construction | 四本の棒を、井の字を45度回したように、角で立つ正方形に組みます。二本ずつ左右に45度傾け、棒の端は、交わるところから棒の太さほど外に出します。 | Four bars laid as a square stood on its corner, like the character 井 turned an eighth of a turn: two lean each way half a right angle, and their ends stand out past the crossings by about a bar's width. |
+| `igeta` source, place | 右頁、一段目、右から三列目「井げた」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | right page, first row, third column counted from the right: 井げた (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) |
 | `igeta` family | 住友 (すみとも) | Sumitomo |
 | `igeta` family | 筒井 (つつい) | Tsutsui |
 | `igeta` used by | 住友グループ | Sumitomo Group |
@@ -2684,9 +2687,11 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `ichimonji` construction | 筆で書いた「一」の字を、外円の左端から右端まで、横いっぱいに置きます。上は水平に引いた直線、下はゆるく反った弧で、左の端は筆を置いた重い丸み、右の端は反り上がる丸い終わりです。九つの辺は、端から端まで引いた二本の直線と、そのために描いた七つの円の弧です。両端は外円に接します。 | The character 一 as the brush writes it, from side to side of the outer circle: a level top ruled across, a bowed underside, a heavy round heel at the left and a rising rounded end at the right. Its nine edges are two lines ruled full length and seven arcs of circles struck for them; the two ends touch the outer circle. |
 | `mitsu-uroko` name | 三つ鱗 (みつうろこ) | Three scales |
 | `mitsu-uroko` construction | 正三角形の各辺の中点を結び、三つの角の三角形だけを描いて、中央の逆三角形は空けておきます。 | An equilateral triangle halved on each side; the three corner triangles are drawn and the middle one is left open. |
+| `mitsu-uroko` source, place | 左頁、二段目、右から二列目「三ッうろこ」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | left page, second row, second column counted from the right: 三ッうろこ (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) |
 | `mitsu-uroko` family | 北条 (ほうじょう) | Hojo (Kamakura) |
 | `maru-ni-mitsu-uroko` name | 丸に三つ鱗 (まるにみつうろこ) | Three scales in a circle |
 | `maru-ni-mitsu-uroko` construction | 直径の約10分の1の太さの輪の中に、三つ鱗を、角が輪に触れないよう少し離して収めます。 | The three scales set inside a ring of about a tenth of the diameter, the triangle's corners a finger's width off it. |
+| `maru-ni-mitsu-uroko` source, place | 左頁、三段目、右から二列目「丸に三ッ鱗」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | left page, third row, second column counted from the right: 丸に三ッ鱗 (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) |
 | `maru-ni-mitsu-uroko` family | 後北条 (ごほうじょう) | Hojo (Odawara) |
 | `chuwa-ni-futatsu-uroko` name | 中輪に二つ鱗 (ちゅうわにふたつうろこ) | Two facing scales in a medium circle |
 | `chuwa-ni-futatsu-uroko` construction | 中輪の内側に、水平な底辺を持つ同じ三角形を上下に置きます。先端を中央で向かい合わせ、間に細い白線を残します。 | Rule two matching triangles with horizontal bases inside the medium ring, one above the other. Their points face at the centre, with a small white clearance. |
@@ -2776,6 +2781,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yotsu-kara-kan-bishi` source, place | 左頁、三段目、右から二列目「四ッ唐くワんひし」 | left page, third row, second column from the right: 四ッ唐くワんひし |
 | `kikko` name | 亀甲 (きっこう) | Tortoise shell |
 | `kikko` construction | 角を上にした正六角形です。太い線の内側に、細い線をもう一本入れます。 | A regular hexagon with one corner up: a thick line, and a thin line inside it. |
+| `kikko` source, place | 右頁、二段目、右から二列目「亀甲」（六角形だけ。この図は六角形の中に花もあり、亀甲に花菱もこの図をもとに描いています。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | right page, second row, second column counted from the right: 亀甲 (the hexagon only; the printed cell is the hexagon with a flower inside it, the cell kikko-ni-hanabishi is drawn from; the drawing was compared with this cell on 2026-12-06, not measured from it) |
 | `kikko` used by | キッコーマン | Kikkoman |
 | `kikko` used by, note | キッコーマンの名は、亀の甲羅の模様である「亀甲」に由来します。六角形マークは1820年ごろに使われ始めたと言われています。 | Kikkoman's name is written 亀甲萬: kikkō is the tortoise-shell pattern, and its hexagon mark is said to have been first used around 1820. |
 | `kikko-hanabishi` name | 亀甲花菱 (きっこうはなびし) | Flower lozenge in a roundel and tortoise shell |
@@ -2801,6 +2807,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsuwari-kumiawase-kikko` source, place | 左頁、三段目、右から三列目「三ッワリ組合亀甲」 | left page, third row, third column from the right: 三ッワリ組合亀甲 |
 | `shippo` name | 七宝 (しっぽう) | Seven treasures |
 | `shippo` construction | 一つの円に、斜めの方向の外側から、より大きな円の弧を四つ引きます。弧はそれぞれ円からレンズ形を切り出し、四つのレンズ形は上下左右で先を合わせ、そこに小さな円を置きます。中央には、辺のくぼんだ四つ先の星形が白く残ります。 | A circle, and four arcs of a wider circle struck from outside it on the diagonals. Each cuts a lens from the circle, and the four lenses meet point to point at the top, the bottom and the two sides, where a small disc stands; the middle is left as a four-pointed star with hollow sides. |
+| `shippo` source, place | 左頁、二段目、右から三列目「七宝」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | left page, second row, third column counted from the right: 七宝 (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) |
 | `mitsu-shippo-tsunagi-wachigai` name | 三つ七宝繋ぎ輪違い (みつしっぽうつなぎわちがい) | Three joined seven treasures |
 | `mitsu-shippo-tsunagi-wachigai` construction | 同じ幅のコンパスで、上に一つ、下に二つの円を描きます。下の二つは触れ合い、上の円は左右の円とレンズ形を一つずつ共有します。同じ大きさの円で残りのレンズ形を作り、四つの先がある白い部分を三つ残します。 | Three circles of one compass width, one above two. The lower circles just touch. The top circle shares a lens with either neighbour. Equal circles form the remaining lenses and leave three four-pointed white openings. |
 | `mitsu-shippo-tsunagi-wachigai` source, place | 左頁、三段目、右から四列目「三ッ七宝つなぎ輪違」（寸法を測り、コンパスと定規で描いたもの） | left page, row 3, fourth column from the right: 三ッ七宝つなぎ輪違 (measured, and drawn with compass and ruler) |
@@ -2809,6 +2816,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `shippo-hanabishi` source, place | 左頁、三段目、右から三列目「七宝花びし」（寸法を測り、コンパスと定規で描いたもの） | left page, row 3, third column from the right: 七宝花びし (measured, and drawn with compass and ruler) |
 | `janome` name | 蛇の目 (じゃのめ) | Snake's eye |
 | `janome` construction | 太い輪です。円の中央に丸い穴をあけ、穴の直径を円の10分の4にします。 | A thick ring: a disc with a round hole in the middle, the hole four tenths of the disc across. |
+| `janome` source, place | 左頁、二段目、右から一列目「じやの目」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | left page, second row, first column counted from the right: じやの目 (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) |
 | `janome` family | 加藤 (かとう) | Kato |
 | `mitsuwari-kage-janome` name | 三つ割り陰蛇の目 (みつわりかげじゃのめ) | Three-part shadow snake's eye |
 | `mitsuwari-kage-janome` construction | 円を描き、その円周に三分の一回転ごとに三つの点を取ります。それぞれの点を中心に大小二つの円を描き、三つの円をすべて細い線で墨入れします。大小の円は、はじめの円の内側だけを描きます。 | Strike a circle and mark three points on it a third of a turn apart. About each point strike two circles, a large one and a small one, and ink all three circles as thin lines, the large and small ones only inside the first. |
@@ -2830,6 +2838,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsuwari-kurusu` source, place | 左頁、一段目、右から一列目「三ッワリくるす」（寸法を測り、コンパスと定規で描いたもの） | left page, row 1, first column from the right: 三ッワリくるす (measured, and drawn with compass and ruler) |
 | `maru-ni-juji` name | 丸に十字 (まるにじゅうじ) | Cross in a circle |
 | `maru-ni-juji` construction | 十字の四本の腕を輪まで伸ばし、腕の太さを輪と同じ（直径の約10分の1）にします。 | A cross whose four arms reach the ring, the arms as thick as the ring, which is about a tenth of the diameter. |
+| `maru-ni-juji` source, place | 左頁、四段目、右から二列目「丸ニ十文字」（同じ紋。丸に十文字もこの図をもとに描いています。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | left page, fourth row, second column counted from the right: 丸ニ十文字 (the same crest; maru-ni-jumonji is also drawn from this cell; the drawing was compared with this cell on 2026-12-06, not measured from it) |
 | `maru-ni-juji` family | 島津 (しまづ) | Shimazu |
 | `maru-ni-jumonji` name | 丸に十文字 (まるにじゅうもんじ) | Plain cross in a circle |
 | `maru-ni-jumonji` construction | 直径の約10分の1の太さの輪に、四本の腕が輪までのびる十字を置きます。輪と十字は一つの黒い形になり、腕の縁二本と輪の内側の円の弧にかこまれた白い四つの部分が残ります。腕の太さは外円の半径の約0.36です。 | A cross whose four arms run out into a ring about a tenth of the diameter thick, so the ring and the cross are one black piece and four white quadrants are left, each between two arm edges and an arc of the ring's inner circle. The arms are 0.36 of the outer radius across. |
@@ -2975,6 +2984,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-hikiryo` construction | 横棒を三本並べます。真ん中の棒の太さは幅の0.26、外の二本は0.27で、間に0.018の細い白を残します。縦の直線二本と横の直線六本を端から端まで引き、外側の角は外円の上に置きます。 | Three level bars, the middle one 0.26 of the width high and the outer two 0.27, a white of 0.018 between them. Two upright and six level lines are ruled full length; the outer corners stand on the outer circle. |
 | `ni-hikiryo` name | 丸に二つ引両 (まるにふたつひきりょう) | Two bars in a circle |
 | `ni-hikiryo` construction | 直径の約10分の1の太さの輪に、横棒を二本渡します。棒は、間の白より少し太くします。 | Two level bars across a ring about a tenth of the diameter thick, each bar a little thicker than the white between them. |
+| `ni-hikiryo` source, place | 左頁、四段目、右から三列目「七ッワリ二ッ引」（輪に二本の棒。名前には「七ッワリ」とあります。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | left page, fourth row, third column counted from the right: 七ッワリ二ッ引 (a ring and two bars; the label says divided in seven; the drawing was compared with this cell on 2026-12-06, not measured from it) |
 | `ni-hikiryo` family | 足利 (あしかが) | Ashikaga |
 | `maru-ni-hanare-mitsu-hikiryo` name | 丸に離れ三つ引両 (まるにはなれみつひきりょう) | Three separate bars in a circle |
 | `maru-ni-hanare-mitsu-hikiryo` construction | 水平な棒を三本、間に17.5の白をはさんで並べます。真ん中の棒は高さ35、上下の棒は32.5です。直径の約10分の1の太さの輪の内側に収め、棒の両端は、輪の5.7内側にある一つの円の弧で、輪には触れません。水平の直線六本を端から端まで引きます。 | Three level bars, the middle one 35 high and the others 32.5, 17.5 of white between them, standing clear of a ring about a tenth of the diameter thick: each bar's ends are arcs of one circle 5.7 inside the ring. Six level lines are ruled full length. |
@@ -3039,6 +3049,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kasane-sangai-bishi` source, place | 左頁、一段目、右から二列目「重ね三ッひし」（ひし形三つの重なり。寸法を測り、コンパスと定規で描いたもの） | left page, first row, second column counted from the right: 重ね三ッひし (three lozenges one over another; measured, and drawn with compass and ruler) |
 | `takeda-bishi` name | 武田菱 (たけだびし) | Takeda lozenges |
 | `takeda-bishi` construction | 横3に対して縦2の菱形を、辺と平行な細い白い十字で、同じ形の四つの菱に分けます。 | A lozenge three wide to two high, cut into four like lozenges by a narrow white cross that runs parallel to its sides. |
+| `takeda-bishi` source, place | 右頁、四段目、右から二列目「丸に武田ひし」（輪を除いた菱の部分。割菱と同じ図柄。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | right page, fourth row, second column counted from the right: 丸に武田ひし (the lozenges without the ring; the same motif as wari-bishi; the drawing was compared with this cell on 2026-12-06, not measured from it) |
 | `takeda-bishi` family | 武田 (たけだ) | Takeda |
 | `wari-bishi` name | 割菱 (わりびし) | Split lozenge |
 | `wari-bishi` construction | 横5に対して縦4の菱形を、辺と平行な細い白い十字で、同じ形の四つの菱に分けます。左右の角は外円の上、上下の角は外円の5分の4の円の上にあります。直線は十本、端から端まで引きます。中心を通る縦と横の線、四つの辺、二本の白い帯それぞれの両側の線です。 | A lozenge five wide to four high, cut into four like lozenges by a narrow white cross that runs along its sides. Its side corners stand on the outer circle, and its top and bottom corners on a circle four fifths of it. Ten lines are ruled full length: the two through the centre, the four sides, and the two edges of each white band. |
@@ -3104,6 +3115,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yotsu-kumiai-manji` source, place | 右頁、三段目、右から二列目「四ッ組合まんじ」（寸法を測り、コンパスと定規で描いたもの） | right page, row 3, second column from the right: 四ッ組合まんじ (measured, and drawn with compass and ruler) |
 | `yotsume-yui` name | 四つ目結 (よつめゆい) | Four eyes |
 | `yotsume-yui` construction | 角で立てた正方形を四つ、細い白い十字で分けて正方形に並べ、それぞれの中央に小さな四角い目をあけます。 | Four squares stood on their corners in a square, a narrow white cross between them, and a small square eye in the middle of each. |
+| `yotsume-yui` source, place | 左頁、三段目、右から三列目「□ん四ッ目」（最初の一文字は読み切れていません。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | left page, third row, third column counted from the right: □ん四ッ目 (the first character of the label is not read for certain; the drawing was compared with this cell on 2026-12-06, not measured from it) |
 | `yotsume-yui` family | 佐々木 (ささき) | Sasaki |
 | `yotsume-yui` family | 京極 (きょうごく) | Kyogoku |
 | `mitsume` name | 三つ目 (みつめ) | Three eyes |
@@ -3207,6 +3219,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kage-wa` source, place | 右頁、三段目、右から四列目「陰輪」（寸法を測り、コンパスと定規で描いたもの） | right page, row 3, fourth column from the right: 陰輪 (measured, and drawn with compass and ruler) |
 | `wachigai` name | 輪違い (わちがい) | Linked rings |
 | `wachigai` construction | 同じ大きさの輪を二つ、中心を直径の3分の1強だけ離して重ね、二か所の交点で、一方は上、もう一方は下を通します。 | Two equal rings whose centres are a little over a third of the diameter apart; each passes over the other at one crossing and under it at the other. |
+| `wachigai` source, place | 右頁、二段目、右から一列目「丸に輪ちがひ」（外の輪を除いた二つの輪。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | right page, second row, first column counted from the right: 丸に輪ちがひ (the two rings without the outer ring; the drawing was compared with this cell on 2026-12-06, not measured from it) |
 | `wachigai` family | 板倉 (いたくら) | Itakura |
 | `wachigai` family | 畠山 (はたけやま) | Hatakeyama |
 | `wachigai-ju` name | 輪違い十 (わちがいじゅう) | Linked-ring cross |

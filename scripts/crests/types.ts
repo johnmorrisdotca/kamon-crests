@@ -81,4 +81,6 @@ export interface BookSource {
   read: string;
   /** For a crest struck with compass and ruler whose proportions were measured from the page: the provenance says "Measured from", not "Drawn from". */
   measured?: true;
+  /** For a crest drawn from its own construction that was only set beside this cell, with no number taken from it: the provenance says "Compared with", not "Drawn from". */
+  compared?: true;
 }
