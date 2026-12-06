@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **三つ星 (`mitsu-boshi`) is redrawn from its own cell** in frame 9 of the 1892 crest book (三ッほし, left page, second row, fourth column from the right): the three discs now touch one another, as the print's three circles do, where a narrow white lay between them, and their proportions come from the book in place of a present-day picture.
+
 ## [1.5.0] - 2026-12-07
 
 ### Added

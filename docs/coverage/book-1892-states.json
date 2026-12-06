@@ -671,7 +671,10 @@
       "status": "missing"
     },
     "9-L-2-4": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-boshi"
+      ]
     },
     "9-L-3-1": {
       "status": "held"
@@ -6564,9 +6567,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 879,
+      "drawn": 880,
       "missing": 334,
-      "held": 83
+      "held": 82
     },
     "frames": {
       "5": {
@@ -6595,9 +6598,9 @@
       },
       "9": {
         "cells": 32,
-        "drawn": 16,
+        "drawn": 17,
         "missing": 11,
-        "held": 5
+        "held": 4
       },
       "10": {
         "cells": 32,
@@ -6867,9 +6870,9 @@
       },
       "9L": {
         "cells": 16,
-        "drawn": 5,
+        "drawn": 6,
         "missing": 8,
-        "held": 3
+        "held": 2
       },
       "10R": {
         "cells": 16,
