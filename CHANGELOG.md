@@ -52,7 +52,7 @@ All notable changes to this project are written here. The format follows
 
 - **The clematis family's base form is now 鉄線 (`tessen`), the plain six-petal clematis,** in place of 八重鉄線 (`yae-tessen`). The family's crests are listed and described from the plain form; no drawing changes.
 
-- **Construction rule 16: what may be evened out.** `docs/construction-rules.md` now says when a crest's repeated parts may be made exact where the hand-cut 1892 print is uneven, and when a cell is left undrawn instead; it is checked on the sheet.
+- **Construction rule 16: repeats are exact.** `docs/construction-rules.md` now says that a part a crest repeats is drawn exactly the same each time (equal turns, exact mirrors, equal sizes and spacing), that the hand-cut 1892 print's unevenness is not copied, and that the intent is read from the cell and stated in the crest's note; it is checked on the sheet.
 
 - **橘 (`tachibana`).** Redrawn from frame 20 of the 1892 crest book as a compass-and-ruler construction, so it now draws itself step by step: the fruit is a circle with two shoulder circles inside it, and every leaf edge and segment line is an arc. It stands a little larger and exactly symmetric, the fruit is rounder, and the space between the stem, each twig and each lower leaf is now open where it was filled. It is no longer marked `redrawing`.
 
