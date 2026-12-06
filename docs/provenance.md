@@ -10061,6 +10061,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 24 guides, 14 shapes, 50 steps.
 
+## Three-armed floral cross in a ring · 三つクルス (`mitsu-kurusu`)
+
+Built as クルス, with three arms. A ring with a crowned cap standing out from it on each arm. Inside, three arms flare from a round hub to the ring, each between two mirrored arcs of one large circle. Between them stand three broad petals with stepped, notched ends and a point on their middle; each petal's sides are the arms' circles struck a little smaller, so a white line of even width parts petal from arm, and a white lens runs down each petal from near the hub.
+
+クルスと同じ作り方で、腕を三本にしたものです。輪の外に、腕の先ごとに冠の形の飾りを立てます。内側には、丸い芯から輪まで、大きな円の弧を左右対称に二本ずつ使って、先へ行くほど広がる腕を三本伸ばします。その間に、先が段になって切れ込み、まん中がとがった幅広い花びらを三枚置きます。花びらの両わきは、腕と同じ円を少し小さくして描きます。そのため、腕との間に同じ幅の白い線が残ります。花びらの中には、芯のそばから先へ向かって、白いレンズ形を入れます。
+
+Measured: Measured from the book's cell, in its pixels, about the ring's centre, which the hub shares (1.77 pixels to one of the package's units, as クルス). The ring's two printed lines stand 130 and 112 out, so the ring is drawn black from 63.2 to 73.4, and the hub is 23 in radius (13). Each petal's end runs from a corner about 100 out, 51 degrees off its middle, in to a notch about 86 out at 27 degrees, out to a shoulder about 96 out at 20 degrees, and to a point about 110 out on its middle (56.4, 48.3, 54.2 and 61, the point kept inside the ring's white). A white lens runs down each petal from 13 to 34 units, where the print's runs from about 23 to 60 pixels. The arms and the white beside them are クルス's. Each cap is read from the top one: side points about 57 across the cap's middle and 148 out, flat shoulders about 151 out, and a round dome between them about 35 across rising to 166 out, on a foot about 35 across at the ring (points at 32 across and 83.4 out, shoulders 10 across and 85.5 out, the dome's top 93.6, the foot 20 across). The three places are made alike: the print's two lower caps reach about 8 pixels farther than the top one and lean outwards, and its three petals differ by up to about 4 pixels. The ring is the cell's ring, part of the cross with the caps outside it, not the package's 丸 ring (rule 6).
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 28, left page, second row, first column from the right: 三ッくるす (measured, and drawn with compass and ruler) (左頁、二段目、右から一列目「三ッくるす」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-07.
+
+24 guides, 11 shapes, 50 steps.
+
 ## Three divided floral crosses · 三つ割りクルス (`mitsuwari-kurusu`)
 
 Strike the round field and draw three pairs of arcs about centres on its rim. Leave the petal seams, the three central darts and the three small rim darts white.

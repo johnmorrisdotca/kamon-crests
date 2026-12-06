@@ -3762,7 +3762,10 @@
       ]
     },
     "28-L-2-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-kurusu"
+      ]
     },
     "28-L-2-2": {
       "status": "drawn",
@@ -6610,8 +6613,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 887,
-      "missing": 327,
+      "drawn": 888,
+      "missing": 326,
       "held": 82
     },
     "frames": {
@@ -6755,8 +6758,8 @@
       },
       "28": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 6,
+        "drawn": 26,
+        "missing": 5,
         "held": 1
       },
       "29": {
@@ -7141,8 +7144,8 @@
       },
       "28L": {
         "cells": 16,
-        "drawn": 14,
-        "missing": 2,
+        "drawn": 15,
+        "missing": 1,
         "held": 0
       },
       "29R": {

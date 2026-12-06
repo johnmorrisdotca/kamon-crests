@@ -20,6 +20,8 @@ All notable changes to this project are written here. The format follows
 
 - **陰五七桐 (`kage-goshichi-no-kiri`), a variant.** 五七桐 drawn all in outline, the way 陰五三桐 is: every leaf, bud and the joint a thread-weight line inside its own edge, each bud outlined as one shape, the midribs and veins lines of the same width. The book has no paulownia in outline. Its steps were over the 50 KB limit before the smaller steps modules below.
 
+- **三つクルス (`mitsu-kurusu`), three-armed floral cross in a ring.** クルス's build with three arms, three broad petals with notched, pointed ends and three crowned caps, its ring and petals measured from its own cell in frame 28 of the 1892 crest book (三ッくるす, left page, second row, first column from the right).
+
 ### Changed
 
 - **Smaller steps modules.** Each crest's `/steps/<id>` module now writes its guides in short form when that is smaller (a circle as its centre, radius, width number, part and unit; a line as its path, part and unit) and leaves its steps to `stepsOf` when they are the ones it lays out. The construction a module exports is the same, record for record: the build opens each module and checks it, and every crest's finished picture and every frame of its steps are unchanged. The steps modules together fell from 11.3 MB to 7.4 MB, and the largest from 49.9 KB to 39.0 KB, under the 50 KB limit with room to spare.
