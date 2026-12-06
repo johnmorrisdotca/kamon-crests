@@ -372,6 +372,7 @@ export const maruNiWachigai = defineCrest({
 
 export const mitsuBoshi = defineCrest({
   id: "mitsu-boshi",
+  measured: "Measured from the book's cell, in its pixels, at the middle of the printed lines, each circle fitted by least squares: the three circles are 65.1, 65.2 and 65.3 in radius, and their centres stand 131.7, 136.8 and 131.4 apart, where two radii make 130.4, so each circle touches the other two (the widest white, 6.4, is the print's wobble). The print's lower pair leans 3 degrees. The drawing makes the three equal and each touching the other two, one straight up, so their centres are alternate points of the circle of 0.536 and each disc is 0.464 across the radius of the circle through their outer edges.",
   name: { en: "Three stars", ja: "三つ星" },
   reading: "みつぼし",
   romaji: "mitsuboshi",
@@ -380,12 +381,14 @@ export const mitsuBoshi = defineCrest({
   families: [],
   aliases: ["three stars", "three discs", "mitsuboshi"],
   construction: {
-    en: "Three discs of one size set like the character 品, one above two: their centres are alternate points of the circle of 0.56, the compass stepped round it from the top, and each disc is 0.44 across the radius, so a narrow white lies between neighbours and all three touch the outer circle.",
-    ja: "同じ大きさの円を三つ、品の字に並べます（上に一つ、下に二つ）。中心は、半径0.56の円の上に、コンパスを同じ幅のまま12時から時計回りに進めて印をつけた六つの点のうち、一つおきの三点です。円の半径は0.44で、となり合う円の間に細い白を残し、三つとも外円に接します。",
+    en: "Three discs of one size set like the character 品, one above two, each touching the other two: their centres are alternate points of a circle, the compass stepped round it from the top, and each disc's radius is half the distance between two of those points, so each pair touches at one point and all three reach the outer circle.",
+    ja: "同じ大きさの円を三つ、品の字に並べます（上に一つ、下に二つ）。どの円も、ほかの二つとふれ合います。中心は、ひとつの円周上に、コンパスを同じ幅のまま12時から時計回りに進めて印をつけた六つの点のうち、一つおきの三点です。円の半径は、その三点のうち二点の間の長さの半分なので、どの二つの円も一点で接し、三つとも外円に届きます。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 9, place: { en: "left page, second row, fourth column counted from the right: 三ッほし (measured, and drawn with compass and ruler)", ja: "左頁、二段目、右から四列目「三ッほし」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-07", measured: true },
   build(c) {
-    // Proportions measured from a public picture of the crest (Wikimedia Commons, Japanese Crest Mitu Hosi): discs 0.44 of the circle through their outer edges, their centres 0.56 out.
-    discsBuild(c, "star", R, { n: 3, ring: 56, r: 44 });
+    // Three equal circles that each touch the other two: their centres make an equilateral triangle whose side is two radii.
+    const r = 100 / (1 + 2 / Math.sqrt(3));
+    discsBuild(c, "star", R, { n: 3, ring: (2 * r) / Math.sqrt(3), r });
   },
 });
 
