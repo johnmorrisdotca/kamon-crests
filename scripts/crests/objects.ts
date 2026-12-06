@@ -99,6 +99,27 @@ export const hinomaruOgi = defineCrest({
   },
 });
 
+export const maruNiHinomaruOgi = defineCrest({
+  id: "maru-ni-hinomaru-ogi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 35, where the book prints its fans, has 五本骨日の丸扇 (right page, third row, fourth column) with no ring, and no sun-disc fan in a ring. The motif is the package's 日の丸扇 hinomaru-ogi, measured from that cell, set in the package's medium ring (rule 6) the way 丸に五本骨扇 sets the plain fan: the smallest circle round the fan stands a narrow white line inside the ring.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の扇が並ぶ35コマには「五本骨日の丸扇」（右頁、三段目、右から四列目）がありますが、輪はなく、輪に入った日の丸扇もありません。図柄は、その図から測った、このパッケージの「日の丸扇」です。「丸に五本骨扇」と同じように、このパッケージの中輪（ルール6）に入れ、扇がちょうど収まる最小の円を、輪から細い白線一本分だけ離しています。",
+  },
+  name: { en: "Sun-disc fan in a circle", ja: "丸に日の丸扇" },
+  reading: "まるにひのまるおうぎ",
+  romaji: "maru ni hinomaru ōgi",
+  frame: "ring-medium",
+  motifs: hinomaruOgi.motifs,
+  families: [],
+  aliases: ["hinomaru fan in a ring", "fan with sun in a circle"],
+  construction: { en: "The sun-disc fan set in a ring about a tenth of the diameter thick, the smallest circle round the fan a narrow white line from the ring.", ja: "直径の約10分の1の太さの輪の中に、日の丸扇を置きます。扇がちょうど収まる最小の円を、輪から細い白線一本分だけ離します。" },
+  source: hinomaruOgi.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    gohonOgiBuild(c, "fan", inner - RING_GAP, "sun-disc");
+  },
+});
+
 export const gohonboneOgi = defineCrest({
   id: "gohonbone-ogi",
   variantSource: {

@@ -258,6 +258,27 @@ export const yaeKikyo = defineCrest({
   },
 });
 
+export const maruNiYaeKikyo = defineCrest({
+  id: "maru-ni-yae-kikyo",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frames 40 and 41, where the book prints its balloon flowers, have 八重ききやう (frame 40, right page, second row, fourth column) with no ring and one balloon flower seen from the side in a ring (丸に一ッききやう, frame 41, right page, first row, fourth column), but not the double flower in a ring. The motif is the package's 八重桔梗 yae-kikyo, measured from its cell, unchanged but for its size, in the package's medium ring (rule 6), the white inside the ring kept. The front petals' tips touch that white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の桔梗が並ぶ40・41コマには、輪のない「八重ききやう」（40コマ、右頁、二段目、右から四列目）と、横から見た桔梗を一つ輪に入れたもの（「丸に一ッききやう」、41コマ、右頁、一段目、右から四列目）はありますが、輪に入った八重桔梗はありません。図柄は、紋帳の「八重ききやう」から測った、このパッケージの「八重桔梗」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。手前の花びらの先が、輪の内側の白に接しています。",
+  },
+  name: { en: "Double balloon flower in a circle", ja: "丸に八重桔梗" },
+  reading: "まるにやえききょう",
+  romaji: "maru ni yae kikyō",
+  frame: "ring-medium",
+  motifs: yaeKikyo.motifs,
+  families: [],
+  aliases: ["double bellflower in a ring", "yae bellflower in a circle"],
+  construction: { en: "The double balloon flower scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "八重桔梗を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: yaeKikyo.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    yaeKikyoBuild(c, inner - RING_GAP);
+  },
+});
+
 export const kenKikyo = defineCrest({
   id: "ken-kikyo",
   name: { en: "Sword balloon flower", ja: "剣桔梗" },

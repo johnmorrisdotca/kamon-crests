@@ -45,6 +45,28 @@ export const fundo = defineCrest({
   },
 });
 
+export const maruNiFundo = defineCrest({
+  id: "maru-ni-fundo",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frames 32 and 33, where the book prints its scale weights, have the plain weight (ふんどう, frame 32, left page, fourth row, fourth column) and a flowered weight in a ring (丸に花ふんどう, frame 33, right page, second row, first column), but not the plain weight in a ring. The motif is the package's 分銅 fundo, measured from its cell, unchanged but for its size, in the package's medium ring (rule 6), the white inside the ring kept. The disc's top and bottom, its farthest points from the centre, touch that white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の分銅が並ぶ32・33コマには、分銅だけのもの（「ふんどう」、32コマ、左頁、四段目、右から四列目）と、輪に入った花分銅（「丸に花ふんどう」、33コマ、右頁、二段目、右から一列目）はありますが、輪に入った分銅はありません。図柄は、紋帳の「ふんどう」から測った、このパッケージの「分銅」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。円の上と下の端（中心からいちばん遠いところ）が、輪の内側の白に接しています。",
+  },
+  name: { en: "Scale weight in a circle", ja: "丸に分銅" },
+  reading: "まるにふんどう",
+  romaji: "maru ni fundō",
+  frame: "ring-medium",
+  motifs: fundo.motifs,
+  families: [],
+  aliases: ["balance weight in a ring", "weight in a circle", "maru ni fundou"],
+  construction: { en: "The scale weight scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "分銅を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: fundo.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / R);
+    fundo.build(c);
+  },
+});
+
 export const wariBishi = defineCrest({
   id: "wari-bishi",
   measured: "Measured from the book's cell 丸に武田ひし (the same four lozenges inside a ring), in its pixels, the outer edge of the ring 149.6 from the centre. The lozenge's side corners stand 122 from the centre and its top and bottom corners 97 (outer edges of the printed lines): 0.815 and 0.648 of the ring's radius, 0.80 high to wide. The white between two lozenges is 7.5 across from the middle of one printed line to the middle of the other. The cell's ring and lozenge are a little off round and off square; the drawing makes the lozenge symmetric and, with no ring, puts its side corners on the outer circle at the same shape, four lozenges 5 wide to 4 high.",

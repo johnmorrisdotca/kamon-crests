@@ -5,6 +5,7 @@ import { igetaBuild, kagomeBuild, takedaBuild, wachigaiBuild } from "./drawn/pla
 import { nagatoMitsuBoshiIchiBuild } from "./drawn/hoshi.ts";
 import { C0, CX, CY, Path, R, circle, lerp, ngonPoints, poly } from "../construct/geo.ts";
 import type { V } from "../construct/compass.ts";
+import type { Builder } from "../construct/builder.ts";
 import { SHINSEN_MONCHO, READ } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 
@@ -81,6 +82,22 @@ export const ichimonjiMitsuboshi = defineCrest({
   build: nagatoMitsuBoshiIchiBuild,
 });
 
+/** 六文銭's coins, `k` page units to one of the book's: a coin's radius is 24, its white ring runs from 19 to 22, and its hole is 16 square. */
+const rokuMonSenBuild = (c: Builder, k: number): void => {
+  const at = (x: number, y: number): V => [CX + x * k, CY - y * k];
+  for (const y of [24, -24]) c.guideLine(at(-48, y), at(48, y));
+  for (const x of [-48, 0, 48]) c.guideLine(at(x, -24), at(x, 24));
+  // Clockwise from the top: the coin above the centre and the one at the top right are each built in full; the other four are built where they stand.
+  const places: [number, number][] = [[0, 24], [48, 24], [48, -24], [0, -24], [-48, -24], [-48, 24]];
+  places.forEach(([x, y], i) => {
+    const m = at(x, y);
+    if (i < 2) for (const r of [24, 22, 19]) c.guideCircle(m, r * k);
+    const hole = at(x - 8, y + 8);
+    const far = at(x + 8, y - 8);
+    c.group(() => c.fill("coin", circle(m, 24 * k).join(circle(m, 22 * k)).join(circle(m, 19 * k)).join(rect(hole[0], hole[1], far[0], far[1])), "evenodd"));
+  });
+};
+
 export const rokumonsen = defineCrest({
   id: "roku-mon-sen",
   name: { en: "Six coins", ja: "六文銭" },
@@ -90,26 +107,38 @@ export const rokumonsen = defineCrest({
   motifs: [{ motif: "coin", count: 6, arrangement: "rows" }],
   families: [fam("Sanada", "真田", "さなだ")],
   aliases: ["six mon", "rokumon-sen", "sanada coins", "Rokumonsen", "Sanada crest"],
+  source: { ...SHINSEN_MONCHO, frame: 45, place: { en: "right page, third row, second column from the right: 六文銭 (measured, and drawn with compass and ruler)", ja: "右頁、三段目、右から二列目「六文銭」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-07", measured: true },
   measured: "The six coins of the 1892 crest book (frame 45, row 3, column 3 from the left of the right page), each ring fitted by least squares: a coin's outer circle line of radius 51.7 and its inner one of 41.0, the lines 4.7 thick so that the edge is at 54, the centres 105.7 apart so that the coins touch, and the square 32 across its outer edge. Here a coin's radius is 24: a rim 2 thick, the white between the book's two circles from 19 to 22, and the hole 16 across, a third of the coin.",
   construction: {
     en: "Six coins in two rows of three, each touching its neighbours. A coin is a disc with a narrow white ring inside its edge, a black rim outside it, and a square hole a third of its width.",
     ja: "円形の銭を二段に三枚ずつ、隣どうしが接するように並べます。銭は黒い円で、縁の内側に細い白い輪を入れ、その外側が黒い縁になります。中央には、幅の3分の1の四角い穴をあけます。",
   },
   build(c) {
-    // One unit is 1.2 of the page's: a coin's radius is 24, its white ring runs from 19 to 22, and its hole is 16 square.
-    const k = 1.2;
-    const at = (x: number, y: number): V => [CX + x * k, CY - y * k];
-    for (const y of [24, -24]) c.guideLine(at(-48, y), at(48, y));
-    for (const x of [-48, 0, 48]) c.guideLine(at(x, -24), at(x, 24));
-    // Clockwise from the top: the coin above the centre and the one at the top right are each built in full; the other four are built where they stand.
-    const places: [number, number][] = [[0, 24], [48, 24], [48, -24], [0, -24], [-48, -24], [-48, 24]];
-    places.forEach(([x, y], i) => {
-      const m = at(x, y);
-      if (i < 2) for (const r of [24, 22, 19]) c.guideCircle(m, r * k);
-      const hole = at(x - 8, y + 8);
-      const far = at(x + 8, y - 8);
-      c.group(() => c.fill("coin", circle(m, 24 * k).join(circle(m, 22 * k)).join(circle(m, 19 * k)).join(rect(hole[0], hole[1], far[0], far[1])), "evenodd"));
-    });
+    // One unit is 1.2 of the page's.
+    rokuMonSenBuild(c, 1.2);
+  },
+});
+
+export const maruNiRokuMonSen = defineCrest({
+  id: "maru-ni-roku-mon-sen",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 45, where the book prints its coins, has 六文銭 (right page, third row, second column) with no ring, and none of its coin crests is in a ring. The motif is the package's 六文銭 roku-mon-sen, measured from that cell, unchanged but for its size, in the package's medium ring (rule 6), the white inside the ring kept. The outer edges of the four corner coins, the farthest points from the centre, stand at that white, 0.4 inside it, so that every circle is a whole number of hundredths.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の銭が並ぶ45コマには「六文銭」（右頁、三段目、右から二列目）がありますが、輪はなく、輪に入った銭の紋もありません。図柄は、紋帳の「六文銭」から測った、このパッケージの「六文銭」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。四すみの銭の外の縁（中心からいちばん遠いところ）は、輪の内側の白から0.4だけ内側にあります。どの円の大きさも100分の1単位の整数になるようにするためです。",
+  },
+  name: { en: "Six coins in a circle", ja: "丸に六文銭" },
+  reading: "まるにろくもんせん",
+  romaji: "maru ni rokumonsen",
+  frame: "ring-medium",
+  motifs: rokumonsen.motifs,
+  families: [],
+  aliases: ["six mon in a ring", "six coins in a ring", "maru ni rokumon-sen"],
+  construction: { en: "The six coins scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "六文銭を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: rokumonsen.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    // The corner coins reach their centre's 48 by 24 plus a radius of 24. The scale is the largest whole hundredth that keeps them
+    // inside the ring's white, so every circle and the holes fall on the page's hundredths.
+    rokuMonSenBuild(c, Math.floor((100 * (inner - RING_GAP)) / (Math.hypot(48, 24) + 24)) / 100);
   },
 });
 
