@@ -102,6 +102,24 @@ const leafOutlines = (leaf: Leaf, f: Frame, halves: (1 | -1)[]): Piece[] => [
   ]),
 ];
 
+/** Whether a point of the leaf's frame is ink in its outline form: a band `w` wide inside its edge, and its midrib and veins each a line `w` wide. */
+const leafLine = (leaf: Leaf, q: V, w: number): boolean => {
+  if (!leafOutline(leaf, q)) return false;
+  if (!leafOutline(leaf, q, -w) || Math.abs(q[0]) < w / 2) return true;
+  const side = q[0] > 0 ? 1 : -1;
+
+  return leaf.veins.some((vein, i) => vlen(q) < leaf.stops[i] && Math.abs(vdist([vein.c[0] * side, vein.c[1]], q) - vein.r) < w / 2);
+};
+/** Every circle and line a whole leaf in outline is cut from: its outline, the same circles `w` smaller, its midrib's two lines and its veins' circles. */
+const leafLines = (leaf: Leaf, f: Frame, w: number): Piece[] => [
+  ...outlineCircles(leaf).flatMap((circ) => [whole(placed(f, circ)), whole(placed(f, grown(circ, -w)))]),
+  ...leaf.stops.map((r) => whole(placed(f, at(0, 0, r)))),
+  ...[1, -1].flatMap((side) => [
+    seg(out(f, [(side * w) / 2, 30]), out(f, [(side * w) / 2, -130])),
+    ...leaf.veins.flatMap((vein) => [whole(placed(f, at(vein.c[0] * side, vein.c[1], vein.r - w / 2))), whole(placed(f, at(vein.c[0] * side, vein.c[1], vein.r + w / 2)))]),
+  ]),
+];
+
 /** The middle leaf hangs from the joint. */
 const MIDDLE: Frame = { o: J, turn: 0 };
 /**
@@ -169,6 +187,22 @@ const spikeOutlines = (spike: Spike): Piece[] =>
     ];
   });
 
+/** The buds of a spike, each the discs it is made of, left of the axis. */
+const budsOf = (spike: Spike): Circle[][] => [spike.top, ...spike.florets.map((one) => one.bud)];
+/** Whether a point is ink with the buds in outline, a band `w` wide inside each bud's edge; the stalk and side stems stay solid and stop at the bud's line. */
+const spikeLine = (spike: Spike, p: V, w: number): boolean => {
+  const q: V = [-Math.abs(p[0] - spike.x), p[1]];
+  const buds = budsOf(spike).flat();
+  if (buds.some((disc) => within(disc, q))) return !buds.some((disc) => within(disc, q, -w));
+
+  return spikeInk(spike, p);
+};
+/** Every circle and line a spike in outline is cut from: the solid spike's, and each bud's discs `w` smaller. */
+const spikeLines = (spike: Spike, w: number): Piece[] => [
+  ...spikeOutlines(spike),
+  ...[-1, 1].flatMap((side) => (side === -1 ? budsOf(spike).flat() : [...spike.top.slice(1), ...spike.florets.flatMap((one) => one.bud)]).map((disc) => whole(at(spike.x + side * disc.c[0], disc.c[1], disc.r - w)))),
+];
+
 export interface KiriCounts {
   middle: Spike;
   side: Spike;
@@ -218,6 +252,33 @@ const kiriPieces = (counts: KiriCounts, place: KiriPlace = {}): { here: Placing;
   };
 };
 
+/**
+ * The paulownia in outline, its pieces in the order they are inked: the middle spike, the joint's ring and the whole middle leaf
+ * (its midrib now a line, not a white gap, so the leaf is one piece), then each half's side spike and side leaf. Every circle of
+ * an outline is one of the solid paulownia's, or one of the same centre `w` smaller.
+ */
+const kiriLinePieces = (counts: KiriCounts, line: number, place: KiriPlace = {}): { here: Placing; steps: Path[][] } => {
+  const k = (R / 100) * (place.size ?? 1);
+  const w = line / k;
+  const here: Placing = { k, ...(place.at === undefined ? {} : { at: place.at }), ...(place.turn === undefined ? {} : { turn: place.turn }) };
+  const there: Placing = { ...here, mirror: true };
+  const { middle, side } = counts;
+  const underLeaf = (p: V): boolean => leafOutline(SMALL, into(LEFT, p), OVER);
+  const sideLeafEdge = outlineCircles(SMALL).map((circ) => whole(placed(LEFT, grown(circ, OVER))));
+  const bigLeafEdge = (p: V): boolean => leafOutline(BIG, into(MIDDLE, p), OVER);
+  const bigEdgeCircles = outlineCircles(BIG).map((circ) => whole(placed(MIDDLE, grown(circ, OVER))));
+  const middleSpike = carveWhere([...spikeLines(middle, w), whole(KNOT_GAP), ...bigEdgeCircles], (p) => !within(KNOT_GAP, p) && !bigLeafEdge(p) && spikeLine(middle, p, w));
+  const sideSpike = carveWhere([...spikeLines(side, w), ...sideLeafEdge], (p) => !underLeaf(p) && spikeLine(side, p, w));
+  const knot = carveWhere([whole(KNOT), whole(grown(KNOT, -w))], (p) => within(KNOT, p) && !within(KNOT, p, -w));
+  const middleLeafLine = carveWhere([...leafLines(BIG, MIDDLE, w), whole(KNOT_GAP)], (p) => !within(KNOT_GAP, p) && leafLine(BIG, into(MIDDLE, p), w));
+  const sideLeafLine = carveWhere([...leafLines(SMALL, LEFT, w), whole(KNOT_GAP), ...bigEdgeCircles], (p) => !within(KNOT_GAP, p) && leafLine(SMALL, into(LEFT, p), w) && !bigLeafEdge(p));
+
+  return {
+    here,
+    steps: [[toPath(middleSpike, here), toPath(knot, here), toPath(middleLeafLine, here)], ...[here, there].flatMap((one) => [[toPath(sideSpike, one)], [toPath(sideLeafLine, one)]])],
+  };
+};
+
 /** The paulownia's layout: the layout circle, the paulownia's own where it stands off the centre, the line through its axis and the joint's circle. */
 const kiriLayout = (c: Builder, here: Placing): void => {
   c.guideCircle(C0, R);
@@ -231,6 +292,13 @@ export const kiriBuild = (c: Builder, counts: KiriCounts, place: KiriPlace = {})
   const { here, steps } = kiriPieces(counts, place);
   kiriLayout(c, here);
   // The middle spike and the joint, on the axis; then the left side, from the top down; then the right side, struck in place as its mirror.
+  for (const step of steps) c.group(() => step.forEach((path) => c.fill("paulownia", path)));
+};
+
+/** Draws the paulownia in outline: its leaves, its buds and its joint, each a line `line` wide on the page. */
+export const kiriLineBuild = (c: Builder, counts: KiriCounts, line: number, place: KiriPlace = {}): void => {
+  const { here, steps } = kiriLinePieces(counts, line, place);
+  kiriLayout(c, here);
   for (const step of steps) c.group(() => step.forEach((path) => c.fill("paulownia", path)));
 };
 
