@@ -36,6 +36,8 @@ All notable changes to this project are written here. The format follows
 
 - **The clematis family's base form is now 鉄線 (`tessen`), the plain six-petal clematis,** in place of 八重鉄線 (`yae-tessen`). The family's crests are listed and described from the plain form; no drawing changes.
 
+- **Construction rule 16: what may be evened out.** `docs/construction-rules.md` now says when a crest's repeated parts may be made exact where the hand-cut 1892 print is uneven, and when a cell is left undrawn instead; it is checked on the sheet.
+
 ### Fixed
 
 - **The upright widths ruler stays inside the picture.** For a crest with four or more compass widths wider than the ruler holds to scale, the top of the bar and its highest numbers ran off the top of the picture. The ticks past the break now stand closer together, the last one at 188 or under, so the bar and the widest width's number are always shown. A crest with exactly three such widths was not cut off, and its last two ticks move a little (the last from 190 to 188); a crest with two or fewer is unchanged. No crest's drawing changes.
