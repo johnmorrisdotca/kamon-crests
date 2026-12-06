@@ -281,7 +281,7 @@ import { stepCaption } from "@johnmorrisdotca/kamon-crests/animate";
 
 const svg = await animatedCrest("kikyo", { speed: 2 });        // SVG with its own CSS animation: no script
 const construction = await crestSteps("kikyo");
-console.log(construction?.steps.map((step) => stepCaption(step, construction))); // "Underdrawing: mark the centre for width 7", ...
+console.log(construction?.steps.map((step) => stepCaption(step, construction))); // "Guide lines: mark the centre for width 7", ...
 ```
 
 `invert="on"` swaps the colours, as a crest is often dyed on cloth: the crest in the page's colour (the `--kamon-paper` custom property, else the page's background) cut out of a solid disc in the crest's colour; the widths key keeps the crest's colour.

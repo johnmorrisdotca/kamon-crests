@@ -232,7 +232,7 @@ test("controls: play and pause, step back and forward, a scrubber, and the capti
   await expect(caption).toHaveText("");
   await scrub(range, total);
   await waitForPlayer(crest, { at: total - 1, paused: true });
-  await expect(caption).toHaveText(new RegExp(`^${total}/${total} · Finished: rub out the underdrawing$`));
+  await expect(caption).toHaveText(new RegExp(`^${total}/${total} · Finished: erase the guide lines$`));
   // Play from the last step starts again.
   await toggle.click();
   await waitForPlayer(crest, { paused: false });

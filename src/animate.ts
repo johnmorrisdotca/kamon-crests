@@ -11,7 +11,7 @@ type CaptionKey = "place" | "under" | "centreOne" | "centreMany" | "mark" | "rul
 const CAPTIONS: Record<Lang, Record<CaptionKey, string>> = {
   en: {
     place: "Place {n} of {total}, clockwise: ",
-    under: "Underdrawing: ",
+    under: "Guide lines: ",
     centreOne: "mark the centre for width {width}",
     centreMany: "mark the centres for width {width}",
     mark: "keep the compass at width {width} and step it round the circle from the top, clockwise, to mark the six corners",
@@ -22,7 +22,7 @@ const CAPTIONS: Record<Lang, Record<CaptionKey, string>> = {
     strike: "set the compass to width {width}, put its point on {width}, strike the circle",
     trace: "Trace only what is needed: the {name}",
     thicken: "Thicken the outline",
-    fade: "Finished: rub out the underdrawing",
+    fade: "Finished: erase the guide lines",
     mirror: "Build its mirror on the other side: the same circles and lines, then the ink",
     turn: "Build it at each other place, clockwise: the same circles and lines, then the ink",
     fill: "Fill the {name}",
@@ -157,11 +157,11 @@ const CAPTIONS: Record<Lang, Record<CaptionKey, string>> = {
 
 /**
  * The words that say what a step does, for a caption under the drawing, naming the phase it belongs to: the underdrawing
- * ("Underdrawing: set the compass to width 2, put its point on 2, strike the circle", "Underdrawing: rule the parallel lines, edge
- * to edge, from the top down"), "Trace only what is needed", "Thicken the outline", "Fill the wood sorrel", "Finished: rub out the
- * underdrawing".
+ * ("Guide lines: set the compass to width 2, put its point on 2, strike the circle", "Guide lines: rule the parallel lines, edge
+ * to edge, from the top down"), "Trace only what is needed", "Thicken the outline", "Fill the wood sorrel", "Finished: erase the
+ * guide lines".
  *
- * A step of a place built in full (`fullBuilt`) says which place first: "Place 3 of 5, clockwise: Underdrawing: set the compass to width 1, put its point on 1, strike the circle".
+ * A step of a place built in full (`fullBuilt`) says which place first: "Place 3 of 5, clockwise: Guide lines: set the compass to width 1, put its point on 1, strike the circle".
  *
  * @param step - One of a construction's `steps`.
  * @param construction - The construction it belongs to.
@@ -174,7 +174,7 @@ const CAPTIONS: Record<Lang, Record<CaptionKey, string>> = {
  * import { crestSteps } from "@johnmorrisdotca/kamon-crests/load";
  *
  * const construction = await crestSteps("maru-ni-juji");
- * console.log(construction && stepCaption(construction.steps[1], construction, "en")); // "Underdrawing: set the compass to width 1, put its point on 1, strike the circle"
+ * console.log(construction && stepCaption(construction.steps[1], construction, "en")); // "Guide lines: set the compass to width 1, put its point on 1, strike the circle"
  * ```
  */
 export const stepCaption = (step: Step, construction: Construction, lang: Lang = "en"): string => {

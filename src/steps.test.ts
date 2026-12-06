@@ -80,7 +80,7 @@ describe("every crest's construction", () => {
       // The captions name the phase, in both languages.
       const said = (lang: "en" | "ja"): string[] => construction.steps.map((step) => stepCaption(step, construction, lang));
       phase.forEach((n, i) => {
-        expect(said("en")[i]).toMatch([/^Underdrawing: /, /^Underdrawing: rule the (lines through the centre, edge to edge, clockwise|parallel lines, edge to edge, from the top down)$/, /^Trace only what is needed: /, /^Thicken the outline$/, /^(Fill the |Build )/, /^Finished: /][n - 1]);
+        expect(said("en")[i]).toMatch([/^Guide lines: /, /^Guide lines: rule the (lines through the centre, edge to edge, clockwise|parallel lines, edge to edge, from the top down)$/, /^Trace only what is needed: /, /^Thicken the outline$/, /^(Fill the |Build )/, /^Finished: /][n - 1]);
         expect(said("ja")[i]).toMatch([/^下書き：/, /^下書き：定規で、(中心を通る直線を端から端まで、時計回りに|平行な直線を端から端まで、上から順に)引く$/, /^必要な部分だけなぞる：/, /^線を太くする$/, /^(色を塗る：|反対側にも|ほかの位置にも)/, /^仕上げ：/][n - 1]);
       });
       // A line through the centre says so, and no other does.
@@ -90,7 +90,7 @@ describe("every crest's construction", () => {
         const off = Math.abs((b[0] - a[0]) * (100 - a[1]) - (b[1] - a[1]) * (100 - a[0])) / Math.hypot(b[0] - a[0], b[1] - a[1]);
         expect(/centre/.test(said("en")[i]), construction.guides[step.guide].d).toBe(off < 0.05);
       });
-      for (const guide of circles) expect(said("en")).toContain(guide.gap === true ? `Underdrawing: strike the gap circles, where one piece passes under another (compass at width ${guide.width}, its point on ${guide.width})` : `Underdrawing: set the compass to width ${guide.width}, put its point on ${guide.width}, strike the circle`);
+      for (const guide of circles) expect(said("en")).toContain(guide.gap === true ? `Guide lines: strike the gap circles, where one piece passes under another (compass at width ${guide.width}, its point on ${guide.width})` : `Guide lines: set the compass to width ${guide.width}, put its point on ${guide.width}, strike the circle`);
     });
 
     it(`${id} marks a hexagon's corners by stepping the compass round a circle, and rules no polygon as a guide`, () => {
@@ -116,7 +116,7 @@ describe("every crest's construction", () => {
           expect(Math.hypot(mark[0] - guide.at![0], mark[1] - guide.at![1])).toBeCloseTo(r, 1);
           if (k > 0) expect(Math.atan2(mark[0] - 100, 100 - mark[1]) + (k > 3 ? 2 * Math.PI : 0)).toBeGreaterThan(Math.atan2(guide.marks![k - 1][0] - 100, 100 - guide.marks![k - 1][1]) + (k - 1 > 3 ? 2 * Math.PI : 0));
         });
-        expect(stepCaption(construction.steps[at], construction, "en")).toBe(`Underdrawing: keep the compass at width ${guide.width} and step it round the circle from the top, clockwise, to mark the six corners`);
+        expect(stepCaption(construction.steps[at], construction, "en")).toBe(`Guide lines: keep the compass at width ${guide.width} and step it round the circle from the top, clockwise, to mark the six corners`);
         expect(stepCaption(construction.steps[at], construction, "ja")).toBe(`下書き：コンパスを幅${guide.width}のまま、円の上をいちばん上から時計回りに進めて、六つの角に印をつける`);
         // The marks are on the page from that step on, and in the animation.
         const dots = (svg: string): number => tagsOf(svg).filter((tag) => tag.name === "circle" && tag.attributes.r === ".9").length;

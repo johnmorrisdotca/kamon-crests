@@ -406,7 +406,7 @@ describe("every place in full", () => {
     const kikyo = by["maru-ni-kikyo"];
     const full = fullBuilt(kikyo);
     const at = full.steps.findIndex((step) => step.place?.[0] === 3);
-    expect(stepCaption(full.steps[at], full, "en")).toMatch(/^Place 3 of 5, clockwise: Underdrawing: /);
+    expect(stepCaption(full.steps[at], full, "en")).toMatch(/^Place 3 of 5, clockwise: Guide lines: /);
     expect(stepCaption(full.steps[at], full, "ja")).toMatch(/^5か所の3か所目、時計回り：下書き：/);
     expect(stepCaption(kikyo.steps[0], kikyo, "en")).not.toMatch(/^Place/);
     expect(full.steps.length).toBeGreaterThan(kikyo.steps.length);
