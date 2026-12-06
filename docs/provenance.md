@@ -1971,6 +1971,18 @@ Variant: No cell of its own in the 1892 crest book: frames 38 and 39, where the 
 
 162 guides, 7 shapes, 219 steps.
 
+## Outlined paulownia, five-seven-five · 陰五七桐 (`kage-goshichi-no-kiri`)
+
+The five-seven paulownia drawn in outline, the same way as the outlined five-three paulownia: every leaf, every bud and the small circle where the leaves meet is a thin line inside its own edge, the line's inner edge on circles of the same centres one line-width smaller, and the inside left white. A bud is outlined as one shape, the edges of its discs inside one another left out. The midribs and the veins are thin lines of the same width. The stalks and the short side stems stay solid, as they are already about as thin as the line, and stop at the line of the bud they carry. The side leaves still pass under the middle leaf, their lines stopping just short of its edge. The middle spike, the joint and the whole middle leaf are struck first; then the left side, and the right side struck in place as its mirror.
+
+五七桐を、陰五三桐と同じやり方で、輪郭だけで描きます。葉、つぼみ、葉が集まる小さな円を、それぞれの縁の内側に細い線で描き、中は白く残します。線の内側の縁は、同じ中心で、線の太さだけ半径を小さくした円です。つぼみは、重なった丸をまとめて一つの形として輪郭を描き、ほかの丸の内側に入る縁は描きません。中肋と葉脈も同じ太さの細い線にします。茎と短い枝は、もともと線と同じくらい細いので黒のまま残し、つぼみの線のところで止めます。左右の葉は、これまでどおり中央の葉の下に入り、その線は中央の葉の縁の少し手前で止めます。先に、中央の花穂、節、中央の葉全体を作図し、次に左側を、右側は左右反転させてその場で作図します。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, right page, first row, the leftmost cell: 五七きり (右頁、一段目、右から四列目（いちばん左）「五七きり」); public domain (保護期間満了); read 2026-11-24.
+
+Variant: No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, have the five-three paulownia (丸に五三きり, frame 38, left page, third row, the leftmost cell) and a mid-shadow paulownia (中かげ桐, frame 38, right page, second row, the leftmost cell), but none named 陰 (kage, in outline). Its paulownia is the package's 五七桐 goshichi-no-kiri, measured from frame 38 (五七きり, right page, first row, the leftmost cell, and 丸に五三きり, left page, third row, the leftmost cell), every circle unchanged. The outline is drawn as the package's 陰五三桐 kage-gosan-no-kiri draws it: each leaf, each bud and the joint is a line the package's thread weight wide (2.4 of the page's 200) inside its own edge, the line's inner edge on circles of the same centres smaller by that width; each bud is outlined as one shape, the edges where its discs overlap left out and the line turning on a small circle, its radius one line width, at each crossing of its discs; and the white midribs and veins become lines of the same width. (1892年の紋帳に、この紋そのものの図はありません。紋帳の桐が並ぶ38コマと39コマには、五三桐（「丸に五三きり」、38コマ、左頁、三段目、いちばん左）と中陰の桐（「中かげ桐」、38コマ、右頁、二段目、いちばん左）はありますが、「陰」（輪郭だけ）と名のついた桐はありません。桐は、紋帳の38コマ（右頁、一段目、いちばん左の「五七きり」と、左頁、三段目、いちばん左の「丸に五三きり」）から測った、このパッケージの「五七桐」で、円は一つも変えていません。輪郭は、このパッケージの「陰五三桐」と同じ描き方です。葉、つぼみ、節を、それぞれの縁の内側に、このパッケージの糸輪と同じ太さ（ページの200のうち2.4）の線で描きます。線の内側の縁は、同じ中心で、その太さだけ半径を小さくした円です。つぼみは、重なった丸を一つの形としてまとめ、その輪郭を描きます。ほかの丸の内側に入る縁は描かず、縁と縁が交わる所では、半径が線の太さと同じ小さな円に沿って線が曲がります。白い中肋と葉脈も、同じ太さの線にします。)
+
+216 guides, 7 shapes, 270 steps.
+
 ## Paulownia butterfly · 桐蝶 (`kiri-cho`)
 
 The three hollow leaves spread like wings. Two curly feelers spread above the round join, with one three-lobed flower between them.
