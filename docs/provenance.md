@@ -1411,6 +1411,18 @@ Variant: No cell of its own in the 1892 crest book: frames 40 and 41 have no bel
 
 20 guides, 7 shapes, 37 steps.
 
+## Double balloon flower in a circle · 丸に八重桔梗 (`maru-ni-yae-kikyo`)
+
+The double balloon flower scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+八重桔梗を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, right page, second row, fourth column from the right: 八重ききやう (右頁、二段目、右から四列目「八重ききやう」); public domain (保護期間満了); read 2026-11-25.
+
+Variant: No cell of its own in the 1892 crest book: frames 40 and 41, where the book prints its balloon flowers, have 八重ききやう (frame 40, right page, second row, fourth column) with no ring and one balloon flower seen from the side in a ring (丸に一ッききやう, frame 41, right page, first row, fourth column), but not the double flower in a ring. The motif is the package's 八重桔梗 yae-kikyo, measured from its cell, unchanged but for its size, in the package's medium ring (rule 6), the white inside the ring kept. The front petals' tips touch that white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の桔梗が並ぶ40・41コマには、輪のない「八重ききやう」（40コマ、右頁、二段目、右から四列目）と、横から見た桔梗を一つ輪に入れたもの（「丸に一ッききやう」、41コマ、右頁、一段目、右から四列目）はありますが、輪に入った八重桔梗はありません。図柄は、紋帳の「八重ききやう」から測った、このパッケージの「八重桔梗」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。手前の花びらの先が、輪の内側の白に接しています。)
+
+28 guides, 12 shapes, 50 steps.
+
 ## Balloon flower lozenge · 桔梗菱 (`kikyo-bishi`)
 
 A wide lozenge encloses two curved petals facing point to point. White arcs separate them from the pointed sides. At the upper and lower tips, each curved cap has three short ruled rays.
@@ -6591,6 +6603,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 31 guides, 4 shapes, 49 steps.
 
+## Sun-disc fan in a circle · 丸に日の丸扇 (`maru-ni-hinomaru-ogi`)
+
+The sun-disc fan set in a ring about a tenth of the diameter thick, the smallest circle round the fan a narrow white line from the ring.
+
+直径の約10分の1の太さの輪の中に、日の丸扇を置きます。扇がちょうど収まる最小の円を、輪から細い白線一本分だけ離します。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, right page, third row, fourth column from the right: 五本骨日の丸扇 (右頁、三段目、右から四列目「五本骨日の丸扇」); public domain (保護期間満了); read 2026-12-06.
+
+Variant: No cell of its own in the 1892 crest book: frame 35, where the book prints its fans, has 五本骨日の丸扇 (right page, third row, fourth column) with no ring, and no sun-disc fan in a ring. The motif is the package's 日の丸扇 hinomaru-ogi, measured from that cell, set in the package's medium ring (rule 6) the way 丸に五本骨扇 sets the plain fan: the smallest circle round the fan stands a narrow white line inside the ring. (1892年の紋帳に、この紋そのものの図はありません。紋帳の扇が並ぶ35コマには「五本骨日の丸扇」（右頁、三段目、右から四列目）がありますが、輪はなく、輪に入った日の丸扇もありません。図柄は、その図から測った、このパッケージの「日の丸扇」です。「丸に五本骨扇」と同じように、このパッケージの中輪（ルール6）に入れ、扇がちょうど収まる最小の円を、輪から細い白線一本分だけ離しています。)
+
+33 guides, 5 shapes, 55 steps.
+
 ## Crossed paddles in a thread ring · 糸輪に違い櫂 (`itowa-ni-chigai-kai`)
 
 Two paddles cross at the base of the blades. Their transverse grips face down inside the thin ring.
@@ -7549,6 +7573,8 @@ Six coins in two rows of three, each touching its neighbours. A coin is a disc w
 
 Measured: The six coins of the 1892 crest book (frame 45, row 3, column 3 from the left of the right page), each ring fitted by least squares: a coin's outer circle line of radius 51.7 and its inner one of 41.0, the lines 4.7 thick so that the edge is at 54, the centres 105.7 apart so that the coins touch, and the square 32 across its outer edge. Here a coin's radius is 24: a rim 2 thick, the white between the book's two circles from 19 to 22, and the hole 16 across, a third of the coin.
 
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, right page, third row, second column from the right: 六文銭 (measured, and drawn with compass and ruler) (右頁、三段目、右から二列目「六文銭」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-07.
+
 18 guides, 6 shapes, 29 steps.
 
 ## Yongle coin · 永楽銭 (`eiraku-sen`)
@@ -7574,6 +7600,18 @@ Measured: The print has radius about 92 in the crop and centres about 116 apart.
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, right page, first row, third column from the right: 二文銭 (右頁、一段目、右から三列目「二文銭」); public domain (保護期間満了); read 2026-11-26.
 
 24 guides, 2 shapes, 35 steps.
+
+## Six coins in a circle · 丸に六文銭 (`maru-ni-roku-mon-sen`)
+
+The six coins scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+六文銭を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, right page, third row, second column from the right: 六文銭 (measured, and drawn with compass and ruler) (右頁、三段目、右から二列目「六文銭」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-07.
+
+Variant: No cell of its own in the 1892 crest book: frame 45, where the book prints its coins, has 六文銭 (right page, third row, second column) with no ring, and none of its coin crests is in a ring. The motif is the package's 六文銭 roku-mon-sen, measured from that cell, unchanged but for its size, in the package's medium ring (rule 6), the white inside the ring kept. The outer edges of the four corner coins, the farthest points from the centre, stand at that white, 0.4 inside it, so that every circle is a whole number of hundredths. (1892年の紋帳に、この紋そのものの図はありません。紋帳の銭が並ぶ45コマには「六文銭」（右頁、三段目、右から二列目）がありますが、輪はなく、輪に入った銭の紋もありません。図柄は、紋帳の「六文銭」から測った、このパッケージの「六文銭」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。四すみの銭の外の縁（中心からいちばん遠いところ）は、輪の内側の白から0.4だけ内側にあります。どの円の大きさも100分の1単位の整数になるようにするためです。)
+
+19 guides, 7 shapes, 33 steps.
 
 ## Four-mon coin · 四文銭 (`shi-mon-sen`)
 
@@ -8064,6 +8102,18 @@ Measured: The cell's outer and inner arcs measure about 151 and 127 in radius. E
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, right page, first row, first column from the right: 中かげふん銅 (右頁、一段目、右から一列目「中かげふん銅」); public domain (保護期間満了); read 2026-11-27.
 
 6 guides, 1 shapes, 14 steps.
+
+## Scale weight in a circle · 丸に分銅 (`maru-ni-fundo`)
+
+The scale weight scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+分銅を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, fourth row, fourth column counted from the right: ふんどう (measured, and drawn with compass and ruler) (左頁、四段目、右から四列目「ふんどう」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-25.
+
+Variant: No cell of its own in the 1892 crest book: frames 32 and 33, where the book prints its scale weights, have the plain weight (ふんどう, frame 32, left page, fourth row, fourth column) and a flowered weight in a ring (丸に花ふんどう, frame 33, right page, second row, first column), but not the plain weight in a ring. The motif is the package's 分銅 fundo, measured from its cell, unchanged but for its size, in the package's medium ring (rule 6), the white inside the ring kept. The disc's top and bottom, its farthest points from the centre, touch that white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の分銅が並ぶ32・33コマには、分銅だけのもの（「ふんどう」、32コマ、左頁、四段目、右から四列目）と、輪に入った花分銅（「丸に花ふんどう」、33コマ、右頁、二段目、右から一列目）はありますが、輪に入った分銅はありません。図柄は、紋帳の「ふんどう」から測った、このパッケージの「分銅」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。円の上と下の端（中心からいちばん遠いところ）が、輪の内側の白に接しています。)
+
+5 guides, 2 shapes, 15 steps.
 
 ## Three scale weights on a black disc · 石持ち三つ分銅 (`kokumochi-mitsu-fundo`)
 
