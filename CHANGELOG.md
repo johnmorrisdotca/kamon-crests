@@ -16,6 +16,10 @@ All notable changes to this project are written here. The format follows
 
 - **丸に平四つ目 (`maru-ni-hira-yotsume`), a variant.** 平四つ目 (frame 19, 平四ッ目) in the package's medium ring, the squares' corners at the ring's white. The book rings the four eyes stood on their corners, not flat.
 
+### Fixed
+
+- **`<kamon-crest>` reads a switch written "false" as off.** React 18 writes `animate={false}`, `loop={false}` and `controls={false}` as the text "false", and the element used to see only that the attribute was there, so the animation, the loop or the controls came on. Now "false", "0", "off" and "no" are off everywhere in the element, as the `animate`, `loop` and `controls` properties already read them.
+
 ## [1.6.0] - 2026-12-07
 
 ### Added

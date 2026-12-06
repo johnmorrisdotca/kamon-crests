@@ -248,6 +248,10 @@ export const langOf = (tag: string): Lang => {
 
 const languageOf = (element: HTMLElement): Lang => langOf(element.getAttribute("lang") || element.closest("[lang]")?.getAttribute("lang") || document.documentElement.lang || "en");
 
+// A switch is on when it is present and not written "false", "0", "off" or "no": React 18 writes `animate={false}` as animate="false".
+const isOn = (element: Element, name: "animate" | "loop" | "controls"): boolean =>
+  element.hasAttribute(name) && !["false", "0", "off", "no"].includes((element.getAttribute(name) ?? "").trim().toLowerCase());
+
 const build = (): CustomElementConstructor => {
   const element = class KamonCrest extends HTMLElement {
     static observedAttributes = [...CREST_ELEMENT_ATTRIBUTES, "widths-key", "ink-draw", "rub-out-seconds", "full-build"];
@@ -342,7 +346,7 @@ const build = (): CustomElementConstructor => {
     /** How a looping crest leaves: one exit by name, `true` for one at random each time round, or none. */
     private exiting(): Exit | true | undefined {
       const value = this.getAttribute("exit");
-      if (!this.hasAttribute("loop") || value === null || value === "off") return undefined;
+      if (!isOn(this, "loop") || value === null || value === "off") return undefined;
 
       return (EXIT_NAMES as readonly string[]).includes(value) ? (value as Exit) : true;
     }
@@ -376,7 +380,7 @@ const build = (): CustomElementConstructor => {
     private onReplay = (event: Event): void => {
       const control = (event.target as Element).closest(".kamon-controls button");
       if (control !== null) this.press(control.getAttribute("data-do") ?? "");
-      else if ((event.target as Element).closest(".kamon-controls") === null && this.hasAttribute("animate") && this.getAttribute("replay") !== "off") {
+      else if ((event.target as Element).closest(".kamon-controls") === null && isOn(this, "animate") && this.getAttribute("replay") !== "off") {
         this.held = null;
         void this.play();
       }
@@ -385,7 +389,7 @@ const build = (): CustomElementConstructor => {
     // Space holds it or lets it go on, the arrows step, and Enter draws it again. The controls' own keys are theirs.
     private onKey = (event: KeyboardEvent): void => {
       const act = { " ": "toggle", ArrowLeft: "back", ArrowRight: "forward", Enter: "again" }[event.key];
-      if (act === undefined || !this.hasAttribute("animate") || (event.target as Element).closest(".kamon-controls") !== null || (act === "again" && this.getAttribute("replay") === "off")) return;
+      if (act === undefined || !isOn(this, "animate") || (event.target as Element).closest(".kamon-controls") !== null || (act === "again" && this.getAttribute("replay") === "off")) return;
       this.press(act);
       event.preventDefault();
     };
@@ -406,7 +410,7 @@ const build = (): CustomElementConstructor => {
       if (this.construction === null || this.tools === null) return Infinity;
       const t = ((performance.now() - this.began) / 1000) * this.drawnPace;
 
-      return this.hasAttribute("loop") ? t % this.tools.loopSeconds(this.construction, this.exiting() !== undefined) : t;
+      return isOn(this, "loop") ? t % this.tools.loopSeconds(this.construction, this.exiting() !== undefined) : t;
     }
 
     get at(): number {
@@ -502,7 +506,7 @@ const build = (): CustomElementConstructor => {
 
     // The controls' code is loaded when first wanted.
     private bar(): void {
-      if (this.hasAttribute("controls") && this.construction !== null) return void import("./element-controls.js").then((more) => more.bar(this as unknown as Host, languageOf(this)));
+      if (isOn(this, "controls") && this.construction !== null) return void import("./element-controls.js").then((more) => more.bar(this as unknown as Host, languageOf(this)));
       if (this.ticker !== null) clearInterval(this.ticker);
       this.ticker = null;
       this.querySelector(":scope > .kamon-controls")?.remove();
@@ -544,10 +548,10 @@ const build = (): CustomElementConstructor => {
         this.style.color = color !== null && /^[#A-Za-z0-9.%,() -]{1,64}$/.test(color) ? color : "";
         this.toggleAttribute("data-own-color", color !== null);
       }
-      if (!this.hasAttribute("controls")) this.setAttribute("role", "img");
-      this.toggleAttribute("data-animate", this.hasAttribute("animate"));
-      if (this.hasAttribute("animate") && this.getAttribute("replay") !== "off" && !this.hasAttribute("tabindex")) this.setAttribute("tabindex", "0");
-      const wantsMotion = this.hasAttribute("animate") && !(typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches);
+      if (!isOn(this, "controls")) this.setAttribute("role", "img");
+      this.toggleAttribute("data-animate", isOn(this, "animate"));
+      if (isOn(this, "animate") && this.getAttribute("replay") !== "off" && !this.hasAttribute("tabindex")) this.setAttribute("tabindex", "0");
+      const wantsMotion = isOn(this, "animate") && !(typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches);
       const load = async (): Promise<void> => {
         const spoken = languageOf(this);
         const name = crestName(crestId, spoken === "ja" ? "ja" : "en");
@@ -580,7 +584,7 @@ const build = (): CustomElementConstructor => {
         this.show(from > 0 ? svg.replace("<svg ", `<svg style="--kamon-at:${-from / this.pace}s" `) : svg);
         this.emit("kamon-load", { crest: crestId });
         this.finish(true);
-        if (duration > 0 && !this.hasAttribute("loop")) {
+        if (duration > 0 && !isOn(this, "loop")) {
           this.finished = new Promise((resolve) => (this.done = resolve));
           this.timer = setTimeout(() => {
             this.emit("kamon-end", { crest: crestId });
@@ -617,7 +621,7 @@ const build = (): CustomElementConstructor => {
     Object.defineProperty(element.prototype, name, {
       configurable: true,
       get(this: HTMLElement) {
-        return boolean ? this.hasAttribute(name) && !["false", "0", "off", "no"].includes((this.getAttribute(name) ?? "").trim().toLowerCase()) : name === "lang" ? languageOf(this) : this.getAttribute(name);
+        return boolean ? isOn(this, name as "animate" | "loop" | "controls") : name === "lang" ? languageOf(this) : this.getAttribute(name);
       },
       set(this: HTMLElement, value: unknown) {
         if (value === null || value === undefined || value === false) this.removeAttribute(name);
