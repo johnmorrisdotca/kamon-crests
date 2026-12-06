@@ -253,8 +253,8 @@
 | 136 | `maru-ni-tsuta` | 丸に蔦 | Ivy in a circle | tsuta | frame | ring-medium | ivy ×1 | 4081 |
 | 413 | `chuwa-ni-oni-tsuta` | 中輪鬼蔦 | Demon ivy in a medium ring | tsuta | arrangement | ring-medium | ivy ×1 | 3434 |
 | 409 | `todo-tsuta` | 藤堂蔦 | Tōdō ivy | tsuta | house | none | ivy ×1 | 5916 |
-| 434 | `yae-tessen` | 八重鉄線 | Double clematis | tessen | base | none | clematis ×1 | 2186 |
-| 919 | `tessen` | 鉄線 | Clematis | tessen | form | none | clematis ×1 | 1801 |
+| 919 | `tessen` | 鉄線 | Clematis | tessen | base | none | clematis ×1 | 1801 |
+| 434 | `yae-tessen` | 八重鉄線 | Double clematis | tessen | form | none | clematis ×1 | 2186 |
 | 487 | `mitsu-tachi-tessen` | 三つ立ち鉄線 | Three upright clematis | tessen | count | none | clematis ×3 | 1112 |
 | 882 | `mitsu-togarashi` | 三つ唐辛子 | Three chili peppers | togarashi | base | ring-thread | chili-pepper ×3 | 3402 |
 | 883 | `itsutsu-togarashi` | 五つ唐辛子 | Five chili peppers | togarashi | count | none | chili-pepper ×5 | 4416 |

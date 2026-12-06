@@ -2927,18 +2927,6 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 93 guides, 1 shapes, 111 steps.
 
-## Double clematis · 八重鉄線 (`yae-tessen`)
-
-A row of smaller petals shows between the six main veined petals.
-
-筋のある六つの大きな花びらの間から、一列の小さな花びらが見えます。
-
-Measured: The rear row turns half a sector so its tips alternate with the front six.
-
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, left page, third row, third column from the right: 八重てつせん (左頁、三段目、右から三列目「八重てつせん」); public domain (保護期間満了); read 2026-11-26.
-
-76 guides, 2 shapes, 88 steps.
-
 ## Clematis · 鉄線 (`tessen`)
 
 Six pointed petals about the centre. One petal is what two equal circles share, their centres either side of its axis; it is stepped round the centre six times, and the petals meet in sharp valleys. On each petal a stamen is opened in white: a small circle, with two lines ruled from a point near the centre to touch it, so that it is a drop with its round end outward. Two white creases are ruled in from near each tip.
@@ -2950,6 +2938,18 @@ Measured: The 1892 crest book's てつせん (frame 34, left page, row 2, the le
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, left page, second row, fourth column from the right: てつせん (measured, and drawn with compass and ruler) (左頁、二段目、右から四列目「てつせん」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-05.
 
 82 guides, 1 shapes, 89 steps.
+
+## Double clematis · 八重鉄線 (`yae-tessen`)
+
+A row of smaller petals shows between the six main veined petals.
+
+筋のある六つの大きな花びらの間から、一列の小さな花びらが見えます。
+
+Measured: The rear row turns half a sector so its tips alternate with the front six.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, left page, third row, third column from the right: 八重てつせん (左頁、三段目、右から三列目「八重てつせん」); public domain (保護期間満了); read 2026-11-26.
+
+76 guides, 2 shapes, 88 steps.
 
 ## Three upright clematis · 三つ立ち鉄線 (`mitsu-tachi-tessen`)
 

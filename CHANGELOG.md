@@ -16,6 +16,10 @@ All notable changes to this project are written here. The format follows
 
 - **鉄線 (`tessen`).** The plain clematis: six pointed petals, each with a drop-shaped stamen and two creases at its tip. Measured from frame 34 of the 1892 crest book.
 
+### Changed
+
+- **The clematis family's base form is now 鉄線 (`tessen`), the plain six-petal clematis,** in place of 八重鉄線 (`yae-tessen`). The family's crests are listed and described from the plain form; no drawing changes.
+
 ### Fixed
 
 - **The upright widths ruler stays inside the picture.** For a crest with four or more compass widths wider than the ruler holds to scale, the top of the bar and its highest numbers ran off the top of the picture. The ticks past the break now stand closer together, the last one at 188 or under, so the bar and the widest width's number are always shown. A crest with exactly three such widths was not cut off, and its last two ticks move a little (the last from 190 to 188); a crest with two or fewer is unchanged. No crest's drawing changes.

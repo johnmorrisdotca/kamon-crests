@@ -62,7 +62,7 @@ export const FAMILIES: readonly FamilyDef[] = [
   family("hasu", "plants", "蓮", "はす", "Lotus", "itsutsu-renge"),
   family("nashi", "plants", "梨", "なし", "Pear", "nashi-no-kiriguchi"),
   family("hyotan", "plants", "瓢箪", "ひょうたん", "Gourd", "itsutsu-hyotan"),
-  family("tessen", "plants", "鉄線", "てっせん", "Clematis", "yae-tessen"),
+  family("tessen", "plants", "鉄線", "てっせん", "Clematis", "tessen"),
   family("nadeshiko", "plants", "撫子", "なでしこ", "Pink (dianthus)", "nadeshiko"),
   family("sekichiku", "plants", "石竹", "せきちく", "China pink", "sekichiku"),
   family("myoga", "plants", "茗荷", "みょうが", "Myoga ginger", "daki-myoga"),
