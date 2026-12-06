@@ -1,3 +1,5 @@
+import { RING_GAP } from "../construct/builder.ts";
+import { R } from "../construct/geo.ts";
 import { kenUmebachiBuild } from "./drawn/ken-umebachi.ts";
 import { yokomiUmeBuild } from "./drawn/yokomi-ume.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
@@ -253,4 +255,26 @@ export const kenUmebachi = defineCrest({
     ja: "中央に小さな円を置き、そのまわりの円の上に同じ大きさの円を五つ並べます。一つ目は真上に置きます。中央の円からそれぞれの円へ、定規で茎を引きます。茎は両端とも円に届かせず、間に細い白を残します。隣り合う円の間には、剣を一つずつ置きます。剣は中央の円のそばで細く始まり、両側の円にいちばん近づく所まで定規で引きます。そこから先は、両側の円それぞれの少し外側を、その円と同じ中心の円に沿って進み、紋の中心から描いた円と交わる所で止めます。その二つの点が肩です。二つの肩から剣先まで定規で引きます。円と茎と剣を一つずつ描き、5分の1回転ずつ回して、中心のまわりに五組並べます。",
   },
   build: kenUmebachiBuild,
+});
+
+export const maruNiKenUmebachi = defineCrest({
+  id: "maru-ni-ken-umebachi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 24, where the book prints its plum bowls, has the plain plum bowl in a ring (丸にむめばち, left page, fourth row, first column) but not the sword plum bowl. The motif is the package's 剣梅鉢 ken-umebachi, measured from its cell, frame 24, left page, first row, second column from the right (けんむめばち), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の梅鉢が並ぶ24コマには、輪に入ったふつうの梅鉢（「丸にむめばち」、左頁、四段目、右から一列目）はありますが、輪に入った剣梅鉢はありません。図柄は、紋帳の24コマ、左頁、一段目、右から二列目の「けんむめばち」から測った、このパッケージの「剣梅鉢」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。",
+  },
+  name: { en: "Sword plum bowl in a circle", ja: "丸に剣梅鉢" },
+  reading: "まるにけんうめばち",
+  romaji: "maru ni ken umebachi",
+  frame: "ring-medium",
+  motifs: kenUmebachi.motifs,
+  families: [],
+  aliases: ["sword plum bowl in a ring", "丸に剣梅鉢紋", "まるにけんむめばち"],
+  construction: { en: "The sword plum bowl scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "剣梅鉢を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: kenUmebachi.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / R);
+    kenUmebachiBuild(c);
+  },
 });
