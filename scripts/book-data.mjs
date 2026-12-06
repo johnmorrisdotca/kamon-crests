@@ -42,12 +42,15 @@ export function bookStates(index, catalogue, heldCells) {
   const held = new Set(heldCells);
   const indexed = new Set(index.map(bookCellKey));
   const sources = new Map();
-  // A variant can cite its base's cell. Keep all reverse links and give the cell the first numbered drawing.
-  for (const record of [...catalogue].sort((a, b) => a.no - b.no)) {
+  // A variant can cite the cell its part is measured from. Keep all reverse links, the crests from the book first, and count the cell
+  // drawn only when a crest from the book cites it.
+  const book = new Set();
+  for (const record of [...catalogue].sort((a, b) => (a.origin === "variant") - (b.origin === "variant") || a.no - b.no)) {
     const location = bookSourceCell(record.source);
     if (location === null) continue;
     const key = bookCellKey(location);
     if (!indexed.has(key)) continue;
+    if (record.origin !== "variant") book.add(key);
     if (sources.has(key)) sources.get(key).push(record.id);
     else sources.set(key, [record.id]);
   }
@@ -58,7 +61,7 @@ export function bookStates(index, catalogue, heldCells) {
   for (const cell of index) {
     const key = bookCellKey(cell);
     const crestIds = sources.get(key);
-    const status = crestIds !== undefined ? "drawn" : held.has(key) ? "held" : "missing";
+    const status = book.has(key) ? "drawn" : held.has(key) ? "held" : "missing";
     cells[key] = { status, ...(crestIds === undefined ? {} : { crestIds }) };
     addCell(totals, status);
     addCell(frames[cell.frame] ??= emptyBookCounts(), status);

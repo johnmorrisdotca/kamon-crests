@@ -4810,9 +4810,9 @@
     "35-R-3-4": {
       "status": "drawn",
       "crestIds": [
+        "hinomaru-ogi",
         "gohonbone-ogi",
-        "maru-ni-gohonbone-ogi",
-        "hinomaru-ogi"
+        "maru-ni-gohonbone-ogi"
       ]
     },
     "35-R-4-1": {
@@ -5236,8 +5236,8 @@
     "37-L-4-4": {
       "status": "drawn",
       "crestIds": [
-        "kumai-zasa",
-        "maru-ni-kumai-zasa"
+        "maru-ni-kumai-zasa",
+        "kumai-zasa"
       ]
     },
     "38-R-1-1": {

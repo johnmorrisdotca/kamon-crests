@@ -1,11 +1,14 @@
 // Where a crest comes from (rule 17): every crest is from the book or a variant, a variant says plainly that it has no cell of its own and
 // names the cells its parts come from, and a page can filter the variants out.
+import { readFileSync } from "node:fs";
+
 import { describe, expect, it } from "vitest";
 
 import { bookSourceCell } from "../scripts/book-data.mjs";
+import { match } from "../scripts/coverage-data.mjs";
 import { ALL } from "../scripts/crests/index";
 import { MANIFEST, manifest } from "./manifest";
-import { ORIGINS } from "./parts";
+import { MOTIFS, ORIGINS } from "./parts";
 import { facets, findCrests } from "./search";
 
 const variants = ALL.filter((def) => def.variantSource !== undefined);
@@ -65,5 +68,26 @@ describe("filtering by origin", () => {
     expect(counts.origins.book + counts.origins.variant).toBe(MANIFEST.length);
     expect(counts.origins.variant).toBe(variants.length);
     expect(facets(findCrests({ origin: "book" })).origins.variant).toBeUndefined();
+  });
+});
+
+describe("coverage and a variant", () => {
+  const states = JSON.parse(readFileSync(new URL("../docs/coverage/book-1892-states.json", import.meta.url), "utf8")) as { cells: Record<string, { status: string; crestIds?: string[] }> };
+  const origin = new Map(MANIFEST.map((record) => [record.id, record.origin]));
+
+  it("counts a cell of the 1892 book drawn only for a crest from the book, and links that crest first", () => {
+    for (const [key, cell] of Object.entries(states.cells)) {
+      if (cell.crestIds === undefined) continue;
+      expect(origin.get(cell.crestIds[0]), key).toBe("book");
+      expect(cell.status, key).toBe("drawn");
+    }
+  });
+
+  it("never lets a variant stand for a crest the 1892 book names", () => {
+    const entries = JSON.parse(readFileSync(new URL("../docs/coverage/kamon.json", import.meta.url), "utf8")) as { ja: string; sources?: string[] }[];
+    for (const entry of match(entries, MANIFEST, MOTIFS)) {
+      if (entry.have === null || entry.extra === true) continue;
+      if ((entry.sources ?? []).some((source) => source.startsWith("伊呂波分新撰紋帳"))) expect(origin.get(entry.have), entry.have).toBe("book");
+    }
   });
 });

@@ -67,6 +67,8 @@ const hasJapanese = (text) => /[぀-ヿ㐀-鿿]/.test(text);
 export function match(entries, ours, motifs) {
   const list = entries.map((entry) => ({ ...entry, have: null, by: null }));
   const taken = new Set();
+  // A variant has no cell of its own in the 1892 book, so it never stands for a crest the book names.
+  const fromBook = (entry) => (entry.sources ?? []).some((source) => source.startsWith("伊呂波分新撰紋帳"));
   const claim = (record, entry, by) => {
     entry.have = record.id;
     entry.by = by;
@@ -83,7 +85,7 @@ export function match(entries, ours, motifs) {
       for (const record of ours) {
         if (taken.has(record.id)) continue;
         const wanted = new Set(namesOf(record).map((name) => forms(name)[level]));
-        const found = list.find((entry) => entry.have === null && entryNames(entry).some((name) => name !== "" && wanted.has(forms(name)[level])));
+        const found = list.find((entry) => entry.have === null && !(record.origin === "variant" && fromBook(entry)) && entryNames(entry).some((name) => name !== "" && wanted.has(forms(name)[level])));
         if (found !== undefined) claim(record, found, level === 0 ? by : `${by} (loose)`);
       }
     }
