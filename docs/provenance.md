@@ -1469,11 +1469,11 @@ Sixteen rounded petals open from a round centre. The horizontal petals reach fur
 
 丸い中心から先の丸い花びらを十六枚伸ばします。左右は長く、上下は短くして、横に広い菱形にします。
 
-Measured: The sixteen tips mark a lozenge with a width close to four thirds of its height. Symmetry is restored across both axes while retaining the shorter upper and lower petals.
+Measured: The sixteen tips mark a lozenge about five fourths as wide as it is high (1.24 in the print). Folded over both axes and taken from the top petal round to the side one, the print's tips reach 80.3, 75.6, 76.3, 86.3 and 100 (the side petal set at 100); ours reach 80, 76, 76, 86 and 100 in every quarter, the print's four quarters made exactly equal, so the width is exactly five fourths of the height.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 39, left page, first row, fourth column from the right: 菊びし (左頁、一段目、右から四列目「菊びし」); public domain (保護期間満了); read 2026-11-26.
 
-43 guides, 17 shapes, 57 steps.
+43 guides, 17 shapes, 56 steps.
 
 ## Chrysanthemum wheel · 菊車 (`kiku-guruma`)
 

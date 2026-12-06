@@ -18,6 +18,8 @@ All notable changes to this project are written here. The format follows
 
 - **山桜 (`yamazakura`) and 丸に山桜 (`maru-ni-yamazakura`).** Redrawn from the cell of 山桜 in frame 37 of the 1892 crest book (山さくら, right page, third row, third column from the right): five notched petals that meet where their large circles cross, with thirty thin rays ending in dots round a ringed middle, in place of round petals with three dotted stamens each.
 
+- **菊菱 (`kiku-bishi`) is redrawn to its own cell** in frame 39 of the 1892 crest book (菊びし, left page, first row, fourth column from the right): the upper and lower petals are longer and the diagonal ones are set to the print's, so the lozenge is five fourths as wide as it is high, as the print is, where it was 1.30.
+
 ## [1.3.0] - 2026-12-06
 
 ### Added
