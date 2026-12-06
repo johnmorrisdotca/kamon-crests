@@ -9,10 +9,9 @@ const at = (r: number, direction: number): V => [r * Math.sin(direction * DEG), 
 const mirror = ([x, y]: V): V => [-x, y];
 
 /** The rounded tip is the circle tangent to both sides of a petal's sector. */
-export const chrysanthemumPetal = (base: number, reach: number, halfAngle: number): { region: Region; cap: Circle } => {
+export const chrysanthemumPetal = (base: number, reach: number, halfAngle: number, gap = 0.9): { region: Region; cap: Circle } => {
   const angle = halfAngle * DEG;
   const sin = Math.sin(angle);
-  const gap = 0.9;
   const centre = (reach + gap) / (1 + sin);
   const cap: Circle = { c: [0, centre], r: centre * sin - gap };
   const shoulder = onCircle(cap.c, cap.r, -angle);
@@ -129,16 +128,40 @@ export const uraGikuBuild = (c: Builder, reach: number): void => {
   c.fill("chrysanthemum", toPath(carve([sepals, stalk], []), { k }));
 };
 
+/** 菊菱's sixteen tips, from the top clockwise, the side petal set at 100. */
+const KIKU_BISHI_REACHES = [80, 76, 76, 86, 100, 86, 76, 76, 80, 76, 76, 86, 100, 86, 76, 76];
+
 export const kikuBishiBuild = (c: Builder, reach: number): void => {
   c.precision(3);
   const k = reach / 100;
   const turns = Array.from({ length: 16 }, (_, i) => 22.5 * i);
-  const reaches = [80, 76, 76, 86, 100, 86, 76, 76, 80, 76, 76, 86, 100, 86, 76, 76];
   for (const r of [100, 13, 10]) c.guideCircle([100, 100], r * k);
   c.guideSpokes(16, 11.25, reach);
-  const petals = sixteenPetals(c, k, 13, turns, reaches);
+  const petals = sixteenPetals(c, k, 13, turns, KIKU_BISHI_REACHES);
   c.group(() => petals.forEach((petal, i) => c.fill("chrysanthemum", toPath(petal, { k, turn: turns[i] }))));
   c.fill("chrysanthemum", toPath([disc(CENTRE, 10)], { k }));
+};
+
+/** A petal set in by `w` for its outline: its tip on the same compass centre `w` shorter, its sides ruled `w` further in, its foot on a circle `w` further out, or, where the petal is too narrow for two lines, `w` beyond where its two inner sides meet, so the narrow foot is solid. */
+const insetPetal = (base: number, reach: number, halfAngle: number, w: number): Region => {
+  const gap = 0.9 + w;
+  return chrysanthemumPetal(Math.max(base + w, gap / Math.sin(halfAngle * DEG) + w), reach - w, halfAngle, gap).region;
+};
+
+/** A petal in outline: the band between the petal and the petal set in by `w`. */
+const outlinedPetal = (base: number, reach: number, halfAngle: number, w: number): Region[] =>
+  carve([chrysanthemumPetal(base, reach, halfAngle).region], [insetPetal(base, reach, halfAngle, w)]);
+
+/** 菊菱 in outline: each of its sixteen petals and its round centre drawn as a line `w` wide, at the petals' own lengths. */
+export const kageKikuBishiBuild = (c: Builder, reach: number, w: number): void => {
+  c.precision(3);
+  const k = reach / 100;
+  const line = w / k;
+  const turns = Array.from({ length: 16 }, (_, i) => 22.5 * i);
+  for (const r of [100, 13, 10]) c.guideCircle([100, 100], r * k);
+  c.guideSpokes(16, 11.25, reach);
+  c.group(() => turns.forEach((turn, i) => c.fill("chrysanthemum", toPath(outlinedPetal(13, KIKU_BISHI_REACHES[i], 11.25, line), { k, turn }))));
+  c.fill("chrysanthemum", toPath(carve([disc(CENTRE, 10)], [disc(CENTRE, 10 - line)]), { k }));
 };
 
 export const jurokuUragikuBuild = (c: Builder, reach: number): void => {

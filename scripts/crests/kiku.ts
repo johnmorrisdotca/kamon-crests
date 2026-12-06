@@ -1,9 +1,9 @@
 import { kyoGikuBuild } from "./drawn/kyo-giku.ts";
 import { kikuNoEdaBuild } from "./drawn/kiku-no-eda.ts";
 import { shitabaGikuBuild } from "./drawn/shitaba-giku.ts";
-import { RING_GAP } from "../construct/builder.ts";
+import { RING_GAP, WEIGHT } from "../construct/builder.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
-import { maruNiFutatsuWariKikuBuild, kikuSuiBuild, uraGikuBuild, kikuBishiBuild, jurokuUragikuBuild, yaeUragikuBuild, uraKikuBishiBuild, kokonoeGikuBuild, kokumochiJushiGikuBuild, mitsuKikuBishiBuild, kikuIchiBuild, mitsuWariGikuBuild, kikuGurumaBuild, kaburoYaeGikuBuild } from "./drawn/kiku.ts";
+import { maruNiFutatsuWariKikuBuild, kikuSuiBuild, uraGikuBuild, kikuBishiBuild, jurokuUragikuBuild, yaeUragikuBuild, uraKikuBishiBuild, kokonoeGikuBuild, kokumochiJushiGikuBuild, mitsuKikuBishiBuild, kikuIchiBuild, mitsuWariGikuBuild, kageKikuBishiBuild, kikuGurumaBuild, kaburoYaeGikuBuild } from "./drawn/kiku.ts";
 import { defineCrest } from "./util.ts";
 import { ouchiKikuGurumaBuild } from "./drawn/kiku-ouchi.ts";
 import { hatsukiKikuGurumaBuild } from "./drawn/kiku-leaf-wheel.ts";
@@ -116,6 +116,28 @@ export const itowaNiKikuBishi = defineCrest({
   },
   build(c) {
     kikuBishiBuild(c, c.ring("ring-thread") - RING_GAP);
+  },
+});
+
+export const kageKikuBishi = defineCrest({
+  id: "kage-kiku-bishi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frames 39 and 40 have no chrysanthemum lozenge in outline. It is the package's 菊菱 kiku-bishi, measured from frame 39, left page, first row, fourth column (菊びし), at the same size and with the same petal lengths, each petal and the round centre drawn as an outline in the package's thread weight (a plain geometric construction: the same compass centres, each line set in by its width).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。39コマと40コマに、輪郭だけで描いた菊菱の図はありません。紋帳の「菊びし」（39コマ、左頁、一段目、右から四列目）から測った、このパッケージの「菊菱」を、同じ大きさ、同じ花びらの長さのまま、花びらと丸い中心を、このパッケージの糸輪と同じ太さの線で輪郭だけにして描いています（同じコンパスの中心を使い、線の太さの分だけ内側に描く、簡単な幾何の作図です）。",
+  },
+  name: { en: "Chrysanthemum lozenge in outline", ja: "陰菊菱" },
+  reading: "かげきくびし",
+  romaji: "kage kiku bishi",
+  frame: "none",
+  motifs: [{ motif: "chrysanthemum", count: 16, arrangement: "radial" }],
+  families: [],
+  aliases: ["outlined chrysanthemum lozenge", "kage kikubishi"],
+  construction: {
+    en: "The chrysanthemum lozenge drawn in fine outline: sixteen rounded petals, the level ones longest, round an outlined centre. Each petal's line follows the petal's own tip circle and sides, set in by the line's width.",
+    ja: "菊菱を細い線の輪郭だけで描きます。先の丸い花びら十六枚を、左右をいちばん長くして、輪郭だけの丸い中心のまわりに並べます。花びらの線は、その花びらの先の円と両側の線に沿い、線の太さの分だけ内側に引きます。",
+  },
+  build(c) {
+    kageKikuBishiBuild(c, 96, WEIGHT.thread);
   },
 });
 
