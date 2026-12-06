@@ -2505,9 +2505,15 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `itowa-ni-sangai-masu` name | 糸輪に三階枡 (いとわにさんがいます) | Three-tier measuring box in a thin ring |
 | `itowa-ni-sangai-masu` construction | 大きさの違う三つの枡を、大きい順に下から重ねます。上面に斜めの継ぎ目を、左右の側面の間に縦の継ぎ目を引きます。 | Stack three square measuring boxes in decreasing sizes. Rule the sloping seams for their top faces and the upright seam where their two sides meet. |
 | `itowa-ni-sangai-masu` source, place | 左頁、二段目、右から三列目「糸ワニ三がい升」 | left page, second row, third column from the right: 糸ワニ三がい升 |
+| `kasane-masu-ni-ume` name | 重ね枡に梅 (かさねますにうめ) | Plum blossom in two stacked measuring boxes |
+| `kasane-masu-ni-ume` construction | 同じ大きさの正方形の枡の枠を二つ、一つは辺を上下左右に向け、もう一つは八分の一回転させて角を上下左右に向けて置きます。どちらの枠も、角は同じ二つの円の上にあります。二つの枠は、交わるところごとに上と下が入れかわるように組み、下になる枠は、上の枠の縁から細い白を残して止めます。内側に、丸い花びら五枚の梅を一輪置き、五つの先がとがったがくと、短く曲がった柄を白く抜きます。 | Two square bands of one size, one upright and one turned an eighth of a turn, their corners on the same two circles, are woven over and under: going round, each lies on top at every other crossing, and the band beneath stops a narrow white short of it. Inside them a plum blossom of five round petals has its five-pointed calyx and a short curved stalk left white. |
+| `kasane-masu-ni-ume` source, place | 左頁、二段目、右から二列目「かさね升ニ梅」 | left page, second row, second column from the right: かさね升ニ梅 |
 | `mitsu-masu-owari-tsuta` name | 三つ枡大割蔦 (みつますおおわりつた) | Large split ivy in three measuring boxes |
 | `mitsu-masu-owari-tsuta` construction | 正方形の枡の枠を三重に置き、角を上下左右に向けます。内側に先が五つに分かれた大割蔦を収め、丸い継ぎ目を葉の中心より少し上に置きます。 | Turn three nested square bands to stand on their corners. A large split ivy leaf with five lobes sits inside, its small round joint just above the leaf's middle. |
 | `mitsu-masu-owari-tsuta` source, place | 左頁、一段目、右から二列目「三ッ升大割つた」 | left page, first row, second column from the right: 三ッ升大割つた |
+| `mitsu-masu-zakura` name | 三つ枡桜 (みつますざくら) | Cherry blossom in three measuring boxes |
+| `mitsu-masu-zakura` construction | 正方形の枡の枠を三重に、辺を上下左右に向けて置き、枠と枠の間に細い白をあけます。角は中心のまわりに打った円の上に置きます。内側の白い四角に桜を一輪置きます。花びらは五枚で、先は二つの丸い形に割れ、花びらの間を白い線で分けます。どの花びらにも、真ん中から外へ向けて白い線を一本ずつ入れ、真ん中には小さな丸を置きます。 | Three square bands stand upright one inside another, a narrow white between each and the next, their corners on circles struck about the centre. In the white square inside them, a cherry blossom of five notched petals, each two round lobes, is parted by white lines, with a white rib down each petal and a small round at the middle. |
+| `mitsu-masu-zakura` source, place | 左頁、四段目、右から一列目「三ッ升さくら」 | left page, fourth row, first column from the right: 三ッ升さくら |
 | `mitsu-mamezo` name | 三つ豆蔵 (みつまめぞう) | Three balancing dolls |
 | `mitsu-mamezo` construction | 三つの釣合い人形を中心のまわりに回して置きます。各人形に三角の笠と裾の広がる合羽を置き、弧を描く両腕の先に丸い重りを添えます。 | Three balancing dolls turn around the centre. Each has a triangular hat, a flared cloak and two curved arms carrying round weights. |
 | `mitsu-mamezo` source, place | 左頁、三段目、右から一列目「三ッまめぞう」 | left page, third row, first column from the right: 三ッまめぞう |

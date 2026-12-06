@@ -1014,6 +1014,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 向こう沢瀉 (`muko-omodaka`) was measured from frame 14 of the 1892 crest book (left page, third row, second column from the right).
 石持ち片喰 (`kokumochi-katabami`) was measured from frame 16 of the 1892 crest book (right page, fourth row, first column from the right, 石持片ばみ).
 糸輪に六つ頭巾 (`itowa-ni-mutsu-zukin`) was measured from frame 23 of the 1892 crest book (right page, fourth row, third column from the right, 糸ワニ六ッづきん).
+三つ枡桜 (`mitsu-masu-zakura`) was measured from frame 31 of the 1892 crest book (left page, fourth row, first column from the right, 三ッ升さくら).
+重ね枡に梅 (`kasane-masu-ni-ume`) was measured from frame 31 of the 1892 crest book (left page, second row, second column from the right, かさね升ニ梅).
 
 ## Not copyright: two notes on the crests themselves
 

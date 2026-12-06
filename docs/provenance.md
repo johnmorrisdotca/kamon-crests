@@ -7813,6 +7813,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 40 guides, 4 shapes, 52 steps.
 
+## Plum blossom in two stacked measuring boxes · 重ね枡に梅 (`kasane-masu-ni-ume`)
+
+Two square bands of one size, one upright and one turned an eighth of a turn, their corners on the same two circles, are woven over and under: going round, each lies on top at every other crossing, and the band beneath stops a narrow white short of it. Inside them a plum blossom of five round petals has its five-pointed calyx and a short curved stalk left white.
+
+同じ大きさの正方形の枡の枠を二つ、一つは辺を上下左右に向け、もう一つは八分の一回転させて角を上下左右に向けて置きます。どちらの枠も、角は同じ二つの円の上にあります。二つの枠は、交わるところごとに上と下が入れかわるように組み、下になる枠は、上の枠の縁から細い白を残して止めます。内側に、丸い花びら五枚の梅を一輪置き、五つの先がとがったがくと、短く曲がった柄を白く抜きます。
+
+Measured: From the cell, with the upright square's outer corners on the layout circle: the upright band's edges stand about 67.9 and 55.4 from the centre, the turned band's about 66.6 and 55.1 (ours both 67.9 and 55.2, their corners on circles of 96 and 78). In the print the turned square's centre is about 4.5 units left of the upright one's, the turned square is about 4 to 6 units wider than tall, measured to its corners' tips, and the upright square is about 3 units wider than tall; ours share one centre and are square. At the crossings the band beneath stops at the printed line of the band on top, about 2.3 wide (ours a white gap of 2). The plum's petals reach about 51 from the centre and its notches stand about 37 out at the outer edge of the line (ours petals of radius 22.5 whose centres stand 29.5 out, reaching 52, notches at 38); the print's petals are a little flattened at their sides and differ from one another by 2 or 3 units. The calyx's points reach about 23 and its hollows about 13 on the mean, its sides hollow (ours 23 and 12, each side an arc of radius 18); the print's star is freehand and leaf-like, its points between about 18 and 24 from the squares' centre and its hollows between about 8 and 14, and its middle a unit or two off that centre, so the star is the most regularised part after the stalk. The stalk, about 3.5 wide, runs from the middle down and to the right, its end about 18.5 right and 23.5 down (ours a white band 3 wide on an arc of radius 25 from the middle to 18.5 right and 24 down); the print's stalk is drawn as two lines that run on inside the calyx and its end is forked, while ours is white, one with the calyx, its end cut square. The plum is one fill, its five petals and the calyx's five points struck in place and not as one unit stepped round, since the stalk makes the flower one-sided; the package's 三つ寄せ裏梅 builds its calyx the same way.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 31, left page, second row, second column from the right: かさね升ニ梅 (左頁、二段目、右から二列目「かさね升ニ梅」); public domain (保護期間満了); read 2026-12-06.
+
+57 guides, 3 shapes, 72 steps.
+
 ## Large split ivy in three measuring boxes · 三つ枡大割蔦 (`mitsu-masu-owari-tsuta`)
 
 Turn three nested square bands to stand on their corners. A large split ivy leaf with five lobes sits inside, its small round joint just above the leaf's middle.
@@ -7824,6 +7836,18 @@ Measured: The leaf takes just over a third of the diamond's breadth and sits a l
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 31, left page, first row, second column from the right: 三ッ升大割つた (左頁、一段目、右から二列目「三ッ升大割つた」); public domain (保護期間満了); read 2026-11-26.
 
 45 guides, 7 shapes, 78 steps.
+
+## Cherry blossom in three measuring boxes · 三つ枡桜 (`mitsu-masu-zakura`)
+
+Three square bands stand upright one inside another, a narrow white between each and the next, their corners on circles struck about the centre. In the white square inside them, a cherry blossom of five notched petals, each two round lobes, is parted by white lines, with a white rib down each petal and a small round at the middle.
+
+正方形の枡の枠を三重に、辺を上下左右に向けて置き、枠と枠の間に細い白をあけます。角は中心のまわりに打った円の上に置きます。内側の白い四角に桜を一輪置きます。花びらは五枚で、先は二つの丸い形に割れ、花びらの間を白い線で分けます。どの花びらにも、真ん中から外へ向けて白い線を一本ずつ入れ、真ん中には小さな丸を置きます。
+
+Measured: From the cell, with the outer square's corners on the layout circle (its outer edge 67.9 from the centre): the bands' edges stand about 67.9 and 56.8, 53.7 and 44.0, 40.7 and 30.9 from the centre (ours 67.9 and 57.3, 53.7 and 43.8, 41.0 and 31.1, their corners on circles of 96 and 81, 76 and 62, 58 and 44), so the bands are about 10 wide with about 3 of white between. Each band is a pair of printed lines with the wide space between them; the narrow space between one pair and the next is read as white, which gives three bands of about the print's width and whites of about its line. Those figures are the means of the four sides, and the squares are regularised to them: in the print the inner two squares are taller than wide and sit low. The innermost white square's sides stand 32.0 up, 35.5 down, 29.9 right and 29.2 left of the centre in the print (ours 31.1 each), so it is about 59 wide and 67.5 tall against ours 62.2 square, and its lower side is 4.4 below ours, the largest difference; every other side of every band is within 2.6 of ours, most within 1.5, and the outer square's sides within 1.6. The blossom is about 2 units right of the squares' middle in the print; ours is on it. Its petals' notches are about 25.5 out and their lobes about 30 out at the middle of the line, the lobes' widest about 17 to 24 degrees either side of each petal's line (ours 17, the low end, so our petals are a little narrower than the print's mean), and the petals are parted on lines 36 degrees either side (ours: lobes of radius 9 whose centres stand 21 out and 17 degrees either side, so the notch is at 26.5 and the lobes reach 30). The ribs run from the middle round to about 19 out (ours 19). The round's line is about 4.5 from the centre (ours a white ring from 3.5 to 5.5 about a black round). The print's lines are 2 to 2.5 wide; the white lines are 2. The five petals of the print differ by 1 or 2 units; ours are one petal stepped round.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 31, left page, fourth row, first column from the right: 三ッ升さくら (左頁、四段目、右から一列目「三ッ升さくら」); public domain (保護期間満了); read 2026-12-06.
+
+46 guides, 9 shapes, 69 steps.
 
 ## Three balancing dolls · 三つ豆蔵 (`mitsu-mamezo`)
 

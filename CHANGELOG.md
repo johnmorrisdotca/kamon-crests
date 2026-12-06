@@ -34,6 +34,10 @@ All notable changes to this project are written here. The format follows
 
 - **糸輪に六つ頭巾 (`itowa-ni-mutsu-zukin`).** Six hoods about a white round in a thin ring: each a five-sided cap with a tab at its neck and a chin band under the tab, with a small eyelet at each end. Measured from frame 23 of the 1892 crest book.
 
+- **三つ枡桜 (`mitsu-masu-zakura`).** A cherry blossom in three nested square bands: five notched petals parted by white lines, with a white rib down each. Measured from frame 31 of the 1892 crest book.
+
+- **重ね枡に梅 (`kasane-masu-ni-ume`).** A plum blossom in two square bands, one upright and one turned, woven over and under; the plum's calyx and stalk are left white. Measured from frame 31 of the 1892 crest book.
+
 ### Changed
 
 - **The clematis family's base form is now 鉄線 (`tessen`), the plain six-petal clematis,** in place of 八重鉄線 (`yae-tessen`). The family's crests are listed and described from the plain form; no drawing changes.
