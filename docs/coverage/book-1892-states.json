@@ -2884,7 +2884,10 @@
       ]
     },
     "23-R-4-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "itowa-ni-mutsu-zukin"
+      ]
     },
     "23-R-4-4": {
       "status": "missing"
@@ -6448,8 +6451,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 845,
-      "missing": 368,
+      "drawn": 846,
+      "missing": 367,
       "held": 83
     },
     "frames": {
@@ -6563,8 +6566,8 @@
       },
       "23": {
         "cells": 32,
-        "drawn": 16,
-        "missing": 15,
+        "drawn": 17,
+        "missing": 14,
         "held": 1
       },
       "24": {
@@ -6913,8 +6916,8 @@
       },
       "23R": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 3,
+        "drawn": 13,
+        "missing": 2,
         "held": 1
       },
       "23L": {
