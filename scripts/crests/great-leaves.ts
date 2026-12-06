@@ -206,3 +206,24 @@ export const chigaiGashiwa = defineCrest({
     crossBuild(c, "oak", R);
   },
 });
+
+export const maruNiDakiGashiwa = defineCrest({
+  id: "maru-ni-daki-gashiwa",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 17, where the book prints its oak leaves, has one leaf and three leaves in a ring (丸に一枚かしは, frame 16, and 丸に三ッ柏, frame 17) but not two leaves embracing. The motif is the package's 抱き柏 daki-gashiwa, measured from its cell, frame 17, right page, first row, first column from the right (抱かしは), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の柏が並ぶ16コマと17コマには、輪に入った一枚の柏（「丸に一枚かしは」、16コマ）と三つ柏（「丸に三ッ柏」、17コマ）はありますが、輪に入った抱き柏はありません。図柄は、紋帳の17コマ、右頁、一段目、右から一列目の「抱かしは」から測った、このパッケージの「抱き柏」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。",
+  },
+  name: { en: "Embracing oak leaves in a circle", ja: "丸に抱き柏" },
+  reading: "まるにだきかしわ",
+  romaji: "maru ni daki gashiwa",
+  frame: "ring-medium",
+  motifs: dakiGashiwa.motifs,
+  families: [],
+  aliases: ["embracing oak leaves in a ring", "丸に抱柏", "まるにだきがしわ"],
+  construction: { en: "The embracing oak leaves scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it, as 丸に一枚柏 sets its leaf.", ja: "抱き柏を縮めて、「丸に一枚柏」の葉と同じように、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: dakiGashiwa.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    embraceBuild(c, "oak", inner - RING_GAP);
+  },
+});

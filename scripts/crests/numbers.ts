@@ -960,4 +960,8 @@ export const NUMBERS: Record<string, number> = {
   "gosan-oni-kiri": 957,
   "maru-ni-gosan-oni-kiri": 958,
   "wari-giri": 959,
+  "maru-ni-ken-umebachi": 960,
+  "maru-ni-daki-gashiwa": 961,
+  "maru-ni-sakura": 962,
+  "maru-ni-sasa-rindo": 963,
 };

@@ -6,6 +6,20 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **丸に桜 (`maru-ni-sakura`), a variant.** 桜 (frame 37, さくら) in the package's medium ring, its petal tips at the ring's white. The 1892 crest book rings no cherry.
+
+- **丸に笹竜胆 (`maru-ni-sasa-rindo`), a variant.** 笹竜胆 (frame 13, 笹りんだう) in the package's medium ring. The book rings two gentians (丸に二ッりんだう) but not the bamboo-grass gentian.
+
+- **丸に剣梅鉢 (`maru-ni-ken-umebachi`), a variant.** 剣梅鉢 (frame 24, けんむめばち) in the package's medium ring. The book rings only the plain plum bowl.
+
+- **丸に抱き柏 (`maru-ni-daki-gashiwa`), a variant.** 抱き柏 (frame 17, 抱かしは) in the package's medium ring, as 丸に一枚柏 sets its leaf. The book rings one oak leaf and three, not two embracing.
+
+### Fixed
+
+- **笹竜胆 (`sasa-rindo`) quotes its cell as printed.** The label at frame 13 (right page, third row, first column) reads 笹りんだう in the print and the book index; the notes had 笹りんどう.
+
 ## [1.4.0] - 2026-12-07
 
 ### Added

@@ -1261,7 +1261,8 @@
     "13-R-3-1": {
       "status": "drawn",
       "crestIds": [
-        "sasa-rindo"
+        "sasa-rindo",
+        "maru-ni-sasa-rindo"
       ]
     },
     "13-R-3-2": {
@@ -1877,7 +1878,8 @@
     "17-R-1-1": {
       "status": "drawn",
       "crestIds": [
-        "daki-gashiwa"
+        "daki-gashiwa",
+        "maru-ni-daki-gashiwa"
       ]
     },
     "17-R-1-2": {
@@ -3075,7 +3077,8 @@
     "24-L-1-2": {
       "status": "drawn",
       "crestIds": [
-        "ken-umebachi"
+        "ken-umebachi",
+        "maru-ni-ken-umebachi"
       ]
     },
     "24-L-1-3": {
@@ -5098,7 +5101,8 @@
     "37-R-1-3": {
       "status": "drawn",
       "crestIds": [
-        "sakura"
+        "sakura",
+        "maru-ni-sakura"
       ]
     },
     "37-R-1-4": {
