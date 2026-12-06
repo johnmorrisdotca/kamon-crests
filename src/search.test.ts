@@ -34,6 +34,15 @@ describe("findCrests", () => {
     expect(ids({ count: 3 })).toContain("mitsuba-aoi");
   });
 
+  it("matches the motif, its count, arrangement and turn on the same motif of a crest", () => {
+    expect(ids({ motif: "crescent", count: 3 })).not.toContain("futsuka-zuki-mitsu-boshi");
+    expect(ids({ motif: "star", count: 3 })).toContain("futsuka-zuki-mitsu-boshi");
+    expect(ids({ motif: "crescent", count: 1, arrangement: "single" })).toContain("futsuka-zuki-mitsu-boshi");
+    expect(ids({ motif: "crescent", arrangement: "triangle" })).not.toContain("futsuka-zuki-mitsu-boshi");
+    for (const record of findCrests({ motif: "tomoe", count: 3, turn: "left" })) expect(record.motifs.some((use) => use.motif === "tomoe" && use.count === 3 && use.turn === "left")).toBe(true);
+    expect(ids({ count: 3 })).toContain("futsuka-zuki-mitsu-boshi");
+  });
+
   it("finds by arrangement, by turn and by the kind of motif", () => {
     expect(ids({ arrangement: "crossed" })).toContain("chigai-takanoha");
     const left = MANIFEST.filter((record) => record.motifs.some((use) => use.turn === "left"));

@@ -33,7 +33,8 @@ export type CountRange = number | { min?: number; max?: number };
 
 /**
  * What `findCrests()` asks. Every field that is given must match (and); a field that takes several values matches
- * any of them (or). Left out, a field asks nothing.
+ * any of them (or). The motif's own fields (`motif`, `motifKind`, `count`, `arrangement`, `turn`) must match the same motif of the
+ * crest: `{ motif: "crescent", count: 3 }` is three crescents, not a crescent and three of something else. Left out, a field asks nothing.
  *
  * @example
  * ```ts
@@ -189,11 +190,18 @@ export const findCrests = (query: CrestQuery = {}): CrestRecord[] => {
     if (frames !== undefined && !frames.includes(record.frame)) return false;
     if (query.ring === true && !record.frame.startsWith("ring-")) return false;
     if (query.ring === false && record.frame.startsWith("ring-")) return false;
-    if (motifs !== undefined && !record.motifs.some((use) => motifs.includes(use.motif))) return false;
-    if (kinds !== undefined && !record.motifs.some((use) => kinds.includes(motifTerm(use.motif)?.kind as never))) return false;
-    if (query.count !== undefined && !record.motifs.some((use) => use.count === query.count)) return false;
-    if (arrangements !== undefined && !record.motifs.some((use) => arrangements.includes(use.arrangement))) return false;
-    if (query.turn !== undefined && !record.motifs.some((use) => use.turn === query.turn)) return false;
+    if (
+      (motifs !== undefined || kinds !== undefined || query.count !== undefined || arrangements !== undefined || query.turn !== undefined) &&
+      !record.motifs.some(
+        (use) =>
+          (motifs === undefined || motifs.includes(use.motif)) &&
+          (kinds === undefined || kinds.includes(motifTerm(use.motif)?.kind as never)) &&
+          (query.count === undefined || use.count === query.count) &&
+          (arrangements === undefined || arrangements.includes(use.arrangement)) &&
+          (query.turn === undefined || use.turn === query.turn),
+      )
+    )
+      return false;
     if (kin !== undefined && !kin.includes(record.family)) return false;
     if (family !== undefined && !record.families.some((one) => fold(`${one.en} ${one.ja} ${one.reading ?? ""}`).includes(family))) return false;
     if (query.usedBy === true && record.usedBy.length === 0) return false;

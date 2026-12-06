@@ -9,6 +9,7 @@ All notable changes to this project are written here. The format follows
 ### Fixed
 
 - **Search: the long-vowel mark.** `キキョー` and `ききょー` now find 桔梗 (`kikyo`) as `キキョウ`, `kikyou` and `kikyō` do; `ー` and the written-out long vowels of kana (`おう`, `おお`, `うう`) fold to one vowel.
+- **Search: one motif for `motif`, `count`, `arrangement`, `turn` and `motifKind`.** Given together, they must match the same motif of a crest: `findCrests({ motif: "crescent", count: 3 })` no longer finds the crescent with three stars. A query with only one of them finds what it did.
 
 ### Changed
 
