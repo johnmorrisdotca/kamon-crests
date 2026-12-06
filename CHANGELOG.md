@@ -18,6 +18,8 @@ All notable changes to this project are written here. The format follows
 
 ### Changed
 
+- **十六八重表菊 (`juroku-yae-giku`) and 丸に菊 (`maru-ni-kiku`).** Measured from frame 40 of the 1892 crest book (right page, second row, second column from the right: 十六八重きく; third row, second column from the right: 丸にきく). In 十六八重表菊 the front petals now reach the outer circle, as far as the petals behind, so the back petals show only as small tips in the notches; before, the front petals stopped at nine tenths and the back tips stood out round the rim. In both, the centre disc is a little larger (0.13 of the reach) and the white lines are the package's hair weight.
+
 - **The clematis family's base form is now 鉄線 (`tessen`), the plain six-petal clematis,** in place of 八重鉄線 (`yae-tessen`). The family's crests are listed and described from the plain form; no drawing changes.
 
 ### Fixed

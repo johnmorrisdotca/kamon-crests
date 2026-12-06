@@ -5489,7 +5489,10 @@
       "status": "missing"
     },
     "40-R-2-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "juroku-yae-giku"
+      ]
     },
     "40-R-2-3": {
       "status": "drawn",
@@ -5510,7 +5513,10 @@
       ]
     },
     "40-R-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-kiku"
+      ]
     },
     "40-R-3-3": {
       "status": "drawn",
@@ -6426,8 +6432,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 838,
-      "missing": 375,
+      "drawn": 840,
+      "missing": 373,
       "held": 83
     },
     "frames": {
@@ -6643,8 +6649,8 @@
       },
       "40": {
         "cells": 32,
-        "drawn": 23,
-        "missing": 8,
+        "drawn": 25,
+        "missing": 6,
         "held": 1
       },
       "41": {
@@ -7095,8 +7101,8 @@
       },
       "40R": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 4,
+        "drawn": 14,
+        "missing": 2,
         "held": 0
       },
       "40L": {
