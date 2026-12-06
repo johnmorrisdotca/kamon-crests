@@ -195,6 +195,27 @@ export const kenMokko = defineCrest({
   },
 });
 
+export const maruNiKenMokko = defineCrest({
+  id: "maru-ni-ken-mokko",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 44, where the book prints its quinces, has the quince in a ring (丸に木瓜, left page, third row, first column) and the sword quince (釼木瓜) beside it, but not the sword quince in a ring. The motif is the package's 剣木瓜 ken-mokko, measured from its cell, frame 44, left page, third row, second column from the right (釼木瓜), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The outer edges of its four lobes, the farthest part from the centre, meet the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の木瓜が並ぶ44コマには、輪に入った木瓜（「丸に木瓜」、左頁、三段目、右から一列目）と、その隣に剣木瓜（「釼木瓜」）はありますが、輪に入った剣木瓜はありません。図柄は、紋帳の44コマ、左頁、三段目、右から二列目の「釼木瓜」から測った、このパッケージの「剣木瓜」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。四つの裂片の外の縁（中心からいちばん遠いところ）が、輪の内側の白に接しています。",
+  },
+  name: { en: "Sword quince blossom in a circle", ja: "丸に剣木瓜" },
+  reading: "まるにけんもっこう",
+  romaji: "maru ni ken mokkō",
+  frame: "ring-medium",
+  motifs: kenMokko.motifs,
+  families: [],
+  aliases: ["sword quince ring", "丸に釼木瓜"],
+  construction: { en: "The sword quince blossom scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "剣木瓜を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: kenMokko.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    kenMokkoBuild(c, inner - RING_GAP);
+  },
+});
+
 export const mitsuUri = defineCrest({
   id: "mitsu-uri",
   name: { en: "Three melons", ja: "三つ瓜" },
