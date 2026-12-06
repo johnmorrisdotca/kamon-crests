@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"The three hexagons with their flower lozenges, one above two, inside a ring as fine as a thread, the top corner a narrow white from the ring.","ja":"糸のように細い輪の中に、花菱の入った三つの亀甲を品の字に収めます。いちばん上の角は、輪から細い白の分だけ離します。"};
+const description: { en: string; ja: string } = {"en":"The three hexagons with their flower lozenges, one above two, inside a ring as fine as a thread, the top corner a narrow white from the ring, the two lower outer corners a little further.","ja":"糸のように細い輪の中に、花菱の入った三つの亀甲を品の字に収めます。いちばん上の角は、輪から細い白線一本分だけ離します。下の二つの外側の角は、それより少し遠くなります。"};
 
 export default construction;
 export { construction, description };

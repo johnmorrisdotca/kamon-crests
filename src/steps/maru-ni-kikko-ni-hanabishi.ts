@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"The tortoise-shell hexagon with its flower lozenge inside a ring about a tenth of the diameter thick, its top and bottom corners a narrow white from the ring.","ja":"直径の約10分の1の太さの輪の中に、花菱の入った亀甲を収めます。亀甲の上と下の角は、輪から細い白の分だけ離します。"};
+const description: { en: string; ja: string } = {"en":"The tortoise-shell hexagon with its flower lozenge inside a ring about a tenth of the diameter thick, its top and bottom corners a narrow white from the ring.","ja":"直径の約10分の1の太さの輪の中に、花菱の入った亀甲を収めます。亀甲の上と下の角は、輪から細い白線一本分だけ離します。"};
 
 export default construction;
 export { construction, description };

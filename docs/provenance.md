@@ -895,11 +895,11 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Three oak leaves in a hexagon · 亀甲に三つ柏 (`kikko-ni-mitsu-gashiwa`)
 
-A tortoise-shell hexagon, one corner up: a thick band, a narrow white line, a thin line, and inside it the three oak leaves, their tips as far out as the flower lozenge's side petals in 亀甲に花菱.
+A tortoise-shell hexagon, one corner up: a thick band, a narrow white line, a thin line, and inside it the three oak leaves, their tips as far out as the flower lozenge's side petals in 亀甲に花菱, the nearest white to a side about 2.8. The veins keep the package's hair weight scaled with the leaves, about 0.7 on the page, finer than in 丸に三つ柏.
 
-角を上にした亀甲です。太い帯、細い白線、細い線の順に重ね、その内側に三枚の柏の葉を収めます。葉の先は、亀甲に花菱の左右の花びらと同じところまでにします。
+角を上にした亀甲です。太い帯、細い白線、細い線の順に重ね、その内側に三枚の柏の葉を収めます。葉の先は、「亀甲に花菱」の左右の花びらの先と同じところまで届かせます。葉と辺のあいだの白は、いちばん狭いところで約2.8です。葉脈は、このパッケージのいちばん細い線を葉と同じ割合で縮めた太さ（約0.7）で、「丸に三つ柏」より細くなります。
 
-Variant: No cell of its own in the 1892 crest book: frames 16, 17, 40 and 41 have no oak leaves in a tortoise shell. Its shell is the package's 亀甲に花菱 kikko-ni-hanabishi's, measured from frame 41, right page, second row, second column (亀甲); its three oak leaves are the package's 三つ柏 mitsu-gashiwa, measured from frame 17, right page, third row, second column (三ッかしは), unchanged but for their size, their tips at the flower's reach in that shell. (1892年の紋帳に、この紋そのものの図はありません。16、17、40、41コマに、亀甲に柏を入れた図はありません。亀甲は、紋帳の「亀甲」（41コマ、右頁、二段目、右から二列目）から測った、このパッケージの「亀甲に花菱」の亀甲です。三枚の柏の葉は、紋帳の「三ッかしは」（17コマ、右頁、三段目、右から二列目）から測った、このパッケージの「三つ柏」で、大きさだけを変え、葉の先を、その亀甲の中の花菱と同じところまでにしています。)
+Variant: No cell of its own in the 1892 crest book: frames 16, 17, 40 and 41 have no oak leaves in a tortoise shell. Its shell is the package's 亀甲に花菱 kikko-ni-hanabishi's, measured from frame 41, right page, second row, second column (亀甲); its three oak leaves are the package's 三つ柏 mitsu-gashiwa, measured from frame 17, right page, third row, second column (三ッかしは), unchanged but for their size, their tips at the flower's reach in that shell (44: chosen from 亀甲に花菱, not measured from the leaves). (1892年の紋帳に、この紋そのものの図はありません。16、17、40、41コマに、亀甲に柏を入れた図はありません。亀甲は、紋帳の「亀甲」（41コマ、右頁、二段目、右から二列目）から測った、このパッケージの「亀甲に花菱」の亀甲です。三枚の柏の葉は、紋帳の「三ッかしは」（17コマ、右頁、三段目、右から二列目）から測った、このパッケージの「三つ柏」です。大きさだけを変え、葉の先が、「亀甲に花菱」の左右の花びらの先と同じところまで届くようにしています。この44という数は、葉を測って出したものではなく、「亀甲に花菱」の花菱が届くところから決めたものです。)
 
 74 guides, 6 shapes, 104 steps.
 
@@ -9813,9 +9813,9 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 The tortoise-shell hexagon with its flower lozenge inside a ring about a tenth of the diameter thick, its top and bottom corners a narrow white from the ring.
 
-直径の約10分の1の太さの輪の中に、花菱の入った亀甲を収めます。亀甲の上と下の角は、輪から細い白の分だけ離します。
+直径の約10分の1の太さの輪の中に、花菱の入った亀甲を収めます。亀甲の上と下の角は、輪から細い白線一本分だけ離します。
 
-Variant: No cell of its own in the 1892 crest book: frames 40 and 41 have no tortoise shell with a flower lozenge in a ring (41, right page, first row, third column is two shells interlocked round the flower, another crest). Its shell and flower are the package's 亀甲に花菱 kikko-ni-hanabishi, measured from frame 41, right page, second row, second column (亀甲), unchanged but for their size, set in the package's medium ring with the package's white inside it (rule 6). (1892年の紋帳に、この紋そのものの図はありません。40コマと41コマに、花菱を入れた亀甲を輪に入れた図はありません（41コマ、右頁、一段目、右から三列目の図は、花菱のまわりに二つの亀甲を組んだ別の紋です）。亀甲と花菱は、紋帳の「亀甲」（41コマ、右頁、二段目、右から二列目）から測った、このパッケージの「亀甲に花菱」です。大きさだけを変え、このパッケージの中輪（ルール6）の中に、輪の内側の白を残して入れています。)
+Variant: No cell of its own in the 1892 crest book: frames 40 and 41 have no tortoise shell with a flower lozenge in a ring (41, right page, first row, third column is two shells interlocked round the flower, another crest). Its shell and flower are the package's 亀甲に花菱 kikko-ni-hanabishi, measured from frame 41, right page, second row, second column (亀甲), unchanged but for their size, set in the package's medium ring with the package's white inside it (rule 6). (1892年の紋帳に、この紋そのものの図はありません。40コマと41コマに、輪の中に花菱入りの亀甲を収めた図はありません（41コマ、右頁、一段目、右から三列目の図は、花菱のまわりに二つの亀甲を組んだ別の紋です）。亀甲と花菱は、紋帳の「亀甲」（41コマ、右頁、二段目、右から二列目）から測った、このパッケージの「亀甲に花菱」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。)
 
 45 guides, 8 shapes, 74 steps.
 
@@ -10023,11 +10023,11 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Flower lozenge in three hexagons in a thread ring · 糸輪に三つ盛り亀甲に花菱 (`itowa-ni-mitsumori-kikko-ni-hanabishi`)
 
-The three hexagons with their flower lozenges, one above two, inside a ring as fine as a thread, the top corner a narrow white from the ring.
+The three hexagons with their flower lozenges, one above two, inside a ring as fine as a thread, the top corner a narrow white from the ring, the two lower outer corners a little further.
 
-糸のように細い輪の中に、花菱の入った三つの亀甲を品の字に収めます。いちばん上の角は、輪から細い白の分だけ離します。
+糸のように細い輪の中に、花菱の入った三つの亀甲を品の字に収めます。いちばん上の角は、輪から細い白線一本分だけ離します。下の二つの外側の角は、それより少し遠くなります。
 
-Variant: No cell of its own in the 1892 crest book: the book prints the three flower-bearing shells only without a ring, 三ッきっこう (frame 41, right page, first row, second column), the package's 三つ盛り亀甲に花菱 mitsumori-kikko-ni-hanabishi. These are that crest's shells and flowers, measured from that cell, at their places but scaled about the crest's centre so that the top corner stands the package's white inside the package's thread ring (rule 6). (1892年の紋帳に、この紋そのものの図はありません。紋帳にある、花菱を入れた三つの亀甲は、輪のない「三ッきっこう」（41コマ、右頁、一段目、右から二列目。このパッケージの「三つ盛り亀甲に花菱」）だけです。その図から測った亀甲と花菱を、並べ方はそのままで、家紋の中心から縮め、いちばん上の角が、このパッケージの糸輪（ルール6）の内側に白を残して収まるようにしています。)
+Variant: No cell of its own in the 1892 crest book: the book prints the three flower-bearing shells only without a ring, 三ッきっこう (frame 41, right page, first row, second column), the package's 三つ盛り亀甲に花菱 mitsumori-kikko-ni-hanabishi. These are that crest's shells and flowers, measured from that cell, at their places but scaled about the crest's centre so that the top corner stands the package's white inside the package's thread ring (rule 6); the two lower outer corners stand a little further in, about 4.1. (1892年の紋帳に、この紋そのものの図はありません。紋帳にある、花菱を入れた三つの亀甲は、輪のない「三ッきっこう」（41コマ、右頁、一段目、右から二列目。このパッケージの「三つ盛り亀甲に花菱」）だけです。その図から測った亀甲と花菱を、並べ方はそのままで、紋の中心に向けて縮め、いちばん上の角が、このパッケージの糸輪（ルール6）に、輪の内側の白を残して収まるようにしています（下の二つの外側の角は、それより少し離れて、輪から約4.1です）。)
 
 128 guides, 22 shapes, 178 steps.
 
