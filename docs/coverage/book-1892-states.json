@@ -5590,7 +5590,10 @@
       ]
     },
     "40-R-2-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hatsuki-kiku-bishi"
+      ]
     },
     "40-R-2-2": {
       "status": "drawn",
@@ -6537,8 +6540,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 874,
-      "missing": 339,
+      "drawn": 875,
+      "missing": 338,
       "held": 83
     },
     "frames": {
@@ -6754,8 +6757,8 @@
       },
       "40": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 6,
+        "drawn": 26,
+        "missing": 5,
         "held": 1
       },
       "41": {
@@ -7206,8 +7209,8 @@
       },
       "40R": {
         "cells": 16,
-        "drawn": 14,
-        "missing": 2,
+        "drawn": 15,
+        "missing": 1,
         "held": 0
       },
       "40L": {

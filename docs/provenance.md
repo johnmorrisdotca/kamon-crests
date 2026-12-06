@@ -1547,6 +1547,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 26 guides, 17 shapes, 46 steps.
 
+## Chrysanthemum lozenge with leaves · 葉付き菊菱 (`hatsuki-kiku-bishi`)
+
+A lozenge is cut level through its side corners. Below the line, half a chrysanthemum fans up from the lower corner: its petals lie between ruled lines every 18 degrees from a small round heart, and each is rounded by an arc just under the line. Above it lie three leaves with their veins. Every line is a white line.
+
+横の角を通る水平の線で菱を上下に分けます。線の下には、下の角から菊の花の半分が扇のように開きます。花びらは、小さな丸い中心から18度ごとに引いた直線の間にあり、先は線のすぐ下で弧を描いて丸くなります。線の上には、葉脈のある葉を三枚置きます。描く線はすべて白い線です。
+
+Measured: Frame 40, in the cell's pixels (1.62 to a unit, the side corners on the layout circle). The lozenge is 1.2 times as wide as it is high (side corners 96, upper and lower corners 80). Every printed line is a white line on the black lozenge, as in 梔子菱, so the paper the print leaves between the leaves, and between the petals' tops and the level line, is black in ours. The flower's lines, folded about the upright, leave the heart at 10.7, 29.3 and 45.2 degrees; ours are 9, 27 and 45, so that every petal is the same width, 18 degrees, the outer petal cut by the lozenge's edge. The print's lines bow a little outward, as ribs; ours are ruled straight, within about 2 units of them. The print's flower stands 1 to 3 units left of the lozenge's middle; ours is on it. The heart is 18.5 high in the print and drawn there in outline; ours is a black circle of 11 about a point 8 above the lower corner. Every petal's top is the same rule: an arc that rises 4.5 above its lines' ends, which stand 8.5 under the level line (the print's tops rise to about 3 under it at the middle and lower at the sides). The three leaves are freehand in the print: each of their lines is an arc of a whole-number width (or a ruled line where the arc is wider than 150) between two points read from the cell to the nearest unit, and the middle leaf's upper edge meets its right-hand line at a corner where the print runs on in one curve. The print's lines are about 1.9 wide; ours are white lines 2 wide.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, right page, second row, first column from the right: 菊ひし (右頁、二段目、右から一列目「菊ひし」); public domain (保護期間満了); read 2026-12-06.
+
+155 guides, 2 shapes, 205 steps.
+
 ## Layered chrysanthemum with drooping petals · 禿八重菊 (`kaburo-yae-giku`)
 
 Set the hub above the middle and draw pointed petals with two arcs meeting at each tip. Lengthen the lower petals and leave thin paper divisions where the second row shows between them.

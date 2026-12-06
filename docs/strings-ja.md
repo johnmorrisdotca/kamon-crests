@@ -907,6 +907,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yae-uragiku` name | 八重裏菊 (やえうらぎく) | Double chrysanthemum from behind |
 | `yae-uragiku` construction | がくのまわりに、先のとがった花びらを八枚ずつ二重に並べます。花びらの両脇は円弧で描き、手前の花びらの間から奥の花びらの先を見せます。 | Two rows of eight pointed petals spread out around the calyx. Each petal is bounded by two compass arcs, and the back row shows between the front points. |
 | `yae-uragiku` source, place | 右頁、四段目、右から三列目「八重うらきく」 | right page, fourth row, third column from the right: 八重うらきく |
+| `hatsuki-kiku-bishi` name | 葉付き菊菱 (はつききくびし) | Chrysanthemum lozenge with leaves |
+| `hatsuki-kiku-bishi` construction | 横の角を通る水平の線で菱を上下に分けます。線の下には、下の角から菊の花の半分が扇のように開きます。花びらは、小さな丸い中心から18度ごとに引いた直線の間にあり、先は線のすぐ下で弧を描いて丸くなります。線の上には、葉脈のある葉を三枚置きます。描く線はすべて白い線です。 | A lozenge is cut level through its side corners. Below the line, half a chrysanthemum fans up from the lower corner: its petals lie between ruled lines every 18 degrees from a small round heart, and each is rounded by an arc just under the line. Above it lie three leaves with their veins. Every line is a white line. |
+| `hatsuki-kiku-bishi` source, place | 右頁、二段目、右から一列目「菊ひし」 | right page, second row, first column from the right: 菊ひし |
 | `kaburo-yae-giku` name | 禿八重菊 (かぶろやえぎく) | Layered chrysanthemum with drooping petals |
 | `kaburo-yae-giku` construction | 中心を中央より上にとり、先で交わる二つの弧で花弁をとがらせます。下の花弁を長くとり、その間から見える二重目との境に細い白いすき間をあけます。 | Set the hub above the middle and draw pointed petals with two arcs meeting at each tip. Lengthen the lower petals and leave thin paper divisions where the second row shows between them. |
 | `kaburo-yae-giku` source, place | 左頁、三段目、右から二列目「かふろ八重きく」 | left page, third row, second column from the right: かふろ八重きく |
