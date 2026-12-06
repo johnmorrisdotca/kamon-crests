@@ -917,7 +917,9 @@ Three heart leaves, their points at the centre. A leaf's two round lobes are two
 
 心形の葉を三枚、葉先を中心に向けて置きます。葉の丸い裂片は並んだ二つの円で、両脇は中心からその円に接する直線です。裂片の下に、小さな白いがくを、中心の白い輪まで入れます。輪の中は無地の円です。上の葉を先に作図し、残りの二枚は、同じ作り方でその場で時計回りに作図します。
 
-Measured: The 片ばミ of the 1892 crest book (frame 15, left page, fourth row, second column), its lobes fitted by least squares: in a reach of 100, each lobe is a circle of 34 whose centre is 66 from the centre and 25 degrees from the leaf's axis, and the ring at the centre is 19 across to its outside. Ours has lobes of 29 about (±24, 52), the same 34, 66 and 25 in a reach of 100, and a disc of 14 in a white ring to 16, so 19. The book's three sepals stand on the leaves' axes, a short stalk widening to a point, as ours do.
+Measured: The 片ばミ of the 1892 crest book (frame 15, left page, fourth row, third column from the right), its lobes fitted by least squares: in a reach of 100, each lobe is a circle of 34 whose centre is 66 from the centre and 25 degrees from the leaf's axis, and the ring at the centre is 19 across to its outside. Ours has lobes of 29 about (±24, 52), the same 34, 66 and 25 in a reach of 100, and a disc of 14 in a white ring to 16, so 19. The book's three sepals stand on the leaves' axes, a short stalk widening to a point, as ours do.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, left page, fourth row, third column from the right: 片ばミ (左頁、四段目、右から三列目「片ばミ」); public domain (保護期間満了); read 2026-12-06.
 
 25 guides, 4 shapes, 40 steps.
 
@@ -938,6 +940,10 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 The wood sorrel inside a ring about a tenth of the diameter thick.
 
 直径の約10分の1の太さの輪の中に片喰を収めます。
+
+Measured: The 丸に片ばミ of the 1892 crest book (frame 15, left page, row 3, column 3 from the right), its circles fitted by least squares on points read off the middles of the cell's printed lines: the ring's two lines at 124.7 and 148.6, the six lobes of radius 42.3 on average with centres 75.0 from the centre and 24.8 degrees either side of their leaf's axis, the middle circle 23.0. So the leaves reach 117.3, 0.79 of the ring's outer radius, the same as the package's ring rule, and in a reach of 100 the lobes are 36 on 64 at 25 degrees and the middle circle 20. The lobes are drawn unevenly (radii 39.6 to 44.6, centres 65.8 to 81.5 out, 17.8 to 32.9 degrees off the axis); the upright leaf stands furthest out (its lobes 80 out, the lower leaves' 70 and 75). Fitted the same way, the plain 片ばミ directly below (row 4, the same column), drawn larger, gives 36 on 64 at 27 degrees too, so the ringed crest is read as the plain crest in a ring and keeps the plain crest's leaf, one leaf turned exactly; the plain crest's own note gives 34 on 66 for that cell, and the two would move together. The book's ring is about 0.080 of the diameter thick between the middles of its lines; the package's ring weight, 0.087, is the mean of fifteen ringed cells (construction rule 6). The book's sepals are small arrow-like marks with a notched end; ours are the plain crest's. Wikimedia Commons pictures were looked at for comparing only; no number is taken from them.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, left page, third row, third column from the right: 丸に片ばミ (左頁、三段目、右から三列目「丸に片ばミ」); public domain (保護期間満了); read 2026-12-06.
 
 26 guides, 5 shapes, 44 steps.
 

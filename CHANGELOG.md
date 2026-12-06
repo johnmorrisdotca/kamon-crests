@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **丸に片喰 (`maru-ni-katabami`) now names its own cell** in the 1892 crest book (frame 15, 丸に片ばミ), measured against the drawing: its leaves agree with the plain wood sorrel's cell within the book's own unevenness, and its leaves reach 0.79 of the ring, as the package's ring rule sets them, so the picture does not change. 片喰 (`katabami`) now names its cell too (frame 15, 片ばミ, fourth row, third column from the right).
+
 ## [1.2.0] - 2026-12-06
 
 ### Added
