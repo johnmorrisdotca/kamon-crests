@@ -766,7 +766,10 @@
       ]
     },
     "10-R-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "itsutsu-boshi"
+      ]
     },
     "10-R-3-3": {
       "status": "drawn",
@@ -4468,8 +4471,7 @@
     "32-L-4-4": {
       "status": "drawn",
       "crestIds": [
-        "fundo",
-        "maru-ni-fundo"
+        "fundo"
       ]
     },
     "33-R-1-1": {
@@ -4840,8 +4842,7 @@
       "crestIds": [
         "hinomaru-ogi",
         "gohonbone-ogi",
-        "maru-ni-gohonbone-ogi",
-        "maru-ni-hinomaru-ogi"
+        "maru-ni-gohonbone-ogi"
       ]
     },
     "35-R-4-1": {
@@ -5413,13 +5414,17 @@
       ]
     },
     "38-L-3-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-oni-kiri"
+      ]
     },
     "38-L-3-4": {
       "status": "drawn",
       "crestIds": [
         "gosan-no-kiri",
-        "maru-ni-gosan-no-kiri"
+        "maru-ni-gosan-no-kiri",
+        "kage-gosan-no-kiri"
       ]
     },
     "38-L-4-1": {
@@ -5650,8 +5655,7 @@
     "40-R-2-4": {
       "status": "drawn",
       "crestIds": [
-        "yae-kikyo",
-        "maru-ni-yae-kikyo"
+        "yae-kikyo"
       ]
     },
     "40-R-3-1": {
@@ -6455,11 +6459,7 @@
       ]
     },
     "45-R-3-2": {
-      "status": "drawn",
-      "crestIds": [
-        "roku-mon-sen",
-        "maru-ni-roku-mon-sen"
-      ]
+      "status": "missing"
     },
     "45-R-3-3": {
       "status": "drawn",
@@ -6586,8 +6586,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 882,
-      "missing": 332,
+      "drawn": 883,
+      "missing": 331,
       "held": 82
     },
     "frames": {
@@ -6623,8 +6623,8 @@
       },
       "10": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 7,
+        "drawn": 26,
+        "missing": 6,
         "held": 0
       },
       "11": {
@@ -6791,8 +6791,8 @@
       },
       "38": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 5,
+        "drawn": 25,
+        "missing": 4,
         "held": 3
       },
       "39": {
@@ -6833,8 +6833,8 @@
       },
       "45": {
         "cells": 32,
-        "drawn": 27,
-        "missing": 4,
+        "drawn": 26,
+        "missing": 5,
         "held": 1
       }
     },
@@ -6895,8 +6895,8 @@
       },
       "10R": {
         "cells": 16,
-        "drawn": 14,
-        "missing": 2,
+        "drawn": 15,
+        "missing": 1,
         "held": 0
       },
       "10L": {
@@ -7237,8 +7237,8 @@
       },
       "38L": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 1,
+        "drawn": 14,
+        "missing": 0,
         "held": 2
       },
       "39R": {
@@ -7315,8 +7315,8 @@
       },
       "45R": {
         "cells": 16,
-        "drawn": 14,
-        "missing": 1,
+        "drawn": 13,
+        "missing": 2,
         "held": 1
       },
       "45L": {

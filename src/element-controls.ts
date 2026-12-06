@@ -22,6 +22,8 @@ export interface Host extends HTMLElement {
   readonly at: number;
   readonly paused: boolean;
   readonly second: number;
+  readonly loop: boolean;
+  readonly controls: boolean;
   step(n: number): Promise<number>;
   play(): Promise<void>;
   pause(): void;
@@ -51,7 +53,7 @@ export const bar = (host: Host, lang: Lang): void => {
   const tools = host.tools;
   if (host.ticker !== null) clearInterval(host.ticker);
   host.ticker = null;
-  if (!host.hasAttribute("controls") || construction === null || tools === null) return;
+  if (!host.controls || construction === null || tools === null) return;
   const root = host.getRootNode();
   const into = root.nodeType === 11 && "host" in root ? (root as ShadowRoot) : host.ownerDocument.head;
   if (into.querySelector(`#${CSS_ID}`) === null) into.prepend(Object.assign(host.ownerDocument.createElement("style"), { id: CSS_ID, textContent: CSS_TEXT }));
@@ -75,7 +77,7 @@ export const bar = (host: Host, lang: Lang): void => {
   range.max = String(construction.steps.length);
   const sync = (): void => {
     const at = host.at;
-    const playing = !host.paused && (host.hasAttribute("loop") || host.second < tools.durationOf(construction));
+    const playing = !host.paused && (host.loop || host.second < tools.durationOf(construction));
     toggle.textContent = playing ? "Ⅱ" : "▶";
     toggle.setAttribute("aria-label", playing ? words.pause : words.play);
     range.value = String(playing || host.paused ? at + 1 : construction.steps.length);
@@ -120,6 +122,6 @@ export const press = (host: Host, act: string): void => {
   else if (act === "again") {
     host.held = null;
     void host.play();
-  } else if (host.paused || host.construction === null || host.tools === null || (!host.hasAttribute("loop") && host.second >= host.tools.durationOf(host.construction))) void host.play();
+  } else if (host.paused || host.construction === null || host.tools === null || (!host.loop && host.second >= host.tools.durationOf(host.construction))) void host.play();
   else host.pause();
 };

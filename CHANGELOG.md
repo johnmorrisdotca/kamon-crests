@@ -8,6 +8,10 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **三つ鬼桐 (`mitsu-oni-kiri`), three serrated paulownias,** drawn from its own cell in frame 38 of the 1892 crest book (left page, third row, third column from the right, 三ツ鬼桐): three paulownias with toothed leaves turned round the centre, their spikes pointing inward, black leaves and spikes with white veins on the paper.
+
+- **五つ星 (`itsutsu-boshi`), five stars.** Five equal discs round a slightly smaller middle one, each touching it, measured from its own cell in frame 10 of the 1892 crest book (五ッほし, right page, third row, second column from the right).
+
 - **丸に蔓柏 (`maru-ni-tsuru-gashiwa`), a variant.** 蔓柏 (frame 17, 蔓かしは) in the package's medium ring, its curls at the ring's white. The 1892 crest book rings three oak leaves, not the trailing oak.
 
 - **丸に右二つ巴 (`maru-ni-migi-futatsu-tomoe`), a variant.** 丸に左二つ巴 (frame 11, 丸に二ッともゑ) reflected left to right. The book rings only the left-turning pair.
@@ -23,6 +27,14 @@ All notable changes to this project are written here. The format follows
 - **丸に日の丸扇 (`maru-ni-hinomaru-ogi`), a variant.** 日の丸扇 (frame 35, 五本骨日の丸扇) in the package's medium ring, set as 丸に五本骨扇 sets the plain fan.
 
 - **丸に八重桔梗 (`maru-ni-yae-kikyo`), a variant.** 八重桔梗 (frame 40, 八重ききやう) in the package's medium ring, the front petals' tips at the ring's white. The book rings only one balloon flower seen from the side.
+
+- **陰五三桐 (`kage-gosan-no-kiri`), a variant.** 五三桐 drawn all in outline: every leaf, each bud (outlined as one shape, the discs it is made of joined) and the joint a thread-weight line inside its own edge, the midribs and veins lines of the same width. The book has no paulownia in outline (its nearest is 中かげ桐, frame 38).
+
+### Fixed
+
+- **`<kamon-crest>` reads a switch written "false" as off.** React 18 writes `animate={false}`, `loop={false}` and `controls={false}` as the text "false", and the element used to see only that the attribute was there, so the animation, the loop or the controls came on. Now "false", "0", "off" and "no" are off everywhere in the element, as the `animate`, `loop` and `controls` properties already read them.
+
+- **The demo's filter counts match what a choice finds.** A motif's kind, count and arrangement are asked of the same motif of a crest, but the counts beside them were taken over any motif, so with Sky and Crescent chosen, "3" offered a crest that choosing it then left out. Each choice now counts the crests where one motif fits it and every other choice made.
 
 ## [1.6.0] - 2026-12-07
 

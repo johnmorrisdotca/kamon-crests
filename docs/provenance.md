@@ -1959,6 +1959,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 268 guides, 7 shapes, 297 steps.
 
+## Outlined paulownia, five-three-five · 陰五三桐 (`kage-gosan-no-kiri`)
+
+The five-three paulownia drawn in outline: every leaf, every bud and the small circle where the leaves meet is a thin line inside its own edge, the line's inner edge on circles of the same centres one line-width smaller, and the inside left white. A bud is outlined as one shape: where the discs it is made of overlap, their edges inside one another are left out, and where two edges cross, the line's inner edge turns on a small circle round the crossing, its radius one line width. The midribs and the veins, white gaps in the plain crest, are thin lines of the same width, each stopping where the white one stops. The stalks (3 wide) and the short side stems (2 wide) stay solid, as they are already about as thin as the line, and stop at the line of the bud they carry. The side leaves still pass under the middle leaf, their lines stopping just short of its edge. The middle spike, the joint and the whole middle leaf are struck first; then the left side, and the right side struck in place as its mirror.
+
+五三桐を輪郭だけで描きます。葉、つぼみ、葉が集まる小さな円を、それぞれの縁の内側に細い線で描き、中は白く残します。つぼみは、重なった丸をまとめて一つの形として輪郭を描きます。丸どうしが重なる所では、ほかの丸の内側に入る縁は描かず、縁と縁が交わる所では、線の内側の縁は、その点を中心とする、半径が線の太さと同じ小さな円に沿って曲がります。そのほかの線の内側の縁は、それぞれの円と同じ中心で、線の太さだけ半径を小さくした円です。ふつうの五三桐で白いすき間になっている中肋と葉脈も、同じ太さの細い線にして、白いすき間と同じところで止めます。茎と短い枝は、もともと線と同じくらい細いので黒のまま残し、つぼみの線のところで止めます。左右の葉は、これまでどおり中央の葉の下に入り、その線は中央の葉の縁の少し手前で止めます。先に、中央の花穂、節、中央の葉全体を作図し、次に左側を、右側は左右反転させてその場で作図します。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, third row, the leftmost cell: 丸に五三きり, its ring left out (左頁、三段目、右から四列目（いちばん左）「丸に五三きり」（輪は除く）); public domain (保護期間満了); read 2026-11-24.
+
+Variant: No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, have the five-three paulownia (丸に五三きり, frame 38, left page, third row, the leftmost cell) and a mid-shadow paulownia (中かげ桐, frame 38, right page, second row, the leftmost cell), but none named 陰 (kage, in outline). Its paulownia is the package's 五三桐 gosan-no-kiri, measured from frame 38 (丸に五三きり, left page, third row, the leftmost cell, and 五七きり, right page, first row, the leftmost cell), every circle unchanged. The outline is plain geometry: each leaf, each bud and the joint is a line the package's thread weight wide (2.4 of the page's 200) inside its own edge, the line's inner edge on circles of the same centres smaller by that width; each bud is outlined as one shape, the edges where its discs overlap left out and the line turning on a small circle, its radius one line width, at each crossing of its discs; and the white midribs and veins become lines of the same width. (1892年の紋帳に、この紋そのものの図はありません。紋帳の桐が並ぶ38コマと39コマには、五三桐（「丸に五三きり」、38コマ、左頁、三段目、いちばん左）と中陰の桐（「中かげ桐」、38コマ、右頁、二段目、いちばん左）はありますが、「陰」（輪郭だけ）と名のついた桐はありません。桐は、紋帳の38コマ（左頁、三段目、いちばん左の「丸に五三きり」と、右頁、一段目、いちばん左の「五七きり」）から測った、このパッケージの「五三桐」で、円は一つも変えていません。輪郭は単純な幾何の作図です。葉、つぼみ、節を、それぞれの縁の内側に、このパッケージの糸輪と同じ太さ（ページの200のうち2.4）の線で描きます。線の内側の縁は、同じ中心で、その太さだけ半径を小さくした円です。つぼみは、重なった丸を一つの形としてまとめ、その輪郭を描きます。ほかの丸の内側に入る縁は描かず、縁と縁が交わる所では、半径が線の太さと同じ小さな円に沿って線が曲がります。白い中肋と葉脈も、同じ太さの線にします。)
+
+162 guides, 7 shapes, 219 steps.
+
 ## Paulownia butterfly · 桐蝶 (`kiri-cho`)
 
 The three hollow leaves spread like wings. Two curly feelers spread above the round join, with one three-lobed flower between them.
@@ -2124,6 +2136,18 @@ Measured: Three hats and cloak-like forms replace the ordinary flower heads and 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, left page, fourth row, first column from the right: まめぞうきり (左頁、四段目、右から一列目「まめぞうきり」); public domain (保護期間満了); read 2026-11-26.
 
 55 guides, 9 shapes, 78 steps.
+
+## Three serrated paulownias · 三つ鬼桐 (`mitsu-oni-kiri`)
+
+Three serrated paulownias stand round the centre, turned by equal thirds, each with its joint, a small white ring, the same way out from the centre. From each joint a broad middle leaf with a white midrib and veins points outward, two long side leaves reach sideways until their tips come close to the neighbouring paulownias' leaves, and three spikes point in to the centre: a toothed middle spike with a white middle line, and a cluster of florets on each side: two florets in one black toothed shape at the print's size, parted by a thin black stalk with a fine white line on either side, the stalk running up across the white of the side leaf's edge into the leaf. Leaves and spikes are black on the paper, and every printed line inside a leaf or the middle spike is a white line 2 wide. One sixth is drawn, the right half of the upper paulownia, and the rest is that sixth mirrored and turned.
+
+三つの鬼桐を、中心のまわりに三等分の角度で回して置きます。どの桐も、付け根の小さな白い輪を、中心から同じ距離に置きます。付け根から、白い主脈と葉脈のある広い葉を外へ向け、細長い左右の葉を横へ伸ばして、先をとなりの桐の葉のすぐ近くまで届かせます。花穂は三本で、中心へ向けます。中央の花穂はぎざぎざで、まん中に白い線があります。左右の花穂は小さな花の房です。紋帳の図と同じ大きさの、ぎざぎざした黒い形ひとつにします。房の二つの花のあいだには細い黒い茎を通し、その両側に細い白い線を引きます。茎は、横の葉のふちの白い線をこえて葉につなげます。葉と花穂は黒く塗り、葉と中央の花穂の中の印刷された線はどれも、幅2の白い線にします。上の桐の右半分（全体の六分の一）を作図し、ほかは、それを左右反転させたものと、回したものです。
+
+Measured: Read from its own cell: the points were taken off the scan by machine as a step in measuring only, then checked by eye; no scan or crop is kept in the repository. The three joints lie 91 to 96 pixels from the crest's centre, at 1, 121 and 243 degrees clockwise from the top; they are set at exactly 0, 120 and 240 degrees and 53.5 units out (rule 16), so the lower two paulownias stand a few units off the print's. The upper paulownia's right half matches the mean of the six halves best, so it is the sixth that is read, and its mirror and turns stand for the other five, which differ from it by a few units here and there in the print. Its leaf tips reach 165 pixels from the centre, the layout circle's 96, so 1.73 pixels to a unit. Each printed line is a run of arcs and ruled lines within 1.2 units of the line's middle, or 0.6 for a line that edges the paper, so the leaves and the middle spike keep their teeth; a line inside a leaf or spike is a white line 2 wide, and a line that edges the paper is 1.2 wide, so the black reaches nearly to its middle. The spike's middle line and the middle leaf's midrib are ruled on the upright. Two breaks are closed: the middle leaf's tip, which runs into the cell's frame and is closed just under it, 94 units out, and one floret of the side cluster, which the print leaves open at its foot. Each side cluster is read as one closed shape (rule 16): its florets and the strokes between them are filled black out to the middle of the cluster's outline, kept 2 units off the 60 degree line so that the print's paper between it and the next paulownia's cluster stays; the double stroke between its two florets is their stalk, drawn as a black line 1.4 wide with a white line 0.8 wide on either side between the florets, and the stalk crosses the white of the leaf's edge into the leaf, where the print's stalk meets that edge. Specks under 1.5 square units left where white lines meet are dropped.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, third row, third column from the right: 三ツ鬼桐 (左頁、三段目、右から三列目「三ツ鬼桐」); public domain (保護期間満了); read 2026-12-07.
+
+215 guides, 6 shapes, 270 steps.
 
 ## Three-part divided paulownia · 三つ割り桐 (`mitsu-wari-kiri`)
 
@@ -5702,6 +5726,18 @@ Measured: Measured from the book's cell, in its pixels: the ring's outer line re
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, right page, row 2, second column from the right: 中ワニ五ッ星 (measured, and drawn with compass and ruler) (右頁、二段目、右から二列目「中ワニ五ッ星」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
 6 guides, 6 shapes, 19 steps.
+
+## Five stars · 五つ星 (`itsutsu-boshi`)
+
+Five equal discs stand round a slightly smaller middle disc, the first at the top and the rest stepped round at equal fifths, each touching the middle disc. The label counts the five; the middle disc makes six in all.
+
+少し小さい円を中央に一つ置き、そのまわりに同じ大きさの円を五つ置きます。一つ目を真上に置き、残りは中央の円を中心にした円周を五等分した位置に置きます。外側の円はどれも、中央の円に接します。名前は外側の五つを数えたもので、中央の円を含めると円は六つです。
+
+Measured: Measured from its own cell, in the scan's pixels, at the middle of the printed lines: five circles of radius 45.9 to 47.2 (outer edge 48.3 to 50.1) stand round a smaller middle circle of radius 42.6 (outer edge 45.9). The five centres lie 94.5 to 97.0 (mean 95.6) from their own mean point, the top one 4 degrees off the upright, and the print's middle circle sits 6 to the right of that point, so two outer circles nearly touch it and the others stand up to 15 clear. Drawn exact (rule 16): the five are equal and stepped round at equal fifths from the top, the middle disc is on their centre, and every disc reaches the outer edge of its printed line, the crest's whole reach (144.5) set to the layout circle. In hundredths of the reach the outer edges give the five discs 33.4 to 34.7 (mean 34.0) across the radius and the middle one 31.8, with the five centres 66.2 out, so each outer disc comes within half a hundredth of the middle one, and two of the print's lines meet it: they are read as touching, as in 中輪に五つ星 (rule 16). Drawn: the five centres 66 out, the five discs 34, the middle one 32, each outer disc touching the middle one. The label counts five stars; the cell draws them round a sixth, smaller one in the middle.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, right page, third row, second column from the right: 五ッほし (右頁、三段目、右から二列目「五ッほし」); public domain (保護期間満了); read 2026-12-07.
+
+9 guides, 6 shapes, 20 steps.
 
 ## Seven overlapping outlined stars · 陰陽七つ星 (`inyo-nanatsu-boshi`)
 

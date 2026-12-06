@@ -511,6 +511,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 花桐車 (`hana-kiri-guruma`) was measured from frame 38 of the 1892 crest book (left page, third row, first column from the right).
 
+三つ鬼桐 (`mitsu-oni-kiri`) was measured from frame 38 of the 1892 crest book (left page, third row, third column from the right, 三ツ鬼桐).
+
 埋み桐 (`uzumi-kiri`) was measured from frame 38 of the 1892 crest book (left page, first row, first column from the right).
 
 織部桐 (`oribe-kiri`) was measured from frame 38 of the 1892 crest book (left page, third row, second column from the right).
@@ -767,6 +769,8 @@ Crests are measured only from the 1892 crest book, cell by cell as listed here. 
 くもの雪輪 (`kumo-no-yukiwa`) was measured from frame 41 of the 1892 crest book (left page, fourth row, first column from the right).
 
 りょう三つ鱗 (`ryo-mitsu-uroko`) was measured from frame 14 of the 1892 crest book (right page, fourth row, first column from the right, りやう三ッうろこ).
+
+五つ星 (`itsutsu-boshi`) was measured from frame 10 of the 1892 crest book (right page, third row, second column from the right, 五ッほし).
 
 三つ星 (`mitsu-boshi`) was measured from frame 9 of the 1892 crest book (left page, second row, fourth column from the right, 三ッほし). It was redrawn from that cell.
 

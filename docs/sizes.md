@@ -48,11 +48,13 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `mitsuba-giku` | 17424 | many fine details |
 | `ouchi-kiku-guruma` | 7411 | many fine details |
 | `goshichi-no-kiri` | 7180 | scalloped leaves with fine veins cut out: many curves |
+| `kage-gosan-no-kiri` | 9300 | scalloped leaves with fine veins cut out: many curves |
 | `oribe-kiri` | 8370 | scalloped leaves with fine veins cut out: many curves |
 | `uzumi-kiri` | 6451 | scalloped leaves with fine veins cut out: many curves |
 | `maru-ni-goshichi-no-kiri` | 7407 | scalloped leaves with fine veins cut out: many curves |
 | `kiri-bishi` | 6477 | scalloped leaves with fine veins cut out: many curves |
 | `wari-giri` | 11868 | many fine details |
+| `mitsu-oni-kiri` | 19931 | scalloped leaves with fine veins cut out: many curves |
 | `hana-kiri-guruma` | 7563 | scalloped leaves with fine veins cut out: many curves |
 | `kokumochi-gosan-no-kiri` | 7348 | scalloped leaves with fine veins cut out: many curves |
 | `kokumochi-jinuki-goshichi-no-kiri` | 7442 | scalloped leaves with fine veins cut out: many curves |

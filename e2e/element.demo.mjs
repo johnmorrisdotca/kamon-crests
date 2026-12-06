@@ -53,6 +53,19 @@ test("plays the construction when animate is set, and ends on the finished crest
   for (const shape of shapes) expect(shape.so === "1" || shape.fo === "1").toBe(true);
 });
 
+test('reads a switch written "false" as off, as React 18 writes animate={false}, loop={false} and controls={false}', async ({ page }) => {
+  await host(page, '<kamon-crest id="a" crest="maru-ni-juji" animate="false" loop="false" controls="false" loading="eager"></kamon-crest><kamon-crest id="b" crest="maru-ni-juji" animate="off" loading="eager"></kamon-crest>');
+  for (const id of ["#a", "#b"]) {
+    const crest = page.locator(id);
+    await expect(crest.locator("svg")).toBeVisible();
+    expect(await crest.locator("svg style").count()).toBe(0);
+    expect(await crest.getAttribute("role")).toBe("img");
+    expect(await crest.getAttribute("tabindex")).toBeNull();
+    expect(await crest.evaluate((e) => [e.animate, e.loop, e.controls])).toEqual([false, false, false]);
+  }
+  expect(await page.locator("#a .kamon-controls").count()).toBe(0);
+});
+
 test("replays on a click, with a fresh drawing", async ({ page }) => {
   await host(page, '<kamon-crest id="a" crest="janome" animate speed="4" loading="eager"></kamon-crest>');
   const crest = page.locator("#a");
