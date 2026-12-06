@@ -74,9 +74,14 @@ describe("findCrests", () => {
     expect(ids({ text: "Kikkou" })).toContain("kikko");
   });
 
-  it("folds the long-vowel mark and the written-out long vowels of kana to the same key", () => {
+  it("reads the long-vowel mark as the kana vowel it stands for", () => {
     for (const q of ["桔梗", "キキョー", "ききょー", "キキョウ", "ききょう", "kikyou", "kikyō"]) expect(ids({ text: q }), q).toContain("kikyo");
     expect(ids({ text: "キキョー" })).toEqual(ids({ text: "桔梗" }));
+    expect(ids({ text: "おおぎ" })).toEqual(ids({ text: "おうぎ" }));
+    expect(ids({ text: "おうぎ" })).toContain("ogi");
+    // A short reading still asks for its long vowel: "とう" is not every crest with "と" in it.
+    expect(ids({ text: "とう" })).not.toContain("mitsuba-aoi");
+    expect(ids({ text: "とう" }).length).toBeLessThan(ids({ text: "と" }).length);
   });
 
   it("finds a crest by its other common names", () => {

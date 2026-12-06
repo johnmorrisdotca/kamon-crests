@@ -50,7 +50,7 @@ All notable changes to this project are written here. The format follows
 
 - **README: the accessibility and fold statements.** The accessibility summary now says an element with `controls` is a `group`, not an image, and the demo's controls are no longer described as having no folds: a few small ones (Options, Parts, filters) exist.
 
-- **Search: the long-vowel mark.** `キキョー` and `ききょー` now find 桔梗 (`kikyo`) as `キキョウ`, `kikyou` and `kikyō` do; `ー` and the written-out long vowels of kana (`おう`, `おお`, `うう`) fold to one vowel.
+- **Search: the long-vowel mark.** `キキョー` and `ききょー` now find 桔梗 (`kikyo`) as `キキョウ`, `kikyou` and `kikyō` do; `ー` is read as the kana vowel it stands for (`キキョー` as `ききょう`), and `おお` as `おう` (`おおぎ` finds 扇, `ogi`).
 
 - **Search: one motif for `motif`, `count`, `arrangement`, `turn` and `motifKind`.** Given together, they must match the same motif of a crest: `findCrests({ motif: "crescent", count: 3 })` no longer finds the crescent with three stars. A query with only one of them finds what it did.
 
