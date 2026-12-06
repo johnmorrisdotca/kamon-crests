@@ -4640,13 +4640,13 @@
       ]
     },
     "34-R-2-2": {
+      "status": "missing"
+    },
+    "34-R-2-3": {
       "status": "drawn",
       "crestIds": [
         "agehacho"
       ]
-    },
-    "34-R-2-3": {
-      "status": "missing"
     },
     "34-R-2-4": {
       "status": "missing"

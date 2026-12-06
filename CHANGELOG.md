@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Changed
 
+- **揚羽蝶 (`agehacho`) is redrawn from its own cell.** The 1.3.0 drawing was measured from the neighbouring cell in frame 34 of the 1892 crest book, おぐらてふ (right page, second row, second column from the right); this one is measured from 上羽てふ, the third column from the right, where each label stands to the right of its cell. The near forewing is longer and plainer, with three equal ringed eyes and a dash under each, a foot of scalloped lines and seven veins; the far forewing has two eyes and a fan of lines; the hindwing has two lobed tails and four ribs; both feelers are tubes of two lines. The repeats are made equal: the three near eyes, the two far eyes and every dash. Some of the print's small marks (the second dash under each eye, a third left leg, a fifth rib) are left out to keep the crest's steps under the 50 KB ceiling. 丸に揚羽蝶 was already read from its own cell and is not changed.
+
 - **Construction rule 6: the package ring is kept.** Where the book's ringed cell draws a thinner ring with the motif touching it, the crest still takes the package's ring and the white gap inside it, and its note says how the cell differs.
 
 - **三つ柏 (`mitsu-gashiwa`) and 丸に三つ柏 (`maru-ni-mitsu-gashiwa`): five veins a side, and roots that narrow into the hub.** Each leaf now has a fifth, short, low pair of veins, as the 丸に三ッ柏 cell shows on all three leaves and the plain cell on its lower two; and each leaf's root narrows into the hub along ruled lines touching its lowest lobes, where small square corners stood beside the hub before.

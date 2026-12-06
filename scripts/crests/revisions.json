@@ -1,6 +1,6 @@
 {
   "agari-fuji": [{"revision":1,"version":"0.28.0","hash":"735b69e81d003ad8"}],
-  "agehacho": [{"revision":1,"version":"0.35.0","hash":"f30d40605c5ee3b1"},{"revision":2,"version":"1.3.0","hash":"8c0230b1ce6ea5aa"}],
+  "agehacho": [{"revision":1,"version":"0.35.0","hash":"f30d40605c5ee3b1"},{"revision":2,"version":"1.3.0","hash":"8c0230b1ce6ea5aa"},{"revision":3,"version":"next","hash":"9e71a90301f59ee6"}],
   "agemaki-kiri": [{"revision":1,"version":"0.34.0","hash":"ecc09b2c435cefc6"}],
   "akita-hana-ogi": [{"revision":1,"version":"0.35.0","hash":"f7f5c3e1d8a5ffb0"}],
   "ama-gumo": [{"revision":1,"version":"0.26.0","hash":"4913f7a2e392afab"}],
