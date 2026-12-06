@@ -5129,7 +5129,10 @@
       ]
     },
     "37-R-3-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "yamazakura"
+      ]
     },
     "37-R-3-4": {
       "status": "drawn",
@@ -6534,8 +6537,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 873,
-      "missing": 340,
+      "drawn": 874,
+      "missing": 339,
       "held": 83
     },
     "frames": {
@@ -6733,8 +6736,8 @@
       },
       "37": {
         "cells": 32,
-        "drawn": 21,
-        "missing": 10,
+        "drawn": 22,
+        "missing": 9,
         "held": 1
       },
       "38": {
@@ -7167,8 +7170,8 @@
       },
       "37R": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 3,
+        "drawn": 13,
+        "missing": 2,
         "held": 1
       },
       "37L": {
