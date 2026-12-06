@@ -225,6 +225,7 @@ at a time, and through the same scan's public-domain copy on Wikimedia Commons (
 | `yotsume-yui` | 19 | left page, third row, third column from the right: □ん四ッ目 (the first character is not read for certain) |
 | `kuyo` | 10 | right page, first row, third column from the right: 九よう |
 | `asa-no-ha` | 35 | right page, second row, first column from the right: あさの葉 |
+| `tachibana`, `maru-ni-tachibana` | 20 | left page, third row, second column: たちばな |
 
 The chrysanthemum (`juroku-yae-giku`, `maru-ni-kiku`)
 is struck from its compass construction, by the book's own sixteen-division (十六割, frame 46, 紋割方之法) and checked
@@ -874,6 +875,7 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 丸に二つ割り菊 (`maru-ni-futatsu-wari-kiku`) was measured from frame 39 of the 1892 crest book (right page, second row, third column from the right, 丸ニ二ッワリきく).
 禿八重菊 (`kaburo-yae-giku`) was measured from frame 39 of the 1892 crest book (left page, third row, second column from the right, かふろ八重きく).
 丸に橘 (`maru-ni-tachibana`) was measured from frame 20 of the 1892 crest book (left page, third row, second column from the right, 丸にたちばな).
+笹竜胆 (`sasa-rindo`) was measured from frame 13 of the 1892 crest book (right page, third row, first column from the right, 笹りんどう).
 石持ち橘 (`kokumochi-tachibana`) was measured from frame 20 of the 1892 crest book (right page, second row, fourth column from the right, 石持橘).
 橘 (`tachibana`) was measured from frame 20 of the 1892 crest book (left page, third row, third column from the right, たちばな).
 花桐 (`hana-kiri`) was measured from frame 39 of the 1892 crest book (right page, second row, first column from the right, 花きり).
