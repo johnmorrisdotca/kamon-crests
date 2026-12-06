@@ -6,7 +6,7 @@
 // The frame: the crest's centre at (0, 0), x to the right, y up, in the page's own units: every centre is a grid point and every
 // compass width a whole number. A white line is 1 wide, the gap between a circle of r and one of r + 1.
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, carve, circleCircle, disc, lineCircle, mirrored, nearest, onCircle, seg, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
+import { DEG, carve, circleCircle, disc, mirrored, nearest, seg, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Circle, Placing, Region, V } from "../../construct/compass.ts";
 
 /** A circle far outside the page, for what lies outside some outlines: it crosses nothing, so no edge is ever taken from it. */
