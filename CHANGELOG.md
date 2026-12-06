@@ -16,6 +16,8 @@ All notable changes to this project are written here. The format follows
 
 - **日の丸扇 (`hinomaru-ogi`).** Redrawn from its own cell in frame 35 of the 1892 crest book (五本骨日の丸扇, right page, third row, fourth column from the right): the five-bone fan of 五本骨扇 (`gohonbone-ogi`), measured from the same cell, with the sun disc inside the paper, its top just under the paper's outer edge and its foot on the inner edge, in place of an older fan with the disc standing half above the paper.
 
+- **山桜 (`yamazakura`) and 丸に山桜 (`maru-ni-yamazakura`).** Redrawn from the cell of 山桜 in frame 37 of the 1892 crest book (山さくら, right page, third row, third column from the right): five notched petals that meet where their large circles cross, with thirty thin rays ending in dots round a ringed middle, in place of round petals with three dotted stamens each.
+
 ## [1.3.0] - 2026-12-06
 
 ### Added
@@ -31,8 +33,6 @@ All notable changes to this project are written here. The format follows
 - **菊鉄線 (`kiku-tessen`).** The chrysanthemum clematis: six round petals, each ending in a small point, round a chrysanthemum of twelve petals. Measured from frame 34 of the 1892 crest book.
 
 ### Changed
-
-- **山桜 (`yamazakura`) and 丸に山桜 (`maru-ni-yamazakura`).** Redrawn from the cell of 山桜 in frame 37 of the 1892 crest book (山さくら, right page, third row, third column from the right): five notched petals that meet where their large circles cross, with thirty thin rays ending in dots round a ringed middle, in place of round petals with three dotted stamens each.
 
 - **違い鷹の羽 (`chigai-takanoha`) and 丸に違い鷹の羽 (`maru-ni-chigai-takanoha`).** Redrawn from their own cells in frame 21 of the 1892 crest book (right page, fourth row and first row, first column from the right), in place of the proportions of a present-day picture: the feathers are broader, the chevrons of a bar stand closer together, the shaft is two white lines and ends in a short bar past the quill, and the down is two white arcs inside the quill end where it was three fine arcs outside it. In the ring it is the shaft ends, not the tips, that stand a white line from the ring, so the feathers are a little smaller there than before.
 
