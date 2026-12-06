@@ -68,7 +68,7 @@ export const kikuBishi = defineCrest({
     ja: "丸い中心から先の丸い花びらを十六枚伸ばします。左右は長く、上下は短くして、横に広い菱形にします。",
   },
   measured: "The sixteen tips mark a lozenge about five fourths as wide as it is high (1.24 in the print). Folded over both axes and taken from the top petal round to the side one, the print's tips reach 80.3, 75.6, 76.3, 86.3 and 100 (the side petal set at 100); ours reach 80, 76, 76, 86 and 100 in every quarter, the print's four quarters made exactly equal, so the width is exactly five fourths of the height.",
-  source: { ...SHINSEN_MONCHO, frame: 39, place: { en: "left page, first row, fourth column from the right: 菊びし", ja: "左頁、一段目、右から四列目「菊びし」" }, read: "2026-11-26", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 39, place: { en: "left page, first row, fourth column from the right: 菊ひし", ja: "左頁、一段目、右から四列目「菊ひし」" }, read: "2026-11-26", measured: true },
   build(c) {
     kikuBishiBuild(c, 96);
   },
@@ -77,8 +77,8 @@ export const kikuBishi = defineCrest({
 export const maruNiKikuBishi = defineCrest({
   id: "maru-ni-kiku-bishi",
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: frames 39 and 40 have no chrysanthemum lozenge in a ring (39 R r2 c3 丸ニ二ッワリきく is two halved chrysanthemums in a ring, another crest). Its chrysanthemum lozenge is the package's 菊菱 kiku-bishi, measured from frame 39, left page, first row, fourth column (菊びし), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6).",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。39コマと40コマに、菊菱を輪に入れた図はありません（39コマ、右頁、二段目、右から三列目の「丸ニ二ッワリきく」は、二つに割った菊を輪に入れた別の紋です）。菊菱は、紋帳の「菊びし」（39コマ、左頁、一段目、右から四列目）から測った、このパッケージの「菊菱」です。大きさだけを変え、このパッケージの中輪（ルール6）の中に、輪の内側の白を残して入れています。",
+    en: "No cell of its own in the 1892 crest book: frames 39 and 40 have no chrysanthemum lozenge in a ring (39 R r2 c3 丸ニ二ッワリきく is two halved chrysanthemums in a ring, another crest). Its chrysanthemum lozenge is the package's 菊菱 kiku-bishi, measured from frame 39, left page, first row, fourth column (菊ひし), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。39コマと40コマに、菊菱を輪に入れた図はありません（39コマ、右頁、二段目、右から三列目の「丸ニ二ッワリきく」は、二つに割った菊を輪に入れた別の紋です）。菊菱は、紋帳の「菊ひし」（39コマ、左頁、一段目、右から四列目）から測った、このパッケージの「菊菱」です。大きさだけを変え、このパッケージの中輪（ルール6）の中に、輪の内側の白を残して入れています。",
   },
   name: { en: "Chrysanthemum lozenge in a circle", ja: "丸に菊菱" },
   reading: "まるにきくびし",
@@ -100,8 +100,8 @@ export const maruNiKikuBishi = defineCrest({
 export const itowaNiKikuBishi = defineCrest({
   id: "itowa-ni-kiku-bishi",
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: frames 39 and 40 have no chrysanthemum lozenge in a ring (40, right page, second row, first column, also labelled 菊びし, is another crest, a half chrysanthemum on leaves). Its chrysanthemum lozenge is the package's 菊菱 kiku-bishi, measured from frame 39, left page, first row, fourth column (菊びし), unchanged but for its size (0.94 of it), set in the package's thread ring with the package's white inside it (rule 6).",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。39コマと40コマに、菊菱を輪に入れた図はありません（40コマ、右頁、二段目、右から一列目の「菊びし」は、葉の上に半分の菊を置いた別の紋です）。菊菱は、紋帳の「菊びし」（39コマ、左頁、一段目、右から四列目）から測った、このパッケージの「菊菱」です。大きさだけを変え（0.94倍）、このパッケージの糸輪（ルール6）の中に、輪の内側の白を残して入れています。",
+    en: "No cell of its own in the 1892 crest book: frames 39 and 40 have no chrysanthemum lozenge in a ring (40, right page, second row, first column, labelled 菊びし, is another crest, a half chrysanthemum on leaves). Its chrysanthemum lozenge is the package's 菊菱 kiku-bishi, measured from frame 39, left page, first row, fourth column (菊ひし), unchanged but for its size (0.94 of it), set in the package's thread ring with the package's white inside it (rule 6).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。39コマと40コマに、菊菱を輪に入れた図はありません（40コマ、右頁、二段目、右から一列目の「菊びし」は、葉の上に半分の菊を置いた別の紋です）。菊菱は、紋帳の「菊ひし」（39コマ、左頁、一段目、右から四列目）から測った、このパッケージの「菊菱」です。大きさだけを変え（0.94倍）、このパッケージの糸輪（ルール6）の中に、輪の内側の白を残して入れています。",
   },
   name: { en: "Chrysanthemum lozenge in a thread ring", ja: "糸輪に菊菱" },
   reading: "いとわにきくびし",
@@ -122,8 +122,8 @@ export const itowaNiKikuBishi = defineCrest({
 export const kageKikuBishi = defineCrest({
   id: "kage-kiku-bishi",
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: frames 39 and 40 have no 陰 (outline) form of the chrysanthemum lozenge. The book's 菊びし (frame 39, left page, first row, fourth column) is the plain crest, which the book prints in its usual line and the package draws solid as 菊菱 kiku-bishi; 40, right page, second row, first column, also labelled 菊びし, is another crest. This is that 菊菱 at the same size and petal lengths, each petal and the round centre redrawn as an outline in the package's thread weight (a plain construction: the same compass centres, each line set in by its width).",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。39コマと40コマに、菊菱の陰（輪郭だけの形）の図はありません。紋帳の「菊びし」（39コマ、左頁、一段目、右から四列目）はふつうの菊菱で、紋帳のほかの紋と同じ線で刷られ、このパッケージでは黒く塗った「菊菱」として描いています（40コマ、右頁、二段目、右から一列目の「菊びし」は別の紋です）。これを同じ大きさ、同じ花びらの長さのまま、花びらと丸い中心を、このパッケージの糸輪と同じ太さの線で、輪郭だけで描いています（同じコンパスの中心を使い、線の太さの分だけ内側に引く作図です）。",
+    en: "No cell of its own in the 1892 crest book: frames 39 and 40 have no 陰 (outline) form of the chrysanthemum lozenge. The book's 菊ひし (frame 39, left page, first row, fourth column) is the plain crest, which the book prints in its usual line and the package draws solid as 菊菱 kiku-bishi; 40, right page, second row, first column, labelled 菊びし, is another crest. This is that 菊菱 at the same size and petal lengths, each petal and the round centre redrawn as an outline in the package's thread weight (a plain construction: the same compass centres, each line set in by its width).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。39コマと40コマに、菊菱の陰（輪郭だけの形）の図はありません。紋帳の「菊ひし」（39コマ、左頁、一段目、右から四列目）はふつうの菊菱で、紋帳のほかの紋と同じ線で刷られ、このパッケージでは黒く塗った「菊菱」として描いています（40コマ、右頁、二段目、右から一列目の「菊びし」は別の紋です）。これを同じ大きさ、同じ花びらの長さのまま、花びらと丸い中心を、このパッケージの糸輪と同じ太さの線で、輪郭だけで描いています（同じコンパスの中心を使い、線の太さの分だけ内側に引く作図です）。",
   },
   name: { en: "Chrysanthemum lozenge in outline", ja: "陰菊菱" },
   reading: "かげきくびし",

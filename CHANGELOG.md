@@ -20,7 +20,7 @@ All notable changes to this project are written here. The format follows
 
 - **糸輪に菊菱 (`itowa-ni-kiku-bishi`), a variant.** The chrysanthemum lozenge in the package's thread ring. The 1892 crest book has no cell for it; the lozenge is 菊菱's, measured from frame 39, unchanged but for its size.
 
-- **陰菊菱 (`kage-kiku-bishi`), a variant.** The chrysanthemum lozenge in outline (陰): 菊菱's sixteen petals and round centre at the same size, each redrawn as a thread-weight line set in on the same compass centres, the narrow petal feet solid. The 1892 crest book has only the plain 菊びし, which the package draws solid.
+- **陰菊菱 (`kage-kiku-bishi`), a variant.** The chrysanthemum lozenge in outline (陰): 菊菱's sixteen petals and round centre at the same size, each redrawn as a thread-weight line set in on the same compass centres, the narrow petal feet solid. The 1892 crest book has only the plain 菊ひし (frame 39), which the package draws solid.
 
 - **丸に三つ割り菊 (`maru-ni-mitsu-wari-giku`), a variant.** The three half chrysanthemums of 三つ割り菊 (frame 39) in the package's medium ring, each petal stopped where the book cell's thin ring begins and the halves scaled to stand the package's white inside the ring. The book has them only in their thin ring.
 
@@ -65,7 +65,7 @@ All notable changes to this project are written here. The format follows
 
 - **山桜 (`yamazakura`) and 丸に山桜 (`maru-ni-yamazakura`).** Redrawn from the cell of 山桜 in frame 37 of the 1892 crest book (山さくら, right page, third row, third column from the right): five notched petals that meet where their large circles cross, with thirty thin rays ending in dots round a ringed middle, in place of round petals with three dotted stamens each.
 
-- **菊菱 (`kiku-bishi`) is redrawn to its own cell** in frame 39 of the 1892 crest book (菊びし, left page, first row, fourth column from the right): the upper and lower petals are longer and the diagonal ones are set to the print's, so the lozenge is five fourths as wide as it is high, as the print is, where it was 1.30.
+- **菊菱 (`kiku-bishi`) is redrawn to its own cell** in frame 39 of the 1892 crest book (菊ひし, left page, first row, fourth column from the right): the upper and lower petals are longer and the diagonal ones are set to the print's, so the lozenge is five fourths as wide as it is high, as the print is, where it was 1.30.
 
 ### Fixed
 
