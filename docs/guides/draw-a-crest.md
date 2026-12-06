@@ -15,7 +15,7 @@ You do not need to read Japanese or be a programmer to start: most people work w
 2. If you stop, say so on the issue, so someone else can take it. An issue with no word for two weeks goes back to the list.
 3. Find it in the 1892 crest book, which is public domain (see [The book](#the-book-the-only-source-of-shapes)).
 4. Build it as a compass-and-ruler construction in `scripts/crests/`, following [the construction rules](../construction-rules.md).
-5. Make a side-by-side sheet (yours, the book's, yours over the book's) and look at every line of it.
+5. Make a side-by-side sheet (yours, the book's, yours over the book's; for a variant, the book cells its parts come from) and look at every line of it.
 6. Run `pnpm check`. It must pass.
 7. Open a pull request with the sheet attached.
 
@@ -30,8 +30,8 @@ The package is MIT-licensed. Everything in it must be free to ship under that li
 - **The one source of shapes is the 1892 crest book**, 伊呂波分新撰紋帳 (*Iroha-wake shinsen monchō*, Kunshidō, 1892). The National Diet Library publishes it as [NDL 780550](https://dl.ndl.go.jp/pid/780550) and marks it 保護期間満了 (its copyright has run out). Measure the crest's cell and build it from your own circles and lines.
 - **Wikipedia and Wikimedia Commons are for checking, never for copying.** Most crest drawings there are CC BY-SA ("share-alike"), which cannot go into an MIT package. You may look at one to see whether yours reads the same, and you may take a few overall numbers from it (how many petals, the overall width to height, a main angle). You may **not** place features from it, adjust your drawing until its outline lines up with theirs, run fitting or search scripts against it, or trace it.
 - **Never use a modern crest book, website, font, clip-art set or piece of software** as a source. Their drawings belong to their makers. That includes kamon websites, however complete they look. Modern drawings may be looked at to learn what parts a crest is made of. No outline, position or measurement is taken from them, nothing is traced, and none is saved in the repository.
-- **No book cell, no crest.** If the 1892 book does not have it, choose another crest.
-- **Say where every number came from** in the crest's `source` and construction note: the book's frame, page, row and column, and any overall number you took from a Commons picture.
+- **No book cell: a variant, built from the book's parts.** If the 1892 book has no cell for the crest itself, it may still be drawn as a **variant**, but only from parts already drawn from book cells (a book-drawn motif inside the package's standard ring, rule 6, for example) or from a plain geometric construction, never from a modern book, website, font or share-alike picture. Mark it with `variantSource` in its definition: one line in English and Japanese saying plainly that it has no cell of its own, and naming the book cells its parts come from. Its record then says `origin: "variant"`, the catalogue marks it, and anyone can filter variants out (`findCrests({ origin: "book" })`). If its parts are not in the book either, choose another crest.
+- **Say where every number came from** in the crest's `source` (or a variant's `variantSource`) and construction note: the book's frame, page, row and column, and any overall number you took from a Commons picture.
 
 Why so strict: one traced crest can force every user of the package to change licence. We would rather have a few hundred clean crests than thousands of doubtful ones.
 

@@ -348,6 +348,23 @@ test("finds the crests that have a user today", async ({ page }) => {
   await expect(page.getByTestId("grid").locator("li")).toHaveCount(MANIFEST.filter(({ usedBy }) => usedBy.length > 0).length);
 });
 
+test("filters by origin, and marks a variant on its tile and its card", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.getByTestId("tile-maru-ni-kikyo").locator(".variant-mark")).toHaveText("Variant");
+  await expect(page.getByTestId("tile-janome").locator(".variant-mark")).toHaveCount(0);
+  await page.getByTestId("filters-toggle").click();
+  await page.getByTestId("origin-row").getByRole("button", { name: /^Variants/ }).click();
+  await expect(page.getByTestId("grid").locator("li")).toHaveCount(MANIFEST.filter(({ origin }) => origin === "variant").length);
+  await expect(page).toHaveURL(/origin=variant/);
+  await page.getByTestId("origin-row").getByRole("button", { name: /^From the book/ }).click();
+  await expect(page.getByTestId("grid").locator("li")).toHaveCount(MANIFEST.filter(({ origin }) => origin === "book").length);
+  await expect(page.getByTestId("tile-maru-ni-kikyo")).toHaveCount(0);
+  await page.goto("/?open=maru-ni-kikyo", { waitUntil: "domcontentloaded" });
+  await settleCard(page);
+  await expect(page.getByTestId("detail-origin")).toBeVisible();
+  await expect(page.getByTestId("detail-origin")).toContainText("Not in the 1892 crest book");
+});
+
 test("switches to Japanese and back, naming crests and parts in each", async ({ page }) => {
   await page.goto("/?lang=ja");
   await expect(page.getByTestId("tile-mitsuba-aoi")).toContainText("三つ葉葵");

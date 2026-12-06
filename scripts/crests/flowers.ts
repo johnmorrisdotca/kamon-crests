@@ -130,6 +130,10 @@ export const yamazakura = defineCrest({
 
 export const maruNiYamazakura = defineCrest({
   id: "maru-ni-yamazakura",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 37 has no cherry in a ring. Its cherry is the package's 山桜 yamazakura, whose cell is frame 37, right page, third row, third column (山さくら), set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。37コマに輪に入った桜はありません。桜はこのパッケージの「山桜」（37コマ、右頁、三段目、右から三列目「山さくら」）と同じ形で、このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。",
+  },
   name: { en: "Mountain cherry in a circle", ja: "丸に山桜" },
   reading: "まるにやまざくら",
   romaji: "maru ni yamazakura",
@@ -170,6 +174,10 @@ export const kikyo = defineCrest({
 
 export const maruNiKikyo = defineCrest({
   id: "maru-ni-kikyo",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frames 40 and 41 have no bellflower in a ring seen from the front: 41 R r1 c4 丸に一ッききやう is one bellflower seen from the side, and 40 R r2 c3 石持ききやう sits in a black disc. Its bellflower is the package's 桔梗 kikyo, whose nearest cell is 土岐ききやう (frame 40, right page, first row, fourth column), set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。40コマと41コマには、正面から見た桔梗を輪に入れた図がありません。41コマ、右頁、一段目、右から四列目の「丸に一ッききやう」は横から見た桔梗、40コマ、右頁、二段目、右から三列目の「石持ききやう」は黒い丸の中の桔梗です。桔梗はこのパッケージの「桔梗」と同じ形で、紋帳でいちばん近い図は「土岐ききやう」（40コマ、右頁、一段目、右から四列目）です。このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。",
+  },
   name: { en: "Bellflower in a circle", ja: "丸に桔梗" },
   reading: "まるにききょう",
   romaji: "maru ni kikyō",

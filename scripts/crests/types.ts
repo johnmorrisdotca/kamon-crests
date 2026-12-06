@@ -45,6 +45,12 @@ export interface CrestDef {
   measured?: string;
   /** For a crest drawn from a period crest book: the book, the page and the place on it, and the day it was read. */
   source?: BookSource;
+  /**
+   * Set on a variant only: a crest with no cell of its own in the 1892 crest book. In both languages, plainly that it has no cell, and the
+   * book cells its parts come from (or that it is a plain geometric construction). Left out, the crest is from the book. The record says
+   * `origin: "variant"`, and the line lands in docs/provenance.md.
+   */
+  variantSource?: Bi;
   /** The exported drawing to replay at load if literal steps exceed the bundle limit. */
   placementBuild?: { module: URL; export: string };
   build: (c: Builder) => void;

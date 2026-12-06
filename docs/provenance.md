@@ -303,6 +303,8 @@ The three ginkgo leaves inside a ring about a tenth of the diameter thick, a nar
 
 直径の約10分の1の太さの輪の中に三つ銀杏を収め、輪と波打つ縁の間に細い白線を残します。
 
+Variant: No cell of its own in the 1892 crest book: frame 5 has no three ginkgo leaves in a ring. Its leaves are the package's 三つ銀杏 mitsu-icho, drawn from frame 5, left page, second row, fourth column (三ッいてふ), set in the package's medium ring (rule 6). (1892年の紋帳に、この紋そのものの図はありません。5コマに輪に入った三つ銀杏はありません。葉は、紋帳の「三ッいてふ」（5コマ、左頁、二段目、右から四列目）から描いたこのパッケージの「三つ銀杏」と同じで、このパッケージの中輪（ルール6）に入れています。)
+
 42 guides, 5 shapes, 63 steps.
 
 ## Ginkgo crane · 銀杏鶴 (`icho-zuru`)
@@ -977,6 +979,8 @@ A tortoise-shell hexagon, a thick line with a thin line inside it, one corner up
 
 角を上にした亀甲（太い線と、その内側の細い線）の中に、片喰を収めます。
 
+Variant: No cell of its own in the 1892 crest book: frame 41's right page, second row, third column, a hexagon with hollow sides and three leaves inside, is another crest. Its parts are in the book: the tortoise-shell hexagon (frame 41, right page, second row, second column: 亀甲) and the wood sorrel (frame 15, left page, fourth row, third column: 片ばミ). Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。41コマ、右頁、二段目、右から三列目の図（辺がへこんだ六角形の中に葉が三枚）は別の紋です。部品は紋帳にあります。亀甲（41コマ、右頁、二段目、右から二列目「亀甲」）と片喰（15コマ、左頁、四段目、右から三列目「片ばミ」）です。寸法を紋帳から測った記録はありません。)
+
 50 guides, 6 shapes, 71 steps.
 
 ## Sword wood sorrel · 剣片喰 (`ken-katabami`)
@@ -1328,6 +1332,8 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 The bellflower inside a ring about a tenth of the diameter thick.
 
 直径の約10分の1の太さの輪の中に桔梗を収めます。
+
+Variant: No cell of its own in the 1892 crest book: frames 40 and 41 have no bellflower in a ring seen from the front: 41 R r1 c4 丸に一ッききやう is one bellflower seen from the side, and 40 R r2 c3 石持ききやう sits in a black disc. Its bellflower is the package's 桔梗 kikyo, whose nearest cell is 土岐ききやう (frame 40, right page, first row, fourth column), set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。40コマと41コマには、正面から見た桔梗を輪に入れた図がありません。41コマ、右頁、一段目、右から四列目の「丸に一ッききやう」は横から見た桔梗、40コマ、右頁、二段目、右から三列目の「石持ききやう」は黒い丸の中の桔梗です。桔梗はこのパッケージの「桔梗」と同じ形で、紋帳でいちばん近い図は「土岐ききやう」（40コマ、右頁、一段目、右から四列目）です。このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。)
 
 20 guides, 7 shapes, 37 steps.
 
@@ -2238,6 +2244,8 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 The mountain cherry inside a ring about a tenth of the diameter thick.
 
 直径の約10分の1の太さの輪の中に山桜を収めます。
+
+Variant: No cell of its own in the 1892 crest book: frame 37 has no cherry in a ring. Its cherry is the package's 山桜 yamazakura, whose cell is frame 37, right page, third row, third column (山さくら), set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。37コマに輪に入った桜はありません。桜はこのパッケージの「山桜」（37コマ、右頁、三段目、右から三列目「山さくら」）と同じ形で、このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。)
 
 25 guides, 7 shapes, 40 steps.
 
@@ -3475,6 +3483,8 @@ The same two clusters, begun nearer the top so that they round the circle almost
 
 同じ二房を、上の近くから始めて、葉のところでほとんど出会うように、円に沿って回します。
 
+Variant: No cell of its own in the 1892 crest book: no cell is captioned 藤の丸, and the wisteria wreaths on frame 32's right page are other crests. Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。紋帳に「藤の丸」と書かれた図はなく、32コマ、右頁にある、藤を丸く並べた図は別の紋です。寸法を紋帳から測った記録はありません。)
+
 0 guides, 7 shapes, 0 steps.
 
 ## Two wisteria sprays · 二つ藤 (`futatsu-fuji`)
@@ -4549,6 +4559,8 @@ The wild goose stood on end and set against its mirror image, so that the two be
 
 雁金を縦に立て、左右対称に向かい合わせて、くちばしを中心で合わせます。翼は上下に伸びます。横から描いた円が、相手側の翼の縁になり、それより幅の広い円が翼の後ろのくぼみになって、二つのくぼみは、横にある尾の先で出会います。頭は横の中心線の上の円で、相手の頭にほとんど触れます。引いた直線のくちばしの上に、輪のある目を置き、襟は白い線二本です。左の雁を先に描き、右の雁は、その場所に左右対称に描きます。
 
+Variant: No cell of its own in the 1892 crest book: its むかひかりがね (frame 18, right page, fourth row, first column) is two knotted geese set head to head, up and down, another form. Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。紋帳の「むかひかりがね」（18コマ、右頁、四段目、右から一列目）は、結んだ雁金を上下に頭を向け合わせた別の形です。寸法を紋帳から測った記録はありません。)
+
 28 guides, 2 shapes, 42 steps.
 
 ## Three geese in flight · 三羽雁金 (`sanba-karigane`)
@@ -5027,6 +5039,8 @@ A long body on the centre line, a round head, and two pairs of long wings spread
 
 中心線上に細長い胴を置き、丸い頭をつけ、左右に長い翅を二対、広げます。下の翅はやや短くします。
 
+Variant: No cell of its own in the 1892 crest book: there is no dragonfly on the と pages (frame 11, right page) nor on any other page looked through. Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。「と」の頁（11コマ、右頁）にも、ほかに調べた頁にも、とんぼはありません。寸法を紋帳から測った記録はありません。)
+
 14 guides, 8 shapes, 34 steps.
 
 ## Three lightning spirals · 三つ稲妻 (`mitsu-inazuma`)
@@ -5262,6 +5276,8 @@ Measured: The seven discs are those of the seven luminaries (the Wikimedia Commo
 A thin crescent: the disc of the layout circle with a slightly smaller circle cut from it, struck a little up and to the left of the centre, so that the horns nearly close.
 
 細い三日月です。割付の円から、中心より少し左上に置いたやや小さい円を切り取り、両端がほとんど閉じる形にします。
+
+Variant: No cell of its own in the 1892 crest book: frame 23's right page has only crescents with stars or mist (月ほし, 二日月三ッ星, かすみ月), and no crescent alone. Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。23コマ右頁にあるのは、星やかすみと組んだ月（「月ほし」「二日月三ッ星」「かすみ月」）だけで、三日月だけの図はありません。寸法を紋帳から測った記録はありません。)
 
 2 guides, 1 shapes, 8 steps.
 
@@ -5992,6 +6008,8 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 An open folding fan. The paper is the band between two arcs about the pivot, 56 degrees each side of upright, with thin white fold lines; a guard runs up each edge and five ribs fan out between them from the pivot.
 
 開いた扇です。地紙は、要を中心とする二つの弧にはさまれた帯で、垂直から左右に56度ずつ開き、細い白い折り目を入れます。両端に親骨を一本ずつ、その間に要から五本の骨を広げます。
+
+Variant: No cell of its own in the 1892 crest book: no cell is captioned 扇 alone, and 35 L r2 c2 ひらき末扇 is another fan. The nearest five-ribbed fan is the fan of 五本骨日の丸扇 (frame 35, right page, third row, fourth column), the cell the package's 五本骨扇 gohonbone-ogi is measured from. Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。「扇」とだけ書かれた図はなく、35コマ、左頁、二段目、右から二列目の「ひらき末扇」は別の扇です。いちばん近い五本骨の扇は「五本骨日の丸扇」（35コマ、右頁、三段目、右から四列目）の扇で、このパッケージの「五本骨扇」はこの図から測っています。この紋の寸法を紋帳から測った記録はありません。)
 
 54 guides, 9 shapes, 64 steps.
 
@@ -7657,6 +7675,8 @@ A crescent hull, a mast on its middle, and a square sail a little taller than it
 
 三日月形の船体に、中央のマストと、幅より少し丈の高い帆を立て、帆に三本の継ぎ目を白く抜きます。
 
+Variant: No cell of its own in the 1892 crest book: its two boats, frame 32, left page, third and fourth rows, third column (ふね and おち□舟), have no square sail, no seams and no ring. Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。紋帳の二つの舟（32コマ、左頁、三段目と四段目、右から三列目「ふね」「おち□舟」）には、四角い帆も、帆の縫い目も、輪もありません。寸法を紋帳から測った記録はありません。)
+
 0 guides, 4 shapes, 0 steps.
 
 ## Scale weight · 分銅 (`fundo`)
@@ -8585,6 +8605,8 @@ The well frame, stood on its corner, inside a ring about a tenth of the diameter
 
 角で立てた井桁を、直径の約10分の1の太さの輪の中に収めます。
 
+Variant: No cell of its own in the 1892 crest book: frame 6 has no plain well frame in a ring, and its 丸に組合いげた (right page, fourth row, third column: interlaced well frames in a ring) is another crest. Its well frame is the package's 井桁 igeta, whose cell is frame 6, right page, first row, third column (井げた), set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。6コマには輪に入った井桁がなく、同じ6コマの右頁、四段目、右から三列目の「丸に組合いげた」は別の紋です。井桁はこのパッケージの「井桁」（6コマ、右頁、一段目、右から三列目「井げた」）と同じ形で、このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。)
+
 15 guides, 5 shapes, 30 steps.
 
 ## Overlapping well frames · 重ね井桁 (`kasane-igeta`)
@@ -9160,6 +9182,8 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 Two equilateral triangles of the same size, one point up and one point down, drawn as lines of one weight.
 
 同じ大きさの正三角形を二つ、一つは頂点を上に、一つは下に向けて重ね、同じ太さの線で描きます。
+
+Variant: No cell of its own in the 1892 crest book: it is not on the か pages (frames 15 to 19) nor in the table of contents. It is a plain geometric construction: two equal triangles, one point up and one point down. Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。「か」の頁（15〜19コマ）にも目次にもありません。同じ大きさの正三角形を上向きと下向きに重ねた、簡単な作図です。寸法を紋帳から測った記録はありません。)
 
 13 guides, 2 shapes, 21 steps.
 

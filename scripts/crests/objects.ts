@@ -56,6 +56,10 @@ export const maruNiChigaiTakanoha = defineCrest({
 
 export const ogi = defineCrest({
   id: "ogi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: no cell is captioned 扇 alone, and 35 L r2 c2 ひらき末扇 is another fan. The nearest five-ribbed fan is the fan of 五本骨日の丸扇 (frame 35, right page, third row, fourth column), the cell the package's 五本骨扇 gohonbone-ogi is measured from. Its proportions are not recorded as measured from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。「扇」とだけ書かれた図はなく、35コマ、左頁、二段目、右から二列目の「ひらき末扇」は別の扇です。いちばん近い五本骨の扇は「五本骨日の丸扇」（35コマ、右頁、三段目、右から四列目）の扇で、このパッケージの「五本骨扇」はこの図から測っています。この紋の寸法を紋帳から測った記録はありません。",
+  },
   name: { en: "Open fan", ja: "扇" },
   reading: "おうぎ",
   romaji: "ōgi",
@@ -199,6 +203,10 @@ export const genjiGuruma = defineCrest({
 
 export const mikazuki = defineCrest({
   id: "mikazuki",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 23's right page has only crescents with stars or mist (月ほし, 二日月三ッ星, かすみ月), and no crescent alone. Its proportions are not recorded as measured from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。23コマ右頁にあるのは、星やかすみと組んだ月（「月ほし」「二日月三ッ星」「かすみ月」）だけで、三日月だけの図はありません。寸法を紋帳から測った記録はありません。",
+  },
   name: { en: "Crescent moon", ja: "三日月" },
   reading: "みかづき",
   romaji: "mikazuki",
@@ -323,6 +331,10 @@ export const kikko = defineCrest({
 
 export const kikkoNiKatabami = defineCrest({
   id: "kikko-ni-katabami",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 41's right page, second row, third column, a hexagon with hollow sides and three leaves inside, is another crest. Its parts are in the book: the tortoise-shell hexagon (frame 41, right page, second row, second column: 亀甲) and the wood sorrel (frame 15, left page, fourth row, third column: 片ばミ). Its proportions are not recorded as measured from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。41コマ、右頁、二段目、右から三列目の図（辺がへこんだ六角形の中に葉が三枚）は別の紋です。部品は紋帳にあります。亀甲（41コマ、右頁、二段目、右から二列目「亀甲」）と片喰（15コマ、左頁、四段目、右から三列目「片ばミ」）です。寸法を紋帳から測った記録はありません。",
+  },
   name: { en: "Wood sorrel in a hexagon", ja: "亀甲に片喰" },
   reading: "きっこうにかたばみ",
   romaji: "kikkō ni katabami",
@@ -364,6 +376,10 @@ export const odaMokko = defineCrest({
 
 export const hokakeBune = defineCrest({
   id: "hokake-bune",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: its two boats, frame 32, left page, third and fourth rows, third column (ふね and おち□舟), have no square sail, no seams and no ring. Its proportions are not recorded as measured from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の二つの舟（32コマ、左頁、三段目と四段目、右から三列目「ふね」「おち□舟」）には、四角い帆も、帆の縫い目も、輪もありません。寸法を紋帳から測った記録はありません。",
+  },
   name: { en: "Ship under sail", ja: "帆掛け船" },
   reading: "ほかけぶね",
   romaji: "hokake-bune",

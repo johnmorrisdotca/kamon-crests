@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **Where a crest comes from: `origin`, "book" or "variant".** Every record now says `origin: "book"` when the crest has its own cell in the 1892 crest book, or `origin: "variant"` when it has none (紋帳にない紋). A variant is still drawn only from the book: from parts already drawn from its cells (a book-drawn motif in the package's standard ring) or from a plain geometric construction, and its provenance says plainly that it has no cell and names the cells its parts come from (construction rule 17). `findCrests({ origin: "book" })` leaves the variants out, `facets().origins` counts them, `ORIGINS` in `/parts` names the two in English and Japanese, the catalogue marks a variant, and the demo has a row of choices (All, From the book, Variants) and a small mark on a variant's tile and card. Twelve published crests are marked as variants: 丸に井桁, 籠目, 亀甲に片喰, 丸に山桜, 丸に三つ銀杏, 扇, 帆掛け船, 三日月, 藤の丸, 蜻蛉, 向かい嘴合い雁金 and 丸に桔梗.
+
 ### Changed
 
 - **Construction rule 6: the package ring is kept.** Where the book's ringed cell draws a thinner ring with the motif touching it, the crest still takes the package's ring and the white gap inside it, and its note says how the cell differs.

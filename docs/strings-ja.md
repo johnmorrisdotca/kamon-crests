@@ -356,6 +356,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `left` about | 尾が流れる向きで呼びます。頭が時計回りに進み、尾がそのあとを反時計回りに流れます。 | Named for the way the tails flow: counter-clockwise, behind heads that lead clockwise. |
 | term `right` | 右 (みぎ) | Right |
 | term `right` about | 尾が流れる向きで呼びます。頭が反時計回りに進み、尾がそのあとを時計回りに流れます。 | Named for the way the tails flow: clockwise, behind heads that lead counter-clockwise. |
+| term `book` | 紋帳にある紋 (もんちょうにあるもん) | From the book |
+| term `book` about | 1892年の紋帳（国立国会図書館 780550）に、この紋そのものの図があります。 | It has its own cell in the 1892 crest book (NDL 780550). |
+| term `variant` | 紋帳にない紋 (もんちょうにないもん) | Variant |
+| term `variant` about | 1892年の紋帳に、この紋そのものの図はありません。部品は紋帳の図か簡単な作図から取っていて、どこから取ったかは出典の説明に書いています。 | It has no cell of its own in the 1892 crest book. Its parts come from the book's cells or from a plain construction, and its provenance names them. |
 | family `aoi` | 葵 (あおい) | Aoi (hollyhock leaf) |
 | family `asa` | 麻 (あさ) | Hemp |
 | family `awa` | 粟 (あわ) | Millet |
@@ -582,6 +586,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `itsutsu-icho` source, place | 左頁、二段目、右から二列目「五ッいてふ」 | left page, second row, second column from the right: 五ッいてふ |
 | `maru-ni-mitsu-icho` name | 丸に三つ銀杏 (まるにみついちょう) | Three ginkgo leaves in a circle |
 | `maru-ni-mitsu-icho` construction | 直径の約10分の1の太さの輪の中に三つ銀杏を収め、輪と波打つ縁の間に細い白線を残します。 | The three ginkgo leaves inside a ring about a tenth of the diameter thick, a narrow white line between the ring and their wavy edge. |
+| `maru-ni-mitsu-icho` variant source | 1892年の紋帳に、この紋そのものの図はありません。5コマに輪に入った三つ銀杏はありません。葉は、紋帳の「三ッいてふ」（5コマ、左頁、二段目、右から四列目）から描いたこのパッケージの「三つ銀杏」と同じで、このパッケージの中輪（ルール6）に入れています。 | No cell of its own in the 1892 crest book: frame 5 has no three ginkgo leaves in a ring. Its leaves are the package's 三つ銀杏 mitsu-icho, drawn from frame 5, left page, second row, fourth column (三ッいてふ), set in the package's medium ring (rule 6). |
 | `icho-zuru` name | 銀杏鶴 (いちょうづる) | Ginkgo crane |
 | `icho-zuru` construction | 銀杏の葉が鶴の長い首の上で左右の翼に広がります。五本の白い葉脈を、三つに分かれた葉に通します。 | A scalloped ginkgo fan opens into two curved wings above the long neck of a crane. Five pale veins follow the fan’s three lobes. |
 | `icho-zuru` source, place | 左頁、一段目、右から四列目「いてふ鶴」 | left page, first row, fourth column from the right: いてふ鶴 |
@@ -760,6 +765,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-katabami` source, place | 左頁、三段目、右から三列目「丸に片ばミ」 | left page, third row, third column from the right: 丸に片ばミ |
 | `kikko-ni-katabami` name | 亀甲に片喰 (きっこうにかたばみ) | Wood sorrel in a hexagon |
 | `kikko-ni-katabami` construction | 角を上にした亀甲（太い線と、その内側の細い線）の中に、片喰を収めます。 | A tortoise-shell hexagon, a thick line with a thin line inside it, one corner up, and inside it the wood sorrel. |
+| `kikko-ni-katabami` variant source | 1892年の紋帳に、この紋そのものの図はありません。41コマ、右頁、二段目、右から三列目の図（辺がへこんだ六角形の中に葉が三枚）は別の紋です。部品は紋帳にあります。亀甲（41コマ、右頁、二段目、右から二列目「亀甲」）と片喰（15コマ、左頁、四段目、右から三列目「片ばミ」）です。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: frame 41's right page, second row, third column, a hexagon with hollow sides and three leaves inside, is another crest. Its parts are in the book: the tortoise-shell hexagon (frame 41, right page, second row, second column: 亀甲) and the wood sorrel (frame 15, left page, fourth row, third column: 片ばミ). Its proportions are not recorded as measured from the book. |
 | `ken-katabami` name | 剣片喰 (けんかたばみ) | Sword wood sorrel |
 | `ken-katabami` construction | 丸い中心のまわりに、ハート形の葉と剣を三つずつ交互に置きます。上を向く剣は定規で引いた先が幅広く、根元に向かって弧で細くなります。葉と剣の間には白いすき間を残します。 | Three heart-shaped leaves alternate with three blades around the round centre. The upright blade is wide at its ruled point and curves down to a narrow foot. Each leaf ends a white gap short of the blade beside it. |
 | `ken-katabami` source, place | 左頁、一段目、右から四列目「剣片ばミ」 | left page, first row, fourth column from the right: 剣片ばミ |
@@ -850,6 +856,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yae-kikyo` source, place | 右頁、二段目、右から四列目「八重ききやう」 | right page, second row, fourth column from the right: 八重ききやう |
 | `maru-ni-kikyo` name | 丸に桔梗 (まるにききょう) | Bellflower in a circle |
 | `maru-ni-kikyo` construction | 直径の約10分の1の太さの輪の中に桔梗を収めます。 | The bellflower inside a ring about a tenth of the diameter thick. |
+| `maru-ni-kikyo` variant source | 1892年の紋帳に、この紋そのものの図はありません。40コマと41コマには、正面から見た桔梗を輪に入れた図がありません。41コマ、右頁、一段目、右から四列目の「丸に一ッききやう」は横から見た桔梗、40コマ、右頁、二段目、右から三列目の「石持ききやう」は黒い丸の中の桔梗です。桔梗はこのパッケージの「桔梗」と同じ形で、紋帳でいちばん近い図は「土岐ききやう」（40コマ、右頁、一段目、右から四列目）です。このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: frames 40 and 41 have no bellflower in a ring seen from the front: 41 R r1 c4 丸に一ッききやう is one bellflower seen from the side, and 40 R r2 c3 石持ききやう sits in a black disc. Its bellflower is the package's 桔梗 kikyo, whose nearest cell is 土岐ききやう (frame 40, right page, first row, fourth column), set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book. |
 | `maru-ni-kikyo` family | 土岐 (とき) | Toki |
 | `kikyo-bishi` name | 桔梗菱 (ききょうびし) | Balloon flower lozenge |
 | `kikyo-bishi` construction | 横長の菱の中で、弧で囲んだ二枚の花びらを先が向かい合うように置きます。左右のとがった部分とは白い弧で分けます。上下の先では、弧で仕切った部分に定規で引いた短いしべを三本ずつ入れます。 | A wide lozenge encloses two curved petals facing point to point. White arcs separate them from the pointed sides. At the upper and lower tips, each curved cap has three short ruled rays. |
@@ -1086,6 +1093,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tabane-zakura` source, place | 左頁、四段目、右から一列目「たばねさくら」 | left page, fourth row, first column from the right: たばねさくら |
 | `maru-ni-yamazakura` name | 丸に山桜 (まるにやまざくら) | Mountain cherry in a circle |
 | `maru-ni-yamazakura` construction | 直径の約10分の1の太さの輪の中に山桜を収めます。 | The mountain cherry inside a ring about a tenth of the diameter thick. |
+| `maru-ni-yamazakura` variant source | 1892年の紋帳に、この紋そのものの図はありません。37コマに輪に入った桜はありません。桜はこのパッケージの「山桜」（37コマ、右頁、三段目、右から三列目「山さくら」）と同じ形で、このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: frame 37 has no cherry in a ring. Its cherry is the package's 山桜 yamazakura, whose cell is frame 37, right page, third row, third column (山さくら), set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book. |
 | `chiri-sakura` name | 散り桜 (ちりざくら) | Scattered cherry blossoms |
 | `chiri-sakura` construction | 離れた三つの桜を斜めに散らします。それぞれに先の割れた花びらを五枚と小さな中心を置き、花びらの間を細い白線で分けます。 | Three detached cherry blossoms descend diagonally. Each has five notched petals, a small centre and narrow white seams between the petals. |
 | `chiri-sakura` source, place | 左頁、二段目、右から一列目「ちり櫻」 | left page, second row, first column from the right: ちり櫻 |
@@ -1401,6 +1409,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `agari-fuji` source, place | 右頁、三段目、右から三列目「上り藤」 | right page, third row, third column from the right: 上り藤 |
 | `fuji-no-maru` name | 藤の丸 (ふじのまる) | Wisteria wreath |
 | `fuji-no-maru` construction | 同じ二房を、上の近くから始めて、葉のところでほとんど出会うように、円に沿って回します。 | The same two clusters, begun nearer the top so that they round the circle almost to meet at the leaves. |
+| `fuji-no-maru` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳に「藤の丸」と書かれた図はなく、32コマ、右頁にある、藤を丸く並べた図は別の紋です。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: no cell is captioned 藤の丸, and the wisteria wreaths on frame 32's right page are other crests. Its proportions are not recorded as measured from the book. |
 | `fuji-no-maru` family | 藤原 (ふじわら) | Fujiwara |
 | `futatsu-fuji` name | 二つ藤 (ふたつふじ) | Two wisteria sprays |
 | `futatsu-fuji` construction | 藤の花房を二つ、輪に並べます。曲がった茎が空いた中心で互いにすれ違います。 | Two wisteria sprays form a wreath. Their curved stalks pass one another in the open centre. |
@@ -1676,6 +1685,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chu-mitsu-karigane` source, place | 右頁、三段目、右から二列目「中三ッ雁金」（寸法を測り、コンパスと定規で描いたもの） | right page, row 3, second column from the right: 中三ッ雁金 (measured, and drawn with compass and ruler) |
 | `mukai-hashiai-karigane` name | 向かい嘴合い雁金 (むかいはしあいかりがね) | Facing geese, beaks joined |
 | `mukai-hashiai-karigane` construction | 雁金を縦に立て、左右対称に向かい合わせて、くちばしを中心で合わせます。翼は上下に伸びます。横から描いた円が、相手側の翼の縁になり、それより幅の広い円が翼の後ろのくぼみになって、二つのくぼみは、横にある尾の先で出会います。頭は横の中心線の上の円で、相手の頭にほとんど触れます。引いた直線のくちばしの上に、輪のある目を置き、襟は白い線二本です。左の雁を先に描き、右の雁は、その場所に左右対称に描きます。 | The wild goose stood on end and set against its mirror image, so that the two beaks join on the centre. Each goose's wings run up and down: a circle struck from the side gives each wing's edge toward the other goose, and a wider one the hollow behind it, the two hollows meeting in the point of the tail at the side. The head is a circle on the level axis that all but touches the other head, with a ringed eye above a ruled beak, and the collar is two white lines. The left goose is struck first and the right one in its place as its mirror image. |
+| `mukai-hashiai-karigane` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の「むかひかりがね」（18コマ、右頁、四段目、右から一列目）は、結んだ雁金を上下に頭を向け合わせた別の形です。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: its むかひかりがね (frame 18, right page, fourth row, first column) is two knotted geese set head to head, up and down, another form. Its proportions are not recorded as measured from the book. |
 | `sanba-karigane` name | 三羽雁金 (さんばかりがね) | Three geese in flight |
 | `sanba-karigane` construction | 三羽の雁が左上から右下へ降りてきます。一方の翼を高く上げ、目に輪を入れます。高い方の翼の下を弧でくぼませ、尾をとがらせます。胴に入れた白い弧は、くちばしの短い直線につながります。 | Three geese descend from upper left to lower right. Each has one wing higher than the other, a ringed eye, and a long hollow under the higher wing that ends in the point of the tail. A curved white line across the body meets the short ruled division in the beak. |
 | `sanba-karigane` source, place | 右頁、二段目、右から二列目「三羽雁金」（寸法を測り、コンパスと定規で描いたもの） | right page, row 2, second column from the right: 三羽雁金 (measured, and drawn with compass and ruler) |
@@ -1802,6 +1812,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-uroko-zuru` source, place | 右頁、四段目、右から一列目「三ッうろこ鶴」（寸法を測り、コンパスと定規で描いたもの） | right page, row 4, first column from the right: 三ッうろこ鶴 (measured, and drawn with compass and ruler) |
 | `tonbo` name | 蜻蛉 (とんぼ) | Dragonfly |
 | `tonbo` construction | 中心線上に細長い胴を置き、丸い頭をつけ、左右に長い翅を二対、広げます。下の翅はやや短くします。 | A long body on the centre line, a round head, and two pairs of long wings spread across it, the lower pair a little shorter. |
+| `tonbo` variant source | 1892年の紋帳に、この紋そのものの図はありません。「と」の頁（11コマ、右頁）にも、ほかに調べた頁にも、とんぼはありません。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: there is no dragonfly on the と pages (frame 11, right page) nor on any other page looked through. Its proportions are not recorded as measured from the book. |
 | `mitsu-inazuma` name | 三つ稲妻 (みついなづま) | Three lightning spirals |
 | `mitsu-inazuma` construction | 正六角形を、三つの面が中心に集まる立方体の形に描きます。六角形の角は、外円の上でコンパスを12時から時計回りに進めて印をつけます。縁は、5ずつ離した二つの六角形の間の帯で、面を分ける三本の線は、中心から一つおきの角へ引きます。どの面にも、幅5の四角い渦を入れます。渦の帯は面の二つの辺に沿って走り、一つの辺から始まって三回曲がり、短いかぎ形で終わります。上の面の渦を先に作図し、あとの二つは3分の1回転と3分の2回転まわった位置に、その場で作図します。 | A regular hexagon drawn as a cube, its three faces round the middle. The hexagon's corners are marked by stepping the compass round the outer circle from the top; its rim is the band between two hexagons 5 apart, and the three edges that part the faces run from the middle to every second corner. Each face holds a square spiral, a band 5 wide whose runs lie along the face's two edges, that starts on one edge and turns in three turns to a short hook. The spiral of the top face is built in full and the other two where they stand, a third and two thirds of a turn round. |
 | `mitsu-inazuma` source, place | 左頁、三段目の右から三つめ「三ッいなづま」（寸法を測り、コンパスと定規で描いたもの） | left page, third row, third cell from the right: 三ッいなづま (measured, and drawn with compass and ruler) |
@@ -1862,6 +1873,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-shichiyo` construction | 同じ大きさの円を七つ、一つを中央に、六つをそのまわりに置き、直径の約10分の1の太さの輪の内側に割り付けます。六つの中心を通る円の上を、コンパスの幅を変えずに12時の位置から時計回りに進めて中心を決め、どの円も、となりの円、中央の円、輪との間に細い白を残します。 | A disc with six more round it, all of one size, laid out inside a ring about a tenth of the diameter thick: the compass is stepped round the circle of the six centres from the top, and each disc stands a narrow white from its neighbours, from the middle one and from the ring. |
 | `mikazuki` name | 三日月 (みかづき) | Crescent moon |
 | `mikazuki` construction | 細い三日月です。割付の円から、中心より少し左上に置いたやや小さい円を切り取り、両端がほとんど閉じる形にします。 | A thin crescent: the disc of the layout circle with a slightly smaller circle cut from it, struck a little up and to the left of the centre, so that the horns nearly close. |
+| `mikazuki` variant source | 1892年の紋帳に、この紋そのものの図はありません。23コマ右頁にあるのは、星やかすみと組んだ月（「月ほし」「二日月三ッ星」「かすみ月」）だけで、三日月だけの図はありません。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: frame 23's right page has only crescents with stars or mist (月ほし, 二日月三ッ星, かすみ月), and no crescent alone. Its proportions are not recorded as measured from the book. |
 | `mikazuki` family | 山中鹿介 (やまなかしかのすけ) | Yamanaka Shikanosuke |
 | `futsuka-zuki-mitsu-boshi` name | 二日月三つ星 (ふつかづきみつぼし) | Second-day crescent and three stars |
 | `futsuka-zuki-mitsu-boshi` construction | 左上を開いた二日月を打ち、その内側に星を三つ置きます。うち一つを支点にして、二本の細い直線で星をつなぎます。 | Strike the crescent with its horns opening across the upper-left side. Join three star discs with two narrow ruled bars meeting at one disc. |
@@ -2047,6 +2059,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-ken-kara-uchiwa` source, place | 右頁、二段目、右から一列目「三ッけん唐うちは」 | right page, second row, first column from the right: 三ッけん唐うちは |
 | `ogi` name | 扇 (おうぎ) | Open fan |
 | `ogi` construction | 開いた扇です。地紙は、要を中心とする二つの弧にはさまれた帯で、垂直から左右に56度ずつ開き、細い白い折り目を入れます。両端に親骨を一本ずつ、その間に要から五本の骨を広げます。 | An open folding fan. The paper is the band between two arcs about the pivot, 56 degrees each side of upright, with thin white fold lines; a guard runs up each edge and five ribs fan out between them from the pivot. |
+| `ogi` variant source | 1892年の紋帳に、この紋そのものの図はありません。「扇」とだけ書かれた図はなく、35コマ、左頁、二段目、右から二列目の「ひらき末扇」は別の扇です。いちばん近い五本骨の扇は「五本骨日の丸扇」（35コマ、右頁、三段目、右から四列目）の扇で、このパッケージの「五本骨扇」はこの図から測っています。この紋の寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: no cell is captioned 扇 alone, and 35 L r2 c2 ひらき末扇 is another fan. The nearest five-ribbed fan is the fan of 五本骨日の丸扇 (frame 35, right page, third row, fourth column), the cell the package's 五本骨扇 gohonbone-ogi is measured from. Its proportions are not recorded as measured from the book. |
 | `gangi-ogi` name | 雁木扇 (がんぎおうぎ) | Stepped folding fan |
 | `gangi-ogi` construction | 地紙の上を段のある直線で作り、下を円弧で切ります。六本の骨の右に親骨を置き、その間に細い白を残します。 | The paper has a ruled stepped rim and a circular cut along its foot. The guard stands to the right of the six other ribs, with a narrow white gap between. |
 | `gangi-ogi` source, place | 右頁、一段目、右から四列目「がんぎあふぎ」 | right page, first row, fourth column from the right: がんぎあふぎ |
@@ -2466,6 +2479,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hosowa-ni-futatsu-fukuro` source, place | 左頁、一段目、右から二列目「細ワニ二ッ袋」 | left page, first row, second column from the right: 細ワニ二ッ袋 |
 | `hokake-bune` name | 帆掛け船 (ほかけぶね) | Ship under sail |
 | `hokake-bune` construction | 三日月形の船体に、中央のマストと、幅より少し丈の高い帆を立て、帆に三本の継ぎ目を白く抜きます。 | A crescent hull, a mast on its middle, and a square sail a little taller than it is wide, cut across by three seams. |
+| `hokake-bune` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の二つの舟（32コマ、左頁、三段目と四段目、右から三列目「ふね」「おち□舟」）には、四角い帆も、帆の縫い目も、輪もありません。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: its two boats, frame 32, left page, third and fourth rows, third column (ふね and おち□舟), have no square sail, no seams and no ring. Its proportions are not recorded as measured from the book. |
 | `fundo` name | 分銅 (ふんどう) | Scale weight |
 | `fundo` construction | 秤（はかり）の分銅を横から見た形です。中心の円（半径96）から、左右に一つずつ丸い欠けを取ります。欠けは、中心から左右に65離れた二つの点を中心にした、半径32の円です。円は円盤の縁から少しはみ出すので、欠けごとに先が二つとがります。右の欠けを先に作図し、左はその場で作図します。 | A disc with a round bite taken from each side, the shape of a balance weight seen from the side. A circle of 96 about the centre, and two circles of 32 about the two points 65 either side of the centre on the level line; the bites are cut where they pass the disc's edge, so each leaves two sharp points. The right bite is struck first, the left one where it stands. |
 | `fundo` source, place | 左頁、四段目、右から四列目「ふんどう」（寸法を測り、コンパスと定規で描いたもの） | left page, fourth row, fourth column counted from the right: ふんどう (measured, and drawn with compass and ruler) |
@@ -2701,6 +2715,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-igeta` source, place | 右頁、二段目、右から四列目「三ッいげた」 | right page, second row, fourth column from the right: 三ッいげた |
 | `maru-ni-igeta` name | 丸に井桁 (まるにいげた) | Well frame in a circle |
 | `maru-ni-igeta` construction | 角で立てた井桁を、直径の約10分の1の太さの輪の中に収めます。 | The well frame, stood on its corner, inside a ring about a tenth of the diameter thick. |
+| `maru-ni-igeta` variant source | 1892年の紋帳に、この紋そのものの図はありません。6コマには輪に入った井桁がなく、同じ6コマの右頁、四段目、右から三列目の「丸に組合いげた」は別の紋です。井桁はこのパッケージの「井桁」（6コマ、右頁、一段目、右から三列目「井げた」）と同じ形で、このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: frame 6 has no plain well frame in a ring, and its 丸に組合いげた (right page, fourth row, third column: interlaced well frames in a ring) is another crest. Its well frame is the package's 井桁 igeta, whose cell is frame 6, right page, first row, third column (井げた), set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book. |
 | `kasane-igeta` name | 重ね井桁 (かさねいげた) | Overlapping well frames |
 | `kasane-igeta` construction | 隅を立てた井桁を縦の軸にそろえて二つ重ねます。中央には小さな菱を横に三つ抜き、上下には角を欠いた大きな空きを残します。 | Two corner-up well frames overlap along one upright axis. Open three small lozenges along the centre. Rule two larger notched openings above and below. |
 | `kasane-igeta` source, place | 右頁、一段目、右から四列目「重ねいげた」 | right page, first row, fourth column from the right: 重ねいげた |
@@ -2847,6 +2862,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `sumikiri-kaku-ni-mitsu-hikiryo` source, place | 左頁、三段目、右から四列目「角切ニ三ッ引」（寸法を測り、コンパスと定規で描いたもの） | left page, row 3, fourth column from the right: 角切ニ三ッ引 (measured, and drawn with compass and ruler) |
 | `kagome` name | 籠目 (かごめ) | Basket eye |
 | `kagome` construction | 同じ大きさの正三角形を二つ、一つは頂点を上に、一つは下に向けて重ね、同じ太さの線で描きます。 | Two equilateral triangles of the same size, one point up and one point down, drawn as lines of one weight. |
+| `kagome` variant source | 1892年の紋帳に、この紋そのものの図はありません。「か」の頁（15〜19コマ）にも目次にもありません。同じ大きさの正三角形を上向きと下向きに重ねた、簡単な作図です。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: it is not on the か pages (frames 15 to 19) nor in the table of contents. It is a plain geometric construction: two equal triangles, one point up and one point down. Its proportions are not recorded as measured from the book. |
 | `maru-ni-kagome` name | 丸に籠目 (まるにかごめ) | Basket eye in a circle |
 | `maru-ni-kagome` construction | 直径の約10分の1の太さの輪の中に籠目を収め、六つの角を、輪から細い白線一本分だけ離します。 | The basket eye inside a ring about a tenth of the diameter thick, its six points a narrow white line from the ring. |
 | `mitsu-kan` name | 三つ環 (みつかん) | Three curled bands |
@@ -3532,6 +3548,12 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `used` | 現在の使用 | Used today |
 | demo `used_any` | 指定なし | Any |
 | demo `used_yes` | 使用者あり | Has a user |
+| demo `origin` | 出どころ | Source |
+| demo `origin_all` | すべて | All |
+| demo `origin_book` | 紋帳にある紋 | From the book |
+| demo `origin_variant` | 紋帳にない紋 | Variants |
+| demo `origin_variant_mark` | 紋帳にない紋 | Variant |
+| demo `origin_variant_about` | 1892年の紋帳に、この紋そのものの図はありません。部品がどこから来たかは出典の説明に書いています。 | Not in the 1892 crest book: it has no cell of its own there. Its provenance says where its parts come from. |
 | demo `clear` | 解除 | Clear |
 | demo `shown` | {total}件中{n}件 | {n} of {total} crests |
 | demo `none_found` | これらの部品をすべて持つ家紋はありません。選択を一つ外すと広がります。 | No crest has all of those parts. Clear a choice to widen the search. |

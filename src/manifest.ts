@@ -122,4 +122,4 @@ export const variantsOf = (id: string): CrestRecord[] => {
   return record === null ? [] : RECORDS.filter((other) => other.family === record.family);
 };
 
-export type { Chapter, CrestName, CrestRecord, CrestRevision, CrestStats, FamilyUse, MotifFamily, MotifUse, RevisionsFile, UsedBy, VariantKind } from "./manifest.types";
+export type { Chapter, CrestName, CrestOrigin, CrestRecord, CrestRevision, CrestStats, FamilyUse, MotifFamily, MotifUse, RevisionsFile, UsedBy, VariantKind } from "./manifest.types";

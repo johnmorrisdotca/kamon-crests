@@ -1,7 +1,7 @@
 // The entry @johnmorrisdotca/kamon-crests/search: find crests by their parts, their names, their families and who uses them.
 
 import { MANIFEST, MOTIF_FAMILIES, manifest } from "./manifest.js";
-import type { CrestRecord, CrestStats, MotifFamily } from "./manifest.js";
+import type { CrestOrigin, CrestRecord, CrestStats, MotifFamily } from "./manifest.js";
 import { motifTerm, term } from "./parts.js";
 
 /**
@@ -66,6 +66,8 @@ export interface CrestQuery extends Partial<Record<CrestCount, CountRange>> {
   family?: string;
   /** A motif family's id, or several: "fuji" for every wisteria, the crest and its variants (see `MOTIF_FAMILIES`). */
   motifFamily?: string | string[];
+  /** Where the crests come from: `book` for those with their own cell in the 1892 crest book, `variant` for those with none (`ORIGINS` in `/parts`). */
+  origin?: CrestOrigin;
   /** True for crests that have a present-day user; a kind ("company", "government", "shrine-temple", "town", "team", "other") for crests used by that kind. */
   usedBy?: boolean | "company" | "government" | "shrine-temple" | "town" | "team" | "other";
   /**
@@ -167,6 +169,7 @@ const list = <T>(value: T | T[] | undefined): T[] | undefined => (value === unde
  * console.log(findCrests({ text: "ともえ" }).length);                         // by reading
  * console.log(findCrests({ circles: 2 }).length);                              // every crest of exactly two circles
  * console.log(findCrests({ circles: { min: 10 }, sort: "strokes" })[0]?.id);   // of ten circles or more, the fewest strokes first
+ * console.log(findCrests({ origin: "book" }).length);                          // the crests with their own cell in the 1892 book, the variants left out
  * ```
  */
 export const findCrests = (query: CrestQuery = {}): CrestRecord[] => {
@@ -194,6 +197,7 @@ export const findCrests = (query: CrestQuery = {}): CrestRecord[] => {
     if (query.turn !== undefined && !record.motifs.some((use) => use.turn === query.turn)) return false;
     if (kin !== undefined && !kin.includes(record.family)) return false;
     if (family !== undefined && !record.families.some((one) => fold(`${one.en} ${one.ja} ${one.reading ?? ""}`).includes(family))) return false;
+    if (query.origin !== undefined && record.origin !== query.origin) return false;
     if (query.usedBy === true && record.usedBy.length === 0) return false;
     if (typeof query.usedBy === "string" && !record.usedBy.some((user) => user.kind === query.usedBy)) return false;
     if (needles.length > 0) {
@@ -298,10 +302,12 @@ export interface Facets {
   counts: Record<string, number>;
   arrangements: Record<string, number>;
   usedBy: Record<string, number>;
+  /** How many are from the book and how many are variants. */
+  origins: Record<string, number>;
 }
 
 /**
- * Counts, over some crests, how many have each frame, motif, count, arrangement and kind of present-day user: the
+ * Counts, over some crests, how many have each frame, motif, count, arrangement, kind of present-day user and origin: the
  * numbers on a search page's chips, which change as the search narrows.
  *
  * @param records - The crests to count; every crest when left out.
@@ -313,10 +319,11 @@ export interface Facets {
  *
  * console.log(facets().frames["none"] > 10);                    // true
  * console.log(facets(findCrests({ ring: true })).motifs.tomoe); // how many ringed crests have tomoe
+ * console.log(facets().origins.variant);                        // how many crests are variants, with no cell of their own in the book
  * ```
  */
 export const facets = (records: readonly CrestRecord[] = MANIFEST): Facets => {
-  const out: Facets = { frames: {}, motifs: {}, counts: {}, arrangements: {}, usedBy: {} };
+  const out: Facets = { frames: {}, motifs: {}, counts: {}, arrangements: {}, usedBy: {}, origins: {} };
   const bump = (table: Record<string, number>, key: string): void => void (table[key] = (table[key] ?? 0) + 1);
   for (const record of records) {
     bump(out.frames, record.frame);
@@ -324,6 +331,7 @@ export const facets = (records: readonly CrestRecord[] = MANIFEST): Facets => {
     for (const count of new Set(record.motifs.map((use) => String(use.count)))) bump(out.counts, count);
     for (const id of new Set(record.motifs.map((use) => use.arrangement))) bump(out.arrangements, id);
     for (const kind of new Set(record.usedBy.map((user) => user.kind))) bump(out.usedBy, kind);
+    bump(out.origins, record.origin);
   }
 
   return out;

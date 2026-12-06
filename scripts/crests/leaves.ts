@@ -259,6 +259,10 @@ export const mitsuIcho = defineCrest({
 
 export const maruNiMitsuIcho = defineCrest({
   id: "maru-ni-mitsu-icho",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 5 has no three ginkgo leaves in a ring. Its leaves are the package's 三つ銀杏 mitsu-icho, drawn from frame 5, left page, second row, fourth column (三ッいてふ), set in the package's medium ring (rule 6).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。5コマに輪に入った三つ銀杏はありません。葉は、紋帳の「三ッいてふ」（5コマ、左頁、二段目、右から四列目）から描いたこのパッケージの「三つ銀杏」と同じで、このパッケージの中輪（ルール6）に入れています。",
+  },
   name: { en: "Three ginkgo leaves in a circle", ja: "丸に三つ銀杏" },
   reading: "まるにみついちょう",
   romaji: "maru ni mitsu ichō",

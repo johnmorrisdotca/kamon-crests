@@ -260,6 +260,10 @@ export const igeta = defineCrest({
 
 export const maruNiIgeta = defineCrest({
   id: "maru-ni-igeta",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 6 has no plain well frame in a ring, and its 丸に組合いげた (right page, fourth row, third column: interlaced well frames in a ring) is another crest. Its well frame is the package's 井桁 igeta, whose cell is frame 6, right page, first row, third column (井げた), set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。6コマには輪に入った井桁がなく、同じ6コマの右頁、四段目、右から三列目の「丸に組合いげた」は別の紋です。井桁はこのパッケージの「井桁」（6コマ、右頁、一段目、右から三列目「井げた」）と同じ形で、このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。",
+  },
   name: { en: "Well frame in a circle", ja: "丸に井桁" },
   reading: "まるにいげた",
   romaji: "maru ni igeta",
@@ -279,6 +283,10 @@ export const maruNiIgeta = defineCrest({
 
 export const kagome = defineCrest({
   id: "kagome",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: it is not on the か pages (frames 15 to 19) nor in the table of contents. It is a plain geometric construction: two equal triangles, one point up and one point down. Its proportions are not recorded as measured from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。「か」の頁（15〜19コマ）にも目次にもありません。同じ大きさの正三角形を上向きと下向きに重ねた、簡単な作図です。寸法を紋帳から測った記録はありません。",
+  },
   name: { en: "Basket eye", ja: "籠目" },
   reading: "かごめ",
   romaji: "kagome",

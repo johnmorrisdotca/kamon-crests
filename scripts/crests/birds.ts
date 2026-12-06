@@ -29,6 +29,10 @@ export const karigane = defineCrest({
 
 export const mukaiHashiaiKarigane = defineCrest({
   id: "mukai-hashiai-karigane",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: its むかひかりがね (frame 18, right page, fourth row, first column) is two knotted geese set head to head, up and down, another form. Its proportions are not recorded as measured from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の「むかひかりがね」（18コマ、右頁、四段目、右から一列目）は、結んだ雁金を上下に頭を向け合わせた別の形です。寸法を紋帳から測った記録はありません。",
+  },
   name: { en: "Facing geese, beaks joined", ja: "向かい嘴合い雁金" },
   reading: "むかいはしあいかりがね",
   romaji: "mukai hashiai karigane",
