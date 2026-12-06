@@ -134,7 +134,7 @@ export const maruNiYamazakura = defineCrest({
   id: "maru-ni-yamazakura",
   variantSource: {
     en: "No cell of its own in the 1892 crest book: frame 37 has no cherry in a ring. Its cherry is the package's 山桜 yamazakura, measured from its cell, frame 37, right page, third row, third column (山さくら), set in the package's medium ring (rule 6).",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。37コマに輪に入った桜はありません。桜はこのパッケージの「山桜」で、紋帳の「山さくら」（37コマ、右頁、三段目、右から三列目）から測った形です。このパッケージの中輪（ルール6）に入れています。",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。37コマに、輪に入った桜はありません。桜はこのパッケージの「山桜」で、紋帳の「山さくら」（37コマ、右頁、三段目、右から三列目）から測った形です。このパッケージの中輪（ルール6）に入れています。",
   },
   name: { en: "Mountain cherry in a circle", ja: "丸に山桜" },
   reading: "まるにやまざくら",

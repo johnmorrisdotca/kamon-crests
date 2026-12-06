@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Three half flowers in fine outline turn inwards from a thin ring, each with seven rounded petals and a half-disc at the foot. Each line follows its petal's tip circle and sides, set in by the line's width.","ja":"細い輪の内側から、輪郭だけで描いた菊の半分を三つ、内側へ向けます。それぞれ先の丸い花びら七枚と根元の半円で作ります。線は、花びらの先の円と両側の線に沿い、線の太さの分だけ内側に引きます。"};
+const description: { en: string; ja: string } = {"en":"Three half flowers in fine outline turn inwards from the edge of a thin ring, each with seven rounded petals and a half-disc at the foot. Each line follows its petal's tip circle and sides, set in by the line's width; where a petal is too narrow for two lines its foot is solid, and the petals that reach the ring run into it, open. The ring is the package's thin ring, heavier than the outline.","ja":"細い輪の縁から、細い線の輪郭だけで描いた菊の半分を三つ、内側へ向けます。それぞれ先の丸い花びら七枚と根元の半円で作ります。線は、花びらの先の円と両側の線に沿い、線の太さの分だけ内側に引きます。花びらが細くて線が二本入らない根元は黒く塗り、輪まで届く花びらは、開いたまま輪につなげます。輪はこのパッケージの細輪で、輪郭の線より太い線です。"};
 
 export default construction;
 export { construction, description };

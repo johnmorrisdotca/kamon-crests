@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"The chrysanthemum lozenge inside a ring as fine as a thread: its level petals reach the narrow white inside the ring, and its upper and lower petals stop sooner, as in the lozenge alone.","ja":"糸のように細い輪の中に菊菱を収めます。左右の花びらは輪の内側の細い白まで届き、上下の花びらは菊菱だけのときと同じように短く止めます。"};
+const description: { en: string; ja: string } = {"en":"The chrysanthemum lozenge, 0.94 of its own size, inside a ring as fine as a thread: its level petals stop at the narrow white inside the ring, and its upper and lower petals stop sooner, as in the lozenge alone.","ja":"糸のように細い輪の中に、菊菱を0.94倍にして収めます。左右の花びらは輪の内側の細い白で止め、上下の花びらは菊菱だけのときと同じように短く止めます。"};
 
 export default construction;
 export { construction, description };

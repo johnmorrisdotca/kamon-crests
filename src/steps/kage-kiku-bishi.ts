@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"The chrysanthemum lozenge drawn in fine outline: sixteen rounded petals, the level ones longest, round an outlined centre. Each petal's line follows the petal's own tip circle and sides, set in by the line's width.","ja":"菊菱を細い線の輪郭だけで描きます。先の丸い花びら十六枚を、左右をいちばん長くして、輪郭だけの丸い中心のまわりに並べます。花びらの線は、その花びらの先の円と両側の線に沿い、線の太さの分だけ内側に引きます。"};
+const description: { en: string; ja: string } = {"en":"The chrysanthemum lozenge drawn in fine outline: sixteen rounded petals, the level ones longest, round an outlined centre. Each petal's line follows the petal's own tip circle and sides, set in by the line's width; near the centre, where a petal is too narrow for two lines, its foot is solid, so a small black star rings the centre. Neighbouring petals keep their own lines, with a hairline of white between them.","ja":"菊菱を細い線の輪郭だけで描きます。先の丸い花びら十六枚を、左右をいちばん長くして、輪郭だけの丸い中心のまわりに並べます。花びらの線は、その花びらの先の円と両側の線に沿い、線の太さの分だけ内側に引きます。中心の近くで花びらが細くて線が二本入らないところは、根元を黒く塗るので、中心のまわりに小さな黒い星の形ができます。となりの花びらとは線を共有せず、間にごく細い白を残します。"};
 
 export default construction;
 export { construction, description };

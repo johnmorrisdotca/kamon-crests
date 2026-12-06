@@ -14,11 +14,11 @@ All notable changes to this project are written here. The format follows
 
 - **糸輪に菊菱 (`itowa-ni-kiku-bishi`), a variant.** The chrysanthemum lozenge in the package's thread ring. The 1892 crest book has no cell for it; the lozenge is 菊菱's, measured from frame 39, unchanged but for its size.
 
-- **陰菊菱 (`kage-kiku-bishi`), a variant.** The chrysanthemum lozenge in outline: 菊菱's sixteen petals and round centre at the same size, each drawn as a thread-weight line set in on the same compass centres. The 1892 crest book has no cell for it.
+- **陰菊菱 (`kage-kiku-bishi`), a variant.** The chrysanthemum lozenge in outline (陰): 菊菱's sixteen petals and round centre at the same size, each redrawn as a thread-weight line set in on the same compass centres, the narrow petal feet solid. The 1892 crest book has only the plain 菊びし, which the package draws solid.
 
-- **丸に三つ割り菊 (`maru-ni-mitsu-wari-giku`), a variant.** The three half chrysanthemums of 三つ割り菊 (frame 39) in the package's medium ring, cut where the book cell's thin ring meets them and scaled to stand the package's white inside the ring. The book has them only in their thin ring.
+- **丸に三つ割り菊 (`maru-ni-mitsu-wari-giku`), a variant.** The three half chrysanthemums of 三つ割り菊 (frame 39) in the package's medium ring, each petal stopped where the book cell's thin ring begins and the halves scaled to stand the package's white inside the ring. The book has them only in their thin ring.
 
-- **陰三つ割り菊 (`kage-mitsu-wari-giku`), a variant.** 三つ割り菊 in its thin ring with every petal and half disc in outline, a thread-weight line set in on the same compass centres. The 1892 crest book has no cell for it.
+- **陰三つ割り菊 (`kage-mitsu-wari-giku`), a variant.** 三つ割り菊 in its thin ring with every petal and half disc in outline (陰), a thread-weight line set in on the same compass centres. The 1892 crest book has only the plain 三ッわりきく, which the package draws solid.
 
 - **三つ菊菱 (`mitsu-kiku-bishi`) is found as 三つ盛り菊菱 too.** Its book cell (frame 39, 三ッきくびし) is the three lozenges stacked one over two, the crest now often called 三つ盛り菊菱 (mitsumori kiku bishi); the name is an alias, so a search finds it.
 

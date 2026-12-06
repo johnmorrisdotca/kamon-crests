@@ -334,9 +334,9 @@ export const kikuIchiBuild = (c: Builder): void => {
 };
 
 /**
- * 三つ割り菊: three half flowers, their feet at the rim. In the book's thin ring as the cell has it; in another ring the halves are cut
- * where the cell's thin ring meets them and scaled so that cut stands the package's white inside the ring. With `w`, every petal and
- * the half disc at each foot are drawn in outline, a line `w` wide.
+ * 三つ割り菊: three half flowers, their feet at the rim. In the book's thin ring as the cell has it, the petals running into the ring; in
+ * another ring each petal stops where the cell's thin ring begins, and the halves are scaled so that circle stands the package's white
+ * inside the ring. With `w`, every petal and the half disc at each foot are drawn in outline, a line `w` wide, cut at the thin ring.
  */
 export const mitsuWariGikuBuild = (c: Builder, ring: RingKind = "ring-thin", w = 0): void => {
   c.precision(3);
@@ -347,6 +347,7 @@ export const mitsuWariGikuBuild = (c: Builder, ring: RingKind = "ring-thin", w =
     return [arcTo({ c: CENTRE, r }, [x, inset], [-x, inset], true), seg([-x, inset], [x, inset])];
   };
   const reaches = [54, 71, 80, 84, 80, 71, 54];
+  const thin = 96 - RING_WEIGHT["ring-thin"];
   const solid: Region[] = [];
   const hollow: Region[] = [];
   reaches.forEach((reach, i) => {
@@ -357,7 +358,13 @@ export const mitsuWariGikuBuild = (c: Builder, ring: RingKind = "ring-thin", w =
     // Keep the tangent of each cap behind the line dividing its flower from the next.
     const outward = (Math.abs(direction[0]) - Math.sqrt(3) * direction[1]) / 2;
     const room = Math.sqrt(3) * foot[1] / 2 - 1;
-    const limit = Math.min(reach, (room + 0.9) * (1 + sin) / (outward + sin) - 0.9);
+    let limit = Math.min(reach, (room + 0.9) * (1 + sin) / (outward + sin) - 0.9);
+    // In another ring the petals stop where the cell's thin ring begins: each tip circle is kept inside that circle, so no petal is cut.
+    const tipOut = (length: number): number => {
+      const centre = (length + 0.9) / (1 + sin);
+      return Math.hypot(foot[0] + direction[0] * centre, foot[1] + direction[1] * centre) + centre * sin - 0.9;
+    };
+    if (ring !== "ring-thin") while (tipOut(limit) > thin) limit -= 0.5;
     solid.push(positioned(chrysanthemumPetal(15, limit, halfAngle).region, angle));
     if (w > 0) hollow.push(positioned(insetPetal(15, limit, halfAngle, w), angle));
   });
@@ -367,7 +374,6 @@ export const mitsuWariGikuBuild = (c: Builder, ring: RingKind = "ring-thin", w =
   c.guideCircle([100, 100], 96);
   c.guideSpokes(3, 0, 96);
   const inner = c.ring(ring);
-  const thin = 96 - RING_WEIGHT["ring-thin"];
   const outside: Region = [arcA(CENTRE, 200, 0, 2 * Math.PI), arcA(CENTRE, thin, 0, 2 * Math.PI)];
   const half = ring === "ring-thin" && w === 0 ? atFoot(solid) : carve(atFoot(solid), [...atFoot(hollow), outside]);
   const k = ring === "ring-thin" ? 1 : (inner - RING_GAP) / thin;
