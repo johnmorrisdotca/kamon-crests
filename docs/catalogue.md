@@ -1,6 +1,6 @@
 # The catalogue
 
-941 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+945 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -134,6 +134,8 @@
 | 200 | `ura-giku` | 裏菊 | Chrysanthemum seen from behind | kiku | form | none | chrysanthemum ×16 | 3071 |
 | 204 | `ura-kiku-bishi` | 裏菊菱 | Lozenge chrysanthemum from behind | kiku | form | none | chrysanthemum ×16 | 2807 |
 | 203 | `yae-uragiku` | 八重裏菊 | Double chrysanthemum from behind | kiku | form | none | chrysanthemum ×16 | 3336 |
+| 943 | `kage-mitsu-wari-giku` *variant* | 陰三つ割り菊 | Three split chrysanthemums in outline | kiku | tone | ring-thin | chrysanthemum ×3 | 6019 |
+| 944 | `kage-kiku-bishi` *variant* | 陰菊菱 | Chrysanthemum lozenge in outline | kiku | tone | none | chrysanthemum ×16 | 4905 |
 | 667 | `kaburo-yae-giku` | 禿八重菊 | Layered chrysanthemum with drooping petals | kiku | count | none | chrysanthemum ×1 | 4403 |
 | 747 | `kiku-no-eda` | 菊の枝 | Chrysanthemum branch | kiku | count | none | chrysanthemum ×1 | 10078 |
 | 782 | `kyo-giku` | 京菊 | Kyoto chrysanthemum | kiku | count | none | chrysanthemum ×1 | 10297 |
@@ -144,6 +146,8 @@
 | 752 | `mitsuba-giku` | 三つ葉菊 | Three-leaf chrysanthemum | kiku | count | none | chrysanthemum ×3 | 17424 |
 | 694 | `ouchi-kiku-guruma` | 大内菊車 | Ōuchi chrysanthemum wheel | kiku | count | none | chrysanthemum ×3 | 7411 |
 | 941 | `maru-ni-juroku-yae-giku` *variant* | 丸に十六八重表菊 | Sixteen-petal chrysanthemum in a circle | kiku | frame | ring-medium | chrysanthemum ×16 | 3789 |
+| 945 | `maru-ni-mitsu-wari-giku` *variant* | 丸に三つ割り菊 | Three split chrysanthemums in a circle | kiku | frame | ring-medium | chrysanthemum ×3 | 3430 |
+| 946 | `itowa-ni-kiku-bishi` *variant* | 糸輪に菊菱 | Chrysanthemum lozenge in a thread ring | kiku | frame | ring-thread | chrysanthemum ×16 | 2755 |
 | 942 | `maru-ni-kiku-bishi` *variant* | 丸に菊菱 | Chrysanthemum lozenge in a circle | kiku | frame | ring-medium | chrysanthemum ×16 | 2744 |
 | 665 | `maru-ni-futatsu-wari-kiku` | 丸に二つ割り菊 | Two half chrysanthemums in a circle | kiku | arrangement | ring-medium | chrysanthemum ×2 | 2741 |
 | 743 | `kiku-zuru` | 菊鶴 | Chrysanthemum crane | kiku | combination | none | chrysanthemum ×1, crane ×1 | 4636 |

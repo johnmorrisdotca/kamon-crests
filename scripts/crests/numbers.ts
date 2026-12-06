@@ -943,4 +943,8 @@ export const NUMBERS: Record<string, number> = {
   "kiku-tessen": 940,
   "maru-ni-juroku-yae-giku": 941,
   "maru-ni-kiku-bishi": 942,
+  "kage-mitsu-wari-giku": 943,
+  "kage-kiku-bishi": 944,
+  "maru-ni-mitsu-wari-giku": 945,
+  "itowa-ni-kiku-bishi": 946,
 };

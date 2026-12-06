@@ -12,6 +12,16 @@ All notable changes to this project are written here. The format follows
 
 - **丸に十六八重表菊 (`maru-ni-juroku-yae-giku`), a variant.** The sixteen-petal double chrysanthemum in the package's medium ring, as 丸に菊 is. The 1892 crest book has no cell for it; the flower is 十六八重表菊's, measured from frame 40, unchanged but for its size.
 
+- **糸輪に菊菱 (`itowa-ni-kiku-bishi`), a variant.** The chrysanthemum lozenge in the package's thread ring. The 1892 crest book has no cell for it; the lozenge is 菊菱's, measured from frame 39, unchanged but for its size.
+
+- **陰菊菱 (`kage-kiku-bishi`), a variant.** The chrysanthemum lozenge in outline: 菊菱's sixteen petals and round centre at the same size, each drawn as a thread-weight line set in on the same compass centres. The 1892 crest book has no cell for it.
+
+- **丸に三つ割り菊 (`maru-ni-mitsu-wari-giku`), a variant.** The three half chrysanthemums of 三つ割り菊 (frame 39) in the package's medium ring, cut where the book cell's thin ring meets them and scaled to stand the package's white inside the ring. The book has them only in their thin ring.
+
+- **陰三つ割り菊 (`kage-mitsu-wari-giku`), a variant.** 三つ割り菊 in its thin ring with every petal and half disc in outline, a thread-weight line set in on the same compass centres. The 1892 crest book has no cell for it.
+
+- **三つ菊菱 (`mitsu-kiku-bishi`) is found as 三つ盛り菊菱 too.** Its book cell (frame 39, 三ッきくびし) is the three lozenges stacked one over two, the crest now often called 三つ盛り菊菱 (mitsumori kiku bishi); the name is an alias, so a search finds it.
+
 - **Where a crest comes from: `origin`, "book" or "variant".** Every record now says `origin: "book"` when the crest has its own cell in the 1892 crest book, or `origin: "variant"` when it has none (紋帳にない紋). A variant is still drawn only from the book: from parts already drawn from its cells (a book-drawn motif in the package's standard ring) or from a plain geometric construction, and its provenance says plainly that it has no cell and names the cells its parts come from (construction rule 17). `findCrests({ origin: "book" })` leaves the variants out, `facets().origins` counts them, `ORIGINS` in `/parts` names the two in English and Japanese, the catalogue marks a variant, and the demo has a row of choices (All, From the book, Variants) and a small mark on a variant's tile and card. Thirty-eight published crests are marked as variants: 丸に井桁, 籠目, 亀甲に片喰, 丸に山桜, 丸に三つ銀杏, 扇, 帆掛け船, 三日月, 藤の丸, 蜻蛉, 向かい嘴合い雁金, 丸に桔梗, 丸に一つ菱, 右二つ巴, 九枚笹, 五本骨扇, 丸に五本骨扇, 丸に抱き茗荷, 丸に三つ盛り亀甲に花菱, 鳥居, 丸に三つ葉葵, 丸に立ち葵, 一文字, 矢筈, 丸に矢筈, 七曜, 丸に七曜, 二つ引両, 三つ引両, 丸に三つ引両, 丸に竪二つ引両, 三階菱, 丸に籠目, 丸に井筒, 千鳥, 丸に九曜, 角九曜 and 右一つ巴.
 
 ### Changed

@@ -1557,6 +1557,26 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 26 guides, 17 shapes, 46 steps.
 
+## Three split chrysanthemums in outline · 陰三つ割り菊 (`kage-mitsu-wari-giku`)
+
+Three half flowers in fine outline turn inwards from a thin ring, each with seven rounded petals and a half-disc at the foot. Each line follows its petal's tip circle and sides, set in by the line's width.
+
+細い輪の内側から、輪郭だけで描いた菊の半分を三つ、内側へ向けます。それぞれ先の丸い花びら七枚と根元の半円で作ります。線は、花びらの先の円と両側の線に沿い、線の太さの分だけ内側に引きます。
+
+Variant: No cell of its own in the 1892 crest book: frame 39 has 三つ割り菊 only with solid flowers (right page, fourth row, second column, 三ッわりきく). It is the package's 三つ割り菊 mitsu-wari-giku, measured from that cell, in the cell's thin ring, with each petal and each half disc drawn as an outline in the package's thread weight (a plain geometric construction: the same compass centres, each line set in by its width), cut where the ring meets them. (1892年の紋帳に、この紋そのものの図はありません。39コマの三つ割り菊は、花を黒くぬった図（右頁、四段目、右から二列目「三ッわりきく」）だけです。その図から測った、このパッケージの「三つ割り菊」を、図と同じ細い輪の中に入れ、花びらと根元の半円を、このパッケージの糸輪と同じ太さの線で輪郭だけにして描き、輪に当たるところで切っています（同じコンパスの中心を使い、線の太さの分だけ内側に描く、簡単な幾何の作図です）。)
+
+54 guides, 4 shapes, 76 steps.
+
+## Chrysanthemum lozenge in outline · 陰菊菱 (`kage-kiku-bishi`)
+
+The chrysanthemum lozenge drawn in fine outline: sixteen rounded petals, the level ones longest, round an outlined centre. Each petal's line follows the petal's own tip circle and sides, set in by the line's width.
+
+菊菱を細い線の輪郭だけで描きます。先の丸い花びら十六枚を、左右をいちばん長くして、輪郭だけの丸い中心のまわりに並べます。花びらの線は、その花びらの先の円と両側の線に沿い、線の太さの分だけ内側に引きます。
+
+Variant: No cell of its own in the 1892 crest book: frames 39 and 40 have no chrysanthemum lozenge in outline. It is the package's 菊菱 kiku-bishi, measured from frame 39, left page, first row, fourth column (菊びし), at the same size and with the same petal lengths, each petal and the round centre drawn as an outline in the package's thread weight (a plain geometric construction: the same compass centres, each line set in by its width). (1892年の紋帳に、この紋そのものの図はありません。39コマと40コマに、輪郭だけで描いた菊菱の図はありません。紋帳の「菊びし」（39コマ、左頁、一段目、右から四列目）から測った、このパッケージの「菊菱」を、同じ大きさ、同じ花びらの長さのまま、花びらと丸い中心を、このパッケージの糸輪と同じ太さの線で輪郭だけにして描いています（同じコンパスの中心を使い、線の太さの分だけ内側に描く、簡単な幾何の作図です）。)
+
+37 guides, 17 shapes, 60 steps.
+
 ## Layered chrysanthemum with drooping petals · 禿八重菊 (`kaburo-yae-giku`)
 
 Set the hub above the middle and draw pointed petals with two arcs meeting at each tip. Lengthen the lower petals and leave thin paper divisions where the second row shows between them.
@@ -1672,6 +1692,26 @@ The sixteen-petal double chrysanthemum, its sixteen front petals and the tips of
 Variant: No cell of its own in the 1892 crest book: frames 39 and 40 have no double chrysanthemum in a ring; the ringed 丸にきく (frame 40, right page, third row, second column) is the single row of petals, the package's 丸に菊 maru-ni-kiku. Its chrysanthemum is the package's 十六八重表菊 juroku-yae-giku, measured from frame 40, right page, second row, second column (十六八重きく), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6), as 丸に菊 is. (1892年の紋帳に、この紋そのものの図はありません。39コマと40コマに、八重の菊を輪に入れた図はありません。輪に入った「丸にきく」（40コマ、右頁、三段目、右から二列目）は花びらが一重で、このパッケージの「丸に菊」にあたります。菊は、紋帳の「十六八重きく」（40コマ、右頁、二段目、右から二列目）から測った、このパッケージの「十六八重表菊」です。大きさだけを変え、「丸に菊」と同じように、このパッケージの中輪（ルール6）の中に、輪の内側の白を残して入れています。)
 
 19 guides, 34 shapes, 38 steps.
+
+## Three split chrysanthemums in a circle · 丸に三つ割り菊 (`maru-ni-mitsu-wari-giku`)
+
+Three half flowers turn inwards from a ring about a tenth of the diameter thick, each with seven rounded petals and a half-disc at the foot. They stop at a narrow even white inside the ring.
+
+直径の約10分の1の太さの輪の内側から、菊の半分を三つ、内側へ向けます。それぞれ先の丸い花びら七枚と根元の半円で作り、輪の内側に細い白をそろえて残して止めます。
+
+Variant: No cell of its own in the 1892 crest book: frame 39 has 三つ割り菊 only in its own thin ring (right page, fourth row, second column, 三ッわりきく), and no medium-ringed one. Its three half chrysanthemums are the package's 三つ割り菊 mitsu-wari-giku, measured from that cell, cut where the cell's thin ring meets them and scaled so that cut stands the package's white inside the package's medium ring (rule 6). (1892年の紋帳に、この紋そのものの図はありません。39コマの三つ割り菊は、細い輪に入った図（右頁、四段目、右から二列目「三ッわりきく」）だけで、中輪の図はありません。三つの半分の菊は、その図から測った、このパッケージの「三つ割り菊」です。図の細い輪に当たるところで切り、このパッケージの中輪（ルール6）の内側に、輪の内側の白を残して収まる大きさにしています。)
+
+30 guides, 4 shapes, 46 steps.
+
+## Chrysanthemum lozenge in a thread ring · 糸輪に菊菱 (`itowa-ni-kiku-bishi`)
+
+The chrysanthemum lozenge inside a ring as fine as a thread: its level petals reach the narrow white inside the ring, and its upper and lower petals stop sooner, as in the lozenge alone.
+
+糸のように細い輪の中に菊菱を収めます。左右の花びらは輪の内側の細い白まで届き、上下の花びらは菊菱だけのときと同じように短く止めます。
+
+Variant: No cell of its own in the 1892 crest book: frames 39 and 40 have no chrysanthemum lozenge in a ring. Its chrysanthemum lozenge is the package's 菊菱 kiku-bishi, measured from frame 39, left page, first row, fourth column (菊びし), unchanged but for its size, set in the package's thread ring with the package's white inside it (rule 6). (1892年の紋帳に、この紋そのものの図はありません。39コマと40コマに、菊菱を輪に入れた図はありません。菊菱は、紋帳の「菊びし」（39コマ、左頁、一段目、右から四列目）から測った、このパッケージの「菊菱」です。大きさだけを変え、このパッケージの糸輪（ルール6）の中に、輪の内側の白を残して入れています。)
+
+45 guides, 18 shapes, 62 steps.
 
 ## Chrysanthemum lozenge in a circle · 丸に菊菱 (`maru-ni-kiku-bishi`)
 
