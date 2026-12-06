@@ -3524,7 +3524,10 @@
       "status": "missing"
     },
     "27-R-4-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "genji-guruma"
+      ]
     },
     "27-R-4-3": {
       "status": "missing"
@@ -6524,8 +6527,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 870,
-      "missing": 343,
+      "drawn": 871,
+      "missing": 342,
       "held": 83
     },
     "frames": {
@@ -6663,8 +6666,8 @@
       },
       "27": {
         "cells": 32,
-        "drawn": 20,
-        "missing": 12,
+        "drawn": 21,
+        "missing": 11,
         "held": 0
       },
       "28": {
@@ -7037,8 +7040,8 @@
       },
       "27R": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 8,
+        "drawn": 9,
+        "missing": 7,
         "held": 0
       },
       "27L": {

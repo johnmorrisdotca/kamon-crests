@@ -186,6 +186,7 @@ at a time, and through the same scan's public-domain copy on Wikimedia Commons (
 | `shi-mon-sen` | 45 | right page, fourth row, second column from the right: 四文銭 |
 | `mitsu-wari-genji-guruma` | 27 | right page, first row, third column from the right: 三ッワリ源氏車 |
 | `mutsu-wari-genji-guruma` | 27 | right page, second row, second column from the right: 六ッワリ源氏車 |
+| `genji-guruma` | 27 | right page, fourth row, second column from the right: 源氏車 |
 | `kazaguruma` | 27 | right page, second row, third column from the right: かざぐるま |
 | `chukage-fundo` | 33 | right page, first row, first column from the right: 中かげふん銅 |
 | `maru-ni-hana-fundo` | 33 | right page, second row, first column from the right: 丸に花ふんどう |

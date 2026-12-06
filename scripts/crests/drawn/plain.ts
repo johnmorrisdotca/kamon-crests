@@ -1,6 +1,7 @@
 // Crests of plain compass-and-ruler shapes, each set out in its own frame: the centre at (0, 0), x to the right, y up, and the
 // layout circle at 100. Each crest's own note says whether its proportions are measured from its cell in the crest book of 1892
 // (伊呂波分新撰紋帳) or from a picture; a build's defaults are the older ones, and a crest measured from its cell passes its own.
+import { WEIGHT } from "../../construct/builder.ts";
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
 import { DEG, arcA, carve, carveWhere, circleCircle, circleThrough, disc, inside, lineCircle, mirrored, nearest, onPage, reversed, rotated, seg, shortArc, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
@@ -138,28 +139,27 @@ export const shippoBuild = (c: Builder, part: string, reach: number): void => {
 };
 
 /**
- * The Genji cart wheel, 源氏車: a rim in eight parts, a ring of eight felloes inside it, eight spokes that widen outwards, and a hub.
+ * The Genji cart wheel, 源氏車, measured from its cell in the 1892 book (frame 27, right page, fourth row, second column from the
+ * right): the rim between 100 and 82, the felloes between 82 and 62, the hub 16, each the middle of its printed line, which is a
+ * hair of white between the pieces. Eight rim joins a hair wide, on the half-eighths; eight felloe joins, each a 5-degree wedge
+ * of white, on the eighths; eight spokes, each a sixteenth of the turn wide and widening outwards from the hub to the felloes,
+ * standing under the rim joins and in the middle of each felloe.
  */
 export const wheelBuild = (c: Builder, part: string, reach: number): void => {
   const placing: Placing = { k: reach / 100 };
+  const hair = WEIGHT.hair / placing.k;
+  const [rimIn, felloeIn, hub] = [82, 62, 16];
   c.guideCircle(C0, reach);
-  c.guideCircle(C0, 82 * placing.k);
-  c.guideCircle(C0, 62 * placing.k);
-  c.guideCircle(C0, 13 * placing.k);
-  c.guideSpokes(16, 0, reach);
-  // The rim, parted on the spokes' lines; the ring of felloes inside it, parted between them; eight spokes that widen outwards; the hub.
-  const cutsAt = (offset: number, from: number, to: number): Region[] => Array.from({ length: 8 }, (_, i) => thickSeg(polar(from, offset + 45 * i), polar(to, offset + 45 * i), 3.5));
-  c.fill(part, toPath(carve([disc([0, 0], 100)], [disc([0, 0], 82), ...cutsAt(0, 78, 104)]), placing));
-  c.fill(part, toPath(carve([disc([0, 0], 77)], [disc([0, 0], 62), ...cutsAt(22.5, 58, 80)]), placing));
+  const rimJoins = Array.from({ length: 8 }, (_, i) => thickSeg(polar(rimIn - hair, 22.5 + 45 * i), polar(104, 22.5 + 45 * i), hair));
+  c.fill(part, toPath(carve([disc([0, 0], 100)], [disc([0, 0], rimIn + hair / 2), ...rimJoins]), placing));
+  c.fill(part, toPath(Array.from({ length: 8 }, (_, i) => thickArc([0, 0], (rimIn + felloeIn) / 2, rimIn - felloeIn - hair, (45 * i + 2.5) * DEG, (45 * i + 42.5) * DEG)), placing));
   c.group(() => {
     for (let i = 0; i < 8; i += 1) {
-      const out = polar(1, 45 * i);
-      const side: V = [-out[1], out[0]];
-      const at = (d: number, w: number): V => [out[0] * d + side[0] * w, out[1] * d + side[1] * w];
-      c.fill(part, toPath([polygon([at(18, 2.2), at(56, 10), at(56, -10), at(18, -2.2)])], placing));
+      const at = 22.5 + 45 * i;
+      c.fill(part, toPath([thickArc([0, 0], (felloeIn + hub) / 2, felloeIn - hub - hair, (at - 11.25) * DEG, (at + 11.25) * DEG)], placing));
     }
   });
-  c.fill(part, toPath([disc([0, 0], 13)], placing));
+  c.fill(part, toPath([disc([0, 0], hub - hair / 2)], placing));
 };
 
 /** The four eyes, 四つ目結: four squares stood on their corners in a square, a narrow white cross between them, a small square eye in each. */

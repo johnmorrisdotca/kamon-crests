@@ -40,6 +40,8 @@ All notable changes to this project are written here. The format follows
 
 - **十六八重表菊 (`juroku-yae-giku`) and 丸に菊 (`maru-ni-kiku`).** Measured from frame 40 of the 1892 crest book (right page, second row, second column from the right: 十六八重きく; third row, second column from the right: 丸にきく). In 十六八重表菊 the front petals now reach the outer circle, as far as the petals behind, so the back petals show only as small tips in the notches; before, the front petals stopped at nine tenths and the back tips stood out round the rim. In both, the centre disc is a little larger (0.13 of the reach) and the white lines are the package's hair weight.
 
+- **源氏車 (`genji-guruma`) is redrawn from its own cell** in the 1892 crest book (frame 27, 源氏車): the same rim, felloes and hub circles, now with no gap between the rim and the felloes, a hub of 16, the joins turned to where the book has them, and eight spokes that run as wedges from the hub to the felloes, each a sixteenth of the turn.
+
 ## [1.2.0] - 2026-12-06
 
 ### Added
