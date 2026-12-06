@@ -6,13 +6,15 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+- **三つ唐環 (`mitsu-kara-kan`), three Kara bands.** Three equal bands turned by thirds, each a cup whose bowl points to the middle, between two lobes that curl in to a round tip, cut from circles measured from its own cell in frame 27 of the 1892 crest book (三ッ唐くワん, left page, first row, second column from the right).
+
+## [1.7.0] - 2026-12-07
+
 ### Added
 
 - **三つ鬼桐 (`mitsu-oni-kiri`), three serrated paulownias,** drawn from its own cell in frame 38 of the 1892 crest book (left page, third row, third column from the right, 三ツ鬼桐): three paulownias with toothed leaves turned round the centre, their spikes pointing inward, black leaves and spikes with white veins on the paper.
 
 - **五つ星 (`itsutsu-boshi`), five stars.** Five equal discs round a slightly smaller middle one, each touching it, measured from its own cell in frame 10 of the 1892 crest book (五ッほし, right page, third row, second column from the right).
-
-- **三つ唐環 (`mitsu-kara-kan`), three Kara bands.** Three equal bands turned by thirds, each a cup whose bowl points to the middle, between two lobes that curl in to a round tip, cut from circles measured from its own cell in frame 27 of the 1892 crest book (三ッ唐くワん, left page, first row, second column from the right).
 
 - **丸に蔓柏 (`maru-ni-tsuru-gashiwa`), a variant.** 蔓柏 (frame 17, 蔓かしは) in the package's medium ring, its curls at the ring's white. The 1892 crest book rings three oak leaves, not the trailing oak.
 
@@ -21,6 +23,14 @@ All notable changes to this project are written here. The format follows
 - **丸に四方花菱 (`maru-ni-shiho-hanabishi`), a variant.** 四方花菱 (frame 8, 四方花びし) in the package's medium ring. The book rings the plain flower lozenge only, in a thread ring.
 
 - **丸に平四つ目 (`maru-ni-hira-yotsume`), a variant.** 平四つ目 (frame 19, 平四ッ目) in the package's medium ring, the squares' corners at the ring's white. The book rings the four eyes stood on their corners, not flat.
+
+- **丸に六文銭 (`maru-ni-roku-mon-sen`), a variant.** 六文銭 (frame 45, 六文銭) in the package's medium ring, the corner coins just inside the ring's white. The 1892 crest book rings none of its coins.
+
+- **丸に分銅 (`maru-ni-fundo`), a variant.** 分銅 (frame 32, ふんどう) in the package's medium ring. The book rings only the flowered weight.
+
+- **丸に日の丸扇 (`maru-ni-hinomaru-ogi`), a variant.** 日の丸扇 (frame 35, 五本骨日の丸扇) in the package's medium ring, set as 丸に五本骨扇 sets the plain fan.
+
+- **丸に八重桔梗 (`maru-ni-yae-kikyo`), a variant.** 八重桔梗 (frame 40, 八重ききやう) in the package's medium ring, the front petals' tips at the ring's white. The book rings only one balloon flower seen from the side.
 
 - **陰五三桐 (`kage-gosan-no-kiri`), a variant.** 五三桐 drawn all in outline: every leaf, each bud (outlined as one shape, the discs it is made of joined) and the joint a thread-weight line inside its own edge, the midribs and veins lines of the same width. The book has no paulownia in outline (its nearest is 中かげ桐, frame 38).
 
@@ -1683,7 +1693,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.6.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.7.0...HEAD
+[1.7.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.6.0...v1.7.0
 [1.6.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.5.0...v1.6.0
 [1.5.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.4.0...v1.5.0
 [1.4.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.3.0...v1.4.0

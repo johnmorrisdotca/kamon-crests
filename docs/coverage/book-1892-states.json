@@ -4474,7 +4474,8 @@
     "32-L-4-4": {
       "status": "drawn",
       "crestIds": [
-        "fundo"
+        "fundo",
+        "maru-ni-fundo"
       ]
     },
     "33-R-1-1": {
@@ -4845,7 +4846,8 @@
       "crestIds": [
         "hinomaru-ogi",
         "gohonbone-ogi",
-        "maru-ni-gohonbone-ogi"
+        "maru-ni-gohonbone-ogi",
+        "maru-ni-hinomaru-ogi"
       ]
     },
     "35-R-4-1": {
@@ -5658,7 +5660,8 @@
     "40-R-2-4": {
       "status": "drawn",
       "crestIds": [
-        "yae-kikyo"
+        "yae-kikyo",
+        "maru-ni-yae-kikyo"
       ]
     },
     "40-R-3-1": {
@@ -6462,7 +6465,11 @@
       ]
     },
     "45-R-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "roku-mon-sen",
+        "maru-ni-roku-mon-sen"
+      ]
     },
     "45-R-3-3": {
       "status": "drawn",
@@ -6589,8 +6596,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 884,
-      "missing": 330,
+      "drawn": 885,
+      "missing": 329,
       "held": 82
     },
     "frames": {
@@ -6836,8 +6843,8 @@
       },
       "45": {
         "cells": 32,
-        "drawn": 26,
-        "missing": 5,
+        "drawn": 27,
+        "missing": 4,
         "held": 1
       }
     },
@@ -7318,8 +7325,8 @@
       },
       "45R": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 2,
+        "drawn": 14,
+        "missing": 1,
         "held": 1
       },
       "45L": {
