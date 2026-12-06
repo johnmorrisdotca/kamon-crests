@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **菊鉄線 (`kiku-tessen`).** The chrysanthemum clematis: six round petals, each ending in a small point, round a chrysanthemum of twelve petals. Measured from frame 34 of the 1892 crest book.
+
 ## [1.2.0] - 2026-12-06
 
 ### Added

@@ -1,5 +1,6 @@
 import { mitsuTachiTessenBuild, yaeTessenBuild } from "./drawn/tessen.ts";
 import { tessenBuild } from "./drawn/tessen-plain.ts";
+import { kikuTessenBuild } from "./drawn/kiku-tessen.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
@@ -55,4 +56,26 @@ export const tessen = defineCrest({
     ja: "中心のまわりに、先のとがった花びらが六つ並びます。花びら一つは、軸の左右に中心を置いた同じ大きさの二つの円が重なる部分です。これを中心のまわりに六つ並べると、花びらの間にとがった谷ができます。それぞれの花びらに、しべを白く抜きます。小さな円を描き、中心に近い点からその円に接する直線を二本引くと、丸い方が外を向いたしずくの形になります。それぞれの花びらの先の近くから中へ向けて、白い筋を二本ずつ定規で引きます。",
   },
   build: tessenBuild,
+});
+
+export const kikuTessen = defineCrest({
+  id: "kiku-tessen",
+  name: { en: "Chrysanthemum clematis", ja: "菊鉄線" },
+  reading: "きくてっせん",
+  romaji: "kiku tessen",
+  frame: "none",
+  motifs: [
+    { motif: "clematis", count: 1, arrangement: "single" },
+    { motif: "chrysanthemum", count: 1, arrangement: "single" },
+  ],
+  families: [],
+  aliases: ["きくてつせん"],
+  construction: {
+    en: "Six round petals, each ending in a small point, stand round a chrysanthemum. A petal is a circle of 37 about a point 56 out from the centre, so that it reaches 93; its point rises to the layout circle at 96 between two small circles of 5, each touching the petal's circle from outside and passing through the tip. The chrysanthemum has twelve petals on exact twelfths: each lies between two lines ruled half a white line inside its twelfth and ends in a cap of 7.5 that touches both lines, its centre 33.8 out. White lines 2.5 wide part the chrysanthemum's petals, go round the flower outside the caps, and part the petals from a disc of 6 at the middle. One clematis petal and the two chrysanthemum petals in its sixth are drawn, then stepped round six times, clockwise.",
+    ja: "先が小さくとがった丸い花びら六枚が、菊のまわりに並びます。花びらは、中心から56の点を中心とする半径37の円で、93まで届きます。花びらの先は、外の円の上、中心から96のところまでとがります。先の両側の線は、半径5の小さな円の弧です。どちらも花びらの円に外から接し、先の点を通ります。菊の花びらは十二枚で、円を十二等分した位置にぴったり並びます。どの花びらも、十二等分した扇形の中にあります。扇形の両側の境から、白い線の幅の半分だけ内側に、定規で線を一本ずつ引き、その二本の線の間に花びらを置きます。花びらの先は、その二本の線に接する半径7.5の丸です。丸の中心は、花の中心から33.8のところです。幅2.5の白い線で、菊の花びらどうしを分けます。同じ白い線で、丸い先の外側をぐるりと囲み、真ん中の半径6の円と花びらも分けます。鉄線の花びら一枚と、その花びらと同じ六分の一の中にある菊の花びら二枚を作図し、時計回りに六回まわして並べます。",
+  },
+  measured:
+    "From the cell, in its pixels (1.630 to a unit, the outer edge of the tips' printed line on the layout circle; the centre fitted to the five tips not pressed against the frame). What was read as the intent: six equal petals on exact sixths round a centred chrysanthemum of twelve equal petals. The tips: five lie 153.6 to 155.2 pixels from the centre (the line's middle), at 359, 63.5, 126.5, 236.5 and 298 degrees, up to 6.5 degrees off their sixths; ours stand on exact sixths, a tip at the top. The bottom petal is pressed flat against the cell's frame line, its tip about 13 units short of the others and its outline 5 to 13 units inside theirs; it is drawn as the other five, which is the largest change. The petal's round: the nine halves of the other five petals, folded onto one from tip to waist, differ from their mean by up to 6 units; a circle fitted to the mean of their line middles has its centre within 0.8 of the petal's axis and a radius of 38.1; ours, to the outer edge of the line, is a circle of 37 about a point 56 out, within 1.5 of that mean, and its waists stand 72.7 out (the print's 70 to 74 to the line's middle, about 72 to its outer edge); the print's petals run a little flatter into each waist than one circle does. The point: the print's rises about 3.7 above the round, its sides curving in; ours rises 3, from 93 to 96, between circles of 5. The chrysanthemum: twelve petals, the print's dividing lines 21 to 38.5 degrees apart; ours on exact twelfths, petals at each sixth and between. Its scallops' tips lie on a circle of 42.7 to the line's middle and its notches about 35.3; ours, caps of 7.5 reaching 41.3, the white line round them to 43.8, the notches 37.6. Its disc's line is 7.1 out; ours, a disc of 6 and a white line to 8.5. The print's flower stands about 1.3 left of and 2.1 below the petals' centre; ours is centred. A small mark on the bottom petal, beside the frame line, is taken for a flaw of the block and is not drawn. The print's lines are about 2.5 wide; ours are white lines 2.5 wide down their middles. No Commons picture was used.",
+  source: { ...SHINSEN_MONCHO, frame: 34, place: { en: "left page, fourth row, third column from the right: きくてつせん", ja: "左頁、四段目、右から三列目「きくてつせん」" }, read: "2026-12-06", measured: true },
+  build: kikuTessenBuild,
 });
