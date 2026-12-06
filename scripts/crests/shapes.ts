@@ -501,6 +501,27 @@ export const shihoHanabishi = defineCrest({
   },
 });
 
+export const maruNiShihoHanabishi = defineCrest({
+  id: "maru-ni-shiho-hanabishi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 8, where the book prints its flower lozenges, rings the plain flower lozenge in a thread ring (糸に花びし, left page, second row, first column) but not the four-sided one. The motif is the package's 四方花菱 shiho-hanabishi, measured from its cell, frame 8, left page, first row, third column from the right (四方花びし), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). Its outermost petals, the farthest part from the centre, meet the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の花菱が並ぶ8コマには、糸輪に入った花菱（「糸に花びし」、左頁、二段目、右から一列目）はありますが、輪に入った四方花菱はありません。図柄は、紋帳の8コマ、左頁、一段目、右から三列目の「四方花びし」から測った、このパッケージの「四方花菱」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。いちばん外の花びら（中心からいちばん遠いところ）が、輪の内側の白に接しています。",
+  },
+  name: { en: "Four-way flower lozenge in a circle", ja: "丸に四方花菱" },
+  reading: "まるにしほうはなびし",
+  romaji: "maru ni shihō hanabishi",
+  frame: "ring-medium",
+  motifs: shihoHanabishi.motifs,
+  families: [],
+  aliases: ["four-way flower lozenge ring", "four-sided flower lozenge ring", "丸に四方花びし"],
+  construction: { en: "The four-way flower lozenge scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "四方花菱を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: shihoHanabishi.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    shihoHanabishiBuild(c, "flower-lozenge", inner - RING_GAP);
+  },
+});
+
 export const maruNiHanabishi = defineCrest({
   id: "maru-ni-hanabishi",
   variantSource: {
