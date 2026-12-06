@@ -8,7 +8,19 @@ All notable changes to this project are written here. The format follows
 
 - **三つクルス (`mitsu-kurusu`), three-armed floral cross in a ring.** クルス's build with three arms, three broad petals with notched, pointed ends and three crowned caps, its ring and petals measured from its own cell in frame 28 of the 1892 crest book (三ッくるす, left page, second row, first column from the right).
 
+## [1.8.0] - 2026-12-07
+
+### Added
+
 - **クルス (`kurusu`), floral cross in a ring.** Four arms flaring from a round hub between mirrored arcs, four broad petals with stepped, notched ends parted from the arms by white lines of even width, a thin ring and a crowned cap outside it on each arm, measured from its own cell in frame 28 of the 1892 crest book (くるす, left page, third row, first column from the right).
+
+- **丸に五つ丁子 (`maru-ni-itsutsu-choji`), a variant.** 五つ丁子 (frame 12, 五ッちやうじ) in the package's medium ring, its lobes at the ring's white. The 1892 crest book rings one, crossed and three heaped cloves, and six in a medium ring, but not five.
+
+- **丸に三つ独楽 (`maru-ni-mitsu-goma`), a variant.** 三つ独楽 (frame 33, 三ッこま) in the package's medium ring. The 1892 crest book rings none of its spinning tops (its 太ワニ一ッこま is a shogi piece).
+
+- **丸に三つ目 (`maru-ni-mitsume`), a variant.** 三つ目 (frame 20, 三ッ目) in the package's medium ring, the squares' outer corners at the ring's white. The book rings four and six eyes, not three.
+
+- **丸に一つ茶の実 (`maru-ni-hitotsu-cha-no-mi`), a variant.** 一つ茶の実 (frame 12, 一ッ茶のみ) in the package's medium ring. The book rings this fruit only in a thread ring (糸ワニ一ッ茶のみ).
 
 ## [1.7.0] - 2026-12-07
 
@@ -1695,7 +1707,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.7.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.8.0...HEAD
+[1.8.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.7.0...v1.8.0
 [1.7.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.6.0...v1.7.0
 [1.6.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.5.0...v1.6.0
 [1.5.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.4.0...v1.5.0

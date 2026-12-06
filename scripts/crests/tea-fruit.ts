@@ -1,4 +1,5 @@
 import { SHINSEN_MONCHO } from "./books.ts";
+import { RING_GAP } from "../construct/builder.ts";
 import * as drawn from "./drawn/tea-fruit.ts";
 import { defineCrest } from "./util.ts";
 
@@ -87,6 +88,31 @@ export const itowaNiHitotsuChaNoMi = defineCrest({
   measured: "The printed plant repeats the single stem and paired pointed leaves within a fine ring. The drawing uses the same upright fruit as the unframed crest and leaves a narrow clearance at the foot and leaf tips.",
   source: { ...SHINSEN_MONCHO, frame: 12, place: { en: "left page, first row, third column from the right: 糸ワニ一ッ茶のみ", ja: "左頁、一段目、右から三列目「糸ワニ一ッ茶のみ」" }, read: "2026-11-26", measured: true },
   build: drawn.itowaHitotsuTeaFruitBuild,
+});
+
+/** How far 一つ茶の実 reaches from its centre (its leaf tips), measured off the drawing. */
+const HITOTSU_CHA_NO_MI_REACH = 95;
+
+export const maruNiHitotsuChaNoMi = defineCrest({
+  id: "maru-ni-hitotsu-cha-no-mi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 12, where the book prints its tea fruits, has the one tea fruit in a thread ring (糸ワニ一ッ茶のみ, left page, first row, third column from the right) but not in a medium ring. The motif is the package's 一つ茶の実 hitotsu-cha-no-mi, measured from its cell, frame 12, left page, fourth row, second column from the right (一ッ茶のみ), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The fruit, which reaches 95 of the page's 96 from the centre, is scaled to 0.79 of the radius, so it meets the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の茶の実が並ぶ12コマには、糸輪に入った一つ茶の実（「糸ワニ一ッ茶のみ」、左頁、一段目、右から三列目）はありますが、中輪に入ったものはありません。図柄は、紋帳の12コマ、左頁、四段目、右から二列目の「一ッ茶のみ」から測った、このパッケージの「一つ茶の実」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。中心から、頁の96に対して95まで届く茶の実を、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。",
+  },
+  name: { en: "One tea fruit in a circle", ja: "丸に一つ茶の実" },
+  reading: "まるにひとつちゃのみ",
+  romaji: "maru ni hitotsu cha no mi",
+  frame: "ring-medium",
+  motifs: hitotsuChaNoMi.motifs,
+  families: [],
+  aliases: ["one tea fruit ring", "丸に一ッ茶の実"],
+  construction: { en: "The one tea fruit scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "一つ茶の実を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: hitotsuChaNoMi.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / HITOTSU_CHA_NO_MI_REACH);
+    hitotsuChaNoMi.build(c);
+  },
 });
 
 export const maruNiMukaiChaNoMi = defineCrest({

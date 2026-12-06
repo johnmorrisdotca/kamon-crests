@@ -1,4 +1,5 @@
 import { SHINSEN_MONCHO } from "./books.ts";
+import { RING_GAP } from "../construct/builder.ts";
 import { hitotsuGomaBuild, itsutsuGomaBuild, mitsuGomaBuild } from "./drawn/koma.ts";
 import { defineCrest } from "./util.ts";
 
@@ -54,4 +55,29 @@ export const mitsuGoma = defineCrest({
   measured: "The book's tops, in its pixels from the point where they meet. The upper one: its face's corners 76.5 to either side and 117 up, bowing to 134.5 with its lower edge through 106.5; the band's foot 76.75 up, its edge through 68; the cone's sides through (46.9, 53.1) to the point 37.5 up; the spindle 3.5 wide, in to the middle and out to 162.5. The lower left one: its top edge from (-95, 16) to the middle, its inner side down through (-11.7, -46.7) to (-13.3, -95), its foot through (-55, -116.7), its outer side up to (-130, -6.7), and its spindle out to (-135, -88.3). The lower right one: its top from (31, -10.6) over (89, 21.5) and (118, 23) to (139, 3.9), its outer side down to (134.4, -66), its foot through (75.6, -112.8), and its spindle out to (160, -79.4). Each lower top has three facet lines measured on its own.",
   source: { ...SHINSEN_MONCHO, frame: 33, place: { en: "left page, second row, third column from the right: 三ッこま", ja: "左頁、二段目、右から三列目「三ッこま」" }, read: "2026-11-28", measured: true },
   build: mitsuGomaBuild,
+});
+
+/** How far 三つ独楽's tops reach from its centre, measured off the drawing. */
+const MITSU_GOMA_REACH = 95.25;
+
+export const maruNiMitsuGoma = defineCrest({
+  id: "maru-ni-mitsu-goma",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 33, where the book prints its spinning tops, has one, three and five tops but none in a ring; its one ringed こま, 太ワニ一ッこま (left page, first row, third column from the right), is a shogi piece (駒), not a top. The motif is the package's 三つ独楽 mitsu-goma, measured from its cell, frame 33, left page, second row, third column from the right (三ッこま), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). Its tops, which reach 95.25 of the page's 96 from the centre, are scaled to 0.79 of the radius, so they meet the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の独楽が並ぶ33コマには、一つ、三つ、五つの独楽はありますが、輪に入った独楽はありません。輪に入った「こま」は「太ワニ一ッこま」（左頁、一段目、右から三列目）だけで、これは独楽ではなく将棋の駒です。図柄は、紋帳の33コマ、左頁、二段目、右から三列目の「三ッこま」から測った、このパッケージの「三つ独楽」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。中心から、頁の96に対して95.25まで届く独楽を、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。",
+  },
+  name: { en: "Three spinning tops in a circle", ja: "丸に三つ独楽" },
+  reading: "まるにみつごま",
+  romaji: "maru ni mitsu goma",
+  frame: "ring-medium",
+  motifs: mitsuGoma.motifs,
+  families: [],
+  aliases: ["three spinning tops ring", "丸に三ッ独楽"],
+  construction: { en: "The three spinning tops scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "三つ独楽を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: mitsuGoma.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / MITSU_GOMA_REACH);
+    mitsuGoma.build(c);
+  },
 });

@@ -171,4 +171,5 @@ export const KURUSU: RingedCross = {
 // This cell's petal end dips in before it rises: `shoulder` holds the dip and `notch` the rise to the point.
 export const MITSU_KURUSU: RingedCross = {
   ...KURUSU, ring: 73.4, ringWidth: 10.2, hub: 13, corner: [43.8, 35.5], shoulder: [21.9, 43.1], notch: [18.5, 50.9], tip: 61, vein: [13, 34, 4],
+  capPoint: [32, 83.4], capFoot: 20, capShoulder: [10, 85.5], capTop: 93.6,
 };
