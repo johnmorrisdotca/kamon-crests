@@ -5,6 +5,7 @@ import { mitsuKumiawaseOgiBuild, ogiGurumaBuild, sanbonChigaiOgiBuild, chigaiOgi
 import { defineCrest } from "./util.ts";
 import { genjiHiOgiBuild } from "./drawn/genji-hi-ogi.ts";
 import { akitaHanaOgiBuild } from "./drawn/akita-hana-ogi.ts";
+import { itsutsuChukeiOgiBuild } from "./drawn/itsutsu-chukei-ogi.ts";
 
 export const mitsuKumiawaseOgi = defineCrest({
   id: "mitsu-kumiawase-ogi",
@@ -291,4 +292,23 @@ export const ogiCho = defineCrest({
   measured: "The labelled crest spans about 315 pixels. The middle wing is the highest, with a smaller wing on each side. Three groups of slats share one low pivot. Two unbroken bands pass behind each guard and turn out into curled tails.",
   source: { ...SHINSEN_MONCHO, frame: 35, place: { en: "left page, second row, fourth column from the right: あふぎてふ", ja: "左頁、二段目、右から四列目「あふぎてふ」" }, read: "2026-11-27", measured: true },
   build: ogiChoBuild,
+});
+
+export const itsutsuChukeiOgi = defineCrest({
+  id: "itsutsu-chukei-ogi",
+  name: { en: "Five half-open fans", ja: "五つ中啓扇" },
+  reading: "いつつちゅうけいおうぎ",
+  romaji: "itsutsu chūkei ōgi",
+  frame: "none",
+  motifs: [{ motif: "fan", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["五ツちうけいあふぎ"],
+  construction: {
+    en: "Five half-open fans turn round a small round pivot, each a long lens of closed guards laid over a fan of ribs and paper. A lens is the space between two circles of 142 through the centre and a point 104 out on its axis; the paper's edge cuts off its outer end. A third circle, of 146, through points 7.5 and 90.5 out on the axis, gives the inner line along the lens's left side. Clockwise of each lens, five ribs on lines through the centre, every 8 degrees from 16, run out to the ribs' toothed ends: four teeth in each fifth of the turn, between circles of 47.5 and 53. Beyond them the paper ends in seven teeth in each fifth, their points on the layout circle at 96 and their valleys on a circle of 90.5, with a valley under each lens's tip. Every printed line is a white line 2.5 wide: round each lens and down its inner line, along each rib and the ribs' ends, and round a pivot of 9 at the middle. One fan, its lens 36 degrees left of the top, is drawn, then stepped round five times, clockwise; the pivot is inked last.",
+    ja: "小さな丸い要（かなめ）のまわりに、半分開いた扇が五本並びます。どの扇も、閉じた親骨の細長い形を、骨と地紙の上に重ねたものです。親骨の形は、中心と、軸の上で中心から104のところにある点を通る、半径142の二つの円にはさまれた部分で、外のはしは地紙のふちで切れます。親骨の左側にそった内側の線は、軸の上で中心から7.5と90.5のところを通る、半径146の円の一部です。親骨の時計回りの側には、中心を通る線の上に骨が五本、16度から8度ごとに並び、骨の先のぎざぎざまでのびます。このぎざぎざは、一周を五つに分けた一つごとに四つで、半径47.5と53の円の間にあります。その外の地紙のふちは、五つに分けた一つごとに七つのぎざぎざです。とがった先は半径96の外の円の上に、へこみは半径90.5の円の上にあり、親骨の先の外側にへこみが来ます。本に刷られた線は、すべて幅2.5の白い線にします。線を引く場所は、親骨のまわりと内側の線、骨と骨の先のぎざぎざ、真ん中の半径9の要のまわりです。上から左へ36度のところに親骨がある扇を一本作図し、時計回りに五回まわして並べます。要は最後に塗ります。",
+  },
+  measured:
+    "From the cell, in its pixels (1.663 to a unit, the outer edge of the paper's tooth points on the layout circle; the centre the middle of the pivot's printed circle). What was read as the intent: five equal fans on exact fifths, each the same lens, ribs and teeth, turned the same way. The print stands turned 2.4 degrees anticlockwise: its lens tips lie at 34, 104, 178, 250 and 322 degrees, 70 to 74 degrees apart against 72 (up to 2 off once the turn is taken out); ours stand on exact fifths, one pointing straight down. The lens: the halves of the four lenses not pressed by the frame agree; their mean fits one circle of 142 that crosses the axis at the centre and 104 out, within 0.3 of it from 30 to 86 out (widest 10.1 at 50); ours are circles of 142 through the centre and 104. The bottom lens is pressed against the cell's frame line, up to about 2.4 narrower from 60 to 80 out; it is drawn as the other four. The inner line, on each lens's anticlockwise side, fits a circle of 146 that crosses the axis 7.4 and 90.4 out and stands 6 in from the axis at its widest; ours is a circle of 146 through 7.5 and 90.5. The paper's edge: seven teeth in each fifth, a valley under each lens tip; the print's points (line middle) stand 94 to 96 out, mean 94.8, and its valleys 89 to 90, mean 89.5, the points within 1.2 degrees of equal steps of 72/7 degrees; ours, to the outer edge of the line, points on the layout circle at 96 and valleys at 90.5. The print's ring of teeth is centred about 1.1 right of and 2.6 above the pivot and is pressed flat at the bottom by the frame line; ours is centred and round. The ribs' ends: four teeth in each fifth, the print's points (the mean of the five fifths) at 8, 26, 44 and 62 degrees clockwise of the lens and 53 out, its valleys at 17, 34 and 51 degrees and 47.6 out; ours points at 8, 26, 44, 62 and valleys at 17, 35, 53 (up to 2 degrees), at 53 and 47.5. The ribs: five in each fifth (one fifth prints four), the print's at 16.9, 24.8, 31.5, 39.0 and 47.9 degrees clockwise of the lens, the mean of four fifths, each lying within 4.2 degrees of that mean; ours on lines through the centre at 16, 24, 32, 40 and 48 (within 1). The pivot's printed circle is 10.4 out to the line's middle; ours is a disc of 9 and a white line to 11.5. The print's lines are about 2.4 wide; ours are white lines 2.5 wide down their middles. No Commons picture was used.",
+  source: { ...SHINSEN_MONCHO, frame: 35, place: { en: "right page, fourth row, fourth column from the right: 五ツちうけいあふぎ", ja: "右頁、四段目、右から四列目「五ツちうけいあふぎ」" }, read: "2026-12-06", measured: true },
+  build: itsutsuChukeiOgiBuild,
 });
