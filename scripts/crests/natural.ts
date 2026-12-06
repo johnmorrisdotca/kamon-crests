@@ -1,6 +1,5 @@
 // Crests of living things: wisteria, gentian and bamboo grass, orange, butterfly, dragonfly, rabbit; and the nine stars.
 import { C0, CX, Path, R, circle, curveThrough, lens, polar } from "../construct/geo.ts";
-
 import { slit } from "../construct/motifs.ts";
 import type { Pt } from "../construct/geo.ts";
 import { maruNiAgehaBookBuild } from "./drawn/ageha-ring-book.ts";
@@ -10,18 +9,9 @@ import { tachibanaBuild } from "./drawn/tachibana.ts";
 import { usagiBuild } from "./drawn/usagi.ts";
 import { defineCrest, fam } from "./util.ts";
 import { RING_GAP } from "../construct/builder.ts";
-import { mirrored } from "../construct/traced.ts";
 import { READ, SHINSEN_MONCHO } from "./books.ts";
-import { TACHIBANA_LEFT } from "./traced/tachibana.ts";
 import { maruNiTachibanaBuild } from "./drawn/maru-ni-tachibana.ts";
 import { sasaRindoBuild } from "./drawn/sasa-rindo.ts";
-
-/** A mirror-symmetric crest drawn from its traced left half, set out on its axis and the circle it fills. */
-const fromBook = (c: B, part: string, pieces: readonly string[]): void => {
-  c.guideLine([CX, 4], [CX, 196]);
-  c.guideCircle(C0, R);
-  mirrored(c, part, pieces);
-};
 
 type B = Parameters<(typeof sagariFuji)["build"]>[0];
 
