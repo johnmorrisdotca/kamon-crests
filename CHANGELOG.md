@@ -20,6 +20,8 @@ All notable changes to this project are written here. The format follows
 
 - **五つ中啓扇 (`itsutsu-chukei-ogi`).** Five half-open fans round a round pivot: each a long lens of closed guards over five ribs and a toothed paper edge. Measured from frame 35 of the 1892 crest book.
 
+- **松葉車 (`matsuba-guruma`).** The pine-needle wheel: six pairs of pine needles, one straight and one bent at a knee, round a six-lobed flower. Measured from frame 31 of the 1892 crest book.
+
 ## [1.3.0] - 2026-12-06
 
 ### Added

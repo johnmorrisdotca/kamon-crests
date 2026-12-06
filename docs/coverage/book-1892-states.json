@@ -4168,7 +4168,10 @@
       "status": "held"
     },
     "31-R-2-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "matsuba-guruma"
+      ]
     },
     "31-R-2-4": {
       "status": "drawn",
@@ -6537,8 +6540,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 874,
-      "missing": 339,
+      "drawn": 875,
+      "missing": 338,
       "held": 83
     },
     "frames": {
@@ -6700,8 +6703,8 @@
       },
       "31": {
         "cells": 32,
-        "drawn": 21,
-        "missing": 7,
+        "drawn": 22,
+        "missing": 6,
         "held": 4
       },
       "32": {
@@ -7098,8 +7101,8 @@
       },
       "31R": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 4,
+        "drawn": 10,
+        "missing": 3,
         "held": 3
       },
       "31L": {
