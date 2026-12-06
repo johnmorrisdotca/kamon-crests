@@ -732,6 +732,8 @@ Crests are measured only from the 1892 crest book, cell by cell as listed here. 
 
 箱亀甲 (`hako-kikko`) was measured from frame 41 of the 1892 crest book (right page, third row, second column from the right, はこきつかう).
 
+クルス (`kurusu`) was measured from frame 28 of the 1892 crest book (left page, third row, first column from the right, くるす).
+
 丸に六つ目 (`maru-ni-mutsume`) was measured from frame 20 of the 1892 crest book (right page, first row, third column from the right).
 
 繋ぎ九つ目 (`tsunagi-kokonotsume`) was measured from frame 20 of the 1892 crest book (right page, third row, third column from the right).

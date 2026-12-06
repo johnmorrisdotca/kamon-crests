@@ -1,4 +1,5 @@
 import { maruNiHitotsuChojiBuild, kenNiMitsuChojiBuild, mitsuChojiBuild, itsutsuChojiBuild, sumitateYotsuChojiBuild, itowaNiChojiGurumaBuild } from "./drawn/choji-spokes.ts";
+import { RING_GAP } from "../construct/builder.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
@@ -82,6 +83,31 @@ export const itsutsuChoji = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 12, place: { en: "right page, second row, fourth column from the right: 五ッちやうじ", ja: "右頁、二段目、右から四列目「五ッちやうじ」" }, read: "2026-11-26", measured: true },
   build(c) {
     itsutsuChojiBuild(c);
+  },
+});
+
+/** How far 五つ丁子's lobes reach from its centre, measured off the drawing. */
+const ITSUTSU_CHOJI_REACH = 95.5;
+
+export const maruNiItsutsuChoji = defineCrest({
+  id: "maru-ni-itsutsu-choji",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 12, where the book prints its cloves, rings one clove, crossed cloves and three heaped cloves (丸ニ一ッ丁子, 丸ニちがひ丁子, 丸ニ三ッもり丁子) and has six cloves in a medium ring (中ワニ六ッ丁子), but not five cloves in a ring. The motif is the package's 五つ丁子 itsutsu-choji, measured from its cell, frame 12, right page, second row, fourth column from the right (五ッちやうじ), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). Its lobes, which reach 95.5 of the page's 96 from the centre, are scaled to 0.79 of the radius, so they meet the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の丁子が並ぶ12コマには、輪に入った一つ丁子、違い丁子、三つ盛り丁子（「丸ニ一ッ丁子」「丸ニちがひ丁子」「丸ニ三ッもり丁子」）と、中輪に入った六つ丁子（「中ワニ六ッ丁子」）はありますが、輪に入った五つ丁子はありません。図柄は、紋帳の12コマ、右頁、二段目、右から四列目の「五ッちやうじ」から測った、このパッケージの「五つ丁子」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。中心から、頁の96に対して95.5まで届く丁子の先を、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。",
+  },
+  name: { en: "Five cloves in a circle", ja: "丸に五つ丁子" },
+  reading: "まるにいつつちょうじ",
+  romaji: "maru ni itsutsu chōji",
+  frame: "ring-medium",
+  motifs: itsutsuChoji.motifs,
+  families: [],
+  aliases: ["five cloves ring", "丸に五ッ丁子"],
+  construction: { en: "The five cloves scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "五つ丁子を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: itsutsuChoji.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / ITSUTSU_CHOJI_REACH);
+    itsutsuChoji.build(c);
   },
 });
 
