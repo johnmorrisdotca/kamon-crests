@@ -12,6 +12,8 @@ All notable changes to this project are written here. The format follows
 
 - **三つ柏 (`mitsu-gashiwa`) and 丸に三つ柏 (`maru-ni-mitsu-gashiwa`): five veins a side, and roots that narrow into the hub.** Each leaf now has a fifth, short, low pair of veins, as the 丸に三ッ柏 cell shows on all three leaves and the plain cell on its lower two; and each leaf's root narrows into the hub along ruled lines touching its lowest lobes, where small square corners stood beside the hub before.
 
+- **雁金 (`karigane`) is redrawn from its own cell** in frame 17 of the 1892 crest book (left page, fourth row, fourth column from the right), in place of proportions taken from pictures: the tail runs deeper, the wings meet lower, and the head is larger but sits lower, partly behind the wings, with the wings' edges carried across it as the collar. The two wings, which the print draws unevenly, are drawn exactly alike.
+
 ## [1.3.0] - 2026-12-06
 
 ### Added

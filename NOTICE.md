@@ -1025,6 +1025,7 @@ The other hawk-feather crests were redrawn from their own cells of the 1892 cres
 横見梅 (`yokomi-ume`) was measured from frame 25 of the 1892 crest book (left page, first row, first column from the right).
 中巴菱 (`chu-tomoe-bishi`) was measured from frame 11 of the 1892 crest book (right page, second row, fourth column from the right).
 三つ寄せ松葉 (`mitsuyose-matsuba`) was measured from frame 31 of the 1892 crest book (right page, second row, fourth column from the right).
+雁金 (`karigane`) was measured from frame 17 of the 1892 crest book (left page, fourth row, fourth column from the right: 雁金).
 結び雁金 (`musubi-karigane`) was measured from frame 17 of the 1892 crest book (left page, second row, fourth column from the right).
 丸に結び雁金 (`maru-ni-musubi-karigane`) was measured from frame 17 of the 1892 crest book (left page, third row, fourth column from the right).
 石持ち結び雁金 (`kokumochi-musubi-karigane`) was measured from frame 18 of the 1892 crest book (right page, second row, third column from the right).

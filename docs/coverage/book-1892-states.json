@@ -2019,7 +2019,10 @@
       "status": "missing"
     },
     "17-L-4-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "karigane"
+      ]
     },
     "18-R-1-1": {
       "status": "drawn",
@@ -6530,8 +6533,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 872,
-      "missing": 341,
+      "drawn": 873,
+      "missing": 340,
       "held": 83
     },
     "frames": {
@@ -6609,8 +6612,8 @@
       },
       "17": {
         "cells": 32,
-        "drawn": 18,
-        "missing": 13,
+        "drawn": 19,
+        "missing": 12,
         "held": 1
       },
       "18": {
@@ -6929,8 +6932,8 @@
       },
       "17L": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 6,
+        "drawn": 11,
+        "missing": 5,
         "held": 0
       },
       "18R": {
