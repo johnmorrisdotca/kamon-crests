@@ -44,6 +44,10 @@ All notable changes to this project are written here. The format follows
 
 - **三つ粟 (`mitsu-awa`).** Three millet heads: three upright loaves in one band, the middle one tall, the two at the sides lower and wider below, each side one with a sharp spur on its outer edge. Measured from frame 35 of the 1892 crest book.
 
+- **梔子菱 (`kuchinashi-bishi`).** A gardenia lozenge: four pointed lobes, long ones to the sides and shorter arches above and below, a white egg in each arch, a white lens in each side lobe and two small white rings at the middle. Measured from frame 27 of the 1892 crest book.
+
+- **五つ裏河骨 (`itsutsu-ura-kohone`).** Five spatterdock leaves seen from behind: five heart-shaped leaves, points outward, round a small disc, each with a stalk from the disc that widens to a point lying over its leaf. Measured from frame 33 of the 1892 crest book.
+
 ### Changed
 
 - **The clematis family's base form is now 鉄線 (`tessen`), the plain six-petal clematis,** in place of 八重鉄線 (`yae-tessen`). The family's crests are listed and described from the plain form; no drawing changes.

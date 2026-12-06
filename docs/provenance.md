@@ -1923,6 +1923,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 19 guides, 1 shapes, 27 steps.
 
+## Gardenia lozenge · 梔子菱 (`kuchinashi-bishi`)
+
+Four pointed lobes make a wide lozenge: long lobes out to the sides, their tips on the layout circle, and shorter arches above and below, their tips 76 from the centre, meeting in a small corner at each waist. Every edge is an arc struck from its lobe's tip: a side lobe's at a width of 72, its centre where that compass cuts a circle of 52 about the centre, and an arch's at 48, its centre on a circle of 31. White lines draw an egg in each arch, its round end a circle of 13 reaching to 14 from the centre and its point at the arch's tip, its sides struck at 75 from the tip so that they touch the round end; a long lens in each side lobe, its two lines circles of 125 through the centre and the side tip; and two small rings at the middle, circles of 2.5 about points 6.5 above and below the centre. Every white line is 2.5 wide. The crest is the same both ways, so the upper half and the right lens are drawn, then turned half round for the lower half and the left lens.
+
+とがった四つの形で横に長い菱をつくります。左右に長い形（先は外の円の上）、上下に短いアーチ形（先は中心から76）があり、くびれで小さな角をつくって出会います。辺はどれも、その形の先から描いた弧です。左右の形の辺はコンパスの幅72で、中心は、そのコンパスが中心のまわりの半径52の円と交わる点です。アーチ形の辺は幅48で、中心は半径31の円の上にあります。白い線で、上下のアーチ形の中に卵形を描きます。卵形の丸い端は半径13の円で、中心から14のところまで来ます。先はアーチ形の先にあります。卵形の両側はアーチ形の先から幅75で描き、丸い端に接するようにします。左右の形の中には細長いレンズ形を描きます。その二本の線は、中心と左右の先を通る幅125の円です。真ん中には小さな輪を二つ置きます。輪は、中心の上と下に6.5の点のまわりの半径2.5の円です。白い線の幅はどれも2.5です。上下も左右も同じ形なので、上半分と右のレンズ形を作図し、半回転させて下半分と左のレンズ形にします。
+
+Measured: From the cell, in its pixels (1.591 to a unit, the side tips on the layout circle, the centre where the lens lines cross). The outline's outer edge, along rays from the centre in each quarter: the side lobes of the upper two quarters and the lower right lie within 2.4 of ours, an arc of 72 through the tip with its centre 52 from the centre; the lower left lobe bulges up to 7.2 further out, 15 to 40 degrees below the axis, and ours follows the other three. The upper arch's tip is 78.5 out and the lower one's 72.9; ours stands at their mean, 76, on arcs of 48 with their centres 31 from the centre, so the upper arch's edge is up to 4.1 outside ours, and the lower arch, which the print sets about 3 to the right, is up to 5.6 inside ours on its left and up to 4.1 outside on its right. The eggs, to the middle of their lines: the upper one's round end 14.8 out, at its widest 15.5 either side; the lower one's end 12.8 out, at its widest 13.2, its middle about 3.3 to the right; both pointed at the arch's tip. Ours is one egg, mirrored: its end 14 out, a round end of 13 and sides of 75, within 2.4 of the upper egg's half width and 3 of the lower one's. The lens lines rise to about 10.3 from the axis, 55 to 60 out; ours, circles of 125 through the centre and the tip, are within 2.9 of their mean, the print's lines lying flatter near the centre. The rings' centres are 7.5 above and 5.7 below the centre, their lines about 2.4 from their centres (ours 6.5 and 2.5). The print's lines are about 2.5 wide; ours are white lines 2.5 wide down their middles.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, left page, fourth row, fourth column from the right: くちなしびし (左頁、四段目、右から四列目「くちなしびし」); public domain (保護期間満了); read 2026-12-06.
+
+20 guides, 4 shapes, 41 steps.
+
 ## Three gardenias in a circle · 丸に三つ梔子 (`maru-ni-mitsu-kuchinashi`)
 
 Three cups alternate with three flared points inside a ring.
@@ -1958,6 +1970,18 @@ Measured: Three broad leaves meet around a small heart in the print. The drawing
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, right page, first row, third column from the right: 三ッこうほね (右頁、一段目、右から三列目「三ッこうほね」); public domain (保護期間満了); read 2026-11-26.
 
 94 guides, 7 shapes, 122 steps.
+
+## Five spatterdock leaves from behind · 五つ裏河骨 (`itsutsu-ura-kohone`)
+
+Five heart-shaped leaves seen from behind, points outward, round a disc of 10, each with a stalk from the disc to the middle of its leaf. A leaf's sides are arcs of 85 struck from its tip, each centre where that compass cuts a circle of 42 about the centre; its two lower corners are circles of 18 that touch the sides, their centres on a circle of 60.5. A stalk lies between two lines ruled through the centre, 10.5 degrees either side of the leaf's axis, and ends in a point whose edges run from the axis, 55 out, to where those lines cross a circle of 51.5. The stalk lies over its leaf, a white line clear of it, and a white line 2.5 wide parts it from the disc. One leaf and its stalk are drawn, then stepped round five times, clockwise.
+
+うしろから見た心臓形の葉を五枚、先を外に向けて半径10の丸のまわりに並べます。どの葉にも、丸から葉の真ん中まで茎があります。葉の両側は、葉の先からコンパスの幅85で描いた弧で、中心は、そのコンパスが中心のまわりの半径42の円と交わる点です。葉の下の二つの角は半径18の円で、両側の弧に接し、中心は半径60.5の円の上にあります。茎は、中心を通り、葉の軸から左右に10.5度ずつ開いた二本の直線の間にあります。茎の先はとがっていて、その辺は、軸の上で中心から55のところから、二本の直線が半径51.5の円と交わる点まで引きます。茎は葉の上に重なり、白い線一本分あけます。丸と茎の間にも幅2.5の白い線があります。葉と茎を一組作図し、時計回りに五回まわして置きます。
+
+Measured: From the cell, in its pixels (1.594 to a unit, the line through the middle of each leaf's printed tip on the layout circle). The print stands turned about 3.9 degrees clockwise: its tips are at 5.5, 75.2, 147.6, 220.3 and 291.1 degrees, within 1.6 degrees of fifths from that turn; ours stands upright, a tip at the top. Each leaf of the print sits a little turned on its stalk: at 65 out the middle of a leaf is up to 4 to one side of the line through its tip. Ours is one leaf, set to the mean of the five: the leaves' half widths are 8.3 at 89 out, 20 at 81, 29.8 at 73, 35 at 65 and 36.1 at 57, and the lower edge is 40.4 to 43.7 out, 12 to 30 to the side; ours is within 1.5 of these, but up to 3.5 wider near the tip, where the print's sides curve in. The five leaves' half widths differ from their mean by up to 3.3. The printed leaves' lines touch at their widest; ours, drawn to the middle of the print's lines, leave a white line 3.1 wide there. A stalk's edges stand 8.3 to 11.7 degrees from its axis at 35 out (mean 10.1), widening a little toward the point, and each stalk is up to 4 degrees off its leaf's axis; ours are lines through the centre 10.5 degrees either side, on the axis. The point's apex is 53.8 to 55.9 out (ours 55), its shoulders about 10 to the side at 51 out. The disc's line is about 11.2 from its centre, which stands 2.3 left of the tips' centre; ours is centred, its white line from 10 to 12.5. In the print the point's outline is whole and the leaf's lower edge stops at it, so the stalk lies over the leaf; the leaf's notch is hidden under the point. The print's lines are about 2.5 wide.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, right page, fourth row, third column from the right: 五ッうらこうほね (右頁、四段目、右から三列目「五ッうらこうほね」); public domain (保護期間満了); read 2026-12-06.
+
+19 guides, 6 shapes, 35 steps.
 
 ## One spatterdock in a circle · 丸に一つ河骨 (`maru-ni-hitotsu-kohone`)
 
