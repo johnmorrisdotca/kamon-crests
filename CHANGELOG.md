@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 - **Construction rule 6: the package ring is kept.** Where the book's ringed cell draws a thinner ring with the motif touching it, the crest still takes the package's ring and the white gap inside it, and its note says how the cell differs.
 
+- **三つ柏 (`mitsu-gashiwa`) and 丸に三つ柏 (`maru-ni-mitsu-gashiwa`): five veins a side, and roots that narrow into the hub.** Each leaf now has a fifth, short, low pair of veins, as the 丸に三ッ柏 cell shows on all three leaves and the plain cell on its lower two; and each leaf's root narrows into the hub along ruled lines touching its lowest lobes, where small square corners stood beside the hub before.
+
 ## [1.3.0] - 2026-12-06
 
 ### Added
@@ -40,7 +42,7 @@ All notable changes to this project are written here. The format follows
 
 - **立ち葵 (`tachi-aoi`).** Redrawn from frame 36 of the 1892 crest book (left page, third row, third column from the right), with its own leaf and every proportion read from that cell in place of a present-day picture and the shared hollyhock leaf: the side leaves tilt upwards, the upright stem is 16 wide and the branches sweep into a broad trunk. Its veins are the book's pointed blades, a white line round each, the same blade as the rest of the hollyhock family, and its leaf is built by the shared book leaf with its own numbers. 丸に立ち葵 (`maru-ni-tachi-aoi`) is not changed.
 
-- **三つ柏 (`mitsu-gashiwa`) and 丸に三つ柏 (`maru-ni-mitsu-gashiwa`).** Redrawn from frame 17 of the 1892 crest book (right page, third row, second column from the right: 三ッかしは), in place of proportions measured from present-day pictures: each leaf now has the book's wavy edge of four lobes a side and five veins a side (the fifth short and low, as the 丸に三ッ柏 cell shows it), and each leaf's root narrows into the hub between white lines that part the leaves. The three leaves are one leaf, read from the upright leaf of the cell and turned exactly a third of a turn each; the book's two lower leaves droop a little, as a hand-cut print does, and that is not copied.
+- **三つ柏 (`mitsu-gashiwa`) and 丸に三つ柏 (`maru-ni-mitsu-gashiwa`).** Redrawn from frame 17 of the 1892 crest book (right page, third row, second column from the right: 三ッかしは), in place of proportions measured from present-day pictures: each leaf now has the book's wavy edge of four lobes a side and four veins a side, and the leaves run down to the hub between white lines that part them. The three leaves are one leaf, read from the upright leaf of the cell and turned exactly a third of a turn each; the book's two lower leaves droop a little, as a hand-cut print does, and that is not copied.
 
 - **丸に梅鉢 (`maru-ni-ume-bachi`) is redrawn from its own cell** in the 1892 crest book (frame 24). It was the plain plum bowl in a ring; the book's ringed cell has a smaller middle disc and a small pentagon, point outwards, between each pair of discs, and the redraw follows it. The picture changes: the ring is the same, the discs are 35 on 65 of the reach (were 34 on 66), the middle disc is 17 of the reach (was 26), and the five pentagons are new. The crest is now a form of 梅鉢, not its twin in a ring.
 
