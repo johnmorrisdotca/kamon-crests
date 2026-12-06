@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **Construction rule 6: the package ring is kept.** Where the book's ringed cell draws a thinner ring with the motif touching it, the crest still takes the package's ring and the white gap inside it, and its note says how the cell differs.
+
 ## [1.3.0] - 2026-12-06
 
 ### Added
