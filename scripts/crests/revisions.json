@@ -625,6 +625,7 @@
   "mitsu-jigami": [{"revision":1,"version":"0.36.0","hash":"c0e100d7e6e0084b"}],
   "mitsu-jin-zukin": [{"revision":1,"version":"0.31.0","hash":"70c42e32d7cf8842"}],
   "mitsu-kan": [{"revision":1,"version":"0.30.0","hash":"66bac03999eebd0d"}],
+  "mitsu-kara-kan": [{"revision":1,"version":"next","hash":"b598e26362c72167"}],
   "mitsu-kara-uchiwa": [{"revision":1,"version":"0.31.0","hash":"faa4e76136a77bab"}],
   "mitsu-kasa-no-maru": [{"revision":1,"version":"0.36.0","hash":"9f4c5f114d5de42b"}],
   "mitsu-ken-hiiragi": [{"revision":1,"version":"0.37.0","hash":"8a91f89161271463"}],

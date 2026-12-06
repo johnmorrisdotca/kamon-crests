@@ -774,6 +774,8 @@ Crests are measured only from the 1892 crest book, cell by cell as listed here. 
 
 五つ星 (`itsutsu-boshi`) was measured from frame 10 of the 1892 crest book (right page, third row, second column from the right, 五ッほし).
 
+三つ唐環 (`mitsu-kara-kan`) was measured from frame 27 of the 1892 crest book (left page, first row, second column from the right, 三ッ唐くワん).
+
 三つ星 (`mitsu-boshi`) was measured from frame 9 of the 1892 crest book (left page, second row, fourth column from the right, 三ッほし). It was redrawn from that cell.
 
 一文字に三つ星 (`ichimonji-mitsuboshi`) was measured from frame 9 of the 1892 crest book (left page, fourth row, third column from the right, 長門三ッ星一の字), the same cell as 長門三つ星一の字 (`nagato-mitsu-boshi-ichi-no-ji`), and the two share one drawing.

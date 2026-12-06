@@ -9717,6 +9717,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 11 guides, 3 shapes, 22 steps.
 
+## Three Kara bands · 三つ唐環 (`mitsu-kara-kan`)
+
+Three equal bands stand round the middle, turned by thirds. Each band is a cup whose bowl points to the middle, with a lobe on each side; each lobe is the ring between two circles, the inner one set off-centre so the ring is broader at its top, and it curls in to a round tip that touches its outer circle. The ring opens between the tip and the cup, and a level line closes the lobe's hole above the cup.
+
+同じ帯を三つ、中央のまわりに3分の1回転ずつ回して置きます。どの帯も、底を中央へ向けた器の形の両側に、丸いふくらみが一つずつ付いています。ふくらみは二つの円にはさまれた輪で、内側の円の中心を少しずらして、上の方が太くなるようにします。輪は内へ巻いて、外側の円に接する丸い先で終わります。輪は先と器のあいだが開いていて、ふくらみの穴は器の上を水平な線で閉じます。
+
+Measured: Read from its own cell, in the scan's pixels, at the middle of the printed lines, from the upper band, which is the clearest (its two halves differ by a few pixels, and are averaged). The three bands turn about a point found from the six curl tips, which lie 118 to 121 from it at 17 to 22 degrees either side of each band's middle line (mean 119.6 and 18.8). In the upper band each lobe's outer line is a circle of radius 47.1 to 50.4 (mean 48.6) about a centre 64.1 out from the middle line and 94.6 above the crest's centre; its inner line a circle of radius 27.0 about a centre 67.4 out and 96.7 up, so the black is wider at the top of the lobe than at its foot; each curl ends in a round tip of radius 17.1 to 18.1 (mean 17.6), its centre 39.9 out from the middle line and 111.5 above the centre (23.51 and 65.7 units). The cup's outer line is a circle of radius 53.1, 64.6 above the centre, and its inner line one of radius 38.8, 70.6 above. The print's inner line runs flat along the foot of each lobe's hole, 69.7 above the centre, out to a rounded corner (radius 4 units, 6.8 pixels), and runs on into the cup's inner line, which stands about 36 from the middle line where it meets the foot (21 units, the cup's inner circle there); a small circle of radius 3 units touching both rounds that corner, as the print's line bends down into the cup without a corner. The black reaches the middle of the printed lines, so where two bands' lines meet, a white one line wide parts them; the lobe's outer line, 162.9 out, is the layout circle, 1.697 pixels to a unit. Drawn exact (rule 16): the band is mirrored about its middle line and turned by thirds, and the tip is moved 0.88 units out along the line from the lobe's centre so that it touches the lobe's outer circle, as the print's tip runs into that line.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, left page, first row, second column from the right: 三ッ唐くワん (左頁、一段目、右から二列目「三ッ唐くワん」); public domain (保護期間満了); read 2026-12-07.
+
+16 guides, 3 shapes, 29 steps.
+
 ## Lozenge of curled bands · 環菱 (`kan-bishi`)
 
 Strike a band curving between two adjacent corners of a broad diamond. Round both ends and reflect the same band into the other three quarters, leaving short openings at the corners.

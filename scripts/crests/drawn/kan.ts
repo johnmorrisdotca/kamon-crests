@@ -1,6 +1,6 @@
 // The open curled bands from frame 27 of the 1892 crest book.
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, angleOf, carve, circleThrough, disc, mirrored, tangentCircle, thickArc, toPath, touch } from "../../construct/compass.ts";
+import { DEG, angleOf, carve, carveWhere, circleThrough, disc, mirrored, seg, tangentCircle, thickArc, toPath, touch } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { curledBand } from "./quince-band.ts";
@@ -85,4 +85,55 @@ export const yotsuKaraKanBishiBuild = (c: Builder): void => {
   c.fill("curled-band", toPath(lobe, { k: 1, turn: 180 }));
   c.fill("curled-band", toPath(lobe, { k: 1, at: [8, 0], turn: 90 }));
   c.fill("curled-band", toPath(lobe, { k: 1, at: [-8, 0], turn: 270 }));
+};
+
+/**
+ * Three Kara bands turned about the middle, each a cup facing in between two lobes that curl in to a round tip. One band is cut
+ * from circles at the middle of the printed lines, so a white of one printed line is left where two bands' lines meet: each
+ * lobe's outer circle, its hole and its tip, and the cup's outer and inner circles. The hole is its circle and, below it towards
+ * the outside, the square under its lower quarter, its outer corner rounded, as the print's inner line runs flat along its foot. The lobe's ring is open
+ * between its tip and the cup: on the cup's side of the line through the lobe's centre and the tip's centre, above that flat foot
+ * and towards the middle line from the hole's centre. Below the foot the cup's hollow is its inner circle, and where it meets the
+ * foot a small circle touching both rounds the corner, as the print's inner line runs on from the foot down into the cup.
+ */
+export const mitsuKaraKanBuild = (c: Builder): void => {
+  const lobe = { c: [37.77, 55.75] as V, r: 28.64 };
+  const hole = { c: [39.72, 56.98] as V, r: 15.91 };
+  const tipR = 10.37;
+  const toward = [23.51 - lobe.c[0], 65.7 - lobe.c[1]];
+  const k = (lobe.r - tipR) / Math.hypot(toward[0], toward[1]);
+  const tip = { c: [lobe.c[0] + toward[0] * k, lobe.c[1] + toward[1] * k] as V, r: tipR };
+  const cupOut = { c: [0, 38.07] as V, r: 31.29 };
+  const cupIn = { c: [0, 41.6] as V, r: 22.86 };
+  const foot = hole.c[1] - hole.r;
+  const holeEdge = hole.c[0] + hole.r;
+  const bend = { c: [holeEdge - 4, foot + 4] as V, r: 4 };
+  // Where the cup's hollow meets the flat foot, the corner is rounded by a small circle touching both.
+  const filletR = 3;
+  const fillet = { c: [Math.sqrt((cupIn.r + filletR) ** 2 - (cupIn.c[1] - foot + filletR) ** 2), foot - filletR] as V, r: filletR };
+  const within = (o: { c: V; r: number }, p: V): boolean => Math.hypot(p[0] - o.c[0], p[1] - o.c[1]) < o.r;
+  const cupSide = (p: V): boolean => toward[0] * (p[1] - lobe.c[1]) - toward[1] * (p[0] - lobe.c[0]) > 0;
+  const inked = (point: V): boolean => {
+    const p: V = [Math.abs(point[0]), point[1]];
+    const square = p[0] > hole.c[0] && p[0] < holeEdge && p[1] > foot && p[1] < hole.c[1];
+    const inHole = within(hole, p) || (square && (p[0] < bend.c[0] || p[1] > bend.c[1] || within(bend, p)));
+    const opening = cupSide(p) && p[1] > foot && p[0] < hole.c[0] && !within(tip, p);
+    const ring = within(lobe, p) && !inHole && !opening;
+    const cup = within(cupOut, p) && p[1] < foot;
+    const corner = p[1] < foot && p[1] > fillet.c[1] && p[0] < fillet.c[0] && !within(fillet, p) && p[1] > cupIn.c[1] + ((fillet.c[1] - cupIn.c[1]) * p[0]) / fillet.c[0];
+    const hollow = p[1] < foot && (within(cupIn, p) || corner);
+
+    return !hollow && (ring || cup || within(tip, p));
+  };
+  const far = 400;
+  const mirror = ([x, y]: V): V => [-x, y];
+  const across: V = [toward[0] * 20, toward[1] * 20];
+  const ruled = seg([lobe.c[0] - across[0], lobe.c[1] - across[1]], [lobe.c[0] + across[0], lobe.c[1] + across[1]]);
+  const upright = (u: number) => [seg([u, -far], [u, far]), seg([-u, -far], [-u, far])];
+  const circles = [lobe, hole, tip, cupOut, cupIn, bend, fillet].flatMap((o) => [disc(o.c, o.r), disc(mirror(o.c), o.r)]);
+  const band = carveWhere([...circles.flat(), seg([-far, foot], [far, foot]), ...upright(hole.c[0]), ...upright(holeEdge), ...upright(bend.c[0]), seg([-far, bend.c[1]], [far, bend.c[1]]), ruled, mirrored(ruled)], inked);
+
+  c.precision(3);
+  c.guideCircle(C0, R);
+  for (const turn of [0, 120, 240]) c.fill("curled-band", toPath(band, { k: 1, turn }), "evenodd");
 };
