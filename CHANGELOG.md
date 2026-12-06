@@ -8,6 +8,18 @@ All notable changes to this project are written here. The format follows
 
 - **三つ唐環 (`mitsu-kara-kan`), three Kara bands.** Three equal bands turned by thirds, each a cup whose bowl points to the middle, between two lobes that curl in to a round tip, cut from circles measured from its own cell in frame 27 of the 1892 crest book (三ッ唐くワん, left page, first row, second column from the right).
 
+### Added
+
+- **クルス (`kurusu`), floral cross in a ring.** Four arms flaring from a round hub between mirrored arcs, four broad petals with stepped, notched ends parted from the arms by white lines of even width, a thin ring and a crowned cap outside it on each arm, measured from its own cell in frame 28 of the 1892 crest book (くるす, left page, third row, first column from the right).
+
+- **丸に五つ丁子 (`maru-ni-itsutsu-choji`), a variant.** 五つ丁子 (frame 12, 五ッちやうじ) in the package's medium ring, its lobes at the ring's white. The 1892 crest book rings one, crossed and three heaped cloves, and six in a medium ring, but not five.
+
+- **丸に三つ独楽 (`maru-ni-mitsu-goma`), a variant.** 三つ独楽 (frame 33, 三ッこま) in the package's medium ring. The 1892 crest book rings none of its spinning tops (its 太ワニ一ッこま is a shogi piece).
+
+- **丸に三つ目 (`maru-ni-mitsume`), a variant.** 三つ目 (frame 20, 三ッ目) in the package's medium ring, the squares' outer corners at the ring's white. The book rings four and six eyes, not three.
+
+- **丸に一つ茶の実 (`maru-ni-hitotsu-cha-no-mi`), a variant.** 一つ茶の実 (frame 12, 一ッ茶のみ) in the package's medium ring. The book rings this fruit only in a thread ring (糸ワニ一ッ茶のみ).
+
 ## [1.7.0] - 2026-12-07
 
 ### Added

@@ -2965,6 +2965,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 85 guides, 6 shapes, 129 steps.
 
+## One tea fruit in a circle · 丸に一つ茶の実 (`maru-ni-hitotsu-cha-no-mi`)
+
+The one tea fruit scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+一つ茶の実を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, left page, fourth row, second column from the right: 一ッ茶のみ (左頁、四段目、右から二列目「一ッ茶のみ」); public domain (保護期間満了); read 2026-11-26.
+
+Variant: No cell of its own in the 1892 crest book: frame 12, where the book prints its tea fruits, has the one tea fruit in a thread ring (糸ワニ一ッ茶のみ, left page, first row, third column from the right) but not in a medium ring. The motif is the package's 一つ茶の実 hitotsu-cha-no-mi, measured from its cell, frame 12, left page, fourth row, second column from the right (一ッ茶のみ), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The fruit, which reaches 95 of the page's 96 from the centre, is scaled to 0.79 of the radius, so it meets the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の茶の実が並ぶ12コマには、糸輪に入った一つ茶の実（「糸ワニ一ッ茶のみ」、左頁、一段目、右から三列目）はありますが、中輪に入ったものはありません。図柄は、紋帳の12コマ、左頁、四段目、右から二列目の「一ッ茶のみ」から測った、このパッケージの「一つ茶の実」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。中心から、頁の96に対して95まで届く茶の実を、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。)
+
+86 guides, 6 shapes, 131 steps.
+
 ## Katamomi tea fruit in a thick ring · 太輪に片もみ茶の実 (`futowa-ni-katamomi-cha-no-mi`)
 
 Six rounded lobes turn around a round centre inside a thick ring. Each pair opens into a long central cut and two shorter folded cuts.
@@ -3132,6 +3144,18 @@ Measured: The exact source includes the ring, and the published plain drawing su
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, right page, first row, first column from the right: 丸ニ一ッ丁子 (右頁、一段目、右から一列目「丸ニ一ッ丁子」); public domain (保護期間満了); read 2026-11-26.
 
 16 guides, 5 shapes, 36 steps.
+
+## Five cloves in a circle · 丸に五つ丁子 (`maru-ni-itsutsu-choji`)
+
+The five cloves scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+五つ丁子を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, right page, second row, fourth column from the right: 五ッちやうじ (右頁、二段目、右から四列目「五ッちやうじ」); public domain (保護期間満了); read 2026-11-26.
+
+Variant: No cell of its own in the 1892 crest book: frame 12, where the book prints its cloves, rings one clove, crossed cloves and three heaped cloves (丸ニ一ッ丁子, 丸ニちがひ丁子, 丸ニ三ッもり丁子) and has six cloves in a medium ring (中ワニ六ッ丁子), but not five cloves in a ring. The motif is the package's 五つ丁子 itsutsu-choji, measured from its cell, frame 12, right page, second row, fourth column from the right (五ッちやうじ), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). Its lobes, which reach 95.5 of the page's 96 from the centre, are scaled to 0.79 of the radius, so they meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の丁子が並ぶ12コマには、輪に入った一つ丁子、違い丁子、三つ盛り丁子（「丸ニ一ッ丁子」「丸ニちがひ丁子」「丸ニ三ッもり丁子」）と、中輪に入った六つ丁子（「中ワニ六ッ丁子」）はありますが、輪に入った五つ丁子はありません。図柄は、紋帳の12コマ、右頁、二段目、右から四列目の「五ッちやうじ」から測った、このパッケージの「五つ丁子」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。中心から、頁の96に対して95.5まで届く丁子の先を、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。)
+
+20 guides, 22 shapes, 38 steps.
 
 ## Six cloves in a medium ring · 中輪に六つ丁子 (`chuwa-ni-mutsu-choji`)
 
@@ -7421,6 +7445,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 66 guides, 4 shapes, 99 steps.
 
+## Three spinning tops in a circle · 丸に三つ独楽 (`maru-ni-mitsu-goma`)
+
+The three spinning tops scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+三つ独楽を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, left page, second row, third column from the right: 三ッこま (左頁、二段目、右から三列目「三ッこま」); public domain (保護期間満了); read 2026-11-28.
+
+Variant: No cell of its own in the 1892 crest book: frame 33, where the book prints its spinning tops, has one, three and five tops but none in a ring; its one ringed こま, 太ワニ一ッこま (left page, first row, third column from the right), is a shogi piece (駒), not a top. The motif is the package's 三つ独楽 mitsu-goma, measured from its cell, frame 33, left page, second row, third column from the right (三ッこま), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). Its tops, which reach 95.25 of the page's 96 from the centre, are scaled to 0.79 of the radius, so they meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の独楽が並ぶ33コマには、一つ、三つ、五つの独楽はありますが、輪に入った独楽はありません。輪に入った「こま」は「太ワニ一ッこま」（左頁、一段目、右から三列目）だけで、これは独楽ではなく将棋の駒です。図柄は、紋帳の33コマ、左頁、二段目、右から三列目の「三ッこま」から測った、このパッケージの「三つ独楽」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。中心から、頁の96に対して95.25まで届く独楽を、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。)
+
+68 guides, 5 shapes, 105 steps.
+
 ## Three tiers of fan paper · 三階地紙 (`sangai-jigami`)
 
 Three sheets overlap up one axis. Their upper arcs show in tiers, while the lowest sheet shows its notch.
@@ -9965,6 +10001,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 9 guides, 1 shapes, 14 steps.
 
+## Floral cross in a ring · クルス (`kurusu`)
+
+A thin ring with a crowned cap standing out from it on each of the four arms. Inside, four arms flare from a round hub to the ring, each between two mirrored arcs of one large circle. Between them stand four broad petals with stepped, notched ends; each petal's sides are the arms' circles struck a little smaller, so a white line of even width parts petal from arm, and a white lens runs down the petal from the hub.
+
+細い輪の外に、四本の腕の先ごとに冠の形の飾りを立てます。内側には、丸い芯から輪まで、大きな円の弧を左右対称に二本ずつ使って、先へ行くほど広がる腕を四本伸ばします。その間に、先が段になって切れ込んだ幅広い花びらを四枚置きます。花びらの両わきは、腕と同じ円を少し小さくして描きます。そのため、腕との間に同じ幅の白い線が残ります。花びらの中には、芯のそばから先へ向かって、白いレンズ形を入れます。
+
+Measured: Measured from the book's cell, in its pixels, about the hub (1.77 pixels to one of the package's units). The ring's two printed lines stand 129 and 115 out and the caps reach about 165. Each arm's edge stands 5, 6, 8, 11.5 and 17 off its axis at 30, 55, 70, 85 and 106 out, which one circle passes within half a pixel: drawn as the circle 131 in radius about a centre 134 to the side and 18 out, and its mirror. Each petal stands clear of the arms beside it by a white line, its end running in from a corner about 96 out through a shoulder and a notch to a tip about 111 out on its middle; a white lens runs down it from near the hub. On the 96 of the layout circle the drawing takes the ring 73.4 out and 7.7 wide, the hub 11, the white beside each arm 5, the petal tip 63 and the caps 93. The hub, printed as a small circle with a dot, is read as a black disc, and the short printed lines beside it as the white lens in each petal. Each cap is read as two side points, two shoulders and a round dome between them. The ring is the cell's thin ring, not the package's 丸 ring (rule 6), because it is part of the cross and the caps stand outside it. The four quarters are drawn alike, where the print's side caps reach a little farther and lean, and its arms and petals differ by a few pixels.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 28, left page, third row, first column from the right: くるす (measured, and drawn with compass and ruler) (左頁、三段目、右から一列目「くるす」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-07.
+
+24 guides, 14 shapes, 50 steps.
+
 ## Three divided floral crosses · 三つ割りクルス (`mitsuwari-kurusu`)
 
 Strike the round field and draw three pairs of arcs about centres on its rim. Leave the petal seams, the three central darts and the three small rim darts white.
@@ -11312,6 +11360,18 @@ Measured: Measured from the book's cell, in its pixels: the outer edge of the ri
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, left page, fourth row, third column counted from the right: 丸ニ四ッ目 (measured, and drawn with compass and ruler) (左頁、四段目、右から三列目「丸ニ四ッ目」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 25 guides, 5 shapes, 40 steps.
+
+## Three eyes in a circle · 丸に三つ目 (`maru-ni-mitsume`)
+
+The three eyes scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+三つ目を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, right page, row 1, fourth column from the right: 三ッ目 (measured, and drawn with compass and ruler) (右頁、一段目、右から四列目「三ッ目」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+
+Variant: No cell of its own in the 1892 crest book: frames 19 and 20, where the book prints its knot-eyes, have four eyes and six eyes in a ring (丸ニ四ッ目, frame 19, and 丸ニ六ッ目, frame 20) but not three. The motif is the package's 三つ目 mitsume, measured from its cell, frame 20, right page, first row, fourth column from the right (三ッ目), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The squares' three outer corners, on the plain crest's layout circle, meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の目結が並ぶ19コマと20コマには、輪に入った四つ目と六つ目（19コマの「丸ニ四ッ目」と20コマの「丸ニ六ッ目」）はありますが、輪に入った三つ目はありません。図柄は、紋帳の20コマ、右頁、一段目、右から四列目の「三ッ目」から測った、このパッケージの「三つ目」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。三つの正方形の外側の角は、もとの紋では配置円の上にあり、ここでは輪の内側の白に接しています。)
+
+21 guides, 4 shapes, 34 steps.
 
 ## Knotted four eyes in a thin ring · 細輪に結び四つ目 (`hosowa-ni-musubi-yotsume`)
 

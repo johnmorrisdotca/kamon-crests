@@ -1094,7 +1094,8 @@
     "12-R-2-4": {
       "status": "drawn",
       "crestIds": [
-        "itsutsu-choji"
+        "itsutsu-choji",
+        "maru-ni-itsutsu-choji"
       ]
     },
     "12-R-3-1": {
@@ -1220,7 +1221,8 @@
     "12-L-4-2": {
       "status": "drawn",
       "crestIds": [
-        "hitotsu-cha-no-mi"
+        "hitotsu-cha-no-mi",
+        "maru-ni-hitotsu-cha-no-mi"
       ]
     },
     "12-L-4-3": {
@@ -2417,7 +2419,8 @@
     "20-R-1-4": {
       "status": "drawn",
       "crestIds": [
-        "mitsume"
+        "mitsume",
+        "maru-ni-mitsume"
       ]
     },
     "20-R-2-1": {
@@ -3778,7 +3781,10 @@
       ]
     },
     "28-L-3-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kurusu"
+      ]
     },
     "28-L-3-2": {
       "status": "drawn",
@@ -4598,7 +4604,8 @@
     "33-L-2-3": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-goma"
+        "mitsu-goma",
+        "maru-ni-mitsu-goma"
       ]
     },
     "33-L-2-4": {
@@ -6596,8 +6603,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 885,
-      "missing": 329,
+      "drawn": 886,
+      "missing": 328,
       "held": 82
     },
     "frames": {
@@ -6741,8 +6748,8 @@
       },
       "28": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 7,
+        "drawn": 25,
+        "missing": 6,
         "held": 1
       },
       "29": {
@@ -7127,8 +7134,8 @@
       },
       "28L": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 3,
+        "drawn": 14,
+        "missing": 2,
         "held": 0
       },
       "29R": {

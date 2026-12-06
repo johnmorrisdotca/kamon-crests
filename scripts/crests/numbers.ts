@@ -984,5 +984,10 @@ export const NUMBERS: Record<string, number> = {
   "maru-ni-hinomaru-ogi": 981,
   "maru-ni-roku-mon-sen": 982,
   "maru-ni-fundo": 983,
-  "mitsu-kara-kan": 984,
+  "kurusu": 984,
+  "maru-ni-hitotsu-cha-no-mi": 985,
+  "maru-ni-itsutsu-choji": 986,
+  "maru-ni-mitsu-goma": 987,
+  "maru-ni-mitsume": 988,
+  "mitsu-kara-kan": 989,
 };
