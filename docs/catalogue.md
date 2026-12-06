@@ -120,7 +120,7 @@
 | 313 | `kikyo-cho` | 桔梗蝶 | Balloon flower butterfly | kikyo | combination | none | bellflower ×5, butterfly ×1 | 2052 |
 | 286 | `kokumochi-kikyo` | 石持ち桔梗 | Bellflower on a black disc | kikyo | combination | none | bellflower ×5, black-disc ×1 | 1704 |
 | 164 | `toki-kikyo` | 土岐桔梗 | Toki balloon flower | kikyo | house | none | bellflower ×5 | 1682 |
-| 18 | `juroku-yae-giku` | 十六八重表菊 | Sixteen-petal chrysanthemum | kiku | base | none | chrysanthemum ×16 | 3667 |
+| 18 | `juroku-yae-giku` | 十六八重表菊 | Sixteen-petal chrysanthemum | kiku | base | none | chrysanthemum ×16 | 3415 |
 | 784 | `hashiki-giku` | 葉敷き菊 | Chrysanthemum on leaves | kiku | form | ring-thin | chrysanthemum ×1 | 13540 |
 | 751 | `kiku-eda-maru` | 菊枝丸 | Chrysanthemum branch round | kiku | form | ring-thin | chrysanthemum ×1 | 7678 |
 | 750 | `kiku-no-maru` | 菊の丸 | Chrysanthemum round | kiku | form | ring-thread | chrysanthemum ×1 | 7699 |
@@ -129,7 +129,7 @@
 | 201 | `kiku-bishi` | 菊菱 | Chrysanthemum lozenge | kiku | form | none | chrysanthemum ×16 | 2647 |
 | 235 | `kiku-guruma` | 菊車 | Chrysanthemum wheel | kiku | form | none | chrysanthemum ×16 | 3084 |
 | 212 | `kokonoe-giku` | 九重菊 | Layered chrysanthemum | kiku | form | none | chrysanthemum ×16 | 6874 |
-| 19 | `maru-ni-kiku` | 丸に菊 | Chrysanthemum in a circle | kiku | form | ring-medium | chrysanthemum ×16 | 2013 |
+| 19 | `maru-ni-kiku` | 丸に菊 | Chrysanthemum in a circle | kiku | form | ring-medium | chrysanthemum ×16 | 2049 |
 | 200 | `ura-giku` | 裏菊 | Chrysanthemum seen from behind | kiku | form | none | chrysanthemum ×16 | 3071 |
 | 204 | `ura-kiku-bishi` | 裏菊菱 | Lozenge chrysanthemum from behind | kiku | form | none | chrysanthemum ×16 | 2807 |
 | 203 | `yae-uragiku` | 八重裏菊 | Double chrysanthemum from behind | kiku | form | none | chrysanthemum ×16 | 3336 |

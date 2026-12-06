@@ -228,8 +228,8 @@ at a time, and through the same scan's public-domain copy on Wikimedia Commons (
 | `tachibana`, `maru-ni-tachibana` | 20 | left page, third row, second column: たちばな |
 
 The chrysanthemum (`juroku-yae-giku`, `maru-ni-kiku`)
-is struck from its compass construction, by the book's own sixteen-division (十六割, frame 46, 紋割方之法) and checked
-against its 十六八重菊 (frame 40, right page, second row, third column). The paulownia (`gosan-no-kiri`,
+is struck from its compass construction, by the book's own sixteen-division (十六割, frame 46, 紋割方之法), and measured from its
+十六八重きく (frame 40, right page, second row, second column from the right) and 丸にきく (third row, second column from the right). The paulownia (`gosan-no-kiri`,
 `maru-ni-gosan-no-kiri`, `goshichi-no-kiri`) is no longer vectorised either: it is struck with compass and ruler, its proportions
 measured from frame 38 (left page, third row, first column: 丸に五三きり, its ring left out; right page, first row, first column:
 五七きり). Its spikes of florets and the veins of its leaves were measured from the same two cells (how high a spike stands, how many

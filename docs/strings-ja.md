@@ -862,7 +862,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `toki-kikyo` source, place | 右頁、一段目、右から四列目「土岐ききやう」 | right page, first row, fourth column from the right: 土岐ききやう |
 | `toki-kikyo` family | 土岐 (とき) | Toki |
 | `juroku-yae-giku` name | 十六八重表菊 (じゅうろくやえおもてぎく) | Sixteen-petal chrysanthemum |
-| `juroku-yae-giku` construction | 十六割で割り付けます。中心の小さな円のまわりに花弁を16枚すき間なく並べ、各花弁の両側を22.5度ずつ離した放射線に平行にとって隣との間に細い白線を残し、先は両側に接する円で丸く収めます。外周では表の花弁の先の間から、半枚ずらした後ろの16枚の丸い先をのぞかせます。 | The sixteen-division: sixteen petals packed edge to edge round a small centre disc, each petal's two sides parallel to spokes a sixteenth of a turn apart with a thin white line between neighbours, and each ending in a round tip, the circle that touches both sides; at the rim, between the front tips, show the round tips of sixteen petals behind, turned half a petal. |
+| `juroku-yae-giku` construction | 十六割で割り付けます。中心の小さな円のまわりに花弁を16枚すき間なく並べ、各花弁の両側を22.5度ずつ離した放射線に平行にとって隣との間に細い白線を残し、先は両側に接する円で丸く収めて、外の円まで届かせます。半枚ずらした後ろの16枚の花弁も同じ円まで届くので、表の花弁の先と先の間の切れ込みに、後ろの花弁の先だけがのぞきます。 | The sixteen-division: sixteen petals packed edge to edge round a small centre disc, each petal's two sides parallel to spokes a sixteenth of a turn apart with a thin white line between neighbours, and each ending in a round tip, the circle that touches both sides and reaches the outer circle. Sixteen petals behind, turned half a petal, reach the same circle, so only their tips show, in the notches between the front tips. |
+| `juroku-yae-giku` source, place | 右頁、二段目、右から二列目「十六八重きく」（寸法を測り、コンパスと定規で描いたもの） | right page, second row, second column from the right: 十六八重きく (measured, and drawn with compass and ruler) |
 | `juroku-yae-giku` family | 皇室 (こうしつ) | The Imperial House of Japan |
 | `hashiki-giku` name | 葉敷き菊 (はしきぎく) | Chrysanthemum on leaves |
 | `hashiki-giku` construction | 細い輪の内側から六枚の細い葉が立ち上がり、まっすぐな柄が輪の上部を覆う二十四枚の花びらを支えます。 | Six narrow leaves rise inside a thin ring. A straight stalk supports twenty-four petals that cover the upper rim. |
@@ -889,7 +890,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kokonoe-giku` construction | 先の丸い花びら十六枚ずつを、同じ放射線に沿って三重に並べます。内側の花びらの先に沿って小さな円弧を描き、白いすき間をあけます。 | Three visible rows of sixteen rounded petals share the same set of spokes. Small arcs at the tips of the inner rows leave scalloped white seams. |
 | `kokonoe-giku` source, place | 左頁、二段目、右から二列目「九重きく」 | left page, second row, second column from the right: 九重きく |
 | `maru-ni-kiku` name | 丸に菊 (まるにきく) | Chrysanthemum in a circle |
-| `maru-ni-kiku` construction | 十六割で並べた一重の花弁16枚を縮めて、直径の約10分の1の太さの輪の中に、狭く均一な隙間を残して収めます。 | A single row of sixteen petals, as the sixteen-division lays them out, scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it. |
+| `maru-ni-kiku` construction | 中心の小さな円のまわりに、十六割で並べた一重の花弁16枚を縮めて、直径の約10分の1の太さの輪の中に、狭く均一なすき間を残して収めます。 | A single row of sixteen petals, as the sixteen-division lays them out, round a small centre disc, scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it. |
+| `maru-ni-kiku` source, place | 右頁、三段目、右から二列目「丸にきく」（寸法を測り、コンパスと定規で描いたもの） | right page, third row, second column from the right: 丸にきく (measured, and drawn with compass and ruler) |
 | `ura-giku` name | 裏菊 (うらぎく) | Chrysanthemum seen from behind |
 | `ura-giku` construction | 先の丸い花びら十六枚を同じ長さで並べます。六つの角のあるがくと、二本の円弧で曲げた短い柄で、花を裏から見た形にします。 | Sixteen petals have the same reach and rounded tips. A six-point calyx and a short stalk curved on two compass arcs show the flower from behind. |
 | `ura-giku` source, place | 左頁、二段目、右から四列目「うらきく」 | left page, second row, fourth column from the right: うらきく |

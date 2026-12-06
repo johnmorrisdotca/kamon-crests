@@ -1371,11 +1371,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Sixteen-petal chrysanthemum · 十六八重表菊 (`juroku-yae-giku`)
 
-The sixteen-division: sixteen petals packed edge to edge round a small centre disc, each petal's two sides parallel to spokes a sixteenth of a turn apart with a thin white line between neighbours, and each ending in a round tip, the circle that touches both sides; at the rim, between the front tips, show the round tips of sixteen petals behind, turned half a petal.
+The sixteen-division: sixteen petals packed edge to edge round a small centre disc, each petal's two sides parallel to spokes a sixteenth of a turn apart with a thin white line between neighbours, and each ending in a round tip, the circle that touches both sides and reaches the outer circle. Sixteen petals behind, turned half a petal, reach the same circle, so only their tips show, in the notches between the front tips.
 
-十六割で割り付けます。中心の小さな円のまわりに花弁を16枚すき間なく並べ、各花弁の両側を22.5度ずつ離した放射線に平行にとって隣との間に細い白線を残し、先は両側に接する円で丸く収めます。外周では表の花弁の先の間から、半枚ずらした後ろの16枚の丸い先をのぞかせます。
+十六割で割り付けます。中心の小さな円のまわりに花弁を16枚すき間なく並べ、各花弁の両側を22.5度ずつ離した放射線に平行にとって隣との間に細い白線を残し、先は両側に接する円で丸く収めて、外の円まで届かせます。半枚ずらした後ろの16枚の花弁も同じ円まで届くので、表の花弁の先と先の間の切れ込みに、後ろの花弁の先だけがのぞきます。
 
-18 guides, 33 shapes, 35 steps.
+Measured: The 十六八重きく of the 1892 crest book (frame 40, right page, row 2, column 2 from the right), read along the sixteen petals' axes and the sixteen lines between them, in units where the flower's outer edge is 94 out: the front tips and the back tips both reach about 94 on average, so both are set on the layout circle, and the back tips show only beyond the two front tips beside them. The printed circle round the centre disc is 12.3 out, 0.13 of the reach: ours puts the middle of the white line round the disc there. The petals are laid out by the sixteen-division (十六割), each side parallel to a spoke, as in the published drawing. The book's flower is drawn freehand, about 4 of those units wider than it is tall; ours is round. A white line is the package's hair weight. Wikimedia Commons pictures were looked at for comparing only; no number is taken from them.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, right page, second row, second column from the right: 十六八重きく (measured, and drawn with compass and ruler) (右頁、二段目、右から二列目「十六八重きく」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-06.
+
+17 guides, 33 shapes, 32 steps.
 
 ## Chrysanthemum on leaves · 葉敷き菊 (`hashiki-giku`)
 
@@ -1475,9 +1479,13 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Chrysanthemum in a circle · 丸に菊 (`maru-ni-kiku`)
 
-A single row of sixteen petals, as the sixteen-division lays them out, scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.
+A single row of sixteen petals, as the sixteen-division lays them out, round a small centre disc, scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.
 
-十六割で並べた一重の花弁16枚を縮めて、直径の約10分の1の太さの輪の中に、狭く均一な隙間を残して収めます。
+中心の小さな円のまわりに、十六割で並べた一重の花弁16枚を縮めて、直径の約10分の1の太さの輪の中に、狭く均一なすき間を残して収めます。
+
+Measured: The 丸にきく of the 1892 crest book (frame 40, right page, row 3, column 2 from the right), read along the petals' axes and the lines between them, in units where the middle of the ring's outer printed line is 96.6 out: the printed circle round the centre disc is 10.5 out, 0.13 of the petals' reach as in 十六八重きく, where ours puts the middle of the white line round the disc. The book's petal tips touch the ring's inner line, 82.5 out, so its petals reach 0.85 of the ring's radius and its ring is 0.073 of the diameter between the middles of its lines; ours keeps the package's ring (0.087) and the white gap inside it, so its petals reach 0.79. The petals are the single row of the sixteen-division, a white line of the package's hair weight between them. No Wikimedia Commons picture of this crest was found.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, right page, third row, second column from the right: 丸にきく (measured, and drawn with compass and ruler) (右頁、三段目、右から二列目「丸にきく」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-06.
 
 16 guides, 18 shapes, 31 steps.
 

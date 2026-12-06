@@ -1,7 +1,7 @@
 // Crests of flowers seen from the front: plum, cherry, bellflower, wood sorrel, chrysanthemum.
 import { C0, CX, CY, Path, bearing, circle, polar } from "../construct/geo.ts";
 import type { Pt } from "../construct/geo.ts";
-import { RING_GAP } from "../construct/builder.ts";
+import { RING_GAP, WEIGHT } from "../construct/builder.ts";
 import { DEG, disc, onPage, toPath } from "../construct/compass.ts";
 import type { Placing, V } from "../construct/compass.ts";
 import { katabamiBuild as katabami3, kenKikyoBuild, kenKatabamiBuild, kikyoBuild as kikyo5, sakuraBuild as sakura5, yaeKikyoBuild, yaseKikyoBuild } from "./drawn/plain.ts";
@@ -388,17 +388,24 @@ const kikuPetal = (r0: number, tip: number, s: number): { path: Path; centre: nu
 };
 
 /**
+ * Where the white line round the centre disc runs, its middle as a share of the petals' reach, read from the 1892 crest book: the
+ * printed circle is 12.3 of 94 out in 十六八重きく (frame 40, right page, row 2, column 2 from the right) and 10.5 of 82.5 in 丸にきく
+ * (row 3, column 2 from the right).
+ */
+const KIKU_DISC = 0.13;
+
+/**
  * Sixteen-petal chrysanthemum, as the sixteen-division lays it out: sixteen petals packed edge to edge round a small centre disc, only
- * thin white lines between them, each widening from the centre to a round tip; for the double (八重) form, the round tips of sixteen
- * more petals behind show between the front tips at the rim.
+ * white lines of the package's hair weight between them, each widening from the centre to a round tip; for the double (八重) form, the
+ * round tips of sixteen more petals behind show in the notches between the front tips. As in the book, the front and the back tips reach
+ * the same circle, so only the part of a back tip beyond its two neighbours' tips shows.
  */
 const kikuBuild = (c: Parameters<(typeof umeBachi)["build"]>[0], reach: number, double: boolean): void => {
-  const s = 2.2;
-  const disc = reach * 0.118;
+  const s = WEIGHT.hair;
+  const disc = reach * KIKU_DISC - s / 2;
   const r0 = disc + s;
-  const frontTip = double ? reach * 0.9 : reach;
+  const frontTip = reach;
   c.guideCircle(C0, reach);
-  if (double) c.guideCircle(C0, frontTip);
   c.guideCircle(C0, disc);
   c.guideSpokes(16, KIKU_STEP / 2, reach);
   const front = kikuPetal(r0, frontTip, s);
@@ -429,6 +436,7 @@ const kikuBuild = (c: Parameters<(typeof umeBachi)["build"]>[0], reach: number, 
 
 export const jurokuYaeGiku = defineCrest({
   id: "juroku-yae-giku",
+  measured: "The 十六八重きく of the 1892 crest book (frame 40, right page, row 2, column 2 from the right), read along the sixteen petals' axes and the sixteen lines between them, in units where the flower's outer edge is 94 out: the front tips and the back tips both reach about 94 on average, so both are set on the layout circle, and the back tips show only beyond the two front tips beside them. The printed circle round the centre disc is 12.3 out, 0.13 of the reach: ours puts the middle of the white line round the disc there. The petals are laid out by the sixteen-division (十六割), each side parallel to a spoke, as in the published drawing. The book's flower is drawn freehand, about 4 of those units wider than it is tall; ours is round. A white line is the package's hair weight. Wikimedia Commons pictures were looked at for comparing only; no number is taken from them.",
   name: { en: "Sixteen-petal chrysanthemum", ja: "十六八重表菊" },
   reading: "じゅうろくやえおもてぎく",
   romaji: "jūroku yae omote-giku",
@@ -437,9 +445,10 @@ export const jurokuYaeGiku = defineCrest({
   families: [fam("The Imperial House of Japan", "皇室", "こうしつ")],
   aliases: ["imperial seal", "chrysanthemum seal", "kikka monsho", "kiku", "Kiku-mon", "Imperial Seal of Japan", "Chrysanthemum Seal"],
   construction: {
-    en: "The sixteen-division: sixteen petals packed edge to edge round a small centre disc, each petal's two sides parallel to spokes a sixteenth of a turn apart with a thin white line between neighbours, and each ending in a round tip, the circle that touches both sides; at the rim, between the front tips, show the round tips of sixteen petals behind, turned half a petal.",
-    ja: "十六割で割り付けます。中心の小さな円のまわりに花弁を16枚すき間なく並べ、各花弁の両側を22.5度ずつ離した放射線に平行にとって隣との間に細い白線を残し、先は両側に接する円で丸く収めます。外周では表の花弁の先の間から、半枚ずらした後ろの16枚の丸い先をのぞかせます。",
+    en: "The sixteen-division: sixteen petals packed edge to edge round a small centre disc, each petal's two sides parallel to spokes a sixteenth of a turn apart with a thin white line between neighbours, and each ending in a round tip, the circle that touches both sides and reaches the outer circle. Sixteen petals behind, turned half a petal, reach the same circle, so only their tips show, in the notches between the front tips.",
+    ja: "十六割で割り付けます。中心の小さな円のまわりに花弁を16枚すき間なく並べ、各花弁の両側を22.5度ずつ離した放射線に平行にとって隣との間に細い白線を残し、先は両側に接する円で丸く収めて、外の円まで届かせます。半枚ずらした後ろの16枚の花弁も同じ円まで届くので、表の花弁の先と先の間の切れ込みに、後ろの花弁の先だけがのぞきます。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 40, place: { en: "right page, second row, second column from the right: 十六八重きく (measured, and drawn with compass and ruler)", ja: "右頁、二段目、右から二列目「十六八重きく」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-06", measured: true },
   build(c) {
     kikuBuild(c, 96, true);
   },
@@ -447,6 +456,7 @@ export const jurokuYaeGiku = defineCrest({
 
 export const maruNiKiku = defineCrest({
   id: "maru-ni-kiku",
+  measured: "The 丸にきく of the 1892 crest book (frame 40, right page, row 3, column 2 from the right), read along the petals' axes and the lines between them, in units where the middle of the ring's outer printed line is 96.6 out: the printed circle round the centre disc is 10.5 out, 0.13 of the petals' reach as in 十六八重きく, where ours puts the middle of the white line round the disc. The book's petal tips touch the ring's inner line, 82.5 out, so its petals reach 0.85 of the ring's radius and its ring is 0.073 of the diameter between the middles of its lines; ours keeps the package's ring (0.087) and the white gap inside it, so its petals reach 0.79. The petals are the single row of the sixteen-division, a white line of the package's hair weight between them. No Wikimedia Commons picture of this crest was found.",
   name: { en: "Chrysanthemum in a circle", ja: "丸に菊" },
   reading: "まるにきく",
   romaji: "maru ni kiku",
@@ -455,9 +465,10 @@ export const maruNiKiku = defineCrest({
   families: [],
   aliases: ["kiku in ring"],
   construction: {
-    en: "A single row of sixteen petals, as the sixteen-division lays them out, scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.",
-    ja: "十六割で並べた一重の花弁16枚を縮めて、直径の約10分の1の太さの輪の中に、狭く均一な隙間を残して収めます。",
+    en: "A single row of sixteen petals, as the sixteen-division lays them out, round a small centre disc, scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.",
+    ja: "中心の小さな円のまわりに、十六割で並べた一重の花弁16枚を縮めて、直径の約10分の1の太さの輪の中に、狭く均一なすき間を残して収めます。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 40, place: { en: "right page, third row, second column from the right: 丸にきく (measured, and drawn with compass and ruler)", ja: "右頁、三段目、右から二列目「丸にきく」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-06", measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
     kikuBuild(c, inner - RING_GAP, false);
