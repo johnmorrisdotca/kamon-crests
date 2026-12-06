@@ -1,4 +1,6 @@
+import { SHINSEN_MONCHO } from "./books.ts";
 import { awaNoMaruBuild } from "./drawn/awa-sprays.ts";
+import { mitsuAwaBuild } from "./drawn/mitsu-awa.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
 
@@ -18,4 +20,23 @@ export const awaNoMaru = defineCrest({
     ja: "開いた円に沿って長い茎と葉を曲げます。小さく立った穂の上にほぼ水平の穂を置き、右側の葉先の間を白く残します。",
   },
   build: awaNoMaruBuild,
+});
+
+export const mitsuAwa = defineCrest({
+  id: "mitsu-awa",
+  name: { en: "Three millet heads", ja: "三つ粟" },
+  reading: "みつあわ",
+  romaji: "mitsu awa",
+  frame: "none",
+  motifs: [{ motif: "millet", count: 3, arrangement: "rows" }],
+  families: [],
+  aliases: ["三ッあわ", "three millet ears"],
+  construction: {
+    en: "Three upright loaves in one band: a tall one in the middle and a lower, wider one each side, each white inside with a half-round top. Each side loaf is wider below than above, and its band comes to a sharp spur on the outer edge where the two widths meet. Each half-round is a circle, the band's edge a circle a band's width further out; the spur is where two circles cross, each touching one of the band's outer sides. The middle loaf, the topmost, is drawn first, then the right one, then the right one mirrored to the left.",
+    ja: "一本の帯でつながった、立った三つの山形です。真ん中は高く、左右は低くて幅が広く、どれも中は白で上は半円です。左右の山は上より下が広く、その境目で帯の外の縁がとがって突き出します。半円はどれも一つの円で、帯の外の縁は帯の幅だけ大きい円です。とがった先は、帯の外の二つの辺にそれぞれ接する二つの円が交わるところです。いちばん高い真ん中の山を最初に作図し、次に右の山、最後に右の山を裏返して左に置きます。",
+  },
+  measured:
+    "From the cell, in its pixels (1.85 to a unit, the crest's middle at 209.5, 190, halfway between the side loaves and on the middle one's axis). The print draws each loaf as two lines about 10 pixels apart, middle to middle; ours inks the band from the outer edge of the outer line to the middle of the inner one, 6.5 wide. The whites of all three loaves are about 31 units across with half-round tops: the middle one from 72.2 down to 24.3 below the middle (ours 72 to 24), the side ones' tops at 22.2 (ours 22), their feet at 67.6 (ours 67.5), and their centres 37.6 and 37 either side (ours 37.5). The band's outer top over the middle stands at 78.9 (ours 78.5); under the middle loaf the band is about 7.6 wide, middle to middle (ours 6.5, so its lower edge is about 2 units higher than the print's). The two side loaves differ, and ours are one loaf mirrored, at about the mean of the two: the white's outer side above the spur stands 53.2 out on the left and 53.8 on the right (ours 53, the edge of its half-round top), below it 58.9 and 53.5 (ours 56.5); the band's outer side below the spur 65.3 and 58.9 (ours 63, so the right loaf's band stands up to 4.1 units outside the print's line there); the spur's tip 71.6 and 68.9 out, about 25 below the middle (ours 70). The spur's two flanks are circles chosen to touch the band's outer sides, 0.5 and 36.5 below the middle, and to pass through that tip, radius 35 above and 12 below: the print's upper flank on the left stands 61.6, 64.6 and 69.2 out at 10.8, 16.2 and 21.6 below the middle (ours 61, 63.2 and 66.6), and only the tip was measured for the lower one. The white's foot has corners of radius 8, about the print's (6 to 9). The white's step out at the spur is a flare (ours a circle of radius 8 touching the upper side, meeting the lower side 22.6 below the middle; the left loaf's print runs out more sharply, by up to 2.4 units). The side loaves' inner sides lean outwards by about 5 units over their height in the print (ours upright at 22), so the paper between the two side loaves, under the middle one, is 31 wide in ours, between the bands' outer edges, where the print's widens from 35 to 40 going down.",
+  source: { ...SHINSEN_MONCHO, frame: 35, place: { en: "right page, fourth row, third column from the right: 三ッあわ", ja: "右頁、四段目、右から三列目「三ッあわ」" }, read: "2026-12-06", measured: true },
+  build: mitsuAwaBuild,
 });

@@ -2454,7 +2454,10 @@
       "status": "missing"
     },
     "20-L-1-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "yae-muko-tachibana"
+      ]
     },
     "20-L-1-4": {
       "status": "missing"
@@ -4766,7 +4769,10 @@
       ]
     },
     "35-R-4-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-awa"
+      ]
     },
     "35-R-4-4": {
       "status": "missing"
@@ -6460,8 +6466,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 849,
-      "missing": 364,
+      "drawn": 851,
+      "missing": 362,
       "held": 83
     },
     "frames": {
@@ -6557,8 +6563,8 @@
       },
       "20": {
         "cells": 32,
-        "drawn": 18,
-        "missing": 14,
+        "drawn": 19,
+        "missing": 13,
         "held": 0
       },
       "21": {
@@ -6647,8 +6653,8 @@
       },
       "35": {
         "cells": 32,
-        "drawn": 16,
-        "missing": 14,
+        "drawn": 17,
+        "missing": 13,
         "held": 2
       },
       "36": {
@@ -6895,8 +6901,8 @@
       },
       "20L": {
         "cells": 16,
-        "drawn": 2,
-        "missing": 14,
+        "drawn": 3,
+        "missing": 13,
         "held": 0
       },
       "21R": {
@@ -7069,8 +7075,8 @@
       },
       "35R": {
         "cells": 16,
-        "drawn": 6,
-        "missing": 10,
+        "drawn": 7,
+        "missing": 9,
         "held": 0
       },
       "35L": {

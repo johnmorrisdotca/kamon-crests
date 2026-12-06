@@ -40,6 +40,10 @@ All notable changes to this project are written here. The format follows
 
 - **五つ雪輪 (`itsutsu-yukiwa`).** A snow ring of five: a band about a round of white, its outer edge in five big bumps and five small ones, a small white round in each big bump. Measured from frame 15 of the 1892 crest book.
 
+- **八重向こう橘 (`yae-muko-tachibana`).** A double tachibana seen from the front: six pointed petals round a plain disc, a white rib in each, three short white marks on the disc for the calyx. Measured from frame 20 of the 1892 crest book.
+
+- **三つ粟 (`mitsu-awa`).** Three millet heads: three upright loaves in one band, the middle one tall, the two at the sides lower and wider below, each side one with a sharp spur on its outer edge. Measured from frame 35 of the 1892 crest book.
+
 ### Changed
 
 - **The clematis family's base form is now 鉄線 (`tessen`), the plain six-petal clematis,** in place of 八重鉄線 (`yae-tessen`). The family's crests are listed and described from the plain form; no drawing changes.

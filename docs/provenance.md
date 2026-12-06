@@ -251,6 +251,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 85 guides, 3 shapes, 116 steps.
 
+## Three millet heads · 三つ粟 (`mitsu-awa`)
+
+Three upright loaves in one band: a tall one in the middle and a lower, wider one each side, each white inside with a half-round top. Each side loaf is wider below than above, and its band comes to a sharp spur on the outer edge where the two widths meet. Each half-round is a circle, the band's edge a circle a band's width further out; the spur is where two circles cross, each touching one of the band's outer sides. The middle loaf, the topmost, is drawn first, then the right one, then the right one mirrored to the left.
+
+一本の帯でつながった、立った三つの山形です。真ん中は高く、左右は低くて幅が広く、どれも中は白で上は半円です。左右の山は上より下が広く、その境目で帯の外の縁がとがって突き出します。半円はどれも一つの円で、帯の外の縁は帯の幅だけ大きい円です。とがった先は、帯の外の二つの辺にそれぞれ接する二つの円が交わるところです。いちばん高い真ん中の山を最初に作図し、次に右の山、最後に右の山を裏返して左に置きます。
+
+Measured: From the cell, in its pixels (1.85 to a unit, the crest's middle at 209.5, 190, halfway between the side loaves and on the middle one's axis). The print draws each loaf as two lines about 10 pixels apart, middle to middle; ours inks the band from the outer edge of the outer line to the middle of the inner one, 6.5 wide. The whites of all three loaves are about 31 units across with half-round tops: the middle one from 72.2 down to 24.3 below the middle (ours 72 to 24), the side ones' tops at 22.2 (ours 22), their feet at 67.6 (ours 67.5), and their centres 37.6 and 37 either side (ours 37.5). The band's outer top over the middle stands at 78.9 (ours 78.5); under the middle loaf the band is about 7.6 wide, middle to middle (ours 6.5, so its lower edge is about 2 units higher than the print's). The two side loaves differ, and ours are one loaf mirrored, at about the mean of the two: the white's outer side above the spur stands 53.2 out on the left and 53.8 on the right (ours 53, the edge of its half-round top), below it 58.9 and 53.5 (ours 56.5); the band's outer side below the spur 65.3 and 58.9 (ours 63, so the right loaf's band stands up to 4.1 units outside the print's line there); the spur's tip 71.6 and 68.9 out, about 25 below the middle (ours 70). The spur's two flanks are circles chosen to touch the band's outer sides, 0.5 and 36.5 below the middle, and to pass through that tip, radius 35 above and 12 below: the print's upper flank on the left stands 61.6, 64.6 and 69.2 out at 10.8, 16.2 and 21.6 below the middle (ours 61, 63.2 and 66.6), and only the tip was measured for the lower one. The white's foot has corners of radius 8, about the print's (6 to 9). The white's step out at the spur is a flare (ours a circle of radius 8 touching the upper side, meeting the lower side 22.6 below the middle; the left loaf's print runs out more sharply, by up to 2.4 units). The side loaves' inner sides lean outwards by about 5 units over their height in the print (ours upright at 22), so the paper between the two side loaves, under the middle one, is 31 wide in ours, between the bands' outer edges, where the print's widens from 35 to 40 going down.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, right page, fourth row, third column from the right: 三ッあわ (右頁、四段目、右から三列目「三ッあわ」); public domain (保護期間満了); read 2026-12-06.
+
+27 guides, 3 shapes, 41 steps.
+
 ## Three ginkgo leaves · 三つ銀杏 (`mitsu-icho`)
 
 Three fan-shaped leaves a third of a turn apart round a hub, filling a circle. Thirty equal small circles on one circle make the wavy edge. Between the leaves, three white lenses run from the hub to the edge, each two equal arcs. Each leaf has a ruled middle vein, an arc vein each side of it, and two small curls where its edge rolls into a loop.
@@ -2510,6 +2522,18 @@ Measured: The outer boughs in the print run from the top point nearly to the foo
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, third row, first column from the right: 橘くづし (左頁、三段目、右から一列目「橘くづし」); public domain (保護期間満了); read 2026-11-26.
 
 69 guides, 7 shapes, 119 steps.
+
+## Double tachibana from the front · 八重向こう橘 (`yae-muko-tachibana`)
+
+Six pointed petals round a plain disc, each with a white rib from the disc nearly to its tip, and three short white arcs on the disc for the calyx. A petal is the lens two circles of one width share; each circle's centre is found with the compass set at that width on the petal's tip, where it cuts a circle about the crest's centre. Each petal lies over the next one clockwise, a white line clear of it, so one petal is drawn and stepped round six times, clockwise. The three marks are cut into the one disc.
+
+無地の丸のまわりに、とがった花びらを六枚並べます。花びらには丸から先の近くまで白い筋を入れ、丸の上には萼を表す短い白い弧を三つ入れます。花びらは同じ幅の二つの円が重なるレンズ形です。それぞれの円の中心は、コンパスをその幅に開いて花びらの先に当て、家紋の中心のまわりの円と交わるところに取ります。どの花びらも時計回りに次の花びらの上に重なり、白い線一本分あけるので、一枚を作図して時計回りに六回まわして置きます。三つの印は、一枚の丸の中に白く抜きます。
+
+Measured: From the cell, in its pixels (1.656 to a unit, the petals' tips on the layout circle). The disc's line is a circle 74.3 pixels about its centre, 44.9 units (ours: the white line round the disc runs from 43.5 to 46). The six ribs stand at 1, 62, 124, 180, 245 and 304 degrees, within 5 degrees of exact sixths (ours on them), and the tips at 157 to 160.5 pixels out (ours all on the layout circle). The half-width of a petal, the mean of the six, is 25.5 degrees at 115 pixels out, 18.3 at 125, 11.7 at 135 and 5.6 at 145; taking the print's lines to be 1.8 units wide, the circle through the tip that best fits those edges, and the line between the petals at 95 and 105 pixels out, has a radius of 83.5 and stands 52.5 from the centre (ours 82, struck from the tip where it cuts a circle of 52, the nearest whole widths that fit as well: the error is within half a percent of the best fit's); ours is then within 2 degrees of the mean edge from 63 units out to the tip, and the top and bottom petals of the print are about 2 degrees wider than ours and the four side petals about 2 degrees narrower, so near their tips our four side petals stand up to about 3 units outside the print's line on the side facing the notch between them. Near the disc the petals run into each other; in four of the five places where it can be seen, the line between two petals is the edge of the one counter-clockwise, so ours lays each petal over the next one clockwise (in the print the top petal also lies over the one to its left). The three marks on the disc bow towards the centre, about 12 units out and 30 units long, at about 0, 112 and 248 degrees (ours on thirds), each about a circle of radius 21. The print's lines are about 3 pixels wide, 1.8 units; ours are white lines 2.5 wide, the package's usual weight, 0.7 heavier. The label writes the name 八重向ふ立ばな, with 立ばな for たちばな; ours writes it 橘, as the package's other tachibana crests do, and keeps the label as an alias.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, first row, third column from the right: 八重向ふ立ばな (左頁、一段目、右から三列目「八重向ふ立ばな」); public domain (保護期間満了); read 2026-12-06.
+
+21 guides, 7 shapes, 39 steps.
 
 ## Tachibana orange in a circle · 丸に橘 (`maru-ni-tachibana`)
 
