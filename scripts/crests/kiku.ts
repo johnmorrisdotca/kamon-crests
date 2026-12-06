@@ -250,7 +250,7 @@ export const mitsuKikuBishi = defineCrest({
   frame: "none",
   motifs: [{ motif: "chrysanthemum", count: 3, arrangement: "radial" }],
   families: [],
-  aliases: ["三ッきくひし"],
+  aliases: ["三ッきくひし", "三つ盛り菊菱", "mitsumori kiku bishi"],
   construction: {
     en: "Three flower lozenges fit together on a triangle. Each one has sixteen rounded petals, with a round centre and the longest petals on its broad axis.",
     ja: "菱形の菊を三つ、三角形を作るように組み合わせます。それぞれ丸い中心を先の丸い花びら十六枚で囲み、菱の長い軸に沿う花びらを最も長くします。",
