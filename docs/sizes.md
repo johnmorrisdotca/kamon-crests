@@ -27,10 +27,10 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `mitsuba-kaji-no-ha` | 10847 | many fine details |
 | `daki-kaji-no-ha` | 8449 | many fine details |
 | `hosowa-ni-mitsu-kaji` | 11097 | many fine details |
-| `mitsu-gashiwa` | 9911 | scalloped leaves with fine veins cut out: many curves |
+| `mitsu-gashiwa` | 11757 | scalloped leaves with fine veins cut out: many curves |
 | `imo-kashiwa` | 6174 | many fine details |
 | `tsuru-gashiwa` | 8496 | scalloped leaves with fine veins cut out: many curves |
-| `maru-ni-mitsu-gashiwa` | 10051 | scalloped leaves with fine veins cut out: many curves |
+| `maru-ni-mitsu-gashiwa` | 11895 | scalloped leaves with fine veins cut out: many curves |
 | `hosowa-ni-imo-kashiwa` | 6314 | many fine details |
 | `maru-ni-karahana-fusen-ryo` | 8677 | many fine details |
 | `kikyo-no-chiru-eda` | 9765 | many fine details |
