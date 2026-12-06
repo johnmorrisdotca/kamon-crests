@@ -1,6 +1,7 @@
 // Crests of plain discs, bars, lozenges and well curbs, each set out in its own frame: the centre at (0, 0), x to the right, y up,
-// and the crest's outermost circle at 100. Their proportions were measured from public pictures of the crests (never traced):
-// the sources are named beside each build and in docs/provenance.md.
+// and the crest's outermost circle at 100. Each build takes its proportions from the crest that calls it: some are measured
+// from the crest's own cell in the crest book of 1892, some from a public picture (never traced). Which one is named in each
+// crest's own note and in docs/provenance.md; the defaults written here are the older, picture-measured ones.
 import type { Builder } from "../../construct/builder.ts";
 import { C0, CX, CY, Path, R } from "../../construct/geo.ts";
 import { DEG, carve, disc, lineLine, onPage, rotated, seg, toPath } from "../../construct/compass.ts";

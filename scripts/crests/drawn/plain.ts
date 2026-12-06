@@ -1,5 +1,6 @@
 // Crests of plain compass-and-ruler shapes, each set out in its own frame: the centre at (0, 0), x to the right, y up, and the
-// layout circle at 100. Their proportions were checked against the crest book of 1892 (伊呂波分新撰紋帳) and pictures of the crests.
+// layout circle at 100. Each crest's own note says whether its proportions are measured from its cell in the crest book of 1892
+// (伊呂波分新撰紋帳) or from a picture; a build's defaults are the older ones, and a crest measured from its cell passes its own.
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
 import { DEG, arcA, carve, carveWhere, circleCircle, circleThrough, disc, inside, lineCircle, mirrored, nearest, onPage, reversed, rotated, seg, shortArc, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
