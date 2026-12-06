@@ -3955,15 +3955,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Crossed hawk feathers in a melon · 瓜に違い鷹の羽 (`uri-ni-chigai-takanoha`)
 
-Set five lobes and their hooked bands around the centre. Inside them cross two ruled feathers at right angles, with the upper-right feather in front and the white shaft lines and chevrons kept narrow.
+Set five lobes and their hooked bands around the centre. Inside them cross two feathers at right angles at their middles, each half a right angle from upright, the one whose tip is at the upper right in front. A feather is two ruled sides and two half circles of its own width. Its shaft is two white lines, and comes out past the quill end as a short bar. Two bars of three white chevrons cross it, their arms upright and level on the page, and two white arcs of down follow the quill end inside it.
 
-中心のまわりに丸い裂片を五つ置き、内側に両端が巻いた帯を添えます。その中に、定規で引いた二枚の羽を直角に交差させます。右上へ向く羽を手前にし、羽軸と山形の白線を細く残します。
+中心のまわりに丸い裂片を五つ置き、内側に両端が巻いた帯を添えます。その中に、二枚の鷹の羽を真ん中で直角に交差させ、それぞれ垂直から45度傾け、先が右上を向く羽を手前にします。羽は、定規で引いた二本の辺と、羽と同じ幅の半円二つでできます。羽軸は二本の白線で表し、根元の外へ短い棒となって出ます。斑は二か所で、それぞれ三本の白い山形です。山形の腕は、紙面の縦と横に合わせます。根元の内側に、根元の円に沿った白い弧を二本、綿毛として抜きます。
 
-Measured: The crossed feathers occupy just under half of the width of the five-lobed frame. The front shaft runs from the lower left toward the upper right. The five hooked bands follow the same arrangement as the plum bowl in the cell below.
+Measured: The feathers are measured from 違鷹 in frame 21 of the 1892 crest book (right page, fourth row, first column from the right), and their size and place from this crest's own cell, 瓜ニ違鷹 in frame 28 (right page, first row, second column from the right). In that cell the pair is about 240 pixels of the frame from shaft end to shaft end, too small to read a feather's lines from: what can be read there, a feather about 97 wide in hundredths of half its length, two bars of about three chevrons at half a right angle and a quill end of three lines, agrees with 違鷹 (93 to 95 wide, two bars of three chevrons, a quill end of three lines), so the pair is drawn with 違鷹's numbers, which are given in full in that crest's note. From this cell: the shafts cross at the middle of the frame, half a right angle from upright, the feather whose tip is at the upper right in front, and the shaft ends stand 0.51 of the frame's outer radius from the middle, drawn 49 on the 96-radius layout. At that size the feathers' white lines are 0.82 wide on the page. The five lobes and their hooked bands follow the same arrangement as the plum bowl in the cell below.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 28, right page, row 1, second column from the right: 瓜ニ違鷹 (measured, and drawn with compass and ruler) (右頁、一段目、右から二列目「瓜ニ違鷹」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 28, right page, row 1, second column from the right: 瓜ニ違鷹 (measured, and drawn with compass and ruler) (右頁、一段目、右から二列目「瓜ニ違鷹」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-06.
 
-88 guides, 7 shapes, 115 steps.
+92 guides, 7 shapes, 114 steps.
 
 ## Sword melon · 剣瓜 (`ken-uri`)
 
@@ -4547,27 +4547,27 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Crossed hawk feathers in a solid disc · 石持ち違い鷹の羽 (`kokumochi-chigai-takanoha`)
 
-Strike a solid disc and rule two crossed feathers in it. Leave the feathers white and keep the diagonal bars and shaft lines in ink. The front feather interrupts the one behind.
+A solid disc with two crossed feathers left white in it, crossed at right angles at the disc's middle, each half a right angle from upright, the one whose tip is at the upper right in front. A feather is two ruled sides and two half circles of its own width, its tip and the end of its shaft just inside the disc's edge. The shaft is two black lines, and two bars of four black chevrons cross the feather, their arms upright and level on the page. The quill end's circle is struck three more times inside the feather, as three black arcs of down.
 
-地の円を打ち、交差する二枚の鷹の羽を引きます。羽を白く抜き、斜めの筋と軸の線を黒く残します。手前の羽が奥の羽を分けます。
+黒い円の中に、二枚の鷹の羽を白く抜きます。羽は円の真ん中で直角に交差させ、それぞれ垂直から45度傾け、先が右上を向く羽を手前にします。羽は、定規で引いた二本の辺と、羽と同じ幅の半円二つでできます。羽先と羽軸の端は、円のふちのすぐ内側に置きます。羽軸は二本の黒い線で表します。斑は二か所で、それぞれ四本の黒い山形です。山形の腕は、紙面の縦と横に合わせます。根元の円を羽の内側にあと三回描き、その三本の弧を、綿毛として黒い線で入れます。
 
-Measured: On the 96-radius layout the crossed vanes reach about 84 units from the centre. The feather count, crossing and striped fields agree with the published crossed pair from the same spread. The tips, quills and diagonal groups of lines follow the crossing in the print. 石持 marks the solid field.
+Measured: Measured from 石持違鷹 in frame 21 of the 1892 crest book (right page, third row, second column from the right), at the frame's full size. The book prints the crest in outline: a circle with the crossed pair in it. 石持 names a solid disc, so the disc is drawn black, the feathers white, and each of the book's lines inside the feathers as a black line of the package's hair weight, 1.6 on the page. The unit is a hundredth of the disc's radius, 1.49 pixels of the frame. The two shafts cross at the disc's middle, half a right angle from upright, the feather whose tip is at the upper right in front. The numbers are read from that feather. It is 94 to 95 wide with straight sides and round ends: half its width is drawn 47 and each end a half circle of that radius. Its tip stands 97 from the crossing and its quill end 90, and the shaft runs on past the quill end to 97, so tips and shaft ends stand just inside the disc's edge as in the book. The quill end's circle is struck three more times inside the feather, 6.5 apart, as three lines of down that stop a tenth short of the sides. The shaft is two lines 7 apart; in the book it lies 2 to 4 off the feather's middle, and it is drawn on the middle. Each of the two bars is four chevrons with their points on the shaft 10 apart, 22 to 52 from the crossing on either side of it, their arms at half a right angle to the shaft, so upright and level on the page. The book's bars have three or four lines and stand 9 to 11 apart: drawn four and 10. A black line of the same weight parts the feather behind from the one in front.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, third row, second column from the right: 石持違鷹 (右頁、三段目、右から二列目「石持違鷹」); public domain (保護期間満了); read 2026-11-27.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, third row, second column from the right: 石持違鷹 (右頁、三段目、右から二列目「石持違鷹」); public domain (保護期間満了); read 2026-12-06.
 
-69 guides, 1 shapes, 81 steps.
+86 guides, 1 shapes, 95 steps.
 
 ## Three crossed hawk feathers · 三枚違い鷹の羽 (`sanmai-chigai-takanoha`)
 
-One feather stands upright above an inclined pair. Each vane ends in two compass rounds and has a white line on either side of its shaft. The white parting at the crossing shows which feather is in front.
+One feather stands upright in front of two that cross behind it at its middle, each 28 degrees from level, tips up; of those two, the one whose tip is at the upper right lies over the other. A feather is two ruled sides and two arcs that are nearly half circles. Its shaft is two white lines, and on the two feathers behind it comes out past the quill end as a short bar. Two bars of three white chevrons cross each feather, their points on the shaft and their arms rising towards the tip. The quill end's arc is struck twice more inside the feather, as two white arcs of down. A white line parts each feather from the one over it.
 
-二枚の斜めの羽の前に一枚を立てます。羽の両端は円弧とし、羽軸の左右に白い筋を入れます。交差に細い白を残して前後を示します。
+真ん中で交差する二枚の羽の前に、一枚の羽を立てます。後ろの二枚は、水平から28度ずつ傾けて先を上に向け、先が右上を向く羽を上に重ねます。羽は、定規で引いた二本の辺と、半円に近い二つの弧でできます。羽軸は二本の白線で表し、後ろの二枚では根元の外へ短い棒となって出ます。斑は二か所で、それぞれ三本の白い山形を、頂点を羽軸の上に置き、腕を羽先のほうへ上げて入れます。根元の弧を羽の内側にあと二回描き、その二本の弧を綿毛として白く抜きます。重なるところには、細い白線を残します。
 
-Measured: The vertical feather occupies the centre and reaches both ends of the layout. The two diagonal axes, balanced from the print, slope 24 degrees from horizontal.
+Measured: Measured from 三枚ちがひ鷹 in frame 21 of the 1892 crest book (right page, first row, fourth column from the right), at the frame's full size. The book prints the crest in outline; each of its lines is drawn here as a white line in black feathers, of the package's hair weight, 1.6 on the page. The unit is a hundredth of half the upright feather's length, 1.52 pixels of the frame. The numbers are read from the upright feather, the only one in full view: 72 wide with straight sides, half its width drawn 36, and each end an arc of radius 38, nearly a half circle. The quill end's arc is struck twice more inside the feather, 8 apart, as two white lines of down that stop a tenth short of the sides. The shaft is two lines 9 apart from end to end. Two bars of three chevrons cross it, their points on the shaft 40, 48 and 55 above the middle and 27, 35 and 43 below it, their arms rising 0.6 towards the tip for each unit out. The two feathers behind cross at the same middle; what shows of them agrees with the upright feather, so they are drawn as the same feather. Their shafts lie 25 to 29 degrees from level in the book: drawn 28, both alike. Their shafts run 10 past their quill ends as bars, to 110 from the middle, the crest's farthest reach; the upright feather's shaft ends with the feather. Beside the upright feather, where the two overlap, the chevrons of the one whose tip is at the upper right run on across the other and the other's stop at its edge, so that one is drawn over the other.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, first row, fourth column from the right: 三枚ちがひ鷹 (右頁、一段目、右から四列目「三枚ちがひ鷹」); public domain (保護期間満了); read 2026-11-27.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, first row, fourth column from the right: 三枚ちがひ鷹 (右頁、一段目、右から四列目「三枚ちがひ鷹」); public domain (保護期間満了); read 2026-12-06.
 
-120 guides, 3 shapes, 131 steps.
+114 guides, 3 shapes, 126 steps.
 
 ## Crossed hawk feathers in a circle · 丸に違い鷹の羽 (`maru-ni-chigai-takanoha`)
 
@@ -4583,13 +4583,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## One hawk feather in a circle · 丸に一つ鷹の羽 (`maru-ni-hitotsu-takanoha`)
 
-One hawk feather standing upright, tip up, inside a ring about a tenth of the diameter thick: the feather of the crossed pair, turned to stand.
+One hawk feather standing upright, tip up, inside a ring about a tenth of the diameter thick. The feather is two ruled sides and two arcs a little flatter than half circles. Its shaft is two white lines from end to end. A bar of three white chevrons crosses it above the middle and a bar of four below, their points on the shaft and their arms rising towards the tip. The quill end's arc is struck twice more inside the feather, as two white arcs of down.
 
-直径の約10分の1の太さの輪の内側に、鷹の羽を一枚、先を上にして立てます。羽は違い鷹の羽の一枚を、立てたものです。
+直径の約10分の1の太さの輪の内側に、鷹の羽を一枚、先を上にして立てます。羽は、定規で引いた二本の辺と、半円より少し平たい二つの弧でできます。羽軸は、端から端まで通る二本の白線で表します。斑は二か所で、真ん中より上に三本、下に四本の白い山形を、頂点を羽軸の上に置き、腕を羽先のほうへ上げて入れます。根元の弧を羽の内側にあと二回描き、その二本の弧を綿毛として白く抜きます。
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, second row, second column counted from the right: 丸に一本鷹 (右頁、二段目、右から二列目「丸に一本鷹」); public domain (保護期間満了); read 2026-11-25.
+Measured: Measured from 丸に一本鷹 in frame 21 of the 1892 crest book (right page, second row, second column from the right), at the frame's full size. The book prints the crest in outline; each of its lines is drawn here as a white line in black feathers, 1.26 wide on the page: the package's hair weight, 1.6, at the size the feather has inside the ring. The unit is a hundredth of the radius of the book's ring, 1.5 pixels of the frame. The feather stands upright, 172 long and 83 wide: half its width is drawn 41.5, with straight sides. Its tip is an arc of radius 46 and its quill end an arc of radius 42.5, each a little flatter than a half circle, so the sides meet them at a small corner as in the book. The quill end's arc is struck twice more inside the feather, 4 and 8 nearer the tip, as two white lines of down that stop a tenth short of the sides. The shaft is two lines 9 apart from end to end; it does not run out past the quill end. A bar of three chevrons crosses the feather above its middle and a bar of four below it, their points on the shaft 8.5 apart: 28, 36.5 and 45 above the middle, and 21.5, 30, 38.5 and 47 below it. Their arms rise 0.6 towards the tip for each unit out. The ring is the package's, much heavier than the thin ring the book draws. In the book the feather nearly touches its ring; here it stands the package's usual white line inside the heavier ring, so it is smaller in the ring than the book's.
 
-46 guides, 2 shapes, 63 steps.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, second row, second column counted from the right: 丸に一本鷹 (右頁、二段目、右から二列目「丸に一本鷹」); public domain (保護期間満了); read 2026-12-06.
+
+50 guides, 2 shapes, 63 steps.
 
 ## Embracing hawk feathers · 抱き鷹の羽 (`daki-takanoha`)
 
@@ -4605,13 +4607,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Two hawk feathers side by side in a circle · 丸に並び鷹の羽 (`maru-ni-narabi-takanoha`)
 
-Two hawk feathers standing upright side by side, tips up, inside a ring about a tenth of the diameter thick, each the feather of the crossed pair, turned to stand.
+Two hawk feathers standing upright side by side, tips up, a narrow white apart, inside a ring about a tenth of the diameter thick. Each feather is two ruled sides, a flat arc at the tip and a flatter one at the quill end. Its shaft is two white lines, and comes out past the quill end as a short bar. Two bars of three white chevrons cross it, their points on the shaft and their arms rising towards the tip. One white arc of down follows the quill end inside it.
 
-直径の約10分の1の太さの輪の内側に、鷹の羽を二枚、先を上にして並べて立てます。羽はどちらも、違い鷹の羽の一枚を立てたものです。
+直径の約10分の1の太さの輪の内側に、鷹の羽を二枚、先を上にして、細い白をあけて並べて立てます。羽は、定規で引いた二本の辺と、羽先の平たい弧、根元のさらに平たい弧でできます。羽軸は二本の白線で表し、根元の外へ短い棒となって出ます。斑は二か所で、それぞれ三本の白い山形を、頂点を羽軸の上に置き、腕を羽先のほうへ上げて入れます。根元の内側に、根元の弧に沿った白い弧を一本、綿毛として抜きます。
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, second row, first column counted from the right: 丸に二本鷹 (右頁、二段目、右から一列目「丸に二本鷹」); public domain (保護期間満了); read 2026-11-25.
+Measured: Measured from 丸に二本鷹 in frame 21 of the 1892 crest book (right page, second row, first column from the right), at the frame's full size. The book prints the crest in outline; each of its lines is drawn here as a white line in black feathers, 1.26 wide on the page: the package's hair weight, 1.6, at the size the feathers have inside the ring. The unit is a hundredth of the radius of the book's ring, 1.5 pixels of the frame. The book's two feathers are 65 and 54 wide and lean a little; they are drawn alike and upright, 60 wide, the mean, their shafts 32 either side of the middle, which leaves 4 between them. Each is 133 long from tip to quill end. The tip is a flat arc of radius 41 and the quill end a flatter one of radius 78, with one white line of down 4 inside it that stops a tenth short of the sides. The shaft is two lines 7 apart, and runs 10 past the quill end as a bar. Two bars of three chevrons cross the feather, their points on the shaft 8.5 apart above the feather's middle (2, 10.5 and 19) and 8 apart below it (29.5, 37.5 and 45.5), their arms rising 0.65 towards the tip for each unit out. The ring is the package's, much heavier than the thin ring the book draws, so the pair is smaller in it than the book's: its farthest points, the outer corners of the quill ends, stand the package's usual white line inside the ring.
 
-50 guides, 3 shapes, 68 steps.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, second row, first column counted from the right: 丸に二本鷹 (右頁、二段目、右から一列目「丸に二本鷹」); public domain (保護期間満了); read 2026-12-06.
+
+49 guides, 3 shapes, 63 steps.
 
 ## Floating-line hawk feathers · 浮線鷹の羽 (`fusen-takanoha`)
 
@@ -4627,39 +4631,39 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Three hawk feathers in a circle · 丸に三枚鷹の羽 (`maru-ni-sanmai-takanoha`)
 
-One feather stands upright over a round pierced hub. Two matching feathers open below it at equal angles inside the ring, each ruled shaft dividing a round-ended vane.
+Three short hawk feathers grow from a small round middle inside a ring about a tenth of the diameter thick, a third of a turn apart, the first upright. A feather is two ruled sides and two half circles of its own width, its foot resting on the round middle. Its shaft is two white lines, and three bars of two, three and two white chevrons cross it, their points on the shaft and their arms rising towards the tip. The round middle has a white dot at its centre, and a white line parts it from the feathers.
 
-穴のある丸い中心の上に一枚の羽を立て、下の二枚を左右同じ角度に開きます。輪の中で羽の両端を丸くし、軸をまっすぐ通します。
+直径の約10分の1の太さの輪の内側に、小さな丸い中心から短い鷹の羽を三枚、3分の1回転ずつ向きを変えて置き、一枚目をまっすぐ上に立てます。羽は、定規で引いた二本の辺と、羽と同じ幅の半円二つでできます。羽の根元は丸い中心に接します。羽軸は二本の白線で表します。斑は三か所で、二本、三本、二本の白い山形を、頂点を羽軸の上に置き、腕を羽先のほうへ上げて入れます。丸い中心の真ん中に白い点を置き、羽との間に細い白線を残します。
 
-Measured: The vanes extend out from a round hub in three directions spaced 120 degrees apart. The three oval ends keep an even white clearance inside the ring.
+Measured: Measured from 丸に三枚たか in frame 21 of the 1892 crest book (right page, second row, third column from the right), at the frame's full size. The book prints the crest in outline; each of its lines is drawn here as a white line in black feathers, 1.26 wide on the page: the package's hair weight, 1.6, at the size the feathers have inside the ring. The unit is a hundredth of the feathers' reach from the middle, 1.24 pixels of the frame; the book's ring is 125 in its outer radius and 104 in its inner. The numbers are read from the top feather. It is short and round, 58 wide: half its width is drawn 29 and each end a half circle of that radius, the tip's about a point 71 from the middle and the foot's about a point 44 from it, so the foot rests on the round middle. The book's feather is a little narrower at the foot than at the tip; it is drawn the same at both. The shaft is two lines 5 apart from the round middle to the tip. Three bars cross it, of two, three and two chevrons, their points on the shaft 21 and 29, 46, 55 and 64, and 80 and 88 from the middle, their arms rising 0.5 towards the tip for each unit out. The round middle is 14.5 in radius; the book draws it as a circle with a dot, drawn here black with a white dot of radius 3.5 and a white line round it. The three feathers are drawn alike, a third of a turn apart, the first upright. The ring is the package's, much heavier than the thin ring the book draws; the tips stand the package's usual white line inside it, a little nearer the ring than the book's.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, second row, third column from the right: 丸に三枚たか (右頁、二段目、右から三列目「丸に三枚たか」); public domain (保護期間満了); read 2026-11-27.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, second row, third column from the right: 丸に三枚たか (右頁、二段目、右から三列目「丸に三枚たか」); public domain (保護期間満了); read 2026-12-06.
 
-49 guides, 5 shapes, 64 steps.
+117 guides, 5 shapes, 136 steps.
 
 ## Three hawk feathers side by side · 三本並び鷹の羽 (`sanbon-narabi-takanoha`)
 
-Three long hawk feathers stand upright side by side, tips up, a narrow white apart. Each has round ends, a shaft that runs out past the quill end with a white line each side, two bars of three shallow white chevrons, and arcs of down round the quill end.
+Three long hawk feathers stand upright side by side, tips up, a narrow white apart. Each is two ruled sides and two arcs that are nearly half circles. Its shaft is two white lines, and comes out past the quill end as a short bar. Two bars of three shallow white chevrons cross it, their points on the shaft and their arms rising towards the tip. The quill end's arc is struck twice more inside the feather, as two white arcs of down.
 
-長い鷹の羽を三枚、先を上にして細い白をあけて並べて立てます。羽の両端は丸く、羽軸は根元の先まで出し、両側に白い線を入れます。浅い白の山形を三本ずつ二か所に入れ、根元の丸みに沿って産毛の線を描きます。
+長い鷹の羽を三枚、先を上にして細い白をあけて並べて立てます。羽は、定規で引いた二本の辺と、半円に近い二つの弧でできます。羽軸は二本の白線で表し、根元の外へ短い棒となって出ます。斑は二か所で、それぞれ三本の浅めの白い山形を、頂点を羽軸の上に置き、腕を羽先のほうへ上げて入れます。根元の弧を羽の内側にあと二回描き、その二本の弧を綿毛として白く抜きます。
 
-Measured: The book's three feathers, in its pixels: 81 to 90 wide, 86 on average, which is the crossed pair's feather's width; from the tip to the end of the quill 231 to 243, 236 on average, the outer arc of down round the quill about 230 below the tip. The middles of the two bars of chevrons stand 59 and 150 below the tip, their lines 12 apart along the shaft, and their arms rise about 0.62 along the shaft for each unit out, shallower than the crossed pair's half right angle. The feathers stand 97.8 apart, so neighbours are about 11 apart at their edges. The quill's down is the crossed pair's.
+Measured: Measured from 三本ならび鷹 in frame 21 of the 1892 crest book (right page, third row, third column from the right), at the frame's full size. The book prints the crest in outline; each of its lines is drawn here as a white line in black feathers, of the package's hair weight, 1.6 on the page. The unit is 1.5 pixels of the frame. The book's three feathers are 54 to 58 wide and stand 63 and 65 apart; they are drawn alike, 57 wide and 64 apart, which leaves 7 between neighbours. Each is 152 long from tip to quill end, and its shaft runs 7 past the quill end as a bar. The tip is an arc of radius 29 and the quill end an arc of radius 30, both nearly half circles; the book's quill end comes a little more to a point. The quill end's arc is struck twice more inside the feather, 6 apart, as two white lines of down that stop a tenth short of the sides. The shaft is two lines 5 apart. Two bars of three chevrons cross the feather, their points on the shaft 7 apart: 35.5, 42.5 and 49.5 above the feather's middle and 12.5, 19.5 and 26.5 below it, their arms rising 0.62 towards the tip for each unit out.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, third row, third column from the right: 三本ならび鷹 (右頁、三段目、右から三列目「三本ならび鷹」); public domain (保護期間満了); read 2026-11-28.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, third row, third column from the right: 三本ならび鷹 (右頁、三段目、右から三列目「三本ならび鷹」); public domain (保護期間満了); read 2026-12-06.
 
-87 guides, 3 shapes, 102 steps.
+98 guides, 3 shapes, 110 steps.
 
 ## Eight hawk feathers · 八つ鷹の羽 (`yatsu-takanoha`)
 
-Eight crowned feathers radiate from one small disc. The vane tips stand on the outer circle, with an even opening between neighbouring feathers as they approach the hub.
+Eight hawk feathers grow from a small round middle, an eighth of a turn apart, their tips on the outer circle. The four on the upright and level lines lie in front; the four between them lie behind and show between them. A feather has a flat arc at the tip and two ruled sides that turn in towards the round middle. Its shaft is two white lines, and three bars of two white chevrons cross it, their points on the shaft and their arms rising towards the tip. A white line parts each feather from its neighbours and from the round middle.
 
-小さな円から八枚の鷹の羽を放射状に置きます。丸い羽先を外周にそろえ、中心に近づくところでは隣の羽との間に白を残します。
+小さな丸い中心から、八枚の鷹の羽を8分の1回転ずつ向きを変えて放射状に置き、羽先を外周にそろえます。縦と横の線の上の四枚を手前にします。その間の四枚は後ろに置き、手前の羽の間からのぞかせます。羽は、羽先の平たい弧と、定規で引いた二本の辺でできます。辺は、丸い中心に近づくところで内側へ寄せます。羽軸は二本の白線で表します。斑は三か所で、それぞれ二本の白い山形を、頂点を羽軸の上に置き、腕を羽先のほうへ上げて入れます。隣の羽との間と、丸い中心との間には、細い白線を残します。
 
-Measured: The top feather is upright and the remaining axes follow at equal eighth turns. The printed quills crowd each other near the hub, where a thin white seam keeps the eight placements readable.
+Measured: Measured from 八ッたかの羽 in frame 21 of the 1892 crest book (right page, first row, third column from the right), at the frame's full size. The book prints the crest in outline; each of its lines is drawn here as a white line in black feathers, of the package's hair weight, 1.6 on the page. The unit is a hundredth of the feathers' reach from the middle, 1.47 pixels of the frame. The numbers are read from the top feather. It is 44 wide from its tip down to about 55 from the middle, and from there narrows towards the round middle, to about 33 wide at 32 from the middle: its sides are drawn parallel, 22 from the shaft, down to 55, and then ruled in to 11 from the shaft at 12 from the middle, inside the round middle. Its tip is a flat arc of radius 26, which meets the sides at a small corner, where the book rounds the corner a little. The shaft is two lines 4 apart. Three bars of two chevrons cross it, their points on the shaft 20 and 27, 43 and 50, and 71 and 78 from the middle, their arms rising 0.55 towards the tip for each unit out. The round middle is 14 in radius, drawn black with a white line round it. The eight feathers are drawn alike, an eighth of a turn apart. In the book the four on the upright and level lines show both their sides down to about 30 from the middle, and the four between them are covered at their sides: so those four are drawn in front and the other four behind. Because the feathers narrow, the four in front stand clear of one another down to the round middle, and the four behind show between them from about 15 out. Near the middle the book's ink runs together and its lines cannot be told apart; there every feather is drawn to the white line round the round middle.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, first row, third column from the right: 八ッたかの羽 (右頁、一段目、右から三列目「八ッたかの羽」); public domain (保護期間満了); read 2026-11-27.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, first row, third column from the right: 八ッたかの羽 (右頁、一段目、右から三列目「八ッたかの羽」); public domain (保護期間満了); read 2026-12-06.
 
-48 guides, 9 shapes, 59 steps.
+235 guides, 9 shapes, 259 steps.
 
 ## Plover · 千鳥 (`chidori`)
 
