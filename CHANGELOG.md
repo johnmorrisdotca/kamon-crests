@@ -12,6 +12,8 @@ All notable changes to this project are written here. The format follows
 
 - **五つ星 (`itsutsu-boshi`), five stars.** Five equal discs round a slightly smaller middle one, each touching it, measured from its own cell in frame 10 of the 1892 crest book (五ッほし, right page, third row, second column from the right).
 
+- **三つ唐環 (`mitsu-kara-kan`), three Kara bands.** Three equal bands turned by thirds, each a cup whose bowl points to the middle, between two lobes that curl in to a round tip, cut from circles measured from its own cell in frame 27 of the 1892 crest book (三ッ唐くワん, left page, first row, second column from the right).
+
 - **丸に蔓柏 (`maru-ni-tsuru-gashiwa`), a variant.** 蔓柏 (frame 17, 蔓かしは) in the package's medium ring, its curls at the ring's white. The 1892 crest book rings three oak leaves, not the trailing oak.
 
 - **丸に右二つ巴 (`maru-ni-migi-futatsu-tomoe`), a variant.** 丸に左二つ巴 (frame 11, 丸に二ッともゑ) reflected left to right. The book rings only the left-turning pair.

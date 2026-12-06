@@ -3006,6 +3006,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-kan` name | 三つ環 (みつかん) | Three curled bands |
 | `mitsu-kan` construction | コンパスで描いた開いた帯を、3分の1回転ずつ回して三つ置きます。どの帯も開いた方を外へ向け、両端を丸く太くして内へ巻きます。 | Three open compass bands stand one third of a turn apart. The opening in each band turns outwards from the middle of the crest. Its two ends widen into rounded curls. |
 | `mitsu-kan` source, place | 左頁、二段目、右から一列目「三ッくワん」（寸法を測り、コンパスと定規で描いたもの） | left page, row 2, first column from the right: 三ッくワん (measured, and drawn with compass and ruler) |
+| `mitsu-kara-kan` name | 三つ唐環 (みつからかん) | Three Kara bands |
+| `mitsu-kara-kan` construction | 同じ帯を三つ、中央のまわりに3分の1回転ずつ回して置きます。どの帯も、底を中央へ向けた器の形の両側に、丸いふくらみが一つずつ付いています。ふくらみは二つの円にはさまれた輪で、内側の円の中心を少しずらして、上の方が太くなるようにします。輪は内へ巻いて、外側の円に接する丸い先で終わります。輪は先と器のあいだが開いていて、ふくらみの穴は器の上を水平な線で閉じます。 | Three equal bands stand round the middle, turned by thirds. Each band is a cup whose bowl points to the middle, with a lobe on each side; each lobe is the ring between two circles, the inner one set off-centre so the ring is broader at its top, and it curls in to a round tip that touches its outer circle. The ring opens between the tip and the cup, and a level line closes the lobe's hole above the cup. |
+| `mitsu-kara-kan` source, place | 左頁、一段目、右から二列目「三ッ唐くワん」 | left page, first row, second column from the right: 三ッ唐くワん |
 | `kan-bishi` name | 環菱 (かんびし) | Lozenge of curled bands |
 | `kan-bishi` construction | 横長の菱の隣り合う頂点を結ぶように弧の帯を引きます。両端を丸め、残りの三辺にも対称に写します。四隅に短いすき間を残します。 | Strike a band curving between two adjacent corners of a broad diamond. Round both ends and reflect the same band into the other three quarters, leaving short openings at the corners. |
 | `kan-bishi` source, place | 左頁、三段目、右から一列目「くワんひし」 | left page, third row, first column from the right: くワんひし |
