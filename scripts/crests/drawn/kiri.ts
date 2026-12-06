@@ -9,13 +9,15 @@
 import type { Builder } from "../../construct/builder.ts";
 import { C0, R, circle } from "../../construct/geo.ts";
 import type { Path } from "../../construct/geo.ts";
-import { arcA, carveWhere, onPage, seg, toPath, vdist, vlen } from "../../construct/compass.ts";
+import { arcA, carveWhere, circleCircle, onPage, seg, toPath, vdist, vlen } from "../../construct/compass.ts";
 import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
 
 const TAU = Math.PI * 2;
 const at = (x: number, y: number, r: number): Circle => ({ c: [x, y], r });
 const whole = (circ: Circle): Piece => arcA(circ.c, circ.r, 0, TAU);
 const within = (circ: Circle, p: V, grow = 0): boolean => vdist(circ.c, p) < circ.r + grow;
+/** How far inside a disc a point must be to count as covered by it, so a point on its edge is not. */
+const EDGE = 1e-6;
 const flip = (circ: Circle): Circle => at(-circ.c[0], circ.c[1], circ.r);
 const grown = (circ: Circle, by: number): Circle => at(circ.c[0], circ.c[1], circ.r + by);
 
@@ -189,19 +191,51 @@ const spikeOutlines = (spike: Spike): Piece[] =>
 
 /** The buds of a spike, each the discs it is made of, left of the axis. */
 const budsOf = (spike: Spike): Circle[][] => [spike.top, ...spike.florets.map((one) => one.bud)];
+/** A spike's buds, both sides of its axis, and the corners of their outline: where two discs' edges cross with no third disc over the crossing. */
+interface BudOutline {
+  discs: Circle[];
+  corners: { at: V; centres: V[] }[];
+}
+const budOutline = (spike: Spike): BudOutline => {
+  const left = budsOf(spike).flat();
+  const discs = [...left, ...left.filter((disc) => disc.c[0] !== 0).map((disc) => at(-disc.c[0], disc.c[1], disc.r))];
+  const corners = discs.flatMap((a, i) => discs.slice(i + 1).flatMap((b) => circleCircle(a.c, a.r, b.c, b.r).map((point) => ({ at: point, centres: [a.c, b.c] }))));
+
+  return { discs, corners: corners.filter((one) => !discs.some((disc) => within(disc, one.at, -EDGE))) };
+};
+/**
+ * Whether a point of the buds is ink with the buds in outline: within `w` of the outline of the discs' union, that is of a
+ * disc's edge where no other disc covers it, or of a corner. Where two discs overlap, their edges inside each other are not drawn.
+ */
+const nearBudOutline = ({ discs, corners }: BudOutline, q: V, w: number): boolean =>
+  corners.some((one) => vdist(one.at, q) < w) ||
+  discs.some((disc) => {
+    const r = vdist(disc.c, q);
+    if (r === 0 || r > disc.r || r <= disc.r - w) return false;
+    const foot: V = [disc.c[0] + ((q[0] - disc.c[0]) * disc.r) / r, disc.c[1] + ((q[1] - disc.c[1]) * disc.r) / r];
+
+    return !discs.some((other) => other !== disc && within(other, foot, -EDGE));
+  });
 /** Whether a point is ink with the buds in outline, a band `w` wide inside each bud's edge; the stalk and side stems stay solid and stop at the bud's line. */
-const spikeLine = (spike: Spike, p: V, w: number): boolean => {
+const spikeLine = (spike: Spike, buds: BudOutline, p: V, w: number): boolean => {
   const q: V = [-Math.abs(p[0] - spike.x), p[1]];
-  const buds = budsOf(spike).flat();
-  if (buds.some((disc) => within(disc, q))) return !buds.some((disc) => within(disc, q, -w));
+  if (buds.discs.some((disc) => within(disc, q))) return nearBudOutline(buds, q, w);
 
   return spikeInk(spike, p);
 };
-/** Every circle and line a spike in outline is cut from: the solid spike's, and each bud's discs `w` smaller. */
-const spikeLines = (spike: Spike, w: number): Piece[] => [
-  ...spikeOutlines(spike),
-  ...[-1, 1].flatMap((side) => (side === -1 ? budsOf(spike).flat() : [...spike.top.slice(1), ...spike.florets.flatMap((one) => one.bud)]).map((disc) => whole(at(spike.x + side * disc.c[0], disc.c[1], disc.r - w)))),
-];
+/**
+ * Every circle and line a spike in outline is cut from: the solid spike's, each bud's discs `w` smaller, a circle `w` round each
+ * corner of a bud's outline, and the line from each disc's centre to its corners, where its edge stops being the outline.
+ */
+const spikeLines = (spike: Spike, buds: BudOutline, w: number): Piece[] => {
+  const put = (p: V): V => [spike.x + p[0], p[1]];
+
+  return [
+    ...spikeOutlines(spike),
+    ...buds.discs.map((disc) => whole(at(spike.x + disc.c[0], disc.c[1], disc.r - w))),
+    ...buds.corners.flatMap((one) => [whole(at(spike.x + one.at[0], one.at[1], w)), ...one.centres.map((centre) => seg(put(centre), put(one.at)))]),
+  ];
+};
 
 export interface KiriCounts {
   middle: Spike;
@@ -267,8 +301,9 @@ const kiriLinePieces = (counts: KiriCounts, line: number, place: KiriPlace = {})
   const sideLeafEdge = outlineCircles(SMALL).map((circ) => whole(placed(LEFT, grown(circ, OVER))));
   const bigLeafEdge = (p: V): boolean => leafOutline(BIG, into(MIDDLE, p), OVER);
   const bigEdgeCircles = outlineCircles(BIG).map((circ) => whole(placed(MIDDLE, grown(circ, OVER))));
-  const middleSpike = carveWhere([...spikeLines(middle, w), whole(KNOT_GAP), ...bigEdgeCircles], (p) => !within(KNOT_GAP, p) && !bigLeafEdge(p) && spikeLine(middle, p, w));
-  const sideSpike = carveWhere([...spikeLines(side, w), ...sideLeafEdge], (p) => !underLeaf(p) && spikeLine(side, p, w));
+  const [middleBuds, sideBuds] = [budOutline(middle), budOutline(side)];
+  const middleSpike = carveWhere([...spikeLines(middle, middleBuds, w), whole(KNOT_GAP), ...bigEdgeCircles], (p) => !within(KNOT_GAP, p) && !bigLeafEdge(p) && spikeLine(middle, middleBuds, p, w));
+  const sideSpike = carveWhere([...spikeLines(side, sideBuds, w), ...sideLeafEdge], (p) => !underLeaf(p) && spikeLine(side, sideBuds, p, w));
   const knot = carveWhere([whole(KNOT), whole(grown(KNOT, -w))], (p) => within(KNOT, p) && !within(KNOT, p, -w));
   const middleLeafLine = carveWhere([...leafLines(BIG, MIDDLE, w), whole(KNOT_GAP)], (p) => !within(KNOT_GAP, p) && leafLine(BIG, into(MIDDLE, p), w));
   const sideLeafLine = carveWhere([...leafLines(SMALL, LEFT, w), whole(KNOT_GAP), ...bigEdgeCircles], (p) => !within(KNOT_GAP, p) && leafLine(SMALL, into(LEFT, p), w) && !bigLeafEdge(p));

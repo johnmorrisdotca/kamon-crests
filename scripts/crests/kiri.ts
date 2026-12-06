@@ -152,8 +152,8 @@ const KAGE_PARTS = {
 export const kageGosanNoKiri = defineCrest({
   id: "kage-gosan-no-kiri",
   variantSource: {
-    en: `No cell of its own in the 1892 crest book: ${KAGE_CELLS.en}. ${KAGE_PARTS.en} The outline is plain geometry: each leaf, each bud and the joint is a line the package's thread weight wide (2.4 of the page's 200) inside its own edge, the line's inner edge on circles of the same centres smaller by that width, and the white midribs and veins become lines of the same width.`,
-    ja: `1892年の紋帳に、この紋そのものの図はありません。${KAGE_CELLS.ja}。${KAGE_PARTS.ja}輪郭は単純な幾何の作図です。葉、つぼみ、節を、それぞれの縁の内側に、このパッケージの糸輪と同じ太さ（ページの200のうち2.4）の線で描きます。線の内側の縁は、同じ中心で、その太さだけ半径を小さくした円です。白い中肋と葉脈も、同じ太さの線にします。`,
+    en: `No cell of its own in the 1892 crest book: ${KAGE_CELLS.en}. ${KAGE_PARTS.en} The outline is plain geometry: each leaf, each bud and the joint is a line the package's thread weight wide (2.4 of the page's 200) inside its own edge, the line's inner edge on circles of the same centres smaller by that width; each bud is outlined as one shape, the edges where its discs overlap left out and the line turning on a small circle, its radius one line width, at each crossing of its discs; and the white midribs and veins become lines of the same width.`,
+    ja: `1892年の紋帳に、この紋そのものの図はありません。${KAGE_CELLS.ja}。${KAGE_PARTS.ja}輪郭は単純な幾何の作図です。葉、つぼみ、節を、それぞれの縁の内側に、このパッケージの糸輪と同じ太さ（ページの200のうち2.4）の線で描きます。線の内側の縁は、同じ中心で、その太さだけ半径を小さくした円です。つぼみは、重なった丸を一つの形としてまとめ、その輪郭を描きます。ほかの丸の内側に入る縁は描かず、縁と縁が交わる所では、半径が線の太さと同じ小さな円に沿って線が曲がります。白い中肋と葉脈も、同じ太さの線にします。`,
   },
   name: { en: "Outlined paulownia, five-three-five", ja: "陰五三桐" },
   reading: "かげごさんのきり",
@@ -163,8 +163,8 @@ export const kageGosanNoKiri = defineCrest({
   families: [],
   aliases: ["kage gosan kiri", "paulownia in outline", "陰五三の桐"],
   construction: {
-    en: "The five-three paulownia drawn in outline: every leaf, every bud and the small circle where the leaves meet is a thin line inside its own edge, the line's inner edge on circles of the same centres one line-width smaller, and the inside left white. The midribs and the veins, white gaps in the plain crest, are thin lines of the same width, each stopping where the white one stops. The stalks (3 wide) and the short side stems (2 wide) stay solid, as they are already about as thin as the line, and stop at the line of the bud they carry. The side leaves still pass under the middle leaf, their lines stopping just short of its edge. The middle spike, the joint and the whole middle leaf are struck first; then the left side, and the right side struck in place as its mirror.",
-    ja: "五三桐を輪郭だけで描きます。葉、つぼみ、葉が集まる小さな円を、それぞれの縁の内側に細い線で描き、中は白く残します。線の内側の縁は、同じ中心で、線の太さだけ半径を小さくした円です。ふつうの五三桐で白いすき間になっている中肋と葉脈も、同じ太さの細い線にして、白いすき間と同じところで止めます。茎と短い枝は、もともと線と同じくらい細いので黒のまま残し、つぼみの線のところで止めます。左右の葉は、これまでどおり中央の葉の下に入り、その線は中央の葉の縁の少し手前で止めます。先に、中央の花穂、節、中央の葉全体を作図し、次に左側を、右側は左右反転させてその場で作図します。",
+    en: "The five-three paulownia drawn in outline: every leaf, every bud and the small circle where the leaves meet is a thin line inside its own edge, the line's inner edge on circles of the same centres one line-width smaller, and the inside left white. A bud is outlined as one shape: where the discs it is made of overlap, their edges inside one another are left out, and where two edges cross, the line's inner edge turns on a small circle round the crossing, its radius one line width. The midribs and the veins, white gaps in the plain crest, are thin lines of the same width, each stopping where the white one stops. The stalks (3 wide) and the short side stems (2 wide) stay solid, as they are already about as thin as the line, and stop at the line of the bud they carry. The side leaves still pass under the middle leaf, their lines stopping just short of its edge. The middle spike, the joint and the whole middle leaf are struck first; then the left side, and the right side struck in place as its mirror.",
+    ja: "五三桐を輪郭だけで描きます。葉、つぼみ、葉が集まる小さな円を、それぞれの縁の内側に細い線で描き、中は白く残します。つぼみは、重なった丸をまとめて一つの形として輪郭を描きます。丸どうしが重なる所では、ほかの丸の内側に入る縁は描かず、縁と縁が交わる所では、線の内側の縁は、その点を中心とする、半径が線の太さと同じ小さな円に沿って曲がります。そのほかの線の内側の縁は、それぞれの円と同じ中心で、線の太さだけ半径を小さくした円です。ふつうの五三桐で白いすき間になっている中肋と葉脈も、同じ太さの細い線にして、白いすき間と同じところで止めます。茎と短い枝は、もともと線と同じくらい細いので黒のまま残し、つぼみの線のところで止めます。左右の葉は、これまでどおり中央の葉の下に入り、その線は中央の葉の縁の少し手前で止めます。先に、中央の花穂、節、中央の葉全体を作図し、次に左側を、右側は左右反転させてその場で作図します。",
   },
   source: gosanSource,
   build(c) {
