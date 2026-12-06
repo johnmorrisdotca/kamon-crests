@@ -37,7 +37,15 @@ describe("placement steps", () => {
 
     expect(compact).toContain('make({ build: placement["repeatedPlacement"] })');
     expect(compact).not.toContain(JSON.stringify(construction));
-    await expect(stepsModuleSource("", { ...fixture, placementBuild: undefined }, construction)).resolves.toContain(JSON.stringify(construction));
+    await expect(stepsModuleSource("", { ...fixture, placementBuild: undefined }, construction)).resolves.toContain("openGuides(");
+  });
+
+  it("writes the guides in short form when that is smaller, and the module opens into exactly the construction", async () => {
+    const construction = make(fixture);
+    const source = await stepsModuleSource("", { ...fixture, placementBuild: undefined }, construction);
+
+    expect(source).toContain("steps: stepsOf(guides, shapes)");
+    expect(Buffer.byteLength(source)).toBeLessThan(Buffer.byteLength(JSON.stringify(construction)) / 2);
   });
 
   it("also replays an explicit drawing that uses no stock parts", async () => {
