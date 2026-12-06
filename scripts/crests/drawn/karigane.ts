@@ -63,7 +63,7 @@ const flying: Region[] = settled(
       thickArc(ROOT.c, ROOT.r + 0.5, 1, angleAt(ROOT, beakFoot), angleAt(ROOT, beakTop)),
       thickSeg([-48, 36], ROOT.c, 1),
       // The collar: the wings' upper edges carried on across the head, from the nape out.
-      ...both([thickArc(TOP.c, TOP.r + 0.5, 1, angleAt(TOP, shoulder) - 2 * DEG, angleAt(TOP, crossing))]),
+      ...both([thickArc(TOP.c, TOP.r + 0.5, 1, angleAt(TOP, shoulder), angleAt(TOP, crossing))]),
     ],
   ),
 );
