@@ -500,3 +500,24 @@ export const shihoHanabishi = defineCrest({
     shihoHanabishiBuild(c, "flower-lozenge", R);
   },
 });
+
+export const maruNiHanabishi = defineCrest({
+  id: "maru-ni-hanabishi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 8, where the book prints its flower lozenges, has it in a thread ring (糸に花びし, left page, second row, first column) and the sword and serrated ones in a ring (丸にけん花びし, 丸に鬼花びし), but not the plain flower lozenge in a medium ring. The motif is the package's 花菱 hanabishi, measured from its cell, frame 8, left page, first row, first column from the right (花びし), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の花菱が並ぶ8コマには、糸輪に入った花菱（「糸に花びし」、左頁、二段目、右から一列目）と、輪に入った剣花菱と鬼花菱（「丸にけん花びし」「丸に鬼花びし」）はありますが、中輪に入ったふつうの花菱はありません。図柄は、紋帳の8コマ、左頁、一段目、右から一列目の「花びし」から測った、このパッケージの「花菱」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。",
+  },
+  name: { en: "Flower lozenge in a circle", ja: "丸に花菱" },
+  reading: "まるにはなびし",
+  romaji: "maru ni hanabishi",
+  frame: "ring-medium",
+  motifs: hanabishi.motifs,
+  families: [],
+  aliases: ["flower lozenge ring", "丸に花びし"],
+  construction: { en: "The flower lozenge scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "花菱を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: hanabishi.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    hanabishiBuild(c, "flower-lozenge", inner - RING_GAP);
+  },
+});
