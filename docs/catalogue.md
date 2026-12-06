@@ -1,6 +1,6 @@
 # The catalogue
 
-939 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+943 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -78,6 +78,7 @@
 | 399 | `tsuru-gashiwa` | 蔓柏 | Trailing oak leaves | kashiwa | form | none | oak ×3 | 8496 |
 | 208 | `maru-ni-ichimai-gashiwa` | 丸に一枚柏 | One oak leaf in a circle | kashiwa | count | ring-medium | oak ×1 | 1548 |
 | 12 | `maru-ni-mitsu-gashiwa` | 丸に三つ柏 | Three oak leaves in a circle | kashiwa | frame | ring-medium | oak ×3 | 11895 |
+| 941 | `kikko-ni-mitsu-gashiwa` *variant* | 亀甲に三つ柏 | Three oak leaves in a hexagon | kashiwa | frame | hexagon | oak ×3 | 11949 |
 | 401 | `hosowa-ni-imo-kashiwa` | 細輪にいも柏 | Three small-scaled oak leaves in a fine ring | kashiwa | frame | ring-thin | oak ×3 | 6314 |
 | 223 | `chigai-gashiwa` | 違い柏 | Crossed oak leaves | kashiwa | arrangement | none | oak ×2 | 2765 |
 | 207 | `daki-gashiwa` | 抱き柏 | Embracing oak leaves | kashiwa | arrangement | none | oak ×2 | 3223 |
@@ -788,6 +789,7 @@
 | 639 | `sorikata-kikko-kuzushi` | 反り形亀甲崩し | Open curved tortoise shell | kikko | form | none | tortoise-shell ×1 | 2060 |
 | 184 | `bishamon-kikko` | 毘沙門亀甲 | Bishamon tortoise shell | kikko | arrangement | none | tortoise-shell ×3 | 2086 |
 | 526 | `mitsu-kikko-kuzushi` | 三つ亀甲崩し | Three open tortoise shells | kikko | arrangement | none | tortoise-shell ×3 | 319 |
+| 942 | `mitsumori-kikko` *variant* | 三つ盛り亀甲 | Three hexagons | kikko | arrangement | none | tortoise-shell ×3 | 852 |
 | 527 | `mitsuyori-kikko-mochi` | 三つ寄り亀甲持ち | Three gathered tortoise shells with round openings | kikko | arrangement | none | tortoise-shell ×3 | 529 |
 | 726 | `itowa-ni-kikko-kuzushi` | 糸輪に亀甲崩し | Stylised tortoise shell in a thread ring | kikko | combination | ring-thread | tortoise-shell ×2, flower-lozenge ×2 | 3211 |
 | 727 | `mitsuwari-kumiawase-kikko` | 三つ割り組合せ亀甲 | Three-way split joined tortoise shells | kikko | combination | none | tortoise-shell ×3, flower-lozenge ×3 | 3825 |
@@ -823,6 +825,7 @@
 | 914 | `chu-tomoe-bishi` | 中巴菱 | Tomoe lozenge in a ring | tomoe | combination | ring-thin | tomoe ×3, diamond ×1 | 904 |
 | 125 | `hanabishi` | 花菱 | Flower lozenge | hanabishi | base | none | flower-lozenge ×1 | 1678 |
 | 580 | `hanabishi-kuzushi` | 花菱崩し | Freely drawn flower lozenge | hanabishi | form | none | flower-lozenge ×1 | 896 |
+| 943 | `maru-ni-kikko-ni-hanabishi` *variant* | 丸に亀甲に花菱 | Flower lozenge in a hexagon in a circle | hanabishi | form | ring-medium | flower-lozenge ×1 | 2011 |
 | 581 | `musubi-hanabishi` | 結び花菱 | Knotted flower lozenge | hanabishi | form | none | flower-lozenge ×1 | 2556 |
 | 149 | `shiho-hanabishi` | 四方花菱 | Four-way flower lozenge | hanabishi | form | none | flower-lozenge ×1 | 1304 |
 | 721 | `shiho-tsuru-hanabishi` | 四方蔓花菱 | Four-way vine flower lozenge | hanabishi | form | none | flower-lozenge ×1 | 4531 |
@@ -840,6 +843,7 @@
 | 133 | `kikko-ni-hanabishi` | 亀甲に花菱 | Flower lozenge in a hexagon | hanabishi | frame | hexagon | flower-lozenge ×1 | 1832 |
 | 576 | `maru-ni-oni-hanabishi` | 丸に鬼花菱 | Rough flower lozenge in a circle | hanabishi | arrangement | ring-medium | flower-lozenge ×1 | 1584 |
 | 811 | `wari-hanabishi` | 割り花菱 | Split flower lozenge | hanabishi | arrangement | none | flower-lozenge ×2 | 1556 |
+| 944 | `itowa-ni-mitsumori-kikko-ni-hanabishi` *variant* | 糸輪に三つ盛り亀甲に花菱 | Flower lozenge in three hexagons in a thread ring | hanabishi | arrangement | ring-thread | flower-lozenge ×3 | 5577 |
 | 134 | `maru-ni-mitsumori-kikko-ni-hanabishi` *variant* | 丸に三つ盛り亀甲に花菱 | Flower lozenge in three hexagons in a circle | hanabishi | arrangement | ring-medium | flower-lozenge ×3 | 5334 |
 | 132 | `mitsumori-kikko-ni-hanabishi` | 三つ盛り亀甲に花菱 | Flower lozenge in three hexagons | hanabishi | arrangement | hexagon | flower-lozenge ×3 | 5148 |
 | 226 | `yotsu-hanabishi` | 四つ花菱 | Four flower lozenges | hanabishi | arrangement | none | flower-lozenge ×4 | 6069 |
