@@ -1492,7 +1492,10 @@
       "status": "missing"
     },
     "14-L-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "muko-omodaka"
+      ]
     },
     "14-L-3-3": {
       "status": "drawn",
@@ -6442,8 +6445,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 843,
-      "missing": 370,
+      "drawn": 844,
+      "missing": 369,
       "held": 83
     },
     "frames": {
@@ -6503,8 +6506,8 @@
       },
       "14": {
         "cells": 32,
-        "drawn": 14,
-        "missing": 17,
+        "drawn": 15,
+        "missing": 16,
         "held": 1
       },
       "15": {
@@ -6805,8 +6808,8 @@
       },
       "14L": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 7,
+        "drawn": 9,
+        "missing": 6,
         "held": 1
       },
       "15R": {

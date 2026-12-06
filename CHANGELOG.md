@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 - **三つ割り梅鉢 (`mitsuwari-umebachi`).** Three split plum bowls: three plum bowls with their middles on the enclosing circle, each cut in half by it. Measured from frame 24 of the 1892 crest book.
 
+- **向こう沢瀉 (`muko-omodaka`).** The front-facing water plantain: a leaf of three pointed lobes with a rib to each tip, and the tip of a leaf behind in each notch. Measured from frame 14 of the 1892 crest book.
+
 ### Changed
 
 - **The clematis family's base form is now 鉄線 (`tessen`), the plain six-petal clematis,** in place of 八重鉄線 (`yae-tessen`). The family's crests are listed and described from the plain form; no drawing changes.
