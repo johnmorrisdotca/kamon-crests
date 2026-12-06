@@ -50,6 +50,18 @@ test("narrows by parts: a ring, a kind, a motif and a count", async ({ page }) =
   expect(threes).toEqual(MANIFEST.filter((record) => record.motifs.some((use) => use.count === 3)).map((record) => record.id));
 });
 
+test("counts each choice of a motif's count on the same motif, so no choice offers crests it then leaves out", async ({ page }) => {
+  await page.goto("/?kind=sky&motif=crescent");
+  await page.getByTestId("filters-toggle").click();
+  const offered = (row) => page.getByTestId(row).locator("button:not([disabled])").evaluateAll((nodes) => nodes.filter((node) => node.querySelector(".n") !== null).map((node) => [node.firstChild.textContent.trim(), Number(node.querySelector(".n").textContent)]));
+  const crescents = MANIFEST.filter((record) => record.motifs.some((use) => use.motif === "crescent"));
+  const counts = await offered("count-row");
+  expect(counts.length).toBeGreaterThan(0);
+  for (const [label, n] of counts) expect([label, n]).toEqual([label, crescents.filter((record) => record.motifs.some((use) => use.motif === "crescent" && String(use.count) === label)).length]);
+  await page.getByTestId("count-row").locator("button:not([disabled])").filter({ has: page.locator(".n") }).first().click();
+  await expect(page.getByTestId("grid").locator("li")).toHaveCount(counts[0][1]);
+});
+
 test("says so when no crest has all of the parts", async ({ page }) => {
   await page.goto("/");
   await page.getByTestId("search").fill("zzzzqq");

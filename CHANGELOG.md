@@ -20,6 +20,8 @@ All notable changes to this project are written here. The format follows
 
 - **`<kamon-crest>` reads a switch written "false" as off.** React 18 writes `animate={false}`, `loop={false}` and `controls={false}` as the text "false", and the element used to see only that the attribute was there, so the animation, the loop or the controls came on. Now "false", "0", "off" and "no" are off everywhere in the element, as the `animate`, `loop` and `controls` properties already read them.
 
+- **The demo's filter counts match what a choice finds.** A motif's kind, count and arrangement are asked of the same motif of a crest, but the counts beside them were taken over any motif, so with Sky and Crescent chosen, "3" offered a crest that choosing it then left out. Each choice now counts the crests where one motif fits it and every other choice made.
+
 ## [1.6.0] - 2026-12-07
 
 ### Added

@@ -196,12 +196,25 @@ const renderFilters = (view, find, found, total, anyShown = found.length > 0) =>
     state.order = value;
     refresh();
   });
+  // A motif's kind, id, count and arrangement are asked of the same motif of a crest, so each of these rows counts, for each choice,
+  // the crests where one motif fits that choice and every other one already made.
+  const kindOf = (id) => MOTIFS.find((m) => m.id === id)?.kind;
+  const ofOneMotif = (field) => {
+    const value = { kind: (use) => kindOf(use.motif), motif: (use) => use.motif, count: (use) => String(use.count), arrangement: (use) => use.arrangement };
+    const chosen = { kind: state.kind === "all" ? null : state.kind, motif: state.motif === "all" ? null : state.motif, count: state.count === "any" ? null : state.count, arrangement: state.arrangement === "any" ? null : state.arrangement };
+    const out = {};
+    for (const record of find(field)) {
+      const fits = record.motifs.filter((use) => Object.keys(value).every((key) => key === field || chosen[key] === null || value[key](use) === chosen[key]));
+      for (const one of new Set(fits.map(value[field]))) out[one] = (out[one] ?? 0) + 1;
+    }
+    return out;
+  };
   const counts = {
     frame: facets(find("frame")),
-    kind: find("kind"),
-    motif: facets(find("motif")),
-    count: facets(find("count")),
-    arrangement: facets(find("arrangement")),
+    kind: ofOneMotif("kind"),
+    motif: ofOneMotif("motif"),
+    count: ofOneMotif("count"),
+    arrangement: ofOneMotif("arrangement"),
     used: find("used", { usedBy: true }).length,
     origin: facets(find("origin")).origins,
   };
@@ -212,23 +225,23 @@ const renderFilters = (view, find, found, total, anyShown = found.length > 0) =>
     state.frame = value;
     refresh();
   });
-  choiceRow($("kind-row"), [["all", say("kind_all"), undefined], ...KINDS.map((kind) => [kind, say(`kind_${kind}`), counts.kind.filter((record) => record.motifs.some((use) => MOTIFS.find((m) => m.id === use.motif)?.kind === kind)).length])], state.kind, (value) => {
+  choiceRow($("kind-row"), [["all", say("kind_all"), undefined], ...KINDS.map((kind) => [kind, say(`kind_${kind}`), counts.kind[kind] ?? 0])], state.kind, (value) => {
     state.kind = value;
     if (state.motif !== "all" && value !== "all" && MOTIFS.find((m) => m.id === state.motif)?.kind !== value) state.motif = "all";
     refresh();
   });
   $("motif-row").parentElement.hidden = state.kind === "all";
-  const motifs = MOTIFS.filter((one) => (state.kind === "all" || one.kind === state.kind) && ((counts.motif.motifs[one.id] ?? 0) > 0 || state.motif === one.id));
-  choiceRow($("motif-row"), [["all", say("frame_all"), undefined], ...motifs.map((one) => [one.id, termName(one), counts.motif.motifs[one.id] ?? 0])], state.motif, (value) => {
+  const motifs = MOTIFS.filter((one) => (state.kind === "all" || one.kind === state.kind) && ((counts.motif[one.id] ?? 0) > 0 || state.motif === one.id));
+  choiceRow($("motif-row"), [["all", say("frame_all"), undefined], ...motifs.map((one) => [one.id, termName(one), counts.motif[one.id] ?? 0])], state.motif, (value) => {
     state.motif = value;
     refresh();
   });
   const numbers = [...new Set(MANIFEST.flatMap((record) => record.motifs.map((use) => use.count)))].sort((a, b) => a - b);
-  choiceRow($("count-row"), [["any", say("count_any"), undefined], ...numbers.map((n) => [String(n), ja() ? countName(n, "ja") : String(n), counts.count.counts[String(n)] ?? 0])], state.count, (value) => {
+  choiceRow($("count-row"), [["any", say("count_any"), undefined], ...numbers.map((n) => [String(n), ja() ? countName(n, "ja") : String(n), counts.count[String(n)] ?? 0])], state.count, (value) => {
     state.count = value;
     refresh();
   });
-  choiceRow($("arrangement-row"), [["any", say("count_any"), undefined], ...ARRANGEMENTS.filter((one) => (counts.arrangement.arrangements[one.id] ?? 0) > 0 || state.arrangement === one.id).map((one) => [one.id, termName(one), counts.arrangement.arrangements[one.id] ?? 0])], state.arrangement, (value) => {
+  choiceRow($("arrangement-row"), [["any", say("count_any"), undefined], ...ARRANGEMENTS.filter((one) => (counts.arrangement[one.id] ?? 0) > 0 || state.arrangement === one.id).map((one) => [one.id, termName(one), counts.arrangement[one.id] ?? 0])], state.arrangement, (value) => {
     state.arrangement = value;
     refresh();
   });
