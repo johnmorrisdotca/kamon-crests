@@ -50,6 +50,7 @@ const plainUmeBuild = (c: Parameters<(typeof umeBachi)["build"]>[0], reach: numb
 
 export const umeBachi = defineCrest({
   id: "ume-bachi",
+  source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "left page, third row, second column from the right: ほしむめばち (星梅鉢, five discs round a plain middle disc)", ja: "左頁、三段目、右から二列目「ほしむめばち」（星梅鉢。五つの円が、中に何もない円を囲む図）" }, read: "2026-12-07", measured: true },
   name: { en: "Plum bowl", ja: "梅鉢" },
   reading: "うめばち",
   romaji: "umebachi",
@@ -69,6 +70,7 @@ export const umeBachi = defineCrest({
 
 export const kagaUmebachi = defineCrest({
   id: "kaga-umebachi",
+  source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "left page, second row, second column from the right: 加賀むめばち", ja: "左頁、二段目、右から二列目「加賀むめばち」" }, read: "2026-12-07", measured: true },
   name: { en: "Kaga plum bowl", ja: "加賀梅鉢" },
   reading: "かがうめばち",
   romaji: "kaga umebachi",
@@ -159,6 +161,10 @@ const kikyoBuild = (c: Parameters<(typeof umeBachi)["build"]>[0], reach: number)
 
 export const kikyo = defineCrest({
   id: "kikyo",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frames 40 and 41 draw no plain bellflower alone. Its petals are built as those of 土岐ききやう (frame 40, right page, first row, fourth column), the nearest cell, round a smaller centre ringed in white. No record says its numbers were measured from the book.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。40コマと41コマに、桔梗だけの図はありません。花びらは、いちばん近い図の「土岐ききやう」（40コマ、右頁、一段目、右から四列目）と同じ作り方で、まん中は白い輪で囲んだ小さめの丸です。寸法を紋帳から測った記録はありません。",
+  },
   name: { en: "Bellflower", ja: "桔梗" },
   reading: "ききょう",
   romaji: "kikyō",

@@ -33,6 +33,10 @@ const ringBuild = (c: Builder, weight: number): void => {
 export const itowa = defineCrest({
   id: "itowa",
   measured: "No picture of a thread ring alone was found, so the ring is the package's own thread weight, 2.4 of the 192 of the layout circle (an eightieth of the diameter), the thinnest of its rings: a line and not a band.",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: its rings alone are a thin ring and a thick one (細輪 and 太輪, frame 15, right page, second and fourth rows, fourth column), and there is no thread ring alone. It is a plain geometric construction, the package's thread weight.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の輪だけの図は細輪と太輪で（15コマ、右頁、二段目と四段目、右から四列目）、糸輪だけの図はありません。同じ中心の円二つで作る簡単な作図で、このパッケージの糸輪の太さです。",
+  },
   name: { en: "Thread ring", ja: "糸輪" },
   reading: "いとわ",
   romaji: "itowa",
@@ -52,6 +56,7 @@ export const itowa = defineCrest({
 export const hosowa = defineCrest({
   id: "hosowa",
   measured: "The 1892 crest book's 細丸 (frame 18, right page, first row, third column: 細丸に二つ雁金), whose ring is drawn as two lines 8.5 apart on a ring 285.5 across, 0.030 of its diameter; the package's thin ring is a thirtieth (6.4 of the 192).",
+  source: { ...SHINSEN_MONCHO, frame: 15, place: { en: "right page, second row, fourth column from the right: 細輪 (the same crest; the drawing was compared with this cell on 2026-12-07, not measured from it)", ja: "右頁、二段目、右から四列目「細輪」（同じ紋。この絵は、2026年12月7日にこの図と見比べただけで、寸法はこの図から測っていません）" }, read: "2026-12-07", compared: true },
   name: { en: "Thin ring", ja: "細輪" },
   reading: "ほそわ",
   romaji: "hosowa",
@@ -71,6 +76,10 @@ export const hosowa = defineCrest({
 export const chuwa = defineCrest({
   id: "chuwa",
   measured: "The package's measured medium ring, 0.087 of the diameter at the median of fifteen ringed crests (16.8 of the 192), as docs/provenance.md says under Rings. The 1892 crest book's 中丸 (frame 18, right page, third row, third column: 中丸に三つ雁金) draws its ring as two lines 14.5 apart on a ring 300.5 across, 0.048 of its diameter: narrower than the black ring of the crests as they are drawn today, and 1.6 times its 細丸.",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: its rings alone are a thin ring and a thick one (細輪 and 太輪, frame 15, right page, fourth column), and its medium ring 中丸 only holds a motif (中丸に三つ雁金, frame 18, right page, third row, third column). It is a plain geometric construction, the package's medium ring (rule 6).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の輪だけの図は細輪と太輪で（15コマ、右頁、右から四列目）、中丸は中に紋が入った図だけです（「中丸に三つ雁金」、18コマ、右頁、三段目、右から三列目）。同じ中心の円二つで作る簡単な作図で、このパッケージの中輪（ルール6）です。",
+  },
   name: { en: "Medium ring", ja: "中輪" },
   reading: "ちゅうわ",
   romaji: "chūwa",
@@ -90,6 +99,10 @@ export const chuwa = defineCrest({
 export const kokumochi = defineCrest({
   id: "kokumochi",
   measured: "A plain disc has one proportion, its size: it is the layout circle itself, 96 either side of the centre, as every unringed crest of the package reaches. No picture sets a different size.",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: its black discs, 石持, always hold a motif cut out of them (石持片ばみ, frame 16, right page, fourth row, first column), and there is no disc alone. It is a plain geometric construction, the layout circle filled in black.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の石持は、どれも中に紋を白く抜いた図で（「石持片ばみ」、16コマ、右頁、四段目、右から一列目）、黒い丸だけの図はありません。割付の円を黒く塗る簡単な作図です。",
+  },
   name: { en: "Black disc", ja: "石持ち" },
   reading: "こくもち",
   romaji: "kokumochi",
