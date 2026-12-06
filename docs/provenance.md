@@ -607,6 +607,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 60 guides, 3 shapes, 77 steps.
 
+## Embracing arrowheads in a circle · 丸に抱き沢瀉 (`maru-ni-daki-omodaka`)
+
+The embracing arrowheads scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+抱き沢瀉を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, fourth row, second column from the right: だき沢瀉 (measured, and drawn with compass and ruler) (右頁、四段目、右から二列目「だき沢瀉」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-05.
+
+Variant: No cell of its own in the 1892 crest book: frame 14, where the book prints its arrowheads, has a thick arrowhead in a ring and one in a thread ring (丸にふと沢瀉 and 糸におもだか) but not two embracing. The motif is the package's 抱き沢瀉 daki-omodaka, measured from its cell, frame 14, right page, fourth row, second column from the right (だき沢瀉), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6), as the crest is scaled, so it reaches about 0.77 of the radius rather than 0.79. (1892年の紋帳に、この紋そのものの図はありません。紋帳の沢瀉が並ぶ14コマには、輪に入った太い沢瀉と糸輪に入った沢瀉（「丸にふと沢瀉」「糸におもだか」）はありますが、輪に入った抱き沢瀉はありません。図柄は、紋帳の14コマ、右頁、四段目、右から二列目の「だき沢瀉」から測った、このパッケージの「抱き沢瀉」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。紋全体の割合で縮めているので、図柄は半径の0.79倍ではなく、約0.77倍まで届きます。)
+
+62 guides, 4 shapes, 83 steps.
+
 ## Pair of embracing arrowheads · 抱き合わせ沢瀉 (`dakiawase-omodaka`)
 
 Two curved arrowhead leaves cup one flowering spray. Their stalks cross below.
@@ -3666,6 +3678,18 @@ Measured: The two racemes taper into the rounded ends at the top. The three leav
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, third row, third column from the right: 上り藤 (右頁、三段目、右から三列目「上り藤」); public domain (保護期間満了); read 2026-11-26.
 
 97 guides, 3 shapes, 185 steps.
+
+## Rising wisteria in a circle · 丸に上がり藤 (`maru-ni-agari-fuji`)
+
+The rising wisteria scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+上がり藤を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, third row, third column from the right: 上り藤 (右頁、三段目、右から三列目「上り藤」); public domain (保護期間満了); read 2026-11-26.
+
+Variant: No cell of its own in the 1892 crest book: frame 32, where the book prints its wisteria, has no wisteria in a ring. The motif is the package's 上がり藤 agari-fuji, measured from its cell, frame 32, right page, third row, third column from the right (上り藤), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). It is scaled as the package's 丸に下がり藤 maru-ni-sagari-fuji is, so the two read as a pair; it reaches about 0.75 of the radius rather than rule 6's 0.79. (1892年の紋帳に、この紋そのものの図はありません。紋帳の藤が並ぶ32コマに、輪に入った藤はありません。図柄は、紋帳の32コマ、右頁、三段目、右から三列目の「上り藤」から測った、このパッケージの「上がり藤」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。このパッケージの「丸に下がり藤」と同じ割合で縮め、二つが対になって見えるようにしています。そのため、図柄はルール6の半径の0.79倍ではなく、約0.75倍まで届きます。)
+
+99 guides, 4 shapes, 191 steps.
 
 ## Wisteria wreath · 藤の丸 (`fuji-no-maru`)
 
@@ -6824,6 +6848,18 @@ Measured: The printed blades extend to an overall width of about 320. The two ha
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, fourth row, fourth column from the right: ちがひ鎌 (左頁、四段目、右から四列目「ちがひ鎌」); public domain (保護期間満了); read 2026-11-26.
 
 16 guides, 4 shapes, 29 steps.
+
+## Crossed sickles in a circle · 丸に違い鎌 (`maru-ni-chigai-kama`)
+
+The crossed sickles scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+違い鎌を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, fourth row, fourth column from the right: ちがひ鎌 (左頁、四段目、右から四列目「ちがひ鎌」); public domain (保護期間満了); read 2026-11-26.
+
+Variant: No cell of its own in the 1892 crest book: frame 18, where the book prints its sickles, has one sickle in a ring (丸に一ッ鎌, left page, third row, fourth column) but not two crossed. The motif is the package's 違い鎌 chigai-kama, measured from its cell, frame 18, left page, fourth row, fourth column from the right (ちがひ鎌), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). Its blade tips, the farthest part from the centre, meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の鎌が並ぶ18コマには、輪に入った一つの鎌（「丸に一ッ鎌」、左頁、三段目、右から四列目）はありますが、輪に入った違い鎌はありません。図柄は、紋帳の18コマ、左頁、四段目、右から四列目の「ちがひ鎌」から測った、このパッケージの「違い鎌」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。刃の先（中心からいちばん遠いところ）が、輪の内側の白に接しています。)
+
+18 guides, 5 shapes, 35 steps.
 
 ## Folded pot stand · 畳釜敷 (`tatami-kamashiki`)
 
@@ -10252,6 +10288,18 @@ Take the standard flower lozenge at reduced reach and surround it with the threa
 Measured: The flower reaches about 86 per cent of the outer ring's diameter from side to side. The standard flower-lozenge build has a reach of 82 in the package's 96-unit thread ring.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, left page, second row, first column from the right: 糸ワニ花びし (左頁、二段目、右から一列目「糸ワニ花びし」); public domain (保護期間満了); read 2026-11-27.
+
+20 guides, 6 shapes, 43 steps.
+
+## Flower lozenge in a circle · 丸に花菱 (`maru-ni-hanabishi`)
+
+The flower lozenge scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+花菱を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, left page, first row, first column counted from the right: 花びし (measured, and drawn with compass and ruler) (左頁、一段目、右から一列目「花びし」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
+
+Variant: No cell of its own in the 1892 crest book: frame 8, where the book prints its flower lozenges, has it in a thread ring (糸に花びし, left page, second row, first column) and the sword and serrated ones in a ring (丸にけん花びし, 丸に鬼花びし), but not the plain flower lozenge in a medium ring. The motif is the package's 花菱 hanabishi, measured from its cell, frame 8, left page, first row, first column from the right (花びし), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). (1892年の紋帳に、この紋そのものの図はありません。紋帳の花菱が並ぶ8コマには、糸輪に入った花菱（「糸に花びし」、左頁、二段目、右から一列目）と、輪に入った剣花菱と鬼花菱（「丸にけん花びし」「丸に鬼花びし」）はありますが、中輪に入ったふつうの花菱はありません。図柄は、紋帳の8コマ、左頁、一段目、右から一列目の「花びし」から測った、このパッケージの「花菱」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。)
 
 20 guides, 6 shapes, 43 steps.
 

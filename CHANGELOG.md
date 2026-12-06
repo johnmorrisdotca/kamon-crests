@@ -8,6 +8,18 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **丸に違い柏 (`maru-ni-chigai-gashiwa`), a variant.** 違い柏 (frame 17, ちがひかしは) in the package's medium ring, the front leaf's tip at the ring's white. The 1892 crest book rings three oak leaves, not two crossed.
+
+- **丸に剣木瓜 (`maru-ni-ken-mokko`), a variant.** 剣木瓜 (frame 44, 釼木瓜) in the package's medium ring. The book rings the plain quince only.
+
+- **丸に源氏車 (`maru-ni-genji-guruma`), a variant.** 源氏車 (frame 27, 源氏車) in the package's medium ring, its rim at the ring's white. The book has the wheel whole and split, but never in a ring.
+
+- **丸に八つ矢車 (`maru-ni-yatsu-yaguruma`), a variant.** 八つ矢車 (frame 29, 八ッ矢車) in the package's medium ring, the vanes' outer corners at the ring's white. The book rings crossed arrows, not the arrow wheel.
+
+## [1.5.0] - 2026-12-07
+
+### Added
+
 - **丸に桜 (`maru-ni-sakura`), a variant.** 桜 (frame 37, さくら) in the package's medium ring, its petal tips at the ring's white. The 1892 crest book rings no cherry.
 
 - **丸に笹竜胆 (`maru-ni-sasa-rindo`), a variant.** 笹竜胆 (frame 13, 笹りんだう) in the package's medium ring. The book rings two gentians (丸に二ッりんだう) but not the bamboo-grass gentian.
@@ -16,13 +28,13 @@ All notable changes to this project are written here. The format follows
 
 - **丸に抱き柏 (`maru-ni-daki-gashiwa`), a variant.** 抱き柏 (frame 17, 抱かしは) in the package's medium ring, as 丸に一枚柏 sets its leaf. The book rings one oak leaf and three, not two embracing.
 
-- **丸に違い柏 (`maru-ni-chigai-gashiwa`), a variant.** 違い柏 (frame 17, ちがひかしは) in the package's medium ring, the front leaf's tip at the ring's white. The 1892 crest book rings three oak leaves, not two crossed.
+- **丸に花菱 (`maru-ni-hanabishi`), a variant.** 花菱 (frame 8, 花びし) in the package's medium ring. The 1892 crest book rings the plain flower lozenge only in a thread ring.
 
-- **丸に剣木瓜 (`maru-ni-ken-mokko`), a variant.** 剣木瓜 (frame 44, 釼木瓜) in the package's medium ring. The book rings the plain quince only.
+- **丸に上がり藤 (`maru-ni-agari-fuji`), a variant.** 上がり藤 (frame 32, 上り藤) in the package's medium ring, scaled as 丸に下がり藤 is. The book rings no wisteria.
 
-- **丸に源氏車 (`maru-ni-genji-guruma`), a variant.** 源氏車 (frame 27, 源氏車) in the package's medium ring, its rim at the ring's white. The book has the wheel whole and split, but never in a ring.
+- **丸に違い鎌 (`maru-ni-chigai-kama`), a variant.** 違い鎌 (frame 18, ちがひ鎌) in the package's medium ring, its blade tips at the ring's white. The book rings one sickle, not two crossed.
 
-- **丸に八つ矢車 (`maru-ni-yatsu-yaguruma`), a variant.** 八つ矢車 (frame 29, 八ッ矢車) in the package's medium ring, the vanes' outer corners at the ring's white. The book rings crossed arrows, not the arrow wheel.
+- **丸に抱き沢瀉 (`maru-ni-daki-omodaka`), a variant.** 抱き沢瀉 (frame 14, だき沢瀉) in the package's medium ring. The book rings a single arrowhead, not two embracing.
 
 ### Fixed
 
@@ -1637,7 +1649,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.4.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.5.0...HEAD
+[1.5.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.4.0...v1.5.0
 [1.4.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.1.0...v1.2.0
