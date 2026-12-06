@@ -6,6 +6,8 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-06
+
 ### Added
 
 - **槌 (`tsuchi`).** The plain mallet: the head seen from one end, with the rings of the wood on its end face, the grain in chevrons on its side, and a lobed piece above and below. Measured from frame 22 of the 1892 crest book.
@@ -1540,7 +1542,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.2.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.3.0...HEAD
+[1.3.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v0.37.0...v1.0.0
