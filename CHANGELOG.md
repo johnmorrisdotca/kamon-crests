@@ -20,6 +20,14 @@ All notable changes to this project are written here. The format follows
 
 - **丸に平四つ目 (`maru-ni-hira-yotsume`), a variant.** 平四つ目 (frame 19, 平四ッ目) in the package's medium ring, the squares' corners at the ring's white. The book rings the four eyes stood on their corners, not flat.
 
+- **丸に六文銭 (`maru-ni-roku-mon-sen`), a variant.** 六文銭 (frame 45, 六文銭) in the package's medium ring, the corner coins just inside the ring's white. The 1892 crest book rings none of its coins.
+
+- **丸に分銅 (`maru-ni-fundo`), a variant.** 分銅 (frame 32, ふんどう) in the package's medium ring. The book rings only the flowered weight.
+
+- **丸に日の丸扇 (`maru-ni-hinomaru-ogi`), a variant.** 日の丸扇 (frame 35, 五本骨日の丸扇) in the package's medium ring, set as 丸に五本骨扇 sets the plain fan.
+
+- **丸に八重桔梗 (`maru-ni-yae-kikyo`), a variant.** 八重桔梗 (frame 40, 八重ききやう) in the package's medium ring, the front petals' tips at the ring's white. The book rings only one balloon flower seen from the side.
+
 - **陰五三桐 (`kage-gosan-no-kiri`), a variant.** 五三桐 drawn all in outline: every leaf, each bud (outlined as one shape, the discs it is made of joined) and the joint a thread-weight line inside its own edge, the midribs and veins lines of the same width. The book has no paulownia in outline (its nearest is 中かげ桐, frame 38).
 
 ### Fixed
