@@ -766,6 +766,8 @@ Crests are measured only from the 1892 crest book, cell by cell as listed here. 
 
 くもの雪輪 (`kumo-no-yukiwa`) was measured from frame 41 of the 1892 crest book (left page, fourth row, first column from the right).
 
+りょう三つ鱗 (`ryo-mitsu-uroko`) was measured from frame 14 of the 1892 crest book (right page, fourth row, first column from the right, りやう三ッうろこ).
+
 三つ星 (`mitsu-boshi`) was measured from frame 9 of the 1892 crest book (left page, second row, fourth column from the right, 三ッほし). It was redrawn from that cell.
 
 ## Names, readings and houses

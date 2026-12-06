@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **りょう三つ鱗 (`ryo-mitsu-uroko`).** Three equal crown-shaped scales stacked like 三つ鱗, one in front of two, each ruled with a level foot, flaring sides and a top edge that dips and rises to a point, with a white upright triangle and three white ribs a side inside. Measured from its cell in frame 14 of the 1892 crest book (りやう三ッうろこ, right page, fourth row, first column from the right).
+
 ### Changed
 
 - **三つ星 (`mitsu-boshi`) is redrawn from its own cell** in frame 9 of the 1892 crest book (三ッほし, left page, second row, fourth column from the right): the three discs now touch one another, as the print's three circles do, where a narrow white lay between them, and their proportions come from the book in place of a present-day picture.
