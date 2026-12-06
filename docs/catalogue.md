@@ -1,6 +1,6 @@
 # The catalogue
 
-944 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+945 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -156,6 +156,7 @@
 | 21 | `goshichi-no-kiri` | 五七桐 | Paulownia, seven-five-seven | kiri | form | none | paulownia ×3 | 7180 |
 | 678 | `goshichi-oni-kiri` | 五七鬼桐 | Serrated paulownia, five-seven-five | kiri | form | none | paulownia ×3 | 5465 |
 | 673 | `hana-kiri` | 花桐 | Star-flowered paulownia | kiri | form | none | paulownia ×3 | 5011 |
+| 946 | `kage-gosan-no-kiri` *variant* | 陰五三桐 | Outlined paulownia, five-three-five | kiri | form | none | paulownia ×3 | 9583 |
 | 554 | `kiri-cho` | 桐蝶 | Paulownia butterfly | kiri | form | none | paulownia ×3 | 2254 |
 | 553 | `korin-kiri` | 光琳桐 | Korin paulownia | kiri | form | none | paulownia ×3 | 3122 |
 | 698 | `maru-ni-chukage-kiri` | 丸に中陰桐 | Mid-shadow paulownia in a circle | kiri | form | ring-medium | paulownia ×3 | 4202 |

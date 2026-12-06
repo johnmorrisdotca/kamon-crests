@@ -18,6 +18,8 @@ All notable changes to this project are written here. The format follows
 
 - **丸に五三鬼桐 (`maru-ni-gosan-oni-kiri`), a variant.** 五三鬼桐 in the package's medium ring. The book rings no serrated paulownia.
 
+- **陰五三桐 (`kage-gosan-no-kiri`), a variant.** 五三桐 drawn all in outline: every leaf, bud and the joint a thread-weight line inside its own edge, the midribs and veins lines of the same width. The book has no paulownia in outline (its nearest is 中かげ桐, frame 38).
+
 - **Where a crest comes from: `origin`, "book" or "variant".** Every record now says `origin: "book"` when the crest has its own cell in the 1892 crest book, or `origin: "variant"` when it has none (紋帳にない紋). A variant is still drawn only from the book: from parts already drawn from its cells (a book-drawn motif in the package's standard ring) or from a plain geometric construction, and its provenance says plainly that it has no cell and names the cells its parts come from (construction rule 17). `findCrests({ origin: "book" })` leaves the variants out, `facets().origins` counts them, `ORIGINS` in `/parts` names the two in English and Japanese, the catalogue marks a variant, and the demo has a row of choices (All, From the book, Variants) and a small mark on a variant's tile and card. Thirty-eight published crests are marked as variants: 丸に井桁, 籠目, 亀甲に片喰, 丸に山桜, 丸に三つ銀杏, 扇, 帆掛け船, 三日月, 藤の丸, 蜻蛉, 向かい嘴合い雁金, 丸に桔梗, 丸に一つ菱, 右二つ巴, 九枚笹, 五本骨扇, 丸に五本骨扇, 丸に抱き茗荷, 丸に三つ盛り亀甲に花菱, 鳥居, 丸に三つ葉葵, 丸に立ち葵, 一文字, 矢筈, 丸に矢筈, 七曜, 丸に七曜, 二つ引両, 三つ引両, 丸に三つ引両, 丸に竪二つ引両, 三階菱, 丸に籠目, 丸に井筒, 千鳥, 丸に九曜, 角九曜 and 右一つ巴.
 
 ### Changed
