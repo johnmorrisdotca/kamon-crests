@@ -167,6 +167,30 @@ export const itowaNiMitsumoriKikkoNiHanabishi = defineCrest({
   },
 });
 
+export const kikkoNiMitsuGashiwa = defineCrest({
+  id: "kikko-ni-mitsu-gashiwa",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frames 16, 17, 40 and 41 have no oak leaves in a tortoise shell. Its shell is the package's 亀甲に花菱 kikko-ni-hanabishi's, measured from frame 41, right page, second row, second column (亀甲); its three oak leaves are the package's 三つ柏 mitsu-gashiwa, measured from frame 17, right page, third row, second column (三ッかしは), unchanged but for their size, their tips at the flower's reach in that shell.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。16、17、40、41コマに、亀甲に柏を入れた図はありません。亀甲は、紋帳の「亀甲」（41コマ、右頁、二段目、右から二列目）から測った、このパッケージの「亀甲に花菱」の亀甲です。三枚の柏の葉は、紋帳の「三ッかしは」（17コマ、右頁、三段目、右から二列目）から測った、このパッケージの「三つ柏」で、大きさだけを変え、葉の先を、その亀甲の中の花菱と同じところまでにしています。",
+  },
+  name: { en: "Three oak leaves in a hexagon", ja: "亀甲に三つ柏" },
+  reading: "きっこうにみつがしわ",
+  romaji: "kikkō ni mitsu-gashiwa",
+  frame: "hexagon",
+  motifs: [{ motif: "oak", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["oak leaves in a tortoise shell", "亀甲に三つ柏葉"],
+  construction: {
+    en: "A tortoise-shell hexagon, one corner up: a thick band, a narrow white line, a thin line, and inside it the three oak leaves, their tips as far out as the flower lozenge's side petals in 亀甲に花菱.",
+    ja: "角を上にした亀甲です。太い帯、細い白線、細い線の順に重ね、その内側に三枚の柏の葉を収めます。葉の先は、亀甲に花菱の左右の花びらと同じところまでにします。",
+  },
+  build(c) {
+    c.stepRound(92);
+    kikkoShell(c, C0, [92, 64, 59, 54]);
+    mitsuGashiwaBuild(c, "oak", 44);
+  },
+});
+
 // Three trefoils of the honeycomb round one hexagon. A hexagon of side A stands corner up; the other nine are laid on it in a
 // honeycomb, three round each of the three corners that stand on the vertical and the two slanted lines through its centre.
 // Everything is set out from the central hexagon's centre, `HEART`, X so that the whole
