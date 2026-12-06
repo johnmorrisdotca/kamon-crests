@@ -955,4 +955,8 @@ export const NUMBERS: Record<string, number> = {
   "itowa-ni-mitsumori-kikko-ni-hanabishi": 952,
   "ippon-hei": 953,
   "ogura-cho": 954,
+  "maru-ni-goshichi-no-kiri": 955,
+  "kokumochi-jinuki-goshichi-no-kiri": 956,
+  "gosan-oni-kiri": 957,
+  "maru-ni-gosan-oni-kiri": 958,
 };

@@ -1839,6 +1839,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 187 guides, 7 shapes, 209 steps.
 
+## Serrated paulownia, five-three-five · 五三鬼桐 (`gosan-oni-kiri`)
+
+The five-seven serrated paulownia's three sharp-toothed leaves, with fewer florets on its jagged spikes: on the middle spike two pairs below the top one, five in all, and on each side spike one pair below the top one, three in all. The side spikes are shorter than the five-seven's.
+
+五七鬼桐の、鋭く刻んだ三枚の葉はそのままで、ぎざぎざの花穂の花を減らします。中央の花穂は、いちばん上の花の下に二対で五つ、左右の花穂は、いちばん上の花の下に一対で三つずつです。左右の花穂は、五七鬼桐より短くなります。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, second row, third column from the right: 五七おに桐 (its leaves, and the shape of its spikes) (左頁、二段目、右から三列目「五七おに桐」（葉と、花穂の形）); public domain (保護期間満了); read 2026-12-07.
+
+Variant: No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, have the serrated paulownia plain only as the five-seven (五七おに桐), and as the five-three only in mid-shadow (中陰おに桐). Its leaves are the package's 五七鬼桐 goshichi-oni-kiri's, measured from frame 38, left page, second row, third column (五七おに桐), unchanged. Its spikes are that crest's serrated spikes with a tier fewer each: five florets on the middle one and three on each side one, as the book's 中陰おに桐 (frame 39, right page, fourth row, first column) has them; the middle spike is 五七鬼桐's side spike at the middle spike's size, and a side spike is the same spike with its lower tier left off, standing a little lower so that its foot is still under the side leaf. (1892年の紋帳に、この紋そのものの図はありません。紋帳の桐が並ぶ38コマと39コマで、鬼桐は、ふつうの形では五七（「五七おに桐」）しかなく、五三の花穂の鬼桐は中陰の形（「中陰おに桐」）だけです。葉は、紋帳の「五七おに桐」（38コマ、左頁、二段目、右から三列目）から測った、このパッケージの「五七鬼桐」の葉と同じです。花穂は、同じ紋のぎざぎざの花穂を一段ずつ減らしたもので、紋帳の「中陰おに桐」（39コマ、右頁、四段目、右から一列目）と同じく、中央に花を五つ、左右に三つずつつけます。中央の花穂は、五七鬼桐の左右の花穂を、中央の花穂と同じ大きさにしたものです。左右の花穂は、その花穂から下の一段を除き、根元が左右の葉の下に隠れるように、少し下げて立てたものです。)
+
+191 guides, 7 shapes, 223 steps.
+
 ## Paulownia, seven-five-seven · 五七桐 (`goshichi-no-kiri`)
 
 The same plan as the five-three paulownia with more and smaller florets: seven on the middle spike and five on each of the others. Below the top floret the middle spike has three pairs and each side spike two. The spikes stand a little taller than the five-three paulownia's. The left half is struck first and the right half is struck in place as its mirror.
@@ -1959,6 +1971,30 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 89 guides, 9 shapes, 136 steps.
 
+## Serrated paulownia, five-three-five, in a circle · 丸に五三鬼桐 (`maru-ni-gosan-oni-kiri`)
+
+The five-three serrated paulownia scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.
+
+五三鬼桐を縮めて、直径の約10分の1の太さの輪の中に、狭く均一なすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, second row, third column from the right: 五七おに桐 (its leaves, and the shape of its spikes) (左頁、二段目、右から三列目「五七おに桐」（葉と、花穂の形）); public domain (保護期間満了); read 2026-12-07.
+
+Variant: No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, ring only the plain five-three paulownia (丸に五三きり) and the mid-shadow one (丸ニ中かげきり), never a serrated one. It is the package's 五三鬼桐 gosan-oni-kiri, unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6), as the package's 丸に五三桐 is. Its leaves are the package's 五七鬼桐 goshichi-oni-kiri's, measured from frame 38, left page, second row, third column (五七おに桐), unchanged. Its spikes are that crest's serrated spikes with a tier fewer each: five florets on the middle one and three on each side one, as the book's 中陰おに桐 (frame 39, right page, fourth row, first column) has them; the middle spike is 五七鬼桐's side spike at the middle spike's size, and a side spike is the same spike with its lower tier left off, standing a little lower so that its foot is still under the side leaf. (1892年の紋帳に、この紋そのものの図はありません。紋帳の桐が並ぶ38コマと39コマで、輪に入っているのは、ふつうの五三桐（「丸に五三きり」）と中陰桐（「丸ニ中かげきり」）だけで、鬼桐はありません。このパッケージの「五三鬼桐」を、このパッケージの「丸に五三桐」と同じように、大きさだけを変え、このパッケージの中輪（ルール6）の中に、輪の内側の白を残して入れています。葉は、紋帳の「五七おに桐」（38コマ、左頁、二段目、右から三列目）から測った、このパッケージの「五七鬼桐」の葉と同じです。花穂は、同じ紋のぎざぎざの花穂を一段ずつ減らしたもので、紋帳の「中陰おに桐」（39コマ、右頁、四段目、右から一列目）と同じく、中央に花を五つ、左右に三つずつつけます。中央の花穂は、五七鬼桐の左右の花穂を、中央の花穂と同じ大きさにしたものです。左右の花穂は、その花穂から下の一段を除き、根元が左右の葉の下に隠れるように、少し下げて立てたものです。)
+
+192 guides, 8 shapes, 227 steps.
+
+## Five-seven-five paulownia in a circle · 丸に五七桐 (`maru-ni-goshichi-no-kiri`)
+
+The five-seven paulownia scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.
+
+五七桐を縮めて、直径の約10分の1の太さの輪の中に、狭く均一なすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, right page, first row, the leftmost cell: 五七きり (右頁、一段目、右から四列目（いちばん左）「五七きり」); public domain (保護期間満了); read 2026-11-24.
+
+Variant: No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, have the five-three paulownia in a ring (丸に五三きり, frame 38, left page, third row, the leftmost cell) but no five-seven paulownia in one. Its paulownia is the package's 五七桐 goshichi-no-kiri, measured from frame 38, right page, first row, the leftmost cell (五七きり), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6), as the package's 丸に五三桐 is. (1892年の紋帳に、この紋そのものの図はありません。紋帳の桐が並ぶ38コマと39コマには、輪に入った五三桐（「丸に五三きり」、38コマ、左頁、三段目、いちばん左）はありますが、輪に入った五七桐はありません。桐は、紋帳の「五七きり」（38コマ、右頁、一段目、いちばん左）から測った、このパッケージの「五七桐」です。このパッケージの「丸に五三桐」と同じように、大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。)
+
+109 guides, 9 shapes, 154 steps.
+
 ## Paulownia lozenge · 桐菱 (`kiri-bishi`)
 
 Spread two veined leaves to the sides and point the third down. Three broad clusters of flowers rise behind the joint and form the upper sides of a lozenge.
@@ -2040,6 +2076,18 @@ Measured: The paper shows the white form reaching near the round field. The cent
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, second row, second column from the right: こくもち五三きり (左頁、二段目、右から二列目「こくもち五三きり」); public domain (保護期間満了); read 2026-11-26.
 
 158 guides, 2 shapes, 205 steps.
+
+## Five-seven-five paulownia cut out of a black disc · 石持ち地抜き五七桐 (`kokumochi-jinuki-goshichi-no-kiri`)
+
+A black disc, and inside it the five-seven paulownia cut out in white, a little larger than the plain crest so that its leaves come close to the disc's edge. Its veins, its midribs and the narrow lines between its leaves, its spikes and its joint stay black.
+
+黒い円の中から、五七桐を白く抜きます。葉が円の縁の近くまで届くように、五七桐の紋より少し大きくします。葉脈、中肋、葉と花穂と節の間の細い線は、黒く残します。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, right page, first row, the leftmost cell: 五七きり (右頁、一段目、右から四列目（いちばん左）「五七きり」); public domain (保護期間満了); read 2026-11-24.
+
+Variant: No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, have the five-three paulownia cut out of a black disc (こくもち五三きり, frame 38, left page, second row, second column) but not the five-seven. Its paulownia is the package's 五七桐 goshichi-no-kiri, measured from frame 38, right page, first row, the leftmost cell (五七きり), unchanged but for its size, cut white out of a black disc as the こくもち五三きり cell's is: its leaves reach 0.94 of the disc's radius, near that cell's 0.95, and its veins and the thin lines between its pieces stay black. (1892年の紋帳に、この紋そのものの図はありません。紋帳の桐が並ぶ38コマと39コマには、黒い円から五三桐を白く抜いた図（「こくもち五三きり」、38コマ、左頁、二段目、右から二列目）はありますが、五七桐を抜いた図はありません。桐は、紋帳の「五七きり」（38コマ、右頁、一段目、いちばん左）から測った、このパッケージの「五七桐」で、大きさだけを変え、「こくもち五三きり」の図と同じように、黒い円から白く抜いています。葉は、円の半径の0.94倍まで届き（その図では0.95倍）、葉脈と、各部分の間の細い線は、黒のまま残ります。)
+
+168 guides, 2 shapes, 205 steps.
 
 ## Three-part gardenia · 三つ割り梔子 (`mitsuwari-kuchinashi`)
 
