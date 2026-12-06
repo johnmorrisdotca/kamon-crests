@@ -1,6 +1,6 @@
 # Caption and part-name strings
 
-The step captions, the part names and the control words in Chinese (Simplified and Traditional), German, French, Spanish and Korean, each beside its English, for review. The English wording is unchanged. A crest's own name stays English or Japanese.
+The step captions, the part names and the control words in Chinese (Simplified and Traditional), German, French, Spanish and Korean, each beside its English, for review. The English column is the package's own English, which since 1.4.0 says "Guide lines" for the underdrawing ("Finished: erase the guide lines" at the end); the other languages keep their own word for the underdrawing. A crest's own name stays English or Japanese.
 
 A caption is one sentence of `stepCaption`. `{n}`, `{total}`, `{width}` and `{name}` stand where a number or a part name is filled in. The part names are what `termName` returns, including `frame`, the word for a crest's frame.
 

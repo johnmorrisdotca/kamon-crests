@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Changed
 
+- **Plainer English captions.** `stepCaption` in English now begins an underdrawing step with "Guide lines: " (was "Underdrawing: ") and ends with "Finished: erase the guide lines" (was "Finished: rub out the underdrawing"). The other languages are unchanged.
+
 - **Construction rule 6: the package ring is kept.** Where the book's ringed cell draws a thinner ring with the motif touching it, the crest still takes the package's ring and the white gap inside it, and its note says how the cell differs.
 
 - **三つ柏 (`mitsu-gashiwa`) and 丸に三つ柏 (`maru-ni-mitsu-gashiwa`): five veins a side, and roots that narrow into the hub.** Each leaf now has a fifth, short, low pair of veins, as the 丸に三ッ柏 cell shows on all three leaves and the plain cell on its lower two; and each leaf's root narrows into the hub along ruled lines touching its lowest lobes, where small square corners stood beside the hub before.
