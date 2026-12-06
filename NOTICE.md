@@ -403,6 +403,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 細川桜 (`hosokawa-sakura`) was measured from frame 37 of the 1892 crest book (right page, third row, second column from the right).
 
+山桜 (`yamazakura`) was measured from frame 37 of the 1892 crest book (right page, third row, third column from the right: 山さくら); 丸に山桜 (`maru-ni-yamazakura`) draws the same flower in a ring.
+
 重ね桜 (`kasane-sakura`) was measured from frame 37 of the 1892 crest book (right page, first row, fourth column from the right).
 
 

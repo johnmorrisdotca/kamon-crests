@@ -178,7 +178,7 @@
 | 446 | `maru-ni-hitotsu-kohone` | 丸に一つ河骨 | One spatterdock in a circle | kohone | arrangement | ring-thin | spatterdock ×1 | 2706 |
 | 447 | `futatsu-tsuru-kohone` | 二つ蔓河骨 | Two vine spatterdocks | kohone | arrangement | none | spatterdock ×2 | 6772 |
 | 617 | `kohone-bishi` | 河骨菱 | Spatterdock lozenge | kohone | arrangement | none | spatterdock ×2 | 6155 |
-| 23 | `yamazakura` | 山桜 | Mountain cherry | sakura | base | none | cherry ×5 | 2813 |
+| 23 | `yamazakura` | 山桜 | Mountain cherry | sakura | base | none | cherry ×5 | 4558 |
 | 499 | `chu-kage-kara-zakura` | 中陰唐桜 | Kara cherry blossom in middle shadow | sakura | count | none | cherry ×1 | 8672 |
 | 285 | `chu-kage-sakura` | 中陰桜 | Cherry blossom in middle shadow | sakura | count | none | cherry ×1 | 6715 |
 | 300 | `chu-kage-ura-sakura` | 中陰裏桜 | Back of a cherry blossom in middle shadow | sakura | count | none | cherry ×1 | 5130 |
@@ -192,7 +192,7 @@
 | 774 | `yae-ura-sakura` | 八重裏桜 | Reverse double cherry blossom | sakura | count | none | cherry ×1 | 5335 |
 | 644 | `mitsu-wari-yamazakura` | 三つ割り山桜 | Three split mountain cherry blossoms | sakura | count | none | cherry ×3 | 3976 |
 | 772 | `tabane-zakura` | 束ね桜 | Tied cherry sprigs | sakura | count | none | cherry ×4 | 23275 |
-| 24 | `maru-ni-yamazakura` | 丸に山桜 | Mountain cherry in a circle | sakura | frame | ring-medium | cherry ×5 | 3104 |
+| 24 | `maru-ni-yamazakura` | 丸に山桜 | Mountain cherry in a circle | sakura | frame | ring-medium | cherry ×5 | 4429 |
 | 460 | `chiri-sakura` | 散り桜 | Scattered cherry blossoms | sakura | arrangement | none | cherry ×3 | 4474 |
 | 283 | `hosokawa-sakura` | 細川桜 | Hosokawa cherry blossom | sakura | house | none | cherry ×1 | 3822 |
 | 122 | `kumai-zasa` | 九枚笹 | Nine bamboo-grass leaves | sasa | base | none | bamboo-grass ×9 | 1245 |

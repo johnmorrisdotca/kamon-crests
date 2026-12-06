@@ -107,7 +107,7 @@ export const maruNiUmeBachi = defineCrest({
   },
 });
 
-/** A cherry petal pointing up from the centre: broad, with a notch in its tip. */
+/** The mountain cherry of the 1892 book: five notched petals, thirty rays and a ringed middle. */
 const sakuraBuild = (c: Parameters<(typeof umeBachi)["build"]>[0], reach: number): void => sakura5(c, "cherry", reach);
 
 export const yamazakura = defineCrest({
@@ -120,9 +120,11 @@ export const yamazakura = defineCrest({
   families: [],
   aliases: ["sakura", "cherry blossom"],
   construction: {
-    en: "Five petals, each notched at its tip, round a small disc; on each petal three thin white stamens run out from near the centre and end in a dot.",
-    ja: "先に切れ込みのある花弁を五枚、小さな円のまわりに並べます。各花弁に、中心の近くから伸びて先が点で終わる細い白いしべを三本入れます。",
+    en: "Five petals round a small disc ringed with a white line. Each petal is a large circle centred on its axis with a small circle either side of its tip, notched by two lines from a point on the axis to where the small circles cross the large one. Neighbouring petals meet where their large circles cross, and a short white line runs in from there. Thirty thin white rays, six to a petal, run out from the ring and end in a small dot.",
+    ja: "白い線で囲んだ小さな円のまわりに、花びらを五枚並べます。花びらは、花びらの中心線の上に中心を置いた大きな円でつくり、先の両側には小さな円を一つずつ置きます。先には、中心線の上の一点から、小さな円が大きな円と交わるところへ二本の線を引いて、切れ込みを入れます。となり合う花びらは、大きな円が交わるところで出会い、そこから内側へ短い白い線を入れます。白い輪から外へ、細い白い線を三十本（花びら一枚に六本）伸ばし、それぞれの先を小さな点で終えます。",
   },
+  measured: "The 山さくら of the 1892 crest book, in a reach of 100 (the petals' farthest point). Its outline was read from the cell, the five petals laid over each other and mirrored into one (rule 16), and the construction fitted to that one petal: the two overlap on 98.8 percent of their area. The petal's side is a circle of 37.3 about a point on its axis 62 out (least squares, rms 0.3), its tip two circles of 9.7 whose centres are 90.3 out and 9.5 degrees either side of the axis, and its notch two lines from a point on the axis 89.7 out (the fit used lines touching the tip circles; they are drawn to where the tip circles cross the side circle, which turns them by under 1 degree and leaves no stub of the side circle); the petals then meet 58 out, and the book's line between them runs in to 51 to 54 (read on two of the five), drawn to 52. The book has thirty rays (counted on circles 25 to 40 out); they end 48 out in a dot about 1.35 times the line's width, drawn as a dot of 1.1 at the end of a white line of the package's hair. The book spaces them unevenly, 7 to 16 degrees apart; they are drawn 12 degrees apart, six to a petal and mirrored about its axis. The ring in the middle is 10.9 to the middle of its line; in the book it sits 2.7 off the flower's centre, here on it. The book's five petals differ in area by up to 12 percent, the two lower ones 4 to 7 percent above the mean and the upper three 3 to 4 percent below it; each is drawn as the mean. The book's flower is turned 2 degrees; here a petal stands upright. Inside 52 the petals are one black area, so the flower is drawn as one piece (its petal's circles struck at each of the five turns), not as five pieces turned. The drawing before had three stamens ending in dots on each petal, like the book's 細川さくら, not this cell; nothing of it is kept. No number is taken from a Wikimedia Commons picture.",
+  source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "right page, third row, third column from the right: 山さくら", ja: "右頁、三段目、右から三列目「山さくら」" }, read: "2026-12-06", measured: true },
   build(c) {
     sakuraBuild(c, 90);
   },
@@ -141,6 +143,7 @@ export const maruNiYamazakura = defineCrest({
     en: "The mountain cherry inside a ring about a tenth of the diameter thick.",
     ja: "直径の約10分の1の太さの輪の中に山桜を収めます。",
   },
+  measured: "The flower is the 山桜 above, measured from its cell in frame 37 (right page, third row, third column from the right: 山さくら), inside the package's medium ring.",
   build(c) {
     const inner = c.ring("ring-medium");
     sakuraBuild(c, inner - RING_GAP);
