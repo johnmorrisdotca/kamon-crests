@@ -46,6 +46,26 @@ export const itowaNiMitsuYa = defineCrest({
   },
 });
 
+export const maruNiMitsuYa = defineCrest({
+  id: "maru-ni-mitsu-ya",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 29, where the book prints its arrows, has the three arrows only in a thread ring (糸ニ三ッ矢, left page, first row, second column from the right), not in a medium ring. The arrows are that cell's, as the package's 糸輪に三つ矢 itowa-ni-mitsu-ya draws them, unchanged but for their size; the thread ring is replaced by the package's medium ring with the package's white inside it (rule 6), and the arrows' tips reach 0.79 of the radius, the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の矢が並ぶ29コマには、糸輪に入った三つ矢（「糸ニ三ッ矢」、左頁、一段目、右から二列目）はありますが、中輪に入ったものはありません。矢は、このパッケージの「糸輪に三つ矢」が描くその図の矢で、大きさだけを変えています。糸輪をこのパッケージの中輪（ルール6）に替え、輪の内側の白を残して、矢の先が半径の0.79倍、輪の内側の白に届くようにしています。",
+  },
+  name: { en: "Three arrows in a circle", ja: "丸に三つ矢" },
+  reading: "まるにみつや",
+  romaji: "maru ni mitsu ya",
+  frame: "ring-medium",
+  motifs: itowaNiMitsuYa.motifs,
+  families: [],
+  aliases: ["three arrows in a ring", "丸に三ッ矢"],
+  construction: { en: "The three arrows of the thread-ringed crest, set in a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "糸輪に三つ矢と同じ三本の矢を、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: itowaNiMitsuYa.source,
+  build(c) {
+    itowaMitsuYaBuild(c, c.ring("ring-medium") - RING_GAP);
+  },
+});
+
 export const maruNiChigaiYahazu = defineCrest({
   id: "maru-ni-chigai-yahazu",
   name: { en: "Crossed arrow nocks in a circle", ja: "丸に違い矢筈" },
