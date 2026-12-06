@@ -1057,6 +1057,7 @@ The other hawk-feather crests were redrawn from their own cells of the 1892 cres
 五つ中啓扇 (`itsutsu-chukei-ogi`) was measured from frame 35 of the 1892 crest book (right page, fourth row, fourth column from the right, 五ツちうけいあふぎ).
 松葉車 (`matsuba-guruma`) was measured from frame 31 of the 1892 crest book (right page, second row, third column from the right, 松葉くるま).
 一本幣 (`ippon-hei`) was measured from frame 10 of the 1892 crest book (left page, second row, fourth column from the right, 一本幣).
+割り桐 (`wari-giri`) was measured from frame 38 of the 1892 crest book (left page, first row, third column from the right, わりきり).
 
 ## Not copyright: two notes on the crests themselves
 
