@@ -5386,7 +5386,10 @@
       ]
     },
     "38-L-3-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-oni-kiri"
+      ]
     },
     "38-L-3-4": {
       "status": "drawn",
@@ -6553,8 +6556,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 878,
-      "missing": 335,
+      "drawn": 879,
+      "missing": 334,
       "held": 83
     },
     "frames": {
@@ -6758,8 +6761,8 @@
       },
       "38": {
         "cells": 32,
-        "drawn": 23,
-        "missing": 6,
+        "drawn": 24,
+        "missing": 5,
         "held": 3
       },
       "39": {
@@ -7204,8 +7207,8 @@
       },
       "38L": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 2,
+        "drawn": 13,
+        "missing": 1,
         "held": 2
       },
       "39R": {

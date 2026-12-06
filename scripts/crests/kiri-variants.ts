@@ -5,6 +5,7 @@ import { mamezoKiriBuild, korinKiriBuild, kiriChoBuild, agemakiKiriBuild } from 
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 import { chukageKiriBuild, maruNiChukageKiriBuild } from "./drawn/kiri-shadow.ts";
+import { mitsuOniKiriBuild } from "./drawn/mitsu-oni-kiri.ts";
 
 export const mamezoKiri = defineCrest({
   id: "mamezo-kiri",
@@ -189,5 +190,26 @@ export const maruNiGosanOniKiri = defineCrest({
   build(c) {
     const inner = c.ring("ring-medium");
     gosanOniKiriBuild(c, (inner - RING_GAP) / R);
+  },
+});
+
+export const mitsuOniKiri = defineCrest({
+  id: "mitsu-oni-kiri",
+  name: { en: "Three serrated paulownias", ja: "三つ鬼桐" },
+  reading: "みつおにきり",
+  romaji: "mitsu oni kiri",
+  frame: "none",
+  motifs: [{ motif: "paulownia", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ツ鬼桐", "三つおに桐"],
+  construction: {
+    en: "Three serrated paulownias stand round the centre, turned by equal thirds, each with its joint, a small white ring, the same way out from the centre. From each joint a broad middle leaf with a white midrib and veins points outward, two long side leaves reach sideways until their tips come close to the neighbouring paulownias' leaves, and three spikes point in to the centre: a toothed middle spike with a white middle line, and a cluster of florets on each side. Leaves and spikes are black on the paper, and every printed line inside them is a white line 2 wide. One sixth is drawn, the right half of the upper paulownia, and the rest is that sixth mirrored and turned.",
+    ja: "三つの鬼桐を、中心のまわりに三等分の角度で回して置きます。どの桐も、付け根の小さな白い輪を、中心から同じ距離に置きます。付け根から、白い主脈と葉脈のある広い葉を外へ向け、細長い左右の葉を横へ伸ばして、先をとなりの桐の葉のすぐ近くまで届かせます。花穂は三本で、中心へ向けます。中央の花穂はぎざぎざで、まん中に白い線があり、左右の花穂は小さな花の房です。葉と花穂は黒く塗り、その中の印刷された線はどれも、幅2の白い線にします。上の桐の右半分（全体の六分の一）を作図し、ほかは、それを左右反転させたものと、回したものです。",
+  },
+  measured:
+    "Read from its own cell: the points were taken off the scan by machine as a step in measuring only, then checked by eye; no scan or crop is kept in the repository. The three joints lie 91 to 96 pixels from the crest's centre, at 1, 121 and 243 degrees clockwise from the top; they are set at exactly 0, 120 and 240 degrees and 53.5 units out (rule 16), so the lower two paulownias stand a few units off the print's. The upper paulownia's right half matches the mean of the six halves best, so it is the sixth that is read, and its mirror and turns stand for the other five, which differ from it by a few units here and there in the print. Its leaf tips reach 165 pixels from the centre, the layout circle's 96, so 1.73 pixels to a unit. Each printed line is a run of arcs and ruled lines within 1.2 units of the line's middle, or 0.6 for a line that edges the paper, so the leaves and the middle spike keep their teeth; a line inside a leaf or spike is a white line 2 wide, and a line that edges the paper is 1.2 wide, so the black reaches nearly to its middle. The spike's middle line and the middle leaf's midrib are ruled on the upright. Two breaks are closed: the middle leaf's tip, which runs into the cell's frame and is closed just under it, 94 units out, and one floret of the side cluster, which the print leaves open at its foot. The clusters' loose strokes that close no floret stay white in the paper, and specks under 1.5 square units left where white lines meet are dropped.",
+  source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "left page, third row, third column from the right: 三ツ鬼桐", ja: "左頁、三段目、右から三列目「三ツ鬼桐」" }, read: "2026-12-07", measured: true },
+  build(c) {
+    mitsuOniKiriBuild(c);
   },
 });
