@@ -23,14 +23,14 @@ test("ranks every crest from the simplest, each with its counts under it, withou
   await expect(page.getByTestId("grid").locator(".meter")).toHaveCount(all - waiting);
   await expect(page.getByTestId("tile-janome").locator(".grade")).toHaveText("Complexity 29 · Simple");
   expect(await page.getByTestId("tile-janome").locator(".meter i").evaluate((bar) => bar.style.width)).toBe("29%");
-  await expect(page.getByTestId("tile-tachibana").locator(".meter")).toHaveCount(0);
+  await expect(page.getByTestId("tile-maru-ni-tachibana").locator(".meter")).toHaveCount(0);
   const ranked = await scores(page);
   expect(ranked).toEqual([...ranked].sort((a, b) => a - b));
   // The crests still traced from the book are greyed, say so, and come last.
   const redrawing = await page.getByTestId("grid").locator("li button").evaluateAll((tiles) => tiles.map((tile) => tile.classList.contains("redrawing")));
   expect(redrawing.filter(Boolean)).toHaveLength(waiting);
   expect(redrawing.slice(-waiting).every(Boolean)).toBe(true);
-  await expect(page.getByTestId("tile-tachibana").locator(".note")).toHaveText("Being redrawn");
+  await expect(page.getByTestId("tile-maru-ni-tachibana").locator(".note")).toHaveText("Being redrawn");
   await page.getByRole("tab", { name: "Catalogue" }).click();
   await expect(page.getByTestId("grid").locator(".redrawing")).toHaveCount(0);
   await expect(page.locator("details")).toHaveCount(0);
@@ -74,7 +74,7 @@ test("opens a ranked crest's card and draws it", async ({ page }) => {
 });
 
 test("shows a crest still being redrawn finished, with a note and nothing to play", async ({ page }) => {
-  await page.goto("/?open=tachibana", { waitUntil: "domcontentloaded" });
+  await page.goto("/?open=maru-ni-tachibana", { waitUntil: "domcontentloaded" });
   await settleCard(page);
   await expect(page.getByTestId("detail")).toBeVisible();
   await expect(page.getByTestId("caption")).toHaveText("Being redrawn as a compass construction");
