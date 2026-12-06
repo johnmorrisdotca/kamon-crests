@@ -165,7 +165,7 @@
   "hidari-manji": [{"revision":1,"version":"0.37.0","hash":"97cedef02904b0a3"}],
   "hidari-mitsu-tomoe": [{"revision":1,"version":"0.37.0","hash":"915126bbfed045d3"}],
   "himotsuki-tsuzumi": [{"revision":1,"version":"0.31.0","hash":"a51cef7b878a2c0b"}],
-  "hinomaru-ogi": [{"revision":1,"version":"0.1.0","hash":"13bd564424f7f9cd"}],
+  "hinomaru-ogi": [{"revision":1,"version":"0.1.0","hash":"13bd564424f7f9cd"},{"revision":2,"version":"next","hash":"d35e37dcbded6b44"}],
   "hira-yotsume": [{"revision":1,"version":"0.37.0","hash":"50233460a8173cdd"}],
   "hiraki-bumi": [{"revision":1,"version":"0.36.0","hash":"8179501ed46004ae"}],
   "hiraki-sue-ogi": [{"revision":1,"version":"0.31.0","hash":"b2bb1a4dfdcaffbd"}],

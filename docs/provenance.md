@@ -6245,11 +6245,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Sun-disc fan · 日の丸扇 (`hinomaru-ogi`)
 
-The open fan with a sun disc standing on the upper edge of its paper, a white line round the disc where it lies over the paper.
+The open five-bone fan with a sun disc in its paper. The disc is a circle on the fan's axis, with a white line all round it; the white touches the paper's inner edge at the foot, and the top stands just under the paper's outer edge.
 
-開いた扇の地紙の上の縁に日の丸を重ね、地紙と重なるところは円のまわりを白く抜きます。
+五本骨の開いた扇の地紙に、日の丸を入れます。日の丸は扇の中心線の上にある円で、まわりを白い線で囲みます。その白い線は下の端で地紙の内側の縁に接し、上の端は地紙の外側の縁のすぐ下にあります。
 
-41 guides, 10 shapes, 55 steps.
+Measured: The fan is the five-bone fan (gohonbone-ogi), which was measured from this same cell without its disc. The disc, measured at the frame's full size in the same grid units of 1.6 pixels (half the fan's width 99): its printed circle fitted by least squares (rms 0.7 units) has a radius of 29.5 to the middle of the line, and its centre stands on the fan's axis (0.3 units off) 85 above the pivot, so its top is 4.5 below the paper's outer edge (119) and its foot lies on the paper's inner printed line (55.5, the line running 54 to 57): in the book the two circles share that line at the foot. So the disc is placed by that touch, as the construction says: its white ring meets the paper's inner edge (54), which puts the centre at 54 + 29.5 + 0.825 = 84.3 above the pivot, 0.7 under the fitted 85 and within the fit's rms; the top of the ring is then 4.4 under the outer edge. Placed at the fitted 85, a sliver of black paper 0.7 wide would be left between the ring and the edge. The book prints every crest in outline, a black disc as much as a white one (its 石持 crests are outline circles too), so the cell does not say which the sun is; it is drawn black, as the paper is and as the drawing before had it, with the package's hair of white (1.65 in these units) where its printed line is, the white falling either side of the line's middle. The drawing published before stood the disc on the paper's upper edge, half outside it, on a different fan; nothing of it is kept. No number is taken from a Wikimedia Commons picture.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, right page, third row, fourth column from the right: 五本骨日の丸扇 (右頁、三段目、右から四列目「五本骨日の丸扇」); public domain (保護期間満了); read 2026-12-06.
+
+31 guides, 4 shapes, 49 steps.
 
 ## Crossed paddles in a thread ring · 糸輪に違い櫂 (`itowa-ni-chigai-kai`)
 
