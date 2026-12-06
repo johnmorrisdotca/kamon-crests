@@ -97,6 +97,28 @@ export const maruNiKikuBishi = defineCrest({
   },
 });
 
+export const itowaNiKikuBishi = defineCrest({
+  id: "itowa-ni-kiku-bishi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frames 39 and 40 have no chrysanthemum lozenge in a ring. Its chrysanthemum lozenge is the package's 菊菱 kiku-bishi, measured from frame 39, left page, first row, fourth column (菊びし), unchanged but for its size, set in the package's thread ring with the package's white inside it (rule 6).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。39コマと40コマに、菊菱を輪に入れた図はありません。菊菱は、紋帳の「菊びし」（39コマ、左頁、一段目、右から四列目）から測った、このパッケージの「菊菱」です。大きさだけを変え、このパッケージの糸輪（ルール6）の中に、輪の内側の白を残して入れています。",
+  },
+  name: { en: "Chrysanthemum lozenge in a thread ring", ja: "糸輪に菊菱" },
+  reading: "いとわにきくびし",
+  romaji: "itowa ni kiku bishi",
+  frame: "ring-thread",
+  motifs: [{ motif: "chrysanthemum", count: 16, arrangement: "radial" }],
+  families: [],
+  aliases: ["kiku bishi in thread ring"],
+  construction: {
+    en: "The chrysanthemum lozenge inside a ring as fine as a thread: its level petals reach the narrow white inside the ring, and its upper and lower petals stop sooner, as in the lozenge alone.",
+    ja: "糸のように細い輪の中に菊菱を収めます。左右の花びらは輪の内側の細い白まで届き、上下の花びらは菊菱だけのときと同じように短く止めます。",
+  },
+  build(c) {
+    kikuBishiBuild(c, c.ring("ring-thread") - RING_GAP);
+  },
+});
+
 export const jurokuUragiku = defineCrest({
   id: "juroku-uragiku",
   name: { en: "Sixteen-petal chrysanthemum from behind", ja: "十六裏菊" },
