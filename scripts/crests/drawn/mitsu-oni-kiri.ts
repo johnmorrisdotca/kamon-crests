@@ -165,9 +165,11 @@ const inSixth = (p: V): boolean => {
 
   return a > 0 && a < SIXTH && Math.hypot(p[0], p[1]) < R;
 };
-/** The side florets' stalk, black, from the florets up across the white of the leaf's edge into the leaf. */
-const STALK = thickSeg([40.8, 38], [40.8, 45.6], 1.4);
-const ink = (p: V): boolean => inSixth(p) && (inside(STALK, p) || (!inside(PAPER, p) && !onRing(p) && !bands.some((b) => inside(b, p))));
+/** The side florets' stalk, black, from between the two florets up across the white of the leaf's edge into the leaf, a thin white parting either side of it below the leaf. */
+const STALK = thickSeg([40.8, 31], [40.8, 45.6], 1.4);
+const PARTINGS = [thickSeg([39.7, 31], [39.7, 43], 0.8), thickSeg([41.9, 31], [41.9, 43], 0.8)];
+const ink = (p: V): boolean =>
+  inSixth(p) && (inside(STALK, p) || (!inside(PAPER, p) && !onRing(p) && !PARTINGS.some((b) => inside(b, p)) && !bands.some((b) => inside(b, p))));
 const edge: V = [R * Math.sin((SIXTH * Math.PI) / 180), R * Math.cos((SIXTH * Math.PI) / 180)];
 /** The area a closed outline holds, counterclockwise positive: each piece's chord, and an arc's bulge past its chord. */
 const area = (loop: Region): number =>
@@ -180,7 +182,7 @@ const area = (loop: Region): number =>
   }, 0);
 /** Specks left where several white lines meet are not the print's: a piece smaller than this is dropped. */
 const SPECK = 1.5;
-const sixth = carveWhere([...bands.flat(), ...STALK, ...PAPER, ...ring, ...disc([0, 0], R), seg([0, 0], [0, R]), seg([0, 0], edge)], ink).filter((loop) => Math.abs(area(loop)) > SPECK);
+const sixth = carveWhere([...bands.flat(), ...STALK, ...PARTINGS.flat(), ...PAPER, ...ring, ...disc([0, 0], R), seg([0, 0], [0, R]), seg([0, 0], edge)], ink).filter((loop) => Math.abs(area(loop)) > SPECK);
 
 export const mitsuOniKiriBuild = (c: Builder): void => {
   c.precision(2);
