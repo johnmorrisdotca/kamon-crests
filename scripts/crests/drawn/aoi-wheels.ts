@@ -2,7 +2,7 @@ import { WEIGHT } from "../../construct/builder.ts";
 import type { Builder } from "../../construct/builder.ts";
 import { DEG, angleOf, arcA, arcTo, carve, circleCircle, circleThrough, disc, lineCircle, nearest, onCircle, seg, shortArc, thickArc, toPath } from "../../construct/compass.ts";
 import { R } from "../../construct/geo.ts";
-import type { Piece, Placing, Region, V } from "../../construct/compass.ts";
+import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
 import { AOI_LEAF } from "./aoi.ts";
 import { bookLeaf, fillBookLeaf } from "./aoi-book-leaf.ts";
 import type { BookLeaf } from "./aoi-book-leaf.ts";
@@ -24,26 +24,59 @@ function aoiLeafAt(c: Builder, placing: Placing): void {
   c.fill("hollyhock", right.join(left));
 }
 
+/**
+ * 葵くるま (frame 36, right page, second row, fourth column from the right), in the cell's units, the round middle 13 in radius. The
+ * leaf's tip points at the middle, 38 from it, and stands 47 from the point between its curls, which is 85 out. Each lobe is a
+ * circle of radius 16 about a point 15 to the side, with five veins a side.
+ */
+const WHEEL_LEAF: BookLeaf = { tip: 47, lobe: { c: [15, 1], r: 16 }, curl: { c: [7.5, 0], r: 4 }, bud: { low: 9, high: 40, half: 4.5 }, veins: [20, 45, 70, 95, 125] };
+const WHEEL_OUT = 85;
+const WHEEL_HUB = 13;
+/** A stem's band is 7 wide. It rounds its leaf's lobe 22 from a point 22 to the side and 79 out, as far as `WHEEL_END` round. */
+const WHEEL_STEM = 7;
+const WHEEL_ROUND: Circle = { c: [22, 79], r: 22 };
+const WHEEL_END = 165 * DEG;
+/**
+ * Before that it bends twice. Each arc's centre stands on the line through the last arc's centre and the point where the two meet, so
+ * the band bends without a corner: the second arc, 60 in radius, meets the round at `WHEEL_MEET`, and the first, 74 in radius and
+ * bending the other way, meets the second at `WHEEL_TURN` and starts inside the round middle at `WHEEL_START`.
+ */
+const WHEEL_MEET = -20 * DEG;
+const WHEEL_BEND: Circle = { c: onCircle(WHEEL_ROUND.c, 60 - WHEEL_ROUND.r, WHEEL_MEET + Math.PI), r: 60 };
+const WHEEL_TURN = -45 * DEG;
+const WHEEL_RISE: Circle = { c: onCircle(WHEEL_BEND.c, WHEEL_BEND.r + 74, WHEEL_TURN), r: 74 };
+const WHEEL_START = 171 * DEG;
+/** A stem runs this far into its leaf's ink. */
+const WHEEL_LAP = 0.5;
+/** The farthest ink is the outside of a stem where it rounds its leaf. */
+const WHEEL_K = R / (Math.hypot(WHEEL_ROUND.c[0], WHEEL_ROUND.c[1]) + WHEEL_ROUND.r + WHEEL_STEM / 2);
+
 export function aoiGurumaBuild(c: Builder): void {
   c.precision(2);
   c.guideSpokes(6, 0, R);
-  const size = 0.63;
-  const at = 43.5 - AOI_LEAF.tip[1] * size;
-  const vine = carve([
-    curvedBand([6, 12.3], [15.4, 49], 52, [53, 26], 7),
-    curvedBand([15.4, 49], [33.7, 71.5], 37, [-1, 80], 7),
-    curvedBand([33.7, 71.5], [14, 78.1], 20, [23, 68], 7),
-    disc([15.4, 49], 3.45),
-    disc([33.7, 71.5], 3.45),
-  ], []);
+  const parts = bookLeaf(WHEEL_LEAF, WEIGHT.hair / WHEEL_K);
+  // The leaf points inward, so its lobes stand beyond the point between its curls.
+  const lobes = parts.lobes.map((lobe) => disc([lobe.c[0], WHEEL_OUT - lobe.c[1]], lobe.r - WHEEL_LAP));
+  // A stem leaves the middle between two leaves, bends out past its own leaf's lobe, rounds it and ends between the lobes, a little
+  // inside their ink. Its outline is one run: up its left edge, across its end, and back down its right edge.
+  const h = WHEEL_STEM / 2;
+  const back = WHEEL_TURN + Math.PI;
+  const band: Region = [
+    arcA(WHEEL_RISE.c, WHEEL_RISE.r + h, WHEEL_START, back),
+    arcA(WHEEL_BEND.c, WHEEL_BEND.r - h, WHEEL_TURN, WHEEL_MEET),
+    arcA(WHEEL_ROUND.c, WHEEL_ROUND.r - h, WHEEL_MEET, WHEEL_END),
+    seg(onCircle(WHEEL_ROUND.c, WHEEL_ROUND.r - h, WHEEL_END), onCircle(WHEEL_ROUND.c, WHEEL_ROUND.r + h, WHEEL_END)),
+    arcA(WHEEL_ROUND.c, WHEEL_ROUND.r + h, WHEEL_END, WHEEL_MEET),
+    arcA(WHEEL_BEND.c, WHEEL_BEND.r + h, WHEEL_MEET, WHEEL_TURN),
+    arcA(WHEEL_RISE.c, WHEEL_RISE.r - h, back, WHEEL_START),
+    seg(onCircle(WHEEL_RISE.c, WHEEL_RISE.r - h, WHEEL_START), onCircle(WHEEL_RISE.c, WHEEL_RISE.r + h, WHEEL_START)),
+  ];
+  const stem = carve([band], lobes);
   for (const turn of [0, 60, 120, 180, 240, 300]) {
-    const placing = { k: size, at: aoiLocation(turn, at), turn };
-    c.group(() => {
-      c.fill("hollyhock", toPath(vine, { k: 1, turn }), "evenodd");
-      aoiLeafAt(c, placing);
-    });
+    c.fill("hollyhock", toPath(stem, { k: WHEEL_K, turn }), "evenodd");
+    fillBookLeaf(c, parts, { k: WHEEL_K, at: aoiLocation(turn, WHEEL_OUT * WHEEL_K), turn: turn + 180 });
   }
-  c.fill("hollyhock", toPath([disc([0, 0], 15.8)], { k: 1 }));
+  c.fill("hollyhock", toPath([disc([0, 0], WHEEL_HUB * WHEEL_K)], { k: 1 }));
 }
 
 export function mitsuWariAoiBuild(c: Builder): void {

@@ -473,7 +473,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 糸輪に五つ裏葵 (`itowa-ni-itsutsu-ura-aoi`) was measured from frame 37 of the 1892 crest book (right page, second row, first column from the right).
 
-葵車 (`aoi-guruma`) was measured from frame 36 of the 1892 crest book (right page, second row, fourth column from the right).
+葵車 (`aoi-guruma`) was measured from frame 36 of the 1892 crest book (right page, second row, fourth column from the right, 葵くるま). Its leaves and stems were redrawn from that cell.
 
 三つ割り葵 (`mitsu-wari-aoi`) was measured from frame 36 of the 1892 crest book (left page, first row, third column from the right).
 豆蔵桐 (`mamezo-kiri`) was measured from frame 30 of the 1892 crest book (left page, fourth row, first column from the right).
