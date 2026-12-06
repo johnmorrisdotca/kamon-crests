@@ -78,7 +78,7 @@ export const maruNiKikuBishi = defineCrest({
   id: "maru-ni-kiku-bishi",
   variantSource: {
     en: "No cell of its own in the 1892 crest book: frames 39 and 40 have no chrysanthemum lozenge in a ring (39 R r2 c3 丸ニ二ッワリきく is two halved chrysanthemums in a ring, another crest). Its chrysanthemum lozenge is the package's 菊菱 kiku-bishi, measured from frame 39, left page, first row, fourth column (菊びし), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6).",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。39コマと40コマに、菊菱を輪に入れた図はありません（39コマ、右頁、二段目、右から三列目の「丸ニ二ッワリきく」は、二つに割った菊を輪に入れた別の紋です）。菊菱は、紋帳の「菊びし」（39コマ、左頁、一段目、右から四列目）から測ったこのパッケージの「菊菱」で、大きさだけを変え、このパッケージの中輪と、その内側の白（ルール6）の中に入れています。",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。39コマと40コマに、菊菱を輪に入れた図はありません（39コマ、右頁、二段目、右から三列目の「丸ニ二ッワリきく」は、二つに割った菊を輪に入れた別の紋です）。菊菱は、紋帳の「菊びし」（39コマ、左頁、一段目、右から四列目）から測った、このパッケージの「菊菱」です。大きさだけを変え、このパッケージの中輪（ルール6）の中に、輪の内側の白を残して入れています。",
   },
   name: { en: "Chrysanthemum lozenge in a circle", ja: "丸に菊菱" },
   reading: "まるにきくびし",
