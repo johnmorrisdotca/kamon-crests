@@ -74,3 +74,21 @@ export const sorikataKikkoKuzushi = defineCrest({
   },
   build: drawn.sorikataKikkoKuzushiBuild,
 });
+
+export const hakoKikko = defineCrest({
+  id: "hako-kikko",
+  name: { en: "Box tortoise shell", ja: "箱亀甲" },
+  reading: "はこきっこう",
+  romaji: "hako kikkō",
+  frame: "none",
+  motifs: [{ motif: "tortoise-shell", count: 1, arrangement: "single" }, { motif: "karahana", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["はこきつかう"],
+  source: cell(41, "right page, third row, second column from the right: はこきつかう", "右頁、三段目、右から二列目「はこきつかう」"),
+  measured: "Measured from the book's cell in its pixels, about the flower's middle, at 1.57 pixels to one of the package's units. The outer hexagon's corners stand about 151 pixels out (96 units) and the window's about 95 (60 units). The box's three edges run from the upper corners and the bottom corner in to the window as double lines about 8 pixels apart (a white line 5 units wide). A small loop with an outside radius of about 7 pixels hangs about 105 pixels out on the window's top and lower corners (a white ring between 2.5 and 4.5 units about a point 66 units out, on a white stem 2 units wide). The flower has four petals, each ending in two round lobes about 75 pixels out either side of a notch about 66 pixels out (lobe circles of 18.5 units, centred 29.2 units out and 22 degrees off the petal's axis, which give the reach and the notch), parted by printed diagonals (white lines 2 units wide), with a hub circle of radius about 15 pixels (black to 9 units, a white ring to 11) and a short stamen down each petal to about 33 pixels (white, 2.5 units wide, to 21 units). The print's edges lean up to about 8 degrees off the lines to the middle (the left one most), its hexagon is about 5 percent wider than it is regular, and its three loops are teardrops of slightly different sizes with tails; the box is drawn as a regular hexagon with its edges true to the middle, as a cube's are, and the loops as equal round rings.",
+  construction: {
+    en: "Strike the outer circle and step the compass round it for the six corners of the outer hexagon, then a smaller circle for the window's six corners, and rule the sides. Three white edges, ruled in pairs, run from the upper corners and the bottom corner to the window, so the band between the hexagons reads as the three faces of a box. A small white ring hangs on each of the window's other three corners. In the window, a flower of four petals, each two equal lobes meeting in a notch, parted by white diagonals, round a hub, with a white stamen down each petal.",
+    ja: "外の円を描き、コンパスの開きを変えずに円周を六つに区切って外の六角形の角を決めます。小さい円で窓（内側の六角形）の六つの角も決め、辺を引きます。上の二つの角と下の角から窓まで、白い線を二本ずつ並べて引き、二つの六角形の間の帯を箱の三つの面に分けます。窓の残りの三つの角には、小さな白い輪を下げます。窓の中には四枚の花びらの花を置きます。花びらはそれぞれ同じ大きさの二つの丸が切れ込みで合わさる形で、斜めの白い線で分け、真ん中の丸のまわりに置き、花びらごとに白いしべを一本引きます。",
+  },
+  build: drawn.hakoKikkoBuild,
+});

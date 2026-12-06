@@ -1,6 +1,6 @@
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, carveWhere, circleThrough, disc, inside, onCircle, rotated, shortArc, thickSeg, toPath, vadd } from "../../construct/compass.ts";
-import type { Region, V } from "../../construct/compass.ts";
+import { DEG, carveWhere, circleThrough, disc, inside, onCircle, rotated, seg, shortArc, thickSeg, toPath, vadd, vdist, vlen, vmul, vsub, vunit } from "../../construct/compass.ts";
+import type { Piece, Region, V } from "../../construct/compass.ts";
 import { C0, R, circle, ngonPoints, poly, polar } from "../../construct/geo.ts";
 import type { Pt } from "../../construct/geo.ts";
 import { shihoHanabishiBuild } from "./hanabishi.ts";
@@ -67,4 +67,81 @@ export function sorikataKikkoKuzushiBuild(c: Builder): void {
 
   c.fill("tortoise-shell", toPath([hull, opening], { k: 1 }), "evenodd");
   c.fill("tortoise-shell", toPath(ink, { k: 1 }), "evenodd");
+}
+
+// はこきつかう (箱亀甲), frame 41: a box seen corner-on, its three faces a hexagonal band parted by three white edges, a loop on
+// each face at the window's corner, and a four-petal flower in the window. Local units, y up, angles clockwise from the top.
+export const HAKO_KIKKO = {
+  outer: 96, inner: 60, edge: 5, loop: [66, 2.5, 4.5], stem: 2,
+  hub: [9, 11], stamen: [21, 2.5], divider: 2, lobe: [29.2, 22, 18.5],
+} as const;
+
+export function hakoKikkoBuild(c: Builder): void {
+  const s = HAKO_KIKKO;
+  c.precision(3);
+  const far = 400;
+  const dir = (deg: number): V => [Math.sin(deg * DEG), Math.cos(deg * DEG)];
+  const cross = (u: V, p: V): number => u[0] * p[1] - u[1] * p[0];
+  const dot = (u: V, p: V): number => u[0] * p[0] + u[1] * p[1];
+  // The full-length line along `u`, `o` to its left.
+  const along = (u: V, o: number, through: V = [0, 0]): Piece => {
+    const n: V = [-u[1] * o, u[0] * o];
+    const p = vadd(through, n);
+    return seg([p[0] - u[0] * far, p[1] - u[1] * far], [p[0] + u[0] * far, p[1] + u[1] * far]);
+  };
+  // A point-up hexagon: its six sides, each on the line through two neighbouring corners.
+  const hexSides = (radius: number): Piece[] => [0, 60, 120, 180, 240, 300].map((a) => {
+    const p = vmul(dir(a), radius);
+    const q = vmul(dir(a + 60), radius);
+    return along(vunit(vsub(q, p)), 0, p);
+  });
+  const inHex = (radius: number, p: V): boolean => [30, 90, 150, 210, 270, 330].every((a) => dot(dir(a), p) <= radius * Math.cos(30 * DEG));
+
+  c.guideCircle(C0, R);
+  c.stepRound(s.outer);
+  c.stepRound(s.inner);
+
+  // The top face, between the edges to the upper right and upper left corners, with its loop at the window's top corner.
+  const [right, left] = [dir(60), dir(300)];
+  const up = dir(0);
+  const [loopAt, loopIn, loopOut] = s.loop;
+  const loopCentre = vmul(up, loopAt);
+  const face = carveWhere(
+    [
+      ...hexSides(s.outer), ...hexSides(s.inner),
+      along(right, s.edge / 2), along(right, -s.edge / 2), along(left, s.edge / 2), along(left, -s.edge / 2),
+      along(up, s.stem / 2), along(up, -s.stem / 2), ...disc(loopCentre, loopIn), ...disc(loopCentre, loopOut),
+    ],
+    (p) => {
+      if (!inHex(s.outer, p) || inHex(s.inner, p)) return false;
+      if (cross(right, p) < s.edge / 2 || cross(left, p) > -s.edge / 2) return false;
+      const d = vdist(p, loopCentre);
+      if (d > loopIn && d < loopOut) return false;
+      return !(Math.abs(cross(up, p)) < s.stem / 2 && dot(up, p) < loopAt && d > loopIn);
+    },
+  );
+
+  // One petal of the flower, upright: two equal lobes meeting in a notch on its axis, between the white dividers at the diagonals,
+  // clear of the hub's white ring, with a white stamen down its axis.
+  const [hubIn, hubOut] = s.hub;
+  const [stamenTo, stamenWidth] = s.stamen;
+  const [lobeAt, lobeAngle, lobeR] = s.lobe;
+  const lobes = [-lobeAngle, lobeAngle].map((a) => vmul(dir(a), lobeAt));
+  const [d1, d2] = [dir(45), dir(315)];
+  const petal = carveWhere(
+    [
+      ...lobes.flatMap((o) => disc(o, lobeR)), along(d1, s.divider / 2), along(d1, -s.divider / 2), along(d2, s.divider / 2), along(d2, -s.divider / 2),
+      ...disc([0, 0], hubOut), ...disc([0, 0], stamenTo), along(up, stamenWidth / 2), along(up, -stamenWidth / 2),
+    ],
+    (p) => {
+      if (vlen(p) < hubOut || !lobes.some((o) => vdist(p, o) < lobeR)) return false;
+      if (cross(d1, p) < s.divider / 2 || cross(d2, p) > -s.divider / 2) return false;
+      return !(Math.abs(p[0]) < stamenWidth / 2 && vlen(p) < stamenTo);
+    },
+  );
+
+  for (const turn of [0, 120, 240]) c.fill("tortoise-shell", toPath(face, { k: 1, turn }));
+  c.guideCircle(C0, hubIn);
+  c.fill("karahana", toPath([disc([0, 0], hubIn)], { k: 1 }));
+  for (const turn of [0, 90, 180, 270]) c.fill("karahana", toPath(petal, { k: 1, turn }));
 }

@@ -5837,7 +5837,10 @@
       "status": "missing"
     },
     "41-R-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hako-kikko"
+      ]
     },
     "41-R-3-3": {
       "status": "held"
@@ -6593,8 +6596,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 884,
-      "missing": 330,
+      "drawn": 885,
+      "missing": 329,
       "held": 82
     },
     "frames": {
@@ -6816,8 +6819,8 @@
       },
       "41": {
         "cells": 32,
-        "drawn": 15,
-        "missing": 13,
+        "drawn": 16,
+        "missing": 12,
         "held": 4
       },
       "42": {
@@ -7274,8 +7277,8 @@
       },
       "41R": {
         "cells": 16,
-        "drawn": 6,
-        "missing": 7,
+        "drawn": 7,
+        "missing": 6,
         "held": 3
       },
       "41L": {
