@@ -1,3 +1,5 @@
+import { RING_GAP } from "../construct/builder.ts";
+import { R } from "../construct/geo.ts";
 import { dakiOmodakaBuild } from "./drawn/daki-omodaka.ts";
 import { dakiawaseOmodakaBuild, nagatoOmodakaBuild } from "./drawn/omodaka.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
@@ -54,4 +56,26 @@ export const dakiOmodaka = defineCrest({
     ja: "二枚の沢瀉の葉で、まっすぐ立つ花の茎を丸く囲みます。それぞれの葉の外側の縁は、一つの円の上にあります。葉の長い上の裂片は、上へ行くほど細くなり、いちばん上で二枚の葉先が合います。下では、二つの裂片のうち一方の先が茎の方へ曲がり、もう一方は円に沿って下へ伸びます。二つの間は切れ込みにします。外側の縁の近くに小さな白い丸を置き、そこから白い葉脈を三本引きます。長い一本は弧を描いて葉先まで、残りの二本は定規でそれぞれの裂片の先まで引きます。切れ込みから茎の根元へ、定規で葉の柄を引きます。茎には、先に三つの円でできたつぼみを一つ、短い枝の先に四つの円でできた小さな花を二対、五つの円でできた大きな花を一対付けます。左の葉を作図し、右の葉はその鏡写しにします。",
   },
   build: dakiOmodakaBuild,
+});
+
+export const maruNiDakiOmodaka = defineCrest({
+  id: "maru-ni-daki-omodaka",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 14, where the book prints its arrowheads, has a thick arrowhead in a ring and one in a thread ring (丸にふと沢瀉 and 糸におもだか) but not two embracing. The motif is the package's 抱き沢瀉 daki-omodaka, measured from its cell, frame 14, right page, fourth row, second column from the right (だき沢瀉), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6), as the crest is scaled, so it reaches about 0.77 of the radius rather than 0.79.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の沢瀉が並ぶ14コマには、輪に入った太い沢瀉と糸輪に入った沢瀉（「丸にふと沢瀉」「糸におもだか」）はありますが、輪に入った抱き沢瀉はありません。図柄は、紋帳の14コマ、右頁、四段目、右から二列目の「だき沢瀉」から測った、このパッケージの「抱き沢瀉」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。紋全体の割合で縮めているので、図柄は半径の0.79倍ではなく、約0.77倍まで届きます。",
+  },
+  name: { en: "Embracing arrowheads in a circle", ja: "丸に抱き沢瀉" },
+  reading: "まるにだきおもだか",
+  romaji: "maru ni daki omodaka",
+  frame: "ring-medium",
+  motifs: dakiOmodaka.motifs,
+  families: [],
+  aliases: ["embracing arrowheads ring", "丸に抱沢瀉"],
+  construction: { en: "The embracing arrowheads scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "抱き沢瀉を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: dakiOmodaka.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / R);
+    dakiOmodakaBuild(c);
+  },
 });

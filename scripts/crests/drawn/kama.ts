@@ -58,11 +58,14 @@ export const futatsuKamaBuild = (c: Builder): void => {
   }
 };
 
+/** The crossed sickles' blade tip, their farthest point from the centre. */
+export const KAMA_TIP: V = [-95, -24];
+
 export const chigaiKamaBuild = (c: Builder): void => {
   c.guideCircle(C0, R);
   const start: V = [-14, 49];
   const end: V = [49, -57];
-  const iron = blade({ tip: [-95, -24], shoulder: [-34, 61], heel: [-10, 55], inner: [-21, 37], outerWidth: 77, innerWidth: 108, below: [8, -45] });
+  const iron = blade({ tip: KAMA_TIP, shoulder: [-34, 61], heel: [-10, 55], inner: [-21, 37], outerWidth: 77, innerWidth: 108, below: [8, -45] });
   const wood = handle(start, end, 11.4);
   const eye = disc(end, 3.5);
   const gap = handle(start, end, 13.7).map(mirrored);

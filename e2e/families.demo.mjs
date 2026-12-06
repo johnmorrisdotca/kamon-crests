@@ -77,8 +77,8 @@ test("Group by motif is off to begin with, kept in the address, and groups only 
   // The count still says how many crests there are, and the header how many in the family.
   await expect(page.getByTestId("count")).toHaveText(`${all.length} of ${all.length} crests`);
   await expect(page.getByTestId("family-fuji").locator("header")).toContainText(`${MANIFEST.filter((record) => record.family === "fuji").length} crests`);
-  // Grouped, only the frame variants fold under their plain crest: the ringed hanging wisteria is the one that does.
-  await expect(page.getByTestId("family-fuji").locator("li")).toHaveCount(MANIFEST.filter((record) => record.family === "fuji").length - 1);
+  // Grouped, only the frame variants fold under their plain crest: the ringed hanging and rising wisteria are the ones that do.
+  await expect(page.getByTestId("family-fuji").locator("li")).toHaveCount(MANIFEST.filter((record) => record.family === "fuji").length - 2);
   // Kept: the address brings it back, and a press ungroups.
   await page.reload();
   await expect(page.getByTestId("grouped-row").getByRole("button", { name: "Group by motif" })).toHaveAttribute("aria-pressed", "true");

@@ -16,6 +16,14 @@ All notable changes to this project are written here. The format follows
 
 - **丸に抱き柏 (`maru-ni-daki-gashiwa`), a variant.** 抱き柏 (frame 17, 抱かしは) in the package's medium ring, as 丸に一枚柏 sets its leaf. The book rings one oak leaf and three, not two embracing.
 
+- **丸に花菱 (`maru-ni-hanabishi`), a variant.** 花菱 (frame 8, 花びし) in the package's medium ring. The 1892 crest book rings the plain flower lozenge only in a thread ring.
+
+- **丸に上がり藤 (`maru-ni-agari-fuji`), a variant.** 上がり藤 (frame 32, 上り藤) in the package's medium ring, scaled as 丸に下がり藤 is. The book rings no wisteria.
+
+- **丸に違い鎌 (`maru-ni-chigai-kama`), a variant.** 違い鎌 (frame 18, ちがひ鎌) in the package's medium ring, its blade tips at the ring's white. The book rings one sickle, not two crossed.
+
+- **丸に抱き沢瀉 (`maru-ni-daki-omodaka`), a variant.** 抱き沢瀉 (frame 14, だき沢瀉) in the package's medium ring. The book rings a single arrowhead, not two embracing.
+
 ### Fixed
 
 - **笹竜胆 (`sasa-rindo`) quotes its cell as printed.** The label at frame 13 (right page, third row, first column) reads 笹りんだう in the print and the book index; the notes had 笹りんどう.

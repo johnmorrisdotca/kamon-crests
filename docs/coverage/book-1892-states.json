@@ -474,7 +474,8 @@
     "8-L-1-1": {
       "status": "drawn",
       "crestIds": [
-        "hanabishi"
+        "hanabishi",
+        "maru-ni-hanabishi"
       ]
     },
     "8-L-1-2": {
@@ -1451,7 +1452,8 @@
     "14-R-4-2": {
       "status": "drawn",
       "crestIds": [
-        "daki-omodaka"
+        "daki-omodaka",
+        "maru-ni-daki-omodaka"
       ]
     },
     "14-R-4-3": {
@@ -2206,7 +2208,8 @@
     "18-L-4-4": {
       "status": "drawn",
       "crestIds": [
-        "chigai-kama"
+        "chigai-kama",
+        "maru-ni-chigai-kama"
       ]
     },
     "19-R-1-1": {
@@ -4353,7 +4356,8 @@
     "32-R-3-3": {
       "status": "drawn",
       "crestIds": [
-        "agari-fuji"
+        "agari-fuji",
+        "maru-ni-agari-fuji"
       ]
     },
     "32-R-3-4": {

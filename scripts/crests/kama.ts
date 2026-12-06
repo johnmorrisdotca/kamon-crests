@@ -1,5 +1,6 @@
+import { RING_GAP } from "../construct/builder.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
-import { chigaiKamaBuild, futatsuKamaBuild, manjigamaBuild, mutsuKamaBuild } from "./drawn/kama.ts";
+import { KAMA_TIP, chigaiKamaBuild, futatsuKamaBuild, manjigamaBuild, mutsuKamaBuild } from "./drawn/kama.ts";
 import { hitotsuKamaBuild } from "./drawn/hitotsu-kama.ts";
 import { maruNiHitotsuKamaBuild } from "./drawn/maru-ni-hitotsu-kama.ts";
 import { cell } from "./kaku-meyui.ts";
@@ -113,4 +114,26 @@ export const hitotsuKama = defineCrest({
   measured: "The book's sickle, in its pixels: the handle 32.5 wide, from the blade's root at 632 to its rounded foot at 866, with an eye 6 across near the foot and two bands at the top; the blade's back an arc from the handle's top through 415, 600 to its point at 295, 700; the cord 8 wide, in arcs through points along its course.",
   source: { ...SHINSEN_MONCHO, frame: 18, place: { en: "left page, second row, fourth column from the right: 一ッかま", ja: "左頁、二段目、右から四列目「一ッかま」" }, read: "2026-11-28", measured: true },
   build: hitotsuKamaBuild,
+});
+
+export const maruNiChigaiKama = defineCrest({
+  id: "maru-ni-chigai-kama",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 18, where the book prints its sickles, has one sickle in a ring (丸に一ッ鎌, left page, third row, fourth column) but not two crossed. The motif is the package's 違い鎌 chigai-kama, measured from its cell, frame 18, left page, fourth row, fourth column from the right (ちがひ鎌), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). Its blade tips, the farthest part from the centre, meet the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の鎌が並ぶ18コマには、輪に入った一つの鎌（「丸に一ッ鎌」、左頁、三段目、右から四列目）はありますが、輪に入った違い鎌はありません。図柄は、紋帳の18コマ、左頁、四段目、右から四列目の「ちがひ鎌」から測った、このパッケージの「違い鎌」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。刃の先（中心からいちばん遠いところ）が、輪の内側の白に接しています。",
+  },
+  name: { en: "Crossed sickles in a circle", ja: "丸に違い鎌" },
+  reading: "まるにちがいかま",
+  romaji: "maru ni chigai kama",
+  frame: "ring-medium",
+  motifs: chigaiKama.motifs,
+  families: [],
+  aliases: ["crossed sickles ring", "丸に違ひ鎌"],
+  construction: { en: "The crossed sickles scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "違い鎌を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: chigaiKama.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / Math.hypot(...KAMA_TIP));
+    chigaiKamaBuild(c);
+  },
 });
