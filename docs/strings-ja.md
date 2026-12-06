@@ -1263,6 +1263,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yae-tessen` name | 八重鉄線 (やえてっせん) | Double clematis |
 | `yae-tessen` construction | 筋のある六つの大きな花びらの間から、一列の小さな花びらが見えます。 | A row of smaller petals shows between the six main veined petals. |
 | `yae-tessen` source, place | 左頁、三段目、右から三列目「八重てつせん」 | left page, third row, third column from the right: 八重てつせん |
+| `tessen` name | 鉄線 (てっせん) | Clematis |
+| `tessen` construction | 中心のまわりに、先のとがった花びらが六つ並びます。花びら一つは、軸の左右に中心を置いた同じ大きさの二つの円が重なる部分です。これを中心のまわりに六つ並べると、花びらの間にとがった谷ができます。それぞれの花びらに、しべを白く抜きます。小さな円を描き、中心に近い点からその円に接する直線を二本引くと、丸い方が外を向いたしずくの形になります。それぞれの花びらの先の近くから中へ向けて、白い筋を二本ずつ定規で引きます。 | Six pointed petals about the centre. One petal is what two equal circles share, their centres either side of its axis; it is stepped round the centre six times, and the petals meet in sharp valleys. On each petal a stamen is opened in white: a small circle, with two lines ruled from a point near the centre to touch it, so that it is a drop with its round end outward. Two white creases are ruled in from near each tip. |
+| `tessen` source, place | 左頁、二段目、右から四列目「てつせん」（寸法を測り、コンパスと定規で描いたもの） | left page, second row, fourth column from the right: てつせん (measured, and drawn with compass and ruler) |
 | `mitsu-tachi-tessen` name | 三つ立ち鉄線 (みつたちてっせん) | Three upright clematis |
 | `mitsu-tachi-tessen` construction | 白い直線の筋のある三枚のとがった葉と、先が三つに丸く分かれた三枚の花びらを交互に置きます。六つの根元を小さな丸い中心の周りに集めます。 | Three pointed blades with ruled white veins alternate with three rounded, three-lobed petals. The six stems gather around a small round heart. |
 | `mitsu-tachi-tessen` source, place | 左頁、一段目、右から四列目「三ッたちてつせん」 | left page, first row, fourth column from the right: 三ッたちてつせん |
