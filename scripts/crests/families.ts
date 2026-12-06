@@ -438,6 +438,7 @@ const KIND_OF: Record<string, VariantKind> = {
   "mamezo-kiri": "arrangement",
   "futokage-hanabishi": "tone",
   "kage-kiku-bishi": "tone",
+  "kage-mitsu-wari-giku": "tone",
   "maru-ni-mitsu-ishi": "arrangement",
   "maru-ni-sumitate-yotsume-ishi": "arrangement",
   "maru-ni-kumiawase-igeta": "arrangement",

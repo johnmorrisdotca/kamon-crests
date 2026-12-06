@@ -324,6 +324,28 @@ export const maruNiMitsuWariGiku = defineCrest({
   },
 });
 
+export const kageMitsuWariGiku = defineCrest({
+  id: "kage-mitsu-wari-giku",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 39 has 三つ割り菊 only with solid flowers (right page, fourth row, second column, 三ッわりきく). It is the package's 三つ割り菊 mitsu-wari-giku, measured from that cell, in the cell's thin ring, with each petal and each half disc drawn as an outline in the package's thread weight (a plain geometric construction: the same compass centres, each line set in by its width), cut where the ring meets them.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。39コマの三つ割り菊は、花を黒くぬった図（右頁、四段目、右から二列目「三ッわりきく」）だけです。その図から測った、このパッケージの「三つ割り菊」を、図と同じ細い輪の中に入れ、花びらと根元の半円を、このパッケージの糸輪と同じ太さの線で輪郭だけにして描き、輪に当たるところで切っています（同じコンパスの中心を使い、線の太さの分だけ内側に描く、簡単な幾何の作図です）。",
+  },
+  name: { en: "Three split chrysanthemums in outline", ja: "陰三つ割り菊" },
+  reading: "かげみつわりぎく",
+  romaji: "kage mitsu wari giku",
+  frame: "ring-thin",
+  motifs: [{ motif: "chrysanthemum", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["outlined three split chrysanthemums"],
+  construction: {
+    en: "Three half flowers in fine outline turn inwards from a thin ring, each with seven rounded petals and a half-disc at the foot. Each line follows its petal's tip circle and sides, set in by the line's width.",
+    ja: "細い輪の内側から、輪郭だけで描いた菊の半分を三つ、内側へ向けます。それぞれ先の丸い花びら七枚と根元の半円で作ります。線は、花びらの先の円と両側の線に沿い、線の太さの分だけ内側に引きます。",
+  },
+  build(c) {
+    mitsuWariGikuBuild(c, "ring-thin", WEIGHT.thread);
+  },
+});
+
 export const kikuGuruma = defineCrest({
   id: "kiku-guruma",
   name: { en: "Chrysanthemum wheel", ja: "菊車" },
