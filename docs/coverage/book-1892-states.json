@@ -1754,7 +1754,10 @@
       ]
     },
     "16-R-4-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kokumochi-katabami"
+      ]
     },
     "16-R-4-2": {
       "status": "drawn",
@@ -6445,8 +6448,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 844,
-      "missing": 369,
+      "drawn": 845,
+      "missing": 368,
       "held": 83
     },
     "frames": {
@@ -6518,8 +6521,8 @@
       },
       "16": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 6,
+        "drawn": 25,
+        "missing": 5,
         "held": 2
       },
       "17": {
@@ -6826,8 +6829,8 @@
       },
       "16R": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 2,
+        "drawn": 14,
+        "missing": 1,
         "held": 1
       },
       "16L": {

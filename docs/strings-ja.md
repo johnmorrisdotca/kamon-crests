@@ -755,6 +755,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-ken-katabami` name | 丸に剣片喰 (まるにけんかたばみ) | Sword wood sorrel in a circle |
 | `maru-ni-ken-katabami` construction | ハート形の葉と剣を三つずつ輪の中に収めます。上を向く剣は輪の内側の近くまで伸び、残りの二本もそれぞれの位置で同じところまで伸びます。 | Three heart-shaped leaves and three blades in a circular band. The upright blade reaches almost to the inside of the band, and the other two do the same where they stand. |
 | `maru-ni-ken-katabami` source, place | 左頁、二段目、右から四列目「丸に剣片ばミ」 | left page, second row, fourth column from the right: 丸に剣片ばミ |
+| `kokumochi-katabami` name | 石持ち片喰 (こくもちかたばみ) | Wood sorrel on a black disc |
+| `kokumochi-katabami` construction | 黒い円を打ち、そこから剣片喰を白く抜きます。ハート形の葉を三枚、その間に、両側が内側へくぼみ、先が直線でとがった剣を三本、真ん中の小さな白い丸のまわりに置きます。丸と、葉や剣との間には、黒い線を残します。どの葉の付け根にも、小さな菱形を黒い線で描きます。 | Strike the black disc and cut a sword wood sorrel out of it in white: three heart-shaped leaves and, between them, three blades with hollow sides and ruled points, about a small white round. A black line parts the round from the leaves and blades. At the foot of each leaf a small lozenge is ruled in black line. |
+| `kokumochi-katabami` source, place | 右頁、四段目、右から一列目「石持片ばみ」 | right page, fourth row, first column from the right: 石持片ばみ |
 | `sakai-katabami` name | 酒井片喰 (さかいかたばみ) | Sakai wood sorrel |
 | `sakai-katabami` construction | 幅広いハート形の葉を輪の内側の近くに三枚並べ、各葉の切れ込みの下に先のとがった白いしべを置きます。 | Three broad heart-shaped leaves reach close to the inner edge of the ring. A pointed white stamen sits under each leaf’s notch. |
 | `sakai-katabami` source, place | 右頁、三段目、右から一列目「酒井かたばみ」 | right page, third row, first column from the right: 酒井かたばみ |
