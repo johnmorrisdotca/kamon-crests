@@ -4640,7 +4640,10 @@
       ]
     },
     "34-R-2-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "ogura-cho"
+      ]
     },
     "34-R-2-3": {
       "status": "drawn",
@@ -6537,8 +6540,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 874,
-      "missing": 339,
+      "drawn": 875,
+      "missing": 338,
       "held": 83
     },
     "frames": {
@@ -6718,8 +6721,8 @@
       },
       "34": {
         "cells": 32,
-        "drawn": 16,
-        "missing": 15,
+        "drawn": 17,
+        "missing": 14,
         "held": 1
       },
       "35": {
@@ -7134,8 +7137,8 @@
       },
       "34R": {
         "cells": 16,
-        "drawn": 7,
-        "missing": 9,
+        "drawn": 8,
+        "missing": 8,
         "held": 0
       },
       "34L": {

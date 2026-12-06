@@ -4,6 +4,7 @@ import { kochoBuild, musubichoBuild } from "./drawn/cho-variants.ts";
 import { fusenChoBuild } from "./drawn/fusen-cho.ts";
 import { fusenChoBishiBuild } from "./drawn/fusen-cho-bishi.ts";
 import { mokkoNiAgehachoBuild } from "./drawn/mokko-ni-agehacho.ts";
+import { oguraChoBookBuild } from "./drawn/ogura-cho-book.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
 import { mamukiChoBuild } from "./drawn/mamuki-cho.ts";
@@ -180,6 +181,34 @@ export const mokkoNiAgehacho = defineCrest({
   },
   placementBuild: { module: new URL("./drawn/mokko-ni-agehacho.ts", import.meta.url), export: "mokkoNiAgehachoBuild" },
   build: mokkoNiAgehachoBuild,
+});
+
+export const oguraCho = defineCrest({
+  id: "ogura-cho",
+  name: { en: "Ogura butterfly", ja: "小倉蝶" },
+  reading: "おぐらちょう",
+  romaji: "ogura chō",
+  frame: "none",
+  motifs: [{ motif: "butterfly", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["おぐらてふ", "小倉てふ"],
+  measured: "Measured from おぐらてふ in frame 34 of the 1892 crest book (right page, second row, second column from the right), at the frame's full size. The unit is 1.63 pixels of the frame, and the farthest ink, the outside of the curled feeler, stands 99 from the middle of the butterfly. The book's butterfly is an outline; here it is black, its parts parted by white lines. The near forewing's tip stands 75 left and 51 up, its top edge rises to a crown at 30 left and 55 up and falls in one hollow arc, smoother than the book's ruffled edge, to its back corner at 35 right and 31 up, and its front edge runs from the tip to a bend at 40 left and 15 up and on to the head. Three ringed eyes stand in its band at 31 left and 35 up, 6 left and 27 up, and 19 right and 21 up. The band's foot is three scallops, and below it six veins are ruled from the point at the head where the book's veins meet; the book draws each vein as a long loop, and here it is one white line. The far forewing is a pointed strip with three eyes, its tip 79 left and 33 down. The hindwing reaches 97 to the right, with two tails above it, each a finger with a round end and a thumb beside it, the taller 80 up, plainer than the book's lobed tails; its rim is drawn smoother than the book's, which is wavy, and it has four veins where the book has about nine short strokes, each bowed 3 from its straight line, as the cell's longer strokes read. The curled feeler turns through arcs of radius 29, 14.5 and 6, the first from a third of the way up its circle and the others half circles; it starts beside the bend of the front edge, without the stem the book runs down that edge. The other feeler runs from the head under the far wing to a hook of radius 10. The head is a dome 32 wide with a ringed eye, the double line of the book's dome drawn as one white arc inside it, and a curled tongue of radius 7 under it. Three bent legs hang to its left and two blades lie under the hindwing; the book's legs and blades are small freehand shapes, and here their places are read from the cell and each is drawn as a plain bar 3.5 wide or a pointed blade.",
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 34,
+    place: { en: "right page, second row, second column from the right: おぐらてふ", ja: "右頁、二段目、右から二列目「おぐらてふ」" },
+    read: "2026-12-06",
+    measured: true,
+  },
+  note: {
+    en: "First published as 揚羽蝶 (`agehacho`), whose cell, 上羽てふ, stands next to it. That crest is now drawn from its own cell.",
+    ja: "最初は、となりの「上羽てふ」の図とまちがえて、揚羽蝶（`agehacho`）として公開していました。揚羽蝶は今は、その「上羽てふ」の図から描いています。",
+  },
+  construction: {
+    en: "The butterfly is seen from the side. The near forewing stands in the middle: a band with three ringed eyes and a scalloped foot, and below it veins ruled from the head. The narrow far forewing shows at the left with three eyes, and the hindwing lies behind at the right with two tails above it, each a finger and a thumb. One feeler curls above the far wing; the other runs under it to a hook. Below are the head with its ringed eye, a curled tongue, three bent legs and two blades. Each part is laid from back to front, with a white line round the part in front.",
+    ja: "横から見た蝶です。中央に手前の前翅を置きます。上は輪のある目玉を三つ入れた帯で、帯の下の縁は波形にし、その下に頭から引いた翅脈を並べます。左には目玉が三つある細い奥の前翅がのぞき、右奥には後翅を置き、上の縁に尾を二つつけます。尾はそれぞれ長い指と短い親指の形です。触角は、一本を奥の前翅の上で巻き、もう一本を奥の前翅の下に通して、先をかぎ形に曲げます。下には、輪のある目を入れた頭、巻いた舌、曲がった三本の脚、二つの葉の形を描きます。奥のものから順に重ね、手前のものの周りには白い線を残します。",
+  },
+  build: oguraChoBookBuild,
 });
 
 export const bizenCho = defineCrest({

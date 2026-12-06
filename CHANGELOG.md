@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **小倉蝶 (`ogura-cho`).** The Ogura butterfly, measured from おぐらてふ in frame 34 of the 1892 crest book (right page, second row, second column from the right). It is the drawing that 1.3.0 published as 揚羽蝶, taken from this cell by mistake, kept as its own crest and unchanged.
+
 ### Changed
 
 - **揚羽蝶 (`agehacho`) is redrawn from its own cell.** The 1.3.0 drawing was measured from the neighbouring cell in frame 34 of the 1892 crest book, おぐらてふ (right page, second row, second column from the right); this one is measured from 上羽てふ, the third column from the right, where each label stands to the right of its cell. The near forewing is longer and plainer, with three equal ringed eyes and a dash under each, a foot of scalloped lines and seven veins; the far forewing has two eyes and a fan of lines; the hindwing has two lobed tails and four ribs; both feelers are tubes of two lines. The repeats are made equal: the three near eyes, the two far eyes and every dash. Some of the print's small marks (the second dash under each eye, a third left leg, a fifth rib) are left out to keep the crest's steps under the 50 KB ceiling. 丸に揚羽蝶 was already read from its own cell and is not changed.
