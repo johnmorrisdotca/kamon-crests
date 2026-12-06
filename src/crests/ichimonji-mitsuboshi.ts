@@ -2,7 +2,7 @@
 
 /**
  * The crest 一文字に三つ星 (One bar over three stars), `ichimonji-mitsuboshi`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 4 shapes, 646 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 4 shapes, 531 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M64.19 28.75h47.91a151.05 151.05 0 0 0 37.59-4.75 21.85 21.85 0 0 1 15.45 37.3l-14.74 14.74a103.55 103.55 0 0 0-88.72-5.74 26.6 26.6 0 0 1-35.82-30.42l23-17.04a22.8 22.8 0 0 0 15.33 5.91z\"/><path d=\"M126.6 97.15a26.6 26.6 0 0 0-39.9-23.04 26.6 26.6 0 0 0 0 46.08 26.6 26.6 0 0 0 39.9-23.04z\"/><path d=\"M91.45 150.35a26.6 26.6 0 0 0-39.9-23.04 26.6 26.6 0 0 0 0 46.08 26.6 26.6 0 0 0 39.9-23.04z\"/><path d=\"M161.75 150.35a26.6 26.6 0 0 0-39.9-23.04 26.6 26.6 0 0 0 0 46.08 26.6 26.6 0 0 0 39.9-23.04z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M130 100a30 30 0 0 0-45-25.981 30 30 0 0 0 0 51.962 30 30 0 0 0 45-25.981z\"/><path d=\"M97 157.1a30 30 0 0 0-45-25.981 30 30 0 0 0 0 51.962 30 30 0 0 0 45-25.981z\"/><path d=\"M163 157.1a30 30 0 0 0-45-25.981 30 30 0 0 0 0 51.962 30 30 0 0 0 45-25.981z\"/><path d=\"M40 25.2a257.071 257.071 0 0 0 120 0 20.849 20.849 0 0 1 2.7 37.1 439.06 439.06 0 0 0-125.4 0 20.849 20.849 0 0 1 2.7-37.1z\"/></svg>";
 
 export default svg;
 export { svg };
