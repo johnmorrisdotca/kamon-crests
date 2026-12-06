@@ -2,7 +2,7 @@
 import { RING_GAP } from "../construct/builder.ts";
 import { R } from "../construct/geo.ts";
 import { embraceBuild } from "./drawn/oak.ts";
-import { crossBuild } from "./drawn/oak-cross.ts";
+import { CROSS_TIP, crossBuild } from "./drawn/oak-cross.ts";
 import { singleBuild } from "./drawn/oak-single.ts";
 import { standingOmodakaBuild } from "./drawn/standing-omodaka.ts";
 import type { OmodakaPlate } from "./drawn/standing-omodaka.ts";
@@ -204,6 +204,27 @@ export const chigaiGashiwa = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "right page, second row, third column counted from the right: ちがひかしは (two leaves crossed; measured, and drawn with compass and ruler)", ja: "右頁、二段目、右から三列目「ちがひかしは」（交差した二枚の葉。寸法を測り、コンパスと定規で描いたもの）" }, read: READ_AT, measured: true },
   build(c) {
     crossBuild(c, "oak", R);
+  },
+});
+
+export const maruNiChigaiGashiwa = defineCrest({
+  id: "maru-ni-chigai-gashiwa",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 17, where the book prints its oak leaves, has three oak leaves in a ring (丸に三ッ柏, right page, second row, first column) but not two crossed. The motif is the package's 違い柏 chigai-gashiwa, measured from its cell, frame 17, right page, second row, third column from the right (ちがひかしは), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The front leaf's tip, the farthest part from the centre, meets the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の柏が並ぶ17コマには、輪に入った三枚の柏（「丸に三ッ柏」、右頁、二段目、右から一列目）はありますが、輪に入った違い柏はありません。図柄は、紋帳の17コマ、右頁、二段目、右から三列目の「ちがひかしは」から測った、このパッケージの「違い柏」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。前の葉の先（中心からいちばん遠いところ）が、輪の内側の白に接しています。",
+  },
+  name: { en: "Crossed oak leaves in a circle", ja: "丸に違い柏" },
+  reading: "まるにちがいかしわ",
+  romaji: "maru ni chigai gashiwa",
+  frame: "ring-medium",
+  motifs: chigaiGashiwa.motifs,
+  families: [],
+  aliases: ["crossed oak leaves ring", "丸に違ひ柏"],
+  construction: { en: "The crossed oak leaves scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "違い柏を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: chigaiGashiwa.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    crossBuild(c, "oak", ((inner - RING_GAP) * 100) / Math.hypot(...CROSS_TIP));
   },
 });
 
