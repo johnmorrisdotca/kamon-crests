@@ -24,6 +24,8 @@ All notable changes to this project are written here. The format follows
 
 ### Changed
 
+- **Where four plain crests come from.** 糸輪 (`itowa`), 中輪 (`chuwa`), 石持ち (`kokumochi`) and 桔梗 (`kikyo`) are now marked `origin: "variant"`: the 1892 crest book has no cell for any of them alone, and each one's variant line says which cells are nearest. 細輪 (`hosowa`), 加賀梅鉢 (`kaga-umebachi`) and 梅鉢 (`ume-bachi`) now name their cells in the book. Their drawings are unchanged.
+
 - **Smaller steps modules.** Each crest's `/steps/<id>` module now writes its guides in short form when that is smaller (a circle as its centre, radius, width number, part and unit; a line as its path, part and unit) and leaves its steps to `stepsOf` when they are the ones it lays out. The construction a module exports is the same, record for record: the build opens each module and checks it, and every crest's finished picture and every frame of its steps are unchanged. The steps modules together fell from 11.3 MB to 7.4 MB, and the largest from 49.9 KB to 39.0 KB, under the 50 KB limit with room to spare.
 
 ## [1.8.0] - 2026-12-07
