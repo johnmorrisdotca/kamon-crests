@@ -22,6 +22,8 @@ All notable changes to this project are written here. The format follows
 
 - **立ち葵 (`tachi-aoi`).** Redrawn from frame 36 of the 1892 crest book (left page, third row, third column from the right), with its own leaf and every proportion read from that cell in place of a present-day picture and the shared hollyhock leaf: the side leaves tilt upwards, the upright stem is 16 wide and the branches sweep into a broad trunk. Its veins are the book's pointed blades, a white line round each, the same blade as the rest of the hollyhock family, and its leaf is built by the shared book leaf with its own numbers. 丸に立ち葵 (`maru-ni-tachi-aoi`) is not changed.
 
+- **三つ柏 (`mitsu-gashiwa`) and 丸に三つ柏 (`maru-ni-mitsu-gashiwa`).** Redrawn from frame 17 of the 1892 crest book (right page, third row, second column from the right: 三ッかしは), in place of proportions measured from present-day pictures: each leaf now has the book's wavy edge of four lobes a side and four veins a side, and the leaves run down to the hub between white lines that part them.
+
 ## [1.2.0] - 2026-12-06
 
 ### Added
