@@ -321,7 +321,7 @@
   "karahana": [{"revision":1,"version":"0.23.0","hash":"8bda029bd80c93f7"}],
   "karahana-fusen-ryo": [{"revision":1,"version":"0.30.0","hash":"4315d73f8c0904f7"}],
   "karakusa-wa": [{"revision":1,"version":"0.34.0","hash":"e4ff585fca7c5f18"}],
-  "karigane": [{"revision":1,"version":"0.6.0","hash":"38427f53572671ce"}],
+  "karigane": [{"revision":1,"version":"0.6.0","hash":"38427f53572671ce"},{"revision":2,"version":"next","hash":"0fa3a37a7ca4598f"}],
   "kasane-igeta": [{"revision":1,"version":"0.34.0","hash":"5eb6aa2008a626e8"}],
   "kasane-kaku": [{"revision":1,"version":"0.26.0","hash":"a52e60843c721b36"}],
   "kasane-masu-ni-ume": [{"revision":1,"version":"1.2.0","hash":"a1be1dfe3b92f8a9"}],

@@ -1,7 +1,7 @@
-// The wild goose, 雁金, struck and ruled. The wings are the black left between four circles: two struck from below for their upper
-// edges, which cross on the axis, and two for the hollows under them, which meet in the point of the tail. The head is a circle
-// with a ringed eye and a cheek arc about one centre, and a ruled beak. The proportions were measured from pictures of the crest
-// as 波戸場承龍 drew it for NHK's デザインあ; the drawing is this construction.
+// The wild goose, 雁金, struck and ruled, measured from its cell in the 1892 crest book (伊呂波分新撰紋帳, frame 17, left page, fourth
+// row, fourth column from the right: 雁金). The wings are the black left between four circles: two struck from below for their upper
+// edges, which cross on the axis, and two for the hollows under them, which meet in the point of the tail. The head is a circle on
+// the axis, partly behind the wings, with a ringed eye, a cheek arc and a ruled beak whose root is a small circle.
 //
 // The frame: the crest's centre at (0, 0), x to the right, y up, in the page's own units: every centre is a grid point and every
 // compass width a whole number. A white line is 1 wide, the gap between a circle of r and one of r + 1.
@@ -31,33 +31,39 @@ const settled = (loops: Region[]): Region[] => {
 };
 
 // The goose flying, seen from above with its head in profile: 雁金.
-/** The left wing's upper edge, and the hollow under it; the right wing's are their mirror images. */
-const TOP: Circle = { c: [-27, -85], r: 112 };
-const LOW: Circle = { c: [-81, -80], r: 85 };
-const HEAD: Circle = { c: [-1, 30], r: 30 };
-const EYE: V = [-8, 43];
-/** The beak: its point, and where its two edges leave the head and the wing. */
-const BEAK: V = [-46, 38];
-const beakTop = onCircle(HEAD.c, HEAD.r, 159 * DEG);
-const beakFoot = nearest(lineCircle([-36, 0], [-36, 50], TOP.c, TOP.r), [-36, 27]);
-/** The point of the collar, on the axis. */
-const COLLAR: V = [0, 14];
+/** The right wing's upper edge, and the hollow under it; the left wing's are their mirror images. */
+const TOP: Circle = { c: [43, -82], r: 106 };
+const LOW: Circle = { c: [94, -88], r: 98 };
+const HEAD: Circle = { c: [0, 21], r: 39 };
+const EYE: V = [-13, 45];
+/** The cheek arc's circle. */
+const CHEEK: Circle = { c: [-6, 41], r: 15 };
+/** The beak: its point, and the small circle its root lies on; its edges are ruled from the point to where that circle crosses the head. */
+const BEAK: V = [-52, 36];
+const ROOT: Circle = { c: [-32, 36], r: 7 };
+const beakTop = nearest(circleCircle(HEAD.c, HEAD.r, ROOT.c, ROOT.r), [-32, 43]);
+const beakFoot = nearest(circleCircle(HEAD.c, HEAD.r, ROOT.c, ROOT.r), [-38, 32]);
+/** Where the wings' upper edges cross on the axis, and where the right one leaves the head. */
+const leftTop: Circle = { c: [-TOP.c[0], TOP.c[1]], r: TOP.r };
+const crossing = nearest(circleCircle(TOP.c, TOP.r, leftTop.c, leftTop.r), [0, 15]);
+const shoulder = nearest(circleCircle(TOP.c, TOP.r, HEAD.c, HEAD.r), [39, 24]);
+const angleAt = (circle: Circle, p: V): number => Math.atan2(p[1] - circle.c[1], p[0] - circle.c[0]);
 
 const flying: Region[] = settled(
   carve(
-    [...both([round(TOP)]), round(HEAD), [seg(BEAK, beakTop), seg(beakTop, [-28, 30]), seg([-28, 30], beakFoot), seg(beakFoot, BEAK)]],
+    [...both([round(TOP)]), round(HEAD), [seg(BEAK, beakTop), seg(beakTop, beakFoot), seg(beakFoot, BEAK)]],
     [
       outside([disc([0, 0], 100)]),
       ...both([round(LOW)]),
-      // The eye: a dot, a ring and the cheek's arc, about one centre.
+      // The eye: a dot and a ring about one centre, and the cheek's arc.
       disc(EYE, 2),
       ringOf(EYE, 6),
-      thickArc(EYE, 14.5, 1, -88 * DEG, 24 * DEG),
-      // The beak's root on the head's circle, and its mouth.
-      thickArc(HEAD.c, HEAD.r - 0.25, 1.5, 158 * DEG, 180 * DEG),
-      thickSeg([-42.5, 37.2], [-27, 32.6], 1),
-      // The collar: two lines ruled from its point up to the wings' upper edges.
-      ...both([thickSeg(COLLAR, [-34, 27.3], 1)]),
+      thickArc(CHEEK.c, CHEEK.r + 0.5, 1, -74 * DEG, 62 * DEG),
+      // The beak's root on its small circle, and its mouth, level from near its point to the root circle's centre.
+      thickArc(ROOT.c, ROOT.r + 0.5, 1, angleAt(ROOT, beakFoot), angleAt(ROOT, beakTop)),
+      thickSeg([-48, 36], ROOT.c, 1),
+      // The collar: the wings' upper edges carried on across the head, from the nape out.
+      ...both([thickArc(TOP.c, TOP.r + 0.5, 1, angleAt(TOP, shoulder) - 2 * DEG, angleAt(TOP, crossing))]),
     ],
   ),
 );
