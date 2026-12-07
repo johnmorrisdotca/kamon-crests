@@ -423,3 +423,31 @@ export const dakiTakanoha = defineCrest({
     dakiTakanohaBuild(c, "hawk-feather");
   },
 });
+
+/** How far 抱き鷹の羽's feathers reach from the centre, in the page's units, as the plain crest draws them. */
+const DAKI_TAKANOHA_REACH = 95.22;
+
+export const maruNiDakiTakanoha = defineCrest({
+  id: "maru-ni-daki-takanoha",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 21, where the book prints its hawk feathers, rings them as 丸にちがひ鷹 (crossed feathers, right page, first row, first column from the right) and as 丸に二本たか, 丸に一本たか and 丸に三枚たか (two, one and three feathers, second row, first to third columns from the right), but has no embracing pair in a ring. The feathers are the package's 抱き鷹の羽 daki-takanoha, measured from だき鷹 (frame 21, right page, fourth row, third column from the right), unchanged but for their size, set in the package's medium ring with the package's white inside it (rule 6). Their farthest point, 95.2 of the page's 96 from the centre, is scaled to 0.79 of the radius, so they meet the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の鷹の羽が並ぶ21コマには、輪に入った鷹の羽として、違い鷹の羽（「丸にちがひ鷹」、右頁、一段目、右から一列目）と、二本、一本、三枚の鷹の羽（「丸に二本たか」「丸に一本たか」「丸に三枚たか」、二段目、右から一、二、三列目）がありますが、抱き鷹の羽を輪に入れた図はありません。羽は、紋帳の「だき鷹」（21コマ、右頁、四段目、右から三列目）から測った、このパッケージの「抱き鷹の羽」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。中心から、頁の96に対して95.2まで届く羽を、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。",
+  },
+  name: { en: "Embracing hawk feathers in a circle", ja: "丸に抱き鷹の羽" },
+  reading: "まるにだきたかのは",
+  romaji: "maru ni daki taka no ha",
+  frame: "ring-medium",
+  motifs: [{ motif: "hawk-feather", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["丸に抱き鷹", "丸にだき鷹", "maru ni daki taka"],
+  construction: {
+    en: "The two hawk feathers bent round a round hole, their tips meeting at the top and their quills crossing below, scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.",
+    ja: "丸い穴のまわりに曲げた二枚の鷹の羽（羽先は上で向き合い、軸は下で交わります）を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。",
+  },
+  source: dakiTakanoha.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / DAKI_TAKANOHA_REACH);
+    dakiTakanohaBuild(c, "hawk-feather");
+  },
+});
