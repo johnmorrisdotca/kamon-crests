@@ -783,7 +783,9 @@ const paintSimilar = async (record, focus) => {
     list.scrollLeft = 0;
     syncStrip("similar");
   } catch {
-    if (live()) status.textContent = say("similar_error");
+    if (!live()) return;
+    list.replaceChildren();
+    status.textContent = say("similar_error");
   }
 };
 

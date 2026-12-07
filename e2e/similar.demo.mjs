@@ -38,3 +38,16 @@ test("a Japanese direct link opens the crest with its similar crests in view", a
   await expect(dialog).toBeHidden();
   await expect(page).not.toHaveURL(/[?&]similar=/);
 });
+
+test("keeps the similar row's room while its tiles load, so the picture under it never moves", async ({ page }) => {
+  await page.route(/\/similar[^/]*\.js(\?|$)/, async (route) => {
+    await new Promise((resolve) => setTimeout(resolve, 600));
+    await route.continue();
+  });
+  await page.goto("/?open=mitsuba-aoi&lang=en");
+  const dialog = page.getByTestId("detail");
+  await expect(dialog.getByRole("status").filter({ hasText: "Loading similar crests" })).toBeVisible();
+  const before = await dialog.getByTestId("detail-crest").boundingBox();
+  await expect(dialog.getByTestId("similar-list").getByRole("link")).toHaveCount(12, { timeout: 15000 });
+  expect((await dialog.getByTestId("detail-crest").boundingBox()).y).toBeCloseTo(before.y, 0);
+});
