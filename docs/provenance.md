@@ -7123,7 +7123,7 @@ Strike a thin ring. Set a square nail puller upright, with a small square hole, 
 
 Measured: Measured from the book's cell, in its pixels. The ring's outer edge is 168.3 from the middle and the ring 16.7 across from that edge to the middle of its inner line (0.099 of the outer radius). A square with an upright hole and a larger one on its corner lie one over the other: the upright square is 201 to 208 across with a hole 52 across, the one on its corner 270 to 282 corner to corner with a hole 84 corner to corner; the corner one lies over the upright one, so only the upright one's four corners and the part showing through the corner one's hole are printed. The print sets the pair about 5 pixels left of the ring's middle; the drawing centres it. The drawing takes the ring 9.5 wide on the 96 of the layout circle, the upright square 58 out from the middle with its hole 15, and the corner one 79 out with its hole 24, with a 1.6 white line where one lies over the other.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, left page, row 4, first column from the right: 糸にかさね釘抜 (measured, and drawn with compass and ruler) (左頁、四段目、右から一列目「糸にかさね釘抜」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, left page, row 4, the leftmost cell: 糸にかさね釘抜 (measured, and drawn with compass and ruler) (左頁、四段目、いちばん左「糸にかさね釘抜」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 26 guides, 2 shapes, 34 steps.
 
@@ -7138,6 +7138,18 @@ Measured: The horizontal loop is wider than the height of the vertical loop. The
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, right page, first row, second column from the right: 釘抜くづし (右頁、一段目、右から二列目「釘抜くづし」); public domain (保護期間満了); read 2026-11-27.
 
 27 guides, 2 shapes, 34 steps.
+
+## Layered nail pullers in a circle · 丸に重ね釘抜 (`maru-ni-kasane-kuginuki`)
+
+The layered nail pullers of the thread-ringed crest, set in a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+糸輪に重ね釘抜と同じ二つの釘抜を、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, left page, row 4, the leftmost cell: 糸にかさね釘抜 (measured, and drawn with compass and ruler) (左頁、四段目、いちばん左「糸にかさね釘抜」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+Variant: No cell of its own in the 1892 crest book: frame 26, where the book prints its nail pullers, has the layered pair only in a thread ring (糸にかさね釘抜, left page, row 4, the leftmost cell), not in a medium ring. The nail pullers are that cell's, as the package's 糸輪に重ね釘抜 itowa-ni-kasane-kuginuki draws them, unchanged but for their size; the thread ring is replaced by the package's medium ring with the package's white inside it (rule 6), and the upright square's corners, the pair's farthest points, reach 0.79 of the radius, the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の釘抜が並ぶ26コマには、糸輪に入った重ね釘抜（「糸にかさね釘抜」、左頁、四段目、いちばん左）はありますが、中輪に入ったものはありません。釘抜は、このパッケージの「糸輪に重ね釘抜」が描くその図の釘抜で、大きさだけを変えています。糸輪をこのパッケージの中輪（ルール6）に替え、輪の内側の白を残して、いちばん遠い、辺を水平と垂直に置いた四角の角が半径の0.79倍、輪の内側の白に届くようにしています。)
+
+26 guides, 2 shapes, 34 steps.
 
 ## Thick horse bit · 太轡 (`futo-kutsuwa`)
 
@@ -8144,6 +8156,18 @@ Two drawstring bags face belly to belly. Each has a broad flared mouth and tied 
 Measured: The two opposed pouches nearly meet at their rounded bellies. The crop gives the frame about one sixteenth of its radius. The drawing balances the opposed bags and the curled corners on their mouths.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, first row, second column from the right: 細ワニ二ッ袋 (左頁、一段目、右から二列目「細ワニ二ッ袋」); public domain (保護期間満了); read 2026-11-26.
+
+98 guides, 9 shapes, 135 steps.
+
+## Two bags in a circle · 丸に二つ袋 (`maru-ni-futatsu-fukuro`)
+
+The two bags of the thin-ringed crest, set in a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+細輪に二つ袋と同じ二つの袋を、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, first row, second column from the right: 細ワニ二ッ袋 (左頁、一段目、右から二列目「細ワニ二ッ袋」); public domain (保護期間満了); read 2026-11-26.
+
+Variant: No cell of its own in the 1892 crest book: frame 32, where the book prints its bags, has the two bags only in a thin ring (細ワニ二ッ袋, left page, first row, second column from the right), not in a medium ring. The bags are that cell's, as the package's 細輪に二つ袋 hosowa-ni-futatsu-fukuro draws them, unchanged but for their size; the thin ring is replaced by the package's medium ring with the package's white inside it (rule 6), and the flaps' shoulders, the bags' farthest points, reach 0.79 of the radius, the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の袋が並ぶ32コマには、細輪に入った二つ袋（「細ワニ二ッ袋」、左頁、一段目、右から二列目）はありますが、中輪に入ったものはありません。袋は、このパッケージの「細輪に二つ袋」が描くその図の袋で、大きさだけを変えています。細輪をこのパッケージの中輪（ルール6）に替え、輪の内側の白を残して、いちばん遠い袋口の肩が半径の0.79倍、輪の内側の白に届くようにしています。)
 
 98 guides, 9 shapes, 135 steps.
 
@@ -10910,6 +10934,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 Variant: No cell of its own in the 1892 crest book: the book prints no single lozenge in a ring. Its lozenge is measured from the book's ひし (frame 43, left page, first row, first column), set in the package's medium ring (rule 6). (1892年の紋帳に、この紋そのものの図はありません。輪に入った菱一つの図はありません。菱は、紋帳の「ひし」（43コマ、左頁、一段目、右から一列目）から測ったもので、このパッケージの中輪（ルール6）に入れています。)
 
 10 guides, 2 shapes, 20 steps.
+
+## Pine-bark lozenge in a circle · 丸に松皮菱 (`maru-ni-matsukawa-bishi`)
+
+The pine-bark lozenge set in a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+松皮菱を、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, third row, third column counted from the right: 松川菱 (measured, and drawn with compass and ruler) (右頁、三段目、右から三列目「松川菱」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+Variant: No cell of its own in the 1892 crest book: frame 43, where the book prints its pine-bark lozenges, has one plain (松川菱), one in outline (かげ松川ひし) and three and five together (三ッ松川ひし, 五ッ松川ひし), but none in a medium ring. The motif is the package's 松皮菱 matsukawa-bishi, measured from its cell, frame 43, right page, third row, third column counted from the right (松川菱), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6): the middle lozenge's side corners, its farthest points, reach 0.79 of the radius, the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の松皮菱が並ぶ43コマには、松皮菱（「松川菱」）、輪郭だけのもの（「かげ松川ひし」）、三つのもの（「三ッ松川ひし」）と五つのもの（「五ッ松川ひし」）はありますが、中輪に入ったものはありません。図柄は、このパッケージの「松皮菱」で、紋帳の43コマ、右頁、三段目、右から三列目の「松川菱」から寸法を測ったものです。大きさだけを変えて、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。真ん中の菱の左右の角がいちばん遠い点で、半径の0.79倍、輪の内側の白に届きます。)
+
+19 guides, 2 shapes, 30 steps.
 
 ## Curved lozenge in a circle · 丸に反り菱 (`maru-ni-sori-bishi`)
 

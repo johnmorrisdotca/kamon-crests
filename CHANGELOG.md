@@ -6,6 +6,18 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **丸に二つ袋 (`maru-ni-futatsu-fukuro`), a variant.** The bags of 細輪に二つ袋 (frame 32, 細ワニ二ッ袋) in the package's medium ring, the flaps' shoulders at the ring's white. The 1892 crest book has the two bags only in a thin ring.
+
+- **丸に重ね釘抜 (`maru-ni-kasane-kuginuki`), a variant.** The layered nail pullers of 糸輪に重ね釘抜 (frame 26, 糸にかさね釘抜) in the package's medium ring, the upright square's corners at the ring's white. The book has the pair only in a thread ring.
+
+- **丸に松皮菱 (`maru-ni-matsukawa-bishi`), a variant.** 松皮菱 (frame 43, 松川菱) in the package's medium ring, its side corners at the ring's white. The book never rings the pine-bark lozenge.
+
+### Fixed
+
+- **糸輪に重ね釘抜 (`itowa-ni-kasane-kuginuki`) names its cell rightly.** Its source said the first column from the right of row 4 on the left page of frame 26; its cell, 糸にかさね釘抜, is the leftmost of that row.
+
 ## [1.9.0] - 2026-12-07
 
 ### Added
