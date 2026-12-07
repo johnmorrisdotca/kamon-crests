@@ -78,6 +78,7 @@ import json from "${pkg.name}/manifest.json" with { type: "json" };
 import revisions from "${pkg.name}/revisions.json" with { type: "json" };
 import { FRAMES, MOTIFS, term } from "${pkg.name}/parts";
 import { findCrests, facets } from "${pkg.name}/search";
+import { similarTo, similarityBetween } from "${pkg.name}/similar";
 import { animatedSvg, durationOf, staticSvg } from "${pkg.name}/animate";
 import { crestName } from "${pkg.name}/names";
 import { defineCrest, CREST_ELEMENT_NAME } from "${pkg.name}/element";
@@ -96,6 +97,11 @@ if ((await crestConstruction("janome"))?.ja.endsWith("。") !== true || json.cre
 if (!paint(janome, { color: "red" }).includes("red") || !toDataUri(janome).startsWith("data:image/svg+xml,")) throw new Error("the helpers answered wrongly");
 if (crestName("mitsuba-aoi", "ja") !== "三つ葉葵" || term("tomoe")?.ja !== "巴" || FRAMES.length < 4 || MOTIFS.length < 30) throw new Error("/names or /parts answered wrongly");
 if (findCrests({ motif: "paulownia" }).length < 3 || facets().frames.none < 10) throw new Error("/search answered wrongly");
+for (const by of ["all", "shape", "motif", "frame", "arrangement"]) {
+  const [first] = await similarTo("maru-ni-mitsuba-aoi", { by, limit: 1 });
+  if (!first?.reason.en || !first.reason.ja || first.score <= 0 || (by === "all" && first.id !== "mitsuba-aoi")) throw new Error("/similar answered wrongly in " + by);
+}
+if (await similarityBetween("mitsuba-aoi", "maru-ni-mitsuba-aoi") !== 99) throw new Error("/similar's pair score is wrong");
 if (CREST_ELEMENT_NAME !== "kamon-crest" || typeof defineCrest !== "function") throw new Error("/element is wrong");
 // The element loads its controls when first wanted: the file it asks for is beside it in the installed package, and loads.
 const elementFile = import.meta.resolve("${pkg.name}/element");
@@ -116,7 +122,7 @@ const file = readFileSync(createRequire(import.meta.url).resolve("${pkg.name}/sv
 if (file !== wanted) throw new Error("svg/janome.svg is not the module's SVG");
 const required = createRequire(import.meta.url)("${pkg.name}/crests/janome");
 if (required.default !== wanted) throw new Error("require() of crests/janome gave " + typeof required.default);
-console.log("every entry, crests/janome, steps/janome, /load, /animate, /parts, /search, /names, /element and the controls it loads, /jsx, svg/janome.svg, manifest.json and require()");
+console.log("every entry, crests/janome, steps/janome, /load, /animate, /parts, /search, /similar, /names, /element and the controls it loads, /jsx, svg/janome.svg, manifest.json and require()");
 `,
 );
 console.log(`ok   ${run(process.execPath, ["esm.mjs"], project).trim()}`);
@@ -132,6 +138,7 @@ import { exportCrestSvg, type CrestExport, type CrestExportOptions } from "${pkg
 import { manifest, type CrestRecord } from "${pkg.name}/manifest";
 import { term, type Term } from "${pkg.name}/parts";
 import { findCrests, type CrestQuery } from "${pkg.name}/search";
+import { similarTo, similarityBetween, type SimilarCrest, type SimilarOptions, type SimilarityMode } from "${pkg.name}/similar";
 import { animatedSvg, stepCaption, type AnimateOptions, type Construction } from "${pkg.name}/animate";
 import { crestName } from "${pkg.name}/names";
 import { defineCrest, type KamonCrestElement } from "${pkg.name}/element";
@@ -150,6 +157,10 @@ const record: CrestRecord | null = manifest("janome");
 const word: Term | null = term("tomoe");
 const query: CrestQuery = { ring: true, count: 3 };
 const found: CrestRecord[] = findCrests(query);
+const by: SimilarityMode = "shape";
+const similarOptions: SimilarOptions = { by, limit: 3 };
+const similar: Promise<SimilarCrest[]> = similarTo("janome", similarOptions);
+const similarity: Promise<number | null> = similarityBetween("janome", "janome-wa");
 const play: AnimateOptions = { loop: true };
 const svg: string = animatedSvg(construction, play);
 const caption: string = stepCaption(construction.steps[0], construction, "ja");
@@ -157,7 +168,7 @@ const name: string | null = crestName("janome", "ja");
 const define: (name?: string) => void = defineCrest;
 type Element = KamonCrestElement;
 const tagged: KamonCrestElement = document.createElement("kamon-crest");
-export { artwork, caption, define, first, found, id, later, name, painted, record, steps, animated, svg, tagged, url, word };
+export { artwork, caption, define, first, found, id, later, name, painted, record, similar, similarity, steps, animated, svg, tagged, url, word };
 export type { Element };
 `,
 );

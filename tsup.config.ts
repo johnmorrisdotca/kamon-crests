@@ -16,8 +16,9 @@ const crestEntries: Record<string, string> = Object.fromEntries([
 const imports: Plugin = {
   name: "kamon-imports",
   setup(build) {
-    build.onResolve({ filter: /^\.\/(load|animate|names|element|element-controls|parts|manifest)\.js$/ }, (args) => ({ path: args.path, external: true }));
+    build.onResolve({ filter: /^\.\/(index|load|animate|names|element|element-controls|parts|manifest)\.js$/ }, (args) => ({ path: args.path, external: true }));
     build.onResolve({ filter: /^\.\.\/(crests|steps)\/[a-z0-9-]+\.js$/ }, (args) => ({ path: args.path.replace("..", "."), external: true }));
+    build.onResolve({ filter: /^\.\/data\/similar-[a-z]+\.data\.js$/ }, (args) => ({ path: args.path.replace("data/", ""), external: true }));
   },
 };
 
@@ -31,7 +32,10 @@ const shared = {
   esbuildPlugins: [imports],
 };
 
-const entries = { index: "src/index.ts", load: "src/load.ts", export: "src/export.ts", manifest: "src/manifest.ts", parts: "src/parts.ts", search: "src/search.ts", animate: "src/animate.ts", names: "src/names.ts", element: "src/element.ts", "element-define": "src/element-define.ts", jsx: "src/jsx.ts" };
+const entries = { index: "src/index.ts", load: "src/load.ts", export: "src/export.ts", manifest: "src/manifest.ts", parts: "src/parts.ts", search: "src/search.ts", similar: "src/similar.ts", animate: "src/animate.ts", names: "src/names.ts", element: "src/element.ts", "element-define": "src/element-define.ts", jsx: "src/jsx.ts" };
+const similarityData = Object.fromEntries(readdirSync("src/data")
+  .filter((file) => /^similar-[a-z]+\.data\.ts$/.test(file))
+  .map((file) => [basename(file, ".ts"), `src/data/${file}`]));
 
 export default defineConfig([
   {
@@ -46,7 +50,7 @@ export default defineConfig([
   },
   {
     ...shared,
-    entry: crestEntries,
+    entry: { ...crestEntries, ...similarityData },
     dts: false,
     esbuildOptions(options) {
       options.charset = "utf8";

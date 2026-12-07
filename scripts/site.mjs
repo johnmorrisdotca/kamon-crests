@@ -165,6 +165,14 @@ const dialog = `<dialog id="detail" class="detail" data-testid="detail" aria-lab
         <div class="variants-row" id="variants" data-testid="variants" role="group" aria-labelledby="variants-title"></div>
         <p class="variants-name" id="variants-name" data-testid="variants-name" aria-hidden="true"></p>
       </section>
+      <section class="similar" id="similar-section" data-testid="similar" aria-labelledby="similar-title">
+        <div class="similar-head">
+          <h3 id="similar-title" tabindex="-1" data-say="similar_link"></h3>
+          <div class="fam-seg similar-modes" id="similar-modes" role="group" data-say-label="similar_by">${["all", "shape", "motif", "frame", "arrangement"].map((mode) => `<button type="button" data-mode="${mode}" aria-pressed="${mode === "all"}" data-say="similar_${mode}"></button>`).join("")}</div>
+        </div>
+        <p id="similar-status" class="fam-fine" role="status"></p>
+        <ol class="similar-row" id="similar-list" data-testid="similar-list"></ol>
+      </section>
       <div class="stage">
         <div class="stage-view">
           <div class="stage-pic"><kamon-crest id="detail-crest" data-testid="detail-crest" animate replay="off" loading="eager"></kamon-crest></div>
