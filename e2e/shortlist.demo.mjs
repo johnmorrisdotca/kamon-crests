@@ -33,9 +33,10 @@ for (const lang of ["en", "ja"]) {
     await page.goto(`/?q=tomoe&lang=${lang}`);
     for (const id of variants) {
       await page.getByTestId(`tile-${id}`).click();
-      const add = page.getByRole("button", { name: words.shortlist_add });
+      const add = page.locator("#detail-shortlist");
+      await expect(add).toHaveText(words.shortlist_add);
       await add.click();
-      await expect(add).toHaveAttribute("aria-pressed", "true");
+      await expect(add).toHaveText(words.shortlist_remove_this);
       await page.getByTestId("close").click();
     }
     await page.getByRole("tab", { name: words.tab_shortlist }).click();
@@ -92,8 +93,9 @@ test("exports transparent and reversed PNG pixels and the same palette in SVG", 
   await page.goto("/?tab=shortlist&shortlist=maru-ni-juji~1&lang=en");
   await page.locator("#shortlist-ink-field").fill("#224466");
   await page.locator("#shortlist-png-size").selectOption("128");
-  await page.getByLabel(WORDS.en.export_ring).uncheck();
-  await page.getByLabel(WORDS.en.export_crop).selectOption("ink");
+  await page.getByRole("button", { name: WORDS.en.export_ring }).click();
+  await expect(page.getByRole("button", { name: WORDS.en.export_ring })).toHaveAttribute("aria-pressed", "false");
+  await page.getByRole("group", { name: WORDS.en.export_crop }).getByRole("button", { name: WORDS.en.export_ink }).click();
   await page.getByLabel(WORDS.en.export_padding).fill("3");
   const png = await save(page, "#shortlist-download-png");
   expect(png.name).toMatch(/^maru-ni-juji-no-ring-r\d+-v.+-128px\.png$/);
@@ -103,7 +105,7 @@ test("exports transparent and reversed PNG pixels and the same palette in SVG", 
   expect(svg.bytes.toString()).toContain('fill="#224466"');
   expect(svg.bytes.toString()).not.toContain("<rect");
 
-  await page.getByLabel(WORDS.en.export_reverse).check();
+  await page.getByRole("button", { name: WORDS.en.export_reverse }).click();
   const reversed = await save(page, "#shortlist-download-png");
   expect(await pixels(page, reversed.bytes)).toEqual({ size: [128, 128], corner: [0, 0, 0, 255], center: [255, 255, 255, 255] });
   await page.getByLabel(WORDS.en.export_mm).fill("60");

@@ -95,21 +95,28 @@ const latestPanel = `<section class="latest" id="latest-panel" role="tabpanel" a
 
 const exportPanel = (prefix, print = "") => `<section class="export-panel" id="${prefix}export-panel" aria-labelledby="${prefix}export-title">
       <h3 id="${prefix}export-title" data-say="export_title"></h3>
-      ${prefix === "" ? "" : `<p class="fam-fine" id="shortlist-export-selection"></p><fieldset class="export-palette" id="shortlist-palette" data-say-label="colours"><div id="shortlist-colours"></div></fieldset><label class="export-check"><input type="checkbox" id="shortlist-reverse" /> <span data-say="export_reverse"></span></label>`}
+      ${prefix === "" ? "" : `<p class="fam-fine" id="shortlist-export-selection"></p><fieldset class="export-palette" id="shortlist-palette" data-say-label="colours"><div id="shortlist-colours"></div></fieldset>`}
       <div class="export-fields">
-        <label><span data-say="export_crop"></span><select class="fam-field" id="${prefix}export-crop"><option value="original" data-say="export_original"></option><option value="ink" data-say="export_ink"></option></select></label>
-        <label><span data-say="export_padding"></span><input class="fam-field" id="${prefix}export-padding" type="number" min="0" max="200" step="any" value="4" disabled /></label>
-        <label><span data-say="export_mm"></span><input class="fam-field" id="${prefix}export-mm" type="number" min="0.001" max="10000" step="any" value="${print}" data-say-placeholder="export_scalable" /></label>
-        <label><span data-say="png_size"></span><select class="fam-field" id="${prefix}png-size" data-testid="${prefix}png-size">${[128, 256, 512, 1024, 2048, 4096].map((size) => `<option value="${size}"${size === 512 ? " selected" : ""}>${size} px</option>`).join("")}</select></label>
+        <div class="export-field"><span id="${prefix}export-crop-label" data-say="export_crop"></span><div class="fam-seg" id="${prefix}export-crop" role="group" aria-labelledby="${prefix}export-crop-label"><button type="button" data-value="original" aria-pressed="true" data-say="export_original"></button><button type="button" data-value="ink" aria-pressed="false" data-say="export_ink"></button></div></div>
+        <label class="export-field"><span data-say="export_padding"></span><input class="fam-field" id="${prefix}export-padding" type="number" min="0" max="200" step="any" value="4" inputmode="decimal" disabled /></label>
+        <label class="export-field"><span data-say="export_mm"></span><input class="fam-field" id="${prefix}export-mm" type="number" min="0.001" max="10000" step="any" value="${print}" inputmode="decimal" data-say-placeholder="export_scalable" /></label>
+        <label class="export-field"><span data-say="png_size"></span><select class="fam-field" id="${prefix}png-size" data-testid="${prefix}png-size">${[128, 256, 512, 1024, 2048, 4096].map((size) => `<option value="${size}"${size === 512 ? " selected" : ""}>${size} px</option>`).join("")}</select></label>
       </div>
-      <label class="export-check" hidden><input type="checkbox" id="${prefix}export-ring" checked /> <span data-say="export_ring"></span></label>
+      <div class="fam-actions export-toggles">
+        ${prefix === "" ? "" : '<button type="button" class="fam-button" id="shortlist-reverse" aria-pressed="false" data-say="export_reverse"></button>'}
+        <button type="button" class="fam-button" id="${prefix}export-ring" aria-pressed="true" data-say="export_ring" hidden></button>
+      </div>
       <div class="fam-actions downloads">
         <button type="button" class="fam-button" id="${prefix}copy-svg" data-export="copy" data-say="copy_svg"></button>
         <button type="button" class="fam-button" id="${prefix}download-svg" data-testid="${prefix}download-svg" data-export="svg" data-say="download_svg"></button>
         <button type="button" class="fam-button" id="${prefix}download-png" data-testid="${prefix}download-png" data-export="png" data-say="download_png"></button>
-        ${prefix === "" ? "" : '<button type="button" class="fam-button" id="shortlist-download-all" data-say="shortlist_download"></button>'}
       </div>
       <p class="export-status fam-fine" id="${prefix}export-status" role="status"></p>
+      ${prefix === "" ? "" : `<div class="export-all">
+        <button type="button" class="fam-button" id="shortlist-download-all" data-say="shortlist_download"></button>
+        <p class="fam-fine" data-say="shortlist_download_about"></p>
+        <p class="fam-fine export-status" id="shortlist-zip-status" role="status"></p>
+      </div>`}
     </section>`;
 
 const shortlistPanel = `<section class="fam-panel shortlist" id="shortlist-panel" role="tabpanel" aria-labelledby="tab-shortlist" hidden>
@@ -133,8 +140,8 @@ const dialog = `<dialog id="detail" class="detail" data-testid="detail" aria-lab
       <h2 id="detail-title" data-testid="detail-title"></h2>
       <p class="detail-other" id="detail-other" data-testid="detail-other"></p>
       <div class="fam-actions">
-        <button type="button" class="fam-button" id="detail-shortlist" aria-pressed="false" data-say="shortlist_add"></button>
-        <button type="button" class="fam-button" id="detail-view-shortlist" data-say="shortlist_view"></button>
+        <button type="button" class="fam-button" id="detail-shortlist"></button>
+        <button type="button" class="fam-button" id="detail-view-shortlist"></button>
       </div>
       <p class="fam-fine export-status" id="detail-shortlist-status" role="status"></p>
       <p class="stats" id="stats" data-testid="stats"></p>

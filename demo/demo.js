@@ -752,7 +752,7 @@ const fillDetail = async (id, play = true) => {
   if (state.open !== id) return;
   detail.construction = steps;
   $("detail-shortlist").disabled = false;
-  $("detail-shortlist").setAttribute("aria-pressed", String(shortlist.has(record.id)));
+  paintShortlist(record.id);
   setSwitches();
   $("detail-title").textContent = nameOf(record);
   $("detail-other").textContent = ja() ? `${record.name.en} · ${record.name.reading} · ${record.name.romaji}` : `${record.name.ja} · ${record.name.reading} · ${record.name.romaji}`;
@@ -873,6 +873,12 @@ const showTab = (tab) => {
   $(`tab-${tab}`).focus();
 };
 const shortlist = mountShortlist({ asked, say, lang: () => language.lang, show: showTab, onChange: remember, bookLinks: BOOK_LINKS });
+// The crest window's two shortlist buttons: add or remove this crest, and go to the list, with how many it holds.
+const paintShortlist = (id) => {
+  $("detail-shortlist").textContent = say(shortlist.has(id) ? "shortlist_remove_this" : "shortlist_add");
+  $("detail-view-shortlist").textContent = say("shortlist_view", { n: shortlist.size() });
+  $("detail-view-shortlist").hidden = shortlist.size() === 0;
+};
 const cardExport = mountExportPanel({
   prefix: "", say,
   selection: () => {
@@ -933,9 +939,8 @@ const init = () => {
   $("detail-shortlist").addEventListener("click", () => {
     const id = manifest(detail.id).id;
     const changed = shortlist.toggle(id);
-    const added = shortlist.has(id);
-    $("detail-shortlist").setAttribute("aria-pressed", String(added));
-    $("detail-shortlist-status").textContent = say(!changed ? "shortlist_limit" : added ? "shortlist_added" : "shortlist_removed");
+    paintShortlist(id);
+    $("detail-shortlist-status").textContent = say(!changed ? "shortlist_limit" : shortlist.has(id) ? "shortlist_added" : "shortlist_removed");
   });
   $("detail-view-shortlist").addEventListener("click", () => {
     $("detail").close();

@@ -30,11 +30,12 @@ export function mountShortlist({ asked, say, lang, show, onChange, bookLinks }) 
   const grid = $("shortlist-grid");
   const reverse = $("shortlist-reverse");
   const hasRing = (record) => record.frame.startsWith("ring-") && record.motifs.length > 0;
+  const reversed = () => reverse.getAttribute("aria-pressed") === "true";
   const options = () => ({
     ...panel.settings(),
-    color: reverse.checked ? "#000000" : colours.ink || "#000000",
-    background: reverse.checked ? "#ffffff" : colours.paper || undefined,
-    reversed: reverse.checked,
+    color: reversed() ? "#000000" : colours.ink || "#000000",
+    background: reversed() ? "#ffffff" : colours.paper || undefined,
+    reversed: reversed(),
     language: lang(),
   });
   const artwork = (id, revision = pins.get(id)) => drawings.get(keyOf(id, revision)) ?? undefined;
@@ -44,7 +45,8 @@ export function mountShortlist({ asked, say, lang, show, onChange, bookLinks }) 
     address.searchParams.set("lang", lang());
     writeUrl(address.searchParams);
 
-    return address.href;
+    // The pins read as id~revision, comma-separated, in the link a person copies.
+    return address.href.replace(/%7E/gi, "~").replace(/%2C/gi, ",");
   };
   const writeUrl = (params) => {
     if (pins.size === 0) params.delete("shortlist");
@@ -72,7 +74,13 @@ export function mountShortlist({ asked, say, lang, show, onChange, bookLinks }) 
     prefix: "shortlist-", say, onChange: previews,
     selection: () => ({ id: selected, options: { ...options(), drawing: artwork(selected) } }),
   });
-  reverse.addEventListener("change", () => { $("shortlist-palette").disabled = reverse.checked; });
+  reverse.addEventListener("click", () => {
+    reverse.setAttribute("aria-pressed", String(!reversed()));
+    $("shortlist-palette").disabled = reversed();
+    panel.clear();
+    previews();
+  });
+  const zipStatus = $("shortlist-zip-status");
   const updateExport = () => {
     const record = selected === undefined ? null : manifest(selected);
     $("shortlist-export-selection").textContent = record === null ? "" : say("shortlist_export_selection", { name: record.name[lang()] });
@@ -93,6 +101,7 @@ export function mountShortlist({ asked, say, lang, show, onChange, bookLinks }) 
     $("shortlist-export-panel").hidden = empty;
     $("shortlist-url").value = url();
     shareStatus.textContent = "";
+    zipStatus.textContent = "";
     panel.clear();
     colours.refresh();
     grid.replaceChildren(...Array.from(pins, ([id, pinned]) => {
@@ -201,8 +210,8 @@ export function mountShortlist({ asked, say, lang, show, onChange, bookLinks }) 
       const { version } = files[0].file;
       const data = JSON.stringify({ version, crests: files.map(({ entry }) => entry) }, null, 2);
       saveFile(`kamon-shortlist-v${version}.zip`, zip([...files.map(({ file }) => file), { filename: "manifest.json", data: `${data}\n` }]));
-    }, "export_failed");
+    }, "export_failed", undefined, zipStatus);
   });
 
-  return { has: (id) => pins.has(id), toggle, render, writeUrl };
+  return { has: (id) => pins.has(id), size: () => pins.size, toggle, render, writeUrl };
 }

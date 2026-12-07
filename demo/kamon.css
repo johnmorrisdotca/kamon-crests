@@ -152,11 +152,21 @@ html { touch-action: manipulation; }
 .export-panel h3, .export-status { margin: 0; }
 .export-palette { min-width: 0; border: 0; margin: 0; padding: 0; }
 #shortlist-export-selection { margin: 0; }
-.export-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr)); gap: 10px; }
-.export-fields label { display: grid; gap: 4px; min-width: 0; color: var(--muted); font-size: .85rem; }
-.export-fields .fam-field { width: 100%; min-width: 0; }
-.export-check { display: flex; align-items: center; gap: 8px; min-height: 44px; justify-self: start; }
-.export-check input { width: 20px; height: 20px; margin: 0; }
+.export-fields { display: grid; gap: 10px; }
+.export-field { display: grid; gap: 4px; align-content: start; min-width: 0; color: var(--muted); font-size: .85rem; }
+.export-fields .fam-field { width: 100%; min-width: 0; min-height: 48px; }
+.export-field .fam-seg { display: flex; flex-wrap: nowrap; color: var(--ink); font-size: .95rem; }
+.export-field .fam-seg button { flex: 1 1 auto; padding: 0 8px; white-space: nowrap; }
+.export-toggles:not(:has(button:not([hidden]))) { display: none; }
+.export-all { display: grid; gap: 6px; padding-top: 12px; border-top: 1px dashed var(--rule); }
+.export-all .fam-button { justify-self: start; }
+.export-all p { margin: 0; }
+.export-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.export-fields > .export-field:first-child { grid-column: 1 / -1; }
+@media (min-width: 700px) {
+  .export-fields { grid-template-columns: minmax(17rem, 1.6fr) repeat(3, minmax(7rem, 1fr)); }
+  .export-fields > .export-field:first-child { grid-column: auto; }
+}
 .shortlist-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; }
 .shortlist-head h2 { margin: 0; }
 .shortlist-share { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 8px; margin-block: 12px; }
@@ -164,13 +174,18 @@ html { touch-action: manipulation; }
 #shortlist-share-status { margin: 0; }
 .shortlist-share input { min-width: 0; }
 .shortlist-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding: 0; margin: 0; list-style: none; }
-@media (min-width: 700px) { .shortlist-grid { grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); } }
+@media (min-width: 700px) { .shortlist-grid { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); } }
 .shortlist-card { display: flex; flex-direction: column; align-items: stretch; gap: 6px; min-width: 0; overflow-wrap: anywhere; }
 .shortlist-card p { margin: 0 0 auto; }
 .shortlist-card a { font-size: .82rem; }
+.shortlist-pick > span:last-child { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; min-height: 2.5em; line-height: 1.25; }
 .shortlist-pick { display: grid; gap: 4px; padding: 4px; font: inherit; font-size: .9rem; color: var(--ink); background: var(--surface); border: 2px solid var(--rule); border-radius: 8px; cursor: pointer; }
-.shortlist-pick[aria-pressed="true"], #detail-shortlist[aria-pressed="true"] { border-color: var(--accent); }
-.shortlist-thumb, .swatch[data-value=""] { background: repeating-conic-gradient(#dedede 0 25%, white 0 50%) 0 / 12px 12px; }
+@media (max-width: 600px) { .shortlist-pick { font-size: .8rem; } .shortlist-pick > span:last-child { min-height: 3.75em; } }
+.shortlist-pick[aria-pressed="true"] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+#detail-shortlist-status:empty { display: none; }
+#detail-shortlist-status { margin: 6px 0 10px; }
+.shortlist-thumb { background: repeating-conic-gradient(#dedede 0 25%, white 0 50%) 0 / 12px 12px; }
+.swatch[data-value=""] { background: repeating-conic-gradient(#dedede 0 25%, white 0 50%) 0 0 / 10px 10px content-box; }
 .shortlist-thumb { display: block; aspect-ratio: 1; }
 .shortlist-thumb img { display: block; width: 100%; height: 100%; }
 .shortlist-pick:focus-visible, .shortlist-card .fam-button:focus-visible, .export-panel :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -218,7 +233,7 @@ html { touch-action: manipulation; }
 .colour-row .fam-label { min-width: 6.5rem; }
 .swatches { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0; }
 /* Each swatch is 44px to the touch with a 28px patch in it, the chosen one ringed, as the cloth patches are. */
-.swatch { width: 44px; height: 44px; padding: 8px; border: 0; border-radius: 12px; background: var(--swatch) content-box; box-shadow: inset 0 0 0 8px transparent; cursor: pointer; }
+.swatch { width: 44px; height: 44px; padding: 8px; border: 0; border-radius: 12px; background: linear-gradient(var(--swatch), var(--swatch)) content-box, linear-gradient(var(--rule), var(--rule)) center / 30px 30px no-repeat; box-shadow: inset 0 0 0 8px transparent; cursor: pointer; }
 .swatch[aria-pressed="true"] { outline: 2px solid currentColor; outline-offset: -5px; }
 .swatch-field { width: 44px; height: 44px; padding: 8px; border: 0; background: transparent; cursor: pointer; }
 .swatch-field[data-chosen="true"] { outline: 2px solid currentColor; outline-offset: -5px; border-radius: 12px; }

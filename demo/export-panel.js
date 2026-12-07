@@ -30,29 +30,45 @@ export function mountExportPanel({ prefix, say, selection, onChange }) {
   let message = 0;
   const actions = [...panel.querySelectorAll("button[data-export]")];
   const ring = field("export-ring");
+  const crops = [...field("export-crop").querySelectorAll("button")];
+  const crop = () => crops.find((button) => button.getAttribute("aria-pressed") === "true").dataset.value;
   const update = (available, hasRing = false) => {
     for (const button of actions) button.disabled = !available;
-    ring.closest("label").hidden = !hasRing;
+    ring.hidden = !hasRing;
   };
   const settings = () => {
-    const crop = field("export-crop").value;
     const print = field("export-mm").value;
-    return { crop, padding: crop === "ink" ? Number(field("export-padding").value) : undefined, millimeters: print === "" ? undefined : Number(print), ring: ring.checked };
+    return { crop: crop(), padding: crop() === "ink" ? Number(field("export-padding").value) : undefined, millimeters: print === "" ? undefined : Number(print), ring: ring.getAttribute("aria-pressed") === "true" };
   };
   const clear = () => {
     message += 1;
     status.textContent = "";
   };
-  const run = async (action, failure, success) => {
+  const run = async (action, failure, success, where = status) => {
     const request = ++message;
     try {
-      status.textContent = say("export_working");
+      where.textContent = say("export_working");
       await action();
-      if (request === message) status.textContent = success === undefined ? "" : say(success);
+      if (request === message) where.textContent = success === undefined ? "" : say(success);
     } catch {
-      if (request === message) status.textContent = say(failure);
+      if (request === message) where.textContent = say(failure);
     }
   };
+  const changed = () => {
+    field("export-padding").disabled = crop() !== "ink";
+    clear();
+    onChange?.();
+  };
+  for (const button of crops) {
+    button.addEventListener("click", () => {
+      for (const one of crops) one.setAttribute("aria-pressed", String(one === button));
+      changed();
+    });
+  }
+  ring.addEventListener("click", () => {
+    ring.setAttribute("aria-pressed", String(ring.getAttribute("aria-pressed") !== "true"));
+    changed();
+  });
   const file = (id, options, format) => format === "png" ? exportCrestPng(id, Number(field("png-size").value), options) : exportCrestSvg(id, options);
   for (const button of actions) {
     button.addEventListener("click", () => {
@@ -72,11 +88,7 @@ export function mountExportPanel({ prefix, say, selection, onChange }) {
       }, format === "copy" ? "copy_failed" : "export_failed", format === "copy" ? "copied" : undefined);
     });
   }
-  panel.addEventListener("change", () => {
-    field("export-padding").disabled = field("export-crop").value !== "ink";
-    clear();
-    onChange?.();
-  });
+  panel.addEventListener("change", changed);
   update(false);
 
   return { settings, update, run, clear };
