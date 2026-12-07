@@ -1,7 +1,8 @@
 // Crests made of circles, bars, squares and triangles: no leaf or flower, only the compass and the ruler.
 import { RING_GAP } from "../construct/builder.ts";
 import { discsBuild, hikiryoBuild, izutsuBuild, matsukawaBuild, wariBishiBuild } from "./drawn/families.ts";
-import { igetaBuild, kagomeBuild, takedaBuild, wachigaiBuild } from "./drawn/plain.ts";
+import { igetaBuild } from "./drawn/igeta.ts";
+import { kagomeBuild, takedaBuild, wachigaiBuild } from "./drawn/plain.ts";
 import { nagatoMitsuBoshiIchiBuild } from "./drawn/hoshi.ts";
 import { C0, CX, CY, Path, R, circle, lerp, ngonPoints, poly } from "../construct/geo.ts";
 import type { V } from "../construct/compass.ts";
@@ -281,11 +282,15 @@ export const igeta = defineCrest({
   families: [fam("Sumitomo", "住友", "すみとも"), fam("Tsutsui", "筒井", "つつい")],
   aliases: ["well curb", "ido-gata"],
   construction: {
-    en: "Four bars laid as a square stood on its corner, like the character 井 turned an eighth of a turn: two lean each way half a right angle, and their ends stand out past the crossings by about a bar's width.",
-    ja: "四本の棒を、井の字を45度回したように、角で立つ正方形に組みます。二本ずつ左右に45度傾け、棒の端は、交わるところから棒の太さほど外に出します。",
+    en: "Rule two pairs of broad rails on opposite slants. Cut the end of each rail parallel to the other pair, so the ends form steps at the corners and leave a small diamond of paper in the middle.",
+    ja: "太い材を二本ずつ、左右に傾けて組みます。材の端を、交わる材と平行に切ると、四隅が段になり、中央に小さな菱形の空きが残ります。",
   },
-  measured: "The book's cell was read on 2026-12-06 for comparison only; none of our numbers was taken from it. In its pixels, registered by its left and right outer corners (306 px = 169 units, our width): the print is squashed, 1.19 wide to 1 high, so its bars lean 36 to 38 degrees, not 45, and its opening is flatter; a bar is 29.2 across (ours 20.2) and the opening 64.5 wide and 50.7 high (ours 85.6 both). Over the working line of 3 units or 10%: a redraw candidate.",
-  source: { ...SHINSEN_MONCHO, frame: 6, place: { en: "right page, first row, third column counted from the right: 井げた (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it)", ja: "右頁、一段目、右から三列目「井げた」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません）" }, read: "2026-12-06", compared: true },
+  measured: "Frame 6, right page, first row, third column. The printed frame spans about 315 by 254 pixels and its opening about 124 by 96. The long edges rise about 37–40°.",
+  note: {
+    en: "The book's width and height give a ratio of about 1.24, and the opening takes up about 39% of the width and 38% of the height. We use exact opposite slopes of 39°, matching all four stepped ends. In the slanting grid, the inner and outer edges are 24 and 54 units from the centre and the ends are at 68, giving an opening 39% of the width and height. The farthest corners set the scale to the 96-unit layout circle.",
+    ja: "紋帳の図は横が縦の約1.24倍で、中央の空きは全体の横の約39%、縦の約38%です。斜めの辺は約37〜40度なので、左右とも39度にそろえ、四隅の段も同じ形にしました。斜めの目盛りで中心から材の内側まで24、外側まで54、端まで68とし、空きは全体の横・縦とも約39%です。最も外側の角が半径96の補助円に届く大きさにします。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 6, place: { en: "right page, first row, third column from the right: 井げた", ja: "右頁、一段目、右から三列目「井げた」" }, read: "2026-12-08", measured: true },
   build(c) {
     igetaBuild(c, "well-frame", R);
   },
@@ -294,8 +299,8 @@ export const igeta = defineCrest({
 export const maruNiIgeta = defineCrest({
   id: "maru-ni-igeta",
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: frame 6 has no plain well frame in a ring, and its 丸に組合いげた (right page, fourth row, third column: interlaced well frames in a ring) is another crest. Its well frame is the package's 井桁 igeta, whose cell is frame 6, right page, first row, third column (井げた), set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。6コマには輪に入った井桁がなく、同じ6コマの右頁、四段目、右から三列目の「丸に組合いげた」は別の紋です。井桁はこのパッケージの「井桁」（6コマ、右頁、一段目、右から三列目「井げた」）と同じ形で、このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。",
+    en: "No cell of its own in the 1892 crest book: frame 6 has no plain well frame in a ring, and its 丸に組合いげた (right page, fourth row, third column: interlaced well frames in a ring) is another crest. Its well frame is the package's 井桁 igeta, whose cell is frame 6, right page, first row, third column (井げた), set in the package's medium ring (rule 6). The farthest corners reach the ring's inner clearance.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。6コマの右頁、四段目、右から三列目の「丸に組合いげた」は別の紋です。右頁、一段目、右から三列目の「井げた」から描いた井桁を、このパッケージの中輪（ルール6）に入れます。最も外側の角が輪の内側の白いすき間に届きます。",
   },
   name: { en: "Well frame in a circle", ja: "丸に井桁" },
   reading: "まるにいげた",

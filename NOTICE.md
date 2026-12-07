@@ -214,7 +214,7 @@ at a time, and through the same scan's public-domain copy on Wikimedia Commons (
 | `tachibana` | 20 | left page, third row, third column from the right: たちばな |
 | `maru-ni-tachibana` | 20 | left page, third row, third column from the right: たちばな |
 | `sasa-rindo` | 13 | right page, third row, fourth column: 笹りんどう |
-| `igeta` | 6 | right page, first row, third column from the right: 井げた |
+| `igeta` | 6 | right page, first row, third column from the right: 井げた, read again on 2026-12-08 for the redraw also used in `maru-ni-igeta` |
 | `janome` | 42 | left page, second row, first column from the right: じやの目 |
 | `maru-ni-juji` | 42 | left page, fourth row, second column from the right: 丸ニ十文字 (the cell of `maru-ni-jumonji` too) |
 | `mitsu-uroko` | 25 | left page, second row, second column from the right: 三ッうろこ |
