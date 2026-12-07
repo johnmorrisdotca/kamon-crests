@@ -3904,6 +3904,22 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `group_motif` | 図柄でまとめる | Group by motif |
 | demo `frames_badge` | 枠付き+{n} | +{n} in frames |
 | demo `variants` | 同じ種類の紋 | Variants |
+| demo `similar_link` | 似ている家紋 | Similar crests |
+| demo `similar_title` | {name}に似ている家紋 | Crests similar to {name} |
+| demo `similar_loading` | 似ている家紋を読み込んでいます… | Loading similar crests… |
+| demo `similar_error` | 似ている家紋を読み込めませんでした。ページを再読み込みすると再試行できます。 | Could not load similar crests. Reload the page to try again. |
 | demo `no_label` | No.{n} | No. {n} |
 | demo `moreTitle` | 自分のページで使う | Use it in your own page |
 | demo `moreText` | パッケージを追加し、ページで見せる家紋だけを読み込みます。家紋は一つずつ独立したモジュールで、要素を使えばどこにでも置けます。 | Add the package, import the crests a page shows, and every crest is a module of its own. The element draws one anywhere. |
+| similarity `frame-variant` | 枠の有無が違う同じ紋 | Framed or unframed version |
+| similarity `same-motif-different-frame` | 同じ図柄で枠が違う | Same motif, different frame |
+| similarity `same-motif` | 主な図柄が同じ | Same main motif |
+| similarity `same-family` | 同じ紋の系統 | Same motif family |
+| similarity `shared-motif` | 共通の図柄がある | Shared motif |
+| similarity `same-arrangement-different-motif` | 同じ配置で図柄が違う | Same arrangement, different motif |
+| similarity `same-arrangement` | 配置が同じ | Same arrangement |
+| similarity `same-frame` | 枠が同じ | Same frame |
+| similarity `unframed` | どちらも枠なし | Both unframed |
+| similarity `similar-frames` | 似た輪で囲まれている | Similar rings |
+| similarity `looks-alike` | 全体の形が似ている | Similar silhouette |
+| similarity `shared-construction-part` | 作図の部品が共通している | Shared construction part |

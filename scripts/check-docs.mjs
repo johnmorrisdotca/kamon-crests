@@ -25,6 +25,7 @@ const entries = [
   ["@johnmorrisdotca/kamon-crests/manifest", "manifest.d.ts"],
   ["@johnmorrisdotca/kamon-crests/parts", "parts.d.ts"],
   ["@johnmorrisdotca/kamon-crests/search", "search.d.ts"],
+  ["@johnmorrisdotca/kamon-crests/similar", "similar.d.ts"],
   ["@johnmorrisdotca/kamon-crests/animate", "animate.d.ts"],
   ["@johnmorrisdotca/kamon-crests/names", "names.d.ts"],
   ["@johnmorrisdotca/kamon-crests/element", "element.d.ts"],

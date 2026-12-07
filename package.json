@@ -82,6 +82,10 @@
       "types": "./dist/search.d.ts",
       "default": "./dist/search.js"
     },
+    "./similar": {
+      "types": "./dist/similar.d.ts",
+      "default": "./dist/similar.js"
+    },
     "./names": {
       "types": "./dist/names.d.ts",
       "default": "./dist/names.js"

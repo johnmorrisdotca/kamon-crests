@@ -82,7 +82,8 @@ export const edgesOf = (d: string): Edge[] => {
   return out;
 };
 
-const pointAt = (e: Edge, t: number): XY => {
+/** A point partway along a parsed edge, from 0 (start) to 1 (end). */
+export const pointAt = (e: Edge, t: number): XY => {
   if (e.c !== undefined) return [e.c[0] + e.r! * Math.cos(e.a0! + e.da! * t), e.c[1] + e.r! * Math.sin(e.a0! + e.da! * t)];
   if (e.via === undefined) return [e.a[0] + (e.b[0] - e.a[0]) * t, e.a[1] + (e.b[1] - e.a[1]) * t];
   const s = 1 - t;

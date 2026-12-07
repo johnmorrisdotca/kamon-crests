@@ -100,6 +100,7 @@ const dialog = `<dialog id="detail" class="detail" data-testid="detail" aria-lab
       <p class="detail-origin fam-fine" id="detail-origin" data-testid="detail-origin" hidden></p>
       <p id="detail-book" class="fam-fine" data-testid="detail-book" hidden></p>
       <p class="detail-by" id="detail-by" data-testid="detail-by" hidden></p>
+      <p class="fam-fine"><a id="similar-link" data-say="similar_link" hidden></a></p>
       <div class="variants" id="variants-block" data-testid="variants-block" hidden>
         <h3 id="variants-title" data-say="variants"></h3>
         <div class="variants-row" id="variants" data-testid="variants" role="group" aria-labelledby="variants-title"></div>
@@ -150,6 +151,11 @@ const dialog = `<dialog id="detail" class="detail" data-testid="detail" aria-lab
           <p id="crest-note" class="fam-fine" data-testid="crest-note" hidden></p>
         </div>
       </div>
+      <section id="similar-section" aria-labelledby="similar-title" hidden>
+        <h3 id="similar-title" tabindex="-1"></h3>
+        <p id="similar-status" class="fam-fine" role="status"></p>
+        <ol id="similar-list"></ol>
+      </section>
       <h3 data-say="families"></h3>
       <ul class="plain" id="families" data-testid="families"></ul>
       <h3 data-say="used_by"></h3>

@@ -38,6 +38,17 @@ describe("the built entries", () => {
     }
   });
 
+  it("loads compact similarity rankings and pair scores only when requested", () => {
+    expect(readFileSync("dist/index.js", "utf8")).not.toContain("/similar");
+    const entry = readFileSync("dist/similar.js", "utf8");
+    expect(size("dist/similar.js")).toBeLessThan(4 * KB);
+    for (const mode of ["all", "shape", "motif", "frame", "arrangement", "pairs"]) {
+      expect(entry).toContain(`import("./similar-${mode}.data.js")`);
+      const limit = mode === "pairs" ? 4 / 3 * MANIFEST.length * (MANIFEST.length - 1) / 2 + 6 * MANIFEST.length : 100 * MANIFEST.length;
+      expect(size(`dist/similar-${mode}.data.js`)).toBeLessThan(KB + limit);
+    }
+  });
+
   it("give each crest's SVG file the same bytes as its record says", () => {
     for (const record of MANIFEST) expect(size(`dist/svg/${record.id}.svg`), record.id).toBe(record.bytes + 1);
   });

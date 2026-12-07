@@ -176,6 +176,9 @@ html { touch-action: manipulation; }
 .detail-family { margin: 0 0 12px; color: var(--muted); font-size: .85rem; overflow-wrap: anywhere; }
 .variants { margin: 0 0 12px; clear: both; }
 .variants h3 { margin: 0 0 6px; }
+#similar-list li { margin-block: 6px; }
+#similar-list kamon-crest { margin-inline-end: 6px; vertical-align: middle; }
+#similar-status:empty { margin: 0; }
 .variants-row { display: flex; flex-wrap: wrap; gap: 6px; }
 .vtile { width: 84px; min-height: 44px; display: grid; gap: 2px; justify-items: center; align-content: start; padding: 6px 4px; border: 1px solid var(--rule); border-radius: 10px; background: var(--surface); color: inherit; font: inherit; cursor: pointer; }
 .vtile:hover { border-color: var(--ink); }

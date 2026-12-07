@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Browse similar crests from any crest card or a `?similar=<id>` link. The `/similar` entry provides ranked neighbours with English and Japanese reasons and scores for any pair. / 家紋の詳細画面と `?similar=<id>` のリンクから、似ている家紋をたどれます。`/similar` では、順位と日英の理由、任意の二つの家紋の類似度を取得できます。
+
 ## [1.9.0] - 2026-12-07
 
 ### Added
