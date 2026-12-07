@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **七宝 (`shippo`) is redrawn from its own cell** in frame 14 of the 1892 crest book. The four discs are larger and sit farther in. The curved lenses leave the print's smaller white star and a fine white gap alongside each disc.
+
 ## [1.15.0] - 2026-12-08
 
 ### Added

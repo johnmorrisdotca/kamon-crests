@@ -115,30 +115,6 @@ export const yaseKikyoBuild = (c: Builder, reach: number): void => {
 };
 
 /**
- * The seven treasures, 七宝: a circle, and four arcs of a wider circle struck from outside it on the diagonals. Each cuts a lens
- * from it, and the four lenses meet point to point at the top, the bottom and the two sides, where a small disc stands; the
- * middle is left as a four-pointed star with hollow sides.
- */
-export const shippoBuild = (c: Builder, part: string, reach: number): void => {
-  const r = 92;
-  const placing: Placing = { k: reach / 100 };
-  c.guideCircle(C0, r * placing.k);
-  c.guideSpokes(4, 0, reach);
-  const lenses: Region[] = [];
-  for (let i = 0; i < 4; i += 1) {
-    const from = polar(r, 90 * i);
-    const to = polar(r, 90 + 90 * i);
-    const inner = circleThrough(from, to, r * 1.35, polar(r * 3, 45 + 90 * i));
-    c.guideCircle(onPage(inner.c, placing), inner.r * placing.k);
-    lenses.push([arcA([0, 0], r, 90 * i * DEG, (90 + 90 * i) * DEG), shortArc(inner, to, from)]);
-  }
-  c.group(() => c.fill(part, toPath(lenses, placing)));
-  c.group(() => {
-    for (let i = 0; i < 4; i += 1) c.fill(part, toPath([disc(polar(r, 90 * i), 8)], placing));
-  });
-};
-
-/**
  * The Genji cart wheel, 源氏車, measured from its cell in the 1892 book (frame 27, right page, fourth row, second column from the
  * right): the rim between 100 and 82, the felloes between 82 and 62, the hub 16, each the middle of its printed line, which is a
  * hair of white between the pieces. Eight rim joins a hair wide, on the half-eighths; eight felloe joins, each a 5-degree wedge

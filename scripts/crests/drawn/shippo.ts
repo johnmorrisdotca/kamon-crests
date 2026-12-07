@@ -1,7 +1,36 @@
+import { WEIGHT } from "../../construct/builder.ts";
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, carve, carveWhere, disc, inside, rotated, seg, thickSeg, toPath, vdist } from "../../construct/compass.ts";
+import { DEG, arcA, carve, carveWhere, disc, inside, onPage, reversedRun, rotated, seg, thickSeg, toPath, vdist } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
+
+/** The disc and lens of the upper-right quarter of 七宝 (frame 14, left page, row 2, third from the right). */
+export const shippoBuild = (c: Builder): void => {
+  const outerRadius = 88;
+  const diagonal: V = [96, 96];
+  const innerRadius = 98;
+  const dotRadius = 12;
+  const top: V = [0, R - dotRadius];
+  const right: V = [R - dotRadius, 0];
+  const gapRadius = dotRadius + WEIGHT.hair;
+  const outer = disc([0, 0], outerRadius);
+  const inner = disc(diagonal, innerRadius);
+  const gaps = [disc(top, gapRadius), disc(right, gapRadius)];
+  const lens = carveWhere([...outer, ...inner, ...gaps.flat()], (p) =>
+    inside(outer, p) && inside(inner, p) && gaps.every((gap) => !inside(gap, p)),
+  ).map(reversedRun);
+  const dot = [arcA(top, dotRadius, 90 * DEG, -270 * DEG)];
+
+  c.guideCircle(C0, outerRadius);
+  c.guideCircle(onPage(top, { k: 1 }), dotRadius);
+  c.gapCircle(onPage(top, { k: 1 }), gapRadius);
+  c.gapCircle(onPage(right, { k: 1 }), gapRadius);
+  c.guideCircle(onPage(diagonal, { k: 1 }), innerRadius);
+  c.guideSpokes(4);
+  for (const turn of [0, 90, 180, 270]) {
+    c.fill("seven-treasures", toPath([dot, ...lens], { k: 1, turn }));
+  }
+};
 
 /** A lens cut from one circle by the next circle of the same width. */
 const lens = (a: V, b: V, r: number): Region[] =>
