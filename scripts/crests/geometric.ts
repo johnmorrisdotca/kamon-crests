@@ -37,6 +37,28 @@ export const janome = defineCrest({
   },
 });
 
+export const maruNiJanome = defineCrest({
+  id: "maru-ni-janome",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 42, where the book prints its snake's eyes, has the snake's eye alone (じやの目, left page, second row, first column from the right), seven of them and others, but none in a ring; frame 15's 蛇の目輪 (right page, fourth row, third column from the right) is a ring alone, not a snake's eye in a ring. The motif is the package's 蛇の目 janome, compared with that じやの目 cell, unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). Its disc, 96 in radius in the plain drawing (the layout circle), is scaled to 0.79 of the radius, so it stands 75.7 from the centre, the package's ring clearance, at the ring's white. Its hole, 0.40 of the disc as the package's compass construction has it (checked against the cell's 0.39), becomes 30.28.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の蛇の目が並ぶ42コマには、蛇の目だけの図（「じやの目」、左頁、二段目、右から一列目）や、七つ蛇の目などはありますが、輪に入った蛇の目はありません。15コマの「蛇の目輪」（右頁、四段目、右から三列目）は輪だけの図で、蛇の目を輪に入れた図ではありません。図柄は、その「じやの目」のコマと見比べた、このパッケージの「蛇の目」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。輪のない「蛇の目」の絵では、外側の円の半径は96で、図の円と同じです。長さはどれも図の単位です。これを0.79倍に縮めるので、円の縁は中心から75.7、つまりこのパッケージが輪の内側に残す白の縁に来ます。穴の半径は、このパッケージのコンパスの作図では外側の円の半径の0.40です（紋帳の図の0.39と見比べて確かめました）。縮めたあとは30.28になります。",
+  },
+  name: { en: "Snake's eye in a circle", ja: "丸に蛇の目" },
+  reading: "まるにじゃのめ",
+  romaji: "maru ni janome",
+  frame: "ring-medium",
+  motifs: janome.motifs,
+  families: [],
+  aliases: ["ringed snake's eye", "丸にじゃの目"],
+  construction: { en: "The snake's eye scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "蛇の目を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: janome.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / R);
+    janome.build(c);
+  },
+});
+
 export const maruNiJuji = defineCrest({
   id: "maru-ni-juji",
   name: { en: "Cross in a circle", ja: "丸に十字" },

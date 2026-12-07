@@ -70,7 +70,8 @@ test("Group by motif is off to begin with, kept in the address, and groups only 
   for (const id of ["maru-ni-sagari-fuji", "maru-ni-tachibana", "kikko-ni-katabami", "maru-ni-katabami"]) await expect(page.getByTestId(`tile-${id}`)).toHaveCount(0);
   await expect(page.getByTestId("tile-sagari-fuji").locator(".in-frames")).toHaveText("+1 in frames");
   await expect(page.getByTestId("tile-katabami").locator(".in-frames")).toHaveText("+2 in frames");
-  await expect(page.getByTestId("tile-janome").locator(".in-frames")).toHaveCount(0);
+  await expect(page.getByTestId("tile-janome").locator(".in-frames")).toHaveText("+1 in frames");
+  await expect(page.getByTestId("tile-awa-no-maru").locator(".in-frames")).toHaveCount(0);
   // The composites keep their own tiles: other motifs added, another count, another arrangement, and a ring of upright bars.
   for (const id of ["fuji-no-maru", "ichimonji-mitsuboshi", "hinomaru-ogi", "mukai-hashiai-karigane", "narabi-ya", "kaku-kuyo", "hidari-mitsu-tomoe", "maru-ni-tate-futatsu-hikiryo", "maru-ni-hitotsu-hikiryo", "maru-ni-kiku", "sasa-rindo"]) await expect(page.getByTestId(`tile-${id}`)).toBeVisible();
   for (const record of MANIFEST.filter((one) => one.variantKind !== "frame")) expect(shown, record.id).toContain(record.id);

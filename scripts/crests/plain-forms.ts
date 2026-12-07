@@ -2,7 +2,7 @@
 // the manji. Each is the space between full-length ruled lines, or a disc or ring struck about the centre. The proportions are numbers
 // measured from public pictures and from the 1892 crest book, never traced; the sources are named beside each build and in
 // docs/provenance.md.
-import { RING_WEIGHT } from "../construct/builder.ts";
+import { RING_GAP, RING_WEIGHT } from "../construct/builder.ts";
 import type { Builder } from "../construct/builder.ts";
 import { carve, disc, onPage as framePoint, seg, toPath } from "../construct/compass.ts";
 import type { Placing, Region } from "../construct/compass.ts";
@@ -490,5 +490,30 @@ export const maruNiHidariManji = defineCrest({
   build(c) {
     const inner = c.ring("ring-medium");
     manjiBuild(c, "manji", inner, 1, 7.5 / 55.7);
+  },
+});
+
+export const maruNiMigiManji = defineCrest({
+  id: "maru-ni-migi-manji",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 30, where the book prints its manji, rings the left manji upright (丸にまんじ, right page, first row, first column from the right) and on its corner (丸に角立まんじ), and has a knotted manji in a thread ring (糸に結まんじ) and a manji whose arms run out to a circle (まんじ丸), both other designs; the right manji in a ring is not there. It is the package's 丸に左万字 maru-ni-hidari-manji, measured from 丸にまんじ, mirrored about the upright line through the centre, as the package's 右万字 migi-manji mirrors the left manji of frame 29 (左まんぢ, left page, fourth row, fourth column from the right): the same cells and slits. That cell, like 丸に左万字, has the manji's corners touching its ring; here the manji is a little smaller, its corners 75.7 from the centre, the package's ring clearance, so the white inside the ring is kept (rule 6). The square is that cell's grid, 187 across and 177 high in its pixels, made even, and the slits keep 丸に左万字's ratio, 7.5 to a cell of 55.7 (0.135).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の万字が並ぶ30コマには、まっすぐ立った左万字を輪に入れた図（「丸にまんじ」、右頁、一段目、右から一列目）と、角を立てた左万字を輪に入れた図（「丸に角立まんじ」）があります。糸輪に結んだ万字（「糸に結まんじ」）と、腕が円まで伸びた万字（「まんじ丸」）もありますが、どちらも別の形です。輪に入った右万字はありません。この紋は、その「丸にまんじ」のコマから測った、このパッケージの「丸に左万字」を、中心を通る縦の線で左右反転したものです。このパッケージの「右万字」が、29コマの「左まんぢ」（左頁、四段目、右から四列目）を左右反転しているのと同じやり方です。マス目とすき間は、「丸に左万字」と同じです。そのコマと「丸に左万字」では、万字の角が輪に触れていますが、ここでは万字を少し小さくして、角を中心から75.7（このパッケージの輪の内側の白の縁）に置くので、輪の内側に白が残ります（ルール6）。マス目を並べた四角は、そのコマでは横187、縦177（画素）でしたが、縦横同じ長さにそろえています。すき間も「丸に左万字」と同じ割合で、マス目1つの55.7に対して7.5（0.135）です。",
+  },
+  note: MANJI_NOTE,
+  source: { ...SHINSEN_MONCHO, frame: 30, place: { en: "right page, first row, first column counted from the right: 丸にまんじ, mirrored (measured, and drawn with compass and ruler)", ja: "右頁、一段目、右から一列目「丸にまんじ」を左右反転（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
+  name: { en: "Right manji in a circle", ja: "丸に右万字" },
+  reading: "まるにみぎまんじ",
+  romaji: "maru ni migi manji",
+  frame: "ring-medium",
+  motifs: maruNiHidariManji.motifs,
+  families: [],
+  aliases: ["丸に右卍", "ringed right manji"],
+  construction: {
+    en: "The left manji in a circle, mirrored: the same cells and slits, so the top arm bends right, set a ring's white inside the ring. Every line is ruled in place.",
+    ja: "丸に左万字を左右反転した形です。マス目もすき間も同じで、いちばん上の腕が右に曲がります。万字は、輪との間に白を残して置きます。直線はどれもその場で引きます。",
+  },
+  build(c) {
+    const inner = c.ring("ring-medium");
+    manjiBuild(c, "manji", inner - RING_GAP, -1, 7.5 / 55.7);
   },
 });
