@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **唐木瓜 (`kara-mokko`) is redrawn from its own cell** in frame 44 of the 1892 crest book (唐木瓜, left page, second row, second column from the right). The band inside the lobes was a near circle with a white ring round it; it is now the print's oval, wider than it is tall, an arc about the centre above and below and a tighter arc at each side, pinching in to curled ends on the diagonals. The four lobes are parted by white lines, as the print parts them, and the petals are the print's, a little smaller than the plain quince's. The scallops are unchanged.
+
 ## [1.12.0] - 2026-12-08
 
 ### Added
