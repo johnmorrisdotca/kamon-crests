@@ -46,9 +46,9 @@ const FRAME_CHOICES = ["all", "none", "ring", "hexagon", "mokko"];
 const TABS = ["catalogue", "samurai", "latest", "book", "complexity", "parts"];
 const BROWSE_TABS = ["catalogue", "samurai", "latest", "complexity"];
 const FILTERS_KEY = "kamon-catalogue-filters";
-const FILTER_DEFAULTS = { frame: "all", kind: "all", motif: "all", count: "any", arrangement: "any", used: false, origin: "all", grouped: false, kana: "" };
+const FILTER_DEFAULTS = { frame: "all", kind: "all", motif: "all", count: "any", arrangement: "any", used: false, origin: "all", grouped: false, kana: "", motifFamily: "", turn: "" };
 const ORIGIN_CHOICES = ["all", "book", "variant"];
-const FILTER_PARAMS = ["by", "order", "q", "frame", "kind", "motif", "count", "arr", "used", "origin", "grouped", "kana"];
+const FILTER_PARAMS = ["by", "order", "q", "frame", "kind", "motif", "count", "arr", "used", "origin", "grouped", "kana", "motifFamily", "turn"];
 const KANA = [...new Set(MANIFEST.map(({ name }) => name.reading[0]).filter((kana) => /^[ぁ-ゖ]$/u.test(kana)))].sort((a, b) => a.localeCompare(b, "ja"));
 const LATEST_IDS = new Set(LATEST_RELEASES.flatMap(({ entries }) => entries.map(({ id }) => id)));
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
@@ -62,7 +62,7 @@ const state = {
   by: pick(browse.get("by"), ["score", ...COUNTS], "score"),
   order: pick(browse.get("order"), ["asc", "desc"], "asc"),
   query: (browse.get("q") ?? "").slice(0, 80),
-  frame: pick(browse.get("frame"), FRAME_CHOICES, FILTER_DEFAULTS.frame),
+  frame: pick(browse.get("frame"), [...FRAME_CHOICES, ...FRAMES.map(({ id }) => id)], FILTER_DEFAULTS.frame),
   kind: pick(browse.get("kind"), ["all", ...KINDS], FILTER_DEFAULTS.kind),
   motif: browse.get("motif") ?? FILTER_DEFAULTS.motif,
   count: browse.get("count") ?? FILTER_DEFAULTS.count,
@@ -71,6 +71,8 @@ const state = {
   origin: pick(browse.get("origin"), ORIGIN_CHOICES, FILTER_DEFAULTS.origin),
   grouped: browse.get("grouped") === "1",
   kana: pick(browse.get("kana"), KANA, FILTER_DEFAULTS.kana),
+  motifFamily: motifFamily(browse.get("motifFamily") ?? "")?.id ?? FILTER_DEFAULTS.motifFamily,
+  turn: pick(browse.get("turn"), TURNS.map(({ id }) => id), FILTER_DEFAULTS.turn),
   group: pick(asked.get("group"), ["frame", ...KINDS, "arrangement", "turn"], "plant"),
   release: pick(asked.get("release"), LATEST_RELEASES.map(({ version }) => version), null),
   open: asked.get("open"),
@@ -96,6 +98,8 @@ const remember = () => {
     put("used", state.used, FILTER_DEFAULTS.used);
     put("origin", state.origin, FILTER_DEFAULTS.origin);
     put("kana", state.kana, FILTER_DEFAULTS.kana);
+    put("motifFamily", state.motifFamily, FILTER_DEFAULTS.motifFamily);
+    put("turn", state.turn, FILTER_DEFAULTS.turn);
     if (state.tab === "catalogue") put("grouped", state.grouped, FILTER_DEFAULTS.grouped);
   }
   if (state.tab === "latest") put("release", state.release, LATEST_RELEASES[0]?.version);
@@ -133,7 +137,11 @@ const queryOf = (skip) => ({
   ...(skip !== "used" && state.used ? { usedBy: true } : {}),
   ...(skip !== "origin" && state.origin !== "all" ? { origin: state.origin } : {}),
   ...(state.kana === "" ? {} : { initialKana: state.kana }),
+  ...(state.motifFamily === "" ? {} : { motifFamily: state.motifFamily }),
+  ...(state.turn === "" ? {} : { turn: state.turn }),
 });
+
+const frameName = (id) => FRAME_CHOICES.includes(id) ? say(`frame_${id}`) : termName(term(id));
 
 // The family's header and footer are left alone: `familyLanguage` has filled them, from the family's own words and the page's.
 const sayAll = () => {
@@ -157,7 +165,7 @@ const choiceRow = (host, choices, current, onPick) => {
 const paintActiveFilters = () => {
   const ranked = state.tab === "complexity";
   const active = [
-    ["frame", state.frame !== FILTER_DEFAULTS.frame, say(`frame_${state.frame}`), FILTER_DEFAULTS.frame],
+    ["frame", state.frame !== FILTER_DEFAULTS.frame, frameName(state.frame), FILTER_DEFAULTS.frame],
     ["kind", state.kind !== FILTER_DEFAULTS.kind, say(`kind_${state.kind}`), FILTER_DEFAULTS.kind],
     ["motif", state.motif !== FILTER_DEFAULTS.motif, MOTIFS.find((one) => one.id === state.motif)?.[language.lang] ?? say("motif"), FILTER_DEFAULTS.motif],
     ["count", state.count !== FILTER_DEFAULTS.count, ja() ? countName(Number(state.count), "ja") ?? state.count : state.count, FILTER_DEFAULTS.count],
@@ -165,6 +173,8 @@ const paintActiveFilters = () => {
     ["used", state.used, say("used_yes"), FILTER_DEFAULTS.used],
     ["origin", state.origin !== FILTER_DEFAULTS.origin, say(`origin_${state.origin}`), FILTER_DEFAULTS.origin],
     ["kana", state.kana !== "", state.kana, FILTER_DEFAULTS.kana],
+    ["motifFamily", state.motifFamily !== "", motifFamily(state.motifFamily)?.[language.lang], FILTER_DEFAULTS.motifFamily],
+    ["turn", state.turn !== "", term(state.turn)?.[language.lang], FILTER_DEFAULTS.turn],
     ["grouped", state.tab === "catalogue" && state.grouped, say("group_motif"), FILTER_DEFAULTS.grouped],
     ["by", ranked && state.by !== "score", say(`stat_${state.by}`), "score"],
     ["order", ranked && state.order !== "asc", say(`order_${state.order}`), "asc"],
@@ -191,6 +201,7 @@ const renderFilters = (view, countFacets, found, total, anyShown = found.length 
   const slot = $(`${view}-browse`);
   if (controls.parentElement !== slot) slot.append(controls);
   $("search").value = state.query;
+  $("search-lang").value = language.lang;
   $("kana").options[0].textContent = say("search_kana");
   $("kana").value = state.kana;
   $("sort-row").parentElement.hidden = !ranked;
@@ -213,9 +224,8 @@ const renderFilters = (view, countFacets, found, total, anyShown = found.length 
     origin: countFacets("origin").origins,
   };
   const ringTotal = Object.entries(counts.frame.frames).filter(([id]) => id.startsWith("ring-")).reduce((sum, [, n]) => sum + n, 0);
-  const frameLabel = { all: say("frame_all"), none: say("frame_none"), ring: say("frame_ring"), hexagon: say("frame_hexagon"), mokko: say("frame_mokko") };
-  const frameCount = { all: undefined, none: counts.frame.frames.none ?? 0, ring: ringTotal, hexagon: counts.frame.frames.hexagon ?? 0, mokko: counts.frame.frames.mokko ?? 0 };
-  choiceRow($("frame-row"), FRAME_CHOICES.filter((id) => frameCount[id] !== 0 || state.frame === id).map((id) => [id, frameLabel[id], frameCount[id]]), state.frame, (value) => {
+  const frameCount = (id) => id === "all" ? undefined : id === "ring" ? ringTotal : counts.frame.frames[id] ?? 0;
+  choiceRow($("frame-row"), [...new Set([...FRAME_CHOICES, state.frame])].filter((id) => frameCount(id) !== 0 || state.frame === id).map((id) => [id, frameName(id), frameCount(id)]), state.frame, (value) => {
     state.frame = value;
     refresh();
   });
@@ -1155,6 +1165,11 @@ const init = () => {
   });
   render();
   if (state.tab === "book" && state.open === null) bookPanel.focusCell();
+  if (state.tab === "samurai" && location.hash.startsWith("#sam-")) {
+    const card = $(location.hash.slice(1));
+    card?.scrollIntoView({ block: "nearest" });
+    card?.focus({ preventScroll: true });
+  }
   if (state.open !== null && manifest(state.open) !== null) void openCrest(state.open);
 };
 init();

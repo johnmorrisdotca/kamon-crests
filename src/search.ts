@@ -1,10 +1,10 @@
 // The entry @johnmorrisdotca/kamon-crests/search: find crests by their parts, their names, their families and who uses them.
 
-import { COUNT_WORDS, MOTIF_SEARCH_TERMS, RING_WORDS, SEARCH_ALIASES } from "./data/search.data.js";
-import { MANIFEST, motifFamily } from "./manifest.js";
-import type { CrestOrigin, CrestRecord, CrestStats } from "./manifest.js";
+import { COUNT_WORDS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, RING_WORDS, SEARCH_ALIASES } from "./data/search.data.js";
+import { MANIFEST, MOTIF_FAMILIES, motifFamily } from "./manifest.js";
+import type { CrestOrigin, CrestRecord, CrestStats, MotifFamily } from "./manifest.js";
 import type { MotifUse } from "./manifest.types.js";
-import { countName, MOTIFS, term } from "./parts.js";
+import { ARRANGEMENTS, FRAMES, MOTIFS, ORIGINS, TURNS, countName, term } from "./parts.js";
 import { fold, hiragana, romanizeKana, searchField, searchText, textMatch, textWords } from "./search-text.js";
 
 /**
@@ -116,14 +116,25 @@ const fieldsForPart = (id: string): SearchField[] => {
 const bestMatch = (fields: readonly SearchField[], ask: SearchText): number =>
   fields.reduce((best, field) => Math.max(best, textMatch(field, ask)), 0);
 
+const namedFields = ({ id, en, ja, reading, romaji }: { id: string; en: string; ja: string; reading?: string; romaji?: string }): SearchField[] => [
+  searchField(id, true), searchField(en), searchField(ja), searchField(reading ?? ""),
+  searchField(romaji ?? romanizeKana(reading ?? ""), true),
+];
+
+const namedArrangements = NAMED_ARRANGEMENTS.map((arrangement) => ({ arrangement, fields: namedFields(arrangement) }));
+
+const familyFields = ({ id, ja, reading, en }: MotifFamily): SearchField[] => [
+  searchField(id, true), searchField(ja), searchField(reading),
+  ...en.split(/[()]/).filter((part) => part.trim() !== "").map((part) => searchField(part)),
+];
+
 const INDEX = new WeakMap<CrestRecord, ReturnType<typeof indexRecord>>();
 const indexRecord = (record: CrestRecord) => {
   const { name } = record;
   const names = [searchField(name.ja), searchField(name.reading), searchField(name.romaji, true), searchField(name.en), searchField(record.id, true)];
   const aliases = [...record.aliases, ...(searchAliases[record.id] ?? [])].map((one) => searchField(one, /(?:^|[- ])no(?:[- ]|$)/i.test(one)));
   const family = motifFamily(record.family);
-  const familyNames = family === null ? [] : [searchField(family.id, true), searchField(family.ja), searchField(family.reading),
-    ...family.en.split(/[()]/).filter((part) => part.trim() !== "").map((part) => searchField(part))];
+  const familyNames = family === null ? [] : familyFields(family);
   const people = [
     ...record.families.flatMap(({ en, ja, reading }) => [en, ja, reading ?? ""]),
     ...record.usedBy.flatMap(({ name }) => [name.en, name.ja]),
@@ -209,7 +220,10 @@ const matchQuery = (query: CrestQuery) => {
   const family = query.family === undefined ? undefined : fold(query.family);
   const kin = list(query.motifFamily);
   const initial = hiragana(query.initialKana ?? "");
-  const text = query.text ?? "";
+  const raw = query.text ?? "";
+  const rawAsk = searchText(raw);
+  const named = namedArrangements.find(({ fields }) => bestMatch(fields, rawAsk) >= 2);
+  const text = named?.arrangement.romaji ?? raw;
   const asked = searchText(text);
   const words = textWords(text).map(searchText);
   const description = describeText(text);
@@ -325,6 +339,21 @@ export interface BookSearchCell {
 
 const BOOK_INDEX = new WeakMap<BookSearchCell, { names: SearchField[]; families: SearchField[] }>();
 
+const bookRank = (cell: BookSearchCell, asked: SearchText, words: SearchText[]): number => {
+  let index = BOOK_INDEX.get(cell);
+  if (index === undefined) {
+    const names = [cell.label, cell.name, cell.reading, cell.nameEn].flatMap((one) => one ? [searchField(one)] : []);
+    if (cell.reading) names.push(searchField(romanizeKana(cell.reading), true));
+    const families = [cell.family, cell.familyEn].flatMap((one) => one ? [searchField(one)] : []);
+    index = { names, families };
+    BOOK_INDEX.set(cell, index);
+  }
+  const name = bestMatch(index.names, asked);
+  const family = bestMatch(index.families, asked);
+  return name >= 2 ? 3 + name : family >= 2 ? 3 : name || family ? 2 :
+    words.length > 1 && words.every((word) => bestMatch(index.names, word) > 0 || bestMatch(index.families, word) > 0) ? 1 : 0;
+};
+
 /**
  * Searches an index of crest-book cells supplied by the caller. Printed labels, names and readings (including
  * romaji) rank ahead of family matches. Equal matches keep the input order. An empty search keeps every cell.
@@ -346,20 +375,184 @@ export const findBookCells = <T extends BookSearchCell>(cells: readonly T[], tex
   if (asked.exact === "") return [...cells];
   const words = textWords(text).map(searchText);
   return cells.flatMap((cell) => {
-    let index = BOOK_INDEX.get(cell);
-    if (index === undefined) {
-      const names = [cell.label, cell.name, cell.reading, cell.nameEn].flatMap((one) => one ? [searchField(one)] : []);
-      if (cell.reading) names.push(searchField(romanizeKana(cell.reading), true));
-      const families = [cell.family, cell.familyEn].flatMap((one) => one ? [searchField(one)] : []);
-      index = { names, families };
-      BOOK_INDEX.set(cell, index);
-    }
-    const name = bestMatch(index.names, asked);
-    const family = bestMatch(index.families, asked);
-    const rank = name >= 2 ? 3 + name : family >= 2 ? 3 : name || family ? 2 :
-      words.length > 1 && words.every((word) => bestMatch(index.names, word) > 0 || bestMatch(index.families, word) > 0) ? 1 : 0;
+    const rank = bookRank(cell, asked, words);
     return rank > 0 ? [{ cell, rank }] : [];
   }).sort((a, b) => b.rank - a.rank).map(({ cell }) => cell);
+};
+
+/**
+ * One grouped match. The target carries the identifiers a site needs to open a crest, filter the catalogue,
+ * find a Samurai card or a house's cards, open a book page or cell, or link to a guide. Construction parts name
+ * the crests that use them. An untranscribed or untranslated book cell can have a null label in either language.
+ * A book cell's crest id is null until the cell's own design has been drawn.
+ *
+ * @example
+ * ```ts
+ * import type { SearchResult } from "@johnmorrisdotca/kamon-crests/search";
+ *
+ * const item: SearchResult = { id: "mitsuba-aoi", name: { en: "Three hollyhock leaves", ja: "三つ葉葵" },
+ *   target: { kind: "crest", crestId: "mitsuba-aoi" } };
+ * if (item.target.kind === "crest") console.log(item.target.crestId);
+ * ```
+ */
+export interface SearchResult {
+  id: string;
+  name: { en: string | null; ja: string | null };
+  target:
+    | { kind: "crest"; crestId: string }
+    | { kind: "catalogue"; filter: Pick<CrestQuery, "motifFamily" | "motif" | "frame" | "ring" | "arrangement" | "turn" | "text"> }
+    | { kind: "construction-part"; partId: string; crestIds: readonly string[] }
+    | { kind: "person"; personId: string; crestIds: readonly string[] }
+    | { kind: "clan"; house: string; personIds: readonly string[] }
+    | { kind: "book-page"; frame: number; page: "L" | "R" }
+    | { kind: "book-cell"; frame: number; page: "L" | "R"; row: number; col: number; status: "drawn" | "missing" | "held"; crestId: string | null }
+    | { kind: "guide"; guideId: string };
+}
+
+/**
+ * Matches in one area of the catalogue or the site. The count is the total, including items beyond the requested
+ * preview length. Variants have no cell of their own in the book and can also appear in the crests group.
+ *
+ * @example
+ * ```ts
+ * import { searchKamon, type SearchGroup } from "@johnmorrisdotca/kamon-crests/search";
+ *
+ * const groups: SearchGroup[] = await searchKamon("葵");
+ * console.log(groups.find(({ kind }) => kind === "motifs")?.count);
+ * ```
+ */
+export interface SearchGroup {
+  kind: "crests" | "motifs" | "parts" | "samurai" | "frames" | "book" | "variants" | "docs";
+  count: number;
+  items: SearchResult[];
+}
+
+/**
+ * Searches the catalogue, parts, Samurai tab, 1892 book and guides together. Exact crest names come first.
+ * Results within each group and the groups themselves are ordered by relevance. Equal item ranks retain source order.
+ * The book and site index loads on the first nonempty search.
+ *
+ * @param text - A name, description, part, person, clan, book reference or guide.
+ * @param limit - Maximum items per group (default 8), or 0 for counts alone.
+ * @returns Nonempty groups with their total counts and top items. Blank or unmatched queries return an empty array.
+ *
+ * @example
+ * ```ts
+ * import { searchKamon } from "@johnmorrisdotca/kamon-crests/search";
+ *
+ * const groups = await searchKamon("paulownia", 3);
+ * console.log(groups.find(({ kind }) => kind === "motifs")?.items[0]?.id); // "kiri"
+ * ```
+ */
+export const searchKamon = async (text: string, limit = 8): Promise<SearchGroup[]> => {
+  const ask = searchText(text);
+  if (ask.exact === "") return [];
+  const index = await import("./data/group-search.data.js");
+  const max = Number.isFinite(limit) ? Math.max(0, Math.floor(limit)) : 8;
+  const groups = new Map<SearchGroup["kind"], { item: SearchResult; rank: number }[]>();
+  const add = (group: SearchGroup["kind"], rank: number, id: string, name: SearchResult["name"], target: SearchResult["target"]) => {
+    if (rank <= 0) return;
+    const hit = { rank, item: { id, name: { en: name.en, ja: name.ja }, target } };
+    const list = groups.get(group);
+    if (list === undefined) groups.set(group, [hit]);
+    else list.push(hit);
+  };
+  const rankOf = (fields: readonly SearchField[], context?: SearchText): number => {
+    const match = bestMatch(fields, ask);
+    if (match >= 2) return 96 + match;
+    if (context !== undefined && bestMatch(fields, context) >= 2) return 80;
+    return match === 1 ? 54 : 0;
+  };
+
+  const matches = matchQuery({ text });
+  const variantWord = bestMatch(namedFields(ORIGINS[1]), ask) >= 2;
+  const description = describeText(text);
+  const topic = description.rest !== "" && (description.ring || description.count !== undefined) ? searchText(description.rest) : undefined;
+  const matchingFamilies = new Set<string>();
+  const matchingCrests = new Set<string>();
+  for (const record of MANIFEST) {
+    const target = { kind: "crest", crestId: record.id } as const;
+    const found = matches(record);
+    if (found !== null) {
+      matchingCrests.add(record.id);
+      add("crests", found.rank, record.id, record.name, target);
+      if (topic !== undefined && found.uses.some(({ motif }) => bestMatch(fieldsForPart(motif), topic) >= 2)) matchingFamilies.add(record.family);
+    }
+    if (record.origin === "variant") add("variants", found?.rank ?? (variantWord ? 98 : 0), record.id, record.name, target);
+  }
+
+  const hasCrests = matchingCrests.size > 0;
+  for (const family of MOTIF_FAMILIES) {
+    const rank = rankOf(familyFields(family), hasCrests ? topic : undefined);
+    add("motifs", Math.max(rank, matchingFamilies.has(family.id) ? 78 : 0), family.id, family, { kind: "catalogue", filter: { motifFamily: family.id } });
+  }
+  for (const motif of MOTIFS) {
+    add("parts", rankOf(fieldsForPart(motif.id), hasCrests ? topic : undefined), motif.id, motif, { kind: "catalogue", filter: { motif: motif.id } });
+  }
+  for (const part of index.constructionParts) {
+    add("parts", rankOf(namedFields(part)), part.id, part, { kind: "construction-part", partId: part.id, crestIds: [...part.crestIds] });
+  }
+  for (const frame of FRAMES) {
+    add("frames", rankOf(namedFields(frame)), frame.id, frame, { kind: "catalogue", filter: { frame: frame.id } });
+  }
+  for (const arrangement of ARRANGEMENTS) {
+    add("frames", rankOf(namedFields(arrangement)), arrangement.id, arrangement, { kind: "catalogue", filter: { arrangement: arrangement.id } });
+  }
+  for (const turn of TURNS) {
+    add("frames", rankOf(namedFields(turn)), turn.id, turn, { kind: "catalogue", filter: { turn: turn.id as "left" | "right" } });
+  }
+  const ring = bestMatch([...RING_WORDS.en, ...RING_WORDS.ja, ...RING_WORDS.romaji].map((name) => searchField(name)), ask);
+  add("frames", ring >= 2 ? 96 + ring : hasCrests && description.ring ? 80 : 0,
+    "ring-frame", { en: RING_WORDS.en[0], ja: RING_WORDS.ja[0] }, { kind: "catalogue", filter: { ring: true } });
+  for (const { arrangement, fields } of namedArrangements) {
+    add("frames", rankOf(fields), arrangement.id, arrangement, { kind: "catalogue", filter: { text: arrangement.romaji } });
+  }
+
+  const houses = new Map<string, typeof index.people>();
+  for (const person of index.people) {
+    add("samurai", rankOf(namedFields(person)), person.id, person, { kind: "person", personId: person.id, crestIds: [...person.crests] });
+    const clan = houses.get(person.house.ja);
+    if (clan === undefined) houses.set(person.house.ja, [person]);
+    else clan.push(person);
+  }
+  for (const clan of houses.values()) {
+    const person = clan[0];
+    const { house } = person;
+    const id = fold(house.en).replace(/[^a-z0-9]/g, "");
+    const reading = person.ja.startsWith(house.ja) ? person.reading.split(" ")[0] : undefined;
+    add("samurai", rankOf(namedFields({ id, ...house, reading })), id, house, {
+      kind: "clan", house: house.ja, personIds: clan.map(({ id }) => id),
+    });
+  }
+
+  const words = textWords(text).map(searchText);
+  for (const cell of index.bookCells) {
+    const { frame, page, row, col, status, ourId } = cell;
+    const id = `${frame}-${page}-${row}-${col}`;
+    const coordinate = ask.exact === `${frame}${page.toLowerCase()}${row}${col}` || ask.exact === `${frame}${page.toLowerCase()}${row}c${col}`;
+    const match = bookRank(cell, ask, words);
+    // A loose text match can put the count on the wrong motif. A drawn cell can use the crest's structured match.
+    if (description.count !== undefined && match < 5 && !coordinate && (status !== "drawn" || ourId === null || !matchingCrests.has(ourId))) continue;
+    const rank = coordinate ? 99 : match >= 5 ? 93 + match : match === 3 ? 87 : match > 0 ? 48 + match : 0;
+    add("book", rank, id, { en: cell.nameEn, ja: cell.name ?? cell.label },
+      { kind: "book-cell", frame, page, row, col, status, crestId: status === "drawn" ? ourId : null });
+  }
+  for (const page of index.bookPages) {
+    const id = `${page.frame}-${page.page}`;
+    const match = bestMatch([id, page.en, page.ja, ...page.frames].map((name) => searchField(name)), ask);
+    const partialPage = match === 1 && /\p{L}/u.test(ask.exact) && /[0-9]/.test(ask.exact);
+    add("book", match >= 2 ? 96 + match : partialPage ? 80 : 0, id, page, { kind: "book-page", frame: page.frame, page: page.page });
+  }
+  for (const guide of index.guides) {
+    const name = rankOf(namedFields(guide));
+    const description = rankOf(guide.description.map((line) => searchField(line)));
+    add("docs", name || (description > 0 ? 46 : 0), guide.id, guide, { kind: "guide", guideId: guide.id });
+  }
+
+  return [...groups].map(([kind, hits]) => {
+    hits.sort((a, b) => b.rank - a.rank);
+    return { rank: hits[0].rank, group: { kind, count: hits.length, items: hits.slice(0, max).map(({ item }) => item) } };
+  }).sort((a, b) => b.rank - a.rank).map(({ group }) => group);
 };
 
 /**

@@ -75,18 +75,31 @@ export function writeBookStates(catalogue) {
   const heldCells = readBookFile("book-1892-holds.json");
   const states = bookStates(index, catalogue, heldCells);
   writeFileSync(bookFile("book-1892-states.json"), JSON.stringify(states, null, 2) + "\n");
+  return { index, states };
 }
 
-export function bookData(index, manifest, familyLabels, states) {
+export function bookData(index, manifest, familyLabels, states, coverage = []) {
   const byId = new Map(manifest.map((record) => [record.id, record]));
   const familyNames = new Map(familyLabels.map((family) => [family.ja, family.en]));
+  const glosses = new Map();
+  for (const { en, sources } of coverage) {
+    if (!en) continue;
+    for (const citation of sources ?? []) {
+      const match = /^伊呂波分新撰紋帳 \(1892\), NDL 780550 frame (\d+), (left|right) page, row ([1-4]), column ([1-4])\b/.exec(citation);
+      if (!match) continue;
+      const [, frame, side, row, col] = match;
+      const key = bookCellKey({ frame, page: side === "right" ? "R" : "L", row, col });
+      if (!glosses.has(key)) glosses.set(key, en);
+    }
+  }
 
   const pages = [...index].sort((a, b) => a.frame - b.frame || b.page.localeCompare(a.page) || a.row - b.row || a.col - b.col);
   const links = new Map();
   const cells = pages.map(({ frame, page, row, col, label, name, reading, family }) => {
     const location = { frame, page, row, col };
-    const { status, crestIds = [] } = states.cells[bookCellKey(location)];
-    const record = byId.get(crestIds[0]);
+    const key = bookCellKey(location);
+    const { status, crestIds = [] } = states.cells[key];
+    const record = status === "drawn" ? byId.get(crestIds[0]) : undefined;
     if (crestIds.length > 0) {
       const query = new URLSearchParams({ tab: "book", frame: String(frame), page });
       const href = "?" + query.toString() + "#cell-" + bookCellKey(location);
@@ -97,10 +110,10 @@ export function bookData(index, manifest, familyLabels, states) {
     }
     return {
       ...location, label, family, status,
-      ourId: record?.id ?? null,
+      ourId: crestIds[0] ?? null,
       name: record?.name.ja ?? name,
       reading: record?.name.reading ?? reading,
-      nameEn: record?.name.en ?? null,
+      nameEn: record?.name.en ?? glosses.get(key) ?? null,
     };
   });
 

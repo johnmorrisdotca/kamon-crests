@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **全体検索 / Grouped search.** `searchKamon()` とデモの「全体を検索」で、家紋・図柄の系統・部品・一族と人物・枠と配置・紋帳・紋帳にない紋・ガイドの検索結果を、件数とリンク先の情報とともに返します。 The `searchKamon()` API and the demo's Search all page group matches across crests, motif families, parts, Samurai, frames and arrangements, the book, variants and guides, with counts and link targets.
+
 ### Changed
 
 - **検索 / Search.** 紋名の完全一致を先に表示し、仮名・ローマ字の表記違い、旧字体、図柄の数や輪の枠を含む検索に対応。一覧では読みの最初の仮名で絞り込め、紋帳で見つかった未作図の紋を開けます。 Exact crest names rank first. Search accepts kana, romaji variants, older kanji and descriptions with motif counts and ring frames. The demo adds browsing by first kana and links to matching undrawn cells in the 1892 book.

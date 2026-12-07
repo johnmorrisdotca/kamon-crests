@@ -70,8 +70,8 @@ ${rows.join("\n")}
   };
 }
 
-export async function writePartsLibrary(usedBy: readonly CrestPartUsage[]): Promise<void> {
-  const { markdown, pictures } = describePartsLibrary(await loadPartsLibrary(), usedBy);
+export function writePartsLibrary(parts: readonly PartPreview[], usedBy: readonly CrestPartUsage[]): void {
+  const { markdown, pictures } = describePartsLibrary(parts, usedBy);
   mkdirSync(picturesFolder, { recursive: true });
   for (const file of readdirSync(picturesFolder)) {
     if (file.endsWith(".svg") && !pictures.has(file)) rmSync(`${picturesFolder}/${file}`);

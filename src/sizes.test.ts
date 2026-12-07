@@ -28,6 +28,14 @@ describe("the built entries", () => {
     for (const file of ["dist/index.js", "dist/load.js", "dist/element.js", "dist/element-controls.js"]) expect(readFileSync(file, "utf8"), file).not.toContain("<path");
   });
 
+  it("loads the grouped book and site index only when requested from /search", () => {
+    const entry = readFileSync("dist/search.js", "utf8");
+    expect(entry).toContain('import("./data/group-search.data.js")');
+    expect(entry).not.toContain("銀杏菱");
+    expect(readFileSync("dist/index.js", "utf8")).not.toContain("group-search");
+    expect(readFileSync("dist/data/group-search.data.js", "utf8")).toContain("銀杏菱");
+  });
+
   it("make each crest's module its SVG and a line, no larger than the ceiling", () => {
     const files = readdirSync("dist/crests").filter((file) => file.endsWith(".js"));
     expect(files).toHaveLength(MANIFEST.length + Object.keys(RENAMED_IDS).length);

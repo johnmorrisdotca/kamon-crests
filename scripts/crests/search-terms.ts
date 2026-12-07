@@ -21,5 +21,16 @@ export const MOTIF_SEARCH_TERMS = {
   "sword-leaf": { en: ["arrowhead"], ja: "沢瀉" },
 };
 
+// The named cluster in the 1892 book's plum (frame 24), arabesque flower (18) and lozenge (43) entries.
+export const NAMED_ARRANGEMENTS = [
+  { id: "mitsumori", en: "Three clustered", ja: "三つ盛り", reading: "みつもり", romaji: "mitsumori" },
+];
+
+// From the bilingual construction notes (for example, 五三桐 and 藤の丸).
+// Reading: https://www.env.go.jp/nature/intro/2outline/manual/10hp_shokubutsu.pdf#page=93
+export const DESCRIBED_PARTS = [
+  { id: "floret", en: "Floret", ja: "小花", reading: "しょうか", romaji: "shōka" },
+];
+
 // Common English words that carry no search on their own.
 export const STOP_WORDS = ["a", "an", "the", "of", "in", "and", "with", "crest"];

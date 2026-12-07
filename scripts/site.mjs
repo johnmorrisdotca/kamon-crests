@@ -26,7 +26,7 @@ const bookFamilies = [
   ...coverageList.chapters.flatMap(({ families }) => families.filter(({ en }) => en).map(({ family, en }) => ({ ja: family, en }))),
   ...MOTIF_FAMILIES,
 ];
-const book = bookData(bookIndex, MANIFEST, bookFamilies, bookStates);
+const book = bookData(bookIndex, MANIFEST, bookFamilies, bookStates, coverageList.entries);
 const inlineJson = (value) => JSON.stringify(value).replace(/</g, "\\u003c");
 
 const latest = latestReleases(readFileSync(new URL("../CHANGELOG.md", import.meta.url), "utf8"), MANIFEST.map((record) => record.id));
@@ -50,10 +50,12 @@ const catalogue = `<section class="fam-panels" id="catalogue-panel" role="tabpan
           <p class="blurb" id="blurb" data-testid="blurb" data-say="blurb_catalogue"></p>
           <div id="catalogue-browse"><div class="browse-controls" id="browse-controls">
           <div class="browse-tools">
-            <div class="browse-search">
+            <form class="browse-search" action="search.html" role="search">
               <label class="fam-sr" for="search" data-say="search"></label>
-              <input id="search" class="fam-field" data-testid="search" type="search" maxlength="80" spellcheck="false" autocomplete="off" autocapitalize="off" data-say-placeholder="search_hint" />
-            </div>
+              <input id="search" class="fam-field" data-testid="search" name="q" type="search" maxlength="80" spellcheck="false" autocomplete="off" autocapitalize="off" data-say-placeholder="search_hint" />
+              <input id="search-lang" type="hidden" name="lang" />
+              <button class="fam-button" type="submit" data-say="search_all"></button>
+            </form>
             <label class="fam-sr" for="kana" data-say="search_kana"></label>
             <select class="fam-field" id="kana"><option value=""></option></select>
             <ul class="active-filters" id="active-filters" role="list" data-testid="active-filters" data-say-label="active_filters" hidden></ul>
@@ -362,6 +364,38 @@ const redirectTab = (tab, title) => `<!doctype html>
 </html>
 `;
 
+const searchPage = `<!doctype html>
+<html lang="en">
+  <head>
+    ${familyHead({ id, title: `Kamon Crests 家紋 · ${WORDS.en.search} / ${WORDS.ja.search}`, description: WORDS.en.search_hint })}
+    <link rel="icon" href="${ICON}" />
+    <link rel="stylesheet" href="family.css" />
+    ${menuHead("")}
+  </head>
+  <body>
+    <main>
+      ${siteHeader({ id, page: "search", base: "" })}
+      <section class="fam-panel" aria-labelledby="search-title">
+        <h2 id="search-title" data-say="search_all"></h2>
+        <form action="search.html" role="search">
+          <label class="fam-sr" for="group-search" data-say="search"></label>
+          <input id="group-search" name="q" class="fam-field" type="search" maxlength="80" autocomplete="off" data-say-placeholder="search_hint" />
+          <input id="search-lang" type="hidden" name="lang" />
+          <button type="submit" class="fam-button" data-say="search"></button>
+        </form>
+        <p id="search-status" role="status" hidden></p>
+        <div id="search-results"></div>
+      </section>
+      ${familyUnreviewed({ id })}
+      ${familyFooter({ id })}
+    </main>
+    <script>${FAMILY_SCRIPT}</script>
+    <script>${MENU_SCRIPT}</script>
+    <script type="module" src="./search.js"></script>
+  </body>
+</html>
+`;
+
 // The Build page: a reader composes a crest from the package's own drawings (a frame, a motif, how many, how they are set out, which way
 // it turns) and it draws itself the way every crest does. The logic is demo/compose.js and the page's script demo/build.js: demo only,
 // nothing of it is in the package, and nothing runs on a server.
@@ -443,6 +477,7 @@ cpSync("demo", "site", { recursive: true });
 // The page imports the ESM build and shows the SVG files; the type declarations are left out.
 cpSync("dist", "site/dist", { recursive: true, filter: (source) => !/\.d\.ts$/.test(source) });
 writeFileSync("site/index.html", page);
+writeFileSync("site/search.html", searchPage);
 writeFileSync("site/latest-data.js", `export const releases = ${JSON.stringify(latest)};\nexport const japanese = ${JSON.stringify(latestJapanese)};\n`);
 // The Coverage page, from docs/coverage/kamon.json and the built package: demo only, nothing of it is in the package.
 mkdirSync("site/coverage", { recursive: true });

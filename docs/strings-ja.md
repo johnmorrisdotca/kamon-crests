@@ -33,6 +33,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | search: ring frame | 丸に / まるに / 輪の中に / 輪入り | in a ring / in a circle / inside a ring / inside a circle / ringed / ring |
 | search: motif `hollyhock` | 葵の葉 | hollyhock leaf / hollyhock leaves |
 | search: motif `sword-leaf` | 沢瀉 | arrowhead |
+| search: `mitsumori` | 三つ盛り (みつもり) | Three clustered |
+| search: `floret` | 小花 (しょうか) | Floret |
 | term `none` | 枠なし (わくなし) | No frame |
 | term `none` about | 図柄だけで、まわりに枠がありません。 | The motif stands on its own, with nothing round it. |
 | term `ring-thread` | 糸輪 (いとわ) | Thread ring |
@@ -3800,6 +3802,14 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `complexity` | 複雑さ | Complexity |
 | demo `blurb_parts` | 家紋を説明する部品の一覧です。種類と部品を選ぶと、それを持つ家紋がすべて見つかります。 | The parts a crest is described in. Pick a kind, then a part, to see every crest that has it. |
 | demo `search` | 検索 | Search |
+| demo `search_all` | 全体を検索 | Search all |
+| demo `search_group_motifs` | 図柄の系統 | Motif families |
+| demo `search_group_samurai` | 一族と人物 | Clans and people |
+| demo `search_group_frames` | 枠と配置 | Frames and arrangements |
+| demo `search_group_book` | 紋帳の頁と図柄 | Book pages and cells |
+| demo `search_group_docs` | 資料とガイド | Docs and guides |
+| demo `search_none` | 該当する項目はありません。 | No results found. |
+| demo `search_error` | 検索結果を読み込めませんでした。もう一度お試しください。 | Search could not load. Try again. |
 | demo `search_hint` | 名前や図柄で検索（例：丸に三つ葉葵） | Name or description, e.g. three hollyhock leaves in a ring |
 | demo `search_kana` | 読みの最初の仮名 | First kana |
 | demo `search_book_title` | 1892年の紋帳にある未作図の紋 | Undrawn matches in the 1892 crest book |

@@ -2,7 +2,7 @@
 import { describe, expect, it } from "vitest";
 
 import { MANIFEST, manifest } from "./manifest";
-import { facets, findBookCells, findCrests } from "./search";
+import { facets, findBookCells, findCrests, searchKamon } from "./search";
 import bookIndex from "../docs/coverage/book-1892.json";
 import bookStates from "../docs/coverage/book-1892-states.json";
 
@@ -165,5 +165,96 @@ describe("undrawn book cells", () => {
     expect(findBookCells(cells, "")).toEqual(cells);
     expect(findBookCells(cells, "ginkgo")).toEqual([...cells].reverse());
     expect(findBookCells(cells, "zzzz")).toEqual([]);
+  });
+});
+
+const groupedQueries = [
+  ["葵", "motifs", "aoi"],
+  ["アオイ", "motifs", "aoi"],
+  ["aoi", "motifs", "aoi"],
+  ["paulownia", "motifs", "kiri"],
+  ["butterfly", "motifs", "cho"],
+  ["澤瀉", "motifs", "omodaka"],
+  ["丸に三つ葉葵", "crests", "maru-ni-mitsuba-aoi"],
+  ["three hollyhock leaves in a ring", "crests", "maru-ni-mitsuba-aoi"],
+  ["キキョー紋", "crests", "kikyo"],
+  ["maru ni mitsu ya", "crests", "maru-ni-mitsu-ya"],
+  ["葵の葉", "parts", "hollyhock"],
+  ["Florets", "parts", "floret"],
+  ["小花", "parts", "floret"],
+  ["shouka", "parts", "floret"],
+  ["紐", "parts", "cord-band"],
+  ["徳川", "samurai", "tokugawa"],
+  ["トクガワ", "samurai", "tokugawa"],
+  ["Tokugawa", "samurai", "tokugawa"],
+  ["Oda Nobunaga", "samurai", "oda-nobunaga"],
+  ["Uesugi Kenshin", "samurai", "uesugi-kenshin"],
+  ["北条氏康", "samurai", "hojo-ujiyasu"],
+  ["houjou ujiyasu", "samurai", "hojo-ujiyasu"],
+  ["いえやす", "samurai", "tokugawa-ieyasu"],
+  ["丸に", "frames", "ring-frame"],
+  ["maru ni", "frames", "ring-frame"],
+  ["crossed", "frames", "crossed"],
+  ["三つ盛り", "frames", "mitsumori"],
+  ["ミツモリ", "frames", "mitsumori"],
+  ["three clustered", "frames", "mitsumori"],
+  ["銀杏菱", "book", "5-L-1-3"],
+  ["いてふ菱", "book", "5-L-1-3"],
+  ["ichōbishi", "book", "5-L-1-3"],
+  ["Ginkgo lozenge", "book", "5-L-1-3"],
+  ["5l1c3", "book", "5-L-1-3"],
+  ["frame 12", "book", "12-R"],
+  ["frame 12 right", "book", "12-R"],
+  ["12コマ目", "book", "12-R"],
+  ["12R", "book", "12-R"],
+  ["Variants", "variants", "maru-ni-mitsuba-aoi"],
+  ["紋帳にない紋", "variants", "maru-ni-mitsuba-aoi"],
+  ["はじめに", "docs", "getting-started"],
+  ["Parts and search", "docs", "parts-and-search"],
+  ["Compass and ruler", "docs", "how-crests-are-constructed"],
+  ["家紋の読み込み", "docs", "loading-crests"],
+  ["うまくいかないとき", "docs", "troubleshooting"],
+] as const;
+
+describe("grouped search relevance", () => {
+  it.each(groupedQueries)("ranks %s with %s / %s first", async (text, kind, id) => {
+    const [first] = await searchKamon(text);
+    expect(first?.kind).toBe(kind);
+    expect(first?.items[0]?.id).toBe(id);
+  });
+
+  it.each(["", "!? ", "the", "tonitoni", "three crescents", "三つの三日月"])("omits empty groups for %s", async (text) => {
+    expect(await searchKamon(text)).toEqual([]);
+  });
+
+  it("ranks the best group first and retains full counts alongside shorter previews", async () => {
+    const groups = await searchKamon("葵", 1);
+    expect(groups.map(({ kind }) => kind)).toEqual(["motifs", "parts", "crests", "variants", "book"]);
+    expect(groups.every(({ count, items }) => count > 0 && items.length === 1)).toBe(true);
+    const crestCount = findCrests({ text: "葵" }).length;
+    expect(groups.find(({ kind }) => kind === "crests")).toMatchObject({ count: crestCount, items: [{ id: "mitsuba-aoi" }] });
+    expect(await searchKamon("葵", 0)).toEqual(groups.map((group) => ({ ...group, items: [] })));
+  });
+
+  it("provides a family, part, frame and variant for a crest description", async () => {
+    const groups = await searchKamon("three hollyhock leaves in a ring");
+    const targetOf = (kind: (typeof groups)[number]["kind"]) => groups.find((group) => group.kind === kind)?.items[0]?.target;
+    expect(targetOf("crests")).toEqual({ kind: "crest", crestId: "maru-ni-mitsuba-aoi" });
+    expect(targetOf("variants")).toEqual(targetOf("crests"));
+    expect(targetOf("motifs")).toEqual({ kind: "catalogue", filter: { motifFamily: "aoi" } });
+    expect(targetOf("parts")).toEqual({ kind: "catalogue", filter: { motif: "hollyhock" } });
+    expect(targetOf("frames")).toEqual({ kind: "catalogue", filter: { ring: true } });
+  });
+
+  it("links the book, Samurai, specific frames and guides to their source items", async () => {
+    const firstTarget = async (text: string) => (await searchKamon(text))[0]?.items[0]?.target;
+    expect(await firstTarget("Frame 12")).toEqual({ kind: "book-page", frame: 12, page: "R" });
+    expect(await firstTarget("ichōbishi")).toEqual({ kind: "book-cell", frame: 5, page: "L", row: 1, col: 3, status: "missing", crestId: null });
+    expect(await firstTarget("Uesugi Kenshin")).toEqual({ kind: "person", personId: "uesugi-kenshin", crestIds: [] });
+    expect(await firstTarget("徳川")).toEqual({ kind: "clan", house: "徳川", personIds: ["tokugawa-ieyasu"] });
+    expect(await firstTarget("Loading crests")).toEqual({ kind: "guide", guideId: "loading-crests" });
+    expect(await firstTarget("Florets")).toMatchObject({ kind: "construction-part", partId: "floret", crestIds: expect.arrayContaining(["sagari-fuji"]) });
+    const frames = (await searchKamon("Thread ring")).find(({ kind }) => kind === "frames");
+    expect(frames?.items[0]?.target).toEqual({ kind: "catalogue", filter: { frame: "ring-thread" } });
   });
 });
