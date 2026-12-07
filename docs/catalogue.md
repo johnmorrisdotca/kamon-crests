@@ -1,6 +1,6 @@
 # The catalogue
 
-1009 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1010 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -393,7 +393,8 @@
 | 365 | `itowa-ni-yotsu-rindo` | 糸輪に四つ竜胆 | Four gentians in a thread ring | rindo | arrangement | ring-thread | gentian ×4 | 3145 |
 | 352 | `asagao-rindo` | 朝顔竜胆 | Morning-glory gentian | rindo | arrangement | none | gentian ×8 | 5569 |
 | 452 | `mitsu-tachi-warabi` | 三つ立ち蕨 | Three upright bracken fronds | warabi | base | none | bracken ×3 | 5085 |
-| 453 | `hana-warabi` | 花蕨 | Bracken blossom | warabi | arrangement | none | bracken ×1 | 2117 |
+| 453 | `hana-warabi` | 花蕨 | Bracken blossom | warabi | arrangement | none | bracken ×1 | 1852 |
+| 1011 | `maru-ni-hana-warabi` *variant* | 丸に花蕨 | Bracken blossom in a circle | warabi | frame | ring-medium | bracken ×1 | 2389 |
 | 897 | `mitsuwari-warabi` | 三つ割り蕨 | Three-part bracken | warabi | arrangement | ring-thin | bracken ×3 | 4416 |
 | 32 | `usagi` | 真向き兎 | Front-facing rabbit | usagi | base | none | rabbit ×1 | 3324 |
 | 323 | `mitsu-usagi` | 三つ兎 | Three rabbits | usagi | arrangement | none | rabbit ×3 | 1208 |

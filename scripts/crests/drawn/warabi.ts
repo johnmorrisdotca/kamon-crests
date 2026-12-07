@@ -80,7 +80,7 @@ export const hanaWarabiBuild = (c: Builder): void => {
   const inCloud = (p: V): boolean => CLOUD.some(({ c: at, r }) => vdist(p, at) < r);
   c.guideCircle(C0, 96);
   c.guideLine([100, 4], [100, 196]);
-  c.fill("bracken", toPath(carveWhere(edges, (p) => inCloud(p) && !white(p)), { k: 1 }), "evenodd");
+  c.fill("bracken", toPath(carveWhere(edges, (p) => inCloud(p) && !white(p)).map(reversedRun), { k: 1 }), "evenodd");
 };
 
 /** Three rooted fern pairs point inwards from three curling sectors of the rim. */

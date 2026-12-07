@@ -469,7 +469,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 三つ立ち蕨 (`mitsu-tachi-warabi`) was measured from frame 15 of the 1892 crest book (right page, second row, third column from the right).
 
-花蕨 (`hana-warabi`) was measured from frame 15 of the 1892 crest book (right page, third row, second column from the right).
+花蕨 (`hana-warabi`) was measured from frame 15 of the 1892 crest book (right page, third row, second column from the right), read on 2026-12-08. 丸に花蕨 (`maru-ni-hana-warabi`), a variant with no cell of its own, is that same drawing made smaller and set in the package's medium ring, two circles about its centre (a plain geometric construction).
 
 三つ割り麻の葉 (`mitsuwari-asa-no-ha`) was measured from frame 35 of the 1892 crest book (right page, fourth row, first column from the right).
 五つ玉 (`itsutsu-tama`) was measured from frame 21 of the 1892 crest book (left page, fourth row, second column from the right).
