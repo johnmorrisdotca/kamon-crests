@@ -1,6 +1,6 @@
 # The catalogue
 
-994 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+995 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -971,7 +971,8 @@
 | 838 | `janome-wa` | 蛇の目輪 | Snake's-eye ring | wa | form | none | plain-ring ×1 | 267 |
 | 565 | `neji-wa` | 捻じ輪 | Twisted ring | wa | form | none | plain-ring ×1 | 3266 |
 | 638 | `oboro-wa` | 朧輪 | Misty ring | wa | form | none | plain-ring ×1 | 790 |
-| 112 | `hosowa` | 細輪 | Thin ring | wa | form | none | plain-ring ×1 | 268 |
+| 996 | `hyojun-hosowa` *variant* | 標準細輪 | Standard thin ring | wa | form | none | plain-ring ×1 | 268 |
+| 112 | `hosowa` | 細輪 | Thin ring | wa | form | none | plain-ring ×1 | 255 |
 | 113 | `chuwa` *variant* | 中輪 | Medium ring | wa | form | none | plain-ring ×1 | 269 |
 | 114 | `kokumochi` *variant* | 石持ち | Black disc | wa | form | none | black-disc ×1 | 192 |
 | 671 | `karakusa-wa` | 唐草輪 | Arabesque vine ring | wa | form | none | curled-band ×16 | 8607 |

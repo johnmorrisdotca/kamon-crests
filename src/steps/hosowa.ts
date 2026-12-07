@@ -11,7 +11,7 @@ import type { Construction } from "../render";
  * console.log(construction.steps.length); // 8
  * ```
  */
-const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96 0 1 1 0 192 96 96 0 1 1 0-192z","part":"plain-ring","unit":0,"at":[100,100],"width":2},{"type":"circle","d":"M100 10.4a89.6 89.6 0 1 1 0 179.2 89.6 89.6 0 1 1 0-179.2z","part":"plain-ring","unit":0,"at":[100,100],"width":1}],"shapes":[{"part":"plain-ring","kind":"fill","d":"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-6.4 0a89.6 89.6 0 1 1-179.2 0 89.6 89.6 0 1 1 179.2 0z","rule":"evenodd","group":1,"unit":0}],"steps":[{"op":"centres","guides":[0]},{"op":"guide","guide":0},{"op":"centres","guides":[1]},{"op":"guide","guide":1},{"op":"trace","shapes":[0]},{"op":"thicken","shapes":[0]},{"op":"draw","part":"plain-ring","shapes":[0]},{"op":"fade"}]};
+const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96 0 1 1 0 192 96 96 0 1 1 0-192z","part":"plain-ring","unit":0,"at":[100,100],"width":2},{"type":"circle","d":"M100 16a84 84 0 1 1 0 168 84 84 0 1 1 0-168z","part":"plain-ring","unit":0,"at":[100,100],"width":1}],"shapes":[{"part":"plain-ring","kind":"fill","d":"M196 100a96 96 0 1 1-192 0 96 96 0 1 1 192 0zm-12 0a84 84 0 1 1-168 0 84 84 0 1 1 168 0z","rule":"evenodd","group":1,"unit":0}],"steps":[{"op":"centres","guides":[0]},{"op":"guide","guide":0},{"op":"centres","guides":[1]},{"op":"guide","guide":1},{"op":"trace","shapes":[0]},{"op":"thicken","shapes":[0]},{"op":"draw","part":"plain-ring","shapes":[0]},{"op":"fade"}]};
 
 /**
  * How Thin ring (`hosowa`) is constructed, in a line in each language: the text a crest's card shows beside its steps.
@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Two circles about the centre, the outer the layout circle and the inner struck 6.4 inside it, a thirtieth of the diameter.","ja":"同じ中心に円を二つ描きます。外側は割付の円、内側はそこから6.4内側の円で、幅は直径の30分の1です。"};
+const description: { en: string; ja: string } = {"en":"Two circles about the centre, the outer the layout circle and the inner struck 12 inside it, a sixteenth of the diameter, as the book's cell draws it. This is the ring as a crest by itself; a thin ring that frames a motif keeps the package's lighter weight (標準細輪 hyojun-hosowa).","ja":"同じ中心に円を二つ描きます。外側は割付の円、内側はそこから12内側の円で、幅は直径の16分の1です。紋帳の図のとおりの太さです。これは輪だけの紋です。模様を囲む細輪には、このパッケージの、もっと細い輪（標準細輪）を使います。"};
 
 export default construction;
 export { construction, description };

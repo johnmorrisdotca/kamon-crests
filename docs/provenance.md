@@ -11571,15 +11571,27 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 21 guides, 1 shapes, 30 steps.
 
-## Thin ring · 細輪 (`hosowa`)
+## Standard thin ring · 標準細輪 (`hyojun-hosowa`)
 
 Two circles about the centre, the outer the layout circle and the inner struck 6.4 inside it, a thirtieth of the diameter.
 
 同じ中心に円を二つ描きます。外側は割付の円、内側はそこから6.4内側の円で、幅は直径の30分の1です。
 
-Compared: The 1892 crest book's 細丸 (frame 18, right page, first row, third column: 細丸に二つ雁金), whose ring is drawn as two lines 8.5 apart on a ring 285.5 across, 0.030 of its diameter; the package's thin ring is a thirtieth (6.4 of the 192).
+Measured: The package's thin ring, 6.4 units wide on the layout circle's radius of 96 (a thirtieth of the diameter of 192), the weight with which the 細輪に… crests frame their motifs (rule 6). It is the package's own ring weight, not taken from a ring alone: the book's own 細輪 is broader, 12 units wide (a sixteenth of the diameter), and the package draws it at that weight as 細輪 hosowa. The book's 細丸 (frame 18, right page, first row, second column from the right: 細丸に二つ雁金) draws its framing ring as two lines 8.5 apart on a ring 285.5 across, 0.030 of its diameter, close to this weight.
 
-Compared with 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, right page, second row, fourth column from the right: 細輪 (the same crest; the drawing was compared with this cell on 2026-12-07, not measured from it) (右頁、二段目、右から四列目「細輪」（同じ紋。この絵は、2026年12月7日にこの図と見比べただけで、寸法はこの図から測っていません）); public domain (保護期間満了); read 2026-12-07.
+Variant: No cell of its own in the 1892 crest book: its rings alone are a thin ring and a thick one (細輪 and 太輪, frame 15, right page, second and fourth rows, fourth column from the right), and the book's 細輪 is broader than this crest's ring, a sixteenth of the diameter (drawn in this package as 細輪 hosowa). The book has no separate name for this width, so the name is a plain description. It is a plain geometric construction, the package's thin ring that crests such as 細輪に二つ袋 hosowa-ni-futatsu-fukuro frame their motifs with (rule 6), close to the framing ring of 細丸に二つ雁金 (frame 18, right page, first row, second column from the right), 0.030 of its diameter. (1892年の紋帳に、この紋そのものの図はありません。紋帳の輪だけの図は細輪と太輪で（15コマ、右頁、二段目と四段目、右から四列目）、その細輪は輪の幅が直径の16分の1あり、この紋より太い図です（このパッケージでは「細輪」として描いています）。紋帳には、この太さを表す別の名前もないため、この名前は太さを説明するためにつけました。同じ中心の円二つで作る簡単な作図で、「細輪に二つ袋」などの紋が輪に使う、このパッケージの細い輪の太さです（ルール6）。「細丸に二つ雁金」（18コマ、右頁、一段目、右から二列目）の輪も、幅が直径の0.030で、ほぼ同じ太さです。)
+
+2 guides, 1 shapes, 8 steps.
+
+## Thin ring · 細輪 (`hosowa`)
+
+Two circles about the centre, the outer the layout circle and the inner struck 12 inside it, a sixteenth of the diameter, as the book's cell draws it. This is the ring as a crest by itself; a thin ring that frames a motif keeps the package's lighter weight (標準細輪 hyojun-hosowa).
+
+同じ中心に円を二つ描きます。外側は割付の円、内側はそこから12内側の円で、幅は直径の16分の1です。紋帳の図のとおりの太さです。これは輪だけの紋です。模様を囲む細輪には、このパッケージの、もっと細い輪（標準細輪）を使います。
+
+Measured: Measured from its own cell in the 1892 crest book (frame 15, right page, second row, fourth column from the right: 細輪), the ring alone, printed in outline as two circles about one centre: the outer line 155.1 pixels out and the inner 136.1 (fitted to the middles of the printed lines, within 3 pixels everywhere), so the inner circle stands 0.877 of the outer. With the outer the layout circle (radius 96), the inner is 84 (84.2 measured), and the ring is 12 units wide, a sixteenth of the diameter of 192 (the cell's 0.061). That is the cell's own weight for the ring as a crest by itself. Rule 6's weights are for a ring that frames a motif, so they are not applied here: the 細輪に… crests, where a thin ring frames a motif, keep the package's thin ring (6.4 units wide, a thirtieth of the diameter), which is drawn alone as 標準細輪 hyojun-hosowa.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, right page, second row, fourth column from the right: 細輪 (右頁、二段目、右から四列目「細輪」); public domain (保護期間満了); read 2026-12-07.
 
 2 guides, 1 shapes, 8 steps.
 
@@ -11589,9 +11601,9 @@ Two circles about the centre, the outer the layout circle and the inner struck 1
 
 同じ中心に円を二つ描きます。外側は割付の円、内側はそこから16.8内側の円で、幅は直径の約10分の1です。
 
-Measured: The package's measured medium ring, 0.087 of the diameter at the median of fifteen ringed crests (16.8 of the 192), as docs/provenance.md says under Rings. The 1892 crest book's 中丸 (frame 18, right page, third row, third column: 中丸に三つ雁金) draws its ring as two lines 14.5 apart on a ring 300.5 across, 0.048 of its diameter: narrower than the black ring of the crests as they are drawn today, and 1.6 times its 細丸.
+Measured: The package's measured medium ring, 0.087 of the diameter at the median of fifteen ringed crests (16.8 of the 192), as docs/provenance.md says under Rings. The 1892 crest book's 中丸 (frame 18, right page, third row, second column from the right: 中丸に三つ雁金) draws its ring as two lines 14.5 apart on a ring 300.5 across, 0.048 of its diameter: narrower than the black ring of the crests as they are drawn today, and 1.6 times its 細丸.
 
-Variant: No cell of its own in the 1892 crest book: its rings alone are a thin ring and a thick one (細輪 and 太輪, frame 15, right page, fourth column), and its medium ring 中丸 only holds a motif (中丸に三つ雁金, frame 18, right page, third row, third column). It is a plain geometric construction, the package's medium ring (rule 6). (1892年の紋帳に、この紋そのものの図はありません。紋帳の輪だけの図は細輪と太輪で（15コマ、右頁、右から四列目）、中丸は中に紋が入った図だけです（「中丸に三つ雁金」、18コマ、右頁、三段目、右から三列目）。同じ中心の円二つで作る簡単な作図で、このパッケージの中輪（ルール6）です。)
+Variant: No cell of its own in the 1892 crest book: its rings alone are a thin ring and a thick one (細輪 and 太輪, frame 15, right page, fourth column), and its medium ring 中丸 only holds a motif (中丸に三つ雁金, frame 18, right page, third row, second column from the right). It is a plain geometric construction, the package's medium ring (rule 6). (1892年の紋帳に、この紋そのものの図はありません。紋帳の輪だけの図は細輪と太輪で（15コマ、右頁、右から四列目）、中丸は中に紋が入った図だけです（「中丸に三つ雁金」、18コマ、右頁、三段目、右から二列目）。同じ中心の円二つで作る簡単な作図で、このパッケージの中輪（ルール6）です。)
 
 2 guides, 1 shapes, 8 steps.
 
