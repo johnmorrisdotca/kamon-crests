@@ -87,6 +87,7 @@ export function mountShortlist({ asked, say, lang, show, onChange, bookLinks }) 
     panel.update(record !== null && !pending(selected, pins.get(selected)), [...pins.keys()].some((id) => hasRing(manifest(id))));
     $("shortlist-download-all").disabled = pins.size === 0 || [...pins].some(([id, revision]) => pending(id, revision));
   };
+  const stale = (record, pinned) => !pending(record.id, pinned) && pinned !== record.revision && artwork(record.id, pinned) === undefined;
   const revisionText = (record, pinned) => {
     if (pending(record.id, pinned)) return say("shortlist_loading_revision", { revision: pinned });
     if (pinned === record.revision || artwork(record.id, pinned) !== undefined) return say("shortlist_revision", { revision: pinned });
@@ -134,6 +135,7 @@ export function mountShortlist({ asked, say, lang, show, onChange, bookLinks }) 
 
       const note = make("p", { className: "fam-fine", textContent: revisionText(record, pinned) });
       note.setAttribute("aria-live", "polite");
+      note.dataset.stale = String(stale(record, pinned));
       const card = make("li", { className: "shortlist-card" }, pick, note, archiveLink, remove);
       card.dataset.id = id;
       return card;
@@ -164,6 +166,7 @@ export function mountShortlist({ asked, say, lang, show, onChange, bookLinks }) 
       const card = grid.querySelector(`[data-id="${id}"]`);
       if (card === null || pins.get(id) !== revision) return;
       card.querySelector("p").textContent = revisionText(manifest(id), revision);
+      card.querySelector("p").dataset.stale = String(stale(manifest(id), revision));
       card.querySelector("a").hidden = drawing !== null;
       updateExport();
       previews();

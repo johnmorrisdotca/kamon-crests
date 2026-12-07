@@ -178,6 +178,7 @@ html { touch-action: manipulation; }
 .shortlist-card { display: flex; flex-direction: column; align-items: stretch; gap: 6px; min-width: 0; overflow-wrap: anywhere; }
 .shortlist-card p { margin: 0 0 auto; }
 .shortlist-card a { font-size: .82rem; }
+.shortlist-card p[data-stale="true"] { color: var(--ink); font-weight: 600; padding-left: 8px; border-left: 3px solid var(--accent); }
 .shortlist-pick > span:last-child { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; min-height: 2.5em; line-height: 1.25; }
 .shortlist-pick { display: grid; gap: 4px; padding: 4px; font: inherit; font-size: .9rem; color: var(--ink); background: var(--surface); border: 2px solid var(--rule); border-radius: 8px; cursor: pointer; }
 @media (max-width: 600px) { .shortlist-pick { font-size: .8rem; } .shortlist-pick > span:last-child { min-height: 3.75em; } }
