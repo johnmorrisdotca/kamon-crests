@@ -10155,15 +10155,29 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Seven treasures · 七宝 (`shippo`)
 
-A circle, and four arcs of a wider circle struck from outside it on the diagonals. Each cuts a lens from the circle, and the four lenses meet point to point at the top, the bottom and the two sides, where a small disc stands; the middle is left as a four-pointed star with hollow sides.
+Four curved lenses surround a white four-pointed star. Each lens lies between an arc about the crest's centre and an arc struck from one diagonal. A small disc stands at the top, bottom and each side, with a thin white gap where it meets the lenses.
 
-一つの円に、斜めの方向の外側から、より大きな円の弧を四つ引きます。弧はそれぞれ円からレンズ形を切り出し、四つのレンズ形は上下左右で先を合わせ、そこに小さな円を置きます。中央には、辺のくぼんだ四つ先の星形が白く残ります。
+四つのレンズ形が、先が四つある白い星を囲みます。それぞれのレンズ形は、紋の中心を中心とする弧と、斜め方向の一点を中心とする弧の間にできます。上下左右に小さな丸を置き、レンズ形との間に細い白いすき間を残します。
 
-Compared: The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the outer edge of its circle (140.8 px = 88.3 units): the discs are 11.9 across the radius (ours 7.7) and stand 83.4 from the middle (ours 88.3); the star's waist is 38.0 from the middle (ours 44.7) and the arcs about 98 across the radius (ours 119.2). Over the working line of 3 units or 10%: a redraw candidate.
+Note: Measured from the middle of the printed lines with the mean reach of the four discs set to the layout radius, 96. The outer arcs round to radius 88. The four discs had radii of about 11 to 13 and centres 82 to 86 from the middle. They are now all radius 12, centred 84 out on the axes, with the top disc moved left by about 4 units to sit on its axis. The hand-cut inner arcs have radii of about 79 to 135. They now share radius 98, struck from centres 96 along both axes, so the distances from the centre to the star's edge along the diagonals, about 35 to 42 in the print, are all about 38. Radius 98 is the one that gives the star's waist its mean, about 38, with the centres 96 along both axes; it is not the mean of the printed radii. The single printed line between a disc and a lens is shown as the package's 1.6-unit hairline of white on the lens side, a deliberate gap in place of each piece owning its printed line up to the middle. The top disc and the lens to its right turn together by exact quarters. (四つの丸の先までの距離の平均を頁の半径96とし、印刷された線の太さの真ん中で測りました。外側の弧の半径は丸めて88です。図の四つの丸の半径は約11から13で、紋の中心からそれぞれの丸の中心までの距離は82から86でした。ここでは半径を12にそろえ、中心から84離れた縦横の軸の上に置きます。上の丸は約4だけ左に寄せて縦の軸に合わせます。手で彫った内側の弧の半径は約79から135でした。ここでは半径を98にそろえ、縦横それぞれ96離れたところから描きます。これで、紋の中心から斜め45度の方向に星の縁まで測ると、図では約35から42でしたが、ここではどの方向も約38です。半径98は、中心を縦横それぞれ96離れたところに置いたとき、星のくびれが平均の約38になる半径です。図の半径の平均ではありません。丸とレンズ形を分ける図の一本の線は、レンズ形の側にこのパッケージの幅1.6の細い白いすき間を残して表します。印刷された線を、各部分がそれぞれ真ん中まで受け持つのではなく、あえて白いすき間にしています。上の丸とその右のレンズ形を一組にして、正確に四分の一回転ずつ置きます。)
 
-Compared with 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, left page, second row, third column counted from the right: 七宝 (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) (左頁、二段目、右から三列目「七宝」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません）); public domain (保護期間満了); read 2026-12-06.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, left page, second row, third column from the right: 七宝 (左頁、二段目、右から三列目「七宝」); public domain (保護期間満了); read 2026-12-08.
 
-9 guides, 5 shapes, 20 steps.
+8 guides, 4 shapes, 18 steps.
+
+## Seven treasures in a circle · 丸に七宝 (`maru-ni-shippo`)
+
+Four lenses and their four discs are scaled together to sit inside a medium ring, with a narrow white gap between the tips of the discs and the ring.
+
+四つのレンズ形と四つの丸を同じ割合で縮めて中輪に入れ、丸の先と輪の間に細い白いすき間を残します。
+
+Note: The same unit and numbers as 七宝, scaled by 0.7885. (七宝と同じ図形と数値を使い、0.7885倍に縮めています。)
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, left page, second row, third column from the right: 七宝 (左頁、二段目、右から三列目「七宝」); public domain (保護期間満了); read 2026-12-08.
+
+Variant: No cell of its own in the 1892 crest book: the motif is 七宝 from frame 14, left page, second row, third column from the right. The same drawing is scaled so that the discs reach 75.7 from the centre, at the white inside the package's standard medium ring (rule 6). The ring is two circles about the centre, with radius 96 outside and 79.2 inside, leaving 3.5 of white between the motif and the ring. (1892年の紋帳に、この紋そのものの図はありません。図柄は、14コマの左頁、二段目、右から三列目の「七宝」です。同じ図柄を縮め、丸の先が中心から75.7のところ、つまりこのパッケージの中輪の内側の白まで届くようにして、中輪に収めます（ルール6）。輪は、中心を同じにする外側の半径96と内側の半径79.2の二つの円で作り、図柄と輪の間に幅3.5の白いすき間を残します。)
+
+9 guides, 5 shapes, 22 steps.
 
 ## Three joined seven treasures · 三つ七宝繋ぎ輪違い (`mitsu-shippo-tsunagi-wachigai`)
 

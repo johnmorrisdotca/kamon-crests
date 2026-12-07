@@ -223,7 +223,6 @@ at a time, and through the same scan's public-domain copy on Wikimedia Commons (
 | `takeda-bishi` | 43 | right page, fourth row, second column from the right: 丸に武田ひし (the lozenges without the ring) |
 | `wachigai` | 15 | right page, second row, first column from the right: 丸に輪ちがひ (the two rings without the outer ring) |
 | `kikko` | 41 | right page, second row, second column from the right: 亀甲 (the hexagon only; the cell also has a flower inside, and is the cell of `kikko-ni-hanabishi`) |
-| `shippo` | 14 | left page, second row, third column from the right: 七宝 |
 | `yotsume-yui` | 19 | left page, third row, third column from the right: □ん四ッ目 (the first character is not read for certain) |
 | `kuyo` | 10 | right page, first row, third column from the right: 九よう |
 | `asa-no-ha` | 35 | right page, second row, first column from the right: あさの葉 |
@@ -769,6 +768,10 @@ Crests are measured only from the 1892 crest book, cell by cell as listed here. 
 
 輪違い十 (`wachigai-ju`) was measured from frame 14 of the 1892 crest book (left page, second row, fourth column from the right).
 三つ七宝繋ぎ輪違い (`mitsu-shippo-tsunagi-wachigai`) was measured from frame 14 of the 1892 crest book (left page, third row, fourth column from the right).
+
+七宝 (`shippo`) was redrawn from its own cell in [frame 14 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/14) (left page, second row, third column from the right), read on 2026-12-08.
+
+丸に七宝 (`maru-ni-shippo`) has no cell of its own. It uses the same 七宝 drawing from frame 14, made smaller and set in the package's medium ring, two circles about its centre.
 
 七宝花菱 (`shippo-hanabishi`) was measured from frame 14 of the 1892 crest book (left page, third row, third column from the right).
 折り入り角 (`oriiri-kaku`) was measured from frame 19 of the 1892 crest book (right page, fourth row, second column from the right).

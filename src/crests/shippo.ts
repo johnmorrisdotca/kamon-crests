@@ -2,7 +2,7 @@
 
 /**
  * The crest 七宝 (Seven treasures), `shippo`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 5 shapes, 853 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 4 shapes, 933 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M188.32 100a88.32 88.32 0 0 0-88.32-88.32 119.23 119.23 0 0 0 88.32 88.32zm-88.32-88.32a88.32 88.32 0 0 0-88.32 88.32 119.23 119.23 0 0 0 88.32-88.32zm-88.32 88.32a88.32 88.32 0 0 0 88.32 88.32 119.23 119.23 0 0 0-88.32-88.32zm88.32 88.32a88.32 88.32 0 0 0 88.32-88.32 119.23 119.23 0 0 0-88.32 88.32z\"/><path d=\"M196 100a7.68 7.68 0 0 0-11.52-6.65 7.68 7.68 0 0 0 0 13.3 7.68 7.68 0 0 0 11.52-6.65z\"/><path d=\"M107.68 11.68a7.68 7.68 0 0 0-11.52-6.65 7.68 7.68 0 0 0 0 13.3 7.68 7.68 0 0 0 11.52-6.65z\"/><path d=\"M19.36 100a7.68 7.68 0 0 0-11.52-6.65 7.68 7.68 0 0 0 0 13.3 7.68 7.68 0 0 0 11.52-6.65z\"/><path d=\"M107.68 188.32a7.68 7.68 0 0 0-11.52-6.65 7.68 7.68 0 0 0 0 13.3 7.68 7.68 0 0 0 11.52-6.65z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M100 4a12 12 0 0 1 10.39 18 12 12 0 0 1-20.78 0 12 12 0 0 1 10.39-18zm86.99 82.73a13.6 13.6 0 0 0-16.52 11.89 98 98 0 0 1-69.09-69.09 13.6 13.6 0 0 0 11.89-16.52 88 88 0 0 1 73.72 73.72z\"/><path d=\"M196 100a12 12 0 0 1-18 10.39 12 12 0 0 1 0-20.78 12 12 0 0 1 18 10.39zm-82.73 86.99a13.6 13.6 0 0 0-11.89-16.52 98 98 0 0 1 69.09-69.09 13.6 13.6 0 0 0 16.52 11.89 88 88 0 0 1-73.72 73.72z\"/><path d=\"M100 196a12 12 0 0 1-10.39-18 12 12 0 0 1 20.78 0 12 12 0 0 1-10.39 18zm-86.99-82.73a13.6 13.6 0 0 0 16.52-11.89 98 98 0 0 1 69.09 69.09 13.6 13.6 0 0 0-11.89 16.52 88 88 0 0 1-73.72-73.72z\"/><path d=\"M4 100a12 12 0 0 1 18-10.39 12 12 0 0 1 0 20.78 12 12 0 0 1-18-10.39zm82.73-86.99a13.6 13.6 0 0 0 11.89 16.52 98 98 0 0 1-69.09 69.09 13.6 13.6 0 0 0-16.52-11.89 88 88 0 0 1 73.72-73.72z\"/></svg>";
 
 export default svg;
 export { svg };
