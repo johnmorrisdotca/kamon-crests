@@ -1,3 +1,4 @@
+import { RING_GAP } from "../construct/builder.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import * as drawn from "./drawn/dianthus.ts";
 import { defineCrest } from "./util.ts";
@@ -18,6 +19,34 @@ export const nadeshiko = defineCrest({
   measured: "In the print the flower is about 300 pixels across, and the round centre about 35. The petals spread widely past the gaps between them. The drawing gives all five equal turns and uses shallow circular curves at the short serrations.",
   source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "right page, third row, second column from the right: なでしこ", ja: "右頁、三段目、右から二列目「なでしこ」" }, read: "2026-11-26", measured: true },
   build: drawn.nadeshikoBuild,
+});
+
+/** How far 撫子's petals reach from the centre, in the page's units, as the plain crest draws them. */
+const NADESHIKO_REACH = 94.99;
+
+export const maruNiNadeshiko = defineCrest({
+  id: "maru-ni-nadeshiko",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 24, where the book prints its pinks, has the pink alone, the Edo pink, the pink split in three and a spray of pinks in a thin ring (なでしこ丸, right page, first row, third column from the right), but no single face-on pink in a ring. The ringed 丸に石竹 (frame 45, right page, fourth row, third column from the right) is a China pink, which the book names as another flower (the package's maru-ni-sekichiku). The flower is the package's 撫子 nadeshiko, measured from frame 24, right page, third row, second column from the right (なでしこ), drawn smaller, set in the package's medium ring with the package's white inside it (rule 6). Its petals, which reach 95 from the centre where the layout circle's radius is 96, are scaled to 0.79 of the radius, so they meet the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の撫子が並ぶ24コマには、撫子、江戸撫子、三つ割り撫子と、細い輪の中に撫子の枝を入れた図（「なでしこ丸」、右頁、一段目、右から三列目）はありますが、正面向きの撫子の花一つを輪に入れた図はありません。45コマ（右頁、四段目、右から三列目）の「丸に石竹」は輪に入った石竹で、紋帳では別の花として載っています（このパッケージの「丸に石竹」）。花は、紋帳の24コマ、右頁、三段目、右から二列目の「なでしこ」から測った、このパッケージの「撫子」です。小さくして、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。図の円の半径を96とすると、花びらは中心から95まで届きます。この花びらを、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。",
+  },
+  name: { en: "Pink in a circle", ja: "丸に撫子" },
+  reading: "まるになでしこ",
+  romaji: "maru ni nadeshiko",
+  frame: "ring-medium",
+  motifs: [{ motif: "dianthus", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["丸になでしこ"],
+  construction: {
+    en: "The pink of five toothed petals, scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.",
+    ja: "縁に刻みのある五枚の花びらをもつ撫子を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。",
+  },
+  source: nadeshiko.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / NADESHIKO_REACH);
+    drawn.nadeshikoBuild(c);
+  },
 });
 
 export const edoNadeshiko = defineCrest({

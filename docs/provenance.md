@@ -731,6 +731,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 118 guides, 6 shapes, 163 steps.
 
+## Maple leaf in a circle · 丸に紅葉 (`maru-ni-momiji`)
+
+The maple leaf of seven pointed lobes on its broad stalk, scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+先のとがった七つの裂片と幅の広い茎の紅葉を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, third row, fourth column from the right: 紅葉 (左頁、三段目、右から四列目「紅葉」); public domain (保護期間満了); read 2026-11-29.
+
+Variant: No cell of its own in the 1892 crest book: its related cells are in frames 44 and 45, where the book prints its maples: the maple leaf alone (紅葉, frame 44, left page, third row, fourth column from the right), three leaves in a ring (丸に三ッ紅葉, the same page, fourth row, third column from the right), three leaves in a thread ring (糸に三ッもみぢ, the same page, second row, fourth column from the right) and maple boughs in a ring (楓枝丸, frame 45, right page, third row, first column from the right). The leaf is the package's 紅葉 momiji, measured from that 紅葉 cell, drawn smaller, set in the package's medium ring with the package's white inside it (rule 6). Its lobes and stalk, which reach 97.6 from the centre where the layout circle's radius is 96, are scaled to 0.79 of the radius, so they meet the ring's white. Its outline and the places of its parts scale with it, but the white crescent and veins keep the parts library's paper hairline of 1.15 units, so they are a little wider beside the smaller leaf than in 紅葉. (1892年の紋帳に、この紋そのものの図はありません。近い図は、紋帳の紅葉が並ぶ44コマと45コマにある、紅葉一枚の図（「紅葉」、44コマ、左頁、三段目、右から四列目）、輪に三枚の紅葉を入れた図（「丸に三ッ紅葉」、同じ頁、四段目、右から三列目）、糸輪に三枚の紅葉を入れた図（「糸に三ッもみぢ」、同じ頁、二段目、右から四列目）、輪に紅葉の枝を入れた図（「楓枝丸」、45コマ、右頁、三段目、右から一列目）です。葉は、紋帳の「紅葉」のコマから測った、このパッケージの「紅葉」です。小さくして、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。図の円の半径を96とすると、裂片と茎は中心から97.6まで届きます。これを半径の0.79倍まで縮め、輪の内側の白に接するようにしています。形と各部分の位置は葉と一緒に縮めますが、白い三日月と葉脈の線の太さは、部品集の白い細線と同じ1.15のままです。そのため、「紅葉」より少し太く見えます。)
+
+40 guides, 3 shapes, 62 steps.
+
 ## Crossed maple leaves · 違い紅葉 (`chigai-momiji`)
 
 Two equal seven-lobed maple leaves stand upright. A shallow arc joins the veins at each leaf's foot. Their curved stems cross below the leaves. The stem from the lower left passes in front, with a narrow line of paper on both sides of the crossing.
@@ -3572,6 +3584,18 @@ Measured: Frame 24, in units where the ring's outer edge is 96 (about 158 pixels
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, first row, third column from the right: なでしこ丸 (右頁、一段目、右から三列目「なでしこ丸」); public domain (保護期間満了); read 2026-11-29.
 
 203 guides, 37 shapes, 286 steps.
+
+## Pink in a circle · 丸に撫子 (`maru-ni-nadeshiko`)
+
+The pink of five toothed petals, scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+縁に刻みのある五枚の花びらをもつ撫子を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, third row, second column from the right: なでしこ (右頁、三段目、右から二列目「なでしこ」); public domain (保護期間満了); read 2026-11-26.
+
+Variant: No cell of its own in the 1892 crest book: frame 24, where the book prints its pinks, has the pink alone, the Edo pink, the pink split in three and a spray of pinks in a thin ring (なでしこ丸, right page, first row, third column from the right), but no single face-on pink in a ring. The ringed 丸に石竹 (frame 45, right page, fourth row, third column from the right) is a China pink, which the book names as another flower (the package's maru-ni-sekichiku). The flower is the package's 撫子 nadeshiko, measured from frame 24, right page, third row, second column from the right (なでしこ), drawn smaller, set in the package's medium ring with the package's white inside it (rule 6). Its petals, which reach 95 from the centre where the layout circle's radius is 96, are scaled to 0.79 of the radius, so they meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の撫子が並ぶ24コマには、撫子、江戸撫子、三つ割り撫子と、細い輪の中に撫子の枝を入れた図（「なでしこ丸」、右頁、一段目、右から三列目）はありますが、正面向きの撫子の花一つを輪に入れた図はありません。45コマ（右頁、四段目、右から三列目）の「丸に石竹」は輪に入った石竹で、紋帳では別の花として載っています（このパッケージの「丸に石竹」）。花は、紋帳の24コマ、右頁、三段目、右から二列目の「なでしこ」から測った、このパッケージの「撫子」です。小さくして、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。図の円の半径を96とすると、花びらは中心から95まで届きます。この花びらを、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。)
+
+53 guides, 7 shapes, 75 steps.
 
 ## Three nandina · 三つ南天 (`mitsu-nanten`)
 

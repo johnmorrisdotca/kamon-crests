@@ -1007,4 +1007,6 @@ export const NUMBERS: Record<string, number> = {
   "maru-ni-matsukawa-bishi": 1004,
   "hyojun-hosowa": 1005,
   "hyojun-futowa": 1006,
+  "maru-ni-momiji": 1007,
+  "maru-ni-nadeshiko": 1008,
 };

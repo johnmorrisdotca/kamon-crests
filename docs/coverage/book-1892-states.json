@@ -3080,7 +3080,8 @@
     "24-R-3-2": {
       "status": "drawn",
       "crestIds": [
-        "nadeshiko"
+        "nadeshiko",
+        "maru-ni-nadeshiko"
       ]
     },
     "24-R-3-3": {
@@ -6431,7 +6432,8 @@
     "44-L-3-4": {
       "status": "drawn",
       "crestIds": [
-        "momiji"
+        "momiji",
+        "maru-ni-momiji"
       ]
     },
     "44-L-4-1": {
