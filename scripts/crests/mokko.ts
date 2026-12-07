@@ -96,6 +96,33 @@ export const karaMokko = defineCrest({
   },
 });
 
+/** How far 唐木瓜's scallops reach from the centre, in the page's units, as the plain crest draws them with its reach at 96. */
+const KARA_MOKKO_REACH = 96;
+
+export const maruNiKaraMokko = defineCrest({
+  id: "maru-ni-kara-mokko",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 44, where the book prints its quinces, has the scalloped quince alone (唐木瓜, left page, second row, second column from the right) and rings the plain quince (丸に木瓜, left page, third row, first column from the right), a jewelled quince (丸ニ玉木瓜, left page, fourth row, second column from the right) and a quince peeping from a thread ring (糸ワニのぞきもくかう, left page, fourth row, first column from the right), but never the scalloped one. The blossom is the package's 唐木瓜 kara-mokko, measured from that 唐木瓜 cell, drawn smaller, set in the package's medium ring with the package's white inside it (rule 6). Its side scallops, which reach the layout circle itself, 96 from the centre, are scaled to 0.79 of the radius, so they meet the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の木瓜が並ぶ44コマには、唐木瓜だけの図（「唐木瓜」、左頁、二段目、右から二列目）はありますが、輪に入っているのは、ふつうの木瓜（「丸に木瓜」、左頁、三段目、右から一列目）、玉木瓜（「丸ニ玉木瓜」、左頁、四段目、右から二列目）、糸輪からのぞく木瓜（「糸ワニのぞきもくかう」、左頁、四段目、右から一列目）で、唐木瓜を輪に入れた図はありません。花は、紋帳の「唐木瓜」のコマから測った、このパッケージの「唐木瓜」です。小さくして、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。図の円の半径を96とすると、左右のふくらみは中心から96、つまり図の円まで届きます。このふくらみを、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。",
+  },
+  name: { en: "Chinese quince blossom in a circle", ja: "丸に唐木瓜" },
+  reading: "まるにからもっこう",
+  romaji: "maru ni kara mokkō",
+  frame: "ring-medium",
+  motifs: mokko.motifs,
+  families: [],
+  aliases: ["ringed scalloped quince"],
+  construction: {
+    en: "The quince blossom with scalloped lobes, scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.",
+    ja: "先が三つのふくらみになった四つの裂片をもつ木瓜を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。",
+  },
+  source: karaMokko.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    fourLobedMokko(c, (R * (inner - RING_GAP)) / KARA_MOKKO_REACH, undefined, "kara");
+  },
+});
+
 export const hottaMokko = defineCrest({
   id: "hotta-mokko",
   name: { en: "Hotta quince blossom", ja: "堀田木瓜" },
@@ -198,7 +225,7 @@ export const kenMokko = defineCrest({
 export const maruNiKenMokko = defineCrest({
   id: "maru-ni-ken-mokko",
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: frame 44, where the book prints its quinces, has the quince in a ring (丸に木瓜, left page, third row, first column) and the sword quince (釼木瓜) beside it, but not the sword quince in a ring. The motif is the package's 剣木瓜 ken-mokko, measured from its cell, frame 44, left page, third row, second column from the right (釼木瓜), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The outer edges of its four lobes, the farthest part from the centre, meet the ring's white.",
+    en: "No cell of its own in the 1892 crest book: frame 44, where the book prints its quinces, has the quince in a ring (丸に木瓜, left page, third row, first column) and the sword quince (釼木瓜) beside it, but not the sword quince in a ring. The motif is the package's 剣木瓜 ken-mokko, measured from its cell, frame 44, left page, third row, second column from the right (釼木瓜), drawn smaller, set in the package's medium ring with the package's white inside it (rule 6). The outer edges of its four lobes, the farthest part from the centre, meet the ring's white.",
     ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の木瓜が並ぶ44コマには、輪に入った木瓜（「丸に木瓜」、左頁、三段目、右から一列目）と、その隣に剣木瓜（「釼木瓜」）はありますが、輪に入った剣木瓜はありません。図柄は、紋帳の44コマ、左頁、三段目、右から二列目の「釼木瓜」から測った、このパッケージの「剣木瓜」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。四つの裂片の外の縁（中心からいちばん遠いところ）が、輪の内側の白に接しています。",
   },
   name: { en: "Sword quince blossom in a circle", ja: "丸に剣木瓜" },

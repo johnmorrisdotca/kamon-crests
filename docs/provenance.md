@@ -3427,7 +3427,7 @@ The ivy leaf scaled to fit a ring as fine as a thread, a narrow gap inside it.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, right page, fourth row, fourth column counted from the right: つた (measured, and drawn with compass and ruler) (右頁、四段目、右から四列目「つた」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
 
-Variant: No cell of its own in the 1892 crest book: frame 22, where the book prints its ivy, has the ivy in a medium ring (丸に蔦, left page, fourth row, first column) and a demon ivy in a medium ring (中ワおにつた), but no ivy in a thread ring. The motif is the package's 蔦 tsuta, measured from its cell, frame 22, right page, fourth row, fourth column from the right (つた), unchanged but for its size, set in the package's thread ring with the package's white inside it, as the package's other thread-ringed crests set their motifs (糸輪に三つ矢 itowa-ni-mitsu-ya, 糸輪に菊菱): its farthest point at the white, 0.94 of the radius. (1892年の紋帳に、この紋そのものの図はありません。紋帳の蔦が並ぶ22コマには、中輪に入った蔦（「丸に蔦」、左頁、四段目、右から一列目）と鬼蔦（「中ワおにつた」）はありますが、糸輪に入った蔦はありません。図柄は、紋帳の22コマ、右頁、四段目、右から四列目の「つた」から測った、このパッケージの「蔦」で、大きさだけを変えて、このパッケージの糸輪に、輪の内側の白を残して収めています。このパッケージのほかの糸輪の紋（「糸輪に三つ矢」「糸輪に菊菱」など）と同じように、いちばん遠いところが輪の内側の白に接し、半径の0.94倍まで届きます。)
+Variant: No cell of its own in the 1892 crest book: frame 22, where the book prints its ivy, has the ivy in a medium ring (丸に蔦, left page, fourth row, first column) and a demon ivy in a medium ring (中ワおにつた), but no ivy in a thread ring. The motif is the package's 蔦 tsuta, measured from its cell, frame 22, right page, fourth row, fourth column from the right (つた), drawn smaller, set in the package's thread ring with the package's white inside it, as the package's other thread-ringed crests set their motifs (糸輪に三つ矢 itowa-ni-mitsu-ya, 糸輪に菊菱): its farthest point at the white, 0.94 of the radius. (1892年の紋帳に、この紋そのものの図はありません。紋帳の蔦が並ぶ22コマには、中輪に入った蔦（「丸に蔦」、左頁、四段目、右から一列目）と鬼蔦（「中ワおにつた」）はありますが、糸輪に入った蔦はありません。図柄は、紋帳の22コマ、右頁、四段目、右から四列目の「つた」から測った、このパッケージの「蔦」で、大きさだけを変えて、このパッケージの糸輪に、輪の内側の白を残して収めています。このパッケージのほかの糸輪の紋（「糸輪に三つ矢」「糸輪に菊菱」など）と同じように、いちばん遠いところが輪の内側の白に接し、半径の0.94倍まで届きます。)
 
 56 guides, 5 shapes, 101 steps.
 
@@ -3608,6 +3608,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 Variant: No cell of its own in the 1892 crest book: frame 24, where the book prints its pinks, has the pink alone, the Edo pink, the pink split in three and a spray of pinks in a thin ring (なでしこ丸, right page, first row, third column from the right), but no single face-on pink in a ring. The ringed 丸に石竹 (frame 45, right page, fourth row, third column from the right) is a China pink, which the book names as another flower (the package's maru-ni-sekichiku). The flower is the package's 撫子 nadeshiko, measured from frame 24, right page, third row, second column from the right (なでしこ), drawn smaller, set in the package's medium ring with the package's white inside it (rule 6). Its petals, which reach 95 from the centre where the layout circle's radius is 96, are scaled to 0.79 of the radius, so they meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の撫子が並ぶ24コマには、撫子、江戸撫子、三つ割り撫子と、細い輪の中に撫子の枝を入れた図（「なでしこ丸」、右頁、一段目、右から三列目）はありますが、正面向きの撫子の花一つを輪に入れた図はありません。45コマ（右頁、四段目、右から三列目）の「丸に石竹」は輪に入った石竹で、紋帳では別の花として載っています（このパッケージの「丸に石竹」）。花は、紋帳の24コマ、右頁、三段目、右から二列目の「なでしこ」から測った、このパッケージの「撫子」です。小さくして、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。図の円の半径を96とすると、花びらは中心から95まで届きます。この花びらを、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。)
 
 53 guides, 7 shapes, 75 steps.
+
+## Edo pink in a circle · 丸に江戸撫子 (`maru-ni-edo-nadeshiko`)
+
+The Edo pink of five pointed, toothed petals, scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+先がとがって縁に刻みのある五枚の花びらをもつ江戸撫子を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, second row, third column from the right: 江戸なでしこ (右頁、二段目、右から三列目「江戸なでしこ」); public domain (保護期間満了); read 2026-11-26.
+
+Variant: No cell of its own in the 1892 crest book: frame 24, where the book prints its pinks, has the Edo pink alone (江戸なでしこ, right page, second row, third column from the right) and rings only a spray of pinks with leaves, in a thin ring (なでしこ丸, right page, first row, third column from the right), not the Edo pink. The flower is the package's 江戸撫子 edo-nadeshiko, measured from that 江戸なでしこ cell, drawn smaller, set in the package's medium ring with the package's white inside it (rule 6). Its petals, which reach 95 from the centre where the layout circle's radius is 96, are scaled to 0.79 of the radius, so they meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の撫子が並ぶ24コマには、江戸撫子だけの図（「江戸なでしこ」、右頁、二段目、右から三列目）はありますが、輪に入っているのは、細い輪の中の、葉のついた撫子の枝（「なでしこ丸」、右頁、一段目、右から三列目）だけで、江戸撫子を輪に入れた図はありません。花は、紋帳の「江戸なでしこ」のコマから測った、このパッケージの「江戸撫子」です。小さくして、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。図の円の半径を96とすると、花びらは中心から95まで届きます。この花びらを、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。)
+
+53 guides, 7 shapes, 71 steps.
 
 ## Three nandina · 三つ南天 (`mitsu-nanten`)
 
@@ -4131,6 +4143,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 24 guides, 6 shapes, 36 steps.
 
+## One pine in a circle · 丸に一つ松 (`maru-ni-hitotsu-matsu`)
+
+The one pine, a crown of five scallops over an arched branch and a short trunk, scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+五つの丸い山がある松葉の茂みと、弓なりの枝と、短い幹でできた一つ松を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, left page, second row, second column counted from the right: 一ツまつ (measured, and drawn with compass and ruler) (左頁、二段目、右から二列目「一ツまつ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
+
+Variant: No cell of its own in the 1892 crest book: frames 30 and 31, where the book prints its pines, have the one pine alone (一ツまつ, frame 30, left page, second row, second column from the right) and ring three pines (中ワニ三ッ松, the same page, second row, third column from the right), a three-tiered pine (丸に三がい松, the same page, fourth row, second column from the right) and one pine needle (丸ニ一ッまつ葉, frame 31, right page, fourth row, second column from the right), but never the one pine. The pine is the package's 一つ松 hitotsu-matsu, measured from that 一ツまつ cell, drawn smaller, set in the package's medium ring with the package's white inside it (rule 6). Its crown and foot, which reach 95.7 from the centre where the layout circle's radius is 96, are scaled to 0.79 of the radius, so they meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の松が並ぶ30コマと31コマには、一つ松だけの図（「一ツまつ」、30コマ、左頁、二段目、右から二列目）はありますが、輪に入っているのは、三本の松（「中ワニ三ッ松」、同じ頁、二段目、右から三列目）、三階松（「丸に三がい松」、同じ頁、四段目、右から二列目）、一本の松葉（「丸ニ一ッまつ葉」、31コマ、右頁、四段目、右から二列目）で、一つ松を輪に入れた図はありません。松は、紋帳の「一ツまつ」のコマから測った、このパッケージの「一つ松」です。小さくして、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。図の円の半径を96とすると、松葉の茂みと幹の根元は中心から95.7まで届きます。これを、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。)
+
+84 guides, 4 shapes, 119 steps.
+
 ## Black pine · 黒松 (`kuro-matsu`)
 
 A scalloped pine canopy and curved branch stand above a row of straight trunks.
@@ -4383,6 +4407,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 48 guides, 10 shapes, 86 steps.
 
+## Chinese quince blossom in a circle · 丸に唐木瓜 (`maru-ni-kara-mokko`)
+
+The quince blossom with scalloped lobes, scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+先が三つのふくらみになった四つの裂片をもつ木瓜を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, second row, second column from the right: 唐木瓜 (左頁、二段目、右から二列目「唐木瓜」); public domain (保護期間満了); read 2026-11-25.
+
+Variant: No cell of its own in the 1892 crest book: frame 44, where the book prints its quinces, has the scalloped quince alone (唐木瓜, left page, second row, second column from the right) and rings the plain quince (丸に木瓜, left page, third row, first column from the right), a jewelled quince (丸ニ玉木瓜, left page, fourth row, second column from the right) and a quince peeping from a thread ring (糸ワニのぞきもくかう, left page, fourth row, first column from the right), but never the scalloped one. The blossom is the package's 唐木瓜 kara-mokko, measured from that 唐木瓜 cell, drawn smaller, set in the package's medium ring with the package's white inside it (rule 6). Its side scallops, which reach the layout circle itself, 96 from the centre, are scaled to 0.79 of the radius, so they meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の木瓜が並ぶ44コマには、唐木瓜だけの図（「唐木瓜」、左頁、二段目、右から二列目）はありますが、輪に入っているのは、ふつうの木瓜（「丸に木瓜」、左頁、三段目、右から一列目）、玉木瓜（「丸ニ玉木瓜」、左頁、四段目、右から二列目）、糸輪からのぞく木瓜（「糸ワニのぞきもくかう」、左頁、四段目、右から一列目）で、唐木瓜を輪に入れた図はありません。花は、紋帳の「唐木瓜」のコマから測った、このパッケージの「唐木瓜」です。小さくして、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。図の円の半径を96とすると、左右のふくらみは中心から96、つまり図の円まで届きます。このふくらみを、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。)
+
+48 guides, 10 shapes, 85 steps.
+
 ## Sword quince blossom in a circle · 丸に剣木瓜 (`maru-ni-ken-mokko`)
 
 The sword quince blossom scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
@@ -4391,7 +4427,7 @@ The sword quince blossom scaled to fit a ring about a tenth of the diameter thic
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, third row, second column from the right: 剣木瓜 (左頁、三段目、右から二列目「剣木瓜」); public domain (保護期間満了); read 2026-11-25.
 
-Variant: No cell of its own in the 1892 crest book: frame 44, where the book prints its quinces, has the quince in a ring (丸に木瓜, left page, third row, first column) and the sword quince (釼木瓜) beside it, but not the sword quince in a ring. The motif is the package's 剣木瓜 ken-mokko, measured from its cell, frame 44, left page, third row, second column from the right (釼木瓜), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The outer edges of its four lobes, the farthest part from the centre, meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の木瓜が並ぶ44コマには、輪に入った木瓜（「丸に木瓜」、左頁、三段目、右から一列目）と、その隣に剣木瓜（「釼木瓜」）はありますが、輪に入った剣木瓜はありません。図柄は、紋帳の44コマ、左頁、三段目、右から二列目の「釼木瓜」から測った、このパッケージの「剣木瓜」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。四つの裂片の外の縁（中心からいちばん遠いところ）が、輪の内側の白に接しています。)
+Variant: No cell of its own in the 1892 crest book: frame 44, where the book prints its quinces, has the quince in a ring (丸に木瓜, left page, third row, first column) and the sword quince (釼木瓜) beside it, but not the sword quince in a ring. The motif is the package's 剣木瓜 ken-mokko, measured from its cell, frame 44, left page, third row, second column from the right (釼木瓜), drawn smaller, set in the package's medium ring with the package's white inside it (rule 6). The outer edges of its four lobes, the farthest part from the centre, meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の木瓜が並ぶ44コマには、輪に入った木瓜（「丸に木瓜」、左頁、三段目、右から一列目）と、その隣に剣木瓜（「釼木瓜」）はありますが、輪に入った剣木瓜はありません。図柄は、紋帳の44コマ、左頁、三段目、右から二列目の「釼木瓜」から測った、このパッケージの「剣木瓜」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。四つの裂片の外の縁（中心からいちばん遠いところ）が、輪の内側の白に接しています。)
 
 49 guides, 10 shapes, 86 steps.
 

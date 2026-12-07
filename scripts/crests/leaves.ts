@@ -358,7 +358,7 @@ export const tsuta = defineCrest({
 export const itowaNiTsuta = defineCrest({
   id: "itowa-ni-tsuta",
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: frame 22, where the book prints its ivy, has the ivy in a medium ring (丸に蔦, left page, fourth row, first column) and a demon ivy in a medium ring (中ワおにつた), but no ivy in a thread ring. The motif is the package's 蔦 tsuta, measured from its cell, frame 22, right page, fourth row, fourth column from the right (つた), unchanged but for its size, set in the package's thread ring with the package's white inside it, as the package's other thread-ringed crests set their motifs (糸輪に三つ矢 itowa-ni-mitsu-ya, 糸輪に菊菱): its farthest point at the white, 0.94 of the radius.",
+    en: "No cell of its own in the 1892 crest book: frame 22, where the book prints its ivy, has the ivy in a medium ring (丸に蔦, left page, fourth row, first column) and a demon ivy in a medium ring (中ワおにつた), but no ivy in a thread ring. The motif is the package's 蔦 tsuta, measured from its cell, frame 22, right page, fourth row, fourth column from the right (つた), drawn smaller, set in the package's thread ring with the package's white inside it, as the package's other thread-ringed crests set their motifs (糸輪に三つ矢 itowa-ni-mitsu-ya, 糸輪に菊菱): its farthest point at the white, 0.94 of the radius.",
     ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の蔦が並ぶ22コマには、中輪に入った蔦（「丸に蔦」、左頁、四段目、右から一列目）と鬼蔦（「中ワおにつた」）はありますが、糸輪に入った蔦はありません。図柄は、紋帳の22コマ、右頁、四段目、右から四列目の「つた」から測った、このパッケージの「蔦」で、大きさだけを変えて、このパッケージの糸輪に、輪の内側の白を残して収めています。このパッケージのほかの糸輪の紋（「糸輪に三つ矢」「糸輪に菊菱」など）と同じように、いちばん遠いところが輪の内側の白に接し、半径の0.94倍まで届きます。",
   },
   name: { en: "Ivy in a thread ring", ja: "糸輪に蔦" },
@@ -518,6 +518,33 @@ export const hitotsuMatsu = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 30, place: { en: "left page, second row, second column counted from the right: 一ツまつ (measured, and drawn with compass and ruler)", ja: "左頁、二段目、右から二列目「一ツまつ」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ, measured: true },
   build(c) {
     matsuBuild(c, "pine", R);
+  },
+});
+
+/** How far 一つ松's crown and foot reach from the centre, in the page's units, as the plain crest draws them with its reach at 96. */
+const HITOTSU_MATSU_REACH = 95.73;
+
+export const maruNiHitotsuMatsu = defineCrest({
+  id: "maru-ni-hitotsu-matsu",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frames 30 and 31, where the book prints its pines, have the one pine alone (一ツまつ, frame 30, left page, second row, second column from the right) and ring three pines (中ワニ三ッ松, the same page, second row, third column from the right), a three-tiered pine (丸に三がい松, the same page, fourth row, second column from the right) and one pine needle (丸ニ一ッまつ葉, frame 31, right page, fourth row, second column from the right), but never the one pine. The pine is the package's 一つ松 hitotsu-matsu, measured from that 一ツまつ cell, drawn smaller, set in the package's medium ring with the package's white inside it (rule 6). Its crown and foot, which reach 95.7 from the centre where the layout circle's radius is 96, are scaled to 0.79 of the radius, so they meet the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の松が並ぶ30コマと31コマには、一つ松だけの図（「一ツまつ」、30コマ、左頁、二段目、右から二列目）はありますが、輪に入っているのは、三本の松（「中ワニ三ッ松」、同じ頁、二段目、右から三列目）、三階松（「丸に三がい松」、同じ頁、四段目、右から二列目）、一本の松葉（「丸ニ一ッまつ葉」、31コマ、右頁、四段目、右から二列目）で、一つ松を輪に入れた図はありません。松は、紋帳の「一ツまつ」のコマから測った、このパッケージの「一つ松」です。小さくして、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。図の円の半径を96とすると、松葉の茂みと幹の根元は中心から95.7まで届きます。これを、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。",
+  },
+  name: { en: "One pine in a circle", ja: "丸に一つ松" },
+  reading: "まるにひとつまつ",
+  romaji: "maru ni hitotsu matsu",
+  frame: "ring-medium",
+  motifs: [{ motif: "pine", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["丸に一ツ松", "ringed pine"],
+  construction: {
+    en: "The one pine, a crown of five scallops over an arched branch and a short trunk, scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.",
+    ja: "五つの丸い山がある松葉の茂みと、弓なりの枝と、短い幹でできた一つ松を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。",
+  },
+  source: hitotsuMatsu.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    matsuBuild(c, "pine", (R * (inner - RING_GAP)) / HITOTSU_MATSU_REACH);
   },
 });
 

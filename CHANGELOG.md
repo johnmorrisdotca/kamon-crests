@@ -10,6 +10,12 @@ All notable changes to this project are written here. The format follows
 
 - **丸に花蕨 (`maru-ni-hana-warabi`), a variant.** 花蕨 (frame 15, 花ワらび) in the package's medium ring, its cloud at the ring's white. The 1892 crest book rings only a different bracken blossom, upright in a four-lobed border in a thin ring (細ワ花ワらび).
 
+- **丸に唐木瓜 (`maru-ni-kara-mokko`), a variant.** 唐木瓜 (frame 44, 唐木瓜) in the package's medium ring, its side scallops at the ring's white. The 1892 crest book rings the plain quince (丸に木瓜), a jewelled quince (丸ニ玉木瓜) and a quince peeping from a thread ring (糸ワニのぞきもくかう), never the scalloped one.
+
+- **丸に江戸撫子 (`maru-ni-edo-nadeshiko`), a variant.** 江戸撫子 (frame 24, 江戸なでしこ) in the package's medium ring, its petals at the ring's white. Among the pinks of frame 24, the only ringed one is a spray in a thin ring (なでしこ丸); the ringed 丸に石竹 in frame 45 is a China pink, which the book names as another flower.
+
+- **丸に一つ松 (`maru-ni-hitotsu-matsu`), a variant.** 一つ松 (frame 30, 一ツまつ) in the package's medium ring, the corners of its trunk's foot at the ring's white and the ends of its crown just inside. The book rings three pines, a three-tiered pine and a pine needle, never the one pine.
+
 ### Changed
 
 - **花蕨 (`hana-warabi`) is redrawn from its own cell** in frame 15 of the 1892 crest book (花ワらび, right page, third row, second column from the right). The cloud is now as tall as the print's, 0.92 of its width instead of 0.84, with the print's broad side lobes, round shoulders and smaller lobes above and below, in place of four round discs. The fern loops are white bands between the print's two lines, 8 wide instead of a single thin line, ending in the print's curled heads; the white bars beside the heart are as broad as the print's, and the stalks above and below it twice as broad and as long.
