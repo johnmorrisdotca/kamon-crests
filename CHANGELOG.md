@@ -6,6 +6,14 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **丸に一つ独楽 (`maru-ni-hitotsu-goma`), a variant.** 一つ独楽 (frame 33, 一ッこま) in the package's medium ring, the top at the ring's white. The 1892 crest book rings no spinning top; its one ringed こま, 太ワニ一ッこま, is a shogi piece.
+
+- **丸に蛇の目 (`maru-ni-janome`), a variant.** 蛇の目 (frame 42, じやの目) in the package's medium ring, its disc at the ring's white. The book has no snake's eye in a ring; its 蛇の目輪 (frame 15) is a ring alone.
+
+- **丸に右万字 (`maru-ni-migi-manji`), a variant.** 丸に左万字 (frame 30, 丸にまんじ) turned the other way, as 右万字 is 左万字 turned. The book rings only the left manji, upright and on its corner.
+
 ## [1.12.0] - 2026-12-08
 
 ### Added

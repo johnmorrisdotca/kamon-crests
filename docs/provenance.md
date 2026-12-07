@@ -7577,6 +7577,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 66 guides, 4 shapes, 99 steps.
 
+## One spinning top in a circle · 丸に一つ独楽 (`maru-ni-hitotsu-goma`)
+
+The spinning top scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+一つ独楽を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, left page, third row, third column from the right: 一ッこま (左頁、三段目、右から三列目「一ッこま」); public domain (保護期間満了); read 2026-11-28.
+
+Variant: No cell of its own in the 1892 crest book: frame 33, where the book prints its spinning tops, has one, three and five tops but none in a ring; its one ringed こま, 太ワニ一ッこま (left page, first row, third column from the right), is a shogi piece (駒), not a top. The motif is the package's 一つ独楽 hitotsu-goma, measured from its cell, frame 33, left page, third row, third column from the right (一ッこま), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The top, which reaches 94.66 of the page's 96 from the centre, is scaled to 0.79 of the radius, so it meets the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の独楽が並ぶ33コマには、一つ、三つ、五つの独楽はありますが、輪に入った独楽はありません。輪に入った「こま」は「太ワニ一ッこま」（左頁、一段目、右から三列目）だけで、これは独楽ではなく将棋の駒です。図柄は、紋帳の33コマ、左頁、三段目、右から三列目の「一ッこま」から測った、このパッケージの「一つ独楽」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。中心から、頁の96に対して94.66まで届く独楽を、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。)
+
+36 guides, 3 shapes, 59 steps.
+
 ## Three spinning tops in a circle · 丸に三つ独楽 (`maru-ni-mitsu-goma`)
 
 The three spinning tops scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
@@ -10173,6 +10185,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 8 guides, 7 shapes, 20 steps.
 
+## Snake's eye in a circle · 丸に蛇の目 (`maru-ni-janome`)
+
+The snake's eye scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+蛇の目を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Compared with 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, left page, second row, first column counted from the right: じやの目 (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) (左頁、二段目、右から一列目「じやの目」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません）); public domain (保護期間満了); read 2026-12-06.
+
+Variant: No cell of its own in the 1892 crest book: frame 42, where the book prints its snake's eyes, has the snake's eye alone (じやの目, left page, second row, first column from the right), seven of them and others, but none in a ring; frame 15's 蛇の目輪 (right page, fourth row, third column from the right) is a ring alone, not a snake's eye in a ring. The motif is the package's 蛇の目 janome, compared with that じやの目 cell, unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). Its disc, which reaches the page's 96 from the centre, is scaled to 0.79 of the radius, so it meets the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の蛇の目が並ぶ42コマには、蛇の目だけの図（「じやの目」、左頁、二段目、右から一列目）や、七つ蛇の目などはありますが、輪に入った蛇の目はありません。15コマの「蛇の目輪」（右頁、四段目、右から三列目）は輪だけの図で、蛇の目を輪に入れた図ではありません。図柄は、その「じやの目」のコマと見比べた、このパッケージの「蛇の目」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。中心から頁の96まで届く円を、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。)
+
+4 guides, 2 shapes, 14 steps.
+
 ## Sword plum snake's eyes · 剣梅蛇の目 (`ken-ume-janome`)
 
 Join five pierced eyes to a sixth, smaller eye with short straight stems. Between the outer eyes place five curved blades with flared, angular tips.
@@ -11352,6 +11376,20 @@ Note: The manji (卍) is a Buddhist sign used as a Japanese family crest for cen
 Measured: Measured from the book's cell, in its pixels, the outer edge of the outer circle 153.4 from the centre: the ring 25.7 wide (0.167 of the outer radius, as the package's ring), the square read as even, 182 across between the middles of its lines (the print is 187 across and 177 high), its corners standing on the inner circle, where the print has them touch the ring; the four slits 7.5 across and one cell long, a cell 55.7, so a slit is 0.135 of a cell.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, right page, first row, first column counted from the right: 丸にまんじ (measured, and drawn with compass and ruler) (右頁、一段目、右から一列目「丸にまんじ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+14 guides, 2 shapes, 22 steps.
+
+## Right manji in a circle · 丸に右万字 (`maru-ni-migi-manji`)
+
+The left manji in a circle turned the other way: the same ring, cells and slits, mirrored, so the top arm bends right. Every line is ruled in place.
+
+丸に左万字を左右反転した形です。輪もマス目もすき間も同じで、いちばん上の腕が右に曲がります。直線はどれもその場で引きます。
+
+Note: The manji (卍) is a Buddhist sign used as a Japanese family crest for centuries; it is unrelated to the Nazi swastika. (卍（まんじ）は仏教のしるしで、古くから日本の家紋に使われてきました。ナチスのハーケンクロイツとは関係がありません。)
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, right page, first row, first column counted from the right: 丸にまんじ, turned the other way (measured, and drawn with compass and ruler) (右頁、一段目、右から一列目「丸にまんじ」を左右反転（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+Variant: No cell of its own in the 1892 crest book: frame 30, where the book prints its manji, rings the left manji upright (丸にまんじ, right page, first row, first column from the right) and on its corner (丸に角立まんじ), and has a knotted manji in a thread ring (糸に結まんじ) and a manji whose arms run out to a circle (まんじ丸), both other designs; the right manji in a ring is not there. It is the package's 丸に左万字 maru-ni-hidari-manji, measured from 丸にまんじ, mirrored about the upright line through the centre, as the package's 右万字 migi-manji mirrors the left manji of frame 29 (左まんぢ, left page, fourth row, fourth column from the right): the same ring, cells and slits. Its corners stand on the ring's inner edge, as in that cell and in 丸に左万字, so the white inside the ring (rule 6) is not kept here. (1892年の紋帳に、この紋そのものの図はありません。紋帳の万字が並ぶ30コマには、まっすぐ立った左万字を輪に入れた図（「丸にまんじ」、右頁、一段目、右から一列目）と、角を立てた左万字を輪に入れた図（「丸に角立まんじ」）があります。糸輪に結んだ万字（「糸に結まんじ」）と、腕が円まで伸びた万字（「まんじ丸」）もありますが、どちらも別の形です。輪に入った右万字はありません。この紋は、その「丸にまんじ」のコマから測った、このパッケージの「丸に左万字」を、中心を通る縦の線で左右反転したものです。このパッケージの「右万字」が、29コマの「左まんぢ」（左頁、四段目、右から四列目）を左右反転しているのと同じやり方です。輪、マス目、すき間は同じです。角は、そのコマと「丸に左万字」のとおり輪の内側の縁に置くので、ここでは輪の内側の白（ルール6）を残しません。)
 
 14 guides, 2 shapes, 22 steps.
 

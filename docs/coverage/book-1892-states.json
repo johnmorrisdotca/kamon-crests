@@ -4029,7 +4029,8 @@
     "30-R-1-1": {
       "status": "drawn",
       "crestIds": [
-        "maru-ni-hidari-manji"
+        "maru-ni-hidari-manji",
+        "maru-ni-migi-manji"
       ]
     },
     "30-R-1-2": {
@@ -4652,7 +4653,8 @@
     "33-L-3-3": {
       "status": "drawn",
       "crestIds": [
-        "hitotsu-goma"
+        "hitotsu-goma",
+        "maru-ni-hitotsu-goma"
       ]
     },
     "33-L-3-4": {
@@ -6067,7 +6069,8 @@
     "42-L-2-1": {
       "status": "drawn",
       "crestIds": [
-        "janome"
+        "janome",
+        "maru-ni-janome"
       ]
     },
     "42-L-2-2": {
