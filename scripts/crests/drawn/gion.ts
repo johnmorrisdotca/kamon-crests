@@ -8,7 +8,7 @@
 // right by `U`, and across it by `V`.
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
-import { DEG, carveWhere, disc, mirrored, onCircle, seg, toPath, vdist } from "../../construct/compass.ts";
+import { DEG, carveWhere, disc, mirrored, onCircle, reversedRun, seg, toPath, vdist } from "../../construct/compass.ts";
 import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
 import { longLast } from "./leafy.ts";
 
@@ -31,6 +31,8 @@ const across = (u: number): Piece => ruled(placed(u, 0), placed(u, 1));
 const along = (w: number): Piece => ruled(placed(0, w), placed(1, w));
 const flip = (p: V): V => [-p[0], p[1]];
 const flipped = (circ: Circle): Circle => ({ c: flip(circ.c), r: circ.r });
+/** Whether `p` lies to the left of the line from `a` towards `b`. */
+const leftOf = (a: V, b: V, p: V): boolean => (b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0]) > 0;
 
 /** A white line round a piece that lies beside or over another. */
 const GAP = 2.5;
@@ -129,6 +131,9 @@ const BAND_IN = 77;
 const HEAD = at(-66, 44, 13);
 /** The head stands on a level line. */
 const HEAD_BASE = 33;
+/** The band's upper end is a point on the crest's circle, a white line round from the hooked band's tail; its upper edge runs from there to the head's top. */
+const CUSP = onCircle(O, 100, 144 * DEG);
+const HEAD_TOP: V = [HEAD.c[0], HEAD.c[1] + HEAD.r];
 /** The band ends against the leaf's left wing, a white line from its upper edge. */
 const BAND_LOW = at(-WING_TOP.c[0], WING_TOP.c[1], WING_TOP.r - GAP);
 const inBand = (p: V): boolean => {
@@ -136,31 +141,32 @@ const inBand = (p: V): boolean => {
   const r = vdist(O, p);
   if (!(x < 0 && r < 100) || within(flipped(FACE), p, GAP) || within(KNOB, p, GAP)) return false;
   if (within(HEAD, p) && y > HEAD_BASE) return true;
-  if (y >= HEAD_BASE) return r > BAND_IN && x < HEAD.c[0] && y < HEAD.c[1] + HEAD.r;
+  if (y >= HEAD_BASE) return r > BAND_IN && x < HEAD.c[0] && !leftOf(CUSP, HEAD_TOP, p);
 
   return r > BAND_IN && within(BAND_LOW, p);
 };
 const bandLines: Piece[] = [
-  ...disc(O, 100), ...disc(O, BAND_IN), ...round(HEAD), level(HEAD_BASE), level(HEAD.c[1] + HEAD.r), upright(HEAD.c[0]), ...round(BAND_LOW), ...round(flipped(FACE), GAP), ...round(KNOB, GAP),
+  ...disc(O, 100), ...disc(O, BAND_IN), ...round(HEAD), level(HEAD_BASE), ruled(CUSP, HEAD_TOP), upright(HEAD.c[0]), ...round(BAND_LOW), ...round(flipped(FACE), GAP), ...round(KNOB, GAP),
 ];
 
 // The hooked band over the top.
 const HOOK_IN = 75;
-/** The tail's lower edge: a line through two grid points, as far as the step. */
-const TAIL: [V, V] = [[-80, 61], [-34, 78]];
-const STEP = -38;
+/** The tail's lower edge: a line from its tip on the crest's circle to the point of the notch, where the band's slanted end begins. */
+const TAIL: [V, V] = [[-80, 61], [-31, 79]];
+/** The band's slanted end, from the notch's point down to the inner edge. */
+const NOTCH_FOOT: V = [-43, 62];
 /** The hook's round end, which wraps the right scroll's face. */
 const HOOK_END = at(58.5, 56, 20);
-const aboveTail = (p: V): boolean => (TAIL[1][0] - TAIL[0][0]) * (p[1] - TAIL[0][1]) - (TAIL[1][1] - TAIL[0][1]) * (p[0] - TAIL[0][0]) > 0;
+const aboveTail = (p: V): boolean => leftOf(TAIL[0], TAIL[1], p);
 const inHook = (p: V): boolean => {
   const r = vdist(O, p);
   if (!(r < 100 && p[1] > 0) || within(FACE, p, GAP)) return false;
   if (within(HOOK_END, p)) return true;
   if (!(r > HOOK_IN && HOOK_END.c[0] * p[1] - HOOK_END.c[1] * p[0] > 0)) return false;
 
-  return p[0] > STEP || aboveTail(p);
+  return !leftOf(NOTCH_FOOT, TAIL[1], p) || aboveTail(p);
 };
-const hookLines: Piece[] = [...disc(O, 100), ...disc(O, HOOK_IN), ...round(HOOK_END), ...round(FACE, GAP), ruled(TAIL[0], TAIL[1]), upright(STEP)];
+const hookLines: Piece[] = [...disc(O, 100), ...disc(O, HOOK_IN), ...round(HOOK_END), ...round(FACE, GAP), ruled(TAIL[0], TAIL[1]), ruled(NOTCH_FOOT, TAIL[1]), level(0), ruled(O, HOOK_END.c)];
 
 // The cloud on the right, the same above and below the level line through the centre.
 const CLOUD_IN = 70;
@@ -172,14 +178,19 @@ const HOLLOW = at(HOOK_END.c[0], HOOK_END.c[1], HOOK_END.r + GAP);
  */
 const CLOUD_REACH = 106;
 const SCALLOP_MEET = 101.5;
-/** The bumps stand this many degrees apart, one on the level line: the cell's 20 would carry the lowest bump's edge exactly through the cloud's lower point. */
-const SCALLOP_STEP = 19;
+/** The bumps stand this many degrees apart, as the cell has them. */
+const SCALLOP_STEP = 20;
 /** The bumps' centres stand this far out, so that two neighbours cross at SCALLOP_MEET half way between them. */
 const SCALLOP_OUT = (CLOUD_REACH ** 2 - SCALLOP_MEET ** 2) / (2 * (CLOUD_REACH - SCALLOP_MEET * Math.cos((SCALLOP_STEP / 2) * DEG)));
-const SCALLOPS: Circle[] = [0, SCALLOP_STEP, 2 * SCALLOP_STEP].map((a) => ({ c: onCircle(O, SCALLOP_OUT, a * DEG), r: CLOUD_REACH - SCALLOP_OUT }));
-/** The curls: a white stem on the level line, and a white circle standing on it, above and below. */
-const CURL = at(90, 5.3, 4.5);
-const STEM_FROM = 88;
+const SCALLOPS: Circle[] = [SCALLOP_STEP / 2, (3 * SCALLOP_STEP) / 2, (5 * SCALLOP_STEP) / 2].map((a) => ({ c: onCircle(O, SCALLOP_OUT, a * DEG), r: CLOUD_REACH - SCALLOP_OUT }));
+/**
+ * The curls: a white stem on the level line, from the recess between the two middle bumps, and a white curl standing on it above
+ * and below. A curl leaves the stem at its foot and goes round, away from the edge, as far as this many degrees above its
+ * centre's level line, so it stays open towards the edge.
+ */
+const CURL = at(91.5, 5, 5);
+const CURL_END = 10;
+const STEM_FROM = CURL.c[0];
 const up = (p: V): V => [p[0], Math.abs(p[1])];
 const inCloud = (p: V): boolean => {
   const q = up(p);
@@ -187,12 +198,15 @@ const inCloud = (p: V): boolean => {
   if (!((r < 100 || SCALLOPS.some((one) => within(one, q))) && r > CLOUD_IN && HOOK_END.c[1] * q[0] - HOOK_END.c[0] * q[1] > 0) || within(HOLLOW, q)) return false;
   if (q[1] < HAIR / 2 && q[0] > STEM_FROM) return false;
 
-  return !(Math.abs(vdist(CURL.c, q) - CURL.r) < HAIR / 2);
+  const turn = Math.atan2(q[1] - CURL.c[1], q[0] - CURL.c[0]) / DEG;
+
+  return !(Math.abs(vdist(CURL.c, q) - CURL.r) < HAIR / 2 && !(turn > -90 && turn < CURL_END));
 };
 const both = (circ: Circle, grow = 0): Piece[] => [...round(circ, grow), ...round(at(circ.c[0], -circ.c[1], circ.r), grow)];
 const cloudLines: Piece[] = [
-  ...disc(O, 100), ...disc(O, CLOUD_IN), ...both(HOLLOW), ...SCALLOPS.flatMap((one) => (one.c[1] === 0 ? round(one) : both(one))), ...both(CURL, HAIR / 2), ...both(CURL, -HAIR / 2),
-  level(HAIR / 2), level(-HAIR / 2), upright(STEM_FROM),
+  ...disc(O, 100), ...disc(O, CLOUD_IN), ...both(HOLLOW), ...SCALLOPS.flatMap((one) => both(one)), ...both(CURL, HAIR / 2), ...both(CURL, -HAIR / 2),
+  level(HAIR / 2), level(-HAIR / 2), upright(STEM_FROM), ruled(CURL.c, onCircle(CURL.c, 1, CURL_END * DEG)), ruled([CURL.c[0], -CURL.c[1]], onCircle([CURL.c[0], -CURL.c[1]], 1, -CURL_END * DEG)),
+  ruled(O, HOOK_END.c), ruled(O, [HOOK_END.c[0], -HOOK_END.c[1]]),
 ];
 
 /**
@@ -203,7 +217,7 @@ const cloudLines: Piece[] = [
 export const gionMamoriBuild = (c: Builder, part: string, reach: number): void => {
   const placing: Placing = { k: reach / CLOUD_REACH };
   const carved = (lines: Piece[], inked: (p: V) => boolean): Region[] => longLast(carveWhere(lines, inked));
-  const draw = (loops: Region[], mirror = false): void => c.fill(part, toPath(loops, { ...placing, ...(mirror ? { mirror: true } : {}) }));
+  const draw = (loops: Region[], mirror = false): void => c.fill(part, toPath(mirror ? loops : loops.map(reversedRun), { ...placing, ...(mirror ? { mirror: true } : {}) }));
   const cut = [along(CLEAR), along(-CLEAR)];
   const cutFalling = [across(CLEAR), across(-CLEAR)];
 
