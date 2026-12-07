@@ -990,7 +990,7 @@
   {"frame": 36, "page": "R", "row": 4, "col": 1, "label": "ちがひあふぎ", "name": "違い扇", "reading": "ちがいおうぎ", "family": "扇", "labelConfidence": "sure", "ourId": null},
   {"frame": 36, "page": "R", "row": 4, "col": 2, "label": "八しまあふぎ", "name": "八島扇", "reading": "やしまおうぎ", "family": "扇", "labelConfidence": "likely", "ourId": null},
   {"frame": 36, "page": "R", "row": 4, "col": 3, "label": "三がい地紙", "name": "三階地紙", "reading": "さんがいじがみ", "family": "地紙", "labelConfidence": "sure", "ourId": null},
-  {"frame": 36, "page": "R", "row": 4, "col": 4, "label": "丸ニ左り□葵", "name": null, "reading": null, "family": "葵", "labelConfidence": "unsure", "ourId": null},
+  {"frame": 36, "page": "R", "row": 4, "col": 4, "label": "丸ニ左りはなれ葵", "name": "丸に左離れ葵", "reading": "まるにひだりはなれあおい", "family": "葵", "labelConfidence": "likely", "ourId": null},
   {"frame": 36, "page": "L", "row": 1, "col": 1, "label": "六ッ葵車", "name": "六つ葵車", "reading": "むつあおいぐるま", "family": "葵", "labelConfidence": "sure", "ourId": null},
   {"frame": 36, "page": "L", "row": 1, "col": 2, "label": "けん三ッあふひ", "name": "剣三つ葵", "reading": "けんみつあおい", "family": "葵", "labelConfidence": "sure", "ourId": null},
   {"frame": 36, "page": "L", "row": 1, "col": 3, "label": "三ッワリあふひ", "name": "三つ割り葵", "reading": "みつわりあおい", "family": "葵", "labelConfidence": "sure", "ourId": null},
