@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Four curved lenses surround a white four-pointed star. Each lens lies between an arc about the crest's centre and an arc struck from one diagonal. A small disc stands at the top, bottom and each side, with a thin white gap where it meets the lenses.","ja":"四つのレンズ形が、先の四つある白い星を囲みます。それぞれのレンズ形は、紋の中心から描いた弧と、斜めの位置から描いた弧の間にできます。上下左右に小さな丸を置き、レンズ形との間に細い白いすき間を残します。"};
+const description: { en: string; ja: string } = {"en":"Four curved lenses surround a white four-pointed star. Each lens lies between an arc about the crest's centre and an arc struck from one diagonal. A small disc stands at the top, bottom and each side, with a thin white gap where it meets the lenses.","ja":"四つのレンズ形が、先が四つある白い星を囲みます。それぞれのレンズ形は、紋の中心を中心とする弧と、斜め方向の一点を中心とする弧の間にできます。上下左右に小さな丸を置き、レンズ形との間に細い白いすき間を残します。"};
 
 export default construction;
 export { construction, description };

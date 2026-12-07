@@ -289,11 +289,11 @@ export const shippo = defineCrest({
   aliases: ["cloisonne", "interlocking circles", "shippou"],
   construction: {
     en: "Four curved lenses surround a white four-pointed star. Each lens lies between an arc about the crest's centre and an arc struck from one diagonal. A small disc stands at the top, bottom and each side, with a thin white gap where it meets the lenses.",
-    ja: "四つのレンズ形が、先の四つある白い星を囲みます。それぞれのレンズ形は、紋の中心から描いた弧と、斜めの位置から描いた弧の間にできます。上下左右に小さな丸を置き、レンズ形との間に細い白いすき間を残します。",
+    ja: "四つのレンズ形が、先が四つある白い星を囲みます。それぞれのレンズ形は、紋の中心を中心とする弧と、斜め方向の一点を中心とする弧の間にできます。上下左右に小さな丸を置き、レンズ形との間に細い白いすき間を残します。",
   },
   note: {
-    en: "Measured from the middle of the printed lines with the mean reach of the four discs set to the layout radius, 96. The outer arcs round to radius 88. The four discs had radii of about 11 to 13 and centres 82 to 86 from the middle. They are now all radius 12, centred 84 out on the axes, with the top disc moved left by about 4 units to sit on its axis. The hand-cut inner arcs have radii of about 79 to 135. They now share radius 98, struck from centres 96 along both axes, so the distances from the centre to the star's edge along the diagonals, about 35 to 42 in the print, are all about 38. The single printed line between a disc and a lens is shown as the package's 1.6-unit hairline of white on the lens side. The top disc and the lens to its right turn together by exact quarters.",
-    ja: "四つの丸の先までの距離の平均を割り付けの円の半径96とし、印刷された線の太さの真ん中で測りました。外側の弧の半径は丸めて88です。図の四つの丸の半径は約11から13で、紋の中心からそれぞれの丸の中心までの距離は82から86でした。ここでは半径を12にそろえ、中心から84のところに置きます。上の丸は約4だけ左に寄せて縦の軸に合わせます。手で彫った内側の弧の半径は約79から135でした。ここでは半径を98にそろえ、縦横それぞれ96離れたところから描きます。これで、紋の中心から斜め45度の方向に星の縁まで測ると、図では約35から42でしたが、ここではどの方向も約38です。丸とレンズ形を分ける図の一本の線は、レンズ形の側にこのパッケージの幅1.6の細い白いすき間を残して表します。上の丸とその右のレンズ形を一組にして、正確に四分の一回転ずつ置きます。",
+    en: "Measured from the middle of the printed lines with the mean reach of the four discs set to the layout radius, 96. The outer arcs round to radius 88. The four discs had radii of about 11 to 13 and centres 82 to 86 from the middle. They are now all radius 12, centred 84 out on the axes, with the top disc moved left by about 4 units to sit on its axis. The hand-cut inner arcs have radii of about 79 to 135. They now share radius 98, struck from centres 96 along both axes, so the distances from the centre to the star's edge along the diagonals, about 35 to 42 in the print, are all about 38. Radius 98 is the one that gives the star's waist its mean, about 38, with the centres 96 along both axes; it is not the mean of the printed radii. The single printed line between a disc and a lens is shown as the package's 1.6-unit hairline of white on the lens side, a deliberate gap in place of each piece owning its printed line up to the middle. The top disc and the lens to its right turn together by exact quarters.",
+    ja: "四つの丸の先までの距離の平均を頁の半径96とし、印刷された線の太さの真ん中で測りました。外側の弧の半径は丸めて88です。図の四つの丸の半径は約11から13で、紋の中心からそれぞれの丸の中心までの距離は82から86でした。ここでは半径を12にそろえ、中心から84離れた縦横の軸の上に置きます。上の丸は約4だけ左に寄せて縦の軸に合わせます。手で彫った内側の弧の半径は約79から135でした。ここでは半径を98にそろえ、縦横それぞれ96離れたところから描きます。これで、紋の中心から斜め45度の方向に星の縁まで測ると、図では約35から42でしたが、ここではどの方向も約38です。半径98は、中心を縦横それぞれ96離れたところに置いたとき、星のくびれが平均の約38になる半径です。図の半径の平均ではありません。丸とレンズ形を分ける図の一本の線は、レンズ形の側にこのパッケージの幅1.6の細い白いすき間を残して表します。印刷された線を、各部分がそれぞれ真ん中まで受け持つのではなく、あえて白いすき間にしています。上の丸とその右のレンズ形を一組にして、正確に四分の一回転ずつ置きます。",
   },
   source: { ...SHINSEN_MONCHO, frame: 14, place: { en: "left page, second row, third column from the right: 七宝", ja: "左頁、二段目、右から三列目「七宝」" }, read: "2026-12-08", measured: true },
   build: shippoBuild,
@@ -303,7 +303,7 @@ export const maruNiShippo = defineCrest({
   id: "maru-ni-shippo",
   variantSource: {
     en: "No cell of its own in the 1892 crest book: the motif is 七宝 from frame 14, left page, second row, third column from the right. The same drawing is scaled so that the discs reach 75.7 from the centre, at the white inside the package's standard medium ring (rule 6). The ring is two circles about the centre, with radius 96 outside and 79.2 inside, leaving 3.5 of white between the motif and the ring.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は、14コマの左頁、二段目、右から三列目の「七宝」です。同じ図柄を縮め、丸の先が中心から75.7のところまで届くようにして、このパッケージの中輪の中に収めます（ルール6）。輪は中心をそろえた外側の半径96と内側の半径79.2の円で作り、図柄と輪の間に幅3.5の白いすき間を残します。",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は、14コマの左頁、二段目、右から三列目の「七宝」です。同じ図柄を縮め、丸の先が中心から75.7のところ、つまりこのパッケージの中輪の内側の白まで届くようにして、中輪に収めます（ルール6）。輪は、中心を同じにする外側の半径96と内側の半径79.2の二つの円で作り、図柄と輪の間に幅3.5の白いすき間を残します。",
   },
   name: { en: "Seven treasures in a circle", ja: "丸に七宝" },
   reading: "まるにしっぽう",
@@ -315,6 +315,10 @@ export const maruNiShippo = defineCrest({
   construction: {
     en: "Four lenses and their four discs are scaled together to sit inside a medium ring, with a narrow white gap between the tips of the discs and the ring.",
     ja: "四つのレンズ形と四つの丸を同じ割合で縮めて中輪に入れ、丸の先と輪の間に細い白いすき間を残します。",
+  },
+  note: {
+    en: "The same unit and numbers as 七宝, scaled by 0.7885.",
+    ja: "七宝と同じ図形と数値を使い、0.7885倍に縮めています。",
   },
   source: shippo.source,
   build(c) {
