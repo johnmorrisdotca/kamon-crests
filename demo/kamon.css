@@ -20,7 +20,8 @@ html { touch-action: manipulation; }
 .choices button[aria-pressed="true"] .n { color: inherit; opacity: .7; }
 /* The search stays in view, with one fold for the choices. */
 .demo-main { --intro-room: 0; --intro-room-wide: 0; --tile: 128px; }
-.demo-tabs { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.demo-tabs { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.demo-tabs button { overflow-wrap: anywhere; }
 .demo-main .fam-panel > h2 { font-size: 1.2rem; }
 .browse-controls { display: grid; gap: 14px; }
 .browse-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
@@ -34,7 +35,7 @@ html { touch-action: manipulation; }
 .filters .fam-row { display: grid; grid-template-columns: minmax(6rem, 9rem) minmax(0, 1fr); align-items: start; gap: 4px 8px; margin: 0; }
 .filters .fam-label { min-width: 0; padding-block: 12px; font-size: .72rem; }
 @media (max-width: 600px) {
-  .demo-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .demo-tabs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .browse-search { flex-basis: 100%; }
   .active-filters { order: 1; flex-basis: 100%; }
   .active-filters .fam-button { min-height: 44px; }
@@ -147,7 +148,32 @@ html { touch-action: manipulation; }
 .embed { display: grid; gap: 6px; }
 .embed code { display: block; padding: 6px 8px; border-radius: 8px; background: color-mix(in srgb, var(--ink) 6%, transparent); overflow-x: auto; white-space: pre; font-size: .8rem; }
 .downloads { margin-top: 8px; gap: 10px; }
-.png { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.export-panel { display: grid; gap: 10px; margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--rule); }
+.export-panel h3, .export-status { margin: 0; }
+.export-palette { min-width: 0; border: 0; margin: 0; padding: 0; }
+#shortlist-export-selection { margin: 0; }
+.export-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr)); gap: 10px; }
+.export-fields label { display: grid; gap: 4px; min-width: 0; color: var(--muted); font-size: .85rem; }
+.export-fields .fam-field { width: 100%; min-width: 0; }
+.export-check { display: flex; align-items: center; gap: 8px; min-height: 44px; justify-self: start; }
+.export-check input { width: 20px; height: 20px; margin: 0; }
+.shortlist-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; }
+.shortlist-head h2 { margin: 0; }
+.shortlist-share { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 8px; margin-block: 12px; }
+.shortlist-share label, #shortlist-share-status { grid-column: 1 / -1; }
+#shortlist-share-status { margin: 0; }
+.shortlist-share input { min-width: 0; }
+.shortlist-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding: 0; margin: 0; list-style: none; }
+@media (min-width: 700px) { .shortlist-grid { grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); } }
+.shortlist-card { display: flex; flex-direction: column; align-items: stretch; gap: 6px; min-width: 0; overflow-wrap: anywhere; }
+.shortlist-card p { margin: 0 0 auto; }
+.shortlist-card a { font-size: .82rem; }
+.shortlist-pick { display: grid; gap: 4px; padding: 4px; font: inherit; font-size: .9rem; color: var(--ink); background: var(--surface); border: 2px solid var(--rule); border-radius: 8px; cursor: pointer; }
+.shortlist-pick[aria-pressed="true"], #detail-shortlist[aria-pressed="true"] { border-color: var(--accent); }
+.shortlist-thumb, .swatch[data-value=""] { background: repeating-conic-gradient(#dedede 0 25%, white 0 50%) 0 / 12px 12px; }
+.shortlist-thumb { display: block; aspect-ratio: 1; }
+.shortlist-thumb img { display: block; width: 100%; height: 100%; }
+.shortlist-pick:focus-visible, .shortlist-card .fam-button:focus-visible, .export-panel :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 /* A crest still being redrawn has no construction to play: its card shows it finished, with a note and no player. */
 #detail[data-redrawing] .controls > .fam-actions:not(#part-actions), #detail[data-redrawing] #speed { display: none; }
 

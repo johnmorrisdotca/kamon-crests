@@ -2,9 +2,9 @@
 import { crestConstruction, crestSteps } from "./load.js";
 import { manifest } from "./manifest.js";
 import { edgesOf, pointAt, TAU } from "./path-geometry";
-import { staticSvg, VIEW_BOX } from "./render";
+import { staticSvg, stepsOf, VIEW_BOX } from "./render";
 import type { Shape } from "./render";
-import { escapeText, paint } from "./svg";
+import { escapeText } from "./svg";
 import { VERSION } from "./version";
 
 /**
@@ -18,6 +18,8 @@ import { VERSION } from "./version";
  * ```
  */
 export interface CrestExportOptions {
+  /** A trusted, previously released drawing of the requested crest. Omit to export the current drawing. */
+  drawing?: { revision: number; shapes: readonly Shape[]; description: { en: string; ja: string } };
   /** Ink as a CSS hex or rgb colour. Defaults to black. */
   color?: string;
   /** Paper above transparency, as a CSS hex or rgb colour. Leave out for transparency. */
@@ -67,8 +69,11 @@ export interface CrestExport<Data> {
   data: Data;
 }
 
+const channel = String.raw`(?:\d+(?:\.\d*)?|\.\d+)%?`;
+const rgb = new RegExp(String.raw`^rgba?\(\s*(?:${channel}(?:\s*,\s*${channel}){2,3}|${channel}(?:\s+${channel}){2}(?:\s*/\s*${channel})?)\s*\)$`, "i");
+const hex = /^#(?:[\da-f]{3,4}|[\da-f]{6}|[\da-f]{8})$/i;
 const colour = (value: string): string => {
-  if (typeof value !== "string" || !/^(?:#(?:[\da-f]{3,4}|[\da-f]{6}|[\da-f]{8})|rgba?\([\d.% ,/]+\))$/i.test(value)) {
+  if (typeof value !== "string" || (!hex.test(value) && !rgb.test(value))) {
     throw new TypeError("Export colours must be hex or rgb colours");
   }
 
@@ -145,9 +150,13 @@ const croppedBox = (shapes: readonly Shape[], fill: boolean, padding: number, di
 export async function exportCrestSvg(id: string, options: CrestExportOptions = {}): Promise<CrestExport<string> | null> {
   const record = manifest(id);
   if (record === null) return null;
-  const [construction, description] = await Promise.all([crestSteps(record.id), crestConstruction(record.id)]);
+  const { drawing, part, firstUnit, ring, reversed, discRadius, discColor, fill = true, crop, language, millimeters } = options;
+  const [construction, description] = drawing === undefined
+    ? await Promise.all([crestSteps(record.id), crestConstruction(record.id)])
+    : [{ guides: [], shapes: [...drawing.shapes], steps: firstUnit ? stepsOf([], drawing.shapes) : [] }, drawing.description];
   if (construction === null || description === null) throw new Error("The crest's construction is missing");
-  const { part, firstUnit, ring, reversed, discRadius, discColor, fill = true, crop, language, millimeters } = options;
+  const revision = inRange(drawing?.revision ?? record.revision, 1, record.revision, "revision");
+  if (!Number.isInteger(revision)) throw new RangeError("revision must be an integer");
   const ink = colour(options.color ?? "#000000");
   const paper = options.background === undefined ? undefined : colour(options.background);
   const padding = inRange(options.padding ?? 4, 0, 200, "padding");
@@ -176,13 +185,14 @@ export async function exportCrestSvg(id: string, options: CrestExportOptions = {
   const circle = disc === undefined ? "" : `<circle cx="100" cy="100" r="${disc}" fill="${ink}"/>`;
   const metadata = `<title>${label(record.name)}</title><desc>${label(description)}</desc>`;
   const foreground = reversed ? (disc !== undefined && discColor !== undefined ? colour(discColor) : paper ?? "#ffffff") : ink;
-  const svg = paint(staticSvg({ guides: [], shapes }, { fill }), { color: foreground })
+  const svg = staticSvg({ guides: [], shapes }, { fill })
+    .replaceAll("currentColor", foreground)
     .replace(`viewBox="${VIEW_BOX}"`, `viewBox="${box.join(" ")}"${dimensions}`)
     .replace("<svg ", '<svg role="img" ')
     .replace(">", `>${metadata}${rect}${circle}`);
   const detail = part !== undefined ? `-${part}${firstUnit ? "-unit" : ""}` : ring === false && removable ? "-no-ring" : "";
 
-  return { id: record.id, revision: record.revision, version: VERSION, filename: `${record.id}${detail}-r${record.revision}-v${VERSION}.svg`, data: svg };
+  return { id: record.id, revision, version: VERSION, filename: `${record.id}${detail}-r${revision}-v${VERSION}.svg`, data: svg };
 }
 
 /**

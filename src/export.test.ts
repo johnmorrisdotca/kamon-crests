@@ -21,6 +21,8 @@ describe("crest artwork exports", () => {
     const paths = (svg: string) => tagsOf(svg).filter(({ name }) => name === "path");
     expect(paths(file.data)).toEqual(paths((await crest(file.id))!));
     expect(tagsOf(file.data)[0].attributes).not.toHaveProperty("width");
+    const translucent = (await exportCrestSvg(file.id, { color: "rgb(10 20 30 / 0.5)" }))!;
+    expect(translucent.data).toContain('fill="rgb(10 20 30 / 0.5)"');
   });
 
   it("removes just a separate ring, fits the remaining ink, and extends the paper to the crop edges", async () => {
@@ -50,7 +52,17 @@ describe("crest artwork exports", () => {
     await expect(exportCrestSvg("unknown-crest")).resolves.toBeNull();
     await expect(exportCrestSvg("janome", { part: "unknown-part" })).rejects.toThrow(RangeError);
     await expect(exportCrestSvg("janome", { color: 'red" onclick="bad' })).rejects.toThrow(TypeError);
+    await expect(exportCrestSvg("janome", { color: "rgb(3,,5)" })).rejects.toThrow(TypeError);
     await expect(exportCrestSvg("janome", { padding: -1 })).rejects.toThrow(RangeError);
     await expect(exportCrestPng("janome", 4097)).rejects.toThrow(RangeError);
+  });
+
+  it("tags a supplied drawing and uses its original description and paths", async () => {
+    const shape = { part: "butterfly", kind: "fill", group: 1, d: "M10 10h80v80h-80z" } as const;
+    const file = (await exportCrestSvg("agehacho", { drawing: { revision: 1, shapes: [shape], description: { en: "Earlier drawing.", ja: "以前の図。" } } }))!;
+    expect(file.filename).toBe(`agehacho-r1-v${VERSION}.svg`);
+    expect(file.revision).toBe(1);
+    expect(file.data).toContain("<desc>Earlier drawing. · 以前の図。</desc>");
+    expect(tagsOf(file.data).filter(({ name }) => name === "path").map(({ attributes }) => attributes.d)).toEqual([shape.d]);
   });
 });

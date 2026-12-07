@@ -9,9 +9,10 @@ const tabs = [
   ["book", WORDS.en.pageBook],
   ["complexity", WORDS.en.tab_complexity],
   ["parts", WORDS.en.tab_parts],
+  ["shortlist", WORDS.en.tab_shortlist],
 ];
 
-test("lists six tabs in order, with a shareable address and the selected view on reload", async ({ page }) => {
+test("lists seven tabs in order, with a shareable address and the selected view on reload", async ({ page }) => {
   await page.goto("/?lang=en");
   const items = page.getByTestId("tabs").getByRole("tab");
   await expect(items).toHaveText(tabs.map(([, name]) => name));

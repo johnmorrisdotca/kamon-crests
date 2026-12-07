@@ -223,6 +223,10 @@ Both return the artwork in `data` and a `filename` with the crest ID, drawing re
 
 書き出した図は `data` に入り、`filename` には家紋ID、図の改訂番号、パッケージのバージョンが入ります。SVGはサーバーでも書き出せ、家紋名と作図の説明を日英両方で収録します。SVGの寸法を固定しない場合は `millimeters` を、背景を透明にする場合は `background` を省略します。既定の色で `reversed: true` を指定すると黒地に白になります。`crop: "ink"` は図柄に合わせて正方形に切り抜き、`padding` で作図単位の余白を指定できます。
 
+In the demo, open a crest and select **Add to shortlist**. The **Shortlist** tab compares up to 12 crests and shares the selection and drawing revisions in its URL. If a pinned drawing is unavailable, the card identifies the revision on display. Select a preview to copy its SVG or save it as SVG or PNG, or download every SVG together with a JSON manifest of the names, revisions and sources.
+
+デモで家紋を開き、**比較リストに追加**を選びます。**比較リスト**では家紋を最大12件見比べられ、選んだ家紋と図の改訂番号をURLで共有できます。指定の改訂を表示できない場合は、実際に表示している改訂番号がカードに出ます。図を一つ選んでSVGをコピーしたり、SVGまたはPNGで保存したりできます。すべてのSVGを、家紋名・改訂番号・出典を記したJSONと一緒にまとめて保存することもできます。
+
 ## Examples
 
 ### 1. One crest, one module
@@ -357,6 +361,8 @@ Every export has a summary, its parameters and what it returns, and an example, 
 | `crestSteps(id)` | `/load` | Its construction: guides, shapes, steps. |
 | `crestConstruction(id)` | `/load` | The line of text about how it is set out, `{ en, ja }`; not on the manifest's records. |
 | `animatedCrest(id, options?)` | `/load` | Its animated SVG. |
+| `exportCrestSvg(id, options?)` | `/export` | Bilingual SVG artwork and its filename. / 日英両方の情報を収録したSVGとファイル名。 |
+| `exportCrestPng(id, pixels, options?)` | `/export` | A browser-rendered PNG and its filename. / ブラウザーで書き出すPNGとファイル名。 |
 | `findCrests(query)` | `/search` | Crests by parts, names, houses, users and counts (circles, lines, arcs, steps), sorted by any of them. |
 | `rankCrests(options?, records?)` | `/search` | Crests from the simplest to the most complex: by score (weighted towards arcs and compass widths), or any count. |
 | `topCrests(n?, records?)` | `/search` | The `n` most complex crests. `GRADES` names the five grades of `stats.grade`. |

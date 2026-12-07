@@ -13,6 +13,7 @@ import { latestReleases } from "./latest-data.mjs";
 import { SAMURAI, wantedLink } from "./samurai.mjs";
 import { playerMarkup, speedMarkup } from "./player-markup.mjs";
 import { MENU_SCRIPT, NAV_KEYS, menuHead, siteHeader } from "./site-header.mjs";
+import { shortlistArchive } from "./shortlist-archive.mjs";
 import { FAMILY_SCRIPT, familyFooter, familyHead, familyUnreviewed } from "./family-template.mjs";
 
 const id = "kamon-crests";
@@ -37,6 +38,7 @@ const latestJapanese = Object.fromEntries(await Promise.all([...latestIds].map(a
   const note = construction?.ja.trim().match(/^.+?(?:。|$)/u)?.[0];
   return [id, note];
 })));
+const revisionHistory = JSON.parse(readFileSync("dist/revisions.json", "utf8")).crests;
 
 // A hollyhock-like trefoil of rings in the family's green.
 const ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%232f5d4a'/%3E%3Ccircle cx='50' cy='50' r='34' fill='none' stroke='%23f3efe4' stroke-width='6'/%3E%3Cg fill='%23f3efe4'%3E%3Ccircle cx='50' cy='34' r='9'/%3E%3Ccircle cx='36' cy='58' r='9'/%3E%3Ccircle cx='64' cy='58' r='9'/%3E%3C/g%3E%3C/svg%3E";
@@ -91,10 +93,50 @@ const latestPanel = `<section class="latest" id="latest-panel" role="tabpanel" a
         <div id="latest-releases"></div>
       </section>`;
 
+const exportPanel = (prefix, print = "") => `<section class="export-panel" id="${prefix}export-panel" aria-labelledby="${prefix}export-title">
+      <h3 id="${prefix}export-title" data-say="export_title"></h3>
+      ${prefix === "" ? "" : `<p class="fam-fine" id="shortlist-export-selection"></p><fieldset class="export-palette" id="shortlist-palette" data-say-label="colours"><div id="shortlist-colours"></div></fieldset><label class="export-check"><input type="checkbox" id="shortlist-reverse" /> <span data-say="export_reverse"></span></label>`}
+      <div class="export-fields">
+        <label><span data-say="export_crop"></span><select class="fam-field" id="${prefix}export-crop"><option value="original" data-say="export_original"></option><option value="ink" data-say="export_ink"></option></select></label>
+        <label><span data-say="export_padding"></span><input class="fam-field" id="${prefix}export-padding" type="number" min="0" max="200" step="any" value="4" disabled /></label>
+        <label><span data-say="export_mm"></span><input class="fam-field" id="${prefix}export-mm" type="number" min="0.001" max="10000" step="any" value="${print}" data-say-placeholder="export_scalable" /></label>
+        <label><span data-say="png_size"></span><select class="fam-field" id="${prefix}png-size" data-testid="${prefix}png-size">${[128, 256, 512, 1024, 2048, 4096].map((size) => `<option value="${size}"${size === 512 ? " selected" : ""}>${size} px</option>`).join("")}</select></label>
+      </div>
+      <label class="export-check" hidden><input type="checkbox" id="${prefix}export-ring" checked /> <span data-say="export_ring"></span></label>
+      <div class="fam-actions downloads">
+        <button type="button" class="fam-button" id="${prefix}copy-svg" data-export="copy" data-say="copy_svg"></button>
+        <button type="button" class="fam-button" id="${prefix}download-svg" data-testid="${prefix}download-svg" data-export="svg" data-say="download_svg"></button>
+        <button type="button" class="fam-button" id="${prefix}download-png" data-testid="${prefix}download-png" data-export="png" data-say="download_png"></button>
+        ${prefix === "" ? "" : '<button type="button" class="fam-button" id="shortlist-download-all" data-say="shortlist_download"></button>'}
+      </div>
+      <p class="export-status fam-fine" id="${prefix}export-status" role="status"></p>
+    </section>`;
+
+const shortlistPanel = `<section class="fam-panel shortlist" id="shortlist-panel" role="tabpanel" aria-labelledby="tab-shortlist" hidden>
+      <div class="shortlist-head">
+        <h2 data-say="tab_shortlist"></h2>
+        <a id="shortlist-browse" href="?" data-say="shortlist_browse"></a>
+      </div>
+      <p id="shortlist-empty" data-say="shortlist_empty"></p>
+      <div class="shortlist-share" id="shortlist-share" hidden>
+        <label for="shortlist-url" data-say="shortlist_url"></label>
+        <input id="shortlist-url" class="fam-field" readonly />
+        <button type="button" class="fam-button" id="shortlist-copy" data-say="shortlist_copy"></button>
+        <p class="fam-fine" id="shortlist-share-status" role="status"></p>
+      </div>
+      <ul class="shortlist-grid" id="shortlist-grid"></ul>
+      ${exportPanel("shortlist-")}
+    </section>`;
+
 const dialog = `<dialog id="detail" class="detail" data-testid="detail" aria-labelledby="detail-title">
       <form method="dialog" class="detail-close"><button type="submit" class="fam-button" data-testid="close" data-say="close"></button></form>
       <h2 id="detail-title" data-testid="detail-title"></h2>
       <p class="detail-other" id="detail-other" data-testid="detail-other"></p>
+      <div class="fam-actions">
+        <button type="button" class="fam-button" id="detail-shortlist" aria-pressed="false" data-say="shortlist_add"></button>
+        <button type="button" class="fam-button" id="detail-view-shortlist" data-say="shortlist_view"></button>
+      </div>
+      <p class="fam-fine export-status" id="detail-shortlist-status" role="status"></p>
       <p class="stats" id="stats" data-testid="stats"></p>
       <p class="detail-family" id="detail-family" data-testid="detail-family"></p>
       <p class="detail-origin fam-fine" id="detail-origin" data-testid="detail-origin" hidden></p>
@@ -158,11 +200,10 @@ const dialog = `<dialog id="detail" class="detail" data-testid="detail" aria-lab
       <h3 data-say="use_title"></h3>
       <div class="embed" id="embed" data-testid="embed"></div>
       <div class="fam-actions downloads">
-        <button type="button" class="fam-button" id="embed-copy" data-testid="embed-copy" data-say="copy"></button>
-        <button type="button" class="fam-button" id="download-svg" data-testid="download-svg" data-say="download_svg"></button>
-        <span class="png"><label class="fam-sr" for="png-size" data-say="png_size"></label><select id="png-size" class="fam-field" data-testid="png-size">${[128, 256, 512, 1024].map((size) => `<option value="${size}"${size === 512 ? " selected" : ""}>${size} px</option>`).join("")}</select><button type="button" class="fam-button" id="download-png" data-testid="download-png" data-say="download_png"></button></span>
+        <button type="button" class="fam-button" id="embed-copy" data-testid="embed-copy" data-say="copy_embed"></button>
       </div>
-      <p class="fam-fine" id="copied" data-testid="copied" aria-live="polite"></p>
+      <p class="fam-fine export-status" id="copied" data-testid="copied" role="status"></p>
+      ${exportPanel("", "100")}
     </dialog>`;
 
 const uses = [
@@ -218,7 +259,7 @@ const samuraiData = SAMURAI.map((one) => ({
   ...one, wanted: (one.wanted ?? []).map((want) => ({ ...want, link: wantedLink(want) })),
 }));
 
-const page = `<!doctype html>
+const page = (archived) => `<!doctype html>
 <html lang="en">
   <head>
     ${familyHead({
@@ -245,12 +286,14 @@ const page = `<!doctype html>
         <button type="button" role="tab" id="tab-book" aria-controls="book-panel" data-tab="book" data-say="pageBook"></button>
         <button type="button" role="tab" id="tab-complexity" aria-controls="catalogue-panel" data-tab="complexity" data-say="tab_complexity"></button>
         <button type="button" role="tab" id="tab-parts" aria-controls="parts-panel" data-tab="parts" data-say="tab_parts"></button>
+        <button type="button" role="tab" id="tab-shortlist" aria-controls="shortlist-panel" data-tab="shortlist" data-say="tab_shortlist"></button>
       </div>
       ${catalogue}
       ${samuraiPanel}
       ${latestPanel}
       ${bookPanel}
       ${parts}
+      ${shortlistPanel}
       ${familyUnreviewed({ id })}
       <section class="more" aria-labelledby="more-title">
         <h2 id="more-title" data-say="moreTitle"></h2>
@@ -266,6 +309,7 @@ const page = `<!doctype html>
     <script>${FAMILY_SCRIPT}</script>
     <script>${MENU_SCRIPT}</script>
     <script type="application/json" id="book-links">${inlineJson(book.links)}</script>
+    <script type="application/json" id="archived-revisions">${inlineJson(archived)}</script>
     <script type="application/json" id="book-data">${inlineJson({ cells: book.cells, families: book.families, counts: book.counts })}</script>
     <script type="application/json" id="samurai-data">${inlineJson(samuraiData)}</script>
     <script type="module" src="demo.js"></script>
@@ -435,7 +479,7 @@ mkdirSync("site", { recursive: true });
 cpSync("demo", "site", { recursive: true });
 // The page imports the ESM build and shows the SVG files; the type declarations are left out.
 cpSync("dist", "site/dist", { recursive: true, filter: (source) => !/\.d\.ts$/.test(source) });
-writeFileSync("site/index.html", page);
+writeFileSync("site/index.html", page(shortlistArchive(revisionHistory, "site/archive")));
 writeFileSync("site/latest-data.js", `export const releases = ${JSON.stringify(latest)};\nexport const japanese = ${JSON.stringify(latestJapanese)};\n`);
 // The Coverage page, from docs/coverage/kamon.json and the built package: demo only, nothing of it is in the package.
 mkdirSync("site/coverage", { recursive: true });
