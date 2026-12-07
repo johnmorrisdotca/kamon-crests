@@ -22,8 +22,9 @@ const kikkoHanabishi = (c: Builder, at: Pt, r: [number, number, number, number],
   hanabishiBuild(c, "flower-lozenge", reach, [at[0] - C0[0], C0[1] - at[1]]);
 };
 
-/** The tortoise-shell hexagon alone: the thick band between `r[0]` and `r[1]` and the thin line between `r[2]` and `r[3]`. */
+/** The tortoise-shell hexagon alone, its corners stepped round its outer circle: the thick band between `r[0]` and `r[1]` and the thin line between `r[2]` and `r[3]`. */
 const kikkoShell = (c: Builder, at: Pt, r: [number, number, number, number], part = "frame"): void => {
+  c.stepRound(r[0], at);
   c.fill(part, hexAt(r[0], at).join(hexAt(r[1], at)), "evenodd");
   c.fill(part, hexAt(r[2], at).join(hexAt(r[3], at)), "evenodd");
 };
@@ -49,7 +50,6 @@ export const kikkoNiHanabishi = defineCrest({
   },
   source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, second row, second column counted from the right: 亀甲, a hexagon of one thick and two thin lines round a four-petalled flower (measured, and drawn with compass and ruler)", ja: "右頁、二段目、右から二列目「亀甲」（太い線一本と細い線二本の六角形に、四枚の花びらの花が入った形。寸法を測り、コンパスと定規で描いたもの）" }, read: READ_AT, measured: true },
   build(c) {
-    c.stepRound(92);
     kikkoHanabishi(c, C0, [92, 64, 59, 54], 44);
   },
 });
@@ -116,7 +116,6 @@ export const maruNiKikkoNiHanabishi = defineCrest({
   },
   build(c) {
     const k = (c.ring("ring-medium") - RING_GAP) / 92;
-    c.stepRound(92 * k);
     kikkoHanabishi(c, C0, [92 * k, 64 * k, 59 * k, 54 * k], 44 * k);
   },
 });
@@ -185,7 +184,6 @@ export const kikkoNiMitsuGashiwa = defineCrest({
     ja: "角を上にした亀甲です。太い帯、細い白線、細い線の順に重ね、その内側に三枚の柏の葉を収めます。葉の先は、「亀甲に花菱」の左右の花びらの先と同じところまで届かせます。葉と辺のあいだの白は、いちばん狭いところで約2.8です。葉脈は、このパッケージのいちばん細い線を葉と同じ割合で縮めた太さ（約0.7）で、「丸に三つ柏」より細くなります。",
   },
   build(c) {
-    c.stepRound(92);
     kikkoShell(c, C0, [92, 64, 59, 54]);
     mitsuGashiwaBuild(c, "oak", 44);
   },
@@ -300,6 +298,7 @@ export const bishamonKikko = defineCrest({
   build(c) {
     for (const deg of [0, 120, 240]) {
       const { joint, centres } = trefoil(deg);
+      for (const o of centres) c.stepRound(SIDE, onSheet(o));
       const outline = outlineOf(centres);
       c.fill("tortoise-shell", lineAlong(outline, 0, BAND), "evenodd");
       c.fill("tortoise-shell", lineAlong(outline, REACH, THIN), "evenodd");

@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Fixed
 
+- **Off-centre hexagons are stepped round their own circles (rule 14).** The animations of 三つ盛り亀甲 (`mitsumori-kikko`), 三つ盛り亀甲に花菱 (`mitsumori-kikko-ni-hanabishi`) and its thread- and medium-ringed forms, 毘沙門亀甲 (`bishamon-kikko`) and 三つ寄り亀甲持ち (`mitsuyori-kikko-mochi`) now strike a circle about each hexagon's own centre and step the compass round it from the top to mark its six corners, as the centred hexagons already did. The finished drawings are unchanged.
+
 - **糸輪に重ね釘抜 (`itowa-ni-kasane-kuginuki`) names its cell rightly.** Its source said the first column from the right of row 4 on the left page of frame 26; its cell, 糸にかさね釘抜, is the leftmost of that row.
 
 ## [1.9.0] - 2026-12-07

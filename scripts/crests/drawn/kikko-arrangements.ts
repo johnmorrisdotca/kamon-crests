@@ -24,6 +24,7 @@ export function mitsuyoriKikkoMochiBuild(c: Builder): void {
   for (const angle of [0, 120, 240]) {
     const centre = polar(48, angle);
     const tile = hexagon(46.8, centre);
+    c.stepRound(46.8, centre);
     c.guidePath(tile);
     c.guideCircle(centre, 16);
     c.fill("tortoise-shell", tile.join(circle(centre, 16)), "evenodd");

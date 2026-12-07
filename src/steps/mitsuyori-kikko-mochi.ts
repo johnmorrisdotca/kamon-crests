@@ -5,17 +5,17 @@ import type { Guide, Shape } from "../render";
 import { openGuides } from "../unpack";
 
 // The guides in short form (see openGuides), opened when the module loads; the shapes as they are.
-const guides: Guide[] = openGuides(["tortoise-shell"], [{"type":"circle","d":"M100 4a96 96 0 1 1 0 192 96 96 0 1 1 0-192z","part":"tortoise-shell","unit":0,"marks":[[100,4],[183.14,52],[183.14,148],[100,196],[16.86,148],[16.86,52]],"at":[100,100],"width":2},[100,52,16,1],[141.57,124,16,1],[58.43,124,16,1],["M17.9 50.24v99.52"],["M59.47 12.98v174.04"],["M98.96 4.01v191.98"],["M101.04 4.01v191.98"],["M140.53 12.98v174.04"],["M182.1 50.24v99.52"],["M102.04 4.02l-86.18 49.76"],["M155.1 21.39l-150.73 87.02"],["M182.61 51.1l-166.26 96"],["M183.65 52.9l-166.26 96"],["M195.63 91.59l-150.73 87.02"],["M184.14 146.22l-86.18 49.76"],["M97.96 4.02l86.18 49.76"],["M44.9 21.39l150.73 87.02"],["M17.39 51.1l166.26 96"],["M16.35 52.9l166.26 96"],["M4.37 91.59l150.73 87.02"],["M15.86 146.22l86.18 49.76"]]);
+const guides: Guide[] = openGuides(["tortoise-shell"], [{"type":"circle","d":"M100 4a96 96 0 1 1 0 192 96 96 0 1 1 0-192z","part":"tortoise-shell","unit":0,"marks":[[100,4],[183.14,52],[183.14,148],[100,196],[16.86,148],[16.86,52]],"at":[100,100],"width":3},[100,52,16,1],[141.57,124,16,1],[58.43,124,16,1],{"type":"circle","d":"M100 5.2a46.8 46.8 0 1 1 0 93.6 46.8 46.8 0 1 1 0-93.6z","part":"tortoise-shell","unit":0,"marks":[[100,5.2],[140.53,28.6],[140.53,75.4],[100,98.8],[59.47,75.4],[59.47,28.6]],"at":[100,52],"width":2},{"type":"circle","d":"M141.57 77.2a46.8 46.8 0 1 1 0 93.6 46.8 46.8 0 1 1 0-93.6z","part":"tortoise-shell","unit":0,"marks":[[141.57,77.2],[182.1,100.6],[182.1,147.4],[141.57,170.8],[101.04,147.4],[101.04,100.6]],"at":[141.57,124],"width":2},{"type":"circle","d":"M58.43 77.2a46.8 46.8 0 1 1 0 93.6 46.8 46.8 0 1 1 0-93.6z","part":"tortoise-shell","unit":0,"marks":[[58.43,77.2],[98.96,100.6],[98.96,147.4],[58.43,170.8],[17.9,147.4],[17.9,100.6]],"at":[58.43,124],"width":2},["M17.9 50.24v99.52"],["M59.47 12.98v174.04"],["M98.96 4.01v191.98"],["M101.04 4.01v191.98"],["M140.53 12.98v174.04"],["M182.1 50.24v99.52"],["M102.04 4.02l-86.18 49.76"],["M155.1 21.39l-150.73 87.02"],["M182.61 51.1l-166.26 96"],["M183.65 52.9l-166.26 96"],["M195.63 91.59l-150.73 87.02"],["M184.14 146.22l-86.18 49.76"],["M97.96 4.02l86.18 49.76"],["M44.9 21.39l150.73 87.02"],["M17.39 51.1l166.26 96"],["M16.35 52.9l166.26 96"],["M4.37 91.59l150.73 87.02"],["M15.86 146.22l86.18 49.76"]]);
 const shapes: Shape[] = [{"part":"tortoise-shell","kind":"fill","d":"M100 5.2l40.53 23.4v46.8l-40.53 23.4-40.53-23.4v-46.8zm16 46.8a16 16 0 1 1-32 0 16 16 0 1 1 32 0z","rule":"evenodd","group":1,"unit":0},{"part":"tortoise-shell","kind":"fill","d":"M141.57 77.2l40.53 23.4v46.8l-40.53 23.4-40.53-23.4v-46.8zm16 46.8a16 16 0 1 1-32 0 16 16 0 1 1 32 0z","rule":"evenodd","group":2,"unit":0},{"part":"tortoise-shell","kind":"fill","d":"M58.43 77.2l40.53 23.4v46.8l-40.53 23.4-40.53-23.4v-46.8zm16 46.8a16 16 0 1 1-32 0 16 16 0 1 1 32 0z","rule":"evenodd","group":3,"unit":0}];
 
 /**
- * How Three gathered tortoise shells with round openings (`mitsuyori-kikko-mochi`) is constructed: its 22 layout guides, its 3 shapes and the 33 steps that draw them in order.
+ * How Three gathered tortoise shells with round openings (`mitsuyori-kikko-mochi`) is constructed: its 25 layout guides, its 3 shapes and the 40 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/mitsuyori-kikko-mochi";
  *
- * console.log(construction.steps.length); // 33
+ * console.log(construction.steps.length); // 40
  * ```
  */
 const construction: Construction = { guides, shapes, steps: stepsOf(guides, shapes) };

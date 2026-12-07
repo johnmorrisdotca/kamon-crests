@@ -208,13 +208,15 @@ export class Builder {
   }
 
   /**
-   * A circle about the centre, and the compass stepped round it at the same width from the top, clockwise: the six points it marks
-   * are the corners of a hexagon, and of the two triangles in it. The lines through them are ruled after, full length.
+   * A circle about `at` (the crest's centre unless given), and the compass stepped round it at the same width from the top,
+   * clockwise: the six points it marks are the corners of a hexagon, and of the two triangles in it. The lines through them are
+   * ruled after, full length.
    */
-  stepRound(r: number): void {
-    this.guideCircle(C0, r);
-    const on = this.struck.find((g) => Math.abs(g.r - r * this.k) < ON && dist(g.c, C0) < ON)!;
-    this.guides[on.guide].marks = Array.from({ length: 6 }, (_, i) => polar(r * this.k, 60 * i).map((n) => Math.round(n * 100) / 100) as [number, number]);
+  stepRound(r: number, at: Pt = C0): void {
+    this.guideCircle(at, r);
+    const c: Pt = [C0[0] + (at[0] - C0[0]) * this.k, C0[1] + (at[1] - C0[1]) * this.k];
+    const on = this.struck.find((g) => Math.abs(g.r - r * this.k) < ON && dist(g.c, c) < ON)!;
+    this.guides[on.guide].marks = Array.from({ length: 6 }, (_, i) => polar(r * this.k, 60 * i, c).map((n) => Math.round(n * 100) / 100) as [number, number]);
   }
 
   /** A gap circle: where one piece passes over another, a circle about the centre of the piece on top, the gap outside its outer edge or inside its inner one. */
