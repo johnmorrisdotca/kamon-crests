@@ -11,9 +11,16 @@ export const hanabishiKuzushi = defineCrest({
   motifs: [{ motif: "flower-lozenge", count: 1, arrangement: "single" }],
   families: [],
   aliases: ["花びし崩", "花びしくづし"],
-  construction: { en: "Four rounded points enclose small lens-shaped cuts on the diagonals.", ja: "丸みのある四つの突起の内側に、斜めを向く小さな木の葉形の抜きを入れます。" },
-  source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "left page, second row, second column from the right: 花びし崩 (gloss くづし)", ja: "左頁、二段目、右から二列目「花びし崩」（振り仮名「くづし」）" }, read: "2026-11-27", measured: true },
-  measured: "The narrow eyes sit along the four diagonal shoulders of the printed contour.",
+  construction: {
+    en: "Two arcs meet at each shoulder. Follow these same circles inward for the two sides of the little pointed eye. Reflect the curved points and shoulders about the upright and level axes.",
+    ja: "肩の境で二つの弧を交わらせます。同じ二つの円を内側へたどると、先のとがった小さな目になります。上下と左右の軸で形を写し、ふくらみと肩をそろえます。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "left page, second row, second column from the right: 花びし崩 (gloss くづし)", ja: "左頁、二段目、右から二列目「花びし崩」（振り仮名「くづし」）" }, read: "2026-12-08", measured: true },
+  measured: "The print spans about 288 by 243 pixels. With the width set to 192, the shoulder crossings lie about 47–51 out and 41–46 above or below the middle. The inner tips lie about 22–29 out and 20–24 above or below.",
+  note: {
+    en: "The book's four shoulders vary slightly. We keep its 192-by-162 proportions and reflect one shoulder about both axes, with the crossing at 50 across and 43 up and the inward tip at 28 across and 21 up. The two shoulder arcs have radii 20 and 21, rounded from the print. The top point joins the shoulder at 57 above the centre and the side point joins it at 68 across, as measured. The tip arcs use radii 25 above and 27 at the side, the latter tightened from about 35 so the whole guide circle fits the page.",
+    ja: "紋帳の図は約288×243画素です。横を192にそろえて測ると、肩の交点は中心から横へ約47〜51、縦へ約41〜46、目の内側の先は横へ約22〜29、縦へ約20〜24です。横192、縦162の比率を保ち、一つの肩を上下左右に写しました。交点は横50、縦43、目の内側の先は横28、縦21です。肩は測った値を丸め、半径20と21の円で描きます。上の先は中心から上へ57、横の先は中心から横へ68のところで肩につなぎます。先の弧の半径は上が25、横が27です。横は測った値がおよそ35でしたが、補助円が用紙に収まるように小さくしました。",
+  },
   build: hanabishiKuzushiBuild,
 });
 

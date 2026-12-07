@@ -5,17 +5,17 @@ import type { Guide, Shape } from "../render";
 import { openGuides } from "../unpack";
 
 // The guides in short form (see openGuides), opened when the module loads; the shapes as they are.
-const guides: Guide[] = openGuides(["flower-lozenge"], [[100,100,96,6],[128.52,54.27,18.17,1,0,0,36.35],[145.73,71.48,18.17,1],[145.73,128.52,18.17,1],[128.52,145.73,18.17,1,0,0,36.35,127.55],[71.48,145.73,18.17,1,0,0,36.35,127.55],[54.27,128.52,18.17,1],[54.27,71.48,18.17,1],[71.48,54.27,18.17,1,0,0,36.35],[111.94,36.98,31.34,2],[163.02,111.94,31.34,2],[88.06,163.02,31.34,2],[36.98,88.06,31.34,2],[160.81,86.36,34.04,3,0,0,68.09,52.31],[113.64,160.81,34.04,3],[39.19,113.64,34.04,3,0,0,68.09],[86.36,39.19,34.04,3],[129.14,72,39.89,4],[128,129.14,39.89,4,0,0,79.77,89.26],[70.86,128,39.89,4],[72,70.86,39.89,4,0,0,79.77],[128.59,75.87,42.74,5],[124.13,128.59,42.74,5,0,0,85.47,85.86],[71.41,124.13,42.74,5],[75.87,71.41,42.74,5,0,0,85.47],["M100 4v192"],["M167.88 32.12l-135.76 135.76"],["M4 100h192"],["M32.12 32.12l135.76 135.76"]]);
-const shapes: Shape[] = [{"part":"flower-lozenge","kind":"fill","d":"M100 8a34.043 34.043 0 0 1 20 26 42.739 42.739 0 0 1 41 14 39.886 39.886 0 0 1 7 33 31.34 31.34 0 0 1 24 19 34.043 34.043 0 0 1-26 20 42.739 42.739 0 0 1-14 41 39.886 39.886 0 0 1-33 7 31.34 31.34 0 0 1-19 24 34.043 34.043 0 0 1-20-26 42.739 42.739 0 0 1-41-14 39.886 39.886 0 0 1-7-33 31.34 31.34 0 0 1-24-19 34.043 34.043 0 0 1 26-20 42.739 42.739 0 0 1 14-41 39.886 39.886 0 0 1 33-7 31.34 31.34 0 0 1 19-24zm-27.577 64.423a18.174 18.174 0 0 0-19.092-19.092 18.174 18.174 0 0 0 19.092 19.092zm0 55.154a18.174 18.174 0 0 0-19.092 19.092 18.174 18.174 0 0 0 19.092-19.092zm55.154 0a18.174 18.174 0 0 0 19.092 19.092 18.174 18.174 0 0 0-19.092-19.092zm0-55.154a18.174 18.174 0 0 0 19.092-19.092 18.174 18.174 0 0 0-19.092 19.092z","rule":"evenodd","group":1,"unit":0}];
+const guides: Guide[] = openGuides(["flower-lozenge"], [[100,100,96,5],[130.11,59.11,20,1],[130.11,140.89,20,1],[69.89,140.89,20,1],[69.89,59.11,20,1],[148.97,77.97,21,2],[148.97,122.03,21,2],[51.03,122.03,21,2],[51.03,77.97,21,2],[106.74,43.07,25,3],[106.74,156.93,25,3],[93.26,156.93,25,3],[93.26,43.07,25,3],[172.6,86.53,27,4],[172.6,113.47,27,4],[27.4,113.47,27,4],[27.4,86.53,27,4],["M100 4v192"],["M4 100h192"]]);
+const shapes: Shape[] = [{"part":"flower-lozenge","kind":"fill","d":"M100 19a25 25 0 0 1 18.262 24 20 20 0 0 1 31.738 14 21 21 0 0 1 18 29.866 27 27 0 0 1 28 13.134 27 27 0 0 1-28 13.134 21 21 0 0 1-18 29.866 20 20 0 0 1-31.738 14 25 25 0 0 1-18.262 24 25 25 0 0 1-18.262-24 20 20 0 0 1-31.738-14 21 21 0 0 1-18-29.866 27 27 0 0 1-28-13.134 27 27 0 0 1 28-13.134 21 21 0 0 1 18-29.866 20 20 0 0 1 31.738-14 25 25 0 0 1 18.262-24zm50 38a20 20 0 0 1-22 22 21 21 0 0 1 22-22zm-100 0a21 21 0 0 1 22 22 20 20 0 0 1-22-22zm0 86a20 20 0 0 1 22-22 21 21 0 0 1-22 22zm100 0a21 21 0 0 1-22-22 20 20 0 0 1 22 22z","rule":"evenodd","group":1,"unit":0}];
 
 /**
- * How Freely drawn flower lozenge (`hanabishi-kuzushi`) is constructed: its 29 layout guides, its 1 shapes and the 39 steps that draw them in order.
+ * How Freely drawn flower lozenge (`hanabishi-kuzushi`) is constructed: its 19 layout guides, its 1 shapes and the 28 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/hanabishi-kuzushi";
  *
- * console.log(construction.steps.length); // 39
+ * console.log(construction.steps.length); // 28
  * ```
  */
 const construction: Construction = { guides, shapes, steps: stepsOf(guides, shapes) };
@@ -31,7 +31,7 @@ const construction: Construction = { guides, shapes, steps: stepsOf(guides, shap
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Four rounded points enclose small lens-shaped cuts on the diagonals.","ja":"丸みのある四つの突起の内側に、斜めを向く小さな木の葉形の抜きを入れます。"};
+const description: { en: string; ja: string } = {"en":"Two arcs meet at each shoulder. Follow these same circles inward for the two sides of the little pointed eye. Reflect the curved points and shoulders about the upright and level axes.","ja":"肩の境で二つの弧を交わらせます。同じ二つの円を内側へたどると、先のとがった小さな目になります。上下と左右の軸で形を写し、ふくらみと肩をそろえます。"};
 
 export default construction;
 export { construction, description };

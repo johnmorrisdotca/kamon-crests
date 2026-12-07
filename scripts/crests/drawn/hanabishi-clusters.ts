@@ -1,29 +1,45 @@
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, carveWhere, disc, inside, mirrored, reversedRun, rotated, seg, toPath, vdist } from "../../construct/compass.ts";
-import type { Region } from "../../construct/compass.ts";
+import { DEG, carveWhere, circleThrough, disc, inside, lineCircle, mirrored, nearest, reversedRun, rotated, seg, shortArc, toPath, vdist } from "../../construct/compass.ts";
+import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { outline } from "./eiraku.ts";
 import { HANABISHI_SIDE } from "./hanabishi.ts";
 
 const part = "flower-lozenge";
-const quarters = [0, 90, 180, 270];
 const atTurn = (loop: Region, turn: number): Region => loop.map((piece) => rotated(piece, turn * DEG));
 const symmetric = (half: Region): Region => [...half, ...reversedRun(half.map(mirrored))];
 
 export const hanabishiKuzushiBuild = (c: Builder): void => {
+  const tip: V = [0, 81];
+  const side: V = [R, 0];
+  const nearTip: V = [18, 57];
+  const nearSide: V = [68, 13];
+  const shoulder: V = [50, 43];
+  const inner: V = [28, 21];
+  const upper = circleThrough(shoulder, inner, 20, [30, 41]);
+  const lateral = circleThrough(shoulder, inner, 21, [49, 22]);
+  const neck = nearest(lineCircle(nearTip, [0, nearTip[1]], upper.c, upper.r), nearTip);
+  const flank = nearest(lineCircle(nearSide, [nearSide[0], 0], lateral.c, lateral.r), nearSide);
+  const tipCircle = circleThrough(tip, neck, 25, [-7, 57]);
+  const sideCircle = circleThrough(flank, side, 27, [73, -13]);
+  const quarter = [
+    shortArc(tipCircle, tip, neck),
+    shortArc(upper, neck, shoulder),
+    shortArc(lateral, shoulder, flank),
+    shortArc(sideCircle, flank, side),
+  ];
+
+  const first = [...quarter, ...reversedRun(quarter.map((piece) => rotated(mirrored(piece), Math.PI)))];
+  const perimeter = [...first, ...first.map((piece) => rotated(piece, Math.PI))];
+  // The same two circles turn into the eye at the point where the shoulders meet.
+  const eye = [shortArc(upper, shoulder, inner), shortArc(lateral, inner, shoulder)];
+  const eyes = [eye, reversedRun(eye.map(mirrored))];
+  const openings = [...eyes, ...eyes.map((loop) => loop.map((piece) => rotated(piece, Math.PI)))];
   c.precision(3);
   c.guideCircle(C0, R);
-  c.guideSpokes(8);
-  const quarter = outline([
-    "0,92 20,66 13,82",
-    "20,66 61,52 44,64",
-    "61,52 68,19 68,37",
-    "68,19 92,0 82,13",
-  ]);
-  const perimeter = quarters.flatMap((turn) => atTurn(quarter, -turn));
-  const eye = symmetric(outline(["0,39 0,66 6,52"]));
-  const eyes = quarters.map((turn) => atTurn(eye, turn + 45));
-  c.fill(part, toPath([perimeter, ...eyes], { k: 1 }), "evenodd");
+  c.guideLine([100, 4], [100, 196]);
+  c.guideLine([4, 100], [196, 100]);
+  c.fill(part, toPath([perimeter, ...openings], { k: 1 }), "evenodd");
 };
 
 const outerTie = symmetric(outline([

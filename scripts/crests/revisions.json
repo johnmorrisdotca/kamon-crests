@@ -148,7 +148,7 @@
   "hana-yamagata": [{"revision":1,"version":"0.30.0","hash":"611d78fe7218be22"}],
   "hanabishi": [{"revision":1,"version":"0.19.0","hash":"5358d9298405b692"}],
   "hanabishi-fusen-ryo": [{"revision":1,"version":"0.32.0","hash":"edec8b182fe1b914"}],
-  "hanabishi-kuzushi": [{"revision":1,"version":"0.32.0","hash":"a2613113739c2269"}],
+  "hanabishi-kuzushi": [{"revision":1,"version":"0.32.0","hash":"a2613113739c2269"},{"revision":2,"version":"next","hash":"ea546164f7ad6bcb"}],
   "hanabishi-zuru": [{"revision":1,"version":"0.36.0","hash":"e22fee8824c938cc"}],
   "hanadaki-myoga": [{"revision":1,"version":"0.30.0","hash":"617986c0f76b43a8"}],
   "hanagasa-yonezawa": [{"revision":1,"version":"0.35.0","hash":"eb10cd6f7005978f"}],

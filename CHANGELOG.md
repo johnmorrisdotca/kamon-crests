@@ -12,6 +12,8 @@ All notable changes to this project are written here. The format follows
 
 - **角桛 (`kaku-kase`) is redrawn from frame 16** of the 1892 crest book, with a clearly outlined diamond in front of the central cross and four equal T-shaped ends.
 
+- **花菱崩し (`hanabishi-kuzushi`) is redrawn from frame 8** of the 1892 crest book. Its four pointed eyes now meet the outer curves at the shoulder crossings.
+
 ## [1.16.0] - 2026-12-08
 
 ### Added
