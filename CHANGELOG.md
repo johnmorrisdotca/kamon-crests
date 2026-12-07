@@ -12,6 +12,8 @@ All notable changes to this project are written here. The format follows
 
 - **梨の花 (`nashi-no-hana`), the pear blossom,** drawn from its own cell in frame 24 of the 1892 crest book (right page, fourth row, first column from the right, 梨の花): six petals of three round lobes each, parted by deep inlets with round ends.
 
+## [1.17.0] - 2026-12-08
+
 ### Changed
 
 - **三階菱 (`sangai-bishi`) is redrawn from the book's three-storey lozenges.** The book has no cell for it alone; it is now one of the three of 三ッもり三がいひし (frame 43, left page, fourth row, first column from the right), each number the mean of the three. The lowest storey is only a little wider than the middle one, as the book draws it, and each lozenge's corners are struck with circles on its own level line and the upright line. Before, its storeys were measured from present-day pictures. It stays a variant.
@@ -1865,7 +1867,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.16.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.17.0...HEAD
+[1.17.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.16.0...v1.17.0
 [1.16.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.15.0...v1.16.0
 [1.15.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.14.0...v1.15.0
 [1.14.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.13.0...v1.14.0
