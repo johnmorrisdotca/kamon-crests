@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **並太輪 (`namibutowa`), standard thick ring, a variant.** The ring alone at the package's thick-ring weight, a quarter of the radius, the ring that frames the motif of the 太輪に… crests. The 1892 crest book's own 太輪 is broader, 0.22 of the diameter, and is drawn at that width as 太輪 (`futowa`).
+
 - **太輪 (`futowa`), thick ring.** The ring alone, a broad band between the layout circle and a circle 0.552 of it, measured from its own cell in frame 15 of the 1892 crest book (太輪, right page, fourth row, fourth column from the right).
 
 ## [1.9.0] - 2026-12-07

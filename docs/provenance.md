@@ -11595,6 +11595,18 @@ Variant: No cell of its own in the 1892 crest book: its rings alone are a thin r
 
 2 guides, 1 shapes, 8 steps.
 
+## Standard thick ring · 並太輪 (`namibutowa`)
+
+Two circles about the centre, the outer the layout circle and the inner struck 24 inside it, a quarter of the radius, an eighth of the diameter.
+
+同じ中心に円を二つ描きます。外側は割付の円、内側はそこから24内側の円で、幅は半径の4分の1、直径の8分の1です。
+
+Measured: The package's thick ring, 24 of the 96 of the layout circle's radius (a quarter of the radius, an eighth of the diameter), the weight with which the 太輪に… crests frame their motifs (rule 6). It is the package's own ring weight, not a book measurement: the book's 太輪に… cells draw their framing band thinner (太ワニ一ッこま, frame 33, left page, first row, third column from the right), and no cell draws a ring alone at 24. The book's own 太輪 cell is broader, 43 of the 96 (0.22 of the diameter), and the package draws it at that weight as 太輪 futowa.
+
+Variant: No cell of its own in the 1892 crest book: its rings alone are a thin ring and a thick one (細輪 and 太輪, frame 15, right page, second and fourth rows, fourth column from the right), and the book's 太輪 is broader than this crest's ring, 0.22 of the diameter (drawn in this package as 太輪 futowa). It is a plain geometric construction, the package's thick ring that crests such as 太輪に一つ駒 futowa-ni-hitotsu-koma and 太輪に提灯 futowa-ni-chochin frame their motifs with (rule 6). (1892年の紋帳に、この紋そのものの図はありません。紋帳の輪だけの図は細輪と太輪で（15コマ、右頁、二段目と四段目、右から四列目）、その太輪はこの紋より幅が広い図です（このパッケージの「太輪」）。同じ中心の円二つで作る簡単な作図で、「太輪に一つ駒」「太輪に提灯」などの紋が使う、このパッケージの太い輪です（ルール6）。)
+
+2 guides, 1 shapes, 8 steps.
+
 ## Thick ring · 太輪 (`futowa`)
 
 Two circles about the centre, the outer the layout circle and the inner struck 43 inside it, a little more than half the outer's radius: a broad band, as the book's cell draws it. This is the ring as a crest by itself; a thick ring that frames a motif keeps the package's lighter weight.
