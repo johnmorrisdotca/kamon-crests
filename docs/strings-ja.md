@@ -3844,6 +3844,13 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `search_group_frames` | 枠と配置 | Frames and arrangements |
 | demo `search_group_book` | 紋帳の頁と図柄 | Book pages and cells |
 | demo `search_group_docs` | 資料とガイド | Docs and guides |
+| demo `search_group_crests` | 家紋 | Crests |
+| demo `search_group_all` | すべて | All |
+| demo `search_groups` | 結果の種類 | Result groups |
+| demo `search_found` | {g}つのグループで{n}件見つかりました | {n} results in {g} groups |
+| demo `search_show_all` | {n}件すべてを見る | Show all {n} |
+| demo `search_intro` | 家紋の名前、読み、図柄の説明、部品、一族や人物、紋帳の頁などを入力してください。結果は種類ごとに分けて表示します。 | Type a crest's name, its reading, a description, a part, a clan or person, or a book page. The results are sorted into groups. |
+| demo `search_try` | 例： | Try: |
 | demo `search_none` | 該当する項目はありません。 | No results found. |
 | demo `search_error` | 検索結果を読み込めませんでした。もう一度お試しください。 | Search could not load. Try again. |
 | demo `search_hint` | 名前や図柄で検索（例：丸に三つ葉葵） | Name or description, e.g. three hollyhock leaves in a ring |

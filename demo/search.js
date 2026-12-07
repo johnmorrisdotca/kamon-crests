@@ -1,19 +1,42 @@
+// The Search page: one box, and what it finds across the catalogue, the parts, the Samurai, the 1892 book and the guides, in groups.
+// "All" shows each group's best few, with its count and a way to see the rest; a group's own button shows every one of its results.
+// Everything runs in the browser, on a search typed or chosen; nothing is fetched on a timer.
+import "./dist/element-define.js";
 import { searchKamon } from "./dist/search.js";
 import { WORDS } from "./words.js";
 
-const input = document.getElementById("group-search");
-const status = document.getElementById("search-status");
-const results = document.getElementById("search-results");
-const headings = {
-  crests: "tab_catalogue", motifs: "search_group_motifs", parts: "tab_parts", samurai: "search_group_samurai",
+const $ = (id) => document.getElementById(id);
+const make = (tag, props, ...children) => {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+};
+
+const KINDS = ["crests", "motifs", "parts", "samurai", "frames", "book", "variants", "docs"];
+const HEADINGS = {
+  crests: "search_group_crests", motifs: "search_group_motifs", parts: "tab_parts", samurai: "search_group_samurai",
   frames: "search_group_frames", book: "search_group_book", variants: "origin_variant", docs: "search_group_docs",
 };
+const PICTURES = new Set(["crests", "variants"]);
+const PREVIEW = { pictures: 6, rows: 5 };
+const EVERY = 100000;
+const EXAMPLES = ["葵", "kiri", "three hollyhock leaves in a ring", "Tokugawa", "丸に", "butterfly"];
 const docs = "https://github.com/johnmorrisdotca/kamon-crests/blob/main/docs/";
-const query = (new URLSearchParams(location.search).get("q") ?? "").trim().slice(0, 80);
-input.value = query;
-let groups = [];
-let message = "";
+
+const input = $("group-search");
+const asked = new URLSearchParams(location.search);
+const state = {
+  query: (asked.get("q") ?? "").trim().slice(0, 80),
+  group: KINDS.includes(asked.get("group")) ? asked.get("group") : "all",
+  groups: [],
+  message: "",
+};
+input.value = state.query;
 const language = familyLanguage({ id: "kamon-crests", words: WORDS, onChange: () => render() });
+const say = (key, n) => {
+  const text = WORDS[language.lang][key] ?? WORDS.en[key] ?? "";
+  return n === undefined ? text : text.replace("{n}", n.toLocaleString(language.lang));
+};
 
 function destination(target) {
   const address = new URL("./", location.href);
@@ -56,38 +79,144 @@ function destination(target) {
   return address.href;
 }
 
-function render() {
+// The name in the page's language, and the other language's beside it when it says something more.
+const names = ({ name, id }) => {
   const lang = language.lang;
-  document.getElementById("search-lang").value = lang;
-  const say = (key) => WORDS[lang][key];
-  status.textContent = say(message) ?? "";
-  status.hidden = message === "";
-  results.replaceChildren(...groups.map(({ kind, count, items }) => {
-    const section = document.createElement("section");
-    section.dataset.group = kind;
-    const heading = document.createElement("h3");
-    heading.textContent = `${say(headings[kind])} (${count.toLocaleString(lang)})`;
-    const list = document.createElement("ul");
-    for (const { id, name, target } of items) {
-      const item = document.createElement("li");
-      const link = document.createElement("a");
-      link.href = destination(target);
-      link.textContent = name[lang] ?? name.ja ?? name.en ?? id;
-      link.lang = name[lang] !== null ? lang : name.ja !== null ? "ja" : "en";
-      item.append(link);
-      list.append(item);
+  const other = lang === "ja" ? "en" : "ja";
+  const first = name[lang] ?? name[other] ?? id;
+  const firstLang = name[lang] !== null ? lang : name[other] !== null ? other : "en";
+  const second = name[lang] !== null && name[other] !== null && name[other] !== first ? name[other] : null;
+  return { first, firstLang, second, other };
+};
+const crestOf = ({ target }) => target.kind === "crest" ? target.crestId : target.kind === "book-cell" ? target.crestId : null;
+
+const tile = (item) => {
+  const { first, firstLang } = names(item);
+  const picture = document.createElement("kamon-crest");
+  picture.setAttribute("crest", crestOf(item));
+  picture.setAttribute("size", "56");
+  return make("li", {}, make("a", { className: "search-tile", href: destination(item.target) }, picture, make("span", { className: "name", textContent: first, lang: firstLang })));
+};
+const row = (item) => {
+  const { first, firstLang, second, other } = names(item);
+  const link = make("a", { className: "search-row", href: destination(item.target) }, make("span", { className: "name", textContent: first, lang: firstLang }));
+  if (second !== null) link.append(make("span", { className: "also", textContent: second, lang: other }));
+  return make("li", {}, link);
+};
+const items = (kind, list) => {
+  const pictures = PICTURES.has(kind) && list.every((item) => crestOf(item) !== null);
+  return make("ul", { className: pictures ? "search-tiles" : "search-rows", role: "list" }, ...list.map(pictures ? tile : row));
+};
+const heading = (kind, count, level) => make(level, { className: "search-heading" },
+  make("span", { textContent: say(HEADINGS[kind]) }), " ", make("span", { className: "n", textContent: count.toLocaleString(language.lang) }));
+
+const choose = (group, focus) => {
+  state.group = group;
+  remember();
+  render();
+  if (focus) $("search-results").focus({ preventScroll: true });
+  $("search-results").scrollIntoView({ block: "nearest" });
+};
+
+const groupButton = (group, label, count) => {
+  const node = make("button", { type: "button" }, make("span", { textContent: label }));
+  if (count !== undefined) node.append(make("span", { className: "n", textContent: count.toLocaleString(language.lang) }));
+  node.dataset.group = group;
+  node.setAttribute("aria-pressed", String(state.group === group));
+  node.addEventListener("click", () => choose(group, false));
+  return node;
+};
+
+function render() {
+  $("search-lang").value = language.lang;
+  const { groups, message } = state;
+  const shown = state.group === "all" ? null : groups.find(({ kind }) => kind === state.group) ?? null;
+  if (state.group !== "all" && shown === null && groups.length > 0) state.group = "all";
+  const total = groups.reduce((sum, { count }) => sum + count, 0);
+  const status = $("search-status");
+  status.textContent = message !== "" ? say(message) : groups.length > 0 ? say("search_found", total).replace("{g}", groups.length.toLocaleString(language.lang)) : "";
+  status.hidden = status.textContent === "";
+  $("search-try").hidden = state.query !== "";
+  const bar = $("search-groups");
+  bar.hidden = groups.length === 0;
+  bar.replaceChildren(groupButton("all", say("search_group_all")), ...groups.map(({ kind, count }) => groupButton(kind, say(HEADINGS[kind]), count)));
+  const results = $("search-results");
+  results.className = shown === null ? "search-overview" : "search-full";
+  if (shown !== null) {
+    results.replaceChildren(make("section", { className: "search-group" }, heading(shown.kind, shown.count, "h3"), items(shown.kind, shown.items)));
+    results.firstElementChild.dataset.group = shown.kind;
+    return;
+  }
+  results.replaceChildren(...groups.map(({ kind, count, items: found }) => {
+    const preview = found.slice(0, PICTURES.has(kind) ? PREVIEW.pictures : PREVIEW.rows);
+    const card = make("section", { className: "search-group" }, heading(kind, count, "h3"), items(kind, preview));
+    card.dataset.group = kind;
+    if (count > preview.length) {
+      const more = make("button", { type: "button", className: "fam-button search-more", textContent: say("search_show_all", count) });
+      more.addEventListener("click", () => choose(kind, true));
+      card.append(more);
     }
-    section.append(heading, list);
-    return section;
+    return card;
   }));
 }
 
-if (query !== "") {
-  try {
-    groups = await searchKamon(query);
-    if (groups.length === 0) message = "search_none";
-  } catch {
-    message = "search_error";
-  }
+function remember() {
+  const address = new URL(location.href);
+  const params = address.searchParams;
+  if (state.query === "") params.delete("q");
+  else params.set("q", state.query);
+  if (state.group === "all") params.delete("group");
+  else params.set("group", state.group);
+  params.set("lang", language.lang);
+  history.replaceState(null, "", address);
 }
+
+let request = 0;
+async function run() {
+  const mine = ++request;
+  const query = state.query;
+  let groups = [];
+  let message = "";
+  if (query !== "") {
+    try {
+      groups = await searchKamon(query, EVERY);
+      if (groups.length === 0) message = "search_none";
+    } catch {
+      message = "search_error";
+    }
+  }
+  if (mine !== request) return;
+  state.groups = groups;
+  state.message = message;
+  render();
+}
+
+let typing = null;
+const ask = (text, now) => {
+  const query = text.trim().slice(0, 80);
+  if (query === state.query && !now) return;
+  state.query = query;
+  state.group = "all";
+  remember();
+  clearTimeout(typing);
+  if (now) void run();
+  else typing = setTimeout(run, 200);
+};
+input.addEventListener("input", () => ask(input.value, false));
+$("search-form").addEventListener("submit", (event) => {
+  event.preventDefault();
+  ask(input.value, true);
+});
+$("search-examples").append(...EXAMPLES.map((example) => {
+  const link = make("a", { href: `?q=${encodeURIComponent(example)}`, textContent: example });
+  link.addEventListener("click", (event) => {
+    event.preventDefault();
+    input.value = example;
+    ask(example, true);
+  });
+  return make("li", {}, link);
+}));
+
 render();
+if (state.query === "") input.focus();
+else await run();

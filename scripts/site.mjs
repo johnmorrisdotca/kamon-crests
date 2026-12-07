@@ -447,21 +447,25 @@ const searchPage = `<!doctype html>
     ${familyHead({ id, title: `Kamon Crests 家紋 · ${WORDS.en.search} / ${WORDS.ja.search}`, description: WORDS.en.search_hint })}
     <link rel="icon" href="${ICON}" />
     <link rel="stylesheet" href="family.css" />
+    <link rel="stylesheet" href="search.css" />
     ${menuHead("")}
   </head>
   <body>
     <main>
       ${siteHeader({ id, page: "search", base: "" })}
-      <section class="fam-panel" aria-labelledby="search-title">
-        <h2 id="search-title" data-say="search_all"></h2>
-        <form action="search.html" role="search">
+      <section class="fam-panel search-page" aria-labelledby="search-title">
+        <h2 id="search-title" data-say="search"></h2>
+        <p class="search-intro" data-say="search_intro"></p>
+        <form class="search-form" id="search-form" action="search.html" role="search">
           <label class="fam-sr" for="group-search" data-say="search"></label>
-          <input id="group-search" name="q" class="fam-field" type="search" maxlength="80" autocomplete="off" data-say-placeholder="search_hint" />
+          <input id="group-search" name="q" class="fam-field" data-testid="group-search" type="search" maxlength="80" spellcheck="false" autocomplete="off" autocapitalize="off" data-say-placeholder="search_hint" />
           <input id="search-lang" type="hidden" name="lang" />
           <button type="submit" class="fam-button" data-say="search"></button>
         </form>
-        <p id="search-status" role="status" hidden></p>
-        <div id="search-results"></div>
+        <div class="search-try" id="search-try"><span data-say="search_try"></span><ul id="search-examples" role="list"></ul></div>
+        <p class="search-status" id="search-status" data-testid="search-status" role="status" hidden></p>
+        <div class="search-groups" id="search-groups" data-testid="search-groups" role="group" data-say-label="search_groups" hidden></div>
+        <div id="search-results" data-testid="search-results" tabindex="-1"></div>
       </section>
       ${familyUnreviewed({ id })}
       ${familyFooter({ id })}
