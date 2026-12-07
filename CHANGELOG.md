@@ -6,6 +6,12 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **丸に抱き鷹の羽 (`maru-ni-daki-takanoha`), a variant.** 抱き鷹の羽 (frame 21, だき鷹) in the package's medium ring, its feathers at the ring's white. The 1892 crest book rings its hawk feathers crossed and as one, two and three feathers, but not as an embracing pair.
+
+- **丸に土岐桔梗 (`maru-ni-toki-kikyo`), a variant.** 土岐桔梗 (frame 40, 土岐ききやう) in the package's medium ring, its petal tips at the ring's white. The book has no Toki bellflower in a ring.
+
 ## [1.10.0] - 2026-12-08
 
 ### Added

@@ -1501,6 +1501,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 20 guides, 6 shapes, 33 steps.
 
+## Toki balloon flower in a circle · 丸に土岐桔梗 (`maru-ni-toki-kikyo`)
+
+The Toki bellflower, five broad pointed petals round a large circular heart, inside a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+大きな円い中心を、先のとがった幅広い花びら五枚で囲む土岐桔梗を、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, right page, first row, fourth column from the right: 土岐ききやう (右頁、一段目、右から四列目「土岐ききやう」); public domain (保護期間満了); read 2026-11-25.
+
+Variant: No cell of its own in the 1892 crest book: frames 40 and 41, where the book prints its bellflowers, have no Toki bellflower in a ring. 41 R r1 c4 丸に一ッききやう is one bellflower seen from the side, and 40 R r2 c3 石持ききやう sits in a black disc. The flower is the package's 土岐桔梗 toki-kikyo, measured from 土岐ききやう (frame 40, right page, first row, fourth column from the right), drawn by the same construction at a smaller reach and set in the package's medium ring with the package's white inside it (rule 6), its petal tips at 0.79 of the radius. (1892年の紋帳に、この紋そのものの図はありません。紋帳の桔梗が並ぶ40コマと41コマには、土岐桔梗を輪に入れた図がありません。41コマ、右頁、一段目、右から四列目の「丸に一ッききやう」は横から見た桔梗、40コマ、右頁、二段目、右から三列目の「石持ききやう」は黒い丸の中の桔梗です。花は、紋帳の「土岐ききやう」（40コマ、右頁、一段目、右から四列目）から測った、このパッケージの「土岐桔梗」です。同じ作図で大きさだけを小さくし、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。花びらの先は、中心から半径の0.79倍のところにあります。)
+
+22 guides, 7 shapes, 39 steps.
+
 ## Sixteen-petal chrysanthemum · 十六八重表菊 (`juroku-yae-giku`)
 
 The sixteen-division: sixteen petals packed edge to edge round a small centre disc, each petal's two sides parallel to spokes a sixteenth of a turn apart with a thin white line between neighbours, and each ending in a round tip, the circle that touches both sides and reaches the outer circle. Sixteen petals behind, turned half a petal, reach the same circle, so only their tips show, in the notches between the front tips.
@@ -5048,6 +5060,18 @@ Measured: The だき鷹 of the 1892 crest book (frame 21, right page, fourth row
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, fourth row, third cell from the right: だき鷹 (measured, and drawn with compass and ruler) (右頁、四段目、右から三列目「だき鷹」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-25.
 
 61 guides, 2 shapes, 76 steps.
+
+## Embracing hawk feathers in a circle · 丸に抱き鷹の羽 (`maru-ni-daki-takanoha`)
+
+The two hawk feathers bent round a round hole, their tips meeting at the top and their quills crossing below, scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+丸い穴のまわりに曲げた二枚の鷹の羽（羽先は上で向き合い、軸は下で交わります）を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, fourth row, third cell from the right: だき鷹 (measured, and drawn with compass and ruler) (右頁、四段目、右から三列目「だき鷹」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-25.
+
+Variant: No cell of its own in the 1892 crest book: frame 21, where the book prints its hawk feathers, rings them as 丸にちがひ鷹 (crossed feathers, right page, first row, first column from the right) and as 丸に二本たか, 丸に一本たか and 丸に三枚たか (two, one and three feathers, second row, first to third columns from the right), but has no embracing pair in a ring. The feathers are the package's 抱き鷹の羽 daki-takanoha, measured from だき鷹 (frame 21, right page, fourth row, third column from the right), unchanged but for their size, set in the package's medium ring with the package's white inside it (rule 6). Their farthest point, 95.2 of the page's 96 from the centre, is scaled to 0.79 of the radius, so they meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の鷹の羽が並ぶ21コマには、輪に入った鷹の羽として、違い鷹の羽（「丸にちがひ鷹」、右頁、一段目、右から一列目）と、二本、一本、三枚の鷹の羽（「丸に二本たか」「丸に一本たか」「丸に三枚たか」、二段目、右から一、二、三列目）がありますが、抱き鷹の羽を輪に入れた図はありません。羽は、紋帳の「だき鷹」（21コマ、右頁、四段目、右から三列目）から測った、このパッケージの「抱き鷹の羽」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。中心から、頁の96に対して95.2まで届く羽を、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。)
+
+63 guides, 3 shapes, 82 steps.
 
 ## Two hawk feathers side by side in a circle · 丸に並び鷹の羽 (`maru-ni-narabi-takanoha`)
 
