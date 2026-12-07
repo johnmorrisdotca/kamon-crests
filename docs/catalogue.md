@@ -908,7 +908,7 @@
 | 133 | `kikko-ni-hanabishi` | 亀甲に花菱 | Flower lozenge in a hexagon | hanabishi | frame | hexagon | flower-lozenge ×1 | 1832 |
 | 975 | `maru-ni-shiho-hanabishi` *variant* | 丸に四方花菱 | Four-way flower lozenge in a circle | hanabishi | frame | ring-medium | flower-lozenge ×1 | 1487 |
 | 576 | `maru-ni-oni-hanabishi` | 丸に鬼花菱 | Rough flower lozenge in a circle | hanabishi | arrangement | ring-medium | flower-lozenge ×1 | 1584 |
-| 811 | `wari-hanabishi` | 割り花菱 | Split flower lozenge | hanabishi | arrangement | none | flower-lozenge ×2 | 1556 |
+| 811 | `wari-hanabishi` | 割り花菱 | Split flower lozenge | hanabishi | arrangement | none | flower-lozenge ×2 | 1496 |
 | 952 | `itowa-ni-mitsumori-kikko-ni-hanabishi` *variant* | 糸輪に三つ盛り亀甲に花菱 | Flower lozenge in three hexagons in a thread ring | hanabishi | arrangement | ring-thread | flower-lozenge ×3 | 5577 |
 | 134 | `maru-ni-mitsumori-kikko-ni-hanabishi` *variant* | 丸に三つ盛り亀甲に花菱 | Flower lozenge in three hexagons in a circle | hanabishi | arrangement | ring-medium | flower-lozenge ×3 | 5334 |
 | 132 | `mitsumori-kikko-ni-hanabishi` | 三つ盛り亀甲に花菱 | Flower lozenge in three hexagons | hanabishi | arrangement | hexagon | flower-lozenge ×3 | 5148 |

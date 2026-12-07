@@ -14,6 +14,8 @@ All notable changes to this project are written here. The format follows
 
 - **花菱崩し (`hanabishi-kuzushi`) is redrawn from frame 8** of the 1892 crest book. Its four pointed eyes now meet the outer curves at the shoulder crossings.
 
+- **割り花菱 (`wari-hanabishi`) is redrawn from frame 9** of the 1892 crest book. Fine divisions separate the side petals from the middle lobes, and curved closures carry the side petals out to the corners.
+
 ## [1.16.0] - 2026-12-08
 
 ### Added

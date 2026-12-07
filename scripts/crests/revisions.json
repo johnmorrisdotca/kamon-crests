@@ -968,7 +968,7 @@
   "wachigai-tomoe": [{"revision":1,"version":"0.32.0","hash":"db21b769b082fe02"}],
   "wari-bishi": [{"revision":1,"version":"0.37.0","hash":"8c709e7537c20397"}],
   "wari-giri": [{"revision":1,"version":"1.4.0","hash":"8aa214e3fd53c39e"}],
-  "wari-hanabishi": [{"revision":1,"version":"0.36.0","hash":"6b17235f08674f60"}],
+  "wari-hanabishi": [{"revision":1,"version":"0.36.0","hash":"6b17235f08674f60"},{"revision":2,"version":"next","hash":"95cb9c95f23bf0e3"}],
   "wari-iri-mitsu-yama": [{"revision":1,"version":"0.34.0","hash":"aa71e9c61c5c71af"}],
   "wari-kuyo": [{"revision":1,"version":"0.32.0","hash":"4885a01823b00421"}],
   "wari-umebachi": [{"revision":1,"version":"1.2.0","hash":"48e5628934d6c954"}],
