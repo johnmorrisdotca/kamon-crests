@@ -30,7 +30,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | search: count | 十四 | fourteen |
 | search: count | 十五 | fifteen |
 | search: count | 十六 | sixteen |
-| search: ring frame | 丸に / まるに / 輪の中に / 輪入り | in a ring / in a circle / inside a ring / inside a circle / ringed / ring |
+| search: ring frame | 丸に / まるに / 輪の中に / 丸の中に / 輪に | in a ring / in a circle / inside a ring / inside a circle / ringed / ring |
 | search: motif `hollyhock` | 葵の葉 | hollyhock leaf / hollyhock leaves |
 | search: motif `sword-leaf` | 沢瀉 | arrowhead |
 | search: `mitsumori` | 三つ盛り (みつもり) | Three clustered |
@@ -3840,22 +3840,22 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `search` | 検索 | Search |
 | demo `search_all` | 全体を検索 | Search all |
 | demo `search_group_motifs` | 図柄の系統 | Motif families |
-| demo `search_group_samurai` | 一族と人物 | Clans and people |
+| demo `search_group_samurai` | 武将と一族 | Clans and people |
 | demo `search_group_frames` | 枠と配置 | Frames and arrangements |
-| demo `search_group_book` | 紋帳の頁と図柄 | Book pages and cells |
+| demo `search_group_book` | 紋帳のページと図柄 | Book pages and cells |
 | demo `search_group_docs` | 資料とガイド | Docs and guides |
 | demo `search_group_crests` | 家紋 | Crests |
 | demo `search_group_all` | すべて | All |
 | demo `search_groups` | 結果の種類 | Result groups |
-| demo `search_found` | {g}つのグループで{n}件見つかりました | {n} results in {g} groups |
+| demo `search_found` | {n}件見つかりました（{g}種類） | {n} results in {g} groups |
 | demo `search_show_all` | {n}件すべてを見る | Show all {n} |
-| demo `search_intro` | 家紋の名前、読み、図柄の説明、部品、一族や人物、紋帳の頁などを入力してください。結果は種類ごとに分けて表示します。 | Type a crest's name, its reading, a description, a part, a clan or person, or a book page. The results are sorted into groups. |
+| demo `search_intro` | 家紋の名前や読み、図柄の説明、部品、一族や人物、紋帳のページなどを入力してください。結果は種類ごとに分けて表示します。 | Type a crest's name, its reading, a description, a part, a clan or person, or a book page. The results are sorted into groups. |
 | demo `search_try` | 例： | Try: |
 | demo `search_none` | 該当する項目はありません。 | No results found. |
 | demo `search_error` | 検索結果を読み込めませんでした。もう一度お試しください。 | Search could not load. Try again. |
 | demo `search_hint` | 名前や図柄で検索（例：丸に三つ葉葵） | Name or description, e.g. three hollyhock leaves in a ring |
 | demo `search_kana` | 読みの最初の仮名 | First kana |
-| demo `search_book_title` | 1892年の紋帳にある未作図の紋 | Undrawn matches in the 1892 crest book |
+| demo `search_book_title` | 1892年の紋帳にある未描画の紋 | Undrawn matches in the 1892 crest book |
 | demo `search_book_more` | 紋帳で{n}件すべてを見る | See all {n} matches in Book |
 | demo `frame` | 枠 | Frame |
 | demo `frame_all` | 指定なし | Any |

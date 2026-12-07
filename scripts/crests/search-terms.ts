@@ -12,7 +12,7 @@ export const COUNT_WORDS = [
 
 export const RING_WORDS = {
   en: ["in a ring", "in a circle", "inside a ring", "inside a circle", "ringed", "ring"],
-  ja: ["丸に", "まるに", "輪の中に", "輪入り"],
+  ja: ["丸に", "まるに", "輪の中に", "丸の中に", "輪に"],
   romaji: ["maru ni", "maruni"],
 };
 

@@ -284,7 +284,7 @@ The demo's catalogue is in this order, each family under a header, with an optio
 
 Catalogue text searches rank exact names first and link to matching undrawn entries in the 1892 crest book. The First kana menu narrows the catalogue by the first kana of the reading.
 
-名前や図柄で検索でき、名前がぴったり一致する紋が先に出ます。1892年の紋帳で見つかった未作図の紋は、検索結果から紋帳の該当箇所を開けます。読みの最初の仮名でも絞り込めます。
+名前や図柄で検索でき、名前がぴったり一致する紋が先に出ます。1892年の紋帳で見つかった未描画の紋は、検索結果から紋帳の該当箇所を開けます。読みの最初の仮名でも絞り込めます。
 
 Choose **Search all** in the demo to see grouped matches across the catalogue, Samurai, Book and guides. Use `searchKamon()` for the same groups in your own app.
 

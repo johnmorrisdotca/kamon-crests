@@ -20,7 +20,7 @@ const HEADINGS = {
 const PICTURES = new Set(["crests", "variants"]);
 const PREVIEW = { pictures: 6, rows: 5 };
 const EVERY = 100000;
-const EXAMPLES = ["葵", "kiri", "three hollyhock leaves in a ring", "Tokugawa", "丸に", "butterfly"];
+const EXAMPLES = { en: ["葵", "kiri", "three hollyhock leaves in a ring", "Tokugawa", "丸に", "butterfly"], ja: ["葵", "桐", "丸に三つ葉葵", "徳川", "蝶", "巴"] };
 const docs = "https://github.com/johnmorrisdotca/kamon-crests/blob/main/docs/";
 
 const input = $("group-search");
@@ -118,6 +118,16 @@ const choose = (group, focus) => {
   $("search-results").scrollIntoView({ block: "nearest" });
 };
 
+const example = (text) => {
+  const link = make("a", { href: `?q=${encodeURIComponent(text)}`, textContent: text, lang: /[\u3040-\u9fff]/u.test(text) ? "ja" : "en" });
+  link.addEventListener("click", (event) => {
+    event.preventDefault();
+    input.value = text;
+    ask(text, true);
+  });
+  return make("li", {}, link);
+};
+
 const groupButton = (group, label, count) => {
   const node = make("button", { type: "button" }, make("span", { textContent: label }));
   if (count !== undefined) node.append(make("span", { className: "n", textContent: count.toLocaleString(language.lang) }));
@@ -137,6 +147,7 @@ function render() {
   status.textContent = message !== "" ? say(message) : groups.length > 0 ? say("search_found", total).replace("{g}", groups.length.toLocaleString(language.lang)) : "";
   status.hidden = status.textContent === "";
   $("search-try").hidden = state.query !== "";
+  $("search-examples").replaceChildren(...(EXAMPLES[language.lang] ?? EXAMPLES.en).map(example));
   const bar = $("search-groups");
   bar.hidden = groups.length === 0;
   bar.replaceChildren(groupButton("all", say("search_group_all")), ...groups.map(({ kind, count }) => groupButton(kind, say(HEADINGS[kind]), count)));
@@ -207,15 +218,6 @@ $("search-form").addEventListener("submit", (event) => {
   event.preventDefault();
   ask(input.value, true);
 });
-$("search-examples").append(...EXAMPLES.map((example) => {
-  const link = make("a", { href: `?q=${encodeURIComponent(example)}`, textContent: example });
-  link.addEventListener("click", (event) => {
-    event.preventDefault();
-    input.value = example;
-    ask(example, true);
-  });
-  return make("li", {}, link);
-}));
 
 render();
 if (state.query === "") input.focus();

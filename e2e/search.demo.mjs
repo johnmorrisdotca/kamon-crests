@@ -18,7 +18,7 @@ test("opens grouped search from the catalogue and follows a motif family filter"
 test("opens an undrawn book cell from the Japanese grouped search", async ({ page }) => {
   const query = new URLSearchParams({ q: "いてふ菱", lang: "ja" });
   await page.goto(`/search.html?${query}`);
-  await expect(page.getByRole("heading", { name: /^紋帳の頁と図柄/ })).toBeVisible();
+  await expect(page.getByRole("heading", { name: /^紋帳のページと図柄/ })).toBeVisible();
   await page.locator('[data-group="book"] a').first().click();
   await expect(page).toHaveURL(/tab=book.*#cell-5-L-1-3/);
   await expect(page.locator("#cell-5-L-1-3")).toBeFocused();
