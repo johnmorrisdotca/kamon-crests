@@ -2710,6 +2710,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-tabane-noshi` name | 三つ束ね熨斗 (みつたばねのし) | Three bundled noshi |
 | `mitsu-tabane-noshi` construction | 折り返した熨斗を三重に重ねます。内側の二つの折り端は中央へ向け、三重の裾を短い帯でまとめます。 | Three turned noshi strips make nested courses. Two folded inner tips point into the opening and a short binding joins all three at the foot. |
 | `mitsu-tabane-noshi` source, place | 右頁、四段目、右から四列目「三ッたばねのし」 | right page, fourth row, fourth column from the right: 三ッたばねのし |
+| `hitotsu-noshi` name | 一つ熨斗 (ひとつのし) | Single noshi |
+| `hitotsu-noshi` construction | 一束の熨斗を斜めに置き、まん中を三本の紐で結びます。結びの上では三本の帯が上へ広がり、一本は先を斜めに切って立ち、左右の二本は先を折り返します。結びの下では四本の帯が下へ広がり、端を切ってあります。外側の二本は左下と右下で折り返します。帯、折り返し、紐はどれも黒で、となりとの間を白い線で分けます。 | One bundle of noshi strips leans across the crest, bound at its middle by a tie of three cords. Above the tie three strips spread upward: one rises to a cut point, and the two beside it fold over into flaps, one to the left and one to the right. Below the tie four strips fan out downward with cut ends, and the outer two fold back into flaps at the lower left and lower right. Every strip, flap and cord is black, parted from the next by a white line. |
+| `hitotsu-noshi` source, place | 左頁、二段目、右から一列目「一ッのし」 | left page, second row, first column from the right: 一ッのし |
 | `noshi-cho` name | 熨斗蝶 (のしちょう) | Butterfly of folded paper |
 | `noshi-cho` construction | 紙の帯の曲がった両側を打ち、外側の広い端は斜めに切ります。細い端を結び目に集め、その後ろに紐を巻きます。結び目の下に短い帯を二本出します。 | Strike the curved sides of the paper strips, with an angled cut at the wide ends. Set their narrower ends at the knot and curl the cords behind them. Let two short tails leave the knot below. |
 | `noshi-cho` source, place | 右頁、四段目、右から三列目「のしてふ」 | right page, fourth row, third column from the right: のしてふ |

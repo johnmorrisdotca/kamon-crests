@@ -8229,6 +8229,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 44 guides, 3 shapes, 67 steps.
 
+## Single noshi · 一つ熨斗 (`hitotsu-noshi`)
+
+One bundle of noshi strips leans across the crest, bound at its middle by a tie of three cords. Above the tie three strips spread upward: one rises to a cut point, and the two beside it fold over into flaps, one to the left and one to the right. Below the tie four strips fan out downward with cut ends, and the outer two fold back into flaps at the lower left and lower right. Every strip, flap and cord is black, parted from the next by a white line.
+
+一束の熨斗を斜めに置き、まん中を三本の紐で結びます。結びの上では三本の帯が上へ広がり、一本は先を斜めに切って立ち、左右の二本は先を折り返します。結びの下では四本の帯が下へ広がり、端を切ってあります。外側の二本は左下と右下で折り返します。帯、折り返し、紐はどれも黒で、となりとの間を白い線で分けます。
+
+Measured: Read from its own cell, point by point: the corners of every strip, flap and cord, and for each curved line one point it passes between two corners, so that it is a ruled line or an arc through three points of the print. Every point is set on the middle of the printed line, found across the line in the cell. The cell's middle is 176 pixels from its left and 170 from its top, and the figure's farthest corner, the point of the lowest strip where the middles of its two edges meet, is 162.9 pixels from it and stands 94 units out, so a pixel is 0.577 of a unit. The print draws the figure in outline; here every strip, flap and cord is black, a printed line between two of them is a white line 2.4 wide (the print's lines are about 4.5 pixels), and a line with the paper on one side is the figure's edge, the black stopping 0.6 inside the line's middle. Where lines meet end to end, a disc as wide as the widest of them rounds the corner, so those corners are round where the print's are square. The noshi is not symmetric. Its tie is three cords, and they are made equal (rule 16): between the middles of its lines the print's cords are 8, 13.5 and 14.5 pixels wide at the left side and 15, 16 and 8.5 at the right, so each side is ruled straight from the tie's top line to its foot and parted in three equal parts, 12.9 pixels each at the left and 14.0 at the right, and the two lines between the cords are arcs through the thirds of each side and of the tie at x 170. Five bends of under 4 degrees are set straight, each point moved less than 0.6 pixels onto the ruled line: where the top strip's left line meets the tie's top line, where two lower strips meet the tie's foot, on the foot of the upper left flap and on the left line of the lowest left strip. The diagonal strip's lower line, which bows less than a pixel, is ruled. Two gaps in the print are closed: the right edge of the upper left flap stops 17 pixels short of the strip it folds from, and is ruled on to it, and the flat end of the lowest left strip stops 2 pixels short of the next strip's line, and is ruled on to it.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, left page, second row, first column from the right: 一ッのし (左頁、二段目、右から一列目「一ッのし」); public domain (保護期間満了); read 2026-12-08.
+
+78 guides, 1 shapes, 102 steps.
+
 ## Butterfly of folded paper · 熨斗蝶 (`noshi-cho`)
 
 Strike the curved sides of the paper strips, with an angled cut at the wide ends. Set their narrower ends at the knot and curl the cords behind them. Let two short tails leave the knot below.

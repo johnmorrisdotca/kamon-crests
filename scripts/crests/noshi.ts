@@ -4,6 +4,7 @@ import { mitsuTabaneNoshiBuild } from "./drawn/noshi.ts";
 import { noshiNoMaruBuild } from "./drawn/noshi-no-maru.ts";
 import { defineCrest } from "./util.ts";
 import { tabaneNoshiBuild } from "./drawn/tabane-noshi.ts";
+import { hitotsuNoshiBuild } from "./drawn/hitotsu-noshi.ts";
 
 export const mitsuTabaneNoshi = defineCrest({
   id: "mitsu-tabane-noshi",
@@ -75,4 +76,22 @@ export const tabaneNoshi = defineCrest({
   measured: "The book's crest, in its pixels from the middle of its tie. Its four quarters differ by up to 13 (the lower half reaches 157 below the tie, the upper 144 above it), so each point is the average of the upper and lower right quarters and the crest is mirrored both ways: the rim's cusps 150.5 up on the upright, then 46 out at 138.6 up, 96 out at 120 up and 124.6 out at 80.8 up, to the loop's tip 147.5 out; the strips' lines leaving the tie 6.8, 21 and 28.2 out; the loop's inner edge from the tie's corner through 95.4 out at 52.2 up. The tie is 70 across and 48 high, with four white lines 9.2 apart.",
   source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "right page, third row, third column from the right: たば糸のし", ja: "右頁、三段目、右から三列目「たば糸のし」" }, read: "2026-11-28", measured: true },
   build: tabaneNoshiBuild,
+});
+
+export const hitotsuNoshi = defineCrest({
+  id: "hitotsu-noshi",
+  name: { en: "Single noshi", ja: "一つ熨斗" },
+  reading: "ひとつのし",
+  romaji: "hitotsu noshi",
+  frame: "none",
+  motifs: [{ motif: "noshi", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["一ッのし", "一つのし"],
+  construction: {
+    en: "One bundle of noshi strips leans across the crest, bound at its middle by a tie of three cords. Above the tie three strips spread upward: one rises to a cut point, and the two beside it fold over into flaps, one to the left and one to the right. Below the tie four strips fan out downward with cut ends, and the outer two fold back into flaps at the lower left and lower right. Every strip, flap and cord is black, parted from the next by a white line.",
+    ja: "一束の熨斗を斜めに置き、まん中を三本の紐で結びます。結びの上では三本の帯が上へ広がり、一本は先を斜めに切って立ち、左右の二本は先を折り返します。結びの下では四本の帯が下へ広がり、端を切ってあります。外側の二本は左下と右下で折り返します。帯、折り返し、紐はどれも黒で、となりとの間を白い線で分けます。",
+  },
+  measured: "Read from its own cell, point by point: the corners of every strip, flap and cord, and for each curved line one point it passes between two corners, so that it is a ruled line or an arc through three points of the print. Every point is set on the middle of the printed line, found across the line in the cell. The cell's middle is 176 pixels from its left and 170 from its top, and the figure's farthest corner, the point of the lowest strip where the middles of its two edges meet, is 162.9 pixels from it and stands 94 units out, so a pixel is 0.577 of a unit. The print draws the figure in outline; here every strip, flap and cord is black, a printed line between two of them is a white line 2.4 wide (the print's lines are about 4.5 pixels), and a line with the paper on one side is the figure's edge, the black stopping 0.6 inside the line's middle. Where lines meet end to end, a disc as wide as the widest of them rounds the corner, so those corners are round where the print's are square. The noshi is not symmetric. Its tie is three cords, and they are made equal (rule 16): between the middles of its lines the print's cords are 8, 13.5 and 14.5 pixels wide at the left side and 15, 16 and 8.5 at the right, so each side is ruled straight from the tie's top line to its foot and parted in three equal parts, 12.9 pixels each at the left and 14.0 at the right, and the two lines between the cords are arcs through the thirds of each side and of the tie at x 170. Five bends of under 4 degrees are set straight, each point moved less than 0.6 pixels onto the ruled line: where the top strip's left line meets the tie's top line, where two lower strips meet the tie's foot, on the foot of the upper left flap and on the left line of the lowest left strip. The diagonal strip's lower line, which bows less than a pixel, is ruled. Two gaps in the print are closed: the right edge of the upper left flap stops 17 pixels short of the strip it folds from, and is ruled on to it, and the flat end of the lowest left strip stops 2 pixels short of the next strip's line, and is ruled on to it.",
+  source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "left page, second row, first column from the right: 一ッのし", ja: "左頁、二段目、右から一列目「一ッのし」" }, read: "2026-12-08", measured: true },
+  build: hitotsuNoshiBuild,
 });

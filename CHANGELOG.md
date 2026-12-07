@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **一つ熨斗 (`hitotsu-noshi`), a single bundle of noshi,** drawn from its own cell in frame 26 of the 1892 crest book (left page, second row, first column from the right, 一ッのし): strips of noshi paper bound by a tie of three cords, three spreading upward and four downward, with folded flaps, black with a white line between each strip.
+
 - **梨の花 (`nashi-no-hana`), the pear blossom,** drawn from its own cell in frame 24 of the 1892 crest book (right page, fourth row, first column from the right, 梨の花): six petals of three round lobes each, parted by deep inlets with round ends.
 
 ### Changed
