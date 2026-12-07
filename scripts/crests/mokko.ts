@@ -86,11 +86,11 @@ export const karaMokko = defineCrest({
   families: [],
   aliases: ["scalloped quince", "karamokko"],
   construction: {
-    en: "Each of the quince blossom's four lobes ends in a large round scallop with a smaller one on either side. Three circles make the scallops. An arc cuts their inner edge to clear the curled band and flower.",
-    ja: "木瓜の四つの裂片は、それぞれ大きな丸いふくらみ一つと、その両側の小さなふくらみ二つで終わります。ふくらみは三つの円で作り、内側は弧で切って、巻いた帯と花のためのすき間を残します。",
+    en: "Each of the quince blossom's four lobes ends in a large round scallop with a smaller one on either side. Three circles make the scallops, and a white line from the centre parts each lobe from its neighbours where their scallops cross. Inside the lobes four narrow bands run round the flower: an arc about the centre across the top and bottom, and a tighter arc about a centre farther out at each side, so the bands together are wider than they are tall. Each band curls at both ends, and the four meet on the diagonals.",
+    ja: "木瓜の四つの裂片は、それぞれ大きな丸いふくらみ一つと、その両側の小さなふくらみ二つで終わります。ふくらみは三つの円で作ります。となり合う裂片のふくらみが交わるところから中心へ向かって白い線を引き、裂片どうしを分けます。裂片の内側に、花を囲むように細い帯を四本置きます。上下の帯は中心のまわりの弧、左右の帯は中心から外へ離れた点を中心にした、曲がりのきつい弧で描くので、帯全体は横に長い形になります。どの帯も両端で巻き、四本の帯は斜めの位置で出会います。",
   },
-  measured: "Frame 44: each of the four outer lobes has a round centre tip and rounded shoulders. The upper and lower tips reach about four fifths as far as the side tips. The longest axis is horizontal, as in the plain quince.",
-  source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "left page, second row, second column from the right: 唐木瓜", ja: "左頁、二段目、右から二列目「唐木瓜」" }, read: "2026-11-25", measured: true },
+  measured: "Frame 44, read middle to middle on the printed lines, the side tips at 100: the band runs from 38 to 45 above and below the heart and from 52 to 59 at the sides, an arc about the centre above and below and an arc about a centre 28 out at each side. The single line between band and lobe is a white line 2.5 wide. The upper and lower tips reach about four fifths as far as the side tips. The white line that parts two lobes runs from where their scallops cross toward the centre, as the print's line does, and stops at the lobes' inner edge, a white line short of the band. The petals are a little smaller than the plain quince's, as printed: the upper tips at 36 and their shoulders at about 30, the side tips at 48 and their shoulders at about 35. Opposite bands are made equal and each band's two ends mirror each other, where the print's curls differ a little. Where the bands meet on each diagonal the print draws a small knot, the upper band hooking down beside a small closed box, and the side bands show a third, inner line that hooks there; ours ends each band in the package's curled end, a round bulb with a notch, and draws no third line.",
+  source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "left page, second row, second column from the right: 唐木瓜", ja: "左頁、二段目、右から二列目「唐木瓜」" }, read: "2026-12-08", measured: true },
   build(c) {
     fourLobedMokko(c, R, undefined, "kara");
   },

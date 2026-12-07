@@ -1,7 +1,7 @@
 // Four-lobed 木瓜, measured from the 1892 crest book (frame 44). The flower and curled band follow the same
 // construction as the five-lobed Oda quince, with a wide side and a short upright side read separately from the book.
 import type { Builder } from "../../construct/builder.ts";
-import { carve, carveWhere, circleCircle, circleThrough, disc, lineCircle, nearest, onCircle, rotated, seg, shortArc, toPath, touch, vdist } from "../../construct/compass.ts";
+import { carve, carveWhere, circleCircle, circleThrough, disc, lineCircle, nearest, onCircle, rotated, seg, shortArc, thickSeg, toPath, touch, vdist } from "../../construct/compass.ts";
 import type { Circle, Placing, Region, V } from "../../construct/compass.ts";
 import { curledBand } from "./quince-band.ts";
 
@@ -24,6 +24,7 @@ export interface Lobe {
   seam: number;
   stamenLength: number;
   scallops?: Scallops;
+  parting?: number;
 }
 
 export const UPRIGHT: Lobe = {
@@ -47,8 +48,21 @@ const HUT_BOTTOM: Lobe = {
   petalTip: { c: [0, 27], r: 9 }, stamenLength: 19,
 };
 
-const KARA_UPRIGHT: Lobe = { ...UPRIGHT, scallops: { tip: { c: [0, 58], r: 20 }, shoulder: { c: [27, 47], r: 21 } } };
-const KARA_SIDE: Lobe = { ...SIDE, scallops: { tip: { c: [0, 76], r: 24 }, shoulder: { c: [22, 58], r: 23 } } };
+const KARA_TIP: Circle = { c: [0, 58], r: 20 };
+const KARA_UPRIGHT_SHOULDER: Circle = { c: [27, 47], r: 21 };
+const KARA_SIDE_SHOULDER: Circle = { c: [22, 58], r: 23 };
+const KARA_PARTING_WIDTH = 2.5;
+/** Where a side lobe's shoulder crosses the upright lobe's, read in the upright lobe's frame: the white line that parts them runs from there to the centre. */
+const KARA_NOTCH = nearest(circleCircle(KARA_UPRIGHT_SHOULDER.c, KARA_UPRIGHT_SHOULDER.r, [KARA_SIDE_SHOULDER.c[1], KARA_SIDE_SHOULDER.c[0]], KARA_SIDE_SHOULDER.r), [60, 60]);
+const KARA_PARTING = Math.atan2(KARA_NOTCH[0], KARA_NOTCH[1]);
+const KARA_UPRIGHT: Lobe = {
+  ...UPRIGHT, cut: { c: [0, 0], r: 46 }, band: { c: [0, 0], r: 41 }, bandHalfWidth: 2.5, bandAngle: 54, petalTip: { c: [0, 27], r: 9 }, petalShoulder: { c: [11, 19], r: 9 },
+  scallops: { tip: KARA_TIP, shoulder: KARA_UPRIGHT_SHOULDER }, parting: KARA_PARTING,
+};
+const KARA_SIDE: Lobe = {
+  ...SIDE, cut: { c: [0, 28], r: 32 }, band: { c: [0, 28], r: 27 }, bandHalfWidth: 2.5, bandAngle: 26, petalShoulder: { c: [12, 25], r: 10 }, petalJoin: 29,
+  scallops: { tip: { c: [0, 76], r: 24 }, shoulder: KARA_SIDE_SHOULDER }, parting: Math.PI / 2 - KARA_PARTING,
+};
 
 const HOTTA_UPRIGHT: Lobe = {
   ...UPRIGHT, crown: { c: [0, 62], r: 34 }, shoulderWidth: 27, shoulderX: 5,
@@ -91,8 +105,9 @@ const outerLobe = (lobe: Lobe): Region[] => {
   if (lobe.scallops === undefined) return [shell(lobe)];
   const { tip, shoulder } = lobe.scallops;
   const cut = lobe.cut;
+  const partings = lobe.parting === undefined ? [] : [lobe.parting, -lobe.parting].map((a) => thickSeg([0, 0], [120 * Math.sin(a), 120 * Math.cos(a)], KARA_PARTING_WIDTH));
 
-  return carve([tip, shoulder, mirroredCircle(shoulder)].map(({ c, r }) => disc(c, r)), [disc(cut.c, cut.r)]);
+  return carve([tip, shoulder, mirroredCircle(shoulder)].map(({ c, r }) => disc(c, r)), [disc(cut.c, cut.r), ...partings]);
 };
 
 /** The bulb turns inward at each end of the band and leaves a small open notch. */

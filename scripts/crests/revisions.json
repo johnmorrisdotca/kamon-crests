@@ -337,7 +337,7 @@
   "kanawa-karigane": [{"revision":1,"version":"0.31.0","hash":"2ffe73296493daa4"}],
   "kanawa-tomoe": [{"revision":1,"version":"0.34.0","hash":"381e6c8db1677643"}],
   "kara-izutsu": [{"revision":1,"version":"0.32.0","hash":"ee3a1612fbc56f15"}],
-  "kara-mokko": [{"revision":1,"version":"0.25.0","hash":"3aad1211c7ba6386"}],
+  "kara-mokko": [{"revision":1,"version":"0.25.0","hash":"3aad1211c7ba6386"},{"revision":2,"version":"next","hash":"9f0f13477ce059d2"}],
   "karahana": [{"revision":1,"version":"0.23.0","hash":"8bda029bd80c93f7"}],
   "karahana-fusen-ryo": [{"revision":1,"version":"0.30.0","hash":"4315d73f8c0904f7"}],
   "karakusa-wa": [{"revision":1,"version":"0.34.0","hash":"e4ff585fca7c5f18"}],
