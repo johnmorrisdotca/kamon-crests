@@ -1,6 +1,6 @@
 # The catalogue
 
-1003 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1005 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -64,6 +64,7 @@
 | 749 | `kaede-ori-eda` | 楓折り枝 | Snapped branch of maple | kaede | count | none | maple ×1 | 4616 |
 | 781 | `mitsu-momiji` | 三つ紅葉 | Three maple leaves | kaede | count | none | maple ×3 | 3497 |
 | 742 | `kaede-eda-maru` | 楓枝丸 | Maple bough in a thin ring | kaede | count | ring-thin | maple ×4 | 6038 |
+| 1005 | `maru-ni-momiji` *variant* | 丸に紅葉 | Maple leaf in a circle | kaede | frame | ring-medium | maple ×7 | 1382 |
 | 911 | `chigai-momiji` | 違い紅葉 | Crossed maple leaves | kaede | arrangement | none | maple ×2 | 2637 |
 | 387 | `tatsutagawa` | 立田川 | Tatsuta River maple | kaede | combination | none | maple ×1, stream ×1 | 2695 |
 | 891 | `mukai-kakitsubata-bishi` | 向かい杜若菱 | Facing iris lozenge | kakitsubata | base | none | rock-iris ×2, diamond ×1 | 4684 |
@@ -303,6 +304,7 @@
 | 391 | `nadeshiko` | 撫子 | Pink | nadeshiko | base | none | dianthus ×5 | 5681 |
 | 392 | `edo-nadeshiko` | 江戸撫子 | Edo pink | nadeshiko | form | none | dianthus ×5 | 3964 |
 | 889 | `nadeshiko-no-maru` | 撫子の丸 | Pink in a ring | nadeshiko | count | ring-thread | dianthus ×1 | 6346 |
+| 1006 | `maru-ni-nadeshiko` *variant* | 丸に撫子 | Pink in a circle | nadeshiko | frame | ring-medium | dianthus ×5 | 6157 |
 | 510 | `mitsu-nanten` | 三つ南天 | Three nandina | nanten | base | none | nanten ×3 | 4236 |
 | 757 | `eda-maru-nanten` | 枝丸南天 | Nandina branch in a ring | nanten | form | ring-thin | nanten ×1 | 17393 |
 | 753 | `eda-nanten` | 枝南天 | Nandina spray | nanten | count | none | nanten ×1 | 12580 |

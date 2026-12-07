@@ -6,6 +6,12 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **丸に紅葉 (`maru-ni-momiji`), a variant.** 紅葉 (frame 44, 紅葉) in the package's medium ring, its leaf at the ring's white. The 1892 crest book has no cell of its own for it; its nearest cells are 丸に三ッ紅葉 and 糸に三ッもみぢ (three leaves in a ring and in a thread ring) and 楓枝丸 (maple boughs in a ring).
+
+- **丸に撫子 (`maru-ni-nadeshiko`), a variant.** 撫子 (frame 24, なでしこ) in the package's medium ring, its petals at the ring's white. The book's only ringed pink is a spray in a thin ring (なでしこ丸, drawn as 撫子の丸).
+
 ## [1.10.0] - 2026-12-08
 
 ### Added
