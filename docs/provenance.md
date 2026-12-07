@@ -343,6 +343,8 @@ Five equal discs on a circle round the centre, each a little apart from its neig
 
 Measured: The plain 梅鉢 of the 1892 crest book (frame 24, row 3, column 3 from the left of the left page), its six circles fitted by least squares: the five discs of radius 50.4 on a circle of radius 98.1 and a middle disc of radius 38.3, so in a reach of 100 the discs are 34 on 66 and the middle disc 26.
 
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, third row, second column from the right: ほしむめばち (星梅鉢, five discs round a plain middle disc) (左頁、三段目、右から二列目「ほしむめばち」（星梅鉢。五つの円が、中に何もない円を囲む図）); public domain (保護期間満了); read 2026-12-07.
+
 10 guides, 6 shapes, 22 steps.
 
 ## Outlined twisting plum blossom · 陰捻じ梅 (`kage-neji-ume`)
@@ -544,6 +546,8 @@ Five equal discs on a circle round the centre, and in the middle a disc with ten
 同じ大きさの円を五つ、中心のまわりの円の上に並べます。中央に円を置き、そのまわりに、外へ向かって広がる短い台形を十個並べます。そのうち、花びらの間に向く五つは、ほかの五つより長くします。
 
 Measured: The 加賀梅鉢 of the 1892 crest book (frame 24, row 2, column 3 from the left of the left page), its circles fitted by least squares: the five discs of radius 50.8 on a circle of radius 102.6, a middle disc of radius 20.5, so in a reach of 100 the discs are 33 on 67 and the middle disc 13; the longer blocks of the sunburst reach 38 and the shorter 32, from 16 out. The book draws the blocks as pointed fans in outline, drawn here as flat-ended blocks.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, second row, second column from the right: 加賀むめばち (左頁、二段目、右から二列目「加賀むめばち」); public domain (保護期間満了); read 2026-12-07.
 
 57 guides, 16 shapes, 79 steps.
 
@@ -1266,6 +1270,8 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 Five petals. On each side of a petal a round shoulder, the arc of a circle from the notch between petals, and touching it a flatter arc that runs up to the tip, where the two sides meet in a small sharp point; below the notches its sides are ruled to the centre. A white gap parts neighbours, a short white ray runs up the middle of each petal, and in the centre is a plain round disc with a white line round it.
 
 花弁は五枚です。花弁の両側は、花弁の間の切れ込みから始まる円の弧（丸い肩）と、それに接して先まで伸びるゆるい弧でできていて、左右の弧が先で小さく尖って出会います。切れ込みから下の辺は、中心への直線です。隣どうしは白い隙間で分け、各花弁の中央に短い白い線を一本入れます。中心には、白い線で囲んだ丸を置きます。
+
+Variant: No cell of its own in the 1892 crest book: frames 40 and 41 draw no plain bellflower alone. Its petals are built as those of 土岐ききやう (frame 40, right page, first row, fourth column), the nearest cell, round a smaller centre ringed in white. No record says its numbers were measured from the book. (1892年の紋帳に、この紋そのものの図はありません。40コマと41コマに、桔梗だけの図はありません。花びらは、いちばん近い図の「土岐ききやう」（40コマ、右頁、一段目、右から四列目）と同じ作り方で、まん中は白い輪で囲んだ小さめの丸です。寸法を紋帳から測った記録はありません。)
 
 19 guides, 6 shapes, 33 steps.
 
@@ -11549,6 +11555,8 @@ Two circles about the centre, the outer the layout circle and the inner struck 2
 
 Measured: No picture of a thread ring alone was found, so the ring is the package's own thread weight, 2.4 of the 192 of the layout circle (an eightieth of the diameter), the thinnest of its rings: a line and not a band.
 
+Variant: No cell of its own in the 1892 crest book: its rings alone are a thin ring and a thick one (細輪 and 太輪, frame 15, right page, second and fourth rows, fourth column), and there is no thread ring alone. It is a plain geometric construction, the package's thread weight. (1892年の紋帳に、この紋そのものの図はありません。紋帳の輪だけの図は細輪と太輪で（15コマ、右頁、二段目と四段目、右から四列目）、糸輪だけの図はありません。同じ中心の円二つで作る簡単な作図で、このパッケージの糸輪の太さです。)
+
 2 guides, 1 shapes, 8 steps.
 
 ## Stepped ring · 雁木輪 (`gangi-wa`)
@@ -11617,7 +11625,9 @@ Two circles about the centre, the outer the layout circle and the inner struck 6
 
 同じ中心に円を二つ描きます。外側は割付の円、内側はそこから6.4内側の円で、幅は直径の30分の1です。
 
-Measured: The 1892 crest book's 細丸 (frame 18, right page, first row, third column: 細丸に二つ雁金), whose ring is drawn as two lines 8.5 apart on a ring 285.5 across, 0.030 of its diameter; the package's thin ring is a thirtieth (6.4 of the 192).
+Compared: The 1892 crest book's 細丸 (frame 18, right page, first row, third column: 細丸に二つ雁金), whose ring is drawn as two lines 8.5 apart on a ring 285.5 across, 0.030 of its diameter; the package's thin ring is a thirtieth (6.4 of the 192).
+
+Compared with 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, right page, second row, fourth column from the right: 細輪 (the same crest; the drawing was compared with this cell on 2026-12-07, not measured from it) (右頁、二段目、右から四列目「細輪」（同じ紋。この絵は、2026年12月7日にこの図と見比べただけで、寸法はこの図から測っていません）); public domain (保護期間満了); read 2026-12-07.
 
 2 guides, 1 shapes, 8 steps.
 
@@ -11629,6 +11639,8 @@ Two circles about the centre, the outer the layout circle and the inner struck 1
 
 Measured: The package's measured medium ring, 0.087 of the diameter at the median of fifteen ringed crests (16.8 of the 192), as docs/provenance.md says under Rings. The 1892 crest book's 中丸 (frame 18, right page, third row, third column: 中丸に三つ雁金) draws its ring as two lines 14.5 apart on a ring 300.5 across, 0.048 of its diameter: narrower than the black ring of the crests as they are drawn today, and 1.6 times its 細丸.
 
+Variant: No cell of its own in the 1892 crest book: its rings alone are a thin ring and a thick one (細輪 and 太輪, frame 15, right page, fourth column), and its medium ring 中丸 only holds a motif (中丸に三つ雁金, frame 18, right page, third row, third column). It is a plain geometric construction, the package's medium ring (rule 6). (1892年の紋帳に、この紋そのものの図はありません。紋帳の輪だけの図は細輪と太輪で（15コマ、右頁、右から四列目）、中丸は中に紋が入った図だけです（「中丸に三つ雁金」、18コマ、右頁、三段目、右から三列目）。同じ中心の円二つで作る簡単な作図で、このパッケージの中輪（ルール6）です。)
+
 2 guides, 1 shapes, 8 steps.
 
 ## Black disc · 石持ち (`kokumochi`)
@@ -11638,6 +11650,8 @@ The layout circle, struck about the centre and filled in black.
 割付の円を中心に描き、その中を黒く塗ります。
 
 Measured: A plain disc has one proportion, its size: it is the layout circle itself, 96 either side of the centre, as every unringed crest of the package reaches. No picture sets a different size.
+
+Variant: No cell of its own in the 1892 crest book: its black discs, 石持, always hold a motif cut out of them (石持片ばみ, frame 16, right page, fourth row, first column), and there is no disc alone. It is a plain geometric construction, the layout circle filled in black. (1892年の紋帳に、この紋そのものの図はありません。紋帳の石持は、どれも中に紋を白く抜いた図で（「石持片ばみ」、16コマ、右頁、四段目、右から一列目）、黒い丸だけの図はありません。割付の円を黒く塗る簡単な作図です。)
 
 1 guides, 1 shapes, 6 steps.
 

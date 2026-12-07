@@ -109,7 +109,7 @@
 | 996 | `itowa-ni-mutsu-karahana` *variant* | 糸輪に六つ唐花 | Six-petalled arabesque flower in a thread ring | karahana | frame | ring-thread | karahana ×1 | 1675 |
 | 794 | `mitsuwari-karahana` | 三つ割り唐花 | Three split arabesque flowers | karahana | arrangement | none | karahana ×3 | 2541 |
 | 173 | `ken-karahana` | 剣唐花 | Sword arabesque flower | karahana | combination | none | karahana ×1, sword ×5 | 2650 |
-| 16 | `kikyo` | 桔梗 | Bellflower | kikyo | base | none | bellflower ×5 | 1405 |
+| 16 | `kikyo` *variant* | 桔梗 | Bellflower | kikyo | base | none | bellflower ×5 | 1405 |
 | 287 | `chukage-ura-kikyo` | 中陰裏桔梗 | Outlined reverse bellflower | kikyo | form | none | bellflower ×5 | 972 |
 | 289 | `itsutsu-kikyo-gumi` | 五つ桔梗組み | Five interlocking bellflower petals | kikyo | form | none | bellflower ×5 | 486 |
 | 904 | `kotoji-kikyo` | 琴柱桔梗 | Koto-bridge bellflower | kikyo | form | none | bellflower ×5 | 3062 |
@@ -969,15 +969,15 @@
 | 110 | `hira-yotsume` | 平四つ目 | Flat four eyes | meyui | arrangement | none | four-eyes ×4 | 503 |
 | 976 | `maru-ni-hira-yotsume` *variant* | 丸に平四つ目 | Flat four eyes in a circle | meyui | frame | ring-medium | four-eyes ×4 | 637 |
 | 682 | `chuwa-ni-mitsu-yotsume-bishi` | 中輪に三つ四つ目菱 | Three four-eye lozenges in a medium ring | meyui | arrangement | ring-medium | knot-eye ×12 | 1809 |
-| 111 | `itowa` | 糸輪 | Thread ring | wa | base | none | plain-ring ×1 | 268 |
+| 111 | `itowa` *variant* | 糸輪 | Thread ring | wa | base | none | plain-ring ×1 | 268 |
 | 528 | `gangi-wa` | 雁木輪 | Stepped ring | wa | form | none | plain-ring ×1 | 459 |
 | 529 | `genji-wa` | 源氏輪 | Genji ring | wa | form | none | plain-ring ×1 | 2177 |
 | 838 | `janome-wa` | 蛇の目輪 | Snake's-eye ring | wa | form | none | plain-ring ×1 | 267 |
 | 565 | `neji-wa` | 捻じ輪 | Twisted ring | wa | form | none | plain-ring ×1 | 3266 |
 | 638 | `oboro-wa` | 朧輪 | Misty ring | wa | form | none | plain-ring ×1 | 790 |
 | 112 | `hosowa` | 細輪 | Thin ring | wa | form | none | plain-ring ×1 | 268 |
-| 113 | `chuwa` | 中輪 | Medium ring | wa | form | none | plain-ring ×1 | 269 |
-| 114 | `kokumochi` | 石持ち | Black disc | wa | form | none | black-disc ×1 | 192 |
+| 113 | `chuwa` *variant* | 中輪 | Medium ring | wa | form | none | plain-ring ×1 | 269 |
+| 114 | `kokumochi` *variant* | 石持ち | Black disc | wa | form | none | black-disc ×1 | 192 |
 | 671 | `karakusa-wa` | 唐草輪 | Arabesque vine ring | wa | form | none | curled-band ×16 | 8607 |
 | 535 | `kiku-wa` | 菊輪 | Chrysanthemum ring | wa | form | none | chrysanthemum ×16 | 2503 |
 | 555 | `komochi-wa` | 子持ち輪 | Ring with child | wa | arrangement | none | plain-ring ×2 | 396 |

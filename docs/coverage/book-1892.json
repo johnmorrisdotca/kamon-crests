@@ -318,7 +318,7 @@
   {"frame": 15, "page": "R", "row": 4, "col": 1, "label": "太ワニ三ッワちがひ", "name": "太輪に三つ輪違い", "reading": "ふとわにみつわちがい", "family": "輪違い", "labelConfidence": "sure", "ourId": null},
   {"frame": 15, "page": "R", "row": 4, "col": 2, "label": "ワらびさくら", "name": "蕨桜", "reading": "わらびざくら", "family": "桜", "labelConfidence": "sure", "ourId": null},
   {"frame": 15, "page": "R", "row": 4, "col": 3, "label": "蛇の目輪", "name": "蛇の目輪", "reading": "じゃのめわ", "family": "輪", "labelConfidence": "sure", "ourId": null},
-  {"frame": 15, "page": "R", "row": 4, "col": 4, "label": "糸輪", "name": "糸輪", "reading": "いとわ", "family": "輪", "labelConfidence": "sure", "ourId": "itowa"},
+  {"frame": 15, "page": "R", "row": 4, "col": 4, "label": "太輪", "name": "太輪", "reading": "ふとわ", "family": "輪", "labelConfidence": "sure", "ourId": null},
   {"frame": 15, "page": "L", "row": 1, "col": 1, "label": "子持輪", "name": "子持ち輪", "reading": "こもちわ", "family": "輪", "labelConfidence": "sure", "ourId": null},
   {"frame": 15, "page": "L", "row": 1, "col": 2, "label": "□たれゆきワ", "name": null, "reading": null, "family": "輪", "labelConfidence": "unsure", "ourId": null},
   {"frame": 15, "page": "L", "row": 1, "col": 3, "label": "さくらの□ワ", "name": null, "reading": null, "family": "輪", "labelConfidence": "unsure", "ourId": null},

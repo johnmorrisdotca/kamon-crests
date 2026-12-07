@@ -16,6 +16,10 @@ All notable changes to this project are written here. The format follows
 
 - **細輪に四つ稲妻 (`hosowa-ni-yotsu-inazuma`), a variant.** 四つ稲妻 (frame 6, 四ッいなづま) in the package's thin ring, its corners at the ring's white. The book has no four lightning spirals in a ring.
 
+## [1.9.0] - 2026-12-07
+
+### Added
+
 - **三つ唐環 (`mitsu-kara-kan`), three Kara bands.** Three equal bands turned by thirds, each a cup whose bowl points to the middle, between two lobes that curl in to a round tip, cut from circles measured from its own cell in frame 27 of the 1892 crest book (三ッ唐くワん, left page, first row, second column from the right).
 
 - **箱亀甲 (`hako-kikko`), box tortoise shell.** A point-up hexagonal band parted by three white edges into the faces of a box, a small loop on each face at the window's corner and a four-petal flower in the window, measured from its own cell in frame 41 of the 1892 crest book (はこきつかう, right page, third row, second column from the right).
@@ -31,6 +35,8 @@ All notable changes to this project are written here. The format follows
 - **三つクルス (`mitsu-kurusu`), three-armed floral cross in a ring.** クルス's build with three arms, three broad petals with notched, pointed ends and three crowned caps, its ring and petals measured from its own cell in frame 28 of the 1892 crest book (三ッくるす, left page, second row, first column from the right).
 
 ### Changed
+
+- **Where four plain crests come from.** 糸輪 (`itowa`), 中輪 (`chuwa`), 石持ち (`kokumochi`) and 桔梗 (`kikyo`) are now marked `origin: "variant"`: the 1892 crest book has no cell for any of them alone, and each one's variant line says which cells are nearest. 細輪 (`hosowa`), 加賀梅鉢 (`kaga-umebachi`) and 梅鉢 (`ume-bachi`) now name their cells in the book. Their drawings are unchanged.
 
 - **Smaller steps modules.** Each crest's `/steps/<id>` module now writes its guides in short form when that is smaller (a circle as its centre, radius, width number, part and unit; a line as its path, part and unit) and leaves its steps to `stepsOf` when they are the ones it lays out. The construction a module exports is the same, record for record: the build opens each module and checks it, and every crest's finished picture and every frame of its steps are unchanged. The steps modules together fell from 11.3 MB to 7.4 MB, and the largest from 49.9 KB to 39.0 KB, under the 50 KB limit with room to spare.
 
@@ -1733,7 +1739,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.8.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.9.0...HEAD
+[1.9.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.8.0...v1.9.0
 [1.8.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.7.0...v1.8.0
 [1.7.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.6.0...v1.7.0
 [1.6.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.5.0...v1.6.0

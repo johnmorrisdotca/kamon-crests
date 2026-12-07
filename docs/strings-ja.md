@@ -600,6 +600,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chigai-ine` source, place | 左頁、一段目、右から一列目「違い稲」 | left page, first row, first column from the right: 違い稲 |
 | `ume-bachi` name | 梅鉢 (うめばち) | Plum bowl |
 | `ume-bachi` construction | 同じ大きさの円を五つ、中心のまわりの円の上に、隣どうしが少し離れるように並べます。中央には、そのうちの一つの4分の3ほどの大きさの無地の円を置きます。 | Five equal discs on a circle round the centre, each a little apart from its neighbours, and in the middle a plain disc three quarters of one of them across. |
+| `ume-bachi` source, place | 左頁、三段目、右から二列目「ほしむめばち」（星梅鉢。五つの円が、中に何もない円を囲む図） | left page, third row, second column from the right: ほしむめばち (星梅鉢, five discs round a plain middle disc) |
 | `ume-bachi` family | 菅原 (すがわら) | Sugawara (Tenjin shrines) |
 | `kage-neji-ume` name | 陰捻じ梅 (かげねじうめ) | Outlined twisting plum blossom |
 | `kage-neji-ume` construction | 丸い中心のまわりで五枚の花びらを同じ向きに回します。各花びらに二本の円弧と先の曲がった短い雄しべを置きます。 | Five open petals turn in one direction around a round heart. Two arcs and a short hooked stamen mark each petal. |
@@ -653,6 +654,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-ken-umebachi` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の梅鉢が並ぶ24コマには、輪に入ったふつうの梅鉢（「丸にむめばち」、左頁、四段目、右から一列目）はありますが、輪に入った剣梅鉢はありません。図柄は、紋帳の24コマ、左頁、一段目、右から二列目の「けんむめばち」から測った、このパッケージの「剣梅鉢」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。 | No cell of its own in the 1892 crest book: frame 24, where the book prints its plum bowls, has the plain plum bowl in a ring (丸にむめばち, left page, fourth row, first column) but not the sword plum bowl. The motif is the package's 剣梅鉢 ken-umebachi, measured from its cell, frame 24, left page, first row, second column from the right (けんむめばち), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). |
 | `kaga-umebachi` name | 加賀梅鉢 (かがうめばち) | Kaga plum bowl |
 | `kaga-umebachi` construction | 同じ大きさの円を五つ、中心のまわりの円の上に並べます。中央に円を置き、そのまわりに、外へ向かって広がる短い台形を十個並べます。そのうち、花びらの間に向く五つは、ほかの五つより長くします。 | Five equal discs on a circle round the centre, and in the middle a disc with ten short blocks round it that widen outwards, the five that point between the petals the longer. |
+| `kaga-umebachi` source, place | 左頁、二段目、右から二列目「加賀むめばち」 | left page, second row, second column from the right: 加賀むめばち |
 | `kaga-umebachi` family | 前田 (まえだ) | Maeda |
 | `omodaka` name | 立ち沢瀉 (たちおもだか) | Standing water plantain |
 | `omodaka` construction | 明治25年の紋帳の「立ちおもだか」には、上に長く伸びる裂片が一つ、左右の下へ大きく開く裂片が二つあります。三つの裂片は中央の輪のまわりでつながり、それぞれの先に向けて白い葉脈を入れます。葉の左右の後ろには、三枚の花びらを持つ小花を五つずつ付けた枝を置きます。下のくぼみから茎を三本出します。真ん中の茎は直線、外側の茎は根元へ向けて内側に曲がります。左右は鏡写しにし、三本の茎の下端をそろえます。 | The 1892 crest book's 立ちおもだか has one tall upright lobe and two low lobes opening wide to the sides. The three meet around a ring at the hub. A white vein runs towards each tip. Behind the shoulders are two sprays of five three-petalled florets, and below the cleft are three stems. The middle stem is straight and the outside two curve in towards the foot. The two sides are reflected and all three stems end level. |
@@ -848,6 +850,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `ken-karahana` source, place | 右頁、三段目、右から四列目「剣から花」 | right page, third row, fourth column from the right: 剣から花 |
 | `kikyo` name | 桔梗 (ききょう) | Bellflower |
 | `kikyo` construction | 花弁は五枚です。花弁の両側は、花弁の間の切れ込みから始まる円の弧（丸い肩）と、それに接して先まで伸びるゆるい弧でできていて、左右の弧が先で小さく尖って出会います。切れ込みから下の辺は、中心への直線です。隣どうしは白い隙間で分け、各花弁の中央に短い白い線を一本入れます。中心には、白い線で囲んだ丸を置きます。 | Five petals. On each side of a petal a round shoulder, the arc of a circle from the notch between petals, and touching it a flatter arc that runs up to the tip, where the two sides meet in a small sharp point; below the notches its sides are ruled to the centre. A white gap parts neighbours, a short white ray runs up the middle of each petal, and in the centre is a plain round disc with a white line round it. |
+| `kikyo` variant source | 1892年の紋帳に、この紋そのものの図はありません。40コマと41コマに、桔梗だけの図はありません。花びらは、いちばん近い図の「土岐ききやう」（40コマ、右頁、一段目、右から四列目）と同じ作り方で、まん中は白い輪で囲んだ小さめの丸です。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: frames 40 and 41 draw no plain bellflower alone. Its petals are built as those of 土岐ききやう (frame 40, right page, first row, fourth column), the nearest cell, round a smaller centre ringed in white. No record says its numbers were measured from the book. |
 | `kikyo` family | 土岐 (とき) | Toki |
 | `kikyo` family | 明智 (あけち) | Akechi |
 | `chukage-ura-kikyo` name | 中陰裏桔梗 (ちゅうかげうらききょう) | Outlined reverse bellflower |
@@ -3535,6 +3538,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chuwa-ni-mitsu-yotsume-bishi` source, place | 右頁、一段目、右から二列目「中ワニ三ッ四ッ目びし」（寸法を測り、コンパスと定規で描いたもの） | right page, first row, second column from the right: 中ワニ三ッ四ッ目びし (measured, and drawn with compass and ruler) |
 | `itowa` name | 糸輪 (いとわ) | Thread ring |
 | `itowa` construction | 同じ中心に円を二つ描きます。外側は割付の円、内側はそこから2.4内側の円で、幅は直径の80分の1です。帯ではなく、線のような輪です。 | Two circles about the centre, the outer the layout circle and the inner struck 2.4 inside it, an eightieth of the diameter: a line, not a band. |
+| `itowa` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の輪だけの図は細輪と太輪で（15コマ、右頁、二段目と四段目、右から四列目）、糸輪だけの図はありません。同じ中心の円二つで作る簡単な作図で、このパッケージの糸輪の太さです。 | No cell of its own in the 1892 crest book: its rings alone are a thin ring and a thick one (細輪 and 太輪, frame 15, right page, second and fourth rows, fourth column), and there is no thread ring alone. It is a plain geometric construction, the package's thread weight. |
 | `gangi-wa` name | 雁木輪 (がんぎわ) | Stepped ring |
 | `gangi-wa` construction | 角を立てた正方形と水平な正方形を重ねて外側の段を取り、各辺に平行な内縁を引いて帯の幅をそろえます。 | Lay an upright square across one set on a point. Follow their outer steps, then rule the same edges inside them to leave a band of even width. |
 | `gangi-wa` source, place | 左頁、二段目、右から三列目「がんぎ輪」（寸法を測り、コンパスと定規で描いたもの） | left page, row 2, third column from the right: がんぎ輪 (measured, and drawn with compass and ruler) |
@@ -3552,10 +3556,13 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `oboro-wa` source, place | 左頁、三段目、右から一列目「おぼろ輪」（寸法を測り、コンパスと定規で描いたもの） | left page, third row, first column from the right: おぼろ輪 (measured, and drawn with compass and ruler) |
 | `hosowa` name | 細輪 (ほそわ) | Thin ring |
 | `hosowa` construction | 同じ中心に円を二つ描きます。外側は割付の円、内側はそこから6.4内側の円で、幅は直径の30分の1です。 | Two circles about the centre, the outer the layout circle and the inner struck 6.4 inside it, a thirtieth of the diameter. |
+| `hosowa` source, place | 右頁、二段目、右から四列目「細輪」（同じ紋。この絵は、2026年12月7日にこの図と見比べただけで、寸法はこの図から測っていません） | right page, second row, fourth column from the right: 細輪 (the same crest; the drawing was compared with this cell on 2026-12-07, not measured from it) |
 | `chuwa` name | 中輪 (ちゅうわ) | Medium ring |
 | `chuwa` construction | 同じ中心に円を二つ描きます。外側は割付の円、内側はそこから16.8内側の円で、幅は直径の約10分の1です。 | Two circles about the centre, the outer the layout circle and the inner struck 16.8 inside it, about a tenth of the diameter. |
+| `chuwa` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の輪だけの図は細輪と太輪で（15コマ、右頁、右から四列目）、中丸は中に紋が入った図だけです（「中丸に三つ雁金」、18コマ、右頁、三段目、右から三列目）。同じ中心の円二つで作る簡単な作図で、このパッケージの中輪（ルール6）です。 | No cell of its own in the 1892 crest book: its rings alone are a thin ring and a thick one (細輪 and 太輪, frame 15, right page, fourth column), and its medium ring 中丸 only holds a motif (中丸に三つ雁金, frame 18, right page, third row, third column). It is a plain geometric construction, the package's medium ring (rule 6). |
 | `kokumochi` name | 石持ち (こくもち) | Black disc |
 | `kokumochi` construction | 割付の円を中心に描き、その中を黒く塗ります。 | The layout circle, struck about the centre and filled in black. |
+| `kokumochi` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の石持は、どれも中に紋を白く抜いた図で（「石持片ばみ」、16コマ、右頁、四段目、右から一列目）、黒い丸だけの図はありません。割付の円を黒く塗る簡単な作図です。 | No cell of its own in the 1892 crest book: its black discs, 石持, always hold a motif cut out of them (石持片ばみ, frame 16, right page, fourth row, first column), and there is no disc alone. It is a plain geometric construction, the layout circle filled in black. |
 | `karakusa-wa` name | 唐草輪 (からくさわ) | Arabesque vine ring |
 | `karakusa-wa` construction | 内外に曲がる太い円弧を十六本つなぎ、一本の蔓を作ります。曲がり目ごとに先の丸い巻きを、蔓の外と内へ交互に付けます。 | Join sixteen broad alternating arcs into a continuous vine. Place a scroll with a round tip at each turn, alternating outside and inside the vine. |
 | `karakusa-wa` source, place | 左頁、三段目、右から二列目「から草輪」（寸法を測り、コンパスと定規で描いたもの） | left page, row 3, second column from the right: から草輪 (measured, and drawn with compass and ruler) |

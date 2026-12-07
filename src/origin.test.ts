@@ -25,9 +25,16 @@ describe("a crest's origin", () => {
     marked.push("maru-ni-hitotsu-bishi", "migi-futatsu-tomoe", "kumai-zasa", "gohonbone-ogi", "maru-ni-gohonbone-ogi", "maru-ni-daki-myoga", "maru-ni-mitsumori-kikko-ni-hanabishi");
     marked.push("torii", "maru-ni-mitsuba-aoi", "maru-ni-tachi-aoi", "ichimonji", "yahazu", "maru-ni-yahazu", "shichiyo", "maru-ni-shichiyo", "futatsu-hikiryo", "mitsu-hikiryo", "maru-ni-mitsu-hikiryo");
     marked.push("maru-ni-tate-futatsu-hikiryo", "sangai-bishi", "maru-ni-kagome", "maru-ni-izutsu", "chidori", "maru-ni-kuyo", "kaku-kuyo", "migi-hitotsu-tomoe");
+    marked.push("itowa", "chuwa", "kokumochi", "kikyo");
     for (const id of marked) {
       expect(manifest(id)?.origin, id).toBe("variant");
     }
+  });
+
+  it("names the book cell of every crest from the book in its source", () => {
+    const unsourced = ALL.filter((def) => def.variantSource === undefined && bookSourceCell(def.source) === null).map((def) => def.id);
+
+    expect(unsourced).toEqual([]);
   });
 
   it("has a variantSource that says plainly, in both languages, that the crest has no cell of its own", () => {

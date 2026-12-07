@@ -29808,8 +29808,7 @@
   "tier": 1,
   "sources": [
    "ja.wikipedia 家紋の一覧 (name list)",
-   "koubou-k.com 家紋検索 name index (name only)",
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 15, right page, row 4, column 4 (name only)"
+   "koubou-k.com 家紋検索 name index (name only)"
   ],
   "houses": [],
   "note": "Also written 毛輪"
@@ -29872,7 +29871,8 @@
   "familyEn": "Ring",
   "tier": 2,
   "sources": [
-   "koubou-k.com 家紋検索 name index (name only)"
+   "koubou-k.com 家紋検索 name index (name only)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 15, right page, row 4, column 4 (name only)"
   ],
   "houses": []
  },

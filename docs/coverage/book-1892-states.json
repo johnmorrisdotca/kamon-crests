@@ -1593,7 +1593,10 @@
       ]
     },
     "15-R-2-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hosowa"
+      ]
     },
     "15-R-3-1": {
       "status": "drawn",
@@ -3124,7 +3127,10 @@
       "status": "missing"
     },
     "24-L-2-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kaga-umebachi"
+      ]
     },
     "24-L-2-3": {
       "status": "drawn",
@@ -3142,7 +3148,10 @@
       "status": "held"
     },
     "24-L-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "ume-bachi"
+      ]
     },
     "24-L-3-3": {
       "status": "missing"
@@ -6617,8 +6626,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 888,
-      "missing": 326,
+      "drawn": 891,
+      "missing": 323,
       "held": 82
     },
     "frames": {
@@ -6684,8 +6693,8 @@
       },
       "15": {
         "cells": 32,
-        "drawn": 23,
-        "missing": 5,
+        "drawn": 24,
+        "missing": 4,
         "held": 4
       },
       "16": {
@@ -6738,8 +6747,8 @@
       },
       "24": {
         "cells": 32,
-        "drawn": 18,
-        "missing": 12,
+        "drawn": 20,
+        "missing": 10,
         "held": 2
       },
       "25": {
@@ -6986,8 +6995,8 @@
       },
       "15R": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 5,
+        "drawn": 12,
+        "missing": 4,
         "held": 0
       },
       "15L": {
@@ -7100,8 +7109,8 @@
       },
       "24L": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 4,
+        "drawn": 12,
+        "missing": 2,
         "held": 2
       },
       "25R": {
