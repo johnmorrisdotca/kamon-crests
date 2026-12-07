@@ -6,6 +6,16 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **糸輪に蔦 (`itowa-ni-tsuta`), a variant.** 蔦 (frame 22, つた) in the package's thread ring, its leaf at the ring's white. The 1892 crest book rings the ivy only in a medium ring (丸に蔦).
+
+- **糸輪に六つ唐花 (`itowa-ni-mutsu-karahana`), a variant.** 六つ唐花 (frame 18, 六ッから花) in the package's thread ring. The book rings no six-petalled flower.
+
+- **糸輪に五つ槌 (`itowa-ni-itsutsu-tsuchi`), a variant.** 五つ槌 (frame 23, 五ッつち) in the package's thread ring, the mallets' corners at the ring's white. The book rings one mallet, not five.
+
+- **細輪に四つ稲妻 (`hosowa-ni-yotsu-inazuma`), a variant.** 四つ稲妻 (frame 6, 四ッいなづま) in the package's thin ring, its corners at the ring's white. The book has no four lightning spirals in a ring.
+
 ## [1.9.0] - 2026-12-07
 
 ### Added

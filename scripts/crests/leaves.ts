@@ -325,6 +325,26 @@ export const tsuta = defineCrest({
   },
 });
 
+export const itowaNiTsuta = defineCrest({
+  id: "itowa-ni-tsuta",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 22, where the book prints its ivy, has the ivy in a medium ring (丸に蔦, left page, fourth row, first column) and a demon ivy in a medium ring (中ワおにつた), but no ivy in a thread ring. The motif is the package's 蔦 tsuta, measured from its cell, frame 22, right page, fourth row, fourth column from the right (つた), unchanged but for its size, set in the package's thread ring with the package's white inside it, as the package's other thread-ringed crests set their motifs (糸輪に三つ矢 itowa-ni-mitsu-ya, 糸輪に菊菱): its farthest point at the white, 0.94 of the radius.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の蔦が並ぶ22コマには、中輪に入った蔦（「丸に蔦」、左頁、四段目、右から一列目）と鬼蔦（「中ワおにつた」）はありますが、糸輪に入った蔦はありません。図柄は、紋帳の22コマ、右頁、四段目、右から四列目の「つた」から測った、このパッケージの「蔦」で、大きさだけを変えて、このパッケージの糸輪に、輪の内側の白を残して収めています。このパッケージのほかの糸輪の紋（「糸輪に三つ矢」「糸輪に菊菱」など）と同じように、いちばん遠いところが輪の内側の白に接し、半径の0.94倍まで届きます。",
+  },
+  name: { en: "Ivy in a thread ring", ja: "糸輪に蔦" },
+  reading: "いとわにつた",
+  romaji: "itowa ni tsuta",
+  frame: "ring-thread",
+  motifs: tsuta.motifs,
+  families: [],
+  aliases: ["ivy leaf in a thread ring"],
+  construction: { en: "The ivy leaf scaled to fit a ring as fine as a thread, a narrow gap inside it.", ja: "蔦の葉を縮めて、糸のように細い輪の中に、狭いすき間を残して収めます。" },
+  source: tsuta.source,
+  build(c) {
+    tsutaBuild(c, "ivy", c.ring("ring-thread") - RING_GAP);
+  },
+});
+
 export const dakiMyoga = defineCrest({
   id: "daki-myoga",
   measured: "The だきめうが of the 1892 crest book (frame 42, right page, row 4, column 3), measured as numbers only, in units of the radius of the circle the two buds' backs make. The tops of the three inner scales cross the axis 0.67 and 0.32 above the centre and 0.06 below it: the first is an arc of radius 0.58, the other two of 0.94. The edges of the outer scales leave the back 38 and 16 degrees above the level line and 9 below it, as arcs of radius about 0.47, 0.66 and 0.66. The white drop between the buds is 0.4 wide and starts 0.05 below the centre; a foot is a knob of radius 0.09. The book draws the crest in outline: each scale has two or three strokes that meet at its tip, the flower has a ragged top, the wedge between the buds is wider on the right than on the left, and the knobs stand a little above the foot of the circle. Ours is solid, as a crest is worn: each scale's strokes are the white outline of a lens, the flower has four round petals, the two sides are mirrored, and the knobs stand on the circle's foot. A Wikimedia Commons picture of 抱き茗荷 (Japanese crest daki Myouga.svg) was read for comparison only: the same round back, layered scales with a mark on each, drop and knobs, with a plain slit and no wedges between the buds, and flowers that stand above the circle.",

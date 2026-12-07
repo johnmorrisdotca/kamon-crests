@@ -174,7 +174,8 @@
     "6-L-1-4": {
       "status": "drawn",
       "crestIds": [
-        "yotsu-inazuma"
+        "yotsu-inazuma",
+        "hosowa-ni-yotsu-inazuma"
       ]
     },
     "6-L-2-1": {
@@ -2193,7 +2194,8 @@
     "18-L-3-2": {
       "status": "drawn",
       "crestIds": [
-        "mutsu-karahana"
+        "mutsu-karahana",
+        "itowa-ni-mutsu-karahana"
       ]
     },
     "18-L-3-3": {
@@ -2797,7 +2799,8 @@
     "22-R-4-4": {
       "status": "drawn",
       "crestIds": [
-        "tsuta"
+        "tsuta",
+        "itowa-ni-tsuta"
       ]
     },
     "22-L-1-1": {
@@ -2878,7 +2881,8 @@
     "23-R-1-1": {
       "status": "drawn",
       "crestIds": [
-        "itsutsu-tsuchi"
+        "itsutsu-tsuchi",
+        "itowa-ni-itsutsu-tsuchi"
       ]
     },
     "23-R-1-2": {

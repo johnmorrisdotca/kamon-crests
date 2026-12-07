@@ -253,6 +253,31 @@ export const yotsuInazuma = defineCrest({
   },
 });
 
+/** How far 四つ稲妻's outer corners reach from its centre: the corner of its block, 132 across. */
+const YOTSU_INAZUMA_REACH = 66 * Math.SQRT2;
+
+export const hosowaNiYotsuInazuma = defineCrest({
+  id: "hosowa-ni-yotsu-inazuma",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 6, where the book prints its lightning, has a lightning lozenge and a sayagata lightning in a thread ring (糸に四ッいなづま菱, 糸にさやがたいなづま) and three lightning spirals in a ring (丸に三ッいなづま), but not the four spirals in a thin ring. The motif is the package's 四つ稲妻 yotsu-inazuma, measured from its cell, frame 6, left page, first row, the leftmost cell (四ッいなづま), unchanged but for its size, set in the package's thin ring with the package's white inside it, as the package's other thin-ringed crests set their motifs: its outer corners, 93.3 of the radius 96 from the centre, meet the white, 0.90 of the radius.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の稲妻が並ぶ6コマには、糸輪に入った稲妻菱と紗綾形稲妻（「糸に四ッいなづま菱」「糸にさやがたいなづま」）と、輪に入った三つ稲妻（「丸に三ッいなづま」）はありますが、細輪に入った四つ稲妻はありません。図柄は、紋帳の6コマ、左頁、一段目、いちばん左の「四ッいなづま」から測った、このパッケージの「四つ稲妻」で、大きさだけを変えて、このパッケージの細輪に、輪の内側の白を残して収めています。このパッケージのほかの細輪の紋と同じように、中心から93.3（半径は96）のところにある外側の角が、輪の内側の白に接し、半径の0.90倍まで届きます。",
+  },
+  name: { en: "Four lightning spirals in a thin ring", ja: "細輪に四つ稲妻" },
+  reading: "ほそわによついなづま",
+  romaji: "hosowa ni yotsu inazuma",
+  frame: "ring-thin",
+  motifs: yotsuInazuma.motifs,
+  families: [],
+  aliases: ["four lightning spirals in a thin ring", "細輪に四ッ稲妻"],
+  construction: { en: "The four lightning spirals scaled to fit a thin ring, a narrow gap inside it.", ja: "四つ稲妻を縮めて、細い輪の中に、狭いすき間を残して収めます。" },
+  source: yotsuInazuma.source,
+  build(c) {
+    const inner = c.ring("ring-thin");
+    c.zoom((inner - RING_GAP) / YOTSU_INAZUMA_REACH);
+    yotsuInazuma.build(c);
+  },
+});
+
 export const maruNiDakiNami = defineCrest({
   id: "maru-ni-daki-nami",
   measured: "The 丸に抱き波 of the 1892 crest book (frame 23, left page, row 3, second cell from the right), taken from the book in the cell's own units, the ring's outer circle 96: two great waves, one to each side, that rise and curl over towards the middle in three curls each, with a pool of nested lines below them that opens upwards. The book draws them in thin lines; ours is solid, like the other crests: the body of each wave, chosen by hand as the space inside its outline, is ink, and the book's lines are white gaps of their own width. The white between the curls, above the top curls and below the lowest line of the pool stays white. The left half is outlined in arcs and ruled lines to within about a unit, and the right half is its mirror image, since the book's two halves differ by hand. The book's ring is a band of about 0.11 of the radius; ours is the package's thin ring. No Wikimedia Commons number was taken.",

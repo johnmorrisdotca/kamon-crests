@@ -1,6 +1,6 @@
 # The catalogue
 
-994 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+998 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -106,6 +106,7 @@
 | 360 | `ura-karahana` | 裏唐花 | Back of an arabesque flower | karahana | count | none | karahana ×5 | 1074 |
 | 361 | `karahana-fusen-ryo` | 唐花浮線綾 | Arabesque flower with a floating figured border | karahana | count | none | karahana ×6 | 3824 |
 | 175 | `chuwa-ni-karahana` | 中輪に唐花 | Arabesque flower in a medium ring (chūwa) | karahana | frame | ring-thin | karahana ×1 | 1473 |
+| 996 | `itowa-ni-mutsu-karahana` *variant* | 糸輪に六つ唐花 | Six-petalled arabesque flower in a thread ring | karahana | frame | ring-thread | karahana ×1 | 1675 |
 | 794 | `mitsuwari-karahana` | 三つ割り唐花 | Three split arabesque flowers | karahana | arrangement | none | karahana ×3 | 2541 |
 | 173 | `ken-karahana` | 剣唐花 | Sword arabesque flower | karahana | combination | none | karahana ×1, sword ×5 | 2650 |
 | 16 | `kikyo` *variant* | 桔梗 | Bellflower | kikyo | base | none | bellflower ×5 | 1405 |
@@ -287,6 +288,7 @@
 | 407 | `korin-tsuta` | 光琳蔦 | Kōrin ivy | tsuta | form | none | ivy ×1 | 1685 |
 | 210 | `kuzushi-tsuta` | 崩し蔦 | Stylised ivy | tsuta | form | none | ivy ×1 | 1387 |
 | 209 | `owari-tsuta` | 大割蔦 | Large split ivy | tsuta | form | none | ivy ×1 | 1403 |
+| 997 | `itowa-ni-tsuta` *variant* | 糸輪に蔦 | Ivy in a thread ring | tsuta | frame | ring-thread | ivy ×1 | 4125 |
 | 136 | `maru-ni-tsuta` | 丸に蔦 | Ivy in a circle | tsuta | frame | ring-medium | ivy ×1 | 4081 |
 | 413 | `chuwa-ni-oni-tsuta` | 中輪鬼蔦 | Demon ivy in a medium ring | tsuta | arrangement | ring-medium | ivy ×1 | 3434 |
 | 409 | `todo-tsuta` | 藤堂蔦 | Tōdō ivy | tsuta | house | none | ivy ×1 | 5916 |
@@ -464,6 +466,7 @@
 | 257 | `sumitate-inazuma` | 隅立て稲妻 | Lightning square on its corner | inazuma | arrangement | none | lightning ×1 | 332 |
 | 367 | `sumitate-jumonji-inazuma` | 隅立て十文字稲妻 | Lightning cross in a square on point | inazuma | arrangement | none | lightning ×1 | 1252 |
 | 163 | `yotsu-inazuma` | 四つ稲妻 | Four lightning spirals | inazuma | arrangement | none | lightning ×4 | 641 |
+| 998 | `hosowa-ni-yotsu-inazuma` *variant* | 細輪に四つ稲妻 | Four lightning spirals in a thin ring | inazuma | frame | ring-thin | lightning ×4 | 1098 |
 | 908 | `itowa-ni-sayagata-inazuma` | 糸輪に紗綾形稲妻 | Sayagata lightning in a thread ring | inazuma | frame | ring-thin | lightning ×4 | 910 |
 | 338 | `itsutsu-inazuma` | 五つ稲妻 | Five lightning spirals | inazuma | arrangement | none | lightning ×5 | 1496 |
 | 183 | `ama-gumo` | 雨雲 | Rain clouds | kumo | base | none | cloud ×2 | 4378 |
@@ -669,6 +672,7 @@
 | 874 | `mitsu-yoko-tsuchi` | 三つ横槌 | Three rounded mallet heads | tsuchi | count | none | mallet ×3 | 1120 |
 | 863 | `itsutsu-tsuchi` | 五つ槌 | Five mallets | tsuchi | count | none | mallet ×5 | 1867 |
 | 862 | `tsuchi-guruma` | 槌車 | Wheel of mallets | tsuchi | count | none | mallet ×8 | 3389 |
+| 999 | `itowa-ni-itsutsu-tsuchi` *variant* | 糸輪に五つ槌 | Five mallets in a thread ring | tsuchi | frame | ring-thread | mallet ×5 | 2007 |
 | 474 | `himotsuki-tsuzumi` | 紐付き鼓 | Hand drum with cord | tsuzumi | base | none | hand-drum ×1 | 3313 |
 | 508 | `tsuzumi` | 鼓 | Hand drum | tsuzumi | form | none | hand-drum ×1 | 2724 |
 | 825 | `chigai-kodo` | 違い鼓胴 | Crossed drum bodies | tsuzumi | arrangement | none | hand-drum ×2 | 739 |

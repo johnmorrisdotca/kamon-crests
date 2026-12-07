@@ -1,3 +1,5 @@
+import { RING_GAP } from "../construct/builder.ts";
+import { R } from "../construct/geo.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { itowaNiTsuchiBuild } from "./drawn/tsuchi.ts";
 import { tsuchiGurumaBuild } from "./drawn/tsuchi-guruma.ts";
@@ -58,6 +60,28 @@ export const itsutsuTsuchi = defineCrest({
   measured: "The book's mallets, in its pixels from their middle: the heads' middles 91 to 106 out (97.5 here), each 115 long and 70 deep with ends rounded on arcs of 40 and a face 25 in from its end; the outer tabs 60 by 17 and the inner 47 by 20. The book turns the five 16.7 degrees anticlockwise of upright, and so does this; its spacing varies from 71 to 73 degrees.",
   source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "right page, first row, first column from the right: 五ッつち", ja: "右頁、一段目、右から一列目「五ッつち」" }, read: "2026-11-28", measured: true },
   build: itsutsuTsuchiBuild,
+});
+
+export const itowaNiItsutsuTsuchi = defineCrest({
+  id: "itowa-ni-itsutsu-tsuchi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 23, where the book prints its mallets, has one mallet in a thread ring (糸ワニつち, right page, second row, first column) but not five. The motif is the package's 五つ槌 itsutsu-tsuchi, measured from its cell, frame 23, right page, first row, first column from the right (五ッつち), unchanged but for its size, set in the package's thread ring with the package's white inside it, as the package's other thread-ringed crests set their motifs (糸輪に三つ矢 itowa-ni-mitsu-ya, 糸輪に菊菱): its farthest point at the white, 0.94 of the radius; its mallets' outer corners, on the plain crest's layout circle, meet the white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の槌が並ぶ23コマには、糸輪に入った一つの槌（「糸ワニつち」、右頁、二段目、右から一列目）はありますが、五つ槌はありません。図柄は、紋帳の23コマ、右頁、一段目、右から一列目の「五ッつち」から測った、このパッケージの「五つ槌」で、大きさだけを変えて、このパッケージの糸輪に、輪の内側の白を残して収めています。このパッケージのほかの糸輪の紋（「糸輪に三つ矢」「糸輪に菊菱」など）と同じように、いちばん遠いところが輪の内側の白に接し、半径の0.94倍まで届きます。もとの紋で配置円の上にある槌の外側の角が、輪の内側の白に接しています。",
+  },
+  name: { en: "Five mallets in a thread ring", ja: "糸輪に五つ槌" },
+  reading: "いとわにいつつづち",
+  romaji: "itowa ni itsutsu zuchi",
+  frame: "ring-thread",
+  motifs: itsutsuTsuchi.motifs,
+  families: [],
+  aliases: ["five mallets in a thread ring", "糸輪に五ッ槌"],
+  construction: { en: "The five mallets scaled to fit a ring as fine as a thread, a narrow gap inside it.", ja: "五つ槌を縮めて、糸のように細い輪の中に、狭いすき間を残して収めます。" },
+  source: itsutsuTsuchi.source,
+  build(c) {
+    const inner = c.ring("ring-thread");
+    c.zoom((inner - RING_GAP) / R);
+    itsutsuTsuchi.build(c);
+  },
 });
 
 export const mitsuYokoTsuchi = defineCrest({
