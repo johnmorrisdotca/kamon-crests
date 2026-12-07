@@ -755,7 +755,8 @@ const fillDetail = async (id, play = true) => {
   const book = BOOK_LINKS[id] ?? [];
   $("detail-book").hidden = book.length === 0;
   $("detail-book").replaceChildren(...book.map(({ href, frame, page, row, col }) => {
-    const name = book.length === 1 ? say("book_card") : say("book_card_place", { frame, page: say(`book_page_${page}`), row, col });
+    const [one, place] = record.origin === "variant" ? ["book_parts", "book_parts_place"] : ["book_card", "book_card_place"];
+    const name = book.length === 1 ? say(one) : say(place, { frame, page: say(`book_page_${page}`), row, col });
     const query = new URL(href, location.href);
     query.searchParams.set("lang", language.lang);
     return make("a", { href: query.href, className: "fam-button", textContent: name });
