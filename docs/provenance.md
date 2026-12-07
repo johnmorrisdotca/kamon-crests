@@ -9959,7 +9959,7 @@ A honeycomb of hexagons, one corner up, a central one left empty and three trefo
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, right page, first row, first column: 毘沙門きっこう (three trefoils of hexagons round an empty hexagon; measured, and drawn with compass and ruler) (右頁、一段目、右から一列目「毘沙門きっこう」（空いた六角形のまわりに三つ葉が三つ。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-157 guides, 15 shapes, 190 steps.
+166 guides, 15 shapes, 209 steps.
 
 ## Three open tortoise shells · 三つ亀甲崩し (`mitsu-kikko-kuzushi`)
 
@@ -9981,7 +9981,7 @@ Three tortoise-shell hexagons, one corner up, one above two, each a narrow white
 
 Variant: No cell of its own in the 1892 crest book: its three shells, one above two, are printed only with a flower in each, 三ッきっこう (frame 41, right page, first row, second column), the package's 三つ盛り亀甲に花菱 mitsumori-kikko-ni-hanabishi. These are that crest's three shells, measured from that cell, at the same size and places, without the flowers. (1892年の紋帳に、この紋そのものの図はありません。品の字に並んだ三つの亀甲は、それぞれに花の入った「三ッきっこう」（41コマ、右頁、一段目、右から二列目。このパッケージの「三つ盛り亀甲に花菱」）としてだけ載っています。その図から測った三つの亀甲を、同じ大きさ、同じ位置のまま、花を入れずに描いています。)
 
-73 guides, 6 shapes, 88 steps.
+76 guides, 6 shapes, 95 steps.
 
 ## Three gathered tortoise shells with round openings · 三つ寄り亀甲持ち (`mitsuyori-kikko-mochi`)
 
@@ -9993,7 +9993,7 @@ Measured: One upper hexagon and two lower ones abut in the print, their small ro
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, left page, fourth row, third column from the right: 三ッよりきつかう持 (左頁、四段目、右から三列目「三ッよりきつかう持」); public domain (保護期間満了); read 2026-11-27.
 
-22 guides, 3 shapes, 33 steps.
+25 guides, 3 shapes, 40 steps.
 
 ## Box tortoise shell · 箱亀甲 (`hako-kikko`)
 
@@ -10697,7 +10697,7 @@ The three hexagons with their flower lozenges, one above two, inside a ring as f
 
 Variant: No cell of its own in the 1892 crest book: the book prints the three flower-bearing shells only without a ring, 三ッきっこう (frame 41, right page, first row, second column), the package's 三つ盛り亀甲に花菱 mitsumori-kikko-ni-hanabishi. These are that crest's shells and flowers, measured from that cell, at their places but scaled about the crest's centre so that the top corner stands the package's white inside the package's thread ring (rule 6); the two lower outer corners stand a little further in, about 4.1. (1892年の紋帳に、この紋そのものの図はありません。紋帳にある、花菱を入れた三つの亀甲は、輪のない「三ッきっこう」（41コマ、右頁、一段目、右から二列目。このパッケージの「三つ盛り亀甲に花菱」）だけです。その図から測った亀甲と花菱を、並べ方はそのままで、紋の中心に向けて縮め、いちばん上の角が、このパッケージの糸輪（ルール6）に、輪の内側の白を残して収まるようにしています（下の二つの外側の角は、それより少し離れて、輪から約4.1です）。)
 
-128 guides, 22 shapes, 178 steps.
+131 guides, 22 shapes, 185 steps.
 
 ## Flower lozenge in three hexagons in a circle · 丸に三つ盛り亀甲に花菱 (`maru-ni-mitsumori-kikko-ni-hanabishi`)
 
@@ -10709,7 +10709,7 @@ Measured: The three flower-bearing shells follow 三ッきっこう in the 1892 
 
 Variant: No cell of its own in the 1892 crest book: the book prints the three flower-bearing shells only without a ring, 三ッきっこう (frame 41, right page, first row, second column), the package's mitsumori-kikko-ni-hanabishi. Its shells and flowers follow that cell, set in a ring; the bands and the ring were measured from present-day pictures (NOTICE.md). (1892年の紋帳に、この紋そのものの図はありません。紋帳にある、花菱を入れた三つの亀甲は、輪のない「三ッきっこう」（41コマ、右頁、一段目、右から二列目。このパッケージの「三つ盛り亀甲に花菱」）だけです。亀甲と花菱はその図のとおりに描き、輪に入れています。帯と輪は今の絵から測ったものです（NOTICE.md）。)
 
-128 guides, 22 shapes, 178 steps.
+131 guides, 22 shapes, 185 steps.
 
 ## Flower lozenge in three hexagons · 三つ盛り亀甲に花菱 (`mitsumori-kikko-ni-hanabishi`)
 
@@ -10719,7 +10719,7 @@ Three tortoise-shell hexagons, one corner up, one above two, each a narrow white
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, right page, first row, second column counted from the right: 三ッきっこう (three hexagons, one above two, with a flower in each; measured, and drawn with compass and ruler) (右頁、一段目、右から二列目「三ッきっこう」（品の字に並んだ三つの亀甲に、それぞれ花が入った形。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-25.
 
-127 guides, 21 shapes, 174 steps.
+130 guides, 21 shapes, 181 steps.
 
 ## Four flower lozenges · 四つ花菱 (`yotsu-hanabishi`)
 
