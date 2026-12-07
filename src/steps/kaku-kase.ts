@@ -5,17 +5,17 @@ import type { Guide, Shape } from "../render";
 import { openGuides } from "../unpack";
 
 // The guides in short form (see openGuides), opened when the module loads; the shapes as they are.
-const guides: Guide[] = openGuides(["skein-frame"], [[100,100,96,1],["M14.97 55.43v89.14"],["M33.15 31.1v137.8"],["M55.43 14.97v170.06"],["M89.21 4.61v190.78"],["M110.79 4.61v190.78"],["M144.57 14.97v170.06"],["M166.85 31.1v137.8"],["M185.03 55.43v89.14"],["M125.77 7.52l-118.25 118.25"],["M140.49 12.95l-127.54 127.54"],["M187.05 59.51l-127.54 127.54"],["M192.48 74.23l-118.25 118.25"],["M55.43 14.97h89.14"],["M31.1 33.15h137.8"],["M14.97 55.43h170.06"],["M4.61 89.21h190.78"],["M4.61 110.79h190.78"],["M14.97 144.57h170.06"],["M31.1 166.85h137.8"],["M55.43 185.03h89.14"],["M74.23 7.52l118.25 118.25"],["M59.51 12.95l127.54 127.54"],["M12.95 59.51l127.54 127.54"],["M7.52 74.23l118.25 118.25"]]);
-const shapes: Shape[] = [{"part":"skein-frame","kind":"fill","d":"M155.91 89.21l-45.12-45.12v-10.94h33.78v-18.18h-33.78-21.58-33.78v18.18h33.78v10.94l-45.12 45.12h-10.94v-33.78h-18.18v33.78 21.58 33.78h18.18v-33.78h10.94l45.12 45.12v10.94h-33.78v18.18h33.78 21.58 33.78v-18.18h-33.78v-10.94l45.12-45.12h10.94v33.78h18.18v-33.78-21.58-33.78h-18.18v33.78h-10.94zm-66.7 21.58v24.98l-24.98-24.98h24.98zm0-46.56v24.98h-24.98l24.98-24.98zm21.58 24.98v-24.98l24.98 24.98h-24.98zm0 46.56v-24.98h24.98l-24.98 24.98z","group":1,"unit":0}];
+const guides: Guide[] = openGuides(["skein-frame"], [[100,100,96,5],[100,100,68.51,4],[100,100,66.51,3],[100,100,46.36,2],[100,100,44.36,1],["M14.34 56.66v86.68"],["M29.96 34.35v131.3"],["M56.66 14.34v171.32"],["M89.42 4.58v190.84"],["M100 4v192"],["M110.58 4.58v190.84"],["M143.34 14.34v171.32"],["M170.04 34.35v131.3"],["M185.66 56.66v86.68"],["M124.35 7.14l-117.21 117.21"],["M125.92 7.57l-118.35 118.35"],["M140.62 13.02l-127.6 127.6"],["M141.97 13.66l-128.31 128.31"],["M186.34 58.03l-128.31 128.31"],["M186.98 59.38l-127.6 127.6"],["M192.43 74.08l-118.35 118.35"],["M192.86 75.65l-117.21 117.21"],["M56.66 14.34h86.68"],["M34.35 29.96h131.3"],["M14.34 56.66h171.32"],["M4.58 89.42h190.84"],["M4 100h192"],["M4.58 110.58h190.84"],["M14.34 143.34h171.32"],["M34.35 170.04h131.3"],["M56.66 185.66h86.68"],["M75.65 7.14l117.21 117.21"],["M74.08 7.57l118.35 118.35"],["M59.38 13.02l127.6 127.6"],["M58.03 13.66l128.31 128.31"],["M13.66 58.03l128.31 128.31"],["M13.02 59.38l127.6 127.6"],["M7.57 74.08l118.35 118.35"],["M7.14 75.65l117.21 117.21"]]);
+const shapes: Shape[] = [{"part":"skein-frame","kind":"fill","d":"M100 33.486l66.514 66.514-66.514 66.514-66.514-66.514 66.514-66.514zm0 20.155l46.359 46.359-46.359 46.359-46.359-46.359 46.359-46.359z","rule":"evenodd","group":1,"unit":0},{"part":"skein-frame","kind":"fill","d":"M100 55.637l10.582 10.582v23.199h23.199l10.582 10.582-10.582 10.582h-23.199v23.199l-10.582 10.582-10.582-10.582v-23.199h-23.199l-10.582-10.582 10.582-10.582h23.199v-23.199l10.582-10.582z","group":2,"unit":0},{"part":"skein-frame","kind":"fill","d":"M56.665 14.337h86.67v15.621h-32.753v12.114l-10.582-10.582-10.582 10.582v-12.114h-32.753v-15.621z","group":3,"unit":0},{"part":"skein-frame","kind":"fill","d":"M185.663 56.665v86.67h-15.621v-32.753h-12.114l10.582-10.582-10.582-10.582h12.114v-32.753h15.621z","group":4,"unit":0},{"part":"skein-frame","kind":"fill","d":"M143.335 185.663h-86.67v-15.621h32.753v-12.114l10.582 10.582 10.582-10.582v12.114h32.753v15.621z","group":5,"unit":0},{"part":"skein-frame","kind":"fill","d":"M14.337 143.335v-86.67h15.621v32.753h12.114l-10.582 10.582 10.582 10.582h-12.114v32.753h-15.621z","group":6,"unit":0}];
 
 /**
- * How Square skein-winding frame (`kaku-kase`) is constructed: its 25 layout guides, its 1 shapes and the 30 steps that draw them in order.
+ * How Square skein-winding frame (`kaku-kase`) is constructed: its 39 layout guides, its 6 shapes and the 58 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/kaku-kase";
  *
- * console.log(construction.steps.length); // 30
+ * console.log(construction.steps.length); // 58
  * ```
  */
 const construction: Construction = { guides, shapes, steps: stepsOf(guides, shapes) };
@@ -31,7 +31,7 @@ const construction: Construction = { guides, shapes, steps: stepsOf(guides, shap
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"A cross whose four arms end in crossbars, with a square ring set corner-up over it. Inside the ring the four corners between the arms are open.","ja":"四本の腕の先に横木をつけた十字に、角を上にした四角の輪を重ねます。輪の内側では、腕の間の四つの隅を白く抜きます。"};
+const description: { en: string; ja: string } = {"en":"Rule an open diamond, a cross inside it, and four T-shaped ends outside. The diamond lies in front: the cross and the stems of the four ends stop at narrow clearances along its edges.","ja":"菱の形の輪を作り、その中に十字、外に四つの丁字を置きます。菱の輪が手前に見えるように、十字と丁字の柄は輪の縁に沿って細いすき間を残して止めます。"};
 
 export default construction;
 export { construction, description };

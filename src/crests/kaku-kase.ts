@@ -2,7 +2,7 @@
 
 /**
  * The crest 角桛 (Square skein-winding frame), `kaku-kase`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 1 shapes, 587 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 6 shapes, 931 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M155.91 89.21l-45.12-45.12v-10.94h33.78v-18.18h-33.78-21.58-33.78v18.18h33.78v10.94l-45.12 45.12h-10.94v-33.78h-18.18v33.78 21.58 33.78h18.18v-33.78h10.94l45.12 45.12v10.94h-33.78v18.18h33.78 21.58 33.78v-18.18h-33.78v-10.94l45.12-45.12h10.94v33.78h18.18v-33.78-21.58-33.78h-18.18v33.78h-10.94zm-66.7 21.58v24.98l-24.98-24.98h24.98zm0-46.56v24.98h-24.98l24.98-24.98zm21.58 24.98v-24.98l24.98 24.98h-24.98zm0 46.56v-24.98h24.98l-24.98 24.98z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M100 33.486l66.514 66.514-66.514 66.514-66.514-66.514 66.514-66.514zm0 20.155l46.359 46.359-46.359 46.359-46.359-46.359 46.359-46.359z\"/><path d=\"M100 55.637l10.582 10.582v23.199h23.199l10.582 10.582-10.582 10.582h-23.199v23.199l-10.582 10.582-10.582-10.582v-23.199h-23.199l-10.582-10.582 10.582-10.582h23.199v-23.199l10.582-10.582z\"/><path d=\"M56.665 14.337h86.67v15.621h-32.753v12.114l-10.582-10.582-10.582 10.582v-12.114h-32.753v-15.621z\"/><path d=\"M185.663 56.665v86.67h-15.621v-32.753h-12.114l10.582-10.582-10.582-10.582h12.114v-32.753h15.621z\"/><path d=\"M143.335 185.663h-86.67v-15.621h32.753v-12.114l10.582 10.582 10.582-10.582v12.114h32.753v15.621z\"/><path d=\"M14.337 143.335v-86.67h15.621v32.753h12.114l-10.582 10.582 10.582 10.582h-12.114v32.753h-15.621z\"/></svg>";
 
 export default svg;
 export { svg };
