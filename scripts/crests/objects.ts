@@ -299,6 +299,31 @@ export const shippo = defineCrest({
   build: shippoBuild,
 });
 
+export const maruNiShippo = defineCrest({
+  id: "maru-ni-shippo",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the motif is 七宝 from frame 14, left page, second row, third column from the right. The same drawing is scaled so that the discs reach 75.7 from the centre, at the white inside the package's standard medium ring (rule 6). The ring is two circles about the centre, with radius 96 outside and 79.2 inside, leaving 3.5 of white between the motif and the ring.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は、14コマの左頁、二段目、右から三列目の「七宝」です。同じ図柄を縮め、丸の先が中心から75.7のところまで届くようにして、このパッケージの中輪の中に収めます（ルール6）。輪は中心をそろえた外側の半径96と内側の半径79.2の円で作り、図柄と輪の間に幅3.5の白いすき間を残します。",
+  },
+  name: { en: "Seven treasures in a circle", ja: "丸に七宝" },
+  reading: "まるにしっぽう",
+  romaji: "maru ni shippō",
+  frame: "ring-medium",
+  motifs: shippo.motifs,
+  families: [],
+  aliases: ["ringed shippo"],
+  construction: {
+    en: "Four lenses and their four discs are scaled together to sit inside a medium ring, with a narrow white gap between the tips of the discs and the ring.",
+    ja: "四つのレンズ形と四つの丸を同じ割合で縮めて中輪に入れ、丸の先と輪の間に細い白いすき間を残します。",
+  },
+  source: shippo.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / R);
+    shippoBuild(c);
+  },
+});
+
 export const asaNoHa = defineCrest({
   id: "asa-no-ha",
   name: { en: "Hemp leaf", ja: "麻の葉" },

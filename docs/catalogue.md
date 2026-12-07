@@ -1,6 +1,6 @@
 # The catalogue
 
-1016 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1017 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -853,6 +853,7 @@
 | 726 | `itowa-ni-kikko-kuzushi` | 糸輪に亀甲崩し | Stylised tortoise shell in a thread ring | kikko | combination | ring-thread | tortoise-shell ×2, flower-lozenge ×2 | 3211 |
 | 727 | `mitsuwari-kumiawase-kikko` | 三つ割り組合せ亀甲 | Three-way split joined tortoise shells | kikko | combination | none | tortoise-shell ×3, flower-lozenge ×3 | 3825 |
 | 78 | `shippo` | 七宝 | Seven treasures | shippo | base | none | seven-treasures ×4 | 933 |
+| 1018 | `maru-ni-shippo` *variant* | 丸に七宝 | Seven treasures in a circle | shippo | frame | ring-medium | seven-treasures ×4 | 1193 |
 | 271 | `mitsu-shippo-tsunagi-wachigai` | 三つ七宝繋ぎ輪違い | Three joined seven treasures | shippo | arrangement | none | seven-treasures ×3 | 696 |
 | 272 | `shippo-hanabishi` | 七宝花菱 | Flower lozenge in seven treasures | shippo | combination | none | seven-treasures ×1, flower-lozenge ×1 | 1541 |
 | 79 | `janome` | 蛇の目 | Snake's eye | janome | base | none | snake-eye ×1 | 267 |

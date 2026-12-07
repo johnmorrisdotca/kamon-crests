@@ -771,6 +771,8 @@ Crests are measured only from the 1892 crest book, cell by cell as listed here. 
 
 七宝 (`shippo`) was redrawn from its own cell in [frame 14 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/14) (left page, second row, third column from the right), read on 2026-12-08.
 
+丸に七宝 (`maru-ni-shippo`) has no cell of its own. It uses the same 七宝 drawing from frame 14, made smaller and set in the package's medium ring, two circles about its centre.
+
 七宝花菱 (`shippo-hanabishi`) was measured from frame 14 of the 1892 crest book (left page, third row, third column from the right).
 折り入り角 (`oriiri-kaku`) was measured from frame 19 of the 1892 crest book (right page, fourth row, second column from the right).
 

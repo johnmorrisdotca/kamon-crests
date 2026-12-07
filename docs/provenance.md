@@ -10165,6 +10165,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 8 guides, 4 shapes, 18 steps.
 
+## Seven treasures in a circle · 丸に七宝 (`maru-ni-shippo`)
+
+Four lenses and their four discs are scaled together to sit inside a medium ring, with a narrow white gap between the tips of the discs and the ring.
+
+四つのレンズ形と四つの丸を同じ割合で縮めて中輪に入れ、丸の先と輪の間に細い白いすき間を残します。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, left page, second row, third column from the right: 七宝 (左頁、二段目、右から三列目「七宝」); public domain (保護期間満了); read 2026-12-08.
+
+Variant: No cell of its own in the 1892 crest book: the motif is 七宝 from frame 14, left page, second row, third column from the right. The same drawing is scaled so that the discs reach 75.7 from the centre, at the white inside the package's standard medium ring (rule 6). The ring is two circles about the centre, with radius 96 outside and 79.2 inside, leaving 3.5 of white between the motif and the ring. (1892年の紋帳に、この紋そのものの図はありません。図柄は、14コマの左頁、二段目、右から三列目の「七宝」です。同じ図柄を縮め、丸の先が中心から75.7のところまで届くようにして、このパッケージの中輪の中に収めます（ルール6）。輪は中心をそろえた外側の半径96と内側の半径79.2の円で作り、図柄と輪の間に幅3.5の白いすき間を残します。)
+
+9 guides, 5 shapes, 22 steps.
+
 ## Three joined seven treasures · 三つ七宝繋ぎ輪違い (`mitsu-shippo-tsunagi-wachigai`)
 
 Three circles of one compass width, one above two. The lower circles just touch. The top circle shares a lens with either neighbour. Equal circles form the remaining lenses and leave three four-pointed white openings.
