@@ -672,6 +672,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yae-ume` name | 八重梅 (やえうめ) | Double plum blossom |
 | `yae-ume` construction | 丸い中心を幅広い花びら五枚で囲み、それぞれに短い白いしべを入れます。花びらの肩と肩の間から、奥の丸い花びら五枚の先を見せます。 | Five broad petals crowd around a round heart. A short white stamen rises inside each one. Between the outer shoulders, the tops of five round petals show from behind. |
 | `yae-ume` source, place | 左頁、二段目、右から四列目「八重むめ」 | left page, second row, fourth column from the right: 八重むめ |
+| `maru-ni-yae-ume` name | 丸に八重梅 (まるにやえうめ) | Double plum blossom in a circle |
+| `maru-ni-yae-ume` construction | 「八重梅」を中輪の中に収めます。手前と奥の花びらや短い白いしべは、輪のない絵と同じ形と間隔です。 | The double plum blossom is placed inside a medium ring. The two layers of petals and the short white stamens keep the plain drawing's cut and spacing. |
+| `maru-ni-yae-ume` source, place | 左頁、二段目、右から四列目「八重むめ」 | left page, second row, fourth column from the right: 八重むめ |
+| `maru-ni-yae-ume` variant source | 1892年の紋帳に、この紋そのものの図はありません。図柄は24コマ、左頁、二段目、右から四列目の「八重むめ」から描いた、このパッケージの「八重梅」です。輪のない絵で中心からいちばん遠いのは手前の五枚の花びらのいちばん外側で、その距離は図の単位で96です。図柄を75.7÷96倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2で、図柄のいちばん外まで3.5の白いすき間を残します。 | No cell of its own in the 1892 crest book: the motif is the package's 八重梅 (yae-ume), drawn from frame 24, left page, second row, fourth column from the right: 八重むめ. In the plain drawing, the crowns of the five front petals are farthest from the centre, at 96 page units. The motif is scaled by 75.7 / 96 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units, leaving 3.5 units of white at the farthest points. |
 | `chu-kage-ebira-ume` name | 中陰箙梅 (ちゅうかげえびらうめ) | Quiver plum blossom in middle shadow |
 | `chu-kage-ebira-ume` construction | 二重の輪郭の花びら三枚の上に、浅い扇形に雄しべを広げます。開いたがくから茎を下へ、片側へ曲げます。 | Three double-edged lobes sit under a shallow fan of stamens. The calyx is open and the stalk turns down to one side. |
 | `chu-kage-ebira-ume` source, place | 右頁、二段目、右から四列目「中かげゑびら梅」 | right page, second row, fourth column from the right: 中かげゑびら梅 |

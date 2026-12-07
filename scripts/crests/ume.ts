@@ -28,6 +28,30 @@ export const yaeUme = defineCrest({
   },
 });
 
+export const maruNiYaeUme = defineCrest({
+  id: "maru-ni-yae-ume",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the motif is the package's 八重梅 (yae-ume), drawn from frame 24, left page, second row, fourth column from the right: 八重むめ. In the plain drawing, the crowns of the five front petals are farthest from the centre, at 96 page units. The motif is scaled by 75.7 / 96 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units, leaving 3.5 units of white at the farthest points.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は24コマ、左頁、二段目、右から四列目の「八重むめ」から描いた、このパッケージの「八重梅」です。輪のない絵で中心からいちばん遠いのは手前の五枚の花びらのいちばん外側で、その距離は図の単位で96です。図柄を75.7÷96倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2で、図柄のいちばん外まで3.5の白いすき間を残します。",
+  },
+  name: { en: "Double plum blossom in a circle", ja: "丸に八重梅" },
+  reading: "まるにやえうめ",
+  romaji: "maru ni yae ume",
+  frame: "ring-medium",
+  motifs: yaeUme.motifs,
+  families: [],
+  construction: {
+    en: "The double plum blossom is placed inside a medium ring. The two layers of petals and the short white stamens keep the plain drawing's cut and spacing.",
+    ja: "「八重梅」を中輪の中に収めます。手前と奥の花びらや短い白いしべは、輪のない絵と同じ形と間隔です。",
+  },
+  source: yaeUme.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / R);
+    yaeUme.build(c);
+  },
+});
+
 export const utenaUmebachi = defineCrest({
   id: "utena-umebachi",
   name: { en: "Calyx plum bowl", ja: "うてな梅鉢" },
