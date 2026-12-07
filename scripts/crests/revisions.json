@@ -108,6 +108,7 @@
   "futatsu-tsuru-kohone": [{"revision":1,"version":"0.31.0","hash":"7ef6c6fe10a67b06"}],
   "futo-kutsuwa": [{"revision":1,"version":"0.30.0","hash":"93a2f6ecfe5f48f7"}],
   "futokage-hanabishi": [{"revision":1,"version":"0.32.0","hash":"e03c41466a235a26"}],
+  "futowa": [{"revision":1,"version":"next","hash":"d859629e8084ed83"}],
   "futowa-ni-chochin": [{"revision":1,"version":"0.31.0","hash":"2a3fc2b38a4212f9"}],
   "futowa-ni-choji-giri": [{"revision":1,"version":"0.36.0","hash":"9b7944da3a2800a4"}],
   "futowa-ni-hitotsu-koma": [{"revision":1,"version":"0.31.0","hash":"3540b28072875f5c"}],
