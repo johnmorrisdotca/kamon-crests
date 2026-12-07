@@ -16,6 +16,8 @@ All notable changes to this project are written here. The format follows
 
 - **細輪に四つ稲妻 (`hosowa-ni-yotsu-inazuma`), a variant.** 四つ稲妻 (frame 6, 四ッいなづま) in the package's thin ring, its corners at the ring's white. The book has no four lightning spirals in a ring.
 
+- **中輪に割り亀甲 (`chuwa-ni-wari-kikko`), split tortoise shell in a medium ring.** A tortoise shell cut across its middle stands on the split, a black band, a white line and a thin black line round a window, with half a flower on the split's middle: a hub, a three-lobed top petal and a two-lobed petal either side, parted by white diagonals. Measured from its own cell in frame 40 of the 1892 crest book (中ワニ割きつかう, left page, first row, fourth column from the right).
+
 ## [1.9.0] - 2026-12-07
 
 ### Added

@@ -730,6 +730,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 Crests are measured only from the 1892 crest book, cell by cell as listed here. A few earlier crests were measured, as numbers only, from present-day pictures: those with a cell in the book are being redrawn from it, and those without one are kept for now and listed under "Crests measured from present-day pictures" below. No picture, drawing or outline from any of them is included, and no share-alike material is in the package. Each construction is struck afresh from its circles and lines.
 
+中輪に割り亀甲 (`chuwa-ni-wari-kikko`) was measured from frame 40 of the 1892 crest book (left page, first row, fourth column from the right, 中ワニ割きつかう).
+
 箱亀甲 (`hako-kikko`) was measured from frame 41 of the 1892 crest book (right page, third row, second column from the right, はこきつかう).
 
 三つクルス (`mitsu-kurusu`) was measured from frame 28 of the 1892 crest book (left page, second row, first column from the right, 三ッくるす).

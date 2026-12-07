@@ -5755,7 +5755,10 @@
       ]
     },
     "40-L-1-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "chuwa-ni-wari-kikko"
+      ]
     },
     "40-L-2-1": {
       "status": "held"
@@ -6626,8 +6629,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 891,
-      "missing": 323,
+      "drawn": 892,
+      "missing": 322,
       "held": 82
     },
     "frames": {
@@ -6843,8 +6846,8 @@
       },
       "40": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 6,
+        "drawn": 26,
+        "missing": 5,
         "held": 1
       },
       "41": {
@@ -7301,8 +7304,8 @@
       },
       "40L": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 4,
+        "drawn": 12,
+        "missing": 3,
         "held": 1
       },
       "41R": {
