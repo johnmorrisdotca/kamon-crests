@@ -26,6 +26,8 @@ All notable changes to this project are written here. The format follows
 
 - **丸に三つ輪宝 (`maru-ni-mitsu-rinpo`), a variant.** 三つ輪宝 (frame 13, 三ッりんぼう) in the package's medium ring. In the scaled motif, the tips of the six knobs on the wheel reach the white inside the ring.
 
+- **丸に将棋駒 (`maru-ni-shogi-koma`), a variant.** 将棋駒 (frame 33, 将棋こま) in the package's medium ring. In the scaled motif, the lower outside corner of the visible right side of the piece reaches the white inside the ring.
+
 ## [1.16.0] - 2026-12-08
 
 ### Added

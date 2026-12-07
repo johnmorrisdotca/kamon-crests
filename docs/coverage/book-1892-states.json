@@ -4655,7 +4655,8 @@
     "33-L-3-2": {
       "status": "drawn",
       "crestIds": [
-        "shogi-koma"
+        "shogi-koma",
+        "maru-ni-shogi-koma"
       ]
     },
     "33-L-3-3": {
