@@ -1,6 +1,7 @@
+import { RING_GAP } from "../construct/builder.ts";
 import { R } from "../construct/geo.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
-import { chigaiKuginukiBuild, itowaNiKasaneKuginukiBuild, kuginukiKuzushiBuild } from "./drawn/kuginuki.ts";
+import { KASANE_KUGINUKI_REACH, chigaiKuginukiBuild, itowaNiKasaneKuginukiBuild, kasaneKuginukiBuild, kuginukiKuzushiBuild } from "./drawn/kuginuki.ts";
 import { defineCrest } from "./util.ts";
 
 const READ = "2026-11-27";
@@ -61,4 +62,25 @@ export const itowaNiKasaneKuginuki = defineCrest({
     ja: "細い輪を打ち、その中に、小さな四角い穴のある四角の釘抜を辺を水平と垂直にして置きます。その上に、一回り大きく、小さな菱形の穴のある釘抜を角で立てて重ねます。上の釘抜の縁には細い白を残し、二つの穴が重なるところは、八つ角の小さな白を抜きます。",
   },
   build: itowaNiKasaneKuginukiBuild,
+});
+
+export const maruNiKasaneKuginuki = defineCrest({
+  id: "maru-ni-kasane-kuginuki",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 26, where the book prints its nail pullers, has the layered pair only in a thread ring (糸にかさね釘抜, left page, row 4, the leftmost cell), not in a medium ring. The nail pullers are that cell's, as the package's 糸輪に重ね釘抜 itowa-ni-kasane-kuginuki draws them, unchanged but for their size; the thread ring is replaced by the package's medium ring with the package's white inside it (rule 6), and the upright square's corners, the pair's farthest points, reach 0.79 of the radius, the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の釘抜が並ぶ26コマには、糸輪に入った重ね釘抜（「糸にかさね釘抜」、左頁、四段目、いちばん左）はありますが、中輪に入ったものはありません。釘抜は、このパッケージの「糸輪に重ね釘抜」が描くその図の釘抜で、大きさだけを変えています。糸輪をこのパッケージの中輪（ルール6）に替え、輪の内側の白を残して、いちばん遠い、辺を水平と垂直に置いた四角の角が半径の0.79倍、輪の内側の白に届くようにしています。",
+  },
+  name: { en: "Layered nail pullers in a circle", ja: "丸に重ね釘抜" },
+  reading: "まるにかさねくぎぬき",
+  romaji: "maru ni kasane kuginuki",
+  frame: "ring-medium",
+  motifs: itowaNiKasaneKuginuki.motifs,
+  families: [],
+  aliases: ["layered nail pullers in a ring", "丸に重ね釘抜き"],
+  construction: { en: "The layered nail pullers of the thread-ringed crest, set in a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "糸輪に重ね釘抜と同じ二つの釘抜を、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: itowaNiKasaneKuginuki.source,
+  build(c) {
+    c.precision(3);
+    kasaneKuginukiBuild(c, (c.ring("ring-medium") - RING_GAP) / KASANE_KUGINUKI_REACH);
+  },
 });

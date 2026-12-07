@@ -61,11 +61,13 @@ export const kuginukiKuzushiBuild = (c: Builder): void => {
   interleave(c, [frame(90, 30)], [frame(48, 65)], [frame(90, 30, 1.6)], [frame(48, 65, 1.6)], 0, PART);
 };
 
-/** Two squared nail pullers laid one over the other, one upright and one on its corner, in a thin ring. */
-export const itowaNiKasaneKuginukiBuild = (c: Builder): void => {
-  c.precision(3);
-  c.ring("ring-thin", 96, 9.5);
-  const [upright, hole, corner, eye, paper] = [58, 15, 79, 24, 1.6];
+/** The layered nail pullers: the upright square's half-width and its hole's, the corner one's reach and its hole's, and the white where one lies over the other. */
+const [upright, hole, corner, eye, paper] = [58, 15, 79, 24, 1.6];
+/** How far the layered nail pullers reach from the centre: the corners of the upright square. */
+export const KASANE_KUGINUKI_REACH = upright * Math.SQRT2;
+
+/** Two squared nail pullers laid one over the other, one upright and one on its corner, at `k` of the size they have in the thin ring. */
+export const kasaneKuginukiBuild = (c: Builder, k: number): void => {
   const square = (h: number): V[] => [[-h, h], [h, h], [h, -h], [-h, -h]];
   const diamond = (h: number): V[] => [[0, h], [h, 0], [0, -h], [-h, 0]];
   const edges = (points: V[]): Region => polygon(points);
@@ -75,5 +77,12 @@ export const itowaNiKasaneKuginukiBuild = (c: Builder): void => {
   const front = band(diamond(corner), diamond(eye));
   const behind = band(square(upright), square(hole));
   const clear = band(diamond(corner + gap), diamond(eye - gap));
-  c.fill(PART, toPath(carveWhere(outlines, (p) => front(p) || (behind(p) && !clear(p))), { k: 1 }), "evenodd");
+  c.fill(PART, toPath(carveWhere(outlines, (p) => front(p) || (behind(p) && !clear(p))), { k }), "evenodd");
+};
+
+/** The layered nail pullers in a thin ring. */
+export const itowaNiKasaneKuginukiBuild = (c: Builder): void => {
+  c.precision(3);
+  c.ring("ring-thin", 96, 9.5);
+  kasaneKuginukiBuild(c, 1);
 };
