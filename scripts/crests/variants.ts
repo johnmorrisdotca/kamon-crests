@@ -69,7 +69,7 @@ export const maruNiDakiMyoga = defineCrest({
     en: "The two buds inside a ring about a tenth of the diameter thick, their backs a narrow white line from it.",
     ja: "直径の約10分の1の太さの輪の内側に、二つのつぼみを収め、背中を輪から細い白線一本分だけ離します。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "right page, fourth row, third column counted from the right: だきめうが, drawn inside a ring", ja: "右頁、四段目、右から三列目「だきめうが」（輪に入った形）" }, read: READ_AT, measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "right page, fourth row, third column counted from the right: だきめうが (the plant, with no ring in the cell; set here in the package's ring)", ja: "右頁、四段目、右から三列目「だきめうが」（茗荷の部分。この図に輪はなく、このパッケージの輪に入れています）" }, read: READ_AT, measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
     myogaBuild(c, "ginger", inner - RING_GAP);

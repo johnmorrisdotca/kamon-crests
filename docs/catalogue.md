@@ -162,7 +162,7 @@
 | 233 | `kiku-ichi` | 菊一 | Chrysanthemum and bar | kiku | combination | none | chrysanthemum ×9, bar ×1 | 1773 |
 | 199 | `kiku-sui` | 菊水 | Chrysanthemum on water | kiku | combination | none | chrysanthemum ×9, wave ×1 | 2638 |
 | 213 | `kokumochi-jushi-giku` | 石持ち十四菊 | Fourteen-petal chrysanthemum on a black disc | kiku | combination | none | chrysanthemum ×14, black-disc ×1 | 2380 |
-| 20 | `gosan-no-kiri` | 五三桐 | Paulownia, five-three-five | kiri | base | none | paulownia ×3 | 5788 |
+| 20 | `gosan-no-kiri` *variant* | 五三桐 | Paulownia, five-three-five | kiri | base | none | paulownia ×3 | 5788 |
 | 679 | `agemaki-kiri` | 総角桐 | Paulownia cord knot | kiri | form | none | paulownia ×3 | 2820 |
 | 677 | `chukage-kiri` | 中陰桐 | Mid-shadow paulownia | kiri | form | none | paulownia ×3 | 3443 |
 | 676 | `chukage-oni-kiri` | 中陰鬼桐 | Mid-shadow serrated paulownia | kiri | form | none | paulownia ×3 | 3471 |
@@ -260,7 +260,7 @@
 | 879 | `maru-ni-mukai-cha-no-mi` | 丸に向かい茶の実 | Facing tea fruits in a circle | cha-no-mi | arrangement | ring-medium | tea-fruit ×2 | 2603 |
 | 653 | `rokkaku-cha-no-mi` | 六角茶の実 | Hexagonal tea fruit | cha-no-mi | arrangement | hexagon | tea-fruit ×3 | 1730 |
 | 895 | `itowa-ni-mitsu-ken-cha-no-mi` | 糸輪に三つ剣茶の実 | Three sword tea fruits in a thread ring | cha-no-mi | combination | ring-thread | tea-fruit ×3, sword ×3 | 6626 |
-| 145 | `hitotsu-choji` | 一つ丁子 | One clove | choji | base | none | clove ×1 | 909 |
+| 145 | `hitotsu-choji` *variant* | 一つ丁子 | One clove | choji | base | none | clove ×1 | 909 |
 | 855 | `futowa-ni-tsuru-choji` | 太輪に蔓丁子 | Vine cloves in a thick ring | choji | form | ring-thick | clove ×3 | 5475 |
 | 603 | `mitsu-choji` | 三つ丁子 | Three cloves | choji | count | none | clove ×3 | 2398 |
 | 604 | `sumitate-yotsu-choji` | 隅立て四つ丁子 | Four cloves in a corner-up layout | choji | count | none | clove ×4 | 3224 |
@@ -530,7 +530,7 @@
 | 351 | `mitsu-ireko-itomaki` | 三つ入れ子糸巻 | Three nested thread spools | itomaki | base | none | thread-spool ×3 | 618 |
 | 857 | `maru-ni-mitsu-yose-ito` | 丸に三つ寄せ糸 | Three gathered skeins in a circle | itomaki | arrangement | ring-medium | thread-spool ×3 | 837 |
 | 830 | `mutsu-itomaki` | 六つ糸巻 | Six thread-spool plates | itomaki | arrangement | none | thread-spool ×6 | 2199 |
-| 50 | `uchiwa` | 団扇 | Round fan | uchiwa | base | none | round-fan ×1 | 3013 |
+| 50 | `uchiwa` *variant* | 団扇 | Round fan | uchiwa | base | none | round-fan ×1 | 3013 |
 | 294 | `ha-uchiwa` | 羽団扇 | Feather fan | uchiwa | form | none | round-fan ×1 | 2614 |
 | 259 | `hitotsu-kara-uchiwa` | 一つ唐団扇 | One Chinese round fan | uchiwa | form | none | kara-uchiwa ×1 | 2769 |
 | 768 | `kuwana-uchiwa` | 桑名団扇 | Kuwana round fan | uchiwa | form | none | round-fan ×1 | 9253 |
@@ -644,7 +644,7 @@
 | 466 | `mitsu-jin-zukin` | 三つ陣頭巾 | Three campaign hoods | zukin | base | none | hood ×3 | 2337 |
 | 928 | `itowa-ni-mutsu-zukin` | 糸輪に六つ頭巾 | Six hoods in a thin ring | zukin | count | ring-thin | hood ×6 | 2624 |
 | 467 | `chuwa-ni-hitotsu-zukin` | 中輪に一つ頭巾 | One hood in a medium ring | zukin | arrangement | ring-medium | hood ×1 | 850 |
-| 129 | `suhama` | 州浜 | Sandbar tray | suhama | base | none | sandbar ×1 | 347 |
+| 129 | `suhama` *variant* | 州浜 | Sandbar tray | suhama | base | none | sandbar ×1 | 347 |
 | 421 | `hanagata-suhama` | 花形州浜 | Flower-shaped sandbar tray | suhama | form | none | sandbar ×1 | 944 |
 | 841 | `oboro-suhama` | 朧洲浜 | Soft sandbar tray | suhama | form | none | sandbar ×1 | 389 |
 | 648 | `suhama-kirikuchi` | 州浜切り口 | Cut face of a sandbar tray | suhama | form | none | sandbar ×1 | 2202 |
@@ -832,7 +832,7 @@
 | 818 | `mutsu-kan` | 六つ環 | Six curled bands | kan | count | none | curled-band ×6 | 2280 |
 | 705 | `kan-wa-tsunagi` | 環輪つなぎ | Linked curled bands | kan | arrangement | none | curled-band ×4 | 1135 |
 | 626 | `yotsu-kara-kan-bishi` | 四つ唐環菱 | Lozenge of four Kara bands | kan | arrangement | none | curled-band ×4 | 2023 |
-| 77 | `kikko` | 亀甲 | Tortoise shell | kikko | base | none | tortoise-shell ×1 | 365 |
+| 77 | `kikko` *variant* | 亀甲 | Tortoise shell | kikko | base | none | tortoise-shell ×1 | 365 |
 | 1000 | `chuwa-ni-wari-kikko` | 中輪に割り亀甲 | Split tortoise shell in a medium ring | kikko | form | ring-medium | tortoise-shell ×1, karahana ×1 | 1398 |
 | 525 | `kikko-hanabishi` | 亀甲花菱 | Flower lozenge in a roundel and tortoise shell | kikko | form | hexagon | flower-lozenge ×1 | 1496 |
 | 639 | `sorikata-kikko-kuzushi` | 反り形亀甲崩し | Open curved tortoise shell | kikko | form | none | tortoise-shell ×1 | 2060 |
@@ -851,7 +851,7 @@
 | 481 | `itsutsu-neji-janome` | 五つ捻じ蛇の目 | Five twisted snake's eyes | janome | count | none | snake-eye ×5 | 1143 |
 | 410 | `nanatsu-janome` | 七つ蛇の目 | Seven snake's eyes | janome | count | none | snake-eye ×7 | 1573 |
 | 683 | `ken-ume-janome` | 剣梅蛇の目 | Sword plum snake's eyes | janome | combination | none | snake-eye ×6, sword ×5 | 2268 |
-| 80 | `jumonji` | 十文字 | Plain cross | juji | base | none | cross ×1 | 217 |
+| 80 | `jumonji` *variant* | 十文字 | Plain cross | juji | base | none | cross ×1 | 217 |
 | 984 | `kurusu` | クルス | Floral cross in a ring | juji | form | ring-thin | cross ×1 | 2228 |
 | 995 | `mitsu-kurusu` | 三つクルス | Three-armed floral cross in a ring | juji | form | ring-thin | cross ×1 | 2026 |
 | 496 | `mitsuwari-kurusu` | 三つ割りクルス | Three divided floral crosses | juji | count | none | cross ×3 | 4740 |
@@ -932,8 +932,8 @@
 | 786 | `mitsumori-sangai-bishi` | 三つ盛り三階菱 | Three gathered three-tier lozenges | hishi | arrangement | none | diamond ×3 | 682 |
 | 101 | `sangai-bishi` *variant* | 三階菱 | Three-storey lozenge | hishi | arrangement | none | diamond ×3 | 304 |
 | 102 | `kasane-sangai-bishi` | 重ね三階菱 | Stacked three-storey lozenge | hishi | arrangement | none | diamond ×3 | 395 |
-| 103 | `takeda-bishi` | 武田菱 | Takeda lozenges | hishi | arrangement | none | diamond ×4 | 431 |
-| 127 | `wari-bishi` | 割菱 | Split lozenge | hishi | arrangement | none | diamond ×4 | 406 |
+| 103 | `takeda-bishi` *variant* | 武田菱 | Takeda lozenges | hishi | arrangement | none | diamond ×4 | 431 |
+| 127 | `wari-bishi` *variant* | 割菱 | Split lozenge | hishi | arrangement | none | diamond ×4 | 406 |
 | 104 | `maru-ni-wari-bishi` | 丸に割菱 | Split lozenge in a circle | hishi | frame | ring-medium | diamond ×4 | 558 |
 | 228 | `itsutsu-bishi` | 五つ菱 | Five lozenges | hishi | arrangement | none | diamond ×5 | 510 |
 | 231 | `itsutsu-ishi` | 五つ石 | Five stones | hishi | arrangement | none | diamond ×5 | 354 |
@@ -990,7 +990,7 @@
 | 555 | `komochi-wa` | 子持ち輪 | Ring with child | wa | arrangement | none | plain-ring ×2 | 396 |
 | 536 | `sanju-wa` | 三重輪 | Triple ring | wa | arrangement | none | plain-ring ×3 | 492 |
 | 530 | `kage-wa` | 陰輪 | Outline ring | wa | arrangement | none | plain-ring ×4 | 687 |
-| 115 | `wachigai` | 輪違い | Linked rings | wachigai | base | none | linked-rings ×2 | 658 |
+| 115 | `wachigai` *variant* | 輪違い | Linked rings | wachigai | base | none | linked-rings ×2 | 658 |
 | 270 | `wachigai-ju` | 輪違い十 | Linked-ring cross | wachigai | count | ring-thin | linked-rings ×4 | 1370 |
 | 116 | `maru-ni-wachigai` | 丸に輪違い | Linked rings in a circle | wachigai | frame | ring-medium | linked-rings ×2 | 786 |
 | 267 | `futowa-ni-mitsu-wachigai` | 太輪に三つ輪違い | Three linked rings in a thick circle | wachigai | arrangement | ring-thick | linked-rings ×3 | 1167 |

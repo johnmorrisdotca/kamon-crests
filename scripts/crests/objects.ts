@@ -171,6 +171,10 @@ export const maruNiGohonboneOgi = defineCrest({
 
 export const uchiwa = defineCrest({
   id: "uchiwa",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book prints the ribbed round fan only in a ring, 丸にうちは (frame 26, right page, fourth row, second column from the right), the package's maru-ni-uchiwa; its plain うちは (third row, second column) is another design, a fan with a leafy vine on its paper and no ribs. This is the ringed cell's fan without the ring.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の骨のある団扇は、輪に入った「丸にうちは」（26コマ、右頁、四段目、右から二列目。このパッケージの「丸に団扇」）だけです。同じ頁の「うちは」（三段目、右から二列目）は、紙に葉のついたつるを描いた別の図柄で、骨はありません。この紋は、輪に入った図の団扇を輪なしで描いたものです。",
+  },
   measured: "The ringed round fan of the 1892 crest book (frame 26, 丸にうちは), in units of the radius of its paper: the pivot of the ribs 0.92 below the paper's centre; a handle 0.21 wide between the middles of its two lines (0.24 to their outsides), reaching 0.69 below the pivot; 20 ribs about 6.4 degrees apart, 18 reaching the top of the paper and one more each side below the binding arc, each line 0.03 wide; and the binding arc 0.84 about the pivot. Ours has a paper of 70, the pivot 64 below its centre, a handle 14 wide reaching 48 below the pivot, 20 ribs 6.4 degrees apart, and the arc 58 about the pivot: 0.91, 0.20, 0.69 and 0.83; each rib is a narrow wedge from the pivot, 0.02 wide at the arc and 0.04 at the top of the paper, where the book's lines are even. The book draws in outline; its lines are the white lines here, and the ring is left out.",
   source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "right page, fourth row, second column counted from the right: 丸にうちは (measured, with its ring left out, and drawn with compass and ruler)", ja: "右頁、四段目、右から二列目「丸にうちは」（輪を除いて寸法を測り、コンパスと定規で描いたもの）" }, read: READ },
   name: { en: "Round fan", ja: "団扇" },
@@ -359,6 +363,10 @@ const hexagon = (r: number, a0 = 0): Path => poly(ngonPoints(6, r, a0));
 
 export const kikko = defineCrest({
   id: "kikko",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the cell the book labels 亀甲 (frame 41, right page, second row, second column from the right) has a flower inside the hexagon, the package's kikko-ni-hanabishi, and the book has no plain hexagon. This is a plain geometric construction of that cell's hexagon without the flower.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳で「亀甲」と名のついた図（41コマ、右頁、二段目、右から二列目。このパッケージの「亀甲に花菱」）は六角形の中に花があり、六角形だけの図はありません。この紋は、その図の六角形から花を除き、幾何学の作図だけで描いたものです。",
+  },
   name: { en: "Tortoise shell", ja: "亀甲" },
   reading: "きっこう",
   romaji: "kikkō",

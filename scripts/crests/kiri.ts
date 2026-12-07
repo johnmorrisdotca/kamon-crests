@@ -18,6 +18,10 @@ const MEASURED =
 
 export const gosanNoKiri = defineCrest({
   id: "gosan-no-kiri",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book prints the five-three paulownia only in a ring, 丸に五三きり (frame 38, left page, third row, the leftmost cell), the package's maru-ni-gosan-no-kiri, and on a black disc, 石持五三きり (second row, second column from the right). This is the ringed cell's paulownia without the ring.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の五三桐は、輪に入った「丸に五三きり」（38コマ、左頁、三段目、いちばん左。このパッケージの「丸に五三桐」）と、黒い丸の中の「石持五三きり」（二段目、右から二列目）だけです。この紋は、輪に入った図の桐を輪なしで描いたものです。",
+  },
   name: { en: "Paulownia, five-three-five", ja: "五三桐" },
   reading: "ごさんのきり",
   romaji: "gosan no kiri",

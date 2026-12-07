@@ -16,6 +16,8 @@ All notable changes to this project are written here. The format follows
 
 - **細輪 (`hosowa`) is redrawn from its own cell** in frame 15 of the 1892 crest book (細輪, right page, second row, fourth column from the right): the band is 12 of the 96 radius, a sixteenth of the diameter, as the print's two circles stand, in place of the package's thin-ring weight (a thirtieth), which it had only been compared with. That lighter ring is now the variant 標準細輪 (`hyojun-hosowa`); the 細輪に… crests keep it for their frames.
 
+- **Where nine crests come from.** 武田菱 (`takeda-bishi`), 割菱 (`wari-bishi`), 輪違い (`wachigai`), 十文字 (`jumonji`), 一つ丁子 (`hitotsu-choji`), 五三桐 (`gosan-no-kiri`), 団扇 (`uchiwa`), 州浜 (`suhama`) and 亀甲 (`kikko`) are now marked `origin: "variant"`: the 1892 crest book prints each of them only in a ring or with a flower inside, and each one's variant line names that cell. Their drawings are unchanged.
+
 ### Fixed
 
 - **中輪 (`chuwa`) now names the correct column for 中丸に三つ雁金**: it is the second column from the right on frame 18's right page, not the third.
