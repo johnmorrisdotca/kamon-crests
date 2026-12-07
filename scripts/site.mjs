@@ -165,6 +165,20 @@ const dialog = `<dialog id="detail" class="detail" data-testid="detail" aria-lab
         <div class="variants-row" id="variants" data-testid="variants" role="group" aria-labelledby="variants-title"></div>
         <p class="variants-name" id="variants-name" data-testid="variants-name" aria-hidden="true"></p>
       </section>
+      <section class="similar" id="similar-section" data-testid="similar" aria-labelledby="similar-title">
+        <div class="similar-head">
+          <h3 id="similar-title" tabindex="-1" data-say="similar_link"></h3>
+          <div class="fam-seg similar-modes" id="similar-modes" role="group" data-say-label="similar_by">${["all", "shape", "motif", "frame", "arrangement"].map((mode) => `<button type="button" data-mode="${mode}" aria-pressed="${mode === "all"}" data-say="similar_${mode}"></button>`).join("")}</div>
+          <div class="variants-nav" id="similar-nav">
+            <button type="button" class="fam-button" id="similar-back" data-testid="similar-back" data-say-label="similar_back"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5L5.5 8l4.5 4.5"/></svg></button>
+            <button type="button" class="fam-button" id="similar-on" data-testid="similar-on" data-say-label="similar_on"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5L10.5 8 6 12.5"/></svg></button>
+          </div>
+        </div>
+        <div class="similar-body">
+          <p id="similar-status" class="fam-fine" role="status"></p>
+          <ol class="similar-row" id="similar-list" data-testid="similar-list"></ol>
+        </div>
+      </section>
       <div class="stage">
         <div class="stage-view">
           <div class="stage-pic"><kamon-crest id="detail-crest" data-testid="detail-crest" animate replay="off" loading="eager"></kamon-crest></div>

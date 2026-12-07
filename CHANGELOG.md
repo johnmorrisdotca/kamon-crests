@@ -16,6 +16,8 @@ All notable changes to this project are written here. The format follows
 
 - **丸に土岐桔梗 (`maru-ni-toki-kikyo`), a variant.** 土岐桔梗 (frame 40, 土岐ききやう) in the package's medium ring, its petal tips at the ring's white. The book has no Toki bellflower in a ring.
 
+- A row of the 12 most similar crests sits under the Variants row of the crest card; a choice above it sets what similar means (overall, shape, motif, frame or layout), a tile steps to that crest, and a `?similar=<id>` link opens a crest with that row in view. The `/similar` entry provides ranked neighbours with English and Japanese reasons and scores for any pair. / 家紋カードの「同じ種類の紋」の下に、いちばん似ている12の家紋を並べます。似ている点は総合・形・図柄・枠・配置から選べ、`?similar=<id>` のリンクを開くと、この列が見える位置で家紋が開きます。`/similar` では、順位と日英の理由、任意の二つの家紋の類似度を取得できます。
+
 ## [1.11.0] - 2026-12-08
 
 ### Added

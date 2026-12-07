@@ -19,6 +19,8 @@ import { BUDGET_BYTES, CEILING_BYTES } from "./data-config.ts";
 import { writeCountDocuments } from "./display-counts.mjs";
 import { WORDS } from "../demo/words.js";
 import { writePartsLibrary } from "./parts-library.ts";
+import { writeSimilar } from "./similar-data.ts";
+import { REASONS } from "../src/similar-reasons.ts";
 import { currentOf, hashOf, readLedger, updateLedger, writeLedger } from "./revisions.mjs";
 import type { CrestPartUsage } from "./parts-library.ts";
 
@@ -231,6 +233,7 @@ writeFileSync(
   `${HEADER}import type { Chapter, MotifFamily } from "../manifest.types";\n\n/** The crest books' ${CHAPTERS.length} chapters, in their order. */\nexport const CHAPTER_LIST: readonly Chapter[] = ${JSON.stringify(CHAPTERS)};\n\n/** Every motif family, in the books' order: by chapter, then by the reading of its name. */\nexport const FAMILY_LIST: readonly MotifFamily[] = ${JSON.stringify(familyOrder.map((one) => ({ id: one.id, chapter: one.chapter, ja: one.ja, reading: one.reading, en: one.en, base: one.base })))};\n`,
 );
 writeFileSync("src/data/records.data.ts", `${HEADER}import type { CrestRecord } from "../manifest.types";\n\n/** Every crest's record: names, parts, families, who uses it, and how big its drawing is. */\nexport const RECORDS: readonly CrestRecord[] = ${JSON.stringify(records)};\n`);
+writeSimilar(records, built.map(({ svg }) => svg), libraryUsage);
 
 mkdirSync("docs", { recursive: true });
 await writePartsLibrary(libraryUsage);
@@ -328,6 +331,7 @@ for (const { def } of built) {
   }
 }
 for (const key of Object.keys(WORDS.ja)) row(`demo \`${key}\``, WORDS.ja[key], WORDS.en[key] ?? "");
+for (const reason of REASONS) row(`similarity \`${reason.id}\``, reason.ja, reason.en);
 writeFileSync(
   "docs/strings-ja.md",
   `# Japanese strings in the data

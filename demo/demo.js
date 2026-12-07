@@ -56,6 +56,7 @@ const asked = new URLSearchParams(location.search);
 const pick = (value, allowed, fallback) => (allowed.includes(value) ? value : fallback);
 const initialTab = pick(asked.get("tab"), TABS, "catalogue");
 const browse = BROWSE_TABS.includes(initialTab) ? asked : new URLSearchParams();
+const linkedSimilar = manifest(asked.get("similar") ?? "");
 const state = {
   tab: initialTab,
   by: pick(browse.get("by"), ["score", ...COUNTS], "score"),
@@ -71,10 +72,11 @@ const state = {
   grouped: browse.get("grouped") === "1",
   group: pick(asked.get("group"), ["frame", ...KINDS, "arrangement", "turn"], "plant"),
   release: pick(asked.get("release"), LATEST_RELEASES.map(({ version }) => version), null),
-  open: asked.get("open"),
+  open: linkedSimilar?.id ?? asked.get("open"),
+  similar: linkedSimilar !== null,
 };
-let urlPart = asked.get("part");
-const remember = () => {
+let urlPart = state.similar ? null : asked.get("part");
+const remember = (push = false) => {
   const url = new URL(location.href);
   const query = url.searchParams;
   const put = (key, value, plain) => (value === plain || value === "" || value === null || value === false ? query.delete(key) : query.set(key, value === true ? "1" : value));
@@ -103,9 +105,15 @@ const remember = () => {
   } else if (url.hash.startsWith("#cell-")) {
     url.hash = "";
   }
-  put("open", state.open, null);
+  put("open", state.similar ? null : state.open, null);
+  put("similar", state.similar ? state.open : null, null);
+  if (state.similar) {
+    query.delete("part");
+    query.set("lang", language.lang);
+  }
   shortlist.writeUrl(query);
-  history.replaceState(null, "", url);
+  if (push) history.pushState(null, "", url);
+  else history.replaceState(null, "", url);
 };
 
 const make = (tag, props = {}, ...kids) => {
@@ -545,7 +553,7 @@ const render = () => {
   sayAll();
   colours?.refresh();
   refresh();
-  if (state.open !== null && $("detail").open) fillDetail(state.open, false);
+  if (state.open !== null && $("detail").open) void fillDetail(state.open, { play: false, similar: state.similar });
 };
 
 // ---- The panel that draws one crest ----
@@ -733,21 +741,75 @@ const playDetail = async () => {
   await element.play();
 };
 
-const fillDetail = async (id, play = true) => {
+const similarUrl = (id) => {
+  const url = new URL(location.href);
+  url.searchParams.delete("open");
+  url.searchParams.delete("part");
+  url.searchParams.set("similar", id);
+  url.searchParams.set("lang", language.lang);
+  return url.href;
+};
+const localClick = (event) => event.button === 0 && !event.altKey && !event.ctrlKey && !event.metaKey && !event.shiftKey;
+let detailRequest = 0;
+let similarRequest = 0;
+// The crests most like this one, as a row of tiles under the variants; a tile steps to that crest, and Back steps back.
+let similarBy = "all";
+const paintSimilar = async (record, focus) => {
+  const request = ++similarRequest;
+  const list = $("similar-list");
+  const status = $("similar-status");
+  if (focus) $("similar-title").focus();
+  for (const button of $("similar-modes").querySelectorAll("button")) button.setAttribute("aria-pressed", String(button.dataset.mode === similarBy));
+  status.textContent = list.childElementCount === 0 ? say("similar_loading") : "";
+  const live = () => request === similarRequest && state.open === record.id && $("detail").open;
+  try {
+    const { similarTo } = await import("./dist/similar.js");
+    const neighbours = await similarTo(record.id, { by: similarBy, limit: 12 });
+    if (!live()) return;
+    status.textContent = "";
+    list.replaceChildren(...neighbours.map(({ id, reason }) => {
+      const next = manifest(id);
+      const link = make("a", { className: "vtile", href: similarUrl(id), title: `${nameOf(next)} · ${termName(reason)}` },
+        make("span", { className: "pic" }, crestPicture(next, 52)),
+        make("span", { className: "name", textContent: nameOf(next) }),
+        make("span", { className: "why", textContent: termName(reason) }));
+      link.addEventListener("click", (event) => {
+        if (!localClick(event)) return;
+        event.preventDefault();
+        const keyboard = event.detail === 0;
+        if (keyboard) $("similar-title").focus();
+        void fillDetail(id, { play: false, similar: true, push: true, focus: keyboard });
+      });
+      return make("li", {}, link);
+    }));
+    list.scrollLeft = 0;
+    syncStrip("similar");
+  } catch {
+    if (!live()) return;
+    list.replaceChildren();
+    status.textContent = say("similar_error");
+  }
+};
+
+const fillDetail = async (id, { play = true, similar = false, push = false, focus = false } = {}) => {
   const record = manifest(id);
   if (record === null) return;
+  id = record.id;
+  const request = ++detailRequest;
+  similarRequest += 1;
   detail.id = id;
   detail.part = null;
   detail.view = null;
   state.open = id;
+  state.similar = similar;
   cardExport.update(false);
   cardExport.clear();
   $("detail-shortlist").disabled = true;
   $("detail-shortlist-status").textContent = "";
   $("copied").textContent = "";
-  remember();
+  remember(push);
   const [steps, text] = await Promise.all([crestSteps(id), crestConstruction(id)]);
-  if (state.open !== id) return;
+  if (request !== detailRequest || !$("detail").open) return;
   detail.construction = steps;
   $("detail-shortlist").disabled = false;
   paintShortlist(record.id);
@@ -791,7 +853,7 @@ const fillDetail = async (id, play = true) => {
       const picture = document.createElement("kamon-crest");
       for (const [name, value] of [["crest", one.id], ["size", "52"], ["loading", "eager"], ["label", nameOf(one)]]) picture.setAttribute(name, value);
       tile.append(make("span", { className: "pic" }, picture), make("span", { className: "name", textContent: nameOf(one) }));
-      tile.addEventListener("click", () => void (one.id === detail.id ? null : fillDetail(one.id, true)));
+      tile.addEventListener("click", () => void (one.id === detail.id ? null : fillDetail(one.id)));
       for (const type of ["pointerenter", "focus"]) tile.addEventListener(type, showName(one));
       for (const type of ["pointerleave", "blur"]) tile.addEventListener(type, showName(null));
 
@@ -850,6 +912,7 @@ const fillDetail = async (id, play = true) => {
   $("embed").replaceChildren(...embed.map((line) => make("code", { textContent: line })));
   $("embed-copy").dataset.text = embed[0];
   paintPart();
+  void paintSimilar(record, focus && similar);
   // A link can name the part to show alone (`part=count`: the first chip of that sort, or a chip's own key), once, for the crest it opens.
   const wanted = urlPart;
   urlPart = null;
@@ -859,27 +922,30 @@ const fillDetail = async (id, play = true) => {
 };
 
 // The row of variants scrolls sideways; its two arrows move it a screen at a time, and show only when there is more to see.
-const syncStrip = () => {
-  const strip = $("variants");
+const STRIPS = { variants: "variants", similar: "similar-list" };
+// Called with no name (or as an event handler) for the variants.
+const syncStrip = (which) => {
+  const name = typeof which === "string" ? which : "variants";
+  const strip = $(STRIPS[name]);
   const end = strip.scrollWidth - strip.clientWidth;
-  $("variants-nav").hidden = end <= 1;
-  $("variants-back").disabled = strip.scrollLeft <= 1;
-  $("variants-on").disabled = strip.scrollLeft >= end - 1;
+  if (name === "variants") $(`${name}-nav`).hidden = end <= 1;
+  $(`${name}-back`).disabled = strip.scrollLeft <= 1;
+  $(`${name}-on`).disabled = strip.scrollLeft >= end - 1;
 };
-const moveStrip = (way) => {
-  const strip = $("variants");
+const moveStrip = (way, name = "variants") => {
+  const strip = $(STRIPS[name]);
   strip.scrollBy({ left: way * Math.max(strip.clientWidth * 0.8, 96), behavior: reduced.matches ? "auto" : "smooth" });
 };
 
-const openCrest = async (id) => {
+const openCrest = async (id, options) => {
   stopPreview();
   const dialog = $("detail");
   if (!dialog.open) dialog.showModal();
-  await fillDetail(id, true);
+  await fillDetail(id, options);
 };
 
 const openFromTab = (event, id) => {
-  if (event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  if (!localClick(event)) return;
   event.preventDefault();
   void openCrest(id);
 };
@@ -991,16 +1057,37 @@ const init = () => {
     showTab(TABS[next]);
   });
   $("detail").addEventListener("close", () => {
+    if ($("detail").open) return;
     clearInterval(timer);
     setFull(false);
     state.open = null;
+    state.similar = false;
     remember();
+  });
+  for (const button of $("similar-modes").querySelectorAll("button")) {
+    button.addEventListener("click", () => {
+      similarBy = button.dataset.mode;
+      const record = manifest(state.open ?? "");
+      if (record !== null) void paintSimilar(record, false);
+    });
+  }
+  window.addEventListener("popstate", () => {
+    const params = new URLSearchParams(location.search);
+    const similar = manifest(params.get("similar") ?? "");
+    const record = similar ?? manifest(params.get("open") ?? "");
+    urlPart = similar === null ? params.get("part") : null;
+    if (record === null) $("detail").close();
+    else void openCrest(record.id, { play: false, similar: similar !== null, focus: true });
   });
   $("draw").addEventListener("click", () => void playDetail());
   $("variants").addEventListener("scroll", syncStrip, { passive: true });
   new ResizeObserver(syncStrip).observe($("variants"));
   $("variants-back").addEventListener("click", () => moveStrip(-1));
   $("variants-on").addEventListener("click", () => moveStrip(1));
+  $("similar-list").addEventListener("scroll", () => syncStrip("similar"), { passive: true });
+  new ResizeObserver(() => syncStrip("similar")).observe($("similar-list"));
+  $("similar-back").addEventListener("click", () => moveStrip(-1, "similar"));
+  $("similar-on").addEventListener("click", () => moveStrip(1, "similar"));
   $("draw-part").addEventListener("click", async () => {
     await crestElement().step(-1);
     await crestElement().play();
@@ -1109,7 +1196,7 @@ const init = () => {
     if (event.altKey || event.ctrlKey || event.metaKey || !$("detail").open) return;
     const focused = event.target instanceof HTMLElement ? event.target : null;
     // A field or the scrubber keeps every key; a focused button or link keeps Space (it presses it) but not the arrows.
-    if (focused?.closest("input, select, textarea, [contenteditable]")) return;
+    if (focused?.closest("input, select, textarea, [contenteditable], #similar-section")) return;
     if (event.key === " " && focused?.closest("button, a")) return;
     const n = (detail.view ?? detail.construction)?.steps.length ?? 0;
     const at = crestElement().at;
@@ -1206,6 +1293,6 @@ const init = () => {
   });
   render();
   if (state.tab === "book" && state.open === null) bookPanel.focusCell();
-  if (state.open !== null && manifest(state.open) !== null) void openCrest(state.open);
+  if (state.open !== null && manifest(state.open) !== null) void openCrest(state.open, { play: !state.similar, similar: state.similar, focus: state.similar });
 };
 init();

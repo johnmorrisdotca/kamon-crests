@@ -39,6 +39,39 @@ findCrests({ family: "Tokugawa" });               // the houses that bore it, an
 
 The ids are in `/parts`: `FRAME_IDS`, `MOTIF_IDS` and `ARRANGEMENT_IDS` list them, and `term(id)` looks one up. `motifKind` is `plant`, `animal`, `object`, `shape` or `sky`. Every field that is given must match; a field with several values matches any of them. `motif`, `motifKind`, `count`, `arrangement` and `turn` must match the same motif of a crest, so `{ motif: "crescent", count: 3 }` finds three crescents, not a crescent with three stars. Text is folded: case, accents and macrons, katakana as hiragana, the long-vowel mark `ー` as the vowel it lengthens, spaces and hyphens, so `kikko` finds `Kikkō`, `ともえ` finds `トモエ` and `キキョー` finds `桔梗`. `facets()` counts how many crests have each part, and counts again for a narrowed search, `facets(findCrests({ ring: true }))`: the numbers on a page's chips. `partsOf(record)` lists one crest's parts in reading order.
 
+## Similar crests
+
+Under the Variants row of a crest card, a row of similar crests is always shown. A link such as `?similar=maru-ni-mitsuba-aoi` opens a crest with that row in view. Each result steps to that crest and its own row. In code, pass a result's id back to `similarTo` to take the same step.
+
+```ts
+import { similarTo, similarityBetween } from "@johnmorrisdotca/kamon-crests/similar";
+
+const [first] = await similarTo("maru-ni-mitsuba-aoi", { limit: 1 });
+console.log(first.id, first.score, first.reason.en); // "mitsuba-aoi", 99, "Framed and unframed pair"
+const next = await similarTo(first.id, { by: "shape", limit: 5 });
+const score = await similarityBetween(first.id, "mitsu-tsuru-aoi");
+```
+
+`similarTo` accepts the same loose and renamed ids as `crestId`. It returns up to 24 neighbours with an integer score and a reason with an id and English and Japanese labels. The modes are `all` (default), `shape`, `motif`, `frame` and `arrangement`. Each mode uses its own score on a 0–100 scale, with ties broken by the weighted score and then catalogue order. An unknown id gives an empty list. `similarityBetween` looks up the weighted score for any two crests in either order, including pairs outside the lists. A crest compared with itself scores 100. Unknown ids give `null`.
+
+### How the ranking works
+
+`pnpm data` evaluates each unordered pair using the package's records and finished drawings. Both book crests and variants take part. The weights below are percentage points in the `all` score.
+
+| Feature | Weight | How it is compared |
+| --- | ---: | --- |
+| Silhouette | 36 | The filled SVG on its original page, rasterized at 48 × 48 pixels with four samples per pixel. The silhouette score is 50% overlap of ink in an 8 × 8 grid, 15% ink density in eight rings, 15% ink density in twelve sectors, 10% radial profile (each ring's share of total ink) and 10% low-order moments. Each overlap divides the sum of the smaller bin values by the sum of the larger ones. The moment comparison uses one minus the mean absolute difference of the two centroid coordinates and the three second moments of ink about the page centre. |
+| Motif family and parts | 32 | Within this score, 55% is for the same motif family (such as 葵, 桐 or 梅), 30% for the same first motif in the record and 15% for part overlap. Part overlap is the number of shared motif ids divided by the number of distinct motif ids in both records. When both use the [geometric parts library](../parts-library.md), 75% of the overlap comes from motif ids and 25% from the same ratio for reusable parts. |
+| Frame | 8 | An exact match scores 1, including two unframed crests. Different ring widths such as 丸に and 糸輪 score 0.6. A leading 石持 in the name identifies a solid disc. Other pairs of frame types score 0. |
+| Main motif count | 6 | The smaller count divided by the larger count, using the first motif in each record. |
+| Arrangement | 10 | Uses the parts index's arrangement for the first motif. If either crest has a named layout, 35% comes from the parts index and 65% from matching the named layout. Names identify 三つ盛り, 輪違い, 割り, 向かい and 抱き. For a turning 巴, the direction field identifies the swirl layout, and both directions share it. |
+| Symmetry | 4 | Half for the same rotational order and half for agreement on whether there is a mirror axis, from the construction statistics. |
+| Fill and outline | 4 | Matches named forms in the catalogue: solid, 陰 outline, 中陰 part-outline, 陰陽 mixed or 地抜き・白抜き cut out. Motifs named 石持 on a solid disc count as cut out. |
+
+The weighted score is rounded to an integer, up to 97 for distinct crests. A frame variant and the unframed twin named in its record score 99, putting that twin first for the framed crest. A book crest named for a frame and another crest (丸に左三つ巴 and 左三つ巴, 木瓜に梅鉢 and 梅鉢) scores 98, so the crest named with and without its frame comes next. Their reasons are "Framed and unframed pair" and "Names differ only by the frame": neither says the motif is drawn the same way in both, since a ringed crest's motif is often drawn smaller or differently. Any other reason describes one feature the two share. These scores describe the catalogue's drawings and parts.
+
+Each ranking mode loads its own file. Browsing with `similarTo` loads no pair table. The main import carries no similarity data. The ranked entries use three bytes per match before base64 encoding, and the pair table uses one byte per unordered pair. At 994 crests each ranking file is about 96 KiB (36–58 KiB gzipped). The separate pair table is about 647 KiB (405 KiB gzipped).
+
 ## Families and the books' order
 
 The crest books do not list crests by id. They set them in chapters (plants, animals, nature and sky, objects, buildings, patterns and shapes, characters), the families in a chapter by the reading of their name (桔梗, then 菊, then 桐), and in a family the plain crest first and its variants after it. The package keeps that order, and every record says where it stands:
