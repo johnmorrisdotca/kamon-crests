@@ -1275,7 +1275,7 @@
   {"frame": 45, "page": "R", "row": 3, "col": 2, "label": "六文銭", "name": "六文銭", "reading": "ろくもんせん", "family": "銭", "labelConfidence": "sure", "ourId": "roku-mon-sen"},
   {"frame": 45, "page": "R", "row": 3, "col": 3, "label": "せきちく", "name": "石竹", "reading": "せきちく", "family": "石竹", "labelConfidence": "sure", "ourId": null},
   {"frame": 45, "page": "R", "row": 3, "col": 4, "label": "三ッワリ石竹", "name": "三つ割り石竹", "reading": "みつわりせきちく", "family": "石竹", "labelConfidence": "sure", "ourId": null},
-  {"frame": 45, "page": "R", "row": 4, "col": 1, "label": "楓□", "name": null, "reading": null, "family": "楓", "labelConfidence": "unsure", "ourId": null},
+  {"frame": 45, "page": "R", "row": 4, "col": 1, "label": "楓きり", "name": "楓桐", "reading": "かえできり", "family": "楓", "labelConfidence": "likely", "ourId": null},
   {"frame": 45, "page": "R", "row": 4, "col": 2, "label": "四文銭", "name": "四文銭", "reading": "しもんせん", "family": "銭", "labelConfidence": "sure", "ourId": null},
   {"frame": 45, "page": "R", "row": 4, "col": 3, "label": "丸に石竹", "name": "丸に石竹", "reading": "まるにせきちく", "family": "石竹", "labelConfidence": "sure", "ourId": null},
   {"frame": 45, "page": "R", "row": 4, "col": 4, "label": "のぞき石竹", "name": "覗き石竹", "reading": "のぞきせきちく", "family": "石竹", "labelConfidence": "sure", "ourId": null},
