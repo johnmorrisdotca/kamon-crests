@@ -521,6 +521,33 @@ export const hitotsuMatsu = defineCrest({
   },
 });
 
+/** How far 一つ松's farthest points, the corners of its trunk's foot, reach from the centre, in the page's units, as the plain crest draws them with its reach at 96. */
+const HITOTSU_MATSU_REACH = 95.73;
+
+export const maruNiHitotsuMatsu = defineCrest({
+  id: "maru-ni-hitotsu-matsu",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frames 30 and 31, where the book prints its pines, have the one pine alone (一ツまつ, frame 30, left page, second row, second column from the right) and ring three pines (中ワニ三ッ松, the same page, second row, third column from the right), a three-tiered pine (丸に三がい松, the same page, fourth row, second column from the right) and one pine needle (丸ニ一ッまつ葉, frame 31, right page, fourth row, second column from the right), but never the one pine. The pine is the package's 一つ松 hitotsu-matsu, measured from that 一ツまつ cell, drawn smaller, set in the package's medium ring with the package's white inside it (rule 6). Its farthest points are the corners of its trunk's foot, 95.73 from the centre where the layout circle's radius is 96; the ends of its crown reach a little less, about 95.57. Scaled to 0.79 of the radius, the foot's corners meet the ring's white, at 75.70, and the crown's ends stop just inside it, at 75.57. The pine keeps the plain crest's place, a little below the ring's centre, as it stands in its own cell (frame 30, left page, second row, second column from the right); the ringed pine-needle cell is another motif and sets nothing of where the pine stands.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の松が並ぶ30コマと31コマには、一つ松だけの図（「一ツまつ」、30コマ、左頁、二段目、右から二列目）はありますが、輪に入っているのは、三本の松（「中ワニ三ッ松」、同じ頁、二段目、右から三列目）、三階松（「丸に三がい松」、同じ頁、四段目、右から二列目）、一本の松葉（「丸ニ一ッまつ葉」、31コマ、右頁、四段目、右から二列目）で、一つ松を輪に入れた図はありません。松は、紋帳の「一ツまつ」のコマから測った、このパッケージの「一つ松」です。小さくして、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。図の円の半径を96とすると、いちばん遠いのは幹の根元の角で、中心から95.73です。松葉の茂みの端は、それより少し内側の約95.57です。これを半径の0.79倍まで縮め、根元の角が輪の内側の白に接し（75.70）、茂みの端はその少し内側（75.57）に収まるようにしています。松の位置は、一つ松のコマ（30コマ、左頁、二段目、右から二列目）のとおり、輪の中心より少し下です。31コマの輪に入った松葉の図は別の図柄なので、松の位置はそこから決めていません。",
+  },
+  name: { en: "One pine in a circle", ja: "丸に一つ松" },
+  reading: "まるにひとつまつ",
+  romaji: "maru ni hitotsu matsu",
+  frame: "ring-medium",
+  motifs: [{ motif: "pine", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["丸に一ツ松", "ringed pine"],
+  construction: {
+    en: "The one pine, a crown of five scallops over an arched branch and a short trunk, scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.",
+    ja: "五つの丸い山がある松葉の茂みと、弓なりの枝と、短い幹でできた一つ松を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。",
+  },
+  source: hitotsuMatsu.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    matsuBuild(c, "pine", (R * (inner - RING_GAP)) / HITOTSU_MATSU_REACH);
+  },
+});
+
 export const hitotsuChoji = defineCrest({
   id: "hitotsu-choji",
   variantSource: {

@@ -1607,7 +1607,8 @@
     "15-R-3-2": {
       "status": "drawn",
       "crestIds": [
-        "hana-warabi"
+        "hana-warabi",
+        "maru-ni-hana-warabi"
       ]
     },
     "15-R-3-3": {
@@ -3063,7 +3064,8 @@
     "24-R-2-3": {
       "status": "drawn",
       "crestIds": [
-        "edo-nadeshiko"
+        "edo-nadeshiko",
+        "maru-ni-edo-nadeshiko"
       ]
     },
     "24-R-2-4": {
@@ -4146,7 +4148,8 @@
     "30-L-2-2": {
       "status": "drawn",
       "crestIds": [
-        "hitotsu-matsu"
+        "hitotsu-matsu",
+        "maru-ni-hitotsu-matsu"
       ]
     },
     "30-L-2-3": {
@@ -6400,7 +6403,8 @@
     "44-L-2-2": {
       "status": "drawn",
       "crestIds": [
-        "kara-mokko"
+        "kara-mokko",
+        "maru-ni-kara-mokko"
       ]
     },
     "44-L-2-3": {

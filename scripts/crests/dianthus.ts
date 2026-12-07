@@ -67,6 +67,34 @@ export const edoNadeshiko = defineCrest({
   build: drawn.edoNadeshikoBuild,
 });
 
+/** How far 江戸撫子's petals reach from the centre, in the page's units, as the plain crest draws them. */
+const EDO_NADESHIKO_REACH = 95;
+
+export const maruNiEdoNadeshiko = defineCrest({
+  id: "maru-ni-edo-nadeshiko",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 24, where the book prints its pinks, has the Edo pink alone (江戸なでしこ, right page, second row, third column from the right) and rings only a spray of pinks with leaves, in a thin ring (なでしこ丸, right page, first row, third column from the right), not the Edo pink. The flower is the package's 江戸撫子 edo-nadeshiko, measured from that 江戸なでしこ cell, drawn smaller, set in the package's medium ring with the package's white inside it (rule 6). Its petals, which reach 95 from the centre where the layout circle's radius is 96, are scaled to 0.79 of the radius, so they meet the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の撫子が並ぶ24コマには、江戸撫子だけの図（「江戸なでしこ」、右頁、二段目、右から三列目）はありますが、輪に入っているのは、細い輪の中の、葉のついた撫子の枝（「なでしこ丸」、右頁、一段目、右から三列目）だけで、江戸撫子を輪に入れた図はありません。花は、紋帳の「江戸なでしこ」のコマから測った、このパッケージの「江戸撫子」です。小さくして、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。図の円の半径を96とすると、花びらは中心から95まで届きます。この花びらを、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。",
+  },
+  name: { en: "Edo pink in a circle", ja: "丸に江戸撫子" },
+  reading: "まるにえどなでしこ",
+  romaji: "maru ni edo nadeshiko",
+  frame: "ring-medium",
+  motifs: [{ motif: "dianthus", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["丸に江戸なでしこ"],
+  construction: {
+    en: "The Edo pink of five pointed, toothed petals, scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.",
+    ja: "先がとがって縁に刻みのある五枚の花びらをもつ江戸撫子を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。",
+  },
+  source: edoNadeshiko.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / EDO_NADESHIKO_REACH);
+    drawn.edoNadeshikoBuild(c);
+  },
+});
+
 export const nadeshikoNoMaru = defineCrest({
   id: "nadeshiko-no-maru",
   name: { en: "Pink in a ring", ja: "撫子の丸" },

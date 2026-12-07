@@ -2,9 +2,9 @@
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
 import {
-  DEG, carve, circleCircle, disc, mirrored, onCircle, reversedRun, shortArc, thickArc, thickSeg, toPath,
+  DEG, carve, carveWhere, circleCircle, disc, mirrored, onCircle, reversedRun, seg, shortArc, thickArc, thickSeg, toPath, vdist,
 } from "../../construct/compass.ts";
-import type { Circle, Region, V } from "../../construct/compass.ts";
+import type { Circle, Piece, Region, V } from "../../construct/compass.ts";
 import { PAPER } from "../library/part.ts";
 
 const uprightBracken = (): Region[] => {
@@ -28,21 +28,59 @@ export const mitsuTachiWarabiBuild = (c: Builder): void => {
   for (const at of places) c.fill("bracken", toPath(frond, { k: 0.95, at }));
 };
 
-/** Two rounded fern fronds curl around a small central joint. */
+// 花蕨, measured from its cell (frame 15, right page, third row, second column from the right) at 0.589 of a unit to a cell
+// pixel, the cloud's half-width of 159.5 pixels made 94. The cell's halves and quarters are made exactly equal (rule 16).
+const CLOUD: Circle[] = [
+  { c: [22.5, 0], r: 71.5 }, { c: [-22.5, 0], r: 71.5 }, { c: [0, 51], r: 36 }, { c: [0, -51], r: 36 },
+  { c: [41, 22.5], r: 47 }, { c: [-41, 22.5], r: 47 }, { c: [41, -22.5], r: 47 }, { c: [-41, -22.5], r: 47 },
+];
+const LOOP_X = 47;
+const BAND = { outer: 42, inner: 34 };
+const CURL_TURN = 30 * DEG;
+const CURL = { at: 27, outer: 15, inner: 7 };
+const HEAD = { c: [71, 7] as V, r: 6 };
+const HOOK = { at: 3, turn: -41 * DEG, r: 3.5 };
+const PARTING = 1.2;
+const HEART = { white: 15, black: 12.5 };
+const BAR = { half: 4.5, end: 36 };
+const STALK = { half: 2.4, end: 32 };
+
+/** Two fern loops, each a white band ending in two curled heads, around a black heart with white bars, in a four-lobed cloud. */
 export const hanaWarabiBuild = (c: Builder): void => {
   c.precision(3);
-  const body: Region[] = [disc([-45, -2], 49), disc([45, -2], 49), disc([0, 43], 36), disc([0, -43], 36)];
-  const side: Region[] = [
-    thickArc([44, 0], 35, 2.9, -139 * DEG, 139 * DEG),
-    thickArc([73, 9], 6, 2.55, 27 * DEG, 245 * DEG),
-    thickArc([73, -9], 6, 2.55, -245 * DEG, -27 * DEG),
-    thickSeg([11, 0], [36, 0], 2.35),
+  const curlCentre = onCircle([LOOP_X, 0], CURL.at, CURL_TURN);
+  const hookCentre = onCircle(curlCentre, HOOK.at, HOOK.turn);
+  const quarters = (v: V): V[] => [v, [-v[0], v[1]], [v[0], -v[1]], [-v[0], -v[1]]];
+  const loops: V[] = [[LOOP_X, 0], [-LOOP_X, 0]];
+  const edges: Piece[] = [
+    ...CLOUD.flatMap(({ c: at, r }) => disc(at, r)),
+    ...disc([0, 0], HEART.white), ...disc([0, 0], HEART.black),
+    ...loops.flatMap((at) => [...disc(at, BAND.outer), ...disc(at, BAND.inner), ...disc([at[0] < 0 ? -BAR.end : BAR.end, 0], BAR.half)]),
+    ...quarters(curlCentre).flatMap((at) => [...disc(at, CURL.outer), ...disc(at, CURL.inner)]),
+    ...quarters(HEAD.c).flatMap((at) => disc(at, HEAD.r)),
+    ...quarters(hookCentre).flatMap((at) => disc(at, HOOK.r)),
+    ...[STALK.end, -STALK.end].flatMap((y) => disc([0, y], STALK.half)),
+    ...[BAR.half, -BAR.half, PARTING, -PARTING].map((y) => seg([-100, y], [100, y])),
+    ...[STALK.half, -STALK.half].map((x) => seg([x, -100], [x, 100])),
   ];
-  const opposite = side.map((piece) => reversedRun(piece.map(mirrored)));
-  const centre = [disc([0, 0], 13.0), thickSeg([0, 19], [0, 27], 2.35), thickSeg([0, -19], [0, -27], 2.35)];
+  const white = ([px, py]: V): boolean => {
+    const x = Math.abs(px);
+    const y = Math.abs(py);
+    const r = Math.hypot(x, y);
+    if (r < HEART.black) return false;
+    if (r < HEART.white) return true;
+    if ((x < STALK.half && y < STALK.end) || vdist([x, y], [0, STALK.end]) < STALK.half) return true;
+    if ((y < BAR.half && x < BAR.end) || vdist([x, y], [BAR.end, 0]) < BAR.half) return true;
+    const fromLoop = vdist([x, y], [LOOP_X, 0]);
+    if (Math.atan2(y, x - LOOP_X) >= CURL_TURN) return fromLoop >= BAND.inner && fromLoop < BAND.outer;
+    if (y < PARTING || vdist([x, y], hookCentre) < HOOK.r) return false;
+    const fromCurl = vdist([x, y], curlCentre);
+    return (x >= curlCentre[0] && fromCurl >= CURL.inner && fromCurl < CURL.outer) || vdist([x, y], HEAD.c) < HEAD.r;
+  };
+  const inCloud = (p: V): boolean => CLOUD.some(({ c: at, r }) => vdist(p, at) < r);
   c.guideCircle(C0, 96);
-  c.guideLine([100, 21], [100, 179]);
-  c.fill("bracken", toPath([...carve(body, [...side, ...opposite, ...centre]), disc([0, 0], 10.1)], { k: 1 }));
+  c.guideLine([100, 4], [100, 196]);
+  c.fill("bracken", toPath(carveWhere(edges, (p) => inCloud(p) && !white(p)).map(reversedRun), { k: 1 }), "evenodd");
 };
 
 /** Three rooted fern pairs point inwards from three curling sectors of the rim. */
