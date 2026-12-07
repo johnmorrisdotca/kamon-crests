@@ -11265,6 +11265,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 22 guides, 3 shapes, 31 steps.
 
+## Stacked three-storey lozenge in a circle · 丸に重ね三階菱 (`maru-ni-kasane-sangai-bishi`)
+
+A medium ring encloses the stacked three-storey lozenge. The three unequal lozenges keep their common upright axis and the parallel gaps between them.
+
+「重ね三階菱」を中輪の中に収めます。大きさの異なる三つの菱を同じ縦の線にそろえ、重なりには元の絵と同じように平行なすき間を残します。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, left page, first row, second column from the right: 重ね三がいひし (左頁、一段目、右から二列目「重ね三がいひし」); public domain (保護期間満了); read 2026-12-08.
+
+Variant: No cell of its own in the 1892 crest book: the motif is the package's 重ね三階菱 (kasane-sangai-bishi), drawn from frame 43, left page, first row, second column from the right: 重ね三がいひし. In the plain drawing, the side corners of the lowest lozenge are farthest from the centre, at 96 page units. The motif is scaled by 75.7 / 96 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units, leaving 3.5 units of white at the farthest points. (1892年の紋帳に、この紋そのものの図はありません。図柄は43コマ、左頁、一段目、右から二列目の「重ね三がいひし」から描いた、このパッケージの「重ね三階菱」です。輪のない絵で中心からいちばん遠いのはいちばん下の菱の左右の角で、その距離は図の単位で96です。図柄を75.7÷96倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2で、図柄のいちばん外まで3.5の白いすき間を残します。)
+
+24 guides, 4 shapes, 37 steps.
+
 ## Takeda lozenges · 武田菱 (`takeda-bishi`)
 
 A lozenge three wide to two high, cut into four like lozenges by a narrow white cross that runs parallel to its sides.

@@ -12,6 +12,8 @@ All notable changes to this project are written here. The format follows
 
 - **丸に雪持ち根笹 (`maru-ni-yukimochi-ne-zasa`), a variant.** 雪持ち根笹 (frame 38, ゆきもち根さゝ) in the package's medium ring. In the scaled motif, the two outer lobes of the snow cap reach the white inside the ring.
 
+- **丸に重ね三階菱 (`maru-ni-kasane-sangai-bishi`), a variant.** 重ね三階菱 (frame 43, 重ね三がいひし) in the package's medium ring. In the scaled motif, the side corners of the lowest lozenge reach the white inside the ring.
+
 ## [1.16.0] - 2026-12-08
 
 ### Added

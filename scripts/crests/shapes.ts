@@ -463,6 +463,30 @@ export const kasaneSangaiBishi = defineCrest({
   },
 });
 
+export const maruNiKasaneSangaiBishi = defineCrest({
+  id: "maru-ni-kasane-sangai-bishi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the motif is the package's 重ね三階菱 (kasane-sangai-bishi), drawn from frame 43, left page, first row, second column from the right: 重ね三がいひし. In the plain drawing, the side corners of the lowest lozenge are farthest from the centre, at 96 page units. The motif is scaled by 75.7 / 96 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units, leaving 3.5 units of white at the farthest points.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は43コマ、左頁、一段目、右から二列目の「重ね三がいひし」から描いた、このパッケージの「重ね三階菱」です。輪のない絵で中心からいちばん遠いのはいちばん下の菱の左右の角で、その距離は図の単位で96です。図柄を75.7÷96倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2で、図柄のいちばん外まで3.5の白いすき間を残します。",
+  },
+  name: { en: "Stacked three-storey lozenge in a circle", ja: "丸に重ね三階菱" },
+  reading: "まるにかさねさんがいびし",
+  romaji: "maru ni kasane sangai-bishi",
+  frame: "ring-medium",
+  motifs: kasaneSangaiBishi.motifs,
+  families: [],
+  construction: {
+    en: "A medium ring encloses the stacked three-storey lozenge. The three unequal lozenges keep their common upright axis and the parallel gaps between them.",
+    ja: "「重ね三階菱」を中輪の中に収めます。大きさの異なる三つの菱を同じ縦の線にそろえ、重なりには元の絵と同じように平行なすき間を残します。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "left page, first row, second column from the right: 重ね三がいひし", ja: "左頁、一段目、右から二列目「重ね三がいひし」" }, read: "2026-12-08", measured: true },
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / R);
+    kasaneSangaiBishi.build(c);
+  },
+});
+
 export const yukiwa = defineCrest({
   id: "yukiwa",
   measured: "Measured from the book's cell, in its pixels about the middle of the ring, the outer line's outer edge reaching 160 at the highest bump and 143 to 150 at the notches, and the band 17 across from the outer edge of the outer line to the middle of the inner line, 0.11 of the reach of 155. The print is by hand and uneven: six ears stand round at 60 degrees, a few degrees turned from the symmetric places, and between two ears the line rises and falls in bumps, a small one half way between and a big one at each ear. Fitted to the cell's two lines with the ears at 60 degrees, the drawing has a big bump of 63 about 35 out and a small one of 27 about 73 out, a band 11 wide, and in each ear a round curl of 13 about 81 out (its inner end 106 pixels from the middle, 68 in the drawing's units) holding a white drop of 5 about 84 out whose point runs out to the band.",

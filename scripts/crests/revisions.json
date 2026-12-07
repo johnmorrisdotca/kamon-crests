@@ -520,6 +520,7 @@
   "maru-ni-karigane": [{"revision":1,"version":"0.29.0","hash":"f1a2170eda4c02ee"}],
   "maru-ni-kasa": [{"revision":1,"version":"0.35.0","hash":"36211cc7517e907f"}],
   "maru-ni-kasane-kuginuki": [{"revision":1,"version":"1.10.0","hash":"e2ac59a1441f157b"}],
+  "maru-ni-kasane-sangai-bishi": [{"revision":1,"version":"next","hash":"462938189851f6a1"}],
   "maru-ni-katabami": [{"revision":1,"version":"0.16.0","hash":"4e918d177195cd06"}],
   "maru-ni-ken-hanabishi": [{"revision":1,"version":"0.23.0","hash":"506d4c5976bfc9ad"}],
   "maru-ni-ken-katabami": [{"revision":1,"version":"0.23.0","hash":"173e651b11eb97e6"}],
