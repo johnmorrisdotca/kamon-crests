@@ -16,6 +16,8 @@ All notable changes to this project are written here. The format follows
 
 - **割り花菱 (`wari-hanabishi`) is redrawn from frame 9** of the 1892 crest book. Fine divisions separate the side petals from the middle lobes, and curved closures carry the side petals out to the corners.
 
+- **三つ三味駒 (`mitsu-shamigoma`) is redrawn from frame 33** of the 1892 crest book. The lower pair meets at the foot, with a broad pointed opening between the two bridges.
+
 ## [1.16.0] - 2026-12-08
 
 ### Added

@@ -687,7 +687,7 @@
   "mitsu-oni-kiri": [{"revision":1,"version":"1.7.0","hash":"6cc4158a5e6ea647"}],
   "mitsu-rinpo": [{"revision":1,"version":"0.37.0","hash":"bae1fc641637213c"}],
   "mitsu-ryugo": [{"revision":1,"version":"0.31.0","hash":"3b66be19d34d511e"}],
-  "mitsu-shamigoma": [{"revision":1,"version":"0.31.0","hash":"29c549516ab1b2c0"}],
+  "mitsu-shamigoma": [{"revision":1,"version":"0.31.0","hash":"29c549516ab1b2c0"},{"revision":2,"version":"next","hash":"abc936079c5ce196"}],
   "mitsu-shippo-tsunagi-wachigai": [{"revision":1,"version":"0.29.0","hash":"cb396ebfaf8fe12c"}],
   "mitsu-tabane-noshi": [{"revision":1,"version":"0.31.0","hash":"facf058bead4c1f8"}],
   "mitsu-tachi-omodaka": [{"revision":1,"version":"0.26.0","hash":"bdc10d977ed0ad22"}],

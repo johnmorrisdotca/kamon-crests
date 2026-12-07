@@ -480,7 +480,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 中輪に三つ玉 (`chuwa-ni-mitsu-tama`) was measured from frame 21 of the 1892 crest book (left page, first row, third column from the right).
 五徳 (`gotoku`) was measured from frame 33 of the 1892 crest book (left page, second row, second column from the right).
-三つ三味駒 (`mitsu-shamigoma`) was measured from frame 33 of the 1892 crest book (left page, fourth row, third column from the right).
+三つ三味駒 (`mitsu-shamigoma`) was measured from frame 33 of the 1892 crest book (left page, fourth row, third column from the right: 三ッ三味こま), read again on 2026-12-08 for the redraw.
 隅切り角に二つ瓶子 (`sumikiri-kaku-ni-futatsu-heishi`) was measured from frame 10 of the 1892 crest book (left page, second row, third column from the right).
 紐付き鼓 (`himotsuki-tsuzumi`) was measured from frame 22 of the 1892 crest book (right page, third row, third column from the right).
 
