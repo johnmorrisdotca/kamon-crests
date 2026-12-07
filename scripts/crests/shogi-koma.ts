@@ -27,8 +27,8 @@ const SHOGI_KOMA_REACH = 94.21;
 export const maruNiShogiKoma = defineCrest({
   id: "maru-ni-shogi-koma",
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: the motif is the package's 将棋駒 (shogi-koma), drawn from frame 33, left page, third row, second column from the right: 将棋こま. In the plain drawing, the lower outside corner of the visible right side of the piece is farthest from the centre, at 94.21 page units. The motif is scaled by 75.7 / 94.21 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units, leaving 3.5 units of white at the farthest points.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は33コマ、左頁、三段目、右から二列目の「将棋こま」から描いた、このパッケージの「将棋駒」です。輪のない絵で中心からいちばん遠いのは駒の右側面の外側の下の角で、その距離は図の単位で94.21です。図柄を75.7÷94.21倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2で、図柄のいちばん外まで3.5の白いすき間を残します。",
+    en: "No cell of its own in the 1892 crest book: the motif is the package's 将棋駒 (shogi-koma), drawn from frame 33, left page, third row, second column from the right: 将棋こま. In the plain drawing, the lower outside corner of the visible right side of the piece is farthest from the centre, at 94.21 page units. The motif is scaled by 75.7 / 94.21 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units, leaving 3.5 units of white at the farthest points. It is not the standard-width form of the book's one ringed shogi piece, 太ワニ一ッこま (frame 33, left page, first row, third column from the right), which is a different piece, a flat tile marked と, and is already in the package as 太輪に一つ駒 (futowa-ni-hitotsu-koma) at the book's own ring width.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は33コマ、左頁、三段目、右から二列目の「将棋こま」から描いた、このパッケージの「将棋駒」です。輪のない絵で中心からいちばん遠いのは駒の右側面の外側の下の角で、その距離は図の単位で94.21です。図柄を75.7÷94.21倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2で、図柄のいちばん外まで3.5の白いすき間を残します。紋帳に一つだけある輪に入った将棋の駒「太ワニ一ッこま」（33コマ、左頁、一段目、右から三列目）は、「と」と書いた平らな別の駒で、紋帳の輪の太さのまま「太輪に一つ駒」（futowa-ni-hitotsu-koma）としてすでにあります。この紋はその駒を標準の太さの輪に入れ直したものではありません。",
   },
   name: { en: "Shogi piece in a circle", ja: "丸に将棋駒" },
   reading: "まるにしょうぎごま",
