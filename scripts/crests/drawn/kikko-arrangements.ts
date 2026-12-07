@@ -24,6 +24,7 @@ export function mitsuyoriKikkoMochiBuild(c: Builder): void {
   for (const angle of [0, 120, 240]) {
     const centre = polar(48, angle);
     const tile = hexagon(46.8, centre);
+    c.stepRound(46.8, centre);
     c.guidePath(tile);
     c.guideCircle(centre, 16);
     c.fill("tortoise-shell", tile.join(circle(centre, 16)), "evenodd");
@@ -159,4 +160,117 @@ export function hakoKikkoBuild(c: Builder): void {
   c.guideCircle(C0, hubIn);
   c.fill("karahana", toPath([disc([0, 0], hubIn)], { k: 1 }));
   for (const turn of [0, 90, 180, 270]) c.fill("karahana", toPath(petal, { k: 1, turn }));
+}
+
+export const CHUWA_NI_WARI_KIKKO = {
+  cut: -31.9, bar: 1.15, slope: 0.43, outer: [86.3, 68.1], channel: [57.7, 45.2], line: [49.8, 38.3], thin: 2.3,
+  hub: [10.8, 13.1], parting: 2.3, stamen: [2.55, 24.75, 4.4, 1.85, 21.9],
+  flick: { tip: [0.6, 35.6], base: [-6.5, 1.7, 29.7], tail: [-5.7, 29, -15.1, 25.6, 1.28] },
+  top: { core: 33, lobe: [33.2, 9.05], side: [26, 26.7, 10.5] }, side: { core: 31.3, lobe: [14, 26.7, 8.5] },
+} as const;
+
+export function chuwaNiWariKikkoBuild(c: Builder): void {
+  const s = CHUWA_NI_WARI_KIKKO;
+  c.precision(3);
+  c.ring("ring-medium");
+  const far = 400;
+  const o: V = [0, s.cut];
+  const at = (x: number, y: number): V => [x, s.cut + y];
+  const dir = (deg: number): V => [Math.cos(deg * DEG), Math.sin(deg * DEG)];
+  const cross = (u: V, p: V): number => u[0] * p[1] - u[1] * p[0];
+  // The full-length line along `u` through `p`, moved `off` to its left.
+  const along = (u: V, p: V, off = 0): Piece => {
+    const q = vadd(p, [-u[1] * off, u[0] * off]);
+    return seg(vsub(q, vmul(u, far)), vadd(q, vmul(u, far)));
+  };
+  const roofLeft = vunit([1, s.slope]);
+  const roofRight = vunit([1, -s.slope]);
+  // A hexagon split across its middle at the cut: its apex `a` above the cut on the axis, its upright sides `h` either side.
+  const sides = (a: number, h: number): Piece[] => [
+    along([0, 1], at(-h, 0)), along([0, 1], at(h, 0)), along(roofLeft, at(0, a)), along(roofRight, at(0, a)),
+  ];
+  const inHex = (a: number, h: number, p: V): boolean => Math.abs(p[0]) <= h && p[1] - s.cut <= a - s.slope * Math.abs(p[0]);
+  const [la, lh] = s.line;
+  const lineOut: [number, number] = [la + s.thin / 2 / Math.cos(Math.atan(s.slope)), lh + s.thin / 2];
+  const lineIn: [number, number] = [la - s.thin / 2 / Math.cos(Math.atan(s.slope)), lh - s.thin / 2];
+
+  // The layout, every circle about the crest's centre: the outer shell's lower corners stand on the circle the motif reaches,
+  // where the cut's lower line crosses it, and its shoulders on a second circle; each shell's apex is where a circle crosses the
+  // axis, and each inner shell's upright sides stand where a circle crosses the cut's upper line.
+  const [oa, oh] = s.outer;
+  const top = s.cut + s.bar;
+  const feet = [s.channel, lineOut, lineIn].map(([, h]) => Math.hypot(h, top));
+  const apexes = [oa, s.channel[0], lineOut[0], lineIn[0]].map((a) => a + s.cut);
+  for (const r of [Math.hypot(oh, s.cut - s.bar), Math.hypot(oh, s.cut + oa - s.slope * oh), ...feet, ...apexes]) c.guideCircle(C0, r);
+  c.guideLine([C0[0], C0[1] - R], [C0[0], C0[1] + R]);
+
+  const shell = carveWhere(
+    [
+      along([1, 0], at(0, -s.bar)), along([1, 0], at(0, s.bar)),
+      ...sides(oa, oh), ...sides(s.channel[0], s.channel[1]), ...sides(lineOut[0], lineOut[1]), ...sides(lineIn[0], lineIn[1]),
+    ],
+    (p) => {
+      if (p[1] < s.cut - s.bar || !inHex(oa, oh, p)) return false;
+      if (p[1] <= s.cut + s.bar || !inHex(s.channel[0], s.channel[1], p)) return true;
+      return inHex(lineOut[0], lineOut[1], p) && !inHex(lineIn[0], lineIn[1], p);
+    },
+  );
+
+  // The half flower about the middle of the cut: a black hub in a white ring, a top petal and two side petals parted by white
+  // lines on the diagonals, each petal ending in round lobes, with white stamens.
+  const [hubIn, hubOut] = s.hub;
+  const [stamenHalf, stamenTop, sideAt, sideHalf, sideEnd] = s.stamen;
+  const topCap = at(0, stamenTop - stamenHalf);
+  const sideCaps = [at(sideEnd - sideHalf, sideAt), at(-(sideEnd - sideHalf), sideAt)];
+  // The flick in the top petal, left of its stamen as the cell prints it, with no partner: a white wedge, its point up and to
+  // the right, its base level, and a white tail ruled from the base down to the left and cut square.
+  const tip = at(s.flick.tip[0], s.flick.tip[1]);
+  const [baseLeft, baseRight, baseY] = s.flick.base;
+  const [b1, b2] = [at(baseLeft, baseY), at(baseRight, baseY)];
+  const [t0x, t0y, t1x, t1y, tailHalf] = s.flick.tail;
+  const [t0, t1] = [at(t0x, t0y), at(t1x, t1y)];
+  const tailDir = vunit(vsub(t0, t1));
+  const tailNormal: V = [-tailDir[1], tailDir[0]];
+  const inWedge = (p: V): boolean => p[1] > baseY + s.cut && cross(vunit(vsub(tip, b1)), vsub(p, b1)) < 0 && cross(vunit(vsub(b2, tip)), vsub(p, tip)) < 0;
+  const inTail = (p: V): boolean => {
+    const d = vsub(p, t1);
+    const along2 = d[0] * tailDir[0] + d[1] * tailDir[1];
+    return Math.abs(d[0] * tailNormal[0] + d[1] * tailNormal[1]) < tailHalf && along2 > 0 && p[1] < baseY + s.cut;
+  };
+  const centreLobe = at(0, s.top.lobe[0]);
+  const [topSideAngle, topSideAt, topSideR] = s.top.side;
+  const topLobes = [90 - topSideAngle, 90 + topSideAngle].map((a) => vadd(o, vmul(dir(a), topSideAt)));
+  const [sideOff, sideLobeAt, sideLobeR] = s.side.lobe;
+  const sideLobes = [22.5 - sideOff, 22.5 + sideOff, 157.5 - sideOff, 157.5 + sideOff].map((a) => vadd(o, vmul(dir(a), sideLobeAt)));
+  const [d1, d2] = [dir(45), dir(135)];
+  const flower = carveWhere(
+    [
+      along([1, 0], o), ...sides(lineIn[0], lineIn[1]),
+      ...disc(o, hubIn), ...disc(o, hubOut),
+      along(d1, o, s.parting / 2), along(d1, o, -s.parting / 2), along(d2, o, s.parting / 2), along(d2, o, -s.parting / 2),
+      along([0, 1], o, stamenHalf), along([0, 1], o, -stamenHalf), ...disc(topCap, stamenHalf),
+      along([1, 0], at(0, sideAt), sideHalf), along([1, 0], at(0, sideAt), -sideHalf), ...sideCaps.flatMap((q) => disc(q, sideHalf)),
+      along(vunit(vsub(tip, b1)), b1), along(vunit(vsub(b2, tip)), tip), along([1, 0], b1), along(tailDir, t1, tailHalf), along(tailDir, t1, -tailHalf), along(tailNormal, t1),
+      ...disc(o, s.top.core), ...disc(centreLobe, s.top.lobe[1]), ...topLobes.flatMap((q) => disc(q, topSideR)),
+      ...disc(o, s.side.core), ...sideLobes.flatMap((q) => disc(q, sideLobeR)),
+    ],
+    (p) => {
+      // The flower is inked down to the split's middle, over the split's black line, on its own ruled line.
+      if (p[1] <= s.cut || !inHex(lineIn[0], lineIn[1], p)) return false;
+      const v = vsub(p, o);
+      const r = vlen(v);
+      if (r < hubIn) return true;
+      if (r < hubOut) return false;
+      if (Math.abs(cross(d1, v)) < s.parting / 2 || Math.abs(cross(d2, v)) < s.parting / 2) return false;
+      if ((Math.abs(v[0]) < stamenHalf && v[1] < stamenTop - stamenHalf) || vdist(p, topCap) < stamenHalf) return false;
+      if ((Math.abs(v[1] - sideAt) < sideHalf && Math.abs(v[0]) < sideEnd - sideHalf) || sideCaps.some((q) => vdist(p, q) < sideHalf)) return false;
+      if (inWedge(p) || inTail(p)) return false;
+      const up = v[1] > Math.abs(v[0]);
+      if (up) return r < s.top.core || vdist(p, centreLobe) < s.top.lobe[1] || topLobes.some((q) => vdist(p, q) < topSideR);
+      return r < s.side.core || sideLobes.some((q) => vdist(p, q) < sideLobeR);
+    },
+  );
+
+  c.fill("tortoise-shell", toPath(shell, { k: 1 }));
+  c.fill("karahana", toPath(flower, { k: 1 }));
 }

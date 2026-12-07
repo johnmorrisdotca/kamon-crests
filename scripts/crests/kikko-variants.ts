@@ -139,7 +139,10 @@ export const mitsumoriKikko = defineCrest({
     ja: "角を上にした亀甲を三つ、品の字に並べます。隣どうしは細い白線一本分だけ離します。どの亀甲も、太い帯、細い白線、細い線の順に重ね、中には何も入れません。上、右下、左下の順に作図します。",
   },
   build(c) {
-    for (const at of MITSUMORI.at) kikkoShell(c, at, MITSUMORI.r, "tortoise-shell");
+    for (const at of MITSUMORI.at) {
+      c.stepRound(MITSUMORI.r[0], at);
+      kikkoShell(c, at, MITSUMORI.r, "tortoise-shell");
+    }
   },
 });
 

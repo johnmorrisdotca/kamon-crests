@@ -18,6 +18,40 @@ All notable changes to this project are written here. The format follows
 
 - **中輪 (`chuwa`) now names the correct column for 中丸に三つ雁金**: it is the second column from the right on frame 18's right page, not the third.
 
+## [1.10.0] - 2026-12-08
+
+### Added
+
+- **糸輪に蔦 (`itowa-ni-tsuta`), a variant.** 蔦 (frame 22, つた) in the package's thread ring, its leaf at the ring's white. The 1892 crest book rings the ivy only in a medium ring (丸に蔦).
+
+- **糸輪に六つ唐花 (`itowa-ni-mutsu-karahana`), a variant.** 六つ唐花 (frame 18, 六ッから花) in the package's thread ring. The book rings no six-petalled flower.
+
+- **糸輪に五つ槌 (`itowa-ni-itsutsu-tsuchi`), a variant.** 五つ槌 (frame 23, 五ッつち) in the package's thread ring, the mallets' corners at the ring's white. The book rings one mallet, not five.
+
+- **細輪に四つ稲妻 (`hosowa-ni-yotsu-inazuma`), a variant.** 四つ稲妻 (frame 6, 四ッいなづま) in the package's thin ring, its corners at the ring's white. The book has no four lightning spirals in a ring.
+
+- **中輪に割り亀甲 (`chuwa-ni-wari-kikko`), split tortoise shell in a medium ring.** A tortoise shell cut across its middle stands on the split, a black band, a white line and a thin black line round a window, with half a flower on the split's middle: a hub, a three-lobed top petal and a two-lobed petal either side, parted by white diagonals. Measured from its own cell in frame 40 of the 1892 crest book (中ワニ割きつかう, left page, first row, fourth column from the right).
+
+- **太輪 (`futowa`), thick ring.** The ring alone, a broad band between the layout circle and a circle 0.552 of it, measured from its own cell in frame 15 of the 1892 crest book (太輪, right page, fourth row, fourth column from the right).
+
+- **丸に二つ袋 (`maru-ni-futatsu-fukuro`), a variant.** The bags of 細輪に二つ袋 (frame 32, 細ワニ二ッ袋) in the package's medium ring, the flaps' shoulders at the ring's white. The 1892 crest book has the two bags only in a thin ring.
+
+- **丸に重ね釘抜 (`maru-ni-kasane-kuginuki`), a variant.** The layered nail pullers of 糸輪に重ね釘抜 (frame 26, 糸にかさね釘抜) in the package's medium ring, the upright square's corners at the ring's white. The book has the pair only in a thread ring.
+
+- **丸に松皮菱 (`maru-ni-matsukawa-bishi`), a variant.** 松皮菱 (frame 43, 松川菱) in the package's medium ring, its side corners at the ring's white. The book never rings the pine-bark lozenge.
+
+- **Shortlist and artwork exports / 比較リストと家紋の書き出し.** Compare selected crests in the demo, share links that pin drawing revisions, and export SVG, PNG, or a ZIP of SVGs and their sources. The typed `/export` entry prepares the same artwork for applications. デモで家紋を見比べ、改訂番号を指定したリンクで共有できます。SVG、PNG、またはSVGと出典をまとめたZIPを書き出せます。
+
+### Changed
+
+- **The demo's crest card reads top to bottom with room between its parts.** The names and the family's number sit under the title; the counts are a row of labelled values (Complexity, Circles, Ruled lines and the rest), each whole, three even columns on a phone; the 1892 book's cell is a button of its own; "Variants" is a heading with its count, and the family's crests are one row that scrolls sideways, the current one in view, with arrows to move it and each crest's full name said under the row when it is pointed at or focused, so no tooltip covers the tiles. The player follows. A variant's book button says "Its parts in the 1892 book", since it leads to the cells its parts come from.
+
+### Fixed
+
+- **Off-centre hexagons are stepped round their own circles (rule 14).** The animations of 三つ盛り亀甲 (`mitsumori-kikko`) and 三つ寄り亀甲持ち (`mitsuyori-kikko-mochi`) now strike a circle about each hexagon's own centre and step the compass round it from the top to mark its six corners, as the centred hexagons already did. The finished drawings are unchanged.
+
+- **糸輪に重ね釘抜 (`itowa-ni-kasane-kuginuki`) names its cell rightly.** Its source said the first column from the right of row 4 on the left page of frame 26; its cell, 糸にかさね釘抜, is the leftmost of that row.
+
 ## [1.9.0] - 2026-12-07
 
 ### Added
@@ -1741,7 +1775,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.9.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.10.0...HEAD
+[1.10.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.9.0...v1.10.0
 [1.9.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.8.0...v1.9.0
 [1.8.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.7.0...v1.8.0
 [1.7.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.6.0...v1.7.0

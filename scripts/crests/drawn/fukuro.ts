@@ -86,10 +86,17 @@ const pairedBag = (c: Builder, placement: Placing): void => {
   });
 };
 
+/** How far the paired bags reach from the centre: the far side of the flap's shoulder arc. */
+export const PAIRED_BAG_REACH = Math.hypot(...circleThrough([-69, 49], [-48, 68], 58, [-29, 29]).c) + 58;
+
+export const futatsuFukuroBuild = (c: Builder, k: number): void => {
+  pairedBag(c, { k });
+  pairedBag(c, { k, turn: 180 });
+};
+
 export const hosowaNiFutatsuFukuroBuild = (c: Builder): void => {
   c.ring("ring-thin");
-  pairedBag(c, { k: 1 });
-  pairedBag(c, { k: 1, turn: 180 });
+  futatsuFukuroBuild(c, 1);
 };
 
 const angularPouch = (points: V[]): Region => points.map((point, index) => seg(point, points[(index + 1) % points.length]));

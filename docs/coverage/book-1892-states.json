@@ -174,7 +174,8 @@
     "6-L-1-4": {
       "status": "drawn",
       "crestIds": [
-        "yotsu-inazuma"
+        "yotsu-inazuma",
+        "hosowa-ni-yotsu-inazuma"
       ]
     },
     "6-L-2-1": {
@@ -1638,7 +1639,10 @@
       ]
     },
     "15-R-4-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "futowa"
+      ]
     },
     "15-L-1-1": {
       "status": "drawn",
@@ -2193,7 +2197,8 @@
     "18-L-3-2": {
       "status": "drawn",
       "crestIds": [
-        "mutsu-karahana"
+        "mutsu-karahana",
+        "itowa-ni-mutsu-karahana"
       ]
     },
     "18-L-3-3": {
@@ -2797,7 +2802,8 @@
     "22-R-4-4": {
       "status": "drawn",
       "crestIds": [
-        "tsuta"
+        "tsuta",
+        "itowa-ni-tsuta"
       ]
     },
     "22-L-1-1": {
@@ -2878,7 +2884,8 @@
     "23-R-1-1": {
       "status": "drawn",
       "crestIds": [
-        "itsutsu-tsuchi"
+        "itsutsu-tsuchi",
+        "itowa-ni-itsutsu-tsuchi"
       ]
     },
     "23-R-1-2": {
@@ -3481,10 +3488,7 @@
       ]
     },
     "26-L-4-1": {
-      "status": "drawn",
-      "crestIds": [
-        "itowa-ni-kasane-kuginuki"
-      ]
+      "status": "held"
     },
     "26-L-4-2": {
       "status": "drawn",
@@ -3499,7 +3503,11 @@
       ]
     },
     "26-L-4-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "itowa-ni-kasane-kuginuki",
+        "maru-ni-kasane-kuginuki"
+      ]
     },
     "27-R-1-1": {
       "status": "missing"
@@ -4435,7 +4443,8 @@
     "32-L-1-2": {
       "status": "drawn",
       "crestIds": [
-        "hosowa-ni-futatsu-fukuro"
+        "hosowa-ni-futatsu-fukuro",
+        "maru-ni-futatsu-fukuro"
       ]
     },
     "32-L-1-3": {
@@ -5751,7 +5760,10 @@
       ]
     },
     "40-L-1-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "chuwa-ni-wari-kikko"
+      ]
     },
     "40-L-2-1": {
       "status": "held"
@@ -6150,7 +6162,8 @@
     "43-R-3-3": {
       "status": "drawn",
       "crestIds": [
-        "matsukawa-bishi"
+        "matsukawa-bishi",
+        "maru-ni-matsukawa-bishi"
       ]
     },
     "43-R-3-4": {
@@ -6622,9 +6635,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 891,
-      "missing": 323,
-      "held": 82
+      "drawn": 893,
+      "missing": 320,
+      "held": 83
     },
     "frames": {
       "5": {
@@ -6689,8 +6702,8 @@
       },
       "15": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 4,
+        "drawn": 25,
+        "missing": 3,
         "held": 4
       },
       "16": {
@@ -6756,8 +6769,8 @@
       "26": {
         "cells": 32,
         "drawn": 24,
-        "missing": 7,
-        "held": 1
+        "missing": 6,
+        "held": 2
       },
       "27": {
         "cells": 32,
@@ -6839,8 +6852,8 @@
       },
       "40": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 6,
+        "drawn": 26,
+        "missing": 5,
         "held": 1
       },
       "41": {
@@ -6991,8 +7004,8 @@
       },
       "15R": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 4,
+        "drawn": 13,
+        "missing": 3,
         "held": 0
       },
       "15L": {
@@ -7130,8 +7143,8 @@
       "26L": {
         "cells": 16,
         "drawn": 12,
-        "missing": 4,
-        "held": 0
+        "missing": 3,
+        "held": 1
       },
       "27R": {
         "cells": 16,
@@ -7297,8 +7310,8 @@
       },
       "40L": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 4,
+        "drawn": 12,
+        "missing": 3,
         "held": 1
       },
       "41R": {

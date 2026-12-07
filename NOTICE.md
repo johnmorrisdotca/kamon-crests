@@ -730,11 +730,15 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 Crests are measured only from the 1892 crest book, cell by cell as listed here. A few earlier crests were measured, as numbers only, from present-day pictures: those with a cell in the book are being redrawn from it, and those without one are kept for now and listed under "Crests measured from present-day pictures" below. No picture, drawing or outline from any of them is included, and no share-alike material is in the package. Each construction is struck afresh from its circles and lines.
 
+中輪に割り亀甲 (`chuwa-ni-wari-kikko`) was measured from frame 40 of the 1892 crest book (left page, first row, fourth column from the right, 中ワニ割きつかう).
+
 箱亀甲 (`hako-kikko`) was measured from frame 41 of the 1892 crest book (right page, third row, second column from the right, はこきつかう).
 
 細輪 (`hosowa`) was measured from frame 15 of the 1892 crest book (right page, second row, fourth column from the right, 細輪).
 
 三つクルス (`mitsu-kurusu`) was measured from frame 28 of the 1892 crest book (left page, second row, first column from the right, 三ッくるす).
+
+太輪 (`futowa`) was measured from frame 15 of the 1892 crest book (right page, fourth row, fourth column from the right, 太輪).
 
 クルス (`kurusu`) was measured from frame 28 of the 1892 crest book (left page, third row, first column from the right, くるす).
 
@@ -1037,7 +1041,7 @@ The other hawk-feather crests were redrawn from their own cells of the 1892 cres
 長門三つ星一の字 (`nagato-mitsu-boshi-ichi-no-ji`) was measured from frame 9 of the 1892 crest book (left page, fourth row, third column from the right).
 三つ割り陰蛇の目 (`mitsuwari-kage-janome`) was measured from frame 42 of the 1892 crest book (left page, third row, first column from the right).
 琴柱桔梗 (`kotoji-kikyo`) was measured from frame 33 of the 1892 crest book (left page, first row, first column from the right).
-糸輪に重ね釘抜 (`itowa-ni-kasane-kuginuki`) was measured from frame 26 of the 1892 crest book (left page, fourth row, first column from the right).
+糸輪に重ね釘抜 (`itowa-ni-kasane-kuginuki`) was measured from frame 26 of the 1892 crest book (left page, fourth row, fourth column from the right).
 中三つ枡 (`chuwa-ni-mitsu-masu`) was measured from frame 31 of the 1892 crest book (left page, fourth row, second column from the right).
 イの字菱 (`i-no-ji-bishi`) was measured from frame 6 of the 1892 crest book (left page, second row, second column from the right).
 糸輪に紗綾形稲妻 (`itowa-ni-sayagata-inazuma`) was measured from frame 6 of the 1892 crest book (left page, fourth row, fourth column from the right).

@@ -1229,6 +1229,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 18 guides, 7 shapes, 34 steps.
 
+## Six-petalled arabesque flower in a thread ring · 糸輪に六つ唐花 (`itowa-ni-mutsu-karahana`)
+
+The six-petalled arabesque flower scaled to fit a ring as fine as a thread, a narrow gap inside it.
+
+六つ唐花を縮めて、糸のように細い輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, third row, second column from the right: 六ッから花 (左頁、三段目、右から二列目「六ッから花」); public domain (保護期間満了); read 2026-11-25.
+
+Variant: No cell of its own in the 1892 crest book: frame 18, where the book prints its arabesque flowers, has no six-petalled flower in a ring. The motif is the package's 六つ唐花 mutsu-karahana, measured from its cell, frame 18, left page, third row, second column from the right (六ッから花), unchanged but for its size, set in the package's thread ring with the package's white inside it, as the package's other thread-ringed crests set their motifs (糸輪に三つ矢 itowa-ni-mitsu-ya, 糸輪に菊菱): its farthest point at the white, 0.94 of the radius. (1892年の紋帳に、この紋そのものの図はありません。紋帳の唐花が並ぶ18コマに、輪に入った六つ唐花はありません。図柄は、紋帳の18コマ、左頁、三段目、右から二列目の「六ッから花」から測った、このパッケージの「六つ唐花」で、大きさだけを変えて、このパッケージの糸輪に、輪の内側の白を残して収めています。このパッケージのほかの糸輪の紋（「糸輪に三つ矢」「糸輪に菊菱」など）と同じように、いちばん遠いところが輪の内側の白に接し、半径の0.94倍まで届きます。)
+
+19 guides, 8 shapes, 35 steps.
+
 ## Three split arabesque flowers · 三つ割り唐花 (`mitsuwari-karahana`)
 
 Three half flowers fill one circle, their hearts on its edge at the top and 120 degrees either side. Each opens towards the middle with one long scalloped petal, and two side petals run along the edge. A paper channel in the shape of a Y parts the three flowers, wide beside the shoulders of the long petals and narrow at the edge.
@@ -3379,6 +3391,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 21 guides, 4 shapes, 48 steps.
 
+## Ivy in a thread ring · 糸輪に蔦 (`itowa-ni-tsuta`)
+
+The ivy leaf scaled to fit a ring as fine as a thread, a narrow gap inside it.
+
+蔦の葉を縮めて、糸のように細い輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, right page, fourth row, fourth column counted from the right: つた (measured, and drawn with compass and ruler) (右頁、四段目、右から四列目「つた」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
+
+Variant: No cell of its own in the 1892 crest book: frame 22, where the book prints its ivy, has the ivy in a medium ring (丸に蔦, left page, fourth row, first column) and a demon ivy in a medium ring (中ワおにつた), but no ivy in a thread ring. The motif is the package's 蔦 tsuta, measured from its cell, frame 22, right page, fourth row, fourth column from the right (つた), unchanged but for its size, set in the package's thread ring with the package's white inside it, as the package's other thread-ringed crests set their motifs (糸輪に三つ矢 itowa-ni-mitsu-ya, 糸輪に菊菱): its farthest point at the white, 0.94 of the radius. (1892年の紋帳に、この紋そのものの図はありません。紋帳の蔦が並ぶ22コマには、中輪に入った蔦（「丸に蔦」、左頁、四段目、右から一列目）と鬼蔦（「中ワおにつた」）はありますが、糸輪に入った蔦はありません。図柄は、紋帳の22コマ、右頁、四段目、右から四列目の「つた」から測った、このパッケージの「蔦」で、大きさだけを変えて、このパッケージの糸輪に、輪の内側の白を残して収めています。このパッケージのほかの糸輪の紋（「糸輪に三つ矢」「糸輪に菊菱」など）と同じように、いちばん遠いところが輪の内側の白に接し、半径の0.94倍まで届きます。)
+
+56 guides, 5 shapes, 101 steps.
+
 ## Ivy in a circle · 丸に蔦 (`maru-ni-tsuta`)
 
 The ivy leaf inside a ring about a tenth of the diameter thick, a narrow white line between them.
@@ -5499,6 +5523,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 69 guides, 4 shapes, 81 steps.
 
+## Four lightning spirals in a thin ring · 細輪に四つ稲妻 (`hosowa-ni-yotsu-inazuma`)
+
+The four lightning spirals scaled to fit a thin ring, a narrow gap inside it.
+
+四つ稲妻を縮めて、細い輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 6, left page, first row, fourth cell from the right (the leftmost): 四ッいなづま (measured, and drawn with compass and ruler) (左頁、一段目の右から四つめ（いちばん左）「四ッいなづま」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-25.
+
+Variant: No cell of its own in the 1892 crest book: frame 6, where the book prints its lightning, has a lightning lozenge and a sayagata lightning in a thread ring (糸に四ッいなづま菱, 糸にさやがたいなづま) and three lightning spirals in a ring (丸に三ッいなづま), but not the four spirals in a thin ring. The motif is the package's 四つ稲妻 yotsu-inazuma, measured from its cell, frame 6, left page, first row, the leftmost cell (四ッいなづま), unchanged but for its size, set in the package's thin ring with the package's white inside it, as the package's other thin-ringed crests set their motifs: its outer corners, 93.3 of the radius 96 from the centre, meet the white, 0.90 of the radius. (1892年の紋帳に、この紋そのものの図はありません。紋帳の稲妻が並ぶ6コマには、糸輪に入った稲妻菱と紗綾形稲妻（「糸に四ッいなづま菱」「糸にさやがたいなづま」）と、輪に入った三つ稲妻（「丸に三ッいなづま」）はありますが、細輪に入った四つ稲妻はありません。図柄は、紋帳の6コマ、左頁、一段目、いちばん左の「四ッいなづま」から測った、このパッケージの「四つ稲妻」で、大きさだけを変えて、このパッケージの細輪に、輪の内側の白を残して収めています。このパッケージのほかの細輪の紋と同じように、中心から93.3（半径は96）のところにある外側の角が、輪の内側の白に接し、半径の0.90倍まで届きます。)
+
+71 guides, 5 shapes, 87 steps.
+
 ## Sayagata lightning in a thread ring · 糸輪に紗綾形稲妻 (`itowa-ni-sayagata-inazuma`)
 
 Strike a ring and, inside it, two circles about the middle that cut the level and upright lines at the lozenge's corners; rule its four sides through them. Rule lines parallel to the sides in pairs, a white line apart, at a sixth of the side apart, so the lozenge is a grid of six by six. Ink the top piece: a band of five cells along the upper right side from the top corner, an arm of three cells down from its end, and the cell inside its foot. The other three pieces are the same, a quarter turn of the grid each, clockwise.
@@ -7123,7 +7159,7 @@ Strike a thin ring. Set a square nail puller upright, with a small square hole, 
 
 Measured: Measured from the book's cell, in its pixels. The ring's outer edge is 168.3 from the middle and the ring 16.7 across from that edge to the middle of its inner line (0.099 of the outer radius). A square with an upright hole and a larger one on its corner lie one over the other: the upright square is 201 to 208 across with a hole 52 across, the one on its corner 270 to 282 corner to corner with a hole 84 corner to corner; the corner one lies over the upright one, so only the upright one's four corners and the part showing through the corner one's hole are printed. The print sets the pair about 5 pixels left of the ring's middle; the drawing centres it. The drawing takes the ring 9.5 wide on the 96 of the layout circle, the upright square 58 out from the middle with its hole 15, and the corner one 79 out with its hole 24, with a 1.6 white line where one lies over the other.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, left page, row 4, first column from the right: 糸にかさね釘抜 (measured, and drawn with compass and ruler) (左頁、四段目、右から一列目「糸にかさね釘抜」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, left page, row 4, the leftmost cell: 糸にかさね釘抜 (measured, and drawn with compass and ruler) (左頁、四段目、いちばん左「糸にかさね釘抜」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 26 guides, 2 shapes, 34 steps.
 
@@ -7138,6 +7174,18 @@ Measured: The horizontal loop is wider than the height of the vertical loop. The
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, right page, first row, second column from the right: 釘抜くづし (右頁、一段目、右から二列目「釘抜くづし」); public domain (保護期間満了); read 2026-11-27.
 
 27 guides, 2 shapes, 34 steps.
+
+## Layered nail pullers in a circle · 丸に重ね釘抜 (`maru-ni-kasane-kuginuki`)
+
+The layered nail pullers of the thread-ringed crest, set in a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+糸輪に重ね釘抜と同じ二つの釘抜を、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, left page, row 4, the leftmost cell: 糸にかさね釘抜 (measured, and drawn with compass and ruler) (左頁、四段目、いちばん左「糸にかさね釘抜」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+Variant: No cell of its own in the 1892 crest book: frame 26, where the book prints its nail pullers, has the layered pair only in a thread ring (糸にかさね釘抜, left page, row 4, the leftmost cell), not in a medium ring. The nail pullers are that cell's, as the package's 糸輪に重ね釘抜 itowa-ni-kasane-kuginuki draws them, unchanged but for their size; the thread ring is replaced by the package's medium ring with the package's white inside it (rule 6), and the upright square's corners, the pair's farthest points, reach 0.79 of the radius, the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の釘抜が並ぶ26コマには、糸輪に入った重ね釘抜（「糸にかさね釘抜」、左頁、四段目、いちばん左）はありますが、中輪に入ったものはありません。釘抜は、このパッケージの「糸輪に重ね釘抜」が描くその図の釘抜で、大きさだけを変えています。糸輪をこのパッケージの中輪（ルール6）に替え、輪の内側の白を残して、いちばん遠い、辺を水平と垂直に置いた四角の角が半径の0.79倍、輪の内側の白に届くようにしています。)
+
+26 guides, 2 shapes, 34 steps.
 
 ## Thick horse bit · 太轡 (`futo-kutsuwa`)
 
@@ -7955,6 +8003,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 58 guides, 17 shapes, 92 steps.
 
+## Five mallets in a thread ring · 糸輪に五つ槌 (`itowa-ni-itsutsu-tsuchi`)
+
+The five mallets scaled to fit a ring as fine as a thread, a narrow gap inside it.
+
+五つ槌を縮めて、糸のように細い輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, right page, first row, first column from the right: 五ッつち (右頁、一段目、右から一列目「五ッつち」); public domain (保護期間満了); read 2026-11-28.
+
+Variant: No cell of its own in the 1892 crest book: frame 23, where the book prints its mallets, has one mallet in a thread ring (糸ワニつち, right page, second row, first column) but not five. The motif is the package's 五つ槌 itsutsu-tsuchi, measured from its cell, frame 23, right page, first row, first column from the right (五ッつち), unchanged but for its size, set in the package's thread ring with the package's white inside it, as the package's other thread-ringed crests set their motifs (糸輪に三つ矢 itowa-ni-mitsu-ya, 糸輪に菊菱): its farthest point at the white, 0.94 of the radius; its mallets' outer corners, on the plain crest's layout circle, meet the white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の槌が並ぶ23コマには、糸輪に入った一つの槌（「糸ワニつち」、右頁、二段目、右から一列目）はありますが、五つ槌はありません。図柄は、紋帳の23コマ、右頁、一段目、右から一列目の「五ッつち」から測った、このパッケージの「五つ槌」で、大きさだけを変えて、このパッケージの糸輪に、輪の内側の白を残して収めています。このパッケージのほかの糸輪の紋（「糸輪に三つ矢」「糸輪に菊菱」など）と同じように、いちばん遠いところが輪の内側の白に接し、半径の0.94倍まで届きます。もとの紋で配置円の上にある槌の外側の角が、輪の内側の白に接しています。)
+
+49 guides, 11 shapes, 73 steps.
+
 ## Hand drum with cord · 紐付き鼓 (`himotsuki-tsuzumi`)
 
 A round drumhead is bound at six places and loops of cord end in two tassels.
@@ -8144,6 +8204,18 @@ Two drawstring bags face belly to belly. Each has a broad flared mouth and tied 
 Measured: The two opposed pouches nearly meet at their rounded bellies. The crop gives the frame about one sixteenth of its radius. The drawing balances the opposed bags and the curled corners on their mouths.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, first row, second column from the right: 細ワニ二ッ袋 (左頁、一段目、右から二列目「細ワニ二ッ袋」); public domain (保護期間満了); read 2026-11-26.
+
+98 guides, 9 shapes, 135 steps.
+
+## Two bags in a circle · 丸に二つ袋 (`maru-ni-futatsu-fukuro`)
+
+The two bags of the thin-ringed crest, set in a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+細輪に二つ袋と同じ二つの袋を、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, first row, second column from the right: 細ワニ二ッ袋 (左頁、一段目、右から二列目「細ワニ二ッ袋」); public domain (保護期間満了); read 2026-11-26.
+
+Variant: No cell of its own in the 1892 crest book: frame 32, where the book prints its bags, has the two bags only in a thin ring (細ワニ二ッ袋, left page, first row, second column from the right), not in a medium ring. The bags are that cell's, as the package's 細輪に二つ袋 hosowa-ni-futatsu-fukuro draws them, unchanged but for their size; the thin ring is replaced by the package's medium ring with the package's white inside it (rule 6), and the flaps' shoulders, the bags' farthest points, reach 0.79 of the radius, the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の袋が並ぶ32コマには、細輪に入った二つ袋（「細ワニ二ッ袋」、左頁、一段目、右から二列目）はありますが、中輪に入ったものはありません。袋は、このパッケージの「細輪に二つ袋」が描くその図の袋で、大きさだけを変えています。細輪をこのパッケージの中輪（ルール6）に替え、輪の内側の白を残して、いちばん遠い袋口の肩が半径の0.79倍、輪の内側の白に届くようにしています。)
 
 98 guides, 9 shapes, 135 steps.
 
@@ -9843,6 +9915,18 @@ Compared with 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 26 guides, 2 shapes, 35 steps.
 
+## Split tortoise shell in a medium ring · 中輪に割り亀甲 (`chuwa-ni-wari-kikko`)
+
+The shell is a hexagon flatter than a regular one, so its corners are not stepped round a circle: they are where its sides cross circles struck about the centre. Strike the circle the motif reaches, on which the split's lower corners stand, a circle for the outer shell's shoulders, and a circle for each shell's apex and each inner shell's foot. Rule the split, the upright sides and the roofs, each roof parallel to the outer one, so that a hexagon cut across its middle stands on the split: a black band, a white line, a thin black line and a white window. In the window, half a flower stands on the middle of the split: a black hub in a white ring, a top petal of three round lobes and a side petal of two lobes either side, parted by white lines on the diagonals, with a white stamen up the middle and one level on each side, and in the top petal the cell's white flick, a wedge with a tail.
+
+この亀甲はふつうの六角形より平たいので、角はコンパスで円周を区切って決めず、中心のまわりの円と辺が交わる点で決めます。中心のまわりに円を描きます。模様がとどく円の上に割れ目の下の角を置き、外の亀甲の肩の円、亀甲ごとの頂点の円、内側の亀甲の足の円も描きます。割れ目の線、たての辺、屋根の線を引き、屋根はどれも外の屋根と平行にします。こうして真ん中で割った六角形が割れ目の上に立ち、黒い帯、白い線、細い黒い線、白い窓になります。窓の中では、割れ目の真ん中に花を半分置きます。白い輪にかこまれた黒い花心、先に丸が三つある上の花びら、その両わきに先に丸が二つある花びらを置き、斜めの白い線で分けます。白いしべは真ん中に一本、両わきに横向きに一本ずつ引き、上の花びらには紋帳のとおり、尾のついたくさび形の白い印を一つ入れます。
+
+Measured: Measured from the book's cell in its pixels, about the middle of the split, at 1.758 pixels to one of the package's units: the motif is scaled so the split's lower corners meet the ring's white (rule 6). The cell is printed in outline and is read as the package reads its outline cells: the band between the outer shell and the first inner line black, the close pair of inner lines a white line then a thin black line, the split a black line 4 pixels wide (2.3 units), the flower black with white partings and stamens. The outer shell's apex stands about 152 pixels above the split (86.3 units) and its upright sides about 120 either side (68.1). Its roof falls 0.43 for each unit across, about 23 degrees, flatter than a regular hexagon's 30, as the cell draws it; every roof is parallel to it. The first inner line: apex about 101 pixels up (57.7), sides 79.5 out (45.2). The thin line: apex 87.5 up (49.8), sides 67 out (38.3), 4 pixels wide (2.3). The flower: its hub's outline about 21 pixels out (a black hub of 10.8 in a white ring to 13.1). The top petal ends in three lobes: the middle a circle of 9.05 about a point 33.2 up, the others circles of 10.5 about points 26.7 out at 26 degrees either side of upright, over a core of 33. Each side petal ends in two lobes, circles of 8.5 about points 26.7 out at 14 degrees either side of its middle line at 22.5 degrees, over a core of 31.3. White partings 2.3 wide lie on the diagonals. The stamens are white to the middles of their printed outlines, as the shell is black to its lines' middles: the upright one 9 pixels across (5.1 units) and up to 43.5 pixels above the split (24.75), the side ones level, 6.5 pixels high (3.7) about a line 7.75 above the split (4.4), ending 38.5 out (21.9). Inside the top petal, left of its stamen and with no partner, the cell prints a solid flick, read as white like the partings: a wedge about 10 pixels high with its point up and to the right (from a level base at 29.7 units, 6.5 left of the axis to 1.7 right, up to a point at 0.6 right and 35.6 up) and a tail about 4.5 pixels wide (2.56) running about 20 pixels down to the left, cut square. It is drawn as printed, in the flower's place. Made equal (rule 16): the print's flower stands about 5 pixels right of its shells and its hub's middle about 3 above the split; all are set on one axis, the flower's middle on the split. The print's right partings lean about 50 degrees and the left 45; both are drawn on the diagonals. The shells are not regular hexagons, so their corners are not stepped round a circle (rule 14 is for the regular one): each corner is where a ruled side crosses a circle struck about the crest's centre, the outer shoulders on a circle of 72.6 that sets the roof's fall of 0.43, and every inner roof is ruled parallel to the outer one through its apex.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, left page, first row, fourth column from the right: 中ワニ割きつかう (measured, and drawn with compass and ruler) (左頁、一段目、右から四列目「中ワニ割きつかう」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+
+58 guides, 3 shapes, 85 steps.
+
 ## Flower lozenge in a roundel and tortoise shell · 亀甲花菱 (`kikko-hanabishi`)
 
 Rule one point-up hexagonal band. Strike a circular line inside it and set the four matching petals of the flower lozenge inside the circle.
@@ -9897,7 +9981,7 @@ Three tortoise-shell hexagons, one corner up, one above two, each a narrow white
 
 Variant: No cell of its own in the 1892 crest book: its three shells, one above two, are printed only with a flower in each, 三ッきっこう (frame 41, right page, first row, second column), the package's 三つ盛り亀甲に花菱 mitsumori-kikko-ni-hanabishi. These are that crest's three shells, measured from that cell, at the same size and places, without the flowers. (1892年の紋帳に、この紋そのものの図はありません。品の字に並んだ三つの亀甲は、それぞれに花の入った「三ッきっこう」（41コマ、右頁、一段目、右から二列目。このパッケージの「三つ盛り亀甲に花菱」）としてだけ載っています。その図から測った三つの亀甲を、同じ大きさ、同じ位置のまま、花を入れずに描いています。)
 
-73 guides, 6 shapes, 88 steps.
+76 guides, 6 shapes, 95 steps.
 
 ## Three gathered tortoise shells with round openings · 三つ寄り亀甲持ち (`mitsuyori-kikko-mochi`)
 
@@ -9909,7 +9993,7 @@ Measured: One upper hexagon and two lower ones abut in the print, their small ro
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, left page, fourth row, third column from the right: 三ッよりきつかう持 (左頁、四段目、右から三列目「三ッよりきつかう持」); public domain (保護期間満了); read 2026-11-27.
 
-22 guides, 3 shapes, 33 steps.
+25 guides, 3 shapes, 40 steps.
 
 ## Box tortoise shell · 箱亀甲 (`hako-kikko`)
 
@@ -10911,6 +10995,18 @@ Variant: No cell of its own in the 1892 crest book: the book prints no single lo
 
 10 guides, 2 shapes, 20 steps.
 
+## Pine-bark lozenge in a circle · 丸に松皮菱 (`maru-ni-matsukawa-bishi`)
+
+The pine-bark lozenge set in a ring about a tenth of the diameter thick, a narrow gap inside it.
+
+松皮菱を、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, third row, third column counted from the right: 松川菱 (measured, and drawn with compass and ruler) (右頁、三段目、右から三列目「松川菱」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+Variant: No cell of its own in the 1892 crest book: frame 43, where the book prints its pine-bark lozenges, has one plain (松川菱), one in outline (かげ松川ひし) and three and five together (三ッ松川ひし, 五ッ松川ひし), but none in a medium ring. The motif is the package's 松皮菱 matsukawa-bishi, measured from its cell, frame 43, right page, third row, third column counted from the right (松川菱), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6): the middle lozenge's side corners, its farthest points, reach 0.79 of the radius, the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の松皮菱が並ぶ43コマには、松皮菱（「松川菱」）、輪郭だけのもの（「かげ松川ひし」）、三つのもの（「三ッ松川ひし」）と五つのもの（「五ッ松川ひし」）はありますが、中輪に入ったものはありません。図柄は、このパッケージの「松皮菱」で、紋帳の43コマ、右頁、三段目、右から三列目の「松川菱」から寸法を測ったものです。大きさだけを変えて、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。真ん中の菱の左右の角がいちばん遠い点で、半径の0.79倍、輪の内側の白に届きます。)
+
+19 guides, 2 shapes, 30 steps.
+
 ## Curved lozenge in a circle · 丸に反り菱 (`maru-ni-sori-bishi`)
 
 Four circle arcs bow inward from the corners of a broad lozenge. The horizontal points nearly reach the ring. The same compass width strikes every side.
@@ -11604,6 +11700,18 @@ Two circles about the centre, the outer the layout circle and the inner struck 1
 Measured: The package's measured medium ring, 0.087 of the diameter at the median of fifteen ringed crests (16.8 of the 192), as docs/provenance.md says under Rings. The 1892 crest book's 中丸 (frame 18, right page, third row, second column from the right: 中丸に三つ雁金) draws its ring as two lines 14.5 apart on a ring 300.5 across, 0.048 of its diameter: narrower than the black ring of the crests as they are drawn today, and 1.6 times its 細丸.
 
 Variant: No cell of its own in the 1892 crest book: its rings alone are a thin ring and a thick one (細輪 and 太輪, frame 15, right page, fourth column), and its medium ring 中丸 only holds a motif (中丸に三つ雁金, frame 18, right page, third row, second column from the right). It is a plain geometric construction, the package's medium ring (rule 6). (1892年の紋帳に、この紋そのものの図はありません。紋帳の輪だけの図は細輪と太輪で（15コマ、右頁、右から四列目）、中丸は中に紋が入った図だけです（「中丸に三つ雁金」、18コマ、右頁、三段目、右から二列目）。同じ中心の円二つで作る簡単な作図で、このパッケージの中輪（ルール6）です。)
+
+2 guides, 1 shapes, 8 steps.
+
+## Thick ring · 太輪 (`futowa`)
+
+Two circles about the centre, the outer the layout circle and the inner struck 43 inside it, a little more than half the outer's radius: a broad band, as the book's cell draws it. This is the ring as a crest by itself; a thick ring that frames a motif keeps the package's lighter weight.
+
+同じ中心に円を二つ描きます。外側は割付の円、内側はそこから43内側の円で、半径は外の円の半分より少し大きくなります。紋帳の図のとおり、幅の広い帯になります。これは輪だけの紋で、模様を囲む太輪には、パッケージの細めの太さを使います。
+
+Measured: Measured from its own cell in the 1892 crest book (frame 15, right page, fourth row, fourth column from the right: 太輪), the ring alone, printed in outline as two circles about one centre: the outer line 146 pixels out and the inner 80.6 (fitted to the middles of the printed lines, within 2 pixels everywhere), so the inner circle stands 0.552 of the outer. With the outer the layout circle (96), the inner is 53, and the ring is 43 wide, 0.22 of the diameter. That is the cell's own weight for the ring as a crest by itself. Rule 6's weights are for a ring that frames a motif, so they are not applied here: the 太輪に… crests, where a thick ring frames a motif, keep the package's thick ring (24, a quarter of the radius). The cell's cursive label has a small kana after each character, read as reading aids; they do not change the name.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, right page, fourth row, fourth column from the right: 太輪 (右頁、四段目、右から四列目「太輪」); public domain (保護期間満了); read 2026-12-07.
 
 2 guides, 1 shapes, 8 steps.
 

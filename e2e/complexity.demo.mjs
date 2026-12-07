@@ -68,7 +68,7 @@ test("opens a ranked crest's card and draws it", async ({ page }) => {
   await page.goto("/?tab=complexity");
   await page.getByTestId("tile-mikazuki").click();
   await expect(page.getByTestId("detail")).toBeVisible();
-  await expect(page.getByTestId("stats")).toContainText("Circles 2");
+  await expect(page.getByTestId("stats").locator(".fact").filter({ has: page.getByText("Circles", { exact: true }) }).locator("dd")).toHaveText("2");
   await expect(page.getByTestId("caption")).toContainText(/Step \d+ of \d+/);
   await expect(page.getByTestId("caption")).toHaveText("Finished", { timeout: 20000 });
 });

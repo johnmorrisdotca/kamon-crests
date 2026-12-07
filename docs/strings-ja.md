@@ -838,6 +838,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chuwa-ni-karahana` name | 中輪に唐花 (ちゅうわにからはな) | Arabesque flower in a medium ring (chūwa) |
 | `chuwa-ni-karahana` construction | 五枚の花びらの唐花を、細輪の中に収めます。花びらと輪の間に細いすき間を空けます。 | The five-petalled arabesque flower sits in a thin ring with a narrow space between the petals and the ring. |
 | `chuwa-ni-karahana` source, place | 右頁、四段目、右から四列目「中わニから花」 | right page, fourth row, fourth column from the right: 中わニから花 |
+| `itowa-ni-mutsu-karahana` name | 糸輪に六つ唐花 (いとわにむつからはな) | Six-petalled arabesque flower in a thread ring |
+| `itowa-ni-mutsu-karahana` construction | 六つ唐花を縮めて、糸のように細い輪の中に、狭いすき間を残して収めます。 | The six-petalled arabesque flower scaled to fit a ring as fine as a thread, a narrow gap inside it. |
+| `itowa-ni-mutsu-karahana` source, place | 左頁、三段目、右から二列目「六ッから花」 | left page, third row, second column from the right: 六ッから花 |
+| `itowa-ni-mutsu-karahana` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の唐花が並ぶ18コマに、輪に入った六つ唐花はありません。図柄は、紋帳の18コマ、左頁、三段目、右から二列目の「六ッから花」から測った、このパッケージの「六つ唐花」で、大きさだけを変えて、このパッケージの糸輪に、輪の内側の白を残して収めています。このパッケージのほかの糸輪の紋（「糸輪に三つ矢」「糸輪に菊菱」など）と同じように、いちばん遠いところが輪の内側の白に接し、半径の0.94倍まで届きます。 | No cell of its own in the 1892 crest book: frame 18, where the book prints its arabesque flowers, has no six-petalled flower in a ring. The motif is the package's 六つ唐花 mutsu-karahana, measured from its cell, frame 18, left page, third row, second column from the right (六ッから花), unchanged but for its size, set in the package's thread ring with the package's white inside it, as the package's other thread-ringed crests set their motifs (糸輪に三つ矢 itowa-ni-mitsu-ya, 糸輪に菊菱): its farthest point at the white, 0.94 of the radius. |
 | `mitsuwari-karahana` name | 三つ割り唐花 (みつわりからはな) | Three split arabesque flowers |
 | `mitsuwari-karahana` construction | 一つの円を、半分の花三つで埋めます。花の中心は円の縁の真上と、そこから左右120度の位置に置きます。どの花も丸いふくらみのある長い花びら一枚を中央へ向け、左右の花びら二枚を縁に沿わせます。三つの花の間には、Y字形の白いすき間を残します。すき間は長い花びらの肩のあたりで広く、縁で細くなります。 | Three half flowers fill one circle, their hearts on its edge at the top and 120 degrees either side. Each opens towards the middle with one long scalloped petal, and two side petals run along the edge. A paper channel in the shape of a Y parts the three flowers, wide beside the shoulders of the long petals and narrow at the edge. |
 | `mitsuwari-karahana` source, place | 左頁、二段目、右から二列目「三ッワリから花」 | left page, second row, second column from the right: 三ッワリから花 |
@@ -1402,6 +1406,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `owari-tsuta` name | 大割蔦 (おおわりつた) | Large split ivy |
 | `owari-tsuta` construction | 小さな輪のまわりに、丸い縁の裂片を五つ、となり合うものの間に白い線を一本ずつあけて置きます。上に二つ（縦の線で分けます）、左右に一つずつ、下向きの一つを左右の裂片のあいだに置きます。どの裂片も外側の縁は丸いふくらみの連なりで、裂片の間の白い線は、大きな二つの円の弧（白い線一本の幅）です。小さな輪は、白い輪の中の円です。右半分、下の裂片の順に作図し、左半分はその場で作図します。 | Five round-edged lobes about a small ring, a white line between neighbours: two upper lobes parted by an upright line, one lobe to each side, and a lobe that points down between the side ones. Each lobe's outer edge is a run of round scallops, and the white lines between lobes are arcs of two large circles, each a white line wide; the small ring is a disc in a white ring. The right half is built in full, then the lower lobe, then the left half where it stands. |
 | `owari-tsuta` source, place | 左頁、一段目、右から一列目「大割蔦」（飾りのない五つの裂片。寸法を測り、コンパスと定規で描いたもの） | left page, first row, first column counted from the right: 大割蔦 (five plain lobes; measured, and drawn with compass and ruler) |
+| `itowa-ni-tsuta` name | 糸輪に蔦 (いとわにつた) | Ivy in a thread ring |
+| `itowa-ni-tsuta` construction | 蔦の葉を縮めて、糸のように細い輪の中に、狭いすき間を残して収めます。 | The ivy leaf scaled to fit a ring as fine as a thread, a narrow gap inside it. |
+| `itowa-ni-tsuta` source, place | 右頁、四段目、右から四列目「つた」（寸法を測り、コンパスと定規で描いたもの） | right page, fourth row, fourth column counted from the right: つた (measured, and drawn with compass and ruler) |
+| `itowa-ni-tsuta` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の蔦が並ぶ22コマには、中輪に入った蔦（「丸に蔦」、左頁、四段目、右から一列目）と鬼蔦（「中ワおにつた」）はありますが、糸輪に入った蔦はありません。図柄は、紋帳の22コマ、右頁、四段目、右から四列目の「つた」から測った、このパッケージの「蔦」で、大きさだけを変えて、このパッケージの糸輪に、輪の内側の白を残して収めています。このパッケージのほかの糸輪の紋（「糸輪に三つ矢」「糸輪に菊菱」など）と同じように、いちばん遠いところが輪の内側の白に接し、半径の0.94倍まで届きます。 | No cell of its own in the 1892 crest book: frame 22, where the book prints its ivy, has the ivy in a medium ring (丸に蔦, left page, fourth row, first column) and a demon ivy in a medium ring (中ワおにつた), but no ivy in a thread ring. The motif is the package's 蔦 tsuta, measured from its cell, frame 22, right page, fourth row, fourth column from the right (つた), unchanged but for its size, set in the package's thread ring with the package's white inside it, as the package's other thread-ringed crests set their motifs (糸輪に三つ矢 itowa-ni-mitsu-ya, 糸輪に菊菱): its farthest point at the white, 0.94 of the radius. |
 | `maru-ni-tsuta` name | 丸に蔦 (まるにつた) | Ivy in a circle |
 | `maru-ni-tsuta` construction | 直径の約10分の1の太さの輪の内側に、蔦の葉を収め、輪とのあいだに細い白線を残します。 | The ivy leaf inside a ring about a tenth of the diameter thick, a narrow white line between them. |
 | `maru-ni-tsuta` source, place | 左頁、四段目、右から一列目「丸に蔦」 | left page, fourth row, first column counted from the right: 丸に蔦 |
@@ -1956,6 +1964,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yotsu-inazuma` name | 四つ稲妻 (よついなづま) | Four lightning spirals |
 | `yotsu-inazuma` construction | 四つの四角い区画を、縦に二つ、横に二つ並べます。中心に円を描き、区画とその細い枠の辺と、渦の帯の辺にあたる直線を、円の端から端まで、平行な線ごとにまとめて引きます。左上の区画を先に作図します。細い四角い枠の中に、幅5の渦の帯を入れます。帯は区画の右の辺から始まり、左、上、右、下、左、上、右と進んで、短いかぎ形で終わります。ほかの三つの区画は、同じ区画を4分の1回転、半回転、4分の3回転まわした位置に、その場で作図します。 | Four square cells in a block, two by two. The circle is struck about the middle and the lines that bound the cells and their thin frames and the runs of the spiral are ruled from side to side of it, each set together. The top left cell is built in full: a thin square frame, and inside it a spiral band 5 wide that starts on the cell's right edge, runs left, up, right, down, left, up and right, and ends in a short hook. The other three cells are the same cell turned a quarter turn, a half turn and three quarters of a turn round the middle, each built where it stands. |
 | `yotsu-inazuma` source, place | 左頁、一段目の右から四つめ（いちばん左）「四ッいなづま」（寸法を測り、コンパスと定規で描いたもの） | left page, first row, fourth cell from the right (the leftmost): 四ッいなづま (measured, and drawn with compass and ruler) |
+| `hosowa-ni-yotsu-inazuma` name | 細輪に四つ稲妻 (ほそわによついなづま) | Four lightning spirals in a thin ring |
+| `hosowa-ni-yotsu-inazuma` construction | 四つ稲妻を縮めて、細い輪の中に、狭いすき間を残して収めます。 | The four lightning spirals scaled to fit a thin ring, a narrow gap inside it. |
+| `hosowa-ni-yotsu-inazuma` source, place | 左頁、一段目の右から四つめ（いちばん左）「四ッいなづま」（寸法を測り、コンパスと定規で描いたもの） | left page, first row, fourth cell from the right (the leftmost): 四ッいなづま (measured, and drawn with compass and ruler) |
+| `hosowa-ni-yotsu-inazuma` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の稲妻が並ぶ6コマには、糸輪に入った稲妻菱と紗綾形稲妻（「糸に四ッいなづま菱」「糸にさやがたいなづま」）と、輪に入った三つ稲妻（「丸に三ッいなづま」）はありますが、細輪に入った四つ稲妻はありません。図柄は、紋帳の6コマ、左頁、一段目、いちばん左の「四ッいなづま」から測った、このパッケージの「四つ稲妻」で、大きさだけを変えて、このパッケージの細輪に、輪の内側の白を残して収めています。このパッケージのほかの細輪の紋と同じように、中心から93.3（半径は96）のところにある外側の角が、輪の内側の白に接し、半径の0.90倍まで届きます。 | No cell of its own in the 1892 crest book: frame 6, where the book prints its lightning, has a lightning lozenge and a sayagata lightning in a thread ring (糸に四ッいなづま菱, 糸にさやがたいなづま) and three lightning spirals in a ring (丸に三ッいなづま), but not the four spirals in a thin ring. The motif is the package's 四つ稲妻 yotsu-inazuma, measured from its cell, frame 6, left page, first row, the leftmost cell (四ッいなづま), unchanged but for its size, set in the package's thin ring with the package's white inside it, as the package's other thin-ringed crests set their motifs: its outer corners, 93.3 of the radius 96 from the centre, meet the white, 0.90 of the radius. |
 | `itowa-ni-sayagata-inazuma` name | 糸輪に紗綾形稲妻 (いとわにさやがたいなずま) | Sayagata lightning in a thread ring |
 | `itowa-ni-sayagata-inazuma` construction | 輪を打ち、その中に中心のまわりの円を二つ描いて、横と縦の線との交わりを菱形の角にします。その角を通る四辺を引きます。辺と平行な線を、白い線の幅をあけて二本ずつ、辺の六分の一ごとに引き、菱形を六かける六のます目にします。上の一つに墨を入れます。上の角から右上の辺に沿う五ますの帯、その先から下へ折れる三ますの腕、腕の付け根の内側の一ますです。ほかの三つも同じ形で、ます目を時計回りに四分の一ずつ回したところに入れます。 | Strike a ring and, inside it, two circles about the middle that cut the level and upright lines at the lozenge's corners; rule its four sides through them. Rule lines parallel to the sides in pairs, a white line apart, at a sixth of the side apart, so the lozenge is a grid of six by six. Ink the top piece: a band of five cells along the upper right side from the top corner, an arm of three cells down from its end, and the cell inside its foot. The other three pieces are the same, a quarter turn of the grid each, clockwise. |
 | `itowa-ni-sayagata-inazuma` source, place | 左頁、四段目、右から四列目「糸にさやがたいなづま」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, fourth column from the right: 糸にさやがたいなづま (measured, and drawn with compass and ruler) |
@@ -2375,10 +2387,14 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-chigai-kuginuki` source, place | 右頁、三段目、右から一列目「丸ニ違くぎ抜」 | right page, third row, first column from the right: 丸ニ違くぎ抜 |
 | `itowa-ni-kasane-kuginuki` name | 糸輪に重ね釘抜 (いとわにかさねくぎぬき) | Layered nail pullers in a thin ring |
 | `itowa-ni-kasane-kuginuki` construction | 細い輪を打ち、その中に、小さな四角い穴のある四角の釘抜を辺を水平と垂直にして置きます。その上に、一回り大きく、小さな菱形の穴のある釘抜を角で立てて重ねます。上の釘抜の縁には細い白を残し、二つの穴が重なるところは、八つ角の小さな白を抜きます。 | Strike a thin ring. Set a square nail puller upright, with a small square hole, and over it one stood on its corner, larger and with a small diamond hole. The one on top leaves a narrow white line round its edges, and where the two holes meet, a small eight-sided space is left clear. |
-| `itowa-ni-kasane-kuginuki` source, place | 左頁、四段目、右から一列目「糸にかさね釘抜」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, first column from the right: 糸にかさね釘抜 (measured, and drawn with compass and ruler) |
+| `itowa-ni-kasane-kuginuki` source, place | 左頁、四段目、いちばん左「糸にかさね釘抜」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, the leftmost cell: 糸にかさね釘抜 (measured, and drawn with compass and ruler) |
 | `kuginuki-kuzushi` name | 釘抜崩し (くぎぬきくずし) | Interlaced rectangular nail pullers |
 | `kuginuki-kuzushi` construction | 横長の輪を縦長の輪に通します。四つの交わりでは上下を交互にし、上の輪の縁に細い白を残します。 | A wide horizontal loop passes through a narrower upright loop. At the four crossings the over-and-under order alternates, leaving a narrow white gap beside each upper edge. |
 | `kuginuki-kuzushi` source, place | 右頁、一段目、右から二列目「釘抜くづし」 | right page, first row, second column from the right: 釘抜くづし |
+| `maru-ni-kasane-kuginuki` name | 丸に重ね釘抜 (まるにかさねくぎぬき) | Layered nail pullers in a circle |
+| `maru-ni-kasane-kuginuki` construction | 糸輪に重ね釘抜と同じ二つの釘抜を、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。 | The layered nail pullers of the thread-ringed crest, set in a ring about a tenth of the diameter thick, a narrow gap inside it. |
+| `maru-ni-kasane-kuginuki` source, place | 左頁、四段目、いちばん左「糸にかさね釘抜」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, the leftmost cell: 糸にかさね釘抜 (measured, and drawn with compass and ruler) |
+| `maru-ni-kasane-kuginuki` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の釘抜が並ぶ26コマには、糸輪に入った重ね釘抜（「糸にかさね釘抜」、左頁、四段目、いちばん左）はありますが、中輪に入ったものはありません。釘抜は、このパッケージの「糸輪に重ね釘抜」が描くその図の釘抜で、大きさだけを変えています。糸輪をこのパッケージの中輪（ルール6）に替え、輪の内側の白を残して、いちばん遠い、辺を水平と垂直に置いた四角の角が半径の0.79倍、輪の内側の白に届くようにしています。 | No cell of its own in the 1892 crest book: frame 26, where the book prints its nail pullers, has the layered pair only in a thread ring (糸にかさね釘抜, left page, row 4, the leftmost cell), not in a medium ring. The nail pullers are that cell's, as the package's 糸輪に重ね釘抜 itowa-ni-kasane-kuginuki draws them, unchanged but for their size; the thread ring is replaced by the package's medium ring with the package's white inside it (rule 6), and the upright square's corners, the pair's farthest points, reach 0.79 of the radius, the ring's white. |
 | `futo-kutsuwa` name | 太轡 (ふとくつわ) | Thick horse bit |
 | `futo-kutsuwa` construction | 円盤を十字で四つに分けた各部分に、小さな穴を白く抜きます。広い十字と、その外側を囲む太い縁を残します。 | A solid disc has four small openings cut in quadrants, leaving a broad cross and a wide shoulder of ink around it. |
 | `futo-kutsuwa` source, place | 左頁、三段目、右から二列目「ふとくつわ」 | left page, third row, second column from the right: ふとくつわ |
@@ -2587,6 +2603,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tsuchi-guruma` name | 槌車 (つちぐるま) | Wheel of mallets |
 | `tsuchi-guruma` construction | 八本の輻と輪と轂の車のまわりに、八つの槌を置きます。どの槌も柄が輪から外へ出て頭を横に貫き、先が少し出ます。頭の丸い面は反時計回り側の端にあります。 | A wheel of eight spokes, a rim and a hub, with eight mallets round it. Each mallet's handle runs out from the rim through its head, which lies across it, and shows a little beyond. The round face of each head is on its anticlockwise end. |
 | `tsuchi-guruma` source, place | 左頁、三段目、右から四列目「つち車」 | left page, third row, fourth column from the right: つち車 |
+| `itowa-ni-itsutsu-tsuchi` name | 糸輪に五つ槌 (いとわにいつつづち) | Five mallets in a thread ring |
+| `itowa-ni-itsutsu-tsuchi` construction | 五つ槌を縮めて、糸のように細い輪の中に、狭いすき間を残して収めます。 | The five mallets scaled to fit a ring as fine as a thread, a narrow gap inside it. |
+| `itowa-ni-itsutsu-tsuchi` source, place | 右頁、一段目、右から一列目「五ッつち」 | right page, first row, first column from the right: 五ッつち |
+| `itowa-ni-itsutsu-tsuchi` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の槌が並ぶ23コマには、糸輪に入った一つの槌（「糸ワニつち」、右頁、二段目、右から一列目）はありますが、五つ槌はありません。図柄は、紋帳の23コマ、右頁、一段目、右から一列目の「五ッつち」から測った、このパッケージの「五つ槌」で、大きさだけを変えて、このパッケージの糸輪に、輪の内側の白を残して収めています。このパッケージのほかの糸輪の紋（「糸輪に三つ矢」「糸輪に菊菱」など）と同じように、いちばん遠いところが輪の内側の白に接し、半径の0.94倍まで届きます。もとの紋で配置円の上にある槌の外側の角が、輪の内側の白に接しています。 | No cell of its own in the 1892 crest book: frame 23, where the book prints its mallets, has one mallet in a thread ring (糸ワニつち, right page, second row, first column) but not five. The motif is the package's 五つ槌 itsutsu-tsuchi, measured from its cell, frame 23, right page, first row, first column from the right (五ッつち), unchanged but for its size, set in the package's thread ring with the package's white inside it, as the package's other thread-ringed crests set their motifs (糸輪に三つ矢 itowa-ni-mitsu-ya, 糸輪に菊菱): its farthest point at the white, 0.94 of the radius; its mallets' outer corners, on the plain crest's layout circle, meet the white. |
 | `himotsuki-tsuzumi` name | 紐付き鼓 (ひもつきつづみ) | Hand drum with cord |
 | `himotsuki-tsuzumi` construction | 丸い鼓の面を六か所で締め、回した紐の先に二つの房を付けます。 | A round drumhead is bound at six places and loops of cord end in two tassels. |
 | `himotsuki-tsuzumi` source, place | 右頁、三段目、右から三列目「紐付つづみ」 | right page, third row, third column from the right: 紐付つづみ |
@@ -2635,6 +2655,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hosowa-ni-futatsu-fukuro` name | 細輪に二つ袋 (ほそわにふたつふくろ) | Two bags in a thin ring |
 | `hosowa-ni-futatsu-fukuro` construction | 二つの袋のふくらみを向かい合わせます。袋口を広げ、結び紐の端に小さな玉を付けます。その対を細輪に収めます。 | Two drawstring bags face belly to belly. Each has a broad flared mouth and tied cords with small beads. The pair stands inside a thin ring. |
 | `hosowa-ni-futatsu-fukuro` source, place | 左頁、一段目、右から二列目「細ワニ二ッ袋」 | left page, first row, second column from the right: 細ワニ二ッ袋 |
+| `maru-ni-futatsu-fukuro` name | 丸に二つ袋 (まるにふたつふくろ) | Two bags in a circle |
+| `maru-ni-futatsu-fukuro` construction | 細輪に二つ袋と同じ二つの袋を、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。 | The two bags of the thin-ringed crest, set in a ring about a tenth of the diameter thick, a narrow gap inside it. |
+| `maru-ni-futatsu-fukuro` source, place | 左頁、一段目、右から二列目「細ワニ二ッ袋」 | left page, first row, second column from the right: 細ワニ二ッ袋 |
+| `maru-ni-futatsu-fukuro` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の袋が並ぶ32コマには、細輪に入った二つ袋（「細ワニ二ッ袋」、左頁、一段目、右から二列目）はありますが、中輪に入ったものはありません。袋は、このパッケージの「細輪に二つ袋」が描くその図の袋で、大きさだけを変えています。細輪をこのパッケージの中輪（ルール6）に替え、輪の内側の白を残して、いちばん遠い袋口の肩が半径の0.79倍、輪の内側の白に届くようにしています。 | No cell of its own in the 1892 crest book: frame 32, where the book prints its bags, has the two bags only in a thin ring (細ワニ二ッ袋, left page, first row, second column from the right), not in a medium ring. The bags are that cell's, as the package's 細輪に二つ袋 hosowa-ni-futatsu-fukuro draws them, unchanged but for their size; the thin ring is replaced by the package's medium ring with the package's white inside it (rule 6), and the flaps' shoulders, the bags' farthest points, reach 0.79 of the radius, the ring's white. |
 | `hokake-bune` name | 帆掛け船 (ほかけぶね) | Ship under sail |
 | `hokake-bune` construction | 三日月形の船体に、中央のマストと、幅より少し丈の高い帆を立て、帆に三本の継ぎ目を白く抜きます。 | A crescent hull, a mast on its middle, and a square sail a little taller than it is wide, cut across by three seams. |
 | `hokake-bune` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の二つの舟（32コマ、左頁、三段目と四段目、右から三列目「ふね」「おち□舟」）には、四角い帆も、帆の縫い目も、輪もありません。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: its two boats, frame 32, left page, third and fourth rows, third column (ふね and おち□舟), have no square sail, no seams and no ring. Its proportions are not recorded as measured from the book. |
@@ -3073,6 +3097,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kikko` source, place | 右頁、二段目、右から二列目「亀甲」（六角形だけ。この図は六角形の中に花もあり、亀甲に花菱もこの図をもとに描いています。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | right page, second row, second column counted from the right: 亀甲 (the hexagon only; the printed cell is the hexagon with a flower inside it, the cell kikko-ni-hanabishi is drawn from; the drawing was compared with this cell on 2026-12-06, not measured from it) |
 | `kikko` used by | キッコーマン | Kikkoman |
 | `kikko` used by, note | キッコーマンの名は、亀の甲羅の模様である「亀甲」に由来します。六角形マークは1820年ごろに使われ始めたと言われています。 | Kikkoman's name is written 亀甲萬: kikkō is the tortoise-shell pattern, and its hexagon mark is said to have been first used around 1820. |
+| `chuwa-ni-wari-kikko` name | 中輪に割り亀甲 (ちゅうわにわりきっこう) | Split tortoise shell in a medium ring |
+| `chuwa-ni-wari-kikko` construction | この亀甲はふつうの六角形より平たいので、角はコンパスで円周を区切って決めず、中心のまわりの円と辺が交わる点で決めます。中心のまわりに円を描きます。模様がとどく円の上に割れ目の下の角を置き、外の亀甲の肩の円、亀甲ごとの頂点の円、内側の亀甲の足の円も描きます。割れ目の線、たての辺、屋根の線を引き、屋根はどれも外の屋根と平行にします。こうして真ん中で割った六角形が割れ目の上に立ち、黒い帯、白い線、細い黒い線、白い窓になります。窓の中では、割れ目の真ん中に花を半分置きます。白い輪にかこまれた黒い花心、先に丸が三つある上の花びら、その両わきに先に丸が二つある花びらを置き、斜めの白い線で分けます。白いしべは真ん中に一本、両わきに横向きに一本ずつ引き、上の花びらには紋帳のとおり、尾のついたくさび形の白い印を一つ入れます。 | The shell is a hexagon flatter than a regular one, so its corners are not stepped round a circle: they are where its sides cross circles struck about the centre. Strike the circle the motif reaches, on which the split's lower corners stand, a circle for the outer shell's shoulders, and a circle for each shell's apex and each inner shell's foot. Rule the split, the upright sides and the roofs, each roof parallel to the outer one, so that a hexagon cut across its middle stands on the split: a black band, a white line, a thin black line and a white window. In the window, half a flower stands on the middle of the split: a black hub in a white ring, a top petal of three round lobes and a side petal of two lobes either side, parted by white lines on the diagonals, with a white stamen up the middle and one level on each side, and in the top petal the cell's white flick, a wedge with a tail. |
+| `chuwa-ni-wari-kikko` source, place | 左頁、一段目、右から四列目「中ワニ割きつかう」（寸法を測り、コンパスと定規で描いたもの） | left page, first row, fourth column from the right: 中ワニ割きつかう (measured, and drawn with compass and ruler) |
 | `kikko-hanabishi` name | 亀甲花菱 (きっこうはなびし) | Flower lozenge in a roundel and tortoise shell |
 | `kikko-hanabishi` construction | 角が上を向く一重の亀甲を作り、内側に円を引きます。その円の中に同じ形の花びら四枚からなる花菱を入れます。 | Rule one point-up hexagonal band. Strike a circular line inside it and set the four matching petals of the flower lozenge inside the circle. |
 | `kikko-hanabishi` source, place | 右頁、二段目、右から一列目「亀甲花びし」 | right page, second row, first column from the right: 亀甲花びし |
@@ -3359,6 +3386,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-hitotsu-bishi` construction | 直径の約10分の1の太さの輪の内側に、左右の角が輪に触れないよう細い白を残して、一つ菱を割り付けます。 | The single lozenge laid out inside a ring about a tenth of the diameter thick, its side corners a narrow white from the ring. |
 | `maru-ni-hitotsu-bishi` source, place | 菱の形だけ。左頁、一段目、右から一列目「ひし」（寸法を測り、コンパスと定規で描いたもの） | the lozenge only, left page, first row, first column counted from the right: ひし (measured, and drawn with compass and ruler) |
 | `maru-ni-hitotsu-bishi` variant source | 1892年の紋帳に、この紋そのものの図はありません。輪に入った菱一つの図はありません。菱は、紋帳の「ひし」（43コマ、左頁、一段目、右から一列目）から測ったもので、このパッケージの中輪（ルール6）に入れています。 | No cell of its own in the 1892 crest book: the book prints no single lozenge in a ring. Its lozenge is measured from the book's ひし (frame 43, left page, first row, first column), set in the package's medium ring (rule 6). |
+| `maru-ni-matsukawa-bishi` name | 丸に松皮菱 (まるにまつかわびし) | Pine-bark lozenge in a circle |
+| `maru-ni-matsukawa-bishi` construction | 松皮菱を、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。 | The pine-bark lozenge set in a ring about a tenth of the diameter thick, a narrow gap inside it. |
+| `maru-ni-matsukawa-bishi` source, place | 右頁、三段目、右から三列目「松川菱」（寸法を測り、コンパスと定規で描いたもの） | right page, third row, third column counted from the right: 松川菱 (measured, and drawn with compass and ruler) |
+| `maru-ni-matsukawa-bishi` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の松皮菱が並ぶ43コマには、松皮菱（「松川菱」）、輪郭だけのもの（「かげ松川ひし」）、三つのもの（「三ッ松川ひし」）と五つのもの（「五ッ松川ひし」）はありますが、中輪に入ったものはありません。図柄は、このパッケージの「松皮菱」で、紋帳の43コマ、右頁、三段目、右から三列目の「松川菱」から寸法を測ったものです。大きさだけを変えて、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。真ん中の菱の左右の角がいちばん遠い点で、半径の0.79倍、輪の内側の白に届きます。 | No cell of its own in the 1892 crest book: frame 43, where the book prints its pine-bark lozenges, has one plain (松川菱), one in outline (かげ松川ひし) and three and five together (三ッ松川ひし, 五ッ松川ひし), but none in a medium ring. The motif is the package's 松皮菱 matsukawa-bishi, measured from its cell, frame 43, right page, third row, third column counted from the right (松川菱), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6): the middle lozenge's side corners, its farthest points, reach 0.79 of the radius, the ring's white. |
 | `maru-ni-sori-bishi` name | 丸に反り菱 (まるにそりびし) | Curved lozenge in a circle |
 | `maru-ni-sori-bishi` construction | 横長の菱の角を四本の内側へ反った円弧で結びます。左右の角は輪のすぐ内側まで届きます。四辺は同じコンパスの幅で引きます。 | Four circle arcs bow inward from the corners of a broad lozenge. The horizontal points nearly reach the ring. The same compass width strikes every side. |
 | `maru-ni-sori-bishi` source, place | 左頁、二段目、右から二列目「丸ニそりひし」 | left page, second row, second column from the right: 丸ニそりひし |
@@ -3547,6 +3578,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chuwa` name | 中輪 (ちゅうわ) | Medium ring |
 | `chuwa` construction | 同じ中心に円を二つ描きます。外側は割付の円、内側はそこから16.8内側の円で、幅は直径の約10分の1です。 | Two circles about the centre, the outer the layout circle and the inner struck 16.8 inside it, about a tenth of the diameter. |
 | `chuwa` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の輪だけの図は細輪と太輪で（15コマ、右頁、右から四列目）、中丸は中に紋が入った図だけです（「中丸に三つ雁金」、18コマ、右頁、三段目、右から二列目）。同じ中心の円二つで作る簡単な作図で、このパッケージの中輪（ルール6）です。 | No cell of its own in the 1892 crest book: its rings alone are a thin ring and a thick one (細輪 and 太輪, frame 15, right page, fourth column), and its medium ring 中丸 only holds a motif (中丸に三つ雁金, frame 18, right page, third row, second column from the right). It is a plain geometric construction, the package's medium ring (rule 6). |
+| `futowa` name | 太輪 (ふとわ) | Thick ring |
+| `futowa` construction | 同じ中心に円を二つ描きます。外側は割付の円、内側はそこから43内側の円で、半径は外の円の半分より少し大きくなります。紋帳の図のとおり、幅の広い帯になります。これは輪だけの紋で、模様を囲む太輪には、パッケージの細めの太さを使います。 | Two circles about the centre, the outer the layout circle and the inner struck 43 inside it, a little more than half the outer's radius: a broad band, as the book's cell draws it. This is the ring as a crest by itself; a thick ring that frames a motif keeps the package's lighter weight. |
+| `futowa` source, place | 右頁、四段目、右から四列目「太輪」 | right page, fourth row, fourth column from the right: 太輪 |
 | `kokumochi` name | 石持ち (こくもち) | Black disc |
 | `kokumochi` construction | 割付の円を中心に描き、その中を黒く塗ります。 | The layout circle, struck about the centre and filled in black. |
 | `kokumochi` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の石持は、どれも中に紋を白く抜いた図で（「石持片ばみ」、16コマ、右頁、四段目、右から一列目）、黒い丸だけの図はありません。割付の円を黒く塗る簡単な作図です。 | No cell of its own in the 1892 crest book: its black discs, 石持, always hold a motif cut out of them (石持片ばみ, frame 16, right page, fourth row, first column), and there is no disc alone. It is a plain geometric construction, the layout circle filled in black. |
@@ -3672,6 +3706,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `book_open_crest` | 「{name}」の家紋カードを開く | Open the crest card for {name} |
 | demo `book_card` | 1892年の紋帳で見る | In the 1892 book |
 | demo `book_card_place` | 1892年の紋帳で見る（{frame}コマ目・{page}・上から{row}段目・右から{col}列目） | In the 1892 book (frame {frame}, {page}, row {row}, column {col} from the right) |
+| demo `book_parts` | 部品を1892年の紋帳で見る | Its parts in the 1892 book |
+| demo `book_parts_place` | 部品を1892年の紋帳で見る（{frame}コマ目・{page}・上から{row}段目・右から{col}列目） | Its parts in the 1892 book (frame {frame}, {page}, row {row}, column {col} from the right) |
 | demo `pageBack` | デモ | Demo |
 | demo `pageSamurai` | 武将 | Samurai |
 | demo `pageHelp` | 協力する | Contribute |
@@ -3882,6 +3918,43 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `rel_name-derived` | 名称がこの図柄に由来 | Name comes from this design |
 | demo `use_title` | 使い方 | Use it |
 | demo `use_blurb` | 要素、モジュール、読み込みの例です。 | The element, the module, and the lookup. |
+| demo `tab_shortlist` | 比較リスト | Shortlist |
+| demo `shortlist_add` | 比較リストに追加 | Add to shortlist |
+| demo `shortlist_view` | 比較リストを見る（{n}） | View shortlist ({n}) |
+| demo `shortlist_remove_this` | 比較リストから外す | Remove from shortlist |
+| demo `shortlist_browse` | 家紋を探す | Browse crests |
+| demo `shortlist_empty` | 家紋を開いて比較リストに追加すると、ここで見比べられます。 | Open a crest and add it to the shortlist to compare it here. |
+| demo `shortlist_remove` | 外す | Remove |
+| demo `shortlist_remove_name` | 比較リストから{name}を外す | Remove {name} from shortlist |
+| demo `shortlist_limit` | 比較リストには12件まで追加できます。 | The shortlist holds up to 12 crests. |
+| demo `shortlist_added` | 比較リストに追加しました。 | Added to shortlist. |
+| demo `shortlist_removed` | 比較リストから外しました。 | Removed from shortlist. |
+| demo `shortlist_revision` | 図の改訂番号 {revision} | Drawing revision {revision} |
+| demo `shortlist_loading_revision` | 図の改訂 {revision} を読み込み中… | Loading drawing revision {revision}… |
+| demo `shortlist_newer` | 新しい改訂 {revision} を表示しています。リンクで指定された改訂は {pinned} です。 | Showing newer revision {revision}. The link pins revision {pinned}. |
+| demo `shortlist_unavailable` | 改訂 {revision} を表示しています。リンクで指定された改訂 {pinned} は表示できません。 | Showing revision {revision}. The link’s revision {pinned} is unavailable here. |
+| demo `shortlist_archived` | 改訂 {revision} のアーカイブ版SVGを開く | Open archived SVG for revision {revision} |
+| demo `shortlist_url` | 共有用リンク | Shareable link |
+| demo `shortlist_copy` | リンクをコピー | Copy link |
+| demo `shortlist_copy_failed` | リンクをコピーできませんでした。表示されているリンクを選んでコピーしてください。 | Could not copy the link. Select and copy the address. |
+| demo `shortlist_download` | SVGをまとめて保存（ZIP） | Download all SVGs (ZIP) |
+| demo `shortlist_export_selection` | 選択中：{name}。上の別の家紋を選ぶと切り替わります。 | Selected: {name}. Tap another crest above to switch. |
+| demo `shortlist_download_about` | 比較リストの家紋をすべて、上で選んだ色のSVGで保存します。名前・改訂番号・出典をまとめた manifest.json も入ります。 | Every crest on the list as SVG, in the colours above, with manifest.json giving names, revisions and sources. |
+| demo `export_title` | 書き出し | Export artwork |
+| demo `export_crop` | トリミング | Crop |
+| demo `export_original` | 元の表示範囲 | Original view box |
+| demo `export_ink` | 家紋に合わせる | Fit to ink |
+| demo `export_padding` | 余白（作図単位） | Padding (drawing units) |
+| demo `export_mm` | SVGの印刷サイズ（mm） | SVG print size (mm) |
+| demo `export_scalable` | 寸法を指定しない | Scalable |
+| demo `export_ring` | 輪を含める | Include ring |
+| demo `paper_transparent` | 透明な背景 | Transparent background |
+| demo `export_reverse` | 黒地に白 | White on black |
+| demo `export_working` | 書き出しの準備中… | Preparing artwork… |
+| demo `export_failed` | 書き出しに失敗しました。寸法を確認して、もう一度お試しください。 | Could not export the artwork. Check the dimensions and try again. |
+| demo `copy_svg` | SVGをコピー | Copy SVG |
+| demo `copy_embed` | 埋め込みコードをコピー | Copy embed code |
+| demo `copy_failed` | クリップボードにコピーできませんでした。 | Could not copy to the clipboard. |
 | demo `download_svg` | SVGを保存 | Download SVG |
 | demo `download_png` | PNGを保存 | Download PNG |
 | demo `png_size` | PNGの大きさ | PNG size |
@@ -3907,6 +3980,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `group_motif` | 図柄でまとめる | Group by motif |
 | demo `frames_badge` | 枠付き+{n} | +{n} in frames |
 | demo `variants` | 同じ種類の紋 | Variants |
+| demo `variants_back` | 前の紋へ | Earlier variants |
+| demo `variants_on` | 次の紋へ | Later variants |
+| demo `variants_hint` | 押すと、その紋を表示します。 | Press one to show it. |
 | demo `no_label` | No.{n} | No. {n} |
 | demo `moreTitle` | 自分のページで使う | Use it in your own page |
 | demo `moreText` | パッケージを追加し、ページで見せる家紋だけを読み込みます。家紋は一つずつ独立したモジュールで、要素を使えばどこにでも置けます。 | Add the package, import the crests a page shows, and every crest is a module of its own. The element draws one anywhere. |

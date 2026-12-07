@@ -105,6 +105,26 @@ export const mutsuKarahana = defineCrest({
   },
 });
 
+export const itowaNiMutsuKarahana = defineCrest({
+  id: "itowa-ni-mutsu-karahana",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 18, where the book prints its arabesque flowers, has no six-petalled flower in a ring. The motif is the package's 六つ唐花 mutsu-karahana, measured from its cell, frame 18, left page, third row, second column from the right (六ッから花), unchanged but for its size, set in the package's thread ring with the package's white inside it, as the package's other thread-ringed crests set their motifs (糸輪に三つ矢 itowa-ni-mitsu-ya, 糸輪に菊菱): its farthest point at the white, 0.94 of the radius.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の唐花が並ぶ18コマに、輪に入った六つ唐花はありません。図柄は、紋帳の18コマ、左頁、三段目、右から二列目の「六ッから花」から測った、このパッケージの「六つ唐花」で、大きさだけを変えて、このパッケージの糸輪に、輪の内側の白を残して収めています。このパッケージのほかの糸輪の紋（「糸輪に三つ矢」「糸輪に菊菱」など）と同じように、いちばん遠いところが輪の内側の白に接し、半径の0.94倍まで届きます。",
+  },
+  name: { en: "Six-petalled arabesque flower in a thread ring", ja: "糸輪に六つ唐花" },
+  reading: "いとわにむつからはな",
+  romaji: "itowa ni mutsu karahana",
+  frame: "ring-thread",
+  motifs: mutsuKarahana.motifs,
+  families: [],
+  aliases: ["six-petalled flower in a thread ring", "糸輪に六ッ唐花"],
+  construction: { en: "The six-petalled arabesque flower scaled to fit a ring as fine as a thread, a narrow gap inside it.", ja: "六つ唐花を縮めて、糸のように細い輪の中に、狭いすき間を残して収めます。" },
+  source: mutsuKarahana.source,
+  build(c) {
+    karahanaBuild(c, c.ring("ring-thread") - RING_GAP, 6);
+  },
+});
+
 export const mitsumoriKarahana = defineCrest({
   id: "mitsumori-karahana",
   name: { en: "Three clustered arabesque flowers", ja: "三つ盛り唐花" },

@@ -3,16 +3,18 @@
 // tiles and the panel are <kamon-crest> elements, the facts are /manifest's, the search is /search's, the parts are /parts'.
 // The page's words are set as text, never as HTML.
 import "./dist/element-define.js";
-import { crest, crestConstruction, crestSteps } from "./dist/load.js";
+import { crestConstruction, crestSteps } from "./dist/load.js";
 import { MANIFEST, manifest, motifFamily, variantsOf } from "./dist/manifest.js";
 import { ARRANGEMENTS, FRAMES, MOTIFS, TURNS, countName, term } from "./dist/parts.js";
-import { fullBuilt, isolated, staticSvg, stepCaption, stepSvg } from "./dist/animate.js";
+import { fullBuilt, isolated, stepCaption, stepSvg } from "./dist/animate.js";
 import { GRADES, facets, findCrests, rankCrests } from "./dist/search.js";
 import { BOOK_PARAMS, mountBook } from "./book.js";
 import { mountColours } from "./colours.js";
+import { copyText, mountExportPanel } from "./export-panel.js";
 import { keepOpen, mountFold, wasOpen } from "./fold.js";
 import { japanese as LATEST_JAPANESE, releases as LATEST_RELEASES } from "./latest-data.js";
 import { mountSamurai } from "./samurai.js";
+import { mountShortlist } from "./shortlist.js";
 import { WORDS } from "./words.js";
 
 const $ = (id) => document.getElementById(id);
@@ -31,19 +33,17 @@ const nameOf = (record) => (ja() ? record.name.ja : record.name.en);
 const termName = (one) => (ja() ? one.ja : one.en);
 const COUNTS = ["circles", "lines", "arcs", "steps", "widths", "fills"];
 // A crest's counts in words: 円 12・直線 6・手順 23・コンパス幅 3種.
-const statsText = (stats, keys = [...COUNTS, "symmetry"]) =>
-  keys
-    .map((key) => {
-      if (key !== "symmetry") return `${say(`stat_${key}`)} ${stats[key]}${key === "widths" && ja() ? "種" : ""}`;
-      const bits = [stats.symmetry.turns === 0 ? say("sym_any") : stats.symmetry.turns > 1 ? say("sym_turns", { n: stats.symmetry.turns }) : "", stats.symmetry.mirror ? say("sym_mirror") : ""].filter(Boolean);
-      return `${say("stat_symmetry")} ${bits.length === 0 ? say("sym_none") : bits.join(ja() ? "・" : ", ")}`;
-    })
-    .join(ja() ? "・" : " · ");
+const statValue = (stats, key) => {
+  if (key !== "symmetry") return `${stats[key]}${key === "widths" && ja() ? "種" : ""}`;
+  const bits = [stats.symmetry.turns === 0 ? say("sym_any") : stats.symmetry.turns > 1 ? say("sym_turns", { n: stats.symmetry.turns }) : "", stats.symmetry.mirror ? say("sym_mirror") : ""].filter(Boolean);
+  return bits.length === 0 ? say("sym_none") : bits.join(ja() ? "・" : ", ");
+};
+const statsText = (stats, keys = [...COUNTS, "symmetry"]) => keys.map((key) => `${say(`stat_${key}`)} ${statValue(stats, key)}`).join(ja() ? "・" : " · ");
 // A crest's complexity in words: Complexity 59 · Moderate.
 const complexityText = (stats) => `${say("complexity")} ${stats.meter}${ja() ? "・" : " · "}${termName(GRADES[stats.grade - 1])}`;
 const KINDS = ["plant", "animal", "object", "shape", "sky"];
 const FRAME_CHOICES = ["all", "none", "ring", "hexagon", "mokko"];
-const TABS = ["catalogue", "samurai", "latest", "book", "complexity", "parts"];
+const TABS = ["catalogue", "samurai", "latest", "book", "complexity", "parts", "shortlist"];
 const BROWSE_TABS = ["catalogue", "samurai", "latest", "complexity"];
 const FILTERS_KEY = "kamon-catalogue-filters";
 const FILTER_DEFAULTS = { frame: "all", kind: "all", motif: "all", count: "any", arrangement: "any", used: false, origin: "all", grouped: false };
@@ -104,6 +104,7 @@ const remember = () => {
     url.hash = "";
   }
   put("open", state.open, null);
+  shortlist.writeUrl(query);
   history.replaceState(null, "", url);
 };
 
@@ -519,10 +520,11 @@ const refresh = () => {
     tab.tabIndex = selected ? 0 : -1;
   }
   const view = state.tab === "complexity" ? "catalogue" : state.tab;
-  for (const panel of ["catalogue", "samurai", "latest", "book", "parts"]) $(`${panel}-panel`).hidden = panel !== view;
+  for (const panel of ["catalogue", "samurai", "latest", "book", "parts", "shortlist"]) $(`${panel}-panel`).hidden = panel !== view;
   remember();
   if (view === "parts") renderParts();
   else if (view === "book") bookPanel.show();
+  else if (view === "shortlist") shortlist.render();
   else renderBrowse(view);
   familyHelp?.refresh?.();
   markReady($(`${view}-panel`));
@@ -604,14 +606,6 @@ const setFull = (on) => {
 };
 // The finished crest as the switches have it: line art when the fill is off, the crest's own outlines.
 // The finished crest as an SVG string. A colour of the ink and a background (a square of the paper behind it) are written into the file only when given.
-const finishedSvg = async (options) => {
-  if (switches.fill !== false) return crest(detail.id, options);
-  const rect = options.background === undefined ? "" : `<rect width="200" height="200" fill="${options.background}"/>`;
-  const line = staticSvg(await crestSteps(detail.id), { fill: false }).replace("<svg ", `<svg${options.color === undefined ? "" : ` style="color:${options.color}"`} `);
-
-  return line.replace(/>/, `>${rect}`);
-};
-
 const crestElement = () => $("detail-crest");
 // A crest still traced from the book has no construction to play: its card shows it finished, with a note.
 const redrawn = () => manifest(detail.id)?.redrawing === true;
@@ -625,6 +619,9 @@ const showWith = (filter) => {
 // The chips, the words under them and the two actions, for the part shown alone (or none).
 const paintPart = () => {
   const chip = pressed();
+  const shapes = detail.construction.shapes;
+  cardExport.update(true, chip === null && manifest(detail.id).frame.startsWith("ring-") && shapes.some((shape) => shape.part !== "frame"));
+  cardExport.clear();
   foldParts();
   for (const one of document.querySelectorAll("#parts-row [data-key]")) one.setAttribute("aria-pressed", String(one === chip));
   $("part-actions").hidden = chip === null;
@@ -633,14 +630,14 @@ const paintPart = () => {
     return;
   }
   const { part, kind, term: id } = chip.dataset;
-  const shapes = detail.construction.shapes.filter((shape) => shape.part === part);
-  const turned = shapes.some((shape) => shape.turn !== undefined);
+  const partShapes = shapes.filter((shape) => shape.part === part);
+  const turned = partShapes.some((shape) => shape.turn !== undefined);
   const picked = term(id);
   $("part-about").textContent =
     kind === "part_count"
       ? say(id === "1" ? "about_one" : turned ? "about_count" : "about_whole", { n: ja() ? countName(Number(id), "ja") : id, motif: termName(term(part)) })
       : `${termName(picked)} ${ja() ? `（${picked.reading}）` : `(${picked.reading})`}: ${ja() ? picked.about.ja : picked.about.en}${kind === "part_arrangement" ? ` ${say(turned ? "about_axes" : "about_no_axes")}` : ""}`;
-  $("draw-part").disabled = shapes.length === 0;
+  $("draw-part").disabled = partShapes.length === 0;
   const names = { frame: "frame", kind: "kind", motif: "motif", count: "count", arrangement: "arr", query: "q" };
   $("more-part").href = `?${new URLSearchParams(Object.entries(filterOf(chip.dataset)).map(([key, value]) => [names[key], value]))}`;
 };
@@ -743,9 +740,17 @@ const fillDetail = async (id, play = true) => {
   detail.part = null;
   detail.view = null;
   state.open = id;
+  cardExport.update(false);
+  cardExport.clear();
+  $("detail-shortlist").disabled = true;
+  $("detail-shortlist-status").textContent = "";
+  $("copied").textContent = "";
   remember();
   const [steps, text] = await Promise.all([crestSteps(id), crestConstruction(id)]);
+  if (state.open !== id) return;
   detail.construction = steps;
+  $("detail-shortlist").disabled = false;
+  paintShortlist(record.id);
   setSwitches();
   $("detail-title").textContent = nameOf(record);
   $("detail-other").textContent = ja() ? `${record.name.en} · ${record.name.reading} · ${record.name.romaji}` : `${record.name.ja} · ${record.name.reading} · ${record.name.romaji}`;
@@ -756,11 +761,12 @@ const fillDetail = async (id, play = true) => {
   $("detail-origin").textContent = `${say("origin_variant_mark")}: ${say("origin_variant_about")}`;
   const book = BOOK_LINKS[id] ?? [];
   $("detail-book").hidden = book.length === 0;
-  $("detail-book").replaceChildren(...book.map(({ href, frame, page, row, col }, index) => {
-    const name = book.length === 1 ? say("book_card") : say("book_card_place", { frame, page: say(`book_page_${page}`), row, col });
+  $("detail-book").replaceChildren(...book.map(({ href, frame, page, row, col }) => {
+    const [one, place] = record.origin === "variant" ? ["book_parts", "book_parts_place"] : ["book_card", "book_card_place"];
+    const name = book.length === 1 ? say(one) : say(place, { frame, page: say(`book_page_${page}`), row, col });
     const query = new URL(href, location.href);
     query.searchParams.set("lang", language.lang);
-    return make("span", {}, index === 0 ? "" : " · ", make("a", { href: query.href, textContent: name }));
+    return make("a", { href: query.href, className: "fam-button", textContent: name });
   }));
   // Who contributed it, for a crest drawn by someone outside the maintainer (scripts/contributors.mjs), linked to their GitHub.
   const by = CONTRIBUTED[record.id];
@@ -771,9 +777,13 @@ const fillDetail = async (id, play = true) => {
   }
   const kin = variantsOf(id);
   $("variants-block").hidden = kin.length < 2;
+  $("variants-count").textContent = say("crests_with", { n: kin.length });
+  $("variants-name").textContent = say("variants_hint");
+  // The full name of the tile pointed at or focused, on its own line under the row, so that it covers nothing.
+  const showName = (one) => () => ($("variants-name").textContent = one === null ? say("variants_hint") : nameOf(one));
   $("variants").replaceChildren(
     ...kin.map((one) => {
-      const tile = make("button", { type: "button", className: "vtile", title: nameOf(one) });
+      const tile = make("button", { type: "button", className: "vtile" });
       tile.dataset.testid = `variant-${one.id}`;
       tile.dataset.id = one.id;
       tile.setAttribute("aria-pressed", String(one.id === id));
@@ -782,11 +792,18 @@ const fillDetail = async (id, play = true) => {
       for (const [name, value] of [["crest", one.id], ["size", "52"], ["loading", "eager"], ["label", nameOf(one)]]) picture.setAttribute(name, value);
       tile.append(make("span", { className: "pic" }, picture), make("span", { className: "name", textContent: nameOf(one) }));
       tile.addEventListener("click", () => void (one.id === detail.id ? null : fillDetail(one.id, true)));
+      for (const type of ["pointerenter", "focus"]) tile.addEventListener(type, showName(one));
+      for (const type of ["pointerleave", "blur"]) tile.addEventListener(type, showName(null));
 
       return tile;
     }),
   );
-  $("stats").textContent = record.redrawing === true ? say("redrawing_counts") : `${complexityText(record.stats)}${ja() ? "・" : " · "}${statsText(record.stats)}`;
+  const current = $("variants").querySelector('[aria-current="true"]');
+  $("variants").scrollLeft = current === null ? 0 : current.offsetLeft - ($("variants").clientWidth - current.offsetWidth) / 2;
+  syncStrip();
+  // The facts as labelled values, each one whole on its line: the complexity and its grade, the counts, the symmetry.
+  const facts = [[say("complexity"), `${record.stats.meter}${ja() ? "・" : " · "}${termName(GRADES[record.stats.grade - 1])}`], ...[...COUNTS, "symmetry"].map((key) => [say(`stat_${key}`), statValue(record.stats, key)])];
+  $("stats").replaceChildren(record.redrawing === true ? make("p", { textContent: say("redrawing_counts") }) : make("dl", {}, ...facts.map(([label, value]) => make("div", { className: "fact" }, make("dt", { textContent: label }), make("dd", { textContent: value })))));
   $("detail").toggleAttribute("data-redrawing", record.redrawing === true);
   const element = crestElement();
   reserveBox(element);
@@ -841,6 +858,19 @@ const fillDetail = async (id, play = true) => {
   else if (play) await playDetail();
 };
 
+// The row of variants scrolls sideways; its two arrows move it a screen at a time, and show only when there is more to see.
+const syncStrip = () => {
+  const strip = $("variants");
+  const end = strip.scrollWidth - strip.clientWidth;
+  $("variants-nav").hidden = end <= 1;
+  $("variants-back").disabled = strip.scrollLeft <= 1;
+  $("variants-on").disabled = strip.scrollLeft >= end - 1;
+};
+const moveStrip = (way) => {
+  const strip = $("variants");
+  strip.scrollBy({ left: way * Math.max(strip.clientWidth * 0.8, 96), behavior: reduced.matches ? "auto" : "smooth" });
+};
+
 const openCrest = async (id) => {
   stopPreview();
   const dialog = $("detail");
@@ -858,13 +888,43 @@ const samurai = mountSamurai({
   say, ja, onOpen: openFromTab, preview: (tile, picture) => previewTile(tile, picture, "samurai"),
 });
 
-const download = (name, blob) => {
-  const link = make("a", { href: URL.createObjectURL(blob), download: name });
-  document.body.append(link);
-  link.click();
-  link.remove();
-  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+const showTab = (tab) => {
+  if (tab !== state.tab) {
+    state.tab = tab;
+    refresh();
+  }
+  $(`tab-${tab}`).focus();
 };
+const shortlist = mountShortlist({ asked, say, lang: () => language.lang, show: showTab, onChange: remember, bookLinks: BOOK_LINKS });
+// The crest window's two shortlist buttons: add or remove this crest, and go to the list, with how many it holds.
+const paintShortlist = (id) => {
+  $("detail-shortlist").textContent = say(shortlist.has(id) ? "shortlist_remove_this" : "shortlist_add");
+  $("detail-view-shortlist").textContent = say("shortlist_view", { n: shortlist.size() });
+  $("detail-view-shortlist").hidden = shortlist.size() === 0;
+};
+const cardExport = mountExportPanel({
+  prefix: "", say,
+  selection: () => {
+    const picked = pressed()?.dataset;
+    const part = detail.construction.shapes.some((shape) => shape.part === picked?.part) ? picked.part : undefined;
+    const style = getComputedStyle(crestElement());
+    const inverted = crestElement().getAttribute("invert") === "on";
+    return {
+      id: detail.id,
+      options: {
+        color: style.color,
+        background: colours.paper || undefined,
+        reversed: inverted,
+        discRadius: inverted ? Number(crestElement().querySelector("circle[data-disc]")?.getAttribute("r") ?? 100) : undefined,
+        discColor: inverted ? style.getPropertyValue("--kamon-paper").trim() : undefined,
+        fill: isOn("fill"),
+        part,
+        firstUnit: picked?.kind === "part_count",
+        language: language.lang,
+      },
+    };
+  },
+});
 
 // Two folds under the speed row, both closed to begin with and kept as they were left on this device: Options (the colours, then the
 // switches few people need) and Parts (the crest's parts, which show one alone). The Options fold was once called Advanced, and its
@@ -899,6 +959,17 @@ const init = () => {
     else foldParts();
   });
   colours = mountColours({ container: $("colours"), idPrefix: "", say, onChange: paintColours });
+  $("detail-shortlist").addEventListener("click", () => {
+    const id = manifest(detail.id).id;
+    const changed = shortlist.toggle(id);
+    paintShortlist(id);
+    $("detail-shortlist-status").textContent = say(!changed ? "shortlist_limit" : shortlist.has(id) ? "shortlist_added" : "shortlist_removed");
+  });
+  $("detail-view-shortlist").addEventListener("click", () => {
+    $("detail").close();
+    state.open = null;
+    showTab("shortlist");
+  });
   sayAll();
   mountFold($("filters-toggle"), $("catalogue-filters"), FILTERS_KEY);
   reduced.addEventListener("change", stopPreview);
@@ -911,19 +982,13 @@ const init = () => {
     Object.assign(state, FILTER_DEFAULTS, { query: "", by: "score", order: "asc" });
     refresh();
   });
-  const selectTab = (tab) => {
-    if (tab === state.tab) return;
-    state.tab = tab;
-    refresh();
-  };
-  for (const tab of $("tabs").querySelectorAll("[data-tab]")) tab.addEventListener("click", () => selectTab(tab.dataset.tab));
+  for (const tab of $("tabs").querySelectorAll("[data-tab]")) tab.addEventListener("click", () => showTab(tab.dataset.tab));
   $("tab-catalogue").parentElement.addEventListener("keydown", (event) => {
     const index = TABS.indexOf(event.target.dataset.tab);
     const next = { ArrowLeft: (index + TABS.length - 1) % TABS.length, ArrowRight: (index + 1) % TABS.length, Home: 0, End: TABS.length - 1 }[event.key];
     if (index < 0 || next === undefined) return;
     event.preventDefault();
-    selectTab(TABS[next]);
-    $(`tab-${TABS[next]}`).focus();
+    showTab(TABS[next]);
   });
   $("detail").addEventListener("close", () => {
     clearInterval(timer);
@@ -932,6 +997,10 @@ const init = () => {
     remember();
   });
   $("draw").addEventListener("click", () => void playDetail());
+  $("variants").addEventListener("scroll", syncStrip, { passive: true });
+  new ResizeObserver(syncStrip).observe($("variants"));
+  $("variants-back").addEventListener("click", () => moveStrip(-1));
+  $("variants-on").addEventListener("click", () => moveStrip(1));
   $("draw-part").addEventListener("click", async () => {
     await crestElement().step(-1);
     await crestElement().play();
@@ -1128,26 +1197,12 @@ const init = () => {
     });
   }
   $("embed-copy").addEventListener("click", async (event) => {
-    await navigator.clipboard?.writeText(event.currentTarget.dataset.text ?? "").catch(() => {});
-    $("copied").textContent = say("copied");
-    setTimeout(() => ($("copied").textContent = ""), 1500);
-  });
-  $("download-svg").addEventListener("click", async () => {
-    // A file for drawing programs (Illustrator, Inkscape, Affinity): the colour on screen written in, not currentColor, and a printed size of 100 mm.
-    const color = getComputedStyle(crestElement()).color || "#000000";
-    const svg = (await finishedSvg({ title: nameOf(manifest(detail.id)), color, ...(colours.paper === "" ? {} : { background: colours.paper }) })).replace(/currentColor/g, color).replace("<svg ", '<svg width="100mm" height="100mm" ');
-    download(`${detail.id}.svg`, new Blob([svg], { type: "image/svg+xml" }));
-  });
-  $("download-png").addEventListener("click", async () => {
-    const size = Number($("png-size").value);
-    const svg = await finishedSvg({ color: colours.ink === "" ? "#1f2320" : colours.ink, background: colours.paper === "" ? "#ffffff" : colours.paper });
-    const image = new Image();
-    image.onload = () => {
-      const canvas = Object.assign(document.createElement("canvas"), { width: size, height: size });
-      canvas.getContext("2d").drawImage(image, 0, 0, size, size);
-      canvas.toBlob((blob) => blob && download(`${detail.id}-${size}.png`, blob), "image/png");
-    };
-    image.src = `data:image/svg+xml;base64,${btoa(unescape(encodeURIComponent(svg)))}`;
+    try {
+      await copyText(event.currentTarget.dataset.text ?? "");
+      $("copied").textContent = say("copied");
+    } catch {
+      $("copied").textContent = say("copy_failed");
+    }
   });
   render();
   if (state.tab === "book" && state.open === null) bookPanel.focusCell();

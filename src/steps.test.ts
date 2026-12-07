@@ -98,7 +98,7 @@ describe("every crest's construction", () => {
       for (const guide of construction.guides) if (guide.type === "line") expect(piecesOf(guide.d), guide.d).toHaveLength(1);
       const stepped = construction.guides.flatMap((guide, i) => (guide.marks === undefined ? [] : [i]));
       expect(construction.steps.flatMap((step) => (step.op === "mark" ? [step.guide] : []))).toEqual(stepped);
-      expect(stepped.length > 0, "stepped").toBe(["kikko", "kikko-ni-katabami", "kikko-ni-hanabishi", "kikko-ni-mitsu-gashiwa", "maru-ni-kikko-ni-hanabishi", "maru-ni-asa-no-ha", "kagome", "maru-ni-kagome", "mitsu-uroko", "maru-ni-mitsu-uroko", "asa-no-ha", "mitsu-boshi", "maru-ni-mitsu-boshi", "shichiyo", "maru-ni-shichiyo", "inyo-nanatsu-boshi", "mitsu-inazuma", "yotsu-inazuma", "maru-ni-mitsu-inazuma", "rokkaku-inazuma", "tsurara-yukiwa", "kikko-hanabishi", "mitsuyori-kikko-mochi", "seimei-uroko", "rokkaku-cha-no-mi", "rokkaku-kumai-zasa", "itowa-ni-mitsuwari-igeta", "hako-kikko"].includes(id));
+      expect(stepped.length > 0, "stepped").toBe(["kikko", "kikko-ni-katabami", "kikko-ni-hanabishi", "kikko-ni-mitsu-gashiwa", "maru-ni-kikko-ni-hanabishi", "maru-ni-asa-no-ha", "kagome", "maru-ni-kagome", "mitsu-uroko", "maru-ni-mitsu-uroko", "asa-no-ha", "mitsu-boshi", "maru-ni-mitsu-boshi", "shichiyo", "maru-ni-shichiyo", "inyo-nanatsu-boshi", "mitsu-inazuma", "yotsu-inazuma", "hosowa-ni-yotsu-inazuma", "maru-ni-mitsu-inazuma", "rokkaku-inazuma", "tsurara-yukiwa", "kikko-hanabishi", "mitsuyori-kikko-mochi", "seimei-uroko", "rokkaku-cha-no-mi", "rokkaku-kumai-zasa", "itowa-ni-mitsuwari-igeta", "hako-kikko", "mitsumori-kikko"].includes(id));
       for (const i of stepped) {
         const guide = construction.guides[i];
         const r = Number(/a([\d.]+) /.exec(guide.d)![1]);
@@ -109,12 +109,14 @@ describe("every crest's construction", () => {
         if (firstRuledLine >= 0) expect(at).toBeLessThan(firstRuledLine);
         // Six marks: the first at the top, each one compass width on from the last, clockwise, and the sixth one width from the first.
         expect(guide.marks).toHaveLength(6);
-        expect(guide.marks![0]).toEqual([guide.at![0], Math.round((guide.at![1] - r) * 100) / 100]);
+        expect(guide.marks![0][0]).toBeCloseTo(guide.at![0], 1);
+        expect(guide.marks![0][1]).toBeCloseTo(guide.at![1] - r, 1);
         guide.marks!.forEach((mark, k) => {
           const next = guide.marks![(k + 1) % 6];
           expect(Math.hypot(next[0] - mark[0], next[1] - mark[1])).toBeCloseTo(r, 1);
           expect(Math.hypot(mark[0] - guide.at![0], mark[1] - guide.at![1])).toBeCloseTo(r, 1);
-          if (k > 0) expect(Math.atan2(mark[0] - 100, 100 - mark[1]) + (k > 3 ? 2 * Math.PI : 0)).toBeGreaterThan(Math.atan2(guide.marks![k - 1][0] - 100, 100 - guide.marks![k - 1][1]) + (k - 1 > 3 ? 2 * Math.PI : 0));
+          const [cx, cy] = guide.at!;
+          if (k > 0) expect(Math.atan2(mark[0] - cx, cy - mark[1]) + (k > 3 ? 2 * Math.PI : 0)).toBeGreaterThan(Math.atan2(guide.marks![k - 1][0] - cx, cy - guide.marks![k - 1][1]) + (k - 1 > 3 ? 2 * Math.PI : 0));
         });
         expect(stepCaption(construction.steps[at], construction, "en")).toBe(`Guide lines: keep the compass at width ${guide.width} and step it round the circle from the top, clockwise, to mark the six corners`);
         expect(stepCaption(construction.steps[at], construction, "ja")).toBe(`下書き：コンパスを幅${guide.width}のまま、円の上をいちばん上から時計回りに進めて、六つの角に印をつける`);

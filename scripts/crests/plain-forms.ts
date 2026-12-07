@@ -22,8 +22,8 @@ const onPage = (points: [number, number][]): Pt[] => points.map(([x, y]) => [CX 
 
 /**
  * A ring alone: the layout circle and a circle `weight` inside it, struck about the centre; the ring is the black between them.
- * The weights are the package's: a thread, a thin ring (a thirtieth of the diameter) and a medium one (0.087, measured); 細輪 takes its own
- * cell's weight.
+ * The weights are the package's: a thread, a thin ring (a thirtieth of the diameter) and a medium one (0.087, measured); 細輪 and 太輪
+ * take their own cells' weights.
  */
 const ringBuild = (c: Builder, weight: number): void => {
   c.guideCircle(C0, R);
@@ -120,6 +120,29 @@ export const chuwa = defineCrest({
   },
   build(c) {
     ringBuild(c, RING_WEIGHT["ring-medium"]);
+  },
+});
+
+/** 太輪, measured from its own cell: the radius of its inner circle, 0.552 of the layout circle's, both the print's line middles. */
+export const FUTOWA_INNER = 53;
+
+export const futowa = defineCrest({
+  id: "futowa",
+  measured: "Measured from its own cell in the 1892 crest book (frame 15, right page, fourth row, fourth column from the right: 太輪), the ring alone, printed in outline as two circles about one centre: the outer line 146 pixels out and the inner 80.6 (fitted to the middles of the printed lines, within 2 pixels everywhere), so the inner circle stands 0.552 of the outer. With the outer the layout circle (96), the inner is 53, and the ring is 43 wide, 0.22 of the diameter. That is the cell's own weight for the ring as a crest by itself. Rule 6's weights are for a ring that frames a motif, so they are not applied here: the 太輪に… crests, where a thick ring frames a motif, keep the package's thick ring (24, a quarter of the radius). The cell's cursive label has a small kana after each character, read as reading aids; they do not change the name.",
+  name: { en: "Thick ring", ja: "太輪" },
+  reading: "ふとわ",
+  romaji: "futowa",
+  frame: "none",
+  motifs: [{ motif: "plain-ring", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: [],
+  source: { ...SHINSEN_MONCHO, frame: 15, place: { en: "right page, fourth row, fourth column from the right: 太輪", ja: "右頁、四段目、右から四列目「太輪」" }, read: "2026-12-07", measured: true },
+  construction: {
+    en: "Two circles about the centre, the outer the layout circle and the inner struck 43 inside it, a little more than half the outer's radius: a broad band, as the book's cell draws it. This is the ring as a crest by itself; a thick ring that frames a motif keeps the package's lighter weight.",
+    ja: "同じ中心に円を二つ描きます。外側は割付の円、内側はそこから43内側の円で、半径は外の円の半分より少し大きくなります。紋帳の図のとおり、幅の広い帯になります。これは輪だけの紋で、模様を囲む太輪には、パッケージの細めの太さを使います。",
+  },
+  build(c) {
+    ringBuild(c, R - FUTOWA_INNER);
   },
 });
 

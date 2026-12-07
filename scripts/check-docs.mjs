@@ -22,6 +22,7 @@ const steps = readdirSync(join(DIST, "steps")).filter((file) => file.endsWith(".
 const entries = [
   ["@johnmorrisdotca/kamon-crests", "index.d.ts"],
   ["@johnmorrisdotca/kamon-crests/load", "load.d.ts"],
+  ["@johnmorrisdotca/kamon-crests/export", "export.d.ts"],
   ["@johnmorrisdotca/kamon-crests/manifest", "manifest.d.ts"],
   ["@johnmorrisdotca/kamon-crests/parts", "parts.d.ts"],
   ["@johnmorrisdotca/kamon-crests/search", "search.d.ts"],
