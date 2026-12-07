@@ -181,12 +181,14 @@ test("lays the card out at a desk with the picture filling its column and the te
   expect(Math.abs(options.y - parts.y)).toBeLessThan(4);
   const note = await page.getByTestId("construction-note").boundingBox();
   expect(note.x).toBeGreaterThan(pic.x + pic.width);
-  // Opening a fold pushes the text down and covers nothing.
+  // Opening a fold pushes the text down and covers nothing. The text is measured from the fold's button, since the card may
+  // scroll to bring that button into sight before it is clicked.
   await page.getByTestId("options").click();
   await page.getByTestId("card-parts").click();
   expect(await overlaps(page)).toEqual([]);
   const moved = await page.getByTestId("construction-note").boundingBox();
-  expect(moved.y).toBeGreaterThan(note.y);
+  const toggle = await page.getByTestId("options").boundingBox();
+  expect(moved.y - toggle.y).toBeGreaterThan(note.y - options.y);
   const panel = await page.getByTestId("options-panel").boundingBox();
   expect(panel.y + panel.height).toBeLessThanOrEqual(moved.y);
   // The picture stays in its column, and in sight whatever the text beside it does.
