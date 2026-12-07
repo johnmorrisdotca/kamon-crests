@@ -91,12 +91,12 @@ test("saves a ZIP with source and revision information for each exported drawing
 
 test("exports transparent and reversed PNG pixels and the same palette in SVG", async ({ page }) => {
   await page.goto("/?tab=shortlist&shortlist=maru-ni-juji~1&lang=en");
-  await page.locator("#shortlist-ink-field").fill("#224466");
+  await page.getByTestId("shortlist-ink-field").fill("#224466");
   await page.locator("#shortlist-png-size").selectOption("128");
   await page.getByRole("button", { name: WORDS.en.export_ring }).click();
   await expect(page.getByRole("button", { name: WORDS.en.export_ring })).toHaveAttribute("aria-pressed", "false");
   await page.getByRole("group", { name: WORDS.en.export_crop }).getByRole("button", { name: WORDS.en.export_ink }).click();
-  await page.getByLabel(WORDS.en.export_padding).fill("3");
+  await page.locator("#shortlist-export-padding").fill("3");
   const png = await save(page, "#shortlist-download-png");
   expect(png.name).toMatch(/^maru-ni-juji-no-ring-r\d+-v.+-128px\.png$/);
   expect(await pixels(page, png.bytes)).toEqual({ size: [128, 128], corner: [0, 0, 0, 0], center: [34, 68, 102, 255] });
@@ -108,7 +108,7 @@ test("exports transparent and reversed PNG pixels and the same palette in SVG", 
   await page.getByRole("button", { name: WORDS.en.export_reverse }).click();
   const reversed = await save(page, "#shortlist-download-png");
   expect(await pixels(page, reversed.bytes)).toEqual({ size: [128, 128], corner: [0, 0, 0, 255], center: [255, 255, 255, 255] });
-  await page.getByLabel(WORDS.en.export_mm).fill("60");
+  await page.locator("#shortlist-export-mm").fill("60");
   expect((await save(page, "#shortlist-download-svg")).bytes.toString()).toContain('width="60mm" height="60mm"');
 });
 
@@ -132,7 +132,7 @@ test("discloses a newer drawing and reports clipboard and export errors next to 
   await expect(page.getByLabel(WORDS.en.shortlist_url)).toBeFocused();
   await page.locator("#shortlist-copy-svg").click();
   await expect(page.locator("#shortlist-export-status")).toHaveText(WORDS.en.copy_failed);
-  await page.getByLabel(WORDS.en.export_mm).fill("-1");
+  await page.locator("#shortlist-export-mm").fill("-1");
   await page.locator("#shortlist-download-svg").click();
   await expect(page.locator("#shortlist-export-status")).toHaveText(WORDS.en.export_failed);
 });
