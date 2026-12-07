@@ -59,6 +59,18 @@ describe("1892 book data", () => {
     expect(bookSourceCell(source("somewhere on the spread"))).toBeNull();
   });
 
+  it("gives an undrawn cell its own English gloss instead of a related variant's name", () => {
+    const index = [cell({ name: "銀杏菱", reading: "いちょうびし" }), cell({ col: 2 })];
+    const variant = { ...crest("variant", 1, "丸に銀杏菱", source("right page, first row, rightmost cell")), origin: "variant" };
+    const coverage = [{
+      en: "Ginkgo lozenge",
+      sources: ["伊呂波分新撰紋帳 (1892), NDL 780550 frame 39, right page, row 1, column 1 (name only)"],
+    }];
+    const result = bookData(index, [variant], [], bookStates(index, [variant], []), coverage);
+    expect(result.cells[0]).toMatchObject({ name: "銀杏菱", nameEn: "Ginkgo lozenge", ourId: "variant", status: "missing" });
+    expect(result.cells[1].nameEn).toBeNull();
+  });
+
   it("matches the current catalogue's exact cited cells in every displayed count", () => {
     const index = readBookFile("book-1892.json");
     const holds = readBookFile("book-1892-holds.json");

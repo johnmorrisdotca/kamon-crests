@@ -130,7 +130,7 @@ The crests of Japan's famous samurai, drawing themselves: Oda Nobunaga's quince,
 - A vocabulary of parts, in English and Japanese with readings, and every crest described by it. Each part's name is also given in Chinese (Simplified and Traditional), German, French, Spanish and Korean.
 - A construction animation for every crest but the few still being redrawn, which are shown finished. It is plain SVG and CSS.
 - One module per crest, a lookup that loads a crest by its id, and a manifest with names, readings, houses and present-day users.
-- A search by parts, names, readings, houses and users, and by a motif family's name (`fuji`, `藤`, `wisteria`), which finds the family first.
+- Search by name, reading, house, user, motif family or a description such as "three hollyhock leaves in a ring". Exact names come first.
 - Similar crest rankings by motif, frame, arrangement and silhouette. Follow **Similar crests** from any crest in the demo, or open a link with `?similar=<id>`.
 - The order of the crest books: every crest has a family (the motif it is a version of), a plain form it is a variant of, a kind of variant and a catalogue number, and the catalogue and the manifest follow them ([families](./docs/guides/parts-and-search.md#families-and-the-books-order)).
 - A `<kamon-crest>` custom element, with colour, size, animation, speed, loop (with a choice of ways for the finished crest to leave) and replay, and `controls` to pause, step and scrub the drawing.
@@ -186,7 +186,7 @@ Node 24 or later on a server; any current browser. The package has no runtime de
 | `@johnmorrisdotca/kamon-crests/export` | `exportCrestSvg` and `exportCrestPng` prepare artwork with a versioned filename. |
 | `@johnmorrisdotca/kamon-crests/manifest` | Every crest's record: names, readings, parts, houses, present-day users, size, catalogue number, revision and family; the families and chapters, `variantsOf`, and `RENAMED_IDS` (old ids that still work). |
 | `@johnmorrisdotca/kamon-crests/parts` | The vocabulary: frames, motifs, arrangements, turns, and counts. `term` finds a part by its id, and `termName(id, lang)` gives its name in one of the eight languages. |
-| `@johnmorrisdotca/kamon-crests/search` | `findCrests`, `rankCrests`, `topCrests`, `GRADES`, `facets` and `partsOf`. |
+| `@johnmorrisdotca/kamon-crests/search` | `findCrests`, `findBookCells`, `searchKamon`, `rankCrests`, `topCrests`, `GRADES`, `facets` and `partsOf`. |
 | `@johnmorrisdotca/kamon-crests/similar` | `similarTo` ranks neighbours with bilingual reasons. `similarityBetween` scores any pair. The data loads on demand. |
 | `@johnmorrisdotca/kamon-crests/animate` | The construction animation as a string: `animatedSvg`, `staticSvg`, `stepSvg`, `stepCaption`, `isolated` and `fullBuilt`. |
 | `@johnmorrisdotca/kamon-crests/names` | `crestName(id, lang)`: a crest's name in English or Japanese, without the manifest. |
@@ -262,6 +262,9 @@ findCrests({ ring: true });                          // every ringed crest
 findCrests({ count: 3 });                            // every crest with three of something
 findCrests({ ring: true, motifKind: "plant" });      // ringed crests of a plant
 findCrests({ text: "Tokugawa" });                    // by clan, name, reading or part
+findCrests({ text: "three hollyhock leaves in a ring" })[0]?.id; // "maru-ni-mitsuba-aoi"
+findCrests({ text: "キキョー紋" })[0]?.id;            // "kikyo"
+findCrests({ initialKana: "き" });                  // readings beginning with き
 findCrests({ usedBy: "company" });                   // crests a company uses today
 findCrests({ circles: { min: 10 }, sort: "strokes" }); // by its counts, fewest strokes first
 facets().motifs.tomoe;                                // how many crests have tomoe: the number on a chip
@@ -278,6 +281,14 @@ manifest("maru-ni-sagari-fuji");  // { no: 28, family: "fuji", base: "sagari-fuj
 ```
 
 The demo's catalogue is in this order, each family under a header, with an option, Group by motif, that counts a crest's frame variants on the plain crest's tile and never hides any other crest. The card has a row of the family's crests, to move from one to the next without closing it.
+
+Catalogue text searches rank exact names first and link to matching undrawn entries in the 1892 crest book. The First kana menu narrows the catalogue by the first kana of the reading.
+
+名前や図柄で検索でき、名前がぴったり一致する紋が先に出ます。1892年の紋帳で見つかった未作図の紋は、検索結果から紋帳の該当箇所を開けます。読みの最初の仮名でも絞り込めます。
+
+Choose **Search all** in the demo to see grouped matches across the catalogue, Samurai, Book and guides. Use `searchKamon()` for the same groups in your own app.
+
+デモの「全体を検索」では、家紋一覧、武将、紋帳、ガイドの検索結果を種類ごとに表示します。アプリでは `searchKamon()` で同じ結果を取得できます。
 
 ### 4. Embed it anywhere
 
@@ -366,10 +377,12 @@ Every export has a summary, its parameters and what it returns, and an example, 
 | `animatedCrest(id, options?)` | `/load` | Its animated SVG. |
 | `exportCrestSvg(id, options?)` | `/export` | Bilingual SVG artwork and its filename. / 日英両方の情報を収録したSVGとファイル名。 |
 | `exportCrestPng(id, pixels, options?)` | `/export` | A browser-rendered PNG and its filename. / ブラウザーで書き出すPNGとファイル名。 |
-| `findCrests(query)` | `/search` | Crests by parts, names, houses, users and counts (circles, lines, arcs, steps), sorted by any of them. |
+| `findCrests(query)` | `/search` | Crests by name, description or parts, ranked by relevance. Filters also cover houses, users and construction counts. |
+| `findBookCells(cells, text)` | `/search` | Entries in a supplied book index, ranked by printed label, modern name, reading or family. |
+| `searchKamon(text, limit?)` | `/search` | Ranked groups with total counts, top items and link targets across the catalogue and the site. |
 | `rankCrests(options?, records?)` | `/search` | Crests from the simplest to the most complex: by score (weighted towards arcs and compass widths), or any count. |
 | `topCrests(n?, records?)` | `/search` | The `n` most complex crests. `GRADES` names the five grades of `stats.grade`. |
-| `facets(records?)` | `/search` | How many crests have each part. |
+| `facets(records?, query?)` | `/search` | How many crests have each part, with optional query filters applied to the same motif. |
 | `similarTo(id, options?)` | `/similar` | Up to 24 matches with their ids, scores and reasons in English and Japanese. |
 | `similarityBetween(a, b)` | `/similar` | The weighted score for any pair of crests. |
 | `isolated(construction, part, show?)` | `/animate` | One part's steps, the rest of the crest faint: what `<kamon-crest>.isolate(part)` shows. |

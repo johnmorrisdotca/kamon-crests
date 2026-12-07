@@ -45,6 +45,27 @@ test("keeps the Book search and the catalogue search independent", async ({ page
   expect(new URL(page.url()).searchParams.get("q")).toBe(label);
 });
 
+test("ranks descriptions, filters by first kana, and links to an undrawn book cell", async ({ page }) => {
+  await page.goto("/?lang=en&q=three+hollyhock+leaves+in+a+ring");
+  const search = page.getByTestId("search");
+  const tiles = page.getByTestId("grid").locator(".tile");
+  await expect(tiles.first()).toHaveAttribute("data-id", "maru-ni-mitsuba-aoi");
+  await search.fill("キキョー紋");
+  await expect(tiles.first()).toHaveAttribute("data-id", "kikyo");
+  await page.getByLabel(WORDS.en.search_kana, { exact: true }).selectOption("き");
+  await expect(tiles.first()).toHaveAttribute("data-id", "kikyo");
+  expect(new URL(page.url()).searchParams.get("kana")).toBe("き");
+  await page.reload();
+  await expect(page.locator("#kana")).toHaveValue("き");
+  await page.getByLabel(WORDS.en.search_kana, { exact: true }).selectOption("");
+  await search.fill("ichōbishi");
+  const undrawn = page.getByRole("region", { name: WORDS.en.search_book_title });
+  await expect(undrawn.getByRole("link", { name: "銀杏菱", exact: true })).toBeVisible();
+  await undrawn.getByRole("link", { name: "銀杏菱", exact: true }).click();
+  await expect(page.getByRole("tab", { name: WORDS.en.pageBook })).toHaveAttribute("aria-selected", "true");
+  await expect(page.locator("#cell-5-L-1-3")).toBeFocused();
+});
+
 test("folds filters by default, remembers the fold, and lets a closed chip be removed", async ({ page }) => {
   await page.goto("/?frame=ring&lang=en");
   const toggle = page.getByTestId("filters-toggle");

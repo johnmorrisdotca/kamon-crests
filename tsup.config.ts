@@ -17,6 +17,7 @@ const imports: Plugin = {
   name: "kamon-imports",
   setup(build) {
     build.onResolve({ filter: /^\.\/(index|load|animate|names|element|element-controls|parts|manifest)\.js$/ }, (args) => ({ path: args.path, external: true }));
+    build.onResolve({ filter: /^\.\/data\/group-search\.data\.js$/ }, (args) => ({ path: args.path, external: true }));
     build.onResolve({ filter: /^\.\.\/(crests|steps)\/[a-z0-9-]+\.js$/ }, (args) => ({ path: args.path.replace("..", "."), external: true }));
     build.onResolve({ filter: /^\.\/data\/similar-[a-z]+\.data\.js$/ }, (args) => ({ path: args.path.replace("data/", ""), external: true }));
   },
@@ -41,7 +42,7 @@ export default defineConfig([
   {
     ...shared,
     // element-controls is the element's own file, loaded when its controls are first wanted: built, but not an entry with types.
-    entry: { ...entries, "element-controls": "src/element-controls.ts" },
+    entry: { ...entries, "element-controls": "src/element-controls.ts", "data/group-search.data": "src/data/group-search.data.ts" },
     dts: { entry: entries },
     minify: false,
     esbuildOptions(options) {

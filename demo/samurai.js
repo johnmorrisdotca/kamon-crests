@@ -44,7 +44,7 @@ export function mountSamurai({ say, ja, onOpen, preview }) {
     const line = make("p", { className: "sam-line", textContent: ja() ? one.line.ja : one.line.en });
     const tiles = make("div", { className: "sam-crests" }, ...crests.map(crestTile), ...wanted.map(wantedTile));
     const source = make("a", { className: "sam-source", href: one.source, textContent: say("sam_source"), rel: "noopener" });
-    const node = make("li", { className: "sam-card" }, name, facts, tiles, line, source);
+    const node = make("li", { className: "sam-card", id: `sam-${one.id}`, tabIndex: -1 }, name, facts, tiles, line, source);
     node.dataset.testid = `sam-${one.id}`;
     return node;
   };
