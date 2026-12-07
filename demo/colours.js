@@ -3,7 +3,7 @@
 // (the --crest-ink and --crest-paper custom properties on the box that holds the crest). "" is no choice: the page's own colours.
 
 const INKS = [["#1f2320", "colour_black"], ["#8a1c1c", "colour_red"], ["#1d3a6b", "colour_indigo"], ["#2f5d4a", "colour_green"], ["#8a6a12", "colour_gold"]];
-const PAPERS = [["#ffffff", "colour_white"], ["#f3efe4", "colour_cream"], ["#e6d3a3", "colour_tan"], ["#1f2320", "colour_black"], ["#1d3a6b", "colour_indigo"]];
+const PAPERS = [["#ffffff", "colour_white"], ["#f3efe4", "colour_cream"], ["#e6d3a3", "colour_tan"], ["#1f2320", "colour_black"], ["#1d3a6b", "colour_indigo"], ["", "paper_transparent"]];
 
 const make = (tag, props = {}, ...kids) => {
   const node = Object.assign(document.createElement(tag), props);
@@ -34,8 +34,8 @@ export const mountColours = ({ container, idPrefix, say, onChange }) => {
       const node = make("button", { type: "button", className: "swatch" });
       node.dataset.value = hex;
       node.dataset.name = name;
-      node.dataset.testid = `${idPrefix}${which}-${hex.slice(1)}`;
-      node.style.setProperty("--swatch", hex);
+      node.dataset.testid = `${idPrefix}${which}-${hex === "" ? "transparent" : hex.slice(1)}`;
+      if (hex !== "") node.style.setProperty("--swatch", hex);
       node.addEventListener("click", () => set(which, hex));
       return node;
     });

@@ -26,6 +26,8 @@ All notable changes to this project are written here. The format follows
 
 - **丸に松皮菱 (`maru-ni-matsukawa-bishi`), a variant.** 松皮菱 (frame 43, 松川菱) in the package's medium ring, its side corners at the ring's white. The book never rings the pine-bark lozenge.
 
+- **Shortlist and artwork exports / 比較リストと家紋の書き出し.** Compare selected crests in the demo, share links that pin drawing revisions, and export SVG, PNG, or a ZIP of SVGs and their sources. The typed `/export` entry prepares the same artwork for applications. デモで家紋を見比べ、改訂番号を指定したリンクで共有できます。SVG、PNG、またはSVGと出典をまとめたZIPを書き出せます。
+
 ### Changed
 
 - **The demo's crest card reads top to bottom with room between its parts.** The names and the family's number sit under the title; the counts are a row of labelled values (Complexity, Circles, Ruled lines and the rest), each whole, three even columns on a phone; the 1892 book's cell is a button of its own; "Variants" is a heading with its count, and the family's crests are one row that scrolls sideways, the current one in view, with arrows to move it and each crest's full name said under the row when it is pointed at or focused, so no tooltip covers the tiles. The player follows. A variant's book button says "Its parts in the 1892 book", since it leads to the cells its parts come from.

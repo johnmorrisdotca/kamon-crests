@@ -3915,6 +3915,43 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `rel_name-derived` | 名称がこの図柄に由来 | Name comes from this design |
 | demo `use_title` | 使い方 | Use it |
 | demo `use_blurb` | 要素、モジュール、読み込みの例です。 | The element, the module, and the lookup. |
+| demo `tab_shortlist` | 比較リスト | Shortlist |
+| demo `shortlist_add` | 比較リストに追加 | Add to shortlist |
+| demo `shortlist_view` | 比較リストを見る（{n}） | View shortlist ({n}) |
+| demo `shortlist_remove_this` | 比較リストから外す | Remove from shortlist |
+| demo `shortlist_browse` | 家紋を探す | Browse crests |
+| demo `shortlist_empty` | 家紋を開いて比較リストに追加すると、ここで見比べられます。 | Open a crest and add it to the shortlist to compare it here. |
+| demo `shortlist_remove` | 外す | Remove |
+| demo `shortlist_remove_name` | 比較リストから{name}を外す | Remove {name} from shortlist |
+| demo `shortlist_limit` | 比較リストには12件まで追加できます。 | The shortlist holds up to 12 crests. |
+| demo `shortlist_added` | 比較リストに追加しました。 | Added to shortlist. |
+| demo `shortlist_removed` | 比較リストから外しました。 | Removed from shortlist. |
+| demo `shortlist_revision` | 図の改訂番号 {revision} | Drawing revision {revision} |
+| demo `shortlist_loading_revision` | 図の改訂 {revision} を読み込み中… | Loading drawing revision {revision}… |
+| demo `shortlist_newer` | 新しい改訂 {revision} を表示しています。リンクで指定された改訂は {pinned} です。 | Showing newer revision {revision}. The link pins revision {pinned}. |
+| demo `shortlist_unavailable` | 改訂 {revision} を表示しています。リンクで指定された改訂 {pinned} は表示できません。 | Showing revision {revision}. The link’s revision {pinned} is unavailable here. |
+| demo `shortlist_archived` | 改訂 {revision} のアーカイブ版SVGを開く | Open archived SVG for revision {revision} |
+| demo `shortlist_url` | 共有用リンク | Shareable link |
+| demo `shortlist_copy` | リンクをコピー | Copy link |
+| demo `shortlist_copy_failed` | リンクをコピーできませんでした。表示されているリンクを選んでコピーしてください。 | Could not copy the link. Select and copy the address. |
+| demo `shortlist_download` | SVGをまとめて保存（ZIP） | Download all SVGs (ZIP) |
+| demo `shortlist_export_selection` | 選択中：{name}。上の別の家紋を選ぶと切り替わります。 | Selected: {name}. Tap another crest above to switch. |
+| demo `shortlist_download_about` | 比較リストの家紋をすべて、上で選んだ色のSVGで保存します。名前・改訂番号・出典をまとめた manifest.json も入ります。 | Every crest on the list as SVG, in the colours above, with manifest.json giving names, revisions and sources. |
+| demo `export_title` | 書き出し | Export artwork |
+| demo `export_crop` | トリミング | Crop |
+| demo `export_original` | 元の表示範囲 | Original view box |
+| demo `export_ink` | 家紋に合わせる | Fit to ink |
+| demo `export_padding` | 余白（作図単位） | Padding (drawing units) |
+| demo `export_mm` | SVGの印刷サイズ（mm） | SVG print size (mm) |
+| demo `export_scalable` | 寸法を指定しない | Scalable |
+| demo `export_ring` | 輪を含める | Include ring |
+| demo `paper_transparent` | 透明な背景 | Transparent background |
+| demo `export_reverse` | 黒地に白 | White on black |
+| demo `export_working` | 書き出しの準備中… | Preparing artwork… |
+| demo `export_failed` | 書き出しに失敗しました。寸法を確認して、もう一度お試しください。 | Could not export the artwork. Check the dimensions and try again. |
+| demo `copy_svg` | SVGをコピー | Copy SVG |
+| demo `copy_embed` | 埋め込みコードをコピー | Copy embed code |
+| demo `copy_failed` | クリップボードにコピーできませんでした。 | Could not copy to the clipboard. |
 | demo `download_svg` | SVGを保存 | Download SVG |
 | demo `download_png` | PNGを保存 | Download PNG |
 | demo `png_size` | PNGの大きさ | PNG size |
