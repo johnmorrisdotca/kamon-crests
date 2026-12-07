@@ -98,7 +98,7 @@ describe("every crest's construction", () => {
       for (const guide of construction.guides) if (guide.type === "line") expect(piecesOf(guide.d), guide.d).toHaveLength(1);
       const stepped = construction.guides.flatMap((guide, i) => (guide.marks === undefined ? [] : [i]));
       expect(construction.steps.flatMap((step) => (step.op === "mark" ? [step.guide] : []))).toEqual(stepped);
-      expect(stepped.length > 0, "stepped").toBe(["kikko", "kikko-ni-katabami", "kikko-ni-hanabishi", "kikko-ni-mitsu-gashiwa", "maru-ni-kikko-ni-hanabishi", "maru-ni-asa-no-ha", "kagome", "maru-ni-kagome", "mitsu-uroko", "maru-ni-mitsu-uroko", "asa-no-ha", "mitsu-boshi", "maru-ni-mitsu-boshi", "shichiyo", "maru-ni-shichiyo", "inyo-nanatsu-boshi", "mitsu-inazuma", "yotsu-inazuma", "maru-ni-mitsu-inazuma", "rokkaku-inazuma", "tsurara-yukiwa", "kikko-hanabishi", "mitsuyori-kikko-mochi", "seimei-uroko", "rokkaku-cha-no-mi", "rokkaku-kumai-zasa", "itowa-ni-mitsuwari-igeta", "hako-kikko"].includes(id));
+      expect(stepped.length > 0, "stepped").toBe(["kikko", "kikko-ni-katabami", "kikko-ni-hanabishi", "kikko-ni-mitsu-gashiwa", "maru-ni-kikko-ni-hanabishi", "maru-ni-asa-no-ha", "kagome", "maru-ni-kagome", "mitsu-uroko", "maru-ni-mitsu-uroko", "asa-no-ha", "mitsu-boshi", "maru-ni-mitsu-boshi", "shichiyo", "maru-ni-shichiyo", "inyo-nanatsu-boshi", "mitsu-inazuma", "yotsu-inazuma", "maru-ni-mitsu-inazuma", "rokkaku-inazuma", "tsurara-yukiwa", "kikko-hanabishi", "mitsuyori-kikko-mochi", "seimei-uroko", "rokkaku-cha-no-mi", "rokkaku-kumai-zasa", "itowa-ni-mitsuwari-igeta", "hako-kikko", "sumikiri-kaku-ni-mitsu-boshi"].includes(id));
       for (const i of stepped) {
         const guide = construction.guides[i];
         const r = Number(/a([\d.]+) /.exec(guide.d)![1]);
@@ -258,7 +258,7 @@ describe("every crest's construction", () => {
       construction.steps.forEach((step, n) => {
         const held = armsOf(stepSvg(construction, n), still);
         const guide = step.op === "guide" ? construction.guides[step.guide] : undefined;
-        const arcs = step.op === "trace" ? step.shapes.flatMap((i) => arcsOf(construction.shapes[i].d)) : [];
+        const arcs = step.op === "trace" ? step.shapes.flatMap((i) => arcsOf(construction.shapes[i].d).map((arc) => ({ ...arc, shape: construction.shapes[i] }))) : [];
         expect(armsOf(stepSvg(construction, n, { compassArm: false }), still)).toEqual([]);
         if (guide?.type === "circle") {
           expect(held).toHaveLength(1);
@@ -269,7 +269,7 @@ describe("every crest's construction", () => {
           expect(held).toHaveLength(1);
           expect(near(held[0].from, centreOf(last))).toBe(true);
           expect(near(held[0].to, last.b), `${held[0].to} is not the arc's end ${last.b}`).toBe(true);
-          expect(held[0].dot).toBe(marked(held[0].from));
+          expect(held[0].dot).toBe(marked(held[0].from, last.shape, last));
         } else expect(held).toEqual([]);
       });
     });
