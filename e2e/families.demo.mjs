@@ -134,6 +134,38 @@ test("opens the card with a row of the family's crests, the current one marked, 
   await expect(page.getByTestId("variants-block")).toBeHidden();
 });
 
+test("keeps a long row of variants on one line, the current one in view, its full names under it and its arrows moving it", async ({ page }) => {
+  await page.goto("/?open=yae-muko-ume");
+  await settleCard(page);
+  const row = page.getByTestId("variants");
+  const family = MANIFEST.filter((record) => record.family === "ume");
+  await expect(page.getByTestId("variants-count")).toHaveText(`${family.length} crests`);
+  // One row: every tile at the same height, the row scrolling sideways inside the card and never the card itself.
+  expect(new Set(await row.locator("button").evaluateAll((tiles) => tiles.map((tile) => tile.offsetTop))).size).toBe(1);
+  expect(await page.getByTestId("detail").evaluate((node) => node.scrollWidth - node.clientWidth)).toBeLessThanOrEqual(0);
+  const box = await row.boundingBox();
+  const current = await page.getByTestId("variant-yae-muko-ume").boundingBox();
+  expect(current.x).toBeGreaterThanOrEqual(box.x - 1);
+  expect(current.x + current.width).toBeLessThanOrEqual(box.x + box.width + 1);
+  // A focused tile's whole name is said on the line under the row, which covers nothing; leaving it says what a press does.
+  const other = family.find((record) => record.id !== "yae-muko-ume");
+  await page.getByTestId(`variant-${other.id}`).focus();
+  await expect(page.getByTestId("variants-name")).toHaveText(other.name.en);
+  await page.getByTestId(`variant-${other.id}`).blur();
+  await expect(page.getByTestId("variants-name")).toHaveText("Press one to show it.");
+  await expect(page.getByTestId("variants-on")).toHaveAccessibleName("Later variants");
+  await row.evaluate((node) => (node.scrollLeft = 0));
+  await expect(page.getByTestId("variants-back")).toBeDisabled();
+  await page.getByTestId("variants-on").click();
+  await expect.poll(() => row.evaluate((node) => node.scrollLeft)).toBeGreaterThan(0);
+  await expect(page.getByTestId("variants-back")).toBeEnabled();
+  // A family that fits needs no arrows.
+  await page.goto("/?open=sagari-fuji");
+  await settleCard(page);
+  const fits = await row.evaluate((node) => node.scrollWidth <= node.clientWidth + 1);
+  await expect(page.getByTestId("variants-back")).toBeVisible({ visible: !fits });
+});
+
 test("keeps the card's variants clear of its other controls, at a desk and on a phone", async ({ page }) => {
   await page.goto("/?open=sagari-fuji");
   await expect(page.getByTestId("variants-block")).toBeVisible();
