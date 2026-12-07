@@ -68,6 +68,10 @@
       "types": "./dist/load.d.ts",
       "default": "./dist/load.js"
     },
+    "./export": {
+      "types": "./dist/export.d.ts",
+      "default": "./dist/export.js"
+    },
     "./manifest": {
       "types": "./dist/manifest.d.ts",
       "default": "./dist/manifest.js"

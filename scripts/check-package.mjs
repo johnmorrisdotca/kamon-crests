@@ -72,6 +72,7 @@ import { CREST_IDS, crestId, crestUrl, paint, toDataUri, VERSION } from "${pkg.n
 import janome, { svg } from "${pkg.name}/crests/janome";
 import construction from "${pkg.name}/steps/janome";
 import { crest, crestSteps, crestConstruction, animatedCrest } from "${pkg.name}/load";
+import { exportCrestSvg, exportCrestPng } from "${pkg.name}/export";
 import { manifest, MANIFEST, RENAMED_IDS } from "${pkg.name}/manifest";
 import json from "${pkg.name}/manifest.json" with { type: "json" };
 import revisions from "${pkg.name}/revisions.json" with { type: "json" };
@@ -87,6 +88,8 @@ if (VERSION !== ${JSON.stringify(pkg.version)}) throw new Error("VERSION is " + 
 if (janome !== wanted || svg !== wanted) throw new Error("crests/janome is not the built SVG");
 if (CREST_IDS.length !== ${CREST_IDS.length} || crestId(" Janome ") !== "janome" || crestUrl("janome") === null) throw new Error("the ids are wrong");
 if ((await crest("janome")) !== wanted || (await crest("nope")) !== null) throw new Error("/load answered wrongly");
+const artwork = await exportCrestSvg("janome", { crop: "ink" });
+if (!artwork?.filename.endsWith("-v" + VERSION + ".svg") || !artwork.data.includes("<desc>") || typeof exportCrestPng !== "function") throw new Error("/export answered wrongly");
 if (staticSvg(construction) !== wanted || durationOf(construction) < 2 || !animatedSvg(construction).includes("@keyframes")) throw new Error("/animate answered wrongly");
 if ((await crestSteps("janome")).steps.length !== construction.steps.length || !(await animatedCrest("janome"))?.includes("<style>")) throw new Error("/load's construction is wrong");
 if ((await crestConstruction("janome"))?.ja.endsWith("。") !== true || json.crests.some((one) => one.construction !== undefined)) throw new Error("/load's construction text is wrong");
@@ -125,6 +128,7 @@ writeFileSync(
 import janome from "${pkg.name}/crests/janome";
 import construction from "${pkg.name}/steps/janome";
 import { crest, crestSteps, animatedCrest, type AnimatedOptions } from "${pkg.name}/load";
+import { exportCrestSvg, type CrestExport, type CrestExportOptions } from "${pkg.name}/export";
 import { manifest, type CrestRecord } from "${pkg.name}/manifest";
 import { term, type Term } from "${pkg.name}/parts";
 import { findCrests, type CrestQuery } from "${pkg.name}/search";
@@ -139,6 +143,7 @@ const options: PaintOptions = { color: "red", title: "Janome" };
 const painted: string = paint(janome, options);
 const url: string | null = crestUrl("janome");
 const later: Promise<string | null> = crest("janome");
+const artwork: Promise<CrestExport<string> | null> = exportCrestSvg("janome", { crop: "ink" } satisfies CrestExportOptions);
 const steps: Promise<Construction | null> = crestSteps("janome");
 const animated: Promise<string | null> = animatedCrest("janome", { speed: 2 } satisfies AnimatedOptions);
 const record: CrestRecord | null = manifest("janome");
@@ -152,7 +157,7 @@ const name: string | null = crestName("janome", "ja");
 const define: (name?: string) => void = defineCrest;
 type Element = KamonCrestElement;
 const tagged: KamonCrestElement = document.createElement("kamon-crest");
-export { caption, define, first, found, id, later, name, painted, record, steps, animated, svg, tagged, url, word };
+export { artwork, caption, define, first, found, id, later, name, painted, record, steps, animated, svg, tagged, url, word };
 export type { Element };
 `,
 );
