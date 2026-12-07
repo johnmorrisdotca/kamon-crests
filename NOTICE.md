@@ -1039,7 +1039,7 @@ The other hawk-feather crests were redrawn from their own cells of the 1892 cres
 長門三つ星一の字 (`nagato-mitsu-boshi-ichi-no-ji`) was measured from frame 9 of the 1892 crest book (left page, fourth row, third column from the right).
 三つ割り陰蛇の目 (`mitsuwari-kage-janome`) was measured from frame 42 of the 1892 crest book (left page, third row, first column from the right).
 琴柱桔梗 (`kotoji-kikyo`) was measured from frame 33 of the 1892 crest book (left page, first row, first column from the right).
-糸輪に重ね釘抜 (`itowa-ni-kasane-kuginuki`) was measured from frame 26 of the 1892 crest book (left page, fourth row, first column from the right).
+糸輪に重ね釘抜 (`itowa-ni-kasane-kuginuki`) was measured from frame 26 of the 1892 crest book (left page, fourth row, fourth column from the right).
 中三つ枡 (`chuwa-ni-mitsu-masu`) was measured from frame 31 of the 1892 crest book (left page, fourth row, second column from the right).
 イの字菱 (`i-no-ji-bishi`) was measured from frame 6 of the 1892 crest book (left page, second row, second column from the right).
 糸輪に紗綾形稲妻 (`itowa-ni-sayagata-inazuma`) was measured from frame 6 of the 1892 crest book (left page, fourth row, fourth column from the right).

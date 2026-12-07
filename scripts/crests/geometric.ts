@@ -551,6 +551,26 @@ export const matsukawaBishi = defineCrest({
   },
 });
 
+export const maruNiMatsukawaBishi = defineCrest({
+  id: "maru-ni-matsukawa-bishi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 43, where the book prints its pine-bark lozenges, has one plain (松川菱), one in outline (かげ松川ひし) and three and five together (三ッ松川ひし, 五ッ松川ひし), but none in a medium ring. The motif is the package's 松皮菱 matsukawa-bishi, measured from its cell, frame 43, right page, third row, third column counted from the right (松川菱), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6): the middle lozenge's side corners, its farthest points, reach 0.79 of the radius, the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の松皮菱が並ぶ43コマには、松皮菱（「松川菱」）、輪郭だけのもの（「かげ松川ひし」）、三つのもの（「三ッ松川ひし」）と五つのもの（「五ッ松川ひし」）はありますが、中輪に入ったものはありません。図柄は、このパッケージの「松皮菱」で、紋帳の43コマ、右頁、三段目、右から三列目の「松川菱」から寸法を測ったものです。大きさだけを変えて、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。真ん中の菱の左右の角がいちばん遠い点で、半径の0.79倍、輪の内側の白に届きます。",
+  },
+  name: { en: "Pine-bark lozenge in a circle", ja: "丸に松皮菱" },
+  reading: "まるにまつかわびし",
+  romaji: "maru ni matsukawa-bishi",
+  frame: "ring-medium",
+  motifs: matsukawaBishi.motifs,
+  families: [],
+  aliases: ["pine-bark lozenge in a ring", "中輪に松皮菱"],
+  construction: { en: "The pine-bark lozenge set in a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "松皮菱を、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: matsukawaBishi.source,
+  build(c) {
+    matsukawaBuild(c, "diamond", c.ring("ring-medium") - RING_GAP, { cy: 44.2, w: 53.1, h: 36.3, mid: 61 });
+  },
+});
+
 export const izutsu = defineCrest({
   id: "izutsu",
   measured: "Measured from the book's cell, in its pixels: the two upright bars 71 and 74.5 across and the two level bars 72.5 and 70, taken as 72; the square hole between their inner edges 65 across and 62.5 high, taken as 64; the level bars' ends 255 apart and the upright bars' ends 244 apart, taken as square, 249.6; so, from the middle, hole 32, bars' outer edges 104 and ends 124.8. The outermost corners stand on the outer circle.",

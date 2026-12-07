@@ -1,6 +1,6 @@
 # The catalogue
 
-1000 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1003 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -604,6 +604,7 @@
 | 563 | `maru-ni-chigai-kuginuki` | 丸に違い釘抜 | Crossed nail pullers in a circle | kuginuki | frame | ring-medium | nail-puller ×2 | 634 |
 | 905 | `itowa-ni-kasane-kuginuki` | 糸輪に重ね釘抜 | Layered nail pullers in a thin ring | kuginuki | arrangement | ring-thin | nail-puller ×2 | 699 |
 | 562 | `kuginuki-kuzushi` | 釘抜崩し | Interlaced rectangular nail pullers | kuginuki | arrangement | none | nail-puller ×2 | 393 |
+| 1002 | `maru-ni-kasane-kuginuki` *variant* | 丸に重ね釘抜 | Layered nail pullers in a circle | kuginuki | arrangement | ring-medium | nail-puller ×2 | 783 |
 | 394 | `futo-kutsuwa` | 太轡 | Thick horse bit | kutsuwa | base | none | horse-bit ×1 | 440 |
 | 395 | `hana-kutsuwa` | 花轡 | Flower horse bit | kutsuwa | form | none | horse-bit ×1 | 442 |
 | 396 | `kaku-kutsuwa` | 角轡 | Square horse bit | kutsuwa | form | none | horse-bit ×1 | 775 |
@@ -689,6 +690,7 @@
 | 769 | `chuwa-ni-tachi-fukuro` | 中輪に立ち袋 | Upright drawstring bag in a circle | fukuro | form | ring-medium | bag ×1 | 16688 |
 | 482 | `itowa-ni-kaku-fukuro` | 糸輪に角袋 | Square bag in a thread ring | fukuro | form | ring-thread | bag ×1 | 3534 |
 | 480 | `hosowa-ni-futatsu-fukuro` | 細輪に二つ袋 | Two bags in a thin ring | fukuro | arrangement | ring-thin | bag ×2 | 4272 |
+| 1003 | `maru-ni-futatsu-fukuro` *variant* | 丸に二つ袋 | Two bags in a circle | fukuro | arrangement | ring-medium | bag ×2 | 5099 |
 | 60 | `hokake-bune` *variant* | 帆掛け船 | Ship under sail | fune | base | ring-medium | ship ×1 | 479 |
 | 126 | `fundo` | 分銅 | Scale weight | fundo | base | none | weight ×1 | 415 |
 | 315 | `hana-fundo` | 花分銅 | Flower scale weight | fundo | form | none | weight ×1 | 3056 |
@@ -922,6 +924,7 @@
 | 790 | `uke-bishi` | うけ菱 | Lozenge in four hooks | hishi | count | none | diamond ×4 | 562 |
 | 785 | `itsutsu-matsukawa-bishi` | 五つ松皮菱 | Five pine-bark lozenges | hishi | count | none | diamond ×5 | 940 |
 | 100 | `maru-ni-hitotsu-bishi` *variant* | 丸に一つ菱 | Single lozenge in a circle | hishi | frame | ring-medium | diamond ×1 | 336 |
+| 1004 | `maru-ni-matsukawa-bishi` *variant* | 丸に松皮菱 | Pine-bark lozenge in a circle | hishi | frame | ring-medium | diamond ×3 | 427 |
 | 548 | `maru-ni-sori-bishi` | 丸に反り菱 | Curved lozenge in a circle | hishi | arrangement | ring-medium | diamond ×1 | 392 |
 | 787 | `chigai-bishi` | 違い菱 | Two linked lozenge rings | hishi | arrangement | none | diamond ×2 | 500 |
 | 227 | `futatsu-bishi` | 二つ菱 | Two lozenges | hishi | arrangement | none | diamond ×2 | 260 |
