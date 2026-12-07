@@ -71,7 +71,7 @@ export interface SimilarCrest {
  * import { similarTo } from "@johnmorrisdotca/kamon-crests/similar";
  *
  * const [first] = await similarTo("Maru ni Mitsuba Aoi", { limit: 1 });
- * console.log(first.id, first.reason.en); // "mitsuba-aoi", "Framed or unframed version"
+ * console.log(first.id, first.reason.en); // "mitsuba-aoi", "Framed and unframed pair"
  * const next = await similarTo(first.id, { by: "shape", limit: 5 });
  * console.log(next.length); // 5
  * ```

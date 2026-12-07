@@ -255,11 +255,7 @@ html { touch-action: manipulation; }
 .similar { clear: both; margin-top: 18px; }
 .similar-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; min-height: 44px; margin-bottom: 6px; }
 .similar-head h3 { display: flex; align-items: center; min-height: 44px; margin: 0; }
-.similar-head h3:focus { outline: none; }
 .similar-modes button { min-height: 40px; padding: 0 10px; font-size: .85rem; }
-.similar-modes { order: 1; }
-#similar-nav { order: 2; }
-@media (max-width: 699px) { .similar-modes { order: 3; } }
 /* The row's room is kept before its tiles load, with the loading line inside it, so nothing under it moves when they come. */
 .similar-body { display: grid; }
 .similar-body > * { grid-area: 1 / 1; }

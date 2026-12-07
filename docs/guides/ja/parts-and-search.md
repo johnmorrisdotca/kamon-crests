@@ -47,7 +47,7 @@ IDは `/parts` にあります。`FRAME_IDS`、`MOTIF_IDS`、`ARRANGEMENT_IDS` �
 import { similarTo, similarityBetween } from "@johnmorrisdotca/kamon-crests/similar";
 
 const [first] = await similarTo("maru-ni-mitsuba-aoi", { limit: 1 });
-console.log(first.id, first.score, first.reason.ja); // "mitsuba-aoi", 99, "枠の有無だけが違う紋"
+console.log(first.id, first.score, first.reason.ja); // "mitsuba-aoi", 99, "枠あり・なしの組"
 const next = await similarTo(first.id, { by: "shape", limit: 5 });
 const score = await similarityBetween(first.id, "mitsu-tsuru-aoi");
 ```
@@ -68,7 +68,7 @@ const score = await similarityBetween(first.id, "mitsu-tsuru-aoi");
 | 対称性 | 4 | 作図の統計を使い、回転対称の次数が一致すれば半分、鏡映対称の有無が一致すれば半分です。 |
 | 塗りと輪郭 | 4 | 塗りつぶし、陰、中陰、陰陽、地抜き・白抜きの区別で比べます。黒い円の中に図柄が入る石持は白抜きとして扱います。 |
 
-総合点は四捨五入した整数で、異なる家紋同士は原則97点が上限です。枠付きの変わり紋と、そのレコードが指す枠なしの紋は99点とし、枠付きの紋から見ると先頭に出ます。「丸に左三つ巴」と「左三つ巴」、「木瓜に梅鉢」と「梅鉢」のように、枠の名前ともう一つの家紋の名前を合わせた紋帳の紋は98点とし、枠のある紋とない紋が続けて並びます。理由には共通する特徴を一つ示します。点数はこの目録の完成図と部品に基づきます。
+総合点は四捨五入した整数で、異なる家紋同士は原則97点が上限です。枠付きの変わり紋と、そのレコードが指す枠なしの紋は99点とし、枠付きの紋から見ると先頭に出ます。「丸に左三つ巴」と「左三つ巴」、「木瓜に梅鉢」と「梅鉢」のように、枠の名前ともう一つの家紋の名前を合わせた紋帳の紋は98点とし、枠のある紋とない紋が続けて並びます。理由は、99点の組が「枠あり・なしの組」、98点の組が「名前の違いは枠だけ」です。輪の中の図柄は小さく描かれたり形が違ったりすることが多いので、どちらも図柄が同じ描き方だとは言っていません。ほかの理由には、共通する特徴を一つ示します。点数はこの目録の完成図と部品に基づきます。
 
 基準ごとの順位表は、必要になった時点で個別に読み込みます。`similarTo` で一覧を見るとき、全組み合わせの点数表は読み込みません。メインのインポートでも類似度のデータは読み込まれません。Base64 に変換する前のデータ量は、順位表では一件につき3バイト、点数表では一組につき1バイトです。994紋の時点では、各順位表は約96 KiB（gzip で36〜58 KiB）、点数表は約647 KiB（gzip で405 KiB）です。
 

@@ -47,7 +47,7 @@ Under the Variants row of a crest card, a row of similar crests is always shown.
 import { similarTo, similarityBetween } from "@johnmorrisdotca/kamon-crests/similar";
 
 const [first] = await similarTo("maru-ni-mitsuba-aoi", { limit: 1 });
-console.log(first.id, first.score, first.reason.en); // "mitsuba-aoi", 99, "Framed or unframed version"
+console.log(first.id, first.score, first.reason.en); // "mitsuba-aoi", 99, "Framed and unframed pair"
 const next = await similarTo(first.id, { by: "shape", limit: 5 });
 const score = await similarityBetween(first.id, "mitsu-tsuru-aoi");
 ```
@@ -68,7 +68,7 @@ const score = await similarityBetween(first.id, "mitsu-tsuru-aoi");
 | Symmetry | 4 | Half for the same rotational order and half for agreement on whether there is a mirror axis, from the construction statistics. |
 | Fill and outline | 4 | Matches named forms in the catalogue: solid, 陰 outline, 中陰 part-outline, 陰陽 mixed or 地抜き・白抜き cut out. Motifs named 石持 on a solid disc count as cut out. |
 
-The weighted score is rounded to an integer, up to 97 for distinct crests. A frame variant and the unframed twin named in its record score 99, putting that twin first for the framed crest. A book crest named for a frame and another crest (丸に左三つ巴 and 左三つ巴, 木瓜に梅鉢 and 梅鉢) scores 98, so the same crest with or without its frame comes next. A reason describes one feature the two share. These scores describe the catalogue's drawings and parts.
+The weighted score is rounded to an integer, up to 97 for distinct crests. A frame variant and the unframed twin named in its record score 99, putting that twin first for the framed crest. A book crest named for a frame and another crest (丸に左三つ巴 and 左三つ巴, 木瓜に梅鉢 and 梅鉢) scores 98, so the crest named with and without its frame comes next. Their reasons are "Framed and unframed pair" and "Names differ only by the frame": neither says the motif is drawn the same way in both, since a ringed crest's motif is often drawn smaller or differently. Any other reason describes one feature the two share. These scores describe the catalogue's drawings and parts.
 
 Each ranking mode loads its own file. Browsing with `similarTo` loads no pair table. The main import carries no similarity data. The ranked entries use three bytes per match before base64 encoding, and the pair table uses one byte per unordered pair. At 994 crests each ranking file is about 96 KiB (36–58 KiB gzipped). The separate pair table is about 647 KiB (405 KiB gzipped).
 
