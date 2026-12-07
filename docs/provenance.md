@@ -185,6 +185,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 163 guides, 14 shapes, 226 steps.
 
+## Standing hollyhock in a cut-corner square · 隅切り角に立ち葵 (`sumikiri-kaku-ni-tachi-aoi`)
+
+The standing hollyhock scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+立ち葵を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, third row, third column counted from the right: 立あふひ (measured, and drawn with compass and ruler) (左頁、三段目、右から三列目「立あふひ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-06.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 立ち葵 tachi-aoi (frame 36, left page, third row, third column counted from the right: 立あふひ), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「立ち葵」（紋帳の36コマ、左頁、三段目、右から三列目「立あふひ」）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+141 guides, 12 shapes, 182 steps.
+
 ## Hemp leaf · 麻の葉 (`asa-no-ha`)
 
 A six-pointed star, with a thin white line from the centre to each point and to each notch, so that it is twelve kites.
@@ -671,6 +683,30 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 65 guides, 14 shapes, 114 steps.
 
+## Standing water plantain in a cut-corner square · 隅切り角に立ち沢瀉 (`sumikiri-kaku-ni-omodaka`)
+
+The standing water plantain scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+立ち沢瀉を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, second row, third column from the right: 立ちおもだか (右頁、二段目、右から三列目「立ちおもだか」); public domain (保護期間満了); read 2026-11-29.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 立ち沢瀉 omodaka (frame 14, right page, second row, third column from the right: 立ちおもだか), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「立ち沢瀉」（紋帳の14コマ、右頁、二段目、右から三列目「立ちおもだか」）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+69 guides, 7 shapes, 97 steps.
+
+## Embracing arrowheads in a cut-corner square · 隅切り角に抱き沢瀉 (`sumikiri-kaku-ni-daki-omodaka`)
+
+The embracing arrowheads scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+抱き沢瀉を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, fourth row, second column from the right: だき沢瀉 (measured, and drawn with compass and ruler) (右頁、四段目、右から二列目「だき沢瀉」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-05.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 抱き沢瀉 daki-omodaka (frame 14, right page, fourth row, second column from the right: だき沢瀉), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「抱き沢瀉」（紋帳の14コマ、右頁、四段目、右から二列目「だき沢瀉」）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+77 guides, 4 shapes, 97 steps.
+
 ## Maple leaf · 紅葉 (`momiji`)
 
 Seven pointed lobes open about a shallow white crescent. A straight vein rises from the crescent into the longest lobe, with two bowed veins on each side. A broad stem widens to a flat foot below the leaf.
@@ -1015,6 +1051,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 86 guides, 4 shapes, 112 steps.
 
+## Embracing oak leaves in a cut-corner square · 隅切り角に抱き柏 (`sumikiri-kaku-ni-daki-gashiwa`)
+
+The embracing oak leaves scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+抱き柏を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, first row, first column counted from the right: 抱かしは (two leaves face to face; measured, and drawn with compass and ruler) (右頁、一段目、右から一列目「抱かしは」（向かい合う二枚の葉。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 抱き柏 daki-gashiwa (frame 17, right page, first row, first column counted from the right: 抱かしは), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「抱き柏」（紋帳の17コマ、右頁、一段目、右から一列目「抱かしは」）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+81 guides, 5 shapes, 121 steps.
+
 ## Wood sorrel · 片喰 (`katabami`)
 
 Three heart leaves, their points at the centre. A leaf's two round lobes are two circles; its sides are ruled from the centre to touch them. Under the lobes a small white sepal runs down to a plain disc in a white ring at the centre. The leaf on top is built in full, and the other two are built the same way where they stand, clockwise.
@@ -1096,6 +1144,30 @@ Measured: From the cell, with the outer edge of its circle at 94: the middle rou
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, right page, fourth row, first column from the right: 石持片ばみ (右頁、四段目、右から一列目「石持片ばみ」); public domain (保護期間満了); read 2026-12-06.
 
 56 guides, 4 shapes, 74 steps.
+
+## Wood sorrel in a cut-corner square · 隅切り角に片喰 (`sumikiri-kaku-ni-katabami`)
+
+The wood sorrel scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+片喰を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, left page, fourth row, third column from the right: 片ばミ (左頁、四段目、右から三列目「片ばミ」); public domain (保護期間満了); read 2026-12-06.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 片喰 katabami (frame 15, left page, fourth row, third column from the right: 片ばミ), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「片喰」（紋帳の15コマ、左頁、四段目、右から三列目「片ばミ」）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+41 guides, 5 shapes, 58 steps.
+
+## Sword wood sorrel in a cut-corner square · 隅切り角に剣片喰 (`sumikiri-kaku-ni-ken-katabami`)
+
+The sword wood sorrel scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+剣片喰を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, left page, first row, fourth column from the right: 剣片ばミ (左頁、一段目、右から四列目「剣片ばミ」); public domain (保護期間満了); read 2026-11-25.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 剣片喰 ken-katabami (frame 15, left page, first row, fourth column from the right: 剣片ばミ), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「剣片喰」（紋帳の15コマ、左頁、一段目、右から四列目「剣片ばミ」）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+31 guides, 8 shapes, 50 steps.
 
 ## Sakai wood sorrel · 酒井片喰 (`sakai-katabami`)
 
@@ -2215,6 +2287,18 @@ Variant: No cell of its own in the 1892 crest book: frames 38 and 39, where the 
 
 168 guides, 2 shapes, 205 steps.
 
+## Paulownia, five-three-five in a cut-corner square · 隅切り角に五三桐 (`sumikiri-kaku-ni-gosan-no-kiri`)
+
+The paulownia, five-three-five scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+五三桐を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, third row, the leftmost cell: 丸に五三きり, its ring left out (左頁、三段目、右から四列目（いちばん左）「丸に五三きり」（輪は除く）); public domain (保護期間満了); read 2026-11-24.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 五三桐 gosan-no-kiri (frame 38, left page, third row, the leftmost cell: 丸に五三きり, its ring left out), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「五三桐」（紋帳の38コマ、左頁、三段目、右から四列目、いちばん左「丸に五三きり」、輪は除く）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+104 guides, 9 shapes, 150 steps.
+
 ## Three-part gardenia · 三つ割り梔子 (`mitsuwari-kuchinashi`)
 
 Three curved diamonds divide the roundel and three small cuts open at its rim.
@@ -2695,6 +2779,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 192 guides, 37 shapes, 261 steps.
 
+## Bamboo grass and gentian in a cut-corner square · 隅切り角に笹竜胆 (`sumikiri-kaku-ni-sasa-rindo`)
+
+The bamboo grass and gentian scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+笹竜胆を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, right page, third row, first column counted from the right: 笹りんだう (measured, and drawn with compass and ruler) (右頁、三段目、右から一列目「笹りんだう」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-05.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 笹竜胆 sasa-rindo (frame 13, right page, third row, first column counted from the right: 笹りんだう), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「笹竜胆」（紋帳の13コマ、右頁、三段目、右から一列目「笹りんだう」）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+96 guides, 10 shapes, 131 steps.
+
 ## Yonezu bamboo grass · 米津笹 (`yonezu-zasa`)
 
 Two sparrows meet beak to beak beneath nine bamboo-grass blades. Their tiered flight feathers spread against the inner ring of a double border.
@@ -2910,6 +3006,18 @@ Measured: The upper and lower pairs of leaves reach close to the thin printed ci
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, right page, third row, fourth column from the right: 糸ワニたちばな (右頁、三段目、右から四列目「糸ワニたちばな」); public domain (保護期間満了); read 2026-11-26.
 
 73 guides, 8 shapes, 124 steps.
+
+## Tachibana orange in a cut-corner square · 隅切り角に橘 (`sumikiri-kaku-ni-tachibana`)
+
+The tachibana orange scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+橘を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, third row, third column counted from the right: たちばな (measured, and drawn with compass and ruler) (左頁、三段目、右から三列目「たちばな」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-05.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 橘 tachibana (frame 20, left page, third row, third column counted from the right: たちばな), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「橘」（紋帳の20コマ、左頁、三段目、右から三列目「たちばな」）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+89 guides, 9 shapes, 139 steps.
 
 ## Front-facing tea fruit · 向こう茶の実 (`muko-cha-no-mi`)
 
@@ -3401,6 +3509,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 121 guides, 2 shapes, 139 steps.
 
+## Ivy in a cut-corner square · 隅切り角に蔦 (`sumikiri-kaku-ni-tsuta`)
+
+The ivy scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+蔦を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, right page, fourth row, fourth column counted from the right: つた (measured, and drawn with compass and ruler) (右頁、四段目、右から四列目「つた」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 蔦 tsuta (frame 22, right page, fourth row, fourth column counted from the right: つた), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「蔦」（紋帳の22コマ、右頁、四段目、右から四列目「つた」）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+71 guides, 5 shapes, 115 steps.
+
 ## Tōdō ivy · 藤堂蔦 (`todo-tsuta`)
 
 A broad low ivy leaf has fine veins and a small centre on its vertical axis.
@@ -3544,6 +3664,18 @@ Measured: Frame 24, in units where the ring's outer edge is 96 (about 158 pixels
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, first row, third column from the right: なでしこ丸 (右頁、一段目、右から三列目「なでしこ丸」); public domain (保護期間満了); read 2026-11-29.
 
 203 guides, 37 shapes, 286 steps.
+
+## Pink in a cut-corner square · 隅切り角に撫子 (`sumikiri-kaku-ni-nadeshiko`)
+
+The pink scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+撫子を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, third row, second column from the right: なでしこ (右頁、三段目、右から二列目「なでしこ」); public domain (保護期間満了); read 2026-11-26.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 撫子 nadeshiko (frame 24, right page, third row, second column from the right: なでしこ), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「撫子」（紋帳の24コマ、右頁、三段目、右から二列目「なでしこ」）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+68 guides, 7 shapes, 89 steps.
 
 ## Three nandina · 三つ南天 (`mitsu-nanten`)
 
@@ -3826,6 +3958,30 @@ Measured: The florets follow the same bowed profile as the hanging wisteria. Sho
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, third row, second column from the right: 八ッ藤 (右頁、三段目、右から二列目「八ッ藤」); public domain (保護期間満了); read 2026-11-26.
 
 148 guides, 9 shapes, 215 steps.
+
+## Rising wisteria in a cut-corner square · 隅切り角に上がり藤 (`sumikiri-kaku-ni-agari-fuji`)
+
+The rising wisteria scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+上がり藤を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, third row, third column from the right: 上り藤 (右頁、三段目、右から三列目「上り藤」); public domain (保護期間満了); read 2026-11-26.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 上がり藤 agari-fuji (frame 32, right page, third row, third column from the right: 上り藤), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「上がり藤」（紋帳の32コマ、右頁、三段目、右から三列目「上り藤」）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+114 guides, 4 shapes, 205 steps.
+
+## Hanging wisteria in a cut-corner square · 隅切り角に下がり藤 (`sumikiri-kaku-ni-sagari-fuji`)
+
+The hanging wisteria scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+下がり藤を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, fourth row, second column counted from the right: 下り藤 (右頁、四段目、右から二列目「下り藤」); public domain (保護期間満了); read 2026-11-24.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 下がり藤 sagari-fuji (frame 32, right page, fourth row, second column counted from the right: 下り藤), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「下がり藤」（紋帳の32コマ、右頁、四段目、右から二列目「下り藤」）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+131 guides, 4 shapes, 229 steps.
 
 ## Naitō wisteria · 内藤藤 (`naito-fuji`)
 
@@ -4175,6 +4331,18 @@ Variant: No cell of its own in the 1892 crest book: the book's だきめうが (
 
 65 guides, 3 shapes, 101 steps.
 
+## Embracing myoga in a cut-corner square · 隅切り角に抱き茗荷 (`sumikiri-kaku-ni-daki-myoga`)
+
+The embracing myoga scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+抱き茗荷を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, right page, fourth row, third column: だきめうが (measured, and drawn with compass and ruler) (右頁、四段目の三列目「だきめうが」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 抱き茗荷 daki-myoga (frame 42, right page, fourth row, third column: だきめうが), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「抱き茗荷」（紋帳の42コマ、右頁、四段目の三列目「だきめうが」）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+80 guides, 3 shapes, 115 steps.
+
 ## Quince blossom · 木瓜 (`mokko`)
 
 Four lobes surround a flower with four petals. The lobes at the sides reach farther than those above and below. A broad arc and two round shoulders close against an inner arc on each lobe. Inside each one sits a narrow band whose arcs widen into rounded curls. Two ruled gaps part each petal from its neighbours, and a short white stamen points away from the round heart.
@@ -4366,6 +4534,18 @@ Measured: The feathers are measured from 違鷹 in frame 21 of the 1892 crest bo
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 28, right page, row 1, second column from the right: 瓜ニ違鷹 (measured, and drawn with compass and ruler) (右頁、一段目、右から二列目「瓜ニ違鷹」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-06.
 
 92 guides, 7 shapes, 114 steps.
+
+## Quince blossom in a cut-corner square · 隅切り角に木瓜 (`sumikiri-kaku-ni-mokko`)
+
+The quince blossom scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+木瓜を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, second row, first column from the right: 木瓜 (左頁、二段目、右から一列目「木瓜」); public domain (保護期間満了); read 2026-11-25.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 木瓜 mokko (frame 44, left page, second row, first column from the right: 木瓜), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「木瓜」（紋帳の44コマ、左頁、二段目、右から一列目「木瓜」）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+63 guides, 10 shapes, 99 steps.
 
 ## Sword melon · 剣瓜 (`ken-uri`)
 
@@ -5085,6 +5265,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 235 guides, 9 shapes, 259 steps.
 
+## Crossed hawk feathers in a cut-corner square · 隅切り角に違い鷹の羽 (`sumikiri-kaku-ni-chigai-takanoha`)
+
+The crossed hawk feathers scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+違い鷹の羽を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, fourth row, first column from the right: 違鷹 (右頁、四段目、右から一列目「違鷹」); public domain (保護期間満了); read 2026-12-06.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 違い鷹の羽 chigai-takanoha (frame 21, right page, fourth row, first column from the right: 違鷹), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「違い鷹の羽」（紋帳の21コマ、右頁、四段目、右から一列目「違鷹」）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+94 guides, 3 shapes, 107 steps.
+
 ## Plover · 千鳥 (`chidori`)
 
 A plump plover in flight, looking to the left, set out as the drawing manuals do: compass circles of set widths, each placed against the ones before, and the outline inked from their arcs. The head, the wing and the belly are three circles, and one long arc runs down the breast to the tail. Four circles are struck from outside: the saddle of the back, which touches the head and the wing; the bite under the wing tip; the notch of the tail; and the throat, through the point of the beak. The beak's upper edge is ruled from its point to touch the head. The eye is a white disc, the wing's line the white crescent between two circles, and each of the four claws the crescent between two circles that cross at its point.
@@ -5282,6 +5474,18 @@ Measured: The long forewings, narrower hindwings, lines and dots follow the midd
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, right page, fourth row, second column from the right: 三ッ花てふ (右頁、四段目、右から二列目「三ッ花てふ」); public domain (保護期間満了); read 2026-11-27.
 
 202 guides, 3 shapes, 302 steps.
+
+## Swallowtail butterfly in a cut-corner square · 隅切り角に揚羽蝶 (`sumikiri-kaku-ni-agehacho`)
+
+The swallowtail butterfly scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+揚羽蝶を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, right page, second row, third column from the right: 上羽てふ (右頁、二段目、右から三列目「上羽てふ」); public domain (保護期間満了); read 2026-12-06.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 揚羽蝶 agehacho (frame 34, right page, second row, third column from the right: 上羽てふ), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「揚羽蝶」（紋帳の34コマ、右頁、二段目、右から三列目「上羽てふ」）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+285 guides, 7 shapes, 380 steps.
 
 ## Thin embracing antlers · 細抱き角 (`hoso-daki-tsuno`)
 
@@ -5862,6 +6066,18 @@ Measured: Measured from the book's cell in its pixels, at the middle of the prin
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, left page, row 4, third column from the right: 長門三ッ星一の字 (measured, and drawn with compass and ruler) (左頁、四段目、右から三列目「長門三ッ星一の字」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 7 guides, 4 shapes, 21 steps.
+
+## Three stars in a cut-corner square · 隅切り角に三つ星 (`sumikiri-kaku-ni-mitsu-boshi`)
+
+The three stars scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+三つ星を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, left page, second row, fourth column counted from the right: 三ッほし (measured, and drawn with compass and ruler) (左頁、二段目、右から四列目「三ッほし」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-07.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 三つ星 mitsu-boshi (frame 9, left page, second row, fourth column counted from the right: 三ッほし), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「三つ星」（紋帳の9コマ、左頁、二段目、右から四列目「三ッほし」）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+22 guides, 4 shapes, 33 steps.
 
 ## Four stars with swords · 剣四つ星 (`ken-yotsu-boshi`)
 
@@ -6692,6 +6908,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 Variant: No cell of its own in the 1892 crest book: frame 35, where the book prints its fans, has 五本骨日の丸扇 (right page, third row, fourth column) with no ring, and no sun-disc fan in a ring. The motif is the package's 日の丸扇 hinomaru-ogi, measured from that cell, set in the package's medium ring (rule 6) the way 丸に五本骨扇 sets the plain fan: the smallest circle round the fan stands a narrow white line inside the ring. (1892年の紋帳に、この紋そのものの図はありません。紋帳の扇が並ぶ35コマには「五本骨日の丸扇」（右頁、三段目、右から四列目）がありますが、輪はなく、輪に入った日の丸扇もありません。図柄は、その図から測った、このパッケージの「日の丸扇」です。「丸に五本骨扇」と同じように、このパッケージの中輪（ルール6）に入れ、扇がちょうど収まる最小の円を、輪から細い白線一本分だけ離しています。)
 
 33 guides, 5 shapes, 55 steps.
+
+## Sun-disc fan in a cut-corner square · 隅切り角に日の丸扇 (`sumikiri-kaku-ni-hinomaru-ogi`)
+
+The sun-disc fan scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+日の丸扇を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, right page, third row, fourth column from the right: 五本骨日の丸扇 (右頁、三段目、右から四列目「五本骨日の丸扇」); public domain (保護期間満了); read 2026-12-06.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 日の丸扇 hinomaru-ogi (frame 35, right page, third row, fourth column from the right: 五本骨日の丸扇), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「日の丸扇」（紋帳の35コマ、右頁、三段目、右から四列目「五本骨日の丸扇」）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+48 guides, 5 shapes, 69 steps.
 
 ## Crossed paddles in a thread ring · 糸輪に違い櫂 (`itowa-ni-chigai-kai`)
 
@@ -7666,6 +7894,18 @@ Measured: Measured from the book's cell 丸にすはま, in its pixels: the ring
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, left page, first row, third column counted from the right: 丸にすはま (measured, and drawn with compass and ruler) (左頁、一段目、右から三列目「丸にすはま」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 7 guides, 2 shapes, 17 steps.
+
+## Sandbar tray in a cut-corner square · 隅切り角に州浜 (`sumikiri-kaku-ni-suhama`)
+
+The sandbar tray scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+州浜を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, left page, first row, third column: 丸にすはま, the same three lobes in a ring (measured without the ring, and drawn with compass and ruler) (左頁、一段目の三列目「丸にすはま」、輪の中の同じ三つの丸（輪をのぞいて寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 州浜 suhama (frame 45, left page, first row, third column: 丸にすはま, the same three lobes in a ring), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「州浜」（紋帳の45コマ、左頁、一段目の三列目「丸にすはま」、輪の中の同じ三つの丸）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+23 guides, 2 shapes, 33 steps.
 
 ## Six coins · 六文銭 (`roku-mon-sen`)
 
@@ -8828,6 +9068,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 Variant: No cell of its own in the 1892 crest book: frame 29, where the book prints its arrows, has arrows in a ring (丸に違矢, left page, second row, first column) but not the eight-arrow wheel in a ring. The motif is the package's 八つ矢車 yatsu-yaguruma, measured from its cell, frame 29, left page, fourth row, second column from the right (八ッ矢車), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The vanes' outer corners, the farthest part from the centre, meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の矢が並ぶ29コマには、輪に入った矢（「丸に違矢」、左頁、二段目、右から一列目）はありますが、輪に入った八つ矢車はありません。図柄は、紋帳の29コマ、左頁、四段目、右から二列目の「八ッ矢車」から測った、このパッケージの「八つ矢車」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。矢羽の外の角（中心からいちばん遠いところ）が、輪の内側の白に接しています。)
 
 285 guides, 10 shapes, 312 steps.
+
+## Crossed arrows in a cut-corner square · 隅切り角に違い矢 (`sumikiri-kaku-ni-chigai-ya`)
+
+The crossed arrows scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+違い矢を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, first row, first column counted from the right: 違ひ矢 (measured, and drawn with compass and ruler) (左頁、一段目、右から一列目「違ひ矢」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 違い矢 chigai-ya (frame 29, left page, first row, first column counted from the right: 違ひ矢), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「違い矢」（紋帳の29コマ、左頁、一段目、右から一列目「違ひ矢」）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+102 guides, 3 shapes, 117 steps.
 
 ## Three sword arrows · 三つ剣矢 (`mitsu-ken-ya`)
 
@@ -10345,6 +10597,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 21 guides, 5 shapes, 38 steps.
 
+## Left three-comma tomoe in a cut-corner square · 隅切り角に左三つ巴 (`sumikiri-kaku-ni-hidari-mitsu-tomoe`)
+
+The left three-comma tomoe scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+左三つ巴を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, third row, second column from the right: 右三ッともゑ, reflected left to right (右頁、三段目、右から二列目「右三ッともゑ」を左右反転); public domain (保護期間満了); read 2026-11-29.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 左三つ巴 hidari-mitsu-tomoe (frame 11, right page, third row, second column from the right: 右三ッともゑ, reflected left to right), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「左三つ巴」（紋帳の11コマ、右頁、三段目、右から二列目「右三ッともゑ」を左右反転）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+24 guides, 4 shapes, 36 steps.
+
 ## Flower lozenge · 花菱 (`hanabishi`)
 
 Four petals about a round middle, the two at the sides longer than the two above and below, so that the flower fills a lozenge. Two lines through the centre part the petals, each a white line 2 wide. A petal is three round lobes: the lobes' circles stand beyond a circle of 58 about the centre, on which two petals meet in a notch. A white stamen lies along each petal from the middle, the space where two circles of one width cross. The middle is a disc of 10 with a white dot, in a white ring. The petal that points up and the one that points right are built in full, and the other two where they stand.
@@ -10682,6 +10946,30 @@ Measured: Frame 8: the labelled ringed cell surrounds four scalloped petals and 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, left page, first row, second column from the right: 丸にけん花菱 (左頁、一段目、右から二列目「丸にけん花菱」); public domain (保護期間満了); read 2026-11-25.
 
 32 guides, 10 shapes, 61 steps.
+
+## Flower lozenge in a cut-corner square · 隅切り角に花菱 (`sumikiri-kaku-ni-hanabishi`)
+
+The flower lozenge scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+花菱を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, left page, first row, first column counted from the right: 花びし (measured, and drawn with compass and ruler) (左頁、一段目、右から一列目「花びし」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 花菱 hanabishi (frame 8, left page, first row, first column counted from the right: 花びし), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「花菱」（紋帳の8コマ、左頁、一段目、右から一列目「花びし」）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+35 guides, 6 shapes, 57 steps.
+
+## Sword flower lozenge in a cut-corner square · 隅切り角に剣花菱 (`sumikiri-kaku-ni-ken-hanabishi`)
+
+The sword flower lozenge scaled to fit a cut-corner square frame about a seventh of its width thick, a narrow gap inside it.
+
+剣花菱を縮めて、隅切り角の枠の中に、狭いすき間を残して収めます。枠の太さは幅の約7分の1です。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, left page, third row, first column from the right: 剣花びし (左頁、三段目、右から一列目「剣花びし」); public domain (保護期間満了); read 2026-11-25.
+
+Variant: No cell of its own in the 1892 crest book: the book's cut-corner squares hold only two sake flasks (frame 10), three bars (frame 43) and the character three (frame 19). The motif is the package's 剣花菱 ken-hanabishi (frame 8, left page, third row, first column from the right: 剣花びし), unchanged but for its size. The frame is the package's 隅切り角 sumikiri-kaku (frame 45, left page, third row, fourth column from the right: 角切), and the motif is as large as it can be with the package's white, 3.5, inside the frame's inner outline (rule 18). (1892年の紋帳に、この紋そのものの図はありません。紋帳で隅切り角に入っている紋は、二つ瓶子（10コマ）、三つ引（43コマ）、三の字（19コマ）だけです。図柄は、このパッケージの「剣花菱」（紋帳の8コマ、左頁、三段目、右から一列目「剣花びし」）で、大きさだけを変えています。枠は、このパッケージの「隅切り角」（紋帳の45コマ、左頁、三段目、右から四列目「角切」）です。図柄は、枠の内側の輪郭とのあいだに、このパッケージの白（3.5）を残して、できるだけ大きくしています（ルール18）。)
+
+47 guides, 10 shapes, 75 steps.
 
 ## Two bars · 二つ引両 (`futatsu-hikiryo`)
 

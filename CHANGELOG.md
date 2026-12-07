@@ -6,6 +6,12 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **Twenty-four motifs in the cut-corner square 隅切り角, variants.** Motifs the 1892 crest book draws, each set in the package's 隅切り角 (`sumikiri-kaku`, frame 45, 角切), as large as it can be with the package's white inside the frame: 隅切り角に左三つ巴 (`sumikiri-kaku-ni-hidari-mitsu-tomoe`), 上がり藤 (`…-agari-fuji`), 下がり藤 (`…-sagari-fuji`), 抱き柏 (`…-daki-gashiwa`), 橘 (`…-tachibana`), 片喰 (`…-katabami`), 違い矢 (`…-chigai-ya`), 木瓜 (`…-mokko`), 花菱 (`…-hanabishi`), 剣花菱 (`…-ken-hanabishi`), 三つ星 (`…-mitsu-boshi`), 違い鷹の羽 (`…-chigai-takanoha`), 剣片喰 (`…-ken-katabami`), 揚羽蝶 (`…-agehacho`), 立ち葵 (`…-tachi-aoi`), 笹竜胆 (`…-sasa-rindo`), 五三桐 (`…-gosan-no-kiri`), 蔦 (`…-tsuta`), 抱き茗荷 (`…-daki-myoga`), 抱き沢瀉 (`…-daki-omodaka`), 立ち沢瀉 (`…-omodaka`), 日の丸扇 (`…-hinomaru-ogi`), 撫子 (`…-nadeshiko`) and 州浜 (`…-suhama`). The book's cut-corner squares hold only two sake flasks, three bars and the character three, so none of these has a cell of its own.
+
+- **Construction rule 18, frames are measured.** A motif set in a 隅切り角 its cell does not frame stands in the package's own 隅切り角, its band 0.144 of the width, and is as large as it can be with the package's white inside the frame on every side, held by the slanting sides as in the book's two framed cells with a motif. `src/frames.test.ts` holds it.
+
 ## [1.9.0] - 2026-12-07
 
 ### Added
