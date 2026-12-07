@@ -463,9 +463,9 @@ const searchPage = `<!doctype html>
           <button type="submit" class="fam-button" data-say="search"></button>
         </form>
         <div class="search-try" id="search-try"><span data-say="search_try"></span><ul id="search-examples" role="list"></ul></div>
-        <p class="search-status" id="search-status" data-testid="search-status" role="status" hidden></p>
+        <p class="search-status" id="search-status" data-testid="search-status" role="status"></p>
         <div class="search-groups" id="search-groups" data-testid="search-groups" role="group" data-say-label="search_groups" hidden></div>
-        <div id="search-results" data-testid="search-results" tabindex="-1"></div>
+        <div id="search-results" data-testid="search-results"></div>
       </section>
       ${familyUnreviewed({ id })}
       ${familyFooter({ id })}

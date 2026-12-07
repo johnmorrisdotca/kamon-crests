@@ -249,6 +249,9 @@ describe("grouped search relevance", () => {
   it("links the book, Samurai, specific frames and guides to their source items", async () => {
     const firstTarget = async (text: string) => (await searchKamon(text))[0]?.items[0]?.target;
     expect(await firstTarget("Frame 12")).toEqual({ kind: "book-page", frame: 12, page: "R" });
+    for (const place of ["21-R-4-3", "21 R 4 c3", "21 R r4 c3"]) {
+      expect(await firstTarget(place), place).toMatchObject({ kind: "book-cell", frame: 21, page: "R", row: 4, col: 3 });
+    }
     expect(await firstTarget("ichōbishi")).toEqual({ kind: "book-cell", frame: 5, page: "L", row: 1, col: 3, status: "missing", crestId: null });
     expect(await firstTarget("Uesugi Kenshin")).toEqual({ kind: "person", personId: "uesugi-kenshin", crestIds: [] });
     expect(await firstTarget("徳川")).toEqual({ kind: "clan", house: "徳川", personIds: ["tokugawa-ieyasu"] });

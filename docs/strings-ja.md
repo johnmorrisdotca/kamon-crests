@@ -3851,6 +3851,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `search_show_all` | {n}件すべてを見る | Show all {n} |
 | demo `search_intro` | 家紋の名前や読み、図柄の説明、部品、一族や人物、紋帳のページなどを入力してください。結果は種類ごとに分けて表示します。 | Type a crest's name, its reading, a description, a part, a clan or person, or a book page. The results are sorted into groups. |
 | demo `search_try` | 例： | Try: |
+| demo `search_loading` | 検索しています… | Searching… |
 | demo `search_none` | 該当する項目はありません。 | No results found. |
 | demo `search_error` | 検索結果を読み込めませんでした。もう一度お試しください。 | Search could not load. Try again. |
 | demo `search_hint` | 名前や図柄で検索（例：丸に三つ葉葵） | Name or description, e.g. three hollyhock leaves in a ring |

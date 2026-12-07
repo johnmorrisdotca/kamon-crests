@@ -529,7 +529,8 @@ export const searchKamon = async (text: string, limit = 8): Promise<SearchGroup[
   for (const cell of index.bookCells) {
     const { frame, page, row, col, status, ourId } = cell;
     const id = `${frame}-${page}-${row}-${col}`;
-    const coordinate = ask.exact === `${frame}${page.toLowerCase()}${row}${col}` || ask.exact === `${frame}${page.toLowerCase()}${row}c${col}`;
+    const at = `${frame}${page.toLowerCase()}`;
+    const coordinate = [`${at}${row}${col}`, `${at}${row}c${col}`, `${at}r${row}${col}`, `${at}r${row}c${col}`].includes(ask.exact);
     const match = bookRank(cell, ask, words);
     // A loose text match can put the count on the wrong motif. A drawn cell can use the crest's structured match.
     if (description.count !== undefined && match < 5 && !coordinate && (status !== "drawn" || ourId === null || !matchingCrests.has(ourId))) continue;

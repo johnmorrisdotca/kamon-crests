@@ -30,6 +30,7 @@ const state = {
   group: KINDS.includes(asked.get("group")) ? asked.get("group") : "all",
   groups: [],
   message: "",
+  pending: false,
 };
 input.value = state.query;
 const language = familyLanguage({ id: "kamon-crests", words: WORDS, onChange: () => render() });
@@ -95,6 +96,7 @@ const tile = (item) => {
   const picture = document.createElement("kamon-crest");
   picture.setAttribute("crest", crestOf(item));
   picture.setAttribute("size", "56");
+  picture.setAttribute("aria-hidden", "true");
   return make("li", {}, make("a", { className: "search-tile", href: destination(item.target) }, picture, make("span", { className: "name", textContent: first, lang: firstLang })));
 };
 const row = (item) => {
@@ -107,15 +109,16 @@ const items = (kind, list) => {
   const pictures = PICTURES.has(kind) && list.every((item) => crestOf(item) !== null);
   return make("ul", { className: pictures ? "search-tiles" : "search-rows", role: "list" }, ...list.map(pictures ? tile : row));
 };
-const heading = (kind, count, level) => make(level, { className: "search-heading" },
+const heading = (kind, count, level) => make(level, { className: "search-heading", tabIndex: -1 },
   make("span", { textContent: say(HEADINGS[kind]) }), " ", make("span", { className: "n", textContent: count.toLocaleString(language.lang) }));
 
-const choose = (group, focus) => {
+// Choosing a group keeps focus on its button in the row; "Show all" takes it to the group's heading.
+const choose = (group, from) => {
   state.group = group;
   remember();
   render();
-  if (focus) $("search-results").focus({ preventScroll: true });
-  $("search-results").scrollIntoView({ block: "nearest" });
+  if (from === "row") $("search-groups").querySelector(`[data-group="${group}"]`).focus();
+  else $("search-results").querySelector(".search-heading").focus();
 };
 
 const example = (text) => {
@@ -123,6 +126,7 @@ const example = (text) => {
   link.addEventListener("click", (event) => {
     event.preventDefault();
     input.value = text;
+    input.focus();
     ask(text, true);
   });
   return make("li", {}, link);
@@ -133,7 +137,7 @@ const groupButton = (group, label, count) => {
   if (count !== undefined) node.append(make("span", { className: "n", textContent: count.toLocaleString(language.lang) }));
   node.dataset.group = group;
   node.setAttribute("aria-pressed", String(state.group === group));
-  node.addEventListener("click", () => choose(group, false));
+  node.addEventListener("click", () => choose(group, "row"));
   return node;
 };
 
@@ -141,16 +145,15 @@ function render() {
   $("search-lang").value = language.lang;
   const { groups, message } = state;
   const shown = state.group === "all" ? null : groups.find(({ kind }) => kind === state.group) ?? null;
-  if (state.group !== "all" && shown === null && groups.length > 0) state.group = "all";
   const total = groups.reduce((sum, { count }) => sum + count, 0);
-  const status = $("search-status");
-  status.textContent = message !== "" ? say(message) : groups.length > 0 ? say("search_found", total).replace("{g}", groups.length.toLocaleString(language.lang)) : "";
-  status.hidden = status.textContent === "";
+  // The status line and the row of groups keep their place while a search is pending, so nothing above the results moves.
+  $("search-status").textContent = state.pending ? say("search_loading") : message !== "" ? say(message)
+    : groups.length > 0 ? say("search_found", total).replace("{g}", groups.length.toLocaleString(language.lang)) : "";
   $("search-try").hidden = state.query !== "";
   $("search-examples").replaceChildren(...(EXAMPLES[language.lang] ?? EXAMPLES.en).map(example));
   const bar = $("search-groups");
-  bar.hidden = groups.length === 0;
-  bar.replaceChildren(groupButton("all", say("search_group_all")), ...groups.map(({ kind, count }) => groupButton(kind, say(HEADINGS[kind]), count)));
+  bar.hidden = state.query === "";
+  bar.replaceChildren(...groups.length === 0 ? [] : [groupButton("all", say("search_group_all")), ...groups.map(({ kind, count }) => groupButton(kind, say(HEADINGS[kind]), count))]);
   const results = $("search-results");
   results.className = shown === null ? "search-overview" : "search-full";
   if (shown !== null) {
@@ -182,9 +185,9 @@ function remember() {
   history.replaceState(null, "", address);
 }
 
+// Each accepted query takes a new number at once, so a search still loading for an older one can never show its results.
 let request = 0;
-async function run() {
-  const mine = ++request;
+async function run(mine) {
   const query = state.query;
   let groups = [];
   let message = "";
@@ -199,6 +202,11 @@ async function run() {
   if (mine !== request) return;
   state.groups = groups;
   state.message = message;
+  state.pending = false;
+  if (state.group !== "all" && !groups.some(({ kind }) => kind === state.group)) {
+    state.group = "all";
+    remember();
+  }
   render();
 }
 
@@ -206,19 +214,27 @@ let typing = null;
 const ask = (text, now) => {
   const query = text.trim().slice(0, 80);
   if (query === state.query && !now) return;
+  const mine = ++request;
+  clearTimeout(typing);
   state.query = query;
   state.group = "all";
+  state.pending = query !== "";
   remember();
-  clearTimeout(typing);
-  if (now) void run();
-  else typing = setTimeout(run, 200);
+  render();
+  if (now) void run(mine);
+  else typing = setTimeout(() => run(mine), 200);
 };
-input.addEventListener("input", () => ask(input.value, false));
+// Japanese typed through an input method is searched once it is committed, not at each kana on the way.
+input.addEventListener("input", (event) => {
+  if (!event.isComposing) ask(input.value, false);
+});
+input.addEventListener("compositionend", () => ask(input.value, false));
 $("search-form").addEventListener("submit", (event) => {
   event.preventDefault();
   ask(input.value, true);
 });
 
+state.pending = state.query !== "";
 render();
 if (state.query === "") input.focus();
-else await run();
+else void run(++request);
