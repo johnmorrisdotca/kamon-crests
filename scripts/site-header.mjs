@@ -10,6 +10,7 @@ const REPO = "https://github.com/johnmorrisdotca/kamon-crests";
 /** The pages, in the order every page shows them. `at` is where the page lives; `say` is its word. */
 export const PAGES = [
   { page: "demo", at: "", say: "pageBack" },
+  { page: "search", at: "search.html", say: "search" },
   { page: "build", at: "build/", say: "pageBuild" },
   { page: "docs", href: `${REPO}/tree/main/docs/guides`, say: "pageDocs" },
   { page: "api", at: "api.html", say: "pageApi" },

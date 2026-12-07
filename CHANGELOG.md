@@ -18,6 +18,12 @@ All notable changes to this project are written here. The format follows
 
 - A row of the 12 most similar crests sits under the Variants row of the crest card; a choice above it sets what similar means (overall, shape, motif, frame or layout), a tile steps to that crest, and a `?similar=<id>` link opens a crest with that row in view. The `/similar` entry provides ranked neighbours with English and Japanese reasons and scores for any pair. / 家紋カードの「同じ種類の紋」の下に、いちばん似ている12の家紋を並べます。似ている点は総合・形・図柄・枠・配置から選べ、`?similar=<id>` のリンクを開くと、この列が見える位置で家紋が開きます。`/similar` では、順位と日英の理由、任意の二つの家紋の類似度を取得できます。
 
+- **全体検索 / Grouped search.** `searchKamon()` とデモの「全体を検索」で、家紋・図柄の系統・部品・武将と一族・枠と配置・紋帳・紋帳にない紋・ガイドの検索結果を、件数とリンク先の情報とともに返します。 The `searchKamon()` API and the demo's Search all page group matches across crests, motif families, parts, Samurai, frames and arrangements, the book, variants and guides, with counts and link targets. ページ上部の「検索」で、入力するたびに結果を種類ごとのカードと件数で表示し、どの種類もすべての結果を見られます。 The Search page at the top of the demo shows the groups as cards with their counts as you type, and any group in full.
+
+### Changed
+
+- **検索 / Search.** 紋名の完全一致を先に表示し、仮名・ローマ字の表記違い、旧字体、図柄の数や輪の枠を含む検索に対応しました。一覧では読みの最初の仮名で絞り込め、紋帳で見つかった未描画の紋を開けます。 Exact crest names rank first. Search accepts kana, romaji variants, older kanji and descriptions with motif counts and ring frames. The demo adds browsing by first kana and links to matching undrawn cells in the 1892 book.
+
 ## [1.11.0] - 2026-12-08
 
 ### Added

@@ -63,6 +63,8 @@ export const maruNiHidariMitsuTomoe = defineCrest({
   motifs: [{ motif: "tomoe", count: 3, arrangement: "radial", turn: "left" }],
   families: [fam("Hachiman shrines", "八幡社", "はちまんしゃ")],
   aliases: ["mitsudomoe in ring"],
+  // The printed label on this crest's source cell.
+  searchAliases: [{ ja: "丸に三ッともゑ", en: "Three tomoe in a ring" }],
   construction: {
     en: "Turn the three commas at equal thirds inside the ring. Join each round head to the motif rim with a tangent shoulder. The tail follows an inner compass circle, leaving a pointed paper channel round the next head.",
     ja: "輪の中に巴を三分の一回転ずつ回して置きます。丸い頭と内側の外円を、両方に接する肩の弧で結びます。尾の内側を円弧で引き、次の頭のまわりに先のとがった白いすき間を残します。",

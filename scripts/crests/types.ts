@@ -37,6 +37,8 @@ export interface CrestDef {
   families: FamilyUse[];
   /** Other names it is searched by. */
   aliases?: string[];
+  /** Extra bilingual search terms, with their source described beside the entry. */
+  searchAliases?: Bi[];
   /** One line on how it is constructed, in both languages. */
   construction: Bi;
   /** A short note shown with the crest, in both languages, for a crest that needs one said (the manji). It lands in the record, on the card and in docs/provenance.md. */
