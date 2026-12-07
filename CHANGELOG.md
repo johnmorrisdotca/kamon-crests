@@ -12,6 +12,12 @@ All notable changes to this project are written here. The format follows
 
 - **丸に撫子 (`maru-ni-nadeshiko`), a variant.** 撫子 (frame 24, なでしこ) in the package's medium ring, its petals at the ring's white. Among the book's pinks (frame 24), the only ringed one is a spray in a thin ring (なでしこ丸, drawn as 撫子の丸); the ringed 丸に石竹 in frame 45 is a China pink, which the book names as another flower.
 
+- **丸に唐木瓜 (`maru-ni-kara-mokko`), a variant.** 唐木瓜 (frame 44, 唐木瓜) in the package's medium ring, its side scallops at the ring's white. The 1892 crest book rings the plain quince (丸に木瓜), a jewelled quince (丸ニ玉木瓜) and a quince peeping from a thread ring (糸ワニのぞきもくかう), never the scalloped one.
+
+- **丸に江戸撫子 (`maru-ni-edo-nadeshiko`), a variant.** 江戸撫子 (frame 24, 江戸なでしこ) in the package's medium ring, its petals at the ring's white. Among the book's pinks, the only ringed one is a spray in a thin ring (なでしこ丸).
+
+- **丸に一つ松 (`maru-ni-hitotsu-matsu`), a variant.** 一つ松 (frame 30, 一ツまつ) in the package's medium ring, its crown at the ring's white. The book rings three pines, a three-tiered pine and a pine needle, never the one pine.
+
 ## [1.11.0] - 2026-12-08
 
 ### Added
