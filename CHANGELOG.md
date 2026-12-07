@@ -6,6 +6,8 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.15.0] - 2026-12-08
+
 ### Added
 
 - **丸に一つ独楽 (`maru-ni-hitotsu-goma`), a variant.** 一つ独楽 (frame 33, 一ッこま) in the package's medium ring, the top at the ring's white. The 1892 crest book rings no spinning top; its one ringed こま, 太ワニ一ッこま, is a shogi piece.
@@ -1833,7 +1835,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.14.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.15.0...HEAD
+[1.15.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.14.0...v1.15.0
 [1.14.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.13.0...v1.14.0
 [1.13.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.12.0...v1.13.0
 [1.12.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.11.0...v1.12.0
