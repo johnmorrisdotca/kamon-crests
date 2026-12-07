@@ -2,7 +2,7 @@
 // the manji. Each is the space between full-length ruled lines, or a disc or ring struck about the centre. The proportions are numbers
 // measured from public pictures and from the 1892 crest book, never traced; the sources are named beside each build and in
 // docs/provenance.md.
-import { RING_WEIGHT } from "../construct/builder.ts";
+import { RING_GAP, RING_WEIGHT } from "../construct/builder.ts";
 import type { Builder } from "../construct/builder.ts";
 import { carve, disc, onPage as framePoint, seg, toPath } from "../construct/compass.ts";
 import type { Placing, Region } from "../construct/compass.ts";
@@ -317,6 +317,25 @@ const sumikiriBuild = (c: Builder, part: string, t: number): void => {
   c.fill(part, poly(onPage(outer)).join(poly(onPage(inner))), "evenodd");
 };
 
+/** The band of the package's 隅切り角: 0.144 of the width across, 26 of the 181 between the outer upright sides. */
+const SUMIKIRI_BAND = 26;
+
+/** How far the upright and level sides of the package's 隅切り角 stand from the centre on the inside: 64.5. */
+export const SUMIKIRI_SIDE = (R * 2 * Math.SQRT2) / 3 - SUMIKIRI_BAND;
+
+/** How far its slanting sides stand from the centre on the inside: 60.6. */
+export const SUMIKIRI_SLANT = ((R * 2 * Math.SQRT2) / 3 + R / 3) / Math.SQRT2 - SUMIKIRI_BAND;
+
+/**
+ * A motif in the package's 隅切り角 (rule 18): the frame first, then everything after it drawn smaller about the centre, as large as
+ * it can be while every point of it stands at least the package's white inside the frame's inner outline. `side` and `slant` are
+ * how far the motif reaches in its own crest, across the upright and level lines and across the lines at half a right angle.
+ */
+export const inSumikiriKaku = (c: Builder, side: number = R, slant: number = R): void => {
+  sumikiriBuild(c, "cut-corner-square", SUMIKIRI_BAND);
+  c.zoom(Math.min((SUMIKIRI_SIDE - RING_GAP) / side, (SUMIKIRI_SLANT - RING_GAP) / slant));
+};
+
 export const sumikiriKaku = defineCrest({
   id: "sumikiri-kaku",
   measured: "The 1892 crest book's 角切 (frame 45, left page, third row, fourth column counted from the right), an octagon drawn as two outlines, read as the positions of its lines in the frame's own pixels (the outer one 305 across between its upright sides, the sides 102 long and the corners cut 96 at half a right angle, so the cut is 0.31 of the width and the straight side 0.34; the band between the two outlines 46 across the sides and 42 across the slanting sides, 0.15 and 0.14 of the width). The drawing takes the whole eight-sided frame with its corners on the outer circle, at 1/3 of the radius from the axes, and a band 0.144 of the width across, 26 of 181.",
@@ -333,8 +352,7 @@ export const sumikiriKaku = defineCrest({
     ja: "四つの角を45度に切り落とした四角い枠で、辺が八つあります。外側の角は外円の上、縦横の中心線から半径の3分の1の位置にあります。内側の輪郭は、同じ八本の線を枠の太さ（幅の0.145）だけ内へ寄せたものです。線はどれも端から端まで引きます。",
   },
   build(c) {
-    // The band 0.144 of the width across: 26 of the 181 between the outer upright sides.
-    sumikiriBuild(c, "cut-corner-square", 26);
+    sumikiriBuild(c, "cut-corner-square", SUMIKIRI_BAND);
   },
 });
 
