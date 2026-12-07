@@ -2,9 +2,9 @@
 // from the right) and drawn with compass and ruler. Units are the cell's: the outer edge of its ring is 98 from the centre.
 import { WEIGHT } from "../../construct/builder.ts";
 import type { Builder } from "../../construct/builder.ts";
-import { C0, CX, CY, R } from "../../construct/geo.ts";
-import { DEG, arcTo, carve, circleCircle, disc, lineCircle, nearest, onCircle, onPage, reversedRun, seg, thickArc, toPath } from "../../construct/compass.ts";
-import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
+import { C0, R } from "../../construct/geo.ts";
+import { DEG, arcTo, carve, circleCircle, disc, lineCircle, nearest, onCircle, reversedRun, seg, thickArc, toPath } from "../../construct/compass.ts";
+import type { Circle, Placing, Region, V } from "../../construct/compass.ts";
 import { bookLeaf, fillBookLeaf } from "./aoi-book-leaf.ts";
 import type { BookLeaf } from "./aoi-book-leaf.ts";
 
@@ -29,7 +29,8 @@ const OUT = LEAF.tip;
 const RING: [number, number] = [98, 95.5];
 const BRANCH = { inner: 89.5, from: 270, to: 303 };
 const JOIN = { inner: 91.5, from: 258 };
-const HALF = { tip: -30, notch: -57 };
+/** The clipped half's tip and notch, by their angles below the level line on the right, on a circle of 93.5 about the centre. */
+const HALF = { tip: -30, notch: -57, on: 93.5 };
 
 // The stalk of the leaf at the bottom, its notch down: a neck from the notch, then a horn that sweeps left between two circles and ends in
 // a point on the outer one, its inner side ruled from the point to touch the inner circle.
@@ -58,8 +59,7 @@ export function mitsuWariTachiAoiBuild(c: Builder): void {
 
   const mid = (RING[0] + RING[1]) / 2;
   const branchWidth = mid - BRANCH.inner;
-  // The clipped half's tip and notch stand on one circle, at the angles read; its lobe hangs inward. The circle is the one that
-  // leaves the half's farthest point a white line inside the ring.
+  // The clipped half's tip and notch stand on one circle, at the angles read; its lobe hangs inward.
   const halfPlacing = (on: number, turn: number): Placing => {
     const chord = 2 * on * Math.sin(((HALF.tip - HALF.notch) / 2) * DEG);
     const halfK = (chord / (LEAF.tip - halfParts.notch)) * K;
@@ -73,17 +73,8 @@ export function mitsuWariTachiAoiBuild(c: Builder): void {
 
     return { k: halfK, turn: swing, at: [tipAt[0] - tipTurned[0], tipAt[1] - tipTurned[1]], mirror: true };
   };
-  const along = (piece: Piece, t: number): V => (piece.t === "L" ? [piece.a[0] + (piece.b[0] - piece.a[0]) * t, piece.a[1] + (piece.b[1] - piece.a[1]) * t] : onCircle(piece.c, piece.r, piece.a0 + (piece.a1 - piece.a0) * t));
-  const farthest = (placing: Placing): number =>
-    Math.max(...halfParts.cells.flat().flatMap((piece) => Array.from({ length: 41 }, (_, i) => onPage(along(piece, i / 40), placing)).map(([x, y]) => Math.hypot(x - CX, y - CY) / K)));
-  let low = 90;
-  let high = RING[1];
-  while (high - low > 1e-4) {
-    const on = (low + high) / 2;
-    if (farthest(halfPlacing(on, 0)) > RING[1] - HAIR) high = on;
-    else low = on;
-  }
-  const on = low;
+  const on = HALF.on;
+  c.guideCircle(C0, on * K);
 
   // The unit built first is the one nearest the top, at the upper right; the others follow clockwise.
   for (const turn of [240, 0, 120]) {

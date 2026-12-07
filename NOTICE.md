@@ -238,8 +238,7 @@ florets it has and where they sit, how the veins sweep from the joint toward a l
 
 Every other crest is a compass-and-ruler construction too, checked against the same book where it prints the crest (frames 6, 10, 13 to
 19, 22, 23, 25, 27, 28, 30, 35, 37, 40 to 43 and 45) and against pictures of the crests. The crossed hawk feathers (`chigai-takanoha`, `maru-ni-chigai-takanoha`),
-19, 22, 23, 25, 27, 28, 30, 35, 37, 40 to 43 and 45) and against pictures of the crests. The tomoe, the hawk feather shared by the upright feathers, the pair in the melon and the pair in the solid disc (`scripts/crests/drawn/takanoha.ts`),
-19, 22, 23, 25, 27, 28, 30, 35, 37, 40 to 43 and 45) and against pictures of the crests. The tomoe and
+the tomoe, the hawk feather shared by the upright feathers, the pair in the melon and the pair in the solid disc (`scripts/crests/drawn/takanoha.ts`), and
 the three ginkgo leaves (`mitsu-icho`, `maru-ni-mitsu-icho`) are compass-and-ruler constructions written for
 this package: every edge is an arc of a circle of the layout or a ruled line (`scripts/construct/compass.ts`, `scripts/crests/drawn/`).
 Their proportions (how large a head, a lobe or a bar is, and where it stands) were measured from pictures of the crests; no outline or

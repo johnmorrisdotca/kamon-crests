@@ -11,7 +11,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `mitsuba-aoi` | 16979 | leaves of many small cells between their veins: many arcs |
 | `mitsu-tsuru-aoi` | 11841 | leaves of many small cells between their veins: many arcs |
 | `mitsu-tsuru-aoi-maru` | 10211 | leaves of many small cells between their veins: many arcs |
-| `mitsu-wari-tachi-aoi` | 14110 | leaves of many small cells between their veins: many arcs |
+| `mitsu-wari-tachi-aoi` | 14145 | leaves of many small cells between their veins: many arcs |
 | `aoi-guruma` | 17394 | leaves of many small cells between their veins: many arcs |
 | `mutsu-aoi-guruma` | 16746 | leaves of many small cells between their veins: many arcs |
 | `maru-ni-mitsuba-aoi` | 17712 | leaves of many small cells between their veins: many arcs |

@@ -6,8 +6,9 @@
 //
 // A scroll lies along a line through the centre at half a right angle. A point is placed along the scroll that rises to the
 // right by `U`, and across it by `V`.
+import { WEIGHT } from "../../construct/builder.ts";
 import type { Builder } from "../../construct/builder.ts";
-import { C0 } from "../../construct/geo.ts";
+import { C0, R } from "../../construct/geo.ts";
 import { DEG, carveWhere, disc, mirrored, onCircle, reversedRun, seg, toPath, vdist } from "../../construct/compass.ts";
 import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
 import { longLast } from "./leafy.ts";
@@ -36,8 +37,8 @@ const leftOf = (a: V, b: V, p: V): boolean => (b[0] - a[0]) * (p[1] - a[1]) - (b
 
 /** A white line round a piece that lies beside or over another. */
 const GAP = 2.5;
-/** A white line drawn inside a piece: the book's own line, which has no width, at the hair weight. */
-const HAIR = 1.6;
+/** A white line drawn inside a piece: the book's own line, which has no width, at the package's hair weight on the page, where the cloud's 106 meets the layout circle. */
+const HAIR = (WEIGHT.hair * 106) / R;
 
 // The ring behind the scrolls.
 const RING_OUT = 64;
@@ -129,7 +130,7 @@ const wingLines: Piece[] = [
 // The band on the left, with its round head.
 const BAND_IN = 77;
 const HEAD = at(-66, 44, 13);
-/** The head stands on a level line. */
+/** Above this level line the band runs up to its head and its upper end; below it, down to the leaf. */
 const HEAD_BASE = 33;
 /** The band's upper end is a point on the crest's circle, a white line round from the hooked band's tail; its upper edge runs from there to the head's top. */
 const CUSP = onCircle(O, 100, 144 * DEG);
@@ -140,7 +141,7 @@ const inBand = (p: V): boolean => {
   const [x, y] = p;
   const r = vdist(O, p);
   if (!(x < 0 && r < 100) || within(flipped(FACE), p, GAP) || within(KNOB, p, GAP)) return false;
-  if (within(HEAD, p) && y > HEAD_BASE) return true;
+  if (within(HEAD, p)) return true;
   if (y >= HEAD_BASE) return r > BAND_IN && x < HEAD.c[0] && !leftOf(CUSP, HEAD_TOP, p);
 
   return r > BAND_IN && within(BAND_LOW, p);
