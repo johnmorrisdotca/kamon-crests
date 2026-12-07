@@ -78,6 +78,22 @@ describe("recognizable neighbours", () => {
   });
 });
 
+describe("the reasons for framed forms", () => {
+  it("gives a crest named for a frame and another crest a reason of its own, which says nothing of the drawing", async () => {
+    for (const [framed, plain] of [["maru-ni-hidari-mitsu-tomoe", "hidari-mitsu-tomoe"], ["maru-ni-ume-bachi", "ume-bachi"]]) {
+      expect((await similarTo(framed)).find((one) => one.id === plain), framed).toMatchObject({
+        score: 98, reason: { id: "frame-name", en: "Names differ only by the frame", ja: "名前の違いは枠だけ" },
+      });
+    }
+  });
+
+  it("calls a catalogue frame variant and its twin a pair, not the same drawing", async () => {
+    expect((await similarTo("maru-ni-narabi-ya", { limit: 1 }))[0]).toMatchObject({
+      id: "narabi-ya", score: 99, reason: { id: "frame-variant", en: "Framed and unframed pair", ja: "枠あり・なしの組" },
+    });
+  });
+});
+
 describe("the similarity API", () => {
   it("returns a complete, ordered and distinct list for every crest, with bilingual reasons and symmetric scores", async () => {
     for (const id of CREST_IDS) {

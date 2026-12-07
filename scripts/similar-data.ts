@@ -78,12 +78,12 @@ const scoresOf = (a: Features, b: Features): readonly number[] => {
 };
 
 const reasonOf = (mode: Mode, a: Features, b: Features): Reason => {
-  const { twin: variant, framed, family, primary, shared, sharedConstruction, frame, arrangement } = matches(a, b);
-  const twin = variant || framed;
+  const { twin, framed, family, primary, shared, sharedConstruction, frame, arrangement } = matches(a, b);
   if (mode === "shape") return "looks-alike";
   if (mode === "frame" && frame > 0) return frame < 1 ? "similar-frames" : a.frame === "none" ? "unframed" : "same-frame";
   if (mode === "arrangement" && arrangement >= 0.65) return primary ? "same-arrangement" : "same-arrangement-different-motif";
   if (twin) return "frame-variant";
+  if (framed) return "frame-name";
   if (primary) return a.frame === b.frame ? "same-motif" : "same-motif-different-frame";
   if (family) return "same-family";
   if (shared > 0) return "shared-motif";

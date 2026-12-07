@@ -784,7 +784,9 @@ const paintSimilar = async (record, focus) => {
       link.addEventListener("click", (event) => {
         if (!localClick(event)) return;
         event.preventDefault();
-        void fillDetail(id, { play: false, similar: true, push: true });
+        const keyboard = event.detail === 0;
+        if (keyboard) $("similar-title").focus();
+        void fillDetail(id, { play: false, similar: true, push: true, focus: keyboard });
       });
       return make("li", {}, link);
     }));
@@ -934,7 +936,7 @@ const syncStrip = (which) => {
   const name = typeof which === "string" ? which : "variants";
   const strip = $(STRIPS[name]);
   const end = strip.scrollWidth - strip.clientWidth;
-  $(`${name}-nav`).hidden = end <= 1;
+  if (name === "variants") $(`${name}-nav`).hidden = end <= 1;
   $(`${name}-back`).disabled = strip.scrollLeft <= 1;
   $(`${name}-on`).disabled = strip.scrollLeft >= end - 1;
 };

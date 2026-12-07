@@ -9,7 +9,7 @@ test("shows a crest's most similar crests under its variants, steps from one to 
   await expect(dialog.getByRole("heading", { name: "Similar crests" })).toBeVisible();
   await expect(tiles).toHaveCount(12);
   await expect(tiles.first()).toContainText("Three hollyhock leaves");
-  await expect(tiles.first()).toContainText("Framed or unframed version");
+  await expect(tiles.first()).toContainText("Framed and unframed pair");
   await expect(tiles.first()).toHaveAttribute("href", /[?&]similar=mitsuba-aoi\b/);
   await tiles.first().click();
   await expect(page).toHaveURL(/[?&]similar=mitsuba-aoi\b/);
@@ -33,21 +33,45 @@ test("a Japanese direct link opens the crest with its similar crests in view", a
   await expect(dialog.getByRole("heading", { name: "似ている家紋" })).toBeFocused();
   const first = dialog.getByTestId("similar-list").getByRole("link").first();
   await expect(first).toContainText("三つ葉葵");
-  await expect(first).toContainText("枠の有無だけが違う紋");
+  await expect(first).toContainText("枠あり・なしの組");
   await dialog.getByTestId("close").click();
   await expect(dialog).toBeHidden();
   await expect(page).not.toHaveURL(/[?&]similar=/);
 });
 
-test("keeps the similar row's room while its tiles load, so the picture under it never moves", async ({ page }) => {
-  await page.route(/\/similar[^/]*\.js(\?|$)/, async (route) => {
-    await new Promise((resolve) => setTimeout(resolve, 600));
-    await route.continue();
+for (const [lang, loading] of [["en", "Loading similar crests"], ["ja", "似ている家紋を読み込んでいます"]]) {
+  test(`keeps the similar row's room and its heading's while its tiles load, so nothing under it moves (${lang})`, async ({ page }) => {
+    await page.route(/\/similar[^/]*\.js(\?|$)/, async (route) => {
+      await new Promise((resolve) => setTimeout(resolve, 600));
+      await route.continue();
+    });
+    // Phone, a width where the heading's controls wrap, and a desk.
+    for (const width of [390, 500, 1280]) {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto(`/?open=mitsuba-aoi&lang=${lang}&w=${width}`);
+      const dialog = page.getByTestId("detail");
+      await expect(dialog.getByRole("status").filter({ hasText: loading })).toBeVisible();
+      const head = await dialog.locator(".similar-head").boundingBox();
+      const before = await dialog.getByTestId("detail-crest").boundingBox();
+      await expect(dialog.getByTestId("similar-list").getByRole("link")).toHaveCount(12, { timeout: 15000 });
+      expect((await dialog.locator(".similar-head").boundingBox()).height, `${width}`).toBeCloseTo(head.height, 0);
+      expect((await dialog.getByTestId("detail-crest").boundingBox()).y, `${width}`).toBeCloseTo(before.y, 0);
+    }
   });
-  await page.goto("/?open=mitsuba-aoi&lang=en");
+}
+
+test("keeps keyboard focus in the card when a similar crest is opened from the keyboard, then goes on to the next control", async ({ page, browserName }) => {
+  await page.goto("/?open=maru-ni-mitsuba-aoi&lang=en");
   const dialog = page.getByTestId("detail");
-  await expect(dialog.getByRole("status").filter({ hasText: "Loading similar crests" })).toBeVisible();
-  const before = await dialog.getByTestId("detail-crest").boundingBox();
-  await expect(dialog.getByTestId("similar-list").getByRole("link")).toHaveCount(12, { timeout: 15000 });
-  expect((await dialog.getByTestId("detail-crest").boundingBox()).y).toBeCloseTo(before.y, 0);
+  const tiles = dialog.getByTestId("similar-list").getByRole("link");
+  await expect(tiles).toHaveCount(12);
+  await tiles.first().focus();
+  await page.keyboard.press("Enter");
+  await expect(dialog.getByTestId("detail-crest")).toHaveAttribute("crest", "mitsuba-aoi");
+  await expect(dialog.getByRole("heading", { name: "Similar crests" })).toBeFocused();
+  await expect(tiles.first()).toHaveAttribute("href", /[?&]similar=maru-ni-mitsuba-aoi\b/);
+  // Safari's Tab skips buttons by default.
+  if (browserName === "webkit") return;
+  await page.keyboard.press("Tab");
+  await expect(dialog.getByRole("group", { name: "Similar by" }).getByRole("button", { name: "All" })).toBeFocused();
 });
