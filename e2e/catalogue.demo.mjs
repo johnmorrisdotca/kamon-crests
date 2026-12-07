@@ -181,10 +181,10 @@ test("shows each part alone on a crest of one motif and no frame, where every ch
   // The card draws a moment after it opens: wait for the crest before counting its shapes, or a slow phone reads none.
   await expect.poll(async () => (await strengths(page)).length).toBeGreaterThan(0);
   const all = (await strengths(page)).length;
-  // Count: one leaf of the three, the others not yet turned to their places.
+  // Count: one leaf of the three, the others not yet turned to their places; the round middle and the three ruled stalks come first.
   await chip(/^Count/).click();
   await expect(page.getByTestId("part-about")).toHaveText("3 × Hollyhock: one is drawn, then turned or flipped to its other places.");
-  await expect.poll(async () => (await strengths(page)).length).toBe(all / 3);
+  await expect.poll(async () => (await strengths(page)).length).toBe((all - 4) / 3 + 4);
   expect(new Set(await strengths(page))).toEqual(new Set(["1"]));
   await expect.poll(() => guideCount(page)).toBeGreaterThan(10);
   // Arrangement: the whole motif on its own guides, and the six lines it is turned about and mirrored in.
@@ -407,7 +407,7 @@ test("says a crest's counts on its card, in English and in Japanese", async ({ p
   await expect.poll(facts).toBe("Complexity 29 · Simple | Circles 2 | Ruled lines 0 | Arcs 2 | Steps 8 | Compass widths 2 | Fills 1 | Symmetry any turn, mirror");
   await page.goto("/?lang=ja&q=mitsuba-aoi&open=mitsuba-aoi", { waitUntil: "domcontentloaded" });
   await settleCard(page);
-  await expect.poll(facts).toMatch(/^複雑さ 82・達人 \| 円 \d+ \| 直線 \d+ \| 弧 \d+ \| 手順 \d+ \| コンパス幅 \d+種 \| 塗り 9 \| 対称 3回対称・線対称$/);
+  await expect.poll(facts).toMatch(/^複雑さ 80・達人 \| 円 \d+ \| 直線 \d+ \| 弧 \d+ \| 手順 \d+ \| コンパス幅 \d+種 \| 塗り 55 \| 対称 3回対称・線対称$/);
 });
 
 test("the Centres, Widths and Fill switches: dots and numbers on the underdrawing, line art with the fill off, kept for the session, and the downloads follow", async ({ page }) => {
