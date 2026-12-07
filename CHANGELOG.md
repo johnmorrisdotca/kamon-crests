@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **標準太輪 (`hyojun-futowa`), standard thick ring, a variant.** The ring alone at the package's thick-ring weight, a quarter of the radius, the ring that frames the motif of the 太輪に… crests. The 1892 crest book's own 太輪 is broader, 0.22 of the diameter, and is drawn at that width as 太輪 (`futowa`). The book has no separate name for this width, so the name is a plain description.
+
 ## [1.10.0] - 2026-12-08
 
 ### Added

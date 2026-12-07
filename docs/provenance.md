@@ -11691,13 +11691,25 @@ Variant: No cell of its own in the 1892 crest book: its rings alone are a thin r
 
 2 guides, 1 shapes, 8 steps.
 
+## Standard thick ring · 標準太輪 (`hyojun-futowa`)
+
+Two circles about the centre, the outer the layout circle and the inner struck 24 inside it, a quarter of the radius, an eighth of the diameter.
+
+同じ中心に円を二つ描きます。外側は割付の円、内側はそこから24内側の円で、幅は半径の4分の1、直径の8分の1です。
+
+Measured: The package's thick ring, 24 units wide on the layout circle's radius of 96 (a quarter of the radius, an eighth of the diameter of 192), the weight with which the 太輪に… crests frame their motifs (rule 6). It is the package's own ring weight, not a book measurement: a 太輪に… cell of the book, for example 太ワニ一ッこま (frame 33, left page, first row, third column from the right), draws its framing band much narrower than either 24 or the 太輪 cell's 43, so 24 is not taken from it, and no cell draws a ring alone at 24. The book's own 太輪 cell is broader, 43 units wide (0.22 of the diameter), and the package draws it at that weight as 太輪 futowa.
+
+Variant: No cell of its own in the 1892 crest book: its rings alone are a thin ring and a thick one (細輪 and 太輪, frame 15, right page, second and fourth rows, fourth column from the right), and the book's 太輪 is broader than this crest's ring, 0.22 of the diameter (drawn in this package as 太輪 futowa). The book has no separate name for this width, so the name is a plain description. It is a plain geometric construction, the package's thick ring that crests such as 太輪に一つ駒 futowa-ni-hitotsu-koma and 太輪に提灯 futowa-ni-chochin frame their motifs with (rule 6). (1892年の紋帳に、この紋そのものの図はありません。紋帳の輪だけの図は細輪と太輪で（15コマ、右頁、二段目と四段目、右から四列目）、その太輪は輪の幅が直径の0.22あり、この紋より太い図です（このパッケージでは「太輪」として描いています）。紋帳には、この太さを表す別の名前もないため、この名前は太さを説明するためにつけました。同じ中心の円二つで作る簡単な作図で、「太輪に一つ駒」「太輪に提灯」などの紋が輪に使う、このパッケージの太い輪の太さです（ルール6）。)
+
+2 guides, 1 shapes, 8 steps.
+
 ## Thick ring · 太輪 (`futowa`)
 
-Two circles about the centre, the outer the layout circle and the inner struck 43 inside it, a little more than half the outer's radius: a broad band, as the book's cell draws it. This is the ring as a crest by itself; a thick ring that frames a motif keeps the package's lighter weight.
+Two circles about the centre, the outer the layout circle and the inner struck 43 inside it, a little more than half the outer's radius: a broad band, as the book's cell draws it. This is the ring as a crest by itself; a thick ring that frames a motif keeps the package's lighter weight (標準太輪 hyojun-futowa).
 
-同じ中心に円を二つ描きます。外側は割付の円、内側はそこから43内側の円で、半径は外の円の半分より少し大きくなります。紋帳の図のとおり、幅の広い帯になります。これは輪だけの紋で、模様を囲む太輪には、パッケージの細めの太さを使います。
+同じ中心に円を二つ描きます。外側は割付の円、内側はそこから43内側の円で、半径は外の円の半分より少し大きくなります。紋帳の図のとおり、幅の広い帯になります。これは輪だけの紋です。模様を囲む太輪には、このパッケージの、もっと細い輪（標準太輪）を使います。
 
-Measured: Measured from its own cell in the 1892 crest book (frame 15, right page, fourth row, fourth column from the right: 太輪), the ring alone, printed in outline as two circles about one centre: the outer line 146 pixels out and the inner 80.6 (fitted to the middles of the printed lines, within 2 pixels everywhere), so the inner circle stands 0.552 of the outer. With the outer the layout circle (96), the inner is 53, and the ring is 43 wide, 0.22 of the diameter. That is the cell's own weight for the ring as a crest by itself. Rule 6's weights are for a ring that frames a motif, so they are not applied here: the 太輪に… crests, where a thick ring frames a motif, keep the package's thick ring (24, a quarter of the radius). The cell's cursive label has a small kana after each character, read as reading aids; they do not change the name.
+Measured: Measured from its own cell in the 1892 crest book (frame 15, right page, fourth row, fourth column from the right: 太輪), the ring alone, printed in outline as two circles about one centre: the outer line 146 pixels out and the inner 80.6 (fitted to the middles of the printed lines, within 2 pixels everywhere), so the inner circle stands 0.552 of the outer. With the outer the layout circle (96), the inner is 53, and the ring is 43 wide, 0.22 of the diameter. That is the cell's own weight for the ring as a crest by itself. Rule 6's weights are for a ring that frames a motif, so they are not applied here: the 太輪に… crests, where a thick ring frames a motif, keep the package's thick ring (24 units wide, a quarter of the radius), which is drawn alone as 標準太輪 hyojun-futowa. The cell's cursive label has a small kana after each character, read as reading aids; they do not change the name.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, right page, fourth row, fourth column from the right: 太輪 (右頁、四段目、右から四列目「太輪」); public domain (保護期間満了); read 2026-12-07.
 
