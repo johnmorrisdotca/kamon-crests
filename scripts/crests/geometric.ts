@@ -145,6 +145,10 @@ export const maruNiRokuMonSen = defineCrest({
 
 export const takedaBishi = defineCrest({
   id: "takeda-bishi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book prints these four lozenges only in a ring, 丸に武田ひし (frame 43, right page, fourth row, second column from the right). This is that cell's lozenges without the ring.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の武田菱は、輪に入った「丸に武田ひし」（43コマ、右頁、四段目、右から二列目）だけです。この紋は、その図の菱を輪なしで描いたものです。",
+  },
   name: { en: "Takeda lozenges", ja: "武田菱" },
   reading: "たけだびし",
   romaji: "Takeda-bishi",
@@ -312,6 +316,10 @@ export const kagome = defineCrest({
 
 export const wachigai = defineCrest({
   id: "wachigai",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book prints the two linked rings alone nowhere; its 丸に輪ちがひ (frame 15, right page, second row, first column from the right), the package's maru-ni-wachigai, has them in a ring, and its other linked rings are other forms. This is that cell's two rings without the outer ring.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳に、二つの輪だけを組み合わせた図はありません。「丸に輪ちがひ」（15コマ、右頁、二段目、右から一列目。このパッケージの「丸に輪違い」）は輪に入った形で、ほかの輪違いの図は形がちがいます。この紋は、その図の二つの輪を、まわりの輪なしで描いたものです。",
+  },
   name: { en: "Linked rings", ja: "輪違い" },
   reading: "わちがい",
   romaji: "wachigai",

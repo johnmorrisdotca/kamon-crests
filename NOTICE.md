@@ -1106,6 +1106,7 @@ The shapes of these crests were measured, as numbers only, from present-day pict
 - 丸に井筒 (`maru-ni-izutsu`)
 - 千鳥 (`chidori`)
 - 丸に九曜 (`maru-ni-kuyo`) and 角九曜 (`kaku-kuyo`): the book's 10 right page, first row, third column is plain, eight round discs about one.
+- 祇園守 (`gion-mamori`): the book's 31 left page, third row, third column draws the same crest by hand, with narrower scrolls and a smaller cloud; ours follows a present-day picture's proportions, read as numbers only. A redraw from the cell is held.
 - 三つ割り立ち葵 (`mitsu-wari-tachi-aoi`): a redraw from the book's 36 left page, second row, fourth column is held; its leaf was measured from a present-day picture.
 - 丸に抱き茗荷 (`maru-ni-daki-myoga`): the plant comes from the book's 42 right page, fourth row, third column, but the book has no ringed cell; its ring was measured from a present-day picture.
 - 丸に三つ盛り亀甲に花菱 (`maru-ni-mitsumori-kikko-ni-hanabishi`): the book's 41 right page, first row, second column is the form without a ring, and the book has no ringed cell; its bands and ring were measured from a present-day picture.

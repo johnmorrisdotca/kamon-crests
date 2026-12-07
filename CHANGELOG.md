@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **Where nine crests come from.** 武田菱 (`takeda-bishi`), 割菱 (`wari-bishi`), 輪違い (`wachigai`), 十文字 (`jumonji`), 一つ丁子 (`hitotsu-choji`), 五三桐 (`gosan-no-kiri`), 団扇 (`uchiwa`), 州浜 (`suhama`) and 亀甲 (`kikko`) are now marked `origin: "variant"`: the 1892 crest book prints each of them only in a ring or with a flower inside, and each one's variant line names that cell. Their drawings are unchanged.
+
 ## [1.10.0] - 2026-12-08
 
 ### Added

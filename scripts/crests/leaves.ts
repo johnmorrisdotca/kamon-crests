@@ -493,6 +493,10 @@ export const hitotsuMatsu = defineCrest({
 
 export const hitotsuChoji = defineCrest({
   id: "hitotsu-choji",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book prints the single clove only in a ring, 丸に一ッ丁子 (frame 12, right page, first row, first column from the right), the package's maru-ni-hitotsu-choji. This is that cell's clove without the ring.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の一つ丁子は、輪に入った「丸に一ッ丁子」（12コマ、右頁、一段目、右から一列目。このパッケージの「丸に一つ丁子」）だけです。この紋は、その図の丁子を輪なしで描いたものです。",
+  },
   measured: "The 丸に一ッ丁子 of the 1892 crest book (frame 12, right page, row 1, column 1 from the right), measured as numbers only, in units of the radius of the room inside its ring. The bud is a drop 1.5 tall: a round head 0.76 across, its top 0.55 over the centre, narrowing to a point 0.95 under it; halfway down it is 0.45 across. Three round petals stand on the head: the middle one 0.44 across with its top at 0.91, and one each side 0.48 across that reaches 0.59 from the axis. A short stamen runs out from the head along each petal. The book draws it in outline, a little to the left of its ring's middle, and its stamens are bold strokes; ours is solid, as a crest is worn, the left half the mirror of the right, the stamens white, and the bud's sides are one arc each, up to 0.03 fuller than the book's towards the point.",
   name: { en: "One clove", ja: "一つ丁子" },
   reading: "ひとつちょうじ",

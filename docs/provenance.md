@@ -1483,7 +1483,7 @@ Five pointed petals and a round centre are cut out of a black disc. Two tangent 
 
 黒い円から、先のとがった花びら五枚と丸い中心を白く抜きます。接する二つの弧をつないで花びらの肩と先を作り、中心から各花びらへ、先の丸い黒いしべを伸ばします。
 
-Measured: The photographed disc is about 307 pixels across. Its five petal tips meet the rim, the round centre is about 43 pixels across and the longest ray ends about 75 pixels from the centre. The disc is 192 wide here. The petals come to within two units of the rim so the circular edge stays continuous. The centre is 26 wide and the solid rays reach 47, using the package's thin weight. The shoulders use radius 24 and the tangent arcs to the tips use radius 88. The black seams between petals are twice the package's thread weight.
+Measured: In the scan of the book's cell the disc is about 307 pixels across. Its five petal tips meet the rim, the round centre is about 43 pixels across and the longest ray ends about 75 pixels from the centre. The disc is 192 wide here. The petals come to within two units of the rim so the circular edge stays continuous. The centre is 26 wide and the solid rays reach 47, using the package's thin weight. The shoulders use radius 24 and the tangent arcs to the tips use radius 88. The black seams between petals are twice the package's thread weight.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, right page, second row, third column from the right: 石持ききやう (右頁、二段目、右から三列目「石持ききやう」); public domain (保護期間満了); read 2026-11-26.
 
@@ -1890,6 +1890,8 @@ Three broad leaves below, the middle one hanging and the two beside it spread; a
 Measured: Read from two cells of the 1892 crest book (frame 38), as parts of the crest's half-width (88 of the layout's 100), upward from the joint, by eye off enlarged crops, so good to a few parts. Its 五七きり (right page, first row, the leftmost cell): the middle spike is a stalk 78 high with a three-lobed bud on its top (about 19 high and 26 wide, drawn in outline) and three florets down each side of it, about 55, 40 and 24 up, each on a short curved stem and reaching about 30 from the stalk at the foot; the side spikes stand 53 to 55 out and 55 to 63 high, with two florets a side reaching about 17. Its 丸に五三きり (left page, third row, the leftmost cell), squeezed into its ring: the middle spike 90 high with two florets a side, the side spikes 59 out and 65 high with one a side. The veins, from the same two cells, as parts of the same half-width: in the middle leaf (89 long) a midrib from the joint to the tip and four lines each side. The first leaves the joint and the others leave the midrib about 24, 37 and 51 down it; each runs out and down beside the leaf's edge, bowing outward a little, and stops short of the lower edge about 51, 60, 68 and 75 down. None reaches the tip. A side leaf starts at the joint itself and is about 95 long; its rib leaves the joint about 27 degrees below level, with four long lines above it that leave it at the joint and about 17, 30 and 40 along it and sweep out beside the upper edge, and shorter lines below it. Ours: the middle spike 75 high in 五三桐 and 78 in 五七桐, its lowest buds reaching 27 and 20 from the stalk; the side spikes 56 out, 52 high in 五三桐 and 58 in 五七桐. The middle leaf is 86 long, with a midrib and four veins a side that leave it at the joint and 24, 37 and 51 down and stop 61, 69, 75 and 76 from the joint. A side leaf starts at the joint, is 93 long and 62 wide, and its midrib falls one for every two it runs (about 27 degrees below level); its four veins a side leave the midrib at the joint and 17, 29 and 40 along it. The book's florets are scalloped lumps that touch one another; ours are buds of three discs with white between them, as the crest is drawn solid. The book's rib sits low in its side leaf, with long lines above it and short ones below; ours is on the leaf's own axis with the same veins on both sides. The book's veins bow a little less than ours, and its middle leaf is narrower at the shoulders, so more of its side leaves shows beside the joint. Nothing is taken from Wikimedia Commons or from any modern book.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, third row, the leftmost cell: 丸に五三きり, its ring left out (左頁、三段目、右から四列目（いちばん左）「丸に五三きり」（輪は除く）); public domain (保護期間満了); read 2026-11-24.
+
+Variant: No cell of its own in the 1892 crest book: the book prints the five-three paulownia only in a ring, 丸に五三きり (frame 38, left page, third row, the leftmost cell), the package's maru-ni-gosan-no-kiri, and on a black disc, 石持五三きり (second row, second column from the right). This is the ringed cell's paulownia without the ring. (1892年の紋帳に、この紋そのものの図はありません。紋帳の五三桐は、輪に入った「丸に五三きり」（38コマ、左頁、三段目、いちばん左。このパッケージの「丸に五三桐」）と、黒い丸の中の「石持五三きり」（二段目、右から二列目）だけです。この紋は、輪に入った図の桐を輪なしで描いたものです。)
 
 87 guides, 8 shapes, 130 steps.
 
@@ -3065,6 +3067,8 @@ Measured: The 丸に一ッ丁子 of the 1892 crest book (frame 12, right page, r
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, right page, first row, first column counted from the right: 丸に一ッ丁子, without its ring (measured, and drawn with compass and ruler) (右頁、一段目、右から一列目「丸に一ッ丁子」の輪を除いたもの（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-25.
 
+Variant: No cell of its own in the 1892 crest book: the book prints the single clove only in a ring, 丸に一ッ丁子 (frame 12, right page, first row, first column from the right), the package's maru-ni-hitotsu-choji. This is that cell's clove without the ring. (1892年の紋帳に、この紋そのものの図はありません。紋帳の一つ丁子は、輪に入った「丸に一ッ丁子」（12コマ、右頁、一段目、右から一列目。このパッケージの「丸に一つ丁子」）だけです。この紋は、その図の丁子を輪なしで描いたものです。)
+
 14 guides, 4 shapes, 30 steps.
 
 ## Vine cloves in a thick ring · 太輪に蔓丁子 (`futowa-ni-tsuru-choji`)
@@ -4193,7 +4197,7 @@ The two buds inside a ring about a tenth of the diameter thick, their backs a na
 
 直径の約10分の1の太さの輪の内側に、二つのつぼみを収め、背中を輪から細い白線一本分だけ離します。
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, right page, fourth row, third column counted from the right: だきめうが, drawn inside a ring (右頁、四段目、右から三列目「だきめうが」（輪に入った形）); public domain (保護期間満了); read 2026-11-25.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, right page, fourth row, third column counted from the right: だきめうが (the plant, with no ring in the cell; set here in the package's ring) (右頁、四段目、右から三列目「だきめうが」（茗荷の部分。この図に輪はなく、このパッケージの輪に入れています）); public domain (保護期間満了); read 2026-11-25.
 
 Variant: No cell of its own in the 1892 crest book: the book's だきめうが (frame 42, right page, fourth row, third column) is the embracing ginger buds alone, their leaves closing a round, with no ring. Its plant comes from that cell, set in the package's medium ring (rule 6); the ring's weight was measured from a present-day picture (NOTICE.md). (1892年の紋帳に、この紋そのものの図はありません。紋帳の「だきめうが」（42コマ、右頁、四段目、右から三列目）は、葉が丸く閉じた抱き茗荷だけで、輪はありません。茗荷はその図から取り、このパッケージの中輪（ルール6）に入れています。輪の太さは今の絵から測ったものです（NOTICE.md）。)
 
@@ -6293,6 +6297,8 @@ Measured: The ringed round fan of the 1892 crest book (frame 26, 丸にうちは
 
 Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, right page, fourth row, second column counted from the right: 丸にうちは (measured, with its ring left out, and drawn with compass and ruler) (右頁、四段目、右から二列目「丸にうちは」（輪を除いて寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
 
+Variant: No cell of its own in the 1892 crest book: the book prints the ribbed round fan only in a ring, 丸にうちは (frame 26, right page, fourth row, second column from the right), the package's maru-ni-uchiwa; its plain うちは (third row, second column) is another design, a fan with a leafy vine on its paper and no ribs. This is the ringed cell's fan without the ring. (1892年の紋帳に、この紋そのものの図はありません。紋帳の骨のある団扇は、輪に入った「丸にうちは」（26コマ、右頁、四段目、右から二列目。このパッケージの「丸に団扇」）だけです。同じ頁の「うちは」（三段目、右から二列目）は、紙に葉のついたつるを描いた別の図柄で、骨はありません。この紋は、輪に入った図の団扇を輪なしで描いたものです。)
+
 52 guides, 1 shapes, 63 steps.
 
 ## Feather fan · 羽団扇 (`ha-uchiwa`)
@@ -7664,6 +7670,8 @@ A round lobe above two round lobes side by side, as a sandbar is drawn. Three ci
 Measured: Measured from the book's cell 丸にすはま, in its pixels, at the outer edge of the printed outline, from the ring's centre (the ring's outer edge 152.1 from it): the upper lobe 85.0 across the radius about a point 27.5 above, the lower lobes 57.1 across the radius about points 61.6 either side and 34.5 below, so the slit between them is 9 wide, its roof's point 3 below. The print's lobes are a little uneven and a few pixels off the ring's middle line; they are drawn alike and centred. In the ring's units (outer radius 96) that is 53.7 about (0, 17.4), 36.0 about (±38.9, -21.7), a slit of 5.7. The plain crest is that tray without its ring, taken at 1.235 times that size and centred on the smallest circle that holds the three lobes, so the top of the upper lobe and the outsides of the lower lobes stand on the outer circle: 66.3 about (0, 29.6) and 44.5 about (±48, -18.6).
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, left page, first row, third column: 丸にすはま, the same three lobes in a ring (measured without the ring, and drawn with compass and ruler) (左頁、一段目の三列目「丸にすはま」、輪の中の同じ三つの丸（輪をのぞいて寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+Variant: No cell of its own in the 1892 crest book: the book prints the three-lobed sandbar tray only in a ring, 丸にすはま (frame 45, left page, first row, third column from the right), the package's maru-ni-suhama; its other sandbar trays are other forms. This is that cell's tray without the ring. (1892年の紋帳に、この紋そのものの図はありません。紋帳の三つの丸の州浜は、輪に入った「丸にすはま」（45コマ、左頁、一段目、右から三列目。このパッケージの「丸に州浜」）だけで、ほかの州浜の図は別の形です。この紋は、その図の州浜を輪なしで描いたものです。)
 
 6 guides, 1 shapes, 13 steps.
 
@@ -9913,6 +9921,8 @@ Compared: The book's cell was read on 2026-12-06 for comparison only. It is the 
 
 Compared with 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, right page, second row, second column counted from the right: 亀甲 (the hexagon only; the printed cell is the hexagon with a flower inside it, the cell kikko-ni-hanabishi is drawn from; the drawing was compared with this cell on 2026-12-06, not measured from it) (右頁、二段目、右から二列目「亀甲」（六角形だけ。この図は六角形の中に花もあり、亀甲に花菱もこの図をもとに描いています。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません）); public domain (保護期間満了); read 2026-12-06.
 
+Variant: No cell of its own in the 1892 crest book: the cell the book labels 亀甲 (frame 41, right page, second row, second column from the right) has a flower inside the hexagon, the package's kikko-ni-hanabishi, and the book has no plain hexagon. This is a plain geometric construction of that cell's hexagon without the flower. (1892年の紋帳に、この紋そのものの図はありません。紋帳で「亀甲」と名のついた図（41コマ、右頁、二段目、右から二列目。このパッケージの「亀甲に花菱」）は六角形の中に花があり、六角形だけの図はありません。この紋は、その図の六角形から花を除き、幾何学の作図だけで描いたものです。)
+
 26 guides, 2 shapes, 35 steps.
 
 ## Split tortoise shell in a medium ring · 中輪に割り亀甲 (`chuwa-ni-wari-kikko`)
@@ -10136,6 +10146,8 @@ Two bars crossing square, each about a fifth of the cross's length across. Four 
 Measured: Measured from the cell of the ringed cross (the book prints no plain one), at the middle of its printed lines: an arm is 57.5 pixels across, the cross 261 pixels from one arm's end to the opposite one's (the diameter of the ring's inner circle), so an arm is 0.22 of the length.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, left page, fourth row, second column counted from the right: 丸ニ十文字 (measured, and drawn with compass and ruler) (左頁、四段目、右から二列目「丸ニ十文字」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+Variant: No cell of its own in the 1892 crest book: the book prints the plain cross only in a ring, 丸ニ十文字 (frame 42, left page, fourth row, second column from the right), the package's maru-ni-jumonji. This is that cell's cross without the ring. (1892年の紋帳に、この紋そのものの図はありません。紋帳の十文字は、輪に入った「丸ニ十文字」（42コマ、左頁、四段目、右から二列目。このパッケージの「丸に十文字」）だけです。この紋は、その図の十文字を輪なしで描いたものです。)
 
 9 guides, 1 shapes, 14 steps.
 
@@ -11099,6 +11111,8 @@ Compared: The book's cell was read on 2026-12-06 for comparison only. In its pix
 
 Compared with 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, fourth row, second column counted from the right: 丸に武田ひし (the lozenges without the ring; the same motif as wari-bishi; the drawing was compared with this cell on 2026-12-06, not measured from it) (右頁、四段目、右から二列目「丸に武田ひし」（輪を除いた菱の部分。割菱と同じ図柄。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません）); public domain (保護期間満了); read 2026-12-06.
 
+Variant: No cell of its own in the 1892 crest book: the book prints these four lozenges only in a ring, 丸に武田ひし (frame 43, right page, fourth row, second column from the right). This is that cell's lozenges without the ring. (1892年の紋帳に、この紋そのものの図はありません。紋帳の武田菱は、輪に入った「丸に武田ひし」（43コマ、右頁、四段目、右から二列目）だけです。この紋は、その図の菱を輪なしで描いたものです。)
+
 16 guides, 4 shapes, 28 steps.
 
 ## Split lozenge · 割菱 (`wari-bishi`)
@@ -11110,6 +11124,8 @@ A lozenge five wide to four high, cut into four like lozenges by a narrow white 
 Measured: Measured from the book's cell 丸に武田ひし (the same four lozenges inside a ring), in its pixels, the outer edge of the ring 149.6 from the centre. The lozenge's side corners stand 122 from the centre and its top and bottom corners 97 (outer edges of the printed lines): 0.815 and 0.648 of the ring's radius, 0.80 high to wide. The white between two lozenges is 7.5 across from the middle of one printed line to the middle of the other. The cell's ring and lozenge are a little off round and off square; the drawing makes the lozenge symmetric and, with no ring, puts its side corners on the outer circle at the same shape, four lozenges 5 wide to 4 high.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, fourth row, second column counted from the right: 丸に武田ひし, the same four lozenges in a ring (measured, and drawn with compass and ruler) (右頁、四段目、右から二列目「丸に武田ひし」、輪の中の同じ四つの菱（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+Variant: No cell of its own in the 1892 crest book: the book prints these four lozenges only in a ring, 丸に武田ひし (frame 43, right page, fourth row, second column from the right), the package's maru-ni-wari-bishi. This is that cell's lozenges without the ring. (1892年の紋帳に、この紋そのものの図はありません。紋帳でこの四つの菱が出てくるのは、輪に入った「丸に武田ひし」（43コマ、右頁、四段目、右から二列目。このパッケージの「丸に割菱」）だけです。この紋は、その図の菱を輪なしで描いたものです。)
 
 12 guides, 4 shapes, 24 steps.
 
@@ -11784,6 +11800,8 @@ Two equal rings whose centres are a little over a third of the diameter apart; e
 Compared: The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the two rings' outer left and right edges (261.8 px = 186 units, our width): the centres are 45.9 apart (ours 55.7), the outer radius 68.3 (65.3), the inner radius 47.1 (51.8) and the band 21.2 (13.4). Over the working line of 3 units or 10%: a redraw candidate.
 
 Compared with 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, right page, second row, first column counted from the right: 丸に輪ちがひ (the two rings without the outer ring; the drawing was compared with this cell on 2026-12-06, not measured from it) (右頁、二段目、右から一列目「丸に輪ちがひ」（外の輪を除いた二つの輪。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません）); public domain (保護期間満了); read 2026-12-06.
+
+Variant: No cell of its own in the 1892 crest book: the book prints the two linked rings alone nowhere; its 丸に輪ちがひ (frame 15, right page, second row, first column from the right), the package's maru-ni-wachigai, has them in a ring, and its other linked rings are other forms. This is that cell's two rings without the outer ring. (1892年の紋帳に、この紋そのものの図はありません。紋帳に、二つの輪だけを組み合わせた図はありません。「丸に輪ちがひ」（15コマ、右頁、二段目、右から一列目。このパッケージの「丸に輪違い」）は輪に入った形で、ほかの輪違いの図は形がちがいます。この紋は、その図の二つの輪を、まわりの輪なしで描いたものです。)
 
 10 guides, 2 shapes, 21 steps.
 

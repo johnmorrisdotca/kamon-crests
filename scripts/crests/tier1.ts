@@ -69,6 +69,10 @@ export const maruNiFundo = defineCrest({
 
 export const wariBishi = defineCrest({
   id: "wari-bishi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book prints these four lozenges only in a ring, 丸に武田ひし (frame 43, right page, fourth row, second column from the right), the package's maru-ni-wari-bishi. This is that cell's lozenges without the ring.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳でこの四つの菱が出てくるのは、輪に入った「丸に武田ひし」（43コマ、右頁、四段目、右から二列目。このパッケージの「丸に割菱」）だけです。この紋は、その図の菱を輪なしで描いたものです。",
+  },
   measured: "Measured from the book's cell 丸に武田ひし (the same four lozenges inside a ring), in its pixels, the outer edge of the ring 149.6 from the centre. The lozenge's side corners stand 122 from the centre and its top and bottom corners 97 (outer edges of the printed lines): 0.815 and 0.648 of the ring's radius, 0.80 high to wide. The white between two lozenges is 7.5 across from the middle of one printed line to the middle of the other. The cell's ring and lozenge are a little off round and off square; the drawing makes the lozenge symmetric and, with no ring, puts its side corners on the outer circle at the same shape, four lozenges 5 wide to 4 high.",
   source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "right page, fourth row, second column counted from the right: 丸に武田ひし, the same four lozenges in a ring (measured, and drawn with compass and ruler)", ja: "右頁、四段目、右から二列目「丸に武田ひし」、輪の中の同じ四つの菱（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   name: { en: "Split lozenge", ja: "割菱" },
@@ -142,6 +146,10 @@ const suhamaBuild = (c: Builder, o: Lobes): void => {
  */
 export const suhama = defineCrest({
   id: "suhama",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book prints the three-lobed sandbar tray only in a ring, 丸にすはま (frame 45, left page, first row, third column from the right), the package's maru-ni-suhama; its other sandbar trays are other forms. This is that cell's tray without the ring.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の三つの丸の州浜は、輪に入った「丸にすはま」（45コマ、左頁、一段目、右から三列目。このパッケージの「丸に州浜」）だけで、ほかの州浜の図は別の形です。この紋は、その図の州浜を輪なしで描いたものです。",
+  },
   measured: "Measured from the book's cell 丸にすはま, in its pixels, at the outer edge of the printed outline, from the ring's centre (the ring's outer edge 152.1 from it): the upper lobe 85.0 across the radius about a point 27.5 above, the lower lobes 57.1 across the radius about points 61.6 either side and 34.5 below, so the slit between them is 9 wide, its roof's point 3 below. The print's lobes are a little uneven and a few pixels off the ring's middle line; they are drawn alike and centred. In the ring's units (outer radius 96) that is 53.7 about (0, 17.4), 36.0 about (±38.9, -21.7), a slit of 5.7. The plain crest is that tray without its ring, taken at 1.235 times that size and centred on the smallest circle that holds the three lobes, so the top of the upper lobe and the outsides of the lower lobes stand on the outer circle: 66.3 about (0, 29.6) and 44.5 about (±48, -18.6).",
   source: { ...SHINSEN_MONCHO, frame: 45, place: { en: "left page, first row, third column: 丸にすはま, the same three lobes in a ring (measured without the ring, and drawn with compass and ruler)", ja: "左頁、一段目の三列目「丸にすはま」、輪の中の同じ三つの丸（輪をのぞいて寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   name: { en: "Sandbar tray", ja: "州浜" },

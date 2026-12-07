@@ -185,6 +185,10 @@ const JUMONJI_PLACE = { en: "left page, fourth row, second column counted from t
 
 export const jumonji = defineCrest({
   id: "jumonji",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book prints the plain cross only in a ring, 丸ニ十文字 (frame 42, left page, fourth row, second column from the right), the package's maru-ni-jumonji. This is that cell's cross without the ring.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の十文字は、輪に入った「丸ニ十文字」（42コマ、左頁、四段目、右から二列目。このパッケージの「丸に十文字」）だけです。この紋は、その図の十文字を輪なしで描いたものです。",
+  },
   measured: "Measured from the cell of the ringed cross (the book prints no plain one), at the middle of its printed lines: an arm is 57.5 pixels across, the cross 261 pixels from one arm's end to the opposite one's (the diameter of the ring's inner circle), so an arm is 0.22 of the length.",
   name: { en: "Plain cross", ja: "十文字" },
   reading: "じゅうもんじ",
