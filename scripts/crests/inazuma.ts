@@ -1,3 +1,5 @@
+import { RING_GAP } from "../construct/builder.ts";
+import { R } from "../construct/geo.ts";
 import { cornerUpLightning, diamondLightning, hexagonalLightning, ringedThreeLightning } from "./drawn/inazuma.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
@@ -18,6 +20,30 @@ export const inazumabishi = defineCrest({
     ja: "高さが幅の0.73の横長の菱形で、太い帯を下から内へ巻き込みます。辺はどれも菱形の二つの方向にそろえます。巻いた帯の間には細い白いすき間を残し、中心近くは短いかぎ形で終えます。",
   },
   build: diamondLightning,
+});
+
+export const maruNiInazumabishi = defineCrest({
+  id: "maru-ni-inazumabishi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the motif is the package's 稲妻菱 (inazumabishi), drawn from frame 6, left page, third row, second column from the right: 稲妻菱. In the plain drawing, the left and right tips of the lozenge are farthest from the centre, at 96 page units. The motif is scaled by 75.7 / 96 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units, leaving 3.5 units of white at the farthest points.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は6コマ、左頁、三段目、右から二列目の「稲妻菱」から描いた、このパッケージの「稲妻菱」です。輪のない絵で中心からいちばん遠いのは菱の左右の角で、その距離は図の単位で96です。図柄を75.7÷96倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2で、図柄のいちばん外まで3.5の白いすき間を残します。",
+  },
+  name: { en: "Lightning lozenge in a circle", ja: "丸に稲妻菱" },
+  reading: "まるにいなずまびし",
+  romaji: "maru ni inazuma bishi",
+  frame: "ring-medium",
+  motifs: inazumabishi.motifs,
+  families: [],
+  construction: {
+    en: "A medium ring encloses the lightning lozenge. The spiral keeps the low, wide lozenge and the short inner hook of the plain drawing.",
+    ja: "「稲妻菱」を中輪の中に収めます。輪のない絵の横長の菱と内側の短いかぎ形を保ちます。",
+  },
+  source: inazumabishi.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / R);
+    inazumabishi.build(c);
+  },
 });
 
 export const sumitateInazuma = defineCrest({
