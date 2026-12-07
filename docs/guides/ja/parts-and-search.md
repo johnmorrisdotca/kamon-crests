@@ -47,7 +47,7 @@ IDは `/parts` にあります。`FRAME_IDS`、`MOTIF_IDS`、`ARRANGEMENT_IDS` �
 import { similarTo, similarityBetween } from "@johnmorrisdotca/kamon-crests/similar";
 
 const [first] = await similarTo("maru-ni-mitsuba-aoi", { limit: 1 });
-console.log(first.id, first.score, first.reason.ja); // "mitsuba-aoi", 99, "枠の有無が違う同じ紋"
+console.log(first.id, first.score, first.reason.ja); // "mitsuba-aoi", 99, "枠の有無だけが違う紋"
 const next = await similarTo(first.id, { by: "shape", limit: 5 });
 const score = await similarityBetween(first.id, "mitsu-tsuru-aoi");
 ```

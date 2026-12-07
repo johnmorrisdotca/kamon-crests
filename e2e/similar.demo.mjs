@@ -33,7 +33,7 @@ test("a Japanese direct link opens the crest with its similar crests in view", a
   await expect(dialog.getByRole("heading", { name: "似ている家紋" })).toBeFocused();
   const first = dialog.getByTestId("similar-list").getByRole("link").first();
   await expect(first).toContainText("三つ葉葵");
-  await expect(first).toContainText("枠の有無が違う同じ紋");
+  await expect(first).toContainText("枠の有無だけが違う紋");
   await dialog.getByTestId("close").click();
   await expect(dialog).toBeHidden();
   await expect(page).not.toHaveURL(/[?&]similar=/);

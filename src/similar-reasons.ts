@@ -1,6 +1,6 @@
 // The order of these labels is the order of the reason codes in the generated rankings.
 export const REASONS = [
-  { id: "frame-variant", en: "Framed or unframed version", ja: "枠の有無が違う同じ紋" },
+  { id: "frame-variant", en: "Framed or unframed version", ja: "枠の有無だけが違う紋" },
   { id: "same-motif-different-frame", en: "Same motif, different frame", ja: "同じ図柄で枠が違う" },
   { id: "same-motif", en: "Same main motif", ja: "主な図柄が同じ" },
   { id: "same-family", en: "Same motif family", ja: "同じ系統の図柄" },
