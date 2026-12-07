@@ -6,6 +6,18 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **三つ葉葵 (`mitsuba-aoi`) is redrawn from its own cell** in frame 37 of the 1892 crest book (三ッあふひ, right page, first row, first column from the right). The book sets the three leaves with their tips outward and their notches toward a round middle, a short stalk to each, and the drawing now does the same, with the hollyhock family's leaf: round lobes, a curl each side of the stalk, a bud and seven pointed blades a side. Before, the leaves pointed inward and their outline was measured from a present-day picture. 丸に三つ葉葵 (`maru-ni-mitsuba-aoi`), a variant, is the new drawing in the package's medium ring, its tips at the ring's white.
+
+- **三階菱 (`sangai-bishi`) is redrawn from the book's three-storey lozenges.** The book has no cell for it alone; it is now one of the three of 三ッもり三がいひし (frame 43, left page, fourth row, first column from the right), each number the mean of the three. The lowest storey is only a little wider than the middle one, as the book draws it. Before, its storeys were measured from present-day pictures. It stays a variant.
+
+- **三つ割り立ち葵 (`mitsu-wari-tachi-aoi`) is redrawn from its own cell** in frame 36 of the 1892 crest book (三ッワリ立葵, left page, second row, fourth column from the right). The leaves, stalks, branches and clipped half leaves now stand where the cell has them, and the leaf is the hollyhock family's book leaf: round lobes, a bud, a curl each side and pointed blades. Before, the layout was loose and the leaf was the one measured from a present-day picture.
+
+- **祇園守 (`gion-mamori`) is redrawn from its own cell** in frame 31 of the 1892 crest book (ぎおんまもり, left page, third row, third column from the right). The ring, the scrolls with their round faces and knobs, the bands, the leaf and the cloud now take every proportion from the cell, and the cloud's scalloped edge stands out a little beyond the crest's circle, as the book draws it. Before, the proportions followed a present-day picture.
+
+- **丸に立ち葵 (`maru-ni-tachi-aoi`) is now 立ち葵 from its own cell, in the ring.** The standing hollyhock drawn from frame 36 (立あふひ) is made smaller and set in the package's medium ring, the corners of its foot at the ring's white. It was a separate drawing measured from a present-day picture. It stays a variant: the book's ringed 丸ニ左りはなれ葵 is another crest, its left branch parted from the stem.
+
 ## [1.16.0] - 2026-12-08
 
 ### Added

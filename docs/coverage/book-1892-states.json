@@ -5126,7 +5126,8 @@
     "36-L-3-3": {
       "status": "drawn",
       "crestIds": [
-        "tachi-aoi"
+        "tachi-aoi",
+        "maru-ni-tachi-aoi"
       ]
     },
     "36-L-3-4": {
@@ -6277,7 +6278,8 @@
     "43-L-4-1": {
       "status": "drawn",
       "crestIds": [
-        "mitsumori-sangai-bishi"
+        "mitsumori-sangai-bishi",
+        "sangai-bishi"
       ]
     },
     "43-L-4-2": {
