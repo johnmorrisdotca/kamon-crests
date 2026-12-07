@@ -8,8 +8,8 @@ authors:
 license: MIT
 repository-code: "https://github.com/johnmorrisdotca/kamon-crests"
 url: "https://johnmorrisdotca.github.io/kamon-crests/"
-version: 1.10.0
-date-released: 2026-12-07
+version: 1.11.0
+date-released: 2026-12-08
 keywords:
   - kamon
   - family crests
