@@ -1,6 +1,6 @@
 # The catalogue
 
-1025 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1026 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -782,6 +782,7 @@
 | 876 | `mitsu-rinpo` | 三つ輪宝 | Dharma wheel with six knobs | rinpo | form | none | dharma-wheel ×1 | 1688 |
 | 611 | `mutsu-rinpo-kuzushi` | 六つ輪宝崩し | Six-spoked altered Dharma wheel | rinpo | form | none | dharma-wheel ×1 | 2311 |
 | 703 | `rinpo-bishi` | 輪宝菱 | Dharma wheel lozenge | rinpo | form | none | dharma-wheel ×1 | 2871 |
+| 1027 | `maru-ni-mitsu-rinpo` *variant* | 丸に三つ輪宝 | Dharma wheel with six knobs in a circle | rinpo | frame | ring-medium | dharma-wheel ×1 | 1796 |
 | 672 | `maru-ni-mitsu-rinpo-kuzushi` | 丸に三つ輪宝崩し | Three altered wheel blades in a circle | rinpo | arrangement | ring-medium | dharma-wheel ×3 | 1080 |
 | 251 | `iori` | 庵 | Hermitage | iori | base | none | hermitage ×1 | 195 |
 | 67 | `igeta` | 井桁 | Well frame | igeta | base | none | well-frame ×1 | 429 |

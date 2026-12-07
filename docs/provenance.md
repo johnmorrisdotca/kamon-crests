@@ -9323,6 +9323,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 190 guides, 1 shapes, 196 steps.
 
+## Dharma wheel with six knobs in a circle · 丸に三つ輪宝 (`maru-ni-mitsu-rinpo`)
+
+A medium ring encloses the dharma wheel with six knobs. The six spokes and their forked ends remain as drawn. The printed 丸に三つ輪宝崩し (frame 13, left page, first row, second column from the right) has a different interior.
+
+「三つ輪宝」を中輪の中に収めます。六本の輻と枝分かれした先は元の絵のままです。紋帳の「丸に三つ輪宝崩し」（13コマ、左頁、一段目、右から二列目）は内側の形が異なります。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, left page, row 3, first column from the right: 三ッりんぼう (measured, and drawn with compass and ruler) (左頁、三段目、右から一列目「三ッりんぼう」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-28.
+
+Variant: No cell of its own in the 1892 crest book: the motif is the package's 三つ輪宝 (mitsu-rinpo), drawn from frame 13, left page, third row, first column from the right: 三ッりんぼう. In the plain drawing, the tips of the six knobs on the wheel are farthest from the centre, at 95.39 page units. The motif is scaled by 75.7 / 95.39 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units, leaving 3.5 units of white at the farthest points. (1892年の紋帳に、この紋そのものの図はありません。図柄は13コマ、左頁、三段目、右から一列目の「三ッりんぼう」から描いた、このパッケージの「三つ輪宝」です。輪のない絵で中心からいちばん遠いのは輪宝の外に出る六つの突起の先で、その距離は図の単位で95.39です。図柄を75.7÷95.39倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2で、図柄のいちばん外まで3.5の白いすき間を残します。)
+
+60 guides, 2 shapes, 72 steps.
+
 ## Three altered wheel blades in a circle · 丸に三つ輪宝崩し (`maru-ni-mitsu-rinpo-kuzushi`)
 
 Rule three long pointed blades and three short ones round the hub. Cut a white lozenge within the neck of each broad blade, leaving black connections on both sides. Strike the enclosing ring beyond the three long tips.

@@ -24,6 +24,8 @@ All notable changes to this project are written here. The format follows
 
 - **丸に抱き梶の葉 (`maru-ni-daki-kaji-no-ha`), a variant.** 抱き梶の葉 (frame 17, 抱きかぢのは) in the package's medium ring. In the scaled motif, the lower outside curves of the two leaves reach the white inside the ring.
 
+- **丸に三つ輪宝 (`maru-ni-mitsu-rinpo`), a variant.** 三つ輪宝 (frame 13, 三ッりんぼう) in the package's medium ring. In the scaled motif, the tips of the six knobs on the wheel reach the white inside the ring.
+
 ## [1.16.0] - 2026-12-08
 
 ### Added
