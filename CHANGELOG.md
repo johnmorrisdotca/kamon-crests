@@ -18,6 +18,8 @@ All notable changes to this project are written here. The format follows
 
 - **丸に剣桔梗 (`maru-ni-ken-kikyo`), a variant.** 剣桔梗 (frame 40, 釼ききやう) in the package's medium ring. In the scaled motif, the tips of the five petals reach the white inside the ring.
 
+- **丸に違い扇 (`maru-ni-chigai-ogi`), a variant.** 違い扇 (frame 36, ちがひあふぎ) in the package's medium ring. In the scaled motif, the rounded ends of the two handles reach the white inside the ring.
+
 ## [1.16.0] - 2026-12-08
 
 ### Added

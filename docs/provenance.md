@@ -6777,6 +6777,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 21 guides, 2 shapes, 29 steps.
 
+## Two crossed folding fans in a circle · 丸に違い扇 (`maru-ni-chigai-ogi`)
+
+A medium ring encloses the two crossed folding fans. The closed fans cross with a white gap at the overlap. The book's 丸に二本扇 (frame 35, left page, fourth row, second column from the right) shows a different pair of fans.
+
+「違い扇」を中輪の中に収めます。閉じた扇二本を交差させ、重なりには白いすき間を残します。紋帳の「丸に二本扇」（35コマ、左頁、四段目、右から二列目）は別の組み合わせです。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, right page, fourth row, first column from the right: ちがひあふぎ (右頁、四段目、右から一列目「ちがひあふぎ」); public domain (保護期間満了); read 2026-11-26.
+
+Variant: No cell of its own in the 1892 crest book: the motif is the package's 違い扇 (chigai-ogi), drawn from frame 36, right page, fourth row, first column from the right: ちがひあふぎ. In the plain drawing, the rounded ends of the two handles are farthest from the centre, at 93 page units. The motif is scaled by 75.7 / 93 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units, leaving 3.5 units of white at the farthest points. (1892年の紋帳に、この紋そのものの図はありません。図柄は36コマ、右頁、四段目、右から一列目の「ちがひあふぎ」から描いた、このパッケージの「違い扇」です。輪のない絵で中心からいちばん遠いのは二本の扇の柄の丸い端で、その距離は図の単位で93です。図柄を75.7÷93倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2で、図柄のいちばん外まで3.5の白いすき間を残します。)
+
+23 guides, 3 shapes, 35 steps.
+
 ## Two overlapping folding fans · 重ね扇 (`kasane-ogi`)
 
 Two open fans overlap. The rounded paper faces follow concentric arcs about their pivots, with the rear pivot set higher. Seven ribs radiate from the front pivot, with rounded feet and a fine white gap beside the right guard.
