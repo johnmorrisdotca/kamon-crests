@@ -442,7 +442,7 @@ export const kasaneSangaiBishi = defineCrest({
     ja: "三つの菱形を、中心を通る縦の線の上に、一つずつ下に重ねて置きます。下の菱ほど大きく、上の菱の下に隠れ、となり合う菱の間に細い白を残します。横の角は、上の菱から順に、中心を通る縦の線から左右に、半径の0.53、0.74、0.96の距離にあります。白は、上の菱を、その中心はそのままに少し大きく広げた形で、辺はもとの菱の辺と平行に、一定の間隔を置いて走ります。辺はどれも端から端まで引いた直線です。",
   },
   measured: "Measured from the book's cell, in its pixels, the outer edge of the outline: the three lozenges alike, their height 0.549 of their width, the half-widths 88.8, 127.2 and 161.7 (read as even steps, 88.8, 125.25 and 161.7), their centres 315.8, 385.35 and 453.9 down (read as 69.05 apart), the whole 276 high between the top and bottom corners and the lowest lozenge's side corners 169 from the middle of it, which is where the layout circle stands; the printed line between neighbours 4.4 across, 2.6 of 100 in the drawing. The print's lowest lozenge sits 9 to the right of the others; the drawing sets them on one upright line.",
-  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "left page, first row, second column counted from the right: 重ね三ッひし (three lozenges one over another; measured, and drawn with compass and ruler)", ja: "左頁、一段目、右から二列目「重ね三ッひし」（ひし形三つの重なり。寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "left page, first row, second column counted from the right: 重ね三がいひし (three lozenges one over another; measured, and drawn with compass and ruler)", ja: "左頁、一段目、右から二列目「重ね三がいひし」（ひし形三つの重なり。寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   build(c) {
     const placing: Placing = { k: R / 100 };
     const lozenges = [lozenge(81.4, 52.5, 52.6, 23.8), lozenge(52.35, 74.1, 11.7, -28.95), lozenge(23.49, 95.7, -29.01, -81.51)];
@@ -466,8 +466,8 @@ export const kasaneSangaiBishi = defineCrest({
 export const maruNiKasaneSangaiBishi = defineCrest({
   id: "maru-ni-kasane-sangai-bishi",
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: the motif is the package's 重ね三階菱 (kasane-sangai-bishi), drawn from frame 43, left page, first row, second column from the right: 重ね三がいひし. In the plain drawing, the side corners of the lowest lozenge are farthest from the centre, at 96 page units. The motif is scaled by 75.7 / 96 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units, leaving 3.5 units of white at the farthest points.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は43コマ、左頁、一段目、右から二列目の「重ね三がいひし」から描いた、このパッケージの「重ね三階菱」です。輪のない絵で中心からいちばん遠いのはいちばん下の菱の左右の角で、その距離は図の単位で96です。図柄を75.7÷96倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2で、図柄のいちばん外まで3.5の白いすき間を残します。",
+    en: "No cell of its own in the 1892 crest book: the motif is the package's 重ね三階菱 (kasane-sangai-bishi), drawn from frame 43, left page, first row, second column from the right: 重ね三がいひし. In the plain drawing, the side corners of the lowest lozenge are farthest from the centre, at 96 page units, the plain drawing's layout circle. The motif is scaled by 75.7 / 96 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units. 75.7 is the package's ring clearance, the inner radius less 3.5 units of white, so in the variant the farthest points stand 75.7 from the centre, with 3.5 units of white between them and the ring's inner edge.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は43コマ、左頁、一段目、右から二列目の「重ね三がいひし」から描いた、このパッケージの「重ね三階菱」です。輪のない絵で中心からいちばん遠いのはいちばん下の菱の左右の角で、その距離は図の単位で96（輪のない絵の割り付けの円）です。図柄を75.7÷96倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2です。75.7は、このパッケージの輪のすき間で、輪の内側の半径から白の3.5を引いた値です。縮めた図柄のいちばん外は中心から75.7のところにあり、輪の内側との間に3.5の白いすき間が残ります。",
   },
   name: { en: "Stacked three-storey lozenge in a circle", ja: "丸に重ね三階菱" },
   reading: "まるにかさねさんがいびし",

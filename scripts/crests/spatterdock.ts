@@ -28,8 +28,8 @@ const MITSU_KOHONE_REACH = 95;
 export const maruNiMitsuKohone = defineCrest({
   id: "maru-ni-mitsu-kohone",
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: the motif is the package's 三つ河骨 (mitsu-kohone), drawn from frame 33, right page, first row, third column from the right: 三ッこうほね. In the plain drawing, the tips of the three leaves are farthest from the centre, at 95 page units. The motif is scaled by 75.7 / 95 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units, leaving 3.5 units of white at the farthest points.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は33コマ、右頁、一段目、右から三列目の「三ッこうほね」から描いた、このパッケージの「三つ河骨」です。輪のない絵で中心からいちばん遠いのは三枚の葉の先で、その距離は図の単位で95です。図柄を75.7÷95倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2で、図柄のいちばん外まで3.5の白いすき間を残します。",
+    en: "No cell of its own in the 1892 crest book: the motif is the package's 三つ河骨 (mitsu-kohone), drawn from frame 33, right page, first row, third column from the right: 三ッこうほね. In the plain drawing, the tips of the three leaves are farthest from the centre, at 95 page units. The motif is scaled by 75.7 / 95 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units. 75.7 is the package's ring clearance, the inner radius less 3.5 units of white, so in the variant the farthest points stand 75.7 from the centre, with 3.5 units of white between them and the ring's inner edge.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は33コマ、右頁、一段目、右から三列目の「三ッこうほね」から描いた、このパッケージの「三つ河骨」です。輪のない絵で中心からいちばん遠いのは三枚の葉の先で、その距離は図の単位で95です。図柄を75.7÷95倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2です。75.7は、このパッケージの輪のすき間で、輪の内側の半径から白の3.5を引いた値です。縮めた図柄のいちばん外は中心から75.7のところにあり、輪の内側との間に3.5の白いすき間が残ります。",
   },
   name: { en: "Three spatterdocks in a circle", ja: "丸に三つ河骨" },
   reading: "まるにみつこうほね",

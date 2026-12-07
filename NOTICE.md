@@ -260,7 +260,7 @@ Three ringed variants with no cell of their own are drawn from the cells above a
 
 Three more ringed variants with no cell of their own are drawn the same way, each in the package's medium ring with the ring's white inside it: 丸に一つ独楽 (`maru-ni-hitotsu-goma`) from the one spinning top's cell (frame 33, left page, third row, third column from the right: 一ッこま); 丸に蛇の目 (`maru-ni-janome`) from the package's snake's eye, two circles about the centre (a plain geometric construction) compared with frame 42 (left page, second row, first column from the right: じやの目); and 丸に右万字 (`maru-ni-migi-manji`), the mirror of the ringed left manji measured from frame 30 (right page, first row, first column from the right: 丸にまんじ).
 
-The following ringed variants have no cells of their own. Each uses the stated 1892 book cell for its motif and two concentric circles for the package's standard medium ring.
+The following ringed variants have no cells of their own. Each uses the stated 1892 book cell for its motif and two concentric circles for the package's standard medium ring. Each motif is the package's own plain drawing from that cell, scaled so its farthest point stands 75.7 from the centre, the ring's clearance. 丸に将棋駒 is the 龍王 piece of 将棋駒 and is not the thick-ringed と piece of 太ワニ一ッこま (frame 33, left page, first row, third column from the right).
 
 - 丸に八重梅 (`maru-ni-yae-ume`) uses frame 24, left page, second row, fourth column from the right: 八重むめ.
 - 丸に雪持ち根笹 (`maru-ni-yukimochi-ne-zasa`) uses frame 38, right page, fourth row, first column from the right: ゆきもち根さゝ.
@@ -283,7 +283,7 @@ The sword wood sorrel (`ken-katabami`) was measured from frame 15 (left page, fi
 
 The ringed wood sorrel (`maru-ni-katabami`) was measured from its own cell in frame 15 (left page, third row, third column from the right: 丸に片ばミ); fitted the same way, its leaves agree with the plain wood sorrel's cell directly below it, and it keeps the plain crest's leaves.
 
-The sword balloon flower (`ken-kikyo`) was measured from frame 40 (right page, fourth row, fourth column from the right: 剣ききやう).
+The sword balloon flower (`ken-kikyo`) was measured from frame 40 (right page, fourth row, fourth column from the right: 釼ききやう).
 
 The arabesque flower in a medium ring (`chuwa-ni-karahana`) was measured from frame 18 (right page, fourth row, fourth column from the right: 中わニから花).
 
