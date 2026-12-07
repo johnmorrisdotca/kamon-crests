@@ -1225,6 +1225,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 18 guides, 7 shapes, 34 steps.
 
+## Six-petalled arabesque flower in a thread ring · 糸輪に六つ唐花 (`itowa-ni-mutsu-karahana`)
+
+The six-petalled arabesque flower scaled to fit a ring as fine as a thread, a narrow gap inside it.
+
+六つ唐花を縮めて、糸のように細い輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, third row, second column from the right: 六ッから花 (左頁、三段目、右から二列目「六ッから花」); public domain (保護期間満了); read 2026-11-25.
+
+Variant: No cell of its own in the 1892 crest book: frame 18, where the book prints its arabesque flowers, has no six-petalled flower in a ring. The motif is the package's 六つ唐花 mutsu-karahana, measured from its cell, frame 18, left page, third row, second column from the right (六ッから花), unchanged but for its size, set in the package's thread ring with the package's white inside it, as the package's other thread-ringed crests set their motifs (糸輪に三つ矢 itowa-ni-mitsu-ya, 糸輪に菊菱): its farthest point at the white, 0.94 of the radius. (1892年の紋帳に、この紋そのものの図はありません。紋帳の唐花が並ぶ18コマに、輪に入った六つ唐花はありません。図柄は、紋帳の18コマ、左頁、三段目、右から二列目の「六ッから花」から測った、このパッケージの「六つ唐花」で、大きさだけを変えて、このパッケージの糸輪に、輪の内側の白を残して収めています。このパッケージのほかの糸輪の紋（「糸輪に三つ矢」「糸輪に菊菱」など）と同じように、いちばん遠いところが輪の内側の白に接し、半径の0.94倍まで届きます。)
+
+19 guides, 8 shapes, 35 steps.
+
 ## Three split arabesque flowers · 三つ割り唐花 (`mitsuwari-karahana`)
 
 Three half flowers fill one circle, their hearts on its edge at the top and 120 degrees either side. Each opens towards the middle with one long scalloped petal, and two side petals run along the edge. A paper channel in the shape of a Y parts the three flowers, wide beside the shoulders of the long petals and narrow at the edge.
@@ -3373,6 +3385,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 21 guides, 4 shapes, 48 steps.
 
+## Ivy in a thread ring · 糸輪に蔦 (`itowa-ni-tsuta`)
+
+The ivy leaf scaled to fit a ring as fine as a thread, a narrow gap inside it.
+
+蔦の葉を縮めて、糸のように細い輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, right page, fourth row, fourth column counted from the right: つた (measured, and drawn with compass and ruler) (右頁、四段目、右から四列目「つた」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
+
+Variant: No cell of its own in the 1892 crest book: frame 22, where the book prints its ivy, has the ivy in a medium ring (丸に蔦, left page, fourth row, first column) and a demon ivy in a medium ring (中ワおにつた), but no ivy in a thread ring. The motif is the package's 蔦 tsuta, measured from its cell, frame 22, right page, fourth row, fourth column from the right (つた), unchanged but for its size, set in the package's thread ring with the package's white inside it, as the package's other thread-ringed crests set their motifs (糸輪に三つ矢 itowa-ni-mitsu-ya, 糸輪に菊菱): its farthest point at the white, 0.94 of the radius. (1892年の紋帳に、この紋そのものの図はありません。紋帳の蔦が並ぶ22コマには、中輪に入った蔦（「丸に蔦」、左頁、四段目、右から一列目）と鬼蔦（「中ワおにつた」）はありますが、糸輪に入った蔦はありません。図柄は、紋帳の22コマ、右頁、四段目、右から四列目の「つた」から測った、このパッケージの「蔦」で、大きさだけを変えて、このパッケージの糸輪に、輪の内側の白を残して収めています。このパッケージのほかの糸輪の紋（「糸輪に三つ矢」「糸輪に菊菱」など）と同じように、いちばん遠いところが輪の内側の白に接し、半径の0.94倍まで届きます。)
+
+56 guides, 5 shapes, 101 steps.
+
 ## Ivy in a circle · 丸に蔦 (`maru-ni-tsuta`)
 
 The ivy leaf inside a ring about a tenth of the diameter thick, a narrow white line between them.
@@ -5492,6 +5516,18 @@ Measured: The 四ッいなづま of the 1892 crest book (frame 6, left page, row
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 6, left page, first row, fourth cell from the right (the leftmost): 四ッいなづま (measured, and drawn with compass and ruler) (左頁、一段目の右から四つめ（いちばん左）「四ッいなづま」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-25.
 
 69 guides, 4 shapes, 81 steps.
+
+## Four lightning spirals in a thin ring · 細輪に四つ稲妻 (`hosowa-ni-yotsu-inazuma`)
+
+The four lightning spirals scaled to fit a thin ring, a narrow gap inside it.
+
+四つ稲妻を縮めて、細い輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 6, left page, first row, fourth cell from the right (the leftmost): 四ッいなづま (measured, and drawn with compass and ruler) (左頁、一段目の右から四つめ（いちばん左）「四ッいなづま」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-25.
+
+Variant: No cell of its own in the 1892 crest book: frame 6, where the book prints its lightning, has a lightning lozenge and a sayagata lightning in a thread ring (糸に四ッいなづま菱, 糸にさやがたいなづま) and three lightning spirals in a ring (丸に三ッいなづま), but not the four spirals in a thin ring. The motif is the package's 四つ稲妻 yotsu-inazuma, measured from its cell, frame 6, left page, first row, the leftmost cell (四ッいなづま), unchanged but for its size, set in the package's thin ring with the package's white inside it, as the package's other thin-ringed crests set their motifs: its outer corners, 93.3 of the radius 96 from the centre, meet the white, 0.90 of the radius. (1892年の紋帳に、この紋そのものの図はありません。紋帳の稲妻が並ぶ6コマには、糸輪に入った稲妻菱と紗綾形稲妻（「糸に四ッいなづま菱」「糸にさやがたいなづま」）と、輪に入った三つ稲妻（「丸に三ッいなづま」）はありますが、細輪に入った四つ稲妻はありません。図柄は、紋帳の6コマ、左頁、一段目、いちばん左の「四ッいなづま」から測った、このパッケージの「四つ稲妻」で、大きさだけを変えて、このパッケージの細輪に、輪の内側の白を残して収めています。このパッケージのほかの細輪の紋と同じように、中心から93.3（半径は96）のところにある外側の角が、輪の内側の白に接し、半径の0.90倍まで届きます。)
+
+71 guides, 5 shapes, 87 steps.
 
 ## Sayagata lightning in a thread ring · 糸輪に紗綾形稲妻 (`itowa-ni-sayagata-inazuma`)
 
@@ -7948,6 +7984,18 @@ Measured: The book's crest, in its pixels from the hub's centre: the hub 24 in r
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, third row, fourth column from the right: つち車 (左頁、三段目、右から四列目「つち車」); public domain (保護期間満了); read 2026-11-28.
 
 58 guides, 17 shapes, 92 steps.
+
+## Five mallets in a thread ring · 糸輪に五つ槌 (`itowa-ni-itsutsu-tsuchi`)
+
+The five mallets scaled to fit a ring as fine as a thread, a narrow gap inside it.
+
+五つ槌を縮めて、糸のように細い輪の中に、狭いすき間を残して収めます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, right page, first row, first column from the right: 五ッつち (右頁、一段目、右から一列目「五ッつち」); public domain (保護期間満了); read 2026-11-28.
+
+Variant: No cell of its own in the 1892 crest book: frame 23, where the book prints its mallets, has one mallet in a thread ring (糸ワニつち, right page, second row, first column) but not five. The motif is the package's 五つ槌 itsutsu-tsuchi, measured from its cell, frame 23, right page, first row, first column from the right (五ッつち), unchanged but for its size, set in the package's thread ring with the package's white inside it, as the package's other thread-ringed crests set their motifs (糸輪に三つ矢 itowa-ni-mitsu-ya, 糸輪に菊菱): its farthest point at the white, 0.94 of the radius; its mallets' outer corners, on the plain crest's layout circle, meet the white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の槌が並ぶ23コマには、糸輪に入った一つの槌（「糸ワニつち」、右頁、二段目、右から一列目）はありますが、五つ槌はありません。図柄は、紋帳の23コマ、右頁、一段目、右から一列目の「五ッつち」から測った、このパッケージの「五つ槌」で、大きさだけを変えて、このパッケージの糸輪に、輪の内側の白を残して収めています。このパッケージのほかの糸輪の紋（「糸輪に三つ矢」「糸輪に菊菱」など）と同じように、いちばん遠いところが輪の内側の白に接し、半径の0.94倍まで届きます。もとの紋で配置円の上にある槌の外側の角が、輪の内側の白に接しています。)
+
+49 guides, 11 shapes, 73 steps.
 
 ## Hand drum with cord · 紐付き鼓 (`himotsuki-tsuzumi`)
 
