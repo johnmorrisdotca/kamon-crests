@@ -1,3 +1,4 @@
+import { RING_GAP } from "../construct/builder.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { itsutsuUraKohoneBuild } from "./drawn/itsutsu-ura-kohone.ts";
 import * as drawn from "./drawn/spatterdock.ts";
@@ -19,6 +20,33 @@ export const mitsuKohone = defineCrest({
   measured: "Three broad leaves meet around a small heart in the print. The drawing preserves their radial placement and uses a wider central cut and a regular set of side veins.",
   source: { ...SHINSEN_MONCHO, frame: 33, place: { en: "right page, first row, third column from the right: 三ッこうほね", ja: "右頁、一段目、右から三列目「三ッこうほね」" }, read: "2026-11-26", measured: true },
   build: drawn.mitsuKohoneBuild,
+});
+
+/** Radial reach of the tips of the three leaves in the plain drawing, in page units. */
+const MITSU_KOHONE_REACH = 95;
+
+export const maruNiMitsuKohone = defineCrest({
+  id: "maru-ni-mitsu-kohone",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the motif is the package's 三つ河骨 (mitsu-kohone), drawn from frame 33, right page, first row, third column from the right: 三ッこうほね. In the plain drawing, the tips of the three leaves are farthest from the centre, at 95 page units. The motif is scaled by 75.7 / 95 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units, leaving 3.5 units of white at the farthest points.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は33コマ、右頁、一段目、右から三列目の「三ッこうほね」から描いた、このパッケージの「三つ河骨」です。輪のない絵で中心からいちばん遠いのは三枚の葉の先で、その距離は図の単位で95です。図柄を75.7÷95倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2で、図柄のいちばん外まで3.5の白いすき間を残します。",
+  },
+  name: { en: "Three spatterdocks in a circle", ja: "丸に三つ河骨" },
+  reading: "まるにみつこうほね",
+  romaji: "maru ni mitsu kōhone",
+  frame: "ring-medium",
+  motifs: mitsuKohone.motifs,
+  families: [],
+  construction: {
+    en: "A medium ring encloses the three spatterdocks. The three leaves keep their radial placement around the small round centre. The book's ringed spatterdock (frame 33, right page, second row, fourth column from the right) encloses one leaf.",
+    ja: "「三つ河骨」を中輪の中に収めます。三枚の葉は小さな丸い中心の周りに並べたままです。紋帳の丸付きの河骨（33コマ、右頁、二段目、右から四列目）は葉が一枚です。",
+  },
+  source: mitsuKohone.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / MITSU_KOHONE_REACH);
+    mitsuKohone.build(c);
+  },
 });
 
 export const maruNiHitotsuKohone = defineCrest({

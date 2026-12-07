@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 - **丸に将棋駒 (`maru-ni-shogi-koma`), a variant.** 将棋駒 (frame 33, 将棋こま) in the package's medium ring. In the scaled motif, the lower outside corner of the visible right side of the piece reaches the white inside the ring.
 
+- **丸に三つ河骨 (`maru-ni-mitsu-kohone`), a variant.** 三つ河骨 (frame 33, 三ッこうほね) in the package's medium ring. In the scaled motif, the tips of the three leaves reach the white inside the ring.
+
 ## [1.16.0] - 2026-12-08
 
 ### Added
