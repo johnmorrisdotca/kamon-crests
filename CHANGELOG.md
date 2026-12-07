@@ -20,6 +20,8 @@ All notable changes to this project are written here. The format follows
 
 - **丸に違い扇 (`maru-ni-chigai-ogi`), a variant.** 違い扇 (frame 36, ちがひあふぎ) in the package's medium ring. In the scaled motif, the rounded ends of the two handles reach the white inside the ring.
 
+- **丸に隅立て井筒 (`maru-ni-sumitate-izutsu`), a variant.** 隅立て井筒 (frame 6, 角立いづつ) in the package's medium ring. In the scaled motif, the eight outside corners of the four rail ends reach the white inside the ring.
+
 ## [1.16.0] - 2026-12-08
 
 ### Added

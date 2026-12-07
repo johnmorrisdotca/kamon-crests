@@ -9535,6 +9535,18 @@ Variant: No cell of its own in the 1892 crest book: the book's well curbs, such 
 
 15 guides, 2 shapes, 24 steps.
 
+## Well curb on point in a circle · 丸に隅立て井筒 (`maru-ni-sumitate-izutsu`)
+
+A medium ring encloses the well curb on point. The well curb keeps the plain drawing's corner-up orientation and square opening.
+
+「隅立て井筒」を中輪の中に収めます。井筒は輪のない絵と同じく角で立て、中央の穴も正方形のままです。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 6, right page, third row, first column counted from the right: 角立いづつ (measured, and drawn with compass and ruler) (右頁、三段目、右から一列目「角立いづつ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+Variant: No cell of its own in the 1892 crest book: the motif is the package's 隅立て井筒 (sumitate-izutsu), drawn from frame 6, right page, third row, first column from the right: 角立いづつ. In the plain drawing, the eight outside corners of the four rail ends are farthest from the centre, at 96 page units. The motif is scaled by 75.7 / 96 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units, leaving 3.5 units of white at the farthest points. (1892年の紋帳に、この紋そのものの図はありません。図柄は6コマ、右頁、三段目、右から一列目の「角立いづつ」から描いた、このパッケージの「隅立て井筒」です。輪のない絵で中心からいちばん遠いのは四本の材の端にある八つの外側の角で、その距離は図の単位で96です。図柄を75.7÷96倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2で、図柄のいちばん外まで3.5の白いすき間を残します。)
+
+15 guides, 2 shapes, 24 steps.
+
 ## Floating-line well curb · 浮線井筒 (`fusen-izutsu`)
 
 Strike the large opening and the curved bands along its sides. Add one curled end to each band. Strike the round knot, the rounded outline and the six small eyes. Rule the pleat lines in the lower field.

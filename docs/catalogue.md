@@ -1,6 +1,6 @@
 # The catalogue
 
-1023 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1024 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -800,6 +800,7 @@
 | 558 | `sumitate-hoso-izutsu` | 隅立て細井筒 | Thin well curb on point | izutsu | form | none | well-frame ×1 | 560 |
 | 557 | `sumitate-izutsu` | 隅立て井筒 | Well curb on point | izutsu | form | none | well-frame ×1 | 549 |
 | 70 | `maru-ni-izutsu` *variant* | 丸に井筒 | Well curb in a circle | izutsu | frame | ring-medium | well-frame ×1 | 511 |
+| 1025 | `maru-ni-sumitate-izutsu` *variant* | 丸に隅立て井筒 | Well curb on point in a circle | izutsu | frame | ring-medium | well-frame ×1 | 662 |
 | 707 | `fusen-izutsu` | 浮線井筒 | Floating-line well curb | izutsu | arrangement | none | well-frame ×2 | 5224 |
 | 579 | `kara-izutsu` | 唐井筒 | Chinese-style well curb | izutsu | arrangement | none | well-frame ×2 | 2192 |
 | 583 | `wachigai-i` | 輪違い井 | Linked well bands | izutsu | arrangement | none | well-frame ×2 | 1289 |

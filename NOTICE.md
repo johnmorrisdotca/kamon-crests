@@ -268,6 +268,7 @@ The following ringed variants have no cells of their own. Each uses the stated 1
 - 丸に菊一 (`maru-ni-kiku-ichi`) uses frame 39, left page, second row, third column from the right: きく一.
 - 丸に剣桔梗 (`maru-ni-ken-kikyo`) uses frame 40, right page, fourth row, fourth column from the right: 釼ききやう.
 - 丸に違い扇 (`maru-ni-chigai-ogi`) uses frame 36, right page, fourth row, first column from the right: ちがひあふぎ.
+- 丸に隅立て井筒 (`maru-ni-sumitate-izutsu`) uses frame 6, right page, third row, first column from the right: 角立いづつ.
 
 The Toki balloon flower (`toki-kikyo`) was measured from frame 40 (right page, first row, fourth column from the right: 土岐ききやう). The slender balloon flower (`yase-kikyo`) was measured from the left page of the same frame (first row, second column from the right: やせききやう). The double balloon flower (`yae-kikyo`) was measured from frame 40 (right page, second row, fourth column from the right: 八重ききやう).
 
