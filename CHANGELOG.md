@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 - **丸に八重梅 (`maru-ni-yae-ume`), a variant.** 八重梅 (frame 24, 八重むめ) in the package's medium ring. In the scaled motif, the crowns of the five front petals reach the white inside the ring.
 
+- **丸に雪持ち根笹 (`maru-ni-yukimochi-ne-zasa`), a variant.** 雪持ち根笹 (frame 38, ゆきもち根さゝ) in the package's medium ring. In the scaled motif, the two outer lobes of the snow cap reach the white inside the ring.
+
 ## [1.16.0] - 2026-12-08
 
 ### Added

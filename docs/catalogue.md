@@ -1,6 +1,6 @@
 # The catalogue
 
-1018 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1019 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -229,6 +229,7 @@
 | 135 | `maru-ni-kumai-zasa` | 丸に九枚笹 | Nine bamboo-grass leaves in a circle | sasa | frame | ring-medium | bamboo-grass ×9 | 1429 |
 | 690 | `yukimochi-kuma-zasa` | 雪持ち熊笹 | Snow-laden bear bamboo grass | sasa | arrangement | none | bamboo-grass ×1 | 4247 |
 | 689 | `yukimochi-ne-zasa` | 雪持ち根笹 | Snow-laden root bamboo grass | sasa | arrangement | none | bamboo-grass ×1 | 3451 |
+| 1020 | `maru-ni-yukimochi-ne-zasa` *variant* | 丸に雪持ち根笹 | Snow-laden root bamboo grass in a circle | sasa | frame | ring-medium | bamboo-grass ×1 | 3600 |
 | 691 | `musubi-sasa` | 結び笹 | Tied bamboo-grass leaves | sasa | arrangement | none | bamboo-grass ×6 | 1516 |
 | 701 | `sasa-bishi` | 笹菱 | Bamboo-grass lozenge | sasa | arrangement | none | bamboo-grass ×6 | 891 |
 | 588 | `maru-ni-kumai-zasa-kuzushi` | 丸に九枚笹崩し | Stylized nine bamboo-grass leaves in a ring | sasa | arrangement | ring-medium | bamboo-grass ×9 | 2214 |

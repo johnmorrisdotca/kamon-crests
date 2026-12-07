@@ -1264,6 +1264,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yukimochi-ne-zasa` name | 雪持ち根笹 (ゆきもちねざさ) | Snow-laden root bamboo grass |
 | `yukimochi-ne-zasa` construction | 丸い刻みのある雪を、斜めに長く伸びる笹の葉の後ろに置きます。下には細い茎を出します。 | A scalloped snow cap rises behind long diagonal leaves. Narrow exposed stalks extend below them. |
 | `yukimochi-ne-zasa` source, place | 右頁、四段目、右から一列目「ゆきもち根さゝ」 | right page, fourth row, first column from the right: ゆきもち根さゝ |
+| `maru-ni-yukimochi-ne-zasa` name | 丸に雪持ち根笹 (まるにゆきもちねざさ) | Snow-laden root bamboo grass in a circle |
+| `maru-ni-yukimochi-ne-zasa` construction | 「雪持ち根笹」を中輪の中に収めます。雪の丸い縁、斜めの葉、下に出る根は、輪のない絵と同じ位置関係です。 | The snow-laden root bamboo grass is placed inside a medium ring. The scalloped snow, diagonal leaves and exposed roots keep their placement from the plain drawing. |
+| `maru-ni-yukimochi-ne-zasa` source, place | 右頁、四段目、右から一列目「ゆきもち根さゝ」 | right page, fourth row, first column from the right: ゆきもち根さゝ |
+| `maru-ni-yukimochi-ne-zasa` variant source | 1892年の紋帳に、この紋そのものの図はありません。図柄は38コマ、右頁、四段目、右から一列目の「ゆきもち根さゝ」から描いた、このパッケージの「雪持ち根笹」です。輪のない絵で中心からいちばん遠いのは雪の左右の端の丸みで、その距離は図の単位で91.97です。図柄を75.7÷91.97倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2で、図柄のいちばん外まで3.5の白いすき間を残します。 | No cell of its own in the 1892 crest book: the motif is the package's 雪持ち根笹 (yukimochi-ne-zasa), drawn from frame 38, right page, fourth row, first column from the right: ゆきもち根さゝ. In the plain drawing, the two outer lobes of the snow cap are farthest from the centre, at 91.97 page units. The motif is scaled by 75.7 / 91.97 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units, leaving 3.5 units of white at the farthest points. |
 | `musubi-sasa` name | 結び笹 (むすびささ) | Tied bamboo-grass leaves |
 | `musubi-sasa` construction | 葉脈のある幅広い葉二枚を縦軸の中央で合わせます。細い葉四枚は、外縁が丸く回る左右の点に二枚ずつ合わせます。 | Two broad veined leaves meet along the upright axis. Four narrow leaves meet in pairs at the sides where the outline turns around the motif. |
 | `musubi-sasa` source, place | 左頁、四段目、右から三列目「むすびささ」 | left page, fourth row, third column from the right: むすびささ |

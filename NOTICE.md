@@ -263,6 +263,7 @@ Three more ringed variants with no cell of their own are drawn the same way, eac
 The following ringed variants have no cells of their own. Each uses the stated 1892 book cell for its motif and two concentric circles for the package's standard medium ring.
 
 - 丸に八重梅 (`maru-ni-yae-ume`) uses frame 24, left page, second row, fourth column from the right: 八重むめ.
+- 丸に雪持ち根笹 (`maru-ni-yukimochi-ne-zasa`) uses frame 38, right page, fourth row, first column from the right: ゆきもち根さゝ.
 
 The Toki balloon flower (`toki-kikyo`) was measured from frame 40 (right page, first row, fourth column from the right: 土岐ききやう). The slender balloon flower (`yase-kikyo`) was measured from the left page of the same frame (first row, second column from the right: やせききやう). The double balloon flower (`yae-kikyo`) was measured from frame 40 (right page, second row, fourth column from the right: 八重ききやう).
 
