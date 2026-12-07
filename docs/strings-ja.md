@@ -3703,6 +3703,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `book_open_crest` | 「{name}」の家紋カードを開く | Open the crest card for {name} |
 | demo `book_card` | 1892年の紋帳で見る | In the 1892 book |
 | demo `book_card_place` | 1892年の紋帳で見る（{frame}コマ目・{page}・上から{row}段目・右から{col}列目） | In the 1892 book (frame {frame}, {page}, row {row}, column {col} from the right) |
+| demo `book_parts` | 部品を1892年の紋帳で見る | Its parts in the 1892 book |
+| demo `book_parts_place` | 部品を1892年の紋帳で見る（{frame}コマ目・{page}・上から{row}段目・右から{col}列目） | Its parts in the 1892 book (frame {frame}, {page}, row {row}, column {col} from the right) |
 | demo `pageBack` | デモ | Demo |
 | demo `pageSamurai` | 武将 | Samurai |
 | demo `pageHelp` | 協力する | Contribute |
@@ -3938,6 +3940,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `group_motif` | 図柄でまとめる | Group by motif |
 | demo `frames_badge` | 枠付き+{n} | +{n} in frames |
 | demo `variants` | 同じ種類の紋 | Variants |
+| demo `variants_back` | 前の紋へ | Earlier variants |
+| demo `variants_on` | 次の紋へ | Later variants |
+| demo `variants_hint` | 押すと、その紋を表示します。 | Press one to show it. |
 | demo `no_label` | No.{n} | No. {n} |
 | demo `moreTitle` | 自分のページで使う | Use it in your own page |
 | demo `moreText` | パッケージを追加し、ページで見せる家紋だけを読み込みます。家紋は一つずつ独立したモジュールで、要素を使えばどこにでも置けます。 | Add the package, import the crests a page shows, and every crest is a module of its own. The element draws one anywhere. |

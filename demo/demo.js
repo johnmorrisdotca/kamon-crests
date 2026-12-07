@@ -31,14 +31,12 @@ const nameOf = (record) => (ja() ? record.name.ja : record.name.en);
 const termName = (one) => (ja() ? one.ja : one.en);
 const COUNTS = ["circles", "lines", "arcs", "steps", "widths", "fills"];
 // A crest's counts in words: 円 12・直線 6・手順 23・コンパス幅 3種.
-const statsText = (stats, keys = [...COUNTS, "symmetry"]) =>
-  keys
-    .map((key) => {
-      if (key !== "symmetry") return `${say(`stat_${key}`)} ${stats[key]}${key === "widths" && ja() ? "種" : ""}`;
-      const bits = [stats.symmetry.turns === 0 ? say("sym_any") : stats.symmetry.turns > 1 ? say("sym_turns", { n: stats.symmetry.turns }) : "", stats.symmetry.mirror ? say("sym_mirror") : ""].filter(Boolean);
-      return `${say("stat_symmetry")} ${bits.length === 0 ? say("sym_none") : bits.join(ja() ? "・" : ", ")}`;
-    })
-    .join(ja() ? "・" : " · ");
+const statValue = (stats, key) => {
+  if (key !== "symmetry") return `${stats[key]}${key === "widths" && ja() ? "種" : ""}`;
+  const bits = [stats.symmetry.turns === 0 ? say("sym_any") : stats.symmetry.turns > 1 ? say("sym_turns", { n: stats.symmetry.turns }) : "", stats.symmetry.mirror ? say("sym_mirror") : ""].filter(Boolean);
+  return bits.length === 0 ? say("sym_none") : bits.join(ja() ? "・" : ", ");
+};
+const statsText = (stats, keys = [...COUNTS, "symmetry"]) => keys.map((key) => `${say(`stat_${key}`)} ${statValue(stats, key)}`).join(ja() ? "・" : " · ");
 // A crest's complexity in words: Complexity 59 · Moderate.
 const complexityText = (stats) => `${say("complexity")} ${stats.meter}${ja() ? "・" : " · "}${termName(GRADES[stats.grade - 1])}`;
 const KINDS = ["plant", "animal", "object", "shape", "sky"];
@@ -756,11 +754,12 @@ const fillDetail = async (id, play = true) => {
   $("detail-origin").textContent = `${say("origin_variant_mark")}: ${say("origin_variant_about")}`;
   const book = BOOK_LINKS[id] ?? [];
   $("detail-book").hidden = book.length === 0;
-  $("detail-book").replaceChildren(...book.map(({ href, frame, page, row, col }, index) => {
-    const name = book.length === 1 ? say("book_card") : say("book_card_place", { frame, page: say(`book_page_${page}`), row, col });
+  $("detail-book").replaceChildren(...book.map(({ href, frame, page, row, col }) => {
+    const [one, place] = record.origin === "variant" ? ["book_parts", "book_parts_place"] : ["book_card", "book_card_place"];
+    const name = book.length === 1 ? say(one) : say(place, { frame, page: say(`book_page_${page}`), row, col });
     const query = new URL(href, location.href);
     query.searchParams.set("lang", language.lang);
-    return make("span", {}, index === 0 ? "" : " · ", make("a", { href: query.href, textContent: name }));
+    return make("a", { href: query.href, className: "fam-button", textContent: name });
   }));
   // Who contributed it, for a crest drawn by someone outside the maintainer (scripts/contributors.mjs), linked to their GitHub.
   const by = CONTRIBUTED[record.id];
@@ -771,9 +770,13 @@ const fillDetail = async (id, play = true) => {
   }
   const kin = variantsOf(id);
   $("variants-block").hidden = kin.length < 2;
+  $("variants-count").textContent = say("crests_with", { n: kin.length });
+  $("variants-name").textContent = say("variants_hint");
+  // The full name of the tile pointed at or focused, on its own line under the row, so that it covers nothing.
+  const showName = (one) => () => ($("variants-name").textContent = one === null ? say("variants_hint") : nameOf(one));
   $("variants").replaceChildren(
     ...kin.map((one) => {
-      const tile = make("button", { type: "button", className: "vtile", title: nameOf(one) });
+      const tile = make("button", { type: "button", className: "vtile" });
       tile.dataset.testid = `variant-${one.id}`;
       tile.dataset.id = one.id;
       tile.setAttribute("aria-pressed", String(one.id === id));
@@ -782,11 +785,18 @@ const fillDetail = async (id, play = true) => {
       for (const [name, value] of [["crest", one.id], ["size", "52"], ["loading", "eager"], ["label", nameOf(one)]]) picture.setAttribute(name, value);
       tile.append(make("span", { className: "pic" }, picture), make("span", { className: "name", textContent: nameOf(one) }));
       tile.addEventListener("click", () => void (one.id === detail.id ? null : fillDetail(one.id, true)));
+      for (const type of ["pointerenter", "focus"]) tile.addEventListener(type, showName(one));
+      for (const type of ["pointerleave", "blur"]) tile.addEventListener(type, showName(null));
 
       return tile;
     }),
   );
-  $("stats").textContent = record.redrawing === true ? say("redrawing_counts") : `${complexityText(record.stats)}${ja() ? "・" : " · "}${statsText(record.stats)}`;
+  const current = $("variants").querySelector('[aria-current="true"]');
+  $("variants").scrollLeft = current === null ? 0 : current.offsetLeft - ($("variants").clientWidth - current.offsetWidth) / 2;
+  syncStrip();
+  // The facts as labelled values, each one whole on its line: the complexity and its grade, the counts, the symmetry.
+  const facts = [[say("complexity"), `${record.stats.meter}${ja() ? "・" : " · "}${termName(GRADES[record.stats.grade - 1])}`], ...[...COUNTS, "symmetry"].map((key) => [say(`stat_${key}`), statValue(record.stats, key)])];
+  $("stats").replaceChildren(record.redrawing === true ? make("p", { textContent: say("redrawing_counts") }) : make("dl", {}, ...facts.map(([label, value]) => make("div", { className: "fact" }, make("dt", { textContent: label }), make("dd", { textContent: value })))));
   $("detail").toggleAttribute("data-redrawing", record.redrawing === true);
   const element = crestElement();
   reserveBox(element);
@@ -839,6 +849,19 @@ const fillDetail = async (id, play = true) => {
   const named = wanted === null ? undefined : chips.find((node) => node.dataset.kind === `part_${wanted}` || node.dataset.key === wanted);
   if (named !== undefined) await pickPart(named.dataset.key);
   else if (play) await playDetail();
+};
+
+// The row of variants scrolls sideways; its two arrows move it a screen at a time, and show only when there is more to see.
+const syncStrip = () => {
+  const strip = $("variants");
+  const end = strip.scrollWidth - strip.clientWidth;
+  $("variants-nav").hidden = end <= 1;
+  $("variants-back").disabled = strip.scrollLeft <= 1;
+  $("variants-on").disabled = strip.scrollLeft >= end - 1;
+};
+const moveStrip = (way) => {
+  const strip = $("variants");
+  strip.scrollBy({ left: way * Math.max(strip.clientWidth * 0.8, 96), behavior: reduced.matches ? "auto" : "smooth" });
 };
 
 const openCrest = async (id) => {
@@ -932,6 +955,10 @@ const init = () => {
     remember();
   });
   $("draw").addEventListener("click", () => void playDetail());
+  $("variants").addEventListener("scroll", syncStrip, { passive: true });
+  new ResizeObserver(syncStrip).observe($("variants"));
+  $("variants-back").addEventListener("click", () => moveStrip(-1));
+  $("variants-on").addEventListener("click", () => moveStrip(1));
   $("draw-part").addEventListener("click", async () => {
     await crestElement().step(-1);
     await crestElement().play();
