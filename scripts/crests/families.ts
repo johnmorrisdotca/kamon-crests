@@ -525,6 +525,7 @@ const KIND_OF: Record<string, VariantKind> = {
   "hashiki-giku": "form",
   "maru-ni-mitsu-wari-giku": "form",
   "maru-ni-kikko-ni-hanabishi": "form",
+  "chuwa-ni-wari-kikko": "form",
   "mokko-ni-agehacho": "form",
   kurusu: "form",
   "mitsu-kurusu": "form",

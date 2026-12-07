@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **中輪に割り亀甲 (`chuwa-ni-wari-kikko`), split tortoise shell in a medium ring.** A tortoise shell cut across its middle stands on the split, a black band, a white line and a thin black line round a window, with half a flower on the split's middle: a hub, a three-lobed top petal and a two-lobed petal either side, parted by white diagonals. Measured from its own cell in frame 40 of the 1892 crest book (中ワニ割きつかう, left page, first row, fourth column from the right).
+
 - **三つ唐環 (`mitsu-kara-kan`), three Kara bands.** Three equal bands turned by thirds, each a cup whose bowl points to the middle, between two lobes that curl in to a round tip, cut from circles measured from its own cell in frame 27 of the 1892 crest book (三ッ唐くワん, left page, first row, second column from the right).
 
 - **箱亀甲 (`hako-kikko`), box tortoise shell.** A point-up hexagonal band parted by three white edges into the faces of a box, a small loop on each face at the window's corner and a four-petal flower in the window, measured from its own cell in frame 41 of the 1892 crest book (はこきつかう, right page, third row, second column from the right).
