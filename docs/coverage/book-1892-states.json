@@ -1638,7 +1638,10 @@
       ]
     },
     "15-R-4-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "futowa"
+      ]
     },
     "15-L-1-1": {
       "status": "drawn",
@@ -6622,8 +6625,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 891,
-      "missing": 323,
+      "drawn": 892,
+      "missing": 322,
       "held": 82
     },
     "frames": {
@@ -6689,8 +6692,8 @@
       },
       "15": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 4,
+        "drawn": 25,
+        "missing": 3,
         "held": 4
       },
       "16": {
@@ -6991,8 +6994,8 @@
       },
       "15R": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 4,
+        "drawn": 13,
+        "missing": 3,
         "held": 0
       },
       "15L": {

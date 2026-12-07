@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **太輪 (`futowa`), thick ring.** The ring alone, a broad band between the layout circle and a circle 0.552 of it, measured from its own cell in frame 15 of the 1892 crest book (太輪, right page, fourth row, fourth column from the right).
+
 ## [1.9.0] - 2026-12-07
 
 ### Added

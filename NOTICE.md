@@ -734,6 +734,8 @@ Crests are measured only from the 1892 crest book, cell by cell as listed here. 
 
 三つクルス (`mitsu-kurusu`) was measured from frame 28 of the 1892 crest book (left page, second row, first column from the right, 三ッくるす).
 
+太輪 (`futowa`) was measured from frame 15 of the 1892 crest book (right page, fourth row, fourth column from the right, 太輪).
+
 クルス (`kurusu`) was measured from frame 28 of the 1892 crest book (left page, third row, first column from the right, くるす).
 
 丸に六つ目 (`maru-ni-mutsume`) was measured from frame 20 of the 1892 crest book (right page, first row, third column from the right).

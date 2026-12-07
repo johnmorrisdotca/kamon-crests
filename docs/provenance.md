@@ -11595,6 +11595,18 @@ Variant: No cell of its own in the 1892 crest book: its rings alone are a thin r
 
 2 guides, 1 shapes, 8 steps.
 
+## Thick ring · 太輪 (`futowa`)
+
+Two circles about the centre, the outer the layout circle and the inner struck 43 inside it, a little more than half the outer's radius: a broad band, as the book's cell draws it. This is the ring as a crest by itself; a thick ring that frames a motif keeps the package's lighter weight.
+
+同じ中心に円を二つ描きます。外側は割付の円、内側はそこから43内側の円で、半径は外の円の半分より少し大きくなります。紋帳の図のとおり、幅の広い帯になります。これは輪だけの紋で、模様を囲む太輪には、パッケージの細めの太さを使います。
+
+Measured: Measured from its own cell in the 1892 crest book (frame 15, right page, fourth row, fourth column from the right: 太輪), the ring alone, printed in outline as two circles about one centre: the outer line 146 pixels out and the inner 80.6 (fitted to the middles of the printed lines, within 2 pixels everywhere), so the inner circle stands 0.552 of the outer. With the outer the layout circle (96), the inner is 53, and the ring is 43 wide, 0.22 of the diameter. That is the cell's own weight for the ring as a crest by itself. Rule 6's weights are for a ring that frames a motif, so they are not applied here: the 太輪に… crests, where a thick ring frames a motif, keep the package's thick ring (24, a quarter of the radius). The cell's cursive label has a small kana after each character, read as reading aids; they do not change the name.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, right page, fourth row, fourth column from the right: 太輪 (右頁、四段目、右から四列目「太輪」); public domain (保護期間満了); read 2026-12-07.
+
+2 guides, 1 shapes, 8 steps.
+
 ## Black disc · 石持ち (`kokumochi`)
 
 The layout circle, struck about the centre and filled in black.
