@@ -1,6 +1,6 @@
 # The catalogue
 
-1012 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1016 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -306,6 +306,7 @@
 | 392 | `edo-nadeshiko` | 江戸撫子 | Edo pink | nadeshiko | form | none | dianthus ×5 | 3964 |
 | 889 | `nadeshiko-no-maru` | 撫子の丸 | Pink in a ring | nadeshiko | count | ring-thread | dianthus ×1 | 6346 |
 | 1008 | `maru-ni-nadeshiko` *variant* | 丸に撫子 | Pink in a circle | nadeshiko | frame | ring-medium | dianthus ×5 | 6157 |
+| 1013 | `maru-ni-edo-nadeshiko` *variant* | 丸に江戸撫子 | Edo pink in a circle | nadeshiko | frame | ring-medium | dianthus ×5 | 4058 |
 | 510 | `mitsu-nanten` | 三つ南天 | Three nandina | nanten | base | none | nanten ×3 | 4236 |
 | 757 | `eda-maru-nanten` | 枝丸南天 | Nandina branch in a ring | nanten | form | ring-thin | nanten ×1 | 17393 |
 | 753 | `eda-nanten` | 枝南天 | Nandina spray | nanten | count | none | nanten ×1 | 12580 |
@@ -350,6 +351,7 @@
 | 660 | `yotsu-wari-matsu` | 四つ割り松 | Four divided pine sections | matsu | count | none | pine ×4 | 5974 |
 | 594 | `itsutsu-matsuba` | 五つ松葉 | Five pine needles | matsu | count | none | pine ×5 | 2376 |
 | 942 | `matsuba-guruma` | 松葉車 | Pine-needle wheel | matsu | count | none | pine ×6 | 3237 |
+| 1014 | `maru-ni-hitotsu-matsu` *variant* | 丸に一つ松 | One pine in a circle | matsu | frame | ring-medium | pine ×1 | 3220 |
 | 598 | `kuro-matsu` | 黒松 | Black pine | matsu | arrangement | none | pine ×1 | 2315 |
 | 659 | `maru-ni-hitotsu-matsuba` | 丸に一つ松葉 | Single pine needle in a ring | matsu | arrangement | ring-medium | pine ×1 | 784 |
 | 593 | `matsuba-bishi` | 松葉菱 | Pine-needle lozenge | matsu | arrangement | none | pine ×2 | 1403 |
@@ -371,6 +373,7 @@
 | 162 | `mitsu-uri` | 三つ瓜 | Three melons | mokko | count | none | quince-lobes ×3 | 2492 |
 | 155 | `iori-mokko` | 庵木瓜 | Quince blossom in a hut | mokko | frame | iori | quince-lobes ×4, karahana ×1 | 3333 |
 | 154 | `maru-ni-mokko` | 丸に木瓜 | Quince blossom in a circle | mokko | frame | ring-medium | quince-lobes ×4, karahana ×1 | 3425 |
+| 1012 | `maru-ni-kara-mokko` *variant* | 丸に唐木瓜 | Chinese quince blossom in a circle | mokko | frame | ring-medium | quince-lobes ×4, karahana ×1 | 3995 |
 | 969 | `maru-ni-ken-mokko` *variant* | 丸に剣木瓜 | Sword quince blossom in a circle | mokko | frame | ring-medium | quince-lobes ×4, sword ×4 | 4996 |
 | 835 | `mitsuwari-mokko` | 三つ割り木瓜 | Three split quince blossoms | mokko | arrangement | none | quince-lobes ×3, karahana ×3 | 6149 |
 | 393 | `tsuru-mokko` | 蔓木瓜 | Quince blossom with vines | mokko | arrangement | none | quince-lobes ×4, karahana ×1 | 5063 |
@@ -393,7 +396,8 @@
 | 365 | `itowa-ni-yotsu-rindo` | 糸輪に四つ竜胆 | Four gentians in a thread ring | rindo | arrangement | ring-thread | gentian ×4 | 3145 |
 | 352 | `asagao-rindo` | 朝顔竜胆 | Morning-glory gentian | rindo | arrangement | none | gentian ×8 | 5569 |
 | 452 | `mitsu-tachi-warabi` | 三つ立ち蕨 | Three upright bracken fronds | warabi | base | none | bracken ×3 | 5085 |
-| 453 | `hana-warabi` | 花蕨 | Bracken blossom | warabi | arrangement | none | bracken ×1 | 2117 |
+| 453 | `hana-warabi` | 花蕨 | Bracken blossom | warabi | arrangement | none | bracken ×1 | 1852 |
+| 1011 | `maru-ni-hana-warabi` *variant* | 丸に花蕨 | Bracken blossom in a circle | warabi | frame | ring-medium | bracken ×1 | 2389 |
 | 897 | `mitsuwari-warabi` | 三つ割り蕨 | Three-part bracken | warabi | arrangement | ring-thin | bracken ×3 | 4416 |
 | 32 | `usagi` | 真向き兎 | Front-facing rabbit | usagi | base | none | rabbit ×1 | 3324 |
 | 323 | `mitsu-usagi` | 三つ兎 | Three rabbits | usagi | arrangement | none | rabbit ×3 | 1208 |
@@ -637,7 +641,7 @@
 | 412 | `itsutsu-goma` | 五つ独楽 | Five angular tops | koma | base | none | spinning-top ×5 | 546 |
 | 849 | `hitotsu-goma` | 一つ独楽 | One spinning top | koma | count | none | spinning-top ×1 | 868 |
 | 870 | `mitsu-goma` | 三つ独楽 | Three spinning tops | koma | count | none | spinning-top ×3 | 1599 |
-| 1011 | `maru-ni-hitotsu-goma` *variant* | 丸に一つ独楽 | One spinning top in a circle | koma | frame | ring-medium | spinning-top ×1 | 996 |
+| 1015 | `maru-ni-hitotsu-goma` *variant* | 丸に一つ独楽 | One spinning top in a circle | koma | frame | ring-medium | spinning-top ×1 | 996 |
 | 987 | `maru-ni-mitsu-goma` *variant* | 丸に三つ独楽 | Three spinning tops in a circle | koma | frame | ring-medium | spinning-top ×3 | 1720 |
 | 379 | `sangai-jigami` | 三階地紙 | Three tiers of fan paper | jigami | base | none | fan-paper ×3 | 496 |
 | 864 | `maru-ni-jigami` | 丸に地紙 | Fan paper in a circle | jigami | arrangement | ring-medium | fan-paper ×1 | 381 |
@@ -855,7 +859,7 @@
 | 903 | `mitsuwari-kage-janome` | 三つ割り陰蛇の目 | Three-part shadow snake's eye | janome | count | none | snake-eye ×3 | 1654 |
 | 481 | `itsutsu-neji-janome` | 五つ捻じ蛇の目 | Five twisted snake's eyes | janome | count | none | snake-eye ×5 | 1143 |
 | 410 | `nanatsu-janome` | 七つ蛇の目 | Seven snake's eyes | janome | count | none | snake-eye ×7 | 1573 |
-| 1012 | `maru-ni-janome` *variant* | 丸に蛇の目 | Snake's eye in a circle | janome | frame | ring-medium | snake-eye ×1 | 422 |
+| 1016 | `maru-ni-janome` *variant* | 丸に蛇の目 | Snake's eye in a circle | janome | frame | ring-medium | snake-eye ×1 | 422 |
 | 683 | `ken-ume-janome` | 剣梅蛇の目 | Sword plum snake's eyes | janome | combination | none | snake-eye ×6, sword ×5 | 2268 |
 | 80 | `jumonji` *variant* | 十文字 | Plain cross | juji | base | none | cross ×1 | 217 |
 | 984 | `kurusu` | クルス | Floral cross in a ring | juji | form | ring-thin | cross ×1 | 2228 |
@@ -954,7 +958,7 @@
 | 306 | `maru-ni-sumitate-manji` | 丸に隅立て万字 | Corner-up manji in a circle | manji | form | ring-thin | manji ×1 | 504 |
 | 106 | `migi-manji` | 右万字 | Right manji | manji | form | none | manji ×1 | 277 |
 | 107 | `maru-ni-hidari-manji` | 丸に左万字 | Left manji in a circle | manji | frame | ring-medium | manji ×1 | 407 |
-| 1013 | `maru-ni-migi-manji` *variant* | 丸に右万字 | Right manji in a circle | manji | frame | ring-medium | manji ×1 | 412 |
+| 1017 | `maru-ni-migi-manji` *variant* | 丸に右万字 | Right manji in a circle | manji | frame | ring-medium | manji ×1 | 412 |
 | 869 | `mitsu-kumiawase-manji-kuzushi` | 三つ組合せ卍崩し | Three joined loose manji | manji | arrangement | none | manji ×3 | 877 |
 | 305 | `yotsu-kumiai-manji` | 四つ組み合い万字 | Four joined manji | manji | arrangement | none | manji ×4 | 577 |
 | 108 | `yotsume-yui` | 四つ目結 | Four eyes | meyui | base | none | four-eyes ×4 | 637 |
