@@ -22,7 +22,8 @@ const onPage = (points: [number, number][]): Pt[] => points.map(([x, y]) => [CX 
 
 /**
  * A ring alone: the layout circle and a circle `weight` inside it, struck about the centre; the ring is the black between them.
- * The weights are the package's: a thread, a thin ring (a thirtieth of the diameter) and a medium one (0.087, measured).
+ * The weights are the package's: a thread, a thin ring (a thirtieth of the diameter), a medium one (0.087, measured) and a thick one
+ * (a quarter of the radius); 太輪 takes its own cell's weight.
  */
 const ringBuild = (c: Builder, weight: number): void => {
   c.guideCircle(C0, R);
@@ -116,6 +117,29 @@ export const futowa = defineCrest({
   },
   build(c) {
     ringBuild(c, R - FUTOWA_INNER);
+  },
+});
+
+export const namibutowa = defineCrest({
+  id: "namibutowa",
+  measured: "The package's thick ring, 24 of the 96 of the layout circle's radius (a quarter of the radius, an eighth of the diameter), the weight with which the 太輪に… crests frame their motifs (rule 6). It is the package's own ring weight, not a book measurement: the book's 太輪に… cells draw their framing band thinner (太ワニ一ッこま, frame 33, left page, first row, third column from the right), and no cell draws a ring alone at 24. The book's own 太輪 cell is broader, 43 of the 96 (0.22 of the diameter), and the package draws it at that weight as 太輪 futowa.",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: its rings alone are a thin ring and a thick one (細輪 and 太輪, frame 15, right page, second and fourth rows, fourth column from the right), and the book's 太輪 is broader than this crest's ring, 0.22 of the diameter (drawn in this package as 太輪 futowa). It is a plain geometric construction, the package's thick ring that crests such as 太輪に一つ駒 futowa-ni-hitotsu-koma and 太輪に提灯 futowa-ni-chochin frame their motifs with (rule 6).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の輪だけの図は細輪と太輪で（15コマ、右頁、二段目と四段目、右から四列目）、その太輪はこの紋より幅が広い図です（このパッケージの「太輪」）。同じ中心の円二つで作る簡単な作図で、「太輪に一つ駒」「太輪に提灯」などの紋が使う、このパッケージの太い輪です（ルール6）。",
+  },
+  name: { en: "Standard thick ring", ja: "並太輪" },
+  reading: "なみぶとわ",
+  romaji: "namibutowa",
+  frame: "none",
+  motifs: [{ motif: "plain-ring", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: [],
+  construction: {
+    en: "Two circles about the centre, the outer the layout circle and the inner struck 24 inside it, a quarter of the radius, an eighth of the diameter.",
+    ja: "同じ中心に円を二つ描きます。外側は割付の円、内側はそこから24内側の円で、幅は半径の4分の1、直径の8分の1です。",
+  },
+  build(c) {
+    ringBuild(c, RING_WEIGHT["ring-thick"]);
   },
 });
 
