@@ -35,8 +35,8 @@ export const itowa = defineCrest({
   id: "itowa",
   measured: "No picture of a thread ring alone was found, so the ring is the package's own thread weight, 2.4 of the 192 of the layout circle (an eightieth of the diameter), the thinnest of its rings: a line and not a band.",
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: its rings alone are a thin ring and a thick one (細輪 and 太輪, frame 15, right page, second and fourth rows, fourth column), and there is no thread ring alone. It is a plain geometric construction, the package's thread weight.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の輪だけの図は細輪と太輪で（15コマ、右頁、二段目と四段目、右から四列目）、糸輪だけの図はありません。同じ中心の円二つで作る簡単な作図で、このパッケージの糸輪の太さです。",
+    en: "No cell of its own in the 1892 crest book: it is compared with 細輪 and 太輪 (frame 15, right page, second and fourth rows, fourth column from the right), two of the book's rings drawn alone; the same page's 源氏輪, 陰輪 and 蛇の目輪 are rings alone too, but of other shapes, and there is no thread ring alone. It is a plain geometric construction, the package's thread weight.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。比べたのは、紋帳で輪だけを描いた図のうち、細輪と太輪です（15コマ、右頁、二段目と四段目、右から四列目）。同じ頁の源氏輪、陰輪、蛇の目輪も輪だけの図ですが、形のちがう輪です。糸輪だけの図はありません。同じ中心の円二つで作る簡単な作図で、このパッケージの糸輪の太さです。",
   },
   name: { en: "Thread ring", ja: "糸輪" },
   reading: "いとわ",
@@ -60,6 +60,10 @@ export const HOSOWA_INNER = 84;
 export const hosowa = defineCrest({
   id: "hosowa",
   measured: "Measured from its own cell in the 1892 crest book (frame 15, right page, second row, fourth column from the right: 細輪), the ring alone, printed in outline as two circles about one centre: the outer line 155.1 pixels out and the inner 136.1 (fitted to the middles of the printed lines, within 3 pixels everywhere), so the inner circle stands 0.877 of the outer. With the outer the layout circle (radius 96), the inner is 84 (84.2 measured), and the ring is 12 units wide, a sixteenth of the diameter of 192 (the cell's 0.061). That is the cell's own weight for the ring as a crest by itself. Rule 6's weights are for a ring that frames a motif, so they are not applied here: the 細輪に… crests, where a thin ring frames a motif, keep the package's thin ring (6.4 units wide, a thirtieth of the diameter), which is drawn alone as 標準細輪 hyojun-hosowa.",
+  note: {
+    en: "Redrawn from its own cell at the cell's weight: the two printed circles were fitted at 155.1 and 136.1 pixels from the centre (within 3 pixels everywhere), so the inner is 0.877 of the outer. With the outer on the layout circle of 96, the inner comes to 84.2, rounded to 84: a band 12 wide, a sixteenth of the diameter.",
+    ja: "紋帳の図そのものの太さで描き直しました。印刷された二つの円を、中心から155.1ピクセルと136.1ピクセルに合わせました（どの場所でもずれは3ピクセル以内）。内側の円は外側の0.877です。外の円を図の円（半径96）に合わせると、内側は84.2で、84に丸めました。輪の幅は12で、直径の16分の1です。",
+  },
   source: { ...SHINSEN_MONCHO, frame: 15, place: { en: "right page, second row, fourth column from the right: 細輪", ja: "右頁、二段目、右から四列目「細輪」" }, read: "2026-12-07", measured: true },
   name: { en: "Thin ring", ja: "細輪" },
   reading: "ほそわ",
@@ -79,10 +83,14 @@ export const hosowa = defineCrest({
 
 export const hyojunHosowa = defineCrest({
   id: "hyojun-hosowa",
-  measured: "The package's thin ring, 6.4 units wide on the layout circle's radius of 96 (a thirtieth of the diameter of 192), the weight with which the 細輪に… crests frame their motifs (rule 6). It is the package's own ring weight, not taken from a ring alone: the book's own 細輪 is broader, 12 units wide (a sixteenth of the diameter), and the package draws it at that weight as 細輪 hosowa. The book's 細丸 (frame 18, right page, first row, second column from the right: 細丸に二つ雁金) draws its framing ring as two lines 8.5 apart on a ring 285.5 across, 0.030 of its diameter, close to this weight.",
+  measured: "The package's thin ring, 6.4 units wide on the layout circle's radius of 96 (a thirtieth of the diameter of 192), the weight with which the 細輪に… crests frame their motifs (rule 6). It is the package's own ring weight, not taken from a ring alone: the book's own 細輪 is broader, 12 units wide (a sixteenth of the diameter), and the package draws it at that weight as 細輪 hosowa. The book's 細ワニ二羽かりがね (細輪に二羽雁金, two wild geese in a thin ring; frame 18, right page, first row, second column from the right) draws its framing ring as two lines 8.5 apart on a ring 285.5 across, 0.030 of its diameter, close to this weight.",
+  note: {
+    en: "The book's 細ワニ二羽かりがね (frame 18, right page, first row, second column from the right) draws its framing ring as two lines 8.5 pixels apart on a ring 285.5 pixels across, 0.030 of its diameter, close to this ring's weight.",
+    ja: "紋帳の「細ワニ二羽かりがね」（18コマ、右頁、一段目、右から二列目）の、紋を囲む輪は、直径285.5ピクセルで、8.5ピクセル離れた二本の線で描かれています。輪の幅は直径の0.030で、この紋の輪とほぼ同じ太さです。",
+  },
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: its rings alone are a thin ring and a thick one (細輪 and 太輪, frame 15, right page, second and fourth rows, fourth column from the right), and the book's 細輪 is broader than this crest's ring, a sixteenth of the diameter (drawn in this package as 細輪 hosowa). The book has no separate name for this width, so the name is a plain description. It is a plain geometric construction, the package's thin ring that crests such as 細輪に二つ袋 hosowa-ni-futatsu-fukuro frame their motifs with (rule 6), close to the framing ring of 細丸に二つ雁金 (frame 18, right page, first row, second column from the right), 0.030 of its diameter.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の輪だけの図は細輪と太輪で（15コマ、右頁、二段目と四段目、右から四列目）、その細輪は輪の幅が直径の16分の1あり、この紋より太い図です（このパッケージでは「細輪」として描いています）。紋帳には、この太さを表す別の名前もないため、この名前は太さを説明するためにつけました。同じ中心の円二つで作る簡単な作図で、「細輪に二つ袋」などの紋が輪に使う、このパッケージの細い輪の太さです（ルール6）。「細丸に二つ雁金」（18コマ、右頁、一段目、右から二列目）の輪も、幅が直径の0.030で、ほぼ同じ太さです。",
+    en: "No cell of its own in the 1892 crest book: it is compared with 細輪 and 太輪 (frame 15, right page, second and fourth rows, fourth column from the right), two of the book's rings drawn alone; the same page's 源氏輪, 陰輪 and 蛇の目輪 are rings alone too, but of other shapes, and the book's 細輪 is broader than this crest's ring, a sixteenth of the diameter (drawn in this package as 細輪 hosowa). The book has no separate name for this width, so the name is a plain description. It is a plain geometric construction, the package's thin ring that crests such as 細輪に二つ袋 hosowa-ni-futatsu-fukuro frame their motifs with (rule 6), close to the framing ring of 細ワニ二羽かりがね (細輪に二羽雁金; frame 18, right page, first row, second column from the right), 0.030 of its diameter.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。比べたのは、紋帳で輪だけを描いた図のうち、細輪と太輪です（15コマ、右頁、二段目と四段目、右から四列目）。同じ頁の源氏輪、陰輪、蛇の目輪も輪だけの図ですが、形のちがう輪です。紋帳の細輪は輪の幅が直径の16分の1あり、この紋より太い図です（このパッケージでは「細輪」として描いています）。紋帳には、この太さを表す別の名前もないため、この名前は太さを説明するためにつけました。同じ中心の円二つで作る簡単な作図で、「細輪に二つ袋」などの紋が輪に使う、このパッケージの細い輪の太さです（ルール6）。「細ワニ二羽かりがね」（現在の呼び名は細輪に二羽雁金。18コマ、右頁、一段目、右から二列目）の紋を囲む輪も、幅が直径の0.030で、ほぼ同じ太さです。",
   },
   name: { en: "Standard thin ring", ja: "標準細輪" },
   reading: "ひょうじゅんほそわ",
@@ -102,10 +110,10 @@ export const hyojunHosowa = defineCrest({
 
 export const chuwa = defineCrest({
   id: "chuwa",
-  measured: "The package's measured medium ring, 0.087 of the diameter at the median of fifteen ringed crests (16.8 of the 192), as docs/provenance.md says under Rings. The 1892 crest book's 中丸 (frame 18, right page, third row, second column from the right: 中丸に三つ雁金) draws its ring as two lines 14.5 apart on a ring 300.5 across, 0.048 of its diameter: narrower than the black ring of the crests as they are drawn today, and 1.6 times its 細丸.",
+  measured: "The package's measured medium ring, 0.087 of the diameter at the median of fifteen ringed crests (16.8 of the 192), as docs/provenance.md says under Rings. The 1892 crest book's 中三ッ雁金 (中三つ雁金, three wild geese in a medium ring; frame 18, right page, third row, second column from the right) draws its ring as two lines 14.5 apart on a ring 300.5 across, 0.048 of its diameter: narrower than the black ring of the crests as they are drawn today, and 1.6 times the thin ring of its 細ワニ二羽かりがね.",
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: its rings alone are a thin ring and a thick one (細輪 and 太輪, frame 15, right page, fourth column), and its medium ring 中丸 only holds a motif (中丸に三つ雁金, frame 18, right page, third row, second column from the right). It is a plain geometric construction, the package's medium ring (rule 6).",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の輪だけの図は細輪と太輪で（15コマ、右頁、右から四列目）、中丸は中に紋が入った図だけです（「中丸に三つ雁金」、18コマ、右頁、三段目、右から二列目）。同じ中心の円二つで作る簡単な作図で、このパッケージの中輪（ルール6）です。",
+    en: "No cell of its own in the 1892 crest book: it is compared with 細輪 and 太輪 (frame 15, right page, second and fourth rows, fourth column from the right), two of the book's rings drawn alone; the same page's 源氏輪, 陰輪 and 蛇の目輪 are rings alone too, but of other shapes, and its medium ring is drawn only round a motif (中三ッ雁金, 中三つ雁金; frame 18, right page, third row, second column from the right). It is a plain geometric construction, the package's medium ring (rule 6).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。比べたのは、紋帳で輪だけを描いた図のうち、細輪と太輪です（15コマ、右頁、二段目と四段目、右から四列目）。同じ頁の源氏輪、陰輪、蛇の目輪も輪だけの図ですが、形のちがう輪です。中くらいの輪は、紋を囲む形でしか描かれていません（「中三ッ雁金」。現在の表記は中三つ雁金。18コマ、右頁、三段目、右から二列目）。同じ中心の円二つで作る簡単な作図で、このパッケージの中輪（ルール6）です。",
   },
   name: { en: "Medium ring", ja: "中輪" },
   reading: "ちゅうわ",
@@ -150,8 +158,8 @@ export const hyojunFutowa = defineCrest({
   id: "hyojun-futowa",
   measured: "The package's thick ring, 24 units wide on the layout circle's radius of 96 (a quarter of the radius, an eighth of the diameter of 192), the weight with which the 太輪に… crests frame their motifs (rule 6). It is the package's own ring weight, not a book measurement: a 太輪に… cell of the book, for example 太ワニ一ッこま (frame 33, left page, first row, third column from the right), draws its framing band much narrower than either 24 or the 太輪 cell's 43, so 24 is not taken from it, and no cell draws a ring alone at 24. The book's own 太輪 cell is broader, 43 units wide (0.22 of the diameter), and the package draws it at that weight as 太輪 futowa.",
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: its rings alone are a thin ring and a thick one (細輪 and 太輪, frame 15, right page, second and fourth rows, fourth column from the right), and the book's 太輪 is broader than this crest's ring, 0.22 of the diameter (drawn in this package as 太輪 futowa). The book has no separate name for this width, so the name is a plain description. It is a plain geometric construction, the package's thick ring that crests such as 太輪に一つ駒 futowa-ni-hitotsu-koma and 太輪に提灯 futowa-ni-chochin frame their motifs with (rule 6).",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の輪だけの図は細輪と太輪で（15コマ、右頁、二段目と四段目、右から四列目）、その太輪は輪の幅が直径の0.22あり、この紋より太い図です（このパッケージでは「太輪」として描いています）。紋帳には、この太さを表す別の名前もないため、この名前は太さを説明するためにつけました。同じ中心の円二つで作る簡単な作図で、「太輪に一つ駒」「太輪に提灯」などの紋が輪に使う、このパッケージの太い輪の太さです（ルール6）。",
+    en: "No cell of its own in the 1892 crest book: it is compared with 細輪 and 太輪 (frame 15, right page, second and fourth rows, fourth column from the right), two of the book's rings drawn alone; the same page's 源氏輪, 陰輪 and 蛇の目輪 are rings alone too, but of other shapes, and the book's 太輪 is broader than this crest's ring, 0.22 of the diameter (drawn in this package as 太輪 futowa). The book has no separate name for this width, so the name is a plain description. It is a plain geometric construction, the package's thick ring that crests such as 太輪に一つ駒 futowa-ni-hitotsu-koma and 太輪に提灯 futowa-ni-chochin frame their motifs with (rule 6).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。比べたのは、紋帳で輪だけを描いた図のうち、細輪と太輪です（15コマ、右頁、二段目と四段目、右から四列目）。同じ頁の源氏輪、陰輪、蛇の目輪も輪だけの図ですが、形のちがう輪です。紋帳の太輪は輪の幅が直径の0.22あり、この紋より太い図です（このパッケージでは「太輪」として描いています）。紋帳には、この太さを表す別の名前もないため、この名前は太さを説明するためにつけました。同じ中心の円二つで作る簡単な作図で、「太輪に一つ駒」「太輪に提灯」などの紋が輪に使う、このパッケージの太い輪の太さです（ルール6）。",
   },
   name: { en: "Standard thick ring", ja: "標準太輪" },
   reading: "ひょうじゅんふとわ",

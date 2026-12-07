@@ -20,7 +20,7 @@ All notable changes to this project are written here. The format follows
 
 ### Fixed
 
-- **中輪 (`chuwa`) now names the correct column for 中丸に三つ雁金**: it is the second column from the right on frame 18's right page, not the third.
+- **中輪 (`chuwa`) now names the correct column for 中三ッ雁金 (中三つ雁金)**: it is the second column from the right on frame 18's right page, not the third.
 
 ## [1.10.0] - 2026-12-08
 
