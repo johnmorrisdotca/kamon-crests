@@ -39,6 +39,31 @@ export const hitotsuGoma = defineCrest({
   build: hitotsuGomaBuild,
 });
 
+/** How far 一つ独楽's top reaches from its centre, measured off the drawing. */
+const HITOTSU_GOMA_REACH = 94.66;
+
+export const maruNiHitotsuGoma = defineCrest({
+  id: "maru-ni-hitotsu-goma",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 33, where the book prints its spinning tops, has one, three and five tops but none in a ring; its one ringed こま, 太ワニ一ッこま (left page, first row, third column from the right), is a shogi piece (駒), not a top. The motif is the package's 一つ独楽 hitotsu-goma, measured from its cell, frame 33, left page, third row, third column from the right (一ッこま), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The top, which reaches 94.66 of the page's 96 from the centre, is scaled to 0.79 of the radius, so it meets the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の独楽が並ぶ33コマには、一つ、三つ、五つの独楽はありますが、輪に入った独楽はありません。輪に入った「こま」は「太ワニ一ッこま」（左頁、一段目、右から三列目）だけで、これは独楽ではなく将棋の駒です。図柄は、紋帳の33コマ、左頁、三段目、右から三列目の「一ッこま」から測った、このパッケージの「一つ独楽」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。中心から、頁の96に対して94.66まで届く独楽を、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。",
+  },
+  name: { en: "One spinning top in a circle", ja: "丸に一つ独楽" },
+  reading: "まるにひとつごま",
+  romaji: "maru ni hitotsu goma",
+  frame: "ring-medium",
+  motifs: hitotsuGoma.motifs,
+  families: [],
+  aliases: ["spinning top ring", "丸に一ッ独楽", "丸に独楽"],
+  construction: { en: "The spinning top scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "一つ独楽を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: hitotsuGoma.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / HITOTSU_GOMA_REACH);
+    hitotsuGoma.build(c);
+  },
+});
+
 export const mitsuGoma = defineCrest({
   id: "mitsu-goma",
   name: { en: "Three spinning tops", ja: "三つ独楽" },

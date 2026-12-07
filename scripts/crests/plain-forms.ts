@@ -492,3 +492,28 @@ export const maruNiHidariManji = defineCrest({
     manjiBuild(c, "manji", inner, 1, 7.5 / 55.7);
   },
 });
+
+export const maruNiMigiManji = defineCrest({
+  id: "maru-ni-migi-manji",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 30, where the book prints its manji, rings the left manji upright (丸にまんじ, right page, first row, first column from the right) and on its corner (丸に角立まんじ), and has a knotted manji in a thread ring (糸に結まんじ) and a manji whose arms run out to a circle (まんじ丸), both other designs; the right manji in a ring is not there. It is the package's 丸に左万字 maru-ni-hidari-manji, measured from 丸にまんじ, mirrored about the upright line through the centre, as the package's 右万字 migi-manji mirrors the left manji of frame 29 (左まんぢ, left page, fourth row, fourth column from the right): the same ring, cells and slits. Its corners stand on the ring's inner edge, as in that cell and in 丸に左万字, so the white inside the ring (rule 6) is not kept here.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の万字が並ぶ30コマには、まっすぐ立った左万字を輪に入れた図（「丸にまんじ」、右頁、一段目、右から一列目）と、角を立てた左万字を輪に入れた図（「丸に角立まんじ」）があります。糸輪に結んだ万字（「糸に結まんじ」）と、腕が円まで伸びた万字（「まんじ丸」）もありますが、どちらも別の形です。輪に入った右万字はありません。この紋は、その「丸にまんじ」のコマから測った、このパッケージの「丸に左万字」を、中心を通る縦の線で左右反転したものです。このパッケージの「右万字」が、29コマの「左まんぢ」（左頁、四段目、右から四列目）を左右反転しているのと同じやり方です。輪、マス目、すき間は同じです。角は、そのコマと「丸に左万字」のとおり輪の内側の縁に置くので、ここでは輪の内側の白（ルール6）を残しません。",
+  },
+  note: MANJI_NOTE,
+  source: { ...SHINSEN_MONCHO, frame: 30, place: { en: "right page, first row, first column counted from the right: 丸にまんじ, turned the other way (measured, and drawn with compass and ruler)", ja: "右頁、一段目、右から一列目「丸にまんじ」を左右反転（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
+  name: { en: "Right manji in a circle", ja: "丸に右万字" },
+  reading: "まるにみぎまんじ",
+  romaji: "maru ni migi manji",
+  frame: "ring-medium",
+  motifs: maruNiHidariManji.motifs,
+  families: [],
+  aliases: ["丸に右卍", "ringed right manji"],
+  construction: {
+    en: "The left manji in a circle turned the other way: the same ring, cells and slits, mirrored, so the top arm bends right. Every line is ruled in place.",
+    ja: "丸に左万字を左右反転した形です。輪もマス目もすき間も同じで、いちばん上の腕が右に曲がります。直線はどれもその場で引きます。",
+  },
+  build(c) {
+    const inner = c.ring("ring-medium");
+    manjiBuild(c, "manji", inner, -1, 7.5 / 55.7);
+  },
+});
