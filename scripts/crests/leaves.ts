@@ -305,6 +305,33 @@ export const momiji = defineCrest({
   },
 });
 
+/** How far 紅葉's lobes and stalk reach from the centre, in the page's units, as the plain crest draws them with its reach at 96. */
+const MOMIJI_REACH = 97.64;
+
+export const maruNiMomiji = defineCrest({
+  id: "maru-ni-momiji",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: its related cells are in frames 44 and 45, where the book prints its maples: the maple leaf alone (紅葉, frame 44, left page, third row, fourth column from the right), three leaves in a ring (丸に三ッ紅葉, the same page, fourth row, third column from the right), three leaves in a thread ring (糸に三ッもみぢ, the same page, second row, fourth column from the right) and maple boughs in a ring (楓枝丸, frame 45, right page, third row, first column from the right). The leaf is the package's 紅葉 momiji, measured from that 紅葉 cell, unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). Its lobes and stalk, which reach 97.6 of the page's 96 from the centre, are scaled to 0.79 of the radius, so they meet the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。近い図は、紋帳の紅葉が並ぶ44コマと45コマにある、紅葉一枚の図（「紅葉」、44コマ、左頁、三段目、右から四列目）、輪に三枚の紅葉を入れた図（「丸に三ッ紅葉」、同じ頁、四段目、右から三列目）、糸輪に三枚の紅葉を入れた図（「糸に三ッもみぢ」、同じ頁、二段目、右から四列目）、輪に紅葉の枝を入れた図（「楓枝丸」、45コマ、右頁、三段目、右から一列目）です。葉は、紋帳の「紅葉」のコマから測った、このパッケージの「紅葉」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。中心から、頁の96に対して97.6まで届く裂片と茎を、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。",
+  },
+  name: { en: "Maple leaf in a circle", ja: "丸に紅葉" },
+  reading: "まるにもみじ",
+  romaji: "maru ni momiji",
+  frame: "ring-medium",
+  motifs: [{ motif: "maple", count: 7, arrangement: "radial" }],
+  families: [],
+  aliases: ["丸に楓", "maru ni kaede"],
+  construction: {
+    en: "The maple leaf of seven pointed lobes on its broad stalk, scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.",
+    ja: "先のとがった七つの裂片と幅の広い茎の紅葉を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。",
+  },
+  source: momiji.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    momijiBuild(c, "maple", (R * (inner - RING_GAP)) / MOMIJI_REACH);
+  },
+});
+
 export const tsuta = defineCrest({
   id: "tsuta",
   measured: "The つた of the 1892 crest book (frame 22, right page, row 4, column 4 from the right), measured as numbers only, in units of half the leaf's width. The leaf is 1.15 times as wide as it is tall. The small ring where the veins meet stands 0.22 above the middle and is 0.2 across. The lobe that points down reaches 0.87 below the middle and is as wide as half the leaf; the side lobes are 0.85 tall; the two upper lobes reach 0.87 above the middle and meet in a notch 0.74 up the axis. The book draws the leaf in outline, with an uneven wavy edge and five to seven fine veins a side in each lobe. Ours is solid, as a crest is worn: every scallop of the edge is an arc of a circle on a grid point, each lobe has three veins a side or fewer, and the left half is the right half mirrored. A Wikimedia Commons picture of 蔦 (Japanese crest Tuta.svg) was read for comparison only: the same five lobes, ring and overlaps, three veins a side in the lower lobe, and a leaf about 1.25 times as wide as it is tall.",
