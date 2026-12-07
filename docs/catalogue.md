@@ -1,6 +1,6 @@
 # The catalogue
 
-1021 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1022 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -128,6 +128,7 @@
 | 980 | `maru-ni-yae-kikyo` *variant* | 丸に八重桔梗 | Double balloon flower in a circle | kikyo | frame | ring-medium | bellflower ×10 | 2590 |
 | 291 | `kikyo-bishi` | 桔梗菱 | Balloon flower lozenge | kikyo | arrangement | none | bellflower ×2 | 2370 |
 | 170 | `ken-kikyo` | 剣桔梗 | Sword balloon flower | kikyo | combination | none | bellflower ×5, sword ×5 | 2310 |
+| 1023 | `maru-ni-ken-kikyo` *variant* | 丸に剣桔梗 | Sword balloon flower in a circle | kikyo | frame | ring-medium | bellflower ×5, sword ×5 | 2479 |
 | 313 | `kikyo-cho` | 桔梗蝶 | Balloon flower butterfly | kikyo | combination | none | bellflower ×5, butterfly ×1 | 2052 |
 | 286 | `kokumochi-kikyo` | 石持ち桔梗 | Bellflower on a black disc | kikyo | combination | none | bellflower ×5, black-disc ×1 | 1704 |
 | 164 | `toki-kikyo` | 土岐桔梗 | Toki balloon flower | kikyo | house | none | bellflower ×5 | 1682 |

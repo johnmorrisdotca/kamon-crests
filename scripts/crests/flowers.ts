@@ -2,6 +2,7 @@
 import { C0, CX, CY, Path, bearing, circle, polar } from "../construct/geo.ts";
 import type { Pt } from "../construct/geo.ts";
 import { RING_GAP, WEIGHT } from "../construct/builder.ts";
+import { R } from "../construct/geo.ts";
 import { DEG, disc, onPage, toPath } from "../construct/compass.ts";
 import type { Placing, V } from "../construct/compass.ts";
 import { katabamiBuild as katabami3, kenKikyoBuild, kenKatabamiBuild, kikyoBuild as kikyo5, sakuraBuild as sakura5, yaeKikyoBuild, yaseKikyoBuild } from "./drawn/plain.ts";
@@ -326,6 +327,30 @@ export const kenKikyo = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 40, place: { en: "right page, fourth row, fourth column from the right: 剣ききやう", ja: "右頁、四段目、右から四列目「剣ききやう」" }, read: "2026-11-25", measured: true },
   build(c) {
     kenKikyoBuild(c, 96);
+  },
+});
+
+export const maruNiKenKikyo = defineCrest({
+  id: "maru-ni-ken-kikyo",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the motif is the package's 剣桔梗 (ken-kikyo), drawn from frame 40, right page, fourth row, fourth column from the right: 釼ききやう. In the plain drawing, the tips of the five petals are farthest from the centre, at 96 page units. The motif is scaled by 75.7 / 96 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units, leaving 3.5 units of white at the farthest points.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は40コマ、右頁、四段目、右から四列目の「釼ききやう」から描いた、このパッケージの「剣桔梗」です。輪のない絵で中心からいちばん遠いのは五枚の花びらの先で、その距離は図の単位で96です。図柄を75.7÷96倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2で、図柄のいちばん外まで3.5の白いすき間を残します。",
+  },
+  name: { en: "Sword balloon flower in a circle", ja: "丸に剣桔梗" },
+  reading: "まるにけんききょう",
+  romaji: "maru ni ken kikyō",
+  frame: "ring-medium",
+  motifs: kenKikyo.motifs,
+  families: [],
+  construction: {
+    en: "A medium ring encloses the sword balloon flower. The five sword points stay between the petals and finish just inside the petal tips.",
+    ja: "「剣桔梗」を中輪の中に収めます。五つの剣先は花びらの間にあり、花びらの先より少し内側に収まります。",
+  },
+  source: kenKikyo.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / R);
+    kenKikyo.build(c);
   },
 });
 

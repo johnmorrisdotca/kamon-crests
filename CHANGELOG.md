@@ -16,6 +16,8 @@ All notable changes to this project are written here. The format follows
 
 - **丸に菊一 (`maru-ni-kiku-ichi`), a variant.** 菊一 (frame 39, きく一) in the package's medium ring. In the scaled motif, the two lower outside corners of the bar reach the white inside the ring.
 
+- **丸に剣桔梗 (`maru-ni-ken-kikyo`), a variant.** 剣桔梗 (frame 40, 釼ききやう) in the package's medium ring. In the scaled motif, the tips of the five petals reach the white inside the ring.
+
 ## [1.16.0] - 2026-12-08
 
 ### Added
