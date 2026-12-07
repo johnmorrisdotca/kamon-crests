@@ -1053,6 +1053,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kiku-ichi` name | 菊一 (きくいち) | Chrysanthemum and bar |
 | `kiku-ichi` construction | 先の丸い花びら九枚で菊の上半分を作ります。その下に、両端が少し広がり、角に小さな弧のある横一文字を置きます。 | Nine rounded petals form the top half of a chrysanthemum. Below is a horizontal brushstroke with slightly flared ends and small corner arcs. |
 | `kiku-ichi` source, place | 左頁、二段目、右から三列目「きく一」 | left page, second row, third column from the right: きく一 |
+| `maru-ni-kiku-ichi` name | 丸に菊一 (まるにきくいち) | Chrysanthemum and bar in a circle |
+| `maru-ni-kiku-ichi` construction | 「菊一」を中輪の中に収めます。半菊と横棒の間には、輪のない絵と同じように白いすき間を残します。 | A medium ring encloses the chrysanthemum and bar. The half chrysanthemum and the bar remain separated by white. |
+| `maru-ni-kiku-ichi` source, place | 左頁、二段目、右から三列目「きく一」 | left page, second row, third column from the right: きく一 |
+| `maru-ni-kiku-ichi` variant source | 1892年の紋帳に、この紋そのものの図はありません。図柄は39コマ、左頁、二段目、右から三列目の「きく一」から描いた、このパッケージの「菊一」です。輪のない絵で中心からいちばん遠いのは横棒の左右の下の角で、その距離は図の単位で93.81です。図柄を75.7÷93.81倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2で、図柄のいちばん外まで3.5の白いすき間を残します。 | No cell of its own in the 1892 crest book: the motif is the package's 菊一 (kiku-ichi), drawn from frame 39, left page, second row, third column from the right: きく一. In the plain drawing, the two lower outside corners of the bar are farthest from the centre, at 93.81 page units. The motif is scaled by 75.7 / 93.81 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units, leaving 3.5 units of white at the farthest points. |
 | `kiku-sui` name | 菊水 (きくすい) | Chrysanthemum on water |
 | `kiku-sui` construction | 水の上に菊の半分を見せます。花びらの先は、花びらの両側に定規で引いた直線に接する円弧で丸くします。水の帯は半円を描いて折り返し、重なるところには白いすき間を空けます。 | Half a chrysanthemum rises above the water. The rounded ends touch the ruled sides of each petal. Solid bands of water double back around half circles, with white gaps at the crossings. |
 | `kiku-sui` source, place | 左頁、三段目、右から四列目「きく水」 | left page, third row, fourth column from the right: きく水 |

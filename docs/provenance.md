@@ -1893,6 +1893,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 43 guides, 11 shapes, 61 steps.
 
+## Chrysanthemum and bar in a circle · 丸に菊一 (`maru-ni-kiku-ichi`)
+
+A medium ring encloses the chrysanthemum and bar. The half chrysanthemum and the bar remain separated by white.
+
+「菊一」を中輪の中に収めます。半菊と横棒の間には、輪のない絵と同じように白いすき間を残します。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 39, left page, second row, third column from the right: きく一 (左頁、二段目、右から三列目「きく一」); public domain (保護期間満了); read 2026-11-26.
+
+Variant: No cell of its own in the 1892 crest book: the motif is the package's 菊一 (kiku-ichi), drawn from frame 39, left page, second row, third column from the right: きく一. In the plain drawing, the two lower outside corners of the bar are farthest from the centre, at 93.81 page units. The motif is scaled by 75.7 / 93.81 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units, leaving 3.5 units of white at the farthest points. (1892年の紋帳に、この紋そのものの図はありません。図柄は39コマ、左頁、二段目、右から三列目の「きく一」から描いた、このパッケージの「菊一」です。輪のない絵で中心からいちばん遠いのは横棒の左右の下の角で、その距離は図の単位で93.81です。図柄を75.7÷93.81倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2で、図柄のいちばん外まで3.5の白いすき間を残します。)
+
+45 guides, 12 shapes, 67 steps.
+
 ## Chrysanthemum on water · 菊水 (`kiku-sui`)
 
 Half a chrysanthemum rises above the water. The rounded ends touch the ruled sides of each petal. Solid bands of water double back around half circles, with white gaps at the crossings.

@@ -14,6 +14,8 @@ All notable changes to this project are written here. The format follows
 
 - **丸に重ね三階菱 (`maru-ni-kasane-sangai-bishi`), a variant.** 重ね三階菱 (frame 43, 重ね三がいひし) in the package's medium ring. In the scaled motif, the side corners of the lowest lozenge reach the white inside the ring.
 
+- **丸に菊一 (`maru-ni-kiku-ichi`), a variant.** 菊一 (frame 39, きく一) in the package's medium ring. In the scaled motif, the two lower outside corners of the bar reach the white inside the ring.
+
 ## [1.16.0] - 2026-12-08
 
 ### Added

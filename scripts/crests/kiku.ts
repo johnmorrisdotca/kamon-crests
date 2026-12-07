@@ -282,6 +282,33 @@ export const kikuIchi = defineCrest({
   },
 });
 
+/** Radial reach of the two lower outside corners of the bar in the plain drawing, in page units. */
+const KIKU_ICHI_REACH = 93.81;
+
+export const maruNiKikuIchi = defineCrest({
+  id: "maru-ni-kiku-ichi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the motif is the package's 菊一 (kiku-ichi), drawn from frame 39, left page, second row, third column from the right: きく一. In the plain drawing, the two lower outside corners of the bar are farthest from the centre, at 93.81 page units. The motif is scaled by 75.7 / 93.81 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units, leaving 3.5 units of white at the farthest points.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は39コマ、左頁、二段目、右から三列目の「きく一」から描いた、このパッケージの「菊一」です。輪のない絵で中心からいちばん遠いのは横棒の左右の下の角で、その距離は図の単位で93.81です。図柄を75.7÷93.81倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2で、図柄のいちばん外まで3.5の白いすき間を残します。",
+  },
+  name: { en: "Chrysanthemum and bar in a circle", ja: "丸に菊一" },
+  reading: "まるにきくいち",
+  romaji: "maru ni kiku ichi",
+  frame: "ring-medium",
+  motifs: kikuIchi.motifs,
+  families: [],
+  construction: {
+    en: "A medium ring encloses the chrysanthemum and bar. The half chrysanthemum and the bar remain separated by white.",
+    ja: "「菊一」を中輪の中に収めます。半菊と横棒の間には、輪のない絵と同じように白いすき間を残します。",
+  },
+  source: kikuIchi.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / KIKU_ICHI_REACH);
+    kikuIchi.build(c);
+  },
+});
+
 export const mitsuWariGiku = defineCrest({
   id: "mitsu-wari-giku",
   name: { en: "Three split chrysanthemums", ja: "三つ割り菊" },
