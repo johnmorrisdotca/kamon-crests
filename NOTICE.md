@@ -458,6 +458,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 丸に梨の切り口 (`maru-ni-nashi-no-kiriguchi`) was measured from frame 24 of the 1892 crest book (right page, third row, first column from the right).
 
+梨の花 (`nashi-no-hana`) was measured from frame 24 of the 1892 crest book (right page, fourth row, first column from the right, 梨の花).
+
 五つ瓢箪 (`itsutsu-hyotan`) was measured from frame 44 of the 1892 crest book (right page, first row, third column from the right).
 
 丸に瓢箪 (`maru-ni-hyotan`) was measured from frame 44 of the 1892 crest book (right page, fourth row, third column from the right).

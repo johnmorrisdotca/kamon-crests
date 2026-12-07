@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **梨の花 (`nashi-no-hana`), the pear blossom,** drawn from its own cell in frame 24 of the 1892 crest book (right page, fourth row, first column from the right, 梨の花): six petals of three round lobes each, parted by deep inlets with round ends.
+
 ### Changed
 
 - **三階菱 (`sangai-bishi`) is redrawn from the book's three-storey lozenges.** The book has no cell for it alone; it is now one of the three of 三ッもり三がいひし (frame 43, left page, fourth row, first column from the right), each number the mean of the three. The lowest storey is only a little wider than the middle one, as the book draws it, and each lozenge's corners are struck with circles on its own level line and the upright line. Before, its storeys were measured from present-day pictures. It stays a variant.

@@ -3555,6 +3555,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 55 guides, 1 shapes, 66 steps.
 
+## Pear blossom · 梨の花 (`nashi-no-hana`)
+
+Six petals stand round the centre, turned by equal sixths. Each petal is a round middle lobe between two side lobes, and deep inlets with round ends part the petals. A round heart closes the middle.
+
+六枚の花びらを、中心のまわりに六等分の角度で回して置きます。花びらは、まん中の丸いふくらみと、その左右のふくらみでできています。花びらの間は、奥が丸い深い切れ込みで分けます。まん中は丸でふさぎます。
+
+Measured: Read from its own cell, in the print's pixels from the blossom's centre: the print is one outline, so the blossom is black out to the middle of that line. The print's six petals point 1 degree anticlockwise of the top and of each sixth after it, and their tips lie 153 to 169 pixels out; they are set at exactly equal sixths, upright, and their twelve halves were laid on one another and the mean read (rule 16). The middle lobe reaches 159.7 pixels, so 96/159.7 of a unit to a pixel. The middle lobe is a circle of 20 on the petal's axis, 139.7 out. Each side lobe is a circle of 26.4 centred 39.1 across and 124.5 up; where it turns down into the inlet, 45 degrees clockwise from the top about its own centre (22 degrees from the petal's axis about the blossom's centre), a smaller circle of 16.35 inside it takes over, touching it there, and a ruled line touching that circle runs down to the inlet's round end, a circle of 13 centred 114 out on the line 30 degrees from the petal's axis. So the inlet is 19 wide at its neck and 26 across its round end, and its bottom is 101 out, 59 short of the tips, as the mean of the print's twelve. The print's inlets lean a few degrees off their lines, all the same way, and the two walls of an inlet differ by up to 6 pixels; each petal is drawn exactly symmetric and the inlets on their lines. A round heart of 101, the inlets' depth, closes the middle under the petals.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, fourth row, first column from the right: 梨の花 (右頁、四段目、右から一列目「梨の花」); public domain (保護期間満了); read 2026-12-08.
+
+17 guides, 7 shapes, 30 steps.
+
 ## Pear cross-section in a circle · 丸に梨の切り口 (`maru-ni-nashi-no-kiriguchi`)
 
 The eight-lobed cut pear and its round centre sit inside a ring.

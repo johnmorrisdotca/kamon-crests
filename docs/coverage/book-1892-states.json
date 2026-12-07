@@ -3095,7 +3095,10 @@
       "status": "missing"
     },
     "24-R-4-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "nashi-no-hana"
+      ]
     },
     "24-R-4-2": {
       "status": "missing"
@@ -6649,8 +6652,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 893,
-      "missing": 322,
+      "drawn": 894,
+      "missing": 321,
       "held": 81
     },
     "frames": {
@@ -6770,8 +6773,8 @@
       },
       "24": {
         "cells": 32,
-        "drawn": 20,
-        "missing": 10,
+        "drawn": 21,
+        "missing": 9,
         "held": 2
       },
       "25": {
@@ -7126,8 +7129,8 @@
       },
       "24R": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 8,
+        "drawn": 9,
+        "missing": 7,
         "held": 0
       },
       "24L": {
