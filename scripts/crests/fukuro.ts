@@ -1,6 +1,7 @@
+import { RING_GAP } from "../construct/builder.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { chuwaNiTachiFukuroBuild } from "./drawn/chuwa-ni-tachi-fukuro.ts";
-import { fukuroBuild, hosowaNiFutatsuFukuroBuild, itowaNiKakuFukuroBuild } from "./drawn/fukuro.ts";
+import { PAIRED_BAG_REACH, futatsuFukuroBuild, fukuroBuild, hosowaNiFutatsuFukuroBuild, itowaNiKakuFukuroBuild } from "./drawn/fukuro.ts";
 import { defineCrest } from "./util.ts";
 
 export const fukuro = defineCrest({
@@ -37,6 +38,26 @@ export const hosowaNiFutatsuFukuro = defineCrest({
   measured: "The two opposed pouches nearly meet at their rounded bellies. The crop gives the frame about one sixteenth of its radius. The drawing balances the opposed bags and the curled corners on their mouths.",
   source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "left page, first row, second column from the right: 細ワニ二ッ袋", ja: "左頁、一段目、右から二列目「細ワニ二ッ袋」" }, read: "2026-11-26", measured: true },
   build: hosowaNiFutatsuFukuroBuild,
+});
+
+export const maruNiFutatsuFukuro = defineCrest({
+  id: "maru-ni-futatsu-fukuro",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 32, where the book prints its bags, has the two bags only in a thin ring (細ワニ二ッ袋, left page, first row, second column from the right), not in a medium ring. The bags are that cell's, as the package's 細輪に二つ袋 hosowa-ni-futatsu-fukuro draws them, unchanged but for their size; the thin ring is replaced by the package's medium ring with the package's white inside it (rule 6), and the flaps' shoulders, the bags' farthest points, reach 0.79 of the radius, the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の袋が並ぶ32コマには、細輪に入った二つ袋（「細ワニ二ッ袋」、左頁、一段目、右から二列目）はありますが、中輪に入ったものはありません。袋は、このパッケージの「細輪に二つ袋」が描くその図の袋で、大きさだけを変えています。細輪をこのパッケージの中輪（ルール6）に替え、輪の内側の白を残して、いちばん遠い袋口の肩が半径の0.79倍、輪の内側の白に届くようにしています。",
+  },
+  name: { en: "Two bags in a circle", ja: "丸に二つ袋" },
+  reading: "まるにふたつふくろ",
+  romaji: "maru ni futatsu fukuro",
+  frame: "ring-medium",
+  motifs: hosowaNiFutatsuFukuro.motifs,
+  families: [],
+  aliases: ["two bags in a ring", "丸に二ッ袋"],
+  construction: { en: "The two bags of the thin-ringed crest, set in a ring about a tenth of the diameter thick, a narrow gap inside it.", ja: "細輪に二つ袋と同じ二つの袋を、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。" },
+  source: hosowaNiFutatsuFukuro.source,
+  build(c) {
+    futatsuFukuroBuild(c, (c.ring("ring-medium") - RING_GAP) / PAIRED_BAG_REACH);
+  },
 });
 
 export const itowaNiKakuFukuro = defineCrest({
