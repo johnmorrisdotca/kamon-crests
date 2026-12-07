@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Two circles about the centre, the outer the layout circle and the inner struck 43 inside it, a little more than half the outer's radius: a broad band, as the book's cell draws it. This is the ring as a crest by itself; a thick ring that frames a motif keeps the package's lighter weight.","ja":"同じ中心に円を二つ描きます。外側は割付の円、内側はそこから43内側の円で、半径は外の円の半分より少し大きくなります。紋帳の図のとおり、幅の広い帯になります。これは輪だけの紋で、模様を囲む太輪には、パッケージの細めの太さを使います。"};
+const description: { en: string; ja: string } = {"en":"Two circles about the centre, the outer the layout circle and the inner struck 43 inside it, a little more than half the outer's radius: a broad band, as the book's cell draws it. This is the ring as a crest by itself; a thick ring that frames a motif keeps the package's lighter weight (標準太輪 hyojun-futowa).","ja":"同じ中心に円を二つ描きます。外側は割付の円、内側はそこから43内側の円で、半径は外の円の半分より少し大きくなります。紋帳の図のとおり、幅の広い帯になります。これは輪だけの紋です。模様を囲む太輪には、このパッケージの、もっと細い輪（標準太輪）を使います。"};
 
 export default construction;
 export { construction, description };

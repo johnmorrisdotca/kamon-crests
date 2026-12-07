@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 - **標準細輪 (`hyojun-hosowa`), standard thin ring, a variant.** The ring alone at the package's thin-ring weight, a thirtieth of the diameter, the ring that frames the motif of the 細輪に… crests. The 1892 crest book's own 細輪 is broader, a sixteenth of the diameter, and 細輪 (`hosowa`) is now drawn at that width. The book has no separate name for this width, so the name is a plain description.
 
+- **標準太輪 (`hyojun-futowa`), standard thick ring, a variant.** The ring alone at the package's thick-ring weight, a quarter of the radius, the ring that frames the motif of the 太輪に… crests. The 1892 crest book's own 太輪 is broader, 0.22 of the diameter, and is drawn at that width as 太輪 (`futowa`). The book has no separate name for this width, so the name is a plain description.
+
 ### Changed
 
 - **細輪 (`hosowa`) is redrawn from its own cell** in frame 15 of the 1892 crest book (細輪, right page, second row, fourth column from the right): the band is 12 of the 96 radius, a sixteenth of the diameter, as the print's two circles stand, in place of the package's thin-ring weight (a thirtieth), which it had only been compared with. That lighter ring is now the variant 標準細輪 (`hyojun-hosowa`); the 細輪に… crests keep it for their frames.
