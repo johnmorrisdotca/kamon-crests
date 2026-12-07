@@ -32,6 +32,8 @@ All notable changes to this project are written here. The format follows
 
 - **丸に稲妻菱 (`maru-ni-inazumabishi`), a variant.** 稲妻菱 (frame 6, 稲妻菱) in the package's medium ring. In the scaled motif, the left and right tips of the lozenge reach the white inside the ring.
 
+- **丸に隅立て稲妻 (`maru-ni-sumitate-inazuma`), a variant.** 隅立て稲妻 (frame 6, 角立いなづま) in the package's medium ring. In the scaled motif, the four corners of the corner-up square reach the white inside the ring.
+
 ## [1.16.0] - 2026-12-08
 
 ### Added

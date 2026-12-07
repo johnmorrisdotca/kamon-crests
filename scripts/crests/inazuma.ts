@@ -65,6 +65,30 @@ export const sumitateInazuma = defineCrest({
   build: cornerUpLightning,
 });
 
+export const maruNiSumitateInazuma = defineCrest({
+  id: "maru-ni-sumitate-inazuma",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the motif is the package's 隅立て稲妻 (sumitate-inazuma), drawn from frame 6, left page, fourth row, second column from the right: 角立いなづま. In the plain drawing, the four corners of the corner-up square are farthest from the centre, at 96 page units. The motif is scaled by 75.7 / 96 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units, leaving 3.5 units of white at the farthest points.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は6コマ、左頁、四段目、右から二列目の「角立いなづま」から描いた、このパッケージの「隅立て稲妻」です。輪のない絵で中心からいちばん遠いのは隅で立てた正方形の四つの角で、その距離は図の単位で96です。図柄を75.7÷96倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2で、図柄のいちばん外まで3.5の白いすき間を残します。",
+  },
+  name: { en: "Lightning square on its corner in a circle", ja: "丸に隅立て稲妻" },
+  reading: "まるにすみたていなずま",
+  romaji: "maru ni sumitate inazuma",
+  frame: "ring-medium",
+  motifs: sumitateInazuma.motifs,
+  families: [],
+  construction: {
+    en: "A medium ring encloses the lightning square on its corner. The square stays on point, with the narrower inner return and hook of the plain drawing.",
+    ja: "「隅立て稲妻」を中輪の中に収めます。正方形を隅で立てた向きと、内側で細くなる帯とかぎ形を保ちます。",
+  },
+  source: sumitateInazuma.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / R);
+    sumitateInazuma.build(c);
+  },
+});
+
 export const rokkakuInazuma = defineCrest({
   id: "rokkaku-inazuma",
   name: { en: "Hexagonal lightning", ja: "六角稲妻" },
