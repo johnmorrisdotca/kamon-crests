@@ -1,6 +1,6 @@
 # The catalogue
 
-1024 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1025 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -75,6 +75,7 @@
 | 739 | `mitsuba-kaji-no-ha` | 三つ梶の葉 | Three paper-mulberry leaves | kaji | count | none | paper-mulberry ×3 | 10847 |
 | 150 | `maru-ni-kaji-no-ha` | 丸に梶の葉 | Paper-mulberry leaf in a circle | kaji | frame | ring-medium | paper-mulberry ×1 | 3840 |
 | 738 | `daki-kaji-no-ha` | 抱き梶の葉 | Embracing paper-mulberry leaves | kaji | arrangement | none | paper-mulberry ×2 | 8449 |
+| 1026 | `maru-ni-daki-kaji-no-ha` *variant* | 丸に抱き梶の葉 | Embracing paper-mulberry leaves in a circle | kaji | frame | ring-medium | paper-mulberry ×2 | 8512 |
 | 745 | `hosowa-ni-mitsu-kaji` | 細輪に三つ梶 | Three paper-mulberry leaves in a thin ring | kaji | arrangement | ring-thin | paper-mulberry ×3 | 11097 |
 | 11 | `mitsu-gashiwa` | 三つ柏 | Three oak leaves | kashiwa | base | none | oak ×3 | 11757 |
 | 400 | `imo-kashiwa` | いも柏 | Three small-scaled oak leaves | kashiwa | form | none | oak ×3 | 6174 |

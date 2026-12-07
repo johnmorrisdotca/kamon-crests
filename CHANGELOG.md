@@ -22,6 +22,8 @@ All notable changes to this project are written here. The format follows
 
 - **丸に隅立て井筒 (`maru-ni-sumitate-izutsu`), a variant.** 隅立て井筒 (frame 6, 角立いづつ) in the package's medium ring. In the scaled motif, the eight outside corners of the four rail ends reach the white inside the ring.
 
+- **丸に抱き梶の葉 (`maru-ni-daki-kaji-no-ha`), a variant.** 抱き梶の葉 (frame 17, 抱きかぢのは) in the package's medium ring. In the scaled motif, the lower outside curves of the two leaves reach the white inside the ring.
+
 ## [1.16.0] - 2026-12-08
 
 ### Added
