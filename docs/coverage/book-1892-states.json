@@ -5079,7 +5079,7 @@
       ]
     },
     "36-R-4-4": {
-      "status": "held"
+      "status": "missing"
     },
     "36-L-1-1": {
       "status": "drawn",
@@ -5126,7 +5126,8 @@
     "36-L-3-3": {
       "status": "drawn",
       "crestIds": [
-        "tachi-aoi"
+        "tachi-aoi",
+        "maru-ni-tachi-aoi"
       ]
     },
     "36-L-3-4": {
@@ -6277,7 +6278,8 @@
     "43-L-4-1": {
       "status": "drawn",
       "crestIds": [
-        "mitsumori-sangai-bishi"
+        "mitsumori-sangai-bishi",
+        "sangai-bishi"
       ]
     },
     "43-L-4-2": {
@@ -6535,7 +6537,7 @@
       ]
     },
     "45-R-4-1": {
-      "status": "held"
+      "status": "missing"
     },
     "45-R-4-2": {
       "status": "drawn",
@@ -6648,8 +6650,8 @@
     "totals": {
       "cells": 1296,
       "drawn": 893,
-      "missing": 320,
-      "held": 83
+      "missing": 322,
+      "held": 81
     },
     "frames": {
       "5": {
@@ -6841,8 +6843,8 @@
       "36": {
         "cells": 32,
         "drawn": 20,
-        "missing": 10,
-        "held": 2
+        "missing": 11,
+        "held": 1
       },
       "37": {
         "cells": 32,
@@ -6895,8 +6897,8 @@
       "45": {
         "cells": 32,
         "drawn": 27,
-        "missing": 4,
-        "held": 1
+        "missing": 5,
+        "held": 0
       }
     },
     "pages": {
@@ -7269,8 +7271,8 @@
       "36R": {
         "cells": 16,
         "drawn": 13,
-        "missing": 2,
-        "held": 1
+        "missing": 3,
+        "held": 0
       },
       "36L": {
         "cells": 16,
@@ -7377,8 +7379,8 @@
       "45R": {
         "cells": 16,
         "drawn": 14,
-        "missing": 1,
-        "held": 1
+        "missing": 2,
+        "held": 0
       },
       "45L": {
         "cells": 16,

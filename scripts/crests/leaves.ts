@@ -2,9 +2,8 @@ import { dakiKajiNoHaBuild } from "./drawn/daki-kaji-no-ha.ts";
 // Crests of leaves and sprays: oak, hollyhock, sword-leaf, ginkgo, maple, bamboo grass, ivy, ginger, the nine bamboo-grass leaves, the pine, the clove, the paper-mulberry leaf.
 import { R } from "../construct/geo.ts";
 import { READ, SHINSEN_MONCHO } from "./books.ts";
-import { aoiBuild } from "./drawn/aoi.ts";
-import { TACHI_AOI_RINGED, tachiAoiBuild } from "./drawn/tachi-aoi.ts";
-import { tachiAoiStandingBuild } from "./drawn/tachi-aoi-standing.ts";
+import { mitsubaAoiBuild } from "./drawn/mitsuba-aoi.ts";
+import { TACHI_AOI_REACH, tachiAoiStandingBuild } from "./drawn/tachi-aoi-standing.ts";
 import { chojiBuild } from "./drawn/choji.ts";
 import { kajiBuild } from "./drawn/kaji.ts";
 import { ichoBuild } from "./drawn/icho.ts";
@@ -24,9 +23,16 @@ import { hosowaNiMitsuKajiBuild } from "./drawn/hosowa-ni-mitsu-kaji.ts";
 
 type B = Parameters<(typeof mitsubaAoi)["build"]>[0];
 
+const MITSUBA_AOI_MEASURED = "Measured from the 三ッあふひ of the 1892 crest book (frame 37, right page, first row, first column from the right), at the frame's full size, on the middle of each printed line; the unit here is a hundredth of the tips' reach from the middle, 1.64 pixels of the frame. Three leaves stand a third of a turn apart, their tips outward and their notches toward a round middle. The cell is drawn by hand: its tips stand 155, 171 and 165 pixels from the middle of its three curl pairs, 123, 119 and 118 degrees apart, and its three leaves differ in size. Taking the mean of the three as the intent, the leaves are drawn alike and a third of a turn apart, the first upright. The point between a leaf's curls stands 57, 62 and 64 pixels from the middle: drawn 37 units, their mean. Each tip is 99, 109 and 105 pixels from its own curls, a mean of 63.6 units: drawn 63, so that the curls' 37 and the tip's 63 make the 100 of the reach. The lobes, sides, curls, bud and blades are read on the upright leaf, the one the cell prints most clearly. Each lobe is a circle of radius 27 about a point 21 to the side and 7 toward the tip (read as 43 to 46 pixels in radius, about points 33 and 35 to either side and 8 to 14 up). Each side bows a little from the tip down to touch its lobe: the left side fits a circle of 109 and the right one a circle of 161, each within 1.2; both are drawn as arcs of 135, their mean. The curl is a circle of radius 5 about a point 12 to the side, drawn as the family's small struck arc with a hook. The book draws each curl as the head of a scroll whose tail runs out along the leaf's foot; here a white line of radius 7.6 rounds the curl from 150 degrees above its level line to 50 below it and runs on as the upper edge of that band, an arc of a circle of 60, to the lobe's edge 22 degrees below the lobe's level line. The head's size, the band's bow and its two ends were set by laying the drawing over the cell, not read off it as numbers. The bud, the long blade on the middle line, runs from 7 to 51 above the curls and is 6 wide each side. From each curl seven pointed blades fan toward the edge, their tips 1, 16, 32, 52, 70, 85 and 101 degrees round from the middle line as seen from the curl, as read on the upright leaf; the print spaces them unevenly, by 15 to 20 degrees, and they are kept as read rather than spread evenly. Each is drawn as the hollyhock family's blade, the lens between two equal arcs on its line, 0.22 as wide as it is long: that proportion is the one read from the blades of 三ッつるあふひ (frame 36, left page, fourth row, second column from the right) as a fifth to a quarter, not read again on this cell. A blade starts 6.5 beyond the curl's circle, clear of the head's white line, and has a white line round it that ends a white line short of the edge. The book's blades are of several lengths and fill the leaf more closely. The round middle is printed as a circle about 25 pixels in radius: drawn as a black disc of radius 15 inside a white line. The book fills the space between the middle and the leaves' feet and parts it with single lines from the middle, to each leaf's notch and to each meeting of two leaves; here that space is black out to 40 from the middle, where the leaves meet, cut back a white line from the middle and from each lobe and parted by six white lines on those six directions. No stalk is drawn: the book draws none apart from those lines. Every white line is the package's hair weight, 1.6 on the page. Earlier drawings of this crest set the leaves the other way, tips at the middle, measured from a present-day picture; nothing of them is used here, and no Wikimedia Commons picture is used.";
+const MITSUBA_AOI_NOTE = {
+  en: "Drawn from its own cell in the 1892 crest book (frame 37), which sets the three leaves with their tips outward. The Tokugawa crest is usually drawn today with the tips toward the middle; this drawing follows the book. The cell's three leaves differ a little in size and spacing: they are drawn alike, a third of a turn apart, at the mean of the three. Each side of a leaf bows on the mean of the upright leaf's two sides. The seven blades a side stand at the angles read on the upright leaf; their width, 0.22 of their length, is taken from 三ッつるあふひ in frame 36. The curl heads, the bands along the leaves' feet and the black space round the middle, parted by six white lines, follow the cell; the heads' size and the bands' bow were set by laying the drawing over the cell.",
+  ja: "1892年の紋帳にあるこの紋の図（37コマ）から描きました。紋帳では、三枚の葉の葉先が外を向いています。徳川家の葵の紋は、今は葉先を中心に向けて描くことが多いですが、この絵は紋帳にならっています。図の三枚の葉は、大きさと間隔が少しずつちがうので、三枚の平均をとって同じ形にし、120度ずつ離して置いています。葉の両側のふくらみは、上の葉の左右の辺の平均です。片側七本の葉脈は、上の葉で測った角度に置いています。葉脈の幅（長さの0.22）は、36コマの「三ッつるあふひ」から取りました。渦の頭、葉の根元にそった帯、中心のまわりの黒い部分とそれを分ける六本の白い線は、図にならっています。頭の大きさと帯の曲がり方は、図に重ねて合わせました。",
+};
+
 export const mitsubaAoi = defineCrest({
   id: "mitsuba-aoi",
-  measured: "The leaf's veins only, from the 三ツあふひ of the 1892 crest book (frame 37, right page, row 1, first column from the right), checked against the single large leaf of its 一ツつるあふひ (frame 36, left page, row 2, third column from the right); counts and angles only. In each half of a leaf the book draws seven pointed cells that fan from the curl beside the notch to the edge, every line bowed, their tips about 2, 16, 36, 52, 68, 86 and 104 degrees round from the leaf's axis as seen from the curl; in the large leaf each tip is where a line from the curl meets a shorter line that branches off the next. Ours has seven veins that end 2, 16, 36, 52, 69, 88 and 109 degrees round, and six branches. The book draws black lines on white, ours white veins on black, so the book's short cells between the long ones are the pointed cells between a branch and its vein here. The book's three leaves have their notches at a centre circle and their tips outwards; neither it nor the 1891 book (NDL 780551) has a cell with the tips at the centre. The arrangement, the leaf's outline, its spindle and its curls are not from the book: they were measured from a picture of the ringed crest. Nothing is taken from Wikimedia Commons.",
+  measured: MITSUBA_AOI_MEASURED,
+  note: MITSUBA_AOI_NOTE,
   name: { en: "Three hollyhock leaves", ja: "三つ葉葵" },
   reading: "みつばあおい",
   romaji: "mitsuba-aoi",
@@ -37,22 +43,26 @@ export const mitsubaAoi = defineCrest({
   // The printed label on the source cell named below.
   searchAliases: [{ ja: "三ッあふひ", en: "Three hollyhock leaves" }],
   construction: {
-    en: "Three heart-shaped leaves a third of a turn apart, each with its point at the centre and its two round lobes outside, white stems between them. Every edge is an arc of a compass circle or a ruled line: each lobe is one circle, its straight side a line through two grid points, and its veins are white arcs 1.7 wide, every one bowed. In each half of a leaf seven veins fan out from the curl beside the notch to the edge (the last leaves the midrib), each bowing towards the notch; from each of the lower six a branch bows the other way and ends where the vein before it ends. So the black cell between two veins is a lens, pointed at the curl and at the edge, with a smaller pointed cell between each pair of tips. Between the two lobes a black spindle runs up the leaf's axis from near the centre and ends in a point at the notch; beside it the outline rolls into a curl with a hook.",
-    ja: "心形の葉を三枚、120度ずつ離し、葉先を中心に、二つの丸い葉の耳を外側に向けて置き、葉の間を白い茎で分けます。すべての縁はコンパスの円の弧か、定規の直線です。葉の耳は一つの円、まっすぐな辺は二つの格子点を通る直線、葉脈は幅1.7の白い弧で、まっすぐな線は一本もありません。葉の半分ごとに、切れ込みの横の渦から縁へ、七本の白い葉脈が扇のように広がります（最後の一本は中央の葉脈から出ます）。どれも切れ込みの方へふくらみます。下の六本からは枝が一本ずつ出て、反対の方へふくらみ、一つ前の葉脈が縁に届くところで終わります。そのため、葉脈の間の黒い部分は、渦の側と縁の側がとがり、真ん中が太い、木の葉の形になります。となり合う先と先の間には、小さなとがった形が入ります。二つの耳の間には、中心近くから葉の軸に沿って黒い紡錘形が伸び、切れ込みで尖って終わります。その横で、葉の輪郭が鉤のついた渦に巻き込みます。",
+    en: "Three heart-shaped hollyhock leaves a third of a turn apart, their tips outward and their notches toward a round black middle, as the 1892 book sets them. A leaf is two round lobes with a side bowed from the tip to touch each, a bud on its middle line, a curl each side of its foot and seven pointed blades fanned from each curl toward the edge, a white line round each. Each curl has a round head, and from it a band runs out along the leaf's foot to the lobe's edge. Between the middle and the leaves the space is black, parted by six white lines from the middle: to each leaf's notch and to each meeting of two leaves. The round middle and that black space come first, then the top leaf, and then the lower right and the lower left leaves are turned from it.",
+    ja: "ハート形の葵の葉を三枚、120度ずつ離して置きます。1892年の紋帳の並べ方にならい、葉先は外に、葉の切れ込みは中心の黒い丸に向けます。葉は丸い二つの裂片からなり、葉先からそれぞれの裂片に接する、少しふくらんだ弧を引きます。中央の線の上につぼみ形を置き、葉の根元の両わきに渦を一つずつ描き、それぞれの渦から縁へ向けて、先のとがった葉脈を七本ずつ扇のように並べ、それぞれを細い白線で囲みます。渦には丸い頭があり、そこから帯が葉の根元にそって裂片のふちまでのびます。中心の丸と葉のあいだは黒く塗り、中心から出る六本の白い線で分けます。線は、それぞれの葉の切れ込みと、となり合う二枚の葉が合わさるところに向かいます。先に中心の丸とそのまわりの黒い部分を描き、次に上の葉を作図して、それを回して右下と左下の葉にします。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "right page, first row, first column from the right: 三ツあふひ (the leaf's veins only: measured, and drawn with compass and ruler; the book draws its three leaves with their tips outwards)", ja: "右頁、一段目、右から一列目「三ツあふひ」（葉脈だけ。寸法を測り、コンパスと定規で描いたもの。本の図は、三枚の葉先が外を向きます）" }, read: "2026-11-25", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "right page, first row, first column from the right: 三ッあふひ (measured, and drawn with compass and ruler)", ja: "右頁、一段目、右から一列目「三ッあふひ」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-08", measured: true },
   build(c) {
-    aoiBuild(c, false);
+    mitsubaAoiBuild(c, R);
   },
 });
 
 export const maruNiMitsubaAoi = defineCrest({
   id: "maru-ni-mitsuba-aoi",
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: the book has 三ッあふひ (frame 37, right page, first row, first column) without a ring, and no three hollyhock leaves in a ring. Its leaves are the package's 三つ葉葵 mitsuba-aoi, set in the package's medium ring (rule 6). Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは輪のない「三ッあふひ」（37コマ、右頁、一段目、右から一列目）で、輪に入った三つ葉葵はありません。葉はこのパッケージの「三つ葉葵」と同じで、このパッケージの中輪（ルール6）に入れています。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+    en: "No cell of its own in the 1892 crest book: the book has 三ッあふひ (frame 37, right page, first row, first column from the right) without a ring, and no three hollyhock leaves in a ring. The leaves are the package's 三つ葉葵 mitsuba-aoi, measured from that cell, drawn smaller and set in the package's medium ring with the package's white inside it (rule 6).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは輪のない「三ッあふひ」（37コマ、右頁、一段目、右から一列目）で、輪に入った三つ葉葵はありません。葉は、そのコマから測って描いたこのパッケージの「三つ葉葵」で、小さくして、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。",
   },
-  measured: "The leaf's veins only, from the 三ツあふひ of the 1892 crest book (frame 37, right page, row 1, first column from the right), checked against the single large leaf of its 一ツつるあふひ (frame 36, left page, row 2, third column from the right); counts and angles only. In each half of a leaf the book draws seven pointed cells that fan from the curl beside the notch to the edge, every line bowed, their tips about 2, 16, 36, 52, 68, 86 and 104 degrees round from the leaf's axis as seen from the curl; in the large leaf each tip is where a line from the curl meets a shorter line that branches off the next. Ours has seven veins that end 2, 16, 36, 52, 69, 88 and 109 degrees round, and six branches. The book draws black lines on white, ours white veins on black, so the book's short cells between the long ones are the pointed cells between a branch and its vein here. The book's three leaves have their notches at a centre circle and their tips outwards; neither it nor the 1891 book (NDL 780551) has a cell with the tips at the centre. The arrangement, the leaf's outline, its spindle and its curls are not from the book: they were measured from a picture of the ringed crest. Nothing is taken from Wikimedia Commons.",
+  measured: MITSUBA_AOI_MEASURED,
+  note: {
+    en: "The leaves are 三つ葉葵's, drawn from that crest's own cell in the 1892 crest book (frame 37) with their tips outward as the book sets them, made smaller and set in the package's medium ring. How they were measured is told with 三つ葉葵.",
+    ja: "葉は「三つ葉葵」のもので、1892年の紋帳にあるその紋の図（37コマ）から、紋帳にならって葉先を外に向けて描いています。それを小さくして、このパッケージの中輪に収めました。測り方は「三つ葉葵」のほうに書いています。",
+  },
   name: { en: "Three hollyhock leaves in a circle", ja: "丸に三つ葉葵" },
   reading: "まるにみつばあおい",
   romaji: "maru ni mitsuba-aoi",
@@ -62,12 +72,13 @@ export const maruNiMitsubaAoi = defineCrest({
   aliases: ["tokugawa ring", "Tokugawa crest", "Hollyhock crest"],
   searchAliases: [{ ja: "輪に三つ葉葵", en: "Three hollyhock leaves in a ring" }],
   construction: {
-    en: "The three hollyhock leaves inside a ring about a tenth of the diameter thick (100 and 81 about the centre). Each leaf's black spindle widens above the notch into a wedge that joins the ring, with a white horn either side of it between the lobe and the ring.",
-    ja: "三つ葉葵を、直径の約10分の1の太さの輪（中心から100と81の円）の中に収めます。各葉の黒い紡錘形は、切れ込みの上でくさび形に広がって輪につながり、その両側、葉の耳と輪の間に白い角の形が残ります。",
+    en: "The three hollyhock leaves, their tips outward, made smaller to fit a ring about a tenth of the diameter thick, a narrow white inside it. The leaves' tips meet that white.",
+    ja: "葉先を外に向けた三つ葉葵を小さくして、直径の約10分の1の太さの輪の中に、内側に細い白を残して収めます。葉先が、その白に接します。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "right page, first row, first column from the right: 三ツあふひ (the leaf's veins only: measured, and drawn with compass and ruler; the book draws its three leaves with their tips outwards)", ja: "右頁、一段目、右から一列目「三ツあふひ」（葉脈だけ。寸法を測り、コンパスと定規で描いたもの。本の図は、三枚の葉先が外を向きます）" }, read: "2026-11-25", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "right page, first row, first column from the right: 三ッあふひ, without a ring (measured, and drawn with compass and ruler)", ja: "右頁、一段目、右から一列目「三ッあふひ」、輪のないもの（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-08", measured: true },
   build(c) {
-    aoiBuild(c, true);
+    const inner = c.ring("ring-medium");
+    mitsubaAoiBuild(c, inner - RING_GAP);
   },
 });
 
@@ -91,13 +102,20 @@ export const tachiAoi = defineCrest({
   },
 });
 
+/** How far 立ち葵's farthest points, the corners of its foot, reach from the centre, in the page's units, as the plain crest draws them. */
+const TACHI_AOI_PAGE_REACH = (R * TACHI_AOI_REACH) / 108;
+
 export const maruNiTachiAoi = defineCrest({
   id: "maru-ni-tachi-aoi",
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: the book has 立あふひ (frame 36, left page, third row, third column) without a ring; its 丸ニ左り□葵 (frame 36, right page, fourth row, fourth column) is another crest. Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは輪のない「立あふひ」（36コマ、左頁、三段目、右から三列目）だけです。同じ36コマの右頁、四段目、右から四列目にある「丸ニ左り□葵」は別の紋です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+    en: "No cell of its own in the 1892 crest book: the book has 立あふひ (frame 36, left page, third row, third column from the right) without a ring; its 丸ニ左りはなれ葵 (frame 36, right page, fourth row, fourth column from the right) is another crest: its left branch leaves the upright stem partway up instead of rising from the foot. The hollyhock is the package's 立ち葵 tachi-aoi, measured from that 立あふひ cell, drawn smaller and set in the package's medium ring with the package's white inside it (rule 6).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは輪のない「立あふひ」（36コマ、左頁、三段目、右から三列目）です。36コマの右頁、四段目、右から四列目の「丸ニ左りはなれ葵」は、左の枝が根元からではなく、まっすぐな茎の途中から出ている別の紋です。葵は、その「立あふひ」のコマから測って描いたこのパッケージの「立ち葵」で、小さくして、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。",
   },
-  measured: "The proportions of this published form were measured from the Wikimedia Commons picture Japanese crest Honda Tachi Aoi.svg. The picture has a ring 0.086 of the diameter thick and leaves reaching 0.75 of the radius. The published construction uses the package's medium ring and gives the leaves a reach of 0.79 of the radius. Its left branch joins the upright stem, with a four-unit white gap between the upright stem and the right branch. The 1892 book's 丸に左りはなれ葵 (frame 36, right page, fourth row, fourth column from the right) is a separate crest with the left branch detached.",
+  measured: "Nothing is measured for this crest: it is 立ち葵 tachi-aoi as drawn from its own cell (frame 36, left page, third row, third column from the right), every part in its place, made smaller. Its farthest points are the corners of its foot, 107.5 of the cell's units from the centre, 95.56 on the page where the layout circle's radius is 96. Scaled so that those corners meet the ring's white, at 75.7, the side leaves' tips stand at 71.7 and the top leaf's at 65.5, inside it. The white lines are drawn at the package's hair weight, 1.6 on the page, as in 立ち葵. No Wikimedia Commons picture or present-day drawing is used.",
+  note: {
+    en: "Nothing is measured for this crest: it is 立ち葵, drawn from that crest's own cell in the 1892 crest book (frame 36), every part in its place, made smaller so that the corners of its foot, its farthest points, meet the ring's white at 75.7. The side leaves' tips then stand at 71.7 and the top leaf's at 65.5, inside it.",
+    ja: "この紋のために新しく測った寸法はありません。1892年の紋帳にある「立あふひ」の図（36コマ）から描いた「立ち葵」を、形を変えずに小さくしたものです。いちばん外に出る根元の角が、輪の内側の白（中心から75.7）に接するように縮めています。そのとき、左右の葉先は71.7、上の葉先は65.5の位置にあり、どれも白の内側です。",
+  },
   name: { en: "Standing hollyhock in a circle", ja: "丸に立ち葵" },
   reading: "まるにたちあおい",
   romaji: "maru ni tachi-aoi",
@@ -106,12 +124,13 @@ export const maruNiTachiAoi = defineCrest({
   families: [fam("Honda", "本多", "ほんだ")],
   aliases: ["honda", "Honda crest", "honda tachi aoi", "本多立ち葵", "丸に立葵"],
   construction: {
-    en: "The standing hollyhock inside a ring about a tenth of the diameter thick. The leaves stand closer to the centre than in the crest on its own and the branches are shorter, so that the three leaves fill the ring. The white line between the upright stem and the right branch is 4 wide. The left branch's upper edge touches the upright stem, so the white between the two closes to a point.",
-    ja: "立ち葵を、直径の約10分の1の太さの輪の中に収めます。輪のない立ち葵より葉を中心に寄せ、枝を短くして、三枚の葉で輪の中を埋めます。まっすぐな茎と右の枝の間の白い線は、幅4です。左の枝の上の縁は、まっすぐな茎に接します。そのため、二つの間の白は一点で閉じます。",
+    en: "The standing hollyhock, three leaves on stems that rise from one foot, made smaller to fit a ring about a tenth of the diameter thick, a narrow white inside it. The corners of the foot meet that white.",
+    ja: "一つの根元から立ち上がる茎に三枚の葉をつけた立ち葵を小さくして、直径の約10分の1の太さの輪の中に、内側に細い白を残して収めます。根元の角が、その白に接します。",
   },
+  source: tachiAoi.source,
   build(c) {
     const inner = c.ring("ring-medium");
-    tachiAoiBuild(c, "hollyhock", inner - RING_GAP, TACHI_AOI_RINGED);
+    tachiAoiStandingBuild(c, ((inner - RING_GAP) / TACHI_AOI_PAGE_REACH) * (R / 108));
   },
 });
 

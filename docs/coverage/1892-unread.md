@@ -314,7 +314,6 @@ Names in 伊呂波分新撰紋帳 (1892), NDL 780550 (volume 1), that could not 
 | 36 | right | 2 | 2 | name not legible |
 | 36 | right | 4 | 2 | name not legible |
 | 36 | right | 4 | 3 | name not legible |
-| 36 | right | 4 | 4 | name not legible |
 | 36 | left | 1 | 3 | name not legible |
 | 36 | left | 2 | 4 | name not legible |
 | 36 | left | 3 | 1 | name not legible |
@@ -441,7 +440,6 @@ Names in 伊呂波分新撰紋帳 (1892), NDL 780550 (volume 1), that could not 
 | 45 | right | 2 | 1 | name not legible |
 | 45 | right | 3 | 1 | name not legible |
 | 45 | right | 3 | 4 | name not legible |
-| 45 | right | 4 | 1 | name not legible |
 | 45 | left | 1 | 3 | name not legible |
 | 45 | left | 1 | 4 | name not legible |
 | 45 | left | 2 | 3 | name not legible |
