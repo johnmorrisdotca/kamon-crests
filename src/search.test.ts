@@ -60,7 +60,8 @@ describe("findCrests", () => {
     expect(ids({ text: "kikko" })).toContain("kikko");
     expect(ids({ text: "KIKKŌ" })).toContain("kikko");
     expect(ids({ family: "徳川" })).toContain("maru-ni-mitsuba-aoi");
-    expect(ids({ text: "ring tomoe" }).length).toBe(0 + ids({ text: "ring tomoe" }).length);
+    expect(ids({ text: "ring tomoe" })).toContain("maru-ni-hidari-mitsu-tomoe");
+    expect(findCrests({ text: "ring tomoe" }).every(({ frame }) => frame.startsWith("ring-"))).toBe(true);
     expect(ids({ text: "zzzz-no-such" })).toEqual([]);
   });
 

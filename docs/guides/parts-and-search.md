@@ -23,7 +23,7 @@ console.log(term("tomoe")); // { id: "tomoe", en: "Tomoe", ja: "巴", reading: "
 ## Searching
 
 ```ts
-import { findCrests } from "@johnmorrisdotca/kamon-crests/search";
+import { facets, findBookCells, findCrests } from "@johnmorrisdotca/kamon-crests/search";
 
 findCrests({ motif: "paulownia" });               // every crest with paulownia
 findCrests({ ring: true });                       // every ringed crest
@@ -34,10 +34,21 @@ findCrests({ turn: "left" });                     // a motif that turns left, su
 findCrests({ ring: true, motifKind: "plant" });   // ringed crests of a plant
 findCrests({ motif: ["paulownia", "chrysanthemum"] }); // a list matches any of them
 findCrests({ text: "Tokugawa" });                 // a name, a house, a reading or a part
+findCrests({ text: "three hollyhock leaves in a ring" });
+findCrests({ text: "丸に3つ葵" });                // the same count and frame in Japanese
+findCrests({ initialKana: "き" });               // the start of the name's reading
 findCrests({ family: "Tokugawa" });               // the houses that bore it, and nothing else
+facets(undefined, { motif: "tomoe", turn: "left" }).counts;
+findBookCells([{ label: "いてふ鶴", name: "銀杏鶴", reading: "いちょうづる" }], "ichōzuru");
 ```
 
-The ids are in `/parts`: `FRAME_IDS`, `MOTIF_IDS` and `ARRANGEMENT_IDS` list them, and `term(id)` looks one up. `motifKind` is `plant`, `animal`, `object`, `shape` or `sky`. Every field that is given must match; a field with several values matches any of them. `motif`, `motifKind`, `count`, `arrangement` and `turn` must match the same motif of a crest, so `{ motif: "crescent", count: 3 }` finds three crescents, not a crescent with three stars. Text is folded: case, accents and macrons, katakana as hiragana, the long-vowel mark `ー` as the vowel it lengthens, spaces and hyphens, so `kikko` finds `Kikkō`, `ともえ` finds `トモエ` and `キキョー` finds `桔梗`. `facets()` counts how many crests have each part, and counts again for a narrowed search, `facets(findCrests({ ring: true }))`: the numbers on a page's chips. `partsOf(record)` lists one crest's parts in reading order.
+The ids are in `/parts`: `FRAME_IDS`, `MOTIF_IDS` and `ARRANGEMENT_IDS` list them, and `term(id)` looks one up. `motifKind` is `plant`, `animal`, `object`, `shape` or `sky`. Every field that is given must match. A field with several values matches any of them. `motif`, `motifKind`, `count`, `arrangement` and `turn` all apply to the same motif. A crescent with three stars has one crescent, so it matches `{ motif: "crescent", count: 1 }`. Passing the query to `facets(records, query)` applies these conditions to the counted motifs too. `partsOf(record)` lists one crest's parts in reading order.
+
+Search accepts kanji, either kana, romaji and English. Try `桔梗紋`, `キキョー`, `kikyou`, `kikyoo` or `kikyō`. Names also match without optional `の` or `no`, and with common older kanji forms such as `澤瀉` for `沢瀉`. Exact names lead, and the names shown in the results keep their original spelling. Descriptions can include counts such as `three`, `3` or `三つ` and ring phrases such as `in a ring` or `丸に`.
+
+The demo's Catalogue has a First kana menu and shows undrawn matches from the 1892 book below text results when the search uses only catalogue text and, optionally, the book origin filter. Each link opens the cell's place in the Book tab. `findBookCells()` searches the supplied book index by transcribed fields. A cell will match an English gloss when its name or family has one.
+
+Fluent readers are welcome to review the [Japanese and English search terms](../strings-ja.md) in small batches. Start with 葵, 桐, 蝶, 桔梗 or 巴. Include the query you would use, the crest you expect first and any correction to its gloss. [Contributing](../../CONTRIBUTING.md)
 
 ## Families and the books' order
 
@@ -52,7 +63,7 @@ The crest books do not list crests by id. They set them in chapters (plants, ani
 | `variantRank` | Its place among the crests of its family of its kind, from 1. |
 | `no` | The catalogue number, like the numbers the books print: given once, in the books' order, and never changed. A crest added later takes the next number, wherever it stands. |
 
-`MANIFEST` is in this order, so is every search that is not ranked by a count, `MOTIF_FAMILIES` and `CHAPTERS` give the families and the chapters, and `variantsOf(id)` gives a crest's family in order, the plain form first. A frame variant always comes after its plain twin: 下がり藤 before 丸に下がり藤, 橘 before 丸に橘.
+`MANIFEST` and searches without text or an explicit sort follow this order. Text results use it to break ties. `MOTIF_FAMILIES` and `CHAPTERS` give the families and chapters, and `variantsOf(id)` gives a crest's family in order, the plain form first. A frame variant always comes after its plain twin: 下がり藤 before 丸に下がり藤, 橘 before 丸に橘.
 
 ```ts
 import { MOTIF_FAMILIES, manifest, variantsOf } from "@johnmorrisdotca/kamon-crests/manifest";

@@ -52,8 +52,10 @@ const catalogue = `<section class="fam-panels" id="catalogue-panel" role="tabpan
           <div class="browse-tools">
             <div class="browse-search">
               <label class="fam-sr" for="search" data-say="search"></label>
-              <input id="search" class="fam-field" data-testid="search" type="search" spellcheck="false" autocomplete="off" autocapitalize="off" data-say-placeholder="search_hint" />
+              <input id="search" class="fam-field" data-testid="search" type="search" maxlength="80" spellcheck="false" autocomplete="off" autocapitalize="off" data-say-placeholder="search_hint" />
             </div>
+            <label class="fam-sr" for="kana" data-say="search_kana"></label>
+            <select class="fam-field" id="kana"><option value=""></option></select>
             <ul class="active-filters" id="active-filters" role="list" data-testid="active-filters" data-say-label="active_filters" hidden></ul>
             <button type="button" class="fam-button" id="filters-toggle" data-testid="filters-toggle" aria-expanded="false" aria-controls="catalogue-filters" data-say="filters"></button>
             <p class="count" id="count" data-testid="count" aria-live="polite"></p>
@@ -74,6 +76,11 @@ const catalogue = `<section class="fam-panels" id="catalogue-panel" role="tabpan
           <p class="fam-empty" id="empty" data-testid="empty" hidden></p>
           </div></div>
           <div id="grid" data-testid="grid"></div>
+          <section class="search-book" id="search-book" aria-labelledby="search-book-title" hidden>
+            <h3 id="search-book-title" data-say="search_book_title"></h3>
+            <ul id="search-book-results"></ul>
+            <a id="search-book-more"></a>
+          </section>
         </div>
       </section>`;
 

@@ -23,7 +23,7 @@ console.log(term("tomoe")); // { id: "tomoe", en: "Tomoe", ja: "巴", reading: "
 ## 検索
 
 ```ts
-import { findCrests } from "@johnmorrisdotca/kamon-crests/search";
+import { facets, findBookCells, findCrests } from "@johnmorrisdotca/kamon-crests/search";
 
 findCrests({ motif: "paulownia" });               // 桐を持つ家紋すべて
 findCrests({ ring: true });                       // 輪のある家紋すべて
@@ -34,10 +34,21 @@ findCrests({ turn: "left" });                     // 左向きの図柄（巴な
 findCrests({ ring: true, motifKind: "plant" });   // 輪のある植物の家紋
 findCrests({ motif: ["paulownia", "chrysanthemum"] }); // 複数を並べると、そのどれかに一致
 findCrests({ text: "Tokugawa" });                 // 名前・家・読み・部品
+findCrests({ text: "丸に3つ葵" });
+findCrests({ text: "three hollyhock leaves in a ring" }); // 同じ数と枠を英語で指定
+findCrests({ initialKana: "き" });               // 読みが「き」で始まる家紋
 findCrests({ family: "Tokugawa" });               // その家が用いた家紋だけ
+facets(undefined, { motif: "tomoe", turn: "left" }).counts;
+findBookCells([{ label: "いてふ鶴", name: "銀杏鶴", reading: "いちょうづる" }], "ichōzuru");
 ```
 
-IDは `/parts` にあります。`FRAME_IDS`、`MOTIF_IDS`、`ARRANGEMENT_IDS` が一覧を、`term(id)` が一つの部品を返します。`motifKind` は `plant`、`animal`、`object`、`shape`、`sky` のどれかです。指定した項目はすべて一致する必要があり、複数の値を持つ項目はそのどれかに一致します。`motif`、`motifKind`、`count`、`arrangement`、`turn` は、一つの家紋の中の同じ一つの図柄について、すべて一致する必要があります。たとえば `{ motif: "crescent", count: 3 }` は、三日月が三つの家紋を見つけ、三日月が一つで星が三つの家紋は見つけません。文字は正規化されます。大文字小文字、アクセントとマクロン（ō の上の線）、カタカナとひらがな、長音の「ー」と母音の仮名（キー と きい）、空白とハイフンを区別しないので、`kikko` は `Kikkō` を、`ともえ` は `トモエ` を、`キキョー` は `桔梗` を見つけます。`facets()` は各部品を持つ家紋の数を数え、絞り込みの後（`facets(findCrests({ ring: true }))`）にも数え直します。ページの選択肢に付ける数字です。`partsOf(record)` は、一つの家紋の部品を読む順に並べます。
+IDは `/parts` にあります。`FRAME_IDS`、`MOTIF_IDS`、`ARRANGEMENT_IDS` が一覧を、`term(id)` が一つの部品を返します。`motifKind` は `plant`、`animal`、`object`、`shape`、`sky` のどれかです。指定した項目はすべて一致する必要があり、複数の値を持つ項目はそのどれかに一致します。`motif`、`motifKind`、`count`、`arrangement`、`turn` は同じ図柄に当てはまる必要があります。三日月が一つで星が三つの家紋は、`{ motif: "crescent", count: 1 }` に一致します。`facets(records, query)` に検索条件を渡すと、その条件に合う図柄を数えます。`partsOf(record)` は家紋の部品を読む順に並べます。
+
+漢字、ひらがな、カタカナ、ローマ字、英語で検索できます。`桔梗紋`、`キキョー`、`kikyou`、`kikyoo`、`kikyō` はいずれも桔梗を見つけます。「の」や `no` を省いた表記や、「沢瀉」を「澤瀉」とするような旧字体でも検索できます。名前がぴったり一致する紋が先に出て、表示には元の表記を使います。`三つ`、`3`、`three` で数を、`丸に` や `in a ring` で輪の枠を指定できます。
+
+デモの一覧では、読みの最初の仮名で絞り込めます。検索欄だけを使うか、出どころを「紋帳にある紋」に絞ると、1892年の紋帳で見つかった未作図の紋も検索結果の下に出ます。各リンクは紋帳の該当箇所を開きます。`findBookCells()` は、渡された紋帳の索引を検索します。紋名や図柄の種類に英語名がある場合は、英語でも検索できます。
+
+日本語に詳しい方は、[検索語の日本語と英語](../../strings-ja.md)を少しずつご確認ください。まずは葵、桐、蝶、桔梗、巴から。実際に使う検索語、最初に出てほしい紋、英語名の修正案をお知らせください。[参加方法](../../../CONTRIBUTING.md)
 
 ## 家紋帳の順と「種類」
 
@@ -52,7 +63,7 @@ IDは `/parts` にあります。`FRAME_IDS`、`MOTIF_IDS`、`ARRANGEMENT_IDS` �
 | `variantRank` | 同じ種類の中で、同じ区分の家紋が並ぶ順番（1から）。 |
 | `no` | 家紋帳に印刷された番号のような通し番号。最初に一度、家紋帳の順で付け、あとから変えません。あとで加えた家紋は、並ぶ位置に関係なく次の番号になります。 |
 
-`MANIFEST` はこの順で、数で並べ替えない検索もこの順です。`MOTIF_FAMILIES` と `CHAPTERS` が種類と分類を、`variantsOf(id)` が、その家紋と同じ種類の家紋をこの順で（基本形が先頭）返します。枠付きの家紋は、必ず枠のない同じ家紋の後ろに来ます。下がり藤が丸に下がり藤より先、橘が丸に橘より先です。
+`MANIFEST` はこの順です。検索語や並べ替えを指定しない検索もこの順で、検索語への一致の度合いが同じ家紋もこの順です。`MOTIF_FAMILIES` と `CHAPTERS` が種類と分類を、`variantsOf(id)` が、その家紋と同じ種類の家紋をこの順で（基本形が先頭）返します。枠付きの家紋は、枠のない同じ家紋の後ろに並びます。下がり藤が丸に下がり藤より先、橘が丸に橘より先です。
 
 ```ts
 import { MOTIF_FAMILIES, manifest, variantsOf } from "@johnmorrisdotca/kamon-crests/manifest";

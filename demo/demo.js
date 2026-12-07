@@ -46,9 +46,10 @@ const FRAME_CHOICES = ["all", "none", "ring", "hexagon", "mokko"];
 const TABS = ["catalogue", "samurai", "latest", "book", "complexity", "parts"];
 const BROWSE_TABS = ["catalogue", "samurai", "latest", "complexity"];
 const FILTERS_KEY = "kamon-catalogue-filters";
-const FILTER_DEFAULTS = { frame: "all", kind: "all", motif: "all", count: "any", arrangement: "any", used: false, origin: "all", grouped: false };
+const FILTER_DEFAULTS = { frame: "all", kind: "all", motif: "all", count: "any", arrangement: "any", used: false, origin: "all", grouped: false, kana: "" };
 const ORIGIN_CHOICES = ["all", "book", "variant"];
-const FILTER_PARAMS = ["by", "order", "q", "frame", "kind", "motif", "count", "arr", "used", "origin", "grouped"];
+const FILTER_PARAMS = ["by", "order", "q", "frame", "kind", "motif", "count", "arr", "used", "origin", "grouped", "kana"];
+const KANA = [...new Set(MANIFEST.map(({ name }) => name.reading[0]).filter((kana) => /^[ぁ-ゖ]$/u.test(kana)))].sort((a, b) => a.localeCompare(b, "ja"));
 const LATEST_IDS = new Set(LATEST_RELEASES.flatMap(({ entries }) => entries.map(({ id }) => id)));
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 
@@ -69,6 +70,7 @@ const state = {
   used: browse.get("used") === "1",
   origin: pick(browse.get("origin"), ORIGIN_CHOICES, FILTER_DEFAULTS.origin),
   grouped: browse.get("grouped") === "1",
+  kana: pick(browse.get("kana"), KANA, FILTER_DEFAULTS.kana),
   group: pick(asked.get("group"), ["frame", ...KINDS, "arrangement", "turn"], "plant"),
   release: pick(asked.get("release"), LATEST_RELEASES.map(({ version }) => version), null),
   open: asked.get("open"),
@@ -93,6 +95,7 @@ const remember = () => {
     put("arr", state.arrangement, FILTER_DEFAULTS.arrangement);
     put("used", state.used, FILTER_DEFAULTS.used);
     put("origin", state.origin, FILTER_DEFAULTS.origin);
+    put("kana", state.kana, FILTER_DEFAULTS.kana);
     if (state.tab === "catalogue") put("grouped", state.grouped, FILTER_DEFAULTS.grouped);
   }
   if (state.tab === "latest") put("release", state.release, LATEST_RELEASES[0]?.version);
@@ -129,6 +132,7 @@ const queryOf = (skip) => ({
   ...(skip !== "arrangement" && state.arrangement !== "any" ? { arrangement: state.arrangement } : {}),
   ...(skip !== "used" && state.used ? { usedBy: true } : {}),
   ...(skip !== "origin" && state.origin !== "all" ? { origin: state.origin } : {}),
+  ...(state.kana === "" ? {} : { initialKana: state.kana }),
 });
 
 // The family's header and footer are left alone: `familyLanguage` has filled them, from the family's own words and the page's.
@@ -160,6 +164,7 @@ const paintActiveFilters = () => {
     ["arrangement", state.arrangement !== FILTER_DEFAULTS.arrangement, ARRANGEMENTS.find((one) => one.id === state.arrangement)?.[language.lang] ?? say("arrangement"), FILTER_DEFAULTS.arrangement],
     ["used", state.used, say("used_yes"), FILTER_DEFAULTS.used],
     ["origin", state.origin !== FILTER_DEFAULTS.origin, say(`origin_${state.origin}`), FILTER_DEFAULTS.origin],
+    ["kana", state.kana !== "", state.kana, FILTER_DEFAULTS.kana],
     ["grouped", state.tab === "catalogue" && state.grouped, say("group_motif"), FILTER_DEFAULTS.grouped],
     ["by", ranked && state.by !== "score", say(`stat_${state.by}`), "score"],
     ["order", ranked && state.order !== "asc", say(`order_${state.order}`), "asc"],
@@ -180,12 +185,14 @@ const paintActiveFilters = () => {
   }));
 };
 
-const renderFilters = (view, find, found, total, anyShown = found.length > 0) => {
+const renderFilters = (view, countFacets, found, total, anyShown = found.length > 0) => {
   const ranked = state.tab === "complexity";
   const controls = $("browse-controls");
   const slot = $(`${view}-browse`);
   if (controls.parentElement !== slot) slot.append(controls);
   $("search").value = state.query;
+  $("kana").options[0].textContent = say("search_kana");
+  $("kana").value = state.kana;
   $("sort-row").parentElement.hidden = !ranked;
   $("order-row").parentElement.hidden = !ranked;
   choiceRow($("sort-row"), ["score", ...COUNTS].map((key) => [key, say(`stat_${key}`), undefined]), state.by, (value) => {
@@ -196,27 +203,14 @@ const renderFilters = (view, find, found, total, anyShown = found.length > 0) =>
     state.order = value;
     refresh();
   });
-  // A motif's kind, id, count and arrangement are asked of the same motif of a crest, so each of these rows counts, for each choice,
-  // the crests where one motif fits that choice and every other one already made.
-  const kindOf = (id) => MOTIFS.find((m) => m.id === id)?.kind;
-  const ofOneMotif = (field) => {
-    const value = { kind: (use) => kindOf(use.motif), motif: (use) => use.motif, count: (use) => String(use.count), arrangement: (use) => use.arrangement };
-    const chosen = { kind: state.kind === "all" ? null : state.kind, motif: state.motif === "all" ? null : state.motif, count: state.count === "any" ? null : state.count, arrangement: state.arrangement === "any" ? null : state.arrangement };
-    const out = {};
-    for (const record of find(field)) {
-      const fits = record.motifs.filter((use) => Object.keys(value).every((key) => key === field || chosen[key] === null || value[key](use) === chosen[key]));
-      for (const one of new Set(fits.map(value[field]))) out[one] = (out[one] ?? 0) + 1;
-    }
-    return out;
-  };
   const counts = {
-    frame: facets(find("frame")),
-    kind: ofOneMotif("kind"),
-    motif: ofOneMotif("motif"),
-    count: ofOneMotif("count"),
-    arrangement: ofOneMotif("arrangement"),
-    used: find("used", { usedBy: true }).length,
-    origin: facets(find("origin")).origins,
+    frame: countFacets("frame"),
+    kind: countFacets("kind").kinds,
+    motif: countFacets("motif").motifs,
+    count: countFacets("count").counts,
+    arrangement: countFacets("arrangement").arrangements,
+    used: Object.values(countFacets("used", { usedBy: true }).frames).reduce((sum, n) => sum + n, 0),
+    origin: countFacets("origin").origins,
   };
   const ringTotal = Object.entries(counts.frame.frames).filter(([id]) => id.startsWith("ring-")).reduce((sum, [, n]) => sum + n, 0);
   const frameLabel = { all: say("frame_all"), none: say("frame_none"), ring: say("frame_ring"), hexagon: say("frame_hexagon"), mokko: say("frame_mokko") };
@@ -488,14 +482,15 @@ const renderBrowse = (view) => {
   const clans = view === "samurai" ? samurai.named(state.query) : [];
   const allowed = view === "samurai" ? samurai.ids : view === "latest" ? LATEST_IDS : null;
   const namedIds = clans.length > 0 ? new Set(clans.flatMap(({ crests }) => crests)) : null;
-  const find = (skip, extra) => {
+  const scope = namedIds ?? allowed;
+  const queryFor = (skip, extra) => {
     const query = { ...queryOf(skip), ...extra };
     if (namedIds !== null) delete query.text;
-    const found = findCrests(query);
-    const scope = namedIds ?? allowed;
-    return scope === null ? found : found.filter(({ id }) => scope.has(id));
+    return query;
   };
-  const found = find(null);
+  const found = findCrests(queryFor(null)).filter(({ id }) => scope === null || scope.has(id));
+  const records = scope === null ? MANIFEST : MANIFEST.filter(({ id }) => scope.has(id));
+  const countFacets = (skip, extra) => facets(records, queryFor(skip, extra));
   const ids = new Set(found.map(({ id }) => id));
   let anyShown = found.length > 0;
   if (view === "samurai") {
@@ -507,8 +502,11 @@ const renderBrowse = (view) => {
     $("blurb").textContent = say(ranked ? "blurb_complexity" : "blurb_catalogue");
     $("catalogue-panel").setAttribute("aria-labelledby", `tab-${state.tab}`);
     paintGrid(ranked ? rankCrests({ by: state.by, order: state.order }, found) : found, ranked, !ranked && state.grouped);
+    const { text, ...filters } = queryOf(null);
+    const showBook = !ranked && text !== undefined && Object.keys(filters).every((key) => key === "origin") && state.origin !== "variant";
+    anyShown = bookPanel.showUndrawn(showBook ? text : "") || anyShown;
   }
-  renderFilters(view, find, found, allowed?.size ?? MANIFEST.length, anyShown);
+  renderFilters(view, countFacets, found, allowed?.size ?? MANIFEST.length, anyShown);
 };
 
 const refresh = () => {
@@ -904,7 +902,13 @@ const init = () => {
   reduced.addEventListener("change", stopPreview);
   document.addEventListener("visibilitychange", stopPreview);
   $("search").addEventListener("input", (event) => {
-    state.query = event.target.value;
+    if (event.isComposing) return;
+    state.query = event.target.value.slice(0, 80);
+    refresh();
+  });
+  $("kana").append(...KANA.map((kana) => make("option", { value: kana, textContent: kana, lang: "ja" })));
+  $("kana").addEventListener("change", (event) => {
+    state.kana = event.target.value;
     refresh();
   });
   $("clear").addEventListener("click", () => {

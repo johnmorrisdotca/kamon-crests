@@ -1,0 +1,169 @@
+// Fixed examples written the way a reader might ask for the crest.
+import { describe, expect, it } from "vitest";
+
+import { MANIFEST, manifest } from "./manifest";
+import { facets, findBookCells, findCrests } from "./search";
+import bookIndex from "../docs/coverage/book-1892.json";
+import bookStates from "../docs/coverage/book-1892-states.json";
+
+const queries = [
+  ["三つ葉葵", "mitsuba-aoi"],
+  ["三つ葉葵紋", "mitsuba-aoi"],
+  ["みつばあおい", "mitsuba-aoi"],
+  ["ミツバアオイモン", "mitsuba-aoi"],
+  ["三ッあふひ", "mitsuba-aoi"],
+  ["丸に三つ葉葵", "maru-ni-mitsuba-aoi"],
+  ["マルニミツバアオイ", "maru-ni-mitsuba-aoi"],
+  ["丸に三ッともゑ", "maru-ni-hidari-mitsu-tomoe"],
+  ["輪に三つ葉葵", "maru-ni-mitsuba-aoi"],
+  ["丸に3つ葵", "maru-ni-mitsuba-aoi"],
+  ["丸に三枚の葵", "maru-ni-mitsuba-aoi"],
+  ["徳川", "mitsuba-aoi"],
+  ["真田", "musubi-karigane"],
+  ["武田菱", "takeda-bishi"],
+  ["桔梗", "kikyo"],
+  ["ききょう", "kikyo"],
+  ["キキョー", "kikyo"],
+  ["ｷｷｮｰ", "kikyo"],
+  ["桔梗紋", "kikyo"],
+  ["左萬字", "hidari-manji"],
+  ["左万字", "hidari-manji"],
+  ["立ち澤瀉紋", "omodaka"],
+  ["澤瀉", "omodaka"],
+  ["沢瀉", "omodaka"],
+  ["上羽てふ", "agehacho"],
+  ["揚羽蝶紋", "agehacho"],
+  ["五三ノ桐紋", "gosan-no-kiri"],
+  ["ごさんきり", "gosan-no-kiri"],
+  ["丸に五三の桐", "maru-ni-gosan-no-kiri"],
+  ["五七桐", "goshichi-no-kiri"],
+  ["笹龍胆", "sasa-rindo"],
+  ["二日月三つ星", "futsuka-zuki-mitsu-boshi"],
+  ["九曜", "kuyo"],
+  ["六文銭", "roku-mon-sen"],
+  ["蛇ノ目紋", "janome"],
+  ["ジャメ", "janome"],
+  ["藤", "sagari-fuji"],
+  ["フジ", "sagari-fuji"],
+  ["藤ノ丸", "fuji-no-maru"],
+  ["蜻蛉", "tonbo"],
+  ["Tokugawa", "mitsuba-aoi"],
+  ["TOKUGAWA CREST", "mitsuba-aoi"],
+  ["Hollyhock", "mitsuba-aoi"],
+  ["Three hollyhock leaves", "mitsuba-aoi"],
+  ["three hollyhock leaves in a ring", "maru-ni-mitsuba-aoi"],
+  ["3 hollyhock leaves in a ring", "maru-ni-mitsuba-aoi"],
+  ["ringed three hollyhock leaves", "maru-ni-mitsuba-aoi"],
+  ["3 hollyhock leaves inside a circle", "maru-ni-mitsuba-aoi"],
+  ["Three hollyhock leaves in a circle", "maru-ni-mitsuba-aoi"],
+  ["butterfly", "agehacho"],
+  ["a butterfly", "agehacho"],
+  ["Butterflies", "agehacho"],
+  ["swallowtail butterfly", "agehacho"],
+  ["paulownia", "gosan-no-kiri"],
+  ["Paulownia, five-three-five", "gosan-no-kiri"],
+  ["Hanging wisteria", "sagari-fuji"],
+  ["wisteria", "sagari-fuji"],
+  ["Wisteria wreath", "fuji-no-maru"],
+  ["Takeda lozenges", "takeda-bishi"],
+  ["six coins", "roku-mon-sen"],
+  ["6 coins", "roku-mon-sen"],
+  ["Imperial Seal of Japan", "juroku-yae-giku"],
+  ["Three tomoe in a ring", "maru-ni-hidari-mitsu-tomoe"],
+  ["Standing water plantain", "omodaka"],
+  ["arrowhead", "omodaka"],
+  ["second-day crescent and three stars", "futsuka-zuki-mitsu-boshi"],
+  ["Crescent and star", "tsuki-hoshi"],
+  ["bellflower", "kikyo"],
+  ["balloon flower", "kikyo"],
+  ["Nine luminaries", "kuyo"],
+  ["dragonfly", "tonbo"],
+  ["mitsuba-aoi", "mitsuba-aoi"],
+  ["mitsuba aoi mon", "mitsuba-aoi"],
+  ["mituba aoi", "mitsuba-aoi"],
+  ["kikyō", "kikyo"],
+  ["kikyou", "kikyo"],
+  ["kikyoo", "kikyo"],
+  ["kikyo", "kikyo"],
+  ["KIKKŌ", "kikko"],
+  ["kikkou", "kikko"],
+  ["kikkoo", "kikko"],
+  ["agehachō", "agehacho"],
+  ["agewatyoo", "agehacho"],
+  ["gosan-no-kiri", "gosan-no-kiri"],
+  ["gosankiri", "gosan-no-kiri"],
+  ["Marunigosan-kiri", "maru-ni-gosan-no-kiri"],
+  ["marunigosannokiri", "maru-ni-gosan-no-kiri"],
+  ["goshichi no kiri", "goshichi-no-kiri"],
+  ["gositi kiri", "goshichi-no-kiri"],
+  ["kiku-mon", "juroku-yae-giku"],
+  ["Jūroku yae omote-giku", "juroku-yae-giku"],
+  ["kuyou", "kuyo"],
+  ["Takeda-bishi", "takeda-bishi"],
+  ["futsukazuki mitsuboshi", "futsuka-zuki-mitsu-boshi"],
+  ["maru ni hidari mitsudomoe", "maru-ni-hidari-mitsu-tomoe"],
+  ["hidari mitudomoe", "hidari-mitsu-tomoe"],
+  ["rokumonsen", "roku-mon-sen"],
+  ["janome", "janome"],
+  ["toni", null],
+  ["the", null],
+  ["three crescents", null],
+  ["3 crescent moons", null],
+  ["三つの三日月", null],
+] as const;
+
+describe("catalogue relevance", () => {
+  it.each(queries)("ranks %s with %s first", (text, expected) => {
+    const found = findCrests({ text });
+    if (expected === null) expect(found).toEqual([]);
+    else expect(found[0]?.id).toBe(expected);
+  });
+
+  it("keeps a broad family term focused on relevant motifs", () => {
+    for (const motif of ["butterfly", "paulownia"]) {
+      const results = findCrests({ text: motif });
+      expect(results.length).toBeGreaterThan(1);
+      expect(results.every(({ name, motifs }) => name.en.toLowerCase().includes(motif) || motifs.some((use) => use.motif === motif))).toBe(true);
+    }
+  });
+
+  it("combines first kana, relevance and explicit filters while retaining the written names", () => {
+    const found = findCrests({ text: "hollyhock", initialKana: "マ", ring: true });
+    expect(found[0]?.id).toBe("maru-ni-mitsuba-aoi");
+    expect(found.every(({ name }) => name.reading.startsWith("ま"))).toBe(true);
+    expect(findCrests({ text: "左萬字" })[0]?.name.ja).toBe("左万字");
+    expect(findCrests({ text: "hollyhock", sort: "steps" }).map(({ stats }) => stats.steps)).toEqual(
+      findCrests({ text: "hollyhock" }).map(({ stats }) => stats.steps).sort((a, b) => a - b),
+    );
+  });
+
+  it("counts only the matching motif rows in facets and in descriptions", () => {
+    const compound = manifest("futsuka-zuki-mitsu-boshi")!;
+    expect(findCrests({ motif: "crescent", count: 3 })).toEqual([]);
+    expect(findCrests({ text: "three stars" })).toContain(compound);
+    expect(findCrests({ text: "three stars", motif: "crescent" })).toEqual([]);
+    for (const query of [{ count: 3 }, { text: "three stars" }]) {
+      const counts = facets([compound], query);
+      expect(counts.motifs).toEqual({ star: 1 });
+      expect(counts.counts).toEqual({ 3: 1 });
+    }
+    const query = { motif: "tomoe", count: 3, turn: "left" } as const;
+    expect(facets(MANIFEST, query).turns).toEqual({ left: findCrests(query).length });
+  });
+});
+
+const statuses = bookStates.cells as Record<string, { status: string }>;
+const missing = bookIndex.filter(({ frame, page, row, col }) => statuses[`${frame}-${page}-${row}-${col}`].status === "missing");
+
+describe("undrawn book cells", () => {
+  it.each(["銀杏菱", "いてふ菱", "イチョービシ", "ichōbishi", "ityoubisi"])("ranks frame 5 L1C3 first for %s", (text) => {
+    expect(findBookCells(missing, text)[0]).toMatchObject({ frame: 5, page: "L", row: 1, col: 3 });
+  });
+
+  it("keeps the input order for empty text and ranks a cell's own name over a family match", () => {
+    const cells = [{ label: "Label", familyEn: "Ginkgo" }, { label: "銀杏鶴", nameEn: "Ginkgo" }];
+    expect(findBookCells(cells, "")).toEqual(cells);
+    expect(findBookCells(cells, "ginkgo")).toEqual([...cells].reverse());
+    expect(findBookCells(cells, "zzzz")).toEqual([]);
+  });
+});

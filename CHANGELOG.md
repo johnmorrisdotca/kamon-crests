@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **検索 / Search.** 紋名の完全一致を先に表示し、仮名・ローマ字の表記違い、旧字体、図柄の数や輪の枠を含む検索に対応。一覧では読みの最初の仮名で絞り込め、紋帳で見つかった未作図の紋を開けます。 Exact crest names rank first. Search accepts kana, romaji variants, older kanji and descriptions with motif counts and ring frames. The demo adds browsing by first kana and links to matching undrawn cells in the 1892 book.
+
 ## [1.9.0] - 2026-12-07
 
 ### Added

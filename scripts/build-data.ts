@@ -14,6 +14,7 @@ import { ALL } from "./crests/index.ts";
 import { CHAPTERS, FAMILIES, placeAll } from "./crests/families.ts";
 import { NUMBERS } from "./crests/numbers.ts";
 import { RENAMED } from "./crests/renamed.ts";
+import { COUNT_WORDS, MOTIF_SEARCH_TERMS, OLD_KANJI, RING_WORDS, STOP_WORDS } from "./crests/search-terms.ts";
 import { USED_BY } from "./crests/used-by.ts";
 import { BUDGET_BYTES, CEILING_BYTES } from "./data-config.ts";
 import { writeCountDocuments } from "./display-counts.mjs";
@@ -308,6 +309,14 @@ ${built.map(({ def, construction }) => `## ${def.name.en} \u00b7 ${def.name.ja} 
 // Every Japanese string in the data, with its English, for the reviewer.
 const ja: string[] = [];
 const row = (where: string, jaText: string, enText: string): void => void ja.push(`| ${where} | ${jaText.replace(/\|/g, "\\|")} | ${enText.replace(/\|/g, "\\|")} |`);
+const searchAliases = Object.fromEntries(built.flatMap(({ def }) => def.searchAliases === undefined ? [] : [[def.id, def.searchAliases.flatMap(({ en, ja }) => [en, ja])]]));
+writeFileSync("src/data/search.data.ts", HEADER + Object.entries({ COUNT_WORDS, MOTIF_SEARCH_TERMS, OLD_KANJI, RING_WORDS, STOP_WORDS, SEARCH_ALIASES: searchAliases })
+  .map(([name, value]) => `export const ${name} = ${JSON.stringify(value)};`)
+  .join("\n") + "\n");
+for (const [old, current] of Object.entries(OLD_KANJI)) row("search: old and current kanji", `${old} / ${current}`, "Old / current character form");
+for (const [en, ...readings] of COUNT_WORDS) row("search: count", readings.join(" / "), en);
+row("search: ring frame", RING_WORDS.ja.join(" / "), RING_WORDS.en.join(" / "));
+for (const [id, alias] of Object.entries(MOTIF_SEARCH_TERMS)) row(`search: motif \`${id}\``, alias.ja, alias.en.join(" / "));
 for (const group of [FRAMES, MOTIFS, ARRANGEMENTS, TURNS, ORIGINS]) {
   for (const one of group) {
     row(`term \`${one.id}\``, `${one.ja} (${one.reading})`, one.en);
@@ -317,6 +326,7 @@ for (const group of [FRAMES, MOTIFS, ARRANGEMENTS, TURNS, ORIGINS]) {
 for (const one of familyOrder) row(`family \`${one.id}\``, `${one.ja} (${one.reading})`, one.en);
 for (const { def } of built) {
   row(`\`${def.id}\` name`, `${def.name.ja} (${def.reading})`, def.name.en);
+  for (const alias of def.searchAliases ?? []) row(`\`${def.id}\` search alias`, alias.ja, alias.en);
   row(`\`${def.id}\` construction`, def.construction.ja, def.construction.en);
   if (def.note !== undefined) row(`\`${def.id}\` note`, def.note.ja, def.note.en);
   if (def.source !== undefined) row(`\`${def.id}\` source, place`, def.source.place.ja, def.source.place.en);

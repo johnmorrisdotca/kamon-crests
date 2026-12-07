@@ -4,6 +4,35 @@ Every Japanese string the data and the demo hold, with its English, for a native
 
 | Where | 日本語 | English |
 | --- | --- | --- |
+| search: old and current kanji | 萬 / 万 | Old / current character form |
+| search: old and current kanji | 澤 / 沢 | Old / current character form |
+| search: old and current kanji | 變 / 変 | Old / current character form |
+| search: old and current kanji | 會 / 会 | Old / current character form |
+| search: old and current kanji | 國 / 国 | Old / current character form |
+| search: old and current kanji | 雙 / 双 | Old / current character form |
+| search: old and current kanji | 櫻 / 桜 | Old / current character form |
+| search: old and current kanji | 龍 / 竜 | Old / current character form |
+| search: old and current kanji | 龜 / 亀 | Old / current character form |
+| search: old and current kanji | 劍 / 剣 | Old / current character form |
+| search: count | 一つ / ひとつ | one |
+| search: count | 二つ / ふたつ | two |
+| search: count | 三つ / みっつ / みつ | three |
+| search: count | 四つ / よっつ / よつ | four |
+| search: count | 五つ / いつつ | five |
+| search: count | 六つ / むっつ / むつ | six |
+| search: count | 七つ / ななつ | seven |
+| search: count | 八つ / やっつ / やつ | eight |
+| search: count | 九つ / ここのつ | nine |
+| search: count | 十 / とお | ten |
+| search: count | 十一 | eleven |
+| search: count | 十二 | twelve |
+| search: count | 十三 | thirteen |
+| search: count | 十四 | fourteen |
+| search: count | 十五 | fifteen |
+| search: count | 十六 | sixteen |
+| search: ring frame | 丸に / まるに / 輪の中に / 輪入り | in a ring / in a circle / inside a ring / inside a circle / ringed / ring |
+| search: motif `hollyhock` | 葵の葉 | hollyhock leaf / hollyhock leaves |
+| search: motif `sword-leaf` | 沢瀉 | arrowhead |
 | term `none` | 枠なし (わくなし) | No frame |
 | term `none` about | 図柄だけで、まわりに枠がありません。 | The motif stands on its own, with nothing round it. |
 | term `ring-thread` | 糸輪 (いとわ) | Thread ring |
@@ -511,6 +540,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `hon-no-ji` | 本 (ほん) | Character "origin" |
 | family `yama-no-ji` | 山 (やま) | Character "mountain" |
 | `mitsuba-aoi` name | 三つ葉葵 (みつばあおい) | Three hollyhock leaves |
+| `mitsuba-aoi` search alias | 三ッあふひ | Three hollyhock leaves |
 | `mitsuba-aoi` construction | 心形の葉を三枚、120度ずつ離し、葉先を中心に、二つの丸い葉の耳を外側に向けて置き、葉の間を白い茎で分けます。すべての縁はコンパスの円の弧か、定規の直線です。葉の耳は一つの円、まっすぐな辺は二つの格子点を通る直線、葉脈は幅1.7の白い弧で、まっすぐな線は一本もありません。葉の半分ごとに、切れ込みの横の渦から縁へ、七本の白い葉脈が扇のように広がります（最後の一本は中央の葉脈から出ます）。どれも切れ込みの方へふくらみます。下の六本からは枝が一本ずつ出て、反対の方へふくらみ、一つ前の葉脈が縁に届くところで終わります。そのため、葉脈の間の黒い部分は、渦の側と縁の側がとがり、真ん中が太い、木の葉の形になります。となり合う先と先の間には、小さなとがった形が入ります。二つの耳の間には、中心近くから葉の軸に沿って黒い紡錘形が伸び、切れ込みで尖って終わります。その横で、葉の輪郭が鉤のついた渦に巻き込みます。 | Three heart-shaped leaves a third of a turn apart, each with its point at the centre and its two round lobes outside, white stems between them. Every edge is an arc of a compass circle or a ruled line: each lobe is one circle, its straight side a line through two grid points, and its veins are white arcs 1.7 wide, every one bowed. In each half of a leaf seven veins fan out from the curl beside the notch to the edge (the last leaves the midrib), each bowing towards the notch; from each of the lower six a branch bows the other way and ends where the vein before it ends. So the black cell between two veins is a lens, pointed at the curl and at the edge, with a smaller pointed cell between each pair of tips. Between the two lobes a black spindle runs up the leaf's axis from near the centre and ends in a point at the notch; beside it the outline rolls into a curl with a hook. |
 | `mitsuba-aoi` source, place | 右頁、一段目、右から一列目「三ツあふひ」（葉脈だけ。寸法を測り、コンパスと定規で描いたもの。本の図は、三枚の葉先が外を向きます） | right page, first row, first column from the right: 三ツあふひ (the leaf's veins only: measured, and drawn with compass and ruler; the book draws its three leaves with their tips outwards) |
 | `mitsuba-aoi` family | 徳川 (とくがわ) | Tokugawa |
@@ -534,6 +564,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mutsu-aoi-guruma` construction | 六枚の葵の葉を、丸い中心のまわりに6分の1回転ずつ向きを変えて、葉先を外へ向けて置きます。となり合う葉の間には細い白線を残します。中心から葉ごとに細いスポークを二本ずつ伸ばします。葉はハート形で、茎の両側に丸い裂片を一つずつ描き、葉先からそれぞれの裂片に接する直線を定規で引きます。それぞれの裂片の中の茎のそばに小さな渦を一つずつ置き、渦から葉の縁へ向けて先のとがった葉脈を扇のように並べ、それぞれを細い白線で囲み、中央の線の上につぼみ形を置きます。 | Six hollyhock leaves point outward around a round hub, a sixth of a turn apart, a white line between neighbours. Two slender spokes run from the hub to each leaf. A leaf is a heart: a round lobe each side of the stem and a side ruled from the tip to touch each lobe. A small curl stands beside the stem in each lobe, pointed blades fan from the curl toward the edge with a white line round each, and a bud lies on the middle line. |
 | `mutsu-aoi-guruma` source, place | 左頁、一段目、右から一列目「六ッ葵車」 | left page, first row, first column from the right: 六ッ葵車 |
 | `maru-ni-mitsuba-aoi` name | 丸に三つ葉葵 (まるにみつばあおい) | Three hollyhock leaves in a circle |
+| `maru-ni-mitsuba-aoi` search alias | 輪に三つ葉葵 | Three hollyhock leaves in a ring |
 | `maru-ni-mitsuba-aoi` construction | 三つ葉葵を、直径の約10分の1の太さの輪（中心から100と81の円）の中に収めます。各葉の黒い紡錘形は、切れ込みの上でくさび形に広がって輪につながり、その両側、葉の耳と輪の間に白い角の形が残ります。 | The three hollyhock leaves inside a ring about a tenth of the diameter thick (100 and 81 about the centre). Each leaf's black spindle widens above the notch into a wedge that joins the ring, with a white horn either side of it between the lobe and the ring. |
 | `maru-ni-mitsuba-aoi` source, place | 右頁、一段目、右から一列目「三ツあふひ」（葉脈だけ。寸法を測り、コンパスと定規で描いたもの。本の図は、三枚の葉先が外を向きます） | right page, first row, first column from the right: 三ツあふひ (the leaf's veins only: measured, and drawn with compass and ruler; the book draws its three leaves with their tips outwards) |
 | `maru-ni-mitsuba-aoi` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは輪のない「三ッあふひ」（37コマ、右頁、一段目、右から一列目）で、輪に入った三つ葉葵はありません。葉はこのパッケージの「三つ葉葵」と同じで、このパッケージの中輪（ルール6）に入れています。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。 | No cell of its own in the 1892 crest book: the book has 三ッあふひ (frame 37, right page, first row, first column) without a ring, and no three hollyhock leaves in a ring. Its leaves are the package's 三つ葉葵 mitsuba-aoi, set in the package's medium ring (rule 6). Its proportions were measured from present-day pictures (NOTICE.md), not from the book. |
@@ -1851,6 +1882,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chidori` note | この千鳥の作図は、現代の家紋の作図の本にあるコンパスの作図と、同じ手順で描き直したものです。飾りのない千鳥がのっている、著作権の切れた資料が見つかったら、それをもとに作り直します。 | Its construction re-strikes the compass construction shown in a modern crest-drawing manual; it will be rebuilt from a public-domain source when one with a plain plover is found. |
 | `chidori` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の千鳥は、波と組んだ「浪に千鳥」（23コマ、左頁、一段目、右から二列目）だけで、千鳥だけの図はありません。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。 | No cell of its own in the 1892 crest book: the book has the plover only with waves, 浪に千鳥 (frame 23, left page, first row, second column), and no plover alone. Its proportions were measured from present-day pictures (NOTICE.md), not from the book. |
 | `agehacho` name | 揚羽蝶 (あげはちょう) | Swallowtail butterfly |
+| `agehacho` search alias | 上羽てふ | Swallowtail butterfly |
 | `agehacho` construction | 横から見た蝶です。上に手前の前翅を置きます。広い翅に輪のある目玉を三つ入れ、それぞれの下に短い線を一本ずつ引き、翅の下の縁は二本の波形の線にして、その下に頭へ向かう翅脈を七本引きます。左には、目玉が二つある奥の細い前翅がのぞき、その下に線を扇形に並べます。右奥には後翅を置き、上に波打つ尾を二つつけ、曲がった線を四本引きます。触角は、一本を二本線の管にして手前の翅のふちに沿わせ、先を巻きます。もう一本の管は、頭から奥の前翅の下を通して、先を巻きます。下には、丸く盛り上がった頭に輪のある目と巻いた舌を置き、曲がった脚を左に二本、右に二本、葉の形を一つ、後翅の下にかぎを一つ描きます。奥のものから順に重ね、手前のものの周りには白い線を残します。 | The butterfly is seen from the side. The near forewing stands at the top: a broad wing with three ringed eyes, each with a dash below it, and a foot of two scalloped lines, below which seven veins are ruled to the head. The narrower far forewing shows at the left with two ringed eyes and a fan of lines below it, and the hindwing lies behind at the right with two lobed tails above it and four curved ribs. One feeler is a tube of two lines that runs along the near wing's edge and winds into a curl; the other is a tube that runs from the head under the far wing to a curl. Below are the head with its dome, its ringed eye and a curled tongue, two bent legs at the left, two more at the right, a blade, and a hook at the hindwing's foot. Each part is laid from back to front, with a white line round the part in front. |
 | `agehacho` note | この絵は、右から三列目の「上羽てふ」の図から描き直しました。以前の絵は、となりの右から二列目「おぐらてふ」の図から測ったもので、今はその絵が小倉蝶（`ogura-cho`）という別の家紋になっています。 | Redrawn from its own cell, 上羽てふ (agehachō), the third column from the right. The first drawing was measured from the next cell, おぐらてふ (ogura chō), the second column; that drawing is now the crest 小倉蝶 (`ogura-cho`). |
 | `agehacho` source, place | 右頁、二段目、右から三列目「上羽てふ」 | right page, second row, third column from the right: 上羽てふ |
@@ -3155,6 +3187,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `migi-hitotsu-tomoe` construction | 左一つ巴と同じ円を、左右に返して同じ位置に描いたものです。尾は頭のまわりを逆向きに回り、左上で細くなって、外円の上で尖ります。 | The left one-comma tomoe turned the other way: the same circles, struck in place the other way round, so that the tail wraps round the head the other way and thins to a point on the outer circle at the upper left. |
 | `migi-hitotsu-tomoe` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは左向きの「左一ッ巴」（11コマ、右頁、二段目、右から一列目）だけです。この紋は、このパッケージの「左一つ巴」を反対向きに描いたもので、寸法はその紋と同じです。 | No cell of its own in the 1892 crest book: the book has only the left-turning 左一ッ巴 (frame 11, right page, second row, first column). This is the package's left one-comma tomoe struck the other way round, its proportions as that crest's. |
 | `maru-ni-hidari-mitsu-tomoe` name | 丸に左三つ巴 (まるにひだりみつどもえ) | Left three-comma tomoe in a circle |
+| `maru-ni-hidari-mitsu-tomoe` search alias | 丸に三ッともゑ | Three tomoe in a ring |
 | `maru-ni-hidari-mitsu-tomoe` construction | 輪の中に巴を三分の一回転ずつ回して置きます。丸い頭と内側の外円を、両方に接する肩の弧で結びます。尾の内側を円弧で引き、次の頭のまわりに先のとがった白いすき間を残します。 | Turn the three commas at equal thirds inside the ring. Join each round head to the motif rim with a tangent shoulder. The tail follows an inner compass circle, leaving a pointed paper channel round the next head. |
 | `maru-ni-hidari-mitsu-tomoe` source, place | 右頁、二段目、右から二列目「丸に三ッともゑ」 | right page, second row, second column from the right: 丸に三ッともゑ |
 | `maru-ni-hidari-mitsu-tomoe` family | 八幡社 (はちまんしゃ) | Hachiman shrines |
@@ -3640,7 +3673,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `book_page_R` | 右ページ | Right page |
 | demo `book_page_L` | 左ページ | Left page |
 | demo `book_source` | 国立国会図書館でこのページを見る | See this page at the National Diet Library |
-| demo `book_search_hint` | 紋帳の表記・紋名・読み | Printed label, name or reading |
+| demo `book_search_hint` | 紋帳の表記・紋名・仮名・ローマ字 | Printed label, name, kana or romaji |
 | demo `book_all_families` | すべての種類 | All families |
 | demo `book_family_三` | 三 | Character “three” |
 | demo `book_family_升` | 升 | Measuring box |
@@ -3767,7 +3800,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `complexity` | 複雑さ | Complexity |
 | demo `blurb_parts` | 家紋を説明する部品の一覧です。種類と部品を選ぶと、それを持つ家紋がすべて見つかります。 | The parts a crest is described in. Pick a kind, then a part, to see every crest that has it. |
 | demo `search` | 検索 | Search |
-| demo `search_hint` | 名前・家・読み・部品：徳川、桐、ともえ、hollyhock | A name, a clan, a reading or a part: Tokugawa, 桐, ともえ, hollyhock |
+| demo `search_hint` | 名前や図柄で検索（例：丸に三つ葉葵） | Name or description, e.g. three hollyhock leaves in a ring |
+| demo `search_kana` | 読みの最初の仮名 | First kana |
+| demo `search_book_title` | 1892年の紋帳にある未作図の紋 | Undrawn matches in the 1892 crest book |
+| demo `search_book_more` | 紋帳で{n}件すべてを見る | See all {n} matches in Book |
 | demo `frame` | 枠 | Frame |
 | demo `frame_all` | 指定なし | Any |
 | demo `frame_none` | 枠なし | No frame |

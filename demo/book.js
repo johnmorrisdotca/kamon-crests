@@ -1,17 +1,19 @@
 // The Book tab, with its own frame and filters. The demo owns the address and opens the shared crest card.
 import { WORDS } from "./words.js";
+import { findBookCells } from "./dist/search.js";
 
 export const BOOK_PARAMS = ["frame", "page", "family", "status", "q"];
 
 export function mountBook({ language, say, asked, onOpen, onChange }) {
   const $ = (id) => document.getElementById(id);
   const { cells, families, counts } = JSON.parse($("book-data").textContent);
+  const familyNames = new Map(families.map(({ ja, en }) => [ja, en ?? WORDS.en[`book_family_${ja}`]]));
+  for (const cell of cells) cell.familyEn = familyNames.get(cell.family);
+  const undrawn = cells.filter(({ status }) => status === "missing");
   const frames = Object.keys(counts.frames).map(Number);
   const pageKey = ({ frame, page }) => `${frame}${page}`;
   const pages = new Set(Object.keys(counts.pages));
   const statuses = ["drawn", "missing", "held"];
-  const lookup = (text) => text.normalize("NFKC").toLowerCase().replace(/[ァ-ヶ]/gu, (kana) => String.fromCharCode(kana.charCodeAt(0) - 0x60));
-  const searchable = new Map(cells.map((cell) => [cell, [cell.label, cell.name, cell.reading, cell.nameEn].filter(Boolean).map(lookup)]));
   const incoming = asked.get("tab") === "book" ? asked : new URLSearchParams();
   const askedFrame = Number(incoming.get("frame"));
   const askedFamily = incoming.get("family");
@@ -53,12 +55,10 @@ export function mountBook({ language, say, asked, onOpen, onChange }) {
   }
 
   function matchingCells() {
-    const terms = lookup(state.query.trim()).split(/\s+/u).filter(Boolean);
-    return cells.filter((cell) =>
+    return findBookCells(cells.filter((cell) =>
       (state.family === "" || cell.family === state.family) &&
-      (state.status === "" || cell.status === state.status) &&
-      terms.every((term) => searchable.get(cell).some((text) => text.includes(term))),
-    );
+      (state.status === "" || cell.status === state.status),
+    ), state.query);
   }
 
   function selectPage(frame, preferredPage) {
@@ -121,7 +121,7 @@ export function mountBook({ language, say, asked, onOpen, onChange }) {
 
   function render() {
     const matches = matchingCells();
-    const view = matches.filter((cell) => pageKey(cell) === pageKey(state));
+    const view = matches.filter((cell) => pageKey(cell) === pageKey(state)).sort((a, b) => a.row - b.row || a.col - b.col);
     const foundFrames = new Set(matches.map((cell) => cell.frame));
     for (const [frame, button] of frameButtons) {
       button.setAttribute("aria-pressed", String(state.frame === frame));
@@ -191,9 +191,12 @@ export function mountBook({ language, say, asked, onOpen, onChange }) {
     });
   }
   for (const [id, key, event] of [["book-search", "query", "input"], ["book-family", "family", "change"], ["book-status", "status", "change"]]) {
-    $(id).addEventListener(event, () => {
+    $(id).addEventListener(event, (change) => {
+      if (change.isComposing) return;
       state[key] = $(id).value;
-      showFirstMatch(matchingCells());
+      const matches = matchingCells();
+      if (key === "query" && state.query.trim() !== "" && matches.length > 0) selectPage(matches[0].frame, matches[0].page);
+      else showFirstMatch(matches);
       changeView();
     });
   }
@@ -203,6 +206,27 @@ export function mountBook({ language, say, asked, onOpen, onChange }) {
   if (!frames.includes(askedFrame)) showFirstMatch(matchingCells());
   return {
     writeUrl,
+    showUndrawn(text) {
+      const query = text.trim();
+      const matches = /[\p{L}\p{N}]/u.test(query) ? findBookCells(undrawn, query) : [];
+      $("search-book").hidden = matches.length === 0;
+      const bookUrl = new URL(location.pathname, location.href);
+      bookUrl.search = new URLSearchParams({ tab: "book", status: "missing", q: query, lang: language.lang });
+      const names = matches.slice(0, 8).map((cell) => {
+        const href = new URL(bookUrl);
+        const { frame, page, row, col, reading, name, label } = cell;
+        href.searchParams.set("frame", frame);
+        href.searchParams.set("page", page);
+        href.hash = `cell-${frame}-${page}-${row}-${col}`;
+        return make("li", {}, make("a", { href, lang: "ja", textContent: name ?? label }), ...(reading ? [make("small", { lang: "ja", textContent: reading })] : []));
+      });
+      $("search-book-results").replaceChildren(...names);
+      const more = $("search-book-more");
+      more.hidden = matches.length <= names.length;
+      more.href = bookUrl.href;
+      more.textContent = say("search_book_more", { n: number(matches.length) });
+      return matches.length > 0;
+    },
     get hash() { return state.anchor; },
     show() {
       setWords();
