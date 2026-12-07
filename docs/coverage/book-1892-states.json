@@ -2640,7 +2640,8 @@
     "21-R-4-3": {
       "status": "drawn",
       "crestIds": [
-        "daki-takanoha"
+        "daki-takanoha",
+        "maru-ni-daki-takanoha"
       ]
     },
     "21-R-4-4": {
@@ -5672,7 +5673,8 @@
     "40-R-1-4": {
       "status": "drawn",
       "crestIds": [
-        "toki-kikyo"
+        "toki-kikyo",
+        "maru-ni-toki-kikyo"
       ]
     },
     "40-R-2-1": {

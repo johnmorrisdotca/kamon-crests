@@ -414,7 +414,7 @@ export const maruNiYatsuYaguruma = defineCrest({
 
 export const dakiTakanoha = defineCrest({
   id: "daki-takanoha",
-  measured: "The だき鷹 of the 1892 crest book (frame 21, right page, fourth row, third cell from the right), measured in units of the layout circle 96, the cell 1.61 pixels to a unit, the middle the centre of the feathers' outer edge. The two feathers are a band about the middle: the outer vane from 80 to 95, the shaft from 72 to 78, the inner vane from 53 to 70 round the round hole, the white lines between them 2 wide. Each feather's tip is a circle of 21, half the band, its centre on the band's middle circle 17 degrees to its side of the top; the vanes end 165 degrees round from the top, and the quill runs on from the shaft across the axis to a rounded end 91 below the middle and 15 to the other side, the left quill over the right. Each vane is striped by pairs of white lines 9 apart at 38 and 102 degrees from the top, and the outer vane again at 158, leaning 30 degrees off the radius so that from the shaft out they run towards the tip. The left feather is built and the right one is its mirror image; the book's two differ by hand. The book writes 鷹 (or たか) for 鷹の羽 throughout: on the same page 丸に一本たか is 丸に一つ鷹の羽 and 丸に二本たか is 丸に並び鷹の羽, so the label だき鷹 is 抱き鷹の羽, read だきたかのは. No picture of the crest was found on Wikimedia Commons.",
+  measured: "The だき鷹 of the 1892 crest book (frame 21, right page, fourth row, third cell from the right), measured in units of the layout circle 96, the cell 1.61 pixels to a unit, the middle the centre of the feathers' outer edge. The two feathers are a band about the middle: the outer vane from 80 to 95, the shaft from 72 to 78, the inner vane from 53 to 70 round the round hole, the white lines between them 2 wide. Each feather's tip is a circle of 21, half the band; in the print its centre stands on the band's middle circle (74 out) about 17 degrees to its side of the top. Ours sets it at 14 degrees, so that the tip circle laps the axis (its centre 17.9 from it, against 21.6 at 17 degrees, where the two round tips would only just miss) and is cut by a ruled line a white line's half width to its side: the two tips face each other across a white line 2 wide at the top, as the print's do; the vanes end 165 degrees round from the top, and the quill runs on from the shaft across the axis to a rounded end 91 below the middle and 15 to the other side, the left quill over the right. Each vane is striped by pairs of white lines 9 apart at 38 and 102 degrees from the top, and the outer vane again at 158, leaning 30 degrees off the radius so that from the shaft out they run towards the tip. The left feather is built and the right one is its mirror image; the book's two differ by hand. The book writes 鷹 (or たか) for 鷹の羽 throughout: on the same page 丸に一本たか is 丸に一つ鷹の羽 and 丸に二本たか is 丸に並び鷹の羽, so the label だき鷹 is 抱き鷹の羽, read だきたかのは. No picture of the crest was found on Wikimedia Commons.",
   source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "right page, fourth row, third cell from the right: だき鷹 (measured, and drawn with compass and ruler)", ja: "右頁、四段目、右から三列目「だき鷹」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ_TODAY, measured: true },
   name: { en: "Embracing hawk feathers", ja: "抱き鷹の羽" },
   reading: "だきたかのは",
@@ -424,10 +424,38 @@ export const dakiTakanoha = defineCrest({
   families: [],
   aliases: ["embracing hawk feathers", "daki taka", "抱き鷹", "だきたか", "だき鷹"],
   construction: {
-    en: "Two hawk feathers bent round a round hole, their rounded tips meeting at the top and their quills crossing below. Each feather is a band about the middle, between circles struck about it: the outer vane, the shaft and the inner vane, with white lines between. Its tip is a circle of half the band's width, and its vanes are striped by pairs of ruled white lines that run from the shaft out towards the tip. The quill runs on from the shaft at the foot in a ruled bar with a rounded end, the left one over the right. The left feather is built first, and the right one is the same mirrored, built where it stands.",
+    en: "Two hawk feathers bent round a round hole, their rounded tips facing each other across a white line at the top and their quills crossing below. Each feather is a band about the middle, between circles struck about it: the outer vane, the shaft and the inner vane, with white lines between. Its tip is a circle of half the band's width, and its vanes are striped by pairs of ruled white lines that run from the shaft out towards the tip. The quill runs on from the shaft at the foot in a ruled bar with a rounded end, the left one over the right. The left feather is built first, and the right one is the same mirrored, built where it stands.",
     ja: "丸い穴のまわりに、二枚の鷹の羽を曲げて置きます。丸い羽先は上で向き合い、羽の根もとの軸は下で交わります。羽は、中心のまわりに描いた円の間の帯で、外側の羽弁、軸、内側の羽弁の三つに分かれ、その間に白い線があります。羽先は帯の半分の幅の円です。羽には、直線で引いた二本ずつの白いすじが、軸から外へ、羽先のほうに向かってななめに入ります。根もとの軸は、羽の下のはしから先が丸い直線の棒になってのび、左の軸が右の軸の上を通ります。左の羽を先に作図し、右の羽は同じものを左右反転させて、その場で作図します。",
   },
   build(c) {
+    dakiTakanohaBuild(c, "hawk-feather");
+  },
+});
+
+/** How far 抱き鷹の羽's feathers reach from the centre, in the page's units, as the plain crest draws them. */
+const DAKI_TAKANOHA_REACH = 95.22;
+
+export const maruNiDakiTakanoha = defineCrest({
+  id: "maru-ni-daki-takanoha",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 21, where the book prints its hawk feathers, rings them as 丸にちがひ鷹 (crossed feathers, right page, first row, first column from the right) and as 丸に二本たか, 丸に一本たか and 丸に三枚たか (two, one and three feathers, second row, first to third columns from the right), but has no embracing pair in a ring. The feathers are the package's 抱き鷹の羽 daki-takanoha, measured from だき鷹 (frame 21, right page, fourth row, third column from the right), unchanged but for their size, set in the package's medium ring with the package's white inside it (rule 6). Their farthest point, 95.22 from the centre, as the plain crest's construction reaches on the layout circle of radius 96, is scaled to 0.79 of the radius, so they meet the ring's white.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の鷹の羽が並ぶ21コマには、輪に入った鷹の羽として、違い鷹の羽（「丸にちがひ鷹」、右頁、一段目、右から一列目）と、二本、一本、三枚の鷹の羽（「丸に二本たか」「丸に一本たか」「丸に三枚たか」、二段目、右から一、二、三列目）がありますが、抱き鷹の羽を輪に入れた図はありません。羽は、紋帳の「だき鷹」（21コマ、右頁、四段目、右から三列目）から測った、このパッケージの「抱き鷹の羽」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。図の円の半径を96とすると、輪のない「抱き鷹の羽」の作図では、羽は中心から95.22まで届きます。この羽を半径の0.79倍まで縮め、輪の内側の白に接するようにしています。",
+  },
+  name: { en: "Embracing hawk feathers in a circle", ja: "丸に抱き鷹の羽" },
+  reading: "まるにだきたかのは",
+  romaji: "maru ni daki taka no ha",
+  frame: "ring-medium",
+  motifs: [{ motif: "hawk-feather", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["丸に抱き鷹", "丸にだき鷹", "maru ni daki taka"],
+  construction: {
+    en: "The two hawk feathers bent round a round hole, their tips facing each other across a white line at the top and their quills crossing below, scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.",
+    ja: "丸い穴のまわりに曲げた二枚の鷹の羽（羽先は上で向き合い、軸は下で交わります）を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。",
+  },
+  source: dakiTakanoha.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / DAKI_TAKANOHA_REACH);
     dakiTakanohaBuild(c, "hawk-feather");
   },
 });

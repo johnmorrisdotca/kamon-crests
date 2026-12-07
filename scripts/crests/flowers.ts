@@ -224,6 +224,30 @@ export const tokiKikyo = defineCrest({
   },
 });
 
+export const maruNiTokiKikyo = defineCrest({
+  id: "maru-ni-toki-kikyo",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frames 40 and 41, where the book prints its bellflowers, have no Toki bellflower in a ring. 41 R r1 c4 丸に一ッききやう is one bellflower seen from the side, and 40 R r2 c3 石持ききやう sits in a black disc. The flower is the package's 土岐桔梗 toki-kikyo, measured from 土岐ききやう (frame 40, right page, first row, fourth column from the right), drawn by the same construction at a smaller reach and set in the package's medium ring with the package's white inside it (rule 6), its petal tips at 0.79 of the radius.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の桔梗が並ぶ40コマと41コマには、土岐桔梗を輪に入れた図がありません。41コマ、右頁、一段目、右から四列目の「丸に一ッききやう」は横から見た桔梗、40コマ、右頁、二段目、右から三列目の「石持ききやう」は黒い丸の中の桔梗です。花は、紋帳の「土岐ききやう」（40コマ、右頁、一段目、右から四列目）から測った、このパッケージの「土岐桔梗」です。同じ作図で大きさだけを小さくし、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。花びらの先は、中心から半径の0.79倍のところにあります。",
+  },
+  name: { en: "Toki balloon flower in a circle", ja: "丸に土岐桔梗" },
+  reading: "まるにときききょう",
+  romaji: "maru ni Toki kikyō",
+  frame: "ring-medium",
+  motifs: kikyo.motifs,
+  families: [fam("Toki", "土岐", "とき")],
+  aliases: ["maru ni toki kikyo", "丸に土岐ききょう"],
+  construction: {
+    en: "The Toki bellflower, five broad pointed petals round a large circular heart, inside a ring about a tenth of the diameter thick, a narrow gap inside it.",
+    ja: "大きな円い中心を、先のとがった幅広い花びら五枚で囲む土岐桔梗を、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。",
+  },
+  source: tokiKikyo.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    kikyo5(c, "bellflower", inner - RING_GAP, true);
+  },
+});
+
 export const yaseKikyo = defineCrest({
   id: "yase-kikyo",
   name: { en: "Thin balloon flower", ja: "痩せ桔梗" },
