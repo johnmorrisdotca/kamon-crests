@@ -12,8 +12,8 @@ const RIM = 100;
 const AT: V = [0, RIM];
 // The quince is the catalogue's, at six fifths of its size, with its inward lobe and its side lobes shortened to the cell's reach.
 const SIZE = 1.2;
-const INWARD: Lobe = { ...UPRIGHT, crown: { c: [0, -13], r: 85 }, shoulderX: 13, shoulderWidth: 26, cut: { c: [0, 2], r: 50.5 } };
-const ALONG: Lobe = { ...SIDE, cut: { c: [0, 4], r: 54 } };
+const INWARD: Lobe = { ...UPRIGHT, crown: { c: [0, -13], r: 85 }, shoulderX: 13, shoulderWidth: 26 };
+const ALONG: Lobe = { ...SIDE, cut: { c: [0, 21], r: 37 }, band: { c: [0, 21], r: 32 } };
 
 /** A piece of the quince, drawn about its own centre and pointing up, set on the rim: turned `turn` degrees clockwise, sized, and moved to the top of the circle. */
 const onRim = (region: Region, turn: number): Region => region.map((piece): Piece => {

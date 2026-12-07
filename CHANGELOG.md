@@ -14,6 +14,8 @@ All notable changes to this project are written here. The format follows
 
 - **七宝 (`shippo`) is redrawn from its own cell** in frame 14 of the 1892 crest book. The four discs are larger and sit farther in. The curved lenses leave the print's smaller white star and a fine white gap alongside each disc.
 
+- **木瓜 (`mokko`) is redrawn from its own cell** in frame 44 of the 1892 crest book. The inner band follows the print's flattened oval and ends in four pairs of inward curls. Each side stamen ends in a single rounded tip. 丸に木瓜, 庵木瓜, 蔓木瓜, 剣木瓜, 丸に剣木瓜 and 三つ割り木瓜 pick up the redraw. The motifs in the two medium rings still reach the ring's white.
+
 ## [1.15.0] - 2026-12-08
 
 ### Added

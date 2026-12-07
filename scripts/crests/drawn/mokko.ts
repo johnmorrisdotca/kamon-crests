@@ -27,24 +27,34 @@ export interface Lobe {
   parting?: number;
 }
 
-export const UPRIGHT: Lobe = {
+const ORIGINAL_UPRIGHT: Lobe = {
   crown: { c: [0, -5], r: 85 }, shoulderWidth: 27, shoulderX: 27,
   cut: { c: [0, 2], r: 52 }, band: { c: [0, 1], r: 44 }, bandHalfWidth: 4, bandAngle: 51,
   petalTip: { c: [0, 29], r: 9 }, petalShoulder: { c: [12, 21], r: 10 }, petalJoin: 22, seam: 0.84, stamenLength: 20,
 };
-export const SIDE: Lobe = {
+const ORIGINAL_SIDE: Lobe = {
   crown: { c: [0, 55], r: 45 }, shoulderWidth: 25, shoulderX: 18,
   cut: { c: [0, 4], r: 58 }, band: { c: [0, 4], r: 48 }, bandHalfWidth: 4, bandAngle: 54,
-  petalTip: { c: [0, 38], r: 10 }, petalShoulder: { c: [12, 27], r: 11 }, petalJoin: 26, seam: 1 / UPRIGHT.seam, stamenLength: 24,
+  petalTip: { c: [0, 38], r: 10 }, petalShoulder: { c: [12, 27], r: 11 }, petalJoin: 26, seam: 1 / ORIGINAL_UPRIGHT.seam, stamenLength: 24,
+};
+
+// Frame 44's plain 木瓜, with the side tips at 100. The white between each lobe and its band is 2.5 wide.
+export const UPRIGHT: Lobe = {
+  ...ORIGINAL_UPRIGHT, cut: { c: [0, -4], r: 52.5 }, band: { c: [0, -4], r: 47.5 }, bandHalfWidth: 2.5, bandAngle: 54,
+};
+export const SIDE: Lobe = {
+  ...ORIGINAL_SIDE, cut: { c: [0, 26], r: 37 }, band: { c: [0, 26], r: 32 }, bandHalfWidth: 2.5, bandAngle: 42,
+  // Carry the petal's base past the stamen to fill the tiny hole between the shoulder and tip circles.
+  petalJoin: 29,
 };
 
 const RINGED_UPRIGHT: Lobe = {
-  ...UPRIGHT, crown: { c: [0, 9], r: 85 }, shoulderX: 29, cut: { c: [0, 4], r: 53 },
+  ...UPRIGHT, crown: { c: [0, 9], r: 85 }, shoulderX: 29, cut: { c: [0, 3], r: 52.5 }, band: { c: [0, 3], r: 47.5 },
 };
 
 const HUT_UPRIGHT: Lobe = { ...UPRIGHT, crown: { c: [0, -1], r: 85 }, shoulderX: 28 };
 const HUT_BOTTOM: Lobe = {
-  ...UPRIGHT, crown: { c: [0, -7], r: 85 }, shoulderX: 26, band: { c: [0, 0], r: 44 },
+  ...UPRIGHT, crown: { c: [0, -7], r: 85 }, shoulderX: 26, cut: { c: [0, -5], r: 52.5 }, band: { c: [0, -5], r: 47.5 },
   petalTip: { c: [0, 27], r: 9 }, stamenLength: 19,
 };
 
@@ -56,21 +66,21 @@ const KARA_PARTING_WIDTH = 2.5;
 const KARA_NOTCH = nearest(circleCircle(KARA_UPRIGHT_SHOULDER.c, KARA_UPRIGHT_SHOULDER.r, [KARA_SIDE_SHOULDER.c[1], KARA_SIDE_SHOULDER.c[0]], KARA_SIDE_SHOULDER.r), [60, 60]);
 const KARA_PARTING = Math.atan2(KARA_NOTCH[0], KARA_NOTCH[1]);
 const KARA_UPRIGHT: Lobe = {
-  ...UPRIGHT, cut: { c: [0, 0], r: 46 }, band: { c: [0, 0], r: 41 }, bandHalfWidth: 2.5, bandAngle: 54, petalTip: { c: [0, 27], r: 9 }, petalShoulder: { c: [11, 19], r: 9 },
+  ...ORIGINAL_UPRIGHT, cut: { c: [0, 0], r: 46 }, band: { c: [0, 0], r: 41 }, bandHalfWidth: 2.5, bandAngle: 54, petalTip: { c: [0, 27], r: 9 }, petalShoulder: { c: [11, 19], r: 9 },
   scallops: { tip: KARA_TIP, shoulder: KARA_UPRIGHT_SHOULDER }, parting: KARA_PARTING,
 };
 const KARA_SIDE: Lobe = {
-  ...SIDE, cut: { c: [0, 28], r: 32 }, band: { c: [0, 28], r: 27 }, bandHalfWidth: 2.5, bandAngle: 26, petalShoulder: { c: [12, 25], r: 10 }, petalJoin: 29,
+  ...ORIGINAL_SIDE, cut: { c: [0, 28], r: 32 }, band: { c: [0, 28], r: 27 }, bandHalfWidth: 2.5, bandAngle: 26, petalShoulder: { c: [12, 25], r: 10 }, petalJoin: 29,
   scallops: { tip: { c: [0, 76], r: 24 }, shoulder: KARA_SIDE_SHOULDER }, parting: Math.PI / 2 - KARA_PARTING,
 };
 
 const HOTTA_UPRIGHT: Lobe = {
-  ...UPRIGHT, crown: { c: [0, 62], r: 34 }, shoulderWidth: 27, shoulderX: 5,
+  ...ORIGINAL_UPRIGHT, crown: { c: [0, 62], r: 34 }, shoulderWidth: 27, shoulderX: 5,
   cut: { c: [0, 12], r: 58 }, band: { c: [0, 12], r: 50 }, bandAngle: 51,
   petalTip: { c: [0, 43], r: 9 }, petalShoulder: { c: [12, 32], r: 11 }, petalJoin: 26, seam: 1.22, stamenLength: 25,
 };
 const HOTTA_SIDE: Lobe = {
-  ...SIDE, crown: { c: [0, 14], r: 70 }, shoulderWidth: 24, shoulderX: 29,
+  ...ORIGINAL_SIDE, crown: { c: [0, 14], r: 70 }, shoulderWidth: 24, shoulderX: 29,
   cut: { c: [0, 7], r: 49 }, band: { c: [0, 7], r: 42 }, bandAngle: 53,
   petalTip: { c: [0, 31], r: 8 }, petalShoulder: { c: [14, 22], r: 10 }, petalJoin: 23, seam: 1 / HOTTA_UPRIGHT.seam, stamenLength: 20,
 };
@@ -153,12 +163,20 @@ export const mokkoUnit = (lobe: Lobe): { frame: Region[]; flower: Region[] } => 
 export const MOKKO_HEART = HEART_RADIUS;
 
 export const fourLobedMokko = (c: Builder, reach: number, at: V = CENTRE, form: keyof typeof LOBES = "plain"): void => {
-  const traced = (loops: Region[]): Region[] => (form === "kara" ? loops.map(reversedRun) : loops);
-  const units = LOBES[form].map((lobe) => ({ frame: traced([...outerLobe(lobe), ...curl(lobe)]), flower: traced(petal(lobe)) }));
+  const units = LOBES[form].map((lobe, index) => {
+    const shell = outerLobe(lobe);
+    const flower = petal(lobe);
+
+    return {
+      frame: [...(form === "kara" ? shell.map(reversedRun) : shell), ...curl(lobe).map(reversedRun)],
+      flower: form === "kara" || index % 2 === 1 ? flower.map(reversedRun) : flower,
+    };
+  });
   const placing: Placing = { k: reach / 100, at };
   for (const turn of QUARTERS) c.fill("quince-lobes", toPath(units[turn / 90].frame, { ...placing, turn }));
   for (const turn of QUARTERS) c.fill("karahana", toPath(units[turn / 90].flower, { ...placing, turn }));
-  c.fill("karahana", toPath(traced([disc(CENTRE, HEART_RADIUS)]), placing));
+  const heart = disc(CENTRE, HEART_RADIUS);
+  c.fill("karahana", toPath([form === "kara" ? reversedRun(heart) : heart], placing));
 };
 
 /** Hotta's disc has four white cut-outs and a clear field for the bands and the upright flower. */

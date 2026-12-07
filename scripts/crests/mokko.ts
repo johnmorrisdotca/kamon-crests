@@ -16,12 +16,16 @@ export const mokko = defineCrest({
   motifs: [{ motif: "quince-lobes", count: 4, arrangement: "radial" }, { motif: "karahana", count: 1, arrangement: "single" }],
   families: [],
   aliases: ["quince", "yoko mokko", "yokomokko", "横木瓜"],
-  construction: {
-    en: "Four lobes surround a flower with four petals. The lobes at the sides reach farther than those above and below. A broad arc and two round shoulders close against an inner arc on each lobe. Inside each one sits a narrow band whose arcs widen into rounded curls. Two ruled gaps part each petal from its neighbours, and a short white stamen points away from the round heart.",
-    ja: "四枚の花びらを持つ花を、四つの裂片で囲みます。左右の裂片は上下よりも長く伸びます。各裂片は、外側の大きな弧と二つの丸い肩、内側の弧で囲みます。その内側には、両端が丸くふくらんで内側に巻く細い帯を置きます。花びらの間は定規で引いた白いすき間で分け、円い花の中心から外へ向かって、短い白いしべを入れます。",
+  note: {
+    en: "Redrawn from 木瓜 in frame 44 of the 1892 crest book, with the side tips at 100. Measured from the middle of each printed line, the band lies about 40 to 47 above and below the heart and 54 to 62 at its sides. The printed upper band reaches about 6 farther from the heart than the lower band, and the heart is about 2 units left of and 2 below the outer lobes' centre. The drawing centres the heart and makes each opposite pair equal. The centres and radii of the band's arcs were chosen to fit the printed band: the top and bottom bands are struck about centres 4 past the heart on the opposite side, with a middle radius of 47.5, and the side bands about centres 26 outward, with a middle radius of 32. Each band was inked 5 wide, leaving a 2.5-wide gap to the lobe. The printed ends turn inward near the diagonals. Here round curls meet the band with tangent arcs and leave a small notch. The flower reaches 38 above and below and 48 at the sides. Each side stamen ends in a round tip at 26, as in the print. The petal's base circle reaches 29 so the tiny extra hole beyond that tip is filled.",
+    ja: "1892年の紋帳の44コマにある「木瓜」を、左右の先を100として描き直しました。図の線の太さのまん中で測ると、帯は中心の丸から上下に約40から47、左右に約54から62のところにあります。図では上の帯が下の帯より約6遠くまで出ていて、中心の丸も、外側の裂片全体の中心から左と下に約2ずつずれています。作図では中心の丸を真ん中に置き、向かい合うもの同士を同じ形にしました。帯の弧の中心と半径は、図の帯に合うように選んだもので、図から直接測ったものではありません。上下の帯は、上の帯なら下へ、下の帯なら上へ、中心から4ずらした点を中心に、帯の太さのまん中の半径を47.5にします。左右の帯は、外へ26ずらした点を中心に、帯の太さのまん中の半径を32にします。帯の黒い部分は幅5で、裂片との間に幅2.5の白いすき間を残します。図の帯の端は、斜めの位置で内側に巻いています。作図では、丸い巻きを帯に接する弧でなめらかにつなぎ、小さな切れ込みを残します。花の先は上下に38、左右に48まで伸びます。図と同じように、左右のしべは26のところで丸く終わります。花びらの根元を作る円の半径を29にして、しべの先にあった余分な小さな穴をふさぎました。",
   },
-  measured: "Frame 44: the height is about four fifths of the width. The flower reaches 0.38 of the half-width above and below and 0.48 at the sides. The outer lobes are cut back to 0.54 above and below and 0.62 at the sides. The curls follow the inside edge of each lobe. The white gaps and the opposite halves are evened out from the printed outlines.",
-  source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "left page, second row, first column from the right: 木瓜", ja: "左頁、二段目、右から一列目「木瓜」" }, read: "2026-11-25", measured: true },
+  construction: {
+    en: "Four lobes surround a flower with four petals. Each lobe has a broad crown and two round shoulders. Shallow arcs across the top and bottom and tighter arcs about centres farther out at the sides give the inner band its flattened oval shape. A thin white gap separates each band from its lobe. The band's ends curl inwards on the diagonals. Ruled white gaps part the petals, and a short white stamen with a round tip points out from the heart into each petal.",
+    ja: "四枚の花びらを持つ花を、四つの裂片で囲みます。各裂片は、外側の幅広い弧と二つの丸い肩で作ります。内側の帯は、上下では曲がりのゆるい弧、左右では外寄りの点を中心にした曲がりのきつい弧で描くので、全体が横に長い形になります。帯と裂片の間には、細い白いすき間を残します。帯の端は斜めの位置で内側に巻きます。花びらは定規で引いた白いすき間で分け、中心の丸からそれぞれの花びらへ、先の丸い短い白いしべを伸ばします。",
+  },
+  measured: "Frame 44: the height is about four fifths of the width. With the side tips at 100, the flower reaches 38 above and below and 48 at the sides. The tops of the two bands are measured at about 40 to 47 above and below the heart and 54 to 62 at the sides, middle to middle on the printed lines. The arcs used for the two bands have middle radii of 47.5 and 32, and their centres are 4 past the heart and 26 outward respectively; these centres and radii were chosen to fit the cell's band, not read off it. The 5-wide bands leave a 2.5-wide white gap to each lobe. The curl centres sit at about 50 and 38 degrees from the level in each lobe's own frame, set from the printed ends and rounded so their arcs meet smoothly. Each side stamen is 4 wide and reaches 26, and the join circle of radius 29 fills the pinhole beyond its tip. Opposite bands and the two ends of each band are made exactly equal.",
+  source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "left page, second row, first column from the right: 木瓜", ja: "左頁、二段目、右から一列目「木瓜」" }, read: "2026-12-08", measured: true },
   build(c) {
     fourLobedMokko(c, R);
   },
@@ -40,7 +44,7 @@ export const maruNiMokko = defineCrest({
     en: "The four-lobed quince set inside a circular band. Its upper and lower lobes are slightly fuller than in the plain crest. The circle and the four lobes share a centre.",
     ja: "四つの裂片を持つ木瓜を円い輪の中に収めます。上下の裂片は、輪のない木瓜よりわずかに高く伸びます。輪と木瓜の中心をそろえます。",
   },
-  measured: "Frame 44: the ringed flower is about 0.88 as high as it is wide. Its side lobes reach about 0.84 of the printed outer radius. The construction uses the package's medium ring and leaves the 3.5-unit white gap at the side tips. The upright pair is fuller, at 0.94 of the motif's width, to fill the heavier ring while keeping the horizontal axis longer.",
+  measured: "Frame 44: the ringed flower is about 0.88 as high as it is wide. Its side lobes reach about 0.84 of the printed outer radius. The construction uses the package's medium ring and leaves the 3.5-unit white gap at the side tips. The upright pair is fuller, at 0.94 of the motif's width, to fill the heavier ring while keeping the horizontal axis longer. Since 木瓜 was redrawn (2026-12-08), the upper and lower bands here are struck about centres 3 out from the heart toward their own lobes, middle radius 47.5, chosen to fit the cell; the side bands are the plain crest's.",
   source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "left page, third row, first column from the right: 丸に木瓜", ja: "左頁、三段目、右から一列目「丸に木瓜」" }, read: "2026-11-25", measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
@@ -61,7 +65,7 @@ export const ioriMokko = defineCrest({
     en: "Two ruled slopes meet over a level eave. Two rectangular posts descend from the eave, and the four-lobed quince sits low between them.",
     ja: "定規で引いた二本の斜線を水平な軒の上で合わせます。軒の下に長方形の柱を二本置き、その間の低い位置に四つの裂片を持つ木瓜を収めます。",
   },
-  measured: "Frame 44: the roof is a little over three times as wide as it is high. Each post is about one seventh of the roof width and about one and a third times its height. The quince hangs almost from the eave and nearly reaches the feet of the posts. The lobe that points up reaches a little farther than the one that points down. A narrow white gap is kept against the eave and the posts.",
+  measured: "Frame 44: the roof is a little over three times as wide as it is high. Each post is about one seventh of the roof width and about one and a third times its height. The quince hangs almost from the eave and nearly reaches the feet of the posts. The lobe that points up reaches a little farther than the one that points down. A narrow white gap is kept against the eave and the posts. Since 木瓜 was redrawn (2026-12-08), the lower band is struck about a centre 5 past the heart, middle radius 47.5, chosen to fit the cell's shorter lower lobe; the other bands are the plain crest's.",
   source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "left page, third row, third column from the right: いほりに木瓜", ja: "左頁、三段目、右から三列目「いほりに木瓜」" }, read: "2026-11-25", measured: true },
   build(c) {
     const eave = 12;
