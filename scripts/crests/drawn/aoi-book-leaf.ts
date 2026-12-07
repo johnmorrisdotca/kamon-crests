@@ -4,7 +4,7 @@
 //
 // A leaf is set out tip up, about the point between its two curls. Its right half is built and its left half is that mirrored.
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, arcTo, carve, circleCircle, disc, inside, lineCircle, mirrored, nearest, onCircle, reversedRun, seg, thickArc, thickSeg, toPath, vadd, vmul, vsub, vunit } from "../../construct/compass.ts";
+import { DEG, arcTo, carve, disc, inside, lineCircle, mirrored, nearest, onCircle, reversedRun, seg, thickArc, thickSeg, toPath, vadd, vmul } from "../../construct/compass.ts";
 import type { Circle, Placing, Region, V } from "../../construct/compass.ts";
 
 const PART = "hollyhock";
@@ -15,8 +15,6 @@ export interface BookLeaf {
   tip: number;
   /** The round lobe of the right half. Its side is ruled from the tip to touch it. */
   lobe: Circle;
-  /** Given, the side is not ruled but bowed: an arc of a circle this large from the tip, touching the lobe. */
-  side?: number;
   /** The curl beside the stem in the right half. */
   curl: Circle;
   /**
@@ -63,16 +61,7 @@ export const bookLeaf = (leaf: BookLeaf, hair: number, over: Region[] = []): Boo
   const notch: V = nearest(lineCircle([0, 0], [0, 1], leaf.lobe.c, leaf.lobe.r), [0, leaf.lobe.c[1] - leaf.lobe.r]);
   // Past the tip the lap follows the other half's side, so that no new line is ruled there.
   const past: V = [-LAP, tip[1] + LAP * Math.tan(lean)];
-  let half: Region = [arcTo(leaf.lobe, notch, corner, true), seg(corner, tip), seg(tip, past), seg(past, [-LAP, notch[1]]), seg([-LAP, notch[1]], notch)];
-  if (leaf.side !== undefined) {
-    // The bowed side's circle runs through the tip and holds the lobe inside it, touching it; its centre is on the leaf's far side.
-    const bow: Circle = { c: nearest(circleCircle(tip, leaf.side, leaf.lobe.c, leaf.side - leaf.lobe.r), [-leaf.side, 0]), r: leaf.side };
-    const touch: V = vadd(bow.c, vmul(vunit(vsub(leaf.lobe.c, bow.c)), leaf.side));
-    // Past the tip the lap follows the other half's bowed side.
-    const other: Circle = { c: [-bow.c[0], bow.c[1]], r: bow.r };
-    const over: V = [-LAP, other.c[1] + Math.sqrt(other.r ** 2 - (other.c[0] + LAP) ** 2)];
-    half = [arcTo(leaf.lobe, notch, touch, true), arcTo(bow, touch, tip, true), arcTo(other, tip, over, true), seg(over, [-LAP, notch[1]]), seg([-LAP, notch[1]], notch)];
-  }
+  const half: Region = [arcTo(leaf.lobe, notch, corner, true), seg(corner, tip), seg(tip, past), seg(past, [-LAP, notch[1]]), seg([-LAP, notch[1]], notch)];
 
   // The bud is the lens between two equal circles through its two ends.
   const reach = (leaf.bud.high - leaf.bud.low) / 2;
@@ -89,7 +78,6 @@ export const bookLeaf = (leaf: BookLeaf, hair: number, over: Region[] = []): Boo
   // A blade is the same lens on its vein's line, from a little off the curl to a white line short of the leaf's edge.
   const inLeaf = (p: V): boolean => {
     if (p[0] < 0 || over.some((region) => inside(region, p))) return false;
-    if (leaf.side !== undefined) return inside(half, p);
     if (Math.hypot(p[0] - leaf.lobe.c[0], p[1] - leaf.lobe.c[1]) <= leaf.lobe.r) return true;
     const along = (p[0] - tip[0]) * Math.cos(lean) + (p[1] - tip[1]) * Math.sin(lean);
     const off = (p[0] - tip[0]) * Math.sin(lean) - (p[1] - tip[1]) * Math.cos(lean);

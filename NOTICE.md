@@ -237,14 +237,14 @@ measured from frame 38 (left page, third row, first column: 丸に五三きり, 
 florets it has and where they sit, how the veins sweep from the joint toward a leaf's tip).
 
 Every other crest is a compass-and-ruler construction too, checked against the same book where it prints the crest (frames 6, 10, 13 to
-19, 22, 23, 25, 27, 28, 30, 35, 37, 40 to 43 and 45) and against pictures of the crests. The crossed hawk feathers (`chigai-takanoha`, `maru-ni-chigai-takanoha`),
+19, 22, 23, 25, 27, 28, 30, 35, 37, 40 to 43 and 45) and against pictures of the crests. The hollyhock (`mitsuba-aoi`, `maru-ni-mitsuba-aoi`), the crossed hawk feathers (`chigai-takanoha`, `maru-ni-chigai-takanoha`),
 the tomoe, the hawk feather shared by the upright feathers, the pair in the melon and the pair in the solid disc (`scripts/crests/drawn/takanoha.ts`), and
 the three ginkgo leaves (`mitsu-icho`, `maru-ni-mitsu-icho`) are compass-and-ruler constructions written for
 this package: every edge is an arc of a circle of the layout or a ruled line (`scripts/construct/compass.ts`, `scripts/crests/drawn/`).
 Their proportions (how large a head, a lobe or a bar is, and where it stands) were measured from pictures of the crests; no outline or
 pixel of any picture was traced or copied. The ginkgo was checked against the 1892 book as well (frame 5, left page, 三ついてふ), and its proportions were measured
-from that page. The hollyhock leaf that these crests once shared, whose veins alone were measured from frame 37 (三ツあふひ), is no longer drawn: 三つ葉葵
-and its ringed form are now measured whole from that cell, as said further on. The one-comma tomoe (`hidari-hitotsu-tomoe`, `migi-hitotsu-tomoe`) was measured from frame 11 (right page, second
+from that page. The hollyhock leaf's veins were measured from frame 37 (right page, first row, first column from the right: 三ツあふひ, which the book draws
+with its leaves' tips outwards) and checked against the single leaf of frame 36 (left page, second row, third column from the right: 一ツつるあふひ). The one-comma tomoe (`hidari-hitotsu-tomoe`, `migi-hitotsu-tomoe`) was measured from frame 11 (right page, second
 row, fourth column: 左り一ツ巴), and the Oda quince (`oda-mokko`) from frame 28 (right page, second row, second column, and fourth
 row, third column). The ivy leaf (`tsuta`) was measured from frame 22 (right page, fourth row, fourth column: つた), the embracing ginger (`daki-myoga`) from frame 42 (right page, fourth row, third column: だきめうが). The flower lozenge (`hanabishi`) was measured from frame 8 (left page, first row, first column: 花びし). The standing hollyhock (`tachi-aoi`, and `maru-ni-tachi-aoi` in its ring) was measured from frame 36 (left page, third row, third column: 立あふひ). The Gion amulet (`gion-mamori`) was measured from frame 31 (left page, third row, third column: ぎおんまもり). The wood sorrel (`katabami`, `kikko-ni-katabami`) was measured from frame 15 (left
 page, fourth row, third column from the right: 片ばミ), and the round fan (`uchiwa`, `maru-ni-uchiwa`) from frame 26 (right page, fourth row,
@@ -471,8 +471,6 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 細輪に麻の葉 (`hosowa-ni-asa-no-ha`) was measured from frame 35 of the 1892 crest book (right page, second row, second column from the right).
 
 三つ立ち蕨 (`mitsu-tachi-warabi`) was measured from frame 15 of the 1892 crest book (right page, second row, third column from the right).
-
-三つ葉葵 (`mitsuba-aoi`) was measured from frame 37 of the 1892 crest book (right page, first row, first column from the right), read on 2026-12-08: every part of it, leaves, curls, bands and middle, is from that cell, and its leaves now face as the book's do, tips outward. Its blades' width, 0.22 of their length, is the one read from 三ッつるあふひ (frame 36, left page, fourth row, second column from the right). 丸に三つ葉葵 (`maru-ni-mitsuba-aoi`), a variant with no cell of its own, is that same drawing made smaller and set in the package's medium ring, two circles about its centre (a plain geometric construction). Both were earlier measured from a present-day picture, with the leaves the other way; nothing of it is left in them.
 
 三つ割り立ち葵 (`mitsu-wari-tachi-aoi`) was measured from frame 36 of the 1892 crest book (left page, second row, fourth column from the right), read on 2026-12-08, its leaf drawn as the hollyhock family's leaf from that cell. Its leaf was earlier measured from a present-day picture; nothing of it is left in it.
 
@@ -1114,6 +1112,7 @@ These are stated as facts, not as legal advice, and the licence of this package 
 The shapes of these crests were measured, as numbers only, from present-day pictures, because the 1892 crest book has no cell for them in the same form. They are kept until the owner decides; no picture, drawing or outline from any of the pictures is included.
 
 - 鳥居 (`torii`)
+- 三つ葉葵 (`mitsuba-aoi`) and 丸に三つ葉葵 (`maru-ni-mitsuba-aoi`): the book's 37 right page, first row, first column faces the other way.
 - 一文字 (`ichimonji`)
 - 矢筈 (`yahazu`) and 丸に矢筈 (`maru-ni-yahazu`)
 - 七曜 (`shichiyo`) and 丸に七曜 (`maru-ni-shichiyo`)

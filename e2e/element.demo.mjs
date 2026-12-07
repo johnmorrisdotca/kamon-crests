@@ -308,9 +308,9 @@ test("isolate(part) shows one part alone, held still, and clear() shows the whol
   const at = await crest.evaluate((e) => e.isolate("frame"));
   expect(await look()).toEqual({ full: 1, faint: whole.full - 1, guides: 2 });
   expect(await crest.evaluate((e) => [e.at, e.paused])).toEqual([at, true]);
-  // One leaf of the three, after the round middle and the black round it, then the turn as the next step.
+  // One leaf of the three, then the turn as the next step.
   await crest.evaluate((e) => e.isolate("hollyhock", "count"));
-  expect(await look()).toMatchObject({ full: (whole.full - 3) / 3 + 2, faint: 1 });
+  expect(await look()).toMatchObject({ full: (whole.full - 1) / 3, faint: 1 });
   await crest.evaluate((e) => e.step(e.at + 1));
   expect(await look()).toMatchObject({ full: whole.full - 1, faint: 1 });
   // The lines of the arrangement after the leaf's own guides: three full lines, each a place's line and a mirror line, more than the count shows.
