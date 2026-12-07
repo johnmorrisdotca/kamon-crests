@@ -237,7 +237,7 @@ In the demo, open a crest and select **Add to shortlist**. The **Shortlist** tab
 ```ts
 import aoi from "@johnmorrisdotca/kamon-crests/crests/mitsuba-aoi";
 
-document.querySelector("#crest")!.innerHTML = aoi; // about 14.1 KB of paths; the colour is the text colour around it
+document.querySelector("#crest")!.innerHTML = aoi; // about 16.6 KB of paths; the colour is the text colour around it
 ```
 
 A crest's module is its SVG and nothing else, so a page carries only the crests it imports. Set the size and the colour with CSS: `color: #8a1c1c` paints it.
