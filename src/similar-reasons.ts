@@ -10,6 +10,6 @@ export const REASONS = [
   { id: "same-frame", en: "Same frame", ja: "枠が同じ" },
   { id: "unframed", en: "Both unframed", ja: "どちらも枠なし" },
   { id: "similar-frames", en: "Similar rings", ja: "枠が似ている" },
-  { id: "looks-alike", en: "Similar silhouette", ja: "全体の形が似ている" },
+  { id: "looks-alike", en: "Similar silhouette", ja: "形が似ている" },
   { id: "shared-construction-part", en: "Shared construction part", ja: "作図の部品が共通" },
 ] as const;

@@ -781,6 +781,7 @@ const paintSimilar = async (record, focus) => {
       return make("li", {}, link);
     }));
     list.scrollLeft = 0;
+    syncStrip("similar");
   } catch {
     if (live()) status.textContent = say("similar_error");
   }
@@ -917,15 +918,18 @@ const fillDetail = async (id, { play = true, similar = false, push = false, focu
 };
 
 // The row of variants scrolls sideways; its two arrows move it a screen at a time, and show only when there is more to see.
-const syncStrip = () => {
-  const strip = $("variants");
+const STRIPS = { variants: "variants", similar: "similar-list" };
+// Called with no name (or as an event handler) for the variants.
+const syncStrip = (which) => {
+  const name = typeof which === "string" ? which : "variants";
+  const strip = $(STRIPS[name]);
   const end = strip.scrollWidth - strip.clientWidth;
-  $("variants-nav").hidden = end <= 1;
-  $("variants-back").disabled = strip.scrollLeft <= 1;
-  $("variants-on").disabled = strip.scrollLeft >= end - 1;
+  $(`${name}-nav`).hidden = end <= 1;
+  $(`${name}-back`).disabled = strip.scrollLeft <= 1;
+  $(`${name}-on`).disabled = strip.scrollLeft >= end - 1;
 };
-const moveStrip = (way) => {
-  const strip = $("variants");
+const moveStrip = (way, name = "variants") => {
+  const strip = $(STRIPS[name]);
   strip.scrollBy({ left: way * Math.max(strip.clientWidth * 0.8, 96), behavior: reduced.matches ? "auto" : "smooth" });
 };
 
@@ -1076,6 +1080,10 @@ const init = () => {
   new ResizeObserver(syncStrip).observe($("variants"));
   $("variants-back").addEventListener("click", () => moveStrip(-1));
   $("variants-on").addEventListener("click", () => moveStrip(1));
+  $("similar-list").addEventListener("scroll", () => syncStrip("similar"), { passive: true });
+  new ResizeObserver(() => syncStrip("similar")).observe($("similar-list"));
+  $("similar-back").addEventListener("click", () => moveStrip(-1, "similar"));
+  $("similar-on").addEventListener("click", () => moveStrip(1, "similar"));
   $("draw-part").addEventListener("click", async () => {
     await crestElement().step(-1);
     await crestElement().play();

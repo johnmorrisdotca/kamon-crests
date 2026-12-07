@@ -256,6 +256,9 @@ html { touch-action: manipulation; }
 .similar-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; min-height: 44px; margin-bottom: 6px; }
 .similar-head h3 { margin: 0; }
 .similar-modes button { min-height: 40px; padding: 0 10px; font-size: .85rem; }
+.similar-modes { order: 1; }
+#similar-nav { order: 2; }
+@media (max-width: 699px) { .similar-modes { order: 3; } }
 #similar-status { margin: 0; }
 #similar-status:empty { display: none; }
 .similar-row { display: flex; gap: 8px; margin: 0; padding: 2px 2px 8px; list-style: none; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; scrollbar-width: thin; }

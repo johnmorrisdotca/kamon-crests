@@ -3982,6 +3982,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `variants_hint` | 押すと、その紋を表示します。 | Press one to show it. |
 | demo `similar_link` | 似ている家紋 | Similar crests |
 | demo `similar_by` | 似ている点 | Similar by |
+| demo `similar_back` | 前の似ている家紋へ | Earlier similar crests |
+| demo `similar_on` | 次の似ている家紋へ | More similar crests |
 | demo `similar_all` | 総合 | All |
 | demo `similar_shape` | 形 | Shape |
 | demo `similar_motif` | 図柄 | Motif |
@@ -4002,5 +4004,5 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | similarity `same-frame` | 枠が同じ | Same frame |
 | similarity `unframed` | どちらも枠なし | Both unframed |
 | similarity `similar-frames` | 枠が似ている | Similar rings |
-| similarity `looks-alike` | 全体の形が似ている | Similar silhouette |
+| similarity `looks-alike` | 形が似ている | Similar silhouette |
 | similarity `shared-construction-part` | 作図の部品が共通 | Shared construction part |
