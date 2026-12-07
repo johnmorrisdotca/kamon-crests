@@ -31,7 +31,7 @@ const construction: Construction = { guides, shapes, steps: stepsOf(guides, shap
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Four lobes surround a flower with four petals. Each lobe has a broad crown and two round shoulders. Shallow arcs across the top and bottom and tighter arcs about centres farther out at the sides give the inner band its flattened oval shape. A thin white gap separates each band from its lobe. The band's ends curl inwards on the diagonals. Ruled white gaps part the petals, and a short white stamen with a round tip points out from the heart into each petal.","ja":"四枚の花びらを持つ花を、四つの大きなふくらみで囲みます。ふくらみは、外側のゆるい弧と両側の丸みで作ります。内側の帯は、上下では曲がりのゆるい弧、左右では外寄りの点を中心にした曲がりのきつい弧で描くので、全体が横長になります。帯と外側のふくらみの間には、細い白いすき間を残します。帯の端は斜めのところで内側に巻きます。花びらは定規で引いた白いすき間で分け、まん中の丸からそれぞれの花びらへ、先の丸い短い白いしべを伸ばします。"};
+const description: { en: string; ja: string } = {"en":"Four lobes surround a flower with four petals. Each lobe has a broad crown and two round shoulders. Shallow arcs across the top and bottom and tighter arcs about centres farther out at the sides give the inner band its flattened oval shape. A thin white gap separates each band from its lobe. The band's ends curl inwards on the diagonals. Ruled white gaps part the petals, and a short white stamen with a round tip points out from the heart into each petal.","ja":"四枚の花びらを持つ花を、四つの裂片で囲みます。各裂片は、外側の幅広い弧と二つの丸い肩で作ります。内側の帯は、上下では曲がりのゆるい弧、左右では外寄りの点を中心にした曲がりのきつい弧で描くので、全体が横に長い形になります。帯と裂片の間には、細い白いすき間を残します。帯の端は斜めの位置で内側に巻きます。花びらは定規で引いた白いすき間で分け、中心の丸からそれぞれの花びらへ、先の丸い短い白いしべを伸ばします。"};
 
 export default construction;
 export { construction, description };
