@@ -4422,7 +4422,10 @@
       ]
     },
     "32-R-1-4": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "katate-fuji"
+      ]
     },
     "32-R-2-1": {
       "status": "held"
@@ -6719,9 +6722,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 912,
+      "drawn": 913,
       "missing": 305,
-      "held": 79
+      "held": 78
     },
     "frames": {
       "5": {
@@ -6888,9 +6891,9 @@
       },
       "32": {
         "cells": 32,
-        "drawn": 21,
+        "drawn": 22,
         "missing": 6,
-        "held": 5
+        "held": 4
       },
       "33": {
         "cells": 32,
@@ -7292,9 +7295,9 @@
       },
       "32R": {
         "cells": 16,
-        "drawn": 13,
+        "drawn": 14,
         "missing": 1,
-        "held": 2
+        "held": 1
       },
       "32L": {
         "cells": 16,

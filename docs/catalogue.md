@@ -1,6 +1,6 @@
 # The catalogue
 
-1049 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1050 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -341,6 +341,7 @@
 | 640 | `shibata-fuji` | 柴田藤 | Shibata wisteria | fuji | form | none | wisteria ×2 | 6054 |
 | 1047 | `tsuru-fuji` | 蔓藤 | Vine wisteria | fuji | form | none | wisteria ×2 | 11706 |
 | 28 | `maru-ni-sagari-fuji` | 丸に下がり藤 | Hanging wisteria in a circle | fuji | frame | ring-medium | wisteria ×2 | 6654 |
+| 1052 | `katate-fuji` | 片手藤 | One-hand wisteria | fuji | arrangement | none | wisteria ×1 | 10851 |
 | 242 | `agari-fuji` | 上がり藤 | Rising wisteria | fuji | arrangement | none | wisteria ×2 | 6390 |
 | 965 | `maru-ni-agari-fuji` *variant* | 丸に上がり藤 | Rising wisteria in a circle | fuji | frame | ring-medium | wisteria ×2 | 6429 |
 | 1049 | `fuji-hanabishi` | 藤花菱 | Wisteria flower lozenge | fuji | arrangement | none | wisteria ×2 | 1539 |

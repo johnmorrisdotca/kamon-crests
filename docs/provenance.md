@@ -4047,6 +4047,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 116 guides, 4 shapes, 214 steps.
 
+## One-hand wisteria · 片手藤 (`katate-fuji`)
+
+One flower stalk curls around three low leaves. Small florets on either side of the stalk follow the twist.
+
+三枚の葉を下に置き、一本の花軸を巻いて囲みます。軸の両側に、小花が巻きに沿って並びます。
+
+Note: The flower divisions and the gaps at the stem are opened slightly for a single clear edge. The exact middle kana of the caption remains uncertain. (小花の仕切りと茎のそばは、境目がはっきりするように白を少し広げました。版の紋名の中の仮名ははっきり読めません。)
+
+Measured: The book supplies the stem and floret stations on a span about 314 pixels across, scaled by 0.575. Only the two side leaves are mirrored.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, first row, fourth column from the right: か□て藤 (右頁、一段目、右から四列目「か□て藤」); public domain (保護期間満了); read 2026-12-09.
+
+227 guides, 2 shapes, 419 steps.
+
 ## Rising wisteria · 上がり藤 (`agari-fuji`)
 
 Two mirror-image racemes rise from the sides and nearly meet over the three long leaves.

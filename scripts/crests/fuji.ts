@@ -1,6 +1,6 @@
 import { RING_GAP } from "../construct/builder.ts";
 import { R } from "../construct/geo.ts";
-import { agariFujiBuild, andoFujiBuild, fujiHanabishiBuild, naitoFujiBuild, hanaFujiBuild, futatsuFujiBuild, futatsuFujiDomoeBuild, okuboFujiBuild, sagariBaraFujiBuild, shibataFujiBuild, yatsuFujiBuild, musubiFujiBuild, tsuruFujiBuild } from "./drawn/fuji.ts";
+import { agariFujiBuild, andoFujiBuild, fujiHanabishiBuild, katateFujiBuild, naitoFujiBuild, hanaFujiBuild, futatsuFujiBuild, futatsuFujiDomoeBuild, okuboFujiBuild, sagariBaraFujiBuild, shibataFujiBuild, yatsuFujiBuild, musubiFujiBuild, tsuruFujiBuild } from "./drawn/fuji.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
@@ -112,6 +112,28 @@ export const sagariBaraFuji = defineCrest({
   },
   source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "right page, third row, fourth column from the right: 下り□ふぢ", ja: "右頁、三段目、右から四列目「下り□ふぢ」" }, read: "2026-12-09", measured: true },
   build: sagariBaraFujiBuild,
+});
+
+export const katateFuji = defineCrest({
+  id: "katate-fuji",
+  name: { en: "One-hand wisteria", ja: "片手藤" },
+  reading: "かたてふじ",
+  romaji: "katate fuji",
+  frame: "none",
+  motifs: [{ motif: "wisteria", count: 1, arrangement: "ring" }],
+  families: [],
+  aliases: ["single curling wisteria"],
+  construction: {
+    en: "One flower stalk curls around three low leaves. Small florets on either side of the stalk follow the twist.",
+    ja: "三枚の葉を下に置き、一本の花軸を巻いて囲みます。軸の両側に、小花が巻きに沿って並びます。",
+  },
+  measured: "The book supplies the stem and floret stations on a span about 314 pixels across, scaled by 0.575. Only the two side leaves are mirrored.",
+  note: {
+    en: "The flower divisions and the gaps at the stem are opened slightly for a single clear edge. The exact middle kana of the caption remains uncertain.",
+    ja: "小花の仕切りと茎のそばは、境目がはっきりするように白を少し広げました。版の紋名の中の仮名ははっきり読めません。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "right page, first row, fourth column from the right: か□て藤", ja: "右頁、一段目、右から四列目「か□て藤」" }, read: "2026-12-09", measured: true },
+  build: katateFujiBuild,
 });
 
 export const agariFuji = defineCrest({

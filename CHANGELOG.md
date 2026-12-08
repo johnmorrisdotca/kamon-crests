@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **片手藤 (`katate-fuji`).** A single curled wisteria spray encircles three leaves in frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、三枚の葉を囲む一房の藤を描きました。
+
 - **下がり散藤 (`sagari-bara-fuji`).** Scattered florets hang from paired stems in frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、左右の茎に間をあけて垂れる藤の小花を描きました。
 
 - **二つ藤巴 (`futatsu-fuji-domoe`).** Two wisteria sprays curl around the round hub in frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、丸い中心のまわりに巻く二つの藤の花房を描きました。

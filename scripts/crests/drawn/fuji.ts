@@ -428,6 +428,80 @@ export const sagariBaraFujiBuild = (c: Builder): void => {
   c.fill("wisteria", toPath(right.map(flip), { k }), "evenodd");
 };
 
+/** One spiral stalk with the three low leaves in frame 32, right page, top row, fourth cell. */
+export const katateFujiBuild = (c: Builder): void => {
+  c.precision(4);
+  const k = 0.575;
+  const p = ([x, y]: V): V => [x - 177, 155 - y];
+  const curve = (a: V, b: V, rise: number) => bow(p(a), p(b), rise);
+  const lens = (a: V, b: V, rise: number, fall: number): Region => [curve(a, b, rise), curve(b, a, fall)];
+  const stemMarks: V[] = [[221, 214], [265, 142], [240, 80], [174, 59], [102, 90], [67, 158], [79, 230], [144, 268], [228, 270], [289, 233], [318, 164], [325, 130]];
+  const stemRises = [-7, -8, -7, -8, -7, -7, -8, -7, -6, -8, -2];
+  const stalk = (width: number): Region[] => [
+    ...stemRises.map((rise, i) => {
+      const edge = curve(stemMarks[i], stemMarks[i + 1], rise);
+      return edge.t === "A" ? thickArc(edge.c, edge.r, width, edge.a0, edge.a1) : thickSeg(edge.a, edge.b, width);
+    }),
+    ...stemMarks.slice(1, -1).map((mark) => disc(p(mark), width / 2 + 0.08)),
+  ];
+  const outer: [V, V, V, V, number][] = [
+    [[69, 139], [66, 171], [29, 130], [23, 159], 9], [[66, 176], [70, 200], [24, 165], [30, 199], 6],
+    [[71, 206], [83, 229], [31, 203], [41, 233], 10], [[84, 232], [104, 250], [48, 240], [67, 264], 8],
+    [[108, 251], [136, 262], [80, 268], [110, 288], 8], [[140, 265], [169, 270], [116, 290], [153, 300], 6],
+    [[173, 271], [204, 270], [160, 302], [188, 307], 6], [[208, 270], [237, 264], [195, 304], [231, 292], 6],
+    [[240, 260], [265, 248], [236, 289], [262, 278], 6], [[266, 246], [290, 224], [266, 275], [285, 256], 5],
+    [[291, 221], [309, 200], [290, 250], [312, 232], 6], [[309, 197], [319, 170], [315, 227], [329, 201], 6],
+    [[319, 165], [324, 133], [330, 199], [334, 166], 6],
+    [[253, 198], [227, 236], [307, 184], [290, 214], 8],
+    [[269, 154], [254, 194], [316, 151], [307, 180], 7],
+    [[268, 121], [270, 151], [322, 109], [320, 145], 8],
+    [[320, 102], [280, 115], [321, 78], [296, 57], 8], [[279, 112], [256, 86], [296, 55], [276, 36], 9],
+    [[254, 83], [230, 67], [272, 35], [243, 25], 9], [[228, 64], [199, 58], [244, 22], [197, 13], 8],
+    [[195, 56], [160, 54], [195, 12], [150, 8], 6], [[157, 55], [131, 63], [147, 10], [109, 19], 7],
+    [[128, 64], [104, 78], [105, 21], [82, 36], 7], [[100, 79], [79, 99], [77, 38], [53, 64], 7],
+    [[78, 103], [70, 133], [50, 68], [35, 104], 8], [[68, 137], [69, 142], [34, 108], [27, 127], 5],
+  ];
+  const inner: [V, V, V, V, number][] = [
+    [[74, 141], [75, 180], [99, 162], [104, 193], 6], [[82, 121], [77, 143], [102, 135], [110, 151], 6],
+    [[99, 96], [83, 120], [114, 112], [116, 129], 7], [[126, 80], [103, 95], [131, 106], [119, 115], 7],
+    [[161, 68], [128, 76], [162, 104], [141, 108], 8], [[202, 70], [163, 66], [187, 116], [165, 107], 9],
+    [[237, 84], [204, 70], [224, 100], [189, 117], 8], [[256, 110], [240, 87], [251, 127], [211, 143], 8],
+    [[252, 190], [258, 131], [208, 203], [208, 153], 10],
+    [[91, 228], [124, 255], [126, 229], [155, 251], 5],
+    [[127, 256], [162, 264], [147, 246], [162, 249], 5],
+    [[194, 264], [223, 263], [192, 248], [230, 244], 5],
+    [[225, 259], [256, 247], [230, 243], [262, 230], 5],
+  ];
+  const petal = ([a, b, d, e, width]: [V, V, V, V, number]): Region => {
+    const corners = [a, d, e, b];
+    const centre: V = [corners.reduce((sum, point) => sum + point[0] / 4, 0), corners.reduce((sum, point) => sum + point[1] / 4, 0)];
+    const [u, v, w, x] = corners.map((point): V => [0.94 * point[0] + 0.06 * centre[0], 0.94 * point[1] + 0.06 * centre[1]]);
+    const orientation = Math.sign(corners.reduce((sum, point, index) => {
+      const next = corners[(index + 1) % corners.length];
+      return sum + point[0] * next[1] - point[1] * next[0];
+    }, 0));
+    return [curve(u, v, 1.5 * orientation), curve(v, w, width * orientation), curve(w, x, -2 * orientation), curve(x, u, 1.3 * orientation)];
+  };
+  const leafBlade = lens([177, 229], [177, 121], 29, 29);
+  const centreRib = thickSeg(p([177, 232]), p([177, 122]), 4.3);
+  const blade = lens([190, 246], [274, 214], 23, 16);
+  const rib = curve([189, 246], [272, 214], 4);
+  const vein = rib.t === "A" ? thickArc(rib.c, rib.r, 4.5, rib.a0, rib.a1) : thickSeg(rib.a, rib.b, 4.5);
+  const side = carve([blade], [vein]);
+  const flip = (loop: Region): Region => reversedRun(loop.map(mirrored));
+  const paper = lens([186, 248], [279, 213], 26, 20);
+  const cut = [paper, flip(paper), lens([177, 231], [177, 119], 32, 32)];
+  const stem = carve(stalk(5.2), cut);
+  const gaps = [...stalk(14), ...cut];
+  const flowers = [...outer, ...inner].flatMap((row) => carve([petal(row)], gaps));
+  const knotMarks: V[] = [[169, 225], [181, 225], [183, 249], [191, 258], [185, 270], [168, 270], [164, 258]];
+  const knot = knotMarks.map((mark, i) => seg(p(mark), p(knotMarks[(i + 1) % knotMarks.length])));
+  c.guideCircle(C0, 96);
+  c.guideLine([100, 4], [100, 196]);
+  c.fill("wisteria", toPath([...carve(flowers, []), ...stem].map(reversedRun), { k }), "evenodd");
+  c.fill("wisteria", toPath([...carve([leafBlade], [centreRib]), ...side, ...side.map(flip), knot], { k }), "evenodd");
+};
+
 /** Two hanging sprays surround the flared bridge and crown of the Shibata crest. */
 export const shibataFujiBuild = (c: Builder): void => {
   c.precision(3);

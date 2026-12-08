@@ -850,7 +850,7 @@
   {"frame": 32, "page": "R", "row": 1, "col": 1, "label": "たてまもり", "name": "たてまもり", "reading": "たてまもり", "family": "守り", "labelConfidence": "likely", "ourId": null},
   {"frame": 32, "page": "R", "row": 1, "col": 2, "label": "安藤ふぢ", "name": "安藤藤", "reading": "あんどうふじ", "family": "藤", "labelConfidence": "likely", "ourId": "ando-fuji"},
   {"frame": 32, "page": "R", "row": 1, "col": 3, "label": "蔓ふぢ", "name": "蔓藤", "reading": "つるふじ", "family": "藤", "labelConfidence": "sure", "ourId": "tsuru-fuji"},
-  {"frame": 32, "page": "R", "row": 1, "col": 4, "label": "か□藤", "name": null, "reading": null, "family": "藤", "labelConfidence": "unsure", "ourId": null},
+  {"frame": 32, "page": "R", "row": 1, "col": 4, "label": "か□て藤", "name": "片手藤", "reading": "かたてふじ", "family": "藤", "labelConfidence": "unsure", "ourId": "katate-fuji"},
   {"frame": 32, "page": "R", "row": 2, "col": 1, "label": null, "name": null, "reading": null, "family": null, "labelConfidence": "unsure", "ourId": null},
   {"frame": 32, "page": "R", "row": 2, "col": 2, "label": "柴田ふぢ", "name": "柴田藤", "reading": "しばたふじ", "family": "藤", "labelConfidence": "sure", "ourId": "shibata-fuji"},
   {"frame": 32, "page": "R", "row": 2, "col": 3, "label": "花ふぢ", "name": "花藤", "reading": "はなふじ", "family": "藤", "labelConfidence": "sure", "ourId": "hana-fuji"},

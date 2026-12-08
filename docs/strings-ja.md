@@ -1641,6 +1641,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-sagari-fuji` construction | 下がり藤を縮めて、直径の約10分の1の太さの輪の中に、狭く均一な隙間を残して収めます。 | The hanging wisteria scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it. |
 | `maru-ni-sagari-fuji` source, place | 右頁、四段目、右から二列目「下り藤」 | right page, fourth row, second column counted from the right: 下り藤 |
 | `maru-ni-sagari-fuji` family | 藤原 (ふじわら) | Fujiwara |
+| `katate-fuji` name | 片手藤 (かたてふじ) | One-hand wisteria |
+| `katate-fuji` construction | 三枚の葉を下に置き、一本の花軸を巻いて囲みます。軸の両側に、小花が巻きに沿って並びます。 | One flower stalk curls around three low leaves. Small florets on either side of the stalk follow the twist. |
+| `katate-fuji` note | 小花の仕切りと茎のそばは、境目がはっきりするように白を少し広げました。版の紋名の中の仮名ははっきり読めません。 | The flower divisions and the gaps at the stem are opened slightly for a single clear edge. The exact middle kana of the caption remains uncertain. |
+| `katate-fuji` source, place | 右頁、一段目、右から四列目「か□て藤」 | right page, first row, fourth column from the right: か□て藤 |
 | `agari-fuji` name | 上がり藤 (あがりふじ) | Rising wisteria |
 | `agari-fuji` construction | 左右反転した二つの花房が両脇から上がり、三枚の長い葉の上で、触れそうなほど近づきます。 | Two mirror-image racemes rise from the sides and nearly meet over the three long leaves. |
 | `agari-fuji` source, place | 右頁、三段目、右から三列目「上り藤」 | right page, third row, third column from the right: 上り藤 |
