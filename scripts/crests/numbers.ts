@@ -1041,4 +1041,9 @@ export const NUMBERS: Record<string, number> = {
   "maru-ni-sangai-matsu": 1038,
   "chigai-icho": 1039,
   "daki-hyotan": 1040,
+  "maru-ni-i-no-ji": 1042,
+  "musubi-noshi": 1043,
+  "ota-mokko": 1044,
+  "nihon-take": 1045,
+  "hachiman-bato": 1046,
 };
