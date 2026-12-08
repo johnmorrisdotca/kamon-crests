@@ -92,3 +92,33 @@ export function chudakiGashiwaBuild(c: Builder): void {
   c.fill("oak", toPath(carve([back], [front, ...gap]).map(reversedRun), { k }), "evenodd");
   c.fill("oak", toPath([front], { k }));
 }
+
+/** The three curled oak leaves in frame 16 L r3c4 turn in exact thirds. */
+export function kashiwaTomoeBuild(c: Builder): void {
+  c.precision(3);
+  const at = ([x, y]: V): V => [x - 170, 158 - y];
+  const leaf = measuredOutline([
+    [[78, 45], 3], [[118, 14], 8], [[156, 9], -2], [[183, 6], 3],
+    [[218, 8], 7], [[244, 17], -4], [[264, 21], 10], [[279, 50], 8],
+    [[302, 63], 17], [[311, 110], 8], [[301, 155], 10], [[271, 176], 9],
+    [[235, 191], 7], [[212, 186], 3], [[193, 177], 0], [[178, 177], -6],
+    [[187, 139], 0], [[181, 96], 7], [[156, 73], 6], [[126, 38], -3],
+    [[98, 38], -1],
+  ], at);
+  const veins: [V, V, number][] = [
+    [[192, 155], [250, 137], -9], [[250, 137], [250, 86], -10],
+    [[250, 86], [214, 52], -3], [[214, 52], [129, 30], -12],
+    [[250, 137], [282, 73], -13], [[250, 137], [218, 113], 7],
+    [[250, 92], [235, 28], -16], [[250, 95], [208, 83], 6],
+    [[222, 60], [201, 23], -10], [[220, 63], [168, 58], 7],
+    [[212, 151], [211, 116], 6], [[215, 152], [297, 101], -24],
+    [[198, 42], [166, 21], -6], [[198, 44], [155, 42], 5],
+  ];
+  const slits = veins.map(([from, to, bow]) => vein(at(from), at(to), bow, 4.2));
+  const overlap = leaf.map((piece) => rotated(piece, -120 * DEG));
+  const under = overlap.map((piece) => piece.t === "A" ? thickArc(piece.c, piece.r, 5.2, piece.a0, piece.a1) : thickSeg(piece.a, piece.b, 5.2));
+  const ink = carve([leaf], [...slits, ...under, overlap, disc([0, 0], 24)]).map(reversedRun);
+  const k = .556;
+  for (const turn of [0, 120, 240]) c.fill("oak", toPath(ink, { k, turn }), "evenodd");
+  c.fill("oak", toPath([disc([0, 0], 21.5)], { k }));
+}

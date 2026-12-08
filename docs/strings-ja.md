@@ -901,6 +901,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kabu-gashiwa` name | かぶ柏 (かぶかしわ) | Three pointed oak leaves |
 | `kabu-gashiwa` construction | 丸い中心から、縁がぎざぎざの柏を三枚、外へ向けて開きます。 | Three jagged oak leaves turn away from a round heart. |
 | `kabu-gashiwa` source, place | 右頁、四段目、右から二列目「かぶかしワ」 | right page, fourth row, second column from the right: かぶかしワ |
+| `kashiwa-tomoe` name | 柏巴 (かしわともえ) | Three turning oak leaves |
+| `kashiwa-tomoe` construction | 16コマの図から波形の葉、曲がる葉脈、丸い中心を測ります。一枚の葉を三等分の角度で回し、となりの葉に重なるところを白く抜きます。 | Frame 16 gives the scalloped blade, curved ribs and round joint. One blade is turned in three equal places, with white cut along its overlap with the next leaf. |
+| `kashiwa-tomoe` note | 幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。 | Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap. |
+| `kashiwa-tomoe` source, place | 左頁、三段目、右から四列目「かしワともゑ」 | left page, third row, fourth column from the right: かしワともゑ |
 | `maru-ni-demitsu-kashiwa` name | 丸に出三つ柏 (まるにでみつかしわ) | Three spreading oak leaves in a circle |
 | `maru-ni-demitsu-kashiwa` construction | 17コマの図では、輪の太さは作図で約14単位になり、葉先はその内側の縁を越えます。一枚の葉を主脈で左右対称にして三等分の角度で回し、葉先の後ろで輪を抜きます。 | Frame 17 gives a ring about 14 units thick and leaf tips that cross its inner edge. One measured blade is mirrored across its rib and turned in exact thirds, with the ring cut behind each tip. |
 | `maru-ni-demitsu-kashiwa` note | 幅広い三枚の柏が輪の内側の縁に重なります。三枚の葉は丸い中心に集まります。 | Three broad oak leaves cross the ring's inner edge. The round joint holds the three leaves together. |

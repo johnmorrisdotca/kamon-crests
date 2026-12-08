@@ -1,6 +1,6 @@
 import { sanmaiGashiwaBuild } from "./drawn/sanmai-gashiwa.ts";
 import { itowaNiMusubiGashiwaBuild, musubiGashiwaBuild } from "./drawn/kashiwa-knots.ts";
-import { chudakiGashiwaBuild, maruNiDemitsuKashiwaBuild, tsuyoItowaTosaGashiwaBuild } from "./drawn/kashiwa-depth.ts";
+import { chudakiGashiwaBuild, kashiwaTomoeBuild, maruNiDemitsuKashiwaBuild, tsuyoItowaTosaGashiwaBuild } from "./drawn/kashiwa-depth.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { TSURU_GASHIWA_REACH, tsuruGashiwaBuild, imoKashiwaBuild, hosowaNiImoKashiwaBuild } from "./drawn/kashiwa.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
@@ -197,4 +197,23 @@ export const chudakiGashiwa = defineCrest({
   note: { en: "Two curved oak leaves almost close at the top. Their crossed stalks frame the opening below.", ja: "曲がった二枚の柏の葉先が上で近づきます。下では交差した柄がすき間を囲みます。" },
   source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "left page, third row, third column from the right: 中抱かしワ", ja: "左頁、三段目、右から三列目「中抱かしワ」" }, read: "2026-12-09", measured: true },
   build: chudakiGashiwaBuild,
+});
+
+export const kashiwaTomoe = defineCrest({
+  id: "kashiwa-tomoe",
+  name: { en: "Three turning oak leaves", ja: "柏巴" },
+  reading: "かしわともえ",
+  romaji: "kashiwa tomoe",
+  frame: "none",
+  motifs: [{ motif: "oak", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["かしワともゑ", "かしわどもえ", "kashiwa domoe", "oak leaf whirl"],
+  construction: {
+    en: "Frame 16 gives the scalloped blade, curved ribs and round joint. One blade is turned in three equal places, with white cut along its overlap with the next leaf.",
+    ja: "16コマの図から波形の葉、曲がる葉脈、丸い中心を測ります。一枚の葉を三等分の角度で回し、となりの葉に重なるところを白く抜きます。",
+  },
+  measured: "The upper-right leaf is measured against the print, with the joint about 43 pixels across. The 0.556-unit scale fits the repeated outline inside the layout circle.",
+  note: { en: "Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap.", ja: "幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。" },
+  source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "left page, third row, fourth column from the right: かしワともゑ", ja: "左頁、三段目、右から四列目「かしワともゑ」" }, read: "2026-12-09", measured: true },
+  build: kashiwaTomoeBuild,
 });

@@ -996,6 +996,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 49 guides, 4 shapes, 61 steps.
 
+## Three turning oak leaves · 柏巴 (`kashiwa-tomoe`)
+
+Frame 16 gives the scalloped blade, curved ribs and round joint. One blade is turned in three equal places, with white cut along its overlap with the next leaf.
+
+16コマの図から波形の葉、曲がる葉脈、丸い中心を測ります。一枚の葉を三等分の角度で回し、となりの葉に重なるところを白く抜きます。
+
+Note: Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap. (幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。)
+
+Measured: The upper-right leaf is measured against the print, with the joint about 43 pixels across. The 0.556-unit scale fits the repeated outline inside the layout circle.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, third row, fourth column from the right: かしワともゑ (左頁、三段目、右から四列目「かしワともゑ」); public domain (保護期間満了); read 2026-12-09.
+
+78 guides, 4 shapes, 135 steps.
+
 ## Three spreading oak leaves in a circle · 丸に出三つ柏 (`maru-ni-demitsu-kashiwa`)
 
 Frame 17 gives a ring about 14 units thick and leaf tips that cross its inner edge. One measured blade is mirrored across its rib and turned in exact thirds, with the ring cut behind each tip.

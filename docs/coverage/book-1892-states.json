@@ -1928,7 +1928,10 @@
       ]
     },
     "16-L-3-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kashiwa-tomoe"
+      ]
     },
     "16-L-4-1": {
       "status": "drawn",
@@ -6814,8 +6817,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 944,
-      "missing": 277,
+      "drawn": 945,
+      "missing": 276,
       "held": 75
     },
     "frames": {
@@ -6887,8 +6890,8 @@
       },
       "16": {
         "cells": 32,
-        "drawn": 28,
-        "missing": 2,
+        "drawn": 29,
+        "missing": 1,
         "held": 2
       },
       "17": {
@@ -7201,8 +7204,8 @@
       },
       "16L": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 2,
+        "drawn": 14,
+        "missing": 1,
         "held": 1
       },
       "17R": {
