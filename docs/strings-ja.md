@@ -145,6 +145,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `kerria` about | 春に黄色い花を咲かせる山吹です。五枚または八重の花びらと、縁がぎざぎざの葉で描きます。 | The yellow spring flower of the kerria bush, drawn with five or many petals and its saw-edged leaves. |
 | term `basho-leaf` | 芭蕉 (ばしょう) | Banana leaf |
 | term `basho-leaf` about | 細い葉脈が通り、縁に裂け目がある芭蕉の葉です。 | A broad banana leaf with fine ribs and tears at the edge. |
+| term `daikon` | 大根 (だいこん) | Daikon radish |
+| term `daikon` about | 葉と先のとがった根で表す大根です。 | A long radish shown with its leafy crown and pointed root. |
 | term `rock-iris` | 杜若 (かきつばた) | Rock iris |
 | term `rock-iris` about | 水辺に咲く杜若です。垂れた広い花びらと、その間の小さな立った花びら、剣の形の長い葉で描きます。 | The iris of wet ground, drawn with broad hanging petals, a small upright petal between them and long sword-shaped leaves. |
 | term `orchid` | 蘭 (らん) | Orchid |
@@ -425,6 +427,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `sugi` | 杉 (すぎ) | Cedar |
 | family `sumire` | 菫 (すみれ) | Violet |
 | family `sekichiku` | 石竹 (せきちく) | China pink |
+| family `daikon` | 大根 (だいこん) | Radish (daikon) |
 | family `take` | 竹 (たけ) | Bamboo |
 | family `tachibana` | 橘 (たちばな) | Tachibana citrus |
 | family `cha-no-mi` | 茶の実 (ちゃのみ) | Tea fruit |
@@ -1366,6 +1369,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `nozoki-sekichiku` name | 覗き石竹 (のぞきせきちく) | Peeping China pink |
 | `nozoki-sekichiku` construction | 輪の底に見える花芯から、縁に刻みのある花びらを三枚立てます。長い白い筋を花びらに向けて扇状に広げます。 | Three toothed petals rise from part of a flower heart at the foot of a circle. Long white veins fan upwards into the petals. |
 | `nozoki-sekichiku` source, place | 右頁、四段目、右から四列目「のぞき石竹」 | right page, fourth row, fourth column from the right: のぞき石竹 |
+| `wari-daikon` name | 割り大根 (わりだいこん) | Split daikon |
+| `wari-daikon` construction | 20コマの二つの根の形を平均し、左右対称にしました。葉の上端は開き、右下の葉先には短い葉脈まで入れました。 | Frame 20 gives the mean shape for the mirrored roots. The divided crown keeps its open top blade and the short ribs in the lower-right fan. |
+| `wari-daikon` note | 二つの根は左右対称です。葉脈の弧は紋帳の図に合わせ、左右を別々に描きます。 | The two roots are mirrored. The curved leaf veins keep the uneven layout of the print. |
+| `wari-daikon` source, place | 左頁、三段目、右から四列目「ワリだいこん」 | left page, third row, fourth column from the right: ワリだいこん |
 | `nihon-take` name | 二本竹 (にほんたけ) | Two bamboo stalks |
 | `nihon-take` construction | 五枚の葉の後ろに竹の幹が二本立ちます。それぞれに、曲がった節が二つと、小さな枝、下に広がる三枚の葉があります。紋帳では幹の下端の中心どうしが約105ピクセル離れ、下の節の幅は約73と51ピクセルです。葉には白い筋があります。輪は直径約313ピクセル、幅約17ピクセルで、切った幹の下端に触れています。作図では幹の太さと下の葉は別々に測り、上の左右の葉を対称にします。葉の白い筋の幅は原寸で3.6ピクセルです。幹の下端は半径139ピクセルの円に沿わせ、中輪の内側で中心から75.7に縮めます。 | Two bamboo stalks rise behind a fan of five leaves. Each has two curved joints, small side shoots and a lower fan of three leaves. In the print the stalks are about 105 pixels apart at the foot. The lower joints are about 73 and 51 pixels wide, and the leaves show white midribs. The print's 313-pixel ring is about 17 pixels wide and touches the cut feet. The drawing keeps the separate stalk widths and lower fans and mirrors the paired leaves of the upper fan. Leaf ribs are 3.6 print pixels wide. The two feet follow a 139-pixel circle, scaled to a reach of 75.7 units inside the standard medium ring. |
 | `nihon-take` note | 左の幹は紋帳のとおり右より太くしました。下端は中輪の手前で止めました。 | The wider left stalk follows the print. The feet stop short of the medium ring. |

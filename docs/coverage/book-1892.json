@@ -490,7 +490,7 @@
   {"frame": 20, "page": "L", "row": 3, "col": 1, "label": "橘くづし", "name": "橘崩し", "reading": "たちばなくずし", "family": "橘", "labelConfidence": "sure", "ourId": "tachibana-kuzushi"},
   {"frame": 20, "page": "L", "row": 3, "col": 2, "label": "丸にたちばな", "name": "丸に橘", "reading": "まるにたちばな", "family": "橘", "labelConfidence": "sure", "ourId": "maru-ni-tachibana"},
   {"frame": 20, "page": "L", "row": 3, "col": 3, "label": "たちばな", "name": "橘", "reading": "たちばな", "family": "橘", "labelConfidence": "sure", "ourId": "tachibana"},
-  {"frame": 20, "page": "L", "row": 3, "col": 4, "label": "ワリだいこん", "name": "割り大根", "reading": "わりだいこん", "family": "大根", "labelConfidence": "sure", "ourId": null},
+  {"frame": 20, "page": "L", "row": 3, "col": 4, "label": "ワリだいこん", "name": "割り大根", "reading": "わりだいこん", "family": "大根", "labelConfidence": "sure", "ourId": "wari-daikon"},
   {"frame": 20, "page": "L", "row": 4, "col": 1, "label": "六角たちばな", "name": "六角橘", "reading": "ろっかくたちばな", "family": "橘", "labelConfidence": "sure", "ourId": null},
   {"frame": 20, "page": "L", "row": 4, "col": 2, "label": "うらたちばな", "name": "裏橘", "reading": "うらたちばな", "family": "橘", "labelConfidence": "sure", "ourId": null},
   {"frame": 20, "page": "L", "row": 4, "col": 3, "label": "だき立花", "name": "抱き橘", "reading": "だきたちばな", "family": "橘", "labelConfidence": "sure", "ourId": null},
