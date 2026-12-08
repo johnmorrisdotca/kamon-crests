@@ -6625,6 +6625,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 150 guides, 16 shapes, 238 steps.
 
+## Round fan with a leafy vine · 蔓団扇 (`tsuru-uchiwa`)
+
+A rounded paper face joins an upright handle with a rounded foot. The socket has bowed shoulders and a pointed cap. On the paper a stem runs from a fork at the left and branches to leaves measured separately, with their fine curved veins. The frame of the fan is made bilateral about the handle, and the leaf positions keep the print's asymmetry.
+
+丸い地紙の下に、先を丸めたまっすぐな柄をつなぎます。柄の付け根は両肩が弧になり、中央はとがります。地紙の左にある二股から蔓が伸び、細い曲線の葉脈のある二枚の葉に分かれます。地紙と柄は左右対称にそろえ、二枚の葉は紋帳のとおり別々に測って置きます。
+
+Note: The book calls this simply うちは. Its paper carries a two-leaf vine. (紋帳では「うちは」と書かれています。地紙には二枚の葉のついた蔓があります。)
+
+Measured: Frame 26 at the middle of the printed lines, with the handle's axis at crop x = 162. The paper is about 273 pixels wide and 234 high, the handle 24 wide and about 70 below the paper. The two paper shoulders differ in reach by about 8 pixels and are made equal. The opening at the root of the handle is about 138 wide and rises 26 from its ends to its point. The blades are approximately 82 by 79 and 68 by 69 pixels and retain their different profiles. The long stem is about 6 to 9 wide in the print, rounded to 7, with its upper branch at 6. The drawn veins and socket line are 3.2 and 3.7 pixels. The drawing uses 0.61 page units to one pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, right page, third row, second column from the right: うちは (右頁、三段目、右から二列目「うちは」); public domain (保護期間満了); read 2026-12-09.
+
+114 guides, 1 shapes, 186 steps.
+
 ## Two round fans in a thin ring · 細輪に二本団扇 (`hosowa-ni-nihon-uchiwa`)
 
 Two matching Chinese round fans stand side by side in a thin ring. Each has a straight handle, paper that narrows at its waist, two curls and four short ribs on either side.

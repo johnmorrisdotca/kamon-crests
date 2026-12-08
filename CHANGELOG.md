@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **蔓団扇 (`tsuru-uchiwa`)**, the round fan with a two-leaf vine from frame 26 of the 1892 crest book. 1892年の紋帳の26コマから、二枚の葉のついた蔓を地紙に描いた団扇を加えました。
+
 - **上杉笹 (`uesugi-zasa`)** from frame 38 of the 1892 crest book, with facing sparrows and a fan of bamboo-grass leaves. 1892年の紋帳の38コマから、向かい合う雀と広がる笹の葉を描きました。
 
 - **丸に八重梅 (`maru-ni-yae-ume`), a variant.** 八重梅 (frame 24, 八重むめ) in the package's medium ring. In the scaled motif, the crowns of the five front petals are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.

@@ -3408,7 +3408,10 @@
       ]
     },
     "26-R-3-2": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "tsuru-uchiwa"
+      ]
     },
     "26-R-3-3": {
       "status": "drawn",
@@ -6677,9 +6680,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 898,
+      "drawn": 899,
       "missing": 317,
-      "held": 81
+      "held": 80
     },
     "frames": {
       "5": {
@@ -6810,9 +6813,9 @@
       },
       "26": {
         "cells": 32,
-        "drawn": 25,
+        "drawn": 26,
         "missing": 5,
-        "held": 2
+        "held": 1
       },
       "27": {
         "cells": 32,
@@ -7178,9 +7181,9 @@
       },
       "26R": {
         "cells": 16,
-        "drawn": 12,
+        "drawn": 13,
         "missing": 3,
-        "held": 1
+        "held": 0
       },
       "26L": {
         "cells": 16,
