@@ -110,7 +110,7 @@ type XY = [number, number];
 /** A piece of some path data: a ruled line from `a` to `b`, or an arc of radius `r` from `a` through `mid` to `b`. */
 export type Drawn = { t: "L"; a: XY; b: XY } | { t: "A"; a: XY; b: XY; mid: XY; r: number };
 
-/** The lines and arcs of some path data (the package writes moves, relative lines and circular arcs; a curve throws). */
+/** The lines and arcs of path data. A cubic curve advances the pen without producing a compass or ruler edge. */
 export const piecesOf = (d: string): Drawn[] => {
   const tokens = d.match(/[A-Za-z]|-?\d*\.?\d+(?:e-?\d+)?/g) ?? [];
   const out: Drawn[] = [];
@@ -142,7 +142,10 @@ export const piecesOf = (d: string): Drawn[] => {
     } else if (k === "l") line([ox + take(), oy + take()]);
     else if (k === "h") line([ox + take(), at[1]]);
     else if (k === "v") line([at[0], oy + take()]);
-    else if (k === "a") {
+    else if (k === "c") {
+      i += 4;
+      at = [ox + take(), oy + take()];
+    } else if (k === "a") {
       let r = take();
       take();
       take();
