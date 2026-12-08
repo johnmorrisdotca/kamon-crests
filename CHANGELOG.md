@@ -32,6 +32,18 @@ All notable changes to this project are written here. The format follows
 
 - **Surname crest coverage for 216 common spellings.** The catalogue links documented house use to existing drawings. The [coverage notes](docs/coverage/surnames.md) list sourced forms awaiting drawings and gaps in the evidence. 日本で多い216の名字表記を対象に、資料で確認できる家紋を収録済みの図に結びつけ、作図待ちの紋と出典未確認の名字を記録しました。
 
+- **花州浜 (`hana-suhama`)**, the five-lobed sandbar tray in a ring, from frame 45 of the 1892 crest book. 1892年の紋帳の45コマから、五枚の花びらを輪に収めた花州浜を加えました。
+
+- **舟 (`fune`)**, the boat with a high-ended hull and a single mast, from frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、両端が上がった船体と一本の帆柱の舟を加えました。
+
+- **浪に千鳥 (`nami-ni-chidori`)**, three plovers among rolling waves, from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、巻き上がる波の間に千鳥を三羽描いた紋を加えました。
+
+- **富士の山 (`fuji-no-yama`)**, Mount Fuji above curling mist, from frame 29 of the 1892 crest book. 1892年の紋帳の29コマから、巻いた霞の上に立つ富士の山を加えました。
+
+- **槍違い打ち締め (`yari-chigai-uchishime`)**, the crossed spears with curled heads, from frame 27 of the 1892 crest book. 1892年の紋帳の27コマから、先が巻いた二本の槍を交差させた紋を加えました。
+
+- **軍配団扇 (`gunbai-uchiwa`)**, the war fan with laced blades and tassels, from frame 26 of the 1892 crest book. 1892年の紋帳の26コマから、紐を通した二枚の刃と房のある軍配団扇を加えました。
+
 - **八幡鳩 (`hachiman-bato`).** A torii and two facing doves from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、鳥居と向かい合う鳩二羽を描きました。
 
 - **二本竹 (`nihon-take`).** Two unequal stalks and their leaves from frame 37 of the 1892 crest book. 1892年の紋帳の37コマから、太さの異なる竹二本と葉を描きました。

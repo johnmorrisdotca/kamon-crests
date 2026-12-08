@@ -1,6 +1,6 @@
 # The catalogue
 
-1055 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1061 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -459,6 +459,7 @@
 | 796 | `sanbon-narabi-takanoha` | 三本並び鷹の羽 | Three hawk feathers side by side | takanoha | arrangement | none | hawk-feather ×3 | 4115 |
 | 531 | `yatsu-takanoha` | 八つ鷹の羽 | Eight hawk feathers | takanoha | arrangement | none | hawk-feather ×8 | 7115 |
 | 37 | `chidori` *variant* | 千鳥 | Plover | chidori | base | none | plover ×1 | 1466 |
+| 1061 | `nami-ni-chidori` | 浪に千鳥 | Plovers in waves | chidori | combination | none | plover ×3, wave ×1 | 23765 |
 | 38 | `agehacho` | 揚羽蝶 | Swallowtail butterfly | cho | base | none | butterfly ×1 | 8770 |
 | 762 | `bizen-cho` | 備前蝶 | Bizen butterfly | cho | form | none | butterfly ×1 | 7681 |
 | 755 | `fusen-cho` | 浮線蝶 | Floating-line butterfly | cho | form | none | butterfly ×1 | 9636 |
@@ -521,6 +522,7 @@
 | 544 | `tsuki-hoshi` | 月星 | Crescent and star | tsuki | combination | none | crescent ×1, star ×1 | 381 |
 | 182 | `maru-ni-daki-nami` | 丸に抱き波 | Embracing waves in a circle | nami | base | ring-thin | wave ×2 | 5219 |
 | 773 | `nami-domoe` | 波巴 | Wave tomoe | nami | arrangement | none | wave ×3 | 5740 |
+| 1060 | `fuji-no-yama` | 富士の山 | Mount Fuji | fuji-yama | base | none | mount-fuji ×1 | 1452 |
 | 47 | `mitsu-boshi` | 三つ星 | Three stars | hoshi | base | none | star ×3 | 470 |
 | 48 | `maru-ni-mitsu-boshi` | 丸に三つ星 | Three stars in a circle | hoshi | frame | ring-medium | star ×3 | 603 |
 | 631 | `chuwa-ni-mitsu-boshi-ni-ichi-no-ji` | 中輪に三つ星に一の字 | Three stars and a brushed one in a medium ring | hoshi | arrangement | ring-medium | star ×3, bar ×1 | 714 |
@@ -663,6 +665,7 @@
 | 205 | `mitsu-chigai-kuwagata` | 三つ違い鍬形 | Three crossed helmet horns | kuwagata | base | none | helmet-horn ×3 | 1565 |
 | 591 | `oawase-mitsu-kuwagata` | 尾合わせ三つ鍬形 | Three helmet horns tail to tail | kuwagata | form | none | helmet-horn ×3 | 1523 |
 | 708 | `hosowa-ni-hoshitsuki-mitsu-kuwagata` | 細輪に星付き三つ鍬形 | Three starred helmet horns in a thin ring | kuwagata | arrangement | ring-thin | helmet-horn ×3, star ×3 | 2430 |
+| 1058 | `gunbai-uchiwa` | 軍配団扇 | War fan | gunbai | base | none | war-fan ×1 | 9294 |
 | 468 | `gotoku` | 五徳 | Brazier trivet | gotoku | base | none | brazier-trivet ×1 | 544 |
 | 349 | `oshi-kotoji` | 押し琴柱 | Upright koto bridge | kotoji | base | none | koto-bridge ×1 | 406 |
 | 427 | `koto-no-tsume` | 琴の爪 | Koto plectra | kotoji | form | none | koto-plectrum ×3 | 825 |
@@ -687,6 +690,7 @@
 | 928 | `itowa-ni-mutsu-zukin` | 糸輪に六つ頭巾 | Six hoods in a thin ring | zukin | count | ring-thin | hood ×6 | 2624 |
 | 467 | `chuwa-ni-hitotsu-zukin` | 中輪に一つ頭巾 | One hood in a medium ring | zukin | arrangement | ring-medium | hood ×1 | 850 |
 | 129 | `suhama` *variant* | 州浜 | Sandbar tray | suhama | base | none | sandbar ×1 | 347 |
+| 1063 | `hana-suhama` | 花州浜 | Flower sandbar tray | suhama | form | ring-medium | sandbar ×1 | 2140 |
 | 421 | `hanagata-suhama` | 花形州浜 | Flower-shaped sandbar tray | suhama | form | none | sandbar ×1 | 944 |
 | 841 | `oboro-suhama` | 朧洲浜 | Soft sandbar tray | suhama | form | none | sandbar ×1 | 389 |
 | 648 | `suhama-kirikuchi` | 州浜切り口 | Cut face of a sandbar tray | suhama | form | none | sandbar ×1 | 2202 |
@@ -736,6 +740,7 @@
 | 480 | `hosowa-ni-futatsu-fukuro` | 細輪に二つ袋 | Two bags in a thin ring | fukuro | arrangement | ring-thin | bag ×2 | 4272 |
 | 1003 | `maru-ni-futatsu-fukuro` *variant* | 丸に二つ袋 | Two bags in a circle | fukuro | arrangement | ring-medium | bag ×2 | 5099 |
 | 60 | `hokake-bune` *variant* | 帆掛け船 | Ship under sail | fune | base | ring-medium | ship ×1 | 479 |
+| 1062 | `fune` | 舟 | Boat | fune | form | none | ship ×1 | 2251 |
 | 126 | `fundo` | 分銅 | Scale weight | fundo | base | none | weight ×1 | 415 |
 | 315 | `hana-fundo` | 花分銅 | Flower scale weight | fundo | form | none | weight ×1 | 3056 |
 | 314 | `maru-ni-hana-fundo` | 丸に花分銅 | Flower scale weight in a circle | fundo | form | ring-medium | weight ×1 | 951 |
@@ -793,6 +798,7 @@
 | 215 | `yatsu-yaguruma` | 八つ矢車 | Eight-arrow wheel | ya | arrangement | none | arrow ×8 | 7033 |
 | 971 | `maru-ni-yatsu-yaguruma` *variant* | 丸に八つ矢車 | Eight-arrow wheel in a circle | ya | frame | ring-medium | arrow ×8 | 7073 |
 | 522 | `mitsu-ken-ya` | 三つ剣矢 | Three sword arrows | ya | combination | none | arrow ×3, sword ×3 | 3130 |
+| 1059 | `yari-chigai-uchishime` | 槍違い打ち締め | Crossed spears | yari | base | none | spear ×2 | 1820 |
 | 491 | `yuiwata` | 結綿 | Knotted cotton | yuiwata | base | none | cotton-bundle ×1 | 1988 |
 | 564 | `yuiwata-bishi` | 結綿菱 | Knotted cotton lozenge | yuiwata | form | none | cotton-bundle ×1 | 2571 |
 | 492 | `mitsu-yuiwata` | 三つ結綿 | Three knotted cotton bundles | yuiwata | count | none | cotton-bundle ×3 | 6569 |

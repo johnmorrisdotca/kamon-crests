@@ -112,6 +112,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `kawari-kame-no-maru` | 13853 | many fine details |
 | `tomari-taka` | 13054 | many fine details |
 | `yatsu-takanoha` | 7115 | many fine details |
+| `nami-ni-chidori` | 23765 | many fine details |
 | `agehacho` | 8770 | many fine details |
 | `bizen-cho` | 7681 | many fine details |
 | `fusen-cho` | 9636 | many fine details |
@@ -141,6 +142,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `ogi-cho` | 7243 | many fine details |
 | `akita-hana-ogi` | 9383 | many fine details |
 | `hoshi-kabuto` | 11084 | many fine details |
+| `gunbai-uchiwa` | 9294 | many fine details |
 | `chuwa-ni-tachi-fukuro` | 16688 | many fine details |
 | `yatsu-yaguruma` | 7033 | many fine details |
 | `maru-ni-yatsu-yaguruma` | 7073 | many fine details |
