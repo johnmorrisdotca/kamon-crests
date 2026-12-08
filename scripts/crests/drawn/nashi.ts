@@ -1,7 +1,7 @@
 // Pear forms measured from frame 24 of the 1892 book.
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
-import { DEG, arcTo, carve, circleCircle, circleThrough, disc, mirrored, nearest, reversed, rotated, seg, shortArc, thickSeg, toPath } from "../../construct/compass.ts";
+import { DEG, arcA, arcTo, carve, circleCircle, circleThrough, disc, mirrored, nearest, reversed, rotated, seg, shortArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 
 const pearArc = (from: V, to: V, r: number, hint: V) => shortArc(circleThrough(from, to, r, hint), from, to);
@@ -102,5 +102,6 @@ export const nashiNoHanaBuild = (c: Builder): void => {
   c.guideSpokes(12, 0, 96);
   const petal = blossomPetal();
   for (let i = 0; i < 6; i += 1) c.fill("pear-blossom", toPath([petal], { k: BLOSSOM_K, turn: 60 * i }));
-  c.fill("pear-blossom", toPath([disc([0, 0], 101)], { k: BLOSSOM_K }));
+  // The heart, traced clockwise from its top.
+  c.fill("pear-blossom", toPath([[arcA([0, 0], 101, Math.PI / 2, Math.PI / 2 - 2 * Math.PI)]], { k: BLOSSOM_K }));
 };

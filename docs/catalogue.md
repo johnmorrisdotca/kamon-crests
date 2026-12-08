@@ -301,7 +301,7 @@
 | 882 | `mitsu-togarashi` | 三つ唐辛子 | Three chili peppers | togarashi | base | ring-thread | chili-pepper ×3 | 3402 |
 | 883 | `itsutsu-togarashi` | 五つ唐辛子 | Five chili peppers | togarashi | count | none | chili-pepper ×5 | 4416 |
 | 416 | `nashi-no-kiriguchi` | 梨の切り口 | Pear cross-section | nashi | base | none | pear-section ×1 | 2122 |
-| 1033 | `nashi-no-hana` | 梨の花 | Pear blossom | nashi | form | none | pear-blossom ×1 | 1948 |
+| 1033 | `nashi-no-hana` | 梨の花 | Pear blossom | nashi | form | none | pear-blossom ×1 | 1947 |
 | 417 | `maru-ni-nashi-no-kiriguchi` | 丸に梨の切り口 | Pear cross-section in a circle | nashi | frame | ring-medium | pear-section ×1 | 2341 |
 | 391 | `nadeshiko` | 撫子 | Pink | nadeshiko | base | none | dianthus ×5 | 5681 |
 | 392 | `edo-nadeshiko` | 江戸撫子 | Edo pink | nadeshiko | form | none | dianthus ×5 | 3964 |
