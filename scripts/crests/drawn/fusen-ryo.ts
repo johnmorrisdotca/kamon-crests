@@ -15,11 +15,7 @@ export function fusenRyoBuild(c: Builder): void {
   c.precision(3);
   const fill = (loops: Region[]): void => c.fill("woven-ribbon", toPath(loops, placing), "evenodd");
 
-  // The narrow perimeter is the edge of the patterned field. The half flowers grow from it.
-  fill([reversedRun(disc([0, 0], 155)), reversedRun(disc([0, 0], 151))]);
-  fill([reversedRun(disc([0, 0], 11.5)), reversedRun(disc([0, 0], 4))]);
   const centrePetal = petal(12.5, 56, 4.35);
-  for (let index = 0; index < 16; index += 1) fill(turned([centrePetal], 90 - index * 22.5));
 
   const rimFlower = (at: V, count: number, width: number, reach: number, bow: number): Region[] => {
     const shoulder = reach - 7;
@@ -37,10 +33,6 @@ export function fusenRyoBuild(c: Builder): void {
     Math.hypot(x, y - rimCentre[1]) < 12 && Math.hypot(x, y) < 155);
   const large = [...cap.map(reversedRun), ...rimFlower(rimCentre, 9, 138, 59, 3.7)];
   const small = turned([...cap.map(reversedRun), ...rimFlower(rimCentre, 7, 134, 45, 3.4)], -45);
-  for (let quarter = 0; quarter < 4; quarter += 1) {
-    for (const loop of [...large, ...small]) fill(turned([loop], -quarter * 90));
-  }
-
   // The four hooked arms of the diagonal figure, read from the upper left group.
   const hook: Region = [
     bowedArc([-9, 12], [-10, 22], 0.8),
@@ -53,5 +45,16 @@ export function fusenRyoBuild(c: Builder): void {
   ];
   const knot = [0, -90, -180, -270].flatMap((angle) => turned([hook], angle)[0]);
   const first = shifted(turned([knot], 13), [-59, 59]);
-  for (let quarter = 0; quarter < 4; quarter += 1) fill(turned(first, -quarter * 90));
+  // Strike the patterned edge and draw the first parts, then repeat them clockwise.
+  c.group(() => {
+    fill([reversedRun(disc([0, 0], 155)), reversedRun(disc([0, 0], 151))]);
+    fill([reversedRun(disc([0, 0], 11.5)), reversedRun(disc([0, 0], 4))]);
+    for (let index = 0; index < 16; index += 1) {
+      const angle = -index * 22.5;
+      fill(turned([centrePetal], 90 + angle));
+      if (index % 4 !== 0) continue;
+      for (const loop of [...large, ...small]) fill(turned([loop], angle));
+      fill(turned(first, angle));
+    }
+  });
 }

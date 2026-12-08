@@ -11775,7 +11775,7 @@ Measured: Frame 32, in crop pixels. The field is about 311 pixels across and sli
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, first row, fourth column from the right: ふせんりやう (左頁、一段目、右から四列目「ふせんりやう」); public domain (保護期間満了); read 2026-12-09.
 
-71 guides, 94 shapes, 122 steps.
+71 guides, 94 shapes, 99 steps.
 
 ## Left manji · 左万字 (`hidari-manji`)
 
