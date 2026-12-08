@@ -217,12 +217,16 @@ export const omodaka = defineCrest({
   families: [
     fam("Mizuno", "水野", "みずの"), fam("Fukushima", "福島", "ふくしま"), fam("Hashimoto", "橋本", "はしもと"),
     fam("Nakanishi", "中西", "なかにし"),
+    fam("Miyake", "三宅", "みやけ"),
+    fam("Okuda", "奥田", "おくだ"),
   ],
   familySources: [
     { en: "Hashimoto (Seiwa Genji branch) — Numata, Japanese Heraldry, frame 322",
       ja: "橋本（清和源氏支流） — 沼田頼輔『日本紋章学』322コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/322" },
     { en: "Nakanishi (Fujiwara) — Japanese Heraldry (1926), frame 323",
       ja: "中西（藤原氏） — 『日本紋章学』（1926年）323コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/323" },
+    { en: "Fukushima (Fujiwara) · Miyake (Miyake clan) · Okuda — Japanese Heraldry (1926), frame 323",
+      ja: "福島（藤原氏）、三宅（三宅氏）、奥田 — 『日本紋章学』（1926年）323コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/323" },
   ],
   aliases: ["arrowhead", "sagittaria", "water plantain"],
   construction: {
@@ -378,6 +382,8 @@ export const tsuta = defineCrest({
   families: [
     fam("Otsuka", "大塚", "おおつか"), fam("Fujita", "藤田", "ふじた"), fam("Matsui", "松井", "まつい"),
     fam("Kitamura", "北村", "きたむら"),
+    fam("Kumagai", "熊谷", "くまがい"),
+    fam("Osawa", "大沢", "おおさわ"),
   ],
   familySources: [
     { en: "Matsui (Seiwa Genji branch) — Numata, Japanese Heraldry, frame 373",
@@ -386,6 +392,10 @@ export const tsuta = defineCrest({
       ja: "大塚（藤原氏山蔭流）、藤田（藤原氏支流）、松井（橘氏） — 沼田頼輔『日本紋章学』374コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/374" },
     { en: "Kitamura — Japanese Heraldry (1926), frame 374",
       ja: "北村 — 『日本紋章学』（1926年）374コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/374" },
+    { en: "Kumagai (Taira) — Japanese Heraldry (1926), frame 374",
+      ja: "熊谷（平氏） — 『日本紋章学』（1926年）374コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/374" },
+    { en: "Osawa (Uda Genji) — Japanese Heraldry (1926), frame 373",
+      ja: "大沢（宇多源氏） — 『日本紋章学』（1926年）373コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/373" },
   ],
   aliases: ["ivy leaf", "vine"],
   construction: {
@@ -426,12 +436,17 @@ export const dakiMyoga = defineCrest({
   romaji: "daki myōga",
   frame: "none",
   motifs: [{ motif: "ginger", count: 2, arrangement: "facing" }],
-  families: [fam("Masuda", "増田", "ますだ"), fam("Matsumoto", "松本", "まつもと")],
+  families: [
+    fam("Masuda", "増田", "ますだ"), fam("Matsumoto", "松本", "まつもと"),
+    fam("Nagata", "永田", "ながた"),
+  ],
   familySources: [
     { en: "Matsumoto (Seiwa Genji, Mitsuyoshi line) — Numata, Japanese Heraldry, frame 337",
       ja: "松本（清和源氏満快流） — 沼田頼輔『日本紋章学』337コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/337" },
     { en: "Masuda (Fujiwara, Yamakage line) — Numata, Japanese Heraldry, frame 338",
       ja: "増田（藤原氏山蔭流） — 沼田頼輔『日本紋章学』338コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/338" },
+    { en: "Nagata (Uda Genji, Sasaki branch) — Japanese Heraldry (1926), frame 338",
+      ja: "永田（宇多源氏佐々木支流） — 『日本紋章学』（1926年）338コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/338" },
   ],
   aliases: ["ginger", "embracing ginger"],
   construction: {
@@ -459,12 +474,18 @@ export const kumaiZasa = defineCrest({
   families: [
     fam("Takahashi", "高橋", "たかはし"), fam("Yokoyama", "横山", "よこやま"),
     fam("Iida", "飯田", "いいだ"),
+    fam("Akiyama", "秋山", "あきやま"),
+    fam("Kawamura", "川村", "かわむら"),
   ],
   familySources: [
     { en: "Takahashi (Fujiwara, Tamenori line) · Yokoyama (Ono clan) — Numata, Japanese Heraldry, frame 358",
       ja: "高橋（藤原氏為憲流）、横山（小野氏） — 沼田頼輔『日本紋章学』358コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/358" },
     { en: "Iida (Seiwa Genji) — Japanese Heraldry (1926), frame 357",
       ja: "飯田（清和源氏） — 『日本紋章学』（1926年）357コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/357" },
+    { en: "Akiyama (Seiwa Genji, Ogasawara branch) — Japanese Heraldry (1926), frame 357",
+      ja: "秋山（清和源氏小笠原支流） — 『日本紋章学』（1926年）357コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/357" },
+    { en: "Kawamura — Japanese Heraldry (1926), frame 358",
+      ja: "川村 — 『日本紋章学』（1926年）358コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/358" },
   ],
   aliases: ["bamboo leaves"],
   construction: {

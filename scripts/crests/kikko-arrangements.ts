@@ -49,12 +49,15 @@ export const kikkoHanabishiCircle = defineCrest({
   families: [
     fam("Endo", "遠藤", "えんどう"),
     fam("Kawasaki", "川崎", "かわさき"),
+    fam("Hori", "堀", "ほり"),
   ],
   familySources: [
     { en: "Endo (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 653",
       ja: "遠藤（平氏良文流） — 沼田頼輔『日本紋章学』653コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/653" },
     { en: "Kawasaki (Taira) — Japanese Heraldry (1926), frame 653",
       ja: "川崎（平氏） — 『日本紋章学』（1926年）653コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/653" },
+    { en: "Hori (Fujiwara) — Japanese Heraldry (1926), frame 653",
+      ja: "堀（藤原氏） — 『日本紋章学』（1926年）653コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/653" },
   ],
   aliases: ["亀甲花びし"],
   construction: {

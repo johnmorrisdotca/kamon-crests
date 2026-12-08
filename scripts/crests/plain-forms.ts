@@ -193,7 +193,13 @@ export const kokumochi = defineCrest({
   romaji: "kokumochi",
   frame: "none",
   motifs: [{ motif: "black-disc", count: 1, arrangement: "single" }],
-  families: [],
+  families: [
+    fam("Kuroda", "黒田", "くろだ"),
+  ],
+  familySources: [
+    { en: "Kuroda — Fukuoka domain house, Fukuoka City Museum collection 20",
+      ja: "黒田 — 福岡藩主家、福岡市博物館収蔵品目録20", url: "https://museum.city.fukuoka.jp/archives/collection/20/" },
+  ],
   aliases: ["石持", "solid disc"],
   construction: {
     en: "The layout circle, struck about the centre and filled in black.",
@@ -259,10 +265,15 @@ export const jumonji = defineCrest({
   motifs: [{ motif: "cross", count: 1, arrangement: "single" }],
   families: [
     fam("Iwata", "岩田", "いわた"),
+    fam("Yoshioka", "吉岡", "よしおか"),
+    fam("Okubo", "大久保", "おおくぼ"),
+    fam("Naito", "内藤", "ないとう"),
   ],
   familySources: [
     { en: "Iwata (Ōe clan) — Japanese Heraldry (1926), frame 732",
       ja: "岩田（大江氏） — 『日本紋章学』（1926年）732コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/732" },
+    { en: "Yoshioka (Ochi clan) · Okubo (Fujiwara, Utsunomiya branch) · Naito (Fujiwara) — Japanese Heraldry (1926), frame 732",
+      ja: "吉岡（越智氏）、大久保（藤原氏宇都宮支流）、内藤（藤原氏） — 『日本紋章学』（1926年）732コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/732" },
   ],
   aliases: ["plain cross"],
   construction: {
@@ -325,12 +336,23 @@ export const futatsuHikiryo = defineCrest({
   families: [
     fam("Ashikaga", "足利", "あしかが"), fam("Ichikawa", "市川", "いちかわ"),
     fam("Hattori", "服部", "はっとり"),
+    fam("Matsuoka", "松岡", "まつおか"),
+    fam("Shinohara", "篠原", "しのはら"),
+    fam("Tomita", "富田", "とみた"),
+    fam("Matsuura", "松浦", "まつうら"),
+    fam("Ishibashi", "石橋", "いしばし"),
+    fam("Takayama", "高山", "たかやま"),
+    fam("Sekiguchi", "関口", "せきぐち"),
   ],
   familySources: [
     { en: "Ichikawa (Uda Genji, Sasaki junior branch) — Numata, Japanese Heraldry, frame 671",
       ja: "市川（宇多源氏佐々木庶流） — 沼田頼輔『日本紋章学』671コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/671" },
     { en: "Hattori (Fujiwara) — Japanese Heraldry (1926), frame 672",
       ja: "服部（藤原氏） — 『日本紋章学』（1926年）672コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/672" },
+    { en: "Matsuoka · Shinohara · Tomita · Matsuura (Saga Genji) · Takayama (Seiwa Genji, Ashikaga branch) · Sekiguchi (Seiwa Genji, Ashikaga branch) — Japanese Heraldry (1926), frame 671",
+      ja: "松岡、篠原、富田、松浦（嵯峨源氏）、高山（清和源氏足利支流）、関口（清和源氏足利支流） — 『日本紋章学』（1926年）671コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/671" },
+    { en: "Ishibashi — Ishibashi clan, Survey of House Crests as reproduced in Japanese Heraldry (1926), frame 668",
+      ja: "石橋 — 石橋氏、『日本紋章学』（1926年）所収の『見聞諸家紋』668コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/668" },
   ],
   aliases: ["足利二つ引両", "揃い二つ引"],
   construction: {
@@ -358,6 +380,8 @@ export const mitsuHikiryo = defineCrest({
   families: [
     fam("Ishii", "石井", "いしい"), fam("Miura", "三浦", "みうら"),
     fam("Takano", "高野", "たかの"),
+    fam("Iwamoto", "岩本", "いわもと"),
+    fam("Miyata", "宮田", "みやた"),
   ],
   familySources: [
     { en: "Miura (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 673",
@@ -366,6 +390,8 @@ export const mitsuHikiryo = defineCrest({
       ja: "石井（系統不明） — 沼田頼輔『日本紋章学』674コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/674" },
     { en: "Takano (Seiwa Genji, Takeda branch) — Japanese Heraldry (1926), frame 673",
       ja: "高野（清和源氏武田支流） — 『日本紋章学』（1926年）673コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/673" },
+    { en: "Iwamoto (Seiwa Genji) · Miyata — Japanese Heraldry (1926), frame 673",
+      ja: "岩本（清和源氏）、宮田 — 『日本紋章学』（1926年）673コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/673" },
   ],
   aliases: ["three lines"],
   construction: {

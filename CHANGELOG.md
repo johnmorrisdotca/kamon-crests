@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **Surname crest coverage for 216 common spellings.** The catalogue links documented house use to existing drawings. The [coverage notes](docs/coverage/surnames.md) list sourced forms awaiting drawings and gaps in the evidence. 日本で多い216の名字表記を対象に、資料で確認できる家紋を収録済みの図に結びつけ、作図待ちの紋と出典未確認の名字を記録しました。
+
 - **八幡鳩 (`hachiman-bato`).** A torii and two facing doves from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、鳥居と向かい合う鳩二羽を描きました。
 
 - **二本竹 (`nihon-take`).** Two unequal stalks and their leaves from frame 37 of the 1892 crest book. 1892年の紋帳の37コマから、太さの異なる竹二本と葉を描きました。

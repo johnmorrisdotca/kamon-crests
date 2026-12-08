@@ -104,6 +104,9 @@ export const sagariFuji = defineCrest({
     fam("Yamada", "山田", "やまだ"),
     fam("Yamamoto", "山本", "やまもと"),
     fam("Yoshida", "吉田", "よしだ"),
+    fam("Mochizuki", "望月", "もちづき"),
+    fam("Kataoka", "片岡", "かたおか"),
+    fam("Kubota", "久保田", "くぼた"),
   ],
   familySources: [
     { en: "Kato (Fujiwara, Toshihito line) · Saito (Fujiwara, Toshihito line) · Suzuki (Seiwa Genji, Yoshiie line) · Harada (Taira branch) · Fujita (Fujiwara, Kanemichi line) · Fujiwara (Fujiwara, Tadazane line, including the Kujō and Ichijō houses) · Yamada (Seiwa Genji, Yorito line) · Yamamoto (Seiwa Genji, Yoshimitsu line) · Yoshida (Uda Genji, Sasaki junior branch) — Numata, Japanese Heraldry, frame 278",
@@ -116,6 +119,12 @@ export const sagariFuji = defineCrest({
       ja: "斉藤（山梨県鳴沢村。表では「斉藤」） — 鳴沢村誌 478ページの家紋一覧表", url: "https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=18" },
     { en: "Sato (Narusawa, Yamanashi) — Narusawa village history, pp. 477–478",
       ja: "佐藤（山梨県鳴沢村） — 鳴沢村誌 477〜478ページ", url: "https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=18" },
+    { en: "Mochizuki (Shigeno clan) — Japanese Heraldry (1926), frame 280",
+      ja: "望月（滋野氏） — 『日本紋章学』（1926年）280コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/280" },
+    { en: "Kataoka (Fujiwara) — Japanese Heraldry (1926), frame 279",
+      ja: "片岡（藤原氏） — 『日本紋章学』（1926年）279コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/279" },
+    { en: "Kubota (Seiwa Genji) — Japanese Heraldry (1926), frame 278",
+      ja: "久保田（清和源氏） — 『日本紋章学』（1926年）278コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/278" },
   ],
   aliases: ["wisteria", "fuji", "fujiwara", "pendant wisteria"],
   construction: {
@@ -147,6 +156,7 @@ export const fujiNoMaru = defineCrest({
     fam("Sugiyama", "杉山", "すぎやま"),
     fam("Suzuki", "鈴木", "すずき"),
     fam("Fujii", "藤井", "ふじい"),
+    fam("Shimada", "島田", "しまだ"),
   ],
   familySources: [
     { en: "Ando (Seiwa Genji, Yoshimitsu line, Takeda branch) · Fujii (Fujiwara, Hidesato line) — Numata, Japanese Heraldry, frame 278",
@@ -155,6 +165,8 @@ export const fujiNoMaru = defineCrest({
       ja: "久保（藤原氏支流）、佐野（藤原氏秀郷流）、杉山（藤原氏支流） — 沼田頼輔『日本紋章学』279コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/279" },
     { en: "Suzuki (Hozumi clan) — Numata, Japanese Heraldry, frame 280",
       ja: "鈴木（穂積氏） — 沼田頼輔『日本紋章学』280コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/280" },
+    { en: "Shimada (Seiwa Genji) — Japanese Heraldry (1926), frame 278",
+      ja: "島田（清和源氏） — 『日本紋章学』（1926年）278コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/278" },
   ],
   aliases: ["wisteria circle", "wisteria wreath", "fuji"],
   construction: {
@@ -226,6 +238,7 @@ export const tachibana = defineCrest({
     fam("Kojima", "小島", "こじま"),
     fam("Yamazaki", "山崎", "やまざき"),
     fam("Hamada", "浜田", "はまだ"),
+    fam("Tomita", "富田", "とみた"),
   ],
   familySources: [
     { en: "Kojima (Seiwa Genji, Mitsumasa line) — Numata, Japanese Heraldry, frame 327",
@@ -234,6 +247,8 @@ export const tachibana = defineCrest({
       ja: "石井（源氏、系統不明）、大野（藤原氏支流）、岡本（橘氏）、小野（小野氏）、木村（藤原氏秀郷流）、久保（藤原氏支流）、山崎（橘氏） — 沼田頼輔『日本紋章学』328コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/328" },
     { en: "Hamada (Seiwa Genji) — Japanese Heraldry (1926), frame 327",
       ja: "浜田（清和源氏） — 『日本紋章学』（1926年）327コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/327" },
+    { en: "Tomita — Japanese Heraldry (1926), frame 328",
+      ja: "富田 — 『日本紋章学』（1926年）328コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/328" },
   ],
   aliases: ["orange", "citrus", "mandarin"],
   construction: {
@@ -324,6 +339,9 @@ export const kuyo = defineCrest({
     fam("Iida", "飯田", "いいだ"),
     fam("Hattori", "服部", "はっとり"),
     fam("Higuchi", "樋口", "ひぐち"),
+    fam("Tsuchiya", "土屋", "つちや"),
+    fam("Minami", "南", "みなみ"),
+    fam("Ito", "伊東", "いとう"),
   ],
   familySources: [
     { en: "Okada (Seiwa Genji, Yoshimitsu line) · Murakami (Seiwa Genji, Yorikiyo line) · Murata (Seiwa Genji, Yoshiie line, Nitta branch) — Numata, Japanese Heraldry, frame 194",
@@ -340,6 +358,12 @@ export const kuyo = defineCrest({
       ja: "桜井（清和源氏）、飯田（清和源氏） — 『日本紋章学』（1926年）195コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/195" },
     { en: "Hattori (Hattori clan) · Higuchi — Japanese Heraldry (1926), frame 196",
       ja: "服部（服部氏）、樋口 — 『日本紋章学』（1926年）196コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/196" },
+    { en: "Tsuchiya (Seiwa Genji, Ashikaga branch) · Tsuchiya (Seiwa Genji, Ogasawara branch) — Japanese Heraldry (1926), frame 194",
+      ja: "土屋（清和源氏足利支流）、土屋（清和源氏小笠原支流） — 『日本紋章学』（1926年）194コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/194" },
+    { en: "Minami — Nanbu clan cadet lines, Nanbu retainer genealogies",
+      ja: "南 — 南部氏の支流、南部藩士の系譜", url: "https://komonjokan.net/cgi-bin/komon/kirokukan/kirokukan_view.cgi?code_no=57191&mode=details" },
+    { en: "Ito (Fujiwara) — Japanese Heraldry (1926), frame 196",
+      ja: "伊東（藤原氏） — 『日本紋章学』（1926年）196コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/196" },
   ],
   aliases: ["nine stars", "nine discs", "kuyou", "hosokawa"],
   construction: {
@@ -370,6 +394,9 @@ export const agehacho = defineCrest({
     fam("Kono", "河野", "こうの"),
     fam("Yamazaki", "山崎", "やまざき"),
     fam("Seki", "関", "せき"),
+    fam("Yamanaka", "山中", "やまなか"),
+    fam("Oshima", "大島", "おおしま"),
+    fam("Tomita", "富田", "とみた"),
   ],
   familySources: [
     { en: "Ikeda (Seiwa Genji, Yorimitsu line) — Numata, Japanese Heraldry, frame 472",
@@ -380,6 +407,10 @@ export const agehacho = defineCrest({
       ja: "河野（越智氏） — 沼田頼輔『日本紋章学』474コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/474" },
     { en: "Seki — Japanese Heraldry (1926), frame 473",
       ja: "関 — 『日本紋章学』（1926年）473コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/473" },
+    { en: "Yamanaka (Taira) — Japanese Heraldry (1926), frame 473",
+      ja: "山中（平氏） — 『日本紋章学』（1926年）473コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/473" },
+    { en: "Oshima (Seiwa Genji, Nitta branch) · Tomita — Japanese Heraldry (1926), frame 472",
+      ja: "大島（清和源氏新田支流）、富田 — 『日本紋章学』（1926年）472コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/472" },
   ],
   aliases: ["butterfly", "swallowtail", "taira", "cho"],
   // The printed label on the source cell named below.

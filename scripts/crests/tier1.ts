@@ -157,7 +157,21 @@ export const suhama = defineCrest({
   romaji: "suhama",
   frame: "none",
   motifs: [{ motif: "sandbar", count: 1, arrangement: "single" }],
-  families: [],
+  families: [
+    fam("Oda", "小田", "おだ"),
+    fam("Honda", "本田", "ほんだ"),
+    fam("Tsuji", "辻", "つじ"),
+  ],
+  familySources: [
+    { en: "Oda (Fujiwara, Utsunomiya branch) — Japanese Heraldry (1926), frame 550",
+      ja: "小田（藤原氏宇都宮支流） — 『日本紋章学』（1926年）550コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/550" },
+    { en: "Honda — Medieval Kantō banner register, weak, one recorded house, Japanese Heraldry (1926), frame 550",
+      ja: "本田 — 『関東幕注文』に載る一戸、弱い根拠、『日本紋章学』（1926年）550コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/550" },
+    { en: "Honda — Transcription of the medieval Kantō banner register, weak, one recorded house",
+      ja: "本田 — 『関東幕注文』の別の翻刻、弱い根拠、記録された一戸", url: "https://note.com/kiryuindex/n/nb7f4d8f84c4b" },
+    { en: "Tsuji (Seiwa Genji) — Japanese Heraldry (1926), frame 549",
+      ja: "辻（清和源氏） — 『日本紋章学』（1926年）549コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/549" },
+  ],
   aliases: ["suhama", "sandbar", "sandbank tray", "洲浜"],
   construction: {
     en: "A round lobe above two round lobes side by side, as a sandbar is drawn. Three circles are struck: 66.3 about a point 29.6 above the centre, and 44.5 about the two points 48 either side of the centre and 18.6 below it; the top of the big lobe and the outsides of the lower lobes stand on the outer circle. The outline runs over the big lobe to where the lower circles cross it, round the outside of each lower lobe, and in along two ruled lines to a little roof over the narrow slit between them.",
