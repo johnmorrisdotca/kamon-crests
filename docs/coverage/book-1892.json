@@ -368,7 +368,7 @@
   {"frame": 16, "page": "L", "row": 4, "col": 3, "label": "四ッはるかしワ", "name": null, "reading": null, "family": "柏", "labelConfidence": "unsure", "ourId": null},
   {"frame": 16, "page": "L", "row": 4, "col": 4, "label": "三ッ葉かしは", "name": "三つ葉柏", "reading": "みつばがしわ", "family": "柏", "labelConfidence": "sure", "ourId": "mitsuba-gashiwa"},
   {"frame": 17, "page": "R", "row": 1, "col": 1, "label": "抱かしは", "name": "抱き柏", "reading": "だきがしわ", "family": "柏", "labelConfidence": "sure", "ourId": "daki-gashiwa"},
-  {"frame": 17, "page": "R", "row": 1, "col": 2, "label": "丸ニ□三ッかしワ", "name": null, "reading": null, "family": "柏", "labelConfidence": "unsure", "ourId": null},
+  {"frame": 17, "page": "R", "row": 1, "col": 2, "label": "丸ニ出三ッかしワ", "name": "丸に出三つ柏", "reading": "まるにでみつかしわ", "family": "柏", "labelConfidence": "sure", "ourId": "maru-ni-demitsu-kashiwa"},
   {"frame": 17, "page": "R", "row": 1, "col": 3, "label": "通用糸ワ土佐かしワ", "name": "通用糸輪土佐柏", "reading": "つうよういとわとさかしわ", "family": "柏", "labelConfidence": "likely", "ourId": null},
   {"frame": 17, "page": "R", "row": 1, "col": 4, "label": "かぎびし", "name": "鍵菱", "reading": "かぎびし", "family": "鍵", "labelConfidence": "sure", "ourId": "kagi-bishi"},
   {"frame": 17, "page": "R", "row": 2, "col": 1, "label": "丸に三ッ柏", "name": "丸に三つ柏", "reading": "まるにみつがしわ", "family": "柏", "labelConfidence": "sure", "ourId": "maru-ni-mitsu-gashiwa"},

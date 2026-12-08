@@ -448,6 +448,7 @@ const MOTIF_FAMILY: Record<string, string> = {
  */
 const KIND_OF: Record<string, VariantKind> = {
   "hana-suhama": "form",
+  "maru-ni-demitsu-kashiwa": "form",
   "maru-ni-ume-bachi": "form",
   "maru-ni-agehacho": "form",
   "itowa-ni-musubi-manji": "form",

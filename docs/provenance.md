@@ -996,6 +996,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 49 guides, 4 shapes, 61 steps.
 
+## Three spreading oak leaves in a circle · 丸に出三つ柏 (`maru-ni-demitsu-kashiwa`)
+
+Frame 17 gives a ring about 14 units thick and leaf tips that cross its inner edge. One measured blade is mirrored across its rib and turned in exact thirds, with the ring cut behind each tip.
+
+17コマの図では、輪の太さは作図で約14単位になり、葉先はその内側の縁を越えます。一枚の葉を主脈で左右対称にして三等分の角度で回し、葉先の後ろで輪を抜きます。
+
+Note: Three broad oak leaves cross the ring's inner edge. The round joint holds the three leaves together. (幅広い三枚の柏が輪の内側の縁に重なります。三枚の葉は丸い中心に集まります。)
+
+Measured: The band measures about 23 pixels across and the leaves reach about 147 pixels from the centre. The scale of 0.613 units per pixel keeps the printed leaf-to-ring overlap.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, first row, second column from the right: 丸ニ出三ッかしワ (右頁、一段目、右から二列目「丸ニ出三ッかしワ」); public domain (保護期間満了); read 2026-12-09.
+
+49 guides, 5 shapes, 77 steps.
+
 ## Knotted oak leaves · 結び柏 (`musubi-gashiwa`)
 
 The scalloped outer and inner edges of each strand come from frame 17, with the three tips about 168 pixels from the centre. The strands turn in even thirds and leave a narrow white break where one runs under another.

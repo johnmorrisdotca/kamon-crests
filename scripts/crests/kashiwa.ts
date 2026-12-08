@@ -1,5 +1,6 @@
 import { sanmaiGashiwaBuild } from "./drawn/sanmai-gashiwa.ts";
 import { itowaNiMusubiGashiwaBuild, musubiGashiwaBuild } from "./drawn/kashiwa-knots.ts";
+import { maruNiDemitsuKashiwaBuild } from "./drawn/kashiwa-depth.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { TSURU_GASHIWA_REACH, tsuruGashiwaBuild, imoKashiwaBuild, hosowaNiImoKashiwaBuild } from "./drawn/kashiwa.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
@@ -139,4 +140,23 @@ export const itowaNiMusubiGashiwa = defineCrest({
   note: { en: "Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open.", ja: "なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。" },
   source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "right page, third row, first column from the right: 糸にむすび柏", ja: "右頁、三段目、右から一列目「糸にむすび柏」" }, read: "2026-12-09", measured: true },
   build: itowaNiMusubiGashiwaBuild,
+});
+
+export const maruNiDemitsuKashiwa = defineCrest({
+  id: "maru-ni-demitsu-kashiwa",
+  name: { en: "Three spreading oak leaves in a circle", ja: "丸に出三つ柏" },
+  reading: "まるにでみつかしわ",
+  romaji: "maru ni demitsu kashiwa",
+  frame: "ring-medium",
+  motifs: [{ motif: "oak", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["丸ニ出三ッかしワ", "まるにでみつがしわ", "maru ni de mitsu gashiwa"],
+  construction: {
+    en: "Frame 17 gives a ring about 14 units thick and leaf tips that cross its inner edge. One measured blade is mirrored across its rib and turned in exact thirds, with the ring cut behind each tip.",
+    ja: "17コマの図では、輪の太さは作図で約14単位になり、葉先はその内側の縁を越えます。一枚の葉を主脈で左右対称にして三等分の角度で回し、葉先の後ろで輪を抜きます。",
+  },
+  measured: "The band measures about 23 pixels across and the leaves reach about 147 pixels from the centre. The scale of 0.613 units per pixel keeps the printed leaf-to-ring overlap.",
+  note: { en: "Three broad oak leaves cross the ring's inner edge. The round joint holds the three leaves together.", ja: "幅広い三枚の柏が輪の内側の縁に重なります。三枚の葉は丸い中心に集まります。" },
+  source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "right page, first row, second column from the right: 丸ニ出三ッかしワ", ja: "右頁、一段目、右から二列目「丸ニ出三ッかしワ」" }, read: "2026-12-09", measured: true },
+  build: maruNiDemitsuKashiwaBuild,
 });
