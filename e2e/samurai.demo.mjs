@@ -128,6 +128,7 @@ test("Samurai is a front-page tab and the header still links to the guide for he
   await page.getByRole("tab", { name: "Samurai" }).click();
   await expect(page.getByRole("tabpanel", { name: "Samurai" })).toBeVisible();
   await expect(page).toHaveURL(/tab=samurai/);
+  await page.locator("header kazoku-menu[which=resources] button.opener").click();
   await expect(page.locator('a[href$="docs/guides/draw-a-crest.md"]')).toBeVisible();
 });
 
