@@ -721,7 +721,7 @@
   {"frame": 27, "page": "L", "row": 4, "col": 4, "label": "くちなしびし", "name": "梔子菱", "reading": "くちなしびし", "family": "梔子", "labelConfidence": "sure", "ourId": "kuchinashi-bishi"},
   {"frame": 28, "page": "R", "row": 1, "col": 1, "label": "尾合せ三ッくわがた", "name": "尾合わせ三つ鍬形", "reading": "おあわせみつくわがた", "family": "鍬形", "labelConfidence": "sure", "ourId": "oawase-mitsu-kuwagata"},
   {"frame": 28, "page": "R", "row": 1, "col": 2, "label": "瓜に違鷹", "name": "瓜に違い鷹の羽", "reading": "うりにちがいたかのは", "family": "木瓜", "labelConfidence": "sure", "ourId": "uri-ni-chigai-takanoha"},
-  {"frame": 28, "page": "R", "row": 1, "col": 3, "label": "捻ぢ瓜", "name": "捻じ木瓜", "reading": "ねじもっこう", "family": "木瓜", "labelConfidence": "likely", "ourId": null},
+  {"frame": 28, "page": "R", "row": 1, "col": 3, "label": "捻ぢ瓜", "name": "捻じ木瓜", "reading": "ねじもっこう", "family": "木瓜", "labelConfidence": "likely", "ourId": "neji-mokko"},
   {"frame": 28, "page": "R", "row": 1, "col": 4, "label": "三ッワリうり", "name": "三つ割り木瓜", "reading": "みつわりもっこう", "family": "木瓜", "labelConfidence": "likely", "ourId": null},
   {"frame": 28, "page": "R", "row": 2, "col": 1, "label": "三ッ違ひくわがた", "name": "三つ違い鍬形", "reading": "みつちがいくわがた", "family": "鍬形", "labelConfidence": "sure", "ourId": "mitsu-chigai-kuwagata"},
   {"frame": 28, "page": "R", "row": 2, "col": 2, "label": "瓜ニ梅ばち", "name": "木瓜に梅鉢", "reading": "もっこうにうめばち", "family": "木瓜", "labelConfidence": "sure", "ourId": "oda-mokko"},

@@ -4627,6 +4627,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 29 guides, 7 shapes, 55 steps.
 
+## Twisted quince blossom · 捻じ木瓜 (`neji-mokko`)
+
+The frame 28 cell gives outer joins at about 119 pixels, the curled bands at about 93 and the inner petals at about 79. The five lobes, bands and petals turn at equal 72-degree intervals, with 0.62 units to a pixel and about 2 units of white between the outer lobes.
+
+28コマの図から、外側のつなぎ目は中心から約119画素、巻いた帯は約93画素、内側の花びらは約79画素と測りました。1画素を0.62単位とし、外側のふくらみ、帯、花びらを72度ずつ回し、外側のふくらみの間を約2単位白く抜きます。
+
+Note: Five broad lobes turn around a flower. The curved bands and the small slits repeat with the lobes. (五つの大きなふくらみが花を囲んで回ります。巻いた帯と細い切れ込みも、同じ角度で並べます。)
+
+Measured: Measured the five outer arcs and their curling seams, the five bands and the scalloped petals with slit veins. The repeats use the printed mean and meet a round 20-pixel heart.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 28, right page, first row, third column from the right, 捻ぢ瓜 (右頁、一段目、右から三列目、捻ぢ瓜); public domain (保護期間満了); read 2026-12-09.
+
+30 guides, 16 shapes, 69 steps.
+
 ## Ōta quince · 太田木瓜 (`ota-mokko`)
 
 Five broad lobes surround a flower with five three-pointed petals. Between each outer lobe and petal is a separate band with curled ends. The print's lobes reach about 149–157 pixels from the heart, the bands about 100, and the petal tips about 83–91. Each petal has a narrow opening of about 30 pixels. The drawing uses equal 72° turns, a 154-pixel lobe reach scaled to 96 units, a band 8 print pixels wide, a 29-pixel slit, and a round heart of radius 13. The caption likely reads 太田うり. The first cursive character is less clear than 田うり.

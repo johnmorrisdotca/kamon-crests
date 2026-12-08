@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **捻じ木瓜 (`neji-mokko`).** Five turning lobes, curled bands and slit petals from frame 28. 28コマから、五つのふくらみと巻いた帯、切れ込みのある花びらを描きました。
+
 - **太輪に蔓片喰 (`futowa-ni-tsuru-katabami`).** Six separate curls inside the heavy ring measured from frame 15. 15コマの図から、太い輪に囲まれた六つの巻きを描きました。
 
 - **蔓片喰 (`tsuru-katabami`).** Three paired curls with open bays, measured from frame 16. 16コマから、巻きの間をあけた三組の葉を描きました。
