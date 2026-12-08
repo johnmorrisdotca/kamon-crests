@@ -6165,7 +6165,10 @@
       "status": "held"
     },
     "43-R-1-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "taisho-eboshi"
+      ]
     },
     "43-R-1-2": {
       "status": "missing"
@@ -6692,8 +6695,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 903,
-      "missing": 313,
+      "drawn": 904,
+      "missing": 312,
       "held": 80
     },
     "frames": {
@@ -6927,8 +6930,8 @@
       },
       "43": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 5,
+        "drawn": 26,
+        "missing": 4,
         "held": 2
       },
       "44": {
@@ -7397,8 +7400,8 @@
       },
       "43R": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 5,
+        "drawn": 10,
+        "missing": 4,
         "held": 2
       },
       "43L": {

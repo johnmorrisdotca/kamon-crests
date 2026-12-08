@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **大将烏帽子 (`taisho-eboshi`)**, the first eboshi crest, drawn from frame 43 of the 1892 crest book. 1892年の紋帳の43コマから、烏帽子の系統で最初の紋を描きました。
+
 - **富士の山 (`fuji-no-yama`)**, the first Mount Fuji crest, drawn from frame 29 of the 1892 crest book. 1892年の紋帳の29コマから、富士の系統で最初の紋を描きました。
 
 - **鳳凰 (`hoo`)**, the first phoenix crest, drawn from frame 10 of the 1892 crest book. 1892年の紋帳の10コマから、鳳凰の系統で最初の紋を描きました。

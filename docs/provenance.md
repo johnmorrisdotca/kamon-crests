@@ -6753,6 +6753,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 93 guides, 7 shapes, 119 steps.
 
+## General's court cap · 大将烏帽子 (`taisho-eboshi`)
+
+The crown rises from a bowed band and folds forward into a rounded tip. The fold and its seam are separate lines of paper. Under the band, four curved cords overlap with narrow partings at the crossings and end in separately shaped tassels.
+
+弓なりの帯から帽子が立ち上がり、前に折れた先が丸くなります。折り目と縫い目は白いすき間で分けます。帯の下では四本の紐が弧を描いて重なり、交わるところに細いすき間を残し、左右で形の違う房につながります。
+
+Note: The folded crown leans to one side. The loops and unequal tassels follow the book's cell. (折った頭は片側に傾きます。紐の輪と左右で形の違う房は紋帳の図に合わせました。)
+
+Measured: Frame 43 at the middle of the printed lines. The cap runs from crop x = 51 to 299 and reaches y = 13. Its bowed band runs from about crop (51, 174) to (261, 176) and is roughly 10 to 23 pixels deep, depending on where it is measured. The folded tip is read between crop (183, 59) and (260, 113), and the seam under it is drawn 3.2 pixels wide. The four runs are 8 to 9 pixels wide; the white left at crossings is 2 pixels on either side. The larger left tassel ends near y = 280, and the right tassel reaches y = 135. The drawing uses 0.55 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, first row, first column from the right: 大将えぼし (右頁、一段目、右から一列目「大将えぼし」); public domain (保護期間満了); read 2026-12-09.
+
+86 guides, 14 shapes, 181 steps.
+
 ## Open fan · 扇 (`ogi`)
 
 An open folding fan. The paper is the band between two arcs about the pivot, 56 degrees each side of upright, with thin white fold lines; a guard runs up each edge and five ribs fan out between them from the pivot.

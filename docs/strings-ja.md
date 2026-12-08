@@ -185,6 +185,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `arrow-nock` about | 矢の端の、弓の弦にかける切れ込みのある部分です。 | The notched end of an arrow, where it sits on the bowstring. |
 | term `hood` | 頭巾 (ずきん) | Hood |
 | term `hood` about | 丸い頭や折り目、結んだ紐で表す頭にかぶる布です。 | A cloth head covering shown with its rounded crown, folds or tied straps. |
+| term `eboshi-cap` | 烏帽子 (えぼし) | Court cap |
+| term `eboshi-cap` about | 折った頭と結び紐で表す、昔の帽子です。 | A traditional cap, shown with a folded crown and ties. |
 | term `fire-bell` | 半鐘 (はんしょう) | Fire bell |
 | term `fire-bell` about | 合図を鳴らす鐘です。吊り輪、丸い粒のある胴、広がった裾を描きます。 | A bell for sounding an alarm, shown with a hanging loop, studded panels and a flared lip. |
 | term `conical-hat` | 笠 (かさ) | Conical hat |
@@ -475,6 +477,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `ikari` | 錨 (いかり) | Anchor |
 | family `itomaki` | 糸巻 (いとまき) | Thread spool |
 | family `uchiwa` | 団扇 (うちわ) | Round fan |
+| family `eboshi` | 烏帽子 (えぼし) | Court cap |
 | family `ogi` | 扇 (おうぎ) | Folding fan |
 | family `kai-paddle` | 櫂 (かい) | Oar |
 | family `kagi` | 鍵 (かぎ) | Key |
@@ -2353,6 +2356,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-ken-kara-uchiwa` name | 三つ剣唐団扇 (みつけんからうちわ) | Three Chinese round fans with swords |
 | `mitsu-ken-kara-uchiwa` construction | 丸い中心から、縁の巻いた唐団扇を三つ外へ向けます。団扇の間に、直線で作った剣を三つ置きます。団扇も剣も120度ずつ間をあけます。 | Three scroll-edged fans point away from a round hub. Small ruled swords fill the three spaces between them. The fans and swords are each set 120 degrees apart. |
 | `mitsu-ken-kara-uchiwa` source, place | 右頁、二段目、右から一列目「三ッけん唐うちは」 | right page, second row, first column from the right: 三ッけん唐うちは |
+| `taisho-eboshi` name | 大将烏帽子 (たいしょうえぼし) | General's court cap |
+| `taisho-eboshi` construction | 弓なりの帯から帽子が立ち上がり、前に折れた先が丸くなります。折り目と縫い目は白いすき間で分けます。帯の下では四本の紐が弧を描いて重なり、交わるところに細いすき間を残し、左右で形の違う房につながります。 | The crown rises from a bowed band and folds forward into a rounded tip. The fold and its seam are separate lines of paper. Under the band, four curved cords overlap with narrow partings at the crossings and end in separately shaped tassels. |
+| `taisho-eboshi` note | 折った頭は片側に傾きます。紐の輪と左右で形の違う房は紋帳の図に合わせました。 | The folded crown leans to one side. The loops and unequal tassels follow the book's cell. |
+| `taisho-eboshi` source, place | 右頁、一段目、右から一列目「大将えぼし」 | right page, first row, first column from the right: 大将えぼし |
 | `ogi` name | 扇 (おうぎ) | Open fan |
 | `ogi` construction | 開いた扇です。地紙は、要を中心とする二つの弧にはさまれた帯で、垂直から左右に56度ずつ開き、細い白い折り目を入れます。両端に親骨を一本ずつ、その間に要から五本の骨を広げます。 | An open folding fan. The paper is the band between two arcs about the pivot, 56 degrees each side of upright, with thin white fold lines; a guard runs up each edge and five ribs fan out between them from the pivot. |
 | `ogi` variant source | 1892年の紋帳に、この紋そのものの図はありません。「扇」とだけ書かれた図はなく、35コマ、左頁、二段目、右から二列目の「ひらき末扇」は別の扇です。いちばん近い五本骨の扇は「五本骨日の丸扇」（35コマ、右頁、三段目、右から四列目）の扇で、このパッケージの「五本骨扇」はこの図から測っています。この紋の寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: no cell is captioned 扇 alone, and 35 L r2 c2 ひらき末扇 is another fan. The nearest five-ribbed fan is the fan of 五本骨日の丸扇 (frame 35, right page, third row, fourth column), the cell the package's 五本骨扇 gohonbone-ogi is measured from. Its proportions are not recorded as measured from the book. |

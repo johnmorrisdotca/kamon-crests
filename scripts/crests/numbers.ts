@@ -1042,4 +1042,5 @@ export const NUMBERS: Record<string, number> = {
   "wari-daikon": 1039,
   "hoo": 1040,
   "fuji-no-yama": 1041,
+  "taisho-eboshi": 1042,
 };

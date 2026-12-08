@@ -348,6 +348,7 @@ import * as mukoOmodaka from "./muko-omodaka.ts";
 import * as kokumochiKatabami from "./kokumochi-katabami.ts";
 
 import * as daikon from "./daikon.ts";
-modules.push(daikon);
+import * as headwear from "./headwear.ts";
+modules.push(daikon, headwear);
 
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
