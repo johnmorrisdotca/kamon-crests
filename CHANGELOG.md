@@ -6,6 +6,18 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **井桁 (`igeta`) is redrawn from frame 6** of the 1892 crest book, with broader rails, stepped ends and a smaller diamond opening. 丸に井桁 uses the same drawing at the standard ring clearance.
+
+- **角桛 (`kaku-kase`) is redrawn from frame 16** of the 1892 crest book, with a clearly outlined diamond in front of the central cross and four equal T-shaped ends.
+
+- **花菱崩し (`hanabishi-kuzushi`) is redrawn from frame 8** of the 1892 crest book. Its four pointed eyes now meet the outer curves at the shoulder crossings.
+
+- **割り花菱 (`wari-hanabishi`) is redrawn from frame 9** of the 1892 crest book. The lozenge is levelled, the side petals' inner edges now curve out to the corners in two arcs, and the middle petal is a three-lobed shape.
+
+- **三つ三味駒 (`mitsu-shamigoma`) is redrawn from frame 33** of the 1892 crest book. The lower pair meets at the foot, with a broad pointed opening between the two bridges.
+
 ### Added
 
 - **丸に八重梅 (`maru-ni-yae-ume`), a variant.** 八重梅 (frame 24, 八重むめ) in the package's medium ring. In the scaled motif, the crowns of the five front petals are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.

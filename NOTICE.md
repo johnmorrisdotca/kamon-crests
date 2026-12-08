@@ -214,7 +214,7 @@ at a time, and through the same scan's public-domain copy on Wikimedia Commons (
 | `tachibana` | 20 | left page, third row, third column from the right: たちばな |
 | `maru-ni-tachibana` | 20 | left page, third row, third column from the right: たちばな |
 | `sasa-rindo` | 13 | right page, third row, fourth column: 笹りんどう |
-| `igeta` | 6 | right page, first row, third column from the right: 井げた |
+| `igeta` | 6 | right page, first row, third column from the right: 井げた, read again on 2026-12-08 for the redraw also used in `maru-ni-igeta` |
 | `janome` | 42 | left page, second row, first column from the right: じやの目 |
 | `maru-ni-juji` | 42 | left page, fourth row, second column from the right: 丸ニ十文字 (the cell of `maru-ni-jumonji` too) |
 | `mitsu-uroko` | 25 | left page, second row, second column from the right: 三ッうろこ |
@@ -503,7 +503,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 中輪に三つ玉 (`chuwa-ni-mitsu-tama`) was measured from frame 21 of the 1892 crest book (left page, first row, third column from the right).
 五徳 (`gotoku`) was measured from frame 33 of the 1892 crest book (left page, second row, second column from the right).
-三つ三味駒 (`mitsu-shamigoma`) was measured from frame 33 of the 1892 crest book (left page, fourth row, third column from the right).
+三つ三味駒 (`mitsu-shamigoma`) was measured from frame 33 of the 1892 crest book (left page, fourth row, third column from the right: 三ッ三味こま), read again on 2026-12-08 for the redraw.
 隅切り角に二つ瓶子 (`sumikiri-kaku-ni-futatsu-heishi`) was measured from frame 10 of the 1892 crest book (left page, second row, third column from the right).
 紐付き鼓 (`himotsuki-tsuzumi`) was measured from frame 22 of the 1892 crest book (right page, third row, third column from the right).
 
@@ -691,7 +691,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 糸輪に帆菱 (`itowa-ni-hobishi`) was measured from frame 10 of the 1892 crest book (left page, third row, first column from the right).
 丸に三つ寄せ糸 (`maru-ni-mitsu-yose-ito`) was measured from frame 7 of the 1892 crest book (left page, first row, third column from the right).
 角切り千切 (`kakugiri-chigiri`) was measured from frame 11 of the 1892 crest book (left page, second row, second column from the right).
-角桛 (`kaku-kase`) was measured from frame 16 of the 1892 crest book (right page, first row, fourth column from the right).
+角桛 (`kaku-kase`) was measured from frame 16 of the 1892 crest book (right page, first row, fourth column from the right: 角かせ), read again on 2026-12-08 for the redraw.
 三本櫂 (`sanbon-kai`) was measured from frame 16 of the 1892 crest book (right page, second row, third column from the right).
 一つ鎌 (`hitotsu-kama`) was measured from frame 18 of the 1892 crest book (left page, second row, fourth column from the right).
 槌車 (`tsuchi-guruma`) was measured from frame 22 of the 1892 crest book (left page, third row, fourth column from the right).
@@ -737,7 +737,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 つなぎ三つ引両 (`tsunagi-mitsu-hikiryo`) was measured from frame 43 of the 1892 crest book (left page, second row, fourth column from the right).
 剣四つ星 (`ken-yotsu-boshi`) was measured from frame 10 of the 1892 crest book (right page, first row, first column from the right).
 糸輪に結び万字 (`itowa-ni-musubi-manji`) was measured from frame 30 of the 1892 crest book (right page, third row, first column from the right).
-割り花菱 (`wari-hanabishi`) was measured from frame 9 of the 1892 crest book (right page, first row, second column from the right).
+花菱崩し (`hanabishi-kuzushi`) was measured from frame 8 of the 1892 crest book (left page, second row, second column from the right: 花びし崩, gloss くづし), read again on 2026-12-08.
+割り花菱 (`wari-hanabishi`) was measured from frame 9 of the 1892 crest book (right page, first row, second column from the right: ワリ花びし), read again on 2026-12-08 for the redraw.
 五つ金輪 (`itsutsu-kanawa`) was measured from frame 16 of the 1892 crest book (left page, third row, second column from the right).
 琴柱に爪 (`kotoji-ni-tsume`) was measured from frame 33 of the 1892 crest book (right page, fourth row, fourth column from the right).
 花菱鶴 (`hanabishi-zuru`) was measured from frame 9 of the 1892 crest book (right page, second row, second column from the right).

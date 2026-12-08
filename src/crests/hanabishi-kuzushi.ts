@@ -2,7 +2,7 @@
 
 /**
  * The crest 花菱崩し (Freely drawn flower lozenge), `hanabishi-kuzushi`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 1 shapes, 896 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 1 shapes, 699 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M100 8a34.043 34.043 0 0 1 20 26 42.739 42.739 0 0 1 41 14 39.886 39.886 0 0 1 7 33 31.34 31.34 0 0 1 24 19 34.043 34.043 0 0 1-26 20 42.739 42.739 0 0 1-14 41 39.886 39.886 0 0 1-33 7 31.34 31.34 0 0 1-19 24 34.043 34.043 0 0 1-20-26 42.739 42.739 0 0 1-41-14 39.886 39.886 0 0 1-7-33 31.34 31.34 0 0 1-24-19 34.043 34.043 0 0 1 26-20 42.739 42.739 0 0 1 14-41 39.886 39.886 0 0 1 33-7 31.34 31.34 0 0 1 19-24zm-27.577 64.423a18.174 18.174 0 0 0-19.092-19.092 18.174 18.174 0 0 0 19.092 19.092zm0 55.154a18.174 18.174 0 0 0-19.092 19.092 18.174 18.174 0 0 0 19.092-19.092zm55.154 0a18.174 18.174 0 0 0 19.092 19.092 18.174 18.174 0 0 0-19.092-19.092zm0-55.154a18.174 18.174 0 0 0 19.092-19.092 18.174 18.174 0 0 0-19.092 19.092z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M100 19a25 25 0 0 1 18.262 24 20 20 0 0 1 31.738 14 21 21 0 0 1 18 29.866 27 27 0 0 1 28 13.134 27 27 0 0 1-28 13.134 21 21 0 0 1-18 29.866 20 20 0 0 1-31.738 14 25 25 0 0 1-18.262 24 25 25 0 0 1-18.262-24 20 20 0 0 1-31.738-14 21 21 0 0 1-18-29.866 27 27 0 0 1-28-13.134 27 27 0 0 1 28-13.134 21 21 0 0 1 18-29.866 20 20 0 0 1 31.738-14 25 25 0 0 1 18.262-24zm50 38a20 20 0 0 1-22 22 21 21 0 0 1 22-22zm-100 0a21 21 0 0 1 22 22 20 20 0 0 1-22-22zm0 86a20 20 0 0 1 22-22 21 21 0 0 1-22 22zm100 0a21 21 0 0 1-22-22 20 20 0 0 1 22 22z\"/></svg>";
 
 export default svg;
 export { svg };

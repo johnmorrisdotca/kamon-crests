@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { carve, rotated, seg, thickSeg, toPath } from "../../construct/compass.ts";
+import { DEG, carve, rotated, seg, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 
@@ -19,20 +19,35 @@ export const kaseBuild = (c: Builder): void => {
   c.fill("skein-frame", toPath(drawn, { k: 1 }), "evenodd");
 };
 
-/**
- * 角桛 (frame 16, right r1c4): a cross whose four arms end in crossbars, with a square ring set corner-up over it; inside the ring
- * the four corners between the arms are open. In the book's pixels: the ring's corners 113.75 out and its inside's 79.4; the arms
- * 36.8 wide; the crossbars from 114 to 145 out and 152 long (the book's upright ones a little thinner and shorter than its level
- * ones, here the same).
- */
+/** The diamond lies in front of the four T-shaped ends and the cross (frame 16, right r1c4). */
 export const kakuKaseBuild = (c: Builder): void => {
-  const [ring, inside, arm, barIn, barOut, barHalf] = [113.75, 79.4, 18.4, 114, 145, 76];
+  const outer = 66;
+  const inner = 46;
+  const arm = 10.5;
+  const barIn = 69.5;
+  const barOut = 85;
+  const barHalf = 43;
+  const gap = 1.4;
+  const cutOutside = outer + Math.SQRT2 * gap;
+  const cutInside = inner - Math.SQRT2 * gap;
+  const placing = { k: R / Math.hypot(barHalf, barOut) };
   const diamond = (r: number): Region => polygon([[0, r], [r, 0], [0, -r], [-r, 0]]);
-  const turns = [0, 90, 180, 270].map((deg) => (deg * Math.PI) / 180);
-  const turn = (region: Region, a: number): Region => region.map((p) => rotated(p, a));
-  const bar = polygon([[-barHalf, barIn], [-barHalf, barOut], [barHalf, barOut], [barHalf, barIn]]);
-  const open = polygon([[arm, arm], [arm, inside - arm], [inside - arm, arm]]);
-  const ink = [diamond(ring), thickSeg([0, -barOut], [0, barOut], 2 * arm), thickSeg([-barOut, 0], [barOut, 0], 2 * arm), ...turns.map((a) => turn(bar, a))];
+  const turns = [0, 90, 180, 270].map((deg) => -deg * DEG);
+  const end = polygon([[-barHalf, barOut], [barHalf, barOut], [barHalf, barIn], [arm, barIn], [arm, cutOutside - arm],
+    [0, cutOutside], [-arm, cutOutside - arm], [-arm, barIn], [-barHalf, barIn]]);
+  const ends = turns.map((a) => end.map((p) => rotated(p, a)));
+  const quadrant = [seg([0, cutInside], [arm, cutInside - arm]), seg([arm, cutInside - arm], [arm, arm]),
+    seg([arm, arm], [cutInside - arm, arm]), seg([cutInside - arm, arm], [cutInside, 0])];
+  const cross = turns.flatMap((a) => quadrant.map((p) => rotated(p, a)));
+  const frame = [diamond(outer), diamond(inner)];
+
+  c.precision(3);
   c.guideCircle(C0, R);
-  c.fill("skein-frame", toPath(carve(ink, turns.map((a) => turn(open, a))), { k: R / Math.hypot(barHalf, barOut) }));
+  for (const r of [cutOutside, outer, inner, cutInside]) c.guideCircle(C0, r * placing.k);
+  c.guideLine([100, 4], [100, 196]);
+  c.guideLine([4, 100], [196, 100]);
+  for (const outline of [...frame, cross, ...ends]) c.guidePath(toPath([outline], placing));
+  c.fill("skein-frame", toPath(frame, placing), "evenodd");
+  c.fill("skein-frame", toPath([cross], placing));
+  for (const piece of ends) c.fill("skein-frame", toPath([piece], placing));
 };
