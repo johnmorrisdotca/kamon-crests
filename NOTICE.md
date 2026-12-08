@@ -846,6 +846,8 @@ Crests are measured only from the 1892 crest book, cell by cell as listed here. 
 
 富士の山 (`fuji-no-yama`) was measured from [frame 29 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/29) (right page, second row, second column from the right, ふじの山), read on 2026-12-09. 1892年の紋帳29コマ（右頁、二段目、右から二列目）を2026年12月9日に読み、寸法を測りました。
 
+浪に千鳥 (`nami-ni-chidori`) was measured from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (left page, first row, second column from the right, 浪に千鳥), read on 2026-12-09. 1892年の紋帳23コマ（左頁、一段目、右から二列目）を2026年12月9日に読み、寸法を測りました。
+
 ## Names, readings and houses
 
 The Japanese names, their readings and the houses recorded as bearing each crest are historical facts, written here in the package's

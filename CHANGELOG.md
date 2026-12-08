@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **浪に千鳥 (`nami-ni-chidori`)**, three plovers among rolling waves, from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、巻き上がる波の間に千鳥を三羽描いた紋を加えました。
+
 - **富士の山 (`fuji-no-yama`)**, Mount Fuji above curling mist, from frame 29 of the 1892 crest book. 1892年の紋帳の29コマから、巻いた霞の上に立つ富士の山を加えました。
 
 - **槍違い打ち締め (`yari-chigai-uchishime`)**, the crossed spears with curled heads, from frame 27 of the 1892 crest book. 1892年の紋帳の27コマから、先が巻いた二本の槍を交差させた紋を加えました。

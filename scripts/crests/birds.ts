@@ -1,4 +1,5 @@
 // Crests of birds: the wild goose, the plover, the crane and the sparrow.
+import { namiNiChidoriBuild } from "./drawn/nami-ni-chidori.ts";
 import { R } from "../construct/geo.ts";
 import { chidoriBuild } from "./drawn/chidori.ts";
 import { hachimanBatoBuild } from "./drawn/hachiman-bato.ts";
@@ -145,4 +146,26 @@ export const fukuraSuzume = defineCrest({
   build(c) {
     suzumeBuild(c, "sparrow", R);
   },
+});
+
+export const namiNiChidori = defineCrest({
+  id: "nami-ni-chidori",
+  name: { en: "Plovers in waves", ja: "浪に千鳥" },
+  reading: "なみにちどり",
+  romaji: "nami ni chidori",
+  frame: "none",
+  motifs: [{ motif: "plover", count: 3, arrangement: "triangle" }, { motif: "wave", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["波に千鳥", "plover over waves", "plover", "chidori"],
+  note: {
+    en: "Three plovers fly among rolling waves. Each bird keeps its pose from the book.",
+    ja: "巻き上がる波の間を千鳥が三羽飛びます。それぞれの向きと姿は紋帳の図に合わせました。",
+  },
+  construction: {
+    en: "Set the small bird at the top and the two larger birds on opposing diagonals. Strike the wave crests, inner curls and shoreward sweeps as separate arcs, then leave white around the birds and their eyes.",
+    ja: "上に小さい千鳥を置き、下に大きな二羽を向きを変えて置きます。波頭と内側の巻き、下の長い波を弧で描き、千鳥のまわりと目を白く抜きます。",
+  },
+  measured: "From frame 23 in crop pixels. The wave field spans about 320 pixels. The eye positions are (165, 29), (85, 171) and (212, 203), with their sizes equalised to a 3.6-pixel radius. The scrolls follow separate arc measurements from the cell with a common 4.4-pixel weight. One crop pixel is 0.57 page units.",
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, first row, second column from the right: 浪に千鳥", ja: "左頁、一段目、右から二列目「浪に千鳥」" }, read: "2026-12-09", measured: true },
+  build: namiNiChidoriBuild,
 });

@@ -576,7 +576,7 @@
   {"frame": 23, "page": "R", "row": 4, "col": 3, "label": "糸ワニ六ッづきん", "name": "糸輪に六つ頭巾", "reading": "いとわにむつずきん", "family": "頭巾", "labelConfidence": "sure", "ourId": "itowa-ni-mutsu-zukin"},
   {"frame": 23, "page": "R", "row": 4, "col": 4, "label": "立ちうさぎ", "name": "立ち兎", "reading": "たちうさぎ", "family": "兎", "labelConfidence": "sure", "ourId": null},
   {"frame": 23, "page": "L", "row": 1, "col": 1, "label": "立ち浪うさぎ", "name": "立ち波兎", "reading": "たちなみうさぎ", "family": "兎", "labelConfidence": "sure", "ourId": null},
-  {"frame": 23, "page": "L", "row": 1, "col": 2, "label": "浪に千鳥", "name": "波に千鳥", "reading": "なみにちどり", "family": "千鳥", "labelConfidence": "sure", "ourId": null},
+  {"frame": 23, "page": "L", "row": 1, "col": 2, "label": "浪に千鳥", "name": "波に千鳥", "reading": "なみにちどり", "family": "千鳥", "labelConfidence": "sure", "ourId": "nami-ni-chidori"},
   {"frame": 23, "page": "L", "row": 1, "col": 3, "label": "浪につばめ", "name": "波に燕", "reading": "なみにつばめ", "family": "燕", "labelConfidence": "sure", "ourId": null},
   {"frame": 23, "page": "L", "row": 1, "col": 4, "label": "三ッワリ南天", "name": "三つ割り南天", "reading": "みつわりなんてん", "family": "南天", "labelConfidence": "sure", "ourId": null},
   {"frame": 23, "page": "L", "row": 2, "col": 1, "label": "おひかけなみ", "name": "追い掛け波", "reading": "おいかけなみ", "family": "波", "labelConfidence": "sure", "ourId": null},
