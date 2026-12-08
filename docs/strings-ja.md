@@ -1706,6 +1706,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `owari-tsuta` name | 大割蔦 (おおわりつた) | Large split ivy |
 | `owari-tsuta` construction | 小さな輪のまわりに、丸い縁の裂片を五つ、となり合うものの間に白い線を一本ずつあけて置きます。上に二つ（縦の線で分けます）、左右に一つずつ、下向きの一つを左右の裂片のあいだに置きます。どの裂片も外側の縁は丸いふくらみの連なりで、裂片の間の白い線は、大きな二つの円の弧（白い線一本の幅）です。小さな輪は、白い輪の中の円です。右半分、下の裂片の順に作図し、左半分はその場で作図します。 | Five round-edged lobes about a small ring, a white line between neighbours: two upper lobes parted by an upright line, one lobe to each side, and a lobe that points down between the side ones. Each lobe's outer edge is a run of round scallops, and the white lines between lobes are arcs of two large circles, each a white line wide; the small ring is a disc in a white ring. The right half is built in full, then the lower lobe, then the left half where it stands. |
 | `owari-tsuta` source, place | 左頁、一段目、右から一列目「大割蔦」（飾りのない五つの裂片。寸法を測り、コンパスと定規で描いたもの） | left page, first row, first column counted from the right: 大割蔦 (five plain lobes; measured, and drawn with compass and ruler) |
+| `tsuta-bishi` name | 蔦菱 (つたびし) | Ivy lozenge |
+| `tsuta-bishi` construction | とがった五つの裂片で幅の広い菱形を作ります。横の裂片の先を左右の角にし、最も長い裂片を下へ向けます。 | Five toothed lobes form one broad ivy lozenge. The side lobe tips set the wide corners and the longest lobe points down. |
+| `tsuta-bishi` note | 図の左右の角は約296画素離れ、高さに約9画素の差があります。角の高さをそろえ、下の主脈を軸に左右の裂片を対称に描きました。 | The two corners are about 296 pixels apart and differ in height by about 9 pixels. Level them and mirror the paired lobes around the lower midrib. |
+| `tsuta-bishi` source, place | 左頁、三段目、右から二列目「蔦びし」 | left page, third row, second column from the right: 蔦びし |
 | `mitsu-tsuta` name | 三つ蔦 (みつつた) | Three ivy leaves turned inward |
 | `mitsu-tsuta` construction | 葉脈のある蔦の葉三枚を、空いた中心のまわりに回して置きます。どの葉も、いちばん長い裂片を中心に向けます。 | Three veined ivy leaves turn about an open centre. The longest lobe of each leaf points into that opening. |
 | `mitsu-tsuta` note | 図で中心を向く三本の主脈は、およそ180度、298度、61度です。作図では120度ずつにそろえ、葉の間に細いすき間を残しました。 | The three inward axes in the print are about 180°, 298° and 61°. Set them 120° apart and leave a narrow gap between the leaves. |

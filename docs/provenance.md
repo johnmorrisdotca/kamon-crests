@@ -3740,6 +3740,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 21 guides, 4 shapes, 48 steps.
 
+## Ivy lozenge · 蔦菱 (`tsuta-bishi`)
+
+Five toothed lobes form one broad ivy lozenge. The side lobe tips set the wide corners and the longest lobe points down.
+
+とがった五つの裂片で幅の広い菱形を作ります。横の裂片の先を左右の角にし、最も長い裂片を下へ向けます。
+
+Note: The two corners are about 296 pixels apart and differ in height by about 9 pixels. Level them and mirror the paired lobes around the lower midrib. (図の左右の角は約296画素離れ、高さに約9画素の差があります。角の高さをそろえ、下の主脈を軸に左右の裂片を対称に描きました。)
+
+Measured: The shape, teeth, joint and veins were measured in this cell around (165, 164), at .63 units per print pixel. The round joint is 5.3 units in radius, the main side veins 2.2 units wide, and the branch veins and overlap gaps 2 units.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, third row, second column from the right: 蔦びし (左頁、三段目、右から二列目「蔦びし」); public domain (保護期間満了); read 2026-12-09.
+
+118 guides, 6 shapes, 191 steps.
+
 ## Three ivy leaves turned inward · 三つ蔦 (`mitsu-tsuta`)
 
 Three veined ivy leaves turn about an open centre. The longest lobe of each leaf points into that opening.

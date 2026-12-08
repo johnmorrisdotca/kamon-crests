@@ -1007,6 +1007,7 @@
   "tsuru-no-maru": [{"revision":1,"version":"0.37.0","hash":"91273037f8d8e13b"}],
   "tsuru-suzume": [{"revision":1,"version":"0.30.0","hash":"f36673e6e3eec7c6"}],
   "tsuta": [{"revision":1,"version":"0.15.0","hash":"ccf6d6e933213615"}],
+  "tsuta-bishi": [{"revision":1,"version":"next","hash":"6f6bfca6b47db6b6"}],
   "tsuzumi": [{"revision":1,"version":"0.31.0","hash":"e431d059d9b3040f"}],
   "uchida-kutsuwa": [{"revision":1,"version":"0.31.0","hash":"5a694786bd243188"}],
   "uchiwa": [{"revision":1,"version":"0.16.0","hash":"7d355715bfc9ba42"}],

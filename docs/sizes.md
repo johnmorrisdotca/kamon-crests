@@ -82,6 +82,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `itowa-ni-mitsu-ken-cha-no-mi` | 6626 | many fine details |
 | `yatsu-choji` | 6198 | many fine details |
 | `kokonotsu-choji` | 6903 | many fine details |
+| `tsuta-bishi` | 6524 | many fine details |
 | `mitsu-tsuta` | 13780 | many fine details |
 | `mitsumori-tsuta` | 13761 | many fine details |
 | `nasu-kiri` | 8572 | scalloped leaves with fine veins cut out: many curves |

@@ -2914,7 +2914,10 @@
       ]
     },
     "22-L-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "tsuta-bishi"
+      ]
     },
     "22-L-3-3": {
       "status": "drawn",
@@ -6814,8 +6817,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 944,
-      "missing": 279,
+      "drawn": 945,
+      "missing": 278,
       "held": 73
     },
     "frames": {
@@ -6923,8 +6926,8 @@
       },
       "22": {
         "cells": 32,
-        "drawn": 23,
-        "missing": 9,
+        "drawn": 24,
+        "missing": 8,
         "held": 0
       },
       "23": {
@@ -7273,8 +7276,8 @@
       },
       "22L": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 3,
+        "drawn": 14,
+        "missing": 2,
         "held": 0
       },
       "23R": {
