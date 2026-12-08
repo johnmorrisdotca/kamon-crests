@@ -11,6 +11,7 @@ import { defineCrest, fam } from "./util.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { READ, SHINSEN_MONCHO } from "./books.ts";
 import { maruNiTachibanaBuild } from "./drawn/maru-ni-tachibana.ts";
+import { hikoneTachibanaBuild } from "./drawn/hikone-tachibana.ts";
 import { sasaRindoBuild } from "./drawn/sasa-rindo.ts";
 
 type B = Parameters<(typeof sagariFuji)["build"]>[0];
@@ -195,6 +196,30 @@ export const maruNiTachibana = defineCrest({
   build(c) {
     c.ring("ring-medium", R, 6);
     maruNiTachibanaBuild(c);
+  },
+});
+
+export const hikoneTachibana = defineCrest({
+  id: "hikone-tachibana",
+  name: { en: "Hikone tachibana", ja: "彦根橘" },
+  reading: "ひこねたちばな",
+  romaji: "hikone tachibana",
+  frame: "ring-medium",
+  motifs: [{ motif: "tachibana", count: 1, arrangement: "single" }],
+  families: [fam("Ii", "井伊", "いい")],
+  aliases: ["井伊橘"],
+  construction: {
+    en: "The orange of the Ii house of Hikone, inside a ring. A pointed leaf stands above the fruit with a white midrib down its middle, a leaf turns out to each side and two leaves lie below, each the space two circles share. The fruit is two round shoulders that cross in a notch at the top and two circles below them that meet in a point under the calyx. Inside it a white ring holds a small round, and from it two white arcs curve out over the fruit and two shorter ones curve down under it. Three round lobes make the calyx, the middle one in front. The stem goes straight down from the calyx, and a short stalk joins each lower leaf to it. A narrow white line parts each piece from the one in front of it. The upright leaf is drawn first, then the side leaves, the stalks, the lower leaves, the stem, the fruit and the calyx.",
+    ja: "彦根の井伊家の橘を、輪の中に描きます。実の上に、中央に白い葉脈のある尖った葉を一枚立て、左右に一枚ずつ葉を外へ向け、下に葉を二枚置きます。どの葉も、二つの円が重なる部分です。実は、上で切れ込みをつくって交わる丸い肩二つと、その下で、へたの下の一点で合わさる二つの円でできています。実の中には、白い輪の中に小さな丸を入れ、そこから実の上のほうへ白い弧を二本、下のほうへ短い白い弧を二本、外へ曲げて引きます。へたは丸い三つのふくらみで、まん中を手前に置きます。茎はへたからまっすぐ下へのび、下の葉は、それぞれ短い柄で茎につなぎます。どの部分も、手前にある部分との間に細い白い線を残します。上の葉を最初に描き、次に左右の葉、柄、下の葉、茎、実、へたの順に描きます。",
+  },
+  note: {
+    en: "Measured from its own cell (彦根橘): where every leaf, the fruit, the calyx and the stem stand, and the circles of their edges, both sides read and made equal. Chosen: the white lines' width (the package's hair line, 1.6), and the ring, which is the package's medium ring (rule 6); the cell's ring is thinner, about 0.07 of the diameter. In the cell the upright leaf, the calyx and the stem stand 5 to 7 pixels left of the ring's centre; here they stand on it.",
+    ja: "図（「彦根橘」）から測ったもの：葉、実、へた、茎の位置と、その縁の円です。左右の両方を測って、左右をそろえています。決めたもの：白い線の太さ（このパッケージの細い白線、1.6）と輪の太さです。輪はこのパッケージの中輪（ルール6）で、図の輪はもっと細く、直径の約0.07です。図では、上の葉、へた、茎が輪の中心より5〜7ピクセル左にありますが、ここでは中心に置いています。",
+  },
+  measured: "Read from its own cell at the NDL image service's full resolution, in the print's pixels about the ring's centre, the print being one outline, so each piece is black out to the middle of its line. The ring's outer line stands 155.8 pixels out and its inner line 134.6, so the cell's ring is 0.068 of the diameter; the drawing keeps the package's medium ring and its white (rule 6) and scales the motif so that its farthest point, the upright leaf's tip, 129.3 out, meets that white. The leaves and the fruit's sides are centred on the ring, the fruit's sides 78.5 and 79.5 out; the upright leaf, the notch, the calyx and the stem stand 4 to 7.5 pixels left of it, and are set on the middle line here. Each pair of edges was read on both halves and the halves laid over each other; the circles named are fitted to the mean and rounded. The upright leaf's right edge is a circle of 66 about a point 15 left of the middle line and 65 up, its left edge the mirror; its white midrib runs on the middle line from 4 below the tip down under the fruit. The fruit's shoulders are circles of 45 about points 36 to each side and 23 up; they cross on the middle line 50 up, the notch the cell has at 50.2. Below them, each side is a circle of 58 about a point 23 to the side on the same level, which touches its shoulder from outside, the two meeting 30.7 below the centre under the calyx. The white ring in the fruit is a circle of 9 about a point 35 up; each upper arc is on a circle of 29 about (27, 14), from the ring out to 55 to the side and 13 up, and each lower arc on a circle of 20.5 about (6.5, 6.5), from the ring to 27 to the side and 5.5 up. A side leaf is the space shared by circles of 37.5 about (81, 40) and 41 about (75, 48); its tip stands 116 to the side and 54 up (the cell's 115 and 116), and its white midrib is ruled from 4 short of the tip towards (76, 45.5) on the fruit's edge. The calyx is a circle of 10.5 about a point 29 below the centre and one of 12 about points 25.5 to each side and 32.5 below (the cell's 23 and 28), cut by the level line 39 below. The stem is 17 wide and runs from there to 125 below. A lower leaf is the space shared by circles of 57 about (48, -45) and 50.5 about (79, -77.5); its tip stands 104 to the side and 33.5 below (the cell's 103.5 and 106.5), and its white midrib is ruled from 4 short of its tip to 8 short of its base. Each stalk is a bar 11 wide from (37, -87) to (5, -119), behind the lower leaf and the stem. Every white line, the gap round each piece in front of another included, is the package's hair line of 1.6 on the page. No Wikimedia Commons picture or present-day drawing is used.",
+  source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, first row, fourth column from the right: 彦根橘", ja: "左頁、一段目、右から四列目「彦根橘」" }, read: "2026-12-08", measured: true },
+  build(c) {
+    hikoneTachibanaBuild(c, c.ring("ring-medium"));
   },
 });
 

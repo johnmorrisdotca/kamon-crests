@@ -2520,7 +2520,10 @@
       ]
     },
     "20-L-1-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hikone-tachibana"
+      ]
     },
     "20-L-2-1": {
       "status": "missing"
@@ -6652,8 +6655,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 894,
-      "missing": 321,
+      "drawn": 895,
+      "missing": 320,
       "held": 81
     },
     "frames": {
@@ -6749,8 +6752,8 @@
       },
       "20": {
         "cells": 32,
-        "drawn": 20,
-        "missing": 12,
+        "drawn": 21,
+        "missing": 11,
         "held": 0
       },
       "21": {
@@ -7087,8 +7090,8 @@
       },
       "20L": {
         "cells": 16,
-        "drawn": 4,
-        "missing": 12,
+        "drawn": 5,
+        "missing": 11,
         "held": 0
       },
       "21R": {

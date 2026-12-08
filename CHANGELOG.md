@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 - **丸に三つ紅葉 (`maru-ni-mitsu-momiji`), three maple leaves on a trunk in a circle,** drawn from its own cell in frame 44 of the 1892 crest book (left page, fourth row, third column from the right, 丸に三ッ紅葉): three equal seven-lobed leaves on one trunk, the right branch parted from the stem by a white line, in the package's medium ring.
 
+- **彦根橘 (`hikone-tachibana`), the Ii house's tachibana,** drawn from its own cell in frame 20 of the 1892 crest book (left page, first row, fourth column from the right, 彦根橘): a round fruit with white marks under a three-lobed calyx, a top leaf and two side leaves behind it, and two lower leaves on stalks either side of an upright stem, in the package's medium ring.
+
 ## [1.17.0] - 2026-12-08
 
 ### Changed
