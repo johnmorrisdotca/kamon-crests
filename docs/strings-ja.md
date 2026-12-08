@@ -2081,6 +2081,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-uri` name | 三つ瓜 (みつうり) | Three melons |
 | `mitsu-uri` construction | 外円に沿って三つの幅広い裂片を並べ、うち一つを上に置きます。各裂片の内側には巻いた帯と三つの丸い先端を持つ小さな花びらを置き、花びらは円い中心を共有します。 | Three broad lobes on the compass circle, with one at the top. A curled band and a small three-tipped petal sit inside each lobe. The petals share a round heart. |
 | `mitsu-uri` source, place | 右頁、二段目、右から四列目「三ッ瓜」 | right page, second row, fourth column from the right: 三ッ瓜 |
+| `ryo-no-mokko` name | りょうの木瓜 (りょうのもっこう) | Ryō quince |
+| `ryo-no-mokko` construction | 14コマの図では帯の半径が外約141画素、内約115画素で、中心の丸は半径37画素です。上のふくらみと筋のある舌形を測って三等分の角度で回し、重なるところを白く抜きます。 | Frame 14 gives a band with radii about 141 and 115 pixels and a joint 37 pixels in radius. The measured top cap and veined tongue repeat in thirds, with paper at the overlaps. |
+| `ryo-no-mokko` note | 三つのふくらみが幅広い輪の上に重なります。筋のある舌形は内を向いて丸い中心に重なります。 | Three caps interrupt a broad circular band. The veined tongues turn inward over the round joint. |
+| `ryo-no-mokko` source, place | 右頁、三段目、右から一列目「りやうの瓜」 | right page, third row, first column from the right: りやうの瓜 |
 | `maru-ni-neji-mokko` name | 丸に捻じ木瓜 (まるにねじもっこう) | Twisted quince whirl in a circle |
 | `maru-ni-neji-mokko` construction | 紋帳の輪は直径約304画素、幅約10画素なので、半径96単位、幅6.2単位とします。五つのふくらみは中心から約125〜140画素まで届くので、1画素を0.64単位とし、等間隔に並べて真ん中を白くあけます。 | The printed ring is about 304 pixels across with a band about 10 pixels wide, set here to a 96-unit radius and 6.2-unit width. The five printed reaches range from about 125 to 140 pixels, so the lobes repeat by exact fifths at 0.64 units per pixel and leave the centre open. |
 | `maru-ni-neji-mokko` note | ふくらみの片側に先の巻いた帯が沿います。五組を等間隔に置き、真ん中に小さなすき間を残します。 | Each lobe has a hooked band along one edge. Five equal turns leave the small centre open. |

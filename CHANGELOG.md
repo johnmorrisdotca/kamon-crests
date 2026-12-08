@@ -30,6 +30,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **りょうの木瓜 (`ryo-no-mokko`).** Three caps on a circular band and three inward-pointing tongues, drawn from frame 14. 14コマから、輪に重なる三つのふくらみと、内を向く三つの舌形を描きました。
+
 - **四つ蔓柏 (`yotsu-tsuru-gashiwa`).** Four veined oak leaves and eight curled stems from frame 16. 16コマから、葉脈のある四枚の柏と巻いた八本の蔓を描きました。
 
 - **柏巴 (`kashiwa-tomoe`).** Three turning oak leaves with curved veins from frame 16. 16コマから、曲がった葉脈のある三枚の柏がめぐる紋を描きました。
