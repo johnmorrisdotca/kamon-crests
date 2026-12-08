@@ -5,6 +5,29 @@ import { noshiNoMaruBuild } from "./drawn/noshi-no-maru.ts";
 import { defineCrest } from "./util.ts";
 import { tabaneNoshiBuild } from "./drawn/tabane-noshi.ts";
 import { hitotsuNoshiBuild } from "./drawn/hitotsu-noshi.ts";
+import { musubiNoshiBuild } from "./drawn/musubi-noshi.ts";
+
+export const musubiNoshi = defineCrest({
+  id: "musubi-noshi",
+  name: { en: "Knotted noshi", ja: "結び熨斗" },
+  reading: "むすびのし",
+  romaji: "musubi noshi",
+  frame: "none",
+  motifs: [{ motif: "noshi", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["むすびのし"],
+  construction: {
+    en: "Folded noshi strips follow the round outline and turn in toward the middle with cut ends. The two striped wraps cross the courses at the foot. The print is about 305 pixels wide and 300 high. Its top fold reaches about 150 pixels above the centre, and the wraps run up to opposite sides at different angles. The drawing keeps the separately measured hooked ends and wrap angles and uses a 151-pixel layout radius scaled to 96 units. The white seams are 3.6 print pixels wide, with each wrap divided into three even runs. The middle remains inked where the folds' lines stop without meeting.",
+    ja: "熨斗の帯が丸い外形に沿い、切った先を内へ折り返します。下では縞のある二本の帯が、その上を斜めに横切ります。紋帳の図は幅約305ピクセル、高さ約300ピクセルで、上の折り目の先は中心から約150ピクセル上にあり、下の二本の帯は異なる角度で左右へ上がります。折り返しの先と帯の角度はそれぞれ測り、外形の半径151ピクセルを96に縮めます。白いすき間は原寸で3.6ピクセルとし、下の帯は三等分します。中央で折り目の線がつながらずに止まる所は、黒を残します。",
+  },
+  note: {
+    en: "The two wraps cross at different angles, each in three equal runs. Seam corners are rounded.",
+    ja: "下の二本の帯は角度が異なり、それぞれ三等分しました。白い線の角は丸くしました。",
+  },
+  measured: "Read from the cell, in print pixels: the figure is about 305 wide and 300 high, the top fold stands about 150 above the middle, the outline has a radius of about 151, and the two wraps are about 31 and 29 wide. The hooked ends, wrap angles, shoulder arcs and the left and right halves are measured separately because the print's differ (the top folds end 12 and 5 pixels from the apex axis), so that asymmetry is kept; the layout centre is at x 174 while the apex stands at x 178. Chosen: a scale of 151 to 96 units, white seams 3.6 pixels wide, a rounded corner (a disc half a seam wide) where seams meet, three equal runs in each wrap, and arc rises read to one decimal of a pixel. The open seams that stop without meeting at the middle are left inked, as in the print.",
+  source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "right page, first row, fourth column from the right: むすびのし", ja: "右頁、一段目、右から四列目「むすびのし」" }, read: "2026-12-08", measured: true },
+  build: musubiNoshiBuild,
+});
 
 export const mitsuTabaneNoshi = defineCrest({
   id: "mitsu-tabane-noshi",
@@ -88,13 +111,13 @@ export const hitotsuNoshi = defineCrest({
   families: [],
   aliases: ["一ッのし", "一つのし"],
   construction: {
-    en: "One bundle of noshi strips leans across the crest, bound at its middle by a tie of three cords. Above the tie three strips spread upward: one rises to a cut point, and the two beside it fold over into flaps, one to the left and one to the right. Below the tie four strips fan out downward with cut ends, and the outer two fold back into flaps at the lower left and lower right. Every strip, flap and cord is black, parted from the next by a white line.",
-    ja: "一束の熨斗を斜めに置き、まん中を三本の紐で結びます。結びの上では三本の帯が上へ広がり、一本は先を斜めに切って立ち、左右の二本は先を折り返します。結びの下では四本の帯が下へ広がり、端を切ってあります。外側の二本は左下と右下で折り返します。帯、折り返し、紐はどれも黒で、となりとの間を白い線で分けます。",
+    en: "One bundle of noshi strips leans across the crest, bound at its middle by a tie of three cords. Above the tie three strips spread upward: one rises to a cut point, and the two beside it fold over into flaps, one to the left and one to the right. Below the tie four strips fan out downward with cut ends, and the outer two fold back into flaps at the lower left and lower right. Every strip, flap and cord is black, parted from the next by a white line. Read from its own cell: every corner and every point of a curve, on the middle of the printed line (two corners within 2 pixels of it), and the print's cord widths, 8, 13.5 and 14.5 pixels at the left and 15, 16 and 8.5 at the right. Adopted: the scale (the farthest corner at 94, in the layout circle of 96), white lines 2.4 wide, black stopping 0.6 inside the edge, rounded corners where lines meet, five bends under 4 degrees and two lines bowing under a pixel set straight, and the tie's three cords made equal, each a third of the tie from its top line to its foot: 12.9 pixels at the left and 14.0 at the right.",
+    ja: "一束の熨斗を斜めに置き、まん中を三本の紐で結びます。結びの上では三本の帯が上へ広がり、一本は先を斜めに切って立ち、左右の二本は先を折り返します。結びの下では四本の帯が下へ広がり、端を切ってあります。外側の二本は左下と右下で折り返します。帯、折り返し、紐はどれも黒で、となりとの間を白い線で分けます。紋帳のこの図から読んだのは、角と曲線が通る点のすべて（どれも印刷の線のまん中で、二つの角は2ピクセル以内）と、紐の太さ（左の端で8、13.5、14.5ピクセル、右の端で15、16、8.5ピクセル）です。こちらで決めたのは、大きさ（いちばん外の角を、半径96の図の円の中で、中心から94に置く）、白い線の幅2.4、図のふちで黒を線のまん中より0.6内側で止めること、線がつながる角を丸めること、4度より小さい曲がり五か所と1ピクセルより小さくふくらむ線二本をまっすぐにすること、三本の紐を同じ太さ（紐の上の線から下の線までの三分の一ずつで、左の端で12.9、右の端で14.0ピクセル）にそろえることです。",
   },
   measured: "Read from its own cell, point by point: the corners of every strip, flap and cord, and for each curved line one point it passes between two corners, so that it is a ruled line or an arc through three points of the print. Every point is set on the middle of the printed line, found across the line in the cell; two corners, the lower left flap's top corner and the upper right flap's foot, sit within 2 pixels of it. The cell's middle is 176 pixels from its left and 170 from its top, and the figure's farthest corner, the point of the lowest strip where the middles of its two edges meet, is 162.9 pixels from it. Read from the print: every point, the 162.9 pixels, the print's line of about 4.5 pixels, the widths of its cords and the two gaps below. Adopted, not read: that farthest corner stands 94 units out, so a pixel is 0.577 of a unit; a printed line between two pieces is a white line 2.4 wide, and at the figure's edge the black stops 0.6 inside the line's middle; where lines meet end to end, a disc as wide as the widest of them rounds the corner, so those corners are round where the print's are square. The noshi is not symmetric. Its tie is three cords, and they are made equal (rule 16): the print's cords are 8, 13.5 and 14.5 pixels wide at the left side and 15, 16 and 8.5 at the right, between the middles of its lines. The tie's top line and its foot are kept as read, with their bends, and the two lines between the cords stand a third and two thirds of the way from the top line to the foot at every point along the tie, so the three cords are equal wherever they are measured from top to foot: 12.9 pixels each at the left side and 14.0 at the right. Five bends of under 4 degrees are set straight, each point moved less than 0.6 pixels onto the ruled line: where the top strip's left line meets the tie's top line, where two lower strips meet the tie's foot, on the foot of the upper left flap and on the left line of the lowest left strip. The diagonal strip's lower line and the upper right flap's inner edge, from its root to its foot, bow less than a pixel and are ruled. The underside of the lower left flap is read as it is printed: level for 17 pixels from its corner, then bending down to the strip's end. The high tip and the upper left flap's lower corners are the meetings of the middles of their lines, where the print rounds them by about its line's width. Two gaps in the print are closed: the right edge of the upper left flap stops 17 pixels short of the strip it folds from, and is ruled on to it, and the flat end of the lowest left strip stops 2 pixels short of the next strip's line, and is ruled on to it. A break of 3 pixels in the upper left flap's foot line is ruled across.",
   note: {
-    en: "Read from its own cell: every corner and every point of a curve, on the middle of the printed line (two corners within 2 pixels of it), and the print's cord widths, 8, 13.5 and 14.5 pixels at the left and 15, 16 and 8.5 at the right. Adopted: the scale (the farthest corner at 94, in the layout circle of 96), white lines 2.4 wide, black stopping 0.6 inside the edge, rounded corners where lines meet, five bends under 4 degrees and two lines bowing under a pixel set straight, and the tie's three cords made equal, each a third of the tie from its top line to its foot: 12.9 pixels at the left and 14.0 at the right.",
-    ja: "紋帳のこの図から読んだのは、角と曲線が通る点のすべて（どれも印刷の線のまん中で、二つの角は2ピクセル以内）と、紐の太さ（左の端で8、13.5、14.5ピクセル、右の端で15、16、8.5ピクセル）です。こちらで決めたのは、大きさ（いちばん外の角を、半径96の図の円の中で、中心から94に置く）、白い線の幅2.4、図のふちで黒を線のまん中より0.6内側で止めること、線がつながる角を丸めること、4度より小さい曲がり五か所と1ピクセルより小さくふくらむ線二本をまっすぐにすること、三本の紐を同じ太さ（紐の上の線から下の線までの三分の一ずつで、左の端で12.9、右の端で14.0ピクセル）にそろえることです。",
+    en: "The printed cords are unequal. They are drawn as equal thirds.",
+    ja: "紋帳の紐は太さが異なります。三等分して描きました。",
   },
   source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "left page, second row, first column from the right: 一ッのし", ja: "左頁、二段目、右から一列目「一ッのし」" }, read: "2026-12-08", measured: true },
   build: hitotsuNoshiBuild,

@@ -1,9 +1,46 @@
 import type { Builder } from "../../construct/builder.ts";
+import { RING_GAP } from "../../construct/builder.ts";
 import { DEG, carve, circleThrough, disc, mirrored, reversedRun, rotated, seg, shortArc, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 
 const placing = { k: 1 };
+
+/** 丸にいの字, frame 6 L r1c2. The broad backs lie on one circle, but the two brush tips curl differently. */
+export function maruNiINoJiBuild(c: Builder): void {
+  // Full-resolution cell pixels, from the centre of the ring, with y up.
+  const radius = 125;
+  const leftShoulder: V = [-55, Math.sqrt(radius ** 2 - 55 ** 2)];
+  const leftHeel: V = [-55, -leftShoulder[1]];
+  const rightShoulder: V = [27, Math.sqrt(radius ** 2 - 27 ** 2)];
+  const rightHeel: V = [27, -rightShoulder[1]];
+  const back = { c: [0, 0] as V, r: radius };
+  const left: Region = [
+    bow(leftShoulder, [-13, 76], 38, [-58, 75]),
+    bow([-13, 76], [-41, 28], 72, [-75, 81]),
+    bow([-41, 28], [-50, -9], 86, [36, -10]),
+    bow([-50, -9], [-16, -24], 22, [-28, -7]),
+    bow([-16, -24], [-4, -9], 16, [-20, -9]),
+    bow([-4, -9], [-9, -84], 460, [-464, -17]),
+    bow([-9, -84], leftHeel, 53, [-56, -61]),
+    shortArc(back, leftHeel, leftShoulder),
+  ];
+  const right: Region = [
+    shortArc(back, rightShoulder, rightHeel),
+    bow(rightHeel, [7, -95], 29, [35, -94]),
+    bow([7, -95], [32, -18], 163, [166, -104]),
+    bow([32, -18], [33, 36], 62, [-23, 9]),
+    bow([33, 36], [13, 38], 12, [24, 30]),
+    bow([13, 38], [5, 11], 45, [50, 10]),
+    bow([5, 11], [2, -4], 31, [-26, 10]),
+    bow([2, -4], [5, 90], 580, [582, 24]),
+    bow([5, 90], rightShoulder, 29, [32, 96]),
+  ];
+  const inner = c.ring("ring-medium");
+  const k = (inner - RING_GAP) / radius;
+  c.precision(3);
+  c.fill("i-no-ji", toPath([left, right], { k }));
+}
 
 function bow(from: V, to: V, radius: number, centre: V) {
   return shortArc(circleThrough(from, to, radius, centre), from, to);
