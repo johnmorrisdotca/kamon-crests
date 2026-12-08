@@ -8376,6 +8376,21 @@
   "houses": []
  },
  {
+  "ja": "三つ蔦",
+  "reading": "みつつた",
+  "romaji": "mitsu tsuta",
+  "en": "Three ivy leaves turned inward",
+  "chapter": "plants",
+  "family": "蔦",
+  "familyReading": "つた",
+  "familyEn": "Ivy",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 22, left page, row 2, column 4 (name only)"
+  ],
+  "houses": []
+ },
+ {
   "ja": "三つ盛り蔦",
   "reading": "みつもりつた",
   "romaji": "mitsu mori tsuta",

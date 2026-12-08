@@ -30,6 +30,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **三つ蔦 (`mitsu-tsuta`).** Three ivy leaves turn towards the centre in frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、三枚の葉が中心を向く三つ蔦を描きました。
+
 - **三つ盛り蔦 (`mitsumori-tsuta`).** Three upright ivy leaves from frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、上に一枚、下に二枚の蔦を置いた三つ盛り蔦を描きました。
 
 - **中陰蔦 (`chukage-tsuta`).** Five open ivy panels in a scalloped border from frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、丸く刻んだ縁に白抜きの裂片が五つある中陰蔦を描きました。

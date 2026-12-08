@@ -2,7 +2,7 @@
 // proportions were measured from the 1892 crest book (伊呂波分新撰紋帳, frame 22, つた).
 import type { Builder } from "../../construct/builder.ts";
 import { C0, R } from "../../construct/geo.ts";
-import { DEG, carve, carveWhere, circleThrough, disc, mirrored, onPage, rotated, seg, shortArc, thickArc, thickSeg, toPath, vdist } from "../../construct/compass.ts";
+import { DEG, carve, carveWhere, circleThrough, disc, inside, mirrored, onPage, rotated, seg, shortArc, thickArc, thickSeg, toPath, vdist } from "../../construct/compass.ts";
 import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
 import { longLast } from "./leafy.ts";
 import { fillPart, layerParts } from "../library/layers.ts";
@@ -52,52 +52,70 @@ const ruled = (a: V, b: V): Piece => seg([a[0] - (b[0] - a[0]) * 9, a[1] - (b[1]
  * line round each. A white midrib runs down the lower lobe and out along each side lobe, with white veins beside it, and three
  * white veins fan up each upper lobe. The right half is built in full and the left half where it stands.
  */
-export const tsutaBuild = (c: Builder, part: string, reach: number, pose?: Pick<Placing, "at" | "turn">): void => {
+export const tsutaBuild = (c: Builder, part: string, reach: number, pose?: Pick<Placing, "at" | "turn"> & { broad?: true }): void => {
   const placing: Placing = { ...pose, k: reach / 100 };
   const line = pose === undefined ? LINE : 1.6 / placing.k;
   const ringWhite = RING_DISC + line;
   const downRadii = pose === undefined ? DOWN_VEINS.r : [106, 91, 77, 64];
   const sideRadii = pose === undefined ? SIDE_LOWER.r : [94, 105, 119, 132];
   const ring = (p: V): boolean => vdist(RING, p) < ringWhite;
-  const down = [DOWN_BODY, DOWN_TIP, ...DOWN_SIDE, ...DOWN_SIDE.map(flip)];
-  const side = [SIDE_BODY, ...SIDE_EDGE];
-  const top = [TOP_BODY, ...TOP_EDGE];
+  // The inward three-leaf cell prints flatter leaves with more reach across the side lobes.
+  const downBody: Circle = pose?.broad ? { c: [0, -31], r: 42 } : DOWN_BODY;
+  const downTip: Circle = pose?.broad ? { c: [0, -51], r: 28 } : DOWN_TIP;
+  const downSide: Circle[] = pose?.broad ? [{ c: [36, -45], r: 11 }, { c: [28, -54], r: 13 }] : DOWN_SIDE;
+  const sideBody: Circle = pose?.broad ? { c: [53, 3], r: 47 } : SIDE_BODY;
+  const sideEdge: Circle[] = pose?.broad
+    ? [{ c: [86, 16], r: 20 }, { c: [96, -4], r: 16 }, { c: [85, -23], r: 17 }, { c: [65, -29], r: 15 }]
+    : SIDE_EDGE;
+  const topBody: Circle = pose?.broad ? { c: [26, 45], r: 27 } : TOP_BODY;
+  const topEdge: Circle[] = pose?.broad ? [{ c: [14, 47], r: 24 }, { c: [42, 55], r: 20 }, { c: [61, 44], r: 19 }] : TOP_EDGE;
+  const sideRib: V = pose?.broad ? [102, -7] : SIDE_RIB;
+  const down = [downBody, downTip, ...downSide, ...downSide.map(flip)];
+  const side = [sideBody, ...sideEdge];
+  const top = [topBody, ...topEdge];
   const axis = [ruled([line / 2, 0], [line / 2, 10]), ruled([-line / 2, 0], [-line / 2, 10])];
   // How far a point stands above the right lobe's midrib.
-  const slope = Math.hypot(SIDE_RIB[0] - RING[0], SIDE_RIB[1] - RING[1]);
-  const above = (p: V): number => ((SIDE_RIB[0] - RING[0]) * (p[1] - RING[1]) - (SIDE_RIB[1] - RING[1]) * (p[0] - RING[0])) / slope;
+  const slope = Math.hypot(sideRib[0] - RING[0], sideRib[1] - RING[1]);
+  const above = (p: V): number => ((sideRib[0] - RING[0]) * (p[1] - RING[1]) - (sideRib[1] - RING[1]) * (p[0] - RING[0])) / slope;
   const beside = (off: number): Piece => {
-    const n: V = [(-(SIDE_RIB[1] - RING[1]) * off) / slope, ((SIDE_RIB[0] - RING[0]) * off) / slope];
+    const n: V = [(-(sideRib[1] - RING[1]) * off) / slope, ((sideRib[0] - RING[0]) * off) / slope];
 
-    return ruled([RING[0] + n[0], RING[1] + n[1]], [SIDE_RIB[0] + n[0], SIDE_RIB[1] + n[1]]);
+    return ruled([RING[0] + n[0], RING[1] + n[1]], [sideRib[0] + n[0], sideRib[1] + n[1]]);
   };
   const rib = [beside(line / 2), beside(-line / 2)];
 
-  const downVein = (p: V): boolean => within([DOWN_BODY], p) && (Math.abs(p[0]) < line / 2 || downRadii.some((r) => onLine([Math.sign(p[0]) * DOWN_VEINS.c[0], DOWN_VEINS.c[1]], r, p, line)));
+  const downVein = (p: V): boolean => within([downBody], p) && (Math.abs(p[0]) < line / 2 || downRadii.some((r) => onLine([Math.sign(p[0]) * DOWN_VEINS.c[0], DOWN_VEINS.c[1]], r, p, line)));
   const downLobe = carveWhere(
     [...rounds(down), ...disc(RING, ringWhite), ...axis, ...lines(DOWN_VEINS.c, downRadii, line), ...lines([-DOWN_VEINS.c[0], DOWN_VEINS.c[1]], downRadii, line)],
     (p) => within(down, p) && !ring(p) && !downVein(p),
   );
   const sideVein = (p: V): boolean =>
-    within([SIDE_BODY], p) && (Math.abs(above(p)) < line / 2 || (above(p) > 0 && SIDE_UPPER.r.some((r) => onLine(SIDE_UPPER.c, r, p, line))) || (above(p) < 0 && sideRadii.some((r) => onLine(SIDE_LOWER.c, r, p, line))));
+    within([sideBody], p) && (Math.abs(above(p)) < line / 2 || (above(p) > 0 && SIDE_UPPER.r.some((r) => onLine(SIDE_UPPER.c, r, p, line))) || (above(p) < 0 && sideRadii.some((r) => onLine(SIDE_LOWER.c, r, p, line))));
   const sideLobe = carveWhere(
-    [...rounds(side), ...rounds([DOWN_BODY, DOWN_SIDE[0]], line), ...disc(RING, ringWhite), ...rib, ...lines(SIDE_UPPER.c, SIDE_UPPER.r, line), ...lines(SIDE_LOWER.c, sideRadii, line)],
+    [...rounds(side), ...rounds([downBody, downSide[0]], line), ...disc(RING, ringWhite), ...rib, ...lines(SIDE_UPPER.c, SIDE_UPPER.r, line), ...lines(SIDE_LOWER.c, sideRadii, line)],
     (p) => within(side, p) && !within(down, p, line) && !ring(p) && !sideVein(p),
   );
   const topLobe = carveWhere(
-    [...rounds(top), ...rounds([SIDE_BODY, SIDE_EDGE[0]], line), ...disc(RING, ringWhite), axis[0], ...TOP_VEINS.c.flatMap((at) => lines(at, [TOP_VEINS.r], line))],
-    (p) => within(top, p) && p[0] > line / 2 && !within(side, p, line) && !ring(p) && !(within([TOP_BODY], p) && TOP_VEINS.c.some((at) => onLine(at, TOP_VEINS.r, p, line))),
+    [...rounds(top), ...rounds([sideBody, sideEdge[0]], line), ...disc(RING, ringWhite), axis[0], ...TOP_VEINS.c.flatMap((at) => lines(at, [TOP_VEINS.r], line))],
+    (p) => within(top, p) && p[0] > line / 2 && !within(side, p, line) && !ring(p) && !(within([topBody], p) && TOP_VEINS.c.some((at) => onLine(at, TOP_VEINS.r, p, line))),
   );
 
   const right = [...topLobe, ...sideLobe];
   const left = right.map((loop) => loop.map(mirrored));
   if (pose !== undefined) {
     c.guideCircle(C0, R);
+    // The three inward leaves approach the same dividing rays. Leave one unit on each side.
+    const slope = 1 / Math.sqrt(3);
+    const tip = (2 * slope - Math.hypot(...(pose.at ?? [0, 0]))) / placing.k;
+    const seam = [ruled([0, tip], [100, tip + 100 * slope]), ruled([0, tip], [-100, tip + 100 * slope])];
+    const trim = (loops: Region[]) => pose.broad
+      ? carveWhere([...loops.flat(), ...seam], (p) => p[1] > tip + Math.abs(p[0]) * slope && loops.filter((loop) => inside(loop, p)).length % 2 === 1)
+      : loops;
     c.group(() => layerParts(c, () => {
-      fillPart(c, part, right, placing);
-      fillPart(c, part, downLobe, placing);
+      fillPart(c, part, trim(right), placing);
+      fillPart(c, part, trim(downLobe), placing);
       fillPart(c, part, [disc(RING, RING_DISC)], placing);
-      fillPart(c, part, left, placing);
+      fillPart(c, part, trim(left), placing);
     }, true));
     return;
   }

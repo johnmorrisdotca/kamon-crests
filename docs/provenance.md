@@ -3740,6 +3740,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 21 guides, 4 shapes, 48 steps.
 
+## Three ivy leaves turned inward · 三つ蔦 (`mitsu-tsuta`)
+
+Three veined ivy leaves turn about an open centre. The longest lobe of each leaf points into that opening.
+
+葉脈のある蔦の葉三枚を、空いた中心のまわりに回して置きます。どの葉も、いちばん長い裂片を中心に向けます。
+
+Note: The three inward axes in the print are about 180°, 298° and 61°. Set them 120° apart and leave a narrow gap between the leaves. (図で中心を向く三本の主脈は、およそ180度、298度、61度です。作図では120度ずつにそろえ、葉の間に細いすき間を残しました。)
+
+Measured: The cell's layout is centred at (162, 163), at .57 units per print pixel. The three leaves each span about 205–214 pixels and stand 137–146 pixels high when turned upright, so the single ivy leaf's circles from frame 22, right page, row 4, column 4 are set more widely to give a proportion of about 1.45 here. The round joints reach 55 units and the vein gaps are 1.6 units wide.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, second row, fourth column from the right: 三ッつた (左頁、二段目、右から四列目「三ッつた」); public domain (保護期間満了); read 2026-12-09.
+
+61 guides, 12 shapes, 108 steps.
+
 ## Ivy in a thread ring · 糸輪に蔦 (`itowa-ni-tsuta`)
 
 The ivy leaf scaled to fit a ring as fine as a thread, a narrow gap inside it.

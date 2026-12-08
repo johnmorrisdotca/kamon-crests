@@ -2,6 +2,7 @@ import { chuwaNiOniTsutaBuild } from "./drawn/tsuta-arrangements.ts";
 import { oniTsutaBuild } from "./drawn/oni-tsuta.ts";
 import { chukageTsutaBuild } from "./drawn/chukage-tsuta.ts";
 import { tsutaBuild } from "./drawn/tsuta.ts";
+import { DEG } from "../construct/compass.ts";
 import type { V } from "../construct/compass.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
@@ -76,6 +77,31 @@ export const mitsumoriTsuta = defineCrest({
   build(c) {
     c.precision(3);
     for (const at of [[0, 43], [47, -36], [-47, -36]] satisfies V[]) tsutaBuild(c, "ivy", 46, { at });
+  },
+});
+
+export const mitsuTsuta = defineCrest({
+  id: "mitsu-tsuta",
+  name: { en: "Three ivy leaves turned inward", ja: "三つ蔦" },
+  reading: "みつつた",
+  romaji: "mitsu tsuta",
+  frame: "none",
+  motifs: [{ motif: "ivy", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッつた"],
+  construction: {
+    en: "Three veined ivy leaves turn about an open centre. The longest lobe of each leaf points into that opening.",
+    ja: "葉脈のある蔦の葉三枚を、空いた中心のまわりに回して置きます。どの葉も、いちばん長い裂片を中心に向けます。",
+  },
+  note: {
+    en: "The three inward axes in the print are about 180°, 298° and 61°. Set them 120° apart and leave a narrow gap between the leaves.",
+    ja: "図で中心を向く三本の主脈は、およそ180度、298度、61度です。作図では120度ずつにそろえ、葉の間に細いすき間を残しました。",
+  },
+  measured: "The cell's layout is centred at (162, 163), at .57 units per print pixel. The three leaves each span about 205–214 pixels and stand 137–146 pixels high when turned upright, so the single ivy leaf's circles from frame 22, right page, row 4, column 4 are set more widely to give a proportion of about 1.45 here. The round joints reach 55 units and the vein gaps are 1.6 units wide.",
+  source: { ...SHINSEN_MONCHO, frame: 22, place: { en: "left page, second row, fourth column from the right: 三ッつた", ja: "左頁、二段目、右から四列目「三ッつた」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    c.precision(3);
+    for (const turn of [0, 120, 240]) tsutaBuild(c, "ivy", 49, { at: [44 * Math.sin(turn * DEG), 44 * Math.cos(turn * DEG)], turn, broad: true });
   },
 });
 

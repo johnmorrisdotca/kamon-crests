@@ -1706,6 +1706,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `owari-tsuta` name | 大割蔦 (おおわりつた) | Large split ivy |
 | `owari-tsuta` construction | 小さな輪のまわりに、丸い縁の裂片を五つ、となり合うものの間に白い線を一本ずつあけて置きます。上に二つ（縦の線で分けます）、左右に一つずつ、下向きの一つを左右の裂片のあいだに置きます。どの裂片も外側の縁は丸いふくらみの連なりで、裂片の間の白い線は、大きな二つの円の弧（白い線一本の幅）です。小さな輪は、白い輪の中の円です。右半分、下の裂片の順に作図し、左半分はその場で作図します。 | Five round-edged lobes about a small ring, a white line between neighbours: two upper lobes parted by an upright line, one lobe to each side, and a lobe that points down between the side ones. Each lobe's outer edge is a run of round scallops, and the white lines between lobes are arcs of two large circles, each a white line wide; the small ring is a disc in a white ring. The right half is built in full, then the lower lobe, then the left half where it stands. |
 | `owari-tsuta` source, place | 左頁、一段目、右から一列目「大割蔦」（飾りのない五つの裂片。寸法を測り、コンパスと定規で描いたもの） | left page, first row, first column counted from the right: 大割蔦 (five plain lobes; measured, and drawn with compass and ruler) |
+| `mitsu-tsuta` name | 三つ蔦 (みつつた) | Three ivy leaves turned inward |
+| `mitsu-tsuta` construction | 葉脈のある蔦の葉三枚を、空いた中心のまわりに回して置きます。どの葉も、いちばん長い裂片を中心に向けます。 | Three veined ivy leaves turn about an open centre. The longest lobe of each leaf points into that opening. |
+| `mitsu-tsuta` note | 図で中心を向く三本の主脈は、およそ180度、298度、61度です。作図では120度ずつにそろえ、葉の間に細いすき間を残しました。 | The three inward axes in the print are about 180°, 298° and 61°. Set them 120° apart and leave a narrow gap between the leaves. |
+| `mitsu-tsuta` source, place | 左頁、二段目、右から四列目「三ッつた」 | left page, second row, fourth column from the right: 三ッつた |
 | `itowa-ni-tsuta` name | 糸輪に蔦 (いとわにつた) | Ivy in a thread ring |
 | `itowa-ni-tsuta` construction | 蔦の葉を縮めて、糸のように細い輪の中に、狭いすき間を残して収めます。 | The ivy leaf scaled to fit a ring as fine as a thread, a narrow gap inside it. |
 | `itowa-ni-tsuta` source, place | 右頁、四段目、右から四列目「つた」（寸法を測り、コンパスと定規で描いたもの） | right page, fourth row, fourth column counted from the right: つた (measured, and drawn with compass and ruler) |
