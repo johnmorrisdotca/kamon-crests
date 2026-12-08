@@ -299,8 +299,8 @@ export const momiji = defineCrest({
   id: "momiji",
   measured: "At a scale putting the top tip 96 above the middle, the printed side tips average 90 out and 6 down, the upper shoulders 72 out and 51 up, and the lower shoulders 57 out and 71 down. The upper, middle and lower notches average about (20, 26), (49, 1) and (45, −35), with height measured upwards. The basal line spans about 63 units. The five veins reach it at separate points.",
   note: {
-    en: "The left and right widths were averaged about the upright vein. The shoulders differ in height by about 4 units in the print and the stalk is tilted slightly left. Here the pairs match and the stalk is upright. The outline circles were chosen through the measured tips and notches to match the curve between them. Their radii from the top down are 76, 56, 78, 39, 65, 47 and 130, each centre on the perpendicular bisector of its two endpoints. The crescent has a chosen radius of 33 about a centre 63 below the middle, from its measured span and rise. The side vein radii 162 and 58 were chosen to fit the two bows through their measured ends. The white is 1.45 wide for the veins and 1.6 for the crescent. A 1.4-unit gap follows the blade only across the stalk joint. The stalk sides and foot use radii 59 and 160 to fit the widening and slight bow in the print.",
-    ja: "中央の葉脈を軸に、左右を測って平均を取りました。いちばん上の先を中心から96上に置くと、図の上側の先は外へ約72、上へ約51、横の先は外へ約90、下へ約6、下側の先は外へ約57、下へ約71です。切れ込みは上から、外へ約20で上へ26、外へ約49で上へ1、外へ約45で下へ35です。図では左右の先の高さが最大で約4ちがい、茎も少し左に傾いています。ここでは左右をそろえ、茎をまっすぐにしました。測った先と切れ込みを通り、図のふくらみに合うよう、外周の弧の半径を上から76、56、78、39、65、47、130としました。弧の中心は両端から等しい距離にあります。付け根の弧は、図の幅約63とふくらみをもとに、中心を下へ63、半径を33にしました。左右の葉脈は測った両端を通るよう、それぞれ半径162と58の円の弧にしました。葉脈の白は幅1.45、付け根の白は1.6です。茎のつなぎ目だけ、葉の下のふちに沿って幅1.4の白を残しました。茎の両側と下端には、広がりとゆるい曲がりに合わせて半径59と160を選びました。",
+    en: "The figures, the averaging of left and right and the departures from the print are listed with the construction.",
+    ja: "数値、左右の平均、紋帳との違いは作図の説明に書きました。",
   },
   name: { en: "Maple leaf", ja: "紅葉" },
   reading: "もみじ",
@@ -310,8 +310,8 @@ export const momiji = defineCrest({
   families: [],
   aliases: ["maple", "kaede", "autumn leaf"],
   construction: {
-    en: "Seven pointed lobes surround a shallow white crescent. The upright vein and two bowed veins on each side meet the crescent at five separate points. The stalk widens below the leaf.",
-    ja: "先のとがった七つの裂片の付け根に、白い浅い弧を残します。中央のまっすぐな葉脈と左右二本ずつの曲がった葉脈が、付け根の弧の五か所に届きます。葉の下の茎は先で広がります。",
+    en: "Seven pointed lobes surround a shallow white crescent. The upright vein and two bowed veins on each side meet the crescent at five separate points. The stalk widens below the leaf. The left and right widths were averaged about the upright vein. The shoulders differ in height by about 4 units in the print and the stalk is tilted slightly left. Here the pairs match and the stalk is upright. The outline circles were chosen through the measured tips and notches to match the curve between them. Their radii from the top down are 76, 56, 78, 39, 65, 47 and 130, each centre on the perpendicular bisector of its two endpoints. The crescent has a chosen radius of 33 about a centre 63 below the middle, from its measured span and rise. The side vein radii 162 and 58 were chosen to fit the two bows through their measured ends. The white is 1.45 wide for the veins and 1.6 for the crescent. A 1.4-unit gap follows the blade only across the stalk joint. The stalk sides and foot use radii 59 and 160 to fit the widening and slight bow in the print.",
+    ja: "先のとがった七つの裂片の付け根に、白い浅い弧を残します。中央のまっすぐな葉脈と左右二本ずつの曲がった葉脈が、付け根の弧の五か所に届きます。葉の下の茎は先で広がります。中央の葉脈を軸に、左右を測って平均を取りました。いちばん上の先を中心から96上に置くと、図の上側の先は外へ約72、上へ約51、横の先は外へ約90、下へ約6、下側の先は外へ約57、下へ約71です。切れ込みは上から、外へ約20で上へ26、外へ約49で上へ1、外へ約45で下へ35です。図では左右の先の高さが最大で約4ちがい、茎も少し左に傾いています。ここでは左右をそろえ、茎をまっすぐにしました。測った先と切れ込みを通り、図のふくらみに合うよう、外周の弧の半径を上から76、56、78、39、65、47、130としました。弧の中心は両端から等しい距離にあります。付け根の弧は、図の幅約63とふくらみをもとに、中心を下へ63、半径を33にしました。左右の葉脈は測った両端を通るよう、それぞれ半径162と58の円の弧にしました。葉脈の白は幅1.45、付け根の白は1.6です。茎のつなぎ目だけ、葉の下のふちに沿って幅1.4の白を残しました。茎の両側と下端には、広がりとゆるい曲がりに合わせて半径59と160を選びました。",
   },
   source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "left page, third row, fourth column from the right: 紅葉", ja: "左頁、三段目、右から四列目「紅葉」" }, read: "2026-12-08", measured: true },
   build(c) {
