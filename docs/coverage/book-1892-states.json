@@ -2537,7 +2537,10 @@
       ]
     },
     "20-L-1-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hikone-tachibana"
+      ]
     },
     "20-L-2-1": {
       "status": "missing"
@@ -6495,7 +6498,10 @@
       ]
     },
     "44-L-4-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-mitsu-momiji"
+      ]
     },
     "44-L-4-4": {
       "status": "drawn",
@@ -6686,8 +6692,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 901,
-      "missing": 314,
+      "drawn": 903,
+      "missing": 312,
       "held": 81
     },
     "frames": {
@@ -6783,8 +6789,8 @@
       },
       "20": {
         "cells": 32,
-        "drawn": 20,
-        "missing": 12,
+        "drawn": 21,
+        "missing": 11,
         "held": 0
       },
       "21": {
@@ -6927,8 +6933,8 @@
       },
       "44": {
         "cells": 32,
-        "drawn": 23,
-        "missing": 9,
+        "drawn": 24,
+        "missing": 8,
         "held": 0
       },
       "45": {
@@ -7121,8 +7127,8 @@
       },
       "20L": {
         "cells": 16,
-        "drawn": 4,
-        "missing": 12,
+        "drawn": 5,
+        "missing": 11,
         "held": 0
       },
       "21R": {
@@ -7409,8 +7415,8 @@
       },
       "44L": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 3,
+        "drawn": 14,
+        "missing": 2,
         "held": 0
       },
       "45R": {
