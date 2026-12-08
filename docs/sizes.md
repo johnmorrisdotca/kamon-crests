@@ -31,9 +31,9 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `hirado-kaji` | 7407 | many fine details |
 | `mitsu-gashiwa` | 11757 | scalloped leaves with fine veins cut out: many curves |
 | `imo-kashiwa` | 6174 | many fine details |
-| `kashiwa-tomoe` | 7977 | many fine details |
+| `kashiwa-tomoe` | 7938 | many fine details |
 | `tsuru-gashiwa` | 8496 | scalloped leaves with fine veins cut out: many curves |
-| `yotsu-tsuru-gashiwa` | 9017 | scalloped leaves with fine veins cut out: many curves |
+| `yotsu-tsuru-gashiwa` | 8976 | scalloped leaves with fine veins cut out: many curves |
 | `maru-ni-mitsu-gashiwa` | 11895 | scalloped leaves with fine veins cut out: many curves |
 | `kikko-ni-mitsu-gashiwa` | 11949 | scalloped leaves with fine veins cut out: many curves |
 | `hosowa-ni-imo-kashiwa` | 6314 | many fine details |

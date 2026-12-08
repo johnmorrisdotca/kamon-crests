@@ -84,20 +84,20 @@
 | 400 | `imo-kashiwa` | いも柏 | Three small-scaled oak leaves | kashiwa | form | none | oak ×3 | 6174 |
 | 1079 | `itowa-ni-musubi-gashiwa` | 糸輪に結び柏 | Fine-line knotted oak leaves | kashiwa | form | none | oak ×3 | 976 |
 | 402 | `kabu-gashiwa` | かぶ柏 | Three pointed oak leaves | kashiwa | form | none | oak ×3 | 3481 |
-| 1083 | `kashiwa-tomoe` | 柏巴 | Three turning oak leaves | kashiwa | form | none | oak ×3 | 7977 |
-| 1080 | `maru-ni-demitsu-kashiwa` | 丸に出三つ柏 | Three spreading oak leaves in a circle | kashiwa | form | ring-medium | oak ×3 | 4401 |
+| 1083 | `kashiwa-tomoe` | 柏巴 | Three turning oak leaves | kashiwa | form | none | oak ×3 | 7938 |
+| 1080 | `maru-ni-demitsu-kashiwa` | 丸に出三つ柏 | Three spreading oak leaves in a circle | kashiwa | form | ring-medium | oak ×3 | 4361 |
 | 1078 | `musubi-gashiwa` | 結び柏 | Knotted oak leaves | kashiwa | form | none | oak ×3 | 3269 |
 | 399 | `tsuru-gashiwa` | 蔓柏 | Trailing oak leaves | kashiwa | form | none | oak ×3 | 8496 |
-| 1081 | `tsuyo-itowa-tosa-gashiwa` | 通用糸輪土佐柏 | Tosa oak leaves in a thread ring | kashiwa | form | ring-thread | oak ×3 | 3928 |
+| 1081 | `tsuyo-itowa-tosa-gashiwa` | 通用糸輪土佐柏 | Tosa oak leaves in a thread ring | kashiwa | form | ring-thread | oak ×3 | 3898 |
 | 208 | `maru-ni-ichimai-gashiwa` | 丸に一枚柏 | One oak leaf in a circle | kashiwa | count | ring-medium | oak ×1 | 1548 |
-| 1084 | `yotsu-tsuru-gashiwa` | 四つ蔓柏 | Four trailing oak leaves | kashiwa | count | none | oak ×4 | 9017 |
+| 1084 | `yotsu-tsuru-gashiwa` | 四つ蔓柏 | Four trailing oak leaves | kashiwa | count | none | oak ×4 | 8976 |
 | 12 | `maru-ni-mitsu-gashiwa` | 丸に三つ柏 | Three oak leaves in a circle | kashiwa | frame | ring-medium | oak ×3 | 11895 |
 | 949 | `kikko-ni-mitsu-gashiwa` *variant* | 亀甲に三つ柏 | Three oak leaves in a hexagon | kashiwa | frame | hexagon | oak ×3 | 11949 |
 | 401 | `hosowa-ni-imo-kashiwa` | 細輪にいも柏 | Three small-scaled oak leaves in a fine ring | kashiwa | frame | ring-thin | oak ×3 | 6314 |
 | 973 | `maru-ni-tsuru-gashiwa` *variant* | 丸に蔓柏 | Trailing oak leaves in a circle | kashiwa | frame | ring-medium | oak ×3 | 8564 |
 | 223 | `chigai-gashiwa` | 違い柏 | Crossed oak leaves | kashiwa | arrangement | none | oak ×2 | 2765 |
 | 968 | `maru-ni-chigai-gashiwa` *variant* | 丸に違い柏 | Crossed oak leaves in a circle | kashiwa | frame | ring-medium | oak ×2 | 2812 |
-| 1082 | `chudaki-gashiwa` | 中抱き柏 | Two deeply curved oak leaves | kashiwa | arrangement | none | oak ×2 | 4483 |
+| 1082 | `chudaki-gashiwa` | 中抱き柏 | Two deeply curved oak leaves | kashiwa | arrangement | none | oak ×2 | 4492 |
 | 207 | `daki-gashiwa` | 抱き柏 | Embracing oak leaves | kashiwa | arrangement | none | oak ×2 | 3223 |
 | 961 | `maru-ni-daki-gashiwa` *variant* | 丸に抱き柏 | Embracing oak leaves in a circle | kashiwa | frame | ring-medium | oak ×2 | 3389 |
 | 737 | `mitsuba-gashiwa` | 三つ葉柏 | Three notched oak leaves | kashiwa | arrangement | none | oak ×3 | 4421 |

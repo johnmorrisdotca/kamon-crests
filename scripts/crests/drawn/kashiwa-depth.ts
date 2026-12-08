@@ -1,4 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
+import { C0, circle } from "../../construct/geo.ts";
 import { bowedArc, carve, DEG, disc, mirrored, onCircle, reversedRun, rotated, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 
@@ -36,7 +37,7 @@ export function maruNiDemitsuKashiwaBuild(c: Builder): void {
   const band = carve([disc([0, 0], 96 / k)], [disc([0, 0], 81.9 / k), ...aboveRing]);
   c.fill("frame", toPath(band.map(reversedRun), { k }), "evenodd");
   for (const turn of [0, 120, 240]) c.fill("oak", toPath(veins, { k, turn }), "evenodd");
-  c.fill("oak", toPath([disc([0, 0], 17)], { k }));
+  c.fill("oak", circle(C0, 17 * k));
 }
 
 /** The pointed Tosa leaves and thread ring in frame 17 R r1c3. */
@@ -55,7 +56,7 @@ export function tsuyoItowaTosaGashiwaBuild(c: Builder): void {
     vein([0, 31], [24, 64], 3, 3.5),
   ], 13);
   for (const turn of [0, 120, 240]) c.fill("oak", toPath(veins, { k, turn }), "evenodd");
-  c.fill("oak", toPath([disc([0, 0], 10.5)], { k }));
+  c.fill("oak", circle(C0, 10.5 * k));
 }
 
 const measuredOutline = (stations: Station[], at: (p: V) => V): Region => stations.map(([p, bow], i) =>
@@ -88,7 +89,7 @@ export function chudakiGashiwaBuild(c: Builder): void {
   const gap = front.map((piece) => piece.t === "A" ? thickArc(piece.c, piece.r, 4.3, piece.a0, piece.a1) : thickSeg(piece.a, piece.b, 4.3));
   const k = .62;
   c.fill("oak", toPath(ink, { k }), "evenodd");
-  c.fill("oak", toPath(ink, { k, mirror: true }), "evenodd");
+  c.fill("oak", toPath(ink.map(reversedRun), { k, mirror: true }), "evenodd");
   c.fill("oak", toPath(carve([back], [front, ...gap]).map(reversedRun), { k }), "evenodd");
   c.fill("oak", toPath([front], { k }));
 }
@@ -120,7 +121,7 @@ export function kashiwaTomoeBuild(c: Builder): void {
   const ink = carve([leaf], [...slits, ...under, overlap, disc([0, 0], 24)]).map(reversedRun);
   const k = .556;
   for (const turn of [0, 120, 240]) c.fill("oak", toPath(ink, { k, turn }), "evenodd");
-  c.fill("oak", toPath([disc([0, 0], 21.5)], { k }));
+  c.fill("oak", circle(C0, 21.5 * k));
 }
 
 /** Frame 16 L r4c3, with two mirrored curls between each pair of leaves. */
@@ -154,5 +155,5 @@ export function yotsuTsuruGashiwaBuild(c: Builder): void {
   const adjacent = leafClearance.map((loop) => loop.map((p) => rotated(p, 90 * DEG)));
   const curls = carve([...vine, ...paired], [joint, ...leafClearance, ...adjacent]).map(reversedRun);
   for (const turn of [0, 90, 180, 270]) c.fill("oak", toPath([...ink, ...curls], { k, turn }), "evenodd");
-  c.fill("oak", toPath([disc([0, 0], 19.5)], { k }));
+  c.fill("oak", circle(C0, 19.5 * k));
 }
