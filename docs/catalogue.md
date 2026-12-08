@@ -1,6 +1,6 @@
 # The catalogue
 
-1044 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1045 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -100,6 +100,7 @@
 | 14 | `maru-ni-katabami` | 丸に片喰 | Wood sorrel in a circle | katabami | frame | ring-medium | wood-sorrel ×3 | 1285 |
 | 15 | `kikko-ni-katabami` *variant* | 亀甲に片喰 | Wood sorrel in a hexagon | katabami | frame | hexagon | wood-sorrel ×3 | 1353 |
 | 168 | `ken-katabami` | 剣片喰 | Sword wood sorrel | katabami | combination | none | wood-sorrel ×3, sword ×3 | 1345 |
+| 1047 | `maru-ni-hanare-ken-katabami` | 丸に離れ剣片喰 | Separated sword wood sorrel in a circle | katabami | frame | ring-medium | wood-sorrel ×3, sword ×3 | 1502 |
 | 169 | `maru-ni-ken-katabami` | 丸に剣片喰 | Sword wood sorrel in a circle | katabami | frame | ring-medium | wood-sorrel ×3, sword ×3 | 1412 |
 | 927 | `kokumochi-katabami` | 石持ち片喰 | Wood sorrel on a black disc | katabami | combination | none | wood-sorrel ×3, black-disc ×1 | 1530 |
 | 357 | `sakai-katabami` | 酒井片喰 | Sakai wood sorrel | katabami | house | ring-medium | wood-sorrel ×3 | 1325 |

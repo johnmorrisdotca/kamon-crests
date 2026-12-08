@@ -1167,6 +1167,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 14 guides, 7 shapes, 30 steps.
 
+## Separated sword wood sorrel in a circle · 丸に離れ剣片喰 (`maru-ni-hanare-ken-katabami`)
+
+The 299-pixel cell has a band about 19–20 pixels wide; on the 192-unit circle it is 12.5 units. The averaged blade tips reach 81 units, their shoulders stand 22 units from the axis, and the leaf lobes use 23-unit circles at (±19, 50); a 13-unit heart and about 2 units of white separate the parts.
+
+紋帳の輪は直径約299画素、幅19〜20画素なので、直径192単位に対して幅12.5単位にします。剣先は中心から81単位、肩は軸から22単位とし、葉は（±19、50）を中心とする半径23単位の円で作り、半径13単位の芯と約2単位の白ですき間をそろえます。
+
+Note: Three broad blades alternate with three heart-shaped leaves. The turns are equal and the ring keeps the print’s width. (幅広い剣とハート形の葉を三つずつ交互に並べます。間隔をそろえ、輪は紋帳の太さを保ちます。)
+
+Measured: From the frame 15 cell: ring and heart widths, blade tips and shoulders, the curves of the leaf lobes and the small pentagonal openings. The leaves and blades repeat at exact third turns.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, left page, third row, fourth column from the right (左頁、三段目、右から四列目); public domain (保護期間満了); read 2026-12-09.
+
+26 guides, 8 shapes, 46 steps.
+
 ## Sword wood sorrel in a circle · 丸に剣片喰 (`maru-ni-ken-katabami`)
 
 Three heart-shaped leaves and three blades in a circular band. The upright blade reaches almost to the inside of the band, and the other two do the same where they stand.

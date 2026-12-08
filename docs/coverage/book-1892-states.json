@@ -1720,7 +1720,10 @@
       ]
     },
     "15-L-3-4": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-hanare-ken-katabami"
+      ]
     },
     "15-L-4-1": {
       "status": "drawn",
@@ -6704,9 +6707,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 907,
+      "drawn": 908,
       "missing": 308,
-      "held": 81
+      "held": 80
     },
     "frames": {
       "5": {
@@ -6771,9 +6774,9 @@
       },
       "15": {
         "cells": 32,
-        "drawn": 25,
+        "drawn": 26,
         "missing": 3,
-        "held": 4
+        "held": 3
       },
       "16": {
         "cells": 32,
@@ -7079,9 +7082,9 @@
       },
       "15L": {
         "cells": 16,
-        "drawn": 12,
+        "drawn": 13,
         "missing": 0,
-        "held": 4
+        "held": 3
       },
       "16R": {
         "cells": 16,

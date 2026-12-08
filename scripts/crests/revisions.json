@@ -487,6 +487,7 @@
   "maru-ni-hana-fundo": [{"revision":1,"version":"0.29.0","hash":"fcb5e5350421be47"}],
   "maru-ni-hana-warabi": [{"revision":1,"version":"1.13.0","hash":"89595c2b092822f0"}],
   "maru-ni-hanabishi": [{"revision":1,"version":"1.5.0","hash":"dc0b887ae77a8316"}],
+  "maru-ni-hanare-ken-katabami": [{"revision":1,"version":"next","hash":"be801af31f45ca59"}],
   "maru-ni-hanare-mitsu-hikiryo": [{"revision":1,"version":"0.27.0","hash":"059a22ba6cd618d7"}],
   "maru-ni-heishi": [{"revision":1,"version":"0.36.0","hash":"425f3a8c3edf7105"}],
   "maru-ni-hidari-futatsu-tomoe": [{"revision":1,"version":"0.20.0","hash":"5ef7e72bf1811ddb"},{"revision":2,"version":"1.2.0","hash":"2961a168632a3478"}],

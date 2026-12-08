@@ -284,6 +284,8 @@ The sword wood sorrel (`ken-katabami`) was measured from frame 15 (left page, fi
 
 The ringed wood sorrel (`maru-ni-katabami`) was measured from its own cell in frame 15 (left page, third row, third column from the right: 丸に片ばミ); fitted the same way, its leaves agree with the plain wood sorrel's cell directly below it, and it keeps the plain crest's leaves.
 
+丸に離れ剣片喰 (`maru-ni-hanare-ken-katabami`) was measured from [frame 15 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/15) (left page, third row, fourth column from the right), read on 2026-12-09.
+
 The sword balloon flower (`ken-kikyo`) was measured from frame 40 (right page, fourth row, fourth column from the right: 釼ききやう).
 
 The arabesque flower in a medium ring (`chuwa-ni-karahana`) was measured from frame 18 (right page, fourth row, fourth column from the right: 中わニから花).

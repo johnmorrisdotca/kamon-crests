@@ -874,6 +874,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `ken-katabami` name | 剣片喰 (けんかたばみ) | Sword wood sorrel |
 | `ken-katabami` construction | 丸い中心のまわりに、ハート形の葉と剣を三つずつ交互に置きます。上を向く剣は定規で引いた先が幅広く、根元に向かって弧で細くなります。葉と剣の間には白いすき間を残します。 | Three heart-shaped leaves alternate with three blades around the round centre. The upright blade is wide at its ruled point and curves down to a narrow foot. Each leaf ends a white gap short of the blade beside it. |
 | `ken-katabami` source, place | 左頁、一段目、右から四列目「剣片ばミ」 | left page, first row, fourth column from the right: 剣片ばミ |
+| `maru-ni-hanare-ken-katabami` name | 丸に離れ剣片喰 (まるにはなれけんかたばみ) | Separated sword wood sorrel in a circle |
+| `maru-ni-hanare-ken-katabami` construction | 紋帳の輪は直径約299画素、幅19〜20画素なので、直径192単位に対して幅12.5単位にします。剣先は中心から81単位、肩は軸から22単位とし、葉は（±19、50）を中心とする半径23単位の円で作り、半径13単位の芯と約2単位の白ですき間をそろえます。 | The 299-pixel cell has a band about 19–20 pixels wide; on the 192-unit circle it is 12.5 units. The averaged blade tips reach 81 units, their shoulders stand 22 units from the axis, and the leaf lobes use 23-unit circles at (±19, 50); a 13-unit heart and about 2 units of white separate the parts. |
+| `maru-ni-hanare-ken-katabami` note | 幅広い剣とハート形の葉を三つずつ交互に並べます。間隔をそろえ、輪は紋帳の太さを保ちます。 | Three broad blades alternate with three heart-shaped leaves. The turns are equal and the ring keeps the print’s width. |
+| `maru-ni-hanare-ken-katabami` source, place | 左頁、三段目、右から四列目 | left page, third row, fourth column from the right |
 | `maru-ni-ken-katabami` name | 丸に剣片喰 (まるにけんかたばみ) | Sword wood sorrel in a circle |
 | `maru-ni-ken-katabami` construction | ハート形の葉と剣を三つずつ輪の中に収めます。上を向く剣は輪の内側の近くまで伸び、残りの二本もそれぞれの位置で同じところまで伸びます。 | Three heart-shaped leaves and three blades in a circular band. The upright blade reaches almost to the inside of the band, and the other two do the same where they stand. |
 | `maru-ni-ken-katabami` source, place | 左頁、二段目、右から四列目「丸に剣片ばミ」 | left page, second row, fourth column from the right: 丸に剣片ばミ |

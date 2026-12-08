@@ -1,6 +1,25 @@
-import { sakaiKatabamiBuild, mitsuWariKatabamiBuild } from "./drawn/katabami.ts";
+import { hanareKenKatabamiBuild, sakaiKatabamiBuild, mitsuWariKatabamiBuild } from "./drawn/katabami.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
+
+export const maruNiHanareKenKatabami = defineCrest({
+  id: "maru-ni-hanare-ken-katabami",
+  name: { en: "Separated sword wood sorrel in a circle", ja: "丸に離れ剣片喰" },
+  reading: "まるにはなれけんかたばみ",
+  romaji: "maru ni hanare ken katabami",
+  frame: "ring-medium",
+  motifs: [{ motif: "wood-sorrel", count: 3, arrangement: "radial" }, { motif: "sword", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["丸に離剣片喰", "はなれけんかたばみ", "hanare ken katabami"],
+  construction: {
+    en: "The 299-pixel cell has a band about 19–20 pixels wide; on the 192-unit circle it is 12.5 units. The averaged blade tips reach 81 units, their shoulders stand 22 units from the axis, and the leaf lobes use 23-unit circles at (±19, 50); a 13-unit heart and about 2 units of white separate the parts.",
+    ja: "紋帳の輪は直径約299画素、幅19〜20画素なので、直径192単位に対して幅12.5単位にします。剣先は中心から81単位、肩は軸から22単位とし、葉は（±19、50）を中心とする半径23単位の円で作り、半径13単位の芯と約2単位の白ですき間をそろえます。",
+  },
+  measured: "From the frame 15 cell: ring and heart widths, blade tips and shoulders, the curves of the leaf lobes and the small pentagonal openings. The leaves and blades repeat at exact third turns.",
+  note: { en: "Three broad blades alternate with three heart-shaped leaves. The turns are equal and the ring keeps the print’s width.", ja: "幅広い剣とハート形の葉を三つずつ交互に並べます。間隔をそろえ、輪は紋帳の太さを保ちます。" },
+  source: { ...SHINSEN_MONCHO, frame: 15, place: { en: "left page, third row, fourth column from the right", ja: "左頁、三段目、右から四列目" }, read: "2026-12-09", measured: true },
+  build: hanareKenKatabamiBuild,
+});
 
 export const sakaiKatabami = defineCrest({
   id: "sakai-katabami",

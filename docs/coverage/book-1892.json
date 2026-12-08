@@ -330,7 +330,7 @@
   {"frame": 15, "page": "L", "row": 3, "col": 1, "label": "おぼろ輪", "name": "朧輪", "reading": "おぼろわ", "family": "輪", "labelConfidence": "sure", "ourId": "oboro-wa"},
   {"frame": 15, "page": "L", "row": 3, "col": 2, "label": "から草輪", "name": "唐草輪", "reading": "からくさわ", "family": "輪", "labelConfidence": "sure", "ourId": "karakusa-wa"},
   {"frame": 15, "page": "L", "row": 3, "col": 3, "label": "丸に片ばみ", "name": "丸に片喰", "reading": "まるにかたばみ", "family": "片喰", "labelConfidence": "sure", "ourId": "maru-ni-katabami"},
-  {"frame": 15, "page": "L", "row": 3, "col": 4, "label": "丸ニ離□かたばみ", "name": null, "reading": null, "family": "片喰", "labelConfidence": "unsure", "ourId": null},
+  {"frame": 15, "page": "L", "row": 3, "col": 4, "label": "丸ニ離□かたばみ", "name": "丸に離れ剣片喰", "reading": "まるにはなれけんかたばみ", "family": "片喰", "labelConfidence": "unsure", "ourId": "maru-ni-hanare-ken-katabami"},
   {"frame": 15, "page": "L", "row": 4, "col": 1, "label": "雪輪", "name": "雪輪", "reading": "ゆきわ", "family": "雪輪", "labelConfidence": "sure", "ourId": "yukiwa"},
   {"frame": 15, "page": "L", "row": 4, "col": 2, "label": "捻ぢ輪", "name": "捻じ輪", "reading": "ねじわ", "family": "輪", "labelConfidence": "likely", "ourId": "neji-wa"},
   {"frame": 15, "page": "L", "row": 4, "col": 3, "label": "片ばみ", "name": "片喰", "reading": "かたばみ", "family": "片喰", "labelConfidence": "sure", "ourId": "katabami"},
