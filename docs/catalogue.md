@@ -1,6 +1,6 @@
 # The catalogue
 
-1050 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1049 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -488,8 +488,7 @@
 | 1049 | `ryu-no-maru-frame-13` | 竜の丸（正面） | Front-facing dragon in a circle | ryu | form | none | dragon ×1 | 16250 |
 | 1050 | `ryo-mitsu-ken-ni-ichi-no-ji` | 竜三つ剣に一の字 | Three dragon swords and a bar | ryu | form | ring-medium | sword ×3, bar ×1 | 1218 |
 | 972 | `ryo-mitsu-uroko` | 竜三つ鱗 | Three dragon scales | ryu | form | none | scale ×3 | 1468 |
-| 1051 | `ryo-no-mokko` | 竜の木瓜 | Dragon quince | ryu | form | none | quince-lobes ×3 | 4089 |
-| 1052 | `irechigai-amaryo` | 入れ違い雨竜 | Interlocked rain dragons | ryu | arrangement | none | dragon ×2 | 9511 |
+| 1051 | `irechigai-amaryo` | 入れ違い雨竜 | Interlocked rain dragons | ryu | arrangement | none | dragon ×2 | 9511 |
 | 159 | `mitsu-inazuma` | 三つ稲妻 | Three lightning spirals | inazuma | base | none | lightning ×3 | 1025 |
 | 254 | `maru-ni-mitsu-inazuma` | 丸に三つ稲妻 | Three lightning spirals in a circle | inazuma | form | ring-thin | lightning ×3 | 905 |
 | 337 | `itowa-ni-yotsu-inazumabishi` | 糸輪に四つ稲妻菱 | Four lightning lozenges in a thread ring | inazuma | form | ring-thread | lightning ×4 | 1356 |

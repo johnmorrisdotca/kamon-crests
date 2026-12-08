@@ -1469,10 +1469,7 @@
       ]
     },
     "14-R-3-1": {
-      "status": "drawn",
-      "crestIds": [
-        "ryo-no-mokko"
-      ]
+      "status": "missing"
     },
     "14-R-3-2": {
       "status": "drawn",
@@ -6722,8 +6719,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 913,
-      "missing": 302,
+      "drawn": 912,
+      "missing": 303,
       "held": 81
     },
     "frames": {
@@ -6783,8 +6780,8 @@
       },
       "14": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 9,
+        "drawn": 21,
+        "missing": 10,
         "held": 1
       },
       "15": {
@@ -7079,8 +7076,8 @@
       },
       "14R": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 3,
+        "drawn": 12,
+        "missing": 4,
         "held": 0
       },
       "14L": {

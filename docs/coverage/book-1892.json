@@ -279,7 +279,7 @@
   {"frame": 14, "page": "R", "row": 2, "col": 2, "label": "りやうの丸", "name": "竜の丸", "reading": "りょうのまる", "family": "龍", "labelConfidence": "sure", "ourId": null},
   {"frame": 14, "page": "R", "row": 2, "col": 3, "label": "立ちおもだか", "name": "立ち沢瀉", "reading": "たちおもだか", "family": "沢瀉", "labelConfidence": "sure", "ourId": "omodaka"},
   {"frame": 14, "page": "R", "row": 2, "col": 4, "label": "抱合せおもだか", "name": "抱き合わせ沢瀉", "reading": "だきあわせおもだか", "family": "沢瀉", "labelConfidence": "sure", "ourId": null},
-  {"frame": 14, "page": "R", "row": 3, "col": 1, "label": "りやうの瓜", "name": "竜の木瓜", "reading": "りょうのもっこう", "family": "龍", "labelConfidence": "sure", "ourId": null},
+  {"frame": 14, "page": "R", "row": 3, "col": 1, "label": "りやうの瓜", "name": "りょうの木瓜", "reading": "りょうのもっこう", "family": "木瓜", "labelConfidence": "likely", "ourId": null},
   {"frame": 14, "page": "R", "row": 3, "col": 2, "label": "長門澤瀉", "name": "長門沢瀉", "reading": "ながとおもだか", "family": "沢瀉", "labelConfidence": "likely", "ourId": null},
   {"frame": 14, "page": "R", "row": 3, "col": 3, "label": "丸にふと沢瀉", "name": "丸に太沢瀉", "reading": "まるにふとおもだか", "family": "沢瀉", "labelConfidence": "sure", "ourId": null},
   {"frame": 14, "page": "R", "row": 3, "col": 4, "label": "三ッ寄おもだか", "name": "三つ寄せ沢瀉", "reading": "みつよせおもだか", "family": "沢瀉", "labelConfidence": "sure", "ourId": null},

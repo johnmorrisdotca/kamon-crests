@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"The print is about 309 pixels wide and 283 high. Keep the frontal eyes, horns and broad belly segments distinct from the flanking scales. Clean detached ink flecks and set 157 pixels to 94 units.","ja":"紋帳の図は幅約309ピクセル、高さ約283ピクセルです。正面を向く顔と角、幅の広い腹の節、両側の鱗をそれぞれ残します。小さな汚れを取り、原図の157ピクセルを94単位としました。"};
+const description: { en: string; ja: string } = {"en":"The print is about 309 pixels wide and 283 high. Keep the frontal eyes, horns and broad belly segments distinct from the flanking scales. Clean detached ink flecks and set a 157-pixel length read from the print to 94 units.","ja":"紋帳の図は幅約309ピクセル、高さ約283ピクセルです。正面を向く顔と角、幅の広い腹の節、両側の鱗をそれぞれ残します。小さな汚れを取り、原図から測った157ピクセルを94単位にします。"};
 
 export default construction;
 export { construction, description };

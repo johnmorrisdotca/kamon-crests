@@ -24,7 +24,7 @@ const construction: Construction = {"guides":[{"type":"circle","d":"M100 4a96 96
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"The printed coil spans about 300 pixels. Retain the head in profile, the clawed foot inside the upper arc and the broken field of individual scales. Clean speckling and set 160 pixels to 94 units on the layout circle.","ja":"紋帳の図は幅約300ピクセルです。横向きの顔、胴の上側から内へ出る爪、胴に並ぶ鱗を残します。小さな汚れを取り、原図の160ピクセルを94単位として割付の円に収めます。"};
+const description: { en: string; ja: string } = {"en":"The printed coil spans about 300 pixels. Retain the head in profile, the clawed foot inside the upper arc and the broken field of scales. Clean speckling and set a 160-pixel length read from the print to 94 units on the layout circle.","ja":"紋帳の図は幅約300ピクセルです。横向きの顔、胴の上側から内へ出る爪、胴に並ぶ鱗を残します。小さな汚れを取り、原図から測った160ピクセルを94単位として割付の円に収めます。"};
 
 export default construction;
 export { construction, description };
