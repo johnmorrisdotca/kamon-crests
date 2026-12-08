@@ -2384,7 +2384,10 @@
       "status": "missing"
     },
     "19-L-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hoshi-kabuto"
+      ]
     },
     "19-L-3-3": {
       "status": "drawn",
@@ -6695,8 +6698,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 904,
-      "missing": 312,
+      "drawn": 905,
+      "missing": 311,
       "held": 80
     },
     "frames": {
@@ -6786,8 +6789,8 @@
       },
       "19": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 5,
+        "drawn": 25,
+        "missing": 4,
         "held": 3
       },
       "20": {
@@ -7118,8 +7121,8 @@
       },
       "19L": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 5,
+        "drawn": 10,
+        "missing": 4,
         "held": 2
       },
       "20R": {

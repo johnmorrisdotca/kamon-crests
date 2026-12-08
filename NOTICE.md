@@ -996,6 +996,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 
 大将烏帽子 (`taisho-eboshi`) was measured from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, first row, first column from the right, 大将えぼし), read on 2026-12-09. 1892年の紋帳43コマ（右頁、一段目、右から一列目「大将えぼし」）を2026年12月9日に読み、寸法を測りました。
 
+星兜 (`hoshi-kabuto`) was measured from [frame 19 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/19) (left page, third row, second column from the right, ほしかぶと), read on 2026-12-09. 1892年の紋帳19コマ（左頁、三段目、右から二列目「ほしかぶと」）を2026年12月9日に読み、寸法を測りました。
+
 花車雪輪 (`hanaguruma-yukiwa`) was measured from frame 41 of the 1892 crest book (left page, second row, first column from the right, 花ぐるまゆきわ).
 
 左二つ丁子巴 (`hidari-futatsu-choji-tomoe`) was measured from frame 12 of the 1892 crest book (right page, third row, second column from the right).

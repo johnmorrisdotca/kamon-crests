@@ -187,6 +187,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `hood` about | 丸い頭や折り目、結んだ紐で表す頭にかぶる布です。 | A cloth head covering shown with its rounded crown, folds or tied straps. |
 | term `eboshi-cap` | 烏帽子 (えぼし) | Court cap |
 | term `eboshi-cap` about | 折った頭と結び紐で表す、昔の帽子です。 | A traditional cap, shown with a folded crown and ties. |
+| term `kabuto-helmet` | 兜 (かぶと) | Helmet |
+| term `kabuto-helmet` about | 丸い鉢と、首を守る札の列を持つ兜です。 | An armoured helmet with a rounded bowl and rows of plates protecting the neck. |
 | term `fire-bell` | 半鐘 (はんしょう) | Fire bell |
 | term `fire-bell` about | 合図を鳴らす鐘です。吊り輪、丸い粒のある胴、広がった裾を描きます。 | A bell for sounding an alarm, shown with a hanging loop, studded panels and a flared lip. |
 | term `conical-hat` | 笠 (かさ) | Conical hat |
@@ -487,6 +489,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `kase` | 桛 (かせ) | Thread reel |
 | family `kanawa` | 金輪 (かなわ) | Metal ring |
 | family `kane` | 鐘 (かね) | Bell (temple) |
+| family `kabuto` | 兜 (かぶと) | Helmet |
 | family `kama` | 鎌 (かま) | Sickle |
 | family `kamashiki` | 釜敷 (かましき) | Pot stand |
 | family `gion-mamori` | 祇園守 (ぎおんまもり) | Gion amulet |
@@ -2499,6 +2502,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hansho` name | 半鐘 (はんしょう) | Fire bell |
 | `hansho` construction | 吊り輪と幅広い鐘を弧で描きます。首と裾を浅い白い弧で分け、胴に五つの区画を引き、丸い粒を白く残します。 | Strike the hanging loop and broad bell. Separate the collar and rim with shallow white arcs, rule the five panels and leave the round studs white. |
 | `hansho` source, place | 右頁、三段目、右から四列目「はんしやう」（寸法を測り、コンパスと定規で描いたもの） | right page, row 3, fourth column from the right: はんしやう (measured, and drawn with compass and ruler) |
+| `hoshi-kabuto` name | 星兜 (ほしかぶと) | Star-studded helmet |
+| `hoshi-kabuto` construction | 丸い鉢には五列の鋲を並べます。鉢の後ろに左右へ広がる二本の角を立て、両脇の折り返しは中を白く残します。鉢の下では放射状の札を三段に広げ、札の間にすき間を残します。いちばん下の段は黒い帯で受けます。 | The rounded helmet bowl has five columns of studs. Two flaring horns stand behind it and the fold at each side is left open. Three stepped rows of radial plates spread below the bowl, with gaps between their ribs. A solid apron closes the last row. |
+| `hoshi-kabuto` note | 星は鉢の鋲です。左右の角と首を守る三段の札を左右対称にそろえました。 | The rivets are the helmet's stars. The two horns and the three protective rows are made symmetric. |
+| `hoshi-kabuto` source, place | 左頁、三段目、右から二列目「ほしかぶと」 | left page, third row, second column from the right: ほしかぶと |
 | `futatsu-kama` name | 二つ鎌 (ふたつかま) | Two opposed sickles |
 | `futatsu-kama` construction | 二本の鎌を半回転ずつ向かい合わせ、中央にひし形のすき間を残します。弧を描く刃は、相手の丸い柄の後ろを通ります。 | Two sickles turn half a circle apart to enclose a diamond-shaped opening. Each crescent passes behind the other sickle's rounded handle. |
 | `futatsu-kama` source, place | 右頁、二段目、右から一列目「二ッ鎌」 | right page, second row, first column from the right: 二ッ鎌 |

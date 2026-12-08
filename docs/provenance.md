@@ -7299,6 +7299,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 101 guides, 2 shapes, 143 steps.
 
+## Star-studded helmet · 星兜 (`hoshi-kabuto`)
+
+The rounded helmet bowl has five columns of studs. Two flaring horns stand behind it and the fold at each side is left open. Three stepped rows of radial plates spread below the bowl, with gaps between their ribs. A solid apron closes the last row.
+
+丸い鉢には五列の鋲を並べます。鉢の後ろに左右へ広がる二本の角を立て、両脇の折り返しは中を白く残します。鉢の下では放射状の札を三段に広げ、札の間にすき間を残します。いちばん下の段は黒い帯で受けます。
+
+Note: The rivets are the helmet's stars. The two horns and the three protective rows are made symmetric. (星は鉢の鋲です。左右の角と首を守る三段の札を左右対称にそろえました。)
+
+Measured: Frame 19, in the native crop. The bowl rises to about crop y = 51 and its foot to y = 140. The two horn tips differ by 5 to 9 pixels and are paired about x = 174 in the drawing. The bottoms of the three neck rows lie at y = 172, 204 and 239. The plate gaps have a chosen width of 4 pixels, and the rivet holes a radius of 4.1 pixels, based on the irregular printed cutouts. The curling marks on the horns are separate 4-pixel gaps. The apron reaches y = 270 and the drawing uses 0.532 page units to a pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, left page, third row, second column from the right: ほしかぶと (左頁、三段目、右から二列目「ほしかぶと」); public domain (保護期間満了); read 2026-12-09.
+
+197 guides, 10 shapes, 249 steps.
+
 ## Two opposed sickles · 二つ鎌 (`futatsu-kama`)
 
 Two sickles turn half a circle apart to enclose a diamond-shaped opening. Each crescent passes behind the other sickle's rounded handle.

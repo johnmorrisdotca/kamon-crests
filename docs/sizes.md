@@ -133,6 +133,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `hako-ogi` | 12027 | many fine details |
 | `ogi-cho` | 7243 | many fine details |
 | `akita-hana-ogi` | 9383 | many fine details |
+| `hoshi-kabuto` | 11084 | many fine details |
 | `gunbai-uchiwa` | 8664 | many fine details |
 | `chuwa-ni-tachi-fukuro` | 16688 | many fine details |
 | `yatsu-yaguruma` | 7033 | many fine details |
