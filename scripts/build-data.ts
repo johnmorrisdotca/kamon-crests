@@ -179,7 +179,9 @@ export { svg };
   lines.push(`| ${numbers[def.id]} | \`${def.id}\`${def.variantSource === undefined ? "" : " *variant*"} | ${def.name.ja} | ${def.name.en} | ${place.family} | ${place.variantKind} | ${def.frame} | ${def.motifs.map((use) => `${use.motif} ×${use.count}`).join(", ")} | ${bytesOf(svg)} |`);
 }
 
-const { index: bookIndex, states: bookStates } = writeBookStates(built.map(({ def }) => ({ id: def.id, no: numbers[def.id], source: def.source, origin: def.variantSource === undefined ? "book" : "variant" })));
+const { index: bookIndex, states: bookStates, links: bookLinks } = writeBookStates(built.map(({ def }) => ({ id: def.id, no: numbers[def.id], source: def.source, origin: def.variantSource === undefined ? "book" : "variant" })));
+if (bookLinks.unmatched.length > 0) throw new Error(`Crests from the book whose source is not a cell of the index: ${bookLinks.unmatched.join(", ")}`);
+console.log(`book index: ${bookLinks.cells.size} cells linked to ${[...bookLinks.cells.values()].flat().length} crests from the book; ${bookLinks.shared.length} cells cited by more than one.`);
 writeCountDocuments(records, MOTIFS);
 
 const ids = built.map(({ def }) => def.id);

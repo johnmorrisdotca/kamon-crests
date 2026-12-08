@@ -70,12 +70,41 @@ export function bookStates(index, catalogue, heldCells) {
   return { cells, counts: { totals, frames, pages } };
 }
 
+/** The crests from the book, by the cell each cites: `cells` (cell key to ids, lowest number first), `unmatched` (a crest whose cell is not in the index), `shared` (a cell two or more cite). */
+export function bookLinks(index, catalogue) {
+  const indexed = new Set(index.map(bookCellKey));
+  const cells = new Map();
+  const unmatched = [];
+  for (const record of [...catalogue].filter((one) => one.origin !== "variant").sort((a, b) => a.no - b.no)) {
+    const location = bookSourceCell(record.source);
+    const key = location === null ? null : bookCellKey(location);
+    if (key === null || !indexed.has(key)) unmatched.push(record.id);
+    else if (cells.has(key)) cells.get(key).push(record.id);
+    else cells.set(key, [record.id]);
+  }
+  return { cells, unmatched, shared: [...cells].filter(([, ids]) => ids.length > 1) };
+}
+
+// One cell to a line, as the file is kept.
+const indexLine = (cell) => "  {" + Object.entries(cell).map(([name, value]) => `"${name}": ${JSON.stringify(value)}`).join(", ") + "}";
+
+/** The index as it is kept, each cell's `ourId` set to the first crest from the book that cites it, or null. */
+export function bookIndexText(index, catalogue) {
+  const { cells } = bookLinks(index, catalogue);
+  const linked = index.map((cell) => ({ ...cell, ourId: cells.get(bookCellKey(cell))?.[0] ?? null }));
+
+  return { linked, text: "[\n" + linked.map(indexLine).join(",\n") + "\n]\n" };
+}
+
 export function writeBookStates(catalogue) {
-  const index = readBookFile("book-1892.json");
   const heldCells = readBookFile("book-1892-holds.json");
+  const stored = readBookFile("book-1892.json");
+  const links = bookLinks(stored, catalogue);
+  const { linked: index, text } = bookIndexText(stored, catalogue);
+  writeFileSync(bookFile("book-1892.json"), text);
   const states = bookStates(index, catalogue, heldCells);
   writeFileSync(bookFile("book-1892-states.json"), JSON.stringify(states, null, 2) + "\n");
-  return { index, states };
+  return { index, states, links };
 }
 
 export function bookData(index, manifest, familyLabels, states, coverage = []) {
