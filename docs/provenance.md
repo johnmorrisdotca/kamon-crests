@@ -660,6 +660,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 90 guides, 8 shapes, 150 steps.
 
+## Wild geese and plum · 雁金梅 (`karigane-ume`)
+
+Five broad plum petals surround a round heart. A wild goose with a pointed beak and a small white eye peeks through each gap.
+
+丸い中心を幅広い梅の花びら五枚で囲みます。花びらの間から、とがったくちばしと小さな白い目を持つ雁がのぞきます。
+
+Note: Set the uneven printed petals and birds at equal 72° intervals. Leave a single white gap where a bird passes behind the petals. (紋帳で位置のずれている花びらと雁を、それぞれ72度ずつ回してそろえます。花びらが雁に重なるところは、白いすき間を一本残します。)
+
+Measured: At .60 units per print pixel, the petal shoulders are about 66 units across, with the crown at a radius of 93 and the heart at 12.9. A single stamen reaches about 36 units from the centre in each petal. The beak, eye, neck and pointed wings are measured from the upper-right bird in this cell.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, first row, first column from the right: 雁金むめ (右頁、一段目、右から一列目「雁金むめ」); public domain (保護期間満了); read 2026-12-09.
+
+31 guides, 11 shapes, 58 steps.
+
 ## Sword plum bowl · 剣梅鉢 (`ken-umebachi`)
 
 A small disc in the middle and five equal discs on a circle round it, the first straight up. A stalk is ruled from the middle to each disc, and stops a white line short of both. Between each pair of discs lies a sword: it begins narrow beside the middle disc and is ruled out to where it comes nearest the two discs, then follows a circle round each disc, a little outside it, as far as a circle struck from the centre, and from those two shoulders it is ruled to a point. One disc with its stalk and one sword are struck, and each is stepped round the centre by fifths of a turn until there are five.

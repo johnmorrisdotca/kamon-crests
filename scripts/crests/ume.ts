@@ -16,6 +16,7 @@ import { youkenUmebachiBuild } from "./drawn/youken-umebachi.ts";
 import { kaoiMukoUmeBuild } from "./drawn/kaoi-muko-ume.ts";
 import { umeZuruBuild } from "./drawn/ume-zuru.ts";
 import { umeEdaMaruBuild } from "./drawn/ume-eda-maru.ts";
+import { kariganeUmeBuild } from "./drawn/karigane-ume.ts";
 
 export const yaeUme = defineCrest({
   id: "yae-ume",
@@ -289,6 +290,28 @@ export const umeEdaMaru = defineCrest({
   measured: "The frame 25 crop was centred at (172, 147), with .59 units per pixel. The curved trunk has outer and inner radii of 92.5 and 87 units. The two front-facing flowers are centred at (140, 210) and (212, 216) print pixels, with outer reaches of about 34 and 29 units; thirteen stamens show on the front flower. The side flower, buds and unequal branches follow the same cell.",
   source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, third row, third column from the right: 梅えだ丸", ja: "右頁、三段目、右から三列目「梅えだ丸」" }, read: "2026-12-09", measured: true },
   build: umeEdaMaruBuild,
+});
+
+export const kariganeUme = defineCrest({
+  id: "karigane-ume",
+  name: { en: "Wild geese and plum", ja: "雁金梅" },
+  reading: "かりがねうめ",
+  romaji: "karigane ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }, { motif: "goose", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["雁金むめ", "plum with wild geese"],
+  construction: {
+    en: "Five broad plum petals surround a round heart. A wild goose with a pointed beak and a small white eye peeks through each gap.",
+    ja: "丸い中心を幅広い梅の花びら五枚で囲みます。花びらの間から、とがったくちばしと小さな白い目を持つ雁がのぞきます。",
+  },
+  note: {
+    en: "Set the uneven printed petals and birds at equal 72° intervals. Leave a single white gap where a bird passes behind the petals.",
+    ja: "紋帳で位置のずれている花びらと雁を、それぞれ72度ずつ回してそろえます。花びらが雁に重なるところは、白いすき間を一本残します。",
+  },
+  measured: "At .60 units per print pixel, the petal shoulders are about 66 units across, with the crown at a radius of 93 and the heart at 12.9. A single stamen reaches about 36 units from the centre in each petal. The beak, eye, neck and pointed wings are measured from the upper-right bird in this cell.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, first row, first column from the right: 雁金むめ", ja: "右頁、一段目、右から一列目「雁金むめ」" }, read: "2026-12-09", measured: true },
+  build: kariganeUmeBuild,
 });
 
 export const mukoNejiUme = defineCrest({

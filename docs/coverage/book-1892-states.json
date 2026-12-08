@@ -3327,7 +3327,10 @@
       ]
     },
     "25-R-1-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "karigane-ume"
+      ]
     },
     "25-R-1-2": {
       "status": "drawn",
@@ -6898,8 +6901,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 972,
-      "missing": 258,
+      "drawn": 973,
+      "missing": 257,
       "held": 66
     },
     "frames": {
@@ -7025,8 +7028,8 @@
       },
       "25": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 6,
+        "drawn": 26,
+        "missing": 5,
         "held": 1
       },
       "26": {
@@ -7387,8 +7390,8 @@
       },
       "25R": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 4,
+        "drawn": 12,
+        "missing": 3,
         "held": 1
       },
       "25L": {
