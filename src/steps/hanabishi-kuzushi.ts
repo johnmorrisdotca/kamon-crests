@@ -31,7 +31,7 @@ const construction: Construction = { guides, shapes, steps: stepsOf(guides, shap
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Two arcs meet at each shoulder. Follow these same circles inward for the two sides of the little pointed eye. Reflect the curved points and shoulders about the upright and level axes.","ja":"肩の境で二つの弧を交わらせます。同じ二つの円を内側へたどると、先のとがった小さな目になります。上下と左右の軸で形を写し、ふくらみと肩をそろえます。"};
+const description: { en: string; ja: string } = {"en":"Two arcs meet at each shoulder. Follow these same circles inward for the two sides of the little pointed eye. Reflect the curved points and shoulders about the upright and level axes.","ja":"肩ごとに二つの弧が交わります。同じ二つの円を内側へたどると、先のとがった小さな目になります。縦と横の軸で形を写し、ふくらみと肩をそろえます。"};
 
 export default construction;
 export { construction, description };

@@ -31,7 +31,7 @@ const construction: Construction = { guides, shapes, steps: stepsOf(guides, shap
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"The well frame, stood on its corner, inside a ring about a tenth of the diameter thick.","ja":"角で立てた井桁を、直径の約10分の1の太さの輪の中に収めます。"};
+const description: { en: string; ja: string } = {"en":"The stepped well frame, wider than it is tall, inside a ring about a tenth of the diameter thick.","ja":"横が縦より長い段のある井桁を、直径の約10分の1の太さの輪の中に収めます。"};
 
 export default construction;
 export { construction, description };

@@ -35,8 +35,8 @@ export const kakuKase = defineCrest({
   },
   measured: "Frame 16, right r1c4. From the centre of the print, the outer corners are about 111–116 pixels out and the inner corners 76–83. The cross is about 34–38 pixels wide, and the end bars are 147–157 pixels long, extending from about 116 to 150 pixels out.",
   note: {
-    en: "The printed cross and T-shaped stems stop at the diamond's outline. We represent those joins with a chosen 1.4-unit gap across each diagonal edge. We average the four ends and square the diamond: its corners are at 66 and 46, the cross and stems are 21 wide, and the horizontal end bar is 86 wide, from 69.5 to 85 out. The same bar is laid out in all four directions, with its corners reaching the package's 96-unit layout circle after scaling.",
-    ja: "紋帳では中心から菱の外側の角まで約111〜116画素、内側の角まで約76〜83画素です。十字の幅は約34〜38画素で、先の横木は長さ約147〜157画素、中心から約116〜150画素の範囲にあります。十字と丁字の柄が菱の縁で止まるところには、白いすき間を1.4取ります。菱を正方形にそろえ、中心から外の角まで66、内の角まで46、十字と柄の幅を21としました。横木は幅86で、中心から69.5〜85の位置に四方同じ形で置きます。最後に横木の角が半径96の補助円に届く大きさにします。",
+    en: "The printed cross and T-shaped stems stop at the diamond's outline. We represent those joins with a 1.4-unit white gap, a width chosen from the print's line rather than the package's 1.6 hair weight, across each diagonal edge. The print's upright end bars are a little thinner and shorter than its level ones; we average the four ends and square the diamond: its corners are at 66 and 46, the cross and stems are 21 wide, and the horizontal end bar is 86 wide, from 69.5 to 85 out. The same bar is laid out in all four directions, with its corners reaching the package's 96-unit layout circle after scaling.",
+    ja: "紋帳では中心から菱の外側の角まで約111〜116ピクセル、内側の角まで約76〜83ピクセルです。十字の幅は約34〜38ピクセルで、先の横木は長さ約147〜157ピクセル、中心から約116〜150ピクセルの範囲にあります。十字と丁字の柄が菱の縁で止まるところは、幅1.4と決めた白いすき間で表します。紋帳では縦の先の横木は横のものより少し細く短いのですが、四つの先を平均して菱を正方形にそろえ、中心から外の角まで66、内の角まで46、十字と柄の幅を21としました。横木は幅86で、中心から69.5〜85の位置に四方同じ形で置きます。最後に横木の角が半径96の外円に届く大きさにします。",
   },
   source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "right page, first row, fourth column from the right: 角かせ", ja: "右頁、一段目、右から四列目「角かせ」" }, read: "2026-12-08", measured: true },
   build: kakuKaseBuild,

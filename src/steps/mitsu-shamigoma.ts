@@ -31,7 +31,7 @@ const construction: Construction = { guides, shapes, steps: stepsOf(guides, shap
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Set a shallow bridge just above two mirrored bridges. The inner curves of the lower pair meet at the foot, leaving a wide opening tapering to a point. Each bridge has a round hole and three short notches at the top.","ja":"背の低い駒を、左右対称に並べた二つの駒の上に置きます。下の二つの内側の弧は足元で出会い、上に広く、下にとがった空きができます。どの駒にも丸い穴が一つあり、上の辺には短い切れ込みが三つあります。"};
+const description: { en: string; ja: string } = {"en":"Set a shallow bridge just above two mirrored bridges. The inner curves of the lower pair meet at the foot, leaving a wide opening tapering to a point. Each bridge has a round hole and three short notches at the top.","ja":"背の低い駒を、左右対称に並べた二つの駒のすぐ上に置きます。下の二つの内側の弧は足元で出会い、上が広く下がとがった空きができます。どの駒にも丸い穴が一つあり、上の辺には短い切れ込みが三つあります。"};
 
 export default construction;
 export { construction, description };

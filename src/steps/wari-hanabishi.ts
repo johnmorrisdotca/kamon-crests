@@ -31,7 +31,7 @@ const construction: Construction = { guides, shapes, steps: stepsOf(guides, shap
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Set a half flower at each of the upright corners of the lozenge. The two inward petals nearly meet at their round tips. In each half, fine slanting gaps divide the middle petal from its two side petals. The side petals' scalloped edges run out to the lozenge's tips.","ja":"菱の上下の角に半分の花を一つずつ置きます。内向きの花びらは丸い先どうしが近づきます。斜めの細いすき間で中央の花びらを左右の花びらと分けます。左右の花びらの内側は丸く波打ち、菱の左右の角まで届きます。"};
+const description: { en: string; ja: string } = {"en":"Set a half flower at each of the upright corners of the lozenge. The two inward petals nearly meet at their round tips. In each half, fine slanting gaps divide the middle petal from its two side petals. The side petals' scalloped edges run out to the lozenge's tips.","ja":"菱の上下の角に半分の花を一つずつ置きます。内向きの花びらは丸い先どうしが近づきます。それぞれの花で、斜めの細いすき間が中央の花びらを左右の花びらと分けます。左右の花びらの内側は丸く波打ち、菱の左右の角まで届きます。"};
 
 export default construction;
 export { construction, description };

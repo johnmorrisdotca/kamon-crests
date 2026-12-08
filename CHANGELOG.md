@@ -14,7 +14,7 @@ All notable changes to this project are written here. The format follows
 
 - **花菱崩し (`hanabishi-kuzushi`) is redrawn from frame 8** of the 1892 crest book. Its four pointed eyes now meet the outer curves at the shoulder crossings.
 
-- **割り花菱 (`wari-hanabishi`) is redrawn from frame 9** of the 1892 crest book. Fine divisions separate the side petals from the middle lobes, and curved closures carry the side petals out to the corners.
+- **割り花菱 (`wari-hanabishi`) is redrawn from frame 9** of the 1892 crest book. The lozenge is levelled, the side petals' inner edges now curve out to the corners in two arcs, and the middle petal is a three-lobed shape.
 
 - **三つ三味駒 (`mitsu-shamigoma`) is redrawn from frame 33** of the 1892 crest book. The lower pair meets at the foot, with a broad pointed opening between the two bridges.
 

@@ -718,8 +718,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 つなぎ三つ引両 (`tsunagi-mitsu-hikiryo`) was measured from frame 43 of the 1892 crest book (left page, second row, fourth column from the right).
 剣四つ星 (`ken-yotsu-boshi`) was measured from frame 10 of the 1892 crest book (right page, first row, first column from the right).
 糸輪に結び万字 (`itowa-ni-musubi-manji`) was measured from frame 30 of the 1892 crest book (right page, third row, first column from the right).
-花菱崩し (`hanabishi-kuzushi`) was redrawn from frame 8 of the 1892 crest book (left page, second row, second column from the right: 花びし崩, gloss くづし), read again on 2026-12-08.
-
+花菱崩し (`hanabishi-kuzushi`) was measured from frame 8 of the 1892 crest book (left page, second row, second column from the right: 花びし崩, gloss くづし), read again on 2026-12-08.
 割り花菱 (`wari-hanabishi`) was measured from frame 9 of the 1892 crest book (right page, first row, second column from the right: ワリ花びし), read again on 2026-12-08 for the redraw.
 五つ金輪 (`itsutsu-kanawa`) was measured from frame 16 of the 1892 crest book (left page, third row, second column from the right).
 琴柱に爪 (`kotoji-ni-tsume`) was measured from frame 33 of the 1892 crest book (right page, fourth row, fourth column from the right).

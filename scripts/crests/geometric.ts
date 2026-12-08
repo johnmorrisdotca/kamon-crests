@@ -287,8 +287,8 @@ export const igeta = defineCrest({
   },
   measured: "Frame 6, right page, first row, third column. The printed frame spans about 315 by 254 pixels and its opening about 124 by 96. The long edges rise about 37–40°.",
   note: {
-    en: "The book's width and height give a ratio of about 1.24, and the opening takes up about 39% of the width and 38% of the height. We use exact opposite slopes of 39°, matching all four stepped ends. In the slanting grid, the inner and outer edges are 24 and 54 units from the centre and the ends are at 68, giving an opening 39% of the width and height. The farthest corners set the scale to the 96-unit layout circle.",
-    ja: "紋帳の図は横が縦の約1.24倍で、中央の空きは全体の横の約39%、縦の約38%です。斜めの辺は約37〜40度なので、左右とも39度にそろえ、四隅の段も同じ形にしました。斜めの目盛りで中心から材の内側まで24、外側まで54、端まで68とし、空きは全体の横・縦とも約39%です。最も外側の角が半径96の補助円に届く大きさにします。",
+    en: "The book's width and height give a ratio of about 1.24, and the opening takes up about 39% of the width and 38% of the height. We use exact opposite slopes of 39°, making the four ends the same. In the slanting grid, the inner and outer edges are 24 and 54 units from the centre and the ends are at 68, giving an opening about 40% of the width and of the height as built (75.2 of 189.6 and 61 of 153.4), a little squarer than the print's 39% and 38%. The rail width of 30 slanting units, the 14-unit end step and the 39° slope are chosen to fit the print's 315 by 254 pixels and its 124 by 96 opening, not read as printed figures. The farthest corners set the scale to the 96-unit layout circle.",
+    ja: "紋帳の図は横が縦の約1.24倍で、中央の空きは全体の横の約39%、縦の約38%です。斜めの辺は約37〜40度なので、左右とも39度にそろえ、四隅の段も同じ形にしました。斜めの目盛りで中心から材の内側まで24、外側まで54、端まで68とし、空きは作図では全体の横・縦とも約40%（189.6のうち75.2、153.4のうち61）で、紋帳の約39%・38%より少し正方形に近くなります。材の幅30、端の段14、傾き39度は、紋帳の図の約315×254ピクセルと、中央の空き約124×96に合わせて決めた値で、紋帳に印刷された数字ではありません。最も外側の角が半径96の外円に届く大きさにします。",
   },
   source: { ...SHINSEN_MONCHO, frame: 6, place: { en: "right page, first row, third column from the right: 井げた", ja: "右頁、一段目、右から三列目「井げた」" }, read: "2026-12-08", measured: true },
   build(c) {
@@ -299,8 +299,8 @@ export const igeta = defineCrest({
 export const maruNiIgeta = defineCrest({
   id: "maru-ni-igeta",
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: frame 6 has no plain well frame in a ring, and its 丸に組合いげた (right page, fourth row, third column: interlaced well frames in a ring) is another crest. Its well frame is the package's 井桁 igeta, whose cell is frame 6, right page, first row, third column (井げた), set in the package's medium ring (rule 6). The farthest corners reach the ring's inner clearance.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。6コマの右頁、四段目、右から三列目の「丸に組合いげた」は別の紋です。右頁、一段目、右から三列目の「井げた」から描いた井桁を、このパッケージの中輪（ルール6）に入れます。最も外側の角が輪の内側の白いすき間に届きます。",
+    en: "No cell of its own in the 1892 crest book: frame 6 has no plain well frame in a ring, and its 丸に組合いげた (right page, fourth row, third column: interlaced well frames in a ring) is another crest. Its well frame is the package's 井桁 igeta, whose cell is frame 6, right page, first row, third column (井げた), set in the package's medium ring (rule 6). In the plain drawing the farthest points are the four side corners, 96 from the centre; here they stand 75.7 out, 3.5 inside the ring's white (ring radii 96 and 79.2), and the top and bottom corners 61.6.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。6コマには輪に入った井桁だけの図がなく、同じ6コマの右頁、四段目、右から三列目の「丸に組合いげた」は別の紋です。このパッケージの「井桁」（6コマ、右頁、一段目、右から三列目「井げた」）をそのまま、このパッケージの中輪（ルール6）に入れます。輪のない絵でいちばん遠いのは左右の四つの角で、中心から96です。ここでは中心から75.7、輪の内側の白（輪の半径は96と79.2）の3.5手前に来ます。上下の角は61.6です。",
   },
   name: { en: "Well frame in a circle", ja: "丸に井桁" },
   reading: "まるにいげた",
@@ -310,8 +310,8 @@ export const maruNiIgeta = defineCrest({
   families: [],
   aliases: ["igeta ring"],
   construction: {
-    en: "The well frame, stood on its corner, inside a ring about a tenth of the diameter thick.",
-    ja: "角で立てた井桁を、直径の約10分の1の太さの輪の中に収めます。",
+    en: "The stepped well frame, wider than it is tall, inside a ring about a tenth of the diameter thick.",
+    ja: "横が縦より長い段のある井桁を、直径の約10分の1の太さの輪の中に収めます。",
   },
   build(c) {
     const inner = c.ring("ring-medium");
