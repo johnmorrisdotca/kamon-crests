@@ -79,6 +79,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `oak` about | 長く切れ込みのある葉の木で、その葉は神に供える食物を包むのに使われました。 | A tree whose long lobed leaves wrapped food offered to the gods. |
 | term `bamboo-grass` | 笹 (ささ) | Bamboo grass |
 | term `bamboo-grass` about | 細長い葉をつける丈の低い竹で、葉の房として描かれます。 | Low bamboo with long narrow leaves, shown as a spray. |
+| term `daikon` | 大根 (だいこん) | Daikon radish |
+| term `daikon` about | 葉と先のとがった根で表す大根です。 | A long radish shown with its leafy crown and pointed root. |
 | term `dianthus` | 撫子 (なでしこ) | Pink (dianthus) |
 | term `dianthus` about | 細かい刻みのある幅広い花びらを五枚持つ花です。 | A flower with five broad, finely toothed petals. |
 | term `china-pink` | 石竹 (せきちく) | China pink |
@@ -419,6 +421,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `sugi` | 杉 (すぎ) | Cedar |
 | family `sumire` | 菫 (すみれ) | Violet |
 | family `sekichiku` | 石竹 (せきちく) | China pink |
+| family `daikon` | 大根 (だいこん) | Radish (daikon) |
 | family `tachibana` | 橘 (たちばな) | Tachibana citrus |
 | family `cha-no-mi` | 茶の実 (ちゃのみ) | Tea fruit |
 | family `choji` | 丁子 (ちょうじ) | Clove |
@@ -1349,6 +1352,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `nozoki-sekichiku` name | 覗き石竹 (のぞきせきちく) | Peeping China pink |
 | `nozoki-sekichiku` construction | 輪の底に見える花芯から、縁に刻みのある花びらを三枚立てます。長い白い筋を花びらに向けて扇状に広げます。 | Three toothed petals rise from part of a flower heart at the foot of a circle. Long white veins fan upwards into the petals. |
 | `nozoki-sekichiku` source, place | 右頁、四段目、右から四列目「のぞき石竹」 | right page, fourth row, fourth column from the right: のぞき石竹 |
+| `wari-daikon` name | 割り大根 (わりだいこん) | Split daikon |
+| `wari-daikon` construction | 下半分を二つの細長い根が囲み、肩は外へ開き、下の先は少し離れます。根は左右対称です。その上の葉脈は左右で弧が異なり、上端には先のとがった葉が広がります。紋帳の葉の部分は黒くぬり、葉脈を白いすき間で表します。 | Two tapered roots sweep round the lower half, their shoulders opening outward and their tips almost meeting. The roots are exact mirror images. Above them the left and right leaf veins follow different curves, with a pointed blade spreading at the top. The printed foliage is read as a solid crown parted by white veins. |
+| `wari-daikon` note | 二つの根は左右対称です。葉脈の弧は紋帳の図に合わせ、左右を別々に描きます。 | The two roots are mirrored. The curved leaf veins keep the uneven layout of the print. |
+| `wari-daikon` source, place | 左頁、三段目、右から四列目「ワリだいこん」 | left page, third row, fourth column from the right: ワリだいこん |
 | `tachibana` name | 橘 (たちばな) | Tachibana orange |
 | `tachibana` construction | 丸い実の上に尖った葉を一枚立て、左右に一枚ずつ、下にも二枚の葉を置きます。茎からは、下の葉へ短い枝を一本ずつ出します。実は一つの円で、肩は、内側で接する小さな円を左右に一つずつ使って作ります。へたから七つの房が扇のように広がり、房を分ける白い線はどれも円の弧です。実の下のほうには、白いしずく形を三つ入れます。葉はどれも円が重なる部分で、中に白い葉脈を入れ、実が上に重なるところは白い線の幅だけ切り取ります。右側の葉を先に作図し、左側の葉はその場で作図します。 | A round fruit, a pointed leaf standing above it, a leaf to each side, two leaves below and a stem with a twig to each of them. The fruit is a circle with two smaller circles for its shoulders, each touching it from inside. Seven segments fan from the calyx, parted by white lines that are arcs of circles, and three white drops stand at its foot. Each leaf is the space its circles share, with a white midrib, cut back by a white line where the fruit lies over it. The leaves on the right are built in full, and those on the left where they stand. |
 | `tachibana` source, place | 左頁、三段目、右から三列目「たちばな」（寸法を測り、コンパスと定規で描いたもの） | left page, third row, third column counted from the right: たちばな (measured, and drawn with compass and ruler) |

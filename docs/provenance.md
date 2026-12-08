@@ -2975,6 +2975,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 66 guides, 3 shapes, 87 steps.
 
+## Split daikon · 割り大根 (`wari-daikon`)
+
+Two tapered roots sweep round the lower half, their shoulders opening outward and their tips almost meeting. The roots are exact mirror images. Above them the left and right leaf veins follow different curves, with a pointed blade spreading at the top. The printed foliage is read as a solid crown parted by white veins.
+
+下半分を二つの細長い根が囲み、肩は外へ開き、下の先は少し離れます。根は左右対称です。その上の葉脈は左右で弧が異なり、上端には先のとがった葉が広がります。紋帳の葉の部分は黒くぬり、葉脈を白いすき間で表します。
+
+Note: The two roots are mirrored. The curved leaf veins keep the uneven layout of the print. (二つの根は左右対称です。葉脈の弧は紋帳の図に合わせ、左右を別々に描きます。)
+
+Measured: Frame 20 at the centres of the ink lines. The crescent-shaped roots meet near crop (175, 314) and are about 306 pixels apart at their shoulders, crop y = 151 to 156. The drawing centres their lower points on either side of a 4-pixel slit and uses matching roots, with a 5-pixel separation below the leaf crown at the shoulders. The left and right foliage spreads are read independently. The ordinary vein gaps are 4 pixels and the taller central vein is 4.5 pixels, where the print varies from about 3 to 5. The drawing uses 0.603 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, third row, fourth column from the right: ワリだいこん (左頁、三段目、右から四列目「ワリだいこん」); public domain (保護期間満了); read 2026-12-09.
+
+209 guides, 3 shapes, 334 steps.
+
 ## Tachibana orange · 橘 (`tachibana`)
 
 A round fruit, a pointed leaf standing above it, a leaf to each side, two leaves below and a stem with a twig to each of them. The fruit is a circle with two smaller circles for its shoulders, each touching it from inside. Seven segments fan from the calyx, parted by white lines that are arcs of circles, and three white drops stand at its foot. Each leaf is the space its circles share, with a white midrib, cut back by a white line where the fruit lies over it. The leaves on the right are built in full, and those on the left where they stand.

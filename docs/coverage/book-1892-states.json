@@ -2561,7 +2561,10 @@
       ]
     },
     "20-L-3-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "wari-daikon"
+      ]
     },
     "20-L-4-1": {
       "status": "missing"
@@ -6683,8 +6686,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 900,
-      "missing": 316,
+      "drawn": 901,
+      "missing": 315,
       "held": 80
     },
     "frames": {
@@ -6780,8 +6783,8 @@
       },
       "20": {
         "cells": 32,
-        "drawn": 21,
-        "missing": 11,
+        "drawn": 22,
+        "missing": 10,
         "held": 0
       },
       "21": {
@@ -7118,8 +7121,8 @@
       },
       "20L": {
         "cells": 16,
-        "drawn": 5,
-        "missing": 11,
+        "drawn": 6,
+        "missing": 10,
         "held": 0
       },
       "21R": {

@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **割り大根 (`wari-daikon`)**, the first daikon crest, drawn from frame 20 of the 1892 crest book, with paired roots below a crown of leaves. 1892年の紋帳の20コマから、葉の下で二つの根が向かい合う割り大根を描きました。
+
 - **軍配団扇 (`gunbai-uchiwa`)**, the first war-fan crest, drawn from frame 26 of the 1892 crest book. 1892年の紋帳の26コマから、軍配の系統で最初の紋を描きました。
 
 - **蔓団扇 (`tsuru-uchiwa`)**, the round fan with a two-leaf vine from frame 26 of the 1892 crest book. 1892年の紋帳の26コマから、二枚の葉のついた蔓を地紙に描いた団扇を加えました。
