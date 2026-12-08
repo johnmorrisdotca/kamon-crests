@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **竜の丸（正面） (`ryu-no-maru-frame-13`)** 竜の丸の正面の図を紋帳13コマから追加。 / Front-facing dragon from frame 13 of the 1892 book.
+
 - **竜の丸 (`ryu-no-maru`)** 竜の丸を紋帳14コマの横顔の図から追加。 / Profile dragon from frame 14 of the 1892 book.
 
 - **雨竜の丸 (`amaryo-no-maru`)** を紋帳14コマから追加。竜の丸まりとたてがみを写し、竜の読みでも検索できます。 / Rain dragon in a circle, from frame 14 of the 1892 book. Dragon readings also find it.

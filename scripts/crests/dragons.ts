@@ -1,6 +1,7 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { amaryoNoMaruBuild } from "./traced/amaryo-no-maru.ts";
 import { ryuNoMaruBuild } from "./traced/ryu-no-maru.ts";
+import { ryuNoMaruFrame13Build } from "./traced/ryu-no-maru-frame-13.ts";
 import type { CrestDef } from "./types.ts";
 
 export const amaryoNoMaru: CrestDef = {
@@ -51,4 +52,27 @@ export const ryuNoMaru: CrestDef = {
     vectorised: true,
   },
   build: ryuNoMaruBuild,
+};
+
+export const ryuNoMaruFrame13: CrestDef = {
+  id: "ryu-no-maru-frame-13",
+  name: { en: "Front-facing dragon in a circle", ja: "竜の丸（正面）" },
+  reading: "りゅうのまる",
+  romaji: "ryū no maru",
+  frame: "none",
+  motifs: [{ motif: "dragon", count: 1, arrangement: "single" }],
+  families: [],
+  construction: {
+    en: "The print is about 309 pixels wide and 283 high. Keep the frontal eyes, horns and broad belly segments distinct from the flanking scales. Clean detached ink flecks and set 157 pixels to 94 units.",
+    ja: "紋帳の図は幅約309ピクセル、高さ約283ピクセルです。正面を向く顔と角、幅の広い腹の節、両側の鱗をそれぞれ残します。小さな汚れを取り、原図の157ピクセルを94単位としました。",
+  },
+  note: { en: "The face looks forward.", ja: "竜の正面の顔です。" },
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 13,
+    place: { en: "left page, fourth row, fourth column from the right: 龍の丸", ja: "左頁四段目右から四列目「龍の丸」" },
+    read: "2026-12-09",
+    vectorised: true,
+  },
+  build: ryuNoMaruFrame13Build,
 };

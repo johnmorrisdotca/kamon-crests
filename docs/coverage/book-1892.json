@@ -270,7 +270,7 @@
   {"frame": 13, "page": "L", "row": 4, "col": 1, "label": "五ッ輪宝", "name": "五つ輪宝", "reading": "いつつりんぽう", "family": "輪宝", "labelConfidence": "sure", "ourId": null},
   {"frame": 13, "page": "L", "row": 4, "col": 2, "label": "輪宝", "name": "輪宝", "reading": "りんぽう", "family": "輪宝", "labelConfidence": "sure", "ourId": null},
   {"frame": 13, "page": "L", "row": 4, "col": 3, "label": "三ッ並びりんこ", "name": "三つ並び輪鼓", "reading": "みつならびりんご", "family": "鼓", "labelConfidence": "sure", "ourId": null},
-  {"frame": 13, "page": "L", "row": 4, "col": 4, "label": "竜の丸", "name": "竜の丸", "reading": "りゅうのまる", "family": "龍", "labelConfidence": "sure", "ourId": null},
+  {"frame": 13, "page": "L", "row": 4, "col": 4, "label": "龍の丸", "name": "竜の丸（正面）", "reading": "りゅうのまる", "family": "龍", "labelConfidence": "sure", "ourId": null},
   {"frame": 14, "page": "R", "row": 1, "col": 1, "label": "いれちがひ雨りやう", "name": "入れ違い雨竜", "reading": "いれちがいあまりょう", "family": "龍", "labelConfidence": "likely", "ourId": null},
   {"frame": 14, "page": "R", "row": 1, "col": 2, "label": "りやう三ッけんニ一の字", "name": "竜三つ剣に一の字", "reading": "りょうみつけんにいちのじ", "family": "龍", "labelConfidence": "likely", "ourId": null},
   {"frame": 14, "page": "R", "row": 1, "col": 3, "label": "糸におもだか", "name": "糸輪に沢瀉", "reading": "いとわにおもだか", "family": "沢瀉", "labelConfidence": "sure", "ourId": "itowa-ni-omodaka"},
