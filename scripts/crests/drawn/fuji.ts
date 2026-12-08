@@ -1,7 +1,7 @@
 // Wisteria from the labelled 1892 crest book, with y up in the drawing frame.
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
-import { arcA, carve, circleThrough, DEG, disc, mirrored, onPage, reversed, rotated, seg, shortArc, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
+import { arcA, carve, carveWhere, circleThrough, DEG, disc, inside, mirrored, onPage, reversed, reversedRun, rotated, seg, shortArc, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Placing, Region, V } from "../../construct/compass.ts";
 import { cordBand } from "../library/cord-band.ts";
 import { fillPart, layerParts } from "../library/layers.ts";
@@ -122,6 +122,85 @@ const risingFuji = (c: Builder, height: number, breadth: number, outerCount: num
 };
 
 export const agariFujiBuild = (c: Builder): void => risingFuji(c, 7, 21.2, 10, 8);
+
+/** The hanging flowers and braided tendrils in frame 32, right page, top row, third cell. */
+export const tsuruFujiBuild = (c: Builder): void => {
+  c.precision(4);
+  const k = 0.575;
+  const fromCell = ([x, y]: V): V => [x - 167, 155 - y];
+  const curve = (a: V, b: V, rise: number) => bow(fromCell(a), fromCell(b), rise);
+  const band = (a: V, b: V, rise: number, width: number): Region => {
+    const edge = curve(a, b, rise);
+    return edge.t === "A" ? thickArc(edge.c, edge.r, Math.min(width, 1.8 * edge.r), edge.a0, edge.a1) : thickSeg(edge.a, edge.b, width);
+  };
+  const lens = (a: V, b: V, first: number, second: number): Region => [curve(a, b, first), curve(b, a, second)];
+  const flip = (loop: Region): Region => reversedRun(loop.map(mirrored));
+  const ink = (loops: Region[], mirror = false): void => c.fill(PART, toPath(mirror ? loops.map(flip) : loops, { k }), "evenodd");
+
+  // Each measured station reaches either the white stalk or the adjoining petal. The lower flowers narrow into the turn.
+  const roots: V[] = [[237, 89], [266, 102], [281, 118], [287, 143], [286, 176], [279, 203], [265, 229], [242, 254], [211, 279], [169, 284]];
+  const rim: V[] = [[270, 43], [311, 101], [323, 142], [321, 178], [309, 219], [288, 252], [263, 280], [239, 293], [204, 303], [169, 307]];
+  const nextTo = (a: V, b: V, padding: number): V => {
+    const portion = padding / Math.hypot(b[0] - a[0], b[1] - a[1]);
+    return [a[0] + (b[0] - a[0]) * portion, a[1] + (b[1] - a[1]) * portion];
+  };
+  const outer = roots.slice(0, -1).map((start, i): Region => {
+    const root = nextTo(start, roots[i + 1], 2.1);
+    const heel = nextTo(roots[i + 1], start, 2.1);
+    const tip = nextTo(rim[i], rim[i + 1], 2.1);
+    const end = nextTo(rim[i + 1], rim[i], 2.1);
+    return [curve(root, tip, 2.8), curve(tip, end, 4.5), curve(end, heel, -2.8), curve(heel, root, 1.0)];
+  });
+  const shoulder: Region = [curve([174, 4], [268, 46], 18), curve([268, 46], [232, 89], 13), curve([232, 89], [209, 99], 4), curve([209, 99], [174, 4], -18)];
+  const inRoots: V[] = [[281, 147], [280, 172], [272, 195], [257, 220], [241, 242], [215, 263], [189, 276]];
+  const inTips: V[] = [[247, 151], [238, 177], [231, 194], [222, 213], [207, 237], [202, 252], [183, 267]];
+  const inner = inRoots.slice(0, -1).map((start, i): Region => {
+    const a = nextTo(start, inRoots[i + 1], 2.8);
+    const b = nextTo(inRoots[i + 1], start, 2.8);
+    const u = nextTo(inTips[i], inTips[i + 1], 2.8);
+    const v = nextTo(inTips[i + 1], inTips[i], 2.8);
+    return [curve(a, b, 0.7), curve(b, v, 1.1), curve(v, u, 4), curve(u, a, 1.1)];
+  });
+  const sideLeaf = lens([180, 137], [279, 119], 18, 24);
+  const sideVeins = [band([184, 134], [277, 121], -4, 3.9), ...([
+    [[198, 131], [219, 110]], [[216, 126], [240, 105]], [[236, 123], [257, 109]],
+    [[202, 130], [226, 145]], [[223, 126], [250, 145]], [[245, 123], [269, 135]],
+  ] satisfies [V, V][]).map(([a, b]) => band(a, b, 3, 3.4))];
+  const topLeaf = lens([167, 117], [167, 1], 42, 42);
+  const topVeins = [thickSeg(fromCell([167, 119]), fromCell([167, 0]), 4.2), ...([
+    [[167, 104], [198, 63]], [[167, 79], [192, 38]], [[167, 44], [181, 12]],
+  ] satisfies [V, V][]).flatMap(([a, b]) => {
+    const slit = band(a, b, -5, 3.5);
+    return [slit, flip(slit)];
+  })];
+  const sideInk = carve([sideLeaf], sideVeins).map(reversedRun);
+  const petals = [...outer, shoulder, ...inner];
+  const stalk = band([286, 147], [217, 272], 20, 7);
+  const sideClearance = lens([177, 138], [285, 118], 25, 28);
+  const topClearance = lens([167, 120], [167, -6], 46, 46);
+  const right = [...carve(petals, [sideClearance, topClearance]).map(reversedRun), ...carve([stalk], [sideClearance]).map(reversedRun), ...sideInk];
+
+  const braid = (width: number): Region[] => [
+    band([154, 140], [167, 153], -2, width), band([167, 153], [167, 197], 11, width),
+    band([167, 197], [167, 244], -11, width), band([167, 244], [192, 252], -4, width),
+    band([192, 252], [192, 240], -7.8, width),
+    ...([[167, 153], [167, 197], [167, 244], [192, 252], [192, 240]] satisfies V[]).map((p) => disc(fromCell(p), width / 2)),
+  ];
+  const vine = braid(6.4);
+  const offset = braid(13.5);
+  const joins = [disc(fromCell([167, 153]), 13), disc(fromCell([167, 244]), 13)];
+  const middle = disc(fromCell([167, 197]), 14);
+  const strand = (ribbon: Region[], margin: Region[], windows: Region[]): Region[] => carveWhere(
+    [...ribbon.flat(), ...margin.flat(), ...windows.flat()],
+    (p) => ribbon.some((part) => inside(part, p)) && !(windows.some((window) => inside(window, p)) && margin.some((part) => inside(part, p))),
+  ).map(reversedRun);
+  const tendrils = [...strand(vine, offset.map(flip), joins), ...strand(vine.map(flip), offset, [middle])];
+  c.guideCircle(C0, 96);
+  c.guideLine([100, 4], [100, 196]);
+  ink([...carve([topLeaf], topVeins).map(reversedRun), reversedRun(disc(fromCell([167, 130]), 7.4)), ...tendrils]);
+  ink(right);
+  ink(right, true);
+};
 
 /** Two hanging sprays surround the flared bridge and crown of the Shibata crest. */
 export const shibataFujiBuild = (c: Builder): void => {

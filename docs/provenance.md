@@ -4009,6 +4009,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 96 guides, 3 shapes, 182 steps.
 
+## Vine wisteria · 蔓藤 (`tsuru-fuji`)
+
+Three veined leaves sit above a pair of braided tendrils. The two racemes curl around the open centre in mirror image.
+
+筋のある三枚の葉の下で、二本のつるが編み合います。左右の花房は、白く開いた中央を対称に囲みます。
+
+Note: The two sides average the printed petals, keeping the taller upright leaf. Cuts about four print pixels wide replace the shared printed lines. (左右の花弁は版の平均にそろえ、中央の葉は高く残しました。となり合う花弁の線は、版の約4画素幅で白く抜きました。)
+
+Measured: The roughly 320 by 309 pixel cell sets the flower, leaf and tendril stations; one pixel is 0.575 page units.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, first row, third column from the right: 蔓ふぢ (右頁、一段目、右から三列目「蔓ふぢ」); public domain (保護期間満了); read 2026-12-09.
+
+165 guides, 3 shapes, 284 steps.
+
 ## Hanging wisteria in a circle · 丸に下がり藤 (`maru-ni-sagari-fuji`)
 
 The hanging wisteria scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.

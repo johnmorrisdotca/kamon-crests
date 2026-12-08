@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **蔓藤 (`tsuru-fuji`).** Veined leaves, hanging wisteria and braided tendrils from frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、葉脈のある葉、垂れた花房、編み合うつるを描きました。
+
 - **八幡鳩 (`hachiman-bato`).** A torii and two facing doves from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、鳥居と向かい合う鳩二羽を描きました。
 
 - **二本竹 (`nihon-take`).** Two unequal stalks and their leaves from frame 37 of the 1892 crest book. 1892年の紋帳の37コマから、太さの異なる竹二本と葉を描きました。

@@ -1,8 +1,30 @@
 import { RING_GAP } from "../construct/builder.ts";
 import { R } from "../construct/geo.ts";
-import { agariFujiBuild, naitoFujiBuild, hanaFujiBuild, futatsuFujiBuild, okuboFujiBuild, shibataFujiBuild, yatsuFujiBuild, musubiFujiBuild } from "./drawn/fuji.ts";
+import { agariFujiBuild, naitoFujiBuild, hanaFujiBuild, futatsuFujiBuild, okuboFujiBuild, shibataFujiBuild, yatsuFujiBuild, musubiFujiBuild, tsuruFujiBuild } from "./drawn/fuji.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
+
+export const tsuruFuji = defineCrest({
+  id: "tsuru-fuji",
+  name: { en: "Vine wisteria", ja: "蔓藤" },
+  reading: "つるふじ",
+  romaji: "tsuru fuji",
+  frame: "none",
+  motifs: [{ motif: "wisteria", count: 2, arrangement: "hanging" }],
+  families: [],
+  aliases: ["蔓ふぢ", "つるふぢ"],
+  construction: {
+    en: "Three veined leaves sit above a pair of braided tendrils. The two racemes curl around the open centre in mirror image.",
+    ja: "筋のある三枚の葉の下で、二本のつるが編み合います。左右の花房は、白く開いた中央を対称に囲みます。",
+  },
+  measured: "The roughly 320 by 309 pixel cell sets the flower, leaf and tendril stations; one pixel is 0.575 page units.",
+  note: {
+    en: "The two sides average the printed petals, keeping the taller upright leaf. Cuts about four print pixels wide replace the shared printed lines.",
+    ja: "左右の花弁は版の平均にそろえ、中央の葉は高く残しました。となり合う花弁の線は、版の約4画素幅で白く抜きました。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "right page, first row, third column from the right: 蔓ふぢ", ja: "右頁、一段目、右から三列目「蔓ふぢ」" }, read: "2026-12-09", measured: true },
+  build: tsuruFujiBuild,
+});
 
 export const agariFuji = defineCrest({
   id: "agari-fuji",

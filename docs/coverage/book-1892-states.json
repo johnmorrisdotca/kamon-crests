@@ -4413,7 +4413,10 @@
       "status": "held"
     },
     "32-R-1-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "tsuru-fuji"
+      ]
     },
     "32-R-1-4": {
       "status": "held"
@@ -6704,8 +6707,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 907,
-      "missing": 308,
+      "drawn": 908,
+      "missing": 307,
       "held": 81
     },
     "frames": {
@@ -6873,8 +6876,8 @@
       },
       "32": {
         "cells": 32,
-        "drawn": 16,
-        "missing": 9,
+        "drawn": 17,
+        "missing": 8,
         "held": 7
       },
       "33": {
@@ -7277,8 +7280,8 @@
       },
       "32R": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 3,
+        "drawn": 10,
+        "missing": 2,
         "held": 4
       },
       "32L": {

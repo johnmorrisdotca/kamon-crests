@@ -1629,6 +1629,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `shibata-fuji` name | 柴田藤 (しばたふじ) | Shibata wisteria |
 | `shibata-fuji` construction | 丸みのある葉から二つの藤の花房が垂れます。萼の下には、中央がくびれ、両端が丸く広がる棒を置きます。 | Two wisteria sprays hang from rounded leaves. Below the calyx, a narrow-waisted bar flares to rounded ends. |
 | `shibata-fuji` source, place | 右頁、二段目、右から二列目「柴田ふぢ」 | right page, second row, second column from the right: 柴田ふぢ |
+| `tsuru-fuji` name | 蔓藤 (つるふじ) | Vine wisteria |
+| `tsuru-fuji` construction | 筋のある三枚の葉の下で、二本のつるが編み合います。左右の花房は、白く開いた中央を対称に囲みます。 | Three veined leaves sit above a pair of braided tendrils. The two racemes curl around the open centre in mirror image. |
+| `tsuru-fuji` note | 左右の花弁は版の平均にそろえ、中央の葉は高く残しました。となり合う花弁の線は、版の約4画素幅で白く抜きました。 | The two sides average the printed petals, keeping the taller upright leaf. Cuts about four print pixels wide replace the shared printed lines. |
+| `tsuru-fuji` source, place | 右頁、一段目、右から三列目「蔓ふぢ」 | right page, first row, third column from the right: 蔓ふぢ |
 | `maru-ni-sagari-fuji` name | 丸に下がり藤 (まるにさがりふじ) | Hanging wisteria in a circle |
 | `maru-ni-sagari-fuji` construction | 下がり藤を縮めて、直径の約10分の1の太さの輪の中に、狭く均一な隙間を残して収めます。 | The hanging wisteria scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it. |
 | `maru-ni-sagari-fuji` source, place | 右頁、四段目、右から二列目「下り藤」 | right page, fourth row, second column counted from the right: 下り藤 |
