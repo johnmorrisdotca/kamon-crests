@@ -1183,3 +1183,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 波に燕 (`nami-ni-tsubame`) was measured from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (left page, first row, third column from the right, 浪につばめ), read on 2026-12-09. 1892年の紋帳23コマ（左頁、一段目、右から三列目「浪につばめ」）を2026年12月9日に読み、寸法を測りました。
 
 二羽鵯 (`niwa-hiyodori`) was measured from [frame 44 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/44) (right page, fourth row, fourth column from the right, 二ひきひよとり), read on 2026-12-09. 1892年の紋帳44コマ（右頁、四段目、右から四列目「二ひきひよとり」）を2026年12月9日に読み、寸法を測りました。
+
+止まり鷹 (`tomari-taka`) was measured from [frame 21 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/21) (right page, third row, fourth column from the right, とまりたか), read on 2026-12-09. 1892年の紋帳21コマ（右頁、三段目、右から四列目「とまりたか」）を2026年12月9日に読み、寸法を測りました。

@@ -5279,6 +5279,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 141 guides, 5 shapes, 180 steps.
 
+## Perched hawk · 止まり鷹 (`tomari-taka`)
+
+One pointed wing rises at the left and the wider fan opens to the right. The printed rows of small feathers are made equal within each row. The hooked beak and small eye sit lower in a white cheek. Loops of cord hang below the rocking line of the perch and two knots at its right end.
+
+左には先の尖った翼が上がり、右には幅広い羽が扇状に開きます。小さな羽は段ごとに同じ形にそろえます。白い頬の下に曲がったくちばしと小さな目を置きます。止まり木の下にひもが垂れ、右端に二つの結び目があります。
+
+Note: The hawk leans over a perch with its wings unevenly raised. Two cords loop below the perch. (鷹は翼を違う高さに広げて止まり木の上で身をかがめます。その下にひもが垂れます。)
+
+Measured: From frame 21, in crop pixels. The upright wing reaches about (144, 17); the rounded right fan runs from (170, 104) to about x = 348. The eye is near (194, 183). The perch is about x = 52–294 at y = 195–211, and the upright continues to y = 323. The back feathers follow the print's rows, with the small arcs regularised to a 7-pixel radius. The drawing uses 0.547 units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, third row, fourth column from the right: とまりたか (右頁、三段目、右から四列目「とまりたか」); public domain (保護期間満了); read 2026-12-09.
+
+343 guides, 23 shapes, 530 steps.
+
 ## Crossed hawk feathers · 違い鷹の羽 (`chigai-takanoha`)
 
 Two feathers of one size crossed at right angles at their middles, each half a right angle from upright, the one whose tip is at the upper right in front. A feather is two ruled sides and two half circles of its own width. Its shaft is two white lines along its whole length, and comes out past the quill end as a short bar. Two bars cross the feather, each three white chevrons with their points on the shaft, their arms upright and level on the page. The quill end's circle is struck twice more inside the feather, as two white arcs of down.

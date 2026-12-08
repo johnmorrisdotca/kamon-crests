@@ -157,6 +157,8 @@ export const MOTIFS: readonly MotifTerm[] = [
   m("animal", t("plover", "Plover", "千鳥", "ちどり", "chidori", "A small round shore bird, shown plump and in flight; it is drawn with waves, and its name sounds like a thousand catches.", "ふっくらと丸く、飛ぶ姿に描く、浜辺の小さな鳥です。波と組み合わせることが多く、名前は「千取り」に通じます。")),
   m("animal", t("crane", "Crane", "鶴", "つる", "tsuru", "The red-crowned crane, said to live a thousand years; a sign of long life and good fortune, most often shown with its wings raised into a circle.", "千年生きるといわれる丹頂鶴です。長生きとめでたさのしるしで、翼を上げて丸い形にした姿でよく描きます。")),
   m("animal", t("phoenix", "Phoenix", "鳳凰", "ほうおう", "hōō", "A legendary bird with a crested head and long feathers.", "頭にとさかがあり、長い羽を持つ伝説の鳥です。")),
+  m("animal", t("hawk", "Hawk", "鷹", "たか", "taka", "A bird of prey with broad wings, a hooked beak and talons.", "広い翼、曲がったくちばし、鋭い爪をもつ猛禽です。")),
+  m("object", t("perch", "Perch", "止まり木", "とまりぎ", "tomarigi", "The crosspiece and tied cord on which a hawk perches.", "鷹がとまる横木と、それに結んだひもです。")),
   m("object", t("tomoe", "Tomoe", "巴", "ともえ", "tomoe", "A comma-shaped swirl, a round head and a tail; there are many, and they turn left or right.", "丸い頭と尾を持つ勾玉形の渦で、数や向き（左・右）で呼び分けられます。")),
   m("object", t("hawk-feather", "Hawk feather", "鷹の羽", "たかのは", "taka no ha", "A feather of the hawk, the warrior's bird; shown with its quill and barbs.", "武士の鳥である鷹の羽を、羽軸と羽枝とともに描いたものです。")),
   m("object", t("sword", "Sword", "剣", "けん", "ken", "A pointed blade placed between the petals or leaves of a crest.", "家紋の花びらや葉の間に置く、先のとがった刃です。")),

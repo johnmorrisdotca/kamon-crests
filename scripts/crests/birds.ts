@@ -1,6 +1,7 @@
 import { hooBuild } from "./drawn/hoo.ts";
 import { namiNiTsubameBuild } from "./drawn/nami-ni-tsubame.ts";
 import { niwaHiyodoriBuild } from "./drawn/niwa-hiyodori.ts";
+import { tomariTakaBuild } from "./drawn/tomari-taka.ts";
 // Crests of birds: the wild goose, the plover, the crane and the sparrow.
 import { R } from "../construct/geo.ts";
 import { chidoriBuild } from "./drawn/chidori.ts";
@@ -191,4 +192,26 @@ export const niwaHiyodori = defineCrest({
   measured: "From frame 44, in crop pixels. The upright bird's head reaches y = 23 and its beak reaches x = 172. The bird at the right has its beak at (174, 152) and its tail reaches x = 335. The intervening space and the unequal positions of each bird's feet were kept. The drawing uses 0.503 units per pixel, with most ruled and arced bands 3.2–5.0 crop pixels wide.",
   source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, fourth row, fourth column from the right: 二ひきひよとり", ja: "右頁、四段目、右から四列目「二ひきひよとり」" }, read: "2026-12-09", measured: true },
   build: niwaHiyodoriBuild,
+});
+
+export const tomariTaka = defineCrest({
+  id: "tomari-taka",
+  name: { en: "Perched hawk", ja: "止まり鷹" },
+  reading: "とまりたか",
+  romaji: "tomari taka",
+  frame: "none",
+  motifs: [{ motif: "hawk", count: 1, arrangement: "single" }, { motif: "perch", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["とまりたか", "鷹", "たか", "taka", "hawk"],
+  note: {
+    en: "The hawk leans over a perch with its wings unevenly raised. Two cords loop below the perch.",
+    ja: "鷹は翼を違う高さに広げて止まり木の上で身をかがめます。その下にひもが垂れます。",
+  },
+  construction: {
+    en: "One pointed wing rises at the left and the wider fan opens to the right. The printed rows of small feathers are made equal within each row. The hooked beak and small eye sit lower in a white cheek. Loops of cord hang below the rocking line of the perch and two knots at its right end.",
+    ja: "左には先の尖った翼が上がり、右には幅広い羽が扇状に開きます。小さな羽は段ごとに同じ形にそろえます。白い頬の下に曲がったくちばしと小さな目を置きます。止まり木の下にひもが垂れ、右端に二つの結び目があります。",
+  },
+  measured: "From frame 21, in crop pixels. The upright wing reaches about (144, 17); the rounded right fan runs from (170, 104) to about x = 348. The eye is near (194, 183). The perch is about x = 52–294 at y = 195–211, and the upright continues to y = 323. The back feathers follow the print's rows, with the small arcs regularised to a 7-pixel radius. The drawing uses 0.547 units per pixel.",
+  source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "right page, third row, fourth column from the right: とまりたか", ja: "右頁、三段目、右から四列目「とまりたか」" }, read: "2026-12-09", measured: true },
+  build: tomariTakaBuild,
 });

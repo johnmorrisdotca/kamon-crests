@@ -2645,7 +2645,10 @@
       ]
     },
     "21-R-3-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "tomari-taka"
+      ]
     },
     "21-R-4-1": {
       "status": "drawn",
@@ -6722,8 +6725,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 913,
-      "missing": 303,
+      "drawn": 914,
+      "missing": 302,
       "held": 80
     },
     "frames": {
@@ -6825,8 +6828,8 @@
       },
       "21": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 9,
+        "drawn": 23,
+        "missing": 8,
         "held": 1
       },
       "22": {
@@ -7163,8 +7166,8 @@
       },
       "21R": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 4,
+        "drawn": 12,
+        "missing": 3,
         "held": 1
       },
       "21L": {

@@ -185,6 +185,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `crane` about | 千年生きるといわれる丹頂鶴です。長生きとめでたさのしるしで、翼を上げて丸い形にした姿でよく描きます。 | The red-crowned crane, said to live a thousand years; a sign of long life and good fortune, most often shown with its wings raised into a circle. |
 | term `phoenix` | 鳳凰 (ほうおう) | Phoenix |
 | term `phoenix` about | 頭にとさかがあり、長い羽を持つ伝説の鳥です。 | A legendary bird with a crested head and long feathers. |
+| term `hawk` | 鷹 (たか) | Hawk |
+| term `hawk` about | 広い翼、曲がったくちばし、鋭い爪をもつ猛禽です。 | A bird of prey with broad wings, a hooked beak and talons. |
+| term `perch` | 止まり木 (とまりぎ) | Perch |
+| term `perch` about | 鷹がとまる横木と、それに結んだひもです。 | The crosspiece and tied cord on which a hawk perches. |
 | term `tomoe` | 巴 (ともえ) | Tomoe |
 | term `tomoe` about | 丸い頭と尾を持つ勾玉形の渦で、数や向き（左・右）で呼び分けられます。 | A comma-shaped swirl, a round head and a tail; there are many, and they turn left or right. |
 | term `hawk-feather` | 鷹の羽 (たかのは) | Hawk feather |
@@ -478,6 +482,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `kame` | 亀 (かめ) | Turtle |
 | family `karigane` | 雁金 (かりがね) | Wild goose |
 | family `suzume` | 雀 (すずめ) | Sparrow |
+| family `taka` | 鷹 (たか) | Hawk |
 | family `takanoha` | 鷹の羽 (たかのは) | Hawk feather |
 | family `chidori` | 千鳥 (ちどり) | Plover |
 | family `cho` | 蝶 (ちょう) | Butterfly |
@@ -1995,6 +2000,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yotsu-kan-fukura-suzume` name | 四つ環ふくら雀 (よつかんふくらすずめ) | Puffed sparrow in four curled bands |
 | `yotsu-kan-fukura-suzume` construction | 丸い雀を塗り、羽の間に細い白線を残します。円弧をつないで四つの環を塗ります。上下の環を浅く、左右の環を深くします。 | Fill the round sparrow and leave fine white lines between its feathers. Join compass arcs to make four solid curled bands, with shallower bands above and below and deeper bands at the sides. |
 | `yotsu-kan-fukura-suzume` source, place | 左頁、二段目、右から三列目「四ッくワんふくらすゞめ」（寸法を測り、コンパスと定規で描いたもの） | left page, row 2, third column from the right: 四ッくワんふくらすゞめ (measured, and drawn with compass and ruler) |
+| `tomari-taka` name | 止まり鷹 (とまりたか) | Perched hawk |
+| `tomari-taka` construction | 左には先の尖った翼が上がり、右には幅広い羽が扇状に開きます。小さな羽は段ごとに同じ形にそろえます。白い頬の下に曲がったくちばしと小さな目を置きます。止まり木の下にひもが垂れ、右端に二つの結び目があります。 | One pointed wing rises at the left and the wider fan opens to the right. The printed rows of small feathers are made equal within each row. The hooked beak and small eye sit lower in a white cheek. Loops of cord hang below the rocking line of the perch and two knots at its right end. |
+| `tomari-taka` note | 鷹は翼を違う高さに広げて止まり木の上で身をかがめます。その下にひもが垂れます。 | The hawk leans over a perch with its wings unevenly raised. Two cords loop below the perch. |
+| `tomari-taka` source, place | 右頁、三段目、右から四列目「とまりたか」 | right page, third row, fourth column from the right: とまりたか |
 | `chigai-takanoha` name | 違い鷹の羽 (ちがいたかのは) | Crossed hawk feathers |
 | `chigai-takanoha` construction | 同じ大きさの鷹の羽を二枚、真ん中で直角に交差させ、それぞれ垂直から45度傾け、先が右上を向く羽を手前にします。羽は、定規で引いた二本の辺と、羽と同じ幅の半円二つでできます。羽軸は羽の全長に沿った二本の白線で表し、根元の外へ短い棒となって出ます。羽を横切る斑は二か所で、それぞれ羽軸の上に頂点を置いた三本の白い山形です。山形の腕は、紙面の縦と横に合わせます。根元の円を羽の内側にあと二回描き、その二本の弧を綿毛として白く抜きます。 | Two feathers of one size crossed at right angles at their middles, each half a right angle from upright, the one whose tip is at the upper right in front. A feather is two ruled sides and two half circles of its own width. Its shaft is two white lines along its whole length, and comes out past the quill end as a short bar. Two bars cross the feather, each three white chevrons with their points on the shaft, their arms upright and level on the page. The quill end's circle is struck twice more inside the feather, as two white arcs of down. |
 | `chigai-takanoha` source, place | 右頁、四段目、右から一列目「違鷹」 | right page, fourth row, first column from the right: 違鷹 |
