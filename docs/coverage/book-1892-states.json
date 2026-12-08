@@ -3387,7 +3387,10 @@
       ]
     },
     "25-R-3-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "chu-kage-ura-ume-cho"
+      ]
     },
     "25-R-4-1": {
       "status": "drawn",
@@ -6901,8 +6904,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 973,
-      "missing": 257,
+      "drawn": 974,
+      "missing": 256,
       "held": 66
     },
     "frames": {
@@ -7028,8 +7031,8 @@
       },
       "25": {
         "cells": 32,
-        "drawn": 26,
-        "missing": 5,
+        "drawn": 27,
+        "missing": 4,
         "held": 1
       },
       "26": {
@@ -7390,8 +7393,8 @@
       },
       "25R": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 3,
+        "drawn": 13,
+        "missing": 2,
         "held": 1
       },
       "25L": {

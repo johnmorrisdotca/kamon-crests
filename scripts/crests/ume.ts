@@ -17,6 +17,7 @@ import { kaoiMukoUmeBuild } from "./drawn/kaoi-muko-ume.ts";
 import { umeZuruBuild } from "./drawn/ume-zuru.ts";
 import { umeEdaMaruBuild } from "./drawn/ume-eda-maru.ts";
 import { kariganeUmeBuild } from "./drawn/karigane-ume.ts";
+import { chuKageUraUmeChoBuild } from "./drawn/chu-kage-ura-ume-cho.ts";
 
 export const yaeUme = defineCrest({
   id: "yae-ume",
@@ -312,6 +313,28 @@ export const kariganeUme = defineCrest({
   measured: "At .60 units per print pixel, the petal shoulders are about 66 units across, with the crown at a radius of 93 and the heart at 12.9. A single stamen reaches about 36 units from the centre in each petal. The beak, eye, neck and pointed wings are measured from the upper-right bird in this cell.",
   source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, first row, first column from the right: 雁金むめ", ja: "右頁、一段目、右から一列目「雁金むめ」" }, read: "2026-12-09", measured: true },
   build: kariganeUmeBuild,
+});
+
+export const chuKageUraUmeCho = defineCrest({
+  id: "chu-kage-ura-ume-cho",
+  name: { en: "Medium-shadow reverse plum butterfly", ja: "中陰裏梅蝶" },
+  reading: "ちゅうかげうらうめちょう",
+  romaji: "chūkage ura ume chō",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 1, arrangement: "single" }, { motif: "butterfly", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["中かげうら梅蝶", "chuu kage ura ume chou", "reverse plum blossom butterfly"],
+  construction: {
+    en: "Two pairs of hollow wings spread from a pointed plum calyx. A smaller arched lobe and two curved antennae rise behind it.",
+    ja: "とがった梅のがくから、白く抜いた羽を二対広げます。その奥に、小さな弧形の花びらと曲がった触角二本を出します。",
+  },
+  note: {
+    en: "Mirror the wing pairs and the antennae about the calyx. Leave one light band between the two dark contours of each wing.",
+    ja: "がくを軸に、羽の二対と触角を左右対称にします。それぞれの羽では、二本の黒い縁の間に白いすき間を一本残します。",
+  },
+  measured: "The frame 25 crop was centred at (164, 136), at .59 units per pixel. The rounded outer caps of the upper and lower wings have radii of about 20 and 15 units. Their centre distances from the middle line are about 67 and 40 units. The five calyx tips and the two white cuts match the same cell.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, third row, fourth column from the right: 中かげうら梅蝶", ja: "右頁、三段目、右から四列目「中かげうら梅蝶」" }, read: "2026-12-09", measured: true },
+  build: chuKageUraUmeChoBuild,
 });
 
 export const mukoNejiUme = defineCrest({

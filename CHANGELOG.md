@@ -30,6 +30,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **中陰裏梅蝶 (`chu-kage-ura-ume-cho`).** Two pairs of hollow wings open around a plum calyx in frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、梅のがくを囲む二対の白抜きの羽を描きました。
+
 - **雁金梅 (`karigane-ume`).** Five wild geese peer between the plum petals in frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、梅の花びらの間に雁五羽がのぞく紋を描きました。
 
 - **梅枝丸 (`ume-eda-maru`).** Three plum blossoms and buds on a curved trunk from frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、曲がった幹に梅の花三輪とつぼみを添えた紋を描きました。

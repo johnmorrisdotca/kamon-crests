@@ -646,6 +646,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 55 guides, 5 shapes, 80 steps.
 
+## Medium-shadow reverse plum butterfly · 中陰裏梅蝶 (`chu-kage-ura-ume-cho`)
+
+Two pairs of hollow wings spread from a pointed plum calyx. A smaller arched lobe and two curved antennae rise behind it.
+
+とがった梅のがくから、白く抜いた羽を二対広げます。その奥に、小さな弧形の花びらと曲がった触角二本を出します。
+
+Note: Mirror the wing pairs and the antennae about the calyx. Leave one light band between the two dark contours of each wing. (がくを軸に、羽の二対と触角を左右対称にします。それぞれの羽では、二本の黒い縁の間に白いすき間を一本残します。)
+
+Measured: The frame 25 crop was centred at (164, 136), at .59 units per pixel. The rounded outer caps of the upper and lower wings have radii of about 20 and 15 units. Their centre distances from the middle line are about 67 and 40 units. The five calyx tips and the two white cuts match the same cell.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, third row, fourth column from the right: 中かげうら梅蝶 (右頁、三段目、右から四列目「中かげうら梅蝶」); public domain (保護期間満了); read 2026-12-09.
+
+62 guides, 8 shapes, 120 steps.
+
 ## Plum and crane · 梅鶴 (`ume-zuru`)
 
 Four rounded petals and a notched front petal form the body of a flying crane. Its head and beak reach left below the flower, and two feet trail to the upper right.
