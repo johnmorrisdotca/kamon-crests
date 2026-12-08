@@ -31,6 +31,9 @@ export const hidariMitsuTomoe = defineCrest({
     fam("Matsuo", "松尾", "まつお"),
     fam("Miyazaki", "宮崎", "みやざき"),
     fam("Yamashita", "山下", "やました"),
+    fam("Shimada", "島田", "しまだ"),
+    fam("Igarashi", "五十嵐", "いがらし"),
+    fam("Tsuji", "辻", "つじ"),
   ],
   familySources: [
     { en: "Kojima (Seiwa Genji, Mitsumasa line) · Matsuo (Seiwa Genji, Yoshitaka line) · Yamashita (Seiwa Genji branch) — Numata, Japanese Heraldry, frame 639",
@@ -41,6 +44,10 @@ export const hidariMitsuTomoe = defineCrest({
       ja: "宮崎（藤原氏支流） — 沼田頼輔『日本紋章学』641コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/641" },
     { en: "Masuda (Fujiwara branch) — Numata, Japanese Heraldry, frame 642",
       ja: "増田（藤原氏支流） — 沼田頼輔『日本紋章学』642コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/642" },
+    { en: "Shimada (Seiwa Genji, Toki branch) · Igarashi — Japanese Heraldry (1926), frame 639",
+      ja: "島田（清和源氏土岐支流）、五十嵐 — 『日本紋章学』（1926年）639コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/639" },
+    { en: "Tsuji (Saegusa clan) — Japanese Heraldry (1926), frame 642",
+      ja: "辻（三枝部氏） — 『日本紋章学』（1926年）642コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/642" },
   ],
   aliases: ["mitsudomoe", "three tomoe"],
   construction: {
@@ -138,7 +145,10 @@ export const hidariFutatsuTomoe = defineCrest({
   romaji: "hidari futatsudomoe",
   frame: "none",
   motifs: [{ motif: "tomoe", count: 2, arrangement: "radial", turn: "left" }],
-  families: [fam("Koyama", "小山", "こやま"), fam("Sugimoto", "杉本", "すぎもと"), fam("Fukuda", "福田", "ふくだ")],
+  families: [
+    fam("Koyama", "小山", "こやま"), fam("Sugimoto", "杉本", "すぎもと"), fam("Fukuda", "福田", "ふくだ"),
+    fam("Hirata", "平田", "ひらた"),
+  ],
   familySources: [
     { en: "Sugimoto (Taira branch) — Numata, Japanese Heraldry, frame 640",
       ja: "杉本（平氏支流） — 沼田頼輔『日本紋章学』640コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/640" },
@@ -146,6 +156,8 @@ export const hidariFutatsuTomoe = defineCrest({
       ja: "福田（藤原氏支流） — 沼田頼輔『日本紋章学』642コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/642" },
     { en: "Koyama (Shimotsuke Oyama house) — Saitama Prefectural Library, list of related crests",
       ja: "小山（下野の小山氏） — 埼玉県立図書館「関係家紋一覧」", url: "https://www.lib.pref.saitama.jp/reference/docs/libletter38.pdf#page=12" },
+    { en: "Hirata — Japanese Heraldry (1926), frame 641",
+      ja: "平田 — 『日本紋章学』（1926年）641コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/641" },
   ],
   aliases: ["futatsudomoe", "futatsu tomoe", "two tomoe", "二つ巴"],
   construction: {

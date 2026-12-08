@@ -55,6 +55,7 @@ export const mokko = defineCrest({
     fam("Mori", "森", "もり"),
     fam("Yamada", "山田", "やまだ"),
     fam("Wada", "和田", "わだ"),
+    fam("Tsuji", "辻", "つじ"),
   ],
   familySources: [
     { en: "Shibata (Seiwa Genji branch) · Takagi (Seiwa Genji, Yorichika line) · Takeuchi (Seiwa Genji branch) · Tanaka (Seiwa Genji, Yoshiie line, Nitta junior branch) — Numata, Japanese Heraldry, frame 684",
@@ -65,6 +66,8 @@ export const mokko = defineCrest({
       ja: "上野（伴氏）、山田（菅原氏） — 沼田頼輔『日本紋章学』686コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/686" },
     { en: "Kudo (Nanbu retainers, including Kudō Suketaka’s family) — Kinsei Komonjokan, historical record no. 57212, the hut and quince listing",
       ja: "工藤（南部藩の工藤家。工藤祐高の家など） — 近世こもんじょ館、記録57212号「庵内木瓜」", url: "https://komonjokan.net/cgi-bin/komon/kirokukan/kirokukan_view.cgi?code_no=57212&mode=details" },
+    { en: "Tsuji (Koma clan) — Japanese Heraldry (1926), frame 686",
+      ja: "辻（狛氏） — 『日本紋章学』（1926年）686コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/686" },
   ],
   aliases: ["quince", "yoko mokko", "yokomokko", "横木瓜"],
   note: {

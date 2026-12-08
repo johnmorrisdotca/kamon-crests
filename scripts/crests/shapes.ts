@@ -269,12 +269,15 @@ export const sangaiBishi = defineCrest({
     fam("Ueda", "上田", "うえだ"),
     fam("Nakano", "中野", "なかの"),
     fam("Nakayama", "中山", "なかやま"),
+    fam("Iwata", "岩田", "いわた"),
   ],
   familySources: [
     { en: "Imai (Seiwa Genji, Yoshimitsu line, Ogasawara branch) · Ueda (Seiwa Genji, Yoshimitsu line, Ogasawara branch) · Nakano (Fujiwara, Hidesato line) · Nakayama (Fujiwara, Yoshikado line) — Numata, Japanese Heraldry, frame 656",
       ja: "今井（清和源氏義光流小笠原支流）、上田（清和源氏義光流小笠原支流）、中野（藤原氏秀郷流）、中山（藤原氏良門流） — 沼田頼輔『日本紋章学』656コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/656" },
     { en: "Iwasaki (Iwasaki Yatarō’s household, Aki, Tosa) — Kōchi City local history, Iwasaki birthplace",
       ja: "岩崎（土佐安芸の岩崎弥太郎の家） — 高知市歴史散歩「岩崎弥太郎生家」", url: "https://www.city.kochi.kochi.jp/akarui/rekishi/re0907.htm" },
+    { en: "Iwata (Fujiwara) — Japanese Heraldry (1926), frame 656",
+      ja: "岩田（藤原氏） — 『日本紋章学』（1926年）656コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/656" },
   ],
   aliases: ["sangaibishi", "three-tier lozenge", "stepped lozenge", "三階菱"],
   construction: {
@@ -441,7 +444,14 @@ export const ichimonji = defineCrest({
   romaji: "ichimonji",
   frame: "none",
   motifs: [{ motif: "bar", count: 1, arrangement: "single" }],
-  families: [],
+  families: [
+    fam("Kawaguchi", "川口", "かわぐち"),
+    fam("Hattori", "服部", "はっとり"),
+  ],
+  familySources: [
+    { en: "Kawaguchi (Taira) · Hattori — Japanese Heraldry (1926), frame 718",
+      ja: "川口（平氏）、服部 — 『日本紋章学』（1926年）718コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/718" },
+  ],
   aliases: ["one", "the character one", "brush bar", "ichimonji-mon"],
   construction: {
     en: "The character 一 as the brush writes it, from side to side of the outer circle: a level top ruled across, a bowed underside, a heavy round heel at the left and a rising rounded end at the right. Its nine edges are two lines ruled full length and seven arcs of circles struck for them; the two ends touch the outer circle.",

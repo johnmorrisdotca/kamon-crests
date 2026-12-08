@@ -225,12 +225,15 @@ export const tachibana = defineCrest({
     fam("Kubo", "久保", "くぼ"),
     fam("Kojima", "小島", "こじま"),
     fam("Yamazaki", "山崎", "やまざき"),
+    fam("Hamada", "浜田", "はまだ"),
   ],
   familySources: [
     { en: "Kojima (Seiwa Genji, Mitsumasa line) — Numata, Japanese Heraldry, frame 327",
       ja: "小島（清和源氏満政流） — 沼田頼輔『日本紋章学』327コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/327" },
     { en: "Ishii (Genji, line not recorded) · Ono (Fujiwara branch) · Okamoto (Tachibana clan) · Ono (Ono clan) · Kimura (Fujiwara, Hidesato line) · Kubo (Fujiwara branch) · Yamazaki (Tachibana clan) — Numata, Japanese Heraldry, frame 328",
       ja: "石井（源氏、系統不明）、大野（藤原氏支流）、岡本（橘氏）、小野（小野氏）、木村（藤原氏秀郷流）、久保（藤原氏支流）、山崎（橘氏） — 沼田頼輔『日本紋章学』328コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/328" },
+    { en: "Hamada (Seiwa Genji) — Japanese Heraldry (1926), frame 327",
+      ja: "浜田（清和源氏） — 『日本紋章学』（1926年）327コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/327" },
   ],
   aliases: ["orange", "citrus", "mandarin"],
   construction: {
@@ -317,6 +320,10 @@ export const kuyo = defineCrest({
     fam("Murata", "村田", "むらた"),
     fam("Yamada", "山田", "やまだ"),
     fam("Watanabe", "渡辺", "わたなべ"),
+    fam("Sakurai", "桜井", "さくらい"),
+    fam("Iida", "飯田", "いいだ"),
+    fam("Hattori", "服部", "はっとり"),
+    fam("Higuchi", "樋口", "ひぐち"),
   ],
   familySources: [
     { en: "Okada (Seiwa Genji, Yoshimitsu line) · Murakami (Seiwa Genji, Yorikiyo line) · Murata (Seiwa Genji, Yoshiie line, Nitta branch) — Numata, Japanese Heraldry, frame 194",
@@ -329,6 +336,10 @@ export const kuyo = defineCrest({
       ja: "千葉（下総の千葉氏。妙見信仰） — 千葉市「千葉氏入門Q&A」", url: "https://www.city.chiba.jp/chiba-shi/about/qa.html" },
     { en: "Ishida (the Ishida clan, which Mitsunari also used alongside his banner) — Japanese Wikipedia, Ishida Mitsunari, crest section",
       ja: "石田（石田氏。三成も旗印のほかに用いた） — 日本語版ウィキペディア「石田三成」家紋の節", url: "https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%94%B0%E4%B8%89%E6%88%90" },
+    { en: "Sakurai (Seiwa Genji) · Iida (Seiwa Genji) — Japanese Heraldry (1926), frame 195",
+      ja: "桜井（清和源氏）、飯田（清和源氏） — 『日本紋章学』（1926年）195コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/195" },
+    { en: "Hattori (Hattori clan) · Higuchi — Japanese Heraldry (1926), frame 196",
+      ja: "服部（服部氏）、樋口 — 『日本紋章学』（1926年）196コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/196" },
   ],
   aliases: ["nine stars", "nine discs", "kuyou", "hosokawa"],
   construction: {
@@ -358,6 +369,7 @@ export const agehacho = defineCrest({
     fam("Uchida", "内田", "うちだ"),
     fam("Kono", "河野", "こうの"),
     fam("Yamazaki", "山崎", "やまざき"),
+    fam("Seki", "関", "せき"),
   ],
   familySources: [
     { en: "Ikeda (Seiwa Genji, Yorimitsu line) — Numata, Japanese Heraldry, frame 472",
@@ -366,6 +378,8 @@ export const agehacho = defineCrest({
       ja: "内田（藤原氏為憲流）、山崎（藤原氏秀郷流） — 沼田頼輔『日本紋章学』473コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/473" },
     { en: "Kono (Ochi clan) — Numata, Japanese Heraldry, frame 474",
       ja: "河野（越智氏） — 沼田頼輔『日本紋章学』474コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/474" },
+    { en: "Seki — Japanese Heraldry (1926), frame 473",
+      ja: "関 — 『日本紋章学』（1926年）473コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/473" },
   ],
   aliases: ["butterfly", "swallowtail", "taira", "cho"],
   // The printed label on the source cell named below.

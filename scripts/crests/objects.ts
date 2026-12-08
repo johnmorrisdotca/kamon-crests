@@ -61,7 +61,14 @@ export const maruNiChigaiTakanoha = defineCrest({
   romaji: "maru ni chigai takanoha",
   frame: "ring-medium",
   motifs: [{ motif: "hawk-feather", count: 2, arrangement: "crossed" }],
-  families: [fam("Asano", "浅野", "あさの")],
+  families: [
+    fam("Asano", "浅野", "あさの"),
+    fam("Kikuchi", "菊池", "きくち"),
+  ],
+  familySources: [
+    { en: "Kikuchi — Higo Kikuchi clan, cadet houses section",
+      ja: "菊池 — 肥後の菊池氏、庶家の節", url: "https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%B1%A0%E6%B0%8F" },
+  ],
   aliases: ["asano ring"],
   construction: { en: "The crossed feathers inside a ring about a tenth of the diameter thick, the ends of their shafts a narrow white line from it and their tips a little further in.", ja: "直径の約10分の1の太さの輪の中に違い鷹の羽を収め、羽軸の端を輪から細い白線一本分だけ離します。羽の先はそれより少し内側です。" },
   source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "right page, first row, first column from the right: 丸にちがひ鷹", ja: "右頁、一段目、右から一列目「丸にちがひ鷹」" }, read: "2026-12-06", measured: true },
@@ -383,10 +390,16 @@ export const yotsumeYui = defineCrest({
   romaji: "yotsume yui",
   frame: "none",
   motifs: [{ motif: "four-eyes", count: 4, arrangement: "quartered" }],
-  families: [fam("Sasaki", "佐々木", "ささき"), fam("Kyogoku", "京極", "きょうごく")],
+  families: [
+    fam("Sasaki", "佐々木", "ささき"), fam("Kyogoku", "京極", "きょうごく"),
+    fam("Hirata", "平田", "ひらた"),
+    fam("Yoshikawa", "吉川", "よしかわ"),
+  ],
   familySources: [
     { en: "Sasaki (Ōmi Sasaki, Rokkaku branch) — the blog 佐々木哲学校, History of the Four-Eye Crest, with the Sasaki genealogies",
       ja: "佐々木（近江の佐々木氏の六角家） — 佐々木哲のブログ「四つ目結紋の歴史」（佐々木系図など）", url: "https://satetsu.seesaa.net/article/200504article_2.html" },
+    { en: "Hirata (Genji, branch unrecorded) · Yoshikawa (Genji, branch unrecorded) — Japanese Heraldry (1926), frame 693",
+      ja: "平田（源氏・支流不明）、吉川（源氏・支流不明） — 『日本紋章学』（1926年）693コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/693" },
   ],
   aliases: ["four squares", "sasaki", "yotsume"],
   construction: {

@@ -638,7 +638,13 @@ export const izutsu = defineCrest({
   romaji: "izutsu",
   frame: "none",
   motifs: [{ motif: "well-frame", count: 1, arrangement: "single" }],
-  families: [],
+  families: [
+    fam("Kitamura", "北村", "きたむら"),
+  ],
+  familySources: [
+    { en: "Kitamura (Seiwa Genji, Nitta branch) — Japanese Heraldry (1926), frame 609",
+      ja: "北村（清和源氏新田支流） — 『日本紋章学』（1926年）609コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/609" },
+  ],
   aliases: ["well frame upright", "hira izutsu", "平井筒"],
   construction: {
     en: "Two upright bars and two level bars crossing square, each 0.58 of the length from a bar's end to the centre, their inner edges 0.26 from the centre, so a small square is left open in the middle; the ends stand out a sixth past the crossings. The outermost corners stand on the outer circle.",

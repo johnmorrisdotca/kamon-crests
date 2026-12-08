@@ -257,7 +257,13 @@ export const jumonji = defineCrest({
   romaji: "jūmonji",
   frame: "none",
   motifs: [{ motif: "cross", count: 1, arrangement: "single" }],
-  families: [],
+  families: [
+    fam("Iwata", "岩田", "いわた"),
+  ],
+  familySources: [
+    { en: "Iwata (Ōe clan) — Japanese Heraldry (1926), frame 732",
+      ja: "岩田（大江氏） — 『日本紋章学』（1926年）732コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/732" },
+  ],
   aliases: ["plain cross"],
   construction: {
     en: "Two bars crossing square, each about a fifth of the cross's length across. Four lines along the arms' edges and four across their ends are ruled full length; the corners of the arm ends stand on the outer circle.",
@@ -316,10 +322,15 @@ export const futatsuHikiryo = defineCrest({
   romaji: "futatsu hikiryō",
   frame: "none",
   motifs: [{ motif: "line", count: 2, arrangement: "rows" }],
-  families: [fam("Ashikaga", "足利", "あしかが"), fam("Ichikawa", "市川", "いちかわ")],
+  families: [
+    fam("Ashikaga", "足利", "あしかが"), fam("Ichikawa", "市川", "いちかわ"),
+    fam("Hattori", "服部", "はっとり"),
+  ],
   familySources: [
     { en: "Ichikawa (Uda Genji, Sasaki junior branch) — Numata, Japanese Heraldry, frame 671",
       ja: "市川（宇多源氏佐々木庶流） — 沼田頼輔『日本紋章学』671コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/671" },
+    { en: "Hattori (Fujiwara) — Japanese Heraldry (1926), frame 672",
+      ja: "服部（藤原氏） — 『日本紋章学』（1926年）672コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/672" },
   ],
   aliases: ["足利二つ引両", "揃い二つ引"],
   construction: {
@@ -344,12 +355,17 @@ export const mitsuHikiryo = defineCrest({
   romaji: "mitsu hikiryō",
   frame: "none",
   motifs: [{ motif: "line", count: 3, arrangement: "rows" }],
-  families: [fam("Ishii", "石井", "いしい"), fam("Miura", "三浦", "みうら")],
+  families: [
+    fam("Ishii", "石井", "いしい"), fam("Miura", "三浦", "みうら"),
+    fam("Takano", "高野", "たかの"),
+  ],
   familySources: [
     { en: "Miura (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 673",
       ja: "三浦（平氏良文流） — 沼田頼輔『日本紋章学』673コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/673" },
     { en: "Ishii (Line not recorded) — Numata, Japanese Heraldry, frame 674",
       ja: "石井（系統不明） — 沼田頼輔『日本紋章学』674コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/674" },
+    { en: "Takano (Seiwa Genji, Takeda branch) — Japanese Heraldry (1926), frame 673",
+      ja: "高野（清和源氏武田支流） — 『日本紋章学』（1926年）673コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/673" },
   ],
   aliases: ["three lines"],
   construction: {

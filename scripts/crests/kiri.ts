@@ -34,6 +34,8 @@ export const gosanNoKiri = defineCrest({
     fam("Sasaki", "佐々木", "ささき"),
     fam("Matsumoto", "松本", "まつもと"),
     fam("Miyazaki", "宮崎", "みやざき"),
+    fam("Mizuno", "水野", "みずの"),
+    fam("Nakata", "中田", "なかた"),
   ],
   familySources: [
     { en: "Matsumoto (Seiwa Genji, Mitsuyoshi line) — Numata, Japanese Heraldry, frame 250",
@@ -46,6 +48,10 @@ export const gosanNoKiri = defineCrest({
       ja: "宮崎（藤原氏支流） — 沼田頼輔『日本紋章学』253コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/253" },
     { en: "Ishii (Line not recorded) — Numata, Japanese Heraldry, frame 254",
       ja: "石井（系統不明） — 沼田頼輔『日本紋章学』254コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/254" },
+    { en: "Mizuno (Seiwa Genji) — Japanese Heraldry (1926), frame 250",
+      ja: "水野（清和源氏） — 『日本紋章学』（1926年）250コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/250" },
+    { en: "Nakata (lineage unrecorded) — Japanese Heraldry (1926), frame 254",
+      ja: "中田（系統不明） — 『日本紋章学』（1926年）254コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/254" },
   ],
   aliases: ["paulownia", "kiri", "5-3", "toyotomi", "Gosan-no-kiri", "Paulownia crest"],
   construction: {
@@ -76,6 +82,7 @@ export const goshichiNoKiri = defineCrest({
     fam("Nakamura", "中村", "なかむら"),
     fam("Hayashi", "林", "はやし"),
     fam("Matsuda", "松田", "まつだ"),
+    fam("Sakurai", "桜井", "さくらい"),
   ],
   familySources: [
     { en: "Matsuda (Seiwa Genji, Yoshiie line, Nitta branch) — Numata, Japanese Heraldry, frame 249",
@@ -88,6 +95,8 @@ export const goshichiNoKiri = defineCrest({
       ja: "小山（藤原氏秀郷流）、中村（藤原氏秀郷流） — 沼田頼輔『日本紋章学』253コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/253" },
     { en: "Kinoshita (Toyotomi clan) — Numata, Japanese Heraldry, frame 254",
       ja: "木下（豊臣氏） — 沼田頼輔『日本紋章学』254コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/254" },
+    { en: "Sakurai (Uda Genji) — Japanese Heraldry (1926), frame 251",
+      ja: "桜井（宇多源氏） — 『日本紋章学』（1926年）251コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/251" },
   ],
   aliases: ["paulownia", "kiri", "5-7", "government seal", "toyotomi", "taiko kiri", "Goshichi-no-kiri", "Paulownia crest"],
   construction: {
