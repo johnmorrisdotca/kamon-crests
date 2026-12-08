@@ -622,6 +622,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 銀杏鶴 (`icho-zuru`) was measured from frame 5 of the 1892 crest book (left page, first row, fourth column from the right).
 三つ葉柏 (`mitsuba-gashiwa`) was measured from frame 16 of the 1892 crest book (left page, fourth row, fourth column from the right).
+平戸梶 (`hirado-kaji`) was measured from its own cell in [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (left page, first row, second column from the right, 平戸梶), read on 2026-12-08. The [Nagasaki Prefecture record of the Matsura ship flags](https://www.pref.nagasaki.jp/bunkadb/index.php/view/299) identifies the mulberry leaf as a crest of the Hirado Matsura house.
 抱き梶の葉 (`daki-kaji-no-ha`) was measured from frame 17 of the 1892 crest book (left page, third row, third column from the right).
 三つ梶の葉 (`mitsuba-kaji-no-ha`) was measured from frame 17 of the 1892 crest book (left page, first row, third column from the right).
 下葉菊 (`shitaba-giku`) was measured from frame 39 of the 1892 crest book (left page, first row, second column from the right).

@@ -28,6 +28,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **平戸梶 (`hirado-kaji`)** comes from its own cell in frame 17, with toothed lobes and hooked cuts around a long, tapering stalk. 17コマの図から、長い先細りの柄、歯のある裂片、鉤形の切れ込みを描きました。
 - **丸に八重梅 (`maru-ni-yae-ume`), a variant.** 八重梅 (frame 24, 八重むめ) in the package's medium ring. In the scaled motif, the crowns of the five front petals are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.
 
 - **丸に雪持ち根笹 (`maru-ni-yukimochi-ne-zasa`), a variant.** 雪持ち根笹 (frame 38, ゆきもち根さゝ) in the package's medium ring. In the scaled motif, the two outer lobes of the snow cap are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.

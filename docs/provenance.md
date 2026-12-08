@@ -893,6 +893,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 277 guides, 5 shapes, 308 steps.
 
+## Hirado paper-mulberry leaf · 平戸梶 (`hirado-kaji`)
+
+A long tapering stalk runs almost to the middle tooth. The top lobe carries bowed veins from the stalk. On each side, a tall pointed lobe and a low swept lobe have their own curved ribs and shorter veins. The two deep bays turn into hooks inside the blade. The leaf is about 310 pixels high and 306 wide in the cell, with the side points near y = 62 and the foot about 24 pixels wide. The tips, tooth flanks, ribs and vein ends follow the print's lines. The halves are made equal about x = 176, with the level foot at y = 327. Each pixel is 0.6 page units, and the print's vein lines become gaps 3.5 or 4 pixels wide.
+
+下から細くのびる柄は、まん中の歯の先近くまでとどきます。上の裂片には柄から弧を描く葉脈を出します。左右には上にとがる裂片と下に広がる裂片があり、それぞれ曲がった主脈から短い葉脈が出ます。深い二つの切れ込みは葉の中で鉤の形に曲がります。紋帳の図は高さ約310、幅約306ピクセルで、横の裂片の先は上から約62、柄の下端の幅は約24ピクセルです。歯の先と側面、主脈、葉脈の終わりは図から取りました。中央を図の横座標176とし、左右を同じ形にそろえ、下端を縦座標327で水平にしました。1ピクセルを作図の0.6とし、葉脈は幅3.5または4ピクセルの白いすき間にしました。
+
+Note: Read from the print: the toothed lobes, hooked bays, curved veins and tapering stalk. Adopted: exact mirror halves, a level foot and two consistent vein widths. (紋帳から歯のある裂片、鉤形の切れ込み、曲がる葉脈、先細りの柄を読み、左右をそろえ、柄の下端を水平にし、葉脈の白い幅を二種類にそろえました。)
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, left page, first row, second column from the right: 平戸梶 (左頁、一段目、右から二列目「平戸梶」); public domain (保護期間満了); read 2026-12-08.
+
+135 guides, 3 shapes, 229 steps.
+
 ## Three oak leaves · 三つ柏 (`mitsu-gashiwa`)
 
 Three oak leaves a third of a turn apart, their stalks on a disc in a white ring. A leaf's wavy edge is four circles each side: the tip, a shoulder, a side lobe and a foot, and the notches are where neighbouring circles cross. Near the centre the root of each leaf narrows into the disc: from where the white line that parts it from its neighbour meets the disc's ring, a ruled line touches the foot circle. A white midrib runs up from the disc, and five white veins each side: the lowest runs into the disc's ring beside the midrib, three more leave the midrib, and each is an arc that bows out and runs up towards the edge; the fifth is short, low down, and clear of the midrib.

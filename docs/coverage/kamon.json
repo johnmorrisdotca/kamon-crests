@@ -4050,21 +4050,6 @@
   "houses": []
  },
  {
-  "ja": "平戸梶の葉",
-  "reading": "ひらどかじのは",
-  "romaji": "hirado kaji no ha",
-  "en": "Hirado paper-mulberry leaf",
-  "chapter": "plants",
-  "family": "梶",
-  "familyReading": "かじ",
-  "familyEn": "Paper mulberry (kaji)",
-  "tier": 3,
-  "sources": [
-   "ja.wikipedia 家紋の一覧 (name only)"
-  ],
-  "houses": []
- },
- {
   "ja": "丸に細梶の葉",
   "reading": "まるにほそかじのは",
   "romaji": "maru ni hoso kaji no ha",
@@ -32888,16 +32873,18 @@
   "ja": "平戸梶",
   "reading": "ひらどかじ",
   "romaji": "hirado kaji",
-  "en": "Hirado paper mulberry",
+  "en": "Hirado paper-mulberry leaf",
   "chapter": "plants",
   "family": "梶",
   "familyReading": "かじ",
   "familyEn": "Paper mulberry (kaji)",
   "tier": 3,
   "sources": [
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 17, left page, row 1, column 2 (name only)"
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 17, left page, row 1, column 2 (name only)",
+   "長崎県の文化財「松浦家船旗」 https://www.pref.nagasaki.jp/bunkadb/index.php/view/299 (house only)",
+   "ja.wikipedia 家紋の一覧 (name only)"
   ],
-  "houses": []
+  "houses": ["松浦"]
  },
  {
   "ja": "花梶",
