@@ -30,6 +30,29 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **浪に燕 (`nami-ni-tsubame`)**, the first swallow crest, drawn from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、燕の系統で最初の紋を描きました。
+
+- **伊勢海老 (`ise-ebi`)**, the first lobster crest, drawn from frame 43 of the 1892 crest book. 1892年の紋帳の43コマから、海老の系統で最初の紋を描きました。
+
+- **浮線綾 (`fusen-ryo`)**, the patterned field of flowers and curls from frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、花と巻きのある浮線綾を描きました。
+
+- **茄子切り (`nasu-kiri`)**, the first eggplant crest, with three fruit and curled shoots from frame 24 of the 1892 book. 1892年の紋帳の24コマから、三つの実と巻いた枝のある茄子切りを描きました。
+
+- **割り大根 (`wari-daikon`)**, the first daikon crest, drawn from frame 20 of the 1892 crest book, with paired roots below a crown of leaves. 1892年の紋帳の20コマから、葉の下で二つの根が向かい合う割り大根を描きました。
+
+- **抱き芭蕉 (`daki-basho`)**, the first banana-leaf crest, drawn from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、芭蕉の系統で最初の紋を描きました。
+- **花州浜 (`hana-suhama`)**, the five-lobed sandbar tray in a ring, from frame 45 of the 1892 crest book. 1892年の紋帳の45コマから、五枚の花びらを輪に収めた花州浜を加えました。
+
+- **舟 (`fune`)**, the boat with a high-ended hull and a single mast, from frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、両端が上がった船体と一本の帆柱の舟を加えました。
+
+- **浪に千鳥 (`nami-ni-chidori`)**, three plovers among rolling waves, from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、巻き上がる波の間に千鳥を三羽描いた紋を加えました。
+
+- **富士の山 (`fuji-no-yama`)**, Mount Fuji above curling mist, from frame 29 of the 1892 crest book. 1892年の紋帳の29コマから、巻いた霞の上に立つ富士の山を加えました。
+
+- **槍違い打ち締め (`yari-chigai-uchishime`)**, the crossed spears with curled heads, from frame 27 of the 1892 crest book. 1892年の紋帳の27コマから、先が巻いた二本の槍を交差させた紋を加えました。
+
+- **軍配団扇 (`gunbai-uchiwa`)**, the war fan with laced blades and tassels, from frame 26 of the 1892 crest book. 1892年の紋帳の26コマから、紐を通した二枚の刃と房のある軍配団扇を加えました。
+
 - **八幡鳩 (`hachiman-bato`).** A torii and two facing doves from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、鳥居と向かい合う鳩二羽を描きました。
 
 - **二本竹 (`nihon-take`).** Two unequal stalks and their leaves from frame 37 of the 1892 crest book. 1892年の紋帳の37コマから、太さの異なる竹二本と葉を描きました。

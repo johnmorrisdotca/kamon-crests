@@ -3066,6 +3066,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 66 guides, 3 shapes, 87 steps.
 
+## Split daikon · 割り大根 (`wari-daikon`)
+
+Frame 20 gives the mean shape for the mirrored roots. The divided crown keeps its open top blade and the short ribs in the lower-right fan.
+
+20コマの二つの根の形を平均し、左右対称にしました。葉の上端は開き、右下の葉先には短い葉脈まで入れました。
+
+Note: The two roots are mirrored. The curved leaf veins keep the uneven layout of the print. (二つの根は左右対称です。葉脈の弧は紋帳の図に合わせ、左右を別々に描きます。)
+
+Measured: Frame 20, in crop pixels. The shoulder heights of 151 and 156 give an adopted y of 153, and both roots narrow toward a 4-pixel gap at the foot. Main ribs are 4 pixels wide and the short ribs 3.1 pixels. The scale is 0.603 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, third row, fourth column from the right: ワリだいこん (左頁、三段目、右から四列目「ワリだいこん」); public domain (保護期間満了); read 2026-12-09.
+
+480 guides, 3 shapes, 752 steps.
+
 ## Two bamboo stalks · 二本竹 (`nihon-take`)
 
 Two bamboo stalks rise behind a fan of five leaves. Each has two curved joints, small side shoots and a lower fan of three leaves. In the print the stalks are about 105 pixels apart at the foot. The lower joints are about 73 and 51 pixels wide, and the leaves show white midribs. The print's 313-pixel ring is about 17 pixels wide and touches the cut feet. The drawing keeps the separate stalk widths and lower fans and mirrors the paired leaves of the upper fan. Leaf ribs are 3.6 print pixels wide. The two feet follow a 139-pixel circle, scaled to a reach of 75.7 units inside the standard medium ring.
@@ -3814,6 +3828,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 57 guides, 2 shapes, 72 steps.
 
+## Cut eggplant · 茄子切り (`nasu-kiri`)
+
+Frame 24 gives the three fruits their pointed calyxes and the upright stem its closed, notched buds. The stem ends turn into open spirals.
+
+24コマの図に合わせて三つの実のへたを尖らせ、茎の閉じたつぼみに切れ込みを入れました。枝先は開いた渦巻きです。
+
+Note: The side fruits are mirror images. The upright fruit carries a pointed three-tip calyx. (左右の実は鏡写しです。手前の実のへたには三つの尖りがあります。)
+
+Measured: Frame 24, in crop pixels. The front fruit is about 110 pixels wide and reaches y = 301. The mirrored side feet average the roughly 8-pixel difference in the print. The central joint is about 40 pixels across and the top bud about 46. The curls are 4–5 pixels wide and the scale is 0.587 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, first row, fourth column from the right: なすびきり (右頁、一段目、右から四列目「なすびきり」); public domain (保護期間満了); read 2026-12-09.
+
+151 guides, 35 shapes, 219 steps.
+
 ## Pink · 撫子 (`nadeshiko`)
 
 Five broad petals with rounded teeth turn about a small round heart. A straight middle vein and two pairs of curved veins mark each petal. Narrow white lines separate the petals.
@@ -3921,6 +3949,20 @@ Measured: The crossed branches, leaf poses and thirteen berry positions on each 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, first row, first column from the right: だき南天 (右頁、一段目、右から一列目「だき南天」); public domain (保護期間満了); read 2026-11-27.
 
 284 guides, 90 shapes, 349 steps.
+
+## Embracing banana leaves · 抱き芭蕉 (`daki-basho`)
+
+The two blades retain separate lobe heights and angled rib fans from frame 8. Long midrib bands cross at the foot, with a white break in the lower band.
+
+8コマの図に合わせ、左右の葉で裂け目の高さと葉脈の角度を変えました。下で二本の太い葉脈が交差し、下側に白いすき間を残します。
+
+Note: Two ribbed leaves curve around an open centre. Their stalks cross at the foot. (筋の通った二枚の葉が中央を囲みます。下で葉柄が交差します。)
+
+Measured: Frame 8, crop pixels. The upper outer blocks carry eleven and ten ribs. The right middle lobe starts at y = 132, 12 pixels below the left; the steepest lower inner ribs rise about 60 degrees from horizontal. The scale is 0.58 units per pixel, the rib cuts 3.5 pixels, and the midrib bands 7 pixels wide.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, right page, second row, second column from the right: たきはせを (右頁、二段目、右から二列目「たきはせを」); public domain (保護期間満了); read 2026-12-09.
+
+274 guides, 4 shapes, 338 steps.
 
 ## Five lotus pods · 五つ蓮華 (`itsutsu-renge`)
 
@@ -5072,6 +5114,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 45 guides, 3 shapes, 68 steps.
 
+## Japanese spiny lobster · 伊勢海老 (`ise-ebi`)
+
+The comb head and overlapping scalloped plates of frame 43 carry varied white cuts. A widening tail fan meets the two concentric edges of the outer feeler.
+
+43コマの頭のとげと重なった殻に、形の異なる白い刻みを入れました。広がる尾のそばで、外の触角を同心の二本の弧にしました。
+
+Note: Long antennae curl around the open side. Separate shell plates and a ribbed tail complete the circle. (長い触角が空いた側を囲みます。殻と筋の入った尾が円をつくります。)
+
+Measured: Frame 43, in crop pixels. The outer feeler sweeps about a centre at (169, 159); the two 3.2-pixel lines have radii 146 and 140.5. The eye is near (145, 67), the largest plate approaches (338, 179), and the tail reaches y = 320. The scallops and fan ribs follow the separate printed plates. The scale is 0.582 units per pixel and plate overlaps use a 2-unit clearance.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, third row, first column from the right: 伊勢えび (右頁、三段目、右から一列目「伊勢えび」); public domain (保護期間満了); read 2026-12-09.
+
+403 guides, 23 shapes, 601 steps.
+
 ## Three clams · 三つ蛤 (`mitsu-hamaguri`)
 
 Three open clams turn about the centre. Compass arcs define both valves and their growth lines.
@@ -5567,6 +5623,20 @@ Variant: No cell of its own in the 1892 crest book: the book has the plover only
 
 24 guides, 3 shapes, 48 steps.
 
+## Plovers in waves · 浪に千鳥 (`nami-ni-chidori`)
+
+Set the small bird at the top and the two larger birds on opposing diagonals. Strike the wave crests, inner curls and shoreward sweeps as separate arcs, then leave white around the birds and their eyes.
+
+上に小さい千鳥を置き、下に大きな二羽を向きを変えて置きます。波頭と内側の巻き、下の長い波を弧で描き、千鳥のまわりと目を白く抜きます。
+
+Note: Three plovers fly among rolling waves. Each bird keeps its pose from the book. (巻き上がる波の間を千鳥が三羽飛びます。それぞれの向きと姿は紋帳の図に合わせました。)
+
+Measured: From frame 23 in crop pixels. The wave field spans about 320 pixels. The eye positions are (165, 29), (85, 171) and (212, 203), with their sizes equalised to a 3.6-pixel radius. The scrolls follow separate arc measurements from the cell with a common 4.4-pixel weight. One crop pixel is 0.57 page units.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, left page, first row, second column from the right: 浪に千鳥 (左頁、一段目、右から二列目「浪に千鳥」); public domain (保護期間満了); read 2026-12-09.
+
+545 guides, 44 shapes, 879 steps.
+
 ## Swallowtail butterfly · 揚羽蝶 (`agehacho`)
 
 The butterfly is seen from the side. The near forewing stands at the top: a broad wing with three ringed eyes, each with a dash below it, and a foot of two scalloped lines, below which seven veins are ruled to the head. The narrower far forewing shows at the left with two ringed eyes and a fan of lines below it, and the hindwing lies behind at the right with two lobed tails above it and four curved ribs. One feeler is a tube of two lines that runs along the near wing's edge and winds into a curl; the other is a tube that runs from the head under the far wing to a curl. Below are the head with its dome, its ringed eye and a curled tongue, two bent legs at the left, two more at the right, a blade, and a hook at the hindwing's foot. Each part is laid from back to front, with a white line round the part in front.
@@ -5804,6 +5874,20 @@ Measured: Frame 23, in a reach of 96: the upper horn runs from the middle of its
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, right page, first row, second column from the right: 折合つの (右頁、一段目、右から二列目「折合つの」); public domain (保護期間満了); read 2026-11-28.
 
 104 guides, 2 shapes, 118 steps.
+
+## Swallows in waves · 浪に燕 (`nami-ni-tsubame`)
+
+Frame 23 gives the upper birds separate eyes and beaks and the lower bird an upright wing. A fifth drop has a tail, and a short foam curl lies beside the upright wing.
+
+23コマの上の二羽は目とくちばしを描き分け、下の一羽は翼を立てています。五つ目のしぶきには尾があり、立った翼の脇に小さな波が巻きます。
+
+Note: Two swallows overlap above the third. Five droplets lie between the curls. (上の二羽が重なり、下に一羽が飛びます。波の間には五つのしぶきがあります。)
+
+Measured: Frame 23, in crop pixels. The upper eyes lie near (239, 98) and (281, 111). The rear bird opens its beak at x = 308. The fifth drop is centred at (163, 88); its tail ends at y = 103. Foam cuts are 4 pixels wide. The scale is 0.597 page units per pixel; bird overlaps leave 1.8–2.1 units of clearance.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, left page, first row, third column from the right, indexed as 浪につばめ (左頁、一段目、右から三列目（目録では「浪につばめ」）); public domain (保護期間満了); read 2026-12-09.
+
+260 guides, 12 shapes, 485 steps.
 
 ## Crane in a circle · 鶴の丸 (`tsuru-no-maru`)
 
@@ -6343,6 +6427,20 @@ Measured: In the 1892 cell the upper swell leads round about 2 degrees clockwise
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, left page, fourth row, first column from the right: 浪ともゑ (measured and drawn with compass and ruler) (左頁、四段目、右から一列目「浪ともゑ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 44 guides, 12 shapes, 73 steps.
+
+## Mount Fuji · 富士の山 (`fuji-no-yama`)
+
+Strike a symmetric dome above the two slopes and cut its sides as matching white channels. Fill the enclosed mountain and keep the open mist gaps between the three rightward wisps and the two lobes of the lower curl.
+
+左右対称の丸い頂を斜面の間に打ち、両側に同じ形の白い筋を抜きます。山は塗り、右へ伸びる霞三本と下の巻きの二つのふくらみの間を白く残します。
+
+Note: A round summit rises above two shoulders. Three hooked wisps and an open S-shaped curl form the mist. (丸い頂の両側に肩があります。右の三本の巻きとすそのＳ字で霞を描きます。)
+
+Measured: From frame 29 in crop pixels: the summit reaches y = 26 and the shoulder junctions were levelled at y = 47. The 21-pixel summit radius comes from its measured span. The two 3.8-pixel channels are reflected and end at their mean height. The rightward wisp tips are near x = 324, 271 and 243, with open rolls below each. The two lobes of the lower S end near y = 264. The scale is 0.526 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, right page, second row, second column from the right: ふじの山 (右頁、二段目、右から二列目「ふじの山」); public domain (保護期間満了); read 2026-12-09.
+
+39 guides, 1 shapes, 75 steps.
 
 ## Three stars · 三つ星 (`mitsu-boshi`)
 
@@ -8074,6 +8172,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 17 guides, 7 shapes, 38 steps.
 
+## War fan · 軍配団扇 (`gunbai-uchiwa`)
+
+Two lobes of the fan blade curve around the diagonal joining the two end tabs. Each lobe uses the curved edges read from its own side of the print. The cord loops pass behind the lobes, and two long diagonal runs cross the seven-eyelet lacing. The outlined bands are filled and the openings between the bands stay white. Tassels at the upper right and bottom retain their differently shaped heads.
+
+扇の左右が、両端の飾りを結ぶ斜めの線をはさんで巻いています。左右の外側と内側の弧は、それぞれ紋帳の線を測って引きます。輪になった紐は扇の後ろを通り、間には七つの穴を結ぶ紐と、斜めに長く走る二本の紐があります。二重線で囲まれた帯は塗り、帯の間は白く抜きます。右上と下の房は、別々の形を残しています。
+
+Note: Two curved blades frame seven eyelets and crossed laces. The cutouts keep the loops and the two tassels distinct. (巻いた二枚の間に七つの穴があり、紐が交差します。輪になった紐と形の異なる二つの房は、白く抜いて描き分けます。)
+
+Measured: The centre of the two rounded lobes is about (144, 164) pixels in the crop, with the left and right extremes about 123 and 115 pixels away on opposite diagonals. The two curling bands were measured separately: the upper reaches crop y = 37 pixels and the lower y = 282. Their bands run 12 to 17 pixels wide along their widest curved edges. The seven open points of the diagonal fastening stand where they do in the cell and are regularised to 9-pixel outer and 4.5-pixel inner radii. The 4.5-pixel cords, two long lace runs and differently tapered tassels are measured from the same cell. The blade bands, tabs and cord bands are read as ink and the spaces between them are paper. The design is scaled at 0.506 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, right page, fourth row, first column from the right: ぐんばいうちは (右頁、四段目、右から一列目「ぐんばいうちは」); public domain (保護期間満了); read 2026-12-09.
+
+226 guides, 46 shapes, 330 steps.
+
 ## Brazier trivet · 五徳 (`gotoku`)
 
 Three hooked rests point inward from a circular wall.
@@ -8365,6 +8477,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 Variant: No cell of its own in the 1892 crest book: the book prints the three-lobed sandbar tray only in a ring, 丸にすはま (frame 45, left page, first row, third column from the right), the package's maru-ni-suhama; its other sandbar trays are other forms. This is that cell's tray without the ring. (1892年の紋帳に、この紋そのものの図はありません。紋帳の三つの丸の州浜は、輪に入った「丸にすはま」（45コマ、左頁、一段目、右から三列目。このパッケージの「丸に州浜」）だけで、ほかの州浜の図は別の形です。この紋は、その図の州浜を輪なしで描いたものです。)
 
 6 guides, 1 shapes, 13 steps.
+
+## Flower sandbar tray · 花州浜 (`hana-suhama`)
+
+Reflect the upper lobe's half-profile and turn it in fifths, rounding the ends of the five open cuts. The book's thin rim touches several points, so fit the tips inside the package's medium ring and its white clearance.
+
+上の花びらの片側を左右に写し、五等分して回し、切れ込みの奥を丸くします。紋帳では細い輪に花びらの先が触れますが、ここでは中輪の内側に白いすき間を残します。
+
+Note: Five pointed lobes leave five round-ended cuts. The package's medium ring leaves a white gap at the tips. (先がとがった五枚の間を丸く抜きます。中輪と花びらの先の間に白いすき間を残します。)
+
+Measured: From frame 45 in crop pixels. The ring is about 300 pixels across. The five pointed tips reach roughly 130 to 144 pixels from the centre, and the cuts reach inward to roughly 46 to 66 pixels. The lobe uses a 130-pixel model reach and a 49-pixel inner reach for the cuts, then scales to the package's standard ring clearance. Its five repeats are exactly 72 degrees apart.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, left page, third row, third column from the right: 花すはま (左頁、三段目、右から三列目「花すはま」); public domain (保護期間満了); read 2026-12-09.
+
+57 guides, 2 shapes, 71 steps.
 
 ## Flower-shaped sandbar tray · 花形州浜 (`hanagata-suhama`)
 
@@ -8957,6 +9083,20 @@ A crescent hull, a mast on its middle, and a square sail a little taller than it
 Variant: No cell of its own in the 1892 crest book: its two boats, frame 32, left page, third and fourth rows, third column (ふね and おち□舟), have no square sail, no seams and no ring. Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。紋帳の二つの舟（32コマ、左頁、三段目と四段目、右から三列目「ふね」「おち□舟」）には、四角い帆も、帆の縫い目も、輪もありません。寸法を紋帳から測った記録はありません。)
 
 0 guides, 4 shapes, 0 steps.
+
+## Boat · 舟 (`fune`)
+
+Set the mast upright and use the mean of the two sides for the hull and stays. Leave the space between the stays open and cut a curved seam and six paired stitches in the hull.
+
+帆柱をまっすぐに立て、船体と綱は紋帳の左右を平均して描きます。綱の間は白く残し、船体に弧の継ぎ目と六対の縫い目を抜きます。
+
+Note: A single mast rises above a curved hull. Paired white stitches follow the deck. (弧を描く船体の中央に一本の帆柱が立ちます。甲板に沿って左右に同じ白い縫い目を並べます。)
+
+Measured: From frame 32 in crop pixels: the raised ends are about 306 pixels apart, and about 117 pixels above the keel. The mast stands midway between them after shifting by a few pixels. Twelve stitch marks are paired across its axis and the seams follow the measured hull. The scale is 0.60 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, third row, third column from the right: boat with a caption beginning ふ (左頁、三段目、右から三列目。ふで始まる名の舟); public domain (保護期間満了); read 2026-12-09.
+
+90 guides, 8 shapes, 119 steps.
 
 ## Scale weight · 分銅 (`fundo`)
 
@@ -9643,6 +9783,20 @@ Measured: The top feathered shaft and the three flared blades use alternating ra
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, first row, third column from the right: 三ッけん矢 (左頁、一段目、右から三列目「三ッけん矢」); public domain (保護期間満了); read 2026-11-27.
 
 118 guides, 7 shapes, 136 steps.
+
+## Crossed spears · 槍違い打ち締め (`yari-chigai-uchishime`)
+
+One curled spear form crosses its mirror. The straight sides taper to two thin ends and the head surrounds a long opening. A round eye sits by the curl. Where the parts cross, a white line parts the front from the back, and two equal strips of the rear shaft show through the open slot between the front rails.
+
+巻きのある槍を、左右を入れ替えた同じ形と交差させます。直線の脇は二本の細い先へと細まり、頭には長い穴があります。巻きのそばには丸い穴をあけます。交わるところで手前と後ろを白く分け、手前の長いすき間から奥の柄を二筋のぞかせます。
+
+Note: Two mirrored spear forms cross. Two strips of the rear shaft show through the open slot. (巻きのある槍を左右対称に置きます。手前の細長いすき間に奥の柄が二筋見えます。)
+
+Measured: Frame 27, in crop pixels. The two printed curl tips differ by about 13 pixels in height. The curls use one mirrored profile, with the break averaging the angles of the two mouths. The eyes are rounded to radius 3.9 pixels. The open slot runs from the parted tips to the rounded crown near (198, 99). The two strips are both 10.5 crop pixels wide, averaged from the printed crossings. One crop pixel corresponds to 0.59 page units.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, right page, fourth row, first column from the right: やりちがひ打メ (右頁、四段目、右から一列目「やりちがひ打メ」); public domain (保護期間満了); read 2026-12-09.
+
+33 guides, 3 shapes, 60 steps.
 
 ## Knotted cotton · 結綿 (`yuiwata`)
 
@@ -12016,6 +12170,20 @@ Measured: The notched frame is about 317 by 258 pixels. The flower spans roughly
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, third row, second column from the right: さいづちひし (右頁、三段目、右から二列目「さいづちひし」); public domain (保護期間満了); read 2026-11-27.
 
 72 guides, 6 shapes, 93 steps.
+
+## Woven-ribbon pattern · 浮線綾 (`fusen-ryo`)
+
+Four rounded scrolls turn in quarters around the sixteen-petal blossom from frame 32. Broad half flowers meet the patterned rim through solid bases.
+
+32コマの十六弁の花を囲み、丸い巻きの図を四分の一回転ずつ置きます。縁の半花は幅を広くし、根元を輪につなげます。
+
+Note: The four curled figures and the half flowers repeat at exact quarters. The thin outer line is part of the field. (巻きのある四つの図と半分の花を、正確に四等分して置きます。外側の細い線も文様の一部です。)
+
+Measured: Frame 32, in crop pixels. The field is about 311 pixels across and slightly flatter in height; it is set out at radius 155 with a 4-pixel edge. The central blossom reaches 56 pixels. The cardinal and diagonal fans have nine and seven petals, and reach 59 and 45 pixels from their common radius of 154. The upper-left scroll is centred 59 pixels left of and above the flower; its repeated arms reach about 30 pixels. The narrow edge belongs to the motif. The scale is 0.614 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, first row, fourth column from the right: ふせんりやう (左頁、一段目、右から四列目「ふせんりやう」); public domain (保護期間満了); read 2026-12-09.
+
+71 guides, 94 shapes, 99 steps.
 
 ## Left manji · 左万字 (`hidari-manji`)
 
