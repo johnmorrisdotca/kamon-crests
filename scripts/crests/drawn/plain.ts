@@ -170,31 +170,6 @@ export const takedaBuild = (c: Builder, part: string, reach: number): void => {
   }
 };
 
-/** The four bars of 井桁, with two leaning each way and their ends standing out past the crossings. */
-export const igetaBars = (): Region[] => {
-  const w = 21;
-  const off = 42;
-  const long = 72;
-  const bars: Region[] = [];
-  for (const lean of [45, -45]) {
-    const along = polar(1, lean);
-    const across = polar(1, lean + 90);
-    for (const side of [-1, 1]) {
-      const mid: V = [across[0] * off * side, across[1] * off * side];
-      const from: V = [mid[0] - along[0] * long, mid[1] - along[1] * long];
-      const to: V = [mid[0] + along[0] * long, mid[1] + along[1] * long];
-      bars.push(thickSeg(from, to, w));
-    }
-  }
-  return bars;
-};
-
-export const igetaBuild = (c: Builder, part: string, reach: number): void => {
-  const placing: Placing = { k: reach / 100 };
-  c.guideCircle(C0, reach);
-  for (const bar of igetaBars()) c.fill(part, toPath([bar], placing));
-};
-
 /** The crescent, 三日月: the disc of the layout circle with a circle of 88 cut from it, struck 18 up and to the left of the centre, so the horns nearly close. */
 export const mikazukiBuild = (
   c: Builder,

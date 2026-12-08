@@ -1,3 +1,4 @@
+import { RING_GAP } from "../construct/builder.ts";
 import { R } from "../construct/geo.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { hanagataIzutsuBuild, izutsuBuild } from "./drawn/families.ts";
@@ -43,6 +44,30 @@ export const sumitateIzutsu = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 6, place: { en: "right page, third row, first column counted from the right: 角立いづつ (measured, and drawn with compass and ruler)", ja: "右頁、三段目、右から一列目「角立いづつ」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-11-29", measured: true },
   build(c) {
     izutsuBuild(c, PART, R, { turn: 45, inner: 30, outer: 94, end: 119 });
+  },
+});
+
+export const maruNiSumitateIzutsu = defineCrest({
+  id: "maru-ni-sumitate-izutsu",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the motif is the package's 隅立て井筒 (sumitate-izutsu), drawn from frame 6, right page, third row, first column from the right: 角立いづつ. In the plain drawing, the eight outside corners of the four rail ends are farthest from the centre, at 96 page units, the plain drawing's layout circle. The motif is scaled by 75.7 / 96 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units. 75.7 is the package's ring clearance, the inner radius less 3.5 units of white, so in the variant the farthest points stand 75.7 from the centre, with 3.5 units of white between them and the ring's inner edge.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は6コマ、右頁、三段目、右から一列目の「角立いづつ」から描いた、このパッケージの「隅立て井筒」です。輪のない絵で中心からいちばん遠いのは四本の材の端にある八つの外側の角で、その距離は図の単位で96（輪のない絵の割り付けの円）です。図柄を75.7÷96倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2です。75.7は、このパッケージの輪のすき間で、輪の内側の半径から白の3.5を引いた値です。縮めた図柄のいちばん外は中心から75.7のところにあり、輪の内側との間に3.5の白いすき間が残ります。",
+  },
+  name: { en: "Well curb on point in a circle", ja: "丸に隅立て井筒" },
+  reading: "まるにすみたていづつ",
+  romaji: "maru ni sumitate izutsu",
+  frame: "ring-medium",
+  motifs: sumitateIzutsu.motifs,
+  families: [],
+  construction: {
+    en: "A medium ring encloses the well curb on point. The well curb keeps the plain drawing's corner-up orientation and square opening.",
+    ja: "「隅立て井筒」を中輪の中に収めます。井筒は輪のない絵と同じく角で立て、中央の穴も正方形のままです。",
+  },
+  source: sumitateIzutsu.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / R);
+    sumitateIzutsu.build(c);
   },
 });
 

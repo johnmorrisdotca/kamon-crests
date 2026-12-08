@@ -6,7 +6,53 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **井桁 (`igeta`) is redrawn from frame 6** of the 1892 crest book, with broader rails, stepped ends and a smaller diamond opening. 丸に井桁 uses the same drawing at the standard ring clearance.
+
+- **角桛 (`kaku-kase`) is redrawn from frame 16** of the 1892 crest book, with a clearly outlined diamond in front of the central cross and four equal T-shaped ends.
+
+- **花菱崩し (`hanabishi-kuzushi`) is redrawn from frame 8** of the 1892 crest book. Its four pointed eyes now meet the outer curves at the shoulder crossings.
+
+- **割り花菱 (`wari-hanabishi`) is redrawn from frame 9** of the 1892 crest book. The lozenge is levelled, the side petals' inner edges now curve out to the corners in two arcs, and the middle petal is a three-lobed shape.
+
+- **三つ三味駒 (`mitsu-shamigoma`) is redrawn from frame 33** of the 1892 crest book. The lower pair meets at the foot, with a broad pointed opening between the two bridges.
+
+- **紅葉 (`momiji`) and 丸に紅葉 (`maru-ni-momiji`) are redrawn from the maple leaf in frame 44.** The leaf has broader shoulders, a curved basal band, five separately placed veins and a gently flared stalk.
+
+- **袋 (`fukuro`) is redrawn from its cell in frame 32.** The bag has a double-line cord with open loops at both ends, curls along the mouth, and three fuller lobes with separate folds.
+
+- **裏唐花 (`ura-karahana`) is redrawn from its cell in frame 18.** The flower has distinct three-lobed petals, a rounded calyx, and the curved stem that joins it off-centre.
+
+- **開き文 (`hiraki-bumi`) is redrawn from its cell in frame 32.** The open sheet has the print's shallow waves and bowed fold, and the wider roll ends in a flattened spiral.
+
 ### Added
+
+- **丸に八重梅 (`maru-ni-yae-ume`), a variant.** 八重梅 (frame 24, 八重むめ) in the package's medium ring. In the scaled motif, the crowns of the five front petals are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.
+
+- **丸に雪持ち根笹 (`maru-ni-yukimochi-ne-zasa`), a variant.** 雪持ち根笹 (frame 38, ゆきもち根さゝ) in the package's medium ring. In the scaled motif, the two outer lobes of the snow cap are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.
+
+- **丸に重ね三階菱 (`maru-ni-kasane-sangai-bishi`), a variant.** 重ね三階菱 (frame 43, 重ね三がいひし) in the package's medium ring. In the scaled motif, the side corners of the lowest lozenge are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.
+
+- **丸に菊一 (`maru-ni-kiku-ichi`), a variant.** 菊一 (frame 39, きく一) in the package's medium ring. In the scaled motif, the two lower outside corners of the bar are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.
+
+- **丸に剣桔梗 (`maru-ni-ken-kikyo`), a variant.** 剣桔梗 (frame 40, 釼ききやう) in the package's medium ring. In the scaled motif, the tips of the five petals are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.
+
+- **丸に違い扇 (`maru-ni-chigai-ogi`), a variant.** 違い扇 (frame 36, ちがひあふぎ) in the package's medium ring. In the scaled motif, the rounded ends of the two handles are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.
+
+- **丸に隅立て井筒 (`maru-ni-sumitate-izutsu`), a variant.** 隅立て井筒 (frame 6, 角立いづつ) in the package's medium ring. In the scaled motif, the eight outside corners of the four rail ends are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.
+
+- **丸に抱き梶の葉 (`maru-ni-daki-kaji-no-ha`), a variant.** 抱き梶の葉 (frame 17, 抱きかぢのは) in the package's medium ring. In the scaled motif, the lower outside curves of the two leaves are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.
+
+- **丸に三つ輪宝 (`maru-ni-mitsu-rinpo`), a variant.** 三つ輪宝 (frame 13, 三ッりんぼう) in the package's medium ring. In the scaled motif, the tips of the six knobs on the wheel are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.
+
+- **丸に将棋駒 (`maru-ni-shogi-koma`), a variant.** 将棋駒 (frame 33, 将棋こま) in the package's medium ring. In the scaled motif, the lower outside corner of the visible right side of the piece is the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.
+
+- **丸に三つ河骨 (`maru-ni-mitsu-kohone`), a variant.** 三つ河骨 (frame 33, 三ッこうほね) in the package's medium ring. In the scaled motif, the tips of the three leaves are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.
+
+- **丸に稲妻菱 (`maru-ni-inazumabishi`), a variant.** 稲妻菱 (frame 6, 稲妻菱) in the package's medium ring. In the scaled motif, the left and right tips of the lozenge are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.
+
+- **丸に隅立て稲妻 (`maru-ni-sumitate-inazuma`), a variant.** 隅立て稲妻 (frame 6, 角立いなづま) in the package's medium ring. In the scaled motif, the four corners of the corner-up square are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.
 
 - **一つ熨斗 (`hitotsu-noshi`), a single bundle of noshi,** drawn from its own cell in frame 26 of the 1892 crest book (left page, second row, first column from the right, 一ッのし): strips of noshi paper bound by a tie of three cords, three spreading upward and four downward, with folded flaps, black with a white line between each strip; its three cords are made equal. 1892年の紋帳26コマ（左頁、二段目、右から一列目「一ッのし」）にあるこの紋そのものの図から描いた一つ熨斗です。三本の紐で結んだ熨斗の束で、上へ三本、下へ四本の帯が広がり、折り返しがあります。帯も折り返しも紐も黒で、間を白い線で分け、三本の紐は同じ太さにそろえています。
 

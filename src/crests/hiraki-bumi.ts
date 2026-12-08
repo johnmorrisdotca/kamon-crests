@@ -2,7 +2,7 @@
 
 /**
  * The crest 開き文 (Opened letter), `hiraki-bumi`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 2 shapes, 805 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 3 shapes, 1025 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M27.09 49.85a302.22 302.22 0 0 0 110.75-4.3l-15.38 106.13a562.25 562.25 0 0 1-95.37 1.54v-103.37z\"/><path d=\"M172.91 44.32a21.19 21.19 0 0 0-32.3 1.23l-15.38 106.13a36.52 36.52 0 0 0 37.22 1.54l10.46-108.9zm-25.38 4.3a8.77 8.77 0 0 1 8.77-8.76 8.77 8.77 0 0 1 8.77 8.76 8.77 8.77 0 0 1-8.77 8.77 8.77 8.77 0 0 1-8.77-8.77zm16 0a7.23 7.23 0 0 0-7.23-7.23 7.23 7.23 0 0 0-7.23 7.23 7.23 7.23 0 0 0 7.23 7.23 7.23 7.23 0 0 0 7.23-7.23zm-11.39 0a4.15 4.15 0 0 1 4.16-4.15 4.15 4.15 0 0 1 4.15 4.15 4.15 4.15 0 0 1-4.15 4.16 4.15 4.15 0 0 1-4.16-4.16zm6.77 0a2.61 2.61 0 0 0-2.61-2.61 2.61 2.61 0 0 0-2.62 2.61 2.61 2.61 0 0 0 2.62 2.62 2.61 2.61 0 0 0 2.61-2.62z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M31 50a59 59 0 0 0 36 3 52 52 0 0 1 25-5 46 46 0 0 0 26 2 56 56 0 0 0 21-4 465 465 0 0 0-17 112 41 41 0 0 1-21 1 43 43 0 0 0-26 1 37 37 0 0 0-24-4 67 67 0 0 0-26 2 920 920 0 0 1 1-89 31 31 0 0 1 5-19z\"/><path d=\"M167 89a240 240 0 0 1-3 55 24 24 0 0 1-9 17 61 61 0 0 1-30-3 465 465 0 0 1 16.573-110.462 27.5 27.5 0 0 0 34.508-2.425 290 290 0 0 0-9.081 43.887z\"/><path fill-rule=\"evenodd\" d=\"M142 46a3 3 0 0 1 2-4 24 24 0 0 1 31-3 3 3 0 0 1 2 3 26 26 0 0 1-35 4zm31.271-5.362l-0.894 1.267a17.225 17.225 0 0 0-24.267 4.529 15.225 15.225 0 0 0 19.761-1.884 11.225 11.225 0 0 0-14.758 0.785 7.225 7.225 0 0 0 9.421-0.126l1.026 1.161a8.775 8.775 0 0 1-12.106-0.464 0.775 0.775 0 0 1-0.021-1.057 12.775 12.775 0 0 1 18.073-0.947 0.775 0.775 0 0 1 0.254 0.534 0.775 0.775 0 0 1-0.188 0.548 16.775 16.775 0 0 1-22.979 2.254 0.775 0.775 0 0 1-0.186-1.014 18.775 18.775 0 0 1 26.864-5.586z\"/></svg>";
 
 export default svg;
 export { svg };
