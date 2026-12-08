@@ -233,6 +233,7 @@ export const MOTIFS: readonly MotifTerm[] = [
   m("shape", t("paving-square", "Paving square", "石畳", "いしだたみ", "ishidatami", "A square tile, repeated to make a paving pattern.", "正方形の石を繰り返し並べた模様です。")),
   m("shape", t("square-frame", "Square", "角", "かく", "kaku", "A plain square, here stood on its corner and drawn as a frame.", "ただの正方形で、ここでは角を上下左右に向けて枠にしたものです。")),
   m("shape", t("knot-eye", "Knot-eye", "目結", "めゆい", "meyui", "A square with a small square eye in the middle, from the tied dots of dyed cloth.", "中央に小さな四角い目を抜いた正方形で、絞り染めの粒に由来します。")),
+  m("shape", t("woven-ribbon", "Woven-ribbon pattern", "浮線綾", "ふせんりょう", "fusen ryō", "A round pattern with flowers and curling figures arranged in repeats.", "花と巻きのある図をくり返して円に収めた文様です。")),
   m("shape", t("curled-band", "Curled band", "環", "かん", "kan", "An open curved band with rounded ends that curl inward.", "両端を丸く内へ巻いた、開いた帯の形です。")),
   m("shape", t("manji", "Manji", "卍", "まんじ", "manji", "A Buddhist sign of four arms bent at their ends, used as a Japanese family crest for centuries.", "先を折り曲げた四本の腕をもつ仏教のしるしで、古くから日本の家紋に使われてきました。")),
   m("shape", t("cross", "Cross", "十字", "じゅうじ", "jūji", "Two bars crossing at right angles.", "二本の線が直角に交わった形です。")),

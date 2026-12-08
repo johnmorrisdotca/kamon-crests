@@ -337,6 +337,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `square-frame` about | ただの正方形で、ここでは角を上下左右に向けて枠にしたものです。 | A plain square, here stood on its corner and drawn as a frame. |
 | term `knot-eye` | 目結 (めゆい) | Knot-eye |
 | term `knot-eye` about | 中央に小さな四角い目を抜いた正方形で、絞り染めの粒に由来します。 | A square with a small square eye in the middle, from the tied dots of dyed cloth. |
+| term `woven-ribbon` | 浮線綾 (ふせんりょう) | Woven-ribbon pattern |
+| term `woven-ribbon` about | 花と巻きのある図をくり返して円に収めた文様です。 | A round pattern with flowers and curling figures arranged in repeats. |
 | term `curled-band` | 環 (かん) | Curled band |
 | term `curled-band` about | 両端を丸く内へ巻いた、開いた帯の形です。 | An open curved band with rounded ends that curl inward. |
 | term `manji` | 卍 (まんじ) | Manji |
@@ -552,6 +554,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `hanabishi` | 花菱 (はなびし) | Flower lozenge |
 | family `hikiryo` | 引両 (ひきりょう) | Bar |
 | family `hishi` | 菱 (ひし) | Lozenge |
+| family `fusen-ryo` | 浮線綾 (ふせんりょう) | Woven-ribbon pattern |
 | family `manji` | 卍 (まんじ) | Manji |
 | family `meyui` | 目結 (めゆい) | Knot-eye |
 | family `wa` | 輪 (わ) | Ring |
@@ -3671,6 +3674,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `saizuchi-bishi` name | 才槌菱 (さいづちびし) | Mallet lozenge with a flower |
 | `saizuchi-bishi` construction | 菱の四辺に角形の切り欠きを入れます。斜めの白い筋は中央の花菱に向かいます。花菱のまわりに細い白線を残し、外側の菱と分けます。 | A lozenge has rectangular bites in each side. White diagonal seams lead to the four-petalled flower in its centre. The small white outline around the flower keeps it distinct from the notched field. |
 | `saizuchi-bishi` source, place | 右頁、三段目、右から二列目「さいづちひし」 | right page, third row, second column from the right: さいづちひし |
+| `fusen-ryo` name | 浮線綾 (ふせんりょう) | Woven-ribbon pattern |
+| `fusen-ryo` construction | 中央の花に細い花びらを十六枚置きます。上下左右の縁には大きな半分の花を、斜めの縁には小さな半分の花を内向きに置きます。その間に四つの巻きのある図を置き、同じ図を四分の一回転ずつ回します。外の花の付け根を結ぶ細い線は文様の一部です。 | Sixteen narrow petals circle the flower at the centre. Four larger half flowers face inward from the cardinal points, with four smaller fans on the diagonals. Four hooked figures between them are the same figure at successive quarter turns. The flowers begin at the narrow boundary of the field, which belongs to the design. |
+| `fusen-ryo` note | 巻きのある四つの図と半分の花を、正確に四等分して置きます。外側の細い線も文様の一部です。 | The four curled figures and the half flowers repeat at exact quarters. The thin outer line is part of the field. |
+| `fusen-ryo` source, place | 左頁、一段目、右から四列目「ふせんりやう」 | left page, first row, fourth column from the right: ふせんりやう |
 | `hidari-manji` name | 左万字 (ひだりまんじ) | Left manji |
 | `hidari-manji` construction | 同じ大きさのマス目を縦横に三つずつ並べた正方形に、細い白いすき間を四つ入れます。すき間は各辺からマス目一つ分の長さで、中央のマス目の横まで入ります。四つとも同じ向きにそろえるので、いちばん上の腕は左に曲がります。マス目は正方形の幅の0.31、すき間は0.04です。直線十二本を端から端まで引き、外側の角は外円の上に置きます。 | A square of nine equal cells, three by three, with four narrow white slits: from each side a slit one cell long runs in beside the middle cell, all four turning the same way, so the top arm bends left. A cell is 0.31 of the width and a slit 0.04. Twelve lines are ruled full length; the outer corners stand on the outer circle. |
 | `hidari-manji` note | 卍（まんじ）は仏教のしるしで、古くから日本の家紋に使われてきました。ナチスのハーケンクロイツとは関係がありません。 | The manji (卍) is a Buddhist sign used as a Japanese family crest for centuries; it is unrelated to the Nazi swastika. |

@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **浮線綾 (`fusen-ryo`)**, the patterned field of flowers and curls from frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、花と巻きのある浮線綾を描きました。
+
 - **槍違い打ち締め (`yari-chigai-uchishime`)**, the first spear crest, drawn from frame 27 of the 1892 crest book. 1892年の紋帳の27コマから、槍の系統で最初の紋を描きました。
 
 - **星兜 (`hoshi-kabuto`)**, the first helmet crest, with rivets and three protective rows from frame 19 of the 1892 crest book. 1892年の紋帳の19コマから、鋲と三段の札のある星兜を描きました。

@@ -11703,6 +11703,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 72 guides, 6 shapes, 93 steps.
 
+## Woven-ribbon pattern · 浮線綾 (`fusen-ryo`)
+
+Sixteen narrow petals circle the flower at the centre. Four larger half flowers face inward from the cardinal points, with four smaller fans on the diagonals. Four hooked figures between them are the same figure at successive quarter turns. The flowers begin at the narrow boundary of the field, which belongs to the design.
+
+中央の花に細い花びらを十六枚置きます。上下左右の縁には大きな半分の花を、斜めの縁には小さな半分の花を内向きに置きます。その間に四つの巻きのある図を置き、同じ図を四分の一回転ずつ回します。外の花の付け根を結ぶ細い線は文様の一部です。
+
+Note: The four curled figures and the half flowers repeat at exact quarters. The thin outer line is part of the field. (巻きのある四つの図と半分の花を、正確に四等分して置きます。外側の細い線も文様の一部です。)
+
+Measured: Frame 32 at the middle of the printed lines. The patterned field is about 311 pixels across and slightly flatter in height. It is set out at radius 155 with a 4-pixel edge. The central blossom reaches 56 pixels, with a centre of radius 11.5. The cardinal half flowers extend about 53–58 pixels inward and the diagonal half flowers about 31–37; the drawing adopts 54 and 35 respectively, with nine and seven rays. The four curled groups are irregularly spaced by several pixels; the upper-left group is set at (−57, 63) from the blossom and turned by exact quarters, and its four ends are made equal at the measured upper reach of 29 pixels. The print's edge is part of the woven field, so the standard outer frame is not applied. The drawing uses 0.614 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, first row, fourth column from the right: ふせんりやう (左頁、一段目、右から四列目「ふせんりやう」); public domain (保護期間満了); read 2026-12-09.
+
+62 guides, 30 shapes, 92 steps.
+
 ## Left manji · 左万字 (`hidari-manji`)
 
 A square of nine equal cells, three by three, with four narrow white slits: from each side a slit one cell long runs in beside the middle cell, all four turning the same way, so the top arm bends left. A cell is 0.31 of the width and a slit 0.04. Twelve lines are ruled full length; the outer corners stand on the outer circle.
