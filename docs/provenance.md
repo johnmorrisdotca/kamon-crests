@@ -2388,6 +2388,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 34 guides, 7 shapes, 55 steps.
 
+## Paulownia wheel with inward flower spikes · 桐の花車 (`kiri-no-hana-guruma`)
+
+Six broad leaves with three pairs of veins face out, each with a five-floret spike pointing in. The top leaf measures about 137 × 80 pixels in the cell, giving a width of 78 and a depth of 47 units.
+
+三対の葉脈がある広い葉六枚を外へ向け、葉ごとに花を五つつけた花穂を内へ向けます。図の上の葉は横約137画素、縦約80画素で、作図では幅78、奥行き47単位です。
+
+Note: The print's six spokes reach 155–167 pixels. Set them at 60° intervals and 95 units from the centre, with 2-unit veins and floret seams. (図の六枚の葉は中心から155〜167画素に達します。作図では60度ずつ回して95単位にそろえ、葉脈と花の間を幅2単位残しました。)
+
+Measured: The cell gives the leaf length, width, shoulder curves and vein locations. Each 4-unit stalk is cut from the surrounding two floret pairs with 2 units of white on either side, ending at the inner bud. The regularised units are based on the mean of the six printed reaches, about 1.72 pixels to a unit.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, first row, second column from the right: きりのとう車 (左頁、一段目、右から二列目「きりのとう車」); public domain (保護期間満了); read 2026-12-09.
+
+51 guides, 12 shapes, 73 steps.
+
 ## Five-three-five paulownia on a black disc · 石持ち五三桐 (`kokumochi-gosan-no-kiri`)
 
 The five-three-five paulownia opens in a solid disc. The flower stalks and scalloped leaves are cut out in white, leaving the veins dark.

@@ -574,6 +574,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 桐車 (`kiri-guruma`) was measured from frame 38 of the 1892 crest book (left page, fourth row, first column from the right).
 
+桐の花車 (`kiri-no-hana-guruma`) was measured from [frame 38](https://dl.ndl.go.jp/pid/780550/1/38) of the 1892 crest book (left page, first row, second column from the right, きりのとう車), read 2026-12-09.
+
 三つ割り桐 (`mitsu-wari-kiri`) was measured from frame 38 of the 1892 crest book (left page, first row, fourth column from the right).
 
 糸輪六枚笹 (`itowa-rokumai-zasa`) was measured from frame 38 of the 1892 crest book (right page, third row, first column from the right).

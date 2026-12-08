@@ -2786,6 +2786,21 @@
   "houses": []
  },
  {
+  "ja": "桐の花車",
+  "reading": "きりのはなぐるま",
+  "romaji": "kiri no hana guruma",
+  "en": "Paulownia wheel with inward flower spikes",
+  "chapter": "plants",
+  "family": "桐",
+  "familyReading": "きり",
+  "familyEn": "Paulownia",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 38, left page, row 1, column 2 (name only)"
+  ],
+  "houses": []
+ },
+ {
   "ja": "桐蝶",
   "reading": "きりちょう",
   "romaji": "kiri chō",

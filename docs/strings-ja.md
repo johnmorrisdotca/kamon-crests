@@ -1335,6 +1335,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hana-kiri-guruma` name | 花桐車 (はなきりぐるま) | Paulownia flower wheel |
 | `hana-kiri-guruma` construction | 葉脈のある葉を六枚、小さな丸い軸のまわりに回して置きます。細長い葉の先を外へ向け、葉脈は丸く刻んだ縁の手前で止めます。 | Six veined leaves turn around a small circular hub. The narrow lobes point outward and the white veins stop before the scalloped edges. |
 | `hana-kiri-guruma` source, place | 左頁、三段目、右から一列目「花きりぐるま」 | left page, third row, first column from the right: 花きりぐるま |
+| `kiri-no-hana-guruma` name | 桐の花車 (きりのはなぐるま) | Paulownia wheel with inward flower spikes |
+| `kiri-no-hana-guruma` construction | 三対の葉脈がある広い葉六枚を外へ向け、葉ごとに花を五つつけた花穂を内へ向けます。図の上の葉は横約137画素、縦約80画素で、作図では幅78、奥行き47単位です。 | Six broad leaves with three pairs of veins face out, each with a five-floret spike pointing in. The top leaf measures about 137 × 80 pixels in the cell, giving a width of 78 and a depth of 47 units. |
+| `kiri-no-hana-guruma` note | 図の六枚の葉は中心から155〜167画素に達します。作図では60度ずつ回して95単位にそろえ、葉脈と花の間を幅2単位残しました。 | The print's six spokes reach 155–167 pixels. Set them at 60° intervals and 95 units from the centre, with 2-unit veins and floret seams. |
+| `kiri-no-hana-guruma` source, place | 左頁、一段目、右から二列目「きりのとう車」 | left page, first row, second column from the right: きりのとう車 |
 | `kokumochi-gosan-no-kiri` name | 石持ち五三桐 (こくもちごさんのきり) | Five-three-five paulownia on a black disc |
 | `kokumochi-gosan-no-kiri` construction | 黒い円から五三桐を白く抜きます。花の茎と丸く刻んだ葉を白くし、葉脈を黒く残します。 | The five-three-five paulownia opens in a solid disc. The flower stalks and scalloped leaves are cut out in white, leaving the veins dark. |
 | `kokumochi-gosan-no-kiri` source, place | 左頁、二段目、右から二列目「こくもち五三きり」 | left page, second row, second column from the right: こくもち五三きり |
