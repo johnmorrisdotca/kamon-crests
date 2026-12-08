@@ -8,7 +8,7 @@ import { myogaBuild } from "./drawn/myoga.ts";
 import { tsutaBuild } from "./drawn/tsuta.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { futatsuBuild } from "./tomoe.ts";
-import { defineCrest } from "./util.ts";
+import { defineCrest, fam } from "./util.ts";
 
 const READ_AT = "2026-11-25";
 
@@ -19,7 +19,11 @@ export const maruNiKumaiZasa = defineCrest({
   romaji: "maru ni kumai-zasa",
   frame: "ring-medium",
   motifs: [{ motif: "bamboo-grass", count: 9, arrangement: "radial" }],
-  families: [],
+  families: [fam("Maruyama", "丸山", "まるやま")],
+  familySources: [
+    { en: "Maruyama (Narusawa, Yamanashi) — Narusawa village history, p. 479",
+      ja: "丸山（山梨県鳴沢村） — 鳴沢村誌 479ページ", url: "https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=19" },
+  ],
   aliases: ["bamboo leaves in a ring"],
   construction: {
     en: "The nine bamboo-grass leaves inside a ring about a tenth of the diameter thick, their tips a narrow white line from it.",
@@ -39,7 +43,11 @@ export const maruNiTsuta = defineCrest({
   romaji: "maru ni tsuta",
   frame: "ring-medium",
   motifs: [{ motif: "ivy", count: 1, arrangement: "single" }],
-  families: [],
+  families: [fam("Morita", "森田", "もりた")],
+  familySources: [
+    { en: "Morita (Nasu branch, Nasu-Karasuyama, Tochigi) — Takazawa, Surname-to-Crest Dictionary, Morita, via the source index",
+      ja: "森田（栃木県那須烏山市の那須氏の一族） — 高澤等『苗字から引く家紋の事典』森田の項（出典索引経由）", url: "https://folklore2017.com/kamon/kamon2/0337.htm" },
+  ],
   aliases: ["ivy in a ring"],
   construction: {
     en: "The ivy leaf inside a ring about a tenth of the diameter thick, a narrow white line between them.",
