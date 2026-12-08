@@ -546,17 +546,19 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 27 guides, 3 shapes, 37 steps.
 
-## Peeping plum bowl · 覗き梅鉢 (`nozoki-umebachi`)
+## Plum branch round · 梅枝丸 (`ume-eda-maru`)
 
-Three petals peek up above the lower rim. The middle petal is a disc and the next two are clipped by the circle inside the ring. Only the top of the heart and a few short rays show.
+A curved trunk encircles two overlapping front-facing plum blossoms and one side-facing bloom. Short forked branches and buds join the trunk.
 
-輪の下の縁から花びらを三枚のぞかせます。中央の花びらは円で、両脇の花びらは輪の内側の円で切ります。丸い中心の上端と短いしべだけを見せます。
+曲がった幹で、重なった正面向きの梅二輪と横向きの梅一輪を囲みます。幹には二股の小枝やつぼみを添えます。
 
-Measured: Frame 24: the middle disc is about one third of the inside diameter and its centre lies just under two fifths of the radius below the middle of the ring. The two neighbouring discs rise to near the middle disc’s centre line and stand a fine gap away. Short rays and the upper edge of the heart are visible.
+Note: Space each front-facing flower's five petals evenly and keep the flowers' different sizes. Leave one white seam where the lower blossoms overlap. (正面向きの花には花びらを五枚ずつ等間隔に置き、花の大きさの違いを残します。下の花が重なるところは白いすき間を一本入れます。)
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, second row, third column from the right: のぞきむめばち (左頁、二段目、右から三列目「のぞきむめばち」); public domain (保護期間満了); read 2026-11-26.
+Measured: The frame 25 crop was centred at (172, 147), with .59 units per pixel. The curved trunk has outer and inner radii of 92.5 and 87 units. The two front-facing flowers are centred at (140, 210) and (212, 216) print pixels, with outer reaches of about 34 and 29 units; thirteen stamens show on the front flower. The side flower, buds and unequal branches follow the same cell.
 
-19 guides, 4 shapes, 35 steps.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, third row, third column from the right: 梅えだ丸 (右頁、三段目、右から三列目「梅えだ丸」); public domain (保護期間満了); read 2026-12-09.
+
+218 guides, 6 shapes, 304 steps.
 
 ## Double front-facing plum blossom · 八重向こう梅 (`yae-muko-ume`)
 
@@ -581,6 +583,18 @@ Measured: Frame 24: the five outer petals rise to about the same height. Their c
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, second row, fourth column from the right: 八重むめ (左頁、二段目、右から四列目「八重むめ」); public domain (保護期間満了); read 2026-11-26.
 
 41 guides, 11 shapes, 64 steps.
+
+## Peeping plum bowl · 覗き梅鉢 (`nozoki-umebachi`)
+
+Three petals peek up above the lower rim. The middle petal is a disc and the next two are clipped by the circle inside the ring. Only the top of the heart and a few short rays show.
+
+輪の下の縁から花びらを三枚のぞかせます。中央の花びらは円で、両脇の花びらは輪の内側の円で切ります。丸い中心の上端と短いしべだけを見せます。
+
+Measured: Frame 24: the middle disc is about one third of the inside diameter and its centre lies just under two fifths of the radius below the middle of the ring. The two neighbouring discs rise to near the middle disc’s centre line and stand a fine gap away. Short rays and the upper edge of the heart are visible.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, second row, third column from the right: のぞきむめばち (左頁、二段目、右から三列目「のぞきむめばち」); public domain (保護期間満了); read 2026-11-26.
+
+19 guides, 4 shapes, 35 steps.
 
 ## Double plum blossom in a circle · 丸に八重梅 (`maru-ni-yae-ume`)
 

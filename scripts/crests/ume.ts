@@ -15,6 +15,7 @@ import { haTsukiMitsuUmeBuild } from "./drawn/ha-tsuki-mitsu-ume.ts";
 import { youkenUmebachiBuild } from "./drawn/youken-umebachi.ts";
 import { kaoiMukoUmeBuild } from "./drawn/kaoi-muko-ume.ts";
 import { umeZuruBuild } from "./drawn/ume-zuru.ts";
+import { umeEdaMaruBuild } from "./drawn/ume-eda-maru.ts";
 
 export const yaeUme = defineCrest({
   id: "yae-ume",
@@ -266,6 +267,28 @@ export const umeZuru = defineCrest({
   build(c) {
     umeZuruBuild(c);
   },
+});
+
+export const umeEdaMaru = defineCrest({
+  id: "ume-eda-maru",
+  name: { en: "Plum branch round", ja: "梅枝丸" },
+  reading: "うめえだまる",
+  romaji: "ume eda maru",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 3, arrangement: "single" }],
+  families: [],
+  aliases: ["梅えだ丸", "梅枝の丸", "ume eda no maru", "round plum branch"],
+  construction: {
+    en: "A curved trunk encircles two overlapping front-facing plum blossoms and one side-facing bloom. Short forked branches and buds join the trunk.",
+    ja: "曲がった幹で、重なった正面向きの梅二輪と横向きの梅一輪を囲みます。幹には二股の小枝やつぼみを添えます。",
+  },
+  note: {
+    en: "Space each front-facing flower's five petals evenly and keep the flowers' different sizes. Leave one white seam where the lower blossoms overlap.",
+    ja: "正面向きの花には花びらを五枚ずつ等間隔に置き、花の大きさの違いを残します。下の花が重なるところは白いすき間を一本入れます。",
+  },
+  measured: "The frame 25 crop was centred at (172, 147), with .59 units per pixel. The curved trunk has outer and inner radii of 92.5 and 87 units. The two front-facing flowers are centred at (140, 210) and (212, 216) print pixels, with outer reaches of about 34 and 29 units; thirteen stamens show on the front flower. The side flower, buds and unequal branches follow the same cell.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, third row, third column from the right: 梅えだ丸", ja: "右頁、三段目、右から三列目「梅えだ丸」" }, read: "2026-12-09", measured: true },
+  build: umeEdaMaruBuild,
 });
 
 export const mukoNejiUme = defineCrest({

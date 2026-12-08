@@ -30,6 +30,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **梅枝丸 (`ume-eda-maru`).** Three plum blossoms and buds on a curved trunk from frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、曲がった幹に梅の花三輪とつぼみを添えた紋を描きました。
+
 - **梅鶴 (`ume-zuru`).** A plum blossom forms the body of a flying crane from frame 24 of the 1892 crest book. 1892年の紋帳の24コマから、梅の花を胴にした飛ぶ鶴を描きました。
 
 - **香い向こう梅 (`kaoi-muko-ume`).** Thirty stamens fill the centre of five rounded petals from frame 24 of the 1892 crest book. 1892年の紋帳の24コマから、五枚の花びらと三十本のしべを持つ梅を描きました。

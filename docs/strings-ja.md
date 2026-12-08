@@ -756,15 +756,19 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsuwari-umebachi` name | 三つ割り梅鉢 (みつわりうめばち) | Three split plum bowls |
 | `mitsuwari-umebachi` construction | 梅鉢を三つ、それぞれの真ん中を外の円の上に置いて、3分の1回転ずつ回して並べます。外の円で、それぞれを半分に切ります。梅鉢ごとに見えるのは、丸い花びら三枚（内側を向く一枚と、その両側に一枚ずつ）と、真ん中の円、そのまわりの十個の小さな片の輪です。真ん中の円と輪は、どちらも半分だけ見えます。内側を向く三つの花びらが、中心のまわりに集まります。 | Three plum bowls stand with their middles on the enclosing circle, a third of a turn apart, and the circle cuts each in half. Of each bowl three petal discs show, the one that points inward and one to each side of it, with half of its middle disc and of the ring of ten small tiles round it. The three petals that point inward stand together round the centre. |
 | `mitsuwari-umebachi` source, place | 左頁、一段目、右から三列目「三ッワリむめばち」 | left page, first row, third column from the right: 三ッワリむめばち |
-| `nozoki-umebachi` name | 覗き梅鉢 (のぞきうめばち) | Peeping plum bowl |
-| `nozoki-umebachi` construction | 輪の下の縁から花びらを三枚のぞかせます。中央の花びらは円で、両脇の花びらは輪の内側の円で切ります。丸い中心の上端と短いしべだけを見せます。 | Three petals peek up above the lower rim. The middle petal is a disc and the next two are clipped by the circle inside the ring. Only the top of the heart and a few short rays show. |
-| `nozoki-umebachi` source, place | 左頁、二段目、右から三列目「のぞきむめばち」 | left page, second row, third column from the right: のぞきむめばち |
+| `ume-eda-maru` name | 梅枝丸 (うめえだまる) | Plum branch round |
+| `ume-eda-maru` construction | 曲がった幹で、重なった正面向きの梅二輪と横向きの梅一輪を囲みます。幹には二股の小枝やつぼみを添えます。 | A curved trunk encircles two overlapping front-facing plum blossoms and one side-facing bloom. Short forked branches and buds join the trunk. |
+| `ume-eda-maru` note | 正面向きの花には花びらを五枚ずつ等間隔に置き、花の大きさの違いを残します。下の花が重なるところは白いすき間を一本入れます。 | Space each front-facing flower's five petals evenly and keep the flowers' different sizes. Leave one white seam where the lower blossoms overlap. |
+| `ume-eda-maru` source, place | 右頁、三段目、右から三列目「梅えだ丸」 | right page, third row, third column from the right: 梅えだ丸 |
 | `yae-muko-ume` name | 八重向こう梅 (やえむこううめ) | Double front-facing plum blossom |
 | `yae-muko-ume` construction | 五つの丸いふくらみで梅の花の正面を形作り、その間から二重目の丸い花びらの先をのぞかせます。小さな丸い中心から、先に点のある細い白いしべを三十本放射状に伸ばします。 | Five rounded lobes form the face of the plum. The rounded tips of a second row show between them. Thirty fine white stamens, each tipped with a dot, radiate from the small round heart. |
 | `yae-muko-ume` source, place | 左頁、一段目、右から四列目「八重むかふ梅」 | left page, first row, fourth column from the right: 八重むかふ梅 |
 | `yae-ume` name | 八重梅 (やえうめ) | Double plum blossom |
 | `yae-ume` construction | 丸い中心を幅広い花びら五枚で囲み、それぞれに短い白いしべを入れます。花びらの肩と肩の間から、奥の丸い花びら五枚の先を見せます。 | Five broad petals crowd around a round heart. A short white stamen rises inside each one. Between the outer shoulders, the tops of five round petals show from behind. |
 | `yae-ume` source, place | 左頁、二段目、右から四列目「八重むめ」 | left page, second row, fourth column from the right: 八重むめ |
+| `nozoki-umebachi` name | 覗き梅鉢 (のぞきうめばち) | Peeping plum bowl |
+| `nozoki-umebachi` construction | 輪の下の縁から花びらを三枚のぞかせます。中央の花びらは円で、両脇の花びらは輪の内側の円で切ります。丸い中心の上端と短いしべだけを見せます。 | Three petals peek up above the lower rim. The middle petal is a disc and the next two are clipped by the circle inside the ring. Only the top of the heart and a few short rays show. |
+| `nozoki-umebachi` source, place | 左頁、二段目、右から三列目「のぞきむめばち」 | left page, second row, third column from the right: のぞきむめばち |
 | `maru-ni-yae-ume` name | 丸に八重梅 (まるにやえうめ) | Double plum blossom in a circle |
 | `maru-ni-yae-ume` construction | 「八重梅」を中輪の中に収めます。手前と奥の花びらや短い白いしべは、輪のない絵と同じ形と間隔です。 | The double plum blossom is placed inside a medium ring. The two layers of petals and the short white stamens keep the plain drawing's cut and spacing. |
 | `maru-ni-yae-ume` source, place | 左頁、二段目、右から四列目「八重むめ」 | left page, second row, fourth column from the right: 八重むめ |

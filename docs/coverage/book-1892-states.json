@@ -3378,7 +3378,10 @@
       ]
     },
     "25-R-3-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "ume-eda-maru"
+      ]
     },
     "25-R-3-4": {
       "status": "missing"
@@ -6895,8 +6898,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 971,
-      "missing": 259,
+      "drawn": 972,
+      "missing": 258,
       "held": 66
     },
     "frames": {
@@ -7022,8 +7025,8 @@
       },
       "25": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 7,
+        "drawn": 25,
+        "missing": 6,
         "held": 1
       },
       "26": {
@@ -7384,8 +7387,8 @@
       },
       "25R": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 5,
+        "drawn": 11,
+        "missing": 4,
         "held": 1
       },
       "25L": {
