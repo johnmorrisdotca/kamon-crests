@@ -105,6 +105,7 @@ export const MOTIFS: readonly MotifTerm[] = [
   m("plant", t("oak", "Oak", "柏", "かしわ", "kashiwa", "A tree whose long lobed leaves wrapped food offered to the gods.", "長く切れ込みのある葉の木で、その葉は神に供える食物を包むのに使われました。")),
   m("plant", t("bamboo-grass", "Bamboo grass", "笹", "ささ", "sasa", "Low bamboo with long narrow leaves, shown as a spray.", "細長い葉をつける丈の低い竹で、葉の房として描かれます。")),
   m("plant", t("daikon", "Daikon radish", "大根", "だいこん", "daikon", "A long radish shown with its leafy crown and pointed root.", "葉と先のとがった根で表す大根です。")),
+  m("plant", t("eggplant", "Eggplant", "茄子", "なす", "nasu", "Eggplant fruit, with its leafy cap and curling shoots.", "葉のようなへたと、巻いて伸びる枝のある茄子です。")),
   m("plant", t("dianthus", "Pink (dianthus)", "撫子", "なでしこ", "nadeshiko", "A flower with five broad, finely toothed petals.", "細かい刻みのある幅広い花びらを五枚持つ花です。")),
   m("plant", t("china-pink", "China pink", "石竹", "せきちく", "sekichiku", "A flower with five sharply toothed petals around a round heart.", "縁にとがった刻みのある五枚の花びらが、丸い花芯を囲む花です。")),
   m("plant", t("tea-fruit", "Tea fruit", "茶の実", "ちゃのみ", "cha no mi", "A fruit with a rounded face and pointed leaves.", "丸い実と先のとがった葉を組み合わせます。")),
