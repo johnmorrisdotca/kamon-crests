@@ -183,7 +183,9 @@ export { svg };
   lines.push(`| ${numbers[def.id]} | \`${def.id}\`${def.variantSource === undefined ? "" : " *variant*"} | ${def.name.ja} | ${def.name.en} | ${place.family} | ${place.variantKind} | ${def.frame} | ${def.motifs.map((use) => `${use.motif} ×${use.count}`).join(", ")} | ${bytesOf(svg)} |`);
 }
 
-const { index: bookIndex, states: bookStates } = writeBookStates(built.map(({ def }) => ({ id: def.id, no: numbers[def.id], source: def.source, origin: def.variantSource === undefined ? "book" : "variant" })));
+const { index: bookIndex, states: bookStates, links: bookLinks } = writeBookStates(built.map(({ def }) => ({ id: def.id, no: numbers[def.id], source: def.source, origin: def.variantSource === undefined ? "book" : "variant" })));
+if (bookLinks.unmatched.length > 0) throw new Error(`Crests from the book whose source is not a cell of the index: ${bookLinks.unmatched.join(", ")}`);
+console.log(`book index: ${bookLinks.cells.size} cells linked to ${[...bookLinks.cells.values()].flat().length} crests from the book; ${bookLinks.shared.length} cells cited by more than one.`);
 writeCountDocuments(records, MOTIFS);
 
 const ids = built.map(({ def }) => def.id);
@@ -311,7 +313,7 @@ the crest's diameter, 0.087 at the median; the white between ring and motif is 0
 the motif reaches 0.77 to 0.80 of the outer radius. So a medium ring is 16.8 on the 192 of the layout circle, the white inside it 3.5,
 and a ringed motif is drawn to the ring's inside less that white. A thin ring is a thirtieth of the diameter.
 
-${built.map(({ def, construction }) => `## ${def.name.en} \u00b7 ${def.name.ja} (\`${def.id}\`)\n\n${def.construction.en}\n\n${def.construction.ja}\n\n${def.note === undefined ? "" : `Note: ${def.note.en} (${def.note.ja})\n\n`}${def.measured === undefined ? "" : `${def.source?.compared === true ? "Compared" : "Measured"}: ${def.measured}\n\n`}${def.source === undefined ? "" : `${def.source.compared === true ? "Compared with" : def.source.measured === true ? "Measured from" : "Drawn from"} ${def.source.title} (${def.source.titleEn}), [NDL ${def.source.url.split("/").pop()}](${def.source.url}), frame ${def.source.frame}, ${def.source.place.en} (${def.source.place.ja}); public domain (保護期間満了); read ${def.source.read}.\n\n`}${def.variantSource === undefined ? "" : `Variant: ${def.variantSource.en} (${def.variantSource.ja})\n\n`}${construction.guides.length} guides, ${construction.shapes.length} shapes, ${construction.steps.length} steps.`).join("\n\n")}
+${built.map(({ def, construction }) => `## ${def.name.en} \u00b7 ${def.name.ja} (\`${def.id}\`)\n\n${def.construction.en}\n\n${def.construction.ja}\n\n${def.note === undefined ? "" : `Note: ${def.note.en} (${def.note.ja})\n\n`}${def.measured === undefined ? "" : `${def.source?.compared === true ? "Compared" : "Measured"}: ${def.measured}\n\n`}${def.source === undefined ? "" : `${def.source.compared === true ? "Compared with" : def.source.measured === true ? "Measured from" : "Drawn from"} ${def.source.title} (${def.source.titleEn}), [NDL ${def.source.url.split("/").pop()}](${def.source.url}), frame ${def.source.frame}, ${def.source.place.en} (${def.source.place.ja}); public domain (保護期間満了); read ${def.source.read}.\n\n`}${def.variantSource === undefined ? "" : `Variant: ${def.variantSource.en} (${def.variantSource.ja})\n\n`}${(def.familySources ?? []).map(({ en, ja, url }) => `- Family use / 使用の記録 — ${en} / ${ja} ([Source / 出典](${url}))\n`).join("")}${def.familySources === undefined ? "" : "\n"}${construction.guides.length} guides, ${construction.shapes.length} shapes, ${construction.steps.length} steps.`).join("\n\n")}
 `,
 );
 
@@ -390,6 +392,7 @@ for (const { def } of built) {
   if (def.source !== undefined) row(`\`${def.id}\` source, place`, def.source.place.ja, def.source.place.en);
   if (def.variantSource !== undefined) row(`\`${def.id}\` variant source`, def.variantSource.ja, def.variantSource.en);
   for (const family of def.families) row(`\`${def.id}\` family`, `${family.ja}${family.reading === undefined ? "" : ` (${family.reading})`}`, family.en);
+  for (const source of def.familySources ?? []) row(`\`${def.id}\` family source`, source.ja, source.en);
   for (const user of USED_BY[def.id] ?? []) {
     row(`\`${def.id}\` used by`, user.name.ja, user.name.en);
     row(`\`${def.id}\` used by, note`, user.note.ja, user.note.en);

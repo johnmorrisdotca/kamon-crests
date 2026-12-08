@@ -316,7 +316,11 @@ export const futatsuHikiryo = defineCrest({
   romaji: "futatsu hikiryō",
   frame: "none",
   motifs: [{ motif: "line", count: 2, arrangement: "rows" }],
-  families: [fam("Ashikaga", "足利", "あしかが")],
+  families: [fam("Ashikaga", "足利", "あしかが"), fam("Ichikawa", "市川", "いちかわ")],
+  familySources: [
+    { en: "Ichikawa (Uda Genji, Sasaki junior branch) — Numata, Japanese Heraldry, frame 671",
+      ja: "市川（宇多源氏佐々木庶流） — 沼田頼輔『日本紋章学』671コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/671" },
+  ],
   aliases: ["足利二つ引両", "揃い二つ引"],
   construction: {
     en: "Two level bars, each 0.30 of the crest's width high, the white between them 0.24. Two upright and four level lines are ruled full length; the outer corners stand on the outer circle.",
@@ -340,7 +344,13 @@ export const mitsuHikiryo = defineCrest({
   romaji: "mitsu hikiryō",
   frame: "none",
   motifs: [{ motif: "line", count: 3, arrangement: "rows" }],
-  families: [],
+  families: [fam("Ishii", "石井", "いしい"), fam("Miura", "三浦", "みうら")],
+  familySources: [
+    { en: "Miura (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 673",
+      ja: "三浦（平氏良文流） — 沼田頼輔『日本紋章学』673コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/673" },
+    { en: "Ishii (Line not recorded) — Numata, Japanese Heraldry, frame 674",
+      ja: "石井（系統不明） — 沼田頼輔『日本紋章学』674コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/674" },
+  ],
   aliases: ["three lines"],
   construction: {
     en: "Three level bars, the middle one 0.26 of the width high and the outer two 0.27, a white of 0.018 between them. Two upright and six level lines are ruled full length; the outer corners stand on the outer circle.",

@@ -34,6 +34,7 @@ const shared = {
 };
 
 const entries = { index: "src/index.ts", load: "src/load.ts", export: "src/export.ts", manifest: "src/manifest.ts", parts: "src/parts.ts", search: "src/search.ts", similar: "src/similar.ts", animate: "src/animate.ts", names: "src/names.ts", element: "src/element.ts", "element-define": "src/element-define.ts", jsx: "src/jsx.ts" };
+const { manifest, ...codeEntries } = entries;
 const similarityData = Object.fromEntries(readdirSync("src/data")
   .filter((file) => /^similar-[a-z]+\.data\.ts$/.test(file))
   .map((file) => [basename(file, ".ts"), `src/data/${file}`]));
@@ -42,7 +43,7 @@ export default defineConfig([
   {
     ...shared,
     // element-controls is the element's own file, loaded when its controls are first wanted: built, but not an entry with types.
-    entry: { ...entries, "element-controls": "src/element-controls.ts", "data/group-search.data": "src/data/group-search.data.ts" },
+    entry: { ...codeEntries, "element-controls": "src/element-controls.ts", "data/group-search.data": "src/data/group-search.data.ts" },
     dts: { entry: entries },
     minify: false,
     esbuildOptions(options) {
@@ -51,7 +52,7 @@ export default defineConfig([
   },
   {
     ...shared,
-    entry: { ...crestEntries, ...similarityData },
+    entry: { manifest, ...crestEntries, ...similarityData },
     dts: false,
     esbuildOptions(options) {
       options.charset = "utf8";

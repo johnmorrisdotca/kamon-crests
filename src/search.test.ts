@@ -7,6 +7,22 @@ import { facets, findCrests, partsOf, rankCrests } from "./search";
 const ids = (query: Parameters<typeof findCrests>[0]): string[] => findCrests(query).map((record) => record.id);
 
 describe("findCrests", () => {
+  it.each([
+    [["佐藤", "さとう", "サトウ", "Sato", "Satō"], ["sagari-fuji", "genji-guruma"]],
+    [["鈴木", "すずき", "Suzuki"], ["sagari-fuji", "fuji-no-maru"]],
+    [["田中", "たなか", "Tanaka"], ["sagari-fuji", "mokko", "hidari-mitsu-tomoe"]],
+  ])("finds each recorded house crest for %j in catalogue and family search", (spellings, crests) => {
+    for (const spelling of spellings) {
+      expect(ids({ text: spelling })).toEqual(expect.arrayContaining(crests));
+      expect(ids({ family: spelling })).toEqual(expect.arrayContaining(crests));
+    }
+  });
+
+  it("keeps separately recorded kanji spellings of Saito distinct", () => {
+    expect(ids({ family: "斎藤" })).toContain("kikyo");
+    expect(ids({ family: "斉藤" })).toEqual(["sagari-fuji"]);
+    expect(ids({ text: "さいとう" })).toEqual(expect.arrayContaining(["sagari-fuji", "kikyo"]));
+  });
   it("finds every crest for an empty query, in the catalogue's order", () => {
     expect(findCrests()).toEqual([...MANIFEST]);
   });

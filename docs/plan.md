@@ -150,7 +150,7 @@ languages, is in its record (`construction`) and listed in [provenance.md](prove
 
 ## The construction animation
 
-Added by John's request. Every crest has an ordered list of steps, part of its data and following the parts vocabulary: first the guides of its
+Added on request. Every crest has an ordered list of steps, part of its data and following the parts vocabulary: first the guides of its
 layout, drawn as thin strokes; then each shape traced as an outline and filled in, in order; then the guides fade, leaving the finished crest.
 Pure SVG with CSS keyframes (stroke-dasharray, then fill), no library. The static crest stays the default. The element plays it with
 `animate`, replays on a click, and takes `speed` and `loop`; `crestSteps(id)`, `animatedCrest(id, options)` and `animatedSvg(construction, options)`
@@ -159,7 +159,7 @@ steps cover every part, and the last frame equals the static drawing.
 
 ## Present-day users
 
-Also by John's request: each record has a `usedBy` list, in both languages: the name, the kind (company, government, shrine or temple, town, team,
+Also added on request: each record has a `usedBy` list, in both languages: the name, the kind (company, government, shrine or temple, town, team,
 other), the relation (logo derived from the crest, uses it, is its emblem, takes its name from it), a note, and the public pages that state it with the
 day each was read. Searchable like the parts, shown on the crest's panel in the demo. The historical crest only is drawn, never a logo; anything
 that cannot be sourced is left out.

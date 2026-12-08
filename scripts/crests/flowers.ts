@@ -57,7 +57,13 @@ export const umeBachi = defineCrest({
   romaji: "umebachi",
   frame: "none",
   motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
-  families: [fam("Sugawara (Tenjin shrines)", "菅原", "すがわら")],
+  families: [fam("Sugawara (Tenjin shrines)", "菅原", "すがわら"), fam("Fukuda", "福田", "ふくだ"), fam("Yokoyama", "横山", "よこやま")],
+  familySources: [
+    { en: "Sugawara (Sugawara-descended houses and the Tenmangū tradition) — Numata, Japanese Heraldry, plum chapter, cited by Kanazawa City Library",
+      ja: "菅原（菅原氏の流れをくむ家と天満宮の信仰） — 金沢市図書館の調べ方案内が引く沼田頼輔『日本紋章学』梅の章", url: "https://crd.ndl.go.jp/reference/entry/index.php?id=1000361639&page=ref_view" },
+    { en: "Fukuda (Genji, line not recorded) · Yokoyama (Sugawara clan) — Numata, Japanese Heraldry, frame 298",
+      ja: "福田（源氏、系統不明）、横山（菅原氏） — 沼田頼輔『日本紋章学』298コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/298" },
+  ],
   aliases: ["plum blossom", "ume", "tenjin"],
   measured: "The plain 梅鉢 of the 1892 crest book (frame 24, row 3, column 3 from the left of the left page), its six circles fitted by least squares: the five discs of radius 50.4 on a circle of radius 98.1 and a middle disc of radius 38.3, so in a reach of 100 the discs are 34 on 66 and the middle disc 26.",
   construction: {
@@ -78,6 +84,10 @@ export const kagaUmebachi = defineCrest({
   frame: "none",
   motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
   families: [fam("Maeda", "前田", "まえだ")],
+  familySources: [
+    { en: "Maeda (Kaga Maeda house) — Nagoya City Library, Nakagawa ward local history",
+      ja: "前田（加賀前田家） — 名古屋市図書館「中川区風土記・加賀梅鉢と校章」", url: "https://www.library.city.nagoya.jp/img/guide/ondoku/text_nakagawa_201403.pdf#page=1" },
+  ],
   aliases: ["kaga plum", "maeda plum", "plum blossom with a sunburst"],
   measured: "The 加賀梅鉢 of the 1892 crest book (frame 24, row 2, column 3 from the left of the left page), its circles fitted by least squares: the five discs of radius 50.8 on a circle of radius 102.6, a middle disc of radius 20.5, so in a reach of 100 the discs are 33 on 67 and the middle disc 13; the longer blocks of the sunburst reach 38 and the shorter 32, from 16 out. The book draws the blocks as pointed fans in outline, drawn here as flat-ended blocks.",
   construction: {
@@ -171,7 +181,21 @@ export const kikyo = defineCrest({
   romaji: "kikyō",
   frame: "none",
   motifs: [{ motif: "bellflower", count: 5, arrangement: "radial" }],
-  families: [fam("Toki", "土岐", "とき"), fam("Akechi", "明智", "あけち")],
+  families: [
+    fam("Toki", "土岐", "とき"), fam("Akechi", "明智", "あけち"),
+    fam("Ota", "太田", "おおた"),
+    fam("Okada", "岡田", "おかだ"),
+    fam("Saito", "斎藤", "さいとう"),
+    fam("Takada", "高田", "たかだ"),
+    fam("Yamaguchi", "山口", "やまぐち"),
+    fam("Yokoyama", "横山", "よこやま"),
+  ],
+  familySources: [
+    { en: "Ota (Seiwa Genji, Yorimitsu line) · Okada (Seiwa Genji, Mitsumasa line) · Saito (Fujiwara, Toshihito line) · Takada (Seiwa Genji, Yorimitsu line) · Yamaguchi (Fujiwara branch) — Numata, Japanese Heraldry, frame 310",
+      ja: "太田（清和源氏頼光流）、岡田（清和源氏満政流）、斎藤（藤原氏利仁流）、高田（清和源氏頼光流）、山口（藤原氏支流） — 沼田頼輔『日本紋章学』310コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/310" },
+    { en: "Yokoyama (Ono clan) — Numata, Japanese Heraldry, frame 311",
+      ja: "横山（小野氏） — 沼田頼輔『日本紋章学』311コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/311" },
+  ],
   aliases: ["platycodon", "balloon flower", "akechi"],
   construction: {
     en: "Five petals. On each side of a petal a round shoulder, the arc of a circle from the notch between petals, and touching it a flatter arc that runs up to the tip, where the two sides meet in a small sharp point; below the notches its sides are ruled to the centre. A white gap parts neighbours, a short white ray runs up the middle of each petal, and in the centre is a plain round disc with a white line round it.",
@@ -276,7 +300,11 @@ export const yaeKikyo = defineCrest({
   romaji: "yae kikyō",
   frame: "none",
   motifs: [{ motif: "bellflower", count: 10, arrangement: "radial" }],
-  families: [],
+  families: [fam("Harada", "原田", "はらだ")],
+  familySources: [
+    { en: "Harada (Ōkura clan) — Numata, Japanese Heraldry, frame 311",
+      ja: "原田（大蔵氏） — 沼田頼輔『日本紋章学』311コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/311" },
+  ],
   aliases: ["double bellflower", "yae bellflower"],
   construction: {
     en: "Five rear petals show between the five broad petals of the front flower. The rear tips reach almost as far as the front ones. A white gap between the layers is struck from larger circles with the same centres as the front petals' shoulders and flanks.",
@@ -364,7 +392,20 @@ export const katabami = defineCrest({
   romaji: "katabami",
   frame: "none",
   motifs: [{ motif: "wood-sorrel", count: 3, arrangement: "radial" }],
-  families: [],
+  families: [
+    fam("Okada", "岡田", "おかだ"),
+    fam("Kono", "河野", "こうの"),
+    fam("Nakamura", "中村", "なかむら"),
+    fam("Hasegawa", "長谷川", "はせがわ"),
+    fam("Matsuda", "松田", "まつだ"),
+    fam("Miyamoto", "宮本", "みやもと"),
+  ],
+  familySources: [
+    { en: "Okada (Seiwa Genji, Mitsumasa line) — Numata, Japanese Heraldry, frame 316",
+      ja: "岡田（清和源氏満政流） — 沼田頼輔『日本紋章学』316コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/316" },
+    { en: "Kono (Ochi clan) · Nakamura (Fujiwara, Toshihito line) · Hasegawa (Fujiwara, Toshihito line) · Matsuda (Fujiwara, Hidesato line) · Miyamoto (Fujiwara, Toshihito line) — Numata, Japanese Heraldry, frame 317",
+      ja: "河野（越智氏）、中村（藤原氏利仁流）、長谷川（藤原氏利仁流）、松田（藤原氏秀郷流）、宮本（藤原氏利仁流） — 沼田頼輔『日本紋章学』317コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/317" },
+  ],
   aliases: ["oxalis", "sorrel"],
   measured: "The 片ばミ of the 1892 crest book (frame 15, left page, fourth row, third column from the right), its lobes fitted by least squares: in a reach of 100, each lobe is a circle of 34 whose centre is 66 from the centre and 25 degrees from the leaf's axis, and the ring at the centre is 19 across to its outside. Ours has lobes of 29 about (±24, 52), the same 34, 66 and 25 in a reach of 100, and a disc of 14 in a white ring to 16, so 19. The book's three sepals stand on the leaves' axes, a short stalk widening to a point, as ours do.",
   construction: {
@@ -384,7 +425,18 @@ export const kenKatabami = defineCrest({
   romaji: "ken katabami",
   frame: "none",
   motifs: [...katabami.motifs, { motif: "sword", count: 3, arrangement: "radial" }],
-  families: [],
+  families: [
+    fam("Kobayashi", "小林", "こばやし"),
+    fam("Sakai", "酒井", "さかい"),
+    fam("Sakamoto", "坂本", "さかもと"),
+    fam("Hirano", "平野", "ひらの"),
+  ],
+  familySources: [
+    { en: "Sakai (Seiwa Genji branch) · Sakamoto (Seiwa Genji branch) — Numata, Japanese Heraldry, frame 316",
+      ja: "酒井（清和源氏支流）、坂本（清和源氏支流） — 沼田頼輔『日本紋章学』316コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/316" },
+    { en: "Kobayashi (Fujiwara, Toshihito line) · Hirano (Hata clan) — Numata, Japanese Heraldry, frame 317",
+      ja: "小林（藤原氏利仁流）、平野（秦氏） — 沼田頼輔『日本紋章学』317コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/317" },
+  ],
   aliases: ["sword sorrel", "剣片ばみ"],
   construction: {
     en: "Three heart-shaped leaves alternate with three blades around the round centre. The upright blade is wide at its ruled point and curves down to a narrow foot. Each leaf ends a white gap short of the blade beside it.",
@@ -404,7 +456,11 @@ export const maruNiKenKatabami = defineCrest({
   romaji: "maru ni ken katabami",
   frame: "ring-medium",
   motifs: kenKatabami.motifs,
-  families: [],
+  families: [fam("Kobayashi", "小林", "こばやし")],
+  familySources: [
+    { en: "Kobayashi (Narusawa, Yamanashi) — Narusawa village history, p. 480",
+      ja: "小林（山梨県鳴沢村） — 鳴沢村誌 480ページ", url: "https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=20" },
+  ],
   aliases: ["ringed sword sorrel", "丸に剣片ばみ"],
   construction: {
     en: "Three heart-shaped leaves and three blades in a circular band. The upright blade reaches almost to the inside of the band, and the other two do the same where they stand.",
@@ -425,7 +481,11 @@ export const maruNiKatabami = defineCrest({
   romaji: "maru ni katabami",
   frame: "ring-medium",
   motifs: [{ motif: "wood-sorrel", count: 3, arrangement: "radial" }],
-  families: [],
+  families: [fam("Morita", "森田", "もりた")],
+  familySources: [
+    { en: "Morita (the surname's recorded crests) — Takazawa, Surname-to-Crest Dictionary, Morita, via the source index",
+      ja: "森田（名字別の記録にある家紋） — 高澤等『苗字から引く家紋の事典』森田の項（出典索引経由）", url: "https://folklore2017.com/kamon/kamon2/0337.htm" },
+  ],
   aliases: ["sorrel in ring"],
   measured: "The 丸に片ばミ of the 1892 crest book (frame 15, left page, row 3, column 3 from the right), its circles fitted by least squares on points read off the middles of the cell's printed lines: the ring's two lines at 124.7 and 148.6, the six lobes of radius 42.3 on average with centres 75.0 from the centre and 24.8 degrees either side of their leaf's axis, the middle circle 23.0. So the leaves reach 117.3, 0.79 of the ring's outer radius, the same as the package's ring rule, and in a reach of 100 the lobes are 36 on 64 at 25 degrees and the middle circle 20. The lobes are drawn unevenly (radii 39.6 to 44.6, centres 65.8 to 81.5 out, 17.8 to 32.9 degrees off the axis); the upright leaf stands furthest out (its lobes 80 out, the lower leaves' 70 and 75). Fitted the same way, the plain 片ばミ directly below (row 4, the same column), drawn larger, gives 36 on 64 at 27 degrees too, so the ringed crest is read as the plain crest in a ring and keeps the plain crest's leaf, one leaf turned exactly; the plain crest's own note gives 34 on 66 for that cell, and the two would move together. The book's ring is about 0.080 of the diameter thick between the middles of its lines; the package's ring weight, 0.087, is the mean of fifteen ringed cells (construction rule 6). The book's sepals are small arrow-like marks with a notched end; ours are the plain crest's. Wikimedia Commons pictures were looked at for comparing only; no number is taken from them.",
   construction: {
