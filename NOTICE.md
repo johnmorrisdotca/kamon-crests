@@ -462,6 +462,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 かぶ柏 (`kabu-gashiwa`) was measured from frame 17 of the 1892 crest book (right page, fourth row, second column from the right).
 
+三枚柏 (`sanmai-gashiwa`) was measured from its own cell in [frame 16 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/16) (left page, second row, fourth column from the right, 三枚かしは), read on 2026-12-08.
 三つ柏 (`mitsu-gashiwa`) was measured from frame 17 of the 1892 crest book (right page, third row, second column from the right), and 丸に三つ柏 (`maru-ni-mitsu-gashiwa`) checked against the cell up and to the right of it (second row, first column from the right).
 
 光琳蔦 (`korin-tsuta`) was measured from frame 22 of the 1892 crest book (left page, third row, first column from the right).

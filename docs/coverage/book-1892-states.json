@@ -1865,7 +1865,10 @@
       ]
     },
     "16-L-2-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "sanmai-gashiwa"
+      ]
     },
     "16-L-3-1": {
       "status": "drawn",
@@ -6671,8 +6674,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 896,
-      "missing": 319,
+      "drawn": 897,
+      "missing": 318,
       "held": 81
     },
     "frames": {
@@ -6744,8 +6747,8 @@
       },
       "16": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 5,
+        "drawn": 26,
+        "missing": 4,
         "held": 2
       },
       "17": {
@@ -7058,8 +7061,8 @@
       },
       "16L": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 4,
+        "drawn": 12,
+        "missing": 3,
         "held": 1
       },
       "17R": {
