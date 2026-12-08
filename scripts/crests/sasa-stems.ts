@@ -1,3 +1,4 @@
+import { RING_GAP } from "../construct/builder.ts";
 import { yonezuZasaBuild } from "./drawn/yonezu-zasa.ts";
 import { kameiZasaBuild } from "./drawn/kamei-zasa.ts";
 import { yukimochiNeZasaBuild } from "./drawn/sasa-snow-roots.ts";
@@ -37,6 +38,33 @@ export const yukimochiNeZasa = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "right page, fourth row, first column from the right: ゆきもち根さゝ", ja: "右頁、四段目、右から一列目「ゆきもち根さゝ」" }, read: "2026-11-26", measured: true },
   build(c) {
     yukimochiNeZasaBuild(c);
+  },
+});
+
+/** Radial reach of the two outer lobes of the snow cap in the plain drawing, in page units. */
+const YUKIMOCHI_NE_ZASA_REACH = 91.97;
+
+export const maruNiYukimochiNeZasa = defineCrest({
+  id: "maru-ni-yukimochi-ne-zasa",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the motif is the package's 雪持ち根笹 (yukimochi-ne-zasa), drawn from frame 38, right page, fourth row, first column from the right: ゆきもち根さゝ. In the plain drawing, the two outer lobes of the snow cap are farthest from the centre, at 91.97 page units. The motif is scaled by 75.7 / 91.97 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units. 75.7 is the package's ring clearance, the inner radius less 3.5 units of white, so in the variant the farthest points stand 75.7 from the centre, with 3.5 units of white between them and the ring's inner edge.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は38コマ、右頁、四段目、右から一列目の「ゆきもち根さゝ」から描いた、このパッケージの「雪持ち根笹」です。輪のない絵で中心からいちばん遠いのは雪の左右の端の丸みで、その距離は図の単位で91.97です。図柄を75.7÷91.97倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2です。75.7は、このパッケージの輪のすき間で、輪の内側の半径から白の3.5を引いた値です。縮めた図柄のいちばん外は中心から75.7のところにあり、輪の内側との間に3.5の白いすき間が残ります。",
+  },
+  name: { en: "Snow-laden root bamboo grass in a circle", ja: "丸に雪持ち根笹" },
+  reading: "まるにゆきもちねざさ",
+  romaji: "maru ni yukimochi nezasa",
+  frame: "ring-medium",
+  motifs: yukimochiNeZasa.motifs,
+  families: [],
+  construction: {
+    en: "The snow-laden root bamboo grass is placed inside a medium ring. The scalloped snow, diagonal leaves and exposed roots keep their placement from the plain drawing.",
+    ja: "「雪持ち根笹」を中輪の中に収めます。雪の丸い縁、斜めの葉、下に出る根は、輪のない絵と同じ位置関係です。",
+  },
+  source: yukimochiNeZasa.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / YUKIMOCHI_NE_ZASA_REACH);
+    yukimochiNeZasa.build(c);
   },
 });
 

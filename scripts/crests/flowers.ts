@@ -2,6 +2,7 @@
 import { C0, CX, CY, Path, bearing, circle, polar } from "../construct/geo.ts";
 import type { Pt } from "../construct/geo.ts";
 import { RING_GAP, WEIGHT } from "../construct/builder.ts";
+import { R } from "../construct/geo.ts";
 import { DEG, disc, onPage, toPath } from "../construct/compass.ts";
 import type { Placing, V } from "../construct/compass.ts";
 import { katabamiBuild as katabami3, kenKikyoBuild, kenKatabamiBuild, kikyoBuild as kikyo5, sakuraBuild as sakura5, yaeKikyoBuild, yaseKikyoBuild } from "./drawn/plain.ts";
@@ -323,9 +324,33 @@ export const kenKikyo = defineCrest({
     ja: "幅広い桔梗の花びら五枚に、短い白いしべを一本ずつ入れます。花びらの間に直線で剣先を描きます。花びらの輪郭に沿う円で、剣の両脇に細い白いすき間を空けます。",
   },
   measured: "Frame 40: the five blades stand halfway between the five petals. The blade point reaches 98 of a petal reach of 100, and its ruled shoulders are about 48 across and 88 out. The paper line follows two adjacent petals.",
-  source: { ...SHINSEN_MONCHO, frame: 40, place: { en: "right page, fourth row, fourth column from the right: 剣ききやう", ja: "右頁、四段目、右から四列目「剣ききやう」" }, read: "2026-11-25", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 40, place: { en: "right page, fourth row, fourth column from the right: 釼ききやう", ja: "右頁、四段目、右から四列目「釼ききやう」" }, read: "2026-11-25", measured: true },
   build(c) {
     kenKikyoBuild(c, 96);
+  },
+});
+
+export const maruNiKenKikyo = defineCrest({
+  id: "maru-ni-ken-kikyo",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the motif is the package's 剣桔梗 (ken-kikyo), drawn from frame 40, right page, fourth row, fourth column from the right: 釼ききやう. In the plain drawing, the tips of the five petals are farthest from the centre, at 96 page units, the plain drawing's layout circle. The motif is scaled by 75.7 / 96 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units. 75.7 is the package's ring clearance, the inner radius less 3.5 units of white, so in the variant the farthest points stand 75.7 from the centre, with 3.5 units of white between them and the ring's inner edge.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は40コマ、右頁、四段目、右から四列目の「釼ききやう」から描いた、このパッケージの「剣桔梗」です。輪のない絵で中心からいちばん遠いのは五枚の花びらの先で、その距離は図の単位で96（輪のない絵の割り付けの円）です。図柄を75.7÷96倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2です。75.7は、このパッケージの輪のすき間で、輪の内側の半径から白の3.5を引いた値です。縮めた図柄のいちばん外は中心から75.7のところにあり、輪の内側との間に3.5の白いすき間が残ります。",
+  },
+  name: { en: "Sword balloon flower in a circle", ja: "丸に剣桔梗" },
+  reading: "まるにけんききょう",
+  romaji: "maru ni ken kikyō",
+  frame: "ring-medium",
+  motifs: kenKikyo.motifs,
+  families: [],
+  construction: {
+    en: "A medium ring encloses the sword balloon flower. The five sword points stay between the petals and finish just inside the petal tips.",
+    ja: "「剣桔梗」を中輪の中に収めます。五つの剣先は花びらの間にあり、花びらの先より少し内側に収まります。",
+  },
+  source: kenKikyo.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / R);
+    kenKikyo.build(c);
   },
 });
 

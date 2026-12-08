@@ -259,6 +259,22 @@ Three ringed variants with no cell of their own are drawn from the cells above a
 
 Three more ringed variants with no cell of their own are drawn the same way, each in the package's medium ring with the ring's white inside it: 丸に一つ独楽 (`maru-ni-hitotsu-goma`) from the one spinning top's cell (frame 33, left page, third row, third column from the right: 一ッこま); 丸に蛇の目 (`maru-ni-janome`) from the package's snake's eye, two circles about the centre (a plain geometric construction) compared with frame 42 (left page, second row, first column from the right: じやの目); and 丸に右万字 (`maru-ni-migi-manji`), the mirror of the ringed left manji measured from frame 30 (right page, first row, first column from the right: 丸にまんじ).
 
+The following ringed variants have no cells of their own. Each uses the stated 1892 book cell for its motif and two concentric circles for the package's standard medium ring. Each motif is the package's own plain drawing from that cell, scaled so its farthest point stands 75.7 from the centre, the ring's clearance. 丸に将棋駒 is the 龍王 piece of 将棋駒 and is not the thick-ringed と piece of 太ワニ一ッこま (frame 33, left page, first row, third column from the right).
+
+- 丸に八重梅 (`maru-ni-yae-ume`) uses frame 24, left page, second row, fourth column from the right: 八重むめ.
+- 丸に雪持ち根笹 (`maru-ni-yukimochi-ne-zasa`) uses frame 38, right page, fourth row, first column from the right: ゆきもち根さゝ.
+- 丸に重ね三階菱 (`maru-ni-kasane-sangai-bishi`) uses frame 43, left page, first row, second column from the right: 重ね三がいひし.
+- 丸に菊一 (`maru-ni-kiku-ichi`) uses frame 39, left page, second row, third column from the right: きく一.
+- 丸に剣桔梗 (`maru-ni-ken-kikyo`) uses frame 40, right page, fourth row, fourth column from the right: 釼ききやう.
+- 丸に違い扇 (`maru-ni-chigai-ogi`) uses frame 36, right page, fourth row, first column from the right: ちがひあふぎ.
+- 丸に隅立て井筒 (`maru-ni-sumitate-izutsu`) uses frame 6, right page, third row, first column from the right: 角立いづつ.
+- 丸に抱き梶の葉 (`maru-ni-daki-kaji-no-ha`) uses frame 17, left page, third row, third column from the right: 抱きかぢのは.
+- 丸に三つ輪宝 (`maru-ni-mitsu-rinpo`) uses frame 13, left page, third row, first column from the right: 三ッりんぼう.
+- 丸に将棋駒 (`maru-ni-shogi-koma`) uses frame 33, left page, third row, second column from the right: 将棋こま.
+- 丸に三つ河骨 (`maru-ni-mitsu-kohone`) uses frame 33, right page, first row, third column from the right: 三ッこうほね.
+- 丸に稲妻菱 (`maru-ni-inazumabishi`) uses frame 6, left page, third row, second column from the right: 稲妻菱.
+- 丸に隅立て稲妻 (`maru-ni-sumitate-inazuma`) uses frame 6, left page, fourth row, second column from the right: 角立いなづま.
+
 The Toki balloon flower (`toki-kikyo`) was measured from frame 40 (right page, first row, fourth column from the right: 土岐ききやう). The slender balloon flower (`yase-kikyo`) was measured from the left page of the same frame (first row, second column from the right: やせききやう). The double balloon flower (`yae-kikyo`) was measured from frame 40 (right page, second row, fourth column from the right: 八重ききやう).
 
 The plain quince blossom (`mokko`) was measured from frame 44 (left page, second row, first column from the right: 木瓜). The same cell was read again on 2026-12-08 for its redraw. The quince blossom in a circle (`maru-ni-mokko`) was measured from the cell below it (third row, first column from the right: 丸に木瓜). The quince blossom in a hut (`iori-mokko`) was measured from the third column of the same row (いほりに木瓜). The Chinese quince (`kara-mokko`) was measured from the second row, second column from the right (唐木瓜); the same cell was read again on 2026-12-08 for its redraw, which 丸に唐木瓜 (`maru-ni-kara-mokko`) follows. The Hotta quince (`hotta-mokko`) was measured from the first row, first column from the right (堀田木瓜). The five-lobed melon (`uri`) was measured from frame 28 (right page, fourth row, second column from the right: くわ).
@@ -266,7 +282,7 @@ The sword wood sorrel (`ken-katabami`) was measured from frame 15 (left page, fi
 
 The ringed wood sorrel (`maru-ni-katabami`) was measured from its own cell in frame 15 (left page, third row, third column from the right: 丸に片ばミ); fitted the same way, its leaves agree with the plain wood sorrel's cell directly below it, and it keeps the plain crest's leaves.
 
-The sword balloon flower (`ken-kikyo`) was measured from frame 40 (right page, fourth row, fourth column from the right: 剣ききやう).
+The sword balloon flower (`ken-kikyo`) was measured from frame 40 (right page, fourth row, fourth column from the right: 釼ききやう).
 
 The arabesque flower in a medium ring (`chuwa-ni-karahana`) was measured from frame 18 (right page, fourth row, fourth column from the right: 中わニから花).
 

@@ -1,3 +1,5 @@
+import { RING_GAP } from "../construct/builder.ts";
+import { R } from "../construct/geo.ts";
 import { cornerUpLightning, diamondLightning, hexagonalLightning, ringedThreeLightning } from "./drawn/inazuma.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
@@ -20,6 +22,30 @@ export const inazumabishi = defineCrest({
   build: diamondLightning,
 });
 
+export const maruNiInazumabishi = defineCrest({
+  id: "maru-ni-inazumabishi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the motif is the package's 稲妻菱 (inazumabishi), drawn from frame 6, left page, third row, second column from the right: 稲妻菱. In the plain drawing, the left and right tips of the lozenge are farthest from the centre, at 96 page units, the plain drawing's layout circle. The motif is scaled by 75.7 / 96 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units. 75.7 is the package's ring clearance, the inner radius less 3.5 units of white, so in the variant the farthest points stand 75.7 from the centre, with 3.5 units of white between them and the ring's inner edge.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は6コマ、左頁、三段目、右から二列目の「稲妻菱」から描いた、このパッケージの「稲妻菱」です。輪のない絵で中心からいちばん遠いのは菱の左右の角で、その距離は図の単位で96（輪のない絵の割り付けの円）です。図柄を75.7÷96倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2です。75.7は、このパッケージの輪のすき間で、輪の内側の半径から白の3.5を引いた値です。縮めた図柄のいちばん外は中心から75.7のところにあり、輪の内側との間に3.5の白いすき間が残ります。",
+  },
+  name: { en: "Lightning lozenge in a circle", ja: "丸に稲妻菱" },
+  reading: "まるにいなずまびし",
+  romaji: "maru ni inazuma bishi",
+  frame: "ring-medium",
+  motifs: inazumabishi.motifs,
+  families: [],
+  construction: {
+    en: "A medium ring encloses the lightning lozenge. The spiral keeps the low, wide lozenge and the short inner hook of the plain drawing.",
+    ja: "「稲妻菱」を中輪の中に収めます。輪のない絵の横長の菱と内側の短いかぎ形を保ちます。",
+  },
+  source: inazumabishi.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / R);
+    inazumabishi.build(c);
+  },
+});
+
 export const sumitateInazuma = defineCrest({
   id: "sumitate-inazuma",
   name: { en: "Lightning square on its corner", ja: "隅立て稲妻" },
@@ -37,6 +63,30 @@ export const sumitateInazuma = defineCrest({
     ja: "正方形を角で立て、四つの角を外円の上に置きます。太い帯は下から始まり、45度に引いた直線の間で内側へ巻きます。巻いた帯の間には白いすき間を細くあけます。内側では幅を狭め、かぎ形で終えます。",
   },
   build: cornerUpLightning,
+});
+
+export const maruNiSumitateInazuma = defineCrest({
+  id: "maru-ni-sumitate-inazuma",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the motif is the package's 隅立て稲妻 (sumitate-inazuma), drawn from frame 6, left page, fourth row, second column from the right: 角立いなづま. In the plain drawing, the four corners of the corner-up square are farthest from the centre, at 96 page units, the plain drawing's layout circle. The motif is scaled by 75.7 / 96 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units. 75.7 is the package's ring clearance, the inner radius less 3.5 units of white, so in the variant the farthest points stand 75.7 from the centre, with 3.5 units of white between them and the ring's inner edge.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は6コマ、左頁、四段目、右から二列目の「角立いなづま」から描いた、このパッケージの「隅立て稲妻」です。輪のない絵で中心からいちばん遠いのは隅で立てた正方形の四つの角で、その距離は図の単位で96（輪のない絵の割り付けの円）です。図柄を75.7÷96倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2です。75.7は、このパッケージの輪のすき間で、輪の内側の半径から白の3.5を引いた値です。縮めた図柄のいちばん外は中心から75.7のところにあり、輪の内側との間に3.5の白いすき間が残ります。",
+  },
+  name: { en: "Lightning square on its corner in a circle", ja: "丸に隅立て稲妻" },
+  reading: "まるにすみたていなずま",
+  romaji: "maru ni sumitate inazuma",
+  frame: "ring-medium",
+  motifs: sumitateInazuma.motifs,
+  families: [],
+  construction: {
+    en: "A medium ring encloses the lightning square on its corner. The square stays on point, with the narrower inner return and hook of the plain drawing.",
+    ja: "「隅立て稲妻」を中輪の中に収めます。正方形を隅で立てた向きと、内側で細くなる帯とかぎ形を保ちます。",
+  },
+  source: sumitateInazuma.source,
+  build(c) {
+    const inner = c.ring("ring-medium");
+    c.zoom((inner - RING_GAP) / R);
+    sumitateInazuma.build(c);
+  },
 });
 
 export const rokkakuInazuma = defineCrest({
