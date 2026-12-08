@@ -3749,6 +3749,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 57 guides, 2 shapes, 72 steps.
 
+## Cut eggplant · 茄子切り (`nasu-kiri`)
+
+Frame 24 gives the three fruits their pointed calyxes and the upright stem its closed, notched buds. The stem ends turn into open spirals.
+
+24コマの図に合わせて三つの実のへたを尖らせ、茎の閉じたつぼみに切れ込みを入れました。枝先は開いた渦巻きです。
+
+Note: The side fruits are mirror images. The upright fruit carries a pointed three-tip calyx. (左右の実は鏡写しです。手前の実のへたには三つの尖りがあります。)
+
+Measured: Frame 24, in crop pixels. The front fruit is about 110 pixels wide and reaches y = 301. The mirrored side feet average the roughly 8-pixel difference in the print. The central joint is about 40 pixels across and the top bud about 46. The curls are 4–5 pixels wide and the scale is 0.587 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, first row, fourth column from the right: なすびきり (右頁、一段目、右から四列目「なすびきり」); public domain (保護期間満了); read 2026-12-09.
+
+147 guides, 37 shapes, 248 steps.
+
 ## Pink · 撫子 (`nadeshiko`)
 
 Five broad petals with rounded teeth turn about a small round heart. A straight middle vein and two pairs of curved veins mark each petal. Narrow white lines separate the petals.

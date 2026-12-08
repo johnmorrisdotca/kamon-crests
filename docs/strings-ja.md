@@ -147,6 +147,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `basho-leaf` about | 細い葉脈が通り、縁に裂け目がある芭蕉の葉です。 | A broad banana leaf with fine ribs and tears at the edge. |
 | term `daikon` | 大根 (だいこん) | Daikon radish |
 | term `daikon` about | 葉と先のとがった根で表す大根です。 | A long radish shown with its leafy crown and pointed root. |
+| term `eggplant` | 茄子 (なす) | Eggplant |
+| term `eggplant` about | 葉のようなへたと、巻いて伸びる枝のある茄子です。 | Eggplant fruit, with its leafy cap and curling shoots. |
 | term `rock-iris` | 杜若 (かきつばた) | Rock iris |
 | term `rock-iris` about | 水辺に咲く杜若です。垂れた広い花びらと、その間の小さな立った花びら、剣の形の長い葉で描きます。 | The iris of wet ground, drawn with broad hanging petals, a small upright petal between them and long sword-shaped leaves. |
 | term `orchid` | 蘭 (らん) | Orchid |
@@ -436,6 +438,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `tessen` | 鉄線 (てっせん) | Clematis |
 | family `togarashi` | 唐辛子 (とうがらし) | Chili pepper |
 | family `nashi` | 梨 (なし) | Pear |
+| family `nasu` | 茄子 (なす) | Eggplant |
 | family `nadeshiko` | 撫子 (なでしこ) | Pink (dianthus) |
 | family `nanten` | 南天 (なんてん) | Nandina |
 | family `basho` | 芭蕉 (ばしょう) | Banana plant |
@@ -1565,6 +1568,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-nashi-no-kiriguchi` name | 丸に梨の切り口 (まるになしのきりくち) | Pear cross-section in a circle |
 | `maru-ni-nashi-no-kiriguchi` construction | 八つのふくらみと丸い中心のある梨の切り口を、輪に収めます。 | The eight-lobed cut pear and its round centre sit inside a ring. |
 | `maru-ni-nashi-no-kiriguchi` source, place | 右頁、三段目、右から一列目「丸に梨の切口」 | right page, third row, first column from the right: 丸に梨の切口 |
+| `nasu-kiri` name | 茄子切り (なすびきり) | Cut eggplant |
+| `nasu-kiri` construction | 24コマの図に合わせて三つの実のへたを尖らせ、茎の閉じたつぼみに切れ込みを入れました。枝先は開いた渦巻きです。 | Frame 24 gives the three fruits their pointed calyxes and the upright stem its closed, notched buds. The stem ends turn into open spirals. |
+| `nasu-kiri` note | 左右の実は鏡写しです。手前の実のへたには三つの尖りがあります。 | The side fruits are mirror images. The upright fruit carries a pointed three-tip calyx. |
+| `nasu-kiri` source, place | 右頁、一段目、右から四列目「なすびきり」 | right page, first row, fourth column from the right: なすびきり |
 | `nadeshiko` name | 撫子 (なでしこ) | Pink |
 | `nadeshiko` construction | 小さな丸い花芯のまわりに、丸みのある刻みを持つ幅広い花びらを五枚並べます。各花びらにまっすぐな中筋と二対の弧の筋を入れ、花びらの間を細い白線で分けます。 | Five broad petals with rounded teeth turn about a small round heart. A straight middle vein and two pairs of curved veins mark each petal. Narrow white lines separate the petals. |
 | `nadeshiko` source, place | 右頁、三段目、右から二列目「なでしこ」 | right page, third row, second column from the right: なでしこ |

@@ -844,6 +844,8 @@ Crests are measured only from the 1892 crest book, cell by cell as listed here. 
 
 割り大根 (`wari-daikon`) was measured from [frame 20 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/20) (left page, third row, fourth column from the right, ワリだいこん), read on 2026-12-09. 1892年の紋帳20コマ（左頁、三段目、右から四列目「ワリだいこん」）を2026年12月9日に読み、寸法を測りました。
 
+茄子切り (`nasu-kiri`) was measured from [frame 24 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/24) (right page, first row, fourth column from the right, なすびきり), read on 2026-12-09. 1892年の紋帳24コマ（右頁、一段目、右から四列目「なすびきり」）を2026年12月9日に読み、寸法を測りました。
+
 ## Names, readings and houses
 
 The Japanese names, their readings and the houses recorded as bearing each crest are historical facts, written here in the package's

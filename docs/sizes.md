@@ -80,6 +80,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `itowa-ni-mitsu-ken-cha-no-mi` | 6626 | many fine details |
 | `yatsu-choji` | 6198 | many fine details |
 | `kokonotsu-choji` | 6903 | many fine details |
+| `nasu-kiri` | 8655 | scalloped leaves with fine veins cut out: many curves |
 | `nadeshiko-no-maru` | 6346 | many fine details |
 | `maru-ni-nadeshiko` | 6157 | many fine details |
 | `eda-maru-nanten` | 17393 | many fine details |

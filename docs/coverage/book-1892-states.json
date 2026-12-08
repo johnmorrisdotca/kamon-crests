@@ -3080,7 +3080,10 @@
       ]
     },
     "24-R-1-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "nasu-kiri"
+      ]
     },
     "24-R-2-1": {
       "status": "drawn",
@@ -6712,8 +6715,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 910,
-      "missing": 306,
+      "drawn": 911,
+      "missing": 305,
       "held": 80
     },
     "frames": {
@@ -6833,8 +6836,8 @@
       },
       "24": {
         "cells": 32,
-        "drawn": 21,
-        "missing": 9,
+        "drawn": 22,
+        "missing": 8,
         "held": 2
       },
       "25": {
@@ -7189,8 +7192,8 @@
       },
       "24R": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 7,
+        "drawn": 10,
+        "missing": 6,
         "held": 0
       },
       "24L": {

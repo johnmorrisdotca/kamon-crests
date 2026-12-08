@@ -594,7 +594,7 @@
   {"frame": 24, "page": "R", "row": 1, "col": 1, "label": "だき南天", "name": "抱き南天", "reading": "だきなんてん", "family": "南天", "labelConfidence": "sure", "ourId": "daki-nanten"},
   {"frame": 24, "page": "R", "row": 1, "col": 2, "label": "なしの切口", "name": "梨の切り口", "reading": "なしのきりくち", "family": "梨", "labelConfidence": "sure", "ourId": "nashi-no-kiriguchi"},
   {"frame": 24, "page": "R", "row": 1, "col": 3, "label": "なでしこ丸", "name": "撫子の丸", "reading": "なでしこのまる", "family": "撫子", "labelConfidence": "sure", "ourId": "nadeshiko-no-maru"},
-  {"frame": 24, "page": "R", "row": 1, "col": 4, "label": "なすびきり", "name": "茄子切り", "reading": "なすびぎり", "family": "茄子", "labelConfidence": "sure", "ourId": null},
+  {"frame": 24, "page": "R", "row": 1, "col": 4, "label": "なすびきり", "name": "茄子切り", "reading": "なすびぎり", "family": "茄子", "labelConfidence": "sure", "ourId": "nasu-kiri"},
   {"frame": 24, "page": "R", "row": 2, "col": 1, "label": "枝丸南天", "name": "枝丸南天", "reading": "えだまるなんてん", "family": "南天", "labelConfidence": "sure", "ourId": "eda-maru-nanten"},
   {"frame": 24, "page": "R", "row": 2, "col": 2, "label": "三ッよせ梨の花", "name": "三つ寄せ梨の花", "reading": "みつよせなしのはな", "family": "梨", "labelConfidence": "sure", "ourId": null},
   {"frame": 24, "page": "R", "row": 2, "col": 3, "label": "江戸なでしこ", "name": "江戸撫子", "reading": "えどなでしこ", "family": "撫子", "labelConfidence": "sure", "ourId": "edo-nadeshiko"},
