@@ -866,7 +866,7 @@
   {"frame": 32, "page": "L", "row": 1, "col": 1, "label": "ふぢ花びし", "name": "藤花菱", "reading": "ふじはなびし", "family": "藤", "labelConfidence": "sure", "ourId": null},
   {"frame": 32, "page": "L", "row": 1, "col": 2, "label": "細ワニ二ッ袋", "name": "細輪に二つ袋", "reading": "ほそわにふたつふくろ", "family": "袋", "labelConfidence": "likely", "ourId": "hosowa-ni-futatsu-fukuro"},
   {"frame": 32, "page": "L", "row": 1, "col": 3, "label": "丸にふみ", "name": "丸に文", "reading": "まるにふみ", "family": "結び文", "labelConfidence": "sure", "ourId": null},
-  {"frame": 32, "page": "L", "row": 1, "col": 4, "label": "ふせんりやう", "name": "浮線綾", "reading": "ふせんりょう", "family": "浮線綾", "labelConfidence": "likely", "ourId": null},
+  {"frame": 32, "page": "L", "row": 1, "col": 4, "label": "ふせんりやう", "name": "浮線綾", "reading": "ふせんりょう", "family": "浮線綾", "labelConfidence": "likely", "ourId": "fusen-ryo"},
   {"frame": 32, "page": "L", "row": 2, "col": 1, "label": "ふくろ", "name": "袋", "reading": "ふくろ", "family": "袋", "labelConfidence": "sure", "ourId": "fukuro"},
   {"frame": 32, "page": "L", "row": 2, "col": 2, "label": "糸ワニ丸ふくろ", "name": "糸輪に丸袋", "reading": "いとわにまるふくろ", "family": "袋", "labelConfidence": "sure", "ourId": null},
   {"frame": 32, "page": "L", "row": 2, "col": 3, "label": "ひらきふみ", "name": "開き文", "reading": "ひらきぶみ", "family": "結び文", "labelConfidence": "sure", "ourId": "hiraki-bumi"},

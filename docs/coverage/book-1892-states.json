@@ -4508,7 +4508,10 @@
       "status": "missing"
     },
     "32-L-1-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "fusen-ryo"
+      ]
     },
     "32-L-2-1": {
       "status": "drawn",
@@ -6715,8 +6718,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 911,
-      "missing": 305,
+      "drawn": 912,
+      "missing": 304,
       "held": 80
     },
     "frames": {
@@ -6884,8 +6887,8 @@
       },
       "32": {
         "cells": 32,
-        "drawn": 16,
-        "missing": 9,
+        "drawn": 17,
+        "missing": 8,
         "held": 7
       },
       "33": {
@@ -7294,8 +7297,8 @@
       },
       "32L": {
         "cells": 16,
-        "drawn": 7,
-        "missing": 6,
+        "drawn": 8,
+        "missing": 5,
         "held": 3
       },
       "33R": {

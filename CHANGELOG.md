@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **浮線綾 (`fusen-ryo`)**, the patterned field of flowers and curls from frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、花と巻きのある浮線綾を描きました。
+
 - **茄子切り (`nasu-kiri`)**, the first eggplant crest, with three fruit and curled shoots from frame 24 of the 1892 book. 1892年の紋帳の24コマから、三つの実と巻いた枝のある茄子切りを描きました。
 
 - **割り大根 (`wari-daikon`)**, the first daikon crest, drawn from frame 20 of the 1892 crest book, with paired roots below a crown of leaves. 1892年の紋帳の20コマから、葉の下で二つの根が向かい合う割り大根を描きました。

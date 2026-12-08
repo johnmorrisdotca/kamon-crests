@@ -149,6 +149,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `daikon` about | 葉と先のとがった根で表す大根です。 | A long radish shown with its leafy crown and pointed root. |
 | term `eggplant` | 茄子 (なす) | Eggplant |
 | term `eggplant` about | 葉のようなへたと、巻いて伸びる枝のある茄子です。 | Eggplant fruit, with its leafy cap and curling shoots. |
+| term `woven-ribbon` | 浮線綾 (ふせんりょう) | Woven-ribbon pattern |
+| term `woven-ribbon` about | 花と巻きのある図をくり返して円に収めた文様です。 | A round pattern with flowers and curling figures arranged in repeats. |
 | term `rock-iris` | 杜若 (かきつばた) | Rock iris |
 | term `rock-iris` about | 水辺に咲く杜若です。垂れた広い花びらと、その間の小さな立った花びら、剣の形の長い葉で描きます。 | The iris of wet ground, drawn with broad hanging petals, a small upright petal between them and long sword-shaped leaves. |
 | term `orchid` | 蘭 (らん) | Orchid |
@@ -548,6 +550,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `hanabishi` | 花菱 (はなびし) | Flower lozenge |
 | family `hikiryo` | 引両 (ひきりょう) | Bar |
 | family `hishi` | 菱 (ひし) | Lozenge |
+| family `fusen-ryo` | 浮線綾 (ふせんりょう) | Woven-ribbon pattern |
 | family `manji` | 卍 (まんじ) | Manji |
 | family `meyui` | 目結 (めゆい) | Knot-eye |
 | family `wa` | 輪 (わ) | Ring |
@@ -3680,6 +3683,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `saizuchi-bishi` name | 才槌菱 (さいづちびし) | Mallet lozenge with a flower |
 | `saizuchi-bishi` construction | 菱の四辺に角形の切り欠きを入れます。斜めの白い筋は中央の花菱に向かいます。花菱のまわりに細い白線を残し、外側の菱と分けます。 | A lozenge has rectangular bites in each side. White diagonal seams lead to the four-petalled flower in its centre. The small white outline around the flower keeps it distinct from the notched field. |
 | `saizuchi-bishi` source, place | 右頁、三段目、右から二列目「さいづちひし」 | right page, third row, second column from the right: さいづちひし |
+| `fusen-ryo` name | 浮線綾 (ふせんりょう) | Woven-ribbon pattern |
+| `fusen-ryo` construction | 32コマの十六弁の花を囲み、丸い巻きの図を四分の一回転ずつ置きます。縁の半花は幅を広くし、根元を輪につなげます。 | Four rounded scrolls turn in quarters around the sixteen-petal blossom from frame 32. Broad half flowers meet the patterned rim through solid bases. |
+| `fusen-ryo` note | 巻きのある四つの図と半分の花を、正確に四等分して置きます。外側の細い線も文様の一部です。 | The four curled figures and the half flowers repeat at exact quarters. The thin outer line is part of the field. |
+| `fusen-ryo` source, place | 左頁、一段目、右から四列目「ふせんりやう」 | left page, first row, fourth column from the right: ふせんりやう |
 | `hidari-manji` name | 左万字 (ひだりまんじ) | Left manji |
 | `hidari-manji` construction | 同じ大きさのマス目を縦横に三つずつ並べた正方形に、細い白いすき間を四つ入れます。すき間は各辺からマス目一つ分の長さで、中央のマス目の横まで入ります。四つとも同じ向きにそろえるので、いちばん上の腕は左に曲がります。マス目は正方形の幅の0.31、すき間は0.04です。直線十二本を端から端まで引き、外側の角は外円の上に置きます。 | A square of nine equal cells, three by three, with four narrow white slits: from each side a slit one cell long runs in beside the middle cell, all four turning the same way, so the top arm bends left. A cell is 0.31 of the width and a slit 0.04. Twelve lines are ruled full length; the outer corners stand on the outer circle. |
 | `hidari-manji` note | 卍（まんじ）は仏教のしるしで、古くから日本の家紋に使われてきました。ナチスのハーケンクロイツとは関係がありません。 | The manji (卍) is a Buddhist sign used as a Japanese family crest for centuries; it is unrelated to the Nazi swastika. |
