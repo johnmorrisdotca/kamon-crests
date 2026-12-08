@@ -1,3 +1,5 @@
+import { fujiNoYamaBuild } from "./drawn/fuji-no-yama.ts";
+import { SHINSEN_MONCHO } from "./books.ts";
 import { itsutsuYamaBuild, mitsuYamaBuild, wariIriMitsuYamaBuild } from "./drawn/yama.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
@@ -52,4 +54,26 @@ export const wariIriMitsuYama = defineCrest({
     ja: "塗った山の間に定規で引いた白いすき間を残します。すき間を二本の白い円弧に分け、分かれ目を小さな円弧で結んで中央を白く残します。",
   },
   build: wariIriMitsuYamaBuild,
+});
+
+export const fujiNoYama = defineCrest({
+  id: "fuji-no-yama",
+  name: { en: "Mount Fuji", ja: "富士の山" },
+  reading: "ふじのやま",
+  romaji: "fuji no yama",
+  frame: "none",
+  motifs: [{ motif: "mount-fuji", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["ふじの山", "富士", "富士山", "ふじさん", "Fujisan"],
+  note: {
+    en: "A round summit rises above two shoulders. Three hooked wisps and an open S-shaped curl form the mist.",
+    ja: "丸い頂の両側に肩があります。右の三本の巻きとすそのＳ字で霞を描きます。",
+  },
+  construction: {
+    en: "Strike a symmetric dome above the two slopes and cut its sides as matching white channels. Fill the enclosed mountain and keep the open mist gaps between the three rightward wisps and the two lobes of the lower curl.",
+    ja: "左右対称の丸い頂を斜面の間に打ち、両側に同じ形の白い筋を抜きます。山は塗り、右へ伸びる霞三本と下の巻きの二つのふくらみの間を白く残します。",
+  },
+  measured: "From frame 29 in crop pixels: the summit reaches y = 26 and the shoulder junctions were levelled at y = 47. The 21-pixel summit radius comes from its measured span. The two 3.8-pixel channels are reflected and end at their mean height. The rightward wisp tips are near x = 324, 271 and 243, with open rolls below each. The two lobes of the lower S end near y = 264. The scale is 0.526 page units per pixel.",
+  source: { ...SHINSEN_MONCHO, frame: 29, place: { en: "right page, second row, second column from the right: ふじの山", ja: "右頁、二段目、右から二列目「ふじの山」" }, read: "2026-12-09", measured: true },
+  build: fujiNoYamaBuild,
 });

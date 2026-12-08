@@ -1,6 +1,6 @@
 import { futowaNiTsuruKatabamiBuild, hanareKenKatabamiBuild, sakaiKatabamiBuild, mitsuWariKatabamiBuild, tsuruKatabamiBuild } from "./drawn/katabami.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
-import { defineCrest } from "./util.ts";
+import { defineCrest, fam } from "./util.ts";
 
 export const maruNiHanareKenKatabami = defineCrest({
   id: "maru-ni-hanare-ken-katabami",
@@ -66,7 +66,11 @@ export const sakaiKatabami = defineCrest({
   romaji: "Sakai katabami",
   frame: "ring-medium",
   motifs: [{ motif: "wood-sorrel", count: 3, arrangement: "radial" }],
-  families: [],
+  families: [fam("Sakai", "酒井", "さかい")],
+  familySources: [
+    { en: "Sakai (Shōnai domain’s Sakai house) — Sakai clan reference, Shōnai wood sorrel",
+      ja: "酒井（庄内藩主の酒井家） — 「酒井氏」の項、庄内片喰", url: "https://de.wikipedia.org/wiki/Sakai_%28Klan%29" },
+  ],
   aliases: ["酒井かたばみ"],
   construction: { en: "Three broad heart-shaped leaves reach close to the inner edge of the ring. A pointed white stamen sits under each leaf’s notch.", ja: "幅広いハート形の葉を輪の内側の近くに三枚並べ、各葉の切れ込みの下に先のとがった白いしべを置きます。" },
   measured: "The three broad leaf outlines and pointed rays share one set of angles. The round band has an even width.",

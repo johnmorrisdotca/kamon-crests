@@ -102,7 +102,7 @@ describe("1892 book data", () => {
 // cell is still to be settled. A cell may leave this list once one crest cites it, and none may join it.
 const SHARED = [
   "11-R-2-2", "11-R-3-2", "29-L-4-4",
-  "19-L-4-3", "28-R-2-2", "32-R-4-2", "42-L-4-2", "43-L-4-3", "9-L-4-3",
+  "19-L-4-3", "32-R-4-2", "42-L-4-2", "43-L-4-3", "9-L-4-3",
 ];
 
 describe("the 1892 book index and the crests from the book", () => {

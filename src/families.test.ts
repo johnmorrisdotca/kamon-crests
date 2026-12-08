@@ -309,6 +309,32 @@ describe("a search for a family", () => {
     expect(findCrests({ text: "wood sorrel" }).slice(0, 3).map((one) => one.family)).toEqual(["katabami", "katabami", "katabami"]);
   });
 
+  it.each([
+    ["gunbai-uchiwa", ["軍配", "ぐんばい", "gunbai", "war fan"]],
+    ["yari-chigai-uchishime", ["槍", "やり", "yari", "crossed spears"]],
+    ["fuji-no-yama", ["富士", "ふじ", "fuji", "Mount Fuji"]],
+    ["nami-ni-chidori", ["千鳥", "ちどり", "chidori", "plover"]],
+    ["fune", ["舟", "ふね", "fune", "boat"]],
+    ["hana-suhama", ["州浜", "すはま", "suhama", "sandbar tray"]],
+  ])("finds %s by kanji, kana, romaji and English", (id, words) => {
+    for (const word of words) {
+      expect(findCrests({ text: word }).some((record) => record.id === id), word).toBe(true);
+    }
+  });
+
+  it.each([
+    ["hoo", ["鳳凰", "ほうおう", "hōō", "hoo", "houou", "phoenix"]],
+    ["taisho-eboshi", ["烏帽子", "えぼし", "taishō eboshi", "taisho eboshi", "court cap"]],
+    ["hoshi-kabuto", ["兜", "かぶと", "kabuto", "helmet"]],
+    ["daki-shuro", ["棕櫚", "しゅろ", "shuro", "palm"]],
+    ["niwa-hiyodori", ["鵯", "ひよどり", "hiyodori", "bulbul"]],
+    ["tomari-taka", ["鷹", "たか", "taka", "hawk"]],
+  ])("finds %s by the family's kanji, kana, romaji and English name", (id, words) => {
+    for (const word of words) {
+      expect(findCrests({ text: word }).some((record) => record.id === id), word).toBe(true);
+    }
+  });
+
   it("keeps every crest that matched and lists none twice, and leaves the order alone when no family is named", () => {
     const found = findCrests({ text: "fuji" });
     expect(new Set(found.map((one) => one.id)).size).toBe(found.length);

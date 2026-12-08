@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Changed
 
+- **竜三つ鱗 (`ryo-mitsu-uroko`)** を竜の仲間に移し、図と番号はそのままにしました。 / The three dragon scales now appear in the dragon family under their existing number.
+
 - **井桁 (`igeta`) is redrawn from frame 6** of the 1892 crest book, with broader rails, stepped ends and a smaller diamond opening. 丸に井桁 uses the same drawing at the standard ring clearance.
 
 - **角桛 (`kaku-kase`) is redrawn from frame 16** of the 1892 crest book, with a clearly outlined diamond in front of the central cross and four equal T-shaped ends.
@@ -42,6 +44,29 @@ All notable changes to this project are written here. The format follows
 
 - **丸に離れ剣片喰 (`maru-ni-hanare-ken-katabami`).** Three broad blades and three heart-shaped leaves in the ring measured from frame 15. 15コマで測った輪の中に、幅広い剣とハート形の葉を三つずつ描きました。
 
+- **浪に燕 (`nami-ni-tsubame`)**, the first swallow crest, drawn from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、燕の系統で最初の紋を描きました。
+
+- **伊勢海老 (`ise-ebi`)**, the first lobster crest, drawn from frame 43 of the 1892 crest book. 1892年の紋帳の43コマから、海老の系統で最初の紋を描きました。
+
+- **浮線綾 (`fusen-ryo`)**, the patterned field of flowers and curls from frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、花と巻きのある浮線綾を描きました。
+
+- **茄子切り (`nasu-kiri`)**, the first eggplant crest, with three fruit and curled shoots from frame 24 of the 1892 book. 1892年の紋帳の24コマから、三つの実と巻いた枝のある茄子切りを描きました。
+
+- **割り大根 (`wari-daikon`)**, the first daikon crest, drawn from frame 20 of the 1892 crest book, with paired roots below a crown of leaves. 1892年の紋帳の20コマから、葉の下で二つの根が向かい合う割り大根を描きました。
+
+- **抱き芭蕉 (`daki-basho`)**, the first banana-leaf crest, drawn from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、芭蕉の系統で最初の紋を描きました。
+- **花州浜 (`hana-suhama`)**, the five-lobed sandbar tray in a ring, from frame 45 of the 1892 crest book. 1892年の紋帳の45コマから、五枚の花びらを輪に収めた花州浜を加えました。
+
+- **舟 (`fune`)**, the boat with a high-ended hull and a single mast, from frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、両端が上がった船体と一本の帆柱の舟を加えました。
+
+- **浪に千鳥 (`nami-ni-chidori`)**, three plovers among rolling waves, from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、巻き上がる波の間に千鳥を三羽描いた紋を加えました。
+
+- **富士の山 (`fuji-no-yama`)**, Mount Fuji above curling mist, from frame 29 of the 1892 crest book. 1892年の紋帳の29コマから、巻いた霞の上に立つ富士の山を加えました。
+
+- **槍違い打ち締め (`yari-chigai-uchishime`)**, the crossed spears with curled heads, from frame 27 of the 1892 crest book. 1892年の紋帳の27コマから、先が巻いた二本の槍を交差させた紋を加えました。
+
+- **軍配団扇 (`gunbai-uchiwa`)**, the war fan with laced blades and tassels, from frame 26 of the 1892 crest book. 1892年の紋帳の26コマから、紐を通した二枚の刃と房のある軍配団扇を加えました。
+
 - **八幡鳩 (`hachiman-bato`).** A torii and two facing doves from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、鳥居と向かい合う鳩二羽を描きました。
 
 - **二本竹 (`nihon-take`).** Two unequal stalks and their leaves from frame 37 of the 1892 crest book. 1892年の紋帳の37コマから、太さの異なる竹二本と葉を描きました。
@@ -57,6 +82,31 @@ All notable changes to this project are written here. The format follows
 - **丸に三階松 (`maru-ni-sangai-matsu`)** comes from frame 30. Three separately measured crowns and their common trunk sit in a medium ring. 30コマの図から三段の葉を別々に測り、一本の幹とともに中輪に収めました。
 - **三枚柏 (`sanmai-gashiwa`)** comes from frame 16. Two broad oak leaves curve around a separately drawn upright leaf. 16コマの図から、中央に立つ柏の葉と、それを包む幅の広い二枚の葉を描きました。
 - **平戸梶 (`hirado-kaji`)** comes from its own cell in frame 17, with toothed lobes and hooked cuts around a long, tapering stalk. 17コマの図から、長い先細りの柄、歯のある裂片、鉤形の切れ込みを描きました。
+
+- **竜三つ剣に一の字 (`ryo-mitsu-ken-ni-ichi-no-ji`)** を紋帳14コマから追加。 / Three dragon swords and a bar from frame 14 of the 1892 book.
+
+- **入れ違い雨竜 (`irechigai-amaryo`)** を紋帳14コマから追加。 / Interlocked rain dragons from frame 14 of the 1892 book.
+
+- **竜の丸（正面） (`ryu-no-maru-frame-13`)** を紋帳13コマから追加。 / Front-facing dragon from frame 13 of the 1892 book.
+
+- **竜の丸 (`ryu-no-maru`)** を紋帳14コマの横顔の図から追加。 / Profile dragon from frame 14 of the 1892 book.
+
+- **雨竜の丸 (`amaryo-no-maru`)** を紋帳14コマから追加。丸く巻いた胴とたてがみを写し、「りゅう」「りょう」の読みでも探せます。 / Rain dragon in a circle, from frame 14 of the 1892 book. Dragon readings also find it.
+
+- **止まり鷹 (`tomari-taka`)**, the first whole-hawk crest, drawn from frame 21 of the 1892 crest book. 1892年の紋帳の21コマから、鷹の姿を表す最初の紋を描きました。
+
+- **二羽鵯 (`niwa-hiyodori`)**, the first bulbul crest, drawn from frame 44 of the 1892 crest book. 1892年の紋帳の44コマから、鵯の系統で最初の紋を描きました。
+
+- **抱き棕櫚 (`daki-shuro`)**, the first palm crest, drawn from frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、棕櫚の系統で最初の紋を描きました。
+
+- **星兜 (`hoshi-kabuto`)**, the first helmet crest, with rivets and three protective rows from frame 19 of the 1892 crest book. 1892年の紋帳の19コマから、鋲と三段の札のある星兜を描きました。
+
+- **大将烏帽子 (`taisho-eboshi`)**, the first eboshi crest, drawn from frame 43 of the 1892 crest book. 1892年の紋帳の43コマから、烏帽子の系統で最初の紋を描きました。
+
+- **鳳凰 (`hoo`)**, the first phoenix crest, drawn from frame 10 of the 1892 crest book. 1892年の紋帳の10コマから、鳳凰の系統で最初の紋を描きました。
+
+- Search the catalogue and Hall of Samurai by common Japanese surnames in kanji, kana or romaji. Crest provenance links to the records for individual houses. 一覧と武将のページで、よくある名字を漢字・かな・ローマ字で検索できます。家紋の出典の説明から、各家の記録を見られます。
+
 - **丸に八重梅 (`maru-ni-yae-ume`), a variant.** 八重梅 (frame 24, 八重むめ) in the package's medium ring. In the scaled motif, the crowns of the five front petals are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.
 
 - **丸に雪持ち根笹 (`maru-ni-yukimochi-ne-zasa`), a variant.** 雪持ち根笹 (frame 38, ゆきもち根さゝ) in the package's medium ring. In the scaled motif, the two outer lobes of the snow cap are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.
