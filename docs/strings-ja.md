@@ -865,6 +865,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-wari-katabami` name | 三つ割り片喰 (みつわりかたばみ) | Three split wood-sorrel leaves |
 | `mitsu-wari-katabami` construction | 外周に沿う丸い中心から、ハート形の葉を三枚内側に向けます。各葉の両側に、円で切った花びらを見せます。 | Three heart-shaped leaves turn inward from round hearts along the enclosing circle. Cut-off petals show to either side of each leaf. |
 | `mitsu-wari-katabami` source, place | 右頁、二段目、右から一列目「三ッワリかたばみ」 | right page, second row, first column from the right: 三ッワリかたばみ |
+| `tsuru-katabami` name | 蔓片喰 (つるかたばみ) | Vine wood sorrel |
+| `tsuru-katabami` construction | 紋帳の図では外側のつなぎ目まで約100画素、巻きの先まで軸に沿って約140画素、丸い芯の半径は約22画素です。1画素を0.62単位とし、左右対称の巻きを三組等間隔に置いて、芯との間を4画素分白く抜きます。 | The cell gives the outer joints about 100 pixels from the centre, the deepest curls about 140 pixels up their axes, and a heart about 22 pixels in radius. At 0.62 units per pixel, the six lobes form three equal mirror pairs and a 4-pixel white cut parts them from the round heart. |
+| `tsuru-katabami` note | 先の巻いた葉を三組、外のとがった所でつなぎます。巻きの間は白くあけます。 | Three pairs of curled lobes meet at pointed joints. The spaces between the curled ends stay open. |
+| `tsuru-katabami` source, place | 右頁、一段目、右から一列目、蔓片ばみ | right page, first row, first column from the right, 蔓片ばみ |
 | `maru-ni-katabami` name | 丸に片喰 (まるにかたばみ) | Wood sorrel in a circle |
 | `maru-ni-katabami` construction | 直径の約10分の1の太さの輪の中に片喰を収めます。 | The wood sorrel inside a ring about a tenth of the diameter thick. |
 | `maru-ni-katabami` source, place | 左頁、三段目、右から三列目「丸に片ばミ」 | left page, third row, third column from the right: 丸に片ばミ |

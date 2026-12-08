@@ -968,6 +968,7 @@
   "tsurara-yukiwa": [{"revision":1,"version":"0.29.0","hash":"1ab31528b0ad72f4"}],
   "tsuru-gashiwa": [{"revision":1,"version":"0.30.0","hash":"4323cfde5c4f1109"}],
   "tsuru-karahana": [{"revision":1,"version":"0.36.0","hash":"c3eae5f1d0792ad2"}],
+  "tsuru-katabami": [{"revision":1,"version":"next","hash":"acc9c1892278ac46"}],
   "tsuru-kikyo": [{"revision":1,"version":"0.35.0","hash":"6cabb588e2073814"}],
   "tsuru-kuzushi-gion-mamori": [{"revision":1,"version":"0.35.0","hash":"85fd6911730bdafb"}],
   "tsuru-mokko": [{"revision":1,"version":"0.30.0","hash":"5922481dd3378e57"},{"revision":2,"version":"1.16.0","hash":"ce977cf71c4754bc"}],

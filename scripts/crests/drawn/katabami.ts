@@ -1,6 +1,6 @@
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
-import { carve, carveWhere, DEG, disc, inside, reversedRun, rotated, seg, toPath } from "../../construct/compass.ts";
+import { arcTo, bowedArc, carve, carveWhere, circleThrough, DEG, disc, inside, mirrored, reversedRun, rotated, seg, shortArc, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 
 const PART = "wood-sorrel";
@@ -34,6 +34,44 @@ export const hanareKenKatabamiBuild = (c: Builder): void => {
   const leaves = carve(leaf, [centreGap, sepal, ...bladeCuts]).map(reversedRun);
   for (const turn of TURNS) c.fill(PART, toPath(leaves, { k: 1, turn: turn + 60 }));
   c.fill(PART, toPath([reversedRun(disc(CENTRE, 13))], { k: 1 }));
+};
+
+/** Frame 16 R r1c1: one paired curl, measured in cell pixels with y up from the heart. */
+export const tsuruKatabamiBuild = (c: Builder): void => {
+  c.precision(3);
+  const joint: V = [-50 * Math.sqrt(3), 50];
+  const shoulder: V = [-39, 140];
+  const innerFoot: V = [-10, 24];
+  const tabFoot: V = [-7, Math.sqrt(26 ** 2 - 7 ** 2)];
+  const lip: [V, number][] = [
+    [shoulder, 5], [[-10, 126], 3],
+    [[-2.5, 110], 5], [[-17, 95], 4], [[-30, 101], 3], [[-24, 117], -5], [[-58, 119], 0],
+  ];
+  const neck: V = [-65, 62];
+  const shoulderCircle = circleThrough(joint, shoulder, 56, [-48, 92]);
+  const bay = circleThrough(lip[lip.length - 1][0], neck, 31, [-48, 90]);
+  const left: Region = [
+    arcTo(shoulderCircle, joint, shoulder, false),
+    ...lip.slice(0, -1).map(([point, bow], i) => bowedArc(point, lip[i + 1][0], bow)),
+    arcTo(bay, lip[lip.length - 1][0], neck, true),
+    bowedArc(neck, [-34, 46], -3),
+    bowedArc([-34, 46], innerFoot, -3),
+  ];
+  left.push(
+    shortArc({ c: CENTRE, r: 26 }, innerFoot, tabFoot),
+    bowedArc(tabFoot, [-17, 46], -1),
+    bowedArc([-17, 46], [0, 59], -1.5),
+  );
+  const rightJoint: V = [-joint[0], joint[1]];
+  // Both neighbours share each pointed join; the closing lines overlap inside the ink.
+  const seam: V = [45, 24];
+  const outline = [...left, ...reversedRun(left.map(mirrored)),
+    seg(rightJoint, seam), seg(seam, CENTRE), seg(CENTRE, [-seam[0], seam[1]]), seg([-seam[0], seam[1]], joint),
+  ];
+  const leaves = carve([outline], [disc(CENTRE, 26)]).map(reversedRun);
+  const k = 0.62;
+  for (const turn of TURNS) c.fill(PART, toPath(leaves, { k, turn }), "evenodd");
+  c.fill(PART, toPath([reversedRun(disc(CENTRE, 22))], { k }));
 };
 
 /** The ring holds three broad heart leaves with pointed white stamens. */

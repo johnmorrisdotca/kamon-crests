@@ -335,7 +335,7 @@
   {"frame": 15, "page": "L", "row": 4, "col": 2, "label": "捻ぢ輪", "name": "捻じ輪", "reading": "ねじわ", "family": "輪", "labelConfidence": "likely", "ourId": "neji-wa"},
   {"frame": 15, "page": "L", "row": 4, "col": 3, "label": "片ばみ", "name": "片喰", "reading": "かたばみ", "family": "片喰", "labelConfidence": "sure", "ourId": "katabami"},
   {"frame": 15, "page": "L", "row": 4, "col": 4, "label": "太ワニはるかたばみ", "name": null, "reading": null, "family": "片喰", "labelConfidence": "unsure", "ourId": null},
-  {"frame": 16, "page": "R", "row": 1, "col": 1, "label": "蔓片ばみ", "name": "蔓片喰", "reading": "つるかたばみ", "family": "片喰", "labelConfidence": "sure", "ourId": null},
+  {"frame": 16, "page": "R", "row": 1, "col": 1, "label": "蔓片ばみ", "name": "蔓片喰", "reading": "つるかたばみ", "family": "片喰", "labelConfidence": "sure", "ourId": "tsuru-katabami"},
   {"frame": 16, "page": "R", "row": 1, "col": 2, "label": "八入子角", "name": "八つ入れ子角", "reading": "やついれこかく", "family": "角", "labelConfidence": "sure", "ourId": "yatsu-ireko-kaku"},
   {"frame": 16, "page": "R", "row": 1, "col": 3, "label": "かぶと貝", "name": "兜貝", "reading": "かぶとがい", "family": "貝", "labelConfidence": "sure", "ourId": "kabuto-gai"},
   {"frame": 16, "page": "R", "row": 1, "col": 4, "label": "角かせ", "name": "角桛", "reading": "かくかせ", "family": "桛", "labelConfidence": "sure", "ourId": "kaku-kase"},

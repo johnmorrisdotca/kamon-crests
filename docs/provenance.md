@@ -1133,6 +1133,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 20 guides, 7 shapes, 36 steps.
 
+## Vine wood sorrel · 蔓片喰 (`tsuru-katabami`)
+
+The cell gives the outer joints about 100 pixels from the centre, the deepest curls about 140 pixels up their axes, and a heart about 22 pixels in radius. At 0.62 units per pixel, the six lobes form three equal mirror pairs and a 4-pixel white cut parts them from the round heart.
+
+紋帳の図では外側のつなぎ目まで約100画素、巻きの先まで軸に沿って約140画素、丸い芯の半径は約22画素です。1画素を0.62単位とし、左右対称の巻きを三組等間隔に置いて、芯との間を4画素分白く抜きます。
+
+Note: Three pairs of curled lobes meet at pointed joints. The spaces between the curled ends stay open. (先の巻いた葉を三組、外のとがった所でつなぎます。巻きの間は白くあけます。)
+
+Measured: Frame 16 gives the paired curl lips, joins to the next leaf, hollow bays and pointed tabs. One pair averages the unequal left and right curls and turns by thirds.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, right page, first row, first column from the right, 蔓片ばみ (右頁、一段目、右から一列目、蔓片ばみ); public domain (保護期間満了); read 2026-12-09.
+
+31 guides, 4 shapes, 53 steps.
+
 ## Wood sorrel in a circle · 丸に片喰 (`maru-ni-katabami`)
 
 The wood sorrel inside a ring about a tenth of the diameter thick.

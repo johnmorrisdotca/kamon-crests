@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **蔓片喰 (`tsuru-katabami`).** Three paired curls with open bays, measured from frame 16. 16コマから、巻きの間をあけた三組の葉を描きました。
+
 - **丸に離れ剣片喰 (`maru-ni-hanare-ken-katabami`).** Three broad blades and three heart-shaped leaves in the ring measured from frame 15. 15コマで測った輪の中に、幅広い剣とハート形の葉を三つずつ描きました。
 
 - **八幡鳩 (`hachiman-bato`).** A torii and two facing doves from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、鳥居と向かい合う鳩二羽を描きました。
