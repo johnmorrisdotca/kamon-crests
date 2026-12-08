@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Changed
 
+- The step player rules each white line once at its full width and counts it as one stroke. 手順プレーヤーでは白い線をその幅で一度だけ引き、一画と数えます。
+
 - **井桁 (`igeta`) is redrawn from frame 6** of the 1892 crest book, with broader rails, stepped ends and a smaller diamond opening. 丸に井桁 uses the same drawing at the standard ring clearance.
 
 - **角桛 (`kaku-kase`) is redrawn from frame 16** of the 1892 crest book, with a clearly outlined diamond in front of the central cross and four equal T-shaped ends.

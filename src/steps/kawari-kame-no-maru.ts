@@ -4,13 +4,13 @@ import { make } from "../../scripts/construct/make.ts";
 import * as placement from "../../scripts/crests/drawn/kawari-kame-no-maru.ts";
 
 /**
- * How Variant turtle circle (`kawari-kame-no-maru`) is constructed: its 363 layout guides, its 6 shapes and the 577 steps that draw them in order.
+ * How Variant turtle circle (`kawari-kame-no-maru`) is constructed: its 363 layout guides, its 6 shapes and the 592 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/kawari-kame-no-maru";
  *
- * console.log(construction.steps.length); // 577
+ * console.log(construction.steps.length); // 592
  * ```
  */
 const construction: Construction = make({ build: placement["kawariKameNoMaruBuild"] });

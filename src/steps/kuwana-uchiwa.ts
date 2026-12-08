@@ -4,13 +4,13 @@ import { make } from "../../scripts/construct/make.ts";
 import * as placement from "../../scripts/crests/drawn/kuwana-uchiwa.ts";
 
 /**
- * How Kuwana round fan (`kuwana-uchiwa`) is constructed: its 358 layout guides, its 3 shapes and the 372 steps that draw them in order.
+ * How Kuwana round fan (`kuwana-uchiwa`) is constructed: its 358 layout guides, its 3 shapes and the 375 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/kuwana-uchiwa";
  *
- * console.log(construction.steps.length); // 372
+ * console.log(construction.steps.length); // 375
  * ```
  */
 const construction: Construction = make({ build: placement["kuwanaUchiwaBuild"] });

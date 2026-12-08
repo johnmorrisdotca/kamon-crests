@@ -4,13 +4,13 @@ import { make } from "../../scripts/construct/make.ts";
 import * as placement from "../../scripts/crests/drawn/hashiki-giku.ts";
 
 /**
- * How Chrysanthemum on leaves (`hashiki-giku`) is constructed: its 239 layout guides, its 39 shapes and the 367 steps that draw them in order.
+ * How Chrysanthemum on leaves (`hashiki-giku`) is constructed: its 239 layout guides, its 39 shapes and the 414 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/hashiki-giku";
  *
- * console.log(construction.steps.length); // 367
+ * console.log(construction.steps.length); // 414
  * ```
  */
 const construction: Construction = make({ build: placement["hashikiGikuBuild"] });

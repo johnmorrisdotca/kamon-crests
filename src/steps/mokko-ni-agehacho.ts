@@ -4,13 +4,13 @@ import { make } from "../../scripts/construct/make.ts";
 import * as placement from "../../scripts/crests/drawn/mokko-ni-agehacho.ts";
 
 /**
- * How Swallowtail in a lobed frame (`mokko-ni-agehacho`) is constructed: its 243 layout guides, its 16 shapes and the 391 steps that draw them in order.
+ * How Swallowtail in a lobed frame (`mokko-ni-agehacho`) is constructed: its 243 layout guides, its 16 shapes and the 427 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/mokko-ni-agehacho";
  *
- * console.log(construction.steps.length); // 391
+ * console.log(construction.steps.length); // 427
  * ```
  */
 const construction: Construction = make({ build: placement["mokkoNiAgehachoBuild"] });

@@ -4,13 +4,13 @@ import { make } from "../../scripts/construct/make.ts";
 import * as placement from "../../scripts/crests/drawn/ageha-ring-book.ts";
 
 /**
- * How Swallowtail butterfly in a circle (`maru-ni-agehacho`) is constructed: its 308 layout guides, its 7 shapes and the 518 steps that draw them in order.
+ * How Swallowtail butterfly in a circle (`maru-ni-agehacho`) is constructed: its 308 layout guides, its 7 shapes and the 558 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/maru-ni-agehacho";
  *
- * console.log(construction.steps.length); // 518
+ * console.log(construction.steps.length); // 558
  * ```
  */
 const construction: Construction = make({ build: placement["maruNiAgehaBookBuild"] });

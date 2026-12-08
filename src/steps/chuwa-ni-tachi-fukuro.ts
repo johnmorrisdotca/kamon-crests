@@ -4,13 +4,13 @@ import { make } from "../../scripts/construct/make.ts";
 import * as placement from "../../scripts/crests/drawn/chuwa-ni-tachi-fukuro.ts";
 
 /**
- * How Upright drawstring bag in a circle (`chuwa-ni-tachi-fukuro`) is constructed: its 329 layout guides, its 17 shapes and the 380 steps that draw them in order.
+ * How Upright drawstring bag in a circle (`chuwa-ni-tachi-fukuro`) is constructed: its 329 layout guides, its 17 shapes and the 463 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/chuwa-ni-tachi-fukuro";
  *
- * console.log(construction.steps.length); // 380
+ * console.log(construction.steps.length); // 463
  * ```
  */
 const construction: Construction = make({ build: placement["chuwaNiTachiFukuroBuild"] });

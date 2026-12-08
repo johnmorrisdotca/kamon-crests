@@ -4,13 +4,13 @@ import { make } from "../../scripts/construct/make.ts";
 import * as placement from "../../scripts/crests/drawn/suo-cho.ts";
 
 /**
- * How Suō butterfly (`suo-cho`) is constructed: its 327 layout guides, its 15 shapes and the 546 steps that draw them in order.
+ * How Suō butterfly (`suo-cho`) is constructed: its 327 layout guides, its 15 shapes and the 593 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/suo-cho";
  *
- * console.log(construction.steps.length); // 546
+ * console.log(construction.steps.length); // 593
  * ```
  */
 const construction: Construction = make({ build: placement["suoChoBuild"] });
