@@ -458,6 +458,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 丸に梨の切り口 (`maru-ni-nashi-no-kiriguchi`) was measured from frame 24 of the 1892 crest book (right page, third row, first column from the right).
 
+梨の花 (`nashi-no-hana`) was measured from its own cell in [frame 24 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/24) (right page, fourth row, first column from the right, 梨の花), read on 2026-12-08.
+
 五つ瓢箪 (`itsutsu-hyotan`) was measured from frame 44 of the 1892 crest book (right page, first row, third column from the right).
 
 丸に瓢箪 (`maru-ni-hyotan`) was measured from frame 44 of the 1892 crest book (right page, fourth row, third column from the right).
@@ -651,6 +653,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 剣四つ目 (`ken-yotsume`) was measured from frame 20 of the 1892 crest book (right page, second row, second column from the right).
 熨斗の丸 (`noshi-no-maru`) was measured from frame 26 of the 1892 crest book (right page, second row, fourth column from the right).
 束ね熨斗 (`tabane-noshi`) was measured from frame 26 of the 1892 crest book (right page, third row, third column from the right).
+一つ熨斗 (`hitotsu-noshi`) was measured from its own cell in [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (left page, second row, first column from the right, 一ッのし), read on 2026-12-08.
 山風の雪輪 (`yamakaze-no-yukiwa`) was measured from frame 41 of the 1892 crest book (left page, third row, fourth column from the right).
 朧洲浜 (`oboro-suhama`) was measured from frame 45 of the 1892 crest book (left page, first row, fourth column from the right).
 山の字菱 (`yama-no-ji-bishi`) was measured from frame 29 of the 1892 crest book (right page, first row, third column from the right).

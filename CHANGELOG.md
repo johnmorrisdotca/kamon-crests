@@ -18,6 +18,12 @@ All notable changes to this project are written here. The format follows
 
 - **三つ三味駒 (`mitsu-shamigoma`) is redrawn from frame 33** of the 1892 crest book. The lower pair meets at the foot, with a broad pointed opening between the two bridges.
 
+### Added
+
+- **一つ熨斗 (`hitotsu-noshi`), a single bundle of noshi,** drawn from its own cell in frame 26 of the 1892 crest book (left page, second row, first column from the right, 一ッのし): strips of noshi paper bound by a tie of three cords, three spreading upward and four downward, with folded flaps, black with a white line between each strip; its three cords are made equal. 1892年の紋帳26コマ（左頁、二段目、右から一列目「一ッのし」）にあるこの紋そのものの図から描いた一つ熨斗です。三本の紐で結んだ熨斗の束で、上へ三本、下へ四本の帯が広がり、折り返しがあります。帯も折り返しも紐も黒で、間を白い線で分け、三本の紐は同じ太さにそろえています。
+
+- **梨の花 (`nashi-no-hana`), the pear blossom,** drawn from its own cell in frame 24 of the 1892 crest book (right page, fourth row, first column from the right, 梨の花): six petals of three round lobes each, parted by deep inlets with round ends. 1892年の紋帳24コマ（右頁、四段目、右から一列目「梨の花」）にあるこの紋そのものの図から描いた梨の花です。花びらは六枚で、それぞれ三つの丸いふくらみがあり、奥が丸い深い切れ込みで分かれています。
+
 ## [1.17.0] - 2026-12-08
 
 ### Changed
