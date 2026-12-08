@@ -3,8 +3,7 @@ import { dakiKajiNoHaBuild } from "./drawn/daki-kaji-no-ha.ts";
 import { R } from "../construct/geo.ts";
 import { READ, SHINSEN_MONCHO } from "./books.ts";
 import { aoiBuild } from "./drawn/aoi.ts";
-import { TACHI_AOI_RINGED, tachiAoiBuild } from "./drawn/tachi-aoi.ts";
-import { tachiAoiStandingBuild } from "./drawn/tachi-aoi-standing.ts";
+import { TACHI_AOI_REACH, tachiAoiStandingBuild } from "./drawn/tachi-aoi-standing.ts";
 import { chojiBuild } from "./drawn/choji.ts";
 import { kajiBuild } from "./drawn/kaji.ts";
 import { ichoBuild } from "./drawn/icho.ts";
@@ -91,13 +90,20 @@ export const tachiAoi = defineCrest({
   },
 });
 
+/** How far 立ち葵's farthest points, the corners of its foot, reach from the centre, in the page's units, as the plain crest draws them. */
+const TACHI_AOI_PAGE_REACH = (R * TACHI_AOI_REACH) / 108;
+
 export const maruNiTachiAoi = defineCrest({
   id: "maru-ni-tachi-aoi",
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: the book has 立あふひ (frame 36, left page, third row, third column) without a ring; its 丸ニ左り□葵 (frame 36, right page, fourth row, fourth column) is another crest. Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは輪のない「立あふひ」（36コマ、左頁、三段目、右から三列目）だけです。同じ36コマの右頁、四段目、右から四列目にある「丸ニ左り□葵」は別の紋です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+    en: "No cell of its own in the 1892 crest book: the book has 立あふひ (frame 36, left page, third row, third column from the right) without a ring; its 丸ニ左りはなれ葵 (frame 36, right page, fourth row, fourth column from the right) is another crest: its left branch leaves the upright stem partway up instead of rising from the foot. The hollyhock is the package's 立ち葵 tachi-aoi, measured from that 立あふひ cell, drawn smaller and set in the package's medium ring with the package's white inside it (rule 6).",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは輪のない「立あふひ」（36コマ、左頁、三段目、右から三列目）です。36コマの右頁、四段目、右から四列目の「丸ニ左りはなれ葵」は、左の枝が根元からではなく、まっすぐな茎の途中から出ている別の紋です。葵は、その「立あふひ」のコマから測って描いたこのパッケージの「立ち葵」で、小さくして、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。",
   },
-  measured: "The proportions of this published form were measured from the Wikimedia Commons picture Japanese crest Honda Tachi Aoi.svg. The picture has a ring 0.086 of the diameter thick and leaves reaching 0.75 of the radius. The published construction uses the package's medium ring and gives the leaves a reach of 0.79 of the radius. Its left branch joins the upright stem, with a four-unit white gap between the upright stem and the right branch. The 1892 book's 丸に左りはなれ葵 (frame 36, right page, fourth row, fourth column from the right) is a separate crest with the left branch detached.",
+  measured: "Nothing is measured for this crest: it is 立ち葵 tachi-aoi as drawn from its own cell (frame 36, left page, third row, third column from the right), every part in its place, made smaller. Its farthest points are the corners of its foot, 107.5 of the cell's units from the centre, 95.56 on the page where the layout circle's radius is 96. Scaled so that those corners meet the ring's white, at 75.7, the side leaves' tips stand at 71.7 and the top leaf's at 65.5, inside it. The white lines are drawn at the package's hair weight, 1.6 on the page, as in 立ち葵. No Wikimedia Commons picture or present-day drawing is used.",
+  note: {
+    en: "Nothing is measured for this crest: it is 立ち葵, drawn from that crest's own cell in the 1892 crest book (frame 36), every part in its place, made smaller so that the corners of its foot, its farthest points, meet the ring's white at 75.7. The side leaves' tips then stand at 71.7 and the top leaf's at 65.5, inside it.",
+    ja: "この紋のために新しく測った寸法はありません。1892年の紋帳にある「立あふひ」の図（36コマ）から描いた「立ち葵」を、形を変えずに小さくしたものです。いちばん外に出る根元の角が、輪の内側の白（中心から75.7）に接するように縮めています。そのとき、左右の葉先は71.7、上の葉先は65.5の位置にあり、どれも白の内側です。",
+  },
   name: { en: "Standing hollyhock in a circle", ja: "丸に立ち葵" },
   reading: "まるにたちあおい",
   romaji: "maru ni tachi-aoi",
@@ -106,12 +112,13 @@ export const maruNiTachiAoi = defineCrest({
   families: [fam("Honda", "本多", "ほんだ")],
   aliases: ["honda", "Honda crest", "honda tachi aoi", "本多立ち葵", "丸に立葵"],
   construction: {
-    en: "The standing hollyhock inside a ring about a tenth of the diameter thick. The leaves stand closer to the centre than in the crest on its own and the branches are shorter, so that the three leaves fill the ring. The white line between the upright stem and the right branch is 4 wide. The left branch's upper edge touches the upright stem, so the white between the two closes to a point.",
-    ja: "立ち葵を、直径の約10分の1の太さの輪の中に収めます。輪のない立ち葵より葉を中心に寄せ、枝を短くして、三枚の葉で輪の中を埋めます。まっすぐな茎と右の枝の間の白い線は、幅4です。左の枝の上の縁は、まっすぐな茎に接します。そのため、二つの間の白は一点で閉じます。",
+    en: "The standing hollyhock, three leaves on stems that rise from one foot, made smaller to fit a ring about a tenth of the diameter thick, a narrow white inside it. The corners of the foot meet that white.",
+    ja: "一つの根元から立ち上がる茎に三枚の葉をつけた立ち葵を小さくして、直径の約10分の1の太さの輪の中に、内側に細い白を残して収めます。根元の角が、その白に接します。",
   },
+  source: tachiAoi.source,
   build(c) {
     const inner = c.ring("ring-medium");
-    tachiAoiBuild(c, "hollyhock", inner - RING_GAP, TACHI_AOI_RINGED);
+    tachiAoiStandingBuild(c, ((inner - RING_GAP) / TACHI_AOI_PAGE_REACH) * (R / 108));
   },
 });
 

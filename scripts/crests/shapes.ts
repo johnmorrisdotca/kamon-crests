@@ -5,7 +5,7 @@ import { RING_GAP } from "../construct/builder.ts";
 import { discsBuild } from "./drawn/families.ts";
 import type { Builder } from "../construct/builder.ts";
 import { C0, CX, CY, Path, R } from "../construct/geo.ts";
-import { carve, disc, onPage, seg, shortArc, toPath } from "../construct/compass.ts";
+import { carve, disc, onPage, reversedRun, seg, shortArc, toPath } from "../construct/compass.ts";
 import type { Circle, Placing, Piece, Region, V } from "../construct/compass.ts";
 import { hanabishiBuild, shihoHanabishiBuild } from "./drawn/hanabishi.ts";
 import { yukiwaBuild } from "./drawn/yukiwa.ts";
@@ -238,18 +238,22 @@ export const maruNiTateMitsuHikiryo = defineCrest({
 
 /**
  * The three-storey lozenge 三階菱: three lozenges stood one on another, each larger than the last, so that the two sides step out
- * at each storey. Their corners, in the crest's own frame (the centre at 0, y up, the layout circle at 100): the top lozenge's at
- * 80.6 above and 31.5 below (its side corners 40.9 out, 56.1 up), the middle one's at 56.0 and -17.4 (64.1 out, 19.3 up), the
- * lowest one's at 32.9 and -80.6 (97.1 out, 23.9 down, on the layout circle). The outline is the three taken together: the white
- * of the notches is where one lozenge's lower side meets the next one's upper side.
+ * at each storey. It is one of the three of the book's 三ッもり三がいひし, alone. Their corners, in the crest's own frame (the centre
+ * at 0, y up, the layout circle at 100): the top lozenge's at 86.8 above and 27.3 below (its side corners 55.8 out, 57 up), the
+ * middle one's at 62 and -34.7 (89.3 out, 13.6 up), the lowest one's at 27.3 and -86.8 (95.5 out, 29.8 down, on the layout circle).
+ * The outline is the three taken together: the white of the notches is where one lozenge's lower side meets the next one's upper side.
  */
 export const sangaiBishi = defineCrest({
   id: "sangai-bishi",
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: the book's three-storey lozenges are other forms: 重ね三がいひし (frame 43, left page, first row, second column) and 三ッもり三がいひし (fourth row, first column). Its lozenges are of the book's ひし (first row, first column), stacked in three storeys. Its proportions were measured from present-day pictures (NOTICE.md), not from the book.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の三階菱は、「重ね三がいひし」（43コマ、左頁、一段目、右から二列目）と「三ッもり三がいひし」（四段目、右から一列目）のような別の形です。菱は紋帳の「ひし」（一段目、右から一列目）の形で、三段に重ねています。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。",
+    en: "No cell of its own in the 1892 crest book: the book prints the three-storey lozenge only as three together, 三ッもり三がいひし (frame 43, left page, fourth row, first column from the right), and as three plain lozenges one over another, 重ね三がいひし (the same page, first row, second column from the right). This is one of the three of that 三ッもり三がいひし cell, alone, measured from that cell.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の三階菱は、三つ一組にした「三ッもり三がいひし」（43コマ、左頁、四段目、右から一列目）と、ふつうの菱を三つ重ねた「重ね三がいひし」（同じ頁、一段目、右から二列目）だけです。この紋は、その「三ッもり三がいひし」の三つのうちの一つだけを描いたものです。寸法はそのコマから測りました。",
   },
-  measured: "Two public pictures: the Wikimedia Commons pictures Japanese crest Sanngai Hisi ni itutu Kuginuki (the three storeys read off row by row, the five nail-pullers below them left out) and Japanese crest sanngai bisi. In both the storeys' half-widths are 0.42, 0.66 and 1 of the lowest's (the two agree to 0.003), their side corners 0.15, 0.38 and 0.65 of the height down, and the height 0.83 and 0.82 of the width.",
+  measured: "Measured from the 三ッもり三がいひし of the 1892 crest book (frame 43, left page, fourth row, first column from the right), at the frame's full size, on the middle of each printed line. The cell draws three equal three-storey lozenges, and each number is the mean of what the three show (the lower two hide part of the upper one, and the upper one hides their tops). From the top corner down, in the frame's pixels: the top lozenge's side corners 45 out and 24 down; the first notch 28 out and 35 down; the middle lozenge's side corners 72 out and 59 down; the second notch 44 out and 74 down; the lowest lozenge's side corners 77 out and 94 down; the bottom corner 138 down. The three units differ from one another by up to 8 in these numbers, as a print cut by hand does; they are drawn alike. Each lozenge is drawn with its upright corners on the middle line and its two side corners level, so it is the same left and right. The middle lozenge's top corner is set where its upper side, ruled through its side corner and the first notch, meets the middle line, 20 down, and the lowest one's where its side, through its side corner and the second notch, meets it, 48 down; every lozenge's upper and lower halves are equal, so the top one's bottom corner is 48 down and the middle one's 98; the lowest lozenge reaches 140 down, 2 below the 138 read, the first notch falls about 26 out and 34 down, 2 in from and 1 above the 28 and 35 read, and the second about 44 out and 74 down, as read. The crest's centre is half way between its top and bottom corners, and it is scaled so that the lowest lozenge's side corners stand on the layout circle. No Wikimedia Commons picture or present-day drawing is used.",
+  note: {
+    en: "No cell of its own: it is one of the three three-storey lozenges of the book's 三ッもり三がいひし (frame 43), alone. Each number is the mean of the cell's three units, which differ by up to 8 pixels; they are drawn alike. Each lozenge's upper and lower halves are drawn equal, so the lowest reaches 2 pixels below the 138 read, and the first notch falls about 26 out and 34 down, against the 28 and 35 read; the second falls where it is read.",
+    ja: "この紋そのものの図はなく、紋帳の「三ッもり三がいひし」（43コマ）にある三つの三階菱のうちの一つだけを描いたものです。寸法はどれも、図の三つの平均です。三つは最大で8ピクセルちがいますが、同じ形に描いています。どの菱も上半分と下半分を同じ大きさにしているので、いちばん下の角は測った138より2ピクセル下になり、一つ目の切れ込みは、測った「横28・下35」に対して「横約26・下34」になります。二つ目の切れ込みは測ったとおりです。",
+  },
   name: { en: "Three-storey lozenge", ja: "三階菱" },
   reading: "さんがいびし",
   romaji: "sangai-bishi",
@@ -258,17 +262,29 @@ export const sangaiBishi = defineCrest({
   families: [],
   aliases: ["sangaibishi", "three-tier lozenge", "stepped lozenge", "三階菱"],
   construction: {
-    en: "Three lozenges stood one on another on the upright line through the centre, the top one the smallest, so that the two sides step out at each storey. Their side corners stand 0.41, 0.64 and 0.97 of the radius out from the upright line, and their side corners stand 0.56, 0.19 above and 0.24 below the centre, in that order. The lowest lozenge's side corners stand on the outer circle, and each lozenge's sides are lines ruled full length.",
-    ja: "三つの菱形を、中心を通る縦の線の上に、いちばん上を最も小さくして重ねます。上から下へ、段ごとに両側が外へ広がります。横の角は、上の菱から順に、中心を通る縦の線から左右に、半径の0.41、0.64、0.97の距離にあります。その高さは、中心から上へ0.56、上へ0.19、下へ0.24の位置です。いちばん下の菱の横の角は外円の上に置き、どの菱も辺は端から端まで引いた直線です。",
+    en: "Three lozenges stood one on another on the upright line through the centre, the top one the smallest, so that the two sides step out at each storey; the lowest is only a little wider than the middle one. Their side corners stand 0.56, 0.89 and 0.96 of the radius out from the upright line, at 0.57 and 0.14 above and 0.30 below the centre, in that order. Each lozenge's side corners are struck on the level line through them by a circle about its centre, and its top and bottom corners on the upright line by a second circle about the same centre, so its upper and lower halves are equal. The lowest lozenge's side corners stand on the outer circle, and each lozenge's sides are lines ruled full length.",
+    ja: "三つの菱形を、中心を通る縦の線の上に、いちばん上を最も小さくして重ねます。上から下へ、段ごとに両側が外へ広がります。いちばん下の菱は、まん中の菱より少しだけ広い形です。横の角は、上の菱から順に、中心を通る縦の線から左右に、半径の0.56、0.89、0.96の距離にあります。その高さは、中心から上へ0.57、上へ0.14、下へ0.30の位置です。どの菱も、その菱の中心のまわりに円を描いて、横の角をその高さの横の線の上に決め、もう一つの円で上と下の角を縦の線の上に決めます。そのため、どの菱も上半分と下半分が同じ大きさです。いちばん下の菱の横の角は外の円の上に置き、どの菱も辺は端から端まで引いた直線です。",
   },
+  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "left page, fourth row, first column counted from the right: 三ッもり三がいひし (one of its three three-storey lozenges, alone; measured, and drawn with compass and ruler)", ja: "左頁、四段目、右から一列目「三ッもり三がいひし」（三つの三階菱のうちの一つだけ。寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-08", measured: true },
   build(c) {
-    // Measured as numbers from a public picture of the crest standing over five nail-pullers (Wikimedia Commons, Japanese crest Sanngai Hisi ni itutu Kuginuki): the three lozenges' widths 100, 157 and 238 to the half-width, 59, 90 and 139 high, their side corners at 165, 255 and 361 down from the top of 105 to 500.
-    const placing: Placing = { k: R / 100 };
-    const storeys = [lozenge(80.6, 40.9, 56.1, 31.5), lozenge(56, 64.1, 19.3, -17.4), lozenge(32.9, 97.1, -23.9, -80.6)];
+    // The cell's numbers, in its pixels from the top corner down, set about the crest's centre 70 down and scaled so that the lowest
+    // lozenge's side corners, 77 out and 24 below the centre, stand on the layout circle.
+    // Each lozenge's side corners are struck on the level line through them by a circle about its centre, and its top and bottom
+    // corners on the upright line by a second circle about the same centre; its upper and lower halves are equal.
+    const reach = Math.hypot(77, 24);
+    const placing: Placing = { k: R / reach };
+    const sizes: [number, number, number][] = [[0, 45, 24], [20, 72, 59], [48, 77, 94]];
     c.guideCircle(C0, R);
-    c.guideLine(onPage([0, -100], placing), onPage([0, 100], placing));
+    c.guideLine(onPage([0, -reach], placing), onPage([0, reach], placing));
+    for (const [top, w, y] of sizes) {
+      const run = Math.sqrt(reach ** 2 - (70 - y) ** 2);
+      c.guideLine(onPage([-run, 70 - y], placing), onPage([run, 70 - y], placing));
+      c.guideCircle(onPage([0, 70 - y], placing), w * placing.k);
+      c.guideCircle(onPage([0, 70 - y], placing), (y - top) * placing.k);
+    }
+    const storeys = sizes.map(([top, w, y]) => lozenge(70 - top, w, 70 - y, 70 - (2 * y - top)));
     for (const shape of storeys) c.guidePath(toPath([polygon(shape)], placing));
-    c.fill("diamond", toPath(carve(storeys.map(polygon), []), placing));
+    c.fill("diamond", toPath(carve(storeys.map(polygon), []).map(reversedRun), placing));
   },
 });
 

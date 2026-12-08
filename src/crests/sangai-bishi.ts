@@ -2,7 +2,7 @@
 
 /**
  * The crest 三階菱 (Three-storey lozenge), `sangai-bishi`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 1 shapes, 304 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 1 shapes, 302 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M139.26 46.14l-39.26-23.52-39.26 23.52 19.23 11.57-41.51 23.76 19.82 11.35-51.5 30.12 93.22 54.44 93.22-54.44-51.5-30.12 19.82-11.35-41.51-23.76 19.23-11.57z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M153.56 45.25l-22.56 12.03 54.7 29.63-33.45 18.12 39.4 23.54-91.65 54.75-91.65-54.75 39.4-23.54-33.45-18.12 54.7-29.63-22.56-12.03 53.56-28.57 53.56 28.57z\"/></svg>";
 
 export default svg;
 export { svg };
