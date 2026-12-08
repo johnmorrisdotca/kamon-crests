@@ -847,6 +847,17 @@ Crests are measured only from the 1892 crest book, cell by cell as listed here. 
 
 一文字に三つ星 (`ichimonji-mitsuboshi`) was measured from frame 9 of the 1892 crest book (left page, fourth row, third column from the right, 長門三ッ星一の字), the same cell as 長門三つ星一の字 (`nagato-mitsu-boshi-ichi-no-ji`), and the two share one drawing.
 
+抱き芭蕉 (`daki-basho`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, second row, second column from the right, たきはせを), read on 2026-12-09. 1892年の紋帳8コマ（右頁、二段目、右から二列目「たきはせを」）を2026年12月9日に読み、寸法を測りました。
+
+割り大根 (`wari-daikon`) was measured from [frame 20 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/20) (left page, third row, fourth column from the right, ワリだいこん), read on 2026-12-09. 1892年の紋帳20コマ（左頁、三段目、右から四列目「ワリだいこん」）を2026年12月9日に読み、寸法を測りました。
+
+茄子切り (`nasu-kiri`) was measured from [frame 24 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/24) (right page, first row, fourth column from the right, なすびきり), read on 2026-12-09. 1892年の紋帳24コマ（右頁、一段目、右から四列目「なすびきり」）を2026年12月9日に読み、寸法を測りました。
+
+浮線綾 (`fusen-ryo`) was measured from [frame 32 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/32) (left page, first row, fourth column from the right, ふせんりやう), read on 2026-12-09. 1892年の紋帳32コマ（左頁、一段目、右から四列目「ふせんりやう」）を2026年12月9日に読み、寸法を測りました。
+
+伊勢海老 (`ise-ebi`) was measured from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, third row, first column from the right, 伊勢えび), read on 2026-12-09. 1892年の紋帳43コマ（右頁、三段目、右から一列目「伊勢えび」）を2026年12月9日に読み、寸法を測りました。
+
+浪に燕 (`nami-ni-tsubame`) was measured from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (left page, first row, third column from the right, 浪につばめ), read on 2026-12-09. 1892年の紋帳23コマ（左頁、一段目、右から三列目「浪につばめ」）を2026年12月9日に読み、寸法を測りました。
 軍配団扇 (`gunbai-uchiwa`) was measured from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (right page, fourth row, first column from the right, ぐんばいうちは), read on 2026-12-09. 1892年の紋帳26コマ（右頁、四段目、右から一列目）を2026年12月9日に読み、寸法を測りました。
 
 槍違い打ち締め (`yari-chigai-uchishime`) was measured from [frame 27 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/27) (right page, fourth row, first column from the right, やりちがひ打メ), read on 2026-12-09. 1892年の紋帳27コマ（右頁、四段目、右から一列目）を2026年12月9日に読み、寸法を測りました。

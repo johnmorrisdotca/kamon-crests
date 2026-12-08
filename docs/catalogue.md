@@ -1,6 +1,6 @@
 # The catalogue
 
-1061 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1067 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -255,6 +255,7 @@
 | 432 | `mitsu-wari-sekichiku` | 三つ割り石竹 | Three-part China pink | sekichiku | count | none | china-pink ×3 | 3227 |
 | 430 | `maru-ni-sekichiku` | 丸に石竹 | China pink in a circle | sekichiku | frame | ring-medium | china-pink ×1 | 5493 |
 | 431 | `nozoki-sekichiku` | 覗き石竹 | Peeping China pink | sekichiku | arrangement | ring-thin | china-pink ×1 | 1440 |
+| 1065 | `wari-daikon` | 割り大根 | Split daikon | daikon | base | none | daikon ×2 | 21682 |
 | 1045 | `nihon-take` | 二本竹 | Two bamboo stalks | take | base | ring-medium | bamboo ×2 | 7448 |
 | 25 | `tachibana` | 橘 | Tachibana orange | tachibana | base | none | tachibana ×1 | 2653 |
 | 670 | `kokumochi-tachibana` | 石持ち橘 | Tachibana in a filled roundel | tachibana | form | none | tachibana ×1 | 3934 |
@@ -316,6 +317,7 @@
 | 416 | `nashi-no-kiriguchi` | 梨の切り口 | Pear cross-section | nashi | base | none | pear-section ×1 | 2122 |
 | 1033 | `nashi-no-hana` | 梨の花 | Pear blossom | nashi | form | none | pear-blossom ×1 | 1947 |
 | 417 | `maru-ni-nashi-no-kiriguchi` | 丸に梨の切り口 | Pear cross-section in a circle | nashi | frame | ring-medium | pear-section ×1 | 2341 |
+| 1066 | `nasu-kiri` | 茄子切り | Cut eggplant | nasu | base | none | eggplant ×3 | 8572 |
 | 391 | `nadeshiko` | 撫子 | Pink | nadeshiko | base | none | dianthus ×5 | 5681 |
 | 392 | `edo-nadeshiko` | 江戸撫子 | Edo pink | nadeshiko | form | none | dianthus ×5 | 3964 |
 | 889 | `nadeshiko-no-maru` | 撫子の丸 | Pink in a ring | nadeshiko | count | ring-thread | dianthus ×1 | 6346 |
@@ -325,6 +327,7 @@
 | 757 | `eda-maru-nanten` | 枝丸南天 | Nandina branch in a ring | nanten | form | ring-thin | nanten ×1 | 17393 |
 | 753 | `eda-nanten` | 枝南天 | Nandina spray | nanten | count | none | nanten ×1 | 12580 |
 | 754 | `daki-nanten` | 抱き南天 | Embracing nandina | nanten | arrangement | none | nanten ×2 | 20294 |
+| 1064 | `daki-basho` | 抱き芭蕉 | Embracing banana leaves | basho | base | none | basho-leaf ×2 | 12466 |
 | 459 | `itsutsu-renge` | 五つ蓮華 | Five lotus pods | hasu | base | ring-thin | lotus ×5 | 12486 |
 | 179 | `maru-ni-narabi-hiiragi` | 丸に並び柊 | Two holly leaves side by side in a circle | hiiragi | base | ring-medium | holly ×2 | 4185 |
 | 180 | `daki-hiiragi` | 抱き柊 | Embracing holly leaves | hiiragi | arrangement | none | holly ×2 | 4146 |
@@ -418,6 +421,7 @@
 | 897 | `mitsuwari-warabi` | 三つ割り蕨 | Three-part bracken | warabi | arrangement | ring-thin | bracken ×3 | 4416 |
 | 32 | `usagi` | 真向き兎 | Front-facing rabbit | usagi | base | none | rabbit ×1 | 3324 |
 | 323 | `mitsu-usagi` | 三つ兎 | Three rabbits | usagi | arrangement | none | rabbit ×3 | 1208 |
+| 1068 | `ise-ebi` | 伊勢海老 | Japanese spiny lobster | ebi | base | none | spiny-lobster ×1 | 12329 |
 | 236 | `mitsu-hamaguri` | 三つ蛤 | Three clams | kai | base | none | shell ×3 | 2859 |
 | 237 | `maru-ni-futatsu-hamaguri` | 丸に二つ蛤 | Two clams in a circle | kai | form | ring-thin | shell ×2 | 5426 |
 | 238 | `maru-ni-mitsu-hamaguri` | 丸に三つ蛤 | Three clams in a circle | kai | form | ring-thin | shell ×3 | 1828 |
@@ -479,6 +483,7 @@
 | 807 | `chigai-tsuno` | 違い角 | Crossed antlers | tsuno | arrangement | none | horn ×2 | 3259 |
 | 646 | `maru-ni-daki-tsuno` | 丸に抱き角 | Embracing antlers in a circle | tsuno | arrangement | ring-thin | horn ×2 | 5088 |
 | 899 | `oriawase-tsuno` | 折り合わせ角 | Two horns laid across each other | tsuno | arrangement | none | horn ×2 | 2860 |
+| 1069 | `nami-ni-tsubame` | 浪に燕 | Swallows in waves | tsubame | base | none | swallow ×3, wave ×3 | 10471 |
 | 124 | `tsuru-no-maru` | 鶴の丸 | Crane in a circle | tsuru | base | none | crane ×1 | 18228 |
 | 545 | `cho-no-ji-tsuru` | 長の字鶴 | Crane in the character 長 | tsuru | form | none | crane ×1 | 697 |
 | 546 | `ori-zuru` | 折り鶴 | Folded paper crane | tsuru | form | none | crane ×1 | 904 |
@@ -994,6 +999,7 @@
 | 229 | `tsunagi-bishi` | 繋ぎ菱 | Linked lozenges | hishi | arrangement | none | diamond ×5 | 355 |
 | 550 | `itowa-ni-mitsu-sangai-bishi` | 糸輪に三つ三階菱 | Three folded three-tier lozenges in a thread ring | hishi | arrangement | ring-thread | diamond ×9 | 852 |
 | 551 | `saizuchi-bishi` | 才槌菱 | Mallet lozenge with a flower | hishi | combination | none | diamond ×1, flower-lozenge ×1 | 2805 |
+| 1067 | `fusen-ryo` | 浮線綾 | Woven-ribbon pattern | fusen-ryo | base | none | woven-ribbon ×1 | 18053 |
 | 105 | `hidari-manji` | 左万字 | Left manji | manji | base | none | manji ×1 | 275 |
 | 810 | `itowa-ni-musubi-manji` | 糸輪に結び万字 | Knotted manji in a thread ring | manji | form | ring-thread | manji ×1 | 1204 |
 | 804 | `manji-bishi` | 卍菱 | Manji lozenge | manji | form | none | manji ×1 | 407 |

@@ -30,6 +30,17 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **浪に燕 (`nami-ni-tsubame`)**, the first swallow crest, drawn from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、燕の系統で最初の紋を描きました。
+
+- **伊勢海老 (`ise-ebi`)**, the first lobster crest, drawn from frame 43 of the 1892 crest book. 1892年の紋帳の43コマから、海老の系統で最初の紋を描きました。
+
+- **浮線綾 (`fusen-ryo`)**, the patterned field of flowers and curls from frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、花と巻きのある浮線綾を描きました。
+
+- **茄子切り (`nasu-kiri`)**, the first eggplant crest, with three fruit and curled shoots from frame 24 of the 1892 book. 1892年の紋帳の24コマから、三つの実と巻いた枝のある茄子切りを描きました。
+
+- **割り大根 (`wari-daikon`)**, the first daikon crest, drawn from frame 20 of the 1892 crest book, with paired roots below a crown of leaves. 1892年の紋帳の20コマから、葉の下で二つの根が向かい合う割り大根を描きました。
+
+- **抱き芭蕉 (`daki-basho`)**, the first banana-leaf crest, drawn from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、芭蕉の系統で最初の紋を描きました。
 - **花州浜 (`hana-suhama`)**, the five-lobed sandbar tray in a ring, from frame 45 of the 1892 crest book. 1892年の紋帳の45コマから、五枚の花びらを輪に収めた花州浜を加えました。
 
 - **舟 (`fune`)**, the boat with a high-ended hull and a single mast, from frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、両端が上がった船体と一本の帆柱の舟を加えました。

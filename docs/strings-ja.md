@@ -148,6 +148,18 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `mistletoe` about | ほかの木の枝に生える植物です。上から見た形で、縁が波形の葉を丸く重ねて描きます。 | A plant that grows on the branches of other trees, drawn from above as a round rosette of frilled leaves. |
 | term `kerria` | 山吹 (やまぶき) | Kerria |
 | term `kerria` about | 春に黄色い花を咲かせる山吹です。五枚または八重の花びらと、縁がぎざぎざの葉で描きます。 | The yellow spring flower of the kerria bush, drawn with five or many petals and its saw-edged leaves. |
+| term `basho-leaf` | 芭蕉 (ばしょう) | Banana leaf |
+| term `basho-leaf` about | 細い葉脈が通り、縁に裂け目がある芭蕉の葉です。 | A broad banana leaf with fine ribs and tears at the edge. |
+| term `daikon` | 大根 (だいこん) | Daikon radish |
+| term `daikon` about | 葉と先のとがった根で表す大根です。 | A long radish shown with its leafy crown and pointed root. |
+| term `eggplant` | 茄子 (なす) | Eggplant |
+| term `eggplant` about | 葉のようなへたと、巻いて伸びる枝のある茄子です。 | Eggplant fruit, with its leafy cap and curling shoots. |
+| term `woven-ribbon` | 浮線綾 (ふせんりょう) | Woven-ribbon pattern |
+| term `woven-ribbon` about | 花と巻きのある図をくり返して円に収めた文様です。 | A round pattern with flowers and curling figures arranged in repeats. |
+| term `spiny-lobster` | 伊勢海老 (いせえび) | Spiny lobster |
+| term `spiny-lobster` about | 長い触角と重なった殻をもつ、体を丸めた伊勢海老です。 | A curled lobster with long antennae and an overlapping shell. |
+| term `swallow` | 燕 (つばめ) | Swallow |
+| term `swallow` about | 尖った翼と二つに分かれた尾をもつ鳥です。 | A bird with pointed wings and a divided tail. |
 | term `rock-iris` | 杜若 (かきつばた) | Rock iris |
 | term `rock-iris` about | 水辺に咲く杜若です。垂れた広い花びらと、その間の小さな立った花びら、剣の形の長い葉で描きます。 | The iris of wet ground, drawn with broad hanging petals, a small upright petal between them and long sword-shaped leaves. |
 | term `orchid` | 蘭 (らん) | Orchid |
@@ -447,6 +459,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `sugi` | 杉 (すぎ) | Cedar |
 | family `sumire` | 菫 (すみれ) | Violet |
 | family `sekichiku` | 石竹 (せきちく) | China pink |
+| family `daikon` | 大根 (だいこん) | Radish (daikon) |
 | family `take` | 竹 (たけ) | Bamboo |
 | family `tachibana` | 橘 (たちばな) | Tachibana citrus |
 | family `cha-no-mi` | 茶の実 (ちゃのみ) | Tea fruit |
@@ -455,8 +468,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `tessen` | 鉄線 (てっせん) | Clematis |
 | family `togarashi` | 唐辛子 (とうがらし) | Chili pepper |
 | family `nashi` | 梨 (なし) | Pear |
+| family `nasu` | 茄子 (なす) | Eggplant |
 | family `nadeshiko` | 撫子 (なでしこ) | Pink (dianthus) |
 | family `nanten` | 南天 (なんてん) | Nandina |
+| family `basho` | 芭蕉 (ばしょう) | Banana plant |
 | family `hasu` | 蓮 (はす) | Lotus |
 | family `hiiragi` | 柊 (ひいらぎ) | Holly osmanthus |
 | family `hyotan` | 瓢箪 (ひょうたん) | Gourd |
@@ -472,6 +487,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `rindo` | 竜胆 (りんどう) | Gentian |
 | family `warabi` | 蕨 (わらび) | Bracken |
 | family `usagi` | 兎 (うさぎ) | Rabbit |
+| family `ebi` | 海老 (えび) | Lobster / shrimp |
 | family `kai` | 貝 (かい) | Shell |
 | family `kame` | 亀 (かめ) | Turtle |
 | family `karigane` | 雁金 (かりがね) | Wild goose |
@@ -481,6 +497,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `chidori` | 千鳥 (ちどり) | Plover |
 | family `cho` | 蝶 (ちょう) | Butterfly |
 | family `tsuno` | 角 (つの) | Horn |
+| family `tsubame` | 燕 (つばめ) | Swallow |
 | family `tsuru` | 鶴 (つる) | Crane |
 | family `tonbo` | 蜻蛉 (とんぼ) | Dragonfly |
 | family `hato` | 鳩 (はと) | Dove |
@@ -572,6 +589,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `hanabishi` | 花菱 (はなびし) | Flower lozenge |
 | family `hikiryo` | 引両 (ひきりょう) | Bar |
 | family `hishi` | 菱 (ひし) | Lozenge |
+| family `fusen-ryo` | 浮線綾 (ふせんりょう) | Woven-ribbon pattern |
 | family `manji` | 卍 (まんじ) | Manji |
 | family `meyui` | 目結 (めゆい) | Knot-eye |
 | family `wa` | 輪 (わ) | Ring |
@@ -1496,6 +1514,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `nozoki-sekichiku` name | 覗き石竹 (のぞきせきちく) | Peeping China pink |
 | `nozoki-sekichiku` construction | 輪の底に見える花芯から、縁に刻みのある花びらを三枚立てます。長い白い筋を花びらに向けて扇状に広げます。 | Three toothed petals rise from part of a flower heart at the foot of a circle. Long white veins fan upwards into the petals. |
 | `nozoki-sekichiku` source, place | 右頁、四段目、右から四列目「のぞき石竹」 | right page, fourth row, fourth column from the right: のぞき石竹 |
+| `wari-daikon` name | 割り大根 (わりだいこん) | Split daikon |
+| `wari-daikon` construction | 20コマの二つの根の形を平均し、左右対称にしました。葉の上端は開き、右下の葉先には短い葉脈まで入れました。 | Frame 20 gives the mean shape for the mirrored roots. The divided crown keeps its open top blade and the short ribs in the lower-right fan. |
+| `wari-daikon` note | 二つの根は左右対称です。葉脈の弧は紋帳の図に合わせ、左右を別々に描きます。 | The two roots are mirrored. The curved leaf veins keep the uneven layout of the print. |
+| `wari-daikon` source, place | 左頁、三段目、右から四列目「ワリだいこん」 | left page, third row, fourth column from the right: ワリだいこん |
 | `nihon-take` name | 二本竹 (にほんたけ) | Two bamboo stalks |
 | `nihon-take` construction | 五枚の葉の後ろに竹の幹が二本立ちます。それぞれに、曲がった節が二つと、小さな枝、下に広がる三枚の葉があります。紋帳では幹の下端の中心どうしが約105ピクセル離れ、下の節の幅は約73と51ピクセルです。葉には白い筋があります。輪は直径約313ピクセル、幅約17ピクセルで、切った幹の下端に触れています。作図では幹の太さと下の葉は別々に測り、上の左右の葉を対称にします。葉の白い筋の幅は原寸で3.6ピクセルです。幹の下端は半径139ピクセルの円に沿わせ、中輪の内側で中心から75.7に縮めます。 | Two bamboo stalks rise behind a fan of five leaves. Each has two curved joints, small side shoots and a lower fan of three leaves. In the print the stalks are about 105 pixels apart at the foot. The lower joints are about 73 and 51 pixels wide, and the leaves show white midribs. The print's 313-pixel ring is about 17 pixels wide and touches the cut feet. The drawing keeps the separate stalk widths and lower fans and mirrors the paired leaves of the upper fan. Leaf ribs are 3.6 print pixels wide. The two feet follow a 139-pixel circle, scaled to a reach of 75.7 units inside the standard medium ring. |
 | `nihon-take` note | 左の幹は紋帳のとおり右より太くしました。下端は中輪の手前で止めました。 | The wider left stalk follows the print. The feet stop short of the medium ring. |
@@ -1707,6 +1729,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-nashi-no-kiriguchi` name | 丸に梨の切り口 (まるになしのきりくち) | Pear cross-section in a circle |
 | `maru-ni-nashi-no-kiriguchi` construction | 八つのふくらみと丸い中心のある梨の切り口を、輪に収めます。 | The eight-lobed cut pear and its round centre sit inside a ring. |
 | `maru-ni-nashi-no-kiriguchi` source, place | 右頁、三段目、右から一列目「丸に梨の切口」 | right page, third row, first column from the right: 丸に梨の切口 |
+| `nasu-kiri` name | 茄子切り (なすびきり) | Cut eggplant |
+| `nasu-kiri` construction | 24コマの図に合わせて三つの実のへたを尖らせ、茎の閉じたつぼみに切れ込みを入れました。枝先は開いた渦巻きです。 | Frame 24 gives the three fruits their pointed calyxes and the upright stem its closed, notched buds. The stem ends turn into open spirals. |
+| `nasu-kiri` note | 左右の実は鏡写しです。手前の実のへたには三つの尖りがあります。 | The side fruits are mirror images. The upright fruit carries a pointed three-tip calyx. |
+| `nasu-kiri` source, place | 右頁、一段目、右から四列目「なすびきり」 | right page, first row, fourth column from the right: なすびきり |
 | `nadeshiko` name | 撫子 (なでしこ) | Pink |
 | `nadeshiko` construction | 小さな丸い花芯のまわりに、丸みのある刻みを持つ幅広い花びらを五枚並べます。各花びらにまっすぐな中筋と二対の弧の筋を入れ、花びらの間を細い白線で分けます。 | Five broad petals with rounded teeth turn about a small round heart. A straight middle vein and two pairs of curved veins mark each petal. Narrow white lines separate the petals. |
 | `nadeshiko` source, place | 右頁、三段目、右から二列目「なでしこ」 | right page, third row, second column from the right: なでしこ |
@@ -1736,6 +1762,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `daki-nanten` name | 抱き南天 (だきなんてん) | Embracing nandina |
 | `daki-nanten` construction | 先細りの南天の枝を下で交差させ、その上に黒い実を重ねた同じ形の房を二つ置きます。各実には短い白い弧を一本入れます。 | Two tapering nandina branches cross below matching bunches of overlapping solid berries, with one short highlight in each berry. |
 | `daki-nanten` source, place | 右頁、一段目、右から一列目「だき南天」 | right page, first row, first column from the right: だき南天 |
+| `daki-basho` name | 抱き芭蕉 (だきばしょう) | Embracing banana leaves |
+| `daki-basho` construction | 8コマの図に合わせ、左右の葉で裂け目の高さと葉脈の角度を変えました。下で二本の太い葉脈が交差し、下側に白いすき間を残します。 | The two blades retain separate lobe heights and angled rib fans from frame 8. Long midrib bands cross at the foot, with a white break in the lower band. |
+| `daki-basho` note | 筋の通った二枚の葉が中央を囲みます。下で葉柄が交差します。 | Two ribbed leaves curve around an open centre. Their stalks cross at the foot. |
+| `daki-basho` source, place | 右頁、二段目、右から二列目「たきはせを」 | right page, second row, second column from the right: たきはせを |
 | `itsutsu-renge` name | 五つ蓮華 (いつつれんげ) | Five lotus pods |
 | `itsutsu-renge` construction | 輪と丸い中心を打ち、筋のある実と短い茎を一組にして、五組置きます。実の面に白い種の跡を残します。 | Strike the frame and a small round heart. Draw one stem with a fluted seed cup and five sets of its measured arcs, leaving the seed marks white. |
 | `itsutsu-renge` source, place | 左頁、一段目、右から四列目「五ッれんげ」（寸法を測り、コンパスと定規で描いたもの） | left page, row 1, fourth column from the right: 五ッれんげ (measured, and drawn with compass and ruler) |
@@ -2122,6 +2152,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-usagi` name | 三つ兎 (みつうさぎ) | Three rabbits |
 | `mitsu-usagi` construction | 三羽の兎が左を向きます。丸い背と鼻、後ろへ流れる二本の耳を弧で描きます。少しずつ高くしながら手前から順に重ね、重なりには細い白い線を残します。 | The three rabbits look left. Compass arcs describe each rounded back, nose and pair of swept ears. One rabbit stands in front of the next in a gently rising row, with a narrow white line along each overlap. |
 | `mitsu-usagi` source, place | 左頁、三段目、右から一列目「三ッうさぎ」（寸法を測り、コンパスと定規で描いたもの） | left page, row 3, first column from the right: 三ッうさぎ (measured, and drawn with compass and ruler) |
+| `ise-ebi` name | 伊勢海老 (いせえび) | Japanese spiny lobster |
+| `ise-ebi` construction | 43コマの頭のとげと重なった殻に、形の異なる白い刻みを入れました。広がる尾のそばで、外の触角を同心の二本の弧にしました。 | The comb head and overlapping scalloped plates of frame 43 carry varied white cuts. A widening tail fan meets the two concentric edges of the outer feeler. |
+| `ise-ebi` note | 長い触角が空いた側を囲みます。殻と筋の入った尾が円をつくります。 | Long antennae curl around the open side. Separate shell plates and a ribbed tail complete the circle. |
+| `ise-ebi` source, place | 右頁、三段目、右から一列目「伊勢えび」 | right page, third row, first column from the right: 伊勢えび |
 | `mitsu-hamaguri` name | 三つ蛤 (みつはまぐり) | Three clams |
 | `mitsu-hamaguri` construction | 開いた蛤を三つ、中心のまわりに並べます。二枚の殻と成長線をコンパスの円弧で描きます。 | Three open clams turn about the centre. Compass arcs define both valves and their growth lines. |
 | `mitsu-hamaguri` source, place | 左頁、三段目、右から三列目「三ッ蛤」 | left page, third row, third column from the right: 三ッ蛤 |
@@ -2335,6 +2369,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `oriawase-tsuno` name | 折り合わせ角 (おりあわせつの) | Two horns laid across each other |
 | `oriawase-tsuno` construction | 同じ形の角を二本、Xの字のように交差させます。どちらも下の切り口から上の先へ向かって反ります。角は、先で出会う二本の弧の間の形です。切り口は二本の弧で作る楕円形で、白い縁を一本残します。縁から長い筋を三本、両側の縁に短い刻みを十一本、白く抜きます。先が右を向く角を上に重ね、その両側に細い白い線を残します。 | Two equal horns cross like an X, each curving up from its cut end at the bottom to its point at the top. A horn is the space between two bowed arcs that meet at the point. Its cut end is an oval of two arcs with a white rim, three grooves run up from the rim, and eleven short ticks are left white along its edges. The horn that points to the right lies over the other, with a narrow paper line on both sides. |
 | `oriawase-tsuno` source, place | 右頁、一段目、右から二列目「折合つの」 | right page, first row, second column from the right: 折合つの |
+| `nami-ni-tsubame` name | 浪に燕 (なみにつばめ) | Swallows in waves |
+| `nami-ni-tsubame` construction | 23コマの上の二羽は目とくちばしを描き分け、下の一羽は翼を立てています。五つ目のしぶきには尾があり、立った翼の脇に小さな波が巻きます。 | Frame 23 gives the upper birds separate eyes and beaks and the lower bird an upright wing. A fifth drop has a tail, and a short foam curl lies beside the upright wing. |
+| `nami-ni-tsubame` note | 上の二羽が重なり、下に一羽が飛びます。波の間には五つのしぶきがあります。 | Two swallows overlap above the third. Five droplets lie between the curls. |
+| `nami-ni-tsubame` source, place | 左頁、一段目、右から三列目（目録では「浪につばめ」） | left page, first row, third column from the right, indexed as 浪につばめ |
 | `tsuru-no-maru` name | 鶴の丸 (つるのまる) | Crane in a circle |
 | `tsuru-no-maru` construction | 左右の翼を円に沿わせ、頭のまわりの空きの上で交差させます。鶴は左を向き、輪のある目と斜め下を向いたくちばしを置きます。弧で翼の羽を分け、胸の羽を浅い列に重ねて、尾と足につなぎます。 | The two wings arc around the circle and cross above the opening. The crane turns its head to the left, with a ringed eye and a downward-pointing beak. Bowed feather divisions meet the wing roots, and shallow rows of scales descend to the tail and feet. |
 | `tsuru-no-maru` note | 一八九二年の『伊呂波分新撰紋帳』の第二十一コマ、左頁三段目、右から四列目の「鶴の丸」をもとに描き直しました。 | Redrawn from the labelled 鶴の丸 in the 1892 crest book, frame 21, left page, third row, fourth column from the right. |
@@ -4092,6 +4130,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `saizuchi-bishi` name | 才槌菱 (さいづちびし) | Mallet lozenge with a flower |
 | `saizuchi-bishi` construction | 菱の四辺に角形の切り欠きを入れます。斜めの白い筋は中央の花菱に向かいます。花菱のまわりに細い白線を残し、外側の菱と分けます。 | A lozenge has rectangular bites in each side. White diagonal seams lead to the four-petalled flower in its centre. The small white outline around the flower keeps it distinct from the notched field. |
 | `saizuchi-bishi` source, place | 右頁、三段目、右から二列目「さいづちひし」 | right page, third row, second column from the right: さいづちひし |
+| `fusen-ryo` name | 浮線綾 (ふせんりょう) | Woven-ribbon pattern |
+| `fusen-ryo` construction | 32コマの十六弁の花を囲み、丸い巻きの図を四分の一回転ずつ置きます。縁の半花は幅を広くし、根元を輪につなげます。 | Four rounded scrolls turn in quarters around the sixteen-petal blossom from frame 32. Broad half flowers meet the patterned rim through solid bases. |
+| `fusen-ryo` note | 巻きのある四つの図と半分の花を、正確に四等分して置きます。外側の細い線も文様の一部です。 | The four curled figures and the half flowers repeat at exact quarters. The thin outer line is part of the field. |
+| `fusen-ryo` source, place | 左頁、一段目、右から四列目「ふせんりやう」 | left page, first row, fourth column from the right: ふせんりやう |
 | `hidari-manji` name | 左万字 (ひだりまんじ) | Left manji |
 | `hidari-manji` construction | 同じ大きさのマス目を縦横に三つずつ並べた正方形に、細い白いすき間を四つ入れます。すき間は各辺からマス目一つ分の長さで、中央のマス目の横まで入ります。四つとも同じ向きにそろえるので、いちばん上の腕は左に曲がります。マス目は正方形の幅の0.31、すき間は0.04です。直線十二本を端から端まで引き、外側の角は外円の上に置きます。 | A square of nine equal cells, three by three, with four narrow white slits: from each side a slit one cell long runs in beside the middle cell, all four turning the same way, so the top arm bends left. A cell is 0.31 of the width and a slit 0.04. Twelve lines are ruled full length; the outer corners stand on the outer circle. |
 | `hidari-manji` note | 卍（まんじ）は仏教のしるしで、古くから日本の家紋に使われてきました。ナチスのハーケンクロイツとは関係がありません。 | The manji (卍) is a Buddhist sign used as a Japanese family crest for centuries; it is unrelated to the Nazi swastika. |
