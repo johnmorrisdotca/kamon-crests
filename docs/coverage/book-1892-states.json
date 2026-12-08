@@ -1433,7 +1433,10 @@
       ]
     },
     "14-R-2-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "ryu-no-maru"
+      ]
     },
     "14-R-2-3": {
       "status": "drawn",
@@ -6677,8 +6680,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 898,
-      "missing": 317,
+      "drawn": 899,
+      "missing": 316,
       "held": 81
     },
     "frames": {
@@ -6738,8 +6741,8 @@
       },
       "14": {
         "cells": 32,
-        "drawn": 18,
-        "missing": 13,
+        "drawn": 19,
+        "missing": 12,
         "held": 1
       },
       "15": {
@@ -7034,8 +7037,8 @@
       },
       "14R": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 7,
+        "drawn": 10,
+        "missing": 6,
         "held": 0
       },
       "14L": {

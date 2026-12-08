@@ -59,6 +59,7 @@ and no raster is embedded. The shapes of the crests are described in `docs/prove
 ### The period book
 
 - 雨竜の丸 (`amaryo-no-maru`) was vectorised from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, second row, first column from the right (雨りやう丸). Read 2026-12-09. / 2026年12月9日に14コマ右頁二段目右から一列目を確認しました。
+- 竜の丸 (`ryu-no-maru`) was vectorised from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, second row, second column from the right (りやうの丸). Read 2026-12-09. / 2026年12月9日に14コマ右頁二段目右から二列目を確認しました。
 
 伊呂波分新撰紋帳 (*Iroha-wake shinsen monchō*), edited by 井上勝五郎 (Inoue Katsugorō), published by 薫志堂 (Kunshidō), Tokyo, 1892
 (明治25年). National Diet Library Digital Collections, [info:ndljp/pid/780550](https://dl.ndl.go.jp/pid/780550), call number 特59-56,

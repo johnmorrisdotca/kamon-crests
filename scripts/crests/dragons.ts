@@ -1,5 +1,6 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { amaryoNoMaruBuild } from "./traced/amaryo-no-maru.ts";
+import { ryuNoMaruBuild } from "./traced/ryu-no-maru.ts";
 import type { CrestDef } from "./types.ts";
 
 export const amaryoNoMaru: CrestDef = {
@@ -27,4 +28,27 @@ export const amaryoNoMaru: CrestDef = {
     vectorised: true,
   },
   build: amaryoNoMaruBuild,
+};
+
+export const ryuNoMaru: CrestDef = {
+  id: "ryu-no-maru",
+  name: { en: "Dragon in a circle", ja: "竜の丸" },
+  reading: "りょうのまる",
+  romaji: "ryō no maru",
+  frame: "none",
+  motifs: [{ motif: "dragon", count: 1, arrangement: "single" }],
+  families: [],
+  construction: {
+    en: "The printed coil spans about 300 pixels. Retain the head in profile, the clawed foot inside the upper arc and the broken field of individual scales. Clean speckling and set 160 pixels to 94 units on the layout circle.",
+    ja: "紋帳の図は幅約300ピクセルです。横向きの顔、胴の上側から内へ出る爪、胴に並ぶ鱗を残します。小さな汚れを取り、原図の160ピクセルを94単位として割付の円に収めます。",
+  },
+  note: { en: "The head is in profile.", ja: "竜の横顔です。" },
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 14,
+    place: { en: "right page, second row, second column from the right: りやうの丸", ja: "右頁二段目右から二列目「りやうの丸」" },
+    read: "2026-12-09",
+    vectorised: true,
+  },
+  build: ryuNoMaruBuild,
 };
