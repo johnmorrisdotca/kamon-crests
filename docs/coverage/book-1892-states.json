@@ -5615,7 +5615,10 @@
       ]
     },
     "38-L-4-4": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "korin-kara-kiri"
+      ]
     },
     "39-R-1-1": {
       "status": "drawn",
@@ -6796,9 +6799,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 938,
+      "drawn": 939,
       "missing": 283,
-      "held": 75
+      "held": 74
     },
     "frames": {
       "5": {
@@ -7001,9 +7004,9 @@
       },
       "38": {
         "cells": 32,
-        "drawn": 26,
+        "drawn": 27,
         "missing": 4,
-        "held": 2
+        "held": 1
       },
       "39": {
         "cells": 32,
@@ -7447,9 +7450,9 @@
       },
       "38L": {
         "cells": 16,
-        "drawn": 15,
+        "drawn": 16,
         "missing": 0,
-        "held": 1
+        "held": 0
       },
       "39R": {
         "cells": 16,

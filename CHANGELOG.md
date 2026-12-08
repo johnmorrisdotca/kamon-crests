@@ -30,6 +30,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **光琳唐桐 (`korin-kara-kiri`).** Three unequal budded stems and three open leaves from frame 38 of the 1892 crest book. 1892年の紋帳の38コマから、高さの異なる三本の枝と白抜きの葉三枚を描きました。
+
 - **桐の花車 (`kiri-no-hana-guruma`).** Six broad leaves and six inward flower spikes from frame 38 of the 1892 crest book. 1892年の紋帳の38コマから、広い葉六枚と内向きの花穂六本の桐の花車を描きました。
 
 - **片手藤 (`katate-fuji`).** A single curled wisteria spray encircles three leaves in frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、三枚の葉を囲む一房の藤を描きました。

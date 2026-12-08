@@ -6,6 +6,7 @@ import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 import { chukageKiriBuild, maruNiChukageKiriBuild } from "./drawn/kiri-shadow.ts";
 import { mitsuOniKiriBuild } from "./drawn/mitsu-oni-kiri.ts";
+import { korinKaraKiriBuild } from "./drawn/korin-kara-kiri.ts";
 
 export const mamezoKiri = defineCrest({
   id: "mamezo-kiri",
@@ -38,6 +39,30 @@ export const korinKiri = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "left page, fourth row, second column from the right: こうりんきり", ja: "左頁、四段目、右から二列目「こうりんきり」" }, read: "2026-11-26", measured: true },
   build(c) {
     korinKiriBuild(c);
+  },
+});
+
+export const korinKaraKiri = defineCrest({
+  id: "korin-kara-kiri",
+  name: { en: "Kōrin-style Chinese paulownia", ja: "光琳唐桐" },
+  reading: "こうりんからきり",
+  romaji: "kōrin kara kiri",
+  frame: "none",
+  motifs: [{ motif: "paulownia", count: 3, arrangement: "upright" }],
+  families: [],
+  aliases: ["こうりんどうきり", "こうりんからぎり"],
+  construction: {
+    en: "Three rounded leaves each have a shaped opening and a small tail. The broad front leaf sits below three curved branches with pointed buds.",
+    ja: "丸みのある三枚の葉を一枚ずつ白く抜き、先に小さな尾をつけます。幅の広い手前の葉の上で、先のとがったつぼみがつく三本の枝を曲げます。",
+  },
+  note: {
+    en: "The cell has nine, eleven and seven buds from left to right. Their proportions are evened while their branches keep the unequal heights and lean of the print.",
+    ja: "図のつぼみは左から九つ、十一、七つです。つぼみの縦横の比をそろえ、枝の高さと傾きの違いは図のままにしました。",
+  },
+  measured: "From this cell, the three leaves, their holes and tails, and the branch and bud positions were read at 0.51 units per print pixel around (170, 172). The curved stems average 2.7 units, the twig joins 2 units. The leaf seam at the overlap is 2 units wide.",
+  source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "left page, fourth row, fourth column from the right: こうりんどうきり", ja: "左頁、四段目、右から四列目「こうりんどうきり」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    korinKaraKiriBuild(c);
   },
 });
 

@@ -2196,6 +2196,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 65 guides, 5 shapes, 105 steps.
 
+## Kōrin-style Chinese paulownia · 光琳唐桐 (`korin-kara-kiri`)
+
+Three rounded leaves each have a shaped opening and a small tail. The broad front leaf sits below three curved branches with pointed buds.
+
+丸みのある三枚の葉を一枚ずつ白く抜き、先に小さな尾をつけます。幅の広い手前の葉の上で、先のとがったつぼみがつく三本の枝を曲げます。
+
+Note: The cell has nine, eleven and seven buds from left to right. Their proportions are evened while their branches keep the unequal heights and lean of the print. (図のつぼみは左から九つ、十一、七つです。つぼみの縦横の比をそろえ、枝の高さと傾きの違いは図のままにしました。)
+
+Measured: From this cell, the three leaves, their holes and tails, and the branch and bud positions were read at 0.51 units per print pixel around (170, 172). The curved stems average 2.7 units, the twig joins 2 units. The leaf seam at the overlap is 2 units wide.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, fourth row, fourth column from the right: こうりんどうきり (左頁、四段目、右から四列目「こうりんどうきり」); public domain (保護期間満了); read 2026-12-09.
+
+190 guides, 6 shapes, 285 steps.
+
 ## Korin paulownia · 光琳桐 (`korin-kiri`)
 
 Three smooth wings curve around a small round joint, with a white opening inside each. Above them stand three branches with five round buds in the middle and three on each side.
