@@ -4093,6 +4093,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 109 guides, 2 shapes, 202 steps.
 
+## Two wisteria tomoe · 二つ藤巴 (`futatsu-fuji-domoe`)
+
+Two stems curl around a round hub and two horizontal leaves. The narrow stems run between rows of broad florets.
+
+丸い中心と横向きの二枚の葉を、二本の茎が巻いて囲みます。細い茎の両側に幅の広い小花が並びます。
+
+Note: The two printed halves repeat by an exact half turn. The curved cuts between petals are about four to seven print pixels wide, with more space near the hub and stems. (版の二組の花房を、半回転でぴたりと重なるようにそろえました。小花の間は版の約4〜7画素幅で曲線に沿って白く抜き、中心と茎の近くではすき間を広げました。)
+
+Measured: The cell sets the round hub at about 44 pixels across, the span at about 320 pixels and the scale at 0.595 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, second row, fourth column from the right: 二ッふぢともゑ (右頁、二段目、右から四列目「二ッふぢともゑ」); public domain (保護期間満了); read 2026-12-09.
+
+105 guides, 3 shapes, 199 steps.
+
 ## Knotted wisteria · 結び藤 (`musubi-fuji`)
 
 Two opposing wisteria sprays form a round shape. Their paired stalks interlace and end in short curls.

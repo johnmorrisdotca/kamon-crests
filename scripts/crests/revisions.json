@@ -104,6 +104,7 @@
   "fusen-takanoha": [{"revision":1,"version":"0.32.0","hash":"a03e0831f290ead9"}],
   "futatsu-bishi": [{"revision":1,"version":"0.26.0","hash":"d86330829306450b"}],
   "futatsu-fuji": [{"revision":1,"version":"0.28.0","hash":"4aa38e239f3837c5"}],
+  "futatsu-fuji-domoe": [{"revision":1,"version":"next","hash":"46329170407ea7e3"}],
   "futatsu-heishi": [{"revision":1,"version":"0.31.0","hash":"866f5ca9da9a04f7"}],
   "futatsu-hikiryo": [{"revision":1,"version":"0.9.0","hash":"2b89b8b2756b844d"}],
   "futatsu-ho-tomoe": [{"revision":1,"version":"0.33.0","hash":"b2da4357e28229cc"}],

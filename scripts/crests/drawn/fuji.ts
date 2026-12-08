@@ -291,6 +291,83 @@ export const fujiHanabishiBuild = (c: Builder): void => {
   c.fill("wisteria", toPath([cap, ...petals, ...vine, ...vine.map(flip)].map((loop) => loop.map((edge) => rotated(edge, Math.PI))), placing), "evenodd");
 };
 
+/** Two wisteria stems curl past one another around the hub of 二ッふぢともゑ. */
+export const futatsuFujiDomoeBuild = (c: Builder): void => {
+  c.precision(4);
+  const k = 0.595;
+  const p = ([x, y]: V): V => [x - 172, 152 - y];
+  const curve = (a: V, b: V, rise: number) => bow(p(a), p(b), rise);
+  const joints: V[] = [[171, 124], [147, 73], [53, 117], [71, 228], [157, 278], [235, 286]];
+  const rises = [-12, -29, -17, -10, -5];
+  const cord = (width: number) => [
+    ...rises.map((rise, i): Region => {
+      const b = curve(joints[i], joints[i + 1], rise);
+      return b.t === "A" ? thickArc(b.c, b.r, width, b.a0, b.a1) : thickSeg(b.a, b.b, width);
+    }),
+    ...joints.slice(1).map((mark) => disc(p(mark), width / 2 + 0.08)),
+  ];
+  const petal = (root1: V, root2: V, tip1: V, tip2: V, swell: number): Region => {
+    const corners = [root1, tip1, tip2, root2];
+    const average: V = [corners.reduce((sum, pt) => sum + pt[0] / 4, 0), corners.reduce((sum, pt) => sum + pt[1] / 4, 0)];
+    const inset = ([x, y]: V): V => [x * 0.94 + average[0] * 0.06, y * 0.94 + average[1] * 0.06];
+    const boundary = corners.map(inset);
+    const winding = boundary.reduce((area, pt, i) => {
+      const next = boundary[(i + 1) % boundary.length];
+      return area + pt[0] * next[1] - pt[1] * next[0];
+    }, 0);
+    const sign = Math.sign(winding);
+    const [a, b, d, e] = boundary;
+    return [curve(a, b, sign * 1), curve(b, d, sign * swell), curve(d, e, -sign * 1), curve(e, a, sign * 2)];
+  };
+  const outer: [V, V, V, V, number][] = [
+    [[152, 69], [111, 53], [175, 14], [114, 9], 8],
+    [[110, 53], [80, 67], [105, 10], [62, 24], 9],
+    [[80, 65], [56, 94], [60, 27], [34, 57], 9],
+    [[55, 98], [46, 131], [34, 63], [21, 96], 8],
+    [[48, 136], [46, 165], [21, 99], [18, 135], 6],
+    [[46, 169], [49, 196], [17, 139], [21, 176], 7],
+    [[51, 199], [64, 226], [22, 181], [30, 215], 7],
+    [[67, 228], [92, 253], [33, 219], [54, 245], 7],
+    [[94, 252], [126, 271], [56, 250], [79, 272], 7],
+    [[131, 272], [174, 284], [88, 274], [117, 294], 7],
+  ];
+  const inner: [V, V, V, V, number][] = [
+    [[148, 79], [163, 129], [122, 81], [142, 137], 10],
+    [[115, 67], [123, 136], [87, 79], [101, 139], 10],
+    [[73, 88], [85, 142], [65, 111], [65, 151], 7],
+    [[57, 152], [61, 185], [82, 154], [86, 180], 7],
+    [[63, 188], [79, 218], [91, 178], [100, 210], 8],
+    [[80, 221], [114, 249], [103, 210], [120, 224], 8],
+  ];
+  const leaf: Region = [curve([147, 151], [84, 151], 9), curve([84, 151], [147, 151], 9)];
+  const midrib = thickSeg(p([79, 151]), p([150, 151]), 4);
+  const spin = (loop: Region): Region => loop.map((edge) => rotated(edge, Math.PI));
+  const lobe: Region = [
+    curve([92, 165], [144, 163], 6), curve([144, 163], [164, 202], 9),
+    curve([164, 202], [128, 229], 9), curve([128, 229], [92, 165], 7),
+  ];
+  const footLobe: Region = [
+    curve([121, 235], [165, 215], 6), curve([165, 215], [186, 251], 8),
+    curve([186, 251], [166, 274], 9), curve([166, 274], [121, 235], 7),
+  ];
+  const sprays = [...outer, ...inner].map((row) => petal(...row));
+  sprays.push(lobe, footLobe);
+
+  const branches = carve(cord(5.5), []);
+  const clearances = [...cord(12), ...cord(12).map(spin)];
+  const clipped = sprays.flatMap((floret) => carve([floret], clearances));
+  const divisions = [
+    { arc: curve([106, 247], [169, 198], 12), width: 5.2 },
+    { arc: curve([89, 158], [116, 232], -7), width: 6.5 },
+  ].flatMap(({ arc, width }) => arc.t === "A" ? [thickArc(arc.c, arc.r, width, arc.a0, arc.a1)] : []);
+  const left = [...carve(clipped, divisions), ...branches, ...carve([leaf], [midrib])].map(reversedRun);
+  c.guideCircle(C0, 96);
+  c.guideSpokes(4, 0, 96);
+  c.fill("wisteria", toPath([reversedRun(disc([0, 0], 22))], { k }), "evenodd");
+  c.fill("wisteria", toPath(left, { k }), "evenodd");
+  c.fill("wisteria", toPath(left.map(spin), { k }), "evenodd");
+};
+
 /** Two hanging sprays surround the flared bridge and crown of the Shibata crest. */
 export const shibataFujiBuild = (c: Builder): void => {
   c.precision(3);

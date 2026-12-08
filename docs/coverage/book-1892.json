@@ -854,7 +854,7 @@
   {"frame": 32, "page": "R", "row": 2, "col": 1, "label": null, "name": null, "reading": null, "family": null, "labelConfidence": "unsure", "ourId": null},
   {"frame": 32, "page": "R", "row": 2, "col": 2, "label": "柴田ふぢ", "name": "柴田藤", "reading": "しばたふじ", "family": "藤", "labelConfidence": "sure", "ourId": "shibata-fuji"},
   {"frame": 32, "page": "R", "row": 2, "col": 3, "label": "花ふぢ", "name": "花藤", "reading": "はなふじ", "family": "藤", "labelConfidence": "sure", "ourId": "hana-fuji"},
-  {"frame": 32, "page": "R", "row": 2, "col": 4, "label": "三ッふぢともゑ", "name": "三つ藤巴", "reading": "みつふじどもえ", "family": "藤", "labelConfidence": "sure", "ourId": null},
+  {"frame": 32, "page": "R", "row": 2, "col": 4, "label": "二ッふぢともゑ", "name": "二つ藤巴", "reading": "ふたつふじどもえ", "family": "藤", "labelConfidence": "sure", "ourId": "futatsu-fuji-domoe"},
   {"frame": 32, "page": "R", "row": 3, "col": 1, "label": "大久保ふぢ", "name": "大久保藤", "reading": "おおくぼふじ", "family": "藤", "labelConfidence": "sure", "ourId": "okubo-fuji"},
   {"frame": 32, "page": "R", "row": 3, "col": 2, "label": "八ッ藤", "name": "八つ藤", "reading": "やつふじ", "family": "藤", "labelConfidence": "sure", "ourId": "yatsu-fuji"},
   {"frame": 32, "page": "R", "row": 3, "col": 3, "label": "上り藤", "name": "上がり藤", "reading": "あがりふじ", "family": "藤", "labelConfidence": "sure", "ourId": "agari-fuji"},

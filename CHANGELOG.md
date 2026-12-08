@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **二つ藤巴 (`futatsu-fuji-domoe`).** Two wisteria sprays curl around the round hub in frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、丸い中心のまわりに巻く二つの藤の花房を描きました。
+
 - **藤花菱 (`fuji-hanabishi`).** Two inward-facing wisteria flowers in a lozenge from frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、菱形の中で向かい合う二つの藤の花を描きました。
 
 - **安藤藤 (`ando-fuji`).** Rising wisteria and three leaves in the thin ring printed in frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、細い輪の中に立ち上がる藤と三枚の葉を描きました。

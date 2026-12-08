@@ -1655,6 +1655,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `futatsu-fuji` name | 二つ藤 (ふたつふじ) | Two wisteria sprays |
 | `futatsu-fuji` construction | 藤の花房を二つ、輪に並べます。曲がった茎が空いた中心で互いにすれ違います。 | Two wisteria sprays form a wreath. Their curved stalks pass one another in the open centre. |
 | `futatsu-fuji` source, place | 右頁、四段目、右から三列目「二ッふぢ」 | right page, fourth row, third column from the right: 二ッふぢ |
+| `futatsu-fuji-domoe` name | 二つ藤巴 (ふたつふじどもえ) | Two wisteria tomoe |
+| `futatsu-fuji-domoe` construction | 丸い中心と横向きの二枚の葉を、二本の茎が巻いて囲みます。細い茎の両側に幅の広い小花が並びます。 | Two stems curl around a round hub and two horizontal leaves. The narrow stems run between rows of broad florets. |
+| `futatsu-fuji-domoe` note | 版の二組の花房を、半回転でぴたりと重なるようにそろえました。小花の間は版の約4〜7画素幅で曲線に沿って白く抜き、中心と茎の近くではすき間を広げました。 | The two printed halves repeat by an exact half turn. The curved cuts between petals are about four to seven print pixels wide, with more space near the hub and stems. |
+| `futatsu-fuji-domoe` source, place | 右頁、二段目、右から四列目「二ッふぢともゑ」 | right page, second row, fourth column from the right: 二ッふぢともゑ |
 | `musubi-fuji` name | 結び藤 (むすびふじ) | Knotted wisteria |
 | `musubi-fuji` construction | 向かい合う二房の藤を丸く並べます。それぞれの茎を編み合わせ、先端を短く巻きます。 | Two opposing wisteria sprays form a round shape. Their paired stalks interlace and end in short curls. |
 | `musubi-fuji` source, place | 右頁、四段目、右から四列目「むすびふぢ」 | right page, fourth row, fourth column from the right: むすびふぢ |

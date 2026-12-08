@@ -4440,7 +4440,10 @@
       ]
     },
     "32-R-2-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "futatsu-fuji-domoe"
+      ]
     },
     "32-R-3-1": {
       "status": "drawn",
@@ -6713,8 +6716,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 910,
-      "missing": 306,
+      "drawn": 911,
+      "missing": 305,
       "held": 80
     },
     "frames": {
@@ -6882,8 +6885,8 @@
       },
       "32": {
         "cells": 32,
-        "drawn": 19,
-        "missing": 7,
+        "drawn": 20,
+        "missing": 6,
         "held": 6
       },
       "33": {
@@ -7286,8 +7289,8 @@
       },
       "32R": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 2,
+        "drawn": 12,
+        "missing": 1,
         "held": 3
       },
       "32L": {

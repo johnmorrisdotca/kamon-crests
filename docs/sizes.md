@@ -92,6 +92,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `maru-ni-agari-fuji` | 6429 | many fine details |
 | `fuji-no-maru` | 13550 | many fine details |
 | `futatsu-fuji` | 7911 | many fine details |
+| `futatsu-fuji-domoe` | 10895 | many fine details |
 | `musubi-fuji` | 13059 | many fine details |
 | `yatsu-fuji` | 18208 | many fine details |
 | `naito-fuji` | 7839 | many fine details |

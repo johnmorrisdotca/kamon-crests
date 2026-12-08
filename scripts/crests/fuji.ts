@@ -1,6 +1,6 @@
 import { RING_GAP } from "../construct/builder.ts";
 import { R } from "../construct/geo.ts";
-import { agariFujiBuild, andoFujiBuild, fujiHanabishiBuild, naitoFujiBuild, hanaFujiBuild, futatsuFujiBuild, okuboFujiBuild, shibataFujiBuild, yatsuFujiBuild, musubiFujiBuild, tsuruFujiBuild } from "./drawn/fuji.ts";
+import { agariFujiBuild, andoFujiBuild, fujiHanabishiBuild, naitoFujiBuild, hanaFujiBuild, futatsuFujiBuild, futatsuFujiDomoeBuild, okuboFujiBuild, shibataFujiBuild, yatsuFujiBuild, musubiFujiBuild, tsuruFujiBuild } from "./drawn/fuji.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
@@ -68,6 +68,28 @@ export const fujiHanabishi = defineCrest({
   },
   source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "left page, first row, first column from the right: ふぢ花びし", ja: "左頁、一段目、右から一列目「ふぢ花びし」" }, read: "2026-12-09", measured: true },
   build: fujiHanabishiBuild,
+});
+
+export const futatsuFujiDomoe = defineCrest({
+  id: "futatsu-fuji-domoe",
+  name: { en: "Two wisteria tomoe", ja: "二つ藤巴" },
+  reading: "ふたつふじどもえ",
+  romaji: "futatsu fuji domoe",
+  frame: "none",
+  motifs: [{ motif: "wisteria", count: 2, arrangement: "radial" }],
+  families: [],
+  aliases: ["二ッふぢともゑ", "ふたつふじともえ", "futatsu fuji tomoe"],
+  construction: {
+    en: "Two stems curl around a round hub and two horizontal leaves. The narrow stems run between rows of broad florets.",
+    ja: "丸い中心と横向きの二枚の葉を、二本の茎が巻いて囲みます。細い茎の両側に幅の広い小花が並びます。",
+  },
+  measured: "The cell sets the round hub at about 44 pixels across, the span at about 320 pixels and the scale at 0.595 page units per pixel.",
+  note: {
+    en: "The two printed halves repeat by an exact half turn. The curved cuts between petals are about four to seven print pixels wide, with more space near the hub and stems.",
+    ja: "版の二組の花房を、半回転でぴたりと重なるようにそろえました。小花の間は版の約4〜7画素幅で曲線に沿って白く抜き、中心と茎の近くではすき間を広げました。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "right page, second row, fourth column from the right: 二ッふぢともゑ", ja: "右頁、二段目、右から四列目「二ッふぢともゑ」" }, read: "2026-12-09", measured: true },
+  build: futatsuFujiDomoeBuild,
 });
 
 export const agariFuji = defineCrest({
