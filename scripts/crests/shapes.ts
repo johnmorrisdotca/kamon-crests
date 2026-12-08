@@ -90,14 +90,13 @@ export const hiraYotsume = defineCrest({
   motifs: [{ motif: "four-eyes", count: 4, arrangement: "rows" }],
   families: [
     fam("Kimura", "木村", "きむら"), fam("Sasaki", "佐々木", "ささき"), fam("Yoshida", "吉田", "よしだ"),
-    fam("Matsushita", "松下", "まつした"),
     fam("Hirai", "平井", "ひらい"),
   ],
   familySources: [
     { en: "Kimura (Uda Genji, Sasaki branch) · Sasaki (Uda Genji (surname printed as 佐佐木)) · Yoshida (Uda Genji) — Numata, Japanese Heraldry, frame 692",
       ja: "木村（宇多源氏佐々木支流）、佐々木（宇多源氏。原文の表記は「佐佐木」）、吉田（宇多源氏） — 沼田頼輔『日本紋章学』692コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/692" },
-    { en: "Matsushita (Uda Genji) · Hirai — Japanese Heraldry (1926), frame 692",
-      ja: "松下（宇多源氏）、平井 — 『日本紋章学』（1926年）692コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/692" },
+    { en: "Hirai — Japanese Heraldry (1926), frame 692",
+      ja: "平井 — 『日本紋章学』（1926年）692コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/692" },
   ],
   aliases: ["four squares", "yotsume", "nanatsuwari hira yotsume", "七つ割平四つ目"],
   construction: {
@@ -234,13 +233,6 @@ export const maruNiTateMitsuHikiryo = defineCrest({
   romaji: "maru ni tate mitsu hikiryō",
   frame: "ring-medium",
   motifs: [{ motif: "line", count: 3, arrangement: "rows" }],
-  families: [
-    fam("Narita", "成田", "なりた"),
-  ],
-  familySources: [
-    { en: "Narita (Fujiwara) — Japanese Heraldry (1926), frame 673",
-      ja: "成田（藤原氏） — 『日本紋章学』（1926年）673コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/673" },
-  ],
   aliases: ["tate mitsu hikiryo", "three upright lines", "three vertical bars", "丸に立三つ引両", "丸に縦三つ引両"],
   construction: {
     en: "Three upright bars across a ring about a fourteenth of the diameter thick, each bar a little wider than the white between them. The bars run into the ring at the top and the bottom and leave a white space on each side.",

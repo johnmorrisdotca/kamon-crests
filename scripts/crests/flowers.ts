@@ -61,7 +61,6 @@ export const umeBachi = defineCrest({
     fam("Sugawara (Tenjin shrines)", "菅原", "すがわら"), fam("Fukuda", "福田", "ふくだ"), fam("Yokoyama", "横山", "よこやま"),
     fam("Nishikawa", "西川", "にしかわ"),
     fam("Fukui", "福井", "ふくい"),
-    fam("Yoshimura", "吉村", "よしむら"),
   ],
   familySources: [
     { en: "Sugawara (Sugawara-descended houses and the Tenmangū tradition) — Numata, Japanese Heraldry, plum chapter, cited by Kanazawa City Library",
@@ -72,10 +71,6 @@ export const umeBachi = defineCrest({
       ja: "西川（藤原氏） — 『日本紋章学』（1926年）298コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/298" },
     { en: "Fukui — Japanese Heraldry (1926), frame 298",
       ja: "福井 — 『日本紋章学』（1926年）298コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/298" },
-    { en: "Yoshimura — Heta, Hizen, weak, the Saga branch's adoption of the crest according to Shiroishi Town",
-      ja: "吉村 — 肥前の辺田、弱い根拠、白石町が伝える佐賀の一系統の採用", url: "https://www.town.shiroishi.lg.jp/jyuumin/manabu/yukari/_1156.html" },
-    { en: "Yoshimura — Heta, Hizen, weak, family account of the adoption of the plum bowl",
-      ja: "吉村 — 肥前の辺田、弱い根拠、梅鉢の採用を記した家伝", url: "https://note.com/umi_yama_hiroshi/n/n6c350cbbe6fd" },
   ],
   aliases: ["plum blossom", "ume", "tenjin"],
   measured: "The plain 梅鉢 of the 1892 crest book (frame 24, row 3, column 3 from the left of the left page), its six circles fitted by least squares: the five discs of radius 50.4 on a circle of radius 98.1 and a middle disc of radius 38.3, so in a reach of 100 the discs are 34 on 66 and the middle disc 26.",
@@ -419,7 +414,6 @@ export const katabami = defineCrest({
     fam("Okubo", "大久保", "おおくぼ"),
     fam("Nishiyama", "西山", "にしやま"),
     fam("Kawashima", "川島", "かわしま"),
-    fam("Nishida", "西田", "にしだ"),
   ],
   familySources: [
     { en: "Okada (Seiwa Genji, Mitsumasa line) — Numata, Japanese Heraldry, frame 316",
@@ -432,8 +426,6 @@ export const katabami = defineCrest({
       ja: "大久保（藤原氏宇都宮支流）、西山（藤原氏） — 『日本紋章学』（1926年）317コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/317" },
     { en: "Kawashima (Uda Genji) — Japanese Heraldry (1926), frame 316",
       ja: "川島（宇多源氏） — 『日本紋章学』（1926年）316コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/316" },
-    { en: "Nishida (Fujiwara) — Japanese Heraldry (1926), frame 317",
-      ja: "西田（藤原氏） — 『日本紋章学』（1926年）317コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/317" },
   ],
   aliases: ["oxalis", "sorrel"],
   measured: "The 片ばミ of the 1892 crest book (frame 15, left page, fourth row, third column from the right), its lobes fitted by least squares: in a reach of 100, each lobe is a circle of 34 whose centre is 66 from the centre and 25 degrees from the leaf's axis, and the ring at the centre is 19 across to its outside. Ours has lobes of 29 about (±24, 52), the same 34, 66 and 25 in a reach of 100, and a disc of 14 in a white ring to 16, so 19. The book's three sepals stand on the leaves' axes, a short stalk widening to a point, as ours do.",
@@ -461,6 +453,7 @@ export const kenKatabami = defineCrest({
     fam("Hirano", "平野", "ひらの"),
     fam("Matsuoka", "松岡", "まつおか"),
     fam("Hayakawa", "早川", "はやかわ"),
+    fam("Nishida", "西田", "にしだ"),
   ],
   familySources: [
     { en: "Sakai (Seiwa Genji branch) · Sakamoto (Seiwa Genji branch) — Numata, Japanese Heraldry, frame 316",
@@ -471,6 +464,8 @@ export const kenKatabami = defineCrest({
       ja: "松岡（清和源氏） — 『日本紋章学』（1926年）316コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/316" },
     { en: "Hayakawa — Japanese Heraldry (1926), frame 317",
       ja: "早川 — 『日本紋章学』（1926年）317コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/317" },
+    { en: "Nishida — Japanese Heraldry (1926), frame 317",
+      ja: "西田 — 『日本紋章学』（1926年）317コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/317" },
   ],
   aliases: ["sword sorrel", "剣片ばみ"],
   construction: {

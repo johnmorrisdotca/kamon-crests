@@ -340,7 +340,6 @@ export const kuyo = defineCrest({
     fam("Hattori", "服部", "はっとり"),
     fam("Higuchi", "樋口", "ひぐち"),
     fam("Tsuchiya", "土屋", "つちや"),
-    fam("Minami", "南", "みなみ"),
     fam("Ito", "伊東", "いとう"),
   ],
   familySources: [
@@ -360,8 +359,6 @@ export const kuyo = defineCrest({
       ja: "服部（服部氏）、樋口 — 『日本紋章学』（1926年）196コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/196" },
     { en: "Tsuchiya (Seiwa Genji, Ashikaga branch) · Tsuchiya (Seiwa Genji, Ogasawara branch) — Japanese Heraldry (1926), frame 194",
       ja: "土屋（清和源氏足利支流）、土屋（清和源氏小笠原支流） — 『日本紋章学』（1926年）194コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/194" },
-    { en: "Minami — Nanbu clan cadet lines, Nanbu retainer genealogies",
-      ja: "南 — 南部氏の支流、南部藩士の系譜", url: "https://komonjokan.net/cgi-bin/komon/kirokukan/kirokukan_view.cgi?code_no=57191&mode=details" },
     { en: "Ito (Fujiwara) — Japanese Heraldry (1926), frame 196",
       ja: "伊東（藤原氏） — 『日本紋章学』（1926年）196コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/196" },
   ],

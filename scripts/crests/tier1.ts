@@ -163,8 +163,8 @@ export const suhama = defineCrest({
     fam("Tsuji", "辻", "つじ"),
   ],
   familySources: [
-    { en: "Oda (Fujiwara, Utsunomiya branch) — Japanese Heraldry (1926), frame 550",
-      ja: "小田（藤原氏宇都宮支流） — 『日本紋章学』（1926年）550コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/550" },
+    { en: "Oda (the Oda clan's representative crest; the text says Shishido came out of Oda) — Japanese Heraldry (1926), frame 550",
+      ja: "小田（小田氏の代表家紋。宍戸氏は小田氏から出たとある） — 『日本紋章学』（1926年）550コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/550" },
     { en: "Honda — Medieval Kantō banner register, weak, one recorded house, Japanese Heraldry (1926), frame 550",
       ja: "本田 — 『関東幕注文』に載る一戸、弱い根拠、『日本紋章学』（1926年）550コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/550" },
     { en: "Honda — Transcription of the medieval Kantō banner register, weak, one recorded house",

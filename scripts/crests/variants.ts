@@ -181,8 +181,8 @@ export const maruNiNarabiTakanoha = defineCrest({
     fam("Kikuchi", "菊池", "きくち"),
   ],
   familySources: [
-    { en: "Kikuchi — Higo Kikuchi clan, cadet houses section",
-      ja: "菊池 — 肥後の菊池氏、庶家の節", url: "https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%B1%A0%E6%B0%8F" },
+    { en: "Kikuchi — Japanese Wikipedia, Kikuchi clan: crest 並び鷹の羽, and in Mutsu 丸に並び鷹の羽 and 丸に違い鷹の羽",
+      ja: "菊池 — 日本語版ウィキペディア「菊池氏」。家紋は並び鷹の羽。陸奥では丸に並び鷹の羽・丸に違い鷹の羽", url: "https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%B1%A0%E6%B0%8F" },
   ],
   aliases: ["two upright hawk feathers in a ring"],
   measured: "Measured from 丸に二本鷹 in frame 21 of the 1892 crest book (right page, second row, first column from the right), at the frame's full size. The book prints the crest in outline; each of its lines is drawn here as a white line in black feathers, 1.26 wide on the page: the package's hair weight, 1.6, at the size the feathers have inside the ring. The unit is a hundredth of the radius of the book's ring, 1.5 pixels of the frame. The book's two feathers are 65 and 54 wide and lean a little; they are drawn alike and upright, 60 wide, the mean, their shafts 32 either side of the middle, which leaves 4 between them. Each is 133 long from tip to quill end. The tip is a flat arc of radius 41 and the quill end a flatter one of radius 78, with one white line of down 4 inside it that stops a tenth short of the sides. The shaft is two lines 7 apart, and runs 10 past the quill end as a bar. Two bars of three chevrons cross the feather, their points on the shaft 8.5 apart above the feather's middle (2, 10.5 and 19) and 8 apart below it (29.5, 37.5 and 45.5), their arms rising 0.65 towards the tip for each unit out. The ring is the package's, much heavier than the thin ring the book draws, so the pair is smaller in it than the book's: its farthest points, the outer corners of the quill ends, stand the package's usual white line inside the ring.",

@@ -197,8 +197,8 @@ export const kokumochi = defineCrest({
     fam("Kuroda", "黒田", "くろだ"),
   ],
   familySources: [
-    { en: "Kuroda — Fukuoka domain house, Fukuoka City Museum collection 20",
-      ja: "黒田 — 福岡藩主家、福岡市博物館収蔵品目録20", url: "https://museum.city.fukuoka.jp/archives/collection/20/" },
+    { en: "Kuroda — the Fukuoka domain crest is 黒餅紋 (with 藤巴紋), Fukuoka City Museum collection 20",
+      ja: "黒田 — 福岡藩の家紋は黒餅紋（と藤巴紋）、福岡市博物館収蔵品目録20", url: "https://museum.city.fukuoka.jp/archives/collection/20/" },
   ],
   aliases: ["石持", "solid disc"],
   construction: {
@@ -351,8 +351,8 @@ export const futatsuHikiryo = defineCrest({
       ja: "服部（藤原氏） — 『日本紋章学』（1926年）672コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/672" },
     { en: "Matsuoka · Shinohara · Tomita · Matsuura (Saga Genji) · Takayama (Seiwa Genji, Ashikaga branch) · Sekiguchi (Seiwa Genji, Ashikaga branch) — Japanese Heraldry (1926), frame 671",
       ja: "松岡、篠原、富田、松浦（嵯峨源氏）、高山（清和源氏足利支流）、関口（清和源氏足利支流） — 『日本紋章学』（1926年）671コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/671" },
-    { en: "Ishibashi — Ishibashi clan, Survey of House Crests as reproduced in Japanese Heraldry (1926), frame 668",
-      ja: "石橋 — 石橋氏、『日本紋章学』（1926年）所収の『見聞諸家紋』668コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/668" },
+    { en: "Ishibashi — named with Kira, Shibukawa, Shiba, Hosokawa and others among the houses that used the two-line crest, Japanese Heraldry (1926), frame 668 (the text cites the Kenmon Shokamon crest register)",
+      ja: "石橋 — 吉良・澁河・斯波・細川などと並べて二引両を用いた家に挙げられる。『日本紋章学』（1926年）668コマ（本文は『見聞諸家紋』による）", url: "https://dl.ndl.go.jp/pid/1879378/1/668" },
   ],
   aliases: ["足利二つ引両", "揃い二つ引"],
   construction: {

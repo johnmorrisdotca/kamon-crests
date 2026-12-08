@@ -103,8 +103,8 @@ export const ichimonjiMitsuboshi = defineCrest({
     fam("Watabe", "渡部", "わたべ"),
   ],
   familySources: [
-    { en: "Watabe — Aizu domain household, weak, recorded in the 1833 register of retainers, volume 87",
-      ja: "渡部 — 会津藩士の一戸、弱い根拠、『諸士系譜』巻87", url: "https://adeac.jp/city-aizuwakamatsu/texthtml/d100010/mp010010-100000/ht114650" },
+    { en: "Watabe — Aizu domain household, weak, recorded in the register of retainers (諸士系譜), volume 87, household as of 1819",
+      ja: "渡部 — 会津藩士の一戸、弱い根拠、『諸士系譜』巻87（文政6年＝1819年時点の当主）", url: "https://adeac.jp/city-aizuwakamatsu/texthtml/d100010/mp010010-100000/ht114650" },
     { en: "Watabe — Aizu domain household, weak, Japanese historical surname register summary",
       ja: "渡部 — 会津藩士の一戸、弱い根拠、会津藩士名簿の翻刻", url: "https://www.kishimotoyoshinobu.com/%E4%BC%9A%E6%B4%A5%E8%97%A9%EF%BC%92/" },
   ],
@@ -192,14 +192,11 @@ export const takedaBishi = defineCrest({
   motifs: [{ motif: "diamond", count: 4, arrangement: "quartered" }],
   families: [
     fam("Takeda", "武田", "たけだ"),
-    fam("Minami", "南", "みなみ"),
     fam("Kurihara", "栗原", "くりはら"),
   ],
   familySources: [
     { en: "Takeda (Kai Takeda house, Seiwa Genji, Yoshimitsu line) — Yamanashi Prefectural Library, origins of the Takeda lozenge",
       ja: "武田（甲斐武田氏。清和源氏義光流） — 山梨県立図書館「武田菱の由来について知りたい」", url: "https://crd.ndl.go.jp/reference/entry/index.php?id=1000000862&page=ref_view" },
-    { en: "Minami — Nanbu clan cadet lines, Nanbu retainer genealogies",
-      ja: "南 — 南部氏の支流、南部藩士の系譜", url: "https://komonjokan.net/cgi-bin/komon/kirokukan/kirokukan_view.cgi?code_no=57191&mode=details" },
     { en: "Kurihara (Seiwa Genji, Takeda branch) — Japanese Heraldry (1926), frame 652",
       ja: "栗原（清和源氏武田支流） — 『日本紋章学』（1926年）652コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/652" },
   ],

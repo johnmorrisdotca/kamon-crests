@@ -40,7 +40,6 @@ export const gosanNoKiri = defineCrest({
     fam("Noda", "野田", "のだ"),
     fam("Ozawa", "小沢", "おざわ"),
     fam("Ozaki", "尾崎", "おざき"),
-    fam("Katayama", "片山", "かたやま"),
     fam("Matsumura", "松村", "まつむら"),
     fam("Narita", "成田", "なりた"),
   ],
@@ -65,8 +64,8 @@ export const gosanNoKiri = defineCrest({
       ja: "野田（狛氏）、松村（滋野氏） — 『日本紋章学』（1926年）254コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/254" },
     { en: "Ozawa (Seiwa Genji, Matsudaira branch) · Narita — Japanese Heraldry (1926), frame 249",
       ja: "小沢（清和源氏松平支流）、成田 — 『日本紋章学』（1926年）249コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/249" },
-    { en: "Ozaki · Katayama — Japanese Heraldry (1926), frame 252",
-      ja: "尾崎、片山 — 『日本紋章学』（1926年）252コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/252" },
+    { en: "Ozaki — Japanese Heraldry (1926), frame 252",
+      ja: "尾崎 — 『日本紋章学』（1926年）252コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/252" },
   ],
   aliases: ["paulownia", "kiri", "5-3", "toyotomi", "Gosan-no-kiri", "Paulownia crest"],
   construction: {
