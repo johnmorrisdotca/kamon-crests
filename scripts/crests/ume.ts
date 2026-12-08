@@ -19,6 +19,7 @@ import { umeEdaMaruBuild } from "./drawn/ume-eda-maru.ts";
 import { kariganeUmeBuild } from "./drawn/karigane-ume.ts";
 import { chuKageUraUmeChoBuild } from "./drawn/chu-kage-ura-ume-cho.ts";
 import { umeAgehaChoBuild } from "./drawn/ume-ageha-cho.ts";
+import { kimuraHanaUmeBuild } from "./traced/kimura-hana-ume.ts";
 
 export const yaeUme = defineCrest({
   id: "yae-ume",
@@ -358,6 +359,28 @@ export const umeAgehaCho = defineCrest({
   measured: "The crop was centred at (156, 151), at .617 units per print pixel. From the wing joint near (119, 225), the three wings reach left to about x20, up to y34 and right to x294. The hooks, the two unequal sprigs and the six fine legs follow the same cell.",
   source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, fourth row, fourth column from the right: 梅上げ葉てふ", ja: "右頁、四段目、右から四列目「梅上げ葉てふ」" }, read: "2026-12-09", measured: true },
   build: umeAgehaChoBuild,
+});
+
+export const kimuraHanaUme = defineCrest({
+  id: "kimura-hana-ume",
+  name: { en: "Kimura flowering plum", ja: "木村花梅" },
+  reading: "きむらはなうめ",
+  romaji: "kimura hana ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 2, arrangement: "single" }],
+  families: [],
+  aliases: ["木むら花むめ", "Kimura plum blossoms"],
+  construction: {
+    en: "Two overlapping blossoms rise on a bent branch. Their curled petal edges and the forked sprigs follow the printed outline.",
+    ja: "曲がった枝の上に梅の花が二輪重なります。巻いた花びらの縁と二股の小枝は、紋帳の輪郭に沿って描きます。",
+  },
+  note: {
+    en: "Smooth the rough edges and remove isolated flecks while keeping the asymmetric branch. Open paper seams separate the overlapping petals.",
+    ja: "縁の荒れや小さな汚れを整え、左右で違う枝の形を残します。花びらが重なるところは白く抜いて分けます。",
+  },
+  measured: "At .54 units per print pixel with the crop centred at (172, 142), the visible sprigs and blossoms span about 157 units. The branch arc, the upright twig and the different petal curls retain the cell's proportions. Flecks were removed and short woodblock irregularities smoothed.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, first row, third column from the right: 木むら花むめ", ja: "右頁、一段目、右から三列目「木むら花むめ」" }, read: "2026-12-09", vectorised: true },
+  build: kimuraHanaUmeBuild,
 });
 
 export const mukoNejiUme = defineCrest({

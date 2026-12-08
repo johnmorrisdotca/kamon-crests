@@ -23,6 +23,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `chigai-ine` | 12293 | many fine details |
 | `kaoi-muko-ume` | 6243 | leaves of many small cells between their veins: many arcs |
 | `muko-neji-ume` | 8182 | many fine details |
+| `kimura-hana-ume` | 7288 | many fine details |
 | `ha-tsuki-mitsu-ume` | 12961 | many fine details |
 | `mitsu-yose-ura-ume` | 6382 | many fine details |
 | `ume-eda-maru` | 6998 | many fine details |

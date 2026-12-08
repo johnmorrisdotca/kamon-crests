@@ -482,6 +482,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 35 guides, 16 shapes, 61 steps.
 
+## Kimura flowering plum · 木村花梅 (`kimura-hana-ume`)
+
+Two overlapping blossoms rise on a bent branch. Their curled petal edges and the forked sprigs follow the printed outline.
+
+曲がった枝の上に梅の花が二輪重なります。巻いた花びらの縁と二股の小枝は、紋帳の輪郭に沿って描きます。
+
+Note: Smooth the rough edges and remove isolated flecks while keeping the asymmetric branch. Open paper seams separate the overlapping petals. (縁の荒れや小さな汚れを整え、左右で違う枝の形を残します。花びらが重なるところは白く抜いて分けます。)
+
+Measured: At .54 units per print pixel with the crop centred at (172, 142), the visible sprigs and blossoms span about 157 units. The branch arc, the upright twig and the different petal curls retain the cell's proportions. Flecks were removed and short woodblock irregularities smoothed.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, first row, third column from the right: 木むら花むめ (右頁、一段目、右から三列目「木むら花むめ」); public domain (保護期間満了); read 2026-12-09.
+
+1 guides, 1 shapes, 6 steps.
+
 ## Three leafy plum blossoms · 葉付き三つ梅 (`ha-tsuki-mitsu-ume`)
 
 Three blossoms face into an open centre. Each has a divided fan, a pair of rounded side petals and two serrated leaves.
