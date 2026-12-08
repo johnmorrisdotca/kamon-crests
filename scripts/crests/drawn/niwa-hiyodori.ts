@@ -69,9 +69,11 @@ export function niwaHiyodoriBuild(c: Builder): void {
     [[101, 170], [116, 178], [134, 184], 5],
     [[98, 170], [103, 174], [109, 177], 4.8],
   ];
-  for (const [a, m, b, width] of [...upperFeathers, ...upperTail, ...upperFeet]) {
-    fill(reversedRun(band(a, m, b, width)));
-  }
+  c.group(() => {
+    for (const [a, m, b, width] of [...upperFeathers, ...upperTail, ...upperFeet]) {
+      fill(reversedRun(band(a, m, b, width)));
+    }
+  });
 
   // Lower bird, a different pose, with the head down and the fan of the tail open.
   const lowerBody = [
@@ -120,5 +122,7 @@ export function niwaHiyodoriBuild(c: Builder): void {
     [[271, 235], [255, 229], [235, 240], 5],
     [[252, 231], [238, 234], [232, 244], 4.5],
   ];
-  for (const [a, m, b, width] of lowerInk) fill(reversedRun(band(a, m, b, width)));
+  c.group(() => {
+    for (const [a, m, b, width] of lowerInk) fill(reversedRun(band(a, m, b, width)));
+  });
 }

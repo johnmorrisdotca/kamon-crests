@@ -3739,7 +3739,7 @@ Measured: Frame 24, in native crop pixels. The central joint is near (174, 154) 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, first row, fourth column from the right: なすびきり (右頁、一段目、右から四列目「なすびきり」); public domain (保護期間満了); read 2026-12-09.
 
-136 guides, 43 shapes, 260 steps.
+136 guides, 43 shapes, 228 steps.
 
 ## Pink · 撫子 (`nadeshiko`)
 
@@ -4951,11 +4951,11 @@ Four feelers follow different curves at the left. The eye, angular spines and sm
 
 Note: Long antennae curl around the open side. Separate shell plates and a ribbed tail complete the circle. (長い触角が空いた側を囲みます。殻と筋の入った尾が円をつくります。)
 
-Measured: From frame 43, in crop pixels. The outer antenna reaches x = 26 near y = 176 and joins the lower fan near (134, 294). The head runs from y = 12 to about 107 and holds the eye near (145, 67). The largest plate approaches (338, 179). The fan reaches y = 315. All five plates have separately measured profiles. The drawing uses 0.582 units per pixel and an opened 2-unit clearance between the overlapping plates.
+Measured: From frame 43, in crop pixels. The outer antenna reaches x = 26 near y = 176 and joins the lower fan near (134, 294). The head runs from y = 12 to about 107 and holds the eye near (145, 67). Three of the small head marks are spaced out by less than a crop pixel to keep their parallel ruled edges distinct. The largest plate approaches (338, 179). The fan reaches y = 315. All five plates have separately measured profiles. The drawing uses 0.582 units per pixel and an opened 2-unit clearance between the overlapping plates.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, third row, first column from the right: 伊勢えび (右頁、三段目、右から一列目「伊勢えび」); public domain (保護期間満了); read 2026-12-09.
 
-310 guides, 24 shapes, 455 steps.
+310 guides, 24 shapes, 415 steps.
 
 ## Three clams · 三つ蛤 (`mitsu-hamaguri`)
 
@@ -5291,7 +5291,7 @@ Measured: From frame 21, in crop pixels. The upright wing reaches about (144, 17
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, third row, fourth column from the right: とまりたか (右頁、三段目、右から四列目「とまりたか」); public domain (保護期間満了); read 2026-12-09.
 
-343 guides, 23 shapes, 530 steps.
+343 guides, 23 shapes, 504 steps.
 
 ## Crossed hawk feathers · 違い鷹の羽 (`chigai-takanoha`)
 
@@ -5781,7 +5781,7 @@ Measured: From frame 44, in crop pixels. The upright bird's head reaches y = 23 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, right page, fourth row, fourth column from the right: 二ひきひよとり (右頁、四段目、右から四列目「二ひきひよとり」); public domain (保護期間満了); read 2026-12-09.
 
-183 guides, 33 shapes, 363 steps.
+183 guides, 33 shapes, 309 steps.
 
 ## Phoenix · 鳳凰 (`hoo`)
 
@@ -5795,7 +5795,7 @@ Measured: Frame 10, in crop pixels. The upper pair of tips lie about 11 and 19 p
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, left page, first row, first column from the right: 鳳凰 (左頁、一段目、右から一列目「鳳凰」); public domain (保護期間満了); read 2026-12-09.
 
-334 guides, 41 shapes, 553 steps.
+334 guides, 41 shapes, 492 steps.
 
 ## Three lightning spirals · 三つ稲妻 (`mitsu-inazuma`)
 
@@ -6773,11 +6773,11 @@ A rounded paper face joins an upright handle with a rounded foot. The socket has
 
 Note: The book calls this simply うちは. Its paper carries a two-leaf vine. (紋帳では「うちは」と書かれています。地紙には二枚の葉のついた蔓があります。)
 
-Measured: Frame 26 at the middle of the printed lines, with the handle's axis at crop x = 162. The paper is about 273 pixels wide and 234 high, the handle 24 wide and about 70 below the paper. The two paper shoulders differ in reach by about 8 pixels and are made equal. The opening at the root of the handle is about 138 wide and rises 26 from its ends to its point. The blades are approximately 82 by 79 and 68 by 69 pixels and retain their different profiles. The long stem is about 6 to 9 wide in the print, rounded to 7, with its upper branch at 6. The drawn veins and socket line are 3.2 and 3.7 pixels. The drawing uses 0.61 page units to one pixel.
+Measured: Frame 26 at the middle of the printed lines, with the handle's axis at crop x = 162. The paper is about 273 pixels wide and 234 high, the handle 24 wide and about 70 below the paper. The handle ends in a semicircle of radius 12. The two paper shoulders differ in reach by about 8 pixels and are made equal. The opening at the root of the handle is about 138 wide and rises 26 from its ends to its point. The blades are approximately 82 by 79 and 68 by 69 pixels and retain their different profiles. The long stem is about 6 to 9 wide in the print, rounded to 7, with its upper branch at 6. The drawn veins and socket line are 3.2 and 3.7 pixels. The drawing uses 0.61 page units to one pixel.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, right page, third row, second column from the right: うちは (右頁、三段目、右から二列目「うちは」); public domain (保護期間満了); read 2026-12-09.
 
-114 guides, 1 shapes, 186 steps.
+113 guides, 1 shapes, 185 steps.
 
 ## Two round fans in a thin ring · 細輪に二本団扇 (`hosowa-ni-nihon-uchiwa`)
 
@@ -7883,7 +7883,7 @@ Measured: The centre of the two rounded lobes is about (144, 164) pixels in the 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, right page, fourth row, first column from the right: ぐんばいうちは (右頁、四段目、右から一列目「ぐんばいうちは」); public domain (保護期間満了); read 2026-12-09.
 
-210 guides, 42 shapes, 380 steps.
+210 guides, 42 shapes, 310 steps.
 
 ## Brazier trivet · 五徳 (`gotoku`)
 
@@ -11813,7 +11813,7 @@ Measured: Frame 32 at the middle of the printed lines. The patterned field is ab
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, first row, fourth column from the right: ふせんりやう (左頁、一段目、右から四列目「ふせんりやう」); public domain (保護期間満了); read 2026-12-09.
 
-62 guides, 30 shapes, 92 steps.
+62 guides, 30 shapes, 80 steps.
 
 ## Left manji · 左万字 (`hidari-manji`)
 

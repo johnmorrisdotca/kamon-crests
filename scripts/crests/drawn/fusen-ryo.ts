@@ -15,11 +15,7 @@ export function fusenRyoBuild(c: Builder): void {
   c.precision(3);
   const fill = (loops: Region[]): void => c.fill("woven-ribbon", toPath(loops, placing), "evenodd");
 
-  // The narrow perimeter is the edge of the patterned field. The half flowers grow from it.
-  fill([reversedRun(disc([0, 0], 155)), reversedRun(disc([0, 0], 151))]);
-  fill([reversedRun(disc([0, 0], 11.5)), reversedRun(disc([0, 0], 4))]);
   const centrePetal = petal(12.5, 56, 4.35);
-  for (let index = 0; index < 16; index += 1) fill(turned([centrePetal], 90 - index * 22.5));
 
   const rimFlower = (at: V, count: number, width: number, reach: number, bow: number): Region[] => {
     const blade = petal(7, reach, bow);
@@ -28,10 +24,6 @@ export function fusenRyoBuild(c: Builder): void {
   };
   const large = rimFlower([0, 148], 9, 153, 54, 3.2);
   const small = turned(rimFlower([0, 148], 7, 148, 35, 2.8), -45);
-  for (let quarter = 0; quarter < 4; quarter += 1) {
-    fill(turned(large, -quarter * 90));
-    fill(turned(small, -quarter * 90));
-  }
 
   // The four hooked arms of the diagonal figure, read from the upper left group.
   const hook: Region = [
@@ -44,5 +36,23 @@ export function fusenRyoBuild(c: Builder): void {
   ];
   const knot = [0, -90, -180, -270].flatMap((angle) => turned([hook], angle)[0]);
   const first = shifted([knot], [-57, 63]);
-  for (let quarter = 0; quarter < 4; quarter += 1) fill(turned(first, -quarter * 90));
+
+  // Set the perimeter and each original part in place, then build the copies clockwise.
+  c.group(() => {
+    fill([reversedRun(disc([0, 0], 155)), reversedRun(disc([0, 0], 151))]);
+    fill([reversedRun(disc([0, 0], 11.5)), reversedRun(disc([0, 0], 4))]);
+    fill(turned([centrePetal], 90));
+    fill(large);
+    fill(small);
+    fill(first);
+    for (let index = 1; index < 16; index += 1) {
+      const angle = -index * 22.5;
+      fill(turned([centrePetal], 90 + angle));
+      if (index % 4 === 0) {
+        fill(turned(large, angle));
+        fill(turned(small, angle));
+        fill(turned(first, angle));
+      }
+    }
+  });
 }

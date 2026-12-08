@@ -31,7 +31,9 @@ export function nasuKiriBuild(c: Builder): void {
     stroke([173, 62], [161, 49], [154, 38], 5),
     stroke([177, 62], [189, 49], [196, 38], 5),
   ];
-  for (const segment of shoot) fill([reversedRun(segment)]);
+  c.group(() => {
+    for (const segment of shoot) fill([reversedRun(segment)]);
+  });
   const bud: Region = [
     curve([154, 42], [154, 16], [175, 6]),
     curve([175, 6], [195, 16], [198, 41]),
@@ -59,8 +61,10 @@ export function nasuKiriBuild(c: Builder): void {
     stroke([39, 113], [42, 104], [55, 103], 4.8),
     stroke([55, 103], [63, 112], [55, 120], 4.8),
   ];
-  for (const curl of curls) fill([reversedRun(curl)]);
-  for (const curl of curls) fill([mirror(reversedRun(curl))]);
+  c.group(() => {
+    for (const curl of curls) fill([reversedRun(curl)]);
+    for (const curl of curls) fill([mirror(reversedRun(curl))]);
+  });
 
   // A sideways fruit and its three pointed calyx leaves.
   const fruit: Region = [

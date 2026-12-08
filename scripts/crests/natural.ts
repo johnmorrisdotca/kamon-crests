@@ -445,7 +445,7 @@ export const iseEbi = defineCrest({
     en: "Four feelers follow different curves at the left. The eye, angular spines and small shell marks sit on the head above five individually shaped overlapping plates. A narrow gap shows the overlap. The legs curl inward toward the open field and the tail fans out below.",
     ja: "左の四本の触角はそれぞれ違う弧に沿います。頭に目、角張ったとげ、小さな斑を置き、その下に形の違う五つの殻を重ねます。殻の重なりは細いすき間で示します。脚は内へ曲がり、下で尾が扇状に開きます。",
   },
-  measured: "From frame 43, in crop pixels. The outer antenna reaches x = 26 near y = 176 and joins the lower fan near (134, 294). The head runs from y = 12 to about 107 and holds the eye near (145, 67). The largest plate approaches (338, 179). The fan reaches y = 315. All five plates have separately measured profiles. The drawing uses 0.582 units per pixel and an opened 2-unit clearance between the overlapping plates.",
+  measured: "From frame 43, in crop pixels. The outer antenna reaches x = 26 near y = 176 and joins the lower fan near (134, 294). The head runs from y = 12 to about 107 and holds the eye near (145, 67). Three of the small head marks are spaced out by less than a crop pixel to keep their parallel ruled edges distinct. The largest plate approaches (338, 179). The fan reaches y = 315. All five plates have separately measured profiles. The drawing uses 0.582 units per pixel and an opened 2-unit clearance between the overlapping plates.",
   source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "right page, third row, first column from the right: 伊勢えび", ja: "右頁、三段目、右から一列目「伊勢えび」" }, read: "2026-12-09", measured: true },
   build: iseEbiBuild,
 });

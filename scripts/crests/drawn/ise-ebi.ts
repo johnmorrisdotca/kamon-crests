@@ -36,7 +36,9 @@ export function iseEbiBuild(c: Builder): void {
     inkLine([155, 53], [98, 99], [82, 168], 5.5),
     inkLine([82, 168], [87, 229], [110, 274], 5.5),
   ];
-  for (const edge of antennae) fill([reversedRun(edge)]);
+  c.group(() => {
+    for (const edge of antennae) fill([reversedRun(edge)]);
+  });
 
   const head: Region = [
     curve([128, 42], [155, 16], [184, 12]),
@@ -49,11 +51,11 @@ export function iseEbiBuild(c: Builder): void {
     curve([135, 74], [123, 60], [128, 42]),
   ];
   const spots: [number, number, number][] = [
-    [146, 34, 3.4], [164, 24, 4], [180, 30, 3.7], [197, 24, 3.8], [208, 34, 3.5],
+    [146, 34, 3.4], [164, 24.6, 4], [180, 30, 3.7], [197, 24, 3.8], [208, 34, 3.5],
     [230, 31, 4.1], [245, 41, 4.3], [259, 44, 3.8], [270, 56, 3.4],
-    [145, 49, 3.3], [166, 43, 3.3], [181, 51, 4.3], [207, 53, 4], [225, 58, 3.6],
+    [145, 49, 3.3], [166, 43.6, 3.3], [181, 51, 4.3], [207, 53, 4], [225, 58, 3.6],
     [245, 64, 3.2], [263, 77, 3.4], [158, 65, 3.3], [185, 68, 3.5],
-    [208, 69, 3.9], [226, 79, 3.4], [244, 88, 3.5], [216, 93, 4],
+    [208, 69, 3.9], [226, 79, 3.4], [244, 88.65, 3.5], [216, 93, 4],
   ];
   const eye = disc(at([145, 67]), 6.4);
   const headMarks = spots.map(([x, y, r]) => thickSeg(at([x - r, y - r / 2]), at([x + r, y + r / 2]), r));
@@ -91,7 +93,9 @@ export function iseEbiBuild(c: Builder): void {
     inkLine([242, 181], [230, 178], [221, 193], 5),
     inkLine([238, 192], [226, 188], [216, 200], 5),
   ];
-  for (const leg of legs) fill([reversedRun(leg)]);
+  c.group(() => {
+    for (const leg of legs) fill([reversedRun(leg)]);
+  });
 
   const tail: Region = [
     curve([216, 205], [181, 200], [163, 209]),
@@ -114,12 +118,14 @@ export function iseEbiBuild(c: Builder): void {
     [[171, 303], [198, 299], [224, 291]],
   ];
   const cutTail = carve([tail], tailRibs.map(([a, m, b]) => inkLine(a, m, b, 5)));
-  layerParts(c, () => {
-    for (const shell of cutShells.slice().reverse()) {
-      fillPart(c, "spiny-lobster", shell, place, 2);
-    }
-    fillPart(c, "spiny-lobster", cutHead, place, 2);
-    fillPart(c, "spiny-lobster", cutTail, place, 2);
-  }, true);
+  c.group(() => {
+    layerParts(c, () => {
+      for (const shell of cutShells.slice().reverse()) {
+        fillPart(c, "spiny-lobster", shell, place, 2);
+      }
+      fillPart(c, "spiny-lobster", cutHead, place, 2);
+      fillPart(c, "spiny-lobster", cutTail, place, 2);
+    }, true);
+  });
   fill([reversedRun(disc(at([145, 67]), 2.7))]);
 }

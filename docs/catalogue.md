@@ -415,7 +415,7 @@
 | 897 | `mitsuwari-warabi` | 三つ割り蕨 | Three-part bracken | warabi | arrangement | ring-thin | bracken ×3 | 4416 |
 | 32 | `usagi` | 真向き兎 | Front-facing rabbit | usagi | base | none | rabbit ×1 | 3324 |
 | 323 | `mitsu-usagi` | 三つ兎 | Three rabbits | usagi | arrangement | none | rabbit ×3 | 1208 |
-| 1049 | `ise-ebi` | 伊勢海老 | Japanese spiny lobster | ebi | base | none | spiny-lobster ×1 | 8869 |
+| 1049 | `ise-ebi` | 伊勢海老 | Japanese spiny lobster | ebi | base | none | spiny-lobster ×1 | 8870 |
 | 236 | `mitsu-hamaguri` | 三つ蛤 | Three clams | kai | base | none | shell ×3 | 2859 |
 | 237 | `maru-ni-futatsu-hamaguri` | 丸に二つ蛤 | Two clams in a circle | kai | form | ring-thin | shell ×2 | 5426 |
 | 238 | `maru-ni-mitsu-hamaguri` | 丸に三つ蛤 | Three clams in a circle | kai | form | ring-thin | shell ×3 | 1828 |
@@ -566,7 +566,7 @@
 | 768 | `kuwana-uchiwa` | 桑名団扇 | Kuwana round fan | uchiwa | form | none | round-fan ×1 | 9253 |
 | 295 | `shuro-uchiwa` | 棕櫚団扇 | Palm-leaf fan | uchiwa | form | none | round-fan ×1 | 5940 |
 | 506 | `teasobi-uchiwa` | 手遊び団扇 | Hand-play round fan | uchiwa | form | none | round-fan ×1 | 4369 |
-| 1037 | `tsuru-uchiwa` | 蔓団扇 | Round fan with a leafy vine | uchiwa | form | none | round-fan ×1 | 3191 |
+| 1037 | `tsuru-uchiwa` | 蔓団扇 | Round fan with a leafy vine | uchiwa | form | none | round-fan ×1 | 3187 |
 | 260 | `hosowa-ni-nihon-uchiwa` | 細輪に二本団扇 | Two round fans in a thin ring | uchiwa | form | ring-thin | kara-uchiwa ×2 | 3489 |
 | 458 | `mitsu-kara-uchiwa` | 三つ唐団扇 | Three Chinese round fans | uchiwa | form | none | kara-uchiwa ×3 | 5391 |
 | 258 | `mitsu-uchiwa` | 三つ団扇 | Three round fans | uchiwa | count | none | round-fan ×3 | 3141 |

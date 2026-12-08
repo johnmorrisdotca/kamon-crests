@@ -106,7 +106,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `yamabuki-no-maru` | 8329 | many fine details |
 | `ran-no-eda` | 8033 | many fine details |
 | `ran-no-maru` | 10203 | many fine details |
-| `ise-ebi` | 8869 | many fine details |
+| `ise-ebi` | 8870 | many fine details |
 | `mitsu-kumiawase-itayagai` | 12449 | many fine details |
 | `kabuto-gai` | 10906 | many fine details |
 | `mukai-itayagai` | 9153 | many fine details |

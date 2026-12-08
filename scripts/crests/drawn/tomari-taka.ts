@@ -52,7 +52,9 @@ export function tomariTakaBuild(c: Builder): void {
     [[291, 209], [307, 203], [320, 189], 4.5],
     [[309, 206], [318, 220], [310, 228], 4.5],
   ];
-  for (const [a, m, b, width] of cords) fill("perch", [reversedRun(band(a, m, b, width))]);
+  c.group(() => {
+    for (const [a, m, b, width] of cords) fill("perch", [reversedRun(band(a, m, b, width))]);
+  });
   const endKnot: Region = [
     arc([314, 177], [323, 167], [331, 172]), arc([331, 172], [344, 174], [346, 185]),
     arc([346, 185], [342, 199], [332, 197]), arc([332, 197], [325, 190], [318, 189]),

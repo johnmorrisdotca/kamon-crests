@@ -34,7 +34,7 @@ export function hooBuild(c: Builder): void {
     [[137, 61], [81, 101], [70, 195], [97, 117]],
     [[131, 80], [99, 116], [91, 194], [112, 132]],
   ];
-  for (const [tip, outside, foot, inside] of trains) {
+  const plumes = trains.map(([tip, outside, foot, inside]) => {
     const plume = [curve(tip, inside, foot), curve(foot, outside, tip)];
     const ribAt: V = [(outside[0] + inside[0]) / 2, (outside[1] + inside[1]) / 2];
     const rib = white([tip[0] - 17, tip[1] + 8], ribAt, [foot[0] + 5, foot[1] - 6], 2.6);
@@ -44,28 +44,35 @@ export function hooBuild(c: Builder): void {
       const stem: V = [(centre[0] + ribAt[0]) / 2, (centre[1] + ribAt[1]) / 2 + (fraction - 0.6) * 38];
       ribs.push(thickSeg(at([stem[0] - 9, stem[1] + 7]), at([stem[0] + 4, stem[1] - 4]), 2.1));
     }
-    const cut = carve([plume], ribs).map(reversedRun);
-    fill(cut.map(mirror));
-    fill(cut);
-  }
+
+    return carve([plume], ribs).map(reversedRun);
+  });
+  c.group(() => {
+    for (const plume of plumes) fill(plume.map(mirror));
+    for (const plume of plumes) fill(plume);
+  });
 
   // The lower fans differ: the left feathers have level flattened tips, and the right sweep up.
   const leftEnds: V[] = [[35, 201], [45, 215], [54, 229], [61, 242], [73, 255], [88, 269], [101, 282], [121, 294]];
-  for (const [index, tip] of leftEnds.entries()) {
-    const root: V = [146 + index * 4, 204 + index * 11];
-    const upper: V = [(root[0] + tip[0]) / 2, tip[1] - 3];
-    const lower: V = [(root[0] + tip[0]) / 2, tip[1] + 9];
-    fill([[curve(tip, upper, root), curve(root, lower, tip)]]);
-  }
+  c.group(() => {
+    for (const [index, tip] of leftEnds.entries()) {
+      const root: V = [146 + index * 4, 204 + index * 11];
+      const upper: V = [(root[0] + tip[0]) / 2, tip[1] - 3];
+      const lower: V = [(root[0] + tip[0]) / 2, tip[1] + 9];
+      fill([[curve(tip, upper, root), curve(root, lower, tip)]]);
+    }
+  });
   const rightEnds: V[] = [[308, 197], [303, 214], [294, 229], [283, 245], [271, 261], [256, 275], [242, 285], [224, 292]];
-  for (const [index, tip] of rightEnds.entries()) {
-    const root: V = [218 - index * 3, 221 + index * 10];
-    const upper: V = [(root[0] + tip[0]) / 2, tip[1] + 8];
-    const lower: V = [(root[0] + tip[0]) / 2, tip[1] + 20];
-    const feather = [curve(tip, lower, root), curve(root, upper, tip)];
-    const rib = white([tip[0] - 10, tip[1] + 6], [upper[0], upper[1] + 5], [root[0] + 11, root[1] + 2], 2.4);
-    fill(carve([feather], [rib]).map(reversedRun));
-  }
+  c.group(() => {
+    for (const [index, tip] of rightEnds.entries()) {
+      const root: V = [218 - index * 3, 221 + index * 10];
+      const upper: V = [(root[0] + tip[0]) / 2, tip[1] + 8];
+      const lower: V = [(root[0] + tip[0]) / 2, tip[1] + 20];
+      const feather = [curve(tip, lower, root), curve(root, upper, tip)];
+      const rib = white([tip[0] - 10, tip[1] + 6], [upper[0], upper[1] + 5], [root[0] + 11, root[1] + 2], 2.4);
+      fill(carve([feather], [rib]).map(reversedRun));
+    }
+  });
 
   // Shorter shoulder feathers curl under the head and cover the long flight feathers.
   const coverts: [V, V, V, V][] = [
@@ -83,10 +90,12 @@ export function hooBuild(c: Builder): void {
     [[205, 257], [225, 245], [243, 250], [229, 257]],
     [[212, 270], [225, 262], [239, 265], [230, 273]],
   ];
-  for (const [tip, upper, root, lower] of coverts) {
-    const feather = [curve(tip, upper, root), curve(root, lower, tip)];
-    fill([tip[0] < 171 ? feather : reversedRun(feather)]);
-  }
+  c.group(() => {
+    for (const [tip, upper, root, lower] of coverts) {
+      const feather = [curve(tip, upper, root), curve(root, lower, tip)];
+      fill([tip[0] < 171 ? feather : reversedRun(feather)]);
+    }
+  });
 
   // The upright comb arches over the head from the left and closes beside the brow.
   const comb: Region = [
