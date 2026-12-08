@@ -778,6 +778,7 @@
   "mitsumori-kikko": [{"revision":1,"version":"1.4.0","hash":"79d766c7dba3d5d0"}],
   "mitsumori-kikko-ni-hanabishi": [{"revision":1,"version":"0.20.0","hash":"4bd60237c34bed88"}],
   "mitsumori-sangai-bishi": [{"revision":1,"version":"0.36.0","hash":"6a677e81e7b34c84"}],
+  "mitsumori-tsuta": [{"revision":1,"version":"next","hash":"58e65bb79952b953"}],
   "mitsumori-ume": [{"revision":1,"version":"0.25.0","hash":"a0534f71da7df2b4"}],
   "mitsuwari-asa-no-ha": [{"revision":1,"version":"0.31.0","hash":"9834aad5908e47bd"}],
   "mitsuwari-hane": [{"revision":1,"version":"0.31.0","hash":"a22bfd4ad0a922a3"}],

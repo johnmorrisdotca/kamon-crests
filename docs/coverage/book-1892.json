@@ -548,7 +548,7 @@
   {"frame": 22, "page": "L", "row": 1, "col": 3, "label": "中ワおにつた", "name": "中輪鬼蔦", "reading": "ちゅうわおにつた", "family": "蔦", "labelConfidence": "sure", "ourId": "chuwa-ni-oni-tsuta"},
   {"frame": 22, "page": "L", "row": 1, "col": 4, "label": "三ッつるつた", "name": "三つ蔓蔦", "reading": "みつつるつた", "family": "蔦", "labelConfidence": "likely", "ourId": null},
   {"frame": 22, "page": "L", "row": 2, "col": 1, "label": "鬼つた", "name": "鬼蔦", "reading": "おにつた", "family": "蔦", "labelConfidence": "sure", "ourId": "oni-tsuta"},
-  {"frame": 22, "page": "L", "row": 2, "col": 2, "label": "三ッもりつた", "name": "三つ盛り蔦", "reading": "みつもりつた", "family": "蔦", "labelConfidence": "sure", "ourId": null},
+  {"frame": 22, "page": "L", "row": 2, "col": 2, "label": "三ッもりつた", "name": "三つ盛り蔦", "reading": "みつもりつた", "family": "蔦", "labelConfidence": "sure", "ourId": "mitsumori-tsuta"},
   {"frame": 22, "page": "L", "row": 2, "col": 3, "label": "石持つた", "name": "石持ち蔦", "reading": "こくもちつた", "family": "蔦", "labelConfidence": "sure", "ourId": "kokumochi-tsuta"},
   {"frame": 22, "page": "L", "row": 2, "col": 4, "label": "三ッつた", "name": "三つ蔦", "reading": "みつつた", "family": "蔦", "labelConfidence": "sure", "ourId": null},
   {"frame": 22, "page": "L", "row": 3, "col": 1, "label": "光林のつた", "name": "光琳蔦", "reading": "こうりんつた", "family": "蔦", "labelConfidence": "sure", "ourId": "korin-tsuta"},

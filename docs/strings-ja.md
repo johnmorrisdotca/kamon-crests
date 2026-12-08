@@ -1718,6 +1718,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chuwa-ni-oni-tsuta` name | 中輪鬼蔦 (ちゅうわおにつた) | Demon ivy in a medium ring |
 | `chuwa-ni-oni-tsuta` construction | 中輪の内側に、筋のついた五つのとがった蔦の葉を収めます。 | Five jagged, veined lobes keep their points inside a medium enclosing ring. |
 | `chuwa-ni-oni-tsuta` source, place | 左頁、一段目、右から三列目「中ワおにつた」 | left page, first row, third column from the right: 中ワおにつた |
+| `mitsumori-tsuta` name | 三つ盛り蔦 (みつもりつた) | Three upright ivy leaves |
+| `mitsumori-tsuta` construction | 二枚の葉を横にそろえ、その上に一枚置きます。三枚とも先を下に向け、下の裂片の主脈から細い葉脈を四対に分けます。 | One ivy leaf stands above two level leaves, all pointing down. Four pairs of fine veins cut each lower lobe from its midrib. |
+| `mitsumori-tsuta` note | 図の葉の幅は約153〜176画素です。三枚を同じ大きさにそろえ、上の葉を中央に、下の二枚を同じ高さに置きました。 | The print's leaves span about 153–176 pixels. Draw them at one size, with the upper leaf centred and the lower pair level. |
+| `mitsumori-tsuta` source, place | 左頁、二段目、右から二列目「三ッもりつた」 | left page, second row, second column from the right: 三ッもりつた |
 | `todo-tsuta` name | 藤堂蔦 (とうどうづた) | Tōdō ivy |
 | `todo-tsuta` construction | 低く広い蔦の葉に細い筋をつけ、縦の軸の上に小さな中心を置きます。 | A broad low ivy leaf has fine veins and a small centre on its vertical axis. |
 | `todo-tsuta` source, place | 左頁、四段目、右から三列目「藤堂蔦」 | left page, fourth row, third column from the right: 藤堂蔦 |

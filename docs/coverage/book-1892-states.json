@@ -2890,7 +2890,10 @@
       ]
     },
     "22-L-2-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsumori-tsuta"
+      ]
     },
     "22-L-2-3": {
       "status": "drawn",
@@ -6808,8 +6811,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 942,
-      "missing": 281,
+      "drawn": 943,
+      "missing": 280,
       "held": 73
     },
     "frames": {
@@ -6917,8 +6920,8 @@
       },
       "22": {
         "cells": 32,
-        "drawn": 21,
-        "missing": 11,
+        "drawn": 22,
+        "missing": 10,
         "held": 0
       },
       "23": {
@@ -7267,8 +7270,8 @@
       },
       "22L": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 5,
+        "drawn": 12,
+        "missing": 4,
         "held": 0
       },
       "23R": {

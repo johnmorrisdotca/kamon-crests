@@ -1,10 +1,11 @@
 // The ivy leaf, 蔦, struck and ruled in its own frame: the centre at (0, 0), x to the right, y up, the layout circle at 100. Its
 // proportions were measured from the 1892 crest book (伊呂波分新撰紋帳, frame 22, つた).
 import type { Builder } from "../../construct/builder.ts";
-import { C0 } from "../../construct/geo.ts";
+import { C0, R } from "../../construct/geo.ts";
 import { DEG, carve, carveWhere, circleThrough, disc, mirrored, onPage, rotated, seg, shortArc, thickArc, thickSeg, toPath, vdist } from "../../construct/compass.ts";
 import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
 import { longLast } from "./leafy.ts";
+import { fillPart, layerParts } from "../library/layers.ts";
 
 /** A white line, and the white round a lobe that lies over another. */
 const LINE = 2;
@@ -39,9 +40,9 @@ const TOP_VEINS: { c: V[]; r: number } = { c: [[87, -3], [77, -24], [63, -43]], 
 const flip = (circ: Circle): Circle => ({ c: [-circ.c[0], circ.c[1]], r: circ.r });
 const within = (circles: Circle[], p: V, grow = 0): boolean => circles.some((circ) => vdist(circ.c, p) < circ.r + grow);
 /** Whether a point lies on the white line whose inner edge is the circle of radius `r` about `at`. */
-const onLine = (at: V, r: number, p: V): boolean => vdist(at, p) > r && vdist(at, p) < r + LINE;
+const onLine = (at: V, r: number, p: V, width: number): boolean => vdist(at, p) > r && vdist(at, p) < r + width;
 const rounds = (circles: Circle[], grow = 0): Piece[] => circles.flatMap((circ) => disc(circ.c, circ.r + grow));
-const lines = (at: V, radii: number[]): Piece[] => radii.flatMap((r) => [...disc(at, r), ...disc(at, r + LINE)]);
+const lines = (at: V, radii: number[], width: number): Piece[] => radii.flatMap((r) => [...disc(at, r), ...disc(at, r + width)]);
 /** The endless line through two points, as a piece long enough to cross the whole crest. */
 const ruled = (a: V, b: V): Piece => seg([a[0] - (b[0] - a[0]) * 9, a[1] - (b[1] - a[1]) * 9], [a[0] + (b[0] - a[0]) * 9, a[1] + (b[1] - a[1]) * 9]);
 
@@ -51,13 +52,17 @@ const ruled = (a: V, b: V): Piece => seg([a[0] - (b[0] - a[0]) * 9, a[1] - (b[1]
  * line round each. A white midrib runs down the lower lobe and out along each side lobe, with white veins beside it, and three
  * white veins fan up each upper lobe. The right half is built in full and the left half where it stands.
  */
-export const tsutaBuild = (c: Builder, part: string, reach: number): void => {
-  const placing: Placing = { k: reach / 100 };
-  const ring = (p: V): boolean => vdist(RING, p) < RING_WHITE;
+export const tsutaBuild = (c: Builder, part: string, reach: number, pose?: Pick<Placing, "at" | "turn">): void => {
+  const placing: Placing = { ...pose, k: reach / 100 };
+  const line = pose === undefined ? LINE : 1.6 / placing.k;
+  const ringWhite = RING_DISC + line;
+  const downRadii = pose === undefined ? DOWN_VEINS.r : [106, 91, 77, 64];
+  const sideRadii = pose === undefined ? SIDE_LOWER.r : [94, 105, 119, 132];
+  const ring = (p: V): boolean => vdist(RING, p) < ringWhite;
   const down = [DOWN_BODY, DOWN_TIP, ...DOWN_SIDE, ...DOWN_SIDE.map(flip)];
   const side = [SIDE_BODY, ...SIDE_EDGE];
   const top = [TOP_BODY, ...TOP_EDGE];
-  const axis = [ruled([1, 0], [1, 10]), ruled([-1, 0], [-1, 10])];
+  const axis = [ruled([line / 2, 0], [line / 2, 10]), ruled([-line / 2, 0], [-line / 2, 10])];
   // How far a point stands above the right lobe's midrib.
   const slope = Math.hypot(SIDE_RIB[0] - RING[0], SIDE_RIB[1] - RING[1]);
   const above = (p: V): number => ((SIDE_RIB[0] - RING[0]) * (p[1] - RING[1]) - (SIDE_RIB[1] - RING[1]) * (p[0] - RING[0])) / slope;
@@ -66,33 +71,44 @@ export const tsutaBuild = (c: Builder, part: string, reach: number): void => {
 
     return ruled([RING[0] + n[0], RING[1] + n[1]], [SIDE_RIB[0] + n[0], SIDE_RIB[1] + n[1]]);
   };
-  const rib = [beside(LINE / 2), beside(-LINE / 2)];
+  const rib = [beside(line / 2), beside(-line / 2)];
 
-  const downVein = (p: V): boolean => within([DOWN_BODY], p) && (Math.abs(p[0]) < LINE / 2 || DOWN_VEINS.r.some((r) => onLine([Math.sign(p[0]) * DOWN_VEINS.c[0], DOWN_VEINS.c[1]], r, p)));
+  const downVein = (p: V): boolean => within([DOWN_BODY], p) && (Math.abs(p[0]) < line / 2 || downRadii.some((r) => onLine([Math.sign(p[0]) * DOWN_VEINS.c[0], DOWN_VEINS.c[1]], r, p, line)));
   const downLobe = carveWhere(
-    [...rounds(down), ...disc(RING, RING_WHITE), ...axis, ...lines(DOWN_VEINS.c, DOWN_VEINS.r), ...lines([-DOWN_VEINS.c[0], DOWN_VEINS.c[1]], DOWN_VEINS.r)],
+    [...rounds(down), ...disc(RING, ringWhite), ...axis, ...lines(DOWN_VEINS.c, downRadii, line), ...lines([-DOWN_VEINS.c[0], DOWN_VEINS.c[1]], downRadii, line)],
     (p) => within(down, p) && !ring(p) && !downVein(p),
   );
   const sideVein = (p: V): boolean =>
-    within([SIDE_BODY], p) && (Math.abs(above(p)) < LINE / 2 || (above(p) > 0 && SIDE_UPPER.r.some((r) => onLine(SIDE_UPPER.c, r, p))) || (above(p) < 0 && SIDE_LOWER.r.some((r) => onLine(SIDE_LOWER.c, r, p))));
+    within([SIDE_BODY], p) && (Math.abs(above(p)) < line / 2 || (above(p) > 0 && SIDE_UPPER.r.some((r) => onLine(SIDE_UPPER.c, r, p, line))) || (above(p) < 0 && sideRadii.some((r) => onLine(SIDE_LOWER.c, r, p, line))));
   const sideLobe = carveWhere(
-    [...rounds(side), ...rounds([DOWN_BODY, DOWN_SIDE[0]], LINE), ...disc(RING, RING_WHITE), ...rib, ...lines(SIDE_UPPER.c, SIDE_UPPER.r), ...lines(SIDE_LOWER.c, SIDE_LOWER.r)],
-    (p) => within(side, p) && !within(down, p, LINE) && !ring(p) && !sideVein(p),
+    [...rounds(side), ...rounds([DOWN_BODY, DOWN_SIDE[0]], line), ...disc(RING, ringWhite), ...rib, ...lines(SIDE_UPPER.c, SIDE_UPPER.r, line), ...lines(SIDE_LOWER.c, sideRadii, line)],
+    (p) => within(side, p) && !within(down, p, line) && !ring(p) && !sideVein(p),
   );
   const topLobe = carveWhere(
-    [...rounds(top), ...rounds([SIDE_BODY, SIDE_EDGE[0]], LINE), ...disc(RING, RING_WHITE), axis[0], ...TOP_VEINS.c.flatMap((at) => lines(at, [TOP_VEINS.r]))],
-    (p) => within(top, p) && p[0] > LINE / 2 && !within(side, p, LINE) && !ring(p) && !(within([TOP_BODY], p) && TOP_VEINS.c.some((at) => onLine(at, TOP_VEINS.r, p))),
+    [...rounds(top), ...rounds([SIDE_BODY, SIDE_EDGE[0]], line), ...disc(RING, ringWhite), axis[0], ...TOP_VEINS.c.flatMap((at) => lines(at, [TOP_VEINS.r], line))],
+    (p) => within(top, p) && p[0] > line / 2 && !within(side, p, line) && !ring(p) && !(within([TOP_BODY], p) && TOP_VEINS.c.some((at) => onLine(at, TOP_VEINS.r, p, line))),
   );
 
+  const right = [...topLobe, ...sideLobe];
+  const left = right.map((loop) => loop.map(mirrored));
+  if (pose !== undefined) {
+    c.guideCircle(C0, R);
+    c.group(() => layerParts(c, () => {
+      fillPart(c, part, right, placing);
+      fillPart(c, part, downLobe, placing);
+      fillPart(c, part, [disc(RING, RING_DISC)], placing);
+      fillPart(c, part, left, placing);
+    }, true));
+    return;
+  }
   c.guideCircle(C0, reach);
   for (const r of [RING_WHITE, RING_DISC]) c.guideCircle(onPage(RING, placing), r * placing.k);
-  const right = [...topLobe, ...sideLobe];
   c.fill(part, toPath(longLast(right), placing));
   c.group(() => {
     c.fill(part, toPath(longLast(downLobe), placing));
     c.fill(part, toPath([disc(RING, RING_DISC)], placing));
   });
-  c.fill(part, toPath(longLast(right.map((loop: Region) => loop.map(mirrored))), placing));
+  c.fill(part, toPath(longLast(left), placing));
 };
 
 const ivyBow = (from: V, to: V, radius: number, hint: V): Region[number] =>

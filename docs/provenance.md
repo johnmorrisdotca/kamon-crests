@@ -3776,6 +3776,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 121 guides, 2 shapes, 139 steps.
 
+## Three upright ivy leaves · 三つ盛り蔦 (`mitsumori-tsuta`)
+
+One ivy leaf stands above two level leaves, all pointing down. Four pairs of fine veins cut each lower lobe from its midrib.
+
+二枚の葉を横にそろえ、その上に一枚置きます。三枚とも先を下に向け、下の裂片の主脈から細い葉脈を四対に分けます。
+
+Note: The print's leaves span about 153–176 pixels. Draw them at one size, with the upper leaf centred and the lower pair level. (図の葉の幅は約153〜176画素です。三枚を同じ大きさにそろえ、上の葉を中央に、下の二枚を同じ高さに置きました。)
+
+Measured: This cell gives the scale (.57 units per print pixel), the relative centres, and the additional fine veins below the midribs. The 1.6-unit vein and lobe gaps come from the print's roughly 3-pixel lines. The scalloped arcs follow the single ivy leaf from frame 22, right page, fourth row, fourth column. The top leaf stands 43 units above centre, and the lower pair sit 36 below, 47 to each side, with each leaf 92 units across.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, second row, second column from the right: 三ッもりつた (左頁、二段目、右から二列目「三ッもりつた」); public domain (保護期間満了); read 2026-12-09.
+
+154 guides, 12 shapes, 204 steps.
+
 ## Tōdō ivy · 藤堂蔦 (`todo-tsuta`)
 
 A broad low ivy leaf has fine veins and a small centre on its vertical axis.

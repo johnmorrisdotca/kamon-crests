@@ -1,6 +1,8 @@
 import { chuwaNiOniTsutaBuild } from "./drawn/tsuta-arrangements.ts";
 import { oniTsutaBuild } from "./drawn/oni-tsuta.ts";
 import { chukageTsutaBuild } from "./drawn/chukage-tsuta.ts";
+import { tsutaBuild } from "./drawn/tsuta.ts";
+import type { V } from "../construct/compass.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
@@ -49,6 +51,31 @@ export const chukageTsuta = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 22, place: { en: "left page, first row, second column from the right: 中かげつた", ja: "左頁、一段目、右から二列目「中かげつた」" }, read: "2026-12-09", measured: true },
   build(c) {
     chukageTsutaBuild(c);
+  },
+});
+
+export const mitsumoriTsuta = defineCrest({
+  id: "mitsumori-tsuta",
+  name: { en: "Three upright ivy leaves", ja: "三つ盛り蔦" },
+  reading: "みつもりつた",
+  romaji: "mitsu mori tsuta",
+  frame: "none",
+  motifs: [{ motif: "ivy", count: 3, arrangement: "upright" }],
+  families: [],
+  aliases: ["三ッもりつた"],
+  construction: {
+    en: "One ivy leaf stands above two level leaves, all pointing down. Four pairs of fine veins cut each lower lobe from its midrib.",
+    ja: "二枚の葉を横にそろえ、その上に一枚置きます。三枚とも先を下に向け、下の裂片の主脈から細い葉脈を四対に分けます。",
+  },
+  note: {
+    en: "The print's leaves span about 153–176 pixels. Draw them at one size, with the upper leaf centred and the lower pair level.",
+    ja: "図の葉の幅は約153〜176画素です。三枚を同じ大きさにそろえ、上の葉を中央に、下の二枚を同じ高さに置きました。",
+  },
+  measured: "This cell gives the scale (.57 units per print pixel), the relative centres, and the additional fine veins below the midribs. The 1.6-unit vein and lobe gaps come from the print's roughly 3-pixel lines. The scalloped arcs follow the single ivy leaf from frame 22, right page, fourth row, fourth column. The top leaf stands 43 units above centre, and the lower pair sit 36 below, 47 to each side, with each leaf 92 units across.",
+  source: { ...SHINSEN_MONCHO, frame: 22, place: { en: "left page, second row, second column from the right: 三ッもりつた", ja: "左頁、二段目、右から二列目「三ッもりつた」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    c.precision(3);
+    for (const at of [[0, 43], [47, -36], [-47, -36]] satisfies V[]) tsutaBuild(c, "ivy", 46, { at });
   },
 });
 
