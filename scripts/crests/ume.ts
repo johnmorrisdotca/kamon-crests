@@ -12,6 +12,7 @@ import { goyoUmeBuild } from "./drawn/goyo-ume.ts";
 import { mitsuWariUmeBuild } from "./drawn/mitsu-wari-ume.ts";
 import { uraNejiUmeBuild } from "./drawn/ura-neji-ume.ts";
 import { haTsukiMitsuUmeBuild } from "./drawn/ha-tsuki-mitsu-ume.ts";
+import { youkenUmebachiBuild } from "./drawn/youken-umebachi.ts";
 
 export const yaeUme = defineCrest({
   id: "yae-ume",
@@ -413,6 +414,28 @@ export const kenUmebachi = defineCrest({
     ja: "中央に小さな円を置き、そのまわりの円の上に同じ大きさの円を五つ並べます。一つ目は真上に置きます。中央の円からそれぞれの円へ、定規で茎を引きます。茎は両端とも円に届かせず、間に細い白を残します。隣り合う円の間には、剣を一つずつ置きます。剣は中央の円のそばで細く始まり、両側の円にいちばん近づく所まで定規で引きます。そこから先は、両側の円それぞれの少し外側を、その円と同じ中心の円に沿って進み、紋の中心から描いた円と交わる所で止めます。その二つの点が肩です。二つの肩から剣先まで定規で引きます。円と茎と剣を一つずつ描き、5分の1回転ずつ回して、中心のまわりに五組並べます。",
   },
   build: kenUmebachiBuild,
+});
+
+export const youkenUmebachi = defineCrest({
+  id: "youken-umebachi",
+  name: { en: "Short-sword plum bowl", ja: "幼剣梅鉢" },
+  reading: "ようけんうめばち",
+  romaji: "yōken umebachi",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }, { motif: "sword", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["やうけんむめばち", "幼ケン梅鉢"],
+  construction: {
+    en: "Five circular petals have short ruled stalks beside a small central disc. Five short swords alternate with the stalks, within the spaces between the petal circles.",
+    ja: "小さな丸い中心のまわりに、円の花びらを五枚置き、それぞれの手前に短い柄を引きます。柄と柄の間には短い剣を一つずつ置きます。",
+  },
+  note: {
+    en: "Set the petal circles at 72° intervals. Give the swords their short points and keep white lines at the ends of the stalks.",
+    ja: "円の花びらを72度ずつ回して置きます。剣は先を短くとがらせ、柄の両端には細い白を残します。",
+  },
+  measured: "At .60 units per print pixel the book cell gives the heart radius about 14.6, the petal radii about 31.5 and their centres 64 units out. The printed stalks are about 8 wide; paper cuts of 2 separate them from the discs. The ruled sword points stop about 31 units from the heart, with shoulders about 12 units apart.",
+  source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "left page, third row, first column from the right: やうけんむめばち", ja: "左頁、三段目、右から一列目「やうけんむめばち」" }, read: "2026-12-09", measured: true },
+  build: youkenUmebachiBuild,
 });
 
 export const maruNiKenUmebachi = defineCrest({

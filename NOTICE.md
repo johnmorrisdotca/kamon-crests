@@ -313,6 +313,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 葉付き三つ梅 (`ha-tsuki-mitsu-ume`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780550/1/25) of the 1892 crest book (right page, fourth row, first column from the right, 葉つき三ッむめ), read 2026-12-09.
 
+幼剣梅鉢 (`youken-umebachi`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780550/1/24) of the 1892 crest book (left page, third row, first column from the right, やうけんむめばち), read 2026-12-09.
+
 向こう捻じ梅 (`muko-neji-ume`) was measured from frame 25 (right page, fourth row, third column from the right: むかふねぢ梅).
 
 八重向こう梅 (`yae-muko-ume`) was measured from frame 24 of the 1892 crest book (left page, first row, fourth column from the right).

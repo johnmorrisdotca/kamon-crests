@@ -3240,7 +3240,10 @@
       ]
     },
     "24-L-3-1": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "youken-umebachi"
+      ]
     },
     "24-L-3-2": {
       "status": "drawn",
@@ -6838,9 +6841,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 952,
+      "drawn": 953,
       "missing": 271,
-      "held": 73
+      "held": 72
     },
     "frames": {
       "5": {
@@ -6959,9 +6962,9 @@
       },
       "24": {
         "cells": 32,
-        "drawn": 22,
+        "drawn": 23,
         "missing": 8,
-        "held": 2
+        "held": 1
       },
       "25": {
         "cells": 32,
@@ -7321,9 +7324,9 @@
       },
       "24L": {
         "cells": 16,
-        "drawn": 12,
+        "drawn": 13,
         "missing": 2,
-        "held": 2
+        "held": 1
       },
       "25R": {
         "cells": 16,

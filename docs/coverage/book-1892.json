@@ -615,7 +615,7 @@
   {"frame": 24, "page": "L", "row": 2, "col": 2, "label": "加賀むめばち", "name": "加賀梅鉢", "reading": "かがうめばち", "family": "梅", "labelConfidence": "sure", "ourId": "kaga-umebachi"},
   {"frame": 24, "page": "L", "row": 2, "col": 3, "label": "のぞきむめばち", "name": "覗き梅鉢", "reading": "のぞきうめばち", "family": "梅", "labelConfidence": "sure", "ourId": "nozoki-umebachi"},
   {"frame": 24, "page": "L", "row": 2, "col": 4, "label": "八重むめ", "name": "八重梅", "reading": "やえうめ", "family": "梅", "labelConfidence": "sure", "ourId": "yae-ume"},
-  {"frame": 24, "page": "L", "row": 3, "col": 1, "label": "□けんむめばち", "name": null, "reading": null, "family": "梅", "labelConfidence": "unsure", "ourId": null},
+  {"frame": 24, "page": "L", "row": 3, "col": 1, "label": "やうけんむめばち", "name": "幼剣梅鉢", "reading": "ようけんうめばち", "family": "梅", "labelConfidence": "likely", "ourId": "youken-umebachi"},
   {"frame": 24, "page": "L", "row": 3, "col": 2, "label": "ほしむめばち", "name": "星梅鉢", "reading": "ほしうめばち", "family": "梅", "labelConfidence": "sure", "ourId": "ume-bachi"},
   {"frame": 24, "page": "L", "row": 3, "col": 3, "label": "梅つる", "name": "梅鶴", "reading": "うめづる", "family": "梅", "labelConfidence": "sure", "ourId": null},
   {"frame": 24, "page": "L", "row": 3, "col": 4, "label": "□ひむかふ梅", "name": null, "reading": null, "family": "梅", "labelConfidence": "unsure", "ourId": null},

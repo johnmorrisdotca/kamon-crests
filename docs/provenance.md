@@ -644,6 +644,20 @@ Variant: No cell of its own in the 1892 crest book: frame 24, where the book pri
 
 22 guides, 17 shapes, 47 steps.
 
+## Short-sword plum bowl · 幼剣梅鉢 (`youken-umebachi`)
+
+Five circular petals have short ruled stalks beside a small central disc. Five short swords alternate with the stalks, within the spaces between the petal circles.
+
+小さな丸い中心のまわりに、円の花びらを五枚置き、それぞれの手前に短い柄を引きます。柄と柄の間には短い剣を一つずつ置きます。
+
+Note: Set the petal circles at 72° intervals. Give the swords their short points and keep white lines at the ends of the stalks. (円の花びらを72度ずつ回して置きます。剣は先を短くとがらせ、柄の両端には細い白を残します。)
+
+Measured: At .60 units per print pixel the book cell gives the heart radius about 14.6, the petal radii about 31.5 and their centres 64 units out. The printed stalks are about 8 wide; paper cuts of 2 separate them from the discs. The ruled sword points stop about 31 units from the heart, with shoulders about 12 units apart.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, third row, first column from the right: やうけんむめばち (左頁、三段目、右から一列目「やうけんむめばち」); public domain (保護期間満了); read 2026-12-09.
+
+43 guides, 16 shapes, 71 steps.
+
 ## Kaga plum bowl · 加賀梅鉢 (`kaga-umebachi`)
 
 Five equal discs on a circle round the centre, and in the middle a disc with ten short blocks round it that widen outwards, the five that point between the petals the longer.
