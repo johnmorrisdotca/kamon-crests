@@ -1,3 +1,4 @@
+import { dakiBashoBuild } from "./drawn/daki-basho.ts";
 // Crests of living things: wisteria, gentian and bamboo grass, orange, butterfly, dragonfly, rabbit; and the nine stars.
 import { C0, CX, Path, R, circle, curveThrough, lens, polar } from "../construct/geo.ts";
 import { slit } from "../construct/motifs.ts";
@@ -379,4 +380,26 @@ export const maruNiSasaRindo = defineCrest({
     c.zoom((inner - RING_GAP) / R);
     sasaRindoBuild(c);
   },
+});
+
+export const dakiBasho = defineCrest({
+  id: "daki-basho",
+  name: { en: "Embracing banana leaves", ja: "抱き芭蕉" },
+  reading: "だきばしょう",
+  romaji: "daki bashō",
+  frame: "none",
+  motifs: [{ motif: "basho-leaf", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["たきはせを", "抱芭蕉", "basho", "bashou", "banana plant"],
+  note: {
+    en: "Two ribbed leaves curve around an open centre. Their stalks cross at the foot.",
+    ja: "筋の通った二枚の葉が中央を囲みます。下で葉柄が交差します。",
+  },
+  construction: {
+    en: "The two blades retain separate lobe heights and angled rib fans from frame 8. Long midrib bands cross at the foot, with a white break in the lower band.",
+    ja: "8コマの図に合わせ、左右の葉で裂け目の高さと葉脈の角度を変えました。下で二本の太い葉脈が交差し、下側に白いすき間を残します。",
+  },
+  measured: "Frame 8, crop pixels. The upper outer blocks carry eleven and ten ribs. The right middle lobe starts at y = 132, 12 pixels below the left; the steepest lower inner ribs rise about 60 degrees from horizontal. The scale is 0.58 units per pixel, the rib cuts 3.5 pixels, and the midrib bands 7 pixels wide.",
+  source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "right page, second row, second column from the right: たきはせを", ja: "右頁、二段目、右から二列目「たきはせを」" }, read: "2026-12-09", measured: true },
+  build: dakiBashoBuild,
 });

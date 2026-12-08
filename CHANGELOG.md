@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **抱き芭蕉 (`daki-basho`)**, the first banana-leaf crest, drawn from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、芭蕉の系統で最初の紋を描きました。
+
 - **八幡鳩 (`hachiman-bato`).** A torii and two facing doves from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、鳥居と向かい合う鳩二羽を描きました。
 
 - **二本竹 (`nihon-take`).** Two unequal stalks and their leaves from frame 37 of the 1892 crest book. 1892年の紋帳の37コマから、太さの異なる竹二本と葉を描きました。

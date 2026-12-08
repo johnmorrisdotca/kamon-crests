@@ -74,6 +74,7 @@ export const FAMILIES: readonly FamilyDef[] = [
   family("choji", "plants", "丁子", "ちょうじ", "Clove", "hitotsu-choji"),
   family("hoya", "plants", "寄生木", "ほや", "Mistletoe", "hoya"),
   family("yamabuki", "plants", "山吹", "やまぶき", "Kerria", "ura-yamabuki"),
+  family("basho", "plants", "芭蕉", "ばしょう", "Banana plant", "daki-basho"),
   family("kakitsubata", "plants", "杜若", "かきつばた", "Rock iris (kakitsubata)", "mukai-kakitsubata-bishi"),
   family("ine", "plants", "稲", "いね", "Rice", "chigai-ine"),
   family("ran", "plants", "蘭", "らん", "Orchid", "ran-no-eda"),
@@ -248,6 +249,7 @@ const FAMILY_OF: Record<string, string> = {
 
 /** The family of a crest whose first motif is such a motif. */
 const MOTIF_FAMILY: Record<string, string> = {
+  "basho-leaf": "basho",
   "dharma-wheel": "rinpo",
   "cotton-bundle": "yuiwata",
   "san-no-ji": "san-no-ji",

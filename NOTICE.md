@@ -840,6 +840,8 @@ Crests are measured only from the 1892 crest book, cell by cell as listed here. 
 
 一文字に三つ星 (`ichimonji-mitsuboshi`) was measured from frame 9 of the 1892 crest book (left page, fourth row, third column from the right, 長門三ッ星一の字), the same cell as 長門三つ星一の字 (`nagato-mitsu-boshi-ichi-no-ji`), and the two share one drawing.
 
+抱き芭蕉 (`daki-basho`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, second row, second column from the right, たきはせを), read on 2026-12-09. 1892年の紋帳8コマ（右頁、二段目、右から二列目「たきはせを」）を2026年12月9日に読み、寸法を測りました。
+
 ## Names, readings and houses
 
 The Japanese names, their readings and the houses recorded as bearing each crest are historical facts, written here in the package's

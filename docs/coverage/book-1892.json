@@ -84,7 +84,7 @@
   {"frame": 8, "page": "R", "row": 1, "col": 3, "label": "はとの丸", "name": "鳩の丸", "reading": "はとのまる", "family": "鳩", "labelConfidence": "sure", "ourId": null},
   {"frame": 8, "page": "R", "row": 1, "col": 4, "label": "いかりはと", "name": "いかり鳩", "reading": "いかりばと", "family": "鳩", "labelConfidence": "likely", "ourId": null},
   {"frame": 8, "page": "R", "row": 2, "col": 1, "label": "丸に三ッ羽根", "name": "丸に三つ羽根", "reading": "まるにみつはね", "family": "羽根", "labelConfidence": "sure", "ourId": "maru-ni-mitsu-hane"},
-  {"frame": 8, "page": "R", "row": 2, "col": 2, "label": "たきはせを", "name": "抱き芭蕉", "reading": "だきばしょう", "family": "芭蕉", "labelConfidence": "sure", "ourId": null},
+  {"frame": 8, "page": "R", "row": 2, "col": 2, "label": "たきはせを", "name": "抱き芭蕉", "reading": "だきばしょう", "family": "芭蕉", "labelConfidence": "sure", "ourId": "daki-basho"},
   {"frame": 8, "page": "R", "row": 2, "col": 3, "label": "子持三羽はと", "name": "子持ち三羽鳩", "reading": "こもちさんわばと", "family": "鳩", "labelConfidence": "sure", "ourId": null},
   {"frame": 8, "page": "R", "row": 2, "col": 4, "label": "おやこ鳩", "name": "親子鳩", "reading": "おやこばと", "family": "鳩", "labelConfidence": "sure", "ourId": null},
   {"frame": 8, "page": "R", "row": 3, "col": 1, "label": "三ッワリ羽根", "name": "三つ割り羽根", "reading": "みつわりはね", "family": "羽根", "labelConfidence": "sure", "ourId": "mitsuwari-hane"},

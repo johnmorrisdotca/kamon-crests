@@ -443,7 +443,10 @@
       ]
     },
     "8-R-2-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "daki-basho"
+      ]
     },
     "8-R-2-3": {
       "status": "missing"
@@ -6706,8 +6709,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 908,
-      "missing": 308,
+      "drawn": 909,
+      "missing": 307,
       "held": 80
     },
     "frames": {
@@ -6731,8 +6734,8 @@
       },
       "8": {
         "cells": 32,
-        "drawn": 19,
-        "missing": 9,
+        "drawn": 20,
+        "missing": 8,
         "held": 4
       },
       "9": {
@@ -6991,8 +6994,8 @@
       },
       "8R": {
         "cells": 16,
-        "drawn": 5,
-        "missing": 9,
+        "drawn": 6,
+        "missing": 8,
         "held": 2
       },
       "8L": {
