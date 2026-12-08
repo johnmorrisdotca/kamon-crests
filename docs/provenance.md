@@ -5729,6 +5729,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 104 guides, 2 shapes, 118 steps.
 
+## Swallows in waves · 浪に燕 (`nami-ni-tsubame`)
+
+Frame 23 gives the upper birds separate eyes and beaks and the lower bird an upright wing. A fifth drop has a tail, and a short foam curl lies beside the upright wing.
+
+23コマの上の二羽は目とくちばしを描き分け、下の一羽は翼を立てています。五つ目のしぶきには尾があり、立った翼の脇に小さな波が巻きます。
+
+Note: Two swallows overlap above the third. Five droplets lie between the curls. (上の二羽が重なり、下に一羽が飛びます。波の間には五つのしぶきがあります。)
+
+Measured: Frame 23, in crop pixels. The upper eyes lie near (239, 98) and (281, 111). The rear bird opens its beak at x = 308. The fifth drop is centred at (163, 88); its tail ends at y = 103. Foam cuts are 4 pixels wide. The scale is 0.597 page units per pixel; bird overlaps leave 1.8–2.1 units of clearance.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, left page, first row, third column from the right, indexed as 浪につばめ (左頁、一段目、右から三列目（目録では「浪につばめ」）); public domain (保護期間満了); read 2026-12-09.
+
+260 guides, 12 shapes, 485 steps.
+
 ## Crane in a circle · 鶴の丸 (`tsuru-no-maru`)
 
 The two wings arc around the circle and cross above the opening. The crane turns its head to the left, with a ringed eye and a downward-pointing beak. Bowed feather divisions meet the wing roots, and shallow rows of scales descend to the tail and feet.

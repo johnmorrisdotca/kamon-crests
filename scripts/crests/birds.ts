@@ -1,3 +1,4 @@
+import { namiNiTsubameBuild } from "./drawn/nami-ni-tsubame.ts";
 // Crests of birds: the wild goose, the plover, the crane and the sparrow.
 import { R } from "../construct/geo.ts";
 import { chidoriBuild } from "./drawn/chidori.ts";
@@ -145,4 +146,26 @@ export const fukuraSuzume = defineCrest({
   build(c) {
     suzumeBuild(c, "sparrow", R);
   },
+});
+
+export const namiNiTsubame = defineCrest({
+  id: "nami-ni-tsubame",
+  name: { en: "Swallows in waves", ja: "浪に燕" },
+  reading: "なみにつばめ",
+  romaji: "nami ni tsubame",
+  frame: "none",
+  motifs: [{ motif: "swallow", count: 3, arrangement: "rows" }, { motif: "wave", count: 3, arrangement: "ring" }],
+  families: [],
+  aliases: ["波に燕", "浪につばめ", "燕", "つばめ", "tsubame", "swallow on waves"],
+  note: {
+    en: "Two swallows overlap above the third. Five droplets lie between the curls.",
+    ja: "上の二羽が重なり、下に一羽が飛びます。波の間には五つのしぶきがあります。",
+  },
+  construction: {
+    en: "Frame 23 gives the upper birds separate eyes and beaks and the lower bird an upright wing. A fifth drop has a tail, and a short foam curl lies beside the upright wing.",
+    ja: "23コマの上の二羽は目とくちばしを描き分け、下の一羽は翼を立てています。五つ目のしぶきには尾があり、立った翼の脇に小さな波が巻きます。",
+  },
+  measured: "Frame 23, in crop pixels. The upper eyes lie near (239, 98) and (281, 111). The rear bird opens its beak at x = 308. The fifth drop is centred at (163, 88); its tail ends at y = 103. Foam cuts are 4 pixels wide. The scale is 0.597 page units per pixel; bird overlaps leave 1.8–2.1 units of clearance.",
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, first row, third column from the right, indexed as 浪につばめ", ja: "左頁、一段目、右から三列目（目録では「浪につばめ」）" }, read: "2026-12-09", measured: true },
+  build: namiNiTsubameBuild,
 });

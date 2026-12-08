@@ -153,6 +153,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `woven-ribbon` about | 花と巻きのある図をくり返して円に収めた文様です。 | A round pattern with flowers and curling figures arranged in repeats. |
 | term `spiny-lobster` | 伊勢海老 (いせえび) | Spiny lobster |
 | term `spiny-lobster` about | 長い触角と重なった殻をもつ、体を丸めた伊勢海老です。 | A curled lobster with long antennae and an overlapping shell. |
+| term `swallow` | 燕 (つばめ) | Swallow |
+| term `swallow` about | 尖った翼と二つに分かれた尾をもつ鳥です。 | A bird with pointed wings and a divided tail. |
 | term `rock-iris` | 杜若 (かきつばた) | Rock iris |
 | term `rock-iris` about | 水辺に咲く杜若です。垂れた広い花びらと、その間の小さな立った花びら、剣の形の長い葉で描きます。 | The iris of wet ground, drawn with broad hanging petals, a small upright petal between them and long sword-shaped leaves. |
 | term `orchid` | 蘭 (らん) | Orchid |
@@ -470,6 +472,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `chidori` | 千鳥 (ちどり) | Plover |
 | family `cho` | 蝶 (ちょう) | Butterfly |
 | family `tsuno` | 角 (つの) | Horn |
+| family `tsubame` | 燕 (つばめ) | Swallow |
 | family `tsuru` | 鶴 (つる) | Crane |
 | family `tonbo` | 蜻蛉 (とんぼ) | Dragonfly |
 | family `hato` | 鳩 (はと) | Dove |
@@ -2104,6 +2107,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `oriawase-tsuno` name | 折り合わせ角 (おりあわせつの) | Two horns laid across each other |
 | `oriawase-tsuno` construction | 同じ形の角を二本、Xの字のように交差させます。どちらも下の切り口から上の先へ向かって反ります。角は、先で出会う二本の弧の間の形です。切り口は二本の弧で作る楕円形で、白い縁を一本残します。縁から長い筋を三本、両側の縁に短い刻みを十一本、白く抜きます。先が右を向く角を上に重ね、その両側に細い白い線を残します。 | Two equal horns cross like an X, each curving up from its cut end at the bottom to its point at the top. A horn is the space between two bowed arcs that meet at the point. Its cut end is an oval of two arcs with a white rim, three grooves run up from the rim, and eleven short ticks are left white along its edges. The horn that points to the right lies over the other, with a narrow paper line on both sides. |
 | `oriawase-tsuno` source, place | 右頁、一段目、右から二列目「折合つの」 | right page, first row, second column from the right: 折合つの |
+| `nami-ni-tsubame` name | 浪に燕 (なみにつばめ) | Swallows in waves |
+| `nami-ni-tsubame` construction | 23コマの上の二羽は目とくちばしを描き分け、下の一羽は翼を立てています。五つ目のしぶきには尾があり、立った翼の脇に小さな波が巻きます。 | Frame 23 gives the upper birds separate eyes and beaks and the lower bird an upright wing. A fifth drop has a tail, and a short foam curl lies beside the upright wing. |
+| `nami-ni-tsubame` note | 上の二羽が重なり、下に一羽が飛びます。波の間には五つのしぶきがあります。 | Two swallows overlap above the third. Five droplets lie between the curls. |
+| `nami-ni-tsubame` source, place | 左頁、一段目、右から三列目（目録では「浪につばめ」） | left page, first row, third column from the right, indexed as 浪につばめ |
 | `tsuru-no-maru` name | 鶴の丸 (つるのまる) | Crane in a circle |
 | `tsuru-no-maru` construction | 左右の翼を円に沿わせ、頭のまわりの空きの上で交差させます。鶴は左を向き、輪のある目と斜め下を向いたくちばしを置きます。弧で翼の羽を分け、胸の羽を浅い列に重ねて、尾と足につなぎます。 | The two wings arc around the circle and cross above the opening. The crane turns its head to the left, with a ringed eye and a downward-pointing beak. Bowed feather divisions meet the wing roots, and shallow rows of scales descend to the tail and feet. |
 | `tsuru-no-maru` note | 一八九二年の『伊呂波分新撰紋帳』の第二十一コマ、左頁三段目、右から四列目の「鶴の丸」をもとに描き直しました。 | Redrawn from the labelled 鶴の丸 in the 1892 crest book, frame 21, left page, third row, fourth column from the right. |
