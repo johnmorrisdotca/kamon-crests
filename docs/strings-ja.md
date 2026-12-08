@@ -925,6 +925,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-ichimai-gashiwa` name | 丸に一枚柏 (まるにいちまいかしわ) | One oak leaf in a circle |
 | `maru-ni-ichimai-gashiwa` construction | 直径の約10分の1の太さの輪の内側に、柏の葉を一枚まっすぐに立てて収め、輪とのあいだに細い白線を残します。葉の縁は、先から足まで、くぼみで出会う片側七つの弧でできていて、左の縁は右の縁を左右反転したものです。白い中肋を通し、左右四本ずつの白い葉脈を弧で通します。葉柄は葉の下の短い棒です。 | One oak leaf standing upright inside a ring about a tenth of the diameter thick, a narrow white line between them. The leaf's edge is seven arcs a side that meet in notches, from the tip down to the foot, the left edge the mirror of the right; a white midrib runs up it with four white veins each side, each an arc; its stalk is a short bar under it. |
 | `maru-ni-ichimai-gashiwa` source, place | 左頁、一段目、右から四列目（いちばん左）「丸ニ一枚かしは」（輪に入った一枚の葉。寸法を測り、コンパスと定規で描いたもの） | left page, first row, fourth column counted from the right (the leftmost): 丸ニ一枚かしは (one leaf in a ring; measured, and drawn with compass and ruler) |
+| `yotsu-tsuru-gashiwa` name | 四つ蔓柏 (よつつるがしわ) | Four trailing oak leaves |
+| `yotsu-tsuru-gashiwa` construction | 16コマの図から、中心から約151画素の葉と半径約15画素の巻きを測ります。一枚の葉と左右対称の二つの巻きを四等分の角度で回し、葉と蔓の間を白く残します。 | Frame 16 gives one blade about 151 pixels long from the centre and curls about 15 pixels in radius. One blade and two mirrored curls repeat in exact quarters, with white between the leaves and stems. |
+| `yotsu-tsuru-gashiwa` note | 四枚の柏が丸い中心に集まります。斜めのすき間には巻いた蔓を二本ずつ置きます。 | Four oak leaves meet at a round joint. Two curled stems fill each diagonal space. |
+| `yotsu-tsuru-gashiwa` source, place | 左頁、四段目、右から三列目「四ッ□るかしワ」 | left page, fourth row, third column from the right: 四ッ□るかしワ |
 | `maru-ni-mitsu-gashiwa` name | 丸に三つ柏 (まるにみつがしわ) | Three oak leaves in a circle |
 | `maru-ni-mitsu-gashiwa` construction | 直径の約10分の1の太さの輪の中に三つ柏を収めます。 | The three oak leaves inside a ring about a tenth of the diameter thick. |
 | `maru-ni-mitsu-gashiwa` source, place | 右頁、二段目、右から一列目「丸に三ッ柏」（葉は同じ頁の三段目、右から二列目「三ッかしは」を測り、コンパスと定規で描いたもの） | right page, second row, first column from the right: 丸に三ッ柏 (the leaves are 三つ柏's, measured from frame 17, right page, third row, second column; drawn with compass and ruler) |

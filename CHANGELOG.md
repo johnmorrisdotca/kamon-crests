@@ -30,6 +30,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **四つ蔓柏 (`yotsu-tsuru-gashiwa`).** Four veined oak leaves and eight curled stems from frame 16. 16コマから、葉脈のある四枚の柏と巻いた八本の蔓を描きました。
+
 - **柏巴 (`kashiwa-tomoe`).** Three turning oak leaves with curved veins from frame 16. 16コマから、曲がった葉脈のある三枚の柏がめぐる紋を描きました。
 
 - **中抱き柏 (`chudaki-gashiwa`).** Two inward-curving oak leaves with crossed stalks from frame 16. 16コマから、内側に曲がる二枚の柏と交差する柄を描きました。

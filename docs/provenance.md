@@ -1078,6 +1078,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 57 guides, 3 shapes, 82 steps.
 
+## Four trailing oak leaves · 四つ蔓柏 (`yotsu-tsuru-gashiwa`)
+
+Frame 16 gives one blade about 151 pixels long from the centre and curls about 15 pixels in radius. One blade and two mirrored curls repeat in exact quarters, with white between the leaves and stems.
+
+16コマの図から、中心から約151画素の葉と半径約15画素の巻きを測ります。一枚の葉と左右対称の二つの巻きを四等分の角度で回し、葉と蔓の間を白く残します。
+
+Note: Four oak leaves meet at a round joint. Two curled stems fill each diagonal space. (四枚の柏が丸い中心に集まります。斜めのすき間には巻いた蔓を二本ずつ置きます。)
+
+Measured: The four leaves, paired curls, central joint and the spaces between them are measured from frame 16 at 0.582 units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, fourth row, third column from the right: 四ッ□るかしワ (左頁、四段目、右から三列目「四ッ□るかしワ」); public domain (保護期間満了); read 2026-12-09.
+
+66 guides, 5 shapes, 100 steps.
+
 ## Three oak leaves in a circle · 丸に三つ柏 (`maru-ni-mitsu-gashiwa`)
 
 The three oak leaves inside a ring about a tenth of the diameter thick.

@@ -1,6 +1,6 @@
 import { sanmaiGashiwaBuild } from "./drawn/sanmai-gashiwa.ts";
 import { itowaNiMusubiGashiwaBuild, musubiGashiwaBuild } from "./drawn/kashiwa-knots.ts";
-import { chudakiGashiwaBuild, kashiwaTomoeBuild, maruNiDemitsuKashiwaBuild, tsuyoItowaTosaGashiwaBuild } from "./drawn/kashiwa-depth.ts";
+import { chudakiGashiwaBuild, kashiwaTomoeBuild, maruNiDemitsuKashiwaBuild, tsuyoItowaTosaGashiwaBuild, yotsuTsuruGashiwaBuild } from "./drawn/kashiwa-depth.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { TSURU_GASHIWA_REACH, tsuruGashiwaBuild, imoKashiwaBuild, hosowaNiImoKashiwaBuild } from "./drawn/kashiwa.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
@@ -216,4 +216,23 @@ export const kashiwaTomoe = defineCrest({
   note: { en: "Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap.", ja: "幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。" },
   source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "left page, third row, fourth column from the right: かしワともゑ", ja: "左頁、三段目、右から四列目「かしワともゑ」" }, read: "2026-12-09", measured: true },
   build: kashiwaTomoeBuild,
+});
+
+export const yotsuTsuruGashiwa = defineCrest({
+  id: "yotsu-tsuru-gashiwa",
+  name: { en: "Four trailing oak leaves", ja: "四つ蔓柏" },
+  reading: "よつつるがしわ",
+  romaji: "yotsu tsuru gashiwa",
+  frame: "none",
+  motifs: [{ motif: "oak", count: 4, arrangement: "radial" }],
+  families: [],
+  aliases: ["四ッ□るかしワ", "四ッはるかしワ", "よつつるかしわ", "yotsu tsuru kashiwa"],
+  construction: {
+    en: "Frame 16 gives one blade about 151 pixels long from the centre and curls about 15 pixels in radius. One blade and two mirrored curls repeat in exact quarters, with white between the leaves and stems.",
+    ja: "16コマの図から、中心から約151画素の葉と半径約15画素の巻きを測ります。一枚の葉と左右対称の二つの巻きを四等分の角度で回し、葉と蔓の間を白く残します。",
+  },
+  measured: "The four leaves, paired curls, central joint and the spaces between them are measured from frame 16 at 0.582 units per pixel.",
+  note: { en: "Four oak leaves meet at a round joint. Two curled stems fill each diagonal space.", ja: "四枚の柏が丸い中心に集まります。斜めのすき間には巻いた蔓を二本ずつ置きます。" },
+  source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "left page, fourth row, third column from the right: 四ッ□るかしワ", ja: "左頁、四段目、右から三列目「四ッ□るかしワ」" }, read: "2026-12-09", measured: true },
+  build: yotsuTsuruGashiwaBuild,
 });

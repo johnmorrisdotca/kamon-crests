@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { bowedArc, carve, DEG, disc, mirrored, reversedRun, rotated, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
+import { bowedArc, carve, DEG, disc, mirrored, onCircle, reversedRun, rotated, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 
 type Station = [point: V, bow: number];
@@ -121,4 +121,38 @@ export function kashiwaTomoeBuild(c: Builder): void {
   const k = .556;
   for (const turn of [0, 120, 240]) c.fill("oak", toPath(ink, { k, turn }), "evenodd");
   c.fill("oak", toPath([disc([0, 0], 21.5)], { k }));
+}
+
+/** Frame 16 L r4c3, with two mirrored curls between each pair of leaves. */
+export function yotsuTsuruGashiwaBuild(c: Builder): void {
+  c.precision(3);
+  const k = .582;
+  const half: [V, number][] = [
+    [[0, 151], 7], [[22, 132], 5], [[39, 120], 5], [[43, 103], 2],
+    [[48, 91], 7], [[43, 72], 6], [[31, 49], 6], [[18, 30], 3], [[0, 18], 0],
+  ];
+  const leaf = halfOutline(half);
+  const veins = [
+    vein([0, 86], [15, 127], -3, 3.4),
+    vein([0, 66], [26, 119], -6, 3.4),
+    vein([0, 48], [32, 100], -7, 3.4),
+    vein([0, 32], [37, 84], -8, 3.4),
+  ];
+  const joint = disc([0, 0], 22);
+  const ink = slitLeaf(leaf, thickSeg([0, 20], [0, 132], 3.6), veins, 22);
+  const centre: V = [-103, 76];
+  const radius = 15;
+  const start = -18 * DEG;
+  const end = 296 * DEG;
+  const entry = onCircle(centre, radius, start);
+  const tip = onCircle(centre, radius, end);
+  const stem = vein([-21, 13], entry, -3.2, 8);
+  const vine = [stem, thickArc(centre, radius, 8, start, end), disc(tip, 4), disc(entry, 4)];
+  const paired = vine.map((loop) => loop.map((p) => rotated(mirrored(p), 90 * DEG)));
+  const leafClearance = [leaf, ...leaf.map((p) => p.t === "A"
+    ? thickArc(p.c, p.r, 4.8, p.a0, p.a1) : thickSeg(p.a, p.b, 4.8))];
+  const adjacent = leafClearance.map((loop) => loop.map((p) => rotated(p, 90 * DEG)));
+  const curls = carve([...vine, ...paired], [joint, ...leafClearance, ...adjacent]).map(reversedRun);
+  for (const turn of [0, 90, 180, 270]) c.fill("oak", toPath([...ink, ...curls], { k, turn }), "evenodd");
+  c.fill("oak", toPath([disc([0, 0], 19.5)], { k }));
 }

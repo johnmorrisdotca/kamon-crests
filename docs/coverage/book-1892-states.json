@@ -1946,7 +1946,10 @@
       ]
     },
     "16-L-4-3": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "yotsu-tsuru-gashiwa"
+      ]
     },
     "16-L-4-4": {
       "status": "drawn",
@@ -6817,9 +6820,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 945,
+      "drawn": 946,
       "missing": 276,
-      "held": 75
+      "held": 74
     },
     "frames": {
       "5": {
@@ -6890,9 +6893,9 @@
       },
       "16": {
         "cells": 32,
-        "drawn": 29,
+        "drawn": 30,
         "missing": 1,
-        "held": 2
+        "held": 1
       },
       "17": {
         "cells": 32,
@@ -7204,9 +7207,9 @@
       },
       "16L": {
         "cells": 16,
-        "drawn": 14,
+        "drawn": 15,
         "missing": 1,
-        "held": 1
+        "held": 0
       },
       "17R": {
         "cells": 16,
