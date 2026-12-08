@@ -8703,6 +8703,20 @@ Variant: No cell of its own in the 1892 crest book: its two boats, frame 32, lef
 
 0 guides, 4 shapes, 0 steps.
 
+## Boat · 舟 (`fune`)
+
+Set the mast upright and use the mean of the two sides for the hull and stays. Leave the space between the stays open and cut a curved seam and six paired stitches in the hull.
+
+帆柱をまっすぐに立て、船体と綱は紋帳の左右を平均して描きます。綱の間は白く残し、船体に弧の継ぎ目と六対の縫い目を抜きます。
+
+Note: A single mast rises above a curved hull. Paired white stitches follow the deck. (弧を描く船体の中央に一本の帆柱が立ちます。甲板に沿って左右に同じ白い縫い目を並べます。)
+
+Measured: From frame 32 in crop pixels: the raised ends are about 306 pixels apart, and about 117 pixels above the keel. The mast stands midway between them after shifting by a few pixels. Twelve stitch marks are paired across its axis and the seams follow the measured hull. The scale is 0.60 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, third row, third column from the right: boat with a caption beginning ふ (左頁、三段目、右から三列目。ふで始まる名の舟); public domain (保護期間満了); read 2026-12-09.
+
+90 guides, 8 shapes, 119 steps.
+
 ## Scale weight · 分銅 (`fundo`)
 
 A disc with a round bite taken from each side, the shape of a balance weight seen from the side. A circle of 96 about the centre, and two circles of 32 about the two points 65 either side of the centre on the level line; the bites are cut where they pass the disc's edge, so each leaves two sharp points. The right bite is struck first, the left one where it stands.

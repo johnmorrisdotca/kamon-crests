@@ -873,7 +873,7 @@
   {"frame": 32, "page": "L", "row": 2, "col": 4, "label": "ふせん花□", "name": null, "reading": null, "family": "浮線綾", "labelConfidence": "unsure", "ourId": null},
   {"frame": 32, "page": "L", "row": 3, "col": 1, "label": "三ッふくろ", "name": "三つ袋", "reading": "みつふくろ", "family": "袋", "labelConfidence": "sure", "ourId": null},
   {"frame": 32, "page": "L", "row": 3, "col": 2, "label": "糸ワニ角袋", "name": "糸輪に角袋", "reading": "いとわにかくふくろ", "family": "袋", "labelConfidence": "sure", "ourId": "itowa-ni-kaku-fukuro"},
-  {"frame": 32, "page": "L", "row": 3, "col": 3, "label": "ふ□", "name": null, "reading": null, "family": "舟", "labelConfidence": "unsure", "ourId": null},
+  {"frame": 32, "page": "L", "row": 3, "col": 3, "label": "ふ□", "name": null, "reading": null, "family": "舟", "labelConfidence": "unsure", "ourId": "fune"},
   {"frame": 32, "page": "L", "row": 3, "col": 4, "label": "うらワニふんどう", "name": "裏輪に分銅", "reading": "うらわにふんどう", "family": "分銅", "labelConfidence": "likely", "ourId": null},
   {"frame": 32, "page": "L", "row": 4, "col": 1, "label": "中ワニ立ふくろ", "name": "中輪に立ち袋", "reading": "ちゅうわにたちふくろ", "family": "袋", "labelConfidence": "sure", "ourId": "chuwa-ni-tachi-fukuro"},
   {"frame": 32, "page": "L", "row": 4, "col": 2, "label": "たまづさ", "name": "玉梓", "reading": "たまづさ", "family": "結び文", "labelConfidence": "sure", "ourId": "tamazusa"},

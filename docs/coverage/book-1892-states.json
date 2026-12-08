@@ -4541,7 +4541,10 @@
       ]
     },
     "32-L-3-3": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "fune"
+      ]
     },
     "32-L-3-4": {
       "status": "missing"
@@ -6718,9 +6721,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 912,
+      "drawn": 913,
       "missing": 304,
-      "held": 80
+      "held": 79
     },
     "frames": {
       "5": {
@@ -6887,9 +6890,9 @@
       },
       "32": {
         "cells": 32,
-        "drawn": 16,
+        "drawn": 17,
         "missing": 9,
-        "held": 7
+        "held": 6
       },
       "33": {
         "cells": 32,
@@ -7297,9 +7300,9 @@
       },
       "32L": {
         "cells": 16,
-        "drawn": 7,
+        "drawn": 8,
         "missing": 6,
-        "held": 3
+        "held": 2
       },
       "33R": {
         "cells": 16,
