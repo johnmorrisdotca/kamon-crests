@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **軍配団扇 (`gunbai-uchiwa`)**, the first war-fan crest, drawn from frame 26 of the 1892 crest book. 1892年の紋帳の26コマから、軍配の系統で最初の紋を描きました。
+
 - **蔓団扇 (`tsuru-uchiwa`)**, the round fan with a two-leaf vine from frame 26 of the 1892 crest book. 1892年の紋帳の26コマから、二枚の葉のついた蔓を地紙に描いた団扇を加えました。
 
 - **上杉笹 (`uesugi-zasa`)** from frame 38 of the 1892 crest book, with facing sparrows and a fan of bamboo-grass leaves. 1892年の紋帳の38コマから、向かい合う雀と広がる笹の葉を描きました。

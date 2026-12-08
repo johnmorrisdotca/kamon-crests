@@ -189,6 +189,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `umbrella` about | まっすぐな柄の紙の傘です。閉じて折り目を見せるか、開いて骨を見せて描きます。 | A paper umbrella on a straight handle, drawn closed with its folds or open with its ribs. |
 | term `round-fan` | 団扇 (うちわ) | Round fan |
 | term `round-fan` about | 一枚の丸い紙に柄をつけた団扇です。骨を見せて描き、悪いものを払う願いがこめられます。 | A fan of one round piece of paper on a handle, with ribs showing; a wish to fan away what is bad. |
+| term `war-fan` | 軍配 (ぐんばい) | War fan |
+| term `war-fan` about | 合図に使う固い団扇です。ここでは紐と房をつけて描きます。 | A rigid fan used for signalling, here shown with cords and tassels. |
 | term `kara-uchiwa` | 唐団扇 (からうちわ) | Chinese round fan |
 | term `kara-uchiwa` about | まっすぐな柄の左右に、縁の巻いた同じ形の地紙を置いた団扇です。 | A rigid fan with a straight handle and two matching scroll-edged faces. |
 | term `fan` | 扇 (おうぎ) | Folding fan |
@@ -480,6 +482,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `kutsuwa` | 轡 (くつわ) | Horse bit |
 | family `kuruma` | 車 (くるま) | Wheel |
 | family `kuwagata` | 鍬形 (くわがた) | Helmet horns |
+| family `gunbai` | 軍配 (ぐんばい) | War fan |
 | family `gotoku` | 五徳 (ごとく) | Brazier trivet |
 | family `kotoji` | 琴柱 (ことじ) | Koto bridge |
 | family `koma` | 独楽 (こま) | Spinning top |
@@ -2588,6 +2591,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hosowa-ni-hoshitsuki-mitsu-kuwagata` name | 細輪に星付き三つ鍬形 (ほそわにほしつきみつくわがた) | Three starred helmet horns in a thin ring |
 | `hosowa-ni-hoshitsuki-mitsu-kuwagata` construction | 幅の広い鍬形と内側の丸い形を弧で引きます。内側の形と丸い星のまわりに細い白筋を残します。鍬形を三分の一回転ずつ二度回し、となりの先を合わせます。外側に細輪を打ちます。 | Strike the arcs of the broad horn and its rounded panel. Leave a narrow white clearance around the panel and its round star. Turn the horn twice by a third of a turn so its points meet the other horns. Add the thin enclosing ring. |
 | `hosowa-ni-hoshitsuki-mitsu-kuwagata` source, place | 右頁、三段目、右から一列目「細ワニほし付三ッくわがた」 | right page, third row, first column from the right: 細ワニほし付三ッくわがた |
+| `gunbai-uchiwa` name | 軍配団扇 (ぐんばいうちわ) | War fan |
+| `gunbai-uchiwa` construction | 扇の左右が、両端の飾りを結ぶ斜めの線をはさんで巻いています。左右の外側と内側の弧は、それぞれ紋帳の線を測って引きます。輪になった紐は扇の後ろを通り、間には七つの穴を通る紐があります。右上と下の房は、別々の形を残しています。 | Two lobes of the fan blade curve around the diagonal joining the two end tabs. Each lobe uses the curved edges read from its own side of the print. The cord loops pass behind the lobes and a separate lacing with seven eyelets runs between them. Tassels at the upper right and bottom retain their differently shaped heads. |
+| `gunbai-uchiwa` note | 紋帳の輪のない軍配団扇は、両側が巻いています。紐の先の房はそれぞれ測りました。 | The book's unframed war fan has two curling lobes. Their cords end in separately measured tassels. |
+| `gunbai-uchiwa` source, place | 右頁、四段目、右から一列目「ぐんばいうちは」 | right page, fourth row, first column from the right: ぐんばいうちは |
 | `gotoku` name | 五徳 (ごとく) | Brazier trivet |
 | `gotoku` construction | 丸い縁から、先のかぎ形に曲がった三本の支えが内側に出ます。 | Three hooked rests point inward from a circular wall. |
 | `gotoku` source, place | 左頁、二段目、右から二列目「五とく」 | left page, second row, second column from the right: 五とく |

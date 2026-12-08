@@ -309,6 +309,12 @@ describe("a search for a family", () => {
     expect(findCrests({ text: "wood sorrel" }).slice(0, 3).map((one) => one.family)).toEqual(["katabami", "katabami", "katabami"]);
   });
 
+  it("finds the war fan by its kanji, kana, romaji and English name", () => {
+    for (const word of ["軍配", "ぐんばい", "gunbai", "war fan"]) {
+      expect(findCrests({ text: word }).some(({ id }) => id === "gunbai-uchiwa"), word).toBe(true);
+    }
+  });
+
   it("keeps every crest that matched and lists none twice, and leaves the order alone when no family is named", () => {
     const found = findCrests({ text: "fuji" });
     expect(new Set(found.map((one) => one.id)).size).toBe(found.length);
