@@ -88,7 +88,9 @@ export function gunbaiUchiwaBuild(c: Builder): void {
     edge([117, 83], [130, 83], [135, 93]),
     edge([135, 93], [130, 105], [112, 106]),
   ];
-  for (const piece of cords) fill(carve([piece], [leftBlade, rightBlade]).map(reversedRun));
+  c.group(() => {
+    for (const piece of cords) fill(carve([piece], [leftBlade, rightBlade]).map(reversedRun));
+  });
 
   // The fastening has open eyelets, and the crossed runs remain visible between the lobes.
   const eyes: V[] = [[130, 115], [170, 125], [108, 156], [162, 169], [143, 204], [191, 207], [172, 243]];
@@ -104,8 +106,10 @@ export function gunbaiUchiwaBuild(c: Builder): void {
     narrow([56, 132], [57, 146], 4), narrow([57, 146], [102, 153], 4),
   ];
   const eyeHoles = eyes.map((p) => disc(at(p), 4.5));
-  for (const lace of laces) fill(carve([lace], eyeHoles).map(reversedRun));
-  for (const eye of eyes) fill([reversedRun(disc(at(eye), 9)), reversedRun(disc(at(eye), 4.5))]);
+  c.group(() => {
+    for (const lace of laces) fill(carve([lace], eyeHoles).map(reversedRun));
+    for (const eye of eyes) fill([reversedRun(disc(at(eye), 9)), reversedRun(disc(at(eye), 4.5))]);
+  });
 
   fill([rightBlade]);
   fill([reversedRun(leftBlade)]);

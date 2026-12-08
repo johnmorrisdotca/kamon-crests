@@ -7817,7 +7817,7 @@ Measured: The centre of the two rounded lobes is about (144, 164) pixels in the 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, right page, fourth row, first column from the right: ぐんばいうちは (右頁、四段目、右から一列目「ぐんばいうちは」); public domain (保護期間満了); read 2026-12-09.
 
-226 guides, 46 shapes, 408 steps.
+226 guides, 46 shapes, 330 steps.
 
 ## Brazier trivet · 五徳 (`gotoku`)
 
