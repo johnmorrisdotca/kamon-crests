@@ -617,7 +617,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 枝紅葉 (`eda-momiji`) was measured from frame 44 of the 1892 crest book (left page, fourth row, fourth column from the right).
 
-丸に三つ紅葉 (`maru-ni-mitsu-momiji`) was measured from frame 44 of the 1892 crest book (left page, fourth row, third column from the right, 丸に三ッ紅葉).
+丸に三つ紅葉 (`maru-ni-mitsu-momiji`) was measured from its own cell in [frame 44 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/44) (left page, fourth row, third column from the right, 丸に三ッ紅葉), read on 2026-12-08. The white arc at each leaf's foot keeps the proportions measured from the separate labelled 紅葉 cell in the same frame (left page, third row, fourth column from the right).
 
 細輪に三つ梶 (`hosowa-ni-mitsu-kaji`) was measured from frame 17 of the 1892 crest book (left page, fourth row, second column from the right).
 
@@ -934,7 +934,7 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 笹竜胆 (`sasa-rindo`) was measured from frame 13 of the 1892 crest book (right page, third row, first column from the right, 笹りんどう).
 石持ち橘 (`kokumochi-tachibana`) was measured from frame 20 of the 1892 crest book (right page, second row, fourth column from the right, 石持橘).
 橘 (`tachibana`) was measured from frame 20 of the 1892 crest book (left page, third row, third column from the right, たちばな).
-彦根橘 (`hikone-tachibana`) was measured from frame 20 of the 1892 crest book (left page, first row, fourth column from the right, 彦根橘).
+彦根橘 (`hikone-tachibana`) was measured from its own cell in [frame 20 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/20) (left page, first row, fourth column from the right, 彦根橘), read on 2026-12-08.
 花桐 (`hana-kiri`) was measured from frame 39 of the 1892 crest book (right page, second row, first column from the right, 花きり).
 向かい桐菱 (`mukai-kiri-bishi`) was measured from frame 38 of the 1892 crest book (right page, fourth row, fourth column from the right, 向ひ桐びし).
 石持ち五三桐 (`kokumochi-gosan-no-kiri`) was measured from frame 38 of the 1892 crest book (left page, second row, second column from the right, こくもち五三きり).

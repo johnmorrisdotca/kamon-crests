@@ -12,9 +12,9 @@ All notable changes to this project are written here. The format follows
 
 - **梨の花 (`nashi-no-hana`), the pear blossom,** drawn from its own cell in frame 24 of the 1892 crest book (right page, fourth row, first column from the right, 梨の花): six petals of three round lobes each, parted by deep inlets with round ends. 1892年の紋帳24コマ（右頁、四段目、右から一列目「梨の花」）にあるこの紋そのものの図から描いた梨の花です。花びらは六枚で、それぞれ三つの丸いふくらみがあり、奥が丸い深い切れ込みで分かれています。
 
-- **丸に三つ紅葉 (`maru-ni-mitsu-momiji`), three maple leaves on a trunk in a circle,** drawn from its own cell in frame 44 of the 1892 crest book (left page, fourth row, third column from the right, 丸に三ッ紅葉): three equal seven-lobed leaves on one trunk, the right branch parted from the stem by a white line, in the package's medium ring.
+- **丸に三つ紅葉 (`maru-ni-mitsu-momiji`), three maple leaves on a trunk in a circle,** drawn from its own cell in frame 44 of the 1892 crest book (left page, fourth row, third column from the right, 丸に三ッ紅葉): three seven-lobed leaves on one trunk, the upright leaf broader and the side pair exact mirrors, the right branch parted from the stem by a white line, in the package's medium ring. 1892年の紋帳44コマ（左頁、四段目、右から三列目「丸に三ッ紅葉」）にあるこの紋そのものの図から描いた、一本の幹に三枚の紅葉をつけた紋です。上の葉は幅の広い別の葉で、左右の葉はぴったり左右対称です。どの葉も七つの裂片があり、右の枝と茎の間に白い線を残し、このパッケージの中輪に入れています。
 
-- **彦根橘 (`hikone-tachibana`), the Ii house's tachibana,** drawn from its own cell in frame 20 of the 1892 crest book (left page, first row, fourth column from the right, 彦根橘): a round fruit with white marks under a three-lobed calyx, a top leaf and two side leaves behind it, and two lower leaves on stalks either side of an upright stem, in the package's medium ring.
+- **彦根橘 (`hikone-tachibana`), the Ii house's tachibana,** drawn from its own cell in frame 20 of the 1892 crest book (left page, first row, fourth column from the right, 彦根橘): a round fruit with white marks under a three-lobed calyx, a top leaf and two side leaves behind it, and two lower leaves on stalks either side of an upright stem, in the package's medium ring. 1892年の紋帳20コマ（左頁、一段目、右から四列目「彦根橘」）にあるこの紋そのものの図から描いた、井伊家の橘です。白い印のある丸い実の下に三つのふくらみがあるへたがあり、その後ろに上の葉と左右の葉、茎の両側に柄でつながる下の葉が二枚あります。このパッケージの中輪に入れています。
 
 ## [1.17.0] - 2026-12-08
 

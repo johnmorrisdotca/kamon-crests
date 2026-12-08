@@ -14,20 +14,27 @@ const LEAF = 67;
 const LEAVES: { at: V; turn: number }[] = [{ at: [0, 63], turn: 0 }, { at: [66.5, 5], turn: 86 }, { at: [-66.5, 5], turn: -86 }];
 /** The side leaves' tips are the motif's farthest points, with the foot's corners 0.2 inside them. */
 const REACH = Math.hypot(LEAVES[1].at[0] + LEAF * Math.sin(LEAVES[1].turn * DEG), LEAVES[1].at[1] + LEAF * Math.cos(LEAVES[1].turn * DEG));
-/** The lobes, clockwise from the upright one: how far each is turned and how far it reaches, a fraction of the upright lobe. */
+/** The side leaves' lobes, clockwise from the lowest: how far each is turned and how far it reaches, a fraction of the upright lobe's reach, LEAF. */
 const LOBES: [number, number][] = [[-124, 0.63], [-82, 0.8], [-45, 1], [0, 1], [45, 1], [82, 0.8], [124, 0.63]];
+/** The upright leaf's own lobes, read from its own part of the cell: the lobes beside the upright one reach out further than it does. */
+const TOP_LOBES: [number, number][] = [[-124, 0.63], [-89, 0.99], [-58.5, 1.15], [0, 1], [58.5, 1.15], [89, 0.99], [124, 0.63]];
 /** Each lobe is the lens between two equal arcs from a point this far behind the veins' meeting to its tip, this wide for its length. */
 const ROOT = 0.15;
 const WIDTH = 0.52;
-/** The veins run to the upright lobe and the two lobes each side of it, this far along. */
+/** A vein: how far it is turned and how long it runs, a fraction of LEAF. */
+type Vein = [number, number];
+/** The side leaves' veins run to the upright lobe and the two lobes each side of it, this far along them. */
 const VEIN = 0.88;
+const SIDE_VEINS: Vein[] = LOBES.slice(1, -1).map(([turn, reach]): Vein => [turn, reach * VEIN]);
+/** The upright leaf's veins, read from its own part of the cell: each stops short of the lobe it runs to, the outer two bent in towards the upright one. */
+const TOP_VEINS: Vein[] = [[-76, 0.66], [-53, 0.78], [0, 0.71], [53, 0.78], [76, 0.66]];
 /** The white arc at the leaf's foot, under the veins' meeting: through these two points, on a circle of this radius. */
 const HEEL: V = [0.34, -0.22];
 const HEEL_R = 0.4;
 
 /** One leaf, its upright lobe reaching 1 from where its veins meet: seven lobes, five white veins and a white arc at its foot. */
-function leaf(paper: number): Region[] {
-  const lobes = LOBES.map(([turn, reach]): Region => {
+function leaf(paper: number, shape: [number, number][], ribs: Vein[]): Region[] {
+  const lobes = shape.map(([turn, reach]): Region => {
     const along: V = [Math.sin(turn * DEG), Math.cos(turn * DEG)];
     const across: V = [along[1], -along[0]];
     const tip = vmul(along, reach);
@@ -39,7 +46,7 @@ function leaf(paper: number): Region[] {
   });
   const heel = circleThrough(HEEL, [-HEEL[0], HEEL[1]], HEEL_R, [0, -1]);
   const top = heel.c[1] + heel.r;
-  const veins = LOBES.slice(1, -1).map(([turn, reach]) => thickSeg([0, top], vmul([Math.sin(turn * DEG), Math.cos(turn * DEG)], reach * VEIN), paper));
+  const veins = ribs.map(([turn, length]) => thickSeg([0, top], vmul([Math.sin(turn * DEG), Math.cos(turn * DEG)], length), paper));
   const foot = thickArc(heel.c, heel.r, paper, Math.atan2(HEEL[1] - heel.c[1], HEEL[0] - heel.c[0]), Math.atan2(HEEL[1] - heel.c[1], -HEEL[0] - heel.c[0]));
 
   return carve(lobes, [...veins, foot]);
@@ -77,7 +84,10 @@ export function maruNiMitsuMomijiBuild(c: Builder, inner: number): void {
   c.precision(3);
   c.group(() => layerParts(c, () => {
     fillPart(c, motif, carveWhere(edges, inTrunk), { k });
-    const ink = leaf(PAPER / (LEAF * k));
-    for (const one of LEAVES) fillPart(c, motif, ink, { k: LEAF * k, at: vmul(one.at, k), turn: one.turn }, PAPER);
-  }));
+    const paper = PAPER / (LEAF * k);
+    const top = leaf(paper, TOP_LOBES, TOP_VEINS);
+    const side = leaf(paper, LOBES, SIDE_VEINS);
+    fillPart(c, motif, top, { k: LEAF * k, at: vmul(LEAVES[0].at, k), turn: LEAVES[0].turn }, PAPER);
+    for (const one of LEAVES.slice(1)) fillPart(c, motif, side, { k: LEAF * k, at: vmul(one.at, k), turn: one.turn }, PAPER);
+  }, true));
 }
