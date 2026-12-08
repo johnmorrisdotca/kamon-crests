@@ -9,7 +9,7 @@ import type { OmodakaPlate } from "./drawn/standing-omodaka.ts";
 import { mitsuOmodakaBuild, mitsuTachiOmodakaBuild } from "./drawn/omodaka-heads.ts";
 import { kuzushiBuild, owariBuild } from "./drawn/tsuta-lobes.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
-import { defineCrest } from "./util.ts";
+import { defineCrest, fam } from "./util.ts";
 
 const READ_AT = "2026-11-26";
 
@@ -20,7 +20,13 @@ export const dakiGashiwa = defineCrest({
   romaji: "daki-gashiwa",
   frame: "none",
   motifs: [{ motif: "oak", count: 2, arrangement: "facing" }],
-  families: [],
+  families: [fam("Aoki", "青木", "あおき"), fam("Nakagawa", "中川", "なかがわ"), fam("Mori", "森", "もり")],
+  familySources: [
+    { en: "Nakagawa (Seiwa Genji, Yorimitsu line) · Mori (Fujiwara, Hidesato line) · Mori (Seiwa Genji, Yoshitaka line) — Numata, Japanese Heraldry, frame 346",
+      ja: "中川（清和源氏頼光流）、森（藤原氏秀郷流）、森（清和源氏義隆流） — 沼田頼輔『日本紋章学』346コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/346" },
+    { en: "Aoki (Fujiwara branch) — Numata, Japanese Heraldry, frame 347",
+      ja: "青木（藤原支流） — 沼田頼輔『日本紋章学』347コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/347" },
+  ],
   aliases: ["two oak leaves facing", "kashiwa embracing"],
   construction: {
     en: "Two oak leaves face to face, their tips together at the top with a white line between them. A leaf's outer edge is four round scallops and one wide arc across the top; its foot is cut on a slant, so that the two leaves part in a V. A white midrib curves up it, with five white veins outside the midrib and six between it and the middle, each an arc. The right leaf is built in full, then its stalk, then the left leaf and its stalk where they stand; the two stalks cross.",

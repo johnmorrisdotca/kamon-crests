@@ -2,7 +2,7 @@ import { disc, thickSeg, toPath, type V } from "../construct/compass.ts";
 import { R, circle } from "../construct/geo.ts";
 import { mikazukiBuild } from "./drawn/plain.ts";
 import { cell } from "./kaku-meyui.ts";
-import { defineCrest } from "./util.ts";
+import { defineCrest, fam } from "./util.ts";
 
 export const futsukaZukiMitsuBoshi = defineCrest({
   id: "futsuka-zuki-mitsu-boshi",
@@ -44,7 +44,13 @@ export const tsukiHoshi = defineCrest({
     { motif: "crescent", count: 1, arrangement: "single" },
     { motif: "star", count: 1, arrangement: "single" },
   ],
-  families: [],
+  families: [fam("Endo", "遠藤", "えんどう"), fam("Chiba", "千葉", "ちば")],
+  familySources: [
+    { en: "Endo (Tajima-no-kami branch of the Endō head house) — Endō head house, family history",
+      ja: "遠藤（遠藤宗家の但馬守を名乗った系統） — 遠藤宗家「由緒」", url: "https://endosoke.org/historic.html" },
+    { en: "Chiba (Chiba clan of Shimōsa, Myōken worship) — Chiba City, Chiba clan Q&A",
+      ja: "千葉（下総の千葉氏。妙見信仰） — 千葉市「千葉氏入門Q&A」", url: "https://www.city.chiba.jp/chiba-shi/about/qa.html" },
+  ],
   aliases: ["月ほし"],
   source: cell(23, "right page, row 4, second column from the right: 月ほし", "右頁、四段目、右から二列目「月ほし」"),
   measured: "A single round star stands high toward the left, between the crescent horns. The crescent uses the package's existing compass construction.",

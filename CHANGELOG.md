@@ -56,6 +56,8 @@ All notable changes to this project are written here. The format follows
 
 - **雨竜の丸 (`amaryo-no-maru`)** を紋帳14コマから追加。丸く巻いた胴とたてがみを写し、「りゅう」「りょう」の読みでも探せます。 / Rain dragon in a circle, from frame 14 of the 1892 book. Dragon readings also find it.
 
+- Search the catalogue and Hall of Samurai by common Japanese surnames in kanji, kana or romaji. Crest provenance links to the records for individual houses. 一覧と武将のページで、よくある名字を漢字・かな・ローマ字で検索できます。家紋の出典の説明から、各家の記録を見られます。
+
 - **丸に八重梅 (`maru-ni-yae-ume`), a variant.** 八重梅 (frame 24, 八重むめ) in the package's medium ring. In the scaled motif, the crowns of the five front petals are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.
 
 - **丸に雪持ち根笹 (`maru-ni-yukimochi-ne-zasa`), a variant.** 雪持ち根笹 (frame 38, ゆきもち根さゝ) in the package's medium ring. In the scaled motif, the two outer lobes of the snow cap are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.

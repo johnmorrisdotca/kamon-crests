@@ -3,7 +3,7 @@ import { SHINSEN_MONCHO } from "./books.ts";
 import { cell } from "./kaku-meyui.ts";
 import { R } from "../construct/geo.ts";
 import { discsBuild } from "./drawn/families.ts";
-import { defineCrest } from "./util.ts";
+import { defineCrest, fam } from "./util.ts";
 
 export const mitsuBoshiKuzushi = defineCrest({
   id: "mitsu-boshi-kuzushi",
@@ -93,7 +93,11 @@ export const chuwaNiMitsuBoshiNiIchiNoJi = defineCrest({
   romaji: "chūwa ni mitsuboshi ni ichi no ji",
   frame: "ring-medium",
   motifs: [{ motif: "star", count: 3, arrangement: "triangle" }, { motif: "bar", count: 1, arrangement: "single" }],
-  families: [],
+  families: [fam("Watanabe", "渡辺", "わたなべ")],
+  familySources: [
+    { en: "Watanabe (Narusawa Watanabe households, traditionally linked to the Saga Genji) — Narusawa village history, pp. 475–478, 丸に三つ星一文字",
+      ja: "渡辺（鳴沢村の渡辺家。嵯峨源氏の流れと伝わる） — 鳴沢村誌 475〜478ページ「丸に三つ星一文字」", url: "https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=18" },
+  ],
   aliases: ["中ワニ三ッほし一", "丸に三つ星に一の字", "丸に渡辺星"],
   source: cell(9, "left page, first row, fourth column from the right: 中ワニ三ッほし一", "左頁、一段目、右から四列目「中ワニ三ッほし一」"),
   measured: "Three discs about 74 pixels across sit inside a ring about 306 pixels across. Below them the brushed 一 is about 213 pixels wide, with a shallow curved upper edge and rounded ends of different shapes. The drawing uses the standard medium ring, centres the upper disc and keeps the rounded rather than squared stroke from the book.",
