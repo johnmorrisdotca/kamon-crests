@@ -554,6 +554,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 丸に太九枚笹 (`maru-ni-futo-kyumai-zasa`) was measured from frame 37 of the 1892 crest book (left page, first row, fourth column from the right).
 
+二本竹 (`nihon-take`) was measured from [frame 37 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/37) (left page, third row, second column from the right), read on 2026-12-08.
+
 丸に九枚笹崩し (`maru-ni-kumai-zasa-kuzushi`) was measured from frame 37 of the 1892 crest book (left page, third row, third column from the right).
 
 三枚熊笹 (`sanmai-kuma-zasa`) was measured from frame 38 of the 1892 crest book (right page, first row, second column from the right).

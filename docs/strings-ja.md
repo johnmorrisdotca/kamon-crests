@@ -79,6 +79,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `oak` about | 長く切れ込みのある葉の木で、その葉は神に供える食物を包むのに使われました。 | A tree whose long lobed leaves wrapped food offered to the gods. |
 | term `bamboo-grass` | 笹 (ささ) | Bamboo grass |
 | term `bamboo-grass` about | 細長い葉をつける丈の低い竹で、葉の房として描かれます。 | Low bamboo with long narrow leaves, shown as a spray. |
+| term `bamboo` | 竹 (たけ) | Bamboo |
+| term `bamboo` about | 節のある竹の幹に、細い葉がまとまってつきます。 | A jointed bamboo stalk with sprays of narrow leaves. |
 | term `dianthus` | 撫子 (なでしこ) | Pink (dianthus) |
 | term `dianthus` about | 細かい刻みのある幅広い花びらを五枚持つ花です。 | A flower with five broad, finely toothed petals. |
 | term `china-pink` | 石竹 (せきちく) | China pink |
@@ -419,6 +421,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `sugi` | 杉 (すぎ) | Cedar |
 | family `sumire` | 菫 (すみれ) | Violet |
 | family `sekichiku` | 石竹 (せきちく) | China pink |
+| family `take` | 竹 (たけ) | Bamboo |
 | family `tachibana` | 橘 (たちばな) | Tachibana citrus |
 | family `cha-no-mi` | 茶の実 (ちゃのみ) | Tea fruit |
 | family `choji` | 丁子 (ちょうじ) | Clove |
@@ -1344,6 +1347,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `nozoki-sekichiku` name | 覗き石竹 (のぞきせきちく) | Peeping China pink |
 | `nozoki-sekichiku` construction | 輪の底に見える花芯から、縁に刻みのある花びらを三枚立てます。長い白い筋を花びらに向けて扇状に広げます。 | Three toothed petals rise from part of a flower heart at the foot of a circle. Long white veins fan upwards into the petals. |
 | `nozoki-sekichiku` source, place | 右頁、四段目、右から四列目「のぞき石竹」 | right page, fourth row, fourth column from the right: のぞき石竹 |
+| `nihon-take` name | 二本竹 (にほんたけ) | Two bamboo stalks |
+| `nihon-take` construction | 五枚の葉の後ろに竹の幹が二本立ちます。それぞれに曲がった節が二つ、小さな枝と、下に三枚の葉があります。紋帳では幹の下端の中心どうしが約105ピクセル離れ、下の節の幅は約73と51ピクセルです。葉には白い筋があります。輪は直径約313ピクセル、幅約17ピクセルで、切った幹の下端に触れています。作図では幹の太さと下の葉は別々に測り、上の左右の葉を対称にします。葉の白い筋の幅は原寸で3.6ピクセルです。幹の下端は半径139ピクセルの円に沿わせ、中輪の内側で中心から75.7に縮めます。 | Two bamboo stalks rise behind a fan of five leaves. Each has two curved joints, small side shoots and a lower fan of three leaves. In the print the stalks are about 105 pixels apart at the foot. The lower joints are about 73 and 51 pixels wide, and the leaves show white midribs. The print's 313-pixel ring is about 17 pixels wide and touches the cut feet. The drawing keeps the separate stalk widths and lower fans and mirrors the paired leaves of the upper fan. Leaf ribs are 3.6 print pixels wide. The two feet follow a 139-pixel circle, scaled to a reach of 75.7 units inside the standard medium ring. |
+| `nihon-take` note | 左の幹は紋帳のとおり太めです。幹の下端は中輪から離しました。 | The wider left stalk follows the print. The cut feet clear the medium ring. |
+| `nihon-take` source, place | 左頁、三段目、右から二列目「二本竹」 | left page, third row, second column from the right: 二本竹 |
 | `tachibana` name | 橘 (たちばな) | Tachibana orange |
 | `tachibana` construction | 丸い実の上に尖った葉を一枚立て、左右に一枚ずつ、下にも二枚の葉を置きます。茎からは、下の葉へ短い枝を一本ずつ出します。実は一つの円で、肩は、内側で接する小さな円を左右に一つずつ使って作ります。へたから七つの房が扇のように広がり、房を分ける白い線はどれも円の弧です。実の下のほうには、白いしずく形を三つ入れます。葉はどれも円が重なる部分で、中に白い葉脈を入れ、実が上に重なるところは白い線の幅だけ切り取ります。右側の葉を先に作図し、左側の葉はその場で作図します。 | A round fruit, a pointed leaf standing above it, a leaf to each side, two leaves below and a stem with a twig to each of them. The fruit is a circle with two smaller circles for its shoulders, each touching it from inside. Seven segments fan from the calyx, parted by white lines that are arcs of circles, and three white drops stand at its foot. Each leaf is the space its circles share, with a white midrib, cut back by a white line where the fruit lies over it. The leaves on the right are built in full, and those on the left where they stand. |
 | `tachibana` source, place | 左頁、三段目、右から三列目「たちばな」（寸法を測り、コンパスと定規で描いたもの） | left page, third row, third column counted from the right: たちばな (measured, and drawn with compass and ruler) |

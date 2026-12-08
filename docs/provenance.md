@@ -2961,6 +2961,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 66 guides, 3 shapes, 87 steps.
 
+## Two bamboo stalks · 二本竹 (`nihon-take`)
+
+Two bamboo stalks rise behind a fan of five leaves. Each has two curved joints, small side shoots and a lower fan of three leaves. In the print the stalks are about 105 pixels apart at the foot. The lower joints are about 73 and 51 pixels wide, and the leaves show white midribs. The print's 313-pixel ring is about 17 pixels wide and touches the cut feet. The drawing keeps the separate stalk widths and lower fans and mirrors the paired leaves of the upper fan. Leaf ribs are 3.6 print pixels wide. The two feet follow a 139-pixel circle, scaled to a reach of 75.7 units inside the standard medium ring.
+
+五枚の葉の後ろに竹の幹が二本立ちます。それぞれに曲がった節が二つ、小さな枝と、下に三枚の葉があります。紋帳では幹の下端の中心どうしが約105ピクセル離れ、下の節の幅は約73と51ピクセルです。葉には白い筋があります。輪は直径約313ピクセル、幅約17ピクセルで、切った幹の下端に触れています。作図では幹の太さと下の葉は別々に測り、上の左右の葉を対称にします。葉の白い筋の幅は原寸で3.6ピクセルです。幹の下端は半径139ピクセルの円に沿わせ、中輪の内側で中心から75.7に縮めます。
+
+Note: The wider left stalk follows the print. The cut feet clear the medium ring. (左の幹は紋帳のとおり太めです。幹の下端は中輪から離しました。)
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, left page, third row, second column from the right: 二本竹 (左頁、三段目、右から二列目「二本竹」); public domain (保護期間満了); read 2026-12-08.
+
+215 guides, 8 shapes, 308 steps.
+
 ## Tachibana orange · 橘 (`tachibana`)
 
 A round fruit, a pointed leaf standing above it, a leaf to each side, two leaves below and a stem with a twig to each of them. The fruit is a circle with two smaller circles for its shoulders, each touching it from inside. Seven segments fan from the calyx, parted by white lines that are arcs of circles, and three white drops stand at its foot. Each leaf is the space its circles share, with a white midrib, cut back by a white line where the fruit lies over it. The leaves on the right are built in full, and those on the left where they stand.

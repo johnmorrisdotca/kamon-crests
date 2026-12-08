@@ -3,9 +3,30 @@ import { yonezuZasaBuild } from "./drawn/yonezu-zasa.ts";
 import { kameiZasaBuild } from "./drawn/kamei-zasa.ts";
 import { yukimochiNeZasaBuild } from "./drawn/sasa-snow-roots.ts";
 import { sanmaiKumaZasaBuild } from "./drawn/sasa-stems.ts";
+import { nihonTakeBuild } from "./drawn/nihon-take.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 import { yukimochiKumaZasaBuild } from "./drawn/sasa-snow.ts";
+
+export const nihonTake = defineCrest({
+  id: "nihon-take",
+  name: { en: "Two bamboo stalks", ja: "二本竹" },
+  reading: "にほんたけ",
+  romaji: "nihon take",
+  frame: "ring-medium",
+  motifs: [{ motif: "bamboo", count: 2, arrangement: "rows" }],
+  families: [],
+  construction: {
+    en: "Two bamboo stalks rise behind a fan of five leaves. Each has two curved joints, small side shoots and a lower fan of three leaves. In the print the stalks are about 105 pixels apart at the foot. The lower joints are about 73 and 51 pixels wide, and the leaves show white midribs. The print's 313-pixel ring is about 17 pixels wide and touches the cut feet. The drawing keeps the separate stalk widths and lower fans and mirrors the paired leaves of the upper fan. Leaf ribs are 3.6 print pixels wide. The two feet follow a 139-pixel circle, scaled to a reach of 75.7 units inside the standard medium ring.",
+    ja: "五枚の葉の後ろに竹の幹が二本立ちます。それぞれに曲がった節が二つ、小さな枝と、下に三枚の葉があります。紋帳では幹の下端の中心どうしが約105ピクセル離れ、下の節の幅は約73と51ピクセルです。葉には白い筋があります。輪は直径約313ピクセル、幅約17ピクセルで、切った幹の下端に触れています。作図では幹の太さと下の葉は別々に測り、上の左右の葉を対称にします。葉の白い筋の幅は原寸で3.6ピクセルです。幹の下端は半径139ピクセルの円に沿わせ、中輪の内側で中心から75.7に縮めます。",
+  },
+  note: {
+    en: "The wider left stalk follows the print. The cut feet clear the medium ring.",
+    ja: "左の幹は紋帳のとおり太めです。幹の下端は中輪から離しました。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "left page, third row, second column from the right: 二本竹", ja: "左頁、三段目、右から二列目「二本竹」" }, read: "2026-12-08", measured: true },
+  build: nihonTakeBuild,
+});
 
 export const sanmaiKumaZasa = defineCrest({
   id: "sanmai-kuma-zasa",

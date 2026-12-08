@@ -5307,7 +5307,10 @@
       ]
     },
     "37-L-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "nihon-take"
+      ]
     },
     "37-L-3-3": {
       "status": "drawn",
@@ -6686,8 +6689,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 901,
-      "missing": 314,
+      "drawn": 902,
+      "missing": 313,
       "held": 81
     },
     "frames": {
@@ -6885,8 +6888,8 @@
       },
       "37": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 9,
+        "drawn": 23,
+        "missing": 8,
         "held": 1
       },
       "38": {
@@ -7325,8 +7328,8 @@
       },
       "37L": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 7,
+        "drawn": 10,
+        "missing": 6,
         "held": 0
       },
       "38R": {

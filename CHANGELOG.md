@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **二本竹 (`nihon-take`).** Two unequal stalks and their leaves from frame 37 of the 1892 crest book. 1892年の紋帳の37コマから、太さの異なる竹二本と葉を描きました。
+
 - **うねり亀甲 (`uneri-kikko`).** Three interlaced angular bands from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、三本の角のある帯が組む亀甲を描きました。
 
 - **太田木瓜 (`ota-mokko`).** Five lobes, curled bands and three-pointed petals from frame 28 of the 1892 crest book. 1892年の紋帳の28コマから、五つのふくらみと巻いた帯、三つに分かれた花びらを描きました。

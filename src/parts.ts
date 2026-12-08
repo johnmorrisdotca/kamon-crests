@@ -104,6 +104,7 @@ export const MOTIFS: readonly MotifTerm[] = [
   m("plant", t("sword-leaf", "Water plantain", "沢瀉", "おもだか", "omodaka", "A marsh plant with arrow-shaped leaves; warriors liked its name, which suggests \"face up\" in front of a foe.", "矢じり形の葉をつける水辺の草で、名が「面高」に通じることから武家に好まれました。")),
   m("plant", t("oak", "Oak", "柏", "かしわ", "kashiwa", "A tree whose long lobed leaves wrapped food offered to the gods.", "長く切れ込みのある葉の木で、その葉は神に供える食物を包むのに使われました。")),
   m("plant", t("bamboo-grass", "Bamboo grass", "笹", "ささ", "sasa", "Low bamboo with long narrow leaves, shown as a spray.", "細長い葉をつける丈の低い竹で、葉の房として描かれます。")),
+  m("plant", t("bamboo", "Bamboo", "竹", "たけ", "take", "A jointed bamboo stalk with sprays of narrow leaves.", "節のある竹の幹に、細い葉がまとまってつきます。")),
   m("plant", t("dianthus", "Pink (dianthus)", "撫子", "なでしこ", "nadeshiko", "A flower with five broad, finely toothed petals.", "細かい刻みのある幅広い花びらを五枚持つ花です。")),
   m("plant", t("china-pink", "China pink", "石竹", "せきちく", "sekichiku", "A flower with five sharply toothed petals around a round heart.", "縁にとがった刻みのある五枚の花びらが、丸い花芯を囲む花です。")),
   m("plant", t("tea-fruit", "Tea fruit", "茶の実", "ちゃのみ", "cha no mi", "A fruit with a rounded face and pointed leaves.", "丸い実と先のとがった葉を組み合わせます。")),

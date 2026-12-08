@@ -1032,7 +1032,7 @@
   {"frame": 37, "page": "L", "row": 2, "col": 3, "label": "切竹ささ", "name": "切竹笹", "reading": "きりたけざさ", "family": "笹", "labelConfidence": "sure", "ourId": null},
   {"frame": 37, "page": "L", "row": 2, "col": 4, "label": "丸に三ッささ", "name": "丸に三つ笹", "reading": "まるにみつささ", "family": "笹", "labelConfidence": "sure", "ourId": null},
   {"frame": 37, "page": "L", "row": 3, "col": 1, "label": "中ひらき枝さくら", "name": "中開き枝桜", "reading": "なかびらきえだざくら", "family": "桜", "labelConfidence": "sure", "ourId": null},
-  {"frame": 37, "page": "L", "row": 3, "col": 2, "label": "二本竹", "name": "二本竹", "reading": "にほんたけ", "family": "竹", "labelConfidence": "sure", "ourId": null},
+  {"frame": 37, "page": "L", "row": 3, "col": 2, "label": "二本竹", "name": "二本竹", "reading": "にほんたけ", "family": "竹", "labelConfidence": "sure", "ourId": "nihon-take"},
   {"frame": 37, "page": "L", "row": 3, "col": 3, "label": "丸に九まい笹くづし", "name": "丸に九枚笹崩し", "reading": "まるにくまいささくずし", "family": "笹", "labelConfidence": "sure", "ourId": null},
   {"frame": 37, "page": "L", "row": 3, "col": 4, "label": "ささひし", "name": "笹菱", "reading": "ささびし", "family": "笹", "labelConfidence": "sure", "ourId": null},
   {"frame": 37, "page": "L", "row": 4, "col": 1, "label": "たばねさくら", "name": "束ね桜", "reading": "たばねざくら", "family": "桜", "labelConfidence": "sure", "ourId": null},
