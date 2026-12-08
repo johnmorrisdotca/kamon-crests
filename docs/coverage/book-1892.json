@@ -699,7 +699,7 @@
   {"frame": 27, "page": "R", "row": 3, "col": 2, "label": "木下車", "name": "木下車", "reading": "きのしたぐるま", "family": "車", "labelConfidence": "likely", "ourId": "kinoshita-guruma"},
   {"frame": 27, "page": "R", "row": 3, "col": 3, "label": "花ぐるま", "name": "花車", "reading": "はなぐるま", "family": "車", "labelConfidence": "sure", "ourId": "hana-guruma"},
   {"frame": 27, "page": "R", "row": 3, "col": 4, "label": "御幣くも", "name": "御幣雲", "reading": "ごへいぐも", "family": "雲", "labelConfidence": "sure", "ourId": null},
-  {"frame": 27, "page": "R", "row": 4, "col": 1, "label": "やりちがひ打メ", "name": "槍違い打ち締め", "reading": "やりちがいうちしめ", "family": "槍", "labelConfidence": "likely", "ourId": null},
+  {"frame": 27, "page": "R", "row": 4, "col": 1, "label": "やりちがひ打メ", "name": "槍違い打ち締め", "reading": "やりちがいうちしめ", "family": "槍", "labelConfidence": "likely", "ourId": "yari-chigai-uchishime"},
   {"frame": 27, "page": "R", "row": 4, "col": 2, "label": "源氏車", "name": "源氏車", "reading": "げんじぐるま", "family": "車", "labelConfidence": "sure", "ourId": "genji-guruma"},
   {"frame": 27, "page": "R", "row": 4, "col": 3, "label": "八重くも", "name": "八重雲", "reading": "やえぐも", "family": "雲", "labelConfidence": "sure", "ourId": null},
   {"frame": 27, "page": "R", "row": 4, "col": 4, "label": "ともゑくも", "name": "巴雲", "reading": "ともえぐも", "family": "雲", "labelConfidence": "sure", "ourId": null},

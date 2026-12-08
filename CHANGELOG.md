@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **槍違い打ち締め (`yari-chigai-uchishime`)**, the crossed spears with curled heads, from frame 27 of the 1892 crest book. 1892年の紋帳の27コマから、先が巻いた二本の槍を交差させた紋を加えました。
+
 - **軍配団扇 (`gunbai-uchiwa`)**, the war fan with laced blades and tassels, from frame 26 of the 1892 crest book. 1892年の紋帳の26コマから、紐を通した二枚の刃と房のある軍配団扇を加えました。
 
 - **八幡鳩 (`hachiman-bato`).** A torii and two facing doves from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、鳥居と向かい合う鳩二羽を描きました。

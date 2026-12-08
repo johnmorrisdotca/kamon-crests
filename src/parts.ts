@@ -211,6 +211,7 @@ export const MOTIFS: readonly MotifTerm[] = [
   m("object", t("dharma-wheel", "Dharma wheel", "輪宝", "りんぽう", "rinpo", "A Buddhist wheel emblem with a hub, spokes and pointed terminals along its rim.", "軸と輻があり、輪の外にとがった飾りを並べる仏教の輪です。")),
   m("object", t("nail-puller", "Nail-puller", "釘抜", "くぎぬき", "kuginuki", "A carpenter's tool for drawing nails, shown as a square on its corner with a square hole.", "釘を抜く大工道具で、角で立てた正方形に四角い穴をあけた形で表されます。")),
   m("object", t("knot", "Knot", "結び", "むすび", "musubi", "A cord tied into a decorative knot, with loops and a weave of crossings where it passes over and under itself.", "ひもを飾りのために結んだ形です。輪と、上と下を交互に通る交わりでできています。")),
+  m("object", t("spear", "Spear", "槍", "やり", "yari", "A long-shafted weapon shown in a crossed heraldic form.", "長い柄の武具を、交差する紋の形で表します。")),
   m("object", t("axe", "Battle axe", "鉞", "まさかり", "masakari", "A warrior's axe with a broad curved blade on a long handle, shown as a pair crossed.", "長い柄に幅の広い曲がった刃をつけた、武士の斧です。二本を交差させて使います。")),
   m("object", t("helmet-horn", "Helmet horns", "鍬形", "くわがた", "kuwagata", "The pair of flat horns that stand up from the front of a warrior's helmet, drawn as a cup whose sides curl out into two points.", "武士のかぶとの前に立てる、平たい二本の角の飾りです。両わきが外へ反って先がとがった、器の形に描きます。")),
   m("sky", t("mountain-path", "Mountain path", "山道", "やまみち", "yamamichi", "A line of shallow rises and dips, like a path over low hills.", "低い山を越える道のように、浅い起伏が続く形です。")),
