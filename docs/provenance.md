@@ -2855,6 +2855,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 314 guides, 21 shapes, 414 steps.
 
+## Embracing palms · 抱き棕櫚 (`daki-shuro`)
+
+Six blades curve from the common foot of the left frond, with their rounded tips reaching successively lower. The right frond is its mirror. The short foot under each frond curves toward the middle, where a narrow parting keeps the two ends distinct.
+
+左の葉の根元から六つの裂片が弧を描いて伸び、丸い先は順に低くなります。右には同じ形を鏡写しに置きます。それぞれの短い根元は中央へ曲がり、細いすき間で左右を分けます。
+
+Note: The paired fronds surround a space shaped like a drop. Each frond has six separately measured blades. (左右の葉がしずく形の空間を囲みます。一枚の葉の六つの裂片は別々に測りました。)
+
+Measured: From frame 42, in crop pixels. The left tips are near y = 14, 57, 89, 123, 155 and 185. Their feet gather between crop x = 98 and x = 131 near y = 270–290. The print's outer tips differ by about 5 pixels in height and the left and right outer shoulders vary in width by up to about 7 pixels. The drawing uses the left profile on each side, mirrored about x = 175. The root beneath the fronds reaches y = 313 with a chosen 4-pixel parting at the centre. The drawing uses 0.608 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, left page, fourth row, third column from the right: だきしゆろ (左頁、四段目、右から三列目「だきしゆろ」); public domain (保護期間満了); read 2026-12-09.
+
+29 guides, 14 shapes, 67 steps.
+
 ## One cedar in a circle · 丸に一本杉 (`maru-ni-ippon-sugi`)
 
 Strike the ring and rule the trunk on its centre line. Fill the crown in mirrored arcs and leave the descending branch cuts white.

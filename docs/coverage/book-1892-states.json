@@ -6171,7 +6171,10 @@
       ]
     },
     "42-L-4-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "daki-shuro"
+      ]
     },
     "42-L-4-4": {
       "status": "held"
@@ -6707,8 +6710,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 908,
-      "missing": 308,
+      "drawn": 909,
+      "missing": 307,
       "held": 80
     },
     "frames": {
@@ -6936,8 +6939,8 @@
       },
       "42": {
         "cells": 32,
-        "drawn": 14,
-        "missing": 14,
+        "drawn": 15,
+        "missing": 13,
         "held": 4
       },
       "43": {
@@ -7406,8 +7409,8 @@
       },
       "42L": {
         "cells": 16,
-        "drawn": 7,
-        "missing": 5,
+        "drawn": 8,
+        "missing": 4,
         "held": 4
       },
       "43R": {

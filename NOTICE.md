@@ -1004,6 +1004,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 
 茄子切り (`nasu-kiri`) was measured from [frame 24 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/24) (right page, first row, fourth column from the right, なすびきり), read on 2026-12-09. 1892年の紋帳24コマ（右頁、一段目、右から四列目「なすびきり」）を2026年12月9日に読み、寸法を測りました。
 
+抱き棕櫚 (`daki-shuro`) was measured from [frame 42 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/42) (left page, fourth row, third column from the right, だきしゆろ), read on 2026-12-09. 1892年の紋帳42コマ（左頁、四段目、右から三列目「だきしゆろ」）を2026年12月9日に読み、寸法を測りました。
+
 花車雪輪 (`hanaguruma-yukiwa`) was measured from frame 41 of the 1892 crest book (left page, second row, first column from the right, 花ぐるまゆきわ).
 
 左二つ丁子巴 (`hidari-futatsu-choji-tomoe`) was measured from frame 12 of the 1892 crest book (right page, third row, second column from the right).

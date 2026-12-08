@@ -83,6 +83,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `daikon` about | 葉と先のとがった根で表す大根です。 | A long radish shown with its leafy crown and pointed root. |
 | term `eggplant` | 茄子 (なす) | Eggplant |
 | term `eggplant` about | 葉のようなへたと、巻いて伸びる枝のある茄子です。 | Eggplant fruit, with its leafy cap and curling shoots. |
+| term `palm` | 棕櫚 (しゅろ) | Palm |
+| term `palm` about | 根元から細長い裂片が出る棕櫚の葉です。 | A palm frond drawn as long, tapering blades from a common foot. |
 | term `dianthus` | 撫子 (なでしこ) | Pink (dianthus) |
 | term `dianthus` about | 細かい刻みのある幅広い花びらを五枚持つ花です。 | A flower with five broad, finely toothed petals. |
 | term `china-pink` | 石竹 (せきちく) | China pink |
@@ -432,6 +434,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `kohone` | 河骨 (こうほね) | Spatterdock (kōhone) |
 | family `sakura` | 桜 (さくら) | Cherry blossom |
 | family `sasa` | 笹 (ささ) | Bamboo grass |
+| family `shuro` | 棕櫚 (しゅろ) | Palm |
 | family `sugi` | 杉 (すぎ) | Cedar |
 | family `sumire` | 菫 (すみれ) | Violet |
 | family `sekichiku` | 石竹 (せきちく) | China pink |
@@ -1343,6 +1346,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yonezu-zasa` name | 米津笹 (よねづざさ) | Yonezu bamboo grass |
 | `yonezu-zasa` construction | 二羽の雀が九枚の笹の葉の下でくちばしを合わせます。段をなす風切羽を二重の輪の内側いっぱいに広げます。 | Two sparrows meet beak to beak beneath nine bamboo-grass blades. Their tiered flight feathers spread against the inner ring of a double border. |
 | `yonezu-zasa` source, place | 右頁、四段目、右から二列目「米津ささ」 | right page, fourth row, second column from the right: 米津ささ |
+| `daki-shuro` name | 抱き棕櫚 (だきしゅろ) | Embracing palms |
+| `daki-shuro` construction | 左の葉の根元から六つの裂片が弧を描いて伸び、丸い先は順に低くなります。右には同じ形を鏡写しに置きます。それぞれの短い根元は中央へ曲がり、細いすき間で左右を分けます。 | Six blades curve from the common foot of the left frond, with their rounded tips reaching successively lower. The right frond is its mirror. The short foot under each frond curves toward the middle, where a narrow parting keeps the two ends distinct. |
+| `daki-shuro` note | 左右の葉がしずく形の空間を囲みます。一枚の葉の六つの裂片は別々に測りました。 | The paired fronds surround a space shaped like a drop. Each frond has six separately measured blades. |
+| `daki-shuro` source, place | 左頁、四段目、右から三列目「だきしゆろ」 | left page, fourth row, third column from the right: だきしゆろ |
 | `maru-ni-ippon-sugi` name | 丸に一本杉 (まるにいっぽんすぎ) | One cedar in a circle |
 | `maru-ni-ippon-sugi` construction | 輪を打ち、中心線に幹を引きます。樹冠を左右反転した弧で塗り、斜め下へ伸びる枝の切れ込みを白く残します。 | Strike the ring and rule the trunk on its centre line. Fill the crown in mirrored arcs and leave the descending branch cuts white. |
 | `maru-ni-ippon-sugi` source, place | 左頁、一段目、右から一列目「丸ニ一本杉」（寸法を測り、コンパスと定規で描いたもの） | left page, row 1, first column from the right: 丸ニ一本杉 (measured, and drawn with compass and ruler) |

@@ -1,3 +1,4 @@
+import { dakiShuroBuild } from "./drawn/daki-shuro.ts";
 // Crests of living things: wisteria, gentian and bamboo grass, orange, butterfly, dragonfly, rabbit; and the nine stars.
 import { C0, CX, Path, R, circle, curveThrough, lens, polar } from "../construct/geo.ts";
 import { slit } from "../construct/motifs.ts";
@@ -379,4 +380,26 @@ export const maruNiSasaRindo = defineCrest({
     c.zoom((inner - RING_GAP) / R);
     sasaRindoBuild(c);
   },
+});
+
+export const dakiShuro = defineCrest({
+  id: "daki-shuro",
+  name: { en: "Embracing palms", ja: "抱き棕櫚" },
+  reading: "だきしゅろ",
+  romaji: "daki shuro",
+  frame: "none",
+  motifs: [{ motif: "palm", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["だきしゆろ", "抱棕櫚", "palm frond", "windmill palm"],
+  note: {
+    en: "The paired fronds surround a space shaped like a drop. Each frond has six separately measured blades.",
+    ja: "左右の葉がしずく形の空間を囲みます。一枚の葉の六つの裂片は別々に測りました。",
+  },
+  construction: {
+    en: "Six blades curve from the common foot of the left frond, with their rounded tips reaching successively lower. The right frond is its mirror. The short foot under each frond curves toward the middle, where a narrow parting keeps the two ends distinct.",
+    ja: "左の葉の根元から六つの裂片が弧を描いて伸び、丸い先は順に低くなります。右には同じ形を鏡写しに置きます。それぞれの短い根元は中央へ曲がり、細いすき間で左右を分けます。",
+  },
+  measured: "From frame 42, in crop pixels. The left tips are near y = 14, 57, 89, 123, 155 and 185. Their feet gather between crop x = 98 and x = 131 near y = 270–290. The print's outer tips differ by about 5 pixels in height and the left and right outer shoulders vary in width by up to about 7 pixels. The drawing uses the left profile on each side, mirrored about x = 175. The root beneath the fronds reaches y = 313 with a chosen 4-pixel parting at the centre. The drawing uses 0.608 page units per pixel.",
+  source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "left page, fourth row, third column from the right: だきしゆろ", ja: "左頁、四段目、右から三列目「だきしゆろ」" }, read: "2026-12-09", measured: true },
+  build: dakiShuroBuild,
 });
