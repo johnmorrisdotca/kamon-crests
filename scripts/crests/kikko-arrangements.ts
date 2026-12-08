@@ -1,7 +1,7 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import * as drawn from "./drawn/kikko-arrangements.ts";
 import { cell } from "./kaku-meyui.ts";
-import { defineCrest } from "./util.ts";
+import { defineCrest, fam } from "./util.ts";
 
 export const mitsuKikkoKuzushi = defineCrest({
   id: "mitsu-kikko-kuzushi",
@@ -46,7 +46,11 @@ export const kikkoHanabishiCircle = defineCrest({
   romaji: "kikkō hanabishi",
   frame: "hexagon",
   motifs: [{ motif: "flower-lozenge", count: 1, arrangement: "single" }],
-  families: [],
+  families: [fam("Endo", "遠藤", "えんどう")],
+  familySources: [
+    { en: "Endo (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 653",
+      ja: "遠藤（平氏良文流） — 沼田頼輔『日本紋章学』653コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/653" },
+  ],
   aliases: ["亀甲花びし"],
   construction: {
     en: "Rule one point-up hexagonal band. Strike a circular line inside it and set the four matching petals of the flower lozenge inside the circle.",

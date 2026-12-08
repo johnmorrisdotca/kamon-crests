@@ -3,7 +3,7 @@ import { R } from "../construct/geo.ts";
 import { dakiOmodakaBuild } from "./drawn/daki-omodaka.ts";
 import { dakiawaseOmodakaBuild, nagatoOmodakaBuild } from "./drawn/omodaka.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
-import { defineCrest } from "./util.ts";
+import { defineCrest, fam } from "./util.ts";
 
 export const dakiawaseOmodaka = defineCrest({
   id: "dakiawase-omodaka",
@@ -46,7 +46,20 @@ export const dakiOmodaka = defineCrest({
   romaji: "daki omodaka",
   frame: "none",
   motifs: [{ motif: "sword-leaf", count: 2, arrangement: "facing" }],
-  families: [],
+  families: [
+    fam("Ando", "安藤", "あんどう"),
+    fam("Kinoshita", "木下", "きのした"),
+    fam("Sakai", "酒井", "さかい"),
+    fam("Shimizu", "清水", "しみず"),
+    fam("Harada", "原田", "はらだ"),
+    fam("Murata", "村田", "むらた"),
+  ],
+  familySources: [
+    { en: "Ando (Seiwa Genji branch) · Sakai (Seiwa Genji, Yoshiie line, branch related to the Matsudaira) · Shimizu (Seiwa Genji branch) · Murata (Uda Genji, Sasaki branch) — Numata, Japanese Heraldry, frame 322",
+      ja: "安藤（清和源氏支流）、酒井（清和源氏義家流松平別流）、清水（清和源氏支流）、村田（宇多源氏佐々木支流） — 沼田頼輔『日本紋章学』322コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/322" },
+    { en: "Kinoshita (Toyotomi clan) · Harada (Ōkura clan) — Numata, Japanese Heraldry, frame 323",
+      ja: "木下（豊臣氏）、原田（大蔵氏） — 沼田頼輔『日本紋章学』323コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/323" },
+  ],
   aliases: ["だき沢瀉", "抱き澤瀉"],
   source: { ...SHINSEN_MONCHO, frame: 14, place: { en: "right page, fourth row, second column from the right: だき沢瀉 (measured, and drawn with compass and ruler)", ja: "右頁、四段目、右から二列目「だき沢瀉」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-05", measured: true },
   measured:

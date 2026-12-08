@@ -1,5 +1,9 @@
 import { namiNiTsubameBuild } from "./drawn/nami-ni-tsubame.ts";
+import { hooBuild } from "./drawn/hoo.ts";
+import { niwaHiyodoriBuild } from "./drawn/niwa-hiyodori.ts";
+import { tomariTakaBuild } from "./drawn/tomari-taka.ts";
 // Crests of birds: the wild goose, the plover, the crane and the sparrow.
+import { namiNiChidoriBuild } from "./drawn/nami-ni-chidori.ts";
 import { R } from "../construct/geo.ts";
 import { chidoriBuild } from "./drawn/chidori.ts";
 import { hachimanBatoBuild } from "./drawn/hachiman-bato.ts";
@@ -168,4 +172,92 @@ export const namiNiTsubame = defineCrest({
   measured: "Frame 23, in crop pixels. The upper eyes lie near (239, 98) and (281, 111). The rear bird opens its beak at x = 308. The fifth drop is centred at (163, 88); its tail ends at y = 103. Foam cuts are 4 pixels wide. The scale is 0.597 page units per pixel; bird overlaps leave 1.8–2.1 units of clearance.",
   source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, first row, third column from the right, indexed as 浪につばめ", ja: "左頁、一段目、右から三列目（目録では「浪につばめ」）" }, read: "2026-12-09", measured: true },
   build: namiNiTsubameBuild,
+});
+
+export const namiNiChidori = defineCrest({
+  id: "nami-ni-chidori",
+  name: { en: "Plovers in waves", ja: "浪に千鳥" },
+  reading: "なみにちどり",
+  romaji: "nami ni chidori",
+  frame: "none",
+  motifs: [{ motif: "plover", count: 3, arrangement: "triangle" }, { motif: "wave", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["波に千鳥", "plover over waves", "plover", "chidori"],
+  note: {
+    en: "Three plovers fly among rolling waves. Each bird keeps its pose from the book.",
+    ja: "巻き上がる波の間を千鳥が三羽飛びます。それぞれの向きと姿は紋帳の図に合わせました。",
+  },
+  construction: {
+    en: "Set the small bird at the top and the two larger birds on opposing diagonals. Strike the wave crests, inner curls and shoreward sweeps as separate arcs, then leave white around the birds and their eyes.",
+    ja: "上に小さい千鳥を置き、下に大きな二羽を向きを変えて置きます。波頭と内側の巻き、下の長い波を弧で描き、千鳥のまわりと目を白く抜きます。",
+  },
+  measured: "From frame 23 in crop pixels. The wave field spans about 320 pixels. The eye positions are (165, 29), (85, 171) and (212, 203), with their sizes equalised to a 3.6-pixel radius. The scrolls follow separate arc measurements from the cell with a common 4.4-pixel weight. One crop pixel is 0.57 page units.",
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, first row, second column from the right: 浪に千鳥", ja: "左頁、一段目、右から二列目「浪に千鳥」" }, read: "2026-12-09", measured: true },
+  build: namiNiChidoriBuild,
+});
+
+export const hoo = defineCrest({
+  id: "hoo",
+  name: { en: "Phoenix", ja: "鳳凰" },
+  reading: "ほうおう",
+  romaji: "hōō",
+  frame: "none",
+  motifs: [{ motif: "phoenix", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["houou", "hoo", "hou-ou", "phoenix bird"],
+  note: {
+    en: "The four long plumes on each side are made exactly symmetric. The tuft by the neck, the barbs of the plumes and the breast are simplified.",
+    ja: "左右四枚ずつの長い羽は、きっちり左右対称にしました。首のわきの羽と羽の細かい筋、胸は簡単にしてあります。",
+  },
+  construction: {
+    en: "Four tall curved plumes on each side cradle a right-facing head and its comb. Close to the head the smaller feather ends overlap the two lower fans. The head's eye, its raised curl and the breast are retained as three separate details. The shallow cuts in the breast follow the arc of each row, and the lower fans keep the print's flattening at left and lifted tips at right.",
+    ja: "左右四枚ずつの長く曲がる羽が、右向きの頭ととさかを囲みます。頭の近くでは短い羽が下の翼に重なります。目、目の上の巻き、胸をそれぞれ描き分けます。胸の細い切れ込みは段ごとの弧に沿わせ、下の翼は左の平らな先と右の上がった先を残します。",
+  },
+  measured: "Frame 10, in crop pixels. The upper pair of tips lie about 11 and 19 pixels either side of x = 171, with the next tips about 31 and 26 pixels from it. Four upward feather paths were read from the left side, with tips in crop rows 17, 38, 61 and 80. The opposing train is their mirror (rule 16): the left side is taken as the intent because the print's right plumes are the more irregular. In the print the first tips lie 11 right and 19 left of x = 171, so the right tip moves 8 pixels (about 4.9 units), and the second tips lie about 26 and 31 pixels out, so the right moves 5 pixels; the third and fourth tips are also set to the left side's positions. The print's right plumes are broader with herringbone barbs and are drawn as narrow blades with ladder ribs, and the tuft and hatched crescent at the left of the neck are drawn as one small blob. The shoulder feathers and the head are filled over the lower fans without a white gap. The left lower fan's ends run from crop (35, 201) to (121, 294) and the right from about (308, 197) to (224, 292). Their side contours are measured separately and their uneven spacing is kept as printed; nothing in the fans was made equal. The eye is centred near (183, 172); its gap reaches 9.2 pixels and its dark centre 5.2. The adjacent curl is regularised to a 9-pixel circle, and the breast and feather cuts are 2.1–4.2 pixels wide. The bands of breast cuts keep the five discernible rows. The drawing uses 0.61 page units per pixel.",
+  source: { ...SHINSEN_MONCHO, frame: 10, place: { en: "left page, first row, first column from the right: 鳳凰", ja: "左頁、一段目、右から一列目「鳳凰」" }, read: "2026-12-09", measured: true },
+  build: hooBuild,
+});
+
+export const niwaHiyodori = defineCrest({
+  id: "niwa-hiyodori",
+  name: { en: "Two bulbuls", ja: "二羽鵯" },
+  reading: "にわひよどり",
+  romaji: "niwa hiyodori",
+  frame: "none",
+  motifs: [{ motif: "bulbul", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["二ひきひよとり", "二羽ひよどり", "ひよどり", "hiyodori", "bulbul"],
+  note: {
+    en: "The birds turn toward each other with their heads at different heights. The left bird's head tuft is left out.",
+    ja: "二羽は頭の高さを変えて向き合います。左の鳥の頭の冠羽は描いていません。",
+  },
+  construction: {
+    en: "The left bird holds its neck upright and lifts one foot. The right bird stretches its neck, showing a small crest on its head and an open tail. The print also gives the left bird a head tuft, which is not drawn. Each wing has bands and feather divisions measured separately from its part of the cell.",
+    ja: "左の鳥は首を立てて片足を上げます。右の鳥は首を伸ばし、小さな冠羽と開いた尾を見せます。左の鳥にも紋帳では冠羽がありますが、描いていません。翼の横筋と羽の分かれ目は、左右の鳥それぞれについて別々に測りました。",
+  },
+  measured: "From frame 44, in crop pixels. The upright bird's head reaches y = 23 and its beak reaches x = 172. The bird at the right has its beak at (174, 152) and its tail reaches x = 335. The intervening space and the unequal positions of each bird's feet were kept. The two birds are not repeats and nothing was made equal: the band and tail-bar widths of 3.2 to 5.0 pixels are as measured. The print's wing hatching (about 7 to 8 fine lines against 4 broad bands here), the open beaks, the left bird's head tuft and the toed feet are simplified or left out. The printed counter is ひき, and the catalogue reads 二羽 as にわ. The drawing uses 0.503 units per pixel, with most ruled and arced bands 3.2–5.0 crop pixels wide.",
+  source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, fourth row, fourth column from the right: 二ひきひよとり", ja: "右頁、四段目、右から四列目「二ひきひよとり」" }, read: "2026-12-09", measured: true },
+  build: niwaHiyodoriBuild,
+});
+
+export const tomariTaka = defineCrest({
+  id: "tomari-taka",
+  name: { en: "Perched hawk", ja: "止まり鷹" },
+  reading: "とまりたか",
+  romaji: "tomari taka",
+  frame: "none",
+  motifs: [{ motif: "hawk", count: 1, arrangement: "single" }, { motif: "perch", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["とまりたか", "鷹", "たか", "taka", "hawk"],
+  note: {
+    en: "The hawk leans over a perch with its wings unevenly raised. Two cords loop below the perch.",
+    ja: "鷹は翼を違う高さに広げて止まり木の上で身をかがめます。その下にひもが垂れます。",
+  },
+  construction: {
+    en: "One pointed wing rises at the left and the wider fan opens to the right. The small feathers keep the print's rows, each with a common size. The hooked beak and small eye sit in a white cheek. Loops of cord hang below the perch and two knots at its right end.",
+    ja: "左には先のとがった翼が上がり、右には幅広い羽が扇状に開きます。小さな羽は紋帳の段のとおりに並べ、どれも同じ大きさにします。白い頬の中に曲がったくちばしと小さな目を置きます。止まり木の下にひもが垂れ、右端に二つの結び目があります。",
+  },
+  measured: "From frame 21, in crop pixels. The upright wing reaches about (144, 17); the rounded right fan runs from (170, 104) to about x = 348. The eye is near (194, 183). The perch is about x = 52–294 at y = 195–211, and the upright continues to y = 323. The back feathers follow the print's rows, with the body's small arcs set to a 7-pixel radius and the wing's to 6, and their placement left as printed (about an 18-pixel pitch, not made exact, so rows are uneven by up to 4 pixels). The wing and fan interiors are reduced to solid black with a few white cuts where the print is densely textured, the body shows about six rows where the print shows seven or eight, the cord loops are thin where the print has a heavy band, and the beak and brow are simplified. The drawing uses 0.547 units per pixel.",
+  source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "right page, third row, fourth column from the right: とまりたか", ja: "右頁、三段目、右から四列目「とまりたか」" }, read: "2026-12-09", measured: true },
+  build: tomariTakaBuild,
 });

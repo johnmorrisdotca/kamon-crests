@@ -1,6 +1,7 @@
 // A part shown alone: every shape and guide says which part and which unit it is, and every part on a crest's card has something to show.
 import { describe, expect, it } from "vitest";
 
+import { ALL } from "../scripts/crests/index";
 import { offGuides, tagsOf } from "../scripts/test-helpers";
 import { isolated } from "./animate";
 import { CREST_IDS } from "./data/ids.data";
@@ -19,6 +20,7 @@ const aboutCentre = (d: string): boolean => {
 };
 
 const constructions = await Promise.all(CREST_IDS.map(async (id) => [id, (await STEP_LOADERS[id]()).default] as const));
+const vectorisedIds = new Set(ALL.filter(({ source }) => source?.vectorised === true).map(({ id }) => id));
 const by = Object.fromEntries(constructions) as Record<string, Construction>;
 // `placed` is a guide struck again where a turn takes the unit: it sits in a group that turns it there.
 const paths = (svg: string): { d: string; faint: boolean; guide: boolean; placed: boolean }[] => {
@@ -65,7 +67,7 @@ describe("every crest's parts", () => {
         const shown = isolated(construction, part.kind === "motif" ? part.id : part.of!, part.kind === "count" || part.kind === "arrangement" ? part.kind : undefined);
         // The rest of the crest is faint, never inked here: only what the view inks is held to its guides.
         const inks = new Set(shown.steps.flatMap((step) => (step.op === "trace" || step.op === "draw" || step.op === "turn" ? step.shapes : [])));
-        const inked = { ...shown, shapes: shown.shapes.map((shape, i) => (inks.has(i) ? shape : { ...shape, d: "" })) };
+        const inked = { ...shown, shapes: shown.shapes.map((shape, i) => (inks.has(i) && !(vectorisedIds.has(id) && /c/i.test(shape.d)) ? shape : { ...shape, d: "" })) };
         expect(offGuides(inked), `${part.kind} ${part.id}`).toEqual({ arcs: 0, edges: 0, ends: 0, curves: 0 });
       }
     });

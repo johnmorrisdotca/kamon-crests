@@ -5,7 +5,7 @@ order: 11
 description: How to draw a missing crest from the public-domain 1892 book and send it as a pull request: the rules, the sheet, the prompts and what to expect.
 ---
 
-The crest books list <!-- count:book-names -->2,660<!-- /count --> crests, and Kamon Crests has drawn only a small part of them (the [coverage page](https://johnmorrisdotca.github.io/kamon-crests/coverage/) has the count). The rest are waiting. If you would like to draw some, this page tells you how, what we expect, and what happens after you send it.
+The crest books list <!-- count:book-names -->2,659<!-- /count --> crests, and Kamon Crests has drawn only a small part of them (the [coverage page](https://johnmorrisdotca.github.io/kamon-crests/coverage/) has the count). The rest are waiting. If you would like to draw some, this page tells you how, what we expect, and what happens after you send it.
 
 You do not need to read Japanese or be a programmer to start: most people work with an AI coding agent, and this page gives you the prompts. What you do need is patience with detail. A crest is checked line by line against a book printed in 1892, and only a crest that a stranger would take for the book's is merged.
 
@@ -45,7 +45,7 @@ Why so strict: one traced crest can force every user of the package to change li
 
 [docs/construction-rules.md](../construction-rules.md) is every rule a crest is drawn by, each with the test that holds it or a note that it is checked on the sheet. Read it in full before you start, and have your agent read it too. The main ones:
 
-- A crest is circles of whole-number widths on grid points (or placed touching circles already struck) and ruled lines, cut and joined with `scripts/construct/compass.ts`. No Bézier curves, no strokes.
+- A compass construction uses circles of whole-number widths on grid points or touching circles already struck, with ruled lines cut and joined in `scripts/construct/compass.ts`. Organic contours may be vectorised from their own 1892 cell and cleaned, with exact repeats where the design repeats.
 - A white line is a gap between two fills, never something drawn on top.
 - The white gap between two inked pieces is measured from the middle of one printed line to the middle of the next: each piece owns its printed line up to the line's middle.
 - The guides are struck first, then the shapes in the order they would be inked, because the animation is made from that order.

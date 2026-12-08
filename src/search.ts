@@ -1,6 +1,6 @@
 // The entry @johnmorrisdotca/kamon-crests/search: find crests by their parts, their names, their families and who uses them.
 
-import { COUNT_WORDS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, RING_WORDS, SEARCH_ALIASES } from "./data/search.data.js";
+import { COUNT_WORDS, FAMILY_SEARCH_TERMS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, RING_WORDS, SEARCH_ALIASES } from "./data/search.data.js";
 import { MANIFEST, MOTIF_FAMILIES, motifFamily } from "./manifest.js";
 import type { CrestOrigin, CrestRecord, CrestStats, MotifFamily } from "./manifest.js";
 import type { MotifUse } from "./manifest.types.js";
@@ -91,6 +91,7 @@ const COUNTS: CrestCount[] = ["score", "meter", "grade", "circles", "lines", "ar
 type SearchText = ReturnType<typeof searchText>;
 type SearchField = ReturnType<typeof searchField>;
 const searchAliases: Readonly<Record<string, string[]>> = SEARCH_ALIASES;
+const familyAliases: Readonly<Record<string, { en: readonly string[]; ja: readonly string[] }>> = FAMILY_SEARCH_TERMS;
 const motifAliases: Readonly<Record<string, { en: string[]; ja: string }>> = MOTIF_SEARCH_TERMS;
 const motifKinds = new Map(MOTIFS.map(({ id, kind }) => [id, kind]));
 const EXACT_NAME = 100;
@@ -126,6 +127,7 @@ const namedArrangements = NAMED_ARRANGEMENTS.map((arrangement) => ({ arrangement
 const familyFields = ({ id, ja, reading, en }: MotifFamily): SearchField[] => [
   searchField(id, true), searchField(ja), searchField(reading),
   ...en.split(/[()]/).filter((part) => part.trim() !== "").map((part) => searchField(part)),
+  ...[...(familyAliases[id]?.en ?? []), ...(familyAliases[id]?.ja ?? [])].map((name) => searchField(name)),
 ];
 
 const INDEX = new WeakMap<CrestRecord, ReturnType<typeof indexRecord>>();
