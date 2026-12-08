@@ -1,3 +1,4 @@
+import { hooBuild } from "./drawn/hoo.ts";
 // Crests of birds: the wild goose, the plover, the crane and the sparrow.
 import { R } from "../construct/geo.ts";
 import { chidoriBuild } from "./drawn/chidori.ts";
@@ -122,4 +123,26 @@ export const fukuraSuzume = defineCrest({
   build(c) {
     suzumeBuild(c, "sparrow", R);
   },
+});
+
+export const hoo = defineCrest({
+  id: "hoo",
+  name: { en: "Phoenix", ja: "鳳凰" },
+  reading: "ほうおう",
+  romaji: "hōō",
+  frame: "none",
+  motifs: [{ motif: "phoenix", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["houou", "hoo", "hou-ou", "phoenix bird", "ほうおう"],
+  note: {
+    en: "The long feathers above the head are paired. The head and lower wings keep their separate profiles.",
+    ja: "頭の上の長い羽を左右対称にそろえました。頭と下の翼はそれぞれの形を残しています。",
+  },
+  construction: {
+    en: "Four tall curved plumes on each side cradle a right-facing head and its comb. Close to the head the smaller feather ends overlap the two lower fans. The head's eye, its raised curl and the breast are retained as three separate details. The shallow cuts in the breast follow the arc of each row, and the lower fans keep the print's flattening at left and lifted tips at right.",
+    ja: "左右四枚ずつの長く曲がる羽が、右向きの頭ととさかを囲みます。頭の近くでは短い羽が下の翼に重なります。目、目の上の巻き、胸をそれぞれ描き分けます。胸の細い切れ込みは段ごとの弧に沿わせ、下の翼は左の平らな先と右の上がった先を残します。",
+  },
+  measured: "Frame 10, in crop pixels. The upper pair of tips lie about 11 and 19 pixels either side of x = 171, with the next tips about 31 and 26 pixels from it. Four upward feather paths were read from the left side, with tips in crop rows 17, 38, 61 and 80. The opposing train is their mirror, tightened from the irregular outlines in the print. The left lower fan's ends run from crop (35, 201) to (121, 294) and the right from about (308, 197) to (224, 292). Their side contours are measured separately. The eye is centred near (183, 172); its gap reaches 9.2 pixels and its dark centre 5.2. The adjacent curl is regularised to a 9-pixel circle, and the breast and feather cuts are 2.1–4.2 pixels wide. The bands of breast cuts keep the five discernible rows. The drawing uses 0.61 page units per pixel.",
+  source: { ...SHINSEN_MONCHO, frame: 10, place: { en: "left page, first row, first column from the right: 鳳凰", ja: "左頁、一段目、右から一列目「鳳凰」" }, read: "2026-12-09", measured: true },
+  build: hooBuild,
 });

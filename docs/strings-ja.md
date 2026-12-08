@@ -171,6 +171,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `plover` about | ふっくらと丸く、飛ぶ姿に描く、浜辺の小さな鳥です。波と組み合わせることが多く、名前は「千取り」に通じます。 | A small round shore bird, shown plump and in flight; it is drawn with waves, and its name sounds like a thousand catches. |
 | term `crane` | 鶴 (つる) | Crane |
 | term `crane` about | 千年生きるといわれる丹頂鶴です。長生きとめでたさのしるしで、翼を上げて丸い形にした姿でよく描きます。 | The red-crowned crane, said to live a thousand years; a sign of long life and good fortune, most often shown with its wings raised into a circle. |
+| term `phoenix` | 鳳凰 (ほうおう) | Phoenix |
+| term `phoenix` about | 頭にとさかがあり、長い羽を持つ伝説の鳥です。 | A legendary bird with a crested head and long feathers. |
 | term `tomoe` | 巴 (ともえ) | Tomoe |
 | term `tomoe` about | 丸い頭と尾を持つ勾玉形の渦で、数や向き（左・右）で呼び分けられます。 | A comma-shaped swirl, a round head and a tail; there are many, and they turn left or right. |
 | term `hawk-feather` | 鷹の羽 (たかのは) | Hawk feather |
@@ -456,6 +458,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `tsuno` | 角 (つの) | Horn |
 | family `tsuru` | 鶴 (つる) | Crane |
 | family `tonbo` | 蜻蛉 (とんぼ) | Dragonfly |
+| family `hoo` | 鳳凰 (ほうおう) | Phoenix |
 | family `inazuma` | 稲妻 (いなずま) | Lightning |
 | family `kumo` | 雲 (くも) | Cloud |
 | family `kuyo` | 九曜 (くよう) | Nine luminaries |
@@ -2069,6 +2072,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tonbo` name | 蜻蛉 (とんぼ) | Dragonfly |
 | `tonbo` construction | 中心線上に細長い胴を置き、丸い頭をつけ、左右に長い翅を二対、広げます。下の翅はやや短くします。 | A long body on the centre line, a round head, and two pairs of long wings spread across it, the lower pair a little shorter. |
 | `tonbo` variant source | 1892年の紋帳に、この紋そのものの図はありません。「と」の頁（11コマ、右頁）にも、ほかに調べた頁にも、とんぼはありません。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: there is no dragonfly on the と pages (frame 11, right page) nor on any other page looked through. Its proportions are not recorded as measured from the book. |
+| `hoo` name | 鳳凰 (ほうおう) | Phoenix |
+| `hoo` construction | 左右四枚ずつの長く曲がる羽が、右向きの頭ととさかを囲みます。頭の近くでは短い羽が下の翼に重なります。目、目の上の巻き、胸をそれぞれ描き分けます。胸の細い切れ込みは段ごとの弧に沿わせ、下の翼は左の平らな先と右の上がった先を残します。 | Four tall curved plumes on each side cradle a right-facing head and its comb. Close to the head the smaller feather ends overlap the two lower fans. The head's eye, its raised curl and the breast are retained as three separate details. The shallow cuts in the breast follow the arc of each row, and the lower fans keep the print's flattening at left and lifted tips at right. |
+| `hoo` note | 頭の上の長い羽を左右対称にそろえました。頭と下の翼はそれぞれの形を残しています。 | The long feathers above the head are paired. The head and lower wings keep their separate profiles. |
+| `hoo` source, place | 左頁、一段目、右から一列目「鳳凰」 | left page, first row, first column from the right: 鳳凰 |
 | `mitsu-inazuma` name | 三つ稲妻 (みついなづま) | Three lightning spirals |
 | `mitsu-inazuma` construction | 正六角形を、三つの面が中心に集まる立方体の形に描きます。六角形の角は、外円の上でコンパスを12時から時計回りに進めて印をつけます。縁は、5ずつ離した二つの六角形の間の帯で、面を分ける三本の線は、中心から一つおきの角へ引きます。どの面にも、幅5の四角い渦を入れます。渦の帯は面の二つの辺に沿って走り、一つの辺から始まって三回曲がり、短いかぎ形で終わります。上の面の渦を先に作図し、あとの二つは3分の1回転と3分の2回転まわった位置に、その場で作図します。 | A regular hexagon drawn as a cube, its three faces round the middle. The hexagon's corners are marked by stepping the compass round the outer circle from the top; its rim is the band between two hexagons 5 apart, and the three edges that part the faces run from the middle to every second corner. Each face holds a square spiral, a band 5 wide whose runs lie along the face's two edges, that starts on one edge and turns in three turns to a short hook. The spiral of the top face is built in full and the other two where they stand, a third and two thirds of a turn round. |
 | `mitsu-inazuma` source, place | 左頁、三段目の右から三つめ「三ッいなづま」（寸法を測り、コンパスと定規で描いたもの） | left page, third row, third cell from the right: 三ッいなづま (measured, and drawn with compass and ruler) |

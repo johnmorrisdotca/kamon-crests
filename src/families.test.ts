@@ -312,6 +312,7 @@ describe("a search for a family", () => {
   it.each([
     ["gunbai-uchiwa", ["軍配", "ぐんばい", "gunbai", "war fan"]],
     ["wari-daikon", ["大根", "だいこん", "daikon", "radish"]],
+    ["hoo", ["鳳凰", "ほうおう", "hōō", "hoo", "houou", "phoenix"]],
   ])("finds %s by the family's kanji, kana, romaji and English name", (id, words) => {
     for (const word of words) {
       expect(findCrests({ text: word }).some((record) => record.id === id), word).toBe(true);

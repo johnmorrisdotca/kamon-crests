@@ -809,7 +809,10 @@
       "status": "missing"
     },
     "10-L-1-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hoo"
+      ]
     },
     "10-L-1-2": {
       "status": "drawn",
@@ -6686,8 +6689,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 901,
-      "missing": 315,
+      "drawn": 902,
+      "missing": 314,
       "held": 80
     },
     "frames": {
@@ -6723,8 +6726,8 @@
       },
       "10": {
         "cells": 32,
-        "drawn": 26,
-        "missing": 6,
+        "drawn": 27,
+        "missing": 5,
         "held": 0
       },
       "11": {
@@ -7001,8 +7004,8 @@
       },
       "10L": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 5,
+        "drawn": 12,
+        "missing": 4,
         "held": 0
       },
       "11R": {
