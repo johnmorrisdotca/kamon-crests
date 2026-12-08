@@ -30,6 +30,9 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **Surname crest coverage for 216 common spellings.** The catalogue links documented house use to existing drawings. The [coverage notes](docs/coverage/surnames.md) list sourced forms awaiting drawings and gaps in the evidence. 日本で多い216の名字表記を対象に、資料で確認できる家紋を収録済みの図に結びつけ、作図待ちの紋と出典未確認の名字を記録しました。
+
+
 - **りょうの木瓜 (`ryo-no-mokko`).** Three caps on a circular band and three inward-pointing tongues, drawn from frame 14. 14コマから、輪に重なる三つのふくらみと、内を向く三つの舌形を描きました。
 
 - **四つ蔓柏 (`yotsu-tsuru-gashiwa`).** Four veined oak leaves and eight curled stems from frame 16. 16コマから、葉脈のある四枚の柏と巻いた八本の蔓を描きました。

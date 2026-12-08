@@ -31,12 +31,18 @@ export const kenHanabishi = defineCrest({
   romaji: "ken hanabishi",
   frame: "none",
   motifs: [{ motif: "flower-lozenge", count: 1, arrangement: "single" }, { motif: "sword", count: 4, arrangement: "radial" }],
-  families: [fam("Takahashi", "高橋", "たかはし"), fam("Nakano", "中野", "なかの")],
+  families: [
+    fam("Takahashi", "高橋", "たかはし"), fam("Nakano", "中野", "なかの"),
+    fam("Kawakami", "川上", "かわかみ"),
+    fam("Noda", "野田", "のだ"),
+  ],
   familySources: [
     { en: "Nakano (Seiwa Genji, Tameyoshi line) — Numata, Japanese Heraldry, frame 652",
       ja: "中野（清和源氏為義流） — 沼田頼輔『日本紋章学』652コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/652" },
     { en: "Takahashi (Takahashi clan) — Numata, Japanese Heraldry, frame 654",
       ja: "高橋（高橋氏） — 沼田頼輔『日本紋章学』654コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/654" },
+    { en: "Kawakami · Noda — Japanese Heraldry (1926), frame 654",
+      ja: "川上、野田 — 『日本紋章学』（1926年）654コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/654" },
   ],
   aliases: ["sword hanabishi", "ken hanabishi"],
   construction: {
