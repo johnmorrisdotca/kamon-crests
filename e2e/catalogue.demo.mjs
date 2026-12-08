@@ -267,7 +267,7 @@ test("keeps the parts under a Parts button: closed to begin with, opened by a pr
   await expect(page.getByTestId("parts-row")).toBeHidden();
   await expect(page.getByTestId("part-about")).toBeHidden();
   // The keyboard reaches it and shows where it is.
-  await page.keyboard.press("Shift");
+  await page.keyboard.press("Tab");
   await toggle.focus();
   expect(await toggle.evaluate((node) => getComputedStyle(node).outlineStyle)).not.toBe("none");
   await page.keyboard.press("Enter");
