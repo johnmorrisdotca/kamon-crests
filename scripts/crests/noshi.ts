@@ -5,6 +5,28 @@ import { noshiNoMaruBuild } from "./drawn/noshi-no-maru.ts";
 import { defineCrest } from "./util.ts";
 import { tabaneNoshiBuild } from "./drawn/tabane-noshi.ts";
 import { hitotsuNoshiBuild } from "./drawn/hitotsu-noshi.ts";
+import { musubiNoshiBuild } from "./drawn/musubi-noshi.ts";
+
+export const musubiNoshi = defineCrest({
+  id: "musubi-noshi",
+  name: { en: "Knotted noshi", ja: "結び熨斗" },
+  reading: "むすびのし",
+  romaji: "musubi noshi",
+  frame: "none",
+  motifs: [{ motif: "noshi", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["むすびのし"],
+  construction: {
+    en: "Folded noshi strips follow the round outline and turn in toward the middle with cut ends. The two striped wraps cross the courses at the foot. The print is about 305 pixels wide and 300 high. Its top fold reaches about 150 pixels above the centre, and the wraps run up to opposite sides at different angles. The drawing keeps the separately measured hooked ends and wrap angles and uses a 151-pixel layout radius scaled to 96 units. The white seams are 3.6 print pixels wide, with each wrap divided into three even runs. The middle remains inked where the folds' lines stop without meeting.",
+    ja: "熨斗の帯が丸い外形に沿い、切った先を内へ折り返します。下では縞のある二本の帯が、その上を斜めに横切ります。紋帳の図は幅約305ピクセル、高さ約300ピクセルで、上の折り目の先は中心の約150ピクセル上にあり、下の二本の帯は異なる角度で左右へ上がります。折り返しの先と帯の角度はそれぞれ測り、外形の半径151ピクセルを96に縮めます。白いすき間は原寸の3.6ピクセルとし、下の帯は三等分します。中央で折り目の線がつながらずに止まる所は、黒を残します。",
+  },
+  note: {
+    en: "The print's two wraps cross at different angles. Each is divided into three equal runs.",
+    ja: "紋帳の下の帯は角度が異なります。それぞれを三等分しました。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "right page, first row, fourth column from the right: むすびのし", ja: "右頁、一段目、右から四列目「むすびのし」" }, read: "2026-12-08", measured: true },
+  build: musubiNoshiBuild,
+});
 
 export const mitsuTabaneNoshi = defineCrest({
   id: "mitsu-tabane-noshi",

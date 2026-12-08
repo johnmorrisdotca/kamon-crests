@@ -658,7 +658,7 @@
   {"frame": 26, "page": "R", "row": 1, "col": 1, "label": "細ワニ二本うちは", "name": "細輪に二本団扇", "reading": "ほそわににほんうちわ", "family": "団扇", "labelConfidence": "sure", "ourId": null},
   {"frame": 26, "page": "R", "row": 1, "col": 2, "label": "棕櫚うちは", "name": "棕櫚団扇", "reading": "しゅろうちわ", "family": "団扇", "labelConfidence": "sure", "ourId": null},
   {"frame": 26, "page": "R", "row": 1, "col": 3, "label": "三ッうちは", "name": "三つ団扇", "reading": "みつうちわ", "family": "団扇", "labelConfidence": "sure", "ourId": null},
-  {"frame": 26, "page": "R", "row": 1, "col": 4, "label": "むすびのし", "name": "結び熨斗", "reading": "むすびのし", "family": "熨斗", "labelConfidence": "sure", "ourId": null},
+  {"frame": 26, "page": "R", "row": 1, "col": 4, "label": "むすびのし", "name": "結び熨斗", "reading": "むすびのし", "family": "熨斗", "labelConfidence": "sure", "ourId": "musubi-noshi"},
   {"frame": 26, "page": "R", "row": 2, "col": 1, "label": "三ッけん唐うちは", "name": "三つ剣唐団扇", "reading": "みつけんからうちわ", "family": "団扇", "labelConfidence": "sure", "ourId": null},
   {"frame": 26, "page": "R", "row": 2, "col": 2, "label": "羽うちは", "name": "羽団扇", "reading": "はうちわ", "family": "団扇", "labelConfidence": "sure", "ourId": null},
   {"frame": 26, "page": "R", "row": 2, "col": 3, "label": "手あそびうちは", "name": "手遊び団扇", "reading": "てあそびうちわ", "family": "団扇", "labelConfidence": "sure", "ourId": null},

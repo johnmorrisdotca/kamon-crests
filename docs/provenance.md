@@ -8401,6 +8401,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 98 guides, 1 shapes, 118 steps.
 
+## Knotted noshi · 結び熨斗 (`musubi-noshi`)
+
+Folded noshi strips follow the round outline and turn in toward the middle with cut ends. The two striped wraps cross the courses at the foot. The print is about 305 pixels wide and 300 high. Its top fold reaches about 150 pixels above the centre, and the wraps run up to opposite sides at different angles. The drawing keeps the separately measured hooked ends and wrap angles and uses a 151-pixel layout radius scaled to 96 units. The white seams are 3.6 print pixels wide, with each wrap divided into three even runs. The middle remains inked where the folds' lines stop without meeting.
+
+熨斗の帯が丸い外形に沿い、切った先を内へ折り返します。下では縞のある二本の帯が、その上を斜めに横切ります。紋帳の図は幅約305ピクセル、高さ約300ピクセルで、上の折り目の先は中心の約150ピクセル上にあり、下の二本の帯は異なる角度で左右へ上がります。折り返しの先と帯の角度はそれぞれ測り、外形の半径151ピクセルを96に縮めます。白いすき間は原寸の3.6ピクセルとし、下の帯は三等分します。中央で折り目の線がつながらずに止まる所は、黒を残します。
+
+Note: The print's two wraps cross at different angles. Each is divided into three equal runs. (紋帳の下の帯は角度が異なります。それぞれを三等分しました。)
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, right page, first row, fourth column from the right: むすびのし (右頁、一段目、右から四列目「むすびのし」); public domain (保護期間満了); read 2026-12-08.
+
+179 guides, 1 shapes, 257 steps.
+
 ## Butterfly of folded paper · 熨斗蝶 (`noshi-cho`)
 
 Strike the curved sides of the paper strips, with an angled cut at the wide ends. Set their narrower ends at the knot and curl the cords behind them. Let two short tails leave the knot below.

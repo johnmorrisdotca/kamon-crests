@@ -3378,7 +3378,10 @@
       ]
     },
     "26-R-1-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "musubi-noshi"
+      ]
     },
     "26-R-2-1": {
       "status": "drawn",
@@ -6677,8 +6680,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 898,
-      "missing": 317,
+      "drawn": 899,
+      "missing": 316,
       "held": 81
     },
     "frames": {
@@ -6810,8 +6813,8 @@
       },
       "26": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 5,
+        "drawn": 26,
+        "missing": 4,
         "held": 2
       },
       "27": {
@@ -7178,8 +7181,8 @@
       },
       "26R": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 3,
+        "drawn": 13,
+        "missing": 2,
         "held": 1
       },
       "26L": {
