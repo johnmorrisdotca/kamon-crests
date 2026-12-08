@@ -7,6 +7,7 @@
 // shapes that are that unit turned are held against the guides turned the same way.
 import { describe, expect, it } from "vitest";
 
+import { ALL } from "../scripts/crests/index";
 import { Path } from "../scripts/construct/geo";
 import { clockOf, notFullLength, offGuides, piecesOf, unanchored, unstruck } from "../scripts/test-helpers";
 import { CREST_IDS } from "./data/ids.data";
@@ -110,6 +111,13 @@ describe("the compact path writer", () => {
   });
 });
 
+const vectorisedIds = new Set(ALL.filter(({ source }) => source?.vectorised === true).map(({ id }) => id));
+
+// A vectorised organic contour has no compass supports. Keep checking any constructed parts of the same crest.
+const compassParts = (id: string, construction: (typeof constructions)[number][1]) => vectorisedIds.has(id)
+  ? { ...construction, shapes: construction.shapes.map((shape) => /c/i.test(shape.d) ? { ...shape, d: "" } : shape) }
+  : construction;
+
 const faults = (construction: (typeof constructions)[number][1]): string[] => {
   const found = new Set<string>();
   for (const shape of construction.shapes) {
@@ -131,11 +139,15 @@ describe("compass and ruler", () => {
       });
       continue;
     }
-    it(`${id} is fills outlined in arcs and ruled lines only`, () => {
-      expect(faults(construction), id).toEqual([]);
+    it(`${id} has fills with ${vectorisedIds.has(id) ? "book contours and constructed parts" : "outlines in arcs and ruled lines only"}`, () => {
+      if (vectorisedIds.has(id)) {
+        expect(construction.shapes.some(({ d }) => /c/i.test(d)), id).toBe(true);
+        expect(construction.shapes.every(({ kind }) => kind === "fill"), id).toBe(true);
+      }
+      expect(faults(compassParts(id, construction)), id).toEqual([]);
     });
     it(`${id} takes every arc from a circle struck in full, and every straight edge from a ruled line`, () => {
-      expect(unstruck(construction), id).toMatchObject({ arcs: 0, lines: 0, bare: 0 });
+      expect(unstruck(compassParts(id, construction)), id).toMatchObject({ arcs: 0, lines: 0, bare: 0 });
     });
   }
 
@@ -146,7 +158,7 @@ describe("compass and ruler", () => {
 
     if (construction.redrawing !== true) {
       it(`${id} inks only along what is struck before its own ink: every arc on a circle, every straight edge on a ruled line, between two crossings`, () => {
-        expect(offGuides(construction), id).toEqual({ arcs: 0, edges: 0, ends: 0, curves: 0 });
+        expect(offGuides(compassParts(id, construction)), id).toEqual({ arcs: 0, edges: 0, ends: 0, curves: 0 });
       });
 
       it(`${id} rules every line full length, from edge to edge of the outer guide circle${id in SQUARE ? `, but for ${SQUARE[id]} that cross the square it stands in` : ""}`, () => {

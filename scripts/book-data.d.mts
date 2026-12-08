@@ -5,7 +5,14 @@ type Cell = Location & { label: string | null; name: string | null; reading: str
 type State = { status: "drawn" | "missing" | "held"; crestIds?: string[] };
 type States = { cells: Record<string, State>; counts: unknown };
 
-export function writeBookStates(catalogue: readonly { id: string; no: number; source?: BookSource; origin: "book" | "variant" }[]): { index: Cell[]; states: States };
+type Catalogue = readonly { id: string; no: number; source?: BookSource; origin: "book" | "variant" }[];
+type Links = { cells: Map<string, string[]>; unmatched: string[]; shared: [string, string[]][] };
+
+export function bookLinks(index: readonly Cell[], catalogue: Catalogue): Links;
+
+export function bookIndexText(index: readonly Cell[], catalogue: Catalogue): { linked: Cell[]; text: string };
+
+export function writeBookStates(catalogue: Catalogue): { index: Cell[]; states: States; links: Links };
 
 export function bookData(
   index: readonly Cell[],

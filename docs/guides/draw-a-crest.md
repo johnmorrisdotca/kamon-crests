@@ -45,7 +45,7 @@ Why so strict: one traced crest can force every user of the package to change li
 
 [docs/construction-rules.md](../construction-rules.md) is every rule a crest is drawn by, each with the test that holds it or a note that it is checked on the sheet. Read it in full before you start, and have your agent read it too. The main ones:
 
-- A crest is circles of whole-number widths on grid points (or placed touching circles already struck) and ruled lines, cut and joined with `scripts/construct/compass.ts`. No Bézier curves, no strokes.
+- A compass construction uses circles of whole-number widths on grid points or touching circles already struck, with ruled lines cut and joined in `scripts/construct/compass.ts`. Organic contours may be vectorised from their own 1892 cell and cleaned, with exact repeats where the design repeats.
 - A white line is a gap between two fills, never something drawn on top.
 - The white gap between two inked pieces is measured from the middle of one printed line to the middle of the next: each piece owns its printed line up to the line's middle.
 - The guides are struck first, then the shapes in the order they would be inked, because the animation is made from that order.

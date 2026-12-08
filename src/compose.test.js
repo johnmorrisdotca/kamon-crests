@@ -197,7 +197,10 @@ describe("composing", () => {
     { frame: "ring-thin", arrangement: "radial", count: 7 },
   ];
 
-  it.each([...units])("draws %s in the page with struck guides in six arrangements", (motif, one) => {
+  // A vectorised book contour has curves no circle struck, so it is composed as drawn and has no struck guides to check.
+  const struckUnits = [...units].filter(([, one]) => !unitConstructions.get(one.id).shapes.some(({ d }) => /c/i.test(d)));
+
+  it.each(struckUnits)("draws %s in the page with struck guides in six arrangements", (motif, one) => {
     const unit = unitConstructions.get(one.id);
     for (const combo of COMBOS) {
       const made = compose({ unit, ...combo }, TOOLS);

@@ -31,7 +31,9 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `hirado-kaji` | 7407 | many fine details |
 | `mitsu-gashiwa` | 11757 | scalloped leaves with fine veins cut out: many curves |
 | `imo-kashiwa` | 6174 | many fine details |
+| `kashiwa-tomoe` | 7938 | many fine details |
 | `tsuru-gashiwa` | 8496 | scalloped leaves with fine veins cut out: many curves |
+| `yotsu-tsuru-gashiwa` | 8976 | scalloped leaves with fine veins cut out: many curves |
 | `maru-ni-mitsu-gashiwa` | 11895 | scalloped leaves with fine veins cut out: many curves |
 | `kikko-ni-mitsu-gashiwa` | 11949 | scalloped leaves with fine veins cut out: many curves |
 | `hosowa-ni-imo-kashiwa` | 6314 | many fine details |
@@ -73,17 +75,20 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `yonezu-zasa` | 21447 | many fine details |
 | `maru-ni-nihon-sugi` | 7009 | many fine details |
 | `maru-ni-sanbon-sugi` | 10647 | many fine details |
+| `wari-daikon` | 21682 | many fine details |
 | `nihon-take` | 7448 | many fine details |
 | `mitsu-yose-cha-no-mi` | 7433 | many fine details |
 | `itsutsu-cha-no-mi` | 10541 | many fine details |
 | `itowa-ni-mitsu-ken-cha-no-mi` | 6626 | many fine details |
 | `yatsu-choji` | 6198 | many fine details |
 | `kokonotsu-choji` | 6903 | many fine details |
+| `nasu-kiri` | 8572 | scalloped leaves with fine veins cut out: many curves |
 | `nadeshiko-no-maru` | 6346 | many fine details |
 | `maru-ni-nadeshiko` | 6157 | many fine details |
 | `eda-maru-nanten` | 17393 | many fine details |
 | `eda-nanten` | 12580 | many fine details |
 | `daki-nanten` | 20294 | many fine details |
+| `daki-basho` | 12466 | many fine details |
 | `itsutsu-renge` | 12486 | many fine details |
 | `sagari-fuji` | 6560 | many fine details |
 | `maru-ni-sagari-fuji` | 6654 | many fine details |
@@ -105,12 +110,17 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `yamabuki-no-maru` | 8329 | many fine details |
 | `ran-no-eda` | 8033 | many fine details |
 | `ran-no-maru` | 10203 | many fine details |
+| `ise-ebi` | 12329 | many fine details |
 | `mitsu-kumiawase-itayagai` | 12449 | many fine details |
 | `kabuto-gai` | 10906 | many fine details |
 | `mukai-itayagai` | 9153 | many fine details |
 | `yotsu-itayagai` | 11829 | many fine details |
 | `kawari-kame-no-maru` | 13853 | many fine details |
+| `tomari-taka` | 13054 | many fine details |
+| `daki-iri-takanoha` | 9987 | many fine details |
+| `geishu-takanoha` | 12640 | many fine details |
 | `yatsu-takanoha` | 7115 | many fine details |
+| `nami-ni-chidori` | 23765 | many fine details |
 | `agehacho` | 8770 | many fine details |
 | `bizen-cho` | 7681 | many fine details |
 | `fusen-cho` | 9636 | many fine details |
@@ -124,8 +134,15 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `fusen-cho-bishi` | 11198 | many fine details |
 | `joge-no-musubicho` | 13612 | many fine details |
 | `mitsu-hana-cho` | 8771 | many fine details |
+| `nami-ni-tsubame` | 10471 | many fine details |
 | `tsuru-no-maru` | 18228 | many fine details |
 | `tobi-zuru` | 14511 | many fine details |
+| `niwa-hiyodori` | 7060 | many fine details |
+| `hoo` | 13364 | many fine details |
+| `amaryo-no-maru` | 13290 | many fine details |
+| `ryu-no-maru` | 21200 | many fine details |
+| `ryu-no-maru-frame-13` | 16250 | many fine details |
+| `irechigai-amaryo` | 9511 | many fine details |
 | `mitsu-tsuna-ikari` | 10023 | many fine details |
 | `kuwana-uchiwa` | 9253 | many fine details |
 | `mitsu-ken-kara-uchiwa` | 6218 | many fine details |
@@ -133,10 +150,13 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `hako-ogi` | 12027 | many fine details |
 | `ogi-cho` | 7243 | many fine details |
 | `akita-hana-ogi` | 9383 | many fine details |
+| `hoshi-kabuto` | 11084 | many fine details |
+| `gunbai-uchiwa` | 9294 | many fine details |
 | `chuwa-ni-tachi-fukuro` | 16688 | many fine details |
 | `yatsu-yaguruma` | 7033 | many fine details |
 | `maru-ni-yatsu-yaguruma` | 7073 | many fine details |
 | `mitsu-yuiwata` | 6569 | many fine details |
+| `fusen-ryo` | 18053 | many fine details |
 | `karakusa-wa` | 8607 | many fine details |
 
 ## Worth knowing
@@ -154,6 +174,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 - The element is now held to 17 KB (it is 16.4 KB): `invert="on"` cuts the crest out of a disc of its colour, which took it past 15 KB.
 - The element is now held to 18 KB (it is 17.7 KB), and `/animate` to 55 KB (it is 54.0 KB): the captions and part names in eight languages add their words to the built entries.
 - `/animate` is now held to 61 KB for the separate centreline strokes and their compass settings. Each crest still ships the same finished SVG.
+- A crest's `/steps/<id>` module is now held to 62 KB, up from 50 KB: each white line is its own centreline stroke with its own step, which added about 14 KB to the two crests with the most white lines: `nami-ni-chidori` is 59.6 KB (it was about 45) and `wari-daikon` 56.9 KB (it was about 42). Every other crest is under 46 KB. Each crest still ships the same finished SVG.
 - The manifest is held to 4 KB and 850 bytes a crest, down from 1,350: a record no longer carries its `construction` text (English and Japanese, 54% of the records' field data), which now loads with the crest's steps through `crestConstruction(id)`, so no page that lists, searches or sorts the crests pays for it. The manifest fell from 164,515 to 96,371 bytes, about 775 bytes a crest, so the 850 leaves about 10% of headroom.
 - A crest's `/steps/<id>` module is held to 50 KB, up from 48 KB: it now also holds the crest's construction text, up to about 1.4 KB, and the largest (`agehacho`) went from about 48.6 KB to 50.0 KB. The text rides in the steps module, not in a chunk of its own, because the card already loads the steps, and a second table of loaders would have added to `/load` for every crest.
 - A crest's `/steps/<id>` module stays held to 50 KB, and its guides are now written in short form when that is smaller: a circle as its centre, radius, width number, part and unit (its path follows, since every circle is struck from its top), a line as its path, part and unit, and the steps left to `stepsOf` when they are the ones it lays out. Each module opens into exactly the construction it was written from, which the build checks, so no crest looks or plays differently. The largest fell from 49.9 KB (`kiku-no-eda`) to 39.0 KB, and all of them together from 11.3 MB to 7.4 MB.

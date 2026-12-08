@@ -351,7 +351,7 @@ interface Arc {
   to: number;
 }
 
-/** The arcs of a shape's path data, as the package writes it: a move, then relative lines and arcs. */
+/** The compass arcs of a shape's path data. Organic curves advance the pen without a compass arm. */
 export const arcsOf = (d: string): Arc[] => {
   const tokens = d.match(/[a-z]|-?\d*\.?\d+/gi) ?? [];
   const arcs: Arc[] = [];
@@ -363,7 +363,12 @@ export const arcsOf = (d: string): Arc[] => {
     if (k === "z") [nx, ny] = [sx, sy];
     else if (k === "h") nx += take();
     else if (k === "v") ny += take();
-    else {
+    else if (k === "c") {
+      const [ax, ay, bx, by, dx, dy] = [take(), take(), take(), take(), take(), take()];
+      length += Math.hypot(ax, ay) + Math.hypot(bx - ax, by - ay) + Math.hypot(dx - bx, dy - by);
+      [x, y] = [x + dx, y + dy];
+      continue;
+    } else {
       if (k === "a") [r, , , large, sweep] = [take(), take(), take(), take(), take()];
       [nx, ny] = [x + take(), y + take()];
     }

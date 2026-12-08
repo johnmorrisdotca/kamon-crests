@@ -14,7 +14,7 @@ import { ALL } from "./crests/index.ts";
 import { CHAPTERS, FAMILIES, placeAll } from "./crests/families.ts";
 import { NUMBERS } from "./crests/numbers.ts";
 import { RENAMED } from "./crests/renamed.ts";
-import { COUNT_WORDS, DESCRIBED_PARTS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, OLD_KANJI, RING_WORDS, STOP_WORDS } from "./crests/search-terms.ts";
+import { COUNT_WORDS, DESCRIBED_PARTS, FAMILY_SEARCH_TERMS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, OLD_KANJI, RING_WORDS, STOP_WORDS } from "./crests/search-terms.ts";
 import { USED_BY } from "./crests/used-by.ts";
 import { BUDGET_BYTES, CEILING_BYTES } from "./data-config.ts";
 import { writeCountDocuments } from "./display-counts.mjs";
@@ -48,9 +48,13 @@ const built = ALL.map((def) => {
   const made = make(def, (parts) => {
     if (parts.size > 0) libraryUsage.push({ id: def.id, name: def.name, parts });
   });
-  // Still traced: a stroke, or a curve that is not an arc. Such a crest has no construction to show yet, so it gives its finished
-  // shapes only: no guides and no steps.
-  const redrawing = made.shapes.some((shape) => shape.kind !== "fill" || /[^MmLlHhVvAaZz\d\s.,-]/.test(shape.d));
+  // Older outlines awaiting a compass rebuild have no steps. Organic outlines drawn from a cited period-book cell
+  // keep their layout guides and ink steps.
+  const vectorised = def.source?.vectorised === true;
+  if (vectorised && (def.source?.measured || def.source?.compared || made.shapes.some((shape) => shape.kind !== "fill"))) {
+    problems.push(`${def.id}: a vectorised book drawing must consist of fills drawn from its own cell`);
+  }
+  const redrawing = !vectorised && made.shapes.some((shape) => shape.kind !== "fill" || /[^MmLlHhVvAaZz\d\s.,-]/.test(shape.d));
   const construction = redrawing ? { ...made, guides: [], steps: [], redrawing: true as const } : made;
   const allowed = new Set([...def.motifs.map((use) => use.motif), ...(def.frame === "none" ? [] : ["frame"])]);
   for (const shape of construction.shapes) if (!allowed.has(shape.part)) problems.push(`${def.id}: a shape belongs to ${shape.part}, which the crest does not list`);
@@ -179,7 +183,9 @@ export { svg };
   lines.push(`| ${numbers[def.id]} | \`${def.id}\`${def.variantSource === undefined ? "" : " *variant*"} | ${def.name.ja} | ${def.name.en} | ${place.family} | ${place.variantKind} | ${def.frame} | ${def.motifs.map((use) => `${use.motif} ×${use.count}`).join(", ")} | ${bytesOf(svg)} |`);
 }
 
-const { index: bookIndex, states: bookStates } = writeBookStates(built.map(({ def }) => ({ id: def.id, no: numbers[def.id], source: def.source, origin: def.variantSource === undefined ? "book" : "variant" })));
+const { index: bookIndex, states: bookStates, links: bookLinks } = writeBookStates(built.map(({ def }) => ({ id: def.id, no: numbers[def.id], source: def.source, origin: def.variantSource === undefined ? "book" : "variant" })));
+if (bookLinks.unmatched.length > 0) throw new Error(`Crests from the book whose source is not a cell of the index: ${bookLinks.unmatched.join(", ")}`);
+console.log(`book index: ${bookLinks.cells.size} cells linked to ${[...bookLinks.cells.values()].flat().length} crests from the book; ${bookLinks.shared.length} cells cited by more than one.`);
 writeCountDocuments(records, MOTIFS);
 
 const ids = built.map(({ def }) => def.id);
@@ -270,6 +276,7 @@ ${over.map(({ def, svg }) => `| \`${def.id}\` | ${bytesOf(svg)} | ${def.id.inclu
 - The element is now held to 17 KB (it is 16.4 KB): \`invert="on"\` cuts the crest out of a disc of its colour, which took it past 15 KB.
 - The element is now held to 18 KB (it is 17.7 KB), and \`/animate\` to 55 KB (it is 54.0 KB): the captions and part names in eight languages add their words to the built entries.
 - \`/animate\` is now held to 61 KB for the separate centreline strokes and their compass settings. Each crest still ships the same finished SVG.
+- A crest's \`/steps/<id>\` module is now held to 62 KB, up from 50 KB: each white line is its own centreline stroke with its own step, which added about 14 KB to the two crests with the most white lines: \`nami-ni-chidori\` is 59.6 KB (it was about 45) and \`wari-daikon\` 56.9 KB (it was about 42). Every other crest is under 46 KB. Each crest still ships the same finished SVG.
 - The manifest is held to 4 KB and 850 bytes a crest, down from 1,350: a record no longer carries its \`construction\` text (English and Japanese, 54% of the records' field data), which now loads with the crest's steps through \`crestConstruction(id)\`, so no page that lists, searches or sorts the crests pays for it. The manifest fell from 164,515 to 96,371 bytes, about 775 bytes a crest, so the 850 leaves about 10% of headroom.
 - A crest's \`/steps/<id>\` module is held to 50 KB, up from 48 KB: it now also holds the crest's construction text, up to about 1.4 KB, and the largest (\`agehacho\`) went from about 48.6 KB to 50.0 KB. The text rides in the steps module, not in a chunk of its own, because the card already loads the steps, and a second table of loaders would have added to \`/load\` for every crest.
 - A crest's \`/steps/<id>\` module stays held to 50 KB, and its guides are now written in short form when that is smaller: a circle as its centre, radius, width number, part and unit (its path follows, since every circle is struck from its top), a line as its path, part and unit, and the steps left to \`stepsOf\` when they are the ones it lays out. Each module opens into exactly the construction it was written from, which the build checks, so no crest looks or plays differently. The largest fell from 49.9 KB (\`kiku-no-eda\`) to 39.0 KB, and all of them together from 11.3 MB to 7.4 MB.
@@ -308,7 +315,7 @@ the crest's diameter, 0.087 at the median; the white between ring and motif is 0
 the motif reaches 0.77 to 0.80 of the outer radius. So a medium ring is 16.8 on the 192 of the layout circle, the white inside it 3.5,
 and a ringed motif is drawn to the ring's inside less that white. A thin ring is a thirtieth of the diameter.
 
-${built.map(({ def, construction }) => `## ${def.name.en} \u00b7 ${def.name.ja} (\`${def.id}\`)\n\n${def.construction.en}\n\n${def.construction.ja}\n\n${def.note === undefined ? "" : `Note: ${def.note.en} (${def.note.ja})\n\n`}${def.measured === undefined ? "" : `${def.source?.compared === true ? "Compared" : "Measured"}: ${def.measured}\n\n`}${def.source === undefined ? "" : `${def.source.compared === true ? "Compared with" : def.source.measured === true ? "Measured from" : "Drawn from"} ${def.source.title} (${def.source.titleEn}), [NDL ${def.source.url.split("/").pop()}](${def.source.url}), frame ${def.source.frame}, ${def.source.place.en} (${def.source.place.ja}); public domain (保護期間満了); read ${def.source.read}.\n\n`}${def.variantSource === undefined ? "" : `Variant: ${def.variantSource.en} (${def.variantSource.ja})\n\n`}${construction.guides.length} guides, ${construction.shapes.length} shapes, ${construction.steps.length} steps.`).join("\n\n")}
+${built.map(({ def, construction }) => `## ${def.name.en} \u00b7 ${def.name.ja} (\`${def.id}\`)\n\n${def.construction.en}\n\n${def.construction.ja}\n\n${def.note === undefined ? "" : `Note: ${def.note.en} (${def.note.ja})\n\n`}${def.measured === undefined ? "" : `${def.source?.compared === true ? "Compared" : "Measured"}: ${def.measured}\n\n`}${def.source === undefined ? "" : `${def.source.compared === true ? "Compared with" : def.source.measured === true ? "Measured from" : "Drawn from"} ${def.source.title} (${def.source.titleEn}), [NDL ${def.source.url.split("/").pop()}](${def.source.url}), frame ${def.source.frame}, ${def.source.place.en} (${def.source.place.ja}); public domain (保護期間満了); read ${def.source.read}.\n\n`}${def.variantSource === undefined ? "" : `Variant: ${def.variantSource.en} (${def.variantSource.ja})\n\n`}${(def.familySources ?? []).map(({ en, ja, url }) => `- Family use / 使用の記録 — ${en} / ${ja} ([Source / 出典](${url}))\n`).join("")}${def.familySources === undefined ? "" : "\n"}${construction.guides.length} guides, ${construction.shapes.length} shapes, ${construction.steps.length} steps.`).join("\n\n")}
 `,
 );
 
@@ -316,12 +323,13 @@ ${built.map(({ def, construction }) => `## ${def.name.en} \u00b7 ${def.name.ja} 
 const ja: string[] = [];
 const row = (where: string, jaText: string, enText: string): void => void ja.push(`| ${where} | ${jaText.replace(/\|/g, "\\|")} | ${enText.replace(/\|/g, "\\|")} |`);
 const searchAliases = Object.fromEntries(built.flatMap(({ def }) => def.searchAliases === undefined ? [] : [[def.id, def.searchAliases.flatMap(({ en, ja }) => [en, ja])]]));
-writeFileSync("src/data/search.data.ts", HEADER + Object.entries({ COUNT_WORDS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, OLD_KANJI, RING_WORDS, STOP_WORDS, SEARCH_ALIASES: searchAliases })
+writeFileSync("src/data/search.data.ts", HEADER + Object.entries({ COUNT_WORDS, FAMILY_SEARCH_TERMS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, OLD_KANJI, RING_WORDS, STOP_WORDS, SEARCH_ALIASES: searchAliases })
   .map(([name, value]) => `export const ${name} = ${JSON.stringify(value)};`)
   .join("\n") + "\n");
 for (const [old, current] of Object.entries(OLD_KANJI)) row("search: old and current kanji", `${old} / ${current}`, "Old / current character form");
 for (const [en, ...readings] of COUNT_WORDS) row("search: count", readings.join(" / "), en);
 row("search: ring frame", RING_WORDS.ja.join(" / "), RING_WORDS.en.join(" / "));
+for (const [id, alias] of Object.entries(FAMILY_SEARCH_TERMS)) row(`search: family \`${id}\``, alias.ja.join(" / "), alias.en.join(" / "));
 for (const [id, alias] of Object.entries(MOTIF_SEARCH_TERMS)) row(`search: motif \`${id}\``, alias.ja, alias.en.join(" / "));
 for (const one of [...NAMED_ARRANGEMENTS, ...DESCRIBED_PARTS]) row(`search: \`${one.id}\``, `${one.ja} (${one.reading})`, one.en);
 
@@ -386,6 +394,7 @@ for (const { def } of built) {
   if (def.source !== undefined) row(`\`${def.id}\` source, place`, def.source.place.ja, def.source.place.en);
   if (def.variantSource !== undefined) row(`\`${def.id}\` variant source`, def.variantSource.ja, def.variantSource.en);
   for (const family of def.families) row(`\`${def.id}\` family`, `${family.ja}${family.reading === undefined ? "" : ` (${family.reading})`}`, family.en);
+  for (const source of def.familySources ?? []) row(`\`${def.id}\` family source`, source.ja, source.en);
   for (const user of USED_BY[def.id] ?? []) {
     row(`\`${def.id}\` used by`, user.name.ja, user.name.en);
     row(`\`${def.id}\` used by, note`, user.note.ja, user.note.en);

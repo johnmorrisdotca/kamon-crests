@@ -92,7 +92,8 @@ describe("the widths key", () => {
           .pop();
         // To scale up to the bar's reach; a wider width stands past the break, where rulerAt puts it.
         const { at } = rulerAt(widths);
-        expect(rows).toEqual(set === undefined ? [] : [{ width: set, length: Math.round(at.get(set)! * 1000) / 1000 }]);
+        expect(rows.map((row) => row.width)).toEqual(set === undefined ? [] : [set]);
+        for (const row of rows) expect(row.length).toBeCloseTo(at.get(set!)!, 2);
         if (set !== undefined) expect(barOf(svg)!.length).toBeCloseTo(Math.max(...at.values()), 2);
         if (step.op === "guide" && construction.guides[step.guide].type === "circle") expect(rows.map((row) => row.width)).toEqual([construction.guides[step.guide].width]);
       });

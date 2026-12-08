@@ -189,9 +189,9 @@ test("step(n) holds the drawing with steps 0 to n done, from the empty page to t
   const unit = await shown(crest);
   await crest.evaluate((e, n) => e.step(n), turn);
   expect(await crest.locator("svg > path").count()).toBe(unit + steps[turn].shapes.length);
-  // The turn strikes the leaf's circles and lines again at each of the two other places.
-  expect(await crest.locator("svg > g[transform]").count()).toBe(2);
-  expect(await crest.locator("svg > g[transform] > path").count()).toBeGreaterThan(guides);
+  // The turn strikes the leaf's circles and lines again at the first of the two other places; the next turn does the second.
+  expect(await crest.locator("svg > g[transform]").count()).toBe(1);
+  expect(await crest.locator("svg > g[transform] > path").count()).toBeGreaterThan(guides / 2);
   // Past the end is the finished crest: the guides rubbed out.
   expect(await crest.evaluate((e) => e.step(999))).toBe(steps.length - 1);
   expect(await crest.evaluate((e) => [e.at, e.paused])).toEqual([steps.length - 1, true]);
@@ -311,7 +311,8 @@ test("isolate(part) shows one part alone, held still, and clear() shows the whol
   // One leaf of the three, then the turn as the next step.
   await crest.evaluate((e) => e.isolate("hollyhock", "count"));
   expect(await look()).toMatchObject({ full: (whole.full - 1) / 3, faint: 1 });
-  await crest.evaluate((e) => e.step(e.at + 1));
+  // Each other leaf is built in its own steps: its outline turned in, its white lines ruled, then its fill.
+  for (let n = 0; n < 40 && (await look()).full < whole.full - 1; n += 1) await crest.evaluate((e) => e.step(e.at + 1));
   expect(await look()).toMatchObject({ full: whole.full - 1, faint: 1 });
   // The lines of the arrangement after the leaf's own guides: three full lines, each a place's line and a mirror line, more than the count shows.
   await crest.evaluate((e) => e.isolate("hollyhock", "count"));

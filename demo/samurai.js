@@ -1,5 +1,5 @@
 // The Samurai tab uses its own cards and the same crest dialog as the catalogue.
-import { manifest } from "./dist/manifest.js";
+import { MANIFEST, manifest } from "./dist/manifest.js";
 
 export function mountSamurai({ say, ja, onOpen, preview }) {
   const people = JSON.parse(document.getElementById("samurai-data").textContent);
@@ -49,9 +49,16 @@ export function mountSamurai({ say, ja, onOpen, preview }) {
     return node;
   };
 
-  const foldName = (text) => text.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const foldName = (text) => text.normalize("NFKC")
+    .replace(/[ァ-ヶ]/g, (kana) => String.fromCharCode(kana.charCodeAt(0) - 0x60))
+    .normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   return {
     ids: new Set(people.flatMap(({ crests }) => crests)),
+    surnameCrests(text) {
+      const name = foldName(text.trim());
+      return name === "" ? [] : MANIFEST.filter(({ families }) => families.some(({ en, ja, reading }) =>
+        [en, en.split(" (", 1)[0], ja, reading ?? ""].some((spelling) => foldName(spelling) === name))).map(({ id }) => id);
+    },
     named(text) {
       const words = foldName(text.trim()).split(/[\s-]+/).filter(Boolean);
       if (words.length === 0) return [];
@@ -60,14 +67,18 @@ export function mountSamurai({ say, ja, onOpen, preview }) {
         return words.every((word) => names.includes(word));
       });
     },
-    render(found, named, showWanted) {
-      const cards = (named.length > 0 ? named : people).flatMap((one) => {
+    render(found, named, showWanted, surnameCrests) {
+      const surnameTiles = surnameCrests.filter((id) => found.has(id) && !named.some((one) => one.crests.includes(id))).map(crestTile);
+      document.getElementById("samurai-surname").hidden = surnameTiles.length === 0;
+      document.getElementById("samurai-surname-crests").replaceChildren(...surnameTiles);
+      const selected = named.length > 0 ? named : surnameCrests.length > 0 ? [] : people;
+      const cards = selected.flatMap((one) => {
         const crests = one.crests.filter((id) => found.has(id));
         const wanted = showWanted ? one.wanted : [];
         return crests.length > 0 || wanted.length > 0 ? [card(one, crests, wanted)] : [];
       });
       document.getElementById("samurai").replaceChildren(...cards);
-      return cards.length > 0;
+      return cards.length > 0 || surnameTiles.length > 0;
     },
   };
 }

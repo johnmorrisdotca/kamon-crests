@@ -6,6 +6,7 @@ import { cell } from "./kaku-meyui.ts";
 import { mokkoBuild } from "./drawn/leafy.ts";
 import { fourLobedMokko, hottaMokkoBuild, kenMokkoBuild, tachiMokkoBuild } from "./drawn/mokko.ts";
 import { otaMokkoBuild } from "./drawn/ota-mokko.ts";
+import { ryoNoMokkoBuild } from "./drawn/ryo-no-mokko.ts";
 import { defineCrest, fam } from "./util.ts";
 
 export const otaMokko = defineCrest({
@@ -37,7 +38,35 @@ export const mokko = defineCrest({
   romaji: "mokkō",
   frame: "none",
   motifs: [{ motif: "quince-lobes", count: 4, arrangement: "radial" }, { motif: "karahana", count: 1, arrangement: "single" }],
-  families: [],
+  families: [
+    fam("Ueno", "上野", "うえの"),
+    fam("Ogawa", "小川", "おがわ"),
+    fam("Kaneko", "金子", "かねこ"),
+    fam("Kudo", "工藤", "くどう"),
+    fam("Goto", "後藤", "ごとう"),
+    fam("Shibata", "柴田", "しばた"),
+    fam("Takagi", "高木", "たかぎ"),
+    fam("Takada", "高田", "たかだ"),
+    fam("Takeuchi", "竹内", "たけうち"),
+    fam("Tanaka", "田中", "たなか"),
+    fam("Nakayama", "中山", "なかやま"),
+    fam("Nishimura", "西村", "にしむら"),
+    fam("Hayashi", "林", "はやし"),
+    fam("Hirano", "平野", "ひらの"),
+    fam("Mori", "森", "もり"),
+    fam("Yamada", "山田", "やまだ"),
+    fam("Wada", "和田", "わだ"),
+  ],
+  familySources: [
+    { en: "Shibata (Seiwa Genji branch) · Takagi (Seiwa Genji, Yorichika line) · Takeuchi (Seiwa Genji branch) · Tanaka (Seiwa Genji, Yoshiie line, Nitta junior branch) — Numata, Japanese Heraldry, frame 684",
+      ja: "柴田（清和源氏支流）、高木（清和源氏頼親流）、竹内（清和源氏支流）、田中（清和源氏義家流新田庶流） — 沼田頼輔『日本紋章学』684コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/684" },
+    { en: "Ogawa (Fujiwara, Hidesato line) · Kaneko (Taira, Yoshifumi line) · Goto (Fujiwara, Toshihito line) · Takada (Taira, Takamune line) · Nakayama (Fujiwara branch) · Nishimura (Genji, line not recorded) · Hayashi (Fujiwara branch) · Hirano (Taira, Koremasa line, Hōjō branch) · Mori (Fujiwara branch) · Wada (Taira branch) — Numata, Japanese Heraldry, frame 685",
+      ja: "小川（藤原氏秀郷流）、金子（平氏良文流）、後藤（藤原氏利仁流）、高田（平氏高棟流）、中山（藤原氏支流）、西村（源氏、系統不明）、林（藤原氏支流）、平野（平氏維将流北条支流）、森（藤原氏支流）、和田（平氏支流） — 沼田頼輔『日本紋章学』685コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/685" },
+    { en: "Ueno (Ban clan) · Yamada (Sugawara clan) — Numata, Japanese Heraldry, frame 686",
+      ja: "上野（伴氏）、山田（菅原氏） — 沼田頼輔『日本紋章学』686コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/686" },
+    { en: "Kudo (Nanbu retainers, including Kudō Suketaka’s family) — Kinsei Komonjokan, historical record no. 57212, the hut and quince listing",
+      ja: "工藤（南部藩の工藤家。工藤祐高の家など） — 近世こもんじょ館、記録57212号「庵内木瓜」", url: "https://komonjokan.net/cgi-bin/komon/kirokukan/kirokukan_view.cgi?code_no=57212&mode=details" },
+  ],
   aliases: ["quince", "yoko mokko", "yokomokko", "横木瓜"],
   note: {
     en: "Redrawn from 木瓜 in frame 44 of the 1892 crest book, with the side tips at 100. Measured from the middle of each printed line, the band lies about 40 to 47 above and below the heart and 54 to 62 at its sides. The printed upper band reaches about 6 farther from the heart than the lower band, and the heart is about 2 units left of and 2 below the outer lobes' centre. The drawing centres the heart and makes each opposite pair equal. The centres and radii of the band's arcs were chosen to fit the printed band: the top and bottom bands are struck about centres 4 past the heart on the opposite side, with a middle radius of 47.5, and the side bands about centres 26 outward, with a middle radius of 32. Each band was inked 5 wide, leaving a 2.5-wide gap to the lobe. The printed ends turn inward near the diagonals. Here round curls meet the band with tangent arcs and leave a small notch. The flower reaches 38 above and below and 48 at the sides. Each side stamen ends in a round tip at 26, as in the print. The petal's base circle reaches 29 so the tiny extra hole beyond that tip is filled.",
@@ -82,7 +111,13 @@ export const ioriMokko = defineCrest({
   romaji: "iori mokkō",
   frame: "iori",
   motifs: mokko.motifs,
-  families: [],
+  families: [fam("Ito", "伊藤", "いとう"), fam("Uchida", "内田", "うちだ"), fam("Kudo", "工藤", "くどう")],
+  familySources: [
+    { en: "Ito (Fujiwara, Tamenori line) · Uchida (Fujiwara branch) — Numata, Japanese Heraldry, frame 685",
+      ja: "伊藤（藤原氏為憲流）、内田（藤原氏支流） — 沼田頼輔『日本紋章学』685コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/685" },
+    { en: "Kudo (Izu Kudō, Fujiwara Tamenori line) — Kudō clan reference, Fujiwara branch and crest",
+      ja: "工藤（伊豆の工藤氏。藤原南家為憲流） — 「工藤氏」の項、藤原南家為憲流と庵木瓜", url: "https://zh.wikipedia.org/wiki/%E5%B7%A5%E8%97%A4%E6%B0%8F" },
+  ],
   aliases: ["iori ni mokko", "庵に木瓜", "いほりに木瓜"],
   construction: {
     en: "Two ruled slopes meet over a level eave. Two rectangular posts descend from the eave, and the four-lobed quince sits low between them.",
@@ -240,7 +275,11 @@ export const kenMokko = defineCrest({
   romaji: "ken mokkō",
   frame: "none",
   motifs: [mokko.motifs[0], { motif: "sword", count: 4, arrangement: "radial" }],
-  families: [],
+  families: [fam("Sano", "佐野", "さの")],
+  familySources: [
+    { en: "Sano (Fujiwara, Hidesato line) — Numata, Japanese Heraldry, frame 685",
+      ja: "佐野（藤原氏秀郷流） — 沼田頼輔『日本紋章学』685コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/685" },
+  ],
   aliases: ["four sword quince"],
   construction: {
     en: "Four blades fall between the four lobes of the quince. A blade is narrow at the heart and widens into two curved shoulders before the point. The bands and petals stop a white gap short of its edges.",
@@ -292,4 +331,23 @@ export const mitsuUri = defineCrest({
   build(c) {
     mokkoBuild(c, "quince-lobes", "quince-lobes", R, "three", true);
   },
+});
+
+export const ryoNoMokko = defineCrest({
+  id: "ryo-no-mokko",
+  name: { en: "Ryō quince", ja: "りょうの木瓜" },
+  reading: "りょうのもっこう",
+  romaji: "ryō no mokkō",
+  frame: "none",
+  motifs: [{ motif: "quince-lobes", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["りやうの瓜", "りょうのうり", "ryo no uri"],
+  construction: {
+    en: "Frame 14 gives a band with radii about 141 and 115 pixels and a joint 37 pixels in radius. The measured top cap and veined tongue repeat in thirds, with paper at the overlaps.",
+    ja: "14コマの図では帯の半径が外約141画素、内約115画素で、中心の丸は半径37画素です。上のふくらみと筋のある舌形を測って三等分の角度で回し、重なるところを白く抜きます。",
+  },
+  measured: "The print's tongues point roughly 358, 112 and 235 degrees clockwise from the top. The upper cap and tongue are adopted at exact 120-degree intervals and scaled at 0.63 units per pixel.",
+  note: { en: "Three caps interrupt a broad circular band. The veined tongues turn inward over the round joint.", ja: "三つのふくらみが幅広い輪の上に重なります。筋のある舌形は内を向いて丸い中心に重なります。" },
+  source: { ...SHINSEN_MONCHO, frame: 14, place: { en: "right page, third row, first column from the right: りやうの瓜", ja: "右頁、三段目、右から一列目「りやうの瓜」" }, read: "2026-12-09", measured: true },
+  build: ryoNoMokkoBuild,
 });

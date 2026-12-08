@@ -499,8 +499,10 @@ const renderLatest = (found) => {
 
 const renderBrowse = (view) => {
   const clans = view === "samurai" ? samurai.named(state.query) : [];
+  const surnameCrests = view === "samurai" ? samurai.surnameCrests(state.query) : [];
   const allowed = view === "samurai" ? samurai.ids : view === "latest" ? LATEST_IDS : null;
-  const namedIds = clans.length > 0 ? new Set(clans.flatMap(({ crests }) => crests)) : null;
+  const namedIds = clans.length > 0 || surnameCrests.length > 0
+    ? new Set([...surnameCrests, ...clans.flatMap(({ crests }) => crests)]) : null;
   const scope = namedIds ?? allowed;
   const queryFor = (skip, extra) => {
     const query = { ...queryOf(skip), ...extra };
@@ -514,7 +516,7 @@ const renderBrowse = (view) => {
   let anyShown = found.length > 0;
   if (view === "samurai") {
     const { text, ...chosenFacets } = queryOf(null);
-    anyShown = samurai.render(ids, clans, Object.keys(chosenFacets).length === 0 && (text === undefined || clans.length > 0));
+    anyShown = samurai.render(ids, clans, Object.keys(chosenFacets).length === 0 && (text === undefined || clans.length > 0), surnameCrests);
   } else if (view === "latest") renderLatest(ids);
   else {
     const ranked = state.tab === "complexity";

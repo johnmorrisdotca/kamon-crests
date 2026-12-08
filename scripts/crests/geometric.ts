@@ -24,6 +24,10 @@ export const janome = defineCrest({
   frame: "none",
   motifs: [{ motif: "snake-eye", count: 1, arrangement: "single" }],
   families: [fam("Kato", "加藤", "かとう")],
+  familySources: [
+    { en: "Kato (Kiyomasa and the Hiroshima Katō household) — Yatsushiro City Museum, Katō jinbaori",
+      ja: "加藤（加藤清正と広島の加藤家） — 八代市立博物館「黒羅紗地蛇目紋陣羽織」", url: "https://www.city.yatsushiro.kumamoto.jp/museum/search/dtl.jsp?cgid=83&kid=94583&searchstr=" },
+  ],
   aliases: ["bull's eye", "ring", "target"],
   construction: {
     en: "A thick ring: a disc with a round hole in the middle, the hole four tenths of the disc across.",
@@ -178,6 +182,10 @@ export const takedaBishi = defineCrest({
   frame: "none",
   motifs: [{ motif: "diamond", count: 4, arrangement: "quartered" }],
   families: [fam("Takeda", "武田", "たけだ")],
+  familySources: [
+    { en: "Takeda (Kai Takeda house, Seiwa Genji, Yoshimitsu line) — Yamanashi Prefectural Library, origins of the Takeda lozenge",
+      ja: "武田（甲斐武田氏。清和源氏義光流） — 山梨県立図書館「武田菱の由来について知りたい」", url: "https://crd.ndl.go.jp/reference/entry/index.php?id=1000000862&page=ref_view" },
+  ],
   aliases: ["takeda", "wari-bishi", "four lozenges", "Takeda-bishi"],
   construction: {
     en: "A lozenge three wide to two high, cut into four like lozenges by a narrow white cross that runs parallel to its sides.",
@@ -442,7 +450,11 @@ export const maruNiMitsuBoshi = defineCrest({
   romaji: "maru ni mitsuboshi",
   frame: "ring-medium",
   motifs: [{ motif: "star", count: 3, arrangement: "triangle" }],
-  families: [],
+  families: [fam("Abe", "阿部", "あべ")],
+  familySources: [
+    { en: "Abe (Narusawa, Yamanashi) — Narusawa village history, p. 481",
+      ja: "阿部（山梨県鳴沢村） — 鳴沢村誌 481ページ", url: "https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=21" },
+  ],
   aliases: ["three stars ring", "mitsuboshi in ring"],
   construction: {
     en: "Three discs set like the character 品 inside a ring about a tenth of the diameter thick, each disc 0.42 across the radius of the circle through their outer edges, with a clear white between them and the ring.",
@@ -466,7 +478,11 @@ export const shichiyo = defineCrest({
   romaji: "shichiyō",
   frame: "none",
   motifs: [{ motif: "star", count: 7, arrangement: "ring" }],
-  families: [],
+  families: [fam("Ishikawa", "石川", "いしかわ"), fam("Wada", "和田", "わだ")],
+  familySources: [
+    { en: "Ishikawa (Seiwa Genji, Yorichika line) · Wada (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 198",
+      ja: "石川（清和源氏頼親流）、和田（平氏良文流） — 沼田頼輔『日本紋章学』198コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/198" },
+  ],
   aliases: ["seven stars", "seven discs", "shichiyou"],
   construction: {
     en: "A disc with six more round it, all of one size: the compass is stepped round the circle of 0.675 from the top to mark the six centres, and each disc is 0.325 across the radius, so each stands a narrow white from its neighbours and from the middle one.",
@@ -533,7 +549,11 @@ export const maruNiMitsuHikiryo = defineCrest({
   romaji: "maru ni mitsu hikiryō",
   frame: "ring-medium",
   motifs: [{ motif: "line", count: 3, arrangement: "rows" }],
-  families: [],
+  families: [fam("Miura", "三浦", "みうら")],
+  familySources: [
+    { en: "Miura (Sagami Miura line. Also recorded at Narusawa) — Narusawa village history, pp. 476–478",
+      ja: "三浦（相模の三浦氏の流れ。鳴沢村にも記録がある） — 鳴沢村誌 476〜478ページ", url: "https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=18" },
+  ],
   aliases: ["mitsu-hikiryo", "three lines", "three bars"],
   construction: {
     en: "Three level bars across a ring about a tenth of the diameter thick, each bar a little thinner than the white between them.",
@@ -574,7 +594,11 @@ export const matsukawaBishi = defineCrest({
   romaji: "matsukawa-bishi",
   frame: "none",
   motifs: [{ motif: "diamond", count: 3, arrangement: "stacked" }],
-  families: [],
+  families: [fam("Ichikawa", "市川", "いちかわ"), fam("Ogawa", "小川", "おがわ"), fam("Miura", "三浦", "みうら")],
+  familySources: [
+    { en: "Ichikawa (Seiwa Genji, Yoshimitsu line, Ogasawara branch) · Ogawa (Seiwa Genji, Yoshimitsu line) · Miura (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 656",
+      ja: "市川（清和源氏義光流小笠原支流）、小川（清和源氏義光流）、三浦（平氏良文流） — 沼田頼輔『日本紋章学』656コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/656" },
+  ],
   aliases: ["pine bark", "stacked lozenges", "three lozenges"],
   construction: {
     en: "Three lozenges stood one on another, the middle one the largest, so that the two sides step in where they meet. The middle lozenge's corners are 1 to the left and right of the centre and 0.61 above and below it; the other two have their centres 0.44 above and below the centre, and their corners 0.53 to the left and right and 0.36 above and below their own centres.",

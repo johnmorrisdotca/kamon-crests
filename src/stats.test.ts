@@ -92,6 +92,7 @@ describe("every crest's counts are the animation's", () => {
       };
       let arcs = whiteArcs;
       for (const d of inked) {
+        for (const [run] of d.matchAll(/c[\d. -]+/g)) arcs += (run.match(/-?\d*\.?\d+/g)?.length ?? 0) / 6;
         // Each closed outline of a shape by itself: a new one begins where a piece does not start at the end of the one before.
         const outlines: ReturnType<typeof piecesOf>[] = [];
         for (const piece of piecesOf(d)) {
