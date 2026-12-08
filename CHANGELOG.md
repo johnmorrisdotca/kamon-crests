@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **太田木瓜 (`ota-mokko`).** Five lobes, curled bands and three-pointed petals from frame 28 of the 1892 crest book. 1892年の紋帳の28コマから、五つのふくらみと巻いた帯、三つに分かれた花びらを描きました。
+
 - **結び熨斗 (`musubi-noshi`).** Folded strips and crossing wraps from frame 26 of the 1892 crest book. 1892年の紋帳の26コマから、折り返した熨斗と下で交差する帯を描きました。
 
 - **丸にいの字 (`maru-ni-i-no-ji`).** Two curling brushstrokes inside a ring, measured from frame 6 of the 1892 crest book. 1892年の紋帳の6コマから、輪の中で曲がる二画を描きました。

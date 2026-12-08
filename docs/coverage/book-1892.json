@@ -729,7 +729,7 @@
   {"frame": 28, "page": "R", "row": 2, "col": 4, "label": "三ッ瓜", "name": "三つ瓜", "reading": "みつうり", "family": "木瓜", "labelConfidence": "sure", "ourId": "mitsu-uri"},
   {"frame": 28, "page": "R", "row": 3, "col": 1, "label": "細ワニわし付三ッくわがた", "name": null, "reading": null, "family": "鍬形", "labelConfidence": "unsure", "ourId": null},
   {"frame": 28, "page": "R", "row": 3, "col": 2, "label": "石持瓜", "name": "石持ち瓜", "reading": "こくもちうり", "family": "木瓜", "labelConfidence": "sure", "ourId": null},
-  {"frame": 28, "page": "R", "row": 3, "col": 3, "label": "太田うり", "name": "太田木瓜", "reading": "おおたもっこう", "family": "木瓜", "labelConfidence": "likely", "ourId": null},
+  {"frame": 28, "page": "R", "row": 3, "col": 3, "label": "太田うり", "name": "太田木瓜", "reading": "おおたもっこう", "family": "木瓜", "labelConfidence": "likely", "ourId": "ota-mokko"},
   {"frame": 28, "page": "R", "row": 3, "col": 4, "label": "三ッつるまくワ", "name": "三つ蔓真桑", "reading": "みつつるまくわ", "family": "真桑", "labelConfidence": "sure", "ourId": null},
   {"frame": 28, "page": "R", "row": 4, "col": 1, "label": "けん瓜", "name": "剣瓜", "reading": "けんうり", "family": "木瓜", "labelConfidence": "sure", "ourId": null},
   {"frame": 28, "page": "R", "row": 4, "col": 2, "label": "うり", "name": "木瓜", "reading": "もっこう", "family": "木瓜", "labelConfidence": "likely", "ourId": null},

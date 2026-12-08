@@ -4511,6 +4511,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 29 guides, 7 shapes, 55 steps.
 
+## Ōta quince · 太田木瓜 (`ota-mokko`)
+
+Five broad lobes surround a flower with five three-pointed petals. Between each outer lobe and petal is a separate band with curled ends. The print's lobes reach about 149–157 pixels from the heart, the bands about 100, and the petal tips about 83–91. Each petal has a narrow opening of about 30 pixels. The drawing uses equal 72° turns, a 154-pixel lobe reach scaled to 96 units, a band 8 print pixels wide, a 29-pixel slit, and a round heart of radius 13. The caption likely reads 太田うり. The first cursive character is less clear than 田うり.
+
+外側の五つのふくらみが、先を三つに分けた五枚の花びらを囲みます。ふくらみと花びらの間には、両端が巻いた帯を置きます。紋帳では花芯から外のふくらみまで約149〜157ピクセル、帯まで約100ピクセル、花びらの先まで約83〜91ピクセルです。花びらの細いすき間は長さ約30ピクセルです。作図では72度ずつ等しく回し、外のふくらみの154ピクセルを96に縮めます。元の画像の寸法で、帯の幅を8ピクセル、細いすき間の長さを29ピクセル、花芯の半径を13ピクセルにしました。銘は「太田うり」と読めますが、最初のくずし字は「田うり」ほどはっきりしません。
+
+Note: The print's unequal repeats are set at equal fifth turns. (紋帳で少しずつ異なる五か所を、同じ形にそろえました。)
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 28, right page, third row, third column from the right: 太田うり (likely) (右頁、三段目、右から三列目「太田うり」と読める); public domain (保護期間満了); read 2026-12-08.
+
+20 guides, 16 shapes, 42 steps.
+
 ## Quince blossom in a hut · 庵木瓜 (`iori-mokko`)
 
 Two ruled slopes meet over a level eave. Two rectangular posts descend from the eave, and the four-lobed quince sits low between them.

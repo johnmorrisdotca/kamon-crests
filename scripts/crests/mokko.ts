@@ -5,7 +5,29 @@ import { kokumochiUriBuild } from "./drawn/kokumochi-uri.ts";
 import { cell } from "./kaku-meyui.ts";
 import { mokkoBuild } from "./drawn/leafy.ts";
 import { fourLobedMokko, hottaMokkoBuild, kenMokkoBuild, tachiMokkoBuild } from "./drawn/mokko.ts";
+import { otaMokkoBuild } from "./drawn/ota-mokko.ts";
 import { defineCrest, fam } from "./util.ts";
+
+export const otaMokko = defineCrest({
+  id: "ota-mokko",
+  name: { en: "Ōta quince", ja: "太田木瓜" },
+  reading: "おおたもっこう",
+  romaji: "ōta mokkō",
+  frame: "none",
+  motifs: [{ motif: "quince-lobes", count: 5, arrangement: "radial" }, { motif: "karahana", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["太田うり", "太田瓜", "おおたうり"],
+  construction: {
+    en: "Five broad lobes surround a flower with five three-pointed petals. Between each outer lobe and petal is a separate band with curled ends. The print's lobes reach about 149–157 pixels from the heart, the bands about 100, and the petal tips about 83–91. Each petal has a narrow opening of about 30 pixels. The drawing uses equal 72° turns, a 154-pixel lobe reach scaled to 96 units, a band 8 print pixels wide, a 29-pixel slit, and a round heart of radius 13. The caption likely reads 太田うり. The first cursive character is less clear than 田うり.",
+    ja: "外側の五つのふくらみが、先を三つに分けた五枚の花びらを囲みます。ふくらみと花びらの間には、両端が巻いた帯を置きます。紋帳では花芯から外のふくらみまで約149〜157ピクセル、帯まで約100ピクセル、花びらの先まで約83〜91ピクセルです。花びらの細いすき間は長さ約30ピクセルです。作図では72度ずつ等しく回し、外のふくらみの154ピクセルを96に縮めます。元の画像の寸法で、帯の幅を8ピクセル、細いすき間の長さを29ピクセル、花芯の半径を13ピクセルにしました。銘は「太田うり」と読めますが、最初のくずし字は「田うり」ほどはっきりしません。",
+  },
+  note: {
+    en: "The print's unequal repeats are set at equal fifth turns.",
+    ja: "紋帳で少しずつ異なる五か所を、同じ形にそろえました。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 28, place: { en: "right page, third row, third column from the right: 太田うり (likely)", ja: "右頁、三段目、右から三列目「太田うり」と読める" }, read: "2026-12-08", measured: true },
+  build: otaMokkoBuild,
+});
 
 export const mokko = defineCrest({
   id: "mokko",

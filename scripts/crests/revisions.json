@@ -859,6 +859,7 @@
   "orikomi-izutsu": [{"revision":1,"version":"0.33.0","hash":"71ca95a10b3758f9"}],
   "orikumi-i": [{"revision":1,"version":"0.33.0","hash":"c03bfd179ee948b1"}],
   "oshi-kotoji": [{"revision":1,"version":"0.30.0","hash":"d89cbf72a184e454"}],
+  "ota-mokko": [{"revision":1,"version":"next","hash":"072254cd23011dca"}],
   "ouchi-kiku-guruma": [{"revision":1,"version":"0.34.0","hash":"cd72ad5ffbd6f581"}],
   "owari-botan": [{"revision":1,"version":"0.30.0","hash":"b859606db7743c38"}],
   "owari-tsuta": [{"revision":1,"version":"0.26.0","hash":"fd5b6360e847d814"}],
