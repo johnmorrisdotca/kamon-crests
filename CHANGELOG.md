@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **伊勢海老 (`ise-ebi`)**, the first lobster crest, drawn from frame 43 of the 1892 crest book. 1892年の紋帳の43コマから、海老の系統で最初の紋を描きました。
+
 - **浮線綾 (`fusen-ryo`)**, the patterned field of flowers and curls from frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、花と巻きのある浮線綾を描きました。
 
 - **茄子切り (`nasu-kiri`)**, the first eggplant crest, with three fruit and curled shoots from frame 24 of the 1892 book. 1892年の紋帳の24コマから、三つの実と巻いた枝のある茄子切りを描きました。

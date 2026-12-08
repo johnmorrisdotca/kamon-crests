@@ -848,6 +848,8 @@ Crests are measured only from the 1892 crest book, cell by cell as listed here. 
 
 浮線綾 (`fusen-ryo`) was measured from [frame 32 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/32) (left page, first row, fourth column from the right, ふせんりやう), read on 2026-12-09. 1892年の紋帳32コマ（左頁、一段目、右から四列目「ふせんりやう」）を2026年12月9日に読み、寸法を測りました。
 
+伊勢海老 (`ise-ebi`) was measured from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, third row, first column from the right, 伊勢えび), read on 2026-12-09. 1892年の紋帳43コマ（右頁、三段目、右から一列目「伊勢えび」）を2026年12月9日に読み、寸法を測りました。
+
 ## Names, readings and houses
 
 The Japanese names, their readings and the houses recorded as bearing each crest are historical facts, written here in the package's

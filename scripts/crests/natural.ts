@@ -1,3 +1,4 @@
+import { iseEbiBuild } from "./drawn/ise-ebi.ts";
 import { dakiBashoBuild } from "./drawn/daki-basho.ts";
 // Crests of living things: wisteria, gentian and bamboo grass, orange, butterfly, dragonfly, rabbit; and the nine stars.
 import { C0, CX, Path, R, circle, curveThrough, lens, polar } from "../construct/geo.ts";
@@ -402,4 +403,26 @@ export const dakiBasho = defineCrest({
   measured: "Frame 8, crop pixels. The upper outer blocks carry eleven and ten ribs. The right middle lobe starts at y = 132, 12 pixels below the left; the steepest lower inner ribs rise about 60 degrees from horizontal. The scale is 0.58 units per pixel, the rib cuts 3.5 pixels, and the midrib bands 7 pixels wide.",
   source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "right page, second row, second column from the right: たきはせを", ja: "右頁、二段目、右から二列目「たきはせを」" }, read: "2026-12-09", measured: true },
   build: dakiBashoBuild,
+});
+
+export const iseEbi = defineCrest({
+  id: "ise-ebi",
+  name: { en: "Japanese spiny lobster", ja: "伊勢海老" },
+  reading: "いせえび",
+  romaji: "ise ebi",
+  frame: "none",
+  motifs: [{ motif: "spiny-lobster", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["伊勢えび", "えび", "ebi", "lobster", "shrimp"],
+  note: {
+    en: "Long antennae curl around the open side. Separate shell plates and a ribbed tail complete the circle.",
+    ja: "長い触角が空いた側を囲みます。殻と筋の入った尾が円をつくります。",
+  },
+  construction: {
+    en: "The comb head and overlapping scalloped plates of frame 43 carry varied white cuts. A widening tail fan meets the two concentric edges of the outer feeler.",
+    ja: "43コマの頭のとげと重なった殻に、形の異なる白い刻みを入れました。広がる尾のそばで、外の触角を同心の二本の弧にしました。",
+  },
+  measured: "Frame 43, in crop pixels. The outer feeler sweeps about a centre at (169, 159); the two 3.2-pixel lines have radii 146 and 140.5. The eye is near (145, 67), the largest plate approaches (338, 179), and the tail reaches y = 320. The scallops and fan ribs follow the separate printed plates. The scale is 0.582 units per pixel and plate overlaps use a 2-unit clearance.",
+  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "right page, third row, first column from the right: 伊勢えび", ja: "右頁、三段目、右から一列目「伊勢えび」" }, read: "2026-12-09", measured: true },
+  build: iseEbiBuild,
 });

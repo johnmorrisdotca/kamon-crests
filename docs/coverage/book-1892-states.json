@@ -6224,7 +6224,10 @@
       ]
     },
     "43-R-3-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "ise-ebi"
+      ]
     },
     "43-R-3-2": {
       "status": "drawn",
@@ -6718,8 +6721,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 912,
-      "missing": 304,
+      "drawn": 913,
+      "missing": 303,
       "held": 80
     },
     "frames": {
@@ -6953,8 +6956,8 @@
       },
       "43": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 5,
+        "drawn": 26,
+        "missing": 4,
         "held": 2
       },
       "44": {
@@ -7423,8 +7426,8 @@
       },
       "43R": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 5,
+        "drawn": 10,
+        "missing": 4,
         "held": 2
       },
       "43L": {

@@ -78,6 +78,7 @@ export const FAMILIES: readonly FamilyDef[] = [
   family("daikon", "plants", "大根", "だいこん", "Radish (daikon)", "wari-daikon"),
   family("nasu", "plants", "茄子", "なす", "Eggplant", "nasu-kiri"),
   family("fusen-ryo", "patterns", "浮線綾", "ふせんりょう", "Woven-ribbon pattern", "fusen-ryo"),
+  family("ebi", "animals", "海老", "えび", "Lobster / shrimp", "ise-ebi"),
   family("kakitsubata", "plants", "杜若", "かきつばた", "Rock iris (kakitsubata)", "mukai-kakitsubata-bishi"),
   family("ine", "plants", "稲", "いね", "Rice", "chigai-ine"),
   family("ran", "plants", "蘭", "らん", "Orchid", "ran-no-eda"),
@@ -252,6 +253,7 @@ const FAMILY_OF: Record<string, string> = {
 
 /** The family of a crest whose first motif is such a motif. */
 const MOTIF_FAMILY: Record<string, string> = {
+  "spiny-lobster": "ebi",
   "woven-ribbon": "fusen-ryo",
   eggplant: "nasu",
   daikon: "daikon",

@@ -140,6 +140,7 @@ export const MOTIFS: readonly MotifTerm[] = [
   m("plant", t("daikon", "Daikon radish", "大根", "だいこん", "daikon", "A long radish shown with its leafy crown and pointed root.", "葉と先のとがった根で表す大根です。")),
   m("plant", t("eggplant", "Eggplant", "茄子", "なす", "nasu", "Eggplant fruit, with its leafy cap and curling shoots.", "葉のようなへたと、巻いて伸びる枝のある茄子です。")),
   m("shape", t("woven-ribbon", "Woven-ribbon pattern", "浮線綾", "ふせんりょう", "fusen ryō", "A round pattern with flowers and curling figures arranged in repeats.", "花と巻きのある図をくり返して円に収めた文様です。")),
+  m("animal", t("spiny-lobster", "Spiny lobster", "伊勢海老", "いせえび", "ise ebi", "A curled lobster with long antennae and an overlapping shell.", "長い触角と重なった殻をもつ、体を丸めた伊勢海老です。")),
   m("plant", t("rock-iris", "Rock iris", "杜若", "かきつばた", "kakitsubata", "The iris of wet ground, drawn with broad hanging petals, a small upright petal between them and long sword-shaped leaves.", "水辺に咲く杜若です。垂れた広い花びらと、その間の小さな立った花びら、剣の形の長い葉で描きます。")),
   m("plant", t("orchid", "Orchid", "蘭", "らん", "ran", "A flowering plant often drawn with long, curved leaves spreading at the foot.", "付け根から細長く曲がる葉を広げて描くことのある花です。")),
   m("plant", t("paper-mulberry", "Paper-mulberry leaf", "梶の葉", "かじのは", "kaji no ha", "The broad lobed leaf of the paper mulberry, once used as a dish for offerings to the gods; the crest of the Suwa shrine.", "梶の木の、切れ込みのある広い葉です。昔、神へのお供えをのせる器に使いました。諏訪大社の紋です。")),

@@ -5003,6 +5003,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 45 guides, 3 shapes, 68 steps.
 
+## Japanese spiny lobster · 伊勢海老 (`ise-ebi`)
+
+The comb head and overlapping scalloped plates of frame 43 carry varied white cuts. A widening tail fan meets the two concentric edges of the outer feeler.
+
+43コマの頭のとげと重なった殻に、形の異なる白い刻みを入れました。広がる尾のそばで、外の触角を同心の二本の弧にしました。
+
+Note: Long antennae curl around the open side. Separate shell plates and a ribbed tail complete the circle. (長い触角が空いた側を囲みます。殻と筋の入った尾が円をつくります。)
+
+Measured: Frame 43, in crop pixels. The outer feeler sweeps about a centre at (169, 159); the two 3.2-pixel lines have radii 146 and 140.5. The eye is near (145, 67), the largest plate approaches (338, 179), and the tail reaches y = 320. The scallops and fan ribs follow the separate printed plates. The scale is 0.582 units per pixel and plate overlaps use a 2-unit clearance.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, third row, first column from the right: 伊勢えび (右頁、三段目、右から一列目「伊勢えび」); public domain (保護期間満了); read 2026-12-09.
+
+402 guides, 23 shapes, 622 steps.
+
 ## Three clams · 三つ蛤 (`mitsu-hamaguri`)
 
 Three open clams turn about the centre. Compass arcs define both valves and their growth lines.
