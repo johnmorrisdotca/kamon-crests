@@ -2062,7 +2062,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `amaryo-no-maru` search alias | 雨龍 | amaryu |
 | `amaryo-no-maru` search alias | あまりゅう | amaryo |
 | `amaryo-no-maru` construction | 紋帳の図は幅約302ピクセルです。丸く巻いた胴、頭、たてがみの細い筋の輪郭を整えて小さな汚れを取り、原図の153ピクセルを94単位として、200単位の画面の中央に置きます。 | The printed coil spans about 302 pixels. Smooth the uneven edges of the coil, the head and its narrow mane ribs, clean isolated ink flecks, then centre the drawing on the 200-unit page at 94 units per 153 scan pixels. |
-| `amaryo-no-maru` note | 竜が丸く巻きます。 | The dragon coils. |
+| `amaryo-no-maru` note | 竜が丸く巻きます。 | The dragon coils into a circle. |
 | `amaryo-no-maru` source, place | 右頁二段目右から一列目「雨りやう丸」 | right page, second row, first column from the right: 雨りやう丸 |
 | `ryu-no-maru` name | 竜の丸 (りょうのまる) | Dragon in a circle |
 | `ryu-no-maru` construction | 紋帳の図は幅約300ピクセルです。横向きの顔、胴の上側から内へ出る爪、胴に並ぶ鱗を残します。小さな汚れを取り、原図の160ピクセルを94単位として割付の円に収めます。 | The printed coil spans about 300 pixels. Retain the head in profile, the clawed foot inside the upper arc and the broken field of individual scales. Clean speckling and set 160 pixels to 94 units on the layout circle. |
@@ -2070,24 +2070,30 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `ryu-no-maru` source, place | 右頁二段目右から二列目「りやうの丸」 | right page, second row, second column from the right: りやうの丸 |
 | `ryu-no-maru-frame-13` name | 竜の丸（正面） (りゅうのまる) | Front-facing dragon in a circle |
 | `ryu-no-maru-frame-13` construction | 紋帳の図は幅約309ピクセル、高さ約283ピクセルです。正面を向く顔と角、幅の広い腹の節、両側の鱗をそれぞれ残します。小さな汚れを取り、原図の157ピクセルを94単位としました。 | The print is about 309 pixels wide and 283 high. Keep the frontal eyes, horns and broad belly segments distinct from the flanking scales. Clean detached ink flecks and set 157 pixels to 94 units. |
-| `ryu-no-maru-frame-13` note | 正面の顔です。 | Frontal face. |
+| `ryu-no-maru-frame-13` note | 正面の顔です。 | The dragon faces forward. |
 | `ryu-no-maru-frame-13` source, place | 左頁四段目右から四列目「龍の丸」 | left page, fourth row, fourth column from the right: 龍の丸 |
 | `ryo-mitsu-ken-ni-ichi-no-ji` name | 竜三つ剣に一の字 (りょうみつけんにいちのじ) | Three dragon swords and a bar |
 | `ryo-mitsu-ken-ni-ichi-no-ji` search alias | 丸に竜剣に一文字 | dragon sword with a bar in a circle |
 | `ryo-mitsu-ken-ni-ichi-no-ji` search alias | 丸に龍剣に一の字 | maru ni ryū ken ni ichi no ji |
-| `ryo-mitsu-ken-ni-ichi-no-ji` construction | 紋帳の輪は直径約310ピクセル、厚さ約20ピクセルです。一の字の両端と左右の剣を対称にそろえ、中央の剣は独立させます。根元の弧は中心から130ピクセルを75.7単位とし、中輪との間に白を残します。 | The printed ring is about 310 pixels across and 20 thick. Mirror the bar's ends and the two side blades, leaving the upright blade separate. Set the curved foot at 130 pixels from the centre and scale it to 75.7 units inside the medium ring. |
-| `ryo-mitsu-ken-ni-ichi-no-ji` note | 剣が三本広がります。 | A fanned trio of swords. |
+| `ryo-mitsu-ken-ni-ichi-no-ji` construction | 紋帳の輪は直径約310ピクセル、厚さ約20ピクセルです。原図では一の字の両端の肩が約3ピクセル、左右の剣の外側の折れ目が約15ピクセル、剣の中の切れ込みの先が約13ピクセルずれています。一の字の両端と左右の剣を対称にそろえ、中央の剣は独立させます。根元の弧は中心から130ピクセルを75.7単位とします。 | The printed ring is about 310 pixels across and 20 thick. The printed bar's shoulders differ in height by about 3 pixels, the side blades' outer elbows by 15, and their slots' tips by 13. Mirror the bar's ends and the side blades, keeping the upright blade separate. Scale the curved foot's 130-pixel reach to 75.7 units. |
+| `ryo-mitsu-ken-ni-ichi-no-ji` note | 紋帳では根元が細めの輪につきます。中輪との間に白を残しました。 | The printed foot touches the thin ring. The medium ring leaves a gap. |
 | `ryo-mitsu-ken-ni-ichi-no-ji` source, place | 右頁一段目右から二列目「りやう三ッけんニ一の字」 | right page, first row, second column from the right: りやう三ッけんニ一の字 |
 | `ryo-mitsu-uroko` name | 竜三つ鱗 (りょうみつうろこ) | Three dragon scales |
 | `ryo-mitsu-uroko` search alias | りょう三つ鱗 | ryo mitsu uroko |
 | `ryo-mitsu-uroko` construction | 王冠のような形の、同じ鱗を三つ、三つ鱗のように積みます。下の二つは横に並べ、上の角をつき合わせます。上の一つは前に置き、その底を下の二つの角の高さにそろえます。どの鱗も定規で引きます。底は水平で、左右の辺は外へ開き、上の辺は、角から少し下がって浅いくぼみを作り、また上がって、まん中でとがります。中には白い線で、角より少し上（とがった先よりずっと下）から底までの三角形と、左右に三本ずつの短い筋を描きます。筋はどれも、底より下の一点に向かいます。前の鱗と後ろの二つの間には白い線を残します。紋帳では鱗を線だけで描いていますが、ここでは鱗を黒くぬり、印刷の線を白いすき間にしています。 | Three equal scales shaped like crowns, stacked like 三つ鱗: two side by side, their upper corners meeting, and one in front, its foot on the line of their corners. Each scale is ruled: a level foot, two sides that flare outward, and a top edge that runs from each corner down to a shallow dip and up to a point in the middle. Inside, white lines draw an upright triangle from a little above the corners, well under the point, down to the foot, and three ribs on each side, short white strokes that all point to one spot below the foot. A white line parts the front scale from the two behind. The book prints the scales in outline; here they are black and its printed lines are white gaps, as the package draws its outlined crests. |
-| `ryo-mitsu-uroko` note | 同じ形の鱗です。 | Equal scales. |
+| `ryo-mitsu-uroko` note | 同じ形の鱗です。 | Three matching scale crowns. |
 | `ryo-mitsu-uroko` source, place | 右頁、四段目、右から一列目「りやう三ッうろこ」 | right page, fourth row, first column from the right: りやう三ッうろこ |
+| `ryo-no-mokko` name | 竜の木瓜 (りょうのもっこう) | Dragon quince |
+| `ryo-no-mokko` search alias | りょうのうり | ryo no uri |
+| `ryo-no-mokko` search alias | りょうの木瓜 | ryo no mokko |
+| `ryo-no-mokko` construction | 紋帳の名は「りやうの瓜」で、瓜の振り仮名は「うり」です。目録では「木瓜（もっこう）」と表記します。原図の輪の半径は外が約139、内が約112ピクセルで、中央の丸は約38ピクセルです。細長い形の先は中心から約108、100、97ピクセルで、真上から時計回りに約358度、112度、235度です。下の二つは幅が広く、中心へ曲がります。上の形と外側のふくらみを0度、120度、240度に置きます。151ピクセルを96単位とし、重なるところに細い白を残します。 | The cell labels it りやうの瓜 with the gloss うり. The catalogue uses 木瓜 (mokkō). The ring's radii measure about 139 and 112 pixels and the heart about 38. The tongues reach about 108, 100 and 97 pixels at roughly 358, 112 and 235 degrees clockwise from the top. The two lower tongues spread more and hook in toward the heart. Turn the upper tongue and its three-lobed cap at 0, 120 and 240 degrees. Set 151 pixels to 96 units and leave paper at the overlaps. |
+| `ryo-no-mokko` note | 同じ形を120度ずつ回します。 | Three evenly spaced turns. |
+| `ryo-no-mokko` source, place | 右頁三段目右から一列目「りやうの瓜」 | right page, third row, first column from the right: りやうの瓜 |
 | `irechigai-amaryo` name | 入れ違い雨竜 (いれちがいあまりょう) | Interlocked rain dragons |
 | `irechigai-amaryo` search alias | 雨龍 | amaryu |
 | `irechigai-amaryo` search alias | あまりゅう | amaryo |
 | `irechigai-amaryo` construction | 紋帳の図は幅約294ピクセル、高さ約229ピクセルです。左を向く頭、右に開くたてがみ、まわりの巻きを原図の位置に残します。小さな汚れを取り、原図の149ピクセルを94単位としました。 | The print is about 294 pixels wide by 229 high. The left-pointing head, the plume to the right and the crooked curls around the edge are kept in their individual positions. Clean ink flecks and set 149 pixels to 94 units. |
-| `irechigai-amaryo` note | 右に開くたてがみ。 | Rightward mane. |
+| `irechigai-amaryo` note | 右に開くたてがみ。 | The mane opens to the right. |
 | `irechigai-amaryo` source, place | 右頁一段目右から一列目「いれちがひ雨りやう」 | right page, first row, first column from the right: いれちがひ雨りやう |
 | `mitsu-inazuma` name | 三つ稲妻 (みついなづま) | Three lightning spirals |
 | `mitsu-inazuma` construction | 正六角形を、三つの面が中心に集まる立方体の形に描きます。六角形の角は、外円の上でコンパスを12時から時計回りに進めて印をつけます。縁は、5ずつ離した二つの六角形の間の帯で、面を分ける三本の線は、中心から一つおきの角へ引きます。どの面にも、幅5の四角い渦を入れます。渦の帯は面の二つの辺に沿って走り、一つの辺から始まって三回曲がり、短いかぎ形で終わります。上の面の渦を先に作図し、あとの二つは3分の1回転と3分の2回転まわった位置に、その場で作図します。 | A regular hexagon drawn as a cube, its three faces round the middle. The hexagon's corners are marked by stepping the compass round the outer circle from the top; its rim is the band between two hexagons 5 apart, and the three edges that part the faces run from the middle to every second corner. Each face holds a square spiral, a band 5 wide whose runs lie along the face's two edges, that starts on one edge and turns in three turns to a short hook. The spiral of the top face is built in full and the other two where they stand, a third and two thirds of a turn round. |

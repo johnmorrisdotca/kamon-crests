@@ -30,6 +30,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **竜の木瓜 (`ryo-no-mokko`)** を紋帳14コマの「りやうの瓜」から追加。 / Dragon quince from frame 14 of the 1892 book.
+
 - **竜三つ剣に一の字 (`ryo-mitsu-ken-ni-ichi-no-ji`)** を紋帳14コマから追加。 / Three dragon swords and a bar from frame 14 of the 1892 book.
 
 - **入れ違い雨竜 (`irechigai-amaryo`)** 入れ違い雨竜を紋帳14コマから追加。 / Interlocked rain dragons from frame 14 of the 1892 book.

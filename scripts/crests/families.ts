@@ -194,6 +194,7 @@ export const FAMILIES: readonly FamilyDef[] = [
 const FAMILY_OF: Record<string, string> = {
   "ryo-mitsu-uroko": "ryu",
   "ryo-mitsu-ken-ni-ichi-no-ji": "ryu",
+  "ryo-no-mokko": "ryu",
   "kan-mokko": "mokko",
   "karakusa-wa": "wa",
   "kikko-hanabishi": "kikko",

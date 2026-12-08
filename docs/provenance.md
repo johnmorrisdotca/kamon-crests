@@ -5663,7 +5663,7 @@ The printed coil spans about 302 pixels. Smooth the uneven edges of the coil, th
 
 紋帳の図は幅約302ピクセルです。丸く巻いた胴、頭、たてがみの細い筋の輪郭を整えて小さな汚れを取り、原図の153ピクセルを94単位として、200単位の画面の中央に置きます。
 
-Note: The dragon coils. (竜が丸く巻きます。)
+Note: The dragon coils into a circle. (竜が丸く巻きます。)
 
 Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, second row, first column from the right: 雨りやう丸 (右頁二段目右から一列目「雨りやう丸」); public domain (保護期間満了); read 2026-12-09.
 
@@ -5687,7 +5687,7 @@ The print is about 309 pixels wide and 283 high. Keep the frontal eyes, horns an
 
 紋帳の図は幅約309ピクセル、高さ約283ピクセルです。正面を向く顔と角、幅の広い腹の節、両側の鱗をそれぞれ残します。小さな汚れを取り、原図の157ピクセルを94単位としました。
 
-Note: Frontal face. (正面の顔です。)
+Note: The dragon faces forward. (正面の顔です。)
 
 Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, left page, fourth row, fourth column from the right: 龍の丸 (左頁四段目右から四列目「龍の丸」); public domain (保護期間満了); read 2026-12-09.
 
@@ -5695,11 +5695,11 @@ Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest boo
 
 ## Three dragon swords and a bar · 竜三つ剣に一の字 (`ryo-mitsu-ken-ni-ichi-no-ji`)
 
-The printed ring is about 310 pixels across and 20 thick. Mirror the bar's ends and the two side blades, leaving the upright blade separate. Set the curved foot at 130 pixels from the centre and scale it to 75.7 units inside the medium ring.
+The printed ring is about 310 pixels across and 20 thick. The printed bar's shoulders differ in height by about 3 pixels, the side blades' outer elbows by 15, and their slots' tips by 13. Mirror the bar's ends and the side blades, keeping the upright blade separate. Scale the curved foot's 130-pixel reach to 75.7 units.
 
-紋帳の輪は直径約310ピクセル、厚さ約20ピクセルです。一の字の両端と左右の剣を対称にそろえ、中央の剣は独立させます。根元の弧は中心から130ピクセルを75.7単位とし、中輪との間に白を残します。
+紋帳の輪は直径約310ピクセル、厚さ約20ピクセルです。原図では一の字の両端の肩が約3ピクセル、左右の剣の外側の折れ目が約15ピクセル、剣の中の切れ込みの先が約13ピクセルずれています。一の字の両端と左右の剣を対称にそろえ、中央の剣は独立させます。根元の弧は中心から130ピクセルを75.7単位とします。
 
-Note: A fanned trio of swords. (剣が三本広がります。)
+Note: The printed foot touches the thin ring. The medium ring leaves a gap. (紋帳では根元が細めの輪につきます。中輪との間に白を残しました。)
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, first row, second column from the right: りやう三ッけんニ一の字 (右頁一段目右から二列目「りやう三ッけんニ一の字」); public domain (保護期間満了); read 2026-12-09.
 
@@ -5711,7 +5711,7 @@ Three equal scales shaped like crowns, stacked like 三つ鱗: two side by side,
 
 王冠のような形の、同じ鱗を三つ、三つ鱗のように積みます。下の二つは横に並べ、上の角をつき合わせます。上の一つは前に置き、その底を下の二つの角の高さにそろえます。どの鱗も定規で引きます。底は水平で、左右の辺は外へ開き、上の辺は、角から少し下がって浅いくぼみを作り、また上がって、まん中でとがります。中には白い線で、角より少し上（とがった先よりずっと下）から底までの三角形と、左右に三本ずつの短い筋を描きます。筋はどれも、底より下の一点に向かいます。前の鱗と後ろの二つの間には白い線を残します。紋帳では鱗を線だけで描いていますが、ここでは鱗を黒くぬり、印刷の線を白いすき間にしています。
 
-Note: Equal scales. (同じ形の鱗です。)
+Note: Three matching scale crowns. (同じ形の鱗です。)
 
 Measured: Read from its own cell, in its pixels, at the middle of the printed lines. A scale is about 138 across at its corners and 100 at its foot, 80 from the corners to the foot; its point stands 24 above the corners (20 in the front scale, 24 and 27 in the lower two) and its dips 8 below them, 32 out from the middle. The inner triangle rises from a base 24 across on the foot to 3 above the corners. The ribs, three a side, run from 22 to 66 below the corners (21 to 59 in the front scale, about 24 to 76 in the lower two), 27, 40 and 53 out at their tops, and point to a spot 155 below the corners. The lower pair's corners meet under the front scale, whose foot lies on their corner line. The print's three scales differ by up to 10 in these sizes (the front scale is shallower, its corners 8 apart in height), and its ribs are uneven in number, length and spacing; the drawing makes the three scales exactly equal and each exactly symmetric, with three ribs a side, and sets the crest's centre on the smallest circle that holds it. The printed lines, about 3 pixels wide, are white gaps 3 pixels wide (2 units of the 200 page), and the white that parts the front scale from the two behind is as wide, ruled on lines set off from its foot and sides.
 
@@ -5719,13 +5719,25 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 78 guides, 3 shapes, 87 steps.
 
+## Dragon quince · 竜の木瓜 (`ryo-no-mokko`)
+
+The cell labels it りやうの瓜 with the gloss うり. The catalogue uses 木瓜 (mokkō). The ring's radii measure about 139 and 112 pixels and the heart about 38. The tongues reach about 108, 100 and 97 pixels at roughly 358, 112 and 235 degrees clockwise from the top. The two lower tongues spread more and hook in toward the heart. Turn the upper tongue and its three-lobed cap at 0, 120 and 240 degrees. Set 151 pixels to 96 units and leave paper at the overlaps.
+
+紋帳の名は「りやうの瓜」で、瓜の振り仮名は「うり」です。目録では「木瓜（もっこう）」と表記します。原図の輪の半径は外が約139、内が約112ピクセルで、中央の丸は約38ピクセルです。細長い形の先は中心から約108、100、97ピクセルで、真上から時計回りに約358度、112度、235度です。下の二つは幅が広く、中心へ曲がります。上の形と外側のふくらみを0度、120度、240度に置きます。151ピクセルを96単位とし、重なるところに細い白を残します。
+
+Note: Three evenly spaced turns. (同じ形を120度ずつ回します。)
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, third row, first column from the right: りやうの瓜 (右頁三段目右から一列目「りやうの瓜」); public domain (保護期間満了); read 2026-12-09.
+
+47 guides, 8 shapes, 76 steps.
+
 ## Interlocked rain dragons · 入れ違い雨竜 (`irechigai-amaryo`)
 
 The print is about 294 pixels wide by 229 high. The left-pointing head, the plume to the right and the crooked curls around the edge are kept in their individual positions. Clean ink flecks and set 149 pixels to 94 units.
 
 紋帳の図は幅約294ピクセル、高さ約229ピクセルです。左を向く頭、右に開くたてがみ、まわりの巻きを原図の位置に残します。小さな汚れを取り、原図の149ピクセルを94単位としました。
 
-Note: Rightward mane. (右に開くたてがみ。)
+Note: The mane opens to the right. (右に開くたてがみ。)
 
 Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, first row, first column from the right: いれちがひ雨りやう (右頁一段目右から一列目「いれちがひ雨りやう」); public domain (保護期間満了); read 2026-12-09.
 

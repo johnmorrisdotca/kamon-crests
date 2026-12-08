@@ -31,7 +31,7 @@ const construction: Construction = { guides, shapes, steps: stepsOf(guides, shap
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"The printed ring is about 310 pixels across and 20 thick. Mirror the bar's ends and the two side blades, leaving the upright blade separate. Set the curved foot at 130 pixels from the centre and scale it to 75.7 units inside the medium ring.","ja":"紋帳の輪は直径約310ピクセル、厚さ約20ピクセルです。一の字の両端と左右の剣を対称にそろえ、中央の剣は独立させます。根元の弧は中心から130ピクセルを75.7単位とし、中輪との間に白を残します。"};
+const description: { en: string; ja: string } = {"en":"The printed ring is about 310 pixels across and 20 thick. The printed bar's shoulders differ in height by about 3 pixels, the side blades' outer elbows by 15, and their slots' tips by 13. Mirror the bar's ends and the side blades, keeping the upright blade separate. Scale the curved foot's 130-pixel reach to 75.7 units.","ja":"紋帳の輪は直径約310ピクセル、厚さ約20ピクセルです。原図では一の字の両端の肩が約3ピクセル、左右の剣の外側の折れ目が約15ピクセル、剣の中の切れ込みの先が約13ピクセルずれています。一の字の両端と左右の剣を対称にそろえ、中央の剣は独立させます。根元の弧は中心から130ピクセルを75.7単位とします。"};
 
 export default construction;
 export { construction, description };
