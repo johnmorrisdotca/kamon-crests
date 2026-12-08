@@ -5918,6 +5918,90 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 111 guides, 8 shapes, 154 steps.
 
+## Rain dragon in a circle · 雨竜の丸 (`amaryo-no-maru`)
+
+The printed coil spans about 302 pixels. Smooth the uneven edges of the coil, the head and its narrow mane ribs, clean isolated ink flecks, then centre the drawing on the 200-unit page at 94 units per 153 scan pixels.
+
+紋帳の図は幅約302ピクセルです。丸く巻いた胴、頭、たてがみの細い筋の輪郭を整えて小さな汚れを取り、原図の153ピクセルを94単位として、200単位の枠の中央に置きます。
+
+Note: The dragon coils into a circle, its outline taken from the book's cell with the flecks cleaned. The line is slightly bolder than the print. (竜が丸く巻きます。紋帳の図から輪郭を起こして小さな汚れを取りましたが、線は紋帳より少し太めです。)
+
+Measured: Read from the print: the coil spans about 302 pixels, and a 153-pixel length is set to 94 units. Adopted: the printed outline as vectorised, with isolated flecks and a few interior specks removed, centred on the coil rather than on the ink's bounding box, so the tail hangs lower. The strokes come out slightly bolder than the print's, and the tail and fronds pass outside the 96-unit layout circle by up to 7.7 units. Nothing repeats, so nothing was made equal.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, second row, first column from the right: 雨りやう丸 (右頁二段目右から一列目「雨りやう丸」); public domain (保護期間満了); read 2026-12-09.
+
+1 guides, 1 shapes, 6 steps.
+
+## Dragon in a circle · 竜の丸 (`ryu-no-maru`)
+
+The printed coil spans about 300 pixels. Retain the head in profile, the clawed foot inside the upper arc and the broken field of scales. Clean speckling and set a 160-pixel length read from the print to 94 units on the layout circle.
+
+紋帳の図は幅約300ピクセルです。横向きの顔、胴の上側から内へ出る爪、胴に並ぶ鱗を残します。小さな汚れを取り、原図から測った160ピクセルを94単位として割付の円に収めます。
+
+Note: The head is in profile, with the claw inside the upper arc. The field of scales is coarser than the print's. (頭は横向きで、爪が上の弧の内側に出ます。鱗の目は紋帳より粗くなっています。)
+
+Measured: Read from the print: the coil spans about 300 pixels, and a 160-pixel length is set to 94 units. Adopted: the printed outline as vectorised, with flecks removed. The scale lattice has about half as many cells as the print's, and the lower-left claw and the mouth strokes are heavier. The ink is centred about 2 units low and reaches 93 units from the centre, inside the 96-unit layout circle. Nothing repeats, so nothing was made equal.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, second row, second column from the right: りやうの丸 (右頁二段目右から二列目「りやうの丸」); public domain (保護期間満了); read 2026-12-09.
+
+1 guides, 1 shapes, 6 steps.
+
+## Front-facing dragon in a circle · 竜の丸（正面） (`ryu-no-maru-frame-13`)
+
+The print is about 309 pixels wide and 283 high. Keep the frontal eyes, horns and broad belly segments distinct from the flanking scales. Clean detached ink flecks and set a 157-pixel length read from the print to 94 units.
+
+紋帳の図は幅約309ピクセル、高さ約283ピクセルです。正面を向く顔と角、幅の広い腹の節、両側の鱗をそれぞれ残します。小さな汚れを取り、原図から測った157ピクセルを94単位にします。
+
+Note: The dragon faces forward between flanking scales. The fine texture of the scales is simplified. (竜が正面を向き、両側に鱗が並びます。鱗の細かい模様は簡単にしてあります。)
+
+Measured: Read from the print: about 309 by 283 pixels, and a 157-pixel length set to 94 units. Adopted: the printed outline as vectorised, with detached flecks and the printed page rule removed. The scale ground is solid black with white flecks where the print is stippled, and the jaw teeth and mane lines are heavier. The ink sits about 2.7 units low of centre, and its lower right reaches about 100 units from the centre, past the 96-unit layout circle. The caption 龍の丸 has no kana, so the reading りゅう is adopted. Nothing repeats, so nothing was made equal.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, left page, fourth row, fourth column from the right: 龍の丸 (左頁四段目右から四列目「龍の丸」); public domain (保護期間満了); read 2026-12-09.
+
+1 guides, 1 shapes, 6 steps.
+
+## Three dragon swords and a bar · 竜三つ剣に一の字 (`ryo-mitsu-ken-ni-ichi-no-ji`)
+
+The printed ring is about 310 pixels across. The printed bar's shoulders differ in height by about 3 pixels, the side blades' outer elbows by 15, and their slots' tips by 13. Mirror the bar's ends and the side blades, keeping the upright blade separate. Scale the curved foot's 130-pixel reach to 75.7 units.
+
+紋帳の輪は直径約310ピクセルです。原図では一の字の両端の肩が約3ピクセル、左右の剣の外側の折れ目が約15ピクセル、剣の中の切れ込みの先が約13ピクセルずれています。一の字の両端と左右の剣を対称にそろえ、中央の剣は独立させます。根元の弧は中心から130ピクセルを75.7単位とします。
+
+Note: The printed foot touches the ring's inner line. Here the standard white is kept between them. (紋帳では根元が輪の内側の線につきます。ここでは標準の白を間に残します。)
+
+Measured: Read from the print: the ring about 310 pixels across; the bar's shoulders differ in height by about 3 pixels, the side blades' outer elbows by 15 and their slot tips by 13. Adopted: the bar's ends and the side blades are exact mirrors (rule 16), so the right end's chamfer is used at both ends where the print's left end is squared, and the right slot is as wide as the left; the upright blade is drawn as printed. The white between blades is 3.5 cell pixels, about 2 units, and the foot's 130-pixel reach is set to 75.7 units, which is 96 less the ring's 16.8 and 3.5 more.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, first row, second column from the right: りやう三ッけんニ一の字 (右頁一段目右から二列目「りやう三ッけんニ一の字」); public domain (保護期間満了); read 2026-12-09.
+
+30 guides, 6 shapes, 53 steps.
+
+## Three dragon scales · 竜三つ鱗 (`ryo-mitsu-uroko`)
+
+Three equal scales shaped like crowns, stacked like 三つ鱗: two side by side, their upper corners meeting, and one in front, its foot on the line of their corners. Each scale is ruled: a level foot, two sides that flare outward, and a top edge that runs from each corner down to a shallow dip and up to a point in the middle. Inside, white lines draw an upright triangle from a little above the corners, well under the point, down to the foot, and three ribs on each side, short white strokes that all point to one spot below the foot. A white line parts the front scale from the two behind. The book prints the scales in outline; here they are black and its printed lines are white gaps, as the package draws its outlined crests.
+
+王冠のような形の、同じ鱗を三つ、三つ鱗のように積みます。下の二つは横に並べ、上の角をつき合わせます。上の一つは前に置き、その底を下の二つの角の高さにそろえます。どの鱗も定規で引きます。底は水平で、左右の辺は外へ開き、上の辺は、角から少し下がって浅いくぼみを作り、また上がって、まん中でとがります。中には白い線で、角より少し上（とがった先よりずっと下）から底までの三角形と、左右に三本ずつの短い筋を描きます。筋はどれも、底より下の一点に向かいます。前の鱗と後ろの二つの間には白い線を残します。紋帳では鱗を線だけで描いていますが、ここでは鱗を黒くぬり、印刷の線を白いすき間にしています。
+
+Note: Three matching scale crowns. (同じ形の鱗です。)
+
+Measured: Read from its own cell, in its pixels, at the middle of the printed lines. A scale is about 138 across at its corners and 100 at its foot, 80 from the corners to the foot; its point stands 24 above the corners (20 in the front scale, 24 and 27 in the lower two) and its dips 8 below them, 32 out from the middle. The inner triangle rises from a base 24 across on the foot to 3 above the corners. The ribs, three a side, run from 22 to 66 below the corners (21 to 59 in the front scale, about 24 to 76 in the lower two), 27, 40 and 53 out at their tops, and point to a spot 155 below the corners. The lower pair's corners meet under the front scale, whose foot lies on their corner line. The print's three scales differ by up to 10 in these sizes (the front scale is shallower, its corners 8 apart in height), and its ribs are uneven in number, length and spacing; the drawing makes the three scales exactly equal and each exactly symmetric, with three ribs a side, and sets the crest's centre on the smallest circle that holds it. The printed lines, about 3 pixels wide, are white gaps 3 pixels wide (2 units of the 200 page), and the white that parts the front scale from the two behind is as wide, ruled on lines set off from its foot and sides.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, fourth row, first column from the right: りやう三ッうろこ (右頁、四段目、右から一列目「りやう三ッうろこ」); public domain (保護期間満了); read 2026-12-09.
+
+78 guides, 3 shapes, 87 steps.
+
+## Interlocked rain dragons · 入れ違い雨竜 (`irechigai-amaryo`)
+
+The print is about 294 pixels wide by 229 high. The left-pointing head, the plume to the right and the crooked curls around the edge are kept in their individual positions. Clean ink flecks and set a 149-pixel length read from the print to 94 units.
+
+紋帳の図は幅約294ピクセル、高さ約229ピクセルです。左を向く頭、右に開くたてがみ、まわりの曲がった巻きを原図の位置に残します。小さな汚れを取り、原図から測った149ピクセルを94単位にします。
+
+Note: Two rain dragons cross, and the mane opens to the right. The eye dot is not drawn, and the mane ribs are thicker than the print's. (二匹の雨竜が入れ違いに組み合い、たてがみは右に開きます。目の点は描かず、たてがみの筋は紋帳より太くなっています。)
+
+Measured: Read from the print: about 294 by 229 pixels, and a 149-pixel length set to 94 units. Adopted: the printed outline as vectorised, with flecks and the printed margin rule removed, and the curls kept at their printed places. Differences from the print: the small dot inside the head is missing, the whisker's double line and the two buds at its root are closed up, the upper mane ribs fuse into thicker bands, and the strokes are slightly bolder overall. Nothing repeats, so nothing was made equal.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, first row, first column from the right: いれちがひ雨りやう (右頁一段目右から一列目「いれちがひ雨りやう」); public domain (保護期間満了); read 2026-12-09.
+
+1 guides, 1 shapes, 6 steps.
+
 ## Three lightning spirals · 三つ稲妻 (`mitsu-inazuma`)
 
 A regular hexagon drawn as a cube, its three faces round the middle. The hexagon's corners are marked by stepping the compass round the outer circle from the top; its rim is the band between two hexagons 5 apart, and the three edges that part the faces run from the middle to every second corner. Each face holds a square spiral, a band 5 wide whose runs lie along the face's two edges, that starts on one edge and turns in three turns to a short hook. The spiral of the top face is built in full and the other two where they stand, a third and two thirds of a turn round.
@@ -10189,18 +10273,6 @@ Compared with 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 - Family use / 使用の記録 — Fukushima (Seiwa Genji) · Okumura (Taira) · Uehara (Taira) · Koga (Ryū clan) — Japanese Heraldry (1926), frame 701 / 福島（清和源氏）、奥村（平氏）、上原（平氏）、古賀（劉氏） — 『日本紋章学』（1926年）701コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/701))
 
 8 guides, 3 shapes, 19 steps.
-
-## Ryō three scales · りょう三つ鱗 (`ryo-mitsu-uroko`)
-
-Three equal scales shaped like crowns, stacked like 三つ鱗: two side by side, their upper corners meeting, and one in front, its foot on the line of their corners. Each scale is ruled: a level foot, two sides that flare outward, and a top edge that runs from each corner down to a shallow dip and up to a point in the middle. Inside, white lines draw an upright triangle from a little above the corners, well under the point, down to the foot, and three ribs on each side, short white strokes that all point to one spot below the foot. A white line parts the front scale from the two behind. The book prints the scales in outline; here they are black and its printed lines are white gaps, as the package draws its outlined crests.
-
-王冠のような形の、同じ鱗を三つ、三つ鱗のように積みます。下の二つは横に並べ、上の角をつき合わせます。上の一つは前に置き、その底を下の二つの角の高さにそろえます。どの鱗も定規で引きます。底は水平で、左右の辺は外へ開き、上の辺は、角から少し下がって浅いくぼみを作り、また上がって、まん中でとがります。中には白い線で、角より少し上（とがった先よりずっと下）から底までの三角形と、左右に三本ずつの短い筋を描きます。筋はどれも、底より下の一点に向かいます。前の鱗と後ろの二つの間には白い線を残します。紋帳では鱗を線だけで描いていますが、ここでは鱗を黒くぬり、印刷の線を白いすき間にしています。
-
-Measured: Read from its own cell, in its pixels, at the middle of the printed lines. A scale is about 138 across at its corners and 100 at its foot, 80 from the corners to the foot; its point stands 24 above the corners (20 in the front scale, 24 and 27 in the lower two) and its dips 8 below them, 32 out from the middle. The inner triangle rises from a base 24 across on the foot to 3 above the corners. The ribs, three a side, run from 22 to 66 below the corners (21 to 59 in the front scale, about 24 to 76 in the lower two), 27, 40 and 53 out at their tops, and point to a spot 155 below the corners. The lower pair's corners meet under the front scale, whose foot lies on their corner line. The print's three scales differ by up to 10 in these sizes (the front scale is shallower, its corners 8 apart in height), and its ribs are uneven in number, length and spacing; the drawing makes the three scales exactly equal and each exactly symmetric, with three ribs a side, and sets the crest's centre on the smallest circle that holds it. The printed lines, about 3 pixels wide, are white gaps 3 pixels wide (2 units of the 200 page), and the white that parts the front scale from the two behind is as wide, ruled on lines set off from its foot and sides.
-
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, fourth row, first column from the right: りやう三ッうろこ (右頁、四段目、右から一列目「りやう三ッうろこ」); public domain (保護期間満了); read 2026-12-07.
-
-78 guides, 3 shapes, 87 steps.
 
 ## Three scales in a circle · 丸に三つ鱗 (`maru-ni-mitsu-uroko`)
 

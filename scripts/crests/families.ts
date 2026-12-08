@@ -95,6 +95,7 @@ export const FAMILIES: readonly FamilyDef[] = [
   family("chidori", "animals", "千鳥", "ちどり", "Plover", "chidori"),
   family("hato", "animals", "鳩", "はと", "Dove", "hachiman-bato"),
   family("tsuru", "animals", "鶴", "つる", "Crane", "tsuru-no-maru"),
+  family("ryu", "animals", "龍", "りゅう", "Dragon", "amaryo-no-maru"),
   family("tonbo", "animals", "蜻蛉", "とんぼ", "Dragonfly", "tonbo"),
   family("cho", "animals", "蝶", "ちょう", "Butterfly", "agehacho"),
   family("karigane", "animals", "雁金", "かりがね", "Wild goose", "karigane"),
@@ -194,6 +195,8 @@ export const FAMILIES: readonly FamilyDef[] = [
 
 /** A crest's family when it is not the family of its first motif's: stars are the 星, the 七曜 and the 九曜 by their count and set. */
 const FAMILY_OF: Record<string, string> = {
+  "ryo-mitsu-uroko": "ryu",
+  "ryo-mitsu-ken-ni-ichi-no-ji": "ryu",
   "kan-mokko": "mokko",
   "karakusa-wa": "wa",
   "kikko-hanabishi": "kikko",
@@ -304,6 +307,7 @@ const MOTIF_FAMILY: Record<string, string> = {
   ginger: "myoga",
   "tortoise-shell": "kikko",
   butterfly: "cho",
+  dragon: "ryu",
   dragonfly: "tonbo",
   rabbit: "usagi",
   goose: "karigane",

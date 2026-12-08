@@ -126,6 +126,10 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `mitsu-hana-cho` | 8771 | many fine details |
 | `tsuru-no-maru` | 18228 | many fine details |
 | `tobi-zuru` | 14511 | many fine details |
+| `amaryo-no-maru` | 13290 | many fine details |
+| `ryu-no-maru` | 21200 | many fine details |
+| `ryu-no-maru-frame-13` | 16250 | many fine details |
+| `irechigai-amaryo` | 9511 | many fine details |
 | `mitsu-tsuna-ikari` | 10023 | many fine details |
 | `kuwana-uchiwa` | 9253 | many fine details |
 | `mitsu-ken-kara-uchiwa` | 6218 | many fine details |
