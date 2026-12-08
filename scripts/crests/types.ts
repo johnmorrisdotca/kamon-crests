@@ -35,6 +35,8 @@ export interface CrestDef {
   motifs: MotifUse[];
   /** The families, clans and houses that bore it, as they are generally recorded. */
   families: FamilyUse[];
+  /** Sources for recorded use by particular houses, for the provenance page. */
+  familySources?: (Bi & { url: string })[];
   /** Other names it is searched by. */
   aliases?: string[];
   /** Extra bilingual search terms, with their source described beside the entry. */
@@ -87,6 +89,8 @@ export interface BookSource {
   /** Where on that frame, and the crest's name as the book writes it. */
   place: Bi;
   read: string;
+  /** The organic outline is vectorised from the cited public-domain cell. */
+  vectorised?: true;
   /** For a crest struck with compass and ruler whose proportions were measured from the page: the provenance says "Measured from", not "Drawn from". */
   measured?: true;
   /** For a crest drawn from its own construction that was only set beside this cell, with no number taken from it: the provenance says "Compared with", not "Drawn from". */

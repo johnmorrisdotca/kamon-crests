@@ -263,6 +263,11 @@ const samuraiPanel = `<section class="fam-panels" id="samurai-panel" role="tabpa
           <h2 id="sam-title" data-say="sam_title"></h2>
           <p class="blurb" data-say="sam_blurb"></p>
           <div id="samurai-browse"></div>
+          <section id="samurai-surname" aria-labelledby="samurai-surname-title" hidden>
+            <h3 id="samurai-surname-title" data-say="sam_surname_title"></h3>
+            <p class="blurb" data-say="sam_surname_note"></p>
+            <div class="sam-crests" id="samurai-surname-crests"></div>
+          </section>
           <ul class="sam-grid" id="samurai" data-testid="samurai"></ul>
         </div>
       </section>`;

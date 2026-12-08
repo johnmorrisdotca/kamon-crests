@@ -4,7 +4,7 @@ import { carve, disc, seg, toPath } from "../construct/compass.ts";
 import type { Placing, Region, V } from "../construct/compass.ts";
 import { hanabishiBuild } from "./drawn/hanabishi.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
-import { defineCrest } from "./util.ts";
+import { defineCrest, fam } from "./util.ts";
 
 export const yotsuHanabishi = defineCrest({
   id: "yotsu-hanabishi",
@@ -114,7 +114,11 @@ export const mitsuBoshiNiHitotsuHikiryo = defineCrest({
   romaji: "mitsuboshi ni hitotsu hikiryo",
   frame: "none",
   motifs: [{ motif: "star", count: 3, arrangement: "triangle" }, { motif: "bar", count: 1, arrangement: "single" }],
-  families: [],
+  families: [fam("Watanabe", "渡辺", "わたなべ")],
+  familySources: [
+    { en: "Watanabe (Saga Genji) — Numata, Japanese Heraldry, frame 203",
+      ja: "渡辺（嵯峨源氏） — 沼田頼輔『日本紋章学』203コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/203" },
+  ],
   aliases: ["three stars and one bar", "三つ星一つ引", "三ッほし一ッ引"],
   construction: {
     en: "Three discs of one size, 27 across the radius, set like the character 品, one above two, and a level bar under them, 71 to each side and 40 high. The centres of the discs are (0, 68), (32, 15) and (-32, 15); the bar lies between the level lines at -24 and -64, and its corners stand inside the layout circle.",

@@ -41,7 +41,7 @@ The code of this package is under the MIT licence (see [LICENSE](LICENSE)). So i
 | `mamuki-cho` | 34 | right page, third row, second column from the right: 真むきてふ |
 | `mokko-ni-agehacho` | 28 | right page, fourth row, third column from the right: うりニあげは蝶 |
 | The crests' drawings | Each geometric crest's traditional construction (割付), struck with circles, arcs and lines, written as code in `scripts/crests/` | MIT, this package's own |
-| The leaf and flower crests listed below | Vectorised from a public-domain Meiji crest book at the National Diet Library, cleaned and made symmetric, stored as paths in `scripts/crests/traced/` | The book is public domain; the cleaned paths are MIT, this package's own |
+| The organic crests listed below | Vectorised from a public-domain Meiji crest book at the National Diet Library, cleaned and regularised where symmetric, stored as paths in `scripts/crests/traced/` | The book is public domain; the cleaned paths are MIT, this package's own |
 | The parts vocabulary (frames, motifs, arrangements, turns), in English and Japanese | Written for this package | MIT |
 | The crests' names, readings and the houses that bore them | Public historical facts, recorded in this package's own words | MIT |
 | The present-day users | The public pages named below and in the records, each with the day it was read | Facts, cited |
@@ -50,14 +50,21 @@ The code of this package is under the MIT licence (see [LICENSE](LICENSE)). So i
 ## The designs belong to no one; the drawings are this package's own
 
 A family crest is a design centuries old. No one owns the design, and a design is not a drawing: each maker draws it afresh from
-its rules, and each drawing is its maker's. The geometric crests in this package are drawn from their construction. The leaf and
-flower crests in the table below are vectorised from one crest book whose protection has expired: its outline drawings were filled,
-traced to curves, cleaned of print noise and ink spread, and one half (or one leaf) was kept and mirrored or turned exactly. No scan,
-crop or picture of the book is in the package or the repository: only the paths drawn from it, and this citation. Nothing is taken
+its rules, and each drawing is its maker's. The geometric crests in this package are drawn from their construction. The organic
+crests in the table below were vectorised from a crest book whose protection has expired. Outlines were cleaned of print noise
+and ink spread. Symmetric parts were mirrored or turned exactly. No scan, crop or picture of the book is in the package or the repository: only the paths drawn from it, and this citation. Nothing is taken
 from a modern crest book, a piece of software, a font or a clip-art set (whose drawings are their own), no share-alike source is used,
 and no raster is embedded. The shapes of the crests are described in `docs/provenance.md`.
 
 ### The period book
+
+- 雨竜の丸 (`amaryo-no-maru`) was vectorised from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, second row, first column from the right (雨りやう丸). Read 2026-12-09. / 2026年12月9日に14コマ右頁二段目右から一列目を確認しました。
+- 竜の丸 (`ryu-no-maru`) was vectorised from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, second row, second column from the right (りやうの丸). Read 2026-12-09. / 2026年12月9日に14コマ右頁二段目右から二列目を確認しました。
+- 竜の丸（正面） (`ryu-no-maru-frame-13`) was vectorised from [frame 13](https://dl.ndl.go.jp/pid/780550/1/13), left page, fourth row, fourth column from the right (龍の丸). Read 2026-12-09. / 2026年12月9日に13コマ左頁四段目右から四列目を確認しました。
+- 入れ違い雨竜 (`irechigai-amaryo`) was vectorised from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, first row, first column from the right (いれちがひ雨りやう). Read 2026-12-09. / 2026年12月9日に14コマ右頁一段目右から一列目を確認しました。
+- 竜三つ鱗 (`ryo-mitsu-uroko`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, fourth row, first column from the right (りやう三ッうろこ). Rechecked 2026-12-09. / 2026年12月9日に14コマ右頁四段目右から一列目を再確認しました。
+- 竜三つ剣に一の字 (`ryo-mitsu-ken-ni-ichi-no-ji`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, first row, second column from the right (りやう三ッけんニ一の字). Read 2026-12-09. / 2026年12月9日に14コマ右頁一段目右から二列目を確認しました。
+- 竜の木瓜 (`ryo-no-mokko`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, third row, first column from the right (りやうの瓜). Read 2026-12-09. / 2026年12月9日に14コマ右頁三段目右から一列目を確認しました。
 
 伊呂波分新撰紋帳 (*Iroha-wake shinsen monchō*), edited by 井上勝五郎 (Inoue Katsugorō), published by 薫志堂 (Kunshidō), Tokyo, 1892
 (明治25年). National Diet Library Digital Collections, [info:ndljp/pid/780550](https://dl.ndl.go.jp/pid/780550), call number 特59-56,
@@ -852,6 +859,29 @@ Crests are measured only from the 1892 crest book, cell by cell as listed here. 
 
 一文字に三つ星 (`ichimonji-mitsuboshi`) was measured from frame 9 of the 1892 crest book (left page, fourth row, third column from the right, 長門三ッ星一の字), the same cell as 長門三つ星一の字 (`nagato-mitsu-boshi-ichi-no-ji`), and the two share one drawing.
 
+抱き芭蕉 (`daki-basho`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, second row, second column from the right, たきはせを), read on 2026-12-09. 1892年の紋帳8コマ（右頁、二段目、右から二列目「たきはせを」）を2026年12月9日に読み、寸法を測りました。
+
+割り大根 (`wari-daikon`) was measured from [frame 20 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/20) (left page, third row, fourth column from the right, ワリだいこん), read on 2026-12-09. 1892年の紋帳20コマ（左頁、三段目、右から四列目「ワリだいこん」）を2026年12月9日に読み、寸法を測りました。
+
+茄子切り (`nasu-kiri`) was measured from [frame 24 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/24) (right page, first row, fourth column from the right, なすびきり), read on 2026-12-09. 1892年の紋帳24コマ（右頁、一段目、右から四列目「なすびきり」）を2026年12月9日に読み、寸法を測りました。
+
+浮線綾 (`fusen-ryo`) was measured from [frame 32 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/32) (left page, first row, fourth column from the right, ふせんりやう), read on 2026-12-09. 1892年の紋帳32コマ（左頁、一段目、右から四列目「ふせんりやう」）を2026年12月9日に読み、寸法を測りました。
+
+伊勢海老 (`ise-ebi`) was measured from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, third row, first column from the right, 伊勢えび), read on 2026-12-09. 1892年の紋帳43コマ（右頁、三段目、右から一列目「伊勢えび」）を2026年12月9日に読み、寸法を測りました。
+
+浪に燕 (`nami-ni-tsubame`) was measured from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (left page, first row, third column from the right, 浪につばめ), read on 2026-12-09. 1892年の紋帳23コマ（左頁、一段目、右から三列目「浪につばめ」）を2026年12月9日に読み、寸法を測りました。
+軍配団扇 (`gunbai-uchiwa`) was measured from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (right page, fourth row, first column from the right, ぐんばいうちは), read on 2026-12-09. 1892年の紋帳26コマ（右頁、四段目、右から一列目）を2026年12月9日に読み、寸法を測りました。
+
+槍違い打ち締め (`yari-chigai-uchishime`) was measured from [frame 27 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/27) (right page, fourth row, first column from the right, やりちがひ打メ), read on 2026-12-09. 1892年の紋帳27コマ（右頁、四段目、右から一列目）を2026年12月9日に読み、寸法を測りました。
+
+富士の山 (`fuji-no-yama`) was measured from [frame 29 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/29) (right page, second row, second column from the right, ふじの山), read on 2026-12-09. 1892年の紋帳29コマ（右頁、二段目、右から二列目）を2026年12月9日に読み、寸法を測りました。
+
+浪に千鳥 (`nami-ni-chidori`) was measured from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (left page, first row, second column from the right, 浪に千鳥), read on 2026-12-09. 1892年の紋帳23コマ（左頁、一段目、右から二列目）を2026年12月9日に読み、寸法を測りました。
+
+舟 (`fune`) was measured from [frame 32 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/32) (left page, third row, third column from the right, ふ□), read on 2026-12-09. 1892年の紋帳32コマ（左頁、三段目、右から三列目）を2026年12月9日に読み、寸法を測りました。
+
+花州浜 (`hana-suhama`) was measured from [frame 45 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/45) (left page, third row, third column from the right, 花すはま), read on 2026-12-09. 1892年の紋帳45コマ（左頁、三段目、右から三列目）を2026年12月9日に読み、寸法を測りました。
+
 ## Names, readings and houses
 
 The Japanese names, their readings and the houses recorded as bearing each crest are historical facts, written here in the package's
@@ -1009,6 +1039,30 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 笹菱 (`sasa-bishi`) was measured from frame 37 of the 1892 crest book (left page, third row, fourth column from the right, さゝひし).
 五つ唐鐶に井桁 (`itsutsu-karakan-ni-igeta`) was measured from frame 27 of the 1892 crest book (left page, first row, third column from the right, 五ッ唐環井げた).
 波巴 (`nami-domoe`) was measured from frame 23 of the 1892 crest book (left page, fourth row, first column from the right, 浪ともゑ). It was redrawn from that cell.
+
+上杉笹 (`uesugi-zasa`) was measured from [frame 38 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/38) (right page, third row, second column from the right, 上杉さゝ), read on 2026-12-09. 1892年の紋帳38コマ（右頁、三段目、右から二列目「上杉さゝ」）を2026年12月9日に読み、寸法を測りました。
+
+蔓団扇 (`tsuru-uchiwa`) was measured from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (right page, third row, second column from the right, うちは), read on 2026-12-09. 1892年の紋帳26コマ（右頁、三段目、右から二列目「うちは」）を2026年12月9日に読み、寸法を測りました。
+
+軍配団扇 (`gunbai-uchiwa`) was measured from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (right page, fourth row, first column from the right, ぐんばいうちは), read on 2026-12-09. 1892年の紋帳26コマ（右頁、四段目、右から一列目「ぐんばいうちは」）を2026年12月9日に読み、寸法を測りました。
+
+割り大根 (`wari-daikon`) was measured from [frame 20 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/20) (left page, third row, fourth column from the right, ワリだいこん), read on 2026-12-09. 1892年の紋帳20コマ（左頁、三段目、右から四列目「ワリだいこん」）を2026年12月9日に読み、寸法を測りました。
+
+鳳凰 (`hoo`) was measured from [frame 10 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/10) (left page, first row, first column from the right, 鳳凰), read on 2026-12-09. 1892年の紋帳10コマ（左頁、一段目、右から一列目「鳳凰」）を2026年12月9日に読み、寸法を測りました。
+
+富士の山 (`fuji-no-yama`) was measured from [frame 29 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/29) (right page, second row, second column from the right, ふじの山), read on 2026-12-09. 1892年の紋帳29コマ（右頁、二段目、右から二列目「ふじの山」）を2026年12月9日に読み、寸法を測りました。
+
+大将烏帽子 (`taisho-eboshi`) was measured from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, first row, first column from the right, 大将えぼし), read on 2026-12-09. 1892年の紋帳43コマ（右頁、一段目、右から一列目「大将えぼし」）を2026年12月9日に読み、寸法を測りました。
+
+星兜 (`hoshi-kabuto`) was measured from [frame 19 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/19) (left page, third row, second column from the right, ほしかぶと), read on 2026-12-09. 1892年の紋帳19コマ（左頁、三段目、右から二列目「ほしかぶと」）を2026年12月9日に読み、寸法を測りました。
+
+槍違い打ち締め (`yari-chigai-uchishime`) was measured from [frame 27 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/27) (right page, fourth row, first column from the right, やりちがひ打メ), read on 2026-12-09. 1892年の紋帳27コマ（右頁、四段目、右から一列目「やりちがひ打メ」）を2026年12月9日に読み、寸法を測りました。
+
+浮線綾 (`fusen-ryo`) was measured from [frame 32 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/32) (left page, first row, fourth column from the right, ふせんりやう), read on 2026-12-09. 1892年の紋帳32コマ（左頁、一段目、右から四列目「ふせんりやう」）を2026年12月9日に読み、寸法を測りました。
+
+茄子切り (`nasu-kiri`) was measured from [frame 24 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/24) (right page, first row, fourth column from the right, なすびきり), read on 2026-12-09. 1892年の紋帳24コマ（右頁、一段目、右から四列目「なすびきり」）を2026年12月9日に読み、寸法を測りました。
+
+抱き棕櫚 (`daki-shuro`) was measured from [frame 42 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/42) (left page, fourth row, third column from the right, だきしゆろ), read on 2026-12-09. 1892年の紋帳42コマ（左頁、四段目、右から三列目「だきしゆろ」）を2026年12月9日に読み、寸法を測りました。
 
 花車雪輪 (`hanaguruma-yukiwa`) was measured from frame 41 of the 1892 crest book (left page, second row, first column from the right, 花ぐるまゆきわ).
 
@@ -1179,3 +1233,13 @@ The shapes of these crests were measured, as numbers only, from present-day pict
 
 The package has no runtime dependency. The tools it is built and tested with (TypeScript, tsup, esbuild, ESLint, Vitest and Playwright) are
 development dependencies under their own licences (MIT and Apache-2.0), and none of their code is in the package.
+
+抱き芭蕉 (`daki-basho`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, second row, second column from the right, たきはせを), read on 2026-12-09. 1892年の紋帳8コマ（右頁、二段目、右から二列目「たきはせを」）を2026年12月9日に読み、寸法を測りました。
+
+伊勢海老 (`ise-ebi`) was measured from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, third row, first column from the right, 伊勢えび), read on 2026-12-09. 1892年の紋帳43コマ（右頁、三段目、右から一列目「伊勢えび」）を2026年12月9日に読み、寸法を測りました。
+
+波に燕 (`nami-ni-tsubame`) was measured from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (left page, first row, third column from the right, 浪につばめ), read on 2026-12-09. 1892年の紋帳23コマ（左頁、一段目、右から三列目「浪につばめ」）を2026年12月9日に読み、寸法を測りました。
+
+二羽鵯 (`niwa-hiyodori`) was measured from [frame 44 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/44) (right page, fourth row, fourth column from the right, 二ひきひよとり), read on 2026-12-09. 1892年の紋帳44コマ（右頁、四段目、右から四列目「二ひきひよとり」）を2026年12月9日に読み、寸法を測りました。
+
+止まり鷹 (`tomari-taka`) was measured from [frame 21 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/21) (right page, third row, fourth column from the right, とまりたか), read on 2026-12-09. 1892年の紋帳21コマ（右頁、三段目、右から四列目「とまりたか」）を2026年12月9日に読み、寸法を測りました。

@@ -721,7 +721,8 @@
   "familyEn": "Radish (daikon)",
   "tier": 1,
   "sources": [
-   "ja.wikipedia 家紋の一覧 (name only)"
+   "ja.wikipedia 家紋の一覧 (name only)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 20, left page, row 3, column 4 (name only)"
   ],
   "houses": []
  },
@@ -12319,8 +12320,8 @@
  },
  {
   "ja": "竜の丸",
-  "reading": "りゅうのまる",
-  "romaji": "ryū no maru",
+  "reading": "りょうのまる",
+  "romaji": "ryō no maru",
   "en": "Dragon in a circle",
   "chapter": "animals",
   "family": "龍",
@@ -12329,7 +12330,22 @@
   "tier": 1,
   "sources": [
    "ja.wikipedia 家紋の一覧 (name list)",
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 13, left page, row 4, column 4 (name only)"
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 14, right page, row 2, column 2 (りやうの丸)"
+  ],
+  "houses": []
+ },
+ {
+  "ja": "竜の丸（正面）",
+  "reading": "りゅうのまる",
+  "romaji": "ryū no maru",
+  "en": "Front-facing dragon in a circle",
+  "chapter": "animals",
+  "family": "龍",
+  "familyReading": "りゅう",
+  "familyEn": "Dragon",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 13, left page, row 4, column 4 (龍の丸)"
   ],
   "houses": []
  },
@@ -12380,6 +12396,21 @@
   "houses": []
  },
  {
+  "ja": "竜三つ鱗",
+  "reading": "りょうみつうろこ",
+  "romaji": "ryō mitsu uroko",
+  "en": "Three dragon scales",
+  "chapter": "animals",
+  "family": "龍",
+  "familyReading": "りゅう",
+  "familyEn": "Dragon",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 14, right page, row 4, column 1 (りやう三ッうろこ)"
+  ],
+  "houses": []
+ },
+ {
   "ja": "天竜の丸",
   "reading": "てんりゅうのまる",
   "romaji": "tenryū no maru",
@@ -12410,17 +12441,18 @@
   "houses": []
  },
  {
-  "ja": "丸に竜剣に一文字",
-  "reading": "まるにりゅうけんにいちもんじ",
-  "romaji": "maru ni ryū ken ni ichimonji",
-  "en": "Dragon sword with a bar in a circle",
+  "ja": "竜三つ剣に一の字",
+  "reading": "りょうみつけんにいちのじ",
+  "romaji": "ryō mitsu ken ni ichi no ji",
+  "en": "Three dragon swords and a bar",
   "chapter": "animals",
   "family": "龍",
   "familyReading": "りゅう",
   "familyEn": "Dragon",
   "tier": 3,
   "sources": [
-   "ja.wikipedia 家紋の一覧 (name list)"
+   "ja.wikipedia 家紋の一覧 (name list: 丸に竜剣に一文字)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 14, right page, row 1, column 2 (りやう三ッけんニ一の字)"
   ],
   "houses": []
  },
@@ -12691,21 +12723,6 @@
   "familyReading": "くよう",
   "familyEn": "Nine luminaries",
   "tier": 3,
-  "sources": [
-   "ja.wikipedia 家紋の一覧 (name list)"
-  ],
-  "houses": []
- },
- {
-  "ja": "富士",
-  "reading": "ふじ",
-  "romaji": "fuji",
-  "en": "Mount Fuji",
-  "chapter": "nature",
-  "family": "富士",
-  "familyReading": "ふじ",
-  "familyEn": "Mount Fuji",
-  "tier": 1,
   "sources": [
    "ja.wikipedia 家紋の一覧 (name list)"
   ],
@@ -24319,8 +24336,7 @@
   "tier": 1,
   "sources": [
    "ja.wikipedia 家紋の一覧 (name list)",
-   "koubou-k.com 家紋検索 name index (name only)",
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 41, right page, row 2, column 2 (name only)"
+   "koubou-k.com 家紋検索 name index (name only)"
   ],
   "houses": []
  },
@@ -24425,7 +24441,8 @@
   "familyEn": "Tortoise shell",
   "tier": 2,
   "sources": [
-   "koubou-k.com 家紋検索 name index (name only)"
+   "koubou-k.com 家紋検索 name index (name only)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 41, right page, row 2, column 2 (name only)"
   ],
   "houses": []
  },
@@ -25299,22 +25316,6 @@
   "note": "The caption ties the Shinano 守矢 house to this form"
  },
  {
-  "ja": "左卍",
-  "reading": "ひだりまんじ",
-  "romaji": "hidari manji",
-  "en": "Left manji",
-  "chapter": "patterns",
-  "family": "卍",
-  "familyReading": "まんじ",
-  "familyEn": "Manji",
-  "tier": 1,
-  "sources": [
-   "koubou-k.com 家紋検索 name index (name only)",
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 29, left page, row 4, column 4 (name only)"
-  ],
-  "houses": []
- },
- {
   "ja": "丸に左万字",
   "reading": "まるにひだりまんじ",
   "romaji": "maru ni hidari manji",
@@ -25326,45 +25327,14 @@
   "tier": 1,
   "sources": [
    "ja.wikipedia 家紋の一覧 (name list)",
-   "ja.wikipedia 卍"
+   "ja.wikipedia 卍",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 30, right page, row 1, column 1 (name only)"
   ],
   "houses": [
    "横山",
    "蜂須賀"
-  ]
- },
- {
-  "ja": "丸に卍",
-  "reading": "まるにまんじ",
-  "romaji": "maru ni manji",
-  "en": "Manji in a circle",
-  "chapter": "patterns",
-  "family": "卍",
-  "familyReading": "まんじ",
-  "familyEn": "Manji",
-  "tier": 1,
-  "sources": [
-   "ja.wikipedia 家紋の一覧 (name list)",
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 30, right page, row 1, column 1 (name only)"
   ],
-  "houses": []
- },
- {
-  "ja": "卍",
-  "reading": "まんじ",
-  "romaji": "manji",
-  "en": "Manji",
-  "chapter": "patterns",
-  "family": "卍",
-  "familyReading": "まんじ",
-  "familyEn": "Manji",
-  "tier": 1,
-  "sources": [
-   "ja.wikipedia 家紋の一覧 (name list)",
-   "koubou-k.com 家紋検索 name index (name only)"
-  ],
-  "houses": [],
-  "note": "Also written 万字"
+  "note": "Also written 丸に卍"
  },
  {
   "ja": "右卍",
@@ -25400,20 +25370,23 @@
   "ja": "左万字",
   "reading": "ひだりまんじ",
   "romaji": "hidari manji",
-  "en": "Left manji (万字 spelling)",
+  "en": "Left manji",
   "chapter": "patterns",
   "family": "卍",
   "familyReading": "まんじ",
   "familyEn": "Manji",
-  "tier": 2,
+  "tier": 1,
   "sources": [
-   "ja.wikipedia 卍"
+   "ja.wikipedia 卍",
+   "koubou-k.com 家紋検索 name index (name only)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 29, left page, row 4, column 4 (name only)",
+   "ja.wikipedia 家紋の一覧 (name list)"
   ],
   "houses": [
    "大給松平",
    "高木"
   ],
-  "note": "Same crest as 左卍"
+  "note": "Also written 左卍 or 卍"
  },
  {
   "ja": "五つ割左万字",
@@ -28567,24 +28540,6 @@
   "tier": 1,
   "sources": [
    "koubou-k.com 家紋検索 name index (name only)"
-  ],
-  "houses": []
- },
- {
-  "ja": "松皮菱",
-  "reading": "まつかわびし",
-  "romaji": "matsukawa bishi",
-  "en": "Pine-bark lozenge",
-  "chapter": "patterns",
-  "family": "菱",
-  "familyReading": "ひし",
-  "familyEn": "Lozenge",
-  "tier": 1,
-  "sources": [
-   "ja.wikipedia 家紋の一覧 (name list)",
-   "koubou-k.com 家紋検索 name index (name only)",
-   "ja.wikipedia 菱 (article)",
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 43, right page, row 3, column 3 (name only)"
   ],
   "houses": []
  },
@@ -34943,9 +34898,10 @@
   "family": "富士",
   "familyReading": "ふじ",
   "familyEn": "Mount Fuji",
-  "tier": 3,
+  "tier": 1,
   "sources": [
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 29, right page, row 2, column 2 (name only)"
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 29, right page, row 2, column 2 (name only)",
+   "ja.wikipedia 家紋の一覧 (name list)"
   ],
   "houses": [],
   "bookSpelling": "ふじの山"
@@ -35179,10 +35135,10 @@
   "familyEn": "Helmet",
   "tier": 3,
   "sources": [
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 19, left page, row 2, column 3 (name only)"
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 19, left page, row 3, column 2 (name only)"
   ],
   "houses": [],
-  "bookSpelling": "ほし兜"
+  "bookSpelling": "ほしかぶと"
  },
  {
   "ja": "糸輪に宝結び",
@@ -41723,5 +41679,53 @@
   ],
   "houses": [],
   "bookSpelling": "中ワニ一ッいかり"
+ },
+ {
+  "ja": "槍違い打ち締め",
+  "reading": "やりちがいうちしめ",
+  "romaji": "yari chigai uchishime",
+  "en": "Crossed spears",
+  "chapter": "objects",
+  "family": "槍",
+  "familyReading": "やり",
+  "familyEn": "Spear",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 27, right page, row 4, column 1 (name only)"
+  ],
+  "houses": [],
+  "bookSpelling": "やりちがひ打メ"
+ },
+ {
+  "ja": "浮線綾",
+  "reading": "ふせんりょう",
+  "romaji": "fusen ryō",
+  "en": "Woven-ribbon pattern",
+  "chapter": "patterns",
+  "family": "浮線綾",
+  "familyReading": "ふせんりょう",
+  "familyEn": "Woven-ribbon pattern",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 32, left page, row 1, column 4 (name only)"
+  ],
+  "houses": [],
+  "bookSpelling": "ふせんりやう"
+ },
+ {
+  "ja": "二羽鵯",
+  "reading": "にわひよどり",
+  "romaji": "niwa hiyodori",
+  "en": "Two bulbuls",
+  "chapter": "animals",
+  "family": "鵯",
+  "familyReading": "ひよどり",
+  "familyEn": "Bulbul",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 44, right page, row 4, column 4 (name and drawing)"
+  ],
+  "houses": [],
+  "bookSpelling": "二ひきひよとり"
  }
 ]

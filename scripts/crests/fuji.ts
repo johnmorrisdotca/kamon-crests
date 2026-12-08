@@ -2,7 +2,7 @@ import { RING_GAP } from "../construct/builder.ts";
 import { R } from "../construct/geo.ts";
 import { agariFujiBuild, andoFujiBuild, fujiHanabishiBuild, katateFujiBuild, naitoFujiBuild, hanaFujiBuild, futatsuFujiBuild, futatsuFujiDomoeBuild, okuboFujiBuild, sagariBaraFujiBuild, shibataFujiBuild, yatsuFujiBuild, musubiFujiBuild, tsuruFujiBuild } from "./drawn/fuji.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
-import { defineCrest } from "./util.ts";
+import { defineCrest, fam } from "./util.ts";
 
 export const andoFuji = defineCrest({
   id: "ando-fuji",
@@ -143,7 +143,28 @@ export const agariFuji = defineCrest({
   romaji: "agari-fuji",
   frame: "none",
   motifs: [{ motif: "wisteria", count: 2, arrangement: "upright" }],
-  families: [],
+  families: [
+    fam("Ando", "安藤", "あんどう"),
+    fam("Ueno", "上野", "うえの"),
+    fam("Kato", "加藤", "かとう"),
+    fam("Kondo", "近藤", "こんどう"),
+    fam("Sakamoto", "坂本", "さかもと"),
+    fam("Shibata", "柴田", "しばた"),
+    fam("Takagi", "高木", "たかぎ"),
+    fam("Tamura", "田村", "たむら"),
+    fam("Nakajima", "中島", "なかじま"),
+    fam("Nakamura", "中村", "なかむら"),
+    fam("Hasegawa", "長谷川", "はせがわ"),
+    fam("Yamashita", "山下", "やました"),
+  ],
+  familySources: [
+    { en: "Kato (Fujiwara, Toshihito line) · Kondo (Seiwa Genji, Yorikiyo line) · Sakamoto (Taira branch) · Shibata (Seiwa Genji branch) · Takagi (Fujiwara, Michitaka line) · Nakajima (Seiwa Genji branch) · Nakamura (Fujiwara, Michinaga line) — Numata, Japanese Heraldry, frame 278",
+      ja: "加藤（藤原氏利仁流）、近藤（清和源氏頼清流）、坂本（平氏支流）、柴田（清和源氏支流）、高木（藤原氏道隆流）、中島（清和源氏支流）、中村（藤原氏道長流） — 沼田頼輔『日本紋章学』278コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/278" },
+    { en: "Ando (Fujiwara, Hidesato line) · Ueno (Fujiwara branch) · Hasegawa (Fujiwara, Hidesato line) · Yamashita (Fujiwara branch) — Numata, Japanese Heraldry, frame 279",
+      ja: "安藤（藤原氏秀郷流）、上野（藤原氏支流）、長谷川（藤原氏秀郷流）、山下（藤原氏支流） — 沼田頼輔『日本紋章学』279コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/279" },
+    { en: "Tamura (Sakanoue clan) — Numata, Japanese Heraldry, frame 280",
+      ja: "田村（坂上氏） — 沼田頼輔『日本紋章学』280コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/280" },
+  ],
   aliases: ["上り藤"],
   construction: { en: "Two mirror-image racemes rise from the sides and nearly meet over the three long leaves.", ja: "左右反転した二つの花房が両脇から上がり、三枚の長い葉の上で、触れそうなほど近づきます。" },
   measured: "The two racemes taper into the rounded ends at the top. The three leaves grow from one short stalk below.",
@@ -245,7 +266,11 @@ export const shibataFuji = defineCrest({
   romaji: "Shibata-fuji",
   frame: "none",
   motifs: [{ motif: "wisteria", count: 2, arrangement: "hanging" }],
-  families: [],
+  families: [fam("Shibata", "柴田", "しばた")],
+  familySources: [
+    { en: "Shibata (Shibata houses. Branch unspecified) — Nippon Tabi Magazine, Shibata family history with Yasuto Fudaba",
+      ja: "柴田（柴田家の用例。系統は不明） — ニッポン旅マガジン「柴田さんのルーツを探せ！」（取材・編集協力 札場靖人）", url: "https://tabi-mag.jp/roots-shibata/" },
+  ],
   aliases: ["柴田ふぢ"],
   construction: { en: "Two wisteria sprays hang from rounded leaves. Below the calyx, a narrow-waisted bar flares to rounded ends.", ja: "丸みのある葉から二つの藤の花房が垂れます。萼の下には、中央がくびれ、両端が丸く広がる棒を置きます。" },
   measured: "The span, spacing and proportions of the sprays, crown and solid bar are from the book cell. The two sprays are made exactly symmetrical, and pairs of broad curves and round ends form a single low bar.",
