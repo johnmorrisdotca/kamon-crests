@@ -690,7 +690,7 @@
 | 826 | `chigai-tsuzumi` | 違い鼓 | Crossed hand drums | tsuzumi | arrangement | none | hand-drum ×2 | 1584 |
 | 824 | `narabi-kodo` | 並び鼓胴 | Two drum bodies side by side | tsuzumi | arrangement | none | hand-drum ×2 | 540 |
 | 476 | `mitsu-tabane-noshi` | 三つ束ね熨斗 | Three bundled noshi | noshi | base | none | noshi ×3 | 1461 |
-| 1032 | `hitotsu-noshi` | 一つ熨斗 | Single noshi | noshi | arrangement | none | noshi ×1 | 1841 |
+| 1032 | `hitotsu-noshi` | 一つ熨斗 | Single noshi | noshi | arrangement | none | noshi ×1 | 2057 |
 | 734 | `noshi-cho` | 熨斗蝶 | Butterfly of folded paper | noshi | arrangement | none | noshi ×1 | 1844 |
 | 829 | `tabane-noshi` | 束ね熨斗 | Bundled noshi | noshi | arrangement | none | noshi ×1 | 1930 |
 | 828 | `noshi-no-maru` | 熨斗の丸 | Noshi strips in a ring | noshi | arrangement | none | noshi ×5 | 2218 |

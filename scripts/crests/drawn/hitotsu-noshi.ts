@@ -4,7 +4,7 @@
 // The points are the print's, in the cell's pixels (x to the right, y down), each a corner or a point the printed line passes.
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
-import { arcA, carveWhere, disc, inside, pieceEnd, pieceStart, seg, shortArc, toPath, vadd, vmul, vsub, vunit } from "../../construct/compass.ts";
+import { arcA, carveWhere, disc, inside, pieceEnd, pieceStart, reversedRun, seg, shortArc, toPath, vadd, vmul, vsub, vunit } from "../../construct/compass.ts";
 import type { Piece, Region, V } from "../../construct/compass.ts";
 
 /** The middle of the cell. */
@@ -70,8 +70,21 @@ const TIE_TOP: At[] = [[134, 183.5], [167.5, 175.5], [189.5, 166]];
 const TIE_BOTTOM: At[] = [[148.5, 219.5], [155.5, 221.5], [193, 213], [203.5, 205.5]];
 const TIE: At[] = [TIE_TOP[0], partway(TIE_TOP[0], TIE_TOP[1], 14.5 / 33.5), TIE_TOP[1], TIE_TOP[2]];
 const TIE_FOOT: At[] = [TIE_BOTTOM[0], TIE_BOTTOM[1], partway(TIE_BOTTOM[1], TIE_BOTTOM[2], 10.5 / 37.5), partway(TIE_BOTTOM[1], TIE_BOTTOM[2], 24.5 / 37.5), TIE_BOTTOM[2], TIE_BOTTOM[3]];
-/** The tie's three cords are made equal: each side is ruled straight from the top line to the foot and parted in three, and so is the tie at x 170, where the top line passes 174.4 and the foot 218.6. */
-const TIE_MIDDLE: At[] = [[170, 174.4], [170, 218.6]];
+/** The point a part `s` of the way along a ruled run of the print, by its width from its first corner to its last. */
+const along = (line: At[], s: number): [number, number] => {
+  const x = line[0][0] + (line[line.length - 1][0] - line[0][0]) * s;
+  const i = Math.max(0, line.findIndex((p, j) => j > 0 && p[0] >= x) - 1);
+
+  return partway(line[i], line[i + 1], (x - line[i][0]) / (line[i + 1][0] - line[i][0]));
+};
+/** Where the top line or the foot bends, as parts of the way along the tie. */
+const TIE_BENDS = [...new Set([TIE_TOP, TIE_BOTTOM].flatMap((line) => line.map((p) => (p[0] - line[0][0]) / (line[line.length - 1][0] - line[0][0]))))].sort((a, b) => a - b);
+/**
+ * The tie's three cords are made equal: the two lines between them stand a third and two thirds of the way from the top line to the foot,
+ * at every point along the tie, so each cord is as wide as the others wherever it is measured from top to foot, and they bend where the
+ * top line or the foot bends.
+ */
+const cordLine = (k: number): At[] => TIE_BENDS.map((s) => partway(along(TIE_TOP, s), along(TIE_BOTTOM, s), k / 3));
 const TIE_LEFT: At[] = [TIE[0], partway(TIE[0], TIE_FOOT[0], 1 / 3), partway(TIE[0], TIE_FOOT[0], 2 / 3), TIE_FOOT[0]];
 const TIE_RIGHT: At[] = [TIE[3], partway(TIE[3], TIE_FOOT[5], 1 / 3), partway(TIE[3], TIE_FOOT[5], 2 / 3), TIE_FOOT[5]];
 const FOOT_LEFT: At = [163, 300];
@@ -87,7 +100,8 @@ const RIGHT_FOLD_CORNER: At = [281, 266];
 const RIGHT_FOLD_FOOT: At = [250.5, 282];
 const RIGHT_FOLD_MEET: At = [255, 257];
 const LOW_FOLD: At = [96.5, 242.5];
-const LOW_FOLD_FOOT: At = [102, 277.5];
+const LOW_FOLD_FOOT: At = [101, 283];
+const LOW_FOLD_BEND: At = [118, 283.5];
 const LOW_FOLD_MEET: At = [157, 272];
 /** How many of the page's units a pixel is: the figure's farthest corner, the lower right strip's point, stands 94 out. */
 const K = 94 / Math.hypot(FOOT_D[0] - CX, FOOT_D[1] - CY);
@@ -98,8 +112,8 @@ const LEFT_C: At[] = [C_TOP_LEFT, [163, 112, 1], UPPER_JOIN];
 const RIGHT_C: At[] = [C_TOP_RIGHT, FLAP_ROOT, [187, 138, 1], TIE[3]];
 const DIAGONAL: At[] = [LEFT_FOLD, LEFT_FOLD_CREASE, TIE[0]];
 const LEFT_FOLD_EDGE: At[] = [LEFT_FOLD, LEFT_FOLD_KNEE, LEFT_FOLD_FOOT, LEFT_FOLD_HEEL, LEFT_FOLD_CREASE];
-const T1: At[] = [TIE_LEFT[1], [...partway(TIE_MIDDLE[0], TIE_MIDDLE[1], 1 / 3), 1] as At, TIE_RIGHT[1]];
-const T2: At[] = [TIE_LEFT[2], [...partway(TIE_MIDDLE[0], TIE_MIDDLE[1], 2 / 3), 1] as At, TIE_RIGHT[2]];
+const T1: At[] = [TIE_LEFT[1], ...cordLine(1).slice(1, -1), TIE_RIGHT[1]];
+const T2: At[] = [TIE_LEFT[2], ...cordLine(2).slice(1, -1), TIE_RIGHT[2]];
 const D1: At[] = [TIE_FOOT[1], LOW_FOLD_MEET, FOOT_LEFT];
 const D2: At[] = [TIE_FOOT[2], [176.5, 261.5, 1], FOOT_STEP, FOOT_A];
 const D3: At[] = [TIE_FOOT[3], [202.5, 265.5, 1], FOOT_B];
@@ -111,7 +125,7 @@ const LINES: At[][] = [
   [TOP_LEFT, TIP], L1, RIGHT_A, LEFT_C, [C_TOP_LEFT, C_TOP_RIGHT], RIGHT_C, [C_TOP_RIGHT, FLAP_EDGE, FLAP_TIP, FLAP_FOOT, FLAP_ROOT],
   [LEFT_FOLD, FOLD_TOP], LEFT_FOLD_EDGE, DIAGONAL, [TIE[0], TIE_FOOT[0]], TIE_TOP, [TIE[3], TIE_FOOT[5]], T1, T2, TIE_BOTTOM,
   D1, D2, D3, D4, D5, [RIGHT_FOLD_MEET, RIGHT_FOLD, RIGHT_FOLD_TOP, RIGHT_FOLD_CROSS, RIGHT_FOLD_CORNER, RIGHT_FOLD_FOOT],
-  [FOOT_LEFT, FOOT_STEP], [FOOT_A, FOOT_B, FOOT_C, FOOT_D], [LOW_FOLD_MEET, LOW_FOLD, LOW_FOLD_FOOT, FOOT_LEFT],
+  [FOOT_LEFT, FOOT_STEP], [FOOT_A, FOOT_B, FOOT_C, FOOT_D], [LOW_FOLD_MEET, LOW_FOLD, LOW_FOLD_FOOT, LOW_FOLD_BEND, FOOT_LEFT],
 ];
 
 /** The black pieces: the strips, the flaps and the tie, each closed by the printed lines round it. */
@@ -127,7 +141,7 @@ const PIECES: At[][] = [
   [TIE_FOOT[3], TIE_FOOT[4], [216.5, 253, 1], RIGHT_FOLD_FOOT, FOOT_D, FOOT_C, FOOT_B, [202.5, 265.5, 1], TIE_FOOT[3]],
   [TIE_FOOT[4], TIE_FOOT[5], [222, 237, 1], RIGHT_FOLD_MEET, RIGHT_FOLD_CROSS, RIGHT_FOLD_CORNER, RIGHT_FOLD_FOOT, [216.5, 253, 1], TIE_FOOT[4]],
   [RIGHT_FOLD, RIGHT_FOLD_TOP, RIGHT_FOLD_CROSS, RIGHT_FOLD_MEET, RIGHT_FOLD],
-  [LOW_FOLD_MEET, FOOT_LEFT, LOW_FOLD_FOOT, LOW_FOLD, LOW_FOLD_MEET],
+  [LOW_FOLD_MEET, FOOT_LEFT, LOW_FOLD_BEND, LOW_FOLD_FOOT, LOW_FOLD, LOW_FOLD_MEET],
 ];
 
 /** A printed piece as a white band `w` wide, its middle on the piece. */
@@ -169,7 +183,21 @@ for (const { p, w } of printed) {
 const corners = [...meeting.values()].filter((m) => m.n > 1).map((m) => disc(m.e, m.w / 2));
 const bands: Region[] = [...printed.map(({ p, w }) => bandOf(p, w)), ...corners];
 const ink = (p: V): boolean => inFigure(p) && !bands.some((b) => inside(b, p));
-const figure = carveWhere([...regions.flat(), ...bands.flat()], ink);
+/** A closed outline's area, from points along it: below nought, it runs clockwise. */
+const areaOf = (loop: Region): number => {
+  const points = loop.flatMap((p) => (p.t === "L" ? [p.a] : [0, 0.25, 0.5, 0.75].map((t): V => [p.c[0] + p.r * Math.cos(p.a0 + (p.a1 - p.a0) * t), p.c[1] + p.r * Math.sin(p.a0 + (p.a1 - p.a0) * t)])));
+
+  return points.reduce((sum, p, i) => sum + (p[0] * points[(i + 1) % points.length][1] - points[(i + 1) % points.length][0] * p[1]) / 2, 0);
+};
+/** Each outline traced clockwise from its highest corner; an outline with no area, left where two cuts meet, is dropped. */
+const figure = carveWhere([...regions.flat(), ...bands.flat()], ink)
+  .filter((loop) => Math.abs(areaOf(loop)) > 0.01)
+  .map((loop) => (areaOf(loop) < 0 ? loop : reversedRun(loop)))
+  .map((loop) => {
+    const top = loop.reduce((best, p, i) => (pieceStart(p)[1] > pieceStart(loop[best])[1] ? i : best), 0);
+
+    return [...loop.slice(top), ...loop.slice(0, top)];
+  });
 
 export const hitotsuNoshiBuild = (c: Builder): void => {
   c.guideCircle(C0, 96);
