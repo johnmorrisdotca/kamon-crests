@@ -12,6 +12,8 @@ All notable changes to this project are written here. The format follows
 
 - **袋 (`fukuro`) is redrawn from its cell in frame 32.** The bag has a double-line cord with open loops at both ends, curls along the mouth, and three fuller lobes with separate folds.
 
+- **裏唐花 (`ura-karahana`) is redrawn from its cell in frame 18.** The flower has distinct three-lobed petals, a rounded calyx, and the curved stem that joins it off-centre.
+
 ## [1.17.0] - 2026-12-08
 
 ### Changed

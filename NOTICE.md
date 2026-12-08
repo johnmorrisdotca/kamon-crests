@@ -424,7 +424,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 酒井片喰 (`sakai-katabami`) was measured from frame 16 of the 1892 crest book (right page, third row, first column from the right).
 
 三つ割り片喰 (`mitsu-wari-katabami`) was measured from frame 16 of the 1892 crest book (right page, second row, first column from the right).
-裏唐花 (`ura-karahana`) was measured from frame 18 of the 1892 crest book (left page, first row, third column from the right).
+裏唐花 (`ura-karahana`) was measured from frame 18 of the 1892 crest book (left page, first row, third column from the right). The same cell was reread for the redraw on 2026-12-08.
 
 唐花浮線綾 (`karahana-fusen-ryo`) was measured from frame 18 of the 1892 crest book (left page, first row, first column from the right).
 五つ銀杏 (`itsutsu-icho`) was measured from frame 5 of the 1892 crest book (left page, second row, second column from the right).

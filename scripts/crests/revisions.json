@@ -954,7 +954,7 @@
   "ura-botan": [{"revision":1,"version":"0.30.0","hash":"c11ebf4f221ecc62"}],
   "ura-giku": [{"revision":1,"version":"0.25.0","hash":"81a697c021fc9db5"}],
   "ura-hanabishi": [{"revision":1,"version":"0.32.0","hash":"a2d0e3190227837c"}],
-  "ura-karahana": [{"revision":1,"version":"0.30.0","hash":"dc4779f5d8ce4e95"}],
+  "ura-karahana": [{"revision":1,"version":"0.30.0","hash":"dc4779f5d8ce4e95"},{"revision":2,"version":"next","hash":"b298d711dc90b6a2"}],
   "ura-kiku-bishi": [{"revision":1,"version":"0.25.0","hash":"1bcceb6b4300bd57"}],
   "ura-yamabuki": [{"revision":1,"version":"0.37.0","hash":"13aeb07ff647ee18"}],
   "uri": [{"revision":1,"version":"0.25.0","hash":"d212dc620f7cedb8"}],

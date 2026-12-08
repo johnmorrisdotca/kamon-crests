@@ -104,7 +104,7 @@
 | 832 | `yokomi-karahana` | 横見唐花 | Arabesque flower seen from the side | karahana | form | none | karahana ×1 | 1198 |
 | 831 | `maru-ni-karahana-fusen-ryo` | 丸に唐花浮線綾 | Arabesque flower with a floating figured border in a circle | karahana | form | ring-medium | karahana ×6 | 8677 |
 | 177 | `mitsumori-karahana` | 三つ盛り唐花 | Three clustered arabesque flowers | karahana | count | none | karahana ×3 | 3327 |
-| 360 | `ura-karahana` | 裏唐花 | Back of an arabesque flower | karahana | count | none | karahana ×5 | 1074 |
+| 360 | `ura-karahana` | 裏唐花 | Back of an arabesque flower | karahana | count | none | karahana ×5 | 1675 |
 | 361 | `karahana-fusen-ryo` | 唐花浮線綾 | Arabesque flower with a floating figured border | karahana | count | none | karahana ×6 | 3824 |
 | 175 | `chuwa-ni-karahana` | 中輪に唐花 | Arabesque flower in a medium ring (chūwa) | karahana | frame | ring-thin | karahana ×1 | 1473 |
 | 996 | `itowa-ni-mutsu-karahana` *variant* | 糸輪に六つ唐花 | Six-petalled arabesque flower in a thread ring | karahana | frame | ring-thread | karahana ×1 | 1675 |

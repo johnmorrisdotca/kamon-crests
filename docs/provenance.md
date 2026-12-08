@@ -1215,15 +1215,17 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Back of an arabesque flower · 裏唐花 (`ura-karahana`)
 
-The black, scalloped flower turns around a white five-pointed calyx. A short bent stalk reaches down from its centre.
+Five three-lobed petals make one scalloped flower. A rounded five-lobed calyx and a bent stalk leave one opening in the middle, with two dark curves at their join. The printed petals vary in width and the lower left bumps sit several units farther out than their counterparts. The regular outline uses the same three circles every 72 degrees. From the measured upper petal, the leading circle is centred 70 out, radius 19. The shoulders stand 68 out at 21 degrees to either side, with radii 18, chosen to keep the three scallops and the deeper gap to the next petal. The centre disc of radius 73 joins their bases. The printed calyx tips vary in reach. Their notches are evened at radius 22 about a centre 6 above the flower centre, and the measured top is rounded with radii 5 and 30 at the tips and sides. The stalk still bends to the right. Its radii 50 and 32 were chosen through the measured upper join and pointed foot, on centres to their right. The two short curves entering the calyx are 1.7 wide and use chosen radii 45 and 25, following the print's inward curves.
 
-黒いふくらみのある花の中央に先が五つに分かれた白いがくを置き、短く曲がった茎を下に伸ばします。
+三つのふくらみを持つ花びら五枚で、波形のふちの花を作ります。中央の丸みのある五つに分かれたがくと、曲がった茎は、つながった白いすき間になります。つなぎ目に黒い曲線が二本入ります。 図では花びらの幅がそろわず、左下のふくらみはほかの位置より数単位外に出ています。ここでは72度おきに同じ三つの円を使いました。上の花びらを測ると、中央のふくらみの円は花の中心から70外にあり、半径は約19です。左右の円は68外でそれぞれ21度傾け、半径を18にしました。ふくらみが三つに見え、となりの花びらとの切れ込みが深くなるように選びました。根元は半径73の円でつなぎます。図の外周は幅約175、いちばん上の先は中心から約89上です。がくは幅約75、中心は花の中心より約6上にあります。がくの先も図では大きさがそろわないため、切れ込みをがくの中心から22のところにそろえ、測った上の先と側面に合わせて半径5と30の丸みを付けました。茎は図と同じように右に曲がり、先は中心から右へ約21から33、下へ約43から50のところです。測ったつなぎ目と先の端を通るよう、右に中心を取って半径50と32を選びました。がくに入る黒い曲線は、図の曲がりに合わせて半径45と25、幅1.7としました。
 
-Measured: The outer lobes are set at equal angles. The calyx and stalk remain one paper opening.
+Note: The five petals are evenly spaced. The stalk keeps the print's rightward bend. (花びらを等間隔に並べ、茎は図と同じく右へ曲げました。)
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, first row, third column from the right: うら唐花 (左頁、一段目、右から三列目「うら唐花」); public domain (保護期間満了); read 2026-11-26.
+Measured: At the drawing's scale the outer rim measures about 175 across. The upper tip is about 89 above the flower centre. The calyx sits about 6 above it and is about 75 wide in the print. The pointed stalk end is 21 to 33 right of centre and 43 to 50 below it.
 
-34 guides, 1 shapes, 43 steps.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, first row, third column from the right: うら唐花 (左頁、一段目、右から三列目「うら唐花」); public domain (保護期間満了); read 2026-12-08.
+
+48 guides, 1 shapes, 64 steps.
 
 ## Arabesque flower with a floating figured border · 唐花浮線綾 (`karahana-fusen-ryo`)
 
