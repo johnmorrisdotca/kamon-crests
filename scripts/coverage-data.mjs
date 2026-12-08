@@ -4,7 +4,8 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
-import { CHAPTERS } from "./crests/families.ts";
+import { bookCellKey } from "./book-data.mjs";
+import { CHAPTERS, FAMILIES } from "./crests/families.ts";
 
 const root = join(import.meta.dirname, "..");
 
@@ -125,6 +126,27 @@ export function count(entries) {
   return { have, total: entries.length, missing: entries.length - have, tier1: missing(1), tier2: missing(2), percent: entries.length === 0 ? 0 : (100 * have) / entries.length };
 }
 
+// The book index has two spellings for sandbar and uses 舟 where the catalogue uses 船.
+const bookFamily = (name) => ({ 洲浜: "州浜", 舟: "船" })[name] ?? name;
+
+function emptyBookFamilies(records) {
+  const index = JSON.parse(readFileSync(join(root, "docs", "coverage", "book-1892.json"), "utf8"));
+  const { cells } = JSON.parse(readFileSync(join(root, "docs", "coverage", "book-1892-states.json"), "utf8"));
+  const families = new Set(index.map(({ family }) => family).filter(Boolean).map(bookFamily));
+  const represented = new Set(records.map(({ family }) => family));
+  for (const { id, ja } of FAMILIES) {
+    if (represented.has(id)) families.delete(bookFamily(ja));
+  }
+  const drawn = new Set(records.filter(({ origin }) => origin === "book").map(({ id }) => id));
+  for (const cell of index) {
+    if (cell.family === null) continue;
+    const { status, crestIds = [] } = cells[bookCellKey(cell)];
+    // The Ryō three scales are a scale crest. The cell's name alone does not give the family a drawing of a dragon.
+    if (status === "drawn" && crestIds.some((id) => drawn.has(id) && id !== "ryo-mitsu-uroko")) families.delete(bookFamily(cell.family));
+  }
+  return [...families].sort();
+}
+
 /**
  * The whole list: `entries` marked, `chapters` with their counts and their families (thinnest first: the most still to draw, then the
  * fewest drawn), `total` for all of it. `built` is dist/manifest.js and dist/parts.js, as the package is built.
@@ -148,7 +170,7 @@ export function coverageFrom(records, motifs) {
     return { ...chapter, entries: inside, families, ...count(inside) };
   });
 
-  return { entries: marked, chapters, total: count(marked), ours: records.length };
+  return { entries: marked, chapters, total: count(marked), ours: records.length, emptyBookFamilies: emptyBookFamilies(records) };
 }
 
 export async function coverage() {
