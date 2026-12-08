@@ -275,13 +275,13 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Three ginkgo leaves · 三つ銀杏 (`mitsu-icho`)
 
-Three fan-shaped leaves a third of a turn apart round a hub, filling a circle. Thirty equal small circles on one circle make the wavy edge. Between the leaves, three white lenses run from the hub to the edge, each two equal arcs. Each leaf has a ruled middle vein, an arc vein each side of it, and two small curls where its edge rolls into a loop.
+Three fan-shaped leaves a third of a turn apart round a hub, filling a circle. Thirty equal small circles on one circle make the wavy edge. Between the leaves, three white lenses run from the hub to the edge, each two equal arcs. Each leaf has a ruled middle vein, an arc vein each side of it, and two small notches, each a short slit in from the rim that ends in a round hole, both cut away. The notches stand 24 degrees either side of each leaf's middle, on a crest of the wavy edge, with the hole 7 across, and are made equal where the cell's six loops stand at slightly unequal angles.
 
-扇形の葉を三枚、芯の円のまわりに120度ずつ離して置き、全体を円に収めます。一つの円周上に同じ大きさの小円を三十並べて、波打つ縁を作ります。葉の間には、同じ半径の二つの弧でできた白いレンズ形を、芯から縁まで三つ通します。各葉には、定規で引いた中央の葉脈、その左右に弧の葉脈、縁が小さな輪に巻き込む渦を二つ入れます。
+扇形の葉を三枚、芯の円のまわりに120度ずつ離して置き、全体を円に収めます。一つの円周上に同じ大きさの小円を三十並べて、波打つ縁を作ります。葉の間には、同じ半径の二つの弧でできた白いレンズ形を、芯から縁まで三つ通します。各葉には、定規で引いた中央の葉脈、その左右に弧の葉脈、縁に小さな切り欠きを二つ入れます。切り欠きは、縁から入る短い切れ込みの先が小さな丸い穴になった形で、切れ込みも穴も白く抜きます。
 
 Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 5, left page, second row, fourth column counted from the right: 三ついてふ (measured, and drawn afresh with compass and ruler) (左頁、二段目、右から四列目「三ついてふ」（寸法を測り、コンパスと定規で描き直したもの）); public domain (保護期間満了); read 2026-11-24.
 
-40 guides, 4 shapes, 57 steps.
+38 guides, 4 shapes, 54 steps.
 
 ## Hexagonal ginkgo · 六角銀杏 (`rokkaku-icho`)
 
@@ -315,7 +315,7 @@ The three ginkgo leaves inside a ring about a tenth of the diameter thick, a nar
 
 Variant: No cell of its own in the 1892 crest book: frame 5 has no three ginkgo leaves in a ring. Its leaves are the package's 三つ銀杏 mitsu-icho, drawn from frame 5, left page, second row, fourth column (三ッいてふ), set in the package's medium ring (rule 6). (1892年の紋帳に、この紋そのものの図はありません。5コマに輪に入った三つ銀杏はありません。葉は、紋帳の「三ッいてふ」（5コマ、左頁、二段目、右から四列目）から描いたこのパッケージの「三つ銀杏」と同じで、このパッケージの中輪（ルール6）に入れています。)
 
-42 guides, 5 shapes, 63 steps.
+40 guides, 5 shapes, 60 steps.
 
 ## Crossed ginkgo leaves · 違い銀杏 (`chigai-icho`)
 
@@ -4161,15 +4161,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Mistletoe · 寄生木 (`hoya`)
 
-A round rosette of two rows of eight petals about an open middle, one petal of each row upright. Each inner petal ends in one bulging arc and has three radial veins left white. Each outer petal starts a line's width outside that arc, has seven radial veins left white, and ends in six shallow scallops, so the rim is wavy. The outer petals' sides are arcs that bow into the petal: neighbours meet at the rim and part towards the middle, and the narrow wedge between them is the petal beneath.
+A round rosette of two rows of eight petals about an open middle, one petal of each row upright. Each inner petal ends in one bulging arc and has three radial veins left white. Each outer petal starts a line's width outside that arc, has seven radial veins left white, and ends in six shallow scallops, so the rim is wavy. The outer petals' sides are arcs that bow into the petal: neighbours meet at the rim and part towards the middle, and the narrow wedge between them is white paper, cut away.
 
-開いた中心のまわりに、花びらを八枚ずつ二段に並べた丸い形です。どちらの段も一枚を真上に向けます。内側の花びらは先を一本のふくらんだ弧で閉じ、白い筋を三本、放射状に残します。外側の花びらはその弧の線一本ぶん外から始まり、白い筋を七本残し、先を浅い弧六つで閉じて、縁を波形にします。外側の花びらの両側は内へ反る弧で、となりどうしは縁で出会い、中心へ向かって離れます。その間の細いくさび形は、下に重なる花びらです。
+開いた中心のまわりに、花びらを八枚ずつ二段に並べた丸い形です。どちらの段も一枚を真上に向けます。内側の花びらは先を一本のふくらんだ弧で閉じ、白い筋を三本、放射状に残します。外側の花びらはその弧の線一本ぶん外から始まり、白い筋を七本残し、先を浅い弧六つで閉じて、縁を波形にします。外側の花びらの両側は内へ反る弧で、となりどうしは縁で出会い、中心へ向かって離れます。その間の細いくさび形は、白く抜きます。
 
-Measured: Frame 10, in hundredths of a reach of about 152 pixels: the open middle is about 14 out, the inner row ends about 42 to 46 out and the wavy rim stands about 94 to 97 out. Traced on circles from 88 down to 48 out, the outer row's petals meet at the rim about 23, 67, 107, 158, 207, 260, 295 and 340 degrees round from the top, about an eighth of a turn apart, so eight petals are drawn; a ninth line at about 232 degrees is taken for a slip of the hand. At five of the eight meetings two lines part towards the middle by 11 to 20 degrees, and at three there is one line; here every meeting has two lines that part by 9 degrees. The cell's six or seven veins a petal are seven here and three in the inner row. The cell's outlines are white gaps here.
+Measured: Frame 10, in hundredths of a reach of about 152 pixels: the open middle is about 14 out, the inner row ends about 42 to 46 out and the wavy rim stands about 94 to 97 out. Traced on circles from 88 down to 48 out, the outer row's petals meet at the rim about 23, 67, 107, 158, 207, 260, 295 and 340 degrees round from the top, about an eighth of a turn apart, so eight petals are drawn; a ninth line at about 232 degrees is taken for a slip of the hand. At five of the eight meetings two lines part towards the middle by 11 to 20 degrees, and at three there is one line; here every meeting has two sides that part by 9 degrees (one equal value for the eight, as the cell's differ from meeting to meeting), and the wedge between them is white paper. The cell's six or seven veins a petal are seven here and three in the inner row. The cell's veins and the line between the rows are white lines here, as in the rest of the package, and the middle, which the cell leaves without a line round it, stays open.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, right page, third row, fourth column from the right: ほや (右頁、三段目、右から四列目「ほや」); public domain (保護期間満了); read 2026-11-29.
 
-55 guides, 16 shapes, 67 steps.
+52 guides, 16 shapes, 63 steps.
 
 ## Three vining makuwa melons · 三つ蔓真桑 (`mitsu-tsuru-makuwa`)
 
