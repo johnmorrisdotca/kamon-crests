@@ -4465,7 +4465,10 @@
       ]
     },
     "32-R-3-4": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "sagari-bara-fuji"
+      ]
     },
     "32-R-4-1": {
       "status": "drawn",
@@ -6716,9 +6719,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 911,
+      "drawn": 912,
       "missing": 305,
-      "held": 80
+      "held": 79
     },
     "frames": {
       "5": {
@@ -6885,9 +6888,9 @@
       },
       "32": {
         "cells": 32,
-        "drawn": 20,
+        "drawn": 21,
         "missing": 6,
-        "held": 6
+        "held": 5
       },
       "33": {
         "cells": 32,
@@ -7289,9 +7292,9 @@
       },
       "32R": {
         "cells": 16,
-        "drawn": 12,
+        "drawn": 13,
         "missing": 1,
-        "held": 3
+        "held": 2
       },
       "32L": {
         "cells": 16,

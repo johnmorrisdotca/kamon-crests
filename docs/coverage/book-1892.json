@@ -858,7 +858,7 @@
   {"frame": 32, "page": "R", "row": 3, "col": 1, "label": "大久保ふぢ", "name": "大久保藤", "reading": "おおくぼふじ", "family": "藤", "labelConfidence": "sure", "ourId": "okubo-fuji"},
   {"frame": 32, "page": "R", "row": 3, "col": 2, "label": "八ッ藤", "name": "八つ藤", "reading": "やつふじ", "family": "藤", "labelConfidence": "sure", "ourId": "yatsu-fuji"},
   {"frame": 32, "page": "R", "row": 3, "col": 3, "label": "上り藤", "name": "上がり藤", "reading": "あがりふじ", "family": "藤", "labelConfidence": "sure", "ourId": "agari-fuji"},
-  {"frame": 32, "page": "R", "row": 3, "col": 4, "label": "下り□ふぢ", "name": null, "reading": null, "family": "藤", "labelConfidence": "unsure", "ourId": null},
+  {"frame": 32, "page": "R", "row": 3, "col": 4, "label": "下り□ふぢ", "name": "下がり散藤", "reading": "さがりばらふじ", "family": "藤", "labelConfidence": "unsure", "ourId": "sagari-bara-fuji"},
   {"frame": 32, "page": "R", "row": 4, "col": 1, "label": "内藤ふぢ", "name": "内藤藤", "reading": "ないとうふじ", "family": "藤", "labelConfidence": "sure", "ourId": "naito-fuji"},
   {"frame": 32, "page": "R", "row": 4, "col": 2, "label": "下り藤", "name": "下がり藤", "reading": "さがりふじ", "family": "藤", "labelConfidence": "sure", "ourId": "sagari-fuji"},
   {"frame": 32, "page": "R", "row": 4, "col": 3, "label": "二ッふぢ", "name": "二つ藤", "reading": "ふたつふじ", "family": "藤", "labelConfidence": "sure", "ourId": "futatsu-fuji"},

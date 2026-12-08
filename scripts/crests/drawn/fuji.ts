@@ -368,6 +368,66 @@ export const futatsuFujiDomoeBuild = (c: Builder): void => {
   c.fill("wisteria", toPath(left.map(spin), { k }), "evenodd");
 };
 
+/** The separated florets and open stems in frame 32, right page, third row, fourth cell. */
+export const sagariBaraFujiBuild = (c: Builder): void => {
+  c.precision(3);
+  const k = 0.58;
+  const p = ([x, y]: V): V => [x - 172, 151 - y];
+  const curve = (a: V, b: V, rise: number) => bow(p(a), p(b), rise);
+  const band = (a: V, b: V, rise: number, weight: number): Region => {
+    const bowEdge = curve(a, b, rise);
+    return bowEdge.t === "A" ? thickArc(bowEdge.c, bowEdge.r, weight, bowEdge.a0, bowEdge.a1) : thickSeg(bowEdge.a, bowEdge.b, weight);
+  };
+  const blade = (a: V, b: V, first: number, second: number): Region => [curve(a, b, first), curve(b, a, second)];
+  const flip = (loop: Region): Region => reversedRun(loop.map(mirrored));
+  // Rounded petal bells, tilted towards successive stations along the stalk.
+  const bell = (base: V, end: V, width: number) => {
+    const a = p(base);
+    const b = p(end);
+    const length = Math.hypot(b[0] - a[0], b[1] - a[1]);
+    const u: V = [(b[0] - a[0]) / length, (b[1] - a[1]) / length];
+    const n: V = [-u[1], u[0]];
+    const shoulder = (side: number): V => [b[0] + n[0] * side * width, b[1] + n[1] * side * width];
+    return [bow(a, shoulder(0.50), 3), bow(shoulder(0.50), shoulder(-0.50), width / 3), bow(shoulder(-0.50), a, 3)];
+  };
+  const outer: [V, V, number][] = [
+    [[279, 119], [311, 122], 52],
+    [[279, 169], [301, 184], 38], [[258, 218], [277, 236], 32], [[232, 255], [246, 269], 26],
+  ];
+  const inner: [V, V, number][] = [
+    [[278, 155], [253, 166], 30], [[266, 194], [245, 204], 28], [[244, 225], [226, 236], 22],
+  ];
+  const waist: Region = [curve([181, 294], [217, 265], 13), curve([217, 265], [226, 284], 8), curve([226, 284], [181, 294], 8)];
+  const sprig: Region = [
+    curve([237, 65], [210, 20], 11), curve([210, 20], [233, 12], 9),
+    curve([233, 12], [266, 30], 7), curve([266, 30], [291, 54], 6),
+    curve([291, 54], [272, 69], 7), curve([272, 69], [237, 65], 3),
+  ];
+  const stem = band([211, 56], [220, 264], 68, 5.2);
+  const stemGap = band([211, 54], [221, 266], 68, 11.5);
+  const florets = [sprig, ...[...outer, ...inner].map((entry) => bell(...entry)), waist];
+
+  const side = blade([193, 123], [283, 119], 29, 15);
+  const sideGap = blade([182, 123], [286, 119], 32, 18);
+  const rib = band([184, 124], [284, 118], 10, 4.1);
+  const right = [
+    ...florets.flatMap((floret) => carve([floret], [sideGap, stemGap])),
+    ...carve([stem], [sideGap]), ...carve([side], [rib]),
+  ].map(reversedRun);
+  const upright = blade([172, 108], [172, 0], 35, 35);
+  const midrib = thickSeg(p([172, 112]), p([172, 0]), 4.3);
+  const knot: Region = [
+    curve([172, 111], [197, 128], 10), curve([197, 128], [183, 142], 2),
+    seg(p([183, 142]), p([184, 156])), seg(p([184, 156]), p([160, 156])),
+    seg(p([160, 156]), p([161, 142])), curve([161, 142], [147, 128], 2), curve([147, 128], [172, 111], 10),
+  ];
+  c.guideCircle(C0, 96);
+  c.guideLine([100, 4], [100, 196]);
+  c.fill("wisteria", toPath([...carve([upright], [midrib]).map(reversedRun), knot], { k }), "evenodd");
+  c.fill("wisteria", toPath(right, { k }), "evenodd");
+  c.fill("wisteria", toPath(right.map(flip), { k }), "evenodd");
+};
+
 /** Two hanging sprays surround the flared bridge and crown of the Shibata crest. */
 export const shibataFujiBuild = (c: Builder): void => {
   c.precision(3);

@@ -1,6 +1,6 @@
 # The catalogue
 
-1048 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1049 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -337,6 +337,7 @@
 | 867 | `musubi-hyotan` | 結び瓢箪 | Tied gourds | hyotan | arrangement | none | bottle-gourd ×2 | 837 |
 | 27 | `sagari-fuji` | 下がり藤 | Hanging wisteria | fuji | base | none | wisteria ×2 | 6560 |
 | 252 | `hana-fuji` | 花藤 | Wisteria flower | fuji | form | none | wisteria ×2 | 5897 |
+| 1051 | `sagari-bara-fuji` | 下がり散藤 | Hanging wisteria with scattered florets | fuji | form | none | wisteria ×2 | 4318 |
 | 640 | `shibata-fuji` | 柴田藤 | Shibata wisteria | fuji | form | none | wisteria ×2 | 6054 |
 | 1047 | `tsuru-fuji` | 蔓藤 | Vine wisteria | fuji | form | none | wisteria ×2 | 11706 |
 | 28 | `maru-ni-sagari-fuji` | 丸に下がり藤 | Hanging wisteria in a circle | fuji | frame | ring-medium | wisteria ×2 | 6654 |

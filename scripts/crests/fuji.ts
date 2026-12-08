@@ -1,6 +1,6 @@
 import { RING_GAP } from "../construct/builder.ts";
 import { R } from "../construct/geo.ts";
-import { agariFujiBuild, andoFujiBuild, fujiHanabishiBuild, naitoFujiBuild, hanaFujiBuild, futatsuFujiBuild, futatsuFujiDomoeBuild, okuboFujiBuild, shibataFujiBuild, yatsuFujiBuild, musubiFujiBuild, tsuruFujiBuild } from "./drawn/fuji.ts";
+import { agariFujiBuild, andoFujiBuild, fujiHanabishiBuild, naitoFujiBuild, hanaFujiBuild, futatsuFujiBuild, futatsuFujiDomoeBuild, okuboFujiBuild, sagariBaraFujiBuild, shibataFujiBuild, yatsuFujiBuild, musubiFujiBuild, tsuruFujiBuild } from "./drawn/fuji.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
@@ -90,6 +90,28 @@ export const futatsuFujiDomoe = defineCrest({
   },
   source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "right page, second row, fourth column from the right: 二ッふぢともゑ", ja: "右頁、二段目、右から四列目「二ッふぢともゑ」" }, read: "2026-12-09", measured: true },
   build: futatsuFujiDomoeBuild,
+});
+
+export const sagariBaraFuji = defineCrest({
+  id: "sagari-bara-fuji",
+  name: { en: "Hanging wisteria with scattered florets", ja: "下がり散藤" },
+  reading: "さがりばらふじ",
+  romaji: "sagari bara fuji",
+  frame: "none",
+  motifs: [{ motif: "wisteria", count: 2, arrangement: "hanging" }],
+  families: [],
+  aliases: ["下がり散ら藤", "下り散藤"],
+  construction: {
+    en: "Separated florets hang on both sides of each curved stem. The three veined leaves and short knot sit above the open centre.",
+    ja: "曲がった茎の両側に、小花が間をあけて垂れます。葉脈のある三枚の葉と短い結び目を、白く開いた中央の上に置きます。",
+  },
+  measured: "The cell gives the 113-pixel upright leaf and the individual flower stations; one pixel is 0.58 page units.",
+  note: {
+    en: "The two sprays and side leaves are exact mirrors, with even clearances around their stems. The middle characters of the printed caption are uncertain.",
+    ja: "花房と脇の葉を左右対称にして、茎のまわりにすき間をそろえました。版の紋名の中ほどははっきり読めません。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "right page, third row, fourth column from the right: 下り□ふぢ", ja: "右頁、三段目、右から四列目「下り□ふぢ」" }, read: "2026-12-09", measured: true },
+  build: sagariBaraFujiBuild,
 });
 
 export const agariFuji = defineCrest({

@@ -3997,6 +3997,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 89 guides, 3 shapes, 175 steps.
 
+## Hanging wisteria with scattered florets · 下がり散藤 (`sagari-bara-fuji`)
+
+Separated florets hang on both sides of each curved stem. The three veined leaves and short knot sit above the open centre.
+
+曲がった茎の両側に、小花が間をあけて垂れます。葉脈のある三枚の葉と短い結び目を、白く開いた中央の上に置きます。
+
+Note: The two sprays and side leaves are exact mirrors, with even clearances around their stems. The middle characters of the printed caption are uncertain. (花房と脇の葉を左右対称にして、茎のまわりにすき間をそろえました。版の紋名の中ほどははっきり読めません。)
+
+Measured: The cell gives the 113-pixel upright leaf and the individual flower stations; one pixel is 0.58 page units.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, third row, fourth column from the right: 下り□ふぢ (右頁、三段目、右から四列目「下り□ふぢ」); public domain (保護期間満了); read 2026-12-09.
+
+56 guides, 3 shapes, 100 steps.
+
 ## Shibata wisteria · 柴田藤 (`shibata-fuji`)
 
 Two wisteria sprays hang from rounded leaves. Below the calyx, a narrow-waisted bar flares to rounded ends.

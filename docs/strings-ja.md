@@ -1626,6 +1626,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hana-fuji` name | 花藤 (はなふじ) | Wisteria flower |
 | `hana-fuji` construction | 二つの垂れた花房の間に、幅広い心形の花を置きます。花の肩の上から、二枚の幅広い葉が外へ曲がります。 | A broad heart-shaped flower rises between two hanging sprays. Two wide leaves curve out above its shoulders. |
 | `hana-fuji` source, place | 右頁、二段目、右から三列目「花ふぢ」 | right page, second row, third column from the right: 花ふぢ |
+| `sagari-bara-fuji` name | 下がり散藤 (さがりばらふじ) | Hanging wisteria with scattered florets |
+| `sagari-bara-fuji` construction | 曲がった茎の両側に、小花が間をあけて垂れます。葉脈のある三枚の葉と短い結び目を、白く開いた中央の上に置きます。 | Separated florets hang on both sides of each curved stem. The three veined leaves and short knot sit above the open centre. |
+| `sagari-bara-fuji` note | 花房と脇の葉を左右対称にして、茎のまわりにすき間をそろえました。版の紋名の中ほどははっきり読めません。 | The two sprays and side leaves are exact mirrors, with even clearances around their stems. The middle characters of the printed caption are uncertain. |
+| `sagari-bara-fuji` source, place | 右頁、三段目、右から四列目「下り□ふぢ」 | right page, third row, fourth column from the right: 下り□ふぢ |
 | `shibata-fuji` name | 柴田藤 (しばたふじ) | Shibata wisteria |
 | `shibata-fuji` construction | 丸みのある葉から二つの藤の花房が垂れます。萼の下には、中央がくびれ、両端が丸く広がる棒を置きます。 | Two wisteria sprays hang from rounded leaves. Below the calyx, a narrow-waisted bar flares to rounded ends. |
 | `shibata-fuji` source, place | 右頁、二段目、右から二列目「柴田ふぢ」 | right page, second row, second column from the right: 柴田ふぢ |
