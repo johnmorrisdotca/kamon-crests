@@ -8293,15 +8293,17 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Bag · 袋 (`fukuro`)
 
-A curved tie separates the flared mouth from the three round lobes of the bag. Pale pleats run away from the tie.
+An arched mouth curls at both shoulders above a thick, curved cord. The cord has a narrow opening between its two edges and passes through two pairs of open loops. Five pleats fan up from the cord, and two pairs fall into the three pouch lobes.
 
-弧を描く結び紐で、広い口と丸い三つのふくらみを分けます。結び紐から白いひだを伸ばします。
+袋口は弓なりで、左右の肩が巻いています。その下を幅のある結び紐が弧を描いて通ります。紐の二本のふちの間には細いすき間があり、左右に二つずつ輪が出ます。紐から上に五本、下に左右二本ずつのひだがのび、袋の下には三つのふくらみがあります。
 
-Measured: The upper cloth fans out above the tie, and the lower pouch has two short side lobes and one longer middle lobe. A short loop shows at either end of the tie.
+Note: The shoulders, loop openings and pouch lobes were averaged from left and right. The print's cord and the tips of the pleats lean slightly higher on the right, by up to 5 units. The 8-unit tie and the cloth edges follow the measured bow, struck about a chosen centre 246 above the middle at radii 232 and 246 for the cloth and 239 for the middle of the tie. The slit is 1.6 wide and ends inside the tie. The rim radii 18, 16, 13, 22, 22, 23, 24 and 29, and the pouch radii 67, 38, 27, 34, 47 and 57, were chosen through the measured joins, with centres on the perpendicular bisectors. The two lip curls are struck at (46, 77) and its mirror with radius 5.6, set from their span and position in the print. The loop arcs of radii 20 and 25 follow the measured ends, with their centres chosen to leave openings. The pleat radii 54 and 38 above the tie and 69, 43, 46 and 28 below it were chosen from the print's bows. The pleat gaps are 1.55 wide and stop at their printed ends. (肩、紐の輪のすき間、袋の下のふくらみは、左右を測って平均を取りました。この大きさでは、図の袋口は幅約180、袋の下端は中心から約91下にあります。図では紐とひだの先が右で最大約5高くなります。紐は真ん中で幅約8あり、内側の輪のそばでは約6高くなります。この曲がりに合わせ、弧の中心を上へ246の位置に決めました。布のふちは半径232と246、紐の真ん中は半径239です。紐の中の幅1.6の白は紐の両端より手前で止まります。測ったつなぎ目を通るよう、袋口の半径は18、16、13、22、22、23、24、29、袋の下は67、38、27、34、47、57としました。弧の中心はそれぞれ両端から等しい距離にあります。肩の巻きは図で直径約11あり、右では外へ46、上へ77を中心に半径5.6とし、左はその裏返しです。紐の輪の高さは内側が約32、外側が約30です。測った両端を通り、内側にすき間ができるよう半径20と25の弧を選びました。ひだは図の曲がりに合わせ、上では半径54と38、下では69、43、46、28の弧を選びました。幅1.55の白いすき間は、図でひだが終わるところまでです。)
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, second row, first column from the right: ふくろ (左頁、二段目、右から一列目「ふくろ」); public domain (保護期間満了); read 2026-11-26.
+Measured: At the drawing's scale the printed mouth spans about 180 units and the pouch drops 91 below the middle. The tie is about 8 units wide in the middle and rises about 6 by the inner loops. The loop at each mouth corner is about 32 high and the one outside it about 30 high. The two shoulder curls are about 11 across.
 
-67 guides, 4 shapes, 100 steps.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, second row, first column from the right: ふくろ (左頁、二段目、右から一列目「ふくろ」); public domain (保護期間満了); read 2026-12-08.
+
+96 guides, 7 shapes, 143 steps.
 
 ## Upright drawstring bag in a circle · 中輪に立ち袋 (`chuwa-ni-tachi-fukuro`)
 

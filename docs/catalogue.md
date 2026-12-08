@@ -695,7 +695,7 @@
 | 489 | `mitsuwari-hane` | 三つ割り羽根 | Three divided shuttlecock vanes | hane | base | none | shuttlecock ×3 | 1744 |
 | 848 | `mitsu-hane` | 三つ羽根 | Shuttlecock with three vanes | hane | count | none | shuttlecock ×1 | 547 |
 | 872 | `maru-ni-mitsu-hane` | 丸に三つ羽根 | Shuttlecock from above in a circle | hane | arrangement | ring-medium | shuttlecock ×3 | 1492 |
-| 449 | `fukuro` | 袋 | Bag | fukuro | base | none | bag ×1 | 1462 |
+| 449 | `fukuro` | 袋 | Bag | fukuro | base | none | bag ×1 | 3308 |
 | 769 | `chuwa-ni-tachi-fukuro` | 中輪に立ち袋 | Upright drawstring bag in a circle | fukuro | form | ring-medium | bag ×1 | 16688 |
 | 482 | `itowa-ni-kaku-fukuro` | 糸輪に角袋 | Square bag in a thread ring | fukuro | form | ring-thread | bag ×1 | 3534 |
 | 480 | `hosowa-ni-futatsu-fukuro` | 細輪に二つ袋 | Two bags in a thin ring | fukuro | arrangement | ring-thin | bag ×2 | 4272 |

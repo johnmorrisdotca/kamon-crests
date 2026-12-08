@@ -128,7 +128,7 @@ at a time, and through the same scan's public-domain copy on Wikimedia Commons (
 | `maru-ni-hitotsu-kohone` | 33 | right page, second row, fourth column from the right: 丸ニ一ッこうほね |
 | `mitsu-kohone` | 33 | right page, first row, third column from the right: 三ッこうほね |
 | `hiraki-sue-ogi` | 35 | left page, second row, second column from the right: ひらき末扇 |
-| `fukuro` | 32 | left page, second row, first column from the right: ふくろ |
+| `fukuro` | 32 | left page, second row, first column from the right: ふくろ. The same cell was reread for the redraw on 2026-12-08. |
 | `mitsu-kara-uchiwa` | 25 | left page, fourth row, fourth column from the right: 三ッ唐うちは |
 | `chiri-sakura` | 37 | left page, second row, first column from the right: ちり櫻 |
 | `hanagata-suhama` | 45 | left page, second row, third column from the right: 花がたすは濱 |

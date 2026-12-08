@@ -91,7 +91,7 @@
   "fuji-no-maru": [{"revision":1,"version":"0.35.0","hash":"62fd85e3cbd23431"}],
   "fuki-no-yukiwa": [{"revision":1,"version":"0.36.0","hash":"d3ef5c6c6b097fc9"}],
   "fukura-suzume": [{"revision":1,"version":"0.20.0","hash":"dcb433e9e7abd2be"}],
-  "fukuro": [{"revision":1,"version":"0.31.0","hash":"8f796c87aab4cf07"}],
+  "fukuro": [{"revision":1,"version":"0.31.0","hash":"8f796c87aab4cf07"},{"revision":2,"version":"next","hash":"74d3e3e936f4006a"}],
   "fundo": [{"revision":1,"version":"0.19.0","hash":"93a6498c05571cb3"}],
   "fusen-cho": [{"revision":1,"version":"0.35.0","hash":"ed0fb0253b590e5b"}],
   "fusen-cho-bishi": [{"revision":1,"version":"0.35.0","hash":"753847cf5204eaa1"}],

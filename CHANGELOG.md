@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 - **紅葉 (`momiji`) and 丸に紅葉 (`maru-ni-momiji`) are redrawn from the maple leaf in frame 44.** The leaf has broader shoulders, a curved basal band, five separately placed veins and a gently flared stalk.
 
+- **袋 (`fukuro`) is redrawn from its cell in frame 32.** The bag has a double-line cord with open loops at both ends, curls along the mouth, and three fuller lobes with separate folds.
+
 ## [1.17.0] - 2026-12-08
 
 ### Changed
