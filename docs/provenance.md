@@ -9343,6 +9343,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 118 guides, 7 shapes, 136 steps.
 
+## Crossed spears · 槍違い打ち締め (`yari-chigai-uchishime`)
+
+One curled spear form crosses its mirror. The straight sides taper to two thin ends and the head surrounds a long opening. A round eye sits by the curl. Where the parts cross, a white line parts the front from the back, and the rear shaft shows through the front opening.
+
+巻きのある槍を、左右を入れ替えた同じ形と交差させます。直線の脇は二本の細い先へと細まり、頭には長い穴があります。巻きのそばには丸い穴をあけます。交わるところで手前と後ろを白く分け、手前の長い穴から後ろの柄が見えるようにします。
+
+Note: The two curled spear forms are mirrored. The rear shaft shows through the opening in front. (巻きのある槍を左右対称に置きます。手前の穴から後ろの柄が見えます。)
+
+Measured: Frame 27, in crop pixels. The upper curl tips differ by about 13 pixels in height; the drawing raises the measured right curl by about 6 pixels and mirrors it about crop x = 151. The joint near crop (211, 92) has an eye drawn at radius 5.3. The two tapering sides end near crop (28, 237) and (47, 260), and the long opening reaches from about (131, 150) to (197, 99). The white at the crossing is the package's hairline, 1.6 page units. The drawing uses 0.59 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, right page, fourth row, first column from the right: やりちがひ打メ (右頁、四段目、右から一列目「やりちがひ打メ」); public domain (保護期間満了); read 2026-12-09.
+
+55 guides, 3 shapes, 81 steps.
+
 ## Knotted cotton · 結綿 (`yuiwata`)
 
 Five folds fan out above three transverse ties. Five shorter ends droop below them. White arcs divide the folds.

@@ -159,6 +159,7 @@ export const MOTIFS: readonly MotifTerm[] = [
   m("object", t("hood", "Hood", "頭巾", "ずきん", "zukin", "A cloth head covering shown with its rounded crown, folds or tied straps.", "丸い頭や折り目、結んだ紐で表す頭にかぶる布です。")),
   m("object", t("eboshi-cap", "Court cap", "烏帽子", "えぼし", "eboshi", "A traditional cap, shown with a folded crown and ties.", "折った頭と結び紐で表す、昔の帽子です。")),
   m("object", t("kabuto-helmet", "Helmet", "兜", "かぶと", "kabuto", "An armoured helmet with a rounded bowl and rows of plates protecting the neck.", "丸い鉢と、首を守る札の列を持つ兜です。")),
+  m("object", t("spear", "Spear", "槍", "やり", "yari", "A long-shafted weapon shown in a crossed heraldic form.", "長い柄の武具を、交差する紋の形で表します。")),
   m("object", t("fire-bell", "Fire bell", "半鐘", "はんしょう", "hanshō", "A bell for sounding an alarm, shown with a hanging loop, studded panels and a flared lip.", "合図を鳴らす鐘です。吊り輪、丸い粒のある胴、広がった裾を描きます。")),
   m("object", t("conical-hat", "Conical hat", "笠", "かさ", "kasa", "A broad conical hat, with a plain or decorated brim.", "広いつばを持つ円すい形の笠です。")),
   m("object", t("umbrella", "Umbrella", "傘", "かさ", "kasa", "A paper umbrella on a straight handle, drawn closed with its folds or open with its ribs.", "まっすぐな柄の紙の傘です。閉じて折り目を見せるか、開いて骨を見せて描きます。")),

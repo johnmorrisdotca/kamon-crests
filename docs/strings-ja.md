@@ -189,6 +189,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `eboshi-cap` about | 折った頭と結び紐で表す、昔の帽子です。 | A traditional cap, shown with a folded crown and ties. |
 | term `kabuto-helmet` | 兜 (かぶと) | Helmet |
 | term `kabuto-helmet` about | 丸い鉢と、首を守る札の列を持つ兜です。 | An armoured helmet with a rounded bowl and rows of plates protecting the neck. |
+| term `spear` | 槍 (やり) | Spear |
+| term `spear` about | 長い柄の武具を、交差する紋の形で表します。 | A long-shafted weapon shown in a crossed heraldic form. |
 | term `fire-bell` | 半鐘 (はんしょう) | Fire bell |
 | term `fire-bell` about | 合図を鳴らす鐘です。吊り輪、丸い粒のある胴、広がった裾を描きます。 | A bell for sounding an alarm, shown with a hanging loop, studded panels and a flared lip. |
 | term `conical-hat` | 笠 (かさ) | Conical hat |
@@ -527,6 +529,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `maribasami` | 鞠挟 (まりばさみ) | Ball clamp |
 | family `musubi-bumi` | 結び文 (むすびぶみ) | Folded letter |
 | family `ya` | 矢 (や) | Arrow |
+| family `yari` | 槍 (やり) | Spear |
 | family `yuiwata` | 結綿 (ゆいわた) | Knotted cotton |
 | family `yumi` | 弓 (ゆみ) | Bow |
 | family `ryugo` | 輪鼓 (りゅうご) | String-spun spool (ryūgo) |
@@ -3032,6 +3035,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-ken-ya` name | 三つ剣矢 (みつけんや) | Three sword arrows |
 | `mitsu-ken-ya` construction | 小さな円のまわりに三本の矢羽と三つの剣を交互に置きます。羽は直線で囲み、外へ向かって上がる白い線を二か所に入れます。 | Three feathered shafts meet three flared blades around a small disc. Between two blades, an arrow's ruled vanes reach out with two groups of rising white lines. |
 | `mitsu-ken-ya` source, place | 左頁、一段目、右から三列目「三ッけん矢」 | left page, first row, third column from the right: 三ッけん矢 |
+| `yari-chigai-uchishime` name | 槍違い打ち締め (やりちがいうちしめ) | Crossed spears |
+| `yari-chigai-uchishime` construction | 巻きのある槍を、左右を入れ替えた同じ形と交差させます。直線の脇は二本の細い先へと細まり、頭には長い穴があります。巻きのそばには丸い穴をあけます。交わるところで手前と後ろを白く分け、手前の長い穴から後ろの柄が見えるようにします。 | One curled spear form crosses its mirror. The straight sides taper to two thin ends and the head surrounds a long opening. A round eye sits by the curl. Where the parts cross, a white line parts the front from the back, and the rear shaft shows through the front opening. |
+| `yari-chigai-uchishime` note | 巻きのある槍を左右対称に置きます。手前の穴から後ろの柄が見えます。 | The two curled spear forms are mirrored. The rear shaft shows through the opening in front. |
+| `yari-chigai-uchishime` source, place | 右頁、四段目、右から一列目「やりちがひ打メ」 | right page, fourth row, first column from the right: やりちがひ打メ |
 | `yuiwata` name | 結綿 (ゆいわた) | Knotted cotton |
 | `yuiwata` construction | 三本の横の結び筋の上に、五つの綿のふくらみを扇状に広げます。下には短い五つの端が垂れ、白い弧がそれぞれのふくらみを分けます。 | Five folds fan out above three transverse ties. Five shorter ends droop below them. White arcs divide the folds. |
 | `yuiwata` source, place | 右頁、三段目、右から一列目「ゆひワた」 | right page, third row, first column from the right: ゆひワた |

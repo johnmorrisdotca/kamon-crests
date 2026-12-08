@@ -3605,7 +3605,10 @@
       "status": "missing"
     },
     "27-R-4-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "yari-chigai-uchishime"
+      ]
     },
     "27-R-4-2": {
       "status": "drawn",
@@ -6698,8 +6701,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 905,
-      "missing": 311,
+      "drawn": 906,
+      "missing": 310,
       "held": 80
     },
     "frames": {
@@ -6837,8 +6840,8 @@
       },
       "27": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 10,
+        "drawn": 23,
+        "missing": 9,
         "held": 0
       },
       "28": {
@@ -7211,8 +7214,8 @@
       },
       "27R": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 7,
+        "drawn": 10,
+        "missing": 6,
         "held": 0
       },
       "27L": {

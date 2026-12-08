@@ -41645,5 +41645,21 @@
   ],
   "houses": [],
   "bookSpelling": "中ワニ一ッいかり"
+ },
+ {
+  "ja": "槍違い打ち締め",
+  "reading": "やりちがいうちしめ",
+  "romaji": "yari chigai uchishime",
+  "en": "Crossed spears",
+  "chapter": "objects",
+  "family": "槍",
+  "familyReading": "やり",
+  "familyEn": "Spear",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 27, right page, row 4, column 1 (name only)"
+  ],
+  "houses": [],
+  "bookSpelling": "やりちがひ打メ"
  }
 ]

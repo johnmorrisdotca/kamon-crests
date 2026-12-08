@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **槍違い打ち締め (`yari-chigai-uchishime`)**, the first spear crest, drawn from frame 27 of the 1892 crest book. 1892年の紋帳の27コマから、槍の系統で最初の紋を描きました。
+
 - **星兜 (`hoshi-kabuto`)**, the first helmet crest, with rivets and three protective rows from frame 19 of the 1892 crest book. 1892年の紋帳の19コマから、鋲と三段の札のある星兜を描きました。
 
 - **大将烏帽子 (`taisho-eboshi`)**, the first eboshi crest, drawn from frame 43 of the 1892 crest book. 1892年の紋帳の43コマから、烏帽子の系統で最初の紋を描きました。
