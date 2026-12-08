@@ -57,3 +57,38 @@ export function tsuyoItowaTosaGashiwaBuild(c: Builder): void {
   for (const turn of [0, 120, 240]) c.fill("oak", toPath(veins, { k, turn }), "evenodd");
   c.fill("oak", toPath([disc([0, 0], 10.5)], { k }));
 }
+
+const measuredOutline = (stations: Station[], at: (p: V) => V): Region => stations.map(([p, bow], i) =>
+  bowedArc(at(p), at(stations[(i + 1) % stations.length][0]), bow));
+
+export function chudakiGashiwaBuild(c: Builder): void {
+  c.precision(3);
+  const at = ([x, y]: V): V => [x - 164, 160 - y];
+  const leaf = measuredOutline([
+    [[164, 15], 4], [[206, 21], 9], [[242, 53], 3], [[248, 55], 9],
+    [[279, 110], 12], [[300, 146], 6], [[293, 188], 9], [[272, 240], 10],
+    [[219, 273], 6], [[185, 280], 7], [[178, 236], 7], [[195, 181], 9],
+    [[193, 130], 6], [[188, 96], 5], [[183, 58], 3], [[169, 34], 2],
+  ], at);
+  const veins: [V, V, number][] = [
+    [[183, 278], [229, 226], -4], [[229, 226], [245, 157], -4],
+    [[245, 157], [237, 98], -4], [[237, 98], [183, 26], -8],
+    [[229, 226], [296, 185], -13], [[229, 226], [194, 183], 9],
+    [[244, 157], [279, 110], -12], [[244, 157], [193, 130], 7],
+    [[236, 99], [243, 51], -11], [[236, 99], [188, 81], 8],
+    [[210, 54], [209, 23], -7], [[210, 54], [178, 39], 7],
+  ];
+  const slits = veins.map(([from, to, bow]) => vein(at(from), at(to), bow, 3.7));
+  const ink = carve([leaf], slits).map(reversedRun);
+  const front = measuredOutline([
+    [[187, 274], 2], [[190, 282], 2], [[160, 300], 4], [[137, 309], 4],
+    [[126, 304], 2], [[147, 293], 2],
+  ], at);
+  const back = front.map(mirrored);
+  const gap = front.map((piece) => piece.t === "A" ? thickArc(piece.c, piece.r, 4.3, piece.a0, piece.a1) : thickSeg(piece.a, piece.b, 4.3));
+  const k = .62;
+  c.fill("oak", toPath(ink, { k }), "evenodd");
+  c.fill("oak", toPath(ink, { k, mirror: true }), "evenodd");
+  c.fill("oak", toPath(carve([back], [front, ...gap]).map(reversedRun), { k }), "evenodd");
+  c.fill("oak", toPath([front], { k }));
+}

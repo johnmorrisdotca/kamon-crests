@@ -1922,7 +1922,10 @@
       ]
     },
     "16-L-3-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "chudaki-gashiwa"
+      ]
     },
     "16-L-3-4": {
       "status": "missing"
@@ -6811,8 +6814,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 943,
-      "missing": 278,
+      "drawn": 944,
+      "missing": 277,
       "held": 75
     },
     "frames": {
@@ -6884,8 +6887,8 @@
       },
       "16": {
         "cells": 32,
-        "drawn": 27,
-        "missing": 3,
+        "drawn": 28,
+        "missing": 2,
         "held": 2
       },
       "17": {
@@ -7198,8 +7201,8 @@
       },
       "16L": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 3,
+        "drawn": 13,
+        "missing": 2,
         "held": 1
       },
       "17R": {

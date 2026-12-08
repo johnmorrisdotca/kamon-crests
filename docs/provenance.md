@@ -1134,6 +1134,20 @@ Variant: No cell of its own in the 1892 crest book: frame 17, where the book pri
 
 100 guides, 5 shapes, 135 steps.
 
+## Two deeply curved oak leaves · 中抱き柏 (`chudaki-gashiwa`)
+
+Frame 16 gives the curved ribs, deep lobes and narrow upright opening. The right blade is mirrored about the centreline, and the two short stalks cross beneath.
+
+16コマの図から曲がった主脈と深い切れ込み、縦長のすき間を測ります。右の葉を中心線で裏返し、下で二本の短い柄を交差させます。
+
+Note: Two curved oak leaves almost close at the top. Their crossed stalks frame the opening below. (曲がった二枚の柏の葉先が上で近づきます。下では交差した柄がすき間を囲みます。)
+
+Measured: The print's right blade is mirrored on the axis through the meeting tips. The two curved ribs, four pairs of branches and crossed stalks are scaled at 0.62 units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, third row, third column from the right: 中抱かしワ (左頁、三段目、右から三列目「中抱かしワ」); public domain (保護期間満了); read 2026-12-09.
+
+60 guides, 4 shapes, 117 steps.
+
 ## Embracing oak leaves · 抱き柏 (`daki-gashiwa`)
 
 Two oak leaves face to face, their tips together at the top with a white line between them. A leaf's outer edge is four round scallops and one wide arc across the top; its foot is cut on a slant, so that the two leaves part in a V. A white midrib curves up it, with five white veins outside the midrib and six between it and the middle, each an arc. The right leaf is built in full, then its stalk, then the left leaf and its stalk where they stand; the two stalks cross.

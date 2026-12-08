@@ -30,6 +30,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **中抱き柏 (`chudaki-gashiwa`).** Two inward-curving oak leaves with crossed stalks from frame 16. 16コマから、内側に曲がる二枚の柏と交差する柄を描きました。
+
 - **通用糸輪土佐柏 (`tsuyo-itowa-tosa-gashiwa`).** Three pointed Tosa oak leaves in the thread ring measured from frame 17. 17コマから、とがった三枚の土佐柏を糸輪で囲んだ紋を描きました。
 
 - **丸に出三つ柏 (`maru-ni-demitsu-kashiwa`).** Three oak leaves reaching across the ring's inner edge in frame 17. 17コマから、三枚の柏の葉先が輪の内側の縁に重なる紋を描きました。

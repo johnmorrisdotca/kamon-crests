@@ -1,6 +1,6 @@
 import { sanmaiGashiwaBuild } from "./drawn/sanmai-gashiwa.ts";
 import { itowaNiMusubiGashiwaBuild, musubiGashiwaBuild } from "./drawn/kashiwa-knots.ts";
-import { maruNiDemitsuKashiwaBuild, tsuyoItowaTosaGashiwaBuild } from "./drawn/kashiwa-depth.ts";
+import { chudakiGashiwaBuild, maruNiDemitsuKashiwaBuild, tsuyoItowaTosaGashiwaBuild } from "./drawn/kashiwa-depth.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { TSURU_GASHIWA_REACH, tsuruGashiwaBuild, imoKashiwaBuild, hosowaNiImoKashiwaBuild } from "./drawn/kashiwa.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
@@ -178,4 +178,23 @@ export const tsuyoItowaTosaGashiwa = defineCrest({
   note: { en: "A thread ring surrounds three pointed oak leaves. The leaves meet at a small round joint.", ja: "糸輪でとがった三枚の柏を囲みます。三枚の葉は小さな丸い中心に集まります。" },
   source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "right page, first row, third column from the right: 通用糸ワ土佐かしワ", ja: "右頁、一段目、右から三列目「通用糸ワ土佐かしワ」" }, read: "2026-12-09", measured: true },
   build: tsuyoItowaTosaGashiwaBuild,
+});
+
+export const chudakiGashiwa = defineCrest({
+  id: "chudaki-gashiwa",
+  name: { en: "Two deeply curved oak leaves", ja: "中抱き柏" },
+  reading: "ちゅうだきかしわ",
+  romaji: "chūdaki kashiwa",
+  frame: "none",
+  motifs: [{ motif: "oak", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["中抱かしワ", "ちゅうだきがしわ", "chūdaki gashiwa", "embracing oak leaves"],
+  construction: {
+    en: "Frame 16 gives the curved ribs, deep lobes and narrow upright opening. The right blade is mirrored about the centreline, and the two short stalks cross beneath.",
+    ja: "16コマの図から曲がった主脈と深い切れ込み、縦長のすき間を測ります。右の葉を中心線で裏返し、下で二本の短い柄を交差させます。",
+  },
+  measured: "The print's right blade is mirrored on the axis through the meeting tips. The two curved ribs, four pairs of branches and crossed stalks are scaled at 0.62 units per pixel.",
+  note: { en: "Two curved oak leaves almost close at the top. Their crossed stalks frame the opening below.", ja: "曲がった二枚の柏の葉先が上で近づきます。下では交差した柄がすき間を囲みます。" },
+  source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "left page, third row, third column from the right: 中抱かしワ", ja: "左頁、三段目、右から三列目「中抱かしワ」" }, read: "2026-12-09", measured: true },
+  build: chudakiGashiwaBuild,
 });

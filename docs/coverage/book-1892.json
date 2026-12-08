@@ -361,7 +361,7 @@
   {"frame": 16, "page": "L", "row": 2, "col": 4, "label": "三枚かしは", "name": "三枚柏", "reading": "さんまいがしわ", "family": "柏", "labelConfidence": "sure", "ourId": "sanmai-gashiwa"},
   {"frame": 16, "page": "L", "row": 3, "col": 1, "label": "丸ニ三本傘", "name": "丸に三本傘", "reading": "まるにさんぼんがさ", "family": "傘", "labelConfidence": "sure", "ourId": "maru-ni-sanbon-gasa"},
   {"frame": 16, "page": "L", "row": 3, "col": 2, "label": "五ッかなわ", "name": "五つ金輪", "reading": "いつつかなわ", "family": "金輪", "labelConfidence": "sure", "ourId": "itsutsu-kanawa"},
-  {"frame": 16, "page": "L", "row": 3, "col": 3, "label": "中抱かしワ", "name": "中抱き柏", "reading": "ちゅうだきかしわ", "family": "柏", "labelConfidence": "sure", "ourId": null},
+  {"frame": 16, "page": "L", "row": 3, "col": 3, "label": "中抱かしワ", "name": "中抱き柏", "reading": "ちゅうだきかしわ", "family": "柏", "labelConfidence": "sure", "ourId": "chudaki-gashiwa"},
   {"frame": 16, "page": "L", "row": 3, "col": 4, "label": "かしワともゑ", "name": "柏巴", "reading": "かしわともえ", "family": "柏", "labelConfidence": "likely", "ourId": null},
   {"frame": 16, "page": "L", "row": 4, "col": 1, "label": "違ひ金輪", "name": "違い金輪", "reading": "ちがいかなわ", "family": "金輪", "labelConfidence": "sure", "ourId": "chigai-kanawa"},
   {"frame": 16, "page": "L", "row": 4, "col": 2, "label": "三ッ並びかなわ", "name": "三つ並び金輪", "reading": "みつならびかなわ", "family": "金輪", "labelConfidence": "sure", "ourId": "mitsu-narabi-kanawa"},
