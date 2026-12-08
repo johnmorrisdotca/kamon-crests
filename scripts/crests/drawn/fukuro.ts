@@ -56,17 +56,21 @@ export const fukuroBuild = (c: Builder): void => {
   const crown = [...crownRight, ...reflectedSide(crownRight)];
   const pouch = [...pouchRight, ...reflectedSide(pouchRight)];
   const band = thickArc(ropeCentre, 239, 8, -106 * DEG, -74 * DEG);
-  const slit = thickArc(ropeCentre, 239, 1.6, -105 * DEG, -75 * DEG);
+  const slit = thickArc(ropeCentre, 239, 1.6, -108 * DEG, -72 * DEG);
   const loops = [
-    ...bowLoop([63, 30], [67, -2], 20),
-    ...bowLoop([71, 15], [85, -13], 25),
+    ...bowLoop([63, 30], [67, -2], 17),
+    ...bowLoop([71, 15], [85, -13], 16.5),
+  ];
+  const loopCuts = [
+    bowLens(...stretched([63, 30], [67, -2], 1.55), 17 + 1.55),
+    bowLens(...stretched([71, 15], [85, -13], 1.55), 16.5 + 1.55),
   ];
   c.precision(3);
   c.guideCircle(C0, R);
   c.group(() => {
-    c.fill("bag", toPath(carve([crown], [thickSeg([0, 13], [0, 72], 1.55), ...withMirror(upperRight)]).map(reversedRun), { k: 1 }), "evenodd");
-    c.fill("bag", toPath(carve([pouch], withMirror(lowerRight)).map(reversedRun), { k: 1 }), "evenodd");
-    c.fill("bag", toPath([reversedRun(band), reversedRun(slit)], { k: 1 }), "evenodd");
+    c.fill("bag", toPath(carve([crown], [thickSeg([0, 13], [0, 72], 1.55), ...withMirror(upperRight), ...withMirror(loopCuts)]).map(reversedRun), { k: 1 }), "evenodd");
+    c.fill("bag", toPath(carve([pouch], [...withMirror(lowerRight), ...withMirror(loopCuts)]).map(reversedRun), { k: 1 }), "evenodd");
+    c.fill("bag", toPath(carve([band], [slit]).map(reversedRun), { k: 1 }), "evenodd");
     for (const [outer, inner] of [[loops[0], loops[1]], [loops[2], loops[3]]]) {
       c.fill("bag", toPath([outer, inner], { k: 1 }), "evenodd");
       c.fill("bag", toPath([reflectedSide(outer), reflectedSide(inner)], { k: 1 }), "evenodd");
@@ -136,6 +140,12 @@ const bowLens = (a: V, b: V, radius: number): Region => {
   const [x, y] = vmul(vadd(a, b), 0.5);
 
   return [arc(a, b, radius, [x, y - 90]), arc(b, a, radius, [x, y + 90])];
+};
+
+const stretched = (a: V, b: V, by: number): [V, V] => {
+  const along = vmul(vsub(b, a), by / Math.hypot(b[0] - a[0], b[1] - a[1]));
+
+  return [vsub(a, along), vadd(b, along)];
 };
 
 const bowLoop = (a: V, b: V, radius: number): Region[] => {

@@ -104,7 +104,7 @@
 | 832 | `yokomi-karahana` | 横見唐花 | Arabesque flower seen from the side | karahana | form | none | karahana ×1 | 1198 |
 | 831 | `maru-ni-karahana-fusen-ryo` | 丸に唐花浮線綾 | Arabesque flower with a floating figured border in a circle | karahana | form | ring-medium | karahana ×6 | 8677 |
 | 177 | `mitsumori-karahana` | 三つ盛り唐花 | Three clustered arabesque flowers | karahana | count | none | karahana ×3 | 3327 |
-| 360 | `ura-karahana` | 裏唐花 | Back of an arabesque flower | karahana | count | none | karahana ×5 | 1675 |
+| 360 | `ura-karahana` | 裏唐花 | Back of an arabesque flower | karahana | count | none | karahana ×5 | 1699 |
 | 361 | `karahana-fusen-ryo` | 唐花浮線綾 | Arabesque flower with a floating figured border | karahana | count | none | karahana ×6 | 3824 |
 | 175 | `chuwa-ni-karahana` | 中輪に唐花 | Arabesque flower in a medium ring (chūwa) | karahana | frame | ring-thin | karahana ×1 | 1473 |
 | 996 | `itowa-ni-mutsu-karahana` *variant* | 糸輪に六つ唐花 | Six-petalled arabesque flower in a thread ring | karahana | frame | ring-thread | karahana ×1 | 1675 |
@@ -695,7 +695,7 @@
 | 489 | `mitsuwari-hane` | 三つ割り羽根 | Three divided shuttlecock vanes | hane | base | none | shuttlecock ×3 | 1744 |
 | 848 | `mitsu-hane` | 三つ羽根 | Shuttlecock with three vanes | hane | count | none | shuttlecock ×1 | 547 |
 | 872 | `maru-ni-mitsu-hane` | 丸に三つ羽根 | Shuttlecock from above in a circle | hane | arrangement | ring-medium | shuttlecock ×3 | 1492 |
-| 449 | `fukuro` | 袋 | Bag | fukuro | base | none | bag ×1 | 3308 |
+| 449 | `fukuro` | 袋 | Bag | fukuro | base | none | bag ×1 | 3633 |
 | 769 | `chuwa-ni-tachi-fukuro` | 中輪に立ち袋 | Upright drawstring bag in a circle | fukuro | form | ring-medium | bag ×1 | 16688 |
 | 482 | `itowa-ni-kaku-fukuro` | 糸輪に角袋 | Square bag in a thread ring | fukuro | form | ring-thread | bag ×1 | 3534 |
 | 480 | `hosowa-ni-futatsu-fukuro` | 細輪に二つ袋 | Two bags in a thin ring | fukuro | arrangement | ring-thin | bag ×2 | 4272 |

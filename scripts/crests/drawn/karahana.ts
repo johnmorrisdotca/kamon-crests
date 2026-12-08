@@ -146,10 +146,10 @@ export const uraKarahanaBuild = (c: Builder): void => {
     disc(aroundArabesque(68, angle + 21), 18),
   ]);
   const rightNotch = aroundArabesque(22, 36);
-  const crown: V = [4, 31];
+  const crown: V = [1.5, 31];
   const right = shortArc(circleThrough(crown, rightNotch, 30, [-18, 7]), crown, rightNotch);
   const leftCrown: V = [-crown[0], crown[1]];
-  const tip = shortArc(circleThrough(leftCrown, crown, 5, [0, 28]), leftCrown, crown);
+  const tip = shortArc(circleThrough(leftCrown, crown, 2, [0, 28]), leftCrown, crown);
   const calyx = arabesqueAngles.flatMap((angle) =>
     [reversed(mirrored(right)), tip, right].map((piece) => moved(rotated(piece, -angle * DEG), [0, 6])),
   );
