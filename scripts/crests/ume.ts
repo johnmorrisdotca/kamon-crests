@@ -18,6 +18,7 @@ import { umeZuruBuild } from "./drawn/ume-zuru.ts";
 import { umeEdaMaruBuild } from "./drawn/ume-eda-maru.ts";
 import { kariganeUmeBuild } from "./drawn/karigane-ume.ts";
 import { chuKageUraUmeChoBuild } from "./drawn/chu-kage-ura-ume-cho.ts";
+import { umeAgehaChoBuild } from "./drawn/ume-ageha-cho.ts";
 
 export const yaeUme = defineCrest({
   id: "yae-ume",
@@ -335,6 +336,28 @@ export const chuKageUraUmeCho = defineCrest({
   measured: "The frame 25 crop was centred at (164, 136), at .59 units per pixel. The rounded outer caps of the upper and lower wings have radii of about 20 and 15 units. Their centre distances from the middle line are about 67 and 40 units. The five calyx tips and the two white cuts match the same cell.",
   source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, third row, fourth column from the right: 中かげうら梅蝶", ja: "右頁、三段目、右から四列目「中かげうら梅蝶」" }, read: "2026-12-09", measured: true },
   build: chuKageUraUmeChoBuild,
+});
+
+export const umeAgehaCho = defineCrest({
+  id: "ume-ageha-cho",
+  name: { en: "Plum swallowtail butterfly", ja: "梅上げ葉蝶" },
+  reading: "うめあげはちょう",
+  romaji: "ume ageha chō",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 1, arrangement: "single" }, { motif: "butterfly", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["梅上げ葉てふ", "梅揚羽蝶", "ume ageha chou"],
+  construction: {
+    en: "Three hollow wings open from a low joint, each with a short hook inside. A forked bud and a flowering sprig rise behind the wings.",
+    ja: "下の付け根から白抜きの羽を三枚広げ、羽の内側に短い鉤形を入れます。羽の奥から、二つに分かれたつぼみと花の小枝を出します。",
+  },
+  note: {
+    en: "Keep the directions and sizes of the three unequal wings from the print. A single white gap parts each overlapping edge.",
+    ja: "大きさの違う三枚の羽は、図の向きと大きさを残します。羽が重なる縁には白いすき間を一本入れます。",
+  },
+  measured: "The crop was centred at (156, 151), at .617 units per print pixel. From the wing joint near (119, 225), the three wings reach left to about x20, up to y34 and right to x294. The hooks, the two unequal sprigs and the six fine legs follow the same cell.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, fourth row, fourth column from the right: 梅上げ葉てふ", ja: "右頁、四段目、右から四列目「梅上げ葉てふ」" }, read: "2026-12-09", measured: true },
+  build: umeAgehaChoBuild,
 });
 
 export const mukoNejiUme = defineCrest({

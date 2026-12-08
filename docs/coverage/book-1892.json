@@ -638,7 +638,7 @@
   {"frame": 25, "page": "R", "row": 4, "col": 1, "label": "葉つき三ッむめ", "name": "葉付き三つ梅", "reading": "はつきみつうめ", "family": "梅", "labelConfidence": "sure", "ourId": "ha-tsuki-mitsu-ume"},
   {"frame": 25, "page": "R", "row": 4, "col": 2, "label": "三ッよせ梅", "name": "三つ寄せ梅", "reading": "みつよせうめ", "family": "梅", "labelConfidence": "sure", "ourId": "mitsu-yose-ura-ume"},
   {"frame": 25, "page": "R", "row": 4, "col": 3, "label": "むかふ捻ぢ梅", "name": "向こう捻じ梅", "reading": "むこうねじうめ", "family": "梅", "labelConfidence": "sure", "ourId": "muko-neji-ume"},
-  {"frame": 25, "page": "R", "row": 4, "col": 4, "label": "梅上げ葉てふ", "name": "梅上げ葉蝶", "reading": "うめあげはちょう", "family": "梅", "labelConfidence": "likely", "ourId": null},
+  {"frame": 25, "page": "R", "row": 4, "col": 4, "label": "梅上げ葉てふ", "name": "梅上げ葉蝶", "reading": "うめあげはちょう", "family": "梅", "labelConfidence": "likely", "ourId": "ume-ageha-cho"},
   {"frame": 25, "page": "L", "row": 1, "col": 1, "label": "横見むめ", "name": "横見梅", "reading": "よこみうめ", "family": "梅", "labelConfidence": "sure", "ourId": "yokomi-ume"},
   {"frame": 25, "page": "L", "row": 1, "col": 2, "label": "北条鱗", "name": "北条鱗", "reading": "ほうじょううろこ", "family": "鱗", "labelConfidence": "likely", "ourId": "hojo-uroko"},
   {"frame": 25, "page": "L", "row": 1, "col": 3, "label": "丸に三ッうろこ", "name": "丸に三つ鱗", "reading": "まるにみつうろこ", "family": "鱗", "labelConfidence": "sure", "ourId": null},

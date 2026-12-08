@@ -660,6 +660,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 62 guides, 8 shapes, 120 steps.
 
+## Plum swallowtail butterfly · 梅上げ葉蝶 (`ume-ageha-cho`)
+
+Three hollow wings open from a low joint, each with a short hook inside. A forked bud and a flowering sprig rise behind the wings.
+
+下の付け根から白抜きの羽を三枚広げ、羽の内側に短い鉤形を入れます。羽の奥から、二つに分かれたつぼみと花の小枝を出します。
+
+Note: Keep the directions and sizes of the three unequal wings from the print. A single white gap parts each overlapping edge. (大きさの違う三枚の羽は、図の向きと大きさを残します。羽が重なる縁には白いすき間を一本入れます。)
+
+Measured: The crop was centred at (156, 151), at .617 units per print pixel. From the wing joint near (119, 225), the three wings reach left to about x20, up to y34 and right to x294. The hooks, the two unequal sprigs and the six fine legs follow the same cell.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, fourth row, fourth column from the right: 梅上げ葉てふ (右頁、四段目、右から四列目「梅上げ葉てふ」); public domain (保護期間満了); read 2026-12-09.
+
+100 guides, 12 shapes, 204 steps.
+
 ## Plum and crane · 梅鶴 (`ume-zuru`)
 
 Four rounded petals and a notched front petal form the body of a flying crane. Its head and beak reach left below the flower, and two feet trail to the upper right.

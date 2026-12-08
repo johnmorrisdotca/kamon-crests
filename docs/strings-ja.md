@@ -787,6 +787,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chu-kage-ura-ume-cho` construction | とがった梅のがくから、白く抜いた羽を二対広げます。その奥に、小さな弧形の花びらと曲がった触角二本を出します。 | Two pairs of hollow wings spread from a pointed plum calyx. A smaller arched lobe and two curved antennae rise behind it. |
 | `chu-kage-ura-ume-cho` note | がくを軸に、羽の二対と触角を左右対称にします。それぞれの羽では、二本の黒い縁の間に白いすき間を一本残します。 | Mirror the wing pairs and the antennae about the calyx. Leave one light band between the two dark contours of each wing. |
 | `chu-kage-ura-ume-cho` source, place | 右頁、三段目、右から四列目「中かげうら梅蝶」 | right page, third row, fourth column from the right: 中かげうら梅蝶 |
+| `ume-ageha-cho` name | 梅上げ葉蝶 (うめあげはちょう) | Plum swallowtail butterfly |
+| `ume-ageha-cho` construction | 下の付け根から白抜きの羽を三枚広げ、羽の内側に短い鉤形を入れます。羽の奥から、二つに分かれたつぼみと花の小枝を出します。 | Three hollow wings open from a low joint, each with a short hook inside. A forked bud and a flowering sprig rise behind the wings. |
+| `ume-ageha-cho` note | 大きさの違う三枚の羽は、図の向きと大きさを残します。羽が重なる縁には白いすき間を一本入れます。 | Keep the directions and sizes of the three unequal wings from the print. A single white gap parts each overlapping edge. |
+| `ume-ageha-cho` source, place | 右頁、四段目、右から四列目「梅上げ葉てふ」 | right page, fourth row, fourth column from the right: 梅上げ葉てふ |
 | `ume-zuru` name | 梅鶴 (うめづる) | Plum and crane |
 | `ume-zuru` construction | 丸い花びら四枚と切れ込みのある手前の一枚で、飛ぶ鶴の胴を作ります。花の下で頭とくちばしを左へ伸ばし、二本の脚を右上へ出します。 | Four rounded petals and a notched front petal form the body of a flying crane. Its head and beak reach left below the flower, and two feet trail to the upper right. |
 | `ume-zuru` note | 奥の花びらとしべ五本、横の花びらを左右対称に置きます。曲がった首と形の違う二本の脚は、図の形を残します。 | Mirror the rear petals, their five stamens and the side petals. Keep the curved neck and the two unequal feet from the print. |
