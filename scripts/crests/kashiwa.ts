@@ -79,7 +79,7 @@ export const hosowaNiImoKashiwa = defineCrest({
 
 export const sanmaiGashiwa = defineCrest({
   id: "sanmai-gashiwa",
-  name: { en: "Three oak leaves", ja: "三枚柏" },
+  name: { en: "Three oak leaves, one upright", ja: "三枚柏" },
   reading: "さんまいがしわ",
   romaji: "sanmaigashiwa",
   frame: "none",
@@ -87,12 +87,12 @@ export const sanmaiGashiwa = defineCrest({
   families: [],
   aliases: ["三枚かしは"],
   construction: {
-    en: "Two broad oak leaves curve around an upright one. Their tips flank the axis at the crown, about 20 pixels above the tip of the central leaf. The central blade is about 90 pixels wide in the print, against about 308 for the whole bouquet. It has its own scalloped edge, a straight midrib and four paired veins. The side leaves bend around it on bowed ribs and their curled stalk ends emerge on opposite sides below. We mirror the two outer leaves about x = 176, set the central stalk foot level at y = 315, scale each pixel to 0.61 page units and cut the veins 3.5 pixels wide.",
-    ja: "幅の広い二枚の柏の葉が、まん中の立った葉を包みます。紋帳では左右の葉先が中央の葉先より約20ピクセル高く、中央の葉の幅は約90で、全体の幅は約308ピクセルです。中央の葉には独自の波形の縁、まっすぐな主脈、左右四対の葉脈があります。外側の葉は曲がる主脈に沿って中央の葉を包み、交差する柄の先が下の反対側にのぞきます。図の横座標176を軸に外の二枚を同じ形にし、中央の柄の下端を縦座標315で水平にしました。1ピクセルを作図の0.61とし、葉脈の白い幅は3.5ピクセルにそろえました。",
+    en: "Two broad oak leaves curve around an upright one. Their tips flank the axis at the crown, about 20 pixels above the tip of the central leaf. The central blade is about 90 pixels wide in the print, against about 308 for the whole bouquet. It has its own scalloped edge, a straight midrib and four paired veins. The side leaves bend around it on bowed ribs and their curled stalk ends emerge on opposite sides below. We measure the right outer leaf and mirror it about x = 176, set the central stalk foot level at y = 315, scale each pixel to 0.61 page units and cut the veins 3.5 pixels wide.",
+    ja: "幅の広い二枚の柏の葉が、まん中の立った葉を包みます。紋帳では左右の葉先が中央の葉先より約20ピクセル高く、中央の葉の幅は約90で、全体の幅は約308ピクセルです。中央の葉には波形の縁、まっすぐな主脈、左右四対の葉脈があります。外側の葉は曲がる主脈に沿って中央の葉を包み、交差する柄の先が下の反対側にのぞきます。右の葉を測って図の x = 176 を軸に外の二枚を左右対称にし、中央の柄の下端を y = 315 で水平にしました。1ピクセルを作図の0.61とし、葉脈の白い幅は3.5ピクセルにそろえました。",
   },
   note: {
-    en: "Measured the upright and side profiles separately. The two outer leaves are exact mirrors, with even vein gaps and a level central stalk foot.",
-    ja: "中央の葉と外側の葉は別々に測りました。外側の二枚を左右対称にし、葉脈の白い幅をそろえ、中央の柄の下端を水平にしました。",
+    en: "The upright and side leaves are measured separately. The outer pair are exact mirrors.",
+    ja: "中央の葉と外側の葉は別々に測りました。外側の二枚は左右対称です。",
   },
   source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "left page, second row, fourth column from the right: 三枚かしは", ja: "左頁、二段目、右から四列目「三枚かしは」" }, read: "2026-12-08", measured: true },
   build: sanmaiGashiwaBuild,

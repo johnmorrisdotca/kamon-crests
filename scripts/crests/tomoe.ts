@@ -4,7 +4,6 @@ import { WEIGHT } from "../construct/builder.ts";
 import { DEG, arcTo, circleCircle, nearest, onPage, seg, toPath, touch } from "../construct/compass.ts";
 import type { Circle, Placing, Region, V } from "../construct/compass.ts";
 import { READ, SHINSEN_MONCHO } from "./books.ts";
-import { hosoMitsuDomoeBuild } from "./drawn/hoso-mitsu-domoe.ts";
 import { rightThreeTomoe, tomoePlateBuild } from "./drawn/tomoe-plate.ts";
 import { itakuraTomoeUnit, ringedThreeTomoe, tomoeBishiBuild, tomoeRimBuild } from "./drawn/tomoe-rim.ts";
 import { defineCrest, fam } from "./util.ts";
@@ -12,23 +11,6 @@ import { defineCrest, fam } from "./util.ts";
 // The outer circle is 100 about the centre, one unit a hundredth of its radius.
 export const RIM: Circle = { c: [0, 0], r: 100 };
 const spoke = (r: number, deg: number): V => [r * Math.cos((90 - deg) * DEG), r * Math.sin((90 - deg) * DEG)];
-
-export const hosoMitsuDomoe = defineCrest({
-  id: "hoso-mitsu-domoe",
-  name: { en: "Three slender tomoe", ja: "細三つ巴" },
-  reading: "ほそみつどもえ",
-  romaji: "hoso mitsudomoe",
-  frame: "ring-medium",
-  motifs: [{ motif: "tomoe", count: 3, arrangement: "radial", turn: "left" }],
-  families: [],
-  construction: {
-    en: "Three round heads spiral into long, separate tails. In the print the upper head spans about 61 pixels and the tail narrows to less than 10 pixels near the outer end. The printed ring is about 11 pixels thick across a 290-pixel diameter. We take the upper head and the bends and taper of its tail from the cell, regularise the gaps, and place this one comma at exact 120-degree turns. The adopted tail's outer curve reaches 124.3 pixels from the centre. It is scaled to 75.7 page units inside the standard medium ring, whose band is 16.8 units thick and whose white clearance is 3.5.",
-    ja: "丸い頭が三つあり、それぞれから長い尾が巻きながらのびます。紋帳では上の頭の幅が約61ピクセル、尾は外の先に近づくと幅10ピクセル未満です。輪の直径は約290ピクセル、太さは約11ピクセルです。上の頭と尾の曲がり方や細まり方を測り、すき間をそろえて同じ巴を120度ずつ回しました。作図に使った尾の外側は、中心から画像で124.3ピクセルのところまであります。そこを作図の75.7とし、太さ16.8の標準の中輪との間に3.5の白を残しました。",
-  },
-  note: { en: "The ring is thicker than in the print.", ja: "紋帳より太い輪です。" },
-  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, first row, third column from the right: 細三ッともゑ", ja: "右頁、一段目、右から三列目「細三ッともゑ」" }, read: "2026-12-08", measured: true },
-  build: hosoMitsuDomoeBuild,
-});
 
 export const hidariMitsuTomoe = defineCrest({
   id: "hidari-mitsu-tomoe",

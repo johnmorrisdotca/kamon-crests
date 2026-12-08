@@ -13,8 +13,8 @@ export const chigaiIcho = defineCrest({
   motifs: [{ motif: "ginkgo", count: 2, arrangement: "crossed" }],
   families: [],
   construction: {
-    en: "The cell gives two scalloped fans, one about 180 pixels across, with curling inner edges, rounded edge notches, forked veins and slanting stalks. The oblong opening between them sets their centre at about (159, 168) in the crop. We give the clearer fan and curved stalk an exact half-turn for the second leaf, keep its short level cut, and use 6-pixel notch circles and 4-pixel white lines. The veins end inside each fan where the ink ends in the print. One crop pixel is 0.646 page units.",
-    ja: "紋帳の二枚の葉は縁が波形で、片方の幅は約180ピクセルです。巻き込む内側の縁、縁の丸い切れ込み、枝分かれする葉脈、斜めに出る柄を測りました。葉の間の細長いあきから、切り抜き画像の中心をおよそ (159, 168) としました。形がよく分かる方の葉と曲がった柄をちょうど半回転させ、柄の短い水平な切り口を残しました。丸い切れ込みの半径は6ピクセル、白いすき間の幅は4ピクセルにそろえています。葉脈は紋帳の線が止まるところまでです。画像の1ピクセルを作図の0.646としました。",
+    en: "The cell gives two scalloped fans, one about 180 pixels across, with curling inner edges, rounded edge notches, forked veins and slanting stalks. The oblong opening between them sets their centre at about (159, 168) in the crop. We give the clearer fan and curved stalk an exact half-turn for the second leaf, keep its short level cut, and use 6-pixel notch circles and 4-pixel white lines. The turned leaf's upper outer edge stands up to about 20 pixels outside the print's second leaf. The veins end inside each fan where the ink ends in the print. One crop pixel is 0.646 page units.",
+    ja: "紋帳の二枚の葉は縁が波形で、片方の幅は約180ピクセルです。巻き込む内側の縁、縁の丸い切れ込み、枝分かれする葉脈、斜めに出る柄を測りました。葉の間の細長いあきから、切り抜き画像の中心をおよそ (159, 168) としました。形がよく分かる方の葉と曲がった柄をちょうど半回転させてもう一枚の葉にし、柄の短い水平な切り口を残しました。丸い切れ込みの半径は6ピクセル、白いすき間の幅は4ピクセルにそろえています。半回転させた葉の上の外側の縁は、紋帳の二枚目の葉より最大で約20ピクセル外に出ています。葉脈は紋帳の線が止まるところまでです。画像の1ピクセルを作図の0.646としました。",
   },
   note: { en: "The leaves repeat at a half-turn.", ja: "葉を半回転させて二枚にしました。" },
   source: { ...SHINSEN_MONCHO, frame: 5, place: { en: "left page, third row, second column from the right: 違いいてふ", ja: "左頁、三段目、右から二列目「違いいてふ」" }, read: "2026-12-08", measured: true },

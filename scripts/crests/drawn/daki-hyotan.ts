@@ -17,12 +17,12 @@ const outline = (stations: Station[]): Region => stations.map(([x, y, bow], i) =
 // The two long arcs either side of the crossing carry on into the fruit and the free stalk end.
 const gourd = outline([
   [191, 86, 54], [330, 94, 9], [320, 173, -7], [309, 238, 22], [223, 297, 2],
-  [167, 323, 4], [124, 314, -2], [145, 316, -6], [215, 285, 9],
+  [167, 323, 4], [131, 320, 0], [130, 313, -2], [145, 316, -6], [215, 285, 9],
   [224, 238, -16], [232, 167, -6], [191, 103, -1],
 ]);
 
 const left = gourd.map(mirrored);
-const crossingGap = gourd.slice(4, 9).flatMap((edge) =>
+const crossingGap = gourd.slice(4, 10).flatMap((edge) =>
   edge.t === "A" ? [thickArc(edge.c, edge.r, 7, edge.a0, edge.a1)] : [],
 );
 const under = carveWhere([...left, ...gourd, ...crossingGap.flat()], (p) =>

@@ -15,7 +15,7 @@ export const dakiHyotan = defineCrest({
   families: [],
   construction: {
     en: "In the crop the two rounded shoulders approach the axis near (189, 95). The right bulb reaches about 143 pixels out, and the two stalk tips reach about 52 and 77 pixels left and right of the axis. We mirror the fruit outline and give both free tips a 65-pixel reach. Each stalk continues from its fruit. The right fruit's stalk passes in front, and its edge circles are widened by 3.5 pixels to clear the stalk behind. The leaf rises between the bulbs and has a 16-pixel stem to the crossing. Its halves are mirrored and its veins are cut 3.5 pixels wide, stopping at the printed ends. One crop pixel is 0.6 page units.",
-    ja: "切り抜き画像では、二つの丸い肩が軸の (189, 95) あたりで近づきます。右の実は軸から約143ピクセル、左右の茎の先はそれぞれ約52、77ピクセル離れています。実の輪郭は左右対称にし、茎の先は軸から65ピクセルにそろえました。茎は実からつながり、右の実の茎が手前を通ります。その縁と同心の円を3.5ピクセル広げて、奥の茎との間に白を残しました。実の間には葉が立ち、幅16ピクセルの柄が交差するところまでのびます。葉は左右対称にし、葉脈は幅3.5ピクセルの白で、紋帳の線が止まるところまで入れました。画像の1ピクセルを作図の0.6としました。",
+    ja: "切り抜き画像では、二つの丸い肩が (189, 95) あたりで軸に近づきます。右の実は軸から約143ピクセル、左右の茎の先はそれぞれ約52、77ピクセル離れています。実の輪郭は左右対称にし、茎の先は軸から65ピクセルにそろえました。茎は実からつながり、右の実の茎が手前を通ります。その縁を作る円を3.5ピクセル広げ、奥の茎との間に白を残しました。実の間には葉が立ち、幅16ピクセルの柄が交差するところまでのびます。葉は左右対称にし、葉脈は幅3.5ピクセルの白で、紋帳の線が止まるところまで入れました。画像の1ピクセルを作図の0.6としました。",
   },
   note: { en: "The curved stalks cross below the leaf.", ja: "葉の下で茎が交差します。" },
   source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, second row, fourth column from the right: だきひようたん", ja: "右頁、二段目、右から四列目「だきひようたん」" }, read: "2026-12-08", measured: true },

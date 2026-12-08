@@ -28,7 +28,6 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
-- **細三つ巴 (`hoso-mitsu-domoe`)** comes from frame 11. Three round heads trail into long, separate tapers. 11コマの図から、丸い頭と細長い尾を持つ巴を三つ描きました。
 - **抱き瓢箪 (`daki-hyotan`)** comes from frame 44. Two gourds flank a leaf and cross their stalks below it. 44コマの図から、葉を挟んで向かい合い、下で茎が交差する二つの瓢箪を描きました。
 - **違い銀杏 (`chigai-icho`)** comes from frame 5. Two scalloped fans and their curved stalks repeat at a half-turn. 5コマの図から、波形の葉と曲がった柄を一組作り、半回転させて並べました。
 - **丸に三階松 (`maru-ni-sangai-matsu`)** comes from frame 30. Three separately measured crowns and their common trunk sit in a medium ring. 30コマの図から三段の葉を別々に測り、一本の幹とともに中輪に収めました。
