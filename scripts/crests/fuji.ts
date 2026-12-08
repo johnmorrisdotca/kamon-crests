@@ -19,8 +19,8 @@ export const andoFuji = defineCrest({
   },
   measured: "The print has a ring about 329 pixels across with a band about four pixels wide. The measured motif uses 0.56 page units per pixel.",
   note: {
-    en: "The sprays and side leaves are mirrored. The package's 2.4-unit thread ring matches the narrow printed band and leaves an even white margin.",
-    ja: "花房と脇の葉は左右対称です。版の細い輪に合わせて太さ2.4の糸輪を使い、内側に白いすき間を残しました。",
+    en: "The sprays and side leaves are mirrored, with white where each stem passes behind a leaf. The 2.4-unit thread ring matches the printed band, with a little more white below the knot and leaves.",
+    ja: "花房と脇の葉は左右対称です。葉の後ろに回る茎は白で区切り、版に合わせた太さ2.4の糸輪と結び目や葉との間には、版より少し広く白を残しました。",
   },
   source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "right page, first row, second column from the right: 安藤ふぢ", ja: "右頁、一段目、右から二列目「安藤ふぢ」" }, read: "2026-12-09", measured: true },
   build: andoFujiBuild,
@@ -41,8 +41,8 @@ export const tsuruFuji = defineCrest({
   },
   measured: "The roughly 320 by 309 pixel cell sets the flower, leaf and tendril stations; one pixel is 0.575 page units.",
   note: {
-    en: "The two sides average the printed petals, keeping the taller upright leaf. Cuts about four print pixels wide replace the shared printed lines.",
-    ja: "左右の花弁は版の平均にそろえ、中央の葉は高く残しました。となり合う花弁の線は、版の約4画素幅で白く抜きました。",
+    en: "The two sides share a taller upright leaf and more evenly spaced lower florets. Single white cuts about four print pixels wide separate the shoulders and petals.",
+    ja: "中央の葉は高く残し、左右の下の小花をそろえました。肩と小花の境目は、版の約4画素幅で白く抜きました。",
   },
   source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "right page, first row, third column from the right: 蔓ふぢ", ja: "右頁、一段目、右から三列目「蔓ふぢ」" }, read: "2026-12-09", measured: true },
   build: tsuruFujiBuild,
@@ -210,8 +210,8 @@ export const musubiFuji = defineCrest({
 export const maruNiAgariFuji = defineCrest({
   id: "maru-ni-agari-fuji",
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: frame 32, where the book prints its wisteria, has no wisteria in a ring. The motif is the package's 上がり藤 agari-fuji, measured from its cell, frame 32, right page, third row, third column from the right (上り藤), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). It is scaled as the package's 丸に下がり藤 maru-ni-sagari-fuji is, so the two read as a pair; it reaches about 0.75 of the radius rather than rule 6's 0.79.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の藤が並ぶ32コマに、輪に入った藤はありません。図柄は、紋帳の32コマ、右頁、三段目、右から三列目の「上り藤」から測った、このパッケージの「上がり藤」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。このパッケージの「丸に下がり藤」と同じ割合で縮め、二つが対になって見えるようにしています。そのため、図柄はルール6の半径の0.79倍ではなく、約0.75倍まで届きます。",
+    en: "No cell of its own in the 1892 crest book. The motif is the package's 上がり藤 agari-fuji, measured from its cell, frame 32, right page, third row, third column from the right (上り藤), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). It is scaled as the package's 丸に下がり藤 maru-ni-sagari-fuji is, so the two read as a pair; it reaches about 0.75 of the radius rather than rule 6's 0.79.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は、紋帳の32コマ、右頁、三段目、右から三列目の「上り藤」から測った、このパッケージの「上がり藤」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。このパッケージの「丸に下がり藤」と同じ割合で縮め、二つが対になって見えるようにしています。そのため、図柄はルール6の半径の0.79倍ではなく、約0.75倍まで届きます。",
   },
   name: { en: "Rising wisteria in a circle", ja: "丸に上がり藤" },
   reading: "まるにあがりふじ",

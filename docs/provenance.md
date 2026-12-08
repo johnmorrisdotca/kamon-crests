@@ -4015,13 +4015,13 @@ Three veined leaves sit above a pair of braided tendrils. The two racemes curl a
 
 筋のある三枚の葉の下で、二本のつるが編み合います。左右の花房は、白く開いた中央を対称に囲みます。
 
-Note: The two sides average the printed petals, keeping the taller upright leaf. Cuts about four print pixels wide replace the shared printed lines. (左右の花弁は版の平均にそろえ、中央の葉は高く残しました。となり合う花弁の線は、版の約4画素幅で白く抜きました。)
+Note: The two sides share a taller upright leaf and more evenly spaced lower florets. Single white cuts about four print pixels wide separate the shoulders and petals. (中央の葉は高く残し、左右の下の小花をそろえました。肩と小花の境目は、版の約4画素幅で白く抜きました。)
 
 Measured: The roughly 320 by 309 pixel cell sets the flower, leaf and tendril stations; one pixel is 0.575 page units.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, first row, third column from the right: 蔓ふぢ (右頁、一段目、右から三列目「蔓ふぢ」); public domain (保護期間満了); read 2026-12-09.
 
-165 guides, 3 shapes, 284 steps.
+167 guides, 3 shapes, 287 steps.
 
 ## Hanging wisteria in a circle · 丸に下がり藤 (`maru-ni-sagari-fuji`)
 
@@ -4053,7 +4053,7 @@ The rising wisteria scaled to fit a ring about a tenth of the diameter thick, a 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, third row, third column from the right: 上り藤 (右頁、三段目、右から三列目「上り藤」); public domain (保護期間満了); read 2026-11-26.
 
-Variant: No cell of its own in the 1892 crest book: frame 32, where the book prints its wisteria, has no wisteria in a ring. The motif is the package's 上がり藤 agari-fuji, measured from its cell, frame 32, right page, third row, third column from the right (上り藤), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). It is scaled as the package's 丸に下がり藤 maru-ni-sagari-fuji is, so the two read as a pair; it reaches about 0.75 of the radius rather than rule 6's 0.79. (1892年の紋帳に、この紋そのものの図はありません。紋帳の藤が並ぶ32コマに、輪に入った藤はありません。図柄は、紋帳の32コマ、右頁、三段目、右から三列目の「上り藤」から測った、このパッケージの「上がり藤」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。このパッケージの「丸に下がり藤」と同じ割合で縮め、二つが対になって見えるようにしています。そのため、図柄はルール6の半径の0.79倍ではなく、約0.75倍まで届きます。)
+Variant: No cell of its own in the 1892 crest book. The motif is the package's 上がり藤 agari-fuji, measured from its cell, frame 32, right page, third row, third column from the right (上り藤), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). It is scaled as the package's 丸に下がり藤 maru-ni-sagari-fuji is, so the two read as a pair; it reaches about 0.75 of the radius rather than rule 6's 0.79. (1892年の紋帳に、この紋そのものの図はありません。図柄は、紋帳の32コマ、右頁、三段目、右から三列目の「上り藤」から測った、このパッケージの「上がり藤」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。このパッケージの「丸に下がり藤」と同じ割合で縮め、二つが対になって見えるようにしています。そのため、図柄はルール6の半径の0.79倍ではなく、約0.75倍まで届きます。)
 
 99 guides, 4 shapes, 191 steps.
 
@@ -4123,13 +4123,13 @@ Two rows of florets rise from each stem above a fan of three leaves. A thin circ
 
 三枚の葉の上で、左右の茎に小花が二列ずつ立ち上がります。細い輪が全体を囲みます。
 
-Note: The sprays and side leaves are mirrored. The package's 2.4-unit thread ring matches the narrow printed band and leaves an even white margin. (花房と脇の葉は左右対称です。版の細い輪に合わせて太さ2.4の糸輪を使い、内側に白いすき間を残しました。)
+Note: The sprays and side leaves are mirrored, with white where each stem passes behind a leaf. The 2.4-unit thread ring matches the printed band, with a little more white below the knot and leaves. (花房と脇の葉は左右対称です。葉の後ろに回る茎は白で区切り、版に合わせた太さ2.4の糸輪と結び目や葉との間には、版より少し広く白を残しました。)
 
 Measured: The print has a ring about 329 pixels across with a band about four pixels wide. The measured motif uses 0.56 page units per pixel.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, first row, second column from the right: 安藤ふぢ (右頁、一段目、右から二列目「安藤ふぢ」); public domain (保護期間満了); read 2026-12-09.
 
-69 guides, 4 shapes, 135 steps.
+69 guides, 4 shapes, 136 steps.
 
 ## Naitō wisteria · 内藤藤 (`naito-fuji`)
 

@@ -1631,7 +1631,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `shibata-fuji` source, place | 右頁、二段目、右から二列目「柴田ふぢ」 | right page, second row, second column from the right: 柴田ふぢ |
 | `tsuru-fuji` name | 蔓藤 (つるふじ) | Vine wisteria |
 | `tsuru-fuji` construction | 筋のある三枚の葉の下で、二本のつるが編み合います。左右の花房は、白く開いた中央を対称に囲みます。 | Three veined leaves sit above a pair of braided tendrils. The two racemes curl around the open centre in mirror image. |
-| `tsuru-fuji` note | 左右の花弁は版の平均にそろえ、中央の葉は高く残しました。となり合う花弁の線は、版の約4画素幅で白く抜きました。 | The two sides average the printed petals, keeping the taller upright leaf. Cuts about four print pixels wide replace the shared printed lines. |
+| `tsuru-fuji` note | 中央の葉は高く残し、左右の下の小花をそろえました。肩と小花の境目は、版の約4画素幅で白く抜きました。 | The two sides share a taller upright leaf and more evenly spaced lower florets. Single white cuts about four print pixels wide separate the shoulders and petals. |
 | `tsuru-fuji` source, place | 右頁、一段目、右から三列目「蔓ふぢ」 | right page, first row, third column from the right: 蔓ふぢ |
 | `maru-ni-sagari-fuji` name | 丸に下がり藤 (まるにさがりふじ) | Hanging wisteria in a circle |
 | `maru-ni-sagari-fuji` construction | 下がり藤を縮めて、直径の約10分の1の太さの輪の中に、狭く均一な隙間を残して収めます。 | The hanging wisteria scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it. |
@@ -1643,7 +1643,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-agari-fuji` name | 丸に上がり藤 (まるにあがりふじ) | Rising wisteria in a circle |
 | `maru-ni-agari-fuji` construction | 上がり藤を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。 | The rising wisteria scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it. |
 | `maru-ni-agari-fuji` source, place | 右頁、三段目、右から三列目「上り藤」 | right page, third row, third column from the right: 上り藤 |
-| `maru-ni-agari-fuji` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の藤が並ぶ32コマに、輪に入った藤はありません。図柄は、紋帳の32コマ、右頁、三段目、右から三列目の「上り藤」から測った、このパッケージの「上がり藤」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。このパッケージの「丸に下がり藤」と同じ割合で縮め、二つが対になって見えるようにしています。そのため、図柄はルール6の半径の0.79倍ではなく、約0.75倍まで届きます。 | No cell of its own in the 1892 crest book: frame 32, where the book prints its wisteria, has no wisteria in a ring. The motif is the package's 上がり藤 agari-fuji, measured from its cell, frame 32, right page, third row, third column from the right (上り藤), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). It is scaled as the package's 丸に下がり藤 maru-ni-sagari-fuji is, so the two read as a pair; it reaches about 0.75 of the radius rather than rule 6's 0.79. |
+| `maru-ni-agari-fuji` variant source | 1892年の紋帳に、この紋そのものの図はありません。図柄は、紋帳の32コマ、右頁、三段目、右から三列目の「上り藤」から測った、このパッケージの「上がり藤」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。このパッケージの「丸に下がり藤」と同じ割合で縮め、二つが対になって見えるようにしています。そのため、図柄はルール6の半径の0.79倍ではなく、約0.75倍まで届きます。 | No cell of its own in the 1892 crest book. The motif is the package's 上がり藤 agari-fuji, measured from its cell, frame 32, right page, third row, third column from the right (上り藤), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). It is scaled as the package's 丸に下がり藤 maru-ni-sagari-fuji is, so the two read as a pair; it reaches about 0.75 of the radius rather than rule 6's 0.79. |
 | `fuji-hanabishi` name | 藤花菱 (ふじはなびし) | Wisteria flower lozenge |
 | `fuji-hanabishi` construction | 菱の上下の先から、三つに丸く分かれた花が内を向きます。菱の四辺に沿って、二本ずつ帯を曲げます。 | Two three-lobed flowers face inward from the diamond's tips. Two bands bow inward along each of the four sides. |
 | `fuji-hanabishi` note | 花と角の帯は半回転させて上下に置きました。帯の間の長い線と花の中の短い線は、白く抜きました。 | A half turn repeats the flowers and the corner bands. The long lines between the bands and the short lines in the flowers are cut as white gaps. |
@@ -1663,7 +1663,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yatsu-fuji` source, place | 右頁、三段目、右から二列目「八ッ藤」 | right page, third row, second column from the right: 八ッ藤 |
 | `ando-fuji` name | 安藤藤 (あんどうふじ) | Andō wisteria |
 | `ando-fuji` construction | 三枚の葉の上で、左右の茎に小花が二列ずつ立ち上がります。細い輪が全体を囲みます。 | Two rows of florets rise from each stem above a fan of three leaves. A thin circle frames the tips. |
-| `ando-fuji` note | 花房と脇の葉は左右対称です。版の細い輪に合わせて太さ2.4の糸輪を使い、内側に白いすき間を残しました。 | The sprays and side leaves are mirrored. The package's 2.4-unit thread ring matches the narrow printed band and leaves an even white margin. |
+| `ando-fuji` note | 花房と脇の葉は左右対称です。葉の後ろに回る茎は白で区切り、版に合わせた太さ2.4の糸輪と結び目や葉との間には、版より少し広く白を残しました。 | The sprays and side leaves are mirrored, with white where each stem passes behind a leaf. The 2.4-unit thread ring matches the printed band, with a little more white below the knot and leaves. |
 | `ando-fuji` source, place | 右頁、一段目、右から二列目「安藤ふぢ」 | right page, first row, second column from the right: 安藤ふぢ |
 | `naito-fuji` name | 内藤藤 (ないとうふじ) | Naitō wisteria |
 | `naito-fuji` construction | 細長い楕円形の葉を、左右の丸い肩の間に置きます。小花の列が二組、白い花軸に沿って下の小花まで続きます。 | A long oval leaf stands between two rounded shoulders. Two pairs of rows follow the white stems down to the low florets. |

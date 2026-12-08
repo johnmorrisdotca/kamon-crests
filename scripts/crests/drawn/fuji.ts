@@ -178,7 +178,8 @@ export const tsuruFujiBuild = (c: Builder): void => {
   const stalk = band([286, 147], [217, 272], 20, 7);
   const sideClearance = lens([177, 138], [285, 118], 25, 28);
   const topClearance = lens([167, 120], [167, -6], 46, 46);
-  const right = [...carve(petals, [sideClearance, topClearance]).map(reversedRun), ...carve([stalk], [sideClearance]).map(reversedRun), ...sideInk];
+  const shoulderGap = band([229, 90], [269, 43], -12, 4);
+  const right = [...carve(petals, [sideClearance, topClearance, shoulderGap]).map(reversedRun), ...carve([stalk], [sideClearance]).map(reversedRun), ...sideInk];
 
   const braid = (width: number): Region[] => [
     band([154, 140], [167, 153], -2, width), band([167, 153], [167, 197], 11, width),
@@ -234,10 +235,10 @@ export const andoFujiBuild = (c: Builder): void => {
   const stemEdge = curve([183, 10], [250, 232], 63);
   if (stemEdge.t !== "A") throw new Error("Wisteria stalk needs a bow");
   const stem = thickArc(stemEdge.c, stemEdge.r, 5, stemEdge.a0, stemEdge.a1);
-  const side = carve([stem, ...outer.map((row) => face(...row)), ...inner.map(([foot, upper, lower, swell]) => face(foot, lower, upper, swell)), low], []).map(reversedRun);
-
   const flip = (loop: Region): Region => reversedRun(loop.map(mirrored));
   const leaf: Region = [curve([186, 274], [291, 229], 25), curve([291, 229], [186, 274], 28)];
+  const leafGap: Region = [curve([183, 276], [294, 227], 28), curve([294, 227], [183, 276], 30)];
+  const side = carve([stem, ...outer.map((row) => face(...row)), ...inner.map(([foot, upper, lower, swell]) => face(foot, lower, upper, swell)), low], [leafGap]).map(reversedRun);
   const vein = curve([191, 271], [281, 232], 6);
   if (vein.t !== "A") throw new Error("Wisteria rib needs a bow");
   const rib = thickArc(vein.c, vein.r, 6.5, vein.a0, vein.a1);
