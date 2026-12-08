@@ -80,6 +80,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `oak` about | 長く切れ込みのある葉の木で、その葉は神に供える食物を包むのに使われました。 | A tree whose long lobed leaves wrapped food offered to the gods. |
 | term `bamboo-grass` | 笹 (ささ) | Bamboo grass |
 | term `bamboo-grass` about | 細長い葉をつける丈の低い竹で、葉の房として描かれます。 | Low bamboo with long narrow leaves, shown as a spray. |
+| term `bamboo` | 竹 (たけ) | Bamboo |
+| term `bamboo` about | 節のある竹の幹に、細い葉がまとまってつきます。 | A jointed bamboo stalk with sprays of narrow leaves. |
 | term `dianthus` | 撫子 (なでしこ) | Pink (dianthus) |
 | term `dianthus` about | 細かい刻みのある幅広い花びらを五枚持つ花です。 | A flower with five broad, finely toothed petals. |
 | term `china-pink` | 石竹 (せきちく) | China pink |
@@ -170,6 +172,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `sparrow` about | 人のそばでくらす小さな鳥です。寒さにふくらんで翼を広げた姿は「福良雀」と書き、豊かさを願う意味があります。 | A small bird that lives near people; puffed up against the cold with its wings spread, it is a wish for plenty. |
 | term `plover` | 千鳥 (ちどり) | Plover |
 | term `plover` about | ふっくらと丸く、飛ぶ姿に描く、浜辺の小さな鳥です。波と組み合わせることが多く、名前は「千取り」に通じます。 | A small round shore bird, shown plump and in flight; it is drawn with waves, and its name sounds like a thousand catches. |
+| term `dove` | 鳩 (はと) | Dove |
+| term `dove` about | 丸い頭、模様のある翼、長い尾を持つ鳥です。 | A dove with a rounded head, a marked wing and a long tail. |
 | term `crane` | 鶴 (つる) | Crane |
 | term `crane` about | 千年生きるといわれる丹頂鶴です。長生きとめでたさのしるしで、翼を上げて丸い形にした姿でよく描きます。 | The red-crowned crane, said to live a thousand years; a sign of long life and good fortune, most often shown with its wings raised into a circle. |
 | term `tomoe` | 巴 (ともえ) | Tomoe |
@@ -342,6 +346,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `san-no-ji` about | 三本の横画で書いた「三」の字です。 | The character 三 written with three horizontal strokes. |
 | term `hon-no-ji` | 本の字 (ほんのじ) | Character origin |
 | term `hon-no-ji` about | 横画二本と中央の縦画を持つ、筆で書いた「本」の字です。 | The character 本 in its brushed form with two bars and a central stem. |
+| term `i-no-ji` | いの字 (いのじ) | Hiragana i |
+| term `i-no-ji` about | 太く曲がった二画で書いたひらがなの「い」です。 | The hiragana い with two broad, curling brushstrokes. |
 | term `yama-no-ji` | 山の字 (やまのじ) | Character mountain |
 | term `yama-no-ji` about | 山を表す「山」の字です。 | The character 山, meaning mountain. |
 | term `star` | 星 (ほし) | Star |
@@ -420,6 +426,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `sugi` | 杉 (すぎ) | Cedar |
 | family `sumire` | 菫 (すみれ) | Violet |
 | family `sekichiku` | 石竹 (せきちく) | China pink |
+| family `take` | 竹 (たけ) | Bamboo |
 | family `tachibana` | 橘 (たちばな) | Tachibana citrus |
 | family `cha-no-mi` | 茶の実 (ちゃのみ) | Tea fruit |
 | family `choji` | 丁子 (ちょうじ) | Clove |
@@ -454,6 +461,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `tsuno` | 角 (つの) | Horn |
 | family `tsuru` | 鶴 (つる) | Crane |
 | family `tonbo` | 蜻蛉 (とんぼ) | Dragonfly |
+| family `hato` | 鳩 (はと) | Dove |
 | family `ryu` | 龍 (りゅう) | Dragon |
 | family `inazuma` | 稲妻 (いなずま) | Lightning |
 | family `kumo` | 雲 (くも) | Cloud |
@@ -543,6 +551,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `san-no-ji` | 三の字 (さんのじ) | Character "three" |
 | family `ju-no-ji` | 十の字 (じゅうのじ) | Character ten |
 | family `sho-no-ji` | 小 (しょう) | Character "small" |
+| family `hiragana` | ひらがな (ひらがな) | Hiragana |
 | family `hon-no-ji` | 本 (ほん) | Character "origin" |
 | family `yama-no-ji` | 山 (やま) | Character "mountain" |
 | `mitsuba-aoi` name | 三つ葉葵 (みつばあおい) | Three hollyhock leaves |
@@ -632,6 +641,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-mitsu-icho` name | 丸に三つ銀杏 (まるにみついちょう) | Three ginkgo leaves in a circle |
 | `maru-ni-mitsu-icho` construction | 直径の約10分の1の太さの輪の中に三つ銀杏を収め、輪と波打つ縁の間に細い白線を残します。 | The three ginkgo leaves inside a ring about a tenth of the diameter thick, a narrow white line between the ring and their wavy edge. |
 | `maru-ni-mitsu-icho` variant source | 1892年の紋帳に、この紋そのものの図はありません。5コマに輪に入った三つ銀杏はありません。葉は、紋帳の「三ッいてふ」（5コマ、左頁、二段目、右から四列目）から描いたこのパッケージの「三つ銀杏」と同じで、このパッケージの中輪（ルール6）に入れています。 | No cell of its own in the 1892 crest book: frame 5 has no three ginkgo leaves in a ring. Its leaves are the package's 三つ銀杏 mitsu-icho, drawn from frame 5, left page, second row, fourth column (三ッいてふ), set in the package's medium ring (rule 6). |
+| `chigai-icho` name | 違い銀杏 (ちがいいちょう) | Crossed ginkgo leaves |
+| `chigai-icho` construction | 紋帳の二枚の葉は縁が波形で、片方の幅は約180ピクセルです。巻き込む内側の縁、縁の丸い切れ込み、枝分かれする葉脈、斜めに出る柄を測りました。葉の間の細長いあきから、切り抜き画像の中心をおよそ (159, 168) としました。形がよく分かる方の葉と曲がった柄をちょうど半回転させてもう一枚の葉にし、柄の短い水平な切り口を残しました。丸い切れ込みの半径は6ピクセル、白いすき間の幅は4ピクセルにそろえています。半回転させた葉の上の外側の縁は、紋帳の二枚目の葉より最大で約20ピクセル外に出ています。葉脈は紋帳の線が止まるところまでです。画像の1ピクセルを作図の0.646としました。 | The cell gives two scalloped fans, one about 180 pixels across, with curling inner edges, rounded edge notches, forked veins and slanting stalks. The oblong opening between them sets their centre at about (159, 168) in the crop. We give the clearer fan and curved stalk an exact half-turn for the second leaf, keep its short level cut, and use 6-pixel notch circles and 4-pixel white lines. The turned leaf's upper outer edge stands up to about 20 pixels outside the print's second leaf. The veins end inside each fan where the ink ends in the print. One crop pixel is 0.646 page units. |
+| `chigai-icho` note | 葉を半回転させて二枚にしました。 | The leaves repeat at a half-turn. |
+| `chigai-icho` source, place | 左頁、三段目、右から二列目「違いいてふ」 | left page, third row, second column from the right: 違いいてふ |
 | `icho-zuru` name | 銀杏鶴 (いちょうづる) | Ginkgo crane |
 | `icho-zuru` construction | 銀杏の葉が鶴の長い首の上で左右の翼に広がります。五本の白い葉脈を、三つに分かれた葉に通します。 | A scalloped ginkgo fan opens into two curved wings above the long neck of a crane. Five pale veins follow the fan’s three lobes. |
 | `icho-zuru` source, place | 左頁、一段目、右から四列目「いてふ鶴」 | left page, first row, fourth column from the right: いてふ鶴 |
@@ -792,6 +805,11 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hosowa-ni-mitsu-kaji` name | 細輪に三つ梶 (ほそわにみつかじ) | Three paper-mulberry leaves in a thin ring |
 | `hosowa-ni-mitsu-kaji` construction | 細輪の内側に、正面を向く梶の葉を上に一枚、傾けた葉を左右に一枚ずつ置きます。中央の直線の茎に沿って、左右の弧を立ち上げます。 | One upright leaf stands above a pair of angled leaves. Two curved arms rise beside a straight support inside a thin ring. |
 | `hosowa-ni-mitsu-kaji` source, place | 左頁、四段目、右から二列目「細ワニ三ッかぢ」 | left page, fourth row, second column from the right: 細ワニ三ッかぢ |
+| `hirado-kaji` name | 平戸梶 (ひらどかじ) | Hirado paper-mulberry leaf |
+| `hirado-kaji` construction | 下から細くのびる柄は、まん中の歯の先近くまでとどきます。上の裂片には柄から弧を描く葉脈を出します。左右には上にとがる裂片と下に広がる裂片があり、それぞれ曲がった主脈から短い葉脈が出ます。深い二つの切れ込みは葉の中で鉤の形に曲がります。紋帳の図は高さ約310、幅約306ピクセルで、横の裂片の先は上から約62、柄の下端の幅は約24ピクセルです。歯の先と側面、主脈、葉脈の終わりは図から取りました。右半分を測り、図の x = 176 を軸に左右対称にし、下端を y = 327 で水平にしました。1ピクセルを作図の0.6とし、葉脈は幅3.5または4ピクセルの白いすき間にしました。 | A long tapering stalk runs almost to the middle tooth. The top lobe carries bowed veins from the stalk. On each side, a tall pointed lobe and a low swept lobe have their own curved ribs and shorter veins. The two deep bays turn into hooks inside the blade. The leaf is about 310 pixels high and 306 wide in the cell, with the side points near y = 62 and the foot about 24 pixels wide. The tips, tooth flanks, ribs and vein ends follow the print's lines. The right half is measured and mirrored about x = 176, with the level foot at y = 327. Each pixel is 0.6 page units, and the print's vein lines become gaps 3.5 or 4 pixels wide. |
+| `hirado-kaji` note | 紋帳の右半分を左右対称に写しました。柄の下端は水平です。 | Mirror halves from the print's right half. The foot is level. |
+| `hirado-kaji` source, place | 左頁、一段目、右から二列目「平戸梶」 | left page, first row, second column from the right: 平戸梶 |
+| `hirado-kaji` family | 松浦 (まつら) | Matsura |
 | `mitsu-gashiwa` name | 三つ柏 (みつがしわ) | Three oak leaves |
 | `mitsu-gashiwa` construction | 柏の葉を三枚、120度ずつ離して置き、葉の根元を白い輪の中の円に集めます。葉のふちの波は、左右それぞれ四つの円（葉先、肩、横の出っぱり、根元）でできていて、となり合う円が交わるところが切れ込みです。中心の近くでは、葉の根元が中心の円に向かって細くなります。となりの葉との間の白い線が中心の円の輪に当たるところから、根元の円にふれる直線を引きます。中心の円から白い中央の葉脈が上へ伸び、左右五本ずつの白い葉脈があります。いちばん下の一本は中央の葉脈のそばで中心の円の輪に入り、あと三本は中央の葉脈から出ます。どれも外へふくらみながらふちの方へ上がる弧です。五本目は短く、下のほうにあって、中央の葉脈には届きません。 | Three oak leaves a third of a turn apart, their stalks on a disc in a white ring. A leaf's wavy edge is four circles each side: the tip, a shoulder, a side lobe and a foot, and the notches are where neighbouring circles cross. Near the centre the root of each leaf narrows into the disc: from where the white line that parts it from its neighbour meets the disc's ring, a ruled line touches the foot circle. A white midrib runs up from the disc, and five white veins each side: the lowest runs into the disc's ring beside the midrib, three more leave the midrib, and each is an arc that bows out and runs up towards the edge; the fifth is short, low down, and clear of the midrib. |
 | `mitsu-gashiwa` source, place | 右頁、三段目、右から二列目「三ッかしは」（寸法を測り、コンパスと定規で描いたもの） | right page, third row, second column from the right: 三ッかしは (measured, and drawn with compass and ruler) |
@@ -841,6 +859,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsuba-gashiwa` name | 三つ葉柏 (みつばがしわ) | Three notched oak leaves |
 | `mitsuba-gashiwa` construction | 浅い切れ込みの柏の葉を三枚置き、中央を大きくします。左右四本ずつの葉脈は同じ太さにそろえます。 | One shallow-notched oak leaf is placed three times, with the upright leaf larger. Four paired veins keep the same physical width. |
 | `mitsuba-gashiwa` source, place | 左頁、四段目、右から四列目「三ッ葉かしは」 | left page, fourth row, fourth column from the right: 三ッ葉かしは |
+| `sanmai-gashiwa` name | 三枚柏 (さんまいがしわ) | Three oak leaves, one upright |
+| `sanmai-gashiwa` construction | 幅の広い二枚の柏の葉が、まん中の立った葉を包みます。紋帳では左右の葉先が中央の葉先より約20ピクセル高く、中央の葉の幅は約90で、全体の幅は約308ピクセルです。中央の葉には波形の縁、まっすぐな主脈、左右四対の葉脈があります。外側の葉は曲がる主脈に沿って中央の葉を包み、交差する柄の先が下の反対側にのぞきます。右の葉を測って図の x = 176 を軸に外の二枚を左右対称にし、中央の柄の下端を y = 315 で水平にしました。1ピクセルを作図の0.61とし、葉脈の白い幅は3.5ピクセルにそろえました。 | Two broad oak leaves curve around an upright one. Their tips flank the axis at the crown, about 20 pixels above the tip of the central leaf. The central blade is about 90 pixels wide in the print, against about 308 for the whole bouquet. It has its own scalloped edge, a straight midrib and four paired veins. The side leaves bend around it on bowed ribs and their curled stalk ends emerge on opposite sides below. We measure the right outer leaf and mirror it about x = 176, set the central stalk foot level at y = 315, scale each pixel to 0.61 page units and cut the veins 3.5 pixels wide. |
+| `sanmai-gashiwa` note | 中央の葉と外側の葉は別々に測りました。外側の二枚は左右対称です。 | The upright and side leaves are measured separately. The outer pair are exact mirrors. |
+| `sanmai-gashiwa` source, place | 左頁、二段目、右から四列目「三枚かしは」 | left page, second row, fourth column from the right: 三枚かしは |
 | `katabami` name | 片喰 (かたばみ) | Wood sorrel |
 | `katabami` construction | 心形の葉を三枚、葉先を中心に向けて置きます。葉の丸い裂片は並んだ二つの円で、両脇は中心からその円に接する直線です。裂片の下に、小さな白いがくを、中心の白い輪まで入れます。輪の中は無地の円です。上の葉を先に作図し、残りの二枚は、同じ作り方でその場で時計回りに作図します。 | Three heart leaves, their points at the centre. A leaf's two round lobes are two circles; its sides are ruled from the centre to touch them. Under the lobes a small white sepal runs down to a plain disc in a white ring at the centre. The leaf on top is built in full, and the other two are built the same way where they stand, clockwise. |
 | `katabami` source, place | 左頁、四段目、右から三列目「片ばミ」 | left page, fourth row, third column from the right: 片ばミ |
@@ -1345,6 +1367,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `nozoki-sekichiku` name | 覗き石竹 (のぞきせきちく) | Peeping China pink |
 | `nozoki-sekichiku` construction | 輪の底に見える花芯から、縁に刻みのある花びらを三枚立てます。長い白い筋を花びらに向けて扇状に広げます。 | Three toothed petals rise from part of a flower heart at the foot of a circle. Long white veins fan upwards into the petals. |
 | `nozoki-sekichiku` source, place | 右頁、四段目、右から四列目「のぞき石竹」 | right page, fourth row, fourth column from the right: のぞき石竹 |
+| `nihon-take` name | 二本竹 (にほんたけ) | Two bamboo stalks |
+| `nihon-take` construction | 五枚の葉の後ろに竹の幹が二本立ちます。それぞれに、曲がった節が二つと、小さな枝、下に広がる三枚の葉があります。紋帳では幹の下端の中心どうしが約105ピクセル離れ、下の節の幅は約73と51ピクセルです。葉には白い筋があります。輪は直径約313ピクセル、幅約17ピクセルで、切った幹の下端に触れています。作図では幹の太さと下の葉は別々に測り、上の左右の葉を対称にします。葉の白い筋の幅は原寸で3.6ピクセルです。幹の下端は半径139ピクセルの円に沿わせ、中輪の内側で中心から75.7に縮めます。 | Two bamboo stalks rise behind a fan of five leaves. Each has two curved joints, small side shoots and a lower fan of three leaves. In the print the stalks are about 105 pixels apart at the foot. The lower joints are about 73 and 51 pixels wide, and the leaves show white midribs. The print's 313-pixel ring is about 17 pixels wide and touches the cut feet. The drawing keeps the separate stalk widths and lower fans and mirrors the paired leaves of the upper fan. Leaf ribs are 3.6 print pixels wide. The two feet follow a 139-pixel circle, scaled to a reach of 75.7 units inside the standard medium ring. |
+| `nihon-take` note | 左の幹は紋帳のとおり右より太くしました。下端は中輪の手前で止めました。 | The wider left stalk follows the print. The feet stop short of the medium ring. |
+| `nihon-take` source, place | 左頁、三段目、右から二列目「二本竹」 | left page, third row, second column from the right: 二本竹 |
 | `tachibana` name | 橘 (たちばな) | Tachibana orange |
 | `tachibana` construction | 丸い実の上に尖った葉を一枚立て、左右に一枚ずつ、下にも二枚の葉を置きます。茎からは、下の葉へ短い枝を一本ずつ出します。実は一つの円で、肩は、内側で接する小さな円を左右に一つずつ使って作ります。へたから七つの房が扇のように広がり、房を分ける白い線はどれも円の弧です。実の下のほうには、白いしずく形を三つ入れます。葉はどれも円が重なる部分で、中に白い葉脈を入れ、実が上に重なるところは白い線の幅だけ切り取ります。右側の葉を先に作図し、左側の葉はその場で作図します。 | A round fruit, a pointed leaf standing above it, a leaf to each side, two leaves below and a stem with a twig to each of them. The fruit is a circle with two smaller circles for its shoulders, each touching it from inside. Seven segments fan from the calyx, parted by white lines that are arcs of circles, and three white drops stand at its foot. Each leaf is the space its circles share, with a white midrib, cut back by a white line where the fruit lies over it. The leaves on the right are built in full, and those on the left where they stand. |
 | `tachibana` source, place | 左頁、三段目、右から三列目「たちばな」（寸法を測り、コンパスと定規で描いたもの） | left page, third row, third column counted from the right: たちばな (measured, and drawn with compass and ruler) |
@@ -1589,6 +1615,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-hyotan` name | 丸に瓢箪 (まるにひょうたん) | Gourd in a circle |
 | `maru-ni-hyotan` construction | 輪の内側のほぼいっぱいの高さに、瓢箪を一つ立てて収めます。 | One upright bottle gourd sits nearly the full height inside the ring. |
 | `maru-ni-hyotan` source, place | 右頁、四段目、右から三列目「丸にひようたん」 | right page, fourth row, third column from the right: 丸にひようたん |
+| `daki-hyotan` name | 抱き瓢箪 (だきひょうたん) | Embracing gourds |
+| `daki-hyotan` construction | 切り抜き画像では、二つの丸い肩が (189, 95) あたりで軸に近づきます。右の実は軸から約143ピクセル、左右の茎の先はそれぞれ約52、77ピクセル離れています。実の輪郭は左右対称にし、茎の先は軸から65ピクセルにそろえました。茎は実からつながり、右の実の茎が手前を通ります。その縁を作る円を3.5ピクセル広げ、奥の茎との間に白を残しました。実の間には葉が立ち、幅16ピクセルの柄が交差するところまでのびます。葉は左右対称にし、葉脈は幅3.5ピクセルの白で、紋帳の線が止まるところまで入れました。画像の1ピクセルを作図の0.6としました。 | In the crop the two rounded shoulders approach the axis near (189, 95). The right bulb reaches about 143 pixels out, and the two stalk tips reach about 52 and 77 pixels left and right of the axis. We mirror the fruit outline and give both free tips a 65-pixel reach. Each stalk continues from its fruit. The right fruit's stalk passes in front, and its edge circles are widened by 3.5 pixels to clear the stalk behind. The leaf rises between the bulbs and has a 16-pixel stem to the crossing. Its halves are mirrored and its veins are cut 3.5 pixels wide, stopping at the printed ends. One crop pixel is 0.6 page units. |
+| `daki-hyotan` note | 葉の下で茎が交差します。 | The curved stalks cross below the leaf. |
+| `daki-hyotan` source, place | 右頁、二段目、右から四列目「だきひようたん」 | right page, second row, fourth column from the right: だきひようたん |
 | `musubi-hyotan` name | 結び瓢箪 (むすびひょうたん) | Tied gourds |
 | `musubi-hyotan` construction | 瓢箪を二つ背中合わせに立て、細い上の端を真ん中の上で帯のようにつなぎます。どちらも上と下のふくらみで外へ張り出し、内側はくぼんで、二つのくぼみは下の端で近づきます。 | Two gourds stand back to back, their narrow tops joined in a band over the middle. Each bulges out at its upper and lower rounds and is hollowed on its inner side, the two hollows nearly meeting at the foot. |
 | `musubi-hyotan` source, place | 右頁、三段目、右から三列目「むすびひようたん」 | right page, third row, third column from the right: むすびひようたん |
@@ -1657,6 +1687,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hitotsu-matsu` name | 一つ松 (ひとつまつ) | One pine |
 | `hitotsu-matsu` construction | 五つの丸い山がある、雲の形の松葉の茂みを、弓なりの枝の上に置きます。その下に、根元が平らに広がり、左右にアーチ形の切れ込みがある短い幹を置きます。白い松葉は、まん中の白い線と枝から上へ扇のように広がり、茂みの縁の手前で終わります。幹には白い模様を入れます。茂み、枝、幹を、それぞれ一つの形として作図します。 | A cloud-shaped crown of five scallops over an arched branch, and a short trunk that spreads to a flat foot with an arch cut in each side. White needles fan up from a white midrib and from the branch, and end short of the crown's edge; white marks lie on the bark. Crown, branch and trunk are one shape each. |
 | `hitotsu-matsu` source, place | 左頁、二段目、右から二列目「一ツまつ」（寸法を測り、コンパスと定規で描いたもの） | left page, second row, second column counted from the right: 一ツまつ (measured, and drawn with compass and ruler) |
+| `maru-ni-sangai-matsu` name | 丸に三階松 (まるにさんがいまつ) | Three-tiered pine in a circle |
+| `maru-ni-sangai-matsu` construction | 一本の幹に三段の葉が広がります。段ごとに別に測り、紋帳では上から幅約190、216、230ピクセルです。どの段にも弧を描く枝、短い縦の芯、その両側に葉の縁まで届かない松葉があります。各段の下にのぞく幹の上端は、上の段の下端と同心の弧で3.5ピクセル内側に置きます。中段の下の樹皮の巻きは、紋帳では左右で刷りがそろわないので、はっきりしている側の曲線を左右に使いました。幅広い根元には浅い弧を二つ切り込みます。三段を同じ軸にそろえ、各段は右半分を左右対称に写し、白い幅は4か4.5ピクセルにそろえました。紋帳の輪は直径約315ピクセルで、太さはその約18分の1です。ここでは太さ16.8の標準の中輪を使い、内側に3.5の白を空けます。最も外に出る上段の肩は中心から130.054ピクセルで、作図では75.7に合わせました。 | Three separately measured crowns open across one trunk, about 190, 216 and 230 pixels wide from top to bottom in the print. Each has a bowed branch, a short upright rib and a fan of needles that stops inside the crown. The top edge of each trunk interval follows the crown on a concentric arc 3.5 pixels inward. Where the middle bark curls print unevenly, we repeat the clearer curved cut on both sides. Two shallow arches notch the broad foot. We set the crowns on one axis, mirror the right half of each, and use white gaps of 4 or 4.5 pixels. The print's ring band is about one eighteenth of its 315-pixel diameter. The package's medium ring has a 16.8-unit band and a 3.5-unit clearance. The upper crown's outer shoulder is farthest from the centre at 130.054 pixels, scaled to 75.7 page units. |
+| `maru-ni-sangai-matsu` note | 紋帳より太い輪です。 | The ring is thicker than in the print. |
+| `maru-ni-sangai-matsu` source, place | 左頁、四段目、右から二列目「丸に三がい松」 | left page, fourth row, second column from the right: 丸に三がい松 |
 | `mitsu-kuromatsu` name | 三つ黒松 (みつくろまつ) | Three black pines |
 | `mitsu-kuromatsu` construction | 三つの楕円形の松葉を中心のまわりに配します。小さな白い目を三つ残した丸い根元から、三十本の松葉を定規で伸ばします。 | Three oval sprays turn about the centre. Thirty ruled needles leave each round hub, which has three small paper eyes. |
 | `mitsu-kuromatsu` source, place | 左頁、二段目、右から四列目「三ッくろ松」 | left page, second row, fourth column from the right: 三ッくろ松 |
@@ -1752,6 +1786,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-uri` name | 三つ瓜 (みつうり) | Three melons |
 | `mitsu-uri` construction | 外円に沿って三つの幅広い裂片を並べ、うち一つを上に置きます。各裂片の内側には巻いた帯と三つの丸い先端を持つ小さな花びらを置き、花びらは円い中心を共有します。 | Three broad lobes on the compass circle, with one at the top. A curled band and a small three-tipped petal sit inside each lobe. The petals share a round heart. |
 | `mitsu-uri` source, place | 右頁、二段目、右から四列目「三ッ瓜」 | right page, second row, fourth column from the right: 三ッ瓜 |
+| `ota-mokko` name | 太田木瓜 (おおたもっこう) | Ōta quince |
+| `ota-mokko` construction | 外側の五つのふくらみが、先を三つに分けた五枚の花びらを囲みます。ふくらみと花びらの間には、両端が巻いた形の帯を一本ずつ置きます。紋帳では花芯から外のふくらみまで約149〜157ピクセル、帯まで約100ピクセル、花びらの先まで約83〜91ピクセルです。花びらの細いすき間は長さ約30ピクセルです。作図では五つを72度ずつ回して同じ形にし、外のふくらみの154ピクセルを96に縮めます。原寸で、帯の幅は8ピクセル、細いすき間の長さは29ピクセル、花芯の半径は13ピクセルにしました。見出しは「太田うり」と読めますが、最初のくずし字は「田うり」ほどはっきりしません。 | Five broad lobes surround a flower with five three-pointed petals. Between each outer lobe and petal is a separate band with curled ends. The print's lobes reach about 149–157 pixels from the heart, the bands about 100, and the petal tips about 83–91. Each petal has a narrow opening of about 30 pixels. The drawing uses equal 72° turns, a 154-pixel lobe reach scaled to 96 units, a band 8 print pixels wide, a 29-pixel slit, and a round heart of radius 13. The caption likely reads 太田うり. The first cursive character is less clear than 田うり. |
+| `ota-mokko` note | 五か所の違いは、72度ずつの同じ形にそろえました。帯の先は丸い玉にしました。 | Five unequal repeats are set at equal 72-degree turns. The band ends are plain balls. |
+| `ota-mokko` source, place | 右頁、三段目、右から三列目「太田うり」（と思われる） | right page, third row, third column from the right: 太田うり (likely) |
 | `iori-mokko` name | 庵木瓜 (いおりもっこう) | Quince blossom in a hut |
 | `iori-mokko` construction | 定規で引いた二本の斜線を水平な軒の上で合わせます。軒の下に長方形の柱を二本置き、その間の低い位置に四つの裂片を持つ木瓜を収めます。 | Two ruled slopes meet over a level eave. Two rectangular posts descend from the eave, and the four-lobed quince sits low between them. |
 | `iori-mokko` source, place | 左頁、三段目、右から三列目「いほりに木瓜」 | left page, third row, third column from the right: いほりに木瓜 |
@@ -2058,6 +2096,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tonbo` name | 蜻蛉 (とんぼ) | Dragonfly |
 | `tonbo` construction | 中心線上に細長い胴を置き、丸い頭をつけ、左右に長い翅を二対、広げます。下の翅はやや短くします。 | A long body on the centre line, a round head, and two pairs of long wings spread across it, the lower pair a little shorter. |
 | `tonbo` variant source | 1892年の紋帳に、この紋そのものの図はありません。「と」の頁（11コマ、右頁）にも、ほかに調べた頁にも、とんぼはありません。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: there is no dragonfly on the と pages (frame 11, right page) nor on any other page looked through. Its proportions are not recorded as measured from the book. |
+| `hachiman-bato` name | 八幡鳩 (はちまんばと) | Hachiman doves |
+| `hachiman-bato` construction | 鳥居の下で、二羽の鳩が向かい合ってくちばしを合わせます。鳥居には、反った笠木、二本の柱、横木、中央の小さな額があります。紋帳では笠木の幅が約188ピクセルで、くちばしから尾の先まで左は約94ピクセル、右は約105ピクセルです。翼には、小さな白い模様と長い羽のすき間があります。作図では鳥居を水平にし、笠木の幅を184ピクセルに、柱の傾きを左右とも約7度にそろえます。鳩は左右対称にして尾の長さをそろえ、羽のすき間は原寸で幅3.4〜3.6ピクセルにします。黒く塗った頭には目を白く残します。 | Two doves meet beak to beak below the curved cap of a torii gate. The gate has two posts, a crossbar and a small central plaque. The print's cap spans about 188 pixels, and the left and right tails reach about 94 and 105 pixels below the beaks. The wings have small pale marks above long divided feathers. The drawing levels the gate, using a 184-pixel span and posts splayed at about 7° each. It gives the birds exact mirror outlines with equal tail reach and uses 3.4–3.6-pixel feather cuts. The small eye marks are left white in the inked heads. |
+| `hachiman-bato` note | 尾の短い左の鳩を鏡写しにしました。紋帳の輪郭線は黒く塗りました。 | The left dove, with the shorter tail, is mirrored. The print's outline is drawn solid. |
+| `hachiman-bato` source, place | 右頁、四段目、右から三列目「八幡はと」 | right page, fourth row, third column from the right: 八幡はと |
 | `amaryo-no-maru` name | 雨竜の丸 (あまりょうのまる) | Rain dragon in a circle |
 | `amaryo-no-maru` search alias | 雨龍 | amaryu |
 | `amaryo-no-maru` search alias | あまりゅう | amaryo |
@@ -2807,8 +2849,12 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-tabane-noshi` source, place | 右頁、四段目、右から四列目「三ッたばねのし」 | right page, fourth row, fourth column from the right: 三ッたばねのし |
 | `hitotsu-noshi` name | 一つ熨斗 (ひとつのし) | Single noshi |
 | `hitotsu-noshi` construction | 一束の熨斗を斜めに置き、まん中を三本の紐で結びます。結びの上では三本の帯が上へ広がり、一本は先を斜めに切って立ち、左右の二本は先を折り返します。結びの下では四本の帯が下へ広がり、端を切ってあります。外側の二本は左下と右下で折り返します。帯、折り返し、紐はどれも黒で、となりとの間を白い線で分けます。紋帳のこの図から読んだのは、角と曲線が通る点のすべて（どれも印刷の線のまん中で、二つの角は2ピクセル以内）と、紐の太さ（左の端で8、13.5、14.5ピクセル、右の端で15、16、8.5ピクセル）です。こちらで決めたのは、大きさ（いちばん外の角を、半径96の図の円の中で、中心から94に置く）、白い線の幅2.4、図のふちで黒を線のまん中より0.6内側で止めること、線がつながる角を丸めること、4度より小さい曲がり五か所と1ピクセルより小さくふくらむ線二本をまっすぐにすること、三本の紐を同じ太さ（紐の上の線から下の線までの三分の一ずつで、左の端で12.9、右の端で14.0ピクセル）にそろえることです。 | One bundle of noshi strips leans across the crest, bound at its middle by a tie of three cords. Above the tie three strips spread upward: one rises to a cut point, and the two beside it fold over into flaps, one to the left and one to the right. Below the tie four strips fan out downward with cut ends, and the outer two fold back into flaps at the lower left and lower right. Every strip, flap and cord is black, parted from the next by a white line. Read from its own cell: every corner and every point of a curve, on the middle of the printed line (two corners within 2 pixels of it), and the print's cord widths, 8, 13.5 and 14.5 pixels at the left and 15, 16 and 8.5 at the right. Adopted: the scale (the farthest corner at 94, in the layout circle of 96), white lines 2.4 wide, black stopping 0.6 inside the edge, rounded corners where lines meet, five bends under 4 degrees and two lines bowing under a pixel set straight, and the tie's three cords made equal, each a third of the tie from its top line to its foot: 12.9 pixels at the left and 14.0 at the right. |
-| `hitotsu-noshi` note | 同じ太さの紐三本で束ねます。 | Three equal cords bind the strips. |
+| `hitotsu-noshi` note | 紋帳の紐は太さが異なります。三等分して描きました。 | The printed cords are unequal. They are drawn as equal thirds. |
 | `hitotsu-noshi` source, place | 左頁、二段目、右から一列目「一ッのし」 | left page, second row, first column from the right: 一ッのし |
+| `musubi-noshi` name | 結び熨斗 (むすびのし) | Knotted noshi |
+| `musubi-noshi` construction | 熨斗の帯が丸い外形に沿い、切った先を内へ折り返します。下では縞のある二本の帯が、その上を斜めに横切ります。紋帳の図は幅約305ピクセル、高さ約300ピクセルで、上の折り目の先は中心から約150ピクセル上にあり、下の二本の帯は異なる角度で左右へ上がります。折り返しの先と帯の角度はそれぞれ測り、外形の半径151ピクセルを96に縮めます。白いすき間は原寸で3.6ピクセルとし、下の帯は三等分します。中央で折り目の線がつながらずに止まる所は、黒を残します。 | Folded noshi strips follow the round outline and turn in toward the middle with cut ends. The two striped wraps cross the courses at the foot. The print is about 305 pixels wide and 300 high. Its top fold reaches about 150 pixels above the centre, and the wraps run up to opposite sides at different angles. The drawing keeps the separately measured hooked ends and wrap angles and uses a 151-pixel layout radius scaled to 96 units. The white seams are 3.6 print pixels wide, with each wrap divided into three even runs. The middle remains inked where the folds' lines stop without meeting. |
+| `musubi-noshi` note | 下の二本の帯は角度が異なり、それぞれ三等分しました。白い線の角は丸くしました。 | The two wraps cross at different angles, each in three equal runs. Seam corners are rounded. |
+| `musubi-noshi` source, place | 右頁、一段目、右から四列目「むすびのし」 | right page, first row, fourth column from the right: むすびのし |
 | `noshi-cho` name | 熨斗蝶 (のしちょう) | Butterfly of folded paper |
 | `noshi-cho` construction | 紙の帯の曲がった両側を打ち、外側の広い端は斜めに切ります。細い端を結び目に集め、その後ろに紐を巻きます。結び目の下に短い帯を二本出します。 | Strike the curved sides of the paper strips, with an angled cut at the wide ends. Set their narrower ends at the knot and curl the cords behind them. Let two short tails leave the knot below. |
 | `noshi-cho` source, place | 右頁、四段目、右から三列目「のしてふ」 | right page, fourth row, third column from the right: のしてふ |
@@ -3874,6 +3920,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `sho-no-ji-bishi` name | 小の字菱 (しょうのじびし) | Character small in a lozenge |
 | `sho-no-ji-bishi` construction | 菱を、弓なりの白い線二本で三つに分けます。真ん中が「小」の縦画、左右がその両側の点です。 | A lozenge is cut into three by two bowed white lines: the middle piece is the stem of 小 and the two side pieces its strokes. |
 | `sho-no-ji-bishi` source, place | 左頁、一段目、右から三列目「小の字ひし」 | left page, first row, third column from the right: 小の字ひし |
+| `maru-ni-i-no-ji` name | 丸にいの字 (まるにいのじ) | Hiragana i in a circle |
+| `maru-ni-i-no-ji` construction | 太い二画の外側は円に沿い、それぞれがもう一方の内側へ曲がります。右の一画は大きく、小さなくぼみがあります。二画の間には細い白いすき間が通ります。 | Two broad brushstrokes follow the circle at their backs, and each curls into the space left by the other. The right stroke is larger and has a small bowl. A thin white gap runs between the two. |
+| `maru-ni-i-no-ji` note | 紋帳の輪は細く、二画の曲がり方は異なります。中輪を使い、二画とも輪から3.5離しました。 | The print has a thinner ring and two unequal curls. The medium ring leaves both strokes 3.5 units clear. |
+| `maru-ni-i-no-ji` source, place | 左頁、一段目、右から二列目「丸にいの字」 | left page, first row, second column from the right: 丸にいの字 |
 | `maru-ni-hon-no-ji` name | 丸に本の字 (まるにほんのじ) | Character hon in a circle |
 | `maru-ni-hon-no-ji` construction | 「本」の縦画は、頭を曲線にして下端をはねさせます。長い横画の下から斜めの二画を広げ、短い下の横画を縦画につなげます。 | The centre stroke of 本 is upright, with a curved head and a hooked foot. The long bar crosses above two slanting strokes. The short lower bar joins the upright. |
 | `maru-ni-hon-no-ji` source, place | 右頁、一段目、右から三列目「丸ニ本の字」 | right page, first row, third column from the right: 丸ニ本の字 |

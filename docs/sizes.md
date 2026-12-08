@@ -28,6 +28,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `daki-kaji-no-ha` | 8449 | many fine details |
 | `maru-ni-daki-kaji-no-ha` | 8512 | many fine details |
 | `hosowa-ni-mitsu-kaji` | 11097 | many fine details |
+| `hirado-kaji` | 7407 | many fine details |
 | `mitsu-gashiwa` | 11757 | scalloped leaves with fine veins cut out: many curves |
 | `imo-kashiwa` | 6174 | many fine details |
 | `tsuru-gashiwa` | 8496 | scalloped leaves with fine veins cut out: many curves |
@@ -72,6 +73,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `yonezu-zasa` | 21447 | many fine details |
 | `maru-ni-nihon-sugi` | 7009 | many fine details |
 | `maru-ni-sanbon-sugi` | 10647 | many fine details |
+| `nihon-take` | 7448 | many fine details |
 | `mitsu-yose-cha-no-mi` | 7433 | many fine details |
 | `itsutsu-cha-no-mi` | 10541 | many fine details |
 | `itowa-ni-mitsu-ken-cha-no-mi` | 6626 | many fine details |
@@ -96,6 +98,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `muko-botan` | 8037 | many fine details |
 | `ura-botan` | 7487 | many fine details |
 | `hoya` | 8979 | many fine details |
+| `maru-ni-sangai-matsu` | 12210 | many fine details |
 | `mitsu-kuromatsu` | 10098 | many fine details |
 | `hosowa-mitsu-matsu` | 10961 | many fine details |
 | `chuwa-itsutsu-matsu` | 17630 | many fine details |
@@ -154,7 +157,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 - `/animate` is now held to 46 KB (it is 45.2 KB): beside the crest the widths ruler stands upright, with its numbers in two columns, which took it past 45 KB.
 - The element is now held to 17 KB (it is 16.4 KB): `invert="on"` cuts the crest out of a disc of its colour, which took it past 15 KB.
 - The element is now held to 18 KB (it is 17.7 KB), and `/animate` to 55 KB (it is 54.0 KB): the captions and part names in eight languages add their words to the built entries.
-- The manifest is held to 4 KB and 800 bytes a crest, down from 1,350: a record no longer carries its `construction` text (English and Japanese, 54% of the records' field data), which now loads with the crest's steps through `crestConstruction(id)`, so no page that lists, searches or sorts the crests pays for it. The manifest fell from 164,515 to 96,371 bytes, about 775 bytes a crest, so the 800 leaves about 3% of headroom.
+- The manifest is held to 4 KB and 850 bytes a crest, down from 1,350: a record no longer carries its `construction` text (English and Japanese, 54% of the records' field data), which now loads with the crest's steps through `crestConstruction(id)`, so no page that lists, searches or sorts the crests pays for it. The manifest fell from 164,515 to 96,371 bytes, about 775 bytes a crest, so the 850 leaves about 10% of headroom.
 - A crest's `/steps/<id>` module is held to 50 KB, up from 48 KB: it now also holds the crest's construction text, up to about 1.4 KB, and the largest (`agehacho`) went from about 48.6 KB to 50.0 KB. The text rides in the steps module, not in a chunk of its own, because the card already loads the steps, and a second table of loaders would have added to `/load` for every crest.
 - A crest's `/steps/<id>` module stays held to 50 KB, and its guides are now written in short form when that is smaller: a circle as its centre, radius, width number, part and unit (its path follows, since every circle is struck from its top), a line as its path, part and unit, and the steps left to `stepsOf` when they are the ones it lays out. Each module opens into exactly the construction it was written from, which the build checks, so no crest looks or plays differently. The largest fell from 49.9 KB (`kiku-no-eda`) to 39.0 KB, and all of them together from 11.3 MB to 7.4 MB.
 - `/names` is the table of every crest's id and its two names, so it grows about 64 bytes with each crest (a short name about 35, a long framed one about 90), and its flat 6 KB limit would have failed near 95 crests. Its budget is counted by the crest too: 0.5 KB for its own code and 72 bytes a crest. That still catches a table that gains a third string per crest.

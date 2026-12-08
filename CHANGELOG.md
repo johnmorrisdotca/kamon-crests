@@ -30,6 +30,22 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **八幡鳩 (`hachiman-bato`).** A torii and two facing doves from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、鳥居と向かい合う鳩二羽を描きました。
+
+- **二本竹 (`nihon-take`).** Two unequal stalks and their leaves from frame 37 of the 1892 crest book. 1892年の紋帳の37コマから、太さの異なる竹二本と葉を描きました。
+
+- **太田木瓜 (`ota-mokko`).** Five lobes, curled bands and three-pointed petals from frame 28 of the 1892 crest book. 1892年の紋帳の28コマから、五つのふくらみと巻いた帯、三つに分かれた花びらを描きました。
+
+- **結び熨斗 (`musubi-noshi`).** Folded strips and crossing wraps from frame 26 of the 1892 crest book. 1892年の紋帳の26コマから、折り返した熨斗と下で交差する帯を描きました。
+
+- **丸にいの字 (`maru-ni-i-no-ji`).** Two curling brushstrokes inside a ring, measured from frame 6 of the 1892 crest book. 1892年の紋帳の6コマから、輪の中で曲がる二画を描きました。
+
+- **抱き瓢箪 (`daki-hyotan`)** comes from frame 44. Two gourds flank a leaf and cross their stalks below it. 44コマの図から、葉を挟んで向かい合い、下で茎が交差する二つの瓢箪を描きました。
+- **違い銀杏 (`chigai-icho`)** comes from frame 5. Two scalloped fans and their curved stalks repeat at a half-turn. 5コマの図から、波形の葉と曲がった柄を一組作り、半回転させて並べました。
+- **丸に三階松 (`maru-ni-sangai-matsu`)** comes from frame 30. Three separately measured crowns and their common trunk sit in a medium ring. 30コマの図から三段の葉を別々に測り、一本の幹とともに中輪に収めました。
+- **三枚柏 (`sanmai-gashiwa`)** comes from frame 16. Two broad oak leaves curve around a separately drawn upright leaf. 16コマの図から、中央に立つ柏の葉と、それを包む幅の広い二枚の葉を描きました。
+- **平戸梶 (`hirado-kaji`)** comes from its own cell in frame 17, with toothed lobes and hooked cuts around a long, tapering stalk. 17コマの図から、長い先細りの柄、歯のある裂片、鉤形の切れ込みを描きました。
+
 - **竜の木瓜 (`ryo-no-mokko`)** を紋帳14コマの「りやうの瓜」から追加。 / Dragon quince from frame 14 of the 1892 book.
 
 - **竜三つ剣に一の字 (`ryo-mitsu-ken-ni-ichi-no-ji`)** を紋帳14コマから追加。 / Three dragon swords and a bar from frame 14 of the 1892 book.
