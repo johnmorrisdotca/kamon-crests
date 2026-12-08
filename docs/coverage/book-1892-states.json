@@ -3438,7 +3438,10 @@
       "status": "missing"
     },
     "26-R-4-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "gunbai-uchiwa"
+      ]
     },
     "26-R-4-2": {
       "status": "drawn",
@@ -6706,8 +6709,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 908,
-      "missing": 308,
+      "drawn": 909,
+      "missing": 307,
       "held": 80
     },
     "frames": {
@@ -6839,8 +6842,8 @@
       },
       "26": {
         "cells": 32,
-        "drawn": 26,
-        "missing": 4,
+        "drawn": 27,
+        "missing": 3,
         "held": 2
       },
       "27": {
@@ -7207,8 +7210,8 @@
       },
       "26R": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 2,
+        "drawn": 14,
+        "missing": 1,
         "held": 1
       },
       "26L": {

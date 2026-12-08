@@ -161,6 +161,7 @@ export const MOTIFS: readonly MotifTerm[] = [
   m("object", t("conical-hat", "Conical hat", "笠", "かさ", "kasa", "A broad conical hat, with a plain or decorated brim.", "広いつばを持つ円すい形の笠です。")),
   m("object", t("umbrella", "Umbrella", "傘", "かさ", "kasa", "A paper umbrella on a straight handle, drawn closed with its folds or open with its ribs.", "まっすぐな柄の紙の傘です。閉じて折り目を見せるか、開いて骨を見せて描きます。")),
   m("object", t("round-fan", "Round fan", "団扇", "うちわ", "uchiwa", "A fan of one round piece of paper on a handle, with ribs showing; a wish to fan away what is bad.", "一枚の丸い紙に柄をつけた団扇です。骨を見せて描き、悪いものを払う願いがこめられます。")),
+  m("object", t("war-fan", "War fan", "軍配", "ぐんばい", "gunbai", "A rigid fan used for signalling, here shown with cords and tassels.", "合図に使う固い団扇です。ここでは紐と房をつけて描きます。")),
   m("object", t("kara-uchiwa", "Chinese round fan", "唐団扇", "からうちわ", "kara uchiwa", "A rigid fan with a straight handle and two matching scroll-edged faces.", "まっすぐな柄の左右に、縁の巻いた同じ形の地紙を置いた団扇です。")),
   m("object", t("fan", "Folding fan", "扇", "おうぎ", "ōgi", "A fan opened to show its ribs, a wish for a future that opens out.", "骨を見せて開いた扇で、末広がりの繁栄を願う意味があります。")),
   m("object", t("wheel", "Cart wheel", "車", "くるま", "kuruma", "The wheel of the courtiers' ox-cart.", "公家の牛車の車輪です。")),
