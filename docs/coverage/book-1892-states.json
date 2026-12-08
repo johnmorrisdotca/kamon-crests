@@ -902,7 +902,10 @@
       ]
     },
     "11-R-1-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hoso-mitsu-domoe"
+      ]
     },
     "11-R-1-4": {
       "status": "held"
@@ -6683,8 +6686,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 900,
-      "missing": 315,
+      "drawn": 901,
+      "missing": 314,
       "held": 81
     },
     "frames": {
@@ -6726,8 +6729,8 @@
       },
       "11": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 4,
+        "drawn": 23,
+        "missing": 3,
         "held": 6
       },
       "12": {
@@ -7004,8 +7007,8 @@
       },
       "11R": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 4,
+        "drawn": 12,
+        "missing": 3,
         "held": 1
       },
       "11L": {

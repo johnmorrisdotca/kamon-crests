@@ -10751,6 +10751,18 @@ Variant: No cell of its own in the 1892 crest book: frame 11 has the left two-co
 
 10 guides, 3 shapes, 24 steps.
 
+## Three slender tomoe · 細三つ巴 (`hoso-mitsu-domoe`)
+
+Three round heads spiral into long, separate tails. In the print the upper head spans about 61 pixels and the tail narrows to less than 10 pixels near the outer end. The printed ring is about 11 pixels thick across a 290-pixel diameter. We take the upper head and the bends and taper of its tail from the cell, regularise the gaps, and place this one comma at exact 120-degree turns. The adopted tail's outer curve reaches 124.3 pixels from the centre. It is scaled to 75.7 page units inside the standard medium ring, whose band is 16.8 units thick and whose white clearance is 3.5.
+
+丸い頭が三つあり、それぞれから長い尾が巻きながらのびます。紋帳では上の頭の幅が約61ピクセル、尾は外の先に近づくと幅10ピクセル未満です。輪の直径は約290ピクセル、太さは約11ピクセルです。上の頭と尾の曲がり方や細まり方を測り、すき間をそろえて同じ巴を120度ずつ回しました。作図に使った尾の外側は、中心から画像で124.3ピクセルのところまであります。そこを作図の75.7とし、太さ16.8の標準の中輪との間に3.5の白を残しました。
+
+Note: The ring is thicker than in the print. (紋帳より太い輪です。)
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, first row, third column from the right: 細三ッともゑ (右頁、一段目、右から三列目「細三ッともゑ」); public domain (保護期間満了); read 2026-12-08.
+
+20 guides, 4 shapes, 47 steps.
+
 ## Two interlaced tomoe rings · 輪違い巴 (`wachigai-tomoe`)
 
 Two round tomoe exchange which band is above at the two crossings. Each ring ends in a broad curling head.

@@ -479,6 +479,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 違い銀杏 (`chigai-icho`) was measured from its own cell in [frame 5 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/5) (left page, third row, second column from the right, 違いいてふ), read on 2026-12-08.
 
+細三つ巴 (`hoso-mitsu-domoe`) was measured from its own cell in [frame 11 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/11) (right page, first row, third column from the right, 細三ッともゑ), read on 2026-12-08.
+
 梨の花 (`nashi-no-hana`) was measured from its own cell in [frame 24 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/24) (right page, fourth row, first column from the right, 梨の花), read on 2026-12-08.
 
 五つ瓢箪 (`itsutsu-hyotan`) was measured from frame 44 of the 1892 crest book (right page, first row, third column from the right).
