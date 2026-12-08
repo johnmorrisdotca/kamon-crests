@@ -28,6 +28,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `daki-kaji-no-ha` | 8449 | many fine details |
 | `maru-ni-daki-kaji-no-ha` | 8512 | many fine details |
 | `hosowa-ni-mitsu-kaji` | 11097 | many fine details |
+| `hirado-kaji` | 7407 | many fine details |
 | `mitsu-gashiwa` | 11757 | scalloped leaves with fine veins cut out: many curves |
 | `imo-kashiwa` | 6174 | many fine details |
 | `tsuru-gashiwa` | 8496 | scalloped leaves with fine veins cut out: many curves |
@@ -97,6 +98,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `muko-botan` | 8037 | many fine details |
 | `ura-botan` | 7487 | many fine details |
 | `hoya` | 8979 | many fine details |
+| `maru-ni-sangai-matsu` | 12210 | many fine details |
 | `mitsu-kuromatsu` | 10098 | many fine details |
 | `hosowa-mitsu-matsu` | 10961 | many fine details |
 | `chuwa-itsutsu-matsu` | 17630 | many fine details |
