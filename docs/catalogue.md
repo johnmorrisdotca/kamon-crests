@@ -1,6 +1,6 @@
 # The catalogue
 
-1090 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1091 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -54,6 +54,7 @@
 | 346 | `chu-kage-ebira-ume` | 中陰箙梅 | Quiver plum blossom in middle shadow | ume | arrangement | none | plum ×3 | 3481 |
 | 1086 | `nozoki-muko-ume` | 覗き向こう梅 | Peeping front-facing plum blossom | ume | arrangement | ring-thin | plum ×5 | 2329 |
 | 913 | `yokomi-ume` | 横見梅 | Side-view plum blossom | ume | arrangement | none | plum ×5 | 2268 |
+| 1093 | `ume-zuru` | 梅鶴 | Plum and crane | ume | combination | none | plum ×1, crane ×1 | 4080 |
 | 920 | `ken-umebachi` | 剣梅鉢 | Sword plum bowl | ume | combination | none | plum ×5, sword ×5 | 1835 |
 | 960 | `maru-ni-ken-umebachi` *variant* | 丸に剣梅鉢 | Sword plum bowl in a circle | ume | frame | ring-medium | plum ×5, sword ×5 | 2223 |
 | 1091 | `youken-umebachi` | 幼剣梅鉢 | Short-sword plum bowl | ume | combination | none | plum ×5, sword ×5 | 2255 |

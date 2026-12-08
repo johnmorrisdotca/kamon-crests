@@ -3252,7 +3252,10 @@
       ]
     },
     "24-L-3-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "ume-zuru"
+      ]
     },
     "24-L-3-4": {
       "status": "drawn",
@@ -6844,8 +6847,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 954,
-      "missing": 271,
+      "drawn": 955,
+      "missing": 270,
       "held": 71
     },
     "frames": {
@@ -6965,8 +6968,8 @@
       },
       "24": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 8,
+        "drawn": 25,
+        "missing": 7,
         "held": 0
       },
       "25": {
@@ -7327,8 +7330,8 @@
       },
       "24L": {
         "cells": 16,
-        "drawn": 14,
-        "missing": 2,
+        "drawn": 15,
+        "missing": 1,
         "held": 0
       },
       "25R": {

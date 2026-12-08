@@ -30,6 +30,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **梅鶴 (`ume-zuru`).** A plum blossom forms the body of a flying crane from frame 24 of the 1892 crest book. 1892年の紋帳の24コマから、梅の花を胴にした飛ぶ鶴を描きました。
+
 - **香い向こう梅 (`kaoi-muko-ume`).** Thirty stamens fill the centre of five rounded petals from frame 24 of the 1892 crest book. 1892年の紋帳の24コマから、五枚の花びらと三十本のしべを持つ梅を描きました。
 
 - **幼剣梅鉢 (`youken-umebachi`).** Five small swords sit between the petal stalks in frame 24 of the 1892 crest book. 1892年の紋帳の24コマから、花びらの柄の間に短い剣五つを添えた梅鉢を描きました。

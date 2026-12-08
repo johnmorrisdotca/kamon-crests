@@ -632,6 +632,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 55 guides, 5 shapes, 80 steps.
 
+## Plum and crane · 梅鶴 (`ume-zuru`)
+
+Four rounded petals and a notched front petal form the body of a flying crane. Its head and beak reach left below the flower, and two feet trail to the upper right.
+
+丸い花びら四枚と切れ込みのある手前の一枚で、飛ぶ鶴の胴を作ります。花の下で頭とくちばしを左へ伸ばし、二本の脚を右上へ出します。
+
+Note: Mirror the rear petals, their five stamens and the side petals. Keep the curved neck and the two unequal feet from the print. (奥の花びらとしべ五本、横の花びらを左右対称に置きます。曲がった首と形の違う二本の脚は、図の形を残します。)
+
+Measured: At .525 units per print pixel the lifted rear petals reach about 43 units above the centre, and the two side petals span about 160 units. The central petal's arched top and pointed lower notch, the ten stamens, the long beak and both trailing legs were measured in this cell.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, third row, third column from the right: 梅つる (左頁、三段目、右から三列目「梅つる」); public domain (保護期間満了); read 2026-12-09.
+
+90 guides, 8 shapes, 150 steps.
+
 ## Sword plum bowl · 剣梅鉢 (`ken-umebachi`)
 
 A small disc in the middle and five equal discs on a circle round it, the first straight up. A stalk is ruled from the middle to each disc, and stops a white line short of both. Between each pair of discs lies a sword: it begins narrow beside the middle disc and is ruled out to where it comes nearest the two discs, then follows a circle round each disc, a little outside it, as far as a circle struck from the centre, and from those two shoulders it is ruled to a point. One disc with its stalk and one sword are struck, and each is stepped round the centre by fifths of a turn until there are five.

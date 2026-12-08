@@ -14,6 +14,7 @@ import { uraNejiUmeBuild } from "./drawn/ura-neji-ume.ts";
 import { haTsukiMitsuUmeBuild } from "./drawn/ha-tsuki-mitsu-ume.ts";
 import { youkenUmebachiBuild } from "./drawn/youken-umebachi.ts";
 import { kaoiMukoUmeBuild } from "./drawn/kaoi-muko-ume.ts";
+import { umeZuruBuild } from "./drawn/ume-zuru.ts";
 
 export const yaeUme = defineCrest({
   id: "yae-ume",
@@ -240,6 +241,30 @@ export const kaoiMukoUme = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "left page, third row, fourth column from the right: かほひむかふ梅", ja: "左頁、三段目、右から四列目「かほひむかふ梅」" }, read: "2026-12-09", measured: true },
   build(c) {
     kaoiMukoUmeBuild(c);
+  },
+});
+
+export const umeZuru = defineCrest({
+  id: "ume-zuru",
+  name: { en: "Plum and crane", ja: "梅鶴" },
+  reading: "うめづる",
+  romaji: "umezuru",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 1, arrangement: "single" }, { motif: "crane", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["梅つる", "うめつる"],
+  construction: {
+    en: "Four rounded petals and a notched front petal form the body of a flying crane. Its head and beak reach left below the flower, and two feet trail to the upper right.",
+    ja: "丸い花びら四枚と切れ込みのある手前の一枚で、飛ぶ鶴の胴を作ります。花の下で頭とくちばしを左へ伸ばし、二本の脚を右上へ出します。",
+  },
+  note: {
+    en: "Mirror the rear petals, their five stamens and the side petals. Keep the curved neck and the two unequal feet from the print.",
+    ja: "奥の花びらとしべ五本、横の花びらを左右対称に置きます。曲がった首と形の違う二本の脚は、図の形を残します。",
+  },
+  measured: "At .525 units per print pixel the lifted rear petals reach about 43 units above the centre, and the two side petals span about 160 units. The central petal's arched top and pointed lower notch, the ten stamens, the long beak and both trailing legs were measured in this cell.",
+  source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "left page, third row, third column from the right: 梅つる", ja: "左頁、三段目、右から三列目「梅つる」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    umeZuruBuild(c);
   },
 });
 
