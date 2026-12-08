@@ -3297,7 +3297,10 @@
       ]
     },
     "25-R-2-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-wari-ume"
+      ]
     },
     "25-R-2-2": {
       "status": "missing"
@@ -6829,8 +6832,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 949,
-      "missing": 274,
+      "drawn": 950,
+      "missing": 273,
       "held": 73
     },
     "frames": {
@@ -6956,8 +6959,8 @@
       },
       "25": {
         "cells": 32,
-        "drawn": 21,
-        "missing": 10,
+        "drawn": 22,
+        "missing": 9,
         "held": 1
       },
       "26": {
@@ -7318,8 +7321,8 @@
       },
       "25R": {
         "cells": 16,
-        "drawn": 7,
-        "missing": 8,
+        "drawn": 8,
+        "missing": 7,
         "held": 1
       },
       "25L": {

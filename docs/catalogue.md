@@ -1,6 +1,6 @@
 # The catalogue
 
-1085 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1086 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -40,6 +40,7 @@
 | 921 | `muko-ume-kuzushi` | 向こう梅崩し | Stylised front-facing plum blossom | ume | form | none | plum ×5 | 3286 |
 | 187 | `utena-umebachi` | うてな梅鉢 | Calyx plum bowl | ume | form | none | plum ×5 | 1303 |
 | 922 | `wari-umebachi` | 割り梅鉢 | Split plum bowl | ume | form | none | plum ×5 | 1582 |
+| 1088 | `mitsu-wari-ume` | 三つ割り梅 | Three cut plum blossoms | ume | count | none | plum ×3 | 3520 |
 | 206 | `mitsu-yose-ura-ume` | 三つ寄せ裏梅 | Three back-view plums drawn together | ume | count | none | plum ×3 | 6382 |
 | 191 | `mitsumori-ume` | 三つ盛り梅 | Three clustered plum blossoms | ume | count | none | plum ×3 | 5731 |
 | 925 | `mitsuwari-umebachi` | 三つ割り梅鉢 | Three split plum bowls | ume | count | none | plum ×3 | 2436 |

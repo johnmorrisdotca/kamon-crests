@@ -454,6 +454,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 35 guides, 16 shapes, 61 steps.
 
+## Three cut plum blossoms · 三つ割り梅 (`mitsu-wari-ume`)
+
+Three cut blossoms meet along one circular edge. Each has a half-heart and three rays, and the three middle petals face the open centre.
+
+三つに割った梅を一つの円の縁に沿って置きます。それぞれに半円の花の中心としべを三本置き、中央の花びらは空いたほうへ向けます。
+
+Note: The two lower blossoms tilt a few degrees in the print. Set all three 120° apart and keep the gaps where their petals approach. (図では下の二つの花が数度傾いています。作図では120度ずつ回して置き、花びらが近づくところは白く残しました。)
+
+Measured: The cell gives the broad circular edge and the half-hearts on it, their radius 15 units at .60 units per print pixel. The top middle petal reaches to 15 units from the crest centre. Its short white rays keep their enlarged tips, and the small triangular paper cuts between the neighbouring blossoms open about 10 units at the circular edge.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, second row, first column from the right: 三ッワリむめ (右頁、二段目、右から一列目「三ッワリむめ」); public domain (保護期間満了); read 2026-12-09.
+
+17 guides, 12 shapes, 36 steps.
+
 ## Three back-view plums drawn together · 三つ寄せ裏梅 (`mitsu-yose-ura-ume`)
 
 Three back-view plums turn towards one another. Five rounded petals, a white calyx and a short curved stalk make each flower.

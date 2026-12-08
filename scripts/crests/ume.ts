@@ -9,6 +9,7 @@ import { wariUmebachiBuild } from "./drawn/wari-umebachi.ts";
 import { mukoUmeKuzushiBuild } from "./drawn/muko-ume-kuzushi.ts";
 import { nozokiMukoUmeBuild } from "./drawn/nozoki-muko-ume.ts";
 import { goyoUmeBuild } from "./drawn/goyo-ume.ts";
+import { mitsuWariUmeBuild } from "./drawn/mitsu-wari-ume.ts";
 
 export const yaeUme = defineCrest({
   id: "yae-ume",
@@ -138,6 +139,30 @@ export const goyoUme = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, third row, second column from the right: 五用梅", ja: "右頁、三段目、右から二列目「五用梅」" }, read: "2026-12-09", measured: true },
   build(c) {
     goyoUmeBuild(c);
+  },
+});
+
+export const mitsuWariUme = defineCrest({
+  id: "mitsu-wari-ume",
+  name: { en: "Three cut plum blossoms", ja: "三つ割り梅" },
+  reading: "みつわりうめ",
+  romaji: "mitsu wari ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッワリむめ", "三つ割梅"],
+  construction: {
+    en: "Three cut blossoms meet along one circular edge. Each has a half-heart and three rays, and the three middle petals face the open centre.",
+    ja: "三つに割った梅を一つの円の縁に沿って置きます。それぞれに半円の花の中心としべを三本置き、中央の花びらは空いたほうへ向けます。",
+  },
+  note: {
+    en: "The two lower blossoms tilt a few degrees in the print. Set all three 120° apart and keep the gaps where their petals approach.",
+    ja: "図では下の二つの花が数度傾いています。作図では120度ずつ回して置き、花びらが近づくところは白く残しました。",
+  },
+  measured: "The cell gives the broad circular edge and the half-hearts on it, their radius 15 units at .60 units per print pixel. The top middle petal reaches to 15 units from the crest centre. Its short white rays keep their enlarged tips, and the small triangular paper cuts between the neighbouring blossoms open about 10 units at the circular edge.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, second row, first column from the right: 三ッワリむめ", ja: "右頁、二段目、右から一列目「三ッワリむめ」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    mitsuWariUmeBuild(c);
   },
 });
 

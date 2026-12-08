@@ -30,6 +30,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **三つ割り梅 (`mitsu-wari-ume`).** Three cut blossoms around an open centre from frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、三つの梅を円の縁に置き、中央を空けた紋を描きました。
+
 - **五用梅 (`goyo-ume`).** Five petal caps surround a field of stamens and dots in frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、しべと点を散らした中央を花びら五枚で囲む紋を描きました。
 
 - **覗き向こう梅 (`nozoki-muko-ume`).** The blossom and its fan of stamens peek over the lower rim in frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、輪の下から花びらと扇形のしべがのぞく紋を描きました。

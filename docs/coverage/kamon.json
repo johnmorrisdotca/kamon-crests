@@ -33604,6 +33604,22 @@
   "bookSpelling": "のぞきむかふ梅"
  },
  {
+  "ja": "三つ割り梅",
+  "reading": "みつわりうめ",
+  "romaji": "mitsu wari ume",
+  "en": "Three cut plum blossoms",
+  "chapter": "plants",
+  "family": "梅",
+  "familyReading": "うめ",
+  "familyEn": "Plum",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 25, right page, row 2, column 1 (name only)"
+  ],
+  "houses": [],
+  "bookSpelling": "三ッワリむめ"
+ },
+ {
   "ja": "五用梅",
   "reading": "ごよううめ",
   "romaji": "goyō ume",
