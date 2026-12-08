@@ -3761,7 +3761,7 @@ Measured: Frame 24, in crop pixels. The front fruit is about 110 pixels wide and
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, first row, fourth column from the right: なすびきり (右頁、一段目、右から四列目「なすびきり」); public domain (保護期間満了); read 2026-12-09.
 
-147 guides, 37 shapes, 248 steps.
+151 guides, 35 shapes, 219 steps.
 
 ## Pink · 撫子 (`nadeshiko`)
 

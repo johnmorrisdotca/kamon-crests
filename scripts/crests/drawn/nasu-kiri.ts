@@ -31,7 +31,6 @@ export function nasuKiriBuild(c: Builder): void {
     stroke([172, 94], [156, 82], [144, 75], 5),
     stroke([178, 94], [194, 82], [206, 75], 5),
   ];
-  for (const segment of shoot) fill([reversedRun(segment)]);
   const bud: Region = [
     curve([154, 42], [154, 16], [175, 6]),
     curve([175, 6], [195, 16], [198, 41]),
@@ -55,9 +54,6 @@ export function nasuKiriBuild(c: Builder): void {
     line([151, 76], [158, 82]), line([158, 82], [132, 78]),
   ];
   const buds = carve([sideBud], [notch]);
-  fill(carve([bud], budSeam.map(([a, b]) => thickSeg(at(a), at(b), 3.5))).map(reversedRun));
-  fill(buds.map(reversedRun));
-  fill(buds.map((loop) => loop.map(mirrored)));
 
 
   const curls = [
@@ -74,8 +70,14 @@ export function nasuKiriBuild(c: Builder): void {
     stroke([40, 117], [45, 124], [53, 119], 4.8),
     stroke([53, 119], [54, 113], [49, 112], 4.2),
   ];
-  for (const curl of curls) fill([reversedRun(curl)]);
-  for (const curl of curls) fill([mirror(reversedRun(curl))]);
+  c.group(() => {
+    fill(carve(shoot, []).map(reversedRun));
+    fill(carve([bud], budSeam.map(([a, b]) => thickSeg(at(a), at(b), 3.5))).map(reversedRun));
+    fill(buds.map(reversedRun));
+    fill(buds.map((loop) => loop.map(mirrored)));
+    for (const curl of curls) fill([reversedRun(curl)]);
+    for (const curl of curls) fill([mirror(reversedRun(curl))]);
+  });
 
   // A sideways fruit and its three pointed calyx leaves.
   const fruit: Region = [
@@ -112,7 +114,7 @@ export function nasuKiriBuild(c: Builder): void {
     line([191, 191], [205, 200]), line([205, 200], [225, 204]),
     curve([225, 204], [205, 176], [175, 154]),
   ];
-  layerParts(c, () => {
+  c.group(() => layerParts(c, () => {
     fillPart(c, "eggplant", [fruit], place);
     fillPart(c, "eggplant", [mirror(fruit)], place);
     fillPart(c, "eggplant", [front], place, 2);
@@ -120,5 +122,5 @@ export function nasuKiriBuild(c: Builder): void {
     fillPart(c, "eggplant", [mirror(sideCalyx)], place, 1.65);
     fillPart(c, "eggplant", [frontCalyx], place, 1.65);
     fillPart(c, "eggplant", [disc(at([175, 154]), 20)], place, 1.65);
-  }, true);
+  }, true));
 }
