@@ -81,6 +81,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `bamboo-grass` about | 細長い葉をつける丈の低い竹で、葉の房として描かれます。 | Low bamboo with long narrow leaves, shown as a spray. |
 | term `bamboo` | 竹 (たけ) | Bamboo |
 | term `bamboo` about | 節のある竹の幹に、細い葉がまとまってつきます。 | A jointed bamboo stalk with sprays of narrow leaves. |
+| term `palm` | 棕櫚 (しゅろ) | Palm |
+| term `palm` about | 根元から細長い裂片が出る棕櫚の葉です。 | A palm frond drawn as long, tapering blades from a common foot. |
+| term `bulbul` | 鵯 (ひよどり) | Bulbul |
+| term `bulbul` about | 長い尾と、頭に短い冠羽をもつ鳥です。 | A long-tailed bird with short crest feathers on its head. |
 | term `dianthus` | 撫子 (なでしこ) | Pink (dianthus) |
 | term `dianthus` about | 細かい刻みのある幅広い花びらを五枚持つ花です。 | A flower with five broad, finely toothed petals. |
 | term `china-pink` | 石竹 (せきちく) | China pink |
@@ -173,6 +177,12 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `dove` about | 丸い頭、模様のある翼、長い尾を持つ鳥です。 | A dove with a rounded head, a marked wing and a long tail. |
 | term `crane` | 鶴 (つる) | Crane |
 | term `crane` about | 千年生きるといわれる丹頂鶴です。長生きとめでたさのしるしで、翼を上げて丸い形にした姿でよく描きます。 | The red-crowned crane, said to live a thousand years; a sign of long life and good fortune, most often shown with its wings raised into a circle. |
+| term `phoenix` | 鳳凰 (ほうおう) | Phoenix |
+| term `phoenix` about | 頭にとさかがあり、長い羽をもつ想像上の鳥です。 | A legendary bird with a crested head and long feathers. |
+| term `hawk` | 鷹 (たか) | Hawk |
+| term `hawk` about | 広い翼、曲がったくちばし、鋭い爪をもつ猛禽です。 | A bird of prey with broad wings, a hooked beak and talons. |
+| term `perch` | 止まり木 (とまりぎ) | Perch |
+| term `perch` about | 鷹がとまる横木と、それに結んだひもです。 | The crosspiece and tied cord on which a hawk perches. |
 | term `tomoe` | 巴 (ともえ) | Tomoe |
 | term `tomoe` about | 丸い頭と尾を持つ勾玉形の渦で、数や向き（左・右）で呼び分けられます。 | A comma-shaped swirl, a round head and a tail; there are many, and they turn left or right. |
 | term `hawk-feather` | 鷹の羽 (たかのは) | Hawk feather |
@@ -185,6 +195,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `arrow-nock` about | 矢の端の、弓の弦にかける切れ込みのある部分です。 | The notched end of an arrow, where it sits on the bowstring. |
 | term `hood` | 頭巾 (ずきん) | Hood |
 | term `hood` about | 丸い頭や折り目、結んだ紐で表す頭にかぶる布です。 | A cloth head covering shown with its rounded crown, folds or tied straps. |
+| term `eboshi-cap` | 烏帽子 (えぼし) | Court cap |
+| term `eboshi-cap` about | 公家や武士がかぶった帽子で、折った頭と結び紐で表します。 | A traditional cap, shown with a folded crown and ties. |
+| term `kabuto-helmet` | 兜 (かぶと) | Helmet |
+| term `kabuto-helmet` about | 丸い鉢と、首を守る札の列を持つ兜です。 | An armoured helmet with a rounded bowl and rows of plates protecting the neck. |
 | term `fire-bell` | 半鐘 (はんしょう) | Fire bell |
 | term `fire-bell` about | 合図を鳴らす鐘です。吊り輪、丸い粒のある胴、広がった裾を描きます。 | A bell for sounding an alarm, shown with a hanging loop, studded panels and a flared lip. |
 | term `conical-hat` | 笠 (かさ) | Conical hat |
@@ -420,6 +434,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `kohone` | 河骨 (こうほね) | Spatterdock (kōhone) |
 | family `sakura` | 桜 (さくら) | Cherry blossom |
 | family `sasa` | 笹 (ささ) | Bamboo grass |
+| family `shuro` | 棕櫚 (しゅろ) | Palm |
 | family `sugi` | 杉 (すぎ) | Cedar |
 | family `sumire` | 菫 (すみれ) | Violet |
 | family `sekichiku` | 石竹 (せきちく) | China pink |
@@ -452,6 +467,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `kame` | 亀 (かめ) | Turtle |
 | family `karigane` | 雁金 (かりがね) | Wild goose |
 | family `suzume` | 雀 (すずめ) | Sparrow |
+| family `taka` | 鷹 (たか) | Hawk |
 | family `takanoha` | 鷹の羽 (たかのは) | Hawk feather |
 | family `chidori` | 千鳥 (ちどり) | Plover |
 | family `cho` | 蝶 (ちょう) | Butterfly |
@@ -459,6 +475,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `tsuru` | 鶴 (つる) | Crane |
 | family `tonbo` | 蜻蛉 (とんぼ) | Dragonfly |
 | family `hato` | 鳩 (はと) | Dove |
+| family `hiyodori` | 鵯 (ひよどり) | Bulbul |
+| family `hoo` | 鳳凰 (ほうおう) | Phoenix |
 | family `inazuma` | 稲妻 (いなずま) | Lightning |
 | family `kumo` | 雲 (くも) | Cloud |
 | family `kuyo` | 九曜 (くよう) | Nine luminaries |
@@ -472,6 +490,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `ikari` | 錨 (いかり) | Anchor |
 | family `itomaki` | 糸巻 (いとまき) | Thread spool |
 | family `uchiwa` | 団扇 (うちわ) | Round fan |
+| family `eboshi` | 烏帽子 (えぼし) | Court cap |
 | family `ogi` | 扇 (おうぎ) | Folding fan |
 | family `kai-paddle` | 櫂 (かい) | Oar |
 | family `kagi` | 鍵 (かぎ) | Key |
@@ -481,6 +500,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `kase` | 桛 (かせ) | Thread reel |
 | family `kanawa` | 金輪 (かなわ) | Metal ring |
 | family `kane` | 鐘 (かね) | Bell (temple) |
+| family `kabuto` | 兜 (かぶと) | Helmet |
 | family `kama` | 鎌 (かま) | Sickle |
 | family `kamashiki` | 釜敷 (かましき) | Pot stand |
 | family `gion-mamori` | 祇園守 (ぎおんまもり) | Gion amulet |
@@ -1333,6 +1353,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yonezu-zasa` name | 米津笹 (よねづざさ) | Yonezu bamboo grass |
 | `yonezu-zasa` construction | 二羽の雀が九枚の笹の葉の下でくちばしを合わせます。段をなす風切羽を二重の輪の内側いっぱいに広げます。 | Two sparrows meet beak to beak beneath nine bamboo-grass blades. Their tiered flight feathers spread against the inner ring of a double border. |
 | `yonezu-zasa` source, place | 右頁、四段目、右から二列目「米津ささ」 | right page, fourth row, second column from the right: 米津ささ |
+| `daki-shuro` name | 抱き棕櫚 (だきしゅろ) | Embracing palms |
+| `daki-shuro` construction | 左の葉の根元から六つの裂片が弧を描いて伸び、丸い先は順に低くなります。右には同じ形を鏡写しに置きます。それぞれの短い根元は中央へ曲がり、細いすき間で左右を分けます。 | Six blades curve from the common foot of the left frond, with their rounded tips reaching successively lower. The right frond is its mirror. The short foot under each frond curves toward the middle, where a narrow parting keeps the two ends distinct. |
+| `daki-shuro` note | 左右の葉がしずく形の空間を囲みます。一枚の葉の六つの裂片は別々に測りました。 | The paired fronds surround a space shaped like a drop. Each frond has six separately measured blades, and the right frond is the left one mirrored. |
+| `daki-shuro` source, place | 左頁、四段目、右から三列目「だきしゆろ」 | left page, fourth row, third column from the right: だきしゆろ |
 | `maru-ni-ippon-sugi` name | 丸に一本杉 (まるにいっぽんすぎ) | One cedar in a circle |
 | `maru-ni-ippon-sugi` construction | 輪を打ち、中心線に幹を引きます。樹冠を左右反転した弧で塗り、斜め下へ伸びる枝の切れ込みを白く残します。 | Strike the ring and rule the trunk on its centre line. Fill the crown in mirrored arcs and leave the descending branch cuts white. |
 | `maru-ni-ippon-sugi` source, place | 左頁、一段目、右から一列目「丸ニ一本杉」（寸法を測り、コンパスと定規で描いたもの） | left page, row 1, first column from the right: 丸ニ一本杉 (measured, and drawn with compass and ruler) |
@@ -1966,6 +1990,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yotsu-kan-fukura-suzume` name | 四つ環ふくら雀 (よつかんふくらすずめ) | Puffed sparrow in four curled bands |
 | `yotsu-kan-fukura-suzume` construction | 丸い雀を塗り、羽の間に細い白線を残します。円弧をつないで四つの環を塗ります。上下の環を浅く、左右の環を深くします。 | Fill the round sparrow and leave fine white lines between its feathers. Join compass arcs to make four solid curled bands, with shallower bands above and below and deeper bands at the sides. |
 | `yotsu-kan-fukura-suzume` source, place | 左頁、二段目、右から三列目「四ッくワんふくらすゞめ」（寸法を測り、コンパスと定規で描いたもの） | left page, row 2, third column from the right: 四ッくワんふくらすゞめ (measured, and drawn with compass and ruler) |
+| `tomari-taka` name | 止まり鷹 (とまりたか) | Perched hawk |
+| `tomari-taka` construction | 左には先のとがった翼が上がり、右には幅広い羽が扇状に開きます。小さな羽は紋帳の段のとおりに並べ、どれも同じ大きさにします。白い頬の中に曲がったくちばしと小さな目を置きます。止まり木の下にひもが垂れ、右端に二つの結び目があります。 | One pointed wing rises at the left and the wider fan opens to the right. The small feathers keep the print's rows, each with a common size. The hooked beak and small eye sit in a white cheek. Loops of cord hang below the perch and two knots at its right end. |
+| `tomari-taka` note | 鷹は翼を違う高さに広げて止まり木の上で身をかがめます。その下にひもが垂れます。 | The hawk leans over a perch with its wings unevenly raised. Two cords loop below the perch. |
+| `tomari-taka` source, place | 右頁、三段目、右から四列目「とまりたか」 | right page, third row, fourth column from the right: とまりたか |
 | `chigai-takanoha` name | 違い鷹の羽 (ちがいたかのは) | Crossed hawk feathers |
 | `chigai-takanoha` construction | 同じ大きさの鷹の羽を二枚、真ん中で直角に交差させ、それぞれ垂直から45度傾け、先が右上を向く羽を手前にします。羽は、定規で引いた二本の辺と、羽と同じ幅の半円二つでできます。羽軸は羽の全長に沿った二本の白線で表し、根元の外へ短い棒となって出ます。羽を横切る斑は二か所で、それぞれ羽軸の上に頂点を置いた三本の白い山形です。山形の腕は、紙面の縦と横に合わせます。根元の円を羽の内側にあと二回描き、その二本の弧を綿毛として白く抜きます。 | Two feathers of one size crossed at right angles at their middles, each half a right angle from upright, the one whose tip is at the upper right in front. A feather is two ruled sides and two half circles of its own width. Its shaft is two white lines along its whole length, and comes out past the quill end as a short bar. Two bars cross the feather, each three white chevrons with their points on the shaft, their arms upright and level on the page. The quill end's circle is struck twice more inside the feather, as two white arcs of down. |
 | `chigai-takanoha` source, place | 右頁、四段目、右から一列目「違鷹」 | right page, fourth row, first column from the right: 違鷹 |
@@ -2096,6 +2124,14 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hachiman-bato` construction | 鳥居の下で、二羽の鳩が向かい合ってくちばしを合わせます。鳥居には、反った笠木、二本の柱、横木、中央の小さな額があります。紋帳では笠木の幅が約188ピクセルで、くちばしから尾の先まで左は約94ピクセル、右は約105ピクセルです。翼には、小さな白い模様と長い羽のすき間があります。作図では鳥居を水平にし、笠木の幅を184ピクセルに、柱の傾きを左右とも約7度にそろえます。鳩は左右対称にして尾の長さをそろえ、羽のすき間は原寸で幅3.4〜3.6ピクセルにします。黒く塗った頭には目を白く残します。 | Two doves meet beak to beak below the curved cap of a torii gate. The gate has two posts, a crossbar and a small central plaque. The print's cap spans about 188 pixels, and the left and right tails reach about 94 and 105 pixels below the beaks. The wings have small pale marks above long divided feathers. The drawing levels the gate, using a 184-pixel span and posts splayed at about 7° each. It gives the birds exact mirror outlines with equal tail reach and uses 3.4–3.6-pixel feather cuts. The small eye marks are left white in the inked heads. |
 | `hachiman-bato` note | 尾の短い左の鳩を鏡写しにしました。紋帳の輪郭線は黒く塗りました。 | The left dove, with the shorter tail, is mirrored. The print's outline is drawn solid. |
 | `hachiman-bato` source, place | 右頁、四段目、右から三列目「八幡はと」 | right page, fourth row, third column from the right: 八幡はと |
+| `niwa-hiyodori` name | 二羽鵯 (にわひよどり) | Two bulbuls |
+| `niwa-hiyodori` construction | 左の鳥は首を立てて片足を上げます。右の鳥は首を伸ばし、小さな冠羽と開いた尾を見せます。左の鳥にも紋帳では冠羽がありますが、描いていません。翼の横筋と羽の分かれ目は、左右の鳥それぞれについて別々に測りました。 | The left bird holds its neck upright and lifts one foot. The right bird stretches its neck, showing a small crest on its head and an open tail. The print also gives the left bird a head tuft, which is not drawn. Each wing has bands and feather divisions measured separately from its part of the cell. |
+| `niwa-hiyodori` note | 二羽は頭の高さを変えて向き合います。左の鳥の頭の冠羽は描いていません。 | The birds turn toward each other with their heads at different heights. The left bird's head tuft is left out. |
+| `niwa-hiyodori` source, place | 右頁、四段目、右から四列目「二ひきひよとり」 | right page, fourth row, fourth column from the right: 二ひきひよとり |
+| `hoo` name | 鳳凰 (ほうおう) | Phoenix |
+| `hoo` construction | 左右四枚ずつの長く曲がる羽が、右向きの頭ととさかを囲みます。頭の近くでは短い羽が下の翼に重なります。目、目の上の巻き、胸をそれぞれ描き分けます。胸の細い切れ込みは段ごとの弧に沿わせ、下の翼は左の平らな先と右の上がった先を残します。 | Four tall curved plumes on each side cradle a right-facing head and its comb. Close to the head the smaller feather ends overlap the two lower fans. The head's eye, its raised curl and the breast are retained as three separate details. The shallow cuts in the breast follow the arc of each row, and the lower fans keep the print's flattening at left and lifted tips at right. |
+| `hoo` note | 左右四枚ずつの長い羽は、きっちり左右対称にしました。首のわきの羽と羽の細かい筋、胸は簡単にしてあります。 | The four long plumes on each side are made exactly symmetric. The tuft by the neck, the barbs of the plumes and the breast are simplified. |
+| `hoo` source, place | 左頁、一段目、右から一列目「鳳凰」 | left page, first row, first column from the right: 鳳凰 |
 | `mitsu-inazuma` name | 三つ稲妻 (みついなづま) | Three lightning spirals |
 | `mitsu-inazuma` construction | 正六角形を、三つの面が中心に集まる立方体の形に描きます。六角形の角は、外円の上でコンパスを12時から時計回りに進めて印をつけます。縁は、5ずつ離した二つの六角形の間の帯で、面を分ける三本の線は、中心から一つおきの角へ引きます。どの面にも、幅5の四角い渦を入れます。渦の帯は面の二つの辺に沿って走り、一つの辺から始まって三回曲がり、短いかぎ形で終わります。上の面の渦を先に作図し、あとの二つは3分の1回転と3分の2回転まわった位置に、その場で作図します。 | A regular hexagon drawn as a cube, its three faces round the middle. The hexagon's corners are marked by stepping the compass round the outer circle from the top; its rim is the band between two hexagons 5 apart, and the three edges that part the faces run from the middle to every second corner. Each face holds a square spiral, a band 5 wide whose runs lie along the face's two edges, that starts on one edge and turns in three turns to a short hook. The spiral of the top face is built in full and the other two where they stand, a third and two thirds of a turn round. |
 | `mitsu-inazuma` source, place | 左頁、三段目の右から三つめ「三ッいなづま」（寸法を測り、コンパスと定規で描いたもの） | left page, third row, third cell from the right: 三ッいなづま (measured, and drawn with compass and ruler) |
@@ -2362,6 +2398,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-ken-kara-uchiwa` name | 三つ剣唐団扇 (みつけんからうちわ) | Three Chinese round fans with swords |
 | `mitsu-ken-kara-uchiwa` construction | 丸い中心から、縁の巻いた唐団扇を三つ外へ向けます。団扇の間に、直線で作った剣を三つ置きます。団扇も剣も120度ずつ間をあけます。 | Three scroll-edged fans point away from a round hub. Small ruled swords fill the three spaces between them. The fans and swords are each set 120 degrees apart. |
 | `mitsu-ken-kara-uchiwa` source, place | 右頁、二段目、右から一列目「三ッけん唐うちは」 | right page, second row, first column from the right: 三ッけん唐うちは |
+| `taisho-eboshi` name | 大将烏帽子 (たいしょうえぼし) | General's court cap |
+| `taisho-eboshi` construction | 弓なりの帯から帽子が立ち上がり、前に折れた先が丸くなります。折り目と縫い目は白いすき間で分けます。帯の下では四本の紐が弧を描いて重なり、交わるところに細いすき間を残し、左右で形の違う房につながります。 | The crown rises from a bowed band and folds forward into a rounded tip. The fold and its seam are separate lines of paper. Under the band, four curved cords overlap with narrow partings at the crossings and end in separately shaped tassels. |
+| `taisho-eboshi` note | 折った頭は片側に傾きます。紐の輪と左右で形の違う房は紋帳の図に合わせ、輪郭だけの図を黒く塗りました。 | The folded crown leans to one side. The loops and unequal tassels follow the book's cell, drawn filled where the print is outlined. |
+| `taisho-eboshi` source, place | 右頁、一段目、右から一列目「大将えぼし」 | right page, first row, first column from the right: 大将えぼし |
 | `ogi` name | 扇 (おうぎ) | Open fan |
 | `ogi` construction | 開いた扇です。地紙は、要を中心とする二つの弧にはさまれた帯で、垂直から左右に56度ずつ開き、細い白い折り目を入れます。両端に親骨を一本ずつ、その間に要から五本の骨を広げます。 | An open folding fan. The paper is the band between two arcs about the pivot, 56 degrees each side of upright, with thin white fold lines; a guard runs up each edge and five ribs fan out between them from the pivot. |
 | `ogi` variant source | 1892年の紋帳に、この紋そのものの図はありません。「扇」とだけ書かれた図はなく、35コマ、左頁、二段目、右から二列目の「ひらき末扇」は別の扇です。いちばん近い五本骨の扇は「五本骨日の丸扇」（35コマ、右頁、三段目、右から四列目）の扇で、このパッケージの「五本骨扇」はこの図から測っています。この紋の寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: no cell is captioned 扇 alone, and 35 L r2 c2 ひらき末扇 is another fan. The nearest five-ribbed fan is the fan of 五本骨日の丸扇 (frame 35, right page, third row, fourth column), the cell the package's 五本骨扇 gohonbone-ogi is measured from. Its proportions are not recorded as measured from the book. |
@@ -2501,6 +2541,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hansho` name | 半鐘 (はんしょう) | Fire bell |
 | `hansho` construction | 吊り輪と幅広い鐘を弧で描きます。首と裾を浅い白い弧で分け、胴に五つの区画を引き、丸い粒を白く残します。 | Strike the hanging loop and broad bell. Separate the collar and rim with shallow white arcs, rule the five panels and leave the round studs white. |
 | `hansho` source, place | 右頁、三段目、右から四列目「はんしやう」（寸法を測り、コンパスと定規で描いたもの） | right page, row 3, fourth column from the right: はんしやう (measured, and drawn with compass and ruler) |
+| `hoshi-kabuto` name | 星兜 (ほしかぶと) | Star-studded helmet |
+| `hoshi-kabuto` construction | 丸い鉢には五列の鋲を並べます。鉢の後ろに左右へ広がる二本の角を立て、両脇の折り返しは中を白く残します。鉢の下では放射状の札を三段に広げ、札の間にすき間を残します。いちばん下の段は黒い帯でふさぎます。 | The rounded helmet bowl has five columns of studs. Two flaring horns stand behind it and the fold at each side is left open. Three stepped rows of radial plates spread below the bowl, with gaps between their ribs. A solid apron closes the last row. |
+| `hoshi-kabuto` note | 星は鉢の鋲です。左右の角と首を守る三段の札を左右対称にそろえ、鋲はすじの上に並べました。 | The rivets are the helmet's stars. The two horns and the three protective rows are made symmetric, and the rivets sit on the rib seams. |
+| `hoshi-kabuto` source, place | 左頁、三段目、右から二列目「ほしかぶと」 | left page, third row, second column from the right: ほしかぶと |
 | `futatsu-kama` name | 二つ鎌 (ふたつかま) | Two opposed sickles |
 | `futatsu-kama` construction | 二本の鎌を半回転ずつ向かい合わせ、中央にひし形のすき間を残します。弧を描く刃は、相手の丸い柄の後ろを通ります。 | Two sickles turn half a circle apart to enclose a diamond-shaped opening. Each crescent passes behind the other sickle's rounded handle. |
 | `futatsu-kama` source, place | 右頁、二段目、右から一列目「二ッ鎌」 | right page, second row, first column from the right: 二ッ鎌 |

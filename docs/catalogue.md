@@ -1,6 +1,6 @@
 # The catalogue
 
-1044 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1050 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -244,6 +244,7 @@
 | 693 | `rokkaku-kumai-zasa` | 六角九枚笹 | Nine bamboo-grass leaves in a hexagon | sasa | arrangement | hexagon | bamboo-grass ×9 | 1094 |
 | 822 | `kamei-zasa` | 亀井笹 | Kamei bamboo grass | sasa | combination | none | bamboo-grass ×4, sparrow ×2, plain-ring ×2 | 10116 |
 | 880 | `yonezu-zasa` | 米津笹 | Yonezu bamboo grass | sasa | combination | none | bamboo-grass ×9, sparrow ×2, plain-ring ×2 | 21447 |
+| 1047 | `daki-shuro` | 抱き棕櫚 | Embracing palms | shuro | base | none | palm ×2 | 2525 |
 | 454 | `maru-ni-ippon-sugi` | 丸に一本杉 | One cedar in a circle | sugi | base | ring-thin | cedar ×1 | 3532 |
 | 455 | `itowa-ni-sugi` | 糸輪に杉 | Cedar in a thin ring | sugi | form | ring-thread | cedar ×1 | 3521 |
 | 456 | `maru-ni-nihon-sugi` | 丸に二本杉 | Two cedars in a circle | sugi | arrangement | ring-thin | cedar ×2 | 7009 |
@@ -444,6 +445,7 @@
 | 147 | `fukura-suzume` | ふくら雀 | Puffed sparrow | suzume | base | none | sparrow ×1 | 2761 |
 | 359 | `tsuru-suzume` | 蔓雀 | Vine sparrow | suzume | form | none | sparrow ×1 | 973 |
 | 661 | `yotsu-kan-fukura-suzume` | 四つ環ふくら雀 | Puffed sparrow in four curled bands | suzume | combination | none | sparrow ×1, curled-band ×4 | 4604 |
+| 1048 | `tomari-taka` | 止まり鷹 | Perched hawk | taka | base | none | hawk ×1, perch ×1 | 13052 |
 | 35 | `chigai-takanoha` | 違い鷹の羽 | Crossed hawk feathers | takanoha | base | none | hawk-feather ×2 | 3222 |
 | 713 | `kokumochi-chigai-takanoha` | 石持ち違い鷹の羽 | Crossed hawk feathers in a solid disc | takanoha | tone | none | hawk-feather ×2 | 4871 |
 | 532 | `sanmai-chigai-takanoha` | 三枚違い鷹の羽 | Three crossed hawk feathers | takanoha | count | none | hawk-feather ×3 | 3958 |
@@ -483,6 +485,8 @@
 | 547 | `mitsu-uroko-zuru` | 三つ鱗鶴 | Three-scale crane | tsuru | arrangement | none | crane ×3 | 1012 |
 | 40 | `tonbo` *variant* | 蜻蛉 | Dragonfly | tonbo | base | none | dragonfly ×1 | 952 |
 | 1046 | `hachiman-bato` | 八幡鳩 | Hachiman doves | hato | base | none | dove ×2, torii ×1 | 5634 |
+| 1049 | `niwa-hiyodori` | 二羽鵯 | Two bulbuls | hiyodori | base | none | bulbul ×2 | 7060 |
+| 1050 | `hoo` | 鳳凰 | Phoenix | hoo | base | none | phoenix ×1 | 13364 |
 | 159 | `mitsu-inazuma` | 三つ稲妻 | Three lightning spirals | inazuma | base | none | lightning ×3 | 1025 |
 | 254 | `maru-ni-mitsu-inazuma` | 丸に三つ稲妻 | Three lightning spirals in a circle | inazuma | form | ring-thin | lightning ×3 | 905 |
 | 337 | `itowa-ni-yotsu-inazumabishi` | 糸輪に四つ稲妻菱 | Four lightning lozenges in a thread ring | inazuma | form | ring-thread | lightning ×4 | 1356 |
@@ -569,6 +573,7 @@
 | 51 | `maru-ni-uchiwa` | 丸に団扇 | Round fan in a circle | uchiwa | frame | ring-medium | round-fan ×1 | 3604 |
 | 618 | `nakatsu-uchiwa` | 中津団扇 | Nakatsu round fan | uchiwa | combination | none | round-fan ×1, pine ×10 | 4504 |
 | 296 | `mitsu-ken-kara-uchiwa` | 三つ剣唐団扇 | Three Chinese round fans with swords | uchiwa | combination | none | round-fan ×3, sword ×3 | 6218 |
+| 1051 | `taisho-eboshi` | 大将烏帽子 | General's court cap | eboshi | base | none | eboshi-cap ×1 | 3715 |
 | 52 | `ogi` *variant* | 扇 | Open fan | ogi | base | none | fan ×1 | 1336 |
 | 292 | `gangi-ogi` | 雁木扇 | Stepped folding fan | ogi | form | none | fan ×1 | 1257 |
 | 759 | `genji-hi-ogi` | 源氏檜扇 | Genji cypress fan | ogi | form | none | fan ×1 | 9030 |
@@ -613,6 +618,7 @@
 | 630 | `chigai-kanawa` | 違い金輪 | Crossed metal rings | kanawa | arrangement | none | linked-rings ×2 | 645 |
 | 609 | `itowa-ni-chigai-kanawa` | 糸輪に違い金輪 | Crossed metal rings in a thin ring | kanawa | arrangement | ring-thread | linked-rings ×2 | 781 |
 | 488 | `hansho` | 半鐘 | Fire bell | kane | base | none | fire-bell ×1 | 5935 |
+| 1052 | `hoshi-kabuto` | 星兜 | Star-studded helmet | kabuto | base | none | kabuto-helmet ×1 | 11084 |
 | 330 | `futatsu-kama` | 二つ鎌 | Two opposed sickles | kama | base | none | sickle ×2 | 1464 |
 | 776 | `maru-ni-hitotsu-kama` | 丸に一つ鎌 | Single corded sickle in a circle | kama | form | ring-thin | sickle ×1 | 3060 |
 | 861 | `hitotsu-kama` | 一つ鎌 | Single corded sickle | kama | count | none | sickle ×1 | 4156 |

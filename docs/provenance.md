@@ -2877,6 +2877,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 314 guides, 21 shapes, 414 steps.
 
+## Embracing palms · 抱き棕櫚 (`daki-shuro`)
+
+Six blades curve from the common foot of the left frond, with their rounded tips reaching successively lower. The right frond is its mirror. The short foot under each frond curves toward the middle, where a narrow parting keeps the two ends distinct.
+
+左の葉の根元から六つの裂片が弧を描いて伸び、丸い先は順に低くなります。右には同じ形を鏡写しに置きます。それぞれの短い根元は中央へ曲がり、細いすき間で左右を分けます。
+
+Note: The paired fronds surround a space shaped like a drop. Each frond has six separately measured blades, and the right frond is the left one mirrored. (左右の葉がしずく形の空間を囲みます。一枚の葉の六つの裂片は別々に測りました。)
+
+Measured: From frame 42, in crop pixels. The left tips are near y = 14, 57, 89, 123, 155 and 185. Their feet gather between crop x = 98 and x = 131 near y = 270–290. The print's outer tips differ by about 5 pixels in height and the left and right outer shoulders vary in width by up to about 7 pixels. The drawing uses the left profile on each side, mirrored about x = 175, so the right frond is made equal to the left: its outer tips move by up to 5 pixels and its outer shoulder by up to 7. The blade tips stop short of the middle of the printed tip lines, so the central channel is wider than the print's, and the print's straight corner cuts and base tick are drawn as a solid foot. The print is an outline and the blades are filled to the middle of its lines. The root beneath the fronds reaches y = 313 with a chosen 4-pixel parting at the centre. The drawing uses 0.608 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, left page, fourth row, third column from the right: だきしゆろ (左頁、四段目、右から三列目「だきしゆろ」); public domain (保護期間満了); read 2026-12-09.
+
+29 guides, 14 shapes, 67 steps.
+
 ## One cedar in a circle · 丸に一本杉 (`maru-ni-ippon-sugi`)
 
 Strike the ring and rule the trunk on its centre line. Fill the crown in mirrored arcs and leave the descending branch cuts white.
@@ -5283,6 +5297,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 141 guides, 5 shapes, 180 steps.
 
+## Perched hawk · 止まり鷹 (`tomari-taka`)
+
+One pointed wing rises at the left and the wider fan opens to the right. The small feathers keep the print's rows, each with a common size. The hooked beak and small eye sit in a white cheek. Loops of cord hang below the perch and two knots at its right end.
+
+左には先のとがった翼が上がり、右には幅広い羽が扇状に開きます。小さな羽は紋帳の段のとおりに並べ、どれも同じ大きさにします。白い頬の中に曲がったくちばしと小さな目を置きます。止まり木の下にひもが垂れ、右端に二つの結び目があります。
+
+Note: The hawk leans over a perch with its wings unevenly raised. Two cords loop below the perch. (鷹は翼を違う高さに広げて止まり木の上で身をかがめます。その下にひもが垂れます。)
+
+Measured: From frame 21, in crop pixels. The upright wing reaches about (144, 17); the rounded right fan runs from (170, 104) to about x = 348. The eye is near (194, 183). The perch is about x = 52–294 at y = 195–211, and the upright continues to y = 323. The back feathers follow the print's rows, with the body's small arcs set to a 7-pixel radius and the wing's to 6, and their placement left as printed (about an 18-pixel pitch, not made exact, so rows are uneven by up to 4 pixels). The wing and fan interiors are reduced to solid black with a few white cuts where the print is densely textured, the body shows about six rows where the print shows seven or eight, the cord loops are thin where the print has a heavy band, and the beak and brow are simplified. The drawing uses 0.547 units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, third row, fourth column from the right: とまりたか (右頁、三段目、右から四列目「とまりたか」); public domain (保護期間満了); read 2026-12-09.
+
+343 guides, 23 shapes, 504 steps.
+
 ## Crossed hawk feathers · 違い鷹の羽 (`chigai-takanoha`)
 
 Two feathers of one size crossed at right angles at their middles, each half a right angle from upright, the one whose tip is at the upper right in front. A feather is two ruled sides and two half circles of its own width. Its shaft is two white lines along its whole length, and comes out past the quill end as a short bar. Two bars cross the feather, each three white chevrons with their points on the shaft, their arms upright and level on the page. The quill end's circle is struck twice more inside the feather, as two white arcs of down.
@@ -5758,6 +5786,34 @@ Measured: Read from the cell, in print pixels: the cap is about 188 wide, the le
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, right page, fourth row, third column from the right: 八幡はと (右頁、四段目、右から三列目「八幡はと」); public domain (保護期間満了); read 2026-12-08.
 
 111 guides, 8 shapes, 154 steps.
+
+## Two bulbuls · 二羽鵯 (`niwa-hiyodori`)
+
+The left bird holds its neck upright and lifts one foot. The right bird stretches its neck, showing a small crest on its head and an open tail. The print also gives the left bird a head tuft, which is not drawn. Each wing has bands and feather divisions measured separately from its part of the cell.
+
+左の鳥は首を立てて片足を上げます。右の鳥は首を伸ばし、小さな冠羽と開いた尾を見せます。左の鳥にも紋帳では冠羽がありますが、描いていません。翼の横筋と羽の分かれ目は、左右の鳥それぞれについて別々に測りました。
+
+Note: The birds turn toward each other with their heads at different heights. The left bird's head tuft is left out. (二羽は頭の高さを変えて向き合います。左の鳥の頭の冠羽は描いていません。)
+
+Measured: From frame 44, in crop pixels. The upright bird's head reaches y = 23 and its beak reaches x = 172. The bird at the right has its beak at (174, 152) and its tail reaches x = 335. The intervening space and the unequal positions of each bird's feet were kept. The two birds are not repeats and nothing was made equal: the band and tail-bar widths of 3.2 to 5.0 pixels are as measured. The print's wing hatching (about 7 to 8 fine lines against 4 broad bands here), the open beaks, the left bird's head tuft and the toed feet are simplified or left out. The printed counter is ひき, and the catalogue reads 二羽 as にわ. The drawing uses 0.503 units per pixel, with most ruled and arced bands 3.2–5.0 crop pixels wide.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, right page, fourth row, fourth column from the right: 二ひきひよとり (右頁、四段目、右から四列目「二ひきひよとり」); public domain (保護期間満了); read 2026-12-09.
+
+183 guides, 33 shapes, 309 steps.
+
+## Phoenix · 鳳凰 (`hoo`)
+
+Four tall curved plumes on each side cradle a right-facing head and its comb. Close to the head the smaller feather ends overlap the two lower fans. The head's eye, its raised curl and the breast are retained as three separate details. The shallow cuts in the breast follow the arc of each row, and the lower fans keep the print's flattening at left and lifted tips at right.
+
+左右四枚ずつの長く曲がる羽が、右向きの頭ととさかを囲みます。頭の近くでは短い羽が下の翼に重なります。目、目の上の巻き、胸をそれぞれ描き分けます。胸の細い切れ込みは段ごとの弧に沿わせ、下の翼は左の平らな先と右の上がった先を残します。
+
+Note: The four long plumes on each side are made exactly symmetric. The tuft by the neck, the barbs of the plumes and the breast are simplified. (左右四枚ずつの長い羽は、きっちり左右対称にしました。首のわきの羽と羽の細かい筋、胸は簡単にしてあります。)
+
+Measured: Frame 10, in crop pixels. The upper pair of tips lie about 11 and 19 pixels either side of x = 171, with the next tips about 31 and 26 pixels from it. Four upward feather paths were read from the left side, with tips in crop rows 17, 38, 61 and 80. The opposing train is their mirror (rule 16): the left side is taken as the intent because the print's right plumes are the more irregular. In the print the first tips lie 11 right and 19 left of x = 171, so the right tip moves 8 pixels (about 4.9 units), and the second tips lie about 26 and 31 pixels out, so the right moves 5 pixels; the third and fourth tips are also set to the left side's positions. The print's right plumes are broader with herringbone barbs and are drawn as narrow blades with ladder ribs, and the tuft and hatched crescent at the left of the neck are drawn as one small blob. The shoulder feathers and the head are filled over the lower fans without a white gap. The left lower fan's ends run from crop (35, 201) to (121, 294) and the right from about (308, 197) to (224, 292). Their side contours are measured separately and their uneven spacing is kept as printed; nothing in the fans was made equal. The eye is centred near (183, 172); its gap reaches 9.2 pixels and its dark centre 5.2. The adjacent curl is regularised to a 9-pixel circle, and the breast and feather cuts are 2.1–4.2 pixels wide. The bands of breast cuts keep the five discernible rows. The drawing uses 0.61 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, left page, first row, first column from the right: 鳳凰 (左頁、一段目、右から一列目「鳳凰」); public domain (保護期間満了); read 2026-12-09.
+
+334 guides, 41 shapes, 492 steps.
 
 ## Three lightning spirals · 三つ稲妻 (`mitsu-inazuma`)
 
@@ -6785,6 +6841,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 93 guides, 7 shapes, 119 steps.
 
+## General's court cap · 大将烏帽子 (`taisho-eboshi`)
+
+The crown rises from a bowed band and folds forward into a rounded tip. The fold and its seam are separate lines of paper. Under the band, four curved cords overlap with narrow partings at the crossings and end in separately shaped tassels.
+
+弓なりの帯から帽子が立ち上がり、前に折れた先が丸くなります。折り目と縫い目は白いすき間で分けます。帯の下では四本の紐が弧を描いて重なり、交わるところに細いすき間を残し、左右で形の違う房につながります。
+
+Note: The folded crown leans to one side. The loops and unequal tassels follow the book's cell, drawn filled where the print is outlined. (折った頭は片側に傾きます。紐の輪と左右で形の違う房は紋帳の図に合わせ、輪郭だけの図を黒く塗りました。)
+
+Measured: Frame 43 at the middle of the printed lines. The cap runs from crop x = 51 to 299 and reaches y = 13. Its bowed band runs from about crop (51, 174) to (261, 176) and is 6 pixels deep at the left, about 14 in the middle and 21 at the right. The tassels are drawn with more bumps than the print's two or three smooth puffs. The folded tip is read between crop (183, 59) and (260, 113), and the vertical seam under it is drawn 3.2 pixels wide. Nothing here repeats, so nothing was made equal: the four cord runs are as printed, 9, 8, 9 and 9 pixels wide; the white left at crossings is 2 pixels on either side. The larger left tassel ends near y = 280, and the right tassel reaches y = 135. The drawing uses 0.55 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, first row, first column from the right: 大将えぼし (右頁、一段目、右から一列目「大将えぼし」); public domain (保護期間満了); read 2026-12-09.
+
+86 guides, 14 shapes, 181 steps.
+
 ## Open fan · 扇 (`ogi`)
 
 An open folding fan. The paper is the band between two arcs about the pivot, 56 degrees each side of upright, with thin white fold lines; a guard runs up each edge and five ribs fan out between them from the pivot.
@@ -7316,6 +7386,20 @@ Measured: A loop rests above the rounded collar. Four ribs divide five strips of
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, right page, row 3, fourth column from the right: はんしやう (measured, and drawn with compass and ruler) (右頁、三段目、右から四列目「はんしやう」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
 101 guides, 2 shapes, 143 steps.
+
+## Star-studded helmet · 星兜 (`hoshi-kabuto`)
+
+The rounded helmet bowl has five columns of studs. Two flaring horns stand behind it and the fold at each side is left open. Three stepped rows of radial plates spread below the bowl, with gaps between their ribs. A solid apron closes the last row.
+
+丸い鉢には五列の鋲を並べます。鉢の後ろに左右へ広がる二本の角を立て、両脇の折り返しは中を白く残します。鉢の下では放射状の札を三段に広げ、札の間にすき間を残します。いちばん下の段は黒い帯でふさぎます。
+
+Note: The rivets are the helmet's stars. The two horns and the three protective rows are made symmetric, and the rivets sit on the rib seams. (星は鉢の鋲です。左右の角と首を守る三段の札を左右対称にそろえ、鋲はすじの上に並べました。)
+
+Measured: Frame 19, in the native crop. The bowl rises to about crop y = 55 and its foot to y = 140. The two horn tips differ by 5 to 9 pixels and are made equal about x = 174 in the drawing, and the horn curls are reduced to 4-pixel gaps. The rivet columns lie on the seams where the print sets them inside the panels, the finial disc above the bowl is not in the print, and the apron meets at a small notch at the bottom centre. The print is an outline, and the helmet is filled with the lines left white. The bottoms of the three neck rows lie at y = 172, 204 and 239. The plate gaps have a chosen width of 4 pixels, and the rivet holes a radius of 4.1 pixels, based on the irregular printed cutouts. The curling marks on the horns are separate 4-pixel gaps. The apron reaches y = 270 and the drawing uses 0.532 page units to a pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, left page, third row, second column from the right: ほしかぶと (左頁、三段目、右から二列目「ほしかぶと」); public domain (保護期間満了); read 2026-12-09.
+
+197 guides, 10 shapes, 249 steps.
 
 ## Two opposed sickles · 二つ鎌 (`futatsu-kama`)
 

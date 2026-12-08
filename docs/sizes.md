@@ -110,6 +110,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `mukai-itayagai` | 9153 | many fine details |
 | `yotsu-itayagai` | 11829 | many fine details |
 | `kawari-kame-no-maru` | 13853 | many fine details |
+| `tomari-taka` | 13052 | many fine details |
 | `yatsu-takanoha` | 7115 | many fine details |
 | `agehacho` | 8770 | many fine details |
 | `bizen-cho` | 7681 | many fine details |
@@ -126,6 +127,8 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `mitsu-hana-cho` | 8771 | many fine details |
 | `tsuru-no-maru` | 18228 | many fine details |
 | `tobi-zuru` | 14511 | many fine details |
+| `niwa-hiyodori` | 7060 | many fine details |
+| `hoo` | 13364 | many fine details |
 | `mitsu-tsuna-ikari` | 10023 | many fine details |
 | `kuwana-uchiwa` | 9253 | many fine details |
 | `mitsu-ken-kara-uchiwa` | 6218 | many fine details |
@@ -133,6 +136,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `hako-ogi` | 12027 | many fine details |
 | `ogi-cho` | 7243 | many fine details |
 | `akita-hana-ogi` | 9383 | many fine details |
+| `hoshi-kabuto` | 11084 | many fine details |
 | `chuwa-ni-tachi-fukuro` | 16688 | many fine details |
 | `yatsu-yaguruma` | 7033 | many fine details |
 | `maru-ni-yatsu-yaguruma` | 7073 | many fine details |

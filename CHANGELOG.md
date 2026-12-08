@@ -43,6 +43,41 @@ All notable changes to this project are written here. The format follows
 - **丸に三階松 (`maru-ni-sangai-matsu`)** comes from frame 30. Three separately measured crowns and their common trunk sit in a medium ring. 30コマの図から三段の葉を別々に測り、一本の幹とともに中輪に収めました。
 - **三枚柏 (`sanmai-gashiwa`)** comes from frame 16. Two broad oak leaves curve around a separately drawn upright leaf. 16コマの図から、中央に立つ柏の葉と、それを包む幅の広い二枚の葉を描きました。
 - **平戸梶 (`hirado-kaji`)** comes from its own cell in frame 17, with toothed lobes and hooked cuts around a long, tapering stalk. 17コマの図から、長い先細りの柄、歯のある裂片、鉤形の切れ込みを描きました。
+
+- **止まり鷹 (`tomari-taka`)**, the first whole-hawk crest, drawn from frame 21 of the 1892 crest book. 1892年の紋帳の21コマから、鷹の姿を表す最初の紋を描きました。
+
+- **二羽鵯 (`niwa-hiyodori`)**, the first bulbul crest, drawn from frame 44 of the 1892 crest book. 1892年の紋帳の44コマから、鵯の系統で最初の紋を描きました。
+
+- **波に燕 (`nami-ni-tsubame`)**, the first swallow crest, drawn from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、燕の系統で最初の紋を描きました。
+
+- **伊勢海老 (`ise-ebi`)**, the first lobster crest, drawn from frame 43 of the 1892 crest book. 1892年の紋帳の43コマから、海老の系統で最初の紋を描きました。
+
+- **抱き芭蕉 (`daki-basho`)**, the first banana-leaf crest, drawn from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、芭蕉の系統で最初の紋を描きました。
+
+- **抱き棕櫚 (`daki-shuro`)**, the first palm crest, drawn from frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、棕櫚の系統で最初の紋を描きました。
+
+- **茄子切り (`nasu-kiri`)**, the first eggplant crest, with three fruit and curled shoots from frame 24 of the 1892 book. 1892年の紋帳の24コマから、三つの実と巻いた枝のある茄子切りを描きました。
+
+- **浮線綾 (`fusen-ryo`)**, the patterned field of flowers and curls from frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、花と巻きのある浮線綾を描きました。
+
+- **槍違い打ち締め (`yari-chigai-uchishime`)**, the first spear crest, drawn from frame 27 of the 1892 crest book. 1892年の紋帳の27コマから、槍の系統で最初の紋を描きました。
+
+- **星兜 (`hoshi-kabuto`)**, the first helmet crest, with rivets and three protective rows from frame 19 of the 1892 crest book. 1892年の紋帳の19コマから、鋲と三段の札のある星兜を描きました。
+
+- **大将烏帽子 (`taisho-eboshi`)**, the first eboshi crest, drawn from frame 43 of the 1892 crest book. 1892年の紋帳の43コマから、烏帽子の系統で最初の紋を描きました。
+
+- **富士の山 (`fuji-no-yama`)**, the first Mount Fuji crest, drawn from frame 29 of the 1892 crest book. 1892年の紋帳の29コマから、富士の系統で最初の紋を描きました。
+
+- **鳳凰 (`hoo`)**, the first phoenix crest, drawn from frame 10 of the 1892 crest book. 1892年の紋帳の10コマから、鳳凰の系統で最初の紋を描きました。
+
+- **割り大根 (`wari-daikon`)**, the first daikon crest, drawn from frame 20 of the 1892 crest book, with paired roots below a crown of leaves. 1892年の紋帳の20コマから、葉の下で二つの根が向かい合う割り大根を描きました。
+
+- **軍配団扇 (`gunbai-uchiwa`)**, the first war-fan crest, drawn from frame 26 of the 1892 crest book. 1892年の紋帳の26コマから、軍配の系統で最初の紋を描きました。
+
+- **蔓団扇 (`tsuru-uchiwa`)**, the round fan with a two-leaf vine from frame 26 of the 1892 crest book. 1892年の紋帳の26コマから、二枚の葉のついた蔓を地紙に描いた団扇を加えました。
+
+- **上杉笹 (`uesugi-zasa`)** from frame 38 of the 1892 crest book, with facing sparrows and a fan of bamboo-grass leaves. 1892年の紋帳の38コマから、向かい合う雀と広がる笹の葉を描きました。
+
 - **丸に八重梅 (`maru-ni-yae-ume`), a variant.** 八重梅 (frame 24, 八重むめ) in the package's medium ring. In the scaled motif, the crowns of the five front petals are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.
 
 - **丸に雪持ち根笹 (`maru-ni-yukimochi-ne-zasa`), a variant.** 雪持ち根笹 (frame 38, ゆきもち根さゝ) in the package's medium ring. In the scaled motif, the two outer lobes of the snow cap are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.
