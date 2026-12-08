@@ -32,7 +32,7 @@
   {"frame": 6, "page": "R", "row": 4, "col": 3, "label": "丸に組合いげた", "name": "丸に組合せ井桁", "reading": "まるにくみあわせいげた", "family": "井桁", "labelConfidence": "sure", "ourId": null},
   {"frame": 6, "page": "R", "row": 4, "col": 4, "label": "折こみ井", "name": "折り込み井", "reading": "おりこみい", "family": "井筒", "labelConfidence": "likely", "ourId": null},
   {"frame": 6, "page": "L", "row": 1, "col": 1, "label": "中ワニむすび井", "name": "中輪に結び井", "reading": "ちゅうわにむすびい", "family": "井筒", "labelConfidence": "sure", "ourId": null},
-  {"frame": 6, "page": "L", "row": 1, "col": 2, "label": "丸にいの字", "name": "丸にいの字", "reading": "まるにいのじ", "family": "ひらがな", "labelConfidence": "sure", "ourId": null},
+  {"frame": 6, "page": "L", "row": 1, "col": 2, "label": "丸にいの字", "name": "丸にいの字", "reading": "まるにいのじ", "family": "ひらがな", "labelConfidence": "sure", "ourId": "maru-ni-i-no-ji"},
   {"frame": 6, "page": "L", "row": 1, "col": 3, "label": "角立十もんじいなづま", "name": "隅立て十文字稲妻", "reading": "すみたてじゅうもんじいなずま", "family": "稲妻", "labelConfidence": "sure", "ourId": null},
   {"frame": 6, "page": "L", "row": 1, "col": 4, "label": "四ッいなづま", "name": "四つ稲妻", "reading": "よついなづま", "family": "稲妻", "labelConfidence": "sure", "ourId": "yotsu-inazuma"},
   {"frame": 6, "page": "L", "row": 2, "col": 1, "label": "折こみ井", "name": "折り込み井", "reading": "おりこみい", "family": "井筒", "labelConfidence": "likely", "ourId": null},

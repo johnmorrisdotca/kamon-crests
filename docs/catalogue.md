@@ -1,6 +1,6 @@
 # The catalogue
 
-1034 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1035 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1034,6 +1034,7 @@
 | 495 | `sumikiri-kaku-ni-san-no-ji` | 隅切り角に三の字 | Character three in a cut-corner square | san-no-ji | base | none | san-no-ji ×1, cut-corner-square ×1 | 407 |
 | 715 | `maru-ni-ju-no-ji` | 丸に十の字 | Character ten in a circle | ju-no-ji | base | ring-thin | ju-no-ji ×1 | 700 |
 | 845 | `sho-no-ji-bishi` | 小の字菱 | Character small in a lozenge | sho-no-ji | base | none | sho-no-ji ×1 | 381 |
+| 1042 | `maru-ni-i-no-ji` | 丸にいの字 | Hiragana i in a circle | hiragana | base | ring-medium | i-no-ji ×1 | 855 |
 | 335 | `maru-ni-hon-no-ji` | 丸に本の字 | Character hon in a circle | hon-no-ji | base | ring-medium | hon-no-ji ×1 | 907 |
 | 336 | `hosowa-ni-yama-no-ji` | 細輪に山の字 | Character mountain in a thin circle | yama-no-ji | base | ring-thin | yama-no-ji ×1 | 548 |
 | 842 | `yama-no-ji-bishi` | 山の字菱 | Mountain character lozenge | yama-no-ji | form | none | yama-no-ji ×1 | 517 |

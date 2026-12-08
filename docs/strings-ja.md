@@ -339,6 +339,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `san-no-ji` about | 三本の横画で書いた「三」の字です。 | The character 三 written with three horizontal strokes. |
 | term `hon-no-ji` | 本の字 (ほんのじ) | Character origin |
 | term `hon-no-ji` about | 横画二本と中央の縦画を持つ、筆で書いた「本」の字です。 | The character 本 in its brushed form with two bars and a central stem. |
+| term `i-no-ji` | いの字 (いのじ) | Hiragana i |
+| term `i-no-ji` about | 太く曲がった二画で書いたひらがなの「い」です。 | The hiragana い with two broad, curling brushstrokes. |
 | term `yama-no-ji` | 山の字 (やまのじ) | Character mountain |
 | term `yama-no-ji` about | 山を表す「山」の字です。 | The character 山, meaning mountain. |
 | term `star` | 星 (ほし) | Star |
@@ -539,6 +541,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `san-no-ji` | 三の字 (さんのじ) | Character "three" |
 | family `ju-no-ji` | 十の字 (じゅうのじ) | Character ten |
 | family `sho-no-ji` | 小 (しょう) | Character "small" |
+| family `hiragana` | ひらがな (ひらがな) | Hiragana |
 | family `hon-no-ji` | 本 (ほん) | Character "origin" |
 | family `yama-no-ji` | 山 (やま) | Character "mountain" |
 | `mitsuba-aoi` name | 三つ葉葵 (みつばあおい) | Three hollyhock leaves |
@@ -2765,8 +2768,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-tabane-noshi` construction | 折り返した熨斗を三重に重ねます。内側の二つの折り端は中央へ向け、三重の裾を短い帯でまとめます。 | Three turned noshi strips make nested courses. Two folded inner tips point into the opening and a short binding joins all three at the foot. |
 | `mitsu-tabane-noshi` source, place | 右頁、四段目、右から四列目「三ッたばねのし」 | right page, fourth row, fourth column from the right: 三ッたばねのし |
 | `hitotsu-noshi` name | 一つ熨斗 (ひとつのし) | Single noshi |
-| `hitotsu-noshi` construction | 一束の熨斗を斜めに置き、まん中を三本の紐で結びます。結びの上では三本の帯が上へ広がり、一本は先を斜めに切って立ち、左右の二本は先を折り返します。結びの下では四本の帯が下へ広がり、端を切ってあります。外側の二本は左下と右下で折り返します。帯、折り返し、紐はどれも黒で、となりとの間を白い線で分けます。 | One bundle of noshi strips leans across the crest, bound at its middle by a tie of three cords. Above the tie three strips spread upward: one rises to a cut point, and the two beside it fold over into flaps, one to the left and one to the right. Below the tie four strips fan out downward with cut ends, and the outer two fold back into flaps at the lower left and lower right. Every strip, flap and cord is black, parted from the next by a white line. |
-| `hitotsu-noshi` note | 紋帳のこの図から読んだのは、角と曲線が通る点のすべて（どれも印刷の線のまん中で、二つの角は2ピクセル以内）と、紐の太さ（左の端で8、13.5、14.5ピクセル、右の端で15、16、8.5ピクセル）です。こちらで決めたのは、大きさ（いちばん外の角を、半径96の図の円の中で、中心から94に置く）、白い線の幅2.4、図のふちで黒を線のまん中より0.6内側で止めること、線がつながる角を丸めること、4度より小さい曲がり五か所と1ピクセルより小さくふくらむ線二本をまっすぐにすること、三本の紐を同じ太さ（紐の上の線から下の線までの三分の一ずつで、左の端で12.9、右の端で14.0ピクセル）にそろえることです。 | Read from its own cell: every corner and every point of a curve, on the middle of the printed line (two corners within 2 pixels of it), and the print's cord widths, 8, 13.5 and 14.5 pixels at the left and 15, 16 and 8.5 at the right. Adopted: the scale (the farthest corner at 94, in the layout circle of 96), white lines 2.4 wide, black stopping 0.6 inside the edge, rounded corners where lines meet, five bends under 4 degrees and two lines bowing under a pixel set straight, and the tie's three cords made equal, each a third of the tie from its top line to its foot: 12.9 pixels at the left and 14.0 at the right. |
+| `hitotsu-noshi` construction | 一束の熨斗を斜めに置き、まん中を三本の紐で結びます。結びの上では三本の帯が上へ広がり、一本は先を斜めに切って立ち、左右の二本は先を折り返します。結びの下では四本の帯が下へ広がり、端を切ってあります。外側の二本は左下と右下で折り返します。帯、折り返し、紐はどれも黒で、となりとの間を白い線で分けます。紋帳のこの図から読んだのは、角と曲線が通る点のすべて（どれも印刷の線のまん中で、二つの角は2ピクセル以内）と、紐の太さ（左の端で8、13.5、14.5ピクセル、右の端で15、16、8.5ピクセル）です。こちらで決めたのは、大きさ（いちばん外の角を、半径96の図の円の中で、中心から94に置く）、白い線の幅2.4、図のふちで黒を線のまん中より0.6内側で止めること、線がつながる角を丸めること、4度より小さい曲がり五か所と1ピクセルより小さくふくらむ線二本をまっすぐにすること、三本の紐を同じ太さ（紐の上の線から下の線までの三分の一ずつで、左の端で12.9、右の端で14.0ピクセル）にそろえることです。 | One bundle of noshi strips leans across the crest, bound at its middle by a tie of three cords. Above the tie three strips spread upward: one rises to a cut point, and the two beside it fold over into flaps, one to the left and one to the right. Below the tie four strips fan out downward with cut ends, and the outer two fold back into flaps at the lower left and lower right. Every strip, flap and cord is black, parted from the next by a white line. Read from its own cell: every corner and every point of a curve, on the middle of the printed line (two corners within 2 pixels of it), and the print's cord widths, 8, 13.5 and 14.5 pixels at the left and 15, 16 and 8.5 at the right. Adopted: the scale (the farthest corner at 94, in the layout circle of 96), white lines 2.4 wide, black stopping 0.6 inside the edge, rounded corners where lines meet, five bends under 4 degrees and two lines bowing under a pixel set straight, and the tie's three cords made equal, each a third of the tie from its top line to its foot: 12.9 pixels at the left and 14.0 at the right. |
+| `hitotsu-noshi` note | 紋帳では太さの異なる三本の紐を、結びの上下の線の間で三等分して描きました。 | The three unequal printed cords are drawn in equal thirds between the measured edges of the tie. |
 | `hitotsu-noshi` source, place | 左頁、二段目、右から一列目「一ッのし」 | left page, second row, first column from the right: 一ッのし |
 | `noshi-cho` name | 熨斗蝶 (のしちょう) | Butterfly of folded paper |
 | `noshi-cho` construction | 紙の帯の曲がった両側を打ち、外側の広い端は斜めに切ります。細い端を結び目に集め、その後ろに紐を巻きます。結び目の下に短い帯を二本出します。 | Strike the curved sides of the paper strips, with an angled cut at the wide ends. Set their narrower ends at the knot and curl the cords behind them. Let two short tails leave the knot below. |
@@ -3836,6 +3839,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `sho-no-ji-bishi` name | 小の字菱 (しょうのじびし) | Character small in a lozenge |
 | `sho-no-ji-bishi` construction | 菱を、弓なりの白い線二本で三つに分けます。真ん中が「小」の縦画、左右がその両側の点です。 | A lozenge is cut into three by two bowed white lines: the middle piece is the stem of 小 and the two side pieces its strokes. |
 | `sho-no-ji-bishi` source, place | 左頁、一段目、右から三列目「小の字ひし」 | left page, first row, third column from the right: 小の字ひし |
+| `maru-ni-i-no-ji` name | 丸にいの字 (まるにいのじ) | Hiragana i in a circle |
+| `maru-ni-i-no-ji` construction | 太い二画の外側は円に沿い、それぞれがもう一方のくぼみへ曲がります。紋帳の輪は直径約312ピクセル、幅は約21ピクセルです。字の外側は輪の中心から約125ピクセル、画の内側の先は画像の左上からおよそ (150, 207) と (204, 133) で曲がります。作図では外側を半径125ピクセルの同じ円に沿わせ、曲がりには左右別々の整数の半径を使います。二画が触れそうな所にもすき間を残し、中輪の中で字のいちばん外を中心から75.7に置きます。 | Two broad brushstrokes follow the circle at their backs. Each curls into the space left by the other. In the print, the ring is about 312 pixels across and its band about 21 pixels wide. The backs are about 125 pixels from the ring's centre. The inner tips turn at about (150, 207) and (204, 133), measured from the upper left of the crop. The construction uses one 125-pixel circle for both backs and separate whole-pixel arc radii for the curls. It leaves a continuous gap where the strokes nearly touch, and scales their reach to 75.7 units inside the standard medium ring. |
+| `maru-ni-i-no-ji` note | 紋帳の輪は細く、二画の曲がり方は異なります。中輪を使い、字と輪の間を3.5空けました。 | The print has a thinner ring and two unequal curls. The medium ring gives both strokes 3.5 units of clearance. |
+| `maru-ni-i-no-ji` source, place | 左頁、一段目、右から二列目「丸にいの字」 | left page, first row, second column from the right: 丸にいの字 |
 | `maru-ni-hon-no-ji` name | 丸に本の字 (まるにほんのじ) | Character hon in a circle |
 | `maru-ni-hon-no-ji` construction | 「本」の縦画は、頭を曲線にして下端をはねさせます。長い横画の下から斜めの二画を広げ、短い下の横画を縦画につなげます。 | The centre stroke of 本 is upright, with a curved head and a hooked foot. The long bar crosses above two slanting strokes. The short lower bar joins the upright. |
 | `maru-ni-hon-no-ji` source, place | 右頁、一段目、右から三列目「丸ニ本の字」 | right page, first row, third column from the right: 丸ニ本の字 |

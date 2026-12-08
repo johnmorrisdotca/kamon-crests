@@ -234,6 +234,7 @@ export const MOTIFS: readonly MotifTerm[] = [
   m("shape", t("sho-no-ji", "Character small", "小の字", "しょうのじ", "shō no ji", "The character 小, its stem and two side strokes cut from one lozenge.", "縦画と左右の点を一つの菱から切り出した「小」の字です。")),
   m("shape", t("san-no-ji", "Character three", "三の字", "さんのじ", "san no ji", "The character 三 written with three horizontal strokes.", "三本の横画で書いた「三」の字です。")),
   m("shape", t("hon-no-ji", "Character origin", "本の字", "ほんのじ", "hon no ji", "The character 本 in its brushed form with two bars and a central stem.", "横画二本と中央の縦画を持つ、筆で書いた「本」の字です。")),
+  m("shape", t("i-no-ji", "Hiragana i", "いの字", "いのじ", "i no ji", "The hiragana い with two broad, curling brushstrokes.", "太く曲がった二画で書いたひらがなの「い」です。")),
   m("shape", t("yama-no-ji", "Character mountain", "山の字", "やまのじ", "yama no ji", "The character 山, meaning mountain.", "山を表す「山」の字です。")),
   m("shape", t("star", "Star", "星", "ほし", "hoshi", "A plain disc, said to be a star.", "星に見立てた、ただの円です。")),
   m("shape", t("diamond", "Diamond", "菱", "ひし", "hishi", "A square standing on its corner, from the leaf of the water-chestnut.", "正方形を角で立てた形で、菱の葉に由来します。")),

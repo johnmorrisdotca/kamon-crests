@@ -164,7 +164,10 @@
       ]
     },
     "6-L-1-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-i-no-ji"
+      ]
     },
     "6-L-1-3": {
       "status": "drawn",
@@ -6674,8 +6677,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 897,
-      "missing": 318,
+      "drawn": 898,
+      "missing": 317,
       "held": 81
     },
     "frames": {
@@ -6687,8 +6690,8 @@
       },
       "6": {
         "cells": 32,
-        "drawn": 30,
-        "missing": 2,
+        "drawn": 31,
+        "missing": 1,
         "held": 0
       },
       "7": {
@@ -6941,8 +6944,8 @@
       },
       "6L": {
         "cells": 16,
-        "drawn": 15,
-        "missing": 1,
+        "drawn": 16,
+        "missing": 0,
         "held": 0
       },
       "7R": {
