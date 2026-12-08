@@ -1063,4 +1063,10 @@ export const NUMBERS: Record<string, number> = {
   "nami-ni-chidori": 1061,
   "fune": 1062,
   "hana-suhama": 1063,
+  "daki-basho": 1064,
+  "wari-daikon": 1065,
+  "nasu-kiri": 1066,
+  "fusen-ryo": 1067,
+  "ise-ebi": 1068,
+  "nami-ni-tsubame": 1069,
 };

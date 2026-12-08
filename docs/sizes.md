@@ -73,17 +73,20 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `yonezu-zasa` | 21447 | many fine details |
 | `maru-ni-nihon-sugi` | 7009 | many fine details |
 | `maru-ni-sanbon-sugi` | 10647 | many fine details |
+| `wari-daikon` | 21682 | many fine details |
 | `nihon-take` | 7448 | many fine details |
 | `mitsu-yose-cha-no-mi` | 7433 | many fine details |
 | `itsutsu-cha-no-mi` | 10541 | many fine details |
 | `itowa-ni-mitsu-ken-cha-no-mi` | 6626 | many fine details |
 | `yatsu-choji` | 6198 | many fine details |
 | `kokonotsu-choji` | 6903 | many fine details |
+| `nasu-kiri` | 8572 | scalloped leaves with fine veins cut out: many curves |
 | `nadeshiko-no-maru` | 6346 | many fine details |
 | `maru-ni-nadeshiko` | 6157 | many fine details |
 | `eda-maru-nanten` | 17393 | many fine details |
 | `eda-nanten` | 12580 | many fine details |
 | `daki-nanten` | 20294 | many fine details |
+| `daki-basho` | 12466 | many fine details |
 | `itsutsu-renge` | 12486 | many fine details |
 | `sagari-fuji` | 6560 | many fine details |
 | `maru-ni-sagari-fuji` | 6654 | many fine details |
@@ -105,6 +108,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `yamabuki-no-maru` | 8329 | many fine details |
 | `ran-no-eda` | 8033 | many fine details |
 | `ran-no-maru` | 10203 | many fine details |
+| `ise-ebi` | 12329 | many fine details |
 | `mitsu-kumiawase-itayagai` | 12449 | many fine details |
 | `kabuto-gai` | 10906 | many fine details |
 | `mukai-itayagai` | 9153 | many fine details |
@@ -126,6 +130,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `fusen-cho-bishi` | 11198 | many fine details |
 | `joge-no-musubicho` | 13612 | many fine details |
 | `mitsu-hana-cho` | 8771 | many fine details |
+| `nami-ni-tsubame` | 10471 | many fine details |
 | `tsuru-no-maru` | 18228 | many fine details |
 | `tobi-zuru` | 14511 | many fine details |
 | `niwa-hiyodori` | 7060 | many fine details |
@@ -147,6 +152,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `yatsu-yaguruma` | 7033 | many fine details |
 | `maru-ni-yatsu-yaguruma` | 7073 | many fine details |
 | `mitsu-yuiwata` | 6569 | many fine details |
+| `fusen-ryo` | 18053 | many fine details |
 | `karakusa-wa` | 8607 | many fine details |
 
 ## Worth knowing
