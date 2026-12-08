@@ -317,6 +317,18 @@ Variant: No cell of its own in the 1892 crest book: frame 5 has no three ginkgo 
 
 42 guides, 5 shapes, 63 steps.
 
+## Crossed ginkgo leaves · 違い銀杏 (`chigai-icho`)
+
+The cell gives two scalloped fans, one about 180 pixels across, with curling inner edges, rounded edge notches, forked veins and slanting stalks. The oblong opening between them sets their centre at about (159, 168) in the crop. We give the clearer fan and curved stalk an exact half-turn for the second leaf, keep its short level cut, and use 6-pixel notch circles and 4-pixel white lines. The turned leaf's upper outer edge stands up to about 20 pixels outside the print's second leaf. The veins end inside each fan where the ink ends in the print. One crop pixel is 0.646 page units.
+
+紋帳の二枚の葉は縁が波形で、片方の幅は約180ピクセルです。巻き込む内側の縁、縁の丸い切れ込み、枝分かれする葉脈、斜めに出る柄を測りました。葉の間の細長いあきから、切り抜き画像の中心をおよそ (159, 168) としました。形がよく分かる方の葉と曲がった柄をちょうど半回転させてもう一枚の葉にし、柄の短い水平な切り口を残しました。丸い切れ込みの半径は6ピクセル、白いすき間の幅は4ピクセルにそろえています。半回転させた葉の上の外側の縁は、紋帳の二枚目の葉より最大で約20ピクセル外に出ています。葉脈は紋帳の線が止まるところまでです。画像の1ピクセルを作図の0.646としました。
+
+Note: The leaves repeat at a half-turn. (葉を半回転させて二枚にしました。)
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 5, left page, third row, second column from the right: 違いいてふ (左頁、三段目、右から二列目「違いいてふ」); public domain (保護期間満了); read 2026-12-08.
+
+50 guides, 2 shapes, 88 steps.
+
 ## Ginkgo crane · 銀杏鶴 (`icho-zuru`)
 
 A scalloped ginkgo fan opens into two curved wings above the long neck of a crane. Five pale veins follow the fan’s three lobes.
@@ -907,6 +919,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 277 guides, 5 shapes, 308 steps.
 
+## Hirado paper-mulberry leaf · 平戸梶 (`hirado-kaji`)
+
+A long tapering stalk runs almost to the middle tooth. The top lobe carries bowed veins from the stalk. On each side, a tall pointed lobe and a low swept lobe have their own curved ribs and shorter veins. The two deep bays turn into hooks inside the blade. The leaf is about 310 pixels high and 306 wide in the cell, with the side points near y = 62 and the foot about 24 pixels wide. The tips, tooth flanks, ribs and vein ends follow the print's lines. The right half is measured and mirrored about x = 176, with the level foot at y = 327. Each pixel is 0.6 page units, and the print's vein lines become gaps 3.5 or 4 pixels wide.
+
+下から細くのびる柄は、まん中の歯の先近くまでとどきます。上の裂片には柄から弧を描く葉脈を出します。左右には上にとがる裂片と下に広がる裂片があり、それぞれ曲がった主脈から短い葉脈が出ます。深い二つの切れ込みは葉の中で鉤の形に曲がります。紋帳の図は高さ約310、幅約306ピクセルで、横の裂片の先は上から約62、柄の下端の幅は約24ピクセルです。歯の先と側面、主脈、葉脈の終わりは図から取りました。右半分を測り、図の x = 176 を軸に左右対称にし、下端を y = 327 で水平にしました。1ピクセルを作図の0.6とし、葉脈は幅3.5または4ピクセルの白いすき間にしました。
+
+Note: Mirror halves from the print's right half. The foot is level. (紋帳の右半分を左右対称に写しました。柄の下端は水平です。)
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, left page, first row, second column from the right: 平戸梶 (左頁、一段目、右から二列目「平戸梶」); public domain (保護期間満了); read 2026-12-08.
+
+135 guides, 3 shapes, 229 steps.
+
 ## Three oak leaves · 三つ柏 (`mitsu-gashiwa`)
 
 Three oak leaves a third of a turn apart, their stalks on a disc in a white ring. A leaf's wavy edge is four circles each side: the tip, a shoulder, a side lobe and a foot, and the notches are where neighbouring circles cross. Near the centre the root of each leaf narrows into the disc: from where the white line that parts it from its neighbour meets the disc's ring, a ruled line touches the foot circle. A white midrib runs up from the disc, and five white veins each side: the lowest runs into the disc's ring beside the midrib, three more leave the midrib, and each is an arc that bows out and runs up towards the edge; the fifth is short, low down, and clear of the midrib.
@@ -1072,6 +1096,18 @@ Measured: The printed three-leaf fan has a larger upright blade, pointed tips, s
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, fourth row, fourth column from the right: 三ッ葉かしは (左頁、四段目、右から四列目「三ッ葉かしは」); public domain (保護期間満了); read 2026-11-27.
 
 86 guides, 4 shapes, 112 steps.
+
+## Three oak leaves, one upright · 三枚柏 (`sanmai-gashiwa`)
+
+Two broad oak leaves curve around an upright one. Their tips flank the axis at the crown, about 20 pixels above the tip of the central leaf. The central blade is about 90 pixels wide in the print, against about 308 for the whole bouquet. It has its own scalloped edge, a straight midrib and four paired veins. The side leaves bend around it on bowed ribs and their curled stalk ends emerge on opposite sides below. We measure the right outer leaf and mirror it about x = 176, set the central stalk foot level at y = 315, scale each pixel to 0.61 page units and cut the veins 3.5 pixels wide.
+
+幅の広い二枚の柏の葉が、まん中の立った葉を包みます。紋帳では左右の葉先が中央の葉先より約20ピクセル高く、中央の葉の幅は約90で、全体の幅は約308ピクセルです。中央の葉には波形の縁、まっすぐな主脈、左右四対の葉脈があります。外側の葉は曲がる主脈に沿って中央の葉を包み、交差する柄の先が下の反対側にのぞきます。右の葉を測って図の x = 176 を軸に外の二枚を左右対称にし、中央の柄の下端を y = 315 で水平にしました。1ピクセルを作図の0.61とし、葉脈の白い幅は3.5ピクセルにそろえました。
+
+Note: The upright and side leaves are measured separately. The outer pair are exact mirrors. (中央の葉と外側の葉は別々に測りました。外側の二枚は左右対称です。)
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, second row, fourth column from the right: 三枚かしは (左頁、二段目、右から四列目「三枚かしは」); public domain (保護期間満了); read 2026-12-08.
+
+91 guides, 3 shapes, 147 steps.
 
 ## Wood sorrel · 片喰 (`katabami`)
 
@@ -3901,6 +3937,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 14 guides, 2 shapes, 27 steps.
 
+## Embracing gourds · 抱き瓢箪 (`daki-hyotan`)
+
+In the crop the two rounded shoulders approach the axis near (189, 95). The right bulb reaches about 143 pixels out, and the two stalk tips reach about 52 and 77 pixels left and right of the axis. We mirror the fruit outline and give both free tips a 65-pixel reach. Each stalk continues from its fruit. The right fruit's stalk passes in front, and its edge circles are widened by 3.5 pixels to clear the stalk behind. The leaf rises between the bulbs and has a 16-pixel stem to the crossing. Its halves are mirrored and its veins are cut 3.5 pixels wide, stopping at the printed ends. One crop pixel is 0.6 page units.
+
+切り抜き画像では、二つの丸い肩が (189, 95) あたりで軸に近づきます。右の実は軸から約143ピクセル、左右の茎の先はそれぞれ約52、77ピクセル離れています。実の輪郭は左右対称にし、茎の先は軸から65ピクセルにそろえました。茎は実からつながり、右の実の茎が手前を通ります。その縁を作る円を3.5ピクセル広げ、奥の茎との間に白を残しました。実の間には葉が立ち、幅16ピクセルの柄が交差するところまでのびます。葉は左右対称にし、葉脈は幅3.5ピクセルの白で、紋帳の線が止まるところまで入れました。画像の1ピクセルを作図の0.6としました。
+
+Note: The curved stalks cross below the leaf. (葉の下で茎が交差します。)
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, right page, second row, fourth column from the right: だきひようたん (右頁、二段目、右から四列目「だきひようたん」); public domain (保護期間満了); read 2026-12-08.
+
+62 guides, 3 shapes, 96 steps.
+
 ## Tied gourds · 結び瓢箪 (`musubi-hyotan`)
 
 Two gourds stand back to back, their narrow tops joined in a band over the middle. Each bulges out at its upper and lower rounds and is hollowed on its inner side, the two hollows nearly meeting at the foot.
@@ -4146,6 +4194,18 @@ Measured: The 一ツまつ of the 1892 crest book (frame 30, left page, row 2, c
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, left page, second row, second column counted from the right: 一ツまつ (measured, and drawn with compass and ruler) (左頁、二段目、右から二列目「一ツまつ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
 
 82 guides, 3 shapes, 113 steps.
+
+## Three-tiered pine in a circle · 丸に三階松 (`maru-ni-sangai-matsu`)
+
+Three separately measured crowns open across one trunk, about 190, 216 and 230 pixels wide from top to bottom in the print. Each has a bowed branch, a short upright rib and a fan of needles that stops inside the crown. The top edge of each trunk interval follows the crown on a concentric arc 3.5 pixels inward. Where the middle bark curls print unevenly, we repeat the clearer curved cut on both sides. Two shallow arches notch the broad foot. We set the crowns on one axis, mirror the right half of each, and use white gaps of 4 or 4.5 pixels. The print's ring band is about one eighteenth of its 315-pixel diameter. The package's medium ring has a 16.8-unit band and a 3.5-unit clearance. The upper crown's outer shoulder is farthest from the centre at 130.054 pixels, scaled to 75.7 page units.
+
+一本の幹に三段の葉が広がります。段ごとに別に測り、紋帳では上から幅約190、216、230ピクセルです。どの段にも弧を描く枝、短い縦の芯、その両側に葉の縁まで届かない松葉があります。各段の下にのぞく幹の上端は、上の段の下端と同心の弧で3.5ピクセル内側に置きます。中段の下の樹皮の巻きは、紋帳では左右で刷りがそろわないので、はっきりしている側の曲線を左右に使いました。幅広い根元には浅い弧を二つ切り込みます。三段を同じ軸にそろえ、各段は右半分を左右対称に写し、白い幅は4か4.5ピクセルにそろえました。紋帳の輪は直径約315ピクセルで、太さはその約18分の1です。ここでは太さ16.8の標準の中輪を使い、内側に3.5の白を空けます。最も外に出る上段の肩は中心から130.054ピクセルで、作図では75.7に合わせました。
+
+Note: The ring is thicker than in the print. (紋帳より太い輪です。)
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, left page, fourth row, second column from the right: 丸に三がい松 (左頁、四段目、右から二列目「丸に三がい松」); public domain (保護期間満了); read 2026-12-08.
+
+324 guides, 7 shapes, 433 steps.
 
 ## Three black pines · 三つ黒松 (`mitsu-kuromatsu`)
 

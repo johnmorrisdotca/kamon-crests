@@ -1,3 +1,4 @@
+import { maruNiSangaiMatsuBuild } from "./drawn/maru-ni-sangai-matsu.ts";
 import { mitsuKuromatsuBuild } from "./drawn/mitsu-kuromatsu.ts";
 import { kuroMatsuBuild } from "./drawn/matsu-crowns.ts";
 import { chuwaItsutsuMatsuBuild, hosowaMitsuMatsuBuild } from "./drawn/matsu-wheels.ts";
@@ -83,4 +84,24 @@ export const mitsuKuromatsu = defineCrest({
   measured: "The three hubs, oval spread of the needles and openings between the sprays were measured from the 1892 cell. The three sprays use exact turns of one layout.",
   source: { ...SHINSEN_MONCHO, frame: 30, place: { en: "left page, second row, fourth column from the right: 三ッくろ松", ja: "左頁、二段目、右から四列目「三ッくろ松」" }, read: "2026-11-27", measured: true },
   build: mitsuKuromatsuBuild,
+});
+
+export const maruNiSangaiMatsu = defineCrest({
+  id: "maru-ni-sangai-matsu",
+  name: { en: "Three-tiered pine in a circle", ja: "丸に三階松" },
+  reading: "まるにさんがいまつ",
+  romaji: "maru ni sangai matsu",
+  frame: "ring-medium",
+  motifs: [{ motif: "pine", count: 1, arrangement: "upright" }],
+  families: [],
+  construction: {
+    en: "Three separately measured crowns open across one trunk, about 190, 216 and 230 pixels wide from top to bottom in the print. Each has a bowed branch, a short upright rib and a fan of needles that stops inside the crown. The top edge of each trunk interval follows the crown on a concentric arc 3.5 pixels inward. Where the middle bark curls print unevenly, we repeat the clearer curved cut on both sides. Two shallow arches notch the broad foot. We set the crowns on one axis, mirror the right half of each, and use white gaps of 4 or 4.5 pixels. The print's ring band is about one eighteenth of its 315-pixel diameter. The package's medium ring has a 16.8-unit band and a 3.5-unit clearance. The upper crown's outer shoulder is farthest from the centre at 130.054 pixels, scaled to 75.7 page units.",
+    ja: "一本の幹に三段の葉が広がります。段ごとに別に測り、紋帳では上から幅約190、216、230ピクセルです。どの段にも弧を描く枝、短い縦の芯、その両側に葉の縁まで届かない松葉があります。各段の下にのぞく幹の上端は、上の段の下端と同心の弧で3.5ピクセル内側に置きます。中段の下の樹皮の巻きは、紋帳では左右で刷りがそろわないので、はっきりしている側の曲線を左右に使いました。幅広い根元には浅い弧を二つ切り込みます。三段を同じ軸にそろえ、各段は右半分を左右対称に写し、白い幅は4か4.5ピクセルにそろえました。紋帳の輪は直径約315ピクセルで、太さはその約18分の1です。ここでは太さ16.8の標準の中輪を使い、内側に3.5の白を空けます。最も外に出る上段の肩は中心から130.054ピクセルで、作図では75.7に合わせました。",
+  },
+  note: {
+    en: "The ring is thicker than in the print.",
+    ja: "紋帳より太い輪です。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 30, place: { en: "left page, fourth row, second column from the right: 丸に三がい松", ja: "左頁、四段目、右から二列目「丸に三がい松」" }, read: "2026-12-08", measured: true },
+  build: maruNiSangaiMatsuBuild,
 });
