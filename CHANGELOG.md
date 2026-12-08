@@ -30,6 +30,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **三つ蔓蔦 (`mitsu-tsuru-tsuta`).** Three ivy leaves inside forked, curling vines from frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、二股に分かれて先が巻く蔓と、三枚の蔦の葉を描きました。
+
 - **蔦菱 (`tsuta-bishi`).** A toothed ivy leaf with the wide corners of a lozenge, from frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、とがった蔦の葉を広い菱形に収めた蔦菱を描きました。
 
 - **三つ蔦 (`mitsu-tsuta`).** Three ivy leaves turn towards the centre in frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、三枚の葉が中心を向く三つ蔦を描きました。

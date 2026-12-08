@@ -1710,6 +1710,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tsuta-bishi` construction | とがった五つの裂片で幅の広い菱形を作ります。横の裂片の先を左右の角にし、最も長い裂片を下へ向けます。 | Five toothed lobes form one broad ivy lozenge. The side lobe tips set the wide corners and the longest lobe points down. |
 | `tsuta-bishi` note | 図の左右の角は約296画素離れ、高さに約9画素の差があります。角の高さをそろえ、下の主脈を軸に左右の裂片を対称に描きました。 | The two corners are about 296 pixels apart and differ in height by about 9 pixels. Level them and mirror the paired lobes around the lower midrib. |
 | `tsuta-bishi` source, place | 左頁、三段目、右から二列目「蔦びし」 | left page, third row, second column from the right: 蔦びし |
+| `mitsu-tsuru-tsuta` name | 三つ蔓蔦 (みつつるつた) | Three ivy leaves with enclosing vines |
+| `mitsu-tsuru-tsuta` construction | 丸い節から三本の茎を伸ばし、それぞれを先の巻いた二本の蔓に分けます。隣り合う蔓の先が、葉脈のある蔦の葉を一枚ずつ囲みます。 | Three stems radiate from a round joint and fork into curled vines. Each pair of neighbouring curls encloses a veined ivy leaf. |
+| `mitsu-tsuru-tsuta` note | 図の三本の茎は長さと角度が少しずつ違います。作図では分かれ目を120度ずつに置き、三枚の葉の大きさをそろえました。 | The print's three branches differ slightly in length and angle. Space the forks by 120° and set all three leaves to the same size. |
+| `mitsu-tsuru-tsuta` source, place | 左頁、一段目、右から四列目「三ッつるつた」 | left page, first row, fourth column from the right: 三ッつるつた |
 | `mitsu-tsuta` name | 三つ蔦 (みつつた) | Three ivy leaves turned inward |
 | `mitsu-tsuta` construction | 葉脈のある蔦の葉三枚を、空いた中心のまわりに回して置きます。どの葉も、いちばん長い裂片を中心に向けます。 | Three veined ivy leaves turn about an open centre. The longest lobe of each leaf points into that opening. |
 | `mitsu-tsuta` note | 図で中心を向く三本の主脈は、およそ180度、298度、61度です。作図では120度ずつにそろえ、葉の間に細いすき間を残しました。 | The three inward axes in the print are about 180°, 298° and 61°. Set them 120° apart and leave a narrow gap between the leaves. |

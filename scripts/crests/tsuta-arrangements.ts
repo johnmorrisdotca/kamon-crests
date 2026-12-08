@@ -3,6 +3,7 @@ import { oniTsutaBuild } from "./drawn/oni-tsuta.ts";
 import { chukageTsutaBuild } from "./drawn/chukage-tsuta.ts";
 import { tsutaBuild } from "./drawn/tsuta.ts";
 import { tsutaBishiBuild } from "./drawn/tsuta-bishi.ts";
+import { mitsuTsuruTsutaBuild } from "./drawn/mitsu-tsuru-tsuta.ts";
 import { DEG } from "../construct/compass.ts";
 import type { V } from "../construct/compass.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
@@ -127,6 +128,30 @@ export const tsutaBishi = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 22, place: { en: "left page, third row, second column from the right: 蔦びし", ja: "左頁、三段目、右から二列目「蔦びし」" }, read: "2026-12-09", measured: true },
   build(c) {
     tsutaBishiBuild(c);
+  },
+});
+
+export const mitsuTsuruTsuta = defineCrest({
+  id: "mitsu-tsuru-tsuta",
+  name: { en: "Three ivy leaves with enclosing vines", ja: "三つ蔓蔦" },
+  reading: "みつつるつた",
+  romaji: "mitsu tsuru tsuta",
+  frame: "none",
+  motifs: [{ motif: "ivy", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッつるつた", "三つ蔓つた"],
+  construction: {
+    en: "Three stems radiate from a round joint and fork into curled vines. Each pair of neighbouring curls encloses a veined ivy leaf.",
+    ja: "丸い節から三本の茎を伸ばし、それぞれを先の巻いた二本の蔓に分けます。隣り合う蔓の先が、葉脈のある蔦の葉を一枚ずつ囲みます。",
+  },
+  note: {
+    en: "The print's three branches differ slightly in length and angle. Space the forks by 120° and set all three leaves to the same size.",
+    ja: "図の三本の茎は長さと角度が少しずつ違います。作図では分かれ目を120度ずつに置き、三枚の葉の大きさをそろえました。",
+  },
+  measured: "From this cell at .62 units per print pixel, the vines are 4.3 units wide, their forks average 82 units from the centre and the hub radius is 8.6. The leaf circles from frame 22, right page, fourth row, fourth column are broadened to match these shorter leaves. A reach of 40 and centres 42 units out leave paper between leaf, spoke and curl.",
+  source: { ...SHINSEN_MONCHO, frame: 22, place: { en: "left page, first row, fourth column from the right: 三ッつるつた", ja: "左頁、一段目、右から四列目「三ッつるつた」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    mitsuTsuruTsutaBuild(c);
   },
 });
 

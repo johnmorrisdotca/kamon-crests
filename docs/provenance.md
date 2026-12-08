@@ -3754,6 +3754,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 118 guides, 6 shapes, 191 steps.
 
+## Three ivy leaves with enclosing vines · 三つ蔓蔦 (`mitsu-tsuru-tsuta`)
+
+Three stems radiate from a round joint and fork into curled vines. Each pair of neighbouring curls encloses a veined ivy leaf.
+
+丸い節から三本の茎を伸ばし、それぞれを先の巻いた二本の蔓に分けます。隣り合う蔓の先が、葉脈のある蔦の葉を一枚ずつ囲みます。
+
+Note: The print's three branches differ slightly in length and angle. Space the forks by 120° and set all three leaves to the same size. (図の三本の茎は長さと角度が少しずつ違います。作図では分かれ目を120度ずつに置き、三枚の葉の大きさをそろえました。)
+
+Measured: From this cell at .62 units per print pixel, the vines are 4.3 units wide, their forks average 82 units from the centre and the hub radius is 8.6. The leaf circles from frame 22, right page, fourth row, fourth column are broadened to match these shorter leaves. A reach of 40 and centres 42 units out leave paper between leaf, spoke and curl.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, first row, fourth column from the right: 三ッつるつた (左頁、一段目、右から四列目「三ッつるつた」); public domain (保護期間満了); read 2026-12-09.
+
+82 guides, 16 shapes, 141 steps.
+
 ## Three ivy leaves turned inward · 三つ蔦 (`mitsu-tsuta`)
 
 Three veined ivy leaves turn about an open centre. The longest lobe of each leaf points into that opening.

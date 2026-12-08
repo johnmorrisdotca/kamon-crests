@@ -502,6 +502,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 蔦菱 (`tsuta-bishi`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780550/1/22) of the 1892 crest book (left page, third row, second column from the right, 蔦びし), read 2026-12-09.
 
+三つ蔓蔦 (`mitsu-tsuru-tsuta`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780550/1/22) of the 1892 crest book (left page, first row, fourth column from the right, 三ッつるつた), read 2026-12-09.
+
 中輪鬼蔦 (`chuwa-ni-oni-tsuta`) was measured from frame 22 of the 1892 crest book (left page, first row, third column from the right).
 梨の切り口 (`nashi-no-kiriguchi`) was measured from frame 24 of the 1892 crest book (right page, first row, second column from the right).
 

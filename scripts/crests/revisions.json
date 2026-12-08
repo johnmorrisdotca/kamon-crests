@@ -741,6 +741,7 @@
   "mitsu-tsuru-aoi": [{"revision":1,"version":"0.34.0","hash":"50419569ff469915"},{"revision":2,"version":"1.3.0","hash":"67e5360fec639910"}],
   "mitsu-tsuru-aoi-maru": [{"revision":1,"version":"0.34.0","hash":"339e4faf832275b7"},{"revision":2,"version":"1.3.0","hash":"eb4dab80512b1fe8"}],
   "mitsu-tsuru-makuwa": [{"revision":1,"version":"0.35.0","hash":"7fe33cd2a31dd5b1"}],
+  "mitsu-tsuru-tsuta": [{"revision":1,"version":"next","hash":"4725951c440a683b"}],
   "mitsu-tsuta": [{"revision":1,"version":"next","hash":"aa24d4ca2f5b1371"}],
   "mitsu-uchiwa": [{"revision":1,"version":"0.29.0","hash":"7751dfc08f278aef"}],
   "mitsu-uri": [{"revision":1,"version":"0.25.0","hash":"4b5c65b59ef2c243"}],
