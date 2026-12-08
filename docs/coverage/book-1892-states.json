@@ -3737,12 +3737,14 @@
     "28-R-2-2": {
       "status": "drawn",
       "crestIds": [
-        "oda-mokko",
         "mokko-ni-ume-bachi"
       ]
     },
     "28-R-2-3": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "oda-mokko"
+      ]
     },
     "28-R-2-4": {
       "status": "drawn",
@@ -6704,9 +6706,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 907,
+      "drawn": 908,
       "missing": 308,
-      "held": 81
+      "held": 80
     },
     "frames": {
       "5": {
@@ -6849,9 +6851,9 @@
       },
       "28": {
         "cells": 32,
-        "drawn": 27,
+        "drawn": 28,
         "missing": 4,
-        "held": 1
+        "held": 0
       },
       "29": {
         "cells": 32,
@@ -7229,9 +7231,9 @@
       },
       "28R": {
         "cells": 16,
-        "drawn": 12,
+        "drawn": 13,
         "missing": 3,
-        "held": 1
+        "held": 0
       },
       "28L": {
         "cells": 16,
