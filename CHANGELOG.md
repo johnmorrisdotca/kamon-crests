@@ -30,6 +30,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **中陰蔦 (`chukage-tsuta`).** Five open ivy panels in a scalloped border from frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、丸く刻んだ縁に白抜きの裂片が五つある中陰蔦を描きました。
+
 - **鬼蔦 (`oni-tsuta`).** Five toothed ivy lobes without a ring, drawn from frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、とがった裂片が五つある輪なしの鬼蔦を描きました。
 
 - **乱れ桐 (`midare-kiri`).** Three veined leaves and the long flower spikes from frame 38 of the 1892 crest book. 1892年の紋帳の38コマから、葉脈のある三枚の葉と長い花穂を描きました。

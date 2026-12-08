@@ -544,7 +544,7 @@
   {"frame": 22, "page": "R", "row": 4, "col": 3, "label": "つづみ", "name": "鼓", "reading": "つづみ", "family": "鼓", "labelConfidence": "sure", "ourId": "tsuzumi"},
   {"frame": 22, "page": "R", "row": 4, "col": 4, "label": "つた", "name": "蔦", "reading": "つた", "family": "蔦", "labelConfidence": "sure", "ourId": "tsuta"},
   {"frame": 22, "page": "L", "row": 1, "col": 1, "label": "大割蔦", "name": "大割蔦", "reading": "おおわりつた", "family": "蔦", "labelConfidence": "sure", "ourId": "owari-tsuta"},
-  {"frame": 22, "page": "L", "row": 1, "col": 2, "label": "中かげつた", "name": "中陰蔦", "reading": "ちゅうかげつた", "family": "蔦", "labelConfidence": "sure", "ourId": null},
+  {"frame": 22, "page": "L", "row": 1, "col": 2, "label": "中かげつた", "name": "中陰蔦", "reading": "ちゅうかげつた", "family": "蔦", "labelConfidence": "sure", "ourId": "chukage-tsuta"},
   {"frame": 22, "page": "L", "row": 1, "col": 3, "label": "中ワおにつた", "name": "中輪鬼蔦", "reading": "ちゅうわおにつた", "family": "蔦", "labelConfidence": "sure", "ourId": "chuwa-ni-oni-tsuta"},
   {"frame": 22, "page": "L", "row": 1, "col": 4, "label": "三ッつるつた", "name": "三つ蔓蔦", "reading": "みつつるつた", "family": "蔦", "labelConfidence": "likely", "ourId": null},
   {"frame": 22, "page": "L", "row": 2, "col": 1, "label": "鬼つた", "name": "鬼蔦", "reading": "おにつた", "family": "蔦", "labelConfidence": "sure", "ourId": "oni-tsuta"},

@@ -3664,6 +3664,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 54 guides, 4 shapes, 95 steps.
 
+## Mid-shadow ivy · 中陰蔦 (`chukage-tsuta`)
+
+A scalloped border surrounds five open panels. The paired panels mirror around the round joint and the lower lobe.
+
+丸く刻んだ縁が、白く抜いた五つの裂片を囲みます。丸い節と下の裂片を軸に、左右の白抜きを対称に置きます。
+
+Note: The print's joint stands about 5 pixels left of the outline's midpoint. Centre it and preserve the two small shoulders on the lower panel. (図の丸い節は外形の中央より約5画素左にあります。作図では中央に置き、下の白抜きの小さな丸みを左右に残しました。)
+
+Measured: The leaf is about 305 pixels wide and 270 high in this cell. Set its scale at .59 units per pixel and read the scallops and the five open panels from its outline. The printed circle gives the joint a radius of 10.7 units.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, first row, second column from the right: 中かげつた (左頁、一段目、右から二列目「中かげつた」); public domain (保護期間満了); read 2026-12-09.
+
+77 guides, 2 shapes, 123 steps.
+
 ## Ivy in a filled roundel · 石持ち蔦 (`kokumochi-tsuta`)
 
 Five broad ivy lobes and their veins open in a black roundel.

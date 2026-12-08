@@ -1686,6 +1686,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tsuta` family | 松井 (まつい) | Matsui |
 | `tsuta` family source | 松井（清和源氏支流） — 沼田頼輔『日本紋章学』373コマ | Matsui (Seiwa Genji branch) — Numata, Japanese Heraldry, frame 373 |
 | `tsuta` family source | 大塚（藤原氏山蔭流）、藤田（藤原氏支流）、松井（橘氏） — 沼田頼輔『日本紋章学』374コマ | Otsuka (Fujiwara, Yamakage line) · Fujita (Fujiwara branch) · Matsui (Tachibana clan) — Numata, Japanese Heraldry, frame 374 |
+| `chukage-tsuta` name | 中陰蔦 (ちゅうかげつた) | Mid-shadow ivy |
+| `chukage-tsuta` construction | 丸く刻んだ縁が、白く抜いた五つの裂片を囲みます。丸い節と下の裂片を軸に、左右の白抜きを対称に置きます。 | A scalloped border surrounds five open panels. The paired panels mirror around the round joint and the lower lobe. |
+| `chukage-tsuta` note | 図の丸い節は外形の中央より約5画素左にあります。作図では中央に置き、下の白抜きの小さな丸みを左右に残しました。 | The print's joint stands about 5 pixels left of the outline's midpoint. Centre it and preserve the two small shoulders on the lower panel. |
+| `chukage-tsuta` source, place | 左頁、一段目、右から二列目「中かげつた」 | left page, first row, second column from the right: 中かげつた |
 | `kokumochi-tsuta` name | 石持ち蔦 (こくもちつた) | Ivy in a filled roundel |
 | `kokumochi-tsuta` construction | 黒い丸の中に、五つの広い蔦の葉とその筋を白く抜きます。 | Five broad ivy lobes and their veins open in a black roundel. |
 | `kokumochi-tsuta` source, place | 左頁、二段目、右から三列目「石持つた」 | left page, second row, third column from the right: 石持つた |

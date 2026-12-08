@@ -50,6 +50,7 @@
   "chukage-fundo": [{"revision":1,"version":"0.34.0","hash":"6200546797b71aa1"}],
   "chukage-kiri": [{"revision":1,"version":"0.34.0","hash":"66d79308c17cfc6c"}],
   "chukage-oni-kiri": [{"revision":1,"version":"0.34.0","hash":"500806ced581f4af"}],
+  "chukage-tsuta": [{"revision":1,"version":"next","hash":"5310fb80cf3c192a"}],
   "chukage-ura-kikyo": [{"revision":1,"version":"0.29.0","hash":"bc019f9a0ca986aa"}],
   "chuwa": [{"revision":1,"version":"0.9.0","hash":"2f9a0b95400f617c"}],
   "chuwa-itsutsu-matsu": [{"revision":1,"version":"0.34.0","hash":"80eae48165915204"}],

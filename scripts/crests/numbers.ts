@@ -1079,4 +1079,5 @@ export const NUMBERS: Record<string, number> = {
   "korin-kara-kiri": 1077,
   "midare-kiri": 1078,
   "oni-tsuta": 1079,
+  "chukage-tsuta": 1080,
 };
