@@ -61,7 +61,7 @@ export const showTab = (page, name) => page.getByTestId("detail").getByRole("tab
 /** Waits for the crest window to settle, then shows its Draw tab, where Options and Parts are. */
 export const settleDraw = async (page, minimum = 1) => {
   const square = await settleCard(page, minimum);
-  await showTab(page, /^(Draw|描く)$/);
+  await showTab(page, /^(Draw|作図)$/);
   return square;
 };
 

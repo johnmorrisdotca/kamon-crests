@@ -33,7 +33,7 @@ test("takes an exact person result to the Samurai card even when its crest is un
 
 test("opens the Search page from the top of the demo, groups what it finds with counts, and shows one group whole", async ({ page }) => {
   await page.goto("/?lang=en");
-  await page.getByTestId("site-nav").getByRole("link", { name: "Search", exact: true }).click();
+  await page.locator("header nav").getByRole("link", { name: "Search", exact: true }).click();
   await expect(page).toHaveURL(/search\.html/);
   const box = page.getByTestId("group-search");
   await expect(box).toBeFocused();

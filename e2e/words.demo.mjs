@@ -2,7 +2,7 @@
 import { expect, test } from "@playwright/test";
 
 import { WORDS } from "../demo/words.js";
-import { FAMILY_WORDS } from "../scripts/family-template.mjs";
+import { FAMILY_WORDS } from "@johnmorrisdotca/kazoku-ui/family-template";
 
 const KEYS = new Set([WORDS.en, WORDS.ja, FAMILY_WORDS.en, FAMILY_WORDS.ja].flatMap((words) => Object.keys(words)));
 const isKey = (text) => /^[a-z]+(_[a-z]+)+$/.test(text) || KEYS.has(text);

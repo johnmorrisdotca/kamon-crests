@@ -1,5 +1,6 @@
-// The one menu every page of the demo shows: the same pages in the same order with the current one marked, and a Menu button
-// that opens the language, the table cloth, Help, and the GitHub and npm links.
+// The header every page of the demo shows: the same pages in the same order with the current one marked, the Resources menu, and
+// the family's Menu. The Menu's own behaviour (open, close, keys, placement) is tested in kazoku-ui; this checks the pages and that
+// the language and the cloth chosen in it follow the visitor from page to page.
 import { expect, test } from "@playwright/test";
 
 import { WORDS } from "../demo/words.js";
@@ -11,115 +12,65 @@ const PAGES = [
   ["/coverage/", "coverage"],
   ["/build/", "build"],
 ];
-const ORDER = ["demo", "search", "build", "docs", "api", "coverage", "help"];
+const ORDER = ["demo", "search", "build", "coverage", "docs", "api", "help"];
 const SAY = { demo: "pageBack", search: "search", docs: "pageDocs", api: "pageApi", coverage: "pageCoverage", build: "pageBuild", help: "pageHelp" };
+const RESOURCES = ["docs", "api", "help"];
+const REPO = "https://github.com/johnmorrisdotca/kamon-crests";
+
+const pageLinks = (page) => page.locator("header nav a[data-say]:not([data-say='nameLink'])");
+const menuOf = (page) => page.locator("header kazoku-menu.fam-menu");
 
 for (const [path, here] of PAGES) {
   test(`${path} shows the same pages in the same order, with this one marked`, async ({ page }) => {
     await page.goto(`${path}?lang=en`);
-    const links = page.getByTestId("site-nav").locator("a[data-page]");
-    await expect(links).toHaveCount(ORDER.length);
+    const links = pageLinks(page);
     await expect(links).toHaveText(ORDER.map((name) => WORDS.en[SAY[name]]));
-    expect(await links.evaluateAll((nodes) => nodes.map((node) => node.dataset.page))).toEqual(ORDER);
-    // Exactly one is the current page, and it is this one.
-    await expect(page.getByTestId("site-nav").locator('[aria-current="page"]')).toHaveCount(1);
-    await expect(page.getByTestId("site-nav").locator(`a[data-page="${here}"]`)).toHaveAttribute("aria-current", "page");
+    // The pages beside the Resources menu are pills; docs, API and help are in the Resources menu.
+    await expect(page.locator("header nav > a")).toHaveText(ORDER.filter((name) => !RESOURCES.includes(name)).map((name) => WORDS.en[SAY[name]]));
+    await expect(page.locator("header kazoku-menu[which=resources] > a")).toHaveText(RESOURCES.map((name) => WORDS.en[SAY[name]]));
+    // Exactly one is the current page, and it is this one: a pill, or the Resources menu's button when it is one of its links.
+    const marked = RESOURCES.includes(here) ? page.locator("header kazoku-menu[which=resources]") : page.locator(`header nav > a[data-say="${SAY[here]}"]`);
+    await expect(page.locator('header nav > [aria-current="page"]')).toHaveCount(1);
+    await expect(marked).toHaveAttribute("aria-current", "page");
     // The same links go to the same places from every page.
-    const where = await links.evaluateAll((nodes) => Object.fromEntries(nodes.map((node) => [node.dataset.page, new URL(node.href).pathname])));
-    expect(where).toMatchObject({ demo: "/", search: "/search.html", api: "/api.html", coverage: "/coverage/", build: "/build/" });
-    expect(await links.evaluateAll((nodes) => nodes.filter((node) => ["docs", "help"].includes(node.dataset.page)).map((node) => node.href))).toEqual([
-      "https://github.com/johnmorrisdotca/kamon-crests/tree/main/docs/guides",
-      "https://github.com/johnmorrisdotca/kamon-crests/blob/main/docs/guides/draw-a-crest.md",
-    ]);
+    const where = await links.evaluateAll((nodes) => nodes.map((node) => new URL(node.href).href));
+    const origin = new URL(page.url()).origin;
+    expect(where).toEqual([`${origin}/`, `${origin}/search.html`, `${origin}/build/`, `${origin}/coverage/`, `${REPO}/tree/main/docs/guides`, `${origin}/api.html`, `${REPO}/blob/main/docs/guides/draw-a-crest.md`]);
   });
 }
 
-test("says the pages and the Menu in Japanese, on every page", async ({ page }) => {
+test("says the pages in Japanese, on every page", async ({ page }) => {
   for (const [path] of PAGES) {
     await page.goto(`${path}?lang=ja`);
-    await expect(page.getByTestId("site-nav").locator("a[data-page]")).toHaveText(ORDER.map((name) => WORDS.ja[SAY[name]]));
-    await expect(page.getByTestId("menu-button")).toHaveText(WORDS.ja.menu);
+    await expect(pageLinks(page)).toHaveText(ORDER.map((name) => WORDS.ja[SAY[name]]));
   }
-});
-
-test("opens the Menu with one tap: the language, the five cloths, Help, GitHub and npm; and closes it again", async ({ page }) => {
-  await page.goto("/?lang=en");
-  const button = page.getByTestId("menu-button");
-  const panel = page.getByTestId("menu-panel");
-  await expect(button).toHaveAttribute("aria-expanded", "false");
-  await expect(panel).toBeHidden();
-  // The cloth patches are no longer in the header's row: they are in the Menu.
-  await expect(page.locator("header .cloth")).toBeHidden();
-  await button.click();
-  await expect(button).toHaveAttribute("aria-expanded", "true");
-  await expect(panel).toBeVisible();
-  await expect(panel.locator("[data-cloth]")).toHaveCount(5);
-  await expect(panel.locator("[data-lang]")).toHaveText(["English", "日本語"]);
-  await expect(panel.locator("[data-help-switch]")).toBeVisible();
-  await expect(panel.getByRole("link", { name: "GitHub" })).toHaveAttribute("href", /github\.com\/johnmorrisdotca\/kamon-crests$/);
-  await expect(panel.getByRole("link", { name: "npm" })).toHaveAttribute("href", /npmjs\.com\/package\/@johnmorrisdotca\/kamon-crests/);
-  // Escape closes it and gives the focus back to the button.
-  await page.keyboard.press("Escape");
-  await expect(panel).toBeHidden();
-  await expect(button).toBeFocused();
-  // So does a press anywhere else.
-  await button.click();
-  await expect(panel).toBeVisible();
-  await page.getByRole("heading", { name: "Kamon Crests" }).click();
-  await expect(panel).toBeHidden();
 });
 
 test("changes the language and the cloth from the Menu, and both stay on the next page", async ({ page }) => {
   await page.goto("/?lang=en");
-  await page.getByTestId("menu-button").click();
-  await page.getByTestId("menu-panel").locator('[data-lang="ja"]').click();
-  await expect(page.getByTestId("menu-button")).toHaveText(WORDS.ja.menu);
+  await menuOf(page).locator("button.opener").click();
+  await menuOf(page).locator('kazoku-language-picker button[data-v="ja"]').click();
   await expect(page.locator("html")).toHaveAttribute("lang", "ja");
-  await page.getByTestId("menu-panel").locator('[data-cloth="black"]').click();
+  await expect(menuOf(page).locator("[data-cloth]")).toHaveCount(5);
+  await menuOf(page).locator('[data-cloth="black"]').click();
   await expect(page.locator("html")).toHaveAttribute("data-cloth", "black");
-  await expect(page.getByTestId("menu-panel").locator('[data-cloth="black"]')).toHaveAttribute("aria-checked", "true");
-  await page.getByTestId("site-nav").locator('a[data-page="build"]').click();
+  await expect(menuOf(page).locator('[data-cloth="black"]')).toHaveAttribute("aria-checked", "true");
+  await page.locator('header nav > a[data-say="pageBuild"]').click();
   await expect(page).toHaveURL(/\/build\//);
   await expect(page.locator("html")).toHaveAttribute("lang", "ja");
   await expect(page.locator("html")).toHaveAttribute("data-cloth", "black");
 });
 
-test("reaches every control of the Menu by keyboard, and keeps the panel inside the window", async ({ page, browserName }) => {
-  // Safari does not Tab to buttons unless its settings say so; the controls are real buttons and links, and Chromium shows the order.
-  test.skip(browserName === "webkit", "Safari's Tab skips buttons by default");
-  await page.goto("/build/?lang=en");
-  await page.getByTestId("menu-button").focus();
-  await page.keyboard.press("Enter");
-  await expect(page.getByTestId("menu-panel")).toBeVisible();
-  const order = [];
-  for (let i = 0; i < 12; i += 1) {
-    await page.keyboard.press("Tab");
-    order.push(await page.evaluate(() => document.activeElement?.dataset.lang ?? document.activeElement?.dataset.cloth ?? document.activeElement?.textContent?.trim()));
-    if (order.at(-1) === "npm") break;
-  }
-  expect(order).toEqual(["en", "ja", "green", "blue", "red", "black", "wood", "Help", "GitHub", "npm"]);
-  // Tabbing out of the Menu closes it.
-  await page.keyboard.press("Tab");
-  await expect(page.getByTestId("menu-panel")).toBeHidden();
-  await page.getByTestId("menu-button").click();
-  const box = await page.getByTestId("menu-panel").boundingBox();
-  const width = page.viewportSize().width;
-  expect(box.x).toBeGreaterThanOrEqual(0);
-  expect(box.x + box.width).toBeLessThanOrEqual(width);
-});
-
 test("all five cloth swatches fit and stay tappable when a phone switches languages", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/?lang=en");
-  await page.getByTestId("menu-button").click();
-  const panel = page.getByTestId("menu-panel");
-  const patches = panel.locator("button[data-cloth]");
+  await menuOf(page).locator("button.opener").click();
+  const patches = menuOf(page).locator("button[data-cloth]");
   await expect(patches).toHaveCount(5);
 
   for (const lang of ["en", "ja", "en"]) {
-    await panel.locator(`button[data-lang="${lang}"]`).click();
+    await menuOf(page).locator(`kazoku-language-picker button[data-v="${lang}"]`).click();
     await expect(page.locator("html")).toHaveAttribute("lang", lang);
-    await expect(panel).toBeInViewport({ ratio: 1 });
     const boxes = await patches.evaluateAll((nodes) => nodes.map((node) => {
       const { left, right, top, bottom, width, height } = node.getBoundingClientRect();
       const centerX = (left + right) / 2;

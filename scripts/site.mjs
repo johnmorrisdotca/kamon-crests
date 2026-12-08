@@ -12,9 +12,9 @@ import { contributedBy } from "./contributors.mjs";
 import { latestReleases } from "./latest-data.mjs";
 import { SAMURAI, wantedLink } from "./samurai.mjs";
 import { playerMarkup, speedMarkup } from "./player-markup.mjs";
-import { MENU_SCRIPT, NAV_KEYS, menuHead, siteHeader } from "./site-header.mjs";
+import { NAV_KEYS, partsScript, siteHeader } from "./site-header.mjs";
 import { shortlistArchive } from "./shortlist-archive.mjs";
-import { FAMILY_SCRIPT, familyFooter, familyHead, familyUnreviewed } from "./family-template.mjs";
+import { FAMILY_SCRIPT, familyFooter, familyHead, familyUnreviewed } from "@johnmorrisdotca/kazoku-ui/family-template";
 
 const id = "kamon-crests";
 const { MANIFEST, MOTIF_FAMILIES } = await import(new URL("../dist/manifest.js", import.meta.url).href);
@@ -179,7 +179,7 @@ const dialog = `<kazoku-detail-view id="detail" class="detail" data-testid="deta
         <ul class="users" id="used-by" data-testid="used-by"></ul>
         <p class="fam-fine" data-say="used_note"></p>
       </section>
-      <section slot="tab" id="detail-draw" data-tab="draw" data-testid="tab-draw" data-label="Draw" data-label-ja="描く">
+      <section slot="tab" id="detail-draw" data-tab="draw" data-testid="tab-draw" data-label="Draw" data-label-ja="作図">
         <div class="controls">
           <div class="card-folds" id="card-folds" data-testid="card-folds">
             <div class="fold-buttons">
@@ -227,7 +227,7 @@ const dialog = `<kazoku-detail-view id="detail" class="detail" data-testid="deta
           <ol class="similar-row" id="similar-list" data-testid="similar-list"></ol>
         </div>
       </section>
-      <section slot="tab" id="detail-use" data-tab="use" data-testid="tab-use" data-label="Use" data-label-ja="使う">
+      <section slot="tab" id="detail-use" data-tab="use" data-testid="tab-use" data-label="Use" data-label-ja="使い方">
         <h3 data-say="use_title"></h3>
         <div class="embed" id="embed" data-testid="embed"></div>
         <div class="fam-actions downloads">
@@ -306,7 +306,6 @@ const page = (archived) => `<!doctype html>
     <link rel="stylesheet" href="kamon.css" />
     <link rel="stylesheet" href="samurai.css" />
     <link rel="stylesheet" href="book.css" />
-    ${menuHead("")}
   </head>
   <body>
     <main class="demo-main">
@@ -339,7 +338,7 @@ const page = (archived) => `<!doctype html>
     ${dialog}
     <script type="application/json" id="contributors-data">${JSON.stringify(contributedBy()).replace(/</g, "\\u003c")}</script>
     <script>${FAMILY_SCRIPT}</script>
-    <script>${MENU_SCRIPT}</script>
+    ${partsScript("")}
     <script type="application/json" id="book-links">${inlineJson(book.links)}</script>
     <script type="application/json" id="archived-revisions">${inlineJson(archived)}</script>
     <script type="application/json" id="book-data">${inlineJson({ cells: book.cells, families: book.families, counts: book.counts })}</script>
@@ -373,7 +372,6 @@ const coveragePage = (list) => {
     <link rel="icon" href="${ICON}" />
     <link rel="stylesheet" href="../family.css" />
     <link rel="stylesheet" href="../kamon.css" />
-    ${menuHead("../")}
     <link rel="stylesheet" href="../coverage.css" />
   </head>
   <body>
@@ -406,7 +404,7 @@ const coveragePage = (list) => {
     </main>
     <script type="application/json" id="coverage-data">${data}</script>
     <script>${FAMILY_SCRIPT}</script>
-    <script>${MENU_SCRIPT}</script>
+    ${partsScript("../")}
     <script type="module" src="../coverage.js"></script>
   </body>
 </html>
@@ -438,7 +436,6 @@ const searchPage = `<!doctype html>
     <link rel="icon" href="${ICON}" />
     <link rel="stylesheet" href="family.css" />
     <link rel="stylesheet" href="search.css" />
-    ${menuHead("")}
   </head>
   <body>
     <main>
@@ -461,7 +458,7 @@ const searchPage = `<!doctype html>
       ${familyFooter({ id })}
     </main>
     <script>${FAMILY_SCRIPT}</script>
-    <script>${MENU_SCRIPT}</script>
+    ${partsScript("")}
     <script type="module" src="./search.js"></script>
   </body>
 </html>
@@ -487,7 +484,6 @@ const buildPage = () => {
     <link rel="icon" href="${ICON}" />
     <link rel="stylesheet" href="../family.css" />
     <link rel="stylesheet" href="../kamon.css" />
-    ${menuHead("../")}
     <link rel="stylesheet" href="../build.css" />
   </head>
   <body>
@@ -535,7 +531,7 @@ const buildPage = () => {
       ${familyFooter({ id })}
     </main>
     <script>${FAMILY_SCRIPT}</script>
-    <script>${MENU_SCRIPT}</script>
+    ${partsScript("../")}
     <script type="module" src="../build.js"></script>
   </body>
 </html>
@@ -582,7 +578,7 @@ import construction from "@johnmorrisdotca/kamon-crests/steps/mitsuba-aoi";</pre
 writeFileSync("site/api.css", API_CSS);
 // The reference page says the pages' names and the Menu's words as the demo does.
 const apiWords = Object.fromEntries(["en", "ja"].map((lang) => [lang, { ...API_WORDS[lang], ...Object.fromEntries(NAV_KEYS.map((key) => [key, WORDS[lang][key]])) }]));
-writeFileSync("site/api.html", apiPage({ id, name: "Kamon Crests", icon: ICON, api, header: siteHeader({ id, page: "api", base: "" }), head: menuHead(""), script: MENU_SCRIPT, words: apiWords }));
+writeFileSync("site/api.html", apiPage({ id, name: "Kamon Crests", icon: ICON, api, header: siteHeader({ id, page: "api", base: "" }), words: apiWords }));
 // GitHub Pages lets a browser keep a file for ten minutes, so the page of a new build could run the script of the last one. Every
 // local script and stylesheet address says which build it is from, in the pages and in each module's own imports (every import
 // of a module the same, or it would be loaded twice): the commit on Pages, the version in a build made by hand.
