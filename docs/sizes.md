@@ -11,12 +11,12 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `mitsuba-aoi` | 11356 | leaves of many small cells between their veins: many arcs |
 | `mitsu-tsuru-aoi` | 11841 | leaves of many small cells between their veins: many arcs |
 | `mitsu-tsuru-aoi-maru` | 10211 | leaves of many small cells between their veins: many arcs |
-| `mitsu-wari-tachi-aoi` | 17033 | leaves of many small cells between their veins: many arcs |
+| `mitsu-wari-tachi-aoi` | 14145 | leaves of many small cells between their veins: many arcs |
 | `aoi-guruma` | 17394 | leaves of many small cells between their veins: many arcs |
 | `mutsu-aoi-guruma` | 16746 | leaves of many small cells between their veins: many arcs |
 | `maru-ni-mitsuba-aoi` | 11599 | leaves of many small cells between their veins: many arcs |
 | `tachi-aoi` | 9719 | leaves of many small cells between their veins: many arcs |
-| `maru-ni-tachi-aoi` | 11658 | leaves of many small cells between their veins: many arcs |
+| `maru-ni-tachi-aoi` | 10305 | leaves of many small cells between their veins: many arcs |
 | `itowa-ni-itsutsu-ura-aoi` | 6417 | leaves of many small cells between their veins: many arcs |
 | `ken-mitsu-aoi` | 12063 | leaves of many small cells between their veins: many arcs |
 | `awa-no-maru` | 6715 | many fine details |

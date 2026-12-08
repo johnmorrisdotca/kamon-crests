@@ -18,6 +18,20 @@ All notable changes to this project are written here. The format follows
 
 - **三つ三味駒 (`mitsu-shamigoma`) is redrawn from frame 33** of the 1892 crest book. The lower pair meets at the foot, with a broad pointed opening between the two bridges.
 
+## [1.17.0] - 2026-12-08
+
+### Changed
+
+- **三階菱 (`sangai-bishi`) is redrawn from the book's three-storey lozenges.** The book has no cell for it alone; it is now one of the three of 三ッもり三がいひし (frame 43, left page, fourth row, first column from the right), each number the mean of the three. The lowest storey is only a little wider than the middle one, as the book draws it, and each lozenge's corners are struck with circles on its own level line and the upright line. Before, its storeys were measured from present-day pictures. It stays a variant.
+
+- **三つ割り立ち葵 (`mitsu-wari-tachi-aoi`) is redrawn from its own cell** in frame 36 of the 1892 crest book (三ッワリ立葵, left page, second row, fourth column from the right). The leaves, stalks, branches and clipped half leaves now stand where the cell has them, the three leaf tips meeting at the centre, and the leaf is the hollyhock family's book leaf: round lobes, a bud, a curl each side and pointed blades. Before, the layout was loose and the leaf was the one measured from a present-day picture.
+
+- **祇園守 (`gion-mamori`) is redrawn from its own cell** in frame 31 of the 1892 crest book (ぎおんまもり, left page, third row, third column from the right). The ring, the scrolls with their round faces and knobs, the bands, the leaf and the cloud now take every proportion from the cell, the cloud's scalloped edge stands out a little beyond the crest's circle with two open curls in the recess on its level line, the left band ends in a sharp point and the top band's tail in a sharp notch, as the book draws them. Before, the proportions followed a present-day picture.
+
+- **Two cells of the 1892 book's index are read:** frame 36, right page, fourth row, fourth column from the right, as 丸ニ左りはなれ葵, and frame 45, right page, fourth row, first column from the right, as 楓きり. Both leave the list of names not read, and the Book tab no longer shows them as held.
+
+- **丸に立ち葵 (`maru-ni-tachi-aoi`) is now 立ち葵 from its own cell, in the ring.** The standing hollyhock drawn from frame 36 (立あふひ) is made smaller and set in the package's medium ring, the corners of its foot at the ring's white. It was a separate drawing measured from a present-day picture. It stays a variant: the book's ringed 丸ニ左りはなれ葵 is another crest, its left branch parted from the stem.
+
 ## [1.16.0] - 2026-12-08
 
 ### Added
@@ -1859,7 +1873,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.16.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.17.0...HEAD
+[1.17.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.16.0...v1.17.0
 [1.16.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.15.0...v1.16.0
 [1.15.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.14.0...v1.15.0
 [1.14.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.13.0...v1.14.0
