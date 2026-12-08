@@ -2,7 +2,7 @@
 // groups the frame variants and nothing else; the card's row of variants; a family's name finds the family first; the Coverage page's order.
 import { expect, test } from "@playwright/test";
 
-import { settleCard } from "./card-ready.mjs";
+import { closeButton, settleCard, showTab } from "./card-ready.mjs";
 
 import { MANIFEST } from "../dist/manifest.js";
 
@@ -102,13 +102,15 @@ test("opens the card with a row of the family's crests, the current one marked, 
   await page.goto("/?open=sagari-fuji");
   await settleCard(page);
   await expect(page.getByTestId("detail")).toBeVisible();
+  await showTab(page, /^Variants/);
   const row = page.getByTestId("variants");
   await expect(page.getByTestId("variants-block")).toBeVisible();
-  await expect(page.getByTestId("variants-block").getByRole("heading", { name: "Variants" })).toBeVisible();
+  await expect(page.getByTestId("detail").getByRole("tab", { name: /^Variants/ })).toHaveAttribute("aria-selected", "true");
   expect(await row.locator("button").evaluateAll((tiles) => tiles.map((tile) => tile.dataset.id))).toEqual(MANIFEST.filter((record) => record.family === "fuji").map((record) => record.id));
   await expect(page.getByTestId("variant-sagari-fuji")).toHaveAttribute("aria-current", "true");
   await expect(page.getByTestId("variant-maru-ni-sagari-fuji")).not.toHaveAttribute("aria-current", "true");
-  await expect(page.getByTestId("detail-family")).toHaveText(/^No\. \d+ · Wisteria · 藤（ふじ）$/);
+  await expect(page.getByTestId("detail-other")).toContainText(/No\. \d+$/);
+  await expect(page.getByTestId("detail-family")).toHaveText("Wisteria · 藤（ふじ）");
   await expect(row.locator("kamon-crest svg").first()).toBeVisible();
   await page.getByTestId("variant-maru-ni-sagari-fuji").click();
   await settleCard(page);
@@ -119,14 +121,15 @@ test("opens the card with a row of the family's crests, the current one marked, 
   await expect(page.getByTestId("variant-sagari-fuji")).not.toHaveAttribute("aria-current", "true");
   await expect(page.getByTestId("detail-crest")).toHaveAttribute("crest", "maru-ni-sagari-fuji");
   // A crest still being redrawn has no steps to play, and says so; one drawn by construction plays.
-  await expect(page.getByTestId("caption")).toContainText(/Step \d+ of \d+|Being redrawn/);
+  await expect(page.getByTestId("caption")).toContainText(/Step \d+ of \d+|Being redrawn|Finished/);
   // Pressing the current one does nothing; the card's controls still work after a switch.
   await page.getByTestId("variant-maru-ni-sagari-fuji").click();
   await expect(page.getByTestId("detail-title")).toHaveText("Hanging wisteria in a circle");
+  await showTab(page, "Draw");
   await page.getByTestId("card-parts").click();
   await expect(page.getByTestId("parts-row").getByRole("button", { name: /^Frame/ })).toBeVisible();
   // A crest that is alone in its family has no row to show.
-  await page.getByTestId("close").click();
+  await closeButton(page).click();
   const members = new Map();
   for (const record of MANIFEST) members.set(record.family, [...(members.get(record.family) ?? []), record.id]);
   const single = [...members.values()].find((ids) => ids.length === 1)[0];
@@ -135,40 +138,32 @@ test("opens the card with a row of the family's crests, the current one marked, 
   await expect(page.getByTestId("variants-block")).toBeHidden();
 });
 
-test("keeps a long row of variants on one line, the current one in view, its full names under it and its arrows moving it", async ({ page }) => {
+test("lays a long family out as a grid inside the card, the current one in view, its full names under it", async ({ page }) => {
   await page.goto("/?open=yae-muko-ume");
   await settleCard(page);
+  await showTab(page, /^Variants/);
   const row = page.getByTestId("variants");
   const family = MANIFEST.filter((record) => record.family === "ume");
   await expect(page.getByTestId("variants-count")).toHaveText(`${family.length} crests`);
-  // One row: every tile at the same height, the row scrolling sideways inside the card and never the card itself.
-  expect(new Set(await row.locator("button").evaluateAll((tiles) => tiles.map((tile) => tile.offsetTop))).size).toBe(1);
+  // Every tile inside the grid and the card, nothing scrolling sideways.
+  expect(await row.evaluate((node) => node.scrollWidth - node.clientWidth)).toBeLessThanOrEqual(0);
   expect(await page.getByTestId("detail").evaluate((node) => node.scrollWidth - node.clientWidth)).toBeLessThanOrEqual(0);
   const box = await row.boundingBox();
   const current = await page.getByTestId("variant-yae-muko-ume").boundingBox();
   expect(current.x).toBeGreaterThanOrEqual(box.x - 1);
   expect(current.x + current.width).toBeLessThanOrEqual(box.x + box.width + 1);
-  // A focused tile's whole name is said on the line under the row, which covers nothing; leaving it says what a press does.
+  // A focused tile's whole name is said on the line under the grid, which covers nothing; leaving it says what a press does.
   const other = family.find((record) => record.id !== "yae-muko-ume");
   await page.getByTestId(`variant-${other.id}`).focus();
   await expect(page.getByTestId("variants-name")).toHaveText(other.name.en);
   await page.getByTestId(`variant-${other.id}`).blur();
   await expect(page.getByTestId("variants-name")).toHaveText("Press one to show it.");
-  await expect(page.getByTestId("variants-on")).toHaveAccessibleName("Later variants");
-  await row.evaluate((node) => (node.scrollLeft = 0));
-  await expect(page.getByTestId("variants-back")).toBeDisabled();
-  await page.getByTestId("variants-on").click();
-  await expect.poll(() => row.evaluate((node) => node.scrollLeft)).toBeGreaterThan(0);
-  await expect(page.getByTestId("variants-back")).toBeEnabled();
-  // A family that fits needs no arrows.
-  await page.goto("/?open=sagari-fuji");
-  await settleCard(page);
-  const fits = await row.evaluate((node) => node.scrollWidth <= node.clientWidth + 1);
-  await expect(page.getByTestId("variants-back")).toBeVisible({ visible: !fits });
 });
 
 test("keeps the card's variants clear of its other controls, at a desk and on a phone", async ({ page }) => {
   await page.goto("/?open=sagari-fuji");
+  await settleCard(page);
+  await showTab(page, /^Variants/);
   await expect(page.getByTestId("variants-block")).toBeVisible();
   const clear = await page.locator("#detail").evaluate((card) => {
     const boxes = [...card.querySelectorAll("button, select, input, a[href]")].filter((node) => node.getClientRects().length > 0).map((node) => [node.dataset.id ?? node.id ?? node.textContent, node.getBoundingClientRect()]);

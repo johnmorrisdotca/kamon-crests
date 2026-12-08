@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-import { settleCard } from "./card-ready.mjs";
+import { closeButton, settleCard } from "./card-ready.mjs";
 
 test("opens Latest with the keyboard and keeps the chosen release in the URL", async ({ page }) => {
   await page.goto("/");
@@ -44,7 +44,7 @@ test("opens the regular crest card from a Latest row", async ({ page }) => {
   await expect(page.getByTestId("detail")).toBeVisible();
   await expect(page.getByTestId("detail-title")).toHaveText(name);
   await expect(page).toHaveURL(new RegExp(`tab=latest&open=${id}$`));
-  await page.getByTestId("close").click();
+  await closeButton(page).click();
   await expect(first).toBeFocused();
   await expect(page.getByTestId("latest-panel")).toBeVisible();
 });

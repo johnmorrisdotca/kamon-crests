@@ -2,6 +2,8 @@ import { readFileSync } from "node:fs";
 
 import { expect, test } from "@playwright/test";
 
+import { closeButton } from "./card-ready.mjs";
+
 import { WORDS } from "../demo/words.js";
 
 const variants = ["maru-ni-hidari-mitsu-tomoe", "hidari-mitsu-tomoe", "maru-ni-hidari-futatsu-tomoe"];
@@ -37,7 +39,7 @@ for (const lang of ["en", "ja"]) {
       await expect(add).toHaveText(words.shortlist_add);
       await add.click();
       await expect(add).toHaveText(words.shortlist_remove_this);
-      await page.getByTestId("close").click();
+      await closeButton(page).click();
     }
     await page.getByRole("tab", { name: words.tab_shortlist }).click();
     const cards = page.locator(".shortlist-card");

@@ -3,7 +3,7 @@ import fs from "node:fs";
 
 import { expect, test } from "@playwright/test";
 
-import { settleCard } from "./card-ready.mjs";
+import { closeButton, settleCard, settleDraw, showTab, startDrawing } from "./card-ready.mjs";
 
 import { MANIFEST } from "../dist/manifest.js";
 
@@ -73,7 +73,7 @@ test("opens a crest and starts drawing it step by step", async ({ page }) => {
   // A filtered catalogue keeps unrelated thumbnail loads out of the playback test.
   await page.goto("/?q=maru-ni-juji", { waitUntil: "domcontentloaded" });
   await page.getByTestId("tile-maru-ni-juji").click();
-  await settleCard(page);
+  await startDrawing(page);
   const crest = page.getByTestId("detail-crest");
   const caption = page.getByTestId("caption");
   const animation = crest.locator("svg > style:not([data-disc])");
@@ -113,12 +113,11 @@ test("finishes drawing a crest and draws it again on request", async ({ page }) 
 test("has the player on the card: pause and play, a step back and forward, a scrubber, and the step's caption while held", async ({ page }) => {
   await page.goto("/");
   await page.getByTestId("tile-mitsu-icho").click();
-  await settleCard(page);
+  await startDrawing(page);
   const crest = page.getByTestId("detail-crest");
   const player = page.getByTestId("player");
   // Beside Draw it, Loop, Guides and the speeds, there without being asked for.
   await expect(player).toBeVisible();
-  await expect(page.locator(".controls").getByTestId("player")).toHaveCount(1);
   await player.getByRole("button", { name: "Pause" }).click();
   await expect(player.getByRole("button", { name: "Play" })).toBeVisible();
   expect(await crest.evaluate((e) => e.paused)).toBe(true);
@@ -140,10 +139,10 @@ test("has the player on the card: pause and play, a step back and forward, a scr
   await expect(player.getByRole("button", { name: "Play" })).toBeVisible();
   await expect(page.getByTestId("scrub")).toHaveValue(String(total));
   // The same card, with the same player, from the Complexity tab.
-  await page.getByTestId("close").click();
+  await closeButton(page).click();
   await page.getByRole("tab", { name: "Complexity" }).click();
   await page.getByTestId("tile-janome").click();
-  await settleCard(page);
+  await startDrawing(page);
   await expect(player.getByRole("button", { name: "Pause" })).toBeVisible();
   await player.getByRole("button", { name: "Pause" }).click();
   await player.getByRole("button", { name: "Step forward" }).click();
@@ -157,7 +156,7 @@ const guideCount = (page) => page.getByTestId("detail-crest").locator("svg > pat
 test("explains a part and shows it alone", async ({ page }) => {
   await partsOpen(page);
   await page.goto("/?open=maru-ni-juji");
-  await settleCard(page);
+  await settleDraw(page);
   await expect(page.getByTestId("detail")).toBeVisible();
   const motif = page.getByTestId("parts-row").getByRole("button", { name: /Motif: Cross/ });
   await motif.click();
@@ -175,7 +174,7 @@ test("explains a part and shows it alone", async ({ page }) => {
 test("shows each part alone on a crest of one motif and no frame, where every chip once named the same shapes", async ({ page }) => {
   await partsOpen(page);
   await page.goto("/?open=mitsuba-aoi");
-  await settleCard(page);
+  await settleDraw(page);
   await expect(page.getByTestId("detail")).toBeVisible();
   const chip = (name) => page.getByTestId("parts-row").getByRole("button", { name });
   // The card draws a moment after it opens: wait for the crest before counting its shapes, or a slow phone reads none.
@@ -207,7 +206,7 @@ test("shows each part alone on a crest of one motif and no frame, where every ch
 test("a part's chip is a button that Enter and Space toggle, and Esc shows the whole crest before it closes the panel", async ({ page }) => {
   await partsOpen(page);
   await page.goto("/?open=maru-ni-juji");
-  await settleCard(page);
+  await settleDraw(page);
   const frame = page.getByTestId("parts-row").getByRole("button", { name: /^Frame/ });
   await expect(page.getByTestId("part-actions")).toBeHidden();
   await frame.focus();
@@ -230,7 +229,7 @@ test("a part's chip is a button that Enter and Space toggle, and Esc shows the w
 test("draws one part alone: only its steps, and stepping keeps the rest of the crest faint", async ({ page }) => {
   await partsOpen(page);
   await page.goto("/?open=maru-ni-juji");
-  await settleCard(page);
+  await settleDraw(page);
   const crest = page.getByTestId("detail-crest");
   await page.getByTestId("parts-row").getByRole("button", { name: /Motif: Cross/ }).click();
   await expect.poll(() => strengths(page)).toEqual(["0.12", "1"]);
@@ -258,7 +257,7 @@ test("draws one part alone: only its steps, and stepping keeps the rest of the c
 
 test("keeps the parts under a Parts button: closed to begin with, opened by a press, and kept as it was left", async ({ page }) => {
   await page.goto("/?open=maru-ni-mitsuba-aoi");
-  await settleCard(page);
+  await settleDraw(page);
   await expect(page.getByTestId("detail")).toBeVisible();
   const toggle = page.getByTestId("card-parts");
   await expect(toggle).toHaveText("Parts");
@@ -268,6 +267,7 @@ test("keeps the parts under a Parts button: closed to begin with, opened by a pr
   await expect(page.getByTestId("parts-row")).toBeHidden();
   await expect(page.getByTestId("part-about")).toBeHidden();
   // The keyboard reaches it and shows where it is.
+  await page.keyboard.press("Shift");
   await toggle.focus();
   expect(await toggle.evaluate((node) => getComputedStyle(node).outlineStyle)).not.toBe("none");
   await page.keyboard.press("Enter");
@@ -276,12 +276,12 @@ test("keeps the parts under a Parts button: closed to begin with, opened by a pr
   await expect(page.getByTestId("part-about")).toContainText("Press a part");
   // Kept as it was left, on this device.
   await page.goto("/?open=maru-ni-mitsuba-aoi");
-  await settleCard(page);
+  await settleDraw(page);
   await expect(page.getByTestId("card-parts")).toHaveAttribute("aria-expanded", "true");
   await expect(page.getByTestId("parts-row")).toBeVisible();
   await page.getByTestId("card-parts").click();
   await page.goto("/?open=maru-ni-mitsuba-aoi");
-  await settleCard(page);
+  await settleDraw(page);
   await expect(page.getByTestId("card-parts")).toHaveAttribute("aria-expanded", "false");
   await expect(page.getByTestId("parts-row")).toBeHidden();
 });
@@ -297,7 +297,7 @@ test("opens the Parts panel for a part named in the address, and for a part pres
   await expect(page.getByTestId("part-about")).toBeVisible();
   await expect(page.getByTestId("more-part")).toBeVisible();
   // Closing the panel puts the whole crest back, so no part stays shown alone behind a closed panel.
-  await settleCard(page);
+  await settleDraw(page);
   await page.getByTestId("card-parts").click();
   await expect(page.getByTestId("card-parts")).toHaveAttribute("aria-expanded", "false");
   await expect(pressedChip).toHaveCount(0);
@@ -316,7 +316,7 @@ test("opens the Parts panel for a part named in the address, and for a part pres
 test("finds more crests with a part from its chip", async ({ page }) => {
   await partsOpen(page);
   await page.goto("/?open=mitsuba-aoi");
-  await settleCard(page);
+  await settleDraw(page);
   await page.getByTestId("parts-row").getByRole("button", { name: /^Motif/ }).click();
   await expect(page.getByTestId("more-part")).toHaveText("More crests with this part");
   await expect(page.getByTestId("more-part")).toHaveAttribute("href", "?kind=plant&motif=hollyhock");
@@ -329,7 +329,7 @@ test("finds more crests with a part from its chip", async ({ page }) => {
   expect(ids[0]).toBe("mitsuba-aoi");
   expect(ids).toContain("maru-ni-mitsuba-aoi");
   await page.getByTestId("tile-maru-ni-mitsuba-aoi").click();
-  await settleCard(page);
+  await settleDraw(page);
   await page.getByTestId("parts-row").getByRole("button", { name: /^Count/ }).click();
   await expect(page.getByTestId("more-part")).toHaveAttribute("href", "?count=3");
   await page.getByTestId("parts-row").getByRole("button", { name: /^Frame/ }).click();
@@ -382,11 +382,11 @@ test("switches to Japanese and back, naming crests and parts in each", async ({ 
   await expect(page.getByTestId("tile-mitsuba-aoi")).toContainText("三つ葉葵");
   await expect(page.getByTestId("count")).toContainText("件");
   await page.getByTestId("tile-mitsuba-aoi").click();
-  await settleCard(page);
-  await expect(page.getByTestId("detail-title")).toHaveText("三つ葉葵");
+  await settleDraw(page);
+  await expect(page.getByTestId("detail-title")).toContainText("三つ葉葵");
   await expect(page.getByTestId("parts-row")).toContainText("図柄: 葵");
   await expect(page.getByTestId("construction-note")).toHaveText(/[ぁ-んァ-ヶ一-龠]。$/);
-  await page.getByTestId("close").click();
+  await closeButton(page).click();
   await page.goto("/?lang=en");
   await expect(page.getByTestId("tile-mitsuba-aoi")).toContainText("Three hollyhock leaves");
 });
@@ -401,19 +401,19 @@ test("keeps the choices in the address", async ({ page }) => {
 
 test("says a crest's counts on its card, in English and in Japanese", async ({ page }) => {
   await page.goto("/?q=janome&open=janome", { waitUntil: "domcontentloaded" });
-  await settleCard(page);
+  await settleDraw(page);
   // Each fact is a label over its value, read here as "label value".
   const facts = () => page.getByTestId("stats").locator(".fact").evaluateAll((nodes) => nodes.map((node) => `${node.querySelector("dt").textContent} ${node.querySelector("dd").textContent}`).join(" | "));
   await expect.poll(facts).toBe("Complexity 29 · Simple | Circles 2 | Ruled lines 0 | Arcs 2 | Steps 8 | Compass widths 2 | Fills 1 | Symmetry any turn, mirror");
   await page.goto("/?lang=ja&q=mitsuba-aoi&open=mitsuba-aoi", { waitUntil: "domcontentloaded" });
-  await settleCard(page);
+  await settleDraw(page);
   await expect.poll(facts).toMatch(/^複雑さ 82・達人 \| 円 \d+ \| 直線 \d+ \| 弧 \d+ \| 手順 \d+ \| コンパス幅 \d+種 \| 塗り 9 \| 対称 3回対称・線対称$/);
 });
 
 test("the Centres, Widths and Fill switches: dots and numbers on the underdrawing, line art with the fill off, kept for the session, and the downloads follow", async ({ page }) => {
   await options(page);
   await page.goto("/?open=katabami");
-  await settleCard(page);
+  await settleDraw(page);
   const crest = page.getByTestId("detail-crest");
   await expect(crest.locator("svg")).toHaveCount(1);
   for (const name of ["centres", "widths", "fill", "compass-arm"]) await expect(page.getByTestId(name)).toHaveAttribute("aria-pressed", "true");
@@ -447,6 +447,7 @@ test("the Centres, Widths and Fill switches: dots and numbers on the underdrawin
   await crest.evaluate((e) => e.step(999));
   const fills = () => crest.locator("svg path").evaluateAll((paths) => [...new Set(paths.map((p) => getComputedStyle(p).fill))]);
   expect(await fills()).toEqual(["none"]);
+  await showTab(page, "Use");
   const [download] = await Promise.all([page.waitForEvent("download"), page.getByTestId("download-svg").click()]);
   const saved = fs.readFileSync(await download.path(), "utf8");
   // A file for drawing programs: the colour is written in (Illustrator does not read currentColor), and it has a printed size.
@@ -455,11 +456,12 @@ test("the Centres, Widths and Fill switches: dots and numbers on the underdrawin
   expect(saved).toContain('width="100mm" height="100mm"');
   expect(saved).not.toMatch(/<path d="/);
   // Played, it is traced and never filled; and the choice is still there after the page is loaded again.
+  await showTab(page, "Draw");
   await page.getByTestId("draw").click();
   await expect(crest.locator("svg style")).toHaveCount(1);
   expect(await fills()).toEqual(["none"]);
   await page.reload();
-  await settleCard(page);
+  await settleDraw(page);
   await expect(page.getByTestId("fill")).toHaveAttribute("aria-pressed", "false");
   await expect(page.getByTestId("centres")).toHaveAttribute("aria-pressed", "false");
   await expect(page.getByTestId("detail-crest")).toHaveAttribute("fill", "off");
@@ -467,28 +469,25 @@ test("the Centres, Widths and Fill switches: dots and numbers on the underdrawin
   await expect(page.getByTestId("detail-crest")).not.toHaveAttribute("fill", "off");
 });
 
-test("the Widths key switch: a ruler beside the drawing with the width the compass is set to marked bold, off with the switch, and kept for the session", async ({ page }) => {
+test("the Widths key switch: a ruler below the drawing with the width the compass is set to marked bold, off with the switch, and kept for the session", async ({ page }) => {
   await options(page);
-  // The key stands beside a small drawing at a desk (it goes below a medium or large one, which fills the column).
-  await page.addInitScript(() => window.sessionStorage.setItem("kamon-view", "s"));
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto("/?open=izutsu");
-  await settleCard(page);
+  await settleDraw(page);
   const crest = page.getByTestId("detail-crest");
   const key = crest.locator("svg > g[font-size]");
   await expect(page.getByTestId("widths-key")).toHaveAttribute("aria-pressed", "true");
   await expect(page.getByTestId("widths-key")).toHaveText("Widths key");
   // The element has no key unless asked; the page asks for it.
-  await expect(crest).toHaveAttribute("widths-key", "on");
+  await expect(crest).toHaveAttribute("widths-key", "below");
   // Held on a step that strikes a circle: the key is a ruler, with the width the compass is set to marked in bold.
-  await expect(crest.locator("svg style")).toHaveCount(1);
   await expect(async () => {
     await crest.evaluate((e) => e.step(3));
     await expect(key).toHaveCount(1, { timeout: 1000 });
   }).toPass();
   await expect(key.locator('g[font-weight="bold"] text')).toHaveCount(1);
   expect(Number(await key.locator('g[font-weight="bold"] text').textContent())).toBeGreaterThan(0);
-  // The box is as wide as the crest's square and the key, and the crest keeps its size: the square is the same either way.
+  // The box is as tall as the crest's square and the key.
   const wide = await crest.locator("svg").boundingBox();
   const square = await crest.evaluate((e) => e.querySelector("svg path").getBoundingClientRect().width);
   await page.getByTestId("widths-key").click();
@@ -499,30 +498,30 @@ test("the Widths key switch: a ruler beside the drawing with the width the compa
     await expect(key).toHaveCount(0, { timeout: 1000 });
   }).toPass();
   const narrow = await crest.locator("svg").boundingBox();
-  // The ruler stands upright beside the crest: a narrow margin, so the crest stays near the middle.
-  expect(wide.width).toBeGreaterThan(narrow.width * 1.08);
-  expect(wide.width).toBeLessThan(narrow.width * 1.25);
-  expect(Math.round(narrow.height)).toBe(Math.round(wide.height));
-  expect(Math.abs((await crest.evaluate((e) => e.querySelector("svg path").getBoundingClientRect().width)) - square)).toBeLessThan(1);
+  // The ruler lies under the crest: a short margin, so the drawing is taller.
+  expect(wide.height).toBeGreaterThan(narrow.height * 1.03);
+  expect(wide.height).toBeLessThan(narrow.height * 1.4);
+  // The window's drawing area is fixed, so the key takes its room from the crest: the square is the larger without it.
+  expect(await crest.evaluate((e) => e.querySelector("svg path").getBoundingClientRect().width)).toBeGreaterThanOrEqual(square);
   // Kept for the session, and on again with the next press.
   await page.reload();
-  await settleCard(page);
+  await settleDraw(page);
   const widthsKey = page.getByTestId("widths-key");
   await expect(widthsKey).toHaveAttribute("aria-pressed", "false");
   await widthsKey.click();
   await expect(widthsKey).toHaveAttribute("aria-pressed", "true");
-  await expect(crest).toHaveAttribute("widths-key", "on");
+  await expect(crest).toHaveAttribute("widths-key", "below");
 });
 
 test("a crest of many widths keeps one ruler: the drawing is no taller than the square and the ruler below it", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/?open=agehacho", { waitUntil: "domcontentloaded" });
   const crest = page.getByTestId("detail-crest");
-  await settleCard(page);
+  await settleDraw(page);
   await expect(page.getByTestId("widths-key")).toHaveAttribute("aria-pressed", "true");
   await expect(crest).toHaveAttribute("widths-key", "below");
   expect(await crest.evaluate((e) => e.step(3))).toBe(3);
-  await settleCard(page);
+  await settleDraw(page);
   await expect(crest.locator('svg > g[font-size] g[font-weight="bold"] text')).toHaveCount(1);
   const box = await crest.locator("svg").boundingBox();
   expect(box.height / box.width).toBeCloseTo(226 / 200, 2);
@@ -571,7 +570,7 @@ test("the Draw the ink and Every place in full switches: on and off as they shou
   await options(page);
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto("/?open=maru-ni-kikyo");
-  await settleCard(page);
+  await settleDraw(page);
   const crest = page.getByTestId("detail-crest");
   await expect(page.getByTestId("ink-draw")).toHaveAttribute("aria-pressed", "true");
   await expect(page.getByTestId("ink-draw")).toHaveText("Draw the ink");
@@ -592,7 +591,7 @@ test("the Draw the ink and Every place in full switches: on and off as they shou
   await expect(page.getByTestId("ink-draw")).toHaveAttribute("aria-pressed", "false");
   await expect(crest).not.toHaveAttribute("ink-draw", /./);
   await page.reload();
-  await settleCard(page);
+  await settleDraw(page);
   const fullBuild = page.getByTestId("full-build");
   const inkDraw = page.getByTestId("ink-draw");
   await expect(fullBuild).toHaveAttribute("aria-pressed", "true");
@@ -600,7 +599,7 @@ test("the Draw the ink and Every place in full switches: on and off as they shou
   await fullBuild.click();
   await expect(fullBuild).toHaveAttribute("aria-pressed", "false");
   await expect(crest).not.toHaveAttribute("full-build", "on");
-  await settleCard(page);
+  await settleDraw(page);
   await inkDraw.click();
   await expect(inkDraw).toHaveAttribute("aria-pressed", "true");
   await expect(crest).toHaveAttribute("ink-draw", "on");
@@ -610,7 +609,7 @@ test("a still crest's parts answer a tap: it shows that part alone, as its chip 
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto("/?open=maru-ni-mitsu-gashiwa", { waitUntil: "domcontentloaded" });
   const crest = page.getByTestId("detail-crest");
-  await settleCard(page);
+  await settleDraw(page);
   // Stop on the finished crest.
   const last = await crest.evaluate((e) => e.step(Infinity));
   await expect(page.locator("#scrub")).toHaveAttribute("max", String(last + 1));
@@ -619,7 +618,7 @@ test("a still crest's parts answer a tap: it shows that part alone, as its chip 
   await expect(pressedChip).toHaveCount(0);
   // Parts is closed to begin with; a tap on a leaf opens it, so the pressed chip and its words are in sight.
   await expect(page.getByTestId("card-parts-panel")).toBeHidden();
-  await settleCard(page);
+  await settleDraw(page);
   // A leaf: the motif's chip is pressed and its words show.
   const leaf = await crest.evaluate((e) => {
     const shapes = [...e.querySelectorAll("svg path[fill-rule], svg path:not([fill=\"none\"])")];
@@ -646,7 +645,7 @@ test("a still crest's parts answer a tap: it shows that part alone, as its chip 
 test("the keyboard drives the player, and a click on the playing crest pauses it", async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto("/?open=hira-yotsume");
-  await settleCard(page);
+  await startDrawing(page);
   const crest = page.getByTestId("detail-crest");
   await expect(crest.locator("svg style")).toHaveCount(1);
   const play = page.getByTestId("play-pause");
@@ -659,14 +658,14 @@ test("the keyboard drives the player, and a click on the playing crest pauses it
   await expect(play).toHaveAttribute("aria-label", "Pause");
   await page.keyboard.press(" ");
   await expect(play).toHaveAttribute("aria-label", "Play");
-  // End is the last step; Left steps back one; Right steps on one.
+  // End is the last step; the player's buttons step back and on one (the arrow keys go to the neighbouring crest).
   const caption = page.getByTestId("caption");
   const total = Number(await page.locator("#scrub").getAttribute("max"));
   await page.keyboard.press("End");
   await expect(caption).toHaveAttribute("data-step", String(total));
-  await page.keyboard.press("ArrowLeft");
+  await page.getByTestId("step-back").click();
   await expect(caption).toHaveAttribute("data-step", String(total - 1));
-  await page.keyboard.press("ArrowRight");
+  await page.getByTestId("step-forward").click();
   await expect(caption).toHaveAttribute("data-step", String(total));
   // Home draws from the start.
   await page.keyboard.press("Home");
@@ -676,7 +675,7 @@ test("the keyboard drives the player, and a click on the playing crest pauses it
 test("the drawing's numbers, like the buttons' words, cannot be selected", async ({ page }) => {
   await options(page);
   await page.goto("/?q=izutsu&open=izutsu", { waitUntil: "domcontentloaded" });
-  await settleCard(page);
+  await startDrawing(page);
   const crest = page.getByTestId("detail-crest");
   expect(await crest.locator("svg").evaluate((svg) => getComputedStyle(svg).userSelect || getComputedStyle(svg).webkitUserSelect)).toBe("none");
   expect(await page.getByTestId("guides").evaluate((button) => getComputedStyle(button).userSelect || getComputedStyle(button).webkitUserSelect)).toBe("none");
@@ -686,7 +685,7 @@ test("Invert cuts the crest out of a disc of its colour, keeps the ruler's colou
   await options(page);
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto("/?open=izutsu");
-  await settleCard(page);
+  await startDrawing(page);
   const crest = page.getByTestId("detail-crest");
   await expect(crest.locator("svg style")).toHaveCount(1);
   await expect(page.getByTestId("invert")).toHaveAttribute("aria-pressed", "false");
@@ -715,7 +714,7 @@ test("Invert cuts the crest out of a disc of its colour, keeps the ruler's colou
 test("Invert's disc ends at a ringed crest's ring, so no light rim shows outside it", async ({ page }) => {
   await options(page);
   await page.goto("/?open=maru-ni-tachi-aoi");
-  await settleCard(page);
+  await startDrawing(page);
   const crest = page.getByTestId("detail-crest");
   await expect(crest.locator("svg style")).toHaveCount(1);
   await page.getByTestId("invert").click();
@@ -736,7 +735,7 @@ test("Invert, on or off, mid-drawing or finished, leaves the drawing where it is
   await options(page);
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto("/?open=izutsu");
-  await settleCard(page);
+  await startDrawing(page);
   const crest = page.getByTestId("detail-crest");
   await expect(crest.locator("svg style")).toHaveCount(1);
   // How far in the drawing's animations are: the least of them, since a part that starts again starts at 0.
@@ -755,7 +754,7 @@ test("speed, guides and loop take the drawing on from where it is, never back to
   await options(page);
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto("/?open=juroku-yae-giku");
-  await settleCard(page);
+  await startDrawing(page);
   const crest = page.getByTestId("detail-crest");
   await expect(crest.locator("svg style")).toHaveCount(1);
   const caption = page.getByTestId("caption");

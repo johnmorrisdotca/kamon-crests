@@ -144,62 +144,43 @@ const shortlistPanel = `<section class="fam-panel shortlist" id="shortlist-panel
       ${exportPanel("shortlist-")}
     </section>`;
 
-const dialog = `<dialog id="detail" class="detail" data-testid="detail" aria-labelledby="detail-title">
-      <form method="dialog" class="detail-close"><button type="submit" class="fam-button" data-testid="close" data-say="close"></button></form>
-      <header class="detail-head">
-        <h2 id="detail-title" data-testid="detail-title"></h2>
-        <p class="detail-other" id="detail-other" data-testid="detail-other"></p>
-        <p class="detail-family" id="detail-family" data-testid="detail-family"></p>
-      </header>
-      <div class="fam-actions">
-        <button type="button" class="fam-button" id="detail-shortlist"></button>
-        <button type="button" class="fam-button" id="detail-view-shortlist"></button>
-      </div>
-      <p class="fam-fine export-status" id="detail-shortlist-status" role="status"></p>
-      <div class="facts" id="stats" data-testid="stats"></div>
-      <div class="detail-source">
-        <p class="detail-origin" id="detail-origin" data-testid="detail-origin" hidden></p>
-        <p class="detail-book" id="detail-book" data-testid="detail-book" hidden></p>
-        <p class="detail-by" id="detail-by" data-testid="detail-by" hidden></p>
-      </div>
-      <section class="variants" id="variants-block" data-testid="variants-block" aria-labelledby="variants-title" hidden>
-        <div class="variants-head">
-          <h3 id="variants-title" data-say="variants"></h3>
-          <span class="variants-count" id="variants-count" data-testid="variants-count"></span>
-          <div class="variants-nav" id="variants-nav">
-            <button type="button" class="fam-button" id="variants-back" data-testid="variants-back" data-say-label="variants_back"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5L5.5 8l4.5 4.5"/></svg></button>
-            <button type="button" class="fam-button" id="variants-on" data-testid="variants-on" data-say-label="variants_on"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5L10.5 8 6 12.5"/></svg></button>
-          </div>
-        </div>
-        <div class="variants-row" id="variants" data-testid="variants" role="group" aria-labelledby="variants-title"></div>
-        <p class="variants-name" id="variants-name" data-testid="variants-name" aria-hidden="true"></p>
-      </section>
-      <section class="similar" id="similar-section" data-testid="similar" aria-labelledby="similar-title">
-        <div class="similar-head">
-          <h3 id="similar-title" tabindex="-1" data-say="similar_link"></h3>
-          <div class="fam-seg similar-modes" id="similar-modes" role="group" data-say-label="similar_by">${["all", "shape", "motif", "frame", "arrangement"].map((mode) => `<button type="button" data-mode="${mode}" aria-pressed="${mode === "all"}" data-say="similar_${mode}"></button>`).join("")}</div>
-          <div class="variants-nav" id="similar-nav">
-            <button type="button" class="fam-button" id="similar-back" data-testid="similar-back" data-say-label="similar_back"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5L5.5 8l4.5 4.5"/></svg></button>
-            <button type="button" class="fam-button" id="similar-on" data-testid="similar-on" data-say-label="similar_on"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5L10.5 8 6 12.5"/></svg></button>
-          </div>
-        </div>
-        <div class="similar-body">
-          <p id="similar-status" class="fam-fine" role="status"></p>
-          <ol class="similar-row" id="similar-list" data-testid="similar-list"></ol>
-        </div>
-      </section>
-      <div class="stage">
-        <div class="stage-view">
-          <div class="stage-pic"><kamon-crest id="detail-crest" data-testid="detail-crest" animate replay="off" loading="eager"></kamon-crest></div>
-          <div class="fam-actions">
-            <div class="fam-seg" id="view" data-testid="view" role="group" data-say-label="view_size">${["s", "m", "l"].map((size) => `<button type="button" data-value="${size}" aria-pressed="false">${size.toUpperCase()}</button>`).join("")}</div>
-            <button type="button" class="fam-button" id="full" data-testid="full" aria-pressed="false" data-say="full_screen"></button>
-          </div>
-        </div>
-        <div class="controls">
-          <p class="caption" id="caption" data-testid="caption" aria-live="polite"></p>
-          ${playerMarkup()}
+const dialog = `<kazoku-detail-view id="detail" class="detail" data-testid="detail" has-prev has-next>
+      <div slot="subject" class="stage-pic"><kamon-crest id="detail-crest" data-testid="detail-crest" animate replay="off" loading="eager"></kamon-crest></div>
+      <div slot="player" class="detail-player" id="detail-player" data-testid="detail-player">
+        <p class="caption" id="caption" data-testid="caption" aria-live="polite"></p>
+        ${playerMarkup()}
+        <div class="player-more">
           ${speedMarkup()}
+          <button type="button" class="fam-button" id="guides" data-testid="guides" aria-pressed="true" data-say="guides"></button>
+        </div>
+      </div>
+      <h2 slot="title" id="detail-title" data-testid="detail-title"></h2>
+      <p slot="subtitle" class="detail-other" id="detail-other" data-testid="detail-other"></p>
+      <span slot="badge" class="detail-badge" id="detail-badge" data-testid="detail-badge" hidden></span>
+      <section slot="tab" id="detail-about" data-tab="about" data-testid="tab-about" data-label="About" data-label-ja="概要">
+        <p class="detail-facts" id="detail-facts" data-testid="detail-facts"></p>
+        <div class="fam-actions">
+          <button type="button" class="fam-button" id="detail-shortlist"></button>
+          <button type="button" class="fam-button" id="detail-view-shortlist"></button>
+        </div>
+        <p class="fam-fine export-status" id="detail-shortlist-status" role="status"></p>
+        <div class="detail-source">
+          <p class="detail-origin" id="detail-origin" data-testid="detail-origin" hidden></p>
+          <p class="detail-book" id="detail-book" data-testid="detail-book" hidden></p>
+          <p class="detail-by" id="detail-by" data-testid="detail-by" hidden></p>
+        </div>
+        <p class="detail-family" id="detail-family" data-testid="detail-family"></p>
+        <h3 data-say="construction"></h3>
+        <p id="construction-note" data-testid="construction-note"></p>
+        <p id="crest-note" class="fam-fine" data-testid="crest-note" hidden></p>
+        <h3 data-say="families"></h3>
+        <ul class="plain" id="families" data-testid="families"></ul>
+        <h3 data-say="used_by"></h3>
+        <ul class="users" id="used-by" data-testid="used-by"></ul>
+        <p class="fam-fine" data-say="used_note"></p>
+      </section>
+      <section slot="tab" id="detail-draw" data-tab="draw" data-testid="tab-draw" data-label="Draw" data-label-ja="描く">
+        <div class="controls">
           <div class="card-folds" id="card-folds" data-testid="card-folds">
             <div class="fold-buttons">
               <button type="button" class="fam-button" id="options" data-testid="options" aria-expanded="false" aria-controls="options-panel"><span data-say="options"></span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 6l4.5 4.5L12.5 6"/></svg></button>
@@ -208,7 +189,6 @@ const dialog = `<dialog id="detail" class="detail" data-testid="detail" aria-lab
             <div class="fold-panel" id="options-panel" data-testid="options-panel" role="group" data-say-label="options" hidden>
               <div id="colours" data-testid="colours-host"></div>
               <div class="fam-actions" id="options-switches" data-testid="options-switches">
-                <button type="button" class="fam-button" id="guides" data-testid="guides" aria-pressed="true" data-say="guides"></button>
                 <button type="button" class="fam-button" id="centres" data-testid="centres" aria-pressed="true" data-say="centres"></button>
                 <button type="button" class="fam-button" id="widths" data-testid="widths" aria-pressed="true" data-say="widths"></button>
                 <button type="button" class="fam-button" id="fill" data-testid="fill" aria-pressed="true" data-say="fill"></button>
@@ -229,24 +209,34 @@ const dialog = `<dialog id="detail" class="detail" data-testid="detail" aria-lab
               </div>
             </div>
           </div>
-          <h3 data-say="construction"></h3>
-          <p id="construction-note" data-testid="construction-note"></p>
-          <p id="crest-note" class="fam-fine" data-testid="crest-note" hidden></p>
         </div>
-      </div>
-      <h3 data-say="families"></h3>
-      <ul class="plain" id="families" data-testid="families"></ul>
-      <h3 data-say="used_by"></h3>
-      <ul class="users" id="used-by" data-testid="used-by"></ul>
-      <p class="fam-fine" data-say="used_note"></p>
-      <h3 data-say="use_title"></h3>
-      <div class="embed" id="embed" data-testid="embed"></div>
-      <div class="fam-actions downloads">
-        <button type="button" class="fam-button" id="embed-copy" data-testid="embed-copy" data-say="copy_embed"></button>
-      </div>
-      <p class="fam-fine export-status" id="copied" data-testid="copied" role="status"></p>
-      ${exportPanel("", "100")}
-    </dialog>`;
+        <div class="facts" id="stats" data-testid="stats"></div>
+      </section>
+      <section slot="tab" id="variants-block" data-tab="variants" data-testid="variants-block" data-label="Variants" data-label-ja="バリエーション" data-off>
+        <p class="variants-count" id="variants-count" data-testid="variants-count"></p>
+        <div class="variants-row" id="variants" data-testid="variants" role="group" data-say-label="variants"></div>
+        <p class="variants-name" id="variants-name" data-testid="variants-name" aria-hidden="true"></p>
+      </section>
+      <section slot="tab" id="similar-section" data-tab="similar" data-testid="similar" data-label="Similar crests" data-label-ja="似ている家紋">
+        <div class="similar-head">
+          <h3 id="similar-title" tabindex="-1" data-say="similar_link"></h3>
+          <div class="fam-seg similar-modes" id="similar-modes" role="group" data-say-label="similar_by">${["all", "shape", "motif", "frame", "arrangement"].map((mode) => `<button type="button" data-mode="${mode}" aria-pressed="${mode === "all"}" data-say="similar_${mode}"></button>`).join("")}</div>
+        </div>
+        <div class="similar-body">
+          <p id="similar-status" class="fam-fine" role="status"></p>
+          <ol class="similar-row" id="similar-list" data-testid="similar-list"></ol>
+        </div>
+      </section>
+      <section slot="tab" id="detail-use" data-tab="use" data-testid="tab-use" data-label="Use" data-label-ja="使う">
+        <h3 data-say="use_title"></h3>
+        <div class="embed" id="embed" data-testid="embed"></div>
+        <div class="fam-actions downloads">
+          <button type="button" class="fam-button" id="embed-copy" data-testid="embed-copy" data-say="copy_embed"></button>
+        </div>
+        <p class="fam-fine export-status" id="copied" data-testid="copied" role="status"></p>
+        ${exportPanel("", "100")}
+      </section>
+    </kazoku-detail-view>`;
 
 const uses = [
   `import crest from "@johnmorrisdotca/kamon-crests/crests/mitsuba-aoi";  // one crest, one module`,
@@ -555,6 +545,19 @@ const buildPage = () => {
 rmSync("site", { recursive: true, force: true });
 mkdirSync("site", { recursive: true });
 cpSync("demo", "site", { recursive: true });
+// The shared detail view, from the installed kazoku-ui (KAZOKU_UI_DIST names another build): only the files it imports are copied.
+const kazokuDist = process.env.KAZOKU_UI_DIST ?? "node_modules/@johnmorrisdotca/kazoku-ui/dist";
+const kazokuFiles = new Set();
+const collectKazoku = (file) => {
+  if (kazokuFiles.has(file)) return;
+  kazokuFiles.add(file);
+  for (const [, , , target] of readFileSync(join(kazokuDist, file), "utf8").matchAll(/(\bfrom\s*|\bimport\s*\(?\s*)(["'])(\.\.?\/[^"']+\.js)\2/g)) collectKazoku(join(file, "..", target).replaceAll("\\", "/"));
+};
+collectKazoku("detail-view/define.js");
+for (const file of kazokuFiles) {
+  mkdirSync(join("site/kazoku-ui", file, ".."), { recursive: true });
+  cpSync(join(kazokuDist, file), join("site/kazoku-ui", file));
+}
 // The page imports the ESM build and shows the SVG files; the type declarations are left out.
 cpSync("dist", "site/dist", { recursive: true, filter: (source) => !/\.d\.ts$/.test(source) });
 writeFileSync("site/index.html", page(shortlistArchive(revisionHistory, "site/archive")));
