@@ -41,7 +41,7 @@ The code of this package is under the MIT licence (see [LICENSE](LICENSE)). So i
 | `mamuki-cho` | 34 | right page, third row, second column from the right: 真むきてふ |
 | `mokko-ni-agehacho` | 28 | right page, fourth row, third column from the right: うりニあげは蝶 |
 | The crests' drawings | Each geometric crest's traditional construction (割付), struck with circles, arcs and lines, written as code in `scripts/crests/` | MIT, this package's own |
-| The leaf and flower crests listed below | Vectorised from a public-domain Meiji crest book at the National Diet Library, cleaned and made symmetric, stored as paths in `scripts/crests/traced/` | The book is public domain; the cleaned paths are MIT, this package's own |
+| The organic crests listed below | Vectorised from a public-domain Meiji crest book at the National Diet Library, cleaned and regularised where symmetric, stored as paths in `scripts/crests/traced/` | The book is public domain; the cleaned paths are MIT, this package's own |
 | The parts vocabulary (frames, motifs, arrangements, turns), in English and Japanese | Written for this package | MIT |
 | The crests' names, readings and the houses that bore them | Public historical facts, recorded in this package's own words | MIT |
 | The present-day users | The public pages named below and in the records, each with the day it was read | Facts, cited |
@@ -50,14 +50,15 @@ The code of this package is under the MIT licence (see [LICENSE](LICENSE)). So i
 ## The designs belong to no one; the drawings are this package's own
 
 A family crest is a design centuries old. No one owns the design, and a design is not a drawing: each maker draws it afresh from
-its rules, and each drawing is its maker's. The geometric crests in this package are drawn from their construction. The leaf and
-flower crests in the table below are vectorised from one crest book whose protection has expired: its outline drawings were filled,
-traced to curves, cleaned of print noise and ink spread, and one half (or one leaf) was kept and mirrored or turned exactly. No scan,
-crop or picture of the book is in the package or the repository: only the paths drawn from it, and this citation. Nothing is taken
+its rules, and each drawing is its maker's. The geometric crests in this package are drawn from their construction. The organic
+crests in the table below were vectorised from a crest book whose protection has expired. Outlines were cleaned of print noise
+and ink spread. Symmetric parts were mirrored or turned exactly. No scan, crop or picture of the book is in the package or the repository: only the paths drawn from it, and this citation. Nothing is taken
 from a modern crest book, a piece of software, a font or a clip-art set (whose drawings are their own), no share-alike source is used,
 and no raster is embedded. The shapes of the crests are described in `docs/provenance.md`.
 
 ### The period book
+
+- 雨竜の丸 (`amaryo-no-maru`) was vectorised from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, second row, first column from the right (雨りやう丸). Read 2026-12-09. / 2026年12月9日に14コマ右頁二段目右から一列目を確認しました。
 
 伊呂波分新撰紋帳 (*Iroha-wake shinsen monchō*), edited by 井上勝五郎 (Inoue Katsugorō), published by 薫志堂 (Kunshidō), Tokyo, 1892
 (明治25年). National Diet Library Digital Collections, [info:ndljp/pid/780550](https://dl.ndl.go.jp/pid/780550), call number 特59-56,

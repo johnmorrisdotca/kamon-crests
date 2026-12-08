@@ -1427,7 +1427,10 @@
       "status": "missing"
     },
     "14-R-2-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "amaryo-no-maru"
+      ]
     },
     "14-R-2-2": {
       "status": "missing"
@@ -6674,8 +6677,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 897,
-      "missing": 318,
+      "drawn": 898,
+      "missing": 317,
       "held": 81
     },
     "frames": {
@@ -6735,8 +6738,8 @@
       },
       "14": {
         "cells": 32,
-        "drawn": 17,
-        "missing": 14,
+        "drawn": 18,
+        "missing": 13,
         "held": 1
       },
       "15": {
@@ -7031,8 +7034,8 @@
       },
       "14R": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 8,
+        "drawn": 9,
+        "missing": 7,
         "held": 0
       },
       "14L": {

@@ -5657,6 +5657,18 @@ Variant: No cell of its own in the 1892 crest book: there is no dragonfly on the
 
 14 guides, 8 shapes, 34 steps.
 
+## Rain dragon in a circle · 雨竜の丸 (`amaryo-no-maru`)
+
+The printed coil spans about 302 pixels. Smooth the uneven edges of the coil, the head and its narrow mane ribs, clean isolated ink flecks, then centre the drawing on the 200-unit page at 94 units per 153 scan pixels.
+
+紋帳の図は幅約302ピクセルです。丸く巻いた胴、頭、たてがみの細い筋の輪郭を整えて小さな汚れを取り、原図の153ピクセルを94単位として、200単位の画面の中央に置きます。
+
+Note: The dragon coils. (竜が丸く巻きます。)
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, second row, first column from the right: 雨りやう丸 (右頁二段目右から一列目「雨りやう丸」); public domain (保護期間満了); read 2026-12-09.
+
+1 guides, 1 shapes, 6 steps.
+
 ## Three lightning spirals · 三つ稲妻 (`mitsu-inazuma`)
 
 A regular hexagon drawn as a cube, its three faces round the middle. The hexagon's corners are marked by stepping the compass round the outer circle from the top; its rim is the band between two hexagons 5 apart, and the three edges that part the faces run from the middle to every second corner. Each face holds a square spiral, a band 5 wide whose runs lie along the face's two edges, that starts on one edge and turns in three turns to a short hook. The spiral of the top face is built in full and the other two where they stand, a third and two thirds of a turn round.

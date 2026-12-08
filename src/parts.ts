@@ -141,6 +141,7 @@ export const MOTIFS: readonly MotifTerm[] = [
   m("plant", t("tortoise-shell", "Tortoise shell", "亀甲", "きっこう", "kikkō", "The six-sided pattern of a tortoise's shell, a wish for long life.", "亀の甲羅の六角形の模様で、長寿を願う意味があります。")),
   m("animal", t("shell", "Shell", "貝", "かい", "kai", "A shell, drawn with its hinge, valves and growth marks.", "蝶番、二枚の殻、成長線を描いた貝の紋です。")),
   m("animal", t("butterfly", "Swallowtail butterfly", "蝶", "ちょう", "chō", "A butterfly with tailed hindwings; the Taira's crest.", "後翅に尾のある蝶で、平氏の紋です。")),
+  m("animal", t("dragon", "Dragon", "竜", "りゅう", "ryū", "A dragon shown coiled or by details such as its scales.", "丸く巻いた姿や鱗などで表した竜の紋です。")),
   m("animal", t("dragonfly", "Dragonfly", "蜻蛉", "とんぼ", "tonbo", "An insect that flies only forward, so a warrior's emblem of never retreating.", "前にしか進まない虫で、退かない武士の象徴とされました。")),
   m("animal", t("rabbit", "Rabbit", "兎", "うさぎ", "usagi", "The rabbit that, in Japan, is seen pounding rice cakes on the moon.", "日本では、月で餅をつく姿に見立てられる動物です。")),
   m("animal", t("goose", "Wild goose", "雁金", "かりがね", "karigane", "The wild goose in flight, its wings spread and its head in profile; a bird of good news.", "翼を広げて飛ぶ雁で、頭は横向きです。よい知らせを運ぶ鳥とされます。")),

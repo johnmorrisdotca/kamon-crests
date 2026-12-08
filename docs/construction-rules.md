@@ -4,6 +4,8 @@ Required reading before a crest is drawn, redrawn or reviewed. Each rule is one 
 (`pnpm check` runs them all), or, where no test can see it, on the side-by-side sheet. A rule marked "checked on the sheet" is the
 reviewer's to hold, crest by crest. The Japanese follows the English.
 
+These are the rules for compass construction. The organic outlines explicitly vectorised from a public-domain period cell under the repository's source rule retain the cell's curves and use guides for their layout. Any constructed parts of the same crest still follow the compass rules.
+
 | # | Rule | How it is checked |
 | --- | --- | --- |
 | 1 | **Compass and ruler only.** A crest is compass circles, arcs taken from circles that were struck, and ruled lines. No Bézier curve, no stroke, no offset path, no traced run of short lines. | `src/compass.test.ts`, "is fills outlined in arcs and ruled lines only". The crests still to be rebuilt are named in its `PENDING` list, and a crest on the list that passes fails the test until it is taken off. |
@@ -28,6 +30,8 @@ reviewer's to hold, crest by crest. The Japanese follows the English.
 
 家紋を描く前、描き直す前、確認する前に、かならず読んでください。どのルールも確かめられる形で書いてあります。横にあるテスト
 （`pnpm check` がすべて実行します）で確かめるか、テストでは見えないものは、見比べ用のシートで一つずつ確かめます。
+
+以下はコンパスで作図する場合のルールです。著作権の切れた紋帳から直接描き起こす動植物の輪郭は、原図の曲線を残し、補助線で位置を決めます。同じ紋の中でコンパスを使って作図する部品には、以下のルールが当てはまります。
 
 | # | ルール | 確かめ方 |
 | --- | --- | --- |

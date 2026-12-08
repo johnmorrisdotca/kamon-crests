@@ -31,6 +31,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | search: count | 十五 | fifteen |
 | search: count | 十六 | sixteen |
 | search: ring frame | 丸に / まるに / 輪の中に / 丸の中に / 輪に | in a ring / in a circle / inside a ring / inside a circle / ringed / ring |
+| search: motif `dragon` | 龍 | ryu / ryū / ryuu / ryo / ryō / ryou / tatsu / りょう / たつ |
 | search: motif `hollyhock` | 葵の葉 | hollyhock leaf / hollyhock leaves |
 | search: motif `sword-leaf` | 沢瀉 | arrowhead |
 | search: `mitsumori` | 三つ盛り (みつもり) | Three clustered |
@@ -153,6 +154,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `shell` about | 蝶番、二枚の殻、成長線を描いた貝の紋です。 | A shell, drawn with its hinge, valves and growth marks. |
 | term `butterfly` | 蝶 (ちょう) | Swallowtail butterfly |
 | term `butterfly` about | 後翅に尾のある蝶で、平氏の紋です。 | A butterfly with tailed hindwings; the Taira's crest. |
+| term `dragon` | 竜 (りゅう) | Dragon |
+| term `dragon` about | 丸く巻いた姿や鱗などで表した竜の紋です。 | A dragon shown coiled or by details such as its scales. |
 | term `dragonfly` | 蜻蛉 (とんぼ) | Dragonfly |
 | term `dragonfly` about | 前にしか進まない虫で、退かない武士の象徴とされました。 | An insect that flies only forward, so a warrior's emblem of never retreating. |
 | term `rabbit` | 兎 (うさぎ) | Rabbit |
@@ -451,6 +454,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `tsuno` | 角 (つの) | Horn |
 | family `tsuru` | 鶴 (つる) | Crane |
 | family `tonbo` | 蜻蛉 (とんぼ) | Dragonfly |
+| family `ryu` | 龍 (りゅう) | Dragon |
 | family `inazuma` | 稲妻 (いなずま) | Lightning |
 | family `kumo` | 雲 (くも) | Cloud |
 | family `kuyo` | 九曜 (くよう) | Nine luminaries |
@@ -2054,6 +2058,12 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tonbo` name | 蜻蛉 (とんぼ) | Dragonfly |
 | `tonbo` construction | 中心線上に細長い胴を置き、丸い頭をつけ、左右に長い翅を二対、広げます。下の翅はやや短くします。 | A long body on the centre line, a round head, and two pairs of long wings spread across it, the lower pair a little shorter. |
 | `tonbo` variant source | 1892年の紋帳に、この紋そのものの図はありません。「と」の頁（11コマ、右頁）にも、ほかに調べた頁にも、とんぼはありません。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: there is no dragonfly on the と pages (frame 11, right page) nor on any other page looked through. Its proportions are not recorded as measured from the book. |
+| `amaryo-no-maru` name | 雨竜の丸 (あまりょうのまる) | Rain dragon in a circle |
+| `amaryo-no-maru` search alias | 雨龍 | amaryu |
+| `amaryo-no-maru` search alias | あまりゅう | amaryo |
+| `amaryo-no-maru` construction | 紋帳の図は幅約302ピクセルです。丸く巻いた胴、頭、たてがみの細い筋の輪郭を整えて小さな汚れを取り、原図の153ピクセルを94単位として、200単位の画面の中央に置きます。 | The printed coil spans about 302 pixels. Smooth the uneven edges of the coil, the head and its narrow mane ribs, clean isolated ink flecks, then centre the drawing on the 200-unit page at 94 units per 153 scan pixels. |
+| `amaryo-no-maru` note | 竜が丸く巻きます。 | The dragon coils. |
+| `amaryo-no-maru` source, place | 右頁二段目右から一列目「雨りやう丸」 | right page, second row, first column from the right: 雨りやう丸 |
 | `mitsu-inazuma` name | 三つ稲妻 (みついなづま) | Three lightning spirals |
 | `mitsu-inazuma` construction | 正六角形を、三つの面が中心に集まる立方体の形に描きます。六角形の角は、外円の上でコンパスを12時から時計回りに進めて印をつけます。縁は、5ずつ離した二つの六角形の間の帯で、面を分ける三本の線は、中心から一つおきの角へ引きます。どの面にも、幅5の四角い渦を入れます。渦の帯は面の二つの辺に沿って走り、一つの辺から始まって三回曲がり、短いかぎ形で終わります。上の面の渦を先に作図し、あとの二つは3分の1回転と3分の2回転まわった位置に、その場で作図します。 | A regular hexagon drawn as a cube, its three faces round the middle. The hexagon's corners are marked by stepping the compass round the outer circle from the top; its rim is the band between two hexagons 5 apart, and the three edges that part the faces run from the middle to every second corner. Each face holds a square spiral, a band 5 wide whose runs lie along the face's two edges, that starts on one edge and turns in three turns to a short hook. The spiral of the top face is built in full and the other two where they stand, a third and two thirds of a turn round. |
 | `mitsu-inazuma` source, place | 左頁、三段目の右から三つめ「三ッいなづま」（寸法を測り、コンパスと定規で描いたもの） | left page, third row, third cell from the right: 三ッいなづま (measured, and drawn with compass and ruler) |

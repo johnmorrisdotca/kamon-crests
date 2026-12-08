@@ -48,9 +48,13 @@ const built = ALL.map((def) => {
   const made = make(def, (parts) => {
     if (parts.size > 0) libraryUsage.push({ id: def.id, name: def.name, parts });
   });
-  // Still traced: a stroke, or a curve that is not an arc. Such a crest has no construction to show yet, so it gives its finished
-  // shapes only: no guides and no steps.
-  const redrawing = made.shapes.some((shape) => shape.kind !== "fill" || /[^MmLlHhVvAaZz\d\s.,-]/.test(shape.d));
+  // Older outlines awaiting a compass rebuild have no steps. Organic outlines drawn from a cited period-book cell
+  // keep their layout guides and ink steps.
+  const vectorised = def.source?.vectorised === true;
+  if (vectorised && (def.source?.measured || def.source?.compared || made.shapes.some((shape) => shape.kind !== "fill"))) {
+    problems.push(`${def.id}: a vectorised book drawing must consist of fills drawn from its own cell`);
+  }
+  const redrawing = !vectorised && made.shapes.some((shape) => shape.kind !== "fill" || /[^MmLlHhVvAaZz\d\s.,-]/.test(shape.d));
   const construction = redrawing ? { ...made, guides: [], steps: [], redrawing: true as const } : made;
   const allowed = new Set([...def.motifs.map((use) => use.motif), ...(def.frame === "none" ? [] : ["frame"])]);
   for (const shape of construction.shapes) if (!allowed.has(shape.part)) problems.push(`${def.id}: a shape belongs to ${shape.part}, which the crest does not list`);
