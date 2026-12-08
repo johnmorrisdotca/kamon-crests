@@ -23,6 +23,18 @@ test("shows each samurai with their crests, drawn ones opening their cards in th
   await expect(page.getByTestId("detail-title")).toBeVisible();
 });
 
+test("shows the recorded crests for a surname searched in kanji, kana or romaji", async ({ page }) => {
+  for (const spelling of ["佐藤", "さとう", "サトウ", "Sato"]) {
+    await page.goto(`/?tab=samurai&q=${encodeURIComponent(spelling)}`);
+    const tiles = page.locator("#samurai-surname-crests");
+    await expect(page.locator("#samurai-surname")).toBeVisible();
+    await expect(tiles.getByTestId("sam-crest-sagari-fuji")).toBeVisible();
+    await expect(tiles.getByTestId("sam-crest-genji-guruma")).toBeVisible();
+  }
+  await page.goto("/?tab=samurai&q=zzzz");
+  await expect(page.locator("#samurai-surname")).toBeHidden();
+});
+
 test("shows finished crests without pointer action, including below the fold", async ({ page }) => {
   const stepRequests = [];
   page.on("request", (request) => {
@@ -139,14 +151,14 @@ test("filters Samurai by clan and crest, restores the URL state and clears the c
   await expect(panel.getByTestId("search")).toHaveValue("Tokugawa");
   await expect(panel.locator(".sam-card")).toHaveCount(1);
   await expect(panel.getByTestId("sam-tokugawa-ieyasu")).toBeVisible();
-  await expect(panel.getByTestId("count")).toHaveText(`1 of ${total} crests`);
+  await expect(panel.getByTestId("count")).toHaveText(`2 of ${total} crests`);
   await expect(panel.getByTestId("filters-toggle")).toHaveAttribute("aria-expanded", "false");
   await panel.getByTestId("filters-toggle").click();
   await panel.getByTestId("kind-row").getByRole("button", { name: /^Plants/ }).click();
   await expect(page).toHaveURL((url) => url.searchParams.get("kind") === "plant" && url.searchParams.get("q") === "Tokugawa");
   await page.reload();
   await expect(panel.getByTestId("active-filters")).toContainText("Plants");
-  await expect(panel.getByTestId("count")).toHaveText(`1 of ${total} crests`);
+  await expect(panel.getByTestId("count")).toHaveText(`2 of ${total} crests`);
   await panel.getByTestId("clear").click();
   await expect(panel.getByTestId("count")).toHaveText(`${total} of ${total} crests`);
   await expect(panel.locator(".sam-card")).toHaveCount(SAMURAI.length);

@@ -363,6 +363,9 @@ Measured: The plain 梅鉢 of the 1892 crest book (frame 24, row 3, column 3 fro
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, third row, second column from the right: ほしむめばち (星梅鉢, five discs round a plain middle disc) (左頁、三段目、右から二列目「ほしむめばち」（星梅鉢。五つの円が、中に何もない円を囲む図）); public domain (保護期間満了); read 2026-12-07.
 
+- Family use / 使用の記録 — Sugawara (Sugawara-descended houses and the Tenmangū tradition) — Numata, Japanese Heraldry, plum chapter, cited by Kanazawa City Library / 菅原（菅原氏の流れをくむ家と天満宮の信仰） — 金沢市図書館の調べ方案内が引く沼田頼輔『日本紋章学』梅の章 ([Source / 出典](https://crd.ndl.go.jp/reference/entry/index.php?id=1000361639&page=ref_view))
+- Family use / 使用の記録 — Fukuda (Genji, line not recorded) · Yokoyama (Sugawara clan) — Numata, Japanese Heraldry, frame 298 / 福田（源氏、系統不明）、横山（菅原氏） — 沼田頼輔『日本紋章学』298コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/298))
+
 10 guides, 6 shapes, 22 steps.
 
 ## Outlined twisting plum blossom · 陰捻じ梅 (`kage-neji-ume`)
@@ -555,6 +558,8 @@ Measured: The 1892 crest book's けんむめばち (frame 24, left page, row 1, 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, first row, second column from the right: けんむめばち (measured, and drawn with compass and ruler) (左頁、一段目、右から二列目「けんむめばち」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-05.
 
+- Family use / 使用の記録 — Tamura (Tanba clan) · Nomura (Sugawara clan) · Hasegawa (Sugawara clan) · Maeda (Sugawara clan) — Numata, Japanese Heraldry, frame 298 / 田村（丹波氏）、野村（菅原氏）、長谷川（菅原氏）、前田（菅原氏） — 沼田頼輔『日本紋章学』298コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/298))
+
 20 guides, 16 shapes, 41 steps.
 
 ## Sword plum bowl in a circle · 丸に剣梅鉢 (`maru-ni-ken-umebachi`)
@@ -579,6 +584,8 @@ Measured: The 加賀梅鉢 of the 1892 crest book (frame 24, row 2, column 3 fro
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, second row, second column from the right: 加賀むめばち (左頁、二段目、右から二列目「加賀むめばち」); public domain (保護期間満了); read 2026-12-07.
 
+- Family use / 使用の記録 — Maeda (Kaga Maeda house) — Nagoya City Library, Nakagawa ward local history / 前田（加賀前田家） — 名古屋市図書館「中川区風土記・加賀梅鉢と校章」 ([Source / 出典](https://www.library.city.nagoya.jp/img/guide/ondoku/text_nakagawa_201403.pdf#page=1))
+
 57 guides, 16 shapes, 79 steps.
 
 ## Standing water plantain · 立ち沢瀉 (`omodaka`)
@@ -590,6 +597,8 @@ The 1892 crest book's 立ちおもだか has one tall upright lobe and two low l
 Measured: 伊呂波分新撰紋帳 (1892), NDL 780550, frame 14, right page, second row, third column from the right, 立ちおもだか. On the page the upright lobe reaches 94 units, the two lower tips stand 74 out and 61 down, and the cleft above the stems is 29 below the hub. The lower tips open about fifty degrees from straight down. Each side has five florets at separately measured stations. The thin lines of the veins meet the ring at the hub. The three stems end on one level. The printed left and right profiles are averaged and reflected.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, second row, third column from the right: 立ちおもだか (右頁、二段目、右から三列目「立ちおもだか」); public domain (保護期間満了); read 2026-11-29.
+
+- Family use / 使用の記録 — Hashimoto (Seiwa Genji branch) — Numata, Japanese Heraldry, frame 322 / 橋本（清和源氏支流） — 沼田頼輔『日本紋章学』322コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/322))
 
 52 guides, 6 shapes, 77 steps.
 
@@ -638,6 +647,9 @@ Two arrowhead leaves close a round about an upright flowering stem. Each leaf's 
 Measured: The 1892 crest book's だき沢瀉 (frame 14, right page, row 4, second column from the right), printed in outline; here the leaves, stem and blossoms are solid ink and the ribs printed on each leaf are white lines 2 wide. Scale: 1.57 pixels of the full-size scan to the unit, with the stem upright through the centre; in the print the stem stands about 2.5 units left of the middle of the round. The two leaves' outer edges lie on one round, 92 to 97 from the centre in the print and 94 here; the print's round has a small dent at mid-height on each side, left out here. Circles were fitted to the middle of the printed lines of the left leaf and rounded to whole numbers: the inner edge of the long upper lobe has radius 102 about (46, 3), which meets the round on the stem's line at the top, so the two leaves' tips touch there as they do in the print; in the print that edge wanders up to 5 units from the circle about halfway down; the upper edge of the barb that turns inward has radius 86 about (-93, -68), and the two meet in a corner at about (-56, 10). That barb's point is 58 from the centre, about (-8, -58); its lower edge is ruled to the notch at (-48, -45), and the other barb's inner edge is ruled from the notch through (-41, -85) to the round. In the print those two edges bend a unit or two. The right leaf is the mirror of the left; in the print it differs by 2 to 4 units. Each leaf has three ribs meeting in a small circle at about (-68, -5): the long one follows a circle of radius 93 about (25, 7) to the leaf's tip, and one is ruled to each barb's point; in the print the one to the lower barb is slightly bowed. In the print that is a small outlined circle about 4 in radius; here it is a plain white round of radius 3. The stem is about 5 wide in the print and here, and a stalk 4 wide runs from each notch to the stem at (0, -80); the print has a few more short strokes about the foot of the stem, left out here. The blossoms are drawn by hand in the print and each is a little different: a bud of three lobes on top of the stem, about 21 across; two pairs of small blossoms of four lobes, about 14 across, about (-15, 60), (21, 61), (-19, 40) and (23, 40) on short branches; and one pair of large blossoms of five or six lobes, about 30 wide and 26 tall, about (-17, 5) and (19, 5), each with a short curved stroke inside it and a small shape below it. Here circles stand in for those hand-drawn outlines: their count, place and overall size are the print's, and the lobes' own shapes are not. The bud is three circles of radius 6 about (-5, 77), (5, 77) and (0, 83), 22 across, on a stem that ends at 72. A small blossom is a middle circle of radius 4 with four more of radius 4 in a ring 4 out from it, the first at 45 degrees, 16 across, at (18, 60) and (21, 40) and their mirrors, each on a branch 2 wide ruled from the stem at 50 and at 28. A large blossom is a middle circle of radius 7 with five more of radius 7 in a ring 8 out from it, the first straight up, 30 across, at (18, 5) and its mirror, lying against the stem. The ring distances and first angles are chosen to give the print's lobe counts and sizes. The strokes inside the large blossoms and the small shapes below them are left out. No other drawing was looked at for this crest.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, fourth row, second column from the right: だき沢瀉 (measured, and drawn with compass and ruler) (右頁、四段目、右から二列目「だき沢瀉」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-05.
+
+- Family use / 使用の記録 — Ando (Seiwa Genji branch) · Sakai (Seiwa Genji, Yoshiie line, branch related to the Matsudaira) · Shimizu (Seiwa Genji branch) · Murata (Uda Genji, Sasaki branch) — Numata, Japanese Heraldry, frame 322 / 安藤（清和源氏支流）、酒井（清和源氏義家流松平別流）、清水（清和源氏支流）、村田（宇多源氏佐々木支流） — 沼田頼輔『日本紋章学』322コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/322))
+- Family use / 使用の記録 — Kinoshita (Toyotomi clan) · Harada (Ōkura clan) — Numata, Japanese Heraldry, frame 323 / 木下（豊臣氏）、原田（大蔵氏） — 沼田頼輔『日本紋章学』323コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/323))
 
 60 guides, 3 shapes, 77 steps.
 
@@ -941,6 +953,9 @@ Measured: The 三ッかしは of the 1892 crest book (frame 17, right page, row 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, third row, second column from the right: 三ッかしは (measured, and drawn with compass and ruler) (右頁、三段目、右から二列目「三ッかしは」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-06.
 
+- Family use / 使用の記録 — Takahashi (Fujiwara, Toshihito line) · Nishimura (Seiwa Genji, Yoshiie line, Nitta branch) — Numata, Japanese Heraldry, frame 346 / 高橋（藤原氏利仁流）、西村（清和源氏義家流新田支流） — 沼田頼輔『日本紋章学』346コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/346))
+- Family use / 使用の記録 — Sugiyama (Fujiwara branch) · Takahashi (Tachibana clan) · Takeuchi (Watarai clan) · Murakami (Fujiwara branch) · Yoshida (Fujiwara branch) — Numata, Japanese Heraldry, frame 347 / 杉山（藤原支流）、高橋（橘氏）、竹内（度会氏）、村上（藤原支流）、吉田（藤原支流） — 沼田頼輔『日本紋章学』347コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/347))
+
 49 guides, 4 shapes, 73 steps.
 
 ## Three small-scaled oak leaves · いも柏 (`imo-kashiwa`)
@@ -976,6 +991,8 @@ Three oak leaves surround a round heart. Three paired curls spring from the spac
 Measured: Each veined leaf and paired curl repeats through thirds of the circle.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, second row, second column from the right: 蔓かしは (右頁、二段目、右から二列目「蔓かしは」); public domain (保護期間満了); read 2026-11-26.
+
+- Family use / 使用の記録 — Yamamoto (Seiwa Genji, Yoshimitsu line) — Numata, Japanese Heraldry, frame 346 / 山本（清和源氏義光流） — 沼田頼輔『日本紋章学』346コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/346))
 
 53 guides, 7 shapes, 72 steps.
 
@@ -1071,6 +1088,9 @@ Measured: The 抱き柏 of the 1892 crest book (frame 17, right page, row 1, col
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, first row, first column counted from the right: 抱かしは (two leaves face to face; measured, and drawn with compass and ruler) (右頁、一段目、右から一列目「抱かしは」（向かい合う二枚の葉。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
+- Family use / 使用の記録 — Nakagawa (Seiwa Genji, Yorimitsu line) · Mori (Fujiwara, Hidesato line) · Mori (Seiwa Genji, Yoshitaka line) — Numata, Japanese Heraldry, frame 346 / 中川（清和源氏頼光流）、森（藤原氏秀郷流）、森（清和源氏義隆流） — 沼田頼輔『日本紋章学』346コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/346))
+- Family use / 使用の記録 — Aoki (Fujiwara branch) — Numata, Japanese Heraldry, frame 347 / 青木（藤原支流） — 沼田頼輔『日本紋章学』347コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/347))
+
 65 guides, 4 shapes, 103 steps.
 
 ## Embracing oak leaves in a circle · 丸に抱き柏 (`maru-ni-daki-gashiwa`)
@@ -1119,6 +1139,9 @@ Measured: The 片ばミ of the 1892 crest book (frame 15, left page, fourth row,
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, left page, fourth row, third column from the right: 片ばミ (左頁、四段目、右から三列目「片ばミ」); public domain (保護期間満了); read 2026-12-06.
 
+- Family use / 使用の記録 — Okada (Seiwa Genji, Mitsumasa line) — Numata, Japanese Heraldry, frame 316 / 岡田（清和源氏満政流） — 沼田頼輔『日本紋章学』316コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/316))
+- Family use / 使用の記録 — Kono (Ochi clan) · Nakamura (Fujiwara, Toshihito line) · Hasegawa (Fujiwara, Toshihito line) · Matsuda (Fujiwara, Hidesato line) · Miyamoto (Fujiwara, Toshihito line) — Numata, Japanese Heraldry, frame 317 / 河野（越智氏）、中村（藤原氏利仁流）、長谷川（藤原氏利仁流）、松田（藤原氏秀郷流）、宮本（藤原氏利仁流） — 沼田頼輔『日本紋章学』317コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/317))
+
 25 guides, 4 shapes, 40 steps.
 
 ## Three split wood-sorrel leaves · 三つ割り片喰 (`mitsu-wari-katabami`)
@@ -1143,6 +1166,8 @@ Measured: The 丸に片ばミ of the 1892 crest book (frame 15, left page, row 3
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, left page, third row, third column from the right: 丸に片ばミ (左頁、三段目、右から三列目「丸に片ばミ」); public domain (保護期間満了); read 2026-12-06.
 
+- Family use / 使用の記録 — Morita (the surname's recorded crests) — Takazawa, Surname-to-Crest Dictionary, Morita, via the source index / 森田（名字別の記録にある家紋） — 高澤等『苗字から引く家紋の事典』森田の項（出典索引経由） ([Source / 出典](https://folklore2017.com/kamon/kamon2/0337.htm))
+
 26 guides, 5 shapes, 44 steps.
 
 ## Wood sorrel in a hexagon · 亀甲に片喰 (`kikko-ni-katabami`)
@@ -1165,6 +1190,9 @@ Measured: Frame 15: the upper blade reaches the outer circle. Its shoulder is ab
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, left page, first row, fourth column from the right: 剣片ばミ (左頁、一段目、右から四列目「剣片ばミ」); public domain (保護期間満了); read 2026-11-25.
 
+- Family use / 使用の記録 — Sakai (Seiwa Genji branch) · Sakamoto (Seiwa Genji branch) — Numata, Japanese Heraldry, frame 316 / 酒井（清和源氏支流）、坂本（清和源氏支流） — 沼田頼輔『日本紋章学』316コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/316))
+- Family use / 使用の記録 — Kobayashi (Fujiwara, Toshihito line) · Hirano (Hata clan) — Numata, Japanese Heraldry, frame 317 / 小林（藤原氏利仁流）、平野（秦氏） — 沼田頼輔『日本紋章学』317コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/317))
+
 14 guides, 7 shapes, 30 steps.
 
 ## Sword wood sorrel in a circle · 丸に剣片喰 (`maru-ni-ken-katabami`)
@@ -1176,6 +1204,8 @@ Three heart-shaped leaves and three blades in a circular band. The upright blade
 Measured: Frame 15: the blade tips approach the inner ring and the leaves reach almost as far. The printed ring is thin. The package uses a medium ring with the standard 3.5-unit gap at the three blade tips.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, left page, second row, fourth column from the right: 丸に剣片ばミ (左頁、二段目、右から四列目「丸に剣片ばミ」); public domain (保護期間満了); read 2026-11-25.
+
+- Family use / 使用の記録 — Kobayashi (Narusawa, Yamanashi) — Narusawa village history, p. 480 / 小林（山梨県鳴沢村） — 鳴沢村誌 480ページ ([Source / 出典](https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=20))
 
 16 guides, 8 shapes, 36 steps.
 
@@ -1200,6 +1230,8 @@ Three broad heart-shaped leaves reach close to the inner edge of the ring. A poi
 Measured: The three broad leaf outlines and pointed rays share one set of angles. The round band has an even width.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, right page, third row, first column from the right: 酒井かたばみ (右頁、三段目、右から一列目「酒井かたばみ」); public domain (保護期間満了); read 2026-11-26.
+
+- Family use / 使用の記録 — Sakai (Shōnai domain’s Sakai house) — Sakai clan reference, Shōnai wood sorrel / 酒井（庄内藩主の酒井家） — 「酒井氏」の項、庄内片喰 ([Source / 出典](https://de.wikipedia.org/wiki/Sakai_%28Klan%29))
 
 17 guides, 5 shapes, 31 steps.
 
@@ -1369,6 +1401,9 @@ Five petals. On each side of a petal a round shoulder, the arc of a circle from 
 
 Variant: No cell of its own in the 1892 crest book: frames 40 and 41 draw no plain bellflower alone. Its petals are built as those of 土岐ききやう (frame 40, right page, first row, fourth column), the nearest cell, round a smaller centre ringed in white. No record says its numbers were measured from the book. (1892年の紋帳に、この紋そのものの図はありません。40コマと41コマに、桔梗だけの図はありません。花びらは、いちばん近い図の「土岐ききやう」（40コマ、右頁、一段目、右から四列目）と同じ作り方で、まん中は白い輪で囲んだ小さめの丸です。寸法を紋帳から測った記録はありません。)
 
+- Family use / 使用の記録 — Ota (Seiwa Genji, Yorimitsu line) · Okada (Seiwa Genji, Mitsumasa line) · Saito (Fujiwara, Toshihito line) · Takada (Seiwa Genji, Yorimitsu line) · Yamaguchi (Fujiwara branch) — Numata, Japanese Heraldry, frame 310 / 太田（清和源氏頼光流）、岡田（清和源氏満政流）、斎藤（藤原氏利仁流）、高田（清和源氏頼光流）、山口（藤原氏支流） — 沼田頼輔『日本紋章学』310コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/310))
+- Family use / 使用の記録 — Yokoyama (Ono clan) — Numata, Japanese Heraldry, frame 311 / 横山（小野氏） — 沼田頼輔『日本紋章学』311コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/311))
+
 19 guides, 6 shapes, 33 steps.
 
 ## Outlined reverse bellflower · 中陰裏桔梗 (`chukage-ura-kikyo`)
@@ -1512,6 +1547,8 @@ Five rear petals show between the five broad petals of the front flower. The rea
 Measured: Frame 40: the rear petals stand a half sector between the front petals and reach about 0.96 of their radius. The exposed tips are angular and the front shoulders are round. A consistent gap is left where one layer covers the other.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, right page, second row, fourth column from the right: 八重ききやう (右頁、二段目、右から四列目「八重ききやう」); public domain (保護期間満了); read 2026-11-25.
+
+- Family use / 使用の記録 — Harada (Ōkura clan) — Numata, Japanese Heraldry, frame 311 / 原田（大蔵氏） — 沼田頼輔『日本紋章学』311コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/311))
 
 26 guides, 11 shapes, 44 steps.
 
@@ -2025,6 +2062,12 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: the book prints the five-three paulownia only in a ring, 丸に五三きり (frame 38, left page, third row, the leftmost cell), the package's maru-ni-gosan-no-kiri, and on a black disc, 石持五三きり (second row, second column from the right). This is the ringed cell's paulownia without the ring. (1892年の紋帳に、この紋そのものの図はありません。紋帳の五三桐は、輪に入った「丸に五三きり」（38コマ、左頁、三段目、いちばん左。このパッケージの「丸に五三桐」）と、黒い丸の中の「石持五三きり」（二段目、右から二列目）だけです。この紋は、輪に入った図の桐を輪なしで描いたものです。)
 
+- Family use / 使用の記録 — Matsumoto (Seiwa Genji, Mitsuyoshi line) — Numata, Japanese Heraldry, frame 250 / 松本（清和源氏満快流） — 沼田頼輔『日本紋章学』250コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/250))
+- Family use / 使用の記録 — Sasaki (Uda Genji (surname printed as 佐佐木)) — Numata, Japanese Heraldry, frame 251 / 佐々木（宇多源氏。原文の表記は「佐佐木」） — 沼田頼輔『日本紋章学』251コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/251))
+- Family use / 使用の記録 — Kimura (Fujiwara, Hidesato line) — Numata, Japanese Heraldry, frame 252 / 木村（藤原氏秀郷流） — 沼田頼輔『日本紋章学』252コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/252))
+- Family use / 使用の記録 — Miyazaki (Fujiwara branch) — Numata, Japanese Heraldry, frame 253 / 宮崎（藤原氏支流） — 沼田頼輔『日本紋章学』253コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/253))
+- Family use / 使用の記録 — Ishii (Line not recorded) — Numata, Japanese Heraldry, frame 254 / 石井（系統不明） — 沼田頼輔『日本紋章学』254コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/254))
+
 87 guides, 8 shapes, 130 steps.
 
 ## Paulownia cord knot · 総角桐 (`agemaki-kiri`)
@@ -2084,6 +2127,12 @@ The same plan as the five-three paulownia with more and smaller florets: seven o
 Measured: Read from two cells of the 1892 crest book (frame 38), as parts of the crest's half-width (88 of the layout's 100), upward from the joint, by eye off enlarged crops, so good to a few parts. Its 五七きり (right page, first row, the leftmost cell): the middle spike is a stalk 78 high with a three-lobed bud on its top (about 19 high and 26 wide, drawn in outline) and three florets down each side of it, about 55, 40 and 24 up, each on a short curved stem and reaching about 30 from the stalk at the foot; the side spikes stand 53 to 55 out and 55 to 63 high, with two florets a side reaching about 17. Its 丸に五三きり (left page, third row, the leftmost cell), squeezed into its ring: the middle spike 90 high with two florets a side, the side spikes 59 out and 65 high with one a side. The veins, from the same two cells, as parts of the same half-width: in the middle leaf (89 long) a midrib from the joint to the tip and four lines each side. The first leaves the joint and the others leave the midrib about 24, 37 and 51 down it; each runs out and down beside the leaf's edge, bowing outward a little, and stops short of the lower edge about 51, 60, 68 and 75 down. None reaches the tip. A side leaf starts at the joint itself and is about 95 long; its rib leaves the joint about 27 degrees below level, with four long lines above it that leave it at the joint and about 17, 30 and 40 along it and sweep out beside the upper edge, and shorter lines below it. Ours: the middle spike 75 high in 五三桐 and 78 in 五七桐, its lowest buds reaching 27 and 20 from the stalk; the side spikes 56 out, 52 high in 五三桐 and 58 in 五七桐. The middle leaf is 86 long, with a midrib and four veins a side that leave it at the joint and 24, 37 and 51 down and stop 61, 69, 75 and 76 from the joint. A side leaf starts at the joint, is 93 long and 62 wide, and its midrib falls one for every two it runs (about 27 degrees below level); its four veins a side leave the midrib at the joint and 17, 29 and 40 along it. The book's florets are scalloped lumps that touch one another; ours are buds of three discs with white between them, as the crest is drawn solid. The book's rib sits low in its side leaf, with long lines above it and short ones below; ours is on the leaf's own axis with the same veins on both sides. The book's veins bow a little less than ours, and its middle leaf is narrower at the shoulders, so more of its side leaves shows beside the joint. Nothing is taken from Wikimedia Commons or from any modern book.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, right page, first row, the leftmost cell: 五七きり (右頁、一段目、右から四列目（いちばん左）「五七きり」); public domain (保護期間満了); read 2026-11-24.
+
+- Family use / 使用の記録 — Matsuda (Seiwa Genji, Yoshiie line, Nitta branch) — Numata, Japanese Heraldry, frame 249 / 松田（清和源氏義家流新田支流） — 沼田頼輔『日本紋章学』249コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/249))
+- Family use / 使用の記録 — Ueno (Seiwa Genji, Yoshiie line, Ashikaga branch) · Hayashi (Seiwa Genji, Yoshimitsu line, Ogasawara branch) — Numata, Japanese Heraldry, frame 250 / 上野（清和源氏義家流足利支流）、林（清和源氏義光流小笠原支流） — 沼田頼輔『日本紋章学』250コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/250))
+- Family use / 使用の記録 — Otsuka (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 252 / 大塚（平氏良文流） — 沼田頼輔『日本紋章学』252コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/252))
+- Family use / 使用の記録 — Koyama (Fujiwara, Hidesato line) · Nakamura (Fujiwara, Hidesato line) — Numata, Japanese Heraldry, frame 253 / 小山（藤原氏秀郷流）、中村（藤原氏秀郷流） — 沼田頼輔『日本紋章学』253コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/253))
+- Family use / 使用の記録 — Kinoshita (Toyotomi clan) — Numata, Japanese Heraldry, frame 254 / 木下（豊臣氏） — 沼田頼輔『日本紋章学』254コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/254))
 
 107 guides, 8 shapes, 148 steps.
 
@@ -2216,6 +2265,8 @@ The five-three paulownia scaled to fill a ring about a tenth of the diameter thi
 Measured: Read from two cells of the 1892 crest book (frame 38), as parts of the crest's half-width (88 of the layout's 100), upward from the joint, by eye off enlarged crops, so good to a few parts. Its 五七きり (right page, first row, the leftmost cell): the middle spike is a stalk 78 high with a three-lobed bud on its top (about 19 high and 26 wide, drawn in outline) and three florets down each side of it, about 55, 40 and 24 up, each on a short curved stem and reaching about 30 from the stalk at the foot; the side spikes stand 53 to 55 out and 55 to 63 high, with two florets a side reaching about 17. Its 丸に五三きり (left page, third row, the leftmost cell), squeezed into its ring: the middle spike 90 high with two florets a side, the side spikes 59 out and 65 high with one a side. The veins, from the same two cells, as parts of the same half-width: in the middle leaf (89 long) a midrib from the joint to the tip and four lines each side. The first leaves the joint and the others leave the midrib about 24, 37 and 51 down it; each runs out and down beside the leaf's edge, bowing outward a little, and stops short of the lower edge about 51, 60, 68 and 75 down. None reaches the tip. A side leaf starts at the joint itself and is about 95 long; its rib leaves the joint about 27 degrees below level, with four long lines above it that leave it at the joint and about 17, 30 and 40 along it and sweep out beside the upper edge, and shorter lines below it. Ours: the middle spike 75 high in 五三桐 and 78 in 五七桐, its lowest buds reaching 27 and 20 from the stalk; the side spikes 56 out, 52 high in 五三桐 and 58 in 五七桐. The middle leaf is 86 long, with a midrib and four veins a side that leave it at the joint and 24, 37 and 51 down and stop 61, 69, 75 and 76 from the joint. A side leaf starts at the joint, is 93 long and 62 wide, and its midrib falls one for every two it runs (about 27 degrees below level); its four veins a side leave the midrib at the joint and 17, 29 and 40 along it. The book's florets are scalloped lumps that touch one another; ours are buds of three discs with white between them, as the crest is drawn solid. The book's rib sits low in its side leaf, with long lines above it and short ones below; ours is on the leaf's own axis with the same veins on both sides. The book's veins bow a little less than ours, and its middle leaf is narrower at the shoulders, so more of its side leaves shows beside the joint. Nothing is taken from Wikimedia Commons or from any modern book.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, third row, the leftmost cell: 丸に五三きり, its ring left out (左頁、三段目、右から四列目（いちばん左）「丸に五三きり」（輪は除く）); public domain (保護期間満了); read 2026-11-24.
+
+- Family use / 使用の記録 — Kobayashi (Narusawa, Yamanashi) · Shimizu (Narusawa, Yamanashi) · Watanabe (Narusawa, Yamanashi) — Narusawa village history, p. 478 / 小林（山梨県鳴沢村）、清水（山梨県鳴沢村）、渡辺（山梨県鳴沢村） — 鳴沢村誌 478ページ ([Source / 出典](https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=18))
 
 89 guides, 9 shapes, 136 steps.
 
@@ -2709,6 +2760,8 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: the book prints the nine-leaf bamboo grass only in a ring, 丸に九枚笹 (frame 37, left page, fourth row, fourth column), the package's maru-ni-kumai-zasa. This is that cell's bamboo grass without its ring. (1892年の紋帳に、この紋そのものの図はありません。紋帳の九枚笹は、輪に入った「丸に九枚笹」（37コマ、左頁、四段目、右から四列目。このパッケージの「丸に九枚笹」）だけです。この紋は、その図の笹を輪なしで描いたものです。)
 
+- Family use / 使用の記録 — Takahashi (Fujiwara, Tamenori line) · Yokoyama (Ono clan) — Numata, Japanese Heraldry, frame 358 / 高橋（藤原氏為憲流）、横山（小野氏） — 沼田頼輔『日本紋章学』358コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/358))
+
 6 guides, 6 shapes, 16 steps.
 
 ## Three bear bamboo-grass leaves · 三枚熊笹 (`sanmai-kuma-zasa`)
@@ -2766,6 +2819,8 @@ The nine bamboo-grass leaves inside a ring about a tenth of the diameter thick, 
 直径の約10分の1の太さの輪の内側に、九枚笹を収め、葉の先を輪から細い白線一本分だけ離します。
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, left page, fourth row, fourth column counted from the right (the leftmost): 丸に九枚笹 (左頁、四段目、右から四列目（いちばん左）「丸に九枚笹」); public domain (保護期間満了); read 2026-11-25.
+
+- Family use / 使用の記録 — Maruyama (Narusawa, Yamanashi) — Narusawa village history, p. 479 / 丸山（山梨県鳴沢村） — 鳴沢村誌 479ページ ([Source / 出典](https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=19))
 
 8 guides, 7 shapes, 22 steps.
 
@@ -2876,6 +2931,20 @@ Measured: The printed cell gives a rounded central blade with a width of 0.63 of
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, right page, fourth row, second column from the right: 米津ささ (右頁、四段目、右から二列目「米津ささ」); public domain (保護期間満了); read 2026-11-28.
 
 314 guides, 21 shapes, 414 steps.
+
+## Embracing palms · 抱き棕櫚 (`daki-shuro`)
+
+Six blades curve from the common foot of the left frond, with their rounded tips reaching successively lower. The right frond is its mirror. The short foot under each frond curves toward the middle, where a narrow parting keeps the two ends distinct.
+
+左の葉の根元から六つの裂片が弧を描いて伸び、丸い先は順に低くなります。右には同じ形を鏡写しに置きます。それぞれの短い根元は中央へ曲がり、細いすき間で左右を分けます。
+
+Note: The paired fronds surround a space shaped like a drop. Each frond has six separately measured blades, and the right frond is the left one mirrored. (左右の葉がしずく形の空間を囲みます。一枚の葉の六つの裂片は別々に測りました。)
+
+Measured: From frame 42, in crop pixels. The left tips are near y = 14, 57, 89, 123, 155 and 185. Their feet gather between crop x = 98 and x = 131 near y = 270–290. The print's outer tips differ by about 5 pixels in height and the left and right outer shoulders vary in width by up to about 7 pixels. The drawing uses the left profile on each side, mirrored about x = 175, so the right frond is made equal to the left: its outer tips move by up to 5 pixels and its outer shoulder by up to 7. The blade tips stop short of the middle of the printed tip lines, so the central channel is wider than the print's, and the print's straight corner cuts and base tick are drawn as a solid foot. The print is an outline and the blades are filled to the middle of its lines. The root beneath the fronds reaches y = 313 with a chosen 4-pixel parting at the centre. The drawing uses 0.608 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, left page, fourth row, third column from the right: だきしゆろ (左頁、四段目、右から三列目「だきしゆろ」); public domain (保護期間満了); read 2026-12-09.
+
+29 guides, 14 shapes, 67 steps.
 
 ## One cedar in a circle · 丸に一本杉 (`maru-ni-ippon-sugi`)
 
@@ -3021,6 +3090,9 @@ Measured: 伊呂波分新撰紋帳 (1892), NDL 780550, frame 20, left page, thir
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, third row, third column counted from the right: たちばな (measured, and drawn with compass and ruler) (左頁、三段目、右から三列目「たちばな」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-05.
 
+- Family use / 使用の記録 — Kojima (Seiwa Genji, Mitsumasa line) — Numata, Japanese Heraldry, frame 327 / 小島（清和源氏満政流） — 沼田頼輔『日本紋章学』327コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/327))
+- Family use / 使用の記録 — Ishii (Genji, line not recorded) · Ono (Fujiwara branch) · Okamoto (Tachibana clan) · Ono (Ono clan) · Kimura (Fujiwara, Hidesato line) · Kubo (Fujiwara branch) · Yamazaki (Tachibana clan) — Numata, Japanese Heraldry, frame 328 / 石井（源氏、系統不明）、大野（藤原氏支流）、岡本（橘氏）、小野（小野氏）、木村（藤原氏秀郷流）、久保（藤原氏支流）、山崎（橘氏） — 沼田頼輔『日本紋章学』328コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/328))
+
 73 guides, 8 shapes, 121 steps.
 
 ## Tachibana in a filled roundel · 石持ち橘 (`kokumochi-tachibana`)
@@ -3080,6 +3152,8 @@ The orange as the book draws it inside a ring: a round fruit with two shoulders 
 Measured: 伊呂波分新撰紋帳 (1892), NDL 780550, frame 20, left page, third row, second column from the right, 丸にたちばな, read at the frame's full size of 4180 pixels. The cell's ring is two printed lines; the middle of the outer one is 163 pixels from the centre and is set on the layout circle, 1.69 pixels to a unit, and the middle of the inner one is 90 units from the centre, so the ring is 6 wide. The print's two halves differ by up to 6 units. Each printed line was read along its middle where the level and upright lines 2.5 units apart cross it, on each half, and the mean of the two halves lies within 1 unit of one circle; the circles named here are those, their centres and widths rounded. The fruit's sides and foot lie on a circle of 50.5 about a point 9.5 above the centre, and each shoulder on a circle of 29 about a point 24 to the side on the same level. The middle segment's top lies on a circle of 15 about the fruit's centre and its sides on circles of 116 that touch it on the fruit's level; an outer segment's side lies on a circle of 36 about the fruit's centre and its top on a circle of 13.5 that touches the 36 from inside, its centre 2.5 above the fruit's level and so 22.4 from the axis. The calyx's upper edge lies on a circle of 26.5 about a point 15 above the centre, the middle of the white line between the calyx and the upright leaf. The upright leaf's edges lie on circles of 60 about points 31 either side of the axis and 32 above the centre. A side leaf's edges lie on circles of 42 about (50, 0) and 51.5 about (26, 44), its fold on a circle of 28 about (68.5, 6). A lower leaf's edges lie on circles of 48 about (59, -71.5) and 43 about (32, -19), its upper edge turns down to the stem on a circle of 28 about (47, -55.5), which touches the first from inside, and its midrib lies on a circle of 107 about (97, -132). The stem is 21 wide, its top 40.5 below the centre and its foot 78.5 below; its arms reach 21.7 from the axis, their tops 54.5 below the centre and their under sides rising from 65.2 below at the stem to 61.7 below at their ends. The stem's foot is rounded on two circles of 3. The stem's top and its arms' ends are the middles of white lines 2.4 wide, so the stem is inked from 41.7 below the centre, its arms to 20.5 from the axis, and a lower leaf from 22.9. The marks at the fruit's foot are 12.6 across in the middle and 8.6 at the sides: the middle one a circle of 6.3 about a point 29 below the centre with two lines ruled from it to a point 45 below, each side one a circle of 4.3 about (13.2, -32.5) with two lines ruled to (5.5, -40.5). The midribs and folds stop 5 short of the leaf tips, where the print's run to the tip. The book draws the crest in outline. A leaf's outer edge is struck on the middle of its printed line. A printed line between two pieces is a white line 2.4 wide: the fruit is struck at 49.5 and 28, 1 inside its printed outline, and the leaves round it are cut back to the same circles opened by 2.4. The segment lines end 14 and 15 below the centre, the mean of the print's two sides, where the print's right middle line runs on, broken, to 23 below.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, third row, second column counted from the right: 丸にたちばな (measured, and drawn with compass and ruler) (左頁、三段目、右から二列目「丸にたちばな」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-05.
+
+- Family use / 使用の記録 — Taniguchi (the surname's recorded crests) — Takazawa, Surname-to-Crest Dictionary, Taniguchi, via the source index / 谷口（名字別の記録にある家紋） — 高澤等『苗字から引く家紋の事典』谷口の項（出典索引経由） ([Source / 出典](https://folklore2017.com/kamon/kamon2/0352.htm))
 
 64 guides, 9 shapes, 110 steps.
 
@@ -3529,6 +3603,9 @@ Measured: The つた of the 1892 crest book (frame 22, right page, row 4, column
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, right page, fourth row, fourth column counted from the right: つた (measured, and drawn with compass and ruler) (右頁、四段目、右から四列目「つた」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
 
+- Family use / 使用の記録 — Matsui (Seiwa Genji branch) — Numata, Japanese Heraldry, frame 373 / 松井（清和源氏支流） — 沼田頼輔『日本紋章学』373コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/373))
+- Family use / 使用の記録 — Otsuka (Fujiwara, Yamakage line) · Fujita (Fujiwara branch) · Matsui (Tachibana clan) — Numata, Japanese Heraldry, frame 374 / 大塚（藤原氏山蔭流）、藤田（藤原氏支流）、松井（橘氏） — 沼田頼輔『日本紋章学』374コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/374))
+
 54 guides, 4 shapes, 95 steps.
 
 ## Ivy in a filled roundel · 石持ち蔦 (`kokumochi-tsuta`)
@@ -3598,6 +3675,8 @@ The ivy leaf inside a ring about a tenth of the diameter thick, a narrow white l
 直径の約10分の1の太さの輪の内側に、蔦の葉を収め、輪とのあいだに細い白線を残します。
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, fourth row, first column counted from the right: 丸に蔦 (左頁、四段目、右から一列目「丸に蔦」); public domain (保護期間満了); read 2026-11-25.
+
+- Family use / 使用の記録 — Morita (the surname's recorded crests) — Takazawa, Surname-to-Crest Dictionary, Morita, via the source index / 森田（名字別の記録にある家紋） — 高澤等『苗字から引く家紋の事典』森田の項（出典索引経由） ([Source / 出典](https://folklore2017.com/kamon/kamon2/0337.htm))
 
 56 guides, 5 shapes, 101 steps.
 
@@ -3983,6 +4062,12 @@ Three leaves and their knot stand at the top. Two mirrored clusters hang around 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, fourth row, second column counted from the right: 下り藤 (右頁、四段目、右から二列目「下り藤」); public domain (保護期間満了); read 2026-11-24.
 
+- Family use / 使用の記録 — Kato (Fujiwara, Toshihito line) · Saito (Fujiwara, Toshihito line) · Suzuki (Seiwa Genji, Yoshiie line) · Harada (Taira branch) · Fujita (Fujiwara, Kanemichi line) · Fujiwara (Fujiwara, Tadazane line, including the Kujō and Ichijō houses) · Yamada (Seiwa Genji, Yorito line) · Yamamoto (Seiwa Genji, Yoshimitsu line) · Yoshida (Uda Genji, Sasaki junior branch) — Numata, Japanese Heraldry, frame 278 / 加藤（藤原氏利仁流）、斎藤（藤原氏利仁流）、鈴木（清和源氏義家流）、原田（平氏支流）、藤田（藤原氏兼通流）、藤原（藤原氏忠実流（九条家・一条家など））、山田（清和源氏頼任流）、山本（清和源氏義光流）、吉田（宇多源氏佐々木庶流） — 沼田頼輔『日本紋章学』278コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/278))
+- Family use / 使用の記録 — Ito (Fujiwara, Hidesato line) · Ito (Fujiwara, Tamenori line) · Uchida (Fujiwara branch) · Endo (Fujiwara branch) · Kondo (Fujiwara, Hidesato line) · Sato (Fujiwara, Hidesato line) · Shimizu (Fujiwara branch) · Takada (Fujiwara, Hidesato line) · Fujimoto (Fujiwara branch) — Numata, Japanese Heraldry, frame 279 / 伊藤（藤原氏秀郷流）、伊藤（藤原氏為憲流）、内田（藤原氏支流）、遠藤（藤原氏支流）、近藤（藤原氏秀郷流）、佐藤（藤原氏秀郷流）、清水（藤原氏支流）、高田（藤原氏秀郷流）、藤本（藤原氏支流） — 沼田頼輔『日本紋章学』279コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/279))
+- Family use / 使用の記録 — Kaneko (Fujiwara branch) · Tanaka (Line not recorded) — Numata, Japanese Heraldry, frame 280 / 金子（藤原氏支流）、田中（系統不明） — 沼田頼輔『日本紋章学』280コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/280))
+- Family use / 使用の記録 — Saito (Narusawa, Yamanashi. The table spells the surname 斉藤) — Narusawa village history, p. 478 household table / 斉藤（山梨県鳴沢村。表では「斉藤」） — 鳴沢村誌 478ページの家紋一覧表 ([Source / 出典](https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=18))
+- Family use / 使用の記録 — Sato (Narusawa, Yamanashi) — Narusawa village history, pp. 477–478 / 佐藤（山梨県鳴沢村） — 鳴沢村誌 477〜478ページ ([Source / 出典](https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=18))
+
 114 guides, 3 shapes, 208 steps.
 
 ## Wisteria flower · 花藤 (`hana-fuji`)
@@ -4007,6 +4092,8 @@ Measured: The span, spacing and proportions of the sprays, crown and solid bar a
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, second row, second column from the right: 柴田ふぢ (右頁、二段目、右から二列目「柴田ふぢ」); public domain (保護期間満了); read 2026-11-27.
 
+- Family use / 使用の記録 — Shibata (Shibata houses. Branch unspecified) — Nippon Tabi Magazine, Shibata family history with Yasuto Fudaba / 柴田（柴田家の用例。系統は不明） — ニッポン旅マガジン「柴田さんのルーツを探せ！」（取材・編集協力 札場靖人） ([Source / 出典](https://tabi-mag.jp/roots-shibata/))
+
 96 guides, 3 shapes, 182 steps.
 
 ## Hanging wisteria in a circle · 丸に下がり藤 (`maru-ni-sagari-fuji`)
@@ -4029,6 +4116,10 @@ Measured: The two racemes taper into the rounded ends at the top. The three leav
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, third row, third column from the right: 上り藤 (右頁、三段目、右から三列目「上り藤」); public domain (保護期間満了); read 2026-11-26.
 
+- Family use / 使用の記録 — Kato (Fujiwara, Toshihito line) · Kondo (Seiwa Genji, Yorikiyo line) · Sakamoto (Taira branch) · Shibata (Seiwa Genji branch) · Takagi (Fujiwara, Michitaka line) · Nakajima (Seiwa Genji branch) · Nakamura (Fujiwara, Michinaga line) — Numata, Japanese Heraldry, frame 278 / 加藤（藤原氏利仁流）、近藤（清和源氏頼清流）、坂本（平氏支流）、柴田（清和源氏支流）、高木（藤原氏道隆流）、中島（清和源氏支流）、中村（藤原氏道長流） — 沼田頼輔『日本紋章学』278コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/278))
+- Family use / 使用の記録 — Ando (Fujiwara, Hidesato line) · Ueno (Fujiwara branch) · Hasegawa (Fujiwara, Hidesato line) · Yamashita (Fujiwara branch) — Numata, Japanese Heraldry, frame 279 / 安藤（藤原氏秀郷流）、上野（藤原氏支流）、長谷川（藤原氏秀郷流）、山下（藤原氏支流） — 沼田頼輔『日本紋章学』279コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/279))
+- Family use / 使用の記録 — Tamura (Sakanoue clan) — Numata, Japanese Heraldry, frame 280 / 田村（坂上氏） — 沼田頼輔『日本紋章学』280コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/280))
+
 97 guides, 3 shapes, 185 steps.
 
 ## Rising wisteria in a circle · 丸に上がり藤 (`maru-ni-agari-fuji`)
@@ -4050,6 +4141,10 @@ The same two clusters, begun nearer the top so that they round the circle almost
 同じ二房を、上の近くから始めて、葉のところでほとんど出会うように、円に沿って回します。
 
 Variant: No cell of its own in the 1892 crest book: no cell is captioned 藤の丸, and the wisteria wreaths on frame 32's right page are other crests. Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。紋帳に「藤の丸」と書かれた図はなく、32コマ、右頁にある、藤を丸く並べた図は別の紋です。寸法を紋帳から測った記録はありません。)
+
+- Family use / 使用の記録 — Ando (Seiwa Genji, Yoshimitsu line, Takeda branch) · Fujii (Fujiwara, Hidesato line) — Numata, Japanese Heraldry, frame 278 / 安藤（清和源氏義光流武田支流）、藤井（藤原氏秀郷流） — 沼田頼輔『日本紋章学』278コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/278))
+- Family use / 使用の記録 — Kubo (Fujiwara branch) · Sano (Fujiwara, Hidesato line) · Sugiyama (Fujiwara branch) — Numata, Japanese Heraldry, frame 279 / 久保（藤原氏支流）、佐野（藤原氏秀郷流）、杉山（藤原氏支流） — 沼田頼輔『日本紋章学』279コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/279))
+- Family use / 使用の記録 — Suzuki (Hozumi clan) — Numata, Japanese Heraldry, frame 280 / 鈴木（穂積氏） — 沼田頼輔『日本紋章学』280コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/280))
 
 0 guides, 7 shapes, 0 steps.
 
@@ -4435,6 +4530,9 @@ Measured: The だきめうが of the 1892 crest book (frame 42, right page, row 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, right page, fourth row, third column: だきめうが (measured, and drawn with compass and ruler) (右頁、四段目の三列目「だきめうが」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
 
+- Family use / 使用の記録 — Matsumoto (Seiwa Genji, Mitsuyoshi line) — Numata, Japanese Heraldry, frame 337 / 松本（清和源氏満快流） — 沼田頼輔『日本紋章学』337コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/337))
+- Family use / 使用の記録 — Masuda (Fujiwara, Yamakage line) — Numata, Japanese Heraldry, frame 338 / 増田（藤原氏山蔭流） — 沼田頼輔『日本紋章学』338コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/338))
+
 63 guides, 2 shapes, 95 steps.
 
 ## Two flowering ginger shoots · 花抱き茗荷 (`hanadaki-myoga`)
@@ -4472,6 +4570,11 @@ Note: Redrawn from 木瓜 in frame 44 of the 1892 crest book, with the side tips
 Measured: Frame 44: the height is about four fifths of the width. With the side tips at 100, the flower reaches 38 above and below and 48 at the sides. The tops of the two bands are measured at about 40 to 47 above and below the heart and 54 to 62 at the sides, middle to middle on the printed lines. The arcs used for the two bands have middle radii of 47.5 and 32, and their centres are 4 past the heart and 26 outward respectively; these centres and radii were chosen to fit the cell's band, not read off it. The 5-wide bands leave a 2.5-wide white gap to each lobe. The curl centres sit at about 50 and 38 degrees from the level in each lobe's own frame, set from the printed ends and rounded so their arcs meet smoothly. Each side stamen is 4 wide and reaches 26, and the join circle of radius 29 fills the pinhole beyond its tip. Opposite bands and the two ends of each band are made exactly equal.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, second row, first column from the right: 木瓜 (左頁、二段目、右から一列目「木瓜」); public domain (保護期間満了); read 2026-12-08.
+
+- Family use / 使用の記録 — Shibata (Seiwa Genji branch) · Takagi (Seiwa Genji, Yorichika line) · Takeuchi (Seiwa Genji branch) · Tanaka (Seiwa Genji, Yoshiie line, Nitta junior branch) — Numata, Japanese Heraldry, frame 684 / 柴田（清和源氏支流）、高木（清和源氏頼親流）、竹内（清和源氏支流）、田中（清和源氏義家流新田庶流） — 沼田頼輔『日本紋章学』684コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/684))
+- Family use / 使用の記録 — Ogawa (Fujiwara, Hidesato line) · Kaneko (Taira, Yoshifumi line) · Goto (Fujiwara, Toshihito line) · Takada (Taira, Takamune line) · Nakayama (Fujiwara branch) · Nishimura (Genji, line not recorded) · Hayashi (Fujiwara branch) · Hirano (Taira, Koremasa line, Hōjō branch) · Mori (Fujiwara branch) · Wada (Taira branch) — Numata, Japanese Heraldry, frame 685 / 小川（藤原氏秀郷流）、金子（平氏良文流）、後藤（藤原氏利仁流）、高田（平氏高棟流）、中山（藤原氏支流）、西村（源氏、系統不明）、林（藤原氏支流）、平野（平氏維将流北条支流）、森（藤原氏支流）、和田（平氏支流） — 沼田頼輔『日本紋章学』685コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/685))
+- Family use / 使用の記録 — Ueno (Ban clan) · Yamada (Sugawara clan) — Numata, Japanese Heraldry, frame 686 / 上野（伴氏）、山田（菅原氏） — 沼田頼輔『日本紋章学』686コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/686))
+- Family use / 使用の記録 — Kudo (Nanbu retainers, including Kudō Suketaka’s family) — Kinsei Komonjokan, historical record no. 57212, the hut and quince listing / 工藤（南部藩の工藤家。工藤祐高の家など） — 近世こもんじょ館、記録57212号「庵内木瓜」 ([Source / 出典](https://komonjokan.net/cgi-bin/komon/kirokukan/kirokukan_view.cgi?code_no=57212&mode=details))
 
 46 guides, 9 shapes, 79 steps.
 
@@ -4522,6 +4625,8 @@ Four blades fall between the four lobes of the quince. A blade is narrow at the 
 Measured: Frame 44: the four blades point diagonally between the lobes. The shoulders are about one third of the motif radius across and the tip reaches about 0.88 of the radius. The blade edges and the gaps beside them are cut on circles struck from the same centres.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, third row, second column from the right: 剣木瓜 (左頁、三段目、右から二列目「剣木瓜」); public domain (保護期間満了); read 2026-11-25.
+
+- Family use / 使用の記録 — Sano (Fujiwara, Hidesato line) — Numata, Japanese Heraldry, frame 685 / 佐野（藤原氏秀郷流） — 沼田頼輔『日本紋章学』685コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/685))
 
 50 guides, 9 shapes, 85 steps.
 
@@ -4608,6 +4713,9 @@ Two ruled slopes meet over a level eave. Two rectangular posts descend from the 
 Measured: Frame 44: the roof is a little over three times as wide as it is high. Each post is about one seventh of the roof width and about one and a third times its height. The quince hangs almost from the eave and nearly reaches the feet of the posts. The lobe that points up reaches a little farther than the one that points down. A narrow white gap is kept against the eave and the posts. Since 木瓜 was redrawn (2026-12-08), the lower band is struck about a centre 5 past the heart, middle radius 47.5, chosen to fit the cell's shorter lower lobe; the other bands are the plain crest's.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, third row, third column from the right: いほりに木瓜 (左頁、三段目、右から三列目「いほりに木瓜」); public domain (保護期間満了); read 2026-11-25.
+
+- Family use / 使用の記録 — Ito (Fujiwara, Tamenori line) · Uchida (Fujiwara branch) — Numata, Japanese Heraldry, frame 685 / 伊藤（藤原氏為憲流）、内田（藤原氏支流） — 沼田頼輔『日本紋章学』685コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/685))
+- Family use / 使用の記録 — Kudo (Izu Kudō, Fujiwara Tamenori line) — Kudō clan reference, Fujiwara branch and crest / 工藤（伊豆の工藤氏。藤原南家為憲流） — 「工藤氏」の項、藤原南家為憲流と庵木瓜 ([Source / 出典](https://zh.wikipedia.org/wiki/%E5%B7%A5%E8%97%A4%E6%B0%8F))
 
 73 guides, 12 shapes, 114 steps.
 
@@ -4812,6 +4920,9 @@ The bamboo grass and gentian scaled to fill a ring about a tenth of the diameter
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, right page, third row, first column counted from the right: 笹りんだう (measured, and drawn with compass and ruler) (右頁、三段目、右から一列目「笹りんだう」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-05.
 
 Variant: No cell of its own in the 1892 crest book: frame 13, where the book prints its gentians, has two gentians in a ring (丸に二ッりんだう, right page, third row, second column) but no bamboo-grass gentian in one. The motif is the package's 笹竜胆 sasa-rindo, measured from its cell, frame 13, right page, third row, first column from the right (笹りんだう), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). (1892年の紋帳に、この紋そのものの図はありません。紋帳の竜胆が並ぶ13コマには、輪に入った二つの竜胆（「丸に二ッりんだう」、右頁、三段目、右から二列目）はありますが、輪に入った笹竜胆はありません。図柄は、紋帳の13コマ、右頁、三段目、右から一列目の「笹りんだう」から測った、このパッケージの「笹竜胆」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。)
+
+- Family use / 使用の記録 — Taniguchi (the surname's recorded crests) — Takazawa, Surname-to-Crest Dictionary, Taniguchi, via the source index / 谷口（名字別の記録にある家紋） — 高澤等『苗字から引く家紋の事典』谷口の項（出典索引経由） ([Source / 出典](https://folklore2017.com/kamon/kamon2/0352.htm))
+- Family use / 使用の記録 — Ishikawa (Narusawa, Yamanashi) — Narusawa village history, p. 478 / 石川（山梨県鳴沢村） — 鳴沢村誌 478ページ ([Source / 出典](https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=18))
 
 81 guides, 10 shapes, 117 steps.
 
@@ -5283,6 +5394,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 141 guides, 5 shapes, 180 steps.
 
+## Perched hawk · 止まり鷹 (`tomari-taka`)
+
+One pointed wing rises at the left and the wider fan opens to the right. The small feathers keep the print's rows, each with a common size. The hooked beak and small eye sit in a white cheek. Loops of cord hang below the perch and two knots at its right end.
+
+左には先のとがった翼が上がり、右には幅広い羽が扇状に開きます。小さな羽は紋帳の段のとおりに並べ、どれも同じ大きさにします。白い頬の中に曲がったくちばしと小さな目を置きます。止まり木の下にひもが垂れ、右端に二つの結び目があります。
+
+Note: The hawk leans over a perch with its wings unevenly raised. Two cords loop below the perch. (鷹は翼を違う高さに広げて止まり木の上で身をかがめます。その下にひもが垂れます。)
+
+Measured: From frame 21, in crop pixels. The upright wing reaches about (144, 17); the rounded right fan runs from (170, 104) to about x = 348. The eye is near (194, 183). The perch is about x = 52–294 at y = 195–211, and the upright continues to y = 323. The back feathers follow the print's rows, with the body's small arcs set to a 7-pixel radius and the wing's to 6, and their placement left as printed (about an 18-pixel pitch, not made exact, so rows are uneven by up to 4 pixels). The wing and fan interiors are reduced to solid black with a few white cuts where the print is densely textured, the body shows about six rows where the print shows seven or eight, the cord loops are thin where the print has a heavy band, and the beak and brow are simplified. The drawing uses 0.547 units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, third row, fourth column from the right: とまりたか (右頁、三段目、右から四列目「とまりたか」); public domain (保護期間満了); read 2026-12-09.
+
+343 guides, 23 shapes, 504 steps.
+
 ## Crossed hawk feathers · 違い鷹の羽 (`chigai-takanoha`)
 
 Two feathers of one size crossed at right angles at their middles, each half a right angle from upright, the one whose tip is at the upper right in front. A feather is two ruled sides and two half circles of its own width. Its shaft is two white lines along its whole length, and comes out past the quill end as a short bar. Two bars cross the feather, each three white chevrons with their points on the shaft, their arms upright and level on the page. The quill end's circle is struck twice more inside the feather, as two white arcs of down.
@@ -5292,6 +5417,9 @@ Two feathers of one size crossed at right angles at their middles, each half a r
 Measured: Measured from 違鷹 in frame 21 of the 1892 crest book (right page, fourth row, first column from the right), at the frame's full size. The book prints the crest in outline; each of its lines is drawn here as a white line of the package's hair weight, 1.6 on the page and so 1.75 in the units below, in black feathers, because an outline shows no width for it. The numbers are read from the feather in front, the only one in full view. The unit is a hundredth of half its length, from its tip to the outermost line of its quill end: 1.62 pixels of the frame. The two shafts lie 44 to 45 degrees from level: drawn 45. In the book the crossing stands 5 nearer the tip than the middle on the feather in front and 5 nearer the quill on the one behind: drawn at the middle of both, the tip at 100 and the quill end at -100. The feather is 93 to 95 wide, its sides straight and its ends round: half its width is drawn 46.5, and each end is a half circle of that radius. The quill end is three lines, 8 apart where they cross the shaft: the end's circle is struck at -53.5, -45.5 and -37.5, the outermost the feather's edge and the other two white arcs that stop 10 degrees short of the sides. The shaft is two lines about 5 apart: drawn 2.6 each side of the middle, from 1 inside the quill end to the tip (ruled to 101 and cut off by the feather's edge). It runs 5 past the quill end, to 105, drawn there as a bar 5.2 wide that starts 3 inside the edge. Each bar is three lines 5.7 apart along the shaft; the middle lines meet the shaft 75 and 141 from the tip, at 25 and -41. Their arms stand upright and level on the page, half a right angle to the shaft, and run to the feather's edge (ruled 70 out and cut off by it). The feather behind is cut away one hair line clear of the one in front. On the book's feather behind, the bars stand nearer the tip (about 60 and 105 from it); ours carries the front feather's bars on both. In this crest the shaft ends, 105, are drawn at the layout circle, 96.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, fourth row, first column from the right: 違鷹 (右頁、四段目、右から一列目「違鷹」); public domain (保護期間満了); read 2026-12-06.
+
+- Family use / 使用の記録 — Ota (Fujiwara, Hidesato line) · Ono (Taira, Yoshifumi line, Chichibu branch) · Kobayashi (Fujiwara branch) · Goto (Fujiwara, Toshihito line) · Noguchi (Fujiwara, Yoshikado line) — Numata, Japanese Heraldry, frame 453 / 太田（藤原氏秀郷流）、小野（平氏良文流秩父支流）、小林（藤原氏支流）、後藤（藤原氏利仁流）、野口（藤原氏良門流） — 沼田頼輔『日本紋章学』453コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/453))
+- Family use / 使用の記録 — Nishimura (Fujiwara branch) · Yamaguchi (Tatara clan) · Yamamoto (Fujiwara branch) — Numata, Japanese Heraldry, frame 454 / 西村（藤原氏支流）、山口（多多良氏）、山本（藤原氏支流） — 沼田頼輔『日本紋章学』454コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/454))
 
 77 guides, 2 shapes, 87 steps.
 
@@ -5450,6 +5578,10 @@ Note: Redrawn from its own cell, 上羽てふ (agehachō), the third column from
 Measured: Measured from 上羽てふ in frame 34 of the 1892 crest book (right page, second row, third column from the right; each label stands to the right of its cell), at the frame's full size. The unit is 1.7 pixels of the frame, and the farthest ink stands 99 from the middle of the butterfly. The book's butterfly is an outline; here it is black, its parts parted by white lines. The near forewing's tip stands 58 left and 72 up; its top edge runs along two arcs, smoother than the book's ruffled edge, to a corner at 12 left and 60 up, and on to the back corner at 40 right and 17 up; its back edge runs down beside the hindwing to the head, and its front edge is one long bowed curve from the tip to the head. Three ringed eyes stand in the wing at 27 left and 50 up, 2 right and 36 up, and 24 right and 20 up, each with a dash below it. The band's foot is two scalloped lines, and below it seven veins are ruled to the head; the book draws each as a heavy line, and here it is one white line, straight where the print's is slightly bowed. The far forewing is a ruffled strip with two ringed eyes, its tip 90 left and 27 down, with a fan of three lines below it. The hindwing reaches 90 to the right, with two lobed tails above it, the left a finger with a notch and the right a finger with a stepped side, and four ribs bowed 3.4 to 7; its rim is drawn smoother than the book's. The curled feeler is a tube of two lines that runs along the near wing's front edge and winds into a curl at the left; the other runs from the head under the far wing to a curl. The head is a dome 27 wide with a ringed eye, the double line of the book's dome drawn as one white arc, and a curled tongue of radius 6 under it. Two bent legs hang to its left; at its right two bent legs and a blade stand under the hindwing, with an arch and a hook at the hindwing's foot. The book's legs are small freehand shapes; their places are read from the cell and each is drawn as a plain bar. What was read as the intent: the three near eyes are made equal (outer radius 5.0, hole 2.4; the print's run 4.6 to 5.5 and 2.2 to 2.9), the two far eyes equal (6.1 and 2.8; the print's 5.9 and 6.4, 2.7 and 3.0), and every dash the same width and length, 12.5 (the print's run 9 to 14). Each dash lies at the slope of its eye's place along the wing, which the print's pairs follow (32, 25 and 10 degrees up to the right for the near eyes, 22 and 38 for the far ones, as measured). To keep the crest's steps within the 50 KB ceiling, the print's second dash under each eye, its third left leg, its fifth hindwing rib, one of the far wing's fan lines, the pointed lobe at the far wing's foot and the small inner curl of the lower feeler are left out, and the band's scallops are drawn as fewer strokes.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, right page, second row, third column from the right: 上羽てふ (右頁、二段目、右から三列目「上羽てふ」); public domain (保護期間満了); read 2026-12-06.
+
+- Family use / 使用の記録 — Ikeda (Seiwa Genji, Yorimitsu line) — Numata, Japanese Heraldry, frame 472 / 池田（清和源氏頼光流） — 沼田頼輔『日本紋章学』472コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/472))
+- Family use / 使用の記録 — Uchida (Fujiwara, Tamenori line) · Yamazaki (Fujiwara, Hidesato line) — Numata, Japanese Heraldry, frame 473 / 内田（藤原氏為憲流）、山崎（藤原氏秀郷流） — 沼田頼輔『日本紋章学』473コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/473))
+- Family use / 使用の記録 — Kono (Ochi clan) — Numata, Japanese Heraldry, frame 474 / 河野（越智氏） — 沼田頼輔『日本紋章学』474コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/474))
 
 269 guides, 6 shapes, 362 steps.
 
@@ -5759,6 +5891,118 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 111 guides, 8 shapes, 154 steps.
 
+## Two bulbuls · 二羽鵯 (`niwa-hiyodori`)
+
+The left bird holds its neck upright and lifts one foot. The right bird stretches its neck, showing a small crest on its head and an open tail. The print also gives the left bird a head tuft, which is not drawn. Each wing has bands and feather divisions measured separately from its part of the cell.
+
+左の鳥は首を立てて片足を上げます。右の鳥は首を伸ばし、小さな冠羽と開いた尾を見せます。左の鳥にも紋帳では冠羽がありますが、描いていません。翼の横筋と羽の分かれ目は、左右の鳥それぞれについて別々に測りました。
+
+Note: The birds turn toward each other with their heads at different heights. The left bird's head tuft is left out. (二羽は頭の高さを変えて向き合います。左の鳥の頭の冠羽は描いていません。)
+
+Measured: From frame 44, in crop pixels. The upright bird's head reaches y = 23 and its beak reaches x = 172. The bird at the right has its beak at (174, 152) and its tail reaches x = 335. The intervening space and the unequal positions of each bird's feet were kept. The two birds are not repeats and nothing was made equal: the band and tail-bar widths of 3.2 to 5.0 pixels are as measured. The print's wing hatching (about 7 to 8 fine lines against 4 broad bands here), the open beaks, the left bird's head tuft and the toed feet are simplified or left out. The printed counter is ひき, and the catalogue reads 二羽 as にわ. The drawing uses 0.503 units per pixel, with most ruled and arced bands 3.2–5.0 crop pixels wide.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, right page, fourth row, fourth column from the right: 二ひきひよとり (右頁、四段目、右から四列目「二ひきひよとり」); public domain (保護期間満了); read 2026-12-09.
+
+183 guides, 33 shapes, 309 steps.
+
+## Phoenix · 鳳凰 (`hoo`)
+
+Four tall curved plumes on each side cradle a right-facing head and its comb. Close to the head the smaller feather ends overlap the two lower fans. The head's eye, its raised curl and the breast are retained as three separate details. The shallow cuts in the breast follow the arc of each row, and the lower fans keep the print's flattening at left and lifted tips at right.
+
+左右四枚ずつの長く曲がる羽が、右向きの頭ととさかを囲みます。頭の近くでは短い羽が下の翼に重なります。目、目の上の巻き、胸をそれぞれ描き分けます。胸の細い切れ込みは段ごとの弧に沿わせ、下の翼は左の平らな先と右の上がった先を残します。
+
+Note: The four long plumes on each side are made exactly symmetric. The tuft by the neck, the barbs of the plumes and the breast are simplified. (左右四枚ずつの長い羽は、きっちり左右対称にしました。首のわきの羽と羽の細かい筋、胸は簡単にしてあります。)
+
+Measured: Frame 10, in crop pixels. The upper pair of tips lie about 11 and 19 pixels either side of x = 171, with the next tips about 31 and 26 pixels from it. Four upward feather paths were read from the left side, with tips in crop rows 17, 38, 61 and 80. The opposing train is their mirror (rule 16): the left side is taken as the intent because the print's right plumes are the more irregular. In the print the first tips lie 11 right and 19 left of x = 171, so the right tip moves 8 pixels (about 4.9 units), and the second tips lie about 26 and 31 pixels out, so the right moves 5 pixels; the third and fourth tips are also set to the left side's positions. The print's right plumes are broader with herringbone barbs and are drawn as narrow blades with ladder ribs, and the tuft and hatched crescent at the left of the neck are drawn as one small blob. The shoulder feathers and the head are filled over the lower fans without a white gap. The left lower fan's ends run from crop (35, 201) to (121, 294) and the right from about (308, 197) to (224, 292). Their side contours are measured separately and their uneven spacing is kept as printed; nothing in the fans was made equal. The eye is centred near (183, 172); its gap reaches 9.2 pixels and its dark centre 5.2. The adjacent curl is regularised to a 9-pixel circle, and the breast and feather cuts are 2.1–4.2 pixels wide. The bands of breast cuts keep the five discernible rows. The drawing uses 0.61 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, left page, first row, first column from the right: 鳳凰 (左頁、一段目、右から一列目「鳳凰」); public domain (保護期間満了); read 2026-12-09.
+
+334 guides, 41 shapes, 492 steps.
+
+## Rain dragon in a circle · 雨竜の丸 (`amaryo-no-maru`)
+
+The printed coil spans about 302 pixels. Smooth the uneven edges of the coil, the head and its narrow mane ribs, clean isolated ink flecks, then centre the drawing on the 200-unit page at 94 units per 153 scan pixels.
+
+紋帳の図は幅約302ピクセルです。丸く巻いた胴、頭、たてがみの細い筋の輪郭を整えて小さな汚れを取り、原図の153ピクセルを94単位として、200単位の枠の中央に置きます。
+
+Note: The dragon coils into a circle, its outline taken from the book's cell with the flecks cleaned. The line is slightly bolder than the print. (竜が丸く巻きます。紋帳の図から輪郭を起こして小さな汚れを取りましたが、線は紋帳より少し太めです。)
+
+Measured: Read from the print: the coil spans about 302 pixels, and a 153-pixel length is set to 94 units. Adopted: the printed outline as vectorised, with isolated flecks and a few interior specks removed, centred on the coil rather than on the ink's bounding box, so the tail hangs lower. The strokes come out slightly bolder than the print's, and the tail and fronds pass outside the 96-unit layout circle by up to 7.7 units. Nothing repeats, so nothing was made equal.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, second row, first column from the right: 雨りやう丸 (右頁二段目右から一列目「雨りやう丸」); public domain (保護期間満了); read 2026-12-09.
+
+1 guides, 1 shapes, 6 steps.
+
+## Dragon in a circle · 竜の丸 (`ryu-no-maru`)
+
+The printed coil spans about 300 pixels. Retain the head in profile, the clawed foot inside the upper arc and the broken field of scales. Clean speckling and set a 160-pixel length read from the print to 94 units on the layout circle.
+
+紋帳の図は幅約300ピクセルです。横向きの顔、胴の上側から内へ出る爪、胴に並ぶ鱗を残します。小さな汚れを取り、原図から測った160ピクセルを94単位として割付の円に収めます。
+
+Note: The head is in profile, with the claw inside the upper arc. The field of scales is coarser than the print's. (頭は横向きで、爪が上の弧の内側に出ます。鱗の目は紋帳より粗くなっています。)
+
+Measured: Read from the print: the coil spans about 300 pixels, and a 160-pixel length is set to 94 units. Adopted: the printed outline as vectorised, with flecks removed. The scale lattice has about half as many cells as the print's, and the lower-left claw and the mouth strokes are heavier. The ink is centred about 2 units low and reaches 93 units from the centre, inside the 96-unit layout circle. Nothing repeats, so nothing was made equal.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, second row, second column from the right: りやうの丸 (右頁二段目右から二列目「りやうの丸」); public domain (保護期間満了); read 2026-12-09.
+
+1 guides, 1 shapes, 6 steps.
+
+## Front-facing dragon in a circle · 竜の丸（正面） (`ryu-no-maru-frame-13`)
+
+The print is about 309 pixels wide and 283 high. Keep the frontal eyes, horns and broad belly segments distinct from the flanking scales. Clean detached ink flecks and set a 157-pixel length read from the print to 94 units.
+
+紋帳の図は幅約309ピクセル、高さ約283ピクセルです。正面を向く顔と角、幅の広い腹の節、両側の鱗をそれぞれ残します。小さな汚れを取り、原図から測った157ピクセルを94単位にします。
+
+Note: The dragon faces forward between flanking scales. The fine texture of the scales is simplified. (竜が正面を向き、両側に鱗が並びます。鱗の細かい模様は簡単にしてあります。)
+
+Measured: Read from the print: about 309 by 283 pixels, and a 157-pixel length set to 94 units. Adopted: the printed outline as vectorised, with detached flecks and the printed page rule removed. The scale ground is solid black with white flecks where the print is stippled, and the jaw teeth and mane lines are heavier. The ink sits about 2.7 units low of centre, and its lower right reaches about 100 units from the centre, past the 96-unit layout circle. The caption 龍の丸 has no kana, so the reading りゅう is adopted. Nothing repeats, so nothing was made equal.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, left page, fourth row, fourth column from the right: 龍の丸 (左頁四段目右から四列目「龍の丸」); public domain (保護期間満了); read 2026-12-09.
+
+1 guides, 1 shapes, 6 steps.
+
+## Three dragon swords and a bar · 竜三つ剣に一の字 (`ryo-mitsu-ken-ni-ichi-no-ji`)
+
+The printed ring is about 310 pixels across. The printed bar's shoulders differ in height by about 3 pixels, the side blades' outer elbows by 15, and their slots' tips by 13. Mirror the bar's ends and the side blades, keeping the upright blade separate. Scale the curved foot's 130-pixel reach to 75.7 units.
+
+紋帳の輪は直径約310ピクセルです。原図では一の字の両端の肩が約3ピクセル、左右の剣の外側の折れ目が約15ピクセル、剣の中の切れ込みの先が約13ピクセルずれています。一の字の両端と左右の剣を対称にそろえ、中央の剣は独立させます。根元の弧は中心から130ピクセルを75.7単位とします。
+
+Note: The printed foot touches the ring's inner line. Here the standard white is kept between them. (紋帳では根元が輪の内側の線につきます。ここでは標準の白を間に残します。)
+
+Measured: Read from the print: the ring about 310 pixels across; the bar's shoulders differ in height by about 3 pixels, the side blades' outer elbows by 15 and their slot tips by 13. Adopted: the bar's ends and the side blades are exact mirrors (rule 16), so the right end's chamfer is used at both ends where the print's left end is squared, and the right slot is as wide as the left; the upright blade is drawn as printed. The white between blades is 3.5 cell pixels, about 2 units, and the foot's 130-pixel reach is set to 75.7 units, which is 96 less the ring's 16.8 and 3.5 more.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, first row, second column from the right: りやう三ッけんニ一の字 (右頁一段目右から二列目「りやう三ッけんニ一の字」); public domain (保護期間満了); read 2026-12-09.
+
+30 guides, 6 shapes, 53 steps.
+
+## Three dragon scales · 竜三つ鱗 (`ryo-mitsu-uroko`)
+
+Three equal scales shaped like crowns, stacked like 三つ鱗: two side by side, their upper corners meeting, and one in front, its foot on the line of their corners. Each scale is ruled: a level foot, two sides that flare outward, and a top edge that runs from each corner down to a shallow dip and up to a point in the middle. Inside, white lines draw an upright triangle from a little above the corners, well under the point, down to the foot, and three ribs on each side, short white strokes that all point to one spot below the foot. A white line parts the front scale from the two behind. The book prints the scales in outline; here they are black and its printed lines are white gaps, as the package draws its outlined crests.
+
+王冠のような形の、同じ鱗を三つ、三つ鱗のように積みます。下の二つは横に並べ、上の角をつき合わせます。上の一つは前に置き、その底を下の二つの角の高さにそろえます。どの鱗も定規で引きます。底は水平で、左右の辺は外へ開き、上の辺は、角から少し下がって浅いくぼみを作り、また上がって、まん中でとがります。中には白い線で、角より少し上（とがった先よりずっと下）から底までの三角形と、左右に三本ずつの短い筋を描きます。筋はどれも、底より下の一点に向かいます。前の鱗と後ろの二つの間には白い線を残します。紋帳では鱗を線だけで描いていますが、ここでは鱗を黒くぬり、印刷の線を白いすき間にしています。
+
+Note: Three matching scale crowns. (同じ形の鱗です。)
+
+Measured: Read from its own cell, in its pixels, at the middle of the printed lines. A scale is about 138 across at its corners and 100 at its foot, 80 from the corners to the foot; its point stands 24 above the corners (20 in the front scale, 24 and 27 in the lower two) and its dips 8 below them, 32 out from the middle. The inner triangle rises from a base 24 across on the foot to 3 above the corners. The ribs, three a side, run from 22 to 66 below the corners (21 to 59 in the front scale, about 24 to 76 in the lower two), 27, 40 and 53 out at their tops, and point to a spot 155 below the corners. The lower pair's corners meet under the front scale, whose foot lies on their corner line. The print's three scales differ by up to 10 in these sizes (the front scale is shallower, its corners 8 apart in height), and its ribs are uneven in number, length and spacing; the drawing makes the three scales exactly equal and each exactly symmetric, with three ribs a side, and sets the crest's centre on the smallest circle that holds it. The printed lines, about 3 pixels wide, are white gaps 3 pixels wide (2 units of the 200 page), and the white that parts the front scale from the two behind is as wide, ruled on lines set off from its foot and sides.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, fourth row, first column from the right: りやう三ッうろこ (右頁、四段目、右から一列目「りやう三ッうろこ」); public domain (保護期間満了); read 2026-12-09.
+
+78 guides, 3 shapes, 87 steps.
+
+## Interlocked rain dragons · 入れ違い雨竜 (`irechigai-amaryo`)
+
+The print is about 294 pixels wide by 229 high. The left-pointing head, the plume to the right and the crooked curls around the edge are kept in their individual positions. Clean ink flecks and set a 149-pixel length read from the print to 94 units.
+
+紋帳の図は幅約294ピクセル、高さ約229ピクセルです。左を向く頭、右に開くたてがみ、まわりの曲がった巻きを原図の位置に残します。小さな汚れを取り、原図から測った149ピクセルを94単位にします。
+
+Note: Two rain dragons cross, and the mane opens to the right. The eye dot is not drawn, and the mane ribs are thicker than the print's. (二匹の雨竜が入れ違いに組み合い、たてがみは右に開きます。目の点は描かず、たてがみの筋は紋帳より太くなっています。)
+
+Measured: Read from the print: about 294 by 229 pixels, and a 149-pixel length set to 94 units. Adopted: the printed outline as vectorised, with flecks and the printed margin rule removed, and the curls kept at their printed places. Differences from the print: the small dot inside the head is missing, the whisker's double line and the two buds at its root are closed up, the upper mane ribs fuse into thicker bands, and the strokes are slightly bolder overall. Nothing repeats, so nothing was made equal.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, first row, first column from the right: いれちがひ雨りやう (右頁一段目右から一列目「いれちがひ雨りやう」); public domain (保護期間満了); read 2026-12-09.
+
+1 guides, 1 shapes, 6 steps.
+
 ## Three lightning spirals · 三つ稲妻 (`mitsu-inazuma`)
 
 A regular hexagon drawn as a cube, its three faces round the middle. The hexagon's corners are marked by stepping the compass round the outer circle from the top; its rim is the band between two hexagons 5 apart, and the three edges that part the faces run from the middle to every second corner. Each face holds a square spiral, a band 5 wide whose runs lie along the face's two edges, that starts on one edge and turns in three turns to a short hook. The spiral of the top face is built in full and the other two where they stand, a third and two thirds of a turn round.
@@ -5949,6 +6193,12 @@ Compared: The book's cell was read on 2026-12-06 for comparison only. In its pix
 
 Compared with 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, right page, first row, third column counted from the right: 九よう (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) (右頁、一段目、右から三列目「九よう」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません）); public domain (保護期間満了); read 2026-12-06.
 
+- Family use / 使用の記録 — Okada (Seiwa Genji, Yoshimitsu line) · Murakami (Seiwa Genji, Yorikiyo line) · Murata (Seiwa Genji, Yoshiie line, Nitta branch) — Numata, Japanese Heraldry, frame 194 / 岡田（清和源氏義光流）、村上（清和源氏頼清流）、村田（清和源氏義家流新田支流） — 沼田頼輔『日本紋章学』194コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/194))
+- Family use / 使用の記録 — Ono (Genji, line not recorded) · Nomura (Uda Genji, Sasaki junior branch) · Hashimoto (Fujiwara, Morotada line) · Hayashi (Fujiwara, Toshihito line) · Hara (Seiwa Genji branch) · Hara (Taira, Yoshifumi line) · Hirano (Taira, Koremasa line, Hōjō branch) · Yamada (Seiwa Genji, Mitsumasa line) · Watanabe (Saga Genji) — Numata, Japanese Heraldry, frame 195 / 大野（源氏、系統不明）、野村（宇多源氏佐々木庶流）、橋本（藤原氏師尹流）、林（藤原氏利仁流）、原（清和源氏支流）、原（平氏良文流）、平野（平氏維将流北条支流）、山田（清和源氏満政流）、渡辺（嵯峨源氏） — 沼田頼輔『日本紋章学』195コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/195))
+- Family use / 使用の記録 — Abe (Abe clan (安倍)) · Inoue (Fujiwara branch) · Sano (Fujiwara, Hidesato line) · Tamura (Sakanoue clan) — Numata, Japanese Heraldry, frame 196 / 阿部（安倍氏）、井上（藤原氏支流）、佐野（藤原氏秀郷流）、田村（坂上氏） — 沼田頼輔『日本紋章学』196コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/196))
+- Family use / 使用の記録 — Chiba (Chiba clan of Shimōsa, Myōken worship) — Chiba City, Chiba clan Q&A / 千葉（下総の千葉氏。妙見信仰） — 千葉市「千葉氏入門Q&A」 ([Source / 出典](https://www.city.chiba.jp/chiba-shi/about/qa.html))
+- Family use / 使用の記録 — Ishida (the Ishida clan, which Mitsunari also used alongside his banner) — Japanese Wikipedia, Ishida Mitsunari, crest section / 石田（石田氏。三成も旗印のほかに用いた） — 日本語版ウィキペディア「石田三成」家紋の節 ([Source / 出典](https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%94%B0%E4%B8%89%E6%88%90))
+
 8 guides, 9 shapes, 19 steps.
 
 ## Overlapping outlined nine luminaries · 陰重ね九曜 (`kage-kasane-kuyo`)
@@ -6017,6 +6267,8 @@ A disc with six more round it, all of one size: the compass is stepped round the
 
 Variant: No cell of its own in the 1892 crest book: the book's seven-disc crests are other forms, such as いんよう七ッほし (frame 10, right page, fourth row, second column) and ともゑ七ッほし (frame 11, right page, fourth row, fourth column); there is no plain seven luminaries. It is a plain geometric construction of seven discs. Its proportions were measured from present-day pictures (NOTICE.md), not from the book. (1892年の紋帳に、この紋そのものの図はありません。紋帳の七つの丸の紋は、「いんよう七ッほし」（10コマ、右頁、四段目、右から二列目）や「ともゑ七ッほし」（11コマ、右頁、四段目、右から四列目）のような別の形で、ふつうの七曜はありません。七つの丸を並べた簡単な作図です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。)
 
+- Family use / 使用の記録 — Ishikawa (Seiwa Genji, Yorichika line) · Wada (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 198 / 石川（清和源氏頼親流）、和田（平氏良文流） — 沼田頼輔『日本紋章学』198コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/198))
+
 7 guides, 7 shapes, 18 steps.
 
 ## Seven luminaries in a circle · 丸に七曜 (`maru-ni-shichiyo`)
@@ -6062,6 +6314,9 @@ Strike the crescent, then a single star disc high on the left between its horns.
 Measured: A single round star stands high toward the left, between the crescent horns. The crescent uses the package's existing compass construction.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, right page, row 4, second column from the right: 月ほし (measured, and drawn with compass and ruler) (右頁、四段目、右から二列目「月ほし」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+
+- Family use / 使用の記録 — Endo (Tajima-no-kami branch of the Endō head house) — Endō head house, family history / 遠藤（遠藤宗家の但馬守を名乗った系統） — 遠藤宗家「由緒」 ([Source / 出典](https://endosoke.org/historic.html))
+- Family use / 使用の記録 — Chiba (Chiba clan of Shimōsa, Myōken worship) — Chiba City, Chiba clan Q&A / 千葉（下総の千葉氏。妙見信仰） — 千葉市「千葉氏入門Q&A」 ([Source / 出典](https://www.city.chiba.jp/chiba-shi/about/qa.html))
 
 3 guides, 2 shapes, 12 steps.
 
@@ -6111,6 +6366,8 @@ Measured: Measured from the book's cell, in its pixels, the outer edge of the ou
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, right page, second row, first column counted from the right: 丸ニ三ッ星 (measured, and drawn with compass and ruler) (右頁、二段目、右から一列目「丸ニ三ッ星」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
+- Family use / 使用の記録 — Abe (Narusawa, Yamanashi) — Narusawa village history, p. 481 / 阿部（山梨県鳴沢村） — 鳴沢村誌 481ページ ([Source / 出典](https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=21))
+
 7 guides, 4 shapes, 19 steps.
 
 ## Three stars and a brushed one in a medium ring · 中輪に三つ星に一の字 (`chuwa-ni-mitsu-boshi-ni-ichi-no-ji`)
@@ -6122,6 +6379,8 @@ Strike a medium ring around three equal discs, one above two. Set a broad brushe
 Measured: Three discs about 74 pixels across sit inside a ring about 306 pixels across. Below them the brushed 一 is about 213 pixels wide, with a shallow curved upper edge and rounded ends of different shapes. The drawing uses the standard medium ring, centres the upper disc and keeps the rounded rather than squared stroke from the book.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, left page, first row, fourth column from the right: 中ワニ三ッほし一 (measured, and drawn with compass and ruler) (左頁、一段目、右から四列目「中ワニ三ッほし一」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+
+- Family use / 使用の記録 — Watanabe (Narusawa Watanabe households, traditionally linked to the Saga Genji) — Narusawa village history, pp. 475–478, 丸に三つ星一文字 / 渡辺（鳴沢村の渡辺家。嵯峨源氏の流れと伝わる） — 鳴沢村誌 475〜478ページ「丸に三つ星一文字」 ([Source / 出典](https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=18))
 
 8 guides, 5 shapes, 26 steps.
 
@@ -6240,6 +6499,8 @@ Three discs of one size, 27 across the radius, set like the character 品, one a
 同じ大きさの円を三つ、品の字に並べ（上に一つ、下に二つ）、その下に横長の棒を一本置きます。円の半径は27で、中心は (0, 68)、(32, 15)、(-32, 15) です。棒は -24 と -64 の水平線の間にあり、中心から左右に71、高さは40で、四つの角は外の円の内側にあります。
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, right page, third row, first column counted from the right: 三ッほし一ッ引 (three discs over one bar; measured, and drawn with compass and ruler) (右頁、三段目、右から一列目「三ッほし一ッ引」（三つの円の下に棒が一本ある図。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+
+- Family use / 使用の記録 — Watanabe (Saga Genji) — Numata, Japanese Heraldry, frame 203 / 渡辺（嵯峨源氏） — 沼田頼輔『日本紋章学』203コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/203))
 
 7 guides, 4 shapes, 18 steps.
 
@@ -6785,6 +7046,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 93 guides, 7 shapes, 119 steps.
 
+## General's court cap · 大将烏帽子 (`taisho-eboshi`)
+
+The crown rises from a bowed band and folds forward into a rounded tip. The fold and its seam are separate lines of paper. Under the band, four curved cords overlap with narrow partings at the crossings and end in separately shaped tassels.
+
+弓なりの帯から帽子が立ち上がり、前に折れた先が丸くなります。折り目と縫い目は白いすき間で分けます。帯の下では四本の紐が弧を描いて重なり、交わるところに細いすき間を残し、左右で形の違う房につながります。
+
+Note: The folded crown leans to one side. The loops and unequal tassels follow the book's cell, drawn filled where the print is outlined. (折った頭は片側に傾きます。紐の輪と左右で形の違う房は紋帳の図に合わせ、輪郭だけの図を黒く塗りました。)
+
+Measured: Frame 43 at the middle of the printed lines. The cap runs from crop x = 51 to 299 and reaches y = 13. Its bowed band runs from about crop (51, 174) to (261, 176) and is 6 pixels deep at the left, about 14 in the middle and 21 at the right. The tassels are drawn with more bumps than the print's two or three smooth puffs. The folded tip is read between crop (183, 59) and (260, 113), and the vertical seam under it is drawn 3.2 pixels wide. Nothing here repeats, so nothing was made equal: the four cord runs are as printed, 9, 8, 9 and 9 pixels wide; the white left at crossings is 2 pixels on either side. The larger left tassel ends near y = 280, and the right tassel reaches y = 135. The drawing uses 0.55 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, first row, first column from the right: 大将えぼし (右頁、一段目、右から一列目「大将えぼし」); public domain (保護期間満了); read 2026-12-09.
+
+86 guides, 14 shapes, 181 steps.
+
 ## Open fan · 扇 (`ogi`)
 
 An open folding fan. The paper is the band between two arcs about the pivot, 56 degrees each side of upright, with thin white fold lines; a guard runs up each edge and five ribs fan out between them from the pivot.
@@ -6792,6 +7067,8 @@ An open folding fan. The paper is the band between two arcs about the pivot, 56 
 開いた扇です。地紙は、要を中心とする二つの弧にはさまれた帯で、垂直から左右に56度ずつ開き、細い白い折り目を入れます。両端に親骨を一本ずつ、その間に要から五本の骨を広げます。
 
 Variant: No cell of its own in the 1892 crest book: no cell is captioned 扇 alone, and 35 L r2 c2 ひらき末扇 is another fan. The nearest five-ribbed fan is the fan of 五本骨日の丸扇 (frame 35, right page, third row, fourth column), the cell the package's 五本骨扇 gohonbone-ogi is measured from. Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。「扇」とだけ書かれた図はなく、35コマ、左頁、二段目、右から二列目の「ひらき末扇」は別の扇です。いちばん近い五本骨の扇は「五本骨日の丸扇」（35コマ、右頁、三段目、右から四列目）の扇で、このパッケージの「五本骨扇」はこの図から測っています。この紋の寸法を紋帳から測った記録はありません。)
+
+- Family use / 使用の記録 — Maruyama (Saga Genji) — Numata, Japanese Heraldry, frame 565 / 丸山（嵯峨源氏） — 沼田頼輔『日本紋章学』565コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/565))
 
 54 guides, 9 shapes, 64 steps.
 
@@ -6830,6 +7107,8 @@ Measured: The 1892 crest book has no cell for the plain five-bone fan. It is mea
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, right page, third row, fourth column from the right: 五本骨日の丸扇 (the fan, without its sun disc) (右頁、三段目、右から四列目「五本骨日の丸扇」（日の丸を除いた扇）); public domain (保護期間満了); read 2026-12-06.
 
 Variant: No cell of its own in the 1892 crest book: the book has no plain five-ribbed fan. Every part of it is the fan of 五本骨日の丸扇 (frame 35, right page, third row, fourth column), measured from that cell and drawn without its sun disc. (1892年の紋帳に、この紋そのものの図はありません。五本骨の扇だけの図はありません。どの部分も「五本骨日の丸扇」（35コマ、右頁、三段目、右から四列目）の扇で、その図から測り、日の丸をのぞいて描いています。)
+
+- Family use / 使用の記録 — Ono (Taira) — Numata, Japanese Heraldry, frame 565 / 大野（平氏） — 沼田頼輔『日本紋章学』565コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/565))
 
 29 guides, 3 shapes, 43 steps.
 
@@ -7317,6 +7596,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 101 guides, 2 shapes, 143 steps.
 
+## Star-studded helmet · 星兜 (`hoshi-kabuto`)
+
+The rounded helmet bowl has five columns of studs. Two flaring horns stand behind it and the fold at each side is left open. Three stepped rows of radial plates spread below the bowl, with gaps between their ribs. A solid apron closes the last row.
+
+丸い鉢には五列の鋲を並べます。鉢の後ろに左右へ広がる二本の角を立て、両脇の折り返しは中を白く残します。鉢の下では放射状の札を三段に広げ、札の間にすき間を残します。いちばん下の段は黒い帯でふさぎます。
+
+Note: The rivets are the helmet's stars. The two horns and the three protective rows are made symmetric, and the rivets sit on the rib seams. (星は鉢の鋲です。左右の角と首を守る三段の札を左右対称にそろえ、鋲はすじの上に並べました。)
+
+Measured: Frame 19, in the native crop. The bowl rises to about crop y = 55 and its foot to y = 140. The two horn tips differ by 5 to 9 pixels and are made equal about x = 174 in the drawing, and the horn curls are reduced to 4-pixel gaps. The rivet columns lie on the seams where the print sets them inside the panels, the finial disc above the bowl is not in the print, and the apron meets at a small notch at the bottom centre. The print is an outline, and the helmet is filled with the lines left white. The bottoms of the three neck rows lie at y = 172, 204 and 239. The plate gaps have a chosen width of 4 pixels, and the rivet holes a radius of 4.1 pixels, based on the irregular printed cutouts. The curling marks on the horns are separate 4-pixel gaps. The apron reaches y = 270 and the drawing uses 0.532 page units to a pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, left page, third row, second column from the right: ほしかぶと (左頁、三段目、右から二列目「ほしかぶと」); public domain (保護期間満了); read 2026-12-09.
+
+197 guides, 10 shapes, 249 steps.
+
 ## Two opposed sickles · 二つ鎌 (`futatsu-kama`)
 
 Two sickles turn half a circle apart to enclose a diamond-shaped opening. Each crescent passes behind the other sickle's rounded handle.
@@ -7631,6 +7924,8 @@ Measured: There are four rounded peripheral eyes and four quarter-circle opening
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, left page, second row, third column from the right: 内田くつわ (左頁、二段目、右から三列目「内田くつわ」); public domain (保護期間満了); read 2026-11-26.
 
+- Family use / 使用の記録 — Uchida (Omigawa domain’s Uchida house, Fujiwara Tamenori line) — Meimeihata crest reference, Uchida horse bit / 内田（小見川藩主の内田家。藤原氏為憲流） — 命名旗の家紋事典「内田轡」 ([Source / 出典](https://meimeihata.com/blog/archives/kamon/syoubu/kutuwa/utidakutuwa/))
+
 13 guides, 6 shapes, 29 steps.
 
 ## Outlined horse bit · 陰の轡 (`kage-no-kutsuwa`)
@@ -7666,6 +7961,8 @@ A cart wheel: a rim in eight parts, a ring of eight felloes inside it, eight spo
 Measured: The 源氏車 of the 1892 crest book (frame 27, right page, fourth row, second column from the right), its circles fitted by least squares on points read off the middles of the cell's printed lines: the outside 156.7 px, the line between the rim and the felloes 128.3, the line inside the felloes 97.4 and the hub 25.0, so in a reach of 100 the rim runs from 100 to 82, the felloes from 82 to 62 and the hub is 16 (each the middle of its printed line, which is a hair of white between the pieces). Angles are counted anticlockwise from the right. The rim has eight joins drawn as single lines, so a hair of white, at 16.6, 64.0, 112.3, 161.7, 204.8, 246.2, 294.3 and 337.5 degrees, about 22 degrees off the axes. The felloes have eight joins drawn as two lines, a wedge of white 3.6 to 6.5 degrees wide (5.1 on average; the one at 354 degrees is printed closed), at 38.9, 87.4, 135.7, 183.8, 228.0, 270.8, 317.3 and 353.6 degrees, on the axes. Sixteen lines run straight out from the hub to the felloes, 18 to 29 degrees apart (22.5 on average), about 11 degrees off the axes: like the six-part wheel 六ッワリ源氏車 on the same page, they are read as the two sides of eight spokes widening outwards, each a sixteenth of the turn, with white between. The book is line art and does not show which eight of the sixteen sectors are inked; the spokes are inked under the rim joins, so that the felloe joins fall between them, the arrangement of the six-part wheel's cell, where the pair of lines under each rim join brackets one sector and the felloe join lies between two such pairs. Inking the other eight would put a felloe join at the tip of every spoke. Construction rule 16: the print is cut by hand, its circles a little out of round with centres up to 2 px (1.3 units) apart, and its joins and lines uneven; read as the intent, the circles are made concentric, the joins exactly 45 degrees apart (the rim joins moved by up to 5.9 degrees, the felloe joins by up to 6.4), the spokes' sides exactly 22.5 degrees apart (moved by up to about 7) and every felloe join the same 5 degrees wide. No number is taken from a Wikimedia Commons picture.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, right page, fourth row, second column from the right: 源氏車 (右頁、四段目、右から二列目「源氏車」); public domain (保護期間満了); read 2026-12-06.
+
+- Family use / 使用の記録 — Sato (One Satō household in Tome, Miyagi) — Sanuma Rotary Club bulletin, no. 34, member’s account / 佐藤（宮城県登米市の佐藤家） — 佐沼ロータリークラブ週報 第34号・会員の家の記録 ([Source / 出典](https://sanuma-rc.jp/wp-content/uploads/2021-2022_2819_34.pdf))
 
 31 guides, 11 shapes, 48 steps.
 
@@ -9981,18 +10278,6 @@ Compared with 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 8 guides, 3 shapes, 19 steps.
 
-## Ryō three scales · りょう三つ鱗 (`ryo-mitsu-uroko`)
-
-Three equal scales shaped like crowns, stacked like 三つ鱗: two side by side, their upper corners meeting, and one in front, its foot on the line of their corners. Each scale is ruled: a level foot, two sides that flare outward, and a top edge that runs from each corner down to a shallow dip and up to a point in the middle. Inside, white lines draw an upright triangle from a little above the corners, well under the point, down to the foot, and three ribs on each side, short white strokes that all point to one spot below the foot. A white line parts the front scale from the two behind. The book prints the scales in outline; here they are black and its printed lines are white gaps, as the package draws its outlined crests.
-
-王冠のような形の、同じ鱗を三つ、三つ鱗のように積みます。下の二つは横に並べ、上の角をつき合わせます。上の一つは前に置き、その底を下の二つの角の高さにそろえます。どの鱗も定規で引きます。底は水平で、左右の辺は外へ開き、上の辺は、角から少し下がって浅いくぼみを作り、また上がって、まん中でとがります。中には白い線で、角より少し上（とがった先よりずっと下）から底までの三角形と、左右に三本ずつの短い筋を描きます。筋はどれも、底より下の一点に向かいます。前の鱗と後ろの二つの間には白い線を残します。紋帳では鱗を線だけで描いていますが、ここでは鱗を黒くぬり、印刷の線を白いすき間にしています。
-
-Measured: Read from its own cell, in its pixels, at the middle of the printed lines. A scale is about 138 across at its corners and 100 at its foot, 80 from the corners to the foot; its point stands 24 above the corners (20 in the front scale, 24 and 27 in the lower two) and its dips 8 below them, 32 out from the middle. The inner triangle rises from a base 24 across on the foot to 3 above the corners. The ribs, three a side, run from 22 to 66 below the corners (21 to 59 in the front scale, about 24 to 76 in the lower two), 27, 40 and 53 out at their tops, and point to a spot 155 below the corners. The lower pair's corners meet under the front scale, whose foot lies on their corner line. The print's three scales differ by up to 10 in these sizes (the front scale is shallower, its corners 8 apart in height), and its ribs are uneven in number, length and spacing; the drawing makes the three scales exactly equal and each exactly symmetric, with three ribs a side, and sets the crest's centre on the smallest circle that holds it. The printed lines, about 3 pixels wide, are white gaps 3 pixels wide (2 units of the 200 page), and the white that parts the front scale from the two behind is as wide, ruled on lines set off from its foot and sides.
-
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, fourth row, first column from the right: りやう三ッうろこ (右頁、四段目、右から一列目「りやう三ッうろこ」); public domain (保護期間満了); read 2026-12-07.
-
-78 guides, 3 shapes, 87 steps.
-
 ## Three scales in a circle · 丸に三つ鱗 (`maru-ni-mitsu-uroko`)
 
 The three scales set inside a ring of about a tenth of the diameter, the triangle's corners a finger's width off it.
@@ -10399,6 +10684,8 @@ Measured: The printed circle is about 190 pixels across against a point-up hexag
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, right page, second row, first column from the right: 亀甲花びし (右頁、二段目、右から一列目「亀甲花びし」); public domain (保護期間満了); read 2026-11-27.
 
+- Family use / 使用の記録 — Endo (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 653 / 遠藤（平氏良文流） — 沼田頼輔『日本紋章学』653コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/653))
+
 27 guides, 7 shapes, 50 steps.
 
 ## Open curved tortoise shell · 反り形亀甲崩し (`sorikata-kikko-kuzushi`)
@@ -10552,6 +10839,8 @@ A thick ring: a disc with a round hole in the middle, the hole four tenths of th
 Compared: The book's cell was read on 2026-12-06 for comparison only. In its pixels, registered by the outer edge of its outer circle (160.5 px = 96 units): the hole's radius to the middle of its line is 37.5 (ours 38.4), 0.39 of the disc across (0.40 ours); the print's hole stands 2.9 units off the middle of its disc. Within the working line of 3 units or 10%.
 
 Compared with 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, left page, second row, first column counted from the right: じやの目 (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) (左頁、二段目、右から一列目「じやの目」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません）); public domain (保護期間満了); read 2026-12-06.
+
+- Family use / 使用の記録 — Kato (Kiyomasa and the Hiroshima Katō household) — Yatsushiro City Museum, Katō jinbaori / 加藤（加藤清正と広島の加藤家） — 八代市立博物館「黒羅紗地蛇目紋陣羽織」 ([Source / 出典](https://www.city.yatsushiro.kumamoto.jp/museum/search/dtl.jsp?cgid=83&kid=94583&searchstr=))
 
 2 guides, 1 shapes, 8 steps.
 
@@ -10771,6 +11060,10 @@ Measured: Measured from 左り二ッともゑ in frame 11 of the 1892 crest book
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, third row, first column from the right: 左り二ッともゑ (右頁、三段目、右から一列目「左り二ッともゑ」); public domain (保護期間満了); read 2026-12-06.
 
+- Family use / 使用の記録 — Sugimoto (Taira branch) — Numata, Japanese Heraldry, frame 640 / 杉本（平氏支流） — 沼田頼輔『日本紋章学』640コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/640))
+- Family use / 使用の記録 — Fukuda (Fujiwara branch) — Numata, Japanese Heraldry, frame 642 / 福田（藤原氏支流） — 沼田頼輔『日本紋章学』642コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/642))
+- Family use / 使用の記録 — Koyama (Shimotsuke Oyama house) — Saitama Prefectural Library, list of related crests / 小山（下野の小山氏） — 埼玉県立図書館「関係家紋一覧」 ([Source / 出典](https://www.lib.pref.saitama.jp/reference/docs/libletter38.pdf#page=12))
+
 8 guides, 2 shapes, 18 steps.
 
 ## Right two-comma tomoe · 右二つ巴 (`migi-futatsu-tomoe`)
@@ -10785,6 +11078,8 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: the book has only the left-turning 左り二ッともゑ (frame 11, right page, third row, first column). This is that cell reflected left to right, every number as there. (1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは左向きの「左り二ッともゑ」（11コマ、右頁、三段目、右から一列目）だけです。この紋は、その図を左右反転したもので、寸法はすべてその図のとおりです。)
 
+- Family use / 使用の記録 — Koyama (Fujiwara, Hidesato line) — Numata, Japanese Heraldry, frame 641 / 小山（藤原氏秀郷流） — 沼田頼輔『日本紋章学』641コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/641))
+
 8 guides, 2 shapes, 18 steps.
 
 ## Left three-comma tomoe · 左三つ巴 (`hidari-mitsu-tomoe`)
@@ -10797,6 +11092,11 @@ Measured: The source is the full-width three-comma cell 11 R3 C2, reflected. In 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, third row, second column from the right: 右三ッともゑ, reflected left to right (右頁、三段目、右から二列目「右三ッともゑ」を左右反転); public domain (保護期間満了); read 2026-11-29.
 
+- Family use / 使用の記録 — Kojima (Seiwa Genji, Mitsumasa line) · Matsuo (Seiwa Genji, Yoshitaka line) · Yamashita (Seiwa Genji branch) — Numata, Japanese Heraldry, frame 639 / 小島（清和源氏満政流）、松尾（清和源氏義隆流）、山下（清和源氏支流） — 沼田頼輔『日本紋章学』639コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/639))
+- Family use / 使用の記録 — Okamoto (Fujiwara, Michikane line, Utsunomiya branch) · Tanaka (Tachibana clan) · Fujii (Murakami Genji, Akamatsu branch) — Numata, Japanese Heraldry, frame 640 / 岡本（藤原氏道兼流宇都宮支流）、田中（橘氏）、藤井（村上源氏赤松支流） — 沼田頼輔『日本紋章学』640コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/640))
+- Family use / 使用の記録 — Miyazaki (Fujiwara branch) — Numata, Japanese Heraldry, frame 641 / 宮崎（藤原氏支流） — 沼田頼輔『日本紋章学』641コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/641))
+- Family use / 使用の記録 — Masuda (Fujiwara branch) — Numata, Japanese Heraldry, frame 642 / 増田（藤原氏支流） — 沼田頼輔『日本紋章学』642コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/642))
+
 7 guides, 3 shapes, 16 steps.
 
 ## Right three-comma tomoe · 右三つ巴 (`migi-mitsu-tomoe`)
@@ -10808,6 +11108,8 @@ Divide the outer circle into three equal arcs. Join each round head to the rim w
 Measured: In hundredths of the printed outer radius, the upper head rounds to about 37 around a point 44 above the centre. The shoulder meets the rim about 10 degrees clockwise from upright. The inner tail reads as an arc of about 65, ending at a pointed notch against the head. A tangent circle joins the shoulder smoothly to the head. The three outer spans are regularized to equal thirds.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, third row, second column from the right: 右三ッともゑ (右頁、三段目、右から二列目「右三ッともゑ」); public domain (保護期間満了); read 2026-11-29.
+
+- Family use / 使用の記録 — Nomura (Uda Genji branch) — Numata, Japanese Heraldry, frame 639 / 野村（宇多源氏支流） — 沼田頼輔『日本紋章学』639コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/639))
 
 7 guides, 3 shapes, 16 steps.
 
@@ -10928,6 +11230,11 @@ Four petals about a round middle, the two at the sides longer than the two above
 Measured: The 花びし of the 1892 crest book (frame 8, left page, row 1, column 1 from the right), read on a grid as parts of half its width. The flower is 0.71 as high as it is wide. The notches between the petals stand 0.45 across and 0.36 up, so 0.58 from the centre, on lines through the centre. The petal that points up reaches 0.72, with side lobes that reach 0.45 across at 0.45 up; the petal that points to the side reaches 1.0, with side lobes that reach 0.34 up at 0.62 across. The ring in the middle is 0.12, and the stamens run out from it to 0.32 above and below and to 0.38 at the sides. The book draws it by hand, with the left petal longer than the right; the drawing makes the four quarters alike.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, left page, first row, first column counted from the right: 花びし (measured, and drawn with compass and ruler) (左頁、一段目、右から一列目「花びし」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
+
+- Family use / 使用の記録 — Arai (Seiwa Genji, Yoshiie line, Nitta branch) · Imai (Seiwa Genji, Yoshiie line, Nitta branch) — Numata, Japanese Heraldry, frame 651 / 新井（清和源氏義家流新田支流）、今井（清和源氏義家流新田支流） — 沼田頼輔『日本紋章学』651コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/651))
+- Family use / 使用の記録 — Aoki (Seiwa Genji, Yoshimitsu line, Takeda branch) · Ishikawa (Seiwa Genji, Yorichika line) · Imai (Seiwa Genji, Yoshimitsu line, Takeda branch) · Kondo (Seiwa Genji, Yoshimitsu line, Takeda branch) · Takeda (Seiwa Genji, Yoshimitsu line) · Maruyama (Seiwa Genji, Yoshimitsu line, Takeda branch) — Numata, Japanese Heraldry, frame 652 / 青木（清和源氏義光流武田支流）、石川（清和源氏頼親流）、今井（清和源氏義光流武田支流）、近藤（清和源氏義光流武田支流）、武田（清和源氏義光流）、丸山（清和源氏義光流武田支流） — 沼田頼輔『日本紋章学』652コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/652))
+- Family use / 使用の記録 — Nakajima (Uda Genji) · Matsui (Genji branch, exact line unknown) — Numata, Japanese Heraldry, frame 653 / 中島（宇多源氏）、松井（源氏とされるが詳しい系統は不明） — 沼田頼輔『日本紋章学』653コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/653))
+- Family use / 使用の記録 — Aoki (Tanji clan) · Inoue (Tatara clan) · Nakagawa (Fujiwara, Kosemaro line) — Numata, Japanese Heraldry, frame 654 / 青木（丹治氏）、井上（多多良氏）、中川（藤原氏巨勢麿流） — 沼田頼輔『日本紋章学』654コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/654))
 
 18 guides, 5 shapes, 37 steps.
 
@@ -11247,6 +11554,9 @@ Measured: Frame 8: the upright petals reach about 80 in a side reach of 100, and
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, left page, third row, first column from the right: 剣花びし (左頁、三段目、右から一列目「剣花びし」); public domain (保護期間満了); read 2026-11-25.
 
+- Family use / 使用の記録 — Nakano (Seiwa Genji, Tameyoshi line) — Numata, Japanese Heraldry, frame 652 / 中野（清和源氏為義流） — 沼田頼輔『日本紋章学』652コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/652))
+- Family use / 使用の記録 — Takahashi (Takahashi clan) — Numata, Japanese Heraldry, frame 654 / 高橋（高橋氏） — 沼田頼輔『日本紋章学』654コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/654))
+
 30 guides, 9 shapes, 55 steps.
 
 ## Sword flower lozenge in a circle · 丸に剣花菱 (`maru-ni-ken-hanabishi`)
@@ -11271,6 +11581,8 @@ Measured: The Wikimedia Commons picture Japanese Crest soroi Futatu Hiki, read a
 
 Variant: No cell of its own in the 1892 crest book: the book's two bars are in a ring, 七ッワリ二ッ引 (frame 43, left page, fourth row, third column), and there are no two bars alone. It is a plain geometric construction of two level bars. Its proportions were measured from present-day pictures (NOTICE.md), not from the book. (1892年の紋帳に、この紋そのものの図はありません。紋帳の二つ引は輪に入った「七ッワリ二ッ引」（43コマ、左頁、四段目、右から三列目）だけで、二つ引だけの図はありません。横の棒を二本並べた簡単な作図です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。)
 
+- Family use / 使用の記録 — Ichikawa (Uda Genji, Sasaki junior branch) — Numata, Japanese Heraldry, frame 671 / 市川（宇多源氏佐々木庶流） — 沼田頼輔『日本紋章学』671コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/671))
+
 7 guides, 2 shapes, 14 steps.
 
 ## One bar in a circle · 丸に一つ引両 (`maru-ni-hitotsu-hikiryo`)
@@ -11294,6 +11606,9 @@ Three level bars, the middle one 0.26 of the width high and the outer two 0.27, 
 Measured: The Wikimedia Commons picture Japanese Crest mitu Hikiryou, read along the upright line through the centre in its own pixels (688 across): the bars 150, 145 and 150 high and the two whites 10 each, the whole 556 across and 465 high, so the middle bar is 0.261 of the width, an outer one 0.270 and a white 0.018, and the four outer corners stand 362 from the centre.
 
 Variant: No cell of its own in the 1892 crest book: the book's three bars are in a ring or a frame, or joined (frame 43, left page, second to fourth columns), and there are no three bars alone. It is a plain geometric construction of three level bars. Its proportions were measured from present-day pictures (NOTICE.md), not from the book. (1892年の紋帳に、この紋そのものの図はありません。紋帳の三つ引は、輪や枠に入ったもの、つないだものだけで（43コマ、左頁、右から二列目から四列目）、三つ引だけの図はありません。横の棒を三本並べた簡単な作図です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。)
+
+- Family use / 使用の記録 — Miura (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 673 / 三浦（平氏良文流） — 沼田頼輔『日本紋章学』673コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/673))
+- Family use / 使用の記録 — Ishii (Line not recorded) — Numata, Japanese Heraldry, frame 674 / 石井（系統不明） — 沼田頼輔『日本紋章学』674コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/674))
 
 9 guides, 3 shapes, 18 steps.
 
@@ -11340,6 +11655,8 @@ Three level bars across a ring about a tenth of the diameter thick, each bar a l
 直径の約10分の1の太さの輪に、横棒を三本渡します。棒は、間の白より少し細くします。
 
 Variant: No cell of its own in the 1892 crest book: the book's ringed three bars are 丸ニ立三ッ引 (frame 43, left page, second row, third column), upright, and 丸ニ□三ッ引 (third row, third column), its bars clear of the ring: other forms. It is a plain geometric construction of three level bars, set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。紋帳の輪に入った三つ引は、縦の「丸ニ立三ッ引」（43コマ、左頁、二段目、右から三列目）と、棒が輪から離れた「丸ニ□三ッ引」（三段目、右から三列目）で、どちらも別の形です。横の棒を三本並べた簡単な作図で、このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。)
+
+- Family use / 使用の記録 — Miura (Sagami Miura line. Also recorded at Narusawa) — Narusawa village history, pp. 476–478 / 三浦（相模の三浦氏の流れ。鳴沢村にも記録がある） — 鳴沢村誌 476〜478ページ ([Source / 出典](https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=18))
 
 8 guides, 4 shapes, 20 steps.
 
@@ -11448,6 +11765,8 @@ Three lozenges stood one on another, the middle one the largest, so that the two
 Measured: Measured from the book's cell, in its pixels, the outer edge of the outline: the middle lozenge's side corners 151.7 from the middle, its sides rising 0.61 of the way across (0.65 above and 0.57 below in the print, read as even); the other two lozenges alike, their side corners 80.5 from the upright line and 67 above and below the middle, their sides 0.68 of the way across (the print's 0.69 above, 0.67 below), their far corners 122 above and below (the print's 126 and 118). In parts of 100 for the middle lozenge's corner: centres 44.2 out, corners 53.1 wide, 36.3 high, the middle one 61.0 high.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, third row, third column counted from the right: 松川菱 (measured, and drawn with compass and ruler) (右頁、三段目、右から三列目「松川菱」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+- Family use / 使用の記録 — Ichikawa (Seiwa Genji, Yoshimitsu line, Ogasawara branch) · Ogawa (Seiwa Genji, Yoshimitsu line) · Miura (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 656 / 市川（清和源氏義光流小笠原支流）、小川（清和源氏義光流）、三浦（平氏良文流） — 沼田頼輔『日本紋章学』656コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/656))
 
 17 guides, 1 shapes, 24 steps.
 
@@ -11573,6 +11892,9 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: the book prints the three-storey lozenge only as three together, 三ッもり三がいひし (frame 43, left page, fourth row, first column from the right), and as three plain lozenges one over another, 重ね三がいひし (the same page, first row, second column from the right). This is one of the three of that 三ッもり三がいひし cell, alone, measured from that cell. (1892年の紋帳に、この紋そのものの図はありません。紋帳の三階菱は、三つ一組にした「三ッもり三がいひし」（43コマ、左頁、四段目、右から一列目）と、ふつうの菱を三つ重ねた「重ね三がいひし」（同じ頁、一段目、右から二列目）だけです。この紋は、その「三ッもり三がいひし」の三つのうちの一つだけを描いたものです。寸法はそのコマから測りました。)
 
+- Family use / 使用の記録 — Imai (Seiwa Genji, Yoshimitsu line, Ogasawara branch) · Ueda (Seiwa Genji, Yoshimitsu line, Ogasawara branch) · Nakano (Fujiwara, Hidesato line) · Nakayama (Fujiwara, Yoshikado line) — Numata, Japanese Heraldry, frame 656 / 今井（清和源氏義光流小笠原支流）、上田（清和源氏義光流小笠原支流）、中野（藤原氏秀郷流）、中山（藤原氏良門流） — 沼田頼輔『日本紋章学』656コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/656))
+- Family use / 使用の記録 — Iwasaki (Iwasaki Yatarō’s household, Aki, Tosa) — Kōchi City local history, Iwasaki birthplace / 岩崎（土佐安芸の岩崎弥太郎の家） — 高知市歴史散歩「岩崎弥太郎生家」 ([Source / 出典](https://www.city.kochi.kochi.jp/akarui/rekishi/re0907.htm))
+
 23 guides, 1 shapes, 34 steps.
 
 ## Stacked three-storey lozenge · 重ね三階菱 (`kasane-sangai-bishi`)
@@ -11610,6 +11932,8 @@ Compared: The book's cell was read on 2026-12-06 for comparison only. In its pix
 Compared with 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, fourth row, second column counted from the right: 丸に武田ひし (the lozenges without the ring; the same motif as wari-bishi; the drawing was compared with this cell on 2026-12-06, not measured from it) (右頁、四段目、右から二列目「丸に武田ひし」（輪を除いた菱の部分。割菱と同じ図柄。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません）); public domain (保護期間満了); read 2026-12-06.
 
 Variant: No cell of its own in the 1892 crest book: the book prints these four lozenges only in a ring, 丸に武田ひし (frame 43, right page, fourth row, second column from the right). This is that cell's lozenges without the ring. (1892年の紋帳に、この紋そのものの図はありません。紋帳の武田菱は、輪に入った「丸に武田ひし」（43コマ、右頁、四段目、右から二列目）だけです。この紋は、その図の菱を輪なしで描いたものです。)
+
+- Family use / 使用の記録 — Takeda (Kai Takeda house, Seiwa Genji, Yoshimitsu line) — Yamanashi Prefectural Library, origins of the Takeda lozenge / 武田（甲斐武田氏。清和源氏義光流） — 山梨県立図書館「武田菱の由来について知りたい」 ([Source / 出典](https://crd.ndl.go.jp/reference/entry/index.php?id=1000000862&page=ref_view))
 
 16 guides, 4 shapes, 28 steps.
 
@@ -11857,6 +12181,8 @@ Compared: The book's cell was read on 2026-12-06 for comparison only. In its pix
 
 Compared with 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, left page, third row, third column counted from the right: □ん四ッ目 (the first character of the label is not read for certain; the drawing was compared with this cell on 2026-12-06, not measured from it) (左頁、三段目、右から三列目「□ん四ッ目」（最初の一文字は読み切れていません。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません）); public domain (保護期間満了); read 2026-12-06.
 
+- Family use / 使用の記録 — Sasaki (Ōmi Sasaki, Rokkaku branch) — the blog 佐々木哲学校, History of the Four-Eye Crest, with the Sasaki genealogies / 佐々木（近江の佐々木氏の六角家） — 佐々木哲のブログ「四つ目結紋の歴史」（佐々木系図など） ([Source / 出典](https://satetsu.seesaa.net/article/200504article_2.html))
+
 23 guides, 4 shapes, 34 steps.
 
 ## Three eyes · 三つ目 (`mitsume`)
@@ -12096,6 +12422,8 @@ Four squares set two by two with their sides upright and level, a small square h
 Measured: Measured from the book's cell, in its pixels, the outer edge of each outline: the four squares 106, 106, 103 and 108 across and 115, 114, 112 and 110 high, read as even squares of 109.75; the white between them 5.5 (6 across, 4.5 up and down); the four holes 22 across, to the middle of their lines (27 by 26, 15 by 23, 26 by 22 and 16 by 21 in the print). So across the crest 225 parts, a square 109.75, a hole 22.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, left page, third row, fourth column counted from the right: 平四ッ目 (measured, and drawn with compass and ruler) (左頁、三段目、右から四列目「平四ッ目」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+- Family use / 使用の記録 — Kimura (Uda Genji, Sasaki branch) · Sasaki (Uda Genji (surname printed as 佐佐木)) · Yoshida (Uda Genji) — Numata, Japanese Heraldry, frame 692 / 木村（宇多源氏佐々木支流）、佐々木（宇多源氏。原文の表記は「佐佐木」）、吉田（宇多源氏） — 沼田頼輔『日本紋章学』692コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/692))
 
 17 guides, 4 shapes, 28 steps.
 
