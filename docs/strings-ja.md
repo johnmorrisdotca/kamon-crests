@@ -894,6 +894,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `imo-kashiwa` name | いも柏 (いもかしわ) | Three small-scaled oak leaves |
 | `imo-kashiwa` construction | ふくらみのある細い三枚の柏を、小さな丸い中心に合わせます。 | Three narrow, rounded oak leaves meet in a small round joint. |
 | `imo-kashiwa` source, place | 左頁、一段目、右から三列目「いもかしワ」 | left page, first row, third column from the right: いもかしワ |
+| `itowa-ni-musubi-gashiwa` name | 糸輪に結び柏 (いとわにむすびがしわ) | Fine-line knotted oak leaves |
+| `itowa-ni-musubi-gashiwa` construction | 17コマの図から帯のなめらかな弧を測り、先端を中心から約151画素にそろえます。帯を三等分の角度で回し、下を通るところを白く抜きます。 | Frame 17 gives the smooth paired arcs and tips roughly 151 pixels from the centre. The band repeats in three equal turns, and the crossings are cut where each band runs underneath. |
+| `itowa-ni-musubi-gashiwa` note | なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。 | Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open. |
+| `itowa-ni-musubi-gashiwa` source, place | 右頁、三段目、右から一列目「糸にむすび柏」 | right page, third row, first column from the right: 糸にむすび柏 |
 | `kabu-gashiwa` name | かぶ柏 (かぶかしわ) | Three pointed oak leaves |
 | `kabu-gashiwa` construction | 丸い中心から、縁がぎざぎざの柏を三枚、外へ向けて開きます。 | Three jagged oak leaves turn away from a round heart. |
 | `kabu-gashiwa` source, place | 右頁、四段目、右から二列目「かぶかしワ」 | right page, fourth row, second column from the right: かぶかしワ |

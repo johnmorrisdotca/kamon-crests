@@ -970,6 +970,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 32 guides, 4 shapes, 54 steps.
 
+## Fine-line knotted oak leaves · 糸輪に結び柏 (`itowa-ni-musubi-gashiwa`)
+
+Frame 17 gives the smooth paired arcs and tips roughly 151 pixels from the centre. The band repeats in three equal turns, and the crossings are cut where each band runs underneath.
+
+17コマの図から帯のなめらかな弧を測り、先端を中心から約151画素にそろえます。帯を三等分の角度で回し、下を通るところを白く抜きます。
+
+Note: Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open. (なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。)
+
+Measured: The two arcs of each strand are scaled at 0.62 units per pixel. The three tips and crossings were aligned to exact 120-degree turns.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, third row, first column from the right: 糸にむすび柏 (右頁、三段目、右から一列目「糸にむすび柏」); public domain (保護期間満了); read 2026-12-09.
+
+7 guides, 3 shapes, 17 steps.
+
 ## Three pointed oak leaves · かぶ柏 (`kabu-gashiwa`)
 
 Three jagged oak leaves turn away from a round heart.

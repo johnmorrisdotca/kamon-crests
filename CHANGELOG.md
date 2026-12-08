@@ -30,6 +30,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **糸輪に結び柏 (`itowa-ni-musubi-gashiwa`).** Three smooth oak-leaf bands knotted in frame 17. 17コマから、なめらかな柏の葉の形を三つ組んだ糸輪に結び柏を描きました。
+
 - **結び柏 (`musubi-gashiwa`).** A knot of three scalloped oak-leaf bands from frame 17. 17コマから、柏の葉の形をした波形の帯を三つ組んだ結び柏を描きました。
 
 - **抱き入り鷹の羽 (`daki-iri-takanoha`).** Two crossed spotted feathers with folded ends from frame 21. 21コマから、折り返しと丸い斑のある二枚の羽を描きました。

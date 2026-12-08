@@ -1,5 +1,5 @@
 import { sanmaiGashiwaBuild } from "./drawn/sanmai-gashiwa.ts";
-import { musubiGashiwaBuild } from "./drawn/kashiwa-knots.ts";
+import { itowaNiMusubiGashiwaBuild, musubiGashiwaBuild } from "./drawn/kashiwa-knots.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { TSURU_GASHIWA_REACH, tsuruGashiwaBuild, imoKashiwaBuild, hosowaNiImoKashiwaBuild } from "./drawn/kashiwa.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
@@ -120,4 +120,23 @@ export const musubiGashiwa = defineCrest({
   note: { en: "Three scalloped bands form an oak-leaf knot. A white break shows which band passes underneath.", ja: "波形の帯を三つ組み、柏の葉の形にします。白いすき間で下を通る帯を示します。" },
   source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "right page, fourth row, first column from the right: ゆふむすびかしは", ja: "右頁、四段目、右から一列目「ゆふむすびかしは」" }, read: "2026-12-09", measured: true },
   build: musubiGashiwaBuild,
+});
+
+export const itowaNiMusubiGashiwa = defineCrest({
+  id: "itowa-ni-musubi-gashiwa",
+  name: { en: "Fine-line knotted oak leaves", ja: "糸輪に結び柏" },
+  reading: "いとわにむすびがしわ",
+  romaji: "itowa ni musubi gashiwa",
+  frame: "none",
+  motifs: musubiGashiwa.motifs,
+  families: [],
+  aliases: ["糸にむすび柏", "いとわにむすびかしわ", "itowa ni musubi kashiwa"],
+  construction: {
+    en: "Frame 17 gives the smooth paired arcs and tips roughly 151 pixels from the centre. The band repeats in three equal turns, and the crossings are cut where each band runs underneath.",
+    ja: "17コマの図から帯のなめらかな弧を測り、先端を中心から約151画素にそろえます。帯を三等分の角度で回し、下を通るところを白く抜きます。",
+  },
+  measured: "The two arcs of each strand are scaled at 0.62 units per pixel. The three tips and crossings were aligned to exact 120-degree turns.",
+  note: { en: "Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open.", ja: "なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。" },
+  source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "right page, third row, first column from the right: 糸にむすび柏", ja: "右頁、三段目、右から一列目「糸にむすび柏」" }, read: "2026-12-09", measured: true },
+  build: itowaNiMusubiGashiwaBuild,
 });

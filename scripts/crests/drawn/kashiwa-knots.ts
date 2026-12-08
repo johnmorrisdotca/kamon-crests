@@ -29,3 +29,11 @@ export function musubiGashiwaBuild(c: Builder): void {
     contour([[[0, 146], -6], [[-12, 116], -8], [[-33, 84], -6], [[-37, 57], -5], [[-43, 32], -4], [[-39, 4], -6], [[-26, -23], -6], [[0, -43], -6], [[24, -56], -6], [[54, -61], -7], [[90, -64], -4]], 146),
     .55, [-24, -38]);
 }
+
+/** The smooth oak knot in frame 17 R r3c1 keeps the same order at the three crossings. */
+export function itowaNiMusubiGashiwaBuild(c: Builder): void {
+  drawKnot(c,
+    contour([[[0, 151], -111]], 151),
+    contour([[[0, 134], -94]], 134),
+    .62, [-22, -40]);
+}
