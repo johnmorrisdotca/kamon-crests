@@ -1,6 +1,6 @@
 # The catalogue
 
-1067 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1083 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -82,24 +82,34 @@
 | 1036 | `hirado-kaji` | 平戸梶 | Hirado paper-mulberry leaf | kaji | house | none | paper-mulberry ×1 | 7407 |
 | 11 | `mitsu-gashiwa` | 三つ柏 | Three oak leaves | kashiwa | base | none | oak ×3 | 11757 |
 | 400 | `imo-kashiwa` | いも柏 | Three small-scaled oak leaves | kashiwa | form | none | oak ×3 | 6174 |
+| 1079 | `itowa-ni-musubi-gashiwa` | 糸輪に結び柏 | Fine-line knotted oak leaves | kashiwa | form | none | oak ×3 | 976 |
 | 402 | `kabu-gashiwa` | かぶ柏 | Three pointed oak leaves | kashiwa | form | none | oak ×3 | 3481 |
+| 1083 | `kashiwa-tomoe` | 柏巴 | Three turning oak leaves | kashiwa | form | none | oak ×3 | 7938 |
+| 1080 | `maru-ni-demitsu-kashiwa` | 丸に出三つ柏 | Three spreading oak leaves in a circle | kashiwa | form | ring-medium | oak ×3 | 4361 |
+| 1078 | `musubi-gashiwa` | 結び柏 | Knotted oak leaves | kashiwa | form | none | oak ×3 | 3269 |
 | 399 | `tsuru-gashiwa` | 蔓柏 | Trailing oak leaves | kashiwa | form | none | oak ×3 | 8496 |
+| 1081 | `tsuyo-itowa-tosa-gashiwa` | 通用糸輪土佐柏 | Tosa oak leaves in a thread ring | kashiwa | form | ring-thread | oak ×3 | 3898 |
 | 208 | `maru-ni-ichimai-gashiwa` | 丸に一枚柏 | One oak leaf in a circle | kashiwa | count | ring-medium | oak ×1 | 1548 |
+| 1084 | `yotsu-tsuru-gashiwa` | 四つ蔓柏 | Four trailing oak leaves | kashiwa | count | none | oak ×4 | 8976 |
 | 12 | `maru-ni-mitsu-gashiwa` | 丸に三つ柏 | Three oak leaves in a circle | kashiwa | frame | ring-medium | oak ×3 | 11895 |
 | 949 | `kikko-ni-mitsu-gashiwa` *variant* | 亀甲に三つ柏 | Three oak leaves in a hexagon | kashiwa | frame | hexagon | oak ×3 | 11949 |
 | 401 | `hosowa-ni-imo-kashiwa` | 細輪にいも柏 | Three small-scaled oak leaves in a fine ring | kashiwa | frame | ring-thin | oak ×3 | 6314 |
 | 973 | `maru-ni-tsuru-gashiwa` *variant* | 丸に蔓柏 | Trailing oak leaves in a circle | kashiwa | frame | ring-medium | oak ×3 | 8564 |
 | 223 | `chigai-gashiwa` | 違い柏 | Crossed oak leaves | kashiwa | arrangement | none | oak ×2 | 2765 |
 | 968 | `maru-ni-chigai-gashiwa` *variant* | 丸に違い柏 | Crossed oak leaves in a circle | kashiwa | frame | ring-medium | oak ×2 | 2812 |
+| 1082 | `chudaki-gashiwa` | 中抱き柏 | Two deeply curved oak leaves | kashiwa | arrangement | none | oak ×2 | 4492 |
 | 207 | `daki-gashiwa` | 抱き柏 | Embracing oak leaves | kashiwa | arrangement | none | oak ×2 | 3223 |
 | 961 | `maru-ni-daki-gashiwa` *variant* | 丸に抱き柏 | Embracing oak leaves in a circle | kashiwa | frame | ring-medium | oak ×2 | 3389 |
 | 737 | `mitsuba-gashiwa` | 三つ葉柏 | Three notched oak leaves | kashiwa | arrangement | none | oak ×3 | 4421 |
 | 1037 | `sanmai-gashiwa` | 三枚柏 | Three oak leaves, one upright | kashiwa | arrangement | none | oak ×3 | 4158 |
 | 13 | `katabami` | 片喰 | Wood sorrel | katabami | base | none | wood-sorrel ×3 | 980 |
 | 358 | `mitsu-wari-katabami` | 三つ割り片喰 | Three split wood-sorrel leaves | katabami | form | none | wood-sorrel ×3 | 1887 |
+| 1070 | `tsuru-katabami` | 蔓片喰 | Vine wood sorrel | katabami | form | none | wood-sorrel ×3 | 3124 |
 | 14 | `maru-ni-katabami` | 丸に片喰 | Wood sorrel in a circle | katabami | frame | ring-medium | wood-sorrel ×3 | 1285 |
 | 15 | `kikko-ni-katabami` *variant* | 亀甲に片喰 | Wood sorrel in a hexagon | katabami | frame | hexagon | wood-sorrel ×3 | 1353 |
+| 1071 | `futowa-ni-tsuru-katabami` | 太輪に蔓片喰 | Vine wood sorrel in a thick ring | katabami | frame | ring-thick | wood-sorrel ×3 | 2663 |
 | 168 | `ken-katabami` | 剣片喰 | Sword wood sorrel | katabami | combination | none | wood-sorrel ×3, sword ×3 | 1345 |
+| 1072 | `maru-ni-hanare-ken-katabami` | 丸に離れ剣片喰 | Separated sword wood sorrel in a circle | katabami | frame | ring-medium | wood-sorrel ×3, sword ×3 | 1502 |
 | 169 | `maru-ni-ken-katabami` | 丸に剣片喰 | Sword wood sorrel in a circle | katabami | frame | ring-medium | wood-sorrel ×3, sword ×3 | 1412 |
 | 927 | `kokumochi-katabami` | 石持ち片喰 | Wood sorrel on a black disc | katabami | combination | none | wood-sorrel ×3, black-disc ×1 | 1530 |
 | 357 | `sakai-katabami` | 酒井片喰 | Sakai wood sorrel | katabami | house | ring-medium | wood-sorrel ×3 | 1325 |
@@ -390,11 +400,15 @@
 | 30 | `oda-mokko` | 織田木瓜 | Oda quince | mokko | form | mokko | plum ×5 | 3925 |
 | 158 | `uri` | 瓜 | Melon | mokko | form | mokko | plum ×5 | 4001 |
 | 162 | `mitsu-uri` | 三つ瓜 | Three melons | mokko | count | none | quince-lobes ×3 | 2492 |
+| 1085 | `ryo-no-mokko` | りょうの木瓜 | Ryō quince | mokko | count | none | quince-lobes ×3 | 4820 |
+| 1073 | `maru-ni-neji-mokko` | 丸に捻じ木瓜 | Twisted quince whirl in a circle | mokko | count | ring-thin | quince-lobes ×5 | 1972 |
+| 1074 | `neji-mokko` | 捻じ木瓜 | Twisted quince blossom | mokko | count | none | quince-lobes ×5, karahana ×1 | 4852 |
 | 1044 | `ota-mokko` | 太田木瓜 | Ōta quince | mokko | count | none | quince-lobes ×5, karahana ×1 | 4626 |
 | 155 | `iori-mokko` | 庵木瓜 | Quince blossom in a hut | mokko | frame | iori | quince-lobes ×4, karahana ×1 | 3118 |
 | 154 | `maru-ni-mokko` | 丸に木瓜 | Quince blossom in a circle | mokko | frame | ring-medium | quince-lobes ×4, karahana ×1 | 3206 |
 | 1012 | `maru-ni-kara-mokko` *variant* | 丸に唐木瓜 | Chinese quince blossom in a circle | mokko | frame | ring-medium | quince-lobes ×4, karahana ×1 | 3468 |
 | 969 | `maru-ni-ken-mokko` *variant* | 丸に剣木瓜 | Sword quince blossom in a circle | mokko | frame | ring-medium | quince-lobes ×4, sword ×4 | 5028 |
+| 1075 | `itowa-ni-nozoki-mokko` | 糸輪に覗き木瓜 | Peeping quince blossom in a thread ring | mokko | arrangement | ring-thread | quince-lobes ×3, karahana ×1 | 2608 |
 | 835 | `mitsuwari-mokko` | 三つ割り木瓜 | Three split quince blossoms | mokko | arrangement | none | quince-lobes ×3, karahana ×3 | 6061 |
 | 393 | `tsuru-mokko` | 蔓木瓜 | Quince blossom with vines | mokko | arrangement | none | quince-lobes ×4, karahana ×1 | 4794 |
 | 620 | `uri-ni-chigai-takanoha` | 瓜に違い鷹の羽 | Crossed hawk feathers in a melon | mokko | combination | mokko | hawk-feather ×2 | 5812 |
@@ -451,6 +465,8 @@
 | 661 | `yotsu-kan-fukura-suzume` | 四つ環ふくら雀 | Puffed sparrow in four curled bands | suzume | combination | none | sparrow ×1, curled-band ×4 | 4604 |
 | 1053 | `tomari-taka` | 止まり鷹 | Perched hawk | taka | base | none | hawk ×1, perch ×1 | 13054 |
 | 35 | `chigai-takanoha` | 違い鷹の羽 | Crossed hawk feathers | takanoha | base | none | hawk-feather ×2 | 3222 |
+| 1077 | `daki-iri-takanoha` | 抱き入り鷹の羽 | Crossed spotted hawk feathers with folded ends | takanoha | form | none | hawk-feather ×2 | 9987 |
+| 1076 | `geishu-takanoha` | 芸州鷹の羽 | Geishū crossed hawk feathers | takanoha | form | ring-thin | hawk-feather ×2 | 12640 |
 | 713 | `kokumochi-chigai-takanoha` | 石持ち違い鷹の羽 | Crossed hawk feathers in a solid disc | takanoha | tone | none | hawk-feather ×2 | 4871 |
 | 532 | `sanmai-chigai-takanoha` | 三枚違い鷹の羽 | Three crossed hawk feathers | takanoha | count | none | hawk-feather ×3 | 3958 |
 | 36 | `maru-ni-chigai-takanoha` | 丸に違い鷹の羽 | Crossed hawk feathers in a circle | takanoha | frame | ring-medium | hawk-feather ×2 | 3323 |

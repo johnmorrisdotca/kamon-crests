@@ -906,17 +906,41 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `imo-kashiwa` name | いも柏 (いもかしわ) | Three small-scaled oak leaves |
 | `imo-kashiwa` construction | ふくらみのある細い三枚の柏を、小さな丸い中心に合わせます。 | Three narrow, rounded oak leaves meet in a small round joint. |
 | `imo-kashiwa` source, place | 左頁、一段目、右から三列目「いもかしワ」 | left page, first row, third column from the right: いもかしワ |
+| `itowa-ni-musubi-gashiwa` name | 糸輪に結び柏 (いとわにむすびがしわ) | Fine-line knotted oak leaves |
+| `itowa-ni-musubi-gashiwa` construction | 17コマの図から帯のなめらかな弧を測り、先端を中心から約151画素にそろえます。帯を三等分の角度で回し、下を通るところを白く抜きます。 | Frame 17 gives the smooth paired arcs and tips roughly 151 pixels from the centre. The band repeats in three equal turns, and the crossings are cut where each band runs underneath. |
+| `itowa-ni-musubi-gashiwa` note | なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。 | Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open. |
+| `itowa-ni-musubi-gashiwa` source, place | 右頁、三段目、右から一列目「糸にむすび柏」 | right page, third row, first column from the right: 糸にむすび柏 |
 | `kabu-gashiwa` name | かぶ柏 (かぶかしわ) | Three pointed oak leaves |
 | `kabu-gashiwa` construction | 丸い中心から、縁がぎざぎざの柏を三枚、外へ向けて開きます。 | Three jagged oak leaves turn away from a round heart. |
 | `kabu-gashiwa` source, place | 右頁、四段目、右から二列目「かぶかしワ」 | right page, fourth row, second column from the right: かぶかしワ |
+| `kashiwa-tomoe` name | 柏巴 (かしわともえ) | Three turning oak leaves |
+| `kashiwa-tomoe` construction | 16コマの図から波形の葉、曲がる葉脈、丸い中心を測ります。一枚の葉を三等分の角度で回し、となりの葉に重なるところを白く抜きます。 | Frame 16 gives the scalloped blade, curved ribs and round joint. One blade is turned in three equal places, with white cut along its overlap with the next leaf. |
+| `kashiwa-tomoe` note | 幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。 | Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap. |
+| `kashiwa-tomoe` source, place | 左頁、三段目、右から四列目「かしワともゑ」 | left page, third row, fourth column from the right: かしワともゑ |
+| `maru-ni-demitsu-kashiwa` name | 丸に出三つ柏 (まるにでみつかしわ) | Three spreading oak leaves in a circle |
+| `maru-ni-demitsu-kashiwa` construction | 17コマの図では、輪の太さは作図で約14単位になり、葉先はその内側の縁を越えます。一枚の葉を主脈で左右対称にして三等分の角度で回し、葉先の後ろで輪を抜きます。 | Frame 17 gives a ring about 14 units thick and leaf tips that cross its inner edge. One measured blade is mirrored across its rib and turned in exact thirds, with the ring cut behind each tip. |
+| `maru-ni-demitsu-kashiwa` note | 幅広い三枚の柏が輪の内側の縁に重なります。三枚の葉は丸い中心に集まります。 | Three broad oak leaves cross the ring's inner edge. The round joint holds the three leaves together. |
+| `maru-ni-demitsu-kashiwa` source, place | 右頁、一段目、右から二列目「丸ニ出三ッかしワ」 | right page, first row, second column from the right: 丸ニ出三ッかしワ |
+| `musubi-gashiwa` name | 結び柏 (むすびがしわ) | Knotted oak leaves |
+| `musubi-gashiwa` construction | 17コマの図から帯の内外の波形を測り、三つの先端を中心から約168画素の位置にそろえます。帯を三等分の角度で回し、下を通るところに細い白いすき間を残します。 | The scalloped outer and inner edges of each strand come from frame 17, with the three tips about 168 pixels from the centre. The strands turn in even thirds and leave a narrow white break where one runs under another. |
+| `musubi-gashiwa` note | 波形の帯を三つ組み、柏の葉の形にします。白いすき間で下を通る帯を示します。 | Three scalloped bands form an oak-leaf knot. A white break shows which band passes underneath. |
+| `musubi-gashiwa` source, place | 右頁、四段目、右から一列目「ゆふむすびかしは」 | right page, fourth row, first column from the right: ゆふむすびかしは |
 | `tsuru-gashiwa` name | 蔓柏 (つるがしわ) | Trailing oak leaves |
 | `tsuru-gashiwa` construction | 丸い中心を三枚の柏で囲み、その間から二股に巻く蔓を三つ伸ばします。 | Three oak leaves surround a round heart. Three paired curls spring from the spaces between them. |
 | `tsuru-gashiwa` source, place | 右頁、二段目、右から二列目「蔓かしは」 | right page, second row, second column from the right: 蔓かしは |
 | `tsuru-gashiwa` family | 山本 (やまもと) | Yamamoto |
 | `tsuru-gashiwa` family source | 山本（清和源氏義光流） — 沼田頼輔『日本紋章学』346コマ | Yamamoto (Seiwa Genji, Yoshimitsu line) — Numata, Japanese Heraldry, frame 346 |
+| `tsuyo-itowa-tosa-gashiwa` name | 通用糸輪土佐柏 (つうよういとわとさかしわ) | Tosa oak leaves in a thread ring |
+| `tsuyo-itowa-tosa-gashiwa` construction | 17コマの図では輪の太さは約5画素で、小さな中心から三枚のとがった葉が約129〜145画素の位置まで伸びます。葉の長さは137画素にそろえ、3.2単位の糸輪の中で三等分の角度に回します。 | Frame 17 gives a ring roughly 5 pixels thick, a small joint and three pointed leaves reaching about 129–145 pixels. The blades are made equal at 137 pixels and turned in thirds inside a 3.2-unit ring. |
+| `tsuyo-itowa-tosa-gashiwa` note | 糸輪でとがった三枚の柏を囲みます。三枚の葉は小さな丸い中心に集まります。 | A thread ring surrounds three pointed oak leaves. The leaves meet at a small round joint. |
+| `tsuyo-itowa-tosa-gashiwa` source, place | 右頁、一段目、右から三列目「通用糸ワ土佐かしワ」 | right page, first row, third column from the right: 通用糸ワ土佐かしワ |
 | `maru-ni-ichimai-gashiwa` name | 丸に一枚柏 (まるにいちまいかしわ) | One oak leaf in a circle |
 | `maru-ni-ichimai-gashiwa` construction | 直径の約10分の1の太さの輪の内側に、柏の葉を一枚まっすぐに立てて収め、輪とのあいだに細い白線を残します。葉の縁は、先から足まで、くぼみで出会う片側七つの弧でできていて、左の縁は右の縁を左右反転したものです。白い中肋を通し、左右四本ずつの白い葉脈を弧で通します。葉柄は葉の下の短い棒です。 | One oak leaf standing upright inside a ring about a tenth of the diameter thick, a narrow white line between them. The leaf's edge is seven arcs a side that meet in notches, from the tip down to the foot, the left edge the mirror of the right; a white midrib runs up it with four white veins each side, each an arc; its stalk is a short bar under it. |
 | `maru-ni-ichimai-gashiwa` source, place | 左頁、一段目、右から四列目（いちばん左）「丸ニ一枚かしは」（輪に入った一枚の葉。寸法を測り、コンパスと定規で描いたもの） | left page, first row, fourth column counted from the right (the leftmost): 丸ニ一枚かしは (one leaf in a ring; measured, and drawn with compass and ruler) |
+| `yotsu-tsuru-gashiwa` name | 四つ蔓柏 (よつつるがしわ) | Four trailing oak leaves |
+| `yotsu-tsuru-gashiwa` construction | 16コマの図から、中心から約151画素の葉と半径約15画素の巻きを測ります。一枚の葉と左右対称の二つの巻きを四等分の角度で回し、葉と蔓の間を白く残します。 | Frame 16 gives one blade about 151 pixels long from the centre and curls about 15 pixels in radius. One blade and two mirrored curls repeat in exact quarters, with white between the leaves and stems. |
+| `yotsu-tsuru-gashiwa` note | 四枚の柏が丸い中心に集まります。斜めのすき間には巻いた蔓を二本ずつ置きます。 | Four oak leaves meet at a round joint. Two curled stems fill each diagonal space. |
+| `yotsu-tsuru-gashiwa` source, place | 左頁、四段目、右から三列目「四ッ□るかしワ」 | left page, fourth row, third column from the right: 四ッ□るかしワ |
 | `maru-ni-mitsu-gashiwa` name | 丸に三つ柏 (まるにみつがしわ) | Three oak leaves in a circle |
 | `maru-ni-mitsu-gashiwa` construction | 直径の約10分の1の太さの輪の中に三つ柏を収めます。 | The three oak leaves inside a ring about a tenth of the diameter thick. |
 | `maru-ni-mitsu-gashiwa` source, place | 右頁、二段目、右から一列目「丸に三ッ柏」（葉は同じ頁の三段目、右から二列目「三ッかしは」を測り、コンパスと定規で描いたもの） | right page, second row, first column from the right: 丸に三ッ柏 (the leaves are 三つ柏's, measured from frame 17, right page, third row, second column; drawn with compass and ruler) |
@@ -938,6 +962,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-chigai-gashiwa` construction | 違い柏を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。 | The crossed oak leaves scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it. |
 | `maru-ni-chigai-gashiwa` source, place | 右頁、二段目、右から三列目「ちがひかしは」（交差した二枚の葉。寸法を測り、コンパスと定規で描いたもの） | right page, second row, third column counted from the right: ちがひかしは (two leaves crossed; measured, and drawn with compass and ruler) |
 | `maru-ni-chigai-gashiwa` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の柏が並ぶ17コマには、輪に入った三枚の柏（「丸に三ッ柏」、右頁、二段目、右から一列目）はありますが、輪に入った違い柏はありません。図柄は、紋帳の17コマ、右頁、二段目、右から三列目の「ちがひかしは」から測った、このパッケージの「違い柏」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。前の葉の先（中心からいちばん遠いところ）が、輪の内側の白に接しています。 | No cell of its own in the 1892 crest book: frame 17, where the book prints its oak leaves, has three oak leaves in a ring (丸に三ッ柏, right page, second row, first column) but not two crossed. The motif is the package's 違い柏 chigai-gashiwa, measured from its cell, frame 17, right page, second row, third column from the right (ちがひかしは), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The front leaf's tip, the farthest part from the centre, meets the ring's white. |
+| `chudaki-gashiwa` name | 中抱き柏 (ちゅうだきかしわ) | Two deeply curved oak leaves |
+| `chudaki-gashiwa` construction | 16コマの図から曲がった主脈と深い切れ込み、縦長のすき間を測ります。右の葉を中心線で裏返し、下で二本の短い柄を交差させます。 | Frame 16 gives the curved ribs, deep lobes and narrow upright opening. The right blade is mirrored about the centreline, and the two short stalks cross beneath. |
+| `chudaki-gashiwa` note | 曲がった二枚の柏の葉先が上で近づきます。下では交差した柄がすき間を囲みます。 | Two curved oak leaves almost close at the top. Their crossed stalks frame the opening below. |
+| `chudaki-gashiwa` source, place | 左頁、三段目、右から三列目「中抱かしワ」 | left page, third row, third column from the right: 中抱かしワ |
 | `daki-gashiwa` name | 抱き柏 (だきかしわ) | Embracing oak leaves |
 | `daki-gashiwa` construction | 柏の葉を二枚、先を上で合わせて向かい合わせに置き、間に白い線を一本通します。葉の外側の縁は、四つの丸いふくらみと、上を渡る大きな一つの弧でできています。足は斜めに切るので、二枚の葉はV字に分かれます。白い中肋を弧で通し、その外側に五本、内側（中心側）に六本の白い葉脈を、どれも弧で通します。右の葉、その葉柄の順に作図し、左の葉と葉柄はその場で作図します。二本の葉柄は交差します。 | Two oak leaves face to face, their tips together at the top with a white line between them. A leaf's outer edge is four round scallops and one wide arc across the top; its foot is cut on a slant, so that the two leaves part in a V. A white midrib curves up it, with five white veins outside the midrib and six between it and the middle, each an arc. The right leaf is built in full, then its stalk, then the left leaf and its stalk where they stand; the two stalks cross. |
 | `daki-gashiwa` source, place | 右頁、一段目、右から一列目「抱かしは」（向かい合う二枚の葉。寸法を測り、コンパスと定規で描いたもの） | right page, first row, first column counted from the right: 抱かしは (two leaves face to face; measured, and drawn with compass and ruler) |
@@ -980,6 +1008,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-wari-katabami` name | 三つ割り片喰 (みつわりかたばみ) | Three split wood-sorrel leaves |
 | `mitsu-wari-katabami` construction | 外周に沿う丸い中心から、ハート形の葉を三枚内側に向けます。各葉の両側に、円で切った花びらを見せます。 | Three heart-shaped leaves turn inward from round hearts along the enclosing circle. Cut-off petals show to either side of each leaf. |
 | `mitsu-wari-katabami` source, place | 右頁、二段目、右から一列目「三ッワリかたばみ」 | right page, second row, first column from the right: 三ッワリかたばみ |
+| `tsuru-katabami` name | 蔓片喰 (つるかたばみ) | Vine wood sorrel |
+| `tsuru-katabami` construction | 紋帳の図では外側のつなぎ目まで約100画素、巻きの先まで軸に沿って約140画素、丸い芯の半径は約22画素です。1画素を0.62単位とし、左右対称の巻きを三組等間隔に置いて、芯との間を4画素分白く抜きます。 | The cell gives the outer joints about 100 pixels from the centre, the deepest curls about 140 pixels up their axes, and a heart about 22 pixels in radius. At 0.62 units per pixel, the six lobes form three equal mirror pairs and a 4-pixel white cut parts them from the round heart. |
+| `tsuru-katabami` note | 先の巻いた葉を三組、外のとがった所でつなぎます。巻きの間は白くあけます。 | Three pairs of curled lobes meet at pointed joints. The spaces between the curled ends stay open. |
+| `tsuru-katabami` source, place | 右頁、一段目、右から一列目、蔓片ばみ | right page, first row, first column from the right, 蔓片ばみ |
 | `maru-ni-katabami` name | 丸に片喰 (まるにかたばみ) | Wood sorrel in a circle |
 | `maru-ni-katabami` construction | 直径の約10分の1の太さの輪の中に片喰を収めます。 | The wood sorrel inside a ring about a tenth of the diameter thick. |
 | `maru-ni-katabami` source, place | 左頁、三段目、右から三列目「丸に片ばミ」 | left page, third row, third column from the right: 丸に片ばミ |
@@ -988,6 +1020,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kikko-ni-katabami` name | 亀甲に片喰 (きっこうにかたばみ) | Wood sorrel in a hexagon |
 | `kikko-ni-katabami` construction | 角を上にした亀甲（太い線と、その内側の細い線）の中に、片喰を収めます。 | A tortoise-shell hexagon, a thick line with a thin line inside it, one corner up, and inside it the wood sorrel. |
 | `kikko-ni-katabami` variant source | 1892年の紋帳に、この紋そのものの図はありません。41コマ、右頁、二段目、右から三列目の図（辺がへこんだ六角形の中に葉が三枚）は別の紋です。部品は紋帳にあります。亀甲（41コマ、右頁、二段目、右から二列目「亀甲」）と片喰（15コマ、左頁、四段目、右から三列目「片ばミ」）です。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: frame 41's right page, second row, third column, a hexagon with hollow sides and three leaves inside, is another crest. Its parts are in the book: the tortoise-shell hexagon (frame 41, right page, second row, second column: 亀甲) and the wood sorrel (frame 15, left page, fourth row, third column: 片ばミ). Its proportions are not recorded as measured from the book. |
+| `futowa-ni-tsuru-katabami` name | 太輪に蔓片喰 (ふとわにつるかたばみ) | Vine wood sorrel in a thick ring |
+| `futowa-ni-tsuru-katabami` construction | 紋帳の輪は直径約295画素、幅約48画素なので、直径192単位に対して幅31単位にします。半径14画素の芯は輪と同じ中心に置き、1画素を0.65単位とし、巻きは図の広がりに合わせて0.69単位とし、左右対称の三組を等間隔に並べます。 | The print’s ring is about 295 pixels across with a 48-pixel band, giving a 31-unit band at a diameter of 192. The 14-pixel heart uses the ring’s scale of 0.65 units per pixel and shares its centre; the curls use 0.69 to match the printed reach and are turned in three mirror pairs. |
+| `futowa-ni-tsuru-katabami` note | 紋帳の太い輪の内に細い巻きを六つ置きます。左右対称の巻きを三組作り、間を白くあけます。 | Six narrow curls sit inside the print’s heavy ring. The curls mirror in three pairs with white between them. |
+| `futowa-ni-tsuru-katabami` source, place | 左頁、四段目、右から四列目 | left page, fourth row, fourth column from the right |
 | `ken-katabami` name | 剣片喰 (けんかたばみ) | Sword wood sorrel |
 | `ken-katabami` construction | 丸い中心のまわりに、ハート形の葉と剣を三つずつ交互に置きます。上を向く剣は定規で引いた先が幅広く、根元に向かって弧で細くなります。葉と剣の間には白いすき間を残します。 | Three heart-shaped leaves alternate with three blades around the round centre. The upright blade is wide at its ruled point and curves down to a narrow foot. Each leaf ends a white gap short of the blade beside it. |
 | `ken-katabami` source, place | 左頁、一段目、右から四列目「剣片ばミ」 | left page, first row, fourth column from the right: 剣片ばミ |
@@ -1003,6 +1039,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `ken-katabami` family source | 松岡（清和源氏） — 『日本紋章学』（1926年）316コマ | Matsuoka (Seiwa Genji) — Japanese Heraldry (1926), frame 316 |
 | `ken-katabami` family source | 早川 — 『日本紋章学』（1926年）317コマ | Hayakawa — Japanese Heraldry (1926), frame 317 |
 | `ken-katabami` family source | 西田 — 『日本紋章学』（1926年）317コマ | Nishida — Japanese Heraldry (1926), frame 317 |
+| `maru-ni-hanare-ken-katabami` name | 丸に離れ剣片喰 (まるにはなれけんかたばみ) | Separated sword wood sorrel in a circle |
+| `maru-ni-hanare-ken-katabami` construction | 紋帳の輪は直径約299画素、幅19〜20画素なので、直径192単位に対して幅12.5単位にします。剣先は中心から81単位、肩は軸から22単位とし、葉は（±19、50）を中心とする半径23単位の円で作り、半径13単位の芯と約2単位の白ですき間をそろえます。 | The 299-pixel cell has a band about 19–20 pixels wide; on the 192-unit circle it is 12.5 units. The averaged blade tips reach 81 units, their shoulders stand 22 units from the axis, and the leaf lobes use 23-unit circles at (±19, 50); a 13-unit heart and about 2 units of white separate the parts. |
+| `maru-ni-hanare-ken-katabami` note | 幅広い剣とハート形の葉を三つずつ交互に並べます。間隔をそろえ、輪は紋帳の太さを保ちます。 | Three broad blades alternate with three heart-shaped leaves. The turns are equal and the ring keeps the print’s width. |
+| `maru-ni-hanare-ken-katabami` source, place | 左頁、三段目、右から四列目 | left page, third row, fourth column from the right |
 | `maru-ni-ken-katabami` name | 丸に剣片喰 (まるにけんかたばみ) | Sword wood sorrel in a circle |
 | `maru-ni-ken-katabami` construction | ハート形の葉と剣を三つずつ輪の中に収めます。上を向く剣は輪の内側の近くまで伸び、残りの二本もそれぞれの位置で同じところまで伸びます。 | Three heart-shaped leaves and three blades in a circular band. The upright blade reaches almost to the inside of the band, and the other two do the same where they stand. |
 | `maru-ni-ken-katabami` source, place | 左頁、二段目、右から四列目「丸に剣片ばミ」 | left page, second row, fourth column from the right: 丸に剣片ばミ |
@@ -2127,6 +2167,18 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-uri` name | 三つ瓜 (みつうり) | Three melons |
 | `mitsu-uri` construction | 外円に沿って三つの幅広い裂片を並べ、うち一つを上に置きます。各裂片の内側には巻いた帯と三つの丸い先端を持つ小さな花びらを置き、花びらは円い中心を共有します。 | Three broad lobes on the compass circle, with one at the top. A curled band and a small three-tipped petal sit inside each lobe. The petals share a round heart. |
 | `mitsu-uri` source, place | 右頁、二段目、右から四列目「三ッ瓜」 | right page, second row, fourth column from the right: 三ッ瓜 |
+| `ryo-no-mokko` name | りょうの木瓜 (りょうのもっこう) | Ryō quince |
+| `ryo-no-mokko` construction | 14コマの図では帯の半径が外約141画素、内約115画素で、中心の丸は半径37画素です。上のふくらみと筋のある舌形を測って三等分の角度で回し、重なるところを白く抜きます。 | Frame 14 gives a band with radii about 141 and 115 pixels and a joint 37 pixels in radius. The measured top cap and veined tongue repeat in thirds, with paper at the overlaps. |
+| `ryo-no-mokko` note | 三つのふくらみが幅広い輪の上に重なります。筋のある舌形は内を向いて丸い中心に重なります。 | Three caps interrupt a broad circular band. The veined tongues turn inward over the round joint. |
+| `ryo-no-mokko` source, place | 右頁、三段目、右から一列目「りやうの瓜」 | right page, third row, first column from the right: りやうの瓜 |
+| `maru-ni-neji-mokko` name | 丸に捻じ木瓜 (まるにねじもっこう) | Twisted quince whirl in a circle |
+| `maru-ni-neji-mokko` construction | 紋帳の輪は直径約304画素、幅約10画素なので、半径96単位、幅6.2単位とします。五つのふくらみは中心から約125〜140画素まで届くので、1画素を0.64単位とし、等間隔に並べて真ん中を白くあけます。 | The printed ring is about 304 pixels across with a band about 10 pixels wide, set here to a 96-unit radius and 6.2-unit width. The five printed reaches range from about 125 to 140 pixels, so the lobes repeat by exact fifths at 0.64 units per pixel and leave the centre open. |
+| `maru-ni-neji-mokko` note | ふくらみの片側に先の巻いた帯が沿います。五組を等間隔に置き、真ん中に小さなすき間を残します。 | Each lobe has a hooked band along one edge. Five equal turns leave the small centre open. |
+| `maru-ni-neji-mokko` source, place | 右頁、四段目、右から四列目、丸ニねぢうり | right page, fourth row, fourth column from the right, 丸ニねぢうり |
+| `neji-mokko` name | 捻じ木瓜 (ねじもっこう) | Twisted quince blossom |
+| `neji-mokko` construction | 28コマの図から、外側のつなぎ目は中心から約119画素、巻いた帯は約93画素、内側の花びらは約79画素と測りました。1画素を0.62単位とし、外側のふくらみ、帯、花びらを72度ずつ回し、外側のふくらみの間を約2単位白く抜きます。 | The frame 28 cell gives outer joins at about 119 pixels, the curled bands at about 93 and the inner petals at about 79. The five lobes, bands and petals turn at equal 72-degree intervals, with 0.62 units to a pixel and about 2 units of white between the outer lobes. |
+| `neji-mokko` note | 五つの大きなふくらみが花を囲んで回ります。巻いた帯と細い切れ込みも、同じ角度で並べます。 | Five broad lobes turn around a flower. The curved bands and the small slits repeat with the lobes. |
+| `neji-mokko` source, place | 右頁、一段目、右から三列目、捻ぢ瓜 | right page, first row, third column from the right, 捻ぢ瓜 |
 | `ota-mokko` name | 太田木瓜 (おおたもっこう) | Ōta quince |
 | `ota-mokko` construction | 外側の五つのふくらみが、先を三つに分けた五枚の花びらを囲みます。ふくらみと花びらの間には、両端が巻いた形の帯を一本ずつ置きます。紋帳では花芯から外のふくらみまで約149〜157ピクセル、帯まで約100ピクセル、花びらの先まで約83〜91ピクセルです。花びらの細いすき間は長さ約30ピクセルです。作図では五つを72度ずつ回して同じ形にし、外のふくらみの154ピクセルを96に縮めます。原寸で、帯の幅は8ピクセル、細いすき間の長さは29ピクセル、花芯の半径は13ピクセルにしました。見出しは「太田うり」と読めますが、最初のくずし字は「田うり」ほどはっきりしません。 | Five broad lobes surround a flower with five three-pointed petals. Between each outer lobe and petal is a separate band with curled ends. The print's lobes reach about 149–157 pixels from the heart, the bands about 100, and the petal tips about 83–91. Each petal has a narrow opening of about 30 pixels. The drawing uses equal 72° turns, a 154-pixel lobe reach scaled to 96 units, a band 8 print pixels wide, a 29-pixel slit, and a round heart of radius 13. The caption likely reads 太田うり. The first cursive character is less clear than 田うり. |
 | `ota-mokko` note | 五か所の違いは、72度ずつの同じ形にそろえました。帯の先は丸い玉にしました。 | Five unequal repeats are set at equal 72-degree turns. The band ends are plain balls. |
@@ -2152,6 +2204,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-ken-mokko` construction | 剣木瓜を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。 | The sword quince blossom scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it. |
 | `maru-ni-ken-mokko` source, place | 左頁、三段目、右から二列目「剣木瓜」 | left page, third row, second column from the right: 剣木瓜 |
 | `maru-ni-ken-mokko` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の木瓜が並ぶ44コマには、輪に入った木瓜（「丸に木瓜」、左頁、三段目、右から一列目）と、その隣に剣木瓜（「釼木瓜」）はありますが、輪に入った剣木瓜はありません。図柄は、紋帳の44コマ、左頁、三段目、右から二列目の「釼木瓜」から測った、このパッケージの「剣木瓜」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。四つの裂片の外の縁（中心からいちばん遠いところ）が、輪の内側の白に接しています。 | No cell of its own in the 1892 crest book: frame 44, where the book prints its quinces, has the quince in a ring (丸に木瓜, left page, third row, first column) and the sword quince (釼木瓜) beside it, but not the sword quince in a ring. The motif is the package's 剣木瓜 ken-mokko, measured from its cell, frame 44, left page, third row, second column from the right (釼木瓜), drawn smaller, set in the package's medium ring with the package's white inside it (rule 6). The outer edges of its four lobes, the farthest part from the centre, meet the ring's white. |
+| `itowa-ni-nozoki-mokko` name | 糸輪に覗き木瓜 (いとわにのぞきもっこう) | Peeping quince blossom in a thread ring |
+| `itowa-ni-nozoki-mokko` construction | 44コマの輪は直径約318画素、幅約9画素なので、幅5.5単位とします。上のふくらみは輪の中心より21画素下から始まり、半径約148画素の内側に、外のふくらみと巻いた帯、花の上半分が見えます。 | The frame 44 ring measures about 318 pixels across and about 9 pixels thick, giving a 5.5-unit band. The crown starts 21 pixels below the ring’s centre and about 148 pixels of radius are left inside for the cropped lobes, curls and the top of the flower. |
+| `itowa-ni-nozoki-mokko` note | 糸輪の下から木瓜がのぞきます。輪との間に細い白を残し、左右をそろえます。 | The quince peeps in from the bottom of the thread ring. The two sides mirror above the small gap at the rim. |
+| `itowa-ni-nozoki-mokko` source, place | 左頁、四段目、右から一列目、糸ワニのぞきもくかう | left page, fourth row, first column from the right, 糸ワニのぞきもくかう |
 | `mitsuwari-mokko` name | 三つ割り木瓜 (みつわりもっこう) | Three split quince blossoms |
 | `mitsuwari-mokko` construction | 木瓜を三つ、中心を一つの円の上に置きます。位置は円の真上と、そこから左右120度です。円はどの木瓜も半分に切り、円の内側にある半分だけを描きます。花の半分、そのまわりの巻き端の帯、中央へ向く幅の広い裂片、左右の裂片の内側の半分です。木瓜はそれぞれ円の3分の1に収め、左右の裂片が隣の木瓜と出会うところに細い白い線を残します。 | Three quinces stand with their hearts on one circle, at the top and 120 degrees either side, and the circle cuts each in half. Of each quince the half inside the circle is drawn: half its flower, the curled band round it, the broad lobe that points to the middle and the inner halves of its two side lobes. Each quince keeps to its third of the circle, with a narrow paper line where its side lobes meet the next quince's. |
 | `mitsuwari-mokko` source, place | 左頁、一段目、右から三列目「三ッワリ木瓜」 | left page, first row, third column from the right: 三ッワリ木瓜 |
@@ -2351,6 +2407,14 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chigai-takanoha` family source | 西村（藤原氏支流）、山口（多多良氏）、山本（藤原氏支流） — 沼田頼輔『日本紋章学』454コマ | Nishimura (Fujiwara branch) · Yamaguchi (Tatara clan) · Yamamoto (Fujiwara branch) — Numata, Japanese Heraldry, frame 454 |
 | `chigai-takanoha` family source | 永井（平氏）、早川（源氏・支流不明）、富田 — 『日本紋章学』（1926年）453コマ | Nagai (Taira) · Hayakawa (Genji, branch unrecorded) · Tomita — Japanese Heraldry (1926), frame 453 |
 | `chigai-takanoha` family source | 岡（小野氏）、八木（日下部氏） — 『日本紋章学』（1926年）454コマ | Oka (Ono clan) · Yagi (Kusakabe clan) — Japanese Heraldry (1926), frame 454 |
+| `daki-iri-takanoha` name | 抱き入り鷹の羽 (だきいりたかのは) | Crossed spotted hawk feathers with folded ends |
+| `daki-iri-takanoha` construction | 21コマの図から羽二枚の輪郭と斜めの軸を測り、左の両端に二本ずつ折り返しの弧を置きます。斑の直径は約12〜15画素なので半径6.3画素にそろえ、中心から最長164画素の図柄を半径96単位の円に収めます。 | Frame 21 gives the two profiles and their diagonal shafts, with two curved fold lines at each left end. The spots measure about 12–15 pixels across and use a common 6.3-pixel radius, with the longest reach of 164 pixels fitted inside the 96-unit layout circle. |
+| `daki-iri-takanoha` note | 交差した二枚の羽の区切りに丸い斑を入れます。左には二つの折り返しが見えます。 | Round spots fill the panels of two crossed feathers. The two folded ends remain visible on the left. |
+| `daki-iri-takanoha` source, place | 右頁、一段目、右から二列目、抱入たか | right page, first row, second column from the right, 抱入たか |
+| `geishu-takanoha` name | 芸州鷹の羽 (げいしゅうたかのは) | Geishū crossed hawk feathers |
+| `geishu-takanoha` construction | 紋帳の輪は直径約322画素、幅約15画素なので、幅を9.2単位にします。二枚の羽を直角に重ね、線で区切った羽弁に半径5.5〜22画素の弧で渦を作ります。 | The ring is about 322 pixels across and its band about 15 pixels thick, set to 9.2 units. The two feathers cross at a right angle, with 5.5- to 22-pixel arcs repeating in the panels between the ruled divisions. |
+| `geishu-takanoha` note | 輪の中で羽が二枚交差します。白い線で区切った羽弁に渦を入れます。 | Two feathers cross inside the ring. Curled marks fill the panels between the white divisions. |
+| `geishu-takanoha` source, place | 右頁、三段目、右から一列目、げいしう鷹（と思われる） | right page, third row, first column from the right, げいしう鷹 (likely) |
 | `kokumochi-chigai-takanoha` name | 石持ち違い鷹の羽 (こくもちちがいたかのは) | Crossed hawk feathers in a solid disc |
 | `kokumochi-chigai-takanoha` construction | 黒い円の中に、二枚の鷹の羽を白く抜きます。羽は円の真ん中で直角に交差させ、それぞれ垂直から45度傾け、先が右上を向く羽を手前にします。羽は、定規で引いた二本の辺と、羽と同じ幅の半円二つでできます。羽先と羽軸の端は、円のふちのすぐ内側に置きます。羽軸は二本の黒い線で表します。斑は二か所で、それぞれ四本の黒い山形です。山形の腕は、紙面の縦と横に合わせます。根元の円を羽の内側にあと三回描き、その三本の弧を、綿毛として黒い線で入れます。 | A solid disc with two crossed feathers left white in it, crossed at right angles at the disc's middle, each half a right angle from upright, the one whose tip is at the upper right in front. A feather is two ruled sides and two half circles of its own width, its tip and the end of its shaft just inside the disc's edge. The shaft is two black lines, and two bars of four black chevrons cross the feather, their arms upright and level on the page. The quill end's circle is struck three more times inside the feather, as three black arcs of down. |
 | `kokumochi-chigai-takanoha` source, place | 右頁、三段目、右から二列目「石持違鷹」 | right page, third row, second column from the right: 石持違鷹 |

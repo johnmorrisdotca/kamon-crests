@@ -64,7 +64,7 @@ and no raster is embedded. The shapes of the crests are described in `docs/prove
 - 入れ違い雨竜 (`irechigai-amaryo`) was vectorised from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, first row, first column from the right (いれちがひ雨りやう). Read 2026-12-09. / 2026年12月9日に14コマ右頁一段目右から一列目を確認しました。
 - 竜三つ鱗 (`ryo-mitsu-uroko`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, fourth row, first column from the right (りやう三ッうろこ). Rechecked 2026-12-09. / 2026年12月9日に14コマ右頁四段目右から一列目を再確認しました。
 - 竜三つ剣に一の字 (`ryo-mitsu-ken-ni-ichi-no-ji`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, first row, second column from the right (りやう三ッけんニ一の字). Read 2026-12-09. / 2026年12月9日に14コマ右頁一段目右から二列目を確認しました。
-- 竜の木瓜 (`ryo-no-mokko`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, third row, first column from the right (りやうの瓜). Read 2026-12-09. / 2026年12月9日に14コマ右頁三段目右から一列目を確認しました。
+- りょうの木瓜 (`ryo-no-mokko`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, third row, first column from the right (りやうの瓜). Read 2026-12-09. / 2026年12月9日に14コマ右頁三段目右から一列目を確認しました。
 
 伊呂波分新撰紋帳 (*Iroha-wake shinsen monchō*), edited by 井上勝五郎 (Inoue Katsugorō), published by 薫志堂 (Kunshidō), Tokyo, 1892
 (明治25年). National Diet Library Digital Collections, [info:ndljp/pid/780550](https://dl.ndl.go.jp/pid/780550), call number 特59-56,
@@ -291,6 +291,34 @@ The sword wood sorrel (`ken-katabami`) was measured from frame 15 (left page, fi
 
 The ringed wood sorrel (`maru-ni-katabami`) was measured from its own cell in frame 15 (left page, third row, third column from the right: 丸に片ばミ); fitted the same way, its leaves agree with the plain wood sorrel's cell directly below it, and it keeps the plain crest's leaves.
 
+丸に離れ剣片喰 (`maru-ni-hanare-ken-katabami`) was measured from [frame 15 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/15) (left page, third row, fourth column from the right), read on 2026-12-09.
+
+捻じ木瓜 (`neji-mokko`) was measured from [frame 28 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/28) (right page, first row, third column from the right, 捻ぢ瓜), read on 2026-12-09.
+
+丸に捻じ木瓜 (`maru-ni-neji-mokko`) was measured from [frame 28 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/28) (right page, fourth row, fourth column from the right, 丸ニねぢうり), read on 2026-12-09.
+
+糸輪に覗き木瓜 (`itowa-ni-nozoki-mokko`) was measured from [frame 44 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/44) (left page, fourth row, first column from the right, 糸ワニのぞきもくかう), read on 2026-12-09.
+
+芸州鷹の羽 (`geishu-takanoha`) was measured from [frame 21 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/21) (right page, third row, first column from the right), read on 2026-12-09.
+
+抱き入り鷹の羽 (`daki-iri-takanoha`) was measured from [frame 21 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/21) (right page, first row, second column from the right, 抱入たか), read on 2026-12-09.
+
+結び柏 (`musubi-gashiwa`) was measured from [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (right page, fourth row, first column from the right, ゆふむすびかしは), read on 2026-12-09.
+
+糸輪に結び柏 (`itowa-ni-musubi-gashiwa`) was measured from [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (right page, third row, first column from the right, 糸にむすび柏), read on 2026-12-09.
+
+丸に出三つ柏 (`maru-ni-demitsu-kashiwa`) was measured from [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (right page, first row, second column from the right, 丸ニ出三ッかしワ), read on 2026-12-09.
+
+通用糸輪土佐柏 (`tsuyo-itowa-tosa-gashiwa`) was measured from [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (right page, first row, third column from the right, 通用糸ワ土佐かしワ), read on 2026-12-09.
+
+中抱き柏 (`chudaki-gashiwa`) was measured from [frame 16 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/16) (left page, third row, third column from the right, 中抱かしワ), read on 2026-12-09.
+
+柏巴 (`kashiwa-tomoe`) was measured from [frame 16 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/16) (left page, third row, fourth column from the right, かしワともゑ), read on 2026-12-09.
+
+四つ蔓柏 (`yotsu-tsuru-gashiwa`) was measured from [frame 16 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/16) (left page, fourth row, third column from the right, 四ッ□るかしワ), read on 2026-12-09.
+
+太輪に蔓片喰 (`futowa-ni-tsuru-katabami`) was measured from [frame 15 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/15) (left page, fourth row, fourth column from the right), read on 2026-12-09.
+
 The sword balloon flower (`ken-kikyo`) was measured from frame 40 (right page, fourth row, fourth column from the right: 釼ききやう).
 
 The arabesque flower in a medium ring (`chuwa-ni-karahana`) was measured from frame 18 (right page, fourth row, fourth column from the right: 中わニから花).
@@ -447,6 +475,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 中陰箙梅 (`chu-kage-ebira-ume`) was measured from frame 25 of the 1892 crest book (right page, second row, fourth column from the right).
 
 酒井片喰 (`sakai-katabami`) was measured from frame 16 of the 1892 crest book (right page, third row, first column from the right).
+
+蔓片喰 (`tsuru-katabami`) was measured from [frame 16 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/16) (right page, first row, first column from the right, 蔓片ばみ), read on 2026-12-09.
 
 三つ割り片喰 (`mitsu-wari-katabami`) was measured from frame 16 of the 1892 crest book (right page, second row, first column from the right).
 裏唐花 (`ura-karahana`) was measured from frame 18 of the 1892 crest book (left page, first row, third column from the right). The same cell was reread for the redraw on 2026-12-08.

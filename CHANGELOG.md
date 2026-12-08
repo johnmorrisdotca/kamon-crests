@@ -33,6 +33,38 @@ All notable changes to this project are written here. The format follows
 - **Surname crest coverage for 216 common spellings.** The catalogue links documented house use to existing drawings. The [coverage notes](docs/coverage/surnames.md) list sourced forms awaiting drawings and gaps in the evidence. 日本で多い216の名字表記を対象に、資料で確認できる家紋を収録済みの図に結びつけ、作図待ちの紋と出典未確認の名字を記録しました。
 
 
+- **りょうの木瓜 (`ryo-no-mokko`).** Three caps on a circular band and three inward-pointing tongues, drawn from frame 14. 14コマから、輪に重なる三つのふくらみと、内を向く三つの舌形を描きました。
+
+- **四つ蔓柏 (`yotsu-tsuru-gashiwa`).** Four veined oak leaves and eight curled stems from frame 16. 16コマから、葉脈のある四枚の柏と巻いた八本の蔓を描きました。
+
+- **柏巴 (`kashiwa-tomoe`).** Three turning oak leaves with curved veins from frame 16. 16コマから、曲がった葉脈のある三枚の柏がめぐる紋を描きました。
+
+- **中抱き柏 (`chudaki-gashiwa`).** Two inward-curving oak leaves with crossed stalks from frame 16. 16コマから、内側に曲がる二枚の柏と交差する柄を描きました。
+
+- **通用糸輪土佐柏 (`tsuyo-itowa-tosa-gashiwa`).** Three pointed Tosa oak leaves in the thread ring measured from frame 17. 17コマから、とがった三枚の土佐柏を糸輪で囲んだ紋を描きました。
+
+- **丸に出三つ柏 (`maru-ni-demitsu-kashiwa`).** Three oak leaves reaching across the ring's inner edge in frame 17. 17コマから、三枚の柏の葉先が輪の内側の縁に重なる紋を描きました。
+
+- **糸輪に結び柏 (`itowa-ni-musubi-gashiwa`).** Three smooth oak-leaf bands knotted in frame 17. 17コマから、なめらかな柏の葉の形を三つ組んだ糸輪に結び柏を描きました。
+
+- **結び柏 (`musubi-gashiwa`).** A knot of three scalloped oak-leaf bands from frame 17. 17コマから、柏の葉の形をした波形の帯を三つ組んだ結び柏を描きました。
+
+- **抱き入り鷹の羽 (`daki-iri-takanoha`).** Two crossed spotted feathers with folded ends from frame 21. 21コマから、折り返しと丸い斑のある二枚の羽を描きました。
+
+- **芸州鷹の羽 (`geishu-takanoha`).** Crossed feathers with curled markings in a circle from frame 21. 21コマから、輪の中で交差する羽と、その渦の模様を描きました。
+
+- **糸輪に覗き木瓜 (`itowa-ni-nozoki-mokko`).** A quince blossom peeping in from the lower rim of the thread ring in frame 44. 44コマから、糸輪の下からのぞく木瓜を描きました。
+
+- **丸に捻じ木瓜 (`maru-ni-neji-mokko`).** Five curled lobes in a thin ring from a separate cell in frame 28. 28コマの別の図から、細い輪に囲まれた五つの巻きを描きました。
+
+- **捻じ木瓜 (`neji-mokko`).** Five turning lobes, curled bands and slit petals from frame 28. 28コマから、五つのふくらみと巻いた帯、切れ込みのある花びらを描きました。
+
+- **太輪に蔓片喰 (`futowa-ni-tsuru-katabami`).** Six separate curls inside the heavy ring measured from frame 15. 15コマの図から、太い輪に囲まれた六つの巻きを描きました。
+
+- **蔓片喰 (`tsuru-katabami`).** Three paired curls with open bays, measured from frame 16. 16コマから、巻きの間をあけた三組の葉を描きました。
+
+- **丸に離れ剣片喰 (`maru-ni-hanare-ken-katabami`).** Three broad blades and three heart-shaped leaves in the ring measured from frame 15. 15コマで測った輪の中に、幅広い剣とハート形の葉を三つずつ描きました。
+
 - **浪に燕 (`nami-ni-tsubame`)**, the first swallow crest, drawn from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、燕の系統で最初の紋を描きました。
 
 - **伊勢海老 (`ise-ebi`)**, the first lobster crest, drawn from frame 43 of the 1892 crest book. 1892年の紋帳の43コマから、海老の系統で最初の紋を描きました。
