@@ -1,6 +1,6 @@
 import type { Builder } from "../../construct/builder.ts";
 import {
-  DEG, arcA, carveWhere, disc, inside, mirrored, moved, pieceEnd, pieceStart, rotated,
+  DEG, arcA, carveWhere, disc, inside, mirrored, moved, pieceEnd, pieceStart, reversedRun, rotated,
   seg, thickArc, thickSeg, toPath,
 } from "../../construct/compass.ts";
 import type { Piece, Placing, Region, V } from "../../construct/compass.ts";
@@ -42,8 +42,15 @@ function paperAround(ink: Region[], gap: number): Region[] {
   return [...outside, ...borders];
 }
 
-/** Lay whole parts from back to front. A later part may leave paper around its outline. */
-export function layerParts(c: Builder, draw: () => void): void {
+/** A closed outline's area, from points along it: below nought, it runs clockwise. */
+function areaOf(loop: Region): number {
+  const points = loop.flatMap((p) => (p.t === "L" ? [p.a] : [0, 0.25, 0.5, 0.75].map((t): V => [p.c[0] + p.r * Math.cos(p.a0 + (p.a1 - p.a0) * t), p.c[1] + p.r * Math.sin(p.a0 + (p.a1 - p.a0) * t)])));
+
+  return points.reduce((sum, p, i) => sum + (p[0] * points[(i + 1) % points.length][1] - points[(i + 1) % points.length][0] * p[1]) / 2, 0);
+}
+
+/** Lay whole parts from back to front. A later part may leave paper around its outline; `clockwise` writes every outline clockwise. */
+export function layerParts(c: Builder, draw: () => void, clockwise = false): void {
   if (pending.has(c)) {
     draw();
     return;
@@ -62,7 +69,8 @@ export function layerParts(c: Builder, draw: () => void): void {
       [...layer.ink.flat(), ...paper.flat()],
       (p) => layer.ink.filter((loop) => inside(loop, p)).length % 2 === 1 && !paper.some((loop) => inside(loop, p)),
     );
-    if (ink.length > 0) c.fill(layer.motif, toPath(ink, { k: 1 }), "evenodd");
+    const traced = clockwise ? ink.map((loop) => (areaOf(loop) < 0 ? loop : reversedRun(loop))) : ink;
+    if (traced.length > 0) c.fill(layer.motif, toPath(traced, { k: 1 }), "evenodd");
   }
 }
 

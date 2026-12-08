@@ -4373,24 +4373,6 @@
   "houses": []
  },
  {
-  "ja": "井伊橘",
-  "reading": "いいたちばな",
-  "romaji": "ii tachibana",
-  "en": "Ii tachibana",
-  "chapter": "plants",
-  "family": "橘",
-  "familyReading": "たちばな",
-  "familyEn": "Tachibana citrus",
-  "tier": 2,
-  "sources": [
-   "ja.wikipedia 家紋の一覧 (name only)",
-   "benricho.org 家紋 index (name only)"
-  ],
-  "houses": [
-   "井伊"
-  ]
- },
- {
   "ja": "三つ橘",
   "reading": "みつたちばな",
   "romaji": "mitsu tachibana",
@@ -4524,11 +4506,16 @@
   "familyEn": "Tachibana citrus",
   "tier": 3,
   "sources": [
-   "ja.wikipedia 家紋の一覧 (name only)"
+   "ja.wikipedia 家紋の一覧 (name only)",
+   "benricho.org 家紋 index (name only; filed there as 井伊橘)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 20, left page, row 1, column 4",
+   "彦根城博物館 彦根藩の歴史 FAQ (house and name only)",
+   "kamon-db.net 井伊橘 (alias name only)"
   ],
   "houses": [
    "井伊"
-  ]
+  ],
+  "note": "also called 井伊橘 (ii tachibana), kept as a search alias; one crest, so one entry. Modern websites attest names and the house only; no shape or measurement comes from them."
  },
  {
   "ja": "平安橘",
