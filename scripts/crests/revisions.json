@@ -72,6 +72,7 @@
   "chuwa-ni-wari-kikko": [{"revision":1,"version":"1.10.0","hash":"3a5201dc4baf05c3"}],
   "dai-hishi": [{"revision":1,"version":"0.33.0","hash":"a61607f13244389c"}],
   "daizen-karigane": [{"revision":1,"version":"0.30.0","hash":"59dac046faddef5a"}],
+  "daki-basho": [{"revision":1,"version":"next","hash":"3dd897d39abaa52f"}],
   "daki-gashiwa": [{"revision":1,"version":"0.26.0","hash":"71784adc925427e7"}],
   "daki-hiiragi": [{"revision":1,"version":"0.24.0","hash":"7eb5c6697f6ff44c"}],
   "daki-ho-no-maru": [{"revision":1,"version":"0.34.0","hash":"e836393c695f2f6e"}],

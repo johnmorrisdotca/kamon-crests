@@ -1,3 +1,4 @@
+import { dakiBashoBuild } from "./drawn/daki-basho.ts";
 import { dakiShuroBuild } from "./drawn/daki-shuro.ts";
 // Crests of living things: wisteria, gentian and bamboo grass, orange, butterfly, dragonfly, rabbit; and the nine stars.
 import { C0, CX, Path, R, circle, curveThrough, lens, polar } from "../construct/geo.ts";
@@ -402,4 +403,26 @@ export const dakiShuro = defineCrest({
   measured: "From frame 42, in crop pixels. The left tips are near y = 14, 57, 89, 123, 155 and 185. Their feet gather between crop x = 98 and x = 131 near y = 270–290. The print's outer tips differ by about 5 pixels in height and the left and right outer shoulders vary in width by up to about 7 pixels. The drawing uses the left profile on each side, mirrored about x = 175. The root beneath the fronds reaches y = 313 with a chosen 4-pixel parting at the centre. The drawing uses 0.608 page units per pixel.",
   source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "left page, fourth row, third column from the right: だきしゆろ", ja: "左頁、四段目、右から三列目「だきしゆろ」" }, read: "2026-12-09", measured: true },
   build: dakiShuroBuild,
+});
+
+export const dakiBasho = defineCrest({
+  id: "daki-basho",
+  name: { en: "Embracing banana leaves", ja: "抱き芭蕉" },
+  reading: "だきばしょう",
+  romaji: "daki bashō",
+  frame: "none",
+  motifs: [{ motif: "basho-leaf", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["たきはせを", "抱芭蕉", "basho", "bashou", "banana plant"],
+  note: {
+    en: "Two ribbed leaves curve around an open centre. Their stalks cross at the foot.",
+    ja: "筋の通った二枚の葉が中央を囲みます。下で葉柄が交差します。",
+  },
+  construction: {
+    en: "The tears of the left leaf run in toward its arched midrib. Its ribs leave the midrib at the angles of the print. Both blades use that measured shape, with a small clearance at their overlap. The two stems cross below them.",
+    ja: "左の葉の裂け目は弧を描く中央の葉脈に向かいます。細い葉脈は、紋帳と同じ角度で中央の葉脈から伸びます。左右の葉は同じ形を鏡写しにし、重なる所に細いすき間を残します。その下で二本の葉柄が交差します。",
+  },
+  measured: "From frame 8, in crop pixels. The left leaf reaches x = 14 near y = 171, with tears reaching x = 87, 61 and 70 at y = 105, 173 and 246. The midrib bends from (166, 25) to (83, 197) and then to (164, 300). The paired blade uses the left profile reflected across x = 171. The drawing uses 0.58 units per pixel. White veins are opened to 3.6 crop pixels; the chosen clearance at the overlapping leaves is 1.6 drawing units.",
+  source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "right page, second row, second column from the right: たきはせを", ja: "右頁、二段目、右から二列目「たきはせを」" }, read: "2026-12-09", measured: true },
+  build: dakiBashoBuild,
 });

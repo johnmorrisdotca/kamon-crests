@@ -85,6 +85,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `eggplant` about | 葉のようなへたと、巻いて伸びる枝のある茄子です。 | Eggplant fruit, with its leafy cap and curling shoots. |
 | term `palm` | 棕櫚 (しゅろ) | Palm |
 | term `palm` about | 根元から細長い裂片が出る棕櫚の葉です。 | A palm frond drawn as long, tapering blades from a common foot. |
+| term `basho-leaf` | 芭蕉 (ばしょう) | Banana leaf |
+| term `basho-leaf` about | 細い葉脈が通り、縁に裂け目がある芭蕉の葉です。 | A broad banana leaf with fine ribs and tears at the edge. |
 | term `dianthus` | 撫子 (なでしこ) | Pink (dianthus) |
 | term `dianthus` about | 細かい刻みのある幅広い花びらを五枚持つ花です。 | A flower with five broad, finely toothed petals. |
 | term `china-pink` | 石竹 (せきちく) | China pink |
@@ -449,6 +451,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `nasu` | 茄子 (なす) | Eggplant |
 | family `nadeshiko` | 撫子 (なでしこ) | Pink (dianthus) |
 | family `nanten` | 南天 (なんてん) | Nandina |
+| family `basho` | 芭蕉 (ばしょう) | Banana plant |
 | family `hasu` | 蓮 (はす) | Lotus |
 | family `hiiragi` | 柊 (ひいらぎ) | Holly osmanthus |
 | family `hyotan` | 瓢箪 (ひょうたん) | Gourd |
@@ -1605,6 +1608,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `daki-nanten` name | 抱き南天 (だきなんてん) | Embracing nandina |
 | `daki-nanten` construction | 先細りの南天の枝を下で交差させ、その上に黒い実を重ねた同じ形の房を二つ置きます。各実には短い白い弧を一本入れます。 | Two tapering nandina branches cross below matching bunches of overlapping solid berries, with one short highlight in each berry. |
 | `daki-nanten` source, place | 右頁、一段目、右から一列目「だき南天」 | right page, first row, first column from the right: だき南天 |
+| `daki-basho` name | 抱き芭蕉 (だきばしょう) | Embracing banana leaves |
+| `daki-basho` construction | 左の葉の裂け目は弧を描く中央の葉脈に向かいます。細い葉脈は、紋帳と同じ角度で中央の葉脈から伸びます。左右の葉は同じ形を鏡写しにし、重なる所に細いすき間を残します。その下で二本の葉柄が交差します。 | The tears of the left leaf run in toward its arched midrib. Its ribs leave the midrib at the angles of the print. Both blades use that measured shape, with a small clearance at their overlap. The two stems cross below them. |
+| `daki-basho` note | 筋の通った二枚の葉が中央を囲みます。下で葉柄が交差します。 | Two ribbed leaves curve around an open centre. Their stalks cross at the foot. |
+| `daki-basho` source, place | 右頁、二段目、右から二列目「たきはせを」 | right page, second row, second column from the right: たきはせを |
 | `itsutsu-renge` name | 五つ蓮華 (いつつれんげ) | Five lotus pods |
 | `itsutsu-renge` construction | 輪と丸い中心を打ち、筋のある実と短い茎を一組にして、五組置きます。実の面に白い種の跡を残します。 | Strike the frame and a small round heart. Draw one stem with a fluted seed cup and five sets of its measured arcs, leaving the seed marks white. |
 | `itsutsu-renge` source, place | 左頁、一段目、右から四列目「五ッれんげ」（寸法を測り、コンパスと定規で描いたもの） | left page, row 1, fourth column from the right: 五ッれんげ (measured, and drawn with compass and ruler) |

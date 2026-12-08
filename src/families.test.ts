@@ -320,6 +320,7 @@ describe("a search for a family", () => {
     ["fusen-ryo", ["浮線綾", "ふせんりょう", "fusen ryō", "fusen ryo", "woven-ribbon pattern"]],
     ["nasu-kiri", ["茄子", "なす", "nasu", "eggplant"]],
     ["daki-shuro", ["棕櫚", "しゅろ", "shuro", "palm"]],
+    ["daki-basho", ["芭蕉", "ばしょう", "bashō", "basho", "bashou", "banana plant"]],
   ])("finds %s by the family's kanji, kana, romaji and English name", (id, words) => {
     for (const word of words) {
       expect(findCrests({ text: word }).some((record) => record.id === id), word).toBe(true);

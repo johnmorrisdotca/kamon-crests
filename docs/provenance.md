@@ -3849,6 +3849,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 284 guides, 90 shapes, 349 steps.
 
+## Embracing banana leaves · 抱き芭蕉 (`daki-basho`)
+
+The tears of the left leaf run in toward its arched midrib. Its ribs leave the midrib at the angles of the print. Both blades use that measured shape, with a small clearance at their overlap. The two stems cross below them.
+
+左の葉の裂け目は弧を描く中央の葉脈に向かいます。細い葉脈は、紋帳と同じ角度で中央の葉脈から伸びます。左右の葉は同じ形を鏡写しにし、重なる所に細いすき間を残します。その下で二本の葉柄が交差します。
+
+Note: Two ribbed leaves curve around an open centre. Their stalks cross at the foot. (筋の通った二枚の葉が中央を囲みます。下で葉柄が交差します。)
+
+Measured: From frame 8, in crop pixels. The left leaf reaches x = 14 near y = 171, with tears reaching x = 87, 61 and 70 at y = 105, 173 and 246. The midrib bends from (166, 25) to (83, 197) and then to (164, 300). The paired blade uses the left profile reflected across x = 171. The drawing uses 0.58 units per pixel. White veins are opened to 3.6 crop pixels; the chosen clearance at the overlapping leaves is 1.6 drawing units.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, right page, second row, second column from the right: たきはせを (右頁、二段目、右から二列目「たきはせを」); public domain (保護期間満了); read 2026-12-09.
+
+175 guides, 4 shapes, 207 steps.
+
 ## Five lotus pods · 五つ蓮華 (`itsutsu-renge`)
 
 Strike the frame and a small round heart. Draw one stem with a fluted seed cup and five sets of its measured arcs, leaving the seed marks white.

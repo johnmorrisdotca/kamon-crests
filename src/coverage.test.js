@@ -8,7 +8,7 @@ import { MOTIFS } from "./parts.ts";
 // Remove a family or a tier-1 crest when it is drawn. Neither list may grow.
 const EMPTY_BOOK_FAMILIES = [
   "ひらがな", "海老", "燕",
-  "竹", "芭蕉", "鳩", "鵯", "鷹", "龍",
+  "竹", "鳩", "鵯", "鷹", "龍",
 ];
 const MISSING_TIER_ONE = [
   "一つ引両", "一つ柊", "一つ河骨", "丁子", "三つ剣", "三つ足烏", "三本杉", "三階松", "上文字",
