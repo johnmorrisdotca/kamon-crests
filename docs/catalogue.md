@@ -1,6 +1,6 @@
 # The catalogue
 
-1017 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1018 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -66,6 +66,7 @@
 | 742 | `kaede-eda-maru` | 楓枝丸 | Maple bough in a thin ring | kaede | count | ring-thin | maple ×4 | 6038 |
 | 1007 | `maru-ni-momiji` *variant* | 丸に紅葉 | Maple leaf in a circle | kaede | frame | ring-medium | maple ×7 | 1382 |
 | 911 | `chigai-momiji` | 違い紅葉 | Crossed maple leaves | kaede | arrangement | none | maple ×2 | 2637 |
+| 1034 | `maru-ni-mitsu-momiji` | 丸に三つ紅葉 | Three maple leaves on a trunk in a circle | kaede | arrangement | ring-medium | maple ×3 | 4462 |
 | 387 | `tatsutagawa` | 立田川 | Tatsuta River maple | kaede | combination | none | maple ×1, stream ×1 | 2695 |
 | 891 | `mukai-kakitsubata-bishi` | 向かい杜若菱 | Facing iris lozenge | kakitsubata | base | none | rock-iris ×2, diamond ×1 | 4684 |
 | 892 | `hitotsu-kakitsubata` | 一つ杜若 | Single iris | kakitsubata | arrangement | none | rock-iris ×1 | 4104 |

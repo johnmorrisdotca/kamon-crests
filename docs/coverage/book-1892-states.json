@@ -6458,7 +6458,10 @@
       ]
     },
     "44-L-4-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-mitsu-momiji"
+      ]
     },
     "44-L-4-4": {
       "status": "drawn",
@@ -6649,8 +6652,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 893,
-      "missing": 322,
+      "drawn": 894,
+      "missing": 321,
       "held": 81
     },
     "frames": {
@@ -6890,8 +6893,8 @@
       },
       "44": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 10,
+        "drawn": 23,
+        "missing": 9,
         "held": 0
       },
       "45": {
@@ -7372,8 +7375,8 @@
       },
       "44L": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 3,
+        "drawn": 14,
+        "missing": 2,
         "held": 0
       },
       "45R": {

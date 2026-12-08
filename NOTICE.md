@@ -615,6 +615,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 枝紅葉 (`eda-momiji`) was measured from frame 44 of the 1892 crest book (left page, fourth row, fourth column from the right).
 
+丸に三つ紅葉 (`maru-ni-mitsu-momiji`) was measured from frame 44 of the 1892 crest book (left page, fourth row, third column from the right, 丸に三ッ紅葉).
+
 細輪に三つ梶 (`hosowa-ni-mitsu-kaji`) was measured from frame 17 of the 1892 crest book (left page, fourth row, second column from the right).
 
 蘭の枝 (`ran-no-eda`) was measured from frame 24 of the 1892 crest book (right page, second row, fourth column from the right).

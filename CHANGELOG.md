@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **丸に三つ紅葉 (`maru-ni-mitsu-momiji`), three maple leaves on a trunk in a circle,** drawn from its own cell in frame 44 of the 1892 crest book (left page, fourth row, third column from the right, 丸に三ッ紅葉): three equal seven-lobed leaves on one trunk, the right branch parted from the stem by a white line, in the package's medium ring.
+
 ## [1.17.0] - 2026-12-08
 
 ### Changed
