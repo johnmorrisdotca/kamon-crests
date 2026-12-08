@@ -1,7 +1,7 @@
 // The arabesque flower in the 1892 book. Local coordinates rise from the centre and its layout radius is 100.
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
-import { DEG, carve, carveWhere, circleCircle, circleThrough, disc, inside, mirrored, nearest, onPage, reversed, rotated, seg, shortArc, thickArc, thickSeg, toPath, vdist } from "../../construct/compass.ts";
+import { DEG, carve, carveWhere, circleCircle, circleThrough, disc, inside, mirrored, moved, nearest, onPage, reversed, reversedRun, rotated, seg, shortArc, thickArc, thickSeg, toPath, vdist } from "../../construct/compass.ts";
 import type { Placing, Region, V } from "../../construct/compass.ts";
 
 const MIDDLE = 12;
@@ -138,22 +138,48 @@ const arcBand = (piece: Region[number], width: number): Region => piece.t === "A
   ? thickArc(piece.c, piece.r, width, piece.a0, piece.a1)
   : thickSeg(piece.a, piece.b, width);
 
-/** A white calyx and its bent stalk open in the solid scalloped blossom. */
+/** The five scalloped petals, a rounded calyx and its curved stem from frame 18 L1 C3. */
 export const uraKarahanaBuild = (c: Builder): void => {
-  c.precision(3);
-  const k = 0.96;
-  const outer = arabesqueAngles.flatMap((turn) => [
-    disc(aroundArabesque(75.5, turn), 23.5),
-    disc(aroundArabesque(70, turn - 23.5), 23.6),
-    disc(aroundArabesque(71, turn + 23.5), 23.6),
+  const outer = arabesqueAngles.flatMap((angle) => [
+    disc(aroundArabesque(70, angle), 19),
+    disc(aroundArabesque(68, angle - 21), 18),
+    disc(aroundArabesque(68, angle + 21), 18),
   ]);
-  const calyx = ruledBlade([[0, 36], [11.8, 21], [37, 14], [23, 1], [23.6, -20], [5, -14], [-23.6, -20], [-21, 0], [-37, 12], [-14, 20]]);
-  const stem = shortArc(circleThrough([-6, 12], [22, -53], 50.6, [39, -24]), [-6, 12], [22, -53]);
-  const paper = [calyx, arcBand(stem, 9.1)];
+  const rightNotch = aroundArabesque(22, 36);
+  const crown: V = [1.5, 31];
+  const right = shortArc(circleThrough(crown, rightNotch, 30, [-18, 7]), crown, rightNotch);
+  const leftCrown: V = [-crown[0], crown[1]];
+  const tip = shortArc(circleThrough(leftCrown, crown, 2, [0, 28]), leftCrown, crown);
+  const calyx = arabesqueAngles.flatMap((angle) =>
+    [reversed(mirrored(right)), tip, right].map((piece) => moved(rotated(piece, -angle * DEG), [0, 6])),
+  );
+
+  const stemRoot: V = [-2, -10];
+  const heel: V = [21, -50];
+  const point: V = [33, -43];
+  const innerRoot: V = [6, -10];
+  const stemLeft = circleThrough(stemRoot, heel, 50, [46, -6]);
+  const stemRight = circleThrough(innerRoot, point, 32, [38, -11]);
+  const stem: Region = [
+    shortArc(stemLeft, stemRoot, heel),
+    seg(heel, point),
+    shortArc(stemRight, point, innerRoot),
+    seg(innerRoot, stemRoot),
+  ];
+  const crease = (a: V, b: V, radius: number, hint: V): Region =>
+    arcBand(shortArc(circleThrough(a, b, radius, hint), a, b), 1.7);
+  const curledSeams = [
+    crease([-12, 8], [0, -21], 45, [-44, -24]),
+    crease([16, 8], [7, -22], 25, [32, -10]),
+  ];
+  const opening = carve([calyx, stem], curledSeams);
+  const flower = carve([disc(arabesqueCentre, 73), ...outer], []);
+  c.precision(3);
   c.guideCircle(C0, 96);
   c.guideSpokes(5, 0, 96);
-  c.fill("karahana", toPath(carve([disc(arabesqueCentre, 78), ...outer], paper), { k }));
+  c.fill("karahana", toPath([...flower.map(reversedRun), ...opening.map(reversedRun)], { k: 1 }), "evenodd");
 };
+
 const placeArabesque = (region: Region, turn: number, k: number, lift: number): Region =>
   turnBy(region, turn).map((piece) => {
     const move = ([x, y]: V): V => [k * x, lift + k * y];

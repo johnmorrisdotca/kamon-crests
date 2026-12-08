@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { circleThrough, disc, mirrored, reversedRun, shortArc, thickArc, thickSeg, toPath, DEG, seg, vadd, vsub, vmul } from "../../construct/compass.ts";
+import { carve, circleThrough, disc, mirrored, reversedRun, onCircle, shortArc, thickArc, thickSeg, toPath, DEG, seg, vadd, vsub, vmul } from "../../construct/compass.ts";
 import type { Piece, Placing, Region, V } from "../../construct/compass.ts";
 import { C0, R, turn } from "../../construct/geo.ts";
 
@@ -12,35 +12,70 @@ const seam = (a: V, b: V, radius: number, hint: V, weight: number): Region => {
 
 const reflectedSide = (side: Region): Region => reversedRun(side.map(mirrored));
 
-const bag = (c: Builder, placement: Placing): void => {
-  const crownLeft: Region = [
-    arc([-64, 9], [-84, 22], 23, [-58, 33]), arc([-84, 22], [-76, 47], 38, [-42, 20]),
-    arc([-76, 47], [-62, 64], 26, [-47, 40]), arc([-62, 64], [-42, 75], 24, [-48, 52]),
-    arc([-42, 75], [-20, 82], 22, [-28, 59]), arc([-20, 82], [0, 85], 24, [0, 64]),
-  ];
-  const crown = [...crownLeft, ...reflectedSide(crownLeft), arc([64, 9], [-64, 9], 460, [0, 470])];
-  const bodyLeft: Region = [
-    arc([-61, 4], [-83, -25], 57, [-38, -37]), arc([-83, -25], [-79, -49], 32, [-56, -29]),
-    arc([-79, -49], [-57, -60], 24, [-61, -37]), arc([-57, -60], [-43, -53], 21, [-57, -41]),
-    arc([-43, -53], [-28, -76], 39, [-10, -45]), arc([-28, -76], [0, -85], 46, [-3, -48]),
-  ];
-  const body = [...bodyLeft, ...reflectedSide(bodyLeft), arc([61, 4], [-61, 4], 442, [0, 452])];
-  const crownFold = seam([-32, 57], [-18, 15], 77, [-71, 18], 2.5);
-  const bodyFold = seam([-22, -3], [-27, -42], 67, [-83, -17], 2.2);
-  const crownCuts = [crownFold, crownFold.map(mirrored), thickSeg([0, 70], [0, 16], 2.2)];
-  const bodyCuts = [bodyFold, bodyFold.map(mirrored), thickSeg([0, -5], [0, -54], 2)];
-  const leftLoop = seam([-65, 16], [-74, -20], 22, [-61, -2], 5.5);
-  c.fill("bag", toPath([leftLoop, leftLoop.map(mirrored)], placement));
-  c.fill("bag", toPath([crown, ...crownCuts], placement), "evenodd");
-  c.fill("bag", toPath([body, ...bodyCuts], placement), "evenodd");
-  const band = seam([-67, 8], [67, 8], 428, [0, 440], 6.2);
-  const bandOpening = seam([-62, 7.25], [62, 7.25], 428, [0, 440], 1.4);
-  c.fill("bag", toPath([band, bandOpening], placement), "evenodd");
-};
-
+/** The bag in frame 32 L2 C1, mirrored about the upright centre pleat. */
 export const fukuroBuild = (c: Builder): void => {
+  const ropeCentre: V = [0, 246];
+  const crownEdge = { c: ropeCentre, r: 232 };
+  const pouchEdge = { c: ropeCentre, r: 246 };
+  const mouth: V = onCircle(crownEdge.c, crownEdge.r, -77 * DEG);
+  const neck: V = onCircle(pouchEdge.c, pouchEdge.r, -77 * DEG);
+
+  const crownRight: Region = [
+    arc([0, 91], [14, 85], 18, [2, 73]),
+    arc([14, 85], [35, 82], 16, [26, 73]),
+    arc([35, 82], [53, 79], 13, [45, 74]),
+    arc([53, 79], [65, 67], 22, [51, 66]),
+    arc([65, 67], [77, 52], 22, [58, 49]),
+    arc([77, 52], [84, 40], 23, [62, 35]),
+    arc([84, 40], [90, 22], 24, [66, 24]),
+    arc([90, 22], mouth, 29, [71, 1]),
+    shortArc(crownEdge, mouth, [0, 14]),
+  ];
+  const pouchRight: Region = [
+    shortArc(pouchEdge, [0, 0], neck),
+    arc(neck, [79, -16], 67, [41, -47]),
+    arc([79, -16], [92, -42], 38, [54, -45]),
+    arc([92, -42], [75, -64], 27, [65, -41]),
+    arc([75, -64], [48, -61], 34, [65, -32]),
+    arc([48, -61], [28, -85], 47, [9, -34]),
+    arc([28, -85], [0, -91], 57, [0, -34]),
+  ];
+  const upperRight = [
+    seam([16, 12], [38, 54], 54, [69, 16], 1.55),
+    seam([33, 16], [56, 43], 38, [69, 10], 1.55),
+    thickArc([46, 77], 5.6, 1.55, 45 * DEG, 330 * DEG),
+  ];
+  const lowerRight = [
+    seam([12, 1], [21, -46], 69, [-45, -34], 1.55),
+    seam([28, 2], [46, -24], 43, [70, 9], 1.55),
+    seam([46, -24], [62, -48], 46, [16, -53], 1.55),
+    disc([46, -24], 0.775),
+    seam([48, -61], [55, -43], 28, [29, -42], 1.55),
+  ];
+  const withMirror = (regions: Region[]): Region[] => [...regions, ...regions.map((run) => run.map(mirrored))];
+  const crown = [...crownRight, ...reflectedSide(crownRight)];
+  const pouch = [...pouchRight, ...reflectedSide(pouchRight)];
+  const band = thickArc(ropeCentre, 239, 8, -106 * DEG, -74 * DEG);
+  const slit = thickArc(ropeCentre, 239, 1.6, -108 * DEG, -72 * DEG);
+  const loops = [
+    ...bowLoop([63, 30], [67, -2], 17),
+    ...bowLoop([71, 15], [85, -13], 16.5),
+  ];
+  const loopCuts = [
+    bowLens(...stretched([63, 30], [67, -2], 1.55), 17 + 1.55),
+    bowLens(...stretched([71, 15], [85, -13], 1.55), 16.5 + 1.55),
+  ];
+  c.precision(3);
   c.guideCircle(C0, R);
-  bag(c, { k: 1 });
+  c.group(() => {
+    c.fill("bag", toPath(carve([crown], [thickSeg([0, 13], [0, 72], 1.55), ...withMirror(upperRight), ...withMirror(loopCuts)]).map(reversedRun), { k: 1 }), "evenodd");
+    c.fill("bag", toPath(carve([pouch], [...withMirror(lowerRight), ...withMirror(loopCuts)]).map(reversedRun), { k: 1 }), "evenodd");
+    c.fill("bag", toPath(carve([band], [slit]).map(reversedRun), { k: 1 }), "evenodd");
+    for (const [outer, inner] of [[loops[0], loops[1]], [loops[2], loops[3]]]) {
+      c.fill("bag", toPath([outer, inner], { k: 1 }), "evenodd");
+      c.fill("bag", toPath([reflectedSide(outer), reflectedSide(inner)], { k: 1 }), "evenodd");
+    }
+  });
 };
 
 const pairedBag = (c: Builder, placement: Placing): void => {
@@ -105,6 +140,12 @@ const bowLens = (a: V, b: V, radius: number): Region => {
   const [x, y] = vmul(vadd(a, b), 0.5);
 
   return [arc(a, b, radius, [x, y - 90]), arc(b, a, radius, [x, y + 90])];
+};
+
+const stretched = (a: V, b: V, by: number): [V, V] => {
+  const along = vmul(vsub(b, a), by / Math.hypot(b[0] - a[0], b[1] - a[1]));
+
+  return [vsub(a, along), vadd(b, along)];
 };
 
 const bowLoop = (a: V, b: V, radius: number): Region[] => {

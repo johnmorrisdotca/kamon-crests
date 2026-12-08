@@ -18,6 +18,14 @@ All notable changes to this project are written here. The format follows
 
 - **三つ三味駒 (`mitsu-shamigoma`) is redrawn from frame 33** of the 1892 crest book. The lower pair meets at the foot, with a broad pointed opening between the two bridges.
 
+- **紅葉 (`momiji`) and 丸に紅葉 (`maru-ni-momiji`) are redrawn from the maple leaf in frame 44.** The leaf has broader shoulders, a curved basal band, five separately placed veins and a gently flared stalk.
+
+- **袋 (`fukuro`) is redrawn from its cell in frame 32.** The bag has a double-line cord with open loops at both ends, curls along the mouth, and three fuller lobes with separate folds.
+
+- **裏唐花 (`ura-karahana`) is redrawn from its cell in frame 18.** The flower has distinct three-lobed petals, a rounded calyx, and the curved stem that joins it off-centre.
+
+- **開き文 (`hiraki-bumi`) is redrawn from its cell in frame 32.** The open sheet has the print's shallow waves and bowed fold, and the wider roll ends in a flattened spiral.
+
 ### Added
 
 - **丸に八重梅 (`maru-ni-yae-ume`), a variant.** 八重梅 (frame 24, 八重むめ) in the package's medium ring. In the scaled motif, the crowns of the five front petals are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.

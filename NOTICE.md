@@ -128,7 +128,7 @@ at a time, and through the same scan's public-domain copy on Wikimedia Commons (
 | `maru-ni-hitotsu-kohone` | 33 | right page, second row, fourth column from the right: 丸ニ一ッこうほね |
 | `mitsu-kohone` | 33 | right page, first row, third column from the right: 三ッこうほね |
 | `hiraki-sue-ogi` | 35 | left page, second row, second column from the right: ひらき末扇 |
-| `fukuro` | 32 | left page, second row, first column from the right: ふくろ |
+| `fukuro` | 32 | left page, second row, first column from the right: ふくろ. The same cell was reread for the redraw on 2026-12-08. |
 | `mitsu-kara-uchiwa` | 25 | left page, fourth row, fourth column from the right: 三ッ唐うちは |
 | `chiri-sakura` | 37 | left page, second row, first column from the right: ちり櫻 |
 | `hanagata-suhama` | 45 | left page, second row, third column from the right: 花がたすは濱 |
@@ -440,7 +440,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 酒井片喰 (`sakai-katabami`) was measured from frame 16 of the 1892 crest book (right page, third row, first column from the right).
 
 三つ割り片喰 (`mitsu-wari-katabami`) was measured from frame 16 of the 1892 crest book (right page, second row, first column from the right).
-裏唐花 (`ura-karahana`) was measured from frame 18 of the 1892 crest book (left page, first row, third column from the right).
+裏唐花 (`ura-karahana`) was measured from frame 18 of the 1892 crest book (left page, first row, third column from the right). The same cell was reread for the redraw on 2026-12-08.
 
 唐花浮線綾 (`karahana-fusen-ryo`) was measured from frame 18 of the 1892 crest book (left page, first row, first column from the right).
 五つ銀杏 (`itsutsu-icho`) was measured from frame 5 of the 1892 crest book (left page, second row, second column from the right).
@@ -684,7 +684,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 三つ独楽 (`mitsu-goma`) was measured from frame 33 of the 1892 crest book (left page, second row, third column from the right).
 
 一つ独楽 (`hitotsu-goma`) was measured from frame 33 of the 1892 crest book (left page, third row, third column from the right).
-開き文 (`hiraki-bumi`) was measured from frame 32 of the 1892 crest book (left page, second row, third column from the right).
+開き文 (`hiraki-bumi`) was measured from frame 32 of the 1892 crest book (left page, second row, third column from the right). The same cell was reread for the redraw on 2026-12-08.
 三つ笠の丸 (`mitsu-kasa-no-maru`) was measured from frame 16 of the 1892 crest book (left page, second row, first column from the right).
 丸に三本傘 (`maru-ni-sanbon-gasa`) was measured from frame 16 of the 1892 crest book (left page, third row, first column from the right).
 丸に三つ帆 (`maru-ni-mitsu-ho`) was measured from frame 10 of the 1892 crest book (left page, fourth row, second column from the right).
@@ -1030,7 +1030,7 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 丸に違い釘抜 (`maru-ni-chigai-kuginuki`) was measured from frame 27 of the 1892 crest book (right page, third row, first column from the right). It was redrawn from that cell.
 井筒 (`izutsu`) was measured from frame 6 of the 1892 crest book (right page, second row, first column from the right). It was redrawn from that cell.
 
-紅葉 (`momiji`) was measured from frame 44 of the 1892 crest book (left page, third row, fourth column from the right). It was redrawn from that cell.
+紅葉 (`momiji`) was first drawn from frame 44 of the 1892 crest book (left page, third row, fourth column from the right) in 0.37.0. The same cell was reread for the redraw on 2026-12-08; 丸に紅葉 (`maru-ni-momiji`), which has no cell of its own, follows it in the package's medium ring.
 左万字 (`hidari-manji`) was measured from frame 29 of the 1892 crest book (left page, fourth row, fourth column from the right). It was redrawn from that cell.
 右万字 (`migi-manji`) was measured from frame 29 of the 1892 crest book (left page, fourth row, fourth column from the right, mirrored). It was redrawn from that cell.
 丸に左万字 (`maru-ni-hidari-manji`) was measured from frame 30 of the 1892 crest book (right page, first row, first column from the right). It was redrawn from that cell.

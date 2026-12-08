@@ -691,15 +691,17 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Maple leaf · 紅葉 (`momiji`)
 
-Seven pointed lobes open about a shallow white crescent. A straight vein rises from the crescent into the longest lobe, with two bowed veins on each side. A broad stem widens to a flat foot below the leaf.
+Seven pointed lobes surround a shallow white crescent. The upright vein and two bowed veins on each side meet the crescent at five separate points. The stalk widens below the leaf. The left and right widths were averaged about the upright vein. The shoulders differ in height by about 4 units in the print and the stalk is tilted slightly left. Here the pairs match and the stalk is upright. The outline circles were chosen through the measured tips and notches to match the curve between them. Their radii from the top down are 76, 56, 78, 39, 65, 47 and 130, each centre on the perpendicular bisector of its two endpoints. The crescent has a chosen radius of 33 about a centre 63 below the middle, from its measured span and rise. The side vein radii 162 and 58 were chosen to fit the two bows through their measured ends. The white is 1.45 wide for the veins and 1.6 for the crescent. A 1.4-unit gap follows the blade only across the stalk joint. The stalk sides and foot use radii 59 and 160 to fit the widening and slight bow in the print.
 
-浅い弧に白く抜いた付け根から、先のとがった七つの裂片を広げます。最も長い裂片にまっすぐな葉脈を通し、両側に弧を描く葉脈を二本ずつ入れます。葉の下には先が広く平らな茎を付けます。
+先のとがった七つの裂片の付け根に、白い浅い弧を残します。中央のまっすぐな葉脈と左右二本ずつの曲がった葉脈が、付け根の弧の五か所に届きます。葉の下の茎は先で広がります。中央の葉脈を軸に、左右を測って平均を取りました。いちばん上の先を中心から96上に置くと、図の上側の先は外へ約72、上へ約51、横の先は外へ約90、下へ約6、下側の先は外へ約57、下へ約71です。切れ込みは上から、外へ約20で上へ26、外へ約49で上へ1、外へ約45で下へ35です。図では左右の先の高さが最大で約4ちがい、茎も少し左に傾いています。ここでは左右をそろえ、茎をまっすぐにしました。測った先と切れ込みを通り、図のふくらみに合うよう、外周の弧の半径を上から76、56、78、39、65、47、130としました。弧の中心は両端から等しい距離にあります。付け根の弧は、図の幅約63とふくらみをもとに、中心を下へ63、半径を33にしました。左右の葉脈は測った両端を通るよう、それぞれ半径162と58の円の弧にしました。葉脈の白は幅1.45、付け根の白は1.6です。茎のつなぎ目だけ、葉の下のふちに沿って幅1.4の白を残しました。茎の両側と下端には、広がりとゆるい曲がりに合わせて半径59と160を選びました。
 
-Measured: The labelled 紅葉 in the 1892 crest book (NDL 780550, frame 44, left page, third row, fourth column from the right) supplies the seven lobes, the white crescent at their foot and the broad stalk. Five veins start above the crescent. The drawing mirrors each pair of side lobes and keeps the printed open spaces between them.
+Note: The figures, the averaging of left and right and the departures from the print are listed with the construction. (数値、左右の平均、紋帳との違いは作図の説明に書きました。)
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, third row, fourth column from the right: 紅葉 (左頁、三段目、右から四列目「紅葉」); public domain (保護期間満了); read 2026-11-29.
+Measured: At a scale putting the top tip 96 above the middle, the printed side tips average 90 out and 6 down, the upper shoulders 72 out and 51 up, and the lower shoulders 57 out and 71 down. The upper, middle and lower notches average about (20, 26), (49, 1) and (45, −35), with height measured upwards. The basal line spans about 63 units. The five veins reach it at separate points.
 
-38 guides, 2 shapes, 56 steps.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, third row, fourth column from the right: 紅葉 (左頁、三段目、右から四列目「紅葉」); public domain (保護期間満了); read 2026-12-08.
+
+39 guides, 1 shapes, 60 steps.
 
 ## Maple branch · 枝紅葉 (`eda-momiji`)
 
@@ -755,11 +757,11 @@ The maple leaf of seven pointed lobes on its broad stalk, scaled to fit a ring a
 
 先のとがった七つの裂片と幅の広い茎の紅葉を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, third row, fourth column from the right: 紅葉 (左頁、三段目、右から四列目「紅葉」); public domain (保護期間満了); read 2026-11-29.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, third row, fourth column from the right: 紅葉 (左頁、三段目、右から四列目「紅葉」); public domain (保護期間満了); read 2026-12-08.
 
-Variant: No cell of its own in the 1892 crest book: its related cells are in frames 44 and 45, where the book prints its maples: the maple leaf alone (紅葉, frame 44, left page, third row, fourth column from the right), three leaves in a ring (丸に三ッ紅葉, the same page, fourth row, third column from the right), three leaves in a thread ring (糸に三ッもみぢ, the same page, second row, fourth column from the right) and maple boughs in a ring (楓枝丸, frame 45, right page, third row, first column from the right). The leaf is the package's 紅葉 momiji, measured from that 紅葉 cell, drawn smaller, set in the package's medium ring with the package's white inside it (rule 6). Its lobes and stalk, which reach 97.6 from the centre where the layout circle's radius is 96, are scaled to 0.79 of the radius, so they meet the ring's white. Its outline and the places of its parts scale with it, but the white crescent and veins keep the parts library's paper hairline of 1.15 units, so they are a little wider beside the smaller leaf than in 紅葉. (1892年の紋帳に、この紋そのものの図はありません。近い図は、紋帳の紅葉が並ぶ44コマと45コマにある、紅葉一枚の図（「紅葉」、44コマ、左頁、三段目、右から四列目）、輪に三枚の紅葉を入れた図（「丸に三ッ紅葉」、同じ頁、四段目、右から三列目）、糸輪に三枚の紅葉を入れた図（「糸に三ッもみぢ」、同じ頁、二段目、右から四列目）、輪に紅葉の枝を入れた図（「楓枝丸」、45コマ、右頁、三段目、右から一列目）です。葉は、紋帳の「紅葉」のコマから測った、このパッケージの「紅葉」です。小さくして、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。図の円の半径を96とすると、裂片と茎は中心から97.6まで届きます。これを半径の0.79倍まで縮め、輪の内側の白に接するようにしています。形と各部分の位置は葉と一緒に縮めますが、白い三日月と葉脈の線の太さは、部品集の白い細線と同じ1.15のままです。そのため、「紅葉」より少し太く見えます。)
+Variant: No cell of its own in the 1892 crest book: its related cells are in frames 44 and 45, where the book prints its maples: the maple leaf alone (紅葉, frame 44, left page, third row, fourth column from the right), three leaves in a ring (丸に三ッ紅葉, the same page, fourth row, third column from the right), three leaves in a thread ring (糸に三ッもみぢ, the same page, second row, fourth column from the right) and maple boughs in a ring (楓枝丸, frame 45, right page, third row, first column from the right). The leaf is the package's 紅葉 momiji, measured from that 紅葉 cell, drawn smaller, set in the package's medium ring with the package's white inside it (rule 6). The whole leaf, including the white crescent and veins, is scaled so that its farthest point, the top tip (96 from the centre in the plain 紅葉), stands 75.7 from the centre, 3.5 inside the ring's inner edge at 79.2 (a scale of about 0.789). The stalk's lower corners are the next farthest, 74.7 from the centre. (1892年の紋帳に、この紋そのものの図はありません。近い図は、紋帳の紅葉が並ぶ44コマと45コマにある、紅葉一枚の図（「紅葉」、44コマ、左頁、三段目、右から四列目）、輪に三枚の紅葉を入れた図（「丸に三ッ紅葉」、同じ頁、四段目、右から三列目）、糸輪に三枚の紅葉を入れた図（「糸に三ッもみぢ」、同じ頁、二段目、右から四列目）、輪に紅葉の枝を入れた図（「楓枝丸」、45コマ、右頁、三段目、右から一列目）です。葉は、紋帳の「紅葉」のコマから測った、このパッケージの「紅葉」です。小さくして、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。白い付け根の弧と葉脈も含めて葉全体を縮めます。輪のない「紅葉」でいちばん遠いのは上の先（中心から96）で、ここでは中心から75.7、輪の内側の半径79.2の3.5手前に来ます（縮める倍率は約0.789）。次に遠いのは茎の下の角で、中心から74.7です。)
 
-40 guides, 3 shapes, 62 steps.
+41 guides, 2 shapes, 66 steps.
 
 ## Crossed maple leaves · 違い紅葉 (`chigai-momiji`)
 
@@ -1237,15 +1239,17 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Back of an arabesque flower · 裏唐花 (`ura-karahana`)
 
-The black, scalloped flower turns around a white five-pointed calyx. A short bent stalk reaches down from its centre.
+Five three-lobed petals make one scalloped flower. A five-pointed calyx, its tips rounded to a radius of 2, and a bent stalk leave one opening in the middle, with two dark curves at their join. The printed petals vary in width and the lower left bumps sit several units farther out than their counterparts. The regular outline uses the same three circles every 72 degrees. From the measured upper petal, the leading circle is centred 70 out, radius 19. The shoulders stand 68 out at 21 degrees to either side, with radii 18, chosen to keep the three scallops and the deeper gap to the next petal. The centre disc of radius 73 joins their bases. The printed calyx tips vary in reach. Their notches are evened at radius 22 about a centre 6 above the flower centre, and the measured top is rounded with radii 5 and 30 at the tips and sides. The stalk still bends to the right. Its radii 50 and 32 were chosen through the measured upper join and pointed foot, on centres to their right. The two short curves entering the calyx are 1.7 wide and use chosen radii 45 and 25, following the print's inward curves.
 
-黒いふくらみのある花の中央に先が五つに分かれた白いがくを置き、短く曲がった茎を下に伸ばします。
+ふくらみが三つある花びらを五枚並べて、ふちが波形の花を作ります。中央の五つの先がある、先を半径2に丸めたがくと、曲がった茎は、つながった白いすき間になります。つなぎ目に黒い曲線が二本入ります。図では花びらの幅がそろわず、左下のふくらみはほかの位置より数単位外に出ています。ここでは72度おきに同じ三つの円を使いました。上の花びらを測ると、中央のふくらみの円は花の中心から外へ70のところにあり、半径は約19です。左右の円は外へ68のところで、それぞれ21度傾け、半径を18にしました。ふくらみが三つに見え、となりの花びらとの切れ込みが深くなるように選びました。根元は半径73の円でつなぎました。図の外周は幅約175、いちばん上の先は中心から約89上です。がくは幅約75、中心は花の中心より約6上にあります。がくの先も図では大きさがそろわないため、切れ込みをがくの中心から22のところにそろえ、測った上の先と側面に合わせて半径5と30の丸みを付けました。茎は図と同じように右に曲がり、先は中心から右へ約21から33、下へ約43から50のところです。測ったつなぎ目と先の端を通るよう、右に中心を取って半径50と32を選びました。がくに入る黒い曲線は、図の曲がりに合わせて半径45と25、幅1.7としました。
 
-Measured: The outer lobes are set at equal angles. The calyx and stalk remain one paper opening.
+Note: The five petals are evenly spaced. The stalk keeps the print's rightward bend. (花びらを等間隔に並べ、茎は図と同じく右へ曲げました。)
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, first row, third column from the right: うら唐花 (左頁、一段目、右から三列目「うら唐花」); public domain (保護期間満了); read 2026-11-26.
+Measured: At the drawing's scale the outer rim measures about 175 across. The upper tip is about 89 above the flower centre. The calyx sits about 6 above it and is about 75 wide in the print. The pointed stalk end is 21 to 33 right of centre and 43 to 50 below it.
 
-34 guides, 1 shapes, 43 steps.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, first row, third column from the right: うら唐花 (左頁、一段目、右から三列目「うら唐花」); public domain (保護期間満了); read 2026-12-08.
+
+48 guides, 1 shapes, 64 steps.
 
 ## Arabesque flower with a floating figured border · 唐花浮線綾 (`karahana-fusen-ryo`)
 
@@ -8443,15 +8447,17 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Bag · 袋 (`fukuro`)
 
-A curved tie separates the flared mouth from the three round lobes of the bag. Pale pleats run away from the tie.
+An arched mouth curls at both shoulders above a thick, curved cord. The cord has a narrow opening between its two edges and passes through two pairs of open loops. Five pleats fan up from the cord, and two pairs fall into the three pouch lobes. The shoulders, loop openings and pouch lobes were averaged from left and right. The print's cord and the tips of the pleats lean slightly higher on the right, by up to 5 units. The 8-unit tie and the cloth edges follow the measured bow, struck about a chosen centre 246 above the middle at radii 232 and 246 for the cloth and 239 for the middle of the tie. The slit is 1.6 wide and runs through both ends of the tie. The rim radii 18, 16, 13, 22, 22, 23, 24 and 29, and the pouch radii 67, 38, 27, 34, 47 and 57, were chosen through the measured joins, with centres on the perpendicular bisectors. The two lip curls are struck at (46, 77) and its mirror with radius 5.6, set from their span and position in the print. The loops are nearly round rings of radii 17 and 16.5 through the measured ends; each inner edge is inset by 0.12 of the loop's length and scaled by 0.79, and the cloth is cut back 1.55 around each ring so the ring stays whole. The pouch's lower lobes and middle bulb stand a little fuller than the print's, whose neck notches are deeper. The pleat radii 54 and 38 above the tie and 69, 43, 46 and 28 below it were chosen from the print's bows. The pleat gaps are 1.55 wide and stop at their printed ends.
 
-弧を描く結び紐で、広い口と丸い三つのふくらみを分けます。結び紐から白いひだを伸ばします。
+袋口は弓なりで、左右の肩が巻いています。その下を幅のある結び紐が弧を描いて通ります。紐の二本のふちの間には細いすき間があり、左右に二つずつ、開いた輪が付きます。紐から上に五本、下に左右二本ずつのひだが伸び、袋の下には三つのふくらみがあります。肩、紐の輪のすき間、袋の下のふくらみは、左右を測って平均を取りました。この大きさでは、図の袋口は幅約180、袋の下端は中心から約91下にあります。図では紐とひだの先が右で最大約5高くなります。紐は真ん中で幅約8あり、内側の輪のそばでは約6高くなります。この曲がりに合わせ、弧の中心を上へ246の位置に決めました。布のふちは半径232と246、紐の真ん中は半径239です。紐の中の幅1.6の白は紐の両端まで通します。測ったつなぎ目を通るよう、袋口の半径は18、16、13、22、22、23、24、29、袋の下は67、38、27、34、47、57としました。弧の中心はそれぞれ両端から等しい距離にあります。肩の巻きは図で直径約11あり、右では外へ46、上へ77を中心に半径5.6とし、左は左右対称の位置です。紐の輪の高さは内側が約32、外側が約30です。輪は測った両端を通る半径17と16.5のほぼ円の輪で、内側のふちは輪の長さの0.12だけ内へ寄せて0.79倍にし、輪が欠けないよう、まわりの布を1.55だけ切り下げました。袋の下のふくらみは紋帳より少し大きく、紋帳のくびれの切れ込みはもっと深くなっています。ひだは図の曲がりに合わせ、上では半径54と38、下では69、43、46、28の弧を選びました。幅1.55の白いすき間は、図でひだが終わるところまでです。
 
-Measured: The upper cloth fans out above the tie, and the lower pouch has two short side lobes and one longer middle lobe. A short loop shows at either end of the tie.
+Note: The figures, the averaging of left and right and the departures from the print are listed with the construction. (数値、左右の平均、紋帳との違いは作図の説明に書きました。)
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, second row, first column from the right: ふくろ (左頁、二段目、右から一列目「ふくろ」); public domain (保護期間満了); read 2026-11-26.
+Measured: At the drawing's scale the printed mouth spans about 180 units and the pouch drops 91 below the middle. The tie is about 8 units wide in the middle and rises about 6 by the inner loops. The loop at each mouth corner is about 32 high and the one outside it about 30 high. The two shoulder curls are about 11 across.
 
-67 guides, 4 shapes, 100 steps.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, second row, first column from the right: ふくろ (左頁、二段目、右から一列目「ふくろ」); public domain (保護期間満了); read 2026-12-08.
+
+100 guides, 7 shapes, 149 steps.
 
 ## Upright drawstring bag in a circle · 中輪に立ち袋 (`chuwa-ni-tachi-fukuro`)
 
@@ -8969,15 +8975,17 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Opened letter · 開き文 (`hiraki-bumi`)
 
-An opened letter: its sheet spread to the left, gently waved at top and foot, and the rest still rolled up on the right, a spiral at the roll's top.
+A broad sheet opens to the left of a bowed roll, with shallow waves along its top and foot. A white fold separates the sheet from the roll, and a flattened spiral opens on the roll's top face. The print's asymmetry is preserved. The top and foot are each four shallow arcs through the measured changes of direction. The chosen radii from left to right are 59, 52, 46 and 56 above, and 67, 37, 43 and 41 below, with centres on the perpendicular bisectors of their endpoints. The tiny doubled line at the upper left is included in the turned shoulder's outline. The chosen radius 465 gives the measured bow on each side of the fold. The two edges are set 3 units apart across the sheet. The near-upright left edge and its shoulder were matched with radii 920 and 31. The roll sides and foot were matched with radii 290, 240, 24 and 61. The roll face takes radii 24 and 26 above and below, with radius 3 at both corners and a 1.5-unit break along its underside. The spiral is centred 59 right and 55 up, with a 3-degree tilt. Four arcs of radii 18, 16, 12 and 8 approximate its measured windings, leaving a 1.55-unit white gap.
 
-開いた手紙です。紙を左に広げ、上下の端はゆるく波打ちます。右側はまだ巻いたままで、巻きの上端に渦が見えます。
+ゆるく曲がった巻きの左に、広い紙が開きます。紙の上下のふちは浅く波打ちます。紙と巻きの間に白い折り目があり、巻きの上には横長の渦が見えます。図の左右でちがう形をそのまま残しました。紙は上端の幅が約111、下端が約98、左の高さが約108です。上下のふちは向きが変わるところを測り、それを通る浅い弧を四本ずつ使いました。半径は左から、上が59、52、46、56、下が67、37、43、41です。それぞれの中心は両端から等しい距離にあります。左上の短い二重線は、左上の折れの輪郭にまとめています。折り目は上から下へ約17左に寄り、途中でさらに左へ約3ふくらみます。この曲がりに合う半径465の弧を使い、二本のふちの間を横に3空けました。ほぼ縦の左端と肩には、図に合わせて半径920と31を選びました。巻きの右のふちと下端には半径290、240、24、61を選びました。巻きの上の面は図で幅約36、高さ約17で、右が少し高くなります。上下に半径24と26、両角に半径3の弧を使い、その面の下のふちに沿って幅1.5の白を残しました。渦の中心は右へ59、上へ55、傾きは3度です。図の巻きに合わせて半径18、16、12、8の弧をつなぎ、幅1.55の白を残しました。
 
-Measured: The book's letter, in its pixels from the middle of its box: the sheet from 118.5 left, its top from 81.5 up sagging to 76.5, its foot from 86.5 down bowing to 88.5; the roll 55 wide at the top and 65 at the foot, leaning a little, its top bowing up to 101.5 and its foot down to 93.5, with two white rings for the spiral at its top. The book's top and foot are waved in two or three small humps; here each is one arc.
+Note: The original's shallow waves and flattened spiral are kept. (図にある紙の浅い波と、横長の渦を残しました。)
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, second row, third column from the right: ひらきふみ (左頁、二段目、右から三列目「ひらきふみ」); public domain (保護期間満了); read 2026-11-28.
+Measured: At the drawing's scale the sheet is about 111 across at the top and 98 at the foot, and its left edge is about 108 high. The centre fold shifts about 17 units left from top to bottom and bows about 3 farther left halfway down. The roll's face is about 36 wide by 17 high and tilts slightly upward to the right.
 
-13 guides, 2 shapes, 26 steps.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, second row, third column from the right: ひらきふみ (左頁、二段目、右から三列目「ひらきふみ」); public domain (保護期間満了); read 2026-12-08.
+
+35 guides, 3 shapes, 67 steps.
 
 ## Crossed arrows · 違い矢 (`chigai-ya`)
 
