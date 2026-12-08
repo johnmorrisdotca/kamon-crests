@@ -2234,6 +2234,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 112 guides, 6 shapes, 168 steps.
 
+## Spreading paulownia · 乱れ桐 (`midare-kiri`)
+
+The broad front leaf passes over a leaf on each side. The largest spike rises just left of the centre, with eight pairs of florets below its round terminal bud.
+
+幅の広い手前の葉は左右の葉に重なります。最も高い花穂は中心より少し左に立ち、先の丸いつぼみの下に花が八対並びます。
+
+Note: The cell's three leaves turn at different angles. Keep those angles and the small side clusters, with equal floret profiles along the tall spike. (図の三枚の葉は、それぞれ違う向きに開きます。葉の向きと脇の小さな花房は図のままにし、高い花穂の小花は丸みをそろえました。)
+
+Measured: Read from this cell at 0.51 units per print pixel around (166, 158). The outlined veins become gaps 2–2.6 units wide. The stem is struck on the bowed line through the upright spike's middle, 4 units wide, and its floret pairs keep the paper on either side.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, right page, third row, fourth column from the right: 乱れきり (右頁、三段目、右から四列目「乱れきり」); public domain (保護期間満了); read 2026-12-09.
+
+244 guides, 4 shapes, 400 steps.
+
 ## Oribe paulownia · 織部桐 (`oribe-kiri`)
 
 Three heavily veined leaves spread under three spikes of round-lobed flowers. The middle spike has seven flowers and each side has five.

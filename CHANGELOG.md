@@ -30,6 +30,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **乱れ桐 (`midare-kiri`).** Three veined leaves and the long flower spikes from frame 38 of the 1892 crest book. 1892年の紋帳の38コマから、葉脈のある三枚の葉と長い花穂を描きました。
+
 - **光琳唐桐 (`korin-kara-kiri`).** Three unequal budded stems and three open leaves from frame 38 of the 1892 crest book. 1892年の紋帳の38コマから、高さの異なる三本の枝と白抜きの葉三枚を描きました。
 
 - **桐の花車 (`kiri-no-hana-guruma`).** Six broad leaves and six inward flower spikes from frame 38 of the 1892 crest book. 1892年の紋帳の38コマから、広い葉六枚と内向きの花穂六本の桐の花車を描きました。

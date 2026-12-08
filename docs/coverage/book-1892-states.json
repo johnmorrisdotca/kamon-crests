@@ -5496,7 +5496,10 @@
       ]
     },
     "38-R-3-4": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "midare-kiri"
+      ]
     },
     "38-R-4-1": {
       "status": "drawn",
@@ -6799,9 +6802,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 939,
+      "drawn": 940,
       "missing": 283,
-      "held": 74
+      "held": 73
     },
     "frames": {
       "5": {
@@ -7004,9 +7007,9 @@
       },
       "38": {
         "cells": 32,
-        "drawn": 27,
+        "drawn": 28,
         "missing": 4,
-        "held": 1
+        "held": 0
       },
       "39": {
         "cells": 32,
@@ -7444,9 +7447,9 @@
       },
       "38R": {
         "cells": 16,
-        "drawn": 11,
+        "drawn": 12,
         "missing": 4,
-        "held": 1
+        "held": 0
       },
       "38L": {
         "cells": 16,

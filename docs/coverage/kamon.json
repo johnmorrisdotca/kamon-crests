@@ -2835,6 +2835,21 @@
   "houses": []
  },
  {
+  "ja": "乱れ桐",
+  "reading": "みだれぎり",
+  "romaji": "midare giri",
+  "en": "Spreading paulownia",
+  "chapter": "plants",
+  "family": "桐",
+  "familyReading": "きり",
+  "familyEn": "Paulownia",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 38, right page, row 3, column 4 (name only)"
+  ],
+  "houses": []
+ },
+ {
   "ja": "光琳唐桐",
   "reading": "こうりんからきり",
   "romaji": "kōrin kara kiri",

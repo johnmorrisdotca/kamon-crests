@@ -1050,7 +1050,7 @@
   {"frame": 38, "page": "R", "row": 3, "col": 1, "label": "糸に六枚ささ", "name": "糸輪に六枚笹", "reading": "いとわにろくまいささ", "family": "笹", "labelConfidence": "sure", "ourId": "itowa-rokumai-zasa"},
   {"frame": 38, "page": "R", "row": 3, "col": 2, "label": "上杉ささ", "name": "上杉笹", "reading": "うえすぎざさ", "family": "笹", "labelConfidence": "sure", "ourId": null},
   {"frame": 38, "page": "R", "row": 3, "col": 3, "label": "龜井ささ", "name": "亀井笹", "reading": "かめいざさ", "family": "笹", "labelConfidence": "sure", "ourId": "kamei-zasa"},
-  {"frame": 38, "page": "R", "row": 3, "col": 4, "label": "花□きり", "name": null, "reading": null, "family": "桐", "labelConfidence": "unsure", "ourId": null},
+  {"frame": 38, "page": "R", "row": 3, "col": 4, "label": "乱れきり", "name": "乱れ桐", "reading": "みだれぎり", "family": "桐", "labelConfidence": "likely", "ourId": "midare-kiri"},
   {"frame": 38, "page": "R", "row": 4, "col": 1, "label": "ゆきもちささ", "name": "雪持ち笹", "reading": "ゆきもちざさ", "family": "笹", "labelConfidence": "sure", "ourId": "yukimochi-ne-zasa"},
   {"frame": 38, "page": "R", "row": 4, "col": 2, "label": "米津ささ", "name": "米津笹", "reading": "よねづざさ", "family": "笹", "labelConfidence": "sure", "ourId": "yonezu-zasa"},
   {"frame": 38, "page": "R", "row": 4, "col": 3, "label": "かたくら笹", "name": "片倉笹", "reading": "かたくらざさ", "family": "笹", "labelConfidence": "likely", "ourId": null},
