@@ -3700,6 +3700,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 17 guides, 3 shapes, 39 steps.
 
+## Ogre ivy · 鬼蔦 (`oni-tsuta`)
+
+Five pointed lobes meet around a round joint. The paired upper and side lobes mirror across the downward lobe's midrib.
+
+とがった五つの裂片を丸い節のまわりに集めます。上と横の裂片は、下の裂片の主脈を軸にして左右対称に置きます。
+
+Note: The print's left and right reaches are about 159 and 164 pixels. Set them equally, with a 2-unit white seam where the lobes overlap. (図の左右の幅は軸から約159画素と164画素です。作図では左右をそろえ、裂片が重なるところに幅2単位の白を残しました。)
+
+Measured: The cell gives the tips, angular bays, scalloped shoulders and fan of veins. The unit is 0.55 per print pixel, with the layout centred at (175, 160); the printed joint gives the 7-unit disc and the veins measure about 2 units as drawn.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, second row, first column from the right: 鬼つた (左頁、二段目、右から一列目「鬼つた」); public domain (保護期間満了); read 2026-12-09.
+
+103 guides, 6 shapes, 166 steps.
+
 ## Large split ivy · 大割蔦 (`owari-tsuta`)
 
 Five round-edged lobes about a small ring, a white line between neighbours: two upper lobes parted by an upright line, one lobe to each side, and a lobe that points down between the side ones. Each lobe's outer edge is a run of round scallops, and the white lines between lobes are arcs of two large circles, each a white line wide; the small ring is a disc in a white ring. The right half is built in full, then the lower lobe, then the left half where it stands.

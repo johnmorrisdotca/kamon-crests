@@ -30,6 +30,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **鬼蔦 (`oni-tsuta`).** Five toothed ivy lobes without a ring, drawn from frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、とがった裂片が五つある輪なしの鬼蔦を描きました。
+
 - **乱れ桐 (`midare-kiri`).** Three veined leaves and the long flower spikes from frame 38 of the 1892 crest book. 1892年の紋帳の38コマから、葉脈のある三枚の葉と長い花穂を描きました。
 
 - **光琳唐桐 (`korin-kara-kiri`).** Three unequal budded stems and three open leaves from frame 38 of the 1892 crest book. 1892年の紋帳の38コマから、高さの異なる三本の枝と白抜きの葉三枚を描きました。

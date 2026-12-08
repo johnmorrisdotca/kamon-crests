@@ -2881,7 +2881,10 @@
       "status": "missing"
     },
     "22-L-2-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "oni-tsuta"
+      ]
     },
     "22-L-2-2": {
       "status": "missing"
@@ -6802,8 +6805,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 940,
-      "missing": 283,
+      "drawn": 941,
+      "missing": 282,
       "held": 73
     },
     "frames": {
@@ -6911,8 +6914,8 @@
       },
       "22": {
         "cells": 32,
-        "drawn": 19,
-        "missing": 13,
+        "drawn": 20,
+        "missing": 12,
         "held": 0
       },
       "23": {
@@ -7261,8 +7264,8 @@
       },
       "22L": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 7,
+        "drawn": 10,
+        "missing": 6,
         "held": 0
       },
       "23R": {
