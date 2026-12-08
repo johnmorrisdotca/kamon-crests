@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **富士の山 (`fuji-no-yama`)**, the first Mount Fuji crest, drawn from frame 29 of the 1892 crest book. 1892年の紋帳の29コマから、富士の系統で最初の紋を描きました。
+
 - **鳳凰 (`hoo`)**, the first phoenix crest, drawn from frame 10 of the 1892 crest book. 1892年の紋帳の10コマから、鳳凰の系統で最初の紋を描きました。
 
 - **割り大根 (`wari-daikon`)**, the first daikon crest, drawn from frame 20 of the 1892 crest book, with paired roots below a crown of leaves. 1892年の紋帳の20コマから、葉の下で二つの根が向かい合う割り大根を描きました。

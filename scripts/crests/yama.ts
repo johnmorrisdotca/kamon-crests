@@ -1,3 +1,5 @@
+import { SHINSEN_MONCHO } from "./books.ts";
+import { fujiNoYamaBuild } from "./drawn/fuji-no-yama.ts";
 import { itsutsuYamaBuild, mitsuYamaBuild, wariIriMitsuYamaBuild } from "./drawn/yama.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
@@ -52,4 +54,26 @@ export const wariIriMitsuYama = defineCrest({
     ja: "塗った山の間に定規で引いた白いすき間を残します。すき間を二本の白い円弧に分け、分かれ目を小さな円弧で結んで中央を白く残します。",
   },
   build: wariIriMitsuYamaBuild,
+});
+
+export const fujiNoYama = defineCrest({
+  id: "fuji-no-yama",
+  name: { en: "Mount Fuji", ja: "富士の山" },
+  reading: "ふじのやま",
+  romaji: "fuji no yama",
+  frame: "none",
+  motifs: [{ motif: "mount-fuji", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["ふじの山", "富士", "富士山", "ふじさん", "Fujisan"],
+  note: {
+    en: "The three ridges and the mist on the right follow the 1892 cell. The ends of the mist are rounded.",
+    ja: "三つの峰と右へ伸びる霞は紋帳の図に合わせました。霞の先は丸めています。",
+  },
+  construction: {
+    en: "Three rounded ridges stand close together at the summit. The highest ridge has two narrow channels down its sides. The long left slope joins the level foot. On the right the slope gives way to three thin mist wisps above one broad winding curve.",
+    ja: "頂に三つの丸い峰が並び、いちばん高い峰の両側を細いすき間が下ります。左の長い斜面は水平なすそにつながります。右の斜面は、太く曲がる霞の上で三本の細い霞につながります。",
+  },
+  measured: "From frame 29, in crop pixels. The summit reaches crop y = 27, the shoulders on either side y = 46–47, and the foot y = 229. The two lines under the main ridge end at y = 130–132. They are cut as 3.8-pixel wide channels. The farthest mist wisp reaches x = 324, the next two approximately x = 271 and x = 243, and the lowest bend reaches y = 264. The thin printed ends are rounded over 4 to 6 pixels and the crest uses 0.526 page units per pixel.",
+  source: { ...SHINSEN_MONCHO, frame: 29, place: { en: "right page, second row, second column from the right: ふじの山", ja: "右頁、二段目、右から二列目「ふじの山」" }, read: "2026-12-09", measured: true },
+  build: fujiNoYamaBuild,
 });

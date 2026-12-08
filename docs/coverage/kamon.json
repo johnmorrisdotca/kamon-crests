@@ -12697,21 +12697,6 @@
   "houses": []
  },
  {
-  "ja": "富士",
-  "reading": "ふじ",
-  "romaji": "fuji",
-  "en": "Mount Fuji",
-  "chapter": "nature",
-  "family": "富士",
-  "familyReading": "ふじ",
-  "familyEn": "Mount Fuji",
-  "tier": 1,
-  "sources": [
-   "ja.wikipedia 家紋の一覧 (name list)"
-  ],
-  "houses": []
- },
- {
   "ja": "青木富士の山",
   "reading": "あおきふじのやま",
   "romaji": "aoki fuji no yama",
@@ -34879,9 +34864,10 @@
   "family": "富士",
   "familyReading": "ふじ",
   "familyEn": "Mount Fuji",
-  "tier": 3,
+  "tier": 1,
   "sources": [
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 29, right page, row 2, column 2 (name only)"
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 29, right page, row 2, column 2 (name only)",
+   "ja.wikipedia 家紋の一覧 (name list)"
   ],
   "houses": [],
   "bookSpelling": "ふじの山"
