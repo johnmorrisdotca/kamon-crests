@@ -74,6 +74,34 @@ export const tsuruKatabamiBuild = (c: Builder): void => {
   c.fill(PART, toPath([reversedRun(disc(CENTRE, 22))], { k }));
 };
 
+/** Frame 15 L r4c4: narrower curls, separated from their neighbours and the thick ring. */
+export const futowaNiTsuruKatabamiBuild = (c: Builder): void => {
+  c.precision(3);
+  c.ring("ring-thick", 96, 31);
+  const shoulder: V = [-22, 75];
+  const side: V = [-47, 25];
+  const lip: V = [-26, 62];
+  const neck: V = [-37, 33];
+  const outer = circleThrough(side, shoulder, 31, [-30, 48]);
+  const inner = circleThrough(lip, neck, 18, [-31, 48]);
+  const curl = [
+    seg(CENTRE, [-18, 12]), bowedArc([-18, 12], side, 2), arcTo(outer, side, shoulder, false),
+    bowedArc(shoulder, [-7, 66], 4), bowedArc([-7, 66], [-10, 54], 4),
+    bowedArc([-10, 54], [-22, 53], 4), bowedArc([-22, 53], lip, -1),
+    arcTo(inner, lip, neck, true), bowedArc(neck, [-20, 24], 1.5),
+    bowedArc([-20, 24], [-10, 14], -1), seg([-10, 14], CENTRE),
+  ];
+  const tab = polygon([[0, 39], [10, 31], [5, 23], [4, 12], [-4, 12], [-5, 23], [-10, 31]]);
+  const sector = polygon([[0, 3.4], [-180, 3.4 + 180 / Math.sqrt(3)], [180, 3.4 + 180 / Math.sqrt(3)]]);
+  const hub = disc(CENTRE, 17);
+  const branches = [curl, curl.map(mirrored), tab];
+  const curls = carveWhere([...branches.flat(), ...sector, ...hub],
+    (point) => inside(sector, point) && !inside(hub, point) && branches.some((branch) => inside(branch, point)),
+  ).map(reversedRun);
+  for (const turn of TURNS) c.fill(PART, toPath(curls, { k: 0.69, turn }), "evenodd");
+  c.fill(PART, toPath([reversedRun(disc(CENTRE, 14))], { k: 0.65 }));
+};
+
 /** The ring holds three broad heart leaves with pointed white stamens. */
 export const sakaiKatabamiBuild = (c: Builder, inner: number): void => {
   c.precision(3);

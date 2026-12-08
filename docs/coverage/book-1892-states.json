@@ -1744,7 +1744,10 @@
       ]
     },
     "15-L-4-4": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "futowa-ni-tsuru-katabami"
+      ]
     },
     "16-R-1-1": {
       "status": "drawn",
@@ -6710,9 +6713,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 909,
+      "drawn": 910,
       "missing": 307,
-      "held": 80
+      "held": 79
     },
     "frames": {
       "5": {
@@ -6777,9 +6780,9 @@
       },
       "15": {
         "cells": 32,
-        "drawn": 26,
+        "drawn": 27,
         "missing": 3,
-        "held": 3
+        "held": 2
       },
       "16": {
         "cells": 32,
@@ -7085,9 +7088,9 @@
       },
       "15L": {
         "cells": 16,
-        "drawn": 13,
+        "drawn": 14,
         "missing": 0,
-        "held": 3
+        "held": 2
       },
       "16R": {
         "cells": 16,

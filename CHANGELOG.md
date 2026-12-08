@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **太輪に蔓片喰 (`futowa-ni-tsuru-katabami`).** Six separate curls inside the heavy ring measured from frame 15. 15コマの図から、太い輪に囲まれた六つの巻きを描きました。
+
 - **蔓片喰 (`tsuru-katabami`).** Three paired curls with open bays, measured from frame 16. 16コマから、巻きの間をあけた三組の葉を描きました。
 
 - **丸に離れ剣片喰 (`maru-ni-hanare-ken-katabami`).** Three broad blades and three heart-shaped leaves in the ring measured from frame 15. 15コマで測った輪の中に、幅広い剣とハート形の葉を三つずつ描きました。

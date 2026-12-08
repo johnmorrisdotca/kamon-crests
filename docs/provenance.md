@@ -1169,6 +1169,20 @@ Variant: No cell of its own in the 1892 crest book: frame 41's right page, secon
 
 50 guides, 6 shapes, 71 steps.
 
+## Vine wood sorrel in a thick ring · 太輪に蔓片喰 (`futowa-ni-tsuru-katabami`)
+
+The print’s ring is about 295 pixels across with a 48-pixel band, giving a 31-unit band at a diameter of 192. The 14-pixel heart uses the ring’s scale of 0.65 units per pixel and shares its centre; the curls use 0.69 to match the printed reach and are turned in three mirror pairs.
+
+紋帳の輪は直径約295画素、幅約48画素なので、直径192単位に対して幅31単位にします。半径14画素の芯は輪と同じ中心に置き、1画素を0.65単位とし、巻きは図の広がりに合わせて0.69単位とし、左右対称の三組を等間隔に並べます。
+
+Note: Six narrow curls sit inside the print’s heavy ring. The curls mirror in three pairs with white between them. (紋帳の太い輪の内に細い巻きを六つ置きます。左右対称の巻きを三組作り、間を白くあけます。)
+
+Measured: From frame 15: the two distinct ring edges, lengths and widths of the six curling bands, small pointed tabs and central disc. The uncertain caption is indexed under the visible form.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, left page, fourth row, fourth column from the right (左頁、四段目、右から四列目); public domain (保護期間満了); read 2026-12-09.
+
+30 guides, 5 shapes, 51 steps.
+
 ## Sword wood sorrel · 剣片喰 (`ken-katabami`)
 
 Three heart-shaped leaves alternate with three blades around the round centre. The upright blade is wide at its ruled point and curves down to a narrow foot. Each leaf ends a white gap short of the blade beside it.

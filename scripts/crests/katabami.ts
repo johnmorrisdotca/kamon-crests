@@ -1,4 +1,4 @@
-import { hanareKenKatabamiBuild, sakaiKatabamiBuild, mitsuWariKatabamiBuild, tsuruKatabamiBuild } from "./drawn/katabami.ts";
+import { futowaNiTsuruKatabamiBuild, hanareKenKatabamiBuild, sakaiKatabamiBuild, mitsuWariKatabamiBuild, tsuruKatabamiBuild } from "./drawn/katabami.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
@@ -38,6 +38,25 @@ export const tsuruKatabami = defineCrest({
   note: { en: "Three pairs of curled lobes meet at pointed joints. The spaces between the curled ends stay open.", ja: "先の巻いた葉を三組、外のとがった所でつなぎます。巻きの間は白くあけます。" },
   source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "right page, first row, first column from the right, 蔓片ばみ", ja: "右頁、一段目、右から一列目、蔓片ばみ" }, read: "2026-12-09", measured: true },
   build: tsuruKatabamiBuild,
+});
+
+export const futowaNiTsuruKatabami = defineCrest({
+  id: "futowa-ni-tsuru-katabami",
+  name: { en: "Vine wood sorrel in a thick ring", ja: "太輪に蔓片喰" },
+  reading: "ふとわにつるかたばみ",
+  romaji: "futowa ni tsuru katabami",
+  frame: "ring-thick",
+  motifs: [{ motif: "wood-sorrel", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["太輪に蔓片ばみ", "太ワニはるかたばみ"],
+  construction: {
+    en: "The print’s ring is about 295 pixels across with a 48-pixel band, giving a 31-unit band at a diameter of 192. The 14-pixel heart uses the ring’s scale of 0.65 units per pixel and shares its centre; the curls use 0.69 to match the printed reach and are turned in three mirror pairs.",
+    ja: "紋帳の輪は直径約295画素、幅約48画素なので、直径192単位に対して幅31単位にします。半径14画素の芯は輪と同じ中心に置き、1画素を0.65単位とし、巻きは図の広がりに合わせて0.69単位とし、左右対称の三組を等間隔に並べます。",
+  },
+  measured: "From frame 15: the two distinct ring edges, lengths and widths of the six curling bands, small pointed tabs and central disc. The uncertain caption is indexed under the visible form.",
+  note: { en: "Six narrow curls sit inside the print’s heavy ring. The curls mirror in three pairs with white between them.", ja: "紋帳の太い輪の内に細い巻きを六つ置きます。左右対称の巻きを三組作り、間を白くあけます。" },
+  source: { ...SHINSEN_MONCHO, frame: 15, place: { en: "left page, fourth row, fourth column from the right", ja: "左頁、四段目、右から四列目" }, read: "2026-12-09", measured: true },
+  build: futowaNiTsuruKatabamiBuild,
 });
 
 export const sakaiKatabami = defineCrest({
