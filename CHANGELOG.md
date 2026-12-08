@@ -30,6 +30,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **抱き入り鷹の羽 (`daki-iri-takanoha`).** Two crossed spotted feathers with folded ends from frame 21. 21コマから、折り返しと丸い斑のある二枚の羽を描きました。
+
 - **芸州鷹の羽 (`geishu-takanoha`).** Crossed feathers with curled markings in a circle from frame 21. 21コマから、輪の中で交差する羽と、その渦の模様を描きました。
 
 - **糸輪に覗き木瓜 (`itowa-ni-nozoki-mokko`).** A quince blossom peeping in from the lower rim of the thread ring in frame 44. 44コマから、糸輪の下からのぞく木瓜を描きました。

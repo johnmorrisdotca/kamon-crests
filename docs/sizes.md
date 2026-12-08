@@ -115,6 +115,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `yotsu-itayagai` | 11829 | many fine details |
 | `kawari-kame-no-maru` | 13853 | many fine details |
 | `tomari-taka` | 13054 | many fine details |
+| `daki-iri-takanoha` | 9987 | many fine details |
 | `geishu-takanoha` | 12640 | many fine details |
 | `yatsu-takanoha` | 7115 | many fine details |
 | `nami-ni-chidori` | 23765 | many fine details |

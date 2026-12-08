@@ -2280,6 +2280,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chigai-takanoha` family | 山本 (やまもと) | Yamamoto |
 | `chigai-takanoha` family source | 太田（藤原氏秀郷流）、小野（平氏良文流秩父支流）、小林（藤原氏支流）、後藤（藤原氏利仁流）、野口（藤原氏良門流） — 沼田頼輔『日本紋章学』453コマ | Ota (Fujiwara, Hidesato line) · Ono (Taira, Yoshifumi line, Chichibu branch) · Kobayashi (Fujiwara branch) · Goto (Fujiwara, Toshihito line) · Noguchi (Fujiwara, Yoshikado line) — Numata, Japanese Heraldry, frame 453 |
 | `chigai-takanoha` family source | 西村（藤原氏支流）、山口（多多良氏）、山本（藤原氏支流） — 沼田頼輔『日本紋章学』454コマ | Nishimura (Fujiwara branch) · Yamaguchi (Tatara clan) · Yamamoto (Fujiwara branch) — Numata, Japanese Heraldry, frame 454 |
+| `daki-iri-takanoha` name | 抱き入り鷹の羽 (だきいりたかのは) | Crossed spotted hawk feathers with folded ends |
+| `daki-iri-takanoha` construction | 21コマの図から羽二枚の輪郭と斜めの軸を測り、左の両端に二本ずつ折り返しの弧を置きます。斑の直径は約12〜15画素なので半径6.3画素にそろえ、中心から最長164画素の図柄を半径96単位の円に収めます。 | Frame 21 gives the two profiles and their diagonal shafts, with two curved fold lines at each left end. The spots measure about 12–15 pixels across and use a common 6.3-pixel radius, with the longest reach of 164 pixels fitted inside the 96-unit layout circle. |
+| `daki-iri-takanoha` note | 交差した二枚の羽の区切りに丸い斑を入れます。左には二つの折り返しが見えます。 | Round spots fill the panels of two crossed feathers. The two folded ends remain visible on the left. |
+| `daki-iri-takanoha` source, place | 右頁、一段目、右から二列目、抱入たか | right page, first row, second column from the right, 抱入たか |
 | `geishu-takanoha` name | 芸州鷹の羽 (げいしゅうたかのは) | Geishū crossed hawk feathers |
 | `geishu-takanoha` construction | 紋帳の輪は直径約322画素、幅約15画素なので、幅を9.2単位にします。二枚の羽を直角に重ね、線で区切った羽弁に半径5.5〜22画素の弧で渦を作ります。 | The ring is about 322 pixels across and its band about 15 pixels thick, set to 9.2 units. The two feathers cross at a right angle, with 5.5- to 22-pixel arcs repeating in the panels between the ruled divisions. |
 | `geishu-takanoha` note | 輪の中で羽が二枚交差します。白い線で区切った羽弁に渦を入れます。 | Two feathers cross inside the ring. Curled marks fill the panels between the white divisions. |

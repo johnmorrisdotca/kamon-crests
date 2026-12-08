@@ -5563,6 +5563,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 77 guides, 2 shapes, 87 steps.
 
+## Crossed spotted hawk feathers with folded ends · 抱き入り鷹の羽 (`daki-iri-takanoha`)
+
+Frame 21 gives the two profiles and their diagonal shafts, with two curved fold lines at each left end. The spots measure about 12–15 pixels across and use a common 6.3-pixel radius, with the longest reach of 164 pixels fitted inside the 96-unit layout circle.
+
+21コマの図から羽二枚の輪郭と斜めの軸を測り、左の両端に二本ずつ折り返しの弧を置きます。斑の直径は約12〜15画素なので半径6.3画素にそろえ、中心から最長164画素の図柄を半径96単位の円に収めます。
+
+Note: Round spots fill the panels of two crossed feathers. The two folded ends remain visible on the left. (交差した二枚の羽の区切りに丸い斑を入れます。左には二つの折り返しが見えます。)
+
+Measured: Frame 21 gives the uneven end profiles, two folds, ruled panel boundaries and the separate spot positions. The dividing lines and crossing are cut once.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, first row, second column from the right, 抱入たか (右頁、一段目、右から二列目、抱入たか); public domain (保護期間満了); read 2026-12-09.
+
+173 guides, 2 shapes, 209 steps.
+
 ## Geishū crossed hawk feathers · 芸州鷹の羽 (`geishu-takanoha`)
 
 The ring is about 322 pixels across and its band about 15 pixels thick, set to 9.2 units. The two feathers cross at a right angle, with 5.5- to 22-pixel arcs repeating in the panels between the ruled divisions.

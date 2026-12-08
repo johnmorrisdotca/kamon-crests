@@ -496,7 +496,7 @@
   {"frame": 20, "page": "L", "row": 4, "col": 3, "label": "だき立花", "name": "抱き橘", "reading": "だきたちばな", "family": "橘", "labelConfidence": "sure", "ourId": null},
   {"frame": 20, "page": "L", "row": 4, "col": 4, "label": "葉のだいこん", "name": "葉の大根", "reading": "はのだいこん", "family": "大根", "labelConfidence": "likely", "ourId": null},
   {"frame": 21, "page": "R", "row": 1, "col": 1, "label": "丸にちがひ鷹", "name": "丸に違い鷹の羽", "reading": "まるにちがいたかのは", "family": "鷹の羽", "labelConfidence": "sure", "ourId": "maru-ni-chigai-takanoha"},
-  {"frame": 21, "page": "R", "row": 1, "col": 2, "label": "抱入たか", "name": "抱き入り鷹の羽", "reading": "だきいりたかのは", "family": "鷹の羽", "labelConfidence": "likely", "ourId": null},
+  {"frame": 21, "page": "R", "row": 1, "col": 2, "label": "抱入たか", "name": "抱き入り鷹の羽", "reading": "だきいりたかのは", "family": "鷹の羽", "labelConfidence": "likely", "ourId": "daki-iri-takanoha"},
   {"frame": 21, "page": "R", "row": 1, "col": 3, "label": "八ッたかの羽", "name": "八つ鷹の羽", "reading": "やつたかのは", "family": "鷹の羽", "labelConfidence": "sure", "ourId": "yatsu-takanoha"},
   {"frame": 21, "page": "R", "row": 1, "col": 4, "label": "三枚ちがひ鷹", "name": "三枚違い鷹の羽", "reading": "さんまいちがいたかのは", "family": "鷹の羽", "labelConfidence": "sure", "ourId": "sanmai-chigai-takanoha"},
   {"frame": 21, "page": "R", "row": 2, "col": 1, "label": "丸に二本たか", "name": "丸に二本鷹の羽", "reading": "まるににほんたかのは", "family": "鷹の羽", "labelConfidence": "sure", "ourId": "maru-ni-narabi-takanoha"},

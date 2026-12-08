@@ -2633,7 +2633,10 @@
       ]
     },
     "21-R-1-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "daki-iri-takanoha"
+      ]
     },
     "21-R-1-3": {
       "status": "drawn",
@@ -6796,8 +6799,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 938,
-      "missing": 282,
+      "drawn": 939,
+      "missing": 281,
       "held": 76
     },
     "frames": {
@@ -6899,8 +6902,8 @@
       },
       "21": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 8,
+        "drawn": 25,
+        "missing": 7,
         "held": 0
       },
       "22": {
@@ -7237,8 +7240,8 @@
       },
       "21R": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 3,
+        "drawn": 14,
+        "missing": 2,
         "held": 0
       },
       "21L": {

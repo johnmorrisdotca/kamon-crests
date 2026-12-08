@@ -1,7 +1,7 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { kokumochiChigaiTakanohaBuild } from "./drawn/takanoha.ts";
 import { fusenTakanohaBuild } from "./drawn/fusen-takanoha.ts";
-import { geishuTakanohaBuild } from "./drawn/takanoha-spots.ts";
+import { dakiIriTakanohaBuild, geishuTakanohaBuild } from "./drawn/takanoha-spots.ts";
 import { defineCrest } from "./util.ts";
 
 const READ = "2026-11-27";
@@ -24,6 +24,26 @@ export const geishuTakanoha = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "right page, third row, first column from the right, げいしう鷹 (likely)", ja: "右頁、三段目、右から一列目、げいしう鷹（と思われる）" }, read: "2026-12-09", measured: true },
   placementBuild: { module: new URL("./drawn/takanoha-spots.ts", import.meta.url), export: "geishuTakanohaBuild" },
   build: geishuTakanohaBuild,
+});
+
+export const dakiIriTakanoha = defineCrest({
+  id: "daki-iri-takanoha",
+  name: { en: "Crossed spotted hawk feathers with folded ends", ja: "抱き入り鷹の羽" },
+  reading: "だきいりたかのは",
+  romaji: "daki iri taka no ha",
+  frame: "none",
+  motifs: [{ motif: "hawk-feather", count: 2, arrangement: "crossed" }],
+  families: [],
+  aliases: ["抱入たか", "抱き入鷹の羽", "抱入鷹の羽"],
+  construction: {
+    en: "Frame 21 gives the two profiles and their diagonal shafts, with two curved fold lines at each left end. The spots measure about 12–15 pixels across and use a common 6.3-pixel radius, with the longest reach of 164 pixels fitted inside the 96-unit layout circle.",
+    ja: "21コマの図から羽二枚の輪郭と斜めの軸を測り、左の両端に二本ずつ折り返しの弧を置きます。斑の直径は約12〜15画素なので半径6.3画素にそろえ、中心から最長164画素の図柄を半径96単位の円に収めます。",
+  },
+  measured: "Frame 21 gives the uneven end profiles, two folds, ruled panel boundaries and the separate spot positions. The dividing lines and crossing are cut once.",
+  note: { en: "Round spots fill the panels of two crossed feathers. The two folded ends remain visible on the left.", ja: "交差した二枚の羽の区切りに丸い斑を入れます。左には二つの折り返しが見えます。" },
+  source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "right page, first row, second column from the right, 抱入たか", ja: "右頁、一段目、右から二列目、抱入たか" }, read: "2026-12-09", measured: true },
+  placementBuild: { module: new URL("./drawn/takanoha-spots.ts", import.meta.url), export: "dakiIriTakanohaBuild" },
+  build: dakiIriTakanohaBuild,
 });
 
 export const fusenTakanoha = defineCrest({
