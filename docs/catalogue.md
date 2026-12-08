@@ -420,7 +420,7 @@
 | 897 | `mitsuwari-warabi` | 三つ割り蕨 | Three-part bracken | warabi | arrangement | ring-thin | bracken ×3 | 4416 |
 | 32 | `usagi` | 真向き兎 | Front-facing rabbit | usagi | base | none | rabbit ×1 | 3324 |
 | 323 | `mitsu-usagi` | 三つ兎 | Three rabbits | usagi | arrangement | none | rabbit ×3 | 1208 |
-| 1051 | `ise-ebi` | 伊勢海老 | Japanese spiny lobster | ebi | base | none | spiny-lobster ×1 | 12388 |
+| 1051 | `ise-ebi` | 伊勢海老 | Japanese spiny lobster | ebi | base | none | spiny-lobster ×1 | 12329 |
 | 236 | `mitsu-hamaguri` | 三つ蛤 | Three clams | kai | base | none | shell ×3 | 2859 |
 | 237 | `maru-ni-futatsu-hamaguri` | 丸に二つ蛤 | Two clams in a circle | kai | form | ring-thin | shell ×2 | 5426 |
 | 238 | `maru-ni-mitsu-hamaguri` | 丸に三つ蛤 | Three clams in a circle | kai | form | ring-thin | shell ×3 | 1828 |

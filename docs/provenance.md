@@ -5015,7 +5015,7 @@ Measured: Frame 43, in crop pixels. The outer feeler sweeps about a centre at (1
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, third row, first column from the right: 伊勢えび (右頁、三段目、右から一列目「伊勢えび」); public domain (保護期間満了); read 2026-12-09.
 
-402 guides, 23 shapes, 622 steps.
+403 guides, 23 shapes, 601 steps.
 
 ## Three clams · 三つ蛤 (`mitsu-hamaguri`)
 
