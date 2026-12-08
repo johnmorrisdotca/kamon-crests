@@ -5,6 +5,7 @@ import { READ, SHINSEN_MONCHO } from "./books.ts";
 import { aoiBuild } from "./drawn/aoi.ts";
 import { TACHI_AOI_REACH, tachiAoiStandingBuild } from "./drawn/tachi-aoi-standing.ts";
 import { chojiBuild } from "./drawn/choji.ts";
+import { hiradoKajiBuild } from "./drawn/hirado-kaji.ts";
 import { kajiBuild } from "./drawn/kaji.ts";
 import { ichoBuild } from "./drawn/icho.ts";
 import { dakiHiiragiBuild, mitsuKenHiiragiBuild, narabiHiiragiBuild } from "./drawn/hiiragi.ts";
@@ -633,6 +634,27 @@ export const kajiNoHa = defineCrest({
   build(c) {
     kajiBuild(c, "paper-mulberry", R);
   },
+});
+
+export const hiradoKaji = defineCrest({
+  id: "hirado-kaji",
+  name: { en: "Hirado paper-mulberry leaf", ja: "平戸梶" },
+  reading: "ひらどかじ",
+  romaji: "hirado kaji",
+  frame: "none",
+  motifs: [{ motif: "paper-mulberry", count: 1, arrangement: "single" }],
+  families: [fam("Matsura", "松浦", "まつら")],
+  aliases: ["平戸梶の葉"],
+  construction: {
+    en: "A long tapering stalk runs almost to the middle tooth. The top lobe carries bowed veins from the stalk. On each side, a tall pointed lobe and a low swept lobe have their own curved ribs and shorter veins. The two deep bays turn into hooks inside the blade. The leaf is about 310 pixels high and 306 wide in the cell, with the side points near y = 62 and the foot about 24 pixels wide. The tips, tooth flanks, ribs and vein ends follow the print's lines. The right half is measured and mirrored about x = 176, with the level foot at y = 327. Each pixel is 0.6 page units, and the print's vein lines become gaps 3.5 or 4 pixels wide.",
+    ja: "下から細くのびる柄は、まん中の歯の先近くまでとどきます。上の裂片には柄から弧を描く葉脈を出します。左右には上にとがる裂片と下に広がる裂片があり、それぞれ曲がった主脈から短い葉脈が出ます。深い二つの切れ込みは葉の中で鉤の形に曲がります。紋帳の図は高さ約310、幅約306ピクセルで、横の裂片の先は上から約62、柄の下端の幅は約24ピクセルです。歯の先と側面、主脈、葉脈の終わりは図から取りました。右半分を測り、図の x = 176 を軸に左右対称にし、下端を y = 327 で水平にしました。1ピクセルを作図の0.6とし、葉脈は幅3.5または4ピクセルの白いすき間にしました。",
+  },
+  note: {
+    en: "Mirror halves from the print's right half. The foot is level.",
+    ja: "紋帳の右半分を左右対称に写しました。柄の下端は水平です。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "left page, first row, second column from the right: 平戸梶", ja: "左頁、一段目、右から二列目「平戸梶」" }, read: "2026-12-08", measured: true },
+  build: hiradoKajiBuild,
 });
 
 export const dakiKajiNoHa = defineCrest({

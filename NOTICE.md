@@ -462,6 +462,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 かぶ柏 (`kabu-gashiwa`) was measured from frame 17 of the 1892 crest book (right page, fourth row, second column from the right).
 
+三枚柏 (`sanmai-gashiwa`) was measured from its own cell in [frame 16 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/16) (left page, second row, fourth column from the right, 三枚かしは), read on 2026-12-08.
 三つ柏 (`mitsu-gashiwa`) was measured from frame 17 of the 1892 crest book (right page, third row, second column from the right), and 丸に三つ柏 (`maru-ni-mitsu-gashiwa`) checked against the cell up and to the right of it (second row, first column from the right).
 
 光琳蔦 (`korin-tsuta`) was measured from frame 22 of the 1892 crest book (left page, third row, first column from the right).
@@ -474,9 +475,15 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 丸に梨の切り口 (`maru-ni-nashi-no-kiriguchi`) was measured from frame 24 of the 1892 crest book (right page, third row, first column from the right).
 
+丸に三階松 (`maru-ni-sangai-matsu`) was measured from its own cell in [frame 30 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/30) (left page, fourth row, second column from the right, 丸に三がい松), read on 2026-12-08.
+
+違い銀杏 (`chigai-icho`) was measured from its own cell in [frame 5 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/5) (left page, third row, second column from the right, 違いいてふ), read on 2026-12-08.
+
 梨の花 (`nashi-no-hana`) was measured from its own cell in [frame 24 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/24) (right page, fourth row, first column from the right, 梨の花), read on 2026-12-08.
 
 五つ瓢箪 (`itsutsu-hyotan`) was measured from frame 44 of the 1892 crest book (right page, first row, third column from the right).
+
+抱き瓢箪 (`daki-hyotan`) was measured from its own cell in [frame 44 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/44) (right page, second row, fourth column from the right, だきひようたん), read on 2026-12-08.
 
 丸に瓢箪 (`maru-ni-hyotan`) was measured from frame 44 of the 1892 crest book (right page, fourth row, third column from the right).
 
@@ -622,6 +629,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 銀杏鶴 (`icho-zuru`) was measured from frame 5 of the 1892 crest book (left page, first row, fourth column from the right).
 三つ葉柏 (`mitsuba-gashiwa`) was measured from frame 16 of the 1892 crest book (left page, fourth row, fourth column from the right).
+平戸梶 (`hirado-kaji`) was measured from its own cell in [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (left page, first row, second column from the right, 平戸梶), read on 2026-12-08. The [Nagasaki Prefecture record of the Matsura ship flags](https://www.pref.nagasaki.jp/bunkadb/index.php/view/299) identifies the mulberry leaf as a crest of the Hirado Matsura house.
 抱き梶の葉 (`daki-kaji-no-ha`) was measured from frame 17 of the 1892 crest book (left page, third row, third column from the right).
 三つ梶の葉 (`mitsuba-kaji-no-ha`) was measured from frame 17 of the 1892 crest book (left page, first row, third column from the right).
 下葉菊 (`shitaba-giku`) was measured from frame 39 of the 1892 crest book (left page, first row, second column from the right).
