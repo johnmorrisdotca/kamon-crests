@@ -1177,3 +1177,5 @@ The package has no runtime dependency. The tools it is built and tested with (Ty
 development dependencies under their own licences (MIT and Apache-2.0), and none of their code is in the package.
 
 抱き芭蕉 (`daki-basho`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, second row, second column from the right, たきはせを), read on 2026-12-09. 1892年の紋帳8コマ（右頁、二段目、右から二列目「たきはせを」）を2026年12月9日に読み、寸法を測りました。
+
+伊勢海老 (`ise-ebi`) was measured from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, third row, first column from the right, 伊勢えび), read on 2026-12-09. 1892年の紋帳43コマ（右頁、三段目、右から一列目「伊勢えび」）を2026年12月9日に読み、寸法を測りました。

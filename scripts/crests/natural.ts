@@ -1,5 +1,6 @@
 import { dakiBashoBuild } from "./drawn/daki-basho.ts";
 import { dakiShuroBuild } from "./drawn/daki-shuro.ts";
+import { iseEbiBuild } from "./drawn/ise-ebi.ts";
 // Crests of living things: wisteria, gentian and bamboo grass, orange, butterfly, dragonfly, rabbit; and the nine stars.
 import { C0, CX, Path, R, circle, curveThrough, lens, polar } from "../construct/geo.ts";
 import { slit } from "../construct/motifs.ts";
@@ -425,4 +426,26 @@ export const dakiBasho = defineCrest({
   measured: "From frame 8, in crop pixels. The left leaf reaches x = 14 near y = 171, with tears reaching x = 87, 61 and 70 at y = 105, 173 and 246. The midrib bends from (166, 25) to (83, 197) and then to (164, 300). The paired blade uses the left profile reflected across x = 171. The drawing uses 0.58 units per pixel. White veins are opened to 3.6 crop pixels; the chosen clearance at the overlapping leaves is 1.6 drawing units.",
   source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "right page, second row, second column from the right: たきはせを", ja: "右頁、二段目、右から二列目「たきはせを」" }, read: "2026-12-09", measured: true },
   build: dakiBashoBuild,
+});
+
+export const iseEbi = defineCrest({
+  id: "ise-ebi",
+  name: { en: "Japanese spiny lobster", ja: "伊勢海老" },
+  reading: "いせえび",
+  romaji: "ise ebi",
+  frame: "none",
+  motifs: [{ motif: "spiny-lobster", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["伊勢えび", "えび", "ebi", "lobster", "shrimp"],
+  note: {
+    en: "Long antennae curl around the open side. Separate shell plates and a ribbed tail complete the circle.",
+    ja: "長い触角が空いた側を囲みます。殻と筋の入った尾が円をつくります。",
+  },
+  construction: {
+    en: "Four feelers follow different curves at the left. The eye, angular spines and small shell marks sit on the head above five individually shaped overlapping plates. A narrow gap shows the overlap. The legs curl inward toward the open field and the tail fans out below.",
+    ja: "左の四本の触角はそれぞれ違う弧に沿います。頭に目、角張ったとげ、小さな斑を置き、その下に形の違う五つの殻を重ねます。殻の重なりは細いすき間で示します。脚は内へ曲がり、下で尾が扇状に開きます。",
+  },
+  measured: "From frame 43, in crop pixels. The outer antenna reaches x = 26 near y = 176 and joins the lower fan near (134, 294). The head runs from y = 12 to about 107 and holds the eye near (145, 67). The largest plate approaches (338, 179). The fan reaches y = 315. All five plates have separately measured profiles. The drawing uses 0.582 units per pixel and an opened 2-unit clearance between the overlapping plates.",
+  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "right page, third row, first column from the right: 伊勢えび", ja: "右頁、三段目、右から一列目「伊勢えび」" }, read: "2026-12-09", measured: true },
+  build: iseEbiBuild,
 });

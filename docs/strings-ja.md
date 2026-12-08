@@ -87,6 +87,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `palm` about | 根元から細長い裂片が出る棕櫚の葉です。 | A palm frond drawn as long, tapering blades from a common foot. |
 | term `basho-leaf` | 芭蕉 (ばしょう) | Banana leaf |
 | term `basho-leaf` about | 細い葉脈が通り、縁に裂け目がある芭蕉の葉です。 | A broad banana leaf with fine ribs and tears at the edge. |
+| term `spiny-lobster` | 伊勢海老 (いせえび) | Spiny lobster |
+| term `spiny-lobster` about | 長い触角と重なった殻をもつ、体を丸めた伊勢海老です。 | A curled lobster with long antennae and an overlapping shell. |
 | term `dianthus` | 撫子 (なでしこ) | Pink (dianthus) |
 | term `dianthus` about | 細かい刻みのある幅広い花びらを五枚持つ花です。 | A flower with five broad, finely toothed petals. |
 | term `china-pink` | 石竹 (せきちく) | China pink |
@@ -467,6 +469,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `rindo` | 竜胆 (りんどう) | Gentian |
 | family `warabi` | 蕨 (わらび) | Bracken |
 | family `usagi` | 兎 (うさぎ) | Rabbit |
+| family `ebi` | 海老 (えび) | Lobster / shrimp |
 | family `kai` | 貝 (かい) | Shell |
 | family `kame` | 亀 (かめ) | Turtle |
 | family `karigane` | 雁金 (かりがね) | Wild goose |
@@ -1900,6 +1903,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-usagi` name | 三つ兎 (みつうさぎ) | Three rabbits |
 | `mitsu-usagi` construction | 三羽の兎が左を向きます。丸い背と鼻、後ろへ流れる二本の耳を弧で描きます。少しずつ高くしながら手前から順に重ね、重なりには細い白い線を残します。 | The three rabbits look left. Compass arcs describe each rounded back, nose and pair of swept ears. One rabbit stands in front of the next in a gently rising row, with a narrow white line along each overlap. |
 | `mitsu-usagi` source, place | 左頁、三段目、右から一列目「三ッうさぎ」（寸法を測り、コンパスと定規で描いたもの） | left page, row 3, first column from the right: 三ッうさぎ (measured, and drawn with compass and ruler) |
+| `ise-ebi` name | 伊勢海老 (いせえび) | Japanese spiny lobster |
+| `ise-ebi` construction | 左の四本の触角はそれぞれ違う弧に沿います。頭に目、角張ったとげ、小さな斑を置き、その下に形の違う五つの殻を重ねます。殻の重なりは細いすき間で示します。脚は内へ曲がり、下で尾が扇状に開きます。 | Four feelers follow different curves at the left. The eye, angular spines and small shell marks sit on the head above five individually shaped overlapping plates. A narrow gap shows the overlap. The legs curl inward toward the open field and the tail fans out below. |
+| `ise-ebi` note | 長い触角が空いた側を囲みます。殻と筋の入った尾が円をつくります。 | Long antennae curl around the open side. Separate shell plates and a ribbed tail complete the circle. |
+| `ise-ebi` source, place | 右頁、三段目、右から一列目「伊勢えび」 | right page, third row, first column from the right: 伊勢えび |
 | `mitsu-hamaguri` name | 三つ蛤 (みつはまぐり) | Three clams |
 | `mitsu-hamaguri` construction | 開いた蛤を三つ、中心のまわりに並べます。二枚の殻と成長線をコンパスの円弧で描きます。 | Three open clams turn about the centre. Compass arcs define both valves and their growth lines. |
 | `mitsu-hamaguri` source, place | 左頁、三段目、右から三列目「三ッ蛤」 | left page, third row, third column from the right: 三ッ蛤 |

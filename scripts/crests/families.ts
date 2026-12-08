@@ -92,6 +92,7 @@ export const FAMILIES: readonly FamilyDef[] = [
   family("icho", "plants", "銀杏", "いちょう", "Ginkgo", "mitsu-icho"),
   family("asa", "plants", "麻", "あさ", "Hemp", "asa-no-ha"),
   family("hoo", "animals", "鳳凰", "ほうおう", "Phoenix", "hoo"),
+  family("ebi", "animals", "海老", "えび", "Lobster / shrimp", "ise-ebi"),
   family("usagi", "animals", "兎", "うさぎ", "Rabbit", "usagi"),
   family("tsuno", "animals", "角", "つの", "Horn", "hoso-daki-tsuno"),
   family("kame", "animals", "亀", "かめ", "Turtle", "komonji-kame"),
@@ -256,6 +257,7 @@ const FAMILY_OF: Record<string, string> = {
 
 /** The family of a crest whose first motif is such a motif. */
 const MOTIF_FAMILY: Record<string, string> = {
+  "spiny-lobster": "ebi",
   "dharma-wheel": "rinpo",
   "cotton-bundle": "yuiwata",
   "san-no-ji": "san-no-ji",

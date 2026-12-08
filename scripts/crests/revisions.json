@@ -231,6 +231,7 @@
   "iori-mokko": [{"revision":1,"version":"0.25.0","hash":"6d2c484c4be53451"},{"revision":2,"version":"1.16.0","hash":"467d6d4b8ee1fc8f"}],
   "ippon-hei": [{"revision":1,"version":"1.4.0","hash":"8ebd958134fd25c7"}],
   "iri-yamagata": [{"revision":1,"version":"0.36.0","hash":"7678048bf0957127"}],
+  "ise-ebi": [{"revision":1,"version":"next","hash":"a2de20adaf6a923a"}],
   "ishidatami-guruma": [{"revision":1,"version":"0.30.0","hash":"3cc607670244a9f2"}],
   "itakura-tomoe": [{"revision":1,"version":"0.37.0","hash":"0f7db5ad3723d884"}],
   "itowa": [{"revision":1,"version":"0.9.0","hash":"e74eb101b2ca2f28"}],

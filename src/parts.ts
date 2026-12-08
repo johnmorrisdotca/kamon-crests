@@ -108,6 +108,7 @@ export const MOTIFS: readonly MotifTerm[] = [
   m("plant", t("eggplant", "Eggplant", "茄子", "なす", "nasu", "Eggplant fruit, with its leafy cap and curling shoots.", "葉のようなへたと、巻いて伸びる枝のある茄子です。")),
   m("plant", t("palm", "Palm", "棕櫚", "しゅろ", "shuro", "A palm frond drawn as long, tapering blades from a common foot.", "根元から細長い裂片が出る棕櫚の葉です。")),
   m("plant", t("basho-leaf", "Banana leaf", "芭蕉", "ばしょう", "bashō", "A broad banana leaf with fine ribs and tears at the edge.", "細い葉脈が通り、縁に裂け目がある芭蕉の葉です。")),
+  m("animal", t("spiny-lobster", "Spiny lobster", "伊勢海老", "いせえび", "ise ebi", "A curled lobster with long antennae and an overlapping shell.", "長い触角と重なった殻をもつ、体を丸めた伊勢海老です。")),
   m("plant", t("dianthus", "Pink (dianthus)", "撫子", "なでしこ", "nadeshiko", "A flower with five broad, finely toothed petals.", "細かい刻みのある幅広い花びらを五枚持つ花です。")),
   m("plant", t("china-pink", "China pink", "石竹", "せきちく", "sekichiku", "A flower with five sharply toothed petals around a round heart.", "縁にとがった刻みのある五枚の花びらが、丸い花芯を囲む花です。")),
   m("plant", t("tea-fruit", "Tea fruit", "茶の実", "ちゃのみ", "cha no mi", "A fruit with a rounded face and pointed leaves.", "丸い実と先のとがった葉を組み合わせます。")),
