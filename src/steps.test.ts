@@ -271,7 +271,7 @@ describe("every crest's construction", () => {
           expect(held).toHaveLength(1);
           expect(near(held[0].from, centreOf(last))).toBe(true);
           expect(near(held[0].to, last.b), `${held[0].to} is not the arc's end ${last.b}`).toBe(true);
-          expect(held[0].dot).toBe(marked(held[0].from));
+          expect(held[0].dot).toBe(marked(held[0].from, undefined, last));
         } else expect(held).toEqual([]);
       });
     });

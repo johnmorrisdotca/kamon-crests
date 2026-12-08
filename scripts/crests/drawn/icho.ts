@@ -21,7 +21,7 @@ const HUB_LINE = 1.6;
 /** The lens between two leaves: two arcs of 70 from the hub's line to just past the dip in the edge, so that the leaves stand apart. */
 const LENS_R = 70;
 const W_VEIN = 1.4;
-/** The curl in a leaf's edge: a circle of 3.5. */
+/** The curl in a leaf's edge: a hole of radius 3.5. */
 const CURL_R = 3.5;
 /** The leaves stand at these angles, and the lenses between them. */
 const LEAVES = [90, 210, 330];
@@ -51,11 +51,10 @@ for (const leaf of LEAVES) {
     while (d > Math.PI) d -= TAU;
     while (d < -Math.PI) d += TAU;
     white.push(thickArc(vein.c, vein.r, W_VEIN, a0, a0 + d));
-    // The curl in the edge: the edge turns in along a short ruled line and rolls round a small circle of width 7, both drawn as a white line.
+    // The curl in the edge: a short ruled slit in from the rim ends in a round hole of width 7, both cut away.
     const curl = polar(DIP - 5, leaf + side * 24);
     const out = polar(1, leaf + side * 24);
-    const foot: V = [curl[0] + CURL_R * side * out[1], curl[1] - CURL_R * side * out[0]];
-    white.push(thickArc(curl, CURL_R, W_VEIN, 0, TAU / 2), thickArc(curl, CURL_R, W_VEIN, TAU / 2, TAU), thickSeg(foot, [foot[0] + out[0] * 9, foot[1] + out[1] * 9], W_VEIN));
+    white.push(disc(curl, CURL_R), thickSeg(curl, [curl[0] + out[0] * 10, curl[1] + out[1] * 10], W_VEIN));
   }
 }
 
