@@ -1,6 +1,6 @@
 # The catalogue
 
-1049 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1050 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -396,6 +396,7 @@
 | 154 | `maru-ni-mokko` | 丸に木瓜 | Quince blossom in a circle | mokko | frame | ring-medium | quince-lobes ×4, karahana ×1 | 3206 |
 | 1012 | `maru-ni-kara-mokko` *variant* | 丸に唐木瓜 | Chinese quince blossom in a circle | mokko | frame | ring-medium | quince-lobes ×4, karahana ×1 | 3468 |
 | 969 | `maru-ni-ken-mokko` *variant* | 丸に剣木瓜 | Sword quince blossom in a circle | mokko | frame | ring-medium | quince-lobes ×4, sword ×4 | 5028 |
+| 1052 | `itowa-ni-nozoki-mokko` | 糸輪に覗き木瓜 | Peeping quince blossom in a thread ring | mokko | arrangement | ring-thread | quince-lobes ×3, karahana ×1 | 2608 |
 | 835 | `mitsuwari-mokko` | 三つ割り木瓜 | Three split quince blossoms | mokko | arrangement | none | quince-lobes ×3, karahana ×3 | 6061 |
 | 393 | `tsuru-mokko` | 蔓木瓜 | Quince blossom with vines | mokko | arrangement | none | quince-lobes ×4, karahana ×1 | 4794 |
 | 620 | `uri-ni-chigai-takanoha` | 瓜に違い鷹の羽 | Crossed hawk feathers in a melon | mokko | combination | mokko | hawk-feather ×2 | 5812 |

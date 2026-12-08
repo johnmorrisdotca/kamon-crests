@@ -6516,7 +6516,10 @@
       ]
     },
     "44-L-4-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "itowa-ni-nozoki-mokko"
+      ]
     },
     "44-L-4-2": {
       "status": "drawn",
@@ -6719,8 +6722,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 912,
-      "missing": 305,
+      "drawn": 913,
+      "missing": 304,
       "held": 79
     },
     "frames": {
@@ -6960,8 +6963,8 @@
       },
       "44": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 8,
+        "drawn": 25,
+        "missing": 7,
         "held": 0
       },
       "45": {
@@ -7442,8 +7445,8 @@
       },
       "44L": {
         "cells": 16,
-        "drawn": 14,
-        "missing": 2,
+        "drawn": 15,
+        "missing": 1,
         "held": 0
       },
       "45R": {

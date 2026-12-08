@@ -1,5 +1,5 @@
 import { tsuruMokkoBuild } from "./drawn/mokko-arrangements.ts";
-import { maruNiNejiMokkoBuild, nejiMokkoBuild } from "./drawn/mokko-whirls.ts";
+import { itowaNiNozokiMokkoBuild, maruNiNejiMokkoBuild, nejiMokkoBuild } from "./drawn/mokko-whirls.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
@@ -40,6 +40,25 @@ export const maruNiNejiMokko = defineCrest({
   note: { en: "Each lobe has a hooked band along one edge. Five equal turns leave the small centre open.", ja: "ふくらみの片側に先の巻いた帯が沿います。五組を等間隔に置き、真ん中に小さなすき間を残します。" },
   source: { ...SHINSEN_MONCHO, frame: 28, place: { en: "right page, fourth row, fourth column from the right, 丸ニねぢうり", ja: "右頁、四段目、右から四列目、丸ニねぢうり" }, read: "2026-12-09", measured: true },
   build: maruNiNejiMokkoBuild,
+});
+
+export const itowaNiNozokiMokko = defineCrest({
+  id: "itowa-ni-nozoki-mokko",
+  name: { en: "Peeping quince blossom in a thread ring", ja: "糸輪に覗き木瓜" },
+  reading: "いとわにのぞきもっこう",
+  romaji: "itowa ni nozoki mokkō",
+  frame: "ring-thread",
+  motifs: [{ motif: "quince-lobes", count: 3, arrangement: "upright" }, { motif: "karahana", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["糸ワニのぞきもくかう", "糸輪にのぞき木瓜", "覗き木瓜"],
+  construction: {
+    en: "The frame 44 ring measures about 318 pixels across and about 9 pixels thick, giving a 5.5-unit band. The crown starts 21 pixels below the ring’s centre and about 148 pixels of radius are left inside for the cropped lobes, curls and the top of the flower.",
+    ja: "44コマの輪は直径約318画素、幅約9画素なので、幅5.5単位とします。上のふくらみは輪の中心より21画素下から始まり、半径約148画素の内側に、外のふくらみと巻いた帯、花の上半分が見えます。",
+  },
+  measured: "Frame 44 gives the ring radii, the three exposed lobe arcs, the flower below the crown and the curved cuts where the ring crops it. The side arcs and curls are mirrored at 0.605 units per pixel.",
+  note: { en: "The quince peeps in from the bottom of the thread ring. The two sides mirror above the small gap at the rim.", ja: "糸輪の下から木瓜がのぞきます。輪との間に細い白を残し、左右をそろえます。" },
+  source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "left page, fourth row, first column from the right, 糸ワニのぞきもくかう", ja: "左頁、四段目、右から一列目、糸ワニのぞきもくかう" }, read: "2026-12-09", measured: true },
+  build: itowaNiNozokiMokkoBuild,
 });
 
 export const tsuruMokko = defineCrest({

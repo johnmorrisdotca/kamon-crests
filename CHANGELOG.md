@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **糸輪に覗き木瓜 (`itowa-ni-nozoki-mokko`).** A quince blossom peeping in from the lower rim of the thread ring in frame 44. 44コマから、糸輪の下からのぞく木瓜を描きました。
+
 - **丸に捻じ木瓜 (`maru-ni-neji-mokko`).** Five curled lobes in a thin ring from a separate cell in frame 28. 28コマの別の図から、細い輪に囲まれた五つの巻きを描きました。
 
 - **捻じ木瓜 (`neji-mokko`).** Five turning lobes, curled bands and slit petals from frame 28. 28コマから、五つのふくらみと巻いた帯、切れ込みのある花びらを描きました。

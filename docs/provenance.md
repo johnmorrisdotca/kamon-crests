@@ -4717,6 +4717,20 @@ Variant: No cell of its own in the 1892 crest book: frame 44, where the book pri
 
 51 guides, 10 shapes, 89 steps.
 
+## Peeping quince blossom in a thread ring · 糸輪に覗き木瓜 (`itowa-ni-nozoki-mokko`)
+
+The frame 44 ring measures about 318 pixels across and about 9 pixels thick, giving a 5.5-unit band. The crown starts 21 pixels below the ring’s centre and about 148 pixels of radius are left inside for the cropped lobes, curls and the top of the flower.
+
+44コマの輪は直径約318画素、幅約9画素なので、幅5.5単位とします。上のふくらみは輪の中心より21画素下から始まり、半径約148画素の内側に、外のふくらみと巻いた帯、花の上半分が見えます。
+
+Note: The quince peeps in from the bottom of the thread ring. The two sides mirror above the small gap at the rim. (糸輪の下から木瓜がのぞきます。輪との間に細い白を残し、左右をそろえます。)
+
+Measured: Frame 44 gives the ring radii, the three exposed lobe arcs, the flower below the crown and the curved cuts where the ring crops it. The side arcs and curls are mirrored at 0.605 units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, fourth row, first column from the right, 糸ワニのぞきもくかう (左頁、四段目、右から一列目、糸ワニのぞきもくかう); public domain (保護期間満了); read 2026-12-09.
+
+37 guides, 9 shapes, 75 steps.
+
 ## Three split quince blossoms · 三つ割り木瓜 (`mitsuwari-mokko`)
 
 Three quinces stand with their hearts on one circle, at the top and 120 degrees either side, and the circle cuts each in half. Of each quince the half inside the circle is drawn: half its flower, the curled band round it, the broad lobe that points to the middle and the inner halves of its two side lobes. Each quince keeps to its third of the circle, with a narrow paper line where its side lobes meet the next quince's.
