@@ -301,6 +301,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `helmet-horn` about | 武士のかぶとの前に立てる、平たい二本の角の飾りです。両わきが外へ反って先がとがった、器の形に描きます。 | The pair of flat horns that stand up from the front of a warrior's helmet, drawn as a cup whose sides curl out into two points. |
 | term `mountain-path` | 山道 (やまみち) | Mountain path |
 | term `mountain-path` about | 低い山を越える道のように、浅い起伏が続く形です。 | A line of shallow rises and dips, like a path over low hills. |
+| term `mount-fuji` | 富士 (ふじ) | Mount Fuji |
+| term `mount-fuji` about | 高い頂と斜めに広がるすそで表す富士山です。 | Mount Fuji with a high summit and sloping sides. |
 | term `lightning` | 稲妻 (いなずま) | Lightning |
 | term `lightning` about | 雷文のように、まっすぐな線で四角く巻いた渦です。稲妻を表し、稲を実らせる雷を意味します。 | A square spiral like the key-fret thunder pattern, the zigzag of a lightning bolt drawn with straight runs; a sign of the crop-bringing thunder. |
 | term `stream` | 流水 (りゅうすい) | Flowing water |
@@ -469,6 +471,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `shichiyo` | 七曜 (しちよう) | Seven luminaries |
 | family `tsuki` | 月 (つき) | Moon |
 | family `nami` | 波 (なみ) | Wave |
+| family `fuji-yama` | 富士 (ふじ) | Mount Fuji |
 | family `hoshi` | 星 (ほし) | Star |
 | family `yama` | 山 (やま) | Mountain |
 | family `yamagata` | 山形 (やまがた) | Mountain form |
@@ -2192,6 +2195,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `nami-domoe` name | 波巴 (なみどもえ) | Wave tomoe |
 | `nami-domoe` construction | 三つの幅広い波が外円の中を追いかけます。それぞれの軸に波頭の円を打ち、尾の内側の円に沿って白いすき間を残します。同じ幅の白い線を三本、同心の円弧で尾から波頭まで引きます。肩は接する二本の弧で小さい円へつなぎ、その円に波頭の巻きを三つ置きます。波全体を三分の一回転ずつ回して置きます。 | Three broad waves chase each other round the rim. Strike each crown on its spoke and leave a paper channel on the inner tail circle. Three equal-width paper lines follow concentric arcs from tail to crown. Two tangent arcs ease each shoulder into a smaller circle holding three foam curls. Turn the whole wave by one third and two thirds of a circle. |
 | `nami-domoe` source, place | 左頁、四段目、右から一列目「浪ともゑ」（寸法を測り、コンパスと定規で描いたもの） | left page, fourth row, first column from the right: 浪ともゑ (measured and drawn with compass and ruler) |
+| `fuji-no-yama` name | 富士の山 (ふじのやま) | Mount Fuji |
+| `fuji-no-yama` construction | 左右対称の丸い頂を斜面の間に打ち、両側に同じ形の白い筋を抜きます。山は塗り、右へ伸びる霞三本と下の巻きの二つのふくらみの間を白く残します。 | Strike a symmetric dome above the two slopes and cut its sides as matching white channels. Fill the enclosed mountain and keep the open mist gaps between the three rightward wisps and the two lobes of the lower curl. |
+| `fuji-no-yama` note | 丸い頂の両側に肩があります。右の三本の巻きとすそのＳ字で霞を描きます。 | A round summit rises above two shoulders. Three hooked wisps and an open S-shaped curl form the mist. |
+| `fuji-no-yama` source, place | 右頁、二段目、右から二列目「ふじの山」 | right page, second row, second column from the right: ふじの山 |
 | `mitsu-boshi` name | 三つ星 (みつぼし) | Three stars |
 | `mitsu-boshi` construction | 同じ大きさの円を三つ、品の字に並べます（上に一つ、下に二つ）。どの円も、ほかの二つとふれ合います。中心は、ひとつの円周上に、コンパスを同じ幅のまま12時から時計回りに進めて印をつけた六つの点のうち、一つおきの三点です。円の半径は、その三点のうち二点の間の長さの半分なので、どの二つの円も一点で接し、三つとも外円に届きます。 | Three discs of one size set like the character 品, one above two, each touching the other two: their centres are alternate points of a circle, the compass stepped round it from the top, and each disc's radius is half the distance between two of those points, so each pair touches at one point and all three reach the outer circle. |
 | `mitsu-boshi` source, place | 左頁、二段目、右から四列目「三ッほし」（寸法を測り、コンパスと定規で描いたもの） | left page, second row, fourth column counted from the right: 三ッほし (measured, and drawn with compass and ruler) |

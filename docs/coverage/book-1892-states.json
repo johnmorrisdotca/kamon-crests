@@ -3924,7 +3924,10 @@
       ]
     },
     "29-R-2-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "fuji-no-yama"
+      ]
     },
     "29-R-2-3": {
       "status": "drawn",
@@ -6712,8 +6715,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 910,
-      "missing": 306,
+      "drawn": 911,
+      "missing": 305,
       "held": 80
     },
     "frames": {
@@ -6863,8 +6866,8 @@
       },
       "29": {
         "cells": 32,
-        "drawn": 26,
-        "missing": 2,
+        "drawn": 27,
+        "missing": 1,
         "held": 4
       },
       "30": {
@@ -7249,8 +7252,8 @@
       },
       "29R": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 2,
+        "drawn": 14,
+        "missing": 1,
         "held": 1
       },
       "29L": {

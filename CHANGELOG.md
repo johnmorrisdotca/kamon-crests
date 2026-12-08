@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **富士の山 (`fuji-no-yama`)**, Mount Fuji above curling mist, from frame 29 of the 1892 crest book. 1892年の紋帳の29コマから、巻いた霞の上に立つ富士の山を加えました。
+
 - **槍違い打ち締め (`yari-chigai-uchishime`)**, the crossed spears with curled heads, from frame 27 of the 1892 crest book. 1892年の紋帳の27コマから、先が巻いた二本の槍を交差させた紋を加えました。
 
 - **軍配団扇 (`gunbai-uchiwa`)**, the war fan with laced blades and tassels, from frame 26 of the 1892 crest book. 1892年の紋帳の26コマから、紐を通した二枚の刃と房のある軍配団扇を加えました。

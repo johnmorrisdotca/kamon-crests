@@ -756,7 +756,7 @@
   {"frame": 29, "page": "R", "row": 1, "col": 3, "label": "山の字びし", "name": "山の字菱", "reading": "やまのじびし", "family": "山", "labelConfidence": "sure", "ourId": "yama-no-ji-bishi"},
   {"frame": 29, "page": "R", "row": 1, "col": 4, "label": "山吹の丸", "name": "山吹の丸", "reading": "やまぶきのまる", "family": "山吹", "labelConfidence": "sure", "ourId": "yamabuki-no-maru"},
   {"frame": 29, "page": "R", "row": 2, "col": 1, "label": "丸に山みち", "name": "丸に山道", "reading": "まるにやまみち", "family": "山形", "labelConfidence": "sure", "ourId": "maru-ni-yamamichi"},
-  {"frame": 29, "page": "R", "row": 2, "col": 2, "label": "ふじの山", "name": "富士の山", "reading": "ふじのやま", "family": "富士", "labelConfidence": "sure", "ourId": null},
+  {"frame": 29, "page": "R", "row": 2, "col": 2, "label": "ふじの山", "name": "富士の山", "reading": "ふじのやま", "family": "富士", "labelConfidence": "sure", "ourId": "fuji-no-yama"},
   {"frame": 29, "page": "R", "row": 2, "col": 3, "label": "花山吹", "name": "花山吹", "reading": "はなやまぶき", "family": "山吹", "labelConfidence": "sure", "ourId": "hana-yamabuki"},
   {"frame": 29, "page": "R", "row": 2, "col": 4, "label": "うら山吹", "name": "裏山吹", "reading": "うらやまぶき", "family": "山吹", "labelConfidence": "sure", "ourId": "ura-yamabuki"},
   {"frame": 29, "page": "R", "row": 3, "col": 1, "label": "三ッ山", "name": "三つ山", "reading": "みつやま", "family": "山", "labelConfidence": "sure", "ourId": "mitsu-yama"},

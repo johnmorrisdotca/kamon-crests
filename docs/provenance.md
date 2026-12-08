@@ -6089,6 +6089,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 44 guides, 12 shapes, 73 steps.
 
+## Mount Fuji · 富士の山 (`fuji-no-yama`)
+
+Strike a symmetric dome above the two slopes and cut its sides as matching white channels. Fill the enclosed mountain and keep the open mist gaps between the three rightward wisps and the two lobes of the lower curl.
+
+左右対称の丸い頂を斜面の間に打ち、両側に同じ形の白い筋を抜きます。山は塗り、右へ伸びる霞三本と下の巻きの二つのふくらみの間を白く残します。
+
+Note: A round summit rises above two shoulders. Three hooked wisps and an open S-shaped curl form the mist. (丸い頂の両側に肩があります。右の三本の巻きとすそのＳ字で霞を描きます。)
+
+Measured: From frame 29 in crop pixels: the summit reaches y = 26 and the shoulder junctions were levelled at y = 47. The 21-pixel summit radius comes from its measured span. The two 3.8-pixel channels are reflected and end at their mean height. The rightward wisp tips are near x = 324, 271 and 243, with open rolls below each. The two lobes of the lower S end near y = 264. The scale is 0.526 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, right page, second row, second column from the right: ふじの山 (右頁、二段目、右から二列目「ふじの山」); public domain (保護期間満了); read 2026-12-09.
+
+39 guides, 1 shapes, 75 steps.
+
 ## Three stars · 三つ星 (`mitsu-boshi`)
 
 Three discs of one size set like the character 品, one above two, each touching the other two: their centres are alternate points of a circle, the compass stepped round it from the top, and each disc's radius is half the distance between two of those points, so each pair touches at one point and all three reach the outer circle.
