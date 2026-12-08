@@ -1,6 +1,6 @@
 # The catalogue
 
-1039 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1044 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -254,6 +254,7 @@
 | 432 | `mitsu-wari-sekichiku` | 三つ割り石竹 | Three-part China pink | sekichiku | count | none | china-pink ×3 | 3227 |
 | 430 | `maru-ni-sekichiku` | 丸に石竹 | China pink in a circle | sekichiku | frame | ring-medium | china-pink ×1 | 5493 |
 | 431 | `nozoki-sekichiku` | 覗き石竹 | Peeping China pink | sekichiku | arrangement | ring-thin | china-pink ×1 | 1440 |
+| 1045 | `nihon-take` | 二本竹 | Two bamboo stalks | take | base | ring-medium | bamboo ×2 | 7448 |
 | 25 | `tachibana` | 橘 | Tachibana orange | tachibana | base | none | tachibana ×1 | 2653 |
 | 670 | `kokumochi-tachibana` | 石持ち橘 | Tachibana in a filled roundel | tachibana | form | none | tachibana ×1 | 3934 |
 | 505 | `korin-tachibana` | 光琳橘 | Kōrin tachibana | tachibana | form | none | tachibana ×1 | 2790 |
@@ -385,6 +386,7 @@
 | 30 | `oda-mokko` | 織田木瓜 | Oda quince | mokko | form | mokko | plum ×5 | 3925 |
 | 158 | `uri` | 瓜 | Melon | mokko | form | mokko | plum ×5 | 4001 |
 | 162 | `mitsu-uri` | 三つ瓜 | Three melons | mokko | count | none | quince-lobes ×3 | 2492 |
+| 1044 | `ota-mokko` | 太田木瓜 | Ōta quince | mokko | count | none | quince-lobes ×5, karahana ×1 | 4626 |
 | 155 | `iori-mokko` | 庵木瓜 | Quince blossom in a hut | mokko | frame | iori | quince-lobes ×4, karahana ×1 | 3118 |
 | 154 | `maru-ni-mokko` | 丸に木瓜 | Quince blossom in a circle | mokko | frame | ring-medium | quince-lobes ×4, karahana ×1 | 3206 |
 | 1012 | `maru-ni-kara-mokko` *variant* | 丸に唐木瓜 | Chinese quince blossom in a circle | mokko | frame | ring-medium | quince-lobes ×4, karahana ×1 | 3468 |
@@ -480,6 +482,7 @@
 | 881 | `tobi-zuru` | 飛び鶴 | Flying crane | tsuru | form | none | crane ×1 | 14511 |
 | 547 | `mitsu-uroko-zuru` | 三つ鱗鶴 | Three-scale crane | tsuru | arrangement | none | crane ×3 | 1012 |
 | 40 | `tonbo` *variant* | 蜻蛉 | Dragonfly | tonbo | base | none | dragonfly ×1 | 952 |
+| 1046 | `hachiman-bato` | 八幡鳩 | Hachiman doves | hato | base | none | dove ×2, torii ×1 | 5634 |
 | 159 | `mitsu-inazuma` | 三つ稲妻 | Three lightning spirals | inazuma | base | none | lightning ×3 | 1025 |
 | 254 | `maru-ni-mitsu-inazuma` | 丸に三つ稲妻 | Three lightning spirals in a circle | inazuma | form | ring-thin | lightning ×3 | 905 |
 | 337 | `itowa-ni-yotsu-inazumabishi` | 糸輪に四つ稲妻菱 | Four lightning lozenges in a thread ring | inazuma | form | ring-thread | lightning ×4 | 1356 |
@@ -708,6 +711,7 @@
 | 824 | `narabi-kodo` | 並び鼓胴 | Two drum bodies side by side | tsuzumi | arrangement | none | hand-drum ×2 | 540 |
 | 476 | `mitsu-tabane-noshi` | 三つ束ね熨斗 | Three bundled noshi | noshi | base | none | noshi ×3 | 1461 |
 | 1032 | `hitotsu-noshi` | 一つ熨斗 | Single noshi | noshi | arrangement | none | noshi ×1 | 2057 |
+| 1043 | `musubi-noshi` | 結び熨斗 | Knotted noshi | noshi | arrangement | none | noshi ×1 | 5957 |
 | 734 | `noshi-cho` | 熨斗蝶 | Butterfly of folded paper | noshi | arrangement | none | noshi ×1 | 1844 |
 | 829 | `tabane-noshi` | 束ね熨斗 | Bundled noshi | noshi | arrangement | none | noshi ×1 | 1930 |
 | 828 | `noshi-no-maru` | 熨斗の丸 | Noshi strips in a ring | noshi | arrangement | none | noshi ×5 | 2218 |
@@ -1039,6 +1043,7 @@
 | 495 | `sumikiri-kaku-ni-san-no-ji` | 隅切り角に三の字 | Character three in a cut-corner square | san-no-ji | base | none | san-no-ji ×1, cut-corner-square ×1 | 407 |
 | 715 | `maru-ni-ju-no-ji` | 丸に十の字 | Character ten in a circle | ju-no-ji | base | ring-thin | ju-no-ji ×1 | 700 |
 | 845 | `sho-no-ji-bishi` | 小の字菱 | Character small in a lozenge | sho-no-ji | base | none | sho-no-ji ×1 | 381 |
+| 1042 | `maru-ni-i-no-ji` | 丸にいの字 | Hiragana i in a circle | hiragana | base | ring-medium | i-no-ji ×1 | 855 |
 | 335 | `maru-ni-hon-no-ji` | 丸に本の字 | Character hon in a circle | hon-no-ji | base | ring-medium | hon-no-ji ×1 | 907 |
 | 336 | `hosowa-ni-yama-no-ji` | 細輪に山の字 | Character mountain in a thin circle | yama-no-ji | base | ring-thin | yama-no-ji ×1 | 548 |
 | 842 | `yama-no-ji-bishi` | 山の字菱 | Mountain character lozenge | yama-no-ji | form | none | yama-no-ji ×1 | 517 |

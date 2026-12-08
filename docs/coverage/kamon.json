@@ -977,6 +977,22 @@
   ]
  },
  {
+  "ja": "太田木瓜",
+  "reading": "おおたもっこう",
+  "romaji": "ōta mokkō",
+  "en": "Ōta quince",
+  "chapter": "plants",
+  "family": "木瓜",
+  "familyReading": "もっこう",
+  "familyEn": "Quince blossom (mokko)",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 28, right page, row 3, column 3"
+  ],
+  "houses": [],
+  "bookSpelling": "太田うり"
+ },
+ {
   "ja": "木瓜",
   "reading": "もっこう",
   "romaji": "mokkō",
