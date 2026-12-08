@@ -3909,6 +3909,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 14 guides, 2 shapes, 27 steps.
 
+## Embracing gourds · 抱き瓢箪 (`daki-hyotan`)
+
+In the crop the two rounded shoulders approach the axis near (189, 95). The right bulb reaches about 143 pixels out, and the two stalk tips reach about 52 and 77 pixels left and right of the axis. We mirror the fruit outline and give both free tips a 65-pixel reach. Each stalk continues from its fruit. The right fruit's stalk passes in front, and its edge circles are widened by 3.5 pixels to clear the stalk behind. The leaf rises between the bulbs and has a 16-pixel stem to the crossing. Its halves are mirrored and its veins are cut 3.5 pixels wide, stopping at the printed ends. One crop pixel is 0.6 page units.
+
+切り抜き画像では、二つの丸い肩が軸の (189, 95) あたりで近づきます。右の実は軸から約143ピクセル、左右の茎の先はそれぞれ約52、77ピクセル離れています。実の輪郭は左右対称にし、茎の先は軸から65ピクセルにそろえました。茎は実からつながり、右の実の茎が手前を通ります。その縁と同心の円を3.5ピクセル広げて、奥の茎との間に白を残しました。実の間には葉が立ち、幅16ピクセルの柄が交差するところまでのびます。葉は左右対称にし、葉脈は幅3.5ピクセルの白で、紋帳の線が止まるところまで入れました。画像の1ピクセルを作図の0.6としました。
+
+Note: The curved stalks cross below the leaf. (葉の下で茎が交差します。)
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, right page, second row, fourth column from the right: だきひようたん (右頁、二段目、右から四列目「だきひようたん」); public domain (保護期間満了); read 2026-12-08.
+
+60 guides, 3 shapes, 94 steps.
+
 ## Tied gourds · 結び瓢箪 (`musubi-hyotan`)
 
 Two gourds stand back to back, their narrow tops joined in a band over the middle. Each bulges out at its upper and lower rounds and is hollowed on its inner side, the two hollows nearly meeting at the foot.

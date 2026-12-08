@@ -6372,7 +6372,10 @@
       ]
     },
     "44-R-2-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "daki-hyotan"
+      ]
     },
     "44-R-3-1": {
       "status": "missing"
@@ -6680,8 +6683,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 899,
-      "missing": 316,
+      "drawn": 900,
+      "missing": 315,
       "held": 81
     },
     "frames": {
@@ -6921,8 +6924,8 @@
       },
       "44": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 10,
+        "drawn": 23,
+        "missing": 9,
         "held": 0
       },
       "45": {
@@ -7397,8 +7400,8 @@
       },
       "44R": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 7,
+        "drawn": 10,
+        "missing": 6,
         "held": 0
       },
       "44L": {

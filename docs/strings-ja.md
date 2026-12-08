@@ -1589,6 +1589,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-hyotan` name | 丸に瓢箪 (まるにひょうたん) | Gourd in a circle |
 | `maru-ni-hyotan` construction | 輪の内側のほぼいっぱいの高さに、瓢箪を一つ立てて収めます。 | One upright bottle gourd sits nearly the full height inside the ring. |
 | `maru-ni-hyotan` source, place | 右頁、四段目、右から三列目「丸にひようたん」 | right page, fourth row, third column from the right: 丸にひようたん |
+| `daki-hyotan` name | 抱き瓢箪 (だきひょうたん) | Embracing gourds |
+| `daki-hyotan` construction | 切り抜き画像では、二つの丸い肩が軸の (189, 95) あたりで近づきます。右の実は軸から約143ピクセル、左右の茎の先はそれぞれ約52、77ピクセル離れています。実の輪郭は左右対称にし、茎の先は軸から65ピクセルにそろえました。茎は実からつながり、右の実の茎が手前を通ります。その縁と同心の円を3.5ピクセル広げて、奥の茎との間に白を残しました。実の間には葉が立ち、幅16ピクセルの柄が交差するところまでのびます。葉は左右対称にし、葉脈は幅3.5ピクセルの白で、紋帳の線が止まるところまで入れました。画像の1ピクセルを作図の0.6としました。 | In the crop the two rounded shoulders approach the axis near (189, 95). The right bulb reaches about 143 pixels out, and the two stalk tips reach about 52 and 77 pixels left and right of the axis. We mirror the fruit outline and give both free tips a 65-pixel reach. Each stalk continues from its fruit. The right fruit's stalk passes in front, and its edge circles are widened by 3.5 pixels to clear the stalk behind. The leaf rises between the bulbs and has a 16-pixel stem to the crossing. Its halves are mirrored and its veins are cut 3.5 pixels wide, stopping at the printed ends. One crop pixel is 0.6 page units. |
+| `daki-hyotan` note | 葉の下で茎が交差します。 | The curved stalks cross below the leaf. |
+| `daki-hyotan` source, place | 右頁、二段目、右から四列目「だきひようたん」 | right page, second row, fourth column from the right: だきひようたん |
 | `musubi-hyotan` name | 結び瓢箪 (むすびひょうたん) | Tied gourds |
 | `musubi-hyotan` construction | 瓢箪を二つ背中合わせに立て、細い上の端を真ん中の上で帯のようにつなぎます。どちらも上と下のふくらみで外へ張り出し、内側はくぼんで、二つのくぼみは下の端で近づきます。 | Two gourds stand back to back, their narrow tops joined in a band over the middle. Each bulges out at its upper and lower rounds and is hollowed on its inner side, the two hollows nearly meeting at the foot. |
 | `musubi-hyotan` source, place | 右頁、三段目、右から三列目「むすびひようたん」 | right page, third row, third column from the right: むすびひようたん |

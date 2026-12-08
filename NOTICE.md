@@ -483,6 +483,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 五つ瓢箪 (`itsutsu-hyotan`) was measured from frame 44 of the 1892 crest book (right page, first row, third column from the right).
 
+抱き瓢箪 (`daki-hyotan`) was measured from its own cell in [frame 44 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/44) (right page, second row, fourth column from the right, だきひようたん), read on 2026-12-08.
+
 丸に瓢箪 (`maru-ni-hyotan`) was measured from frame 44 of the 1892 crest book (right page, fourth row, third column from the right).
 
 三つ違い瓢箪 (`mitsu-chigai-hyotan`) was measured from frame 44 of the 1892 crest book (right page, second row, third column from the right).

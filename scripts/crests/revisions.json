@@ -76,6 +76,7 @@
   "daki-gashiwa": [{"revision":1,"version":"0.26.0","hash":"71784adc925427e7"}],
   "daki-hiiragi": [{"revision":1,"version":"0.24.0","hash":"7eb5c6697f6ff44c"}],
   "daki-ho-no-maru": [{"revision":1,"version":"0.34.0","hash":"e836393c695f2f6e"}],
+  "daki-hyotan": [{"revision":1,"version":"next","hash":"4fb8e625302be6d1"}],
   "daki-kaji-no-ha": [{"revision":1,"version":"0.35.0","hash":"fa3411e9e4e72c95"}],
   "daki-myoga": [{"revision":1,"version":"0.15.0","hash":"9b888d78c0f94a13"}],
   "daki-nanten": [{"revision":1,"version":"0.35.0","hash":"3328d1824e617ae7"}],
