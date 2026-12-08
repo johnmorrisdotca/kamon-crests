@@ -897,6 +897,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kabu-gashiwa` name | かぶ柏 (かぶかしわ) | Three pointed oak leaves |
 | `kabu-gashiwa` construction | 丸い中心から、縁がぎざぎざの柏を三枚、外へ向けて開きます。 | Three jagged oak leaves turn away from a round heart. |
 | `kabu-gashiwa` source, place | 右頁、四段目、右から二列目「かぶかしワ」 | right page, fourth row, second column from the right: かぶかしワ |
+| `musubi-gashiwa` name | 結び柏 (むすびがしわ) | Knotted oak leaves |
+| `musubi-gashiwa` construction | 17コマの図から帯の内外の波形を測り、三つの先端を中心から約168画素の位置にそろえます。帯を三等分の角度で回し、下を通るところに細い白いすき間を残します。 | The scalloped outer and inner edges of each strand come from frame 17, with the three tips about 168 pixels from the centre. The strands turn in even thirds and leave a narrow white break where one runs under another. |
+| `musubi-gashiwa` note | 波形の帯を三つ組み、柏の葉の形にします。白いすき間で下を通る帯を示します。 | Three scalloped bands form an oak-leaf knot. A white break shows which band passes underneath. |
+| `musubi-gashiwa` source, place | 右頁、四段目、右から一列目「ゆふむすびかしは」 | right page, fourth row, first column from the right: ゆふむすびかしは |
 | `tsuru-gashiwa` name | 蔓柏 (つるがしわ) | Trailing oak leaves |
 | `tsuru-gashiwa` construction | 丸い中心を三枚の柏で囲み、その間から二股に巻く蔓を三つ伸ばします。 | Three oak leaves surround a round heart. Three paired curls spring from the spaces between them. |
 | `tsuru-gashiwa` source, place | 右頁、二段目、右から二列目「蔓かしは」 | right page, second row, second column from the right: 蔓かしは |

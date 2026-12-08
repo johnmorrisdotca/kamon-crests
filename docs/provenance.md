@@ -982,6 +982,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 49 guides, 4 shapes, 61 steps.
 
+## Knotted oak leaves · 結び柏 (`musubi-gashiwa`)
+
+The scalloped outer and inner edges of each strand come from frame 17, with the three tips about 168 pixels from the centre. The strands turn in even thirds and leave a narrow white break where one runs under another.
+
+17コマの図から帯の内外の波形を測り、三つの先端を中心から約168画素の位置にそろえます。帯を三等分の角度で回し、下を通るところに細い白いすき間を残します。
+
+Note: Three scalloped bands form an oak-leaf knot. A white break shows which band passes underneath. (波形の帯を三つ組み、柏の葉の形にします。白いすき間で下を通る帯を示します。)
+
+Measured: Frame 17 gives the scalloped edges and the crossing order. The measured strand is scaled at 0.55 units per pixel and repeated at 120-degree intervals.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, fourth row, first column from the right: ゆふむすびかしは (右頁、四段目、右から一列目「ゆふむすびかしは」); public domain (保護期間満了); read 2026-12-09.
+
+33 guides, 3 shapes, 66 steps.
+
 ## Trailing oak leaves · 蔓柏 (`tsuru-gashiwa`)
 
 Three oak leaves surround a round heart. Three paired curls spring from the spaces between them.

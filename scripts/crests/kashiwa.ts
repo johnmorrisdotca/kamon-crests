@@ -1,4 +1,5 @@
 import { sanmaiGashiwaBuild } from "./drawn/sanmai-gashiwa.ts";
+import { musubiGashiwaBuild } from "./drawn/kashiwa-knots.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { TSURU_GASHIWA_REACH, tsuruGashiwaBuild, imoKashiwaBuild, hosowaNiImoKashiwaBuild } from "./drawn/kashiwa.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
@@ -100,4 +101,23 @@ export const sanmaiGashiwa = defineCrest({
   },
   source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "left page, second row, fourth column from the right: 三枚かしは", ja: "左頁、二段目、右から四列目「三枚かしは」" }, read: "2026-12-08", measured: true },
   build: sanmaiGashiwaBuild,
+});
+
+export const musubiGashiwa = defineCrest({
+  id: "musubi-gashiwa",
+  name: { en: "Knotted oak leaves", ja: "結び柏" },
+  reading: "むすびがしわ",
+  romaji: "musubi gashiwa",
+  frame: "none",
+  motifs: [{ motif: "oak", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["ゆふむすびかしは", "むすびかしわ", "musubi kashiwa"],
+  construction: {
+    en: "The scalloped outer and inner edges of each strand come from frame 17, with the three tips about 168 pixels from the centre. The strands turn in even thirds and leave a narrow white break where one runs under another.",
+    ja: "17コマの図から帯の内外の波形を測り、三つの先端を中心から約168画素の位置にそろえます。帯を三等分の角度で回し、下を通るところに細い白いすき間を残します。",
+  },
+  measured: "Frame 17 gives the scalloped edges and the crossing order. The measured strand is scaled at 0.55 units per pixel and repeated at 120-degree intervals.",
+  note: { en: "Three scalloped bands form an oak-leaf knot. A white break shows which band passes underneath.", ja: "波形の帯を三つ組み、柏の葉の形にします。白いすき間で下を通る帯を示します。" },
+  source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "right page, fourth row, first column from the right: ゆふむすびかしは", ja: "右頁、四段目、右から一列目「ゆふむすびかしは」" }, read: "2026-12-09", measured: true },
+  build: musubiGashiwaBuild,
 });

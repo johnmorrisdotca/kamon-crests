@@ -806,6 +806,7 @@
   "muko-omodaka": [{"revision":1,"version":"1.2.0","hash":"87a09c60460744a3"}],
   "muko-ume-kuzushi": [{"revision":1,"version":"1.2.0","hash":"734a5ff6ab6f1813"}],
   "musubi-fuji": [{"revision":1,"version":"0.35.0","hash":"dd62f01c2d078b09"}],
+  "musubi-gashiwa": [{"revision":1,"version":"next","hash":"452dfda62582aa79"}],
   "musubi-hanabishi": [{"revision":1,"version":"0.32.0","hash":"f3c4c71d74b346ba"}],
   "musubi-hyotan": [{"revision":1,"version":"0.36.0","hash":"a3774da40beb81f1"}],
   "musubi-igeta": [{"revision":1,"version":"0.37.0","hash":"9db93bf5edf3a47a"}],
