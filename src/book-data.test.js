@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 
-import { bookCellKey, bookData, bookPageKey, bookSourceCell, bookStates } from "../scripts/book-data.mjs";
+import { bookCellKey, bookData, bookIndexText, bookLinks, bookPageKey, bookSourceCell, bookStates } from "../scripts/book-data.mjs";
 import { ALL } from "../scripts/crests/index.ts";
 import { NUMBERS } from "../scripts/crests/numbers.ts";
 import { RECORDS } from "./data/records.data.ts";
@@ -95,5 +95,31 @@ describe("1892 book data", () => {
     for (const [page, summary] of Object.entries(counts.pages)) {
       expect(summary).toEqual(countsOf(cells.filter((cell) => bookPageKey(cell) === page)));
     }
+  });
+});
+
+// Cells that two crests from the book cite. The first three are a crest and its mirror drawn from one cell; the rest are crests whose
+// cell is still to be settled. A cell may leave this list once one crest cites it, and none may join it.
+const SHARED = [
+  "11-R-2-2", "11-R-3-2", "29-L-4-4",
+  "19-L-4-3", "28-R-2-2", "32-R-4-2", "42-L-4-2", "43-L-4-3", "9-L-4-3",
+];
+
+describe("the 1892 book index and the crests from the book", () => {
+  const index = readBookFile("book-1892.json");
+  const catalogue = ALL.map(({ id, source, variantSource }) => ({ id, no: NUMBERS[id], source, origin: variantSource === undefined ? "book" : "variant" }));
+  const links = bookLinks(index, catalogue);
+
+  it("links every crest from the book to a cell of the index", () => {
+    expect(links.unmatched).toEqual([]);
+  });
+
+  it("links a cell to one crest from the book, apart from the pairs listed here", () => {
+    expect(links.shared.map(([key]) => key).sort()).toEqual([...SHARED].sort());
+  });
+
+  it("keeps the index as pnpm data writes it, each ourId the first crest from the book that cites the cell", () => {
+    expect(readFileSync(new URL("../docs/coverage/book-1892.json", import.meta.url), "utf8")).toBe(bookIndexText(index, catalogue).text);
+    expect(index.filter((cell) => cell.ourId !== null)).toHaveLength(links.cells.size);
   });
 });
