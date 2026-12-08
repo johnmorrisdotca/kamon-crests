@@ -14,6 +14,8 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: true,
   retries: process.env.CI ? 1 : 0,
+  // GitHub's two-core runner takes 5 to 8 seconds to ready a page in WebKit, so the 5 second and 30 second defaults fail tests that pass at a desk.
+  ...(process.env.CI ? { timeout: 60000, expect: { timeout: 15000 } } : {}),
   reporter: "list",
   use: { baseURL: `http://127.0.0.1:${port}`, locale: "en-US" },
   webServer: { command: `node scripts/serve.mjs ${port}`, url: `http://127.0.0.1:${port}/`, reuseExistingServer: false, timeout: 30000 },
