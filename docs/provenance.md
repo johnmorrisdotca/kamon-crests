@@ -394,6 +394,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 32 guides, 11 shapes, 62 steps.
 
+## Fragrant front-facing plum blossom · 香い向こう梅 (`kaoi-muko-ume`)
+
+Five round lobes share one outline. Thirty stamens with round tips surround a small disc, and a triangle of dots sits in each lobe.
+
+五枚の丸い花びらを一つの輪郭でつなぎます。丸い中心のまわりに先の丸いしべを三十本入れ、各花びらに点を三角形に三つ置きます。
+
+Note: Turn one outline and dot group at 72° intervals. Space the thirty rays equally around the heart. (一枚の輪郭と三つの点を72度ずつ回します。三十本のしべは丸い中心のまわりに等間隔で置きます。)
+
+Measured: At .59 units per print pixel the round lobes have radii near 40 units with centres 53 units out. The heart has radius about 14. The thirty ray tips are about 49 units from the centre, and the dot groups extend about 63 to 70 units out.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, third row, fourth column from the right: かほひむかふ梅 (左頁、三段目、右から四列目「かほひむかふ梅」); public domain (保護期間満了); read 2026-12-09.
+
+89 guides, 2 shapes, 102 steps.
+
 ## Plum bowl in a circle · 丸に梅鉢 (`maru-ni-ume-bachi`)
 
 Inside a ring about a tenth of the diameter thick, five equal discs on a circle round the centre, a small disc in the middle, and between neighbouring discs a small regular pentagon pointing outwards, its corners on a small struck circle, its base a white line clear of the middle disc.

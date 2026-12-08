@@ -3255,7 +3255,10 @@
       "status": "missing"
     },
     "24-L-3-4": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "kaoi-muko-ume"
+      ]
     },
     "24-L-4-1": {
       "status": "drawn",
@@ -6841,9 +6844,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 953,
+      "drawn": 954,
       "missing": 271,
-      "held": 72
+      "held": 71
     },
     "frames": {
       "5": {
@@ -6962,9 +6965,9 @@
       },
       "24": {
         "cells": 32,
-        "drawn": 23,
+        "drawn": 24,
         "missing": 8,
-        "held": 1
+        "held": 0
       },
       "25": {
         "cells": 32,
@@ -7324,9 +7327,9 @@
       },
       "24L": {
         "cells": 16,
-        "drawn": 13,
+        "drawn": 14,
         "missing": 2,
-        "held": 1
+        "held": 0
       },
       "25R": {
         "cells": 16,

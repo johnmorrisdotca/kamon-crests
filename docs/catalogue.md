@@ -1,6 +1,6 @@
 # The catalogue
 
-1089 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1090 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -35,6 +35,7 @@
 | 6 | `ume-bachi` | 梅鉢 | Plum bowl | ume | base | none | plum ×5 | 729 |
 | 1087 | `goyo-ume` | 五用梅 | Five-panel plum blossom | ume | form | none | plum ×5 | 5587 |
 | 345 | `kage-neji-ume` | 陰捻じ梅 | Outlined twisting plum blossom | ume | form | none | plum ×5 | 5940 |
+| 1092 | `kaoi-muko-ume` | 香い向こう梅 | Fragrant front-facing plum blossom | ume | form | none | plum ×5 | 6243 |
 | 7 | `maru-ni-ume-bachi` | 丸に梅鉢 | Plum bowl in a circle | ume | form | ring-medium | plum ×5 | 1264 |
 | 189 | `muko-neji-ume` | 向こう捻じ梅 | Twisted front-facing plum blossom | ume | form | none | plum ×5 | 8182 |
 | 921 | `muko-ume-kuzushi` | 向こう梅崩し | Stylised front-facing plum blossom | ume | form | none | plum ×5 | 3286 |

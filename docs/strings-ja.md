@@ -713,6 +713,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kage-neji-ume` name | 陰捻じ梅 (かげねじうめ) | Outlined twisting plum blossom |
 | `kage-neji-ume` construction | 丸い中心のまわりで五枚の花びらを同じ向きに回します。各花びらに二本の円弧と先の曲がった短い雄しべを置きます。 | Five open petals turn in one direction around a round heart. Two arcs and a short hooked stamen mark each petal. |
 | `kage-neji-ume` source, place | 右頁、一段目、右から四列目「かげ捻ぢむめ」 | right page, first row, fourth column from the right: かげ捻ぢむめ |
+| `kaoi-muko-ume` name | 香い向こう梅 (かおいむこううめ) | Fragrant front-facing plum blossom |
+| `kaoi-muko-ume` construction | 五枚の丸い花びらを一つの輪郭でつなぎます。丸い中心のまわりに先の丸いしべを三十本入れ、各花びらに点を三角形に三つ置きます。 | Five round lobes share one outline. Thirty stamens with round tips surround a small disc, and a triangle of dots sits in each lobe. |
+| `kaoi-muko-ume` note | 一枚の輪郭と三つの点を72度ずつ回します。三十本のしべは丸い中心のまわりに等間隔で置きます。 | Turn one outline and dot group at 72° intervals. Space the thirty rays equally around the heart. |
+| `kaoi-muko-ume` source, place | 左頁、三段目、右から四列目「かほひむかふ梅」 | left page, third row, fourth column from the right: かほひむかふ梅 |
 | `maru-ni-ume-bachi` name | 丸に梅鉢 (まるにうめばち) | Plum bowl in a circle |
 | `maru-ni-ume-bachi` construction | 直径の約10分の1の太さの輪の中に、同じ大きさの円を五つ、中心のまわりの円の上に並べます。中央に小さな円を置き、となり合う円の間には、先を外に向けた小さな正五角形を一つずつ、中央の円から少し離して置きます。正五角形の角は、コンパスで描いた小さな円の上にとります。 | Inside a ring about a tenth of the diameter thick, five equal discs on a circle round the centre, a small disc in the middle, and between neighbouring discs a small regular pentagon pointing outwards, its corners on a small struck circle, its base a white line clear of the middle disc. |
 | `maru-ni-ume-bachi` source, place | 左頁、四段目、右から一列目「丸にむめばち」（寸法を測り、コンパスと定規で描いたもの） | left page, fourth row, first column from the right: 丸にむめばち (measured, and drawn with compass and ruler) |

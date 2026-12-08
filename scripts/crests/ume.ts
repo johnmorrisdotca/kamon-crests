@@ -13,6 +13,7 @@ import { mitsuWariUmeBuild } from "./drawn/mitsu-wari-ume.ts";
 import { uraNejiUmeBuild } from "./drawn/ura-neji-ume.ts";
 import { haTsukiMitsuUmeBuild } from "./drawn/ha-tsuki-mitsu-ume.ts";
 import { youkenUmebachiBuild } from "./drawn/youken-umebachi.ts";
+import { kaoiMukoUmeBuild } from "./drawn/kaoi-muko-ume.ts";
 
 export const yaeUme = defineCrest({
   id: "yae-ume",
@@ -215,6 +216,30 @@ export const haTsukiMitsuUme = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, fourth row, first column from the right: 葉つき三ッむめ", ja: "右頁、四段目、右から一列目「葉つき三ッむめ」" }, read: "2026-12-09", measured: true },
   build(c) {
     haTsukiMitsuUmeBuild(c);
+  },
+});
+
+export const kaoiMukoUme = defineCrest({
+  id: "kaoi-muko-ume",
+  name: { en: "Fragrant front-facing plum blossom", ja: "香い向こう梅" },
+  reading: "かおいむこううめ",
+  romaji: "kaoi mukō ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["かほひむかふ梅", "香ひ向こう梅"],
+  construction: {
+    en: "Five round lobes share one outline. Thirty stamens with round tips surround a small disc, and a triangle of dots sits in each lobe.",
+    ja: "五枚の丸い花びらを一つの輪郭でつなぎます。丸い中心のまわりに先の丸いしべを三十本入れ、各花びらに点を三角形に三つ置きます。",
+  },
+  note: {
+    en: "Turn one outline and dot group at 72° intervals. Space the thirty rays equally around the heart.",
+    ja: "一枚の輪郭と三つの点を72度ずつ回します。三十本のしべは丸い中心のまわりに等間隔で置きます。",
+  },
+  measured: "At .59 units per print pixel the round lobes have radii near 40 units with centres 53 units out. The heart has radius about 14. The thirty ray tips are about 49 units from the centre, and the dot groups extend about 63 to 70 units out.",
+  source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "left page, third row, fourth column from the right: かほひむかふ梅", ja: "左頁、三段目、右から四列目「かほひむかふ梅」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    kaoiMukoUmeBuild(c);
   },
 });
 

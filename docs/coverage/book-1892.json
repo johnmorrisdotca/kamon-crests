@@ -618,7 +618,7 @@
   {"frame": 24, "page": "L", "row": 3, "col": 1, "label": "やうけんむめばち", "name": "幼剣梅鉢", "reading": "ようけんうめばち", "family": "梅", "labelConfidence": "likely", "ourId": "youken-umebachi"},
   {"frame": 24, "page": "L", "row": 3, "col": 2, "label": "ほしむめばち", "name": "星梅鉢", "reading": "ほしうめばち", "family": "梅", "labelConfidence": "sure", "ourId": "ume-bachi"},
   {"frame": 24, "page": "L", "row": 3, "col": 3, "label": "梅つる", "name": "梅鶴", "reading": "うめづる", "family": "梅", "labelConfidence": "sure", "ourId": null},
-  {"frame": 24, "page": "L", "row": 3, "col": 4, "label": "□ひむかふ梅", "name": null, "reading": null, "family": "梅", "labelConfidence": "unsure", "ourId": null},
+  {"frame": 24, "page": "L", "row": 3, "col": 4, "label": "かほひむかふ梅", "name": "香い向こう梅", "reading": "かおいむこううめ", "family": "梅", "labelConfidence": "likely", "ourId": "kaoi-muko-ume"},
   {"frame": 24, "page": "L", "row": 4, "col": 1, "label": "丸にむめばち", "name": "丸に梅鉢", "reading": "まるにうめばち", "family": "梅", "labelConfidence": "sure", "ourId": "maru-ni-ume-bachi"},
   {"frame": 24, "page": "L", "row": 4, "col": 2, "label": "うてなむめばち", "name": "うてな梅鉢", "reading": "うてなうめばち", "family": "梅", "labelConfidence": "sure", "ourId": "utena-umebachi"},
   {"frame": 24, "page": "L", "row": 4, "col": 3, "label": "ワリむめばち", "name": "割り梅鉢", "reading": "わりうめばち", "family": "梅", "labelConfidence": "sure", "ourId": "wari-umebachi"},

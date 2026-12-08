@@ -33620,6 +33620,22 @@
   "bookSpelling": "三ッワリむめ"
  },
  {
+  "ja": "香い向こう梅",
+  "reading": "かおいむこううめ",
+  "romaji": "kaoi mukō ume",
+  "en": "Fragrant front-facing plum blossom",
+  "chapter": "plants",
+  "family": "梅",
+  "familyReading": "うめ",
+  "familyEn": "Plum",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 24, left page, row 3, column 4 (name only)"
+  ],
+  "houses": [],
+  "bookSpelling": "かほひむかふ梅"
+ },
+ {
   "ja": "幼剣梅鉢",
   "reading": "ようけんうめばち",
   "romaji": "yōken umebachi",
