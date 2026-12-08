@@ -450,6 +450,8 @@ const KIND_OF: Record<string, VariantKind> = {
   "nozoki-muko-ume": "arrangement",
   "chu-mitsu-tsuru-tsuta": "arrangement",
   "hana-suhama": "form",
+  "maru-ni-demitsu-kashiwa": "form",
+  "tsuyo-itowa-tosa-gashiwa": "form",
   "maru-ni-ume-bachi": "form",
   "maru-ni-agehacho": "form",
   "itowa-ni-musubi-manji": "form",
@@ -533,6 +535,7 @@ const KIND_OF: Record<string, VariantKind> = {
   "maru-ni-maribasami": "form",
   "maru-ni-chigai-chigiri": "arrangement",
   "sakai-katabami": "house",
+  "geishu-takanoha": "form",
   "todo-tsuta": "house",
   "okubo-fuji": "house",
   "hosokawa-sakura": "house",
@@ -581,6 +584,7 @@ const KIND_OF: Record<string, VariantKind> = {
 
 /** A frame variant's plain twin, where the parts name two crests: the left and the right manji, the 五三桐 and the 五七桐, the fan and the five-rib fan, and the plain and the Kaga plum bowl have the same parts. */
 const TWIN_OF: Record<string, string> = {
+  "futowa-ni-tsuru-katabami": "tsuru-katabami",
   "maru-ni-kaji-no-ha": "kaji-no-ha",
   "itowa-ni-takara-musubi": "kaku-takara-musubi",
   "chu-mitsu-karigane": "kumiawase-mitsu-karigane",

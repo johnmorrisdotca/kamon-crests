@@ -6,6 +6,7 @@ import { cell } from "./kaku-meyui.ts";
 import { mokkoBuild } from "./drawn/leafy.ts";
 import { fourLobedMokko, hottaMokkoBuild, kenMokkoBuild, tachiMokkoBuild } from "./drawn/mokko.ts";
 import { otaMokkoBuild } from "./drawn/ota-mokko.ts";
+import { ryoNoMokkoBuild } from "./drawn/ryo-no-mokko.ts";
 import { defineCrest, fam } from "./util.ts";
 
 export const otaMokko = defineCrest({
@@ -330,4 +331,23 @@ export const mitsuUri = defineCrest({
   build(c) {
     mokkoBuild(c, "quince-lobes", "quince-lobes", R, "three", true);
   },
+});
+
+export const ryoNoMokko = defineCrest({
+  id: "ryo-no-mokko",
+  name: { en: "Ryō quince", ja: "りょうの木瓜" },
+  reading: "りょうのもっこう",
+  romaji: "ryō no mokkō",
+  frame: "none",
+  motifs: [{ motif: "quince-lobes", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["りやうの瓜", "りょうのうり", "ryo no uri"],
+  construction: {
+    en: "Frame 14 gives a band with radii about 141 and 115 pixels and a joint 37 pixels in radius. The measured top cap and veined tongue repeat in thirds, with paper at the overlaps.",
+    ja: "14コマの図では帯の半径が外約141画素、内約115画素で、中心の丸は半径37画素です。上のふくらみと筋のある舌形を測って三等分の角度で回し、重なるところを白く抜きます。",
+  },
+  measured: "The print's tongues point roughly 358, 112 and 235 degrees clockwise from the top. The upper cap and tongue are adopted at exact 120-degree intervals and scaled at 0.63 units per pixel.",
+  note: { en: "Three caps interrupt a broad circular band. The veined tongues turn inward over the round joint.", ja: "三つのふくらみが幅広い輪の上に重なります。筋のある舌形は内を向いて丸い中心に重なります。" },
+  source: { ...SHINSEN_MONCHO, frame: 14, place: { en: "right page, third row, first column from the right: りやうの瓜", ja: "右頁、三段目、右から一列目「りやうの瓜」" }, read: "2026-12-09", measured: true },
+  build: ryoNoMokkoBuild,
 });

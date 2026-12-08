@@ -33,7 +33,9 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `hirado-kaji` | 7407 | many fine details |
 | `mitsu-gashiwa` | 11757 | scalloped leaves with fine veins cut out: many curves |
 | `imo-kashiwa` | 6174 | many fine details |
+| `kashiwa-tomoe` | 7938 | many fine details |
 | `tsuru-gashiwa` | 8496 | scalloped leaves with fine veins cut out: many curves |
+| `yotsu-tsuru-gashiwa` | 8976 | scalloped leaves with fine veins cut out: many curves |
 | `maru-ni-mitsu-gashiwa` | 11895 | scalloped leaves with fine veins cut out: many curves |
 | `kikko-ni-mitsu-gashiwa` | 11949 | scalloped leaves with fine veins cut out: many curves |
 | `hosowa-ni-imo-kashiwa` | 6314 | many fine details |
@@ -127,6 +129,8 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `yotsu-itayagai` | 11829 | many fine details |
 | `kawari-kame-no-maru` | 13853 | many fine details |
 | `tomari-taka` | 13054 | many fine details |
+| `daki-iri-takanoha` | 9987 | many fine details |
+| `geishu-takanoha` | 12640 | many fine details |
 | `yatsu-takanoha` | 7115 | many fine details |
 | `nami-ni-chidori` | 23765 | many fine details |
 | `agehacho` | 8770 | many fine details |
