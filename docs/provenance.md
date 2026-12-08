@@ -970,6 +970,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 32 guides, 4 shapes, 54 steps.
 
+## Fine-line knotted oak leaves · 糸輪に結び柏 (`itowa-ni-musubi-gashiwa`)
+
+Frame 17 gives the smooth paired arcs and tips roughly 151 pixels from the centre. The band repeats in three equal turns, and the crossings are cut where each band runs underneath.
+
+17コマの図から帯のなめらかな弧を測り、先端を中心から約151画素にそろえます。帯を三等分の角度で回し、下を通るところを白く抜きます。
+
+Note: Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open. (なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。)
+
+Measured: The two arcs of each strand are scaled at 0.62 units per pixel. The three tips and crossings were aligned to exact 120-degree turns.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, third row, first column from the right: 糸にむすび柏 (右頁、三段目、右から一列目「糸にむすび柏」); public domain (保護期間満了); read 2026-12-09.
+
+7 guides, 3 shapes, 17 steps.
+
 ## Three pointed oak leaves · かぶ柏 (`kabu-gashiwa`)
 
 Three jagged oak leaves turn away from a round heart.
@@ -981,6 +995,48 @@ Measured: The veins and unequal edge tips follow the same measured lobe in each 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, fourth row, second column from the right: かぶかしワ (右頁、四段目、右から二列目「かぶかしワ」); public domain (保護期間満了); read 2026-11-26.
 
 49 guides, 4 shapes, 61 steps.
+
+## Three turning oak leaves · 柏巴 (`kashiwa-tomoe`)
+
+Frame 16 gives the scalloped blade, curved ribs and round joint. One blade is turned in three equal places, with white cut along its overlap with the next leaf.
+
+16コマの図から波形の葉、曲がる葉脈、丸い中心を測ります。一枚の葉を三等分の角度で回し、となりの葉に重なるところを白く抜きます。
+
+Note: Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap. (幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。)
+
+Measured: The upper-right leaf is measured against the print, with the joint about 43 pixels across. The 0.556-unit scale fits the repeated outline inside the layout circle.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, third row, fourth column from the right: かしワともゑ (左頁、三段目、右から四列目「かしワともゑ」); public domain (保護期間満了); read 2026-12-09.
+
+78 guides, 4 shapes, 135 steps.
+
+## Three spreading oak leaves in a circle · 丸に出三つ柏 (`maru-ni-demitsu-kashiwa`)
+
+Frame 17 gives a ring about 14 units thick and leaf tips that cross its inner edge. One measured blade is mirrored across its rib and turned in exact thirds, with the ring cut behind each tip.
+
+17コマの図では、輪の太さは作図で約14単位になり、葉先はその内側の縁を越えます。一枚の葉を主脈で左右対称にして三等分の角度で回し、葉先の後ろで輪を抜きます。
+
+Note: Three broad oak leaves cross the ring's inner edge. The round joint holds the three leaves together. (幅広い三枚の柏が輪の内側の縁に重なります。三枚の葉は丸い中心に集まります。)
+
+Measured: The band measures about 23 pixels across and the leaves reach about 147 pixels from the centre. The scale of 0.613 units per pixel keeps the printed leaf-to-ring overlap.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, first row, second column from the right: 丸ニ出三ッかしワ (右頁、一段目、右から二列目「丸ニ出三ッかしワ」); public domain (保護期間満了); read 2026-12-09.
+
+49 guides, 5 shapes, 77 steps.
+
+## Knotted oak leaves · 結び柏 (`musubi-gashiwa`)
+
+The scalloped outer and inner edges of each strand come from frame 17, with the three tips about 168 pixels from the centre. The strands turn in even thirds and leave a narrow white break where one runs under another.
+
+17コマの図から帯の内外の波形を測り、三つの先端を中心から約168画素の位置にそろえます。帯を三等分の角度で回し、下を通るところに細い白いすき間を残します。
+
+Note: Three scalloped bands form an oak-leaf knot. A white break shows which band passes underneath. (波形の帯を三つ組み、柏の葉の形にします。白いすき間で下を通る帯を示します。)
+
+Measured: Frame 17 gives the scalloped edges and the crossing order. The measured strand is scaled at 0.55 units per pixel and repeated at 120-degree intervals.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, fourth row, first column from the right: ゆふむすびかしは (右頁、四段目、右から一列目「ゆふむすびかしは」); public domain (保護期間満了); read 2026-12-09.
+
+33 guides, 3 shapes, 66 steps.
 
 ## Trailing oak leaves · 蔓柏 (`tsuru-gashiwa`)
 
@@ -996,6 +1052,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 53 guides, 7 shapes, 72 steps.
 
+## Tosa oak leaves in a thread ring · 通用糸輪土佐柏 (`tsuyo-itowa-tosa-gashiwa`)
+
+Frame 17 gives a ring roughly 5 pixels thick, a small joint and three pointed leaves reaching about 129–145 pixels. The blades are made equal at 137 pixels and turned in thirds inside a 3.2-unit ring.
+
+17コマの図では輪の太さは約5画素で、小さな中心から三枚のとがった葉が約129〜145画素の位置まで伸びます。葉の長さは137画素にそろえ、3.2単位の糸輪の中で三等分の角度に回します。
+
+Note: A thread ring surrounds three pointed oak leaves. The leaves meet at a small round joint. (糸輪でとがった三枚の柏を囲みます。三枚の葉は小さな丸い中心に集まります。)
+
+Measured: The printed ring, round joint, four paired side veins and pointed leaves are set at 0.64 units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, first row, third column from the right: 通用糸ワ土佐かしワ (右頁、一段目、右から三列目「通用糸ワ土佐かしワ」); public domain (保護期間満了); read 2026-12-09.
+
+43 guides, 5 shapes, 70 steps.
+
 ## One oak leaf in a circle · 丸に一枚柏 (`maru-ni-ichimai-gashiwa`)
 
 One oak leaf standing upright inside a ring about a tenth of the diameter thick, a narrow white line between them. The leaf's edge is seven arcs a side that meet in notches, from the tip down to the foot, the left edge the mirror of the right; a white midrib runs up it with four white veins each side, each an arc; its stalk is a short bar under it.
@@ -1007,6 +1077,20 @@ Measured: The 丸ニ一枚かしは of the 1892 crest book (frame 16, left page,
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, first row, fourth column counted from the right (the leftmost): 丸ニ一枚かしは (one leaf in a ring; measured, and drawn with compass and ruler) (左頁、一段目、右から四列目（いちばん左）「丸ニ一枚かしは」（輪に入った一枚の葉。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
 57 guides, 3 shapes, 82 steps.
+
+## Four trailing oak leaves · 四つ蔓柏 (`yotsu-tsuru-gashiwa`)
+
+Frame 16 gives one blade about 151 pixels long from the centre and curls about 15 pixels in radius. One blade and two mirrored curls repeat in exact quarters, with white between the leaves and stems.
+
+16コマの図から、中心から約151画素の葉と半径約15画素の巻きを測ります。一枚の葉と左右対称の二つの巻きを四等分の角度で回し、葉と蔓の間を白く残します。
+
+Note: Four oak leaves meet at a round joint. Two curled stems fill each diagonal space. (四枚の柏が丸い中心に集まります。斜めのすき間には巻いた蔓を二本ずつ置きます。)
+
+Measured: The four leaves, paired curls, central joint and the spaces between them are measured from frame 16 at 0.582 units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, fourth row, third column from the right: 四ッ□るかしワ (左頁、四段目、右から三列目「四ッ□るかしワ」); public domain (保護期間満了); read 2026-12-09.
+
+66 guides, 5 shapes, 100 steps.
 
 ## Three oak leaves in a circle · 丸に三つ柏 (`maru-ni-mitsu-gashiwa`)
 
@@ -1077,6 +1161,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 Variant: No cell of its own in the 1892 crest book: frame 17, where the book prints its oak leaves, has three oak leaves in a ring (丸に三ッ柏, right page, second row, first column) but not two crossed. The motif is the package's 違い柏 chigai-gashiwa, measured from its cell, frame 17, right page, second row, third column from the right (ちがひかしは), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The front leaf's tip, the farthest part from the centre, meets the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の柏が並ぶ17コマには、輪に入った三枚の柏（「丸に三ッ柏」、右頁、二段目、右から一列目）はありますが、輪に入った違い柏はありません。図柄は、紋帳の17コマ、右頁、二段目、右から三列目の「ちがひかしは」から測った、このパッケージの「違い柏」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。前の葉の先（中心からいちばん遠いところ）が、輪の内側の白に接しています。)
 
 100 guides, 5 shapes, 135 steps.
+
+## Two deeply curved oak leaves · 中抱き柏 (`chudaki-gashiwa`)
+
+Frame 16 gives the curved ribs, deep lobes and narrow upright opening. The right blade is mirrored about the centreline, and the two short stalks cross beneath.
+
+16コマの図から曲がった主脈と深い切れ込み、縦長のすき間を測ります。右の葉を中心線で裏返し、下で二本の短い柄を交差させます。
+
+Note: Two curved oak leaves almost close at the top. Their crossed stalks frame the opening below. (曲がった二枚の柏の葉先が上で近づきます。下では交差した柄がすき間を囲みます。)
+
+Measured: The print's right blade is mirrored on the axis through the meeting tips. The two curved ribs, four pairs of branches and crossed stalks are scaled at 0.62 units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, third row, third column from the right: 中抱かしワ (左頁、三段目、右から三列目「中抱かしワ」); public domain (保護期間満了); read 2026-12-09.
+
+60 guides, 4 shapes, 117 steps.
 
 ## Embracing oak leaves · 抱き柏 (`daki-gashiwa`)
 
@@ -1156,6 +1254,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 20 guides, 7 shapes, 36 steps.
 
+## Vine wood sorrel · 蔓片喰 (`tsuru-katabami`)
+
+The cell gives the outer joints about 100 pixels from the centre, the deepest curls about 140 pixels up their axes, and a heart about 22 pixels in radius. At 0.62 units per pixel, the six lobes form three equal mirror pairs and a 4-pixel white cut parts them from the round heart.
+
+紋帳の図では外側のつなぎ目まで約100画素、巻きの先まで軸に沿って約140画素、丸い芯の半径は約22画素です。1画素を0.62単位とし、左右対称の巻きを三組等間隔に置いて、芯との間を4画素分白く抜きます。
+
+Note: Three pairs of curled lobes meet at pointed joints. The spaces between the curled ends stay open. (先の巻いた葉を三組、外のとがった所でつなぎます。巻きの間は白くあけます。)
+
+Measured: Frame 16 gives the paired curl lips, joins to the next leaf, hollow bays and pointed tabs. One pair averages the unequal left and right curls and turns by thirds.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, right page, first row, first column from the right, 蔓片ばみ (右頁、一段目、右から一列目、蔓片ばみ); public domain (保護期間満了); read 2026-12-09.
+
+31 guides, 4 shapes, 53 steps.
+
 ## Wood sorrel in a circle · 丸に片喰 (`maru-ni-katabami`)
 
 The wood sorrel inside a ring about a tenth of the diameter thick.
@@ -1180,6 +1292,20 @@ Variant: No cell of its own in the 1892 crest book: frame 41's right page, secon
 
 50 guides, 6 shapes, 71 steps.
 
+## Vine wood sorrel in a thick ring · 太輪に蔓片喰 (`futowa-ni-tsuru-katabami`)
+
+The print’s ring is about 295 pixels across with a 48-pixel band, giving a 31-unit band at a diameter of 192. The 14-pixel heart uses the ring’s scale of 0.65 units per pixel and shares its centre; the curls use 0.69 to match the printed reach and are turned in three mirror pairs.
+
+紋帳の輪は直径約295画素、幅約48画素なので、直径192単位に対して幅31単位にします。半径14画素の芯は輪と同じ中心に置き、1画素を0.65単位とし、巻きは図の広がりに合わせて0.69単位とし、左右対称の三組を等間隔に並べます。
+
+Note: Six narrow curls sit inside the print’s heavy ring. The curls mirror in three pairs with white between them. (紋帳の太い輪の内に細い巻きを六つ置きます。左右対称の巻きを三組作り、間を白くあけます。)
+
+Measured: From frame 15: the two distinct ring edges, lengths and widths of the six curling bands, small pointed tabs and central disc. The uncertain caption is indexed under the visible form.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, left page, fourth row, fourth column from the right (左頁、四段目、右から四列目); public domain (保護期間満了); read 2026-12-09.
+
+30 guides, 5 shapes, 51 steps.
+
 ## Sword wood sorrel · 剣片喰 (`ken-katabami`)
 
 Three heart-shaped leaves alternate with three blades around the round centre. The upright blade is wide at its ruled point and curves down to a narrow foot. Each leaf ends a white gap short of the blade beside it.
@@ -1194,6 +1320,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 - Family use / 使用の記録 — Kobayashi (Fujiwara, Toshihito line) · Hirano (Hata clan) — Numata, Japanese Heraldry, frame 317 / 小林（藤原氏利仁流）、平野（秦氏） — 沼田頼輔『日本紋章学』317コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/317))
 
 14 guides, 7 shapes, 30 steps.
+
+## Separated sword wood sorrel in a circle · 丸に離れ剣片喰 (`maru-ni-hanare-ken-katabami`)
+
+The 299-pixel cell has a band about 19–20 pixels wide; on the 192-unit circle it is 12.5 units. The averaged blade tips reach 81 units, their shoulders stand 22 units from the axis, and the leaf lobes use 23-unit circles at (±19, 50); a 13-unit heart and about 2 units of white separate the parts.
+
+紋帳の輪は直径約299画素、幅19〜20画素なので、直径192単位に対して幅12.5単位にします。剣先は中心から81単位、肩は軸から22単位とし、葉は（±19、50）を中心とする半径23単位の円で作り、半径13単位の芯と約2単位の白ですき間をそろえます。
+
+Note: Three broad blades alternate with three heart-shaped leaves. The turns are equal and the ring keeps the print’s width. (幅広い剣とハート形の葉を三つずつ交互に並べます。間隔をそろえ、輪は紋帳の太さを保ちます。)
+
+Measured: From the frame 15 cell: ring and heart widths, blade tips and shoulders, the curves of the leaf lobes and the small pentagonal openings. The leaves and blades repeat at exact third turns.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, left page, third row, fourth column from the right (左頁、三段目、右から四列目); public domain (保護期間満了); read 2026-12-09.
+
+26 guides, 8 shapes, 46 steps.
 
 ## Sword wood sorrel in a circle · 丸に剣片喰 (`maru-ni-ken-katabami`)
 
@@ -4732,6 +4872,48 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 29 guides, 7 shapes, 55 steps.
 
+## Ryō quince · りょうの木瓜 (`ryo-no-mokko`)
+
+Frame 14 gives a band with radii about 141 and 115 pixels and a joint 37 pixels in radius. The measured top cap and veined tongue repeat in thirds, with paper at the overlaps.
+
+14コマの図では帯の半径が外約141画素、内約115画素で、中心の丸は半径37画素です。上のふくらみと筋のある舌形を測って三等分の角度で回し、重なるところを白く抜きます。
+
+Note: Three caps interrupt a broad circular band. The veined tongues turn inward over the round joint. (三つのふくらみが幅広い輪の上に重なります。筋のある舌形は内を向いて丸い中心に重なります。)
+
+Measured: The print's tongues point roughly 358, 112 and 235 degrees clockwise from the top. The upper cap and tongue are adopted at exact 120-degree intervals and scaled at 0.63 units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, third row, first column from the right: りやうの瓜 (右頁、三段目、右から一列目「りやうの瓜」); public domain (保護期間満了); read 2026-12-09.
+
+56 guides, 8 shapes, 103 steps.
+
+## Twisted quince whirl in a circle · 丸に捻じ木瓜 (`maru-ni-neji-mokko`)
+
+The printed ring is about 304 pixels across with a band about 10 pixels wide, set here to a 96-unit radius and 6.2-unit width. The five printed reaches range from about 125 to 140 pixels, so the lobes repeat by exact fifths at 0.64 units per pixel and leave the centre open.
+
+紋帳の輪は直径約304画素、幅約10画素なので、半径96単位、幅6.2単位とします。五つのふくらみは中心から約125〜140画素まで届くので、1画素を0.64単位とし、等間隔に並べて真ん中を白くあけます。
+
+Note: Each lobe has a hooked band along one edge. Five equal turns leave the small centre open. (ふくらみの片側に先の巻いた帯が沿います。五組を等間隔に置き、真ん中に小さなすき間を残します。)
+
+Measured: Frame 28 gives the two rim radii and the three stations (foot, shoulder and tip) of one averaged lobe. Its arcs have radii of 68, 61 and 59 pixels; the 8-pixel band leaves one 3.5-pixel seam along the inside arc and the centre is opened to a 7-pixel radius.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 28, right page, fourth row, fourth column from the right, 丸ニねぢうり (右頁、四段目、右から四列目、丸ニねぢうり); public domain (保護期間満了); read 2026-12-09.
+
+10 guides, 6 shapes, 26 steps.
+
+## Twisted quince blossom · 捻じ木瓜 (`neji-mokko`)
+
+The frame 28 cell gives outer joins at about 119 pixels, the curled bands at about 93 and the inner petals at about 79. The five lobes, bands and petals turn at equal 72-degree intervals, with 0.62 units to a pixel and about 2 units of white between the outer lobes.
+
+28コマの図から、外側のつなぎ目は中心から約119画素、巻いた帯は約93画素、内側の花びらは約79画素と測りました。1画素を0.62単位とし、外側のふくらみ、帯、花びらを72度ずつ回し、外側のふくらみの間を約2単位白く抜きます。
+
+Note: Five broad lobes turn around a flower. The curved bands and the small slits repeat with the lobes. (五つの大きなふくらみが花を囲んで回ります。巻いた帯と細い切れ込みも、同じ角度で並べます。)
+
+Measured: Measured the five outer arcs and their curling seams, the five bands and the scalloped petals with slit veins. The repeats use the printed mean and meet a round 20-pixel heart.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 28, right page, first row, third column from the right, 捻ぢ瓜 (右頁、一段目、右から三列目、捻ぢ瓜); public domain (保護期間満了); read 2026-12-09.
+
+30 guides, 16 shapes, 69 steps.
+
 ## Ōta quince · 太田木瓜 (`ota-mokko`)
 
 Five broad lobes surround a flower with five three-pointed petals. Between each outer lobe and petal is a separate band with curled ends. The print's lobes reach about 149–157 pixels from the heart, the bands about 100, and the petal tips about 83–91. Each petal has a narrow opening of about 30 pixels. The drawing uses equal 72° turns, a 154-pixel lobe reach scaled to 96 units, a band 8 print pixels wide, a 29-pixel slit, and a round heart of radius 13. The caption likely reads 太田うり. The first cursive character is less clear than 田うり.
@@ -4796,6 +4978,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 Variant: No cell of its own in the 1892 crest book: frame 44, where the book prints its quinces, has the quince in a ring (丸に木瓜, left page, third row, first column) and the sword quince (釼木瓜) beside it, but not the sword quince in a ring. The motif is the package's 剣木瓜 ken-mokko, measured from its cell, frame 44, left page, third row, second column from the right (釼木瓜), drawn smaller, set in the package's medium ring with the package's white inside it (rule 6). The outer edges of its four lobes, the farthest part from the centre, meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の木瓜が並ぶ44コマには、輪に入った木瓜（「丸に木瓜」、左頁、三段目、右から一列目）と、その隣に剣木瓜（「釼木瓜」）はありますが、輪に入った剣木瓜はありません。図柄は、紋帳の44コマ、左頁、三段目、右から二列目の「釼木瓜」から測った、このパッケージの「剣木瓜」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。四つの裂片の外の縁（中心からいちばん遠いところ）が、輪の内側の白に接しています。)
 
 51 guides, 10 shapes, 89 steps.
+
+## Peeping quince blossom in a thread ring · 糸輪に覗き木瓜 (`itowa-ni-nozoki-mokko`)
+
+The frame 44 ring measures about 318 pixels across and about 9 pixels thick, giving a 5.5-unit band. The crown starts 21 pixels below the ring’s centre and about 148 pixels of radius are left inside for the cropped lobes, curls and the top of the flower.
+
+44コマの輪は直径約318画素、幅約9画素なので、幅5.5単位とします。上のふくらみは輪の中心より21画素下から始まり、半径約148画素の内側に、外のふくらみと巻いた帯、花の上半分が見えます。
+
+Note: The quince peeps in from the bottom of the thread ring. The two sides mirror above the small gap at the rim. (糸輪の下から木瓜がのぞきます。輪との間に細い白を残し、左右をそろえます。)
+
+Measured: Frame 44 gives the ring radii, the three exposed lobe arcs, the flower below the crown and the curved cuts where the ring crops it. The side arcs and curls are mirrored at 0.605 units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, fourth row, first column from the right, 糸ワニのぞきもくかう (左頁、四段目、右から一列目、糸ワニのぞきもくかう); public domain (保護期間満了); read 2026-12-09.
+
+37 guides, 9 shapes, 75 steps.
 
 ## Three split quince blossoms · 三つ割り木瓜 (`mitsuwari-mokko`)
 
@@ -5478,6 +5674,34 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 - Family use / 使用の記録 — Nishimura (Fujiwara branch) · Yamaguchi (Tatara clan) · Yamamoto (Fujiwara branch) — Numata, Japanese Heraldry, frame 454 / 西村（藤原氏支流）、山口（多多良氏）、山本（藤原氏支流） — 沼田頼輔『日本紋章学』454コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/454))
 
 77 guides, 2 shapes, 87 steps.
+
+## Crossed spotted hawk feathers with folded ends · 抱き入り鷹の羽 (`daki-iri-takanoha`)
+
+Frame 21 gives the two profiles and their diagonal shafts, with two curved fold lines at each left end. The spots measure about 12–15 pixels across and use a common 6.3-pixel radius, with the longest reach of 164 pixels fitted inside the 96-unit layout circle.
+
+21コマの図から羽二枚の輪郭と斜めの軸を測り、左の両端に二本ずつ折り返しの弧を置きます。斑の直径は約12〜15画素なので半径6.3画素にそろえ、中心から最長164画素の図柄を半径96単位の円に収めます。
+
+Note: Round spots fill the panels of two crossed feathers. The two folded ends remain visible on the left. (交差した二枚の羽の区切りに丸い斑を入れます。左には二つの折り返しが見えます。)
+
+Measured: Frame 21 gives the uneven end profiles, two folds, ruled panel boundaries and the separate spot positions. The dividing lines and crossing are cut once.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, first row, second column from the right, 抱入たか (右頁、一段目、右から二列目、抱入たか); public domain (保護期間満了); read 2026-12-09.
+
+173 guides, 2 shapes, 209 steps.
+
+## Geishū crossed hawk feathers · 芸州鷹の羽 (`geishu-takanoha`)
+
+The ring is about 322 pixels across and its band about 15 pixels thick, set to 9.2 units. The two feathers cross at a right angle, with 5.5- to 22-pixel arcs repeating in the panels between the ruled divisions.
+
+紋帳の輪は直径約322画素、幅約15画素なので、幅を9.2単位にします。二枚の羽を直角に重ね、線で区切った羽弁に半径5.5〜22画素の弧で渦を作ります。
+
+Note: Two feathers cross inside the ring. Curled marks fill the panels between the white divisions. (輪の中で羽が二枚交差します。白い線で区切った羽弁に渦を入れます。)
+
+Measured: Frame 21 gives the separately measured tips and bases, the shaft and bar positions, the curl diameters and the narrow rim. Coordinates are read about the crossing at (167, 159) in the cell crop and scaled at 0.595 units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, third row, first column from the right, げいしう鷹 (likely) (右頁、三段目、右から一列目、げいしう鷹（と思われる）); public domain (保護期間満了); read 2026-12-09.
+
+327 guides, 3 shapes, 375 steps.
 
 ## Crossed hawk feathers in a solid disc · 石持ち違い鷹の羽 (`kokumochi-chigai-takanoha`)
 
