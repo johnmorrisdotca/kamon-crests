@@ -1,5 +1,6 @@
 import { hooBuild } from "./drawn/hoo.ts";
 import { namiNiTsubameBuild } from "./drawn/nami-ni-tsubame.ts";
+import { niwaHiyodoriBuild } from "./drawn/niwa-hiyodori.ts";
 // Crests of birds: the wild goose, the plover, the crane and the sparrow.
 import { R } from "../construct/geo.ts";
 import { chidoriBuild } from "./drawn/chidori.ts";
@@ -168,4 +169,26 @@ export const namiNiTsubame = defineCrest({
   measured: "From frame 23, in crop pixels. The topmost wave curls are near (148, 5) and (196, 5); the western and eastern crests reach x = 9 and x = 323. The birds were measured separately. The upper beak reaches (309, 113), and the lower forked tail reaches about (208, 277). The foam follows the measured curves and was opened to 4 crop pixels. The drawing uses 0.597 units per pixel and a chosen clearance of 2.1 units around the birds.",
   source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, first row, third column from the right: 浪につばめ", ja: "左頁、一段目、右から三列目「浪につばめ」" }, read: "2026-12-09", measured: true },
   build: namiNiTsubameBuild,
+});
+
+export const niwaHiyodori = defineCrest({
+  id: "niwa-hiyodori",
+  name: { en: "Two bulbuls", ja: "二羽鵯" },
+  reading: "にわひよどり",
+  romaji: "niwa hiyodori",
+  frame: "none",
+  motifs: [{ motif: "bulbul", count: 2, arrangement: "rows" }],
+  families: [],
+  aliases: ["二ひきひよとり", "二羽ひよどり", "ひよどり", "hiyodori", "bulbul"],
+  note: {
+    en: "The birds turn toward each other with their heads at different heights. Their breast and folded feathers retain the open lines of the print.",
+    ja: "二羽は頭の高さを変えて向き合います。胸とたたんだ羽に紋帳の白い部分を残しました。",
+  },
+  construction: {
+    en: "The left bird holds its neck upright and lifts one foot. The right bird stretches its neck, showing a small crest on its head and an open tail. Each wing has bands and feather divisions measured separately from its part of the cell.",
+    ja: "左の鳥は首を立てて片足を上げます。右の鳥は首を伸ばし、小さな冠羽と開いた尾を見せます。翼の横筋と羽の分かれ目は、紋帳の左右から別々に測りました。",
+  },
+  measured: "From frame 44, in crop pixels. The upright bird's head reaches y = 23 and its beak reaches x = 172. The bird at the right has its beak at (174, 152) and its tail reaches x = 335. The intervening space and the unequal positions of each bird's feet were kept. The drawing uses 0.503 units per pixel, with most ruled and arced bands 3.2–5.0 crop pixels wide.",
+  source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, fourth row, fourth column from the right: 二ひきひよとり", ja: "右頁、四段目、右から四列目「二ひきひよとり」" }, read: "2026-12-09", measured: true },
+  build: niwaHiyodoriBuild,
 });

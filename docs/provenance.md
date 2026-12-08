@@ -5755,6 +5755,20 @@ Variant: No cell of its own in the 1892 crest book: there is no dragonfly on the
 
 14 guides, 8 shapes, 34 steps.
 
+## Two bulbuls · 二羽鵯 (`niwa-hiyodori`)
+
+The left bird holds its neck upright and lifts one foot. The right bird stretches its neck, showing a small crest on its head and an open tail. Each wing has bands and feather divisions measured separately from its part of the cell.
+
+左の鳥は首を立てて片足を上げます。右の鳥は首を伸ばし、小さな冠羽と開いた尾を見せます。翼の横筋と羽の分かれ目は、紋帳の左右から別々に測りました。
+
+Note: The birds turn toward each other with their heads at different heights. Their breast and folded feathers retain the open lines of the print. (二羽は頭の高さを変えて向き合います。胸とたたんだ羽に紋帳の白い部分を残しました。)
+
+Measured: From frame 44, in crop pixels. The upright bird's head reaches y = 23 and its beak reaches x = 172. The bird at the right has its beak at (174, 152) and its tail reaches x = 335. The intervening space and the unequal positions of each bird's feet were kept. The drawing uses 0.503 units per pixel, with most ruled and arced bands 3.2–5.0 crop pixels wide.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, right page, fourth row, fourth column from the right: 二ひきひよとり (右頁、四段目、右から四列目「二ひきひよとり」); public domain (保護期間満了); read 2026-12-09.
+
+183 guides, 33 shapes, 363 steps.
+
 ## Phoenix · 鳳凰 (`hoo`)
 
 Four tall curved plumes on each side cradle a right-facing head and its comb. Close to the head the smaller feather ends overlap the two lower fans. The head's eye, its raised curl and the breast are retained as three separate details. The shallow cuts in the breast follow the arc of each row, and the lower fans keep the print's flattening at left and lifted tips at right.

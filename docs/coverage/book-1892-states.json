@@ -6441,7 +6441,10 @@
       ]
     },
     "44-R-4-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "niwa-hiyodori"
+      ]
     },
     "44-L-1-1": {
       "status": "drawn",
@@ -6719,8 +6722,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 912,
-      "missing": 304,
+      "drawn": 913,
+      "missing": 303,
       "held": 80
     },
     "frames": {
@@ -6960,8 +6963,8 @@
       },
       "44": {
         "cells": 32,
-        "drawn": 23,
-        "missing": 9,
+        "drawn": 24,
+        "missing": 8,
         "held": 0
       },
       "45": {
@@ -7436,8 +7439,8 @@
       },
       "44R": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 7,
+        "drawn": 10,
+        "missing": 6,
         "held": 0
       },
       "44L": {

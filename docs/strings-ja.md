@@ -91,6 +91,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `spiny-lobster` about | 長い触角と重なった殻をもつ、体を丸めた伊勢海老です。 | A curled lobster with long antennae and an overlapping shell. |
 | term `swallow` | 燕 (つばめ) | Swallow |
 | term `swallow` about | 尖った翼と二つに分かれた尾をもつ鳥です。 | A bird with pointed wings and a divided tail. |
+| term `bulbul` | 鵯 (ひよどり) | Bulbul |
+| term `bulbul` about | 長い尾と、頭に短い冠羽をもつ鳥です。 | A long-tailed bird with short crest feathers on its head. |
 | term `dianthus` | 撫子 (なでしこ) | Pink (dianthus) |
 | term `dianthus` about | 細かい刻みのある幅広い花びらを五枚持つ花です。 | A flower with five broad, finely toothed petals. |
 | term `china-pink` | 石竹 (せきちく) | China pink |
@@ -483,6 +485,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `tsubame` | 燕 (つばめ) | Swallow |
 | family `tsuru` | 鶴 (つる) | Crane |
 | family `tonbo` | 蜻蛉 (とんぼ) | Dragonfly |
+| family `hiyodori` | 鵯 (ひよどり) | Bulbul |
 | family `hoo` | 鳳凰 (ほうおう) | Phoenix |
 | family `inazuma` | 稲妻 (いなずま) | Lightning |
 | family `kumo` | 雲 (くも) | Cloud |
@@ -2122,6 +2125,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tonbo` name | 蜻蛉 (とんぼ) | Dragonfly |
 | `tonbo` construction | 中心線上に細長い胴を置き、丸い頭をつけ、左右に長い翅を二対、広げます。下の翅はやや短くします。 | A long body on the centre line, a round head, and two pairs of long wings spread across it, the lower pair a little shorter. |
 | `tonbo` variant source | 1892年の紋帳に、この紋そのものの図はありません。「と」の頁（11コマ、右頁）にも、ほかに調べた頁にも、とんぼはありません。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: there is no dragonfly on the と pages (frame 11, right page) nor on any other page looked through. Its proportions are not recorded as measured from the book. |
+| `niwa-hiyodori` name | 二羽鵯 (にわひよどり) | Two bulbuls |
+| `niwa-hiyodori` construction | 左の鳥は首を立てて片足を上げます。右の鳥は首を伸ばし、小さな冠羽と開いた尾を見せます。翼の横筋と羽の分かれ目は、紋帳の左右から別々に測りました。 | The left bird holds its neck upright and lifts one foot. The right bird stretches its neck, showing a small crest on its head and an open tail. Each wing has bands and feather divisions measured separately from its part of the cell. |
+| `niwa-hiyodori` note | 二羽は頭の高さを変えて向き合います。胸とたたんだ羽に紋帳の白い部分を残しました。 | The birds turn toward each other with their heads at different heights. Their breast and folded feathers retain the open lines of the print. |
+| `niwa-hiyodori` source, place | 右頁、四段目、右から四列目「二ひきひよとり」 | right page, fourth row, fourth column from the right: 二ひきひよとり |
 | `hoo` name | 鳳凰 (ほうおう) | Phoenix |
 | `hoo` construction | 左右四枚ずつの長く曲がる羽が、右向きの頭ととさかを囲みます。頭の近くでは短い羽が下の翼に重なります。目、目の上の巻き、胸をそれぞれ描き分けます。胸の細い切れ込みは段ごとの弧に沿わせ、下の翼は左の平らな先と右の上がった先を残します。 | Four tall curved plumes on each side cradle a right-facing head and its comb. Close to the head the smaller feather ends overlap the two lower fans. The head's eye, its raised curl and the breast are retained as three separate details. The shallow cuts in the breast follow the arc of each row, and the lower fans keep the print's flattening at left and lifted tips at right. |
 | `hoo` note | 頭の上の長い羽を左右対称にそろえました。頭と下の翼はそれぞれの形を残しています。 | The long feathers above the head are paired. The head and lower wings keep their separate profiles. |

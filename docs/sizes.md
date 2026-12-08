@@ -129,6 +129,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `nami-ni-tsubame` | 9368 | many fine details |
 | `tsuru-no-maru` | 18228 | many fine details |
 | `tobi-zuru` | 14511 | many fine details |
+| `niwa-hiyodori` | 7060 | many fine details |
 | `hoo` | 13364 | many fine details |
 | `mitsu-tsuna-ikari` | 10023 | many fine details |
 | `kuwana-uchiwa` | 9253 | many fine details |

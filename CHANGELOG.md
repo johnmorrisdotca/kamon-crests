@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **二羽鵯 (`niwa-hiyodori`)**, the first bulbul crest, drawn from frame 44 of the 1892 crest book. 1892年の紋帳の44コマから、鵯の系統で最初の紋を描きました。
+
 - **波に燕 (`nami-ni-tsubame`)**, the first swallow crest, drawn from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、燕の系統で最初の紋を描きました。
 
 - **伊勢海老 (`ise-ebi`)**, the first lobster crest, drawn from frame 43 of the 1892 crest book. 1892年の紋帳の43コマから、海老の系統で最初の紋を描きました。

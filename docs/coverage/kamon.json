@@ -41677,5 +41677,21 @@
   ],
   "houses": [],
   "bookSpelling": "ふせんりやう"
+ },
+ {
+  "ja": "二羽鵯",
+  "reading": "にわひよどり",
+  "romaji": "niwa hiyodori",
+  "en": "Two bulbuls",
+  "chapter": "animals",
+  "family": "鵯",
+  "familyReading": "ひよどり",
+  "familyEn": "Bulbul",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 44, right page, row 4, column 4 (name and drawing)"
+  ],
+  "houses": [],
+  "bookSpelling": "二ひきひよとり"
  }
 ]
