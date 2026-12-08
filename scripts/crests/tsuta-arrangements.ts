@@ -4,6 +4,7 @@ import { chukageTsutaBuild } from "./drawn/chukage-tsuta.ts";
 import { tsutaBuild } from "./drawn/tsuta.ts";
 import { tsutaBishiBuild } from "./drawn/tsuta-bishi.ts";
 import { mitsuTsuruTsutaBuild } from "./drawn/mitsu-tsuru-tsuta.ts";
+import { chuMitsuTsuruTsutaBuild } from "./drawn/chu-mitsu-tsuru-tsuta.ts";
 import { DEG } from "../construct/compass.ts";
 import type { V } from "../construct/compass.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
@@ -152,6 +153,30 @@ export const mitsuTsuruTsuta = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 22, place: { en: "left page, first row, fourth column from the right: 三ッつるつた", ja: "左頁、一段目、右から四列目「三ッつるつた」" }, read: "2026-12-09", measured: true },
   build(c) {
     mitsuTsuruTsutaBuild(c);
+  },
+});
+
+export const chuMitsuTsuruTsuta = defineCrest({
+  id: "chu-mitsu-tsuru-tsuta",
+  name: { en: "Three curled ivy leaves in a thin ring", ja: "中三つ蔓蔦" },
+  reading: "ちゅうみつつるつた",
+  romaji: "chū mitsu tsuru tsuta",
+  frame: "ring-thin",
+  motifs: [{ motif: "ivy", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["中三ッつる蔦"],
+  construction: {
+    en: "Three ivy leaves fan out against a fine ring. Two mirrored curls under each round joint face the open centre.",
+    ja: "三枚の蔦の葉を細い輪に沿って外へ広げます。どの丸い節にも、空いた中心へ向く巻きが左右に一つずつあります。",
+  },
+  note: {
+    en: "The leaves turn at exact 120° intervals and keep a narrow paper gap. The print's ring is only 6.4 units wide at this scale.",
+    ja: "三枚の葉を120度ずつ回し、葉の間に細いすき間を残しました。図の輪は作図の大きさで幅6.4単位です。",
+  },
+  measured: "The cell gives the ring diameter of about 304 print pixels, its narrow band, the round joints about 74 pixels out, the short ring clearance and the paired inward curls. At .63 units per print pixel, the joint reaches 47 units and the gap under the ring is regularised to 1.5 units. Leaf veins are 2 units wide and the curls are 4.",
+  source: { ...SHINSEN_MONCHO, frame: 22, place: { en: "left page, fourth row, second column from the right: 中三ッつる蔦", ja: "左頁、四段目、右から二列目「中三ッつる蔦」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    chuMitsuTsuruTsutaBuild(c);
   },
 });
 

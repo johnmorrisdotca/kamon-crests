@@ -2941,7 +2941,10 @@
       ]
     },
     "22-L-4-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "chu-mitsu-tsuru-tsuta"
+      ]
     },
     "22-L-4-3": {
       "status": "drawn",
@@ -6820,8 +6823,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 946,
-      "missing": 277,
+      "drawn": 947,
+      "missing": 276,
       "held": 73
     },
     "frames": {
@@ -6929,8 +6932,8 @@
       },
       "22": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 7,
+        "drawn": 26,
+        "missing": 6,
         "held": 0
       },
       "23": {
@@ -7279,8 +7282,8 @@
       },
       "22L": {
         "cells": 16,
-        "drawn": 15,
-        "missing": 1,
+        "drawn": 16,
+        "missing": 0,
         "held": 0
       },
       "23R": {

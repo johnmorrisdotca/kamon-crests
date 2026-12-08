@@ -3818,6 +3818,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 121 guides, 2 shapes, 139 steps.
 
+## Three curled ivy leaves in a thin ring · 中三つ蔓蔦 (`chu-mitsu-tsuru-tsuta`)
+
+Three ivy leaves fan out against a fine ring. Two mirrored curls under each round joint face the open centre.
+
+三枚の蔦の葉を細い輪に沿って外へ広げます。どの丸い節にも、空いた中心へ向く巻きが左右に一つずつあります。
+
+Note: The leaves turn at exact 120° intervals and keep a narrow paper gap. The print's ring is only 6.4 units wide at this scale. (三枚の葉を120度ずつ回し、葉の間に細いすき間を残しました。図の輪は作図の大きさで幅6.4単位です。)
+
+Measured: The cell gives the ring diameter of about 304 print pixels, its narrow band, the round joints about 74 pixels out, the short ring clearance and the paired inward curls. At .63 units per print pixel, the joint reaches 47 units and the gap under the ring is regularised to 1.5 units. Leaf veins are 2 units wide and the curls are 4.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, fourth row, second column from the right: 中三ッつる蔦 (左頁、四段目、右から二列目「中三ッつる蔦」); public domain (保護期間満了); read 2026-12-09.
+
+67 guides, 22 shapes, 132 steps.
+
 ## Three upright ivy leaves · 三つ盛り蔦 (`mitsumori-tsuta`)
 
 One ivy leaf stands above two level leaves, all pointing down. Four pairs of fine veins cut each lower lobe from its midrib.

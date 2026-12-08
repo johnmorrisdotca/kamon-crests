@@ -1730,6 +1730,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chuwa-ni-oni-tsuta` name | 中輪鬼蔦 (ちゅうわおにつた) | Demon ivy in a medium ring |
 | `chuwa-ni-oni-tsuta` construction | 中輪の内側に、筋のついた五つのとがった蔦の葉を収めます。 | Five jagged, veined lobes keep their points inside a medium enclosing ring. |
 | `chuwa-ni-oni-tsuta` source, place | 左頁、一段目、右から三列目「中ワおにつた」 | left page, first row, third column from the right: 中ワおにつた |
+| `chu-mitsu-tsuru-tsuta` name | 中三つ蔓蔦 (ちゅうみつつるつた) | Three curled ivy leaves in a thin ring |
+| `chu-mitsu-tsuru-tsuta` construction | 三枚の蔦の葉を細い輪に沿って外へ広げます。どの丸い節にも、空いた中心へ向く巻きが左右に一つずつあります。 | Three ivy leaves fan out against a fine ring. Two mirrored curls under each round joint face the open centre. |
+| `chu-mitsu-tsuru-tsuta` note | 三枚の葉を120度ずつ回し、葉の間に細いすき間を残しました。図の輪は作図の大きさで幅6.4単位です。 | The leaves turn at exact 120° intervals and keep a narrow paper gap. The print's ring is only 6.4 units wide at this scale. |
+| `chu-mitsu-tsuru-tsuta` source, place | 左頁、四段目、右から二列目「中三ッつる蔦」 | left page, fourth row, second column from the right: 中三ッつる蔦 |
 | `mitsumori-tsuta` name | 三つ盛り蔦 (みつもりつた) | Three upright ivy leaves |
 | `mitsumori-tsuta` construction | 二枚の葉を横にそろえ、その上に一枚置きます。三枚とも先を下に向け、下の裂片の主脈から細い葉脈を四対に分けます。 | One ivy leaf stands above two level leaves, all pointing down. Four pairs of fine veins cut each lower lobe from its midrib. |
 | `mitsumori-tsuta` note | 図の葉の幅は約153〜176画素です。三枚を同じ大きさにそろえ、上の葉を中央に、下の二枚を同じ高さに置きました。 | The print's leaves span about 153–176 pixels. Draw them at one size, with the upper leaf centred and the lower pair level. |
