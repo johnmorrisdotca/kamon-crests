@@ -98,6 +98,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `ura-botan` | 7487 | many fine details |
 | `hoya` | 8979 | many fine details |
 | `mitsu-kuromatsu` | 10098 | many fine details |
+| `maru-ni-sangai-matsu` | 12210 | many fine details |
 | `hosowa-mitsu-matsu` | 10961 | many fine details |
 | `chuwa-itsutsu-matsu` | 17630 | many fine details |
 | `yamabuki-no-maru` | 8329 | many fine details |

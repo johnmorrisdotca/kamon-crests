@@ -594,6 +594,7 @@
   "maru-ni-sakura": [{"revision":1,"version":"1.5.0","hash":"d1fc0f15370f6113"}],
   "maru-ni-sanbon-gasa": [{"revision":1,"version":"0.36.0","hash":"b03833f3d51ddaad"}],
   "maru-ni-sanbon-sugi": [{"revision":1,"version":"0.37.0","hash":"71b69edc1317483f"}],
+  "maru-ni-sangai-matsu": [{"revision":1,"version":"next","hash":"2b2225b98e8a85a5"}],
   "maru-ni-sanmai-takanoha": [{"revision":1,"version":"0.35.0","hash":"cbe493811abea0d9"},{"revision":2,"version":"1.3.0","hash":"56e223a8aa39b505"}],
   "maru-ni-sasa-rindo": [{"revision":1,"version":"1.5.0","hash":"8724c9c7ffa45b74"}],
   "maru-ni-sekichiku": [{"revision":1,"version":"0.30.0","hash":"cdee90619f6cb5b9"}],
