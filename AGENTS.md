@@ -14,3 +14,4 @@ For anyone drawing a crest, and the agent helping them: **read [docs/guides/draw
 - **Commits carry a person's name, never a tool's.** Each commit is authored by the person contributing, under their own name and email. No co-author trailer naming a model or tool, no line saying a tool made the change, and no tool or model name in a commit, pull request, code, comment or doc.
 
 - **A redrawn crest means new README pictures.** After any change to a crest's drawing, run `pnpm pictures` and commit `docs/images` and `docs/pictures-drawings.sha256` with it; `src/pictures.test.ts` fails until you do.
+- **No names, no quotations.** No file names the project's owner or quotes anyone's messages; state each rule or decision plainly, with its date. Copyright lines and package author fields are the only exceptions. `src/no-names.test.ts` holds this.
