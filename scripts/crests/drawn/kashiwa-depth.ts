@@ -38,3 +38,22 @@ export function maruNiDemitsuKashiwaBuild(c: Builder): void {
   for (const turn of [0, 120, 240]) c.fill("oak", toPath(veins, { k, turn }), "evenodd");
   c.fill("oak", toPath([disc([0, 0], 17)], { k }));
 }
+
+/** The pointed Tosa leaves and thread ring in frame 17 R r1c3. */
+export function tsuyoItowaTosaGashiwaBuild(c: Builder): void {
+  c.precision(3);
+  const k = .64;
+  c.ring("ring-thread", 96, 3.2);
+  const outline = halfOutline([
+    [[0, 137], 3], [[15, 117], 8], [[23, 94], 6], [[30, 72], 4],
+    [[29, 50], 6], [[24, 28], 3], [[0, 10], 0],
+  ]);
+  const veins = slitLeaf(outline, vein([0, 10], [0, 129], 0, 3.5), [
+    vein([0, 90], [10, 117], 2, 3.5),
+    vein([0, 73], [17, 103], 3, 3.5),
+    vein([0, 53], [21, 86], 3, 3.5),
+    vein([0, 31], [24, 64], 3, 3.5),
+  ], 13);
+  for (const turn of [0, 120, 240]) c.fill("oak", toPath(veins, { k, turn }), "evenodd");
+  c.fill("oak", toPath([disc([0, 0], 10.5)], { k }));
+}

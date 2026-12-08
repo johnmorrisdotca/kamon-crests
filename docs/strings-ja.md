@@ -914,6 +914,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tsuru-gashiwa` source, place | 右頁、二段目、右から二列目「蔓かしは」 | right page, second row, second column from the right: 蔓かしは |
 | `tsuru-gashiwa` family | 山本 (やまもと) | Yamamoto |
 | `tsuru-gashiwa` family source | 山本（清和源氏義光流） — 沼田頼輔『日本紋章学』346コマ | Yamamoto (Seiwa Genji, Yoshimitsu line) — Numata, Japanese Heraldry, frame 346 |
+| `tsuyo-itowa-tosa-gashiwa` name | 通用糸輪土佐柏 (つうよういとわとさかしわ) | Tosa oak leaves in a thread ring |
+| `tsuyo-itowa-tosa-gashiwa` construction | 17コマの図では輪の太さは約5画素で、小さな中心から三枚のとがった葉が約129〜145画素の位置まで伸びます。葉の長さは137画素にそろえ、3.2単位の糸輪の中で三等分の角度に回します。 | Frame 17 gives a ring roughly 5 pixels thick, a small joint and three pointed leaves reaching about 129–145 pixels. The blades are made equal at 137 pixels and turned in thirds inside a 3.2-unit ring. |
+| `tsuyo-itowa-tosa-gashiwa` note | 糸輪でとがった三枚の柏を囲みます。三枚の葉は小さな丸い中心に集まります。 | A thread ring surrounds three pointed oak leaves. The leaves meet at a small round joint. |
+| `tsuyo-itowa-tosa-gashiwa` source, place | 右頁、一段目、右から三列目「通用糸ワ土佐かしワ」 | right page, first row, third column from the right: 通用糸ワ土佐かしワ |
 | `maru-ni-ichimai-gashiwa` name | 丸に一枚柏 (まるにいちまいかしわ) | One oak leaf in a circle |
 | `maru-ni-ichimai-gashiwa` construction | 直径の約10分の1の太さの輪の内側に、柏の葉を一枚まっすぐに立てて収め、輪とのあいだに細い白線を残します。葉の縁は、先から足まで、くぼみで出会う片側七つの弧でできていて、左の縁は右の縁を左右反転したものです。白い中肋を通し、左右四本ずつの白い葉脈を弧で通します。葉柄は葉の下の短い棒です。 | One oak leaf standing upright inside a ring about a tenth of the diameter thick, a narrow white line between them. The leaf's edge is seven arcs a side that meet in notches, from the tip down to the foot, the left edge the mirror of the right; a white midrib runs up it with four white veins each side, each an arc; its stalk is a short bar under it. |
 | `maru-ni-ichimai-gashiwa` source, place | 左頁、一段目、右から四列目（いちばん左）「丸ニ一枚かしは」（輪に入った一枚の葉。寸法を測り、コンパスと定規で描いたもの） | left page, first row, fourth column counted from the right (the leftmost): 丸ニ一枚かしは (one leaf in a ring; measured, and drawn with compass and ruler) |

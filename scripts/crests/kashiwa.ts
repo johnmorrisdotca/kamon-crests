@@ -1,6 +1,6 @@
 import { sanmaiGashiwaBuild } from "./drawn/sanmai-gashiwa.ts";
 import { itowaNiMusubiGashiwaBuild, musubiGashiwaBuild } from "./drawn/kashiwa-knots.ts";
-import { maruNiDemitsuKashiwaBuild } from "./drawn/kashiwa-depth.ts";
+import { maruNiDemitsuKashiwaBuild, tsuyoItowaTosaGashiwaBuild } from "./drawn/kashiwa-depth.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { TSURU_GASHIWA_REACH, tsuruGashiwaBuild, imoKashiwaBuild, hosowaNiImoKashiwaBuild } from "./drawn/kashiwa.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
@@ -159,4 +159,23 @@ export const maruNiDemitsuKashiwa = defineCrest({
   note: { en: "Three broad oak leaves cross the ring's inner edge. The round joint holds the three leaves together.", ja: "幅広い三枚の柏が輪の内側の縁に重なります。三枚の葉は丸い中心に集まります。" },
   source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "right page, first row, second column from the right: 丸ニ出三ッかしワ", ja: "右頁、一段目、右から二列目「丸ニ出三ッかしワ」" }, read: "2026-12-09", measured: true },
   build: maruNiDemitsuKashiwaBuild,
+});
+
+export const tsuyoItowaTosaGashiwa = defineCrest({
+  id: "tsuyo-itowa-tosa-gashiwa",
+  name: { en: "Tosa oak leaves in a thread ring", ja: "通用糸輪土佐柏" },
+  reading: "つうよういとわとさかしわ",
+  romaji: "tsūyō itowa tosa kashiwa",
+  frame: "ring-thread",
+  motifs: [{ motif: "oak", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["通用糸ワ土佐かしワ", "つうよういとわとさがしわ", "糸輪に土佐柏", "itowa tosa gashiwa"],
+  construction: {
+    en: "Frame 17 gives a ring roughly 5 pixels thick, a small joint and three pointed leaves reaching about 129–145 pixels. The blades are made equal at 137 pixels and turned in thirds inside a 3.2-unit ring.",
+    ja: "17コマの図では輪の太さは約5画素で、小さな中心から三枚のとがった葉が約129〜145画素の位置まで伸びます。葉の長さは137画素にそろえ、3.2単位の糸輪の中で三等分の角度に回します。",
+  },
+  measured: "The printed ring, round joint, four paired side veins and pointed leaves are set at 0.64 units per pixel.",
+  note: { en: "A thread ring surrounds three pointed oak leaves. The leaves meet at a small round joint.", ja: "糸輪でとがった三枚の柏を囲みます。三枚の葉は小さな丸い中心に集まります。" },
+  source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "right page, first row, third column from the right: 通用糸ワ土佐かしワ", ja: "右頁、一段目、右から三列目「通用糸ワ土佐かしワ」" }, read: "2026-12-09", measured: true },
+  build: tsuyoItowaTosaGashiwaBuild,
 });

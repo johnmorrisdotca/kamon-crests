@@ -30,6 +30,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **通用糸輪土佐柏 (`tsuyo-itowa-tosa-gashiwa`).** Three pointed Tosa oak leaves in the thread ring measured from frame 17. 17コマから、とがった三枚の土佐柏を糸輪で囲んだ紋を描きました。
+
 - **丸に出三つ柏 (`maru-ni-demitsu-kashiwa`).** Three oak leaves reaching across the ring's inner edge in frame 17. 17コマから、三枚の柏の葉先が輪の内側の縁に重なる紋を描きました。
 
 - **糸輪に結び柏 (`itowa-ni-musubi-gashiwa`).** Three smooth oak-leaf bands knotted in frame 17. 17コマから、なめらかな柏の葉の形を三つ組んだ糸輪に結び柏を描きました。

@@ -1038,6 +1038,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 53 guides, 7 shapes, 72 steps.
 
+## Tosa oak leaves in a thread ring · 通用糸輪土佐柏 (`tsuyo-itowa-tosa-gashiwa`)
+
+Frame 17 gives a ring roughly 5 pixels thick, a small joint and three pointed leaves reaching about 129–145 pixels. The blades are made equal at 137 pixels and turned in thirds inside a 3.2-unit ring.
+
+17コマの図では輪の太さは約5画素で、小さな中心から三枚のとがった葉が約129〜145画素の位置まで伸びます。葉の長さは137画素にそろえ、3.2単位の糸輪の中で三等分の角度に回します。
+
+Note: A thread ring surrounds three pointed oak leaves. The leaves meet at a small round joint. (糸輪でとがった三枚の柏を囲みます。三枚の葉は小さな丸い中心に集まります。)
+
+Measured: The printed ring, round joint, four paired side veins and pointed leaves are set at 0.64 units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, first row, third column from the right: 通用糸ワ土佐かしワ (右頁、一段目、右から三列目「通用糸ワ土佐かしワ」); public domain (保護期間満了); read 2026-12-09.
+
+43 guides, 5 shapes, 70 steps.
+
 ## One oak leaf in a circle · 丸に一枚柏 (`maru-ni-ichimai-gashiwa`)
 
 One oak leaf standing upright inside a ring about a tenth of the diameter thick, a narrow white line between them. The leaf's edge is seven arcs a side that meet in notches, from the tip down to the foot, the left edge the mirror of the right; a white midrib runs up it with four white veins each side, each an arc; its stalk is a short bar under it.
