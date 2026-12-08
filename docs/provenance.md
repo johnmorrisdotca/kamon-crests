@@ -4103,6 +4103,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 148 guides, 9 shapes, 215 steps.
 
+## Andō wisteria · 安藤藤 (`ando-fuji`)
+
+Two rows of florets rise from each stem above a fan of three leaves. A thin circle frames the tips.
+
+三枚の葉の上で、左右の茎に小花が二列ずつ立ち上がります。細い輪が全体を囲みます。
+
+Note: The sprays and side leaves are mirrored. The package's 2.4-unit thread ring matches the narrow printed band and leaves an even white margin. (花房と脇の葉は左右対称です。版の細い輪に合わせて太さ2.4の糸輪を使い、内側に白いすき間を残しました。)
+
+Measured: The print has a ring about 329 pixels across with a band about four pixels wide. The measured motif uses 0.56 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, first row, second column from the right: 安藤ふぢ (右頁、一段目、右から二列目「安藤ふぢ」); public domain (保護期間満了); read 2026-12-09.
+
+69 guides, 4 shapes, 135 steps.
+
 ## Naitō wisteria · 内藤藤 (`naito-fuji`)
 
 A long oval leaf stands between two rounded shoulders. Two pairs of rows follow the white stems down to the low florets.

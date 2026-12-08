@@ -4410,7 +4410,10 @@
       "status": "missing"
     },
     "32-R-1-2": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "ando-fuji"
+      ]
     },
     "32-R-1-3": {
       "status": "drawn",
@@ -6707,9 +6710,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 908,
+      "drawn": 909,
       "missing": 307,
-      "held": 81
+      "held": 80
     },
     "frames": {
       "5": {
@@ -6876,9 +6879,9 @@
       },
       "32": {
         "cells": 32,
-        "drawn": 17,
+        "drawn": 18,
         "missing": 8,
-        "held": 7
+        "held": 6
       },
       "33": {
         "cells": 32,
@@ -7280,9 +7283,9 @@
       },
       "32R": {
         "cells": 16,
-        "drawn": 10,
+        "drawn": 11,
         "missing": 2,
-        "held": 4
+        "held": 3
       },
       "32L": {
         "cells": 16,

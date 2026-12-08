@@ -202,6 +202,61 @@ export const tsuruFujiBuild = (c: Builder): void => {
   ink(right, true);
 };
 
+/** The filled rising sprays in the thin ring of 安藤ふぢ. */
+export const andoFujiBuild = (c: Builder): void => {
+  c.precision(3);
+  const k = 0.56;
+  const p = ([x, y]: V): V => [x - 167, 162 - y];
+  const curve = (from: V, to: V, rise: number) => bow(p(from), p(to), rise);
+  const face = (foot: V, upper: V, lower: V, swell: number): Region => [
+    curve(foot, upper, 1.3), curve(upper, lower, swell), curve(lower, foot, 2.8),
+  ];
+  // From the top down, each measured seat touches the thin stem only where the print joins it.
+  const outer: [V, V, V, number][] = [
+    [[217, 30], [183, 9], [207, 10], 4],
+    [[239, 53], [226, 19], [244, 27], 5],
+    [[259, 78], [253, 36], [269, 47], 5],
+    [[272, 105], [276, 59], [288, 78], 6],
+    [[280, 132], [296, 87], [307, 112], 6],
+    [[281, 160], [304, 123], [316, 150], 6],
+    [[275, 186], [308, 157], [316, 180], 6],
+    [[261, 211], [301, 188], [309, 210], 5],
+  ];
+  const inner: [V, V, V, number][] = [
+    [[220, 40], [205, 25], [184, 35], 4],
+    [[241, 64], [220, 46], [203, 55], 5],
+    [[258, 88], [238, 67], [219, 78], 5],
+    [[267, 114], [251, 92], [231, 105], 6],
+    [[269, 141], [255, 122], [235, 135], 7],
+    [[262, 169], [250, 146], [226, 162], 7],
+  ];
+  const low = face([201, 238], [213, 179], [245, 186], 8);
+  const stemEdge = curve([183, 10], [250, 232], 63);
+  if (stemEdge.t !== "A") throw new Error("Wisteria stalk needs a bow");
+  const stem = thickArc(stemEdge.c, stemEdge.r, 5, stemEdge.a0, stemEdge.a1);
+  const side = carve([stem, ...outer.map((row) => face(...row)), ...inner.map(([foot, upper, lower, swell]) => face(foot, lower, upper, swell)), low], []).map(reversedRun);
+
+  const flip = (loop: Region): Region => reversedRun(loop.map(mirrored));
+  const leaf: Region = [curve([186, 274], [291, 229], 25), curve([291, 229], [186, 274], 28)];
+  const vein = curve([191, 271], [281, 232], 6);
+  if (vein.t !== "A") throw new Error("Wisteria rib needs a bow");
+  const rib = thickArc(vein.c, vein.r, 6.5, vein.a0, vein.a1);
+  const sideLeaf = carve([leaf], [rib]).map(reversedRun);
+
+  const blade: Region = [curve([167, 277], [167, 143], 30), curve([167, 143], [167, 277], 30)];
+  const midrib = thickSeg(p([167, 278]), p([167, 148]), 7);
+  const heart = carve([
+    disc(p([167, 290]), 14), disc(p([148, 291]), 8), disc(p([186, 291]), 8), disc(p([167, 302]), 10),
+    thickSeg(p([148, 291]), p([186, 291]), 12),
+  ], []);
+  c.ring("ring-thread");
+  c.guideLine([100, 4], [100, 196]);
+  c.fill("wisteria", toPath([...carve([blade], [midrib]), ...heart].map(reversedRun), { k }), "evenodd");
+  const right = [...side, ...sideLeaf];
+  c.fill("wisteria", toPath(right, { k }), "evenodd");
+  c.fill("wisteria", toPath(right.map(flip), { k }), "evenodd");
+};
+
 /** Two hanging sprays surround the flared bridge and crown of the Shibata crest. */
 export const shibataFujiBuild = (c: Builder): void => {
   c.precision(3);

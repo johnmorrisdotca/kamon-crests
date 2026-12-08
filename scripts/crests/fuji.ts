@@ -1,8 +1,30 @@
 import { RING_GAP } from "../construct/builder.ts";
 import { R } from "../construct/geo.ts";
-import { agariFujiBuild, naitoFujiBuild, hanaFujiBuild, futatsuFujiBuild, okuboFujiBuild, shibataFujiBuild, yatsuFujiBuild, musubiFujiBuild, tsuruFujiBuild } from "./drawn/fuji.ts";
+import { agariFujiBuild, andoFujiBuild, naitoFujiBuild, hanaFujiBuild, futatsuFujiBuild, okuboFujiBuild, shibataFujiBuild, yatsuFujiBuild, musubiFujiBuild, tsuruFujiBuild } from "./drawn/fuji.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
+
+export const andoFuji = defineCrest({
+  id: "ando-fuji",
+  name: { en: "Andō wisteria", ja: "安藤藤" },
+  reading: "あんどうふじ",
+  romaji: "Andō fuji",
+  frame: "ring-thread",
+  motifs: [{ motif: "wisteria", count: 2, arrangement: "upright" }],
+  families: [],
+  aliases: ["安藤ふぢ", "あんどうふぢ", "andou fuji"],
+  construction: {
+    en: "Two rows of florets rise from each stem above a fan of three leaves. A thin circle frames the tips.",
+    ja: "三枚の葉の上で、左右の茎に小花が二列ずつ立ち上がります。細い輪が全体を囲みます。",
+  },
+  measured: "The print has a ring about 329 pixels across with a band about four pixels wide. The measured motif uses 0.56 page units per pixel.",
+  note: {
+    en: "The sprays and side leaves are mirrored. The package's 2.4-unit thread ring matches the narrow printed band and leaves an even white margin.",
+    ja: "花房と脇の葉は左右対称です。版の細い輪に合わせて太さ2.4の糸輪を使い、内側に白いすき間を残しました。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "right page, first row, second column from the right: 安藤ふぢ", ja: "右頁、一段目、右から二列目「安藤ふぢ」" }, read: "2026-12-09", measured: true },
+  build: andoFujiBuild,
+});
 
 export const tsuruFuji = defineCrest({
   id: "tsuru-fuji",

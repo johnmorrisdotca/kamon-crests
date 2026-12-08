@@ -1657,6 +1657,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yatsu-fuji` name | 八つ藤 (やつふじ) | Eight wisteria sprays |
 | `yatsu-fuji` construction | 丸みのある小花をつけた、対になった八つの花房が、四弁の花を囲みます。丸い中心から細い筋を八本白く抜きます。 | Eight paired sprays with plump florets turn around the four-petalled flower. Eight fine rays are cut from its heart. |
 | `yatsu-fuji` source, place | 右頁、三段目、右から二列目「八ッ藤」 | right page, third row, second column from the right: 八ッ藤 |
+| `ando-fuji` name | 安藤藤 (あんどうふじ) | Andō wisteria |
+| `ando-fuji` construction | 三枚の葉の上で、左右の茎に小花が二列ずつ立ち上がります。細い輪が全体を囲みます。 | Two rows of florets rise from each stem above a fan of three leaves. A thin circle frames the tips. |
+| `ando-fuji` note | 花房と脇の葉は左右対称です。版の細い輪に合わせて太さ2.4の糸輪を使い、内側に白いすき間を残しました。 | The sprays and side leaves are mirrored. The package's 2.4-unit thread ring matches the narrow printed band and leaves an even white margin. |
+| `ando-fuji` source, place | 右頁、一段目、右から二列目「安藤ふぢ」 | right page, first row, second column from the right: 安藤ふぢ |
 | `naito-fuji` name | 内藤藤 (ないとうふじ) | Naitō wisteria |
 | `naito-fuji` construction | 細長い楕円形の葉を、左右の丸い肩の間に置きます。小花の列が二組、白い花軸に沿って下の小花まで続きます。 | A long oval leaf stands between two rounded shoulders. Two pairs of rows follow the white stems down to the low florets. |
 | `naito-fuji` source, place | 右頁、四段目、右から一列目「内藤ふぢ」 | right page, fourth row, first column from the right: 内藤ふぢ |
