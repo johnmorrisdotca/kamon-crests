@@ -2642,7 +2642,10 @@
       "status": "missing"
     },
     "21-R-3-1": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "geishu-takanoha"
+      ]
     },
     "21-R-3-2": {
       "status": "drawn",
@@ -6722,9 +6725,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 913,
+      "drawn": 914,
       "missing": 304,
-      "held": 79
+      "held": 78
     },
     "frames": {
       "5": {
@@ -6825,9 +6828,9 @@
       },
       "21": {
         "cells": 32,
-        "drawn": 22,
+        "drawn": 23,
         "missing": 9,
-        "held": 1
+        "held": 0
       },
       "22": {
         "cells": 32,
@@ -7163,9 +7166,9 @@
       },
       "21R": {
         "cells": 16,
-        "drawn": 11,
+        "drawn": 12,
         "missing": 4,
-        "held": 1
+        "held": 0
       },
       "21L": {
         "cells": 16,

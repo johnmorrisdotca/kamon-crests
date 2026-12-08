@@ -292,6 +292,8 @@ The ringed wood sorrel (`maru-ni-katabami`) was measured from its own cell in fr
 
 糸輪に覗き木瓜 (`itowa-ni-nozoki-mokko`) was measured from [frame 44 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/44) (left page, fourth row, first column from the right, 糸ワニのぞきもくかう), read on 2026-12-09.
 
+芸州鷹の羽 (`geishu-takanoha`) was measured from [frame 21 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/21) (right page, third row, first column from the right), read on 2026-12-09.
+
 太輪に蔓片喰 (`futowa-ni-tsuru-katabami`) was measured from [frame 15 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/15) (left page, fourth row, fourth column from the right), read on 2026-12-09.
 
 The sword balloon flower (`ken-kikyo`) was measured from frame 40 (right page, fourth row, fourth column from the right: 釼ききやう).

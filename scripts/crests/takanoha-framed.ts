@@ -1,9 +1,30 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { kokumochiChigaiTakanohaBuild } from "./drawn/takanoha.ts";
 import { fusenTakanohaBuild } from "./drawn/fusen-takanoha.ts";
+import { geishuTakanohaBuild } from "./drawn/takanoha-spots.ts";
 import { defineCrest } from "./util.ts";
 
 const READ = "2026-11-27";
+
+export const geishuTakanoha = defineCrest({
+  id: "geishu-takanoha",
+  name: { en: "Geishū crossed hawk feathers", ja: "芸州鷹の羽" },
+  reading: "げいしゅうたかのは",
+  romaji: "geishū taka no ha",
+  frame: "ring-thin",
+  motifs: [{ motif: "hawk-feather", count: 2, arrangement: "crossed" }],
+  families: [],
+  aliases: ["げいしう鷹", "藝州鷹の羽", "げいしゅうたかのはもん"],
+  construction: {
+    en: "The ring is about 322 pixels across and its band about 15 pixels thick, set to 9.2 units. The two feathers cross at a right angle, with 5.5- to 22-pixel arcs repeating in the panels between the ruled divisions.",
+    ja: "紋帳の輪は直径約322画素、幅約15画素なので、幅を9.2単位にします。二枚の羽を直角に重ね、線で区切った羽弁に半径5.5〜22画素の弧で渦を作ります。",
+  },
+  measured: "Frame 21 gives the separately measured tips and bases, the shaft and bar positions, the curl diameters and the narrow rim. Coordinates are read about the crossing at (167, 159) in the cell crop and scaled at 0.595 units per pixel.",
+  note: { en: "Two feathers cross inside the ring. Curled marks fill the panels between the white divisions.", ja: "輪の中で羽が二枚交差します。白い線で区切った羽弁に渦を入れます。" },
+  source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "right page, third row, first column from the right, げいしう鷹 (likely)", ja: "右頁、三段目、右から一列目、げいしう鷹（と思われる）" }, read: "2026-12-09", measured: true },
+  placementBuild: { module: new URL("./drawn/takanoha-spots.ts", import.meta.url), export: "geishuTakanohaBuild" },
+  build: geishuTakanohaBuild,
+});
 
 export const fusenTakanoha = defineCrest({
   id: "fusen-takanoha",

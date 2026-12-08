@@ -110,6 +110,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `mukai-itayagai` | 9153 | many fine details |
 | `yotsu-itayagai` | 11829 | many fine details |
 | `kawari-kame-no-maru` | 13853 | many fine details |
+| `geishu-takanoha` | 12640 | many fine details |
 | `yatsu-takanoha` | 7115 | many fine details |
 | `agehacho` | 8770 | many fine details |
 | `bizen-cho` | 7681 | many fine details |

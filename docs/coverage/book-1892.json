@@ -503,7 +503,7 @@
   {"frame": 21, "page": "R", "row": 2, "col": 2, "label": "丸に一本たか", "name": "丸に一本鷹の羽", "reading": "まるにいっぽんたかのは", "family": "鷹の羽", "labelConfidence": "sure", "ourId": "maru-ni-hitotsu-takanoha"},
   {"frame": 21, "page": "R", "row": 2, "col": 3, "label": "丸に三枚たか", "name": "丸に三枚鷹の羽", "reading": "まるにさんまいたかのは", "family": "鷹の羽", "labelConfidence": "sure", "ourId": "maru-ni-sanmai-takanoha"},
   {"frame": 21, "page": "R", "row": 2, "col": 4, "label": "たかの丸", "name": "鷹の丸", "reading": "たかのまる", "family": "鷹", "labelConfidence": "sure", "ourId": null},
-  {"frame": 21, "page": "R", "row": 3, "col": 1, "label": "□鷹", "name": null, "reading": null, "family": "鷹の羽", "labelConfidence": "unsure", "ourId": null},
+  {"frame": 21, "page": "R", "row": 3, "col": 1, "label": "げいしう鷹", "name": "芸州鷹の羽", "reading": "げいしゅうたかのは", "family": "鷹の羽", "labelConfidence": "likely", "ourId": "geishu-takanoha"},
   {"frame": 21, "page": "R", "row": 3, "col": 2, "label": "石持違鷹", "name": "石持ち違い鷹の羽", "reading": "こくもちちがいたかのは", "family": "鷹の羽", "labelConfidence": "sure", "ourId": "kokumochi-chigai-takanoha"},
   {"frame": 21, "page": "R", "row": 3, "col": 3, "label": "三本ならび鷹", "name": "三本並び鷹の羽", "reading": "さんぼんならびたかのは", "family": "鷹の羽", "labelConfidence": "sure", "ourId": "sanbon-narabi-takanoha"},
   {"frame": 21, "page": "R", "row": 3, "col": 4, "label": "とまりたか", "name": "止まり鷹", "reading": "とまりたか", "family": "鷹", "labelConfidence": "sure", "ourId": null},

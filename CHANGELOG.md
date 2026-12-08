@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **芸州鷹の羽 (`geishu-takanoha`).** Crossed feathers with curled markings in a circle from frame 21. 21コマから、輪の中で交差する羽と、その渦の模様を描きました。
+
 - **糸輪に覗き木瓜 (`itowa-ni-nozoki-mokko`).** A quince blossom peeping in from the lower rim of the thread ring in frame 44. 44コマから、糸輪の下からのぞく木瓜を描きました。
 
 - **丸に捻じ木瓜 (`maru-ni-neji-mokko`).** Five curled lobes in a thin ring from a separate cell in frame 28. 28コマの別の図から、細い輪に囲まれた五つの巻きを描きました。
