@@ -850,6 +850,8 @@ Crests are measured only from the 1892 crest book, cell by cell as listed here. 
 
 舟 (`fune`) was measured from [frame 32 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/32) (left page, third row, third column from the right, ふ□), read on 2026-12-09. 1892年の紋帳32コマ（左頁、三段目、右から三列目）を2026年12月9日に読み、寸法を測りました。
 
+花州浜 (`hana-suhama`) was measured from [frame 45 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/45) (left page, third row, third column from the right, 花すはま), read on 2026-12-09. 1892年の紋帳45コマ（左頁、三段目、右から三列目）を2026年12月9日に読み、寸法を測りました。
+
 ## Names, readings and houses
 
 The Japanese names, their readings and the houses recorded as bearing each crest are historical facts, written here in the package's

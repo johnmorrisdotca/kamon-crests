@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **花州浜 (`hana-suhama`)**, the five-lobed sandbar tray in a ring, from frame 45 of the 1892 crest book. 1892年の紋帳の45コマから、五枚の花びらを輪に収めた花州浜を加えました。
+
 - **舟 (`fune`)**, the boat with a high-ended hull and a single mast, from frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、両端が上がった船体と一本の帆柱の舟を加えました。
 
 - **浪に千鳥 (`nami-ni-chidori`)**, three plovers among rolling waves, from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、巻き上がる波の間に千鳥を三羽描いた紋を加えました。

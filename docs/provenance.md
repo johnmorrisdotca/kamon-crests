@@ -8111,6 +8111,20 @@ Variant: No cell of its own in the 1892 crest book: the book prints the three-lo
 
 6 guides, 1 shapes, 13 steps.
 
+## Flower sandbar tray · 花州浜 (`hana-suhama`)
+
+Reflect the upper lobe's half-profile and turn it in fifths, rounding the ends of the five open cuts. The book's thin rim touches several points, so fit the tips inside the package's medium ring and its white clearance.
+
+上の花びらの片側を左右に写し、五等分して回し、切れ込みの奥を丸くします。紋帳では細い輪に花びらの先が触れますが、ここでは中輪の内側に白いすき間を残します。
+
+Note: Five pointed lobes leave five round-ended cuts. The package's medium ring leaves a white gap at the tips. (先がとがった五枚の間を丸く抜きます。中輪と花びらの先の間に白いすき間を残します。)
+
+Measured: From frame 45 in crop pixels. The ring is about 300 pixels across. The five pointed tips reach roughly 130 to 144 pixels from the centre, and the cuts reach inward to roughly 46 to 66 pixels. The lobe uses a 130-pixel model reach and a 49-pixel inner reach for the cuts, then scales to the package's standard ring clearance. Its five repeats are exactly 72 degrees apart.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, left page, third row, third column from the right: 花すはま (左頁、三段目、右から三列目「花すはま」); public domain (保護期間満了); read 2026-12-09.
+
+57 guides, 2 shapes, 71 steps.
+
 ## Flower-shaped sandbar tray · 花形州浜 (`hanagata-suhama`)
 
 Three rounded crowns meet around a filled centre. Each crown has a large middle lobe and two smaller shoulders.

@@ -1289,7 +1289,7 @@
   {"frame": 45, "page": "L", "row": 2, "col": 4, "label": "すはま切くち", "name": "洲浜切り口", "reading": "すはまきりくち", "family": "洲浜", "labelConfidence": "sure", "ourId": "suhama-kirikuchi"},
   {"frame": 45, "page": "L", "row": 3, "col": 1, "label": "丸に二本杉", "name": "丸に二本杉", "reading": "まるににほんすぎ", "family": "杉", "labelConfidence": "sure", "ourId": "maru-ni-nihon-sugi"},
   {"frame": 45, "page": "L", "row": 3, "col": 2, "label": "すずめびし", "name": "雀菱", "reading": "すずめびし", "family": "雀", "labelConfidence": "sure", "ourId": null},
-  {"frame": 45, "page": "L", "row": 3, "col": 3, "label": "花すはま", "name": "花州浜", "reading": "はなすはま", "family": "州浜", "labelConfidence": "sure", "ourId": null},
+  {"frame": 45, "page": "L", "row": 3, "col": 3, "label": "花すはま", "name": "花州浜", "reading": "はなすはま", "family": "州浜", "labelConfidence": "sure", "ourId": "hana-suhama"},
   {"frame": 45, "page": "L", "row": 3, "col": 4, "label": "角切", "name": "隅切り角", "reading": "すみきりかく", "family": "角", "labelConfidence": "sure", "ourId": "sumikiri-kaku"},
   {"frame": 45, "page": "L", "row": 4, "col": 1, "label": "丸に三本杉", "name": "丸に三本杉", "reading": "まるにさんぼんすぎ", "family": "杉", "labelConfidence": "sure", "ourId": "maru-ni-sanbon-sugi"},
   {"frame": 45, "page": "L", "row": 4, "col": 2, "label": "だき菫", "name": "抱き菫", "reading": "だきすみれ", "family": "菫", "labelConfidence": "sure", "ourId": "daki-sumire"},
