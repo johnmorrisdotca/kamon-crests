@@ -2,6 +2,7 @@ import { SHINSEN_MONCHO } from "./books.ts";
 import { amaryoNoMaruBuild } from "./traced/amaryo-no-maru.ts";
 import { ryuNoMaruBuild } from "./traced/ryu-no-maru.ts";
 import { ryuNoMaruFrame13Build } from "./traced/ryu-no-maru-frame-13.ts";
+import { irechigaiAmaryoBuild } from "./traced/irechigai-amaryo.ts";
 import type { CrestDef } from "./types.ts";
 
 export const amaryoNoMaru: CrestDef = {
@@ -75,4 +76,28 @@ export const ryuNoMaruFrame13: CrestDef = {
     vectorised: true,
   },
   build: ryuNoMaruFrame13Build,
+};
+
+export const irechigaiAmaryo: CrestDef = {
+  id: "irechigai-amaryo",
+  name: { en: "Interlocked rain dragons", ja: "入れ違い雨竜" },
+  reading: "いれちがいあまりょう",
+  romaji: "irechigai amaryō",
+  frame: "none",
+  motifs: [{ motif: "dragon", count: 2, arrangement: "crossed" }],
+  families: [],
+  searchAliases: [{ en: "amaryu", ja: "雨龍" }, { en: "amaryo", ja: "あまりゅう" }],
+  construction: {
+    en: "The print is about 294 pixels wide by 229 high. The left-pointing head, the plume to the right and the crooked curls around the edge are kept in their individual positions. Clean ink flecks and set 149 pixels to 94 units.",
+    ja: "紋帳の図は幅約294ピクセル、高さ約229ピクセルです。左を向く頭、右に開くたてがみ、まわりの巻きを原図の位置に残します。小さな汚れを取り、原図の149ピクセルを94単位としました。",
+  },
+  note: { en: "The mane opens to the right.", ja: "たてがみが右に開きます。" },
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 14,
+    place: { en: "right page, first row, first column from the right: いれちがひ雨りやう", ja: "右頁一段目右から一列目「いれちがひ雨りやう」" },
+    read: "2026-12-09",
+    vectorised: true,
+  },
+  build: irechigaiAmaryoBuild,
 };

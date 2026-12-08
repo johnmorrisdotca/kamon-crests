@@ -2072,6 +2072,12 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `ryu-no-maru-frame-13` construction | 紋帳の図は幅約309ピクセル、高さ約283ピクセルです。正面を向く顔と角、幅の広い腹の節、両側の鱗をそれぞれ残します。小さな汚れを取り、原図の157ピクセルを94単位としました。 | The print is about 309 pixels wide and 283 high. Keep the frontal eyes, horns and broad belly segments distinct from the flanking scales. Clean detached ink flecks and set 157 pixels to 94 units. |
 | `ryu-no-maru-frame-13` note | 竜の正面の顔です。 | The face looks forward. |
 | `ryu-no-maru-frame-13` source, place | 左頁四段目右から四列目「龍の丸」 | left page, fourth row, fourth column from the right: 龍の丸 |
+| `irechigai-amaryo` name | 入れ違い雨竜 (いれちがいあまりょう) | Interlocked rain dragons |
+| `irechigai-amaryo` search alias | 雨龍 | amaryu |
+| `irechigai-amaryo` search alias | あまりゅう | amaryo |
+| `irechigai-amaryo` construction | 紋帳の図は幅約294ピクセル、高さ約229ピクセルです。左を向く頭、右に開くたてがみ、まわりの巻きを原図の位置に残します。小さな汚れを取り、原図の149ピクセルを94単位としました。 | The print is about 294 pixels wide by 229 high. The left-pointing head, the plume to the right and the crooked curls around the edge are kept in their individual positions. Clean ink flecks and set 149 pixels to 94 units. |
+| `irechigai-amaryo` note | たてがみが右に開きます。 | The mane opens to the right. |
+| `irechigai-amaryo` source, place | 右頁一段目右から一列目「いれちがひ雨りやう」 | right page, first row, first column from the right: いれちがひ雨りやう |
 | `mitsu-inazuma` name | 三つ稲妻 (みついなづま) | Three lightning spirals |
 | `mitsu-inazuma` construction | 正六角形を、三つの面が中心に集まる立方体の形に描きます。六角形の角は、外円の上でコンパスを12時から時計回りに進めて印をつけます。縁は、5ずつ離した二つの六角形の間の帯で、面を分ける三本の線は、中心から一つおきの角へ引きます。どの面にも、幅5の四角い渦を入れます。渦の帯は面の二つの辺に沿って走り、一つの辺から始まって三回曲がり、短いかぎ形で終わります。上の面の渦を先に作図し、あとの二つは3分の1回転と3分の2回転まわった位置に、その場で作図します。 | A regular hexagon drawn as a cube, its three faces round the middle. The hexagon's corners are marked by stepping the compass round the outer circle from the top; its rim is the band between two hexagons 5 apart, and the three edges that part the faces run from the middle to every second corner. Each face holds a square spiral, a band 5 wide whose runs lie along the face's two edges, that starts on one edge and turns in three turns to a short hook. The spiral of the top face is built in full and the other two where they stand, a third and two thirds of a turn round. |
 | `mitsu-inazuma` source, place | 左頁、三段目の右から三つめ「三ッいなづま」（寸法を測り、コンパスと定規で描いたもの） | left page, third row, third cell from the right: 三ッいなづま (measured, and drawn with compass and ruler) |

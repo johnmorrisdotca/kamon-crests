@@ -1415,7 +1415,10 @@
       ]
     },
     "14-R-1-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "irechigai-amaryo"
+      ]
     },
     "14-R-1-2": {
       "status": "missing"
@@ -6683,8 +6686,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 900,
-      "missing": 315,
+      "drawn": 901,
+      "missing": 314,
       "held": 81
     },
     "frames": {
@@ -6744,8 +6747,8 @@
       },
       "14": {
         "cells": 32,
-        "drawn": 19,
-        "missing": 12,
+        "drawn": 20,
+        "missing": 11,
         "held": 1
       },
       "15": {
@@ -7040,8 +7043,8 @@
       },
       "14R": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 6,
+        "drawn": 11,
+        "missing": 5,
         "held": 0
       },
       "14L": {

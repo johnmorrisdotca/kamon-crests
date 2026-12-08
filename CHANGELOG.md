@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **入れ違い雨竜 (`irechigai-amaryo`)** 入れ違い雨竜を紋帳14コマから追加。 / Interlocked rain dragons from frame 14 of the 1892 book.
+
 - **竜の丸（正面） (`ryu-no-maru-frame-13`)** 竜の丸の正面の図を紋帳13コマから追加。 / Front-facing dragon from frame 13 of the 1892 book.
 
 - **竜の丸 (`ryu-no-maru`)** 竜の丸を紋帳14コマの横顔の図から追加。 / Profile dragon from frame 14 of the 1892 book.
