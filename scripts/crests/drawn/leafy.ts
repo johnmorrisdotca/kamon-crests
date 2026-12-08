@@ -3,9 +3,8 @@
 // (伊呂波分新撰紋帳: frame 28 for the quince); the maple is from its own cell in that book, named beside it.
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
-import { DEG, carve, carveWhere, circleCircle, disc, mirrored, nearest, onPage, reversed, rotated, seg, shortArc, toPath, touch, vdist } from "../../construct/compass.ts";
+import { DEG, carve, carveWhere, circleCircle, circleThrough, disc, lineCircle, mirrored, nearest, onPage, reversed, reversedRun, rotated, seg, shortArc, thickArc, thickSeg, toPath, touch, vdist } from "../../construct/compass.ts";
 import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
-import { leafMaple } from "../library/leaf-maple.ts";
 import { curledBand } from "./quince-band.ts";
 
 const polygon = (points: V[]): Region => points.map((p, i) => seg(p, points[(i + 1) % points.length]));
@@ -133,15 +132,53 @@ export const longLast = (loops: Region[]): Region[] => {
   return turned.sort((a, b) => long(a[a.length - 1]) - long(b[b.length - 1]));
 };
 
-/** The seven lobes of 44 L3 C4 fan from a shallow crescent above their broad stem. */
+/** The leaf in frame 44 L3 C4, with the two sides averaged about the upright vein. */
 export const momijiBuild = (c: Builder, part: string, reach: number): void => {
+  const tip: V = [0, 96];
+  const shoulderNotch: V = [20, 26];
+  const shoulder: V = [72, 51];
+  const sideNotch: V = [49, 1];
+  const side: V = [90, -6];
+  const baseNotch: V = [45, -35];
+  const base: V = [57, -71];
+  const foot: V = [0, -52];
+  const edge = (a: V, b: V, r: number, hint: V): Piece => shortArc(circleThrough(a, b, r, hint), a, b);
+  const basalEdge = circleThrough(base, foot, 130, [68, 53]);
+  const right = [
+    edge(tip, shoulderNotch, 76, [-64, 42]),
+    edge(shoulderNotch, shoulder, 56, [66, -3]),
+    edge(shoulder, sideNotch, 78, [-5, 56]),
+    edge(sideNotch, side, 39, [64, -32]),
+    edge(side, baseNotch, 65, [38, 25]),
+    edge(baseNotch, base, 47, [15, -65]),
+    shortArc(basalEdge, base, foot),
+  ];
+  const blade = [...right, ...reversedRun(right.map(mirrored))];
+  const crescent = thickArc([0, -63], 33, 1.6, 16 * DEG, 164 * DEG);
+  const vein = (a: V, b: V, r: number, hint: V): Region => {
+    const circle = circleThrough(a, b, r, hint);
+    const arc = shortArc(circle, a, b);
+    if (arc.t !== "A") throw new Error("Expected a maple vein arc.");
+
+    return thickArc(circle.c, r, 1.45, arc.a0, arc.a1);
+  };
+  const sideVeins = [
+    vein([7, -31], [63, 42], 162, [180, -105]),
+    vein([17, -35], [69, -12], 58, [54, -62]),
+  ];
+  const stalkJoin = { c: basalEdge.c, r: basalEdge.r + 1.4 };
+  const stalkShoulder = (x: number): V => nearest(lineCircle([x, -96], [x, 0], stalkJoin.c, stalkJoin.r), [x, -55]);
+  const join = stalkShoulder(7);
+  const rightJoin = shortArc(stalkJoin, stalkShoulder(0), join);
+  const stalk: Region = [
+    reversed(mirrored(rightJoin)),
+    rightJoin,
+    edge(join, [18, -93], 59, [63, -56]),
+    edge([18, -93], [-18, -93], 160, [0, 122]),
+    edge([-18, -93], [-join[0], join[1]], 59, [-63, -56]),
+  ];
+  const paper = [crescent, thickSeg([0, -30], [0, 79], 1.45), ...sideVeins, ...sideVeins.map((run) => run.map(mirrored))];
   c.precision(3);
   c.guideCircle(C0, reach);
-  const centre: V = [0, -reach * .38];
-  const length = reach * 1.35;
-  const stem = polygon([[-.052, -.14], [.052, -.14], [.134, -.44], [-.134, -.44]]);
-  c.group(() => {
-    c.fill(part, toPath([stem], { k: length, at: centre }));
-    leafMaple.build(c, centre, 0, length, { motif: part, profile: "crescent", stalk: false, veinBow: [.092, .052] });
-  });
+  c.fill(part, toPath([blade, ...carve(paper, []).map(reversedRun), stalk], { k: reach / 96 }), "evenodd");
 };

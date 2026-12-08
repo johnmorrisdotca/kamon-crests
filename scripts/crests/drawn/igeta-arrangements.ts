@@ -3,7 +3,6 @@ import { carve, pieceEnd, pieceStart, rotated, seg, toPath, thickSeg, DEG, arcTo
 import type { Region, V, Circle } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { centred } from "./arms.ts";
-import { igetaBars } from "./plain.ts";
 
 const polygon = (points: V[]): Region => points.map((point, i) => seg(point, points[(i + 1) % points.length]));
 
@@ -13,8 +12,27 @@ const signedArea = (loop: Region): number => loop.reduce((area, edge) => {
   return area + ax * by - ay * bx;
 }, 0);
 
+/** The rails used for the separate overlapping well-frame cell. */
+const stackedRails = (): Region[] => {
+  const w = 21;
+  const off = 42;
+  const long = 72;
+  const bars: Region[] = [];
+  for (const lean of [45, -45]) {
+    const along = [Math.cos(lean * DEG), Math.sin(lean * DEG)];
+    const across = [Math.cos((lean + 90) * DEG), Math.sin((lean + 90) * DEG)];
+    for (const side of [-1, 1]) {
+      const mid: V = [across[0] * off * side, across[1] * off * side];
+      const from: V = [mid[0] - along[0] * long, mid[1] - along[1] * long];
+      const to: V = [mid[0] + along[0] * long, mid[1] + along[1] * long];
+      bars.push(thickSeg(from, to, w));
+    }
+  }
+  return bars;
+};
+
 export const kasaneIgetaBuild = (c: Builder): void => {
-  const beams = igetaBars();
+  const beams = stackedRails();
   const laid = ([x, y]: V, shift: number): V => [1.2 * x, 0.84 * (y + shift)];
   const stacked = [-21, 21].flatMap((shift) =>
     beams.map((beam) => beam.map((edge) => seg(laid(pieceStart(edge), shift), laid(pieceEnd(edge), shift)))));
