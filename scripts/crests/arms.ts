@@ -1,5 +1,6 @@
 // Crests of arms and tools: arrows and the arrow's nock, axes and sickles. The arrows are measured from the crest book of 1892
 // (frame 29) and from public pictures of the crests; the sources are named beside each crest and in docs/provenance.md.
+import { yariChigaiUchishimeBuild } from "./drawn/yari-chigai-uchishime.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { R } from "../construct/geo.ts";
 import { READ, SHINSEN_MONCHO } from "./books.ts";
@@ -178,4 +179,26 @@ export const maruNiChigaiMasakari = defineCrest({
     const inner = c.ring("ring-medium");
     maruMasakariBuild(c, "axe", inner - RING_GAP);
   },
+});
+
+export const yariChigaiUchishime = defineCrest({
+  id: "yari-chigai-uchishime",
+  name: { en: "Crossed spears", ja: "槍違い打ち締め" },
+  reading: "やりちがいうちしめ",
+  romaji: "yari chigai uchishime",
+  frame: "none",
+  motifs: [{ motif: "spear", count: 2, arrangement: "crossed" }],
+  families: [],
+  aliases: ["やりちがひ打メ", "crossed lance", "yari uchishime"],
+  note: {
+    en: "Two mirrored spear forms cross. Two strips of the rear shaft show through the open slot.",
+    ja: "巻きのある槍を左右対称に置きます。手前の細長いすき間に奥の柄が二筋見えます。",
+  },
+  construction: {
+    en: "One curled spear form crosses its mirror. The straight sides taper to two thin ends and the head surrounds a long opening. A round eye sits by the curl. Where the parts cross, a white line parts the front from the back, and two equal strips of the rear shaft show through the open slot between the front rails.",
+    ja: "巻きのある槍を、左右を入れ替えた同じ形と交差させます。直線の脇は二本の細い先へと細まり、頭には長い穴があります。巻きのそばには丸い穴をあけます。交わるところで手前と後ろを白く分け、手前の長いすき間から奥の柄を二筋のぞかせます。",
+  },
+  measured: "Frame 27, in crop pixels. The two printed curl tips differ by about 13 pixels in height. The curls use one mirrored profile, with the break averaging the angles of the two mouths. The eyes are rounded to radius 3.9 pixels. The open slot runs from the parted tips to the rounded crown near (198, 99). The two strips are both 10.5 crop pixels wide, averaged from the printed crossings. One crop pixel corresponds to 0.59 page units.",
+  source: { ...SHINSEN_MONCHO, frame: 27, place: { en: "right page, fourth row, first column from the right: やりちがひ打メ", ja: "右頁、四段目、右から一列目「やりちがひ打メ」" }, read: "2026-12-09", measured: true },
+  build: yariChigaiUchishimeBuild,
 });

@@ -210,6 +210,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `umbrella` about | まっすぐな柄の紙の傘です。閉じて折り目を見せるか、開いて骨を見せて描きます。 | A paper umbrella on a straight handle, drawn closed with its folds or open with its ribs. |
 | term `round-fan` | 団扇 (うちわ) | Round fan |
 | term `round-fan` about | 一枚の丸い紙に柄をつけた団扇です。骨を見せて描き、悪いものを払う願いがこめられます。 | A fan of one round piece of paper on a handle, with ribs showing; a wish to fan away what is bad. |
+| term `war-fan` | 軍配 (ぐんばい) | War fan |
+| term `war-fan` about | 合図に使う固い団扇です。ここでは紐と房をつけて描きます。 | A rigid fan used for signalling, here shown with cords and tassels. |
 | term `kara-uchiwa` | 唐団扇 (からうちわ) | Chinese round fan |
 | term `kara-uchiwa` about | まっすぐな柄の左右に、縁の巻いた同じ形の地紙を置いた団扇です。 | A rigid fan with a straight handle and two matching scroll-edged faces. |
 | term `fan` | 扇 (おうぎ) | Folding fan |
@@ -308,12 +310,16 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `nail-puller` about | 釘を抜く大工道具で、角で立てた正方形に四角い穴をあけた形で表されます。 | A carpenter's tool for drawing nails, shown as a square on its corner with a square hole. |
 | term `knot` | 結び (むすび) | Knot |
 | term `knot` about | ひもを飾りのために結んだ形です。輪と、上と下を交互に通る交わりでできています。 | A cord tied into a decorative knot, with loops and a weave of crossings where it passes over and under itself. |
+| term `spear` | 槍 (やり) | Spear |
+| term `spear` about | 長い柄の武具を、交差する紋の形で表します。 | A long-shafted weapon shown in a crossed heraldic form. |
 | term `axe` | 鉞 (まさかり) | Battle axe |
 | term `axe` about | 長い柄に幅の広い曲がった刃をつけた、武士の斧です。二本を交差させて使います。 | A warrior's axe with a broad curved blade on a long handle, shown as a pair crossed. |
 | term `helmet-horn` | 鍬形 (くわがた) | Helmet horns |
 | term `helmet-horn` about | 武士のかぶとの前に立てる、平たい二本の角の飾りです。両わきが外へ反って先がとがった、器の形に描きます。 | The pair of flat horns that stand up from the front of a warrior's helmet, drawn as a cup whose sides curl out into two points. |
 | term `mountain-path` | 山道 (やまみち) | Mountain path |
 | term `mountain-path` about | 低い山を越える道のように、浅い起伏が続く形です。 | A line of shallow rises and dips, like a path over low hills. |
+| term `mount-fuji` | 富士 (ふじ) | Mount Fuji |
+| term `mount-fuji` about | 高い頂と斜めに広がるすそで表す富士山です。 | Mount Fuji with a high summit and sloping sides. |
 | term `lightning` | 稲妻 (いなずま) | Lightning |
 | term `lightning` about | 雷文のように、まっすぐな線で四角く巻いた渦です。稲妻を表し、稲を実らせる雷を意味します。 | A square spiral like the key-fret thunder pattern, the zigzag of a lightning bolt drawn with straight runs; a sign of the crop-bringing thunder. |
 | term `stream` | 流水 (りゅうすい) | Flowing water |
@@ -487,6 +493,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `shichiyo` | 七曜 (しちよう) | Seven luminaries |
 | family `tsuki` | 月 (つき) | Moon |
 | family `nami` | 波 (なみ) | Wave |
+| family `fuji-yama` | 富士 (ふじ) | Mount Fuji |
 | family `hoshi` | 星 (ほし) | Star |
 | family `yama` | 山 (やま) | Mountain |
 | family `yamagata` | 山形 (やまがた) | Mountain form |
@@ -512,6 +519,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `kutsuwa` | 轡 (くつわ) | Horse bit |
 | family `kuruma` | 車 (くるま) | Wheel |
 | family `kuwagata` | 鍬形 (くわがた) | Helmet horns |
+| family `gunbai` | 軍配 (ぐんばい) | War fan |
 | family `gotoku` | 五徳 (ごとく) | Brazier trivet |
 | family `kotoji` | 琴柱 (ことじ) | Koto bridge |
 | family `koma` | 独楽 (こま) | Spinning top |
@@ -541,6 +549,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `maribasami` | 鞠挟 (まりばさみ) | Ball clamp |
 | family `musubi-bumi` | 結び文 (むすびぶみ) | Folded letter |
 | family `ya` | 矢 (や) | Arrow |
+| family `yari` | 槍 (やり) | Spear |
 | family `yuiwata` | 結綿 (ゆいわた) | Knotted cotton |
 | family `yumi` | 弓 (ゆみ) | Bow |
 | family `ryugo` | 輪鼓 (りゅうご) | String-spun spool (ryūgo) |
@@ -2252,6 +2261,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chidori` construction | 左を向いて飛ぶ、ふっくらした千鳥です。作図の本のとおり、決まった幅のコンパスの円を、前の円に合わせて順に置き、その弧をなぞって輪郭にします。頭、翼、腹は三つの円で、胸から尾までは長い弧一本です。外から描く円は四つあります。頭と翼に接する背のくぼみ、翼の先の下の切れ込み、尾の切れ込み、くちばしの先を通るのどです。くちばしの上の線は、先から、頭の円に接する直線にします。目は白い円、翼の線は二つの円の間に残る白い三日月で、四本の爪は、それぞれ先で交わる二つの円の間の三日月です。 | A plump plover in flight, looking to the left, set out as the drawing manuals do: compass circles of set widths, each placed against the ones before, and the outline inked from their arcs. The head, the wing and the belly are three circles, and one long arc runs down the breast to the tail. Four circles are struck from outside: the saddle of the back, which touches the head and the wing; the bite under the wing tip; the notch of the tail; and the throat, through the point of the beak. The beak's upper edge is ruled from its point to touch the head. The eye is a white disc, the wing's line the white crescent between two circles, and each of the four claws the crescent between two circles that cross at its point. |
 | `chidori` note | この千鳥の作図は、現代の家紋の作図の本にあるコンパスの作図と、同じ手順で描き直したものです。飾りのない千鳥がのっている、著作権の切れた資料が見つかったら、それをもとに作り直します。 | Its construction re-strikes the compass construction shown in a modern crest-drawing manual; it will be rebuilt from a public-domain source when one with a plain plover is found. |
 | `chidori` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の千鳥は、波と組んだ「浪に千鳥」（23コマ、左頁、一段目、右から二列目）だけで、千鳥だけの図はありません。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。 | No cell of its own in the 1892 crest book: the book has the plover only with waves, 浪に千鳥 (frame 23, left page, first row, second column), and no plover alone. Its proportions were measured from present-day pictures (NOTICE.md), not from the book. |
+| `nami-ni-chidori` name | 浪に千鳥 (なみにちどり) | Plovers in waves |
+| `nami-ni-chidori` construction | 上に小さい千鳥を置き、下に大きな二羽を向きを変えて置きます。波頭と内側の巻き、下の長い波を弧で描き、千鳥のまわりと目を白く抜きます。 | Set the small bird at the top and the two larger birds on opposing diagonals. Strike the wave crests, inner curls and shoreward sweeps as separate arcs, then leave white around the birds and their eyes. |
+| `nami-ni-chidori` note | 巻き上がる波の間を千鳥が三羽飛びます。それぞれの向きと姿は紋帳の図に合わせました。 | Three plovers fly among rolling waves. Each bird keeps its pose from the book. |
+| `nami-ni-chidori` source, place | 左頁、一段目、右から二列目「浪に千鳥」 | left page, first row, second column from the right: 浪に千鳥 |
 | `agehacho` name | 揚羽蝶 (あげはちょう) | Swallowtail butterfly |
 | `agehacho` search alias | 上羽てふ | Swallowtail butterfly |
 | `agehacho` construction | 横から見た蝶です。上に手前の前翅を置きます。広い翅に輪のある目玉を三つ入れ、それぞれの下に短い線を一本ずつ引き、翅の下の縁は二本の波形の線にして、その下に頭へ向かう翅脈を七本引きます。左には、目玉が二つある奥の細い前翅がのぞき、その下に線を扇形に並べます。右奥には後翅を置き、上に波打つ尾を二つつけ、曲がった線を四本引きます。触角は、一本を二本線の管にして手前の翅のふちに沿わせ、先を巻きます。もう一本の管は、頭から奥の前翅の下を通して、先を巻きます。下には、丸く盛り上がった頭に輪のある目と巻いた舌を置き、曲がった脚を左に二本、右に二本、葉の形を一つ、後翅の下にかぎを一つ描きます。奥のものから順に重ね、手前のものの周りには白い線を残します。 | The butterfly is seen from the side. The near forewing stands at the top: a broad wing with three ringed eyes, each with a dash below it, and a foot of two scalloped lines, below which seven veins are ruled to the head. The narrower far forewing shows at the left with two ringed eyes and a fan of lines below it, and the hindwing lies behind at the right with two lobed tails above it and four curved ribs. One feeler is a tube of two lines that runs along the near wing's edge and winds into a curl; the other is a tube that runs from the head under the far wing to a curl. Below are the head with its dome, its ringed eye and a curled tongue, two bent legs at the left, two more at the right, a blade, and a hook at the hindwing's foot. Each part is laid from back to front, with a white line round the part in front. |
@@ -2504,6 +2517,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `nami-domoe` name | 波巴 (なみどもえ) | Wave tomoe |
 | `nami-domoe` construction | 三つの幅広い波が外円の中を追いかけます。それぞれの軸に波頭の円を打ち、尾の内側の円に沿って白いすき間を残します。同じ幅の白い線を三本、同心の円弧で尾から波頭まで引きます。肩は接する二本の弧で小さい円へつなぎ、その円に波頭の巻きを三つ置きます。波全体を三分の一回転ずつ回して置きます。 | Three broad waves chase each other round the rim. Strike each crown on its spoke and leave a paper channel on the inner tail circle. Three equal-width paper lines follow concentric arcs from tail to crown. Two tangent arcs ease each shoulder into a smaller circle holding three foam curls. Turn the whole wave by one third and two thirds of a circle. |
 | `nami-domoe` source, place | 左頁、四段目、右から一列目「浪ともゑ」（寸法を測り、コンパスと定規で描いたもの） | left page, fourth row, first column from the right: 浪ともゑ (measured and drawn with compass and ruler) |
+| `fuji-no-yama` name | 富士の山 (ふじのやま) | Mount Fuji |
+| `fuji-no-yama` construction | 左右対称の丸い頂を斜面の間に打ち、両側に同じ形の白い筋を抜きます。山は塗り、右へ伸びる霞三本と下の巻きの二つのふくらみの間を白く残します。 | Strike a symmetric dome above the two slopes and cut its sides as matching white channels. Fill the enclosed mountain and keep the open mist gaps between the three rightward wisps and the two lobes of the lower curl. |
+| `fuji-no-yama` note | 丸い頂の両側に肩があります。右の三本の巻きとすそのＳ字で霞を描きます。 | A round summit rises above two shoulders. Three hooked wisps and an open S-shaped curl form the mist. |
+| `fuji-no-yama` source, place | 右頁、二段目、右から二列目「ふじの山」 | right page, second row, second column from the right: ふじの山 |
 | `mitsu-boshi` name | 三つ星 (みつぼし) | Three stars |
 | `mitsu-boshi` construction | 同じ大きさの円を三つ、品の字に並べます（上に一つ、下に二つ）。どの円も、ほかの二つとふれ合います。中心は、ひとつの円周上に、コンパスを同じ幅のまま12時から時計回りに進めて印をつけた六つの点のうち、一つおきの三点です。円の半径は、その三点のうち二点の間の長さの半分なので、どの二つの円も一点で接し、三つとも外円に届きます。 | Three discs of one size set like the character 品, one above two, each touching the other two: their centres are alternate points of a circle, the compass stepped round it from the top, and each disc's radius is half the distance between two of those points, so each pair touches at one point and all three reach the outer circle. |
 | `mitsu-boshi` source, place | 左頁、二段目、右から四列目「三ッほし」（寸法を測り、コンパスと定規で描いたもの） | left page, second row, fourth column counted from the right: 三ッほし (measured, and drawn with compass and ruler) |
@@ -2961,6 +2978,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hosowa-ni-hoshitsuki-mitsu-kuwagata` name | 細輪に星付き三つ鍬形 (ほそわにほしつきみつくわがた) | Three starred helmet horns in a thin ring |
 | `hosowa-ni-hoshitsuki-mitsu-kuwagata` construction | 幅の広い鍬形と内側の丸い形を弧で引きます。内側の形と丸い星のまわりに細い白筋を残します。鍬形を三分の一回転ずつ二度回し、となりの先を合わせます。外側に細輪を打ちます。 | Strike the arcs of the broad horn and its rounded panel. Leave a narrow white clearance around the panel and its round star. Turn the horn twice by a third of a turn so its points meet the other horns. Add the thin enclosing ring. |
 | `hosowa-ni-hoshitsuki-mitsu-kuwagata` source, place | 右頁、三段目、右から一列目「細ワニほし付三ッくわがた」 | right page, third row, first column from the right: 細ワニほし付三ッくわがた |
+| `gunbai-uchiwa` name | 軍配団扇 (ぐんばいうちわ) | War fan |
+| `gunbai-uchiwa` construction | 扇の左右が、両端の飾りを結ぶ斜めの線をはさんで巻いています。左右の外側と内側の弧は、それぞれ紋帳の線を測って引きます。輪になった紐は扇の後ろを通り、間には七つの穴を結ぶ紐と、斜めに長く走る二本の紐があります。二重線で囲まれた帯は塗り、帯の間は白く抜きます。右上と下の房は、別々の形を残しています。 | Two lobes of the fan blade curve around the diagonal joining the two end tabs. Each lobe uses the curved edges read from its own side of the print. The cord loops pass behind the lobes, and two long diagonal runs cross the seven-eyelet lacing. The outlined bands are filled and the openings between the bands stay white. Tassels at the upper right and bottom retain their differently shaped heads. |
+| `gunbai-uchiwa` note | 巻いた二枚の間に七つの穴があり、紐が交差します。輪になった紐と形の異なる二つの房は、白く抜いて描き分けます。 | Two curved blades frame seven eyelets and crossed laces. The cutouts keep the loops and the two tassels distinct. |
+| `gunbai-uchiwa` source, place | 右頁、四段目、右から一列目「ぐんばいうちは」 | right page, fourth row, first column from the right: ぐんばいうちは |
 | `gotoku` name | 五徳 (ごとく) | Brazier trivet |
 | `gotoku` construction | 丸い縁から、先のかぎ形に曲がった三本の支えが内側に出ます。 | Three hooked rests point inward from a circular wall. |
 | `gotoku` source, place | 左頁、二段目、右から二列目「五とく」 | left page, second row, second column from the right: 五とく |
@@ -3038,6 +3059,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `suhama` construction | 砂州（すなす）のように、上に丸いふくらみを一つ、その下に丸いふくらみを二つ並べます。円は三つ。中心の29.6上の点を中心にした半径66.3の円と、中心から左右に48、下に18.6の二点を中心にした半径44.5の円です。上のふくらみの頂と、下のふくらみの外側は外円の上に置きます。輪郭は、上のふくらみを回り、下の二つの円と交わる点から、それぞれの下のふくらみの外側を回って、二本の直線で、二つの間のせまいすき間の小さな屋根へ入ります。 | A round lobe above two round lobes side by side, as a sandbar is drawn. Three circles are struck: 66.3 about a point 29.6 above the centre, and 44.5 about the two points 48 either side of the centre and 18.6 below it; the top of the big lobe and the outsides of the lower lobes stand on the outer circle. The outline runs over the big lobe to where the lower circles cross it, round the outside of each lower lobe, and in along two ruled lines to a little roof over the narrow slit between them. |
 | `suhama` source, place | 左頁、一段目の三列目「丸にすはま」、輪の中の同じ三つの丸（輪をのぞいて寸法を測り、コンパスと定規で描いたもの） | left page, first row, third column: 丸にすはま, the same three lobes in a ring (measured without the ring, and drawn with compass and ruler) |
 | `suhama` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の三つの丸の州浜は、輪に入った「丸にすはま」（45コマ、左頁、一段目、右から三列目。このパッケージの「丸に州浜」）だけで、ほかの州浜の図は別の形です。この紋は、その図の州浜を輪なしで描いたものです。 | No cell of its own in the 1892 crest book: the book prints the three-lobed sandbar tray only in a ring, 丸にすはま (frame 45, left page, first row, third column from the right), the package's maru-ni-suhama; its other sandbar trays are other forms. This is that cell's tray without the ring. |
+| `hana-suhama` name | 花州浜 (はなすはま) | Flower sandbar tray |
+| `hana-suhama` construction | 上の花びらの片側を左右に写し、五等分して回し、切れ込みの奥を丸くします。紋帳では細い輪に花びらの先が触れますが、ここでは中輪の内側に白いすき間を残します。 | Reflect the upper lobe's half-profile and turn it in fifths, rounding the ends of the five open cuts. The book's thin rim touches several points, so fit the tips inside the package's medium ring and its white clearance. |
+| `hana-suhama` note | 先がとがった五枚の間を丸く抜きます。中輪と花びらの先の間に白いすき間を残します。 | Five pointed lobes leave five round-ended cuts. The package's medium ring leaves a white gap at the tips. |
+| `hana-suhama` source, place | 左頁、三段目、右から三列目「花すはま」 | left page, third row, third column from the right: 花すはま |
 | `hanagata-suhama` name | 花形州浜 (はながたすはま) | Flower-shaped sandbar tray |
 | `hanagata-suhama` construction | 丸いふくらみのある形を三つ、墨を入れた中心のまわりで合わせます。それぞれ真ん中を大きく、両脇を小さくします。 | Three rounded crowns meet around a filled centre. Each crown has a large middle lobe and two smaller shoulders. |
 | `hanagata-suhama` source, place | 左頁、二段目、右から三列目「花がたすは濱」 | left page, second row, third column from the right: 花がたすは濱 |
@@ -3192,6 +3217,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hokake-bune` name | 帆掛け船 (ほかけぶね) | Ship under sail |
 | `hokake-bune` construction | 三日月形の船体に、中央のマストと、幅より少し丈の高い帆を立て、帆に三本の継ぎ目を白く抜きます。 | A crescent hull, a mast on its middle, and a square sail a little taller than it is wide, cut across by three seams. |
 | `hokake-bune` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の二つの舟（32コマ、左頁、三段目と四段目、右から三列目「ふね」「おち□舟」）には、四角い帆も、帆の縫い目も、輪もありません。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: its two boats, frame 32, left page, third and fourth rows, third column (ふね and おち□舟), have no square sail, no seams and no ring. Its proportions are not recorded as measured from the book. |
+| `fune` name | 舟 (ふね) | Boat |
+| `fune` construction | 帆柱をまっすぐに立て、船体と綱は紋帳の左右を平均して描きます。綱の間は白く残し、船体に弧の継ぎ目と六対の縫い目を抜きます。 | Set the mast upright and use the mean of the two sides for the hull and stays. Leave the space between the stays open and cut a curved seam and six paired stitches in the hull. |
+| `fune` note | 弧を描く船体の中央に一本の帆柱が立ちます。甲板に沿って左右に同じ白い縫い目を並べます。 | A single mast rises above a curved hull. Paired white stitches follow the deck. |
+| `fune` source, place | 左頁、三段目、右から三列目。ふで始まる名の舟 | left page, third row, third column from the right: boat with a caption beginning ふ |
 | `fundo` name | 分銅 (ふんどう) | Scale weight |
 | `fundo` construction | 秤（はかり）の分銅を横から見た形です。中心の円（半径96）から、左右に一つずつ丸い欠けを取ります。欠けは、中心から左右に65離れた二つの点を中心にした、半径32の円です。円は円盤の縁から少しはみ出すので、欠けごとに先が二つとがります。右の欠けを先に作図し、左はその場で作図します。 | A disc with a round bite taken from each side, the shape of a balance weight seen from the side. A circle of 96 about the centre, and two circles of 32 about the two points 65 either side of the centre on the level line; the bites are cut where they pass the disc's edge, so each leaves two sharp points. The right bite is struck first, the left one where it stands. |
 | `fundo` source, place | 左頁、四段目、右から四列目「ふんどう」（寸法を測り、コンパスと定規で描いたもの） | left page, fourth row, fourth column counted from the right: ふんどう (measured, and drawn with compass and ruler) |
@@ -3367,6 +3396,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-ken-ya` name | 三つ剣矢 (みつけんや) | Three sword arrows |
 | `mitsu-ken-ya` construction | 小さな円のまわりに三本の矢羽と三つの剣を交互に置きます。羽は直線で囲み、外へ向かって上がる白い線を二か所に入れます。 | Three feathered shafts meet three flared blades around a small disc. Between two blades, an arrow's ruled vanes reach out with two groups of rising white lines. |
 | `mitsu-ken-ya` source, place | 左頁、一段目、右から三列目「三ッけん矢」 | left page, first row, third column from the right: 三ッけん矢 |
+| `yari-chigai-uchishime` name | 槍違い打ち締め (やりちがいうちしめ) | Crossed spears |
+| `yari-chigai-uchishime` construction | 巻きのある槍を、左右を入れ替えた同じ形と交差させます。直線の脇は二本の細い先へと細まり、頭には長い穴があります。巻きのそばには丸い穴をあけます。交わるところで手前と後ろを白く分け、手前の長いすき間から奥の柄を二筋のぞかせます。 | One curled spear form crosses its mirror. The straight sides taper to two thin ends and the head surrounds a long opening. A round eye sits by the curl. Where the parts cross, a white line parts the front from the back, and two equal strips of the rear shaft show through the open slot between the front rails. |
+| `yari-chigai-uchishime` note | 巻きのある槍を左右対称に置きます。手前の細長いすき間に奥の柄が二筋見えます。 | Two mirrored spear forms cross. Two strips of the rear shaft show through the open slot. |
+| `yari-chigai-uchishime` source, place | 右頁、四段目、右から一列目「やりちがひ打メ」 | right page, fourth row, first column from the right: やりちがひ打メ |
 | `yuiwata` name | 結綿 (ゆいわた) | Knotted cotton |
 | `yuiwata` construction | 三本の横の結び筋の上に、五つの綿のふくらみを扇状に広げます。下には短い五つの端が垂れ、白い弧がそれぞれのふくらみを分けます。 | Five folds fan out above three transverse ties. Five shorter ends droop below them. White arcs divide the folds. |
 | `yuiwata` source, place | 右頁、三段目、右から一列目「ゆひワた」 | right page, third row, first column from the right: ゆひワた |

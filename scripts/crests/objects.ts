@@ -3,6 +3,7 @@ import { RING_GAP } from "../construct/builder.ts";
 import { READ, SHINSEN_MONCHO } from "./books.ts";
 import { CX, Path, R, ngonPoints, poly } from "../construct/geo.ts";
 import { asanohaBuild, fanBuild, katabamiBuild, mikazukiBuild, wheelBuild as genjiWheel, yotsumeBuild } from "./drawn/plain.ts";
+import { funeBuild } from "./drawn/fune.ts";
 import { shippoBuild } from "./drawn/shippo.ts";
 import { gohonOgiBuild, uchiwaBuild } from "./drawn/fans.ts";
 import { mokkoBuild } from "./drawn/leafy.ts";
@@ -665,4 +666,26 @@ export const maruNiTakaraMusubi = defineCrest({
   measured: "The cell has six rounded outer turns, with broader loops on the left and right and nine intersections at the centre. The outside knot spans about 247 on a circle about 307 wide in the source.",
   source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "left page, second row, first column from the right: 丸に宝むすび", ja: "左頁、二段目、右から一列目「丸に宝むすび」" }, read: "2026-11-28", measured: true },
   build: maruNiTakaraMusubiBuild,
+});
+
+export const fune = defineCrest({
+  id: "fune",
+  name: { en: "Boat", ja: "舟" },
+  reading: "ふね",
+  romaji: "fune",
+  frame: "none",
+  motifs: [{ motif: "ship", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["船", "boat with mast"],
+  note: {
+    en: "A single mast rises above a curved hull. Paired white stitches follow the deck.",
+    ja: "弧を描く船体の中央に一本の帆柱が立ちます。甲板に沿って左右に同じ白い縫い目を並べます。",
+  },
+  construction: {
+    en: "Set the mast upright and use the mean of the two sides for the hull and stays. Leave the space between the stays open and cut a curved seam and six paired stitches in the hull.",
+    ja: "帆柱をまっすぐに立て、船体と綱は紋帳の左右を平均して描きます。綱の間は白く残し、船体に弧の継ぎ目と六対の縫い目を抜きます。",
+  },
+  measured: "From frame 32 in crop pixels: the raised ends are about 306 pixels apart, and about 117 pixels above the keel. The mast stands midway between them after shifting by a few pixels. Twelve stitch marks are paired across its axis and the seams follow the measured hull. The scale is 0.60 page units per pixel.",
+  source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "left page, third row, third column from the right: boat with a caption beginning ふ", ja: "左頁、三段目、右から三列目。ふで始まる名の舟" }, read: "2026-12-09", measured: true },
+  build: funeBuild,
 });
