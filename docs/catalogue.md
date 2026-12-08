@@ -1,6 +1,6 @@
 # The catalogue
 
-1048 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1049 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -389,6 +389,7 @@
 | 30 | `oda-mokko` | 織田木瓜 | Oda quince | mokko | form | mokko | plum ×5 | 3925 |
 | 158 | `uri` | 瓜 | Melon | mokko | form | mokko | plum ×5 | 4001 |
 | 162 | `mitsu-uri` | 三つ瓜 | Three melons | mokko | count | none | quince-lobes ×3 | 2492 |
+| 1051 | `maru-ni-neji-mokko` | 丸に捻じ木瓜 | Twisted quince whirl in a circle | mokko | count | ring-thin | quince-lobes ×5 | 1972 |
 | 1050 | `neji-mokko` | 捻じ木瓜 | Twisted quince blossom | mokko | count | none | quince-lobes ×5, karahana ×1 | 4852 |
 | 1044 | `ota-mokko` | 太田木瓜 | Ōta quince | mokko | count | none | quince-lobes ×5, karahana ×1 | 4626 |
 | 155 | `iori-mokko` | 庵木瓜 | Quince blossom in a hut | mokko | frame | iori | quince-lobes ×4, karahana ×1 | 3118 |

@@ -3805,7 +3805,10 @@
       ]
     },
     "28-R-4-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-neji-mokko"
+      ]
     },
     "28-L-1-1": {
       "status": "drawn",
@@ -6716,8 +6719,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 911,
-      "missing": 306,
+      "drawn": 912,
+      "missing": 305,
       "held": 79
     },
     "frames": {
@@ -6861,8 +6864,8 @@
       },
       "28": {
         "cells": 32,
-        "drawn": 28,
-        "missing": 3,
+        "drawn": 29,
+        "missing": 2,
         "held": 1
       },
       "29": {
@@ -7241,8 +7244,8 @@
       },
       "28R": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 2,
+        "drawn": 14,
+        "missing": 1,
         "held": 1
       },
       "28L": {

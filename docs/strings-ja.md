@@ -1794,6 +1794,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-uri` name | 三つ瓜 (みつうり) | Three melons |
 | `mitsu-uri` construction | 外円に沿って三つの幅広い裂片を並べ、うち一つを上に置きます。各裂片の内側には巻いた帯と三つの丸い先端を持つ小さな花びらを置き、花びらは円い中心を共有します。 | Three broad lobes on the compass circle, with one at the top. A curled band and a small three-tipped petal sit inside each lobe. The petals share a round heart. |
 | `mitsu-uri` source, place | 右頁、二段目、右から四列目「三ッ瓜」 | right page, second row, fourth column from the right: 三ッ瓜 |
+| `maru-ni-neji-mokko` name | 丸に捻じ木瓜 (まるにねじもっこう) | Twisted quince whirl in a circle |
+| `maru-ni-neji-mokko` construction | 紋帳の輪は直径約304画素、幅約10画素なので、半径96単位、幅6.2単位とします。五つのふくらみは中心から約125〜140画素まで届くので、1画素を0.64単位とし、等間隔に並べて真ん中を白くあけます。 | The printed ring is about 304 pixels across with a band about 10 pixels wide, set here to a 96-unit radius and 6.2-unit width. The five printed reaches range from about 125 to 140 pixels, so the lobes repeat by exact fifths at 0.64 units per pixel and leave the centre open. |
+| `maru-ni-neji-mokko` note | ふくらみの片側に先の巻いた帯が沿います。五組を等間隔に置き、真ん中に小さなすき間を残します。 | Each lobe has a hooked band along one edge. Five equal turns leave the small centre open. |
+| `maru-ni-neji-mokko` source, place | 右頁、四段目、右から四列目、丸ニねぢうり | right page, fourth row, fourth column from the right, 丸ニねぢうり |
 | `neji-mokko` name | 捻じ木瓜 (ねじもっこう) | Twisted quince blossom |
 | `neji-mokko` construction | 28コマの図から、外側のつなぎ目は中心から約119画素、巻いた帯は約93画素、内側の花びらは約79画素と測りました。1画素を0.62単位とし、外側のふくらみ、帯、花びらを72度ずつ回し、外側のふくらみの間を約2単位白く抜きます。 | The frame 28 cell gives outer joins at about 119 pixels, the curled bands at about 93 and the inner petals at about 79. The five lobes, bands and petals turn at equal 72-degree intervals, with 0.62 units to a pixel and about 2 units of white between the outer lobes. |
 | `neji-mokko` note | 五つの大きなふくらみが花を囲んで回ります。巻いた帯と細い切れ込みも、同じ角度で並べます。 | Five broad lobes turn around a flower. The curved bands and the small slits repeat with the lobes. |

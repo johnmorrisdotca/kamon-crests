@@ -4627,6 +4627,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 29 guides, 7 shapes, 55 steps.
 
+## Twisted quince whirl in a circle · 丸に捻じ木瓜 (`maru-ni-neji-mokko`)
+
+The printed ring is about 304 pixels across with a band about 10 pixels wide, set here to a 96-unit radius and 6.2-unit width. The five printed reaches range from about 125 to 140 pixels, so the lobes repeat by exact fifths at 0.64 units per pixel and leave the centre open.
+
+紋帳の輪は直径約304画素、幅約10画素なので、半径96単位、幅6.2単位とします。五つのふくらみは中心から約125〜140画素まで届くので、1画素を0.64単位とし、等間隔に並べて真ん中を白くあけます。
+
+Note: Each lobe has a hooked band along one edge. Five equal turns leave the small centre open. (ふくらみの片側に先の巻いた帯が沿います。五組を等間隔に置き、真ん中に小さなすき間を残します。)
+
+Measured: Frame 28 gives the two rim radii and the three stations (foot, shoulder and tip) of one averaged lobe. Its arcs have radii of 68, 61 and 59 pixels; the 8-pixel band leaves one 3.5-pixel seam along the inside arc and the centre is opened to a 7-pixel radius.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 28, right page, fourth row, fourth column from the right, 丸ニねぢうり (右頁、四段目、右から四列目、丸ニねぢうり); public domain (保護期間満了); read 2026-12-09.
+
+10 guides, 6 shapes, 26 steps.
+
 ## Twisted quince blossom · 捻じ木瓜 (`neji-mokko`)
 
 The frame 28 cell gives outer joins at about 119 pixels, the curled bands at about 93 and the inner petals at about 79. The five lobes, bands and petals turn at equal 72-degree intervals, with 0.62 units to a pixel and about 2 units of white between the outer lobes.

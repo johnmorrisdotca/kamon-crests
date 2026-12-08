@@ -734,7 +734,7 @@
   {"frame": 28, "page": "R", "row": 4, "col": 1, "label": "けん瓜", "name": "剣瓜", "reading": "けんうり", "family": "木瓜", "labelConfidence": "sure", "ourId": "ken-uri"},
   {"frame": 28, "page": "R", "row": 4, "col": 2, "label": "うり", "name": "木瓜", "reading": "もっこう", "family": "木瓜", "labelConfidence": "likely", "ourId": "uri"},
   {"frame": 28, "page": "R", "row": 4, "col": 3, "label": "うりニあげは蝶", "name": "木瓜に上げ羽蝶", "reading": "もっこうにあげはちょう", "family": "木瓜", "labelConfidence": "sure", "ourId": "mokko-ni-agehacho"},
-  {"frame": 28, "page": "R", "row": 4, "col": 4, "label": "丸ニねぢうり", "name": "丸に捻じ木瓜", "reading": "まるにねじもっこう", "family": "木瓜", "labelConfidence": "likely", "ourId": null},
+  {"frame": 28, "page": "R", "row": 4, "col": 4, "label": "丸ニねぢうり", "name": "丸に捻じ木瓜", "reading": "まるにねじもっこう", "family": "木瓜", "labelConfidence": "likely", "ourId": "maru-ni-neji-mokko"},
   {"frame": 28, "page": "L", "row": 1, "col": 1, "label": "三ッワリくるす", "name": "三つ割りクルス", "reading": "みつわりくるす", "family": "十字", "labelConfidence": "sure", "ourId": "mitsuwari-kurusu"},
   {"frame": 28, "page": "L", "row": 1, "col": 2, "label": "山かた", "name": "山形", "reading": "やまがた", "family": "山形", "labelConfidence": "sure", "ourId": "yamagata"},
   {"frame": 28, "page": "L", "row": 1, "col": 3, "label": "三ッ組合山がた", "name": "三つ組合せ山形", "reading": "みつくみあわせやまがた", "family": "山形", "labelConfidence": "sure", "ourId": "mitsu-kumiawase-yamagata"},

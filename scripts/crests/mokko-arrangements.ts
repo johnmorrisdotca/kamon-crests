@@ -1,5 +1,5 @@
 import { tsuruMokkoBuild } from "./drawn/mokko-arrangements.ts";
-import { nejiMokkoBuild } from "./drawn/mokko-whirls.ts";
+import { maruNiNejiMokkoBuild, nejiMokkoBuild } from "./drawn/mokko-whirls.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
@@ -21,6 +21,25 @@ export const nejiMokko = defineCrest({
   note: { en: "Five broad lobes turn around a flower. The curved bands and the small slits repeat with the lobes.", ja: "五つの大きなふくらみが花を囲んで回ります。巻いた帯と細い切れ込みも、同じ角度で並べます。" },
   source: { ...SHINSEN_MONCHO, frame: 28, place: { en: "right page, first row, third column from the right, 捻ぢ瓜", ja: "右頁、一段目、右から三列目、捻ぢ瓜" }, read: "2026-12-09", measured: true },
   build: nejiMokkoBuild,
+});
+
+export const maruNiNejiMokko = defineCrest({
+  id: "maru-ni-neji-mokko",
+  name: { en: "Twisted quince whirl in a circle", ja: "丸に捻じ木瓜" },
+  reading: "まるにねじもっこう",
+  romaji: "maru ni neji mokkō",
+  frame: "ring-thin",
+  motifs: [{ motif: "quince-lobes", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["丸ニねぢうり", "丸にねじ瓜", "まるにねじうり"],
+  construction: {
+    en: "The printed ring is about 304 pixels across with a band about 10 pixels wide, set here to a 96-unit radius and 6.2-unit width. The five printed reaches range from about 125 to 140 pixels, so the lobes repeat by exact fifths at 0.64 units per pixel and leave the centre open.",
+    ja: "紋帳の輪は直径約304画素、幅約10画素なので、半径96単位、幅6.2単位とします。五つのふくらみは中心から約125〜140画素まで届くので、1画素を0.64単位とし、等間隔に並べて真ん中を白くあけます。",
+  },
+  measured: "Frame 28 gives the two rim radii and the three stations (foot, shoulder and tip) of one averaged lobe. Its arcs have radii of 68, 61 and 59 pixels; the 8-pixel band leaves one 3.5-pixel seam along the inside arc and the centre is opened to a 7-pixel radius.",
+  note: { en: "Each lobe has a hooked band along one edge. Five equal turns leave the small centre open.", ja: "ふくらみの片側に先の巻いた帯が沿います。五組を等間隔に置き、真ん中に小さなすき間を残します。" },
+  source: { ...SHINSEN_MONCHO, frame: 28, place: { en: "right page, fourth row, fourth column from the right, 丸ニねぢうり", ja: "右頁、四段目、右から四列目、丸ニねぢうり" }, read: "2026-12-09", measured: true },
+  build: maruNiNejiMokkoBuild,
 });
 
 export const tsuruMokko = defineCrest({

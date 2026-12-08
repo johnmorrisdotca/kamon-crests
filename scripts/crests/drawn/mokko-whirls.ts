@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { arcA, bowedArc, carve, DEG, disc, onCircle, pieceEnd, pieceStart, reversedRun, rotated, seg, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
+import { angleOf, arcA, arcTo, bowedArc, carve, circleThrough, DEG, disc, onCircle, pieceEnd, pieceStart, reversedRun, rotated, seg, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Piece, Region, V } from "../../construct/compass.ts";
 
 const CENTRE: V = [0, 0];
@@ -49,4 +49,30 @@ export const nejiMokkoBuild = (c: Builder): void => {
   const petals = carve([petal], [rib, disc(CENTRE, 23)]).map(reversedRun);
   for (const turn of fifths) c.fill("karahana", toPath(petals, { k, turn }), "evenodd");
   c.fill("karahana", toPath([reversedRun(disc(CENTRE, 20))], { k }));
+};
+
+/** Frame 28 R r4c4: the body is a whirl of five sweeping lobes with curled ends. */
+export const maruNiNejiMokkoBuild = (c: Builder): void => {
+  c.precision(3);
+  c.ring("ring-thin", 96, 6.2);
+  const k = 0.64;
+  const shoulder: V = [-61, 74];
+  const tip: V = [46, 108];
+  const foot: V = [-2, 4];
+  const lower = circleThrough(foot, shoulder, 68, [7, 68]);
+  const upper = circleThrough(shoulder, tip, 61, [0, 68]);
+  const inside = circleThrough(tip, foot, 59, [35, 50]);
+  const lobe = [
+    arcTo(lower, foot, shoulder, false),
+    arcTo(upper, shoulder, tip, false),
+    arcTo(inside, tip, foot, true),
+  ];
+  const start = angleOf(inside.c, tip) - 5 * DEG;
+  const end = angleOf(inside.c, foot) + 2 * Math.PI;
+  const bandRadius = inside.r - 7.5;
+  const band = thickArc(inside.c, bandRadius, 8, start, end);
+  const hook = disc(onCircle(inside.c, bandRadius, start), 4);
+  const white = disc(CENTRE, 7);
+  const ink = [...carve([lobe], [white]), ...carve([band, hook], [white])].map(reversedRun);
+  for (const turn of fifths) c.fill("quince-lobes", toPath(ink, { k, turn }), "evenodd");
 };
