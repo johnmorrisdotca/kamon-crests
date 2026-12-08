@@ -3336,7 +3336,10 @@
       "status": "missing"
     },
     "25-R-4-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "ha-tsuki-mitsu-ume"
+      ]
     },
     "25-R-4-2": {
       "status": "drawn",
@@ -6835,8 +6838,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 951,
-      "missing": 272,
+      "drawn": 952,
+      "missing": 271,
       "held": 73
     },
     "frames": {
@@ -6962,8 +6965,8 @@
       },
       "25": {
         "cells": 32,
-        "drawn": 23,
-        "missing": 8,
+        "drawn": 24,
+        "missing": 7,
         "held": 1
       },
       "26": {
@@ -7324,8 +7327,8 @@
       },
       "25R": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 6,
+        "drawn": 10,
+        "missing": 5,
         "held": 1
       },
       "25L": {

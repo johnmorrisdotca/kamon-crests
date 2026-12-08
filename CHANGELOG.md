@@ -30,6 +30,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **葉付き三つ梅 (`ha-tsuki-mitsu-ume`).** Three plum blossoms with serrated leaves from frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、ぎざぎざの葉を添えた梅の花三つを描きました。
+
 - **裏捻じ梅 (`ura-neji-ume`).** Five loop petals spiral around a hooked calyx from frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、曲がったがくを輪の花びら五枚で囲む紋を描きました。
 
 - **三つ割り梅 (`mitsu-wari-ume`).** Three cut blossoms around an open centre from frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、三つの梅を円の縁に置き、中央を空けた紋を描きました。

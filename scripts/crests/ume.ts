@@ -11,6 +11,7 @@ import { nozokiMukoUmeBuild } from "./drawn/nozoki-muko-ume.ts";
 import { goyoUmeBuild } from "./drawn/goyo-ume.ts";
 import { mitsuWariUmeBuild } from "./drawn/mitsu-wari-ume.ts";
 import { uraNejiUmeBuild } from "./drawn/ura-neji-ume.ts";
+import { haTsukiMitsuUmeBuild } from "./drawn/ha-tsuki-mitsu-ume.ts";
 
 export const yaeUme = defineCrest({
   id: "yae-ume",
@@ -188,6 +189,31 @@ export const uraNejiUme = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, second row, second column from the right: うら捻ぢむめ", ja: "右頁、二段目、右から二列目「うら捻ぢむめ」" }, read: "2026-12-09", measured: true },
   build(c) {
     uraNejiUmeBuild(c);
+  },
+});
+
+export const haTsukiMitsuUme = defineCrest({
+  id: "ha-tsuki-mitsu-ume",
+  name: { en: "Three leafy plum blossoms", ja: "葉付き三つ梅" },
+  reading: "はつきみつうめ",
+  romaji: "ha tsuki mitsu ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["葉つき三ッむめ", "葉つき三つ梅"],
+  searchAliases: [{ en: "ha tsuki mitsu yokomi ume", ja: "葉付き三つ横見梅" }, { en: "three leafy side-facing plum blossoms", ja: "はつきみつよこみうめ" }],
+  construction: {
+    en: "Three blossoms face into an open centre. Each has a divided fan, a pair of rounded side petals and two serrated leaves.",
+    ja: "三つの花を内向きに並べ、中央を空けます。それぞれに二つに分かれた扇形の花びら、丸い花びら一対、ぎざぎざの葉二枚を置きます。",
+  },
+  note: {
+    en: "Mirror the leaves and the petals of the upper blossom. Turn the whole flower at 120° intervals and leave paper where neighbouring leaves approach.",
+    ja: "上の花の葉と花びらを左右対称にします。花全体を120度ずつ回し、隣り合う葉の間に白いすき間を残します。",
+  },
+  measured: "The book cell gives the top blossom and its left leaf at .59 units per print pixel, from a centre near (174, 166) in the crop. The calyx is about 36 units wide, the left leaf reaches about 76 units sideways, and the seven pale rays and serrations follow the cell. Draw the other two blossoms from the upper one.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, fourth row, first column from the right: 葉つき三ッむめ", ja: "右頁、四段目、右から一列目「葉つき三ッむめ」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    haTsukiMitsuUmeBuild(c);
   },
 });
 

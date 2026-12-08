@@ -468,6 +468,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 35 guides, 16 shapes, 61 steps.
 
+## Three leafy plum blossoms · 葉付き三つ梅 (`ha-tsuki-mitsu-ume`)
+
+Three blossoms face into an open centre. Each has a divided fan, a pair of rounded side petals and two serrated leaves.
+
+三つの花を内向きに並べ、中央を空けます。それぞれに二つに分かれた扇形の花びら、丸い花びら一対、ぎざぎざの葉二枚を置きます。
+
+Note: Mirror the leaves and the petals of the upper blossom. Turn the whole flower at 120° intervals and leave paper where neighbouring leaves approach. (上の花の葉と花びらを左右対称にします。花全体を120度ずつ回し、隣り合う葉の間に白いすき間を残します。)
+
+Measured: The book cell gives the top blossom and its left leaf at .59 units per print pixel, from a centre near (174, 166) in the crop. The calyx is about 36 units wide, the left leaf reaches about 76 units sideways, and the seven pale rays and serrations follow the cell. Draw the other two blossoms from the upper one.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, fourth row, first column from the right: 葉つき三ッむめ (右頁、四段目、右から一列目「葉つき三ッむめ」); public domain (保護期間満了); read 2026-12-09.
+
+89 guides, 18 shapes, 149 steps.
+
 ## Three cut plum blossoms · 三つ割り梅 (`mitsu-wari-ume`)
 
 Three cut blossoms meet along one circular edge. Each has a half-heart and three rays, and the three middle petals face the open centre.
