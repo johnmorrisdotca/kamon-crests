@@ -257,6 +257,39 @@ export const andoFujiBuild = (c: Builder): void => {
   c.fill("wisteria", toPath(right.map(flip), { k }), "evenodd");
 };
 
+/** The two inward-facing flowers and four bowed branches of 藤花菱. */
+export const fujiHanabishiBuild = (c: Builder): void => {
+  c.precision(3);
+  const k = 0.60;
+  const tip: V = [0, 135];
+  const side: V = [153, 0];
+  const outside: V = [25, tip[1] * (1 - 25 / side[0])];
+  const outer: Region = [seg(outside, side), bow(side, [20, 110], 13), seg([20, 110], outside)];
+  const innerTip: V = [147, 0];
+  const inner: Region = [bow([19, 106], innerTip, -19), bow(innerTip, [14, 105], 24), seg([14, 105], [19, 106])];
+  const vine = [outer, inner];
+  const leftJoin: V = [-outside[0], outside[1]];
+  const capEdge = bow(outside, leftJoin, 7);
+  const cap: Region = [seg(tip, outside), capEdge, seg(leftJoin, tip)];
+  const bloomRight: Region = [
+    bow([0, 108], [16, 106], -2),
+    bow([16, 106], [44, 51], -13),
+    bow([44, 51], [25, 24], 15),
+  ];
+  const bloom = [...bloomRight, bow([25, 24], [-25, 24], 20.5), ...reversedRun(bloomRight.map(mirrored))];
+  const slit: Region = [seg([-4.5, 114], [-4.5, 61]), arcA([0, 61], 4.5, Math.PI, 2 * Math.PI), seg([4.5, 61], [4.5, 114]), seg([4.5, 114], [-4.5, 114])];
+  const capGap = capEdge.t === "A" ? thickArc(capEdge.c, capEdge.r, 7, capEdge.a0, capEdge.a1) : [];
+  const petals = carve([bloom], [slit, capGap]).map(reversedRun);
+  c.guideCircle(C0, 96);
+  c.guideCircle(C0, side[0] * k);
+  c.guideCircle(C0, tip[1] * k);
+  c.guideSpokes(4, 0, 96);
+  const placing = { k };
+  const flip = (loop: Region) => reversedRun(loop.map(mirrored));
+  c.fill("wisteria", toPath([cap, ...petals, ...vine, ...vine.map(flip)], placing), "evenodd");
+  c.fill("wisteria", toPath([cap, ...petals, ...vine, ...vine.map(flip)].map((loop) => loop.map((edge) => rotated(edge, Math.PI))), placing), "evenodd");
+};
+
 /** Two hanging sprays surround the flared bridge and crown of the Shibata crest. */
 export const shibataFujiBuild = (c: Builder): void => {
   c.precision(3);

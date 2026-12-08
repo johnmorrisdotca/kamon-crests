@@ -4490,7 +4490,10 @@
       ]
     },
     "32-L-1-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "fuji-hanabishi"
+      ]
     },
     "32-L-1-2": {
       "status": "drawn",
@@ -6710,8 +6713,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 909,
-      "missing": 307,
+      "drawn": 910,
+      "missing": 306,
       "held": 80
     },
     "frames": {
@@ -6879,8 +6882,8 @@
       },
       "32": {
         "cells": 32,
-        "drawn": 18,
-        "missing": 8,
+        "drawn": 19,
+        "missing": 7,
         "held": 6
       },
       "33": {
@@ -7289,8 +7292,8 @@
       },
       "32L": {
         "cells": 16,
-        "drawn": 7,
-        "missing": 6,
+        "drawn": 8,
+        "missing": 5,
         "held": 3
       },
       "33R": {

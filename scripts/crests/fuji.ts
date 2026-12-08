@@ -1,6 +1,6 @@
 import { RING_GAP } from "../construct/builder.ts";
 import { R } from "../construct/geo.ts";
-import { agariFujiBuild, andoFujiBuild, naitoFujiBuild, hanaFujiBuild, futatsuFujiBuild, okuboFujiBuild, shibataFujiBuild, yatsuFujiBuild, musubiFujiBuild, tsuruFujiBuild } from "./drawn/fuji.ts";
+import { agariFujiBuild, andoFujiBuild, fujiHanabishiBuild, naitoFujiBuild, hanaFujiBuild, futatsuFujiBuild, okuboFujiBuild, shibataFujiBuild, yatsuFujiBuild, musubiFujiBuild, tsuruFujiBuild } from "./drawn/fuji.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
@@ -46,6 +46,28 @@ export const tsuruFuji = defineCrest({
   },
   source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "right page, first row, third column from the right: 蔓ふぢ", ja: "右頁、一段目、右から三列目「蔓ふぢ」" }, read: "2026-12-09", measured: true },
   build: tsuruFujiBuild,
+});
+
+export const fujiHanabishi = defineCrest({
+  id: "fuji-hanabishi",
+  name: { en: "Wisteria flower lozenge", ja: "藤花菱" },
+  reading: "ふじはなびし",
+  romaji: "fuji hanabishi",
+  frame: "none",
+  motifs: [{ motif: "wisteria", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["ふぢ花びし"],
+  construction: {
+    en: "Two three-lobed flowers face inward from the diamond's tips. Two bands bow inward along each of the four sides.",
+    ja: "菱の上下の先から、三つに丸く分かれた花が内を向きます。菱の四辺に沿って、二本ずつ帯を曲げます。",
+  },
+  measured: "The print spans about 313 by 271 pixels. The drawing sets the lozenge at 306 by 270 pixels before scaling by 0.60 and levels it on both axes.",
+  note: {
+    en: "A half turn repeats the flowers and the corner bands. The long lines between the bands and the short lines in the flowers are cut as white gaps.",
+    ja: "花と角の帯は半回転させて上下に置きました。帯の間の長い線と花の中の短い線は、白く抜きました。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "left page, first row, first column from the right: ふぢ花びし", ja: "左頁、一段目、右から一列目「ふぢ花びし」" }, read: "2026-12-09", measured: true },
+  build: fujiHanabishiBuild,
 });
 
 export const agariFuji = defineCrest({

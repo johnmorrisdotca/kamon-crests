@@ -863,7 +863,7 @@
   {"frame": 32, "page": "R", "row": 4, "col": 2, "label": "下り藤", "name": "下がり藤", "reading": "さがりふじ", "family": "藤", "labelConfidence": "sure", "ourId": "sagari-fuji"},
   {"frame": 32, "page": "R", "row": 4, "col": 3, "label": "二ッふぢ", "name": "二つ藤", "reading": "ふたつふじ", "family": "藤", "labelConfidence": "sure", "ourId": "futatsu-fuji"},
   {"frame": 32, "page": "R", "row": 4, "col": 4, "label": "むすびふぢ", "name": "結び藤", "reading": "むすびふじ", "family": "藤", "labelConfidence": "sure", "ourId": "musubi-fuji"},
-  {"frame": 32, "page": "L", "row": 1, "col": 1, "label": "ふぢ花びし", "name": "藤花菱", "reading": "ふじはなびし", "family": "藤", "labelConfidence": "sure", "ourId": null},
+  {"frame": 32, "page": "L", "row": 1, "col": 1, "label": "ふぢ花びし", "name": "藤花菱", "reading": "ふじはなびし", "family": "藤", "labelConfidence": "sure", "ourId": "fuji-hanabishi"},
   {"frame": 32, "page": "L", "row": 1, "col": 2, "label": "細ワニ二ッ袋", "name": "細輪に二つ袋", "reading": "ほそわにふたつふくろ", "family": "袋", "labelConfidence": "likely", "ourId": "hosowa-ni-futatsu-fukuro"},
   {"frame": 32, "page": "L", "row": 1, "col": 3, "label": "丸にふみ", "name": "丸に文", "reading": "まるにふみ", "family": "結び文", "labelConfidence": "sure", "ourId": null},
   {"frame": 32, "page": "L", "row": 1, "col": 4, "label": "ふせんりやう", "name": "浮線綾", "reading": "ふせんりょう", "family": "浮線綾", "labelConfidence": "likely", "ourId": null},

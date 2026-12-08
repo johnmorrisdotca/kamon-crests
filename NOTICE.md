@@ -412,6 +412,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 安藤藤 (`ando-fuji`) was measured from [frame 32](https://dl.ndl.go.jp/pid/780550/1/32) of the 1892 crest book (right page, first row, second column from the right, 安藤ふぢ), read 2026-12-09.
 
+藤花菱 (`fuji-hanabishi`) was measured from [frame 32](https://dl.ndl.go.jp/pid/780550/1/32) of the 1892 crest book (left page, first row, first column from the right, ふぢ花びし), read 2026-12-09.
+
 内藤藤 (`naito-fuji`) was measured from frame 32 of the 1892 crest book (right page, fourth row, first column from the right).
 庵 (`iori`) was measured from frame 7 of the 1892 crest book (left page, fourth row, second column from the right).
 花藤 (`hana-fuji`) was measured from frame 32 of the 1892 crest book (right page, second row, third column from the right).

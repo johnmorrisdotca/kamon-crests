@@ -4057,6 +4057,20 @@ Variant: No cell of its own in the 1892 crest book: frame 32, where the book pri
 
 99 guides, 4 shapes, 191 steps.
 
+## Wisteria flower lozenge · 藤花菱 (`fuji-hanabishi`)
+
+Two three-lobed flowers face inward from the diamond's tips. Two bands bow inward along each of the four sides.
+
+菱の上下の先から、三つに丸く分かれた花が内を向きます。菱の四辺に沿って、二本ずつ帯を曲げます。
+
+Note: A half turn repeats the flowers and the corner bands. The long lines between the bands and the short lines in the flowers are cut as white gaps. (花と角の帯は半回転させて上下に置きました。帯の間の長い線と花の中の短い線は、白く抜きました。)
+
+Measured: The print spans about 313 by 271 pixels. The drawing sets the lozenge at 306 by 270 pixels before scaling by 0.60 and levels it on both axes.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, first row, first column from the right: ふぢ花びし (左頁、一段目、右から一列目「ふぢ花びし」); public domain (保護期間満了); read 2026-12-09.
+
+27 guides, 2 shapes, 44 steps.
+
 ## Wisteria wreath · 藤の丸 (`fuji-no-maru`)
 
 The same two clusters, begun nearer the top so that they round the circle almost to meet at the leaves.
