@@ -1,4 +1,5 @@
 import { SHINSEN_MONCHO } from "./books.ts";
+import { ryoMitsuKenNiIchiNoJiBuild } from "./drawn/ryo-mitsu-ken-ni-ichi-no-ji.ts";
 import { amaryoNoMaruBuild } from "./traced/amaryo-no-maru.ts";
 import { ryuNoMaruBuild } from "./traced/ryu-no-maru.ts";
 import { ryuNoMaruFrame13Build } from "./traced/ryu-no-maru-frame-13.ts";
@@ -100,4 +101,28 @@ export const irechigaiAmaryo: CrestDef = {
     vectorised: true,
   },
   build: irechigaiAmaryoBuild,
+};
+
+export const ryoMitsuKenNiIchiNoJi: CrestDef = {
+  id: "ryo-mitsu-ken-ni-ichi-no-ji",
+  name: { en: "Three dragon swords and a bar", ja: "竜三つ剣に一の字" },
+  reading: "りょうみつけんにいちのじ",
+  romaji: "ryō mitsu ken ni ichi no ji",
+  frame: "ring-medium",
+  motifs: [{ motif: "sword", count: 3, arrangement: "rows" }, { motif: "bar", count: 1, arrangement: "single" }],
+  families: [],
+  searchAliases: [{ en: "dragon sword with a bar in a circle", ja: "丸に竜剣に一文字" }, { en: "maru ni ryū ken ni ichi no ji", ja: "丸に龍剣に一の字" }],
+  construction: {
+    en: "The printed ring is about 310 pixels across and 20 thick. Mirror the bar's ends and the two side blades, leaving the upright blade separate. Set the curved foot at 130 pixels from the centre and scale it to 75.7 units inside the medium ring.",
+    ja: "紋帳の輪は直径約310ピクセル、厚さ約20ピクセルです。一の字の両端と左右の剣を対称にそろえ、中央の剣は独立させます。根元の弧は中心から130ピクセルを75.7単位とし、中輪との間に白を残します。",
+  },
+  note: { en: "A fanned trio of swords.", ja: "剣が三本広がります。" },
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 14,
+    place: { en: "right page, first row, second column from the right: りやう三ッけんニ一の字", ja: "右頁一段目右から二列目「りやう三ッけんニ一の字」" },
+    read: "2026-12-09",
+    measured: true,
+  },
+  build: ryoMitsuKenNiIchiNoJiBuild,
 };

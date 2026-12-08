@@ -1040,4 +1040,5 @@ export const NUMBERS: Record<string, number> = {
   "ryu-no-maru": 1037,
   "ryu-no-maru-frame-13": 1038,
   "irechigai-amaryo": 1039,
+  "ryo-mitsu-ken-ni-ichi-no-ji": 1040,
 };

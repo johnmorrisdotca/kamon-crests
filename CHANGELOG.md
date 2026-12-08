@@ -30,6 +30,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **竜三つ剣に一の字 (`ryo-mitsu-ken-ni-ichi-no-ji`)** を紋帳14コマから追加。 / Three dragon swords and a bar from frame 14 of the 1892 book.
+
 - **入れ違い雨竜 (`irechigai-amaryo`)** 入れ違い雨竜を紋帳14コマから追加。 / Interlocked rain dragons from frame 14 of the 1892 book.
 
 - **竜の丸（正面） (`ryu-no-maru-frame-13`)** 竜の丸の正面の図を紋帳13コマから追加。 / Front-facing dragon from frame 13 of the 1892 book.

@@ -63,6 +63,7 @@ and no raster is embedded. The shapes of the crests are described in `docs/prove
 - 竜の丸（正面） (`ryu-no-maru-frame-13`) was vectorised from [frame 13](https://dl.ndl.go.jp/pid/780550/1/13), left page, fourth row, fourth column from the right (龍の丸). Read 2026-12-09. / 2026年12月9日に13コマ左頁四段目右から四列目を確認しました。
 - 入れ違い雨竜 (`irechigai-amaryo`) was vectorised from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, first row, first column from the right (いれちがひ雨りやう). Read 2026-12-09. / 2026年12月9日に14コマ右頁一段目右から一列目を確認しました。
 - 竜三つ鱗 (`ryo-mitsu-uroko`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, fourth row, first column from the right (りやう三ッうろこ). Rechecked 2026-12-09. / 2026年12月9日に14コマ右頁四段目右から一列目を再確認しました。
+- 竜三つ剣に一の字 (`ryo-mitsu-ken-ni-ichi-no-ji`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, first row, second column from the right (りやう三ッけんニ一の字). Read 2026-12-09. / 2026年12月9日に14コマ右頁一段目右から二列目を確認しました。
 
 伊呂波分新撰紋帳 (*Iroha-wake shinsen monchō*), edited by 井上勝五郎 (Inoue Katsugorō), published by 薫志堂 (Kunshidō), Tokyo, 1892
 (明治25年). National Diet Library Digital Collections, [info:ndljp/pid/780550](https://dl.ndl.go.jp/pid/780550), call number 特59-56,

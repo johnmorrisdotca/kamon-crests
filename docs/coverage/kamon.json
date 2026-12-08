@@ -12439,17 +12439,18 @@
   "houses": []
  },
  {
-  "ja": "丸に竜剣に一文字",
-  "reading": "まるにりゅうけんにいちもんじ",
-  "romaji": "maru ni ryū ken ni ichimonji",
-  "en": "Dragon sword with a bar in a circle",
+  "ja": "竜三つ剣に一の字",
+  "reading": "りょうみつけんにいちのじ",
+  "romaji": "ryō mitsu ken ni ichi no ji",
+  "en": "Three dragon swords and a bar",
   "chapter": "animals",
   "family": "龍",
   "familyReading": "りゅう",
   "familyEn": "Dragon",
   "tier": 3,
   "sources": [
-   "ja.wikipedia 家紋の一覧 (name list)"
+   "ja.wikipedia 家紋の一覧 (name list: 丸に竜剣に一文字)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 14, right page, row 1, column 2 (りやう三ッけんニ一の字)"
   ],
   "houses": []
  },
