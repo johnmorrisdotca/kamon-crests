@@ -679,15 +679,17 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Maple leaf · 紅葉 (`momiji`)
 
-Seven pointed lobes open about a shallow white crescent. A straight vein rises from the crescent into the longest lobe, with two bowed veins on each side. A broad stem widens to a flat foot below the leaf.
+Seven pointed lobes surround a shallow white crescent. The upright vein and two bowed veins on each side meet the crescent at five separate points. The stalk widens below the leaf.
 
-浅い弧に白く抜いた付け根から、先のとがった七つの裂片を広げます。最も長い裂片にまっすぐな葉脈を通し、両側に弧を描く葉脈を二本ずつ入れます。葉の下には先が広く平らな茎を付けます。
+先のとがった七つの裂片の付け根に、白い浅い弧を残します。中央のまっすぐな葉脈と左右二本ずつの曲がった葉脈が、付け根の弧の五か所に届きます。葉の下の茎は先で広がります。
 
-Measured: The labelled 紅葉 in the 1892 crest book (NDL 780550, frame 44, left page, third row, fourth column from the right) supplies the seven lobes, the white crescent at their foot and the broad stalk. Five veins start above the crescent. The drawing mirrors each pair of side lobes and keeps the printed open spaces between them.
+Note: The left and right widths were averaged about the upright vein. The shoulders differ in height by about 4 units in the print and the stalk is tilted slightly left. Here the pairs match and the stalk is upright. The outline circles were chosen through the measured tips and notches to match the curve between them. Their radii from the top down are 76, 56, 78, 39, 65, 47 and 130, each centre on the perpendicular bisector of its two endpoints. The crescent has a chosen radius of 33 about a centre 63 below the middle, from its measured span and rise. The side vein radii 162 and 58 were chosen to fit the two bows through their measured ends. The white is 1.45 wide for the veins and 1.6 for the crescent. A 1.4-unit gap follows the blade only across the stalk joint. The stalk sides and foot use radii 59 and 160 to fit the widening and slight bow in the print. (中央の葉脈を軸に、左右を測って平均を取りました。いちばん上の先を中心から96上に置くと、図の上側の先は外へ約72、上へ約51、横の先は外へ約90、下へ約6、下側の先は外へ約57、下へ約71です。切れ込みは上から、外へ約20で上へ26、外へ約49で上へ1、外へ約45で下へ35です。図では左右の先の高さが最大で約4ちがい、茎も少し左に傾いています。ここでは左右をそろえ、茎をまっすぐにしました。測った先と切れ込みを通り、図のふくらみに合うよう、外周の弧の半径を上から76、56、78、39、65、47、130としました。弧の中心は両端から等しい距離にあります。付け根の弧は、図の幅約63とふくらみをもとに、中心を下へ63、半径を33にしました。左右の葉脈は測った両端を通るよう、それぞれ半径162と58の円から取ります。葉脈の白は幅1.45、付け根の白は1.6です。茎のつなぎ目だけ、葉の下のふちに沿って幅1.4の白を残します。茎の両側と下端には、広がりとゆるい曲がりに合わせて半径59と160を選びました。)
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, third row, fourth column from the right: 紅葉 (左頁、三段目、右から四列目「紅葉」); public domain (保護期間満了); read 2026-11-29.
+Measured: At a scale putting the top tip 96 above the middle, the printed side tips average 90 out and 6 down, the upper shoulders 72 out and 51 up, and the lower shoulders 57 out and 71 down. The upper, middle and lower notches average about (20, 26), (49, 1) and (45, −35), with height measured upwards. The basal line spans about 63 units. The five veins reach it at separate points.
 
-38 guides, 2 shapes, 56 steps.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, third row, fourth column from the right: 紅葉 (左頁、三段目、右から四列目「紅葉」); public domain (保護期間満了); read 2026-12-08.
+
+39 guides, 1 shapes, 60 steps.
 
 ## Maple branch · 枝紅葉 (`eda-momiji`)
 
@@ -743,11 +745,11 @@ The maple leaf of seven pointed lobes on its broad stalk, scaled to fit a ring a
 
 先のとがった七つの裂片と幅の広い茎の紅葉を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, third row, fourth column from the right: 紅葉 (左頁、三段目、右から四列目「紅葉」); public domain (保護期間満了); read 2026-11-29.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, third row, fourth column from the right: 紅葉 (左頁、三段目、右から四列目「紅葉」); public domain (保護期間満了); read 2026-12-08.
 
-Variant: No cell of its own in the 1892 crest book: its related cells are in frames 44 and 45, where the book prints its maples: the maple leaf alone (紅葉, frame 44, left page, third row, fourth column from the right), three leaves in a ring (丸に三ッ紅葉, the same page, fourth row, third column from the right), three leaves in a thread ring (糸に三ッもみぢ, the same page, second row, fourth column from the right) and maple boughs in a ring (楓枝丸, frame 45, right page, third row, first column from the right). The leaf is the package's 紅葉 momiji, measured from that 紅葉 cell, drawn smaller, set in the package's medium ring with the package's white inside it (rule 6). Its lobes and stalk, which reach 97.6 from the centre where the layout circle's radius is 96, are scaled to 0.79 of the radius, so they meet the ring's white. Its outline and the places of its parts scale with it, but the white crescent and veins keep the parts library's paper hairline of 1.15 units, so they are a little wider beside the smaller leaf than in 紅葉. (1892年の紋帳に、この紋そのものの図はありません。近い図は、紋帳の紅葉が並ぶ44コマと45コマにある、紅葉一枚の図（「紅葉」、44コマ、左頁、三段目、右から四列目）、輪に三枚の紅葉を入れた図（「丸に三ッ紅葉」、同じ頁、四段目、右から三列目）、糸輪に三枚の紅葉を入れた図（「糸に三ッもみぢ」、同じ頁、二段目、右から四列目）、輪に紅葉の枝を入れた図（「楓枝丸」、45コマ、右頁、三段目、右から一列目）です。葉は、紋帳の「紅葉」のコマから測った、このパッケージの「紅葉」です。小さくして、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。図の円の半径を96とすると、裂片と茎は中心から97.6まで届きます。これを半径の0.79倍まで縮め、輪の内側の白に接するようにしています。形と各部分の位置は葉と一緒に縮めますが、白い三日月と葉脈の線の太さは、部品集の白い細線と同じ1.15のままです。そのため、「紅葉」より少し太く見えます。)
+Variant: No cell of its own in the 1892 crest book: its related cells are in frames 44 and 45, where the book prints its maples: the maple leaf alone (紅葉, frame 44, left page, third row, fourth column from the right), three leaves in a ring (丸に三ッ紅葉, the same page, fourth row, third column from the right), three leaves in a thread ring (糸に三ッもみぢ, the same page, second row, fourth column from the right) and maple boughs in a ring (楓枝丸, frame 45, right page, third row, first column from the right). The leaf is the package's 紅葉 momiji, measured from that 紅葉 cell, drawn smaller, set in the package's medium ring with the package's white inside it (rule 6). The whole leaf, including the white crescent and veins, is scaled so that the top tip reaches 75.7, or 0.79 of the layout radius, just at the ring's white. (1892年の紋帳に、この紋そのものの図はありません。近い図は、紋帳の紅葉が並ぶ44コマと45コマにある、紅葉一枚の図（「紅葉」、44コマ、左頁、三段目、右から四列目）、輪に三枚の紅葉を入れた図（「丸に三ッ紅葉」、同じ頁、四段目、右から三列目）、糸輪に三枚の紅葉を入れた図（「糸に三ッもみぢ」、同じ頁、二段目、右から四列目）、輪に紅葉の枝を入れた図（「楓枝丸」、45コマ、右頁、三段目、右から一列目）です。葉は、紋帳の「紅葉」のコマから測った、このパッケージの「紅葉」です。小さくして、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。白い付け根の弧と葉脈も含めて葉を縮め、いちばん上の先が中心から75.7、半径の0.79倍のところで輪の内側の白に届くようにしています。)
 
-40 guides, 3 shapes, 62 steps.
+41 guides, 2 shapes, 66 steps.
 
 ## Crossed maple leaves · 違い紅葉 (`chigai-momiji`)
 

@@ -1010,7 +1010,7 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 丸に違い釘抜 (`maru-ni-chigai-kuginuki`) was measured from frame 27 of the 1892 crest book (right page, third row, first column from the right). It was redrawn from that cell.
 井筒 (`izutsu`) was measured from frame 6 of the 1892 crest book (right page, second row, first column from the right). It was redrawn from that cell.
 
-紅葉 (`momiji`) was measured from frame 44 of the 1892 crest book (left page, third row, fourth column from the right). It was redrawn from that cell.
+紅葉 (`momiji`) was measured from frame 44 of the 1892 crest book (left page, third row, fourth column from the right). The same cell was reread for the redraw on 2026-12-08.
 左万字 (`hidari-manji`) was measured from frame 29 of the 1892 crest book (left page, fourth row, fourth column from the right). It was redrawn from that cell.
 右万字 (`migi-manji`) was measured from frame 29 of the 1892 crest book (left page, fourth row, fourth column from the right, mirrored). It was redrawn from that cell.
 丸に左万字 (`maru-ni-hidari-manji`) was measured from frame 30 of the 1892 crest book (right page, first row, first column from the right). It was redrawn from that cell.
