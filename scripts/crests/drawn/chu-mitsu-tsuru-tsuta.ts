@@ -66,9 +66,11 @@ export function chuMitsuTsuruTsutaBuild(c: Builder): void {
   c.ring("ring-thin", R, 6.4);
   for (const turn of [0, 120, 240]) {
     c.group(() => layerParts(c, () => {
-      for (const mirror of [false, true]) fillPart(c, "ivy", upperInk, { k: 1, turn, mirror });
-      for (const mirror of [false, true]) fillPart(c, "ivy", sideInk, { k: 1, turn, mirror }, 1.7);
-      for (const mirror of [false, true]) fillPart(c, "ivy", curl, { k: 1, turn, mirror });
+      for (const mirror of [false, true]) {
+        fillPart(c, "ivy", upperInk, { k: 1, turn, mirror });
+        fillPart(c, "ivy", sideInk, { k: 1, turn, mirror }, 1.7);
+        fillPart(c, "ivy", curl, { k: 1, turn, mirror });
+      }
       fillPart(c, "ivy", [disc(HUB, 7)], { k: 1, turn });
     }, true));
   }

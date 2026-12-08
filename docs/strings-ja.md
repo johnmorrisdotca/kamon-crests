@@ -770,9 +770,6 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yae-ume` name | 八重梅 (やえうめ) | Double plum blossom |
 | `yae-ume` construction | 丸い中心を幅広い花びら五枚で囲み、それぞれに短い白いしべを入れます。花びらの肩と肩の間から、奥の丸い花びら五枚の先を見せます。 | Five broad petals crowd around a round heart. A short white stamen rises inside each one. Between the outer shoulders, the tops of five round petals show from behind. |
 | `yae-ume` source, place | 左頁、二段目、右から四列目「八重むめ」 | left page, second row, fourth column from the right: 八重むめ |
-| `nozoki-umebachi` name | 覗き梅鉢 (のぞきうめばち) | Peeping plum bowl |
-| `nozoki-umebachi` construction | 輪の下の縁から花びらを三枚のぞかせます。中央の花びらは円で、両脇の花びらは輪の内側の円で切ります。丸い中心の上端と短いしべだけを見せます。 | Three petals peek up above the lower rim. The middle petal is a disc and the next two are clipped by the circle inside the ring. Only the top of the heart and a few short rays show. |
-| `nozoki-umebachi` source, place | 左頁、二段目、右から三列目「のぞきむめばち」 | left page, second row, third column from the right: のぞきむめばち |
 | `maru-ni-yae-ume` name | 丸に八重梅 (まるにやえうめ) | Double plum blossom in a circle |
 | `maru-ni-yae-ume` construction | 「八重梅」を中輪の中に収めます。手前と奥の花びらや短い白いしべは、輪のない絵と同じ形と間隔です。 | The double plum blossom is placed inside a medium ring. The two layers of petals and the short white stamens keep the plain drawing's cut and spacing. |
 | `maru-ni-yae-ume` source, place | 左頁、二段目、右から四列目「八重むめ」 | left page, second row, fourth column from the right: 八重むめ |
@@ -780,6 +777,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chu-kage-ebira-ume` name | 中陰箙梅 (ちゅうかげえびらうめ) | Quiver plum blossom in middle shadow |
 | `chu-kage-ebira-ume` construction | 二重の輪郭の花びら三枚の上に、浅い扇形に雄しべを広げます。開いたがくから茎を下へ、片側へ曲げます。 | Three double-edged lobes sit under a shallow fan of stamens. The calyx is open and the stalk turns down to one side. |
 | `chu-kage-ebira-ume` source, place | 右頁、二段目、右から四列目「中かげゑびら梅」 | right page, second row, fourth column from the right: 中かげゑびら梅 |
+| `nozoki-umebachi` name | 覗き梅鉢 (のぞきうめばち) | Peeping plum bowl |
+| `nozoki-umebachi` construction | 輪の下の縁から花びらを三枚のぞかせます。中央の花びらは円で、両脇の花びらは輪の内側の円で切ります。丸い中心の上端と短いしべだけを見せます。 | Three petals peek up above the lower rim. The middle petal is a disc and the next two are clipped by the circle inside the ring. Only the top of the heart and a few short rays show. |
+| `nozoki-umebachi` source, place | 左頁、二段目、右から三列目「のぞきむめばち」 | left page, second row, third column from the right: のぞきむめばち |
 | `nozoki-muko-ume` name | 覗き向こう梅 (のぞきむこううめ) | Peeping front-facing plum blossom |
 | `nozoki-muko-ume` construction | 重なった五枚の花びらが、細い輪の下からのぞきます。縁から見える花の中心を起点に、しべを十三本扇形に広げます。 | Five overlapping petals peek up from the bottom of a thin ring. Thirteen stamens fan out from the part of the heart above the rim. |
 | `nozoki-muko-ume` note | 図では十三本のしべが約130度の範囲に並びます。11度ずつにそろえ、輪の内側に幅1.5単位の白を残しました。 | The print groups thirteen rays across about 130°. Space them every 11° and leave a 1.5-unit paper gap inside the ring. |
@@ -2008,7 +2008,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-agari-fuji` name | 丸に上がり藤 (まるにあがりふじ) | Rising wisteria in a circle |
 | `maru-ni-agari-fuji` construction | 上がり藤を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。 | The rising wisteria scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it. |
 | `maru-ni-agari-fuji` source, place | 右頁、三段目、右から三列目「上り藤」 | right page, third row, third column from the right: 上り藤 |
-| `maru-ni-agari-fuji` variant source | 1892年の紋帳に、この紋そのものの図はありません。図柄は、紋帳の32コマ、右頁、三段目、右から三列目の「上り藤」から測った、このパッケージの「上がり藤」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。このパッケージの「丸に下がり藤」と同じ割合で縮め、二つが対になって見えるようにしています。そのため、図柄はルール6の半径の0.79倍ではなく、約0.75倍まで届きます。 | No cell of its own in the 1892 crest book. The motif is the package's 上がり藤 agari-fuji, measured from its cell, frame 32, right page, third row, third column from the right (上り藤), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). It is scaled as the package's 丸に下がり藤 maru-ni-sagari-fuji is, so the two read as a pair; it reaches about 0.75 of the radius rather than rule 6's 0.79. |
+| `maru-ni-agari-fuji` variant source | 1892年の紋帳に、この紋そのものの図はありません。図柄は、紋帳の32コマ、右頁、三段目、右から三列目の「上り藤」から測った、このパッケージの「上がり藤」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。このパッケージの「丸に下がり藤」と同じ割合で縮め、二つが対になって見えるようにしています。そのため、図柄はルール6の半径の0.79倍ではなく、約0.75倍まで届きます。 | No cell of its own in the 1892 crest book: the motif is the package's 上がり藤 agari-fuji, measured from its cell, frame 32, right page, third row, third column from the right (上り藤), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). It is scaled as the package's 丸に下がり藤 maru-ni-sagari-fuji is, so the two read as a pair; it reaches about 0.75 of the radius rather than rule 6's 0.79. |
 | `fuji-hanabishi` name | 藤花菱 (ふじはなびし) | Wisteria flower lozenge |
 | `fuji-hanabishi` construction | 菱の上下の先から、三つに丸く分かれた花が内を向きます。菱の四辺に沿って、二本ずつ帯を曲げます。 | Two three-lobed flowers face inward from the diamond's tips. Two bands bow inward along each of the four sides. |
 | `fuji-hanabishi` note | 花と角の帯は半回転させて上下に置きました。帯の間の長い線と花の中の短い線は、白く抜きました。 | A half turn repeats the flowers and the corner bands. The long lines between the bands and the short lines in the flowers are cut as white gaps. |

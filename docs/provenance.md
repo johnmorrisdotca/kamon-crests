@@ -598,18 +598,6 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 41 guides, 11 shapes, 64 steps.
 
-## Peeping plum bowl · 覗き梅鉢 (`nozoki-umebachi`)
-
-Three petals peek up above the lower rim. The middle petal is a disc and the next two are clipped by the circle inside the ring. Only the top of the heart and a few short rays show.
-
-輪の下の縁から花びらを三枚のぞかせます。中央の花びらは円で、両脇の花びらは輪の内側の円で切ります。丸い中心の上端と短いしべだけを見せます。
-
-Measured: Frame 24: the middle disc is about one third of the inside diameter and its centre lies just under two fifths of the radius below the middle of the ring. The two neighbouring discs rise to near the middle disc’s centre line and stand a fine gap away. Short rays and the upper edge of the heart are visible.
-
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, second row, third column from the right: のぞきむめばち (左頁、二段目、右から三列目「のぞきむめばち」); public domain (保護期間満了); read 2026-11-26.
-
-19 guides, 4 shapes, 35 steps.
-
 ## Double plum blossom in a circle · 丸に八重梅 (`maru-ni-yae-ume`)
 
 The double plum blossom is placed inside a medium ring. The two layers of petals and the short white stamens keep the plain drawing's cut and spacing.
@@ -633,6 +621,18 @@ Measured: The side lobes are even compass circles by reflection. A smooth upper 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, second row, fourth column from the right: 中かげゑびら梅 (右頁、二段目、右から四列目「中かげゑびら梅」); public domain (保護期間満了); read 2026-11-26.
 
 97 guides, 3 shapes, 124 steps.
+
+## Peeping plum bowl · 覗き梅鉢 (`nozoki-umebachi`)
+
+Three petals peek up above the lower rim. The middle petal is a disc and the next two are clipped by the circle inside the ring. Only the top of the heart and a few short rays show.
+
+輪の下の縁から花びらを三枚のぞかせます。中央の花びらは円で、両脇の花びらは輪の内側の円で切ります。丸い中心の上端と短いしべだけを見せます。
+
+Measured: Frame 24: the middle disc is about one third of the inside diameter and its centre lies just under two fifths of the radius below the middle of the ring. The two neighbouring discs rise to near the middle disc’s centre line and stand a fine gap away. Short rays and the upper edge of the heart are visible.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, second row, third column from the right: のぞきむめばち (左頁、二段目、右から三列目「のぞきむめばち」); public domain (保護期間満了); read 2026-11-26.
+
+19 guides, 4 shapes, 35 steps.
 
 ## Peeping front-facing plum blossom · 覗き向こう梅 (`nozoki-muko-ume`)
 
@@ -4152,7 +4152,7 @@ Measured: The cell gives the ring diameter of about 304 print pixels, its narrow
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, fourth row, second column from the right: 中三ッつる蔦 (左頁、四段目、右から二列目「中三ッつる蔦」); public domain (保護期間満了); read 2026-12-09.
 
-67 guides, 22 shapes, 132 steps.
+67 guides, 22 shapes, 126 steps.
 
 ## Three upright ivy leaves · 三つ盛り蔦 (`mitsumori-tsuta`)
 
@@ -4676,7 +4676,7 @@ The rising wisteria scaled to fit a ring about a tenth of the diameter thick, a 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, third row, third column from the right: 上り藤 (右頁、三段目、右から三列目「上り藤」); public domain (保護期間満了); read 2026-11-26.
 
-Variant: No cell of its own in the 1892 crest book. The motif is the package's 上がり藤 agari-fuji, measured from its cell, frame 32, right page, third row, third column from the right (上り藤), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). It is scaled as the package's 丸に下がり藤 maru-ni-sagari-fuji is, so the two read as a pair; it reaches about 0.75 of the radius rather than rule 6's 0.79. (1892年の紋帳に、この紋そのものの図はありません。図柄は、紋帳の32コマ、右頁、三段目、右から三列目の「上り藤」から測った、このパッケージの「上がり藤」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。このパッケージの「丸に下がり藤」と同じ割合で縮め、二つが対になって見えるようにしています。そのため、図柄はルール6の半径の0.79倍ではなく、約0.75倍まで届きます。)
+Variant: No cell of its own in the 1892 crest book: the motif is the package's 上がり藤 agari-fuji, measured from its cell, frame 32, right page, third row, third column from the right (上り藤), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). It is scaled as the package's 丸に下がり藤 maru-ni-sagari-fuji is, so the two read as a pair; it reaches about 0.75 of the radius rather than rule 6's 0.79. (1892年の紋帳に、この紋そのものの図はありません。図柄は、紋帳の32コマ、右頁、三段目、右から三列目の「上り藤」から測った、このパッケージの「上がり藤」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。このパッケージの「丸に下がり藤」と同じ割合で縮め、二つが対になって見えるようにしています。そのため、図柄はルール6の半径の0.79倍ではなく、約0.75倍まで届きます。)
 
 99 guides, 4 shapes, 191 steps.
 

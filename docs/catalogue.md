@@ -51,9 +51,9 @@
 | 1110 | `ume-eda-maru` | 梅枝丸 | Plum branch round | ume | count | none | plum ×3 | 6998 |
 | 190 | `yae-muko-ume` | 八重向こう梅 | Double front-facing plum blossom | ume | count | none | plum ×10 | 7417 |
 | 186 | `yae-ume` | 八重梅 | Double plum blossom | ume | count | none | plum ×10 | 2193 |
-| 188 | `nozoki-umebachi` | 覗き梅鉢 | Peeping plum bowl | ume | frame | ring-thin | plum ×3 | 959 |
 | 1019 | `maru-ni-yae-ume` *variant* | 丸に八重梅 | Double plum blossom in a circle | ume | frame | ring-medium | plum ×10 | 2419 |
 | 346 | `chu-kage-ebira-ume` | 中陰箙梅 | Quiver plum blossom in middle shadow | ume | arrangement | none | plum ×3 | 3481 |
+| 188 | `nozoki-umebachi` | 覗き梅鉢 | Peeping plum bowl | ume | arrangement | ring-thin | plum ×3 | 959 |
 | 1091 | `nozoki-muko-ume` | 覗き向こう梅 | Peeping front-facing plum blossom | ume | arrangement | ring-thin | plum ×5 | 2329 |
 | 913 | `yokomi-ume` | 横見梅 | Side-view plum blossom | ume | arrangement | none | plum ×5 | 2268 |
 | 1112 | `chu-kage-ura-ume-cho` | 中陰裏梅蝶 | Medium-shadow reverse plum butterfly | ume | combination | none | plum ×1, butterfly ×1 | 4254 |
@@ -338,7 +338,7 @@
 | 997 | `itowa-ni-tsuta` *variant* | 糸輪に蔦 | Ivy in a thread ring | tsuta | frame | ring-thread | ivy ×1 | 4125 |
 | 136 | `maru-ni-tsuta` | 丸に蔦 | Ivy in a circle | tsuta | frame | ring-medium | ivy ×1 | 4081 |
 | 413 | `chuwa-ni-oni-tsuta` | 中輪鬼蔦 | Demon ivy in a medium ring | tsuta | arrangement | ring-medium | ivy ×1 | 3434 |
-| 1102 | `chu-mitsu-tsuru-tsuta` | 中三つ蔓蔦 | Three curled ivy leaves in a thin ring | tsuta | arrangement | ring-thin | ivy ×3 | 14955 |
+| 1102 | `chu-mitsu-tsuru-tsuta` | 中三つ蔓蔦 | Three curled ivy leaves in a thin ring | tsuta | arrangement | ring-thin | ivy ×3 | 14959 |
 | 1103 | `mitsumori-tsuta` | 三つ盛り蔦 | Three upright ivy leaves | tsuta | arrangement | none | ivy ×3 | 13761 |
 | 409 | `todo-tsuta` | 藤堂蔦 | Tōdō ivy | tsuta | house | none | ivy ×1 | 5916 |
 | 919 | `tessen` | 鉄線 | Clematis | tessen | base | none | clematis ×1 | 1801 |
