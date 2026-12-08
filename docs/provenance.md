@@ -317,6 +317,18 @@ Variant: No cell of its own in the 1892 crest book: frame 5 has no three ginkgo 
 
 42 guides, 5 shapes, 63 steps.
 
+## Crossed ginkgo leaves · 違い銀杏 (`chigai-icho`)
+
+The cell gives two scalloped fans, one about 180 pixels across, with curling inner edges, rounded edge notches, forked veins and slanting stalks. The oblong opening between them sets their centre at about (159, 168) in the crop. We give the clearer fan and curved stalk an exact half-turn for the second leaf, keep its short level cut, and use 6-pixel notch circles and 4-pixel white lines. The veins end inside each fan where the ink ends in the print. One crop pixel is 0.646 page units.
+
+紋帳の二枚の葉は縁が波形で、片方の幅は約180ピクセルです。巻き込む内側の縁、縁の丸い切れ込み、枝分かれする葉脈、斜めに出る柄を測りました。葉の間の細長いあきから、切り抜き画像の中心をおよそ (159, 168) としました。形がよく分かる方の葉と曲がった柄をちょうど半回転させ、柄の短い水平な切り口を残しました。丸い切れ込みの半径は6ピクセル、白いすき間の幅は4ピクセルにそろえています。葉脈は紋帳の線が止まるところまでです。画像の1ピクセルを作図の0.646としました。
+
+Note: The leaves repeat at a half-turn. (葉を半回転させて二枚にしました。)
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 5, left page, third row, second column from the right: 違いいてふ (左頁、三段目、右から二列目「違いいてふ」); public domain (保護期間満了); read 2026-12-08.
+
+50 guides, 2 shapes, 88 steps.
+
 ## Ginkgo crane · 銀杏鶴 (`icho-zuru`)
 
 A scalloped ginkgo fan opens into two curved wings above the long neck of a crane. Five pale veins follow the fan’s three lobes.

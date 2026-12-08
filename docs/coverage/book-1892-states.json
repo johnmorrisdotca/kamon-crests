@@ -40,7 +40,10 @@
       "status": "missing"
     },
     "5-L-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "chigai-icho"
+      ]
     },
     "5-L-3-3": {
       "status": "missing"
@@ -6677,15 +6680,15 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 898,
-      "missing": 317,
+      "drawn": 899,
+      "missing": 316,
       "held": 81
     },
     "frames": {
       "5": {
         "cells": 16,
-        "drawn": 5,
-        "missing": 9,
+        "drawn": 6,
+        "missing": 8,
         "held": 2
       },
       "6": {
@@ -6932,8 +6935,8 @@
     "pages": {
       "5L": {
         "cells": 16,
-        "drawn": 5,
-        "missing": 9,
+        "drawn": 6,
+        "missing": 8,
         "held": 2
       },
       "6R": {

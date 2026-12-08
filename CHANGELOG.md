@@ -28,6 +28,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **違い銀杏 (`chigai-icho`)** comes from frame 5. Two scalloped fans and their curved stalks repeat at a half-turn. 5コマの図から、波形の葉と曲がった柄を一組作り、半回転させて並べました。
 - **丸に三階松 (`maru-ni-sangai-matsu`)** comes from frame 30. Three separately measured crowns and their common trunk sit in a medium ring. 30コマの図から三段の葉を別々に測り、一本の幹とともに中輪に収めました。
 - **三枚柏 (`sanmai-gashiwa`)** comes from frame 16. Two broad oak leaves curve around a separately drawn upright leaf. 16コマの図から、中央に立つ柏の葉と、それを包む幅の広い二枚の葉を描きました。
 - **平戸梶 (`hirado-kaji`)** comes from its own cell in frame 17, with toothed lobes and hooked cuts around a long, tapering stalk. 17コマの図から、長い先細りの柄、歯のある裂片、鉤形の切れ込みを描きました。

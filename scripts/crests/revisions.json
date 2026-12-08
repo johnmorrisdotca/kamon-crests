@@ -16,6 +16,7 @@
   "chigai-bishi": [{"revision":1,"version":"0.36.0","hash":"337845d39185373b"}],
   "chigai-choji": [{"revision":1,"version":"0.34.0","hash":"ef4030a3ccbb052e"}],
   "chigai-gashiwa": [{"revision":1,"version":"0.26.0","hash":"59e2d959e0525dc4"}],
+  "chigai-icho": [{"revision":1,"version":"next","hash":"3a9eb2d4d2bd4202"}],
   "chigai-ine": [{"revision":1,"version":"0.35.0","hash":"f82aa192d5858b24"}],
   "chigai-kama": [{"revision":1,"version":"0.29.0","hash":"81434d511b02c5e8"}],
   "chigai-kanawa": [{"revision":1,"version":"0.33.0","hash":"f0da3504f0988183"}],
