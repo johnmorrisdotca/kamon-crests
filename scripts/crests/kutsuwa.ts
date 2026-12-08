@@ -1,6 +1,6 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { futoKutsuwaBuild, hanaKutsuwaBuild, kakuKutsuwaBuild, maruNiKutsuwaBuild, uchidaKutsuwaBuild, kageNoKutsuwaBuild, nejiKutsuwaBuild } from "./drawn/kutsuwa.ts";
-import { defineCrest } from "./util.ts";
+import { defineCrest, fam } from "./util.ts";
 
 export const futoKutsuwa = defineCrest({
   id: "futo-kutsuwa",
@@ -81,7 +81,11 @@ export const uchidaKutsuwa = defineCrest({
   romaji: "uchida kutsuwa",
   frame: "none",
   motifs: [{ motif: "horse-bit", count: 1, arrangement: "single" }],
-  families: [],
+  families: [fam("Uchida", "内田", "うちだ")],
+  familySources: [
+    { en: "Uchida (Omigawa domain’s Uchida house, Fujiwara Tamenori line) — Meimeihata crest reference, Uchida horse bit",
+      ja: "内田（小見川藩主の内田家。藤原氏為憲流） — 命名旗の家紋事典「内田轡」", url: "https://meimeihata.com/blog/archives/kamon/syoubu/kutuwa/utidakutuwa/" },
+  ],
   aliases: ["内田くつわ"],
   construction: {
     en: "Four round eyes sit on the broad outer band at the ends of the cross. A narrow white circle separates the band from the four-opening inner bit.",

@@ -26,7 +26,23 @@ export const chigaiTakanoha = defineCrest({
   romaji: "chigai takanoha",
   frame: "none",
   motifs: [{ motif: "hawk-feather", count: 2, arrangement: "crossed" }],
-  families: [fam("Asano", "浅野", "あさの")],
+  families: [
+    fam("Asano", "浅野", "あさの"),
+    fam("Ota", "太田", "おおた"),
+    fam("Ono", "小野", "おの"),
+    fam("Kobayashi", "小林", "こばやし"),
+    fam("Goto", "後藤", "ごとう"),
+    fam("Nishimura", "西村", "にしむら"),
+    fam("Noguchi", "野口", "のぐち"),
+    fam("Yamaguchi", "山口", "やまぐち"),
+    fam("Yamamoto", "山本", "やまもと"),
+  ],
+  familySources: [
+    { en: "Ota (Fujiwara, Hidesato line) · Ono (Taira, Yoshifumi line, Chichibu branch) · Kobayashi (Fujiwara branch) · Goto (Fujiwara, Toshihito line) · Noguchi (Fujiwara, Yoshikado line) — Numata, Japanese Heraldry, frame 453",
+      ja: "太田（藤原氏秀郷流）、小野（平氏良文流秩父支流）、小林（藤原氏支流）、後藤（藤原氏利仁流）、野口（藤原氏良門流） — 沼田頼輔『日本紋章学』453コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/453" },
+    { en: "Nishimura (Fujiwara branch) · Yamaguchi (Tatara clan) · Yamamoto (Fujiwara branch) — Numata, Japanese Heraldry, frame 454",
+      ja: "西村（藤原氏支流）、山口（多多良氏）、山本（藤原氏支流） — 沼田頼輔『日本紋章学』454コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/454" },
+  ],
   aliases: ["hawk feathers", "takanoha", "asano", "crossed feathers"],
   construction: {
     en: "Two feathers of one size crossed at right angles at their middles, each half a right angle from upright, the one whose tip is at the upper right in front. A feather is two ruled sides and two half circles of its own width. Its shaft is two white lines along its whole length, and comes out past the quill end as a short bar. Two bars cross the feather, each three white chevrons with their points on the shaft, their arms upright and level on the page. The quill end's circle is struck twice more inside the feather, as two white arcs of down.",
@@ -67,7 +83,11 @@ export const ogi = defineCrest({
   romaji: "ōgi",
   frame: "none",
   motifs: [{ motif: "fan", count: 1, arrangement: "single" }],
-  families: [],
+  families: [fam("Maruyama", "丸山", "まるやま")],
+  familySources: [
+    { en: "Maruyama (Saga Genji) — Numata, Japanese Heraldry, frame 565",
+      ja: "丸山（嵯峨源氏） — 沼田頼輔『日本紋章学』565コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/565" },
+  ],
   aliases: ["fan", "folding fan", "ougi", "satake"],
   construction: {
     en: "An open folding fan. The paper is the band between two arcs about the pivot, 56 degrees each side of upright, with thin white fold lines; a guard runs up each edge and five ribs fan out between them from the pivot.",
@@ -134,7 +154,11 @@ export const gohonboneOgi = defineCrest({
   romaji: "gohonbone ōgi",
   frame: "none",
   motifs: [{ motif: "fan", count: 1, arrangement: "single" }],
-  families: [],
+  families: [fam("Ono", "大野", "おおの")],
+  familySources: [
+    { en: "Ono (Taira) — Numata, Japanese Heraldry, frame 565",
+      ja: "大野（平氏） — 沼田頼輔『日本紋章学』565コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/565" },
+  ],
   aliases: ["five-bone fan", "fan", "ogi", "gohonbone"],
   construction: {
     en: "An open folding fan of five bones. The paper is the band between two circles about the pivot, from the outer edge of the left bone to the white beside the guard on the right; the bones stand at 28 degrees from one another, the guard a plain bar on top with a white either side of it. The other four pass under the guard, showing below the paper, and come out beyond the pivot as round-ended butts that are narrow where they start.",
@@ -223,7 +247,11 @@ export const genjiGuruma = defineCrest({
   romaji: "genji-guruma",
   frame: "none",
   motifs: [{ motif: "wheel", count: 1, arrangement: "single" }],
-  families: [],
+  families: [fam("Sato", "佐藤", "さとう")],
+  familySources: [
+    { en: "Sato (One Satō household in Tome, Miyagi) — Sanuma Rotary Club bulletin, no. 34, member’s account",
+      ja: "佐藤（宮城県登米市の佐藤家） — 佐沼ロータリークラブ週報 第34号・会員の家の記録", url: "https://sanuma-rc.jp/wp-content/uploads/2021-2022_2819_34.pdf" },
+  ],
   aliases: ["cart wheel", "ox-cart wheel", "goshoguruma", "wheel"],
   construction: {
     en: "A cart wheel: a rim in eight parts, a ring of eight felloes inside it, eight spokes that widen outwards from the hub to the felloes, and a hub. The rim's joins lie on the lines of the spokes, and one spoke meets each felloe in its middle.",
@@ -357,6 +385,10 @@ export const yotsumeYui = defineCrest({
   frame: "none",
   motifs: [{ motif: "four-eyes", count: 4, arrangement: "quartered" }],
   families: [fam("Sasaki", "佐々木", "ささき"), fam("Kyogoku", "京極", "きょうごく")],
+  familySources: [
+    { en: "Sasaki (Ōmi Sasaki, Rokkaku branch) — the blog 佐々木哲学校, History of the Four-Eye Crest, with the Sasaki genealogies",
+      ja: "佐々木（近江の佐々木氏の六角家） — 佐々木哲のブログ「四つ目結紋の歴史」（佐々木系図など）", url: "https://satetsu.seesaa.net/article/200504article_2.html" },
+  ],
   aliases: ["four squares", "sasaki", "yotsume"],
   construction: {
     en: "Four squares stood on their corners in a square, a narrow white cross between them, and a small square eye in the middle of each.",

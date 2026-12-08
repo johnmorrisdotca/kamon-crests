@@ -16,6 +16,10 @@ export const RING_WORDS = {
   romaji: ["maru ni", "maruni"],
 };
 
+export const FAMILY_SEARCH_TERMS = {
+  ryu: { en: ["ryu", "ryū", "ryuu", "ryo", "ryō", "ryou", "tatsu", "dragon"], ja: ["竜", "龍", "りゅう", "りょう", "たつ"] },
+};
+
 export const MOTIF_SEARCH_TERMS = {
   hollyhock: { en: ["hollyhock leaf", "hollyhock leaves"], ja: "葵の葉" },
   "sword-leaf": { en: ["arrowhead"], ja: "沢瀉" },

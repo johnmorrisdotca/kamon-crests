@@ -322,6 +322,19 @@ describe("a search for a family", () => {
     }
   });
 
+  it.each([
+    ["hoo", ["鳳凰", "ほうおう", "hōō", "hoo", "houou", "phoenix"]],
+    ["taisho-eboshi", ["烏帽子", "えぼし", "taishō eboshi", "taisho eboshi", "court cap"]],
+    ["hoshi-kabuto", ["兜", "かぶと", "kabuto", "helmet"]],
+    ["daki-shuro", ["棕櫚", "しゅろ", "shuro", "palm"]],
+    ["niwa-hiyodori", ["鵯", "ひよどり", "hiyodori", "bulbul"]],
+    ["tomari-taka", ["鷹", "たか", "taka", "hawk"]],
+  ])("finds %s by the family's kanji, kana, romaji and English name", (id, words) => {
+    for (const word of words) {
+      expect(findCrests({ text: word }).some((record) => record.id === id), word).toBe(true);
+    }
+  });
+
   it("keeps every crest that matched and lists none twice, and leaves the order alone when no family is named", () => {
     const found = findCrests({ text: "fuji" });
     expect(new Set(found.map((one) => one.id)).size).toBe(found.length);

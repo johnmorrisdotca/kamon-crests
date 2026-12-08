@@ -7,6 +7,22 @@ import { facets, findCrests, partsOf, rankCrests } from "./search";
 const ids = (query: Parameters<typeof findCrests>[0]): string[] => findCrests(query).map((record) => record.id);
 
 describe("findCrests", () => {
+  it.each([
+    [["佐藤", "さとう", "サトウ", "Sato", "Satō"], ["sagari-fuji", "genji-guruma"]],
+    [["鈴木", "すずき", "Suzuki"], ["sagari-fuji", "fuji-no-maru"]],
+    [["田中", "たなか", "Tanaka"], ["sagari-fuji", "mokko", "hidari-mitsu-tomoe"]],
+  ])("finds each recorded house crest for %j in catalogue and family search", (spellings, crests) => {
+    for (const spelling of spellings) {
+      expect(ids({ text: spelling })).toEqual(expect.arrayContaining(crests));
+      expect(ids({ family: spelling })).toEqual(expect.arrayContaining(crests));
+    }
+  });
+
+  it("keeps separately recorded kanji spellings of Saito distinct", () => {
+    expect(ids({ family: "斎藤" })).toContain("kikyo");
+    expect(ids({ family: "斉藤" })).toEqual(["sagari-fuji"]);
+    expect(ids({ text: "さいとう" })).toEqual(expect.arrayContaining(["sagari-fuji", "kikyo"]));
+  });
   it("finds every crest for an empty query, in the catalogue's order", () => {
     expect(findCrests()).toEqual([...MANIFEST]);
   });
@@ -114,6 +130,18 @@ describe("findCrests", () => {
 });
 
 describe("facets and partsOf", () => {
+  it("finds the rain dragon by dragon readings before the string-spun spool", () => {
+    for (const text of ["ryu", "ryū", "ryuu", "ryo", "ryō", "ryou", "tatsu", "dragon", "竜", "龍", "りゅう", "りょう", "たつ"]) {
+      const found = ids({ text });
+      const dragon = found.indexOf("amaryo-no-maru");
+      const spool = found.indexOf("ryugo");
+      expect(dragon, text).toBeGreaterThanOrEqual(0);
+      expect(spool < 0 || dragon < spool, text).toBe(true);
+      expect(found, text).toContain("ryo-mitsu-uroko");
+    }
+    for (const text of ["amaryu", "amaryo"]) expect(ids({ text }), text).toEqual(expect.arrayContaining(["amaryo-no-maru", "irechigai-amaryo"]));
+  });
+
   it("counts the crests with each part, narrowing with the search", () => {
     const all = facets();
     expect(all.frames.none).toBeGreaterThan(10);
