@@ -2,6 +2,7 @@ import { RING_GAP } from "../construct/builder.ts";
 import { yonezuZasaBuild } from "./drawn/yonezu-zasa.ts";
 import { kameiZasaBuild } from "./drawn/kamei-zasa.ts";
 import { yukimochiNeZasaBuild } from "./drawn/sasa-snow-roots.ts";
+import { uesugiZasaBuild } from "./drawn/uesugi-zasa.ts";
 import { sanmaiKumaZasaBuild } from "./drawn/sasa-stems.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
@@ -128,4 +129,26 @@ export const yonezuZasa = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "right page, fourth row, second column from the right: 米津ささ", ja: "右頁、四段目、右から二列目「米津ささ」" }, read: "2026-11-28", measured: true },
   placementBuild: { module: new URL("./drawn/yonezu-zasa.ts", import.meta.url), export: "yonezuZasaBuild" },
   build: yonezuZasaBuild,
+});
+
+export const uesugiZasa = defineCrest({
+  id: "uesugi-zasa",
+  name: { en: "Uesugi bamboo grass", ja: "上杉笹" },
+  reading: "うえすぎざさ",
+  romaji: "uesugi zasa",
+  frame: "ring-medium",
+  motifs: [{ motif: "bamboo-grass", count: 1, arrangement: "single" }, { motif: "sparrow", count: 2, arrangement: "facing" }],
+  families: [{ en: "Uesugi", ja: "上杉", reading: "うえすぎ" }],
+  aliases: ["上杉ささ", "上杉竹に雀", "うえすぎささ", "Uesugi bamboo and sparrows"],
+  note: {
+    en: "The facing sparrows are exact mirror images. The outer band uses the standard ring.",
+    ja: "向かい合う雀は左右対称です。いちばん外には標準の中輪を使います。",
+  },
+  construction: {
+    en: "Two sparrows face over pointed bamboo-grass leaves, inside a fine circle and an outer band. The leaf tips, curved feather ends, beaks and cheeks follow the print. The wing and tail fan out from each bird's head and shoulder. One bird and the side leaves are measured on the left with the right side set out as their mirror.",
+    ja: "先のとがった笹の葉の上で二羽の雀が向かい合い、細い輪と外側の帯が囲みます。葉先、羽の丸い先、くちばし、頬は紋帳の図をもとに作図します。翼と尾は頭と肩のまわりに広がります。左の雀と葉を測り、右にはその鏡写しを置きます。",
+  },
+  measured: "In the printed cell the outer edge has a radius of about 148 pixels, the middle edge about 127, and the innermost about 119. The drawing regularises the two inner edges to 126 and 119 pixels about the outer ring's centre, sets their outer reach to 75.7 page units, and uses the package's 16.8-unit band with a 3.5-unit gap. The central blade reaches about 80 pixels above the centre; the shoulder leaves open about 105 pixels to either side, and the lower blades meet near the axis about 119 pixels below it. The pairs of leaf and feather edges are read from the left; the two printed beaks meet 2 pixels left of the ring's axis, while the drawing separates them by 6 pixels across that axis. Printed leaf midrib and throat line widths are about 3–5 pixels; the drawing uses gaps in that range. The printed eyes are separately shaped; the drawing makes both round, 4.8 pixels in radius.",
+  source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "right page, third row, second column from the right: 上杉さゝ", ja: "右頁、三段目、右から二列目「上杉さゝ」" }, read: "2026-12-09", measured: true },
+  build: uesugiZasaBuild,
 });
