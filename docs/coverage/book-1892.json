@@ -624,7 +624,7 @@
   {"frame": 24, "page": "L", "row": 4, "col": 3, "label": "ワリむめばち", "name": "割り梅鉢", "reading": "わりうめばち", "family": "梅", "labelConfidence": "sure", "ourId": "wari-umebachi"},
   {"frame": 24, "page": "L", "row": 4, "col": 4, "label": "三ッ盛むめ", "name": "三つ盛り梅", "reading": "みつもりうめ", "family": "梅", "labelConfidence": "sure", "ourId": "mitsumori-ume"},
   {"frame": 25, "page": "R", "row": 1, "col": 1, "label": "雁金むめ", "name": "雁金梅", "reading": "かりがねうめ", "family": "梅", "labelConfidence": "sure", "ourId": null},
-  {"frame": 25, "page": "R", "row": 1, "col": 2, "label": "のぞきむめばち", "name": "覗き梅鉢", "reading": "のぞきうめばち", "family": "梅", "labelConfidence": "sure", "ourId": null},
+  {"frame": 25, "page": "R", "row": 1, "col": 2, "label": "のぞきむかふ梅", "name": "覗き向こう梅", "reading": "のぞきむこううめ", "family": "梅", "labelConfidence": "sure", "ourId": "nozoki-muko-ume"},
   {"frame": 25, "page": "R", "row": 1, "col": 3, "label": "木むら花むめ", "name": "木村花梅", "reading": "きむらはなうめ", "family": "梅", "labelConfidence": "sure", "ourId": null},
   {"frame": 25, "page": "R", "row": 1, "col": 4, "label": "かげ捻ぢむめ", "name": "陰捻じ梅", "reading": "かげねじうめ", "family": "梅", "labelConfidence": "likely", "ourId": "kage-neji-ume"},
   {"frame": 25, "page": "R", "row": 2, "col": 1, "label": "三ッワリむめ", "name": "三つ割り梅", "reading": "みつわりうめ", "family": "梅", "labelConfidence": "sure", "ourId": null},

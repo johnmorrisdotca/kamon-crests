@@ -536,6 +536,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 97 guides, 3 shapes, 124 steps.
 
+## Peeping front-facing plum blossom · 覗き向こう梅 (`nozoki-muko-ume`)
+
+Five overlapping petals peek up from the bottom of a thin ring. Thirteen stamens fan out from the part of the heart above the rim.
+
+重なった五枚の花びらが、細い輪の下からのぞきます。縁から見える花の中心を起点に、しべを十三本扇形に広げます。
+
+Note: The print groups thirteen rays across about 130°. Space them every 11° and leave a 1.5-unit paper gap inside the ring. (図では十三本のしべが約130度の範囲に並びます。11度ずつにそろえ、輪の内側に幅1.5単位の白を残しました。)
+
+Measured: The ring in this cell is about 314 pixels across and the flower rises from its inner foot to just below the horizontal centre. At .61 units per print pixel, the band is 6.4 units wide, the crown petal's radius is 36, and the visible heart rises 16 units. The side petals are mirrored from the print's unequal pair.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, first row, second column from the right: のぞきむかふ梅 (右頁、一段目、右から二列目「のぞきむかふ梅」); public domain (保護期間満了); read 2026-12-09.
+
+52 guides, 4 shapes, 73 steps.
+
 ## Side-view plum blossom · 横見梅 (`yokomi-ume`)
 
 Two rounded rear petals carry a fan of nine white stamens. Three nearer petals overlap them. A pointed calyx rests against the front petal and its stalk curves down to the right.

@@ -33582,11 +33582,26 @@
   "familyEn": "Plum",
   "tier": 3,
   "sources": [
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 24, left page, row 2, column 3 (name only)",
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 25, right page, row 1, column 2 (name only)"
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 24, left page, row 2, column 3 (name only)"
   ],
   "houses": [],
   "bookSpelling": "のぞきむめばち"
+ },
+ {
+  "ja": "覗き向こう梅",
+  "reading": "のぞきむこううめ",
+  "romaji": "nozoki mukō ume",
+  "en": "Peeping front-facing plum blossom",
+  "chapter": "plants",
+  "family": "梅",
+  "familyReading": "うめ",
+  "familyEn": "Plum",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 25, right page, row 1, column 2 (name only)"
+  ],
+  "houses": [],
+  "bookSpelling": "のぞきむかふ梅"
  },
  {
   "ja": "梅鶴",

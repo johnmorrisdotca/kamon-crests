@@ -7,6 +7,7 @@ import { yaeUmeBuild, utenaPlumBuild, nozokiPlumBuild, nejiPlumBuild, yaeMukoUme
 import { defineCrest, fam } from "./util.ts";
 import { wariUmebachiBuild } from "./drawn/wari-umebachi.ts";
 import { mukoUmeKuzushiBuild } from "./drawn/muko-ume-kuzushi.ts";
+import { nozokiMukoUmeBuild } from "./drawn/nozoki-muko-ume.ts";
 
 export const yaeUme = defineCrest({
   id: "yae-ume",
@@ -89,6 +90,30 @@ export const nozokiUmebachi = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "left page, second row, third column from the right: のぞきむめばち", ja: "左頁、二段目、右から三列目「のぞきむめばち」" }, read: "2026-11-26", measured: true },
   build(c) {
     nozokiPlumBuild(c, c.ring("ring-thin"));
+  },
+});
+
+export const nozokiMukoUme = defineCrest({
+  id: "nozoki-muko-ume",
+  name: { en: "Peeping front-facing plum blossom", ja: "覗き向こう梅" },
+  reading: "のぞきむこううめ",
+  romaji: "nozoki mukō ume",
+  frame: "ring-thin",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["のぞきむかふ梅", "覗き向う梅"],
+  construction: {
+    en: "Five overlapping petals peek up from the bottom of a thin ring. Thirteen stamens fan out from the part of the heart above the rim.",
+    ja: "重なった五枚の花びらが、細い輪の下からのぞきます。縁から見える花の中心を起点に、しべを十三本扇形に広げます。",
+  },
+  note: {
+    en: "The print groups thirteen rays across about 130°. Space them every 11° and leave a 1.5-unit paper gap inside the ring.",
+    ja: "図では十三本のしべが約130度の範囲に並びます。11度ずつにそろえ、輪の内側に幅1.5単位の白を残しました。",
+  },
+  measured: "The ring in this cell is about 314 pixels across and the flower rises from its inner foot to just below the horizontal centre. At .61 units per print pixel, the band is 6.4 units wide, the crown petal's radius is 36, and the visible heart rises 16 units. The side petals are mirrored from the print's unequal pair.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, first row, second column from the right: のぞきむかふ梅", ja: "右頁、一段目、右から二列目「のぞきむかふ梅」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    nozokiMukoUmeBuild(c);
   },
 });
 

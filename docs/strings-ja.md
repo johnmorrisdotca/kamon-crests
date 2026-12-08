@@ -750,6 +750,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chu-kage-ebira-ume` name | 中陰箙梅 (ちゅうかげえびらうめ) | Quiver plum blossom in middle shadow |
 | `chu-kage-ebira-ume` construction | 二重の輪郭の花びら三枚の上に、浅い扇形に雄しべを広げます。開いたがくから茎を下へ、片側へ曲げます。 | Three double-edged lobes sit under a shallow fan of stamens. The calyx is open and the stalk turns down to one side. |
 | `chu-kage-ebira-ume` source, place | 右頁、二段目、右から四列目「中かげゑびら梅」 | right page, second row, fourth column from the right: 中かげゑびら梅 |
+| `nozoki-muko-ume` name | 覗き向こう梅 (のぞきむこううめ) | Peeping front-facing plum blossom |
+| `nozoki-muko-ume` construction | 重なった五枚の花びらが、細い輪の下からのぞきます。縁から見える花の中心を起点に、しべを十三本扇形に広げます。 | Five overlapping petals peek up from the bottom of a thin ring. Thirteen stamens fan out from the part of the heart above the rim. |
+| `nozoki-muko-ume` note | 図では十三本のしべが約130度の範囲に並びます。11度ずつにそろえ、輪の内側に幅1.5単位の白を残しました。 | The print groups thirteen rays across about 130°. Space them every 11° and leave a 1.5-unit paper gap inside the ring. |
+| `nozoki-muko-ume` source, place | 右頁、一段目、右から二列目「のぞきむかふ梅」 | right page, first row, second column from the right: のぞきむかふ梅 |
 | `yokomi-ume` name | 横見梅 (よこみうめ) | Side-view plum blossom |
 | `yokomi-ume` construction | 後ろの丸い花びら二枚に、白い雄しべ九本を扇形に置きます。その手前に花びら三枚を重ねます。尖ったがくが正面の花びらに重なり、茎は右下へ曲がります。 | Two rounded rear petals carry a fan of nine white stamens. Three nearer petals overlap them. A pointed calyx rests against the front petal and its stalk curves down to the right. |
 | `yokomi-ume` source, place | 左頁、一段目、右から一列目「横見むめ」 | left page, first row, first column from the right: 横見むめ |

@@ -30,6 +30,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **覗き向こう梅 (`nozoki-muko-ume`).** The blossom and its fan of stamens peek over the lower rim in frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、輪の下から花びらと扇形のしべがのぞく紋を描きました。
+
 - **中三つ蔓蔦 (`chu-mitsu-tsuru-tsuta`).** Three outward ivy leaves and six inward curls in the thin ring on frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、外向きの葉三枚と内向きの巻き六つを細い輪に収めた紋を描きました。
 
 - **三つ蔓蔦 (`mitsu-tsuru-tsuta`).** Three ivy leaves inside forked, curling vines from frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、二股に分かれて先が巻く蔓と、三枚の蔦の葉を描きました。
