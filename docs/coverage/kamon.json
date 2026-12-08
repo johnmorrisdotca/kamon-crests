@@ -24323,6 +24323,22 @@
   "houses": []
  },
  {
+  "ja": "うねり亀甲",
+  "reading": "うねりきっこう",
+  "romaji": "uneri kikkō",
+  "en": "Winding tortoise shell",
+  "chapter": "patterns",
+  "family": "亀甲",
+  "familyReading": "きっこう",
+  "familyEn": "Tortoise shell",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 41, right page, row 4, column 1"
+  ],
+  "houses": [],
+  "bookSpelling": "うねりきつかう"
+ },
+ {
   "ja": "亀甲",
   "reading": "きっこう",
   "romaji": "kikkō",

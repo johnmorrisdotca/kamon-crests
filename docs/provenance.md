@@ -10321,6 +10321,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 40 guides, 2 shapes, 52 steps.
 
+## Winding tortoise shell · うねり亀甲 (`uneri-kikko`)
+
+Three open bands wind around a small rounded triangular space. Each has angular outer edges and curved inner edges. In the print the rim is about 306 pixels wide and the band of the rim about 11 pixels thick. The motif's free ends reach about 129–143 pixels from the centre, and the upright run at the left is about 28 pixels wide. The drawing uses exact 120° turns and 3.5-pixel offsets at the overlaps. It scales the adopted 133-pixel reach to 75.7 units inside the standard medium ring. The caption reads うねりきつかう, with the last four kana written to the left of the first three.
+
+端の開いた三本の帯を、小さな丸みのある三角形の空きのまわりに組みます。帯の外側は角をつけ、内側は弧で曲げます。紋帳の輪は直径約306ピクセル、幅約11ピクセルです。帯の端は中心から約129〜143ピクセルにあり、左の縦の部分は幅約28ピクセルです。作図では120度ずつ等しく回し、重なりに原寸で幅3.5ピクセルのすき間を残します。図柄の中心から外までを133ピクセルとし、中輪の内側で75.7に縮めます。銘は「うねりきつかう」で、右に「うねり」、左に「きつかう」とあります。
+
+Note: The print has a narrow rim. The drawing uses the medium ring and equal third turns. (紋帳の輪は細めです。中輪を使い、帯を三等分に回しました。)
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, right page, fourth row, first column from the right: うねりきつかう (右頁、四段目、右から一列目「うねりきつかう」); public domain (保護期間満了); read 2026-12-08.
+
+29 guides, 10 shapes, 47 steps.
+
 ## Bishamon tortoise shell · 毘沙門亀甲 (`bishamon-kikko`)
 
 A honeycomb of hexagons, one corner up, a central one left empty and three trefoils round it, one on top and one at each lower side. A trefoil is three hexagons round one shared corner. Each is a heavy band along its outline, a thin line a narrow white gap inside it, and a three-armed Y from the shared corner into the three hexagons. The trefoils share their outlines where they meet.
