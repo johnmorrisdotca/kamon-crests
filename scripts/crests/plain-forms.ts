@@ -349,7 +349,7 @@ export const mitsuHikiryo = defineCrest({
     { en: "Miura (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 673",
       ja: "三浦（平氏良文流） — 沼田頼輔『日本紋章学』673コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/673" },
     { en: "Ishii (Line not recorded) — Numata, Japanese Heraldry, frame 674",
-      ja: "石井（未勘） — 沼田頼輔『日本紋章学』674コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/674" },
+      ja: "石井（系統不明） — 沼田頼輔『日本紋章学』674コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/674" },
   ],
   aliases: ["three lines"],
   construction: {

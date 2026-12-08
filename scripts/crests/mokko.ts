@@ -37,7 +37,7 @@ export const mokko = defineCrest({
     { en: "Shibata (Seiwa Genji branch) · Takagi (Seiwa Genji, Yorichika line) · Takeuchi (Seiwa Genji branch) · Tanaka (Seiwa Genji, Yoshiie line, Nitta junior branch) — Numata, Japanese Heraldry, frame 684",
       ja: "柴田（清和源氏支流）、高木（清和源氏頼親流）、竹内（清和源氏支流）、田中（清和源氏義家流新田庶流） — 沼田頼輔『日本紋章学』684コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/684" },
     { en: "Ogawa (Fujiwara, Hidesato line) · Kaneko (Taira, Yoshifumi line) · Goto (Fujiwara, Toshihito line) · Takada (Taira, Takamune line) · Nakayama (Fujiwara branch) · Nishimura (Genji, line not recorded) · Hayashi (Fujiwara branch) · Hirano (Taira, Koremasa line, Hōjō branch) · Mori (Fujiwara branch) · Wada (Taira branch) — Numata, Japanese Heraldry, frame 685",
-      ja: "小川（藤原氏秀郷流）、金子（平氏良文流）、後藤（藤原氏利仁流）、高田（平氏高棟流）、中山（藤原氏支流）、西村（未勘源氏）、林（藤原氏支流）、平野（平氏維将流北条支流）、森（藤原氏支流）、和田（平氏支流） — 沼田頼輔『日本紋章学』685コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/685" },
+      ja: "小川（藤原氏秀郷流）、金子（平氏良文流）、後藤（藤原氏利仁流）、高田（平氏高棟流）、中山（藤原氏支流）、西村（源氏、系統不明）、林（藤原氏支流）、平野（平氏維将流北条支流）、森（藤原氏支流）、和田（平氏支流） — 沼田頼輔『日本紋章学』685コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/685" },
     { en: "Ueno (Ban clan) · Yamada (Sugawara clan) — Numata, Japanese Heraldry, frame 686",
       ja: "上野（伴氏）、山田（菅原氏） — 沼田頼輔『日本紋章学』686コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/686" },
     { en: "Kudo (Nanbu retainers, including Kudō Suketaka’s family) — Kinsei Komonjokan, historical record no. 57212, the hut and quince listing",

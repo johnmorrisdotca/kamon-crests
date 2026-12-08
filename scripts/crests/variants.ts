@@ -45,8 +45,8 @@ export const maruNiTsuta = defineCrest({
   motifs: [{ motif: "ivy", count: 1, arrangement: "single" }],
   families: [fam("Morita", "森田", "もりた")],
   familySources: [
-    { en: "Morita (Nasu branch, Nasu-Karasuyama, Tochigi) — Takazawa, Surname-to-Crest Dictionary, Morita, via the source index",
-      ja: "森田（栃木県那須烏山市の那須氏の一族） — 高澤等『苗字から引く家紋の事典』森田の項（出典索引経由）", url: "https://folklore2017.com/kamon/kamon2/0337.htm" },
+    { en: "Morita (the surname's recorded crests) — Takazawa, Surname-to-Crest Dictionary, Morita, via the source index",
+      ja: "森田（名字別の記録にある家紋） — 高澤等『苗字から引く家紋の事典』森田の項（出典索引経由）", url: "https://folklore2017.com/kamon/kamon2/0337.htm" },
   ],
   aliases: ["ivy in a ring"],
   construction: {

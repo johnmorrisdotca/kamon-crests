@@ -23,6 +23,18 @@ test("shows each samurai with their crests, drawn ones opening their cards in th
   await expect(page.getByTestId("detail-title")).toBeVisible();
 });
 
+test("shows the recorded crests for a surname searched in kanji, kana or romaji", async ({ page }) => {
+  for (const spelling of ["佐藤", "さとう", "サトウ", "Sato"]) {
+    await page.goto(`/?tab=samurai&q=${encodeURIComponent(spelling)}`);
+    const tiles = page.locator("#samurai-surname-crests");
+    await expect(page.locator("#samurai-surname")).toBeVisible();
+    await expect(tiles.getByTestId("sam-crest-sagari-fuji")).toBeVisible();
+    await expect(tiles.getByTestId("sam-crest-genji-guruma")).toBeVisible();
+  }
+  await page.goto("/?tab=samurai&q=zzzz");
+  await expect(page.locator("#samurai-surname")).toBeHidden();
+});
+
 test("shows finished crests without pointer action, including below the fold", async ({ page }) => {
   const stepRequests = [];
   page.on("request", (request) => {

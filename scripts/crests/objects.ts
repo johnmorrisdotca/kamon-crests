@@ -385,8 +385,8 @@ export const yotsumeYui = defineCrest({
   motifs: [{ motif: "four-eyes", count: 4, arrangement: "quartered" }],
   families: [fam("Sasaki", "佐々木", "ささき"), fam("Kyogoku", "京極", "きょうごく")],
   familySources: [
-    { en: "Sasaki (Ōmi Sasaki, Rokkaku branch) — Tōru Sasaki, History of the Four-Eye Crest, with the Sasaki genealogies",
-      ja: "佐々木（近江の佐々木氏の六角家） — 佐々木哲「四つ目結紋の歴史」（佐々木系図など）", url: "https://satetsu.seesaa.net/article/200504article_2.html" },
+    { en: "Sasaki (Ōmi Sasaki, Rokkaku branch) — the blog 佐々木哲学校, History of the Four-Eye Crest, with the Sasaki genealogies",
+      ja: "佐々木（近江の佐々木氏の六角家） — 佐々木哲のブログ「四つ目結紋の歴史」（佐々木系図など）", url: "https://satetsu.seesaa.net/article/200504article_2.html" },
   ],
   aliases: ["four squares", "sasaki", "yotsume"],
   construction: {
@@ -410,10 +410,6 @@ export const maruNiSumitateYotsume = defineCrest({
   frame: "ring-medium",
   motifs: [{ motif: "four-eyes", count: 4, arrangement: "quartered" }],
   families: [fam("Wada", "和田", "わだ")],
-  familySources: [
-    { en: "Wada (Wada of Kōka, Shiga. Sasaki and Seiwa Genji origins are recorded) — Takazawa, Surname-to-Crest Dictionary, Wada, via the source index",
-      ja: "和田（滋賀県甲賀市の和田家。佐々木氏、清和源氏の二つの系統が記録されている） — 高澤等『苗字から引く家紋の事典』和田の項（出典索引経由）", url: "https://folklore2017.com/kamon/kamon2/0141.htm" },
-  ],
   aliases: ["four eyes in ring", "ringed four squares", "丸に四つ目", "丸に隅立て四つ目結"],
   construction: {
     en: "The four eyes, stood on their corners, inside a ring about a twentieth of the diameter thick, their near corners a little way from the middle so that a narrow white cross runs between them, and their far corners well short of the ring.",

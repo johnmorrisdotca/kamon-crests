@@ -144,7 +144,7 @@ export const hidariFutatsuTomoe = defineCrest({
       ja: "杉本（平氏支流） — 沼田頼輔『日本紋章学』640コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/640" },
     { en: "Fukuda (Fujiwara branch) — Numata, Japanese Heraldry, frame 642",
       ja: "福田（藤原氏支流） — 沼田頼輔『日本紋章学』642コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/642" },
-    { en: "Koyama (Shimotsuke Oyama house) — Saitama Prefectural Library, exhibition crest index",
+    { en: "Koyama (Shimotsuke Oyama house) — Saitama Prefectural Library, list of related crests",
       ja: "小山（下野の小山氏） — 埼玉県立図書館「関係家紋一覧」", url: "https://www.lib.pref.saitama.jp/reference/docs/libletter38.pdf#page=12" },
   ],
   aliases: ["futatsudomoe", "futatsu tomoe", "two tomoe", "二つ巴"],

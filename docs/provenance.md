@@ -352,7 +352,7 @@ Measured: The plain 梅鉢 of the 1892 crest book (frame 24, row 3, column 3 fro
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, third row, second column from the right: ほしむめばち (星梅鉢, five discs round a plain middle disc) (左頁、三段目、右から二列目「ほしむめばち」（星梅鉢。五つの円が、中に何もない円を囲む図）); public domain (保護期間満了); read 2026-12-07.
 
 - Family use / 使用の記録 — Sugawara (Sugawara-descended houses and the Tenmangū tradition) — Numata, Japanese Heraldry, plum chapter, cited by Kanazawa City Library / 菅原（菅原氏の流れをくむ家と天満宮の信仰） — 金沢市図書館の調べ方案内が引く沼田頼輔『日本紋章学』梅の章 ([Source / 出典](https://crd.ndl.go.jp/reference/entry/index.php?id=1000361639&page=ref_view))
-- Family use / 使用の記録 — Fukuda (Genji, line not recorded) · Yokoyama (Sugawara clan) — Numata, Japanese Heraldry, frame 298 / 福田（未勘源氏）、横山（菅原氏） — 沼田頼輔『日本紋章学』298コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/298))
+- Family use / 使用の記録 — Fukuda (Genji, line not recorded) · Yokoyama (Sugawara clan) — Numata, Japanese Heraldry, frame 298 / 福田（源氏、系統不明）、横山（菅原氏） — 沼田頼輔『日本紋章学』298コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/298))
 
 10 guides, 6 shapes, 22 steps.
 
@@ -1130,7 +1130,7 @@ Measured: The 丸に片ばミ of the 1892 crest book (frame 15, left page, row 3
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, left page, third row, third column from the right: 丸に片ばミ (左頁、三段目、右から三列目「丸に片ばミ」); public domain (保護期間満了); read 2026-12-06.
 
-- Family use / 使用の記録 — Morita (Asaba, Sakado, Saitama. Lineage disputed) — Takazawa, Surname-to-Crest Dictionary, Morita, via the source index / 森田（埼玉県坂戸市浅羽。出自には諸説ある） — 高澤等『苗字から引く家紋の事典』森田の項（出典索引経由） ([Source / 出典](https://folklore2017.com/kamon/kamon2/0337.htm))
+- Family use / 使用の記録 — Morita (the surname's recorded crests) — Takazawa, Surname-to-Crest Dictionary, Morita, via the source index / 森田（名字別の記録にある家紋） — 高澤等『苗字から引く家紋の事典』森田の項（出典索引経由） ([Source / 出典](https://folklore2017.com/kamon/kamon2/0337.htm))
 
 26 guides, 5 shapes, 44 steps.
 
@@ -1154,7 +1154,7 @@ Measured: Frame 15: the upper blade reaches the outer circle. Its shoulder is ab
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, left page, first row, fourth column from the right: 剣片ばミ (左頁、一段目、右から四列目「剣片ばミ」); public domain (保護期間満了); read 2026-11-25.
 
-- Family use / 使用の記録 — Sakai (Seiwa Genji, Yoshiie line, branch related to the Matsudaira) · Sakamoto (Seiwa Genji branch) — Numata, Japanese Heraldry, frame 316 / 酒井（清和源氏義家流松平別流）、坂本（清和源氏支流） — 沼田頼輔『日本紋章学』316コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/316))
+- Family use / 使用の記録 — Sakai (Seiwa Genji branch) · Sakamoto (Seiwa Genji branch) — Numata, Japanese Heraldry, frame 316 / 酒井（清和源氏支流）、坂本（清和源氏支流） — 沼田頼輔『日本紋章学』316コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/316))
 - Family use / 使用の記録 — Kobayashi (Fujiwara, Toshihito line) · Hirano (Hata clan) — Numata, Japanese Heraldry, frame 317 / 小林（藤原氏利仁流）、平野（秦氏） — 沼田頼輔『日本紋章学』317コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/317))
 
 14 guides, 7 shapes, 30 steps.
@@ -2027,10 +2027,10 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 Variant: No cell of its own in the 1892 crest book: the book prints the five-three paulownia only in a ring, 丸に五三きり (frame 38, left page, third row, the leftmost cell), the package's maru-ni-gosan-no-kiri, and on a black disc, 石持五三きり (second row, second column from the right). This is the ringed cell's paulownia without the ring. (1892年の紋帳に、この紋そのものの図はありません。紋帳の五三桐は、輪に入った「丸に五三きり」（38コマ、左頁、三段目、いちばん左。このパッケージの「丸に五三桐」）と、黒い丸の中の「石持五三きり」（二段目、右から二列目）だけです。この紋は、輪に入った図の桐を輪なしで描いたものです。)
 
 - Family use / 使用の記録 — Matsumoto (Seiwa Genji, Mitsuyoshi line) — Numata, Japanese Heraldry, frame 250 / 松本（清和源氏満快流） — 沼田頼輔『日本紋章学』250コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/250))
-- Family use / 使用の記録 — Sasaki (Uda Genji (surname printed as 佐佐木)) — Numata, Japanese Heraldry, frame 251 / 佐々木（宇多源氏（原文の名字は「佐佐木」）） — 沼田頼輔『日本紋章学』251コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/251))
+- Family use / 使用の記録 — Sasaki (Uda Genji (surname printed as 佐佐木)) — Numata, Japanese Heraldry, frame 251 / 佐々木（宇多源氏。原文の表記は「佐佐木」） — 沼田頼輔『日本紋章学』251コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/251))
 - Family use / 使用の記録 — Kimura (Fujiwara, Hidesato line) — Numata, Japanese Heraldry, frame 252 / 木村（藤原氏秀郷流） — 沼田頼輔『日本紋章学』252コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/252))
 - Family use / 使用の記録 — Miyazaki (Fujiwara branch) — Numata, Japanese Heraldry, frame 253 / 宮崎（藤原氏支流） — 沼田頼輔『日本紋章学』253コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/253))
-- Family use / 使用の記録 — Ishii (Line not recorded) — Numata, Japanese Heraldry, frame 254 / 石井（未勘） — 沼田頼輔『日本紋章学』254コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/254))
+- Family use / 使用の記録 — Ishii (Line not recorded) — Numata, Japanese Heraldry, frame 254 / 石井（系統不明） — 沼田頼輔『日本紋章学』254コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/254))
 
 87 guides, 8 shapes, 130 steps.
 
@@ -3027,7 +3027,7 @@ Measured: 伊呂波分新撰紋帳 (1892), NDL 780550, frame 20, left page, thir
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, third row, third column counted from the right: たちばな (measured, and drawn with compass and ruler) (左頁、三段目、右から三列目「たちばな」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-05.
 
 - Family use / 使用の記録 — Kojima (Seiwa Genji, Mitsumasa line) — Numata, Japanese Heraldry, frame 327 / 小島（清和源氏満政流） — 沼田頼輔『日本紋章学』327コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/327))
-- Family use / 使用の記録 — Ishii (Genji, line not recorded) · Ono (Fujiwara branch) · Okamoto (Tachibana clan) · Ono (Ono clan) · Kimura (Fujiwara, Hidesato line) · Kubo (Fujiwara branch) · Yamazaki (Tachibana clan) — Numata, Japanese Heraldry, frame 328 / 石井（未勘源氏）、大野（藤原氏支流）、岡本（橘氏）、小野（小野氏）、木村（藤原氏秀郷流）、久保（藤原氏支流）、山崎（橘氏） — 沼田頼輔『日本紋章学』328コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/328))
+- Family use / 使用の記録 — Ishii (Genji, line not recorded) · Ono (Fujiwara branch) · Okamoto (Tachibana clan) · Ono (Ono clan) · Kimura (Fujiwara, Hidesato line) · Kubo (Fujiwara branch) · Yamazaki (Tachibana clan) — Numata, Japanese Heraldry, frame 328 / 石井（源氏、系統不明）、大野（藤原氏支流）、岡本（橘氏）、小野（小野氏）、木村（藤原氏秀郷流）、久保（藤原氏支流）、山崎（橘氏） — 沼田頼輔『日本紋章学』328コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/328))
 
 73 guides, 8 shapes, 121 steps.
 
@@ -3089,7 +3089,7 @@ Measured: 伊呂波分新撰紋帳 (1892), NDL 780550, frame 20, left page, thir
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, third row, second column counted from the right: 丸にたちばな (measured, and drawn with compass and ruler) (左頁、三段目、右から二列目「丸にたちばな」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-05.
 
-- Family use / 使用の記録 — Taniguchi (Sasaki branch at Taniguchi, Nagahama, Shiga) — Takazawa, Surname-to-Crest Dictionary, Taniguchi, via the source index / 谷口（滋賀県長浜市谷口町。宇多源氏の佐々木氏の一族） — 高澤等『苗字から引く家紋の事典』谷口の項（出典索引経由） ([Source / 出典](https://folklore2017.com/kamon/kamon2/0352.htm))
+- Family use / 使用の記録 — Taniguchi (the surname's recorded crests) — Takazawa, Surname-to-Crest Dictionary, Taniguchi, via the source index / 谷口（名字別の記録にある家紋） — 高澤等『苗字から引く家紋の事典』谷口の項（出典索引経由） ([Source / 出典](https://folklore2017.com/kamon/kamon2/0352.htm))
 
 64 guides, 9 shapes, 110 steps.
 
@@ -3612,7 +3612,7 @@ The ivy leaf inside a ring about a tenth of the diameter thick, a narrow white l
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, fourth row, first column counted from the right: 丸に蔦 (左頁、四段目、右から一列目「丸に蔦」); public domain (保護期間満了); read 2026-11-25.
 
-- Family use / 使用の記録 — Morita (Nasu branch, Nasu-Karasuyama, Tochigi) — Takazawa, Surname-to-Crest Dictionary, Morita, via the source index / 森田（栃木県那須烏山市の那須氏の一族） — 高澤等『苗字から引く家紋の事典』森田の項（出典索引経由） ([Source / 出典](https://folklore2017.com/kamon/kamon2/0337.htm))
+- Family use / 使用の記録 — Morita (the surname's recorded crests) — Takazawa, Surname-to-Crest Dictionary, Morita, via the source index / 森田（名字別の記録にある家紋） — 高澤等『苗字から引く家紋の事典』森田の項（出典索引経由） ([Source / 出典](https://folklore2017.com/kamon/kamon2/0337.htm))
 
 56 guides, 5 shapes, 101 steps.
 
@@ -3988,7 +3988,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 - Family use / 使用の記録 — Kato (Fujiwara, Toshihito line) · Saito (Fujiwara, Toshihito line) · Suzuki (Seiwa Genji, Yoshiie line) · Harada (Taira branch) · Fujita (Fujiwara, Kanemichi line) · Fujiwara (Fujiwara, Tadazane line, including the Kujō and Ichijō houses) · Yamada (Seiwa Genji, Yorito line) · Yamamoto (Seiwa Genji, Yoshimitsu line) · Yoshida (Uda Genji, Sasaki junior branch) — Numata, Japanese Heraldry, frame 278 / 加藤（藤原氏利仁流）、斎藤（藤原氏利仁流）、鈴木（清和源氏義家流）、原田（平氏支流）、藤田（藤原氏兼通流）、藤原（藤原氏忠実流（九条家・一条家など））、山田（清和源氏頼任流）、山本（清和源氏義光流）、吉田（宇多源氏佐々木庶流） — 沼田頼輔『日本紋章学』278コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/278))
 - Family use / 使用の記録 — Ito (Fujiwara, Hidesato line) · Ito (Fujiwara, Tamenori line) · Uchida (Fujiwara branch) · Endo (Fujiwara branch) · Kondo (Fujiwara, Hidesato line) · Sato (Fujiwara, Hidesato line) · Shimizu (Fujiwara branch) · Takada (Fujiwara, Hidesato line) · Fujimoto (Fujiwara branch) — Numata, Japanese Heraldry, frame 279 / 伊藤（藤原氏秀郷流）、伊藤（藤原氏為憲流）、内田（藤原氏支流）、遠藤（藤原氏支流）、近藤（藤原氏秀郷流）、佐藤（藤原氏秀郷流）、清水（藤原氏支流）、高田（藤原氏秀郷流）、藤本（藤原氏支流） — 沼田頼輔『日本紋章学』279コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/279))
-- Family use / 使用の記録 — Kaneko (Fujiwara branch) · Tanaka (Line not recorded) — Numata, Japanese Heraldry, frame 280 / 金子（藤原氏支流）、田中（未勘） — 沼田頼輔『日本紋章学』280コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/280))
+- Family use / 使用の記録 — Kaneko (Fujiwara branch) · Tanaka (Line not recorded) — Numata, Japanese Heraldry, frame 280 / 金子（藤原氏支流）、田中（系統不明） — 沼田頼輔『日本紋章学』280コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/280))
 - Family use / 使用の記録 — Saito (Narusawa, Yamanashi. The table spells the surname 斉藤) — Narusawa village history, p. 478 household table / 斉藤（山梨県鳴沢村。表では「斉藤」） — 鳴沢村誌 478ページの家紋一覧表 ([Source / 出典](https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=18))
 - Family use / 使用の記録 — Sato (Narusawa, Yamanashi) — Narusawa village history, pp. 477–478 / 佐藤（山梨県鳴沢村） — 鳴沢村誌 477〜478ページ ([Source / 出典](https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=18))
 
@@ -4484,7 +4484,7 @@ Measured: Frame 44: the height is about four fifths of the width. With the side 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, second row, first column from the right: 木瓜 (左頁、二段目、右から一列目「木瓜」); public domain (保護期間満了); read 2026-12-08.
 
 - Family use / 使用の記録 — Shibata (Seiwa Genji branch) · Takagi (Seiwa Genji, Yorichika line) · Takeuchi (Seiwa Genji branch) · Tanaka (Seiwa Genji, Yoshiie line, Nitta junior branch) — Numata, Japanese Heraldry, frame 684 / 柴田（清和源氏支流）、高木（清和源氏頼親流）、竹内（清和源氏支流）、田中（清和源氏義家流新田庶流） — 沼田頼輔『日本紋章学』684コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/684))
-- Family use / 使用の記録 — Ogawa (Fujiwara, Hidesato line) · Kaneko (Taira, Yoshifumi line) · Goto (Fujiwara, Toshihito line) · Takada (Taira, Takamune line) · Nakayama (Fujiwara branch) · Nishimura (Genji, line not recorded) · Hayashi (Fujiwara branch) · Hirano (Taira, Koremasa line, Hōjō branch) · Mori (Fujiwara branch) · Wada (Taira branch) — Numata, Japanese Heraldry, frame 685 / 小川（藤原氏秀郷流）、金子（平氏良文流）、後藤（藤原氏利仁流）、高田（平氏高棟流）、中山（藤原氏支流）、西村（未勘源氏）、林（藤原氏支流）、平野（平氏維将流北条支流）、森（藤原氏支流）、和田（平氏支流） — 沼田頼輔『日本紋章学』685コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/685))
+- Family use / 使用の記録 — Ogawa (Fujiwara, Hidesato line) · Kaneko (Taira, Yoshifumi line) · Goto (Fujiwara, Toshihito line) · Takada (Taira, Takamune line) · Nakayama (Fujiwara branch) · Nishimura (Genji, line not recorded) · Hayashi (Fujiwara branch) · Hirano (Taira, Koremasa line, Hōjō branch) · Mori (Fujiwara branch) · Wada (Taira branch) — Numata, Japanese Heraldry, frame 685 / 小川（藤原氏秀郷流）、金子（平氏良文流）、後藤（藤原氏利仁流）、高田（平氏高棟流）、中山（藤原氏支流）、西村（源氏、系統不明）、林（藤原氏支流）、平野（平氏維将流北条支流）、森（藤原氏支流）、和田（平氏支流） — 沼田頼輔『日本紋章学』685コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/685))
 - Family use / 使用の記録 — Ueno (Ban clan) · Yamada (Sugawara clan) — Numata, Japanese Heraldry, frame 686 / 上野（伴氏）、山田（菅原氏） — 沼田頼輔『日本紋章学』686コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/686))
 - Family use / 使用の記録 — Kudo (Nanbu retainers, including Kudō Suketaka’s family) — Kinsei Komonjokan, historical record no. 57212, the hut and quince listing / 工藤（南部藩の工藤家。工藤祐高の家など） — 近世こもんじょ館、記録57212号「庵内木瓜」 ([Source / 出典](https://komonjokan.net/cgi-bin/komon/kirokukan/kirokukan_view.cgi?code_no=57212&mode=details))
 
@@ -4819,7 +4819,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frame 13, where the book prints its gentians, has two gentians in a ring (丸に二ッりんだう, right page, third row, second column) but no bamboo-grass gentian in one. The motif is the package's 笹竜胆 sasa-rindo, measured from its cell, frame 13, right page, third row, first column from the right (笹りんだう), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). (1892年の紋帳に、この紋そのものの図はありません。紋帳の竜胆が並ぶ13コマには、輪に入った二つの竜胆（「丸に二ッりんだう」、右頁、三段目、右から二列目）はありますが、輪に入った笹竜胆はありません。図柄は、紋帳の13コマ、右頁、三段目、右から一列目の「笹りんだう」から測った、このパッケージの「笹竜胆」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。)
 
-- Family use / 使用の記録 — Taniguchi (Koga branch at Kameoka, Kyoto) — Takazawa, Surname-to-Crest Dictionary, Taniguchi, via the source index / 谷口（京都府亀岡市。村上源氏久我氏の流れ） — 高澤等『苗字から引く家紋の事典』谷口の項（出典索引経由） ([Source / 出典](https://folklore2017.com/kamon/kamon2/0352.htm))
+- Family use / 使用の記録 — Taniguchi (the surname's recorded crests) — Takazawa, Surname-to-Crest Dictionary, Taniguchi, via the source index / 谷口（名字別の記録にある家紋） — 高澤等『苗字から引く家紋の事典』谷口の項（出典索引経由） ([Source / 出典](https://folklore2017.com/kamon/kamon2/0352.htm))
 - Family use / 使用の記録 — Ishikawa (Narusawa, Yamanashi) — Narusawa village history, p. 478 / 石川（山梨県鳴沢村） — 鳴沢村誌 478ページ ([Source / 出典](https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=18))
 
 81 guides, 10 shapes, 117 steps.
@@ -5952,10 +5952,10 @@ Compared: The book's cell was read on 2026-12-06 for comparison only. In its pix
 Compared with 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, right page, first row, third column counted from the right: 九よう (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) (右頁、一段目、右から三列目「九よう」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません）); public domain (保護期間満了); read 2026-12-06.
 
 - Family use / 使用の記録 — Okada (Seiwa Genji, Yoshimitsu line) · Murakami (Seiwa Genji, Yorikiyo line) · Murata (Seiwa Genji, Yoshiie line, Nitta branch) — Numata, Japanese Heraldry, frame 194 / 岡田（清和源氏義光流）、村上（清和源氏頼清流）、村田（清和源氏義家流新田支流） — 沼田頼輔『日本紋章学』194コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/194))
-- Family use / 使用の記録 — Ono (Genji, line not recorded) · Nomura (Uda Genji, Sasaki junior branch) · Hashimoto (Fujiwara, Morotada line) · Hayashi (Fujiwara, Toshihito line) · Hara (Seiwa Genji branch) · Hara (Taira, Yoshifumi line) · Hirano (Taira, Koremasa line, Hōjō branch) · Yamada (Seiwa Genji, Mitsumasa line) · Watanabe (Saga Genji) — Numata, Japanese Heraldry, frame 195 / 大野（未勘源氏）、野村（宇多源氏佐々木庶流）、橋本（藤原氏師尹流）、林（藤原氏利仁流）、原（清和源氏支流）、原（平氏良文流）、平野（平氏維将流北条支流）、山田（清和源氏満政流）、渡辺（嵯峨源氏） — 沼田頼輔『日本紋章学』195コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/195))
+- Family use / 使用の記録 — Ono (Genji, line not recorded) · Nomura (Uda Genji, Sasaki junior branch) · Hashimoto (Fujiwara, Morotada line) · Hayashi (Fujiwara, Toshihito line) · Hara (Seiwa Genji branch) · Hara (Taira, Yoshifumi line) · Hirano (Taira, Koremasa line, Hōjō branch) · Yamada (Seiwa Genji, Mitsumasa line) · Watanabe (Saga Genji) — Numata, Japanese Heraldry, frame 195 / 大野（源氏、系統不明）、野村（宇多源氏佐々木庶流）、橋本（藤原氏師尹流）、林（藤原氏利仁流）、原（清和源氏支流）、原（平氏良文流）、平野（平氏維将流北条支流）、山田（清和源氏満政流）、渡辺（嵯峨源氏） — 沼田頼輔『日本紋章学』195コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/195))
 - Family use / 使用の記録 — Abe (Abe clan (安倍)) · Inoue (Fujiwara branch) · Sano (Fujiwara, Hidesato line) · Tamura (Sakanoue clan) — Numata, Japanese Heraldry, frame 196 / 阿部（安倍氏）、井上（藤原氏支流）、佐野（藤原氏秀郷流）、田村（坂上氏） — 沼田頼輔『日本紋章学』196コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/196))
 - Family use / 使用の記録 — Chiba (Chiba clan of Shimōsa, Myōken worship) — Chiba City, Chiba clan Q&A / 千葉（下総の千葉氏。妙見信仰） — 千葉市「千葉氏入門Q&A」 ([Source / 出典](https://www.city.chiba.jp/chiba-shi/about/qa.html))
-- Family use / 使用の記録 — Ishida (Ishida house of Mitsunari) — Tōken World museum, Ishida Mitsunari / 石田（石田三成の家） — 刀剣ワールド「石田三成の歴史」 ([Source / 出典](https://www.touken-world.jp/tips/36289/))
+- Family use / 使用の記録 — Ishida (the Ishida clan, which Mitsunari also used alongside his banner) — Japanese Wikipedia, Ishida Mitsunari, crest section / 石田（石田氏。三成も旗印のほかに用いた） — 日本語版ウィキペディア「石田三成」家紋の節 ([Source / 出典](https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%94%B0%E4%B8%89%E6%88%90))
 
 8 guides, 9 shapes, 19 steps.
 
@@ -10790,7 +10790,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 - Family use / 使用の記録 — Sugimoto (Taira branch) — Numata, Japanese Heraldry, frame 640 / 杉本（平氏支流） — 沼田頼輔『日本紋章学』640コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/640))
 - Family use / 使用の記録 — Fukuda (Fujiwara branch) — Numata, Japanese Heraldry, frame 642 / 福田（藤原氏支流） — 沼田頼輔『日本紋章学』642コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/642))
-- Family use / 使用の記録 — Koyama (Shimotsuke Oyama house) — Saitama Prefectural Library, exhibition crest index / 小山（下野の小山氏） — 埼玉県立図書館「関係家紋一覧」 ([Source / 出典](https://www.lib.pref.saitama.jp/reference/docs/libletter38.pdf#page=12))
+- Family use / 使用の記録 — Koyama (Shimotsuke Oyama house) — Saitama Prefectural Library, list of related crests / 小山（下野の小山氏） — 埼玉県立図書館「関係家紋一覧」 ([Source / 出典](https://www.lib.pref.saitama.jp/reference/docs/libletter38.pdf#page=12))
 
 8 guides, 2 shapes, 18 steps.
 
@@ -11336,7 +11336,7 @@ Measured: The Wikimedia Commons picture Japanese Crest mitu Hikiryou, read along
 Variant: No cell of its own in the 1892 crest book: the book's three bars are in a ring or a frame, or joined (frame 43, left page, second to fourth columns), and there are no three bars alone. It is a plain geometric construction of three level bars. Its proportions were measured from present-day pictures (NOTICE.md), not from the book. (1892年の紋帳に、この紋そのものの図はありません。紋帳の三つ引は、輪や枠に入ったもの、つないだものだけで（43コマ、左頁、右から二列目から四列目）、三つ引だけの図はありません。横の棒を三本並べた簡単な作図です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。)
 
 - Family use / 使用の記録 — Miura (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 673 / 三浦（平氏良文流） — 沼田頼輔『日本紋章学』673コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/673))
-- Family use / 使用の記録 — Ishii (Line not recorded) — Numata, Japanese Heraldry, frame 674 / 石井（未勘） — 沼田頼輔『日本紋章学』674コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/674))
+- Family use / 使用の記録 — Ishii (Line not recorded) — Numata, Japanese Heraldry, frame 674 / 石井（系統不明） — 沼田頼輔『日本紋章学』674コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/674))
 
 9 guides, 3 shapes, 18 steps.
 
@@ -11909,7 +11909,7 @@ Compared: The book's cell was read on 2026-12-06 for comparison only. In its pix
 
 Compared with 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, left page, third row, third column counted from the right: □ん四ッ目 (the first character of the label is not read for certain; the drawing was compared with this cell on 2026-12-06, not measured from it) (左頁、三段目、右から三列目「□ん四ッ目」（最初の一文字は読み切れていません。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません）); public domain (保護期間満了); read 2026-12-06.
 
-- Family use / 使用の記録 — Sasaki (Ōmi Sasaki, Rokkaku branch) — Tōru Sasaki, History of the Four-Eye Crest, with the Sasaki genealogies / 佐々木（近江の佐々木氏の六角家） — 佐々木哲「四つ目結紋の歴史」（佐々木系図など） ([Source / 出典](https://satetsu.seesaa.net/article/200504article_2.html))
+- Family use / 使用の記録 — Sasaki (Ōmi Sasaki, Rokkaku branch) — the blog 佐々木哲学校, History of the Four-Eye Crest, with the Sasaki genealogies / 佐々木（近江の佐々木氏の六角家） — 佐々木哲のブログ「四つ目結紋の歴史」（佐々木系図など） ([Source / 出典](https://satetsu.seesaa.net/article/200504article_2.html))
 
 23 guides, 4 shapes, 34 steps.
 
@@ -12103,8 +12103,6 @@ Measured: Measured from the book's cell, in its pixels: the outer edge of the ri
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, left page, fourth row, third column counted from the right: 丸ニ四ッ目 (measured, and drawn with compass and ruler) (左頁、四段目、右から三列目「丸ニ四ッ目」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
-- Family use / 使用の記録 — Wada (Wada of Kōka, Shiga. Sasaki and Seiwa Genji origins are recorded) — Takazawa, Surname-to-Crest Dictionary, Wada, via the source index / 和田（滋賀県甲賀市の和田家。佐々木氏、清和源氏の二つの系統が記録されている） — 高澤等『苗字から引く家紋の事典』和田の項（出典索引経由） ([Source / 出典](https://folklore2017.com/kamon/kamon2/0141.htm))
-
 25 guides, 5 shapes, 40 steps.
 
 ## Three eyes in a circle · 丸に三つ目 (`maru-ni-mitsume`)
@@ -12153,7 +12151,7 @@ Measured: Measured from the book's cell, in its pixels, the outer edge of each o
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, left page, third row, fourth column counted from the right: 平四ッ目 (measured, and drawn with compass and ruler) (左頁、三段目、右から四列目「平四ッ目」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
-- Family use / 使用の記録 — Kimura (Uda Genji, Sasaki branch) · Sasaki (Uda Genji (surname printed as 佐佐木)) · Yoshida (Uda Genji) — Numata, Japanese Heraldry, frame 692 / 木村（宇多源氏佐々木支流）、佐々木（宇多源氏（原文の名字は「佐佐木」））、吉田（宇多源氏） — 沼田頼輔『日本紋章学』692コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/692))
+- Family use / 使用の記録 — Kimura (Uda Genji, Sasaki branch) · Sasaki (Uda Genji (surname printed as 佐佐木)) · Yoshida (Uda Genji) — Numata, Japanese Heraldry, frame 692 / 木村（宇多源氏佐々木支流）、佐々木（宇多源氏。原文の表記は「佐佐木」）、吉田（宇多源氏） — 沼田頼輔『日本紋章学』692コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/692))
 
 17 guides, 4 shapes, 28 steps.
 

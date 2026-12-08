@@ -91,7 +91,7 @@ export const hiraYotsume = defineCrest({
   families: [fam("Kimura", "木村", "きむら"), fam("Sasaki", "佐々木", "ささき"), fam("Yoshida", "吉田", "よしだ")],
   familySources: [
     { en: "Kimura (Uda Genji, Sasaki branch) · Sasaki (Uda Genji (surname printed as 佐佐木)) · Yoshida (Uda Genji) — Numata, Japanese Heraldry, frame 692",
-      ja: "木村（宇多源氏佐々木支流）、佐々木（宇多源氏（原文の名字は「佐佐木」））、吉田（宇多源氏） — 沼田頼輔『日本紋章学』692コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/692" },
+      ja: "木村（宇多源氏佐々木支流）、佐々木（宇多源氏。原文の表記は「佐佐木」）、吉田（宇多源氏） — 沼田頼輔『日本紋章学』692コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/692" },
   ],
   aliases: ["four squares", "yotsume", "nanatsuwari hira yotsume", "七つ割平四つ目"],
   construction: {
