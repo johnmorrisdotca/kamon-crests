@@ -233,6 +233,7 @@ export const maruNiTateMitsuHikiryo = defineCrest({
   romaji: "maru ni tate mitsu hikiryō",
   frame: "ring-medium",
   motifs: [{ motif: "line", count: 3, arrangement: "rows" }],
+  families: [],
   aliases: ["tate mitsu hikiryo", "three upright lines", "three vertical bars", "丸に立三つ引両", "丸に縦三つ引両"],
   construction: {
     en: "Three upright bars across a ring about a fourteenth of the diameter thick, each bar a little wider than the white between them. The bars run into the ring at the top and the bottom and leave a white space on each side.",
