@@ -9,7 +9,7 @@ const guides: Guide[] = openGuides(["scale"], [[100,100,96,1],["M61.44 12.08l-23
 const shapes: Shape[] = [{"part":"scale","kind":"fill","d":"M66.56 73.55h24.4l8.17-56.51h1.74l8.17 56.51h24.4l12.7-53.5-24.74 5.35-21.4-21.4-21.4 21.4-24.74-5.35 12.7 53.5zm26.43 0h14.02l-7.01-48.5-7.01 48.5zm-6.1-9.37l-5.97-29.42h2.05l5.97 29.42h-2.05zm-5.84 0l-8.85-29.42h2.1l8.85 29.42h-2.1zm-5.85 0l-11.72-29.42h2.16l11.72 29.42h-2.16zm35.86 0l5.97-29.42h2.05l-5.97 29.42h-2.05zm5.79 0l8.85-29.42h2.1l-8.85 29.42h-2.1zm5.79 0l11.72-29.42h2.16l-11.72 29.42h-2.16z","group":1,"unit":0},{"part":"scale","kind":"fill","d":"M20.42 127.04h24.4l8.17-56.5h1.74l8.17 56.5h24.39l12.23-51.49h-8.8l-15.46 3.35-3.35-3.35h-6.93l-2.16-9.09-8.96-8.96-21.4 21.4-24.74-5.35 12.7 53.49zm26.43 0h14.02l-7.01-48.49-7.01 48.49zm-6.1-9.36l-5.97-29.42h2.05l5.97 29.42h-2.05zm-5.84 0l-8.85-29.42h2.1l8.85 29.42h-2.1zm-5.85 0l-11.72-29.42h2.16l11.72 29.42h-2.16zm35.86 0l5.97-29.42h2.05l-5.98 29.42h-2.04zm5.79 0l8.85-29.42h2.09l-8.84 29.42h-2.1zm5.79 0l11.72-29.42h2.16l-11.72 29.42h-2.16z","group":2,"unit":0},{"part":"scale","kind":"fill","d":"M112.71 127.04h24.39l8.17-56.5h1.74l8.17 56.5h24.4l12.7-53.49-24.74 5.35-21.4-21.4-8.96 8.96-2.16 9.09h-6.93l-3.35 3.35-15.46-3.35h-8.8l12.23 51.49zm26.42 0h14.02l-7.01-48.49-7.01 48.49zm-29.51-38.78h2.16l11.72 29.42h-2.16l-11.72-29.42zm8.73 0h2.09l8.85 29.42h-2.1l-8.84-29.42zm8.71 0h2.05l5.97 29.42h-2.04l-5.98-29.42zm36.11 0h2.05l-5.97 29.42h-2.05l5.97-29.42zm8.67 0h2.1l-8.85 29.42h-2.1l8.85-29.42zm8.66 0h2.16l-11.72 29.42h-2.16l11.72-29.42z","group":3,"unit":0}];
 
 /**
- * How Ryō three scales (`ryo-mitsu-uroko`) is constructed: its 78 layout guides, its 3 shapes and the 87 steps that draw them in order.
+ * How Three dragon scales (`ryo-mitsu-uroko`) is constructed: its 78 layout guides, its 3 shapes and the 87 steps that draw them in order.
  *
  * @example
  * ```ts no-run
@@ -21,7 +21,7 @@ const shapes: Shape[] = [{"part":"scale","kind":"fill","d":"M66.56 73.55h24.4l8.
 const construction: Construction = { guides, shapes, steps: stepsOf(guides, shapes) };
 
 /**
- * How Ryō three scales (`ryo-mitsu-uroko`) is constructed, in a line in each language: the text a crest's card shows beside its steps.
+ * How Three dragon scales (`ryo-mitsu-uroko`) is constructed, in a line in each language: the text a crest's card shows beside its steps.
  * It is here, not on the crest's record, so that the manifest stays small; `crestConstruction()` loads it.
  *
  * @example

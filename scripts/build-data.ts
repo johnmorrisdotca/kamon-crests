@@ -14,7 +14,7 @@ import { ALL } from "./crests/index.ts";
 import { CHAPTERS, FAMILIES, placeAll } from "./crests/families.ts";
 import { NUMBERS } from "./crests/numbers.ts";
 import { RENAMED } from "./crests/renamed.ts";
-import { COUNT_WORDS, DESCRIBED_PARTS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, OLD_KANJI, RING_WORDS, STOP_WORDS } from "./crests/search-terms.ts";
+import { COUNT_WORDS, DESCRIBED_PARTS, FAMILY_SEARCH_TERMS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, OLD_KANJI, RING_WORDS, STOP_WORDS } from "./crests/search-terms.ts";
 import { USED_BY } from "./crests/used-by.ts";
 import { BUDGET_BYTES, CEILING_BYTES } from "./data-config.ts";
 import { writeCountDocuments } from "./display-counts.mjs";
@@ -319,12 +319,13 @@ ${built.map(({ def, construction }) => `## ${def.name.en} \u00b7 ${def.name.ja} 
 const ja: string[] = [];
 const row = (where: string, jaText: string, enText: string): void => void ja.push(`| ${where} | ${jaText.replace(/\|/g, "\\|")} | ${enText.replace(/\|/g, "\\|")} |`);
 const searchAliases = Object.fromEntries(built.flatMap(({ def }) => def.searchAliases === undefined ? [] : [[def.id, def.searchAliases.flatMap(({ en, ja }) => [en, ja])]]));
-writeFileSync("src/data/search.data.ts", HEADER + Object.entries({ COUNT_WORDS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, OLD_KANJI, RING_WORDS, STOP_WORDS, SEARCH_ALIASES: searchAliases })
+writeFileSync("src/data/search.data.ts", HEADER + Object.entries({ COUNT_WORDS, FAMILY_SEARCH_TERMS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, OLD_KANJI, RING_WORDS, STOP_WORDS, SEARCH_ALIASES: searchAliases })
   .map(([name, value]) => `export const ${name} = ${JSON.stringify(value)};`)
   .join("\n") + "\n");
 for (const [old, current] of Object.entries(OLD_KANJI)) row("search: old and current kanji", `${old} / ${current}`, "Old / current character form");
 for (const [en, ...readings] of COUNT_WORDS) row("search: count", readings.join(" / "), en);
 row("search: ring frame", RING_WORDS.ja.join(" / "), RING_WORDS.en.join(" / "));
+for (const [id, alias] of Object.entries(FAMILY_SEARCH_TERMS)) row(`search: family \`${id}\``, alias.ja.join(" / "), alias.en.join(" / "));
 for (const [id, alias] of Object.entries(MOTIF_SEARCH_TERMS)) row(`search: motif \`${id}\``, alias.ja, alias.en.join(" / "));
 for (const one of [...NAMED_ARRANGEMENTS, ...DESCRIBED_PARTS]) row(`search: \`${one.id}\``, `${one.ja} (${one.reading})`, one.en);
 

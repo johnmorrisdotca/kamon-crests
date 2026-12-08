@@ -115,13 +115,15 @@ describe("findCrests", () => {
 
 describe("facets and partsOf", () => {
   it("finds the rain dragon by dragon readings before the string-spun spool", () => {
-    for (const text of ["ryu", "ryū", "ryuu", "ryo", "ryō", "ryou", "tatsu", "dragon", "竜", "龍", "りゅう", "りょう", "たつ", "amaryu", "amaryo"]) {
+    for (const text of ["ryu", "ryū", "ryuu", "ryo", "ryō", "ryou", "tatsu", "dragon", "竜", "龍", "りゅう", "りょう", "たつ"]) {
       const found = ids({ text });
       const dragon = found.indexOf("amaryo-no-maru");
       const spool = found.indexOf("ryugo");
       expect(dragon, text).toBeGreaterThanOrEqual(0);
       expect(spool < 0 || dragon < spool, text).toBe(true);
+      expect(found, text).toContain("ryo-mitsu-uroko");
     }
+    for (const text of ["amaryu", "amaryo"]) expect(ids({ text }), text).toEqual(expect.arrayContaining(["amaryo-no-maru", "irechigai-amaryo"]));
   });
 
   it("counts the crests with each part, narrowing with the search", () => {

@@ -12394,6 +12394,21 @@
   "houses": []
  },
  {
+  "ja": "竜三つ鱗",
+  "reading": "りょうみつうろこ",
+  "romaji": "ryō mitsu uroko",
+  "en": "Three dragon scales",
+  "chapter": "animals",
+  "family": "龍",
+  "familyReading": "りゅう",
+  "familyEn": "Dragon",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 14, right page, row 4, column 1 (りやう三ッうろこ)"
+  ],
+  "houses": []
+ },
+ {
   "ja": "天竜の丸",
   "reading": "てんりゅうのまる",
   "romaji": "tenryū no maru",

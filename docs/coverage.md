@@ -9,11 +9,11 @@ Every named crest the crest books list (`docs/coverage/kamon.json`), by chapter,
 | Chapter | Drawn | Total | % | Missing tier 1 | Missing tier 2 |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 植物紋 Plants | 400 | 972 | 41.2% | 29 | 73 |
-| 動物紋 Animals | 70 | 251 | 27.9% | 18 | 43 |
+| 動物紋 Animals | 71 | 252 | 28.2% | 18 | 43 |
 | 自然紋・天文紋 Nature and sky | 69 | 164 | 42.1% | 10 | 12 |
 | 器物紋 Objects and tools | 249 | 765 | 32.5% | 22 | 97 |
 | 建造物紋 Buildings | 27 | 81 | 33.3% | 0 | 10 |
-| 文様紋・図形紋 Patterns and shapes | 214 | 590 | 36.3% | 14 | 46 |
+| 文様紋・図形紋 Patterns and shapes | 213 | 589 | 36.2% | 14 | 46 |
 | 文字紋 Characters and writing | 9 | 76 | 11.8% | 7 | 13 |
 | **All** | **1038** | **2899** | **35.8%** | **100** | **294** |
 
@@ -1384,7 +1384,7 @@ Families, the ones with the most still to draw first:
 
 ## 動物紋 Animals
 
-70 of 251 drawn (27.9%).
+71 of 252 drawn (28.2%).
 
 Families, the ones with the most still to draw first:
 
@@ -1401,7 +1401,7 @@ Families, the ones with the most still to draw first:
 | 千鳥 Plover | 1 | 7 | 6 |
 | 兎 Rabbit | 2 | 8 | 6 |
 | 亀 Turtle | 2 | 7 | 5 |
-| 龍 Dragon | 4 | 9 | 5 |
+| 龍 Dragon | 5 | 10 | 5 |
 | 蟹 Crab | 0 | 4 | 4 |
 | 鷹 Hawk | 0 | 4 | 4 |
 | 百足 Centipede | 0 | 4 | 4 |
@@ -1651,12 +1651,13 @@ Families, the ones with the most still to draw first:
 - [ ] 上向き亀の丸 (uwamuki kame no maru) — Upward turtle in a circle · tier 3
 - [ ] 三つ亀の丸 (mitsu kame no maru) — Three turtles in a ring · tier 3
 
-### 龍 (Dragon): 4 of 9
+### 龍 (Dragon): 5 of 10
 
 - [x] 竜の丸 (ryō no maru) — Dragon in a circle · tier 1 → `ryu-no-maru`
 - [x] 雨竜の丸 (amaryō no maru) — Rain dragon in a circle · tier 2 → `amaryo-no-maru`
 - [x] 入れ違い雨竜 (irechigai amaryō) — Interlocked rain dragons · tier 3 → `irechigai-amaryo`
 - [x] 竜の丸（正面） (ryū no maru) — Front-facing dragon in a circle · tier 3 → `ryu-no-maru-frame-13`
+- [x] 竜三つ鱗 (ryō mitsu uroko) — Three dragon scales · tier 3 → `ryo-mitsu-uroko`
 - [ ] 雨竜木瓜 (amaryō mokkō) — Rain dragon quince · tier 3
 - [ ] 天竜の丸 (tenryū no maru) — Heavenly dragon in a circle · tier 3
 - [ ] 日蓮宗竜の丸 (nichirenshū ryū no maru) — Nichiren-sect dragon in a circle · tier 3
@@ -3281,7 +3282,7 @@ Families, the ones with the most still to draw first:
 
 ## 文様紋・図形紋 Patterns and shapes
 
-214 of 590 drawn (36.3%).
+213 of 589 drawn (36.2%).
 
 Families, the ones with the most still to draw first:
 
@@ -3297,7 +3298,7 @@ Families, the ones with the most still to draw first:
 | 卍 Manji | 11 | 30 | 19 |
 | 角 Square | 17 | 34 | 17 |
 | 花角 Flower square | 0 | 16 | 16 |
-| 鱗 Scale | 7 | 23 | 16 |
+| 鱗 Scale | 6 | 22 | 16 |
 | 花菱 Flower lozenge | 23 | 39 | 16 |
 | 七宝 Seven treasures | 4 | 19 | 15 |
 | 輪違い Linked rings | 10 | 25 | 15 |
@@ -3753,9 +3754,8 @@ Families, the ones with the most still to draw first:
 - [ ] 四つ割り花角 (yotsuwari hanakaku) — Four-split flower square · tier 3
 - [ ] 六角鉄砲花角 (rokkaku teppō hanakaku) — Hexagonal gun-barrel flower square · tier 3
 
-### 鱗 (Scale): 7 of 23
+### 鱗 (Scale): 6 of 22
 
-- [x] りょう三つ鱗 (ryō mitsu uroko) — Ryō three scales · ours only, not in the list → `ryo-mitsu-uroko`
 - [x] 北条鱗 (hōjō uroko) — Hojo scales · tier 1 → `hojo-uroko`
 - [x] 丸に三つ鱗 (maru ni mitsu uroko) — Three scales in a circle · tier 1 → `maru-ni-mitsu-uroko`
 - [x] 三つ鱗 (mitsu uroko) — Three scales · tier 1 → `mitsu-uroko`

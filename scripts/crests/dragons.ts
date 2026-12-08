@@ -67,7 +67,7 @@ export const ryuNoMaruFrame13: CrestDef = {
     en: "The print is about 309 pixels wide and 283 high. Keep the frontal eyes, horns and broad belly segments distinct from the flanking scales. Clean detached ink flecks and set 157 pixels to 94 units.",
     ja: "紋帳の図は幅約309ピクセル、高さ約283ピクセルです。正面を向く顔と角、幅の広い腹の節、両側の鱗をそれぞれ残します。小さな汚れを取り、原図の157ピクセルを94単位としました。",
   },
-  note: { en: "The face looks forward.", ja: "竜の正面の顔です。" },
+  note: { en: "Frontal face.", ja: "正面の顔です。" },
   source: {
     ...SHINSEN_MONCHO,
     frame: 13,
@@ -91,7 +91,7 @@ export const irechigaiAmaryo: CrestDef = {
     en: "The print is about 294 pixels wide by 229 high. The left-pointing head, the plume to the right and the crooked curls around the edge are kept in their individual positions. Clean ink flecks and set 149 pixels to 94 units.",
     ja: "紋帳の図は幅約294ピクセル、高さ約229ピクセルです。左を向く頭、右に開くたてがみ、まわりの巻きを原図の位置に残します。小さな汚れを取り、原図の149ピクセルを94単位としました。",
   },
-  note: { en: "The mane opens to the right.", ja: "たてがみが右に開きます。" },
+  note: { en: "Rightward mane.", ja: "右に開くたてがみ。" },
   source: {
     ...SHINSEN_MONCHO,
     frame: 14,
