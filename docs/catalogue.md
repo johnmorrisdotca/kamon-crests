@@ -1,6 +1,6 @@
 # The catalogue
 
-1017 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1019 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -301,6 +301,7 @@
 | 882 | `mitsu-togarashi` | 三つ唐辛子 | Three chili peppers | togarashi | base | ring-thread | chili-pepper ×3 | 3402 |
 | 883 | `itsutsu-togarashi` | 五つ唐辛子 | Five chili peppers | togarashi | count | none | chili-pepper ×5 | 4416 |
 | 416 | `nashi-no-kiriguchi` | 梨の切り口 | Pear cross-section | nashi | base | none | pear-section ×1 | 2122 |
+| 1033 | `nashi-no-hana` | 梨の花 | Pear blossom | nashi | form | none | pear-blossom ×1 | 1947 |
 | 417 | `maru-ni-nashi-no-kiriguchi` | 丸に梨の切り口 | Pear cross-section in a circle | nashi | frame | ring-medium | pear-section ×1 | 2341 |
 | 391 | `nadeshiko` | 撫子 | Pink | nadeshiko | base | none | dianthus ×5 | 5681 |
 | 392 | `edo-nadeshiko` | 江戸撫子 | Edo pink | nadeshiko | form | none | dianthus ×5 | 3964 |
@@ -689,6 +690,7 @@
 | 826 | `chigai-tsuzumi` | 違い鼓 | Crossed hand drums | tsuzumi | arrangement | none | hand-drum ×2 | 1584 |
 | 824 | `narabi-kodo` | 並び鼓胴 | Two drum bodies side by side | tsuzumi | arrangement | none | hand-drum ×2 | 540 |
 | 476 | `mitsu-tabane-noshi` | 三つ束ね熨斗 | Three bundled noshi | noshi | base | none | noshi ×3 | 1461 |
+| 1032 | `hitotsu-noshi` | 一つ熨斗 | Single noshi | noshi | arrangement | none | noshi ×1 | 2057 |
 | 734 | `noshi-cho` | 熨斗蝶 | Butterfly of folded paper | noshi | arrangement | none | noshi ×1 | 1844 |
 | 829 | `tabane-noshi` | 束ね熨斗 | Bundled noshi | noshi | arrangement | none | noshi ×1 | 1930 |
 | 828 | `noshi-no-maru` | 熨斗の丸 | Noshi strips in a ring | noshi | arrangement | none | noshi ×5 | 2218 |
