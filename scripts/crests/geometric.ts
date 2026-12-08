@@ -282,13 +282,13 @@ export const igeta = defineCrest({
   families: [fam("Sumitomo", "住友", "すみとも"), fam("Tsutsui", "筒井", "つつい")],
   aliases: ["well curb", "ido-gata"],
   construction: {
-    en: "Rule two pairs of broad rails on opposite slants. Cut the end of each rail parallel to the other pair, so the ends form steps at the corners and leave a small diamond of paper in the middle.",
-    ja: "太い材を二本ずつ、左右に傾けて組みます。材の端を、交わる材と平行に切ると、四隅が段になり、中央に小さな菱形の空きが残ります。",
+    en: "Rule two pairs of broad rails on opposite slants. Cut the end of each rail parallel to the other pair, so the ends form steps at the corners and leave a small diamond of paper in the middle. The book's width and height give a ratio of about 1.24, and the opening takes up about 39% of the width and 38% of the height. We use exact opposite slopes of 39°, making the four ends the same. In the slanting grid, the inner and outer edges are 24 and 54 units from the centre and the ends are at 68, giving an opening about 40% of the width and of the height as built (75.2 of 189.6 and 61 of 153.4), a little squarer than the print's 39% and 38%. The rail width of 30 slanting units, the 14-unit end step and the 39° slope are chosen to fit the print's 315 by 254 pixels and its 124 by 96 opening, not read as printed figures. The farthest corners set the scale to the 96-unit layout circle.",
+    ja: "太い材を二本ずつ、左右に傾けて組みます。材の端を、交わる材と平行に切ると、四隅が段になり、中央に小さな菱形の空きが残ります。紋帳の図は横が縦の約1.24倍で、中央の空きは全体の横の約39%、縦の約38%です。斜めの辺は約37〜40度なので、左右とも39度にそろえ、四隅の段も同じ形にしました。斜めの目盛りで中心から材の内側まで24、外側まで54、端まで68とし、空きは作図では全体の横・縦とも約40%（189.6のうち75.2、153.4のうち61）で、紋帳の約39%・38%より少し正方形に近くなります。材の幅30、端の段14、傾き39度は、紋帳の図の約315×254ピクセルと、中央の空き約124×96に合わせて決めた値で、紋帳に印刷された数字ではありません。最も外側の角が半径96の外円に届く大きさにします。",
   },
   measured: "Frame 6, right page, first row, third column. The printed frame spans about 315 by 254 pixels and its opening about 124 by 96. The long edges rise about 37–40°.",
   note: {
-    en: "The book's width and height give a ratio of about 1.24, and the opening takes up about 39% of the width and 38% of the height. We use exact opposite slopes of 39°, making the four ends the same. In the slanting grid, the inner and outer edges are 24 and 54 units from the centre and the ends are at 68, giving an opening about 40% of the width and of the height as built (75.2 of 189.6 and 61 of 153.4), a little squarer than the print's 39% and 38%. The rail width of 30 slanting units, the 14-unit end step and the 39° slope are chosen to fit the print's 315 by 254 pixels and its 124 by 96 opening, not read as printed figures. The farthest corners set the scale to the 96-unit layout circle.",
-    ja: "紋帳の図は横が縦の約1.24倍で、中央の空きは全体の横の約39%、縦の約38%です。斜めの辺は約37〜40度なので、左右とも39度にそろえ、四隅の段も同じ形にしました。斜めの目盛りで中心から材の内側まで24、外側まで54、端まで68とし、空きは作図では全体の横・縦とも約40%（189.6のうち75.2、153.4のうち61）で、紋帳の約39%・38%より少し正方形に近くなります。材の幅30、端の段14、傾き39度は、紋帳の図の約315×254ピクセルと、中央の空き約124×96に合わせて決めた値で、紋帳に印刷された数字ではありません。最も外側の角が半径96の外円に届く大きさにします。",
+    en: "The frame's proportions, opening and ends follow the cell; the rail width, end step and slope are chosen and are listed with the construction.",
+    ja: "紋帳の図に合わせた比率、空き、端です。材の幅、端の段、傾きは決めた値で、作図の説明に書きました。",
   },
   source: { ...SHINSEN_MONCHO, frame: 6, place: { en: "right page, first row, third column from the right: 井げた", ja: "右頁、一段目、右から三列目「井げた」" }, read: "2026-12-08", measured: true },
   build(c) {
