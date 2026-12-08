@@ -14,6 +14,8 @@ All notable changes to this project are written here. The format follows
 
 - **裏唐花 (`ura-karahana`) is redrawn from its cell in frame 18.** The flower has distinct three-lobed petals, a rounded calyx, and the curved stem that joins it off-centre.
 
+- **開き文 (`hiraki-bumi`) is redrawn from its cell in frame 32.** The open sheet has the print's shallow waves and bowed fold, and the wider roll ends in a flattened spiral.
+
 ## [1.17.0] - 2026-12-08
 
 ### Changed

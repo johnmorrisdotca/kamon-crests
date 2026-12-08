@@ -665,7 +665,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 三つ独楽 (`mitsu-goma`) was measured from frame 33 of the 1892 crest book (left page, second row, third column from the right).
 
 一つ独楽 (`hitotsu-goma`) was measured from frame 33 of the 1892 crest book (left page, third row, third column from the right).
-開き文 (`hiraki-bumi`) was measured from frame 32 of the 1892 crest book (left page, second row, third column from the right).
+開き文 (`hiraki-bumi`) was measured from frame 32 of the 1892 crest book (left page, second row, third column from the right). The same cell was reread for the redraw on 2026-12-08.
 三つ笠の丸 (`mitsu-kasa-no-maru`) was measured from frame 16 of the 1892 crest book (left page, second row, first column from the right).
 丸に三本傘 (`maru-ni-sanbon-gasa`) was measured from frame 16 of the 1892 crest book (left page, third row, first column from the right).
 丸に三つ帆 (`maru-ni-mitsu-ho`) was measured from frame 10 of the 1892 crest book (left page, fourth row, second column from the right).

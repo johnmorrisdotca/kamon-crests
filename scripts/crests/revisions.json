@@ -171,7 +171,7 @@
   "himotsuki-tsuzumi": [{"revision":1,"version":"0.31.0","hash":"a51cef7b878a2c0b"}],
   "hinomaru-ogi": [{"revision":1,"version":"0.1.0","hash":"13bd564424f7f9cd"},{"revision":2,"version":"1.4.0","hash":"d35e37dcbded6b44"}],
   "hira-yotsume": [{"revision":1,"version":"0.37.0","hash":"50233460a8173cdd"}],
-  "hiraki-bumi": [{"revision":1,"version":"0.36.0","hash":"8179501ed46004ae"}],
+  "hiraki-bumi": [{"revision":1,"version":"0.36.0","hash":"8179501ed46004ae"},{"revision":2,"version":"next","hash":"42cc59f2a0e65ff3"}],
   "hiraki-sue-ogi": [{"revision":1,"version":"0.31.0","hash":"b2bb1a4dfdcaffbd"}],
   "hishi-wachigai": [{"revision":1,"version":"0.35.0","hash":"457f3c24329c60c5"}],
   "hishi-yotsume": [{"revision":1,"version":"0.26.0","hash":"a2e8416d55b427b2"}],
