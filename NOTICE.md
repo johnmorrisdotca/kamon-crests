@@ -676,7 +676,6 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 熨斗の丸 (`noshi-no-maru`) was measured from frame 26 of the 1892 crest book (right page, second row, fourth column from the right).
 束ね熨斗 (`tabane-noshi`) was measured from frame 26 of the 1892 crest book (right page, third row, third column from the right).
 結び熨斗 (`musubi-noshi`) was measured from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (right page, first row, fourth column from the right), read on 2026-12-08.
-
 一つ熨斗 (`hitotsu-noshi`) was measured from its own cell in [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (left page, second row, first column from the right, 一ッのし), read on 2026-12-08.
 山風の雪輪 (`yamakaze-no-yukiwa`) was measured from frame 41 of the 1892 crest book (left page, third row, fourth column from the right).
 朧洲浜 (`oboro-suhama`) was measured from frame 45 of the 1892 crest book (left page, first row, fourth column from the right).
@@ -768,8 +767,6 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 米津笹 (`yonezu-zasa`) was measured from frame 38 of the 1892 crest book (right page, fourth row, second column from the right).
 
 Crests are measured only from the 1892 crest book, cell by cell as listed here. A few earlier crests were measured, as numbers only, from present-day pictures: those with a cell in the book are being redrawn from it, and those without one are kept for now and listed under "Crests measured from present-day pictures" below. No picture, drawing or outline from any of them is included, and no share-alike material is in the package. Each construction is struck afresh from its circles and lines.
-
-うねり亀甲 (`uneri-kikko`) was measured from [frame 41 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/41) (right page, fourth row, first column from the right), read on 2026-12-08.
 
 中輪に割り亀甲 (`chuwa-ni-wari-kikko`) was measured from frame 40 of the 1892 crest book (left page, first row, fourth column from the right, 中ワニ割きつかう).
 
@@ -869,7 +866,6 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 桔梗蝶 (`kikyo-cho`) was measured from frame 40 of the 1892 crest book (left page, fourth row, first column from the right).
 丸に一つ桔梗 (`maru-ni-hitotsu-kikyo`) was measured from frame 41 of the 1892 crest book (right page, first row, fourth column from the right).
 丸にいの字 (`maru-ni-i-no-ji`) was measured from [frame 6](https://dl.ndl.go.jp/pid/780550/1/6) of the 1892 crest book (left page, first row, second column from the right, read 2026-12-08).
-
 丸に本の字 (`maru-ni-hon-no-ji`) was measured from frame 30 of the 1892 crest book (right page, first row, third column from the right).
 
 細輪に山の字 (`hosowa-ni-yama-no-ji`) was measured from frame 29 of the 1892 crest book (right page, third row, second column from the right).

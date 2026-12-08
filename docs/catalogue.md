@@ -1,6 +1,6 @@
 # The catalogue
 
-1040 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1039 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -251,7 +251,7 @@
 | 432 | `mitsu-wari-sekichiku` | 三つ割り石竹 | Three-part China pink | sekichiku | count | none | china-pink ×3 | 3227 |
 | 430 | `maru-ni-sekichiku` | 丸に石竹 | China pink in a circle | sekichiku | frame | ring-medium | china-pink ×1 | 5493 |
 | 431 | `nozoki-sekichiku` | 覗き石竹 | Peeping China pink | sekichiku | arrangement | ring-thin | china-pink ×1 | 1440 |
-| 1046 | `nihon-take` | 二本竹 | Two bamboo stalks | take | base | ring-medium | bamboo ×2 | 7305 |
+| 1045 | `nihon-take` | 二本竹 | Two bamboo stalks | take | base | ring-medium | bamboo ×2 | 7448 |
 | 25 | `tachibana` | 橘 | Tachibana orange | tachibana | base | none | tachibana ×1 | 2653 |
 | 670 | `kokumochi-tachibana` | 石持ち橘 | Tachibana in a filled roundel | tachibana | form | none | tachibana ×1 | 3934 |
 | 505 | `korin-tachibana` | 光琳橘 | Kōrin tachibana | tachibana | form | none | tachibana ×1 | 2790 |
@@ -477,7 +477,7 @@
 | 881 | `tobi-zuru` | 飛び鶴 | Flying crane | tsuru | form | none | crane ×1 | 14511 |
 | 547 | `mitsu-uroko-zuru` | 三つ鱗鶴 | Three-scale crane | tsuru | arrangement | none | crane ×3 | 1012 |
 | 40 | `tonbo` *variant* | 蜻蛉 | Dragonfly | tonbo | base | none | dragonfly ×1 | 952 |
-| 1047 | `hachiman-bato` | 八幡鳩 | Hachiman doves | hato | base | none | dove ×2, torii ×1 | 5634 |
+| 1046 | `hachiman-bato` | 八幡鳩 | Hachiman doves | hato | base | none | dove ×2, torii ×1 | 5634 |
 | 159 | `mitsu-inazuma` | 三つ稲妻 | Three lightning spirals | inazuma | base | none | lightning ×3 | 1025 |
 | 254 | `maru-ni-mitsu-inazuma` | 丸に三つ稲妻 | Three lightning spirals in a circle | inazuma | form | ring-thin | lightning ×3 | 905 |
 | 337 | `itowa-ni-yotsu-inazumabishi` | 糸輪に四つ稲妻菱 | Four lightning lozenges in a thread ring | inazuma | form | ring-thread | lightning ×4 | 1356 |
@@ -865,7 +865,6 @@
 | 1000 | `chuwa-ni-wari-kikko` | 中輪に割り亀甲 | Split tortoise shell in a medium ring | kikko | form | ring-medium | tortoise-shell ×1, karahana ×1 | 1398 |
 | 525 | `kikko-hanabishi` | 亀甲花菱 | Flower lozenge in a roundel and tortoise shell | kikko | form | hexagon | flower-lozenge ×1 | 1496 |
 | 639 | `sorikata-kikko-kuzushi` | 反り形亀甲崩し | Open curved tortoise shell | kikko | form | none | tortoise-shell ×1 | 2060 |
-| 1045 | `uneri-kikko` | うねり亀甲 | Winding tortoise shell | kikko | count | ring-medium | tortoise-shell ×3 | 2227 |
 | 184 | `bishamon-kikko` | 毘沙門亀甲 | Bishamon tortoise shell | kikko | arrangement | none | tortoise-shell ×3 | 2086 |
 | 526 | `mitsu-kikko-kuzushi` | 三つ亀甲崩し | Three open tortoise shells | kikko | arrangement | none | tortoise-shell ×3 | 319 |
 | 950 | `mitsumori-kikko` *variant* | 三つ盛り亀甲 | Three hexagons | kikko | arrangement | none | tortoise-shell ×3 | 852 |

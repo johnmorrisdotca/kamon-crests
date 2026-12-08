@@ -11,13 +11,14 @@ export const maruNiINoJi = defineCrest({
   motifs: [{ motif: "i-no-ji", count: 1, arrangement: "single" }],
   families: [],
   construction: {
-    en: "Two broad brushstrokes follow the circle at their backs. Each curls into the space left by the other. In the print, the ring is about 312 pixels across and its band about 21 pixels wide. The backs are about 125 pixels from the ring's centre. The inner tips turn at about (150, 207) and (204, 133), measured from the upper left of the crop. The construction uses one 125-pixel circle for both backs and separate whole-pixel arc radii for the curls. It leaves a continuous gap where the strokes nearly touch, and scales their reach to 75.7 units inside the standard medium ring.",
-    ja: "太い二画の外側は円に沿い、それぞれがもう一方のくぼみへ曲がります。紋帳の輪は直径約312ピクセル、幅は約21ピクセルです。字の外側は輪の中心から約125ピクセル、画の内側の先は画像の左上からおよそ (150, 207) と (204, 133) で曲がります。作図では外側を半径125ピクセルの同じ円に沿わせ、曲がりには左右別々の整数の半径を使います。二画が触れそうな所にもすき間を残し、中輪の中で字のいちばん外を中心から75.7に置きます。",
+    en: "Two broad brushstrokes follow the circle at their backs, and each curls into the space left by the other. The right stroke is larger and has a small bowl. A thin white gap runs between the two.",
+    ja: "太い二画の外側は円に沿い、それぞれがもう一方の内側へ曲がります。右の一画は大きく、小さなくぼみがあります。二画の間には細い白いすき間が通ります。",
   },
   note: {
-    en: "The print has a thinner ring and two unequal curls. The medium ring gives both strokes 3.5 units of clearance.",
-    ja: "紋帳の輪は細く、二画の曲がり方は異なります。中輪を使い、字と輪の間を3.5空けました。",
+    en: "The print has a thinner ring and two unequal curls. The medium ring leaves both strokes 3.5 units clear.",
+    ja: "紋帳の輪は細く、二画の曲がり方は異なります。中輪を使い、二画とも輪から3.5離しました。",
   },
+  measured: "Read from the cell, in print pixels: the ring is about 312 across and its band about 21 wide, both backs are about 125 from the ring's centre, and the inner tips turn at about (150, 207) and (204, 133) from the upper left of the crop. The shoulders at -55 and 27 and each curl's radius, a whole number of pixels, are read from the printed line, and the two curls are measured separately because they differ. Chosen: one common 125-pixel circle for both backs, a continuous white gap about 6 pixels wide between the strokes (the print's two outlines meet there), the standard medium ring in place of the printed thin one, and the scale that puts the farthest point of the strokes at 75.7 units, 3.5 inside the ring. Where two arcs meet the corners are sharper than the print's rounded brush ends.",
   source: { ...SHINSEN_MONCHO, frame: 6, place: { en: "left page, first row, second column from the right: 丸にいの字", ja: "左頁、一段目、右から二列目「丸にいの字」" }, read: "2026-12-08", measured: true },
   build: maruNiINoJiBuild,
 });

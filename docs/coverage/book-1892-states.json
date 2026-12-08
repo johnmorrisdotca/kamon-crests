@@ -5933,10 +5933,7 @@
       "status": "missing"
     },
     "41-R-4-1": {
-      "status": "drawn",
-      "crestIds": [
-        "uneri-kikko"
-      ]
+      "status": "missing"
     },
     "41-R-4-2": {
       "status": "missing"
@@ -6692,8 +6689,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 903,
-      "missing": 312,
+      "drawn": 902,
+      "missing": 313,
       "held": 81
     },
     "frames": {
@@ -6915,8 +6912,8 @@
       },
       "41": {
         "cells": 32,
-        "drawn": 17,
-        "missing": 11,
+        "drawn": 16,
+        "missing": 12,
         "held": 4
       },
       "42": {
@@ -7373,8 +7370,8 @@
       },
       "41R": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 5,
+        "drawn": 7,
+        "missing": 6,
         "held": 3
       },
       "41L": {

@@ -19,13 +19,14 @@ export const otaMokko = defineCrest({
   aliases: ["太田うり", "太田瓜", "おおたうり"],
   construction: {
     en: "Five broad lobes surround a flower with five three-pointed petals. Between each outer lobe and petal is a separate band with curled ends. The print's lobes reach about 149–157 pixels from the heart, the bands about 100, and the petal tips about 83–91. Each petal has a narrow opening of about 30 pixels. The drawing uses equal 72° turns, a 154-pixel lobe reach scaled to 96 units, a band 8 print pixels wide, a 29-pixel slit, and a round heart of radius 13. The caption likely reads 太田うり. The first cursive character is less clear than 田うり.",
-    ja: "外側の五つのふくらみが、先を三つに分けた五枚の花びらを囲みます。ふくらみと花びらの間には、両端が巻いた帯を置きます。紋帳では花芯から外のふくらみまで約149〜157ピクセル、帯まで約100ピクセル、花びらの先まで約83〜91ピクセルです。花びらの細いすき間は長さ約30ピクセルです。作図では72度ずつ等しく回し、外のふくらみの154ピクセルを96に縮めます。元の画像の寸法で、帯の幅を8ピクセル、細いすき間の長さを29ピクセル、花芯の半径を13ピクセルにしました。銘は「太田うり」と読めますが、最初のくずし字は「田うり」ほどはっきりしません。",
+    ja: "外側の五つのふくらみが、先を三つに分けた五枚の花びらを囲みます。ふくらみと花びらの間には、両端が巻いた形の帯を一本ずつ置きます。紋帳では花芯から外のふくらみまで約149〜157ピクセル、帯まで約100ピクセル、花びらの先まで約83〜91ピクセルです。花びらの細いすき間は長さ約30ピクセルです。作図では五つを72度ずつ回して同じ形にし、外のふくらみの154ピクセルを96に縮めます。原寸で、帯の幅は8ピクセル、細いすき間の長さは29ピクセル、花芯の半径は13ピクセルにしました。見出しは「太田うり」と読めますが、最初のくずし字は「田うり」ほどはっきりしません。",
   },
   note: {
-    en: "The print's unequal repeats are set at equal fifth turns.",
-    ja: "紋帳で少しずつ異なる五か所を、同じ形にそろえました。",
+    en: "Five unequal repeats are set at equal 72-degree turns. The band ends are plain balls.",
+    ja: "五か所の違いは、72度ずつの同じ形にそろえました。帯の先は丸い玉にしました。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 28, place: { en: "right page, third row, third column from the right: 太田うり (likely)", ja: "右頁、三段目、右から三列目「太田うり」と読める" }, read: "2026-12-08", measured: true },
+  measured: "Read from the cell, in print pixels: the lobes reach 149 to 157 from the heart, the bands about 100, the petal tips 83 to 91, each band about 8 wide and each slit about 30 long. Chosen: the lobe reach at the mean 154 (scaled to 96 units), the petal tip at 83, the low end of its range, the band width 8, the slit 29, a round heart of radius 13, the band ends as balls on a thin arc, and the petal and slit arcs set by their end points and a small bow of a few pixels. The caption reads 太田うり, with the first cursive character less sure; the name 太田木瓜 is the modern spelling of that caption, which the aliases 太田うり, 太田瓜 and おおたうり keep.",
+  source: { ...SHINSEN_MONCHO, frame: 28, place: { en: "right page, third row, third column from the right: 太田うり (likely)", ja: "右頁、三段目、右から三列目「太田うり」（と思われる）" }, read: "2026-12-08", measured: true },
   build: otaMokkoBuild,
 });
 

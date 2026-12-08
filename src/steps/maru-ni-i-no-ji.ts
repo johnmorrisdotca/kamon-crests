@@ -31,7 +31,7 @@ const construction: Construction = { guides, shapes, steps: stepsOf(guides, shap
  * console.log(description.en.length > 30, description.ja.endsWith("。")); // true true
  * ```
  */
-const description: { en: string; ja: string } = {"en":"Two broad brushstrokes follow the circle at their backs. Each curls into the space left by the other. In the print, the ring is about 312 pixels across and its band about 21 pixels wide. The backs are about 125 pixels from the ring's centre. The inner tips turn at about (150, 207) and (204, 133), measured from the upper left of the crop. The construction uses one 125-pixel circle for both backs and separate whole-pixel arc radii for the curls. It leaves a continuous gap where the strokes nearly touch, and scales their reach to 75.7 units inside the standard medium ring.","ja":"太い二画の外側は円に沿い、それぞれがもう一方のくぼみへ曲がります。紋帳の輪は直径約312ピクセル、幅は約21ピクセルです。字の外側は輪の中心から約125ピクセル、画の内側の先は画像の左上からおよそ (150, 207) と (204, 133) で曲がります。作図では外側を半径125ピクセルの同じ円に沿わせ、曲がりには左右別々の整数の半径を使います。二画が触れそうな所にもすき間を残し、中輪の中で字のいちばん外を中心から75.7に置きます。"};
+const description: { en: string; ja: string } = {"en":"Two broad brushstrokes follow the circle at their backs, and each curls into the space left by the other. The right stroke is larger and has a small bowl. A thin white gap runs between the two.","ja":"太い二画の外側は円に沿い、それぞれがもう一方の内側へ曲がります。右の一画は大きく、小さなくぼみがあります。二画の間には細い白いすき間が通ります。"};
 
 export default construction;
 export { construction, description };
