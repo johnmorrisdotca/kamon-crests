@@ -4,7 +4,7 @@ import { kenUmebachiBuild } from "./drawn/ken-umebachi.ts";
 import { yokomiUmeBuild } from "./drawn/yokomi-ume.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { yaeUmeBuild, utenaPlumBuild, nozokiPlumBuild, nejiPlumBuild, yaeMukoUmeBuild, mitsumoriUmeBuild, mitsuYoseUraUmeBuild, kageNejiUmeBuild, chuKageEbiraUmeBuild } from "./drawn/ume.ts";
-import { defineCrest } from "./util.ts";
+import { defineCrest, fam } from "./util.ts";
 import { wariUmebachiBuild } from "./drawn/wari-umebachi.ts";
 import { mukoUmeKuzushiBuild } from "./drawn/muko-ume-kuzushi.ts";
 
@@ -269,7 +269,16 @@ export const kenUmebachi = defineCrest({
   romaji: "ken umebachi",
   frame: "none",
   motifs: [{ motif: "plum", count: 5, arrangement: "radial" }, { motif: "sword", count: 5, arrangement: "radial" }],
-  families: [],
+  families: [
+    fam("Tamura", "田村", "たむら"),
+    fam("Nomura", "野村", "のむら"),
+    fam("Hasegawa", "長谷川", "はせがわ"),
+    fam("Maeda", "前田", "まえだ"),
+  ],
+  familySources: [
+    { en: "Tamura (Tanba clan) · Nomura (Sugawara clan) · Hasegawa (Sugawara clan) · Maeda (Sugawara clan) — Numata, Japanese Heraldry, frame 298",
+      ja: "田村（丹波氏）、野村（菅原氏）、長谷川（菅原氏）、前田（菅原氏） — 沼田頼輔『日本紋章学』298コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/298" },
+  ],
   aliases: ["plum bowl with swords", "けんむめばち"],
   source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "left page, first row, second column from the right: けんむめばち (measured, and drawn with compass and ruler)", ja: "左頁、一段目、右から二列目「けんむめばち」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-05", measured: true },
   measured:

@@ -2,7 +2,7 @@
 import { RING_GAP } from "../construct/builder.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { karahanaBuild, kenHanabishiBuild, kenKarahanaBuild, kenKarahanaKuzushiBuild, mitsumoriKarahanaBuild, uraKarahanaBuild, karahanaFusenRyoBuild } from "./drawn/karahana.ts";
-import { defineCrest } from "./util.ts";
+import { defineCrest, fam } from "./util.ts";
 
 export const karahana = defineCrest({
   id: "karahana",
@@ -31,7 +31,13 @@ export const kenHanabishi = defineCrest({
   romaji: "ken hanabishi",
   frame: "none",
   motifs: [{ motif: "flower-lozenge", count: 1, arrangement: "single" }, { motif: "sword", count: 4, arrangement: "radial" }],
-  families: [],
+  families: [fam("Takahashi", "高橋", "たかはし"), fam("Nakano", "中野", "なかの")],
+  familySources: [
+    { en: "Nakano (Seiwa Genji, Tameyoshi line) — Numata, Japanese Heraldry, frame 652",
+      ja: "中野（清和源氏為義流） — 沼田頼輔『日本紋章学』652コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/652" },
+    { en: "Takahashi (Takahashi clan) — Numata, Japanese Heraldry, frame 654",
+      ja: "高橋（高橋氏） — 沼田頼輔『日本紋章学』654コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/654" },
+  ],
   aliases: ["sword hanabishi", "ken hanabishi"],
   construction: {
     en: "Four scalloped petals fill a broad lozenge, with a dotted round heart and a short white stamen in each petal. Four short sword points stand diagonally between them. The upright petals are shorter than the side petals.",

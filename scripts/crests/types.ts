@@ -35,6 +35,8 @@ export interface CrestDef {
   motifs: MotifUse[];
   /** The families, clans and houses that bore it, as they are generally recorded. */
   families: FamilyUse[];
+  /** Sources for recorded use by particular houses, for the provenance page. */
+  familySources?: (Bi & { url: string })[];
   /** Other names it is searched by. */
   aliases?: string[];
   /** Extra bilingual search terms, with their source described beside the entry. */

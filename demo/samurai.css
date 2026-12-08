@@ -6,6 +6,7 @@
 .sam-facts { margin: 0; color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; }
 .sam-line { margin: 0; font-size: .9rem; line-height: 1.45; }
 .sam-crests { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 110px), 1fr)); gap: 8px; }
+#samurai-surname { margin-block: 12px 20px; }
 .sam-crest { grid-template-rows: 88px auto; text-decoration: none; }
 .sam-wanted .ghost { display: block; width: 76px; height: 76px; border: 2px dashed var(--muted); border-radius: 50%; opacity: .7; }
 .sam-crest .sam-take { color: var(--ink); font-weight: 700; }

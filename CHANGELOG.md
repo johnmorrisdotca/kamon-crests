@@ -43,6 +43,8 @@ All notable changes to this project are written here. The format follows
 - **丸に三階松 (`maru-ni-sangai-matsu`)** comes from frame 30. Three separately measured crowns and their common trunk sit in a medium ring. 30コマの図から三段の葉を別々に測り、一本の幹とともに中輪に収めました。
 - **三枚柏 (`sanmai-gashiwa`)** comes from frame 16. Two broad oak leaves curve around a separately drawn upright leaf. 16コマの図から、中央に立つ柏の葉と、それを包む幅の広い二枚の葉を描きました。
 - **平戸梶 (`hirado-kaji`)** comes from its own cell in frame 17, with toothed lobes and hooked cuts around a long, tapering stalk. 17コマの図から、長い先細りの柄、歯のある裂片、鉤形の切れ込みを描きました。
+- Search the catalogue and Hall of Samurai by common Japanese surnames in kanji, kana or romaji. Crest provenance links to the records for individual houses. 一覧と武将のページで、よくある名字を漢字・かな・ローマ字で検索できます。家紋の出典の説明から、各家の記録を見られます。
+
 - **丸に八重梅 (`maru-ni-yae-ume`), a variant.** 八重梅 (frame 24, 八重むめ) in the package's medium ring. In the scaled motif, the crowns of the five front petals are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.
 
 - **丸に雪持ち根笹 (`maru-ni-yukimochi-ne-zasa`), a variant.** 雪持ち根笹 (frame 38, ゆきもち根さゝ) in the package's medium ring. In the scaled motif, the two outer lobes of the snow cap are the farthest point, 75.7 from the centre and 3.5 units inside the ring's inner edge.

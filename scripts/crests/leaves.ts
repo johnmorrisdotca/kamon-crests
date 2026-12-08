@@ -133,7 +133,21 @@ export const mitsuGashiwa = defineCrest({
   romaji: "mitsu-gashiwa",
   frame: "none",
   motifs: [{ motif: "oak", count: 3, arrangement: "radial" }],
-  families: [fam("Yamauchi (Tosa)", "山内", "やまうち")],
+  families: [
+    fam("Yamauchi (Tosa)", "山内", "やまうち"),
+    fam("Sugiyama", "杉山", "すぎやま"),
+    fam("Takahashi", "高橋", "たかはし"),
+    fam("Takeuchi", "竹内", "たけうち"),
+    fam("Nishimura", "西村", "にしむら"),
+    fam("Murakami", "村上", "むらかみ"),
+    fam("Yoshida", "吉田", "よしだ"),
+  ],
+  familySources: [
+    { en: "Takahashi (Fujiwara, Toshihito line) · Nishimura (Seiwa Genji, Yoshiie line, Nitta branch) — Numata, Japanese Heraldry, frame 346",
+      ja: "高橋（藤原氏利仁流）、西村（清和源氏義家流新田支流） — 沼田頼輔『日本紋章学』346コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/346" },
+    { en: "Sugiyama (Fujiwara branch) · Takahashi (Tachibana clan) · Takeuchi (Watarai clan) · Murakami (Fujiwara branch) · Yoshida (Fujiwara branch) — Numata, Japanese Heraldry, frame 347",
+      ja: "杉山（藤原支流）、高橋（橘氏）、竹内（度会氏）、村上（藤原支流）、吉田（藤原支流） — 沼田頼輔『日本紋章学』347コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/347" },
+  ],
   aliases: ["kashiwa", "oak", "three oak leaves"],
   construction: {
     en: "Three oak leaves a third of a turn apart, their stalks on a disc in a white ring. A leaf's wavy edge is four circles each side: the tip, a shoulder, a side lobe and a foot, and the notches are where neighbouring circles cross. Near the centre the root of each leaf narrows into the disc: from where the white line that parts it from its neighbour meets the disc's ring, a ruled line touches the foot circle. A white midrib runs up from the disc, and five white veins each side: the lowest runs into the disc's ring beside the midrib, three more leave the midrib, and each is an arc that bows out and runs up towards the edge; the fifth is short, low down, and clear of the midrib.",
@@ -200,7 +214,11 @@ export const omodaka = defineCrest({
   romaji: "tachi omodaka",
   frame: "none",
   motifs: [{ motif: "sword-leaf", count: 1, arrangement: "single" }],
-  families: [fam("Mizuno", "水野", "みずの"), fam("Fukushima", "福島", "ふくしま")],
+  families: [fam("Mizuno", "水野", "みずの"), fam("Fukushima", "福島", "ふくしま"), fam("Hashimoto", "橋本", "はしもと")],
+  familySources: [
+    { en: "Hashimoto (Seiwa Genji branch) — Numata, Japanese Heraldry, frame 322",
+      ja: "橋本（清和源氏支流） — 沼田頼輔『日本紋章学』322コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/322" },
+  ],
   aliases: ["arrowhead", "sagittaria", "water plantain"],
   construction: {
     en: "The 1892 crest book's 立ちおもだか has one tall upright lobe and two low lobes opening wide to the sides. The three meet around a ring at the hub. A white vein runs towards each tip. Behind the shoulders are two sprays of five three-petalled florets, and below the cleft are three stems. The middle stem is straight and the outside two curve in towards the foot. The two sides are reflected and all three stems end level.",
@@ -352,7 +370,13 @@ export const tsuta = defineCrest({
   romaji: "tsuta",
   frame: "none",
   motifs: [{ motif: "ivy", count: 1, arrangement: "single" }],
-  families: [],
+  families: [fam("Otsuka", "大塚", "おおつか"), fam("Fujita", "藤田", "ふじた"), fam("Matsui", "松井", "まつい")],
+  familySources: [
+    { en: "Matsui (Seiwa Genji branch) — Numata, Japanese Heraldry, frame 373",
+      ja: "松井（清和源氏支流） — 沼田頼輔『日本紋章学』373コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/373" },
+    { en: "Otsuka (Fujiwara, Yamakage line) · Fujita (Fujiwara branch) · Matsui (Tachibana clan) — Numata, Japanese Heraldry, frame 374",
+      ja: "大塚（藤原氏山蔭流）、藤田（藤原氏支流）、松井（橘氏） — 沼田頼輔『日本紋章学』374コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/374" },
+  ],
   aliases: ["ivy leaf", "vine"],
   construction: {
     en: "Five round lobes with scalloped edges about a small ring: the largest points down, one reaches out to each side, and two stand above with a white line between them. Each lobe is a round body with smaller circles on grid points along its edge. The lower lobe lies over the side lobes and they over the upper two, with a white line round each. White veins run from the ring and beside each straight middle vein, and end on the lobe's round body. The right half is built in full, then the lower lobe, then the left half where it stands.",
@@ -392,7 +416,13 @@ export const dakiMyoga = defineCrest({
   romaji: "daki myōga",
   frame: "none",
   motifs: [{ motif: "ginger", count: 2, arrangement: "facing" }],
-  families: [],
+  families: [fam("Masuda", "増田", "ますだ"), fam("Matsumoto", "松本", "まつもと")],
+  familySources: [
+    { en: "Matsumoto (Seiwa Genji, Mitsuyoshi line) — Numata, Japanese Heraldry, frame 337",
+      ja: "松本（清和源氏満快流） — 沼田頼輔『日本紋章学』337コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/337" },
+    { en: "Masuda (Fujiwara, Yamakage line) — Numata, Japanese Heraldry, frame 338",
+      ja: "増田（藤原氏山蔭流） — 沼田頼輔『日本紋章学』338コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/338" },
+  ],
   aliases: ["ginger", "embracing ginger"],
   construction: {
     en: "Two buds stand face to face, their backs one circle, with a white slit between them that opens into a drop; each ends in a round foot. A bud is three inner scales and four outer ones along its back, a white line between any two and a white lens outline on each, with a flower of four round petals on top. The right bud is built in full, then the left where it stands.",
@@ -416,7 +446,11 @@ export const kumaiZasa = defineCrest({
   romaji: "kumai-zasa",
   frame: "none",
   motifs: [{ motif: "bamboo-grass", count: 9, arrangement: "radial" }],
-  families: [],
+  families: [fam("Takahashi", "高橋", "たかはし"), fam("Yokoyama", "横山", "よこやま")],
+  familySources: [
+    { en: "Takahashi (Fujiwara, Tamenori line) · Yokoyama (Ono clan) — Numata, Japanese Heraldry, frame 358",
+      ja: "高橋（藤原氏為憲流）、横山（小野氏） — 沼田頼輔『日本紋章学』358コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/358" },
+  ],
   aliases: ["bamboo leaves"],
   construction: {
     en: "Three groups of three leaves, a third of a turn apart: a broad leaf from the centre to the outer circle, with a white midrib, and a narrow leaf from under each side of it to a point on the circle. The top group's right half is built in full, then each other half where it stands, clockwise.",
