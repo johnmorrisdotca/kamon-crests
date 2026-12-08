@@ -628,7 +628,7 @@
   {"frame": 25, "page": "R", "row": 1, "col": 3, "label": "木むら花むめ", "name": "木村花梅", "reading": "きむらはなうめ", "family": "梅", "labelConfidence": "sure", "ourId": null},
   {"frame": 25, "page": "R", "row": 1, "col": 4, "label": "かげ捻ぢむめ", "name": "陰捻じ梅", "reading": "かげねじうめ", "family": "梅", "labelConfidence": "likely", "ourId": "kage-neji-ume"},
   {"frame": 25, "page": "R", "row": 2, "col": 1, "label": "三ッワリむめ", "name": "三つ割り梅", "reading": "みつわりうめ", "family": "梅", "labelConfidence": "sure", "ourId": "mitsu-wari-ume"},
-  {"frame": 25, "page": "R", "row": 2, "col": 2, "label": "うら捻ぢむめ", "name": "裏捻じ梅", "reading": "うらねじうめ", "family": "梅", "labelConfidence": "likely", "ourId": null},
+  {"frame": 25, "page": "R", "row": 2, "col": 2, "label": "うら捻ぢむめ", "name": "裏捻じ梅", "reading": "うらねじうめ", "family": "梅", "labelConfidence": "likely", "ourId": "ura-neji-ume"},
   {"frame": 25, "page": "R", "row": 2, "col": 3, "label": "□つゝみむめ", "name": null, "reading": null, "family": "梅", "labelConfidence": "unsure", "ourId": null},
   {"frame": 25, "page": "R", "row": 2, "col": 4, "label": "中かげゑびら梅", "name": "中陰箙梅", "reading": "ちゅうかげえびらうめ", "family": "梅", "labelConfidence": "likely", "ourId": "chu-kage-ebira-ume"},
   {"frame": 25, "page": "R", "row": 3, "col": 1, "label": "むかふ梅くづし", "name": "向こう梅崩し", "reading": "むこううめくずし", "family": "梅", "labelConfidence": "sure", "ourId": "muko-ume-kuzushi"},

@@ -430,6 +430,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 126 guides, 3 shapes, 141 steps.
 
+## Twisted rear-facing plum blossom · 裏捻じ梅 (`ura-neji-ume`)
+
+Five hollow petals overlap clockwise around a calyx with one long hook and two curved seams.
+
+輪になった五枚の花びらを時計回りに重ねます。中央のがくには長く曲がる先を一つと、曲がった筋を二本入れます。
+
+Note: Turn one petal at 72° intervals and give the calyx its own outline from the print. (花びら一枚を72度ずつ回し、がくは図にある形に沿って別に描きました。)
+
+Measured: At .61 units per print pixel, the five rim bands are about 10 units wide. Each is made from circles of radius 45 and 35, with centres 49 units out. The endpoints and bows of the single calyx outline and its two seams were read from the same cell.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, second row, second column from the right: うら捻ぢむめ (右頁、二段目、右から二列目「うら捻ぢむめ」); public domain (保護期間満了); read 2026-12-09.
+
+46 guides, 6 shapes, 88 steps.
+
 ## Calyx plum bowl · うてな梅鉢 (`utena-umebachi`)
 
 Five separate oval petals lie around the star of the calyx. Four tangent arcs make each oval, with a shorter oval in the lower pair. A short curved stalk leaves the calyx below.

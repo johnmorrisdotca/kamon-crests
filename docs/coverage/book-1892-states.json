@@ -3303,7 +3303,10 @@
       ]
     },
     "25-R-2-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "ura-neji-ume"
+      ]
     },
     "25-R-2-3": {
       "status": "held"
@@ -6832,8 +6835,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 950,
-      "missing": 273,
+      "drawn": 951,
+      "missing": 272,
       "held": 73
     },
     "frames": {
@@ -6959,8 +6962,8 @@
       },
       "25": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 9,
+        "drawn": 23,
+        "missing": 8,
         "held": 1
       },
       "26": {
@@ -7321,8 +7324,8 @@
       },
       "25R": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 7,
+        "drawn": 9,
+        "missing": 6,
         "held": 1
       },
       "25L": {

@@ -10,6 +10,7 @@ import { mukoUmeKuzushiBuild } from "./drawn/muko-ume-kuzushi.ts";
 import { nozokiMukoUmeBuild } from "./drawn/nozoki-muko-ume.ts";
 import { goyoUmeBuild } from "./drawn/goyo-ume.ts";
 import { mitsuWariUmeBuild } from "./drawn/mitsu-wari-ume.ts";
+import { uraNejiUmeBuild } from "./drawn/ura-neji-ume.ts";
 
 export const yaeUme = defineCrest({
   id: "yae-ume",
@@ -163,6 +164,30 @@ export const mitsuWariUme = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, second row, first column from the right: 三ッワリむめ", ja: "右頁、二段目、右から一列目「三ッワリむめ」" }, read: "2026-12-09", measured: true },
   build(c) {
     mitsuWariUmeBuild(c);
+  },
+});
+
+export const uraNejiUme = defineCrest({
+  id: "ura-neji-ume",
+  name: { en: "Twisted rear-facing plum blossom", ja: "裏捻じ梅" },
+  reading: "うらねじうめ",
+  romaji: "ura neji ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["うら捻ぢむめ", "裏捻り梅"],
+  construction: {
+    en: "Five hollow petals overlap clockwise around a calyx with one long hook and two curved seams.",
+    ja: "輪になった五枚の花びらを時計回りに重ねます。中央のがくには長く曲がる先を一つと、曲がった筋を二本入れます。",
+  },
+  note: {
+    en: "Turn one petal at 72° intervals and give the calyx its own outline from the print.",
+    ja: "花びら一枚を72度ずつ回し、がくは図にある形に沿って別に描きました。",
+  },
+  measured: "At .61 units per print pixel, the five rim bands are about 10 units wide. Each is made from circles of radius 45 and 35, with centres 49 units out. The endpoints and bows of the single calyx outline and its two seams were read from the same cell.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, second row, second column from the right: うら捻ぢむめ", ja: "右頁、二段目、右から二列目「うら捻ぢむめ」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    uraNejiUmeBuild(c);
   },
 });
 
