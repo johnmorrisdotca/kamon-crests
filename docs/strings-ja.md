@@ -169,6 +169,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `sparrow` about | 人のそばでくらす小さな鳥です。寒さにふくらんで翼を広げた姿は「福良雀」と書き、豊かさを願う意味があります。 | A small bird that lives near people; puffed up against the cold with its wings spread, it is a wish for plenty. |
 | term `plover` | 千鳥 (ちどり) | Plover |
 | term `plover` about | ふっくらと丸く、飛ぶ姿に描く、浜辺の小さな鳥です。波と組み合わせることが多く、名前は「千取り」に通じます。 | A small round shore bird, shown plump and in flight; it is drawn with waves, and its name sounds like a thousand catches. |
+| term `dove` | 鳩 (はと) | Dove |
+| term `dove` about | 丸い頭、模様のある翼、長い尾を持つ鳥です。 | A dove with a rounded head, a marked wing and a long tail. |
 | term `crane` | 鶴 (つる) | Crane |
 | term `crane` about | 千年生きるといわれる丹頂鶴です。長生きとめでたさのしるしで、翼を上げて丸い形にした姿でよく描きます。 | The red-crowned crane, said to live a thousand years; a sign of long life and good fortune, most often shown with its wings raised into a circle. |
 | term `tomoe` | 巴 (ともえ) | Tomoe |
@@ -456,6 +458,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `tsuno` | 角 (つの) | Horn |
 | family `tsuru` | 鶴 (つる) | Crane |
 | family `tonbo` | 蜻蛉 (とんぼ) | Dragonfly |
+| family `hato` | 鳩 (はと) | Dove |
 | family `inazuma` | 稲妻 (いなずま) | Lightning |
 | family `kumo` | 雲 (くも) | Cloud |
 | family `kuyo` | 九曜 (くよう) | Nine luminaries |
@@ -2068,6 +2071,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tonbo` name | 蜻蛉 (とんぼ) | Dragonfly |
 | `tonbo` construction | 中心線上に細長い胴を置き、丸い頭をつけ、左右に長い翅を二対、広げます。下の翅はやや短くします。 | A long body on the centre line, a round head, and two pairs of long wings spread across it, the lower pair a little shorter. |
 | `tonbo` variant source | 1892年の紋帳に、この紋そのものの図はありません。「と」の頁（11コマ、右頁）にも、ほかに調べた頁にも、とんぼはありません。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: there is no dragonfly on the と pages (frame 11, right page) nor on any other page looked through. Its proportions are not recorded as measured from the book. |
+| `hachiman-bato` name | 八幡鳩 (はちまんばと) | Hachiman doves |
+| `hachiman-bato` construction | 鳥居の下で鳩二羽がくちばしを合わせます。鳥居には反った笠木、二本の柱、横木と中央の小さな額があります。紋帳では笠木の幅が約188ピクセルで、くちばしから尾の先まで左は約94ピクセル、右は約105ピクセルです。翼には、小さな白い模様と長い羽のすき間があります。作図では鳥居を水平にし、笠木の幅を184ピクセル、両方の柱の開きを約7度にそろえます。鳩は左右対称にして尾の長さをそろえ、羽のすき間は原寸で幅3.4〜3.6ピクセルにします。黒く塗った頭には目を白く残します。 | Two doves meet beak to beak below the curved cap of a torii gate. The gate has two posts, a crossbar and a small central plaque. The print's cap spans about 188 pixels, and the left and right tails reach about 94 and 105 pixels below the beaks. The wings have small pale marks above long divided feathers. The drawing levels the gate, using a 184-pixel span and posts splayed at about 7° each. It gives the birds exact mirror outlines with equal tail reach and uses 3.4–3.6-pixel feather cuts. The small eye marks are left white in the inked heads. |
+| `hachiman-bato` note | 紋帳で少し形の違う鳩を、水平に整えた鳥居の下で左右対称にしました。 | The print's unequal doves are mirrored beneath a levelled gate. |
+| `hachiman-bato` source, place | 右頁、四段目、右から三列目「八幡はと」 | right page, fourth row, third column from the right: 八幡はと |
 | `mitsu-inazuma` name | 三つ稲妻 (みついなづま) | Three lightning spirals |
 | `mitsu-inazuma` construction | 正六角形を、三つの面が中心に集まる立方体の形に描きます。六角形の角は、外円の上でコンパスを12時から時計回りに進めて印をつけます。縁は、5ずつ離した二つの六角形の間の帯で、面を分ける三本の線は、中心から一つおきの角へ引きます。どの面にも、幅5の四角い渦を入れます。渦の帯は面の二つの辺に沿って走り、一つの辺から始まって三回曲がり、短いかぎ形で終わります。上の面の渦を先に作図し、あとの二つは3分の1回転と3分の2回転まわった位置に、その場で作図します。 | A regular hexagon drawn as a cube, its three faces round the middle. The hexagon's corners are marked by stepping the compass round the outer circle from the top; its rim is the band between two hexagons 5 apart, and the three edges that part the faces run from the middle to every second corner. Each face holds a square spiral, a band 5 wide whose runs lie along the face's two edges, that starts on one edge and turns in three turns to a short hook. The spiral of the top face is built in full and the other two where they stand, a third and two thirds of a turn round. |
 | `mitsu-inazuma` source, place | 左頁、三段目の右から三つめ「三ッいなづま」（寸法を測り、コンパスと定規で描いたもの） | left page, third row, third cell from the right: 三ッいなづま (measured, and drawn with compass and ruler) |

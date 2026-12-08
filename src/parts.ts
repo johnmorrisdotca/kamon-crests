@@ -149,6 +149,7 @@ export const MOTIFS: readonly MotifTerm[] = [
   m("animal", t("turtle", "Turtle", "亀", "かめ", "kame", "A turtle, with a broad shell and four outstretched feet.", "広い甲羅から四つの足を伸ばした亀です。")),
   m("animal", t("sparrow", "Sparrow", "雀", "すずめ", "suzume", "A small bird that lives near people; puffed up against the cold with its wings spread, it is a wish for plenty.", "人のそばでくらす小さな鳥です。寒さにふくらんで翼を広げた姿は「福良雀」と書き、豊かさを願う意味があります。")),
   m("animal", t("plover", "Plover", "千鳥", "ちどり", "chidori", "A small round shore bird, shown plump and in flight; it is drawn with waves, and its name sounds like a thousand catches.", "ふっくらと丸く、飛ぶ姿に描く、浜辺の小さな鳥です。波と組み合わせることが多く、名前は「千取り」に通じます。")),
+  m("animal", t("dove", "Dove", "鳩", "はと", "hato", "A dove with a rounded head, a marked wing and a long tail.", "丸い頭、模様のある翼、長い尾を持つ鳥です。")),
   m("animal", t("crane", "Crane", "鶴", "つる", "tsuru", "The red-crowned crane, said to live a thousand years; a sign of long life and good fortune, most often shown with its wings raised into a circle.", "千年生きるといわれる丹頂鶴です。長生きとめでたさのしるしで、翼を上げて丸い形にした姿でよく描きます。")),
   m("object", t("tomoe", "Tomoe", "巴", "ともえ", "tomoe", "A comma-shaped swirl, a round head and a tail; there are many, and they turn left or right.", "丸い頭と尾を持つ勾玉形の渦で、数や向き（左・右）で呼び分けられます。")),
   m("object", t("hawk-feather", "Hawk feather", "鷹の羽", "たかのは", "taka no ha", "A feather of the hawk, the warrior's bird; shown with its quill and barbs.", "武士の鳥である鷹の羽を、羽軸と羽枝とともに描いたものです。")),

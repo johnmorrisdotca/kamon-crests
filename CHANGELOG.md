@@ -28,6 +28,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **八幡鳩 (`hachiman-bato`).** A torii and two facing doves from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、鳥居と向かい合う鳩二羽を描きました。
+
 - **二本竹 (`nihon-take`).** Two unequal stalks and their leaves from frame 37 of the 1892 crest book. 1892年の紋帳の37コマから、太さの異なる竹二本と葉を描きました。
 
 - **うねり亀甲 (`uneri-kikko`).** Three interlaced angular bands from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、三本の角のある帯が組む亀甲を描きました。

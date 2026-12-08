@@ -93,7 +93,7 @@
   {"frame": 8, "page": "R", "row": 3, "col": 4, "label": "はんしやう", "name": "半鐘", "reading": "はんしょう", "family": "鐘", "labelConfidence": "sure", "ourId": null},
   {"frame": 8, "page": "R", "row": 4, "col": 1, "label": "四ッ羽根", "name": "四つ羽根", "reading": "よつはね", "family": "羽根", "labelConfidence": "sure", "ourId": null},
   {"frame": 8, "page": "R", "row": 4, "col": 2, "label": "向ひ鳩", "name": "向かい鳩", "reading": "むかいばと", "family": "鳩", "labelConfidence": "sure", "ourId": null},
-  {"frame": 8, "page": "R", "row": 4, "col": 3, "label": "八幡はと", "name": "八幡鳩", "reading": "はちまんばと", "family": "鳩", "labelConfidence": "sure", "ourId": null},
+  {"frame": 8, "page": "R", "row": 4, "col": 3, "label": "八幡はと", "name": "八幡鳩", "reading": "はちまんばと", "family": "鳩", "labelConfidence": "sure", "ourId": "hachiman-bato"},
   {"frame": 8, "page": "R", "row": 4, "col": 4, "label": "□ちん", "name": null, "reading": null, "family": "鐘", "labelConfidence": "unsure", "ourId": null},
   {"frame": 8, "page": "L", "row": 1, "col": 1, "label": "花びし", "name": "花菱", "reading": "はなびし", "family": "唐花", "labelConfidence": "sure", "ourId": "hanabishi"},
   {"frame": 8, "page": "L", "row": 1, "col": 2, "label": "丸にけん花びし", "name": "丸に剣花菱", "reading": "まるにけんはなびし", "family": "花菱", "labelConfidence": "sure", "ourId": "maru-ni-ken-hanabishi"},

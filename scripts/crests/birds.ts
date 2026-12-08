@@ -1,11 +1,33 @@
 // Crests of birds: the wild goose, the plover, the crane and the sparrow.
 import { R } from "../construct/geo.ts";
 import { chidoriBuild } from "./drawn/chidori.ts";
+import { hachimanBatoBuild } from "./drawn/hachiman-bato.ts";
 import { kariganeBuild, mukaiKariganeBuild } from "./drawn/karigane.ts";
 import { suzumeBuild } from "./drawn/suzume.ts";
 import { tsuruBuild } from "./drawn/tsuru.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
+
+export const hachimanBato = defineCrest({
+  id: "hachiman-bato",
+  name: { en: "Hachiman doves", ja: "八幡鳩" },
+  reading: "はちまんばと",
+  romaji: "hachimanbato",
+  frame: "none",
+  motifs: [{ motif: "dove", count: 2, arrangement: "facing" }, { motif: "torii", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["八幡はと"],
+  construction: {
+    en: "Two doves meet beak to beak below the curved cap of a torii gate. The gate has two posts, a crossbar and a small central plaque. The print's cap spans about 188 pixels, and the left and right tails reach about 94 and 105 pixels below the beaks. The wings have small pale marks above long divided feathers. The drawing levels the gate, using a 184-pixel span and posts splayed at about 7° each. It gives the birds exact mirror outlines with equal tail reach and uses 3.4–3.6-pixel feather cuts. The small eye marks are left white in the inked heads.",
+    ja: "鳥居の下で鳩二羽がくちばしを合わせます。鳥居には反った笠木、二本の柱、横木と中央の小さな額があります。紋帳では笠木の幅が約188ピクセルで、くちばしから尾の先まで左は約94ピクセル、右は約105ピクセルです。翼には、小さな白い模様と長い羽のすき間があります。作図では鳥居を水平にし、笠木の幅を184ピクセル、両方の柱の開きを約7度にそろえます。鳩は左右対称にして尾の長さをそろえ、羽のすき間は原寸で幅3.4〜3.6ピクセルにします。黒く塗った頭には目を白く残します。",
+  },
+  note: {
+    en: "The print's unequal doves are mirrored beneath a levelled gate.",
+    ja: "紋帳で少し形の違う鳩を、水平に整えた鳥居の下で左右対称にしました。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "right page, fourth row, third column from the right: 八幡はと", ja: "右頁、四段目、右から三列目「八幡はと」" }, read: "2026-12-08", measured: true },
+  build: hachimanBatoBuild,
+});
 
 export const karigane = defineCrest({
   id: "karigane",

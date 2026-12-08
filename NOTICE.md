@@ -954,6 +954,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 違い金輪 (`chigai-kanawa`) was measured from frame 16 of the 1892 crest book (left page, fourth row, first column from the right, 違ひ金輪).
 卍鎌 (`manjigama`) was measured from frame 19 of the 1892 crest book (right page, first row, first column from the right, まんじ鎌).
 
+八幡鳩 (`hachiman-bato`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, fourth row, third column from the right), read on 2026-12-08.
+
 四つ環ふくら雀 (`yotsu-kan-fukura-suzume`) was measured from frame 27 of the 1892 crest book (left page, second row, third column from the right, 四ッくワんふくらすゞめ).
 丸に二つ割り菊 (`maru-ni-futatsu-wari-kiku`) was measured from frame 39 of the 1892 crest book (right page, second row, third column from the right, 丸ニ二ッワリきく).
 禿八重菊 (`kaburo-yae-giku`) was measured from frame 39 of the 1892 crest book (left page, third row, second column from the right, かふろ八重きく).
