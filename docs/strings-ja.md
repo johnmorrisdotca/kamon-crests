@@ -89,6 +89,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `basho-leaf` about | 細い葉脈が通り、縁に裂け目がある芭蕉の葉です。 | A broad banana leaf with fine ribs and tears at the edge. |
 | term `spiny-lobster` | 伊勢海老 (いせえび) | Spiny lobster |
 | term `spiny-lobster` about | 長い触角と重なった殻をもつ、体を丸めた伊勢海老です。 | A curled lobster with long antennae and an overlapping shell. |
+| term `swallow` | 燕 (つばめ) | Swallow |
+| term `swallow` about | 尖った翼と二つに分かれた尾をもつ鳥です。 | A bird with pointed wings and a divided tail. |
 | term `dianthus` | 撫子 (なでしこ) | Pink (dianthus) |
 | term `dianthus` about | 細かい刻みのある幅広い花びらを五枚持つ花です。 | A flower with five broad, finely toothed petals. |
 | term `china-pink` | 石竹 (せきちく) | China pink |
@@ -478,6 +480,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `chidori` | 千鳥 (ちどり) | Plover |
 | family `cho` | 蝶 (ちょう) | Butterfly |
 | family `tsuno` | 角 (つの) | Horn |
+| family `tsubame` | 燕 (つばめ) | Swallow |
 | family `tsuru` | 鶴 (つる) | Crane |
 | family `tonbo` | 蜻蛉 (とんぼ) | Dragonfly |
 | family `hoo` | 鳳凰 (ほうおう) | Phoenix |
@@ -2096,6 +2099,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `oriawase-tsuno` name | 折り合わせ角 (おりあわせつの) | Two horns laid across each other |
 | `oriawase-tsuno` construction | 同じ形の角を二本、Xの字のように交差させます。どちらも下の切り口から上の先へ向かって反ります。角は、先で出会う二本の弧の間の形です。切り口は二本の弧で作る楕円形で、白い縁を一本残します。縁から長い筋を三本、両側の縁に短い刻みを十一本、白く抜きます。先が右を向く角を上に重ね、その両側に細い白い線を残します。 | Two equal horns cross like an X, each curving up from its cut end at the bottom to its point at the top. A horn is the space between two bowed arcs that meet at the point. Its cut end is an oval of two arcs with a white rim, three grooves run up from the rim, and eleven short ticks are left white along its edges. The horn that points to the right lies over the other, with a narrow paper line on both sides. |
 | `oriawase-tsuno` source, place | 右頁、一段目、右から二列目「折合つの」 | right page, first row, second column from the right: 折合つの |
+| `nami-ni-tsubame` name | 波に燕 (なみにつばめ) | Swallows in waves |
+| `nami-ni-tsubame` construction | 上の燕は波を横切って飛びます。下の燕は翼を立て、長い尾が二つに分かれています。三つの波に白い筋を入れ、丸いしぶきを四つ置きます。燕が波と重なる所は細いすき間を残し、燕の輪郭を見せます。 | The upper swallow flies across the waves. The lower one has an upright wing and a long divided tail. Three broad shapes carry the curls of the waves, with bands of open paper and four rounded droplets. A small clearance keeps the bird outlines visible where they cross the waves. |
+| `nami-ni-tsubame` note | 二羽の燕が巻く波の間を飛びます。白い波筋としぶきの間にすき間を残しました。 | Two swallows fly between curling waves. Foam and droplets keep open gaps around the birds. |
+| `nami-ni-tsubame` source, place | 左頁、一段目、右から三列目「浪につばめ」 | left page, first row, third column from the right: 浪につばめ |
 | `tsuru-no-maru` name | 鶴の丸 (つるのまる) | Crane in a circle |
 | `tsuru-no-maru` construction | 左右の翼を円に沿わせ、頭のまわりの空きの上で交差させます。鶴は左を向き、輪のある目と斜め下を向いたくちばしを置きます。弧で翼の羽を分け、胸の羽を浅い列に重ねて、尾と足につなぎます。 | The two wings arc around the circle and cross above the opening. The crane turns its head to the left, with a ringed eye and a downward-pointing beak. Bowed feather divisions meet the wing roots, and shallow rows of scales descend to the tail and feet. |
 | `tsuru-no-maru` note | 一八九二年の『伊呂波分新撰紋帳』の第二十一コマ、左頁三段目、右から四列目の「鶴の丸」をもとに描き直しました。 | Redrawn from the labelled 鶴の丸 in the 1892 crest book, frame 21, left page, third row, fourth column from the right. |

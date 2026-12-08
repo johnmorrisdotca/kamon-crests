@@ -1,4 +1,5 @@
 import { hooBuild } from "./drawn/hoo.ts";
+import { namiNiTsubameBuild } from "./drawn/nami-ni-tsubame.ts";
 // Crests of birds: the wild goose, the plover, the crane and the sparrow.
 import { R } from "../construct/geo.ts";
 import { chidoriBuild } from "./drawn/chidori.ts";
@@ -145,4 +146,26 @@ export const hoo = defineCrest({
   measured: "Frame 10, in crop pixels. The upper pair of tips lie about 11 and 19 pixels either side of x = 171, with the next tips about 31 and 26 pixels from it. Four upward feather paths were read from the left side, with tips in crop rows 17, 38, 61 and 80. The opposing train is their mirror, tightened from the irregular outlines in the print. The left lower fan's ends run from crop (35, 201) to (121, 294) and the right from about (308, 197) to (224, 292). Their side contours are measured separately. The eye is centred near (183, 172); its gap reaches 9.2 pixels and its dark centre 5.2. The adjacent curl is regularised to a 9-pixel circle, and the breast and feather cuts are 2.1–4.2 pixels wide. The bands of breast cuts keep the five discernible rows. The drawing uses 0.61 page units per pixel.",
   source: { ...SHINSEN_MONCHO, frame: 10, place: { en: "left page, first row, first column from the right: 鳳凰", ja: "左頁、一段目、右から一列目「鳳凰」" }, read: "2026-12-09", measured: true },
   build: hooBuild,
+});
+
+export const namiNiTsubame = defineCrest({
+  id: "nami-ni-tsubame",
+  name: { en: "Swallows in waves", ja: "波に燕" },
+  reading: "なみにつばめ",
+  romaji: "nami ni tsubame",
+  frame: "none",
+  motifs: [{ motif: "swallow", count: 2, arrangement: "rows" }, { motif: "wave", count: 3, arrangement: "ring" }],
+  families: [],
+  aliases: ["浪につばめ", "燕", "つばめ", "tsubame", "swallow on waves"],
+  note: {
+    en: "Two swallows fly between curling waves. Foam and droplets keep open gaps around the birds.",
+    ja: "二羽の燕が巻く波の間を飛びます。白い波筋としぶきの間にすき間を残しました。",
+  },
+  construction: {
+    en: "The upper swallow flies across the waves. The lower one has an upright wing and a long divided tail. Three broad shapes carry the curls of the waves, with bands of open paper and four rounded droplets. A small clearance keeps the bird outlines visible where they cross the waves.",
+    ja: "上の燕は波を横切って飛びます。下の燕は翼を立て、長い尾が二つに分かれています。三つの波に白い筋を入れ、丸いしぶきを四つ置きます。燕が波と重なる所は細いすき間を残し、燕の輪郭を見せます。",
+  },
+  measured: "From frame 23, in crop pixels. The topmost wave curls are near (148, 5) and (196, 5); the western and eastern crests reach x = 9 and x = 323. The birds were measured separately. The upper beak reaches (309, 113), and the lower forked tail reaches about (208, 277). The foam follows the measured curves and was opened to 4 crop pixels. The drawing uses 0.597 units per pixel and a chosen clearance of 2.1 units around the birds.",
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, first row, third column from the right: 浪につばめ", ja: "左頁、一段目、右から三列目「浪につばめ」" }, read: "2026-12-09", measured: true },
+  build: namiNiTsubameBuild,
 });

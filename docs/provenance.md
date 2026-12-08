@@ -5669,6 +5669,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 104 guides, 2 shapes, 118 steps.
 
+## Swallows in waves · 波に燕 (`nami-ni-tsubame`)
+
+The upper swallow flies across the waves. The lower one has an upright wing and a long divided tail. Three broad shapes carry the curls of the waves, with bands of open paper and four rounded droplets. A small clearance keeps the bird outlines visible where they cross the waves.
+
+上の燕は波を横切って飛びます。下の燕は翼を立て、長い尾が二つに分かれています。三つの波に白い筋を入れ、丸いしぶきを四つ置きます。燕が波と重なる所は細いすき間を残し、燕の輪郭を見せます。
+
+Note: Two swallows fly between curling waves. Foam and droplets keep open gaps around the birds. (二羽の燕が巻く波の間を飛びます。白い波筋としぶきの間にすき間を残しました。)
+
+Measured: From frame 23, in crop pixels. The topmost wave curls are near (148, 5) and (196, 5); the western and eastern crests reach x = 9 and x = 323. The birds were measured separately. The upper beak reaches (309, 113), and the lower forked tail reaches about (208, 277). The foam follows the measured curves and was opened to 4 crop pixels. The drawing uses 0.597 units per pixel and a chosen clearance of 2.1 units around the birds.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, left page, first row, third column from the right: 浪につばめ (左頁、一段目、右から三列目「浪につばめ」); public domain (保護期間満了); read 2026-12-09.
+
+228 guides, 9 shapes, 429 steps.
+
 ## Crane in a circle · 鶴の丸 (`tsuru-no-maru`)
 
 The two wings arc around the circle and cross above the opening. The crane turns its head to the left, with a ringed eye and a downward-pointing beak. Bowed feather divisions meet the wing roots, and shallow rows of scales descend to the tail and feet.
