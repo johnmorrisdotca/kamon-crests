@@ -17,7 +17,7 @@ const mirror = (p: V): V => [-p[0], p[1]];
 
 /** The upright leaf: the space two circles share, the right edge's circle centred to the left of the middle line. */
 const TOP: Circle = { c: [-15, 65], r: 66 };
-/** The fruit: a shoulder each side, the two crossing on the middle line in the notch the upright leaf's midrib runs to, and below them two circles that each touch a shoulder from outside it and meet in a point under the calyx. */
+/** The fruit: a shoulder each side, the two crossing on the middle line in the notch the upright leaf's midrib runs to, and below them two circles that each hold a shoulder inside, touching it at the fruit's widest point, and meet in a point under the calyx. */
 const SHOULDER: Circle = { c: [36, 23], r: 45 };
 const BOTTOM: Circle = { c: [23, 23], r: 58 };
 /** The marks inside the fruit: a ring line round a small round, and each side an arc above it and an arc below it. */
@@ -30,7 +30,7 @@ const SMILE_END: V = [27, 5.5];
 const SIDE_UPPER: Circle = { c: [81, 40], r: 37.5 };
 const SIDE_LOWER: Circle = { c: [75, 48], r: 41 };
 const SIDE_RIB_TO: V = [76, 45.5];
-/** The calyx: three round lobes on a level line, the middle one in front. */
+/** The calyx: three round lobes on a level line, the middle one in front, the side ones filling the space under the fruit in to it. */
 const LOBE: Circle = { c: [0, -29], r: 10.5 };
 const SIDE_LOBE: Circle = { c: [25.5, -32.5], r: 12 };
 const CALYX_FOOT = -39;
@@ -110,8 +110,13 @@ export function hikoneTachibanaBuild(c: Builder, inner: number): void {
   ];
   fill([...discs(SHOULDER, left(SHOULDER), BOTTOM, left(BOTTOM)), level(SHOULDER.c[1])], inFruit, marks);
 
-  // The calyx: the side lobes, then the middle one in front of them.
-  fill([...discs(SIDE_LOBE, left(SIDE_LOBE)), level(CALYX_FOOT)], (p) => (within(SIDE_LOBE, p) || within(left(SIDE_LOBE), p)) && p[1] > CALYX_FOOT);
+  // The calyx: the side lobes, joined below the fruit's lower edge to the middle, then the middle lobe in front of them.
+  const sideLobe = (p: V): boolean => within(SIDE_LOBE, p) || within(left(SIDE_LOBE), p);
+  const between = (p: V): boolean => Math.abs(p[0]) < SIDE_LOBE.c[0] && p[1] < SHOULDER.c[1] && !inFruit(p);
+  fill(
+    [...discs(SIDE_LOBE, left(SIDE_LOBE), SHOULDER, left(SHOULDER), BOTTOM, left(BOTTOM)), level(SHOULDER.c[1]), level(CALYX_FOOT), upright(SIDE_LOBE.c[0]), upright(-SIDE_LOBE.c[0])],
+    (p) => (sideLobe(p) || between(p)) && p[1] > CALYX_FOOT,
+  );
   fill([...discs(LOBE), level(CALYX_FOOT)], (p) => within(LOBE, p) && p[1] > CALYX_FOOT);
   });
 }
