@@ -704,8 +704,12 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `ume-bachi` family | 菅原 (すがわら) | Sugawara (Tenjin shrines) |
 | `ume-bachi` family | 福田 (ふくだ) | Fukuda |
 | `ume-bachi` family | 横山 (よこやま) | Yokoyama |
+| `ume-bachi` family | 西川 (にしかわ) | Nishikawa |
+| `ume-bachi` family | 福井 (ふくい) | Fukui |
 | `ume-bachi` family source | 菅原（菅原氏の流れをくむ家と天満宮の信仰） — 金沢市図書館の調べ方案内が引く沼田頼輔『日本紋章学』梅の章 | Sugawara (Sugawara-descended houses and the Tenmangū tradition) — Numata, Japanese Heraldry, plum chapter, cited by Kanazawa City Library |
 | `ume-bachi` family source | 福田（源氏、系統不明）、横山（菅原氏） — 沼田頼輔『日本紋章学』298コマ | Fukuda (Genji, line not recorded) · Yokoyama (Sugawara clan) — Numata, Japanese Heraldry, frame 298 |
+| `ume-bachi` family source | 西川（藤原氏） — 『日本紋章学』（1926年）298コマ | Nishikawa (Fujiwara) — Japanese Heraldry (1926), frame 298 |
+| `ume-bachi` family source | 福井 — 『日本紋章学』（1926年）298コマ | Fukui — Japanese Heraldry (1926), frame 298 |
 | `kage-neji-ume` name | 陰捻じ梅 (かげねじうめ) | Outlined twisting plum blossom |
 | `kage-neji-ume` construction | 丸い中心のまわりで五枚の花びらを同じ向きに回します。各花びらに二本の円弧と先の曲がった短い雄しべを置きます。 | Five open petals turn in one direction around a round heart. Two arcs and a short hooked stamen mark each petal. |
 | `kage-neji-ume` source, place | 右頁、一段目、右から四列目「かげ捻ぢむめ」 | right page, first row, fourth column from the right: かげ捻ぢむめ |
@@ -776,7 +780,11 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `omodaka` family | 水野 (みずの) | Mizuno |
 | `omodaka` family | 福島 (ふくしま) | Fukushima |
 | `omodaka` family | 橋本 (はしもと) | Hashimoto |
+| `omodaka` family | 中西 (なかにし) | Nakanishi |
+| `omodaka` family | 三宅 (みやけ) | Miyake |
 | `omodaka` family source | 橋本（清和源氏支流） — 沼田頼輔『日本紋章学』322コマ | Hashimoto (Seiwa Genji branch) — Numata, Japanese Heraldry, frame 322 |
+| `omodaka` family source | 中西（藤原氏） — 『日本紋章学』（1926年）323コマ | Nakanishi (Fujiwara) — Japanese Heraldry (1926), frame 323 |
+| `omodaka` family source | 福島（藤原氏）、三宅（三宅氏） — 『日本紋章学』（1926年）323コマ | Fukushima (Fujiwara) · Miyake (Miyake clan) — Japanese Heraldry (1926), frame 323 |
 | `itowa-ni-omodaka` name | 糸輪に沢瀉 (いとわにおもだか) | Water plantain in a thin ring |
 | `itowa-ni-omodaka` construction | 明治25年の紋帳の「糸ワニおもだか」です。細い輪の内側に、長い上の裂片と左右の下へ開く裂片を置きます。細い葉脈は中央の小さな輪で出会います。枝には左右に小花を五つずつ付け、茎を三本、輪の内縁より上でそろえます。 | The 1892 cell's 糸ワニおもだか has a fine enclosing ring. Inside it the leaf has a long upright point and two low, spreading tips, with narrow veins meeting at the centre ring. Five small flowers stand on each branch, and three stems end above the inner edge of the ring. |
 | `itowa-ni-omodaka` source, place | 右頁、一段目、右から三列目「糸ワニおもだか」 | right page, first row, third column from the right: 糸ワニおもだか |
@@ -796,8 +804,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `daki-omodaka` family | 清水 (しみず) | Shimizu |
 | `daki-omodaka` family | 原田 (はらだ) | Harada |
 | `daki-omodaka` family | 村田 (むらた) | Murata |
+| `daki-omodaka` family | 永井 (ながい) | Nagai |
 | `daki-omodaka` family source | 安藤（清和源氏支流）、酒井（清和源氏義家流松平別流）、清水（清和源氏支流）、村田（宇多源氏佐々木支流） — 沼田頼輔『日本紋章学』322コマ | Ando (Seiwa Genji branch) · Sakai (Seiwa Genji, Yoshiie line, branch related to the Matsudaira) · Shimizu (Seiwa Genji branch) · Murata (Uda Genji, Sasaki branch) — Numata, Japanese Heraldry, frame 322 |
 | `daki-omodaka` family source | 木下（豊臣氏）、原田（大蔵氏） — 沼田頼輔『日本紋章学』323コマ | Kinoshita (Toyotomi clan) · Harada (Ōkura clan) — Numata, Japanese Heraldry, frame 323 |
+| `daki-omodaka` family source | 永井（大江氏） — 『日本紋章学』（1926年）323コマ | Nagai (Ōe clan) — Japanese Heraldry (1926), frame 323 |
 | `maru-ni-daki-omodaka` name | 丸に抱き沢瀉 (まるにだきおもだか) | Embracing arrowheads in a circle |
 | `maru-ni-daki-omodaka` construction | 抱き沢瀉を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。 | The embracing arrowheads scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it. |
 | `maru-ni-daki-omodaka` source, place | 右頁、四段目、右から二列目「だき沢瀉」（寸法を測り、コンパスと定規で描いたもの） | right page, fourth row, second column from the right: だき沢瀉 (measured, and drawn with compass and ruler) |
@@ -856,6 +866,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kaji-no-ha` name | 梶の葉 (かじのは) | Paper-mulberry leaf |
 | `kaji-no-ha` construction | 短い柄のついた、丸い裂片が五つある葉です。裂片は上に一つ、左右に一つずつ、下に二つあり、まん中の丸い部分につながります。裂片の間の切れ込みは、その円までです。裂片の縁は、小さな円九つでできた波の形です。中心線の上の一点から、それぞれの裂片へ白い葉脈を一本引き、その両側に白い葉脈を出します。上の裂片は四本ずつ、ほかの裂片は三本ずつです。白い葉脈はどれも、裂片の縁より少し内側の円で終わります。柄は葉の上に重ね、まわりに白い線を残します。右半分、柄の順に作図し、左半分はその場で作図します。 | A leaf of five round lobes on a short stem: one at the top, one to each side and two below, standing on a round middle that the bays between them reach in to. A lobe's edge is nine scallops, circles two fifths of the lobe wide on the grid points nearest a ring about its middle. A white rib runs along each lobe from the point on the axis where the ribs meet, with white veins leaving it on both sides: four a side in the top lobe and three a side in the others. Every rib and vein ends on a circle a little inside its lobe's edge. The stem lies over the leaf with a white line round it. The right half is built in full, then the stem, then the left half where it stands. |
 | `kaji-no-ha` source, place | 左頁、二段目、右から二列目「梶の葉」（寸法を測り、コンパスと定規で描いたもの） | left page, second row, second column counted from the right: 梶の葉 (measured, and drawn with compass and ruler) |
+| `kaji-no-ha` family | 小松 (こまつ) | Komatsu |
+| `kaji-no-ha` family source | 小松 — 『日本紋章学』（1926年）333コマ | Komatsu — Japanese Heraldry (1926), frame 333 |
 | `mitsuba-kaji-no-ha` name | 三つ梶の葉 (みつかじのは) | Three paper-mulberry leaves |
 | `mitsuba-kaji-no-ha` construction | 縁の丸い切れ込みをもつ梶の葉を三方向に回し、同じ形の柄を順に交差させます。 | One scalloped mulberry leaf turns three times, and the identical stalks cross in a cycle. |
 | `mitsuba-kaji-no-ha` source, place | 左頁、一段目、右から三列目「三ッかぢのは」 | left page, first row, third column from the right: 三ッかぢのは |
@@ -960,8 +972,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `daki-gashiwa` family | 青木 (あおき) | Aoki |
 | `daki-gashiwa` family | 中川 (なかがわ) | Nakagawa |
 | `daki-gashiwa` family | 森 (もり) | Mori |
+| `daki-gashiwa` family | 辻 (つじ) | Tsuji |
 | `daki-gashiwa` family source | 中川（清和源氏頼光流）、森（藤原氏秀郷流）、森（清和源氏義隆流） — 沼田頼輔『日本紋章学』346コマ | Nakagawa (Seiwa Genji, Yorimitsu line) · Mori (Fujiwara, Hidesato line) · Mori (Seiwa Genji, Yoshitaka line) — Numata, Japanese Heraldry, frame 346 |
 | `daki-gashiwa` family source | 青木（藤原支流） — 沼田頼輔『日本紋章学』347コマ | Aoki (Fujiwara branch) — Numata, Japanese Heraldry, frame 347 |
+| `daki-gashiwa` family source | 辻 — 『日本紋章学』（1926年）346コマ | Tsuji — Japanese Heraldry (1926), frame 346 |
 | `maru-ni-daki-gashiwa` name | 丸に抱き柏 (まるにだきかしわ) | Embracing oak leaves in a circle |
 | `maru-ni-daki-gashiwa` construction | 抱き柏を縮めて、「丸に一枚柏」の葉と同じように、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。 | The embracing oak leaves scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it, as 丸に一枚柏 sets its leaf. |
 | `maru-ni-daki-gashiwa` source, place | 右頁、一段目、右から一列目「抱かしは」（向かい合う二枚の葉。寸法を測り、コンパスと定規で描いたもの） | right page, first row, first column counted from the right: 抱かしは (two leaves face to face; measured, and drawn with compass and ruler) |
@@ -982,8 +996,15 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `katabami` family | 長谷川 (はせがわ) | Hasegawa |
 | `katabami` family | 松田 (まつだ) | Matsuda |
 | `katabami` family | 宮本 (みやもと) | Miyamoto |
+| `katabami` family | 服部 (はっとり) | Hattori |
+| `katabami` family | 大久保 (おおくぼ) | Okubo |
+| `katabami` family | 西山 (にしやま) | Nishiyama |
+| `katabami` family | 川島 (かわしま) | Kawashima |
 | `katabami` family source | 岡田（清和源氏満政流） — 沼田頼輔『日本紋章学』316コマ | Okada (Seiwa Genji, Mitsumasa line) — Numata, Japanese Heraldry, frame 316 |
 | `katabami` family source | 河野（越智氏）、中村（藤原氏利仁流）、長谷川（藤原氏利仁流）、松田（藤原氏秀郷流）、宮本（藤原氏利仁流） — 沼田頼輔『日本紋章学』317コマ | Kono (Ochi clan) · Nakamura (Fujiwara, Toshihito line) · Hasegawa (Fujiwara, Toshihito line) · Matsuda (Fujiwara, Hidesato line) · Miyamoto (Fujiwara, Toshihito line) — Numata, Japanese Heraldry, frame 317 |
+| `katabami` family source | 服部（服部氏） — 『日本紋章学』（1926年）317コマ | Hattori (Hattori clan) — Japanese Heraldry (1926), frame 317 |
+| `katabami` family source | 大久保（藤原氏宇都宮支流）、西山（藤原氏） — 『日本紋章学』（1926年）317コマ | Okubo (Fujiwara, Utsunomiya branch) · Nishiyama (Fujiwara) — Japanese Heraldry (1926), frame 317 |
+| `katabami` family source | 川島（宇多源氏） — 『日本紋章学』（1926年）316コマ | Kawashima (Uda Genji) — Japanese Heraldry (1926), frame 316 |
 | `mitsu-wari-katabami` name | 三つ割り片喰 (みつわりかたばみ) | Three split wood-sorrel leaves |
 | `mitsu-wari-katabami` construction | 外周に沿う丸い中心から、ハート形の葉を三枚内側に向けます。各葉の両側に、円で切った花びらを見せます。 | Three heart-shaped leaves turn inward from round hearts along the enclosing circle. Cut-off petals show to either side of each leaf. |
 | `mitsu-wari-katabami` source, place | 右頁、二段目、右から一列目「三ッワリかたばみ」 | right page, second row, first column from the right: 三ッワリかたばみ |
@@ -1010,8 +1031,14 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `ken-katabami` family | 酒井 (さかい) | Sakai |
 | `ken-katabami` family | 坂本 (さかもと) | Sakamoto |
 | `ken-katabami` family | 平野 (ひらの) | Hirano |
+| `ken-katabami` family | 松岡 (まつおか) | Matsuoka |
+| `ken-katabami` family | 早川 (はやかわ) | Hayakawa |
+| `ken-katabami` family | 西田 (にしだ) | Nishida |
 | `ken-katabami` family source | 酒井（清和源氏支流）、坂本（清和源氏支流） — 沼田頼輔『日本紋章学』316コマ | Sakai (Seiwa Genji branch) · Sakamoto (Seiwa Genji branch) — Numata, Japanese Heraldry, frame 316 |
 | `ken-katabami` family source | 小林（藤原氏利仁流）、平野（秦氏） — 沼田頼輔『日本紋章学』317コマ | Kobayashi (Fujiwara, Toshihito line) · Hirano (Hata clan) — Numata, Japanese Heraldry, frame 317 |
+| `ken-katabami` family source | 松岡（清和源氏） — 『日本紋章学』（1926年）316コマ | Matsuoka (Seiwa Genji) — Japanese Heraldry (1926), frame 316 |
+| `ken-katabami` family source | 早川 — 『日本紋章学』（1926年）317コマ | Hayakawa — Japanese Heraldry (1926), frame 317 |
+| `ken-katabami` family source | 西田 — 『日本紋章学』（1926年）317コマ | Nishida — Japanese Heraldry (1926), frame 317 |
 | `maru-ni-hanare-ken-katabami` name | 丸に離れ剣片喰 (まるにはなれけんかたばみ) | Separated sword wood sorrel in a circle |
 | `maru-ni-hanare-ken-katabami` construction | 紋帳の輪は直径約299画素、幅19〜20画素なので、直径192単位に対して幅12.5単位にします。剣先は中心から81単位、肩は軸から22単位とし、葉は（±19、50）を中心とする半径23単位の円で作り、半径13単位の芯と約2単位の白ですき間をそろえます。 | The 299-pixel cell has a band about 19–20 pixels wide; on the 192-unit circle it is 12.5 units. The averaged blade tips reach 81 units, their shoulders stand 22 units from the axis, and the leaf lobes use 23-unit circles at (±19, 50); a 13-unit heart and about 2 units of white separate the parts. |
 | `maru-ni-hanare-ken-katabami` note | 幅広い剣とハート形の葉を三つずつ交互に並べます。間隔をそろえ、輪は紋帳の太さを保ちます。 | Three broad blades alternate with three heart-shaped leaves. The turns are equal and the ring keeps the print’s width. |
@@ -1081,8 +1108,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kikyo` family | 高田 (たかだ) | Takada |
 | `kikyo` family | 山口 (やまぐち) | Yamaguchi |
 | `kikyo` family | 横山 (よこやま) | Yokoyama |
+| `kikyo` family | 大石 (おおいし) | Oishi |
 | `kikyo` family source | 太田（清和源氏頼光流）、岡田（清和源氏満政流）、斎藤（藤原氏利仁流）、高田（清和源氏頼光流）、山口（藤原氏支流） — 沼田頼輔『日本紋章学』310コマ | Ota (Seiwa Genji, Yorimitsu line) · Okada (Seiwa Genji, Mitsumasa line) · Saito (Fujiwara, Toshihito line) · Takada (Seiwa Genji, Yorimitsu line) · Yamaguchi (Fujiwara branch) — Numata, Japanese Heraldry, frame 310 |
 | `kikyo` family source | 横山（小野氏） — 沼田頼輔『日本紋章学』311コマ | Yokoyama (Ono clan) — Numata, Japanese Heraldry, frame 311 |
+| `kikyo` family source | 大石（宇多源氏佐々木庶流） — 『日本紋章学』（1926年）310コマ | Oishi (Uda Genji, Sasaki junior branch) — Japanese Heraldry (1926), frame 310 |
 | `chukage-ura-kikyo` name | 中陰裏桔梗 (ちゅうかげうらききょう) | Outlined reverse bellflower |
 | `chukage-ura-kikyo` construction | 五つのとがった裂片を内外に並べ、花の裏側を囲む帯にします。それぞれの縁はコンパスの弧です。内側には五つの先を持つ小さながくを置き、曲がった茎を右に傾けます。 | Two sets of five pointed lobes form a band around the reverse of the flower. Each edge is a compass arc. A small five-pointed calyx sits inside, with a curved stem leaning to the right. |
 | `chukage-ura-kikyo` source, place | 右頁、三段目、右から四列目「中かげうらききやう」 | right page, third row, fourth column from the right: 中かげうらききやう |
@@ -1269,11 +1298,25 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `gosan-no-kiri` family | 佐々木 (ささき) | Sasaki |
 | `gosan-no-kiri` family | 松本 (まつもと) | Matsumoto |
 | `gosan-no-kiri` family | 宮崎 (みやざき) | Miyazaki |
+| `gosan-no-kiri` family | 水野 (みずの) | Mizuno |
+| `gosan-no-kiri` family | 中田 (なかた) | Nakata |
+| `gosan-no-kiri` family | 福島 (ふくしま) | Fukushima |
+| `gosan-no-kiri` family | 野田 (のだ) | Noda |
+| `gosan-no-kiri` family | 小沢 (おざわ) | Ozawa |
+| `gosan-no-kiri` family | 尾崎 (おざき) | Ozaki |
+| `gosan-no-kiri` family | 松村 (まつむら) | Matsumura |
+| `gosan-no-kiri` family | 成田 (なりた) | Narita |
 | `gosan-no-kiri` family source | 松本（清和源氏満快流） — 沼田頼輔『日本紋章学』250コマ | Matsumoto (Seiwa Genji, Mitsuyoshi line) — Numata, Japanese Heraldry, frame 250 |
 | `gosan-no-kiri` family source | 佐々木（宇多源氏。原文の表記は「佐佐木」） — 沼田頼輔『日本紋章学』251コマ | Sasaki (Uda Genji (surname printed as 佐佐木)) — Numata, Japanese Heraldry, frame 251 |
 | `gosan-no-kiri` family source | 木村（藤原氏秀郷流） — 沼田頼輔『日本紋章学』252コマ | Kimura (Fujiwara, Hidesato line) — Numata, Japanese Heraldry, frame 252 |
 | `gosan-no-kiri` family source | 宮崎（藤原氏支流） — 沼田頼輔『日本紋章学』253コマ | Miyazaki (Fujiwara branch) — Numata, Japanese Heraldry, frame 253 |
 | `gosan-no-kiri` family source | 石井（系統不明） — 沼田頼輔『日本紋章学』254コマ | Ishii (Line not recorded) — Numata, Japanese Heraldry, frame 254 |
+| `gosan-no-kiri` family source | 水野（清和源氏） — 『日本紋章学』（1926年）250コマ | Mizuno (Seiwa Genji) — Japanese Heraldry (1926), frame 250 |
+| `gosan-no-kiri` family source | 中田（系統不明） — 『日本紋章学』（1926年）254コマ | Nakata (lineage unrecorded) — Japanese Heraldry (1926), frame 254 |
+| `gosan-no-kiri` family source | 福島（藤原氏） — 『日本紋章学』（1926年）253コマ | Fukushima (Fujiwara) — Japanese Heraldry (1926), frame 253 |
+| `gosan-no-kiri` family source | 野田（狛氏）、松村（滋野氏） — 『日本紋章学』（1926年）254コマ | Noda (Koma clan) · Matsumura (Shigeno clan) — Japanese Heraldry (1926), frame 254 |
+| `gosan-no-kiri` family source | 小沢（清和源氏松平支流）、成田 — 『日本紋章学』（1926年）249コマ | Ozawa (Seiwa Genji, Matsudaira branch) · Narita — Japanese Heraldry (1926), frame 249 |
+| `gosan-no-kiri` family source | 尾崎 — 『日本紋章学』（1926年）252コマ | Ozaki — Japanese Heraldry (1926), frame 252 |
 | `agemaki-kiri` name | 総角桐 (あげまきぎり) | Paulownia cord knot |
 | `agemaki-kiri` construction | 結び目から紐を左右と下に輪にして広げます。斜めの茎についた小さな花二つの間に、もう一つの輪を立てます。 | A cord loops to each side and hangs below the knot. Another loop rises between two small flowers on slanting stems. |
 | `agemaki-kiri` source, place | 左頁、二段目、右から一列目「あげまきぎり」 | left page, second row, first column from the right: あげまきぎり |
@@ -1299,11 +1342,16 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `goshichi-no-kiri` family | 中村 (なかむら) | Nakamura |
 | `goshichi-no-kiri` family | 林 (はやし) | Hayashi |
 | `goshichi-no-kiri` family | 松田 (まつだ) | Matsuda |
+| `goshichi-no-kiri` family | 桜井 (さくらい) | Sakurai |
+| `goshichi-no-kiri` family | 松村 (まつむら) | Matsumura |
+| `goshichi-no-kiri` family | 片山 (かたやま) | Katayama |
 | `goshichi-no-kiri` family source | 松田（清和源氏義家流新田支流） — 沼田頼輔『日本紋章学』249コマ | Matsuda (Seiwa Genji, Yoshiie line, Nitta branch) — Numata, Japanese Heraldry, frame 249 |
 | `goshichi-no-kiri` family source | 上野（清和源氏義家流足利支流）、林（清和源氏義光流小笠原支流） — 沼田頼輔『日本紋章学』250コマ | Ueno (Seiwa Genji, Yoshiie line, Ashikaga branch) · Hayashi (Seiwa Genji, Yoshimitsu line, Ogasawara branch) — Numata, Japanese Heraldry, frame 250 |
 | `goshichi-no-kiri` family source | 大塚（平氏良文流） — 沼田頼輔『日本紋章学』252コマ | Otsuka (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 252 |
 | `goshichi-no-kiri` family source | 小山（藤原氏秀郷流）、中村（藤原氏秀郷流） — 沼田頼輔『日本紋章学』253コマ | Koyama (Fujiwara, Hidesato line) · Nakamura (Fujiwara, Hidesato line) — Numata, Japanese Heraldry, frame 253 |
 | `goshichi-no-kiri` family source | 木下（豊臣氏） — 沼田頼輔『日本紋章学』254コマ | Kinoshita (Toyotomi clan) — Numata, Japanese Heraldry, frame 254 |
+| `goshichi-no-kiri` family source | 桜井（宇多源氏） — 『日本紋章学』（1926年）251コマ | Sakurai (Uda Genji) — Japanese Heraldry (1926), frame 251 |
+| `goshichi-no-kiri` family source | 松村、片山（藤原氏） — 『日本紋章学』（1926年）252コマ | Matsumura · Katayama (Fujiwara) — Japanese Heraldry (1926), frame 252 |
 | `goshichi-oni-kiri` name | 五七鬼桐 (ごしちおにきり) | Serrated paulownia, five-seven-five |
 | `goshichi-oni-kiri` construction | 鋭く刻んだ葉を三枚広げ、その上に先のとがった花穂を三本立てます。中央の花穂を高くして段を増やし、葉には細い弧の葉脈を入れます。 | Three sharp-toothed leaves spread below three jagged flower spikes. The centre spike is taller and more deeply divided, and the leaves have fine bowed veins. |
 | `goshichi-oni-kiri` source, place | 左頁、二段目、右から三列目「五七おに桐」 | left page, second row, third column from the right: 五七おに桐 |
@@ -1474,7 +1522,13 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kumai-zasa` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の九枚笹は、輪に入った「丸に九枚笹」（37コマ、左頁、四段目、右から四列目。このパッケージの「丸に九枚笹」）だけです。この紋は、その図の笹を輪なしで描いたものです。 | No cell of its own in the 1892 crest book: the book prints the nine-leaf bamboo grass only in a ring, 丸に九枚笹 (frame 37, left page, fourth row, fourth column), the package's maru-ni-kumai-zasa. This is that cell's bamboo grass without its ring. |
 | `kumai-zasa` family | 高橋 (たかはし) | Takahashi |
 | `kumai-zasa` family | 横山 (よこやま) | Yokoyama |
+| `kumai-zasa` family | 飯田 (いいだ) | Iida |
+| `kumai-zasa` family | 秋山 (あきやま) | Akiyama |
+| `kumai-zasa` family | 川村 (かわむら) | Kawamura |
 | `kumai-zasa` family source | 高橋（藤原氏為憲流）、横山（小野氏） — 沼田頼輔『日本紋章学』358コマ | Takahashi (Fujiwara, Tamenori line) · Yokoyama (Ono clan) — Numata, Japanese Heraldry, frame 358 |
+| `kumai-zasa` family source | 飯田（清和源氏） — 『日本紋章学』（1926年）357コマ | Iida (Seiwa Genji) — Japanese Heraldry (1926), frame 357 |
+| `kumai-zasa` family source | 秋山（清和源氏小笠原支流） — 『日本紋章学』（1926年）357コマ | Akiyama (Seiwa Genji, Ogasawara branch) — Japanese Heraldry (1926), frame 357 |
+| `kumai-zasa` family source | 川村 — 『日本紋章学』（1926年）358コマ | Kawamura — Japanese Heraldry (1926), frame 358 |
 | `sanmai-kuma-zasa` name | 三枚熊笹 (さんまいくまざさ) | Three bear bamboo-grass leaves |
 | `sanmai-kuma-zasa` construction | 幅広く先のとがった三枚の熊笹を一つの節から下向きに開きます。左右の短い葉を後ろに置き、上に枝先を三つ出します。 | Three broad pointed blades fan down from a single joint, above two shorter shoulder blades and below three projecting prongs. |
 | `sanmai-kuma-zasa` source, place | 右頁、一段目、右から二列目「三まいくまささ」 | right page, first row, second column from the right: 三まいくまささ |
@@ -1574,8 +1628,12 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tachibana` family | 久保 (くぼ) | Kubo |
 | `tachibana` family | 小島 (こじま) | Kojima |
 | `tachibana` family | 山崎 (やまざき) | Yamazaki |
+| `tachibana` family | 浜田 (はまだ) | Hamada |
+| `tachibana` family | 富田 (とみた) | Tomita |
 | `tachibana` family source | 小島（清和源氏満政流） — 沼田頼輔『日本紋章学』327コマ | Kojima (Seiwa Genji, Mitsumasa line) — Numata, Japanese Heraldry, frame 327 |
 | `tachibana` family source | 石井（源氏、系統不明）、大野（藤原氏支流）、岡本（橘氏）、小野（小野氏）、木村（藤原氏秀郷流）、久保（藤原氏支流）、山崎（橘氏） — 沼田頼輔『日本紋章学』328コマ | Ishii (Genji, line not recorded) · Ono (Fujiwara branch) · Okamoto (Tachibana clan) · Ono (Ono clan) · Kimura (Fujiwara, Hidesato line) · Kubo (Fujiwara branch) · Yamazaki (Tachibana clan) — Numata, Japanese Heraldry, frame 328 |
+| `tachibana` family source | 浜田（清和源氏） — 『日本紋章学』（1926年）327コマ | Hamada (Seiwa Genji) — Japanese Heraldry (1926), frame 327 |
+| `tachibana` family source | 富田 — 『日本紋章学』（1926年）328コマ | Tomita — Japanese Heraldry (1926), frame 328 |
 | `kokumochi-tachibana` name | 石持ち橘 (こくもちたちばな) | Tachibana in a filled roundel |
 | `kokumochi-tachibana` construction | 黒い円から、折り目のある橘の実と、先をとがらせた葉五枚、先が分かれた短い茎を白く抜きます。葉脈と折り目を黒く残します。 | Cut a folded tachibana fruit, five pointed leaves and a short forked foot out of a black disc. The remaining veins and folds show in black. |
 | `kokumochi-tachibana` source, place | 右頁、二段目、右から四列目「石持橘」 | right page, second row, fourth column from the right: 石持橘 |
@@ -1712,8 +1770,12 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tsuta` family | 大塚 (おおつか) | Otsuka |
 | `tsuta` family | 藤田 (ふじた) | Fujita |
 | `tsuta` family | 松井 (まつい) | Matsui |
+| `tsuta` family | 熊谷 (くまがい) | Kumagai |
+| `tsuta` family | 大沢 (おおさわ) | Osawa |
 | `tsuta` family source | 松井（清和源氏支流） — 沼田頼輔『日本紋章学』373コマ | Matsui (Seiwa Genji branch) — Numata, Japanese Heraldry, frame 373 |
 | `tsuta` family source | 大塚（藤原氏山蔭流）、藤田（藤原氏支流）、松井（橘氏） — 沼田頼輔『日本紋章学』374コマ | Otsuka (Fujiwara, Yamakage line) · Fujita (Fujiwara branch) · Matsui (Tachibana clan) — Numata, Japanese Heraldry, frame 374 |
+| `tsuta` family source | 熊谷（平氏） — 『日本紋章学』（1926年）374コマ | Kumagai (Taira) — Japanese Heraldry (1926), frame 374 |
+| `tsuta` family source | 大沢（宇多源氏） — 『日本紋章学』（1926年）373コマ | Osawa (Uda Genji) — Japanese Heraldry (1926), frame 373 |
 | `kokumochi-tsuta` name | 石持ち蔦 (こくもちつた) | Ivy in a filled roundel |
 | `kokumochi-tsuta` construction | 黒い丸の中に、五つの広い蔦の葉とその筋を白く抜きます。 | Five broad ivy lobes and their veins open in a black roundel. |
 | `kokumochi-tsuta` source, place | 左頁、二段目、右から三列目「石持つた」 | left page, second row, third column from the right: 石持つた |
@@ -1864,11 +1926,17 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `sagari-fuji` family | 山田 (やまだ) | Yamada |
 | `sagari-fuji` family | 山本 (やまもと) | Yamamoto |
 | `sagari-fuji` family | 吉田 (よしだ) | Yoshida |
+| `sagari-fuji` family | 望月 (もちづき) | Mochizuki |
+| `sagari-fuji` family | 片岡 (かたおか) | Kataoka |
+| `sagari-fuji` family | 久保田 (くぼた) | Kubota |
 | `sagari-fuji` family source | 加藤（藤原氏利仁流）、斎藤（藤原氏利仁流）、鈴木（清和源氏義家流）、原田（平氏支流）、藤田（藤原氏兼通流）、藤原（藤原氏忠実流（九条家・一条家など））、山田（清和源氏頼任流）、山本（清和源氏義光流）、吉田（宇多源氏佐々木庶流） — 沼田頼輔『日本紋章学』278コマ | Kato (Fujiwara, Toshihito line) · Saito (Fujiwara, Toshihito line) · Suzuki (Seiwa Genji, Yoshiie line) · Harada (Taira branch) · Fujita (Fujiwara, Kanemichi line) · Fujiwara (Fujiwara, Tadazane line, including the Kujō and Ichijō houses) · Yamada (Seiwa Genji, Yorito line) · Yamamoto (Seiwa Genji, Yoshimitsu line) · Yoshida (Uda Genji, Sasaki junior branch) — Numata, Japanese Heraldry, frame 278 |
 | `sagari-fuji` family source | 伊藤（藤原氏秀郷流）、伊藤（藤原氏為憲流）、内田（藤原氏支流）、遠藤（藤原氏支流）、近藤（藤原氏秀郷流）、佐藤（藤原氏秀郷流）、清水（藤原氏支流）、高田（藤原氏秀郷流）、藤本（藤原氏支流） — 沼田頼輔『日本紋章学』279コマ | Ito (Fujiwara, Hidesato line) · Ito (Fujiwara, Tamenori line) · Uchida (Fujiwara branch) · Endo (Fujiwara branch) · Kondo (Fujiwara, Hidesato line) · Sato (Fujiwara, Hidesato line) · Shimizu (Fujiwara branch) · Takada (Fujiwara, Hidesato line) · Fujimoto (Fujiwara branch) — Numata, Japanese Heraldry, frame 279 |
 | `sagari-fuji` family source | 金子（藤原氏支流）、田中（系統不明） — 沼田頼輔『日本紋章学』280コマ | Kaneko (Fujiwara branch) · Tanaka (Line not recorded) — Numata, Japanese Heraldry, frame 280 |
 | `sagari-fuji` family source | 斉藤（山梨県鳴沢村。表では「斉藤」） — 鳴沢村誌 478ページの家紋一覧表 | Saito (Narusawa, Yamanashi. The table spells the surname 斉藤) — Narusawa village history, p. 478 household table |
 | `sagari-fuji` family source | 佐藤（山梨県鳴沢村） — 鳴沢村誌 477〜478ページ | Sato (Narusawa, Yamanashi) — Narusawa village history, pp. 477–478 |
+| `sagari-fuji` family source | 望月（滋野氏） — 『日本紋章学』（1926年）280コマ | Mochizuki (Shigeno clan) — Japanese Heraldry (1926), frame 280 |
+| `sagari-fuji` family source | 片岡（藤原氏） — 『日本紋章学』（1926年）279コマ | Kataoka (Fujiwara) — Japanese Heraldry (1926), frame 279 |
+| `sagari-fuji` family source | 久保田（清和源氏） — 『日本紋章学』（1926年）278コマ | Kubota (Seiwa Genji) — Japanese Heraldry (1926), frame 278 |
 | `hana-fuji` name | 花藤 (はなふじ) | Wisteria flower |
 | `hana-fuji` construction | 二つの垂れた花房の間に、幅広い心形の花を置きます。花の肩の上から、二枚の幅広い葉が外へ曲がります。 | A broad heart-shaped flower rises between two hanging sprays. Two wide leaves curve out above its shoulders. |
 | `hana-fuji` source, place | 右頁、二段目、右から三列目「花ふぢ」 | right page, second row, third column from the right: 花ふぢ |
@@ -1913,9 +1981,11 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `fuji-no-maru` family | 杉山 (すぎやま) | Sugiyama |
 | `fuji-no-maru` family | 鈴木 (すずき) | Suzuki |
 | `fuji-no-maru` family | 藤井 (ふじい) | Fujii |
+| `fuji-no-maru` family | 島田 (しまだ) | Shimada |
 | `fuji-no-maru` family source | 安藤（清和源氏義光流武田支流）、藤井（藤原氏秀郷流） — 沼田頼輔『日本紋章学』278コマ | Ando (Seiwa Genji, Yoshimitsu line, Takeda branch) · Fujii (Fujiwara, Hidesato line) — Numata, Japanese Heraldry, frame 278 |
 | `fuji-no-maru` family source | 久保（藤原氏支流）、佐野（藤原氏秀郷流）、杉山（藤原氏支流） — 沼田頼輔『日本紋章学』279コマ | Kubo (Fujiwara branch) · Sano (Fujiwara, Hidesato line) · Sugiyama (Fujiwara branch) — Numata, Japanese Heraldry, frame 279 |
 | `fuji-no-maru` family source | 鈴木（穂積氏） — 沼田頼輔『日本紋章学』280コマ | Suzuki (Hozumi clan) — Numata, Japanese Heraldry, frame 280 |
+| `fuji-no-maru` family source | 島田（清和源氏） — 『日本紋章学』（1926年）278コマ | Shimada (Seiwa Genji) — Japanese Heraldry (1926), frame 278 |
 | `futatsu-fuji` name | 二つ藤 (ふたつふじ) | Two wisteria sprays |
 | `futatsu-fuji` construction | 藤の花房を二つ、輪に並べます。曲がった茎が空いた中心で互いにすれ違います。 | Two wisteria sprays form a wreath. Their curved stalks pass one another in the open centre. |
 | `futatsu-fuji` source, place | 右頁、四段目、右から三列目「二ッふぢ」 | right page, fourth row, third column from the right: 二ッふぢ |
@@ -1931,6 +2001,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `okubo-fuji` name | 大久保藤 (おおくぼふじ) | Ōkubo wisteria |
 | `okubo-fuji` construction | 上に伸びる二つの花房の間に三枚の葉を置き、その上に「大」の字を立てます。 | The character 大 stands above the three leaves between two rising sprays of wisteria. |
 | `okubo-fuji` source, place | 右頁、三段目、右から一列目「大久保ふぢ」 | right page, third row, first column from the right: 大久保ふぢ |
+| `okubo-fuji` family | 大久保 (おおくぼ) | Okubo |
+| `okubo-fuji` family source | 大久保 — 小田原藩主家、小田原市の出土家紋瓦 | Okubo — Odawara domain house, Odawara City excavated crest tiles |
 | `ichiyo-botan` name | 一葉牡丹 (いちようぼたん) | One-leaf peony |
 | `ichiyo-botan` construction | とがった葉が扇のように広がり、その手前の低い位置に牡丹の花を置きます。丸い花びらを段ごとに重ね、細い白い弧で分けます。葉の先は花より高く立ち、左右にも広がります。 | A low peony head sits in front of a fan of pointed foliage. The round petals overlap in tiers, separated by narrow white curves. The points of the leaves rise above the head and spread outward to both sides. |
 | `ichiyo-botan` source, place | 左頁、二段目、右から一列目「一葉ぼたん」 | left page, second row, first column from the right: 一葉ぼたん |
@@ -2016,8 +2088,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `daki-myoga` source, place | 右頁、四段目の三列目「だきめうが」（寸法を測り、コンパスと定規で描いたもの） | right page, fourth row, third column: だきめうが (measured, and drawn with compass and ruler) |
 | `daki-myoga` family | 増田 (ますだ) | Masuda |
 | `daki-myoga` family | 松本 (まつもと) | Matsumoto |
+| `daki-myoga` family | 永田 (ながた) | Nagata |
 | `daki-myoga` family source | 松本（清和源氏満快流） — 沼田頼輔『日本紋章学』337コマ | Matsumoto (Seiwa Genji, Mitsuyoshi line) — Numata, Japanese Heraldry, frame 337 |
 | `daki-myoga` family source | 増田（藤原氏山蔭流） — 沼田頼輔『日本紋章学』338コマ | Masuda (Fujiwara, Yamakage line) — Numata, Japanese Heraldry, frame 338 |
+| `daki-myoga` family source | 永田（宇多源氏佐々木支流） — 『日本紋章学』（1926年）338コマ | Nagata (Uda Genji, Sasaki branch) — Japanese Heraldry (1926), frame 338 |
 | `hanadaki-myoga` name | 花抱き茗荷 (はなだきみょうが) | Two flowering ginger shoots |
 | `hanadaki-myoga` construction | 弧を描く二本の茗荷で中央のあきを囲み、両側の低い位置に丸い花をつけます。 | Two arched ginger shoots frame an opening and carry round flowers low on either side. |
 | `hanadaki-myoga` source, place | 右頁、三段目、右から三列目「花抱めうが」 | right page, third row, third column from the right: 花抱めうが |
@@ -2046,10 +2120,22 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mokko` family | 森 (もり) | Mori |
 | `mokko` family | 山田 (やまだ) | Yamada |
 | `mokko` family | 和田 (わだ) | Wada |
+| `mokko` family | 辻 (つじ) | Tsuji |
+| `mokko` family | 堀 (ほり) | Hori |
+| `mokko` family | 大谷 (おおたに) | Otani |
+| `mokko` family | 岡崎 (おかざき) | Okazaki |
+| `mokko` family | 須藤 (すどう) | Sudo |
+| `mokko` family | 関口 (せきぐち) | Sekiguchi |
+| `mokko` family | 八木 (やぎ) | Yagi |
+| `mokko` family | 川島 (かわしま) | Kawashima |
 | `mokko` family source | 柴田（清和源氏支流）、高木（清和源氏頼親流）、竹内（清和源氏支流）、田中（清和源氏義家流新田庶流） — 沼田頼輔『日本紋章学』684コマ | Shibata (Seiwa Genji branch) · Takagi (Seiwa Genji, Yorichika line) · Takeuchi (Seiwa Genji branch) · Tanaka (Seiwa Genji, Yoshiie line, Nitta junior branch) — Numata, Japanese Heraldry, frame 684 |
 | `mokko` family source | 小川（藤原氏秀郷流）、金子（平氏良文流）、後藤（藤原氏利仁流）、高田（平氏高棟流）、中山（藤原氏支流）、西村（源氏、系統不明）、林（藤原氏支流）、平野（平氏維将流北条支流）、森（藤原氏支流）、和田（平氏支流） — 沼田頼輔『日本紋章学』685コマ | Ogawa (Fujiwara, Hidesato line) · Kaneko (Taira, Yoshifumi line) · Goto (Fujiwara, Toshihito line) · Takada (Taira, Takamune line) · Nakayama (Fujiwara branch) · Nishimura (Genji, line not recorded) · Hayashi (Fujiwara branch) · Hirano (Taira, Koremasa line, Hōjō branch) · Mori (Fujiwara branch) · Wada (Taira branch) — Numata, Japanese Heraldry, frame 685 |
 | `mokko` family source | 上野（伴氏）、山田（菅原氏） — 沼田頼輔『日本紋章学』686コマ | Ueno (Ban clan) · Yamada (Sugawara clan) — Numata, Japanese Heraldry, frame 686 |
 | `mokko` family source | 工藤（南部藩の工藤家。工藤祐高の家など） — 近世こもんじょ館、記録57212号「庵内木瓜」 | Kudo (Nanbu retainers, including Kudō Suketaka’s family) — Kinsei Komonjokan, historical record no. 57212, the hut and quince listing |
+| `mokko` family source | 辻（狛氏） — 『日本紋章学』（1926年）686コマ | Tsuji (Koma clan) — Japanese Heraldry (1926), frame 686 |
+| `mokko` family source | 堀、関口（清和源氏足利支流） — 『日本紋章学』（1926年）684コマ | Hori · Sekiguchi (Seiwa Genji, Ashikaga branch) — Japanese Heraldry (1926), frame 684 |
+| `mokko` family source | 大谷、八木（日下部氏） — 『日本紋章学』（1926年）686コマ | Otani · Yagi (Kusakabe clan) — Japanese Heraldry (1926), frame 686 |
+| `mokko` family source | 岡崎（源氏・支流不明）、須藤（藤原氏那須支流）、川島 — 『日本紋章学』（1926年）685コマ | Okazaki (Genji, branch unrecorded) · Sudo (Fujiwara, Nasu branch) · Kawashima — Japanese Heraldry (1926), frame 685 |
 | `kokumochi-uri` name | 石持ち瓜 (こくもちうり) | Melon on a black disc |
 | `kokumochi-uri` construction | 黒い円から五つの白い裂片を抜きます。抜いた部分の内側に丸い白地を残し、五枚の花びらのまわりに細い巻きを置きます。花びらには白いしべを入れます。 | Strike the black disc and cut five pale lobes from it. Leave a circular field inside the openings. Set narrow curls around the five-petal flower, with a white stamen cut into each petal. |
 | `kokumochi-uri` source, place | 右頁、三段目、右から二列目「石持瓜」（寸法を測り、コンパスと定規で描いたもの） | right page, row 3, second column from the right: 石持瓜 (measured, and drawn with compass and ruler) |
@@ -2103,8 +2189,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `iori-mokko` family | 伊藤 (いとう) | Ito |
 | `iori-mokko` family | 内田 (うちだ) | Uchida |
 | `iori-mokko` family | 工藤 (くどう) | Kudo |
+| `iori-mokko` family | 伊東 (いとう) | Ito |
 | `iori-mokko` family source | 伊藤（藤原氏為憲流）、内田（藤原氏支流） — 沼田頼輔『日本紋章学』685コマ | Ito (Fujiwara, Tamenori line) · Uchida (Fujiwara branch) — Numata, Japanese Heraldry, frame 685 |
 | `iori-mokko` family source | 工藤（伊豆の工藤氏。藤原南家為憲流） — 「工藤氏」の項、藤原南家為憲流と庵木瓜 | Kudo (Izu Kudō, Fujiwara Tamenori line) — Kudō clan reference, Fujiwara branch and crest |
+| `iori-mokko` family source | 伊東（藤原氏） — 『日本紋章学』（1926年）685コマ | Ito (Fujiwara) — Japanese Heraldry (1926), frame 685 |
 | `maru-ni-mokko` name | 丸に木瓜 (まるにもっこう) | Quince blossom in a circle |
 | `maru-ni-mokko` construction | 四つの裂片を持つ木瓜を円い輪の中に収めます。上下の裂片は、輪のない木瓜よりわずかに高く伸びます。輪と木瓜の中心をそろえます。 | The four-lobed quince set inside a circular band. Its upper and lower lobes are slightly fuller than in the plain crest. The circle and the four lobes share a centre. |
 | `maru-ni-mokko` source, place | 左頁、三段目、右から一列目「丸に木瓜」 | left page, third row, first column from the right: 丸に木瓜 |
@@ -2310,8 +2398,15 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chigai-takanoha` family | 野口 (のぐち) | Noguchi |
 | `chigai-takanoha` family | 山口 (やまぐち) | Yamaguchi |
 | `chigai-takanoha` family | 山本 (やまもと) | Yamamoto |
+| `chigai-takanoha` family | 永井 (ながい) | Nagai |
+| `chigai-takanoha` family | 早川 (はやかわ) | Hayakawa |
+| `chigai-takanoha` family | 岡 (おか) | Oka |
+| `chigai-takanoha` family | 富田 (とみた) | Tomita |
+| `chigai-takanoha` family | 八木 (やぎ) | Yagi |
 | `chigai-takanoha` family source | 太田（藤原氏秀郷流）、小野（平氏良文流秩父支流）、小林（藤原氏支流）、後藤（藤原氏利仁流）、野口（藤原氏良門流） — 沼田頼輔『日本紋章学』453コマ | Ota (Fujiwara, Hidesato line) · Ono (Taira, Yoshifumi line, Chichibu branch) · Kobayashi (Fujiwara branch) · Goto (Fujiwara, Toshihito line) · Noguchi (Fujiwara, Yoshikado line) — Numata, Japanese Heraldry, frame 453 |
 | `chigai-takanoha` family source | 西村（藤原氏支流）、山口（多多良氏）、山本（藤原氏支流） — 沼田頼輔『日本紋章学』454コマ | Nishimura (Fujiwara branch) · Yamaguchi (Tatara clan) · Yamamoto (Fujiwara branch) — Numata, Japanese Heraldry, frame 454 |
+| `chigai-takanoha` family source | 永井（平氏）、早川（源氏・支流不明）、富田 — 『日本紋章学』（1926年）453コマ | Nagai (Taira) · Hayakawa (Genji, branch unrecorded) · Tomita — Japanese Heraldry (1926), frame 453 |
+| `chigai-takanoha` family source | 岡（小野氏）、八木（日下部氏） — 『日本紋章学』（1926年）454コマ | Oka (Ono clan) · Yagi (Kusakabe clan) — Japanese Heraldry (1926), frame 454 |
 | `daki-iri-takanoha` name | 抱き入り鷹の羽 (だきいりたかのは) | Crossed spotted hawk feathers with folded ends |
 | `daki-iri-takanoha` construction | 21コマの図から羽二枚の輪郭と斜めの軸を測り、左の両端に二本ずつ折り返しの弧を置きます。斑の直径は約12〜15画素なので半径6.3画素にそろえ、中心から最長164画素の図柄を半径96単位の円に収めます。 | Frame 21 gives the two profiles and their diagonal shafts, with two curved fold lines at each left end. The spots measure about 12–15 pixels across and use a common 6.3-pixel radius, with the longest reach of 164 pixels fitted inside the 96-unit layout circle. |
 | `daki-iri-takanoha` note | 交差した二枚の羽の区切りに丸い斑を入れます。左には二つの折り返しが見えます。 | Round spots fill the panels of two crossed feathers. The two folded ends remain visible on the left. |
@@ -2329,7 +2424,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-chigai-takanoha` name | 丸に違い鷹の羽 (まるにちがいたかのは) | Crossed hawk feathers in a circle |
 | `maru-ni-chigai-takanoha` construction | 直径の約10分の1の太さの輪の中に違い鷹の羽を収め、羽軸の端を輪から細い白線一本分だけ離します。羽の先はそれより少し内側です。 | The crossed feathers inside a ring about a tenth of the diameter thick, the ends of their shafts a narrow white line from it and their tips a little further in. |
 | `maru-ni-chigai-takanoha` source, place | 右頁、一段目、右から一列目「丸にちがひ鷹」 | right page, first row, first column from the right: 丸にちがひ鷹 |
-| `maru-ni-chigai-takanoha` family | 浅野 (あさの) | Asano |
+| `maru-ni-chigai-takanoha` family | 菊池 (きくち) | Kikuchi |
+| `maru-ni-chigai-takanoha` family source | 菊池 — 日本語版ウィキペディア「菊池氏」。家紋は並び鷹の羽。陸奥では丸に並び鷹の羽・丸に違い鷹の羽 | Kikuchi — Japanese Wikipedia, Kikuchi clan: crest 並び鷹の羽, and in Mutsu 丸に並び鷹の羽 and 丸に違い鷹の羽 |
 | `maru-ni-hitotsu-takanoha` name | 丸に一つ鷹の羽 (まるにひとつたかのは) | One hawk feather in a circle |
 | `maru-ni-hitotsu-takanoha` construction | 直径の約10分の1の太さの輪の内側に、鷹の羽を一枚、先を上にして立てます。羽は、定規で引いた二本の辺と、半円より少し平たい二つの弧でできます。羽軸は、端から端まで通る二本の白線で表します。斑は二か所で、真ん中より上に三本、下に四本の白い山形を、頂点を羽軸の上に置き、腕を羽先のほうへ上げて入れます。根元の弧を羽の内側にあと二回描き、その二本の弧を綿毛として白く抜きます。 | One hawk feather standing upright, tip up, inside a ring about a tenth of the diameter thick. The feather is two ruled sides and two arcs a little flatter than half circles. Its shaft is two white lines from end to end. A bar of three white chevrons crosses it above the middle and a bar of four below, their points on the shaft and their arms rising towards the tip. The quill end's arc is struck twice more inside the feather, as two white arcs of down. |
 | `maru-ni-hitotsu-takanoha` source, place | 右頁、二段目、右から二列目「丸に一本鷹」 | right page, second row, second column counted from the right: 丸に一本鷹 |
@@ -2343,6 +2439,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-narabi-takanoha` name | 丸に並び鷹の羽 (まるにならびたかのは) | Two hawk feathers side by side in a circle |
 | `maru-ni-narabi-takanoha` construction | 直径の約10分の1の太さの輪の内側に、鷹の羽を二枚、先を上にして、細い白をあけて並べて立てます。羽は、定規で引いた二本の辺と、羽先の平たい弧、根元のさらに平たい弧でできます。羽軸は二本の白線で表し、根元の外へ短い棒となって出ます。斑は二か所で、それぞれ三本の白い山形を、頂点を羽軸の上に置き、腕を羽先のほうへ上げて入れます。根元の内側に、根元の弧に沿った白い弧を一本、綿毛として抜きます。 | Two hawk feathers standing upright side by side, tips up, a narrow white apart, inside a ring about a tenth of the diameter thick. Each feather is two ruled sides, a flat arc at the tip and a flatter one at the quill end. Its shaft is two white lines, and comes out past the quill end as a short bar. Two bars of three white chevrons cross it, their points on the shaft and their arms rising towards the tip. One white arc of down follows the quill end inside it. |
 | `maru-ni-narabi-takanoha` source, place | 右頁、二段目、右から一列目「丸に二本鷹」 | right page, second row, first column counted from the right: 丸に二本鷹 |
+| `maru-ni-narabi-takanoha` family | 菊池 (きくち) | Kikuchi |
+| `maru-ni-narabi-takanoha` family source | 菊池 — 日本語版ウィキペディア「菊池氏」。家紋は並び鷹の羽。陸奥では丸に並び鷹の羽・丸に違い鷹の羽 | Kikuchi — Japanese Wikipedia, Kikuchi clan: crest 並び鷹の羽, and in Mutsu 丸に並び鷹の羽 and 丸に違い鷹の羽 |
 | `fusen-takanoha` name | 浮線鷹の羽 (ふせんたかのは) | Floating-line hawk feathers |
 | `fusen-takanoha` construction | 外側の曲がった羽弁と内側に巻く二つの先を弧で打ちます。各羽弁に二本ずつ斜めの筋を引きます。手前には短い羽を置き、丸い両端を打ち、軸と斜めの筋を引きます。 | Strike the curved outer vanes and the two curled tips. Rule paired bars across each vane. Place a shorter feather in front, striking its two rounded ends and ruling its shaft and diagonal stripes. |
 | `fusen-takanoha` source, place | 右頁、四段目、右から二列目「ふせんたかの羽」 | right page, fourth row, second column from the right: ふせんたかの羽 |
@@ -2373,9 +2471,16 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `agehacho` family | 内田 (うちだ) | Uchida |
 | `agehacho` family | 河野 (こうの) | Kono |
 | `agehacho` family | 山崎 (やまざき) | Yamazaki |
+| `agehacho` family | 関 (せき) | Seki |
+| `agehacho` family | 山中 (やまなか) | Yamanaka |
+| `agehacho` family | 大島 (おおしま) | Oshima |
+| `agehacho` family | 富田 (とみた) | Tomita |
 | `agehacho` family source | 池田（清和源氏頼光流） — 沼田頼輔『日本紋章学』472コマ | Ikeda (Seiwa Genji, Yorimitsu line) — Numata, Japanese Heraldry, frame 472 |
 | `agehacho` family source | 内田（藤原氏為憲流）、山崎（藤原氏秀郷流） — 沼田頼輔『日本紋章学』473コマ | Uchida (Fujiwara, Tamenori line) · Yamazaki (Fujiwara, Hidesato line) — Numata, Japanese Heraldry, frame 473 |
 | `agehacho` family source | 河野（越智氏） — 沼田頼輔『日本紋章学』474コマ | Kono (Ochi clan) — Numata, Japanese Heraldry, frame 474 |
+| `agehacho` family source | 関 — 『日本紋章学』（1926年）473コマ | Seki — Japanese Heraldry (1926), frame 473 |
+| `agehacho` family source | 山中（平氏） — 『日本紋章学』（1926年）473コマ | Yamanaka (Taira) — Japanese Heraldry (1926), frame 473 |
+| `agehacho` family source | 大島（清和源氏新田支流）、富田 — 『日本紋章学』（1926年）472コマ | Oshima (Seiwa Genji, Nitta branch) · Tomita — Japanese Heraldry (1926), frame 472 |
 | `bizen-cho` name | 備前蝶 (びぜんちょう) | Bizen butterfly |
 | `bizen-cho` construction | 曲がった上の羽と短い下の羽を左右に写します。三つに分かれた胴の脇に輪の目を置きます。 | Mirror the curled upper wings and the short lower wings. Place the ringed eyes beside the three curved body sections. |
 | `bizen-cho` source, place | 左頁、三段目、右から四列目「備前てふ」 | left page, third row, fourth column from the right: 備前てふ |
@@ -2570,11 +2675,21 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kuyo` family | 村田 (むらた) | Murata |
 | `kuyo` family | 山田 (やまだ) | Yamada |
 | `kuyo` family | 渡辺 (わたなべ) | Watanabe |
+| `kuyo` family | 桜井 (さくらい) | Sakurai |
+| `kuyo` family | 飯田 (いいだ) | Iida |
+| `kuyo` family | 服部 (はっとり) | Hattori |
+| `kuyo` family | 樋口 (ひぐち) | Higuchi |
+| `kuyo` family | 土屋 (つちや) | Tsuchiya |
+| `kuyo` family | 伊東 (いとう) | Ito |
 | `kuyo` family source | 岡田（清和源氏義光流）、村上（清和源氏頼清流）、村田（清和源氏義家流新田支流） — 沼田頼輔『日本紋章学』194コマ | Okada (Seiwa Genji, Yoshimitsu line) · Murakami (Seiwa Genji, Yorikiyo line) · Murata (Seiwa Genji, Yoshiie line, Nitta branch) — Numata, Japanese Heraldry, frame 194 |
 | `kuyo` family source | 大野（源氏、系統不明）、野村（宇多源氏佐々木庶流）、橋本（藤原氏師尹流）、林（藤原氏利仁流）、原（清和源氏支流）、原（平氏良文流）、平野（平氏維将流北条支流）、山田（清和源氏満政流）、渡辺（嵯峨源氏） — 沼田頼輔『日本紋章学』195コマ | Ono (Genji, line not recorded) · Nomura (Uda Genji, Sasaki junior branch) · Hashimoto (Fujiwara, Morotada line) · Hayashi (Fujiwara, Toshihito line) · Hara (Seiwa Genji branch) · Hara (Taira, Yoshifumi line) · Hirano (Taira, Koremasa line, Hōjō branch) · Yamada (Seiwa Genji, Mitsumasa line) · Watanabe (Saga Genji) — Numata, Japanese Heraldry, frame 195 |
 | `kuyo` family source | 阿部（安倍氏）、井上（藤原氏支流）、佐野（藤原氏秀郷流）、田村（坂上氏） — 沼田頼輔『日本紋章学』196コマ | Abe (Abe clan (安倍)) · Inoue (Fujiwara branch) · Sano (Fujiwara, Hidesato line) · Tamura (Sakanoue clan) — Numata, Japanese Heraldry, frame 196 |
 | `kuyo` family source | 千葉（下総の千葉氏。妙見信仰） — 千葉市「千葉氏入門Q&A」 | Chiba (Chiba clan of Shimōsa, Myōken worship) — Chiba City, Chiba clan Q&A |
 | `kuyo` family source | 石田（石田氏。三成も旗印のほかに用いた） — 日本語版ウィキペディア「石田三成」家紋の節 | Ishida (the Ishida clan, which Mitsunari also used alongside his banner) — Japanese Wikipedia, Ishida Mitsunari, crest section |
+| `kuyo` family source | 桜井（清和源氏）、飯田（清和源氏） — 『日本紋章学』（1926年）195コマ | Sakurai (Seiwa Genji) · Iida (Seiwa Genji) — Japanese Heraldry (1926), frame 195 |
+| `kuyo` family source | 服部（服部氏）、樋口 — 『日本紋章学』（1926年）196コマ | Hattori (Hattori clan) · Higuchi — Japanese Heraldry (1926), frame 196 |
+| `kuyo` family source | 土屋（清和源氏足利支流）、土屋（清和源氏小笠原支流） — 『日本紋章学』（1926年）194コマ | Tsuchiya (Seiwa Genji, Ashikaga branch) · Tsuchiya (Seiwa Genji, Ogasawara branch) — Japanese Heraldry (1926), frame 194 |
+| `kuyo` family source | 伊東（藤原氏） — 『日本紋章学』（1926年）196コマ | Ito (Fujiwara) — Japanese Heraldry (1926), frame 196 |
 | `kage-kasane-kuyo` name | 陰重ね九曜 (かげかさねくよう) | Overlapping outlined nine luminaries |
 | `kage-kasane-kuyo` construction | 中央の大きな輪のまわりに、輪郭のある円を八つ打ちます。外の円は、時計回りに次の円の下と中央の輪の下に入るところを白く残します。 | Strike eight outlined circles around a larger central outline. Leave each outer circle open behind the next one clockwise and behind the middle ring. |
 | `kage-kasane-kuyo` source, place | 右頁、二段目、右から三列目「陰かさね九よう」（寸法を測り、コンパスと定規で描いたもの） | right page, second row, third column from the right: 陰かさね九よう (measured, and drawn with compass and ruler) |
@@ -2595,7 +2710,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `shichiyo` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の七つの丸の紋は、「いんよう七ッほし」（10コマ、右頁、四段目、右から二列目）や「ともゑ七ッほし」（11コマ、右頁、四段目、右から四列目）のような別の形で、ふつうの七曜はありません。七つの丸を並べた簡単な作図です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。 | No cell of its own in the 1892 crest book: the book's seven-disc crests are other forms, such as いんよう七ッほし (frame 10, right page, fourth row, second column) and ともゑ七ッほし (frame 11, right page, fourth row, fourth column); there is no plain seven luminaries. It is a plain geometric construction of seven discs. Its proportions were measured from present-day pictures (NOTICE.md), not from the book. |
 | `shichiyo` family | 石川 (いしかわ) | Ishikawa |
 | `shichiyo` family | 和田 (わだ) | Wada |
+| `shichiyo` family | 星野 (ほしの) | Hoshino |
 | `shichiyo` family source | 石川（清和源氏頼親流）、和田（平氏良文流） — 沼田頼輔『日本紋章学』198コマ | Ishikawa (Seiwa Genji, Yorichika line) · Wada (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 198 |
+| `shichiyo` family source | 星野（宇多源氏） — 『日本紋章学』（1926年）198コマ | Hoshino (Uda Genji) — Japanese Heraldry (1926), frame 198 |
 | `maru-ni-shichiyo` name | 丸に七曜 (まるにしちよう) | Seven luminaries in a circle |
 | `maru-ni-shichiyo` construction | 同じ大きさの円を七つ、一つを中央に、六つをそのまわりに置き、直径の約10分の1の太さの輪の内側に割り付けます。六つの中心を通る円の上を、コンパスの幅を変えずに12時の位置から時計回りに進めて中心を決め、どの円も、となりの円、中央の円、輪との間に細い白を残します。 | A disc with six more round it, all of one size, laid out inside a ring about a tenth of the diameter thick: the compass is stepped round the circle of the six centres from the top, and each disc stands a narrow white from its neighbours, from the middle one and from the ring. |
 | `maru-ni-shichiyo` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳には、輪があってもなくても、ふつうの七曜はありません。七つの丸を並べた簡単な作図で、このパッケージの中輪（ルール6）に入れています。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。 | No cell of its own in the 1892 crest book: the book has no plain seven luminaries, in a ring or not. It is a plain geometric construction of seven discs, set in the package's medium ring (rule 6). Its proportions were measured from present-day pictures (NOTICE.md), not from the book. |
@@ -2626,6 +2743,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-boshi` name | 三つ星 (みつぼし) | Three stars |
 | `mitsu-boshi` construction | 同じ大きさの円を三つ、品の字に並べます（上に一つ、下に二つ）。どの円も、ほかの二つとふれ合います。中心は、ひとつの円周上に、コンパスを同じ幅のまま12時から時計回りに進めて印をつけた六つの点のうち、一つおきの三点です。円の半径は、その三点のうち二点の間の長さの半分なので、どの二つの円も一点で接し、三つとも外円に届きます。 | Three discs of one size set like the character 品, one above two, each touching the other two: their centres are alternate points of a circle, the compass stepped round it from the top, and each disc's radius is half the distance between two of those points, so each pair touches at one point and all three reach the outer circle. |
 | `mitsu-boshi` source, place | 左頁、二段目、右から四列目「三ッほし」（寸法を測り、コンパスと定規で描いたもの） | left page, second row, fourth column counted from the right: 三ッほし (measured, and drawn with compass and ruler) |
+| `mitsu-boshi` family | 川村 (かわむら) | Kawamura |
+| `mitsu-boshi` family | 小泉 (こいずみ) | Koizumi |
+| `mitsu-boshi` family source | 川村（藤原氏）、小泉（藤原氏） — 『日本紋章学』（1926年）202コマ | Kawamura (Fujiwara) · Koizumi (Fujiwara) — Japanese Heraldry (1926), frame 202 |
 | `maru-ni-mitsu-boshi` name | 丸に三つ星 (まるにみつぼし) | Three stars in a circle |
 | `maru-ni-mitsu-boshi` construction | 直径の約10分の1の太さの輪の内側に、三つの円を品の字に並べます。円の半径は、三つの円の外側を通る円の半径の0.42で、円と輪の間には白を広めに残します。 | Three discs set like the character 品 inside a ring about a tenth of the diameter thick, each disc 0.42 across the radius of the circle through their outer edges, with a clear white between them and the ring. |
 | `maru-ni-mitsu-boshi` source, place | 右頁、二段目、右から一列目「丸ニ三ッ星」（寸法を測り、コンパスと定規で描いたもの） | right page, second row, first column counted from the right: 丸ニ三ッ星 (measured, and drawn with compass and ruler) |
@@ -2661,6 +2781,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `ichimonji-mitsuboshi` construction | 同じ大きさの円を三つ、正三角形の頂点に、上に一つ、下に二つ並べます。円と円のすき間は約6です。その上に、円の直径より長い棒を、上の円から離して置きます。棒は、上の辺が少し下に曲がり、下の辺が中ほどで上がり、両端は丸くします。 | Set three equal discs on an equilateral triangle, one above two, about 6 of white between them. Over them put a bar with a shallow sagging top, a rising bottom edge and rounded ends, wider than the discs and clear of the top disc. |
 | `ichimonji-mitsuboshi` source, place | 左頁、四段目、右から三列目「長門三ッ星一の字」（長門三つ星一の字と同じ図。寸法を測り、コンパスと定規で描いたもの） | left page, fourth row, third column counted from the right: 長門三ッ星一の字 (the same cell as nagato-mitsu-boshi-ichi-no-ji; measured, and drawn with compass and ruler) |
 | `ichimonji-mitsuboshi` family | 毛利 (もうり) | Mori (Choshu) |
+| `ichimonji-mitsuboshi` family | 渡部 (わたべ) | Watabe |
+| `ichimonji-mitsuboshi` family source | 渡部 — 会津藩士の一戸、弱い根拠、『諸士系譜』巻87（文政6年＝1819年時点の当主） | Watabe — Aizu domain household, weak, recorded in the register of retainers (諸士系譜), volume 87, household as of 1819 |
+| `ichimonji-mitsuboshi` family source | 渡部 — 会津藩士の一戸、弱い根拠、会津藩士名簿の翻刻 | Watabe — Aizu domain household, weak, Japanese historical surname register summary |
 | `itowa-ni-hoso-mitsu-boshi` name | 糸輪に細三つ星 (いとわにほそみつぼし) | Three slim stars with swords in a thread ring |
 | `itowa-ni-hoso-mitsu-boshi` construction | 中心に小さな円と糸輪を描きます。上、左下、右下に同じ大きさの円を三つ置き、その間に剣を一つずつ引きます。剣は、中心の円の縁の細い首から始まり、中央の線へ少しへこんだ二つの弧で広がり、輪のすぐ内側の先で終わります。最初の円と最初の剣を、3分の1回転ずつ二回回します。 | Strike a hub and a thread ring about the centre. Set three equal discs at the top, lower left and lower right, and in each gap rule a blade that starts as a narrow neck on the hub's edge, widens along two arcs bowed in towards its middle line, and ends in a point just inside the ring. Turn the first disc and the first blade a third of the way round twice. |
 | `itowa-ni-hoso-mitsu-boshi` source, place | 右頁、四段目、右から一列目「糸ワニ細三ッ星」（寸法を測り、コンパスと定規で描いたもの） | right page, row 4, first column from the right: 糸ワニ細三ッ星 (measured, and drawn with compass and ruler) |
@@ -2825,7 +2948,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `gohonbone-ogi` source, place | 右頁、三段目、右から四列目「五本骨日の丸扇」（日の丸を除いた扇） | right page, third row, fourth column from the right: 五本骨日の丸扇 (the fan, without its sun disc) |
 | `gohonbone-ogi` variant source | 1892年の紋帳に、この紋そのものの図はありません。五本骨の扇だけの図はありません。どの部分も「五本骨日の丸扇」（35コマ、右頁、三段目、右から四列目）の扇で、その図から測り、日の丸をのぞいて描いています。 | No cell of its own in the 1892 crest book: the book has no plain five-ribbed fan. Every part of it is the fan of 五本骨日の丸扇 (frame 35, right page, third row, fourth column), measured from that cell and drawn without its sun disc. |
 | `gohonbone-ogi` family | 大野 (おおの) | Ono |
+| `gohonbone-ogi` family | 永井 (ながい) | Nagai |
+| `gohonbone-ogi` family | 上原 (うえはら) | Uehara |
 | `gohonbone-ogi` family source | 大野（平氏） — 沼田頼輔『日本紋章学』565コマ | Ono (Taira) — Numata, Japanese Heraldry, frame 565 |
+| `gohonbone-ogi` family source | 永井（藤原氏）、上原 — 『日本紋章学』（1926年）565コマ | Nagai (Fujiwara) · Uehara — Japanese Heraldry (1926), frame 565 |
 | `hako-ogi` name | 筥扇 (はこおうぎ) | Folding fan on a casket |
 | `hako-ogi` construction | 巻き模様のある六角形の筥の上に地紙を打ち、ふたに重なるように骨と親骨を引きます。両側の紐は上の輪から下の結び房までつなぎます。 | Strike a broad fan face above a six-sided casket with a curled pattern. Rule the ribs and guard across the lid. Carry each hanging cord into the loop above and the knotted pendant below. |
 | `hako-ogi` source, place | 右頁、二段目、右から二列目「筥あふぎ」 | right page, second row, second column from the right: 筥あふぎ |
@@ -3161,6 +3287,13 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `suhama` construction | 砂州（すなす）のように、上に丸いふくらみを一つ、その下に丸いふくらみを二つ並べます。円は三つ。中心の29.6上の点を中心にした半径66.3の円と、中心から左右に48、下に18.6の二点を中心にした半径44.5の円です。上のふくらみの頂と、下のふくらみの外側は外円の上に置きます。輪郭は、上のふくらみを回り、下の二つの円と交わる点から、それぞれの下のふくらみの外側を回って、二本の直線で、二つの間のせまいすき間の小さな屋根へ入ります。 | A round lobe above two round lobes side by side, as a sandbar is drawn. Three circles are struck: 66.3 about a point 29.6 above the centre, and 44.5 about the two points 48 either side of the centre and 18.6 below it; the top of the big lobe and the outsides of the lower lobes stand on the outer circle. The outline runs over the big lobe to where the lower circles cross it, round the outside of each lower lobe, and in along two ruled lines to a little roof over the narrow slit between them. |
 | `suhama` source, place | 左頁、一段目の三列目「丸にすはま」、輪の中の同じ三つの丸（輪をのぞいて寸法を測り、コンパスと定規で描いたもの） | left page, first row, third column: 丸にすはま, the same three lobes in a ring (measured without the ring, and drawn with compass and ruler) |
 | `suhama` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の三つの丸の州浜は、輪に入った「丸にすはま」（45コマ、左頁、一段目、右から三列目。このパッケージの「丸に州浜」）だけで、ほかの州浜の図は別の形です。この紋は、その図の州浜を輪なしで描いたものです。 | No cell of its own in the 1892 crest book: the book prints the three-lobed sandbar tray only in a ring, 丸にすはま (frame 45, left page, first row, third column from the right), the package's maru-ni-suhama; its other sandbar trays are other forms. This is that cell's tray without the ring. |
+| `suhama` family | 小田 (おだ) | Oda |
+| `suhama` family | 本田 (ほんだ) | Honda |
+| `suhama` family | 辻 (つじ) | Tsuji |
+| `suhama` family source | 小田（小田氏の代表家紋。宍戸氏は小田氏から出たとある） — 『日本紋章学』（1926年）550コマ | Oda (the Oda clan's representative crest; the text says Shishido came out of Oda) — Japanese Heraldry (1926), frame 550 |
+| `suhama` family source | 本田 — 『関東幕注文』に載る一戸、弱い根拠、『日本紋章学』（1926年）550コマ | Honda — Medieval Kantō banner register, weak, one recorded house, Japanese Heraldry (1926), frame 550 |
+| `suhama` family source | 本田 — 『関東幕注文』の別の翻刻、弱い根拠、記録された一戸 | Honda — Transcription of the medieval Kantō banner register, weak, one recorded house |
+| `suhama` family source | 辻（清和源氏） — 『日本紋章学』（1926年）549コマ | Tsuji (Seiwa Genji) — Japanese Heraldry (1926), frame 549 |
 | `hana-suhama` name | 花州浜 (はなすはま) | Flower sandbar tray |
 | `hana-suhama` construction | 上の花びらの片側を左右に写し、五等分して回し、切れ込みの奥を丸くします。紋帳では細い輪に花びらの先が触れますが、ここでは中輪の内側に白いすき間を残します。 | Reflect the upper lobe's half-profile and turn it in fifths, rounding the ends of the five open cuts. The book's thin rim touches several points, so fit the tips inside the package's medium ring and its white clearance. |
 | `hana-suhama` note | 先がとがった五枚の間を丸く抜きます。中輪と花びらの先の間に白いすき間を残します。 | Five pointed lobes leave five round-ended cuts. The package's medium ring leaves a white gap at the tips. |
@@ -3572,6 +3705,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `igeta` source, place | 右頁、一段目、右から三列目「井げた」 | right page, first row, third column from the right: 井げた |
 | `igeta` family | 住友 (すみとも) | Sumitomo |
 | `igeta` family | 筒井 (つつい) | Tsutsui |
+| `igeta` family | 永井 (ながい) | Nagai |
+| `igeta` family source | 永井 — 『日本紋章学』（1926年）610コマ | Nagai — Japanese Heraldry (1926), frame 610 |
 | `igeta` used by | 住友グループ | Sumitomo Group |
 | `igeta` used by, note | 住友の商標は井桁（井戸の木枠のような菱形の格子）で、1590年に蘇我理右衛門が京都で始めた銅の商いに用いたのが最初です。1913年に住友独自の比率で描き直したものが現在のマークです。 | The Sumitomo trademark is an igeta, a diamond-shaped grid like a well's wooden frame, first used for Riemon Soga's Kyoto copper business in 1590; in 1913 Sumitomo drew its own version with proportions of its own, which is the mark in use. |
 | `musubi-igeta` name | 結び井桁 (むすびいげた) | Knotted well frame |
@@ -3604,6 +3739,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `izutsu` name | 井筒 (いづつ) | Well curb |
 | `izutsu` construction | 縦の棒二本と横の棒二本を、直角に組みます。棒の端から中心までの長さを1とすると、棒の幅は0.58、内側の辺は中心から0.26の位置にあり、真ん中に小さな四角い穴が残ります。棒の端は、交わるところから6分の1ほど外に出し、いちばん外の角は外円の上に置きます。 | Two upright bars and two level bars crossing square, each 0.58 of the length from a bar's end to the centre, their inner edges 0.26 from the centre, so a small square is left open in the middle; the ends stand out a sixth past the crossings. The outermost corners stand on the outer circle. |
 | `izutsu` source, place | 右頁、二段目、右から一列目「平井筒」（寸法を測り、コンパスと定規で描いたもの） | right page, second row, first column counted from the right: 平井筒 (measured, and drawn with compass and ruler) |
+| `izutsu` family | 北村 (きたむら) | Kitamura |
+| `izutsu` family source | 北村（清和源氏新田支流） — 『日本紋章学』（1926年）609コマ | Kitamura (Seiwa Genji, Nitta branch) — Japanese Heraldry (1926), frame 609 |
 | `hanagata-izutsu` name | 花形井筒 (はながたいづつ) | Flower-shaped well curb |
 | `hanagata-izutsu` construction | 縦横と斜めの井筒の材を八角形の穴のまわりに組みます。交わる材の間から角ばった端が二つずつ四か所に出て、花形の外縁になります。 | Upright and diagonal well rails alternate around an octagonal opening. Four pairs of squared ends project between the crossed rails, giving the well its flower-shaped outline. |
 | `hanagata-izutsu` source, place | 右頁、一段目、右から二列目「花形いづつ」 | right page, first row, second column from the right: 花形いづつ |
@@ -3665,10 +3802,18 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `ichimonji` name | 一文字 (いちもんじ) | Single bar |
 | `ichimonji` construction | 筆で書いた「一」の字を、外円の左端から右端まで、横いっぱいに置きます。上は水平に引いた直線、下はゆるく反った弧で、左の端は筆を置いた重い丸み、右の端は反り上がる丸い終わりです。九つの辺は、端から端まで引いた二本の直線と、そのために描いた七つの円の弧です。両端は外円に接します。 | The character 一 as the brush writes it, from side to side of the outer circle: a level top ruled across, a bowed underside, a heavy round heel at the left and a rising rounded end at the right. Its nine edges are two lines ruled full length and seven arcs of circles struck for them; the two ends touch the outer circle. |
 | `ichimonji` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の一文字は、「長門三ッ星一の字」（9コマ、左頁、四段目、右から三列目）のように星と組んだものだけで、一文字だけの図はありません。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。 | No cell of its own in the 1892 crest book: the book has the bar only with stars, as in 長門三ッ星一の字 (frame 9, left page, fourth row, third column), and no bar alone. Its proportions were measured from present-day pictures (NOTICE.md), not from the book. |
+| `ichimonji` family | 川口 (かわぐち) | Kawaguchi |
+| `ichimonji` family | 服部 (はっとり) | Hattori |
+| `ichimonji` family source | 川口（平氏）、服部 — 『日本紋章学』（1926年）718コマ | Kawaguchi (Taira) · Hattori — Japanese Heraldry (1926), frame 718 |
 | `mitsu-uroko` name | 三つ鱗 (みつうろこ) | Three scales |
 | `mitsu-uroko` construction | 正三角形の各辺の中点を結び、三つの角の三角形だけを描いて、中央の逆三角形は空けておきます。 | An equilateral triangle halved on each side; the three corner triangles are drawn and the middle one is left open. |
 | `mitsu-uroko` source, place | 左頁、二段目、右から二列目「三ッうろこ」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | left page, second row, second column counted from the right: 三ッうろこ (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) |
 | `mitsu-uroko` family | 北条 (ほうじょう) | Hojo (Kamakura) |
+| `mitsu-uroko` family | 福島 (ふくしま) | Fukushima |
+| `mitsu-uroko` family | 奥村 (おくむら) | Okumura |
+| `mitsu-uroko` family | 上原 (うえはら) | Uehara |
+| `mitsu-uroko` family | 古賀 (こが) | Koga |
+| `mitsu-uroko` family source | 福島（清和源氏）、奥村（平氏）、上原（平氏）、古賀（劉氏） — 『日本紋章学』（1926年）701コマ | Fukushima (Seiwa Genji) · Okumura (Taira) · Uehara (Taira) · Koga (Ryū clan) — Japanese Heraldry (1926), frame 701 |
 | `maru-ni-mitsu-uroko` name | 丸に三つ鱗 (まるにみつうろこ) | Three scales in a circle |
 | `maru-ni-mitsu-uroko` construction | 直径の約10分の1の太さの輪の中に、三つ鱗を、角が輪に触れないよう少し離して収めます。 | The three scales set inside a ring of about a tenth of the diameter, the triangle's corners a finger's width off it. |
 | `maru-ni-mitsu-uroko` source, place | 左頁、三段目、右から二列目「丸に三ッ鱗」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | left page, third row, second column counted from the right: 丸に三ッ鱗 (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) |
@@ -3777,7 +3922,11 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kikko-hanabishi` construction | 角が上を向く一重の亀甲を作り、内側に円を引きます。その円の中に同じ形の花びら四枚からなる花菱を入れます。 | Rule one point-up hexagonal band. Strike a circular line inside it and set the four matching petals of the flower lozenge inside the circle. |
 | `kikko-hanabishi` source, place | 右頁、二段目、右から一列目「亀甲花びし」 | right page, second row, first column from the right: 亀甲花びし |
 | `kikko-hanabishi` family | 遠藤 (えんどう) | Endo |
+| `kikko-hanabishi` family | 川崎 (かわさき) | Kawasaki |
+| `kikko-hanabishi` family | 堀 (ほり) | Hori |
 | `kikko-hanabishi` family source | 遠藤（平氏良文流） — 沼田頼輔『日本紋章学』653コマ | Endo (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 653 |
+| `kikko-hanabishi` family source | 川崎（平氏） — 『日本紋章学』（1926年）653コマ | Kawasaki (Taira) — Japanese Heraldry (1926), frame 653 |
+| `kikko-hanabishi` family source | 堀（藤原氏） — 『日本紋章学』（1926年）653コマ | Hori (Fujiwara) — Japanese Heraldry (1926), frame 653 |
 | `sorikata-kikko-kuzushi` name | 反り形亀甲崩し (そりかたきっこうくずし) | Open curved tortoise shell |
 | `sorikata-kikko-kuzushi` construction | 六つの角を内向きの弧で結び、内側にも同じ形を置いて間を白く残します。中央から三つの丸みのある形を抜き、それぞれに黒い軸を残します。 | Join six points with inward compass arcs. Repeat the shape inside to leave a white seam. Cut three lobed openings from the middle and leave a dark stem in each one. |
 | `sorikata-kikko-kuzushi` source, place | 右頁、二段目、右から三列目「そりかた亀甲崩」（寸法を測り、コンパスと定規で描いたもの） | right page, second row, third column from the right: そりかた亀甲崩 (measured, and drawn with compass and ruler) |
@@ -3842,6 +3991,12 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `jumonji` construction | 同じ太さの二本の棒を直角に交わらせます。棒の太さは全長の約5分の1です。腕の縁に沿う直線四本と、腕の先に沿う直線四本を端から端まで引き、腕の先の角は外円の上に置きます。 | Two bars crossing square, each about a fifth of the cross's length across. Four lines along the arms' edges and four across their ends are ruled full length; the corners of the arm ends stand on the outer circle. |
 | `jumonji` source, place | 左頁、四段目、右から二列目「丸ニ十文字」（寸法を測り、コンパスと定規で描いたもの） | left page, fourth row, second column counted from the right: 丸ニ十文字 (measured, and drawn with compass and ruler) |
 | `jumonji` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の十文字は、輪に入った「丸ニ十文字」（42コマ、左頁、四段目、右から二列目。このパッケージの「丸に十文字」）だけです。この紋は、その図の十文字を輪なしで描いたものです。 | No cell of its own in the 1892 crest book: the book prints the plain cross only in a ring, 丸ニ十文字 (frame 42, left page, fourth row, second column from the right), the package's maru-ni-jumonji. This is that cell's cross without the ring. |
+| `jumonji` family | 岩田 (いわた) | Iwata |
+| `jumonji` family | 吉岡 (よしおか) | Yoshioka |
+| `jumonji` family | 大久保 (おおくぼ) | Okubo |
+| `jumonji` family | 内藤 (ないとう) | Naito |
+| `jumonji` family source | 岩田（大江氏） — 『日本紋章学』（1926年）732コマ | Iwata (Ōe clan) — Japanese Heraldry (1926), frame 732 |
+| `jumonji` family source | 吉岡（越智氏）、大久保（藤原氏宇都宮支流）、内藤（藤原氏） — 『日本紋章学』（1926年）732コマ | Yoshioka (Ochi clan) · Okubo (Fujiwara, Utsunomiya branch) · Naito (Fujiwara) — Japanese Heraldry (1926), frame 732 |
 | `kurusu` name | クルス (くるす) | Floral cross in a ring |
 | `kurusu` construction | 細い輪の外に、四本の腕の先ごとに冠の形の飾りを立てます。内側には、丸い芯から輪まで、大きな円の弧を左右対称に二本ずつ使って、先へ行くほど広がる腕を四本伸ばします。その間に、先が段になって切れ込んだ幅広い花びらを四枚置きます。花びらの両わきは、腕と同じ円を少し小さくして描きます。そのため、腕との間に同じ幅の白い線が残ります。花びらの中には、芯のそばから先へ向かって、白いレンズ形を入れます。 | A thin ring with a crowned cap standing out from it on each of the four arms. Inside, four arms flare from a round hub to the ring, each between two mirrored arcs of one large circle. Between them stand four broad petals with stepped, notched ends; each petal's sides are the arms' circles struck a little smaller, so a white line of even width parts petal from arm, and a white lens runs down the petal from the hub. |
 | `kurusu` source, place | 左頁、三段目、右から一列目「くるす」（寸法を測り、コンパスと定規で描いたもの） | left page, third row, first column from the right: くるす (measured, and drawn with compass and ruler) |
@@ -3885,9 +4040,15 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hidari-futatsu-tomoe` family | 小山 (こやま) | Koyama |
 | `hidari-futatsu-tomoe` family | 杉本 (すぎもと) | Sugimoto |
 | `hidari-futatsu-tomoe` family | 福田 (ふくだ) | Fukuda |
+| `hidari-futatsu-tomoe` family | 平田 (ひらた) | Hirata |
+| `hidari-futatsu-tomoe` family | 田口 (たぐち) | Taguchi |
+| `hidari-futatsu-tomoe` family | 大森 (おおもり) | Omori |
 | `hidari-futatsu-tomoe` family source | 杉本（平氏支流） — 沼田頼輔『日本紋章学』640コマ | Sugimoto (Taira branch) — Numata, Japanese Heraldry, frame 640 |
 | `hidari-futatsu-tomoe` family source | 福田（藤原氏支流） — 沼田頼輔『日本紋章学』642コマ | Fukuda (Fujiwara branch) — Numata, Japanese Heraldry, frame 642 |
 | `hidari-futatsu-tomoe` family source | 小山（下野の小山氏） — 埼玉県立図書館「関係家紋一覧」 | Koyama (Shimotsuke Oyama house) — Saitama Prefectural Library, list of related crests |
+| `hidari-futatsu-tomoe` family source | 平田 — 『日本紋章学』（1926年）641コマ | Hirata — Japanese Heraldry (1926), frame 641 |
+| `hidari-futatsu-tomoe` family source | 田口（藤原氏） — 『日本紋章学』（1926年）641コマ | Taguchi (Fujiwara) — Japanese Heraldry (1926), frame 641 |
+| `hidari-futatsu-tomoe` family source | 大森（藤原氏） — 『日本紋章学』（1926年）640コマ | Omori (Fujiwara) — Japanese Heraldry (1926), frame 640 |
 | `migi-futatsu-tomoe` name | 右二つ巴 (みぎふたつどもえ) | Right two-comma tomoe |
 | `migi-futatsu-tomoe` construction | 左二つ巴を左右に返したものです。同じ円を左右逆の位置に描くので、頭が反時計回りに進み、尾がそのあとを時計回りに流れます。尾の先は右上と左下です。 | The left two-comma tomoe reflected left to right: the same circles struck in mirrored places, so that the heads lead counter-clockwise and the tails follow clockwise behind them, their tips at the upper right and the lower left. |
 | `migi-futatsu-tomoe` source, place | 右頁、三段目、右から一列目「左り二ッともゑ」を左右反転 | right page, third row, first column from the right: 左り二ッともゑ, reflected left to right |
@@ -3906,15 +4067,38 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hidari-mitsu-tomoe` family | 松尾 (まつお) | Matsuo |
 | `hidari-mitsu-tomoe` family | 宮崎 (みやざき) | Miyazaki |
 | `hidari-mitsu-tomoe` family | 山下 (やました) | Yamashita |
+| `hidari-mitsu-tomoe` family | 島田 (しまだ) | Shimada |
+| `hidari-mitsu-tomoe` family | 五十嵐 (いがらし) | Igarashi |
+| `hidari-mitsu-tomoe` family | 辻 (つじ) | Tsuji |
+| `hidari-mitsu-tomoe` family | 石原 (いしはら) | Ishihara |
+| `hidari-mitsu-tomoe` family | 松浦 (まつうら) | Matsuura |
+| `hidari-mitsu-tomoe` family | 堀 (ほり) | Hori |
+| `hidari-mitsu-tomoe` family | 平井 (ひらい) | Hirai |
+| `hidari-mitsu-tomoe` family | 本間 (ほんま) | Honma |
+| `hidari-mitsu-tomoe` family | 中沢 (なかざわ) | Nakazawa |
+| `hidari-mitsu-tomoe` family | 鎌田 (かまた) | Kamata |
+| `hidari-mitsu-tomoe` family | 高山 (たかやま) | Takayama |
+| `hidari-mitsu-tomoe` family | 桑原 (くわばら) | Kuwabara |
+| `hidari-mitsu-tomoe` family | 八木 (やぎ) | Yagi |
+| `hidari-mitsu-tomoe` family | 小池 (こいけ) | Koike |
 | `hidari-mitsu-tomoe` family source | 小島（清和源氏満政流）、松尾（清和源氏義隆流）、山下（清和源氏支流） — 沼田頼輔『日本紋章学』639コマ | Kojima (Seiwa Genji, Mitsumasa line) · Matsuo (Seiwa Genji, Yoshitaka line) · Yamashita (Seiwa Genji branch) — Numata, Japanese Heraldry, frame 639 |
 | `hidari-mitsu-tomoe` family source | 岡本（藤原氏道兼流宇都宮支流）、田中（橘氏）、藤井（村上源氏赤松支流） — 沼田頼輔『日本紋章学』640コマ | Okamoto (Fujiwara, Michikane line, Utsunomiya branch) · Tanaka (Tachibana clan) · Fujii (Murakami Genji, Akamatsu branch) — Numata, Japanese Heraldry, frame 640 |
 | `hidari-mitsu-tomoe` family source | 宮崎（藤原氏支流） — 沼田頼輔『日本紋章学』641コマ | Miyazaki (Fujiwara branch) — Numata, Japanese Heraldry, frame 641 |
 | `hidari-mitsu-tomoe` family source | 増田（藤原氏支流） — 沼田頼輔『日本紋章学』642コマ | Masuda (Fujiwara branch) — Numata, Japanese Heraldry, frame 642 |
+| `hidari-mitsu-tomoe` family source | 島田（清和源氏土岐支流）、五十嵐 — 『日本紋章学』（1926年）639コマ | Shimada (Seiwa Genji, Toki branch) · Igarashi — Japanese Heraldry (1926), frame 639 |
+| `hidari-mitsu-tomoe` family source | 辻（三枝部氏） — 『日本紋章学』（1926年）642コマ | Tsuji (Saegusabe clan) — Japanese Heraldry (1926), frame 642 |
+| `hidari-mitsu-tomoe` family source | 石原、平井（宇多源氏佐々木庶流）、本間（清和源氏）、中沢（清和源氏） — 『日本紋章学』（1926年）639コマ | Ishihara · Hirai (Uda Genji, Sasaki junior branch) · Honma (Seiwa Genji) · Nakazawa (Seiwa Genji) — Japanese Heraldry (1926), frame 639 |
+| `hidari-mitsu-tomoe` family source | 松浦（嵯峨源氏）、堀、鎌田（藤原氏）、高山（平氏）、小池（藤原氏） — 『日本紋章学』（1926年）640コマ | Matsuura (Saga Genji) · Hori · Kamata (Fujiwara) · Takayama (Taira) · Koike (Fujiwara) — Japanese Heraldry (1926), frame 640 |
+| `hidari-mitsu-tomoe` family source | 桑原（菅原氏）、八木（日下部氏） — 『日本紋章学』（1926年）642コマ | Kuwabara (Sugawara clan) · Yagi (Kusakabe clan) — Japanese Heraldry (1926), frame 642 |
 | `migi-mitsu-tomoe` name | 右三つ巴 (みぎみつどもえ) | Right three-comma tomoe |
 | `migi-mitsu-tomoe` construction | 外円を三等分します。丸い頭を、頭に接する肩の弧で外円につなぎます。次の外円上の点から尾の内側の弧を頭まで引き、先のとがった白いすき間を残します。同じ巴を三分の一回転ずつ回して置きます。 | Divide the outer circle into three equal arcs. Join each round head to the rim with a tangent shoulder. Sweep the inner tail from the next rim point to the head, leaving a pointed paper channel. Repeat the same comma at each third turn. |
 | `migi-mitsu-tomoe` source, place | 右頁、三段目、右から二列目「右三ッともゑ」 | right page, third row, second column from the right: 右三ッともゑ |
 | `migi-mitsu-tomoe` family | 野村 (のむら) | Nomura |
+| `migi-mitsu-tomoe` family | 馬場 (ばば) | Baba |
+| `migi-mitsu-tomoe` family | 内山 (うちやま) | Uchiyama |
 | `migi-mitsu-tomoe` family source | 野村（宇多源氏支流） — 沼田頼輔『日本紋章学』639コマ | Nomura (Uda Genji branch) — Numata, Japanese Heraldry, frame 639 |
+| `migi-mitsu-tomoe` family source | 馬場（清和源氏武田支流） — 『日本紋章学』（1926年）639コマ | Baba (Seiwa Genji, Takeda branch) — Japanese Heraldry (1926), frame 639 |
+| `migi-mitsu-tomoe` family source | 内山（藤原氏） — 『日本紋章学』（1926年）642コマ | Uchiyama (Fujiwara) — Japanese Heraldry (1926), frame 642 |
 | `maru-ni-hidari-futatsu-tomoe` name | 丸に左二つ巴 (まるにひだりふたつどもえ) | Left two-comma tomoe in a circle |
 | `maru-ni-hidari-futatsu-tomoe` construction | 直径の約10分の1の太さの輪の内側に、細い白線を残して左二つ巴を割り付けます。 | The left two-comma tomoe laid out in the room inside a ring about a tenth of the diameter thick, a narrow white line between them. |
 | `maru-ni-hidari-futatsu-tomoe` source, place | 右頁、四段目、右から一列目「丸に二ッともゑ」 | right page, fourth row, first column from the right: 丸に二ッともゑ |
@@ -3958,10 +4142,17 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hanabishi` family | 中島 (なかじま) | Nakajima |
 | `hanabishi` family | 松井 (まつい) | Matsui |
 | `hanabishi` family | 丸山 (まるやま) | Maruyama |
+| `hanabishi` family | 平井 (ひらい) | Hirai |
+| `hanabishi` family | 大島 (おおしま) | Oshima |
+| `hanabishi` family | 内山 (うちやま) | Uchiyama |
+| `hanabishi` family | 松永 (まつなが) | Matsunaga |
 | `hanabishi` family source | 新井（清和源氏義家流新田支流）、今井（清和源氏義家流新田支流） — 沼田頼輔『日本紋章学』651コマ | Arai (Seiwa Genji, Yoshiie line, Nitta branch) · Imai (Seiwa Genji, Yoshiie line, Nitta branch) — Numata, Japanese Heraldry, frame 651 |
 | `hanabishi` family source | 青木（清和源氏義光流武田支流）、石川（清和源氏頼親流）、今井（清和源氏義光流武田支流）、近藤（清和源氏義光流武田支流）、武田（清和源氏義光流）、丸山（清和源氏義光流武田支流） — 沼田頼輔『日本紋章学』652コマ | Aoki (Seiwa Genji, Yoshimitsu line, Takeda branch) · Ishikawa (Seiwa Genji, Yorichika line) · Imai (Seiwa Genji, Yoshimitsu line, Takeda branch) · Kondo (Seiwa Genji, Yoshimitsu line, Takeda branch) · Takeda (Seiwa Genji, Yoshimitsu line) · Maruyama (Seiwa Genji, Yoshimitsu line, Takeda branch) — Numata, Japanese Heraldry, frame 652 |
 | `hanabishi` family source | 中島（宇多源氏）、松井（源氏とされるが詳しい系統は不明） — 沼田頼輔『日本紋章学』653コマ | Nakajima (Uda Genji) · Matsui (Genji branch, exact line unknown) — Numata, Japanese Heraldry, frame 653 |
 | `hanabishi` family source | 青木（丹治氏）、井上（多多良氏）、中川（藤原氏巨勢麿流） — 沼田頼輔『日本紋章学』654コマ | Aoki (Tanji clan) · Inoue (Tatara clan) · Nakagawa (Fujiwara, Kosemaro line) — Numata, Japanese Heraldry, frame 654 |
+| `hanabishi` family source | 平井、大島 — 『日本紋章学』（1926年）654コマ | Hirai · Oshima — Japanese Heraldry (1926), frame 654 |
+| `hanabishi` family source | 内山（清和源氏小笠原支流） — 『日本紋章学』（1926年）652コマ | Uchiyama (Seiwa Genji, Ogasawara branch) — Japanese Heraldry (1926), frame 652 |
+| `hanabishi` family source | 松永 — 『日本紋章学』（1926年）653コマ | Matsunaga — Japanese Heraldry (1926), frame 653 |
 | `hanabishi-kuzushi` name | 花菱崩し (はなびしくずし) | Freely drawn flower lozenge |
 | `hanabishi-kuzushi` construction | 肩ごとに二つの弧が交わります。同じ二つの円を内側へたどると、先のとがった小さな目になります。縦と横の軸で形を写し、ふくらみと肩をそろえます。紋帳の図は約288×243ピクセルです。横を192にそろえて測ると、肩の交点は中心から横へ約47〜51、縦へ約41〜46、目の内側の先は横へ約22〜29、縦へ約20〜24です。横192、縦162の比率を保ち、一つの肩を上下左右に写しました。交点は横50、縦43、目の内側の先は横28、縦21です。肩は測った値を丸め、半径20と21の円で描きます。上の先は中心から上へ57、横の先は中心から横へ68のところで肩につなぎます。先の弧の半径は上が25、横が27です。横は測った値がおよそ35でしたが、外円が用紙に収まるように小さくしました。作図の四つの目は同じ形の短いレンズ形ですが、紋帳の目はもっと細長く、下の二つのほうが大きめです。横の先も半径を小さくした分、紋帳より丸くなります。肩のふくらみと上の花びらは、紋帳の線より数だけ外に出ています。 | Two arcs meet at each shoulder. Follow these same circles inward for the two sides of the little pointed eye. Reflect the curved points and shoulders about the upright and level axes. The book's four shoulders vary slightly. We keep its 192-by-162 proportions and reflect one shoulder about both axes, with the crossing at 50 across and 43 up and the inward tip at 28 across and 21 up. The two shoulder arcs have radii 20 and 21, rounded from the print. The top point joins the shoulder at 57 above the centre and the side point joins it at 68 across, as measured. The tip arcs use radii 25 above and 27 at the side, the latter tightened from about 35 so the whole guide circle fits the page. Our four eyes are equal short lenses; the print's are longer and slimmer, the lower pair larger, and our side points are rounder than the print's because of the smaller radius. Our shoulder lobes and top petal stand a few units outside the print's line. |
 | `hanabishi-kuzushi` note | 肩、目、先は紋帳の図に合わせました。測った値と決めた値は作図の説明に書きました。 | The shoulders, eyes and tips follow the cell; the measured and chosen figures are listed with the construction. |
@@ -4050,8 +4241,11 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `ken-hanabishi` source, place | 左頁、三段目、右から一列目「剣花びし」 | left page, third row, first column from the right: 剣花びし |
 | `ken-hanabishi` family | 高橋 (たかはし) | Takahashi |
 | `ken-hanabishi` family | 中野 (なかの) | Nakano |
+| `ken-hanabishi` family | 川上 (かわかみ) | Kawakami |
+| `ken-hanabishi` family | 野田 (のだ) | Noda |
 | `ken-hanabishi` family source | 中野（清和源氏為義流） — 沼田頼輔『日本紋章学』652コマ | Nakano (Seiwa Genji, Tameyoshi line) — Numata, Japanese Heraldry, frame 652 |
 | `ken-hanabishi` family source | 高橋（高橋氏） — 沼田頼輔『日本紋章学』654コマ | Takahashi (Takahashi clan) — Numata, Japanese Heraldry, frame 654 |
+| `ken-hanabishi` family source | 川上、野田 — 『日本紋章学』（1926年）654コマ | Kawakami · Noda — Japanese Heraldry (1926), frame 654 |
 | `maru-ni-ken-hanabishi` name | 丸に剣花菱 (まるにけんはなびし) | Sword flower lozenge in a circle |
 | `maru-ni-ken-hanabishi` construction | 剣花菱を細輪の中に収めます。左右の幅広い花びらと輪の内側の間に細いすき間を空けます。 | The sword flower lozenge sits in a thin ring. The two broad side petals leave a narrow space to the inside of the ring. |
 | `maru-ni-ken-hanabishi` source, place | 左頁、一段目、右から二列目「丸にけん花菱」 | left page, first row, second column from the right: 丸にけん花菱 |
@@ -4060,7 +4254,18 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `futatsu-hikiryo` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の二つ引は輪に入った「七ッワリ二ッ引」（43コマ、左頁、四段目、右から三列目）だけで、二つ引だけの図はありません。横の棒を二本並べた簡単な作図です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。 | No cell of its own in the 1892 crest book: the book's two bars are in a ring, 七ッワリ二ッ引 (frame 43, left page, fourth row, third column), and there are no two bars alone. It is a plain geometric construction of two level bars. Its proportions were measured from present-day pictures (NOTICE.md), not from the book. |
 | `futatsu-hikiryo` family | 足利 (あしかが) | Ashikaga |
 | `futatsu-hikiryo` family | 市川 (いちかわ) | Ichikawa |
+| `futatsu-hikiryo` family | 服部 (はっとり) | Hattori |
+| `futatsu-hikiryo` family | 松岡 (まつおか) | Matsuoka |
+| `futatsu-hikiryo` family | 篠原 (しのはら) | Shinohara |
+| `futatsu-hikiryo` family | 富田 (とみた) | Tomita |
+| `futatsu-hikiryo` family | 松浦 (まつうら) | Matsuura |
+| `futatsu-hikiryo` family | 石橋 (いしばし) | Ishibashi |
+| `futatsu-hikiryo` family | 高山 (たかやま) | Takayama |
+| `futatsu-hikiryo` family | 関口 (せきぐち) | Sekiguchi |
 | `futatsu-hikiryo` family source | 市川（宇多源氏佐々木庶流） — 沼田頼輔『日本紋章学』671コマ | Ichikawa (Uda Genji, Sasaki junior branch) — Numata, Japanese Heraldry, frame 671 |
+| `futatsu-hikiryo` family source | 服部（藤原氏） — 『日本紋章学』（1926年）672コマ | Hattori (Fujiwara) — Japanese Heraldry (1926), frame 672 |
+| `futatsu-hikiryo` family source | 松岡、篠原、富田、松浦（嵯峨源氏）、高山（清和源氏足利支流）、関口（清和源氏足利支流） — 『日本紋章学』（1926年）671コマ | Matsuoka · Shinohara · Tomita · Matsuura (Saga Genji) · Takayama (Seiwa Genji, Ashikaga branch) · Sekiguchi (Seiwa Genji, Ashikaga branch) — Japanese Heraldry (1926), frame 671 |
+| `futatsu-hikiryo` family source | 石橋 — 吉良・澁河・斯波・細川などと並べて二引両を用いた家に挙げられる。『日本紋章学』（1926年）668コマ（本文は『見聞諸家紋』による） | Ishibashi — named with Kira, Shibukawa, Shiba, Hosokawa and others among the houses that used the two-line crest, Japanese Heraldry (1926), frame 668 (the text cites the Kenmon Shokamon crest register) |
 | `maru-ni-hitotsu-hikiryo` name | 丸に一つ引両 (まるにひとつひきりょう) | One bar in a circle |
 | `maru-ni-hitotsu-hikiryo` construction | 直径の約8分の1の太さの輪に、真ん中を通る横棒を一本渡します。棒の太さは輪の約2倍です。棒は輪までのびて、輪と一つの黒い形になります。 | One level bar across the middle of a ring about an eighth of the diameter thick, the bar twice as thick as the ring. The bar runs into the ring, so the two are one black piece. |
 | `maru-ni-hitotsu-hikiryo` source, place | 左頁、一段目、右から四列目「丸ニ一ッ引」（寸法を測り、コンパスと定規で描いたもの） | left page, first row, fourth column counted from the right: 丸ニ一ッ引 (measured, and drawn with compass and ruler) |
@@ -4069,8 +4274,13 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-hikiryo` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の三つ引は、輪や枠に入ったもの、つないだものだけで（43コマ、左頁、右から二列目から四列目）、三つ引だけの図はありません。横の棒を三本並べた簡単な作図です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。 | No cell of its own in the 1892 crest book: the book's three bars are in a ring or a frame, or joined (frame 43, left page, second to fourth columns), and there are no three bars alone. It is a plain geometric construction of three level bars. Its proportions were measured from present-day pictures (NOTICE.md), not from the book. |
 | `mitsu-hikiryo` family | 石井 (いしい) | Ishii |
 | `mitsu-hikiryo` family | 三浦 (みうら) | Miura |
+| `mitsu-hikiryo` family | 高野 (たかの) | Takano |
+| `mitsu-hikiryo` family | 岩本 (いわもと) | Iwamoto |
+| `mitsu-hikiryo` family | 宮田 (みやた) | Miyata |
 | `mitsu-hikiryo` family source | 三浦（平氏良文流） — 沼田頼輔『日本紋章学』673コマ | Miura (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 673 |
 | `mitsu-hikiryo` family source | 石井（系統不明） — 沼田頼輔『日本紋章学』674コマ | Ishii (Line not recorded) — Numata, Japanese Heraldry, frame 674 |
+| `mitsu-hikiryo` family source | 高野（清和源氏武田支流） — 『日本紋章学』（1926年）673コマ | Takano (Seiwa Genji, Takeda branch) — Japanese Heraldry (1926), frame 673 |
+| `mitsu-hikiryo` family source | 岩本（清和源氏）、宮田 — 『日本紋章学』（1926年）673コマ | Iwamoto (Seiwa Genji) · Miyata — Japanese Heraldry (1926), frame 673 |
 | `ni-hikiryo` name | 丸に二つ引両 (まるにふたつひきりょう) | Two bars in a circle |
 | `ni-hikiryo` construction | 直径の約10分の1の太さの輪に、横棒を二本渡します。棒は、間の白より少し太くします。 | Two level bars across a ring about a tenth of the diameter thick, each bar a little thicker than the white between them. |
 | `ni-hikiryo` source, place | 左頁、四段目、右から三列目「七ッワリ二ッ引」（輪に二本の棒。名前には「七ッワリ」とあります。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | left page, fourth row, third column counted from the right: 七ッワリ二ッ引 (a ring and two bars; the label says divided in seven; the drawing was compared with this cell on 2026-12-06, not measured from it) |
@@ -4117,7 +4327,11 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `matsukawa-bishi` family | 市川 (いちかわ) | Ichikawa |
 | `matsukawa-bishi` family | 小川 (おがわ) | Ogawa |
 | `matsukawa-bishi` family | 三浦 (みうら) | Miura |
+| `matsukawa-bishi` family | 山中 (やまなか) | Yamanaka |
+| `matsukawa-bishi` family | 永田 (ながた) | Nagata |
+| `matsukawa-bishi` family | 大沢 (おおさわ) | Osawa |
 | `matsukawa-bishi` family source | 市川（清和源氏義光流小笠原支流）、小川（清和源氏義光流）、三浦（平氏良文流） — 沼田頼輔『日本紋章学』656コマ | Ichikawa (Seiwa Genji, Yoshimitsu line, Ogasawara branch) · Ogawa (Seiwa Genji, Yoshimitsu line) · Miura (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 656 |
+| `matsukawa-bishi` family source | 山中（滋野氏）、永田、大沢（清和源氏） — 『日本紋章学』（1926年）656コマ | Yamanaka (Shigeno clan) · Nagata · Osawa (Seiwa Genji) — Japanese Heraldry (1926), frame 656 |
 | `uke-bishi` name | うけ菱 (うけびし) | Lozenge in four hooks |
 | `uke-bishi` construction | 横の角を外の円の上に置いた菱を、中心で交わる二本の細い白い筋で、同じ形の鉤形四つに分けます。菱を辺に沿った4かける4の目の正方形と考えます。筋は、一つの辺の四分の一のところから入り、四分の一内へ、四分の一横へ進み、中心を通って半分進み、さらに四分の一横へ、四分の一外へ進んで向かいの辺へ出ます。二本目は、一本目を中心のまわりに四分の一回したものです。 | A lozenge, its side corners on the layout circle, cut into four equal hooks by two narrow white seams that cross at the middle. Take the lozenge as a square of 4 by 4 steps laid along its sides. Each seam starts a quarter of the way along one side, goes a quarter in, a quarter across, a half through the middle, then a quarter across and a quarter out to the opposite side. The second seam is the first turned a quarter-turn about the middle. |
 | `uke-bishi` source, place | 左頁、一段目、右から四列目「うけひし」（鉤形四つに分けた菱。寸法を測り、コンパスと定規で描いたもの） | left page, first row, fourth column counted from the right: うけひし (a lozenge cut into four hooks; measured, and drawn with compass and ruler) |
@@ -4157,8 +4371,14 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `sangai-bishi` family | 上田 (うえだ) | Ueda |
 | `sangai-bishi` family | 中野 (なかの) | Nakano |
 | `sangai-bishi` family | 中山 (なかやま) | Nakayama |
+| `sangai-bishi` family | 岩田 (いわた) | Iwata |
+| `sangai-bishi` family | 矢野 (やの) | Yano |
+| `sangai-bishi` family | 秋山 (あきやま) | Akiyama |
 | `sangai-bishi` family source | 今井（清和源氏義光流小笠原支流）、上田（清和源氏義光流小笠原支流）、中野（藤原氏秀郷流）、中山（藤原氏良門流） — 沼田頼輔『日本紋章学』656コマ | Imai (Seiwa Genji, Yoshimitsu line, Ogasawara branch) · Ueda (Seiwa Genji, Yoshimitsu line, Ogasawara branch) · Nakano (Fujiwara, Hidesato line) · Nakayama (Fujiwara, Yoshikado line) — Numata, Japanese Heraldry, frame 656 |
 | `sangai-bishi` family source | 岩崎（土佐安芸の岩崎弥太郎の家） — 高知市歴史散歩「岩崎弥太郎生家」 | Iwasaki (Iwasaki Yatarō’s household, Aki, Tosa) — Kōchi City local history, Iwasaki birthplace |
+| `sangai-bishi` family source | 岩田（藤原氏） — 『日本紋章学』（1926年）656コマ | Iwata (Fujiwara) — Japanese Heraldry (1926), frame 656 |
+| `sangai-bishi` family source | 矢野（菅原氏） — 『日本紋章学』（1926年）657コマ | Yano (Sugawara clan) — Japanese Heraldry (1926), frame 657 |
+| `sangai-bishi` family source | 秋山（清和源氏小笠原支流） — 『日本紋章学』（1926年）656コマ | Akiyama (Seiwa Genji, Ogasawara branch) — Japanese Heraldry (1926), frame 656 |
 | `kasane-sangai-bishi` name | 重ね三階菱 (かさねさんがいびし) | Stacked three-storey lozenge |
 | `kasane-sangai-bishi` construction | 三つの菱形を、中心を通る縦の線の上に、一つずつ下に重ねて置きます。下の菱ほど大きく、上の菱の下に隠れ、となり合う菱の間に細い白を残します。横の角は、上の菱から順に、中心を通る縦の線から左右に、半径の0.53、0.74、0.96の距離にあります。白は、上の菱を、その中心はそのままに少し大きく広げた形で、辺はもとの菱の辺と平行に、一定の間隔を置いて走ります。辺はどれも端から端まで引いた直線です。 | Three whole lozenges, one over another on the upright line through the centre, each larger than the one above and lying under it, with a narrow white between neighbours. Their side corners stand 0.53, 0.74 and 0.96 of the radius out, and the white is the lozenge above struck a little larger about its own centre, so that its sides run parallel to the lozenge's at that distance. Every side is a line ruled full length. |
 | `kasane-sangai-bishi` source, place | 左頁、一段目、右から二列目「重ね三がいひし」（ひし形三つの重なり。寸法を測り、コンパスと定規で描いたもの） | left page, first row, second column counted from the right: 重ね三がいひし (three lozenges one over another; measured, and drawn with compass and ruler) |
@@ -4171,7 +4391,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `takeda-bishi` source, place | 右頁、四段目、右から二列目「丸に武田ひし」（輪を除いた菱の部分。割菱と同じ図柄。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | right page, fourth row, second column counted from the right: 丸に武田ひし (the lozenges without the ring; the same motif as wari-bishi; the drawing was compared with this cell on 2026-12-06, not measured from it) |
 | `takeda-bishi` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の武田菱は、輪に入った「丸に武田ひし」（43コマ、右頁、四段目、右から二列目）だけです。この紋は、その図の菱を輪なしで描いたものです。 | No cell of its own in the 1892 crest book: the book prints these four lozenges only in a ring, 丸に武田ひし (frame 43, right page, fourth row, second column from the right). This is that cell's lozenges without the ring. |
 | `takeda-bishi` family | 武田 (たけだ) | Takeda |
+| `takeda-bishi` family | 栗原 (くりはら) | Kurihara |
 | `takeda-bishi` family source | 武田（甲斐武田氏。清和源氏義光流） — 山梨県立図書館「武田菱の由来について知りたい」 | Takeda (Kai Takeda house, Seiwa Genji, Yoshimitsu line) — Yamanashi Prefectural Library, origins of the Takeda lozenge |
+| `takeda-bishi` family source | 栗原（清和源氏武田支流） — 『日本紋章学』（1926年）652コマ | Kurihara (Seiwa Genji, Takeda branch) — Japanese Heraldry (1926), frame 652 |
 | `wari-bishi` name | 割菱 (わりびし) | Split lozenge |
 | `wari-bishi` construction | 横5に対して縦4の菱形を、辺と平行な細い白い十字で、同じ形の四つの菱に分けます。左右の角は外円の上、上下の角は外円の5分の4の円の上にあります。直線は十本、端から端まで引きます。中心を通る縦と横の線、四つの辺、二本の白い帯それぞれの両側の線です。 | A lozenge five wide to four high, cut into four like lozenges by a narrow white cross that runs along its sides. Its side corners stand on the outer circle, and its top and bottom corners on a circle four fifths of it. Ten lines are ruled full length: the two through the centre, the four sides, and the two edges of each white band. |
 | `wari-bishi` source, place | 右頁、四段目、右から二列目「丸に武田ひし」、輪の中の同じ四つの菱（寸法を測り、コンパスと定規で描いたもの） | right page, fourth row, second column counted from the right: 丸に武田ひし, the same four lozenges in a ring (measured, and drawn with compass and ruler) |
@@ -4249,7 +4471,16 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yotsume-yui` source, place | 左頁、三段目、右から三列目「□ん四ッ目」（最初の一文字は読み切れていません。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | left page, third row, third column counted from the right: □ん四ッ目 (the first character of the label is not read for certain; the drawing was compared with this cell on 2026-12-06, not measured from it) |
 | `yotsume-yui` family | 佐々木 (ささき) | Sasaki |
 | `yotsume-yui` family | 京極 (きょうごく) | Kyogoku |
+| `yotsume-yui` family | 吉川 (よしかわ) | Yoshikawa |
+| `yotsume-yui` family | 横田 (よこた) | Yokota |
+| `yotsume-yui` family | 大石 (おおいし) | Oishi |
+| `yotsume-yui` family | 小西 (こにし) | Konishi |
+| `yotsume-yui` family | 三宅 (みやけ) | Miyake |
+| `yotsume-yui` family | 今村 (いまむら) | Imamura |
+| `yotsume-yui` family | 川島 (かわしま) | Kawashima |
 | `yotsume-yui` family source | 佐々木（近江の佐々木氏の六角家） — 佐々木哲のブログ「四つ目結紋の歴史」（佐々木系図など） | Sasaki (Ōmi Sasaki, Rokkaku branch) — the blog 佐々木哲学校, History of the Four-Eye Crest, with the Sasaki genealogies |
+| `yotsume-yui` family source | 吉川（源氏・支流不明） — 『日本紋章学』（1926年）693コマ | Yoshikawa (Genji, branch unrecorded) — Japanese Heraldry (1926), frame 693 |
+| `yotsume-yui` family source | 横田（宇多源氏佐々木庶流）、大石（宇多源氏佐々木庶流）、小西、三宅、今村（宇多源氏）、川島（宇多源氏） — 『日本紋章学』（1926年）692コマ | Yokota (Uda Genji, Sasaki junior branch) · Oishi (Uda Genji, Sasaki junior branch) · Konishi · Miyake · Imamura (Uda Genji) · Kawashima (Uda Genji) — Japanese Heraldry (1926), frame 692 |
 | `mitsume` name | 三つ目 (みつめ) | Three eyes |
 | `mitsume` construction | 角を上下左右に向けた正方形を三つ、直角三角形の頂点に置きます。直角は上で、となり合う正方形の間には細い白線を残し、どの正方形にも中央に小さな四角い目を白く抜きます。外側の三つの角を通る円が外円です。中心を通る縦と横の直線が正方形の角と交わり、正方形の辺は端から端まで引きます。 | Three squares stood on their corners at the corners of a right-angled triangle, the right angle at the top, a narrow white line between neighbours, each with a small square eye. The circle through the three outer corners is the layout circle; the upright and level lines through its centre meet the squares' corners, and the squares' sides are ruled full length. |
 | `mitsume` source, place | 右頁、一段目、右から四列目「三ッ目」（寸法を測り、コンパスと定規で描いたもの） | right page, row 1, fourth column from the right: 三ッ目 (measured, and drawn with compass and ruler) |
@@ -4315,7 +4546,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hira-yotsume` family | 木村 (きむら) | Kimura |
 | `hira-yotsume` family | 佐々木 (ささき) | Sasaki |
 | `hira-yotsume` family | 吉田 (よしだ) | Yoshida |
+| `hira-yotsume` family | 平井 (ひらい) | Hirai |
 | `hira-yotsume` family source | 木村（宇多源氏佐々木支流）、佐々木（宇多源氏。原文の表記は「佐佐木」）、吉田（宇多源氏） — 沼田頼輔『日本紋章学』692コマ | Kimura (Uda Genji, Sasaki branch) · Sasaki (Uda Genji (surname printed as 佐佐木)) · Yoshida (Uda Genji) — Numata, Japanese Heraldry, frame 692 |
+| `hira-yotsume` family source | 平井 — 『日本紋章学』（1926年）692コマ | Hirai — Japanese Heraldry (1926), frame 692 |
 | `maru-ni-hira-yotsume` name | 丸に平四つ目 (まるにひらよつめ) | Flat four eyes in a circle |
 | `maru-ni-hira-yotsume` construction | 平四つ目を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。 | The flat four eyes scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it. |
 | `maru-ni-hira-yotsume` source, place | 左頁、三段目、右から四列目「平四ッ目」（寸法を測り、コンパスと定規で描いたもの） | left page, third row, fourth column counted from the right: 平四ッ目 (measured, and drawn with compass and ruler) |
@@ -4362,6 +4595,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kokumochi` name | 石持ち (こくもち) | Black disc |
 | `kokumochi` construction | 割付の円を中心に描き、その中を黒く塗ります。 | The layout circle, struck about the centre and filled in black. |
 | `kokumochi` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の石持は、どれも中に紋を白く抜いた図で（「石持片ばみ」、16コマ、右頁、四段目、右から一列目）、黒い丸だけの図はありません。割付の円を黒く塗る簡単な作図です。 | No cell of its own in the 1892 crest book: its black discs, 石持, always hold a motif cut out of them (石持片ばみ, frame 16, right page, fourth row, first column), and there is no disc alone. It is a plain geometric construction, the layout circle filled in black. |
+| `kokumochi` family | 黒田 (くろだ) | Kuroda |
+| `kokumochi` family source | 黒田 — 福岡藩の家紋は黒餅紋（と藤巴紋）、福岡市博物館収蔵品目録20 | Kuroda — the Fukuoka domain crest is 黒餅紋 (with 藤巴紋), Fukuoka City Museum collection 20 |
 | `karakusa-wa` name | 唐草輪 (からくさわ) | Arabesque vine ring |
 | `karakusa-wa` construction | 内外に曲がる太い円弧を十六本つなぎ、一本の蔓を作ります。曲がり目ごとに先の丸い巻きを、蔓の外と内へ交互に付けます。 | Join sixteen broad alternating arcs into a continuous vine. Place a scroll with a round tip at each turn, alternating outside and inside the vine. |
 | `karakusa-wa` source, place | 左頁、三段目、右から二列目「から草輪」（寸法を測り、コンパスと定規で描いたもの） | left page, row 3, second column from the right: から草輪 (measured, and drawn with compass and ruler) |
@@ -4383,6 +4618,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `wachigai` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳に、二つの輪だけを組み合わせた図はありません。「丸に輪ちがひ」（15コマ、右頁、二段目、右から一列目。このパッケージの「丸に輪違い」）は輪に入った形で、ほかの輪違いの図は形がちがいます。この紋は、その図の二つの輪を、まわりの輪なしで描いたものです。 | No cell of its own in the 1892 crest book: the book prints the two linked rings alone nowhere; its 丸に輪ちがひ (frame 15, right page, second row, first column from the right), the package's maru-ni-wachigai, has them in a ring, and its other linked rings are other forms. This is that cell's two rings without the outer ring. |
 | `wachigai` family | 板倉 (いたくら) | Itakura |
 | `wachigai` family | 畠山 (はたけやま) | Hatakeyama |
+| `wachigai` family | 川村 (かわむら) | Kawamura |
+| `wachigai` family source | 川村 — 『日本紋章学』（1926年）697コマ | Kawamura — Japanese Heraldry (1926), frame 697 |
 | `wachigai-ju` name | 輪違い十 (わちがいじゅう) | Linked-ring cross |
 | `wachigai-ju` construction | 四本の弧の帯の両端を外側の細い輪まで届かせます。帯は上下左右に一つずつふくらみます。全体を時計回りに7度傾け、中央に辺の曲がった四角い白を残します。どの帯も次の帯の下を通り、交差には細い白いすき間を残します。 | Four bands reach the enclosing thin ring at both ends. One bows up, one down and one towards each side. The layout leans 7 degrees clockwise and leaves a square of white with curved sides in the middle. Each band passes under the next, with a thin gap where they cross. |
 | `wachigai-ju` source, place | 左頁、二段目、右から四列目「わちがひ十」（寸法を測り、コンパスと定規で描いたもの） | left page, row 2, fourth column from the right: わちがひ十 (measured, and drawn with compass and ruler) |

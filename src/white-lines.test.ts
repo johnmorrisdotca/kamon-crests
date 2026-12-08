@@ -56,8 +56,8 @@ describe("white lines", () => {
         expect(outline).toHaveLength(edges.length);
         outline.forEach((edge, n) => {
           expect(edge.t).toBe(edges[n].t);
-          // The player writes each subpath's absolute start to three decimal places.
-          for (const point of ["a", "b"] as const) for (const axis of [0, 1]) expect(Math.abs(edge[point][axis] - edges[n][point][axis])).toBeLessThan(0.002);
+          // The player writes each subpath's absolute start to three decimal places and the rest relative to it, so the rounding adds up along a long subpath.
+          for (const point of ["a", "b"] as const) for (const axis of [0, 1]) expect(Math.abs(edge[point][axis] - edges[n][point][axis])).toBeLessThan(0.005);
         });
       });
     });

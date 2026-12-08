@@ -88,10 +88,15 @@ export const hiraYotsume = defineCrest({
   romaji: "hira yotsume",
   frame: "none",
   motifs: [{ motif: "four-eyes", count: 4, arrangement: "rows" }],
-  families: [fam("Kimura", "木村", "きむら"), fam("Sasaki", "佐々木", "ささき"), fam("Yoshida", "吉田", "よしだ")],
+  families: [
+    fam("Kimura", "木村", "きむら"), fam("Sasaki", "佐々木", "ささき"), fam("Yoshida", "吉田", "よしだ"),
+    fam("Hirai", "平井", "ひらい"),
+  ],
   familySources: [
     { en: "Kimura (Uda Genji, Sasaki branch) · Sasaki (Uda Genji (surname printed as 佐佐木)) · Yoshida (Uda Genji) — Numata, Japanese Heraldry, frame 692",
       ja: "木村（宇多源氏佐々木支流）、佐々木（宇多源氏。原文の表記は「佐佐木」）、吉田（宇多源氏） — 沼田頼輔『日本紋章学』692コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/692" },
+    { en: "Hirai — Japanese Heraldry (1926), frame 692",
+      ja: "平井 — 『日本紋章学』（1926年）692コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/692" },
   ],
   aliases: ["four squares", "yotsume", "nanatsuwari hira yotsume", "七つ割平四つ目"],
   construction: {
@@ -269,12 +274,21 @@ export const sangaiBishi = defineCrest({
     fam("Ueda", "上田", "うえだ"),
     fam("Nakano", "中野", "なかの"),
     fam("Nakayama", "中山", "なかやま"),
+    fam("Iwata", "岩田", "いわた"),
+    fam("Yano", "矢野", "やの"),
+    fam("Akiyama", "秋山", "あきやま"),
   ],
   familySources: [
     { en: "Imai (Seiwa Genji, Yoshimitsu line, Ogasawara branch) · Ueda (Seiwa Genji, Yoshimitsu line, Ogasawara branch) · Nakano (Fujiwara, Hidesato line) · Nakayama (Fujiwara, Yoshikado line) — Numata, Japanese Heraldry, frame 656",
       ja: "今井（清和源氏義光流小笠原支流）、上田（清和源氏義光流小笠原支流）、中野（藤原氏秀郷流）、中山（藤原氏良門流） — 沼田頼輔『日本紋章学』656コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/656" },
     { en: "Iwasaki (Iwasaki Yatarō’s household, Aki, Tosa) — Kōchi City local history, Iwasaki birthplace",
       ja: "岩崎（土佐安芸の岩崎弥太郎の家） — 高知市歴史散歩「岩崎弥太郎生家」", url: "https://www.city.kochi.kochi.jp/akarui/rekishi/re0907.htm" },
+    { en: "Iwata (Fujiwara) — Japanese Heraldry (1926), frame 656",
+      ja: "岩田（藤原氏） — 『日本紋章学』（1926年）656コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/656" },
+    { en: "Yano (Sugawara clan) — Japanese Heraldry (1926), frame 657",
+      ja: "矢野（菅原氏） — 『日本紋章学』（1926年）657コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/657" },
+    { en: "Akiyama (Seiwa Genji, Ogasawara branch) — Japanese Heraldry (1926), frame 656",
+      ja: "秋山（清和源氏小笠原支流） — 『日本紋章学』（1926年）656コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/656" },
   ],
   aliases: ["sangaibishi", "three-tier lozenge", "stepped lozenge", "三階菱"],
   construction: {
@@ -441,7 +455,14 @@ export const ichimonji = defineCrest({
   romaji: "ichimonji",
   frame: "none",
   motifs: [{ motif: "bar", count: 1, arrangement: "single" }],
-  families: [],
+  families: [
+    fam("Kawaguchi", "川口", "かわぐち"),
+    fam("Hattori", "服部", "はっとり"),
+  ],
+  familySources: [
+    { en: "Kawaguchi (Taira) · Hattori — Japanese Heraldry (1926), frame 718",
+      ja: "川口（平氏）、服部 — 『日本紋章学』（1926年）718コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/718" },
+  ],
   aliases: ["one", "the character one", "brush bar", "ichimonji-mon"],
   construction: {
     en: "The character 一 as the brush writes it, from side to side of the outer circle: a level top ruled across, a bowed underside, a heavy round heel at the left and a rising rounded end at the right. Its nine edges are two lines ruled full length and seven arcs of circles struck for them; the two ends touch the outer circle.",
@@ -560,6 +581,10 @@ export const hanabishi = defineCrest({
     fam("Nakajima", "中島", "なかじま"),
     fam("Matsui", "松井", "まつい"),
     fam("Maruyama", "丸山", "まるやま"),
+    fam("Hirai", "平井", "ひらい"),
+    fam("Oshima", "大島", "おおしま"),
+    fam("Uchiyama", "内山", "うちやま"),
+    fam("Matsunaga", "松永", "まつなが"),
   ],
   familySources: [
     { en: "Arai (Seiwa Genji, Yoshiie line, Nitta branch) · Imai (Seiwa Genji, Yoshiie line, Nitta branch) — Numata, Japanese Heraldry, frame 651",
@@ -570,6 +595,12 @@ export const hanabishi = defineCrest({
       ja: "中島（宇多源氏）、松井（源氏とされるが詳しい系統は不明） — 沼田頼輔『日本紋章学』653コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/653" },
     { en: "Aoki (Tanji clan) · Inoue (Tatara clan) · Nakagawa (Fujiwara, Kosemaro line) — Numata, Japanese Heraldry, frame 654",
       ja: "青木（丹治氏）、井上（多多良氏）、中川（藤原氏巨勢麿流） — 沼田頼輔『日本紋章学』654コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/654" },
+    { en: "Hirai · Oshima — Japanese Heraldry (1926), frame 654",
+      ja: "平井、大島 — 『日本紋章学』（1926年）654コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/654" },
+    { en: "Uchiyama (Seiwa Genji, Ogasawara branch) — Japanese Heraldry (1926), frame 652",
+      ja: "内山（清和源氏小笠原支流） — 『日本紋章学』（1926年）652コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/652" },
+    { en: "Matsunaga — Japanese Heraldry (1926), frame 653",
+      ja: "松永 — 『日本紋章学』（1926年）653コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/653" },
   ],
   aliases: ["flower diamond", "hana bishi", "four-petal flower", "はなひし"],
   construction: {

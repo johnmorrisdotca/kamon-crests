@@ -20,12 +20,17 @@ export const dakiGashiwa = defineCrest({
   romaji: "daki-gashiwa",
   frame: "none",
   motifs: [{ motif: "oak", count: 2, arrangement: "facing" }],
-  families: [fam("Aoki", "青木", "あおき"), fam("Nakagawa", "中川", "なかがわ"), fam("Mori", "森", "もり")],
+  families: [
+    fam("Aoki", "青木", "あおき"), fam("Nakagawa", "中川", "なかがわ"), fam("Mori", "森", "もり"),
+    fam("Tsuji", "辻", "つじ"),
+  ],
   familySources: [
     { en: "Nakagawa (Seiwa Genji, Yorimitsu line) · Mori (Fujiwara, Hidesato line) · Mori (Seiwa Genji, Yoshitaka line) — Numata, Japanese Heraldry, frame 346",
       ja: "中川（清和源氏頼光流）、森（藤原氏秀郷流）、森（清和源氏義隆流） — 沼田頼輔『日本紋章学』346コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/346" },
     { en: "Aoki (Fujiwara branch) — Numata, Japanese Heraldry, frame 347",
       ja: "青木（藤原支流） — 沼田頼輔『日本紋章学』347コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/347" },
+    { en: "Tsuji — Japanese Heraldry (1926), frame 346",
+      ja: "辻 — 『日本紋章学』（1926年）346コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/346" },
   ],
   aliases: ["two oak leaves facing", "kashiwa embracing"],
   construction: {

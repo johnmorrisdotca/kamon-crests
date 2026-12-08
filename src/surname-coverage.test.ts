@@ -1,0 +1,48 @@
+// The minimum coverage reached for each reviewed spelling. A wanted surname can become linked.
+import { readFileSync } from "node:fs";
+import { expect, it } from "vitest";
+
+import { findCrests } from "./search";
+
+const linked = `
+  佐藤 鈴木 高橋 田中 渡辺 伊藤 山本 中村 小林 加藤 吉田 山田 佐々木 山口 斎藤
+  松本 井上 木村 林 清水 山崎 森 阿部 池田 橋本 山下 石川 中島 前田 藤田
+  小川 後藤 岡田 長谷川 村上 近藤 石井 斉藤 坂本 遠藤 青木 藤井 西村 福田 太田
+  三浦 岡本 松田 中川 中野 原田 小野 田村 竹内 金子 和田 中山 藤原 石田 上田
+  森田 原 柴田 酒井 工藤 横山 宮崎 宮本 内田 高木 安藤 谷口 大野 丸山 今井
+  高田 藤本 武田 村田 上野 杉山 増田 平野 大塚 千葉 久保 松井 小島 岩崎 桜井
+  野口 松尾 野村 木下 佐野 杉本 新井 浜田 菅原 市川 水野 小松 島田 小山 高野
+  西田 菊池 山内 西川 五十嵐 北村 中田 川口 平田 川崎 本田 久保田 吉川 飯田 辻
+  関 渡部 岩田 中西 服部 樋口 福島 川上 永井 松岡 田口 山中 土屋 矢野
+  秋山 石原 松浦 吉岡 小池 馬場 大久保 野田 小沢 川村 星野 黒田 堀
+  尾崎 望月 永田 熊谷 内藤 松村 西山 大谷 平井 大島 岩本 片山 本間 早川 横田
+  岡崎 大石 鎌田 成田 宮田 小田 石橋 篠原 須藤 河野 大沢 小西 高山 栗原
+  伊東 三宅 福井 大森 奥村 岡 内山 片岡 松永 桑原 関口 富田 古賀 八木
+  中沢 上原 今村 小泉 川島
+`.trim().split(/\s+/);
+const wanted = `
+  安田 大橋 中尾 奥田
+`.trim().split(/\s+/);
+const noSource = `
+  菊地 森本 北川 田辺 浅野 南 吉村 松下 大西 古川 沢田 広瀬 荒木 荒井 松原 吉野 白石
+`.trim().split(/\s+/);
+const wantedRows = readFileSync("docs/coverage/surnames.md", "utf8").split("## No qualifying source yet")[0];
+const queued = [...wantedRows.matchAll(/^\| (\S+) \([^|]+\) \| [^|]+ \| [^|]+ \| \[[^|]+\]\(https:\/\/[^)]+\)/gm)]
+  .map(([, surname]) => surname);
+
+it("reports the 216 reviewed surname spellings and holds their minimum coverage", () => {
+  const surnames = [...linked, ...wanted, ...noSource];
+  const hasDrawing = (surname: string): boolean => findCrests({ family: surname })
+    .some((crest) => crest.families.some((family) => family.ja === surname));
+  const withDrawing = new Set(surnames.filter(hasDrawing));
+  const waiting = new Set(queued.filter((surname) => !withDrawing.has(surname)));
+  const withoutSource = surnames.filter((surname) => !withDrawing.has(surname) && !waiting.has(surname));
+  const counts = `${withDrawing.size} linked, ${waiting.size} wanted, ${withoutSource.length} no source`;
+
+  console.info(`Surname coverage: ${counts}`);
+  expect(surnames).toHaveLength(216);
+  expect(new Set(surnames).size).toBe(216);
+  expect(queued.filter((surname) => !surnames.includes(surname)), "wanted spellings in scope").toEqual([]);
+  expect(linked.filter((surname) => !withDrawing.has(surname)), counts).toEqual([]);
+  expect(wanted.filter((surname) => !withDrawing.has(surname) && !waiting.has(surname)), counts).toEqual([]);
+});
