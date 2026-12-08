@@ -267,8 +267,8 @@ export const mitsuIcho = defineCrest({
   families: [],
   aliases: ["ginkgo", "gingko", "maidenhair", "icho", "ichō", "銀杏"],
   construction: {
-    en: "Three fan-shaped leaves a third of a turn apart round a hub, filling a circle. Thirty equal small circles on one circle make the wavy edge. Between the leaves, three white lenses run from the hub to the edge, each two equal arcs. Each leaf has a ruled middle vein, an arc vein each side of it, and two small curls where its edge rolls into a loop.",
-    ja: "扇形の葉を三枚、芯の円のまわりに120度ずつ離して置き、全体を円に収めます。一つの円周上に同じ大きさの小円を三十並べて、波打つ縁を作ります。葉の間には、同じ半径の二つの弧でできた白いレンズ形を、芯から縁まで三つ通します。各葉には、定規で引いた中央の葉脈、その左右に弧の葉脈、縁が小さな輪に巻き込む渦を二つ入れます。",
+    en: "Three fan-shaped leaves a third of a turn apart round a hub, filling a circle. Thirty equal small circles on one circle make the wavy edge. Between the leaves, three white lenses run from the hub to the edge, each two equal arcs. Each leaf has a ruled middle vein, an arc vein each side of it, and two small notches, each a short slit in from the rim that ends in a round hole, both cut away. The notches stand 24 degrees either side of each leaf's middle, on a crest of the wavy edge, with the hole 7 across, and are made equal where the cell's six loops stand at slightly unequal angles.",
+    ja: "扇形の葉を三枚、芯の円のまわりに120度ずつ離して置き、全体を円に収めます。一つの円周上に同じ大きさの小円を三十並べて、波打つ縁を作ります。葉の間には、同じ半径の二つの弧でできた白いレンズ形を、芯から縁まで三つ通します。各葉には、定規で引いた中央の葉脈、その左右に弧の葉脈、縁に小さな切り欠きを二つ入れます。切り欠きは、縁から入る短い切れ込みの先が小さな丸い穴になった形で、切れ込みも穴も白く抜きます。",
   },
   source: { ...SHINSEN_MONCHO, frame: 5, place: { en: "left page, second row, fourth column counted from the right: 三ついてふ (measured, and drawn afresh with compass and ruler)", ja: "左頁、二段目、右から四列目「三ついてふ」（寸法を測り、コンパスと定規で描き直したもの）" }, read: READ },
   build(c) {

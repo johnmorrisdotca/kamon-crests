@@ -14,7 +14,7 @@ import { ALL } from "./crests/index.ts";
 import { CHAPTERS, FAMILIES, placeAll } from "./crests/families.ts";
 import { NUMBERS } from "./crests/numbers.ts";
 import { RENAMED } from "./crests/renamed.ts";
-import { COUNT_WORDS, DESCRIBED_PARTS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, OLD_KANJI, RING_WORDS, STOP_WORDS } from "./crests/search-terms.ts";
+import { COUNT_WORDS, DESCRIBED_PARTS, FAMILY_SEARCH_TERMS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, OLD_KANJI, RING_WORDS, STOP_WORDS } from "./crests/search-terms.ts";
 import { USED_BY } from "./crests/used-by.ts";
 import { BUDGET_BYTES, CEILING_BYTES } from "./data-config.ts";
 import { writeCountDocuments } from "./display-counts.mjs";
@@ -48,9 +48,13 @@ const built = ALL.map((def) => {
   const made = make(def, (parts) => {
     if (parts.size > 0) libraryUsage.push({ id: def.id, name: def.name, parts });
   });
-  // Still traced: a stroke, or a curve that is not an arc. Such a crest has no construction to show yet, so it gives its finished
-  // shapes only: no guides and no steps.
-  const redrawing = made.shapes.some((shape) => shape.kind !== "fill" || /[^MmLlHhVvAaZz\d\s.,-]/.test(shape.d));
+  // Older outlines awaiting a compass rebuild have no steps. Organic outlines drawn from a cited period-book cell
+  // keep their layout guides and ink steps.
+  const vectorised = def.source?.vectorised === true;
+  if (vectorised && (def.source?.measured || def.source?.compared || made.shapes.some((shape) => shape.kind !== "fill"))) {
+    problems.push(`${def.id}: a vectorised book drawing must consist of fills drawn from its own cell`);
+  }
+  const redrawing = !vectorised && made.shapes.some((shape) => shape.kind !== "fill" || /[^MmLlHhVvAaZz\d\s.,-]/.test(shape.d));
   const construction = redrawing ? { ...made, guides: [], steps: [], redrawing: true as const } : made;
   const allowed = new Set([...def.motifs.map((use) => use.motif), ...(def.frame === "none" ? [] : ["frame"])]);
   for (const shape of construction.shapes) if (!allowed.has(shape.part)) problems.push(`${def.id}: a shape belongs to ${shape.part}, which the crest does not list`);
@@ -315,12 +319,13 @@ ${built.map(({ def, construction }) => `## ${def.name.en} \u00b7 ${def.name.ja} 
 const ja: string[] = [];
 const row = (where: string, jaText: string, enText: string): void => void ja.push(`| ${where} | ${jaText.replace(/\|/g, "\\|")} | ${enText.replace(/\|/g, "\\|")} |`);
 const searchAliases = Object.fromEntries(built.flatMap(({ def }) => def.searchAliases === undefined ? [] : [[def.id, def.searchAliases.flatMap(({ en, ja }) => [en, ja])]]));
-writeFileSync("src/data/search.data.ts", HEADER + Object.entries({ COUNT_WORDS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, OLD_KANJI, RING_WORDS, STOP_WORDS, SEARCH_ALIASES: searchAliases })
+writeFileSync("src/data/search.data.ts", HEADER + Object.entries({ COUNT_WORDS, FAMILY_SEARCH_TERMS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, OLD_KANJI, RING_WORDS, STOP_WORDS, SEARCH_ALIASES: searchAliases })
   .map(([name, value]) => `export const ${name} = ${JSON.stringify(value)};`)
   .join("\n") + "\n");
 for (const [old, current] of Object.entries(OLD_KANJI)) row("search: old and current kanji", `${old} / ${current}`, "Old / current character form");
 for (const [en, ...readings] of COUNT_WORDS) row("search: count", readings.join(" / "), en);
 row("search: ring frame", RING_WORDS.ja.join(" / "), RING_WORDS.en.join(" / "));
+for (const [id, alias] of Object.entries(FAMILY_SEARCH_TERMS)) row(`search: family \`${id}\``, alias.ja.join(" / "), alias.en.join(" / "));
 for (const [id, alias] of Object.entries(MOTIF_SEARCH_TERMS)) row(`search: motif \`${id}\``, alias.ja, alias.en.join(" / "));
 for (const one of [...NAMED_ARRANGEMENTS, ...DESCRIBED_PARTS]) row(`search: \`${one.id}\``, `${one.ja} (${one.reading})`, one.en);
 

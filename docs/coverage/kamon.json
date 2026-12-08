@@ -12320,8 +12320,8 @@
  },
  {
   "ja": "竜の丸",
-  "reading": "りゅうのまる",
-  "romaji": "ryū no maru",
+  "reading": "りょうのまる",
+  "romaji": "ryō no maru",
   "en": "Dragon in a circle",
   "chapter": "animals",
   "family": "龍",
@@ -12330,7 +12330,22 @@
   "tier": 1,
   "sources": [
    "ja.wikipedia 家紋の一覧 (name list)",
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 13, left page, row 4, column 4 (name only)"
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 14, right page, row 2, column 2 (りやうの丸)"
+  ],
+  "houses": []
+ },
+ {
+  "ja": "竜の丸（正面）",
+  "reading": "りゅうのまる",
+  "romaji": "ryū no maru",
+  "en": "Front-facing dragon in a circle",
+  "chapter": "animals",
+  "family": "龍",
+  "familyReading": "りゅう",
+  "familyEn": "Dragon",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 13, left page, row 4, column 4 (龍の丸)"
   ],
   "houses": []
  },
@@ -12381,6 +12396,21 @@
   "houses": []
  },
  {
+  "ja": "竜三つ鱗",
+  "reading": "りょうみつうろこ",
+  "romaji": "ryō mitsu uroko",
+  "en": "Three dragon scales",
+  "chapter": "animals",
+  "family": "龍",
+  "familyReading": "りゅう",
+  "familyEn": "Dragon",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 14, right page, row 4, column 1 (りやう三ッうろこ)"
+  ],
+  "houses": []
+ },
+ {
   "ja": "天竜の丸",
   "reading": "てんりゅうのまる",
   "romaji": "tenryū no maru",
@@ -12411,17 +12441,18 @@
   "houses": []
  },
  {
-  "ja": "丸に竜剣に一文字",
-  "reading": "まるにりゅうけんにいちもんじ",
-  "romaji": "maru ni ryū ken ni ichimonji",
-  "en": "Dragon sword with a bar in a circle",
+  "ja": "竜三つ剣に一の字",
+  "reading": "りょうみつけんにいちのじ",
+  "romaji": "ryō mitsu ken ni ichi no ji",
+  "en": "Three dragon swords and a bar",
   "chapter": "animals",
   "family": "龍",
   "familyReading": "りゅう",
   "familyEn": "Dragon",
   "tier": 3,
   "sources": [
-   "ja.wikipedia 家紋の一覧 (name list)"
+   "ja.wikipedia 家紋の一覧 (name list: 丸に竜剣に一文字)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 14, right page, row 1, column 2 (りやう三ッけんニ一の字)"
   ],
   "houses": []
  },

@@ -97,7 +97,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `okubo-fuji` | 8000 | many fine details |
 | `muko-botan` | 8037 | many fine details |
 | `ura-botan` | 7487 | many fine details |
-| `hoya` | 8979 | many fine details |
+| `hoya` | 7747 | many fine details |
 | `maru-ni-sangai-matsu` | 12210 | many fine details |
 | `mitsu-kuromatsu` | 10098 | many fine details |
 | `hosowa-mitsu-matsu` | 10961 | many fine details |
@@ -110,7 +110,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `mukai-itayagai` | 9153 | many fine details |
 | `yotsu-itayagai` | 11829 | many fine details |
 | `kawari-kame-no-maru` | 13853 | many fine details |
-| `tomari-taka` | 13052 | many fine details |
+| `tomari-taka` | 13054 | many fine details |
 | `yatsu-takanoha` | 7115 | many fine details |
 | `agehacho` | 8770 | many fine details |
 | `bizen-cho` | 7681 | many fine details |
@@ -129,6 +129,10 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `tobi-zuru` | 14511 | many fine details |
 | `niwa-hiyodori` | 7060 | many fine details |
 | `hoo` | 13364 | many fine details |
+| `amaryo-no-maru` | 13290 | many fine details |
+| `ryu-no-maru` | 21200 | many fine details |
+| `ryu-no-maru-frame-13` | 16250 | many fine details |
+| `irechigai-amaryo` | 9511 | many fine details |
 | `mitsu-tsuna-ikari` | 10023 | many fine details |
 | `kuwana-uchiwa` | 9253 | many fine details |
 | `mitsu-ken-kara-uchiwa` | 6218 | many fine details |

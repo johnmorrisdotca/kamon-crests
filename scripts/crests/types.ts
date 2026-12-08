@@ -87,6 +87,8 @@ export interface BookSource {
   /** Where on that frame, and the crest's name as the book writes it. */
   place: Bi;
   read: string;
+  /** The organic outline is vectorised from the cited public-domain cell. */
+  vectorised?: true;
   /** For a crest struck with compass and ruler whose proportions were measured from the page: the provenance says "Measured from", not "Drawn from". */
   measured?: true;
   /** For a crest drawn from its own construction that was only set beside this cell, with no number taken from it: the provenance says "Compared with", not "Drawn from". */

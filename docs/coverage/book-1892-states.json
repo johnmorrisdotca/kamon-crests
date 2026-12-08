@@ -1421,13 +1421,22 @@
       ]
     },
     "13-L-4-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "ryu-no-maru-frame-13"
+      ]
     },
     "14-R-1-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "irechigai-amaryo"
+      ]
     },
     "14-R-1-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "ryo-mitsu-ken-ni-ichi-no-ji"
+      ]
     },
     "14-R-1-3": {
       "status": "drawn",
@@ -1439,10 +1448,16 @@
       "status": "missing"
     },
     "14-R-2-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "amaryo-no-maru"
+      ]
     },
     "14-R-2-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "ryu-no-maru"
+      ]
     },
     "14-R-2-3": {
       "status": "drawn",
@@ -6722,8 +6737,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 913,
-      "missing": 302,
+      "drawn": 918,
+      "missing": 297,
       "held": 81
     },
     "frames": {
@@ -6777,14 +6792,14 @@
       },
       "13": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 7,
+        "drawn": 25,
+        "missing": 6,
         "held": 1
       },
       "14": {
         "cells": 32,
-        "drawn": 17,
-        "missing": 14,
+        "drawn": 21,
+        "missing": 10,
         "held": 1
       },
       "15": {
@@ -7073,14 +7088,14 @@
       },
       "13L": {
         "cells": 16,
-        "drawn": 15,
-        "missing": 1,
+        "drawn": 16,
+        "missing": 0,
         "held": 0
       },
       "14R": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 8,
+        "drawn": 12,
+        "missing": 4,
         "held": 0
       },
       "14L": {

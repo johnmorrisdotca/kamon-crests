@@ -31,6 +31,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | search: count | 十五 | fifteen |
 | search: count | 十六 | sixteen |
 | search: ring frame | 丸に / まるに / 輪の中に / 丸の中に / 輪に | in a ring / in a circle / inside a ring / inside a circle / ringed / ring |
+| search: family `ryu` | 竜 / 龍 / りゅう / りょう / たつ | ryu / ryū / ryuu / ryo / ryō / ryou / tatsu / dragon |
 | search: motif `hollyhock` | 葵の葉 | hollyhock leaf / hollyhock leaves |
 | search: motif `sword-leaf` | 沢瀉 | arrowhead |
 | search: `mitsumori` | 三つ盛り (みつもり) | Three clustered |
@@ -159,6 +160,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `shell` about | 蝶番、二枚の殻、成長線を描いた貝の紋です。 | A shell, drawn with its hinge, valves and growth marks. |
 | term `butterfly` | 蝶 (ちょう) | Swallowtail butterfly |
 | term `butterfly` about | 後翅に尾のある蝶で、平氏の紋です。 | A butterfly with tailed hindwings; the Taira's crest. |
+| term `dragon` | 竜 (りゅう) | Dragon |
+| term `dragon` about | 丸く巻いた姿や鱗などで表した竜の紋です。 | A dragon shown coiled or by details such as its scales. |
 | term `dragonfly` | 蜻蛉 (とんぼ) | Dragonfly |
 | term `dragonfly` about | 前にしか進まない虫で、退かない武士の象徴とされました。 | An insect that flies only forward, so a warrior's emblem of never retreating. |
 | term `rabbit` | 兎 (うさぎ) | Rabbit |
@@ -477,6 +480,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `hato` | 鳩 (はと) | Dove |
 | family `hiyodori` | 鵯 (ひよどり) | Bulbul |
 | family `hoo` | 鳳凰 (ほうおう) | Phoenix |
+| family `ryu` | 龍 (りゅう) | Dragon |
 | family `inazuma` | 稲妻 (いなずま) | Lightning |
 | family `kumo` | 雲 (くも) | Cloud |
 | family `kuyo` | 九曜 (くよう) | Nine luminaries |
@@ -646,7 +650,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-awa` construction | 一本の帯でつながった、立った三つの山形です。真ん中は高く、左右は低くて幅が広く、どれも中は白で上は半円です。左右の山は上より下が広く、その境目で帯の外の縁がとがって突き出します。半円はどれも一つの円で、帯の外の縁は帯の幅だけ大きい円です。とがった先は、帯の外の二つの辺にそれぞれ接する二つの円が交わるところです。いちばん高い真ん中の山を最初に作図し、次に右の山、最後に右の山を裏返して左に置きます。 | Three upright loaves in one band: a tall one in the middle and a lower, wider one each side, each white inside with a half-round top. Each side loaf is wider below than above, and its band comes to a sharp spur on the outer edge where the two widths meet. Each half-round is a circle, the band's edge a circle a band's width further out; the spur is where two circles cross, each touching one of the band's outer sides. The middle loaf, the topmost, is drawn first, then the right one, then the right one mirrored to the left. |
 | `mitsu-awa` source, place | 右頁、四段目、右から三列目「三ッあわ」 | right page, fourth row, third column from the right: 三ッあわ |
 | `mitsu-icho` name | 三つ銀杏 (みついちょう) | Three ginkgo leaves |
-| `mitsu-icho` construction | 扇形の葉を三枚、芯の円のまわりに120度ずつ離して置き、全体を円に収めます。一つの円周上に同じ大きさの小円を三十並べて、波打つ縁を作ります。葉の間には、同じ半径の二つの弧でできた白いレンズ形を、芯から縁まで三つ通します。各葉には、定規で引いた中央の葉脈、その左右に弧の葉脈、縁が小さな輪に巻き込む渦を二つ入れます。 | Three fan-shaped leaves a third of a turn apart round a hub, filling a circle. Thirty equal small circles on one circle make the wavy edge. Between the leaves, three white lenses run from the hub to the edge, each two equal arcs. Each leaf has a ruled middle vein, an arc vein each side of it, and two small curls where its edge rolls into a loop. |
+| `mitsu-icho` construction | 扇形の葉を三枚、芯の円のまわりに120度ずつ離して置き、全体を円に収めます。一つの円周上に同じ大きさの小円を三十並べて、波打つ縁を作ります。葉の間には、同じ半径の二つの弧でできた白いレンズ形を、芯から縁まで三つ通します。各葉には、定規で引いた中央の葉脈、その左右に弧の葉脈、縁に小さな切り欠きを二つ入れます。切り欠きは、縁から入る短い切れ込みの先が小さな丸い穴になった形で、切れ込みも穴も白く抜きます。 | Three fan-shaped leaves a third of a turn apart round a hub, filling a circle. Thirty equal small circles on one circle make the wavy edge. Between the leaves, three white lenses run from the hub to the edge, each two equal arcs. Each leaf has a ruled middle vein, an arc vein each side of it, and two small notches, each a short slit in from the rim that ends in a round hole, both cut away. The notches stand 24 degrees either side of each leaf's middle, on a crest of the wavy edge, with the hole 7 across, and are made equal where the cell's six loops stand at slightly unequal angles. |
 | `mitsu-icho` source, place | 左頁、二段目、右から四列目「三ついてふ」（寸法を測り、コンパスと定規で描き直したもの） | left page, second row, fourth column counted from the right: 三ついてふ (measured, and drawn afresh with compass and ruler) |
 | `rokkaku-icho` name | 六角銀杏 (ろっかくいちょう) | Hexagonal ginkgo |
 | `rokkaku-icho` construction | 三枚の銀杏と丸い中心で、縁に小さなふくらみのある六角を作ります。 | Three ginkgo fans and a round heart form a gently scalloped hexagon. |
@@ -1699,7 +1703,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `ura-botan` construction | とがったがくのまわりに、幅の広い裂片を四枚並べます。各裂片には細い弧の筋が扇のように広がり、間から外側の小さな裂片がのぞきます。がくの茎には弧を描く白い切れ込みを入れます。 | Four broad lobes turn round a pointed calyx. Fine arcing veins fan out along each lobe, and small outer lobes show through the gaps. A curved white cut marks the calyx stalk. |
 | `ura-botan` source, place | 左頁、三段目、右から二列目「うらぼたん」 | left page, third row, second column from the right: うらぼたん |
 | `hoya` name | 寄生木 (ほや) | Mistletoe |
-| `hoya` construction | 開いた中心のまわりに、花びらを八枚ずつ二段に並べた丸い形です。どちらの段も一枚を真上に向けます。内側の花びらは先を一本のふくらんだ弧で閉じ、白い筋を三本、放射状に残します。外側の花びらはその弧の線一本ぶん外から始まり、白い筋を七本残し、先を浅い弧六つで閉じて、縁を波形にします。外側の花びらの両側は内へ反る弧で、となりどうしは縁で出会い、中心へ向かって離れます。その間の細いくさび形は、下に重なる花びらです。 | A round rosette of two rows of eight petals about an open middle, one petal of each row upright. Each inner petal ends in one bulging arc and has three radial veins left white. Each outer petal starts a line's width outside that arc, has seven radial veins left white, and ends in six shallow scallops, so the rim is wavy. The outer petals' sides are arcs that bow into the petal: neighbours meet at the rim and part towards the middle, and the narrow wedge between them is the petal beneath. |
+| `hoya` construction | 開いた中心のまわりに、花びらを八枚ずつ二段に並べた丸い形です。どちらの段も一枚を真上に向けます。内側の花びらは先を一本のふくらんだ弧で閉じ、白い筋を三本、放射状に残します。外側の花びらはその弧の線一本ぶん外から始まり、白い筋を七本残し、先を浅い弧六つで閉じて、縁を波形にします。外側の花びらの両側は内へ反る弧で、となりどうしは縁で出会い、中心へ向かって離れます。その間の細いくさび形は、白く抜きます。 | A round rosette of two rows of eight petals about an open middle, one petal of each row upright. Each inner petal ends in one bulging arc and has three radial veins left white. Each outer petal starts a line's width outside that arc, has seven radial veins left white, and ends in six shallow scallops, so the rim is wavy. The outer petals' sides are arcs that bow into the petal: neighbours meet at the rim and part towards the middle, and the narrow wedge between them is white paper, cut away. |
 | `hoya` source, place | 右頁、三段目、右から四列目「ほや」 | right page, third row, fourth column from the right: ほや |
 | `mitsu-tsuru-makuwa` name | 三つ蔓真桑 (みつつるまくわ) | Three vining makuwa melons |
 | `mitsu-tsuru-makuwa` construction | 三つの実を弧で作り、それぞれ四本の曲がった筋を白く残します。実の間に蔓を引いて先を二つに巻き、中央の小さな円を白く残します。 | Strike arcs for three fruits and leave four curved stripes on each one. Rule a stem between each pair and give it two curled ends. Leave a small white opening at the hub. |
@@ -2132,6 +2136,39 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hoo` construction | 左右四枚ずつの長く曲がる羽が、右向きの頭ととさかを囲みます。頭の近くでは短い羽が下の翼に重なります。目、目の上の巻き、胸をそれぞれ描き分けます。胸の細い切れ込みは段ごとの弧に沿わせ、下の翼は左の平らな先と右の上がった先を残します。 | Four tall curved plumes on each side cradle a right-facing head and its comb. Close to the head the smaller feather ends overlap the two lower fans. The head's eye, its raised curl and the breast are retained as three separate details. The shallow cuts in the breast follow the arc of each row, and the lower fans keep the print's flattening at left and lifted tips at right. |
 | `hoo` note | 左右四枚ずつの長い羽は、きっちり左右対称にしました。首のわきの羽と羽の細かい筋、胸は簡単にしてあります。 | The four long plumes on each side are made exactly symmetric. The tuft by the neck, the barbs of the plumes and the breast are simplified. |
 | `hoo` source, place | 左頁、一段目、右から一列目「鳳凰」 | left page, first row, first column from the right: 鳳凰 |
+| `amaryo-no-maru` name | 雨竜の丸 (あまりょうのまる) | Rain dragon in a circle |
+| `amaryo-no-maru` search alias | あまりゅう | amaryu |
+| `amaryo-no-maru` search alias | 雨龍 | amaryo |
+| `amaryo-no-maru` construction | 紋帳の図は幅約302ピクセルです。丸く巻いた胴、頭、たてがみの細い筋の輪郭を整えて小さな汚れを取り、原図の153ピクセルを94単位として、200単位の枠の中央に置きます。 | The printed coil spans about 302 pixels. Smooth the uneven edges of the coil, the head and its narrow mane ribs, clean isolated ink flecks, then centre the drawing on the 200-unit page at 94 units per 153 scan pixels. |
+| `amaryo-no-maru` note | 竜が丸く巻きます。紋帳の図から輪郭を起こして小さな汚れを取りましたが、線は紋帳より少し太めです。 | The dragon coils into a circle, its outline taken from the book's cell with the flecks cleaned. The line is slightly bolder than the print. |
+| `amaryo-no-maru` source, place | 右頁二段目右から一列目「雨りやう丸」 | right page, second row, first column from the right: 雨りやう丸 |
+| `ryu-no-maru` name | 竜の丸 (りょうのまる) | Dragon in a circle |
+| `ryu-no-maru` search alias | りゅうのまる | ryu no maru |
+| `ryu-no-maru` construction | 紋帳の図は幅約300ピクセルです。横向きの顔、胴の上側から内へ出る爪、胴に並ぶ鱗を残します。小さな汚れを取り、原図から測った160ピクセルを94単位として割付の円に収めます。 | The printed coil spans about 300 pixels. Retain the head in profile, the clawed foot inside the upper arc and the broken field of scales. Clean speckling and set a 160-pixel length read from the print to 94 units on the layout circle. |
+| `ryu-no-maru` note | 頭は横向きで、爪が上の弧の内側に出ます。鱗の目は紋帳より粗くなっています。 | The head is in profile, with the claw inside the upper arc. The field of scales is coarser than the print's. |
+| `ryu-no-maru` source, place | 右頁二段目右から二列目「りやうの丸」 | right page, second row, second column from the right: りやうの丸 |
+| `ryu-no-maru-frame-13` name | 竜の丸（正面） (りゅうのまる) | Front-facing dragon in a circle |
+| `ryu-no-maru-frame-13` search alias | 龍の丸 | ryu no maru |
+| `ryu-no-maru-frame-13` construction | 紋帳の図は幅約309ピクセル、高さ約283ピクセルです。正面を向く顔と角、幅の広い腹の節、両側の鱗をそれぞれ残します。小さな汚れを取り、原図から測った157ピクセルを94単位にします。 | The print is about 309 pixels wide and 283 high. Keep the frontal eyes, horns and broad belly segments distinct from the flanking scales. Clean detached ink flecks and set a 157-pixel length read from the print to 94 units. |
+| `ryu-no-maru-frame-13` note | 竜が正面を向き、両側に鱗が並びます。鱗の細かい模様は簡単にしてあります。 | The dragon faces forward between flanking scales. The fine texture of the scales is simplified. |
+| `ryu-no-maru-frame-13` source, place | 左頁四段目右から四列目「龍の丸」 | left page, fourth row, fourth column from the right: 龍の丸 |
+| `ryo-mitsu-ken-ni-ichi-no-ji` name | 竜三つ剣に一の字 (りょうみつけんにいちのじ) | Three dragon swords and a bar |
+| `ryo-mitsu-ken-ni-ichi-no-ji` search alias | 丸に竜三つ剣に一の字 | dragon swords with a bar in a circle |
+| `ryo-mitsu-ken-ni-ichi-no-ji` search alias | 丸に龍三つ剣に一の字 | maru ni ryu mitsu ken ni ichi no ji |
+| `ryo-mitsu-ken-ni-ichi-no-ji` construction | 紋帳の輪は直径約310ピクセルです。原図では一の字の両端の肩が約3ピクセル、左右の剣の外側の折れ目が約15ピクセル、剣の中の切れ込みの先が約13ピクセルずれています。一の字の両端と左右の剣を対称にそろえ、中央の剣は独立させます。根元の弧は中心から130ピクセルを75.7単位とします。 | The printed ring is about 310 pixels across. The printed bar's shoulders differ in height by about 3 pixels, the side blades' outer elbows by 15, and their slots' tips by 13. Mirror the bar's ends and the side blades, keeping the upright blade separate. Scale the curved foot's 130-pixel reach to 75.7 units. |
+| `ryo-mitsu-ken-ni-ichi-no-ji` note | 紋帳では根元が輪の内側の線につきます。ここでは標準の白を間に残します。 | The printed foot touches the ring's inner line. Here the standard white is kept between them. |
+| `ryo-mitsu-ken-ni-ichi-no-ji` source, place | 右頁一段目右から二列目「りやう三ッけんニ一の字」 | right page, first row, second column from the right: りやう三ッけんニ一の字 |
+| `ryo-mitsu-uroko` name | 竜三つ鱗 (りょうみつうろこ) | Three dragon scales |
+| `ryo-mitsu-uroko` search alias | りょう三つ鱗 | ryo mitsu uroko |
+| `ryo-mitsu-uroko` construction | 王冠のような形の、同じ鱗を三つ、三つ鱗のように積みます。下の二つは横に並べ、上の角をつき合わせます。上の一つは前に置き、その底を下の二つの角の高さにそろえます。どの鱗も定規で引きます。底は水平で、左右の辺は外へ開き、上の辺は、角から少し下がって浅いくぼみを作り、また上がって、まん中でとがります。中には白い線で、角より少し上（とがった先よりずっと下）から底までの三角形と、左右に三本ずつの短い筋を描きます。筋はどれも、底より下の一点に向かいます。前の鱗と後ろの二つの間には白い線を残します。紋帳では鱗を線だけで描いていますが、ここでは鱗を黒くぬり、印刷の線を白いすき間にしています。 | Three equal scales shaped like crowns, stacked like 三つ鱗: two side by side, their upper corners meeting, and one in front, its foot on the line of their corners. Each scale is ruled: a level foot, two sides that flare outward, and a top edge that runs from each corner down to a shallow dip and up to a point in the middle. Inside, white lines draw an upright triangle from a little above the corners, well under the point, down to the foot, and three ribs on each side, short white strokes that all point to one spot below the foot. A white line parts the front scale from the two behind. The book prints the scales in outline; here they are black and its printed lines are white gaps, as the package draws its outlined crests. |
+| `ryo-mitsu-uroko` note | 同じ形の鱗です。 | Three matching scale crowns. |
+| `ryo-mitsu-uroko` source, place | 右頁、四段目、右から一列目「りやう三ッうろこ」 | right page, fourth row, first column from the right: りやう三ッうろこ |
+| `irechigai-amaryo` name | 入れ違い雨竜 (いれちがいあまりょう) | Interlocked rain dragons |
+| `irechigai-amaryo` search alias | あまりゅう | amaryu |
+| `irechigai-amaryo` search alias | 雨龍 | amaryo |
+| `irechigai-amaryo` construction | 紋帳の図は幅約294ピクセル、高さ約229ピクセルです。左を向く頭、右に開くたてがみ、まわりの曲がった巻きを原図の位置に残します。小さな汚れを取り、原図から測った149ピクセルを94単位にします。 | The print is about 294 pixels wide by 229 high. The left-pointing head, the plume to the right and the crooked curls around the edge are kept in their individual positions. Clean ink flecks and set a 149-pixel length read from the print to 94 units. |
+| `irechigai-amaryo` note | 二匹の雨竜が入れ違いに組み合い、たてがみは右に開きます。目の点は描かず、たてがみの筋は紋帳より太くなっています。 | Two rain dragons cross, and the mane opens to the right. The eye dot is not drawn, and the mane ribs are thicker than the print's. |
+| `irechigai-amaryo` source, place | 右頁一段目右から一列目「いれちがひ雨りやう」 | right page, first row, first column from the right: いれちがひ雨りやう |
 | `mitsu-inazuma` name | 三つ稲妻 (みついなづま) | Three lightning spirals |
 | `mitsu-inazuma` construction | 正六角形を、三つの面が中心に集まる立方体の形に描きます。六角形の角は、外円の上でコンパスを12時から時計回りに進めて印をつけます。縁は、5ずつ離した二つの六角形の間の帯で、面を分ける三本の線は、中心から一つおきの角へ引きます。どの面にも、幅5の四角い渦を入れます。渦の帯は面の二つの辺に沿って走り、一つの辺から始まって三回曲がり、短いかぎ形で終わります。上の面の渦を先に作図し、あとの二つは3分の1回転と3分の2回転まわった位置に、その場で作図します。 | A regular hexagon drawn as a cube, its three faces round the middle. The hexagon's corners are marked by stepping the compass round the outer circle from the top; its rim is the band between two hexagons 5 apart, and the three edges that part the faces run from the middle to every second corner. Each face holds a square spiral, a band 5 wide whose runs lie along the face's two edges, that starts on one edge and turns in three turns to a short hook. The spiral of the top face is built in full and the other two where they stand, a third and two thirds of a turn round. |
 | `mitsu-inazuma` source, place | 左頁、三段目の右から三つめ「三ッいなづま」（寸法を測り、コンパスと定規で描いたもの） | left page, third row, third cell from the right: 三ッいなづま (measured, and drawn with compass and ruler) |
@@ -3238,9 +3275,6 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-uroko` construction | 正三角形の各辺の中点を結び、三つの角の三角形だけを描いて、中央の逆三角形は空けておきます。 | An equilateral triangle halved on each side; the three corner triangles are drawn and the middle one is left open. |
 | `mitsu-uroko` source, place | 左頁、二段目、右から二列目「三ッうろこ」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | left page, second row, second column counted from the right: 三ッうろこ (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) |
 | `mitsu-uroko` family | 北条 (ほうじょう) | Hojo (Kamakura) |
-| `ryo-mitsu-uroko` name | りょう三つ鱗 (りょうみつうろこ) | Ryō three scales |
-| `ryo-mitsu-uroko` construction | 王冠のような形の、同じ鱗を三つ、三つ鱗のように積みます。下の二つは横に並べ、上の角をつき合わせます。上の一つは前に置き、その底を下の二つの角の高さにそろえます。どの鱗も定規で引きます。底は水平で、左右の辺は外へ開き、上の辺は、角から少し下がって浅いくぼみを作り、また上がって、まん中でとがります。中には白い線で、角より少し上（とがった先よりずっと下）から底までの三角形と、左右に三本ずつの短い筋を描きます。筋はどれも、底より下の一点に向かいます。前の鱗と後ろの二つの間には白い線を残します。紋帳では鱗を線だけで描いていますが、ここでは鱗を黒くぬり、印刷の線を白いすき間にしています。 | Three equal scales shaped like crowns, stacked like 三つ鱗: two side by side, their upper corners meeting, and one in front, its foot on the line of their corners. Each scale is ruled: a level foot, two sides that flare outward, and a top edge that runs from each corner down to a shallow dip and up to a point in the middle. Inside, white lines draw an upright triangle from a little above the corners, well under the point, down to the foot, and three ribs on each side, short white strokes that all point to one spot below the foot. A white line parts the front scale from the two behind. The book prints the scales in outline; here they are black and its printed lines are white gaps, as the package draws its outlined crests. |
-| `ryo-mitsu-uroko` source, place | 右頁、四段目、右から一列目「りやう三ッうろこ」 | right page, fourth row, first column from the right: りやう三ッうろこ |
 | `maru-ni-mitsu-uroko` name | 丸に三つ鱗 (まるにみつうろこ) | Three scales in a circle |
 | `maru-ni-mitsu-uroko` construction | 直径の約10分の1の太さの輪の中に、三つ鱗を、角が輪に触れないよう少し離して収めます。 | The three scales set inside a ring of about a tenth of the diameter, the triangle's corners a finger's width off it. |
 | `maru-ni-mitsu-uroko` source, place | 左頁、三段目、右から二列目「丸に三ッ鱗」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | left page, third row, second column counted from the right: 丸に三ッ鱗 (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) |
