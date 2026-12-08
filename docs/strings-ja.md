@@ -706,6 +706,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `ume-bachi` family | 横山 (よこやま) | Yokoyama |
 | `ume-bachi` family source | 菅原（菅原氏の流れをくむ家と天満宮の信仰） — 金沢市図書館の調べ方案内が引く沼田頼輔『日本紋章学』梅の章 | Sugawara (Sugawara-descended houses and the Tenmangū tradition) — Numata, Japanese Heraldry, plum chapter, cited by Kanazawa City Library |
 | `ume-bachi` family source | 福田（源氏、系統不明）、横山（菅原氏） — 沼田頼輔『日本紋章学』298コマ | Fukuda (Genji, line not recorded) · Yokoyama (Sugawara clan) — Numata, Japanese Heraldry, frame 298 |
+| `goyo-ume` name | 五用梅 (ごよううめ) | Five-panel plum blossom |
+| `goyo-ume` construction | 丸い花びら五枚が、しべ三十本のある中央を囲みます。花びらの間にできる五つの角に、点を三つずつ置きます。 | Five round petal caps border a central field of thirty stamens. Three dots sit in each of the five corners between the caps. |
+| `goyo-ume` note | 図では花びらの角度が数度ずれています。作図では一枚を72度ずつ回し、三十本のしべを12度ずつにそろえました。 | The print's petal axes are a few degrees uneven. Turn one cap at 72° intervals and space the thirty stamens every 12°. |
+| `goyo-ume` source, place | 右頁、三段目、右から二列目「五用梅」 | right page, third row, second column from the right: 五用梅 |
 | `kage-neji-ume` name | 陰捻じ梅 (かげねじうめ) | Outlined twisting plum blossom |
 | `kage-neji-ume` construction | 丸い中心のまわりで五枚の花びらを同じ向きに回します。各花びらに二本の円弧と先の曲がった短い雄しべを置きます。 | Five open petals turn in one direction around a round heart. Two arcs and a short hooked stamen mark each petal. |
 | `kage-neji-ume` source, place | 右頁、一段目、右から四列目「かげ捻ぢむめ」 | right page, first row, fourth column from the right: かげ捻ぢむめ |

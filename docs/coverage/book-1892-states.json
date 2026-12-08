@@ -3318,7 +3318,10 @@
       ]
     },
     "25-R-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "goyo-ume"
+      ]
     },
     "25-R-3-3": {
       "status": "missing"
@@ -6826,8 +6829,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 948,
-      "missing": 275,
+      "drawn": 949,
+      "missing": 274,
       "held": 73
     },
     "frames": {
@@ -6953,8 +6956,8 @@
       },
       "25": {
         "cells": 32,
-        "drawn": 20,
-        "missing": 11,
+        "drawn": 21,
+        "missing": 10,
         "held": 1
       },
       "26": {
@@ -7315,8 +7318,8 @@
       },
       "25R": {
         "cells": 16,
-        "drawn": 6,
-        "missing": 9,
+        "drawn": 7,
+        "missing": 8,
         "held": 1
       },
       "25L": {

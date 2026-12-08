@@ -8,6 +8,7 @@ import { defineCrest, fam } from "./util.ts";
 import { wariUmebachiBuild } from "./drawn/wari-umebachi.ts";
 import { mukoUmeKuzushiBuild } from "./drawn/muko-ume-kuzushi.ts";
 import { nozokiMukoUmeBuild } from "./drawn/nozoki-muko-ume.ts";
+import { goyoUmeBuild } from "./drawn/goyo-ume.ts";
 
 export const yaeUme = defineCrest({
   id: "yae-ume",
@@ -114,6 +115,29 @@ export const nozokiMukoUme = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, first row, second column from the right: のぞきむかふ梅", ja: "右頁、一段目、右から二列目「のぞきむかふ梅」" }, read: "2026-12-09", measured: true },
   build(c) {
     nozokiMukoUmeBuild(c);
+  },
+});
+
+export const goyoUme = defineCrest({
+  id: "goyo-ume",
+  name: { en: "Five-panel plum blossom", ja: "五用梅" },
+  reading: "ごよううめ",
+  romaji: "goyō ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  construction: {
+    en: "Five round petal caps border a central field of thirty stamens. Three dots sit in each of the five corners between the caps.",
+    ja: "丸い花びら五枚が、しべ三十本のある中央を囲みます。花びらの間にできる五つの角に、点を三つずつ置きます。",
+  },
+  note: {
+    en: "The print's petal axes are a few degrees uneven. Turn one cap at 72° intervals and space the thirty stamens every 12°.",
+    ja: "図では花びらの角度が数度ずれています。作図では一枚を72度ずつ回し、三十本のしべを12度ずつにそろえました。",
+  },
+  measured: "This cell gives the petal reach of about 148 pixels and the round heart radius of about 23 pixels, adopted as 93 and 14.3 units. At .63 units per print pixel, the cap circles have radius 44 with centres 49 units out. The curved seams take their sag of 15 units from the cell, and the dot groups are centred near 36° between the neighbouring caps.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, third row, second column from the right: 五用梅", ja: "右頁、三段目、右から二列目「五用梅」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    goyoUmeBuild(c);
   },
 });
 

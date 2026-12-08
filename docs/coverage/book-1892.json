@@ -632,7 +632,7 @@
   {"frame": 25, "page": "R", "row": 2, "col": 3, "label": "□つゝみむめ", "name": null, "reading": null, "family": "梅", "labelConfidence": "unsure", "ourId": null},
   {"frame": 25, "page": "R", "row": 2, "col": 4, "label": "中かげゑびら梅", "name": "中陰箙梅", "reading": "ちゅうかげえびらうめ", "family": "梅", "labelConfidence": "likely", "ourId": "chu-kage-ebira-ume"},
   {"frame": 25, "page": "R", "row": 3, "col": 1, "label": "むかふ梅くづし", "name": "向こう梅崩し", "reading": "むこううめくずし", "family": "梅", "labelConfidence": "sure", "ourId": "muko-ume-kuzushi"},
-  {"frame": 25, "page": "R", "row": 3, "col": 2, "label": "五用梅", "name": "五用梅", "reading": "ごよううめ", "family": "梅", "labelConfidence": "likely", "ourId": null},
+  {"frame": 25, "page": "R", "row": 3, "col": 2, "label": "五用梅", "name": "五用梅", "reading": "ごよううめ", "family": "梅", "labelConfidence": "sure", "ourId": "goyo-ume"},
   {"frame": 25, "page": "R", "row": 3, "col": 3, "label": "梅えだ丸", "name": "梅枝丸", "reading": "うめえだまる", "family": "梅", "labelConfidence": "sure", "ourId": null},
   {"frame": 25, "page": "R", "row": 3, "col": 4, "label": "中かげうら梅蝶", "name": "中陰裏梅蝶", "reading": "ちゅうかげうらうめちょう", "family": "梅", "labelConfidence": "sure", "ourId": null},
   {"frame": 25, "page": "R", "row": 4, "col": 1, "label": "糸に三ッむめ", "name": "糸輪に三つ梅", "reading": "いとわにみつうめ", "family": "梅", "labelConfidence": "sure", "ourId": null},

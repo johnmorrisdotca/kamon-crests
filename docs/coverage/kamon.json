@@ -33604,6 +33604,21 @@
   "bookSpelling": "のぞきむかふ梅"
  },
  {
+  "ja": "五用梅",
+  "reading": "ごよううめ",
+  "romaji": "goyō ume",
+  "en": "Five-panel plum blossom",
+  "chapter": "plants",
+  "family": "梅",
+  "familyReading": "うめ",
+  "familyEn": "Plum",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 25, right page, row 3, column 2 (name only)"
+  ],
+  "houses": []
+ },
+ {
   "ja": "梅鶴",
   "reading": "うめづる",
   "romaji": "umezuru",

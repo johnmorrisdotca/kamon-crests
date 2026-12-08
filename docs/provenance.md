@@ -368,6 +368,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 10 guides, 6 shapes, 22 steps.
 
+## Five-panel plum blossom · 五用梅 (`goyo-ume`)
+
+Five round petal caps border a central field of thirty stamens. Three dots sit in each of the five corners between the caps.
+
+丸い花びら五枚が、しべ三十本のある中央を囲みます。花びらの間にできる五つの角に、点を三つずつ置きます。
+
+Note: The print's petal axes are a few degrees uneven. Turn one cap at 72° intervals and space the thirty stamens every 12°. (図では花びらの角度が数度ずれています。作図では一枚を72度ずつ回し、三十本のしべを12度ずつにそろえました。)
+
+Measured: This cell gives the petal reach of about 148 pixels and the round heart radius of about 23 pixels, adopted as 93 and 14.3 units. At .63 units per print pixel, the cap circles have radius 44 with centres 49 units out. The curved seams take their sag of 15 units from the cell, and the dot groups are centred near 36° between the neighbouring caps.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, third row, second column from the right: 五用梅 (右頁、三段目、右から二列目「五用梅」); public domain (保護期間満了); read 2026-12-09.
+
+85 guides, 7 shapes, 102 steps.
+
 ## Outlined twisting plum blossom · 陰捻じ梅 (`kage-neji-ume`)
 
 Five open petals turn in one direction around a round heart. Two arcs and a short hooked stamen mark each petal.
