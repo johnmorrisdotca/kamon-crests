@@ -1,6 +1,6 @@
 # The catalogue
 
-1121 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1122 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1031,6 +1031,7 @@
 | 632 | `dai-hishi` | だい菱 | Notched lozenge | hishi | form | none | diamond ×1 | 557 |
 | 907 | `i-no-ji-bishi` | イの字菱 | Lozenge of the character イ | hishi | form | none | diamond ×1 | 1098 |
 | 789 | `kage-matsukawa-bishi` | 陰松皮菱 | Pine-bark lozenge in outline | hishi | form | none | diamond ×1 | 476 |
+| 1124 | `sandan-matsukawa-bishi` | 三段松皮菱 | Three-tier pine-bark lozenge | hishi | form | none | diamond ×1 | 269 |
 | 99 | `matsukawa-bishi` | 松皮菱 | Pine-bark lozenge | hishi | form | none | diamond ×3 | 302 |
 | 1123 | `mitsu-matsukawa-bishi-solid` | 三つ松皮菱（立体） | Three pine-bark lozenges in a cube | hishi | count | none | diamond ×3 | 534 |
 | 790 | `uke-bishi` | うけ菱 | Lozenge in four hooks | hishi | count | none | diamond ×4 | 562 |

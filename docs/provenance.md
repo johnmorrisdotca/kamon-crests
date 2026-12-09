@@ -12751,6 +12751,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 27 guides, 1 shapes, 32 steps.
 
+## Three-tier pine-bark lozenge · 三段松皮菱 (`sandan-matsukawa-bishi`)
+
+A lozenge opens into three levels of corners on either side of its centre. The steps and the four principal points come from intersecting ruled lines.
+
+菱の中心から両側へ開き、左右の角を三段にします。段と主な四つの先は、直線の交点で決めます。
+
+Note: The working name describes the stepped outline, and part of the printed caption remains unread. Match the opposite steps across both axes. (名は三段の輪郭を表した仮のもので、紋帳の名には読めない字が残ります。段は縦横の中心線でそろえます。)
+
+Measured: The print spans roughly 300 by 270 pixels, with two shoulder notches between each of the four principal points. Use a 188 by 170-unit lozenge, and average the opposite corners and shoulders about the two axes.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, second row, second column from the right: □石ひし (右頁、二段目、右から二列目「□石ひし」); public domain (保護期間満了); read 2026-12-09.
+
+21 guides, 1 shapes, 26 steps.
+
 ## Pine-bark lozenge · 松皮菱 (`matsukawa-bishi`)
 
 Three lozenges stood one on another, the middle one the largest, so that the two sides step in where they meet. The middle lozenge's corners are 1 to the left and right of the centre and 0.61 above and below it; the other two have their centres 0.44 above and below the centre, and their corners 0.53 to the left and right and 0.36 above and below their own centres.

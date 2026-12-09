@@ -1204,7 +1204,7 @@
   {"frame": 43, "page": "R", "row": 1, "col": 3, "label": "糸ワニ三ッ□ひし", "name": null, "reading": null, "family": "菱", "labelConfidence": "unsure", "ourId": "itowa-ni-mitsu-sangai-bishi"},
   {"frame": 43, "page": "R", "row": 1, "col": 4, "label": "五ッひし", "name": "五つ菱", "reading": "いつつびし", "family": "菱", "labelConfidence": "sure", "ourId": "itsutsu-bishi"},
   {"frame": 43, "page": "R", "row": 2, "col": 1, "label": "□立ゑぼし", "name": null, "reading": null, "family": "烏帽子", "labelConfidence": "unsure", "ourId": null},
-  {"frame": 43, "page": "R", "row": 2, "col": 2, "label": "□石ひし", "name": null, "reading": null, "family": "菱", "labelConfidence": "unsure", "ourId": null},
+  {"frame": 43, "page": "R", "row": 2, "col": 2, "label": "□石ひし", "name": null, "reading": null, "family": "菱", "labelConfidence": "unsure", "ourId": "sandan-matsukawa-bishi"},
   {"frame": 43, "page": "R", "row": 2, "col": 3, "label": "かげ松川ひし", "name": "陰松川菱", "reading": "かげまつかわびし", "family": "菱", "labelConfidence": "sure", "ourId": "kage-matsukawa-bishi"},
   {"frame": 43, "page": "R", "row": 2, "col": 4, "label": "五ッききやう組", "name": "五つ桔梗組み", "reading": "いつつききょうぐみ", "family": "桔梗", "labelConfidence": "sure", "ourId": "itsutsu-kikyo-gumi"},
   {"frame": 43, "page": "R", "row": 3, "col": 1, "label": "伊勢えび", "name": "伊勢海老", "reading": "いせえび", "family": "海老", "labelConfidence": "sure", "ourId": "ise-ebi"},

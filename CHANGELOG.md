@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **三段松皮菱 (`sandan-matsukawa-bishi`).** A stepped lozenge from the distinct frame 43 cell in the 1892 crest book. 1892年の紋帳の43コマから、角が三段の菱を描きました。
+
 - **三つ松皮菱（立体） (`mitsu-matsukawa-bishi-solid`).** Three stepped lozenges folded round a cube, from frame 43 of the 1892 crest book. 1892年の紋帳の43コマから、立方体に見える三つ松皮菱を描きました。
 
 - **抱き橘 (`daki-tachibana`).** Two fruits between embracing leaves from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、抱き合う葉の間に実が二つ付く橘を描きました。
