@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **離れ三つ巴 (`hanare-mitsu-domoe`).** Three separated round tomoe from its own frame 11 cell in the 1892 crest book. 1892年の紋帳の11コマの図から、離れ三つ巴を描きました。
+
 - **組み巴 (`kumi-tomoe`).** Interlaced tomoe from its own frame 11 cell in the 1892 crest book. 1892年の紋帳の11コマの図から、組み巴を描きました。
 
 - **子持ち三つ巴 (`komochi-mitsu-domoe`).** Three tomoe with children from its own frame 11 cell in the 1892 crest book. 1892年の紋帳の11コマの図から、子持ち三つ巴を描きました。

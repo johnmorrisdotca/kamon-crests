@@ -12237,6 +12237,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 17 guides, 3 shapes, 49 steps.
 
+## Three separated round tomoe · 離れ三つ巴 (`hanare-mitsu-domoe`)
+
+Three round lobes stand in a triangle. Each circle has a curled paper cut that opens at its edge.
+
+丸い巴を三角に並べます。一つずつ、縁から巻いた白い切れ込みを入れます。
+
+Note: The working name describes the three separate tomoe, and the printed name is partly unread. Repeat the round unit by equal thirds. (名は三つ離れた巴を表した仮のもので、紋帳の名には読めない字が残ります。一つの丸を120度ずつ回します。)
+
+Measured: The three printed discs measure roughly 140–145 pixels across. Use circles of radius 44 on a radius of 51.5, and take the open white curl from the upper printed disc.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, first row, fourth column from the right: たち□ともゑ (右頁、一段目、右から四列目「たち□ともゑ」); public domain (保護期間満了); read 2026-12-09.
+
+9 guides, 3 shapes, 23 steps.
+
 ## Three tomoe with children · 子持ち三つ巴 (`komochi-mitsu-domoe`)
 
 Three wide curling heads each cradle a small second comma. The broad parents and their slender children turn together.

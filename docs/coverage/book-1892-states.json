@@ -920,7 +920,10 @@
       ]
     },
     "11-R-1-4": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "hanare-mitsu-domoe"
+      ]
     },
     "11-R-2-1": {
       "status": "drawn",
@@ -6976,9 +6979,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 998,
+      "drawn": 999,
       "missing": 233,
-      "held": 65
+      "held": 64
     },
     "frames": {
       "5": {
@@ -7019,9 +7022,9 @@
       },
       "11": {
         "cells": 32,
-        "drawn": 25,
+        "drawn": 26,
         "missing": 1,
-        "held": 6
+        "held": 5
       },
       "12": {
         "cells": 32,
@@ -7297,9 +7300,9 @@
       },
       "11R": {
         "cells": 16,
-        "drawn": 14,
+        "drawn": 15,
         "missing": 1,
-        "held": 1
+        "held": 0
       },
       "11L": {
         "cells": 16,
