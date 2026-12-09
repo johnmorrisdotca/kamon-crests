@@ -3402,7 +3402,10 @@
       ]
     },
     "25-R-2-3": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "tsutsumi-ume"
+      ]
     },
     "25-R-2-4": {
       "status": "drawn",
@@ -7006,9 +7009,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1008,
+      "drawn": 1009,
       "missing": 228,
-      "held": 60
+      "held": 59
     },
     "frames": {
       "5": {
@@ -7133,9 +7136,9 @@
       },
       "25": {
         "cells": 32,
-        "drawn": 29,
+        "drawn": 30,
         "missing": 2,
-        "held": 1
+        "held": 0
       },
       "26": {
         "cells": 32,
@@ -7495,9 +7498,9 @@
       },
       "25R": {
         "cells": 16,
-        "drawn": 15,
+        "drawn": 16,
         "missing": 0,
-        "held": 1
+        "held": 0
       },
       "25L": {
         "cells": 16,

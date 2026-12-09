@@ -1062,6 +1062,7 @@
   "tsuru-suzume": [{"revision":1,"version":"0.30.0","hash":"f36673e6e3eec7c6"}],
   "tsuta": [{"revision":1,"version":"0.15.0","hash":"ccf6d6e933213615"}],
   "tsuta-bishi": [{"revision":1,"version":"1.17.0","hash":"6f6bfca6b47db6b6"}],
+  "tsutsumi-ume": [{"revision":1,"version":"next","hash":"9bc5d31968e021be"}],
   "tsuyo-itowa-tosa-gashiwa": [{"revision":1,"version":"1.17.0","hash":"82542710c5d669d0"}],
   "tsuzumi": [{"revision":1,"version":"0.31.0","hash":"e431d059d9b3040f"}],
   "uchida-kutsuwa": [{"revision":1,"version":"0.31.0","hash":"5a694786bd243188"}],
