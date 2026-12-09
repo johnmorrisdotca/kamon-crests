@@ -479,7 +479,7 @@
   {"frame": 20, "page": "R", "row": 4, "col": 2, "label": "むすび四ッ目", "name": "結び四つ目", "reading": "むすびよつめ", "family": "目結", "labelConfidence": "sure", "ourId": "musubi-yotsume"},
   {"frame": 20, "page": "R", "row": 4, "col": 3, "label": "五ッ目", "name": "五つ目", "reading": "いつつめ", "family": "目結", "labelConfidence": "sure", "ourId": "itsutsume"},
   {"frame": 20, "page": "R", "row": 4, "col": 4, "label": "光林橘", "name": "光琳橘", "reading": "こうりんたちばな", "family": "橘", "labelConfidence": "sure", "ourId": "korin-tachibana"},
-  {"frame": 20, "page": "L", "row": 1, "col": 1, "label": "花たちばな", "name": "花橘", "reading": "はなたちばな", "family": "橘", "labelConfidence": "sure", "ourId": null},
+  {"frame": 20, "page": "L", "row": 1, "col": 1, "label": "花たちばな", "name": "花橘", "reading": "はなたちばな", "family": "橘", "labelConfidence": "sure", "ourId": "hana-tachibana"},
   {"frame": 20, "page": "L", "row": 1, "col": 2, "label": "三ッ橘くづし", "name": "三つ橘崩し", "reading": "みつたちばなくずし", "family": "橘", "labelConfidence": "sure", "ourId": null},
   {"frame": 20, "page": "L", "row": 1, "col": 3, "label": "八重向ふ立ばな", "name": "八重向こう橘", "reading": "やえむこうたちばな", "family": "橘", "labelConfidence": "sure", "ourId": "yae-muko-tachibana"},
   {"frame": 20, "page": "L", "row": 1, "col": 4, "label": "彦根橘", "name": "彦根橘", "reading": "ひこねたちばな", "family": "橘", "labelConfidence": "sure", "ourId": "hikone-tachibana"},
