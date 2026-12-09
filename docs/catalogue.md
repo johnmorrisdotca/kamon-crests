@@ -1,6 +1,6 @@
 # The catalogue
 
-1125 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1126 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -428,6 +428,7 @@
 | 390 | `hanadaki-myoga` | 花抱き茗荷 | Two flowering ginger shoots | myoga | form | none | ginger ×2 | 4120 |
 | 137 | `maru-ni-daki-myoga` *variant* | 丸に抱き茗荷 | Embracing myoga in a circle | myoga | frame | ring-medium | ginger ×2 | 4970 |
 | 1126 | `chigai-myoga` | 違い茗荷 | Crossed myoga | myoga | arrangement | none | ginger ×2 | 8416 |
+| 1128 | `musubi-mitsu-myoga` | 結び三つ茗荷 | Knotted three myoga | myoga | arrangement | none | ginger ×3 | 13388 |
 | 1127 | `myoga-tomoe` | 茗荷巴 | Myoga whirl | myoga | arrangement | none | ginger ×3 | 17125 |
 | 1125 | `inagaki-myoga` | 稲垣茗荷 | Inagaki myoga | myoga | house | ring-thin | ginger ×2 | 4853 |
 | 153 | `mokko` | 木瓜 | Quince blossom | mokko | base | none | quince-lobes ×4, karahana ×1 | 3071 |

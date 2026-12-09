@@ -6262,7 +6262,10 @@
       ]
     },
     "42-R-1-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "musubi-mitsu-myoga"
+      ]
     },
     "42-R-2-1": {
       "status": "drawn",
@@ -6949,8 +6952,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 989,
-      "missing": 242,
+      "drawn": 990,
+      "missing": 241,
       "held": 65
     },
     "frames": {
@@ -7178,8 +7181,8 @@
       },
       "42": {
         "cells": 32,
-        "drawn": 18,
-        "missing": 10,
+        "drawn": 19,
+        "missing": 9,
         "held": 4
       },
       "43": {
@@ -7642,8 +7645,8 @@
       },
       "42R": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 7,
+        "drawn": 10,
+        "missing": 6,
         "held": 0
       },
       "42L": {

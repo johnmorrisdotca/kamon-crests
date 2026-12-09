@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **結び三つ茗荷 (`musubi-mitsu-myoga`).** Knotted three myoga from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、結び三つ茗荷を描きました。
+
 - **茗荷巴 (`myoga-tomoe`).** Myoga whirl from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、茗荷巴を描きました。
 
 - **違い茗荷 (`chigai-myoga`).** Crossed myoga from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、違い茗荷を描きました。

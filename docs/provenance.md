@@ -5310,6 +5310,20 @@ Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest boo
 
 1 guides, 1 shapes, 6 steps.
 
+## Knotted three myoga · 結び三つ茗荷 (`musubi-mitsu-myoga`)
+
+Three broad curling shoots turn toward a small open middle. Smaller pointed scales crowd between and behind them.
+
+幅広く曲がった茗荷を三つ置き、小さくあいた中心を囲みます。その間と後ろに小さなとがった葉を詰めます。
+
+Note: Use equal thirds for the three curling shoots. The small openings between their ends stay white. (三つの茗荷を120度ずつ回します。曲がった先の間にできる小さなすき間は白く残します。)
+
+Measured: The lower repeat reaches about 145 print pixels from the central opening. The upright group is made of two curled branches with white veins and a fringed crown. The shapes from the lower sector repeat at 120° intervals.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, right page, first row, fourth column from the right: むすび三ッめうが (右頁、一段目、右から四列目「むすび三ッめうが」); public domain (保護期間満了); read 2026-12-09.
+
+4 guides, 3 shapes, 13 steps.
+
 ## Myoga whirl · 茗荷巴 (`myoga-tomoe`)
 
 Three curling shoots form a round whirl. Pointed scales fill the spaces between their rounded inner ends.

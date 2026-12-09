@@ -2253,6 +2253,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chigai-myoga` construction | とがった葉が扇状に広がる下で、茗荷が交わります。手前は曲がった茎がつながり、奥の茎は白い切れ目の下に続きます。 | The shoots cross beneath the fan of pointed scales. The front shoot keeps the uninterrupted curve and the rear shoot resumes below the cut. |
 | `chigai-myoga` note | 二つの曲がった足と重なりは紋帳に従います。版の小さな汚れを取り除きました。 | The two curled feet and their overlap follow the cell. Small woodblock flecks are cleared. |
 | `chigai-myoga` source, place | 右頁、三段目、右から四列目「違ひめうが」 | right page, third row, fourth column from the right: 違ひめうが |
+| `musubi-mitsu-myoga` name | 結び三つ茗荷 (むすびみつみょうが) | Knotted three myoga |
+| `musubi-mitsu-myoga` construction | 幅広く曲がった茗荷を三つ置き、小さくあいた中心を囲みます。その間と後ろに小さなとがった葉を詰めます。 | Three broad curling shoots turn toward a small open middle. Smaller pointed scales crowd between and behind them. |
+| `musubi-mitsu-myoga` note | 三つの茗荷を120度ずつ回します。曲がった先の間にできる小さなすき間は白く残します。 | Use equal thirds for the three curling shoots. The small openings between their ends stay white. |
+| `musubi-mitsu-myoga` source, place | 右頁、一段目、右から四列目「むすび三ッめうが」 | right page, first row, fourth column from the right: むすび三ッめうが |
 | `myoga-tomoe` name | 茗荷巴 (みょうがどもえ) | Myoga whirl |
 | `myoga-tomoe` construction | 曲がった茗荷を三つ回して丸い巴を作ります。丸い先の間にはとがった葉が並びます。 | Three curling shoots form a round whirl. Pointed scales fill the spaces between their rounded inner ends. |
 | `myoga-tomoe` note | 一つの部分を120度ずつ回し、葉の細い白を残します。三つの部品が合う外側の曲線を整えました。 | Turn one sector by equal thirds and keep its fine white veins. Smooth the outer curve where the three places meet. |
