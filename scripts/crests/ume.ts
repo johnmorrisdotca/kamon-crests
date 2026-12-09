@@ -4,6 +4,7 @@ import { kenUmebachiBuild } from "./drawn/ken-umebachi.ts";
 import { yokomiUmeBuild } from "./drawn/yokomi-ume.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { yaeUmeBuild, utenaPlumBuild, nozokiPlumBuild, nejiPlumBuild, yaeMukoUmeBuild, mitsumoriUmeBuild, mitsuYoseUraUmeBuild, kageNejiUmeBuild, chuKageEbiraUmeBuild } from "./drawn/ume.ts";
+import { tsutsumiUmeBuild } from "./traced/tsutsumi-ume.ts";
 import { defineCrest, fam } from "./util.ts";
 import { wariUmebachiBuild } from "./drawn/wari-umebachi.ts";
 import { mukoUmeKuzushiBuild } from "./drawn/muko-ume-kuzushi.ts";
@@ -623,4 +624,26 @@ export const maruNiKenUmebachi = defineCrest({
     c.zoom((inner - RING_GAP) / R);
     kenUmebachiBuild(c);
   },
+});
+
+export const tsutsumiUme = defineCrest({
+  id: "tsutsumi-ume",
+  name: { en: "Plum blossoms with folded wrapping", ja: "包み梅" },
+  reading: "つつみうめ",
+  romaji: "tsutsumi ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 6, arrangement: "rows" }, { motif: "folded-letter", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["folded paper and plum", "□つゝみむめ"],
+  construction: {
+    en: "Rule the slanted wrapping and its folds, leaving breaks at the branches and flowers. Set out six side-view flowers and two buds. Leave a little paper between overlapping petals and between the stamens in their cups.",
+    ja: "斜めの包みとその折り目を定規で引き、枝や花が前に来るところで線を止めます。横見の花六つと蕾二つを置き、重なる花びらと花の中の雄しべの間に白を残します。",
+  },
+  note: {
+    en: "The caption is partly legible and the catalogue title describes the wrapping. The ruled folds stay in outline as a foil to the inked flowers. The smallest stamen marks in the print are combined into visible gaps.",
+    ja: "銘には判読しきれない箇所があるため、包みを手がかりに名を付けました。包みの折り目は輪郭線で引き、墨で塗った梅の花を引き立てます。原図の細かな雄しべは見える太さの白い切れ目にまとめました。",
+  },
+  measured: "Frame 25 R2 C3 supplies the four wrapping corners, the directions and stops of the folds, the six unequal flower silhouettes, two buds, and the branch crossings. The crop runs about 316 pixels high from the upper flower to the lower corner. The drawing takes 0.56 crest units per crop pixel and makes the ruled paper edges 4.8 crop pixels wide. The paper edges were measured and ruled, and the organic shapes were redrawn from the print.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, second row, third column from the right: □つゝみむめ", ja: "右頁、二段目、右から三列目「□つゝみむめ」" }, read: "2026-12-09", vectorised: true },
+  build: tsutsumiUmeBuild,
 });

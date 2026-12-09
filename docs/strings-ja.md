@@ -823,6 +823,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `youken-umebachi` construction | 小さな丸い中心のまわりに、円の花びらを五枚置き、それぞれの手前に短い柄を引きます。柄と柄の間には短い剣を一つずつ置きます。 | Five circular petals have short ruled stalks beside a small central disc. Five short swords alternate with the stalks, within the spaces between the petal circles. |
 | `youken-umebachi` note | 円の花びらを72度ずつ回して置きます。剣は先を短くとがらせ、柄の両端には細い白を残します。 | Set the petal circles at 72° intervals. Give the swords their short points and keep white lines at the ends of the stalks. |
 | `youken-umebachi` source, place | 左頁、三段目、右から一列目「やうけんむめばち」 | left page, third row, first column from the right: やうけんむめばち |
+| `tsutsumi-ume` name | 包み梅 (つつみうめ) | Plum blossoms with folded wrapping |
+| `tsutsumi-ume` construction | 斜めの包みとその折り目を定規で引き、枝や花が前に来るところで線を止めます。横見の花六つと蕾二つを置き、重なる花びらと花の中の雄しべの間に白を残します。 | Rule the slanted wrapping and its folds, leaving breaks at the branches and flowers. Set out six side-view flowers and two buds. Leave a little paper between overlapping petals and between the stamens in their cups. |
+| `tsutsumi-ume` note | 銘には判読しきれない箇所があるため、包みを手がかりに名を付けました。包みの折り目は輪郭線で引き、墨で塗った梅の花を引き立てます。原図の細かな雄しべは見える太さの白い切れ目にまとめました。 | The caption is partly legible and the catalogue title describes the wrapping. The ruled folds stay in outline as a foil to the inked flowers. The smallest stamen marks in the print are combined into visible gaps. |
+| `tsutsumi-ume` source, place | 右頁、二段目、右から三列目「□つゝみむめ」 | right page, second row, third column from the right: □つゝみむめ |
 | `kaga-umebachi` name | 加賀梅鉢 (かがうめばち) | Kaga plum bowl |
 | `kaga-umebachi` construction | 同じ大きさの円を五つ、中心のまわりの円の上に並べます。中央に円を置き、そのまわりに、外へ向かって広がる短い台形を十個並べます。そのうち、花びらの間に向く五つは、ほかの五つより長くします。 | Five equal discs on a circle round the centre, and in the middle a disc with ten short blocks round it that widen outwards, the five that point between the petals the longer. |
 | `kaga-umebachi` source, place | 左頁、二段目、右から二列目「加賀むめばち」 | left page, second row, second column from the right: 加賀むめばち |
