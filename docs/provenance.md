@@ -3611,13 +3611,13 @@ Three fruits face inwards around a round centre. The pointed outer leaves and th
 
 三つの実が丸い中心を向きます。外側のとがった葉と内側の細い葉を、実の両側に置きます。
 
-Note: Turn the upright fruit and its leaves by 120° each time. Narrow white cuts separate the leaves and fruit. (上の実と葉を120度ずつ回します。実と葉の境を細く白く抜きます。)
+Note: Repeat the upright fruit and leaf divisions in exact thirds. Keep the curved seams around the round hub and bring the paired leaf cuts to the outer tips. (上の実と葉の分かれ目を120度ずつ回します。丸い中心のまわりは曲がった境を残し、葉の切れ込みを外の先まで通します。)
 
 Measured: The fruit is about 137 pixels across in the upright place, and the round hub is about 43 pixels across. Use a 26-unit hub and three 120° turns. Mirror the upright fruit and its leaves after cleaning the woodblock breaks.
 
 Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, first row, second column from the right: 三ッ橘くづし (左頁、一段目、右から二列目「三ッ橘くづし」); public domain (保護期間満了); read 2026-12-09.
 
-5 guides, 7 shapes, 17 steps.
+6 guides, 1 shapes, 13 steps.
 
 ## Hexagonal tachibana · 六角橘 (`rokkaku-tachibana`)
 

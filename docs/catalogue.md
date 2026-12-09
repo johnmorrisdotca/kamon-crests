@@ -292,7 +292,7 @@
 | 418 | `tachibana-kuzushi` | 橘崩し | Stylized tachibana | tachibana | form | none | tachibana ×1 | 2606 |
 | 1121 | `ura-tachibana` | 裏橘 | Reverse tachibana | tachibana | form | none | tachibana ×1 | 913 |
 | 933 | `yae-muko-tachibana` | 八重向こう橘 | Double tachibana from the front | tachibana | form | none | tachibana ×1 | 1560 |
-| 1116 | `mitsu-tachibana-kuzushi` | 三つ橘崩し | Three stylized tachibana | tachibana | count | none | tachibana ×3 | 6780 |
+| 1116 | `mitsu-tachibana-kuzushi` | 三つ橘崩し | Three stylized tachibana | tachibana | count | none | tachibana ×3 | 6025 |
 | 1120 | `rokkaku-tachibana` | 六角橘 | Hexagonal tachibana | tachibana | count | none | tachibana ×3 | 6170 |
 | 26 | `maru-ni-tachibana` | 丸に橘 | Tachibana orange in a circle | tachibana | frame | ring-medium | tachibana ×1 | 2510 |
 | 419 | `itowa-ni-tachibana` | 糸輪に橘 | Tachibana in a thin ring | tachibana | arrangement | ring-thread | tachibana ×1 | 2811 |

@@ -1730,7 +1730,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yae-muko-tachibana` source, place | 左頁、一段目、右から三列目「八重向ふ立ばな」 | left page, first row, third column from the right: 八重向ふ立ばな |
 | `mitsu-tachibana-kuzushi` name | 三つ橘崩し (みつたちばなくずし) | Three stylized tachibana |
 | `mitsu-tachibana-kuzushi` construction | 三つの実が丸い中心を向きます。外側のとがった葉と内側の細い葉を、実の両側に置きます。 | Three fruits face inwards around a round centre. The pointed outer leaves and the slimmer inner leaves follow the fruit they flank. |
-| `mitsu-tachibana-kuzushi` note | 上の実と葉を120度ずつ回します。実と葉の境を細く白く抜きます。 | Turn the upright fruit and its leaves by 120° each time. Narrow white cuts separate the leaves and fruit. |
+| `mitsu-tachibana-kuzushi` note | 上の実と葉の分かれ目を120度ずつ回します。丸い中心のまわりは曲がった境を残し、葉の切れ込みを外の先まで通します。 | Repeat the upright fruit and leaf divisions in exact thirds. Keep the curved seams around the round hub and bring the paired leaf cuts to the outer tips. |
 | `mitsu-tachibana-kuzushi` source, place | 左頁、一段目、右から二列目「三ッ橘くづし」 | left page, first row, second column from the right: 三ッ橘くづし |
 | `rokkaku-tachibana` name | 六角橘 (ろっかくたちばな) | Hexagonal tachibana |
 | `rokkaku-tachibana` construction | 外を向く実三つを六角形の角一つおきに置きます。実の間をとがった葉で分け、中心は小さく白く残します。 | Three outward-facing fruits fill alternating corners of a hexagon. Pointed leaves divide the spaces between them, around a small central opening. |
