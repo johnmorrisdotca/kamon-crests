@@ -6256,7 +6256,10 @@
       ]
     },
     "42-R-1-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "myoga-tomoe"
+      ]
     },
     "42-R-1-4": {
       "status": "missing"
@@ -6946,8 +6949,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 988,
-      "missing": 243,
+      "drawn": 989,
+      "missing": 242,
       "held": 65
     },
     "frames": {
@@ -7175,8 +7178,8 @@
       },
       "42": {
         "cells": 32,
-        "drawn": 17,
-        "missing": 11,
+        "drawn": 18,
+        "missing": 10,
         "held": 4
       },
       "43": {
@@ -7639,8 +7642,8 @@
       },
       "42R": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 8,
+        "drawn": 9,
+        "missing": 7,
         "held": 0
       },
       "42L": {

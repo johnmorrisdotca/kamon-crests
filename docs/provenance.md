@@ -5310,6 +5310,20 @@ Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest boo
 
 1 guides, 1 shapes, 6 steps.
 
+## Myoga whirl · 茗荷巴 (`myoga-tomoe`)
+
+Three curling shoots form a round whirl. Pointed scales fill the spaces between their rounded inner ends.
+
+曲がった茗荷を三つ回して丸い巴を作ります。丸い先の間にはとがった葉が並びます。
+
+Note: Turn one sector by equal thirds and keep its fine white veins. Smooth the outer curve where the three places meet. (一つの部分を120度ずつ回し、葉の細い白を残します。三つの部品が合う外側の曲線を整えました。)
+
+Measured: The book gives a roughly 300-pixel circle, three curling ends and nested pointed scales. Use one 120° sector of the print after clearing the page rules and use exact turns for the other two. The continuous printed edge is drawn at radii 95 and 91.5, close to the bract tips.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, right page, first row, third column from the right: 茗荷ともゑ (右頁、一段目、右から三列目「茗荷ともゑ」); public domain (保護期間満了); read 2026-12-09.
+
+6 guides, 4 shapes, 19 steps.
+
 ## Inagaki myoga · 稲垣茗荷 (`inagaki-myoga`)
 
 Two flowering myoga shoots face each other within a thin circle. Each has a curved foot and a crown of three flowers on forked stems.

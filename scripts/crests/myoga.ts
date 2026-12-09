@@ -2,6 +2,7 @@ import { hanadakiMyogaBuild } from "./drawn/myoga.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { inagakiMyogaBuild } from "./traced/inagaki-myoga.ts";
 import { chigaiMyogaBuild } from "./traced/chigai-myoga.ts";
+import { myogaTomoeBuild } from "./traced/myoga-tomoe.ts";
 import { defineCrest } from "./util.ts";
 
 export const hanadakiMyoga = defineCrest({
@@ -63,4 +64,26 @@ export const chigaiMyoga = defineCrest({
   measured: "The print is approximately 300 pixels across its spreading crown and 225 pixels from the upper bract to the lowest foot. The separately outlined ends and the crossing remain in their printed positions.",
   source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "right page, third row, fourth column from the right: 違ひめうが", ja: "右頁、三段目、右から四列目「違ひめうが」" }, read: "2026-12-09", vectorised: true },
   build: chigaiMyogaBuild,
+});
+
+export const myogaTomoe = defineCrest({
+  id: "myoga-tomoe",
+  name: { en: "Myoga whirl", ja: "茗荷巴" },
+  reading: "みょうがどもえ",
+  romaji: "myōga domoe",
+  frame: "none",
+  motifs: [{ motif: "ginger", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["茗荷ともゑ"],
+  construction: {
+    en: "Three curling shoots form a round whirl. Pointed scales fill the spaces between their rounded inner ends.",
+    ja: "曲がった茗荷を三つ回して丸い巴を作ります。丸い先の間にはとがった葉が並びます。",
+  },
+  note: {
+    en: "Turn one sector by equal thirds and keep its fine white veins. Smooth the outer curve where the three places meet.",
+    ja: "一つの部分を120度ずつ回し、葉の細い白を残します。三つの部品が合う外側の曲線を整えました。",
+  },
+  measured: "The book gives a roughly 300-pixel circle, three curling ends and nested pointed scales. Use one 120° sector of the print after clearing the page rules and use exact turns for the other two. The continuous printed edge is drawn at radii 95 and 91.5, close to the bract tips.",
+  source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "right page, first row, third column from the right: 茗荷ともゑ", ja: "右頁、一段目、右から三列目「茗荷ともゑ」" }, read: "2026-12-09", vectorised: true },
+  build: myogaTomoeBuild,
 });
