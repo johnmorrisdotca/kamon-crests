@@ -58,7 +58,8 @@ test("opens the Search page from the top of the demo, groups what it finds with 
   await expect(page.locator("#search-results > .search-group")).toHaveCount(groups - 1);
   await page.locator('#search-results [data-group="crests"] .search-tile').first().click();
   await expect(page.getByTestId("detail")).toBeVisible();
-  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(page.viewportSize().width);
+  // the window slides in: the page is no wider once it has settled
+  await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(page.viewportSize().width);
 });
 
 test("starts the Search page with examples to try, and says everything on it in Japanese", async ({ page }) => {

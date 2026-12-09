@@ -154,6 +154,8 @@ test("lays a long family out as a grid inside the card, the current one in view,
   expect(current.x + current.width).toBeLessThanOrEqual(box.x + box.width + 1);
   // A focused tile's whole name is said on the line under the grid, which covers nothing; leaving it says what a press does.
   const other = family.find((record) => record.id !== "yae-muko-ume");
+  // the pointer rests where the tab was pressed, which may be over a tile: a hovered tile says its name too
+  await page.mouse.move(1, 1);
   await page.getByTestId(`variant-${other.id}`).focus();
   await expect(page.getByTestId("variants-name")).toHaveText(other.name.en);
   await page.getByTestId(`variant-${other.id}`).blur();
