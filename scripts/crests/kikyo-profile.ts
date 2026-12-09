@@ -8,6 +8,7 @@ import { hirakisakiKikyoBuild } from "./drawn/hirakisaki-kikyo.ts";
 import { yokomiHanaKikyoBuild } from "./traced/yokomi-hana-kikyo.ts";
 import { kakuKobanaKikyoBuild } from "./traced/kaku-kobana-kikyo.ts";
 import { kasaneTachiKikyoBuild } from "./traced/kasane-tachi-kikyo.ts";
+import { tachiHanaKikyoBuild } from "./traced/tachi-hana-kikyo.ts";
 import { defineCrest } from "./util.ts";
 
 export const maruNiHitotsuKikyo = defineCrest({
@@ -214,4 +215,26 @@ export const kasaneTachiKikyo = defineCrest({
   measured: "The flower crown rises about 300 pixels above the paired feet in its own frame 41 cell. Keep the fine printed ribs and mirror the left outline along the upright axis.",
   source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, third row, third column from the right: □しまききやう", ja: "右頁、三段目、右から三列目「□しまききやう」" }, read: "2026-12-09", vectorised: true },
   build: kasaneTachiKikyoBuild,
+});
+
+export const tachiHanaKikyo = defineCrest({
+  id: "tachi-hana-kikyo",
+  name: { en: "Standing balloon flowers", ja: "立ち花桔梗" },
+  reading: "たちはなききょう",
+  romaji: "tachi hana kikyō",
+  frame: "none",
+  motifs: [{ motif: "bellflower", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["立花ききやう"],
+  construction: {
+    en: "Two open flowers flank a crown of layered petals. Their stamens fan outward and the lower lobes curve into two round feet.",
+    ja: "重なる花びらの左右に二輪が開きます。おしべは扇状に広がり、下の葉は曲がって丸い足になります。",
+  },
+  note: {
+    en: "Reflect the flowers and their fan-shaped cuts. Keep the thin opening down the upright centre.",
+    ja: "花と扇状の切れ込みを左右でそろえます。中心を通る細いあきを残します。",
+  },
+  measured: "The cell shows two open cups and a layered upright centre. Trace the left cup, its leaf, and the curled foot. Reflect the half, maintaining the layer breaks and the white fans.",
+  source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, fourth row, third column from the right: 立花ききやう", ja: "右頁、四段目、右から三列目「立花ききやう」" }, read: "2026-12-09", vectorised: true },
+  build: tachiHanaKikyoBuild,
 });

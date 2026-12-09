@@ -1149,7 +1149,7 @@
   {"frame": 41, "page": "R", "row": 3, "col": 4, "label": "ちがひききやう", "name": "違い桔梗", "reading": "ちがいききょう", "family": "桔梗", "labelConfidence": "sure", "ourId": "chigai-kikyo"},
   {"frame": 41, "page": "R", "row": 4, "col": 1, "label": "うねりきつかう", "name": "うねり亀甲", "reading": "うねりきっこう", "family": "亀甲", "labelConfidence": "likely", "ourId": null},
   {"frame": 41, "page": "R", "row": 4, "col": 2, "label": "おれの三ッ組きつかう", "name": "折れの三つ組亀甲", "reading": "おれのみつくみきっこう", "family": "亀甲", "labelConfidence": "likely", "ourId": null},
-  {"frame": 41, "page": "R", "row": 4, "col": 3, "label": "立花ききやう", "name": "立ち花桔梗", "reading": "たちはなききょう", "family": "桔梗", "labelConfidence": "likely", "ourId": null},
+  {"frame": 41, "page": "R", "row": 4, "col": 3, "label": "立花ききやう", "name": "立ち花桔梗", "reading": "たちはなききょう", "family": "桔梗", "labelConfidence": "likely", "ourId": "tachi-hana-kikyo"},
   {"frame": 41, "page": "R", "row": 4, "col": 4, "label": "ゆきワ", "name": "雪輪", "reading": "ゆきわ", "family": "雪輪", "labelConfidence": "sure", "ourId": null},
   {"frame": 41, "page": "L", "row": 1, "col": 1, "label": "石持ゆきわ", "name": "石持ち雪輪", "reading": "こくもちゆきわ", "family": "雪輪", "labelConfidence": "sure", "ourId": "kokumochi-yukiwa"},
   {"frame": 41, "page": "L", "row": 1, "col": 2, "label": "山谷のゆきわ", "name": "山谷の雪輪", "reading": "やまたにのゆきわ", "family": "雪輪", "labelConfidence": "sure", "ourId": null},

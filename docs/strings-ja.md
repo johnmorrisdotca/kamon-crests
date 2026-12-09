@@ -1243,6 +1243,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kikyo-bishi` name | 桔梗菱 (ききょうびし) | Balloon flower lozenge |
 | `kikyo-bishi` construction | 横長の菱の中で、弧で囲んだ二枚の花びらを先が向かい合うように置きます。左右のとがった部分とは白い弧で分けます。上下の先では、弧で仕切った部分に定規で引いた短いしべを三本ずつ入れます。 | A wide lozenge encloses two curved petals facing point to point. White arcs separate them from the pointed sides. At the upper and lower tips, each curved cap has three short ruled rays. |
 | `kikyo-bishi` source, place | 左頁、三段目、右から二列目「桔梗ひし」 | left page, third row, second column from the right: 桔梗ひし |
+| `tachi-hana-kikyo` name | 立ち花桔梗 (たちはなききょう) | Standing balloon flowers |
+| `tachi-hana-kikyo` construction | 重なる花びらの左右に二輪が開きます。おしべは扇状に広がり、下の葉は曲がって丸い足になります。 | Two open flowers flank a crown of layered petals. Their stamens fan outward and the lower lobes curve into two round feet. |
+| `tachi-hana-kikyo` note | 花と扇状の切れ込みを左右でそろえます。中心を通る細いあきを残します。 | Reflect the flowers and their fan-shaped cuts. Keep the thin opening down the upright centre. |
+| `tachi-hana-kikyo` source, place | 右頁、四段目、右から三列目「立花ききやう」 | right page, fourth row, third column from the right: 立花ききやう |
 | `ken-kikyo` name | 剣桔梗 (けんききょう) | Sword balloon flower |
 | `ken-kikyo` construction | 幅広い桔梗の花びら五枚に、短い白いしべを一本ずつ入れます。花びらの間に直線で剣先を描きます。花びらの輪郭に沿う円で、剣の両脇に細い白いすき間を空けます。 | Five broad balloon-flower petals with a short white ray in each. A ruled sword point fills each space between two petals. Circles struck beside each petal leave a narrow white gap along the two sides of a blade. |
 | `ken-kikyo` source, place | 右頁、四段目、右から四列目「釼ききやう」 | right page, fourth row, fourth column from the right: 釼ききやう |
