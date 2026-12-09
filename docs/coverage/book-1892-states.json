@@ -2615,7 +2615,10 @@
       ]
     },
     "20-L-2-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "korin-tachibana-left"
+      ]
     },
     "20-L-2-3": {
       "status": "missing"
@@ -6919,8 +6922,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 979,
-      "missing": 251,
+      "drawn": 980,
+      "missing": 250,
       "held": 66
     },
     "frames": {
@@ -7016,8 +7019,8 @@
       },
       "20": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 7,
+        "drawn": 26,
+        "missing": 6,
         "held": 0
       },
       "21": {
@@ -7354,8 +7357,8 @@
       },
       "20L": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 7,
+        "drawn": 10,
+        "missing": 6,
         "held": 0
       },
       "21R": {

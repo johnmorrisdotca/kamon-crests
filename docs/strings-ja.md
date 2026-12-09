@@ -1710,6 +1710,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `korin-tachibana` name | 光琳橘 (こうりんたちばな) | Kōrin tachibana |
 | `korin-tachibana` construction | 幅広い実の後ろに三枚のとがった葉を立てます。左手前の葉が実の一部に重なり、下の二枚の葉の間から枝が斜めに下がります。 | Three pointed leaves rise behind a broad fruit. A forward leaf partly covers the fruit on the left, and the branch slants down between the two lower leaves. |
 | `korin-tachibana` source, place | 右頁、四段目、右から四列目「光林橘」 | right page, fourth row, fourth column from the right: 光林橘 |
+| `korin-tachibana-left` name | 光琳橘（左頁） (こうりんたちばな) | Kōrin tachibana (left-page design) |
+| `korin-tachibana-left` construction | 細い先の葉と左右の葉が実の上に出ます。まっすぐ下る茎の先で枝が交わり、右の枝は長く伸びます。 | A narrow tip and two side leaves rise over the fruit. Its straight stem finishes in crossing branches, with a longer branch to the right. |
+| `korin-tachibana-left` note | 紋帳の右頁にも同じ名の別の図があります。葉の曲がりと枝が交わる足元は左頁の図に従いました。 | The name in the book also appears on the right page, on a different drawing. The leaf curves and crossed foot follow the left-page drawing. |
+| `korin-tachibana-left` source, place | 左頁、二段目、右から二列目「光林橘」 | left page, second row, second column from the right: 光林橘 |
 | `tachibana-kuzushi` name | 橘崩し (たちばなくずし) | Stylized tachibana |
 | `tachibana-kuzushi` construction | 広がる茎の両側から三日月形の枝を上に伸ばし、実の上で先を細くします。実の後ろには、上に一枚、左右に二枚のとがった葉を置きます。実の表面に弧の切れ込みで房を入れ、がくを小さな三つの印で表します。 | Two crescent boughs extend from beside the flared stem and taper to a point above the fruit. A pointed leaf and two side leaves rise behind the fruit. Curved cuts on its face show the segments and three small marks show its calyx. |
 | `tachibana-kuzushi` source, place | 左頁、三段目、右から一列目「橘くづし」 | left page, third row, first column from the right: 橘くづし |
