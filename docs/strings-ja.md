@@ -4210,6 +4210,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `migi-hitotsu-tomoe` name | 右一つ巴 (みぎひとつどもえ) | Right one-comma tomoe |
 | `migi-hitotsu-tomoe` construction | 左一つ巴と同じ円を、左右に返して同じ位置に描いたものです。尾は頭のまわりを逆向きに回り、左上で細くなって、外円の上で尖ります。 | The left one-comma tomoe turned the other way: the same circles, struck in place the other way round, so that the tail wraps round the head the other way and thins to a point on the outer circle at the upper left. |
 | `migi-hitotsu-tomoe` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは左向きの「左一ッ巴」（11コマ、右頁、二段目、右から一列目）だけです。この紋は、このパッケージの「左一つ巴」を反対向きに描いたもので、寸法はその紋と同じです。 | No cell of its own in the 1892 crest book: the book has only the left-turning 左一ッ巴 (frame 11, right page, second row, first column). This is the package's left one-comma tomoe struck the other way round, its proportions as that crest's. |
+| `hoso-mitsu-domoe` name | 細三つ巴 (ほそみつどもえ) | Three slender tomoe |
+| `hoso-mitsu-domoe` construction | 細い輪の中で三つの巴が中心を回ります。丸い頭から長く細い尾が伸びます。 | Three slender commas curl round the centre inside a thin ring. Each has a round head and a long tapered tail. |
+| `hoso-mitsu-domoe` note | 紋帳で測った輪の幅を使い、内側に3.5単位の白を残します。一つの頭と尾を120度ずつ回します。 | Use the ring width read from the print and leave 3.5 units inside it. Turn the single head and taper by equal thirds. |
+| `hoso-mitsu-domoe` source, place | 右頁、一段目、右から三列目「細三ッともゑ」 | right page, first row, third column from the right: 細三ッともゑ |
 | `maru-ni-hidari-mitsu-tomoe` name | 丸に左三つ巴 (まるにひだりみつどもえ) | Left three-comma tomoe in a circle |
 | `maru-ni-hidari-mitsu-tomoe` search alias | 丸に三ッともゑ | Three tomoe in a ring |
 | `maru-ni-hidari-mitsu-tomoe` construction | 輪の中に巴を三分の一回転ずつ回して置きます。丸い頭と内側の外円を、両方に接する肩の弧で結びます。尾の内側を円弧で引き、次の頭のまわりに先のとがった白いすき間を残します。 | Turn the three commas at equal thirds inside the ring. Join each round head to the motif rim with a tangent shoulder. The tail follows an inner compass circle, leaving a pointed paper channel round the next head. |

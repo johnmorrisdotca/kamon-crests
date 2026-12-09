@@ -12116,6 +12116,20 @@ Variant: No cell of its own in the 1892 crest book: the book has only the left-t
 
 6 guides, 1 shapes, 15 steps.
 
+## Three slender tomoe · 細三つ巴 (`hoso-mitsu-domoe`)
+
+Three slender commas curl round the centre inside a thin ring. Each has a round head and a long tapered tail.
+
+細い輪の中で三つの巴が中心を回ります。丸い頭から長く細い尾が伸びます。
+
+Note: Use the ring width read from the print and leave 3.5 units inside it. Turn the single head and taper by equal thirds. (紋帳で測った輪の幅を使い、内側に3.5単位の白を残します。一つの頭と尾を120度ずつ回します。)
+
+Measured: The 11-pixel band around the approximately 290-pixel ring sets the 7.5-unit band. The longer upper comma sets the shared profile from its broad head through its taper, with the end broadened slightly to leave no thin sliver.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, first row, third column from the right: 細三ッともゑ (右頁、一段目、右から三列目「細三ッともゑ」); public domain (保護期間満了); read 2026-12-09.
+
+16 guides, 4 shapes, 36 steps.
+
 ## Left three-comma tomoe in a circle · 丸に左三つ巴 (`maru-ni-hidari-mitsu-tomoe`)
 
 Turn the three commas at equal thirds inside the ring. Join each round head to the motif rim with a tangent shoulder. The tail follows an inner compass circle, leaving a pointed paper channel round the next head.

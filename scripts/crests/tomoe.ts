@@ -6,6 +6,7 @@ import type { Circle, Placing, Region, V } from "../construct/compass.ts";
 import { READ, SHINSEN_MONCHO } from "./books.ts";
 import { rightThreeTomoe, tomoePlateBuild } from "./drawn/tomoe-plate.ts";
 import { itakuraTomoeUnit, ringedThreeTomoe, tomoeBishiBuild, tomoeRimBuild } from "./drawn/tomoe-rim.ts";
+import { hosoMitsuDomoeBuild } from "./drawn/hoso-mitsu-domoe.ts";
 import { defineCrest, fam } from "./util.ts";
 
 // The outer circle is 100 about the centre, one unit a hundredth of its radius.
@@ -417,4 +418,26 @@ export const chuTomoeBishi = defineCrest({
   build(c) {
     tomoeBishiBuild(c, 7.4, 84, 63, 2.4, 47, 40);
   },
+});
+
+export const hosoMitsuDomoe = defineCrest({
+  id: "hoso-mitsu-domoe",
+  name: { en: "Three slender tomoe", ja: "細三つ巴" },
+  reading: "ほそみつどもえ",
+  romaji: "hoso mitsudomoe",
+  frame: "ring-thin",
+  motifs: [{ motif: "tomoe", count: 3, arrangement: "radial", turn: "left" }],
+  families: [],
+  aliases: ["細三ッともゑ"],
+  construction: {
+    en: "Three slender commas curl round the centre inside a thin ring. Each has a round head and a long tapered tail.",
+    ja: "細い輪の中で三つの巴が中心を回ります。丸い頭から長く細い尾が伸びます。",
+  },
+  note: {
+    en: "Use the ring width read from the print and leave 3.5 units inside it. Turn the single head and taper by equal thirds.",
+    ja: "紋帳で測った輪の幅を使い、内側に3.5単位の白を残します。一つの頭と尾を120度ずつ回します。",
+  },
+  measured: "The 11-pixel band around the approximately 290-pixel ring sets the 7.5-unit band. The longer upper comma sets the shared profile from its broad head through its taper, with the end broadened slightly to leave no thin sliver.",
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, first row, third column from the right: 細三ッともゑ", ja: "右頁、一段目、右から三列目「細三ッともゑ」" }, read: "2026-12-09", measured: true },
+  build: hosoMitsuDomoeBuild,
 });
