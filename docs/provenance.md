@@ -760,17 +760,17 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Plum blossoms with folded wrapping · 包み梅 (`tsutsumi-ume`)
 
-Rule the slanted wrapping and its folds, leaving breaks at the branches and flowers. Set out six side-view flowers and two buds. Leave a little paper between overlapping petals and between the stamens in their cups.
+Rule the edges of the slanted wrapping and leave white lines between its solid folds. Fit six side-view flowers and two buds against white seams where they cross the paper. Leave paper between the stamens in the cups.
 
-斜めの包みとその折り目を定規で引き、枝や花が前に来るところで線を止めます。横見の花六つと蕾二つを置き、重なる花びらと花の中の雄しべの間に白を残します。
+斜めの包みの縁を定規で引き、墨で塗った折り面の間に白い線を残します。横見の花六つと蕾二つを置き、包みと重なるところに白いすき間を残します。花の中の雄しべの間も白を残します。
 
-Note: The caption is partly legible and the catalogue title describes the wrapping. The ruled folds stay in outline as a foil to the inked flowers. The smallest stamen marks in the print are combined into visible gaps. (銘には判読しきれない箇所があるため、包みを手がかりに名を付けました。包みの折り目は輪郭線で引き、墨で塗った梅の花を引き立てます。原図の細かな雄しべは見える太さの白い切れ目にまとめました。)
+Note: The caption is partly legible and the catalogue title describes the wrapping. The folded paper is inked in separate panels, with white cuts along the creases and at the branches. The smallest stamen marks in the print are combined into visible gaps. (銘には判読しきれない箇所があるため、包みを手がかりに名を付けました。包みの面を分けて墨を入れ、折り目と枝に沿って白を残します。原図の細かな雄しべは見える太さの白い切れ目にまとめました。)
 
-Measured: Frame 25 R2 C3 supplies the four wrapping corners, the directions and stops of the folds, the six unequal flower silhouettes, two buds, and the branch crossings. The crop runs about 316 pixels high from the upper flower to the lower corner. The drawing takes 0.56 crest units per crop pixel and makes the ruled paper edges 4.8 crop pixels wide. The paper edges were measured and ruled, and the organic shapes were redrawn from the print.
+Measured: Frame 25 R2 C3 supplies the four wrapping corners, the directions and stops of the folds, the six unequal flower silhouettes, two buds, and the branch crossings. The crop runs about 316 pixels high from the upper flower to the lower corner. The drawing takes 0.56 crest units per crop pixel, with about four crop pixels left white along the measured folds. The margins beside the organic shapes follow their measured crossings.
 
 Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, second row, third column from the right: □つゝみむめ (右頁、二段目、右から三列目「□つゝみむめ」); public domain (保護期間満了); read 2026-12-09.
 
-58 guides, 8 shapes, 77 steps.
+40 guides, 17 shapes, 77 steps.
 
 ## Kaga plum bowl · 加賀梅鉢 (`kaga-umebachi`)
 

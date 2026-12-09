@@ -1,16 +1,18 @@
 import type { Builder } from "../../construct/builder.ts";
-import { carve, thickSeg, toPath, type V } from "../../construct/compass.ts";
-import { C0, parsePath, R } from "../../construct/geo.ts";
+import { C0, dist, parsePath, R, type Pt } from "../../construct/geo.ts";
 
-// Measured in the frame 25 cell. The visible paper edges stop where a blossom or branch crosses.
-const paperEdges: [V, V][] = [
-  [[11, 115], [114, 28]], [[114, 28], [163, 78]], [[212, 126], [306, 225]],
-  [[306, 225], [254, 271]], [[241, 282], [204, 314]],
-  [[204, 314], [142, 250]], [[52, 158], [11, 115]],
-  [[250, 173], [143, 171]], [[250, 173], [249, 273]],
-  [[249, 273], [211, 260]], [[208, 261], [235, 287]],
-  [[51, 81], [81, 115]], [[67, 68], [86, 91]],
-  [[116, 161], [148, 198]], [[136, 157], [178, 192]],
+// Paper panels measured in the frame 25 cell. Their ruled edges part at the folds.
+const panels = [
+  `M69 68L114 30L160 78L166 89C158 81 149 79 143 79C134 70 120 66 110 78C100 79 91 83 85 89Z`,
+  `M52 84L66 71L83 92C82 99 84 107 87 112L79 119Z`,
+  `M14 115L48 87L76 119C62 120 52 128 51 143L49 151Z`,
+  `M151 124C162 119 173 114 175 103L211 133L248 170L152 170L140 155C151 151 158 138 151 124Z`,
+  `M138 159L180 197L173 198L144 172L118 162C125 167 132 166 138 159Z`,
+  `M146 174L249 174L248 268L218 258L220 253C234 253 246 238 241 229C236 222 225 224 217 227C220 218 215 208 208 205C198 200 190 204 185 210L187 198L177 196Z`,
+  `M253 176L302 225L252 269Z`,
+  `M93 212C103 209 112 201 114 190L144 218C137 219 129 221 123 224L102 230Z`,
+  `M152 277C170 277 193 270 209 266L230 286L204 310Z`,
+  `M218 267L243 276L234 283Z`,
 ];
 
 const branch = `
@@ -76,10 +78,19 @@ const blossoms = [
 export function tsutsumiUmeBuild(c: Builder): void {
   const scale = 0.56;
   const onPage = (path: string) => parsePath(path).move(100 - 167, 100 - 157).scale(scale);
-  const onRuler = ([x, y]: V): V => [x - 167, 157 - y];
   c.guideCircle(C0, R);
-  const rules = paperEdges.map(([a, b]) => thickSeg(onRuler(a), onRuler(b), 4.8));
-  c.fill("folded-letter", toPath(carve(rules, []), { k: scale }));
+  for (const shape of panels) {
+    const panel = onPage(shape);
+    let start: Pt = [0, 0];
+    let previous: Pt = start;
+    for (const command of panel.cmds) {
+      if (command.c === "M") start = command.p;
+      if (command.c === "L") c.guideLine(previous, command.p);
+      if (command.c === "Z" && dist(previous, start) > 0.02) c.guideLine(previous, start);
+      if (command.c !== "Z") previous = command.p;
+    }
+    c.fill("folded-letter", panel);
+  }
   c.fill("plum", onPage(branch), "evenodd");
   for (const blossom of blossoms) c.fill("plum", onPage(blossom), "evenodd");
 }

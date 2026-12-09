@@ -28,7 +28,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `mitsu-yose-ura-ume` | 6382 | many fine details |
 | `ume-eda-maru` | 6998 | many fine details |
 | `yae-muko-ume` | 7417 | many fine details |
-| `tsutsumi-ume` | 6346 | many fine details |
+| `tsutsumi-ume` | 6613 | many fine details |
 | `mitsuba-kaji-no-ha` | 10847 | many fine details |
 | `daki-kaji-no-ha` | 8449 | many fine details |
 | `maru-ni-daki-kaji-no-ha` | 8512 | many fine details |
