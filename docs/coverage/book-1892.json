@@ -1142,7 +1142,7 @@
   {"frame": 41, "page": "R", "row": 2, "col": 1, "label": "亀甲花びし", "name": "亀甲花菱", "reading": "きっこうはなびし", "family": "亀甲", "labelConfidence": "sure", "ourId": "kikko-hanabishi"},
   {"frame": 41, "page": "R", "row": 2, "col": 2, "label": "亀甲", "name": "亀甲", "reading": "きっこう", "family": "亀甲", "labelConfidence": "sure", "ourId": "kikko-ni-hanabishi"},
   {"frame": 41, "page": "R", "row": 2, "col": 3, "label": "をりかけ亀甲崩", "name": "折り掛け亀甲崩し", "reading": "おりかけきっこうくずし", "family": "亀甲", "labelConfidence": "likely", "ourId": "sorikata-kikko-kuzushi"},
-  {"frame": 41, "page": "R", "row": 2, "col": 4, "label": "小花□ききやう", "name": null, "reading": null, "family": "桔梗", "labelConfidence": "unsure", "ourId": null},
+  {"frame": 41, "page": "R", "row": 2, "col": 4, "label": "小花□ききやう", "name": null, "reading": null, "family": "桔梗", "labelConfidence": "unsure", "ourId": "kaku-kobana-kikyo"},
   {"frame": 41, "page": "R", "row": 3, "col": 1, "label": "三ッきっこうくづし", "name": "三つ亀甲崩し", "reading": "みつきっこうくずし", "family": "亀甲", "labelConfidence": "sure", "ourId": null},
   {"frame": 41, "page": "R", "row": 3, "col": 2, "label": "はこきつかう", "name": "箱亀甲", "reading": "はこきっこう", "family": "亀甲", "labelConfidence": "likely", "ourId": "hako-kikko"},
   {"frame": 41, "page": "R", "row": 3, "col": 3, "label": "□しまききやう", "name": null, "reading": null, "family": "桔梗", "labelConfidence": "unsure", "ourId": null},

@@ -1981,6 +1981,20 @@ Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest boo
 
 1 guides, 1 shapes, 6 steps.
 
+## Small balloon flowers in a stepped frame · 角枠に小花桔梗 (`kaku-kobana-kikyo`)
+
+Two small open flowers sit beneath a layered crown in a stepped rounded frame. The four corners of the frame have pairs of compass arcs.
+
+丸い段のある角枠に、小さな花二輪と重なった上の花を入れます。枠の四隅はコンパスの弧を二つずつ使います。
+
+Note: The working name describes the frame and flowers. The print's caption remains partly unread. (枠と花を表す仮の名を付けました。紋帳の名には読めない字が残ります。)
+
+Measured: The print gives a frame about 260 pixels across with paired 14-unit corner arcs at the adopted scale. Its nested limits are set at .95 and .855 of the construction. Reflect the left group of flowers on its upright axis.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, right page, second row, fourth column from the right: 小花□ききやう (右頁、二段目、右から四列目「小花□ききやう」); public domain (保護期間満了); read 2026-12-09.
+
+34 guides, 3 shapes, 43 steps.
+
 ## Balloon flower lozenge · 桔梗菱 (`kikyo-bishi`)
 
 A wide lozenge encloses two curved petals facing point to point. White arcs separate them from the pointed sides. At the upper and lower tips, each curved cap has three short ruled rays.
