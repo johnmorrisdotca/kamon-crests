@@ -232,7 +232,13 @@ export const okuboFuji = defineCrest({
   romaji: "Ōkubo-fuji",
   frame: "none",
   motifs: [{ motif: "wisteria", count: 2, arrangement: "upright" }],
-  families: [],
+  families: [
+    fam("Okubo", "大久保", "おおくぼ"),
+  ],
+  familySources: [
+    { en: "Okubo — Odawara domain house, Odawara City excavated crest tiles",
+      ja: "大久保 — 小田原藩主家、小田原市の出土家紋瓦", url: "https://www.city.odawara.kanagawa.jp/global-image/Press/20130340-1.pdf#page=4" },
+  ],
   aliases: ["大久保ふぢ"],
   construction: { en: "The character 大 stands above the three leaves between two rising sprays of wisteria.", ja: "上に伸びる二つの花房の間に三枚の葉を置き、その上に「大」の字を立てます。" },
   measured: "Narrow petals leave room around the character. The two legs of 大 curve outward.",
