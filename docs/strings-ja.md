@@ -2253,6 +2253,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chigai-myoga` construction | とがった葉が扇状に広がる下で、茗荷が交わります。手前は曲がった茎がつながり、奥の茎は白い切れ目の下に続きます。 | The shoots cross beneath the fan of pointed scales. The front shoot keeps the uninterrupted curve and the rear shoot resumes below the cut. |
 | `chigai-myoga` note | 二つの曲がった足と重なりは紋帳に従います。版の小さな汚れを取り除きました。 | The two curled feet and their overlap follow the cell. Small woodblock flecks are cleared. |
 | `chigai-myoga` source, place | 右頁、三段目、右から四列目「違ひめうが」 | right page, third row, fourth column from the right: 違ひめうが |
+| `myoga-tomoe` name | 茗荷巴 (みょうがどもえ) | Myoga whirl |
+| `myoga-tomoe` construction | 曲がった茗荷を三つ回して丸い巴を作ります。丸い先の間にはとがった葉が並びます。 | Three curling shoots form a round whirl. Pointed scales fill the spaces between their rounded inner ends. |
+| `myoga-tomoe` note | 一つの部分を120度ずつ回し、葉の細い白を残します。三つの部品が合う外側の曲線を整えました。 | Turn one sector by equal thirds and keep its fine white veins. Smooth the outer curve where the three places meet. |
+| `myoga-tomoe` source, place | 右頁、一段目、右から三列目「茗荷ともゑ」 | right page, first row, third column from the right: 茗荷ともゑ |
 | `inagaki-myoga` name | 稲垣茗荷 (いながきみょうが) | Inagaki myoga |
 | `inagaki-myoga` construction | 細輪の中で花の付いた二本の茗荷が向かい合います。それぞれ足が曲がり、枝分かれする茎に三輪の花が付きます。 | Two flowering myoga shoots face each other within a thin circle. Each has a curved foot and a crown of three flowers on forked stems. |
 | `inagaki-myoga` note | 左右の茗荷をそろえ、紋帳で測った細い輪を残します。葉を白で分け、二つの足の間をあけます。 | Mirror the shoots and retain the narrow ring read from the print. Keep the leaf divisions and leave the space between the feet open. |

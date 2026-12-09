@@ -1169,7 +1169,7 @@
   {"frame": 41, "page": "L", "row": 4, "col": 4, "label": "こほりゆきワ", "name": "氷雪輪", "reading": "こおりゆきわ", "family": "雪輪", "labelConfidence": "sure", "ourId": null},
   {"frame": 42, "page": "R", "row": 1, "col": 1, "label": "ちがひゆみ", "name": "違い弓", "reading": "ちがいゆみ", "family": "弓", "labelConfidence": "sure", "ourId": "chigai-yumi"},
   {"frame": 42, "page": "R", "row": 1, "col": 2, "label": "三ッゆひワた", "name": "三つ結綿", "reading": "みつゆいわた", "family": "結綿", "labelConfidence": "sure", "ourId": "mitsu-yuiwata"},
-  {"frame": 42, "page": "R", "row": 1, "col": 3, "label": "茗荷ともゑ", "name": "茗荷巴", "reading": "みょうがどもえ", "family": "茗荷", "labelConfidence": "sure", "ourId": null},
+  {"frame": 42, "page": "R", "row": 1, "col": 3, "label": "茗荷ともゑ", "name": "茗荷巴", "reading": "みょうがどもえ", "family": "茗荷", "labelConfidence": "sure", "ourId": "myoga-tomoe"},
   {"frame": 42, "page": "R", "row": 1, "col": 4, "label": "むすび三ッめうが", "name": "結び三つ茗荷", "reading": "むすびみつみょうが", "family": "茗荷", "labelConfidence": "sure", "ourId": null},
   {"frame": 42, "page": "R", "row": 2, "col": 1, "label": "五ッゆみ", "name": "五つ弓", "reading": "いつつゆみ", "family": "弓", "labelConfidence": "sure", "ourId": "itsutsu-yumi"},
   {"frame": 42, "page": "R", "row": 2, "col": 2, "label": "二ッ結ワた", "name": "二つ結綿", "reading": "ふたつゆいわた", "family": "結綿", "labelConfidence": "sure", "ourId": null},
