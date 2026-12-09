@@ -2,6 +2,7 @@ import { SHINSEN_MONCHO } from "./books.ts";
 import * as drawn from "./drawn/tachibana-boughs.ts";
 import { yaeMukoTachibanaBuild } from "./drawn/yae-muko-tachibana.ts";
 import { hanaTachibanaBuild } from "./traced/hana-tachibana.ts";
+import { mitsuTachibanaKuzushiBuild } from "./traced/mitsu-tachibana-kuzushi.ts";
 import { defineCrest } from "./util.ts";
 
 export const tachibanaKuzushi = defineCrest({
@@ -114,4 +115,26 @@ export const hanaTachibana = defineCrest({
   measured: "Frame 20 L r1c1 gives an approximately 294-pixel-wide fruit-and-leaf span, a 168-pixel fruit and six buds on each side. Use the left-hand bud profiles and reflect them on the fruit axis. The stem outlines are widened to 4 page units and the small cuts to about 2.",
   source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, first row, first column from the right: 花たちばな", ja: "左頁、一段目、右から一列目「花たちばな」" }, read: "2026-12-09", vectorised: true },
   build: hanaTachibanaBuild,
+});
+
+export const mitsuTachibanaKuzushi = defineCrest({
+  id: "mitsu-tachibana-kuzushi",
+  name: { en: "Three stylized tachibana", ja: "三つ橘崩し" },
+  reading: "みつたちばなくずし",
+  romaji: "mitsu tachibana kuzushi",
+  frame: "none",
+  motifs: [{ motif: "tachibana", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッ橘くづし"],
+  construction: {
+    en: "Three fruits face inwards around a round centre. The pointed outer leaves and the slimmer inner leaves follow the fruit they flank.",
+    ja: "三つの実が丸い中心を向きます。外側のとがった葉と内側の細い葉を、実の両側に置きます。",
+  },
+  note: {
+    en: "Turn the upright fruit and its leaves by 120° each time. Narrow white cuts separate the leaves and fruit.",
+    ja: "上の実と葉を120度ずつ回します。実と葉の境を細く白く抜きます。",
+  },
+  measured: "The fruit is about 137 pixels across in the upright place, and the round hub is about 43 pixels across. Use a 26-unit hub and three 120° turns. Mirror the upright fruit and its leaves after cleaning the woodblock breaks.",
+  source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, first row, second column from the right: 三ッ橘くづし", ja: "左頁、一段目、右から二列目「三ッ橘くづし」" }, read: "2026-12-09", vectorised: true },
+  build: mitsuTachibanaKuzushiBuild,
 });

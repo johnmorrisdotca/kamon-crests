@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **三つ橘崩し (`mitsu-tachibana-kuzushi`).** Three inward-facing fruits round a small disc, from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、小さな丸を囲む橘の実三つを描きました。
+
 - **花橘 (`hana-tachibana`).** Budding sprays over a tachibana fruit from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、橘の実とつぼみの枝を描きました。
 
 - **木村花梅 (`kimura-hana-ume`).** Overlapping plum blossoms on a bowed branch, drawn from frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、反った枝に重なる梅の花を描きました。
