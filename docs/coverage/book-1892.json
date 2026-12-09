@@ -565,7 +565,7 @@
   {"frame": 23, "page": "R", "row": 1, "col": 4, "label": "中ワニ一ッづきん", "name": "中輪に一つ頭巾", "reading": "ちゅうわにひとつずきん", "family": "頭巾", "labelConfidence": "sure", "ourId": "chuwa-ni-hitotsu-zukin"},
   {"frame": 23, "page": "R", "row": 2, "col": 1, "label": "糸につち", "name": "糸輪に槌", "reading": "いとわにつち", "family": "槌", "labelConfidence": "sure", "ourId": "itowa-ni-tsuchi"},
   {"frame": 23, "page": "R", "row": 2, "col": 2, "label": "ちがひ角", "name": "違い角", "reading": "ちがいかく", "family": "角", "labelConfidence": "sure", "ourId": "chigai-tsuno"},
-  {"frame": 23, "page": "R", "row": 2, "col": 3, "label": "月ニ□ぐん星", "name": null, "reading": null, "family": "月", "labelConfidence": "unsure", "ourId": null},
+  {"frame": 23, "page": "R", "row": 2, "col": 3, "label": "月ニ□ぐん星", "name": null, "reading": null, "family": "月", "labelConfidence": "unsure", "ourId": "tsuki-ni-nanatsu-boshi"},
   {"frame": 23, "page": "R", "row": 2, "col": 4, "label": "三ッ陣づきん", "name": "三つ陣頭巾", "reading": "みつじんずきん", "family": "頭巾", "labelConfidence": "sure", "ourId": "mitsu-jin-zukin"},
   {"frame": 23, "page": "R", "row": 3, "col": 1, "label": "三ッよこつち", "name": "三つ横槌", "reading": "みつよこづち", "family": "槌", "labelConfidence": "sure", "ourId": "mitsu-yoko-tsuchi"},
   {"frame": 23, "page": "R", "row": 3, "col": 2, "label": "細だき角", "name": "細抱き角", "reading": "ほそだきかく", "family": "角", "labelConfidence": "sure", "ourId": "hoso-daki-tsuno"},

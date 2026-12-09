@@ -7440,6 +7440,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 3 guides, 2 shapes, 12 steps.
 
+## Crescent with seven linked stars · 月に七つ星 (`tsuki-ni-nanatsu-boshi`)
+
+Strike the crescent from two circles, then join seven equal star discs with ruled links. A four-sided pendant hangs at the upper right.
+
+二つの円から三日月を作り、同じ大きさの星を七つ打って直線で結びます。右上の星に四角い飾りを下げます。
+
+Note: The partially legible caption is recorded as printed in the index. The title describes the seven stars. The taper and the small pendant follow the cell. (判読しきれない銘は索引の翻刻に従い、七つの星にちなむ名を付けました。月の先端と小さな飾りは原図に従います。)
+
+Measured: Frame 23 R2 C3 supplies the star centres, the seven connections, the pendant corners and the crescent. Fit the outer and inner arcs at about 160 and 156 scan pixels, with the inner centre about 20 pixels northwest of the outer centre. On the 100-unit setting-out drawing those radii are 100 and 98 units, with the cut set 12.8 units away at 128.7°. Equalise the printed star discs to a radius of 12.8 units and use 2.7-unit links from the measured bars.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, right page, second row, third column from the right: 月ニ□ぐん星 (右頁、二段目、右から三列目「月ニ□ぐん星」); public domain (保護期間満了); read 2026-12-09.
+
+27 guides, 2 shapes, 36 steps.
+
 ## Embracing waves in a circle · 丸に抱き波 (`maru-ni-daki-nami`)
 
 A thin ring, and inside it two waves that rise on either side and curl in towards each other. Each wave is a mass of ink, and the book's own brush lines are the white lines in it, their edges arcs of circles struck in full and ruled lines. Where a line runs into the ring in the book, a narrow gap between two ruled lines carries its white on to the white inside the ring. The left wave is drawn first; the right wave is the same mirrored, built where it stands, and the two overlap a little on the middle so that no seam shows.

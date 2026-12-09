@@ -3071,7 +3071,10 @@
       ]
     },
     "23-R-2-3": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "tsuki-ni-nanatsu-boshi"
+      ]
     },
     "23-R-2-4": {
       "status": "drawn",
@@ -7003,9 +7006,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1007,
+      "drawn": 1008,
       "missing": 228,
-      "held": 61
+      "held": 60
     },
     "frames": {
       "5": {
@@ -7118,9 +7121,9 @@
       },
       "23": {
         "cells": 32,
-        "drawn": 19,
+        "drawn": 20,
         "missing": 12,
-        "held": 1
+        "held": 0
       },
       "24": {
         "cells": 32,
@@ -7468,9 +7471,9 @@
       },
       "23R": {
         "cells": 16,
-        "drawn": 13,
+        "drawn": 14,
         "missing": 2,
-        "held": 1
+        "held": 0
       },
       "23L": {
         "cells": 16,

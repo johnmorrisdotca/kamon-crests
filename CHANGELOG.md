@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **月に七つ星 (`tsuki-ni-nanatsu-boshi`).** Crescent with seven linked discs and a small pendant from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、七つの星を結ぶ線と小さな飾りを添えた三日月を描きました。
+
 - **立ち花桔梗 (`tachi-hana-kikyo`).** Standing balloon flowers from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、立ち花桔梗を描きました。
 
 - **重ね立ち桔梗 (`kasane-tachi-kikyo`).** Layered standing balloon flowers from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、重ね立ち桔梗を描きました。
