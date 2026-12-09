@@ -27,6 +27,7 @@
   "chigai-masakari": [{"revision":1,"version":"0.22.0","hash":"eca57b806cb18cb5"}],
   "chigai-mitsu-yamagata": [{"revision":1,"version":"0.31.0","hash":"90558c2e628d41cc"}],
   "chigai-momiji": [{"revision":1,"version":"0.37.0","hash":"dc3fcebb6af1d208"}],
+  "chigai-myoga": [{"revision":1,"version":"next","hash":"e4944000309ea1a6"}],
   "chigai-ogi": [{"revision":1,"version":"0.29.0","hash":"6d302e18da6daf06"}],
   "chigai-takanoha": [{"revision":1,"version":"0.1.0","hash":"268d2043413a141e"},{"revision":2,"version":"1.3.0","hash":"deca5f63656a342a"}],
   "chigai-tsuno": [{"revision":1,"version":"0.36.0","hash":"2ab9b29c3b021c53"}],

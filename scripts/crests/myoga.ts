@@ -1,6 +1,7 @@
 import { hanadakiMyogaBuild } from "./drawn/myoga.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { inagakiMyogaBuild } from "./traced/inagaki-myoga.ts";
+import { chigaiMyogaBuild } from "./traced/chigai-myoga.ts";
 import { defineCrest } from "./util.ts";
 
 export const hanadakiMyoga = defineCrest({
@@ -40,4 +41,26 @@ export const inagakiMyoga = defineCrest({
   measured: "The ring in frame 42 L r1c1 is about 320 pixels across with a 15-pixel band. Use a 9-unit band and reflect the left shoot at 0.93 of the full drawing so the motif clears the ring. The forked stalk carries three flowers on each side, as in the cell.",
   source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "left page, first row, first column from the right: いながきめうが", ja: "左頁、一段目、右から一列目「いながきめうが」" }, read: "2026-12-09", vectorised: true },
   build: inagakiMyogaBuild,
+});
+
+export const chigaiMyoga = defineCrest({
+  id: "chigai-myoga",
+  name: { en: "Crossed myoga", ja: "違い茗荷" },
+  reading: "ちがいみょうが",
+  romaji: "chigai myōga",
+  frame: "none",
+  motifs: [{ motif: "ginger", count: 2, arrangement: "crossed" }],
+  families: [],
+  aliases: ["違ひめうが"],
+  construction: {
+    en: "The shoots cross beneath the fan of pointed scales. The front shoot keeps the uninterrupted curve and the rear shoot resumes below the cut.",
+    ja: "とがった葉が扇状に広がる下で、茗荷が交わります。手前は曲がった茎がつながり、奥の茎は白い切れ目の下に続きます。",
+  },
+  note: {
+    en: "The two curled feet and their overlap follow the cell. Small woodblock flecks are cleared.",
+    ja: "二つの曲がった足と重なりは紋帳に従います。版の小さな汚れを取り除きました。",
+  },
+  measured: "The print is approximately 300 pixels across its spreading crown and 225 pixels from the upper bract to the lowest foot. The separately outlined ends and the crossing remain in their printed positions.",
+  source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "right page, third row, fourth column from the right: 違ひめうが", ja: "右頁、三段目、右から四列目「違ひめうが」" }, read: "2026-12-09", vectorised: true },
+  build: chigaiMyogaBuild,
 });
