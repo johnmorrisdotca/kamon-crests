@@ -1213,7 +1213,7 @@
   {"frame": 43, "page": "R", "row": 3, "col": 4, "label": "だいひし", "name": "台菱", "reading": "だいびし", "family": "菱", "labelConfidence": "likely", "ourId": "dai-hishi"},
   {"frame": 43, "page": "R", "row": 4, "col": 1, "label": "むすびえび", "name": "結び海老", "reading": "むすびえび", "family": "海老", "labelConfidence": "sure", "ourId": null},
   {"frame": 43, "page": "R", "row": 4, "col": 2, "label": "丸に武田ひし", "name": "丸に武田菱", "reading": "まるにたけだびし", "family": "菱", "labelConfidence": "sure", "ourId": "maru-ni-wari-bishi"},
-  {"frame": 43, "page": "R", "row": 4, "col": 3, "label": "三ッ松川ひし", "name": "三つ松皮菱", "reading": "みつまつかわびし", "family": "菱", "labelConfidence": "sure", "ourId": null},
+  {"frame": 43, "page": "R", "row": 4, "col": 3, "label": "三ッ松川ひし", "name": "三つ松皮菱", "reading": "みつまつかわびし", "family": "菱", "labelConfidence": "sure", "ourId": "mitsu-matsukawa-bishi-solid"},
   {"frame": 43, "page": "R", "row": 4, "col": 4, "label": "つなぎひし", "name": "繋ぎ菱", "reading": "つなぎびし", "family": "菱", "labelConfidence": "sure", "ourId": "tsunagi-bishi"},
   {"frame": 43, "page": "L", "row": 1, "col": 1, "label": "ひし", "name": "菱", "reading": "ひし", "family": "菱", "labelConfidence": "sure", "ourId": "hitotsu-bishi"},
   {"frame": 43, "page": "L", "row": 1, "col": 2, "label": "重ね三がいひし", "name": "重ね三階菱", "reading": "かさねさんがいびし", "family": "菱", "labelConfidence": "sure", "ourId": "kasane-sangai-bishi"},
