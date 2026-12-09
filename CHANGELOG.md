@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **桔梗枝丸 (`kikyo-eda-maru`).** Balloon flower branch round from frame 40 of the 1892 crest book. 1892年の紋帳の40コマから、桔梗枝丸を描きました。
+
 - **離れ三つ巴 (`hanare-mitsu-domoe`).** Three separated round tomoe from its own frame 11 cell in the 1892 crest book. 1892年の紋帳の11コマの図から、離れ三つ巴を描きました。
 
 - **組み巴 (`kumi-tomoe`).** Interlaced tomoe from its own frame 11 cell in the 1892 crest book. 1892年の紋帳の11コマの図から、組み巴を描きました。

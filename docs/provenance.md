@@ -1743,6 +1743,20 @@ Variant: No cell of its own in the 1892 crest book: frames 40 and 41 draw no pla
 
 19 guides, 6 shapes, 50 steps.
 
+## Balloon flower branch round · 桔梗枝丸 (`kikyo-eda-maru`)
+
+One open flower stands among leaves and curved branches within a thin ring.
+
+細い輪の中で、葉と曲がった枝の間に花が一輪開きます。
+
+Note: Keep the irregular bends of the branches, and leave a paper gap inside the thin ring. The smaller curves and petals follow the cell. (枝のそれぞれの曲がり方を残し、細い輪の内側を白くあけます。細い曲線と花びらは紋帳に従います。)
+
+Measured: The printed ring is about 315 pixels across with a narrow band about 9 pixels wide. Use a 5.5-unit band and scale the traced branches to .91 to clear it.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, left page, first row, first column from the right: 桔梗枝丸 (左頁、一段目、右から一列目「桔梗枝丸」); public domain (保護期間満了); read 2026-12-09.
+
+2 guides, 3 shapes, 10 steps.
+
 ## Outlined reverse bellflower · 中陰裏桔梗 (`chukage-ura-kikyo`)
 
 Two sets of five pointed lobes form a band around the reverse of the flower. Each edge is a compass arc. A small five-pointed calyx sits inside, with a curved stem leaning to the right.

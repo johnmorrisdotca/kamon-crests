@@ -6027,7 +6027,10 @@
       ]
     },
     "40-L-1-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kikyo-eda-maru"
+      ]
     },
     "40-L-1-2": {
       "status": "drawn",
@@ -6979,8 +6982,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 999,
-      "missing": 233,
+      "drawn": 1000,
+      "missing": 232,
       "held": 64
     },
     "frames": {
@@ -7196,8 +7199,8 @@
       },
       "40": {
         "cells": 32,
-        "drawn": 26,
-        "missing": 5,
+        "drawn": 27,
+        "missing": 4,
         "held": 1
       },
       "41": {
@@ -7654,8 +7657,8 @@
       },
       "40L": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 3,
+        "drawn": 13,
+        "missing": 2,
         "held": 1
       },
       "41R": {
