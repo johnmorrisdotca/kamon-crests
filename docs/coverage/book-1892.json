@@ -189,7 +189,7 @@
   {"frame": 11, "page": "R", "row": 3, "col": 4, "label": "むすびともゑ", "name": "結び巴", "reading": "むすびともえ", "family": "巴", "labelConfidence": "sure", "ourId": "musubi-tomoe"},
   {"frame": 11, "page": "R", "row": 4, "col": 1, "label": "丸に二ッともゑ", "name": "丸に左二つ巴", "reading": "まるにひだりふたつともえ", "family": "巴", "labelConfidence": "sure", "ourId": "maru-ni-hidari-futatsu-tomoe"},
   {"frame": 11, "page": "R", "row": 4, "col": 2, "label": "金わともゑ", "name": "金輪巴", "reading": "かなわともえ", "family": "巴", "labelConfidence": "sure", "ourId": "kanawa-tomoe"},
-  {"frame": 11, "page": "R", "row": 4, "col": 3, "label": "組ともゑ", "name": "組み巴", "reading": "くみともえ", "family": "巴", "labelConfidence": "sure", "ourId": null},
+  {"frame": 11, "page": "R", "row": 4, "col": 3, "label": "組ともゑ", "name": "組み巴", "reading": "くみともえ", "family": "巴", "labelConfidence": "sure", "ourId": "kumi-tomoe"},
   {"frame": 11, "page": "R", "row": 4, "col": 4, "label": "ともゑ七ッほし", "name": "巴七つ星", "reading": "ともえななつぼし", "family": "巴", "labelConfidence": "sure", "ourId": "tomoe-shichiyo"},
   {"frame": 11, "page": "L", "row": 1, "col": 1, "label": "ねぢ巴", "name": "捩じ巴", "reading": "ねじともえ", "family": "巴", "labelConfidence": "sure", "ourId": "neji-tomoe"},
   {"frame": 11, "page": "L", "row": 1, "col": 2, "label": "かけ三ッ千切", "name": "掛け三つ千切", "reading": "かけみつちぎり", "family": "榺", "labelConfidence": "sure", "ourId": "kake-mitsu-chigiri"},
