@@ -471,7 +471,7 @@ test("the Centres, Widths and Fill switches: dots and numbers on the underdrawin
 
 test("the Widths key switch: a ruler below the drawing with the width the compass is set to marked bold, off with the switch, and kept for the session", async ({ page }) => {
   await options(page);
-  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.setViewportSize({ width: 1280, height: 1300 });
   await page.goto("/?open=izutsu");
   await settleDraw(page);
   const crest = page.getByTestId("detail-crest");

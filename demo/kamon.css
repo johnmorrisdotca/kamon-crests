@@ -109,6 +109,8 @@ html { touch-action: manipulation; }
 /* The drawing: the largest square (or the box the widths key makes) in the room the window leaves it. */
 .stage-pic { display: flex; justify-content: center; align-items: center; box-sizing: border-box; padding: 10px; border-radius: 12px; background: color-mix(in srgb, var(--ink) 5%, transparent); color: var(--crest-ink, var(--ink)); }
 .stage-pic kamon-crest { --fit-w: calc(var(--kazoku-subject-width, 320px) - 20px); --fit-h: calc(var(--kazoku-subject-height, 320px) - 20px); width: min(var(--fit-w), calc(var(--fit-h) * var(--kamon-w, 1) / var(--kamon-h, 1))); height: auto; aspect-ratio: var(--kamon-w, 1) / var(--kamon-h, 1); }
+/* On a phone the drawing takes less of the height than the window's default, so the name, the player and the tabs stay on the first screen in a font taller than the one the page was set in. */
+kazoku-detail-view { --_full: min(100vw, 43dvh); }
 /* Inverted, the crest is cut out in the page's own colour. */
 .stage-pic kamon-crest { --kamon-paper: var(--crest-paper, var(--surface)); background: var(--crest-paper, transparent); }
 /* The player under the drawing: the step's words, the buttons and the slider, then the speed and the guides. */
