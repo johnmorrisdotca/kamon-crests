@@ -1053,7 +1053,10 @@
       ]
     },
     "11-L-3-3": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "chuwa-ni-chochin-giri"
+      ]
     },
     "11-L-3-4": {
       "status": "drawn",
@@ -7009,9 +7012,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1009,
+      "drawn": 1010,
       "missing": 228,
-      "held": 59
+      "held": 58
     },
     "frames": {
       "5": {
@@ -7052,9 +7055,9 @@
       },
       "11": {
         "cells": 32,
-        "drawn": 26,
+        "drawn": 27,
         "missing": 1,
-        "held": 5
+        "held": 4
       },
       "12": {
         "cells": 32,
@@ -7336,9 +7339,9 @@
       },
       "11L": {
         "cells": 16,
-        "drawn": 11,
+        "drawn": 12,
         "missing": 0,
-        "held": 5
+        "held": 4
       },
       "12R": {
         "cells": 16,

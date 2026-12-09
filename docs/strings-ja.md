@@ -1500,6 +1500,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kiri-bishi` name | 桐菱 (きりびし) | Paulownia lozenge |
 | `kiri-bishi` construction | 葉脈のある葉を左右に広げ、三枚目を下に向けます。葉の付け根の後ろに幅広い花の房を三つ立て、菱の上辺をつくります。 | Spread two veined leaves to the sides and point the third down. Three broad clusters of flowers rise behind the joint and form the upper sides of a lozenge. |
 | `kiri-bishi` source, place | 左頁、四段目、右から三列目「桐びし」 | left page, fourth row, third column from the right: 桐びし |
+| `chuwa-ni-chochin-giri` name | 中輪に提灯桐 (ちゅうわにちょうちんぎり) | Lantern paulownia in a middle ring |
+| `chuwa-ni-chochin-giri` construction | 寸法を測った輪を打ちます。とがった頂、内へ巻く二つの曲線、波形の下帯を、左右対称の円弧で作ります。中央に四つの穴を抜き、二重の波形の間に白い線を残します。 | Strike the measured ring. Draw the pointed crown, two inward curls and the scalloped lower band from reflected compass arcs. Leave four openings in the centre and a white line between the two scalloped layers. |
+| `chuwa-ni-chochin-giri` note | 紋帳では中輪と呼びます。原図に見える細めの輪を残し、両肩を少し内側に収めて輪との間に白を残しました。 | The book calls this a middle ring. This drawing keeps the lighter printed ring and draws the shoulders in far enough to leave an even separation. |
+| `chuwa-ni-chochin-giri` source, place | 左頁、三段目、右から三列目「中ワニちやうちん桐」 | left page, third row, third column from the right: 中ワニちやうちん桐 |
 | `mukai-kiri-bishi` name | 向かい桐菱 (むかいきりびし) | Facing paulownias in a lozenge |
 | `mukai-kiri-bishi` construction | 桐の房を二つ、互いに向けます。広げた葉で菱の長い辺をつくり、中心のすき間に小さな花を向かい合わせます。 | Two paulownia sprays turn towards each other. Their leaves define the long sides of a lozenge and a pair of small flowers faces across its centre. |
 | `mukai-kiri-bishi` source, place | 右頁、四段目、右から四列目「向ひ桐びし」 | right page, fourth row, fourth column from the right: 向ひ桐びし |

@@ -201,7 +201,7 @@
   {"frame": 11, "page": "L", "row": 2, "col": 4, "label": "三ッワリちやう□ん", "name": null, "reading": null, "family": null, "labelConfidence": "unsure", "ourId": null},
   {"frame": 11, "page": "L", "row": 3, "col": 1, "label": "三ッ千切", "name": "三つ千切", "reading": "みつちぎり", "family": "榺", "labelConfidence": "sure", "ourId": "mitsu-chigiri"},
   {"frame": 11, "page": "L", "row": 3, "col": 2, "label": "丸にちがひちぎり", "name": "丸に違い千切", "reading": "まるにちがいちぎり", "family": "榺", "labelConfidence": "sure", "ourId": "maru-ni-chigai-chigiri"},
-  {"frame": 11, "page": "L", "row": 3, "col": 3, "label": "中ワニちやう□ん桐", "name": null, "reading": null, "family": null, "labelConfidence": "unsure", "ourId": null},
+  {"frame": 11, "page": "L", "row": 3, "col": 3, "label": "中ワニちやうちん桐", "name": "中輪に提灯桐", "reading": "ちゅうわにちょうちんぎり", "family": "桐", "labelConfidence": "likely", "ourId": "chuwa-ni-chochin-giri"},
   {"frame": 11, "page": "L", "row": 3, "col": 4, "label": "三ッちやう□ん", "name": null, "reading": null, "family": null, "labelConfidence": "unsure", "ourId": "mitsu-chochin"},
   {"frame": 11, "page": "L", "row": 4, "col": 1, "label": "丸に三ッ千切", "name": "丸に三つ千切", "reading": "まるにみつちぎり", "family": "榺", "labelConfidence": "sure", "ourId": "maru-ni-mitsu-chigiri"},
   {"frame": 11, "page": "L", "row": 4, "col": 2, "label": "ちやう□ん", "name": null, "reading": null, "family": null, "labelConfidence": "unsure", "ourId": "chochin"},

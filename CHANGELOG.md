@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **中輪に提灯桐 (`chuwa-ni-chochin-giri`).** Lantern-shaped paulownia with four openings and a scalloped band from frame 11 of the 1892 crest book. 1892年の紋帳の11コマから、四つの穴と波形の帯を持つ提灯桐を描きました。
+
 - **包み梅 (`tsutsumi-ume`).** Six plum blossoms and two buds over folded wrapping from frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、包みに梅の花六つと蕾二つを添えた紋を描きました。
 
 - **月に七つ星 (`tsuki-ni-nanatsu-boshi`).** Crescent with seven linked discs and a small pendant from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、七つの星を結ぶ線と小さな飾りを添えた三日月を描きました。
