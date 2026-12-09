@@ -1180,7 +1180,7 @@
   {"frame": 42, "page": "R", "row": 3, "col": 3, "label": "花抱めうが", "name": "花抱き茗荷", "reading": "はなだきみょうが", "family": "茗荷", "labelConfidence": "sure", "ourId": "hanadaki-myoga"},
   {"frame": 42, "page": "R", "row": 3, "col": 4, "label": "違ひめうが", "name": "違い茗荷", "reading": "ちがいみょうが", "family": "茗荷", "labelConfidence": "sure", "ourId": "chigai-myoga"},
   {"frame": 42, "page": "R", "row": 4, "col": 1, "label": "むすび□ひし", "name": null, "reading": null, "family": null, "labelConfidence": "unsure", "ourId": "yuiwata-bishi"},
-  {"frame": 42, "page": "R", "row": 4, "col": 2, "label": "茗荷ひし", "name": "茗荷菱", "reading": "みょうがびし", "family": "茗荷", "labelConfidence": "sure", "ourId": null},
+  {"frame": 42, "page": "R", "row": 4, "col": 2, "label": "茗荷ひし", "name": "茗荷菱", "reading": "みょうがびし", "family": "茗荷", "labelConfidence": "sure", "ourId": "myoga-bishi"},
   {"frame": 42, "page": "R", "row": 4, "col": 3, "label": "だきめうが", "name": "抱き茗荷", "reading": "だきみょうが", "family": "茗荷", "labelConfidence": "sure", "ourId": "daki-myoga"},
   {"frame": 42, "page": "R", "row": 4, "col": 4, "label": "三ッよせめうが", "name": "三つ寄せ茗荷", "reading": "みつよせみょうが", "family": "茗荷", "labelConfidence": "sure", "ourId": null},
   {"frame": 42, "page": "L", "row": 1, "col": 1, "label": "いながきめうが", "name": "稲垣茗荷", "reading": "いながきみょうが", "family": "茗荷", "labelConfidence": "sure", "ourId": "inagaki-myoga"},

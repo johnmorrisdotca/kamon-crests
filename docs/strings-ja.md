@@ -2245,6 +2245,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hanadaki-myoga` name | 花抱き茗荷 (はなだきみょうが) | Two flowering ginger shoots |
 | `hanadaki-myoga` construction | 弧を描く二本の茗荷で中央のあきを囲み、両側の低い位置に丸い花をつけます。 | Two arched ginger shoots frame an opening and carry round flowers low on either side. |
 | `hanadaki-myoga` source, place | 右頁、三段目、右から三列目「花抱めうが」 | right page, third row, third column from the right: 花抱めうが |
+| `myoga-bishi` name | 茗荷菱 (みょうがびし) | Myoga lozenge |
+| `myoga-bishi` construction | 曲がった茗荷二本が菱の左右の先へ広がります。細い葉と白い葉脈は上の角に集まります。 | Two curved sprays spread out to the tips of a lozenge. Their narrow leaves and white veins gather toward the top point. |
+| `myoga-bishi` note | 左右の葉をそろえ、下の二つの足を残します。菱の軸を整え、葉の重なりは紋帳に従います。 | Reflect the leaves and keep the paired feet below. Straighten the lozenge axis while preserving the tiers of bracts. |
+| `myoga-bishi` source, place | 右頁、四段目、右から二列目「茗荷ひし」 | right page, fourth row, second column from the right: 茗荷ひし |
 | `maru-ni-daki-myoga` name | 丸に抱き茗荷 (まるにだきみょうが) | Embracing myoga in a circle |
 | `maru-ni-daki-myoga` construction | 直径の約10分の1の太さの輪の内側に、二つのつぼみを収め、背中を輪から細い白線一本分だけ離します。 | The two buds inside a ring about a tenth of the diameter thick, their backs a narrow white line from it. |
 | `maru-ni-daki-myoga` source, place | 右頁、四段目、右から三列目「だきめうが」（茗荷の部分。この図に輪はなく、このパッケージの輪に入れています） | right page, fourth row, third column counted from the right: だきめうが (the plant, with no ring in the cell; set here in the package's ring) |
