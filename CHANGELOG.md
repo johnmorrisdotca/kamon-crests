@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **筋入り三つ巴 (`suji-iri-mitsu-domoe`).** A three-tomoe round with splayed ribs and a round hub, from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、扇状の筋と丸い中心を持つ三つ巴を描きました。
+
 - **中輪に提灯桐 (`chuwa-ni-chochin-giri`).** Lantern-shaped paulownia with four openings and a scalloped band from frame 11 of the 1892 crest book. 1892年の紋帳の11コマから、四つの穴と波形の帯を持つ提灯桐を描きました。
 
 - **包み梅 (`tsutsumi-ume`).** Six plum blossoms and two buds over folded wrapping from frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、包みに梅の花六つと蕾二つを添えた紋を描きました。

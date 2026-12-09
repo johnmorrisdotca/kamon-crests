@@ -1,6 +1,6 @@
 # The catalogue
 
-1146 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1147 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1002,6 +1002,7 @@
 | 1137 | `hanare-mitsu-domoe` | 離れ三つ巴 | Three separated round tomoe | tomoe | count | none | tomoe ×3 | 978 |
 | 1135 | `komochi-mitsu-domoe` | 子持ち三つ巴 | Three tomoe with children | tomoe | count | none | tomoe ×3 | 1282 |
 | 88 | `migi-mitsu-tomoe` | 右三つ巴 | Right three-comma tomoe | tomoe | count | none | tomoe ×3 | 633 |
+| 1149 | `suji-iri-mitsu-domoe` | 筋入り三つ巴 | Three ribbed tomoe | tomoe | count | none | tomoe ×3 | 21729 |
 | 139 | `maru-ni-hidari-futatsu-tomoe` | 丸に左二つ巴 | Left two-comma tomoe in a circle | tomoe | frame | ring-medium | tomoe ×2 | 678 |
 | 974 | `maru-ni-migi-futatsu-tomoe` *variant* | 丸に右二つ巴 | Right two-comma tomoe in a circle | tomoe | frame | ring-medium | tomoe ×2 | 678 |
 | 574 | `wachigai-tomoe` | 輪違い巴 | Two interlaced tomoe rings | tomoe | arrangement | none | tomoe ×2 | 1251 |

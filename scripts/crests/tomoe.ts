@@ -10,6 +10,7 @@ import { hosoMitsuDomoeBuild } from "./drawn/hoso-mitsu-domoe.ts";
 import { komochiMitsuDomoeBuild } from "./drawn/komochi-mitsu-domoe.ts";
 import { kumiTomoeBuild } from "./drawn/kumi-tomoe.ts";
 import { hanareMitsuDomoeBuild } from "./drawn/hanare-mitsu-domoe.ts";
+import { sujiIriMitsuDomoeBuild } from "./drawn/suji-iri-mitsu-domoe.ts";
 import { defineCrest, fam } from "./util.ts";
 
 // The outer circle is 100 about the centre, one unit a hundredth of its radius.
@@ -509,4 +510,26 @@ export const hanareMitsuDomoe = defineCrest({
   measured: "The three printed discs measure roughly 140–145 pixels across. Use circles of radius 44 on a radius of 51.5, and take the open white curl from the upper printed disc.",
   source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, first row, fourth column from the right: たち□ともゑ", ja: "右頁、一段目、右から四列目「たち□ともゑ」" }, read: "2026-12-09", measured: true },
   build: hanareMitsuDomoeBuild,
+});
+
+export const sujiIriMitsuDomoe = defineCrest({
+  id: "suji-iri-mitsu-domoe",
+  name: { en: "Three ribbed tomoe", ja: "筋入り三つ巴" },
+  reading: "すじいりみつどもえ",
+  romaji: "suji iri mitsudomoe",
+  frame: "none",
+  motifs: [{ motif: "tomoe", count: 3, arrangement: "radial", turn: "right" }],
+  families: [],
+  aliases: ["striped triple tomoe", "三ッ巴□せを"],
+  construction: {
+    en: "Strike a round hub and a hooked sector. Its bend has two tangent circular arcs, with ruled ribs splayed across the curved panels. Repeat the sector by thirds of a turn.",
+    ja: "丸い中心と巻き込む一片を作ります。巻き目は接する二つの円弧で作り、湾曲した面に筋を扇状に引きます。一片を120度ずつ回します。",
+  },
+  note: {
+    en: "The caption begins with three tomoe and its ending remains uncertain. The title describes the ribs. The irregular spacing of the print is made even by turning the first sector.",
+    ja: "銘の冒頭は三つ巴と読めますが、後半には判読しきれない箇所があります。筋を手がかりに名を付け、原図のまちまちな間隔は一片を回して整えました。",
+  },
+  measured: "Frame 8 R3 C2 shows three notched sectors, three contrasting fields of ribs in each, and a round hub. The rounded outer edge and the hub measure about 156 and 20 pixels in radius, giving 96 and 12 units. Set the curl with tangent radii 30 and 72 units from its measured bend. The printed notches lie at about 32°, 145°, and 246° from the right. Place them at 23°, 143°, and 263° to repeat the three sectors exactly. The visible cap, sweep and foot ribs fan from three separate centres measured in the print, with angular steps of 4.5°, 5.3° and 5.5° to regularise their spacing.",
+  source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "right page, third row, second column from the right: 三ッ巴□せを", ja: "右頁、三段目、右から二列目「三ッ巴□せを」" }, read: "2026-12-09", measured: true },
+  build: sujiIriMitsuDomoeBuild,
 });

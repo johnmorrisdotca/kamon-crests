@@ -4346,6 +4346,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `migi-mitsu-tomoe` family source | 野村（宇多源氏支流） — 沼田頼輔『日本紋章学』639コマ | Nomura (Uda Genji branch) — Numata, Japanese Heraldry, frame 639 |
 | `migi-mitsu-tomoe` family source | 馬場（清和源氏武田支流） — 『日本紋章学』（1926年）639コマ | Baba (Seiwa Genji, Takeda branch) — Japanese Heraldry (1926), frame 639 |
 | `migi-mitsu-tomoe` family source | 内山（藤原氏） — 『日本紋章学』（1926年）642コマ | Uchiyama (Fujiwara) — Japanese Heraldry (1926), frame 642 |
+| `suji-iri-mitsu-domoe` name | 筋入り三つ巴 (すじいりみつどもえ) | Three ribbed tomoe |
+| `suji-iri-mitsu-domoe` construction | 丸い中心と巻き込む一片を作ります。巻き目は接する二つの円弧で作り、湾曲した面に筋を扇状に引きます。一片を120度ずつ回します。 | Strike a round hub and a hooked sector. Its bend has two tangent circular arcs, with ruled ribs splayed across the curved panels. Repeat the sector by thirds of a turn. |
+| `suji-iri-mitsu-domoe` note | 銘の冒頭は三つ巴と読めますが、後半には判読しきれない箇所があります。筋を手がかりに名を付け、原図のまちまちな間隔は一片を回して整えました。 | The caption begins with three tomoe and its ending remains uncertain. The title describes the ribs. The irregular spacing of the print is made even by turning the first sector. |
+| `suji-iri-mitsu-domoe` source, place | 右頁、三段目、右から二列目「三ッ巴□せを」 | right page, third row, second column from the right: 三ッ巴□せを |
 | `maru-ni-hidari-futatsu-tomoe` name | 丸に左二つ巴 (まるにひだりふたつどもえ) | Left two-comma tomoe in a circle |
 | `maru-ni-hidari-futatsu-tomoe` construction | 直径の約10分の1の太さの輪の内側に、細い白線を残して左二つ巴を割り付けます。 | The left two-comma tomoe laid out in the room inside a ring about a tenth of the diameter thick, a narrow white line between them. |
 | `maru-ni-hidari-futatsu-tomoe` source, place | 右頁、四段目、右から一列目「丸に二ッともゑ」 | right page, fourth row, first column from the right: 丸に二ッともゑ |

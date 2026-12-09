@@ -12435,6 +12435,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 7 guides, 3 shapes, 16 steps.
 
+## Three ribbed tomoe · 筋入り三つ巴 (`suji-iri-mitsu-domoe`)
+
+Strike a round hub and a hooked sector. Its bend has two tangent circular arcs, with ruled ribs splayed across the curved panels. Repeat the sector by thirds of a turn.
+
+丸い中心と巻き込む一片を作ります。巻き目は接する二つの円弧で作り、湾曲した面に筋を扇状に引きます。一片を120度ずつ回します。
+
+Note: The caption begins with three tomoe and its ending remains uncertain. The title describes the ribs. The irregular spacing of the print is made even by turning the first sector. (銘の冒頭は三つ巴と読めますが、後半には判読しきれない箇所があります。筋を手がかりに名を付け、原図のまちまちな間隔は一片を回して整えました。)
+
+Measured: Frame 8 R3 C2 shows three notched sectors, three contrasting fields of ribs in each, and a round hub. The rounded outer edge and the hub measure about 156 and 20 pixels in radius, giving 96 and 12 units. Set the curl with tangent radii 30 and 72 units from its measured bend. The printed notches lie at about 32°, 145°, and 246° from the right. Place them at 23°, 143°, and 263° to repeat the three sectors exactly. The visible cap, sweep and foot ribs fan from three separate centres measured in the print, with angular steps of 4.5°, 5.3° and 5.5° to regularise their spacing.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, right page, third row, second column from the right: 三ッ巴□せを (右頁、三段目、右から二列目「三ッ巴□せを」); public domain (保護期間満了); read 2026-12-09.
+
+177 guides, 4 shapes, 216 steps.
+
 ## Left two-comma tomoe in a circle · 丸に左二つ巴 (`maru-ni-hidari-futatsu-tomoe`)
 
 The left two-comma tomoe laid out in the room inside a ring about a tenth of the diameter thick, a narrow white line between them.

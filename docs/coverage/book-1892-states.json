@@ -461,7 +461,10 @@
       ]
     },
     "8-R-3-2": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "suji-iri-mitsu-domoe"
+      ]
     },
     "8-R-3-3": {
       "status": "missing"
@@ -7012,9 +7015,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1010,
+      "drawn": 1011,
       "missing": 228,
-      "held": 58
+      "held": 57
     },
     "frames": {
       "5": {
@@ -7037,9 +7040,9 @@
       },
       "8": {
         "cells": 32,
-        "drawn": 20,
+        "drawn": 21,
         "missing": 8,
-        "held": 4
+        "held": 3
       },
       "9": {
         "cells": 32,
@@ -7297,9 +7300,9 @@
       },
       "8R": {
         "cells": 16,
-        "drawn": 6,
+        "drawn": 7,
         "missing": 8,
-        "held": 2
+        "held": 1
       },
       "8L": {
         "cells": 16,

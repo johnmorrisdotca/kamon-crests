@@ -88,7 +88,7 @@
   {"frame": 8, "page": "R", "row": 2, "col": 3, "label": "子持三羽はと", "name": "子持ち三羽鳩", "reading": "こもちさんわばと", "family": "鳩", "labelConfidence": "sure", "ourId": null},
   {"frame": 8, "page": "R", "row": 2, "col": 4, "label": "おやこ鳩", "name": "親子鳩", "reading": "おやこばと", "family": "鳩", "labelConfidence": "sure", "ourId": null},
   {"frame": 8, "page": "R", "row": 3, "col": 1, "label": "三ッワリ羽根", "name": "三つ割り羽根", "reading": "みつわりはね", "family": "羽根", "labelConfidence": "sure", "ourId": "mitsuwari-hane"},
-  {"frame": 8, "page": "R", "row": 3, "col": 2, "label": "三ッ巴□せを", "name": null, "reading": null, "family": null, "labelConfidence": "unsure", "ourId": null},
+  {"frame": 8, "page": "R", "row": 3, "col": 2, "label": "三ッ巴□せを", "name": null, "reading": null, "family": "巴", "labelConfidence": "unsure", "ourId": "suji-iri-mitsu-domoe"},
   {"frame": 8, "page": "R", "row": 3, "col": 3, "label": "丸ニつえ鳩", "name": "丸に杖鳩", "reading": "まるにつえばと", "family": "鳩", "labelConfidence": "sure", "ourId": null},
   {"frame": 8, "page": "R", "row": 3, "col": 4, "label": "はんしやう", "name": "半鐘", "reading": "はんしょう", "family": "鐘", "labelConfidence": "sure", "ourId": "hansho"},
   {"frame": 8, "page": "R", "row": 4, "col": 1, "label": "四ッ羽根", "name": "四つ羽根", "reading": "よつはね", "family": "羽根", "labelConfidence": "sure", "ourId": null},
