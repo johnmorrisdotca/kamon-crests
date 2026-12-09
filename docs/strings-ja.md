@@ -1744,6 +1744,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `itowa-ni-tachibana` name | 糸輪に橘 (いとわにたちばな) | Tachibana in a thin ring |
 | `itowa-ni-tachibana` construction | 糸輪の中に、幅広い橘の実と五枚のとがった葉を収めます。上の葉は上へ扇状に広がり、下の長い二枚は立った茎の両側に伸びます。茎の下端は短く広がります。 | A broad orange and five pointed leaves fill a thread ring. The upper leaves fan upwards and two longer leaves spread beside the upright stem. The stem widens into a short foot. |
 | `itowa-ni-tachibana` source, place | 右頁、三段目、右から四列目「糸ワニたちばな」 | right page, third row, fourth column from the right: 糸ワニたちばな |
+| `daki-tachibana` name | 抱き橘 (だきたちばな) | Embracing tachibana |
+| `daki-tachibana` construction | 二つの実が、抱きかかえるような長い葉の間から立ち上がります。茎は切り口の上で交差します。 | Two fruits rise between long enclosing leaves. Their stems cross above two cut ends at the foot. |
+| `daki-tachibana` note | 実と葉を左右でそろえます。茎が交差するところでは前後を分けて描きます。 | Mirror the paired fruits and leaves. Keep the front and back stalks distinct at their crossing. |
+| `daki-tachibana` source, place | 左頁、四段目、右から三列目「だき立花」 | left page, fourth row, third column from the right: だき立花 |
 | `musubi-tachibana` name | 結び橘 (むすびたちばな) | Knotted tachibana |
 | `musubi-tachibana` construction | 二つの実が、小さな角張った結び目を挟んで向かい合います。茎から長い弧を描く葉が伸び、両側で細くなります。 | Two fruits face each other across a small angular knot. Long bowed leaves extend from their stems and taper at the sides. |
 | `musubi-tachibana` note | 上の半分を180度回して下に置きます。結び目の両脇と葉の間を白く残します。 | Place the lower portion at a half-turn from the upper one. Keep the opening beside the tie and the narrow cuts between the leaves. |

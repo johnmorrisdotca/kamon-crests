@@ -3659,6 +3659,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 73 guides, 8 shapes, 135 steps.
 
+## Embracing tachibana · 抱き橘 (`daki-tachibana`)
+
+Two fruits rise between long enclosing leaves. Their stems cross above two cut ends at the foot.
+
+二つの実が、抱きかかえるような長い葉の間から立ち上がります。茎は切り口の上で交差します。
+
+Note: Mirror the paired fruits and leaves. Keep the front and back stalks distinct at their crossing. (実と葉を左右でそろえます。茎が交差するところでは前後を分けて描きます。)
+
+Measured: The paired fruits are about 86 and 91 print pixels wide. Reflect one fruit and its leaf group on the upright axis, keeping the central parted leaf and the separate ends of the crossing stalks.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, fourth row, third column from the right: だき立花 (左頁、四段目、右から三列目「だき立花」); public domain (保護期間満了); read 2026-12-09.
+
+2 guides, 5 shapes, 11 steps.
+
 ## Knotted tachibana · 結び橘 (`musubi-tachibana`)
 
 Two fruits face each other across a small angular knot. Long bowed leaves extend from their stems and taper at the sides.

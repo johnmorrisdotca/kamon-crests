@@ -2666,7 +2666,10 @@
       ]
     },
     "20-L-4-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "daki-tachibana"
+      ]
     },
     "20-L-4-4": {
       "status": "missing"
@@ -6931,8 +6934,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 983,
-      "missing": 247,
+      "drawn": 984,
+      "missing": 246,
       "held": 66
     },
     "frames": {
@@ -7028,8 +7031,8 @@
       },
       "20": {
         "cells": 32,
-        "drawn": 29,
-        "missing": 3,
+        "drawn": 30,
+        "missing": 2,
         "held": 0
       },
       "21": {
@@ -7366,8 +7369,8 @@
       },
       "20L": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 3,
+        "drawn": 14,
+        "missing": 2,
         "held": 0
       },
       "21R": {

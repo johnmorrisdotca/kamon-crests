@@ -91,6 +91,7 @@
   "daki-omodaka": [{"revision":1,"version":"1.3.0","hash":"9065c5c7f50e5a30"}],
   "daki-shuro": [{"revision":1,"version":"1.17.0","hash":"4678f6c2a348221c"}],
   "daki-sumire": [{"revision":1,"version":"0.31.0","hash":"4e3e3bea4d4391ea"}],
+  "daki-tachibana": [{"revision":1,"version":"next","hash":"0e8afe9f99ebd05d"}],
   "daki-takanoha": [{"revision":1,"version":"0.35.0","hash":"c870532e090ed1bb"}],
   "dakiawase-omodaka": [{"revision":1,"version":"0.30.0","hash":"636f589d5fa9f0d6"}],
   "eda-maru-nanten": [{"revision":1,"version":"0.35.0","hash":"8c25a4a035bef31b"}],
