@@ -1857,6 +1857,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 7 guides, 6 shapes, 19 steps.
 
+## One balloon flower in a circle · 丸に一つ桔梗 (`maru-ni-hitotsu-kikyo`)
+
+A single side-view flower stands inside a ring. Pointed rear petals rise around a short curl. The two front petals fan from a chalice-shaped base, which curves down to a short foot.
+
+輪の中に、横から見た桔梗を一輪立てます。短い巻きのまわりに、先のとがった奥の花びらが立ちます。手前の二枚は杯のような形から広がり、下には短い曲がった足を置きます。
+
+Measured: The ring spans approximately 306 pixels. Its two ruled boundaries are about 20 pixels apart where they meet the horizontal centre line, or about 0.065 of the span. The package ring is 16.8 on a span of 192. The flower extends about 177 pixels across, and from 44 to 301 vertically. Its swept foot and broad front cup are retained. The fan of dark lines becomes seven short ruled white rays.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, right page, first row, fourth column from the right: 丸ニ一ッききやう (右頁、一段目、右から四列目「丸ニ一ッききやう」); public domain (保護期間満了); read 2026-11-26.
+
+64 guides, 4 shapes, 110 steps.
+
 ## Balloon flower seen from the side · 横見花桔梗 (`yokomi-hana-kikyo`)
 
 The side view has wide petals above a calyx and a short bent stem. The fan of stamens stays visible at the upper fold.
@@ -1956,18 +1968,6 @@ The bellflower inside a ring about a tenth of the diameter thick.
 Variant: No cell of its own in the 1892 crest book: frames 40 and 41 have no bellflower in a ring seen from the front: 41 R r1 c4 丸に一ッききやう is one bellflower seen from the side, and 40 R r2 c3 石持ききやう sits in a black disc. Its bellflower is the package's 桔梗 kikyo, whose nearest cell is 土岐ききやう (frame 40, right page, first row, fourth column), set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。40コマと41コマには、正面から見た桔梗を輪に入れた図がありません。41コマ、右頁、一段目、右から四列目の「丸に一ッききやう」は横から見た桔梗、40コマ、右頁、二段目、右から三列目の「石持ききやう」は黒い丸の中の桔梗です。桔梗はこのパッケージの「桔梗」と同じ形で、紋帳でいちばん近い図は「土岐ききやう」（40コマ、右頁、一段目、右から四列目）です。このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。)
 
 20 guides, 7 shapes, 54 steps.
-
-## One balloon flower in a circle · 丸に一つ桔梗 (`maru-ni-hitotsu-kikyo`)
-
-A single side-view flower stands inside a ring. Pointed rear petals rise around a short curl. The two front petals fan from a chalice-shaped base, which curves down to a short foot.
-
-輪の中に、横から見た桔梗を一輪立てます。短い巻きのまわりに、先のとがった奥の花びらが立ちます。手前の二枚は杯のような形から広がり、下には短い曲がった足を置きます。
-
-Measured: The ring spans approximately 306 pixels. Its two ruled boundaries are about 20 pixels apart where they meet the horizontal centre line, or about 0.065 of the span. The package ring is 16.8 on a span of 192. The flower extends about 177 pixels across, and from 44 to 301 vertically. Its swept foot and broad front cup are retained. The fan of dark lines becomes seven short ruled white rays.
-
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, right page, first row, fourth column from the right: 丸ニ一ッききやう (右頁、一段目、右から四列目「丸ニ一ッききやう」); public domain (保護期間満了); read 2026-11-26.
-
-64 guides, 4 shapes, 110 steps.
 
 ## Double balloon flower in a circle · 丸に八重桔梗 (`maru-ni-yae-kikyo`)
 
@@ -2539,6 +2539,20 @@ Variant: No cell of its own in the 1892 crest book: the book prints the five-thr
 
 87 guides, 8 shapes, 154 steps.
 
+## Lantern paulownia in a middle ring · 中輪に提灯桐 (`chuwa-ni-chochin-giri`)
+
+Strike the measured ring. Draw the pointed crown, two inward curls and the scalloped lower band from reflected compass arcs. Leave four openings in the centre and a white line between the two scalloped layers.
+
+寸法を測った輪を打ちます。とがった頂、内へ巻く二つの曲線、波形の下帯を、左右対称の円弧で作ります。中央に四つの穴を抜き、二重の波形の間に白い線を残します。
+
+Note: The book calls this a middle ring. This drawing keeps the lighter printed ring and draws the shoulders in far enough to leave an even separation. (紋帳では中輪と呼びます。原図に見える細めの輪を残し、両肩を少し内側に収めて輪との間に白を残しました。)
+
+Measured: Frame 11 L3 C3 supplies the ring, reflected arc stations, and four openings. The outer and inner ring radii measure about 145 and 128 crop pixels. The drawing uses 0.66 units per crop pixel and 11-unit ring weight. The right side gives the arc stations, with the top shoulder shortened to clear the ring.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, left page, third row, third column from the right: 中ワニちやうちん桐 (左頁、三段目、右から三列目「中ワニちやうちん桐」); public domain (保護期間満了); read 2026-12-09.
+
+80 guides, 3 shapes, 113 steps.
+
 ## Paulownia cord knot · 総角桐 (`agemaki-kiri`)
 
 A cord loops to each side and hangs below the knot. Another loop rises between two small flowers on slanting stems.
@@ -2802,20 +2816,6 @@ Spread two veined leaves to the sides and point the third down. Three broad clus
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, fourth row, third column from the right: 桐びし (左頁、四段目、右から三列目「桐びし」); public domain (保護期間満了); read 2026-11-27.
 
 85 guides, 7 shapes, 173 steps.
-
-## Lantern paulownia in a middle ring · 中輪に提灯桐 (`chuwa-ni-chochin-giri`)
-
-Strike the measured ring. Draw the pointed crown, two inward curls and the scalloped lower band from reflected compass arcs. Leave four openings in the centre and a white line between the two scalloped layers.
-
-寸法を測った輪を打ちます。とがった頂、内へ巻く二つの曲線、波形の下帯を、左右対称の円弧で作ります。中央に四つの穴を抜き、二重の波形の間に白い線を残します。
-
-Note: The book calls this a middle ring. This drawing keeps the lighter printed ring and draws the shoulders in far enough to leave an even separation. (紋帳では中輪と呼びます。原図に見える細めの輪を残し、両肩を少し内側に収めて輪との間に白を残しました。)
-
-Measured: Frame 11 L3 C3 supplies the ring, reflected arc stations, and four openings. The outer and inner ring radii measure about 145 and 128 crop pixels. The drawing uses 0.66 units per crop pixel and 11-unit ring weight. The right side gives the arc stations, with the top shoulder shortened to clear the ring.
-
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, left page, third row, third column from the right: 中ワニちやうちん桐 (左頁、三段目、右から三列目「中ワニちやうちん桐」); public domain (保護期間満了); read 2026-12-09.
-
-80 guides, 3 shapes, 113 steps.
 
 ## Facing paulownias in a lozenge · 向かい桐菱 (`mukai-kiri-bishi`)
 

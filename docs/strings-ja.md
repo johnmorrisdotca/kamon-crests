@@ -1196,6 +1196,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yase-kikyo` name | 痩せ桔梗 (やせききょう) | Thin balloon flower |
 | `yase-kikyo` construction | 細長く先のとがった花びら五枚を置きます。各花びらは、同じ大きさの二つの円が重なった部分の形です。根元には短いレンズ形の白いしべを抜き、円い中心のまわりに細いすき間を残します。 | Five slender pointed petals, each a lens between two matching circles. A short lens clears the stamen near the foot. The petals stand just clear of the round heart. |
 | `yase-kikyo` source, place | 左頁、一段目、右から二列目「やせききやう」 | left page, first row, second column from the right: やせききやう |
+| `maru-ni-hitotsu-kikyo` name | 丸に一つ桔梗 (まるにひとつききょう) | One balloon flower in a circle |
+| `maru-ni-hitotsu-kikyo` construction | 輪の中に、横から見た桔梗を一輪立てます。短い巻きのまわりに、先のとがった奥の花びらが立ちます。手前の二枚は杯のような形から広がり、下には短い曲がった足を置きます。 | A single side-view flower stands inside a ring. Pointed rear petals rise around a short curl. The two front petals fan from a chalice-shaped base, which curves down to a short foot. |
+| `maru-ni-hitotsu-kikyo` source, place | 右頁、一段目、右から四列目「丸ニ一ッききやう」 | right page, first row, fourth column from the right: 丸ニ一ッききやう |
 | `yokomi-hana-kikyo` name | 横見花桔梗 (よこみはなききょう) | Balloon flower seen from the side |
 | `yokomi-hana-kikyo` construction | 横から見た花の広い花びらの下に、がくと短く曲がった茎が続きます。上の折れ目には扇状のおしべが見えます。 | The side view has wide petals above a calyx and a short bent stem. The fan of stamens stays visible at the upper fold. |
 | `yokomi-hana-kikyo` note | 茎の傾きと、左右で違う花びらの折れ方を残します。紙の小さな汚れは取り除きました。 | Keep the lean of the stem and the unequal folds of the paired edges. Clear isolated marks on the paper. |
@@ -1225,9 +1228,6 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-kikyo` construction | 直径の約10分の1の太さの輪の中に桔梗を収めます。 | The bellflower inside a ring about a tenth of the diameter thick. |
 | `maru-ni-kikyo` variant source | 1892年の紋帳に、この紋そのものの図はありません。40コマと41コマには、正面から見た桔梗を輪に入れた図がありません。41コマ、右頁、一段目、右から四列目の「丸に一ッききやう」は横から見た桔梗、40コマ、右頁、二段目、右から三列目の「石持ききやう」は黒い丸の中の桔梗です。桔梗はこのパッケージの「桔梗」と同じ形で、紋帳でいちばん近い図は「土岐ききやう」（40コマ、右頁、一段目、右から四列目）です。このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: frames 40 and 41 have no bellflower in a ring seen from the front: 41 R r1 c4 丸に一ッききやう is one bellflower seen from the side, and 40 R r2 c3 石持ききやう sits in a black disc. Its bellflower is the package's 桔梗 kikyo, whose nearest cell is 土岐ききやう (frame 40, right page, first row, fourth column), set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book. |
 | `maru-ni-kikyo` family | 土岐 (とき) | Toki |
-| `maru-ni-hitotsu-kikyo` name | 丸に一つ桔梗 (まるにひとつききょう) | One balloon flower in a circle |
-| `maru-ni-hitotsu-kikyo` construction | 輪の中に、横から見た桔梗を一輪立てます。短い巻きのまわりに、先のとがった奥の花びらが立ちます。手前の二枚は杯のような形から広がり、下には短い曲がった足を置きます。 | A single side-view flower stands inside a ring. Pointed rear petals rise around a short curl. The two front petals fan from a chalice-shaped base, which curves down to a short foot. |
-| `maru-ni-hitotsu-kikyo` source, place | 右頁、一段目、右から四列目「丸ニ一ッききやう」 | right page, first row, fourth column from the right: 丸ニ一ッききやう |
 | `maru-ni-yae-kikyo` name | 丸に八重桔梗 (まるにやえききょう) | Double balloon flower in a circle |
 | `maru-ni-yae-kikyo` construction | 八重桔梗を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。 | The double balloon flower scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it. |
 | `maru-ni-yae-kikyo` source, place | 右頁、二段目、右から四列目「八重ききやう」 | right page, second row, fourth column from the right: 八重ききやう |
@@ -1407,6 +1407,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `gosan-no-kiri` family source | 野田（狛氏）、松村（滋野氏） — 『日本紋章学』（1926年）254コマ | Noda (Koma clan) · Matsumura (Shigeno clan) — Japanese Heraldry (1926), frame 254 |
 | `gosan-no-kiri` family source | 小沢（清和源氏松平支流）、成田 — 『日本紋章学』（1926年）249コマ | Ozawa (Seiwa Genji, Matsudaira branch) · Narita — Japanese Heraldry (1926), frame 249 |
 | `gosan-no-kiri` family source | 尾崎 — 『日本紋章学』（1926年）252コマ | Ozaki — Japanese Heraldry (1926), frame 252 |
+| `chuwa-ni-chochin-giri` name | 中輪に提灯桐 (ちゅうわにちょうちんぎり) | Lantern paulownia in a middle ring |
+| `chuwa-ni-chochin-giri` construction | 寸法を測った輪を打ちます。とがった頂、内へ巻く二つの曲線、波形の下帯を、左右対称の円弧で作ります。中央に四つの穴を抜き、二重の波形の間に白い線を残します。 | Strike the measured ring. Draw the pointed crown, two inward curls and the scalloped lower band from reflected compass arcs. Leave four openings in the centre and a white line between the two scalloped layers. |
+| `chuwa-ni-chochin-giri` note | 紋帳では中輪と呼びます。原図に見える細めの輪を残し、両肩を少し内側に収めて輪との間に白を残しました。 | The book calls this a middle ring. This drawing keeps the lighter printed ring and draws the shoulders in far enough to leave an even separation. |
+| `chuwa-ni-chochin-giri` source, place | 左頁、三段目、右から三列目「中ワニちやうちん桐」 | left page, third row, third column from the right: 中ワニちやうちん桐 |
 | `agemaki-kiri` name | 総角桐 (あげまきぎり) | Paulownia cord knot |
 | `agemaki-kiri` construction | 結び目から紐を左右と下に輪にして広げます。斜めの茎についた小さな花二つの間に、もう一つの輪を立てます。 | A cord loops to each side and hangs below the knot. Another loop rises between two small flowers on slanting stems. |
 | `agemaki-kiri` source, place | 左頁、二段目、右から一列目「あげまきぎり」 | left page, second row, first column from the right: あげまきぎり |
@@ -1500,10 +1504,6 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kiri-bishi` name | 桐菱 (きりびし) | Paulownia lozenge |
 | `kiri-bishi` construction | 葉脈のある葉を左右に広げ、三枚目を下に向けます。葉の付け根の後ろに幅広い花の房を三つ立て、菱の上辺をつくります。 | Spread two veined leaves to the sides and point the third down. Three broad clusters of flowers rise behind the joint and form the upper sides of a lozenge. |
 | `kiri-bishi` source, place | 左頁、四段目、右から三列目「桐びし」 | left page, fourth row, third column from the right: 桐びし |
-| `chuwa-ni-chochin-giri` name | 中輪に提灯桐 (ちゅうわにちょうちんぎり) | Lantern paulownia in a middle ring |
-| `chuwa-ni-chochin-giri` construction | 寸法を測った輪を打ちます。とがった頂、内へ巻く二つの曲線、波形の下帯を、左右対称の円弧で作ります。中央に四つの穴を抜き、二重の波形の間に白い線を残します。 | Strike the measured ring. Draw the pointed crown, two inward curls and the scalloped lower band from reflected compass arcs. Leave four openings in the centre and a white line between the two scalloped layers. |
-| `chuwa-ni-chochin-giri` note | 紋帳では中輪と呼びます。原図に見える細めの輪を残し、両肩を少し内側に収めて輪との間に白を残しました。 | The book calls this a middle ring. This drawing keeps the lighter printed ring and draws the shoulders in far enough to leave an even separation. |
-| `chuwa-ni-chochin-giri` source, place | 左頁、三段目、右から三列目「中ワニちやうちん桐」 | left page, third row, third column from the right: 中ワニちやうちん桐 |
 | `mukai-kiri-bishi` name | 向かい桐菱 (むかいきりびし) | Facing paulownias in a lozenge |
 | `mukai-kiri-bishi` construction | 桐の房を二つ、互いに向けます。広げた葉で菱の長い辺をつくり、中心のすき間に小さな花を向かい合わせます。 | Two paulownia sprays turn towards each other. Their leaves define the long sides of a lozenge and a pair of small flowers faces across its centre. |
 | `mukai-kiri-bishi` source, place | 右頁、四段目、右から四列目「向ひ桐びし」 | right page, fourth row, fourth column from the right: 向ひ桐びし |
