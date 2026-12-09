@@ -1192,9 +1192,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yase-kikyo` name | 痩せ桔梗 (やせききょう) | Thin balloon flower |
 | `yase-kikyo` construction | 細長く先のとがった花びら五枚を置きます。各花びらは、同じ大きさの二つの円が重なった部分の形です。根元には短いレンズ形の白いしべを抜き、円い中心のまわりに細いすき間を残します。 | Five slender pointed petals, each a lens between two matching circles. A short lens clears the stamen near the foot. The petals stand just clear of the round heart. |
 | `yase-kikyo` source, place | 左頁、一段目、右から二列目「やせききやう」 | left page, first row, second column from the right: やせききやう |
-| `maru-ni-hitotsu-kikyo` name | 丸に一つ桔梗 (まるにひとつききょう) | One balloon flower in a circle |
-| `maru-ni-hitotsu-kikyo` construction | 輪の中に、横から見た桔梗を一輪立てます。短い巻きのまわりに、先のとがった奥の花びらが立ちます。手前の二枚は杯のような形から広がり、下には短い曲がった足を置きます。 | A single side-view flower stands inside a ring. Pointed rear petals rise around a short curl. The two front petals fan from a chalice-shaped base, which curves down to a short foot. |
-| `maru-ni-hitotsu-kikyo` source, place | 右頁、一段目、右から四列目「丸ニ一ッききやう」 | right page, first row, fourth column from the right: 丸ニ一ッききやう |
+| `yokomi-hana-kikyo` name | 横見花桔梗 (よこみはなききょう) | Balloon flower seen from the side |
+| `yokomi-hana-kikyo` construction | 横から見た花の広い花びらの下に、がくと短く曲がった茎が続きます。上の折れ目には扇状のおしべが見えます。 | The side view has wide petals above a calyx and a short bent stem. The fan of stamens stays visible at the upper fold. |
+| `yokomi-hana-kikyo` note | 茎の傾きと、左右で違う花びらの折れ方を残します。紙の小さな汚れは取り除きました。 | Keep the lean of the stem and the unequal folds of the paired edges. Clear isolated marks on the paper. |
+| `yokomi-hana-kikyo` source, place | 左頁、三段目、右から一列目「よこ見花ききやう」 | left page, third row, first column from the right: よこ見花ききやう |
 | `kikyo-no-chiru-eda` name | 桔梗の散る枝 (ききょうのちるえだ) | Bellflower sprig |
 | `kikyo-no-chiru-eda` construction | 墨で描いた桔梗を、大きさと向きを変えて三つ置きます。花の筋と枝のすき間を同じ幅で切り、先細りの枝に蕾を五つ置きます。 | Set three solid bellflower cups at different sizes and turns. Cut the rays and stalk seam in one paper width. Five buds sit on the tapering branches. |
 | `kikyo-no-chiru-eda` source, place | 左頁、二段目、右から三列目「桔梗のちる枝」 | left page, second row, third column from the right: 桔梗のちる枝 |
@@ -1220,6 +1221,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-kikyo` construction | 直径の約10分の1の太さの輪の中に桔梗を収めます。 | The bellflower inside a ring about a tenth of the diameter thick. |
 | `maru-ni-kikyo` variant source | 1892年の紋帳に、この紋そのものの図はありません。40コマと41コマには、正面から見た桔梗を輪に入れた図がありません。41コマ、右頁、一段目、右から四列目の「丸に一ッききやう」は横から見た桔梗、40コマ、右頁、二段目、右から三列目の「石持ききやう」は黒い丸の中の桔梗です。桔梗はこのパッケージの「桔梗」と同じ形で、紋帳でいちばん近い図は「土岐ききやう」（40コマ、右頁、一段目、右から四列目）です。このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。 | No cell of its own in the 1892 crest book: frames 40 and 41 have no bellflower in a ring seen from the front: 41 R r1 c4 丸に一ッききやう is one bellflower seen from the side, and 40 R r2 c3 石持ききやう sits in a black disc. Its bellflower is the package's 桔梗 kikyo, whose nearest cell is 土岐ききやう (frame 40, right page, first row, fourth column), set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book. |
 | `maru-ni-kikyo` family | 土岐 (とき) | Toki |
+| `maru-ni-hitotsu-kikyo` name | 丸に一つ桔梗 (まるにひとつききょう) | One balloon flower in a circle |
+| `maru-ni-hitotsu-kikyo` construction | 輪の中に、横から見た桔梗を一輪立てます。短い巻きのまわりに、先のとがった奥の花びらが立ちます。手前の二枚は杯のような形から広がり、下には短い曲がった足を置きます。 | A single side-view flower stands inside a ring. Pointed rear petals rise around a short curl. The two front petals fan from a chalice-shaped base, which curves down to a short foot. |
+| `maru-ni-hitotsu-kikyo` source, place | 右頁、一段目、右から四列目「丸ニ一ッききやう」 | right page, first row, fourth column from the right: 丸ニ一ッききやう |
 | `maru-ni-yae-kikyo` name | 丸に八重桔梗 (まるにやえききょう) | Double balloon flower in a circle |
 | `maru-ni-yae-kikyo` construction | 八重桔梗を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。 | The double balloon flower scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it. |
 | `maru-ni-yae-kikyo` source, place | 右頁、二段目、右から四列目「八重ききやう」 | right page, second row, fourth column from the right: 八重ききやう |

@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **横見花桔梗 (`yokomi-hana-kikyo`).** Balloon flower seen from the side from frame 40 of the 1892 crest book. 1892年の紋帳の40コマから、横見花桔梗を描きました。
+
 - **開き咲き桔梗 (`hirakisaki-kikyo`).** Open balloon flower from frame 40 of the 1892 crest book. 1892年の紋帳の40コマから、開き咲き桔梗を描きました。
 
 - **三つ寄せ元見桔梗 (`mitsu-yose-kikyo-profile`).** Three gathered balloon flower backs from frame 40 of the 1892 crest book. 1892年の紋帳の40コマから、三つ寄せ元見桔梗を描きました。

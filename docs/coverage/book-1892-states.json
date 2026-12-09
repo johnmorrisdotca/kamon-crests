@@ -6075,7 +6075,10 @@
       ]
     },
     "40-L-3-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "yokomi-hana-kikyo"
+      ]
     },
     "40-L-3-2": {
       "status": "drawn",
@@ -6991,8 +6994,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1003,
-      "missing": 230,
+      "drawn": 1004,
+      "missing": 229,
       "held": 63
     },
     "frames": {
@@ -7208,8 +7211,8 @@
       },
       "40": {
         "cells": 32,
-        "drawn": 29,
-        "missing": 3,
+        "drawn": 30,
+        "missing": 2,
         "held": 0
       },
       "41": {
@@ -7666,8 +7669,8 @@
       },
       "40L": {
         "cells": 16,
-        "drawn": 15,
-        "missing": 1,
+        "drawn": 16,
+        "missing": 0,
         "held": 0
       },
       "41R": {

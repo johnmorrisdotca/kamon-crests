@@ -5,6 +5,7 @@ import { kikyoEdaMaruBuild } from "./traced/kikyo-eda-maru.ts";
 import { chigaiKikyoBuild } from "./traced/chigai-kikyo.ts";
 import { mitsuYoseKikyoProfileBuild } from "./traced/mitsu-yose-kikyo-profile.ts";
 import { hirakisakiKikyoBuild } from "./drawn/hirakisaki-kikyo.ts";
+import { yokomiHanaKikyoBuild } from "./traced/yokomi-hana-kikyo.ts";
 import { defineCrest } from "./util.ts";
 
 export const maruNiHitotsuKikyo = defineCrest({
@@ -145,4 +146,26 @@ export const hirakisakiKikyo = defineCrest({
   measured: "The frame 40 cell sets the upright petal reach at about 148 pixels from the lower centre, and shows five outer petals. Use a reach of 92 units and a 1.7-unit separation from the folded centre.",
   source: { ...SHINSEN_MONCHO, frame: 40, place: { en: "left page, second row, second column from the right: ひらきさきききやう", ja: "左頁、二段目、右から二列目「ひらきさきききやう」" }, read: "2026-12-09", measured: true },
   build: hirakisakiKikyoBuild,
+});
+
+export const yokomiHanaKikyo = defineCrest({
+  id: "yokomi-hana-kikyo",
+  name: { en: "Balloon flower seen from the side", ja: "横見花桔梗" },
+  reading: "よこみはなききょう",
+  romaji: "yokomi hana kikyō",
+  frame: "none",
+  motifs: [{ motif: "bellflower", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["よこ見花ききやう"],
+  construction: {
+    en: "The side view has wide petals above a calyx and a short bent stem. The fan of stamens stays visible at the upper fold.",
+    ja: "横から見た花の広い花びらの下に、がくと短く曲がった茎が続きます。上の折れ目には扇状のおしべが見えます。",
+  },
+  note: {
+    en: "Keep the lean of the stem and the unequal folds of the paired edges. Clear isolated marks on the paper.",
+    ja: "茎の傾きと、左右で違う花びらの折れ方を残します。紙の小さな汚れは取り除きました。",
+  },
+  measured: "The side-facing bloom is about 290 pixels across in frame 40 L r3c1. Keep the calyx, curved foot and white cuts at the stamens at their positions in the cell.",
+  source: { ...SHINSEN_MONCHO, frame: 40, place: { en: "left page, third row, first column from the right: よこ見花ききやう", ja: "左頁、三段目、右から一列目「よこ見花ききやう」" }, read: "2026-12-09", vectorised: true },
+  build: yokomiHanaKikyoBuild,
 });
