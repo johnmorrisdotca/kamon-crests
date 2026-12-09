@@ -6,6 +6,7 @@ import { chigaiKikyoBuild } from "./traced/chigai-kikyo.ts";
 import { mitsuYoseKikyoProfileBuild } from "./traced/mitsu-yose-kikyo-profile.ts";
 import { hirakisakiKikyoBuild } from "./drawn/hirakisaki-kikyo.ts";
 import { yokomiHanaKikyoBuild } from "./traced/yokomi-hana-kikyo.ts";
+import { kakuKobanaKikyoBuild } from "./traced/kaku-kobana-kikyo.ts";
 import { defineCrest } from "./util.ts";
 
 export const maruNiHitotsuKikyo = defineCrest({
@@ -168,4 +169,26 @@ export const yokomiHanaKikyo = defineCrest({
   measured: "The side-facing bloom is about 290 pixels across in frame 40 L r3c1. Keep the calyx, curved foot and white cuts at the stamens at their positions in the cell.",
   source: { ...SHINSEN_MONCHO, frame: 40, place: { en: "left page, third row, first column from the right: よこ見花ききやう", ja: "左頁、三段目、右から一列目「よこ見花ききやう」" }, read: "2026-12-09", vectorised: true },
   build: yokomiHanaKikyoBuild,
+});
+
+export const kakuKobanaKikyo = defineCrest({
+  id: "kaku-kobana-kikyo",
+  name: { en: "Small balloon flowers in a stepped frame", ja: "角枠に小花桔梗" },
+  reading: "かくわくにこばなききょう",
+  romaji: "kakuwaku ni kobana kikyō",
+  frame: "none",
+  motifs: [{ motif: "bellflower", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["小花□ききやう"],
+  construction: {
+    en: "Two small open flowers sit beneath a layered crown in a stepped rounded frame. The four corners of the frame have pairs of compass arcs.",
+    ja: "丸い段のある角枠に、小さな花二輪と重なった上の花を入れます。枠の四隅はコンパスの弧を二つずつ使います。",
+  },
+  note: {
+    en: "The working name describes the frame and flowers. The print's caption remains partly unread.",
+    ja: "枠と花を表す仮の名を付けました。紋帳の名には読めない字が残ります。",
+  },
+  measured: "The print gives a frame about 260 pixels across with paired 14-unit corner arcs at the adopted scale. Its nested limits are set at .95 and .855 of the construction. Reflect the left group of flowers on its upright axis.",
+  source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, second row, fourth column from the right: 小花□ききやう", ja: "右頁、二段目、右から四列目「小花□ききやう」" }, read: "2026-12-09", vectorised: true },
+  build: kakuKobanaKikyoBuild,
 });

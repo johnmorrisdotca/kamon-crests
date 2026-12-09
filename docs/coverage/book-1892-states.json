@@ -6163,7 +6163,10 @@
       ]
     },
     "41-R-2-4": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "kaku-kobana-kikyo"
+      ]
     },
     "41-R-3-1": {
       "status": "missing"
@@ -6994,9 +6997,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1004,
+      "drawn": 1005,
       "missing": 229,
-      "held": 63
+      "held": 62
     },
     "frames": {
       "5": {
@@ -7217,9 +7220,9 @@
       },
       "41": {
         "cells": 32,
-        "drawn": 17,
+        "drawn": 18,
         "missing": 11,
-        "held": 4
+        "held": 3
       },
       "42": {
         "cells": 32,
@@ -7675,9 +7678,9 @@
       },
       "41R": {
         "cells": 16,
-        "drawn": 8,
+        "drawn": 9,
         "missing": 5,
-        "held": 3
+        "held": 2
       },
       "41L": {
         "cells": 16,

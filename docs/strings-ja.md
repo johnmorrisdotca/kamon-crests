@@ -1232,6 +1232,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chigai-kikyo` construction | 花びらが扇状に開く下で、曲がった茎が交わります。手前の花には放射状のおしべを残します。 | Two bent flowering stalks cross between the fan of petals and the low curled feet. The front bloom keeps its radiating stamens. |
 | `chigai-kikyo` note | 交差する形と、曲がった二つの足は紋帳のまま残します。茎の下にあきができます。 | Keep the unequal crossings and the two curved feet. The small spaces beneath the stems remain open. |
 | `chigai-kikyo` source, place | 右頁、三段目、右から四列目「ちがひききやう」 | right page, third row, fourth column from the right: ちがひききやう |
+| `kaku-kobana-kikyo` name | 角枠に小花桔梗 (かくわくにこばなききょう) | Small balloon flowers in a stepped frame |
+| `kaku-kobana-kikyo` construction | 丸い段のある角枠に、小さな花二輪と重なった上の花を入れます。枠の四隅はコンパスの弧を二つずつ使います。 | Two small open flowers sit beneath a layered crown in a stepped rounded frame. The four corners of the frame have pairs of compass arcs. |
+| `kaku-kobana-kikyo` note | 枠と花を表す仮の名を付けました。紋帳の名には読めない字が残ります。 | The working name describes the frame and flowers. The print's caption remains partly unread. |
+| `kaku-kobana-kikyo` source, place | 右頁、二段目、右から四列目「小花□ききやう」 | right page, second row, fourth column from the right: 小花□ききやう |
 | `kikyo-bishi` name | 桔梗菱 (ききょうびし) | Balloon flower lozenge |
 | `kikyo-bishi` construction | 横長の菱の中で、弧で囲んだ二枚の花びらを先が向かい合うように置きます。左右のとがった部分とは白い弧で分けます。上下の先では、弧で仕切った部分に定規で引いた短いしべを三本ずつ入れます。 | A wide lozenge encloses two curved petals facing point to point. White arcs separate them from the pointed sides. At the upper and lower tips, each curved cap has three short ruled rays. |
 | `kikyo-bishi` source, place | 左頁、三段目、右から二列目「桔梗ひし」 | left page, third row, second column from the right: 桔梗ひし |
