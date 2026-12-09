@@ -22,6 +22,7 @@
   "chigai-ine": [{"revision":1,"version":"0.35.0","hash":"f82aa192d5858b24"}],
   "chigai-kama": [{"revision":1,"version":"0.29.0","hash":"81434d511b02c5e8"}],
   "chigai-kanawa": [{"revision":1,"version":"0.33.0","hash":"f0da3504f0988183"}],
+  "chigai-kikyo": [{"revision":1,"version":"next","hash":"33e2a23ed6b31dc8"}],
   "chigai-kodo": [{"revision":1,"version":"0.36.0","hash":"11eb26c5b3fa0955"}],
   "chigai-kuginuki": [{"revision":1,"version":"0.19.0","hash":"596cff2d9d5341c0"},{"revision":2,"version":"1.2.0","hash":"ca08eb6aa4786777"}],
   "chigai-masakari": [{"revision":1,"version":"0.22.0","hash":"eca57b806cb18cb5"}],
