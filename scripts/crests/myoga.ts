@@ -8,6 +8,7 @@ import { mitsuOiMyogaBuild } from "./traced/mitsu-oi-myoga.ts";
 import { hitotsuMyogaTomoeBuild } from "./traced/hitotsu-myoga-tomoe.ts";
 import { mitsuMyogaKuzushiBuild } from "./traced/mitsu-myoga-kuzushi.ts";
 import { myogaBishiBuild } from "./traced/myoga-bishi.ts";
+import { mitsuYoseMyogaBuild } from "./traced/mitsu-yose-myoga.ts";
 import { defineCrest } from "./util.ts";
 
 export const hanadakiMyoga = defineCrest({
@@ -201,4 +202,26 @@ export const myogaBishi = defineCrest({
   measured: "The outline of the cell spans about 325 pixels across and 265 along its axis. Reflect the left half on the upright axis and keep each separately printed vein and scale.",
   source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "right page, fourth row, second column from the right: 茗荷ひし", ja: "右頁、四段目、右から二列目「茗荷ひし」" }, read: "2026-12-09", vectorised: true },
   build: myogaBishiBuild,
+});
+
+export const mitsuYoseMyoga = defineCrest({
+  id: "mitsu-yose-myoga",
+  name: { en: "Three gathered myoga", ja: "三つ寄せ茗荷" },
+  reading: "みつよせみょうが",
+  romaji: "mitsu yose myōga",
+  frame: "none",
+  motifs: [{ motif: "ginger", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッよせめうが"],
+  construction: {
+    en: "Three leafy shoots gather at a round centre. Broad paired scales lead out from the disc toward frilled ends.",
+    ja: "三本の茗荷が丸い中心に集まります。幅広い葉が二枚ずつ、中心からひだのある先へ伸びます。",
+  },
+  note: {
+    en: "Turn the upper shoot by equal thirds and give the hub a true circle. Keep the cuts on the pointed bracts.",
+    ja: "上の茗荷を120度ずつ回し、中心を真円にします。とがった葉の切れ込みを残します。",
+  },
+  measured: "The hub is about 65 pixels across in the print. Strike it at radius 17 in the chosen scale, keep the paper gap around it and repeat the upper leaf group at exact 120° turns.",
+  source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "right page, fourth row, fourth column from the right: 三ッよせめうが", ja: "右頁、四段目、右から四列目「三ッよせめうが」" }, read: "2026-12-09", vectorised: true },
+  build: mitsuYoseMyogaBuild,
 });
