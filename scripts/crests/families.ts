@@ -559,6 +559,7 @@ const KIND_OF: Record<string, VariantKind> = {
   "matsukawa-bishi": "form",
   "kaga-umebachi": "house",
   "inagaki-myoga": "house",
+  "hoso-mitsu-domoe": "form",
   "hojo-uroko": "house",
   "hotta-mokko": "house",
   "hirado-kaji": "house",

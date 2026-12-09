@@ -177,7 +177,7 @@
   {"frame": 10, "page": "L", "row": 4, "col": 4, "label": "鬼かぶと", "name": "鬼兜", "reading": "おにかぶと", "family": "兜", "labelConfidence": "sure", "ourId": null},
   {"frame": 11, "page": "R", "row": 1, "col": 1, "label": "わり鬼かぶと", "name": "割り鬼兜", "reading": "わりおにかぶと", "family": "兜", "labelConfidence": "likely", "ourId": null},
   {"frame": 11, "page": "R", "row": 1, "col": 2, "label": "ワちがひともゑ", "name": "輪違い巴", "reading": "わちがいともえ", "family": "巴", "labelConfidence": "likely", "ourId": "wachigai-tomoe"},
-  {"frame": 11, "page": "R", "row": 1, "col": 3, "label": "細三ッともゑ", "name": "細三つ巴", "reading": "ほそみつどもえ", "family": "巴", "labelConfidence": "sure", "ourId": null},
+  {"frame": 11, "page": "R", "row": 1, "col": 3, "label": "細三ッともゑ", "name": "細三つ巴", "reading": "ほそみつどもえ", "family": "巴", "labelConfidence": "sure", "ourId": "hoso-mitsu-domoe"},
   {"frame": 11, "page": "R", "row": 1, "col": 4, "label": "たち□ともゑ", "name": null, "reading": null, "family": "巴", "labelConfidence": "unsure", "ourId": null},
   {"frame": 11, "page": "R", "row": 2, "col": 1, "label": "左一ッ巴", "name": "左一つ巴", "reading": "ひだりひとつともえ", "family": "巴", "labelConfidence": "sure", "ourId": "hidari-hitotsu-tomoe"},
   {"frame": 11, "page": "R", "row": 2, "col": 2, "label": "丸に三ッともゑ", "name": "丸に左三つ巴", "reading": "まるにひだりみつともえ", "family": "巴", "labelConfidence": "sure", "ourId": "maru-ni-hidari-mitsu-tomoe"},
