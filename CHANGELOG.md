@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **稲垣茗荷 (`inagaki-myoga`).** Facing sprays and forked flower stalks from frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、左右の茗荷と枝分かれする花茎を描きました。
+
 - **三段松皮菱 (`sandan-matsukawa-bishi`).** A stepped lozenge from the distinct frame 43 cell in the 1892 crest book. 1892年の紋帳の43コマから、角が三段の菱を描きました。
 
 - **三つ松皮菱（立体） (`mitsu-matsukawa-bishi-solid`).** Three stepped lozenges folded round a cube, from frame 43 of the 1892 crest book. 1892年の紋帳の43コマから、立方体に見える三つ松皮菱を描きました。

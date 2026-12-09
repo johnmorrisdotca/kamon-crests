@@ -1,5 +1,6 @@
 import { hanadakiMyogaBuild } from "./drawn/myoga.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
+import { inagakiMyogaBuild } from "./traced/inagaki-myoga.ts";
 import { defineCrest } from "./util.ts";
 
 export const hanadakiMyoga = defineCrest({
@@ -17,4 +18,26 @@ export const hanadakiMyoga = defineCrest({
   build(c) {
     hanadakiMyogaBuild(c);
   },
+});
+
+export const inagakiMyoga = defineCrest({
+  id: "inagaki-myoga",
+  name: { en: "Inagaki myoga", ja: "稲垣茗荷" },
+  reading: "いながきみょうが",
+  romaji: "inagaki myōga",
+  frame: "ring-thin",
+  motifs: [{ motif: "ginger", count: 2, arrangement: "facing" }],
+  families: [{"en": "Inagaki", "ja": "稲垣", "reading": "いながき"}],
+  aliases: ["いながきめうが"],
+  construction: {
+    en: "Two flowering myoga shoots face each other within a thin circle. Each has a curved foot and a crown of three flowers on forked stems.",
+    ja: "細輪の中で花の付いた二本の茗荷が向かい合います。それぞれ足が曲がり、枝分かれする茎に三輪の花が付きます。",
+  },
+  note: {
+    en: "Mirror the shoots and retain the narrow ring read from the print. Keep the leaf divisions and leave the space between the feet open.",
+    ja: "左右の茗荷をそろえ、紋帳で測った細い輪を残します。葉を白で分け、二つの足の間をあけます。",
+  },
+  measured: "The ring in frame 42 L r1c1 is about 320 pixels across with a 15-pixel band. Use a 9-unit band and reflect the left shoot at 0.93 of the full drawing so the motif clears the ring. The forked stalk carries three flowers on each side, as in the cell.",
+  source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "left page, first row, first column from the right: いながきめうが", ja: "左頁、一段目、右から一列目「いながきめうが」" }, read: "2026-12-09", vectorised: true },
+  build: inagakiMyogaBuild,
 });

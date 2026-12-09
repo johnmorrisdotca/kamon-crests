@@ -5296,6 +5296,20 @@ Variant: No cell of its own in the 1892 crest book: the book's だきめうが (
 
 65 guides, 3 shapes, 101 steps.
 
+## Inagaki myoga · 稲垣茗荷 (`inagaki-myoga`)
+
+Two flowering myoga shoots face each other within a thin circle. Each has a curved foot and a crown of three flowers on forked stems.
+
+細輪の中で花の付いた二本の茗荷が向かい合います。それぞれ足が曲がり、枝分かれする茎に三輪の花が付きます。
+
+Note: Mirror the shoots and retain the narrow ring read from the print. Keep the leaf divisions and leave the space between the feet open. (左右の茗荷をそろえ、紋帳で測った細い輪を残します。葉を白で分け、二つの足の間をあけます。)
+
+Measured: The ring in frame 42 L r1c1 is about 320 pixels across with a 15-pixel band. Use a 9-unit band and reflect the left shoot at 0.93 of the full drawing so the motif clears the ring. The forked stalk carries three flowers on each side, as in the cell.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, left page, first row, first column from the right: いながきめうが (左頁、一段目、右から一列目「いながきめうが」); public domain (保護期間満了); read 2026-12-09.
+
+3 guides, 3 shapes, 11 steps.
+
 ## Quince blossom · 木瓜 (`mokko`)
 
 Four lobes surround a flower with four petals. Each lobe has a broad crown and two round shoulders. Shallow arcs across the top and bottom and tighter arcs about centres farther out at the sides give the inner band its flattened oval shape. A thin white gap separates each band from its lobe. The band's ends curl inwards on the diagonals. Ruled white gaps part the petals, and a short white stamen with a round tip points out from the heart into each petal.
