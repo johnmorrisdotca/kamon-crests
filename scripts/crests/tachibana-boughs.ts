@@ -6,6 +6,7 @@ import { mitsuTachibanaKuzushiBuild } from "./traced/mitsu-tachibana-kuzushi.ts"
 import { musubiTachibanaBuild } from "./traced/musubi-tachibana.ts";
 import { korinTachibanaLeftBuild } from "./traced/korin-tachibana-left.ts";
 import { edaTachibanaBuild } from "./traced/eda-tachibana.ts";
+import { rokkakuTachibanaBuild } from "./traced/rokkaku-tachibana.ts";
 import { defineCrest } from "./util.ts";
 
 export const tachibanaKuzushi = defineCrest({
@@ -206,4 +207,26 @@ export const edaTachibana = defineCrest({
   measured: "The cell places the orange about halfway up its roughly 285-pixel outline and sets the upper forks and the lower folded leaf at different angles. Smooth the ink edges at the forks and retain the separate fruit cuts and folded leaf.",
   source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, second row, third column from the right: 枝立花", ja: "左頁、二段目、右から三列目「枝立花」" }, read: "2026-12-09", vectorised: true },
   build: edaTachibanaBuild,
+});
+
+export const rokkakuTachibana = defineCrest({
+  id: "rokkaku-tachibana",
+  name: { en: "Hexagonal tachibana", ja: "六角橘" },
+  reading: "ろっかくたちばな",
+  romaji: "rokkaku tachibana",
+  frame: "none",
+  motifs: [{ motif: "tachibana", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["六角たちばな"],
+  construction: {
+    en: "Three outward-facing fruits fill alternating corners of a hexagon. Pointed leaves divide the spaces between them, around a small central opening.",
+    ja: "外を向く実三つを六角形の角一つおきに置きます。実の間をとがった葉で分け、中心は小さく白く残します。",
+  },
+  note: {
+    en: "Give the hexagon equal sides and turn the three fruits by equal thirds. Keep the white seams between fruit and leaves.",
+    ja: "六角の辺をそろえ、実を120度ずつ回します。実と葉の境の白を残します。",
+  },
+  measured: "The frame 20 outline has six approximately equal sides and three fruit bodies in alternate corners. Use the package's radius 96 for the hexagon and repeat the upper fruit at 120° and 240°. Leaves and the corner cut follow the upright position.",
+  source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, fourth row, first column from the right: 六角たちばな", ja: "左頁、四段目、右から一列目「六角たちばな」" }, read: "2026-12-09", vectorised: true },
+  build: rokkakuTachibanaBuild,
 });
