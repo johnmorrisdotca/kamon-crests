@@ -1124,7 +1124,7 @@
   {"frame": 40, "page": "L", "row": 1, "col": 3, "label": "花ききやう", "name": "花桔梗", "reading": "はなききょう", "family": "桔梗", "labelConfidence": "sure", "ourId": "hana-kikyo"},
   {"frame": 40, "page": "L", "row": 1, "col": 4, "label": "中ワニ割きつかう", "name": "中輪に割り亀甲", "reading": "ちゅうわにわりきっこう", "family": "亀甲", "labelConfidence": "sure", "ourId": "chuwa-ni-wari-kikko"},
   {"frame": 40, "page": "L", "row": 2, "col": 1, "label": "三ッよせ□見ききやう", "name": null, "reading": null, "family": "桔梗", "labelConfidence": "unsure", "ourId": "mitsu-yose-kikyo-profile"},
-  {"frame": 40, "page": "L", "row": 2, "col": 2, "label": "ひらきさきききやう", "name": "開き咲き桔梗", "reading": "ひらきさきききょう", "family": "桔梗", "labelConfidence": "likely", "ourId": null},
+  {"frame": 40, "page": "L", "row": 2, "col": 2, "label": "ひらきさきききやう", "name": "開き咲き桔梗", "reading": "ひらきさきききょう", "family": "桔梗", "labelConfidence": "likely", "ourId": "hirakisaki-kikyo"},
   {"frame": 40, "page": "L", "row": 2, "col": 3, "label": "桔梗のちる枝", "name": "桔梗の散る枝", "reading": "ききょうのちるえだ", "family": "桔梗", "labelConfidence": "sure", "ourId": "kikyo-no-chiru-eda"},
   {"frame": 40, "page": "L", "row": 2, "col": 4, "label": "糸に亀甲くづし", "name": "糸輪に亀甲崩し", "reading": "いとわにきっこうくずし", "family": "亀甲", "labelConfidence": "sure", "ourId": "itowa-ni-kikko-kuzushi"},
   {"frame": 40, "page": "L", "row": 3, "col": 1, "label": "よこ見花ききやう", "name": "横見花桔梗", "reading": "よこみはなききょう", "family": "桔梗", "labelConfidence": "sure", "ourId": null},

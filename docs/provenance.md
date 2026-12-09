@@ -1769,6 +1769,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 34 guides, 2 shapes, 46 steps.
 
+## Open balloon flower · 開き咲き桔梗 (`hirakisaki-kikyo`)
+
+Five open petals surround a folded middle with a short curved stem. The outer petals are struck from the upright petal.
+
+開いた花びら五枚が、短い曲がった茎のある中心を囲みます。外の花びらは上の一枚をもとに作ります。
+
+Note: Turn the petal 72° at each place. The folded centre keeps the lean of the printed stem. (花びらを72度ずつ回します。折れた中心には紋帳の茎の傾きを残します。)
+
+Measured: The frame 40 cell sets the upright petal reach at about 148 pixels from the lower centre, and shows five outer petals. Use a reach of 92 units and a 1.7-unit separation from the folded centre.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, left page, second row, second column from the right: ひらきさきききやう (左頁、二段目、右から二列目「ひらきさきききやう」); public domain (保護期間満了); read 2026-12-09.
+
+86 guides, 6 shapes, 145 steps.
+
 ## Five interlocking bellflower petals · 五つ桔梗組み (`itsutsu-kikyo-gumi`)
 
 Five four-sided petals meet around a point. Ruled lines from the centre to the notches separate the petals, with a narrow white gap along each line.

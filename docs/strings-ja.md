@@ -1173,6 +1173,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chukage-ura-kikyo` name | 中陰裏桔梗 (ちゅうかげうらききょう) | Outlined reverse bellflower |
 | `chukage-ura-kikyo` construction | 五つのとがった裂片を内外に並べ、花の裏側を囲む帯にします。それぞれの縁はコンパスの弧です。内側には五つの先を持つ小さながくを置き、曲がった茎を右に傾けます。 | Two sets of five pointed lobes form a band around the reverse of the flower. Each edge is a compass arc. A small five-pointed calyx sits inside, with a curved stem leaning to the right. |
 | `chukage-ura-kikyo` source, place | 右頁、三段目、右から四列目「中かげうらききやう」 | right page, third row, fourth column from the right: 中かげうらききやう |
+| `hirakisaki-kikyo` name | 開き咲き桔梗 (ひらきさきききょう) | Open balloon flower |
+| `hirakisaki-kikyo` construction | 開いた花びら五枚が、短い曲がった茎のある中心を囲みます。外の花びらは上の一枚をもとに作ります。 | Five open petals surround a folded middle with a short curved stem. The outer petals are struck from the upright petal. |
+| `hirakisaki-kikyo` note | 花びらを72度ずつ回します。折れた中心には紋帳の茎の傾きを残します。 | Turn the petal 72° at each place. The folded centre keeps the lean of the printed stem. |
+| `hirakisaki-kikyo` source, place | 左頁、二段目、右から二列目「ひらきさきききやう」 | left page, second row, second column from the right: ひらきさきききやう |
 | `itsutsu-kikyo-gumi` name | 五つ桔梗組み (いつつききょうぐみ) | Five interlocking bellflower petals |
 | `itsutsu-kikyo-gumi` construction | 四つの辺を持つ花びら五枚を、一点のまわりに並べます。中心から切れ込みまで定規で引いた直線に沿って、花びらの間に細い白いすき間を残します。 | Five four-sided petals meet around a point. Ruled lines from the centre to the notches separate the petals, with a narrow white gap along each line. |
 | `itsutsu-kikyo-gumi` source, place | 右頁、二段目、右から四列目「五ッききやう組」 | right page, second row, fourth column from the right: 五ッききやう組 |

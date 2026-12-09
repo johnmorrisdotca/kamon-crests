@@ -405,6 +405,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 三つ寄せ元見桔梗 (`mitsu-yose-kikyo-profile`) was vectorised from [frame 40](https://dl.ndl.go.jp/pid/780550/1/40) of the 1892 crest book (left page, second row, first column from the right: 三ッよせもと見ききやう), read 2026-12-09. / 2026年12月9日に40コマ左頁、二段目、右から一列目「三ッよせもと見ききやう」を描き起こしました。
 
+開き咲き桔梗 (`hirakisaki-kikyo`) was measured from [frame 40](https://dl.ndl.go.jp/pid/780550/1/40) of the 1892 crest book (left page, second row, second column from the right: ひらきさきききやう), read 2026-12-09. / 2026年12月9日に40コマ左頁、二段目、右から二列目「ひらきさきききやう」を測りました。
+
 花橘 (`hana-tachibana`) was vectorised from [frame 20](https://dl.ndl.go.jp/pid/780550/1/20) of the 1892 crest book (left page, first row, first column from the right, 花たちばな), read 2026-12-09. / 2026年12月9日に20コマ左頁一段目右から一列目の「花たちばな」を確認して描き起こしました。
 
 木村花梅 (`kimura-hana-ume`) was vectorised from [frame 25](https://dl.ndl.go.jp/pid/780550/1/25) of the 1892 crest book (right page, first row, third column from the right, 木むら花むめ), read 2026-12-09.
