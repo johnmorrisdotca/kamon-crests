@@ -3579,6 +3579,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 69 guides, 7 shapes, 130 steps.
 
+## Reverse tachibana · 裏橘 (`ura-tachibana`)
+
+Five pointed leaves surround the plain back of the fruit. Two short ribs run down to the flared foot beside its central point.
+
+五枚のとがった葉で実の裏を囲みます。実の下の尖った部分の両側には、広がった足まで短い筋が伸びます。
+
+Note: Mirror the upper and lower pairs of leaves. Keep the lower leaf tips distinct from the stem and leave the fruit plain. (上下の葉を一対ずつ左右でそろえます。下の葉先は茎と分け、実の裏に模様は入れません。)
+
+Measured: The printed upper leaves span about 299 pixels, and the unmarked fruit is about 211 pixels wide. Align the two leaf pairs and the foot with the central leaf and leave paper between the lower leaves and the fruit.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, fourth row, second column from the right: うらたちばな (左頁、四段目、右から二列目「うらたちばな」); public domain (保護期間満了); read 2026-12-09.
+
+2 guides, 5 shapes, 11 steps.
+
 ## Double tachibana from the front · 八重向こう橘 (`yae-muko-tachibana`)
 
 Six pointed petals round a plain disc, each with a white rib from the disc nearly to its tip, and three short white arcs on the disc for the calyx. A petal is the lens two circles of one width share; each circle's centre is found with the compass set at that width on the petal's tip, where it cuts a circle about the crest's centre. Each petal lies over the next one clockwise, a white line clear of it, so one petal is drawn and stepped round six times, clockwise. The three marks are cut into the one disc.

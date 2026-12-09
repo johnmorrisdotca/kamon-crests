@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **裏橘 (`ura-tachibana`).** Five pointed leaves around the plain reverse of the fruit, from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、実の裏を五枚の葉で囲む橘を描きました。
+
 - **六角橘 (`rokkaku-tachibana`).** Three fruits in alternating corners of a hexagon, from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、六角の角一つおきに実を置く橘を描きました。
 
 - **枝橘 (`eda-tachibana`).** A single fruit on a forked branch from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、枝分かれする橘の実を描きました。
