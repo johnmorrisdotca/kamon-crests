@@ -122,6 +122,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `mitsu-kuromatsu` | 10098 | many fine details |
 | `hosowa-mitsu-matsu` | 10961 | many fine details |
 | `chuwa-itsutsu-matsu` | 17630 | many fine details |
+| `hitotsu-myoga-tomoe` | 9196 | many fine details |
 | `chigai-myoga` | 8416 | many fine details |
 | `mitsu-oi-myoga` | 14145 | many fine details |
 | `musubi-mitsu-myoga` | 13388 | many fine details |

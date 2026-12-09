@@ -2249,6 +2249,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-daki-myoga` construction | 直径の約10分の1の太さの輪の内側に、二つのつぼみを収め、背中を輪から細い白線一本分だけ離します。 | The two buds inside a ring about a tenth of the diameter thick, their backs a narrow white line from it. |
 | `maru-ni-daki-myoga` source, place | 右頁、四段目、右から三列目「だきめうが」（茗荷の部分。この図に輪はなく、このパッケージの輪に入れています） | right page, fourth row, third column counted from the right: だきめうが (the plant, with no ring in the cell; set here in the package's ring) |
 | `maru-ni-daki-myoga` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の「だきめうが」（42コマ、右頁、四段目、右から三列目）は、葉が丸く閉じた抱き茗荷だけで、輪はありません。茗荷はその図から取り、このパッケージの中輪（ルール6）に入れています。輪の太さは今の絵から測ったものです（NOTICE.md）。 | No cell of its own in the 1892 crest book: the book's だきめうが (frame 42, right page, fourth row, third column) is the embracing ginger buds alone, their leaves closing a round, with no ring. Its plant comes from that cell, set in the package's medium ring (rule 6); the ring's weight was measured from a present-day picture (NOTICE.md). |
+| `hitotsu-myoga-tomoe` name | 一つ茗荷巴 (ひとつみょうがどもえ) | Single myoga whirl |
+| `hitotsu-myoga-tomoe` construction | 丸い紋の下で、幅広い茗荷一つが内側へ巻きます。外側の弧に、大きさの違う葉とひだのある小さな先が続きます。 | One broad ginger shoot curls inward near the bottom of the round design. Unequal scales and a small frilled tail follow the outer arc. |
+| `hitotsu-myoga-tomoe` note | 丸い足と、大きさの違う葉の並びを紋帳のまま残します。巻いた茎の内側はあけます。 | Keep the rounded foot and the uneven order of the printed scales. The opening inside the curl stays clear. |
+| `hitotsu-myoga-tomoe` source, place | 右頁、二段目、右から四列目「一ッめうがともゑ」 | right page, second row, fourth column from the right: 一ッめうがともゑ |
 | `chigai-myoga` name | 違い茗荷 (ちがいみょうが) | Crossed myoga |
 | `chigai-myoga` construction | とがった葉が扇状に広がる下で、茗荷が交わります。手前は曲がった茎がつながり、奥の茎は白い切れ目の下に続きます。 | The shoots cross beneath the fan of pointed scales. The front shoot keeps the uninterrupted curve and the rear shoot resumes below the cut. |
 | `chigai-myoga` note | 二つの曲がった足と重なりは紋帳に従います。版の小さな汚れを取り除きました。 | The two curled feet and their overlap follow the cell. Small woodblock flecks are cleared. |

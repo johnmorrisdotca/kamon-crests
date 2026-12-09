@@ -5,6 +5,7 @@ import { chigaiMyogaBuild } from "./traced/chigai-myoga.ts";
 import { myogaTomoeBuild } from "./traced/myoga-tomoe.ts";
 import { musubiMitsuMyogaBuild } from "./traced/musubi-mitsu-myoga.ts";
 import { mitsuOiMyogaBuild } from "./traced/mitsu-oi-myoga.ts";
+import { hitotsuMyogaTomoeBuild } from "./traced/hitotsu-myoga-tomoe.ts";
 import { defineCrest } from "./util.ts";
 
 export const hanadakiMyoga = defineCrest({
@@ -132,4 +133,26 @@ export const mitsuOiMyoga = defineCrest({
   measured: "The print's shoots are about 225–245 pixels long at their widest reach. Keep one row of overlapping pointed scales and its rounded leading end, repeating the 120° sector around the centre.",
   source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "right page, second row, third column from the right: 三ッおひめうが", ja: "右頁、二段目、右から三列目「三ッおひめうが」" }, read: "2026-12-09", vectorised: true },
   build: mitsuOiMyogaBuild,
+});
+
+export const hitotsuMyogaTomoe = defineCrest({
+  id: "hitotsu-myoga-tomoe",
+  name: { en: "Single myoga whirl", ja: "一つ茗荷巴" },
+  reading: "ひとつみょうがどもえ",
+  romaji: "hitotsu myōga domoe",
+  frame: "none",
+  motifs: [{ motif: "ginger", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["一ッめうがともゑ"],
+  construction: {
+    en: "One broad ginger shoot curls inward near the bottom of the round design. Unequal scales and a small frilled tail follow the outer arc.",
+    ja: "丸い紋の下で、幅広い茗荷一つが内側へ巻きます。外側の弧に、大きさの違う葉とひだのある小さな先が続きます。",
+  },
+  note: {
+    en: "Keep the rounded foot and the uneven order of the printed scales. The opening inside the curl stays clear.",
+    ja: "丸い足と、大きさの違う葉の並びを紋帳のまま残します。巻いた茎の内側はあけます。",
+  },
+  measured: "The print gives a roughly 320-pixel round outline where a broad curled foot ends below the centre. The scale contours and the narrow opening are cleaned directly from this cell.",
+  source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "right page, second row, fourth column from the right: 一ッめうがともゑ", ja: "右頁、二段目、右から四列目「一ッめうがともゑ」" }, read: "2026-12-09", vectorised: true },
+  build: hitotsuMyogaTomoeBuild,
 });

@@ -1174,7 +1174,7 @@
   {"frame": 42, "page": "R", "row": 2, "col": 1, "label": "五ッゆみ", "name": "五つ弓", "reading": "いつつゆみ", "family": "弓", "labelConfidence": "sure", "ourId": "itsutsu-yumi"},
   {"frame": 42, "page": "R", "row": 2, "col": 2, "label": "二ッ結ワた", "name": "二つ結綿", "reading": "ふたつゆいわた", "family": "結綿", "labelConfidence": "sure", "ourId": null},
   {"frame": 42, "page": "R", "row": 2, "col": 3, "label": "三ッおひめうが", "name": "三つ追い茗荷", "reading": "みつおいみょうが", "family": "茗荷", "labelConfidence": "sure", "ourId": "mitsu-oi-myoga"},
-  {"frame": 42, "page": "R", "row": 2, "col": 4, "label": "一ッめうがともゑ", "name": "一つ茗荷巴", "reading": "ひとつみょうがどもえ", "family": "茗荷", "labelConfidence": "sure", "ourId": null},
+  {"frame": 42, "page": "R", "row": 2, "col": 4, "label": "一ッめうがともゑ", "name": "一つ茗荷巴", "reading": "ひとつみょうがどもえ", "family": "茗荷", "labelConfidence": "sure", "ourId": "hitotsu-myoga-tomoe"},
   {"frame": 42, "page": "R", "row": 3, "col": 1, "label": "ゆひワた", "name": "結綿", "reading": "ゆいわた", "family": "結綿", "labelConfidence": "sure", "ourId": "yuiwata"},
   {"frame": 42, "page": "R", "row": 3, "col": 2, "label": "三ッめうがくづし", "name": "三つ茗荷崩し", "reading": "みつみょうがくずし", "family": "茗荷", "labelConfidence": "sure", "ourId": null},
   {"frame": 42, "page": "R", "row": 3, "col": 3, "label": "花抱めうが", "name": "花抱き茗荷", "reading": "はなだきみょうが", "family": "茗荷", "labelConfidence": "sure", "ourId": "hanadaki-myoga"},
