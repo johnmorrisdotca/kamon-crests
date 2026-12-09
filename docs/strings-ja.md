@@ -4281,6 +4281,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hidari-mitsu-tomoe` family source | 石原、平井（宇多源氏佐々木庶流）、本間（清和源氏）、中沢（清和源氏） — 『日本紋章学』（1926年）639コマ | Ishihara · Hirai (Uda Genji, Sasaki junior branch) · Honma (Seiwa Genji) · Nakazawa (Seiwa Genji) — Japanese Heraldry (1926), frame 639 |
 | `hidari-mitsu-tomoe` family source | 松浦（嵯峨源氏）、堀、鎌田（藤原氏）、高山（平氏）、小池（藤原氏） — 『日本紋章学』（1926年）640コマ | Matsuura (Saga Genji) · Hori · Kamata (Fujiwara) · Takayama (Taira) · Koike (Fujiwara) — Japanese Heraldry (1926), frame 640 |
 | `hidari-mitsu-tomoe` family source | 桑原（菅原氏）、八木（日下部氏） — 『日本紋章学』（1926年）642コマ | Kuwabara (Sugawara clan) · Yagi (Kusakabe clan) — Japanese Heraldry (1926), frame 642 |
+| `kumi-tomoe` name | 組み巴 (くみともえ) | Interlaced tomoe |
+| `kumi-tomoe` construction | 三本の細い輪が、巻いた三つの頭の外側で組み合います。輪の先は次の帯の下を通り、頭の間に小さなあきができます。 | Three narrow rings weave around three curled heads. The ends of the rings pass under the next band and the heads enclose a small central opening. |
+| `kumi-tomoe` note | 一つの輪と頭を120度ずつ回します。白い切れ目は上を通る輪や頭に沿います。 | Turn a single band and head by equal thirds. The white cuts follow the overlying ring or head. |
+| `kumi-tomoe` source, place | 右頁、四段目、右から三列目「組ともゑ」 | right page, fourth row, third column from the right: 組ともゑ |
 | `komochi-mitsu-domoe` name | 子持ち三つ巴 (こもちみつどもえ) | Three tomoe with children |
 | `komochi-mitsu-domoe` construction | 広く曲がる三つの頭が、小さな巴を一つずつ抱きます。幅広い親と細い子を一緒に回します。 | Three wide curling heads each cradle a small second comma. The broad parents and their slender children turn together. |
 | `komochi-mitsu-domoe` note | 上の一対から大小の巴を作ります。組を120度ずつ離し、その中の小さな白を残します。 | Build the large and small comma from the upper pair. Set the three pairs 120° apart and keep the small gaps within them. |

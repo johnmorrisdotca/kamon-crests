@@ -8,6 +8,7 @@ import { rightThreeTomoe, tomoePlateBuild } from "./drawn/tomoe-plate.ts";
 import { itakuraTomoeUnit, ringedThreeTomoe, tomoeBishiBuild, tomoeRimBuild } from "./drawn/tomoe-rim.ts";
 import { hosoMitsuDomoeBuild } from "./drawn/hoso-mitsu-domoe.ts";
 import { komochiMitsuDomoeBuild } from "./drawn/komochi-mitsu-domoe.ts";
+import { kumiTomoeBuild } from "./drawn/kumi-tomoe.ts";
 import { defineCrest, fam } from "./util.ts";
 
 // The outer circle is 100 about the centre, one unit a hundredth of its radius.
@@ -463,4 +464,26 @@ export const komochiMitsuDomoe = defineCrest({
   measured: "The upper pair in frame 11 R r2c3 gives the rounded parent, about 170 pixels wide, and its roughly 96-pixel child. The two outlines are measured separately and the pair turns at exact thirds.",
   source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, second row, third column from the right: 子持三ッともゑ", ja: "右頁、二段目、右から三列目「子持三ッともゑ」" }, read: "2026-12-09", measured: true },
   build: komochiMitsuDomoeBuild,
+});
+
+export const kumiTomoe = defineCrest({
+  id: "kumi-tomoe",
+  name: { en: "Interlaced tomoe", ja: "組み巴" },
+  reading: "くみともえ",
+  romaji: "kumi tomoe",
+  frame: "none",
+  motifs: [{ motif: "tomoe", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["組ともゑ"],
+  construction: {
+    en: "Three narrow rings weave around three curled heads. The ends of the rings pass under the next band and the heads enclose a small central opening.",
+    ja: "三本の細い輪が、巻いた三つの頭の外側で組み合います。輪の先は次の帯の下を通り、頭の間に小さなあきができます。",
+  },
+  note: {
+    en: "Turn a single band and head by equal thirds. The white cuts follow the overlying ring or head.",
+    ja: "一つの輪と頭を120度ずつ回します。白い切れ目は上を通る輪や頭に沿います。",
+  },
+  measured: "The upper band and its head give a 55-unit band centreline radius, an 8-unit band width, and a position 32 units up. Widen the overlap cuts by 1.5 units and repeat at 120° intervals.",
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, fourth row, third column from the right: 組ともゑ", ja: "右頁、四段目、右から三列目「組ともゑ」" }, read: "2026-12-09", measured: true },
+  build: kumiTomoeBuild,
 });

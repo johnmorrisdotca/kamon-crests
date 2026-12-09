@@ -987,7 +987,10 @@
       ]
     },
     "11-R-4-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kumi-tomoe"
+      ]
     },
     "11-R-4-4": {
       "status": "drawn",
@@ -6973,8 +6976,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 997,
-      "missing": 234,
+      "drawn": 998,
+      "missing": 233,
       "held": 65
     },
     "frames": {
@@ -7016,8 +7019,8 @@
       },
       "11": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 2,
+        "drawn": 25,
+        "missing": 1,
         "held": 6
       },
       "12": {
@@ -7294,8 +7297,8 @@
       },
       "11R": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 2,
+        "drawn": 14,
+        "missing": 1,
         "held": 1
       },
       "11L": {

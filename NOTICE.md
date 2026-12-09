@@ -395,6 +395,8 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 子持ち三つ巴 (`komochi-mitsu-domoe`) was measured from [frame 11](https://dl.ndl.go.jp/pid/780550/1/11) of the 1892 crest book (right page, second row, third column from the right: 子持三ッともゑ), read 2026-12-09. / 2026年12月9日に11コマ右頁、二段目、右から三列目「子持三ッともゑ」を測りました。
 
+組み巴 (`kumi-tomoe`) was measured from [frame 11](https://dl.ndl.go.jp/pid/780550/1/11) of the 1892 crest book (right page, fourth row, third column from the right: 組ともゑ), read 2026-12-09. / 2026年12月9日に11コマ右頁、四段目、右から三列目「組ともゑ」を測りました。
+
 花橘 (`hana-tachibana`) was vectorised from [frame 20](https://dl.ndl.go.jp/pid/780550/1/20) of the 1892 crest book (left page, first row, first column from the right, 花たちばな), read 2026-12-09. / 2026年12月9日に20コマ左頁一段目右から一列目の「花たちばな」を確認して描き起こしました。
 
 木村花梅 (`kimura-hana-ume`) was vectorised from [frame 25](https://dl.ndl.go.jp/pid/780550/1/25) of the 1892 crest book (right page, first row, third column from the right, 木むら花むめ), read 2026-12-09.

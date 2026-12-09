@@ -12223,6 +12223,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 7 guides, 3 shapes, 16 steps.
 
+## Interlaced tomoe · 組み巴 (`kumi-tomoe`)
+
+Three narrow rings weave around three curled heads. The ends of the rings pass under the next band and the heads enclose a small central opening.
+
+三本の細い輪が、巻いた三つの頭の外側で組み合います。輪の先は次の帯の下を通り、頭の間に小さなあきができます。
+
+Note: Turn a single band and head by equal thirds. The white cuts follow the overlying ring or head. (一つの輪と頭を120度ずつ回します。白い切れ目は上を通る輪や頭に沿います。)
+
+Measured: The upper band and its head give a 55-unit band centreline radius, an 8-unit band width, and a position 32 units up. Widen the overlap cuts by 1.5 units and repeat at 120° intervals.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, fourth row, third column from the right: 組ともゑ (右頁、四段目、右から三列目「組ともゑ」); public domain (保護期間満了); read 2026-12-09.
+
+17 guides, 3 shapes, 49 steps.
+
 ## Three tomoe with children · 子持ち三つ巴 (`komochi-mitsu-domoe`)
 
 Three wide curling heads each cradle a small second comma. The broad parents and their slender children turn together.
