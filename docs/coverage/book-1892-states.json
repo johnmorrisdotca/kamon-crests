@@ -6051,7 +6051,10 @@
       ]
     },
     "40-L-2-1": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-yose-kikyo-profile"
+      ]
     },
     "40-L-2-2": {
       "status": "missing"
@@ -6985,9 +6988,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1001,
+      "drawn": 1002,
       "missing": 231,
-      "held": 64
+      "held": 63
     },
     "frames": {
       "5": {
@@ -7202,9 +7205,9 @@
       },
       "40": {
         "cells": 32,
-        "drawn": 27,
+        "drawn": 28,
         "missing": 4,
-        "held": 1
+        "held": 0
       },
       "41": {
         "cells": 32,
@@ -7660,9 +7663,9 @@
       },
       "40L": {
         "cells": 16,
-        "drawn": 13,
+        "drawn": 14,
         "missing": 2,
-        "held": 1
+        "held": 0
       },
       "41R": {
         "cells": 16,

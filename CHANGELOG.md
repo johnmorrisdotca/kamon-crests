@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **三つ寄せ元見桔梗 (`mitsu-yose-kikyo-profile`).** Three gathered balloon flower backs from frame 40 of the 1892 crest book. 1892年の紋帳の40コマから、三つ寄せ元見桔梗を描きました。
+
 - **違い桔梗 (`chigai-kikyo`).** Crossed balloon flowers from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、違い桔梗を描きました。
 
 - **桔梗枝丸 (`kikyo-eda-maru`).** Balloon flower branch round from frame 40 of the 1892 crest book. 1892年の紋帳の40コマから、桔梗枝丸を描きました。

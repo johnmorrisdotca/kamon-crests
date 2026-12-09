@@ -3,6 +3,7 @@ import { maruNiHitotsuKikyoBuild } from "./drawn/kikyo-profile.ts";
 import { kikyoNoChiruEdaBuild } from "./drawn/kikyo-no-chiru-eda.ts";
 import { kikyoEdaMaruBuild } from "./traced/kikyo-eda-maru.ts";
 import { chigaiKikyoBuild } from "./traced/chigai-kikyo.ts";
+import { mitsuYoseKikyoProfileBuild } from "./traced/mitsu-yose-kikyo-profile.ts";
 import { defineCrest } from "./util.ts";
 
 export const maruNiHitotsuKikyo = defineCrest({
@@ -99,4 +100,26 @@ export const chigaiKikyo = defineCrest({
   measured: "The frame 41 cell shows two distinct curved feet and a front bloom with a group of radiating stamens. Clean the outline and the cut at the crossing without imposing a mirror.",
   source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, third row, fourth column from the right: ちがひききやう", ja: "右頁、三段目、右から四列目「ちがひききやう」" }, read: "2026-12-09", vectorised: true },
   build: chigaiKikyoBuild,
+});
+
+export const mitsuYoseKikyoProfile = defineCrest({
+  id: "mitsu-yose-kikyo-profile",
+  name: { en: "Three gathered balloon flower backs", ja: "三つ寄せ元見桔梗" },
+  reading: "みつよせもとみききょう",
+  romaji: "mitsu yose motomi kikyō",
+  frame: "none",
+  motifs: [{ motif: "bellflower", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッよせもと見ききやう"],
+  construction: {
+    en: "Three flowers gather round curled calyxes. The pointed petal tips and the seams between the groups turn together.",
+    ja: "巻いたがくのまわりに三つの桔梗が寄ります。とがった花びらと、組の境を一緒に回します。",
+  },
+  note: {
+    en: "Read もと見 as a view of the flower from the base. Turn the upper group through exact thirds.",
+    ja: "もと見は花の付け根から見た形と読みました。上の一組を120度ずつ回します。",
+  },
+  measured: "The print shows three gathered profiles with white separations and curved calyx edges. The upper sector establishes the shared profile and is turned at 120° and 240°.",
+  source: { ...SHINSEN_MONCHO, frame: 40, place: { en: "left page, second row, first column from the right: 三ッよせもと見ききやう", ja: "左頁、二段目、右から一列目「三ッよせもと見ききやう」" }, read: "2026-12-09", vectorised: true },
+  build: mitsuYoseKikyoProfileBuild,
 });
