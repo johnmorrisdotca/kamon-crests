@@ -3501,6 +3501,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 73 guides, 8 shapes, 141 steps.
 
+## Flowering tachibana · 花橘 (`hana-tachibana`)
+
+Two sprays bearing six buds each arch over a fruit with three pointed leaves behind it. Open cuts in the fruit mark the segments and three marks near its foot form the calyx.
+
+つぼみが六つずつ付いた二本の枝が、三枚のとがった葉を背にした実の上へ弧を描きます。実には房の切れ込みを入れ、下の三つの印でがくを表します。
+
+Note: Mirror the paired buds and leaves on the fruit's axis. Keep the stagger between the inside and outside buds. (実の中心線で、つぼみの枝と左右の葉をそろえます。枝の内側と外側で、つぼみの高さが違うところは残します。)
+
+Measured: Frame 20 L r1c1 gives an approximately 294-pixel-wide fruit-and-leaf span, a 168-pixel fruit and six buds on each side. Use the left-hand bud profiles and reflect them on the fruit axis. The stem outlines are widened to 4 page units and the small cuts to about 2.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, first row, first column from the right: 花たちばな (左頁、一段目、右から一列目「花たちばな」); public domain (保護期間満了); read 2026-12-09.
+
+2 guides, 17 shapes, 11 steps.
+
 ## Tachibana in a filled roundel · 石持ち橘 (`kokumochi-tachibana`)
 
 Cut a folded tachibana fruit, five pointed leaves and a short forked foot out of a black disc. The remaining veins and folds show in black.

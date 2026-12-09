@@ -11,18 +11,18 @@ Every named crest the crest books list (`docs/coverage/kamon.json`), by chapter,
 
 | Chapter | Drawn | Total | % | Missing tier 1 | Missing tier 2 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 植物紋 Plants | 454 | 1001 | 45.4% | 28 | 72 |
+| 植物紋 Plants | 455 | 1001 | 45.5% | 28 | 72 |
 | 動物紋 Animals | 81 | 255 | 31.8% | 17 | 42 |
 | 自然紋・天文紋 Nature and sky | 70 | 163 | 42.9% | 9 | 12 |
 | 器物紋 Objects and tools | 257 | 767 | 33.5% | 20 | 96 |
 | 建造物紋 Buildings | 27 | 81 | 33.3% | 0 | 10 |
 | 文様紋・図形紋 Patterns and shapes | 214 | 585 | 36.6% | 9 | 46 |
 | 文字紋 Characters and writing | 10 | 76 | 13.2% | 7 | 13 |
-| **All** | **1113** | **2928** | **38.0%** | **90** | **291** |
+| **All** | **1113** | **2928** | **38.0%** | **91** | **291** |
 
 ## 植物紋 Plants
 
-454 of 1001 drawn (45.4%).
+455 of 1001 drawn (45.5%).
 
 Families, the ones with the most still to draw first:
 
@@ -35,8 +35,8 @@ Families, the ones with the most still to draw first:
 | 笹 Bamboo grass | 15 | 37 | 22 |
 | 唐花 Karahana (arabesque flower) | 11 | 31 | 20 |
 | 藤 Wisteria | 18 | 38 | 20 |
-| 橘 Tachibana citrus | 8 | 27 | 19 |
 | 銀杏 Ginkgo | 6 | 24 | 18 |
+| 橘 Tachibana citrus | 9 | 27 | 18 |
 | 桐 Paulownia | 32 | 50 | 18 |
 | 沢瀉 Arrowhead (omodaka) | 10 | 27 | 17 |
 | 竜胆 Gentian | 9 | 25 | 16 |
@@ -433,36 +433,6 @@ Families, the ones with the most still to draw first:
 - [ ] 利休藤 (rikyū fuji) — Rikyu wisteria · tier 3
 - [ ] 六条藤 (rokujō fuji) — Rokujo wisteria · tier 3 · houses 六条
 
-### 橘 (Tachibana citrus): 8 of 27
-
-- [x] 八重向こう橘 (yae mukō tachibana) — Double tachibana from the front · ours only, not in the list → `yae-muko-tachibana`
-- [x] 橘 (tachibana) — Tachibana citrus · tier 1 → `tachibana`
-- [x] 丸に橘 (maru ni tachibana) — Tachibana in a circle · tier 1 → `maru-ni-tachibana`
-- [x] 糸輪に橘 (itowa ni tachibana) — Tachibana in a thin ring · tier 3 → `itowa-ni-tachibana`
-- [x] 光琳橘 (kōrin tachibana) — Kōrin tachibana · tier 3 → `korin-tachibana`
-- [x] 石持ち橘 (kokumochi tachibana) — Tachibana on a black disc · tier 3 → `kokumochi-tachibana`
-- [x] 橘崩し (tachibana kuzushi) — Stylized tachibana · tier 3 → `tachibana-kuzushi`
-- [x] 彦根橘 (hikone tachibana) — Hikone tachibana · tier 3 → `hikone-tachibana`
-- [ ] 三つ橘 (mitsu tachibana) — Three tachibana · tier 2
-- [ ] 五つ橘 (itsutsu tachibana) — Five tachibana · tier 3
-- [ ] 裏橘 (ura tachibana) — Back-view tachibana · tier 3
-- [ ] 枝橘 (eda tachibana) — Tachibana branch · tier 3
-- [ ] 変わり橘 (kawari tachibana) — Variant tachibana · tier 3
-- [ ] 菊座橘 (kikuza tachibana) — Chrysanthemum-base tachibana · tier 3
-- [ ] 抱き橘 (daki tachibana) — Embracing tachibana · tier 3
-- [ ] 根上り橘 (neagari tachibana) — Rising-root tachibana · tier 3
-- [ ] 花橘 (hana tachibana) — Flower tachibana · tier 3
-- [ ] 平安橘 (heian tachibana) — Heian tachibana · tier 3
-- [ ] 丸に抱き橘 (maru ni daki tachibana) — Embracing tachibana in a circle · tier 3
-- [ ] 丸に三つ橘 (maru ni mitsu tachibana) — Three tachibana in a circle · tier 3
-- [ ] 三つ組橘 (mitsu gumi tachibana) — Triple-linked tachibana · tier 3
-- [ ] 三つ橘崩し (mitsu tachibana kuzushi) — Stylized three tachibana · tier 3
-- [ ] 三つ割り橘 (mitsu wari tachibana) — Three split tachibana · tier 3
-- [ ] 結び橘 (musubi tachibana) — Knotted tachibana · tier 3
-- [ ] 薬師寺橘 (yakushiji tachibana) — Yakushiji tachibana · tier 3
-- [ ] 利休橘 (rikyū tachibana) — Rikyu tachibana · tier 3
-- [ ] 六角橘 (rokkaku tachibana) — Tachibana in a hexagon · tier 3
-
 ### 銀杏 (Ginkgo): 6 of 24
 
 - [x] 丸に三つ銀杏 (maru ni mitsu ichō) — Three ginkgo leaves in a circle · tier 1 → `maru-ni-mitsu-icho`
@@ -489,6 +459,36 @@ Families, the ones with the most still to draw first:
 - [ ] 六つ銀杏 (muttsu ichō) — Six ginkgo leaves · tier 3
 - [ ] 八つ銀杏 (yattsu ichō) — Eight ginkgo leaves · tier 3
 - [ ] 雪輪に三つ銀杏 (yuki wa ni mitsu ichō) — Three ginkgo leaves in a snow ring · tier 3
+
+### 橘 (Tachibana citrus): 9 of 27
+
+- [x] 八重向こう橘 (yae mukō tachibana) — Double tachibana from the front · ours only, not in the list → `yae-muko-tachibana`
+- [x] 橘 (tachibana) — Tachibana citrus · tier 1 → `tachibana`
+- [x] 丸に橘 (maru ni tachibana) — Tachibana in a circle · tier 1 → `maru-ni-tachibana`
+- [x] 糸輪に橘 (itowa ni tachibana) — Tachibana in a thin ring · tier 3 → `itowa-ni-tachibana`
+- [x] 光琳橘 (kōrin tachibana) — Kōrin tachibana · tier 3 → `korin-tachibana`
+- [x] 石持ち橘 (kokumochi tachibana) — Tachibana on a black disc · tier 3 → `kokumochi-tachibana`
+- [x] 橘崩し (tachibana kuzushi) — Stylized tachibana · tier 3 → `tachibana-kuzushi`
+- [x] 花橘 (hana tachibana) — Flower tachibana · tier 3 → `hana-tachibana`
+- [x] 彦根橘 (hikone tachibana) — Hikone tachibana · tier 3 → `hikone-tachibana`
+- [ ] 三つ橘 (mitsu tachibana) — Three tachibana · tier 2
+- [ ] 五つ橘 (itsutsu tachibana) — Five tachibana · tier 3
+- [ ] 裏橘 (ura tachibana) — Back-view tachibana · tier 3
+- [ ] 枝橘 (eda tachibana) — Tachibana branch · tier 3
+- [ ] 変わり橘 (kawari tachibana) — Variant tachibana · tier 3
+- [ ] 菊座橘 (kikuza tachibana) — Chrysanthemum-base tachibana · tier 3
+- [ ] 抱き橘 (daki tachibana) — Embracing tachibana · tier 3
+- [ ] 根上り橘 (neagari tachibana) — Rising-root tachibana · tier 3
+- [ ] 平安橘 (heian tachibana) — Heian tachibana · tier 3
+- [ ] 丸に抱き橘 (maru ni daki tachibana) — Embracing tachibana in a circle · tier 3
+- [ ] 丸に三つ橘 (maru ni mitsu tachibana) — Three tachibana in a circle · tier 3
+- [ ] 三つ組橘 (mitsu gumi tachibana) — Triple-linked tachibana · tier 3
+- [ ] 三つ橘崩し (mitsu tachibana kuzushi) — Stylized three tachibana · tier 3
+- [ ] 三つ割り橘 (mitsu wari tachibana) — Three split tachibana · tier 3
+- [ ] 結び橘 (musubi tachibana) — Knotted tachibana · tier 3
+- [ ] 薬師寺橘 (yakushiji tachibana) — Yakushiji tachibana · tier 3
+- [ ] 利休橘 (rikyū tachibana) — Rikyu tachibana · tier 3
+- [ ] 六角橘 (rokkaku tachibana) — Tachibana in a hexagon · tier 3
 
 ### 桐 (Paulownia): 32 of 50
 

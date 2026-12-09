@@ -1,6 +1,7 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import * as drawn from "./drawn/tachibana-boughs.ts";
 import { yaeMukoTachibanaBuild } from "./drawn/yae-muko-tachibana.ts";
+import { hanaTachibanaBuild } from "./traced/hana-tachibana.ts";
 import { defineCrest } from "./util.ts";
 
 export const tachibanaKuzushi = defineCrest({
@@ -91,4 +92,26 @@ export const yaeMukoTachibana = defineCrest({
     "From the cell, in its pixels (1.656 to a unit, the petals' tips on the layout circle). The disc's line is a circle 74.3 pixels about its centre, 44.9 units (ours: the white line round the disc runs from 43.5 to 46). The six ribs stand at 1, 62, 124, 180, 245 and 304 degrees, within 5 degrees of exact sixths (ours on them), and the tips at 157 to 160.5 pixels out (ours all on the layout circle). The half-width of a petal, the mean of the six, is 25.5 degrees at 115 pixels out, 18.3 at 125, 11.7 at 135 and 5.6 at 145; taking the print's lines to be 1.8 units wide, the circle through the tip that best fits those edges, and the line between the petals at 95 and 105 pixels out, has a radius of 83.5 and stands 52.5 from the centre (ours 82, struck from the tip where it cuts a circle of 52, the nearest whole widths that fit as well: the error is within half a percent of the best fit's); ours is then within 2 degrees of the mean edge from 63 units out to the tip, and the top and bottom petals of the print are about 2 degrees wider than ours and the four side petals about 2 degrees narrower, so near their tips our four side petals stand up to about 3 units outside the print's line on the side facing the notch between them. Near the disc the petals run into each other; in four of the five places where it can be seen, the line between two petals is the edge of the one counter-clockwise, so ours lays each petal over the next one clockwise (in the print the top petal also lies over the one to its left). The three marks on the disc bow towards the centre, about 12 units out and 30 units long, at about 0, 112 and 248 degrees (ours on thirds), each about a circle of radius 21. The print's lines are about 3 pixels wide, 1.8 units; ours are white lines 2.5 wide, the package's usual weight, 0.7 heavier. The label writes the name 八重向ふ立ばな, with 立ばな for たちばな; ours writes it 橘, as the package's other tachibana crests do, and keeps the label as an alias.",
   source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, first row, third column from the right: 八重向ふ立ばな", ja: "左頁、一段目、右から三列目「八重向ふ立ばな」" }, read: "2026-12-06", measured: true },
   build: yaeMukoTachibanaBuild,
+});
+
+export const hanaTachibana = defineCrest({
+  id: "hana-tachibana",
+  name: { en: "Flowering tachibana", ja: "花橘" },
+  reading: "はなたちばな",
+  romaji: "hana tachibana",
+  frame: "none",
+  motifs: [{ motif: "tachibana", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["花たちばな"],
+  construction: {
+    en: "Two sprays bearing six buds each arch over a fruit with three pointed leaves behind it. Open cuts in the fruit mark the segments and three marks near its foot form the calyx.",
+    ja: "つぼみが六つずつ付いた二本の枝が、三枚のとがった葉を背にした実の上へ弧を描きます。実には房の切れ込みを入れ、下の三つの印でがくを表します。",
+  },
+  note: {
+    en: "Mirror the paired buds and leaves on the fruit's axis. Keep the stagger between the inside and outside buds.",
+    ja: "実の中心線で、つぼみの枝と左右の葉をそろえます。枝の内側と外側で、つぼみの高さが違うところは残します。",
+  },
+  measured: "Frame 20 L r1c1 gives an approximately 294-pixel-wide fruit-and-leaf span, a 168-pixel fruit and six buds on each side. Use the left-hand bud profiles and reflect them on the fruit axis. The stem outlines are widened to 4 page units and the small cuts to about 2.",
+  source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, first row, first column from the right: 花たちばな", ja: "左頁、一段目、右から一列目「花たちばな」" }, read: "2026-12-09", vectorised: true },
+  build: hanaTachibanaBuild,
 });
