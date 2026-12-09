@@ -2609,7 +2609,10 @@
       ]
     },
     "20-L-2-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "musubi-tachibana"
+      ]
     },
     "20-L-2-2": {
       "status": "missing"
@@ -6919,8 +6922,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 978,
-      "missing": 252,
+      "drawn": 979,
+      "missing": 251,
       "held": 66
     },
     "frames": {
@@ -7016,8 +7019,8 @@
       },
       "20": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 8,
+        "drawn": 25,
+        "missing": 7,
         "held": 0
       },
       "21": {
@@ -7354,8 +7357,8 @@
       },
       "20L": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 8,
+        "drawn": 9,
+        "missing": 7,
         "held": 0
       },
       "21R": {
