@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **三つ寄せ茗荷 (`mitsu-yose-myoga`).** Three gathered myoga from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、三つ寄せ茗荷を描きました。
+
 - **茗荷菱 (`myoga-bishi`).** Myoga lozenge from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、茗荷菱を描きました。
 
 - **三つ茗荷崩し (`mitsu-myoga-kuzushi`).** Three stylized myoga from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、三つ茗荷崩しを描きました。

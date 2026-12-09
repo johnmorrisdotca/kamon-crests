@@ -127,6 +127,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `chigai-myoga` | 8416 | many fine details |
 | `mitsu-myoga-kuzushi` | 16913 | many fine details |
 | `mitsu-oi-myoga` | 14145 | many fine details |
+| `mitsu-yose-myoga` | 10575 | many fine details |
 | `musubi-mitsu-myoga` | 13388 | many fine details |
 | `myoga-tomoe` | 17125 | many fine details |
 | `yamabuki-no-maru` | 8329 | many fine details |

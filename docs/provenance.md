@@ -5366,6 +5366,20 @@ Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest boo
 
 4 guides, 3 shapes, 13 steps.
 
+## Three gathered myoga · 三つ寄せ茗荷 (`mitsu-yose-myoga`)
+
+Three leafy shoots gather at a round centre. Broad paired scales lead out from the disc toward frilled ends.
+
+三本の茗荷が丸い中心に集まります。幅広い葉が二枚ずつ、中心からひだのある先へ伸びます。
+
+Note: Turn the upper shoot by equal thirds and give the hub a true circle. Keep the cuts on the pointed bracts. (上の茗荷を120度ずつ回し、中心を真円にします。とがった葉の切れ込みを残します。)
+
+Measured: The hub is about 65 pixels across in the print. Strike it at radius 17 in the chosen scale, keep the paper gap around it and repeat the upper leaf group at exact 120° turns.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, right page, fourth row, fourth column from the right: 三ッよせめうが (右頁、四段目、右から四列目「三ッよせめうが」); public domain (保護期間満了); read 2026-12-09.
+
+5 guides, 4 shapes, 17 steps.
+
 ## Knotted three myoga · 結び三つ茗荷 (`musubi-mitsu-myoga`)
 
 Three broad curling shoots turn toward a small open middle. Smaller pointed scales crowd between and behind them.

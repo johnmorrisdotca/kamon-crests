@@ -2269,6 +2269,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-oi-myoga` construction | 細長い茗荷が三角のあきを囲んで三つ回ります。幅広く曲がった先が、次の細い先に向き合います。 | Three long ginger shoots run round a triangular opening. The broad curled end of each faces the narrow tail of the next. |
 | `mitsu-oi-myoga` note | とがった葉と中央のあきは紋帳に従います。三本を120度ずつ回します。 | Keep the pointed scales and the opening from the print. The shoots turn by exact thirds. |
 | `mitsu-oi-myoga` source, place | 右頁、二段目、右から三列目「三ッおひめうが」 | right page, second row, third column from the right: 三ッおひめうが |
+| `mitsu-yose-myoga` name | 三つ寄せ茗荷 (みつよせみょうが) | Three gathered myoga |
+| `mitsu-yose-myoga` construction | 三本の茗荷が丸い中心に集まります。幅広い葉が二枚ずつ、中心からひだのある先へ伸びます。 | Three leafy shoots gather at a round centre. Broad paired scales lead out from the disc toward frilled ends. |
+| `mitsu-yose-myoga` note | 上の茗荷を120度ずつ回し、中心を真円にします。とがった葉の切れ込みを残します。 | Turn the upper shoot by equal thirds and give the hub a true circle. Keep the cuts on the pointed bracts. |
+| `mitsu-yose-myoga` source, place | 右頁、四段目、右から四列目「三ッよせめうが」 | right page, fourth row, fourth column from the right: 三ッよせめうが |
 | `musubi-mitsu-myoga` name | 結び三つ茗荷 (むすびみつみょうが) | Knotted three myoga |
 | `musubi-mitsu-myoga` construction | 幅広く曲がった茗荷を三つ置き、小さくあいた中心を囲みます。その間と後ろに小さなとがった葉を詰めます。 | Three broad curling shoots turn toward a small open middle. Smaller pointed scales crowd between and behind them. |
 | `musubi-mitsu-myoga` note | 三つの茗荷を120度ずつ回します。曲がった先の間にできる小さなすき間は白く残します。 | Use equal thirds for the three curling shoots. The small openings between their ends stay white. |
