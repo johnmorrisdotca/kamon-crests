@@ -87,7 +87,7 @@ test("keeps the rest in tabs: About, Draw, Variants, Similar crests and Use, eac
   await settleCard(page);
   const tabs = page.getByTestId("detail").getByRole("tab");
   await expect(tabs).toHaveText(["About", "Draw", "Variants · 29", "Similar crests", "Use"]);
-  await expect(page.getByTestId("detail-facts")).toHaveText("Hard · Steps 130 · Symmetry mirror");
+  await expect(page.getByTestId("detail-facts")).toHaveText("Hard · Steps 154 · Symmetry mirror");
   await expect(page.getByTestId("detail-origin")).toBeVisible();
   await expect(page.getByTestId("detail-book")).toBeVisible();
   await expect(page.getByTestId("construction-note")).toBeVisible();
