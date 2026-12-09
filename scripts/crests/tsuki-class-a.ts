@@ -1,7 +1,10 @@
 import { disc, thickSeg, toPath, type V } from "../construct/compass.ts";
 import { R, circle } from "../construct/geo.ts";
+import { SHINSEN_MONCHO } from "./books.ts";
+
 import { mikazukiBuild } from "./drawn/plain.ts";
 import { cell } from "./kaku-meyui.ts";
+import { tsukiNiNanatsuBoshiBuild } from "./drawn/tsuki-ni-nanatsu-boshi.ts";
 import { defineCrest, fam } from "./util.ts";
 
 export const futsukaZukiMitsuBoshi = defineCrest({
@@ -62,4 +65,26 @@ export const tsukiHoshi = defineCrest({
     mikazukiBuild(c, "crescent", R);
     c.fill("star", circle([57, 32], 15.4));
   },
+});
+
+export const tsukiNiNanatsuBoshi = defineCrest({
+  id: "tsuki-ni-nanatsu-boshi",
+  name: { en: "Crescent with seven linked stars", ja: "月に七つ星" },
+  reading: "つきにななつぼし",
+  romaji: "tsuki ni nanatsu boshi",
+  frame: "none",
+  motifs: [{ motif: "crescent", count: 1, arrangement: "single" }, { motif: "star", count: 7, arrangement: "rows" }],
+  families: [],
+  aliases: ["seven linked stars and crescent", "月ニ□ぐん星"],
+  construction: {
+    en: "Strike the crescent from two circles, then join seven equal star discs with ruled links. A four-sided pendant hangs at the upper right.",
+    ja: "二つの円から三日月を作り、同じ大きさの星を七つ打って直線で結びます。右上の星に四角い飾りを下げます。",
+  },
+  note: {
+    en: "The partially legible caption is recorded as printed in the index. The title describes the seven stars. The taper and the small pendant follow the cell.",
+    ja: "判読しきれない銘は索引の翻刻に従い、七つの星にちなむ名を付けました。月の先端と小さな飾りは原図に従います。",
+  },
+  measured: "Frame 23 R2 C3 supplies the star centres, the seven connections, the pendant corners and the crescent. Fit the outer and inner arcs at about 160 and 156 scan pixels, with the inner centre about 20 pixels northwest of the outer centre. On the 100-unit setting-out drawing those radii are 100 and 98 units, with the cut set 12.8 units away at 128.7°. Equalise the printed star discs to a radius of 12.8 units and use 2.7-unit links from the measured bars.",
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "right page, second row, third column from the right: 月ニ□ぐん星", ja: "右頁、二段目、右から三列目「月ニ□ぐん星」" }, read: "2026-12-09", measured: true },
+  build: tsukiNiNanatsuBoshiBuild,
 });
