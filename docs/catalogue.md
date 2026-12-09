@@ -1,6 +1,6 @@
 # The catalogue
 
-1115 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1116 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -287,6 +287,7 @@
 | 1115 | `hana-tachibana` | 花橘 | Flowering tachibana | tachibana | form | none | tachibana ×1 | 3228 |
 | 670 | `kokumochi-tachibana` | 石持ち橘 | Tachibana in a filled roundel | tachibana | form | none | tachibana ×1 | 3934 |
 | 505 | `korin-tachibana` | 光琳橘 | Kōrin tachibana | tachibana | form | none | tachibana ×1 | 2790 |
+| 1118 | `korin-tachibana-left` | 光琳橘（左頁） | Kōrin tachibana (left-page design) | tachibana | form | none | tachibana ×1 | 1212 |
 | 418 | `tachibana-kuzushi` | 橘崩し | Stylized tachibana | tachibana | form | none | tachibana ×1 | 2606 |
 | 933 | `yae-muko-tachibana` | 八重向こう橘 | Double tachibana from the front | tachibana | form | none | tachibana ×1 | 1560 |
 | 1116 | `mitsu-tachibana-kuzushi` | 三つ橘崩し | Three stylized tachibana | tachibana | count | none | tachibana ×3 | 6780 |

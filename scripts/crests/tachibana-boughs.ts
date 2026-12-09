@@ -4,6 +4,7 @@ import { yaeMukoTachibanaBuild } from "./drawn/yae-muko-tachibana.ts";
 import { hanaTachibanaBuild } from "./traced/hana-tachibana.ts";
 import { mitsuTachibanaKuzushiBuild } from "./traced/mitsu-tachibana-kuzushi.ts";
 import { musubiTachibanaBuild } from "./traced/musubi-tachibana.ts";
+import { korinTachibanaLeftBuild } from "./traced/korin-tachibana-left.ts";
 import { defineCrest } from "./util.ts";
 
 export const tachibanaKuzushi = defineCrest({
@@ -160,4 +161,26 @@ export const musubiTachibana = defineCrest({
   measured: "The upper and lower fruit bodies are about 134 and 141 print pixels wide, excluding their leaves and the tie. Use the upper profile for both, at 180° apart. The paired bowed leaves and the small crossing follow the same cell.",
   source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, second row, first column from the right: むすびたちばな", ja: "左頁、二段目、右から一列目「むすびたちばな」" }, read: "2026-12-09", vectorised: true },
   build: musubiTachibanaBuild,
+});
+
+export const korinTachibanaLeft = defineCrest({
+  id: "korin-tachibana-left",
+  name: { en: "Kōrin tachibana (left-page design)", ja: "光琳橘（左頁）" },
+  reading: "こうりんたちばな",
+  romaji: "kōrin tachibana",
+  frame: "none",
+  motifs: [{ motif: "tachibana", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["光林橘", "光琳橘", "左頁の光琳橘"],
+  construction: {
+    en: "A narrow tip and two side leaves rise over the fruit. Its straight stem finishes in crossing branches, with a longer branch to the right.",
+    ja: "細い先の葉と左右の葉が実の上に出ます。まっすぐ下る茎の先で枝が交わり、右の枝は長く伸びます。",
+  },
+  note: {
+    en: "The name in the book also appears on the right page, on a different drawing. The leaf curves and crossed foot follow the left-page drawing.",
+    ja: "紋帳の右頁にも同じ名の別の図があります。葉の曲がりと枝が交わる足元は左頁の図に従いました。",
+  },
+  measured: "The dark left-page print gives a fruit about 152 pixels wide with three marks, an upright leaf and two unequal lower leaves. Keep the leaves' different bends, the upright stem and the crossed foot. Fill the fruit, leave the three marks white and smooth the ragged edges.",
+  source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, second row, second column from the right: 光林橘", ja: "左頁、二段目、右から二列目「光林橘」" }, read: "2026-12-09", vectorised: true },
+  build: korinTachibanaLeftBuild,
 });
