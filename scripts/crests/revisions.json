@@ -933,6 +933,7 @@
   "rokkaku-inazuma": [{"revision":1,"version":"0.29.0","hash":"664a0570d887e7c0"}],
   "rokkaku-kumai-zasa": [{"revision":1,"version":"0.34.0","hash":"b8084b09b7942137"}],
   "rokkaku-matsuba": [{"revision":1,"version":"0.32.0","hash":"543f3487f24ad15e"}],
+  "rokkaku-tachibana": [{"revision":1,"version":"next","hash":"dc16c7a32b9ca9c1"}],
   "roku-mon-sen": [{"revision":1,"version":"0.14.0","hash":"4b694f03287fc8d8"}],
   "ryo-mitsu-ken-ni-ichi-no-ji": [{"revision":1,"version":"1.17.0","hash":"6ff27c735063a26b"}],
   "ryo-mitsu-uroko": [{"revision":1,"version":"1.6.0","hash":"fe3fa9ee8280b93a"}],

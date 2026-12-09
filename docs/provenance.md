@@ -3605,6 +3605,20 @@ Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest boo
 
 5 guides, 7 shapes, 17 steps.
 
+## Hexagonal tachibana · 六角橘 (`rokkaku-tachibana`)
+
+Three outward-facing fruits fill alternating corners of a hexagon. Pointed leaves divide the spaces between them, around a small central opening.
+
+外を向く実三つを六角形の角一つおきに置きます。実の間をとがった葉で分け、中心は小さく白く残します。
+
+Note: Give the hexagon equal sides and turn the three fruits by equal thirds. Keep the white seams between fruit and leaves. (六角の辺をそろえ、実を120度ずつ回します。実と葉の境の白を残します。)
+
+Measured: The frame 20 outline has six approximately equal sides and three fruit bodies in alternate corners. Use the package's radius 96 for the hexagon and repeat the upper fruit at 120° and 240°. Leaves and the corner cut follow the upright position.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, fourth row, first column from the right: 六角たちばな (左頁、四段目、右から一列目「六角たちばな」); public domain (保護期間満了); read 2026-12-09.
+
+7 guides, 3 shapes, 17 steps.
+
 ## Tachibana orange in a circle · 丸に橘 (`maru-ni-tachibana`)
 
 The orange as the book draws it inside a ring: a round fruit with two shoulders and a calyx between them, a pointed leaf standing above, a folded leaf to each side, two leaves below and a stem in the shape of a cross. The fruit is a circle with a smaller circle for each shoulder. Three segments stand in it: the middle one an arch struck about the fruit's centre, the outer two hooks whose sides follow a larger circle about the same centre. Three white drops stand at its foot. Each leaf is the space its circles share, with a white midrib or fold, and a thin white line parts the fruit from the leaves round it. The ring is drawn at the width the book gives it, thinner than the usual ring. The leaves on the right are built in full, and those on the left where they stand.
