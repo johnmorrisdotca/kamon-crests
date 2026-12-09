@@ -285,7 +285,7 @@
 | 1045 | `nihon-take` | 二本竹 | Two bamboo stalks | take | base | ring-medium | bamboo ×2 | 7448 |
 | 25 | `tachibana` | 橘 | Tachibana orange | tachibana | base | none | tachibana ×1 | 2653 |
 | 1119 | `eda-tachibana` | 枝橘 | Tachibana branch | tachibana | form | none | tachibana ×1 | 1911 |
-| 1115 | `hana-tachibana` | 花橘 | Flowering tachibana | tachibana | form | none | tachibana ×1 | 3228 |
+| 1115 | `hana-tachibana` | 花橘 | Flowering tachibana | tachibana | form | none | tachibana ×1 | 3440 |
 | 670 | `kokumochi-tachibana` | 石持ち橘 | Tachibana in a filled roundel | tachibana | form | none | tachibana ×1 | 3934 |
 | 505 | `korin-tachibana` | 光琳橘 | Kōrin tachibana | tachibana | form | none | tachibana ×1 | 2790 |
 | 1118 | `korin-tachibana-left` | 光琳橘（左頁） | Kōrin tachibana (left-page design) | tachibana | form | none | tachibana ×1 | 1212 |

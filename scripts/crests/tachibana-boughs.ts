@@ -115,8 +115,8 @@ export const hanaTachibana = defineCrest({
     ja: "つぼみが六つずつ付いた二本の枝が、三枚のとがった葉を背にした実の上へ弧を描きます。実には房の切れ込みを入れ、下の三つの印でがくを表します。",
   },
   note: {
-    en: "Mirror the paired buds and leaves on the fruit's axis. Keep the stagger between the inside and outside buds.",
-    ja: "実の中心線で、つぼみの枝と左右の葉をそろえます。枝の内側と外側で、つぼみの高さが違うところは残します。",
+    en: "Mirror the paired buds and keep the forks and caps visible in the print. Broaden the pointed side leaves to their printed span.",
+    ja: "枝の左右をそろえ、つぼみの割れ目と先端を紋帳どおり描きます。左右の葉先は紋帳の幅まで広げます。",
   },
   measured: "Frame 20 L r1c1 gives an approximately 294-pixel-wide fruit-and-leaf span, a 168-pixel fruit and six buds on each side. Use the left-hand bud profiles and reflect them on the fruit axis. The stem outlines are widened to 4 page units and the small cuts to about 2.",
   source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, first row, first column from the right: 花たちばな", ja: "左頁、一段目、右から一列目「花たちばな」" }, read: "2026-12-09", vectorised: true },

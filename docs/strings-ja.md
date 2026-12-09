@@ -1706,7 +1706,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `eda-tachibana` source, place | 左頁、二段目、右から三列目「枝立花」 | left page, second row, third column from the right: 枝立花 |
 | `hana-tachibana` name | 花橘 (はなたちばな) | Flowering tachibana |
 | `hana-tachibana` construction | つぼみが六つずつ付いた二本の枝が、三枚のとがった葉を背にした実の上へ弧を描きます。実には房の切れ込みを入れ、下の三つの印でがくを表します。 | Two sprays bearing six buds each arch over a fruit with three pointed leaves behind it. Open cuts in the fruit mark the segments and three marks near its foot form the calyx. |
-| `hana-tachibana` note | 実の中心線で、つぼみの枝と左右の葉をそろえます。枝の内側と外側で、つぼみの高さが違うところは残します。 | Mirror the paired buds and leaves on the fruit's axis. Keep the stagger between the inside and outside buds. |
+| `hana-tachibana` note | 枝の左右をそろえ、つぼみの割れ目と先端を紋帳どおり描きます。左右の葉先は紋帳の幅まで広げます。 | Mirror the paired buds and keep the forks and caps visible in the print. Broaden the pointed side leaves to their printed span. |
 | `hana-tachibana` source, place | 左頁、一段目、右から一列目「花たちばな」 | left page, first row, first column from the right: 花たちばな |
 | `kokumochi-tachibana` name | 石持ち橘 (こくもちたちばな) | Tachibana in a filled roundel |
 | `kokumochi-tachibana` construction | 黒い円から、折り目のある橘の実と、先をとがらせた葉五枚、先が分かれた短い茎を白く抜きます。葉脈と折り目を黒く残します。 | Cut a folded tachibana fruit, five pointed leaves and a short forked foot out of a black disc. The remaining veins and folds show in black. |
