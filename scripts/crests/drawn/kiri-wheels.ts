@@ -1,7 +1,8 @@
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, carve, circleThrough, disc, mirrored, moved, reversedRun, seg, shortArc, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
-import { R } from "../../construct/geo.ts";
-import type { Piece, Region, V } from "../../construct/compass.ts";
+import { DEG, angleOf, carve, circleCircle, circleThrough, disc, lineCircle, mirrored, moved, nearest, reversedRun, seg, shortArc, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
+import { C0, R } from "../../construct/geo.ts";
+import type { Circle, Piece, Region, V } from "../../construct/compass.ts";
+import { fillPart, layerParts } from "../library/layers.ts";
 
 const arc = (from: V, to: V, radius: number, centre: V): Piece =>
   shortArc(circleThrough(from, to, radius, centre), from, to);
@@ -61,4 +62,57 @@ export function kiriGurumaBuild(c: Builder): void {
     });
   }
   c.fill("paulownia", toPath([disc([0, 0], 13.9)], { k: 1 }));
+}
+
+/** 桐の花車, from frame 38, left page, row 1, column 2. One leaf and inward spike make one spoke. */
+export function kiriNoHanaGurumaBuild(c: Builder): void {
+  const join = (a: Circle, b: Circle, near: V) => nearest(circleCircle(a.c, a.r, b.c, b.r), near);
+  const upright = (circle: Circle, x: number, y: number) =>
+    nearest(lineCircle([x, 0], [x, R], circle.c, circle.r), [x, y]);
+  const leafCircles: Circle[] = [
+    { c: [0, 73], r: 22 }, { c: [16, 74], r: 17 }, { c: [24, 72], r: 15 },
+    { c: [15, 84], r: 26 }, { c: [-16, 116], r: 70 },
+  ];
+  const leafJoins = [
+    [0, 95] as V,
+    ...([[15, 91], [27, 87], [39, 75], [27, 61]] as V[]).map((near, i) => join(leafCircles[i], leafCircles[i + 1], near)),
+    upright(leafCircles[4], 0, 48),
+  ];
+  const edge = leafCircles.map((circle, i) => shortArc(circle, leafJoins[i], leafJoins[i + 1]));
+  const blade = [...edge, ...reversedRun(edge.map(mirrored))];
+  const vein = (circle: Circle, from: V, to: V) => thickArc(circle.c, circle.r, 2, angleOf(circle.c, from), angleOf(circle.c, to));
+  const veins = [
+    vein({ c: [-11, 100], r: 25 }, [0, 78], [11, 89]),
+    vein({ c: [-16, 106], r: 42 }, [0, 67], [20, 84]),
+    vein({ c: [-14, 108], r: 55 }, [0, 55], [30, 75]),
+  ];
+  const leaf = carve([blade], [thickSeg([0, 49], [0, 91], 2), ...veins, ...veins.map((vein) => vein.map(mirrored))]);
+  const florets = [
+    [{ c: [-16, 113], r: 69 }, { c: [-3, 48], r: 19 }, { c: [6, 61], r: 25 }],
+    [{ c: [6, 54], r: 20 }, { c: [-5, 35], r: 17 }, { c: [6, 34], r: 10 }],
+  ] satisfies Circle[][];
+  const right = florets.map(([top, side, heel], i): Region => {
+    const start = upright(top, 4, 47 - 13 * i);
+    const shoulder = join(top, side, [16 - 4 * i, 52 - 17 * i]);
+    const underset = join(side, heel, [13 - 5 * i, 37 - 13 * i]);
+    const end = upright(heel, 4, 36 - 12 * i);
+    return [shortArc(top, start, shoulder), shortArc(side, shoulder, underset), shortArc(heel, underset, end), seg(end, start)];
+  });
+  const cap: Circle = { c: [0, 16], r: 6 };
+  const heel: Circle = { c: [-4, 20], r: 10 };
+  const tip = upright(heel, 0, 11);
+  const halfBud = [
+    shortArc(cap, [0, 22], join(cap, heel, [6, 18])),
+    shortArc(heel, join(cap, heel, [6, 18]), tip),
+  ];
+  const terminal = [...halfBud, ...reversedRun(halfBud.map(mirrored))];
+  const stalk = carve([terminal, thickSeg([0, 18], [0, 49], 4)], []);
+  c.precision(3);
+  c.guideCircle(C0, R);
+  for (const turn of [0, 60, 120, 180, 240, 300]) {
+    c.group(() => layerParts(c, () => {
+      fillPart(c, "paulownia", leaf, { k: 1, turn });
+      fillPart(c, "paulownia", [...right, ...right.map((floret) => floret.map(mirrored)), ...stalk], { k: 1, turn });
+    }, true));
+  }
 }

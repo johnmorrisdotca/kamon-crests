@@ -331,6 +331,32 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 覗き梅鉢 (`nozoki-umebachi`) was measured from frame 24 (left page, second row, third column from the right: のぞきむめばち).
 
+覗き向こう梅 (`nozoki-muko-ume`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780550/1/25) of the 1892 crest book (right page, first row, second column from the right, のぞきむかふ梅), read 2026-12-09.
+
+五用梅 (`goyo-ume`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780550/1/25) of the 1892 crest book (right page, third row, second column from the right, 五用梅), read 2026-12-09.
+
+三つ割り梅 (`mitsu-wari-ume`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780550/1/25) of the 1892 crest book (right page, second row, first column from the right, 三ッワリむめ), read 2026-12-09.
+
+裏捻じ梅 (`ura-neji-ume`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780550/1/25) of the 1892 crest book (right page, second row, second column from the right, うら捻ぢむめ), read 2026-12-09.
+
+葉付き三つ梅 (`ha-tsuki-mitsu-ume`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780550/1/25) of the 1892 crest book (right page, fourth row, first column from the right, 葉つき三ッむめ), read 2026-12-09.
+
+幼剣梅鉢 (`youken-umebachi`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780550/1/24) of the 1892 crest book (left page, third row, first column from the right, やうけんむめばち), read 2026-12-09.
+
+香い向こう梅 (`kaoi-muko-ume`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780550/1/24) of the 1892 crest book (left page, third row, fourth column from the right, かほひむかふ梅), read 2026-12-09.
+
+梅鶴 (`ume-zuru`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780550/1/24) of the 1892 crest book (left page, third row, third column from the right, 梅つる), read 2026-12-09.
+
+梅枝丸 (`ume-eda-maru`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780550/1/25) of the 1892 crest book (right page, third row, third column from the right, 梅えだ丸), read 2026-12-09.
+
+雁金梅 (`karigane-ume`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780550/1/25) of the 1892 crest book (right page, first row, first column from the right, 雁金むめ), read 2026-12-09.
+
+中陰裏梅蝶 (`chu-kage-ura-ume-cho`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780550/1/25) of the 1892 crest book (right page, third row, fourth column from the right, 中かげうら梅蝶), read 2026-12-09.
+
+梅上げ葉蝶 (`ume-ageha-cho`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780550/1/25) of the 1892 crest book (right page, fourth row, fourth column from the right, 梅上げ葉てふ), read 2026-12-09.
+
+木村花梅 (`kimura-hana-ume`) was vectorised from [frame 25](https://dl.ndl.go.jp/pid/780550/1/25) of the 1892 crest book (right page, first row, third column from the right, 木むら花むめ), read 2026-12-09.
+
 向こう捻じ梅 (`muko-neji-ume`) was measured from frame 25 (right page, fourth row, third column from the right: むかふねぢ梅).
 
 八重向こう梅 (`yae-muko-ume`) was measured from frame 24 of the 1892 crest book (left page, first row, fourth column from the right).
@@ -443,6 +469,18 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 上がり藤 (`agari-fuji`) was measured from frame 32 of the 1892 crest book (right page, third row, third column from the right).
 
+蔓藤 (`tsuru-fuji`) was measured from [frame 32](https://dl.ndl.go.jp/pid/780550/1/32) of the 1892 crest book (right page, first row, third column from the right, 蔓ふぢ), read 2026-12-09.
+
+安藤藤 (`ando-fuji`) was measured from [frame 32](https://dl.ndl.go.jp/pid/780550/1/32) of the 1892 crest book (right page, first row, second column from the right, 安藤ふぢ), read 2026-12-09.
+
+藤花菱 (`fuji-hanabishi`) was measured from [frame 32](https://dl.ndl.go.jp/pid/780550/1/32) of the 1892 crest book (left page, first row, first column from the right, ふぢ花びし), read 2026-12-09.
+
+二つ藤巴 (`futatsu-fuji-domoe`) was measured from [frame 32](https://dl.ndl.go.jp/pid/780550/1/32) of the 1892 crest book (right page, second row, fourth column from the right, 二ッふぢともゑ), read 2026-12-09.
+
+下がり散藤 (`sagari-bara-fuji`) was measured from [frame 32](https://dl.ndl.go.jp/pid/780550/1/32) of the 1892 crest book (right page, third row, fourth column from the right, 下り□ふぢ), read 2026-12-09.
+
+片手藤 (`katate-fuji`) was measured from [frame 32](https://dl.ndl.go.jp/pid/780550/1/32) of the 1892 crest book (right page, first row, fourth column from the right, か□て藤), read 2026-12-09.
+
 内藤藤 (`naito-fuji`) was measured from frame 32 of the 1892 crest book (right page, fourth row, first column from the right).
 庵 (`iori`) was measured from frame 7 of the 1892 crest book (left page, fourth row, second column from the right).
 花藤 (`hana-fuji`) was measured from frame 32 of the 1892 crest book (right page, second row, third column from the right).
@@ -509,6 +547,21 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 石持ち蔦 (`kokumochi-tsuta`) was measured from frame 22 of the 1892 crest book (left page, second row, third column from the right).
 
 藤堂蔦 (`todo-tsuta`) was measured from frame 22 of the 1892 crest book (left page, fourth row, third column from the right).
+
+鬼蔦 (`oni-tsuta`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780550/1/22) of the 1892 crest book (left page, second row, first column from the right, 鬼つた), read 2026-12-09.
+
+中陰蔦 (`chukage-tsuta`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780550/1/22) of the 1892 crest book (left page, first row, second column from the right, 中かげつた), read 2026-12-09.
+
+三つ盛り蔦 (`mitsumori-tsuta`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780550/1/22) of the 1892 crest book (left page, second row, second column from the right, 三ッもりつた), read 2026-12-09.
+
+三つ蔦 (`mitsu-tsuta`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780550/1/22) of the 1892 crest book (left page, second row, fourth column from the right, 三ッつた), read 2026-12-09.
+
+蔦菱 (`tsuta-bishi`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780550/1/22) of the 1892 crest book (left page, third row, second column from the right, 蔦びし), read 2026-12-09.
+
+三つ蔓蔦 (`mitsu-tsuru-tsuta`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780550/1/22) of the 1892 crest book (left page, first row, fourth column from the right, 三ッつるつた), read 2026-12-09.
+
+中三つ蔓蔦 (`chu-mitsu-tsuru-tsuta`) was measured from [frame 22](https://dl.ndl.go.jp/pid/780550/1/22) of the 1892 crest book (left page, fourth row, second column from the right, 中三ッつる蔦), read 2026-12-09.
+
 中輪鬼蔦 (`chuwa-ni-oni-tsuta`) was measured from frame 22 of the 1892 crest book (left page, first row, third column from the right).
 梨の切り口 (`nashi-no-kiriguchi`) was measured from frame 24 of the 1892 crest book (right page, first row, second column from the right).
 
@@ -591,6 +644,12 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 織部桐 (`oribe-kiri`) was measured from frame 38 of the 1892 crest book (left page, third row, second column from the right).
 
 桐車 (`kiri-guruma`) was measured from frame 38 of the 1892 crest book (left page, fourth row, first column from the right).
+
+桐の花車 (`kiri-no-hana-guruma`) was measured from [frame 38](https://dl.ndl.go.jp/pid/780550/1/38) of the 1892 crest book (left page, first row, second column from the right, きりのとう車), read 2026-12-09.
+
+光琳唐桐 (`korin-kara-kiri`) was measured from [frame 38](https://dl.ndl.go.jp/pid/780550/1/38) of the 1892 crest book (left page, fourth row, fourth column from the right, こうりんどうきり), read 2026-12-09.
+
+乱れ桐 (`midare-kiri`) was measured from [frame 38](https://dl.ndl.go.jp/pid/780550/1/38) of the 1892 crest book (right page, third row, fourth column from the right, 乱れきり), read 2026-12-09.
 
 三つ割り桐 (`mitsu-wari-kiri`) was measured from frame 38 of the 1892 crest book (left page, first row, fourth column from the right).
 

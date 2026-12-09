@@ -1,8 +1,140 @@
 import { RING_GAP } from "../construct/builder.ts";
 import { R } from "../construct/geo.ts";
-import { agariFujiBuild, naitoFujiBuild, hanaFujiBuild, futatsuFujiBuild, okuboFujiBuild, shibataFujiBuild, yatsuFujiBuild, musubiFujiBuild } from "./drawn/fuji.ts";
+import { agariFujiBuild, andoFujiBuild, fujiHanabishiBuild, katateFujiBuild, naitoFujiBuild, hanaFujiBuild, futatsuFujiBuild, futatsuFujiDomoeBuild, okuboFujiBuild, sagariBaraFujiBuild, shibataFujiBuild, yatsuFujiBuild, musubiFujiBuild, tsuruFujiBuild } from "./drawn/fuji.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
+
+export const andoFuji = defineCrest({
+  id: "ando-fuji",
+  name: { en: "Andō wisteria", ja: "安藤藤" },
+  reading: "あんどうふじ",
+  romaji: "Andō fuji",
+  frame: "ring-thread",
+  motifs: [{ motif: "wisteria", count: 2, arrangement: "upright" }],
+  families: [],
+  aliases: ["安藤ふぢ", "あんどうふぢ", "andou fuji"],
+  construction: {
+    en: "Two rows of florets rise from each stem above a fan of three leaves. A thin circle frames the tips.",
+    ja: "三枚の葉の上で、左右の茎に小花が二列ずつ立ち上がります。細い輪が全体を囲みます。",
+  },
+  measured: "The print has a ring about 329 pixels across with a band about four pixels wide. The measured motif uses 0.56 page units per pixel.",
+  note: {
+    en: "The sprays and side leaves are mirrored, with white where each stem passes behind a leaf. The 2.4-unit thread ring matches the printed band, with a little more white below the knot and leaves.",
+    ja: "花房と脇の葉は左右対称です。葉の後ろに回る茎は白で区切り、版に合わせた太さ2.4の糸輪と結び目や葉との間には、版より少し広く白を残しました。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "right page, first row, second column from the right: 安藤ふぢ", ja: "右頁、一段目、右から二列目「安藤ふぢ」" }, read: "2026-12-09", measured: true },
+  build: andoFujiBuild,
+});
+
+export const tsuruFuji = defineCrest({
+  id: "tsuru-fuji",
+  name: { en: "Vine wisteria", ja: "蔓藤" },
+  reading: "つるふじ",
+  romaji: "tsuru fuji",
+  frame: "none",
+  motifs: [{ motif: "wisteria", count: 2, arrangement: "hanging" }],
+  families: [],
+  aliases: ["蔓ふぢ", "つるふぢ"],
+  construction: {
+    en: "Three veined leaves sit above a pair of braided tendrils. The two racemes curl around the open centre in mirror image.",
+    ja: "筋のある三枚の葉の下で、二本のつるが編み合います。左右の花房は、白く開いた中央を対称に囲みます。",
+  },
+  measured: "The roughly 320 by 309 pixel cell sets the flower, leaf and tendril stations; one pixel is 0.575 page units.",
+  note: {
+    en: "The two sides share a taller upright leaf and more evenly spaced lower florets. Single white cuts about four print pixels wide separate the shoulders and petals.",
+    ja: "中央の葉は高く残し、左右の下の小花をそろえました。肩と小花の境目は、版の約4画素幅で白く抜きました。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "right page, first row, third column from the right: 蔓ふぢ", ja: "右頁、一段目、右から三列目「蔓ふぢ」" }, read: "2026-12-09", measured: true },
+  build: tsuruFujiBuild,
+});
+
+export const fujiHanabishi = defineCrest({
+  id: "fuji-hanabishi",
+  name: { en: "Wisteria flower lozenge", ja: "藤花菱" },
+  reading: "ふじはなびし",
+  romaji: "fuji hanabishi",
+  frame: "none",
+  motifs: [{ motif: "wisteria", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["ふぢ花びし"],
+  construction: {
+    en: "Two three-lobed flowers face inward from the diamond's tips. Two bands bow inward along each of the four sides.",
+    ja: "菱の上下の先から、三つに丸く分かれた花が内を向きます。菱の四辺に沿って、二本ずつ帯を曲げます。",
+  },
+  measured: "The print spans about 313 by 271 pixels. The drawing sets the lozenge at 306 by 270 pixels before scaling by 0.60 and levels it on both axes.",
+  note: {
+    en: "A half turn repeats the flowers and the corner bands. The long lines between the bands and the short lines in the flowers are cut as white gaps.",
+    ja: "花と角の帯は半回転させて上下に置きました。帯の間の長い線と花の中の短い線は、白く抜きました。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "left page, first row, first column from the right: ふぢ花びし", ja: "左頁、一段目、右から一列目「ふぢ花びし」" }, read: "2026-12-09", measured: true },
+  build: fujiHanabishiBuild,
+});
+
+export const futatsuFujiDomoe = defineCrest({
+  id: "futatsu-fuji-domoe",
+  name: { en: "Two wisteria tomoe", ja: "二つ藤巴" },
+  reading: "ふたつふじどもえ",
+  romaji: "futatsu fuji domoe",
+  frame: "none",
+  motifs: [{ motif: "wisteria", count: 2, arrangement: "radial" }],
+  families: [],
+  aliases: ["二ッふぢともゑ", "ふたつふじともえ", "futatsu fuji tomoe"],
+  construction: {
+    en: "Two stems curl around a round hub and two horizontal leaves. The narrow stems run between rows of broad florets.",
+    ja: "丸い中心と横向きの二枚の葉を、二本の茎が巻いて囲みます。細い茎の両側に幅の広い小花が並びます。",
+  },
+  measured: "The cell sets the round hub at about 44 pixels across, the span at about 320 pixels and the scale at 0.595 page units per pixel.",
+  note: {
+    en: "The two printed halves repeat by an exact half turn. The curved cuts between petals are about four to seven print pixels wide, with more space near the hub and stems.",
+    ja: "版の二組の花房を、半回転でぴたりと重なるようにそろえました。小花の間は版の約4〜7画素幅で曲線に沿って白く抜き、中心と茎の近くではすき間を広げました。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "right page, second row, fourth column from the right: 二ッふぢともゑ", ja: "右頁、二段目、右から四列目「二ッふぢともゑ」" }, read: "2026-12-09", measured: true },
+  build: futatsuFujiDomoeBuild,
+});
+
+export const sagariBaraFuji = defineCrest({
+  id: "sagari-bara-fuji",
+  name: { en: "Hanging wisteria with scattered florets", ja: "下がり散藤" },
+  reading: "さがりばらふじ",
+  romaji: "sagari bara fuji",
+  frame: "none",
+  motifs: [{ motif: "wisteria", count: 2, arrangement: "hanging" }],
+  families: [],
+  aliases: ["下がり散ら藤", "下り散藤"],
+  construction: {
+    en: "Separated florets hang on both sides of each curved stem. The three veined leaves and short knot sit above the open centre.",
+    ja: "曲がった茎の両側に、小花が間をあけて垂れます。葉脈のある三枚の葉と短い結び目を、白く開いた中央の上に置きます。",
+  },
+  measured: "The cell gives the 113-pixel upright leaf and the individual flower stations; one pixel is 0.58 page units.",
+  note: {
+    en: "The two sprays and side leaves are exact mirrors, with even clearances around their stems. The middle characters of the printed caption are uncertain.",
+    ja: "花房と脇の葉を左右対称にして、茎のまわりにすき間をそろえました。版の紋名の中ほどははっきり読めません。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "right page, third row, fourth column from the right: 下り□ふぢ", ja: "右頁、三段目、右から四列目「下り□ふぢ」" }, read: "2026-12-09", measured: true },
+  build: sagariBaraFujiBuild,
+});
+
+export const katateFuji = defineCrest({
+  id: "katate-fuji",
+  name: { en: "One-hand wisteria", ja: "片手藤" },
+  reading: "かたてふじ",
+  romaji: "katate fuji",
+  frame: "none",
+  motifs: [{ motif: "wisteria", count: 1, arrangement: "ring" }],
+  families: [],
+  aliases: ["single curling wisteria"],
+  construction: {
+    en: "One flower stalk curls around three low leaves. Small florets on either side of the stalk follow the twist.",
+    ja: "三枚の葉を下に置き、一本の花軸を巻いて囲みます。軸の両側に、小花が巻きに沿って並びます。",
+  },
+  measured: "The book supplies the stem and floret stations on a span about 314 pixels across, scaled by 0.575. Only the two side leaves are mirrored.",
+  note: {
+    en: "The flower divisions and the gaps at the stem are opened slightly for a single clear edge. The exact middle kana of the caption remains uncertain.",
+    ja: "小花の仕切りと茎のそばは、境目がはっきりするように白を少し広げました。版の紋名の中の仮名ははっきり読めません。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "right page, first row, fourth column from the right: か□て藤", ja: "右頁、一段目、右から四列目「か□て藤」" }, read: "2026-12-09", measured: true },
+  build: katateFujiBuild,
+});
 
 export const agariFuji = defineCrest({
   id: "agari-fuji",
@@ -175,8 +307,8 @@ export const musubiFuji = defineCrest({
 export const maruNiAgariFuji = defineCrest({
   id: "maru-ni-agari-fuji",
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: frame 32, where the book prints its wisteria, has no wisteria in a ring. The motif is the package's 上がり藤 agari-fuji, measured from its cell, frame 32, right page, third row, third column from the right (上り藤), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). It is scaled as the package's 丸に下がり藤 maru-ni-sagari-fuji is, so the two read as a pair; it reaches about 0.75 of the radius rather than rule 6's 0.79.",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の藤が並ぶ32コマに、輪に入った藤はありません。図柄は、紋帳の32コマ、右頁、三段目、右から三列目の「上り藤」から測った、このパッケージの「上がり藤」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。このパッケージの「丸に下がり藤」と同じ割合で縮め、二つが対になって見えるようにしています。そのため、図柄はルール6の半径の0.79倍ではなく、約0.75倍まで届きます。",
+    en: "No cell of its own in the 1892 crest book: the motif is the package's 上がり藤 agari-fuji, measured from its cell, frame 32, right page, third row, third column from the right (上り藤), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). It is scaled as the package's 丸に下がり藤 maru-ni-sagari-fuji is, so the two read as a pair; it reaches about 0.75 of the radius rather than rule 6's 0.79.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。図柄は、紋帳の32コマ、右頁、三段目、右から三列目の「上り藤」から測った、このパッケージの「上がり藤」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。このパッケージの「丸に下がり藤」と同じ割合で縮め、二つが対になって見えるようにしています。そのため、図柄はルール6の半径の0.79倍ではなく、約0.75倍まで届きます。",
   },
   name: { en: "Rising wisteria in a circle", ja: "丸に上がり藤" },
   reading: "まるにあがりふじ",

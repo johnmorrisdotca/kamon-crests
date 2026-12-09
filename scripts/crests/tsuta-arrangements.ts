@@ -1,6 +1,184 @@
 import { chuwaNiOniTsutaBuild } from "./drawn/tsuta-arrangements.ts";
+import { oniTsutaBuild } from "./drawn/oni-tsuta.ts";
+import { chukageTsutaBuild } from "./drawn/chukage-tsuta.ts";
+import { tsutaBuild } from "./drawn/tsuta.ts";
+import { tsutaBishiBuild } from "./drawn/tsuta-bishi.ts";
+import { mitsuTsuruTsutaBuild } from "./drawn/mitsu-tsuru-tsuta.ts";
+import { chuMitsuTsuruTsutaBuild } from "./drawn/chu-mitsu-tsuru-tsuta.ts";
+import { DEG } from "../construct/compass.ts";
+import type { V } from "../construct/compass.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
+
+export const oniTsuta = defineCrest({
+  id: "oni-tsuta",
+  name: { en: "Ogre ivy", ja: "鬼蔦" },
+  reading: "おにつた",
+  romaji: "oni tsuta",
+  frame: "none",
+  motifs: [{ motif: "ivy", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["鬼つた", "demon ivy"],
+  construction: {
+    en: "Five pointed lobes meet around a round joint. The paired upper and side lobes mirror across the downward lobe's midrib.",
+    ja: "とがった五つの裂片を丸い節のまわりに集めます。上と横の裂片は、下の裂片の主脈を軸にして左右対称に置きます。",
+  },
+  note: {
+    en: "The print's left and right reaches are about 159 and 164 pixels. Set them equally, with a 2-unit white seam where the lobes overlap.",
+    ja: "図の左右の幅は軸から約159画素と164画素です。作図では左右をそろえ、裂片が重なるところに幅2単位の白を残しました。",
+  },
+  measured: "The cell gives the tips, angular bays, scalloped shoulders and fan of veins. The unit is 0.55 per print pixel, with the layout centred at (175, 160); the printed joint gives the 7-unit disc and the veins measure about 2 units as drawn.",
+  source: { ...SHINSEN_MONCHO, frame: 22, place: { en: "left page, second row, first column from the right: 鬼つた", ja: "左頁、二段目、右から一列目「鬼つた」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    oniTsutaBuild(c);
+  },
+});
+
+export const chukageTsuta = defineCrest({
+  id: "chukage-tsuta",
+  name: { en: "Mid-shadow ivy", ja: "中陰蔦" },
+  reading: "ちゅうかげつた",
+  romaji: "chūkage tsuta",
+  frame: "none",
+  motifs: [{ motif: "ivy", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["中かげつた"],
+  construction: {
+    en: "A scalloped border surrounds five open panels. The paired panels mirror around the round joint and the lower lobe.",
+    ja: "丸く刻んだ縁が、白く抜いた五つの裂片を囲みます。丸い節と下の裂片を軸に、左右の白抜きを対称に置きます。",
+  },
+  note: {
+    en: "The print's joint stands about 5 pixels left of the outline's midpoint. Centre it and preserve the two small shoulders on the lower panel.",
+    ja: "図の丸い節は外形の中央より約5画素左にあります。作図では中央に置き、下の白抜きの小さな丸みを左右に残しました。",
+  },
+  measured: "The leaf is about 305 pixels wide and 270 high in this cell. Set its scale at .59 units per pixel and read the scallops and the five open panels from its outline. The printed circle gives the joint a radius of 10.7 units.",
+  source: { ...SHINSEN_MONCHO, frame: 22, place: { en: "left page, first row, second column from the right: 中かげつた", ja: "左頁、一段目、右から二列目「中かげつた」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    chukageTsutaBuild(c);
+  },
+});
+
+export const mitsumoriTsuta = defineCrest({
+  id: "mitsumori-tsuta",
+  name: { en: "Three upright ivy leaves", ja: "三つ盛り蔦" },
+  reading: "みつもりつた",
+  romaji: "mitsu mori tsuta",
+  frame: "none",
+  motifs: [{ motif: "ivy", count: 3, arrangement: "upright" }],
+  families: [],
+  aliases: ["三ッもりつた"],
+  construction: {
+    en: "One ivy leaf stands above two level leaves, all pointing down. Four pairs of fine veins cut each lower lobe from its midrib.",
+    ja: "二枚の葉を横にそろえ、その上に一枚置きます。三枚とも先を下に向け、下の裂片の主脈から細い葉脈を四対に分けます。",
+  },
+  note: {
+    en: "The print's leaves span about 153–176 pixels. Draw them at one size, with the upper leaf centred and the lower pair level.",
+    ja: "図の葉の幅は約153〜176画素です。三枚を同じ大きさにそろえ、上の葉を中央に、下の二枚を同じ高さに置きました。",
+  },
+  measured: "This cell gives the scale (.57 units per print pixel), the relative centres, and the additional fine veins below the midribs. The 1.6-unit vein and lobe gaps come from the print's roughly 3-pixel lines. The scalloped arcs follow the single ivy leaf from frame 22, right page, fourth row, fourth column. The top leaf stands 43 units above centre, and the lower pair sit 36 below, 47 to each side, with each leaf 92 units across.",
+  source: { ...SHINSEN_MONCHO, frame: 22, place: { en: "left page, second row, second column from the right: 三ッもりつた", ja: "左頁、二段目、右から二列目「三ッもりつた」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    c.precision(3);
+    for (const at of [[0, 43], [47, -36], [-47, -36]] satisfies V[]) tsutaBuild(c, "ivy", 46, { at });
+  },
+});
+
+export const mitsuTsuta = defineCrest({
+  id: "mitsu-tsuta",
+  name: { en: "Three ivy leaves turned inward", ja: "三つ蔦" },
+  reading: "みつつた",
+  romaji: "mitsu tsuta",
+  frame: "none",
+  motifs: [{ motif: "ivy", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッつた"],
+  construction: {
+    en: "Three veined ivy leaves turn about an open centre. The longest lobe of each leaf points into that opening.",
+    ja: "葉脈のある蔦の葉三枚を、空いた中心のまわりに回して置きます。どの葉も、いちばん長い裂片を中心に向けます。",
+  },
+  note: {
+    en: "The three inward axes in the print are about 180°, 298° and 61°. Set them 120° apart and leave a narrow gap between the leaves.",
+    ja: "図で中心を向く三本の主脈は、およそ180度、298度、61度です。作図では120度ずつにそろえ、葉の間に細いすき間を残しました。",
+  },
+  measured: "The cell's layout is centred at (162, 163), at .57 units per print pixel. The three leaves each span about 205–214 pixels and stand 137–146 pixels high when turned upright, so the single ivy leaf's circles from frame 22, right page, row 4, column 4 are set more widely to give a proportion of about 1.45 here. The round joints reach 55 units and the vein gaps are 1.6 units wide.",
+  source: { ...SHINSEN_MONCHO, frame: 22, place: { en: "left page, second row, fourth column from the right: 三ッつた", ja: "左頁、二段目、右から四列目「三ッつた」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    c.precision(3);
+    for (const turn of [0, 120, 240]) tsutaBuild(c, "ivy", 49, { at: [44 * Math.sin(turn * DEG), 44 * Math.cos(turn * DEG)], turn, broad: true });
+  },
+});
+
+export const tsutaBishi = defineCrest({
+  id: "tsuta-bishi",
+  name: { en: "Ivy lozenge", ja: "蔦菱" },
+  reading: "つたびし",
+  romaji: "tsutabishi",
+  frame: "none",
+  motifs: [{ motif: "ivy", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["蔦びし", "tsuta bishi"],
+  construction: {
+    en: "Five toothed lobes form one broad ivy lozenge. The side lobe tips set the wide corners and the longest lobe points down.",
+    ja: "とがった五つの裂片で幅の広い菱形を作ります。横の裂片の先を左右の角にし、最も長い裂片を下へ向けます。",
+  },
+  note: {
+    en: "The two corners are about 296 pixels apart and differ in height by about 9 pixels. Level them and mirror the paired lobes around the lower midrib.",
+    ja: "図の左右の角は約296画素離れ、高さに約9画素の差があります。角の高さをそろえ、下の主脈を軸に左右の裂片を対称に描きました。",
+  },
+  measured: "The shape, teeth, joint and veins were measured in this cell around (165, 164), at .63 units per print pixel. The round joint is 5.3 units in radius, the main side veins 2.2 units wide, and the branch veins and overlap gaps 2 units.",
+  source: { ...SHINSEN_MONCHO, frame: 22, place: { en: "left page, third row, second column from the right: 蔦びし", ja: "左頁、三段目、右から二列目「蔦びし」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    tsutaBishiBuild(c);
+  },
+});
+
+export const mitsuTsuruTsuta = defineCrest({
+  id: "mitsu-tsuru-tsuta",
+  name: { en: "Three ivy leaves with enclosing vines", ja: "三つ蔓蔦" },
+  reading: "みつつるつた",
+  romaji: "mitsu tsuru tsuta",
+  frame: "none",
+  motifs: [{ motif: "ivy", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッつるつた", "三つ蔓つた"],
+  construction: {
+    en: "Three stems radiate from a round joint and fork into curled vines. Each pair of neighbouring curls encloses a veined ivy leaf.",
+    ja: "丸い節から三本の茎を伸ばし、それぞれを先の巻いた二本の蔓に分けます。隣り合う蔓の先が、葉脈のある蔦の葉を一枚ずつ囲みます。",
+  },
+  note: {
+    en: "The print's three branches differ slightly in length and angle. Space the forks by 120° and set all three leaves to the same size.",
+    ja: "図の三本の茎は長さと角度が少しずつ違います。作図では分かれ目を120度ずつに置き、三枚の葉の大きさをそろえました。",
+  },
+  measured: "From this cell at .62 units per print pixel, the vines are 4.3 units wide, their forks average 82 units from the centre and the hub radius is 8.6. The leaf circles from frame 22, right page, fourth row, fourth column are broadened to match these shorter leaves. A reach of 40 and centres 42 units out leave paper between leaf, spoke and curl.",
+  source: { ...SHINSEN_MONCHO, frame: 22, place: { en: "left page, first row, fourth column from the right: 三ッつるつた", ja: "左頁、一段目、右から四列目「三ッつるつた」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    mitsuTsuruTsutaBuild(c);
+  },
+});
+
+export const chuMitsuTsuruTsuta = defineCrest({
+  id: "chu-mitsu-tsuru-tsuta",
+  name: { en: "Three curled ivy leaves in a thin ring", ja: "中三つ蔓蔦" },
+  reading: "ちゅうみつつるつた",
+  romaji: "chū mitsu tsuru tsuta",
+  frame: "ring-thin",
+  motifs: [{ motif: "ivy", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["中三ッつる蔦"],
+  construction: {
+    en: "Three ivy leaves fan out against a fine ring. Two mirrored curls under each round joint face the open centre.",
+    ja: "三枚の蔦の葉を細い輪に沿って外へ広げます。どの丸い節にも、空いた中心へ向く巻きが左右に一つずつあります。",
+  },
+  note: {
+    en: "The leaves turn at exact 120° intervals and keep a narrow paper gap. The print's ring is only 6.4 units wide at this scale.",
+    ja: "三枚の葉を120度ずつ回し、葉の間に細いすき間を残しました。図の輪は作図の大きさで幅6.4単位です。",
+  },
+  measured: "The cell gives the ring diameter of about 304 print pixels, its narrow band, the round joints about 74 pixels out, the short ring clearance and the paired inward curls. At .63 units per print pixel, the joint reaches 47 units and the gap under the ring is regularised to 1.5 units. Leaf veins are 2 units wide and the curls are 4.",
+  source: { ...SHINSEN_MONCHO, frame: 22, place: { en: "left page, fourth row, second column from the right: 中三ッつる蔦", ja: "左頁、四段目、右から二列目「中三ッつる蔦」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    chuMitsuTsuruTsutaBuild(c);
+  },
+});
 
 export const chuwaNiOniTsuta = defineCrest({
   id: "chuwa-ni-oni-tsuta",

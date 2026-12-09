@@ -6,6 +6,8 @@ import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 import { chukageKiriBuild, maruNiChukageKiriBuild } from "./drawn/kiri-shadow.ts";
 import { mitsuOniKiriBuild } from "./drawn/mitsu-oni-kiri.ts";
+import { korinKaraKiriBuild } from "./drawn/korin-kara-kiri.ts";
+import { midareKiriBuild } from "./drawn/midare-kiri.ts";
 
 export const mamezoKiri = defineCrest({
   id: "mamezo-kiri",
@@ -38,6 +40,54 @@ export const korinKiri = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "left page, fourth row, second column from the right: こうりんきり", ja: "左頁、四段目、右から二列目「こうりんきり」" }, read: "2026-11-26", measured: true },
   build(c) {
     korinKiriBuild(c);
+  },
+});
+
+export const korinKaraKiri = defineCrest({
+  id: "korin-kara-kiri",
+  name: { en: "Kōrin-style Chinese paulownia", ja: "光琳唐桐" },
+  reading: "こうりんからきり",
+  romaji: "kōrin kara kiri",
+  frame: "none",
+  motifs: [{ motif: "paulownia", count: 3, arrangement: "upright" }],
+  families: [],
+  aliases: ["こうりんどうきり", "こうりんからぎり"],
+  construction: {
+    en: "Three rounded leaves each have a shaped opening and a small tail. The broad front leaf sits below three curved branches with pointed buds.",
+    ja: "丸みのある三枚の葉を一枚ずつ白く抜き、先に小さな尾をつけます。幅の広い手前の葉の上で、先のとがったつぼみがつく三本の枝を曲げます。",
+  },
+  note: {
+    en: "The cell has nine, eleven and seven buds from left to right. Their proportions are evened while their branches keep the unequal heights and lean of the print.",
+    ja: "図のつぼみは左から九つ、十一、七つです。つぼみの縦横の比をそろえ、枝の高さと傾きの違いは図のままにしました。",
+  },
+  measured: "From this cell, the three leaves, their holes and tails, and the branch and bud positions were read at 0.51 units per print pixel around (170, 172). The curved stems average 2.7 units, the twig joins 2 units. The leaf seam at the overlap is 2 units wide.",
+  source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "left page, fourth row, fourth column from the right: こうりんどうきり", ja: "左頁、四段目、右から四列目「こうりんどうきり」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    korinKaraKiriBuild(c);
+  },
+});
+
+export const midareKiri = defineCrest({
+  id: "midare-kiri",
+  name: { en: "Spreading paulownia", ja: "乱れ桐" },
+  reading: "みだれぎり",
+  romaji: "midare giri",
+  frame: "none",
+  motifs: [{ motif: "paulownia", count: 3, arrangement: "upright" }],
+  families: [],
+  aliases: ["乱れきり", "みだれきり"],
+  construction: {
+    en: "The broad front leaf passes over a leaf on each side. The largest spike rises just left of the centre, with eight pairs of florets below its round terminal bud.",
+    ja: "幅の広い手前の葉は左右の葉に重なります。最も高い花穂は中心より少し左に立ち、先の丸いつぼみの下に花が八対並びます。",
+  },
+  note: {
+    en: "The cell's three leaves turn at different angles. Keep those angles and the small side clusters, with equal floret profiles along the tall spike.",
+    ja: "図の三枚の葉は、それぞれ違う向きに開きます。葉の向きと脇の小さな花房は図のままにし、高い花穂の小花は丸みをそろえました。",
+  },
+  measured: "Read from this cell at 0.51 units per print pixel around (166, 158). The outlined veins become gaps 2–2.6 units wide. The stem is struck on the bowed line through the upright spike's middle, 4 units wide, and its floret pairs keep the paper on either side.",
+  source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "right page, third row, fourth column from the right: 乱れきり", ja: "右頁、三段目、右から四列目「乱れきり」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    midareKiriBuild(c);
   },
 });
 

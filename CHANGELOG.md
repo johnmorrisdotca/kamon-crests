@@ -32,8 +32,65 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
-- **Surname crest coverage for 216 common spellings.** The catalogue links documented house use to existing drawings. The [coverage notes](docs/coverage/surnames.md) list sourced forms awaiting drawings and gaps in the evidence. 日本で多い216の名字表記を対象に、資料で確認できる家紋を収録済みの図に結びつけ、作図待ちの紋と出典未確認の名字を記録しました。
+- **木村花梅 (`kimura-hana-ume`).** Overlapping plum blossoms on a bowed branch, drawn from frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、反った枝に重なる梅の花を描きました。
 
+- **梅上げ葉蝶 (`ume-ageha-cho`).** Three hollow wings, a bud and a flowering sprig from frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、白抜きの羽三枚と、つぼみと花の小枝を持つ紋を描きました。
+
+- **中陰裏梅蝶 (`chu-kage-ura-ume-cho`).** Two pairs of hollow wings open around a plum calyx in frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、梅のがくを囲む二対の白抜きの羽を描きました。
+
+- **雁金梅 (`karigane-ume`).** Five wild geese peer between the plum petals in frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、梅の花びらの間に雁五羽がのぞく紋を描きました。
+
+- **梅枝丸 (`ume-eda-maru`).** Three plum blossoms and buds on a curved trunk from frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、曲がった幹に梅の花三輪とつぼみを添えた紋を描きました。
+
+- **梅鶴 (`ume-zuru`).** A plum blossom forms the body of a flying crane from frame 24 of the 1892 crest book. 1892年の紋帳の24コマから、梅の花を胴にした飛ぶ鶴を描きました。
+
+- **香い向こう梅 (`kaoi-muko-ume`).** Thirty stamens fill the centre of five rounded petals from frame 24 of the 1892 crest book. 1892年の紋帳の24コマから、五枚の花びらと三十本のしべを持つ梅を描きました。
+
+- **幼剣梅鉢 (`youken-umebachi`).** Five small swords sit between the petal stalks in frame 24 of the 1892 crest book. 1892年の紋帳の24コマから、花びらの柄の間に短い剣五つを添えた梅鉢を描きました。
+
+- **葉付き三つ梅 (`ha-tsuki-mitsu-ume`).** Three plum blossoms with serrated leaves from frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、ぎざぎざの葉を添えた梅の花三つを描きました。
+
+- **裏捻じ梅 (`ura-neji-ume`).** Five loop petals spiral around a hooked calyx from frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、曲がったがくを輪の花びら五枚で囲む紋を描きました。
+
+- **三つ割り梅 (`mitsu-wari-ume`).** Three cut blossoms around an open centre from frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、三つの梅を円の縁に置き、中央を空けた紋を描きました。
+
+- **五用梅 (`goyo-ume`).** Five petal caps surround a field of stamens and dots in frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、しべと点を散らした中央を花びら五枚で囲む紋を描きました。
+
+- **覗き向こう梅 (`nozoki-muko-ume`).** The blossom and its fan of stamens peek over the lower rim in frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、輪の下から花びらと扇形のしべがのぞく紋を描きました。
+
+- **中三つ蔓蔦 (`chu-mitsu-tsuru-tsuta`).** Three outward ivy leaves and six inward curls in the thin ring on frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、外向きの葉三枚と内向きの巻き六つを細い輪に収めた紋を描きました。
+
+- **三つ蔓蔦 (`mitsu-tsuru-tsuta`).** Three ivy leaves inside forked, curling vines from frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、二股に分かれて先が巻く蔓と、三枚の蔦の葉を描きました。
+
+- **蔦菱 (`tsuta-bishi`).** A toothed ivy leaf with the wide corners of a lozenge, from frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、とがった蔦の葉を広い菱形に収めた蔦菱を描きました。
+
+- **三つ蔦 (`mitsu-tsuta`).** Three ivy leaves turn towards the centre in frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、三枚の葉が中心を向く三つ蔦を描きました。
+
+- **三つ盛り蔦 (`mitsumori-tsuta`).** Three upright ivy leaves from frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、上に一枚、下に二枚の蔦を置いた三つ盛り蔦を描きました。
+
+- **中陰蔦 (`chukage-tsuta`).** Five open ivy panels in a scalloped border from frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、丸く刻んだ縁に白抜きの裂片が五つある中陰蔦を描きました。
+
+- **鬼蔦 (`oni-tsuta`).** Five toothed ivy lobes without a ring, drawn from frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、とがった裂片が五つある輪なしの鬼蔦を描きました。
+
+- **乱れ桐 (`midare-kiri`).** Three veined leaves and the long flower spikes from frame 38 of the 1892 crest book. 1892年の紋帳の38コマから、葉脈のある三枚の葉と長い花穂を描きました。
+
+- **光琳唐桐 (`korin-kara-kiri`).** Three unequal budded stems and three open leaves from frame 38 of the 1892 crest book. 1892年の紋帳の38コマから、高さの異なる三本の枝と白抜きの葉三枚を描きました。
+
+- **桐の花車 (`kiri-no-hana-guruma`).** Six broad leaves and six inward flower spikes from frame 38 of the 1892 crest book. 1892年の紋帳の38コマから、広い葉六枚と内向きの花穂六本の桐の花車を描きました。
+
+- **片手藤 (`katate-fuji`).** A single curled wisteria spray encircles three leaves in frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、三枚の葉を囲む一房の藤を描きました。
+
+- **下がり散藤 (`sagari-bara-fuji`).** Scattered florets hang from paired stems in frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、左右の茎に間をあけて垂れる藤の小花を描きました。
+
+- **二つ藤巴 (`futatsu-fuji-domoe`).** Two wisteria sprays curl around the round hub in frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、丸い中心のまわりに巻く二つの藤の花房を描きました。
+
+- **藤花菱 (`fuji-hanabishi`).** Two inward-facing wisteria flowers in a lozenge from frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、菱形の中で向かい合う二つの藤の花を描きました。
+
+- **安藤藤 (`ando-fuji`).** Rising wisteria and three leaves in the thin ring printed in frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、細い輪の中に立ち上がる藤と三枚の葉を描きました。
+
+- **蔓藤 (`tsuru-fuji`).** Veined leaves, hanging wisteria and braided tendrils from frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、葉脈のある葉、垂れた花房、編み合うつるを描きました。
+
+- **Surname crest coverage for 216 common spellings.** The catalogue links documented house use to existing drawings. The [coverage notes](docs/coverage/surnames.md) list sourced forms awaiting drawings and gaps in the evidence. 日本で多い216の名字表記を対象に、資料で確認できる家紋を収録済みの図に結びつけ、作図待ちの紋と出典未確認の名字を記録しました。
 
 - **りょうの木瓜 (`ryo-no-mokko`).** Three caps on a circular band and three inward-pointing tongues, drawn from frame 14. 14コマから、輪に重なる三つのふくらみと、内を向く三つの舌形を描きました。
 

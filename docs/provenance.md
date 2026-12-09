@@ -370,6 +370,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 10 guides, 6 shapes, 22 steps.
 
+## Five-panel plum blossom · 五用梅 (`goyo-ume`)
+
+Five round petal caps border a central field of thirty stamens. Three dots sit in each of the five corners between the caps.
+
+丸い花びら五枚が、しべ三十本のある中央を囲みます。花びらの間にできる五つの角に、点を三つずつ置きます。
+
+Note: The print's petal axes are a few degrees uneven. Turn one cap at 72° intervals and space the thirty stamens every 12°. (図では花びらの角度が数度ずれています。作図では一枚を72度ずつ回し、三十本のしべを12度ずつにそろえました。)
+
+Measured: This cell gives the petal reach of about 148 pixels and the round heart radius of about 23 pixels, adopted as 93 and 14.3 units. At .63 units per print pixel, the cap circles have radius 44 with centres 49 units out. The curved seams take their sag of 15 units from the cell, and the dot groups are centred near 36° between the neighbouring caps.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, third row, second column from the right: 五用梅 (右頁、三段目、右から二列目「五用梅」); public domain (保護期間満了); read 2026-12-09.
+
+85 guides, 7 shapes, 102 steps.
+
 ## Outlined twisting plum blossom · 陰捻じ梅 (`kage-neji-ume`)
 
 Five open petals turn in one direction around a round heart. Two arcs and a short hooked stamen mark each petal.
@@ -381,6 +395,20 @@ Measured: The outer petal rims and inner echoes share their compass circles. The
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, first row, fourth column from the right: かげ捻ぢむめ (右頁、一段目、右から四列目「かげ捻ぢむめ」); public domain (保護期間満了); read 2026-11-26.
 
 32 guides, 11 shapes, 62 steps.
+
+## Fragrant front-facing plum blossom · 香い向こう梅 (`kaoi-muko-ume`)
+
+Five round lobes share one outline. Thirty stamens with round tips surround a small disc, and a triangle of dots sits in each lobe.
+
+五枚の丸い花びらを一つの輪郭でつなぎます。丸い中心のまわりに先の丸いしべを三十本入れ、各花びらに点を三角形に三つ置きます。
+
+Note: Turn one outline and dot group at 72° intervals. Space the thirty rays equally around the heart. (一枚の輪郭と三つの点を72度ずつ回します。三十本のしべは丸い中心のまわりに等間隔で置きます。)
+
+Measured: At .59 units per print pixel the round lobes have radii near 40 units with centres 53 units out. The heart has radius about 14. The thirty ray tips are about 49 units from the centre, and the dot groups extend about 63 to 70 units out.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, third row, fourth column from the right: かほひむかふ梅 (左頁、三段目、右から四列目「かほひむかふ梅」); public domain (保護期間満了); read 2026-12-09.
+
+89 guides, 2 shapes, 102 steps.
 
 ## Plum bowl in a circle · 丸に梅鉢 (`maru-ni-ume-bachi`)
 
@@ -418,6 +446,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 126 guides, 3 shapes, 141 steps.
 
+## Twisted rear-facing plum blossom · 裏捻じ梅 (`ura-neji-ume`)
+
+Five hollow petals overlap clockwise around a calyx with one long hook and two curved seams.
+
+輪になった五枚の花びらを時計回りに重ねます。中央のがくには長く曲がる先を一つと、曲がった筋を二本入れます。
+
+Note: Turn one petal at 72° intervals and give the calyx its own outline from the print. (花びら一枚を72度ずつ回し、がくは図にある形に沿って別に描きました。)
+
+Measured: At .61 units per print pixel, the five rim bands are about 10 units wide. Each is made from circles of radius 45 and 35, with centres 49 units out. The endpoints and bows of the single calyx outline and its two seams were read from the same cell.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, second row, second column from the right: うら捻ぢむめ (右頁、二段目、右から二列目「うら捻ぢむめ」); public domain (保護期間満了); read 2026-12-09.
+
+46 guides, 6 shapes, 96 steps.
+
 ## Calyx plum bowl · うてな梅鉢 (`utena-umebachi`)
 
 Five separate oval petals lie around the star of the calyx. Four tangent arcs make each oval, with a shorter oval in the lower pair. A short curved stalk leaves the calyx below.
@@ -441,6 +483,48 @@ Measured: The 1892 crest book's ワリむめばち (frame 24, left page, row 4, 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, fourth row, third column from the right: ワリむめばち (measured, and drawn with compass and ruler) (左頁、四段目、右から三列目「ワリむめばち」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-06.
 
 35 guides, 16 shapes, 61 steps.
+
+## Kimura flowering plum · 木村花梅 (`kimura-hana-ume`)
+
+Two overlapping blossoms rise on a bent branch. Their curled petal edges and the forked sprigs follow the printed outline.
+
+曲がった枝の上に梅の花が二輪重なります。巻いた花びらの縁と二股の小枝は、紋帳の輪郭に沿って描きます。
+
+Note: Smooth the rough edges and remove isolated flecks while keeping the asymmetric branch. Open paper seams separate the overlapping petals. (縁の荒れや小さな汚れを整え、左右で違う枝の形を残します。花びらが重なるところは白く抜いて分けます。)
+
+Measured: At .54 units per print pixel with the crop centred at (172, 142), the visible sprigs and blossoms span about 157 units. The branch arc, the upright twig and the different petal curls retain the cell's proportions. Flecks were removed and short woodblock irregularities smoothed.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, first row, third column from the right: 木むら花むめ (右頁、一段目、右から三列目「木むら花むめ」); public domain (保護期間満了); read 2026-12-09.
+
+1 guides, 1 shapes, 6 steps.
+
+## Three leafy plum blossoms · 葉付き三つ梅 (`ha-tsuki-mitsu-ume`)
+
+Three blossoms face into an open centre. Each has a divided fan, a pair of rounded side petals and two serrated leaves.
+
+三つの花を内向きに並べ、中央を空けます。それぞれに二つに分かれた扇形の花びら、丸い花びら一対、ぎざぎざの葉二枚を置きます。
+
+Note: Mirror the leaves and the petals of the upper blossom. Turn the whole flower at 120° intervals and leave paper where neighbouring leaves approach. (上の花の葉と花びらを左右対称にします。花全体を120度ずつ回し、隣り合う葉の間に白いすき間を残します。)
+
+Measured: The book cell gives the top blossom and its left leaf at .59 units per print pixel, from a centre near (174, 166) in the crop. The calyx is about 36 units wide, the left leaf reaches about 76 units sideways, and the seven pale rays and serrations follow the cell. Draw the other two blossoms from the upper one.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, fourth row, first column from the right: 葉つき三ッむめ (右頁、四段目、右から一列目「葉つき三ッむめ」); public domain (保護期間満了); read 2026-12-09.
+
+89 guides, 18 shapes, 182 steps.
+
+## Three cut plum blossoms · 三つ割り梅 (`mitsu-wari-ume`)
+
+Three cut blossoms meet along one circular edge. Each has a half-heart and three rays, and the three middle petals face the open centre.
+
+三つに割った梅を一つの円の縁に沿って置きます。それぞれに半円の花の中心としべを三本置き、中央の花びらは空いたほうへ向けます。
+
+Note: The two lower blossoms tilt a few degrees in the print. Set all three 120° apart and keep the gaps where their petals approach. (図では下の二つの花が数度傾いています。作図では120度ずつ回して置き、花びらが近づくところは白く残しました。)
+
+Measured: The cell gives the broad circular edge and the half-hearts on it, their radius 15 units at .60 units per print pixel. The top middle petal reaches to 15 units from the crest centre. Its short white rays keep their enlarged tips, and the small triangular paper cuts between the neighbouring blossoms open about 10 units at the circular edge.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, second row, first column from the right: 三ッワリむめ (右頁、二段目、右から一列目「三ッワリむめ」); public domain (保護期間満了); read 2026-12-09.
+
+17 guides, 12 shapes, 50 steps.
 
 ## Three back-view plums drawn together · 三つ寄せ裏梅 (`mitsu-yose-ura-ume`)
 
@@ -478,17 +562,19 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 27 guides, 3 shapes, 58 steps.
 
-## Peeping plum bowl · 覗き梅鉢 (`nozoki-umebachi`)
+## Plum branch round · 梅枝丸 (`ume-eda-maru`)
 
-Three petals peek up above the lower rim. The middle petal is a disc and the next two are clipped by the circle inside the ring. Only the top of the heart and a few short rays show.
+A curved trunk encircles two overlapping front-facing plum blossoms and one side-facing bloom. Short forked branches and buds join the trunk.
 
-輪の下の縁から花びらを三枚のぞかせます。中央の花びらは円で、両脇の花びらは輪の内側の円で切ります。丸い中心の上端と短いしべだけを見せます。
+曲がった幹で、重なった正面向きの梅二輪と横向きの梅一輪を囲みます。幹には二股の小枝やつぼみを添えます。
 
-Measured: Frame 24: the middle disc is about one third of the inside diameter and its centre lies just under two fifths of the radius below the middle of the ring. The two neighbouring discs rise to near the middle disc’s centre line and stand a fine gap away. Short rays and the upper edge of the heart are visible.
+Note: Space each front-facing flower's five petals evenly and keep the flowers' different sizes. Leave one white seam where the lower blossoms overlap. (正面向きの花には花びらを五枚ずつ等間隔に置き、花の大きさの違いを残します。下の花が重なるところは白いすき間を一本入れます。)
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, second row, third column from the right: のぞきむめばち (左頁、二段目、右から三列目「のぞきむめばち」); public domain (保護期間満了); read 2026-11-26.
+Measured: The frame 25 crop was centred at (172, 147), with .59 units per pixel. The curved trunk has outer and inner radii of 92.5 and 87 units. The two front-facing flowers are centred at (140, 210) and (212, 216) print pixels, with outer reaches of about 34 and 29 units; thirteen stamens show on the front flower. The side flower, buds and unequal branches follow the same cell.
 
-19 guides, 4 shapes, 35 steps.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, third row, third column from the right: 梅えだ丸 (右頁、三段目、右から三列目「梅えだ丸」); public domain (保護期間満了); read 2026-12-09.
+
+218 guides, 6 shapes, 319 steps.
 
 ## Double front-facing plum blossom · 八重向こう梅 (`yae-muko-ume`)
 
@@ -538,6 +624,32 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 97 guides, 3 shapes, 124 steps.
 
+## Peeping plum bowl · 覗き梅鉢 (`nozoki-umebachi`)
+
+Three petals peek up above the lower rim. The middle petal is a disc and the next two are clipped by the circle inside the ring. Only the top of the heart and a few short rays show.
+
+輪の下の縁から花びらを三枚のぞかせます。中央の花びらは円で、両脇の花びらは輪の内側の円で切ります。丸い中心の上端と短いしべだけを見せます。
+
+Measured: Frame 24: the middle disc is about one third of the inside diameter and its centre lies just under two fifths of the radius below the middle of the ring. The two neighbouring discs rise to near the middle disc’s centre line and stand a fine gap away. Short rays and the upper edge of the heart are visible.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, second row, third column from the right: のぞきむめばち (左頁、二段目、右から三列目「のぞきむめばち」); public domain (保護期間満了); read 2026-11-26.
+
+19 guides, 4 shapes, 35 steps.
+
+## Peeping front-facing plum blossom · 覗き向こう梅 (`nozoki-muko-ume`)
+
+Five overlapping petals peek up from the bottom of a thin ring. Thirteen stamens fan out from the part of the heart above the rim.
+
+重なった五枚の花びらが、細い輪の下からのぞきます。縁から見える花の中心を起点に、しべを十三本扇形に広げます。
+
+Note: The print groups thirteen rays across about 130°. Space them every 11° and leave a 1.5-unit paper gap inside the ring. (図では十三本のしべが約130度の範囲に並びます。11度ずつにそろえ、輪の内側に幅1.5単位の白を残しました。)
+
+Measured: The ring in this cell is about 314 pixels across and the flower rises from its inner foot to just below the horizontal centre. At .61 units per print pixel, the band is 6.4 units wide, the crown petal's radius is 36, and the visible heart rises 16 units. The side petals are mirrored from the print's unequal pair.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, first row, second column from the right: のぞきむかふ梅 (右頁、一段目、右から二列目「のぞきむかふ梅」); public domain (保護期間満了); read 2026-12-09.
+
+52 guides, 4 shapes, 73 steps.
+
 ## Side-view plum blossom · 横見梅 (`yokomi-ume`)
 
 Two rounded rear petals carry a fan of nine white stamens. Three nearer petals overlap them. A pointed calyx rests against the front petal and its stalk curves down to the right.
@@ -549,6 +661,62 @@ Measured: Frame 25 L1 C1 shows a fan of nine stamens above three near petals. Th
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, left page, first row, first column from the right: 横見むめ (左頁、一段目、右から一列目「横見むめ」); public domain (保護期間満了); read 2026-11-29.
 
 55 guides, 5 shapes, 96 steps.
+
+## Medium-shadow reverse plum butterfly · 中陰裏梅蝶 (`chu-kage-ura-ume-cho`)
+
+Two pairs of hollow wings spread from a pointed plum calyx. A smaller arched lobe and two curved antennae rise behind it.
+
+とがった梅のがくから、白く抜いた羽を二対広げます。その奥に、小さな弧形の花びらと曲がった触角二本を出します。
+
+Note: Mirror the wing pairs and the antennae about the calyx. Leave one light band between the two dark contours of each wing. (がくを軸に、羽の二対と触角を左右対称にします。それぞれの羽では、二本の黒い縁の間に白いすき間を一本残します。)
+
+Measured: The frame 25 crop was centred at (164, 136), at .59 units per pixel. The rounded outer caps of the upper and lower wings have radii of about 20 and 15 units. Their centre distances from the middle line are about 67 and 40 units. The five calyx tips and the two white cuts match the same cell.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, third row, fourth column from the right: 中かげうら梅蝶 (右頁、三段目、右から四列目「中かげうら梅蝶」); public domain (保護期間満了); read 2026-12-09.
+
+62 guides, 8 shapes, 136 steps.
+
+## Plum swallowtail butterfly · 梅上げ葉蝶 (`ume-ageha-cho`)
+
+Three hollow wings open from a low joint, each with a short hook inside. A forked bud and a flowering sprig rise behind the wings.
+
+下の付け根から白抜きの羽を三枚広げ、羽の内側に短い鉤形を入れます。羽の奥から、二つに分かれたつぼみと花の小枝を出します。
+
+Note: Keep the directions and sizes of the three unequal wings from the print. A single white gap parts each overlapping edge. (大きさの違う三枚の羽は、図の向きと大きさを残します。羽が重なる縁には白いすき間を一本入れます。)
+
+Measured: The crop was centred at (156, 151), at .617 units per print pixel. From the wing joint near (119, 225), the three wings reach left to about x20, up to y34 and right to x294. The hooks, the two unequal sprigs and the six fine legs follow the same cell.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, fourth row, fourth column from the right: 梅上げ葉てふ (右頁、四段目、右から四列目「梅上げ葉てふ」); public domain (保護期間満了); read 2026-12-09.
+
+100 guides, 12 shapes, 219 steps.
+
+## Plum and crane · 梅鶴 (`ume-zuru`)
+
+Four rounded petals and a notched front petal form the body of a flying crane. Its head and beak reach left below the flower, and two feet trail to the upper right.
+
+丸い花びら四枚と切れ込みのある手前の一枚で、飛ぶ鶴の胴を作ります。花の下で頭とくちばしを左へ伸ばし、二本の脚を右上へ出します。
+
+Note: Mirror the rear petals, their five stamens and the side petals. Keep the curved neck and the two unequal feet from the print. (奥の花びらとしべ五本、横の花びらを左右対称に置きます。曲がった首と形の違う二本の脚は、図の形を残します。)
+
+Measured: At .525 units per print pixel the lifted rear petals reach about 43 units above the centre, and the two side petals span about 160 units. The central petal's arched top and pointed lower notch, the ten stamens, the long beak and both trailing legs were measured in this cell.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, third row, third column from the right: 梅つる (左頁、三段目、右から三列目「梅つる」); public domain (保護期間満了); read 2026-12-09.
+
+90 guides, 8 shapes, 168 steps.
+
+## Wild geese and plum · 雁金梅 (`karigane-ume`)
+
+Five broad plum petals surround a round heart. A wild goose with a pointed beak and a small white eye peeks through each gap.
+
+丸い中心を幅広い梅の花びら五枚で囲みます。花びらの間から、とがったくちばしと小さな白い目を持つ雁がのぞきます。
+
+Note: Set the uneven printed petals and birds at equal 72° intervals. Leave a single white gap where a bird passes behind the petals. (紋帳で位置のずれている花びらと雁を、それぞれ72度ずつ回してそろえます。花びらが雁に重なるところは、白いすき間を一本残します。)
+
+Measured: At .60 units per print pixel, the petal shoulders are about 66 units across, with the crown at a radius of 93 and the heart at 12.9. A single stamen reaches about 36 units from the centre in each petal. The beak, eye, neck and pointed wings are measured from the upper-right bird in this cell.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, first row, first column from the right: 雁金むめ (右頁、一段目、右から一列目「雁金むめ」); public domain (保護期間満了); read 2026-12-09.
+
+31 guides, 11 shapes, 86 steps.
 
 ## Sword plum bowl · 剣梅鉢 (`ken-umebachi`)
 
@@ -575,6 +743,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 Variant: No cell of its own in the 1892 crest book: frame 24, where the book prints its plum bowls, has the plain plum bowl in a ring (丸にむめばち, left page, fourth row, first column) but not the sword plum bowl. The motif is the package's 剣梅鉢 ken-umebachi, measured from its cell, frame 24, left page, first row, second column from the right (けんむめばち), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). (1892年の紋帳に、この紋そのものの図はありません。紋帳の梅鉢が並ぶ24コマには、輪に入ったふつうの梅鉢（「丸にむめばち」、左頁、四段目、右から一列目）はありますが、輪に入った剣梅鉢はありません。図柄は、紋帳の24コマ、左頁、一段目、右から二列目の「けんむめばち」から測った、このパッケージの「剣梅鉢」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。)
 
 22 guides, 17 shapes, 47 steps.
+
+## Short-sword plum bowl · 幼剣梅鉢 (`youken-umebachi`)
+
+Five circular petals have short ruled stalks beside a small central disc. Five short swords alternate with the stalks, within the spaces between the petal circles.
+
+小さな丸い中心のまわりに、円の花びらを五枚置き、それぞれの手前に短い柄を引きます。柄と柄の間には短い剣を一つずつ置きます。
+
+Note: Set the petal circles at 72° intervals. Give the swords their short points and keep white lines at the ends of the stalks. (円の花びらを72度ずつ回して置きます。剣は先を短くとがらせ、柄の両端には細い白を残します。)
+
+Measured: At .60 units per print pixel the book cell gives the heart radius about 14.6, the petal radii about 31.5 and their centres 64 units out. The printed stalks are about 8 wide; paper cuts of 2 separate them from the discs. The ruled sword points stop about 31 units from the heart, with shoulders about 12 units apart.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, third row, first column from the right: やうけんむめばち (左頁、三段目、右から一列目「やうけんむめばち」); public domain (保護期間満了); read 2026-12-09.
+
+43 guides, 16 shapes, 71 steps.
 
 ## Kaga plum bowl · 加賀梅鉢 (`kaga-umebachi`)
 
@@ -2359,6 +2541,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 65 guides, 5 shapes, 107 steps.
 
+## Kōrin-style Chinese paulownia · 光琳唐桐 (`korin-kara-kiri`)
+
+Three rounded leaves each have a shaped opening and a small tail. The broad front leaf sits below three curved branches with pointed buds.
+
+丸みのある三枚の葉を一枚ずつ白く抜き、先に小さな尾をつけます。幅の広い手前の葉の上で、先のとがったつぼみがつく三本の枝を曲げます。
+
+Note: The cell has nine, eleven and seven buds from left to right. Their proportions are evened while their branches keep the unequal heights and lean of the print. (図のつぼみは左から九つ、十一、七つです。つぼみの縦横の比をそろえ、枝の高さと傾きの違いは図のままにしました。)
+
+Measured: From this cell, the three leaves, their holes and tails, and the branch and bud positions were read at 0.51 units per print pixel around (170, 172). The curved stems average 2.7 units, the twig joins 2 units. The leaf seam at the overlap is 2 units wide.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, fourth row, fourth column from the right: こうりんどうきり (左頁、四段目、右から四列目「こうりんどうきり」); public domain (保護期間満了); read 2026-12-09.
+
+190 guides, 6 shapes, 292 steps.
+
 ## Korin paulownia · 光琳桐 (`korin-kiri`)
 
 Three smooth wings curve around a small round joint, with a white opening inside each. Above them stand three branches with five round buds in the middle and three on each side.
@@ -2382,6 +2578,20 @@ Measured: This cell adds three short white openings near the joint, compared wit
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 39, right page, third row, first column from the right: 丸ニ中かげきり (右頁、三段目、右から一列目「丸ニ中かげきり」); public domain (保護期間満了); read 2026-11-26.
 
 112 guides, 6 shapes, 183 steps.
+
+## Spreading paulownia · 乱れ桐 (`midare-kiri`)
+
+The broad front leaf passes over a leaf on each side. The largest spike rises just left of the centre, with eight pairs of florets below its round terminal bud.
+
+幅の広い手前の葉は左右の葉に重なります。最も高い花穂は中心より少し左に立ち、先の丸いつぼみの下に花が八対並びます。
+
+Note: The cell's three leaves turn at different angles. Keep those angles and the small side clusters, with equal floret profiles along the tall spike. (図の三枚の葉は、それぞれ違う向きに開きます。葉の向きと脇の小さな花房は図のままにし、高い花穂の小花は丸みをそろえました。)
+
+Measured: Read from this cell at 0.51 units per print pixel around (166, 158). The outlined veins become gaps 2–2.6 units wide. The stem is struck on the bowed line through the upright spike's middle, 4 units wide, and its floret pairs keep the paper on either side.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, right page, third row, fourth column from the right: 乱れきり (右頁、三段目、右から四列目「乱れきり」); public domain (保護期間満了); read 2026-12-09.
+
+244 guides, 4 shapes, 416 steps.
 
 ## Oribe paulownia · 織部桐 (`oribe-kiri`)
 
@@ -2550,6 +2760,20 @@ Measured: The paper has six rounded leaves and no flower spikes. A round hub joi
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, third row, first column from the right: 花きりぐるま (左頁、三段目、右から一列目「花きりぐるま」); public domain (保護期間満了); read 2026-11-26.
 
 34 guides, 7 shapes, 118 steps.
+
+## Paulownia wheel with inward flower spikes · 桐の花車 (`kiri-no-hana-guruma`)
+
+Six broad leaves with three pairs of veins face out, each with a five-floret spike pointing in. The top leaf measures about 137 × 80 pixels in the cell, giving a width of 78 and a depth of 47 units.
+
+三対の葉脈がある広い葉六枚を外へ向け、葉ごとに花を五つつけた花穂を内へ向けます。図の上の葉は横約137画素、縦約80画素で、作図では幅78、奥行き47単位です。
+
+Note: The print's six spokes reach 155–167 pixels. Set them at 60° intervals and 95 units from the centre, with 2-unit veins and floret seams. (図の六枚の葉は中心から155〜167画素に達します。作図では60度ずつ回して95単位にそろえ、葉脈と花の間を幅2単位残しました。)
+
+Measured: The cell gives the leaf length, width, shoulder curves and vein locations. Each 4-unit stalk is cut from the surrounding two floret pairs with 2 units of white on either side, ending at the inner bud. The regularised units are based on the mean of the six printed reaches, about 1.72 pixels to a unit.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, first row, second column from the right: きりのとう車 (左頁、一段目、右から二列目「きりのとう車」); public domain (保護期間満了); read 2026-12-09.
+
+51 guides, 12 shapes, 73 steps.
 
 ## Five-three-five paulownia on a black disc · 石持ち五三桐 (`kokumochi-gosan-no-kiri`)
 
@@ -3792,6 +4016,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 54 guides, 4 shapes, 95 steps.
 
+## Mid-shadow ivy · 中陰蔦 (`chukage-tsuta`)
+
+A scalloped border surrounds five open panels. The paired panels mirror around the round joint and the lower lobe.
+
+丸く刻んだ縁が、白く抜いた五つの裂片を囲みます。丸い節と下の裂片を軸に、左右の白抜きを対称に置きます。
+
+Note: The print's joint stands about 5 pixels left of the outline's midpoint. Centre it and preserve the two small shoulders on the lower panel. (図の丸い節は外形の中央より約5画素左にあります。作図では中央に置き、下の白抜きの小さな丸みを左右に残しました。)
+
+Measured: The leaf is about 305 pixels wide and 270 high in this cell. Set its scale at .59 units per pixel and read the scallops and the five open panels from its outline. The printed circle gives the joint a radius of 10.7 units.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, first row, second column from the right: 中かげつた (左頁、一段目、右から二列目「中かげつた」); public domain (保護期間満了); read 2026-12-09.
+
+77 guides, 2 shapes, 123 steps.
+
 ## Ivy in a filled roundel · 石持ち蔦 (`kokumochi-tsuta`)
 
 Five broad ivy lobes and their veins open in a black roundel.
@@ -3828,6 +4066,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 17 guides, 3 shapes, 39 steps.
 
+## Ogre ivy · 鬼蔦 (`oni-tsuta`)
+
+Five pointed lobes meet around a round joint. The paired upper and side lobes mirror across the downward lobe's midrib.
+
+とがった五つの裂片を丸い節のまわりに集めます。上と横の裂片は、下の裂片の主脈を軸にして左右対称に置きます。
+
+Note: The print's left and right reaches are about 159 and 164 pixels. Set them equally, with a 2-unit white seam where the lobes overlap. (図の左右の幅は軸から約159画素と164画素です。作図では左右をそろえ、裂片が重なるところに幅2単位の白を残しました。)
+
+Measured: The cell gives the tips, angular bays, scalloped shoulders and fan of veins. The unit is 0.55 per print pixel, with the layout centred at (175, 160); the printed joint gives the 7-unit disc and the veins measure about 2 units as drawn.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, second row, first column from the right: 鬼つた (左頁、二段目、右から一列目「鬼つた」); public domain (保護期間満了); read 2026-12-09.
+
+103 guides, 6 shapes, 174 steps.
+
 ## Large split ivy · 大割蔦 (`owari-tsuta`)
 
 Five round-edged lobes about a small ring, a white line between neighbours: two upper lobes parted by an upright line, one lobe to each side, and a lobe that points down between the side ones. Each lobe's outer edge is a run of round scallops, and the white lines between lobes are arcs of two large circles, each a white line wide; the small ring is a disc in a white ring. The right half is built in full, then the lower lobe, then the left half where it stands.
@@ -3839,6 +4091,48 @@ Measured: The 大割蔦 of the 1892 crest book (frame 22, left page, row 1, colu
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, first row, first column counted from the right: 大割蔦 (five plain lobes; measured, and drawn with compass and ruler) (左頁、一段目、右から一列目「大割蔦」（飾りのない五つの裂片。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
 21 guides, 4 shapes, 48 steps.
+
+## Ivy lozenge · 蔦菱 (`tsuta-bishi`)
+
+Five toothed lobes form one broad ivy lozenge. The side lobe tips set the wide corners and the longest lobe points down.
+
+とがった五つの裂片で幅の広い菱形を作ります。横の裂片の先を左右の角にし、最も長い裂片を下へ向けます。
+
+Note: The two corners are about 296 pixels apart and differ in height by about 9 pixels. Level them and mirror the paired lobes around the lower midrib. (図の左右の角は約296画素離れ、高さに約9画素の差があります。角の高さをそろえ、下の主脈を軸に左右の裂片を対称に描きました。)
+
+Measured: The shape, teeth, joint and veins were measured in this cell around (165, 164), at .63 units per print pixel. The round joint is 5.3 units in radius, the main side veins 2.2 units wide, and the branch veins and overlap gaps 2 units.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, third row, second column from the right: 蔦びし (左頁、三段目、右から二列目「蔦びし」); public domain (保護期間満了); read 2026-12-09.
+
+118 guides, 6 shapes, 201 steps.
+
+## Three ivy leaves with enclosing vines · 三つ蔓蔦 (`mitsu-tsuru-tsuta`)
+
+Three stems radiate from a round joint and fork into curled vines. Each pair of neighbouring curls encloses a veined ivy leaf.
+
+丸い節から三本の茎を伸ばし、それぞれを先の巻いた二本の蔓に分けます。隣り合う蔓の先が、葉脈のある蔦の葉を一枚ずつ囲みます。
+
+Note: The print's three branches differ slightly in length and angle. Space the forks by 120° and set all three leaves to the same size. (図の三本の茎は長さと角度が少しずつ違います。作図では分かれ目を120度ずつに置き、三枚の葉の大きさをそろえました。)
+
+Measured: From this cell at .62 units per print pixel, the vines are 4.3 units wide, their forks average 82 units from the centre and the hub radius is 8.6. The leaf circles from frame 22, right page, fourth row, fourth column are broadened to match these shorter leaves. A reach of 40 and centres 42 units out leave paper between leaf, spoke and curl.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, first row, fourth column from the right: 三ッつるつた (左頁、一段目、右から四列目「三ッつるつた」); public domain (保護期間満了); read 2026-12-09.
+
+82 guides, 16 shapes, 141 steps.
+
+## Three ivy leaves turned inward · 三つ蔦 (`mitsu-tsuta`)
+
+Three veined ivy leaves turn about an open centre. The longest lobe of each leaf points into that opening.
+
+葉脈のある蔦の葉三枚を、空いた中心のまわりに回して置きます。どの葉も、いちばん長い裂片を中心に向けます。
+
+Note: The three inward axes in the print are about 180°, 298° and 61°. Set them 120° apart and leave a narrow gap between the leaves. (図で中心を向く三本の主脈は、およそ180度、298度、61度です。作図では120度ずつにそろえ、葉の間に細いすき間を残しました。)
+
+Measured: The cell's layout is centred at (162, 163), at .57 units per print pixel. The three leaves each span about 205–214 pixels and stand 137–146 pixels high when turned upright, so the single ivy leaf's circles from frame 22, right page, row 4, column 4 are set more widely to give a proportion of about 1.45 here. The round joints reach 55 units and the vein gaps are 1.6 units wide.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, second row, fourth column from the right: 三ッつた (左頁、二段目、右から四列目「三ッつた」); public domain (保護期間満了); read 2026-12-09.
+
+61 guides, 12 shapes, 108 steps.
 
 ## Ivy in a thread ring · 糸輪に蔦 (`itowa-ni-tsuta`)
 
@@ -3875,6 +4169,34 @@ Measured: The thin veins and crossed edge points share the dimensions of the mat
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, first row, third column from the right: 中ワおにつた (左頁、一段目、右から三列目「中ワおにつた」); public domain (保護期間満了); read 2026-11-26.
 
 121 guides, 2 shapes, 162 steps.
+
+## Three curled ivy leaves in a thin ring · 中三つ蔓蔦 (`chu-mitsu-tsuru-tsuta`)
+
+Three ivy leaves fan out against a fine ring. Two mirrored curls under each round joint face the open centre.
+
+三枚の蔦の葉を細い輪に沿って外へ広げます。どの丸い節にも、空いた中心へ向く巻きが左右に一つずつあります。
+
+Note: The leaves turn at exact 120° intervals and keep a narrow paper gap. The print's ring is only 6.4 units wide at this scale. (三枚の葉を120度ずつ回し、葉の間に細いすき間を残しました。図の輪は作図の大きさで幅6.4単位です。)
+
+Measured: The cell gives the ring diameter of about 304 print pixels, its narrow band, the round joints about 74 pixels out, the short ring clearance and the paired inward curls. At .63 units per print pixel, the joint reaches 47 units and the gap under the ring is regularised to 1.5 units. Leaf veins are 2 units wide and the curls are 4.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, fourth row, second column from the right: 中三ッつる蔦 (左頁、四段目、右から二列目「中三ッつる蔦」); public domain (保護期間満了); read 2026-12-09.
+
+67 guides, 22 shapes, 140 steps.
+
+## Three upright ivy leaves · 三つ盛り蔦 (`mitsumori-tsuta`)
+
+One ivy leaf stands above two level leaves, all pointing down. Four pairs of fine veins cut each lower lobe from its midrib.
+
+二枚の葉を横にそろえ、その上に一枚置きます。三枚とも先を下に向け、下の裂片の主脈から細い葉脈を四対に分けます。
+
+Note: The print's leaves span about 153–176 pixels. Draw them at one size, with the upper leaf centred and the lower pair level. (図の葉の幅は約153〜176画素です。三枚を同じ大きさにそろえ、上の葉を中央に、下の二枚を同じ高さに置きました。)
+
+Measured: This cell gives the scale (.57 units per print pixel), the relative centres, and the additional fine veins below the midribs. The 1.6-unit vein and lobe gaps come from the print's roughly 3-pixel lines. The scalloped arcs follow the single ivy leaf from frame 22, right page, fourth row, fourth column. The top leaf stands 43 units above centre, and the lower pair sit 36 below, 47 to each side, with each leaf 92 units across.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, second row, second column from the right: 三ッもりつた (左頁、二段目、右から二列目「三ッもりつた」); public domain (保護期間満了); read 2026-12-09.
+
+154 guides, 12 shapes, 204 steps.
 
 ## Tōdō ivy · 藤堂蔦 (`todo-tsuta`)
 
@@ -4297,6 +4619,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 89 guides, 3 shapes, 178 steps.
 
+## Hanging wisteria with scattered florets · 下がり散藤 (`sagari-bara-fuji`)
+
+Separated florets hang on both sides of each curved stem. The three veined leaves and short knot sit above the open centre.
+
+曲がった茎の両側に、小花が間をあけて垂れます。葉脈のある三枚の葉と短い結び目を、白く開いた中央の上に置きます。
+
+Note: The two sprays and side leaves are exact mirrors, with even clearances around their stems. The middle characters of the printed caption are uncertain. (花房と脇の葉を左右対称にして、茎のまわりにすき間をそろえました。版の紋名の中ほどははっきり読めません。)
+
+Measured: The cell gives the 113-pixel upright leaf and the individual flower stations; one pixel is 0.58 page units.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, third row, fourth column from the right: 下り□ふぢ (右頁、三段目、右から四列目「下り□ふぢ」); public domain (保護期間満了); read 2026-12-09.
+
+56 guides, 3 shapes, 106 steps.
+
 ## Shibata wisteria · 柴田藤 (`shibata-fuji`)
 
 Two wisteria sprays hang from rounded leaves. Below the calyx, a narrow-waisted bar flares to rounded ends.
@@ -4311,6 +4647,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 96 guides, 3 shapes, 186 steps.
 
+## Vine wisteria · 蔓藤 (`tsuru-fuji`)
+
+Three veined leaves sit above a pair of braided tendrils. The two racemes curl around the open centre in mirror image.
+
+筋のある三枚の葉の下で、二本のつるが編み合います。左右の花房は、白く開いた中央を対称に囲みます。
+
+Note: The two sides share a taller upright leaf and more evenly spaced lower florets. Single white cuts about four print pixels wide separate the shoulders and petals. (中央の葉は高く残し、左右の下の小花をそろえました。肩と小花の境目は、版の約4画素幅で白く抜きました。)
+
+Measured: The roughly 320 by 309 pixel cell sets the flower, leaf and tendril stations; one pixel is 0.575 page units.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, first row, third column from the right: 蔓ふぢ (右頁、一段目、右から三列目「蔓ふぢ」); public domain (保護期間満了); read 2026-12-09.
+
+167 guides, 3 shapes, 317 steps.
+
 ## Hanging wisteria in a circle · 丸に下がり藤 (`maru-ni-sagari-fuji`)
 
 The hanging wisteria scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.
@@ -4320,6 +4670,20 @@ The hanging wisteria scaled to fill a ring about a tenth of the diameter thick, 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, fourth row, second column counted from the right: 下り藤 (右頁、四段目、右から二列目「下り藤」); public domain (保護期間満了); read 2026-11-24.
 
 116 guides, 4 shapes, 217 steps.
+
+## One-hand wisteria · 片手藤 (`katate-fuji`)
+
+One flower stalk curls around three low leaves. Small florets on either side of the stalk follow the twist.
+
+三枚の葉を下に置き、一本の花軸を巻いて囲みます。軸の両側に、小花が巻きに沿って並びます。
+
+Note: The flower divisions and the gaps at the stem are opened slightly for a single clear edge. The exact middle kana of the caption remains uncertain. (小花の仕切りと茎のそばは、境目がはっきりするように白を少し広げました。版の紋名の中の仮名ははっきり読めません。)
+
+Measured: The book supplies the stem and floret stations on a span about 314 pixels across, scaled by 0.575. Only the two side leaves are mirrored.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, first row, fourth column from the right: か□て藤 (右頁、一段目、右から四列目「か□て藤」); public domain (保護期間満了); read 2026-12-09.
+
+227 guides, 2 shapes, 433 steps.
 
 ## Rising wisteria · 上がり藤 (`agari-fuji`)
 
@@ -4345,9 +4709,23 @@ The rising wisteria scaled to fit a ring about a tenth of the diameter thick, a 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, third row, third column from the right: 上り藤 (右頁、三段目、右から三列目「上り藤」); public domain (保護期間満了); read 2026-11-26.
 
-Variant: No cell of its own in the 1892 crest book: frame 32, where the book prints its wisteria, has no wisteria in a ring. The motif is the package's 上がり藤 agari-fuji, measured from its cell, frame 32, right page, third row, third column from the right (上り藤), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). It is scaled as the package's 丸に下がり藤 maru-ni-sagari-fuji is, so the two read as a pair; it reaches about 0.75 of the radius rather than rule 6's 0.79. (1892年の紋帳に、この紋そのものの図はありません。紋帳の藤が並ぶ32コマに、輪に入った藤はありません。図柄は、紋帳の32コマ、右頁、三段目、右から三列目の「上り藤」から測った、このパッケージの「上がり藤」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。このパッケージの「丸に下がり藤」と同じ割合で縮め、二つが対になって見えるようにしています。そのため、図柄はルール6の半径の0.79倍ではなく、約0.75倍まで届きます。)
+Variant: No cell of its own in the 1892 crest book: the motif is the package's 上がり藤 agari-fuji, measured from its cell, frame 32, right page, third row, third column from the right (上り藤), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). It is scaled as the package's 丸に下がり藤 maru-ni-sagari-fuji is, so the two read as a pair; it reaches about 0.75 of the radius rather than rule 6's 0.79. (1892年の紋帳に、この紋そのものの図はありません。図柄は、紋帳の32コマ、右頁、三段目、右から三列目の「上り藤」から測った、このパッケージの「上がり藤」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。このパッケージの「丸に下がり藤」と同じ割合で縮め、二つが対になって見えるようにしています。そのため、図柄はルール6の半径の0.79倍ではなく、約0.75倍まで届きます。)
 
 99 guides, 4 shapes, 194 steps.
+
+## Wisteria flower lozenge · 藤花菱 (`fuji-hanabishi`)
+
+Two three-lobed flowers face inward from the diamond's tips. Two bands bow inward along each of the four sides.
+
+菱の上下の先から、三つに丸く分かれた花が内を向きます。菱の四辺に沿って、二本ずつ帯を曲げます。
+
+Note: A half turn repeats the flowers and the corner bands. The long lines between the bands and the short lines in the flowers are cut as white gaps. (花と角の帯は半回転させて上下に置きました。帯の間の長い線と花の中の短い線は、白く抜きました。)
+
+Measured: The print spans about 313 by 271 pixels. The drawing sets the lozenge at 306 by 270 pixels before scaling by 0.60 and levels it on both axes.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, first row, first column from the right: ふぢ花びし (左頁、一段目、右から一列目「ふぢ花びし」); public domain (保護期間満了); read 2026-12-09.
+
+27 guides, 2 shapes, 47 steps.
 
 ## Wisteria wreath · 藤の丸 (`fuji-no-maru`)
 
@@ -4376,6 +4754,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 109 guides, 2 shapes, 211 steps.
 
+## Two wisteria tomoe · 二つ藤巴 (`futatsu-fuji-domoe`)
+
+Two stems curl around a round hub and two horizontal leaves. The narrow stems run between rows of broad florets.
+
+丸い中心と横向きの二枚の葉を、二本の茎が巻いて囲みます。細い茎の両側に幅の広い小花が並びます。
+
+Note: The two printed halves repeat by an exact half turn. The curved cuts between petals are about four to seven print pixels wide, with more space near the hub and stems. (版の二組の花房を、半回転でぴたりと重なるようにそろえました。小花の間は版の約4〜7画素幅で曲線に沿って白く抜き、中心と茎の近くではすき間を広げました。)
+
+Measured: The cell sets the round hub at about 44 pixels across, the span at about 320 pixels and the scale at 0.595 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, second row, fourth column from the right: 二ッふぢともゑ (右頁、二段目、右から四列目「二ッふぢともゑ」); public domain (保護期間満了); read 2026-12-09.
+
+105 guides, 3 shapes, 218 steps.
+
 ## Knotted wisteria · 結び藤 (`musubi-fuji`)
 
 Two opposing wisteria sprays form a round shape. Their paired stalks interlace and end in short curls.
@@ -4399,6 +4791,20 @@ Measured: The florets follow the same bowed profile as the hanging wisteria. Sho
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, third row, second column from the right: 八ッ藤 (右頁、三段目、右から二列目「八ッ藤」); public domain (保護期間満了); read 2026-11-26.
 
 148 guides, 9 shapes, 215 steps.
+
+## Andō wisteria · 安藤藤 (`ando-fuji`)
+
+Two rows of florets rise from each stem above a fan of three leaves. A thin circle frames the tips.
+
+三枚の葉の上で、左右の茎に小花が二列ずつ立ち上がります。細い輪が全体を囲みます。
+
+Note: The sprays and side leaves are mirrored, with white where each stem passes behind a leaf. The 2.4-unit thread ring matches the printed band, with a little more white below the knot and leaves. (花房と脇の葉は左右対称です。葉の後ろに回る茎は白で区切り、版に合わせた太さ2.4の糸輪と結び目や葉との間には、版より少し広く白を残しました。)
+
+Measured: The print has a ring about 329 pixels across with a band about four pixels wide. The measured motif uses 0.56 page units per pixel.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, first row, second column from the right: 安藤ふぢ (右頁、一段目、右から二列目「安藤ふぢ」); public domain (保護期間満了); read 2026-12-09.
+
+69 guides, 4 shapes, 140 steps.
 
 ## Naitō wisteria · 内藤藤 (`naito-fuji`)
 

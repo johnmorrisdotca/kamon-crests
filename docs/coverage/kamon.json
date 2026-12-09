@@ -2786,6 +2786,21 @@
   "houses": []
  },
  {
+  "ja": "桐の花車",
+  "reading": "きりのはなぐるま",
+  "romaji": "kiri no hana guruma",
+  "en": "Paulownia wheel with inward flower spikes",
+  "chapter": "plants",
+  "family": "桐",
+  "familyReading": "きり",
+  "familyEn": "Paulownia",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 38, left page, row 1, column 2 (name only)"
+  ],
+  "houses": []
+ },
+ {
   "ja": "桐蝶",
   "reading": "きりちょう",
   "romaji": "kiri chō",
@@ -2820,6 +2835,21 @@
   "houses": []
  },
  {
+  "ja": "乱れ桐",
+  "reading": "みだれぎり",
+  "romaji": "midare giri",
+  "en": "Spreading paulownia",
+  "chapter": "plants",
+  "family": "桐",
+  "familyReading": "きり",
+  "familyEn": "Paulownia",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 38, right page, row 3, column 4 (name only)"
+  ],
+  "houses": []
+ },
+ {
   "ja": "光琳唐桐",
   "reading": "こうりんからきり",
   "romaji": "kōrin kara kiri",
@@ -2830,7 +2860,8 @@
   "familyEn": "Paulownia",
   "tier": 3,
   "sources": [
-   "ja.wikipedia 家紋の一覧 (name only)"
+   "ja.wikipedia 家紋の一覧 (name only)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 38, left page, row 4, column 4 (name only)"
   ],
   "houses": []
  },
@@ -8345,6 +8376,66 @@
   "houses": []
  },
  {
+  "ja": "三つ蔓蔦",
+  "reading": "みつつるつた",
+  "romaji": "mitsu tsuru tsuta",
+  "en": "Three ivy leaves with enclosing vines",
+  "chapter": "plants",
+  "family": "蔦",
+  "familyReading": "つた",
+  "familyEn": "Ivy",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 22, left page, row 1, column 4 (name only)"
+  ],
+  "houses": []
+ },
+ {
+  "ja": "三つ蔦",
+  "reading": "みつつた",
+  "romaji": "mitsu tsuta",
+  "en": "Three ivy leaves turned inward",
+  "chapter": "plants",
+  "family": "蔦",
+  "familyReading": "つた",
+  "familyEn": "Ivy",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 22, left page, row 2, column 4 (name only)"
+  ],
+  "houses": []
+ },
+ {
+  "ja": "三つ盛り蔦",
+  "reading": "みつもりつた",
+  "romaji": "mitsu mori tsuta",
+  "en": "Three upright ivy leaves",
+  "chapter": "plants",
+  "family": "蔦",
+  "familyReading": "つた",
+  "familyEn": "Ivy",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 22, left page, row 2, column 2 (name only)"
+  ],
+  "houses": []
+ },
+ {
+  "ja": "中陰蔦",
+  "reading": "ちゅうかげつた",
+  "romaji": "chūkage tsuta",
+  "en": "Mid-shadow ivy",
+  "chapter": "plants",
+  "family": "蔦",
+  "familyReading": "つた",
+  "familyEn": "Ivy",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 22, left page, row 1, column 2 (name only)"
+  ],
+  "houses": []
+ },
+ {
   "ja": "陰蔦",
   "reading": "かげつた",
   "romaji": "kage tsuta",
@@ -8526,7 +8617,6 @@
   "sources": [
    "ja.wikipedia 家紋の一覧 (name only)",
    "package catalogue spelling",
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 32, right page, row 3, column 4 (name only)",
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 32, right page, row 4, column 2 (name only)"
   ],
   "houses": []
@@ -8804,7 +8894,8 @@
   "familyEn": "Wisteria",
   "tier": 3,
   "sources": [
-   "ja.wikipedia 家紋の一覧 (name only)"
+   "ja.wikipedia 家紋の一覧 (name only)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 32, right page, row 1, column 4 (name only)"
   ],
   "houses": []
  },
@@ -8916,7 +9007,8 @@
   "familyEn": "Wisteria",
   "tier": 3,
   "sources": [
-   "ja.wikipedia 家紋の一覧 (name only)"
+   "ja.wikipedia 家紋の一覧 (name only)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 32, right page, row 2, column 4 (name only)"
   ],
   "houses": []
  },
@@ -8946,8 +9038,7 @@
   "familyEn": "Wisteria",
   "tier": 3,
   "sources": [
-   "ja.wikipedia 家紋の一覧 (name only)",
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 32, right page, row 2, column 4 (name only)"
+   "ja.wikipedia 家紋の一覧 (name only)"
   ],
   "houses": []
  },
@@ -33491,11 +33582,105 @@
   "familyEn": "Plum",
   "tier": 3,
   "sources": [
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 24, left page, row 2, column 3 (name only)",
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 25, right page, row 1, column 2 (name only)"
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 24, left page, row 2, column 3 (name only)"
   ],
   "houses": [],
   "bookSpelling": "のぞきむめばち"
+ },
+ {
+  "ja": "覗き向こう梅",
+  "reading": "のぞきむこううめ",
+  "romaji": "nozoki mukō ume",
+  "en": "Peeping front-facing plum blossom",
+  "chapter": "plants",
+  "family": "梅",
+  "familyReading": "うめ",
+  "familyEn": "Plum",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 25, right page, row 1, column 2 (name only)"
+  ],
+  "houses": [],
+  "bookSpelling": "のぞきむかふ梅"
+ },
+ {
+  "ja": "三つ割り梅",
+  "reading": "みつわりうめ",
+  "romaji": "mitsu wari ume",
+  "en": "Three cut plum blossoms",
+  "chapter": "plants",
+  "family": "梅",
+  "familyReading": "うめ",
+  "familyEn": "Plum",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 25, right page, row 2, column 1 (name only)"
+  ],
+  "houses": [],
+  "bookSpelling": "三ッワリむめ"
+ },
+ {
+  "ja": "香い向こう梅",
+  "reading": "かおいむこううめ",
+  "romaji": "kaoi mukō ume",
+  "en": "Fragrant front-facing plum blossom",
+  "chapter": "plants",
+  "family": "梅",
+  "familyReading": "うめ",
+  "familyEn": "Plum",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 24, left page, row 3, column 4 (name only)"
+  ],
+  "houses": [],
+  "bookSpelling": "かほひむかふ梅"
+ },
+ {
+  "ja": "幼剣梅鉢",
+  "reading": "ようけんうめばち",
+  "romaji": "yōken umebachi",
+  "en": "Short-sword plum bowl",
+  "chapter": "plants",
+  "family": "梅",
+  "familyReading": "うめ",
+  "familyEn": "Plum",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 24, left page, row 3, column 1 (name only)"
+  ],
+  "houses": [],
+  "bookSpelling": "やうけんむめばち"
+ },
+ {
+  "ja": "裏捻じ梅",
+  "reading": "うらねじうめ",
+  "romaji": "ura neji ume",
+  "en": "Twisted rear-facing plum blossom",
+  "chapter": "plants",
+  "family": "梅",
+  "familyReading": "うめ",
+  "familyEn": "Plum",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 25, right page, row 2, column 2 (name only)"
+  ],
+  "houses": [],
+  "bookSpelling": "うら捻ぢむめ"
+ },
+ {
+  "ja": "五用梅",
+  "reading": "ごよううめ",
+  "romaji": "goyō ume",
+  "en": "Five-panel plum blossom",
+  "chapter": "plants",
+  "family": "梅",
+  "familyReading": "うめ",
+  "familyEn": "Plum",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 25, right page, row 3, column 2 (name only)"
+  ],
+  "houses": []
  },
  {
   "ja": "梅鶴",
@@ -33545,10 +33730,10 @@
   "bookSpelling": "雁金むめ"
  },
  {
-  "ja": "糸輪に三つ梅",
-  "reading": "いとわにみつうめ",
-  "romaji": "itowa ni mitsu ume",
-  "en": "Three plums in a thin ring",
+  "ja": "葉付き三つ梅",
+  "reading": "はつきみつうめ",
+  "romaji": "ha tsuki mitsu ume",
+  "en": "Three leafy plum blossoms",
   "chapter": "plants",
   "family": "梅",
   "familyReading": "うめ",
@@ -33558,7 +33743,7 @@
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 25, right page, row 4, column 1 (name only)"
   ],
   "houses": [],
-  "bookSpelling": "糸に三ッむめ"
+  "bookSpelling": "葉つき三ッむめ"
  },
  {
   "ja": "三つ寄せ梅",
