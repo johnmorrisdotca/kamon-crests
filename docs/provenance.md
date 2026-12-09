@@ -1995,6 +1995,20 @@ Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest boo
 
 34 guides, 3 shapes, 43 steps.
 
+## Layered standing balloon flowers · 重ね立ち桔梗 (`kasane-tachi-kikyo`)
+
+Fine white ribs fill the layered petals above two curled feet. The broad lobes at the foot stand apart from the smaller scales above.
+
+曲がった二つの足の上に花びらを重ね、細い白い筋を入れます。足元の幅の広い葉は、上の細かい重なりと分けます。
+
+Note: The working name describes the tiers and upright arrangement. The left contours and rib groups repeat on the right. (重なりと立った形を表す仮の名を付けました。左の輪郭と筋を右にも写しました。)
+
+Measured: The flower crown rises about 300 pixels above the paired feet in its own frame 41 cell. Keep the fine printed ribs and mirror the left outline along the upright axis.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, right page, third row, third column from the right: □しまききやう (右頁、三段目、右から三列目「□しまききやう」); public domain (保護期間満了); read 2026-12-09.
+
+2 guides, 2 shapes, 7 steps.
+
 ## Balloon flower lozenge · 桔梗菱 (`kikyo-bishi`)
 
 A wide lozenge encloses two curved petals facing point to point. White arcs separate them from the pointed sides. At the upper and lower tips, each curved cap has three short ruled rays.

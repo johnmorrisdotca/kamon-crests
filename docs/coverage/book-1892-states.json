@@ -6178,7 +6178,10 @@
       ]
     },
     "41-R-3-3": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "kasane-tachi-kikyo"
+      ]
     },
     "41-R-3-4": {
       "status": "drawn",
@@ -6997,9 +7000,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1005,
+      "drawn": 1006,
       "missing": 229,
-      "held": 62
+      "held": 61
     },
     "frames": {
       "5": {
@@ -7220,9 +7223,9 @@
       },
       "41": {
         "cells": 32,
-        "drawn": 18,
+        "drawn": 19,
         "missing": 11,
-        "held": 3
+        "held": 2
       },
       "42": {
         "cells": 32,
@@ -7678,9 +7681,9 @@
       },
       "41R": {
         "cells": 16,
-        "drawn": 9,
+        "drawn": 10,
         "missing": 5,
-        "held": 2
+        "held": 1
       },
       "41L": {
         "cells": 16,
