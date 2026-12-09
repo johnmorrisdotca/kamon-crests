@@ -79,7 +79,7 @@ const SAME = 0.05;
  *
  * - `circles`: the compass circles struck, each in full: the unit's, and the unit's again at each other place it is turned to.
  *   A circle that lands on one already struck (one about the crest's centre does, at every place) is counted once.
- * - `lines`: the straight lines ruled, counted the same way (a guide of several edges, such as a square, counts each edge).
+ * - `lines`: the straight guides ruled, counted the same way, plus each straight white line ruled at its width.
  * - `arcs`: the arcs inked, at every place. Arcs that follow one another along one struck circle are one arc, so a whole circle
  *   is one; a curve of a crest still traced from a book counts as one.
  * - `steps`: the steps of its construction.
@@ -127,8 +127,10 @@ export const statsOf = (construction: Construction): CrestStats => {
     const places = new Map(step.shapes.map((i) => construction.shapes[i]).map((shape) => [`${shape.part} ${shape.turn} ${shape.flip === true}`, shape]));
     for (const shape of places.values()) construction.guides.forEach((guide, i) => stepped.has(i) && guide.unit === 0 && guide.part === shape.part && strike(guide, shape));
   }
-  const lines = ruled.length;
-  const inked = construction.shapes.flatMap((shape, at) => edgesOf(shape.d).map((e) => ({ ...e, sub: e.sub + 1e3 * at })));
+  const white = construction.shapes.flatMap((shape) => shape.white ?? []);
+  const whiteArcs = white.filter(([d]) => /a/i.test(d)).length;
+  const lines = ruled.length + white.length - whiteArcs;
+  const inked = construction.shapes.flatMap((shape, at) => edgesOf(shape.outline ?? shape.d).map((e) => ({ ...e, sub: e.sub + 1e3 * at })));
   const curved = inked.filter((e) => e.c !== undefined || e.via !== undefined);
   // The struck circle an inked arc is taken from: the one its ends and its middle stand on, the nearest where two would do; -1 where none does.
   const taken = new Map(inked.map((e) => {
@@ -144,7 +146,7 @@ export const statsOf = (construction: Construction): CrestStats => {
   // Two arcs that follow one another are one arc when they are taken from one struck circle; where no circle was struck (a crest still traced), when they have one centre and radius.
   const onCircle = (e: Edge, f: Edge): boolean =>
     e.c !== undefined && f.c !== undefined && e.sub === f.sub && (taken.get(e)! >= 0 || taken.get(f)! >= 0 ? taken.get(e) === taken.get(f) : Math.abs(e.r! - f.r!) < 0.02 && Math.hypot(e.c[0] - f.c[0], e.c[1] - f.c[1]) < 0.02);
-  let arcs = 0;
+  let arcs = whiteArcs;
   for (const sub of new Set(curved.map((e) => e.sub))) {
     const run = inked.filter((e) => e.sub === sub);
     const starts = run.filter((e, i) => (e.c !== undefined || e.via !== undefined) && !onCircle(e, run[(i + run.length - 1) % run.length])).length;
@@ -161,6 +163,6 @@ export const statsOf = (construction: Construction): CrestStats => {
     steps: construction.steps.length,
     widths: radii.size,
     fills: construction.shapes.filter((shape) => shape.kind === "fill").length,
-    symmetry: symmetryOf(inked),
+    symmetry: symmetryOf(construction.shapes.flatMap((shape) => edgesOf(shape.d))),
   };
 };

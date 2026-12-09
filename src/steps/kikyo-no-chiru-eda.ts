@@ -4,13 +4,13 @@ import { make } from "../../scripts/construct/make.ts";
 import * as placement from "../../scripts/crests/drawn/kikyo-no-chiru-eda.ts";
 
 /**
- * How Bellflower sprig (`kikyo-no-chiru-eda`) is constructed: its 309 layout guides, its 14 shapes and the 493 steps that draw them in order.
+ * How Bellflower sprig (`kikyo-no-chiru-eda`) is constructed: its 309 layout guides, its 14 shapes and the 512 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/kikyo-no-chiru-eda";
  *
- * console.log(construction.steps.length); // 493
+ * console.log(construction.steps.length); // 512
  * ```
  */
 const construction: Construction = make({ build: placement["kikyoNoChiruEdaBuild"] });

@@ -4,13 +4,13 @@ import { make } from "../../scripts/construct/make.ts";
 import * as placement from "../../scripts/crests/drawn/tsuru.ts";
 
 /**
- * How Crane in a circle (`tsuru-no-maru`) is constructed: its 299 layout guides, its 2 shapes and the 487 steps that draw them in order.
+ * How Crane in a circle (`tsuru-no-maru`) is constructed: its 299 layout guides, its 2 shapes and the 522 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/tsuru-no-maru";
  *
- * console.log(construction.steps.length); // 487
+ * console.log(construction.steps.length); // 522
  * ```
  */
 const construction: Construction = make({ build: placement["tsuruBuild"] });

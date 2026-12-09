@@ -4,13 +4,13 @@ import { make } from "../../scripts/construct/make.ts";
 import * as placement from "../../scripts/crests/drawn/tsukihoshi-cho.ts";
 
 /**
- * How Moon-and-star butterfly (`tsukihoshi-cho`) is constructed: its 250 layout guides, its 17 shapes and the 351 steps that draw them in order.
+ * How Moon-and-star butterfly (`tsukihoshi-cho`) is constructed: its 250 layout guides, its 17 shapes and the 389 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/tsukihoshi-cho";
  *
- * console.log(construction.steps.length); // 351
+ * console.log(construction.steps.length); // 389
  * ```
  */
 const construction: Construction = make({ build: placement["tsukihoshiChoBuild"] });

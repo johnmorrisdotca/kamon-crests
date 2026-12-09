@@ -4,13 +4,13 @@ import { make } from "../../scripts/construct/make.ts";
 import * as placement from "../../scripts/crests/drawn/tobi-zuru.ts";
 
 /**
- * How Flying crane (`tobi-zuru`) is constructed: its 292 layout guides, its 19 shapes and the 398 steps that draw them in order.
+ * How Flying crane (`tobi-zuru`) is constructed: its 292 layout guides, its 19 shapes and the 451 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/tobi-zuru";
  *
- * console.log(construction.steps.length); // 398
+ * console.log(construction.steps.length); // 451
  * ```
  */
 const construction: Construction = make({ build: placement["tobiZuruBuild"] });

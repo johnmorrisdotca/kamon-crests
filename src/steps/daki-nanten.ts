@@ -4,13 +4,13 @@ import { make } from "../../scripts/construct/make.ts";
 import * as placement from "../../scripts/crests/drawn/daki-nanten.ts";
 
 /**
- * How Embracing nandina (`daki-nanten`) is constructed: its 284 layout guides, its 90 shapes and the 349 steps that draw them in order.
+ * How Embracing nandina (`daki-nanten`) is constructed: its 284 layout guides, its 90 shapes and the 401 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/daki-nanten";
  *
- * console.log(construction.steps.length); // 349
+ * console.log(construction.steps.length); // 401
  * ```
  */
 const construction: Construction = make({ build: placement["dakiNantenBuild"] });

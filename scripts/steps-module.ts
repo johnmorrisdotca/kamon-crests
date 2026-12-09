@@ -10,7 +10,7 @@ import type { CrestDef } from "./crests/types.ts";
 
 // Match the built steps-module size limit. The bound includes the drawing code,
 // the placement data and the text, all bundled into the same module.
-const LIMIT = 50 * 1024;
+const LIMIT = 62 * 1024;
 
 function bundle(source: string): string {
   return buildSync({
@@ -118,7 +118,7 @@ export { construction, description };
   const imports = `import { make } from "../../scripts/construct/make.ts";\nimport * as placement from ${JSON.stringify(module)};\n`;
   const compact = render(`make({ build: placement[${JSON.stringify(placement.export)}] })`, imports);
   const built = bundle(compact);
-  if (Buffer.byteLength(built) >= LIMIT) throw new Error(`${def.id}: its bundled placement construction is over 50 KB`);
+  if (Buffer.byteLength(built) >= LIMIT) throw new Error(`${def.id}: its bundled placement construction is over 62 KB`);
 
   // Verify the source that a consumer actually loads, including bundling and the order of all records.
   const replayed = await import(`data:text/javascript;base64,${Buffer.from(built).toString("base64")}`);

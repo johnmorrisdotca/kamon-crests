@@ -4,13 +4,13 @@ import { make } from "../../scripts/construct/make.ts";
 import * as placement from "../../scripts/crests/drawn/eda-maru-nanten.ts";
 
 /**
- * How Nandina branch in a ring (`eda-maru-nanten`) is constructed: its 353 layout guides, its 74 shapes and the 441 steps that draw them in order.
+ * How Nandina branch in a ring (`eda-maru-nanten`) is constructed: its 353 layout guides, its 74 shapes and the 511 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/eda-maru-nanten";
  *
- * console.log(construction.steps.length); // 441
+ * console.log(construction.steps.length); // 511
  * ```
  */
 const construction: Construction = make({ build: placement["edaMaruNantenBuild"] });

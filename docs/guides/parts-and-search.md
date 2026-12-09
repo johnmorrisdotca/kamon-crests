@@ -154,11 +154,11 @@ findCrests({ sort: "strokes" });                    // fewest strokes first, as 
 findCrests({ ring: true, sort: "arcs", order: "desc" });
 ```
 
-`sort` takes any count, or `strokes`: circles, lines and arcs together, as a dictionary orders kanji. Crests that tie keep the catalogue's order.
+`sort` takes any count, or `strokes`: circles, lines and arcs together, as a dictionary orders kanji. The centreline of each white cut is counted once, as a line or an arc. Crests that tie keep the catalogue's order.
 
 ## Complexity
 
-A crest's **score** is `3 × arcs + 2 × circles + lines + 5 × (compass widths − 1)`: an arc is the most careful work, and resetting the compass is the slowest move. Its **meter** puts the score on a fixed scale of 0 to 100 (25 for each tenfold), and its **grade** is the score in five bands at round numbers (25, 100, 300, 1000), 1 (Simple) to 5 (Master). They are `stats.score`, `stats.meter` and `stats.grade` in the record; [Complexity](complexity.md) gives the reasons. Crests of one score are ordered by their `steps`, fewest first, and then as the catalogue has them. The snake's eye scores 15 (meter 29); the hollyhock in a ring scores 1249 (meter 77).
+A crest's **score** is `3 × arcs + 2 × circles + lines + 5 × (compass widths − 1)`: an arc is the most careful work, and resetting the compass is the slowest move. Its **meter** puts the score on a fixed scale of 0 to 100 (25 for each tenfold), and its **grade** is the score in five bands at round numbers (25, 100, 300, 1000), 1 (Simple) to 5 (Master). They are `stats.score`, `stats.meter` and `stats.grade` in the record; [Complexity](complexity.md) gives the reasons. Crests of one score are ordered by their `steps`, fewest first, and then as the catalogue has them. The snake's eye scores 15 (meter 29); the hollyhock in a ring scores 1448 (meter 79).
 
 ```ts
 import { findCrests, rankCrests, topCrests } from "@johnmorrisdotca/kamon-crests/search";

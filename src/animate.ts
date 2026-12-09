@@ -219,6 +219,7 @@ export const stepCaption = (step: Step, construction: Construction, lang: Lang =
     return under("strike", { width: guide.width });
   }
   if (step.op === "trace") return say("trace", { name: named(construction.shapes[step.shapes[0]]?.part ?? "") });
+  if (step.op === "white") return lang === "ja" ? "白い線を一筆で引く" : "Rule the white line in one stroke";
   if (step.op === "thicken") return say("thicken");
   if (step.op === "fade") return say("fade");
   if (step.op === "turn") {
@@ -304,6 +305,7 @@ export const isolated = (construction: Construction, part: string, show?: "count
   for (const step of construction.steps) {
     if ((step.op === "guide" || step.op === "mark") && own(step.guide)) steps.push(step);
     if (step.op === "centres" && step.guides.some(own)) steps.push({ ...step, guides: step.guides.filter(own) });
+    if (step.op === "white" && mine[step.shape]) steps.push(step);
     if ((step.op === "trace" || step.op === "thicken") && step.shapes.some((i) => mine[i])) {
       if (!ruled) for (let i = construction.guides.length; i < guides.length; i += 1) steps.push({ op: "guide", guide: i });
       ruled = true;
@@ -316,7 +318,7 @@ export const isolated = (construction: Construction, part: string, show?: "count
     const others = shapes.filter((i) => !whole.includes(i));
     if (whole.length > 0) steps.push({ ...step, shapes: whole });
     if (others.length > 0 && rest < 0 && show === "count") rest = steps.length - 1;
-    if (others.length > 0) steps.push({ op: "turn", shapes: others });
+    if (others.length > 0) steps.push({ ...step, shapes: others });
   }
   if (rest < 0) rest = steps.length - 1;
   if (steps.some((step) => step.op === "guide")) steps.push({ op: "fade" });

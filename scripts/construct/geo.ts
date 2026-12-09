@@ -43,6 +43,9 @@ export const flipX = (p: Pt, x = CX): Pt => [2 * x - p[0], p[1]];
 /** A path of lines, cubic curves and circular arcs, kept as numbers so that it can be turned, mirrored and repeated exactly. */
 export class Path {
   cmds: PathSegment[] = [];
+  /** Construction paths kept beside the unchanged fill. */
+  outline?: Path;
+  white: { path: Path; width: number }[] = [];
   private cur: Pt = [0, 0];
   private start: Pt = [0, 0];
 
@@ -104,6 +107,8 @@ export class Path {
       else if (c.c === "A") out.A(c.r * scale, c.large, mirror ? ((1 - c.sweep) as 0 | 1) : c.sweep, f(c.p));
       else out.Z();
     }
+    out.outline = this.outline?.mapped(f, scale, mirror);
+    out.white = this.white.map(({ path, width }) => ({ path: path.mapped(f, scale, mirror), width: width * scale }));
 
     return out;
   }
@@ -138,7 +143,13 @@ export class Path {
   /** This path's subpaths and `other`'s, as one path (for even-odd holes and for one stroke through several parts). */
   join(...others: Path[]): Path {
     const out = new Path();
-    out.cmds = [...this.cmds, ...others.flatMap((o) => o.cmds)];
+    const paths = [this, ...others];
+    out.cmds = paths.flatMap((path) => path.cmds);
+    out.white = paths.flatMap((path) => path.white);
+    if (paths.some((path) => path.outline !== undefined)) {
+      out.outline = new Path();
+      out.outline.cmds = paths.flatMap((path) => (path.outline ?? path).cmds);
+    }
 
     return out;
   }

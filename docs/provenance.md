@@ -25,7 +25,7 @@ Measured: The leaf's veins only, from the 三ツあふひ of the 1892 crest book
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, right page, first row, first column from the right: 三ツあふひ (the leaf's veins only: measured, and drawn with compass and ruler; the book draws its three leaves with their tips outwards) (右頁、一段目、右から一列目「三ツあふひ」（葉脈だけ。寸法を測り、コンパスと定規で描いたもの。本の図は、三枚の葉先が外を向きます）); public domain (保護期間満了); read 2026-11-25.
 
-63 guides, 9 shapes, 120 steps.
+63 guides, 9 shapes, 219 steps.
 
 ## Three vining hollyhocks · 三つ蔓葵 (`mitsu-tsuru-aoi`)
 
@@ -37,7 +37,7 @@ Measured: Measured from 三ッつるあふひ in frame 36 of the 1892 crest book
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, fourth row, second column from the right: 三ッつるあふひ (左頁、四段目、右から二列目「三ッつるあふひ」); public domain (保護期間満了); read 2026-12-06.
 
-50 guides, 46 shapes, 88 steps.
+50 guides, 46 shapes, 108 steps.
 
 ## Round of three vining hollyhocks · 三つ蔓葵丸 (`mitsu-tsuru-aoi-maru`)
 
@@ -49,7 +49,7 @@ Measured: Measured from 三ッつるあふひ丸 in frame 36 of the 1892 crest b
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, fourth row, fourth column from the right: 三ッつるあふひ丸 (左頁、四段目、右から四列目「三ッつるあふひ丸」); public domain (保護期間満了); read 2026-12-06.
 
-81 guides, 43 shapes, 124 steps.
+81 guides, 43 shapes, 145 steps.
 
 ## Three-part split hollyhock · 三つ割り葵 (`mitsu-wari-aoi`)
 
@@ -61,7 +61,7 @@ Measured: Three elongated half-leaves follow the outer circle at their points, w
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, first row, third column from the right: 三ッワリあふひ (左頁、一段目、右から三列目「三ッワリあふひ」); public domain (保護期間満了); read 2026-11-26.
 
-39 guides, 4 shapes, 70 steps.
+39 guides, 4 shapes, 94 steps.
 
 ## Three-part split standing hollyhock · 三つ割り立ち葵 (`mitsu-wari-tachi-aoi`)
 
@@ -75,7 +75,7 @@ Measured: Measured from the book's cell at the frame's full size, in grid units 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, second row, fourth column from the right: 三ッワリ立葵 (measured, and drawn with compass and ruler) (左頁、二段目、右から四列目「三ッワリ立葵」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-08.
 
-96 guides, 73 shapes, 162 steps.
+96 guides, 73 shapes, 190 steps.
 
 ## Hollyhock wheel · 葵車 (`aoi-guruma`)
 
@@ -87,7 +87,7 @@ Measured: Measured from 葵くるま in frame 36 of the 1892 crest book (right p
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, right page, second row, fourth column from the right: 葵くるま (右頁、二段目、右から四列目「葵くるま」); public domain (保護期間満了); read 2026-12-06.
 
-49 guides, 85 shapes, 83 steps.
+49 guides, 85 shapes, 128 steps.
 
 ## Six hollyhocks in a wheel · 六つ葵車 (`mutsu-aoi-guruma`)
 
@@ -99,7 +99,7 @@ Measured: Measured from 六ッ葵車 in frame 36 of the 1892 crest book (left pa
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, first row, first column from the right: 六ッ葵車 (左頁、一段目、右から一列目「六ッ葵車」); public domain (保護期間満了); read 2026-12-06.
 
-47 guides, 85 shapes, 74 steps.
+47 guides, 85 shapes, 119 steps.
 
 ## Three hollyhock leaves in a circle · 丸に三つ葉葵 (`maru-ni-mitsuba-aoi`)
 
@@ -113,7 +113,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: the book has 三ッあふひ (frame 37, right page, first row, first column) without a ring, and no three hollyhock leaves in a ring. Its leaves are the package's 三つ葉葵 mitsuba-aoi, set in the package's medium ring (rule 6). Its proportions were measured from present-day pictures (NOTICE.md), not from the book. (1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは輪のない「三ッあふひ」（37コマ、右頁、一段目、右から一列目）で、輪に入った三つ葉葵はありません。葉はこのパッケージの「三つ葉葵」と同じで、このパッケージの中輪（ルール6）に入れています。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。)
 
-67 guides, 10 shapes, 128 steps.
+67 guides, 10 shapes, 227 steps.
 
 ## Pine-needle hollyhock · 松葉葵 (`matsuba-aoi`)
 
@@ -137,7 +137,7 @@ Measured: Measured from the book's cell at the frame's full size, in grid units 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, third row, third column counted from the right: 立あふひ (measured, and drawn with compass and ruler) (左頁、三段目、右から三列目「立あふひ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-06.
 
-124 guides, 11 shapes, 162 steps.
+124 guides, 11 shapes, 176 steps.
 
 ## Standing hollyhock in a circle · 丸に立ち葵 (`maru-ni-tachi-aoi`)
 
@@ -153,7 +153,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: the book has 立あふひ (frame 36, left page, third row, third column from the right) without a ring; its 丸ニ左りはなれ葵 (frame 36, right page, fourth row, fourth column from the right) is another crest: its left branch leaves the upright stem partway up instead of rising from the foot. The hollyhock is the package's 立ち葵 tachi-aoi, measured from that 立あふひ cell, drawn smaller and set in the package's medium ring with the package's white inside it (rule 6). (1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは輪のない「立あふひ」（36コマ、左頁、三段目、右から三列目）です。36コマの右頁、四段目、右から四列目の「丸ニ左りはなれ葵」は、左の枝が根元からではなく、まっすぐな茎の途中から出ている別の紋です。葵は、その「立あふひ」のコマから測って描いたこのパッケージの「立ち葵」で、小さくして、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。)
 
-126 guides, 12 shapes, 168 steps.
+126 guides, 12 shapes, 182 steps.
 
 ## Five reverse hollyhocks in a thread ring · 糸輪に五つ裏葵 (`itowa-ni-itsutsu-ura-aoi`)
 
@@ -165,7 +165,7 @@ Measured: The printed reverse leaves have little interior detail beyond paired c
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, right page, second row, first column from the right: 糸ワニ五ッうらあふひ (右頁、二段目、右から一列目「糸ワニ五ッうらあふひ」); public domain (保護期間満了); read 2026-11-26.
 
-38 guides, 7 shapes, 58 steps.
+38 guides, 7 shapes, 85 steps.
 
 ## Three hollyhock leaves with swords · 剣三つ葵 (`ken-mitsu-aoi`)
 
@@ -177,7 +177,7 @@ Measured: Measured from けん三ッあふひ in frame 36 of the 1892 crest book
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, first row, second column from the right: けん三ッあふひ (左頁、一段目、右から二列目「けん三ッあふひ」); public domain (保護期間満了); read 2026-12-06.
 
-63 guides, 52 shapes, 105 steps.
+63 guides, 52 shapes, 126 steps.
 
 ## Hollyhock in running water · 水に葵 (`mizu-ni-aoi`)
 
@@ -189,7 +189,7 @@ Measured: The three leaf stations, rooted stalks and two bends were measured fro
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, right page, third row, fourth column from the right: 水ニあふひ (右頁、三段目、右から四列目「水ニあふひ」); public domain (保護期間満了); read 2026-11-27.
 
-163 guides, 14 shapes, 226 steps.
+163 guides, 14 shapes, 253 steps.
 
 ## Hemp leaf · 麻の葉 (`asa-no-ha`)
 
@@ -201,7 +201,7 @@ Compared: The book's cell was read on 2026-12-06 for comparison only. In its pix
 
 Compared with 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, right page, second row, first column counted from the right: あさの葉 (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) (右頁、二段目、右から一列目「あさの葉」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません）); public domain (保護期間満了); read 2026-12-06.
 
-32 guides, 1 shapes, 39 steps.
+32 guides, 1 shapes, 51 steps.
 
 ## Three-part hemp leaf · 三つ割り麻の葉 (`mitsuwari-asa-no-ha`)
 
@@ -223,7 +223,7 @@ The six-pointed hemp-leaf star inside a ring about a tenth of the diameter thick
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, right page, third row, first column counted from the right: 丸に麻の葉 (右頁、三段目、右から一列目「丸に麻の葉」); public domain (保護期間満了); read 2026-11-25.
 
-34 guides, 2 shapes, 45 steps.
+34 guides, 2 shapes, 57 steps.
 
 ## Hemp foliage in a fine ring · 細輪に麻の葉 (`hosowa-ni-asa-no-ha`)
 
@@ -235,7 +235,7 @@ Measured: The teeth are ruled and the veins curve from a high central joint.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, right page, second row, second column from the right: 細ワニあさの葉 (右頁、二段目、右から二列目「細ワニあさの葉」); public domain (保護期間満了); read 2026-11-26.
 
-103 guides, 2 shapes, 121 steps.
+103 guides, 2 shapes, 132 steps.
 
 ## Hemp-leaf wheel · 麻の葉車 (`asa-no-ha-guruma`)
 
@@ -259,7 +259,7 @@ Measured: Two grain heads sit on curving stems. The larger lies nearly horizonta
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, right page, row 4, second column from the right: あわの丸 (measured, and drawn with compass and ruler) (右頁、四段目、右から二列目「あわの丸」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-85 guides, 3 shapes, 116 steps.
+85 guides, 3 shapes, 119 steps.
 
 ## Three millet heads · 三つ粟 (`mitsu-awa`)
 
@@ -281,7 +281,7 @@ Three fan-shaped leaves a third of a turn apart round a hub, filling a circle. T
 
 Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 5, left page, second row, fourth column counted from the right: 三ついてふ (measured, and drawn afresh with compass and ruler) (左頁、二段目、右から四列目「三ついてふ」（寸法を測り、コンパスと定規で描き直したもの）); public domain (保護期間満了); read 2026-11-24.
 
-38 guides, 4 shapes, 54 steps.
+38 guides, 4 shapes, 77 steps.
 
 ## Hexagonal ginkgo · 六角銀杏 (`rokkaku-icho`)
 
@@ -293,7 +293,7 @@ Measured: Three pale curved divisions meet alternating corners of the six-sided 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 5, left page, fourth row, fourth column from the right: 六角いてふ (左頁、四段目、右から四列目「六角いてふ」); public domain (保護期間満了); read 2026-11-26.
 
-91 guides, 2 shapes, 107 steps.
+91 guides, 2 shapes, 116 steps.
 
 ## Five ginkgo leaves · 五つ銀杏 (`itsutsu-icho`)
 
@@ -305,7 +305,7 @@ Measured: Five open lenses, small cut curls and paired veins are spaced equally 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 5, left page, second row, second column from the right: 五ッいてふ (左頁、二段目、右から二列目「五ッいてふ」); public domain (保護期間満了); read 2026-11-26.
 
-119 guides, 2 shapes, 135 steps.
+119 guides, 2 shapes, 150 steps.
 
 ## Three ginkgo leaves in a circle · 丸に三つ銀杏 (`maru-ni-mitsu-icho`)
 
@@ -315,7 +315,7 @@ The three ginkgo leaves inside a ring about a tenth of the diameter thick, a nar
 
 Variant: No cell of its own in the 1892 crest book: frame 5 has no three ginkgo leaves in a ring. Its leaves are the package's 三つ銀杏 mitsu-icho, drawn from frame 5, left page, second row, fourth column (三ッいてふ), set in the package's medium ring (rule 6). (1892年の紋帳に、この紋そのものの図はありません。5コマに輪に入った三つ銀杏はありません。葉は、紋帳の「三ッいてふ」（5コマ、左頁、二段目、右から四列目）から描いたこのパッケージの「三つ銀杏」と同じで、このパッケージの中輪（ルール6）に入れています。)
 
-40 guides, 5 shapes, 60 steps.
+40 guides, 5 shapes, 83 steps.
 
 ## Crossed ginkgo leaves · 違い銀杏 (`chigai-icho`)
 
@@ -327,7 +327,7 @@ Note: The leaves repeat at a half-turn. (葉を半回転させて二枚にしま
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 5, left page, third row, second column from the right: 違いいてふ (左頁、三段目、右から二列目「違いいてふ」); public domain (保護期間満了); read 2026-12-08.
 
-50 guides, 2 shapes, 88 steps.
+50 guides, 2 shapes, 103 steps.
 
 ## Ginkgo crane · 銀杏鶴 (`icho-zuru`)
 
@@ -339,7 +339,7 @@ Measured: The right wing reaches farther than the left, which bends down to a sh
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 5, left page, first row, fourth column from the right: いてふ鶴 (左頁、一段目、右から四列目「いてふ鶴」); public domain (保護期間満了); read 2026-11-27.
 
-60 guides, 2 shapes, 106 steps.
+60 guides, 2 shapes, 111 steps.
 
 ## Crossed rice stalks · 違い稲 (`chigai-ine`)
 
@@ -351,7 +351,7 @@ Measured: The 1892 cell supplies the six grain sprays, the tapering leaf blades,
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 5, left page, first row, first column from the right: 違い稲 (左頁、一段目、右から一列目「違い稲」); public domain (保護期間満了); read 2026-11-27.
 
-179 guides, 9 shapes, 246 steps.
+179 guides, 9 shapes, 254 steps.
 
 ## Plum bowl · 梅鉢 (`ume-bachi`)
 
@@ -432,7 +432,7 @@ Measured: Frame 25: the outline has five rounded lobes with a turn in each of th
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, fourth row, third column from the right: むかふねぢ梅 (右頁、四段目、右から三列目「むかふねぢ梅」); public domain (保護期間満了); read 2026-11-26.
 
-78 guides, 2 shapes, 93 steps.
+78 guides, 2 shapes, 118 steps.
 
 ## Stylised front-facing plum blossom · 向こう梅崩し (`muko-ume-kuzushi`)
 
@@ -458,7 +458,7 @@ Measured: At .61 units per print pixel, the five rim bands are about 10 units wi
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, second row, second column from the right: うら捻ぢむめ (右頁、二段目、右から二列目「うら捻ぢむめ」); public domain (保護期間満了); read 2026-12-09.
 
-46 guides, 6 shapes, 88 steps.
+46 guides, 6 shapes, 96 steps.
 
 ## Calyx plum bowl · うてな梅鉢 (`utena-umebachi`)
 
@@ -510,7 +510,7 @@ Measured: The book cell gives the top blossom and its left leaf at .59 units per
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, fourth row, first column from the right: 葉つき三ッむめ (右頁、四段目、右から一列目「葉つき三ッむめ」); public domain (保護期間満了); read 2026-12-09.
 
-89 guides, 18 shapes, 149 steps.
+89 guides, 18 shapes, 182 steps.
 
 ## Three cut plum blossoms · 三つ割り梅 (`mitsu-wari-ume`)
 
@@ -524,7 +524,7 @@ Measured: The cell gives the broad circular edge and the half-hearts on it, thei
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, second row, first column from the right: 三ッワリむめ (右頁、二段目、右から一列目「三ッワリむめ」); public domain (保護期間満了); read 2026-12-09.
 
-17 guides, 12 shapes, 36 steps.
+17 guides, 12 shapes, 50 steps.
 
 ## Three back-view plums drawn together · 三つ寄せ裏梅 (`mitsu-yose-ura-ume`)
 
@@ -536,7 +536,7 @@ Measured: Frame 25: the three short stalks point towards the centre of the group
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, fourth row, second column from the right: 三ッよせうら梅 (右頁、四段目、右から二列目「三ッよせうら梅」); public domain (保護期間満了); read 2026-11-26.
 
-61 guides, 3 shapes, 80 steps.
+61 guides, 3 shapes, 110 steps.
 
 ## Three clustered plum blossoms · 三つ盛り梅 (`mitsumori-ume`)
 
@@ -548,7 +548,7 @@ Measured: Frame 24: the three flowers stay upright, even at the lower corners. T
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, fourth row, fourth column from the right: 三ッ盛むめ (左頁、四段目、右から四列目「三ッ盛むめ」); public domain (保護期間満了); read 2026-11-26.
 
-66 guides, 3 shapes, 79 steps.
+66 guides, 3 shapes, 107 steps.
 
 ## Three split plum bowls · 三つ割り梅鉢 (`mitsuwari-umebachi`)
 
@@ -560,7 +560,7 @@ Measured: From the cell, where the enclosing circle is 94: the three inner petal
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, first row, third column from the right: 三ッワリむめばち (左頁、一段目、右から三列目「三ッワリむめばち」); public domain (保護期間満了); read 2026-12-06.
 
-27 guides, 3 shapes, 37 steps.
+27 guides, 3 shapes, 58 steps.
 
 ## Plum branch round · 梅枝丸 (`ume-eda-maru`)
 
@@ -574,7 +574,7 @@ Measured: The frame 25 crop was centred at (172, 147), with .59 units per pixel.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, third row, third column from the right: 梅えだ丸 (右頁、三段目、右から三列目「梅えだ丸」); public domain (保護期間満了); read 2026-12-09.
 
-218 guides, 6 shapes, 304 steps.
+218 guides, 6 shapes, 319 steps.
 
 ## Double front-facing plum blossom · 八重向こう梅 (`yae-muko-ume`)
 
@@ -586,7 +586,7 @@ Measured: Frame 24: the rear lobes show only at the notches between the large fr
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, first row, fourth column from the right: 八重むかふ梅 (左頁、一段目、右から四列目「八重むかふ梅」); public domain (保護期間満了); read 2026-11-26.
 
-80 guides, 3 shapes, 97 steps.
+80 guides, 3 shapes, 127 steps.
 
 ## Double plum blossom · 八重梅 (`yae-ume`)
 
@@ -598,7 +598,7 @@ Measured: Frame 24: the five outer petals rise to about the same height. Their c
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, second row, fourth column from the right: 八重むめ (左頁、二段目、右から四列目「八重むめ」); public domain (保護期間満了); read 2026-11-26.
 
-41 guides, 11 shapes, 64 steps.
+41 guides, 11 shapes, 69 steps.
 
 ## Double plum blossom in a circle · 丸に八重梅 (`maru-ni-yae-ume`)
 
@@ -610,7 +610,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: the motif is the package's 八重梅 (yae-ume), drawn from frame 24, left page, second row, fourth column from the right: 八重むめ. In the plain drawing, the crowns of the five front petals are farthest from the centre, at 96 page units, the plain drawing's layout circle. The motif is scaled by 75.7 / 96 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units. 75.7 is the package's ring clearance, the inner radius less 3.5 units of white, so in the variant the farthest points stand 75.7 from the centre, with 3.5 units of white between them and the ring's inner edge. (1892年の紋帳に、この紋そのものの図はありません。図柄は24コマ、左頁、二段目、右から四列目の「八重むめ」から描いた、このパッケージの「八重梅」です。輪のない絵で中心からいちばん遠いのは手前の五枚の花びらのいちばん外側で、その距離は図の単位で96（輪のない絵の割り付けの円）です。図柄を75.7÷96倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2です。75.7は、このパッケージの輪のすき間で、輪の内側の半径から白の3.5を引いた値です。縮めた図柄のいちばん外は中心から75.7のところにあり、輪の内側との間に3.5の白いすき間が残ります。)
 
-43 guides, 12 shapes, 70 steps.
+43 guides, 12 shapes, 75 steps.
 
 ## Quiver plum blossom in middle shadow · 中陰箙梅 (`chu-kage-ebira-ume`)
 
@@ -660,7 +660,7 @@ Measured: Frame 25 L1 C1 shows a fan of nine stamens above three near petals. Th
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, left page, first row, first column from the right: 横見むめ (左頁、一段目、右から一列目「横見むめ」); public domain (保護期間満了); read 2026-11-29.
 
-55 guides, 5 shapes, 80 steps.
+55 guides, 5 shapes, 96 steps.
 
 ## Medium-shadow reverse plum butterfly · 中陰裏梅蝶 (`chu-kage-ura-ume-cho`)
 
@@ -674,7 +674,7 @@ Measured: The frame 25 crop was centred at (164, 136), at .59 units per pixel. T
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, third row, fourth column from the right: 中かげうら梅蝶 (右頁、三段目、右から四列目「中かげうら梅蝶」); public domain (保護期間満了); read 2026-12-09.
 
-62 guides, 8 shapes, 120 steps.
+62 guides, 8 shapes, 136 steps.
 
 ## Plum swallowtail butterfly · 梅上げ葉蝶 (`ume-ageha-cho`)
 
@@ -688,7 +688,7 @@ Measured: The crop was centred at (156, 151), at .617 units per print pixel. Fro
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, fourth row, fourth column from the right: 梅上げ葉てふ (右頁、四段目、右から四列目「梅上げ葉てふ」); public domain (保護期間満了); read 2026-12-09.
 
-100 guides, 12 shapes, 204 steps.
+100 guides, 12 shapes, 219 steps.
 
 ## Plum and crane · 梅鶴 (`ume-zuru`)
 
@@ -702,7 +702,7 @@ Measured: At .525 units per print pixel the lifted rear petals reach about 43 un
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, third row, third column from the right: 梅つる (左頁、三段目、右から三列目「梅つる」); public domain (保護期間満了); read 2026-12-09.
 
-90 guides, 8 shapes, 150 steps.
+90 guides, 8 shapes, 168 steps.
 
 ## Wild geese and plum · 雁金梅 (`karigane-ume`)
 
@@ -716,7 +716,7 @@ Measured: At .60 units per print pixel, the petal shoulders are about 66 units a
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, right page, first row, first column from the right: 雁金むめ (右頁、一段目、右から一列目「雁金むめ」); public domain (保護期間満了); read 2026-12-09.
 
-31 guides, 11 shapes, 58 steps.
+31 guides, 11 shapes, 86 steps.
 
 ## Sword plum bowl · 剣梅鉢 (`ken-umebachi`)
 
@@ -786,7 +786,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 - Family use / 使用の記録 — Nakanishi (Fujiwara) — Japanese Heraldry (1926), frame 323 / 中西（藤原氏） — 『日本紋章学』（1926年）323コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/323))
 - Family use / 使用の記録 — Fukushima (Fujiwara) · Miyake (Miyake clan) — Japanese Heraldry (1926), frame 323 / 福島（藤原氏）、三宅（三宅氏） — 『日本紋章学』（1926年）323コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/323))
 
-52 guides, 6 shapes, 77 steps.
+52 guides, 6 shapes, 88 steps.
 
 ## Water plantain in a thin ring · 糸輪に沢瀉 (`itowa-ni-omodaka`)
 
@@ -798,7 +798,7 @@ Measured: 伊呂波分新撰紋帳 (1892), NDL 780550, frame 14, right page, fir
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, first row, third column from the right: 糸ワニおもだか (右頁、一段目、右から三列目「糸ワニおもだか」); public domain (保護期間満了); read 2026-11-29.
 
-82 guides, 7 shapes, 112 steps.
+82 guides, 7 shapes, 121 steps.
 
 ## Standing water plantain in a circle · 丸に立ち沢瀉 (`maru-ni-omodaka`)
 
@@ -810,7 +810,7 @@ Measured: 伊呂波分新撰紋帳 (1892), NDL 780550, frame 14, right page, thi
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, third row, third column from the right: 丸ニふと沢瀉 (右頁、三段目、右から三列目「丸ニふと沢瀉」); public domain (保護期間満了); read 2026-11-29.
 
-82 guides, 7 shapes, 112 steps.
+82 guides, 7 shapes, 121 steps.
 
 ## Front-facing water plantain · 向こう沢瀉 (`muko-omodaka`)
 
@@ -822,7 +822,7 @@ Measured: From the cell, with the tips of the lobes at 94: the three lobe tips a
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, left page, third row, second column from the right: むかふおもだか (左頁、三段目、右から二列目「むかふおもだか」); public domain (保護期間満了); read 2026-12-06.
 
-37 guides, 2 shapes, 50 steps.
+37 guides, 2 shapes, 56 steps.
 
 ## Embracing arrowheads · 抱き沢瀉 (`daki-omodaka`)
 
@@ -838,7 +838,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 - Family use / 使用の記録 — Kinoshita (Toyotomi clan) · Harada (Ōkura clan) — Numata, Japanese Heraldry, frame 323 / 木下（豊臣氏）、原田（大蔵氏） — 沼田頼輔『日本紋章学』323コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/323))
 - Family use / 使用の記録 — Nagai (Ōe clan) — Japanese Heraldry (1926), frame 323 / 永井（大江氏） — 『日本紋章学』（1926年）323コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/323))
 
-60 guides, 3 shapes, 77 steps.
+60 guides, 3 shapes, 84 steps.
 
 ## Embracing arrowheads in a circle · 丸に抱き沢瀉 (`maru-ni-daki-omodaka`)
 
@@ -850,7 +850,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frame 14, where the book prints its arrowheads, has a thick arrowhead in a ring and one in a thread ring (丸にふと沢瀉 and 糸におもだか) but not two embracing. The motif is the package's 抱き沢瀉 daki-omodaka, measured from its cell, frame 14, right page, fourth row, second column from the right (だき沢瀉), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6), as the crest is scaled, so it reaches about 0.77 of the radius rather than 0.79. (1892年の紋帳に、この紋そのものの図はありません。紋帳の沢瀉が並ぶ14コマには、輪に入った太い沢瀉と糸輪に入った沢瀉（「丸にふと沢瀉」「糸におもだか」）はありますが、輪に入った抱き沢瀉はありません。図柄は、紋帳の14コマ、右頁、四段目、右から二列目の「だき沢瀉」から測った、このパッケージの「抱き沢瀉」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。紋全体の割合で縮めているので、図柄は半径の0.79倍ではなく、約0.77倍まで届きます。)
 
-62 guides, 4 shapes, 83 steps.
+62 guides, 4 shapes, 90 steps.
 
 ## Pair of embracing arrowheads · 抱き合わせ沢瀉 (`dakiawase-omodaka`)
 
@@ -862,7 +862,7 @@ Measured: The arch and two side notches follow the mirror axis of the upright fl
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, second row, fourth column from the right: 抱合せおもだか (右頁、二段目、右から四列目「抱合せおもだか」); public domain (保護期間満了); read 2026-11-26.
 
-74 guides, 2 shapes, 110 steps.
+74 guides, 2 shapes, 114 steps.
 
 ## Nagato arrowhead · 長門沢瀉 (`nagato-omodaka`)
 
@@ -874,7 +874,7 @@ Measured: The long leaf openings mirror each other and close near the foot of th
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, third row, second column from the right: 長門澤瀉 (右頁、三段目、右から二列目「長門澤瀉」); public domain (保護期間満了); read 2026-11-26.
 
-66 guides, 2 shapes, 99 steps.
+66 guides, 2 shapes, 101 steps.
 
 ## Three water plantains · 三つ沢瀉 (`mitsu-omodaka`)
 
@@ -886,7 +886,7 @@ Measured: The 三ッ沢瀉 of the 1892 crest book (frame 14, right page, row 4, 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, fourth row, fourth column counted from the right: 三ッ沢瀉 (three heads with sprays; measured, and drawn with compass and ruler) (右頁、四段目、右から四列目「三ッ沢瀉」（花の枝を添えた三枚の葉。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-115 guides, 18 shapes, 172 steps.
+115 guides, 18 shapes, 181 steps.
 
 ## Three standing water plantains · 三つ立ち沢瀉 (`mitsu-tachi-omodaka`)
 
@@ -898,7 +898,7 @@ Measured: The 三ッ立ちおもだか of the 1892 crest book (frame 14, left pa
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, left page, first row, first column counted from the right: 三ッ立ちおもだか (three heads on one stalk; measured, and drawn with compass and ruler) (左頁、一段目、右から一列目「三ッ立ちおもだか」（一本の茎に三枚の葉。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-65 guides, 14 shapes, 114 steps.
+65 guides, 14 shapes, 123 steps.
 
 ## Maple leaf · 紅葉 (`momiji`)
 
@@ -948,7 +948,7 @@ Measured: The upper foot is about 100 source pixels from the upper tip. The uppe
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, first row, fourth column from the right: 三ッ紅葉 (左頁、一段目、右から四列目「三ッ紅葉」); public domain (保護期間満了); read 2026-11-27.
 
-85 guides, 7 shapes, 104 steps.
+85 guides, 7 shapes, 123 steps.
 
 ## Maple bough in a thin ring · 楓枝丸 (`kaede-eda-maru`)
 
@@ -984,7 +984,7 @@ Measured: Frame 45 R1 C1 gives the two upright seven-lobed leaves and crossed st
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, right page, first row, first column from the right: ちがひもみぢ (右頁、一段目、右から一列目「ちがひもみぢ」); public domain (保護期間満了); read 2026-11-29.
 
-40 guides, 4 shapes, 66 steps.
+40 guides, 4 shapes, 81 steps.
 
 ## Three maple leaves on a trunk in a circle · 丸に三つ紅葉 (`maru-ni-mitsu-momiji`)
 
@@ -998,7 +998,7 @@ Measured: Read from its own cell at the NDL image service's full resolution, in 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, fourth row, third column from the right: 丸に三ッ紅葉 (左頁、四段目、右から三列目「丸に三ッ紅葉」); public domain (保護期間満了); read 2026-12-08.
 
-80 guides, 5 shapes, 99 steps.
+80 guides, 5 shapes, 103 steps.
 
 ## Tatsuta River maple · 立田川 (`tatsutagawa`)
 
@@ -1010,7 +1010,7 @@ Measured: The print spans about 310 pixels and rises 250. The tallest maple lobe
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, right page, second row, first column from the right: 立田川 (右頁、二段目、右から一列目「立田川」); public domain (保護期間満了); read 2026-11-26.
 
-100 guides, 2 shapes, 162 steps.
+100 guides, 2 shapes, 168 steps.
 
 ## Facing iris lozenge · 向かい杜若菱 (`mukai-kakitsubata-bishi`)
 
@@ -1072,7 +1072,7 @@ Measured: The single leaf is constructed from the period 梶の葉 on the same o
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, left page, first row, third column from the right: 三ッかぢのは (左頁、一段目、右から三列目「三ッかぢのは」); public domain (保護期間満了); read 2026-11-27.
 
-133 guides, 6 shapes, 152 steps.
+133 guides, 6 shapes, 158 steps.
 
 ## Paper-mulberry leaf in a circle · 丸に梶の葉 (`maru-ni-kaji-no-ha`)
 
@@ -1094,7 +1094,7 @@ Measured: The five lobes, crossing angle and broad curved midrib were measured f
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, left page, third row, third column from the right: 抱きかぢのは (左頁、三段目、右から三列目「抱きかぢのは」); public domain (保護期間満了); read 2026-11-27.
 
-181 guides, 4 shapes, 228 steps.
+181 guides, 4 shapes, 230 steps.
 
 ## Embracing paper-mulberry leaves in a circle · 丸に抱き梶の葉 (`maru-ni-daki-kaji-no-ha`)
 
@@ -1106,7 +1106,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: the motif is the package's 抱き梶の葉 (daki-kaji-no-ha), drawn from frame 17, left page, third row, third column from the right: 抱きかぢのは. In the plain drawing, the lower outside curves of the two leaves are farthest from the centre, at 87.84 page units. The motif is scaled by 75.7 / 87.84 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units. 75.7 is the package's ring clearance, the inner radius less 3.5 units of white, so in the variant the farthest points stand 75.7 from the centre, with 3.5 units of white between them and the ring's inner edge. (1892年の紋帳に、この紋そのものの図はありません。図柄は17コマ、左頁、三段目、右から三列目の「抱きかぢのは」から描いた、このパッケージの「抱き梶の葉」です。輪のない絵で中心からいちばん遠いのは二枚の葉の外側の下寄りの丸みで、その距離は図の単位で87.84です。図柄を75.7÷87.84倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2です。75.7は、このパッケージの輪のすき間で、輪の内側の半径から白の3.5を引いた値です。縮めた図柄のいちばん外は中心から75.7のところにあり、輪の内側との間に3.5の白いすき間が残ります。)
 
-182 guides, 5 shapes, 232 steps.
+182 guides, 5 shapes, 234 steps.
 
 ## Three paper-mulberry leaves in a thin ring · 細輪に三つ梶 (`hosowa-ni-mitsu-kaji`)
 
@@ -1118,7 +1118,7 @@ Measured: The circle, three leaf poses, straight central support and two curved 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, left page, fourth row, second column from the right: 細ワニ三ッかぢ (左頁、四段目、右から二列目「細ワニ三ッかぢ」); public domain (保護期間満了); read 2026-11-27.
 
-277 guides, 5 shapes, 308 steps.
+277 guides, 5 shapes, 316 steps.
 
 ## Hirado paper-mulberry leaf · 平戸梶 (`hirado-kaji`)
 
@@ -1130,7 +1130,7 @@ Note: Mirror halves from the print's right half. The foot is level. (紋帳の�
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, left page, first row, second column from the right: 平戸梶 (左頁、一段目、右から二列目「平戸梶」); public domain (保護期間満了); read 2026-12-08.
 
-135 guides, 3 shapes, 229 steps.
+135 guides, 3 shapes, 290 steps.
 
 ## Three oak leaves · 三つ柏 (`mitsu-gashiwa`)
 
@@ -1145,7 +1145,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 - Family use / 使用の記録 — Takahashi (Fujiwara, Toshihito line) · Nishimura (Seiwa Genji, Yoshiie line, Nitta branch) — Numata, Japanese Heraldry, frame 346 / 高橋（藤原氏利仁流）、西村（清和源氏義家流新田支流） — 沼田頼輔『日本紋章学』346コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/346))
 - Family use / 使用の記録 — Sugiyama (Fujiwara branch) · Takahashi (Tachibana clan) · Takeuchi (Watarai clan) · Murakami (Fujiwara branch) · Yoshida (Fujiwara branch) — Numata, Japanese Heraldry, frame 347 / 杉山（藤原支流）、高橋（橘氏）、竹内（度会氏）、村上（藤原支流）、吉田（藤原支流） — 沼田頼輔『日本紋章学』347コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/347))
 
-49 guides, 4 shapes, 73 steps.
+49 guides, 4 shapes, 112 steps.
 
 ## Three small-scaled oak leaves · いも柏 (`imo-kashiwa`)
 
@@ -1157,7 +1157,7 @@ Measured: The lobes stay close to the three stems, leaving wide open bays.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, first row, third column from the right: いもかしワ (左頁、一段目、右から三列目「いもかしワ」); public domain (保護期間満了); read 2026-11-26.
 
-32 guides, 4 shapes, 54 steps.
+32 guides, 4 shapes, 72 steps.
 
 ## Fine-line knotted oak leaves · 糸輪に結び柏 (`itowa-ni-musubi-gashiwa`)
 
@@ -1171,7 +1171,7 @@ Measured: The two arcs of each strand are scaled at 0.62 units per pixel. The th
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, third row, first column from the right: 糸にむすび柏 (右頁、三段目、右から一列目「糸にむすび柏」); public domain (保護期間満了); read 2026-12-09.
 
-7 guides, 3 shapes, 17 steps.
+7 guides, 3 shapes, 26 steps.
 
 ## Three pointed oak leaves · かぶ柏 (`kabu-gashiwa`)
 
@@ -1183,7 +1183,7 @@ Measured: The veins and unequal edge tips follow the same measured lobe in each 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, fourth row, second column from the right: かぶかしワ (右頁、四段目、右から二列目「かぶかしワ」); public domain (保護期間満了); read 2026-11-26.
 
-49 guides, 4 shapes, 61 steps.
+49 guides, 4 shapes, 91 steps.
 
 ## Three turning oak leaves · 柏巴 (`kashiwa-tomoe`)
 
@@ -1197,7 +1197,7 @@ Measured: The upper-right leaf is measured against the print, with the joint abo
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, third row, fourth column from the right: かしワともゑ (左頁、三段目、右から四列目「かしワともゑ」); public domain (保護期間満了); read 2026-12-09.
 
-78 guides, 4 shapes, 135 steps.
+78 guides, 4 shapes, 189 steps.
 
 ## Three spreading oak leaves in a circle · 丸に出三つ柏 (`maru-ni-demitsu-kashiwa`)
 
@@ -1211,7 +1211,7 @@ Measured: The band measures about 23 pixels across and the leaves reach about 14
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, first row, second column from the right: 丸ニ出三ッかしワ (右頁、一段目、右から二列目「丸ニ出三ッかしワ」); public domain (保護期間満了); read 2026-12-09.
 
-49 guides, 5 shapes, 77 steps.
+49 guides, 5 shapes, 113 steps.
 
 ## Knotted oak leaves · 結び柏 (`musubi-gashiwa`)
 
@@ -1225,7 +1225,7 @@ Measured: Frame 17 gives the scalloped edges and the crossing order. The measure
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, fourth row, first column from the right: ゆふむすびかしは (右頁、四段目、右から一列目「ゆふむすびかしは」); public domain (保護期間満了); read 2026-12-09.
 
-33 guides, 3 shapes, 66 steps.
+33 guides, 3 shapes, 81 steps.
 
 ## Trailing oak leaves · 蔓柏 (`tsuru-gashiwa`)
 
@@ -1239,7 +1239,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 - Family use / 使用の記録 — Yamamoto (Seiwa Genji, Yoshimitsu line) — Numata, Japanese Heraldry, frame 346 / 山本（清和源氏義光流） — 沼田頼輔『日本紋章学』346コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/346))
 
-53 guides, 7 shapes, 72 steps.
+53 guides, 7 shapes, 102 steps.
 
 ## Tosa oak leaves in a thread ring · 通用糸輪土佐柏 (`tsuyo-itowa-tosa-gashiwa`)
 
@@ -1253,7 +1253,7 @@ Measured: The printed ring, round joint, four paired side veins and pointed leav
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, first row, third column from the right: 通用糸ワ土佐かしワ (右頁、一段目、右から三列目「通用糸ワ土佐かしワ」); public domain (保護期間満了); read 2026-12-09.
 
-43 guides, 5 shapes, 70 steps.
+43 guides, 5 shapes, 100 steps.
 
 ## One oak leaf in a circle · 丸に一枚柏 (`maru-ni-ichimai-gashiwa`)
 
@@ -1265,7 +1265,7 @@ Measured: The 丸ニ一枚かしは of the 1892 crest book (frame 16, left page,
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, first row, fourth column counted from the right (the leftmost): 丸ニ一枚かしは (one leaf in a ring; measured, and drawn with compass and ruler) (左頁、一段目、右から四列目（いちばん左）「丸ニ一枚かしは」（輪に入った一枚の葉。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-57 guides, 3 shapes, 82 steps.
+57 guides, 3 shapes, 91 steps.
 
 ## Four trailing oak leaves · 四つ蔓柏 (`yotsu-tsuru-gashiwa`)
 
@@ -1279,7 +1279,7 @@ Measured: The four leaves, paired curls, central joint and the spaces between th
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, fourth row, third column from the right: 四ッ□るかしワ (左頁、四段目、右から三列目「四ッ□るかしワ」); public domain (保護期間満了); read 2026-12-09.
 
-66 guides, 5 shapes, 100 steps.
+66 guides, 5 shapes, 165 steps.
 
 ## Three oak leaves in a circle · 丸に三つ柏 (`maru-ni-mitsu-gashiwa`)
 
@@ -1291,7 +1291,7 @@ Measured: The three oak leaves of 三つ柏 (mitsu-gashiwa), measured from that 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, second row, first column from the right: 丸に三ッ柏 (the leaves are 三つ柏's, measured from frame 17, right page, third row, second column; drawn with compass and ruler) (右頁、二段目、右から一列目「丸に三ッ柏」（葉は同じ頁の三段目、右から二列目「三ッかしは」を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-06.
 
-50 guides, 5 shapes, 77 steps.
+50 guides, 5 shapes, 116 steps.
 
 ## Three oak leaves in a hexagon · 亀甲に三つ柏 (`kikko-ni-mitsu-gashiwa`)
 
@@ -1301,7 +1301,7 @@ A tortoise-shell hexagon, one corner up: a thick band, a narrow white line, a th
 
 Variant: No cell of its own in the 1892 crest book: frames 16, 17, 40 and 41 have no oak leaves in a tortoise shell. Its shell is the package's 亀甲に花菱 kikko-ni-hanabishi's, measured from frame 41, right page, second row, second column (亀甲); its three oak leaves are the package's 三つ柏 mitsu-gashiwa, measured from frame 17, right page, third row, second column (三ッかしは), unchanged but for their size, their tips at the flower's reach in that shell (44: chosen from 亀甲に花菱, not measured from the leaves). (1892年の紋帳に、この紋そのものの図はありません。16、17、40、41コマに、亀甲に柏を入れた図はありません。亀甲は、紋帳の「亀甲」（41コマ、右頁、二段目、右から二列目）から測った、このパッケージの「亀甲に花菱」の亀甲です。三枚の柏の葉は、紋帳の「三ッかしは」（17コマ、右頁、三段目、右から二列目）から測った、このパッケージの「三つ柏」です。大きさだけを変え、葉の先が、「亀甲に花菱」の左右の花びらの先と同じところまで届くようにしています。この44という数は、葉を測って出したものではなく、「亀甲に花菱」の花菱が届くところから決めたものです。)
 
-74 guides, 6 shapes, 104 steps.
+74 guides, 6 shapes, 143 steps.
 
 ## Three small-scaled oak leaves in a fine ring · 細輪にいも柏 (`hosowa-ni-imo-kashiwa`)
 
@@ -1313,7 +1313,7 @@ Measured: The same narrow lobes and long straight stems turn in thirds inside th
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, second row, third column from the right: 細ワニいもかしワ (左頁、二段目、右から三列目「細ワニいもかしワ」); public domain (保護期間満了); read 2026-11-26.
 
-33 guides, 5 shapes, 58 steps.
+33 guides, 5 shapes, 76 steps.
 
 ## Trailing oak leaves in a circle · 丸に蔓柏 (`maru-ni-tsuru-gashiwa`)
 
@@ -1325,7 +1325,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frame 17, where the book prints its oak leaves, has three oak leaves in a ring (丸に三ッ柏, right page, second row, first column) but not the vine oak in a ring. The motif is the package's 蔓柏 tsuru-gashiwa, measured from its cell, frame 17, right page, second row, second column from the right (蔓かしは), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The outer edge of one curl of each pair, the farthest part from the centre, meets the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の柏が並ぶ17コマには、輪に入った三枚の柏（「丸に三ッ柏」、右頁、二段目、右から一列目）はありますが、輪に入った蔓柏はありません。図柄は、紋帳の17コマ、右頁、二段目、右から二列目の「蔓かしは」から測った、このパッケージの「蔓柏」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。蔓の巻きの外の縁（中心からいちばん遠いところ）が、輪の内側の白に接しています。)
 
-55 guides, 8 shapes, 78 steps.
+55 guides, 8 shapes, 108 steps.
 
 ## Crossed oak leaves · 違い柏 (`chigai-gashiwa`)
 
@@ -1337,7 +1337,7 @@ Measured: The ちがひかしは of the 1892 crest book (frame 17, right page, r
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, second row, third column counted from the right: ちがひかしは (two leaves crossed; measured, and drawn with compass and ruler) (右頁、二段目、右から三列目「ちがひかしは」（交差した二枚の葉。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-99 guides, 4 shapes, 131 steps.
+99 guides, 4 shapes, 149 steps.
 
 ## Crossed oak leaves in a circle · 丸に違い柏 (`maru-ni-chigai-gashiwa`)
 
@@ -1349,7 +1349,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frame 17, where the book prints its oak leaves, has three oak leaves in a ring (丸に三ッ柏, right page, second row, first column) but not two crossed. The motif is the package's 違い柏 chigai-gashiwa, measured from its cell, frame 17, right page, second row, third column from the right (ちがひかしは), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The front leaf's tip, the farthest part from the centre, meets the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の柏が並ぶ17コマには、輪に入った三枚の柏（「丸に三ッ柏」、右頁、二段目、右から一列目）はありますが、輪に入った違い柏はありません。図柄は、紋帳の17コマ、右頁、二段目、右から三列目の「ちがひかしは」から測った、このパッケージの「違い柏」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。前の葉の先（中心からいちばん遠いところ）が、輪の内側の白に接しています。)
 
-100 guides, 5 shapes, 135 steps.
+100 guides, 5 shapes, 153 steps.
 
 ## Two deeply curved oak leaves · 中抱き柏 (`chudaki-gashiwa`)
 
@@ -1363,7 +1363,7 @@ Measured: The print's right blade is mirrored on the axis through the meeting ti
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, third row, third column from the right: 中抱かしワ (左頁、三段目、右から三列目「中抱かしワ」); public domain (保護期間満了); read 2026-12-09.
 
-60 guides, 4 shapes, 117 steps.
+60 guides, 4 shapes, 144 steps.
 
 ## Embracing oak leaves · 抱き柏 (`daki-gashiwa`)
 
@@ -1379,7 +1379,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 - Family use / 使用の記録 — Aoki (Fujiwara branch) — Numata, Japanese Heraldry, frame 347 / 青木（藤原支流） — 沼田頼輔『日本紋章学』347コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/347))
 - Family use / 使用の記録 — Tsuji — Japanese Heraldry (1926), frame 346 / 辻 — 『日本紋章学』（1926年）346コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/346))
 
-65 guides, 4 shapes, 103 steps.
+65 guides, 4 shapes, 128 steps.
 
 ## Embracing oak leaves in a circle · 丸に抱き柏 (`maru-ni-daki-gashiwa`)
 
@@ -1391,7 +1391,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frame 17, where the book prints its oak leaves, has one leaf and three leaves in a ring (丸に一枚かしは, frame 16, and 丸に三ッ柏, frame 17) but not two leaves embracing. The motif is the package's 抱き柏 daki-gashiwa, measured from its cell, frame 17, right page, first row, first column from the right (抱かしは), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). (1892年の紋帳に、この紋そのものの図はありません。紋帳の柏が並ぶ16コマと17コマには、輪に入った一枚の柏（「丸に一枚かしは」、16コマ）と三つ柏（「丸に三ッ柏」、17コマ）はありますが、輪に入った抱き柏はありません。図柄は、紋帳の17コマ、右頁、一段目、右から一列目の「抱かしは」から測った、このパッケージの「抱き柏」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。)
 
-66 guides, 5 shapes, 107 steps.
+66 guides, 5 shapes, 132 steps.
 
 ## Three notched oak leaves · 三つ葉柏 (`mitsuba-gashiwa`)
 
@@ -1403,7 +1403,7 @@ Measured: The printed three-leaf fan has a larger upright blade, pointed tips, s
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, fourth row, fourth column from the right: 三ッ葉かしは (左頁、四段目、右から四列目「三ッ葉かしは」); public domain (保護期間満了); read 2026-11-27.
 
-86 guides, 4 shapes, 112 steps.
+86 guides, 4 shapes, 117 steps.
 
 ## Three oak leaves, one upright · 三枚柏 (`sanmai-gashiwa`)
 
@@ -1415,7 +1415,7 @@ Note: The upright and side leaves are measured separately. The outer pair are ex
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, second row, fourth column from the right: 三枚かしは (左頁、二段目、右から四列目「三枚かしは」); public domain (保護期間満了); read 2026-12-08.
 
-91 guides, 3 shapes, 147 steps.
+91 guides, 3 shapes, 177 steps.
 
 ## Wood sorrel · 片喰 (`katabami`)
 
@@ -1581,7 +1581,7 @@ Measured: Frame 18: the notches between petals stand about four fifths out from 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, right page, second row, fourth column from the right: 唐花 (右頁、二段目、右から四列目「唐花」); public domain (保護期間満了); read 2026-11-25.
 
-16 guides, 6 shapes, 28 steps.
+16 guides, 6 shapes, 40 steps.
 
 ## Stylized sword arabesque flower · 剣唐花崩し (`ken-karahana-kuzushi`)
 
@@ -1605,7 +1605,7 @@ Measured: Frame 18: the labelled print is one flower with six scalloped petals. 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, third row, second column from the right: 六ッから花 (左頁、三段目、右から二列目「六ッから花」); public domain (保護期間満了); read 2026-11-25.
 
-17 guides, 7 shapes, 29 steps.
+17 guides, 7 shapes, 44 steps.
 
 ## Vine arabesque flower · 蔓唐花 (`tsuru-karahana`)
 
@@ -1617,7 +1617,7 @@ Measured: Frame 18, with the vines' reach as 100: the petals reach about 94, the
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, fourth row, first column from the right: つる唐花 (左頁、四段目、右から一列目「つる唐花」); public domain (保護期間満了); read 2026-11-28.
 
-41 guides, 11 shapes, 69 steps.
+41 guides, 11 shapes, 128 steps.
 
 ## Arabesque flower seen from the side · 横見唐花 (`yokomi-karahana`)
 
@@ -1629,7 +1629,7 @@ Measured: Frame 18, in the page's units from its middle: the upright petal's tip
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, second row, third column from the right: よこ見から花 (左頁、二段目、右から三列目「よこ見から花」); public domain (保護期間満了); read 2026-11-28.
 
-42 guides, 4 shapes, 73 steps.
+42 guides, 4 shapes, 81 steps.
 
 ## Arabesque flower with a floating figured border in a circle · 丸に唐花浮線綾 (`maru-ni-karahana-fusen-ryo`)
 
@@ -1641,7 +1641,7 @@ Measured: Frame 18: the ring is about 6 percent of the outer diameter and is dra
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, second row, first column from the right: 丸ニ唐花ふせんりやう (左頁、二段目、右から一列目「丸ニ唐花ふせんりやう」); public domain (保護期間満了); read 2026-11-28.
 
-75 guides, 12 shapes, 109 steps.
+75 guides, 12 shapes, 131 steps.
 
 ## Three clustered arabesque flowers · 三つ盛り唐花 (`mitsumori-karahana`)
 
@@ -1653,7 +1653,7 @@ Measured: Frame 18: three flowers in a compact triangular group, one above and t
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, first row, second column from the right: 三ッもりから花 (左頁、一段目、右から二列目「三ッもりから花」); public domain (保護期間満了); read 2026-11-25.
 
-92 guides, 3 shapes, 106 steps.
+92 guides, 3 shapes, 122 steps.
 
 ## Back of an arabesque flower · 裏唐花 (`ura-karahana`)
 
@@ -1667,7 +1667,7 @@ Measured: At the drawing's scale the outer rim measures about 175 across. The up
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, first row, third column from the right: うら唐花 (左頁、一段目、右から三列目「うら唐花」); public domain (保護期間満了); read 2026-12-08.
 
-48 guides, 1 shapes, 64 steps.
+48 guides, 1 shapes, 66 steps.
 
 ## Arabesque flower with a floating figured border · 唐花浮線綾 (`karahana-fusen-ryo`)
 
@@ -1679,7 +1679,7 @@ Measured: The five outer flowers meet the same circle and turn equally around th
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, first row, first column from the right: から花ふせんりやう (左頁、一段目、右から一列目「から花ふせんりやう」); public domain (保護期間満了); read 2026-11-26.
 
-64 guides, 7 shapes, 82 steps.
+64 guides, 7 shapes, 87 steps.
 
 ## Arabesque flower in a medium ring (chūwa) · 中輪に唐花 (`chuwa-ni-karahana`)
 
@@ -1691,7 +1691,7 @@ Measured: Frame 18: the cell below the sword flower shows one band. Its printed 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, right page, fourth row, fourth column from the right: 中わニから花 (右頁、四段目、右から四列目「中わニから花」); public domain (保護期間満了); read 2026-11-25.
 
-18 guides, 7 shapes, 34 steps.
+18 guides, 7 shapes, 46 steps.
 
 ## Six-petalled arabesque flower in a thread ring · 糸輪に六つ唐花 (`itowa-ni-mutsu-karahana`)
 
@@ -1703,7 +1703,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frame 18, where the book prints its arabesque flowers, has no six-petalled flower in a ring. The motif is the package's 六つ唐花 mutsu-karahana, measured from its cell, frame 18, left page, third row, second column from the right (六ッから花), unchanged but for its size, set in the package's thread ring with the package's white inside it, as the package's other thread-ringed crests set their motifs (糸輪に三つ矢 itowa-ni-mitsu-ya, 糸輪に菊菱): its farthest point at the white, 0.94 of the radius. (1892年の紋帳に、この紋そのものの図はありません。紋帳の唐花が並ぶ18コマに、輪に入った六つ唐花はありません。図柄は、紋帳の18コマ、左頁、三段目、右から二列目の「六ッから花」から測った、このパッケージの「六つ唐花」で、大きさだけを変えて、このパッケージの糸輪に、輪の内側の白を残して収めています。このパッケージのほかの糸輪の紋（「糸輪に三つ矢」「糸輪に菊菱」など）と同じように、いちばん遠いところが輪の内側の白に接し、半径の0.94倍まで届きます。)
 
-19 guides, 8 shapes, 35 steps.
+19 guides, 8 shapes, 50 steps.
 
 ## Three split arabesque flowers · 三つ割り唐花 (`mitsuwari-karahana`)
 
@@ -1715,7 +1715,7 @@ Measured: Frame 18, with the circle as 100: each heart is about 14 across its ra
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, second row, second column from the right: 三ッワリから花 (左頁、二段目、右から二列目「三ッワリから花」); public domain (保護期間満了); read 2026-11-28.
 
-26 guides, 3 shapes, 37 steps.
+26 guides, 3 shapes, 49 steps.
 
 ## Sword arabesque flower · 剣唐花 (`ken-karahana`)
 
@@ -1727,7 +1727,7 @@ Measured: Frame 18: five sword points alternate with five narrower scalloped pet
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, right page, third row, fourth column from the right: 剣から花 (右頁、三段目、右から四列目「剣から花」); public domain (保護期間満了); read 2026-11-25.
 
-22 guides, 11 shapes, 40 steps.
+22 guides, 11 shapes, 52 steps.
 
 ## Bellflower · 桔梗 (`kikyo`)
 
@@ -1741,7 +1741,7 @@ Variant: No cell of its own in the 1892 crest book: frames 40 and 41 draw no pla
 - Family use / 使用の記録 — Yokoyama (Ono clan) — Numata, Japanese Heraldry, frame 311 / 横山（小野氏） — 沼田頼輔『日本紋章学』311コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/311))
 - Family use / 使用の記録 — Oishi (Uda Genji, Sasaki junior branch) — Japanese Heraldry (1926), frame 310 / 大石（宇多源氏佐々木庶流） — 『日本紋章学』（1926年）310コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/310))
 
-19 guides, 6 shapes, 33 steps.
+19 guides, 6 shapes, 50 steps.
 
 ## Outlined reverse bellflower · 中陰裏桔梗 (`chukage-ura-kikyo`)
 
@@ -1801,7 +1801,7 @@ Measured: The printed heart is about 43 pixels across against about 151 from its
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, left page, fourth row, second column from the right: 蔓桔梗 (左頁、四段目、右から二列目「蔓桔梗」); public domain (保護期間満了); read 2026-11-26.
 
-30 guides, 11 shapes, 51 steps.
+30 guides, 11 shapes, 78 steps.
 
 ## Thin balloon flower · 痩せ桔梗 (`yase-kikyo`)
 
@@ -1825,7 +1825,7 @@ Measured: The ring spans approximately 306 pixels. Its two ruled boundaries are 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, right page, first row, fourth column from the right: 丸ニ一ッききやう (右頁、一段目、右から四列目「丸ニ一ッききやう」); public domain (保護期間満了); read 2026-11-26.
 
-64 guides, 4 shapes, 98 steps.
+64 guides, 4 shapes, 110 steps.
 
 ## Bellflower sprig · 桔梗の散る枝 (`kikyo-no-chiru-eda`)
 
@@ -1837,7 +1837,7 @@ Measured: The three open bellflowers, the two long-stalked buds and the three sh
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, left page, second row, third column from the right: 桔梗のちる枝 (左頁、二段目、右から三列目「桔梗のちる枝」); public domain (保護期間満了); read 2026-11-27.
 
-309 guides, 14 shapes, 493 steps.
+309 guides, 14 shapes, 512 steps.
 
 ## Three balloon flowers joined together · 三つ組合せ桔梗 (`mitsu-kumiawase-kikyo`)
 
@@ -1849,7 +1849,7 @@ Measured: The printed flower centres are around 101 pixels apart. The upright pe
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, right page, third row, third column from the right: 三ッ組合ききやう (右頁、三段目、右から三列目「三ッ組合ききやう」); public domain (保護期間満了); read 2026-11-26.
 
-26 guides, 3 shapes, 35 steps.
+26 guides, 3 shapes, 50 steps.
 
 ## Six knotted balloon flowers · 六つ結び桔梗 (`mutsu-musubi-kikyo`)
 
@@ -1861,7 +1861,7 @@ Measured: The cell spans about 271 by 310 pixels. A vertical band is about 21 pi
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, left page, fourth row, fourth column from the right: 六ッ結びききやう (左頁、四段目、右から四列目「六ッ結びききやう」); public domain (保護期間満了); read 2026-11-26.
 
-49 guides, 3 shapes, 58 steps.
+49 guides, 3 shapes, 64 steps.
 
 ## Flower balloon flower · 花桔梗 (`hana-kikyo`)
 
@@ -1873,7 +1873,7 @@ Measured: The print is approximately 310 pixels wide by 251 tall. The upright pe
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, left page, first row, third column from the right: 花ききやう (左頁、一段目、右から三列目「花ききやう」); public domain (保護期間満了); read 2026-11-26.
 
-71 guides, 2 shapes, 94 steps.
+71 guides, 2 shapes, 102 steps.
 
 ## Double balloon flower · 八重桔梗 (`yae-kikyo`)
 
@@ -1887,7 +1887,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 - Family use / 使用の記録 — Harada (Ōkura clan) — Numata, Japanese Heraldry, frame 311 / 原田（大蔵氏） — 沼田頼輔『日本紋章学』311コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/311))
 
-26 guides, 11 shapes, 44 steps.
+26 guides, 11 shapes, 61 steps.
 
 ## Bellflower in a circle · 丸に桔梗 (`maru-ni-kikyo`)
 
@@ -1897,7 +1897,7 @@ The bellflower inside a ring about a tenth of the diameter thick.
 
 Variant: No cell of its own in the 1892 crest book: frames 40 and 41 have no bellflower in a ring seen from the front: 41 R r1 c4 丸に一ッききやう is one bellflower seen from the side, and 40 R r2 c3 石持ききやう sits in a black disc. Its bellflower is the package's 桔梗 kikyo, whose nearest cell is 土岐ききやう (frame 40, right page, first row, fourth column), set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。40コマと41コマには、正面から見た桔梗を輪に入れた図がありません。41コマ、右頁、一段目、右から四列目の「丸に一ッききやう」は横から見た桔梗、40コマ、右頁、二段目、右から三列目の「石持ききやう」は黒い丸の中の桔梗です。桔梗はこのパッケージの「桔梗」と同じ形で、紋帳でいちばん近い図は「土岐ききやう」（40コマ、右頁、一段目、右から四列目）です。このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。)
 
-20 guides, 7 shapes, 37 steps.
+20 guides, 7 shapes, 54 steps.
 
 ## Double balloon flower in a circle · 丸に八重桔梗 (`maru-ni-yae-kikyo`)
 
@@ -1909,7 +1909,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frames 40 and 41, where the book prints its balloon flowers, have 八重ききやう (frame 40, right page, second row, fourth column) with no ring and one balloon flower seen from the side in a ring (丸に一ッききやう, frame 41, right page, first row, fourth column), but not the double flower in a ring. The motif is the package's 八重桔梗 yae-kikyo, measured from its cell, unchanged but for its size, in the package's medium ring (rule 6), the white inside the ring kept. The front petals' tips touch that white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の桔梗が並ぶ40・41コマには、輪のない「八重ききやう」（40コマ、右頁、二段目、右から四列目）と、横から見た桔梗を一つ輪に入れたもの（「丸に一ッききやう」、41コマ、右頁、一段目、右から四列目）はありますが、輪に入った八重桔梗はありません。図柄は、紋帳の「八重ききやう」から測った、このパッケージの「八重桔梗」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。手前の花びらの先が、輪の内側の白に接しています。)
 
-28 guides, 12 shapes, 50 steps.
+28 guides, 12 shapes, 67 steps.
 
 ## Balloon flower lozenge · 桔梗菱 (`kikyo-bishi`)
 
@@ -1921,7 +1921,7 @@ Measured: The printed lozenge spans about 304 pixels side to side and 236 from t
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, left page, third row, second column from the right: 桔梗ひし (左頁、三段目、右から二列目「桔梗ひし」); public domain (保護期間満了); read 2026-11-26.
 
-63 guides, 1 shapes, 76 steps.
+63 guides, 1 shapes, 96 steps.
 
 ## Sword balloon flower · 剣桔梗 (`ken-kikyo`)
 
@@ -1933,7 +1933,7 @@ Measured: Frame 40: the five blades stand halfway between the five petals. The b
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, right page, fourth row, fourth column from the right: 釼ききやう (右頁、四段目、右から四列目「釼ききやう」); public domain (保護期間満了); read 2026-11-25.
 
-23 guides, 11 shapes, 40 steps.
+23 guides, 11 shapes, 52 steps.
 
 ## Sword balloon flower in a circle · 丸に剣桔梗 (`maru-ni-ken-kikyo`)
 
@@ -1945,7 +1945,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: the motif is the package's 剣桔梗 (ken-kikyo), drawn from frame 40, right page, fourth row, fourth column from the right: 釼ききやう. In the plain drawing, the tips of the five petals are farthest from the centre, at 96 page units, the plain drawing's layout circle. The motif is scaled by 75.7 / 96 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units. 75.7 is the package's ring clearance, the inner radius less 3.5 units of white, so in the variant the farthest points stand 75.7 from the centre, with 3.5 units of white between them and the ring's inner edge. (1892年の紋帳に、この紋そのものの図はありません。図柄は40コマ、右頁、四段目、右から四列目の「釼ききやう」から描いた、このパッケージの「剣桔梗」です。輪のない絵で中心からいちばん遠いのは五枚の花びらの先で、その距離は図の単位で96（輪のない絵の割り付けの円）です。図柄を75.7÷96倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2です。75.7は、このパッケージの輪のすき間で、輪の内側の半径から白の3.5を引いた値です。縮めた図柄のいちばん外は中心から75.7のところにあり、輪の内側との間に3.5の白いすき間が残ります。)
 
-25 guides, 12 shapes, 46 steps.
+25 guides, 12 shapes, 58 steps.
 
 ## Balloon flower butterfly · 桔梗蝶 (`kikyo-cho`)
 
@@ -1957,7 +1957,7 @@ Measured: The wings span about 300 pixels. The crown rises about 87 above the he
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, left page, fourth row, first column from the right: ききやうてふ (左頁、四段目、右から一列目「ききやうてふ」); public domain (保護期間満了); read 2026-11-26.
 
-50 guides, 5 shapes, 84 steps.
+50 guides, 5 shapes, 92 steps.
 
 ## Bellflower on a black disc · 石持ち桔梗 (`kokumochi-kikyo`)
 
@@ -1969,7 +1969,7 @@ Measured: In the scan of the book's cell the disc is about 307 pixels across. It
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, right page, second row, third column from the right: 石持ききやう (右頁、二段目、右から三列目「石持ききやう」); public domain (保護期間満了); read 2026-11-26.
 
-55 guides, 2 shapes, 69 steps.
+55 guides, 2 shapes, 79 steps.
 
 ## Toki balloon flower · 土岐桔梗 (`toki-kikyo`)
 
@@ -1981,7 +1981,7 @@ Measured: Frame 40: the heart radius is about 0.15 of the tip reach. Petals are 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, right page, first row, fourth column from the right: 土岐ききやう (右頁、一段目、右から四列目「土岐ききやう」); public domain (保護期間満了); read 2026-11-25.
 
-20 guides, 6 shapes, 33 steps.
+20 guides, 6 shapes, 50 steps.
 
 ## Toki balloon flower in a circle · 丸に土岐桔梗 (`maru-ni-toki-kikyo`)
 
@@ -1993,7 +1993,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frames 40 and 41, where the book prints its bellflowers, have no Toki bellflower in a ring. 41 R r1 c4 丸に一ッききやう is one bellflower seen from the side, and 40 R r2 c3 石持ききやう sits in a black disc. The flower is the package's 土岐桔梗 toki-kikyo, measured from 土岐ききやう (frame 40, right page, first row, fourth column from the right), drawn by the same construction at a smaller reach and set in the package's medium ring with the package's white inside it (rule 6), its petal tips at 0.79 of the radius. (1892年の紋帳に、この紋そのものの図はありません。紋帳の桔梗が並ぶ40コマと41コマには、土岐桔梗を輪に入れた図がありません。41コマ、右頁、一段目、右から四列目の「丸に一ッききやう」は横から見た桔梗、40コマ、右頁、二段目、右から三列目の「石持ききやう」は黒い丸の中の桔梗です。花は、紋帳の「土岐ききやう」（40コマ、右頁、一段目、右から四列目）から測った、このパッケージの「土岐桔梗」です。同じ作図で大きさだけを小さくし、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。花びらの先は、中心から半径の0.79倍のところにあります。)
 
-22 guides, 7 shapes, 39 steps.
+22 guides, 7 shapes, 56 steps.
 
 ## Sixteen-petal chrysanthemum · 十六八重表菊 (`juroku-yae-giku`)
 
@@ -2017,7 +2017,7 @@ Measured: The flower’s spread, the circular rim and the three mirrored leaf st
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 39, right page, third row, second column from the right: 葉しききく (右頁、三段目、右から二列目「葉しききく」); public domain (保護期間満了); read 2026-11-27.
 
-239 guides, 39 shapes, 367 steps.
+239 guides, 39 shapes, 414 steps.
 
 ## Chrysanthemum branch round · 菊枝丸 (`kiku-eda-maru`)
 
@@ -2029,7 +2029,7 @@ Measured: The fan, leaves and branching joints were measured from the 1892 cell.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 39, right page, fourth row, fourth column from the right: きく枝丸 (右頁、四段目、右から四列目「きく枝丸」); public domain (保護期間満了); read 2026-11-27.
 
-252 guides, 10 shapes, 331 steps.
+252 guides, 10 shapes, 347 steps.
 
 ## Chrysanthemum round · 菊の丸 (`kiku-no-maru`)
 
@@ -2041,7 +2041,7 @@ Measured: The head, leaves, complete ring and right stalk were proportioned from
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, right page, first row, third column from the right: 菊の丸 (右頁、一段目、右から三列目「菊の丸」); public domain (保護期間満了); read 2026-11-27.
 
-214 guides, 7 shapes, 278 steps.
+214 guides, 7 shapes, 299 steps.
 
 ## Three split chrysanthemums in a circle · 丸に三つ割り菊 (`maru-ni-mitsu-wari-giku`)
 
@@ -2111,7 +2111,7 @@ Measured: Three visible rows of sixteen rounded petals share the same set of spo
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 39, left page, second row, second column from the right: 九重きく (左頁、二段目、右から二列目「九重きく」); public domain (保護期間満了); read 2026-11-26.
 
-22 guides, 17 shapes, 41 steps.
+22 guides, 17 shapes, 42 steps.
 
 ## Chrysanthemum in a circle · 丸に菊 (`maru-ni-kiku`)
 
@@ -2135,7 +2135,7 @@ Measured: The vertical axis runs between two of the sixteen petals. Fine radial 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 39, left page, second row, fourth column from the right: うらきく (左頁、二段目、右から四列目「うらきく」); public domain (保護期間満了); read 2026-11-26.
 
-63 guides, 17 shapes, 79 steps.
+63 guides, 17 shapes, 81 steps.
 
 ## Lozenge chrysanthemum from behind · 裏菊菱 (`ura-kiku-bishi`)
 
@@ -2147,7 +2147,7 @@ Measured: Two compass arcs come to a point at each petal tip. The longest petals
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, right page, fourth row, first column from the right: うらきくひし (右頁、四段目、右から一列目「うらきくひし」); public domain (保護期間満了); read 2026-11-26.
 
-38 guides, 17 shapes, 73 steps.
+38 guides, 17 shapes, 75 steps.
 
 ## Double chrysanthemum from behind · 八重裏菊 (`yae-uragiku`)
 
@@ -2201,7 +2201,7 @@ Measured: The six leaf tips, branch, oval seed head and spread of the petals wer
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, right page, first row, second column from the right: きくの枝 (右頁、一段目、右から二列目「きくの枝」); public domain (保護期間満了); read 2026-11-27.
 
-265 guides, 25 shapes, 305 steps.
+265 guides, 25 shapes, 357 steps.
 
 ## Kyoto chrysanthemum · 京菊 (`kyo-giku`)
 
@@ -2213,7 +2213,7 @@ Measured: The flower, closed upper pocket, four rim leaves and two small basal l
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 39, right page, first row, third column from the right: きやうきく (右頁、一段目、右から三列目「きやうきく」); public domain (保護期間満了); read 2026-11-27.
 
-200 guides, 34 shapes, 282 steps.
+200 guides, 34 shapes, 344 steps.
 
 ## Back-view chrysanthemum with three leaf sprays · 三つ葉裏本菊 (`mitsuba-ura-hon-giku`)
 
@@ -2225,7 +2225,7 @@ Measured: The drawing evens out the three sprays and makes the broad central fie
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 39, right page, third row, fourth column from the right: 三ッ葉うら本きく (右頁、三段目、右から四列目「三ッ葉うら本きく」); public domain (保護期間満了); read 2026-11-27.
 
-118 guides, 21 shapes, 148 steps.
+118 guides, 21 shapes, 214 steps.
 
 ## Chrysanthemum with leaves below · 下葉菊 (`shitaba-giku`)
 
@@ -2237,7 +2237,7 @@ Measured: The lower leaves, crossing feet and petal rows follow the 1892 drawing
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 39, left page, first row, second column from the right: 下葉きく (左頁、一段目、右から二列目「下葉きく」); public domain (保護期間満了); read 2026-11-27.
 
-188 guides, 6 shapes, 256 steps.
+188 guides, 6 shapes, 287 steps.
 
 ## Chrysanthemum wheel with leaves · 葉付き菊車 (`hatsuki-kiku-guruma`)
 
@@ -2249,7 +2249,7 @@ Measured: The radial fans are equalised and their ruled stems are straighter tha
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 39, left page, third row, first column from the right: 葉つききく車 (左頁、三段目、右から一列目「葉つききく車」); public domain (保護期間満了); read 2026-11-27.
 
-54 guides, 28 shapes, 82 steps.
+54 guides, 28 shapes, 107 steps.
 
 ## Three chrysanthemum lozenges · 三つ菊菱 (`mitsu-kiku-bishi`)
 
@@ -2273,7 +2273,7 @@ Measured: The leaf size and shapes of the fans and calyces were measured from th
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 39, right page, first row, fourth column from the right: 三ッ葉きく (右頁、一段目、右から四列目「三ッ葉きく」); public domain (保護期間満了); read 2026-11-27.
 
-167 guides, 7 shapes, 218 steps.
+167 guides, 7 shapes, 272 steps.
 
 ## Ōuchi chrysanthemum wheel · 大内菊車 (`ouchi-kiku-guruma`)
 
@@ -2285,7 +2285,7 @@ Measured: The heads and leaves repeat in three turns. The drawing makes their pr
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 39, right page, second row, second column from the right: 大内きく車 (右頁、二段目、右から二列目「大内きく車」); public domain (保護期間満了); read 2026-11-27.
 
-70 guides, 40 shapes, 102 steps.
+70 guides, 40 shapes, 127 steps.
 
 ## Sixteen-petal chrysanthemum in a circle · 丸に十六八重表菊 (`maru-ni-juroku-yae-giku`)
 
@@ -2337,7 +2337,7 @@ Measured: The flower rises higher on the right, where two rounded petals stand b
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, right page, fourth row, second column from the right: きく鶴 (右頁、四段目、右から二列目「きく鶴」); public domain (保護期間満了); read 2026-11-27.
 
-97 guides, 13 shapes, 164 steps.
+97 guides, 13 shapes, 190 steps.
 
 ## Chrysanthemum and bar · 菊一 (`kiku-ichi`)
 
@@ -2411,7 +2411,7 @@ Variant: No cell of its own in the 1892 crest book: the book prints the five-thr
 - Family use / 使用の記録 — Ozawa (Seiwa Genji, Matsudaira branch) · Narita — Japanese Heraldry (1926), frame 249 / 小沢（清和源氏松平支流）、成田 — 『日本紋章学』（1926年）249コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/249))
 - Family use / 使用の記録 — Ozaki — Japanese Heraldry (1926), frame 252 / 尾崎 — 『日本紋章学』（1926年）252コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/252))
 
-87 guides, 8 shapes, 130 steps.
+87 guides, 8 shapes, 154 steps.
 
 ## Paulownia cord knot · 総角桐 (`agemaki-kiri`)
 
@@ -2435,7 +2435,7 @@ Measured: The print has a round central joint and three solid scalloped leaf bor
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, right page, second row, fourth column from the right: 中かげ桐 (右頁、二段目、右から四列目「中かげ桐」); public domain (保護期間満了); read 2026-11-26.
 
-99 guides, 5 shapes, 149 steps.
+99 guides, 5 shapes, 161 steps.
 
 ## Mid-shadow serrated paulownia · 中陰鬼桐 (`chukage-oni-kiri`)
 
@@ -2447,7 +2447,7 @@ Measured: The toothed borders and the three white leaf interiors are visible in 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 39, right page, fourth row, first column from the right: 中陰おに桐 (右頁、四段目、右から一列目「中陰おに桐」); public domain (保護期間満了); read 2026-11-26.
 
-187 guides, 7 shapes, 209 steps.
+187 guides, 7 shapes, 221 steps.
 
 ## Serrated paulownia, five-three-five · 五三鬼桐 (`gosan-oni-kiri`)
 
@@ -2459,7 +2459,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, have the serrated paulownia plain only as the five-seven (五七おに桐), and as the five-three only in mid-shadow (中陰おに桐). Its leaves are the package's 五七鬼桐 goshichi-oni-kiri's, measured from frame 38, left page, second row, third column (五七おに桐), unchanged. Its spikes are that crest's serrated spikes with a tier fewer each: five florets on the middle one and three on each side one, as the book's 中陰おに桐 (frame 39, right page, fourth row, first column) has them; the middle spike is 五七鬼桐's side spike at the middle spike's size, and a side spike is the same spike with its lower tier left off, standing a little lower so that its foot is still under the side leaf. (1892年の紋帳に、この紋そのものの図はありません。紋帳の桐が並ぶ38コマと39コマで、鬼桐は、ふつうの形では五七（「五七おに桐」）しかなく、五三の花穂の鬼桐は中陰の形（「中陰おに桐」）だけです。葉は、紋帳の「五七おに桐」（38コマ、左頁、二段目、右から三列目）から測った、このパッケージの「五七鬼桐」の葉と同じです。花穂は、同じ紋のぎざぎざの花穂を一段ずつ減らしたもので、紋帳の「中陰おに桐」（39コマ、右頁、四段目、右から一列目）と同じく、中央に花を五つ、左右に三つずつつけます。中央の花穂は、五七鬼桐の左右の花穂を、中央の花穂と同じ大きさにしたものです。左右の花穂は、その花穂から下の一段を除き、根元が左右の葉の下に隠れるように、少し下げて立てたものです。)
 
-191 guides, 7 shapes, 223 steps.
+191 guides, 7 shapes, 252 steps.
 
 ## Paulownia, seven-five-seven · 五七桐 (`goshichi-no-kiri`)
 
@@ -2479,7 +2479,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 - Family use / 使用の記録 — Sakurai (Uda Genji) — Japanese Heraldry (1926), frame 251 / 桜井（宇多源氏） — 『日本紋章学』（1926年）251コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/251))
 - Family use / 使用の記録 — Matsumura · Katayama (Fujiwara) — Japanese Heraldry (1926), frame 252 / 松村、片山（藤原氏） — 『日本紋章学』（1926年）252コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/252))
 
-107 guides, 8 shapes, 148 steps.
+107 guides, 8 shapes, 172 steps.
 
 ## Serrated paulownia, five-seven-five · 五七鬼桐 (`goshichi-oni-kiri`)
 
@@ -2491,7 +2491,7 @@ Measured: The outline of the paper is sharply toothed through both the leaves an
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, second row, third column from the right: 五七おに桐 (左頁、二段目、右から三列目「五七おに桐」); public domain (保護期間満了); read 2026-11-26.
 
-187 guides, 7 shapes, 220 steps.
+187 guides, 7 shapes, 256 steps.
 
 ## Star-flowered paulownia · 花桐 (`hana-kiri`)
 
@@ -2503,7 +2503,7 @@ Measured: The long leaves taper to points and carry straight alternating veins. 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 39, right page, second row, first column from the right: 花きり (右頁、二段目、右から一列目「花きり」); public domain (保護期間満了); read 2026-11-26.
 
-268 guides, 7 shapes, 297 steps.
+268 guides, 7 shapes, 348 steps.
 
 ## Outlined paulownia, five-three-five · 陰五三桐 (`kage-gosan-no-kiri`)
 
@@ -2539,7 +2539,7 @@ Measured: The book shows two spreading upper wings, a small hanging lower wing a
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 39, right page, first row, first column from the right: きりてふ (右頁、一段目、右から一列目「きりてふ」); public domain (保護期間満了); read 2026-11-26.
 
-65 guides, 5 shapes, 105 steps.
+65 guides, 5 shapes, 107 steps.
 
 ## Kōrin-style Chinese paulownia · 光琳唐桐 (`korin-kara-kiri`)
 
@@ -2553,7 +2553,7 @@ Measured: From this cell, the three leaves, their holes and tails, and the branc
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, fourth row, fourth column from the right: こうりんどうきり (左頁、四段目、右から四列目「こうりんどうきり」); public domain (保護期間満了); read 2026-12-09.
 
-190 guides, 6 shapes, 285 steps.
+190 guides, 6 shapes, 292 steps.
 
 ## Korin paulownia · 光琳桐 (`korin-kiri`)
 
@@ -2565,7 +2565,7 @@ Measured: The print has three rounded hollow leaves, a round joint and simple ci
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, fourth row, second column from the right: こうりんきり (左頁、四段目、右から二列目「こうりんきり」); public domain (保護期間満了); read 2026-11-26.
 
-73 guides, 7 shapes, 113 steps.
+73 guides, 7 shapes, 115 steps.
 
 ## Mid-shadow paulownia in a circle · 丸に中陰桐 (`maru-ni-chukage-kiri`)
 
@@ -2577,7 +2577,7 @@ Measured: This cell adds three short white openings near the joint, compared wit
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 39, right page, third row, first column from the right: 丸ニ中かげきり (右頁、三段目、右から一列目「丸ニ中かげきり」); public domain (保護期間満了); read 2026-11-26.
 
-112 guides, 6 shapes, 168 steps.
+112 guides, 6 shapes, 183 steps.
 
 ## Spreading paulownia · 乱れ桐 (`midare-kiri`)
 
@@ -2591,7 +2591,7 @@ Measured: Read from this cell at 0.51 units per print pixel around (166, 158). T
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, right page, third row, fourth column from the right: 乱れきり (右頁、三段目、右から四列目「乱れきり」); public domain (保護期間満了); read 2026-12-09.
 
-244 guides, 4 shapes, 400 steps.
+244 guides, 4 shapes, 416 steps.
 
 ## Oribe paulownia · 織部桐 (`oribe-kiri`)
 
@@ -2603,7 +2603,7 @@ Measured: The top flowers and the paired florets have broader rounded outlines t
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, third row, second column from the right: 織部きり (左頁、三段目、右から二列目「織部きり」); public domain (保護期間満了); read 2026-11-26.
 
-164 guides, 7 shapes, 226 steps.
+164 guides, 7 shapes, 254 steps.
 
 ## Taikō paulownia · 太閤桐 (`taiko-kiri`)
 
@@ -2627,7 +2627,7 @@ Measured: The three large flowers sit directly over the leaves where the ordinar
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, first row, first column from the right: うづみきり (左頁、一段目、右から一列目「うづみきり」); public domain (保護期間満了); read 2026-11-26.
 
-104 guides, 10 shapes, 153 steps.
+104 guides, 10 shapes, 191 steps.
 
 ## Paulownia in a circle · 丸に五三桐 (`maru-ni-gosan-no-kiri`)
 
@@ -2641,7 +2641,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 - Family use / 使用の記録 — Kobayashi (Narusawa, Yamanashi) · Shimizu (Narusawa, Yamanashi) · Watanabe (Narusawa, Yamanashi) — Narusawa village history, p. 478 / 小林（山梨県鳴沢村）、清水（山梨県鳴沢村）、渡辺（山梨県鳴沢村） — 鳴沢村誌 478ページ ([Source / 出典](https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=18))
 
-89 guides, 9 shapes, 136 steps.
+89 guides, 9 shapes, 160 steps.
 
 ## Serrated paulownia, five-three-five, in a circle · 丸に五三鬼桐 (`maru-ni-gosan-oni-kiri`)
 
@@ -2653,7 +2653,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, ring only the plain five-three paulownia (丸に五三きり) and the mid-shadow one (丸ニ中かげきり), never a serrated one. It is the package's 五三鬼桐 gosan-oni-kiri, unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6), as the package's 丸に五三桐 is. Its leaves are the package's 五七鬼桐 goshichi-oni-kiri's, measured from frame 38, left page, second row, third column (五七おに桐), unchanged. Its spikes are that crest's serrated spikes with a tier fewer each: five florets on the middle one and three on each side one, as the book's 中陰おに桐 (frame 39, right page, fourth row, first column) has them; the middle spike is 五七鬼桐's side spike at the middle spike's size, and a side spike is the same spike with its lower tier left off, standing a little lower so that its foot is still under the side leaf. (1892年の紋帳に、この紋そのものの図はありません。紋帳の桐が並ぶ38コマと39コマで、輪に入っているのは、ふつうの五三桐（「丸に五三きり」）と中陰桐（「丸ニ中かげきり」）だけで、鬼桐はありません。このパッケージの「五三鬼桐」を、このパッケージの「丸に五三桐」と同じように、大きさだけを変え、このパッケージの中輪（ルール6）の中に、輪の内側の白を残して入れています。葉は、紋帳の「五七おに桐」（38コマ、左頁、二段目、右から三列目）から測った、このパッケージの「五七鬼桐」の葉と同じです。花穂は、同じ紋のぎざぎざの花穂を一段ずつ減らしたもので、紋帳の「中陰おに桐」（39コマ、右頁、四段目、右から一列目）と同じく、中央に花を五つ、左右に三つずつつけます。中央の花穂は、五七鬼桐の左右の花穂を、中央の花穂と同じ大きさにしたものです。左右の花穂は、その花穂から下の一段を除き、根元が左右の葉の下に隠れるように、少し下げて立てたものです。)
 
-192 guides, 8 shapes, 227 steps.
+192 guides, 8 shapes, 256 steps.
 
 ## Five-seven-five paulownia in a circle · 丸に五七桐 (`maru-ni-goshichi-no-kiri`)
 
@@ -2665,7 +2665,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, have the five-three paulownia in a ring (丸に五三きり, frame 38, left page, third row, the leftmost cell) but no five-seven paulownia in one. Its paulownia is the package's 五七桐 goshichi-no-kiri, measured from frame 38, right page, first row, the leftmost cell (五七きり), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6), as the package's 丸に五三桐 is. (1892年の紋帳に、この紋そのものの図はありません。紋帳の桐が並ぶ38コマと39コマには、輪に入った五三桐（「丸に五三きり」、38コマ、左頁、三段目、いちばん左）はありますが、輪に入った五七桐はありません。桐は、紋帳の「五七きり」（38コマ、右頁、一段目、いちばん左）から測った、このパッケージの「五七桐」です。このパッケージの「丸に五三桐」と同じように、大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。)
 
-109 guides, 9 shapes, 154 steps.
+109 guides, 9 shapes, 178 steps.
 
 ## Paulownia lozenge · 桐菱 (`kiri-bishi`)
 
@@ -2675,7 +2675,7 @@ Spread two veined leaves to the sides and point the third down. Three broad clus
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, fourth row, third column from the right: 桐びし (左頁、四段目、右から三列目「桐びし」); public domain (保護期間満了); read 2026-11-27.
 
-85 guides, 7 shapes, 140 steps.
+85 guides, 7 shapes, 173 steps.
 
 ## Facing paulownias in a lozenge · 向かい桐菱 (`mukai-kiri-bishi`)
 
@@ -2687,7 +2687,7 @@ Measured: The upper and lower sprays face inward, while their leaves lie along t
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, right page, fourth row, fourth column from the right: 向ひ桐びし (右頁、四段目、右から四列目「向ひ桐びし」); public domain (保護期間満了); read 2026-11-26.
 
-57 guides, 10 shapes, 97 steps.
+57 guides, 10 shapes, 135 steps.
 
 ## Split paulownia · 割り桐 (`wari-giri`)
 
@@ -2699,7 +2699,7 @@ Measured: Read from its own cell: the points were taken off the scan by machine 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, first row, third column from the right: わりきり (左頁、一段目、右から三列目「わりきり」); public domain (保護期間満了); read 2026-12-07.
 
-236 guides, 2 shapes, 332 steps.
+236 guides, 2 shapes, 480 steps.
 
 ## Serrated paulownia wheel · 桐車 (`kiri-guruma`)
 
@@ -2711,7 +2711,7 @@ Measured: The three broad leaves point outward. The printed stems rise between t
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, fourth row, first column from the right: きり車 (左頁、四段目、右から一列目「きり車」); public domain (保護期間満了); read 2026-11-26.
 
-191 guides, 7 shapes, 215 steps.
+191 guides, 7 shapes, 250 steps.
 
 ## Balancing-doll paulownia · 豆蔵桐 (`mamezo-kiri`)
 
@@ -2723,7 +2723,7 @@ Measured: Three hats and cloak-like forms replace the ordinary flower heads and 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, left page, fourth row, first column from the right: まめぞうきり (左頁、四段目、右から一列目「まめぞうきり」); public domain (保護期間満了); read 2026-11-26.
 
-55 guides, 9 shapes, 78 steps.
+55 guides, 9 shapes, 85 steps.
 
 ## Three serrated paulownias · 三つ鬼桐 (`mitsu-oni-kiri`)
 
@@ -2735,7 +2735,7 @@ Measured: Read from its own cell: the points were taken off the scan by machine 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, third row, third column from the right: 三ツ鬼桐 (左頁、三段目、右から三列目「三ツ鬼桐」); public domain (保護期間満了); read 2026-12-07.
 
-215 guides, 6 shapes, 270 steps.
+215 guides, 6 shapes, 297 steps.
 
 ## Three-part divided paulownia · 三つ割り桐 (`mitsu-wari-kiri`)
 
@@ -2747,7 +2747,7 @@ Measured: Three inward-facing spikes nearly meet in the middle. The visible curv
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, first row, fourth column from the right: 三ッワリきり (左頁、一段目、右から四列目「三ッワリきり」); public domain (保護期間満了); read 2026-11-26.
 
-87 guides, 7 shapes, 116 steps.
+87 guides, 7 shapes, 164 steps.
 
 ## Paulownia flower wheel · 花桐車 (`hana-kiri-guruma`)
 
@@ -2759,7 +2759,7 @@ Measured: The paper has six rounded leaves and no flower spikes. A round hub joi
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, third row, first column from the right: 花きりぐるま (左頁、三段目、右から一列目「花きりぐるま」); public domain (保護期間満了); read 2026-11-26.
 
-34 guides, 7 shapes, 55 steps.
+34 guides, 7 shapes, 118 steps.
 
 ## Paulownia wheel with inward flower spikes · 桐の花車 (`kiri-no-hana-guruma`)
 
@@ -2785,7 +2785,7 @@ Measured: The paper shows the white form reaching near the round field. The cent
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, left page, second row, second column from the right: こくもち五三きり (左頁、二段目、右から二列目「こくもち五三きり」); public domain (保護期間満了); read 2026-11-26.
 
-158 guides, 2 shapes, 205 steps.
+158 guides, 2 shapes, 232 steps.
 
 ## Five-seven-five paulownia cut out of a black disc · 石持ち地抜き五七桐 (`kokumochi-jinuki-goshichi-no-kiri`)
 
@@ -2797,7 +2797,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frames 38 and 39, where the book prints its paulownias, have the five-three paulownia cut out of a black disc (こくもち五三きり, frame 38, left page, second row, second column) but not the five-seven. Its paulownia is the package's 五七桐 goshichi-no-kiri, measured from frame 38, right page, first row, the leftmost cell (五七きり), unchanged but for its size, cut white out of a black disc as the こくもち五三きり cell's is: its leaves reach 0.94 of the disc's radius, near that cell's 0.95, and its veins and the thin lines between its pieces stay black. (1892年の紋帳に、この紋そのものの図はありません。紋帳の桐が並ぶ38コマと39コマには、黒い円から五三桐を白く抜いた図（「こくもち五三きり」、38コマ、左頁、二段目、右から二列目）はありますが、五七桐を抜いた図はありません。桐は、紋帳の「五七きり」（38コマ、右頁、一段目、いちばん左）から測った、このパッケージの「五七桐」で、大きさだけを変え、「こくもち五三きり」の図と同じように、黒い円から白く抜いています。葉は、円の半径の0.94倍まで届き（その図では0.95倍）、葉脈と、各部分の間の細い線は、黒のまま残ります。)
 
-168 guides, 2 shapes, 205 steps.
+168 guides, 2 shapes, 228 steps.
 
 ## Three-part gardenia · 三つ割り梔子 (`mitsuwari-kuchinashi`)
 
@@ -2833,7 +2833,7 @@ Measured: The six parts alternate around a common small centre, inside the print
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, left page, first row, fourth column from the right: 丸に三ッくちなし (左頁、一段目、右から四列目「丸に三ッくちなし」); public domain (保護期間満了); read 2026-11-26.
 
-36 guides, 8 shapes, 57 steps.
+36 guides, 8 shapes, 69 steps.
 
 ## Three walnuts · 三つ胡桃 (`mitsu-kurumi`)
 
@@ -2845,7 +2845,7 @@ Measured: Three lobed hulls alternate with three pointed leaves. A small round h
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, left page, row 4, third column from the right: 三ッくるみ (measured, and drawn with compass and ruler) (左頁、四段目、右から三列目「三ッくるみ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-75 guides, 10 shapes, 110 steps.
+75 guides, 10 shapes, 145 steps.
 
 ## Three spatterdocks · 三つ河骨 (`mitsu-kohone`)
 
@@ -2857,7 +2857,7 @@ Measured: Three broad leaves meet around a small heart in the print. The drawing
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, right page, first row, third column from the right: 三ッこうほね (右頁、一段目、右から三列目「三ッこうほね」); public domain (保護期間満了); read 2026-11-26.
 
-94 guides, 7 shapes, 122 steps.
+94 guides, 7 shapes, 172 steps.
 
 ## Five spatterdock leaves from behind · 五つ裏河骨 (`itsutsu-ura-kohone`)
 
@@ -2881,7 +2881,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: the motif is the package's 三つ河骨 (mitsu-kohone), drawn from frame 33, right page, first row, third column from the right: 三ッこうほね. In the plain drawing, the tips of the three leaves are farthest from the centre, at 95 page units. The motif is scaled by 75.7 / 95 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units. 75.7 is the package's ring clearance, the inner radius less 3.5 units of white, so in the variant the farthest points stand 75.7 from the centre, with 3.5 units of white between them and the ring's inner edge. (1892年の紋帳に、この紋そのものの図はありません。図柄は33コマ、右頁、一段目、右から三列目の「三ッこうほね」から描いた、このパッケージの「三つ河骨」です。輪のない絵で中心からいちばん遠いのは三枚の葉の先で、その距離は図の単位で95です。図柄を75.7÷95倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2です。75.7は、このパッケージの輪のすき間で、輪の内側の半径から白の3.5を引いた値です。縮めた図柄のいちばん外は中心から75.7のところにあり、輪の内側との間に3.5の白いすき間が残ります。)
 
-96 guides, 8 shapes, 128 steps.
+96 guides, 8 shapes, 178 steps.
 
 ## One spatterdock in a circle · 丸に一つ河骨 (`maru-ni-hitotsu-kohone`)
 
@@ -2893,7 +2893,7 @@ Measured: The printed leaf sits low inside the circle with its stem near the foo
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, right page, second row, fourth column from the right: 丸ニ一ッこうほね (右頁、二段目、右から四列目「丸ニ一ッこうほね」); public domain (保護期間満了); read 2026-11-26.
 
-86 guides, 3 shapes, 108 steps.
+86 guides, 3 shapes, 124 steps.
 
 ## Two vine spatterdocks · 二つ蔓河骨 (`futatsu-tsuru-kohone`)
 
@@ -2905,7 +2905,7 @@ Measured: The two leaves and four outer curls are clear in the print. The drawin
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, right page, second row, second column from the right: 二ッつる川骨 (右頁、二段目、右から二列目「二ッつる川骨」); public domain (保護期間満了); read 2026-11-26.
 
-100 guides, 17 shapes, 140 steps.
+100 guides, 17 shapes, 175 steps.
 
 ## Spatterdock lozenge · 河骨菱 (`kohone-bishi`)
 
@@ -2917,7 +2917,7 @@ Measured: The large side leaves have tied-looking feet nearby. An open, curved o
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, right page, first row, fourth column from the right: こうほねびし (右頁、一段目、右から四列目「こうほねびし」); public domain (保護期間満了); read 2026-11-26.
 
-105 guides, 8 shapes, 140 steps.
+105 guides, 8 shapes, 176 steps.
 
 ## Mountain cherry · 山桜 (`yamazakura`)
 
@@ -2929,7 +2929,7 @@ Measured: The 山さくら of the 1892 crest book, in a reach of 100 (the petals
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, right page, third row, third column from the right: 山さくら (右頁、三段目、右から三列目「山さくら」); public domain (保護期間満了); read 2026-12-06.
 
-109 guides, 2 shapes, 122 steps.
+109 guides, 2 shapes, 157 steps.
 
 ## Kara cherry blossom in middle shadow · 中陰唐桜 (`chu-kage-kara-zakura`)
 
@@ -2965,7 +2965,7 @@ Measured: The double petal outline has a uniform gap.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, right page, second row, third column from the right: 中かげうら櫻 (右頁、二段目、右から三列目「中かげうら櫻」); public domain (保護期間満了); read 2026-11-26.
 
-218 guides, 4 shapes, 241 steps.
+218 guides, 4 shapes, 242 steps.
 
 ## Edo cherry blossom · 江戸桜 (`edo-sakura`)
 
@@ -2977,7 +2977,7 @@ Measured: The five small loops are regularised around the edges. The print’s t
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, right page, fourth row, first column from the right: 江戸さくら (右頁、四段目、右から一列目「江戸さくら」); public domain (保護期間満了); read 2026-11-26.
 
-35 guides, 6 shapes, 53 steps.
+35 guides, 6 shapes, 71 steps.
 
 ## Cherry blossom with leaves beneath · 葉敷き桜 (`hashiki-sakura`)
 
@@ -2989,7 +2989,7 @@ Measured: The petal notch and breadth, leaf tips and round centre are measured f
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, right page, third row, fourth column from the right: 葉しきさくら (右頁、三段目、右から四列目「葉しきさくら」); public domain (保護期間満了); read 2026-11-27.
 
-28 guides, 11 shapes, 45 steps.
+28 guides, 11 shapes, 57 steps.
 
 ## Layered cherry blossom · 重ね桜 (`kasane-sakura`)
 
@@ -3001,7 +3001,7 @@ Measured: The second circle of petals turns halfway between the outer petals.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, right page, first row, fourth column from the right: かさねさくら (右頁、一段目、右から四列目「かさねさくら」); public domain (保護期間満了); read 2026-11-26.
 
-130 guides, 4 shapes, 156 steps.
+130 guides, 4 shapes, 166 steps.
 
 ## Half-open cherry on a branch · 中開き枝桜 (`naka-biraki-eda-zakura`)
 
@@ -3013,7 +3013,7 @@ Measured: The three broad petal outlines, twig fork and veined leaf are measured
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, left page, third row, first column from the right: 中ひらき枝さくら (左頁、三段目、右から一列目「中ひらき枝さくら」); public domain (保護期間満了); read 2026-11-27.
 
-106 guides, 2 shapes, 152 steps.
+106 guides, 2 shapes, 172 steps.
 
 ## Cherry blossom · 桜 (`sakura`)
 
@@ -3037,7 +3037,7 @@ Measured: The pointed notch, shoulder, branching seams and round centre are meas
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, left page, first row, first column from the right: 櫻井さくら (左頁、一段目、右から一列目「櫻井さくら」); public domain (保護期間満了); read 2026-11-27.
 
-24 guides, 6 shapes, 38 steps.
+24 guides, 6 shapes, 60 steps.
 
 ## Double cherry blossom · 八重桜 (`yae-sakura`)
 
@@ -3061,7 +3061,7 @@ Measured: The outer and inner ranks each contain five petals. The lower two rays
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, right page, second row, fourth column from the right: 八重うら櫻 (右頁、二段目、右から四列目「八重うら櫻」); public domain (保護期間満了); read 2026-11-27.
 
-88 guides, 13 shapes, 123 steps.
+88 guides, 13 shapes, 181 steps.
 
 ## Three split mountain cherry blossoms · 三つ割り山桜 (`mitsu-wari-yamazakura`)
 
@@ -3073,7 +3073,7 @@ Measured: The rim, five-lobed flower edges, rounded hearts and fan of thirteen r
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, right page, second row, second column from the right: 三ッワリ山ざくら (右頁、二段目、右から二列目「三ッワリ山ざくら」); public domain (保護期間満了); read 2026-11-27.
 
-55 guides, 3 shapes, 67 steps.
+55 guides, 3 shapes, 112 steps.
 
 ## Tied cherry sprigs · 束ね桜 (`tabane-zakura`)
 
@@ -3085,7 +3085,7 @@ Measured: Four blossom heads sit along two unequal sprays. Two long pointed leav
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, left page, fourth row, first column from the right: たばねさくら (左頁、四段目、右から一列目「たばねさくら」); public domain (保護期間満了); read 2026-11-27.
 
-675 guides, 73 shapes, 940 steps.
+675 guides, 73 shapes, 1030 steps.
 
 ## Mountain cherry in a circle · 丸に山桜 (`maru-ni-yamazakura`)
 
@@ -3097,7 +3097,7 @@ Measured: The flower is the 山桜 above, measured from its cell in frame 37 (ri
 
 Variant: No cell of its own in the 1892 crest book: frame 37 has no cherry in a ring. Its cherry is the package's 山桜 yamazakura, measured from its cell, frame 37, right page, third row, third column (山さくら), set in the package's medium ring (rule 6). (1892年の紋帳に、この紋そのものの図はありません。37コマに、輪に入った桜はありません。桜はこのパッケージの「山桜」で、紋帳の「山さくら」（37コマ、右頁、三段目、右から三列目）から測った形です。このパッケージの中輪（ルール6）に入れています。)
 
-110 guides, 3 shapes, 126 steps.
+110 guides, 3 shapes, 161 steps.
 
 ## Cherry blossom in a circle · 丸に桜 (`maru-ni-sakura`)
 
@@ -3133,7 +3133,7 @@ Measured: The fifteen stamens repeat in groups of three. The five shallow petal 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, right page, third row, second column from the right: 細川さくら (右頁、三段目、右から二列目「細川さくら」); public domain (保護期間満了); read 2026-11-26.
 
-23 guides, 6 shapes, 37 steps.
+23 guides, 6 shapes, 59 steps.
 
 ## Nine bamboo-grass leaves · 九枚笹 (`kumai-zasa`)
 
@@ -3164,7 +3164,7 @@ Measured: The three main blades fill the lower portion of the design. Two smalle
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, right page, first row, second column from the right: 三まいくまささ (右頁、一段目、右から二列目「三まいくまささ」); public domain (保護期間満了); read 2026-11-26.
 
-54 guides, 6 shapes, 74 steps.
+54 guides, 6 shapes, 86 steps.
 
 ## Bamboo-grass wheel · 笹車 (`sasa-guruma`)
 
@@ -3176,7 +3176,7 @@ Measured: Five blades and five forked twigs alternate. The leaf tips, twig ends 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, right page, second row, first column from the right: 笹くるま (右頁、二段目、右から一列目「笹くるま」); public domain (保護期間満了); read 2026-11-26.
 
-61 guides, 11 shapes, 84 steps.
+61 guides, 11 shapes, 93 steps.
 
 ## Six bamboo-grass leaves in a thread ring · 糸輪六枚笹 (`itowa-rokumai-zasa`)
 
@@ -3188,7 +3188,7 @@ Measured: The broad blades are rounded by the outer circle and taper toward the 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, right page, third row, first column from the right: 糸ワ六枚ささ (右頁、三段目、右から一列目「糸ワ六枚ささ」); public domain (保護期間満了); read 2026-11-26.
 
-12 guides, 7 shapes, 27 steps.
+12 guides, 7 shapes, 31 steps.
 
 ## Bold nine bamboo-grass leaves in a ring · 丸に太九枚笹 (`maru-ni-futo-kyumai-zasa`)
 
@@ -3224,7 +3224,7 @@ Measured: The middle blade points down, with two paired blades behind it. The sn
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, right page, first row, first column from the right: ゆきもちくまささ (右頁、一段目、右から一列目「ゆきもちくまささ」); public domain (保護期間満了); read 2026-11-26.
 
-90 guides, 7 shapes, 118 steps.
+90 guides, 7 shapes, 137 steps.
 
 ## Snow-laden root bamboo grass · 雪持ち根笹 (`yukimochi-ne-zasa`)
 
@@ -3236,7 +3236,7 @@ Measured: Several long leaves angle across the line of the root stalks. The cent
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, right page, fourth row, first column from the right: ゆきもち根さゝ (右頁、四段目、右から一列目「ゆきもち根さゝ」); public domain (保護期間満了); read 2026-11-26.
 
-81 guides, 7 shapes, 114 steps.
+81 guides, 7 shapes, 126 steps.
 
 ## Snow-laden root bamboo grass in a circle · 丸に雪持ち根笹 (`maru-ni-yukimochi-ne-zasa`)
 
@@ -3248,7 +3248,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: the motif is the package's 雪持ち根笹 (yukimochi-ne-zasa), drawn from frame 38, right page, fourth row, first column from the right: ゆきもち根さゝ. In the plain drawing, the two outer lobes of the snow cap are farthest from the centre, at 91.97 page units. The motif is scaled by 75.7 / 91.97 and set inside the package's standard medium ring (rule 6). The ring's outer and inner radii are 96 and 79.2 page units. 75.7 is the package's ring clearance, the inner radius less 3.5 units of white, so in the variant the farthest points stand 75.7 from the centre, with 3.5 units of white between them and the ring's inner edge. (1892年の紋帳に、この紋そのものの図はありません。図柄は38コマ、右頁、四段目、右から一列目の「ゆきもち根さゝ」から描いた、このパッケージの「雪持ち根笹」です。輪のない絵で中心からいちばん遠いのは雪の左右の端の丸みで、その距離は図の単位で91.97です。図柄を75.7÷91.97倍に縮め、このパッケージの標準の中輪（ルール6）に入れます。輪の外側の半径は96、内側は79.2です。75.7は、このパッケージの輪のすき間で、輪の内側の半径から白の3.5を引いた値です。縮めた図柄のいちばん外は中心から75.7のところにあり、輪の内側との間に3.5の白いすき間が残ります。)
 
-82 guides, 8 shapes, 118 steps.
+82 guides, 8 shapes, 130 steps.
 
 ## Tied bamboo-grass leaves · 結び笹 (`musubi-sasa`)
 
@@ -3260,7 +3260,7 @@ Measured: Two upright leaves and paired side branches meet on perpendicular axes
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, left page, fourth row, third column from the right: むすびささ (左頁、四段目、右から三列目「むすびささ」); public domain (保護期間満了); read 2026-11-26.
 
-12 guides, 7 shapes, 27 steps.
+12 guides, 7 shapes, 37 steps.
 
 ## Bamboo-grass lozenge · 笹菱 (`sasa-bishi`)
 
@@ -3272,7 +3272,7 @@ Measured: The horizontal span is wider than the vertical. Broad leaves meet near
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, left page, third row, fourth column from the right: さゝひし (左頁、三段目、右から四列目「さゝひし」); public domain (保護期間満了); read 2026-11-26.
 
-19 guides, 7 shapes, 32 steps.
+19 guides, 7 shapes, 37 steps.
 
 ## Stylized nine bamboo-grass leaves in a ring · 丸に九枚笹崩し (`maru-ni-kumai-zasa-kuzushi`)
 
@@ -3284,7 +3284,7 @@ Measured: The broad blades have distinct bases and a small central gap. Each has
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, left page, third row, third column from the right: 丸ニ九まいさゝくづし (左頁、三段目、右から三列目「丸ニ九まいさゝくづし」); public domain (保護期間満了); read 2026-11-26.
 
-15 guides, 10 shapes, 30 steps.
+15 guides, 10 shapes, 47 steps.
 
 ## Nine bamboo-grass leaves in a hexagon · 六角九枚笹 (`rokkaku-kumai-zasa`)
 
@@ -3296,7 +3296,7 @@ Measured: The hexagon has vertical sides. Three centre leaves point to corners, 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, right page, second row, second column from the right: 六角九枚ささ (右頁、二段目、右から二列目「六角九枚ささ」); public domain (保護期間満了); read 2026-11-26.
 
-22 guides, 10 shapes, 37 steps.
+22 guides, 10 shapes, 43 steps.
 
 ## Kamei bamboo grass · 亀井笹 (`kamei-zasa`)
 
@@ -3308,7 +3308,7 @@ Measured: Two fine circular rules surround the five-leaf canopy, smaller side sp
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, right page, third row, third column from the right: 龜井ささ (右頁、三段目、右から三列目「龜井ささ」); public domain (保護期間満了); read 2026-11-27.
 
-192 guides, 37 shapes, 261 steps.
+192 guides, 37 shapes, 297 steps.
 
 ## Yonezu bamboo grass · 米津笹 (`yonezu-zasa`)
 
@@ -3320,7 +3320,7 @@ Measured: The printed cell gives a rounded central blade with a width of 0.63 of
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, right page, fourth row, second column from the right: 米津ささ (右頁、四段目、右から二列目「米津ささ」); public domain (保護期間満了); read 2026-11-28.
 
-314 guides, 21 shapes, 414 steps.
+314 guides, 21 shapes, 479 steps.
 
 ## Embracing palms · 抱き棕櫚 (`daki-shuro`)
 
@@ -3346,7 +3346,7 @@ Measured: One tall and narrow crown with raised tips along its shoulders. The tr
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, left page, row 1, first column from the right: 丸ニ一本杉 (measured, and drawn with compass and ruler) (左頁、一段目、右から一列目「丸ニ一本杉」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-140 guides, 2 shapes, 178 steps.
+140 guides, 2 shapes, 206 steps.
 
 ## Cedar in a thin ring · 糸輪に杉 (`itowa-ni-sugi`)
 
@@ -3358,7 +3358,7 @@ Measured: The slender frame surrounds a wider cedar than in the preceding cell. 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, left page, row 2, first column from the right: 糸ワニ杉 (measured, and drawn with compass and ruler) (左頁、二段目、右から一列目「糸ワニ杉」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-140 guides, 2 shapes, 178 steps.
+140 guides, 2 shapes, 206 steps.
 
 ## Two cedars in a circle · 丸に二本杉 (`maru-ni-nihon-sugi`)
 
@@ -3370,7 +3370,7 @@ Measured: Two matching cedars have upright trunks in a horizontal pair. Their in
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, left page, row 3, first column from the right: 丸ニ二本杉 (measured, and drawn with compass and ruler) (左頁、三段目、右から一列目「丸ニ二本杉」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-139 guides, 3 shapes, 178 steps.
+139 guides, 3 shapes, 235 steps.
 
 ## Three cedars in a circle · 丸に三本杉 (`maru-ni-sanbon-sugi`)
 
@@ -3382,7 +3382,7 @@ Measured: Frame 45, in units where the ring's outer edge is 96 (about 159 pixels
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, left page, row 4, first column from the right: 丸に三本杉 (measured, and drawn with compass and ruler) (左頁、四段目、右から一列目「丸に三本杉」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-278 guides, 4 shapes, 354 steps.
+278 guides, 4 shapes, 439 steps.
 
 ## Embracing violets · 抱き菫 (`daki-sumire`)
 
@@ -3394,7 +3394,7 @@ Measured: Two violets lean into a near-circle. The upper tips meet over the pair
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, left page, row 4, second column from the right: だき菫, with すみれ as the side reading (measured, and drawn with compass and ruler) (左頁、四段目、右から二列目「だき菫」（「すみれ」の振り仮名）（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-60 guides, 4 shapes, 103 steps.
+60 guides, 4 shapes, 113 steps.
 
 ## China pink · 石竹 (`sekichiku`)
 
@@ -3406,7 +3406,7 @@ Measured: The printed bloom spans about 310 pixels, with a heart of about 45 pix
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, right page, third row, third column from the right: せきちく (右頁、三段目、右から三列目「せきちく」); public domain (保護期間満了); read 2026-11-26.
 
-38 guides, 6 shapes, 53 steps.
+38 guides, 6 shapes, 90 steps.
 
 ## Floating-line China pink · 浮線石竹 (`fusen-sekichiku`)
 
@@ -3418,7 +3418,7 @@ Measured: The printed curling tips sit in a long white opening above a low round
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, right page, first row, fourth column from the right: ふせん石竹 (右頁、一段目、右から四列目「ふせん石竹」); public domain (保護期間満了); read 2026-11-26.
 
-98 guides, 10 shapes, 155 steps.
+98 guides, 10 shapes, 174 steps.
 
 ## Three-part China pink · 三つ割り石竹 (`mitsu-wari-sekichiku`)
 
@@ -3430,7 +3430,7 @@ Measured: Three cropped hearts sit at the rim of the printed cell and their fans
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, right page, third row, fourth column from the right: 三ッワリ石竹 (右頁、三段目、右から四列目「三ッワリ石竹」); public domain (保護期間満了); read 2026-11-26.
 
-53 guides, 6 shapes, 70 steps.
+53 guides, 6 shapes, 94 steps.
 
 ## China pink in a circle · 丸に石竹 (`maru-ni-sekichiku`)
 
@@ -3442,7 +3442,7 @@ Measured: The source ring surrounds the same five-petal flower as the plain cell
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, right page, fourth row, third column from the right: 丸に石竹 (右頁、四段目、右から三列目「丸に石竹」); public domain (保護期間満了); read 2026-11-26.
 
-39 guides, 7 shapes, 57 steps.
+39 guides, 7 shapes, 94 steps.
 
 ## Peeping China pink · 覗き石竹 (`nozoki-sekichiku`)
 
@@ -3454,7 +3454,7 @@ Measured: The printed circle is about 310 pixels across. It holds the top of a b
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, right page, fourth row, fourth column from the right: のぞき石竹 (右頁、四段目、右から四列目「のぞき石竹」); public domain (保護期間満了); read 2026-11-26.
 
-66 guides, 3 shapes, 87 steps.
+66 guides, 3 shapes, 96 steps.
 
 ## Split daikon · 割り大根 (`wari-daikon`)
 
@@ -3468,7 +3468,7 @@ Measured: Frame 20, in crop pixels. The shoulder heights of 151 and 156 give an 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, third row, fourth column from the right: ワリだいこん (左頁、三段目、右から四列目「ワリだいこん」); public domain (保護期間満了); read 2026-12-09.
 
-480 guides, 3 shapes, 752 steps.
+480 guides, 3 shapes, 877 steps.
 
 ## Two bamboo stalks · 二本竹 (`nihon-take`)
 
@@ -3482,7 +3482,7 @@ Measured: Read from the cell, in print pixels: the ring is about 313 across and 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, left page, third row, second column from the right: 二本竹 (左頁、三段目、右から二列目「二本竹」); public domain (保護期間満了); read 2026-12-08.
 
-216 guides, 8 shapes, 309 steps.
+216 guides, 8 shapes, 330 steps.
 
 ## Tachibana orange · 橘 (`tachibana`)
 
@@ -3499,7 +3499,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 - Family use / 使用の記録 — Hamada (Seiwa Genji) — Japanese Heraldry (1926), frame 327 / 浜田（清和源氏） — 『日本紋章学』（1926年）327コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/327))
 - Family use / 使用の記録 — Tomita — Japanese Heraldry (1926), frame 328 / 富田 — 『日本紋章学』（1926年）328コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/328))
 
-73 guides, 8 shapes, 121 steps.
+73 guides, 8 shapes, 141 steps.
 
 ## Tachibana in a filled roundel · 石持ち橘 (`kokumochi-tachibana`)
 
@@ -3511,7 +3511,7 @@ Measured: The fruit occupies the upper middle of the roundel, with three pointed
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, right page, second row, fourth column from the right: 石持橘 (右頁、二段目、右から四列目「石持橘」); public domain (保護期間満了); read 2026-11-26.
 
-114 guides, 1 shapes, 165 steps.
+114 guides, 1 shapes, 170 steps.
 
 ## Kōrin tachibana · 光琳橘 (`korin-tachibana`)
 
@@ -3523,7 +3523,7 @@ Measured: The glossed right-page cell sets the fruit, the large forward leaf and
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, right page, fourth row, fourth column from the right: 光林橘 (右頁、四段目、右から四列目「光林橘」); public domain (保護期間満了); read 2026-11-26.
 
-104 guides, 7 shapes, 173 steps.
+104 guides, 7 shapes, 181 steps.
 
 ## Stylized tachibana · 橘崩し (`tachibana-kuzushi`)
 
@@ -3535,7 +3535,7 @@ Measured: The outer boughs in the print run from the top point nearly to the foo
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, third row, first column from the right: 橘くづし (左頁、三段目、右から一列目「橘くづし」); public domain (保護期間満了); read 2026-11-26.
 
-69 guides, 7 shapes, 119 steps.
+69 guides, 7 shapes, 130 steps.
 
 ## Double tachibana from the front · 八重向こう橘 (`yae-muko-tachibana`)
 
@@ -3561,7 +3561,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 - Family use / 使用の記録 — Taniguchi (the surname's recorded crests) — Takazawa, Surname-to-Crest Dictionary, Taniguchi, via the source index / 谷口（名字別の記録にある家紋） — 高澤等『苗字から引く家紋の事典』谷口の項（出典索引経由） ([Source / 出典](https://folklore2017.com/kamon/kamon2/0352.htm))
 
-64 guides, 9 shapes, 110 steps.
+64 guides, 9 shapes, 124 steps.
 
 ## Tachibana in a thin ring · 糸輪に橘 (`itowa-ni-tachibana`)
 
@@ -3573,7 +3573,7 @@ Measured: The upper and lower pairs of leaves reach close to the thin printed ci
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, right page, third row, fourth column from the right: 糸ワニたちばな (右頁、三段目、右から四列目「糸ワニたちばな」); public domain (保護期間満了); read 2026-11-26.
 
-73 guides, 8 shapes, 124 steps.
+73 guides, 8 shapes, 135 steps.
 
 ## Hikone tachibana · 彦根橘 (`hikone-tachibana`)
 
@@ -3587,7 +3587,7 @@ Measured: Read from its own cell at the NDL image service's full resolution, in 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, first row, fourth column from the right: 彦根橘 (左頁、一段目、右から四列目「彦根橘」); public domain (保護期間満了); read 2026-12-08.
 
-59 guides, 11 shapes, 104 steps.
+59 guides, 11 shapes, 124 steps.
 
 ## Front-facing tea fruit · 向こう茶の実 (`muko-cha-no-mi`)
 
@@ -3599,7 +3599,7 @@ Measured: The printed fruit is about 160 pixels across and sits over three leave
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, left page, second row, third column from the right: むかふ茶のみ (左頁、二段目、右から三列目「むかふ茶のみ」); public domain (保護期間満了); read 2026-11-26.
 
-26 guides, 5 shapes, 43 steps.
+26 guides, 5 shapes, 55 steps.
 
 ## One tea fruit · 一つ茶の実 (`hitotsu-cha-no-mi`)
 
@@ -3611,7 +3611,7 @@ Measured: The printed fruit is about 205 pixels wide. The leaves stretch to eith
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, left page, fourth row, second column from the right: 一ッ茶のみ (左頁、四段目、右から二列目「一ッ茶のみ」); public domain (保護期間満了); read 2026-11-26.
 
-84 guides, 5 shapes, 125 steps.
+84 guides, 5 shapes, 137 steps.
 
 ## Thin three tea fruits · 三つ痩せ茶の実 (`mitsu-yase-cha-no-mi`)
 
@@ -3623,7 +3623,7 @@ Measured: The three printed fruit heads stand apart on long stalks with one poin
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, left page, fourth row, fourth column from the right: 三ッやせ茶のみ (左頁、四段目、右から四列目「三ッやせ茶のみ」); public domain (保護期間満了); read 2026-11-26.
 
-79 guides, 13 shapes, 122 steps.
+79 guides, 13 shapes, 154 steps.
 
 ## Three tea fruits drawn together · 三つ寄せ茶の実 (`mitsu-yose-cha-no-mi`)
 
@@ -3635,7 +3635,7 @@ Measured: The labelled cell gives the compact hub, short stalks and three pairs 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, left page, fourth row, third column from the right: 三ッよせ茶のみ (左頁、四段目、右から三列目「三ッよせ茶のみ」); public domain (保護期間満了); read 2026-11-28.
 
-82 guides, 16 shapes, 121 steps.
+82 guides, 16 shapes, 164 steps.
 
 ## Five tea fruits · 五つ茶の実 (`itsutsu-cha-no-mi`)
 
@@ -3647,7 +3647,7 @@ Measured: The labelled cell supplies the round centre, alternating fruit heads a
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, right page, first row, first column from the right: 五ッ茶のみ (右頁、一段目、右から一列目「五ッ茶のみ」); public domain (保護期間満了); read 2026-11-28.
 
-91 guides, 21 shapes, 124 steps.
+91 guides, 21 shapes, 141 steps.
 
 ## One tea fruit in a thin ring · 糸輪に一つ茶の実 (`itowa-ni-hitotsu-cha-no-mi`)
 
@@ -3659,7 +3659,7 @@ Measured: The printed plant repeats the single stem and paired pointed leaves wi
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, left page, first row, third column from the right: 糸ワニ一ッ茶のみ (左頁、一段目、右から三列目「糸ワニ一ッ茶のみ」); public domain (保護期間満了); read 2026-11-26.
 
-85 guides, 6 shapes, 129 steps.
+85 guides, 6 shapes, 141 steps.
 
 ## One tea fruit in a circle · 丸に一つ茶の実 (`maru-ni-hitotsu-cha-no-mi`)
 
@@ -3671,7 +3671,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frame 12, where the book prints its tea fruits, has the one tea fruit in a thread ring (糸ワニ一ッ茶のみ, left page, first row, third column from the right) but not in a medium ring. The motif is the package's 一つ茶の実 hitotsu-cha-no-mi, measured from its cell, frame 12, left page, fourth row, second column from the right (一ッ茶のみ), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The fruit, which reaches 95 of the page's 96 from the centre, is scaled to 0.79 of the radius, so it meets the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の茶の実が並ぶ12コマには、糸輪に入った一つ茶の実（「糸ワニ一ッ茶のみ」、左頁、一段目、右から三列目）はありますが、中輪に入ったものはありません。図柄は、紋帳の12コマ、左頁、四段目、右から二列目の「一ッ茶のみ」から測った、このパッケージの「一つ茶の実」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。中心から、頁の96に対して95まで届く茶の実を、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。)
 
-86 guides, 6 shapes, 131 steps.
+86 guides, 6 shapes, 143 steps.
 
 ## Katamomi tea fruit in a thick ring · 太輪に片もみ茶の実 (`futowa-ni-katamomi-cha-no-mi`)
 
@@ -3695,7 +3695,7 @@ Measured: The labelled cell supplies the broad cups, outer stalks and four swept
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, left page, first row, fourth column from the right: 丸に向ひ茶のみ (左頁、一段目、右から四列目「丸に向ひ茶のみ」); public domain (保護期間満了); read 2026-11-28.
 
-46 guides, 11 shapes, 71 steps.
+46 guides, 11 shapes, 90 steps.
 
 ## Hexagonal tea fruit · 六角茶の実 (`rokkaku-cha-no-mi`)
 
@@ -3707,7 +3707,7 @@ Measured: The three fruit circles, stem spacing and broad curved leaves come fro
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 7, left page, fourth row, fourth column from the right: 六角ちやの実 (左頁、四段目、右から四列目「六角ちやの実」); public domain (保護期間満了); read 2026-11-27.
 
-35 guides, 13 shapes, 56 steps.
+35 guides, 13 shapes, 62 steps.
 
 ## Three sword tea fruits in a thread ring · 糸輪に三つ剣茶の実 (`itowa-ni-mitsu-ken-cha-no-mi`)
 
@@ -3719,7 +3719,7 @@ Measured: The labelled cell supplies the round hub, the broad blade shoulders an
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, left page, second row, fourth column from the right: 糸に三ッけん茶のみ (左頁、二段目、右から四列目「糸に三ッけん茶のみ」); public domain (保護期間満了); read 2026-11-28.
 
-71 guides, 14 shapes, 107 steps.
+71 guides, 14 shapes, 139 steps.
 
 ## One clove · 一つ丁子 (`hitotsu-choji`)
 
@@ -3745,7 +3745,7 @@ Measured: The two circles of the ring, the hub, the buds, the petals and the rea
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, right page, first row, fourth column from the right: 太ワニつる丁子 (右頁、一段目、右から四列目「太ワニつる丁子」); public domain (保護期間満了); read 2026-11-28.
 
-40 guides, 8 shapes, 68 steps.
+40 guides, 8 shapes, 89 steps.
 
 ## Three cloves · 三つ丁子 (`mitsu-choji`)
 
@@ -3877,7 +3877,7 @@ Measured: The book cell sets the bend and reach of the pointed bases and the thr
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, right page, third row, first column from the right: ちがひ丁子 (右頁、三段目、右から一列目「ちがひ丁子」); public domain (保護期間満了); read 2026-11-27.
 
-20 guides, 2 shapes, 37 steps.
+20 guides, 2 shapes, 48 steps.
 
 ## Crossed cloves in a ring · 丸に違い丁子 (`maru-ni-chigai-choji`)
 
@@ -3889,7 +3889,7 @@ Measured: The labelled cell gives the ring and the spacing of the clove pair. Th
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, right page, fourth row, first column from the right: 丸ニちがひ丁子 (右頁、四段目、右から一列目「丸ニちがひ丁子」); public domain (保護期間満了); read 2026-11-27.
 
-21 guides, 3 shapes, 41 steps.
+21 guides, 3 shapes, 52 steps.
 
 ## Clove and vine lozenge · 丁子蔓菱 (`choji-tsuru-bishi`)
 
@@ -3913,7 +3913,7 @@ Measured: The two circles of the ring, the three buds and their openings, and th
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, left page, second row, first column from the right: 太ワニ丁子きり (左頁、二段目、右から一列目「太ワニ丁子きり」); public domain (保護期間満了); read 2026-11-28.
 
-36 guides, 7 shapes, 62 steps.
+36 guides, 7 shapes, 75 steps.
 
 ## Three gathered cloves in a ring · 丸に三つ盛り丁子 (`maru-ni-mitsumori-choji`)
 
@@ -3925,7 +3925,7 @@ Measured: The ring, the three buds, the crossing of the two feet and the nine pe
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, right page, fourth row, third column from the right: 丸ニ三ッもり丁子 (右頁、四段目、右から三列目「丸ニ三ッもり丁子」); public domain (保護期間満了); read 2026-11-28.
 
-53 guides, 4 shapes, 83 steps.
+53 guides, 4 shapes, 97 steps.
 
 ## Clove wheel in a thread ring · 糸輪に丁子車 (`itowa-ni-choji-guruma`)
 
@@ -3949,7 +3949,7 @@ Measured: The outer circle, the two curved edges of the horn and the three petal
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, right page, second row, first column from the right: 左り一ッ丁子ともへ (右頁、二段目、右から一列目「左り一ッ丁子ともへ」); public domain (保護期間満了); read 2026-11-27.
 
-27 guides, 4 shapes, 53 steps.
+27 guides, 4 shapes, 61 steps.
 
 ## Left pair of clove commas · 左二つ丁子巴 (`hidari-futatsu-choji-tomoe`)
 
@@ -3961,7 +3961,7 @@ Measured: The outer circle, the two heads, the tail edges and the petal sizes ar
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, right page, third row, second column from the right: 左り二ッ丁子巴 (右頁、三段目、右から二列目「左り二ッ丁子巴」); public domain (保護期間満了); read 2026-11-28.
 
-22 guides, 7 shapes, 36 steps.
+22 guides, 7 shapes, 47 steps.
 
 ## Two joined cloves · 組合せ二つ丁子 (`kumiawase-futatsu-choji`)
 
@@ -3973,7 +3973,7 @@ Measured: The outer circle, the two heads, the tail edges and the size and place
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, right page, second row, second column from the right: 組合二ッちやうじ (右頁、二段目、右から二列目「組合二ッちやうじ」); public domain (保護期間満了); read 2026-11-28.
 
-61 guides, 7 shapes, 85 steps.
+61 guides, 7 shapes, 94 steps.
 
 ## Three cloves and swords · 剣に三つ丁子 (`ken-ni-mitsu-choji`)
 
@@ -3997,7 +3997,7 @@ Measured: The book's shorter heads leave room for the rounded petals. The three 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, right page, fourth row, second column from the right: 右三ッ丁子ともへ (右頁、四段目、右から二列目「右三ッ丁子ともへ」); public domain (保護期間満了); read 2026-11-27.
 
-22 guides, 6 shapes, 38 steps.
+22 guides, 6 shapes, 53 steps.
 
 ## Ivy · 蔦 (`tsuta`)
 
@@ -4052,7 +4052,7 @@ Measured: The two upper lobes and the two side lobes mirror each other about the
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, third row, first column from the right: 光林のつた (左頁、三段目、右から一列目「光林のつた」); public domain (保護期間満了); read 2026-11-26.
 
-20 guides, 2 shapes, 37 steps.
+20 guides, 2 shapes, 42 steps.
 
 ## Stylised ivy · 崩し蔦 (`kuzushi-tsuta`)
 
@@ -4078,7 +4078,7 @@ Measured: The cell gives the tips, angular bays, scalloped shoulders and fan of 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, second row, first column from the right: 鬼つた (左頁、二段目、右から一列目「鬼つた」); public domain (保護期間満了); read 2026-12-09.
 
-103 guides, 6 shapes, 166 steps.
+103 guides, 6 shapes, 174 steps.
 
 ## Large split ivy · 大割蔦 (`owari-tsuta`)
 
@@ -4104,7 +4104,7 @@ Measured: The shape, teeth, joint and veins were measured in this cell around (1
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, third row, second column from the right: 蔦びし (左頁、三段目、右から二列目「蔦びし」); public domain (保護期間満了); read 2026-12-09.
 
-118 guides, 6 shapes, 191 steps.
+118 guides, 6 shapes, 201 steps.
 
 ## Three ivy leaves with enclosing vines · 三つ蔓蔦 (`mitsu-tsuru-tsuta`)
 
@@ -4168,7 +4168,7 @@ Measured: The thin veins and crossed edge points share the dimensions of the mat
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, first row, third column from the right: 中ワおにつた (左頁、一段目、右から三列目「中ワおにつた」); public domain (保護期間満了); read 2026-11-26.
 
-121 guides, 2 shapes, 139 steps.
+121 guides, 2 shapes, 162 steps.
 
 ## Three curled ivy leaves in a thin ring · 中三つ蔓蔦 (`chu-mitsu-tsuru-tsuta`)
 
@@ -4182,7 +4182,7 @@ Measured: The cell gives the ring diameter of about 304 print pixels, its narrow
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, fourth row, second column from the right: 中三ッつる蔦 (左頁、四段目、右から二列目「中三ッつる蔦」); public domain (保護期間満了); read 2026-12-09.
 
-67 guides, 22 shapes, 126 steps.
+67 guides, 22 shapes, 140 steps.
 
 ## Three upright ivy leaves · 三つ盛り蔦 (`mitsumori-tsuta`)
 
@@ -4208,7 +4208,7 @@ Measured: The side lobes are wider and the centre smaller than in the plain leaf
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, fourth row, third column from the right: 藤堂蔦 (左頁、四段目、右から三列目「藤堂蔦」); public domain (保護期間満了); read 2026-11-26.
 
-93 guides, 1 shapes, 111 steps.
+93 guides, 1 shapes, 139 steps.
 
 ## Clematis · 鉄線 (`tessen`)
 
@@ -4220,7 +4220,7 @@ Measured: The 1892 crest book's てつせん (frame 34, left page, row 2, the le
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, left page, second row, fourth column from the right: てつせん (measured, and drawn with compass and ruler) (左頁、二段目、右から四列目「てつせん」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-05.
 
-82 guides, 1 shapes, 89 steps.
+82 guides, 1 shapes, 101 steps.
 
 ## Double clematis · 八重鉄線 (`yae-tessen`)
 
@@ -4244,7 +4244,7 @@ Measured: The spacing and ratios follow the printed alternation of pointed blade
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, left page, first row, fourth column from the right: 三ッたちてつせん (左頁、一段目、右から四列目「三ッたちてつせん」); public domain (保護期間満了); read 2026-11-26.
 
-16 guides, 7 shapes, 32 steps.
+16 guides, 7 shapes, 38 steps.
 
 ## Chrysanthemum clematis · 菊鉄線 (`kiku-tessen`)
 
@@ -4268,7 +4268,7 @@ Measured: The cell's three hand-drawn pods are uneven: their tails sweep about 7
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, left page, second row, third column from the right: 三ッたうがらし (左頁、二段目、右から三列目「三ッたうがらし」); public domain (保護期間満了); read 2026-11-28.
 
-32 guides, 8 shapes, 63 steps.
+32 guides, 8 shapes, 90 steps.
 
 ## Five chili peppers · 五つ唐辛子 (`itsutsu-togarashi`)
 
@@ -4280,7 +4280,7 @@ Measured: Measured in hundredths of the reach of the leaves' tips, the five pods
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, left page, third row, third column from the right: 五ッたうがらし (左頁、三段目、右から三列目「五ッたうがらし」); public domain (保護期間満了); read 2026-11-28.
 
-29 guides, 21 shapes, 47 steps.
+29 guides, 21 shapes, 89 steps.
 
 ## Pear cross-section · 梨の切り口 (`nashi-no-kiriguchi`)
 
@@ -4292,7 +4292,7 @@ Measured: The long lobes follow the cardinal axes, while the short lobes follow 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, first row, second column from the right: なしの切口 (右頁、一段目、右から二列目「なしの切口」); public domain (保護期間満了); read 2026-11-26.
 
-55 guides, 1 shapes, 66 steps.
+55 guides, 1 shapes, 74 steps.
 
 ## Pear blossom · 梨の花 (`nashi-no-hana`)
 
@@ -4318,7 +4318,7 @@ Measured: The same long and short lobes fit inside the separate printed ring.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, third row, first column from the right: 丸に梨の切口 (右頁、三段目、右から一列目「丸に梨の切口」); public domain (保護期間満了); read 2026-11-26.
 
-57 guides, 2 shapes, 72 steps.
+57 guides, 2 shapes, 80 steps.
 
 ## Cut eggplant · 茄子切り (`nasu-kiri`)
 
@@ -4332,7 +4332,7 @@ Measured: Frame 24, in crop pixels. The front fruit is about 110 pixels wide and
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, first row, fourth column from the right: なすびきり (右頁、一段目、右から四列目「なすびきり」); public domain (保護期間満了); read 2026-12-09.
 
-151 guides, 35 shapes, 219 steps.
+151 guides, 35 shapes, 260 steps.
 
 ## Pink · 撫子 (`nadeshiko`)
 
@@ -4344,7 +4344,7 @@ Measured: In the print the flower is about 300 pixels across, and the round cent
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, third row, second column from the right: なでしこ (右頁、三段目、右から二列目「なでしこ」); public domain (保護期間満了); read 2026-11-26.
 
-51 guides, 6 shapes, 69 steps.
+51 guides, 6 shapes, 106 steps.
 
 ## Edo pink · 江戸撫子 (`edo-nadeshiko`)
 
@@ -4356,7 +4356,7 @@ Measured: The printed Edo flower is about 300 pixels across, with a heart about 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, second row, third column from the right: 江戸なでしこ (右頁、二段目、右から三列目「江戸なでしこ」); public domain (保護期間満了); read 2026-11-26.
 
-51 guides, 6 shapes, 65 steps.
+51 guides, 6 shapes, 102 steps.
 
 ## Pink in a ring · 撫子の丸 (`nadeshiko-no-maru`)
 
@@ -4368,7 +4368,7 @@ Measured: Frame 24, in units where the ring's outer edge is 96 (about 158 pixels
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, first row, third column from the right: なでしこ丸 (右頁、一段目、右から三列目「なでしこ丸」); public domain (保護期間満了); read 2026-11-29.
 
-203 guides, 37 shapes, 286 steps.
+203 guides, 37 shapes, 294 steps.
 
 ## Pink in a circle · 丸に撫子 (`maru-ni-nadeshiko`)
 
@@ -4380,7 +4380,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frame 24, where the book prints its pinks, has the pink alone, the Edo pink, the pink split in three and a spray of pinks in a thin ring (なでしこ丸, right page, first row, third column from the right), but no single face-on pink in a ring. The ringed 丸に石竹 (frame 45, right page, fourth row, third column from the right) is a China pink, which the book names as another flower (the package's maru-ni-sekichiku). The flower is the package's 撫子 nadeshiko, measured from frame 24, right page, third row, second column from the right (なでしこ), drawn smaller, set in the package's medium ring with the package's white inside it (rule 6). Its petals, which reach 95 from the centre where the layout circle's radius is 96, are scaled to 0.79 of the radius, so they meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の撫子が並ぶ24コマには、撫子、江戸撫子、三つ割り撫子と、細い輪の中に撫子の枝を入れた図（「なでしこ丸」、右頁、一段目、右から三列目）はありますが、正面向きの撫子の花一つを輪に入れた図はありません。45コマ（右頁、四段目、右から三列目）の「丸に石竹」は輪に入った石竹で、紋帳では別の花として載っています（このパッケージの「丸に石竹」）。花は、紋帳の24コマ、右頁、三段目、右から二列目の「なでしこ」から測った、このパッケージの「撫子」です。小さくして、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。図の円の半径を96とすると、花びらは中心から95まで届きます。この花びらを、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。)
 
-53 guides, 7 shapes, 75 steps.
+53 guides, 7 shapes, 112 steps.
 
 ## Edo pink in a circle · 丸に江戸撫子 (`maru-ni-edo-nadeshiko`)
 
@@ -4392,7 +4392,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frame 24, where the book prints its pinks, has the Edo pink alone (江戸なでしこ, right page, second row, third column from the right) and rings only a spray of pinks with leaves, in a thin ring (なでしこ丸, right page, first row, third column from the right), not the Edo pink. The flower is the package's 江戸撫子 edo-nadeshiko, measured from that 江戸なでしこ cell, drawn smaller, set in the package's medium ring with the package's white inside it (rule 6). Its petals, which reach 95 from the centre where the layout circle's radius is 96, are scaled to 0.79 of the radius, so they meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の撫子が並ぶ24コマには、江戸撫子だけの図（「江戸なでしこ」、右頁、二段目、右から三列目）はありますが、輪に入っているのは、細い輪の中の、葉のついた撫子の枝（「なでしこ丸」、右頁、一段目、右から三列目）だけで、江戸撫子を輪に入れた図はありません。花は、紋帳の「江戸なでしこ」のコマから測った、このパッケージの「江戸撫子」です。小さくして、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。図の円の半径を96とすると、花びらは中心から95まで届きます。この花びらを、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。)
 
-53 guides, 7 shapes, 71 steps.
+53 guides, 7 shapes, 108 steps.
 
 ## Three nandina · 三つ南天 (`mitsu-nanten`)
 
@@ -4404,7 +4404,7 @@ Measured: Three narrow veined leaves alternate with compact berry clusters. All 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, left page, row 2, third column from the right: 三ッなんてん (measured, and drawn with compass and ruler) (左頁、二段目、右から三列目「三ッなんてん」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-28 guides, 7 shapes, 41 steps.
+28 guides, 7 shapes, 47 steps.
 
 ## Nandina branch in a ring · 枝丸南天 (`eda-maru-nanten`)
 
@@ -4416,7 +4416,7 @@ Measured: The ring joins, leaf poses and thirty-five berries in four bunches wer
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, second row, first column from the right: 枝丸南天 (右頁、二段目、右から一列目「枝丸南天」); public domain (保護期間満了); read 2026-11-27.
 
-353 guides, 74 shapes, 441 steps.
+353 guides, 74 shapes, 511 steps.
 
 ## Nandina spray · 枝南天 (`eda-nanten`)
 
@@ -4428,7 +4428,7 @@ Measured: The trunk, side stems, nine leaf placements and the extents of the thr
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, left page, fourth row, fourth column from the right: 枝なんてん (左頁、四段目、右から四列目「枝なんてん」); public domain (保護期間満了); read 2026-11-27.
 
-245 guides, 52 shapes, 298 steps.
+245 guides, 52 shapes, 330 steps.
 
 ## Embracing nandina · 抱き南天 (`daki-nanten`)
 
@@ -4440,7 +4440,7 @@ Measured: The crossed branches, leaf poses and thirteen berry positions on each 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, first row, first column from the right: だき南天 (右頁、一段目、右から一列目「だき南天」); public domain (保護期間満了); read 2026-11-27.
 
-284 guides, 90 shapes, 349 steps.
+284 guides, 90 shapes, 401 steps.
 
 ## Embracing banana leaves · 抱き芭蕉 (`daki-basho`)
 
@@ -4454,7 +4454,7 @@ Measured: Frame 8, crop pixels. The upper outer blocks carry eleven and ten ribs
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, right page, second row, second column from the right: たきはせを (右頁、二段目、右から二列目「たきはせを」); public domain (保護期間満了); read 2026-12-09.
 
-274 guides, 4 shapes, 338 steps.
+274 guides, 4 shapes, 339 steps.
 
 ## Five lotus pods · 五つ蓮華 (`itsutsu-renge`)
 
@@ -4466,7 +4466,7 @@ Measured: Five flared seed cups turn about a small round heart. Each has a broad
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, left page, row 1, fourth column from the right: 五ッれんげ (measured, and drawn with compass and ruler) (左頁、一段目、右から四列目「五ッれんげ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-81 guides, 17 shapes, 121 steps.
+81 guides, 17 shapes, 155 steps.
 
 ## Two holly leaves side by side in a circle · 丸に並び柊 (`maru-ni-narabi-hiiragi`)
 
@@ -4550,7 +4550,7 @@ Measured: The book's cell, in its pixels from the centre: each line between two 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, right page, first row, fourth column from the right: 六ッ瓢箪 (右頁、一段目、右から四列目「六ッ瓢箪」); public domain (保護期間満了); read 2026-11-28.
 
-7 guides, 6 shapes, 17 steps.
+7 guides, 6 shapes, 36 steps.
 
 ## Gourd in a circle · 丸に瓢箪 (`maru-ni-hyotan`)
 
@@ -4574,7 +4574,7 @@ Note: The curved stalks cross below the leaf. (葉の下で茎が交差します
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, right page, second row, fourth column from the right: だきひようたん (右頁、二段目、右から四列目「だきひようたん」); public domain (保護期間満了); read 2026-12-08.
 
-62 guides, 3 shapes, 96 steps.
+62 guides, 3 shapes, 103 steps.
 
 ## Tied gourds · 結び瓢箪 (`musubi-hyotan`)
 
@@ -4605,7 +4605,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 - Family use / 使用の記録 — Kataoka (Fujiwara) — Japanese Heraldry (1926), frame 279 / 片岡（藤原氏） — 『日本紋章学』（1926年）279コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/279))
 - Family use / 使用の記録 — Kubota (Seiwa Genji) — Japanese Heraldry (1926), frame 278 / 久保田（清和源氏） — 『日本紋章学』（1926年）278コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/278))
 
-114 guides, 3 shapes, 208 steps.
+114 guides, 3 shapes, 211 steps.
 
 ## Wisteria flower · 花藤 (`hana-fuji`)
 
@@ -4617,7 +4617,7 @@ Measured: The crown is one heart-shaped flower beneath the short upper stalk rat
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, second row, third column from the right: 花ふぢ (右頁、二段目、右から三列目「花ふぢ」); public domain (保護期間満了); read 2026-11-26.
 
-89 guides, 3 shapes, 175 steps.
+89 guides, 3 shapes, 178 steps.
 
 ## Hanging wisteria with scattered florets · 下がり散藤 (`sagari-bara-fuji`)
 
@@ -4631,7 +4631,7 @@ Measured: The cell gives the 113-pixel upright leaf and the individual flower st
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, third row, fourth column from the right: 下り□ふぢ (右頁、三段目、右から四列目「下り□ふぢ」); public domain (保護期間満了); read 2026-12-09.
 
-56 guides, 3 shapes, 100 steps.
+56 guides, 3 shapes, 106 steps.
 
 ## Shibata wisteria · 柴田藤 (`shibata-fuji`)
 
@@ -4645,7 +4645,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 - Family use / 使用の記録 — Shibata (Shibata houses. Branch unspecified) — Nippon Tabi Magazine, Shibata family history with Yasuto Fudaba / 柴田（柴田家の用例。系統は不明） — ニッポン旅マガジン「柴田さんのルーツを探せ！」（取材・編集協力 札場靖人） ([Source / 出典](https://tabi-mag.jp/roots-shibata/))
 
-96 guides, 3 shapes, 182 steps.
+96 guides, 3 shapes, 186 steps.
 
 ## Vine wisteria · 蔓藤 (`tsuru-fuji`)
 
@@ -4659,7 +4659,7 @@ Measured: The roughly 320 by 309 pixel cell sets the flower, leaf and tendril st
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, first row, third column from the right: 蔓ふぢ (右頁、一段目、右から三列目「蔓ふぢ」); public domain (保護期間満了); read 2026-12-09.
 
-167 guides, 3 shapes, 287 steps.
+167 guides, 3 shapes, 317 steps.
 
 ## Hanging wisteria in a circle · 丸に下がり藤 (`maru-ni-sagari-fuji`)
 
@@ -4669,7 +4669,7 @@ The hanging wisteria scaled to fill a ring about a tenth of the diameter thick, 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, fourth row, second column counted from the right: 下り藤 (右頁、四段目、右から二列目「下り藤」); public domain (保護期間満了); read 2026-11-24.
 
-116 guides, 4 shapes, 214 steps.
+116 guides, 4 shapes, 217 steps.
 
 ## One-hand wisteria · 片手藤 (`katate-fuji`)
 
@@ -4683,7 +4683,7 @@ Measured: The book supplies the stem and floret stations on a span about 314 pix
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, first row, fourth column from the right: か□て藤 (右頁、一段目、右から四列目「か□て藤」); public domain (保護期間満了); read 2026-12-09.
 
-227 guides, 2 shapes, 419 steps.
+227 guides, 2 shapes, 433 steps.
 
 ## Rising wisteria · 上がり藤 (`agari-fuji`)
 
@@ -4699,7 +4699,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 - Family use / 使用の記録 — Ando (Fujiwara, Hidesato line) · Ueno (Fujiwara branch) · Hasegawa (Fujiwara, Hidesato line) · Yamashita (Fujiwara branch) — Numata, Japanese Heraldry, frame 279 / 安藤（藤原氏秀郷流）、上野（藤原氏支流）、長谷川（藤原氏秀郷流）、山下（藤原氏支流） — 沼田頼輔『日本紋章学』279コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/279))
 - Family use / 使用の記録 — Tamura (Sakanoue clan) — Numata, Japanese Heraldry, frame 280 / 田村（坂上氏） — 沼田頼輔『日本紋章学』280コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/280))
 
-97 guides, 3 shapes, 185 steps.
+97 guides, 3 shapes, 188 steps.
 
 ## Rising wisteria in a circle · 丸に上がり藤 (`maru-ni-agari-fuji`)
 
@@ -4711,7 +4711,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: the motif is the package's 上がり藤 agari-fuji, measured from its cell, frame 32, right page, third row, third column from the right (上り藤), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). It is scaled as the package's 丸に下がり藤 maru-ni-sagari-fuji is, so the two read as a pair; it reaches about 0.75 of the radius rather than rule 6's 0.79. (1892年の紋帳に、この紋そのものの図はありません。図柄は、紋帳の32コマ、右頁、三段目、右から三列目の「上り藤」から測った、このパッケージの「上がり藤」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。このパッケージの「丸に下がり藤」と同じ割合で縮め、二つが対になって見えるようにしています。そのため、図柄はルール6の半径の0.79倍ではなく、約0.75倍まで届きます。)
 
-99 guides, 4 shapes, 191 steps.
+99 guides, 4 shapes, 194 steps.
 
 ## Wisteria flower lozenge · 藤花菱 (`fuji-hanabishi`)
 
@@ -4725,7 +4725,7 @@ Measured: The print spans about 313 by 271 pixels. The drawing sets the lozenge 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, first row, first column from the right: ふぢ花びし (左頁、一段目、右から一列目「ふぢ花びし」); public domain (保護期間満了); read 2026-12-09.
 
-27 guides, 2 shapes, 44 steps.
+27 guides, 2 shapes, 47 steps.
 
 ## Wisteria wreath · 藤の丸 (`fuji-no-maru`)
 
@@ -4752,7 +4752,7 @@ Measured: Each leaf crown and curved raceme repeats by a half turn. The inner en
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, fourth row, third column from the right: 二ッふぢ (右頁、四段目、右から三列目「二ッふぢ」); public domain (保護期間満了); read 2026-11-26.
 
-109 guides, 2 shapes, 202 steps.
+109 guides, 2 shapes, 211 steps.
 
 ## Two wisteria tomoe · 二つ藤巴 (`futatsu-fuji-domoe`)
 
@@ -4766,7 +4766,7 @@ Measured: The cell sets the round hub at about 44 pixels across, the span at abo
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, second row, fourth column from the right: 二ッふぢともゑ (右頁、二段目、右から四列目「二ッふぢともゑ」); public domain (保護期間満了); read 2026-12-09.
 
-105 guides, 3 shapes, 199 steps.
+105 guides, 3 shapes, 218 steps.
 
 ## Knotted wisteria · 結び藤 (`musubi-fuji`)
 
@@ -4778,7 +4778,7 @@ Measured: The printed racemes and the two central knots were measured from the 1
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, fourth row, fourth column from the right: むすびふぢ (右頁、四段目、右から四列目「むすびふぢ」); public domain (保護期間満了); read 2026-11-27.
 
-144 guides, 16 shapes, 214 steps.
+144 guides, 16 shapes, 248 steps.
 
 ## Eight wisteria sprays · 八つ藤 (`yatsu-fuji`)
 
@@ -4804,7 +4804,7 @@ Measured: The print has a ring about 329 pixels across with a band about four pi
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, first row, second column from the right: 安藤ふぢ (右頁、一段目、右から二列目「安藤ふぢ」); public domain (保護期間満了); read 2026-12-09.
 
-69 guides, 4 shapes, 136 steps.
+69 guides, 4 shapes, 140 steps.
 
 ## Naitō wisteria · 内藤藤 (`naito-fuji`)
 
@@ -4816,7 +4816,7 @@ Measured: The taller top leaf and rounder top shoulders distinguish this print f
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, right page, fourth row, first column from the right: 内藤ふぢ (右頁、四段目、右から一列目「内藤ふぢ」); public domain (保護期間満了); read 2026-11-26.
 
-123 guides, 3 shapes, 234 steps.
+123 guides, 3 shapes, 238 steps.
 
 ## Ōkubo wisteria · 大久保藤 (`okubo-fuji`)
 
@@ -4830,7 +4830,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 - Family use / 使用の記録 — Okubo — Odawara domain house, Odawara City excavated crest tiles / 大久保 — 小田原藩主家、小田原市の出土家紋瓦 ([Source / 出典](https://www.city.odawara.kanagawa.jp/global-image/Press/20130340-1.pdf#page=4))
 
-134 guides, 4 shapes, 242 steps.
+134 guides, 4 shapes, 245 steps.
 
 ## One-leaf peony · 一葉牡丹 (`ichiyo-botan`)
 
@@ -4842,7 +4842,7 @@ Measured: The printed crest is about 310 pixels across and 200 high. The low flo
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, left page, second row, first column from the right: 一葉ぼたん (左頁、二段目、右から一列目「一葉ぼたん」); public domain (保護期間満了); read 2026-11-26.
 
-165 guides, 12 shapes, 266 steps.
+165 guides, 12 shapes, 274 steps.
 
 ## Front-facing peony · 向こう牡丹 (`muko-botan`)
 
@@ -4854,7 +4854,7 @@ Measured: The alternating folds and central ribbed sections follow the printed f
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, right page, first row, fourth column from the right: むかふ牡丹 (右頁、一段目、右から四列目「むかふ牡丹」); public domain (保護期間満了); read 2026-11-26.
 
-175 guides, 7 shapes, 205 steps.
+175 guides, 7 shapes, 295 steps.
 
 ## Twisted peony · 捻じ牡丹 (`neji-botan`)
 
@@ -4866,7 +4866,7 @@ Measured: The printed flower spans about 300 pixels, with a small round heart an
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, right page, second row, fourth column from the right: 捻ぢぼたん (右頁、二段目、右から四列目「捻ぢぼたん」); public domain (保護期間満了); read 2026-11-26.
 
-40 guides, 6 shapes, 71 steps.
+40 guides, 6 shapes, 133 steps.
 
 ## Large split peony · 大割り牡丹 (`owari-botan`)
 
@@ -4890,7 +4890,7 @@ Measured: The printed head spans about 280 pixels. Four large ribbed sections an
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, left page, third row, second column from the right: うらぼたん (左頁、三段目、右から二列目「うらぼたん」); public domain (保護期間満了); read 2026-11-26.
 
-86 guides, 9 shapes, 123 steps.
+86 guides, 9 shapes, 169 steps.
 
 ## Mistletoe · 寄生木 (`hoya`)
 
@@ -4902,7 +4902,7 @@ Measured: Frame 10, in hundredths of a reach of about 152 pixels: the open middl
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, right page, third row, fourth column from the right: ほや (右頁、三段目、右から四列目「ほや」); public domain (保護期間満了); read 2026-11-29.
 
-52 guides, 16 shapes, 63 steps.
+52 guides, 16 shapes, 164 steps.
 
 ## Three vining makuwa melons · 三つ蔓真桑 (`mitsu-tsuru-makuwa`)
 
@@ -4914,7 +4914,7 @@ Measured: Three tapering melon fruits radiate from a small round hub. Four narro
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 28, right page, row 3, fourth column from the right: 三ッつるまくワ (measured, and drawn with compass and ruler) (右頁、三段目、右から四列目「三ッつるまくワ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-53 guides, 7 shapes, 82 steps.
+53 guides, 7 shapes, 100 steps.
 
 ## One pine · 一つ松 (`hitotsu-matsu`)
 
@@ -4938,7 +4938,7 @@ Note: The ring is thicker than in the print. (紋帳より太い輪です。)
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, left page, fourth row, second column from the right: 丸に三がい松 (左頁、四段目、右から二列目「丸に三がい松」); public domain (保護期間満了); read 2026-12-08.
 
-324 guides, 7 shapes, 433 steps.
+324 guides, 7 shapes, 506 steps.
 
 ## Three black pines · 三つ黒松 (`mitsu-kuromatsu`)
 
@@ -4974,7 +4974,7 @@ Measured: The book cell gives the cone widths, paired needle sweeps and continuo
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 31, right page, fourth row, first column from the right: 三ッ松葉まつかさ (右頁、四段目、右から一列目「三ッ松葉まつかさ」); public domain (保護期間満了); read 2026-11-27.
 
-54 guides, 8 shapes, 75 steps.
+54 guides, 8 shapes, 114 steps.
 
 ## Three divided black pines · 三つ割り黒松 (`mitsu-wari-kuro-matsu`)
 
@@ -5106,7 +5106,7 @@ Measured: Curved edges and two pairs of crossing tips separate this design from 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 31, right page, third row, fourth column from the right: 松葉ひし (右頁、三段目、右から四列目「松葉ひし」); public domain (保護期間満了); read 2026-11-26.
 
-19 guides, 6 shapes, 36 steps.
+19 guides, 6 shapes, 49 steps.
 
 ## Folded pine-needle lozenge · 折り松葉菱 (`ori-matsuba-bishi`)
 
@@ -5170,7 +5170,7 @@ Measured: Both flowers follow the same layout, reflected along with their stalks
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, right page, third row, third column from the right: 花抱めうが (右頁、三段目、右から三列目「花抱めうが」); public domain (保護期間満了); read 2026-11-26.
 
-41 guides, 2 shapes, 56 steps.
+41 guides, 2 shapes, 67 steps.
 
 ## Embracing myoga in a circle · 丸に抱き茗荷 (`maru-ni-daki-myoga`)
 
@@ -5217,7 +5217,7 @@ Measured: A solid disc carries five broad rounded openings near its edge. Each o
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 28, right page, row 3, second column from the right: 石持瓜 (measured, and drawn with compass and ruler) (右頁、三段目、右から二列目「石持瓜」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-83 guides, 12 shapes, 115 steps.
+83 guides, 12 shapes, 124 steps.
 
 ## Quince blossom of curled bands · 環木瓜 (`kan-mokko`)
 
@@ -5229,7 +5229,7 @@ Measured: Frame 44, with half the width as 96: the figure is about 152 tall. The
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, first row, second column from the right: くワん木瓜 (左頁、一段目、右から二列目「くワん木瓜」); public domain (保護期間満了); read 2026-11-28.
 
-35 guides, 9 shapes, 65 steps.
+35 guides, 9 shapes, 71 steps.
 
 ## Chinese quince blossom · 唐木瓜 (`kara-mokko`)
 
@@ -5331,7 +5331,7 @@ Measured: The print's tongues point roughly 358, 112 and 235 degrees clockwise f
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, third row, first column from the right: りやうの瓜 (右頁、三段目、右から一列目「りやうの瓜」); public domain (保護期間満了); read 2026-12-09.
 
-56 guides, 8 shapes, 103 steps.
+56 guides, 8 shapes, 142 steps.
 
 ## Twisted quince whirl in a circle · 丸に捻じ木瓜 (`maru-ni-neji-mokko`)
 
@@ -5359,7 +5359,7 @@ Measured: Measured the five outer arcs and their curling seams, the five bands a
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 28, right page, first row, third column from the right, 捻ぢ瓜 (右頁、一段目、右から三列目、捻ぢ瓜); public domain (保護期間満了); read 2026-12-09.
 
-30 guides, 16 shapes, 69 steps.
+30 guides, 16 shapes, 98 steps.
 
 ## Ōta quince · 太田木瓜 (`ota-mokko`)
 
@@ -5439,7 +5439,7 @@ Measured: Frame 44 gives the ring radii, the three exposed lobe arcs, the flower
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, left page, fourth row, first column from the right, 糸ワニのぞきもくかう (左頁、四段目、右から一列目、糸ワニのぞきもくかう); public domain (保護期間満了); read 2026-12-09.
 
-37 guides, 9 shapes, 75 steps.
+37 guides, 9 shapes, 80 steps.
 
 ## Three split quince blossoms · 三つ割り木瓜 (`mitsuwari-mokko`)
 
@@ -5475,7 +5475,7 @@ Measured: The feathers are measured from 違鷹 in frame 21 of the 1892 crest bo
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 28, right page, row 1, second column from the right: 瓜ニ違鷹 (measured, and drawn with compass and ruler) (右頁、一段目、右から二列目「瓜ニ違鷹」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-06.
 
-92 guides, 7 shapes, 114 steps.
+92 guides, 7 shapes, 140 steps.
 
 ## Sword melon · 剣瓜 (`ken-uri`)
 
@@ -5487,7 +5487,7 @@ Measured: Frame 28, with the sword points' reach as 100: each lobe opens about 2
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 28, right page, fourth row, first column from the right: けん瓜 (右頁、四段目、右から一列目「けん瓜」); public domain (保護期間満了); read 2026-11-28.
 
-81 guides, 12 shapes, 106 steps.
+81 guides, 12 shapes, 111 steps.
 
 ## Hotta quince blossom · 堀田木瓜 (`hotta-mokko`)
 
@@ -5511,7 +5511,7 @@ Measured: Frame 29, in hundredths of a reach of about 160 pixels: the petal edge
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, right page, second row, fourth column from the right: うら山吹 (右頁、二段目、右から四列目「うら山吹」); public domain (保護期間満了); read 2026-11-29.
 
-113 guides, 14 shapes, 125 steps.
+113 guides, 14 shapes, 131 steps.
 
 ## Flower kerria · 花山吹 (`hana-yamabuki`)
 
@@ -5523,7 +5523,7 @@ Measured: Frame 29, in hundredths of 150 pixels about the flower's heart; the dr
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, right page, second row, third column from the right: 花山吹 (右頁、二段目、右から三列目「花山吹」); public domain (保護期間満了); read 2026-11-29.
 
-120 guides, 34 shapes, 154 steps.
+120 guides, 34 shapes, 161 steps.
 
 ## Kerria in a ring · 山吹の丸 (`yamabuki-no-maru`)
 
@@ -5535,7 +5535,7 @@ Measured: Frame 29, in hundredths of the ring's radius of about 154 pixels, with
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, right page, first row, fourth column from the right: 山吹の丸 (右頁、一段目、右から四列目「山吹の丸」); public domain (保護期間満了); read 2026-11-29.
 
-172 guides, 46 shapes, 237 steps.
+172 guides, 46 shapes, 238 steps.
 
 ## Three kerria · 三つ山吹 (`mitsu-yamabuki`)
 
@@ -5559,7 +5559,7 @@ Measured: The nine lengths, tips and the continuous stem were measured from the 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, second row, fourth column from the right: 蘭のえだ (右頁、二段目、右から四列目「蘭のえだ」); public domain (保護期間満了); read 2026-11-27.
 
-178 guides, 10 shapes, 335 steps.
+178 guides, 10 shapes, 346 steps.
 
 ## Orchid round · 蘭の丸 (`ran-no-maru`)
 
@@ -5571,7 +5571,7 @@ Measured: The leaf poses, flowers, stem curls and the thin ring were measured fr
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, first row, first column from the right: 蘭の丸 (左頁、一段目、右から一列目「蘭の丸」); public domain (保護期間満了); read 2026-11-27.
 
-204 guides, 26 shapes, 340 steps.
+204 guides, 26 shapes, 387 steps.
 
 ## Bamboo grass and gentian · 笹竜胆 (`sasa-rindo`)
 
@@ -5583,7 +5583,7 @@ Measured: 伊呂波分新撰紋帳 (1892), NDL 780550, frame 13, right page, thi
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, right page, third row, first column counted from the right: 笹りんだう (measured, and drawn with compass and ruler) (右頁、三段目、右から一列目「笹りんだう」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-05.
 
-80 guides, 9 shapes, 113 steps.
+80 guides, 9 shapes, 137 steps.
 
 ## Gentian in seven treasures · 七宝竜胆 (`shippo-rindo`)
 
@@ -5595,7 +5595,7 @@ Measured: The outer circle is about 301 pixels across and the four border flower
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, right page, fourth row, second column from the right: 七宝りんだう (右頁、四段目、右から二列目「七宝りんだう」); public domain (保護期間満了); read 2026-11-26.
 
-72 guides, 14 shapes, 103 steps.
+72 guides, 14 shapes, 118 steps.
 
 ## Bamboo grass and gentian in a circle · 丸に笹竜胆 (`maru-ni-sasa-rindo`)
 
@@ -5610,7 +5610,7 @@ Variant: No cell of its own in the 1892 crest book: frame 13, where the book pri
 - Family use / 使用の記録 — Taniguchi (the surname's recorded crests) — Takazawa, Surname-to-Crest Dictionary, Taniguchi, via the source index / 谷口（名字別の記録にある家紋） — 高澤等『苗字から引く家紋の事典』谷口の項（出典索引経由） ([Source / 出典](https://folklore2017.com/kamon/kamon2/0352.htm))
 - Family use / 使用の記録 — Ishikawa (Narusawa, Yamanashi) — Narusawa village history, p. 478 / 石川（山梨県鳴沢村） — 鳴沢村誌 478ページ ([Source / 出典](https://www.vill.narusawa.yamanashi.jp/material/files/group/8/myouji-kamon-yagou.pdf#page=18))
 
-81 guides, 10 shapes, 117 steps.
+81 guides, 10 shapes, 141 steps.
 
 ## Gentian lozenge · 竜胆菱 (`rindo-bishi`)
 
@@ -5622,7 +5622,7 @@ Measured: The print spans about 306 pixels by 245. Each flower is about 80 pixel
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, right page, first row, fourth column from the right: りんだうびし (右頁、一段目、右から四列目「りんだうびし」); public domain (保護期間満了); read 2026-11-26.
 
-58 guides, 7 shapes, 78 steps.
+58 guides, 7 shapes, 94 steps.
 
 ## Two gentians in a circle · 丸に二つ竜胆 (`maru-ni-futatsu-rindo`)
 
@@ -5634,7 +5634,7 @@ Measured: The printed ring is about 300 pixels in diameter. Each flower spans ro
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, right page, third row, second column from the right: 丸に二ッりんだう (右頁、三段目、右から二列目「丸に二ッりんだう」); public domain (保護期間満了); read 2026-11-26.
 
-52 guides, 8 shapes, 76 steps.
+52 guides, 8 shapes, 90 steps.
 
 ## Three-part gentian in a thread ring · 糸輪に三つ割り竜胆 (`itowa-ni-mitsu-wari-rindo`)
 
@@ -5646,7 +5646,7 @@ Measured: The cell's ring spans about 302 pixels. The upper flower is about 120 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, right page, first row, second column from the right: 糸ワニ三ッ割りんだう (右頁、一段目、右から二列目「糸ワニ三ッ割りんだう」); public domain (保護期間満了); read 2026-11-26.
 
-39 guides, 13 shapes, 57 steps.
+39 guides, 13 shapes, 80 steps.
 
 ## Three-leaf gentian · 三つ葉竜胆 (`mitsuba-rindo`)
 
@@ -5658,7 +5658,7 @@ Measured: The printed crest has an upper flower and an upright leaf below. The h
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, right page, fourth row, first column from the right: 三ッ葉りんだう (右頁、四段目、右から一列目「三ッ葉りんだう」); public domain (保護期間満了); read 2026-11-26.
 
-50 guides, 10 shapes, 73 steps.
+50 guides, 10 shapes, 93 steps.
 
 ## Four gentians in a thread ring · 糸輪に四つ竜胆 (`itowa-ni-yotsu-rindo`)
 
@@ -5670,7 +5670,7 @@ Measured: The printed ring spans about 300 pixels. Side leaves run about 134 pix
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, right page, fourth row, third column from the right: 糸ワニ四ッりんだう (右頁、四段目、右から三列目「糸ワニ四ッりんだう」); public domain (保護期間満了); read 2026-11-26.
 
-57 guides, 14 shapes, 91 steps.
+57 guides, 14 shapes, 120 steps.
 
 ## Morning-glory gentian · 朝顔竜胆 (`asagao-rindo`)
 
@@ -5682,7 +5682,7 @@ Measured: The crest is about 307 pixels wide over the external points. The rim i
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, right page, fourth row, fourth column from the right: あさがほりんだう (右頁、四段目、右から四列目「あさがほりんだう」); public domain (保護期間満了); read 2026-11-26.
 
-322 guides, 11 shapes, 352 steps.
+322 guides, 11 shapes, 432 steps.
 
 ## Three upright bracken fronds · 三つ立ち蕨 (`mitsu-tachi-warabi`)
 
@@ -5744,7 +5744,7 @@ Measured: 伊呂波分新撰紋帳 (1892), NDL 780550, frame 25, left page, seco
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, left page, second row, first column from the right: 真向うさぎ (左頁、二段目、右から一列目「真向うさぎ」); public domain (保護期間満了); read 2026-11-29.
 
-105 guides, 1 shapes, 136 steps.
+105 guides, 1 shapes, 161 steps.
 
 ## Three rabbits · 三つ兎 (`mitsu-usagi`)
 
@@ -5770,7 +5770,7 @@ Measured: Frame 43, in crop pixels. The outer feeler sweeps about a centre at (1
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, third row, first column from the right: 伊勢えび (右頁、三段目、右から一列目「伊勢えび」); public domain (保護期間満了); read 2026-12-09.
 
-403 guides, 23 shapes, 601 steps.
+403 guides, 23 shapes, 621 steps.
 
 ## Three clams · 三つ蛤 (`mitsu-hamaguri`)
 
@@ -5782,7 +5782,7 @@ Measured: The three shells share a hinge near the middle. The open edge is on th
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 7, left page, third row, third column from the right: 三ッ蛤 (左頁、三段目、右から三列目「三ッ蛤」); public domain (保護期間満了); read 2026-11-26.
 
-32 guides, 3 shapes, 56 steps.
+32 guides, 3 shapes, 77 steps.
 
 ## Two clams in a circle · 丸に二つ蛤 (`maru-ni-futatsu-hamaguri`)
 
@@ -5794,7 +5794,7 @@ Measured: The lower shell is larger and its markings are more closely ruled. The
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 7, left page, second row, third column from the right: 丸ニ二ッ蛤 (左頁、二段目、右から三列目「丸ニ二ッ蛤」); public domain (保護期間満了); read 2026-11-26.
 
-72 guides, 3 shapes, 109 steps.
+72 guides, 3 shapes, 120 steps.
 
 ## Three clams in a circle · 丸に三つ蛤 (`maru-ni-mitsu-hamaguri`)
 
@@ -5806,7 +5806,7 @@ Measured: The three shells have rounder shoulders and fewer marks than the unfra
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 7, left page, fourth row, third column from the right: 丸ニ三ッ蛤 (左頁、四段目、右から三列目「丸ニ三ッ蛤」); public domain (保護期間満了); read 2026-11-26.
 
-24 guides, 4 shapes, 44 steps.
+24 guides, 4 shapes, 59 steps.
 
 ## Three scallop shells joined together · 三つ組合せ板屋貝 (`mitsu-kumiawase-itayagai`)
 
@@ -5818,7 +5818,7 @@ Measured: The three hinges stand near the points of an equilateral triangle. The
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 7, right page, third row, first column from the right: 三ッ組合いたや貝 (右頁、三段目、右から一列目「三ッ組合いたや貝」); public domain (保護期間満了); read 2026-11-26.
 
-70 guides, 6 shapes, 112 steps.
+70 guides, 6 shapes, 169 steps.
 
 ## Helmet shell · 兜貝 (`kabuto-gai`)
 
@@ -5830,7 +5830,7 @@ Measured: The shell profiles, nine rib positions, high hinge and paired left and
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, right page, first row, third column from the right: かぶと貝 (右頁、一段目、右から三列目「かぶと貝」); public domain (保護期間満了); read 2026-11-27.
 
-123 guides, 15 shapes, 242 steps.
+123 guides, 15 shapes, 272 steps.
 
 ## One scallop in a medium ring · 中輪に一つ板屋貝 (`chuwa-ni-hitotsu-itayagai`)
 
@@ -5842,7 +5842,7 @@ Measured: The cell has a ring about 295 pixels across, with an upright fan about
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 7, right page, row 1, first column from the right: 中ワニ一ッいたや貝 (measured, and drawn with compass and ruler) (右頁、一段目、右から一列目「中ワニ一ッいたや貝」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-46 guides, 5 shapes, 74 steps.
+46 guides, 5 shapes, 81 steps.
 
 ## Facing scallop shells · 向かい板屋貝 (`mukai-itayagai`)
 
@@ -5854,7 +5854,7 @@ Measured: The rounded side panels stay inside the circular outline and fold acro
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 7, right page, second row, first column from the right: 向ひいたや貝 (右頁、二段目、右から一列目「向ひいたや貝」); public domain (保護期間満了); read 2026-11-26.
 
-82 guides, 6 shapes, 135 steps.
+82 guides, 6 shapes, 178 steps.
 
 ## Four scallop shells · 四つ板屋貝 (`yotsu-itayagai`)
 
@@ -5866,7 +5866,7 @@ Measured: The four hinges point towards an opening, and the rounded tips of the 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 7, right page, fourth row, first column from the right: 四ッいたや貝 (右頁、四段目、右から一列目「四ッいたや貝」); public domain (保護期間満了); read 2026-11-26.
 
-46 guides, 8 shapes, 74 steps.
+46 guides, 8 shapes, 127 steps.
 
 ## Back-to-back clams in a medium ring · 中輪に尻合わせ蛤 (`chuwa-ni-shiriawase-hamaguri`)
 
@@ -5878,7 +5878,7 @@ Measured: The cell shows three clams, with an outward arc in each group and thre
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 7, left page, row 1, fourth column from the right: 中ワニ尻合蛤 (measured, and drawn with compass and ruler) (左頁、一段目、右から四列目「中ワニ尻合蛤」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-52 guides, 4 shapes, 77 steps.
+52 guides, 4 shapes, 119 steps.
 
 ## Turtle in an old character form · 古文字亀 (`komonji-kame`)
 
@@ -5902,7 +5902,7 @@ Measured: The rounded mantle curves around the opening above the turtle and join
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, left page, first row, first column from the right: 變りかめの丸 (左頁、一段目、右から一列目「變りかめの丸」); public domain (保護期間満了); read 2026-11-27.
 
-363 guides, 6 shapes, 577 steps.
+363 guides, 6 shapes, 592 steps.
 
 ## Wild goose · 雁金 (`karigane`)
 
@@ -5914,7 +5914,7 @@ Measured: The 雁金 of the 1892 crest book (frame 17, left page, fourth row, fo
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, left page, fourth row, fourth column from the right: 雁金 (左頁、四段目、右から四列目「雁金」); public domain (保護期間満了); read 2026-12-06.
 
-23 guides, 1 shapes, 38 steps.
+23 guides, 1 shapes, 43 steps.
 
 ## Knotted wild goose on a black disc · 石持ち結び雁金 (`kokumochi-musubi-karigane`)
 
@@ -5938,7 +5938,7 @@ Measured: The 1892 crest book's むすびかりがね (frame 17, left page, row 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, left page, row 2, fourth column from the right: むすびかりがね (measured, and drawn with compass and ruler) (左頁、二段目、右から四列目「むすびかりがね」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-05.
 
-33 guides, 3 shapes, 56 steps.
+33 guides, 3 shapes, 60 steps.
 
 ## Flying goose · 飛び雁 (`tobi-gan`)
 
@@ -5950,7 +5950,7 @@ Measured: The cell is about 310 pixels from wing tip to wing tip. The tail rises
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, right page, row 2, first column from the right: とびがん (measured, and drawn with compass and ruler) (右頁、二段目、右から一列目「とびがん」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-28 guides, 1 shapes, 53 steps.
+28 guides, 1 shapes, 56 steps.
 
 ## Daizen wild geese · 大膳雁金 (`daizen-karigane`)
 
@@ -5962,7 +5962,7 @@ Measured: Two wild geese turn half a turn apart, heads pointing out. Each has a 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, right page, row 3, first column from the right: 大ぜんかりがね (measured, and drawn with compass and ruler) (右頁、三段目、右から一列目「大ぜんかりがね」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-24 guides, 2 shapes, 44 steps.
+24 guides, 2 shapes, 51 steps.
 
 ## Interlaced wild geese · 金輪雁金 (`kanawa-karigane`)
 
@@ -5974,7 +5974,7 @@ Measured: Three goose heads sit just outside the loops that form their bodies. E
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, right page, row 4, third column from the right: 金輪雁金, with かなわ beside 金輪 (measured, and drawn with compass and ruler) (右頁、四段目、右から三列目「金輪雁金」（金輪の脇に「かなわ」）（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-21 guides, 6 shapes, 40 steps.
+21 guides, 6 shapes, 46 steps.
 
 ## Three wild geese joined together · 組合せ三つ雁金 (`kumiawase-mitsu-karigane`)
 
@@ -5986,7 +5986,7 @@ Measured: The book cell gives the broad wings and the three round-eyed heads wit
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, right page, row 1, third column from the right: 組合三ッかりがね (measured, and drawn with compass and ruler) (右頁、一段目、右から三列目「組合三ッかりがね」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-24 guides, 3 shapes, 41 steps.
+24 guides, 3 shapes, 53 steps.
 
 ## Five wild geese · 五つ雁金 (`itsutsu-karigane`)
 
@@ -5998,7 +5998,7 @@ Measured: Five wings turn about the same point. Each narrows outwards to a swept
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, right page, row 3, third column from the right: 五ッ雁金 (measured, and drawn with compass and ruler) (右頁、三段目、右から三列目「五ッ雁金」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-23 guides, 5 shapes, 38 steps.
+23 guides, 5 shapes, 55 steps.
 
 ## Wild goose in a circle · 丸に雁金 (`maru-ni-karigane`)
 
@@ -6010,7 +6010,7 @@ Measured: The ring spans about 300 pixels. The two wings spread to about 245 pix
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, right page, row 1, first column from the right: 丸ニ雁金 (measured, and drawn with compass and ruler) (右頁、一段目、右から一列目「丸ニ雁金」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-29 guides, 2 shapes, 49 steps.
+29 guides, 2 shapes, 53 steps.
 
 ## Knotted wild goose in a circle · 丸に結び雁金 (`maru-ni-musubi-karigane`)
 
@@ -6022,7 +6022,7 @@ Measured: The 1892 crest book's 丸にむすびかりがね (frame 17, left page
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, left page, row 3, fourth column from the right: 丸にむすびかりがね (measured, and drawn with compass and ruler) (左頁、三段目、右から四列目「丸にむすびかりがね」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-05.
 
-37 guides, 4 shapes, 64 steps.
+37 guides, 4 shapes, 68 steps.
 
 ## Medium three wild geese · 中三つ雁金 (`chu-mitsu-karigane`)
 
@@ -6034,7 +6034,7 @@ Measured: A light ring surrounds the three-wing group, with a narrow gap between
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, right page, row 3, second column from the right: 中三ッ雁金 (measured, and drawn with compass and ruler) (右頁、三段目、右から二列目「中三ッ雁金」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-25 guides, 4 shapes, 45 steps.
+25 guides, 4 shapes, 57 steps.
 
 ## Facing geese, beaks joined · 向かい嘴合い雁金 (`mukai-hashiai-karigane`)
 
@@ -6044,7 +6044,7 @@ The wild goose stood on end and set against its mirror image, so that the two be
 
 Variant: No cell of its own in the 1892 crest book: its むかひかりがね (frame 18, right page, fourth row, first column) is two knotted geese set head to head, up and down, another form. Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。紋帳の「むかひかりがね」（18コマ、右頁、四段目、右から一列目）は、結んだ雁金を上下に頭を向け合わせた別の形です。寸法を紋帳から測った記録はありません。)
 
-28 guides, 2 shapes, 42 steps.
+28 guides, 2 shapes, 51 steps.
 
 ## Three geese in flight · 三羽雁金 (`sanba-karigane`)
 
@@ -6056,7 +6056,7 @@ Measured: The top bird measures about 198 pixels from wing tip to wing tip and a
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, right page, row 2, second column from the right: 三羽雁金 (measured, and drawn with compass and ruler) (右頁、二段目、右から二列目「三羽雁金」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-67 guides, 3 shapes, 88 steps.
+67 guides, 3 shapes, 97 steps.
 
 ## Puffed sparrow · ふくら雀 (`fukura-suzume`)
 
@@ -6092,7 +6092,7 @@ Measured: The front-facing sparrow has an upright pointed head, a round belly an
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, left page, row 2, third column from the right: 四ッくワんふくらすゞめ (measured, and drawn with compass and ruler) (左頁、二段目、右から三列目「四ッくワんふくらすゞめ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-141 guides, 5 shapes, 180 steps.
+141 guides, 5 shapes, 210 steps.
 
 ## Perched hawk · 止まり鷹 (`tomari-taka`)
 
@@ -6106,7 +6106,7 @@ Measured: From frame 21, in crop pixels. The upright wing reaches about (144, 17
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, third row, fourth column from the right: とまりたか (右頁、三段目、右から四列目「とまりたか」); public domain (保護期間満了); read 2026-12-09.
 
-343 guides, 23 shapes, 504 steps.
+343 guides, 23 shapes, 518 steps.
 
 ## Crossed hawk feathers · 違い鷹の羽 (`chigai-takanoha`)
 
@@ -6123,7 +6123,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 - Family use / 使用の記録 — Nagai (Taira) · Hayakawa (Genji, branch unrecorded) · Tomita — Japanese Heraldry (1926), frame 453 / 永井（平氏）、早川（源氏・支流不明）、富田 — 『日本紋章学』（1926年）453コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/453))
 - Family use / 使用の記録 — Oka (Ono clan) · Yagi (Kusakabe clan) — Japanese Heraldry (1926), frame 454 / 岡（小野氏）、八木（日下部氏） — 『日本紋章学』（1926年）454コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/454))
 
-77 guides, 2 shapes, 87 steps.
+77 guides, 2 shapes, 113 steps.
 
 ## Crossed spotted hawk feathers with folded ends · 抱き入り鷹の羽 (`daki-iri-takanoha`)
 
@@ -6137,7 +6137,7 @@ Measured: Frame 21 gives the uneven end profiles, two folds, ruled panel boundar
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, first row, second column from the right, 抱入たか (右頁、一段目、右から二列目、抱入たか); public domain (保護期間満了); read 2026-12-09.
 
-173 guides, 2 shapes, 209 steps.
+173 guides, 2 shapes, 245 steps.
 
 ## Geishū crossed hawk feathers · 芸州鷹の羽 (`geishu-takanoha`)
 
@@ -6151,7 +6151,7 @@ Measured: Frame 21 gives the separately measured tips and bases, the shaft and b
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, third row, first column from the right, げいしう鷹 (likely) (右頁、三段目、右から一列目、げいしう鷹（と思われる）); public domain (保護期間満了); read 2026-12-09.
 
-327 guides, 3 shapes, 375 steps.
+327 guides, 3 shapes, 477 steps.
 
 ## Crossed hawk feathers in a solid disc · 石持ち違い鷹の羽 (`kokumochi-chigai-takanoha`)
 
@@ -6163,7 +6163,7 @@ Measured: Measured from 石持違鷹 in frame 21 of the 1892 crest book (right p
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, third row, second column from the right: 石持違鷹 (右頁、三段目、右から二列目「石持違鷹」); public domain (保護期間満了); read 2026-12-06.
 
-86 guides, 1 shapes, 95 steps.
+86 guides, 1 shapes, 131 steps.
 
 ## Three crossed hawk feathers · 三枚違い鷹の羽 (`sanmai-chigai-takanoha`)
 
@@ -6175,7 +6175,7 @@ Measured: Measured from 三枚ちがひ鷹 in frame 21 of the 1892 crest book (r
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, first row, fourth column from the right: 三枚ちがひ鷹 (右頁、一段目、右から四列目「三枚ちがひ鷹」); public domain (保護期間満了); read 2026-12-06.
 
-114 guides, 3 shapes, 126 steps.
+114 guides, 3 shapes, 162 steps.
 
 ## Crossed hawk feathers in a circle · 丸に違い鷹の羽 (`maru-ni-chigai-takanoha`)
 
@@ -6189,7 +6189,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 - Family use / 使用の記録 — Kikuchi — Japanese Wikipedia, Kikuchi clan: crest 並び鷹の羽, and in Mutsu 丸に並び鷹の羽 and 丸に違い鷹の羽 / 菊池 — 日本語版ウィキペディア「菊池氏」。家紋は並び鷹の羽。陸奥では丸に並び鷹の羽・丸に違い鷹の羽 ([Source / 出典](https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%B1%A0%E6%B0%8F))
 
-79 guides, 3 shapes, 93 steps.
+79 guides, 3 shapes, 119 steps.
 
 ## One hawk feather in a circle · 丸に一つ鷹の羽 (`maru-ni-hitotsu-takanoha`)
 
@@ -6201,7 +6201,7 @@ Measured: Measured from 丸に一本鷹 in frame 21 of the 1892 crest book (righ
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, second row, second column counted from the right: 丸に一本鷹 (右頁、二段目、右から二列目「丸に一本鷹」); public domain (保護期間満了); read 2026-12-06.
 
-50 guides, 2 shapes, 63 steps.
+50 guides, 2 shapes, 81 steps.
 
 ## Embracing hawk feathers · 抱き鷹の羽 (`daki-takanoha`)
 
@@ -6239,7 +6239,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 - Family use / 使用の記録 — Kikuchi — Japanese Wikipedia, Kikuchi clan: crest 並び鷹の羽, and in Mutsu 丸に並び鷹の羽 and 丸に違い鷹の羽 / 菊池 — 日本語版ウィキペディア「菊池氏」。家紋は並び鷹の羽。陸奥では丸に並び鷹の羽・丸に違い鷹の羽 ([Source / 出典](https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%B1%A0%E6%B0%8F))
 
-49 guides, 3 shapes, 63 steps.
+49 guides, 3 shapes, 94 steps.
 
 ## Floating-line hawk feathers · 浮線鷹の羽 (`fusen-takanoha`)
 
@@ -6251,7 +6251,7 @@ Measured: Two large curved vanes meet at the top of a round outline. Their inwar
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, fourth row, second column from the right: ふせんたかの羽 (右頁、四段目、右から二列目「ふせんたかの羽」); public domain (保護期間満了); read 2026-11-27.
 
-59 guides, 3 shapes, 78 steps.
+59 guides, 3 shapes, 105 steps.
 
 ## Three hawk feathers in a circle · 丸に三枚鷹の羽 (`maru-ni-sanmai-takanoha`)
 
@@ -6263,7 +6263,7 @@ Measured: Measured from 丸に三枚たか in frame 21 of the 1892 crest book (r
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, second row, third column from the right: 丸に三枚たか (右頁、二段目、右から三列目「丸に三枚たか」); public domain (保護期間満了); read 2026-12-06.
 
-117 guides, 5 shapes, 136 steps.
+117 guides, 5 shapes, 184 steps.
 
 ## Three hawk feathers side by side · 三本並び鷹の羽 (`sanbon-narabi-takanoha`)
 
@@ -6275,7 +6275,7 @@ Measured: Measured from 三本ならび鷹 in frame 21 of the 1892 crest book (r
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, third row, third column from the right: 三本ならび鷹 (右頁、三段目、右から三列目「三本ならび鷹」); public domain (保護期間満了); read 2026-12-06.
 
-98 guides, 3 shapes, 110 steps.
+98 guides, 3 shapes, 159 steps.
 
 ## Eight hawk feathers · 八つ鷹の羽 (`yatsu-takanoha`)
 
@@ -6287,7 +6287,7 @@ Measured: Measured from 八ッたかの羽 in frame 21 of the 1892 crest book (r
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, first row, third column from the right: 八ッたかの羽 (右頁、一段目、右から三列目「八ッたかの羽」); public domain (保護期間満了); read 2026-12-06.
 
-235 guides, 9 shapes, 259 steps.
+235 guides, 9 shapes, 363 steps.
 
 ## Plover · 千鳥 (`chidori`)
 
@@ -6313,7 +6313,7 @@ Measured: From frame 23 in crop pixels. The wave field spans about 320 pixels. T
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, left page, first row, second column from the right: 浪に千鳥 (左頁、一段目、右から二列目「浪に千鳥」); public domain (保護期間満了); read 2026-12-09.
 
-545 guides, 44 shapes, 879 steps.
+545 guides, 44 shapes, 913 steps.
 
 ## Swallowtail butterfly · 揚羽蝶 (`agehacho`)
 
@@ -6334,7 +6334,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 - Family use / 使用の記録 — Yamanaka (Taira) — Japanese Heraldry (1926), frame 473 / 山中（平氏） — 『日本紋章学』（1926年）473コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/473))
 - Family use / 使用の記録 — Oshima (Seiwa Genji, Nitta branch) · Tomita — Japanese Heraldry (1926), frame 472 / 大島（清和源氏新田支流）、富田 — 『日本紋章学』（1926年）472コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/472))
 
-269 guides, 6 shapes, 362 steps.
+269 guides, 6 shapes, 378 steps.
 
 ## Bizen butterfly · 備前蝶 (`bizen-cho`)
 
@@ -6346,7 +6346,7 @@ Measured: The rounded wings, central opening and three body sections follow fram
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, left page, third row, fourth column from the right: 備前てふ (左頁、三段目、右から四列目「備前てふ」); public domain (保護期間満了); read 2026-11-27.
 
-135 guides, 7 shapes, 232 steps.
+135 guides, 7 shapes, 245 steps.
 
 ## Floating-line butterfly · 浮線蝶 (`fusen-cho`)
 
@@ -6358,7 +6358,7 @@ Measured: The tall open centre, three eye marks per side and lower wing ribs are
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, left page, fourth row, second column from the right: ふせんてふ (左頁、四段目、右から二列目「ふせんてふ」); public domain (保護期間満了); read 2026-11-27.
 
-143 guides, 7 shapes, 243 steps.
+143 guides, 7 shapes, 268 steps.
 
 ## Small butterfly · 小蝶 (`kocho`)
 
@@ -6370,7 +6370,7 @@ Measured: The wings span about 279 pixels. The small upper body sits close to th
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, right page, row 1, second column from the right: こてふ (measured, and drawn with compass and ruler) (右頁、一段目、右から二列目「こてふ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-96 guides, 3 shapes, 133 steps.
+96 guides, 3 shapes, 146 steps.
 
 ## Front-view butterfly · 真向き蝶 (`mamuki-cho`)
 
@@ -6382,7 +6382,7 @@ Measured: The pointed ridge, scalloped wings, six wing eyes and lower hooked fee
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, right page, third row, second column from the right: 真むきてふ (右頁、三段目、右から二列目「真むきてふ」); public domain (保護期間満了); read 2026-11-27.
 
-209 guides, 14 shapes, 322 steps.
+209 guides, 14 shapes, 373 steps.
 
 ## Swallowtail butterfly in a circle · 丸に揚羽蝶 (`maru-ni-agehacho`)
 
@@ -6396,7 +6396,7 @@ Measured: Measured from 34 L1 C1 丸に上羽てふ in the 1892 crest book. The 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, left page, first row, first column from the right: 丸に上羽てふ (左頁、一段目、右から一列目「丸に上羽てふ」); public domain (保護期間満了); read 2026-11-29.
 
-308 guides, 7 shapes, 518 steps.
+308 guides, 7 shapes, 558 steps.
 
 ## Swallowtail in a lobed frame · 木瓜に揚羽蝶 (`mokko-ni-agehacho`)
 
@@ -6408,7 +6408,7 @@ Measured: The five-lobed frame, narrow inner ring and side-view butterfly are re
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 28, right page, fourth row, third column from the right: うりニあげは蝶 (右頁、四段目、右から三列目「うりニあげは蝶」); public domain (保護期間満了); read 2026-11-27.
 
-243 guides, 16 shapes, 391 steps.
+243 guides, 16 shapes, 427 steps.
 
 ## Knotted butterfly · 結び蝶 (`musubicho`)
 
@@ -6434,7 +6434,7 @@ Measured: Measured from おぐらてふ in frame 34 of the 1892 crest book (righ
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, right page, second row, second column from the right: おぐらてふ (右頁、二段目、右から二列目「おぐらてふ」); public domain (保護期間満了); read 2026-12-06.
 
-190 guides, 6 shapes, 264 steps.
+190 guides, 6 shapes, 282 steps.
 
 ## Suō butterfly · 周防蝶 (`suo-cho`)
 
@@ -6446,7 +6446,7 @@ Measured: The two outlines of the ring, three main wing eyelets, overlapping win
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, right page, second row, first column from the right: 周防てふ (右頁、二段目、右から一列目「周防てふ」); public domain (保護期間満了); read 2026-11-27.
 
-327 guides, 15 shapes, 546 steps.
+327 guides, 15 shapes, 593 steps.
 
 ## Moon-and-star butterfly · 月星蝶 (`tsukihoshi-cho`)
 
@@ -6458,7 +6458,7 @@ Measured: The broad circular opening, six wing eyes and small hanging figure are
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, right page, first row, fourth column from the right: 月星てふ (右頁、一段目、右から四列目「月星てふ」); public domain (保護期間満了); read 2026-11-27.
 
-250 guides, 17 shapes, 351 steps.
+250 guides, 17 shapes, 389 steps.
 
 ## Butterflies in a tomoe · 蝶巴 (`cho-domoe`)
 
@@ -6470,7 +6470,7 @@ Measured: The scalloped trail and the broad bend into the upper wing are measure
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, right page, third row, third column from the right: てふともゑ (右頁、三段目、右から三列目「てふともゑ」); public domain (保護期間満了); read 2026-11-27.
 
-136 guides, 9 shapes, 197 steps.
+136 guides, 9 shapes, 236 steps.
 
 ## Floating-line butterfly diamond · 浮線蝶菱 (`fusen-cho-bishi`)
 
@@ -6482,7 +6482,7 @@ Measured: Two opposed butterflies make the diamond outline of frame 34. The curv
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, left page, fourth row, first column from the right: ふせんてふひし (左頁、四段目、右から一列目「ふせんてふひし」); public domain (保護期間満了); read 2026-11-27.
 
-166 guides, 10 shapes, 229 steps.
+166 guides, 10 shapes, 254 steps.
 
 ## Upper and lower knotted butterflies · 上下の結び蝶 (`joge-no-musubicho`)
 
@@ -6494,7 +6494,7 @@ Measured: The two facing outlines, wing eye marks and hooked feelers are positio
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, left page, second row, first column from the right: 上下のむすびてふ (左頁、二段目、右から一列目「上下のむすびてふ」); public domain (保護期間満了); read 2026-11-27.
 
-179 guides, 12 shapes, 241 steps.
+179 guides, 12 shapes, 260 steps.
 
 ## Three flower butterflies · 三つ花蝶 (`mitsu-hana-cho`)
 
@@ -6506,7 +6506,7 @@ Measured: The long forewings, narrower hindwings, lines and dots follow the midd
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, right page, fourth row, second column from the right: 三ッ花てふ (右頁、四段目、右から二列目「三ッ花てふ」); public domain (保護期間満了); read 2026-11-27.
 
-202 guides, 3 shapes, 302 steps.
+202 guides, 3 shapes, 320 steps.
 
 ## Thin embracing antlers · 細抱き角 (`hoso-daki-tsuno`)
 
@@ -6530,7 +6530,7 @@ Measured: Frame 23, in a reach of about 96, for the antler on top: the cut end i
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, right page, second row, second column from the right: ちがひ角 (右頁、二段目、右から二列目「ちがひ角」); public domain (保護期間満了); read 2026-11-28.
 
-58 guides, 2 shapes, 88 steps.
+58 guides, 2 shapes, 91 steps.
 
 ## Embracing antlers in a circle · 丸に抱き角 (`maru-ni-daki-tsuno`)
 
@@ -6542,7 +6542,7 @@ Measured: The cell fixes the antlers' breadth, round bases, pointed openings, an
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, right page, row 4, first column from the right: 丸にだき角 (measured, and drawn with compass and ruler) (右頁、四段目、右から一列目「丸にだき角」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-55 guides, 3 shapes, 84 steps.
+55 guides, 3 shapes, 93 steps.
 
 ## Two horns laid across each other · 折り合わせ角 (`oriawase-tsuno`)
 
@@ -6554,7 +6554,7 @@ Measured: Frame 23, in a reach of 96: the upper horn runs from the middle of its
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, right page, first row, second column from the right: 折合つの (右頁、一段目、右から二列目「折合つの」); public domain (保護期間満了); read 2026-11-28.
 
-104 guides, 2 shapes, 118 steps.
+104 guides, 2 shapes, 120 steps.
 
 ## Swallows in waves · 浪に燕 (`nami-ni-tsubame`)
 
@@ -6568,7 +6568,7 @@ Measured: Frame 23, in crop pixels. The upper eyes lie near (239, 98) and (281, 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, left page, first row, third column from the right, indexed as 浪につばめ (左頁、一段目、右から三列目（目録では「浪につばめ」）); public domain (保護期間満了); read 2026-12-09.
 
-260 guides, 12 shapes, 485 steps.
+260 guides, 12 shapes, 516 steps.
 
 ## Crane in a circle · 鶴の丸 (`tsuru-no-maru`)
 
@@ -6582,7 +6582,7 @@ Measured: Measured in the labelled 1892 鶴の丸 cell at 21 L3 C4. The outer ci
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, left page, third row, fourth column from the right: 鶴の丸 (左頁、三段目、右から四列目「鶴の丸」); public domain (保護期間満了); read 2026-11-29.
 
-299 guides, 2 shapes, 487 steps.
+299 guides, 2 shapes, 522 steps.
 
 ## Crane in the character 長 · 長の字鶴 (`cho-no-ji-tsuru`)
 
@@ -6594,7 +6594,7 @@ Measured: The bird follows a spreading cursive 長. A small eye and a long split
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, right page, row 2, second column from the right: 長の字つる (measured, and drawn with compass and ruler) (右頁、二段目、右から二列目「長の字つる」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-31 guides, 1 shapes, 53 steps.
+31 guides, 1 shapes, 54 steps.
 
 ## Folded paper crane · 折り鶴 (`ori-zuru`)
 
@@ -6606,7 +6606,7 @@ Measured: The pointed tail rises at the right, the beak points left and each low
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, right page, row 2, first column from the right: 折つる (measured, and drawn with compass and ruler) (右頁、二段目、右から一列目「折つる」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-54 guides, 1 shapes, 59 steps.
+54 guides, 1 shapes, 71 steps.
 
 ## Flying crane · 飛び鶴 (`tobi-zuru`)
 
@@ -6618,7 +6618,7 @@ Measured: The span, wing notches, beak and branching toes were set from the same
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, right page, third row, second column from the right: 飛鶴 (右頁、三段目、右から二列目「飛鶴」); public domain (保護期間満了); read 2026-11-28.
 
-292 guides, 19 shapes, 398 steps.
+292 guides, 19 shapes, 451 steps.
 
 ## Three-scale crane · 三つ鱗鶴 (`mitsu-uroko-zuru`)
 
@@ -6630,7 +6630,7 @@ Measured: Three upright triangles surround an inverted triangular opening. Each 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, right page, row 4, first column from the right: 三ッうろこ鶴 (measured, and drawn with compass and ruler) (右頁、四段目、右から一列目「三ッうろこ鶴」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-51 guides, 3 shapes, 68 steps.
+51 guides, 3 shapes, 71 steps.
 
 ## Dragonfly · 蜻蛉 (`tonbo`)
 
@@ -6654,7 +6654,7 @@ Measured: Read from the cell, in print pixels: the cap is about 188 wide, the le
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, right page, fourth row, third column from the right: 八幡はと (右頁、四段目、右から三列目「八幡はと」); public domain (保護期間満了); read 2026-12-08.
 
-111 guides, 8 shapes, 154 steps.
+111 guides, 8 shapes, 161 steps.
 
 ## Two bulbuls · 二羽鵯 (`niwa-hiyodori`)
 
@@ -6668,7 +6668,7 @@ Measured: From frame 44, in crop pixels. The upright bird's head reaches y = 23 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, right page, fourth row, fourth column from the right: 二ひきひよとり (右頁、四段目、右から四列目「二ひきひよとり」); public domain (保護期間満了); read 2026-12-09.
 
-183 guides, 33 shapes, 309 steps.
+183 guides, 33 shapes, 312 steps.
 
 ## Phoenix · 鳳凰 (`hoo`)
 
@@ -6682,7 +6682,7 @@ Measured: Frame 10, in crop pixels. The upper pair of tips lie about 11 and 19 p
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, left page, first row, first column from the right: 鳳凰 (左頁、一段目、右から一列目「鳳凰」); public domain (保護期間満了); read 2026-12-09.
 
-334 guides, 41 shapes, 492 steps.
+334 guides, 41 shapes, 579 steps.
 
 ## Rain dragon in a circle · 雨竜の丸 (`amaryo-no-maru`)
 
@@ -7112,7 +7112,7 @@ Measured: In the 1892 cell the upper swell leads round about 2 degrees clockwise
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, left page, fourth row, first column from the right: 浪ともゑ (measured and drawn with compass and ruler) (左頁、四段目、右から一列目「浪ともゑ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
-44 guides, 12 shapes, 73 steps.
+44 guides, 12 shapes, 82 steps.
 
 ## Mount Fuji · 富士の山 (`fuji-no-yama`)
 
@@ -7126,7 +7126,7 @@ Measured: From frame 29 in crop pixels: the summit reaches y = 26 and the should
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, right page, second row, second column from the right: ふじの山 (右頁、二段目、右から二列目「ふじの山」); public domain (保護期間満了); read 2026-12-09.
 
-39 guides, 1 shapes, 75 steps.
+39 guides, 1 shapes, 77 steps.
 
 ## Three stars · 三つ星 (`mitsu-boshi`)
 
@@ -7192,7 +7192,7 @@ Measured: Three gently bowed seams run from a shared point to the rim of the pri
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, right page, row 1, second column from the right: 三ッほしくづし (measured, and drawn with compass and ruler) (右頁、一段目、右から二列目「三ッほしくづし」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-8 guides, 1 shapes, 16 steps.
+8 guides, 1 shapes, 19 steps.
 
 ## Five stars in a medium ring · 中輪に五つ星 (`chuwa-ni-itsutsu-boshi`)
 
@@ -7339,7 +7339,7 @@ Measured: The book cell shows three ruled seams that fork near the centre and br
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, right page, row 1, second column from the right: ワリ入三ッ山 (measured, and drawn with compass and ruler) (右頁、一段目、右から二列目「ワリ入三ッ山」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-14 guides, 3 shapes, 25 steps.
+14 guides, 3 shapes, 37 steps.
 
 ## Five mountains · 五つ山 (`itsutsu-yama`)
 
@@ -7519,7 +7519,7 @@ Measured: In the 1892 cell the wheel spans about three fifths of the outer diame
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, left page, second row, first column from the right: 花ぐるまゆきわ (measured, and drawn with compass and ruler) (左頁、二段目、右から一列目「花ぐるまゆきわ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-19 guides, 8 shapes, 37 steps.
+19 guides, 8 shapes, 52 steps.
 
 ## Spring snow · 春の雪 (`haru-no-yuki`)
 
@@ -7651,7 +7651,7 @@ Measured: The labelled rope circle is about 304 pixels across, with three eyes s
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 7, right page, second row, fourth column from the right: 三ッつないかり (右頁、二段目、右から四列目「三ッつないかり」); public domain (保護期間満了); read 2026-11-28.
 
-184 guides, 7 shapes, 202 steps.
+184 guides, 7 shapes, 286 steps.
 
 ## Three nested thread spools · 三つ入れ子糸巻 (`mitsu-ireko-itomaki`)
 
@@ -7713,7 +7713,7 @@ Measured: The print has eleven pointed feathers. The longest reaches about 212 a
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, right page, second row, second column from the right: 羽うちは (右頁、二段目、右から二列目「羽うちは」); public domain (保護期間満了); read 2026-11-26.
 
-56 guides, 4 shapes, 81 steps.
+56 guides, 4 shapes, 95 steps.
 
 ## One Chinese round fan · 一つ唐団扇 (`hitotsu-kara-uchiwa`)
 
@@ -7725,7 +7725,7 @@ Measured: The cell's outer faces span about 228 units in the crop against a heig
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, right page, third row, first column from the right: 一ッ唐うちは (右頁、三段目、右から一列目「一ッ唐うちは」); public domain (保護期間満了); read 2026-11-26.
 
-110 guides, 1 shapes, 127 steps.
+110 guides, 1 shapes, 149 steps.
 
 ## Kuwana round fan · 桑名団扇 (`kuwana-uchiwa`)
 
@@ -7737,7 +7737,7 @@ Measured: The handle tilts about 29 degrees below horizontal and the pair spans 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, left page, second row, fourth column from the right: 桑名うちは (左頁、二段目、右から四列目「桑名うちは」); public domain (保護期間満了); read 2026-11-27.
 
-358 guides, 3 shapes, 372 steps.
+358 guides, 3 shapes, 375 steps.
 
 ## Palm-leaf fan · 棕櫚団扇 (`shuro-uchiwa`)
 
@@ -7749,7 +7749,7 @@ Measured: The print repeats a narrow blade with rounded ends, a centre line and 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, right page, first row, second column from the right: 棕櫚うちは, with しゅろ beside the kanji (右頁、一段目、右から二列目「棕櫚うちは」（「しゅろ」の振り仮名）); public domain (保護期間満了); read 2026-11-26.
 
-133 guides, 4 shapes, 151 steps.
+133 guides, 4 shapes, 229 steps.
 
 ## Hand-play round fan · 手遊び団扇 (`teasobi-uchiwa`)
 
@@ -7761,7 +7761,7 @@ Measured: The circular paper sits above the rib arc and the lobed handle. The co
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, right page, second row, third column from the right: 手あそびうちは (右頁、二段目、右から三列目「手あそびうちは」); public domain (保護期間満了); read 2026-11-26.
 
-150 guides, 16 shapes, 238 steps.
+150 guides, 16 shapes, 264 steps.
 
 ## Two round fans in a thin ring · 細輪に二本団扇 (`hosowa-ni-nihon-uchiwa`)
 
@@ -7773,7 +7773,7 @@ Measured: The cell's ring is about 300 wide in the crop and its black band about
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, right page, first row, first column from the right: 細ワニ二本うちは (右頁、一段目、右から一列目「細ワニ二本うちは」); public domain (保護期間満了); read 2026-11-26.
 
-60 guides, 3 shapes, 80 steps.
+60 guides, 3 shapes, 105 steps.
 
 ## Three Chinese round fans · 三つ唐団扇 (`mitsu-kara-uchiwa`)
 
@@ -7785,7 +7785,7 @@ Measured: The upright fan and lower pair stand a third of a turn apart. Each lon
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, left page, fourth row, fourth column from the right: 三ッ唐うちは (左頁、四段目、右から四列目「三ッ唐うちは」); public domain (保護期間満了); read 2026-11-26.
 
-80 guides, 7 shapes, 108 steps.
+80 guides, 7 shapes, 146 steps.
 
 ## Three round fans · 三つ団扇 (`mitsu-uchiwa`)
 
@@ -7833,7 +7833,7 @@ Measured: The print has three paired scroll faces, each about 130 wide in the cr
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, right page, second row, first column from the right: 三ッけん唐うちは (右頁、二段目、右から一列目「三ッけん唐うちは」); public domain (保護期間満了); read 2026-11-26.
 
-93 guides, 7 shapes, 119 steps.
+93 guides, 7 shapes, 170 steps.
 
 ## General's court cap · 大将烏帽子 (`taisho-eboshi`)
 
@@ -7847,7 +7847,7 @@ Measured: Frame 43 at the middle of the printed lines. The cap runs from crop x 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, first row, first column from the right: 大将えぼし (右頁、一段目、右から一列目「大将えぼし」); public domain (保護期間満了); read 2026-12-09.
 
-86 guides, 14 shapes, 181 steps.
+86 guides, 14 shapes, 187 steps.
 
 ## Open fan · 扇 (`ogi`)
 
@@ -7859,7 +7859,7 @@ Variant: No cell of its own in the 1892 crest book: no cell is captioned 扇 alo
 
 - Family use / 使用の記録 — Maruyama (Saga Genji) — Numata, Japanese Heraldry, frame 565 / 丸山（嵯峨源氏） — 沼田頼輔『日本紋章学』565コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/565))
 
-54 guides, 9 shapes, 64 steps.
+54 guides, 9 shapes, 69 steps.
 
 ## Stepped folding fan · 雁木扇 (`gangi-ogi`)
 
@@ -7871,7 +7871,7 @@ Measured: The numbered cell shows a paper crown about 310 wide and 100 high in t
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, right page, first row, fourth column from the right: がんぎあふぎ (右頁、一段目、右から四列目「がんぎあふぎ」); public domain (保護期間満了); read 2026-11-26.
 
-45 guides, 8 shapes, 56 steps.
+45 guides, 8 shapes, 63 steps.
 
 ## Genji cypress fan · 源氏檜扇 (`genji-hi-ogi`)
 
@@ -7883,7 +7883,7 @@ Measured: Eight steps spread across the fan, with tips at radii from 88 to 107 o
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, right page, first row, first column from the right: げんぢひあふぎ (右頁、一段目、右から一列目「げんぢひあふぎ」); public domain (保護期間満了); read 2026-11-27.
 
-233 guides, 35 shapes, 267 steps.
+233 guides, 35 shapes, 355 steps.
 
 ## Five-rib fan · 五本骨扇 (`gohonbone-ogi`)
 
@@ -7900,7 +7900,7 @@ Variant: No cell of its own in the 1892 crest book: the book has no plain five-r
 - Family use / 使用の記録 — Ono (Taira) — Numata, Japanese Heraldry, frame 565 / 大野（平氏） — 沼田頼輔『日本紋章学』565コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/565))
 - Family use / 使用の記録 — Nagai (Fujiwara) · Uehara — Japanese Heraldry (1926), frame 565 / 永井（藤原氏）、上原 — 『日本紋章学』（1926年）565コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/565))
 
-29 guides, 3 shapes, 43 steps.
+29 guides, 3 shapes, 44 steps.
 
 ## Folding fan on a casket · 筥扇 (`hako-ogi`)
 
@@ -7912,7 +7912,7 @@ Measured: The crest is about 268 pixels wide and 310 high in the labelled cell. 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, right page, second row, second column from the right: 筥あふぎ (右頁、二段目、右から二列目「筥あふぎ」); public domain (保護期間満了); read 2026-11-27.
 
-252 guides, 19 shapes, 282 steps.
+252 guides, 19 shapes, 307 steps.
 
 ## Open folding fan with a stepped edge · 開き末扇 (`hiraki-sue-ogi`)
 
@@ -7936,7 +7936,7 @@ Measured: The labelled fan spans about 310 pixels. Its rounded face reaches abou
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, left page, third row, second column from the right: 丹羽扇 (左頁、三段目、右から二列目「丹羽扇」); public domain (保護期間満了); read 2026-11-27.
 
-211 guides, 11 shapes, 237 steps.
+211 guides, 11 shapes, 283 steps.
 
 ## Folding fan with trailing tassels · 幣扇 (`nusa-ogi`)
 
@@ -7948,7 +7948,7 @@ Measured: In the labelled cell the face is about 303 pixels across and the pivot
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, right page, second row, first column from the right: ぬさあふぎ (右頁、二段目、右から一列目「ぬさあふぎ」); public domain (保護期間満了); read 2026-11-27.
 
-95 guides, 7 shapes, 127 steps.
+95 guides, 7 shapes, 133 steps.
 
 ## Fan butterfly · 扇蝶 (`ogi-cho`)
 
@@ -7960,7 +7960,7 @@ Measured: The labelled crest spans about 315 pixels. The middle wing is the high
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, left page, second row, fourth column from the right: あふぎてふ (左頁、二段目、右から四列目「あふぎてふ」); public domain (保護期間満了); read 2026-11-27.
 
-167 guides, 40 shapes, 207 steps.
+167 guides, 40 shapes, 262 steps.
 
 ## Three folding fans joined together · 三つ組合せ扇 (`mitsu-kumiawase-ogi`)
 
@@ -7996,7 +7996,7 @@ Measured: The three long sets alternate with shorter sets. The short shoulders a
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, right page, third row, first column from the right: 六ッあふぎ (右頁、三段目、右から一列目「六ッあふぎ」); public domain (保護期間満了); read 2026-11-26.
 
-200 guides, 1 shapes, 209 steps.
+200 guides, 1 shapes, 260 steps.
 
 ## Folding-fan wheel · 扇車 (`ogi-guruma`)
 
@@ -8022,7 +8022,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: the book has no five-ribbed fan in a ring. Its fan is the package's 五本骨扇 gohonbone-ogi, measured from the fan of 五本骨日の丸扇 (frame 35, right page, third row, fourth column) without its sun disc, set in the package's medium ring (rule 6). (1892年の紋帳に、この紋そのものの図はありません。輪に入った五本骨の扇の図はありません。扇はこのパッケージの「五本骨扇」で、「五本骨日の丸扇」（35コマ、右頁、三段目、右から四列目）の扇を、日の丸をのぞいて測ったもので、このパッケージの中輪（ルール6）に入れています。)
 
-31 guides, 4 shapes, 49 steps.
+31 guides, 4 shapes, 50 steps.
 
 ## Three folding fans · 三つ扇 (`mitsu-ogi`)
 
@@ -8034,7 +8034,7 @@ Measured: The 1892 crest book's 三ッあふぎ (frame 35, left page, row 4, fir
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, left page, fourth row, first column from the right: 三ッあふぎ (measured, and drawn with compass and ruler) (左頁、四段目、右から一列目「三ッあふぎ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-05.
 
-33 guides, 4 shapes, 45 steps.
+33 guides, 4 shapes, 69 steps.
 
 ## Two crossed folding fans · 違い扇 (`chigai-ogi`)
 
@@ -8070,7 +8070,7 @@ Measured: The front paper has an opening about 108 degrees wide in the crop. Its
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, right page, third row, second column from the right: かさねあふぎ (右頁、三段目、右から二列目「かさねあふぎ」); public domain (保護期間満了); read 2026-11-26.
 
-38 guides, 9 shapes, 54 steps.
+38 guides, 9 shapes, 61 steps.
 
 ## Two folding fans in a circle · 丸に二本扇 (`maru-ni-nihon-ogi`)
 
@@ -8094,7 +8094,7 @@ Measured: The cell's pivot and side tips are rounded to grid positions. The fron
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, left page, third row, third column from the right: 中ひらきちがひ扇 (左頁、三段目、右から三列目「中ひらきちがひ扇」); public domain (保護期間満了); read 2026-11-26.
 
-54 guides, 10 shapes, 65 steps.
+54 guides, 10 shapes, 81 steps.
 
 ## Folding-fan lozenge · 扇菱 (`ogi-bishi`)
 
@@ -8106,7 +8106,7 @@ Measured: Two open stepped fans reverse direction across the long diagonal. Thei
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, left page, third row, first column from the right: あふぎひし (左頁、三段目、右から一列目「あふぎひし」); public domain (保護期間満了); read 2026-11-27.
 
-32 guides, 2 shapes, 39 steps.
+32 guides, 2 shapes, 44 steps.
 
 ## Three crossed folding fans · 三本違い扇 (`sanbon-chigai-ogi`)
 
@@ -8130,7 +8130,7 @@ Measured: Four long folded fans stand at right angles around a square opening. E
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, left page, first row, fourth column from the right: いげた扇 (左頁、一段目、右から四列目「いげた扇」); public domain (保護期間満了); read 2026-11-27.
 
-14 guides, 4 shapes, 21 steps.
+14 guides, 4 shapes, 30 steps.
 
 ## Akita flower fan · 秋田花扇 (`akita-hana-ogi`)
 
@@ -8142,7 +8142,7 @@ Measured: The fan spans about 320 pixels in the labelled cell. The two feathers 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, left page, first row, first column from the right: 秋田花あふぎ (左頁、一段目、右から一列目「秋田花あふぎ」); public domain (保護期間満了); read 2026-11-27.
 
-234 guides, 22 shapes, 269 steps.
+234 guides, 22 shapes, 312 steps.
 
 ## Sun-disc fan · 日の丸扇 (`hinomaru-ogi`)
 
@@ -8154,7 +8154,7 @@ Measured: The fan is the five-bone fan (gohonbone-ogi), which was measured from 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, right page, third row, fourth column from the right: 五本骨日の丸扇 (右頁、三段目、右から四列目「五本骨日の丸扇」); public domain (保護期間満了); read 2026-12-06.
 
-31 guides, 4 shapes, 49 steps.
+31 guides, 4 shapes, 50 steps.
 
 ## Sun-disc fan in a circle · 丸に日の丸扇 (`maru-ni-hinomaru-ogi`)
 
@@ -8166,7 +8166,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frame 35, where the book prints its fans, has 五本骨日の丸扇 (right page, third row, fourth column) with no ring, and no sun-disc fan in a ring. The motif is the package's 日の丸扇 hinomaru-ogi, measured from that cell, set in the package's medium ring (rule 6) the way 丸に五本骨扇 sets the plain fan: the smallest circle round the fan stands a narrow white line inside the ring. (1892年の紋帳に、この紋そのものの図はありません。紋帳の扇が並ぶ35コマには「五本骨日の丸扇」（右頁、三段目、右から四列目）がありますが、輪はなく、輪に入った日の丸扇もありません。図柄は、その図から測った、このパッケージの「日の丸扇」です。「丸に五本骨扇」と同じように、このパッケージの中輪（ルール6）に入れ、扇がちょうど収まる最小の円を、輪から細い白線一本分だけ離しています。)
 
-33 guides, 5 shapes, 55 steps.
+33 guides, 5 shapes, 56 steps.
 
 ## Crossed paddles in a thread ring · 糸輪に違い櫂 (`itowa-ni-chigai-kai`)
 
@@ -8202,7 +8202,7 @@ Measured: The book's paddles, in its pixels, are each 294 from the middle of the
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, right page, second row, third column from the right: 三本かい (右頁、二段目、右から三列目「三本かい」); public domain (保護期間満了); read 2026-11-28.
 
-25 guides, 3 shapes, 35 steps.
+25 guides, 3 shapes, 39 steps.
 
 ## Key lozenge · 鍵菱 (`kagi-bishi`)
 
@@ -8226,7 +8226,7 @@ Measured: The cell's ring is about 322 pixels across. The head of the key covers
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, third row, third column from the right: 丸ニ一ッかぎ (右頁、三段目、右から三列目「丸ニ一ッかぎ」); public domain (保護期間満了); read 2026-11-27.
 
-231 guides, 8 shapes, 331 steps.
+231 guides, 8 shapes, 339 steps.
 
 ## Sonobe plaque · 園部額 (`sonobe-gaku`)
 
@@ -8238,7 +8238,7 @@ Measured: The cell's ring is about 306 pixels across and the plaque about 162 by
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, right page, second row, second column from the right: そのべがく (右頁、二段目、右から二列目「そのべがく」); public domain (保護期間満了); read 2026-11-26.
 
-54 guides, 3 shapes, 66 steps.
+54 guides, 3 shapes, 70 steps.
 
 ## Plaque with the characters two and eight · 額に二八 (`gaku-ni-nihachi`)
 
@@ -8250,7 +8250,7 @@ Measured: The plaque in the cell is about 215 pixels across and 306 high. Its in
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, right page, first row, second column from the right: がくニ二八 (右頁、一段目、右から二列目「がくニ二八」); public domain (保護期間満了); read 2026-11-26.
 
-90 guides, 3 shapes, 107 steps.
+90 guides, 3 shapes, 123 steps.
 
 ## Three umbrellas in a ring · 丸に三本傘 (`maru-ni-sanbon-gasa`)
 
@@ -8262,7 +8262,7 @@ Measured: The book's cell, in its pixels from the ring's centre: the ring from 1
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, third row, first column from the right: 丸ニ三本傘 (左頁、三段目、右から一列目「丸ニ三本傘」); public domain (保護期間満了); read 2026-11-28.
 
-33 guides, 25 shapes, 52 steps.
+33 guides, 25 shapes, 80 steps.
 
 ## Yonezawa flower hat · 花笠米沢 (`hanagasa-yonezawa`)
 
@@ -8274,7 +8274,7 @@ Measured: The canopy in the print spans roughly 328 pixels, with the leafy crown
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, first row, first column from the right: 花かさよねざは (左頁、一段目、右から一列目「花かさよねざは」); public domain (保護期間満了); read 2026-11-27.
 
-137 guides, 5 shapes, 166 steps.
+137 guides, 5 shapes, 177 steps.
 
 ## Woven hat in a circle · 丸に笠 (`maru-ni-kasa`)
 
@@ -8286,7 +8286,7 @@ Measured: The hat covers about 250 pixels of the 311-pixel ring. Equal compass a
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, right page, third row, fourth column from the right: 丸にかさ (右頁、三段目、右から四列目「丸にかさ」); public domain (保護期間満了); read 2026-11-28.
 
-33 guides, 12 shapes, 54 steps.
+33 guides, 12 shapes, 57 steps.
 
 ## Three hats in a round · 三つ笠の丸 (`mitsu-kasa-no-maru`)
 
@@ -8310,7 +8310,7 @@ Measured: The book's hats, in its pixels from the foot of the front hat's crown:
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, right page, second row, fourth column from the right: 柳生笠 (右頁、二段目、右から四列目「柳生笠」); public domain (保護期間満了); read 2026-11-28.
 
-67 guides, 10 shapes, 92 steps.
+67 guides, 10 shapes, 109 steps.
 
 ## Skein-winding frame · 桛 (`kase`)
 
@@ -8348,7 +8348,7 @@ Measured: Three round bands lie on a common horizontal line. Their centres are 5
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, row 4, second column from the right: 三ッ並びかなワ (measured, and drawn with compass and ruler) (左頁、四段目、右から二列目「三ッ並びかなワ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-11 guides, 3 shapes, 26 steps.
+11 guides, 3 shapes, 31 steps.
 
 ## Crossed metal rings · 違い金輪 (`chigai-kanawa`)
 
@@ -8360,7 +8360,7 @@ Measured: The rings have an outer radius of about 93 pixels and an inner radius 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, fourth row, first column from the right: 違ひ金輪 (measured, and drawn with compass and ruler) (左頁、四段目、右から一列目「違ひ金輪」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-10 guides, 2 shapes, 21 steps.
+10 guides, 2 shapes, 23 steps.
 
 ## Crossed metal rings in a thin ring · 糸輪に違い金輪 (`itowa-ni-chigai-kanawa`)
 
@@ -8372,7 +8372,7 @@ Measured: Across the cell's centre line the outer circle measures about 302 pixe
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, first row, second column from the right: 糸ワニちがひ金輪 (measured, and drawn with compass and ruler) (左頁、一段目、右から二列目「糸ワニちがひ金輪」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-12 guides, 3 shapes, 27 steps.
+12 guides, 3 shapes, 29 steps.
 
 ## Fire bell · 半鐘 (`hansho`)
 
@@ -8384,7 +8384,7 @@ Measured: A loop rests above the rounded collar. Four ribs divide five strips of
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, right page, row 3, fourth column from the right: はんしやう (measured, and drawn with compass and ruler) (右頁、三段目、右から四列目「はんしやう」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-101 guides, 2 shapes, 143 steps.
+101 guides, 2 shapes, 164 steps.
 
 ## Star-studded helmet · 星兜 (`hoshi-kabuto`)
 
@@ -8398,7 +8398,7 @@ Measured: Frame 19, in the native crop. The bowl rises to about crop y = 55 and 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, left page, third row, second column from the right: ほしかぶと (左頁、三段目、右から二列目「ほしかぶと」); public domain (保護期間満了); read 2026-12-09.
 
-197 guides, 10 shapes, 249 steps.
+197 guides, 10 shapes, 318 steps.
 
 ## Two opposed sickles · 二つ鎌 (`futatsu-kama`)
 
@@ -8422,7 +8422,7 @@ Measured: The labelled circle is about 315 pixels across. The blade rises from a
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, third row, fourth column from the right: 丸に一ッ鎌 (左頁、三段目、右から四列目「丸に一ッ鎌」); public domain (保護期間満了); read 2026-11-28.
 
-57 guides, 8 shapes, 94 steps.
+57 guides, 8 shapes, 108 steps.
 
 ## Single corded sickle · 一つ鎌 (`hitotsu-kama`)
 
@@ -8434,7 +8434,7 @@ Measured: The book's sickle, in its pixels: the handle 32.5 wide, from the blade
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, second row, fourth column from the right: 一ッかま (左頁、二段目、右から四列目「一ッかま」); public domain (保護期間満了); read 2026-11-28.
 
-103 guides, 12 shapes, 161 steps.
+103 guides, 12 shapes, 181 steps.
 
 ## Manji sickle · 卍鎌 (`manjigama`)
 
@@ -8448,7 +8448,7 @@ Measured: Four broad blades meet tip to shoulder on a circle about 310 pixels ac
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, right page, first row, first column from the right: まんじ鎌 (measured, and drawn with compass and ruler) (右頁、一段目、右から一列目「まんじ鎌」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-18 guides, 9 shapes, 34 steps.
+18 guides, 9 shapes, 43 steps.
 
 ## Six sickles turning around a hub · 六つ鎌 (`mutsu-kama`)
 
@@ -8460,7 +8460,7 @@ Measured: Six handles join the hub in the native cell. The hub radius is about o
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, right page, third row, first column from the right: 六ッ鎌 (右頁、三段目、右から一列目「六ッ鎌」); public domain (保護期間満了); read 2026-11-26.
 
-17 guides, 13 shapes, 32 steps.
+17 guides, 13 shapes, 47 steps.
 
 ## Crossed sickles · 違い鎌 (`chigai-kama`)
 
@@ -8472,7 +8472,7 @@ Measured: The printed blades extend to an overall width of about 320. The two ha
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, fourth row, fourth column from the right: ちがひ鎌 (左頁、四段目、右から四列目「ちがひ鎌」); public domain (保護期間満了); read 2026-11-26.
 
-16 guides, 4 shapes, 29 steps.
+16 guides, 4 shapes, 32 steps.
 
 ## Crossed sickles in a circle · 丸に違い鎌 (`maru-ni-chigai-kama`)
 
@@ -8484,7 +8484,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frame 18, where the book prints its sickles, has one sickle in a ring (丸に一ッ鎌, left page, third row, fourth column) but not two crossed. The motif is the package's 違い鎌 chigai-kama, measured from its cell, frame 18, left page, fourth row, fourth column from the right (ちがひ鎌), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). Its blade tips, the farthest part from the centre, meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の鎌が並ぶ18コマには、輪に入った一つの鎌（「丸に一ッ鎌」、左頁、三段目、右から四列目）はありますが、輪に入った違い鎌はありません。図柄は、紋帳の18コマ、左頁、四段目、右から四列目の「ちがひ鎌」から測った、このパッケージの「違い鎌」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。刃の先（中心からいちばん遠いところ）が、輪の内側の白に接しています。)
 
-18 guides, 5 shapes, 35 steps.
+18 guides, 5 shapes, 38 steps.
 
 ## Folded pot stand · 畳釜敷 (`tatami-kamashiki`)
 
@@ -8496,7 +8496,7 @@ Measured: A nearly regular hexagon divides into six triangles about the center. 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, first row, fourth column from the right: たゝみ／かましき (左頁、一段目、右から四列目「たゝみ／かましき」); public domain (保護期間満了); read 2026-11-26.
 
-226 guides, 6 shapes, 241 steps.
+226 guides, 6 shapes, 295 steps.
 
 ## Six-knotted pot stand · 六つ結び釜敷 (`mutsu-musubi-kamashiki`)
 
@@ -8508,7 +8508,7 @@ Measured: Six curved lobes sit around a ring. Each has two short inward returns.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, third row, third column from the right: 六ッ結びかましき (左頁、三段目、右から三列目「六ッ結びかましき」); public domain (保護期間満了); read 2026-11-27.
 
-27 guides, 8 shapes, 49 steps.
+27 guides, 8 shapes, 76 steps.
 
 ## Eight-loop pot stand · 八つ釜敷 (`yatsu-kamashiki`)
 
@@ -8520,7 +8520,7 @@ Measured: Eight rings overlap their neighbours and cross an inner ring around a 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, left page, fourth row, third column from the right: 八ッかましき (左頁、四段目、右から三列目「八ッかましき」); public domain (保護期間満了); read 2026-11-27.
 
-23 guides, 9 shapes, 39 steps.
+23 guides, 9 shapes, 84 steps.
 
 ## Gion amulet · 祇園守 (`gion-mamori`)
 
@@ -8546,7 +8546,7 @@ Measured: The print shows a broad lozenge about 192 by 152, with an inner openin
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 31, left page, first row, fourth column from the right: きおん守ひし (左頁、一段目、右から四列目「きおん守ひし」); public domain (保護期間満了); read 2026-11-27.
 
-65 guides, 4 shapes, 83 steps.
+65 guides, 4 shapes, 94 steps.
 
 ## Gion amulet amid curling vines · 蔓崩し祇園守 (`tsuru-kuzushi-gion-mamori`)
 
@@ -8558,7 +8558,7 @@ Measured: The cell is about 315 pixels across. Its inner ring reaches about 88 p
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 31, left page, third row, fourth column from the right: つるくづしぎおんまもり (左頁、三段目、右から四列目「つるくづしぎおんまもり」); public domain (保護期間満了); read 2026-11-27.
 
-72 guides, 5 shapes, 106 steps.
+72 guides, 5 shapes, 120 steps.
 
 ## Nail-puller · 釘抜 (`kuginuki`)
 
@@ -8754,7 +8754,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 - Family use / 使用の記録 — Sato (One Satō household in Tome, Miyagi) — Sanuma Rotary Club bulletin, no. 34, member’s account / 佐藤（宮城県登米市の佐藤家） — 佐沼ロータリークラブ週報 第34号・会員の家の記録 ([Source / 出典](https://sanuma-rc.jp/wp-content/uploads/2021-2022_2819_34.pdf))
 
-31 guides, 11 shapes, 48 steps.
+31 guides, 11 shapes, 56 steps.
 
 ## Pinwheel · 風車 (`kazaguruma`)
 
@@ -8778,7 +8778,7 @@ Measured: From the cell, the outside circle is about 154 in radius, the tyre end
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, right page, second row, second column from the right: 六ッワリ源氏車 (右頁、二段目、右から二列目「六ッワリ源氏車」); public domain (保護期間満了); read 2026-11-26.
 
-48 guides, 9 shapes, 64 steps.
+48 guides, 9 shapes, 76 steps.
 
 ## Three-part Genji wheel · 三つ割り源氏車 (`mitsu-wari-genji-guruma`)
 
@@ -8790,7 +8790,7 @@ Measured: The surviving hubs lie roughly 154 from the centre of the plate's circ
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, right page, first row, third column from the right: 三ッワリ源氏車 (右頁、一段目、右から三列目「三ッワリ源氏車」); public domain (保護期間満了); read 2026-11-26.
 
-40 guides, 3 shapes, 52 steps.
+40 guides, 3 shapes, 76 steps.
 
 ## Genji cart wheel in a circle · 丸に源氏車 (`maru-ni-genji-guruma`)
 
@@ -8802,7 +8802,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frame 27, where the book prints its cart wheels, has the whole wheel and the wheel cut into three and into six parts (三ッワリ源氏車, 六ッワリ源氏車), but no wheel in a ring. The motif is the package's 源氏車 genji-guruma, measured from its cell, frame 27, right page, fourth row, second column from the right (源氏車), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The wheel's rim, the farthest part from the centre, meets the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の源氏車が並ぶ27コマには、車輪そのものと、三つや六つに割った車輪（「三ッワリ源氏車」「六ッワリ源氏車」）はありますが、輪に入った車輪はありません。図柄は、紋帳の27コマ、右頁、四段目、右から二列目の「源氏車」から測った、このパッケージの「源氏車」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。車輪の外輪（中心からいちばん遠いところ）が、輪の内側の白に接しています。)
 
-33 guides, 12 shapes, 54 steps.
+33 guides, 12 shapes, 62 steps.
 
 ## Overlapping flower-rimmed wheels · 花車 (`hana-guruma`)
 
@@ -8814,7 +8814,7 @@ Measured: Two similar wheels overlap on an upward diagonal. The front wheel show
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, right page, third row, third column from the right: 花ぐるま (右頁、三段目、右から三列目「花ぐるま」); public domain (保護期間満了); read 2026-11-27.
 
-107 guides, 2 shapes, 121 steps.
+107 guides, 2 shapes, 145 steps.
 
 ## Kinoshita wheel · 木下車 (`kinoshita-guruma`)
 
@@ -8876,7 +8876,7 @@ Measured: The centre of the two rounded lobes is about (144, 164) pixels in the 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, right page, fourth row, first column from the right: ぐんばいうちは (右頁、四段目、右から一列目「ぐんばいうちは」); public domain (保護期間満了); read 2026-12-09.
 
-226 guides, 46 shapes, 330 steps.
+226 guides, 46 shapes, 343 steps.
 
 ## Brazier trivet · 五徳 (`gotoku`)
 
@@ -8936,7 +8936,7 @@ Measured: The book's crest, in its pixels from the centre of its three heads, wh
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, left page, fourth row, first column from the right: 三ッくみことぢ (左頁、四段目、右から一列目「三ッくみことぢ」); public domain (保護期間満了); read 2026-11-28.
 
-76 guides, 3 shapes, 90 steps.
+76 guides, 3 shapes, 96 steps.
 
 ## Three standing koto bridges · 三つ立て琴柱 (`mitsu-tate-kotoji`)
 
@@ -8960,7 +8960,7 @@ Measured: The book's crest, in its pixels from the frame's middle. The volutes a
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, right page, fourth row, fourth column from the right: ことぢにつめ (右頁、四段目、右から四列目「ことぢにつめ」); public domain (保護期間満了); read 2026-11-28.
 
-67 guides, 6 shapes, 94 steps.
+67 guides, 6 shapes, 106 steps.
 
 ## Five angular tops · 五つ独楽 (`itsutsu-goma`)
 
@@ -8984,7 +8984,7 @@ Measured: The book's top, in its pixels from the middle of its box: the face's c
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, left page, third row, third column from the right: 一ッこま (左頁、三段目、右から三列目「一ッこま」); public domain (保護期間満了); read 2026-11-28.
 
-34 guides, 2 shapes, 53 steps.
+34 guides, 2 shapes, 59 steps.
 
 ## Three spinning tops · 三つ独楽 (`mitsu-goma`)
 
@@ -8996,7 +8996,7 @@ Measured: The book's tops, in its pixels from the point where they meet. The upp
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, left page, second row, third column from the right: 三ッこま (左頁、二段目、右から三列目「三ッこま」); public domain (保護期間満了); read 2026-11-28.
 
-66 guides, 4 shapes, 99 steps.
+66 guides, 4 shapes, 107 steps.
 
 ## One spinning top in a circle · 丸に一つ独楽 (`maru-ni-hitotsu-goma`)
 
@@ -9008,7 +9008,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frame 33, where the book prints its spinning tops, has one, three and five tops but none in a ring; its one ringed こま, 太ワニ一ッこま (left page, first row, third column from the right), is a shogi piece (駒), not a top. The motif is the package's 一つ独楽 hitotsu-goma, measured from its cell, frame 33, left page, third row, third column from the right (一ッこま), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). The top's farthest points are the two outside corners of its face, 94.66 from the centre in the plain drawing, where the layout circle is 96 (the spindle's ends reach 87.98). It is scaled by 75.7 / 94.66 (0.80), so those corners stand 75.7 from the centre, 0.79 of the radius, the package's ring clearance, at the ring's white; the spindle's ends reach 70.36. (1892年の紋帳に、この紋そのものの図はありません。紋帳の独楽が並ぶ33コマには、一つ、三つ、五つの独楽はありますが、輪に入った独楽はありません。輪に入った「こま」は「太ワニ一ッこま」（左頁、一段目、右から三列目）だけで、これは独楽ではなく将棋の駒です。図柄は、紋帳の33コマ、左頁、三段目、右から三列目の「一ッこま」から測った、このパッケージの「一つ独楽」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。独楽でいちばん遠くまで届くのは、面の外側の二つの角です。輪のない「一つ独楽」の絵では、この角は中心から94.66の距離にあります（心棒の先は87.98）。長さはどれも図の単位で、図の円の半径は96です。これを75.7÷94.66（約0.80）倍に縮めるので、角は中心から75.7（図の円の半径の0.79）、つまりこのパッケージが輪の内側に残す白の縁に来ます。心棒の先は70.36になります。)
 
-36 guides, 3 shapes, 59 steps.
+36 guides, 3 shapes, 65 steps.
 
 ## Three spinning tops in a circle · 丸に三つ独楽 (`maru-ni-mitsu-goma`)
 
@@ -9020,7 +9020,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frame 33, where the book prints its spinning tops, has one, three and five tops but none in a ring; its one ringed こま, 太ワニ一ッこま (left page, first row, third column from the right), is a shogi piece (駒), not a top. The motif is the package's 三つ独楽 mitsu-goma, measured from its cell, frame 33, left page, second row, third column from the right (三ッこま), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). Its tops, which reach 95.25 of the page's 96 from the centre, are scaled to 0.79 of the radius, so they meet the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の独楽が並ぶ33コマには、一つ、三つ、五つの独楽はありますが、輪に入った独楽はありません。輪に入った「こま」は「太ワニ一ッこま」（左頁、一段目、右から三列目）だけで、これは独楽ではなく将棋の駒です。図柄は、紋帳の33コマ、左頁、二段目、右から三列目の「三ッこま」から測った、このパッケージの「三つ独楽」です。大きさだけを変え、このパッケージの中輪（ルール6）に、輪の内側の白を残して収めています。中心から、頁の96に対して95.25まで届く独楽を、半径の0.79倍まで縮め、輪の内側の白に接するようにしています。)
 
-68 guides, 5 shapes, 105 steps.
+68 guides, 5 shapes, 113 steps.
 
 ## Three tiers of fan paper · 三階地紙 (`sangai-jigami`)
 
@@ -9070,7 +9070,7 @@ Measured: The print is roughly 322 by 137 pixels. The top bridge's crown is abou
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, left page, fourth row, third column from the right: 三ッ三味こま (左頁、四段目、右から三列目「三ッ三味こま」); public domain (保護期間満了); read 2026-12-08.
 
-33 guides, 3 shapes, 49 steps.
+33 guides, 3 shapes, 59 steps.
 
 ## One shamisen bridge · 一つ三味駒 (`hitotsu-shamigoma`)
 
@@ -9082,7 +9082,7 @@ Measured: The book's bridge, in its pixels: 300 across the foot, 163 across the 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, left page, first row, fourth column from the right: 一ッ三味こま (左頁、一段目、右から四列目「一ッ三味こま」); public domain (保護期間満了); read 2026-11-28.
 
-16 guides, 1 shapes, 24 steps.
+16 guides, 1 shapes, 27 steps.
 
 ## Shogi piece · 将棋駒 (`shogi-koma`)
 
@@ -9130,7 +9130,7 @@ Measured: Three pointed fabric hoods face out from an open centre. Three round k
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, right page, row 2, fourth column from the right: 三ッ陣づきん (measured, and drawn with compass and ruler) (右頁、二段目、右から四列目「三ッ陣づきん」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-28 guides, 9 shapes, 50 steps.
+28 guides, 9 shapes, 59 steps.
 
 ## Six hoods in a thin ring · 糸輪に六つ頭巾 (`itowa-ni-mutsu-zukin`)
 
@@ -9154,7 +9154,7 @@ Measured: A single soft hood has a rounded crown and wide dropped shoulders, wit
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, right page, row 1, fourth column from the right: 中ワニ一ッづきん (measured, and drawn with compass and ruler) (右頁、一段目、右から四列目「中ワニ一ッづきん」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-25 guides, 2 shapes, 42 steps.
+25 guides, 2 shapes, 45 steps.
 
 ## Sandbar tray · 州浜 (`suhama`)
 
@@ -9295,7 +9295,7 @@ Measured: The outer circle and inner rim in the cell are about 154 and 142 in ra
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, right page, fourth row, second column from the right: 四文銭 (右頁、四段目、右から二列目「四文銭」); public domain (保護期間満了); read 2026-11-26.
 
-37 guides, 1 shapes, 58 steps.
+37 guides, 1 shapes, 60 steps.
 
 ## Hasebe coins · 長谷部銭 (`hasebe-zeni`)
 
@@ -9331,7 +9331,7 @@ Measured: The print spans about 289 wide by 187 high. The ruled courses rise abo
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, left page, fourth row, first column from the right: 角たから結 (左頁、四段目、右から一列目「角たから結」); public domain (保護期間満了); read 2026-11-28.
 
-65 guides, 12 shapes, 70 steps.
+65 guides, 12 shapes, 79 steps.
 
 ## Rounded treasure knot in a circle · 丸に宝結び (`maru-ni-takara-musubi`)
 
@@ -9343,7 +9343,7 @@ Measured: The cell has six rounded outer turns, with broader loops on the left a
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, left page, second row, first column from the right: 丸に宝むすび (左頁、二段目、右から一列目「丸に宝むすび」); public domain (保護期間満了); read 2026-11-28.
 
-38 guides, 13 shapes, 54 steps.
+38 guides, 13 shapes, 63 steps.
 
 ## Angular treasure knot in a thread ring · 糸輪に宝結び (`itowa-ni-takara-musubi`)
 
@@ -9355,7 +9355,7 @@ Measured: The printed knot spans about 286 across a ring 312 across. The angular
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, left page, first row, first column from the right: 糸ワニ宝結び (左頁、一段目、右から一列目「糸ワニ宝結び」); public domain (保護期間満了); read 2026-11-28.
 
-66 guides, 13 shapes, 74 steps.
+66 guides, 13 shapes, 83 steps.
 
 ## Three joined weaving beams · 三つ千切 (`mitsu-chigiri`)
 
@@ -9439,7 +9439,7 @@ Measured: The three figures turn through equal angles about a shared centre.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, left page, third row, fourth column from the right: 三ッちやうちん (左頁、三段目、右から四列目「三ッちやうちん」); public domain (保護期間満了); read 2026-11-26.
 
-31 guides, 3 shapes, 48 steps.
+31 guides, 3 shapes, 57 steps.
 
 ## Paper lantern in a circle · 丸に提灯 (`maru-ni-chochin`)
 
@@ -9475,7 +9475,7 @@ Measured: The large rounded wood body nearly touches the thin frame. Its offset 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, right page, second row, first column from the right: 糸ワニつち (右頁、二段目、右から一列目「糸ワニつち」); public domain (保護期間満了); read 2026-11-26.
 
-129 guides, 2 shapes, 150 steps.
+129 guides, 2 shapes, 181 steps.
 
 ## Mallet · 槌 (`tsuchi`)
 
@@ -9487,7 +9487,7 @@ Measured: The 1892 crest book's つち (frame 22, left page, row 4, the leftmost
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, fourth row, fourth column from the right: つち (measured, and drawn with compass and ruler) (左頁、四段目、右から四列目「つち」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-05.
 
-103 guides, 4 shapes, 132 steps.
+103 guides, 4 shapes, 156 steps.
 
 ## Three rounded mallet heads · 三つ横槌 (`mitsu-yoko-tsuchi`)
 
@@ -9499,7 +9499,7 @@ Measured: The book's crest, in its pixels from the point where the heads meet: t
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, right page, third row, first column from the right: 三ッよこつち (右頁、三段目、右から一列目「三ッよこつち」); public domain (保護期間満了); read 2026-11-28.
 
-28 guides, 5 shapes, 48 steps.
+28 guides, 5 shapes, 58 steps.
 
 ## Five mallets · 五つ槌 (`itsutsu-tsuchi`)
 
@@ -9511,7 +9511,7 @@ Measured: The book's mallets, in its pixels from their middle: the heads' middle
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, right page, first row, first column from the right: 五ッつち (右頁、一段目、右から一列目「五ッつち」); public domain (保護期間満了); read 2026-11-28.
 
-47 guides, 10 shapes, 67 steps.
+47 guides, 10 shapes, 76 steps.
 
 ## Wheel of mallets · 槌車 (`tsuchi-guruma`)
 
@@ -9523,7 +9523,7 @@ Measured: The book's crest, in its pixels from the hub's centre: the hub 24 in r
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, left page, third row, fourth column from the right: つち車 (左頁、三段目、右から四列目「つち車」); public domain (保護期間満了); read 2026-11-28.
 
-58 guides, 17 shapes, 92 steps.
+58 guides, 17 shapes, 107 steps.
 
 ## Five mallets in a thread ring · 糸輪に五つ槌 (`itowa-ni-itsutsu-tsuchi`)
 
@@ -9535,7 +9535,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frame 23, where the book prints its mallets, has one mallet in a thread ring (糸ワニつち, right page, second row, first column) but not five. The motif is the package's 五つ槌 itsutsu-tsuchi, measured from its cell, frame 23, right page, first row, first column from the right (五ッつち), unchanged but for its size, set in the package's thread ring with the package's white inside it, as the package's other thread-ringed crests set their motifs (糸輪に三つ矢 itowa-ni-mitsu-ya, 糸輪に菊菱): its farthest point at the white, 0.94 of the radius; its mallets' outer corners, on the plain crest's layout circle, meet the white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の槌が並ぶ23コマには、糸輪に入った一つの槌（「糸ワニつち」、右頁、二段目、右から一列目）はありますが、五つ槌はありません。図柄は、紋帳の23コマ、右頁、一段目、右から一列目の「五ッつち」から測った、このパッケージの「五つ槌」で、大きさだけを変えて、このパッケージの糸輪に、輪の内側の白を残して収めています。このパッケージのほかの糸輪の紋（「糸輪に三つ矢」「糸輪に菊菱」など）と同じように、いちばん遠いところが輪の内側の白に接し、半径の0.94倍まで届きます。もとの紋で配置円の上にある槌の外側の角が、輪の内側の白に接しています。)
 
-49 guides, 11 shapes, 73 steps.
+49 guides, 11 shapes, 82 steps.
 
 ## Hand drum with cord · 紐付き鼓 (`himotsuki-tsuzumi`)
 
@@ -9547,7 +9547,7 @@ Measured: The head and its inner disc share a centre. The cord loops follow the 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, right page, third row, third column from the right: 紐付つづみ (右頁、三段目、右から三列目「紐付つづみ」); public domain (保護期間満了); read 2026-11-26.
 
-128 guides, 7 shapes, 171 steps.
+128 guides, 7 shapes, 199 steps.
 
 ## Hand drum · 鼓 (`tsuzumi`)
 
@@ -9559,7 +9559,7 @@ Measured: The two heads overlap with a broad crescent visible above the front fa
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, right page, fourth row, third column from the right: つづみ (右頁、四段目、右から三列目「つづみ」); public domain (保護期間満了); read 2026-11-26.
 
-108 guides, 4 shapes, 129 steps.
+108 guides, 4 shapes, 160 steps.
 
 ## Crossed drum bodies · 違い鼓胴 (`chigai-kodo`)
 
@@ -9583,7 +9583,7 @@ Measured: The book's crest, in its pixels from the middle, mirrored about the up
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, right page, third row, fourth column from the right: 違ひつゞみ (右頁、三段目、右から四列目「違ひつゞみ」); public domain (保護期間満了); read 2026-11-28.
 
-24 guides, 6 shapes, 39 steps.
+24 guides, 6 shapes, 42 steps.
 
 ## Two drum bodies side by side · 並び鼓胴 (`narabi-kodo`)
 
@@ -9647,7 +9647,7 @@ Measured: The cell is about 291 pixels wide and 285 high. The two tallest strips
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, right page, fourth row, third column from the right: のしてふ (右頁、四段目、右から三列目「のしてふ」); public domain (保護期間満了); read 2026-11-27.
 
-54 guides, 4 shapes, 71 steps.
+54 guides, 4 shapes, 81 steps.
 
 ## Bundled noshi · 束ね熨斗 (`tabane-noshi`)
 
@@ -9659,7 +9659,7 @@ Measured: The book's crest, in its pixels from the middle of its tie. Its four q
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, right page, third row, third column from the right: たば糸のし (右頁、三段目、右から三列目「たば糸のし」); public domain (保護期間満了); read 2026-11-28.
 
-69 guides, 2 shapes, 87 steps.
+69 guides, 2 shapes, 103 steps.
 
 ## Noshi strips in a ring · 熨斗の丸 (`noshi-no-maru`)
 
@@ -9671,7 +9671,7 @@ Measured: The book's crest, in its pixels from its middle. The six lines of the 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, right page, second row, fourth column from the right: のし丸 (右頁、二段目、右から四列目「のし丸」); public domain (保護期間満了); read 2026-11-28.
 
-61 guides, 6 shapes, 92 steps.
+61 guides, 6 shapes, 112 steps.
 
 ## Three divided shuttlecock vanes · 三つ割り羽根 (`mitsuwari-hane`)
 
@@ -9683,7 +9683,7 @@ Measured: The three weights interrupt the rim, and the matching curved links mee
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, right page, third row, first column from the right: 三ッワリ羽根 (右頁、三段目、右から一列目「三ッワリ羽根」); public domain (保護期間満了); read 2026-11-26.
 
-20 guides, 7 shapes, 39 steps.
+20 guides, 7 shapes, 45 steps.
 
 ## Shuttlecock with three vanes · 三つ羽根 (`mitsu-hane`)
 
@@ -9721,7 +9721,7 @@ Measured: At the drawing's scale the printed mouth spans about 180 units and the
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, second row, first column from the right: ふくろ (左頁、二段目、右から一列目「ふくろ」); public domain (保護期間満了); read 2026-12-08.
 
-100 guides, 7 shapes, 149 steps.
+100 guides, 7 shapes, 165 steps.
 
 ## Upright drawstring bag in a circle · 中輪に立ち袋 (`chuwa-ni-tachi-fukuro`)
 
@@ -9733,7 +9733,7 @@ Measured: The cell has a circle about 305 pixels across and a pouch body about 1
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, fourth row, first column from the right: 中ワニ立ふくろ (左頁、四段目、右から一列目「中ワニ立ふくろ」); public domain (保護期間満了); read 2026-11-27.
 
-329 guides, 17 shapes, 380 steps.
+329 guides, 17 shapes, 463 steps.
 
 ## Square bag in a thread ring · 糸輪に角袋 (`itowa-ni-kaku-fukuro`)
 
@@ -9745,7 +9745,7 @@ Measured: The pouch has broad angled shoulders, a four-loop knot and a short han
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, third row, second column from the right: 糸ワニ角袋 (左頁、三段目、右から二列目「糸ワニ角袋」); public domain (保護期間満了); read 2026-11-26.
 
-219 guides, 2 shapes, 239 steps.
+219 guides, 2 shapes, 287 steps.
 
 ## Two bags in a thin ring · 細輪に二つ袋 (`hosowa-ni-futatsu-fukuro`)
 
@@ -9757,7 +9757,7 @@ Measured: The two opposed pouches nearly meet at their rounded bellies. The crop
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, first row, second column from the right: 細ワニ二ッ袋 (左頁、一段目、右から二列目「細ワニ二ッ袋」); public domain (保護期間満了); read 2026-11-26.
 
-98 guides, 9 shapes, 135 steps.
+98 guides, 9 shapes, 154 steps.
 
 ## Two bags in a circle · 丸に二つ袋 (`maru-ni-futatsu-fukuro`)
 
@@ -9769,7 +9769,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frame 32, where the book prints its bags, has the two bags only in a thin ring (細ワニ二ッ袋, left page, first row, second column from the right), not in a medium ring. The bags are that cell's, as the package's 細輪に二つ袋 hosowa-ni-futatsu-fukuro draws them, unchanged but for their size; the thin ring is replaced by the package's medium ring with the package's white inside it (rule 6), and the flaps' shoulders, the bags' farthest points, reach 0.79 of the radius, the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の袋が並ぶ32コマには、細輪に入った二つ袋（「細ワニ二ッ袋」、左頁、一段目、右から二列目）はありますが、中輪に入ったものはありません。袋は、このパッケージの「細輪に二つ袋」が描くその図の袋で、大きさだけを変えています。細輪をこのパッケージの中輪（ルール6）に替え、輪の内側の白を残して、いちばん遠い袋口の肩が半径の0.79倍、輪の内側の白に届くようにしています。)
 
-98 guides, 9 shapes, 135 steps.
+98 guides, 9 shapes, 154 steps.
 
 ## Ship under sail · 帆掛け船 (`hokake-bune`)
 
@@ -9817,7 +9817,7 @@ Measured: The printed design has a radius of about 150 out to the scallops. The 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, right page, third row, first column from the right: 花ふんどう (右頁、三段目、右から一列目「花ふんどう」); public domain (保護期間満了); read 2026-11-26.
 
-45 guides, 1 shapes, 56 steps.
+45 guides, 1 shapes, 64 steps.
 
 ## Flower scale weight in a circle · 丸に花分銅 (`maru-ni-hana-fundo`)
 
@@ -9889,7 +9889,7 @@ Measured: The printed pair has nearly level rims and bases. The cord ornaments a
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, left page, third row, third column from the right: 二ッ瓶子 (左頁、三段目、右から三列目「二ッ瓶子」); public domain (保護期間満了); read 2026-11-26.
 
-55 guides, 6 shapes, 73 steps.
+55 guides, 6 shapes, 86 steps.
 
 ## Sake flask in a circle · 丸に瓶子 (`maru-ni-heishi`)
 
@@ -9901,7 +9901,7 @@ Measured: The book's crest, in its pixels from the ring's centre: the ring from 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, left page, first row, third column from the right: 丸に瓶子 (左頁、一段目、右から三列目「丸に瓶子」); public domain (保護期間満了); read 2026-11-28.
 
-47 guides, 5 shapes, 67 steps.
+47 guides, 5 shapes, 72 steps.
 
 ## Three sake flasks · 三つ瓶子 (`mitsu-heishi`)
 
@@ -9913,7 +9913,7 @@ Measured: The book's flasks, in its pixels from the middle: each 162.5 high and 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, left page, first row, fourth column from the right: 三ッ瓶子 (左頁、一段目、右から四列目「三ッ瓶子」); public domain (保護期間満了); read 2026-11-28.
 
-93 guides, 12 shapes, 116 steps.
+93 guides, 12 shapes, 133 steps.
 
 ## Two sake flasks in a cut-corner square · 隅切り角に二つ瓶子 (`sumikiri-kaku-ni-futatsu-heishi`)
 
@@ -9925,7 +9925,7 @@ Measured: The original frame’s inner width is slightly more than seven tenths 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, left page, second row, third column from the right: すみ切角ニ二ッへいし (左頁、二段目、右から三列目「すみ切角ニ二ッへいし」); public domain (保護期間満了); read 2026-11-26.
 
-71 guides, 7 shapes, 91 steps.
+71 guides, 7 shapes, 104 steps.
 
 ## Sail in a circle · 丸に帆 (`maru-ni-ho`)
 
@@ -9937,7 +9937,7 @@ Measured: The printed yard spans about three fifths of the outer ring. The drawn
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, left page, fourth row, first column from the right: 丸に帆 (左頁、四段目、右から一列目「丸に帆」); public domain (保護期間満了); read 2026-11-26.
 
-29 guides, 3 shapes, 46 steps.
+29 guides, 3 shapes, 48 steps.
 
 ## Two turning sails · 二つ帆巴 (`futatsu-ho-tomoe`)
 
@@ -9949,7 +9949,7 @@ Measured: Two opposing sails follow a round outline about 310 pixels across. Eac
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, left page, first row, second column from the right: 二ッ帆ともゑ (measured, and drawn with compass and ruler) (左頁、一段目、右から二列目「二ッ帆ともゑ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-34 guides, 4 shapes, 47 steps.
+34 guides, 4 shapes, 52 steps.
 
 ## Three sails in a ring · 丸に三つ帆 (`maru-ni-mitsu-ho`)
 
@@ -9961,7 +9961,7 @@ Measured: The book's cell, in its pixels from the ring's centre: the ring from 1
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, left page, fourth row, second column from the right: 丸に三ッ帆 (左頁、四段目、右から二列目「丸に三ッ帆」); public domain (保護期間満了); read 2026-11-28.
 
-44 guides, 13 shapes, 64 steps.
+44 guides, 13 shapes, 72 steps.
 
 ## Five sails gathered at the centre · 五つ寄せ帆 (`itsutsu-yose-ho`)
 
@@ -9985,7 +9985,7 @@ Measured: The outside edge follows the arc of a round crest. Both free sides mee
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, left page, second row, second column from the right: だき帆の丸 (左頁、二段目、右から二列目「だき帆の丸」); public domain (保護期間満了); read 2026-11-27.
 
-25 guides, 2 shapes, 37 steps.
+25 guides, 2 shapes, 42 steps.
 
 ## Two sails in a thread ring · 糸輪に帆菱 (`itowa-ni-hobishi`)
 
@@ -9997,7 +9997,7 @@ Measured: The book's cell, in its pixels from the round's centre: the thread rin
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, left page, third row, first column from the right: 糸ワニ帆ひし (左頁、三段目、右から一列目「糸ワニ帆ひし」); public domain (保護期間満了); read 2026-11-28.
 
-49 guides, 8 shapes, 74 steps.
+49 guides, 8 shapes, 80 steps.
 
 ## Five sacred jewels · 五つ玉 (`itsutsu-tama`)
 
@@ -10009,7 +10009,7 @@ Measured: The jewel faces and their bands repeat in five equal sectors.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, left page, fourth row, second column from the right: 五ッたま (左頁、四段目、右から二列目「五ッたま」); public domain (保護期間満了); read 2026-11-26.
 
-13 guides, 5 shapes, 27 steps.
+13 guides, 5 shapes, 49 steps.
 
 ## Sacred jewel in a medium ring · 中輪に玉 (`chuwa-ni-tama`)
 
@@ -10021,7 +10021,7 @@ Measured: The book's crest, in its pixels from the ring's centre: the ring from 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, left page, third row, second column from the right: 中ワニ玉 (左頁、三段目、右から二列目「中ワニ玉」); public domain (保護期間満了); read 2026-11-28.
 
-21 guides, 2 shapes, 36 steps.
+21 guides, 2 shapes, 41 steps.
 
 ## Three sacred jewels in a medium ring · 中輪に三つ玉 (`chuwa-ni-mitsu-tama`)
 
@@ -10033,7 +10033,7 @@ Measured: The small jewels turn in three equal sectors around the same point.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, left page, first row, third column from the right: 中ワニ三ッ玉 (左頁、一段目、右から三列目「中ワニ三ッ玉」); public domain (保護期間満了); read 2026-11-26.
 
-25 guides, 4 shapes, 44 steps.
+25 guides, 4 shapes, 56 steps.
 
 ## Crossed battle axes · 違い鉞 (`chigai-masakari`)
 
@@ -10069,7 +10069,7 @@ Measured: The printed ring is about 153 in radius; the two shaft centres are abo
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, left page, first row, first column from the right: 細二本まさかり (左頁、一段目、右から一列目「細二本まさかり」); public domain (保護期間満了); read 2026-11-26.
 
-56 guides, 5 shapes, 70 steps.
+56 guides, 5 shapes, 78 steps.
 
 ## Three turning axes in a thin ring · 細三つ鉞 (`hoso-mitsu-masakari`)
 
@@ -10081,7 +10081,7 @@ Measured: Each swept head reaches roughly 132 from the centre in the printed cir
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, right page, first row, fourth column from the right: 細三ッまさかり (右頁、一段目、右から四列目「細三ッまさかり」); public domain (保護期間満了); read 2026-11-26.
 
-40 guides, 7 shapes, 59 steps.
+40 guides, 7 shapes, 73 steps.
 
 ## Five axes around a hub · 五つ鉞 (`itsutsu-masakari`)
 
@@ -10093,7 +10093,7 @@ Measured: The printed hub radius is about 22, its arm reaches about 149 out and 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, right page, second row, fourth column from the right: 五ッまさかり (右頁、二段目、右から四列目「五ッまさかり」); public domain (保護期間満了); read 2026-11-26.
 
-51 guides, 11 shapes, 75 steps.
+51 guides, 11 shapes, 99 steps.
 
 ## Outlined measuring box · 陰の枡 (`kage-no-masu`)
 
@@ -10153,7 +10153,7 @@ Measured: The stack spans about 222 wide at the bottom, 160 at the middle and 90
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 31, left page, second row, third column from the right: 糸ワニ三がい升 (左頁、二段目、右から三列目「糸ワニ三がい升」); public domain (保護期間満了); read 2026-11-26.
 
-40 guides, 4 shapes, 52 steps.
+40 guides, 4 shapes, 61 steps.
 
 ## Plum blossom in two stacked measuring boxes · 重ね枡に梅 (`kasane-masu-ni-ume`)
 
@@ -10165,7 +10165,7 @@ Measured: From the cell, with the upright square's outer corners on the layout c
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 31, left page, second row, second column from the right: かさね升ニ梅 (左頁、二段目、右から二列目「かさね升ニ梅」); public domain (保護期間満了); read 2026-12-06.
 
-57 guides, 3 shapes, 72 steps.
+57 guides, 3 shapes, 73 steps.
 
 ## Large split ivy in three measuring boxes · 三つ枡大割蔦 (`mitsu-masu-owari-tsuta`)
 
@@ -10201,7 +10201,7 @@ Measured: Three broad capes, three triangular hats and paired balancing weights 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, left page, third row, first column from the right: 三ッまめぞう (左頁、三段目、右から一列目「三ッまめぞう」); public domain (保護期間満了); read 2026-11-26.
 
-59 guides, 24 shapes, 88 steps.
+59 guides, 24 shapes, 98 steps.
 
 ## Ball in a six-point holder · 鞠挟みに鞠 (`maribasami-ni-mari`)
 
@@ -10213,7 +10213,7 @@ Measured: The ball spans just over half the breadth of the holder. Its seam runs
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, right page, second row, third column from the right: まり挟ニまり (右頁、二段目、右から三列目「まり挟ニまり」); public domain (保護期間満了); read 2026-11-26.
 
-18 guides, 2 shapes, 30 steps.
+18 guides, 2 shapes, 32 steps.
 
 ## Ball holder in a circle · 丸に鞠挟み (`maru-ni-maribasami`)
 
@@ -10275,7 +10275,7 @@ Measured: The crossed arrows of the 1892 crest book (frame 29, 違ひ矢), in un
 
 Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, first row, first column counted from the right: 違ひ矢 (measured, and drawn with compass and ruler) (左頁、一段目、右から一列目「違ひ矢」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
 
-85 guides, 2 shapes, 97 steps.
+85 guides, 2 shapes, 121 steps.
 
 ## Arrow nock · 矢筈 (`yahazu`)
 
@@ -10323,7 +10323,7 @@ Measured: The three nock ends extend farther from the intersection than the smal
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, second row, second column from the right: 三ッ矢違 (左頁、二段目、右から二列目「三ッ矢違」); public domain (保護期間満了); read 2026-11-27.
 
-49 guides, 3 shapes, 58 steps.
+49 guides, 3 shapes, 97 steps.
 
 ## Crossed arrows in a circle · 丸に違い矢 (`maru-ni-chigai-ya`)
 
@@ -10335,7 +10335,7 @@ Measured: Measured from the book's ringed cell 丸に違矢, in units of half a 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, second row, first column counted from the right: 丸に違矢 (measured, and drawn with compass and ruler) (左頁、二段目、右から一列目「丸に違矢」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
-75 guides, 3 shapes, 85 steps.
+75 guides, 3 shapes, 109 steps.
 
 ## Arrow nock in a circle · 丸に矢筈 (`maru-ni-yahazu`)
 
@@ -10359,7 +10359,7 @@ Measured: The upright shaft spans the inner circle. Each vane is about a fifth o
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, right page, third row, fourth column from the right: 丸ニ一本矢 (右頁、三段目、右から四列目「丸ニ一本矢」); public domain (保護期間満了); read 2026-11-27.
 
-39 guides, 2 shapes, 47 steps.
+39 guides, 2 shapes, 59 steps.
 
 ## Crossed arrow nocks in a circle · 丸に違い矢筈 (`maru-ni-chigai-yahazu`)
 
@@ -10383,7 +10383,7 @@ Measured: Measured from the book's cell 二本ならび矢, in units of half a s
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, right page, fourth row, fourth column counted from the right: 二本ならび矢 (measured, and drawn with compass and ruler) (右頁、四段目、右から四列目「二本ならび矢」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
-73 guides, 2 shapes, 80 steps.
+73 guides, 2 shapes, 104 steps.
 
 ## Arrows side by side in a circle · 丸に並び矢 (`maru-ni-narabi-ya`)
 
@@ -10395,7 +10395,7 @@ Measured: Measured from the book's ringed pair 丸に二本矢, in units of half
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, third row, first column counted from the right: 丸に二本矢 (measured, and drawn with compass and ruler) (左頁、三段目、右から一列目「丸に二本矢」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
-74 guides, 3 shapes, 84 steps.
+74 guides, 3 shapes, 108 steps.
 
 ## Three arrows in a thread ring · 糸輪に三つ矢 (`itowa-ni-mitsu-ya`)
 
@@ -10407,7 +10407,7 @@ Measured: The three axes meet at 120 degrees. The two off-centre shafts use the 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, first row, second column from the right: 糸ニ三ッ矢 (左頁、一段目、右から二列目「糸ニ三ッ矢」); public domain (保護期間満了); read 2026-11-27.
 
-115 guides, 5 shapes, 131 steps.
+115 guides, 5 shapes, 167 steps.
 
 ## Three crossed arrows in a circle · 丸に三つ違い矢 (`maru-ni-mitsu-chigai-ya`)
 
@@ -10419,7 +10419,7 @@ Measured: The crossing sits below the ring's centre. The two diagonal shafts are
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, third row, fourth column from the right: 丸ニ三ッちがひ矢 (左頁、三段目、右から四列目「丸ニ三ッちがひ矢」); public domain (保護期間満了); read 2026-11-27.
 
-85 guides, 4 shapes, 98 steps.
+85 guides, 4 shapes, 135 steps.
 
 ## Three arrows in a circle · 丸に三つ矢 (`maru-ni-mitsu-ya`)
 
@@ -10431,7 +10431,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frame 29, where the book prints its arrows, has the three arrows only in a thread ring (糸ニ三ッ矢, left page, first row, second column from the right), not in a medium ring. The arrows are that cell's, as the package's 糸輪に三つ矢 itowa-ni-mitsu-ya draws them, unchanged but for their size; the thread ring is replaced by the package's medium ring with the package's white inside it (rule 6), and the arrows' tips reach 0.79 of the radius, the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の矢が並ぶ29コマには、糸輪に入った三つ矢（「糸ニ三ッ矢」、左頁、一段目、右から二列目）はありますが、中輪に入ったものはありません。矢は、このパッケージの「糸輪に三つ矢」が描くその図の矢で、大きさだけを変えています。糸輪をこのパッケージの中輪（ルール6）に替え、輪の内側の白を残して、矢の先が半径の0.79倍、輪の内側の白に届くようにしています。)
 
-115 guides, 5 shapes, 131 steps.
+115 guides, 5 shapes, 167 steps.
 
 ## Three arrows side by side · 三本並び矢 (`sanbon-narabi-ya`)
 
@@ -10443,7 +10443,7 @@ Measured: The printed shafts are nearly 104 pixels apart. On the drawing's worki
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, third row, second column from the right: 三本並矢 (左頁、三段目、右から二列目「三本並矢」); public domain (保護期間満了); read 2026-11-27.
 
-108 guides, 3 shapes, 117 steps.
+108 guides, 3 shapes, 153 steps.
 
 ## Eight-arrow wheel · 八つ矢車 (`yatsu-yaguruma`)
 
@@ -10479,7 +10479,7 @@ Measured: The top feathered shaft and the three flared blades use alternating ra
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, left page, first row, third column from the right: 三ッけん矢 (左頁、一段目、右から三列目「三ッけん矢」); public domain (保護期間満了); read 2026-11-27.
 
-118 guides, 7 shapes, 136 steps.
+118 guides, 7 shapes, 172 steps.
 
 ## Crossed spears · 槍違い打ち締め (`yari-chigai-uchishime`)
 
@@ -10493,7 +10493,7 @@ Measured: Frame 27, in crop pixels. The two printed curl tips differ by about 13
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, right page, fourth row, first column from the right: やりちがひ打メ (右頁、四段目、右から一列目「やりちがひ打メ」); public domain (保護期間満了); read 2026-12-09.
 
-33 guides, 3 shapes, 60 steps.
+33 guides, 3 shapes, 66 steps.
 
 ## Knotted cotton · 結綿 (`yuiwata`)
 
@@ -10505,7 +10505,7 @@ Measured: The high scalloped fan, the short lower ends and the three binding ban
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, right page, third row, first column from the right: ゆひワた (右頁、三段目、右から一列目「ゆひワた」); public domain (保護期間満了); read 2026-11-26.
 
-67 guides, 1 shapes, 96 steps.
+67 guides, 1 shapes, 104 steps.
 
 ## Knotted cotton lozenge · 結綿菱 (`yuiwata-bishi`)
 
@@ -10517,7 +10517,7 @@ Measured: The printed outline is about 282 across and 255 high, with four fine f
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, right page, fourth row, first column from the right: ゆひワたひし (右頁、四段目、右から一列目「ゆひワたひし」); public domain (保護期間満了); read 2026-11-27.
 
-48 guides, 5 shapes, 75 steps.
+48 guides, 5 shapes, 84 steps.
 
 ## Three knotted cotton bundles · 三つ結綿 (`mitsu-yuiwata`)
 
@@ -10529,7 +10529,7 @@ Measured: Three exact turns regularise the spacing around the printed centre. Th
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, right page, first row, second column from the right: 三ッゆひワた (右頁、一段目、右から二列目「三ッゆひワた」); public domain (保護期間満了); read 2026-11-26.
 
-67 guides, 3 shapes, 97 steps.
+67 guides, 3 shapes, 124 steps.
 
 ## Five bows · 五つ弓 (`itsutsu-yumi`)
 
@@ -10553,7 +10553,7 @@ Measured: The book's bows, in its pixels from the middle of the crossing, for th
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, right page, first row, first column from the right: ちがひ弓 (右頁、一段目、右から一列目「ちがひ弓」); public domain (保護期間満了); read 2026-11-28.
 
-22 guides, 4 shapes, 34 steps.
+22 guides, 4 shapes, 40 steps.
 
 ## String-spun spool · 輪鼓 (`ryugo`)
 
@@ -10797,7 +10797,7 @@ Measured: The ruled rails in the book follow the two slopes and the upright. The
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 6, right page, second row, fourth column from the right: 三ッいげた (右頁、二段目、右から四列目「三ッいげた」); public domain (保護期間満了); read 2026-11-27.
 
-49 guides, 6 shapes, 58 steps.
+49 guides, 6 shapes, 64 steps.
 
 ## Well frame in a circle · 丸に井桁 (`maru-ni-igeta`)
 
@@ -10831,7 +10831,7 @@ Measured: Three stepped seams divide the circular field on equal axes. A second 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 6, right page, third row, fourth column from the right: 糸ワニ三ッ割いげた (右頁、三段目、右から四列目「糸ワニ三ッ割いげた」); public domain (保護期間満了); read 2026-11-27.
 
-100 guides, 4 shapes, 115 steps.
+100 guides, 4 shapes, 157 steps.
 
 ## Three combined well frames · 組合せ三つ井桁 (`kumiawase-mitsu-igeta`)
 
@@ -10905,7 +10905,7 @@ Measured: Four clipped corners and four small side notches surround a central lo
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 6, left page, second row, first column from the right: 折こミ井 (measured, and drawn with compass and ruler) (左頁、二段目、右から一列目「折こミ井」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-53 guides, 1 shapes, 58 steps.
+53 guides, 1 shapes, 78 steps.
 
 ## Joined folded well curb · 折り組み井 (`orikumi-i`)
 
@@ -10917,7 +10917,7 @@ Measured: The outer shape is nearly square, about 294 pixels across. A flat fold
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 6, right page, fourth row, fourth column from the right: 折くミ井 (measured, and drawn with compass and ruler) (右頁、四段目、右から四列目「折くミ井」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-53 guides, 1 shapes, 58 steps.
+53 guides, 1 shapes, 74 steps.
 
 ## Thin well curb on point · 隅立て細井筒 (`sumitate-hoso-izutsu`)
 
@@ -10975,7 +10975,7 @@ Measured: Two curved scrolls face inward at the head. The large opening is about
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 6, right page, first row, first column from the right: ふせんいづつ (右頁、一段目、右から一列目「ふせんいづつ」); public domain (保護期間満了); read 2026-11-27.
 
-102 guides, 4 shapes, 134 steps.
+102 guides, 4 shapes, 154 steps.
 
 ## Chinese-style well curb · 唐井筒 (`kara-izutsu`)
 
@@ -11059,7 +11059,7 @@ Measured: Three broad quadrilateral stones share the sides of a triangular openi
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 7, right page, row 4, second column from the right: 三ッワリ石だゝみ (measured, and drawn with compass and ruler) (右頁、四段目、右から二列目「三ッワリ石だゝみ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-75 guides, 1 shapes, 82 steps.
+75 guides, 1 shapes, 112 steps.
 
 ## Three stones in a circle · 丸に三つ石 (`maru-ni-mitsu-ishi`)
 
@@ -11689,7 +11689,7 @@ Measured: The outer circle in the cell is about 275 pixels across and its four c
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, left page, row 3, third column from the right: 七宝花びし (measured, and drawn with compass and ruler) (左頁、三段目、右から三列目「七宝花びし」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-15 guides, 13 shapes, 37 steps.
+15 guides, 13 shapes, 46 steps.
 
 ## Snake's eye · 蛇の目 (`janome`)
 
@@ -11816,7 +11816,7 @@ Measured: Three partial floral crosses point outwards. Each shows its small hub,
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 28, left page, row 1, first column from the right: 三ッワリくるす (measured, and drawn with compass and ruler) (左頁、一段目、右から一列目「三ッワリくるす」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-154 guides, 1 shapes, 165 steps.
+154 guides, 1 shapes, 192 steps.
 
 ## Cross in a circle · 丸に十字 (`maru-ni-juji`)
 
@@ -11852,7 +11852,7 @@ Measured: The lozenge and the two cap profiles take their widths and heights fro
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 28, left page, fourth row, first column from the right: くるすひし (左頁、四段目、右から一列目「くるすひし」); public domain (保護期間満了); read 2026-11-27.
 
-56 guides, 14 shapes, 90 steps.
+56 guides, 14 shapes, 98 steps.
 
 ## Left one-comma tomoe · 左一つ巴 (`hidari-hitotsu-tomoe`)
 
@@ -11912,7 +11912,7 @@ Measured: The whole-number widths and intersections follow the broad upper hook 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, left page, first row, first column from the right: ねぢ巴 (左頁、一段目、右から一列目「ねぢ巴」); public domain (保護期間満了); read 2026-11-27.
 
-19 guides, 6 shapes, 42 steps.
+19 guides, 6 shapes, 54 steps.
 
 ## Left two-comma tomoe · 左二つ巴 (`hidari-futatsu-tomoe`)
 
@@ -12021,7 +12021,7 @@ Measured: Both round loops and the large opposed comma heads follow the print. T
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, first row, second column from the right: ワちがひともゑ (右頁、一段目、右から二列目「ワちがひともゑ」); public domain (保護期間満了); read 2026-11-27.
 
-17 guides, 2 shapes, 35 steps.
+17 guides, 2 shapes, 44 steps.
 
 ## Three interlaced metal-ring tomoe · 金輪巴 (`kanawa-tomoe`)
 
@@ -12033,7 +12033,7 @@ Measured: The outer radius of 58, its centre 36 units up, and the circle interse
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, fourth row, second column from the right: 金ワともゑ (右頁、四段目、右から二列目「金ワともゑ」); public domain (保護期間満了); read 2026-11-27.
 
-18 guides, 3 shapes, 37 steps.
+18 guides, 3 shapes, 58 steps.
 
 ## Three gathered single-comma tomoe · 三つ寄り一つ巴 (`mitsuyori-hitotsu-tomoe`)
 
@@ -12057,7 +12057,7 @@ Measured: The centres and whole-number compass widths come from the upper head a
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, third row, fourth column from the right: むすびともゑ (右頁、三段目、右から四列目「むすびともゑ」); public domain (保護期間満了); read 2026-11-27.
 
-15 guides, 3 shapes, 33 steps.
+15 guides, 3 shapes, 45 steps.
 
 ## Seven luminaries of single-comma tomoe · 巴七曜 (`tomoe-shichiyo`)
 
@@ -12245,7 +12245,7 @@ Measured: The 94-unit rim, broad shoulders and scallops are measured from the up
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, right page, second row, first column from the right: 三ッ割花びし (右頁、二段目、右から一列目「三ッ割花びし」); public domain (保護期間満了); read 2026-11-27.
 
-30 guides, 4 shapes, 47 steps.
+30 guides, 4 shapes, 65 steps.
 
 ## Three-part knotted flower lozenge · 三つ割り結び花菱 (`mitsu-wari-musubi-hanabishi`)
 
@@ -12269,7 +12269,7 @@ Measured: The broad side petals, upright crown and small pointed collar are meas
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, left page, second row, fourth column from the right: 三ッよせ花びし (左頁、二段目、右から四列目「三ッよせ花びし」); public domain (保護期間満了); read 2026-11-27.
 
-58 guides, 4 shapes, 86 steps.
+58 guides, 4 shapes, 122 steps.
 
 ## Corner-up four split flower lozenges · 隅立て割り四花菱 (`sumi-tate-wari-yotsu-hanabishi`)
 
@@ -12281,7 +12281,7 @@ Measured: The two side scallops, inner lobe and three short veins follow the top
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, right page, third row, first column from the right: 角立ワリ四花びし (右頁、三段目、右から一列目「角立ワリ四花びし」); public domain (保護期間満了); read 2026-11-27.
 
-36 guides, 5 shapes, 52 steps.
+36 guides, 5 shapes, 77 steps.
 
 ## Flower lozenge with a floating figured border · 花菱浮線綾 (`hanabishi-fusen-ryo`)
 
@@ -12365,7 +12365,7 @@ Measured: The print spans about 310 by 212 pixels and tilts about 2°. Scaled to
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, right page, first row, second column from the right: ワリ花びし (右頁、一段目、右から二列目「ワリ花びし」); public domain (保護期間満了); read 2026-12-08.
 
-32 guides, 2 shapes, 44 steps.
+32 guides, 2 shapes, 51 steps.
 
 ## Flower lozenge in three hexagons in a thread ring · 糸輪に三つ盛り亀甲に花菱 (`itowa-ni-mitsumori-kikko-ni-hanabishi`)
 
@@ -12419,7 +12419,7 @@ Measured: Frame 9, in a reach of about 108 from the body: the left wing's tip st
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, right page, second row, second column from the right: 花びし鶴 (右頁、二段目、右から二列目「花びし鶴」); public domain (保護期間満了); read 2026-11-28.
 
-50 guides, 4 shapes, 82 steps.
+50 guides, 4 shapes, 92 steps.
 
 ## Sword flower lozenge · 剣花菱 (`ken-hanabishi`)
 
@@ -12435,7 +12435,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 - Family use / 使用の記録 — Takahashi (Takahashi clan) — Numata, Japanese Heraldry, frame 654 / 高橋（高橋氏） — 沼田頼輔『日本紋章学』654コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/654))
 - Family use / 使用の記録 — Kawakami · Noda — Japanese Heraldry (1926), frame 654 / 川上、野田 — 『日本紋章学』（1926年）654コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/654))
 
-30 guides, 9 shapes, 55 steps.
+30 guides, 9 shapes, 60 steps.
 
 ## Sword flower lozenge in a circle · 丸に剣花菱 (`maru-ni-ken-hanabishi`)
 
@@ -12447,7 +12447,7 @@ Measured: Frame 8: the labelled ringed cell surrounds four scalloped petals and 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, left page, first row, second column from the right: 丸にけん花菱 (左頁、一段目、右から二列目「丸にけん花菱」); public domain (保護期間満了); read 2026-11-25.
 
-32 guides, 10 shapes, 61 steps.
+32 guides, 10 shapes, 66 steps.
 
 ## Two bars · 二つ引両 (`futatsu-hikiryo`)
 
@@ -12625,7 +12625,7 @@ Measured: Frame 6, in the cell's own pixels from the middle of the lozenge. The 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 6, left page, second row, second column from the right: イの字ひし (左頁、二段目、右から二列目「イの字ひし」); public domain (保護期間満了); read 2026-11-29.
 
-61 guides, 1 shapes, 66 steps.
+61 guides, 1 shapes, 86 steps.
 
 ## Pine-bark lozenge in outline · 陰松皮菱 (`kage-matsukawa-bishi`)
 
@@ -12676,7 +12676,7 @@ Measured: In the printed star the five tips stand about 176 pixels from the cent
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, left page, third row, second column counted from the right: 五ッ松川ひし (five pine-bark lozenges in a star; measured, and drawn with compass and ruler) (左頁、三段目、右から二列目「五ッ松川ひし」（五つの松皮菱の星。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-28.
 
-63 guides, 1 shapes, 70 steps.
+63 guides, 1 shapes, 75 steps.
 
 ## Single lozenge in a circle · 丸に一つ菱 (`maru-ni-hitotsu-bishi`)
 
@@ -12760,7 +12760,7 @@ Measured: In the printed cell each lozenge is about 136 pixels high and 160 wide
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, left page, fourth row, first column counted from the right: 三ッもり三がいひし (three three-tier lozenges as a pyramid; measured, and drawn with compass and ruler) (左頁、四段目、右から一列目「三ッもり三がいひし」（三つの三階菱の山形。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-28.
 
-38 guides, 3 shapes, 47 steps.
+38 guides, 3 shapes, 49 steps.
 
 ## Three-storey lozenge · 三階菱 (`sangai-bishi`)
 
@@ -12891,7 +12891,7 @@ Measured: In the engraving the hexagon occupies most of the ring opening. Each o
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, first row, third column from the right: 糸ワニ三ッ三かいひし (右頁、一段目、右から三列目「糸ワニ三ッ三かいひし」); public domain (保護期間満了); read 2026-11-27.
 
-36 guides, 4 shapes, 49 steps.
+36 guides, 4 shapes, 52 steps.
 
 ## Mallet lozenge with a flower · 才槌菱 (`saizuchi-bishi`)
 
@@ -12903,7 +12903,7 @@ Measured: The notched frame is about 317 by 258 pixels. The flower spans roughly
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, third row, second column from the right: さいづちひし (右頁、三段目、右から二列目「さいづちひし」); public domain (保護期間満了); read 2026-11-27.
 
-72 guides, 6 shapes, 93 steps.
+72 guides, 6 shapes, 95 steps.
 
 ## Woven-ribbon pattern · 浮線綾 (`fusen-ryo`)
 
@@ -12945,7 +12945,7 @@ Measured: Frame 30, with the ring's outer radius as 100: the four loops are circ
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, right page, third row, first column from the right: 糸に結まんじ (右頁、三段目、右から一列目「糸に結まんじ」); public domain (保護期間満了); read 2026-11-28.
 
-27 guides, 2 shapes, 40 steps.
+27 guides, 2 shapes, 44 steps.
 
 ## Manji lozenge · 卍菱 (`manji-bishi`)
 
@@ -12959,7 +12959,7 @@ Measured: In the printed cell the lozenge is about 312 pixels wide and 232 high,
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, right page, second row, first column counted from the right: まんじひし (a lozenge cut by four manji slits; measured, and drawn with compass and ruler) (右頁、二段目、右から一列目「まんじひし」（卍の形に四つ切り込んだ菱。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-28.
 
-19 guides, 1 shapes, 24 steps.
+19 guides, 1 shapes, 28 steps.
 
 ## Loose manji · 万字崩し (`manji-kuzushi`)
 
@@ -13057,7 +13057,7 @@ Measured: The book's cell, on squares of side 1: each slit set off about 0.15 fr
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, right page, fourth row, second column from the right: 三ッ組合まんじくづし (右頁、四段目、右から二列目「三ッ組合まんじくづし」); public domain (保護期間満了); read 2026-11-29.
 
-39 guides, 1 shapes, 44 steps.
+39 guides, 1 shapes, 58 steps.
 
 ## Four joined manji · 四つ組み合い万字 (`yotsu-kumiai-manji`)
 
@@ -13582,7 +13582,7 @@ Variant: No cell of its own in the 1892 crest book: the book prints the two link
 
 - Family use / 使用の記録 — Kawamura — Japanese Heraldry (1926), frame 697 / 川村 — 『日本紋章学』（1926年）697コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/697))
 
-10 guides, 2 shapes, 21 steps.
+10 guides, 2 shapes, 23 steps.
 
 ## Linked-ring cross · 輪違い十 (`wachigai-ju`)
 
@@ -13594,7 +13594,7 @@ Measured: The printed circular outline is about 304 pixels wide. The two almost-
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, left page, row 2, fourth column from the right: わちがひ十 (measured, and drawn with compass and ruler) (左頁、二段目、右から四列目「わちがひ十」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-6 guides, 5 shapes, 19 steps.
+6 guides, 5 shapes, 28 steps.
 
 ## Linked rings in a circle · 丸に輪違い (`maru-ni-wachigai`)
 
@@ -13606,7 +13606,7 @@ Measured: The ringed linked rings of the 1892 crest book (frame 15, 丸に輪ち
 
 Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, right page, second row, first column counted from the right: 丸に輪ちがひ (measured, and drawn with compass and ruler) (右頁、二段目、右から一列目「丸に輪ちがひ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-24.
 
-12 guides, 3 shapes, 27 steps.
+12 guides, 3 shapes, 29 steps.
 
 ## Three linked rings in a thick circle · 太輪に三つ輪違い (`futowa-ni-mitsu-wachigai`)
 
@@ -13618,7 +13618,7 @@ Measured: The outer ring is about 300 pixels across and 42 thick. The inner thre
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, right page, row 4, first column from the right: 太ワニ三ッワちがひ (measured, and drawn with compass and ruler) (右頁、四段目、右から一列目「太ワニ三ッワちがひ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-8 guides, 4 shapes, 21 steps.
+8 guides, 4 shapes, 30 steps.
 
 ## Three linked rings in a circle · 丸に三つ輪違い (`maru-ni-mitsu-wachigai`)
 
@@ -13630,7 +13630,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Variant: No cell of its own in the 1892 crest book: frame 15, where the book prints its linked rings, has the three linked rings only in a thick ring (太ワニ三ッワちがひ, right page, fourth row, first column from the right) and split three ways by a circle (三ッワりわちがひ, right page, first row, first column from the right), but not in a medium ring. The rings are the thick-ringed cell's, as the package's 太輪に三つ輪違い futowa-ni-mitsu-wachigai draws them, unchanged but for their size; the thick ring is replaced by the package's medium ring with the package's white inside it (rule 6), and the rings, which reach 62 of the 96 radius in the thick ring, reach 0.79 of the radius, the ring's white. (1892年の紋帳に、この紋そのものの図はありません。紋帳の輪違いが並ぶ15コマには、太輪に入った三つ輪違い（「太ワニ三ッワちがひ」、右頁、四段目、右から一列目）と、三つ割り輪違い（「三ッワりわちがひ」、右頁、一段目、右から一列目）はありますが、中輪に入ったものはありません。輪は、このパッケージの「太輪に三つ輪違い」が描く、太輪の図の三つの輪で、大きさだけを変えています。太輪をこのパッケージの中輪（ルール6）に替え、輪の内側の白を残しています。太輪の中では半径96のうち62まで届く三つの輪を、半径の0.79倍、輪の内側の白まで大きくしています。)
 
-8 guides, 4 shapes, 21 steps.
+8 guides, 4 shapes, 30 steps.
 
 ## Three-way split linked rings · 三つ割り輪違い (`mitsu-wari-wachigai`)
 
@@ -13642,7 +13642,7 @@ Measured: The printed ring spans about 294 pixels. One band's curve runs from th
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, right page, row 1, first column from the right: 三ッワりわちがひ (measured, and drawn with compass and ruler) (右頁、一段目、右から一列目「三ッワりわちがひ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-6 guides, 4 shapes, 19 steps.
+6 guides, 4 shapes, 25 steps.
 
 ## Knotted linked rings · 結び輪違い (`musubi-wachigai`)
 
@@ -13666,7 +13666,7 @@ Measured: In the printed cell each ring is about 136 pixels across its outer edg
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 16, left page, third row, second column counted from the right: 五ッかなわ (five linked rings in a pentagon; measured, and drawn with compass and ruler) (左頁、三段目、右から二列目「五ッかなわ」（五角形に並んだ五つの連なる輪。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-28.
 
-8 guides, 5 shapes, 18 steps.
+8 guides, 5 shapes, 35 steps.
 
 ## Flower ring · 花輪違い (`hana-wachigai`)
 
@@ -13678,7 +13678,7 @@ Measured: Four lens-shaped panels meet at the upright and level tips of a circle
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, left page, row 1, fourth column from the right: 花わちがひ (measured, and drawn with compass and ruler) (左頁、一段目、右から四列目「花わちがひ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-14 guides, 9 shapes, 31 steps.
+14 guides, 9 shapes, 40 steps.
 
 ## Flower lozenge ring · 菱輪違い (`hishi-wachigai`)
 
@@ -13690,7 +13690,7 @@ Measured: The outer lozenge is about 290 pixels wide and 224 high. Its four stra
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, left page, row 4, third column from the right: ひしワちがひ (measured, and drawn with compass and ruler) (左頁、四段目、右から三列目「ひしワちがひ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-17 guides, 9 shapes, 35 steps.
+17 guides, 9 shapes, 44 steps.
 
 ## Three linked flower rings · 三つ花輪違い (`mitsu-hana-wachigai`)
 
@@ -13702,7 +13702,7 @@ Measured: Three equal circles overlap, one above and two below. Each circle is a
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 15, right page, row 3, first column from the right: 三ッ花わちがひ (measured, and drawn with compass and ruler) (右頁、三段目、右から一列目「三ッ花わちがひ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-68 guides, 16 shapes, 100 steps.
+68 guides, 16 shapes, 114 steps.
 
 ## Character five in ring-drum form · 五の字輪鼓 (`go-no-ji-ringo`)
 
@@ -13750,7 +13750,7 @@ Measured: The book's lozenge, in its pixels from its middle: its corners 161.25 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, left page, first row, third column from the right: 小の字ひし (左頁、一段目、右から三列目「小の字ひし」); public domain (保護期間満了); read 2026-11-28.
 
-9 guides, 1 shapes, 16 steps.
+9 guides, 1 shapes, 18 steps.
 
 ## Hiragana i in a circle · 丸にいの字 (`maru-ni-i-no-ji`)
 

@@ -4,13 +4,13 @@ import { make } from "../../scripts/construct/make.ts";
 import * as placement from "../../scripts/crests/drawn/takanoha-spots.ts";
 
 /**
- * How Geishū crossed hawk feathers (`geishu-takanoha`) is constructed: its 327 layout guides, its 3 shapes and the 375 steps that draw them in order.
+ * How Geishū crossed hawk feathers (`geishu-takanoha`) is constructed: its 327 layout guides, its 3 shapes and the 477 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/geishu-takanoha";
  *
- * console.log(construction.steps.length); // 375
+ * console.log(construction.steps.length); // 477
  * ```
  */
 const construction: Construction = make({ build: placement["geishuTakanohaBuild"] });
