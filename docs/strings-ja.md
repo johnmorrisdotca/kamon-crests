@@ -4482,6 +4482,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `matsukawa-bishi` family | 大沢 (おおさわ) | Osawa |
 | `matsukawa-bishi` family source | 市川（清和源氏義光流小笠原支流）、小川（清和源氏義光流）、三浦（平氏良文流） — 沼田頼輔『日本紋章学』656コマ | Ichikawa (Seiwa Genji, Yoshimitsu line, Ogasawara branch) · Ogawa (Seiwa Genji, Yoshimitsu line) · Miura (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 656 |
 | `matsukawa-bishi` family source | 山中（滋野氏）、永田、大沢（清和源氏） — 『日本紋章学』（1926年）656コマ | Yamanaka (Shigeno clan) · Nagata · Osawa (Seiwa Genji) — Japanese Heraldry (1926), frame 656 |
+| `mitsu-matsukawa-bishi-solid` name | 三つ松皮菱（立体） (みつまつかわびし) | Three pine-bark lozenges in a cube |
+| `mitsu-matsukawa-bishi-solid` construction | 段のある菱三つを、立方体の三つの面に見えるように合わせます。面の境は外側の角でとがった切れ込みに開きます。 | Three stepped lozenges meet like the visible faces of a cube. Each join opens into a pointed notch near the outer corner. |
+| `mitsu-matsukawa-bishi-solid` note | 一つの輪郭を120度ずつ回して三面をそろえます。三本の境の線と尖った先を白く抜きます。 | Even the three faces by turning one outline 120° at a time. Open the three seams and their pointed ends. |
+| `mitsu-matsukawa-bishi-solid` source, place | 右頁、四段目、右から三列目「三ッ松川ひし」 | right page, fourth row, third column from the right: 三ッ松川ひし |
 | `uke-bishi` name | うけ菱 (うけびし) | Lozenge in four hooks |
 | `uke-bishi` construction | 横の角を外の円の上に置いた菱を、中心で交わる二本の細い白い筋で、同じ形の鉤形四つに分けます。菱を辺に沿った4かける4の目の正方形と考えます。筋は、一つの辺の四分の一のところから入り、四分の一内へ、四分の一横へ進み、中心を通って半分進み、さらに四分の一横へ、四分の一外へ進んで向かいの辺へ出ます。二本目は、一本目を中心のまわりに四分の一回したものです。 | A lozenge, its side corners on the layout circle, cut into four equal hooks by two narrow white seams that cross at the middle. Take the lozenge as a square of 4 by 4 steps laid along its sides. Each seam starts a quarter of the way along one side, goes a quarter in, a quarter across, a half through the middle, then a quarter across and a quarter out to the opposite side. The second seam is the first turned a quarter-turn about the middle. |
 | `uke-bishi` source, place | 左頁、一段目、右から四列目「うけひし」（鉤形四つに分けた菱。寸法を測り、コンパスと定規で描いたもの） | left page, first row, fourth column counted from the right: うけひし (a lozenge cut into four hooks; measured, and drawn with compass and ruler) |

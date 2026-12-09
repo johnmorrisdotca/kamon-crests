@@ -1,5 +1,6 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import * as drawn from "./drawn/hishi-clusters.ts";
+import { mitsuMatsukawaBishiSolidBuild } from "./drawn/mitsu-matsukawa-bishi-solid.ts";
 import { defineCrest } from "./util.ts";
 
 export const saizuchiBishi = defineCrest({
@@ -54,4 +55,26 @@ export const itowaNiMitsuSangaiBishi = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "right page, first row, third column from the right: 糸ワニ三ッ三かいひし", ja: "右頁、一段目、右から三列目「糸ワニ三ッ三かいひし」" }, read: "2026-11-27", measured: true },
   measured: "In the engraving the hexagon occupies most of the ring opening. Each of its three seams carries a small inner arrow and a larger outer arrow. The drawing regularises those angles at thirds of a turn.",
   build: drawn.itowaNiMitsuSangaiBishiBuild,
+});
+
+export const mitsuMatsukawaBishiSolid = defineCrest({
+  id: "mitsu-matsukawa-bishi-solid",
+  name: { en: "Three pine-bark lozenges in a cube", ja: "三つ松皮菱（立体）" },
+  reading: "みつまつかわびし",
+  romaji: "mitsu matsukawa bishi",
+  frame: "none",
+  motifs: [{ motif: "diamond", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["立体三つ松皮菱", "三ッ松川ひし", "三つ松皮菱"],
+  construction: {
+    en: "Three stepped lozenges meet like the visible faces of a cube. Each join opens into a pointed notch near the outer corner.",
+    ja: "段のある菱三つを、立方体の三つの面に見えるように合わせます。面の境は外側の角でとがった切れ込みに開きます。",
+  },
+  note: {
+    en: "Even the three faces by turning one outline 120° at a time. Open the three seams and their pointed ends.",
+    ja: "一つの輪郭を120度ずつ回して三面をそろえます。三本の境の線と尖った先を白く抜きます。",
+  },
+  measured: "The upper face is about 264 print pixels across. On the 200-unit page use a reach of 94, three 120° faces and 2.4-unit white joins. Open each join at a reach of 59 into shoulders set 12 units off the join, 47 units from the centre. The outer side steps sit about 14 units higher than in the print after the equal turns.",
+  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "right page, fourth row, third column from the right: 三ッ松川ひし", ja: "右頁、四段目、右から三列目「三ッ松川ひし」" }, read: "2026-12-09", measured: true },
+  build: mitsuMatsukawaBishiSolidBuild,
 });

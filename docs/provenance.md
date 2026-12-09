@@ -12766,6 +12766,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 17 guides, 1 shapes, 24 steps.
 
+## Three pine-bark lozenges in a cube · 三つ松皮菱（立体） (`mitsu-matsukawa-bishi-solid`)
+
+Three stepped lozenges meet like the visible faces of a cube. Each join opens into a pointed notch near the outer corner.
+
+段のある菱三つを、立方体の三つの面に見えるように合わせます。面の境は外側の角でとがった切れ込みに開きます。
+
+Note: Even the three faces by turning one outline 120° at a time. Open the three seams and their pointed ends. (一つの輪郭を120度ずつ回して三面をそろえます。三本の境の線と尖った先を白く抜きます。)
+
+Measured: The upper face is about 264 print pixels across. On the 200-unit page use a reach of 94, three 120° faces and 2.4-unit white joins. Open each join at a reach of 59 into shoulders set 12 units off the join, 47 units from the centre. The outer side steps sit about 14 units higher than in the print after the equal turns.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, fourth row, third column from the right: 三ッ松川ひし (右頁、四段目、右から三列目「三ッ松川ひし」); public domain (保護期間満了); read 2026-12-09.
+
+37 guides, 3 shapes, 46 steps.
+
 ## Lozenge in four hooks · うけ菱 (`uke-bishi`)
 
 A lozenge, its side corners on the layout circle, cut into four equal hooks by two narrow white seams that cross at the middle. Take the lozenge as a square of 4 by 4 steps laid along its sides. Each seam starts a quarter of the way along one side, goes a quarter in, a quarter across, a half through the middle, then a quarter across and a quarter out to the opposite side. The second seam is the first turned a quarter-turn about the middle.

@@ -6464,7 +6464,10 @@
       ]
     },
     "43-R-4-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-matsukawa-bishi-solid"
+      ]
     },
     "43-R-4-4": {
       "status": "drawn",
@@ -6934,8 +6937,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 984,
-      "missing": 246,
+      "drawn": 985,
+      "missing": 245,
       "held": 66
     },
     "frames": {
@@ -7169,8 +7172,8 @@
       },
       "43": {
         "cells": 32,
-        "drawn": 27,
-        "missing": 3,
+        "drawn": 28,
+        "missing": 2,
         "held": 2
       },
       "44": {
@@ -7639,8 +7642,8 @@
       },
       "43R": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 3,
+        "drawn": 12,
+        "missing": 2,
         "held": 2
       },
       "43L": {
