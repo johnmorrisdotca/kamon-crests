@@ -6,29 +6,7 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
-### Changed
-
-- The step player rules each white line once at its full width and counts it as one stroke. 手順プレーヤーでは白い線をその幅で一度だけ引き、一画と数えます。
-
-- **竜三つ鱗 (`ryo-mitsu-uroko`)** を竜の仲間に移し、図と番号はそのままにしました。 / The three dragon scales now appear in the dragon family under their existing number.
-
-- **井桁 (`igeta`) is redrawn from frame 6** of the 1892 crest book, with broader rails, stepped ends and a smaller diamond opening. 丸に井桁 uses the same drawing at the standard ring clearance.
-
-- **角桛 (`kaku-kase`) is redrawn from frame 16** of the 1892 crest book, with a clearly outlined diamond in front of the central cross and four equal T-shaped ends.
-
-- **花菱崩し (`hanabishi-kuzushi`) is redrawn from frame 8** of the 1892 crest book. Its four pointed eyes now meet the outer curves at the shoulder crossings.
-
-- **割り花菱 (`wari-hanabishi`) is redrawn from frame 9** of the 1892 crest book. The lozenge is levelled, the side petals' inner edges now curve out to the corners in two arcs, and the middle petal is a three-lobed shape.
-
-- **三つ三味駒 (`mitsu-shamigoma`) is redrawn from frame 33** of the 1892 crest book. The lower pair meets at the foot, with a broad pointed opening between the two bridges.
-
-- **紅葉 (`momiji`) and 丸に紅葉 (`maru-ni-momiji`) are redrawn from the maple leaf in frame 44.** The leaf has broader shoulders, a curved basal band, five separately placed veins and a gently flared stalk.
-
-- **袋 (`fukuro`) is redrawn from its cell in frame 32.** The bag has a double-line cord with open loops at both ends, curls along the mouth, and three fuller lobes with separate folds.
-
-- **裏唐花 (`ura-karahana`) is redrawn from its cell in frame 18.** The flower has distinct three-lobed petals, a rounded calyx, and the curved stem that joins it off-centre.
-
-- **開き文 (`hiraki-bumi`) is redrawn from its cell in frame 32.** The open sheet has the print's shallow waves and bowed fold, and the wider roll ends in a flattened spiral.
+## [1.17.0] - 2026-12-09
 
 ### Added
 
@@ -221,9 +199,29 @@ All notable changes to this project are written here. The format follows
 
 - **彦根橘 (`hikone-tachibana`), the Ii house's tachibana,** drawn from its own cell in frame 20 of the 1892 crest book (left page, first row, fourth column from the right, 彦根橘): a round fruit with white marks under a three-lobed calyx, a top leaf and two side leaves behind it, and two lower leaves on stalks either side of an upright stem, in the package's medium ring. 1892年の紋帳20コマ（左頁、一段目、右から四列目「彦根橘」）にあるこの紋そのものの図から描いた、井伊家の橘です。白い印のある丸い実の下に三つのふくらみがあるへたがあり、その後ろに上の葉と左右の葉、茎の両側に柄でつながる下の葉が二枚あります。このパッケージの中輪に入れています。
 
-## [1.17.0] - 2026-12-08
-
 ### Changed
+
+- The step player rules each white line once at its full width and counts it as one stroke. 手順プレーヤーでは白い線をその幅で一度だけ引き、一画と数えます。
+
+- **竜三つ鱗 (`ryo-mitsu-uroko`)** を竜の仲間に移し、図と番号はそのままにしました。 / The three dragon scales now appear in the dragon family under their existing number.
+
+- **井桁 (`igeta`) is redrawn from frame 6** of the 1892 crest book, with broader rails, stepped ends and a smaller diamond opening. 丸に井桁 uses the same drawing at the standard ring clearance.
+
+- **角桛 (`kaku-kase`) is redrawn from frame 16** of the 1892 crest book, with a clearly outlined diamond in front of the central cross and four equal T-shaped ends.
+
+- **花菱崩し (`hanabishi-kuzushi`) is redrawn from frame 8** of the 1892 crest book. Its four pointed eyes now meet the outer curves at the shoulder crossings.
+
+- **割り花菱 (`wari-hanabishi`) is redrawn from frame 9** of the 1892 crest book. The lozenge is levelled, the side petals' inner edges now curve out to the corners in two arcs, and the middle petal is a three-lobed shape.
+
+- **三つ三味駒 (`mitsu-shamigoma`) is redrawn from frame 33** of the 1892 crest book. The lower pair meets at the foot, with a broad pointed opening between the two bridges.
+
+- **紅葉 (`momiji`) and 丸に紅葉 (`maru-ni-momiji`) are redrawn from the maple leaf in frame 44.** The leaf has broader shoulders, a curved basal band, five separately placed veins and a gently flared stalk.
+
+- **袋 (`fukuro`) is redrawn from its cell in frame 32.** The bag has a double-line cord with open loops at both ends, curls along the mouth, and three fuller lobes with separate folds.
+
+- **裏唐花 (`ura-karahana`) is redrawn from its cell in frame 18.** The flower has distinct three-lobed petals, a rounded calyx, and the curved stem that joins it off-centre.
+
+- **開き文 (`hiraki-bumi`) is redrawn from its cell in frame 32.** The open sheet has the print's shallow waves and bowed fold, and the wider roll ends in a flattened spiral.
 
 - **三階菱 (`sangai-bishi`) is redrawn from the book's three-storey lozenges.** The book has no cell for it alone; it is now one of the three of 三ッもり三がいひし (frame 43, left page, fourth row, first column from the right), each number the mean of the three. The lowest storey is only a little wider than the middle one, as the book draws it, and each lozenge's corners are struck with circles on its own level line and the upright line. Before, its storeys were measured from present-day pictures. It stays a variant.
 
