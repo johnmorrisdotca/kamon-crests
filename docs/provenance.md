@@ -3563,6 +3563,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 21 guides, 7 shapes, 39 steps.
 
+## Three stylized tachibana · 三つ橘崩し (`mitsu-tachibana-kuzushi`)
+
+Three fruits face inwards around a round centre. The pointed outer leaves and the slimmer inner leaves follow the fruit they flank.
+
+三つの実が丸い中心を向きます。外側のとがった葉と内側の細い葉を、実の両側に置きます。
+
+Note: Turn the upright fruit and its leaves by 120° each time. Narrow white cuts separate the leaves and fruit. (上の実と葉を120度ずつ回します。実と葉の境を細く白く抜きます。)
+
+Measured: The fruit is about 137 pixels across in the upright place, and the round hub is about 43 pixels across. Use a 26-unit hub and three 120° turns. Mirror the upright fruit and its leaves after cleaning the woodblock breaks.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, first row, second column from the right: 三ッ橘くづし (左頁、一段目、右から二列目「三ッ橘くづし」); public domain (保護期間満了); read 2026-12-09.
+
+5 guides, 7 shapes, 17 steps.
+
 ## Tachibana orange in a circle · 丸に橘 (`maru-ni-tachibana`)
 
 The orange as the book draws it inside a ring: a round fruit with two shoulders and a calyx between them, a pointed leaf standing above, a folded leaf to each side, two leaves below and a stem in the shape of a cross. The fruit is a circle with a smaller circle for each shoulder. Three segments stand in it: the middle one an arch struck about the fruit's centre, the outer two hooks whose sides follow a larger circle about the same centre. Three white drops stand at its foot. Each leaf is the space its circles share, with a white midrib or fold, and a thin white line parts the fruit from the leaves round it. The ring is drawn at the width the book gives it, thinner than the usual ring. The leaves on the right are built in full, and those on the left where they stand.
