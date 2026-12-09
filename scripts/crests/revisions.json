@@ -394,6 +394,7 @@
   "kasane-ogi": [{"revision":1,"version":"0.35.0","hash":"51819b81fa0fe18f"}],
   "kasane-sakura": [{"revision":1,"version":"0.29.0","hash":"d68512bf51501ee5"}],
   "kasane-sangai-bishi": [{"revision":1,"version":"0.37.0","hash":"b82cf8f30f011a9c"}],
+  "kasane-tachi-kikyo": [{"revision":1,"version":"next","hash":"c5061d384cedc4e4"}],
   "kase": [{"revision":1,"version":"0.30.0","hash":"91b8cd2c24d5d05e"}],
   "kase-yotsume-bishi": [{"revision":1,"version":"0.33.0","hash":"0c493eedd0a739f1"}],
   "kashiwa-tomoe": [{"revision":1,"version":"1.17.0","hash":"d37c590b97e833aa"}],

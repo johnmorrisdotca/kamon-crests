@@ -7,6 +7,7 @@ import { mitsuYoseKikyoProfileBuild } from "./traced/mitsu-yose-kikyo-profile.ts
 import { hirakisakiKikyoBuild } from "./drawn/hirakisaki-kikyo.ts";
 import { yokomiHanaKikyoBuild } from "./traced/yokomi-hana-kikyo.ts";
 import { kakuKobanaKikyoBuild } from "./traced/kaku-kobana-kikyo.ts";
+import { kasaneTachiKikyoBuild } from "./traced/kasane-tachi-kikyo.ts";
 import { defineCrest } from "./util.ts";
 
 export const maruNiHitotsuKikyo = defineCrest({
@@ -191,4 +192,26 @@ export const kakuKobanaKikyo = defineCrest({
   measured: "The print gives a frame about 260 pixels across with paired 14-unit corner arcs at the adopted scale. Its nested limits are set at .95 and .855 of the construction. Reflect the left group of flowers on its upright axis.",
   source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, second row, fourth column from the right: 小花□ききやう", ja: "右頁、二段目、右から四列目「小花□ききやう」" }, read: "2026-12-09", vectorised: true },
   build: kakuKobanaKikyoBuild,
+});
+
+export const kasaneTachiKikyo = defineCrest({
+  id: "kasane-tachi-kikyo",
+  name: { en: "Layered standing balloon flowers", ja: "重ね立ち桔梗" },
+  reading: "かさねたちききょう",
+  romaji: "kasane tachi kikyō",
+  frame: "none",
+  motifs: [{ motif: "bellflower", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["□しまききやう"],
+  construction: {
+    en: "Fine white ribs fill the layered petals above two curled feet. The broad lobes at the foot stand apart from the smaller scales above.",
+    ja: "曲がった二つの足の上に花びらを重ね、細い白い筋を入れます。足元の幅の広い葉は、上の細かい重なりと分けます。",
+  },
+  note: {
+    en: "The working name describes the tiers and upright arrangement. The left contours and rib groups repeat on the right.",
+    ja: "重なりと立った形を表す仮の名を付けました。左の輪郭と筋を右にも写しました。",
+  },
+  measured: "The flower crown rises about 300 pixels above the paired feet in its own frame 41 cell. Keep the fine printed ribs and mirror the left outline along the upright axis.",
+  source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, third row, third column from the right: □しまききやう", ja: "右頁、三段目、右から三列目「□しまききやう」" }, read: "2026-12-09", vectorised: true },
+  build: kasaneTachiKikyoBuild,
 });
