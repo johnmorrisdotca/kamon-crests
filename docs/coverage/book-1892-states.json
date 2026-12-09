@@ -2621,7 +2621,10 @@
       ]
     },
     "20-L-2-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "eda-tachibana"
+      ]
     },
     "20-L-2-4": {
       "status": "missing"
@@ -6922,8 +6925,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 980,
-      "missing": 250,
+      "drawn": 981,
+      "missing": 249,
       "held": 66
     },
     "frames": {
@@ -7019,8 +7022,8 @@
       },
       "20": {
         "cells": 32,
-        "drawn": 26,
-        "missing": 6,
+        "drawn": 27,
+        "missing": 5,
         "held": 0
       },
       "21": {
@@ -7357,8 +7360,8 @@
       },
       "20L": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 6,
+        "drawn": 11,
+        "missing": 5,
         "held": 0
       },
       "21R": {

@@ -96,6 +96,7 @@
   "eda-maru-nanten": [{"revision":1,"version":"0.35.0","hash":"8c25a4a035bef31b"}],
   "eda-momiji": [{"revision":1,"version":"0.35.0","hash":"c0b4bf2f15d41daf"}],
   "eda-nanten": [{"revision":1,"version":"0.35.0","hash":"134c80b2c58a6d87"}],
+  "eda-tachibana": [{"revision":1,"version":"next","hash":"0a34cfc42f247588"}],
   "edo-nadeshiko": [{"revision":1,"version":"0.30.0","hash":"ce746b2e8447ddaa"}],
   "edo-sakura": [{"revision":1,"version":"0.29.0","hash":"f76b432371e4c7c2"}],
   "eiraku-sen": [{"revision":1,"version":"0.22.0","hash":"4d693df2205c262c"}],

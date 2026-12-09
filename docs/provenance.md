@@ -3501,6 +3501,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 73 guides, 8 shapes, 141 steps.
 
+## Tachibana branch · 枝橘 (`eda-tachibana`)
+
+A bent branch divides beside a single tilted fruit. The long leaves keep their white folds and the lowest leaf folds over itself.
+
+曲がった枝が、傾いた実の脇で分かれます。長い葉の白い折り目と、いちばん下の葉の折り返しを残します。
+
+Note: Keep the unequal forks and the slant of the fruit. The white cuts follow the printed folds. (枝の分かれ方と実の傾きを残します。白い切れ込みは紋帳の折り目に沿います。)
+
+Measured: The cell places the orange about halfway up its roughly 285-pixel outline and sets the upper forks and the lower folded leaf at different angles. Smooth the ink edges at the forks and retain the separate fruit cuts and folded leaf.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, second row, third column from the right: 枝立花 (左頁、二段目、右から三列目「枝立花」); public domain (保護期間満了); read 2026-12-09.
+
+1 guides, 4 shapes, 8 steps.
+
 ## Flowering tachibana · 花橘 (`hana-tachibana`)
 
 Two sprays bearing six buds each arch over a fruit with three pointed leaves behind it. Open cuts in the fruit mark the segments and three marks near its foot form the calyx.

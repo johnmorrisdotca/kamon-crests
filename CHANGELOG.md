@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **枝橘 (`eda-tachibana`).** A single fruit on a forked branch from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、枝分かれする橘の実を描きました。
+
 - **光琳橘（左頁） (`korin-tachibana-left`).** The pointed crown and crossed branches of the left-page design, from frame 20 of the 1892 crest book. 1892年の紋帳の20コマ左頁から、とがった頂と交差する枝の橘を描きました。
 
 - **結び橘 (`musubi-tachibana`).** Two facing fruits joined by an angular knot, from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、角張った結び目でつながる二つの橘を描きました。
