@@ -21,8 +21,12 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `ken-mitsu-aoi` | 12063 | leaves of many small cells between their veins: many arcs |
 | `awa-no-maru` | 6715 | many fine details |
 | `chigai-ine` | 12293 | many fine details |
+| `kaoi-muko-ume` | 6243 | leaves of many small cells between their veins: many arcs |
 | `muko-neji-ume` | 8182 | many fine details |
+| `kimura-hana-ume` | 7288 | many fine details |
+| `ha-tsuki-mitsu-ume` | 12961 | many fine details |
 | `mitsu-yose-ura-ume` | 6382 | many fine details |
+| `ume-eda-maru` | 6998 | many fine details |
 | `yae-muko-ume` | 7417 | many fine details |
 | `mitsuba-kaji-no-ha` | 10847 | many fine details |
 | `daki-kaji-no-ha` | 8449 | many fine details |
@@ -54,6 +58,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `goshichi-no-kiri` | 7180 | scalloped leaves with fine veins cut out: many curves |
 | `kage-gosan-no-kiri` | 9300 | scalloped leaves with fine veins cut out: many curves |
 | `kage-goshichi-no-kiri` | 12802 | scalloped leaves with fine veins cut out: many curves |
+| `midare-kiri` | 9825 | scalloped leaves with fine veins cut out: many curves |
 | `oribe-kiri` | 8370 | scalloped leaves with fine veins cut out: many curves |
 | `uzumi-kiri` | 6451 | scalloped leaves with fine veins cut out: many curves |
 | `maru-ni-goshichi-no-kiri` | 7407 | scalloped leaves with fine veins cut out: many curves |
@@ -61,6 +66,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `wari-giri` | 11868 | many fine details |
 | `mitsu-oni-kiri` | 19931 | scalloped leaves with fine veins cut out: many curves |
 | `hana-kiri-guruma` | 7563 | scalloped leaves with fine veins cut out: many curves |
+| `kiri-no-hana-guruma` | 8122 | scalloped leaves with fine veins cut out: many curves |
 | `kokumochi-gosan-no-kiri` | 7348 | scalloped leaves with fine veins cut out: many curves |
 | `kokumochi-jinuki-goshichi-no-kiri` | 7442 | scalloped leaves with fine veins cut out: many curves |
 | `mitsu-kohone` | 7351 | many fine details |
@@ -82,6 +88,11 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `itowa-ni-mitsu-ken-cha-no-mi` | 6626 | many fine details |
 | `yatsu-choji` | 6198 | many fine details |
 | `kokonotsu-choji` | 6903 | many fine details |
+| `tsuta-bishi` | 6524 | many fine details |
+| `mitsu-tsuru-tsuta` | 14836 | many fine details |
+| `mitsu-tsuta` | 13780 | many fine details |
+| `chu-mitsu-tsuru-tsuta` | 14959 | many fine details |
+| `mitsumori-tsuta` | 13761 | many fine details |
 | `nasu-kiri` | 8572 | scalloped leaves with fine veins cut out: many curves |
 | `nadeshiko-no-maru` | 6346 | many fine details |
 | `maru-ni-nadeshiko` | 6157 | many fine details |
@@ -91,11 +102,14 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `daki-basho` | 12466 | many fine details |
 | `itsutsu-renge` | 12486 | many fine details |
 | `sagari-fuji` | 6560 | many fine details |
+| `tsuru-fuji` | 11706 | many fine details |
 | `maru-ni-sagari-fuji` | 6654 | many fine details |
+| `katate-fuji` | 10851 | many fine details |
 | `agari-fuji` | 6390 | many fine details |
 | `maru-ni-agari-fuji` | 6429 | many fine details |
 | `fuji-no-maru` | 13550 | many fine details |
 | `futatsu-fuji` | 7911 | many fine details |
+| `futatsu-fuji-domoe` | 10895 | many fine details |
 | `musubi-fuji` | 13059 | many fine details |
 | `yatsu-fuji` | 18208 | many fine details |
 | `naito-fuji` | 7839 | many fine details |

@@ -5,30 +5,34 @@ import fs from "node:fs";
 import { expect, test } from "@playwright/test";
 
 import { WORDS } from "../demo/words.js";
-import { settleCard } from "./card-ready.mjs";
+import { settleDraw, showTab } from "./card-ready.mjs";
 
 const SWITCHES = ["guides", "centres", "widths", "fill", "compass-arm", "widths-key", "ink-draw", "full-build", "exits", "invert"];
 
 const openCard = async (page, query = "?open=maru-ni-mitsuba-aoi") => {
   await page.goto(`/${query}`, { waitUntil: "domcontentloaded" });
-  await settleCard(page);
+  await settleDraw(page);
   await expect(page.getByTestId("detail")).toBeVisible();
   await expect(page.getByTestId("detail-crest").locator("svg")).toHaveCount(1);
 };
 const saved = async (page, testid) => {
+  const onCard = await page.getByTestId("detail").isVisible();
+  if (onCard) await showTab(page, "Use");
   const [download] = await Promise.all([page.waitForEvent("download"), page.getByTestId(testid).click()]);
-  return fs.readFileSync(await download.path(), "utf8");
+  const text = fs.readFileSync(await download.path(), "utf8");
+  if (onCard) await showTab(page, "Draw");
+  return text;
 };
 const colour = (locator, property) => locator.evaluate((node, name) => getComputedStyle(node)[name], property);
 
-test("keeps the colours and the card's rare switches under one Options fold, closed to begin with, and the playback, size and full screen rows in sight", async ({ page }) => {
+test("keeps the colours and the card's rare switches under one Options fold, closed to begin with, and the playback row in sight", async ({ page }) => {
   await openCard(page);
   const fold = page.getByTestId("options");
   await expect(fold).toHaveText("Options");
   await expect(fold).toHaveAttribute("aria-expanded", "false");
   await expect(fold).toHaveAttribute("aria-controls", "options-panel");
-  for (const name of [...SWITCHES, "colours", "colours-reset", "ink-8a1c1c", "paper-ffffff"]) await expect(page.getByTestId(name)).toBeHidden();
-  for (const name of ["draw", "step-back", "play-pause", "step-forward", "loop", "scrub", "speed", "view", "full", "options", "card-parts"]) await expect(page.getByTestId(name)).toBeVisible();
+  for (const name of [...SWITCHES.filter((name) => name !== "guides"), "colours", "colours-reset", "ink-8a1c1c", "paper-ffffff"]) await expect(page.getByTestId(name)).toBeHidden();
+  for (const name of ["draw", "step-back", "play-pause", "step-forward", "loop", "scrub", "speed", "guides", "options", "card-parts"]) await expect(page.getByTestId(name)).toBeVisible();
   // Exactly two folds on the card: Options and Parts.
   await expect(page.locator("#detail [aria-expanded]")).toHaveCount(2);
   await fold.click();
@@ -37,8 +41,8 @@ test("keeps the colours and the card's rare switches under one Options fold, clo
   // The colours are at the top of the panel, above the switches.
   const panel = await page.getByTestId("options-panel").boundingBox();
   const colours = await page.getByTestId("colours").boundingBox();
-  const guides = await page.getByTestId("guides").boundingBox();
-  expect(colours.y).toBeLessThan(guides.y);
+  const centres = await page.getByTestId("centres").boundingBox();
+  expect(colours.y).toBeLessThan(centres.y);
   expect(colours.y - panel.y).toBeLessThan(8);
   // It stays as it was left, on this device.
   await openCard(page);
@@ -46,7 +50,7 @@ test("keeps the colours and the card's rare switches under one Options fold, clo
   await page.getByTestId("options").click();
   await openCard(page);
   await expect(page.getByTestId("options")).toHaveAttribute("aria-expanded", "false");
-  await expect(page.getByTestId("guides")).toBeHidden();
+  await expect(page.getByTestId("centres")).toBeHidden();
 });
 
 test("keeps working for a person who had the fold open when it was called Advanced", async ({ page }) => {
@@ -60,11 +64,13 @@ test("keeps working for a person who had the fold open when it was called Advanc
   await expect(page.getByTestId("options")).toHaveAttribute("aria-expanded", "false");
 });
 
-test("opens the Options fold from the keyboard, and shows where the focus is", async ({ page }) => {
+test("opens the Options fold from the keyboard, and shows where the focus is", async ({ page, browserName }) => {
   await openCard(page);
   const fold = page.getByTestId("options");
+  await page.keyboard.press("Shift");
   await fold.focus();
-  expect(await fold.evaluate((node) => getComputedStyle(node).outlineStyle)).not.toBe("none");
+  // Safari does not show a ring for a script's focus.
+  if (browserName !== "webkit") expect(await fold.evaluate((node) => getComputedStyle(node).outlineStyle)).not.toBe("none");
   await page.keyboard.press("Enter");
   await expect(fold).toHaveAttribute("aria-expanded", "true");
   await expect(page.getByTestId("colours")).toBeVisible();

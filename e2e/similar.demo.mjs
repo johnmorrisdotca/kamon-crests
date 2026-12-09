@@ -1,9 +1,13 @@
 import { expect, test } from "@playwright/test";
 
+import { closeButton, settleCard, showTab } from "./card-ready.mjs";
+
 test("shows a crest's most similar crests under its variants, steps from one to the next, and Back steps back", async ({ page }) => {
   const requests = [];
   page.on("request", (request) => requests.push(request.url()));
   await page.goto("/?open=maru-ni-mitsuba-aoi&lang=en");
+  await settleCard(page);
+  await showTab(page, "Similar crests");
   const dialog = page.getByTestId("detail");
   const tiles = dialog.getByTestId("similar-list").getByRole("link");
   await expect(dialog.getByRole("heading", { name: "Similar crests" })).toBeVisible();
@@ -34,7 +38,7 @@ test("a Japanese direct link opens the crest with its similar crests in view", a
   const first = dialog.getByTestId("similar-list").getByRole("link").first();
   await expect(first).toContainText("三つ葉葵");
   await expect(first).toContainText("枠あり・なしの組");
-  await dialog.getByTestId("close").click();
+  await closeButton(page).click();
   await expect(dialog).toBeHidden();
   await expect(page).not.toHaveURL(/[?&]similar=/);
 });
@@ -48,7 +52,7 @@ for (const [lang, loading] of [["en", "Loading similar crests"], ["ja", "似て�
     // Phone, a width where the heading's controls wrap, and a desk.
     for (const width of [390, 500, 1280]) {
       await page.setViewportSize({ width, height: 900 });
-      await page.goto(`/?open=mitsuba-aoi&lang=${lang}&w=${width}`);
+      await page.goto(`/?similar=mitsuba-aoi&lang=${lang}&w=${width}`);
       const dialog = page.getByTestId("detail");
       await expect(dialog.getByRole("status").filter({ hasText: loading })).toBeVisible();
       const head = await dialog.locator(".similar-head").boundingBox();
@@ -62,6 +66,8 @@ for (const [lang, loading] of [["en", "Loading similar crests"], ["ja", "似て�
 
 test("keeps keyboard focus in the card when a similar crest is opened from the keyboard, then goes on to the next control", async ({ page, browserName }) => {
   await page.goto("/?open=maru-ni-mitsuba-aoi&lang=en");
+  await settleCard(page);
+  await showTab(page, "Similar crests");
   const dialog = page.getByTestId("detail");
   const tiles = dialog.getByTestId("similar-list").getByRole("link");
   await expect(tiles).toHaveCount(12);

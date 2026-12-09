@@ -7,6 +7,19 @@ import { yaeUmeBuild, utenaPlumBuild, nozokiPlumBuild, nejiPlumBuild, yaeMukoUme
 import { defineCrest, fam } from "./util.ts";
 import { wariUmebachiBuild } from "./drawn/wari-umebachi.ts";
 import { mukoUmeKuzushiBuild } from "./drawn/muko-ume-kuzushi.ts";
+import { nozokiMukoUmeBuild } from "./drawn/nozoki-muko-ume.ts";
+import { goyoUmeBuild } from "./drawn/goyo-ume.ts";
+import { mitsuWariUmeBuild } from "./drawn/mitsu-wari-ume.ts";
+import { uraNejiUmeBuild } from "./drawn/ura-neji-ume.ts";
+import { haTsukiMitsuUmeBuild } from "./drawn/ha-tsuki-mitsu-ume.ts";
+import { youkenUmebachiBuild } from "./drawn/youken-umebachi.ts";
+import { kaoiMukoUmeBuild } from "./drawn/kaoi-muko-ume.ts";
+import { umeZuruBuild } from "./drawn/ume-zuru.ts";
+import { umeEdaMaruBuild } from "./drawn/ume-eda-maru.ts";
+import { kariganeUmeBuild } from "./drawn/karigane-ume.ts";
+import { chuKageUraUmeChoBuild } from "./drawn/chu-kage-ura-ume-cho.ts";
+import { umeAgehaChoBuild } from "./drawn/ume-ageha-cho.ts";
+import { kimuraHanaUmeBuild } from "./traced/kimura-hana-ume.ts";
 
 export const yaeUme = defineCrest({
   id: "yae-ume",
@@ -90,6 +103,284 @@ export const nozokiUmebachi = defineCrest({
   build(c) {
     nozokiPlumBuild(c, c.ring("ring-thin"));
   },
+});
+
+export const nozokiMukoUme = defineCrest({
+  id: "nozoki-muko-ume",
+  name: { en: "Peeping front-facing plum blossom", ja: "覗き向こう梅" },
+  reading: "のぞきむこううめ",
+  romaji: "nozoki mukō ume",
+  frame: "ring-thin",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["のぞきむかふ梅", "覗き向う梅"],
+  construction: {
+    en: "Five overlapping petals peek up from the bottom of a thin ring. Thirteen stamens fan out from the part of the heart above the rim.",
+    ja: "重なった五枚の花びらが、細い輪の下からのぞきます。縁から見える花の中心を起点に、しべを十三本扇形に広げます。",
+  },
+  note: {
+    en: "The print groups thirteen rays across about 130°. Space them every 11° and leave a 1.5-unit paper gap inside the ring.",
+    ja: "図では十三本のしべが約130度の範囲に並びます。11度ずつにそろえ、輪の内側に幅1.5単位の白を残しました。",
+  },
+  measured: "The ring in this cell is about 314 pixels across and the flower rises from its inner foot to just below the horizontal centre. At .61 units per print pixel, the band is 6.4 units wide, the crown petal's radius is 36, and the visible heart rises 16 units. The side petals are mirrored from the print's unequal pair.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, first row, second column from the right: のぞきむかふ梅", ja: "右頁、一段目、右から二列目「のぞきむかふ梅」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    nozokiMukoUmeBuild(c);
+  },
+});
+
+export const goyoUme = defineCrest({
+  id: "goyo-ume",
+  name: { en: "Five-panel plum blossom", ja: "五用梅" },
+  reading: "ごよううめ",
+  romaji: "goyō ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  construction: {
+    en: "Five round petal caps border a central field of thirty stamens. Three dots sit in each of the five corners between the caps.",
+    ja: "丸い花びら五枚が、しべ三十本のある中央を囲みます。花びらの間にできる五つの角に、点を三つずつ置きます。",
+  },
+  note: {
+    en: "The print's petal axes are a few degrees uneven. Turn one cap at 72° intervals and space the thirty stamens every 12°.",
+    ja: "図では花びらの角度が数度ずれています。作図では一枚を72度ずつ回し、三十本のしべを12度ずつにそろえました。",
+  },
+  measured: "This cell gives the petal reach of about 148 pixels and the round heart radius of about 23 pixels, adopted as 93 and 14.3 units. At .63 units per print pixel, the cap circles have radius 44 with centres 49 units out. The curved seams take their sag of 15 units from the cell, and the dot groups are centred near 36° between the neighbouring caps.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, third row, second column from the right: 五用梅", ja: "右頁、三段目、右から二列目「五用梅」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    goyoUmeBuild(c);
+  },
+});
+
+export const mitsuWariUme = defineCrest({
+  id: "mitsu-wari-ume",
+  name: { en: "Three cut plum blossoms", ja: "三つ割り梅" },
+  reading: "みつわりうめ",
+  romaji: "mitsu wari ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッワリむめ", "三つ割梅"],
+  construction: {
+    en: "Three cut blossoms meet along one circular edge. Each has a half-heart and three rays, and the three middle petals face the open centre.",
+    ja: "三つに割った梅を一つの円の縁に沿って置きます。それぞれに半円の花の中心としべを三本置き、中央の花びらは空いたほうへ向けます。",
+  },
+  note: {
+    en: "The two lower blossoms tilt a few degrees in the print. Set all three 120° apart and keep the gaps where their petals approach.",
+    ja: "図では下の二つの花が数度傾いています。作図では120度ずつ回して置き、花びらが近づくところは白く残しました。",
+  },
+  measured: "The cell gives the broad circular edge and the half-hearts on it, their radius 15 units at .60 units per print pixel. The top middle petal reaches to 15 units from the crest centre. Its short white rays keep their enlarged tips, and the small triangular paper cuts between the neighbouring blossoms open about 10 units at the circular edge.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, second row, first column from the right: 三ッワリむめ", ja: "右頁、二段目、右から一列目「三ッワリむめ」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    mitsuWariUmeBuild(c);
+  },
+});
+
+export const uraNejiUme = defineCrest({
+  id: "ura-neji-ume",
+  name: { en: "Twisted rear-facing plum blossom", ja: "裏捻じ梅" },
+  reading: "うらねじうめ",
+  romaji: "ura neji ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["うら捻ぢむめ", "裏捻り梅"],
+  construction: {
+    en: "Five hollow petals overlap clockwise around a calyx with one long hook and two curved seams.",
+    ja: "輪になった五枚の花びらを時計回りに重ねます。中央のがくには長く曲がる先を一つと、曲がった筋を二本入れます。",
+  },
+  note: {
+    en: "Turn one petal at 72° intervals and give the calyx its own outline from the print.",
+    ja: "花びら一枚を72度ずつ回し、がくは図にある形に沿って別に描きました。",
+  },
+  measured: "At .61 units per print pixel, the five rim bands are about 10 units wide. Each is made from circles of radius 45 and 35, with centres 49 units out. The endpoints and bows of the single calyx outline and its two seams were read from the same cell.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, second row, second column from the right: うら捻ぢむめ", ja: "右頁、二段目、右から二列目「うら捻ぢむめ」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    uraNejiUmeBuild(c);
+  },
+});
+
+export const haTsukiMitsuUme = defineCrest({
+  id: "ha-tsuki-mitsu-ume",
+  name: { en: "Three leafy plum blossoms", ja: "葉付き三つ梅" },
+  reading: "はつきみつうめ",
+  romaji: "ha tsuki mitsu ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["葉つき三ッむめ", "葉つき三つ梅"],
+  searchAliases: [{ en: "ha tsuki mitsu yokomi ume", ja: "葉付き三つ横見梅" }, { en: "three leafy side-facing plum blossoms", ja: "はつきみつよこみうめ" }],
+  construction: {
+    en: "Three blossoms face into an open centre. Each has a divided fan, a pair of rounded side petals and two serrated leaves.",
+    ja: "三つの花を内向きに並べ、中央を空けます。それぞれに二つに分かれた扇形の花びら、丸い花びら一対、ぎざぎざの葉二枚を置きます。",
+  },
+  note: {
+    en: "Mirror the leaves and the petals of the upper blossom. Turn the whole flower at 120° intervals and leave paper where neighbouring leaves approach.",
+    ja: "上の花の葉と花びらを左右対称にします。花全体を120度ずつ回し、隣り合う葉の間に白いすき間を残します。",
+  },
+  measured: "The book cell gives the top blossom and its left leaf at .59 units per print pixel, from a centre near (174, 166) in the crop. The calyx is about 36 units wide, the left leaf reaches about 76 units sideways, and the seven pale rays and serrations follow the cell. Draw the other two blossoms from the upper one.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, fourth row, first column from the right: 葉つき三ッむめ", ja: "右頁、四段目、右から一列目「葉つき三ッむめ」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    haTsukiMitsuUmeBuild(c);
+  },
+});
+
+export const kaoiMukoUme = defineCrest({
+  id: "kaoi-muko-ume",
+  name: { en: "Fragrant front-facing plum blossom", ja: "香い向こう梅" },
+  reading: "かおいむこううめ",
+  romaji: "kaoi mukō ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["かほひむかふ梅", "香ひ向こう梅"],
+  construction: {
+    en: "Five round lobes share one outline. Thirty stamens with round tips surround a small disc, and a triangle of dots sits in each lobe.",
+    ja: "五枚の丸い花びらを一つの輪郭でつなぎます。丸い中心のまわりに先の丸いしべを三十本入れ、各花びらに点を三角形に三つ置きます。",
+  },
+  note: {
+    en: "Turn one outline and dot group at 72° intervals. Space the thirty rays equally around the heart.",
+    ja: "一枚の輪郭と三つの点を72度ずつ回します。三十本のしべは丸い中心のまわりに等間隔で置きます。",
+  },
+  measured: "At .59 units per print pixel the round lobes have radii near 40 units with centres 53 units out. The heart has radius about 14. The thirty ray tips are about 49 units from the centre, and the dot groups extend about 63 to 70 units out.",
+  source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "left page, third row, fourth column from the right: かほひむかふ梅", ja: "左頁、三段目、右から四列目「かほひむかふ梅」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    kaoiMukoUmeBuild(c);
+  },
+});
+
+export const umeZuru = defineCrest({
+  id: "ume-zuru",
+  name: { en: "Plum and crane", ja: "梅鶴" },
+  reading: "うめづる",
+  romaji: "umezuru",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 1, arrangement: "single" }, { motif: "crane", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["梅つる", "うめつる"],
+  construction: {
+    en: "Four rounded petals and a notched front petal form the body of a flying crane. Its head and beak reach left below the flower, and two feet trail to the upper right.",
+    ja: "丸い花びら四枚と切れ込みのある手前の一枚で、飛ぶ鶴の胴を作ります。花の下で頭とくちばしを左へ伸ばし、二本の脚を右上へ出します。",
+  },
+  note: {
+    en: "Mirror the rear petals, their five stamens and the side petals. Keep the curved neck and the two unequal feet from the print.",
+    ja: "奥の花びらとしべ五本、横の花びらを左右対称に置きます。曲がった首と形の違う二本の脚は、図の形を残します。",
+  },
+  measured: "At .525 units per print pixel the lifted rear petals reach about 43 units above the centre, and the two side petals span about 160 units. The central petal's arched top and pointed lower notch, the ten stamens, the long beak and both trailing legs were measured in this cell.",
+  source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "left page, third row, third column from the right: 梅つる", ja: "左頁、三段目、右から三列目「梅つる」" }, read: "2026-12-09", measured: true },
+  build(c) {
+    umeZuruBuild(c);
+  },
+});
+
+export const umeEdaMaru = defineCrest({
+  id: "ume-eda-maru",
+  name: { en: "Plum branch round", ja: "梅枝丸" },
+  reading: "うめえだまる",
+  romaji: "ume eda maru",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 3, arrangement: "single" }],
+  families: [],
+  aliases: ["梅えだ丸", "梅枝の丸", "ume eda no maru", "round plum branch"],
+  construction: {
+    en: "A curved trunk encircles two overlapping front-facing plum blossoms and one side-facing bloom. Short forked branches and buds join the trunk.",
+    ja: "曲がった幹で、重なった正面向きの梅二輪と横向きの梅一輪を囲みます。幹には二股の小枝やつぼみを添えます。",
+  },
+  note: {
+    en: "Space each front-facing flower's five petals evenly and keep the flowers' different sizes. Leave one white seam where the lower blossoms overlap.",
+    ja: "正面向きの花には花びらを五枚ずつ等間隔に置き、花の大きさの違いを残します。下の花が重なるところは白いすき間を一本入れます。",
+  },
+  measured: "The frame 25 crop was centred at (172, 147), with .59 units per pixel. The curved trunk has outer and inner radii of 92.5 and 87 units. The two front-facing flowers are centred at (140, 210) and (212, 216) print pixels, with outer reaches of about 34 and 29 units; thirteen stamens show on the front flower. The side flower, buds and unequal branches follow the same cell.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, third row, third column from the right: 梅えだ丸", ja: "右頁、三段目、右から三列目「梅えだ丸」" }, read: "2026-12-09", measured: true },
+  build: umeEdaMaruBuild,
+});
+
+export const kariganeUme = defineCrest({
+  id: "karigane-ume",
+  name: { en: "Wild geese and plum", ja: "雁金梅" },
+  reading: "かりがねうめ",
+  romaji: "karigane ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }, { motif: "goose", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["雁金むめ", "plum with wild geese"],
+  construction: {
+    en: "Five broad plum petals surround a round heart. A wild goose with a pointed beak and a small white eye peeks through each gap.",
+    ja: "丸い中心を幅広い梅の花びら五枚で囲みます。花びらの間から、とがったくちばしと小さな白い目を持つ雁がのぞきます。",
+  },
+  note: {
+    en: "Set the uneven printed petals and birds at equal 72° intervals. Leave a single white gap where a bird passes behind the petals.",
+    ja: "紋帳で位置のずれている花びらと雁を、それぞれ72度ずつ回してそろえます。花びらが雁に重なるところは、白いすき間を一本残します。",
+  },
+  measured: "At .60 units per print pixel, the petal shoulders are about 66 units across, with the crown at a radius of 93 and the heart at 12.9. A single stamen reaches about 36 units from the centre in each petal. The beak, eye, neck and pointed wings are measured from the upper-right bird in this cell.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, first row, first column from the right: 雁金むめ", ja: "右頁、一段目、右から一列目「雁金むめ」" }, read: "2026-12-09", measured: true },
+  build: kariganeUmeBuild,
+});
+
+export const chuKageUraUmeCho = defineCrest({
+  id: "chu-kage-ura-ume-cho",
+  name: { en: "Medium-shadow reverse plum butterfly", ja: "中陰裏梅蝶" },
+  reading: "ちゅうかげうらうめちょう",
+  romaji: "chūkage ura ume chō",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 1, arrangement: "single" }, { motif: "butterfly", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["中かげうら梅蝶", "chuu kage ura ume chou", "reverse plum blossom butterfly"],
+  construction: {
+    en: "Two pairs of hollow wings spread from a pointed plum calyx. A smaller arched lobe and two curved antennae rise behind it.",
+    ja: "とがった梅のがくから、白く抜いた羽を二対広げます。その奥に、小さな弧形の花びらと曲がった触角二本を出します。",
+  },
+  note: {
+    en: "Mirror the wing pairs and the antennae about the calyx. Leave one light band between the two dark contours of each wing.",
+    ja: "がくを軸に、羽の二対と触角を左右対称にします。それぞれの羽では、二本の黒い縁の間に白いすき間を一本残します。",
+  },
+  measured: "The frame 25 crop was centred at (164, 136), at .59 units per pixel. The rounded outer caps of the upper and lower wings have radii of about 20 and 15 units. Their centre distances from the middle line are about 67 and 40 units. The five calyx tips and the two white cuts match the same cell.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, third row, fourth column from the right: 中かげうら梅蝶", ja: "右頁、三段目、右から四列目「中かげうら梅蝶」" }, read: "2026-12-09", measured: true },
+  build: chuKageUraUmeChoBuild,
+});
+
+export const umeAgehaCho = defineCrest({
+  id: "ume-ageha-cho",
+  name: { en: "Plum swallowtail butterfly", ja: "梅上げ葉蝶" },
+  reading: "うめあげはちょう",
+  romaji: "ume ageha chō",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 1, arrangement: "single" }, { motif: "butterfly", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["梅上げ葉てふ", "梅揚羽蝶", "ume ageha chou"],
+  construction: {
+    en: "Three hollow wings open from a low joint, each with a short hook inside. A forked bud and a flowering sprig rise behind the wings.",
+    ja: "下の付け根から白抜きの羽を三枚広げ、羽の内側に短い鉤形を入れます。羽の奥から、二つに分かれたつぼみと花の小枝を出します。",
+  },
+  note: {
+    en: "Keep the directions and sizes of the three unequal wings from the print. A single white gap parts each overlapping edge.",
+    ja: "大きさの違う三枚の羽は、図の向きと大きさを残します。羽が重なる縁には白いすき間を一本入れます。",
+  },
+  measured: "The crop was centred at (156, 151), at .617 units per print pixel. From the wing joint near (119, 225), the three wings reach left to about x20, up to y34 and right to x294. The hooks, the two unequal sprigs and the six fine legs follow the same cell.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, fourth row, fourth column from the right: 梅上げ葉てふ", ja: "右頁、四段目、右から四列目「梅上げ葉てふ」" }, read: "2026-12-09", measured: true },
+  build: umeAgehaChoBuild,
+});
+
+export const kimuraHanaUme = defineCrest({
+  id: "kimura-hana-ume",
+  name: { en: "Kimura flowering plum", ja: "木村花梅" },
+  reading: "きむらはなうめ",
+  romaji: "kimura hana ume",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 2, arrangement: "single" }],
+  families: [],
+  aliases: ["木むら花むめ", "Kimura plum blossoms"],
+  construction: {
+    en: "Two overlapping blossoms rise on a bent branch. Their curled petal edges and the forked sprigs follow the printed outline.",
+    ja: "曲がった枝の上に梅の花が二輪重なります。巻いた花びらの縁と二股の小枝は、紋帳の輪郭に沿って描きます。",
+  },
+  note: {
+    en: "Smooth the rough edges and remove isolated flecks while keeping the asymmetric branch. Open paper seams separate the overlapping petals.",
+    ja: "縁の荒れや小さな汚れを整え、左右で違う枝の形を残します。花びらが重なるところは白く抜いて分けます。",
+  },
+  measured: "At .54 units per print pixel with the crop centred at (172, 142), the visible sprigs and blossoms span about 157 units. The branch arc, the upright twig and the different petal curls retain the cell's proportions. Flecks were removed and short woodblock irregularities smoothed.",
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "right page, first row, third column from the right: 木むら花むめ", ja: "右頁、一段目、右から三列目「木むら花むめ」" }, read: "2026-12-09", vectorised: true },
+  build: kimuraHanaUmeBuild,
 });
 
 export const mukoNejiUme = defineCrest({
@@ -288,6 +579,28 @@ export const kenUmebachi = defineCrest({
     ja: "中央に小さな円を置き、そのまわりの円の上に同じ大きさの円を五つ並べます。一つ目は真上に置きます。中央の円からそれぞれの円へ、定規で茎を引きます。茎は両端とも円に届かせず、間に細い白を残します。隣り合う円の間には、剣を一つずつ置きます。剣は中央の円のそばで細く始まり、両側の円にいちばん近づく所まで定規で引きます。そこから先は、両側の円それぞれの少し外側を、その円と同じ中心の円に沿って進み、紋の中心から描いた円と交わる所で止めます。その二つの点が肩です。二つの肩から剣先まで定規で引きます。円と茎と剣を一つずつ描き、5分の1回転ずつ回して、中心のまわりに五組並べます。",
   },
   build: kenUmebachiBuild,
+});
+
+export const youkenUmebachi = defineCrest({
+  id: "youken-umebachi",
+  name: { en: "Short-sword plum bowl", ja: "幼剣梅鉢" },
+  reading: "ようけんうめばち",
+  romaji: "yōken umebachi",
+  frame: "none",
+  motifs: [{ motif: "plum", count: 5, arrangement: "radial" }, { motif: "sword", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["やうけんむめばち", "幼ケン梅鉢"],
+  construction: {
+    en: "Five circular petals have short ruled stalks beside a small central disc. Five short swords alternate with the stalks, within the spaces between the petal circles.",
+    ja: "小さな丸い中心のまわりに、円の花びらを五枚置き、それぞれの手前に短い柄を引きます。柄と柄の間には短い剣を一つずつ置きます。",
+  },
+  note: {
+    en: "Set the petal circles at 72° intervals. Give the swords their short points and keep white lines at the ends of the stalks.",
+    ja: "円の花びらを72度ずつ回して置きます。剣は先を短くとがらせ、柄の両端には細い白を残します。",
+  },
+  measured: "At .60 units per print pixel the book cell gives the heart radius about 14.6, the petal radii about 31.5 and their centres 64 units out. The printed stalks are about 8 wide; paper cuts of 2 separate them from the discs. The ruled sword points stop about 31 units from the heart, with shoulders about 12 units apart.",
+  source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "left page, third row, first column from the right: やうけんむめばち", ja: "左頁、三段目、右から一列目「やうけんむめばち」" }, read: "2026-12-09", measured: true },
+  build: youkenUmebachiBuild,
 });
 
 export const maruNiKenUmebachi = defineCrest({

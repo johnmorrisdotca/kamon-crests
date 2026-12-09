@@ -447,6 +447,9 @@ const MOTIF_FAMILY: Record<string, string> = {
  * that the plain 梅鉢's has not. 三つ割り菊 is drawn in its cell's thin ring, so 丸に三つ割り菊 has no plain twin without a frame.
  */
 const KIND_OF: Record<string, VariantKind> = {
+  "nozoki-umebachi": "arrangement",
+  "nozoki-muko-ume": "arrangement",
+  "chu-mitsu-tsuru-tsuta": "arrangement",
   "hana-suhama": "form",
   "maru-ni-demitsu-kashiwa": "form",
   "tsuyo-itowa-tosa-gashiwa": "form",
@@ -540,6 +543,7 @@ const KIND_OF: Record<string, VariantKind> = {
   "naito-fuji": "house",
   "toki-kikyo": "house",
   "hikone-tachibana": "house",
+  "ando-fuji": "house",
   "chuwa-ni-oni-tsuta": "arrangement",
   "maru-ni-kiku": "form",
   "maru-ni-mitsu-inazuma": "form",

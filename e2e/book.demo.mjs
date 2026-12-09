@@ -133,8 +133,8 @@ test("Japanese labels, source location and status appear together", async ({ pag
 
 test("applies all five cloths to the book grid", async ({ page }) => {
   await book(page);
-  await page.getByTestId("menu-button").click();
-  const patches = page.getByTestId("menu-panel").locator("[data-cloth]");
+  await page.locator("header kazoku-menu.fam-menu button.opener").click();
+  const patches = page.locator("header kazoku-menu.fam-menu [data-cloth]");
   await expect(patches).toHaveCount(5);
   const backgrounds = new Set();
   for (const patch of await patches.all()) {
