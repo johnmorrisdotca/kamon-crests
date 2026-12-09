@@ -1,4 +1,6 @@
 import { sanmaiGashiwaBuild } from "./drawn/sanmai-gashiwa.ts";
+import { itowaNiMusubiGashiwaBuild, musubiGashiwaBuild } from "./drawn/kashiwa-knots.ts";
+import { chudakiGashiwaBuild, kashiwaTomoeBuild, maruNiDemitsuKashiwaBuild, tsuyoItowaTosaGashiwaBuild, yotsuTsuruGashiwaBuild } from "./drawn/kashiwa-depth.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { TSURU_GASHIWA_REACH, tsuruGashiwaBuild, imoKashiwaBuild, hosowaNiImoKashiwaBuild } from "./drawn/kashiwa.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
@@ -100,4 +102,137 @@ export const sanmaiGashiwa = defineCrest({
   },
   source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "left page, second row, fourth column from the right: 三枚かしは", ja: "左頁、二段目、右から四列目「三枚かしは」" }, read: "2026-12-08", measured: true },
   build: sanmaiGashiwaBuild,
+});
+
+export const musubiGashiwa = defineCrest({
+  id: "musubi-gashiwa",
+  name: { en: "Knotted oak leaves", ja: "結び柏" },
+  reading: "むすびがしわ",
+  romaji: "musubi gashiwa",
+  frame: "none",
+  motifs: [{ motif: "oak", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["ゆふむすびかしは", "むすびかしわ", "musubi kashiwa"],
+  construction: {
+    en: "The scalloped outer and inner edges of each strand come from frame 17, with the three tips about 168 pixels from the centre. The strands turn in even thirds and leave a narrow white break where one runs under another.",
+    ja: "17コマの図から帯の内外の波形を測り、三つの先端を中心から約168画素の位置にそろえます。帯を三等分の角度で回し、下を通るところに細い白いすき間を残します。",
+  },
+  measured: "Frame 17 gives the scalloped edges and the crossing order. The measured strand is scaled at 0.55 units per pixel and repeated at 120-degree intervals.",
+  note: { en: "Three scalloped bands form an oak-leaf knot. A white break shows which band passes underneath.", ja: "波形の帯を三つ組み、柏の葉の形にします。白いすき間で下を通る帯を示します。" },
+  source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "right page, fourth row, first column from the right: ゆふむすびかしは", ja: "右頁、四段目、右から一列目「ゆふむすびかしは」" }, read: "2026-12-09", measured: true },
+  build: musubiGashiwaBuild,
+});
+
+export const itowaNiMusubiGashiwa = defineCrest({
+  id: "itowa-ni-musubi-gashiwa",
+  name: { en: "Fine-line knotted oak leaves", ja: "糸輪に結び柏" },
+  reading: "いとわにむすびがしわ",
+  romaji: "itowa ni musubi gashiwa",
+  frame: "none",
+  motifs: musubiGashiwa.motifs,
+  families: [],
+  aliases: ["糸にむすび柏", "いとわにむすびかしわ", "itowa ni musubi kashiwa"],
+  construction: {
+    en: "Frame 17 gives the smooth paired arcs and tips roughly 151 pixels from the centre. The band repeats in three equal turns, and the crossings are cut where each band runs underneath.",
+    ja: "17コマの図から帯のなめらかな弧を測り、先端を中心から約151画素にそろえます。帯を三等分の角度で回し、下を通るところを白く抜きます。",
+  },
+  measured: "The two arcs of each strand are scaled at 0.62 units per pixel. The three tips and crossings were aligned to exact 120-degree turns.",
+  note: { en: "Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open.", ja: "なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。" },
+  source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "right page, third row, first column from the right: 糸にむすび柏", ja: "右頁、三段目、右から一列目「糸にむすび柏」" }, read: "2026-12-09", measured: true },
+  build: itowaNiMusubiGashiwaBuild,
+});
+
+export const maruNiDemitsuKashiwa = defineCrest({
+  id: "maru-ni-demitsu-kashiwa",
+  name: { en: "Three spreading oak leaves in a circle", ja: "丸に出三つ柏" },
+  reading: "まるにでみつかしわ",
+  romaji: "maru ni demitsu kashiwa",
+  frame: "ring-medium",
+  motifs: [{ motif: "oak", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["丸ニ出三ッかしワ", "まるにでみつがしわ", "maru ni de mitsu gashiwa"],
+  construction: {
+    en: "Frame 17 gives a ring about 14 units thick and leaf tips that cross its inner edge. One measured blade is mirrored across its rib and turned in exact thirds, with the ring cut behind each tip.",
+    ja: "17コマの図では、輪の太さは作図で約14単位になり、葉先はその内側の縁を越えます。一枚の葉を主脈で左右対称にして三等分の角度で回し、葉先の後ろで輪を抜きます。",
+  },
+  measured: "The band measures about 23 pixels across and the leaves reach about 147 pixels from the centre. The scale of 0.613 units per pixel keeps the printed leaf-to-ring overlap.",
+  note: { en: "Three broad oak leaves cross the ring's inner edge. The round joint holds the three leaves together.", ja: "幅広い三枚の柏が輪の内側の縁に重なります。三枚の葉は丸い中心に集まります。" },
+  source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "right page, first row, second column from the right: 丸ニ出三ッかしワ", ja: "右頁、一段目、右から二列目「丸ニ出三ッかしワ」" }, read: "2026-12-09", measured: true },
+  build: maruNiDemitsuKashiwaBuild,
+});
+
+export const tsuyoItowaTosaGashiwa = defineCrest({
+  id: "tsuyo-itowa-tosa-gashiwa",
+  name: { en: "Tosa oak leaves in a thread ring", ja: "通用糸輪土佐柏" },
+  reading: "つうよういとわとさかしわ",
+  romaji: "tsūyō itowa tosa kashiwa",
+  frame: "ring-thread",
+  motifs: [{ motif: "oak", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["通用糸ワ土佐かしワ", "つうよういとわとさがしわ", "糸輪に土佐柏", "itowa tosa gashiwa"],
+  construction: {
+    en: "Frame 17 gives a ring roughly 5 pixels thick, a small joint and three pointed leaves reaching about 129–145 pixels. The blades are made equal at 137 pixels and turned in thirds inside a 3.2-unit ring.",
+    ja: "17コマの図では輪の太さは約5画素で、小さな中心から三枚のとがった葉が約129〜145画素の位置まで伸びます。葉の長さは137画素にそろえ、3.2単位の糸輪の中で三等分の角度に回します。",
+  },
+  measured: "The printed ring, round joint, four paired side veins and pointed leaves are set at 0.64 units per pixel.",
+  note: { en: "A thread ring surrounds three pointed oak leaves. The leaves meet at a small round joint.", ja: "糸輪でとがった三枚の柏を囲みます。三枚の葉は小さな丸い中心に集まります。" },
+  source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "right page, first row, third column from the right: 通用糸ワ土佐かしワ", ja: "右頁、一段目、右から三列目「通用糸ワ土佐かしワ」" }, read: "2026-12-09", measured: true },
+  build: tsuyoItowaTosaGashiwaBuild,
+});
+
+export const chudakiGashiwa = defineCrest({
+  id: "chudaki-gashiwa",
+  name: { en: "Two deeply curved oak leaves", ja: "中抱き柏" },
+  reading: "ちゅうだきかしわ",
+  romaji: "chūdaki kashiwa",
+  frame: "none",
+  motifs: [{ motif: "oak", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["中抱かしワ", "ちゅうだきがしわ", "chūdaki gashiwa", "embracing oak leaves"],
+  construction: {
+    en: "Frame 16 gives the curved ribs, deep lobes and narrow upright opening. The right blade is mirrored about the centreline, and the two short stalks cross beneath.",
+    ja: "16コマの図から曲がった主脈と深い切れ込み、縦長のすき間を測ります。右の葉を中心線で裏返し、下で二本の短い柄を交差させます。",
+  },
+  measured: "The print's right blade is mirrored on the axis through the meeting tips. The two curved ribs, four pairs of branches and crossed stalks are scaled at 0.62 units per pixel.",
+  note: { en: "Two curved oak leaves almost close at the top. Their crossed stalks frame the opening below.", ja: "曲がった二枚の柏の葉先が上で近づきます。下では交差した柄がすき間を囲みます。" },
+  source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "left page, third row, third column from the right: 中抱かしワ", ja: "左頁、三段目、右から三列目「中抱かしワ」" }, read: "2026-12-09", measured: true },
+  build: chudakiGashiwaBuild,
+});
+
+export const kashiwaTomoe = defineCrest({
+  id: "kashiwa-tomoe",
+  name: { en: "Three turning oak leaves", ja: "柏巴" },
+  reading: "かしわともえ",
+  romaji: "kashiwa tomoe",
+  frame: "none",
+  motifs: [{ motif: "oak", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["かしワともゑ", "かしわどもえ", "kashiwa domoe", "oak leaf whirl"],
+  construction: {
+    en: "Frame 16 gives the scalloped blade, curved ribs and round joint. One blade is turned in three equal places, with white cut along its overlap with the next leaf.",
+    ja: "16コマの図から波形の葉、曲がる葉脈、丸い中心を測ります。一枚の葉を三等分の角度で回し、となりの葉に重なるところを白く抜きます。",
+  },
+  measured: "The upper-right leaf is measured against the print, with the joint about 43 pixels across. The 0.556-unit scale fits the repeated outline inside the layout circle.",
+  note: { en: "Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap.", ja: "幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。" },
+  source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "left page, third row, fourth column from the right: かしワともゑ", ja: "左頁、三段目、右から四列目「かしワともゑ」" }, read: "2026-12-09", measured: true },
+  build: kashiwaTomoeBuild,
+});
+
+export const yotsuTsuruGashiwa = defineCrest({
+  id: "yotsu-tsuru-gashiwa",
+  name: { en: "Four trailing oak leaves", ja: "四つ蔓柏" },
+  reading: "よつつるがしわ",
+  romaji: "yotsu tsuru gashiwa",
+  frame: "none",
+  motifs: [{ motif: "oak", count: 4, arrangement: "radial" }],
+  families: [],
+  aliases: ["四ッ□るかしワ", "四ッはるかしワ", "よつつるかしわ", "yotsu tsuru kashiwa"],
+  construction: {
+    en: "Frame 16 gives one blade about 151 pixels long from the centre and curls about 15 pixels in radius. One blade and two mirrored curls repeat in exact quarters, with white between the leaves and stems.",
+    ja: "16コマの図から、中心から約151画素の葉と半径約15画素の巻きを測ります。一枚の葉と左右対称の二つの巻きを四等分の角度で回し、葉と蔓の間を白く残します。",
+  },
+  measured: "The four leaves, paired curls, central joint and the spaces between them are measured from frame 16 at 0.582 units per pixel.",
+  note: { en: "Four oak leaves meet at a round joint. Two curled stems fill each diagonal space.", ja: "四枚の柏が丸い中心に集まります。斜めのすき間には巻いた蔓を二本ずつ置きます。" },
+  source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "left page, fourth row, third column from the right: 四ッ□るかしワ", ja: "左頁、四段目、右から三列目「四ッ□るかしワ」" }, read: "2026-12-09", measured: true },
+  build: yotsuTsuruGashiwaBuild,
 });

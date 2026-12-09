@@ -98,7 +98,16 @@ export const ichimonjiMitsuboshi = defineCrest({
     { motif: "star", count: 3, arrangement: "triangle" },
     { motif: "bar", count: 1, arrangement: "single" },
   ],
-  families: [fam("Mori (Choshu)", "毛利", "もうり")],
+  families: [
+    fam("Mori (Choshu)", "毛利", "もうり"),
+    fam("Watabe", "渡部", "わたべ"),
+  ],
+  familySources: [
+    { en: "Watabe — Aizu domain household, weak, recorded in the register of retainers (諸士系譜), volume 87, household as of 1819",
+      ja: "渡部 — 会津藩士の一戸、弱い根拠、『諸士系譜』巻87（文政6年＝1819年時点の当主）", url: "https://adeac.jp/city-aizuwakamatsu/texthtml/d100010/mp010010-100000/ht114650" },
+    { en: "Watabe — Aizu domain household, weak, Japanese historical surname register summary",
+      ja: "渡部 — 会津藩士の一戸、弱い根拠、会津藩士名簿の翻刻", url: "https://www.kishimotoyoshinobu.com/%E4%BC%9A%E6%B4%A5%E8%97%A9%EF%BC%92/" },
+  ],
   aliases: ["mori", "mouri", "ichimonji mitsuboshi", "一文字三つ星"],
   source: { ...SHINSEN_MONCHO, frame: 9, place: { en: "left page, fourth row, third column counted from the right: 長門三ッ星一の字 (the same cell as nagato-mitsu-boshi-ichi-no-ji; measured, and drawn with compass and ruler)", ja: "左頁、四段目、右から三列目「長門三ッ星一の字」（長門三つ星一の字と同じ図。寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-07", measured: true },
   measured: "The book has this crest as 長門三ッ星一の字 (Nagato mitsuboshi ichi no ji, the three stars and one of Nagato, the Mōri house's province), and the package draws that cell as 長門三つ星一の字 (nagato-mitsu-boshi-ichi-no-ji). This crest uses the same drawing and construction; its sizes are those in the note of nagato-mitsu-boshi-ichi-no-ji, measured from this same cell. Its earlier drawing, measured from present-day pictures, is no longer used.",
@@ -181,10 +190,15 @@ export const takedaBishi = defineCrest({
   romaji: "Takeda-bishi",
   frame: "none",
   motifs: [{ motif: "diamond", count: 4, arrangement: "quartered" }],
-  families: [fam("Takeda", "武田", "たけだ")],
+  families: [
+    fam("Takeda", "武田", "たけだ"),
+    fam("Kurihara", "栗原", "くりはら"),
+  ],
   familySources: [
     { en: "Takeda (Kai Takeda house, Seiwa Genji, Yoshimitsu line) — Yamanashi Prefectural Library, origins of the Takeda lozenge",
       ja: "武田（甲斐武田氏。清和源氏義光流） — 山梨県立図書館「武田菱の由来について知りたい」", url: "https://crd.ndl.go.jp/reference/entry/index.php?id=1000000862&page=ref_view" },
+    { en: "Kurihara (Seiwa Genji, Takeda branch) — Japanese Heraldry (1926), frame 652",
+      ja: "栗原（清和源氏武田支流） — 『日本紋章学』（1926年）652コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/652" },
   ],
   aliases: ["takeda", "wari-bishi", "four lozenges", "Takeda-bishi"],
   construction: {
@@ -205,7 +219,17 @@ export const mitsuUroko = defineCrest({
   romaji: "mitsu uroko",
   frame: "none",
   motifs: [{ motif: "scale", count: 3, arrangement: "triangle" }],
-  families: [fam("Hojo (Kamakura)", "北条", "ほうじょう")],
+  families: [
+    fam("Hojo (Kamakura)", "北条", "ほうじょう"),
+    fam("Fukushima", "福島", "ふくしま"),
+    fam("Okumura", "奥村", "おくむら"),
+    fam("Uehara", "上原", "うえはら"),
+    fam("Koga", "古賀", "こが"),
+  ],
+  familySources: [
+    { en: "Fukushima (Seiwa Genji) · Okumura (Taira) · Uehara (Taira) · Koga (Ryū clan) — Japanese Heraldry (1926), frame 701",
+      ja: "福島（清和源氏）、奥村（平氏）、上原（平氏）、古賀（劉氏） — 『日本紋章学』（1926年）701コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/701" },
+  ],
   aliases: ["hojo", "triforce", "triangles"],
   construction: {
     en: "An equilateral triangle halved on each side; the three corner triangles are drawn and the middle one is left open.",
@@ -287,7 +311,14 @@ export const igeta = defineCrest({
   romaji: "igeta",
   frame: "none",
   motifs: [{ motif: "well-frame", count: 1, arrangement: "single" }],
-  families: [fam("Sumitomo", "住友", "すみとも"), fam("Tsutsui", "筒井", "つつい")],
+  families: [
+    fam("Sumitomo", "住友", "すみとも"), fam("Tsutsui", "筒井", "つつい"),
+    fam("Nagai", "永井", "ながい"),
+  ],
+  familySources: [
+    { en: "Nagai — Japanese Heraldry (1926), frame 610",
+      ja: "永井 — 『日本紋章学』（1926年）610コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/610" },
+  ],
   aliases: ["well curb", "ido-gata"],
   construction: {
     en: "Rule two pairs of broad rails on opposite slants. Cut the end of each rail parallel to the other pair, so the ends form steps at the corners and leave a small diamond of paper in the middle. The book's width and height give a ratio of about 1.24, and the opening takes up about 39% of the width and 38% of the height. We use exact opposite slopes of 39°, making the four ends the same. In the slanting grid, the inner and outer edges are 24 and 54 units from the centre and the ends are at 68, giving an opening about 40% of the width and of the height as built (75.2 of 189.6 and 61 of 153.4), a little squarer than the print's 39% and 38%. The rail width of 30 slanting units, the 14-unit end step and the 39° slope are chosen to fit the print's 315 by 254 pixels and its 124 by 96 opening, not read as printed figures. The farthest corners set the scale to the 96-unit layout circle.",
@@ -360,7 +391,14 @@ export const wachigai = defineCrest({
   romaji: "wachigai",
   frame: "none",
   motifs: [{ motif: "linked-rings", count: 2, arrangement: "crossed" }],
-  families: [fam("Itakura", "板倉", "いたくら"), fam("Hatakeyama", "畠山", "はたけやま")],
+  families: [
+    fam("Itakura", "板倉", "いたくら"), fam("Hatakeyama", "畠山", "はたけやま"),
+    fam("Kawamura", "川村", "かわむら"),
+  ],
+  familySources: [
+    { en: "Kawamura — Japanese Heraldry (1926), frame 697",
+      ja: "川村 — 『日本紋章学』（1926年）697コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/697" },
+  ],
   aliases: ["interlocked rings", "two rings"],
   construction: {
     en: "Two equal rings whose centres are a little over a third of the diameter apart; each passes over the other at one crossing and under it at the other.",
@@ -428,7 +466,14 @@ export const mitsuBoshi = defineCrest({
   romaji: "mitsuboshi",
   frame: "none",
   motifs: [{ motif: "star", count: 3, arrangement: "triangle" }],
-  families: [],
+  families: [
+    fam("Kawamura", "川村", "かわむら"),
+    fam("Koizumi", "小泉", "こいずみ"),
+  ],
+  familySources: [
+    { en: "Kawamura (Fujiwara) · Koizumi (Fujiwara) — Japanese Heraldry (1926), frame 202",
+      ja: "川村（藤原氏）、小泉（藤原氏） — 『日本紋章学』（1926年）202コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/202" },
+  ],
   aliases: ["three stars", "three discs", "mitsuboshi"],
   construction: {
     en: "Three discs of one size set like the character 品, one above two, each touching the other two: their centres are alternate points of a circle, the compass stepped round it from the top, and each disc's radius is half the distance between two of those points, so each pair touches at one point and all three reach the outer circle.",
@@ -478,10 +523,15 @@ export const shichiyo = defineCrest({
   romaji: "shichiyō",
   frame: "none",
   motifs: [{ motif: "star", count: 7, arrangement: "ring" }],
-  families: [fam("Ishikawa", "石川", "いしかわ"), fam("Wada", "和田", "わだ")],
+  families: [
+    fam("Ishikawa", "石川", "いしかわ"), fam("Wada", "和田", "わだ"),
+    fam("Hoshino", "星野", "ほしの"),
+  ],
   familySources: [
     { en: "Ishikawa (Seiwa Genji, Yorichika line) · Wada (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 198",
       ja: "石川（清和源氏頼親流）、和田（平氏良文流） — 沼田頼輔『日本紋章学』198コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/198" },
+    { en: "Hoshino (Uda Genji) — Japanese Heraldry (1926), frame 198",
+      ja: "星野（宇多源氏） — 『日本紋章学』（1926年）198コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/198" },
   ],
   aliases: ["seven stars", "seven discs", "shichiyou"],
   construction: {
@@ -594,10 +644,17 @@ export const matsukawaBishi = defineCrest({
   romaji: "matsukawa-bishi",
   frame: "none",
   motifs: [{ motif: "diamond", count: 3, arrangement: "stacked" }],
-  families: [fam("Ichikawa", "市川", "いちかわ"), fam("Ogawa", "小川", "おがわ"), fam("Miura", "三浦", "みうら")],
+  families: [
+    fam("Ichikawa", "市川", "いちかわ"), fam("Ogawa", "小川", "おがわ"), fam("Miura", "三浦", "みうら"),
+    fam("Yamanaka", "山中", "やまなか"),
+    fam("Nagata", "永田", "ながた"),
+    fam("Osawa", "大沢", "おおさわ"),
+  ],
   familySources: [
     { en: "Ichikawa (Seiwa Genji, Yoshimitsu line, Ogasawara branch) · Ogawa (Seiwa Genji, Yoshimitsu line) · Miura (Taira, Yoshifumi line) — Numata, Japanese Heraldry, frame 656",
       ja: "市川（清和源氏義光流小笠原支流）、小川（清和源氏義光流）、三浦（平氏良文流） — 沼田頼輔『日本紋章学』656コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/656" },
+    { en: "Yamanaka (Shigeno clan) · Nagata · Osawa (Seiwa Genji) — Japanese Heraldry (1926), frame 656",
+      ja: "山中（滋野氏）、永田、大沢（清和源氏） — 『日本紋章学』（1926年）656コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/656" },
   ],
   aliases: ["pine bark", "stacked lozenges", "three lozenges"],
   construction: {
@@ -638,7 +695,13 @@ export const izutsu = defineCrest({
   romaji: "izutsu",
   frame: "none",
   motifs: [{ motif: "well-frame", count: 1, arrangement: "single" }],
-  families: [],
+  families: [
+    fam("Kitamura", "北村", "きたむら"),
+  ],
+  familySources: [
+    { en: "Kitamura (Seiwa Genji, Nitta branch) — Japanese Heraldry (1926), frame 609",
+      ja: "北村（清和源氏新田支流） — 『日本紋章学』（1926年）609コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/609" },
+  ],
   aliases: ["well frame upright", "hira izutsu", "平井筒"],
   construction: {
     en: "Two upright bars and two level bars crossing square, each 0.58 of the length from a bar's end to the centre, their inner edges 0.26 from the centre, so a small square is left open in the middle; the ends stand out a sixth past the crossings. The outermost corners stand on the outer circle.",
