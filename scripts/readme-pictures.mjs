@@ -103,11 +103,13 @@ await takePictures({
       subject: "parts",
       views: ["desk"],
       url: "/?lang=en&help=off&open=maru-ni-hidari-mitsu-tomoe",
-      ready: "#detail[open] #card-parts",
+      ready: "#detail[open]",
       target: "#detail",
       height: 1000,
       async prepare(page) {
-        // The parts are under the Parts button, closed to begin with.
+        // The parts are under the Parts button on the Draw tab, closed to begin with.
+        await page.getByRole("tab", { name: "Draw" }).click();
+        await page.getByTestId("options").click();
         await page.locator("#card-parts").click();
         await page.locator('#parts-row [data-kind="part_frame"]').click();
         await page.waitForFunction(() => document.querySelector("#part-about").textContent.includes("circle"));
