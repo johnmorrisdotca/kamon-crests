@@ -5296,6 +5296,20 @@ Variant: No cell of its own in the 1892 crest book: the book's だきめうが (
 
 65 guides, 3 shapes, 101 steps.
 
+## Single myoga whirl · 一つ茗荷巴 (`hitotsu-myoga-tomoe`)
+
+One broad ginger shoot curls inward near the bottom of the round design. Unequal scales and a small frilled tail follow the outer arc.
+
+丸い紋の下で、幅広い茗荷一つが内側へ巻きます。外側の弧に、大きさの違う葉とひだのある小さな先が続きます。
+
+Note: Keep the rounded foot and the uneven order of the printed scales. The opening inside the curl stays clear. (丸い足と、大きさの違う葉の並びを紋帳のまま残します。巻いた茎の内側はあけます。)
+
+Measured: The print gives a roughly 320-pixel round outline where a broad curled foot ends below the centre. The scale contours and the narrow opening are cleaned directly from this cell.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, right page, second row, fourth column from the right: 一ッめうがともゑ (右頁、二段目、右から四列目「一ッめうがともゑ」); public domain (保護期間満了); read 2026-12-09.
+
+1 guides, 1 shapes, 6 steps.
+
 ## Crossed myoga · 違い茗荷 (`chigai-myoga`)
 
 The shoots cross beneath the fan of pointed scales. The front shoot keeps the uninterrupted curve and the rear shoot resumes below the cut.
