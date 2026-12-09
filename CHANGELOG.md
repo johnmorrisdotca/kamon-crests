@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **結び橘 (`musubi-tachibana`).** Two facing fruits joined by an angular knot, from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、角張った結び目でつながる二つの橘を描きました。
+
 - **三つ橘崩し (`mitsu-tachibana-kuzushi`).** Three inward-facing fruits round a small disc, from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、小さな丸を囲む橘の実三つを描きました。
 
 - **花橘 (`hana-tachibana`).** Budding sprays over a tachibana fruit from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、橘の実とつぼみの枝を描きました。

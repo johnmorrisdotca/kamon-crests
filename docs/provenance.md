@@ -3603,6 +3603,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 73 guides, 8 shapes, 135 steps.
 
+## Knotted tachibana · 結び橘 (`musubi-tachibana`)
+
+Two fruits face each other across a small angular knot. Long bowed leaves extend from their stems and taper at the sides.
+
+二つの実が、小さな角張った結び目を挟んで向かい合います。茎から長い弧を描く葉が伸び、両側で細くなります。
+
+Note: Place the lower portion at a half-turn from the upper one. Keep the opening beside the tie and the narrow cuts between the leaves. (上の半分を180度回して下に置きます。結び目の両脇と葉の間を白く残します。)
+
+Measured: The upper and lower fruit bodies are about 134 and 141 print pixels wide, excluding their leaves and the tie. Use the upper profile for both, at 180° apart. The paired bowed leaves and the small crossing follow the same cell.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, second row, first column from the right: むすびたちばな (左頁、二段目、右から一列目「むすびたちばな」); public domain (保護期間満了); read 2026-12-09.
+
+3 guides, 2 shapes, 10 steps.
+
 ## Hikone tachibana · 彦根橘 (`hikone-tachibana`)
 
 The orange of the Ii house of Hikone, inside a ring. A pointed leaf stands above the fruit with a white midrib down its middle, a leaf turns out to each side and two leaves lie below, each the space two circles share. The fruit is two round shoulders that cross in a notch at the top and two circles below them that meet in a point under the calyx. Inside it a white ring holds a small round, and from it two white arcs curve out over the fruit and two shorter ones curve down under it. Three round lobes make the calyx. The middle one is in front and runs down into the stem as one piece, with no break between them. The side lobes fill the space under the fruit's lower edge in to it, and their lower edge is one shallow curve, lowest beside the middle lobe and rising to the sides. A short stalk joins each lower leaf to the stem. A narrow white line parts each piece from the one in front of it. The upright leaf is drawn first, then the side leaves, each lower leaf after its stalk, the fruit, the side lobes of the calyx, and last the middle lobe with the stem.

@@ -841,6 +841,7 @@
   "musubi-kuyo": [{"revision":1,"version":"0.36.0","hash":"bfe99e63edb4387f"}],
   "musubi-noshi": [{"revision":1,"version":"1.17.0","hash":"3f8cf75c449d6826"}],
   "musubi-sasa": [{"revision":1,"version":"0.34.0","hash":"4bde30fa48855ef0"}],
+  "musubi-tachibana": [{"revision":1,"version":"next","hash":"dbe9d949777342d0"}],
   "musubi-tomoe": [{"revision":1,"version":"0.34.0","hash":"f0cd947a2d32136a"}],
   "musubi-wachigai": [{"revision":1,"version":"0.29.0","hash":"419611d4eba7784d"}],
   "musubi-yotsume": [{"revision":1,"version":"0.28.0","hash":"83ac2073c5d83c85"}],

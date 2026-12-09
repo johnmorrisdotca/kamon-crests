@@ -3,6 +3,7 @@ import * as drawn from "./drawn/tachibana-boughs.ts";
 import { yaeMukoTachibanaBuild } from "./drawn/yae-muko-tachibana.ts";
 import { hanaTachibanaBuild } from "./traced/hana-tachibana.ts";
 import { mitsuTachibanaKuzushiBuild } from "./traced/mitsu-tachibana-kuzushi.ts";
+import { musubiTachibanaBuild } from "./traced/musubi-tachibana.ts";
 import { defineCrest } from "./util.ts";
 
 export const tachibanaKuzushi = defineCrest({
@@ -137,4 +138,26 @@ export const mitsuTachibanaKuzushi = defineCrest({
   measured: "The fruit is about 137 pixels across in the upright place, and the round hub is about 43 pixels across. Use a 26-unit hub and three 120° turns. Mirror the upright fruit and its leaves after cleaning the woodblock breaks.",
   source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, first row, second column from the right: 三ッ橘くづし", ja: "左頁、一段目、右から二列目「三ッ橘くづし」" }, read: "2026-12-09", vectorised: true },
   build: mitsuTachibanaKuzushiBuild,
+});
+
+export const musubiTachibana = defineCrest({
+  id: "musubi-tachibana",
+  name: { en: "Knotted tachibana", ja: "結び橘" },
+  reading: "むすびたちばな",
+  romaji: "musubi tachibana",
+  frame: "none",
+  motifs: [{ motif: "tachibana", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["むすびたちばな"],
+  construction: {
+    en: "Two fruits face each other across a small angular knot. Long bowed leaves extend from their stems and taper at the sides.",
+    ja: "二つの実が、小さな角張った結び目を挟んで向かい合います。茎から長い弧を描く葉が伸び、両側で細くなります。",
+  },
+  note: {
+    en: "Place the lower portion at a half-turn from the upper one. Keep the opening beside the tie and the narrow cuts between the leaves.",
+    ja: "上の半分を180度回して下に置きます。結び目の両脇と葉の間を白く残します。",
+  },
+  measured: "The upper and lower fruit bodies are about 134 and 141 print pixels wide, excluding their leaves and the tie. Use the upper profile for both, at 180° apart. The paired bowed leaves and the small crossing follow the same cell.",
+  source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, second row, first column from the right: むすびたちばな", ja: "左頁、二段目、右から一列目「むすびたちばな」" }, read: "2026-12-09", vectorised: true },
+  build: musubiTachibanaBuild,
 });
