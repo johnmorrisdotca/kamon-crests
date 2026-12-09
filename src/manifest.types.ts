@@ -104,9 +104,9 @@ export interface CrestStats {
   grade: 1 | 2 | 3 | 4 | 5;
   /** The compass circles struck, each in full, at every place a turn or a mirror builds; one that lands on a circle already struck counts once. */
   circles: number;
-  /** The straight lines ruled, at every place; one that lands on a line already ruled counts once. */
+  /** The straight guides ruled, at every place, and one ruling for each straight white line. Coincident guides count once. */
   lines: number;
-  /** The arcs inked, at every place. Arcs that follow one another along one struck circle are one, so a whole circle is one. */
+  /** The arcs inked, at every place, including one for each curved white line. Adjacent arcs of the same circle count as one. */
   arcs: number;
   /** The steps of its construction. */
   steps: number;

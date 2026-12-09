@@ -42,6 +42,8 @@ export interface Shape {
   turn?: number;
   /** For such a shape: the unit is mirrored left to right before it is turned. */
   flip?: true;
+  outline?: string;
+  white?: [d: string, width: number][];
 }
 
 /** A piece of a path on the page: a ruled line from `a` to `b`, or an arc of radius `r` from `a` through `mid` to `b`. */
@@ -156,6 +158,7 @@ export class Builder {
   private before: number[] = [];
   private inking = "";
   private places: Record<string, string[]> = {};
+  private white = new Set<string>();
 
   private strike(type: Guide["type"], d: string): void {
     this.before.push(this.shapes.length);
@@ -295,7 +298,17 @@ export class Builder {
     const places = (this.places[part] ??= []);
     const key = `${place.turn} ${place.flip}`;
     if (place.turn !== undefined && !places.includes(key)) places.push(key);
-    this.shapes.push({ part, kind: "fill", d: placed.d(this.decimals), ...(rule === undefined ? {} : { rule }), group: this.nextGroup(), unit: place.turn === undefined ? 0 : places.indexOf(key) + 1, ...place });
+    const outline = placed.outline?.d(this.decimals);
+    const white = placed.white.flatMap(({ path, width }): [string, number][] => {
+      const d = path.d(this.decimals);
+      const w = Math.round(width * 1000) / 1000;
+      const stroke = `${part} ${w} ${d}`;
+      if (d === "" || w === 0 || this.white.has(stroke)) return [];
+      this.white.add(stroke);
+
+      return [[d, w]];
+    });
+    this.shapes.push({ part, kind: "fill", d: placed.d(this.decimals), ...(rule === undefined ? {} : { rule }), group: this.nextGroup(), unit: place.turn === undefined ? 0 : places.indexOf(key) + 1, ...place, ...(outline === undefined ? {} : { outline }), ...(white.length === 0 ? {} : { white }) });
   }
 
   stroke(part: string, path: Path, width: number, cap?: "butt"): void {

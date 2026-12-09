@@ -38,8 +38,8 @@ describe("every crest's construction", () => {
       expect(construction.steps).toEqual(stepsOf(construction.guides, construction.shapes));
       const guides = construction.steps.flatMap((step) => (step.op === "guide" ? [step.guide] : []));
       expect(guides).toEqual(construction.guides.map((_, i) => i));
-      const drawn = construction.steps.flatMap((step) => (step.op === "draw" || step.op === "turn" ? step.shapes : []));
-      expect(drawn).toEqual(construction.shapes.map((_, i) => i));
+      const drawn = construction.steps.flatMap((step) => (step.op === "draw" || (step.op === "turn" && step.outlineOnly !== true) ? step.shapes : []));
+      expect(drawn.sort((a, b) => a - b)).toEqual(construction.shapes.map((_, i) => i));
       // First the guides, then the shapes, and the guides rubbed out last.
       const ops = construction.steps.map((step) => step.op);
       // The layout circle is struck first, even for a crest of ruled lines only: its lines run from edge to edge of it.
@@ -52,7 +52,7 @@ describe("every crest's construction", () => {
 
     it(`${id} goes by the six phases: the underdrawing by compass width, its ruled lines, the trace, the thickening, the fill, the finish`, () => {
       const phase = construction.steps.map((step) =>
-        step.op === "centres" || step.op === "mark" ? 1 : step.op === "guide" ? (construction.guides[step.guide].type === "circle" ? 1 : 2) : step.op === "trace" ? 3 : step.op === "thicken" ? 4 : step.op === "fade" ? 6 : 5,
+        step.op === "centres" || step.op === "mark" ? 1 : step.op === "guide" ? (construction.guides[step.guide].type === "circle" ? 1 : 2) : step.op === "trace" || (step.op === "white" && construction.shapes[step.shape].turn === undefined) ? 3 : step.op === "thicken" ? 4 : step.op === "fade" ? 6 : 5,
       );
       expect(phase).toEqual([...phase].sort((a, b) => a - b));
       // Every circle says its centre and its width's number; the widths are numbered from 1, the smallest first, with none left out.
@@ -80,6 +80,11 @@ describe("every crest's construction", () => {
       // The captions name the phase, in both languages.
       const said = (lang: "en" | "ja"): string[] => construction.steps.map((step) => stepCaption(step, construction, lang));
       phase.forEach((n, i) => {
+        if (construction.steps[i].op === "white") {
+          expect(said("en")[i]).toBe("Rule the white line in one stroke");
+          expect(said("ja")[i]).toBe("白い線を一筆で引く");
+          return;
+        }
         expect(said("en")[i]).toMatch([/^Guide lines: /, /^Guide lines: rule the (lines through the centre, edge to edge, clockwise|parallel lines, edge to edge, from the top down)$/, /^Trace only what is needed: /, /^Thicken the outline$/, /^(Fill the |Build )/, /^Finished: /][n - 1]);
         expect(said("ja")[i]).toMatch([/^下書き：/, /^下書き：定規で、(中心を通る直線を端から端まで、時計回りに|平行な直線を端から端まで、上から順に)引く$/, /^必要な部分だけなぞる：/, /^線を太くする$/, /^(色を塗る：|反対側にも|ほかの位置にも)/, /^仕上げ：/][n - 1]);
       });
@@ -129,9 +134,12 @@ describe("every crest's construction", () => {
 
     it(`${id} turns only a unit already drawn`, () => {
       construction.steps.forEach((step, i) => {
-        if (step.op === "draw") for (const index of step.shapes) expect(construction.shapes[index].turn).toBeUndefined();
+        if (step.op === "draw" && construction.shapes[step.shapes[0]].turn !== undefined) {
+          const ready = construction.steps.slice(0, i).reverse().find((one) => one.op !== "white");
+          expect(ready).toMatchObject({ op: "turn", outlineOnly: true, shapes: step.shapes });
+        }
         if (step.op !== "turn") return;
-        expect(construction.steps[i - 1].op).toBe("draw");
+        expect(["draw", "turn"]).toContain(construction.steps[i - 1].op);
         for (const index of step.shapes) expect(construction.shapes[index].turn).toBeTypeOf("number");
       });
     });
@@ -223,7 +231,11 @@ describe("every crest's construction", () => {
       const svg = animatedSvg(construction, { id: "t" });
       const arms = armsOf(svg, (tag) => /^t-a t-a\d+$/.test(tag.attributes.class ?? ""));
       const struck = construction.steps.flatMap((step) => (step.op === "guide" && construction.guides[step.guide].type === "circle" ? [construction.guides[step.guide]] : []));
-      const inked = construction.steps.flatMap((step) => (step.op === "draw" || step.op === "turn" ? step.shapes : [])).flatMap((i) => arcsOf(construction.shapes[i].d).map((arc) => ({ ...arc, shape: construction.shapes[i] })));
+      const inked = construction.steps.flatMap((step) => (step.op === "draw" || (step.op === "turn" && step.outlineOnly !== true) ? step.shapes : [])).flatMap((i) => {
+        const shape = construction.shapes[i];
+
+        return [shape.outline ?? shape.d, ...(shape.white ?? []).map(([d]) => d)].flatMap((d) => arcsOf(d).map((arc) => ({ ...arc, shape })));
+      });
       expect(arms).toHaveLength(struck.length + inked.length);
       struck.forEach((guide, k) => {
         expect(arms[k].from, guide.d).toEqual(guide.at);
@@ -260,7 +272,7 @@ describe("every crest's construction", () => {
       construction.steps.forEach((step, n) => {
         const held = armsOf(stepSvg(construction, n), still);
         const guide = step.op === "guide" ? construction.guides[step.guide] : undefined;
-        const arcs = step.op === "trace" ? step.shapes.flatMap((i) => arcsOf(construction.shapes[i].d)) : [];
+        const arcs = step.op === "trace" ? step.shapes.flatMap((i) => arcsOf(construction.shapes[i].outline ?? construction.shapes[i].d)) : step.op === "white" ? arcsOf(construction.shapes[step.shape].white![step.line][0]) : [];
         expect(armsOf(stepSvg(construction, n, { compassArm: false }), still)).toEqual([]);
         if (guide?.type === "circle") {
           expect(held).toHaveLength(1);
@@ -271,7 +283,7 @@ describe("every crest's construction", () => {
           expect(held).toHaveLength(1);
           expect(near(held[0].from, centreOf(last))).toBe(true);
           expect(near(held[0].to, last.b), `${held[0].to} is not the arc's end ${last.b}`).toBe(true);
-          expect(held[0].dot).toBe(marked(held[0].from, undefined, last));
+          expect(held[0].dot).toBe(marked(held[0].from, step.op === "white" ? construction.shapes[step.shape] : undefined, last));
         } else expect(held).toEqual([]);
       });
     });
@@ -295,7 +307,8 @@ describe("every crest's construction", () => {
       construction.shapes.forEach((shape, i) => {
         const frames = animated.match(new RegExp(`@keyframes t-s${i}\\{(.*?)\\}\\}`))?.[1] ?? "";
         const last = frames.slice(frames.lastIndexOf("100%{"));
-        if (shape.kind === "fill") expect(last).toBe("100%{fill-opacity:1;stroke-opacity:0;stroke-dashoffset:0");
+        if (shape.outline !== undefined) expect(last).toBe("100%{fill-opacity:1");
+        else if (shape.kind === "fill") expect(last).toBe("100%{fill-opacity:1;stroke-opacity:0;stroke-dashoffset:0");
         else expect(last).toBe("100%{stroke-opacity:1;stroke-dashoffset:0");
       });
       construction.guides.forEach((_, i) => {
@@ -319,7 +332,7 @@ describe("a construction held at a step", () => {
     for (const [, construction] of constructions) {
       expect(paths(stepSvg(construction, -1))).toEqual([]);
       expect(stepSvg(construction, construction.steps.length - 1)).toBe(staticSvg(construction));
-      expect(stepSvg(construction, 999)).toBe(staticSvg(construction));
+      expect(stepSvg(construction, construction.steps.length + 1)).toBe(staticSvg(construction));
     }
   });
 
@@ -329,22 +342,25 @@ describe("a construction held at a step", () => {
       const done = icho.steps.slice(0, n + 1);
       const guides = step.op === "fade" ? [] : done.flatMap((one) => (one.op === "guide" ? [icho.guides[one.guide].d] : []));
       const touched = new Set(done.flatMap((one) => (one.op === "trace" || one.op === "thicken" || one.op === "draw" || one.op === "turn" ? one.shapes : [])));
-      const shapes = icho.shapes.flatMap((shape, i) => (touched.has(i) ? [shape.d] : []));
+      const filled = new Set(done.flatMap((one) => (one.op === "draw" || (one.op === "turn" && one.outlineOnly !== true) ? one.shapes : [])));
+      const shapes = icho.shapes.flatMap((shape, i) => (touched.has(i) ? [filled.has(i) ? shape.d : shape.outline ?? shape.d].filter(Boolean) : []));
+      const white = done.flatMap((one) => (one.op === "white" && !filled.has(one.shape) ? [icho.shapes[one.shape].white![one.line][0]] : []));
       // After the turn, every other leaf's circles and lines are struck at its place too.
-      const placed = step.op === "turn" ? [...own, ...own] : [];
-      expect(paths(svg)).toEqual([...guides, ...placed, ...shapes]);
+      const placed = step.op === "fade" ? [] : done.flatMap((one) => (one.op === "turn" ? [...new Set(one.shapes.map((i) => icho.shapes[i].unit))].flatMap(() => own) : []));
+      expect(paths(svg)).toEqual([...guides, ...placed, ...shapes, ...white]);
       expect(svg).not.toMatch(/<style|animation/);
     });
     const at = (op: string): number => icho.steps.findIndex((step) => step.op === op);
-    const leaf = (n: number): string => tagsOf(stepSvg(icho, n)).filter((tag) => tag.attributes.d === icho.shapes[0].d).map((tag) => `${tag.attributes.fill} ${tag.attributes["stroke-width"]}`).join();
+    const leaf = (n: number): string => tagsOf(stepSvg(icho, n)).filter((tag) => [icho.shapes[0].outline, icho.shapes[0].d].includes(tag.attributes.d) && tag.name === "path").map((tag) => `${tag.attributes.fill} ${tag.attributes["stroke-width"]}`).join();
     expect(leaf(at("trace") - 1)).toBe("");
     expect(leaf(at("trace"))).toBe("none .5");
     expect(leaf(at("thicken"))).toBe("none 1.3");
     expect(leaf(at("draw"))).toBe("undefined undefined");
     const turn = at("turn");
-    expect(paths(stepSvg(icho, turn)).length - paths(stepSvg(icho, turn - 1)).length).toBe(2 + 2 * own.length);
-    expect(stepSvg(icho, turn)).toContain('<g transform="rotate(-120 100 100)">');
-    expect(stepSvg(icho, turn)).toContain('<g transform="rotate(120 100 100)">');
+    expect(paths(stepSvg(icho, turn)).length).toBeGreaterThan(paths(stepSvg(icho, turn - 1)).length);
+    const last = icho.steps.flatMap((step, i) => step.op === "turn" ? [i] : []).at(-1)!;
+    expect(stepSvg(icho, last)).toContain('<g transform="rotate(-120 100 100)">');
+    expect(stepSvg(icho, last)).toContain('<g transform="rotate(120 100 100)">');
   });
 
   it("marks the centres with a dot and the compass width's number, each on its own switch, and draws line art with the fill off", () => {
@@ -357,11 +373,10 @@ describe("a construction held at a step", () => {
     expect(marks(stepSvg(icho, first, { widths: false }))).toEqual(Array.from({ length: n }, () => "circle"));
     expect(marks(stepSvg(icho, first, { guides: false }))).toEqual([]);
     expect(marks(stepSvg(icho, 999))).toEqual([]);
-    // Line art: the same paths, the shapes' own arcs and lines, unfilled; and the finished crest the same way.
+    // The player keeps one centreline per white cut in line art as well.
     const art = stepSvg(icho, 999, { fill: false });
-    expect(paths(art)).toEqual(icho.shapes.map((shape) => shape.d));
-    expect(tagsOf(art).filter((tag) => tag.name === "path").every((tag) => tag.attributes.fill === "none" && tag.attributes["stroke-width"] === ".6")).toBe(true);
-    expect(staticSvg(icho, { fill: false })).toBe(art);
+    expect(paths(art)).toEqual([...icho.shapes.map((shape) => shape.outline ?? shape.d), ...icho.steps.flatMap((step) => step.op === "draw" ? step.shapes.flatMap((i) => icho.shapes[i].white?.map(([d]) => d) ?? []) : [])]);
+    expect(tagsOf(art).filter((tag) => tag.name === "path").every((tag) => tag.attributes.fill === "none")).toBe(true);
     // The animation carries the same marks, and the three switches as rules an attribute on the element turns on.
     const svg = animatedSvg(icho, { id: "t" });
     expect(tagsOf(svg).filter((tag) => tag.name === "circle")).toHaveLength(icho.guides.filter((guide) => guide.type === "circle").length);

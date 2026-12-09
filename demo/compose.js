@@ -392,7 +392,8 @@ export const compose = ({ unit, frame = "none", arrangement = "single", count = 
     const base = group;
     if (i === 0) firstBase = base;
     for (const s of flat.shapes) {
-      const placed = { ...s, d: placePath(s.d, m, digitsOf(s.d, m)), ...(s.kind === "stroke" ? { width: round2((s.width ?? 0) * m.k) } : {}), group: base + s.group, unit: s.unit ?? 0 };
+      const path = (d) => placePath(d, m, digitsOf(d, m));
+      const placed = { ...s, d: path(s.d), ...(s.outline === undefined ? {} : { outline: path(s.outline) }), ...(s.white === undefined ? {} : { white: s.white.map(([d, w]) => [path(d), Math.round(w * m.k * 1000) / 1000]) }), ...(s.kind === "stroke" ? { width: round2((s.width ?? 0) * m.k) } : {}), group: base + s.group, unit: s.unit ?? 0 };
       shapes.push(placed);
       if (i === 0) built.push(placed);
     }
@@ -403,7 +404,8 @@ export const compose = ({ unit, frame = "none", arrangement = "single", count = 
   for (const place of others) {
     for (const s of built) {
       const turned = place.turn > 180 ? place.turn - 360 : place.turn;
-      shapes.push({ ...s, d: placePath(s.d, { k: 1, turn: place.turn, flip: place.flip === true }, Math.max(3, decimalsOf(s.d))), group: s.group - firstBase + group, unit: place.n, turn: turned, ...(place.flip === true ? { flip: true } : {}) });
+      const path = (d) => placePath(d, { k: 1, turn: place.turn, flip: place.flip === true }, Math.max(3, decimalsOf(d)));
+      shapes.push({ ...s, d: path(s.d), ...(s.outline === undefined ? {} : { outline: path(s.outline) }), ...(s.white === undefined ? {} : { white: s.white.map(([d, w]) => [path(d), w]) }), group: s.group - firstBase + group, unit: place.n, turn: turned, ...(place.flip === true ? { flip: true } : {}) });
     }
     group += unitGroups;
   }

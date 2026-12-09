@@ -1,7 +1,7 @@
 // Chrysanthemum constructions measured from the 1892 book, in a plane with y up.
 import { RING_GAP, RING_WEIGHT } from "../../construct/builder.ts";
 import type { Builder, RingKind } from "../../construct/builder.ts";
-import { arcA, arcTo, carve, circleThrough, DEG, disc, mirrored, moved, onCircle, onPage, reversed, rotated, seg, shortArc, thickArc, toPath } from "../../construct/compass.ts";
+import { arcA, arcTo, bandEdge, carve, circleThrough, DEG, disc, mirrored, moved, onCircle, onPage, reversed, rotated, seg, shortArc, thickArc, toPath } from "../../construct/compass.ts";
 import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
 
 const CENTRE: V = [0, 0];
@@ -279,6 +279,9 @@ export const kokonoeGikuBuild = (c: Builder, reach: number): void => {
   const k = reach / 100;
   const petals = [100, 70, 41].map((tip) => chrysanthemumPetal(17, tip, 11.25));
   const [outer, middle, inner] = petals;
+  const [centreline] = disc(CENTRE, (17 + 14) / 2);
+  // The same ring gap runs between all the inner petal feet and the centre disc.
+  bandEdge(inner.region[3], centreline, 0, -1, true);
   const clearances = [middle, inner].map(({ cap }) => disc(cap.c, cap.r + 2.2));
   const bands = [
     carve([outer.region], [disc(CENTRE, 58), clearances[0]]),
@@ -291,7 +294,8 @@ export const kokonoeGikuBuild = (c: Builder, reach: number): void => {
   c.group(() => {
     for (let i = 0; i < 16; i += 1) c.fill("chrysanthemum", toPath(sector, { k, turn: 11.25 + i * 22.5 }));
   });
-  c.fill("chrysanthemum", toPath([disc(CENTRE, 14)], { k }));
+  const [centre] = disc(CENTRE, 14);
+  c.fill("chrysanthemum", toPath([[bandEdge(centre, centreline, 17 - 14, -1, true)]], { k }));
 };
 
 

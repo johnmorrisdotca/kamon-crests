@@ -24,8 +24,9 @@ describe("a step that repeats an earlier step's shape plays twice as fast", () =
   });
 
   it("keeps the usual pace for outlines that differ", () => {
-    const times = stepTimes(omodaka);
-    const traces = omodaka.steps.flatMap((step, i) => (step.op === "trace" ? [i] : []));
+    const construction = { ...omodaka, steps: omodaka.steps.filter((step) => step.op !== "white") };
+    const times = stepTimes(construction);
+    const traces = construction.steps.flatMap((step, i) => (step.op === "trace" ? [i] : []));
     expect(traces.length).toBeGreaterThan(1);
     for (const gap of gaps(traces.map((i) => times[i]))) expect(gap).toBeCloseTo(0.42, 3);
   });

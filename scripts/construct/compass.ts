@@ -22,6 +22,34 @@ export type Piece = { t: "L"; a: V; b: V } | { t: "A"; c: V; r: number; a0: numb
 /** A closed outline: its pieces end to end. */
 export type Region = Piece[];
 
+interface Band {
+  centre: Piece;
+  width: number;
+  /** The inside of the band is on this side of the directed edge (1 is left). */
+  side: number;
+  cap?: true;
+  cut?: boolean;
+}
+
+const bands = new WeakMap<Piece, Band>();
+const joinedPieces = new WeakMap<Piece, Piece[]>();
+
+/** Record a band on existing construction edges. A width of zero leaves the edge out of the trace when another shape owns the stroke. */
+export const bandEdge = (edge: Piece, centre: Piece, width: number, side: number, cut?: boolean): Piece => {
+  bands.set(edge, { centre, width, side, cut });
+
+  return edge;
+};
+
+const copyBand = (from: Piece, to: Piece, map?: (p: Piece) => Piece, flip = false): Piece => {
+  const band = bands.get(from);
+  if (band !== undefined) bands.set(to, { ...band, centre: map?.(band.centre) ?? band.centre, side: flip ? -band.side : band.side });
+  const joined = joinedPieces.get(from);
+  if (joined !== undefined && map !== undefined) joinedPieces.set(to, joined.map(map));
+
+  return to;
+};
+
 const TAU = Math.PI * 2;
 
 export const DEG = Math.PI / 180;
@@ -118,19 +146,42 @@ const pieceNormal = (p: Piece, t: number): V => {
 
   return [s * Math.cos(a), s * Math.sin(a)];
 };
-const pieceSub = (p: Piece, t0: number, t1: number): Piece =>
-  p.t === "L" ? seg(pieceAt(p, t0), pieceAt(p, t1)) : arcA(p.c, p.r, p.a0 + (p.a1 - p.a0) * t0, p.a0 + (p.a1 - p.a0) * t1);
-export const reversed = (p: Piece): Piece => (p.t === "L" ? seg(p.b, p.a) : arcA(p.c, p.r, p.a1, p.a0));
+const lengthOf = (p: Piece): number => p.t === "L" ? vdist(p.a, p.b) : p.r * Math.abs(p.a1 - p.a0);
+const pieceSub = (p: Piece, t0: number, t1: number): Piece => {
+  const out = copyBand(p, p.t === "L" ? seg(pieceAt(p, t0), pieceAt(p, t1)) : arcA(p.c, p.r, p.a0 + (p.a1 - p.a0) * t0, p.a0 + (p.a1 - p.a0) * t1));
+  const joined = joinedPieces.get(p);
+  if (joined !== undefined) {
+    const total = lengthOf(p);
+    let at = 0;
+    joinedPieces.set(out, joined.flatMap((edge) => {
+      const length = lengthOf(edge);
+      const from = Math.max(0, (total * t0 - at) / length);
+      const to = Math.min(1, (total * t1 - at) / length);
+      at += length;
+
+      return to - from > 1e-9 ? [pieceSub(edge, from, to)] : [];
+    }));
+  }
+
+  return out;
+};
+export const reversed = (p: Piece): Piece => {
+  const out = copyBand(p, p.t === "L" ? seg(p.b, p.a) : arcA(p.c, p.r, p.a1, p.a0), undefined, true);
+  const joined = joinedPieces.get(p);
+  if (joined !== undefined) joinedPieces.set(out, reversedRun(joined));
+
+  return out;
+};
 /** An outline run the other way. */
 export const reversedRun = (run: Piece[]): Piece[] => run.map(reversed).reverse();
 
 /** The piece mirrored in the y axis (x to -x). */
-export const mirrored = (p: Piece): Piece => (p.t === "L" ? seg([-p.a[0], p.a[1]], [-p.b[0], p.b[1]]) : arcA([-p.c[0], p.c[1]], p.r, Math.PI - p.a0, Math.PI - p.a1));
+export const mirrored = (p: Piece): Piece => copyBand(p, p.t === "L" ? seg([-p.a[0], p.a[1]], [-p.b[0], p.b[1]]) : arcA([-p.c[0], p.c[1]], p.r, Math.PI - p.a0, Math.PI - p.a1), mirrored, true);
 const rotatePoint = (p: V, a: number): V => [p[0] * Math.cos(a) - p[1] * Math.sin(a), p[0] * Math.sin(a) + p[1] * Math.cos(a)];
 /** The piece turned counter-clockwise by `a` about the centre. */
-export const rotated = (p: Piece, a: number): Piece => (p.t === "L" ? seg(rotatePoint(p.a, a), rotatePoint(p.b, a)) : arcA(rotatePoint(p.c, a), p.r, p.a0 + a, p.a1 + a));
+export const rotated = (p: Piece, a: number): Piece => copyBand(p, p.t === "L" ? seg(rotatePoint(p.a, a), rotatePoint(p.b, a)) : arcA(rotatePoint(p.c, a), p.r, p.a0 + a, p.a1 + a), (piece) => rotated(piece, a));
 /** The piece moved by `d`. */
-export const moved = (p: Piece, d: V): Piece => (p.t === "L" ? seg(vadd(p.a, d), vadd(p.b, d)) : arcA(vadd(p.c, d), p.r, p.a0, p.a1));
+export const moved = (p: Piece, d: V): Piece => copyBand(p, p.t === "L" ? seg(vadd(p.a, d), vadd(p.b, d)) : arcA(vadd(p.c, d), p.r, p.a0, p.a1), (piece) => moved(piece, d));
 
 // The place of a point on a piece (0 at its start, 1 at its end), or null when the point is off it.
 const paramOn = (p: Piece, point: V): number | null => {
@@ -205,6 +256,12 @@ export const inside = (region: Region, point: V): boolean => {
 /** A whole circle as an outline. */
 export const disc = (c: V, r: number): Region => [arcA(c, r, 0, TAU)];
 
+const band = (edges: Region, centre: Piece, width: number, side: number): Region => {
+  edges.forEach((edge, i) => bands.set(edge, { centre, width, side, ...(i % 2 === 1 ? { cap: true } : {}) }));
+
+  return edges;
+};
+
 /** A ruled line inked `w` wide, from `p` to `q`, its ends cut square. */
 export const thickSeg = (p: V, q: V, w: number): Region => {
   const d = vunit(vsub(q, p));
@@ -214,7 +271,7 @@ export const thickSeg = (p: V, q: V, w: number): Region => {
   const c = vsub(q, n);
   const e = vsub(p, n);
 
-  return [seg(a, b), seg(b, c), seg(c, e), seg(e, a)];
+  return band([seg(a, b), seg(b, c), seg(c, e), seg(e, a)], seg(p, q), w, -1);
 };
 
 /** The arc of a circle from angle `a0` to `a1` inked `w` wide: the band between two circles about its centre, its ends cut on the radius. */
@@ -222,7 +279,18 @@ export const thickArc = (c: V, r: number, w: number, a0: number, a1: number): Re
   const o = r + w / 2;
   const i = r - w / 2;
 
-  return [arcA(c, o, a0, a1), seg(onCircle(c, o, a1), onCircle(c, i, a1)), arcA(c, i, a1, a0), seg(onCircle(c, i, a0), onCircle(c, o, a0))];
+  return band([arcA(c, o, a0, a1), seg(onCircle(c, o, a1), onCircle(c, i, a1)), arcA(c, i, a1, a0), seg(onCircle(c, i, a0), onCircle(c, o, a0))], arcA(c, r, a0, a1), w, Math.sign(a1 - a0));
+};
+
+/** Carved boundaries run with ink on the left. A band is white where its interior is on the right. */
+const inkEdge = (piece: Piece, left: boolean): Piece => {
+  const edge = left ? piece : reversed(piece);
+  for (const part of joinedPieces.get(edge) ?? [edge]) {
+    const band = bands.get(part);
+    if (band !== undefined) band.cut = band.side === -1;
+  }
+
+  return edge;
 };
 
 /** Whether two pieces lie on the same circle or the same endless line, the second going on from where the first ends. */
@@ -249,6 +317,7 @@ const joined = (loop: Region): Region => {
     if (i > 0 && goesOn(last, p)) {
       if (last.t === "L" && p.t === "L") out[out.length - 1] = seg(last.a, p.b);
       else if (last.t === "A" && p.t === "A") out[out.length - 1] = arcA(last.c, last.r, last.a0, last.a1 + (p.a1 - p.a0));
+      if (bands.has(last) || bands.has(p) || joinedPieces.has(last) || joinedPieces.has(p)) joinedPieces.set(out[out.length - 1], [...(joinedPieces.get(last) ?? [last]), ...(joinedPieces.get(p) ?? [p])]);
     } else out.push(p);
   }
 
@@ -275,7 +344,7 @@ export const carveWhere = (outlines: Piece[], inked: (point: V) => boolean): Reg
       const n = pieceNormal(s, 0.5);
       const left = inked(vadd(m, vmul(n, 2e-5)));
       const right = inked(vadd(m, vmul(n, -2e-5)));
-      if (left !== right) kept.push(left ? s : reversed(s));
+      if (left !== right) kept.push(inkEdge(s, left));
     }
   });
   const key = (point: V): string => `${Math.round(point[0] * 1e5)},${Math.round(point[1] * 1e5)}`;
@@ -341,7 +410,7 @@ export const carve = (plus: Region[], minus: Region[]): Region[] => {
         const n = pieceNormal(s, 0.5);
         const left = inked(vadd(m, vmul(n, 2e-5)));
         const right = inked(vadd(m, vmul(n, -2e-5)));
-        if (left !== right) kept.push(left ? s : reversed(s));
+        if (left !== right) kept.push(inkEdge(s, left));
       }
     }),
   );
@@ -403,22 +472,112 @@ export const onPage = (p: V, placing: Placing): Pt => {
   return [CX + placing.k * rx + (placing.at?.[0] ?? 0), CY - placing.k * ry - (placing.at?.[1] ?? 0)];
 };
 
+const writePiece = (path: Path, p: Piece, placing: Placing): void => {
+  if (p.t === "L") {
+    path.L(onPage(p.b, placing));
+
+    return;
+  }
+  const span = p.a1 - p.a0;
+  const n = Math.max(1, Math.ceil(Math.abs(span) / (Math.PI * 0.9)));
+  for (let i = 1; i <= n; i += 1) path.A(p.r * placing.k, 0, span > 0 !== (placing.mirror === true) ? 0 : 1, onPage(onCircle(p.c, p.r, p.a0 + (span * i) / n), placing));
+};
+
+/** A band's centreline and width as a key, so two copies of one slit match whichever objects they were made from. */
+const centreKey = (centre: Piece, width: number): string => [...pieceStart(centre), ...pieceAt(centre, 0.5), ...pieceEnd(centre), width].map((n) => Math.round(n * 1e7)).join(",");
+
+/** The interval of a band's centreline alongside this edge, after the band has been cut to fit the fill. */
+const bandSpan = (edge: Piece, centre: Piece): [number, number][] => {
+  if (centre.t === "L") {
+    const along = vsub(centre.b, centre.a);
+    const project = (p: V): number => (vsub(p, centre.a)[0] * along[0] + vsub(p, centre.a)[1] * along[1]) / (along[0] ** 2 + along[1] ** 2);
+    const [a, b] = [project(pieceStart(edge)), project(pieceEnd(edge))].sort((a, b) => a - b);
+
+    return [[Math.max(0, a), Math.min(1, b)]];
+  }
+  if (edge.t !== "A") return [];
+  const span = centre.a1 - centre.a0;
+  const mid = ((Math.sign(span) * ((edge.a0 + edge.a1) / 2 - centre.a0) % TAU) + TAU) % TAU;
+  const half = Math.abs(edge.a1 - edge.a0) / 2;
+
+  return [-TAU, 0, TAU].map((offset): [number, number] => [Math.max(0, (mid + offset - half) / Math.abs(span)), Math.min(1, (mid + offset + half) / Math.abs(span))]);
+};
+
 /** Closed outlines of the construction as one path on the page, in arcs and lines. */
 export const toPath = (loops: Region[], placing: Placing): Path => {
   const path = new Path();
-  const mirror = placing.mirror === true;
   for (const loop of loops) {
     path.M(onPage(pieceStart(loop[0]), placing));
-    for (const p of loop) {
-      if (p.t === "L") {
-        path.L(onPage(p.b, placing));
+    for (const p of loop) writePiece(path, p, placing);
+    path.Z();
+  }
+  if (!loops.some((loop) => loop.some((p) => bands.has(p) || joinedPieces.has(p)))) return path;
+
+  const outline = new Path();
+  const strokes = new Map<string, { centre: Piece; width: number; spans: [number, number][] }>();
+  let cut = false;
+  for (const loop of loops) {
+    const pieces = loop.flatMap((piece) => joinedPieces.get(piece) ?? [piece]);
+    const cuts = pieces.map((edge) => {
+      const mark = bands.get(edge);
+      if (mark === undefined || mark.cut === false) return undefined;
+      // A band can also be supplied directly as a hole. An uncut band by itself is a solid shape.
+      if (mark.cut !== true && loops.filter((other) => other !== loop && inside(other, pieceAt(edge, 0.5))).length % 2 === 0) return undefined;
+      if (mark.width > 0 && mark.cap !== true) {
+        const { centre, width } = mark;
+        const key = centreKey(centre, width);
+        const stroke = strokes.get(key) ?? { centre, width, spans: [] };
+        stroke.spans.push(...bandSpan(edge, centre).filter(([from, to]) => to - from > 1e-7));
+        strokes.set(key, stroke);
+      }
+
+      return mark;
+    });
+    // Where a construction circle clips the tip of a slit, its short cap belongs to the slit too.
+    const white = cuts.map((mark, i) => {
+      if (mark !== undefined) return true;
+      const before = cuts[(i + cuts.length - 1) % cuts.length];
+      const after = cuts[(i + 1) % cuts.length];
+
+      return before !== undefined && after !== undefined && centreKey(before.centre, before.width) === centreKey(after.centre, after.width) && lengthOf(pieces[i]) < 2 * before.width;
+    });
+    const gap = white.indexOf(true);
+    if (gap === -1) {
+      outline.M(onPage(pieceStart(loop[0]), placing));
+      for (const p of loop) writePiece(outline, p, placing);
+      outline.Z();
+      continue;
+    }
+    cut = true;
+    // Start just after a cut so an uninterrupted run across the loop's old start stays together.
+    let open = false;
+    for (let i = 1; i < pieces.length; i += 1) {
+      const at = (gap + i) % pieces.length;
+      if (white[at]) {
+        open = false;
         continue;
       }
-      const span = p.a1 - p.a0;
-      const n = Math.max(1, Math.ceil(Math.abs(span) / (Math.PI * 0.9)));
-      for (let i = 1; i <= n; i += 1) path.A(p.r * placing.k, 0, span > 0 !== mirror ? 0 : 1, onPage(onCircle(p.c, p.r, p.a0 + (span * i) / n), placing));
+      if (!open) outline.M(onPage(pieceStart(pieces[at]), placing));
+      writePiece(outline, pieces[at], placing);
+      open = true;
     }
-    path.Z();
+  }
+  if (!cut) return path;
+  path.outline = outline;
+  for (const { centre, width, spans } of strokes.values()) {
+    const merged: [number, number][] = [];
+    for (const [from, to] of spans.sort(([a], [b]) => a - b)) {
+      const last = merged.at(-1);
+      if (last !== undefined && from < last[1] + 1e-7) last[1] = Math.max(last[1], to);
+      else merged.push([from, to]);
+    }
+    const stroke = new Path();
+    for (const [from, to] of merged) {
+      const middle = pieceSub(centre, from, to);
+      stroke.M(onPage(pieceStart(middle), placing));
+      writePiece(stroke, middle, placing);
+    }
+    if (stroke.cmds.length > 0) path.white.push({ path: stroke, width: width * placing.k });
   }
 
   return path;
