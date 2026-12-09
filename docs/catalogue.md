@@ -63,7 +63,7 @@
 | 920 | `ken-umebachi` | 剣梅鉢 | Sword plum bowl | ume | combination | none | plum ×5, sword ×5 | 1835 |
 | 960 | `maru-ni-ken-umebachi` *variant* | 丸に剣梅鉢 | Sword plum bowl in a circle | ume | frame | ring-medium | plum ×5, sword ×5 | 2223 |
 | 1093 | `youken-umebachi` | 幼剣梅鉢 | Short-sword plum bowl | ume | combination | none | plum ×5, sword ×5 | 2255 |
-| 1147 | `tsutsumi-ume` | 包み梅 | Plum blossoms with folded wrapping | ume | combination | none | plum ×6, folded-letter ×1 | 6613 |
+| 1146 | `tsutsumi-ume` | 包み梅 | Plum blossoms with folded wrapping | ume | combination | none | plum ×6, folded-letter ×1 | 6613 |
 | 117 | `kaga-umebachi` | 加賀梅鉢 | Kaga plum bowl | ume | house | none | plum ×5 | 1141 |
 | 8 | `omodaka` | 立ち沢瀉 | Standing water plantain | omodaka | base | none | sword-leaf ×1 | 3353 |
 | 211 | `itowa-ni-omodaka` | 糸輪に沢瀉 | Water plantain in a thin ring | omodaka | form | ring-thin | sword-leaf ×1 | 3589 |
@@ -141,29 +141,29 @@
 | 794 | `mitsuwari-karahana` | 三つ割り唐花 | Three split arabesque flowers | karahana | arrangement | none | karahana ×3 | 2541 |
 | 173 | `ken-karahana` | 剣唐花 | Sword arabesque flower | karahana | combination | none | karahana ×1, sword ×5 | 2650 |
 | 16 | `kikyo` *variant* | 桔梗 | Bellflower | kikyo | base | none | bellflower ×5 | 1405 |
-| 1138 | `kikyo-eda-maru` | 桔梗枝丸 | Balloon flower branch round | kikyo | form | ring-thin | bellflower ×1 | 5605 |
+| 1137 | `kikyo-eda-maru` | 桔梗枝丸 | Balloon flower branch round | kikyo | form | ring-thin | bellflower ×1 | 5605 |
 | 287 | `chukage-ura-kikyo` | 中陰裏桔梗 | Outlined reverse bellflower | kikyo | form | none | bellflower ×5 | 972 |
-| 1141 | `hirakisaki-kikyo` | 開き咲き桔梗 | Open balloon flower | kikyo | form | none | bellflower ×5 | 2155 |
+| 1140 | `hirakisaki-kikyo` | 開き咲き桔梗 | Open balloon flower | kikyo | form | none | bellflower ×5 | 2155 |
 | 289 | `itsutsu-kikyo-gumi` | 五つ桔梗組み | Five interlocking bellflower petals | kikyo | form | none | bellflower ×5 | 486 |
 | 904 | `kotoji-kikyo` | 琴柱桔梗 | Koto-bridge bellflower | kikyo | form | none | bellflower ×5 | 3062 |
 | 310 | `musubi-kikyo` | 結び桔梗 | Knotted balloon flower | kikyo | form | none | bellflower ×5 | 1272 |
 | 312 | `tsuru-kikyo` | 蔓桔梗 | Vine balloon flower | kikyo | form | none | bellflower ×5 | 5028 |
 | 165 | `yase-kikyo` | 痩せ桔梗 | Thin balloon flower | kikyo | form | none | bellflower ×5 | 1117 |
 | 327 | `maru-ni-hitotsu-kikyo` | 丸に一つ桔梗 | One balloon flower in a circle | kikyo | count | ring-medium | bellflower ×1 | 1738 |
-| 1142 | `yokomi-hana-kikyo` | 横見花桔梗 | Balloon flower seen from the side | kikyo | count | none | bellflower ×1 | 2977 |
+| 1141 | `yokomi-hana-kikyo` | 横見花桔梗 | Balloon flower seen from the side | kikyo | count | none | bellflower ×1 | 2977 |
 | 767 | `kikyo-no-chiru-eda` | 桔梗の散る枝 | Bellflower sprig | kikyo | count | none | bellflower ×3 | 9765 |
 | 288 | `mitsu-kumiawase-kikyo` | 三つ組合せ桔梗 | Three balloon flowers joined together | kikyo | count | none | bellflower ×3 | 1695 |
-| 1140 | `mitsu-yose-kikyo-profile` | 三つ寄せ元見桔梗 | Three gathered balloon flower backs | kikyo | count | none | bellflower ×3 | 8519 |
+| 1139 | `mitsu-yose-kikyo-profile` | 三つ寄せ元見桔梗 | Three gathered balloon flower backs | kikyo | count | none | bellflower ×3 | 8519 |
 | 290 | `mutsu-musubi-kikyo` | 六つ結び桔梗 | Six knotted balloon flowers | kikyo | count | none | bellflower ×6 | 1282 |
 | 311 | `hana-kikyo` | 花桔梗 | Flower balloon flower | kikyo | count | none | bellflower ×10 | 1475 |
 | 166 | `yae-kikyo` | 八重桔梗 | Double balloon flower | kikyo | count | none | bellflower ×10 | 2490 |
 | 17 | `maru-ni-kikyo` *variant* | 丸に桔梗 | Bellflower in a circle | kikyo | frame | ring-medium | bellflower ×5 | 1638 |
 | 980 | `maru-ni-yae-kikyo` *variant* | 丸に八重桔梗 | Double balloon flower in a circle | kikyo | frame | ring-medium | bellflower ×10 | 2590 |
-| 1139 | `chigai-kikyo` | 違い桔梗 | Crossed balloon flowers | kikyo | arrangement | none | bellflower ×2 | 5796 |
-| 1143 | `kaku-kobana-kikyo` | 角枠に小花桔梗 | Small balloon flowers in a stepped frame | kikyo | arrangement | none | bellflower ×2 | 5524 |
-| 1144 | `kasane-tachi-kikyo` | 重ね立ち桔梗 | Layered standing balloon flowers | kikyo | arrangement | none | bellflower ×2 | 13188 |
+| 1138 | `chigai-kikyo` | 違い桔梗 | Crossed balloon flowers | kikyo | arrangement | none | bellflower ×2 | 5796 |
+| 1142 | `kaku-kobana-kikyo` | 角枠に小花桔梗 | Small balloon flowers in a stepped frame | kikyo | arrangement | none | bellflower ×2 | 5524 |
+| 1143 | `kasane-tachi-kikyo` | 重ね立ち桔梗 | Layered standing balloon flowers | kikyo | arrangement | none | bellflower ×2 | 13188 |
 | 291 | `kikyo-bishi` | 桔梗菱 | Balloon flower lozenge | kikyo | arrangement | none | bellflower ×2 | 2370 |
-| 1145 | `tachi-hana-kikyo` | 立ち花桔梗 | Standing balloon flowers | kikyo | arrangement | none | bellflower ×2 | 8033 |
+| 1144 | `tachi-hana-kikyo` | 立ち花桔梗 | Standing balloon flowers | kikyo | arrangement | none | bellflower ×2 | 8033 |
 | 170 | `ken-kikyo` | 剣桔梗 | Sword balloon flower | kikyo | combination | none | bellflower ×5, sword ×5 | 2310 |
 | 1023 | `maru-ni-ken-kikyo` *variant* | 丸に剣桔梗 | Sword balloon flower in a circle | kikyo | frame | ring-medium | bellflower ×5, sword ×5 | 2479 |
 | 313 | `kikyo-cho` | 桔梗蝶 | Balloon flower butterfly | kikyo | combination | none | bellflower ×5, butterfly ×1 | 2052 |
@@ -205,7 +205,7 @@
 | 199 | `kiku-sui` | 菊水 | Chrysanthemum on water | kiku | combination | none | chrysanthemum ×9, wave ×1 | 2638 |
 | 213 | `kokumochi-jushi-giku` | 石持ち十四菊 | Fourteen-petal chrysanthemum on a black disc | kiku | combination | none | chrysanthemum ×14, black-disc ×1 | 2380 |
 | 20 | `gosan-no-kiri` *variant* | 五三桐 | Paulownia, five-three-five | kiri | base | none | paulownia ×3 | 5788 |
-| 1148 | `chuwa-ni-chochin-giri` | 中輪に提灯桐 | Lantern paulownia in a middle ring | kiri | form | ring-medium | paulownia ×1 | 2016 |
+| 1147 | `chuwa-ni-chochin-giri` | 中輪に提灯桐 | Lantern paulownia in a middle ring | kiri | form | ring-medium | paulownia ×1 | 2016 |
 | 679 | `agemaki-kiri` | 総角桐 | Paulownia cord knot | kiri | form | none | paulownia ×3 | 2820 |
 | 677 | `chukage-kiri` | 中陰桐 | Mid-shadow paulownia | kiri | form | none | paulownia ×3 | 3443 |
 | 676 | `chukage-oni-kiri` | 中陰鬼桐 | Mid-shadow serrated paulownia | kiri | form | none | paulownia ×3 | 3471 |
@@ -597,7 +597,7 @@
 | 46 | `mikazuki` *variant* | 三日月 | Crescent moon | tsuki | base | none | crescent ×1 | 314 |
 | 543 | `futsuka-zuki-mitsu-boshi` | 二日月三つ星 | Second-day crescent and three stars | tsuki | combination | none | crescent ×1, star ×3 | 705 |
 | 544 | `tsuki-hoshi` | 月星 | Crescent and star | tsuki | combination | none | crescent ×1, star ×1 | 381 |
-| 1146 | `tsuki-ni-nanatsu-boshi` | 月に七つ星 | Crescent with seven linked stars | tsuki | combination | none | crescent ×1, star ×7 | 1314 |
+| 1145 | `tsuki-ni-nanatsu-boshi` | 月に七つ星 | Crescent with seven linked stars | tsuki | combination | none | crescent ×1, star ×7 | 1314 |
 | 182 | `maru-ni-daki-nami` | 丸に抱き波 | Embracing waves in a circle | nami | base | ring-thin | wave ×2 | 5219 |
 | 773 | `nami-domoe` | 波巴 | Wave tomoe | nami | arrangement | none | wave ×3 | 5740 |
 | 1060 | `fuji-no-yama` | 富士の山 | Mount Fuji | fuji-yama | base | none | mount-fuji ×1 | 1452 |
@@ -991,18 +991,18 @@
 | 717 | `kurusu-bishi` | クルス菱 | Floral cross in a lozenge | juji | combination | none | cross ×1, diamond ×1 | 1661 |
 | 83 | `hidari-hitotsu-tomoe` | 左一つ巴 | Left one-comma tomoe | tomoe | base | none | tomoe ×1 | 344 |
 | 84 | `migi-hitotsu-tomoe` *variant* | 右一つ巴 | Right one-comma tomoe | tomoe | form | none | tomoe ×1 | 343 |
-| 1134 | `hoso-mitsu-domoe` | 細三つ巴 | Three slender tomoe | tomoe | form | ring-thin | tomoe ×3 | 1496 |
+| 1041 | `hoso-mitsu-domoe` | 細三つ巴 | Three slender tomoe | tomoe | form | ring-thin | tomoe ×3 | 1496 |
 | 89 | `maru-ni-hidari-mitsu-tomoe` | 丸に左三つ巴 | Left three-comma tomoe in a circle | tomoe | form | ring-medium | tomoe ×3 | 761 |
 | 90 | `maru-ni-migi-mitsu-tomoe` | 丸に右三つ巴 | Right three-comma tomoe in a circle | tomoe | form | ring-medium | tomoe ×3 | 762 |
 | 719 | `neji-tomoe` | 捩じ巴 | Twisted tomoe | tomoe | form | none | tomoe ×5 | 2958 |
 | 85 | `hidari-futatsu-tomoe` | 左二つ巴 | Left two-comma tomoe | tomoe | count | none | tomoe ×2 | 530 |
 | 86 | `migi-futatsu-tomoe` *variant* | 右二つ巴 | Right two-comma tomoe | tomoe | count | none | tomoe ×2 | 530 |
 | 87 | `hidari-mitsu-tomoe` | 左三つ巴 | Left three-comma tomoe | tomoe | count | none | tomoe ×3 | 633 |
-| 1136 | `kumi-tomoe` | 組み巴 | Interlaced tomoe | tomoe | count | none | tomoe ×3 | 1567 |
-| 1137 | `hanare-mitsu-domoe` | 離れ三つ巴 | Three separated round tomoe | tomoe | count | none | tomoe ×3 | 978 |
-| 1135 | `komochi-mitsu-domoe` | 子持ち三つ巴 | Three tomoe with children | tomoe | count | none | tomoe ×3 | 1282 |
+| 1135 | `kumi-tomoe` | 組み巴 | Interlaced tomoe | tomoe | count | none | tomoe ×3 | 1567 |
+| 1136 | `hanare-mitsu-domoe` | 離れ三つ巴 | Three separated round tomoe | tomoe | count | none | tomoe ×3 | 978 |
+| 1134 | `komochi-mitsu-domoe` | 子持ち三つ巴 | Three tomoe with children | tomoe | count | none | tomoe ×3 | 1282 |
 | 88 | `migi-mitsu-tomoe` | 右三つ巴 | Right three-comma tomoe | tomoe | count | none | tomoe ×3 | 633 |
-| 1149 | `suji-iri-mitsu-domoe` | 筋入り三つ巴 | Three ribbed tomoe | tomoe | count | none | tomoe ×3 | 21729 |
+| 1148 | `suji-iri-mitsu-domoe` | 筋入り三つ巴 | Three ribbed tomoe | tomoe | count | none | tomoe ×3 | 21729 |
 | 139 | `maru-ni-hidari-futatsu-tomoe` | 丸に左二つ巴 | Left two-comma tomoe in a circle | tomoe | frame | ring-medium | tomoe ×2 | 678 |
 | 974 | `maru-ni-migi-futatsu-tomoe` *variant* | 丸に右二つ巴 | Right two-comma tomoe in a circle | tomoe | frame | ring-medium | tomoe ×2 | 678 |
 | 574 | `wachigai-tomoe` | 輪違い巴 | Two interlaced tomoe rings | tomoe | arrangement | none | tomoe ×2 | 1251 |
