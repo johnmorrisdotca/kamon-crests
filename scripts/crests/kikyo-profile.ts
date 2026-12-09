@@ -4,6 +4,7 @@ import { kikyoNoChiruEdaBuild } from "./drawn/kikyo-no-chiru-eda.ts";
 import { kikyoEdaMaruBuild } from "./traced/kikyo-eda-maru.ts";
 import { chigaiKikyoBuild } from "./traced/chigai-kikyo.ts";
 import { mitsuYoseKikyoProfileBuild } from "./traced/mitsu-yose-kikyo-profile.ts";
+import { hirakisakiKikyoBuild } from "./drawn/hirakisaki-kikyo.ts";
 import { defineCrest } from "./util.ts";
 
 export const maruNiHitotsuKikyo = defineCrest({
@@ -122,4 +123,26 @@ export const mitsuYoseKikyoProfile = defineCrest({
   measured: "The print shows three gathered profiles with white separations and curved calyx edges. The upper sector establishes the shared profile and is turned at 120° and 240°.",
   source: { ...SHINSEN_MONCHO, frame: 40, place: { en: "left page, second row, first column from the right: 三ッよせもと見ききやう", ja: "左頁、二段目、右から一列目「三ッよせもと見ききやう」" }, read: "2026-12-09", vectorised: true },
   build: mitsuYoseKikyoProfileBuild,
+});
+
+export const hirakisakiKikyo = defineCrest({
+  id: "hirakisaki-kikyo",
+  name: { en: "Open balloon flower", ja: "開き咲き桔梗" },
+  reading: "ひらきさきききょう",
+  romaji: "hirakisaki kikyō",
+  frame: "none",
+  motifs: [{ motif: "bellflower", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["ひらきさきききやう"],
+  construction: {
+    en: "Five open petals surround a folded middle with a short curved stem. The outer petals are struck from the upright petal.",
+    ja: "開いた花びら五枚が、短い曲がった茎のある中心を囲みます。外の花びらは上の一枚をもとに作ります。",
+  },
+  note: {
+    en: "Turn the petal 72° at each place. The folded centre keeps the lean of the printed stem.",
+    ja: "花びらを72度ずつ回します。折れた中心には紋帳の茎の傾きを残します。",
+  },
+  measured: "The frame 40 cell sets the upright petal reach at about 148 pixels from the lower centre, and shows five outer petals. Use a reach of 92 units and a 1.7-unit separation from the folded centre.",
+  source: { ...SHINSEN_MONCHO, frame: 40, place: { en: "left page, second row, second column from the right: ひらきさきききやう", ja: "左頁、二段目、右から二列目「ひらきさきききやう」" }, read: "2026-12-09", measured: true },
+  build: hirakisakiKikyoBuild,
 });

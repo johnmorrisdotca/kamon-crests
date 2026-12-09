@@ -6057,7 +6057,10 @@
       ]
     },
     "40-L-2-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hirakisaki-kikyo"
+      ]
     },
     "40-L-2-3": {
       "status": "drawn",
@@ -6988,8 +6991,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1002,
-      "missing": 231,
+      "drawn": 1003,
+      "missing": 230,
       "held": 63
     },
     "frames": {
@@ -7205,8 +7208,8 @@
       },
       "40": {
         "cells": 32,
-        "drawn": 28,
-        "missing": 4,
+        "drawn": 29,
+        "missing": 3,
         "held": 0
       },
       "41": {
@@ -7663,8 +7666,8 @@
       },
       "40L": {
         "cells": 16,
-        "drawn": 14,
-        "missing": 2,
+        "drawn": 15,
+        "missing": 1,
         "held": 0
       },
       "41R": {
