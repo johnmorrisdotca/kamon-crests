@@ -6169,7 +6169,10 @@
       "status": "held"
     },
     "41-R-3-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "chigai-kikyo"
+      ]
     },
     "41-R-4-1": {
       "status": "missing"
@@ -6982,8 +6985,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1000,
-      "missing": 232,
+      "drawn": 1001,
+      "missing": 231,
       "held": 64
     },
     "frames": {
@@ -7205,8 +7208,8 @@
       },
       "41": {
         "cells": 32,
-        "drawn": 16,
-        "missing": 12,
+        "drawn": 17,
+        "missing": 11,
         "held": 4
       },
       "42": {
@@ -7663,8 +7666,8 @@
       },
       "41R": {
         "cells": 16,
-        "drawn": 7,
-        "missing": 6,
+        "drawn": 8,
+        "missing": 5,
         "held": 3
       },
       "41L": {

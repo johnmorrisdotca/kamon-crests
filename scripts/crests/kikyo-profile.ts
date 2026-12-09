@@ -2,6 +2,7 @@ import { SHINSEN_MONCHO } from "./books.ts";
 import { maruNiHitotsuKikyoBuild } from "./drawn/kikyo-profile.ts";
 import { kikyoNoChiruEdaBuild } from "./drawn/kikyo-no-chiru-eda.ts";
 import { kikyoEdaMaruBuild } from "./traced/kikyo-eda-maru.ts";
+import { chigaiKikyoBuild } from "./traced/chigai-kikyo.ts";
 import { defineCrest } from "./util.ts";
 
 export const maruNiHitotsuKikyo = defineCrest({
@@ -76,4 +77,26 @@ export const kikyoEdaMaru = defineCrest({
   measured: "The printed ring is about 315 pixels across with a narrow band about 9 pixels wide. Use a 5.5-unit band and scale the traced branches to .91 to clear it.",
   source: { ...SHINSEN_MONCHO, frame: 40, place: { en: "left page, first row, first column from the right: 桔梗枝丸", ja: "左頁、一段目、右から一列目「桔梗枝丸」" }, read: "2026-12-09", vectorised: true },
   build: kikyoEdaMaruBuild,
+});
+
+export const chigaiKikyo = defineCrest({
+  id: "chigai-kikyo",
+  name: { en: "Crossed balloon flowers", ja: "違い桔梗" },
+  reading: "ちがいききょう",
+  romaji: "chigai kikyō",
+  frame: "none",
+  motifs: [{ motif: "bellflower", count: 2, arrangement: "crossed" }],
+  families: [],
+  aliases: ["ちがひききやう"],
+  construction: {
+    en: "Two bent flowering stalks cross between the fan of petals and the low curled feet. The front bloom keeps its radiating stamens.",
+    ja: "花びらが扇状に開く下で、曲がった茎が交わります。手前の花には放射状のおしべを残します。",
+  },
+  note: {
+    en: "Keep the unequal crossings and the two curved feet. The small spaces beneath the stems remain open.",
+    ja: "交差する形と、曲がった二つの足は紋帳のまま残します。茎の下にあきができます。",
+  },
+  measured: "The frame 41 cell shows two distinct curved feet and a front bloom with a group of radiating stamens. Clean the outline and the cut at the crossing without imposing a mirror.",
+  source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, third row, fourth column from the right: ちがひききやう", ja: "右頁、三段目、右から四列目「ちがひききやう」" }, read: "2026-12-09", vectorised: true },
+  build: chigaiKikyoBuild,
 });

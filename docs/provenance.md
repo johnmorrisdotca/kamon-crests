@@ -1925,6 +1925,20 @@ Variant: No cell of its own in the 1892 crest book: frames 40 and 41, where the 
 
 28 guides, 12 shapes, 67 steps.
 
+## Crossed balloon flowers · 違い桔梗 (`chigai-kikyo`)
+
+Two bent flowering stalks cross between the fan of petals and the low curled feet. The front bloom keeps its radiating stamens.
+
+花びらが扇状に開く下で、曲がった茎が交わります。手前の花には放射状のおしべを残します。
+
+Note: Keep the unequal crossings and the two curved feet. The small spaces beneath the stems remain open. (交差する形と、曲がった二つの足は紋帳のまま残します。茎の下にあきができます。)
+
+Measured: The frame 41 cell shows two distinct curved feet and a front bloom with a group of radiating stamens. Clean the outline and the cut at the crossing without imposing a mirror.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, right page, third row, fourth column from the right: ちがひききやう (右頁、三段目、右から四列目「ちがひききやう」); public domain (保護期間満了); read 2026-12-09.
+
+1 guides, 1 shapes, 6 steps.
+
 ## Balloon flower lozenge · 桔梗菱 (`kikyo-bishi`)
 
 A wide lozenge encloses two curved petals facing point to point. White arcs separate them from the pointed sides. At the upper and lower tips, each curved cap has three short ruled rays.
