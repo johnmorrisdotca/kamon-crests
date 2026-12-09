@@ -483,6 +483,9 @@ const writePiece = (path: Path, p: Piece, placing: Placing): void => {
   for (let i = 1; i <= n; i += 1) path.A(p.r * placing.k, 0, span > 0 !== (placing.mirror === true) ? 0 : 1, onPage(onCircle(p.c, p.r, p.a0 + (span * i) / n), placing));
 };
 
+/** A band's centreline and width as a key, so two copies of one slit match whichever objects they were made from. */
+const centreKey = (centre: Piece, width: number): string => [...pieceStart(centre), ...pieceAt(centre, 0.5), ...pieceEnd(centre), width].map((n) => Math.round(n * 1e7)).join(",");
+
 /** The interval of a band's centreline alongside this edge, after the band has been cut to fit the fill. */
 const bandSpan = (edge: Piece, centre: Piece): [number, number][] => {
   if (centre.t === "L") {
@@ -522,7 +525,7 @@ export const toPath = (loops: Region[], placing: Placing): Path => {
       if (mark.cut !== true && loops.filter((other) => other !== loop && inside(other, pieceAt(edge, 0.5))).length % 2 === 0) return undefined;
       if (mark.width > 0 && mark.cap !== true) {
         const { centre, width } = mark;
-        const key = [...pieceStart(centre), ...pieceAt(centre, 0.5), ...pieceEnd(centre), width].map((n) => Math.round(n * 1e7)).join(",");
+        const key = centreKey(centre, width);
         const stroke = strokes.get(key) ?? { centre, width, spans: [] };
         stroke.spans.push(...bandSpan(edge, centre).filter(([from, to]) => to - from > 1e-7));
         strokes.set(key, stroke);
@@ -536,7 +539,7 @@ export const toPath = (loops: Region[], placing: Placing): Path => {
       const before = cuts[(i + cuts.length - 1) % cuts.length];
       const after = cuts[(i + 1) % cuts.length];
 
-      return before !== undefined && before.centre === after?.centre && lengthOf(pieces[i]) < 2 * before.width;
+      return before !== undefined && after !== undefined && centreKey(before.centre, before.width) === centreKey(after.centre, after.width) && lengthOf(pieces[i]) < 2 * before.width;
     });
     const gap = white.indexOf(true);
     if (gap === -1) {
