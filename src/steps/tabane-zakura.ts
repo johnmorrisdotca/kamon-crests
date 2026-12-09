@@ -4,13 +4,13 @@ import { make } from "../../scripts/construct/make.ts";
 import * as placement from "../../scripts/crests/drawn/tabane-zakura.ts";
 
 /**
- * How Tied cherry sprigs (`tabane-zakura`) is constructed: its 675 layout guides, its 73 shapes and the 940 steps that draw them in order.
+ * How Tied cherry sprigs (`tabane-zakura`) is constructed: its 675 layout guides, its 73 shapes and the 1030 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/tabane-zakura";
  *
- * console.log(construction.steps.length); // 940
+ * console.log(construction.steps.length); // 1030
  * ```
  */
 const construction: Construction = make({ build: placement["tabaneZakuraBuild"] });

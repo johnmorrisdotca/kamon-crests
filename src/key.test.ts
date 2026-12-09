@@ -39,6 +39,14 @@ const withoutKey = (svg: string): string => (svg.includes(KEY) ? `${svg.slice(0,
 const widthsOf = (construction: Construction): [number, number][] => {
   const found = new Map<number, number>();
   for (const guide of construction.guides) if (guide.type === "circle") found.set(guide.width!, radius(guide.d));
+  let next = Math.max(0, ...found.keys()) + 1;
+  for (const step of construction.steps) {
+    const lines = step.op === "white" ? [construction.shapes[step.shape].white![step.line]] : [];
+    for (const [d] of lines) if (/a/.test(d)) {
+      const r = radius(d);
+      if (![...found.values()].some((one) => Math.abs(r - one) < 0.05)) found.set(next++, r);
+    }
+  }
 
   return [...found].sort((a, b) => a[0] - b[0]);
 };
@@ -76,13 +84,16 @@ describe("the widths key", () => {
             one.op === "centres" || one.op === "guide" || one.op === "mark"
               ? [construction.guides[one.op === "centres" ? one.guides[one.guides.length - 1] : one.guide]].flatMap((guide) => (guide.type === "circle" ? [guide.width!] : []))
               : one.op === "trace" || one.op === "thicken"
-                ? one.shapes.flatMap((i) => (one.op === "thicken" && construction.shapes[i].kind !== "fill" ? [] : arcsOf(construction.shapes[i].d).flatMap((arc) => widthOf(Math.hypot(arc.x - arc.cx, arc.y - arc.cy)))))
-                : [],
+                ? one.shapes.flatMap((i) => (one.op === "thicken" && construction.shapes[i].kind !== "fill" ? [] : arcsOf(construction.shapes[i].outline ?? construction.shapes[i].d).flatMap((arc) => widthOf(Math.hypot(arc.x - arc.cx, arc.y - arc.cy)))))
+                : one.op === "white"
+                  ? arcsOf(construction.shapes[one.shape].white![one.line][0]).flatMap((arc) => widthOf(Math.hypot(arc.x - arc.cx, arc.y - arc.cy)))
+                  : [],
           )
           .pop();
         // To scale up to the bar's reach; a wider width stands past the break, where rulerAt puts it.
         const { at } = rulerAt(widths);
-        expect(rows).toEqual(set === undefined ? [] : [{ width: set, length: Math.round(at.get(set)! * 1000) / 1000 }]);
+        expect(rows.map((row) => row.width)).toEqual(set === undefined ? [] : [set]);
+        for (const row of rows) expect(row.length).toBeCloseTo(at.get(set!)!, 2);
         if (set !== undefined) expect(barOf(svg)!.length).toBeCloseTo(Math.max(...at.values()), 2);
         if (step.op === "guide" && construction.guides[step.guide].type === "circle") expect(rows.map((row) => row.width)).toEqual([construction.guides[step.guide].width]);
       });
@@ -272,7 +283,11 @@ describe("the pen's ink", () => {
     expect(on).toContain(".t-h{fill:none;stroke:currentColor;stroke-width:1.3;");
     const heavy = tagsOf(on).filter((tag) => /^t-h\d+(?:-\d+)? t-h$/.test(tag.attributes.class ?? ""));
     expect(heavy.length).toBeGreaterThan(0);
-    const thickened = many.shapes.flatMap((shape, i) => (shape.kind === "fill" && many.steps.some((step) => step.op === "thicken" && step.shapes.includes(i)) ? [{ i, d: shape.d, outlines: shape.d.split(/(?=[mM])/).length }] : []));
+    const thickened = many.shapes.flatMap((shape, i) => {
+      const d = shape.outline ?? shape.d;
+
+      return d !== "" && shape.kind === "fill" && many.steps.some((step) => step.op === "thicken" && step.shapes.includes(i)) ? [{ i, d, outlines: d.split(/(?=[mM])/).length }] : [];
+    });
     // A shape of one outline has one heavy outline, its own; a shape of several has one for each, in order.
     expect(heavy.map((tag) => tag.attributes.class!.split(" ")[0])).toEqual(thickened.flatMap(({ i, outlines }) => (outlines === 1 ? [`t-h${i}`] : Array.from({ length: outlines }, (_, k) => `t-h${i}-${k}`))));
     // The heavy outline is the shape's own path; only its first point is written again, to three places.
@@ -341,7 +356,7 @@ describe("every place in full", () => {
           const own = construction.guides.flatMap((guide, i) => (guide.unit === 0 && guide.part === part && !(/^M100 ([\d.]+)a([\d.]+) /.test(guide.d) && Math.abs(Number(/^M100 ([\d.]+)a/.exec(guide.d)![1]) + radius(guide.d) - 100) < 0.01) ? [i] : []));
           const unit = construction.steps.filter((one) => (one.op === "centres" && one.guides.some((k) => own.includes(k))) || ((one.op === "guide" || one.op === "mark") && own.includes(one.guide))).length;
           const groups = shapes.filter((i, k) => k === 0 || construction.shapes[shapes[k - 1]].group !== construction.shapes[i].group).length;
-          expected += (again ? 0 : unit) + 2 * groups + 1;
+          expected += (again ? 0 : unit) + (step.outlineOnly === true ? 2 : 2 * groups + 1);
         }
       }
       expect(places.size).toBeGreaterThan(0);

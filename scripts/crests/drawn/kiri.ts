@@ -9,7 +9,7 @@
 import type { Builder } from "../../construct/builder.ts";
 import { C0, R, circle } from "../../construct/geo.ts";
 import type { Path } from "../../construct/geo.ts";
-import { arcA, carveWhere, circleCircle, onPage, seg, toPath, vdist, vlen } from "../../construct/compass.ts";
+import { arcA, bandEdge, carveWhere, circleCircle, onPage, seg, toPath, vdist, vlen } from "../../construct/compass.ts";
 import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
 
 const TAU = Math.PI * 2;
@@ -99,8 +99,13 @@ const leafOutlines = (leaf: Leaf, f: Frame, halves: (1 | -1)[]): Piece[] => [
   ...outlineCircles(leaf).map((circ) => whole(placed(f, circ))),
   ...(halves.length > 0 ? leaf.stops.map((r) => whole(placed(f, at(0, 0, r)))) : []),
   ...halves.flatMap((side) => [
-    seg(out(f, [side * RIB, 30]), out(f, [side * RIB, -130])),
-    ...leaf.veins.flatMap((vein) => [whole(placed(f, at(vein.c[0] * side, vein.c[1], vein.r - RIB))), whole(placed(f, at(vein.c[0] * side, vein.c[1], vein.r + RIB)))]),
+    bandEdge(seg(out(f, [side * RIB, 30]), out(f, [side * RIB, -130])), seg(out(f, [0, 30]), out(f, [0, -130])), 2 * RIB, -side),
+    ...leaf.veins.flatMap((vein) => {
+      const centre = placed(f, at(vein.c[0] * side, vein.c[1], vein.r));
+      const middle = whole(centre);
+
+      return [bandEdge(whole(grown(centre, -RIB)), middle, 2 * RIB, -1), bandEdge(whole(grown(centre, RIB)), middle, 2 * RIB, 1)];
+    }),
   ]),
 ];
 

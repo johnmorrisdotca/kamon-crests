@@ -132,7 +132,7 @@ test("has the player on the card: pause and play, a step back and forward, a scr
   await expect(page.getByTestId("caption")).toHaveAttribute("data-step", String(at));
   const total = Number(await page.getByTestId("scrub").getAttribute("max"));
   await page.getByTestId("scrub").fill(String(total - 1));
-  await expect(page.getByTestId("caption")).toContainText("Build it at each other place, clockwise");
+  await expect(page.getByTestId("caption")).toContainText("Fill the ginkgo leaf");
   await player.getByRole("button", { name: "Play" }).click();
   await expect(player.getByRole("button", { name: "Pause" })).toBeVisible();
   await expect(page.getByTestId("caption")).toHaveText("Finished", { timeout: 20000 });
@@ -406,8 +406,8 @@ test("says a crest's counts on its card, in English and in Japanese", async ({ p
   const facts = () => page.getByTestId("stats").locator(".fact").evaluateAll((nodes) => nodes.map((node) => `${node.querySelector("dt").textContent} ${node.querySelector("dd").textContent}`).join(" | "));
   await expect.poll(facts).toBe("Complexity 29 · Simple | Circles 2 | Ruled lines 0 | Arcs 2 | Steps 8 | Compass widths 2 | Fills 1 | Symmetry any turn, mirror");
   await page.goto("/?lang=ja&q=mitsuba-aoi&open=mitsuba-aoi", { waitUntil: "domcontentloaded" });
-  await settleDraw(page);
-  await expect.poll(facts).toMatch(/^複雑さ 82・達人 \| 円 \d+ \| 直線 \d+ \| 弧 \d+ \| 手順 \d+ \| コンパス幅 \d+種 \| 塗り 9 \| 対称 3回対称・線対称$/);
+  await settleCard(page);
+  await expect.poll(facts).toMatch(/^複雑さ 79・達人 \| 円 \d+ \| 直線 \d+ \| 弧 \d+ \| 手順 \d+ \| コンパス幅 \d+種 \| 塗り 9 \| 対称 3回対称・線対称$/);
 });
 
 test("the Centres, Widths and Fill switches: dots and numbers on the underdrawing, line art with the fill off, kept for the session, and the downloads follow", async ({ page }) => {

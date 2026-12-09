@@ -29,10 +29,10 @@ describe("every crest's counts", () => {
       expect(stats.widths).toBe(new Set(circles.map((guide) => /a([\d.]+) /.exec(guide.d)?.[1])).size);
       expect(stats.steps).toBe(construction.steps.length);
       expect(stats.steps).toBe(manifest(id)!.steps);
-      const drawn = construction.steps.flatMap((step) => (step.op === "draw" || step.op === "turn" ? step.shapes.map((i) => construction.shapes[i]) : []));
+      const drawn = construction.steps.flatMap((step) => (step.op === "draw" || (step.op === "turn" && step.outlineOnly !== true) ? step.shapes.map((i) => construction.shapes[i]) : []));
       expect(stats.fills).toBe(drawn.filter((shape) => shape.kind === "fill").length);
       // Between one for each outline that has a curve and one for each curved edge that could be written (six numbers at least).
-      const outlines = drawn.flatMap((shape) => shape.d.split(/(?=M)/)).filter((d) => /[ac]/.test(d));
+      const outlines = drawn.flatMap((shape) => (shape.outline ?? shape.d).split(/(?=[Mm])/)).filter((d) => /[ac]/.test(d));
       expect(stats.arcs).toBeGreaterThanOrEqual(outlines.length);
       expect(stats.arcs).toBeLessThanOrEqual(drawn.reduce((sum, shape) => sum + (shape.d.match(/-?\d*\.?\d+/g)?.length ?? 0), 0) / 6);
       expect([0, 1, ...Array.from({ length: 31 }, (_, i) => i + 2)]).toContain(stats.symmetry.turns);
@@ -48,7 +48,9 @@ describe("every crest's counts are the animation's", () => {
     it(`${id} counts the distinct circles struck, lines ruled and arcs inked in its animation, over every place a turn builds`, () => {
       const circles: { c: XY; r: number }[] = [];
       const lines: [XY, XY][] = [];
-      const inked = new Set<string>();
+      const inked: string[] = [];
+      let whiteArcs = 0;
+      let whiteLines = 0;
       let stand = (p: XY): XY => p;
       for (const tag of tagsOf(animatedSvg(construction, { id: "t" }))) {
         if (tag.name === "g" && tag.attributes.transform !== undefined) {
@@ -59,7 +61,11 @@ describe("every crest's counts are the animation's", () => {
         }
         const name = tag.attributes.class ?? "";
         if (tag.name !== "path") continue;
-        if (/^t-s\d+ /.test(name)) inked.add(tag.attributes.d);
+        if (/^t-s\d+ t-f$|^t-o\d+-\d+ t-b$/.test(name)) inked.push(tag.attributes.d);
+        if (/^t-b\d+-\d+ /.test(name)) {
+          if (/a/.test(tag.attributes.d)) whiteArcs += 1;
+          else whiteLines += 1;
+        }
         if (!/ t-g$/.test(name)) continue;
         const at = /^t-p\d+ /.test(name) ? stand : (p: XY): XY => p;
         const pieces = piecesOf(tag.attributes.d);
@@ -84,7 +90,7 @@ describe("every crest's counts are the animation's", () => {
 
         return offs.indexOf(least);
       };
-      let arcs = 0;
+      let arcs = whiteArcs;
       for (const d of inked) {
         for (const [run] of d.matchAll(/c[\d. -]+/g)) arcs += (run.match(/-?\d*\.?\d+/g)?.length ?? 0) / 6;
         // Each closed outline of a shape by itself: a new one begins where a piece does not start at the end of the one before.
@@ -100,7 +106,7 @@ describe("every crest's counts are the animation's", () => {
         }
       }
       const stats = manifest(id)!.stats;
-      expect({ circles: stats.circles, lines: stats.lines, arcs: stats.arcs }).toEqual({ circles: circles.length, lines: lines.length, arcs });
+      expect({ circles: stats.circles, lines: stats.lines, arcs: stats.arcs }).toEqual({ circles: circles.length, lines: lines.length + whiteLines, arcs });
     });
   }
 });

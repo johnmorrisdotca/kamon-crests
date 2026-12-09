@@ -56,6 +56,10 @@ export interface Shape {
   turn?: number;
   /** For such a shape: the unit is mirrored left to right before it is turned. */
   flip?: true;
+  /** The outline traced by the pen, with the edges of white lines left out. */
+  outline?: string;
+  /** White lines ruled on their centrelines, with the pen's width in page units. The finished fill already leaves these gaps. */
+  white?: [d: string, width: number][];
 }
 
 /**
@@ -63,7 +67,7 @@ export interface Shape {
  *
  * 1. the compass underdrawing, width by width: `centres` marks the centres of the circles of one width, `guide` strikes each circle, and `mark` steps the compass round a circle to mark a hexagon's corners;
  * 2. the ruled underdrawing: `guide`, for a line, rules it full length, from edge to edge of the layout circle;
- * 3. `trace`: only what is needed of the underdrawing is traced, a group of shapes' outlines, thin, along circles and lines already there;
+ * 3. `trace`: only what is needed of the underdrawing is traced, a group of shapes' outlines, thin, along circles and lines already there. Each `white` step rules one white line at its full width;
  * 4. `thicken`: the traced outlines are made heavier;
  * 5. `draw` fills a group of shapes, and `turn` builds the unit again at each of its other places (the shapes that are that unit turned or mirrored): the same guides struck there, then its ink;
  * 6. `fade`: finished, the guides flash bold for a moment, then are rubbed out.
@@ -83,9 +87,10 @@ export type Step = (
   | { op: "guide"; guide: number }
   | { op: "mark"; guide: number }
   | { op: "trace"; shapes: number[] }
+  | { op: "white"; shape: number; line: number }
   | { op: "thicken"; shapes: number[] }
   | { op: "draw"; part: string; shapes: number[] }
-  | { op: "turn"; shapes: number[] }
+  | { op: "turn"; shapes: number[]; outlineOnly?: true } // White lines and the fill have their own steps after this turn.
   | { op: "fade" }
 ) & {
   /** For a step of a place built in full (`fullBuilt`): which place it builds, counting from 1 at the unit, and how many places the part has. */
@@ -134,7 +139,13 @@ const pathOf = (shape: Shape, extra = ""): string => {
 };
 
 /** A shape as line art: its outline, unfilled, at a weight (a shape that is a line already is left as it is). */
-const outlineOf = (shape: Shape, weight = ".6"): string => (shape.kind === "stroke" ? pathOf(shape) : `<path fill="none" stroke="currentColor" stroke-width="${weight}" d="${shape.d}"/>`);
+const outlineOf = (shape: Shape, weight = ".6", d = shape.d): string => (shape.kind === "stroke" ? pathOf(shape) : d === "" ? "" : `<path fill="none" stroke="currentColor" stroke-width="${weight}" d="${d}"/>`);
+
+const whiteSteps = (shapes: readonly Shape[], run: readonly number[]): Extract<Step, { op: "white" }>[] =>
+  run.flatMap((index) => shapes[index].white?.map((_, line) => ({ op: "white", shape: index, line }) as const) ?? []);
+
+const whitePath = (d: string, width: number, extra = ""): string =>
+  `<path fill="none" stroke="currentColor" stroke-linecap="butt" stroke-width="${width}"${extra} d="${d}"/>`;
 
 /**
  * The steps a construction is played in, by the six phases (see `Step`): the circles of the underdrawing, each run of one part and
@@ -182,8 +193,25 @@ export const stepsOf = (guides: readonly Guide[], shapes: readonly Shape[]): Ste
     const turned = (shape: Shape): boolean => shape.turn !== undefined;
     while (end + 1 < shapes.length && turned(shapes[end + 1]) === turned(shapes[i]) && (turned(shapes[i]) || (shapes[end + 1].group === shapes[i].group && shapes[end + 1].part === shapes[i].part))) end += 1;
     const run = Array.from({ length: end - i + 1 }, (_, k) => i + k);
-    inked.push(turned(shapes[i]) ? { op: "turn", shapes: run } : { op: "draw", part: shapes[i].part, shapes: run });
-    if (!turned(shapes[i])) steps.push({ op: "trace", shapes: run });
+    if (!turned(shapes[i])) {
+      steps.push({ op: "trace", shapes: run }, ...whiteSteps(shapes, run));
+      inked.push({ op: "draw", part: shapes[i].part, shapes: run });
+    } else if (whiteSteps(shapes, run).length === 0) inked.push({ op: "turn", shapes: run });
+    else {
+      const places = new Map<string, number[]>();
+      for (const index of run) {
+        const key = placeKey(shapes[index]);
+        const place = places.get(key) ?? [];
+        place.push(index);
+        places.set(key, place);
+      }
+      const clockwise = (index: number): number => (((shapes[index].turn ?? 0) % 360) + 360) % 360;
+      for (const place of [...places.values()].sort(([a], [b]) => clockwise(a) - clockwise(b))) {
+        const white = whiteSteps(shapes, place);
+        if (white.length === 0) inked.push({ op: "turn", shapes: place });
+        else inked.push({ op: "turn", shapes: place, outlineOnly: true }, ...white, { op: "draw", part: shapes[place[0]].part, shapes: place });
+      }
+    }
     i = end + 1;
   }
   const unit = shapes.flatMap((shape, i) => (shape.turn === undefined ? [i] : []));
@@ -308,7 +336,7 @@ export interface AnimateOptions {
   inkDraw?: boolean;
   /** The seconds the guides take to be rubbed out at the end, after they flash: 0 (gone at once) to 10. Left out, 0.7. `durationOf`, `stepTimes` and `stepAt` count the same time when it is set on the construction. */
   rubOutSeconds?: number;
-  /** `true` builds every place the unit is turned or mirrored to as the first unit was: its circles struck one by one, its lines ruled, its outline traced and thickened, then filled, one place after another, clockwise (see `fullBuilt`). Left out, a place is built in one quick step. */
+  /** `true` builds every place the unit is turned or mirrored to as the first unit was: its circles struck one by one, its lines ruled, its outline traced and thickened, then filled, one place after another, clockwise (see `fullBuilt`). Left out, each place's guides and trace are built quickly and any white lines are ruled before the fill. */
   fullBuild?: boolean;
 }
 
@@ -447,6 +475,13 @@ const keyOf = (construction: Construction, where: AnimateOptions["widthsKey"]): 
       const guide = construction.guides[i];
       if (guide.type === "circle" && guide.width !== undefined) radii.set(guide.width, Number(/a([\d.]+)/.exec(guide.d)?.[1]));
     }
+  }
+  // A white arc uses a radius between its edge circles. Give that setting its own tick.
+  let next = Math.max(0, ...radii.keys()) + 1;
+  for (const step of construction.steps) {
+    if (step.op !== "white") continue;
+    const radius = Number(/a([\d.]+)/.exec(construction.shapes[step.shape].white![step.line][0])?.[1]);
+    if (radius > 0 && ![...radii.values()].some((r) => Math.abs(radius - r) < 0.05)) radii.set(next++, radius);
   }
   if (radii.size === 0) return null;
   const { at, broken } = rulerAt(radii);
@@ -649,7 +684,15 @@ const INK_ALL = 20;
 
 /** Each step's length of outline for the pen: a trace goes over every shape, a thickening over the filled ones (a line is one weight). Zero for any other step. */
 const inkLengths = (construction: Timing): number[][] =>
-  construction.steps.map((step) => (step.op === "trace" || step.op === "thicken" ? step.shapes.map((i) => (construction.shapes?.[i] === undefined || (step.op === "thicken" && construction.shapes[i].kind !== "fill") ? 0 : lengthOf(construction.shapes[i].d))) : []));
+  construction.steps.map((step) =>
+    step.op === "trace" || step.op === "thicken"
+      ? step.shapes.map((i) => {
+          const shape = construction.shapes?.[i];
+
+          return shape === undefined || (step.op === "thicken" && shape.kind !== "fill") ? 0 : lengthOf(shape.outline ?? shape.d);
+        })
+      : [],
+  );
 
 /** The seconds the pen takes over each step's ink, 0 where it is not drawn: the quick fade stands for a step with no outline to draw, or when the ink is not drawn. */
 const inkTimes = (construction: Timing): number[] => {
@@ -692,23 +735,26 @@ const timeline = (construction: Timing): { at: Timed[]; fade: number; rub: numbe
   // A crest of many circles strikes them faster, so that the layout never takes much longer than the drawing.
   const gap = Math.min(GUIDE_GAP, GUIDE_ALL / count("guide"));
   const mark = Math.min(PACE.centres[1], 3 / count("centres"));
+  const white = Math.min(0.5, 4 / count("white"));
+  const turnPace = Math.min(PLACE, PLACES / steps.filter((step) => step.op === "turn" && step.outlineOnly === true).length);
   let t = 0.2;
   let end = t;
   let fade = -1;
   const at = steps.map((step, i): Timed => {
     // One kind of step is done before the next kind begins; steps of one kind follow closely.
-    const kind = (one: Step): string => (one.op === "centres" || one.op === "mark" ? "guide" : one.op);
+    const kind = (one: Step): string => (one.op === "centres" || one.op === "mark" ? "guide" : one.op === "white" ? "trace" : one.op);
+    if (step.op === "white") t = Math.max(t, end);
     if (i > 0 && kind(steps[i - 1]) !== kind(step)) t = Math.max(t, end) + 0.2;
     if (step.op === "turn") {
       const places = new Set(step.shapes.map((k) => (construction.shapes?.[k] === undefined ? "" : placeKey(construction.shapes[k])))).size;
-      const per = Math.min(PLACE, PLACES / places);
+      const per = Math.min(step.outlineOnly === true ? turnPace : PLACE, PLACES / places);
       t = Math.max(t, end);
       end = t + places * per;
       t = end;
 
       return { t0: end - places * per, t1: end, per };
     }
-    const [full, after] = ink[i] > 0 ? [ink[i], ink[i]] : step.op === "guide" ? [GUIDE_TRACE, gap] : step.op === "centres" ? [PACE.centres[0], mark] : step.op === "fade" ? [FLASH + rub, FLASH + rub] : PACE[step.op];
+    const [full, after] = ink[i] > 0 ? [ink[i], ink[i]] : step.op === "guide" ? [GUIDE_TRACE, gap] : step.op === "centres" ? [PACE.centres[0], mark] : step.op === "white" ? [white, white] : step.op === "fade" ? [FLASH + rub, FLASH + rub] : PACE[step.op];
     const [lasts, next] = again[i] ? [full / REPEAT, after / REPEAT] : [full, after];
     if (step.op === "fade") fade = t;
     const timed = { t0: t, t1: t + lasts };
@@ -718,7 +764,15 @@ const timeline = (construction: Timing): { at: Timed[]; fade: number; rub: numbe
     return timed;
   });
 
-  return { at, fade, rub, total: Math.max(t, end) + 0.3, ink };
+  const total = Math.max(t, end) + 0.3;
+  // Keep the quick build's pace with the extra ruling steps. The finish and the full build keep their own timing.
+  const drawingEnd = fade < 0 ? total - 0.3 : fade;
+  const limit = construction.inkDraw === true ? 38 : 23;
+  if (drawingEnd <= limit || count("white") === 0 || steps.some((step) => step.place !== undefined)) return { at, fade, rub, total, ink };
+  const scale = limit / drawingEnd;
+  const time = (value: number): number => value <= drawingEnd ? value * scale : value - drawingEnd + limit;
+
+  return { at: at.map(({ t0, t1, per }) => ({ t0: time(t0), t1: time(t1), ...(per === undefined ? {} : { per: per * scale }) })), fade: fade < 0 ? fade : limit, rub, total: time(total), ink };
 };
 
 /**
@@ -823,7 +877,17 @@ export const fullBuilt = (construction: Construction): Construction => {
   }
   const counted = new Map<string, number>();
   construction.steps.forEach((step, i) => {
-    if (step.op !== "turn") steps.push(step);
+    if (step.op !== "turn") {
+      const index = step.op === "white" ? step.shape : step.op === "draw" ? step.shapes[0] : undefined;
+      const shape = index === undefined ? undefined : construction.shapes[index];
+      const place = shape?.turn === undefined ? undefined : named.get(placeKey(shape));
+      if (place === undefined) steps.push(step);
+      else {
+        const at: { place: [number, number] } = { place: [place, total.get(shape!.part)!] };
+        if (step.op === "draw") steps.push({ op: "thicken", shapes: step.shapes, ...at });
+        steps.push({ ...step, ...at });
+      }
+    }
     for (const place of turns[i]) {
       const { part, turn = 0, flip } = construction.shapes[place.shapes[0]];
       const key = placeKey(construction.shapes[place.shapes[0]]);
@@ -850,9 +914,12 @@ export const fullBuilt = (construction: Construction): Construction => {
         if (before !== undefined && construction.shapes[before].group === construction.shapes[index].group && construction.shapes[before].part === part) runs[runs.length - 1].push(index);
         else runs.push([index]);
       }
-      for (const run of runs) steps.push({ op: "trace", shapes: run, ...at });
-      steps.push({ op: "thicken", shapes: place.shapes, ...at });
-      for (const run of runs) steps.push({ op: "draw", part, shapes: run, ...at });
+      if (step.op === "turn" && step.outlineOnly === true) steps.push({ op: "trace", shapes: place.shapes, ...at });
+      else {
+        for (const run of runs) steps.push({ op: "trace", shapes: run, ...at });
+        steps.push({ op: "thicken", shapes: place.shapes, ...at });
+        for (const run of runs) steps.push({ op: "draw", part, shapes: run, ...at });
+      }
     }
     last.push(steps.length - 1);
   });
@@ -890,8 +957,20 @@ export const stepSvg = (source: Construction, step: number, options: Pick<Animat
   const guides = shown ? done.flatMap((one) => (one.op === "guide" ? [construction.guides[one.guide]] : [])) : [];
   // How far each shape has come: traced, thickened, or filled.
   const level = new Map<number, number>();
-  for (const one of done) if (one.op === "trace" || one.op === "thicken" || one.op === "draw" || one.op === "turn") for (const i of one.shapes) level.set(i, one.op === "trace" ? 1 : one.op === "thicken" ? 2 : 3);
-  const shapes = construction.shapes.map((shape, i) => (!level.has(i) ? "" : level.get(i) === 3 ? (options.fill === false ? outlineOf(shape) : pathOf(shape)) : outlineOf(shape, level.get(i) === 1 ? ".5" : "1.3")));
+  for (const one of done) if (one.op === "trace" || one.op === "thicken" || one.op === "draw" || one.op === "turn") for (const i of one.shapes) level.set(i, one.op === "trace" || (one.op === "turn" && one.outlineOnly === true) ? 1 : one.op === "thicken" ? 2 : 3);
+  const shapes = construction.shapes.map((shape, i) => {
+    const at = level.get(i);
+    if (at === undefined) return "";
+    if (at === 3) return options.fill === false ? outlineOf(shape, ".6", shape.outline) : pathOf(shape);
+
+    return outlineOf(shape, at === 1 ? ".5" : "1.3", shape.outline);
+  });
+  const white = done.flatMap((one) => {
+    if (one.op === "white" && level.get(one.shape) !== 3) return [whitePath(...construction.shapes[one.shape].white![one.line])];
+    if (one.op === "draw" && options.fill === false) return one.shapes.flatMap((i) => construction.shapes[i].white?.map(([d, w]) => whitePath(d, w)) ?? []);
+
+    return [];
+  });
   const line = (g: Guide): string => `<path fill="none" stroke="currentColor" stroke-width=".8" opacity=".55" d="${g.d}"/>`;
   const places = guides.length === 0 ? [] : done.flatMap((one) => placesOf(construction, one));
   const layout = `${guides.map(line).join("")}${places.filter((place) => place.guides.length > 0).map((place) => `<g transform="${place.transform}">${place.guides.map(line).join("")}</g>`).join("")}`;
@@ -899,8 +978,8 @@ export const stepSvg = (source: Construction, step: number, options: Pick<Animat
 
   // The compass arm of the step just done, where its last curve ended: a circle struck, or the last arc inked.
   const last = done[done.length - 1];
-  const curve = options.compassArm === false || last === undefined ? [] : last.op === "guide" ? roundOf(construction.guides[last.guide]) : last.op === "trace" ? last.shapes.flatMap((i) => arcsOf(construction.shapes[i].d)) : [];
-  const arm = curve.length === 0 ? "" : armOf(construction, curve[curve.length - 1], 'stroke="currentColor" stroke-width=".5"', true);
+  const curve = options.compassArm === false || last === undefined ? [] : last.op === "guide" ? roundOf(construction.guides[last.guide]) : last.op === "trace" ? last.shapes.flatMap((i) => arcsOf(construction.shapes[i].outline ?? construction.shapes[i].d)) : last.op === "white" ? arcsOf(construction.shapes[last.shape].white![last.line][0]) : [];
+  const arm = curve.length === 0 ? "" : armOf(construction, curve[curve.length - 1], 'stroke="currentColor" stroke-width=".5"', true, last?.op === "white" ? construction.shapes[last.shape] : undefined);
 
   // The key's room stays once the guides are rubbed out, so the drawing keeps one size from the first step to the finished crest.
   const key = options.guides !== false ? keyOf(construction, options.widthsKey) : null;
@@ -914,13 +993,15 @@ export const stepSvg = (source: Construction, step: number, options: Pick<Animat
             one.op === "centres" || one.op === "guide" || one.op === "mark"
               ? [construction.guides[one.op === "centres" ? one.guides[one.guides.length - 1] : one.guide]].flatMap((guide) => (guide.type === "circle" && guide.width !== undefined ? [guide.width] : []))
               : one.op === "trace" || one.op === "thicken"
-                ? one.shapes.flatMap((i) => (one.op === "thicken" && construction.shapes[i].kind !== "fill" ? [] : arcsOf(construction.shapes[i].d).flatMap((arc) => widthOfArc(key, arc) ?? [])))
-                : [],
+                ? one.shapes.flatMap((i) => (one.op === "thicken" && construction.shapes[i].kind !== "fill" ? [] : arcsOf(construction.shapes[i].outline ?? construction.shapes[i].d).flatMap((arc) => widthOfArc(key, arc) ?? [])))
+                : one.op === "white"
+                  ? arcsOf(construction.shapes[one.shape].white![one.line][0]).flatMap((arc) => widthOfArc(key, arc) ?? [])
+                  : [],
           )
           .pop();
   const rows = key === null || set === undefined || !shown ? "" : `<g ${KEY_LOOK} stroke-width=".8">${rulerOf(key)}${markOf(key, set)}</g>`;
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${key?.box ?? VIEW_BOX}" fill="currentColor" stroke-linecap="round" stroke-linejoin="round">${faint(construction)}${layout}${marks.join("")}${shapes.join("")}${arm}${rows}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${key?.box ?? VIEW_BOX}" fill="currentColor" stroke-linecap="round" stroke-linejoin="round">${faint(construction)}${layout}${marks.join("")}${shapes.join("")}${white.join("")}${arm}${rows}</svg>`;
 };
 
 /** The marks of some `centres` and `mark` steps: a dot at each centre or each point stepped off, and beside it the number of the compass width, each further number at one point a little to the right of the last. */
@@ -999,7 +1080,7 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
   const classOf = (name: string): string => `.${prefix}-${name}`;
   const animate = (name: string, extra = ""): string => `${classOf(name)}{${extra}animation:${prefix}-${name} ${seconds}s linear ${iterations} both}`;
 
-  const body: string[] = [];
+  const drawings: string[][] = construction.shapes.map(() => []);
   const guideBody: string[] = [];
   // A guide is struck at its time, stays, and is rubbed out with the rest.
   const strike = (name: string, at: number, trace: number): void => {
@@ -1032,8 +1113,11 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
   // When each shape is traced, thickened and filled.
   const traced = new Map<number, Timed>();
   const thickened = new Map<number, Timed>();
+  const whiteAt: Timed[][] = [];
+  const turnFill = new Map<number, Timed>();
   construction.steps.forEach((step, i) => {
     const times = plan.at[i];
+    if (step.op === "white") (whiteAt[step.shape] ??= [])[step.line] = times;
     if (step.op === "trace" || step.op === "thicken") {
       // With the pen, each shape has its own part of the step, in order, as long as it is long; without it, they are done together.
       const sum = lengths[i].reduce((a, b) => a + b, 0);
@@ -1053,8 +1137,8 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
     if (step.op === "guide") {
       const name = `g${step.guide}`;
       guideBody.push(`<path class="${prefix}-${name} ${prefix}-g" pathLength="1" d="${construction.guides[step.guide].d}"/>`);
-      strike(name, times.t0, GUIDE_TRACE);
-      arm(roundOf(construction.guides[step.guide]), times.t0, times.t0 + GUIDE_TRACE, ease);
+      strike(name, times.t0, times.t1 - times.t0);
+      arm(roundOf(construction.guides[step.guide]), times.t0, times.t1, ease);
     }
     if (step.op === "centres" || step.op === "mark") {
       const name = `c${i}`;
@@ -1065,39 +1149,39 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
     }
   });
   let placed = 0;
-  // Which shape each piece of the body draws, so that a crest that leaves can move each part as one.
-  const owner: number[] = [];
-  const at: number[] = [];
-  const own = (): void => {
-    while (owner.length < body.length) owner.push(at[at.length - 1] ?? -1);
-  };
   construction.steps.forEach((step, i) => {
-    own();
     if (step.op !== "draw" && step.op !== "turn") return;
     const times = plan.at[i];
     // A turn goes round clockwise, a place at a time: its guides struck, then its shapes inked.
     placesOf(construction, step).forEach((place, k) => {
       const per = times.per ?? 0;
       const from = times.t0 + k * per;
-      for (const index of place.shapes) traced.set(index, { t0: from + per * 0.4, t1: from + per * 0.8 });
+      for (const index of place.shapes) {
+        traced.set(index, { t0: from + per * 0.4, t1: from + per * 0.8 });
+        if (step.op === "turn" && step.outlineOnly !== true) turnFill.set(index, { t0: from + per * 0.8, t1: from + per });
+      }
       if (!showGuides || place.guides.length === 0) return;
       const name = `p${placed++}`;
       guideBody.push(`<g transform="${place.transform}">${place.guides.map((guide) => `<path class="${prefix}-${name} ${prefix}-g" pathLength="1" d="${guide.d}"/>`).join("")}</g>`);
       strike(name, from, per * 0.4);
     });
+    if (step.op === "turn" && step.outlineOnly === true) return;
     for (const index of step.shapes) {
       const shape = construction.shapes[index];
       const name = `s${index}`;
-      own();
-      at.push(index);
+      const body = drawings[index];
       // A shape no step traced is traced as it is drawn; one built at a place is filled as soon as it is traced there.
       const trace = traced.get(index) ?? { t0: times.t0, t1: times.t0 + (times.t1 - times.t0) * 0.6 };
       const thick = thickened.get(index);
       const pen = thick !== undefined && inked.has(index);
-      const fill = step.op === "turn" ? { t0: trace.t1, t1: trace.t1 + (times.per ?? 0) * 0.2 } : { t0: Math.max(times.t0, trace.t1), t1: times.t1 };
+      const fill = turnFill.get(index) ?? { t0: Math.max(times.t0, trace.t1), t1: times.t1 };
       // A browser starts the dashes again at each subpath, so a shape of several (a ring, a square with a hole) is drawn a subpath at a time, each in its share of the time, as the arm goes round it.
-      const pieces = piecesOf(shape.d);
+      const pieces = piecesOf(shape.outline ?? shape.d);
       const share = (span: Timed, piece: { from: number; to: number }): Timed => ({ t0: span.t0 + (span.t1 - span.t0) * piece.from, t1: span.t0 + (span.t1 - span.t0) * piece.to });
+      const ruled = (own: string, span: Timed, heavy = "", weight = ""): void => {
+        rules.push(animate(own, weight));
+        keyframes.push(`@keyframes ${prefix}-${own}{0%{opacity:0;stroke-dashoffset:1}${pct(span.t0)}{opacity:1;stroke-dashoffset:1;${ease}}${pct(span.t1)}{opacity:1;stroke-dashoffset:0}${heavy}${pct(fill.t0)}{opacity:1;${ease}}${pct(fill.t1)},100%{opacity:var(--paper-lines,0);stroke-dashoffset:0}}`);
+      };
       if (shape.kind === "stroke") {
         pieces.forEach((piece, k) => {
           const own = pieces.length === 1 ? name : `${name}-${k}`;
@@ -1123,15 +1207,19 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
           }
         };
         follow(trace);
-        body.push(pathOf(shape, `class="${prefix}-${name} ${prefix}-f" pathLength="1"`));
+        const cut = shape.outline !== undefined;
+        body.push(pathOf(shape, `class="${prefix}-${name} ${prefix}-${cut ? "v" : "f"}" pathLength="1"`));
         // The outline of each subpath as the pen draws it; the shape's own outline takes over, whole, when the last is done.
-        if (several) {
+        if (several || cut) {
           pieces.forEach((piece, k) => {
             const own = `o${index}-${k}`;
             const span = share(trace, piece);
-            body.push(`<path fill="none" class="${prefix}-${own} ${prefix}-o" pathLength="1" d="${piece.d}"/>`);
-            rules.push(animate(own));
-            keyframes.push(`@keyframes ${prefix}-${own}{0%{stroke-opacity:0;stroke-dashoffset:1}${pct(span.t0)}{stroke-opacity:1;stroke-dashoffset:1}${pct(span.t1)}{stroke-opacity:1;stroke-dashoffset:0}${pct(trace.t1)}{stroke-opacity:1;stroke-dashoffset:0}${pct(trace.t1 + 0.001)},100%{stroke-opacity:0;stroke-dashoffset:0}}`);
+            body.push(`<path fill="none" stroke="currentColor" class="${prefix}-${own} ${prefix}-${cut ? "b" : "o"}" pathLength="1" d="${piece.d}"/>`);
+            if (cut) ruled(own, span, heavy, "stroke-width:.5;");
+            else {
+              rules.push(animate(own));
+              keyframes.push(`@keyframes ${prefix}-${own}{0%{stroke-opacity:0;stroke-dashoffset:1}${pct(span.t0)}{stroke-opacity:1;stroke-dashoffset:1}${pct(span.t1)}{stroke-opacity:1;stroke-dashoffset:0}${pct(trace.t1)}{stroke-opacity:1;stroke-dashoffset:0}${pct(trace.t1 + 0.001)},100%{stroke-opacity:0;stroke-dashoffset:0}}`);
+            }
           });
         }
         if (pen) {
@@ -1148,30 +1236,38 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
         const traced = several
           ? `${pct(trace.t0)}{fill-opacity:0;stroke-opacity:0;stroke-dashoffset:1;stroke-width:.5}${pct(trace.t1 - 0.001)}{fill-opacity:0;stroke-opacity:0;stroke-dashoffset:1;stroke-width:.5}`
           : `${pct(trace.t0)}{fill-opacity:0;stroke-opacity:1;stroke-dashoffset:1;stroke-width:.5}`;
-        keyframes.push(
-          `@keyframes ${prefix}-${name}{0%{fill-opacity:0;stroke-opacity:0;stroke-dashoffset:1;stroke-width:.5}${traced}${pct(trace.t1)}{fill-opacity:0;stroke-opacity:1;stroke-dashoffset:0;stroke-width:.5}${heavy}${pct(fill.t0)}{fill-opacity:0;stroke-opacity:1;stroke-dashoffset:0;stroke-width:${weight};${ease}}${pct(fill.t1)}{fill-opacity:1;stroke-opacity:0;stroke-dashoffset:0;stroke-width:${weight}}100%{fill-opacity:1;stroke-opacity:0;stroke-dashoffset:0}}`,
-        );
+        keyframes.push(cut
+          ? `@keyframes ${prefix}-${name}{0%{fill-opacity:0}${pct(trace.t0)}{fill-opacity:0}${pct(trace.t1)}{fill-opacity:0}${pct(fill.t0)}{fill-opacity:0;${ease}}${pct(fill.t1)}{fill-opacity:1}100%{fill-opacity:1}}`
+          : `@keyframes ${prefix}-${name}{0%{fill-opacity:0;stroke-opacity:0;stroke-dashoffset:1;stroke-width:.5}${traced}${pct(trace.t1)}{fill-opacity:0;stroke-opacity:1;stroke-dashoffset:0;stroke-width:.5}${heavy}${pct(fill.t0)}{fill-opacity:0;stroke-opacity:1;stroke-dashoffset:0;stroke-width:${weight};${ease}}${pct(fill.t1)}{fill-opacity:1;stroke-opacity:0;stroke-dashoffset:0;stroke-width:${weight}}100%{fill-opacity:1;stroke-opacity:0;stroke-dashoffset:0}}`);
+        shape.white?.forEach(([d, width], j) => {
+          const span = whiteAt[index]?.[j];
+          if (span === undefined) return;
+          const own = `b${index}-${j}`;
+          const arcs = arcsOf(d);
+          arm(arcs, span.t0, span.t1, "", shape);
+          setFor(arcs, span.t0, span.t1);
+          body.push(whitePath(d, width, ` class="${prefix}-${own} ${prefix}-b" pathLength="1"`));
+          ruled(own, span);
+        });
       }
     }
   });
-  own();
   // The crest leaving: each part (the shapes of one place) in a group of its own, all of them in one group for the shutter.
   // Every group runs one animation from the finished crest to a transform and an opacity the chosen exit sets as variables,
   // so the element can choose another exit each time round without starting anything again.
-  let drawn = `${faint(construction)}${body.join("")}`;
+  let drawn = `${faint(construction)}${drawings.flat().join("")}`;
   const exitCss: string[] = [];
   if (exits) {
     const go = plan.total + EXIT_HOLD;
     const groups = new Map<string, { pieces: string[]; box: number[] }>();
-    body.forEach((piece, n) => {
-      const shape = construction.shapes[owner[n]];
-      const named = shape === undefined ? "" : placeKey(shape);
+    drawings.forEach((pieces, i) => {
+      if (pieces.length === 0) return;
+      const shape = construction.shapes[i];
+      const named = placeKey(shape);
       const group = groups.get(named) ?? { pieces: [], box: [Infinity, Infinity, -Infinity, -Infinity] };
-      group.pieces.push(piece);
-      if (shape !== undefined) {
-        const [, , , box] = measure(shape.d);
-        group.box = [Math.min(group.box[0], box[0]), Math.min(group.box[1], box[1]), Math.max(group.box[2], box[2]), Math.max(group.box[3], box[3])];
-      }
+      group.pieces.push(...pieces);
+      const [, , , box] = measure(shape.d);
+      group.box = [Math.min(group.box[0], box[0]), Math.min(group.box[1], box[1]), Math.max(group.box[2], box[2]), Math.max(group.box[3], box[3])];
       groups.set(named, group);
     });
     const parts = [...groups.values()].map((group, n) => {
@@ -1236,7 +1332,8 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
   // The switches: an option here, or `centres`, `widths` or `fill` set to `off` on the element (or anything else) the drawing is in.
   // With the fill off the crest stays line art: each shape's own outline, never filled.
   const off = (name: string, set: boolean | undefined, style: string): string => `${set === false ? "" : `[${name}=off] `}${classOf(name[0])}{${style}}`;
-  const switches = `${off("centres", options.centres, "display:none")}${off("widths", options.widths, "display:none")}${off("fill", options.fill, "fill:none!important;stroke-opacity:1!important;stroke-width:.6!important")}[compass-arm=off] ${classOf("a")}{display:none}`;
+  const lineArt = options.fill === false ? "" : "[fill=off] ";
+  const switches = `${off("centres", options.centres, "display:none")}${off("widths", options.widths, "display:none")}${off("fill", options.fill, "fill:none!important;stroke-opacity:1!important;stroke-width:.6!important")}${classOf("b")}{opacity:var(--paper-lines,0);stroke-dasharray:1 1}${lineArt}${classOf("b")}{--paper-lines:1}${lineArt}${classOf("v")}{display:none}[compass-arm=off] ${classOf("a")}{display:none}`;
   // Two custom properties hold and seek every animation at once: `--kamon-play:paused` stops them where they are, and
   // `--kamon-at:-3s` puts them three seconds in. The element's pause and scrubber set them; left unset, it plays.
   const held = `[class^="${prefix}-"]{animation-play-state:var(--kamon-play,running);animation-delay:var(--kamon-at,0s)}`;

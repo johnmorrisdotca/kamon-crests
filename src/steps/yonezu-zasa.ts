@@ -4,13 +4,13 @@ import { make } from "../../scripts/construct/make.ts";
 import * as placement from "../../scripts/crests/drawn/yonezu-zasa.ts";
 
 /**
- * How Yonezu bamboo grass (`yonezu-zasa`) is constructed: its 314 layout guides, its 21 shapes and the 414 steps that draw them in order.
+ * How Yonezu bamboo grass (`yonezu-zasa`) is constructed: its 314 layout guides, its 21 shapes and the 479 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/yonezu-zasa";
  *
- * console.log(construction.steps.length); // 414
+ * console.log(construction.steps.length); // 479
  * ```
  */
 const construction: Construction = make({ build: placement["yonezuZasaBuild"] });

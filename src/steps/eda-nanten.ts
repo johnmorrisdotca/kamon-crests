@@ -4,13 +4,13 @@ import { make } from "../../scripts/construct/make.ts";
 import * as placement from "../../scripts/crests/drawn/eda-nanten.ts";
 
 /**
- * How Nandina spray (`eda-nanten`) is constructed: its 245 layout guides, its 52 shapes and the 298 steps that draw them in order.
+ * How Nandina spray (`eda-nanten`) is constructed: its 245 layout guides, its 52 shapes and the 330 steps that draw them in order.
  *
  * @example
  * ```ts no-run
  * import construction from "@johnmorrisdotca/kamon-crests/steps/eda-nanten";
  *
- * console.log(construction.steps.length); // 298
+ * console.log(construction.steps.length); // 330
  * ```
  */
 const construction: Construction = make({ build: placement["edaNantenBuild"] });

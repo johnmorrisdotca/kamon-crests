@@ -227,7 +227,7 @@ describe("composing", () => {
         const lastGuide = Math.max(...made.steps.flatMap((step, i) => (step.op === "guide" || step.op === "mark" || step.op === "centres" ? [i] : [])));
         const firstInk = made.steps.findIndex((step) => step.op === "trace");
         expect(lastGuide, `${id} ${JSON.stringify(combo)}`).toBeLessThan(firstInk);
-        const drawn = made.steps.flatMap((step) => (step.op === "draw" || step.op === "turn" ? step.shapes : [])).sort((a, b) => a - b);
+        const drawn = made.steps.flatMap((step) => (step.op === "draw" || (step.op === "turn" && step.outlineOnly !== true) ? step.shapes : [])).sort((a, b) => a - b);
         expect(drawn).toEqual(made.shapes.map((_, i) => i));
         const svg = animatedSvg(made, { id: "kc-test", speed: 4 });
         expect(svg).toContain("@keyframes");
