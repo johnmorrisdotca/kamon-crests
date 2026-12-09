@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **立ち花桔梗 (`tachi-hana-kikyo`).** Standing balloon flowers from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、立ち花桔梗を描きました。
+
 - **重ね立ち桔梗 (`kasane-tachi-kikyo`).** Layered standing balloon flowers from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、重ね立ち桔梗を描きました。
 
 - **角枠に小花桔梗 (`kaku-kobana-kikyo`).** Small balloon flowers in a stepped frame from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、角枠に小花桔梗を描きました。

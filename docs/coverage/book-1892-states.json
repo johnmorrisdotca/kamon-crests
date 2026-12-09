@@ -6196,7 +6196,10 @@
       "status": "missing"
     },
     "41-R-4-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "tachi-hana-kikyo"
+      ]
     },
     "41-R-4-4": {
       "status": "missing"
@@ -7000,8 +7003,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1006,
-      "missing": 229,
+      "drawn": 1007,
+      "missing": 228,
       "held": 61
     },
     "frames": {
@@ -7223,8 +7226,8 @@
       },
       "41": {
         "cells": 32,
-        "drawn": 19,
-        "missing": 11,
+        "drawn": 20,
+        "missing": 10,
         "held": 2
       },
       "42": {
@@ -7681,8 +7684,8 @@
       },
       "41R": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 5,
+        "drawn": 11,
+        "missing": 4,
         "held": 1
       },
       "41L": {

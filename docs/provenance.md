@@ -2021,6 +2021,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 63 guides, 1 shapes, 96 steps.
 
+## Standing balloon flowers · 立ち花桔梗 (`tachi-hana-kikyo`)
+
+Two open flowers flank a crown of layered petals. Their stamens fan outward and the lower lobes curve into two round feet.
+
+重なる花びらの左右に二輪が開きます。おしべは扇状に広がり、下の葉は曲がって丸い足になります。
+
+Note: Reflect the flowers and their fan-shaped cuts. Keep the thin opening down the upright centre. (花と扇状の切れ込みを左右でそろえます。中心を通る細いあきを残します。)
+
+Measured: The cell shows two open cups and a layered upright centre. Trace the left cup, its leaf, and the curled foot. Reflect the half, maintaining the layer breaks and the white fans.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, right page, fourth row, third column from the right: 立花ききやう (右頁、四段目、右から三列目「立花ききやう」); public domain (保護期間満了); read 2026-12-09.
+
+2 guides, 2 shapes, 7 steps.
+
 ## Sword balloon flower · 剣桔梗 (`ken-kikyo`)
 
 Five broad balloon-flower petals with a short white ray in each. A ruled sword point fills each space between two petals. Circles struck beside each petal leave a narrow white gap along the two sides of a blade.
