@@ -1843,17 +1843,19 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 7 guides, 6 shapes, 19 steps.
 
-## One balloon flower in a circle · 丸に一つ桔梗 (`maru-ni-hitotsu-kikyo`)
+## Balloon flower seen from the side · 横見花桔梗 (`yokomi-hana-kikyo`)
 
-A single side-view flower stands inside a ring. Pointed rear petals rise around a short curl. The two front petals fan from a chalice-shaped base, which curves down to a short foot.
+The side view has wide petals above a calyx and a short bent stem. The fan of stamens stays visible at the upper fold.
 
-輪の中に、横から見た桔梗を一輪立てます。短い巻きのまわりに、先のとがった奥の花びらが立ちます。手前の二枚は杯のような形から広がり、下には短い曲がった足を置きます。
+横から見た花の広い花びらの下に、がくと短く曲がった茎が続きます。上の折れ目には扇状のおしべが見えます。
 
-Measured: The ring spans approximately 306 pixels. Its two ruled boundaries are about 20 pixels apart where they meet the horizontal centre line, or about 0.065 of the span. The package ring is 16.8 on a span of 192. The flower extends about 177 pixels across, and from 44 to 301 vertically. Its swept foot and broad front cup are retained. The fan of dark lines becomes seven short ruled white rays.
+Note: Keep the lean of the stem and the unequal folds of the paired edges. Clear isolated marks on the paper. (茎の傾きと、左右で違う花びらの折れ方を残します。紙の小さな汚れは取り除きました。)
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, right page, first row, fourth column from the right: 丸ニ一ッききやう (右頁、一段目、右から四列目「丸ニ一ッききやう」); public domain (保護期間満了); read 2026-11-26.
+Measured: The side-facing bloom is about 290 pixels across in frame 40 L r3c1. Keep the calyx, curved foot and white cuts at the stamens at their positions in the cell.
 
-64 guides, 4 shapes, 110 steps.
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, left page, third row, first column from the right: よこ見花ききやう (左頁、三段目、右から一列目「よこ見花ききやう」); public domain (保護期間満了); read 2026-12-09.
+
+1 guides, 1 shapes, 6 steps.
 
 ## Bellflower sprig · 桔梗の散る枝 (`kikyo-no-chiru-eda`)
 
@@ -1940,6 +1942,18 @@ The bellflower inside a ring about a tenth of the diameter thick.
 Variant: No cell of its own in the 1892 crest book: frames 40 and 41 have no bellflower in a ring seen from the front: 41 R r1 c4 丸に一ッききやう is one bellflower seen from the side, and 40 R r2 c3 石持ききやう sits in a black disc. Its bellflower is the package's 桔梗 kikyo, whose nearest cell is 土岐ききやう (frame 40, right page, first row, fourth column), set in the package's medium ring (rule 6). Its proportions are not recorded as measured from the book. (1892年の紋帳に、この紋そのものの図はありません。40コマと41コマには、正面から見た桔梗を輪に入れた図がありません。41コマ、右頁、一段目、右から四列目の「丸に一ッききやう」は横から見た桔梗、40コマ、右頁、二段目、右から三列目の「石持ききやう」は黒い丸の中の桔梗です。桔梗はこのパッケージの「桔梗」と同じ形で、紋帳でいちばん近い図は「土岐ききやう」（40コマ、右頁、一段目、右から四列目）です。このパッケージの中輪（ルール6）に入れています。寸法を紋帳から測った記録はありません。)
 
 20 guides, 7 shapes, 54 steps.
+
+## One balloon flower in a circle · 丸に一つ桔梗 (`maru-ni-hitotsu-kikyo`)
+
+A single side-view flower stands inside a ring. Pointed rear petals rise around a short curl. The two front petals fan from a chalice-shaped base, which curves down to a short foot.
+
+輪の中に、横から見た桔梗を一輪立てます。短い巻きのまわりに、先のとがった奥の花びらが立ちます。手前の二枚は杯のような形から広がり、下には短い曲がった足を置きます。
+
+Measured: The ring spans approximately 306 pixels. Its two ruled boundaries are about 20 pixels apart where they meet the horizontal centre line, or about 0.065 of the span. The package ring is 16.8 on a span of 192. The flower extends about 177 pixels across, and from 44 to 301 vertically. Its swept foot and broad front cup are retained. The fan of dark lines becomes seven short ruled white rays.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, right page, first row, fourth column from the right: 丸ニ一ッききやう (右頁、一段目、右から四列目「丸ニ一ッききやう」); public domain (保護期間満了); read 2026-11-26.
+
+64 guides, 4 shapes, 110 steps.
 
 ## Double balloon flower in a circle · 丸に八重桔梗 (`maru-ni-yae-kikyo`)
 
