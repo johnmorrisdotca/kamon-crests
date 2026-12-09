@@ -6319,7 +6319,10 @@
       ]
     },
     "42-R-4-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "myoga-bishi"
+      ]
     },
     "42-R-4-3": {
       "status": "drawn",
@@ -6961,8 +6964,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 993,
-      "missing": 238,
+      "drawn": 994,
+      "missing": 237,
       "held": 65
     },
     "frames": {
@@ -7190,8 +7193,8 @@
       },
       "42": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 6,
+        "drawn": 23,
+        "missing": 5,
         "held": 4
       },
       "43": {
@@ -7654,8 +7657,8 @@
       },
       "42R": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 3,
+        "drawn": 14,
+        "missing": 2,
         "held": 0
       },
       "42L": {

@@ -5284,6 +5284,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 41 guides, 2 shapes, 67 steps.
 
+## Myoga lozenge · 茗荷菱 (`myoga-bishi`)
+
+Two curved sprays spread out to the tips of a lozenge. Their narrow leaves and white veins gather toward the top point.
+
+曲がった茗荷二本が菱の左右の先へ広がります。細い葉と白い葉脈は上の角に集まります。
+
+Note: Reflect the leaves and keep the paired feet below. Straighten the lozenge axis while preserving the tiers of bracts. (左右の葉をそろえ、下の二つの足を残します。菱の軸を整え、葉の重なりは紋帳に従います。)
+
+Measured: The outline of the cell spans about 325 pixels across and 265 along its axis. Reflect the left half on the upright axis and keep each separately printed vein and scale.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, right page, fourth row, second column from the right: 茗荷ひし (右頁、四段目、右から二列目「茗荷ひし」); public domain (保護期間満了); read 2026-12-09.
+
+2 guides, 2 shapes, 7 steps.
+
 ## Embracing myoga in a circle · 丸に抱き茗荷 (`maru-ni-daki-myoga`)
 
 The two buds inside a ring about a tenth of the diameter thick, their backs a narrow white line from it.

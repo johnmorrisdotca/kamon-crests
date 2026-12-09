@@ -7,6 +7,7 @@ import { musubiMitsuMyogaBuild } from "./traced/musubi-mitsu-myoga.ts";
 import { mitsuOiMyogaBuild } from "./traced/mitsu-oi-myoga.ts";
 import { hitotsuMyogaTomoeBuild } from "./traced/hitotsu-myoga-tomoe.ts";
 import { mitsuMyogaKuzushiBuild } from "./traced/mitsu-myoga-kuzushi.ts";
+import { myogaBishiBuild } from "./traced/myoga-bishi.ts";
 import { defineCrest } from "./util.ts";
 
 export const hanadakiMyoga = defineCrest({
@@ -178,4 +179,26 @@ export const mitsuMyogaKuzushi = defineCrest({
   measured: "The cell has groups of pointed scales between the curling inner ends. Use the upright 120° sector at exact thirds and remove the tiny detached print specks.",
   source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "right page, third row, second column from the right: 三ッめうがくづし", ja: "右頁、三段目、右から二列目「三ッめうがくづし」" }, read: "2026-12-09", vectorised: true },
   build: mitsuMyogaKuzushiBuild,
+});
+
+export const myogaBishi = defineCrest({
+  id: "myoga-bishi",
+  name: { en: "Myoga lozenge", ja: "茗荷菱" },
+  reading: "みょうがびし",
+  romaji: "myōga bishi",
+  frame: "none",
+  motifs: [{ motif: "ginger", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["茗荷ひし"],
+  construction: {
+    en: "Two curved sprays spread out to the tips of a lozenge. Their narrow leaves and white veins gather toward the top point.",
+    ja: "曲がった茗荷二本が菱の左右の先へ広がります。細い葉と白い葉脈は上の角に集まります。",
+  },
+  note: {
+    en: "Reflect the leaves and keep the paired feet below. Straighten the lozenge axis while preserving the tiers of bracts.",
+    ja: "左右の葉をそろえ、下の二つの足を残します。菱の軸を整え、葉の重なりは紋帳に従います。",
+  },
+  measured: "The outline of the cell spans about 325 pixels across and 265 along its axis. Reflect the left half on the upright axis and keep each separately printed vein and scale.",
+  source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "right page, fourth row, second column from the right: 茗荷ひし", ja: "右頁、四段目、右から二列目「茗荷ひし」" }, read: "2026-12-09", vectorised: true },
+  build: myogaBishiBuild,
 });
