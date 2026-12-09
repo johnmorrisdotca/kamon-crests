@@ -8,6 +8,7 @@ import { korinTachibanaLeftBuild } from "./traced/korin-tachibana-left.ts";
 import { edaTachibanaBuild } from "./traced/eda-tachibana.ts";
 import { rokkakuTachibanaBuild } from "./traced/rokkaku-tachibana.ts";
 import { uraTachibanaBuild } from "./traced/ura-tachibana.ts";
+import { dakiTachibanaBuild } from "./traced/daki-tachibana.ts";
 import { defineCrest } from "./util.ts";
 
 export const tachibanaKuzushi = defineCrest({
@@ -252,4 +253,26 @@ export const uraTachibana = defineCrest({
   measured: "The printed upper leaves span about 299 pixels, and the unmarked fruit is about 211 pixels wide. Align the two leaf pairs and the foot with the central leaf and leave paper between the lower leaves and the fruit.",
   source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, fourth row, second column from the right: うらたちばな", ja: "左頁、四段目、右から二列目「うらたちばな」" }, read: "2026-12-09", vectorised: true },
   build: uraTachibanaBuild,
+});
+
+export const dakiTachibana = defineCrest({
+  id: "daki-tachibana",
+  name: { en: "Embracing tachibana", ja: "抱き橘" },
+  reading: "だきたちばな",
+  romaji: "daki tachibana",
+  frame: "none",
+  motifs: [{ motif: "tachibana", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["だき立花"],
+  construction: {
+    en: "Two fruits rise between long enclosing leaves. Their stems cross above two cut ends at the foot.",
+    ja: "二つの実が、抱きかかえるような長い葉の間から立ち上がります。茎は切り口の上で交差します。",
+  },
+  note: {
+    en: "Mirror the paired fruits and leaves. Keep the front and back stalks distinct at their crossing.",
+    ja: "実と葉を左右でそろえます。茎が交差するところでは前後を分けて描きます。",
+  },
+  measured: "The paired fruits are about 86 and 91 print pixels wide. Reflect one fruit and its leaf group on the upright axis, keeping the central parted leaf and the separate ends of the crossing stalks.",
+  source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, fourth row, third column from the right: だき立花", ja: "左頁、四段目、右から三列目「だき立花」" }, read: "2026-12-09", vectorised: true },
+  build: dakiTachibanaBuild,
 });
