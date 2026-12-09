@@ -12223,6 +12223,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 7 guides, 3 shapes, 16 steps.
 
+## Three tomoe with children · 子持ち三つ巴 (`komochi-mitsu-domoe`)
+
+Three wide curling heads each cradle a small second comma. The broad parents and their slender children turn together.
+
+広く曲がる三つの頭が、小さな巴を一つずつ抱きます。幅広い親と細い子を一緒に回します。
+
+Note: Build the large and small comma from the upper pair. Set the three pairs 120° apart and keep the small gaps within them. (上の一対から大小の巴を作ります。組を120度ずつ離し、その中の小さな白を残します。)
+
+Measured: The upper pair in frame 11 R r2c3 gives the rounded parent, about 170 pixels wide, and its roughly 96-pixel child. The two outlines are measured separately and the pair turns at exact thirds.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, second row, third column from the right: 子持三ッともゑ (右頁、二段目、右から三列目「子持三ッともゑ」); public domain (保護期間満了); read 2026-12-09.
+
+16 guides, 3 shapes, 36 steps.
+
 ## Right three-comma tomoe · 右三つ巴 (`migi-mitsu-tomoe`)
 
 Divide the outer circle into three equal arcs. Join each round head to the rim with a tangent shoulder. Sweep the inner tail from the next rim point to the head, leaving a pointed paper channel. Repeat the same comma at each third turn.

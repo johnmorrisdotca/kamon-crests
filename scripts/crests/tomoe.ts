@@ -7,6 +7,7 @@ import { READ, SHINSEN_MONCHO } from "./books.ts";
 import { rightThreeTomoe, tomoePlateBuild } from "./drawn/tomoe-plate.ts";
 import { itakuraTomoeUnit, ringedThreeTomoe, tomoeBishiBuild, tomoeRimBuild } from "./drawn/tomoe-rim.ts";
 import { hosoMitsuDomoeBuild } from "./drawn/hoso-mitsu-domoe.ts";
+import { komochiMitsuDomoeBuild } from "./drawn/komochi-mitsu-domoe.ts";
 import { defineCrest, fam } from "./util.ts";
 
 // The outer circle is 100 about the centre, one unit a hundredth of its radius.
@@ -440,4 +441,26 @@ export const hosoMitsuDomoe = defineCrest({
   measured: "The 11-pixel band around the approximately 290-pixel ring sets the 7.5-unit band. The longer upper comma sets the shared profile from its broad head through its taper, with the end broadened slightly to leave no thin sliver.",
   source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, first row, third column from the right: 細三ッともゑ", ja: "右頁、一段目、右から三列目「細三ッともゑ」" }, read: "2026-12-09", measured: true },
   build: hosoMitsuDomoeBuild,
+});
+
+export const komochiMitsuDomoe = defineCrest({
+  id: "komochi-mitsu-domoe",
+  name: { en: "Three tomoe with children", ja: "子持ち三つ巴" },
+  reading: "こもちみつどもえ",
+  romaji: "komochi mitsudomoe",
+  frame: "none",
+  motifs: [{ motif: "tomoe", count: 3, arrangement: "radial", turn: "right" }],
+  families: [],
+  aliases: ["子持三ッともゑ"],
+  construction: {
+    en: "Three wide curling heads each cradle a small second comma. The broad parents and their slender children turn together.",
+    ja: "広く曲がる三つの頭が、小さな巴を一つずつ抱きます。幅広い親と細い子を一緒に回します。",
+  },
+  note: {
+    en: "Build the large and small comma from the upper pair. Set the three pairs 120° apart and keep the small gaps within them.",
+    ja: "上の一対から大小の巴を作ります。組を120度ずつ離し、その中の小さな白を残します。",
+  },
+  measured: "The upper pair in frame 11 R r2c3 gives the rounded parent, about 170 pixels wide, and its roughly 96-pixel child. The two outlines are measured separately and the pair turns at exact thirds.",
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, second row, third column from the right: 子持三ッともゑ", ja: "右頁、二段目、右から三列目「子持三ッともゑ」" }, read: "2026-12-09", measured: true },
+  build: komochiMitsuDomoeBuild,
 });
