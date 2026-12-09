@@ -1119,7 +1119,7 @@
   {"frame": 40, "page": "R", "row": 4, "col": 2, "label": "きく鶴", "name": "菊鶴", "reading": "きくづる", "family": "菊", "labelConfidence": "sure", "ourId": "kiku-zuru"},
   {"frame": 40, "page": "R", "row": 4, "col": 3, "label": "むすびききやう", "name": "結び桔梗", "reading": "むすびききょう", "family": "桔梗", "labelConfidence": "sure", "ourId": "musubi-kikyo"},
   {"frame": 40, "page": "R", "row": 4, "col": 4, "label": "釼ききやう", "name": "剣桔梗", "reading": "けんききょう", "family": "桔梗", "labelConfidence": "sure", "ourId": "ken-kikyo"},
-  {"frame": 40, "page": "L", "row": 1, "col": 1, "label": "桔梗枝丸", "name": "桔梗枝丸", "reading": "ききょうえだまる", "family": "桔梗", "labelConfidence": "sure", "ourId": null},
+  {"frame": 40, "page": "L", "row": 1, "col": 1, "label": "桔梗枝丸", "name": "桔梗枝丸", "reading": "ききょうえだまる", "family": "桔梗", "labelConfidence": "sure", "ourId": "kikyo-eda-maru"},
   {"frame": 40, "page": "L", "row": 1, "col": 2, "label": "やせききやう", "name": "痩せ桔梗", "reading": "やせききょう", "family": "桔梗", "labelConfidence": "sure", "ourId": "yase-kikyo"},
   {"frame": 40, "page": "L", "row": 1, "col": 3, "label": "花ききやう", "name": "花桔梗", "reading": "はなききょう", "family": "桔梗", "labelConfidence": "sure", "ourId": "hana-kikyo"},
   {"frame": 40, "page": "L", "row": 1, "col": 4, "label": "中ワニ割きつかう", "name": "中輪に割り亀甲", "reading": "ちゅうわにわりきっこう", "family": "亀甲", "labelConfidence": "sure", "ourId": "chuwa-ni-wari-kikko"},

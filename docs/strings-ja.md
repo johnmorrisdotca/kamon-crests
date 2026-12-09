@@ -1166,6 +1166,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kikyo` family source | 太田（清和源氏頼光流）、岡田（清和源氏満政流）、斎藤（藤原氏利仁流）、高田（清和源氏頼光流）、山口（藤原氏支流） — 沼田頼輔『日本紋章学』310コマ | Ota (Seiwa Genji, Yorimitsu line) · Okada (Seiwa Genji, Mitsumasa line) · Saito (Fujiwara, Toshihito line) · Takada (Seiwa Genji, Yorimitsu line) · Yamaguchi (Fujiwara branch) — Numata, Japanese Heraldry, frame 310 |
 | `kikyo` family source | 横山（小野氏） — 沼田頼輔『日本紋章学』311コマ | Yokoyama (Ono clan) — Numata, Japanese Heraldry, frame 311 |
 | `kikyo` family source | 大石（宇多源氏佐々木庶流） — 『日本紋章学』（1926年）310コマ | Oishi (Uda Genji, Sasaki junior branch) — Japanese Heraldry (1926), frame 310 |
+| `kikyo-eda-maru` name | 桔梗枝丸 (ききょうえだまる) | Balloon flower branch round |
+| `kikyo-eda-maru` construction | 細い輪の中で、葉と曲がった枝の間に花が一輪開きます。 | One open flower stands among leaves and curved branches within a thin ring. |
+| `kikyo-eda-maru` note | 枝のそれぞれの曲がり方を残し、細い輪の内側を白くあけます。細い曲線と花びらは紋帳に従います。 | Keep the irregular bends of the branches, and leave a paper gap inside the thin ring. The smaller curves and petals follow the cell. |
+| `kikyo-eda-maru` source, place | 左頁、一段目、右から一列目「桔梗枝丸」 | left page, first row, first column from the right: 桔梗枝丸 |
 | `chukage-ura-kikyo` name | 中陰裏桔梗 (ちゅうかげうらききょう) | Outlined reverse bellflower |
 | `chukage-ura-kikyo` construction | 五つのとがった裂片を内外に並べ、花の裏側を囲む帯にします。それぞれの縁はコンパスの弧です。内側には五つの先を持つ小さながくを置き、曲がった茎を右に傾けます。 | Two sets of five pointed lobes form a band around the reverse of the flower. Each edge is a compass arc. A small five-pointed calyx sits inside, with a curved stem leaning to the right. |
 | `chukage-ura-kikyo` source, place | 右頁、三段目、右から四列目「中かげうらききやう」 | right page, third row, fourth column from the right: 中かげうらききやう |

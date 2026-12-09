@@ -431,6 +431,7 @@
   "kikyo": [{"revision":1,"version":"0.1.0","hash":"8570a3664f42e2e5"}],
   "kikyo-bishi": [{"revision":1,"version":"0.29.0","hash":"e7223d5202b7194d"}],
   "kikyo-cho": [{"revision":1,"version":"0.35.0","hash":"e9c0b046f94d9eb1"}],
+  "kikyo-eda-maru": [{"revision":1,"version":"next","hash":"f0c661f556b3ec76"}],
   "kikyo-no-chiru-eda": [{"revision":1,"version":"0.35.0","hash":"e724855ce4119def"}],
   "kimura-hana-ume": [{"revision":1,"version":"1.17.0","hash":"7943da139e8d13f1"}],
   "kinoshita-guruma": [{"revision":1,"version":"0.37.0","hash":"e83f092c6a7b2cef"}],

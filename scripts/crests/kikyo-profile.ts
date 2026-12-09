@@ -1,6 +1,7 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { maruNiHitotsuKikyoBuild } from "./drawn/kikyo-profile.ts";
 import { kikyoNoChiruEdaBuild } from "./drawn/kikyo-no-chiru-eda.ts";
+import { kikyoEdaMaruBuild } from "./traced/kikyo-eda-maru.ts";
 import { defineCrest } from "./util.ts";
 
 export const maruNiHitotsuKikyo = defineCrest({
@@ -53,4 +54,26 @@ export const kikyoNoChiruEda = defineCrest({
   },
   placementBuild: { module: new URL("./drawn/kikyo-no-chiru-eda.ts", import.meta.url), export: "kikyoNoChiruEdaBuild" },
   build: kikyoNoChiruEdaBuild,
+});
+
+export const kikyoEdaMaru = defineCrest({
+  id: "kikyo-eda-maru",
+  name: { en: "Balloon flower branch round", ja: "桔梗枝丸" },
+  reading: "ききょうえだまる",
+  romaji: "kikyō eda maru",
+  frame: "ring-thin",
+  motifs: [{ motif: "bellflower", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["桔梗枝丸"],
+  construction: {
+    en: "One open flower stands among leaves and curved branches within a thin ring.",
+    ja: "細い輪の中で、葉と曲がった枝の間に花が一輪開きます。",
+  },
+  note: {
+    en: "Keep the irregular bends of the branches, and leave a paper gap inside the thin ring. The smaller curves and petals follow the cell.",
+    ja: "枝のそれぞれの曲がり方を残し、細い輪の内側を白くあけます。細い曲線と花びらは紋帳に従います。",
+  },
+  measured: "The printed ring is about 315 pixels across with a narrow band about 9 pixels wide. Use a 5.5-unit band and scale the traced branches to .91 to clear it.",
+  source: { ...SHINSEN_MONCHO, frame: 40, place: { en: "left page, first row, first column from the right: 桔梗枝丸", ja: "左頁、一段目、右から一列目「桔梗枝丸」" }, read: "2026-12-09", vectorised: true },
+  build: kikyoEdaMaruBuild,
 });
