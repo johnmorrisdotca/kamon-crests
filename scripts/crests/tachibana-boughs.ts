@@ -137,8 +137,8 @@ export const mitsuTachibanaKuzushi = defineCrest({
     ja: "三つの実が丸い中心を向きます。外側のとがった葉と内側の細い葉を、実の両側に置きます。",
   },
   note: {
-    en: "Turn the upright fruit and its leaves by 120° each time. Narrow white cuts separate the leaves and fruit.",
-    ja: "上の実と葉を120度ずつ回します。実と葉の境を細く白く抜きます。",
+    en: "Repeat the upright fruit and leaf divisions in exact thirds. Keep the curved seams around the round hub and bring the paired leaf cuts to the outer tips.",
+    ja: "上の実と葉の分かれ目を120度ずつ回します。丸い中心のまわりは曲がった境を残し、葉の切れ込みを外の先まで通します。",
   },
   measured: "The fruit is about 137 pixels across in the upright place, and the round hub is about 43 pixels across. Use a 26-unit hub and three 120° turns. Mirror the upright fruit and its leaves after cleaning the woodblock breaks.",
   source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, first row, second column from the right: 三ッ橘くづし", ja: "左頁、一段目、右から二列目「三ッ橘くづし」" }, read: "2026-12-09", vectorised: true },
