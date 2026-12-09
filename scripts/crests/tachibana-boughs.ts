@@ -7,6 +7,7 @@ import { musubiTachibanaBuild } from "./traced/musubi-tachibana.ts";
 import { korinTachibanaLeftBuild } from "./traced/korin-tachibana-left.ts";
 import { edaTachibanaBuild } from "./traced/eda-tachibana.ts";
 import { rokkakuTachibanaBuild } from "./traced/rokkaku-tachibana.ts";
+import { uraTachibanaBuild } from "./traced/ura-tachibana.ts";
 import { defineCrest } from "./util.ts";
 
 export const tachibanaKuzushi = defineCrest({
@@ -229,4 +230,26 @@ export const rokkakuTachibana = defineCrest({
   measured: "The frame 20 outline has six approximately equal sides and three fruit bodies in alternate corners. Use the package's radius 96 for the hexagon and repeat the upper fruit at 120° and 240°. Leaves and the corner cut follow the upright position.",
   source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, fourth row, first column from the right: 六角たちばな", ja: "左頁、四段目、右から一列目「六角たちばな」" }, read: "2026-12-09", vectorised: true },
   build: rokkakuTachibanaBuild,
+});
+
+export const uraTachibana = defineCrest({
+  id: "ura-tachibana",
+  name: { en: "Reverse tachibana", ja: "裏橘" },
+  reading: "うらたちばな",
+  romaji: "ura tachibana",
+  frame: "none",
+  motifs: [{ motif: "tachibana", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["うらたちばな"],
+  construction: {
+    en: "Five pointed leaves surround the plain back of the fruit. Two short ribs run down to the flared foot beside its central point.",
+    ja: "五枚のとがった葉で実の裏を囲みます。実の下の尖った部分の両側には、広がった足まで短い筋が伸びます。",
+  },
+  note: {
+    en: "Mirror the upper and lower pairs of leaves. Keep the lower leaf tips distinct from the stem and leave the fruit plain.",
+    ja: "上下の葉を一対ずつ左右でそろえます。下の葉先は茎と分け、実の裏に模様は入れません。",
+  },
+  measured: "The printed upper leaves span about 299 pixels, and the unmarked fruit is about 211 pixels wide. Align the two leaf pairs and the foot with the central leaf and leave paper between the lower leaves and the fruit.",
+  source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, fourth row, second column from the right: うらたちばな", ja: "左頁、四段目、右から二列目「うらたちばな」" }, read: "2026-12-09", vectorised: true },
+  build: uraTachibanaBuild,
 });
