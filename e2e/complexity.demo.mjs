@@ -1,7 +1,7 @@
 // The Complexity tab: every crest ranked by what there is to draw, with its counts under it.
 import { expect, test } from "@playwright/test";
 
-import { settleCard } from "./card-ready.mjs";
+import { settleDraw, showTab } from "./card-ready.mjs";
 
 const scores = (page) => page.getByTestId("grid").locator(".tile:not(.redrawing) .counts").evaluateAll((lines) => lines.map((line) => Number(/\d+/.exec(line.textContent)[0])));
 
@@ -69,13 +69,15 @@ test("opens a ranked crest's card and draws it", async ({ page }) => {
   await page.getByTestId("tile-mikazuki").click();
   await expect(page.getByTestId("detail")).toBeVisible();
   await expect(page.getByTestId("stats").locator(".fact").filter({ has: page.getByText("Circles", { exact: true }) }).locator("dd")).toHaveText("2");
+  await showTab(page, "Draw");
+  await page.getByTestId("draw").click();
   await expect(page.getByTestId("caption")).toContainText(/Step \d+ of \d+/);
   await expect(page.getByTestId("caption")).toHaveText("Finished", { timeout: 20000 });
 });
 
 test("shows a crest still being redrawn finished, with a note and nothing to play", async ({ page }) => {
   await page.goto("/?open=fuji-no-maru", { waitUntil: "domcontentloaded" });
-  await settleCard(page);
+  await settleDraw(page);
   await expect(page.getByTestId("detail")).toBeVisible();
   await expect(page.getByTestId("caption")).toHaveText("Being redrawn as a compass construction");
   await expect(page.getByTestId("stats")).toHaveText("Counts: being redrawn");
@@ -87,7 +89,7 @@ test("shows a crest still being redrawn finished, with a note and nothing to pla
   expect(await crest.locator("svg").evaluate((svg) => svg.getAnimations({ subtree: true }).length)).toBe(0);
   // A crest that has its construction keeps its player.
   await page.goto("/?open=katabami", { waitUntil: "domcontentloaded" });
-  await settleCard(page);
+  await settleDraw(page);
   await expect(page.getByTestId("player")).toBeVisible();
   await expect(page.getByTestId("stats")).toContainText("Circles");
 });

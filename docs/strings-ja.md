@@ -4850,8 +4850,6 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | demo `pageSamurai` | 武将 | Samurai |
 | demo `pageHelp` | 協力する | Contribute |
 | demo `pageBuild` | 組み立て | Build |
-| demo `menu` | メニュー | Menu |
-| demo `menu_language` | 言語 | Language |
 | demo `bld_title` | 自分だけの家紋をつくる | Build your own crest |
 | demo `bld_blurb` | このパッケージが描いた図柄を組み合わせて、家紋をつくります。枠、図柄、数、配置、向きを選ぶと、ほかの家紋と同じように、作図の様子がひとりでに描かれます。 | Compose a crest from the package's own drawings: a frame, a motif, how many of it, and how they are set out. It draws itself the way every crest here does. |
 | demo `bld_picture` | つくった家紋 | The crest you built |

@@ -3,6 +3,7 @@
 // tiles and the panel are <kamon-crest> elements, the facts are /manifest's, the search is /search's, the parts are /parts'.
 // The page's words are set as text, never as HTML.
 import "./dist/element-define.js";
+import "./kazoku-ui/detail-view/define.js";
 import { crestConstruction, crestSteps } from "./dist/load.js";
 import { MANIFEST, manifest, motifFamily, variantsOf } from "./dist/manifest.js";
 import { ARRANGEMENTS, FRAMES, MOTIFS, TURNS, countName, term } from "./dist/parts.js";
@@ -119,8 +120,8 @@ const remember = (push = false) => {
     query.set("lang", language.lang);
   }
   shortlist.writeUrl(query);
-  if (push) history.pushState(null, "", url);
-  else history.replaceState(null, "", url);
+  if (push) history.pushState({ kcDepth: (history.state?.kcDepth ?? 0) + 1 }, "", url);
+  else history.replaceState(history.state, "", url);
 };
 
 const make = (tag, props = {}, ...kids) => {
@@ -579,8 +580,8 @@ try {
 } catch {
   // A private window: the switches start on.
 }
-// The widths key (a ruler, the width the compass is set to marked on it) goes to the right of the drawing where the card has room (a desk or the whole window), and below it otherwise.
-const keyPlace = () => (matchMedia("(min-width: 900px)").matches && ($("detail").hasAttribute("data-full") || view === "s") ? "on" : "below");
+// The widths key (a ruler, the width the compass is set to marked on it) goes below the drawing.
+const keyPlace = () => "below";
 // The drawing's box is as big as it will be with the widths key from the first moment, not a plain square until the first step is drawn,
 // so that nothing under or beside it jumps when the card opens. The element sets the same numbers itself once it draws.
 const reserveBox = (element) => {
@@ -604,24 +605,6 @@ const setSwitches = () => {
 };
 // The steps the card counts and captions are the crest's, with every place built in full when that is on.
 const seen = () => (isOn("full-build") ? fullBuilt(detail.view ?? detail.construction) : (detail.view ?? detail.construction));
-// The drawing's size on the card (small, medium or large), kept for the session like the switches; the whole window is not kept.
-// It starts as large as the card's column allows at a desk, and small on a phone.
-let view = matchMedia("(max-width: 700px)").matches ? "s" : "l";
-try {
-  view = pick(sessionStorage.getItem("kamon-view"), ["s", "m", "l"], view);
-} catch {
-  // A private window: the drawing starts at its first size.
-}
-const setView = () => {
-  $("detail").dataset.view = view;
-  for (const node of document.querySelectorAll("#view button")) node.setAttribute("aria-pressed", String(node.dataset.value === view));
-  setSwitches();
-};
-const setFull = (on) => {
-  $("detail").toggleAttribute("data-full", on);
-  $("full").setAttribute("aria-pressed", String(on));
-  setSwitches();
-};
 // The finished crest as the switches have it: line art when the fill is off, the crest's own outlines.
 // The finished crest as an SVG string. A colour of the ink and a background (a square of the paper behind it) are written into the file only when given.
 const crestElement = () => $("detail-crest");
@@ -729,6 +712,19 @@ const watch = () => {
   timer = setInterval(tick, 120);
 };
 
+// A crest opens finished and clean, as it would be inked; Play draws that same crest from its first step.
+const showFinished = async () => {
+  const element = crestElement();
+  const n = seen().steps.length;
+  if (detail.part !== null) await pickPart(detail.part);
+  await element.step(Infinity);
+  clearInterval(timer);
+  $("scrub").max = String(n);
+  $("scrub").value = String(n);
+  $("caption").textContent = say(redrawn() ? "redrawing_note" : "done");
+  $("caption").dataset.step = String(n);
+};
+
 const playDetail = async () => {
   const element = crestElement();
   if (detail.part !== null) await pickPart(detail.part);
@@ -768,7 +764,10 @@ const paintSimilar = async (record, focus) => {
   const request = ++similarRequest;
   const list = $("similar-list");
   const status = $("similar-status");
-  if (focus) $("similar-title").focus();
+  if (focus) {
+    $("detail").tab = "similar";
+    $("similar-title").focus();
+  }
   for (const button of $("similar-modes").querySelectorAll("button")) button.setAttribute("aria-pressed", String(button.dataset.mode === similarBy));
   status.textContent = list.childElementCount === 0 ? say("similar_loading") : "";
   const live = () => request === similarRequest && state.open === record.id && $("detail").open;
@@ -792,8 +791,6 @@ const paintSimilar = async (record, focus) => {
       });
       return make("li", {}, link);
     }));
-    list.scrollLeft = 0;
-    syncStrip("similar");
   } catch {
     if (!live()) return;
     list.replaceChildren();
@@ -801,7 +798,15 @@ const paintSimilar = async (record, focus) => {
   }
 };
 
-const fillDetail = async (id, { play = true, similar = false, push = false, focus = false } = {}) => {
+// The crest before and after this one: in the list the reader came from (the grid as it is filtered), else in its own family's row of variants.
+const neighbours = (id) => {
+  const listed = ($("grid").dataset.ids ?? "").split(",").filter(Boolean);
+  const order = listed.includes(id) ? listed : variantsOf(id).map((one) => one.id);
+  const at = order.indexOf(id);
+
+  return [order[at - 1] ?? null, order[at + 1] ?? null];
+};
+const fillDetail = async (id, { play = false, similar = false, push = false, focus = false } = {}) => {
   const record = manifest(id);
   if (record === null) return;
   id = record.id;
@@ -824,11 +829,16 @@ const fillDetail = async (id, { play = true, similar = false, push = false, focu
   $("detail-shortlist").disabled = false;
   paintShortlist(record.id);
   setSwitches();
-  $("detail-title").textContent = nameOf(record);
-  $("detail-other").textContent = ja() ? `${record.name.en} · ${record.name.reading} · ${record.name.romaji}` : `${record.name.ja} · ${record.name.reading} · ${record.name.romaji}`;
+  // The Japanese name with its reading over it (the reading over the whole name, as the data holds no parts), and its romaji on a line of its own. Under the Japanese title the English name is the line above the romaji.
+  const ruby = (name) => make("ruby", {}, name.ja, make("rt", { textContent: name.reading }));
+  $("detail-title").replaceChildren(...(ja() ? [ruby(record.name)] : [record.name.en]));
+  $("detail-title").lang = ja() ? "ja" : "en";
+  $("detail-other").replaceChildren(...(ja() ? [make("span", { lang: "en", textContent: record.name.en })] : [make("span", { lang: "ja" }, ruby(record.name))]), make("br"), make("span", { className: "detail-romaji", textContent: `${record.name.romaji} · ${say("no_label", { n: record.no })}` }));
+  $("detail-badge").hidden = record.origin !== "variant";
+  $("detail-badge").textContent = say("origin_variant_mark");
   // Its catalogue number and its family, and the family's crests as a row of small tiles in the books' order, this one marked: a tap shows another without closing the card.
   const family = motifFamily(record.family);
-  $("detail-family").textContent = `${say("no_label", { n: record.no })} · ${ja() ? `${family.ja}（${family.reading}）· ${family.en}` : `${family.en} · ${family.ja}（${family.reading}）`}`;
+  $("detail-family").textContent = ja() ? `${family.ja}（${family.reading}）· ${family.en}` : `${family.en} · ${family.ja}（${family.reading}）`;
   $("detail-origin").hidden = record.origin !== "variant";
   $("detail-origin").textContent = `${say("origin_variant_mark")}: ${say("origin_variant_about")}`;
   const book = BOOK_LINKS[id] ?? [];
@@ -847,8 +857,13 @@ const fillDetail = async (id, { play = true, similar = false, push = false, focu
     const [before, after] = say("contributed_by").split("{name}");
     $("detail-by").replaceChildren(before ?? "", make("a", { href: `https://github.com/${encodeURIComponent(by.github)}`, textContent: by.name, rel: "noopener" }), after ?? "");
   }
+  const [before, after] = neighbours(id);
+  $("detail").toggleAttribute("has-prev", before !== null);
+  $("detail").toggleAttribute("has-next", after !== null);
   const kin = variantsOf(id);
-  $("variants-block").hidden = kin.length < 2;
+  $("variants-block").toggleAttribute("data-off", kin.length < 2);
+  $("variants-block").dataset.label = `${WORDS.en.variants} · ${kin.length}`;
+  $("variants-block").dataset.labelJa = `${WORDS.ja.variants} · ${kin.length}`;
   $("variants-count").textContent = say("crests_with", { n: kin.length });
   $("variants-name").textContent = say("variants_hint");
   // The full name of the tile pointed at or focused, on its own line under the row, so that it covers nothing.
@@ -863,18 +878,16 @@ const fillDetail = async (id, { play = true, similar = false, push = false, focu
       const picture = document.createElement("kamon-crest");
       for (const [name, value] of [["crest", one.id], ["size", "52"], ["loading", "eager"], ["label", nameOf(one)]]) picture.setAttribute(name, value);
       tile.append(make("span", { className: "pic" }, picture), make("span", { className: "name", textContent: nameOf(one) }));
-      tile.addEventListener("click", () => void (one.id === detail.id ? null : fillDetail(one.id)));
+      tile.addEventListener("click", () => void (one.id === detail.id ? null : fillDetail(one.id, { push: true })));
       for (const type of ["pointerenter", "focus"]) tile.addEventListener(type, showName(one));
       for (const type of ["pointerleave", "blur"]) tile.addEventListener(type, showName(null));
 
       return tile;
     }),
   );
-  const current = $("variants").querySelector('[aria-current="true"]');
-  $("variants").scrollLeft = current === null ? 0 : current.offsetLeft - ($("variants").clientWidth - current.offsetWidth) / 2;
-  syncStrip();
   // The facts as labelled values, each one whole on its line: the complexity and its grade, the counts, the symmetry.
   const facts = [[say("complexity"), `${record.stats.meter}${ja() ? "・" : " · "}${termName(GRADES[record.stats.grade - 1])}`], ...[...COUNTS, "symmetry"].map((key) => [say(`stat_${key}`), statValue(record.stats, key)])];
+  $("detail-facts").textContent = record.redrawing === true ? say("redrawing_counts") : [termName(GRADES[record.stats.grade - 1]), `${say("stat_steps")} ${record.stats.steps}`, `${say("stat_symmetry")} ${statValue(record.stats, "symmetry")}`].join(ja() ? "・" : " · ");
   $("stats").replaceChildren(record.redrawing === true ? make("p", { textContent: say("redrawing_counts") }) : make("dl", {}, ...facts.map(([label, value]) => make("div", { className: "fact" }, make("dt", { textContent: label }), make("dd", { textContent: value })))));
   $("detail").toggleAttribute("data-redrawing", record.redrawing === true);
   const element = crestElement();
@@ -929,29 +942,21 @@ const fillDetail = async (id, { play = true, similar = false, push = false, focu
   const named = wanted === null ? undefined : chips.find((node) => node.dataset.kind === `part_${wanted}` || node.dataset.key === wanted);
   if (named !== undefined) await pickPart(named.dataset.key);
   else if (play) await playDetail();
+  else await showFinished();
 };
 
-// The row of variants scrolls sideways; its two arrows move it a screen at a time, and show only when there is more to see.
-const STRIPS = { variants: "variants", similar: "similar-list" };
-// Called with no name (or as an event handler) for the variants.
-const syncStrip = (which) => {
-  const name = typeof which === "string" ? which : "variants";
-  const strip = $(STRIPS[name]);
-  const end = strip.scrollWidth - strip.clientWidth;
-  if (name === "variants") $(`${name}-nav`).hidden = end <= 1;
-  $(`${name}-back`).disabled = strip.scrollLeft <= 1;
-  $(`${name}-on`).disabled = strip.scrollLeft >= end - 1;
-};
-const moveStrip = (way, name = "variants") => {
-  const strip = $(STRIPS[name]);
-  strip.scrollBy({ left: way * Math.max(strip.clientWidth * 0.8, 96), behavior: reduced.matches ? "auto" : "smooth" });
-};
-
+// Opening a crest from a list starts on About; a crest reached from another one (a variant, a similar crest, ← →) keeps the tab the reader is on.
+// A crest opened from a list adds a history entry, so that Back, and Close, return to the list; a direct link has none to go back to.
+let fromList = false;
 const openCrest = async (id, options) => {
   stopPreview();
   const dialog = $("detail");
-  if (!dialog.open) dialog.showModal();
-  await fillDetail(id, options);
+  if (!dialog.open) {
+    fromList = options === undefined;
+    dialog.tab = options?.similar === true ? "similar" : urlPart !== null ? "draw" : "about";
+    dialog.open = true;
+  }
+  await fillDetail(id, options ?? { push: true });
 };
 
 const openFromTab = (event, id) => {
@@ -1042,7 +1047,7 @@ const init = () => {
     $("detail-shortlist-status").textContent = say(!changed ? "shortlist_limit" : shortlist.has(id) ? "shortlist_added" : "shortlist_removed");
   });
   $("detail-view-shortlist").addEventListener("click", () => {
-    $("detail").close();
+    $("detail").open = false;
     state.open = null;
     showTab("shortlist");
   });
@@ -1072,10 +1077,21 @@ const init = () => {
     event.preventDefault();
     showTab(TABS[next]);
   });
-  $("detail").addEventListener("close", () => {
-    if ($("detail").open) return;
+  // The window closes by itself unless it was opened from a list: then Close goes back through the history this visit added (and Back does the same), so the list is where it was.
+  const added = () => history.state?.kcDepth ?? 0;
+  $("detail").addEventListener("kazoku-detailclose", (event) => {
+    if (event.detail.reason === "key" && detail.part !== null) {
+      event.preventDefault();
+      void pickPart(detail.part);
+    } else if (fromList && added() > 0) {
+      event.preventDefault();
+      history.go(-added());
+    }
+  });
+  $("detail").addEventListener("kazoku-detailchange", (event) => {
+    if (event.detail.open) return;
     clearInterval(timer);
-    setFull(false);
+    fromList = false;
     state.open = null;
     state.similar = false;
     remember();
@@ -1092,18 +1108,14 @@ const init = () => {
     const similar = manifest(params.get("similar") ?? "");
     const record = similar ?? manifest(params.get("open") ?? "");
     urlPart = similar === null ? params.get("part") : null;
-    if (record === null) $("detail").close();
+    if (record === null) $("detail").open = false;
     else void openCrest(record.id, { play: false, similar: similar !== null, focus: true });
   });
+  $("detail").addEventListener("kazoku-detailstep", (event) => {
+    const next = neighbours(detail.id)[event.detail.step < 0 ? 0 : 1];
+    if (next !== null) void fillDetail(next, { push: true });
+  });
   $("draw").addEventListener("click", () => void playDetail());
-  $("variants").addEventListener("scroll", syncStrip, { passive: true });
-  new ResizeObserver(syncStrip).observe($("variants"));
-  $("variants-back").addEventListener("click", () => moveStrip(-1));
-  $("variants-on").addEventListener("click", () => moveStrip(1));
-  $("similar-list").addEventListener("scroll", () => syncStrip("similar"), { passive: true });
-  new ResizeObserver(() => syncStrip("similar")).observe($("similar-list"));
-  $("similar-back").addEventListener("click", () => moveStrip(-1, "similar"));
-  $("similar-on").addEventListener("click", () => moveStrip(1, "similar"));
   $("draw-part").addEventListener("click", async () => {
     await crestElement().step(-1);
     await crestElement().play();
@@ -1111,29 +1123,9 @@ const init = () => {
   $("more-part").addEventListener("click", (event) => {
     event.preventDefault();
     const filter = filterOf(pressed().dataset);
-    $("detail").close();
+    $("detail").open = false;
     showWith(filter);
   });
-  // Esc leaves the whole window, then shows the whole crest again, before it closes the panel.
-  $("detail").addEventListener("cancel", (event) => {
-    if (!$("detail").hasAttribute("data-full") && detail.part === null) return;
-    event.preventDefault();
-    if ($("detail").hasAttribute("data-full")) setFull(false);
-    else void pickPart(detail.part);
-  });
-  setView();
-  for (const node of document.querySelectorAll("#view button")) {
-    node.addEventListener("click", () => {
-      view = node.dataset.value;
-      try {
-        sessionStorage.setItem("kamon-view", view);
-      } catch {
-        // Not kept, then.
-      }
-      setView();
-    });
-  }
-  $("full").addEventListener("click", () => setFull(!$("detail").hasAttribute("data-full")));
   crestElement().addEventListener("kamon-end", () => {
     clearInterval(timer);
     $("caption").textContent = say(redrawn() ? "redrawing_note" : "done");
@@ -1206,7 +1198,7 @@ const init = () => {
     if (document.querySelector(`#parts-row [data-key="${CSS.escape(key)}"]`) !== null) void pickPart(key);
   });
   crestElement().addEventListener("kamon-play", () => dim(null));
-  // The keyboard drives the player while the card is open: Space plays or pauses, the arrows step back and forward, Home
+  // The keyboard drives the player while the card is open: Space plays or pauses, Home
   // draws from the start and End shows the finished crest. Keys meant for a focused button, field or the scrubber stay theirs.
   document.addEventListener("keydown", (event) => {
     if (event.altKey || event.ctrlKey || event.metaKey || !$("detail").open) return;
@@ -1215,11 +1207,8 @@ const init = () => {
     if (focused?.closest("input, select, textarea, [contenteditable], #similar-section")) return;
     if (event.key === " " && focused?.closest("button, a")) return;
     const n = (detail.view ?? detail.construction)?.steps.length ?? 0;
-    const at = crestElement().at;
     const act = {
       " ": () => $("play-pause").click(),
-      ArrowLeft: () => void crestElement().step(Math.max(0, (at < 0 || at >= n ? n : at) - 1)),
-      ArrowRight: () => void crestElement().step(Math.min(n - 1, at + 1)),
       Home: () => void playDetail(),
       End: () => void crestElement().step(n - 1),
     }[event.key];
@@ -1314,6 +1303,6 @@ const init = () => {
     card?.scrollIntoView({ block: "nearest" });
     card?.focus({ preventScroll: true });
   }
-  if (state.open !== null && manifest(state.open) !== null) void openCrest(state.open, { play: !state.similar, similar: state.similar, focus: state.similar });
+  if (state.open !== null && manifest(state.open) !== null) void openCrest(state.open, { similar: state.similar, focus: state.similar });
 };
 init();

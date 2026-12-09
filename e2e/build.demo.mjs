@@ -6,7 +6,7 @@ import fs from "node:fs";
 import { expect, test } from "@playwright/test";
 
 import { WORDS } from "../demo/words.js";
-import { FAMILY_WORDS } from "../scripts/family-template.mjs";
+import { FAMILY_WORDS } from "@johnmorrisdotca/kazoku-ui/family-template";
 import { settleCard } from "./card-ready.mjs";
 
 const open = async (page, query = "") => {
@@ -44,11 +44,12 @@ test("draws the crest again only when the crest changes, never when only browsin
   // Every step tab, every kind of motif, the language and back: the picture is not touched.
   for (const name of ["motif", "count", "arrangement", "turn", "frame", "motif"]) await tab(page, name).click();
   for (const kind of ["plant", "animal", "object", "shape", "sky", "plant"]) await page.locator(`#bld-chips [data-value="${kind}"]`).click();
-  await page.getByTestId("menu-button").click();
-  await page.getByRole("button", { name: "日本語" }).click();
+  await page.locator("header kazoku-menu.fam-menu button.opener").click();
+  await page.locator('header kazoku-language-picker button[data-v="ja"]').click();
   await expect(page.getByTestId("bld-name")).toHaveText(japanese);
-  await page.getByRole("button", { name: "English" }).click();
+  await page.locator('header kazoku-language-picker button[data-v="en"]').click();
   await expect(page.getByTestId("bld-name")).toHaveText(english);
+  await page.keyboard.press("Escape");
   expect(await drawn()).toBe(before);
   await expect(pic.locator("svg")).toHaveAttribute("data-same", "yes");
   // Choosing what is already chosen changes nothing either; choosing another motif draws the new crest once.
