@@ -1183,7 +1183,7 @@
   {"frame": 42, "page": "R", "row": 4, "col": 2, "label": "茗荷ひし", "name": "茗荷菱", "reading": "みょうがびし", "family": "茗荷", "labelConfidence": "sure", "ourId": null},
   {"frame": 42, "page": "R", "row": 4, "col": 3, "label": "だきめうが", "name": "抱き茗荷", "reading": "だきみょうが", "family": "茗荷", "labelConfidence": "sure", "ourId": "daki-myoga"},
   {"frame": 42, "page": "R", "row": 4, "col": 4, "label": "三ッよせめうが", "name": "三つ寄せ茗荷", "reading": "みつよせみょうが", "family": "茗荷", "labelConfidence": "sure", "ourId": null},
-  {"frame": 42, "page": "L", "row": 1, "col": 1, "label": "いながきめうが", "name": "稲垣茗荷", "reading": "いながきみょうが", "family": "茗荷", "labelConfidence": "sure", "ourId": null},
+  {"frame": 42, "page": "L", "row": 1, "col": 1, "label": "いながきめうが", "name": "稲垣茗荷", "reading": "いながきみょうが", "family": "茗荷", "labelConfidence": "sure", "ourId": "inagaki-myoga"},
   {"frame": 42, "page": "L", "row": 1, "col": 2, "label": "七ッじやの目", "name": "七つ蛇の目", "reading": "ななつじゃのめ", "family": "蛇の目", "labelConfidence": "sure", "ourId": "nanatsu-janome"},
   {"frame": 42, "page": "L", "row": 1, "col": 3, "label": "丸ニ十の字", "name": "丸に十の字", "reading": "まるにじゅうのじ", "family": "十字", "labelConfidence": "sure", "ourId": "maru-ni-ju-no-ji"},
   {"frame": 42, "page": "L", "row": 1, "col": 4, "label": "しゆろびし", "name": "棕櫚菱", "reading": "しゅろびし", "family": "棕櫚", "labelConfidence": "sure", "ourId": null},
