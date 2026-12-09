@@ -6292,7 +6292,10 @@
       ]
     },
     "42-R-3-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "chigai-myoga"
+      ]
     },
     "42-R-4-1": {
       "status": "drawn",
@@ -6943,8 +6946,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 987,
-      "missing": 244,
+      "drawn": 988,
+      "missing": 243,
       "held": 65
     },
     "frames": {
@@ -7172,8 +7175,8 @@
       },
       "42": {
         "cells": 32,
-        "drawn": 16,
-        "missing": 12,
+        "drawn": 17,
+        "missing": 11,
         "held": 4
       },
       "43": {
@@ -7636,8 +7639,8 @@
       },
       "42R": {
         "cells": 16,
-        "drawn": 7,
-        "missing": 9,
+        "drawn": 8,
+        "missing": 8,
         "held": 0
       },
       "42L": {

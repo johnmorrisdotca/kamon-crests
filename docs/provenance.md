@@ -5296,6 +5296,20 @@ Variant: No cell of its own in the 1892 crest book: the book's だきめうが (
 
 65 guides, 3 shapes, 101 steps.
 
+## Crossed myoga · 違い茗荷 (`chigai-myoga`)
+
+The shoots cross beneath the fan of pointed scales. The front shoot keeps the uninterrupted curve and the rear shoot resumes below the cut.
+
+とがった葉が扇状に広がる下で、茗荷が交わります。手前は曲がった茎がつながり、奥の茎は白い切れ目の下に続きます。
+
+Note: The two curled feet and their overlap follow the cell. Small woodblock flecks are cleared. (二つの曲がった足と重なりは紋帳に従います。版の小さな汚れを取り除きました。)
+
+Measured: The print is approximately 300 pixels across its spreading crown and 225 pixels from the upper bract to the lowest foot. The separately outlined ends and the crossing remain in their printed positions.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, right page, third row, fourth column from the right: 違ひめうが (右頁、三段目、右から四列目「違ひめうが」); public domain (保護期間満了); read 2026-12-09.
+
+1 guides, 1 shapes, 6 steps.
+
 ## Inagaki myoga · 稲垣茗荷 (`inagaki-myoga`)
 
 Two flowering myoga shoots face each other within a thin circle. Each has a curved foot and a crown of three flowers on forked stems.
