@@ -6,6 +6,7 @@ import { myogaTomoeBuild } from "./traced/myoga-tomoe.ts";
 import { musubiMitsuMyogaBuild } from "./traced/musubi-mitsu-myoga.ts";
 import { mitsuOiMyogaBuild } from "./traced/mitsu-oi-myoga.ts";
 import { hitotsuMyogaTomoeBuild } from "./traced/hitotsu-myoga-tomoe.ts";
+import { mitsuMyogaKuzushiBuild } from "./traced/mitsu-myoga-kuzushi.ts";
 import { defineCrest } from "./util.ts";
 
 export const hanadakiMyoga = defineCrest({
@@ -155,4 +156,26 @@ export const hitotsuMyogaTomoe = defineCrest({
   measured: "The print gives a roughly 320-pixel round outline where a broad curled foot ends below the centre. The scale contours and the narrow opening are cleaned directly from this cell.",
   source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "right page, second row, fourth column from the right: 一ッめうがともゑ", ja: "右頁、二段目、右から四列目「一ッめうがともゑ」" }, read: "2026-12-09", vectorised: true },
   build: hitotsuMyogaTomoeBuild,
+});
+
+export const mitsuMyogaKuzushi = defineCrest({
+  id: "mitsu-myoga-kuzushi",
+  name: { en: "Three stylized myoga", ja: "三つ茗荷崩し" },
+  reading: "みつみょうがくずし",
+  romaji: "mitsu myōga kuzushi",
+  frame: "none",
+  motifs: [{ motif: "ginger", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッめうがくづし"],
+  construction: {
+    en: "Short round hooks curl into an open centre, with rows of pointed bracts behind. The three groups turn at equal angles.",
+    ja: "短い丸い先を巻いて、あいた中心を囲みます。後ろにはとがった葉が列を作り、三組を同じ角度で回します。",
+  },
+  note: {
+    en: "The white centre follows the rounded hooks. Equal thirds take the place of the slightly uneven printed arrangement.",
+    ja: "丸い先の形に沿って中心を白く残します。紋帳で少しずれた三組を120度ずつにそろえました。",
+  },
+  measured: "The cell has groups of pointed scales between the curling inner ends. Use the upright 120° sector at exact thirds and remove the tiny detached print specks.",
+  source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "right page, third row, second column from the right: 三ッめうがくづし", ja: "右頁、三段目、右から二列目「三ッめうがくづし」" }, read: "2026-12-09", vectorised: true },
+  build: mitsuMyogaKuzushiBuild,
 });

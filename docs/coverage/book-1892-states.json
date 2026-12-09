@@ -6295,7 +6295,10 @@
       ]
     },
     "42-R-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-myoga-kuzushi"
+      ]
     },
     "42-R-3-3": {
       "status": "drawn",
@@ -6958,8 +6961,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 992,
-      "missing": 239,
+      "drawn": 993,
+      "missing": 238,
       "held": 65
     },
     "frames": {
@@ -7187,8 +7190,8 @@
       },
       "42": {
         "cells": 32,
-        "drawn": 21,
-        "missing": 7,
+        "drawn": 22,
+        "missing": 6,
         "held": 4
       },
       "43": {
@@ -7651,8 +7654,8 @@
       },
       "42R": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 4,
+        "drawn": 13,
+        "missing": 3,
         "held": 0
       },
       "42L": {
