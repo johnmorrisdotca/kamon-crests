@@ -297,7 +297,7 @@
 | 26 | `maru-ni-tachibana` | 丸に橘 | Tachibana orange in a circle | tachibana | frame | ring-medium | tachibana ×1 | 2510 |
 | 419 | `itowa-ni-tachibana` | 糸輪に橘 | Tachibana in a thin ring | tachibana | arrangement | ring-thread | tachibana ×1 | 2811 |
 | 1122 | `daki-tachibana` | 抱き橘 | Embracing tachibana | tachibana | arrangement | none | tachibana ×2 | 2316 |
-| 1117 | `musubi-tachibana` | 結び橘 | Knotted tachibana | tachibana | arrangement | none | tachibana ×2 | 2272 |
+| 1117 | `musubi-tachibana` | 結び橘 | Knotted tachibana | tachibana | arrangement | none | tachibana ×2 | 2543 |
 | 1035 | `hikone-tachibana` | 彦根橘 | Hikone tachibana | tachibana | house | ring-medium | tachibana ×1 | 2980 |
 | 440 | `muko-cha-no-mi` | 向こう茶の実 | Front-facing tea fruit | cha-no-mi | base | none | tea-fruit ×1 | 1552 |
 | 441 | `hitotsu-cha-no-mi` | 一つ茶の実 | One tea fruit | cha-no-mi | form | none | tea-fruit ×1 | 2283 |

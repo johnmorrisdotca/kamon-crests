@@ -3679,13 +3679,13 @@ Two fruits face each other across a small angular knot. Long bowed leaves extend
 
 二つの実が、小さな角張った結び目を挟んで向かい合います。茎から長い弧を描く葉が伸び、両側で細くなります。
 
-Note: Place the lower portion at a half-turn from the upper one. Keep the opening beside the tie and the narrow cuts between the leaves. (上の半分を180度回して下に置きます。結び目の両脇と葉の間を白く残します。)
+Note: Turn the two halves by 180° and join their crossing. Keep the small diamond openings and the white seams between the boughs. (上下を180度でそろえ、結び目の交差をつなげます。小さな菱形のあきと枝の間の白を残します。)
 
 Measured: The upper and lower fruit bodies are about 134 and 141 print pixels wide, excluding their leaves and the tie. Use the upper profile for both, at 180° apart. The paired bowed leaves and the small crossing follow the same cell.
 
 Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, second row, first column from the right: むすびたちばな (左頁、二段目、右から一列目「むすびたちばな」); public domain (保護期間満了); read 2026-12-09.
 
-3 guides, 2 shapes, 10 steps.
+3 guides, 6 shapes, 10 steps.
 
 ## Hikone tachibana · 彦根橘 (`hikone-tachibana`)
 

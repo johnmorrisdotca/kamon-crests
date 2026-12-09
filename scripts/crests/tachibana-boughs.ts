@@ -159,8 +159,8 @@ export const musubiTachibana = defineCrest({
     ja: "二つの実が、小さな角張った結び目を挟んで向かい合います。茎から長い弧を描く葉が伸び、両側で細くなります。",
   },
   note: {
-    en: "Place the lower portion at a half-turn from the upper one. Keep the opening beside the tie and the narrow cuts between the leaves.",
-    ja: "上の半分を180度回して下に置きます。結び目の両脇と葉の間を白く残します。",
+    en: "Turn the two halves by 180° and join their crossing. Keep the small diamond openings and the white seams between the boughs.",
+    ja: "上下を180度でそろえ、結び目の交差をつなげます。小さな菱形のあきと枝の間の白を残します。",
   },
   measured: "The upper and lower fruit bodies are about 134 and 141 print pixels wide, excluding their leaves and the tie. Use the upper profile for both, at 180° apart. The paired bowed leaves and the small crossing follow the same cell.",
   source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, second row, first column from the right: むすびたちばな", ja: "左頁、二段目、右から一列目「むすびたちばな」" }, read: "2026-12-09", vectorised: true },
