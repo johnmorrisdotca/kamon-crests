@@ -181,7 +181,7 @@
   {"frame": 11, "page": "R", "row": 1, "col": 4, "label": "たち□ともゑ", "name": null, "reading": null, "family": "巴", "labelConfidence": "unsure", "ourId": null},
   {"frame": 11, "page": "R", "row": 2, "col": 1, "label": "左一ッ巴", "name": "左一つ巴", "reading": "ひだりひとつともえ", "family": "巴", "labelConfidence": "sure", "ourId": "hidari-hitotsu-tomoe"},
   {"frame": 11, "page": "R", "row": 2, "col": 2, "label": "丸に三ッともゑ", "name": "丸に左三つ巴", "reading": "まるにひだりみつともえ", "family": "巴", "labelConfidence": "sure", "ourId": "maru-ni-hidari-mitsu-tomoe"},
-  {"frame": 11, "page": "R", "row": 2, "col": 3, "label": "子持三ッともゑ", "name": "子持ち三つ巴", "reading": "こもちみつどもえ", "family": "巴", "labelConfidence": "sure", "ourId": null},
+  {"frame": 11, "page": "R", "row": 2, "col": 3, "label": "子持三ッともゑ", "name": "子持ち三つ巴", "reading": "こもちみつどもえ", "family": "巴", "labelConfidence": "sure", "ourId": "komochi-mitsu-domoe"},
   {"frame": 11, "page": "R", "row": 2, "col": 4, "label": "中巴びし", "name": "中巴菱", "reading": "ちゅうともえびし", "family": "巴", "labelConfidence": "sure", "ourId": "chu-tomoe-bishi"},
   {"frame": 11, "page": "R", "row": 3, "col": 1, "label": "左り二ッともゑ", "name": "左二つ巴", "reading": "ひだりふたつともえ", "family": "巴", "labelConfidence": "sure", "ourId": "hidari-futatsu-tomoe"},
   {"frame": 11, "page": "R", "row": 3, "col": 2, "label": "右三ッともゑ", "name": "右三つ巴", "reading": "みぎみつともえ", "family": "巴", "labelConfidence": "sure", "ourId": "hidari-mitsu-tomoe"},
