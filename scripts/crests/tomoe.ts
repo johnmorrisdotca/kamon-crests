@@ -9,6 +9,7 @@ import { itakuraTomoeUnit, ringedThreeTomoe, tomoeBishiBuild, tomoeRimBuild } fr
 import { hosoMitsuDomoeBuild } from "./drawn/hoso-mitsu-domoe.ts";
 import { komochiMitsuDomoeBuild } from "./drawn/komochi-mitsu-domoe.ts";
 import { kumiTomoeBuild } from "./drawn/kumi-tomoe.ts";
+import { hanareMitsuDomoeBuild } from "./drawn/hanare-mitsu-domoe.ts";
 import { defineCrest, fam } from "./util.ts";
 
 // The outer circle is 100 about the centre, one unit a hundredth of its radius.
@@ -486,4 +487,26 @@ export const kumiTomoe = defineCrest({
   measured: "The upper band and its head give a 55-unit band centreline radius, an 8-unit band width, and a position 32 units up. Widen the overlap cuts by 1.5 units and repeat at 120° intervals.",
   source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, fourth row, third column from the right: 組ともゑ", ja: "右頁、四段目、右から三列目「組ともゑ」" }, read: "2026-12-09", measured: true },
   build: kumiTomoeBuild,
+});
+
+export const hanareMitsuDomoe = defineCrest({
+  id: "hanare-mitsu-domoe",
+  name: { en: "Three separated round tomoe", ja: "離れ三つ巴" },
+  reading: "はなれみつどもえ",
+  romaji: "hanare mitsudomoe",
+  frame: "none",
+  motifs: [{ motif: "tomoe", count: 3, arrangement: "radial", turn: "right" }],
+  families: [],
+  aliases: ["たち□ともゑ"],
+  construction: {
+    en: "Three round lobes stand in a triangle. Each circle has a curled paper cut that opens at its edge.",
+    ja: "丸い巴を三角に並べます。一つずつ、縁から巻いた白い切れ込みを入れます。",
+  },
+  note: {
+    en: "The working name describes the three separate tomoe, and the printed name is partly unread. Repeat the round unit by equal thirds.",
+    ja: "名は三つ離れた巴を表した仮のもので、紋帳の名には読めない字が残ります。一つの丸を120度ずつ回します。",
+  },
+  measured: "The three printed discs measure roughly 140–145 pixels across. Use circles of radius 44 on a radius of 51.5, and take the open white curl from the upper printed disc.",
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, first row, fourth column from the right: たち□ともゑ", ja: "右頁、一段目、右から四列目「たち□ともゑ」" }, read: "2026-12-09", measured: true },
+  build: hanareMitsuDomoeBuild,
 });
