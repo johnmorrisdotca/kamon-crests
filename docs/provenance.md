@@ -1865,6 +1865,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 26 guides, 3 shapes, 50 steps.
 
+## Three gathered balloon flower backs · 三つ寄せ元見桔梗 (`mitsu-yose-kikyo-profile`)
+
+Three flowers gather round curled calyxes. The pointed petal tips and the seams between the groups turn together.
+
+巻いたがくのまわりに三つの桔梗が寄ります。とがった花びらと、組の境を一緒に回します。
+
+Note: Read もと見 as a view of the flower from the base. Turn the upper group through exact thirds. (もと見は花の付け根から見た形と読みました。上の一組を120度ずつ回します。)
+
+Measured: The print shows three gathered profiles with white separations and curved calyx edges. The upper sector establishes the shared profile and is turned at 120° and 240°.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, left page, second row, first column from the right: 三ッよせもと見ききやう (左頁、二段目、右から一列目「三ッよせもと見ききやう」); public domain (保護期間満了); read 2026-12-09.
+
+4 guides, 3 shapes, 13 steps.
+
 ## Six knotted balloon flowers · 六つ結び桔梗 (`mutsu-musubi-kikyo`)
 
 Three pointed bands cross in turn, with six ends arranged around the centre. Each band is ruled between two pairs of parallel sides and two angled ends. At the crossings, narrow white gaps separate the band above from the band below. The open centre has six points.

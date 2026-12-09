@@ -1197,6 +1197,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-kumiawase-kikyo` name | 三つ組合せ桔梗 (みつくみあわせききょう) | Three balloon flowers joined together |
 | `mitsu-kumiawase-kikyo` construction | 三つの桔梗の芯を正三角形の頂点に置きます。それぞれの芯から外へ細い花びらを三枚ずつ伸ばし、となり合う二つの芯の間にレンズ形の花びらを一枚ずつ渡します。すべての花びらに、定規で引いた白い筋を入れます。 | Three bellflower centres stand at the corners of an equilateral triangle. Three narrow petals open out from each centre. Each pair of flowers shares one lens petal between its centres. A ruled white vein runs along every petal. |
 | `mitsu-kumiawase-kikyo` source, place | 右頁、三段目、右から三列目「三ッ組合ききやう」 | right page, third row, third column from the right: 三ッ組合ききやう |
+| `mitsu-yose-kikyo-profile` name | 三つ寄せ元見桔梗 (みつよせもとみききょう) | Three gathered balloon flower backs |
+| `mitsu-yose-kikyo-profile` construction | 巻いたがくのまわりに三つの桔梗が寄ります。とがった花びらと、組の境を一緒に回します。 | Three flowers gather round curled calyxes. The pointed petal tips and the seams between the groups turn together. |
+| `mitsu-yose-kikyo-profile` note | もと見は花の付け根から見た形と読みました。上の一組を120度ずつ回します。 | Read もと見 as a view of the flower from the base. Turn the upper group through exact thirds. |
+| `mitsu-yose-kikyo-profile` source, place | 左頁、二段目、右から一列目「三ッよせもと見ききやう」 | left page, second row, first column from the right: 三ッよせもと見ききやう |
 | `mutsu-musubi-kikyo` name | 六つ結び桔梗 (むつむすびききょう) | Six knotted balloon flowers |
 | `mutsu-musubi-kikyo` construction | 先のとがった帯を三本交互にくぐらせ、六つの先を中心のまわりに並べます。各帯は、二組の平行な直線と両端の斜めの直線で囲みます。交わりでは、上と下の帯を細い白いすき間で分けます。中央の空きは六つの先を持ちます。 | Three pointed bands cross in turn, with six ends arranged around the centre. Each band is ruled between two pairs of parallel sides and two angled ends. At the crossings, narrow white gaps separate the band above from the band below. The open centre has six points. |
 | `mutsu-musubi-kikyo` source, place | 左頁、四段目、右から四列目「六ッ結びききやう」 | left page, fourth row, fourth column from the right: 六ッ結びききやう |
