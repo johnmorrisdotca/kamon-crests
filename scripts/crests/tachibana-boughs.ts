@@ -5,6 +5,7 @@ import { hanaTachibanaBuild } from "./traced/hana-tachibana.ts";
 import { mitsuTachibanaKuzushiBuild } from "./traced/mitsu-tachibana-kuzushi.ts";
 import { musubiTachibanaBuild } from "./traced/musubi-tachibana.ts";
 import { korinTachibanaLeftBuild } from "./traced/korin-tachibana-left.ts";
+import { edaTachibanaBuild } from "./traced/eda-tachibana.ts";
 import { defineCrest } from "./util.ts";
 
 export const tachibanaKuzushi = defineCrest({
@@ -183,4 +184,26 @@ export const korinTachibanaLeft = defineCrest({
   measured: "The dark left-page print gives a fruit about 152 pixels wide with three marks, an upright leaf and two unequal lower leaves. Keep the leaves' different bends, the upright stem and the crossed foot. Fill the fruit, leave the three marks white and smooth the ragged edges.",
   source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, second row, second column from the right: 光林橘", ja: "左頁、二段目、右から二列目「光林橘」" }, read: "2026-12-09", vectorised: true },
   build: korinTachibanaLeftBuild,
+});
+
+export const edaTachibana = defineCrest({
+  id: "eda-tachibana",
+  name: { en: "Tachibana branch", ja: "枝橘" },
+  reading: "えだたちばな",
+  romaji: "eda tachibana",
+  frame: "none",
+  motifs: [{ motif: "tachibana", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["枝立花"],
+  construction: {
+    en: "A bent branch divides beside a single tilted fruit. The long leaves keep their white folds and the lowest leaf folds over itself.",
+    ja: "曲がった枝が、傾いた実の脇で分かれます。長い葉の白い折り目と、いちばん下の葉の折り返しを残します。",
+  },
+  note: {
+    en: "Keep the unequal forks and the slant of the fruit. The white cuts follow the printed folds.",
+    ja: "枝の分かれ方と実の傾きを残します。白い切れ込みは紋帳の折り目に沿います。",
+  },
+  measured: "The cell places the orange about halfway up its roughly 285-pixel outline and sets the upper forks and the lower folded leaf at different angles. Smooth the ink edges at the forks and retain the separate fruit cuts and folded leaf.",
+  source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, second row, third column from the right: 枝立花", ja: "左頁、二段目、右から三列目「枝立花」" }, read: "2026-12-09", vectorised: true },
+  build: edaTachibanaBuild,
 });

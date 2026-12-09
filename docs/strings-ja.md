@@ -1700,6 +1700,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `tachibana` family source | 石井（源氏、系統不明）、大野（藤原氏支流）、岡本（橘氏）、小野（小野氏）、木村（藤原氏秀郷流）、久保（藤原氏支流）、山崎（橘氏） — 沼田頼輔『日本紋章学』328コマ | Ishii (Genji, line not recorded) · Ono (Fujiwara branch) · Okamoto (Tachibana clan) · Ono (Ono clan) · Kimura (Fujiwara, Hidesato line) · Kubo (Fujiwara branch) · Yamazaki (Tachibana clan) — Numata, Japanese Heraldry, frame 328 |
 | `tachibana` family source | 浜田（清和源氏） — 『日本紋章学』（1926年）327コマ | Hamada (Seiwa Genji) — Japanese Heraldry (1926), frame 327 |
 | `tachibana` family source | 富田 — 『日本紋章学』（1926年）328コマ | Tomita — Japanese Heraldry (1926), frame 328 |
+| `eda-tachibana` name | 枝橘 (えだたちばな) | Tachibana branch |
+| `eda-tachibana` construction | 曲がった枝が、傾いた実の脇で分かれます。長い葉の白い折り目と、いちばん下の葉の折り返しを残します。 | A bent branch divides beside a single tilted fruit. The long leaves keep their white folds and the lowest leaf folds over itself. |
+| `eda-tachibana` note | 枝の分かれ方と実の傾きを残します。白い切れ込みは紋帳の折り目に沿います。 | Keep the unequal forks and the slant of the fruit. The white cuts follow the printed folds. |
+| `eda-tachibana` source, place | 左頁、二段目、右から三列目「枝立花」 | left page, second row, third column from the right: 枝立花 |
 | `hana-tachibana` name | 花橘 (はなたちばな) | Flowering tachibana |
 | `hana-tachibana` construction | つぼみが六つずつ付いた二本の枝が、三枚のとがった葉を背にした実の上へ弧を描きます。実には房の切れ込みを入れ、下の三つの印でがくを表します。 | Two sprays bearing six buds each arch over a fruit with three pointed leaves behind it. Open cuts in the fruit mark the segments and three marks near its foot form the calyx. |
 | `hana-tachibana` note | 実の中心線で、つぼみの枝と左右の葉をそろえます。枝の内側と外側で、つぼみの高さが違うところは残します。 | Mirror the paired buds and leaves on the fruit's axis. Keep the stagger between the inside and outside buds. |
