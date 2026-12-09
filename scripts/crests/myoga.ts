@@ -4,6 +4,7 @@ import { inagakiMyogaBuild } from "./traced/inagaki-myoga.ts";
 import { chigaiMyogaBuild } from "./traced/chigai-myoga.ts";
 import { myogaTomoeBuild } from "./traced/myoga-tomoe.ts";
 import { musubiMitsuMyogaBuild } from "./traced/musubi-mitsu-myoga.ts";
+import { mitsuOiMyogaBuild } from "./traced/mitsu-oi-myoga.ts";
 import { defineCrest } from "./util.ts";
 
 export const hanadakiMyoga = defineCrest({
@@ -109,4 +110,26 @@ export const musubiMitsuMyoga = defineCrest({
   measured: "The lower repeat reaches about 145 print pixels from the central opening. The upright group is made of two curled branches with white veins and a fringed crown. The shapes from the lower sector repeat at 120° intervals.",
   source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "right page, first row, fourth column from the right: むすび三ッめうが", ja: "右頁、一段目、右から四列目「むすび三ッめうが」" }, read: "2026-12-09", vectorised: true },
   build: musubiMitsuMyogaBuild,
+});
+
+export const mitsuOiMyoga = defineCrest({
+  id: "mitsu-oi-myoga",
+  name: { en: "Three chasing myoga", ja: "三つ追い茗荷" },
+  reading: "みつおいみょうが",
+  romaji: "mitsu oi myōga",
+  frame: "none",
+  motifs: [{ motif: "ginger", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッおひめうが"],
+  construction: {
+    en: "Three long ginger shoots run round a triangular opening. The broad curled end of each faces the narrow tail of the next.",
+    ja: "細長い茗荷が三角のあきを囲んで三つ回ります。幅広く曲がった先が、次の細い先に向き合います。",
+  },
+  note: {
+    en: "Keep the pointed scales and the opening from the print. The shoots turn by exact thirds.",
+    ja: "とがった葉と中央のあきは紋帳に従います。三本を120度ずつ回します。",
+  },
+  measured: "The print's shoots are about 225–245 pixels long at their widest reach. Keep one row of overlapping pointed scales and its rounded leading end, repeating the 120° sector around the centre.",
+  source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "right page, second row, third column from the right: 三ッおひめうが", ja: "右頁、二段目、右から三列目「三ッおひめうが」" }, read: "2026-12-09", vectorised: true },
+  build: mitsuOiMyogaBuild,
 });

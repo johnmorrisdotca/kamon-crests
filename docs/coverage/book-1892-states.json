@@ -6277,7 +6277,10 @@
       "status": "missing"
     },
     "42-R-2-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-oi-myoga"
+      ]
     },
     "42-R-2-4": {
       "status": "missing"
@@ -6952,8 +6955,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 990,
-      "missing": 241,
+      "drawn": 991,
+      "missing": 240,
       "held": 65
     },
     "frames": {
@@ -7181,8 +7184,8 @@
       },
       "42": {
         "cells": 32,
-        "drawn": 19,
-        "missing": 9,
+        "drawn": 20,
+        "missing": 8,
         "held": 4
       },
       "43": {
@@ -7645,8 +7648,8 @@
       },
       "42R": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 6,
+        "drawn": 11,
+        "missing": 5,
         "held": 0
       },
       "42L": {

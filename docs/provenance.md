@@ -5310,6 +5310,20 @@ Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest boo
 
 1 guides, 1 shapes, 6 steps.
 
+## Three chasing myoga · 三つ追い茗荷 (`mitsu-oi-myoga`)
+
+Three long ginger shoots run round a triangular opening. The broad curled end of each faces the narrow tail of the next.
+
+細長い茗荷が三角のあきを囲んで三つ回ります。幅広く曲がった先が、次の細い先に向き合います。
+
+Note: Keep the pointed scales and the opening from the print. The shoots turn by exact thirds. (とがった葉と中央のあきは紋帳に従います。三本を120度ずつ回します。)
+
+Measured: The print's shoots are about 225–245 pixels long at their widest reach. Keep one row of overlapping pointed scales and its rounded leading end, repeating the 120° sector around the centre.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, right page, second row, third column from the right: 三ッおひめうが (右頁、二段目、右から三列目「三ッおひめうが」); public domain (保護期間満了); read 2026-12-09.
+
+4 guides, 3 shapes, 13 steps.
+
 ## Knotted three myoga · 結び三つ茗荷 (`musubi-mitsu-myoga`)
 
 Three broad curling shoots turn toward a small open middle. Smaller pointed scales crowd between and behind them.
