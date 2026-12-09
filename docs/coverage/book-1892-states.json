@@ -6416,7 +6416,10 @@
       "status": "held"
     },
     "43-R-2-2": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "sandan-matsukawa-bishi"
+      ]
     },
     "43-R-2-3": {
       "status": "drawn",
@@ -6940,9 +6943,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 985,
+      "drawn": 986,
       "missing": 245,
-      "held": 66
+      "held": 65
     },
     "frames": {
       "5": {
@@ -7175,9 +7178,9 @@
       },
       "43": {
         "cells": 32,
-        "drawn": 28,
+        "drawn": 29,
         "missing": 2,
-        "held": 2
+        "held": 1
       },
       "44": {
         "cells": 32,
@@ -7645,9 +7648,9 @@
       },
       "43R": {
         "cells": 16,
-        "drawn": 12,
+        "drawn": 13,
         "missing": 2,
-        "held": 2
+        "held": 1
       },
       "43L": {
         "cells": 16,
