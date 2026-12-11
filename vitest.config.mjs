@@ -9,7 +9,7 @@ export default defineConfig({
     coverage: {
       provider: "v8",
       include: ["src/**/*.ts", "demo/**/*.js", "scripts/**/*.{mjs,ts}"],
-      exclude: ["src/**/*.test.ts", "**/*.d.ts", "src/{crests,steps,data}/**", "scripts/fixtures/**", "scripts/test-helpers.ts"],
+      exclude: ["**/*.test.*", "**/*.d.ts", "src/{crests,steps,data}/**", "scripts/fixtures/**", "scripts/test-helpers.ts"],
       reporter: ["text-summary", "json-summary", "html"],
     },
   },

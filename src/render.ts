@@ -500,8 +500,8 @@ const keyOf = (construction: Construction, where: AnimateOptions["widthsKey"]): 
     if (row !== null) last[row] = [r, half];
     labels.set(width, row);
   }
-  // Below the crest, the bar is centred under it exactly.
-  if (!upright) return { box: "0 0 200 226", x: (200 - longest) / 2, y: 207, upright, radii, at, longest, broken, labels };
+  // Centre the bar below the crest with room for the bold number above it.
+  if (!upright) return { box: "0 0 200 226", x: (200 - longest) / 2, y: 208, upright, radii, at, longest, broken, labels };
   // Beside it, the bar stands just right of the crest's square, from a dot near the foot, with room left of it for the bold
   // number and right of it for two columns of the scale's; the box is as tall as the crest, or as the bar where that is longer.
   const digits = Math.max(...[...radii.keys()].map((width) => String(width).length));
