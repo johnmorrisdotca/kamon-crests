@@ -3028,6 +3028,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `teasobi-uchiwa` name | 手遊び団扇 (てあそびうちわ) | Hand-play round fan |
 | `teasobi-uchiwa` construction | まっすぐな骨のある丸い団扇に、くびれた柄と垂らした紐を付けます。二つの紐の端にそれぞれ小さな房を置きます。 | A round fan with ruled slats has a shaped handle and hanging cords. A small tassel ends each of the two cord paths. |
 | `teasobi-uchiwa` source, place | 右頁、二段目、右から三列目「手あそびうちは」 | right page, second row, third column from the right: 手あそびうちは |
+| `tsuru-uchiwa` name | 蔓団扇 (つるうちわ) | Round fan with a leafy vine |
+| `tsuru-uchiwa` construction | 丸い地紙の下に、先を丸めたまっすぐな柄をつなぎます。とがった柄の付け根に沿って、端から端まで白い筋を一本通します。左の二股から蔓が伸び、形の違う二枚の葉につながります。葉は曲がった黒い葉脈で分かれます。地紙と柄は柄の軸で左右対称にそろえ、葉と蔓の位置はそれぞれ紋帳のとおりに残します。 | A rounded paper face joins an upright handle with a rounded foot. One white line follows the pointed socket from edge to edge. A vine forks from the left and runs to two differently shaped leaves, divided by the dark curves of their veins. The paper and handle are made symmetric about the handle axis, and the leaves and stem keep their separate positions from the print. |
+| `tsuru-uchiwa` note | 紋帳では「うちは」と書かれています。地紙には二枚の葉のついた蔓があり、骨のある団扇とは別の図柄です。 | The book calls this fan simply うちは. Its paper carries a two-leaf vine, distinct from the package's ribbed round fan. |
+| `tsuru-uchiwa` source, place | 右頁、三段目、右から二列目「うちは」 | right page, third row, second column from the right: うちは |
 | `hosowa-ni-nihon-uchiwa` name | 細輪に二本団扇 (ほそわににほんうちわ) | Two round fans in a thin ring |
 | `hosowa-ni-nihon-uchiwa` construction | 細輪の中に同じ形の唐団扇を二本並べます。それぞれの団扇には、まっすぐな柄と、中央がくびれた地紙があり、柄の両側に二つの巻きと四本の短い骨を入れます。 | Two matching Chinese round fans stand side by side in a thin ring. Each has a straight handle, paper that narrows at its waist, two curls and four short ribs on either side. |
 | `hosowa-ni-nihon-uchiwa` source, place | 右頁、一段目、右から一列目「細ワニ二本うちは」 | right page, first row, first column from the right: 細ワニ二本うちは |

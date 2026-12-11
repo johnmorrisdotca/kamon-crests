@@ -664,7 +664,7 @@
   {"frame": 26, "page": "R", "row": 2, "col": 3, "label": "手あそびうちは", "name": "手遊び団扇", "reading": "てあそびうちわ", "family": "団扇", "labelConfidence": "sure", "ourId": "teasobi-uchiwa"},
   {"frame": 26, "page": "R", "row": 2, "col": 4, "label": "のし丸", "name": "熨斗の丸", "reading": "のしのまる", "family": "熨斗", "labelConfidence": "sure", "ourId": "noshi-no-maru"},
   {"frame": 26, "page": "R", "row": 3, "col": 1, "label": "一ッ唐うちは", "name": "一つ唐団扇", "reading": "ひとつからうちわ", "family": "団扇", "labelConfidence": "sure", "ourId": "hitotsu-kara-uchiwa"},
-  {"frame": 26, "page": "R", "row": 3, "col": 2, "label": "うちは", "name": "団扇", "reading": "うちわ", "family": "団扇", "labelConfidence": "sure", "ourId": null},
+  {"frame": 26, "page": "R", "row": 3, "col": 2, "label": "うちは", "name": "団扇", "reading": "うちわ", "family": "団扇", "labelConfidence": "sure", "ourId": "tsuru-uchiwa"},
   {"frame": 26, "page": "R", "row": 3, "col": 3, "label": "たばねのし", "name": "束ね熨斗", "reading": "たばねのし", "family": "熨斗", "labelConfidence": "sure", "ourId": "tabane-noshi"},
   {"frame": 26, "page": "R", "row": 3, "col": 4, "label": "かざりのし", "name": "飾り熨斗", "reading": "かざりのし", "family": "熨斗", "labelConfidence": "sure", "ourId": null},
   {"frame": 26, "page": "R", "row": 4, "col": 1, "label": "ぐんばいうちは", "name": "軍配団扇", "reading": "ぐんばいうちわ", "family": "軍配", "labelConfidence": "sure", "ourId": "gunbai-uchiwa"},
