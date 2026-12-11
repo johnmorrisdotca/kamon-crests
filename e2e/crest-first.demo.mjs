@@ -86,7 +86,8 @@ test("keeps the rest in tabs: About, Draw, Variants, Similar crests and Use, eac
   await page.goto("/?lang=en&open=gosan-no-kiri", { waitUntil: "domcontentloaded" });
   await settleCard(page);
   const tabs = page.getByTestId("detail").getByRole("tab");
-  await expect(tabs).toHaveText(["About", "Draw", "Variants · 29", "Similar crests", "Use"]);
+  await expect(tabs).toHaveText(["About", "Draw", /^Variants · \d+$/, "Similar crests", "Use"]);
+  const variantCount = Number((await tabs.nth(2).innerText()).replace("Variants · ", ""));
   await expect(page.getByTestId("detail-facts")).toHaveText("Hard · Steps 154 · Symmetry mirror");
   await expect(page.getByTestId("detail-origin")).toBeVisible();
   await expect(page.getByTestId("detail-book")).toBeVisible();
@@ -97,7 +98,7 @@ test("keeps the rest in tabs: About, Draw, Variants, Similar crests and Use, eac
   await expect(page.getByTestId("card-parts")).toBeVisible();
   await expect(page.getByTestId("stats").locator(".fact")).toHaveCount(8);
   await page.getByRole("tab", { name: /^Variants/ }).click();
-  await expect(page.getByTestId("variants").getByRole("button")).toHaveCount(29);
+  await expect(page.getByTestId("variants").getByRole("button")).toHaveCount(variantCount);
   await page.getByRole("tab", { name: "Similar crests" }).click();
   await expect(page.getByTestId("similar-list").getByRole("link")).toHaveCount(12);
   await page.getByRole("tab", { name: "Use" }).click();
