@@ -1,6 +1,6 @@
 # The catalogue
 
-1112 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1113 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -32,6 +32,7 @@
 | 1039 | `chigai-icho` | 違い銀杏 | Crossed ginkgo leaves | icho | arrangement | none | ginkgo ×2 | 3390 |
 | 731 | `icho-zuru` | 銀杏鶴 | Ginkgo crane | icho | combination | none | ginkgo ×1, crane ×1 | 1669 |
 | 741 | `chigai-ine` | 違い稲 | Crossed rice stalks | ine | base | none | rice ×2 | 12293 |
+| 1115 | `ine-no-maru` | 稲の丸 | Rice circle | ine | arrangement | none | rice ×1 | 4292 |
 | 6 | `ume-bachi` | 梅鉢 | Plum bowl | ume | base | none | plum ×5 | 729 |
 | 1086 | `goyo-ume` | 五用梅 | Five-panel plum blossom | ume | form | none | plum ×5 | 5587 |
 | 345 | `kage-neji-ume` | 陰捻じ梅 | Outlined twisting plum blossom | ume | form | none | plum ×5 | 5940 |

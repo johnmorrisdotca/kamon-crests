@@ -353,6 +353,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 179 guides, 9 shapes, 254 steps.
 
+## Rice circle · 稲の丸 (`ine-no-maru`)
+
+One tied bundle of rice curves into a circle. Four ears follow the curve at different heights, and two pointed blades curl into the open middle. Five cut ends fan out below the three bands of the binding, which crosses in front of the stalks.
+
+一束の稲を結び、輪の形に曲げます。四本の穂はそれぞれ違う位置で弧に沿い、とがった葉二枚は中央の空いたところへ巻き込みます。茎の上を通る結び目には三本の帯があり、その下で五本の切り口が扇のように広がります。
+
+Note: The outline, the four ears, the curve of each stalk and the cuts below the binding come from the cell 一ッい稲の丸, scaled to the package’s 200-unit field. Keep the unequal ears and the open centre. Give every grain the profile of one grain from the upper ear, with its length and direction read at its own place in the print. Leave clean paper between the cut ends and the binding bands, and close the broken edge of the outer blade. (「一ッい稲の丸」の図から外形、四本の穂、それぞれの茎の曲線、結び目の下の切り口を取り、200単位の画面に収めました。穂の大きさの違いと、中央の広い空きを残しました。粒の形は上の穂の一粒にそろえ、長さと向きは図のそれぞれの位置から読み取りました。切り口や結び目の帯の間に白を残し、外側の葉の途切れたふちをつなぎました。)
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 5, left page, first row, second column from the right: 一ッい稲の丸 (左頁、一段目、右から二列目「一ッい稲の丸」); public domain (保護期間満了); read 2026-12-12.
+
+3 guides, 56 shapes, 20 steps.
+
 ## Plum bowl · 梅鉢 (`ume-bachi`)
 
 Five equal discs on a circle round the centre, each a little apart from its neighbours, and in the middle a plain disc three quarters of one of them across.

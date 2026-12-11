@@ -58,6 +58,7 @@ and no raster is embedded. The shapes of the crests are described in `docs/prove
 
 ### The period book
 
+- 稲の丸 (`ine-no-maru`) was vectorised from [frame 5](https://dl.ndl.go.jp/pid/780550/1/5), left page, first row, second column from the right (一ッい稲の丸). Read 2026-12-12. / 2026年12月12日に5コマ左頁一段目右から二列目を確認しました。
 - 雨竜の丸 (`amaryo-no-maru`) was vectorised from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, second row, first column from the right (雨りやう丸). Read 2026-12-09. / 2026年12月9日に14コマ右頁二段目右から一列目を確認しました。
 - 竜の丸 (`ryu-no-maru`) was vectorised from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, second row, second column from the right (りやうの丸). Read 2026-12-09. / 2026年12月9日に14コマ右頁二段目右から二列目を確認しました。
 - 竜の丸（正面） (`ryu-no-maru-frame-13`) was vectorised from [frame 13](https://dl.ndl.go.jp/pid/780550/1/13), left page, fourth row, fourth column from the right (龍の丸). Read 2026-12-09. / 2026年12月9日に13コマ左頁四段目右から四列目を確認しました。

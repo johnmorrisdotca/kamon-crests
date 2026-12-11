@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **稲の丸 (`ine-no-maru`).** Four rice ears on a tied bundle curled into a circle, from frame 5 of the 1892 crest book. 1892年の紋帳の5コマから、四本の穂をつけた稲の束を輪に曲げた紋を加えました。
+
 ## [1.17.0] - 2026-12-09
 
 ### Added

@@ -7,7 +7,10 @@
       ]
     },
     "5-L-1-2": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "ine-no-maru"
+      ]
     },
     "5-L-1-3": {
       "status": "missing"
@@ -6910,16 +6913,16 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 976,
+      "drawn": 977,
       "missing": 254,
-      "held": 66
+      "held": 65
     },
     "frames": {
       "5": {
         "cells": 16,
-        "drawn": 6,
+        "drawn": 7,
         "missing": 8,
-        "held": 2
+        "held": 1
       },
       "6": {
         "cells": 32,
@@ -7165,9 +7168,9 @@
     "pages": {
       "5L": {
         "cells": 16,
-        "drawn": 6,
+        "drawn": 7,
         "missing": 8,
-        "held": 2
+        "held": 1
       },
       "6R": {
         "cells": 16,

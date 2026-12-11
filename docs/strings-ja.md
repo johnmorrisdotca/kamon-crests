@@ -698,6 +698,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chigai-ine` name | 違い稲 (ちがいいね) | Crossed rice stalks |
 | `chigai-ine` construction | 同じ形の稲の束を二つ、細い結び目の下で交差させます。六本の穂に、コンパスで描く同じ米の粒を置きます。 | Two equal bundles of rice cross beneath a narrow tie. Six sprays repeat one compass-drawn grain. |
 | `chigai-ine` source, place | 左頁、一段目、右から一列目「違い稲」 | left page, first row, first column from the right: 違い稲 |
+| `ine-no-maru` name | 稲の丸 (いねのまる) | Rice circle |
+| `ine-no-maru` construction | 一束の稲を結び、輪の形に曲げます。四本の穂はそれぞれ違う位置で弧に沿い、とがった葉二枚は中央の空いたところへ巻き込みます。茎の上を通る結び目には三本の帯があり、その下で五本の切り口が扇のように広がります。 | One tied bundle of rice curves into a circle. Four ears follow the curve at different heights, and two pointed blades curl into the open middle. Five cut ends fan out below the three bands of the binding, which crosses in front of the stalks. |
+| `ine-no-maru` note | 「一ッい稲の丸」の図から外形、四本の穂、それぞれの茎の曲線、結び目の下の切り口を取り、200単位の画面に収めました。穂の大きさの違いと、中央の広い空きを残しました。粒の形は上の穂の一粒にそろえ、長さと向きは図のそれぞれの位置から読み取りました。切り口や結び目の帯の間に白を残し、外側の葉の途切れたふちをつなぎました。 | The outline, the four ears, the curve of each stalk and the cuts below the binding come from the cell 一ッい稲の丸, scaled to the package’s 200-unit field. Keep the unequal ears and the open centre. Give every grain the profile of one grain from the upper ear, with its length and direction read at its own place in the print. Leave clean paper between the cut ends and the binding bands, and close the broken edge of the outer blade. |
+| `ine-no-maru` source, place | 左頁、一段目、右から二列目「一ッい稲の丸」 | left page, first row, second column from the right: 一ッい稲の丸 |
 | `ume-bachi` name | 梅鉢 (うめばち) | Plum bowl |
 | `ume-bachi` construction | 同じ大きさの円を五つ、中心のまわりの円の上に、隣どうしが少し離れるように並べます。中央には、そのうちの一つの4分の3ほどの大きさの無地の円を置きます。 | Five equal discs on a circle round the centre, each a little apart from its neighbours, and in the middle a plain disc three quarters of one of them across. |
 | `ume-bachi` source, place | 左頁、三段目、右から二列目「ほしむめばち」（星梅鉢。五つの円が、中に何もない円を囲む図） | left page, third row, second column from the right: ほしむめばち (星梅鉢, five discs round a plain middle disc) |
