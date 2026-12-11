@@ -556,13 +556,13 @@ pnpm check        # lint, types, build, docs, tests: the same as CI
 pnpm data         # write the crests, constructions and records from scripts/crests
 pnpm site         # build the demo into ./site
 pnpm coverage     # write docs/coverage.md, the list of named crests drawn and still to draw
-pnpm dev          # the demo on its own port, 8850
-pnpm test:demo    # the demo in a real browser, on port 8851
+pnpm dev          # the demo on its own port, 8450
+pnpm test:demo    # the demo in a real browser, on port 8451
 pnpm pictures     # the README's pictures
 pnpm contributors # the README's "People who helped", from scripts/contributors.mjs
 ```
 
-Ports 8850 to 8874 are this project's: 8850 for the demo, 8851 for the tests and 8852 for pictures; every server names its port. See [CONTRIBUTING.md](./CONTRIBUTING.md) for how a crest is added.
+Ports 8450 to 8474 are this project's: 8450 for the demo, 8451 for the tests and 8452 for pictures; every server names its port. See [CONTRIBUTING.md](./CONTRIBUTING.md) for how a crest is added.
 
 ## Contributing
 

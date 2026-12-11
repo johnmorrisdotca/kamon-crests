@@ -87,14 +87,14 @@ later to build, because its data scripts are TypeScript that Node runs as it is.
 ```sh
 pnpm exec playwright install chromium   # once: the browser that pnpm test:demo, pnpm pictures and the preview script drive
 pnpm check            # lint, types, build, every export's documentation, tests (sizes included), the packed package
-pnpm test:demo        # build the demo and play it in a real browser (port 8851)
+pnpm test:demo        # build the demo and play it in a real browser (port 8451)
 pnpm data             # rebuild src/crests, src/steps, src/data and the lists in docs/ from scripts/crests (no network); keeps the revision ledger
 pnpm data --release   # at a release only: as pnpm data, and stamps the revisions marked next with package.json's new version
-pnpm dev              # build the demo and serve it on port 8850
+pnpm dev              # build the demo and serve it on port 8450
 pnpm pictures         # take the README's pictures from the built demo
 pnpm coverage         # write docs/coverage.md: the crests the books name, drawn and still to draw
 pnpm contributors     # write the README's "People who helped" from scripts/contributors.mjs
-node scripts/preview.ts out.png 8852 <ids...> --size 300 --cols 6 [--guides]   # draw crests from their definitions to look at (it opens no server; the port is only named)
+node scripts/preview.ts out.png 8452 <ids...> --size 300 --cols 6 [--guides]   # draw crests from their definitions to look at (it opens no server; the port is only named)
 ```
 
 ### Adding a crest

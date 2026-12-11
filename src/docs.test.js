@@ -59,7 +59,7 @@ describe("the repository's own files", () => {
   });
 
   it("names the port block in AGENTS.md, and the workflows by the names npm's trusted publisher expects", () => {
-    expect(readFileSync("AGENTS.md", "utf8")).toContain("8850 to 8874");
+    expect(readFileSync("AGENTS.md", "utf8")).toContain("8450 to 8474");
     expect(existsSync(".github/workflows/release.yml")).toBe(true);
     expect(readFileSync(".github/workflows/release.yml", "utf8")).toContain("npm publish --provenance");
   });

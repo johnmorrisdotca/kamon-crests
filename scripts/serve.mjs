@@ -1,13 +1,13 @@
-// A tiny static server for ./site, on the port it is told: this project's ports are 8850 to 8874, and every server names one.
-//   node scripts/serve.mjs 8850
+// A tiny static server for ./site, on the port it is told: this project's ports are 8450 to 8474, and every server names one.
+//   node scripts/serve.mjs 8450
 import { createReadStream, existsSync, statSync } from "node:fs";
 import { createServer } from "node:http";
 import { extname, join, normalize } from "node:path";
 import process from "node:process";
 
 const port = Number(process.argv[2]);
-if (!Number.isInteger(port) || port < 8850 || port > 8874) {
-  console.error("Give a port from 8850 to 8874: node scripts/serve.mjs 8850");
+if (!Number.isInteger(port) || port < 8450 || port > 8474) {
+  console.error("Give a port from 8450 to 8474: node scripts/serve.mjs 8450");
   process.exit(1);
 }
 const root = join(process.cwd(), "site");

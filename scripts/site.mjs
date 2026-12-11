@@ -593,4 +593,4 @@ for (const name of readdirSync("site", { recursive: true })) {
   if (name.endsWith(".js")) writeFileSync(file, readFileSync(file, "utf8").replace(/(\bfrom\s*|\bimport\s*\(?\s*)(["'])(\.\.?\/[^"']+\.js)\2/g, `$1$2$3?v=${stamp}$2`));
   if (name.endsWith(".html")) writeFileSync(file, readFileSync(file, "utf8").replace(/(<script\b[^>]*\ssrc=|<link\b[^>]*\shref=)"(?![a-z]+:|\/\/)([^"?#]+)"/g, `$1"$2?v=${stamp}"`));
 }
-console.log("site/ is ready: serve it with `node scripts/serve.mjs 8850`, or let the Pages workflow publish it.");
+console.log("site/ is ready: serve it with `node scripts/serve.mjs 8450`, or let the Pages workflow publish it.");
