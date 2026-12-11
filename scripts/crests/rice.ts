@@ -35,8 +35,8 @@ export const ineNoMaru = defineCrest({
     ja: "一束の稲を結び、輪の形に曲げます。四本の穂はそれぞれ違う位置で弧に沿い、とがった葉二枚は中央の空いたところへ巻き込みます。茎の上を通る結び目には三本の帯があり、その下で五本の切り口が扇のように広がります。",
   },
   note: {
-    en: "The outline, the four ears, the curve of each stalk and the cuts below the binding come from the cell 一ッい稲の丸, scaled to the package’s 200-unit field. Keep the unequal ears and the open centre. Give every grain the profile of one grain from the upper ear, with its length and direction read at its own place in the print. Leave clean paper between the cut ends and the binding bands, and close the broken edge of the outer blade.",
-    ja: "「一ッい稲の丸」の図から外形、四本の穂、それぞれの茎の曲線、結び目の下の切り口を取り、200単位の画面に収めました。穂の大きさの違いと、中央の広い空きを残しました。粒の形は上の穂の一粒にそろえ、長さと向きは図のそれぞれの位置から読み取りました。切り口や結び目の帯の間に白を残し、外側の葉の途切れたふちをつなぎました。",
+    en: "The outline, the four ears, the curve of each stalk and the cuts below the binding are taken from the cell 一ッい稲の丸 and scaled to the package’s 200-unit field. The cell prints the stalks, cut ends, binding and grains as outlines; they are read as solid pieces with the printed lines left as paper gaps, and the grains are filled solid. The four ears are not a repeat: they are drawn at the sizes and places the cell gives them (9, 9, 10 and 14 grains), and the open centre is kept. Within an ear the grains are one repeated part: every grain has the profile of one grain from the upper ear, so the profile is exactly equal. Each grain’s length and direction are read at its own place in the print and are not made equal. The broken edge of the outer blade is closed, and the outer stalk reaches about 1 unit past the layout circle.",
+    ja: "「一ッい稲の丸」の図から外形、四本の穂、それぞれの茎の曲線、結び目の下の切り口を取り、200単位の画面に収めました。図は茎、切り口、結び目、粒を輪郭線で描いているので、塗りの形として読み、図の線は白いすき間にし、粒は塗りつぶしました。四本の穂はくり返しではないので、図のとおりの大きさと位置で描きました（粒は9、9、10、14個）。中央の広い空きは残しています。一つの穂の中の粒はくり返しの部品なので、どの粒も上の穂の一粒の形に正確にそろえました。粒の長さと向きは図のそれぞれの位置から読み取り、そろえていません。外側の葉の途切れたふちをつなぎました。外側の茎は、割り付けの円より1単位ほど外へ出ています。",
   },
   source: {
     ...SHINSEN_MONCHO, frame: 5, read: "2026-12-12", vectorised: true,
