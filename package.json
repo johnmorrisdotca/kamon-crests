@@ -135,7 +135,7 @@
     "site": "pnpm build && node scripts/site.mjs && kazoku-family-css site && kazoku-parts site",
     "test:demo": "pnpm site && playwright test",
     "pictures": "pnpm site && node scripts/readme-pictures.mjs",
-    "dev": "pnpm site && node scripts/serve.mjs 8850",
+    "dev": "pnpm site && node scripts/serve.mjs 8450",
     "coverage": "pnpm build && node scripts/coverage.mjs",
     "family:readme": "kazoku-family-readme",
     "contributors": "node scripts/contributors-readme.mjs"

@@ -104,8 +104,8 @@ The commands you will use (all in [CONTRIBUTING.md](../../CONTRIBUTING.md)):
 pnpm data       # rebuild the generated files from scripts/crests (run after every change to a crest)
 pnpm pictures   # retake the README's pictures (run after every drawing change, commit the result)
 pnpm coverage   # rewrite docs/coverage.md, the list of crests drawn and still to draw (commit the result)
-pnpm dev        # the demo on http://127.0.0.1:8850, to watch your crest draw itself
-node scripts/preview.ts out.png 8852 <crest-id> --size 300 --guides   # a picture of your crest and its guides
+pnpm dev        # the demo on http://127.0.0.1:8450, to watch your crest draw itself
+node scripts/preview.ts out.png 8452 <crest-id> --size 300 --guides   # a picture of your crest and its guides
 pnpm check      # the gate: lint, types, build, docs, tests, sizes, the packed package
 ```
 
@@ -207,7 +207,7 @@ Give a verdict (pass, or fix these) and a numbered list of fixes. Do not fix any
 Make a side-by-side comparison sheet for <crest-id>, as docs/guides/draw-a-crest.md describes:
 one row, five pictures of the same size and colour: ours; the book cell from <path>; ours in red,
 half transparent, over the book cell; the Commons picture <path or "none">; ours with its guides
-(node scripts/preview.ts <file> 8852 <crest-id> --size 600 --guides). Under the row, one line on what
+(node scripts/preview.ts <file> 8452 <crest-id> --size 600 --guides). Under the row, one line on what
 differs from the book and why. Save it as <path>.png. Do not commit the sheet or the crops.
 ```
 

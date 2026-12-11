@@ -27,7 +27,7 @@ Follow [docs/guides/draw-a-crest.md](../../../docs/guides/draw-a-crest.md); this
 
 ## 4. The sheet
 
-Make the side-by-side sheet: one row per crest, the same size and colour throughout, with these pictures in order: ours; the book cell; ours in red, half transparent, over the book cell; the Commons picture (if any, check only); ours with guides (`node scripts/preview.ts <out.png> 8852 <id> --size 600 --guides`). Under each row, one line on what differs from the book and why. Do not commit the sheet or any crop of the book.
+Make the side-by-side sheet: one row per crest, the same size and colour throughout, with these pictures in order: ours; the book cell; ours in red, half transparent, over the book cell; the Commons picture (if any, check only); ours with guides (`node scripts/preview.ts <out.png> 8452 <id> --size 600 --guides`). Under each row, one line on what differs from the book and why. Do not commit the sheet or any crop of the book.
 
 Look at every row. Show the sheet to the person and wait for them to look at it before calling the crest done. Then suggest running the `crest-reviewer` agent in a fresh context.
 

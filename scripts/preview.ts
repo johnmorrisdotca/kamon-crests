@@ -1,5 +1,5 @@
 // Draws crests from their definitions into a PNG to look at while writing them.
-//   node scripts/preview.ts out.png 8851 [ids…] [--size 300] [--cols 6]
+//   node scripts/preview.ts out.png 8451 [ids…] [--size 300] [--cols 6]
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 import process from "node:process";

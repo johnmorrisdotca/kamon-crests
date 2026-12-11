@@ -104,8 +104,8 @@ pnpm check                              # 何か変える前に通ることを�
 pnpm data       # scripts/crests から生成ファイルを作り直す（家紋を変えるたびに実行）
 pnpm pictures   # READMEの絵を撮り直す（絵を変えるたびに実行し、結果をコミット）
 pnpm coverage   # docs/coverage.md（描いた家紋とまだ描いていない家紋の一覧）を書き直す（結果をコミット）
-pnpm dev        # http://127.0.0.1:8850 でデモを開き、家紋が描かれていく様子を見る
-node scripts/preview.ts out.png 8852 <crest-id> --size 300 --guides   # 家紋と補助線の絵
+pnpm dev        # http://127.0.0.1:8450 でデモを開き、家紋が描かれていく様子を見る
+node scripts/preview.ts out.png 8452 <crest-id> --size 300 --guides   # 家紋と補助線の絵
 pnpm check      # 関門：リント、型、ビルド、文書、テスト、サイズ、パッケージ
 ```
 
@@ -204,7 +204,7 @@ docs/construction-rules.md、docs/guides/ja/draw-a-crest.md。それから、す
 <crest-id> の比較シートを、docs/guides/ja/draw-a-crest.md のとおりに作ってください：
 一行に、同じ大きさ、同じ色の絵を五つ。自分の家紋、<path> の紋帳の枠、紋帳の枠に半透明の赤で
 重ねた自分の家紋、コモンズの絵 <path または「なし」>、補助線つきの自分の家紋
-（node scripts/preview.ts <file> 8852 <crest-id> --size 600 --guides）。行の下に一行、
+（node scripts/preview.ts <file> 8452 <crest-id> --size 600 --guides）。行の下に一行、
 紋帳と違うところとその理由。<path>.png に保存してください。シートも切り抜きもコミットしないでください。
 ```
 
