@@ -1,5 +1,6 @@
 // Three ginkgo leaves, 三つ銀杏, struck and ruled after the crest book of 1892 (伊呂波分新撰紋帳, frame 5, 三ついてふ): its
-// proportions were measured from that page, and from a picture of the ringed crest; the drawing is this construction.
+// proportions were measured from that page, and the hub, the three lenses and the six notch curls were compared with the cell
+// again on 2026-12-12; the drawing is this construction.
 //
 // The frame: the crest's centre at (0, 0), x to the right, y up, the outer circle at 100. The three leaves are fans a third of a
 // turn apart, parted by three white lenses that run from the hub to the edge.
