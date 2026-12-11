@@ -15,6 +15,7 @@ import { chigaiKuginukiBuild } from "./drawn/kuginuki.ts";
 import { YAGURUMA_REACH, yatsuYagurumaBuild } from "./drawn/yaguruma.ts";
 import { maruNiDakiNamiBuild } from "./drawn/nami.ts";
 import { namiDomoeBuild } from "./drawn/nami-domoe.ts";
+import { hitotsuKumoBuild } from "./traced/hitotsu-kumo.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 
@@ -342,6 +343,33 @@ export const namiDomoe = defineCrest({
     ja: "三つの幅広い波が外円の中を追いかけます。それぞれの軸に波頭の円を打ち、尾の内側の円に沿って白いすき間を残します。同じ幅の白い線を三本、同心の円弧で尾から波頭まで引きます。肩は接する二本の弧で小さい円へつなぎ、その円に波頭の巻きを三つ置きます。波全体を三分の一回転ずつ回して置きます。",
   },
   build: namiDomoeBuild,
+});
+
+export const hitotsuKumo = defineCrest({
+  id: "hitotsu-kumo",
+  name: { en: "Single cloud", ja: "一つ雲" },
+  reading: "ひとつくも",
+  romaji: "hitotsu kumo",
+  frame: "none",
+  motifs: [{ motif: "cloud", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["雲", "一ッくも", "kumo", "cloud"],
+  construction: {
+    en: "A peaked plume sits above one broad bank of cloud with a scalloped edge. A paper cleft separates them. Two curls turn inwards below it, with shorter white marks inside and beneath them.",
+    ja: "波打つ輪郭の大きな雲の上に、山形の雲を置きます。その間には白いすき間を残します。その下で二つの渦が内側に巻き、渦の内側と下に短い白い線が入ります。",
+  },
+  note: {
+    en: "The cell 一ッくも supplies the scallops, the plume, and the curled interior lines. Set the cell’s width to 192 units and reflect the two sides across the vertical axis, keeping the average outline. The plume’s highest point is about 8 units to the right of centre in the print and centred here. Close the small breaks in the printed outline and leave its interior lines as paper cuts in the fill.",
+    ja: "「一ッくも」の図から輪郭のふくらみ、上の山形、内側の渦を取りました。図の幅を192単位にし、左右の形を平均して垂直の軸で反転しました。上のふくらみの頂点は図では中心より約8単位右にあり、ここでは中央に置きました。輪郭の小さな途切れをつなぎ、内側の線は白く抜きました。",
+  },
+  source: {
+    ...SHINSEN_MONCHO, frame: 27, read: "2026-12-12", vectorised: true,
+    place: {
+      en: "right page, first row, fourth column from the right: 一ッくも",
+      ja: "右頁、一段目、右から四列目「一ッくも」",
+    },
+  },
+  build: hitotsuKumoBuild,
 });
 
 export const amaGumo = defineCrest({
