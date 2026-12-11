@@ -6,3 +6,6 @@ playwright-report/
 *.tgz
 .readme-examples/
 .docs-examples/
+
+.env*
+!.env.example
