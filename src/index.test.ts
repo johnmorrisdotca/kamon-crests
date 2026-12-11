@@ -2,7 +2,7 @@
 import { describe, expect, it } from "vitest";
 
 import { CREST_IDS, VERSION, crestId, crestUrl, isCrestId, paint } from "./index";
-import { animatedCrest, crest, crestDataUri, crestSteps } from "./load";
+import { animatedCrest, crest, crestConstruction, crestDataUri, crestSteps } from "./load";
 import { MANIFEST, manifest } from "./manifest";
 import { crestName } from "./names";
 
@@ -52,6 +52,23 @@ describe("load", () => {
     expect(svg).toContain("#222");
     expect(svg).toContain("infinite");
     expect(await animatedCrest("nope")).toBeNull();
+  });
+
+  it("uses the supplied animation ID and paints the decoded data URI", async () => {
+    const data = await crestDataUri("JANOME", { title: "Ink & paper", background: "#f4efe4" });
+    const svg = decodeURIComponent(data ?? "");
+    expect(svg).toContain("<title>Ink &amp; paper</title>");
+    expect(svg).toMatch(/fill=['"]#f4efe4['"]/);
+    const animation = await animatedCrest("janome", { id: "my-crest", guides: false });
+    expect(animation).toContain("@keyframes my-crest-s0");
+    expect(animation).not.toContain("@keyframes kc-janome-s0");
+  });
+
+  it("treats inherited object names as unknown IDs and checks options even for missing crests", async () => {
+    await expect(crest("constructor", {})).resolves.toBeNull();
+    await expect(crestConstruction("constructor")).resolves.toBeNull();
+    expect(() => crestDataUri("unknown-crest", { color: "x;y" })).toThrow(TypeError);
+    expect(() => animatedCrest("unknown-crest", { color: "x;y" })).toThrow(TypeError);
   });
 });
 
