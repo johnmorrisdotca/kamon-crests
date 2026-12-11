@@ -5,7 +5,7 @@ import type * as React from "react";
 import type { KamonCrestAttributes, KamonCrestElement } from "./element.js";
 
 declare module "react" {
-  // eslint-disable-next-line @typescript-eslint/no-namespace
+  // biome-ignore lint/style/noNamespace: React's JSX module augmentation requires this namespace.
   namespace JSX {
     interface IntrinsicElements {
       "kamon-crest": React.DetailedHTMLProps<React.HTMLAttributes<KamonCrestElement>, KamonCrestElement> & KamonCrestAttributes;

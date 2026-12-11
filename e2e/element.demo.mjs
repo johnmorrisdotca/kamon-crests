@@ -328,7 +328,10 @@ test("isolate(part) shows one part alone, held still, and clear() shows the whol
   expect(await look()).toEqual(whole);
   // A new crest lets the part go.
   await crest.evaluate((e) => e.isolate("frame"));
-  await crest.evaluate((e) => ((e.crest = "janome"), e.ready));
+  await crest.evaluate((e) => {
+    e.crest = "janome";
+    return e.ready;
+  });
   await expect(crest.locator("svg > path")).toHaveCount(1);
   expect(await crest.locator("svg > path[opacity]").count()).toBe(0);
 });

@@ -1,0 +1,2 @@
+/* Keep the shared muted text readable against the light page. */
+:root { --muted: color-mix(in srgb, var(--ink) 72%, var(--page)); }

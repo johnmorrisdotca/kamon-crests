@@ -215,7 +215,8 @@ const renderName = async (mine) => {
 let token = 0;
 let names = { en: "", ja: "" };
 const refresh = async () => {
-  const mine = (token += 1);
+  token += 1;
+  const mine = token;
   renderControls();
   remember();
   const key = keyOf();
@@ -231,7 +232,7 @@ const refresh = async () => {
   }
   document.querySelector("main").dataset.ready = "true";
 };
-let sayPlayer = () => {};
+let sayPlayer = () => undefined;
 const render = () => {
   sayAll();
   sayPlayer();

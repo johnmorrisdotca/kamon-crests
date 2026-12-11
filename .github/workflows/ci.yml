@@ -16,7 +16,7 @@ jobs:
           node-version: 24
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - name: Lint, types, build, docs, tests (sizes included) and the packed package
+      - name: Lint, types, build, docs, tests with coverage and the packed package
         run: pnpm check
       - name: The crests are what the committed definitions make
         run: |
@@ -24,6 +24,7 @@ jobs:
           git diff --exit-code -- src docs README.md package.json
   demo:
     runs-on: ubuntu-latest
+    container: mcr.microsoft.com/playwright:v1.64.0-noble
     steps:
       - uses: actions/checkout@v7
         # The shortlist serves older drawings from the released tags (scripts/shortlist-archive.mjs), so the site needs them.
@@ -35,12 +36,13 @@ jobs:
           node-version: 24
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - run: pnpm exec playwright install --with-deps chromium webkit
       - name: The demo site, built
         timeout-minutes: 10
         run: pnpm site
-      - name: The demo, played in Chromium and WebKit at a phone's width and a desk's
+      - name: The demo in Chromium and WebKit, with screenshots and accessibility checks
         timeout-minutes: 30
+        env:
+          KAMON_TEST_PORT: 8451
         run: pnpm exec playwright test
   package:
     runs-on: ${{ matrix.os }}

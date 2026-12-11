@@ -13,7 +13,8 @@ export function shortlistArchive(history, directory) {
   for (const [id, { history: revisions }] of Object.entries(history)) {
     for (const { revision, version, hash } of revisions.slice(0, -1)) {
       const info = { version, local: false };
-      (archive[id] ??= {})[revision] = info;
+      archive[id] ??= {};
+      archive[id][revision] = info;
       const source = atTag(version, `steps/${id}`);
       const shapes = /^const shapes: Shape\[\] = (\[.*\]);$/m.exec(source)?.[1];
       const construction = /^const construction: Construction = (\{".*\});$/m.exec(source)?.[1];

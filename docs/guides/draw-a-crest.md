@@ -194,7 +194,7 @@ Read docs/construction-rules.md and docs/guides/draw-a-crest.md first.
    decimal places, numbers nudged a little at a time, scripts that compare against a picture.
 5. The words: is the Japanese name right, is the reading right, does the construction note match what
    the build does?
-6. Run `pnpm check` and `pnpm test:demo` and report the results.
+6. Run `pnpm check` and `KAMON_TEST_PORT=8451 pnpm test:demo` and report the results. Use your worktree's port if it has one.
 7. Commits: is every one authored by a person, with no co-author trailer naming a model or tool, no
    line saying a tool made the change, and no tool or model name anywhere?
 

@@ -87,7 +87,7 @@ later to build, because its data scripts are TypeScript that Node runs as it is.
 ```sh
 pnpm exec playwright install chromium   # once: the browser that pnpm test:demo, pnpm pictures and the preview script drive
 pnpm check            # lint, types, build, every export's documentation, tests (sizes included), the packed package
-pnpm test:demo        # build the demo and play it in a real browser (port 8451)
+KAMON_TEST_PORT=8451 pnpm test:demo # build and test the demo
 pnpm data             # rebuild src/crests, src/steps, src/data and the lists in docs/ from scripts/crests (no network); keeps the revision ledger
 pnpm data --release   # at a release only: as pnpm data, and stamps the revisions marked next with package.json's new version
 pnpm dev              # build the demo and serve it on port 8450

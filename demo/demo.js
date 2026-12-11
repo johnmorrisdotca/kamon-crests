@@ -410,7 +410,8 @@ const paintGrid = (found, ranked, grouped) => {
     const family = motifFamily(one.id);
     if (family.chapter !== chapter) {
       chapter = family.chapter;
-      nodes.push(make("h3", { className: "chapter-head", textContent: chapterName(chapter) }), (list = make("div", { className: "family-list" })));
+      list = make("div", { className: "family-list" });
+      nodes.push(make("h3", { className: "chapter-head", textContent: chapterName(chapter) }), list);
     }
     const { shown, inFrames } = grouped ? groupFrames(one.records) : { shown: one.records, inFrames: new Map() };
     const section = make("section", { className: "family" }, familyHeader(family, one.records.length, MANIFEST.filter((record) => record.family === one.id).length), make("ul", { className: "grid" }, ...shown.map((record) => crestTile(record, ranked, inFrames.get(record.id) ?? 0))));

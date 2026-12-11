@@ -1,0 +1,32 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
+  "extends": ["@johnmorrisdotca/kazoku-ui/biome.json"],
+  "files": {
+    "includes": [
+      "**",
+      "!!src/crests",
+      "!!src/steps",
+      "!!src/data",
+      "!!docs/parts-library",
+      "!docs/catalogue.md",
+      "!docs/coverage.md",
+      "!docs/provenance.md",
+      "!docs/sizes.md",
+      "!docs/strings-ja.md"
+    ]
+  },
+  "linter": {
+    "rules": {
+      "a11y": { "preset": "recommended" },
+      "suspicious": {
+        "useIterableCallbackReturn": { "level": "error", "options": { "checkForEach": false } }
+      }
+    }
+  },
+  "overrides": [
+    {
+      "includes": ["demo/**/*.js"],
+      "javascript": { "globals": ["familyHelp", "familyLanguage"] }
+    }
+  ]
+}

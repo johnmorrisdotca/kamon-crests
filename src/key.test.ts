@@ -291,8 +291,8 @@ describe("the pen's ink", () => {
     // A shape of one outline has one heavy outline, its own; a shape of several has one for each, in order.
     expect(heavy.map((tag) => tag.attributes.class!.split(" ")[0])).toEqual(thickened.flatMap(({ i, outlines }) => (outlines === 1 ? [`t-h${i}`] : Array.from({ length: outlines }, (_, k) => `t-h${i}-${k}`))));
     // The heavy outline is the shape's own path; only its first point is written again, to three places.
-    const after = (d: string): string => d.replace(/^M-?[\d.]+ -?[\d.]+/, "");
-    expect(heavy.filter((tag) => /^t-h\d+ /.test(tag.attributes.class!)).map((tag) => after(tag.attributes.d))).toEqual(thickened.filter(({ outlines }) => outlines === 1).map(({ d }) => after(d)));
+    const afterMove = (d: string): string => d.replace(/^M-?[\d.]+ -?[\d.]+/, "");
+    expect(heavy.filter((tag) => /^t-h\d+ /.test(tag.attributes.class!)).map((tag) => afterMove(tag.attributes.d))).toEqual(thickened.filter(({ outlines }) => outlines === 1).map(({ d }) => afterMove(d)));
     expect(off).not.toMatch(/t-h\d/);
   });
 

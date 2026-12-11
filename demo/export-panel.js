@@ -16,7 +16,7 @@ const copySvg = (svg) => {
   if (typeof ClipboardItem === "function" && typeof navigator.clipboard?.write === "function") {
     const text = svg.then((data) => new Blob([data], { type: "text/plain" }));
     // A browser can reject the write before it reads the artwork promise.
-    void text.catch(() => {});
+  void text.catch(() => undefined);
     return navigator.clipboard.write([new ClipboardItem({ "text/plain": text })]);
   }
 

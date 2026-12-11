@@ -19,7 +19,10 @@ export const wirePlayer = ({ host, ids, say, lang }) => {
     const playing = host.playing;
     const at = host.at;
     const state = [n, playing, host.paused, at].join("|");
-    if (state === shown) return playing ? (frame = requestAnimationFrame(sync)) : undefined;
+    if (state === shown) {
+      if (playing) frame = requestAnimationFrame(sync);
+      return;
+    }
     shown = state;
     $("scrub").max = String(n);
     $("scrub").value = String(playing || host.paused ? at + 1 : n);
