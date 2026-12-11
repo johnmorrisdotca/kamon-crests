@@ -1,7 +1,7 @@
 // うちは, frame 26, right page, third row, second cell from the right.
 // The coordinates are the printed cell's pixels with the blade's axis at x = 162.
 import type { Builder } from "../../construct/builder.ts";
-import { arcA, bowedArc, carve, carveWhere, inside, mirrored, reversedRun, seg, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
+import { arcA, bowedArc, carve, carveWhere, inside, mirrored, onCircle, pieceStart, reversedRun, seg, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Piece, Region, V } from "../../construct/compass.ts";
 
 const at = ([x, y]: V): V => [x - 162, 154 - y];
@@ -13,6 +13,21 @@ const curved = (a: V, b: V, bow: number, w: number): Region => {
   if (edge.t === "L") return narrow(a, b, w);
 
   return thickArc(edge.c, edge.r, w, Math.min(edge.a0, edge.a1), Math.max(edge.a0, edge.a1));
+};
+
+/** Trace every contour clockwise from its highest join, including the leaf cutouts. */
+const clockwiseFromTop = (loop: Region): Region => {
+  const points = loop.flatMap((edge) => edge.t === "L" ? [edge.a] :
+    [0, 0.25, 0.5, 0.75].map((t) => onCircle(edge.c, edge.r, edge.a0 + (edge.a1 - edge.a0) * t)));
+  const area = points.reduce((sum, point, i) => {
+    const next = points[(i + 1) % points.length];
+
+    return sum + point[0] * next[1] - next[0] * point[1];
+  }, 0);
+  const ordered = area < 0 ? loop : reversedRun(loop);
+  const top = ordered.reduce((best, edge, i) => pieceStart(edge)[1] > pieceStart(ordered[best])[1] ? i : best, 0);
+
+  return [...ordered.slice(top), ...ordered.slice(0, top)];
 };
 
 export function tsuruUchiwaBuild(c: Builder): void {
@@ -60,6 +75,6 @@ export function tsuruUchiwaBuild(c: Builder): void {
   const openings = carveWhere(plant.flat(), (p) => plant.some((loop) => inside(loop, p)));
   const foliage = carve(openings, leafRibs);
   const socketLine = carveWhere(socket.flat(), (p) => socket.some((loop) => inside(loop, p)));
-  const paper = toPath(carve([outline], [...foliage, ...socketLine]), { k: 0.61 });
+  const paper = toPath(carve([outline], [...foliage, ...socketLine]).map(clockwiseFromTop), { k: 0.61 });
   c.fill("round-fan", paper, "evenodd");
 }
