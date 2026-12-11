@@ -567,6 +567,10 @@ Biome lints the code. Vitest enforces a coverage floor for lines, branches, func
 
 コードのリントには Biome を使います。Vitest は行・分岐・関数・文のカバレッジの下限を確認します。Playwright はデスクトップとスマートフォン向けの表示をテストし、axe でアクセシビリティを確認します。スクリーンショットは Linux x64 上のデスクトップ版 Chromium で比較します。
 
+To refresh screenshots after an intentional change, use the Playwright image pinned in CI and append `--project=chromium-desk --grep screenshot --update-snapshots` to the demo test command. Review and commit the new PNGs.
+
+表示を意図的に変更したときは、CI と同じバージョンの Playwright イメージを使い、デモのテストコマンドに `--project=chromium-desk --grep screenshot --update-snapshots` を追加します。新しい PNG を確認してコミットしてください。
+
 Ports 8450 to 8474 are this project's: 8450 for the demo, 8451 for the tests and 8452 for pictures; every server names its port. See [CONTRIBUTING.md](./CONTRIBUTING.md) for how a crest is added.
 
 ## Contributing
