@@ -34,8 +34,12 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm exec playwright install --with-deps chromium webkit
+      - name: The demo site, built
+        timeout-minutes: 10
+        run: pnpm site
       - name: The demo, played in Chromium and WebKit at a phone's width and a desk's
-        run: pnpm test:demo
+        timeout-minutes: 30
+        run: pnpm exec playwright test
   package:
     runs-on: ${{ matrix.os }}
     strategy:
