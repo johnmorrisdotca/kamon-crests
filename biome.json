@@ -18,6 +18,10 @@
   "linter": {
     "rules": {
       "a11y": { "preset": "recommended" },
+      "correctness": {
+        "noUnusedFunctionParameters": "error",
+        "noUnusedImports": "error"
+      },
       "suspicious": {
         "useIterableCallbackReturn": { "level": "error", "options": { "checkForEach": false } }
       }

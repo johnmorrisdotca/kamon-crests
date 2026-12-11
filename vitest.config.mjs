@@ -11,6 +11,7 @@ export default defineConfig({
       include: ["src/**/*.ts", "demo/**/*.js", "scripts/**/*.{mjs,ts}"],
       exclude: ["**/*.test.*", "**/*.d.ts", "src/{crests,steps,data}/**", "scripts/fixtures/**", "scripts/test-helpers.ts"],
       reporter: ["text-summary", "json-summary", "html"],
+      thresholds: { lines: 89, branches: 68, functions: 88, statements: 88 },
     },
   },
 });

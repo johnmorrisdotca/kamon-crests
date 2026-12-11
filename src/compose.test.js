@@ -19,7 +19,7 @@ const record = (id) => MANIFEST.find((one) => one.id === id);
 const construction = async (id) => (await STEP_LOADERS[id]()).default;
 const units = unitsOf(MANIFEST);
 const unitConstructions = new Map(await Promise.all([...units.values()].map(async (one) => [one.id, await construction(one.id)])));
-const say = (key, values, lang) => WORDS[lang][key].replace(/\{(\w+)\}/g, (whole, name) => String(values?.[name] ?? ""));
+const say = (key, values, lang) => WORDS[lang][key].replace(/\{(\w+)\}/g, (_whole, name) => String(values?.[name] ?? ""));
 const nameIn = (spec, lang) => nameOf(spec, { motifs: MOTIFS, turns: TURNS }, say, countName, lang);
 const specOf = (id, rest) => ({ unit: record(id), frame: "none", arrangement: "single", count: 1, mirror: false, ...rest });
 

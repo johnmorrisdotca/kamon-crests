@@ -65,7 +65,7 @@ export function apiOf() {
         kind = "function";
         const type = checker.getTypeOfSymbolAtLocation(target, declaration);
         signature = type.getCallSignatures().map((call) => `${symbol.name}${checker.signatureToString(call, declaration, ts.TypeFormatFlags.NoTruncation | ts.TypeFormatFlags.WriteArrowStyleSignature).replace(/ => /, ": ")}`).join("\n");
-        signature = signature.replace(/^(\w+)(<[^(]*>)?\((.*)\): /s, (whole, fn, generics, args) => `${fn}${generics ?? ""}(${args}): `);
+        signature = signature.replace(/^(\w+)(<[^(]*>)?\((.*)\): /s, (_whole, fn, generics, args) => `${fn}${generics ?? ""}(${args}): `);
       } else if (target.flags & (ts.SymbolFlags.TypeAlias | ts.SymbolFlags.Interface)) {
         kind = "type";
         signature = clip(declaration.getText().replace(/^export /, ""));
@@ -92,7 +92,7 @@ const escapeHtml = (text) => String(text).replace(/&/g, "&amp;").replace(/</g, "
 /** A doc comment as HTML: paragraphs, and `code` in backticks. Nothing else is read as markup. */
 const prose = (doc) =>
   doc
-    .replace(/```\w*\n([\s\S]*?)```/g, (whole, code) => `\u0000${Buffer.from(code).toString("base64")}\u0000`)
+    .replace(/```\w*\n([\s\S]*?)```/g, (_whole, code) => `\u0000${Buffer.from(code).toString("base64")}\u0000`)
     .split(/\n\s*\n/)
     .map((paragraph) => (paragraph.startsWith("\u0000") ? `<pre>${escapeHtml(Buffer.from(paragraph.replaceAll("\u0000", ""), "base64").toString()).trimEnd()}</pre>` : `<p>${escapeHtml(paragraph.replace(/\n/g, " ")).replace(/`([^`]+)`/g, "<code>$1</code>")}</p>`))
     .join("\n");
