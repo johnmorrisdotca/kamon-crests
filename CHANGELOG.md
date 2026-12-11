@@ -10,6 +10,8 @@ All notable changes to this project are written here. The format follows
 
 - **稲の丸 (`ine-no-maru`).** Four rice ears on a tied bundle curled into a circle, from frame 5 of the 1892 crest book. 1892年の紋帳の5コマから、四本の穂をつけた稲の束を輪に曲げた紋を加えました。
 
+- **一つ雲 (`hitotsu-kumo`).** A single scalloped cloud with two inward curls and a peaked plume from frame 27 of the 1892 crest book. 1892年の紋帳の27コマから、二つの渦と山形のふくらみをもつ一つ雲を加えました。
+
 ## [1.17.0] - 2026-12-09
 
 ### Added
