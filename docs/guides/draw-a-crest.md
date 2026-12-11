@@ -93,7 +93,7 @@ You need Node 24 or later, pnpm and git.
 git clone https://github.com/<you>/kamon-crests.git
 cd kamon-crests
 pnpm install
-pnpm exec playwright install chromium   # once: the browser the pictures, the preview and the demo tests use
+pnpm exec playwright install chromium webkit   # once, for the demo tests and pictures
 git checkout -b draw/<crest-id>        # one branch per crest or small batch
 pnpm check                              # make sure it passes before you change anything
 ```

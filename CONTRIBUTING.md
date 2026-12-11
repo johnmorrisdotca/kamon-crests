@@ -85,7 +85,7 @@ later to build, because its data scripts are TypeScript that Node runs as it is.
 ### Commands
 
 ```sh
-pnpm exec playwright install chromium   # once: the browser that pnpm test:demo, pnpm pictures and the preview script drive
+pnpm exec playwright install chromium webkit   # once, for the demo tests and pictures
 pnpm check            # lint, types, build, every export's documentation, tests (sizes included), the packed package
 KAMON_TEST_PORT=8451 pnpm test:demo # build and test the demo
 pnpm data             # rebuild src/crests, src/steps, src/data and the lists in docs/ from scripts/crests (no network); keeps the revision ledger

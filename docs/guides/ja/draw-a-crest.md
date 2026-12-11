@@ -93,7 +93,7 @@ Node 24以降、pnpm、gitが要ります。
 git clone https://github.com/<you>/kamon-crests.git
 cd kamon-crests
 pnpm install
-pnpm exec playwright install chromium   # 一度だけ：絵、プレビュー、デモのテストが使うブラウザー
+pnpm exec playwright install chromium webkit   # 一度だけ。デモのテストと画像の作成に使います。
 git checkout -b draw/<crest-id>        # 家紋一つ、または少しのまとまりごとに一つのブランチ
 pnpm check                              # 何か変える前に通ることを確かめる
 ```
