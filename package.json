@@ -128,7 +128,7 @@
     "lint": "biome lint",
     "typecheck": "tsc --noEmit -p tsconfig.check.json",
     "test": "vitest run",
-    "test:coverage": "vitest run --coverage",
+    "test:coverage": "vitest run --coverage --exclude src/slivers.test.ts && vitest run src/slivers.test.ts",
     "test:package": "pnpm build && node scripts/check-package.mjs",
     "check": "pnpm lint && pnpm typecheck && pnpm build && node scripts/check-docs.mjs && pnpm test:coverage && node scripts/check-package.mjs",
     "prepublishOnly": "pnpm check",
