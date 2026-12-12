@@ -7,7 +7,7 @@ import { coverageMarkdown } from "./coverage.mjs";
 const file = (name) => new URL("../" + name, import.meta.url);
 const read = (name) => readFileSync(file(name), "utf8");
 const number = (value) => value.toLocaleString("en-US");
-const countMarker = /<!-- count:([a-z-]+) -->[^]*?<!-- \/count -->/gu;
+const countMarker = /<!-- count:([a-z-]+) -->.*?<!-- \/count -->/gsu;
 
 const markers = (text, values) => text.replace(countMarker, (original, key) =>
   key in values ? "<!-- count:" + key + " -->" + values[key] + "<!-- /count -->" : original,

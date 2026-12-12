@@ -64,8 +64,11 @@ export function bookStates(index, catalogue, heldCells) {
     const status = book.has(key) ? "drawn" : held.has(key) ? "held" : "missing";
     cells[key] = { status, ...(crestIds === undefined ? {} : { crestIds }) };
     addCell(totals, status);
-    addCell(frames[cell.frame] ??= emptyBookCounts(), status);
-    addCell(pages[bookPageKey(cell)] ??= emptyBookCounts(), status);
+    const page = bookPageKey(cell);
+    frames[cell.frame] ??= emptyBookCounts();
+    pages[page] ??= emptyBookCounts();
+    addCell(frames[cell.frame], status);
+    addCell(pages[page], status);
   }
   return { cells, counts: { totals, frames, pages } };
 }

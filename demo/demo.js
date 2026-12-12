@@ -27,7 +27,7 @@ const say = (key, values) => {
   // A key is never shown: a word the language lacks is said in English, and one English lacks too is an error the demo's tests fail on.
   const word = WORDS[language.lang][key] ?? WORDS.en[key] ?? "";
   if (!(key in WORDS.en)) console.error(`The demo has no word for "${key}"`);
-  return values === undefined ? word : word.replace(/\{(\w+)\}/g, (whole, name) => String(values[name] ?? ""));
+  return values === undefined ? word : word.replace(/\{(\w+)\}/g, (_whole, name) => String(values[name] ?? ""));
 };
 const ja = () => language.lang === "ja";
 const nameOf = (record) => (ja() ? record.name.ja : record.name.en);
@@ -410,7 +410,8 @@ const paintGrid = (found, ranked, grouped) => {
     const family = motifFamily(one.id);
     if (family.chapter !== chapter) {
       chapter = family.chapter;
-      nodes.push(make("h3", { className: "chapter-head", textContent: chapterName(chapter) }), (list = make("div", { className: "family-list" })));
+      list = make("div", { className: "family-list" });
+      nodes.push(make("h3", { className: "chapter-head", textContent: chapterName(chapter) }), list);
     }
     const { shown, inFrames } = grouped ? groupFrames(one.records) : { shown: one.records, inFrames: new Map() };
     const section = make("section", { className: "family" }, familyHeader(family, one.records.length, MANIFEST.filter((record) => record.family === one.id).length), make("ul", { className: "grid" }, ...shown.map((record) => crestTile(record, ranked, inFrames.get(record.id) ?? 0))));

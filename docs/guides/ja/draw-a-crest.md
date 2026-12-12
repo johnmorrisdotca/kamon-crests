@@ -93,7 +93,7 @@ Node 24以降、pnpm、gitが要ります。
 git clone https://github.com/<you>/kamon-crests.git
 cd kamon-crests
 pnpm install
-pnpm exec playwright install chromium   # 一度だけ：絵、プレビュー、デモのテストが使うブラウザー
+pnpm exec playwright install chromium webkit   # 一度だけ。デモのテストと画像の作成に使います。
 git checkout -b draw/<crest-id>        # 家紋一つ、または少しのまとまりごとに一つのブランチ
 pnpm check                              # 何か変える前に通ることを確かめる
 ```
@@ -191,7 +191,7 @@ docs/construction-rules.md、docs/guides/ja/draw-a-crest.md。それから、す
    コモンズから取った全体の数がいくつかある場合は除きます）。組み立ての中に、当てはめの跡がないか
    探してください：小数の桁が多い、少しずつずらした数、絵と比べるスクリプト。
 5. 言葉：日本語名は正しいか、読みは正しいか、作図の説明は組み立てのとおりか。
-6. `pnpm check` と `pnpm test:demo` を実行して結果を報告してください。
+6. `pnpm check` と `KAMON_TEST_PORT=8451 pnpm test:demo` を実行して結果を報告してください。作業ツリーに割り当てられたポートがあればそちらを使います。
 7. コミット：どれも人が作者になっていて、モデルやツールを共著者とするトレーラー、
    ツールが作ったと書く行、ツールやモデルの名前がどこにもないか。
 

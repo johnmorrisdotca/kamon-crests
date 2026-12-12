@@ -1,11 +1,12 @@
-// The demo's own tests: a real browser, real taps. `pnpm test:demo` builds the demo and runs them. Port 8451 is this
-// project's tests' port; it is named here and in the server's command, so a run never lands on another session's server.
-// A second checkout or worktree runs its tests on a port of its own from the project's block: `KAMON_TEST_PORT=8456 pnpm test:demo`.
+// The demo's own tests. Name port 8451 or a free worktree port, for example `KAMON_TEST_PORT=8456 pnpm test:demo`.
 import process from "node:process";
 
 import { defineConfig, devices } from "@playwright/test";
 
-const port = Number(process.env.KAMON_TEST_PORT ?? 8451);
+const port = Number(process.env.KAMON_TEST_PORT);
+if (!Number.isInteger(port) || (port !== 8451 && (port < 8453 || port > 8474))) {
+  throw new Error("Set KAMON_TEST_PORT to 8451 or a free worktree port from 8453 to 8474.");
+}
 const phone = { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true };
 
 export default defineConfig({

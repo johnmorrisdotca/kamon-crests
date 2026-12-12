@@ -125,11 +125,12 @@
   },
   "scripts": {
     "build": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\" && tsup && node scripts/build-extras.ts",
-    "lint": "eslint .",
-    "typecheck": "tsc -p tsconfig.check.json",
+    "lint": "biome lint",
+    "typecheck": "tsc --noEmit -p tsconfig.check.json",
     "test": "vitest run",
+    "test:coverage": "vitest run --coverage --exclude src/slivers.test.ts && vitest run src/slivers.test.ts",
     "test:package": "pnpm build && node scripts/check-package.mjs",
-    "check": "pnpm lint && pnpm typecheck && pnpm build && node scripts/check-docs.mjs && pnpm test && node scripts/check-package.mjs",
+    "check": "pnpm lint && pnpm typecheck && pnpm build && node scripts/check-docs.mjs && pnpm test:coverage && node scripts/check-package.mjs",
     "prepublishOnly": "pnpm check",
     "data": "node scripts/build-data.ts",
     "site": "pnpm build && node scripts/site.mjs && kazoku-family-css site && kazoku-parts site",
@@ -141,27 +142,22 @@
     "contributors": "node scripts/contributors-readme.mjs"
   },
   "devDependencies": {
-    "@eslint/js": "^9.0.0",
-    "@johnmorrisdotca/kazoku-ui": "^1.3.0",
+    "@axe-core/playwright": "4.14.1",
+    "@biomejs/biome": "2.6.10",
+    "@johnmorrisdotca/kazoku-ui": "^1.5.0",
     "@playwright/test": "1.64.0",
     "@types/node": "^24.0.0",
     "@types/react": "^19.3.3",
+    "@vitest/coverage-v8": "5.1.1",
     "esbuild": "^0.28.2",
-    "eslint": "^9.0.0",
     "marked": "^18.0.0",
     "pagefind": "^1.5.2",
     "tsup": "^8.5.0",
     "typescript": "~5.9.0",
-    "typescript-eslint": "^8.0.0",
-    "vitest": "^5.0.0"
+    "vitest": "5.1.1"
   },
   "publishConfig": {
     "access": "public"
   },
-  "packageManager": "pnpm@10.34.10",
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "esbuild"
-    ]
-  }
+  "packageManager": "pnpm@10.34.10"
 }

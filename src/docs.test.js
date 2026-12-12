@@ -67,7 +67,11 @@ describe("the repository's own files", () => {
   it("names no tool that wrote anything, and carries no attribution line", () => {
     const banned = new RegExp([["Co-Authored", "By"].join("-"), ["Generated", "with"].join(" "), ["Clau", "de"].join(""), ["Anthro", "pic"].join(""), ["Chat", "GPT"].join(""), ["Copi", "lot"].join("")].join("|"), "i");
     const skip = new Set(["node_modules", ".git", "dist", "site", "test-results", "playwright-report", "pnpm-lock.yaml"]);
-    const walk = (dir) => readdirSync(dir).flatMap((name) => (skip.has(name) ? [] : statSync(join(dir, name)).isDirectory() ? walk(join(dir, name)) : [join(dir, name)]));
+    const walk = (dir) => readdirSync(dir).flatMap((name) => {
+      const file = join(dir, name);
+      if (skip.has(name) || file === "coverage") return [];
+      return statSync(file).isDirectory() ? walk(file) : [file];
+    });
     for (const file of walk(".").filter((one) => /\.(md|ts|js|mjs|json|yml|yaml|css|cff|html)$/.test(one))) expect(readFileSync(file, "utf8").match(banned)?.[0], file).toBeUndefined();
   });
 });

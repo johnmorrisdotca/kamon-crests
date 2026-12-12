@@ -10,7 +10,7 @@ const language = familyLanguage({ id: "kamon-crests", words: WORDS, onChange: ()
 const say = (key, values) => {
   const word = WORDS[language.lang][key] ?? WORDS.en[key] ?? "";
   if (!(key in WORDS.en)) console.error(`The demo has no word for "${key}"`);
-  return values === undefined ? word : word.replace(/\{(\w+)\}/g, (whole, name) => String(values[name] ?? ""));
+  return values === undefined ? word : word.replace(/\{(\w+)\}/g, (_whole, name) => String(values[name] ?? ""));
 };
 const ja = () => language.lang === "ja";
 const number = (n) => n.toLocaleString("en-US");

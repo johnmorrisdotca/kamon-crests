@@ -663,7 +663,9 @@ export interface Facets {
  */
 export const facets = (records: readonly CrestRecord[] = MANIFEST, query?: CrestQuery): Facets & { kinds: Record<string, number>; turns: Record<string, number> } => {
   const out = { frames: {}, motifs: {}, counts: {}, arrangements: {}, kinds: {}, turns: {}, usedBy: {}, origins: {} };
-  const bump = (table: Record<string, number>, key: string): void => void (table[key] = (table[key] ?? 0) + 1);
+  const bump = (table: Record<string, number>, key: string): void => {
+    table[key] = (table[key] ?? 0) + 1;
+  };
   const match = query === undefined ? undefined : matchQuery(query);
   for (const record of records) {
     const result = match?.(record);

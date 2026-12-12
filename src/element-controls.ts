@@ -105,7 +105,7 @@ export const step = async (host: Host, n: number, turn: number): Promise<number>
   host.tools = tools;
   // A drawing held on its last step, when played, starts again; on any other, it goes on with the next.
   host.from = () => (host.stepped === null ? (host.held ?? 0) : host.stepped === construction.steps.length - 1 ? 0 : (tools.stepTimes(construction)[host.stepped + 1] ?? 0));
-  host.stepped = n === n ? Math.max(-1, Math.min(construction.steps.length - 1, Math.round(n))) : (construction.rest ?? construction.steps.length - 1);
+  host.stepped = Number.isNaN(n) ? (construction.rest ?? construction.steps.length - 1) : Math.max(-1, Math.min(construction.steps.length - 1, Math.round(n)));
   host.held = host.stepped < 0 ? 0 : tools.stepTimes(construction)[host.stepped];
   // The switches: the guides, the centre dots, the width numbers, the fill and the compass arm, each left out when its attribute is `off`, and the widths key, left out or put below the same way.
   const on = (name: string): boolean => host.getAttribute(name) !== "off";

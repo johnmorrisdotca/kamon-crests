@@ -97,7 +97,7 @@ const distance2 = (site: Uint8Array): Float64Array => {
 };
 
 /** The ink thinner than `width` units: what is left of the ink once every disc of that width that fits in it has been taken out and put back. Returns its pieces' longest sides, in units. */
-export const slivers = (ink: Uint8Array, width: number): number[] => {
+const slivers = (ink: Uint8Array, width: number): number[] => {
   const radius = width / 2 / PIXEL;
   const paper = new Uint8Array(ink.length);
   for (let i = 0; i < ink.length; i += 1) paper[i] = ink[i] === 1 ? 0 : 1;

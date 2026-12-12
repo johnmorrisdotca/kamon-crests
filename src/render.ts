@@ -378,7 +378,9 @@ export const arcsOf = (d: string): Arc[] => {
       const h = (Math.sqrt(Math.max(0, r * r - (chord * chord) / 4)) * (large === sweep ? -1 : 1)) / chord;
       const [cx, cy] = [(x + nx) / 2 + h * (y - ny), (y + ny) / 2 + h * (nx - x)];
       const round = (((Math.atan2(ny - cy, nx - cx) - Math.atan2(y - cy, x - cx)) * 180) / Math.PI + 720) % 360;
-      arcs.push({ cx, cy, x, y, turn: sweep ? round : round - 360, from: length, to: (length += (r * (sweep ? round : 360 - round) * Math.PI) / 180) });
+      const from = length;
+      length += (r * (sweep ? round : 360 - round) * Math.PI) / 180;
+      arcs.push({ cx, cy, x, y, turn: sweep ? round : round - 360, from, to: length });
     } else length += chord;
     [x, y] = [nx, ny];
   }
@@ -498,8 +500,8 @@ const keyOf = (construction: Construction, where: AnimateOptions["widthsKey"]): 
     if (row !== null) last[row] = [r, half];
     labels.set(width, row);
   }
-  // Below the crest, the bar is centred under it exactly.
-  if (!upright) return { box: "0 0 200 226", x: (200 - longest) / 2, y: 207, upright, radii, at, longest, broken, labels };
+  // Centre the bar below the crest with room for the bold number above it.
+  if (!upright) return { box: "0 0 200 226", x: (200 - longest) / 2, y: 208, upright, radii, at, longest, broken, labels };
   // Beside it, the bar stands just right of the crest's square, from a dot near the foot, with room left of it for the bold
   // number and right of it for two columns of the scale's; the box is as tall as the crest, or as the bar where that is longer.
   const digits = Math.max(...[...radii.keys()].map((width) => String(width).length));
@@ -675,7 +677,11 @@ const piecesOf = (d: string): { d: string; from: number; to: number }[] => {
   const total = lengths.reduce((sum, one) => sum + one, 0) || 1;
   let at = 0;
 
-  return pieces.map((piece, i) => ({ d: piece, from: at / total, to: (at += lengths[i]) / total }));
+  return pieces.map((piece, i) => {
+    const from = at / total;
+    at += lengths[i];
+    return { d: piece, from, to: at / total };
+  });
 };
 
 /** The pen draws about this many units of outline a second, over 2.5 to 4 seconds a step, and all the crest's inking is held to about INK_ALL seconds. */
@@ -1117,7 +1123,10 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
   const turnFill = new Map<number, Timed>();
   construction.steps.forEach((step, i) => {
     const times = plan.at[i];
-    if (step.op === "white") (whiteAt[step.shape] ??= [])[step.line] = times;
+    if (step.op === "white") {
+      whiteAt[step.shape] ??= [];
+      whiteAt[step.shape][step.line] = times;
+    }
     if (step.op === "trace" || step.op === "thicken") {
       // With the pen, each shape has its own part of the step, in order, as long as it is long; without it, they are done together.
       const sum = lengths[i].reduce((a, b) => a + b, 0);

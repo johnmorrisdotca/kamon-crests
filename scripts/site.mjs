@@ -43,12 +43,13 @@ const revisionHistory = JSON.parse(readFileSync("dist/revisions.json", "utf8")).
 // A hollyhock-like trefoil of rings in the family's green.
 const ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%232f5d4a'/%3E%3Ccircle cx='50' cy='50' r='34' fill='none' stroke='%23f3efe4' stroke-width='6'/%3E%3Cg fill='%23f3efe4'%3E%3Ccircle cx='50' cy='34' r='9'/%3E%3Ccircle cx='36' cy='58' r='9'/%3E%3Ccircle cx='64' cy='58' r='9'/%3E%3C/g%3E%3C/svg%3E";
 
-const escape = (text) => String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const row = (help, content, extra = "") => `<div class="fam-row"${extra} data-help-en="${escape(help[0])}" data-help-ja="${escape(help[1])}">${content}</div>`;
+const escapeHtml = (text) => String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const row = (help, content, extra = "") => `<div class="fam-row"${extra} data-help-en="${escapeHtml(help[0])}" data-help-ja="${escapeHtml(help[1])}">${content}</div>`;
 const choices = (name, say, help) => row(help, `<span class="fam-label" data-say="${say}"></span><div class="choices" id="${name}-row" data-testid="${name}-row" role="group" data-say-label="${say}"></div>`);
 
 const catalogue = `<section class="fam-panels" id="catalogue-panel" role="tabpanel" aria-labelledby="tab-catalogue" data-testid="catalogue-panel">
         <div class="fam-panel">
+          <h2 class="fam-sr" data-say="tab_catalogue"></h2>
           <p class="blurb" id="blurb" data-testid="blurb" data-say="blurb_catalogue"></p>
           <div id="catalogue-browse"><div class="browse-controls" id="browse-controls">
           <div class="browse-tools">
@@ -308,6 +309,7 @@ const page = (archived) => `<!doctype html>
     })}
     <link rel="icon" href="${ICON}" />
     <link rel="stylesheet" href="family.css" />
+    <link rel="stylesheet" href="accessibility.css" />
     <link rel="stylesheet" href="kamon.css" />
     <link rel="stylesheet" href="samurai.css" />
     <link rel="stylesheet" href="book.css" />
@@ -335,7 +337,7 @@ const page = (archived) => `<!doctype html>
         <h2 id="more-title" data-say="moreTitle"></h2>
         <p data-say="moreText"></p>
         <ul class="uses">
-          ${uses.map((line) => `<li><code>${escape(line)}</code></li>`).join("\n          ")}
+          ${uses.map((line) => `<li><code>${escapeHtml(line)}</code></li>`).join("\n          ")}
         </ul>
       </section>
       ${familyFooter({ id })}
@@ -376,6 +378,7 @@ const coveragePage = (list) => {
     })}
     <link rel="icon" href="${ICON}" />
     <link rel="stylesheet" href="../family.css" />
+    <link rel="stylesheet" href="../accessibility.css" />
     <link rel="stylesheet" href="../kamon.css" />
     <link rel="stylesheet" href="../coverage.css" />
   </head>
@@ -421,7 +424,7 @@ const redirectTab = (tab, title) => `<!doctype html>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>${escape(title)}</title>
+    <title>${escapeHtml(title)}</title>
     <script>
       const next = new URL(location.pathname.endsWith("/") ? "../" : "./", location.href);
       next.search = location.search;
@@ -430,7 +433,7 @@ const redirectTab = (tab, title) => `<!doctype html>
       location.replace(next.href);
     </script>
   </head>
-  <body><a href="../?tab=${tab}">${escape(title)}</a></body>
+  <body><a href="../?tab=${tab}">${escapeHtml(title)}</a></body>
 </html>
 `;
 
@@ -440,6 +443,7 @@ const searchPage = `<!doctype html>
     ${familyHead({ id, title: `Kamon Crests 家紋 · ${WORDS.en.search} / ${WORDS.ja.search}`, description: WORDS.en.search_hint })}
     <link rel="icon" href="${ICON}" />
     <link rel="stylesheet" href="family.css" />
+    <link rel="stylesheet" href="accessibility.css" />
     <link rel="stylesheet" href="search.css" />
   </head>
   <body>
@@ -488,6 +492,7 @@ const buildPage = () => {
     })}
     <link rel="icon" href="${ICON}" />
     <link rel="stylesheet" href="../family.css" />
+    <link rel="stylesheet" href="../accessibility.css" />
     <link rel="stylesheet" href="../kamon.css" />
     <link rel="stylesheet" href="../build.css" />
   </head>
@@ -583,7 +588,7 @@ import construction from "@johnmorrisdotca/kamon-crests/steps/mitsuba-aoi";</pre
 writeFileSync("site/api.css", API_CSS);
 // The reference page says the pages' names and the Menu's words as the demo does.
 const apiWords = Object.fromEntries(["en", "ja"].map((lang) => [lang, { ...API_WORDS[lang], ...Object.fromEntries(NAV_KEYS.map((key) => [key, WORDS[lang][key]])) }]));
-writeFileSync("site/api.html", apiPage({ id, name: "Kamon Crests", icon: ICON, api, header: siteHeader({ id, page: "api", base: "" }), words: apiWords }));
+writeFileSync("site/api.html", apiPage({ id, name: "Kamon Crests", icon: ICON, api, header: siteHeader({ id, page: "api", base: "" }), head: '<link rel="stylesheet" href="accessibility.css" />', words: apiWords }));
 // GitHub Pages lets a browser keep a file for ten minutes, so the page of a new build could run the script of the last one. Every
 // local script and stylesheet address says which build it is from, in the pages and in each module's own imports (every import
 // of a module the same, or it would be loaded twice): the commit on Pages, the version in a build made by hand.

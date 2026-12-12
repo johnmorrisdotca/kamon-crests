@@ -20,7 +20,7 @@ const language = familyLanguage({ id: "kamon-crests", words: WORDS, onChange: ()
 const say = (key, values, lang = language.lang) => {
   const word = WORDS[lang][key] ?? WORDS.en[key] ?? "";
   if (!(key in WORDS.en)) console.error(`The demo has no word for "${key}"`);
-  return values === undefined ? word : word.replace(/\{(\w+)\}/g, (whole, name) => String(values[name] ?? ""));
+  return values === undefined ? word : word.replace(/\{(\w+)\}/g, (_whole, name) => String(values[name] ?? ""));
 };
 const ja = () => language.lang === "ja";
 const termName = (one) => (ja() ? one.ja : one.en);
@@ -215,7 +215,8 @@ const renderName = async (mine) => {
 let token = 0;
 let names = { en: "", ja: "" };
 const refresh = async () => {
-  const mine = (token += 1);
+  token += 1;
+  const mine = token;
   renderControls();
   remember();
   const key = keyOf();
@@ -231,7 +232,7 @@ const refresh = async () => {
   }
   document.querySelector("main").dataset.ready = "true";
 };
-let sayPlayer = () => {};
+let sayPlayer = () => undefined;
 const render = () => {
   sayAll();
   sayPlayer();

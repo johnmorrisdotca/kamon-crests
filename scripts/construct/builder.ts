@@ -295,7 +295,8 @@ export class Builder {
     this.inking = part;
     const place = this.layOut(placed);
     // The unit drawn is 0; each other place it is turned to is the next number, the same for every shape of the unit.
-    const places = (this.places[part] ??= []);
+    this.places[part] ??= [];
+    const places = this.places[part];
     const key = `${place.turn} ${place.flip}`;
     if (place.turn !== undefined && !places.includes(key)) places.push(key);
     const outline = placed.outline?.d(this.decimals);

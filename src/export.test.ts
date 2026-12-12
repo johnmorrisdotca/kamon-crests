@@ -1,4 +1,6 @@
-import { describe, expect, it } from "vitest";
+import assert from "node:assert/strict";
+
+import { afterEach, describe, expect, it, vi } from "vitest";
 
 import { tagsOf } from "../scripts/test-helpers";
 import { exportCrestPng, exportCrestSvg } from "./export";
@@ -64,5 +66,91 @@ describe("crest artwork exports", () => {
     expect(file.revision).toBe(1);
     expect(file.data).toContain("<desc>Earlier drawing. · 以前の図。</desc>");
     expect(tagsOf(file.data).filter(({ name }) => name === "path").map(({ attributes }) => attributes.d)).toEqual([shape.d]);
+  });
+
+  it("fits a stroked curve using its extremum between the endpoints and keeps the whole stroke", async () => {
+    const shape = { part: "frame", kind: "stroke", width: 4, group: 1, d: "M20 100C20 20 180 20 180 100" } as const;
+    const file = await exportCrestSvg("janome", {
+      drawing: { revision: 1, shapes: [shape], description: { en: "Ink & paper.", ja: "墨と紙。" } },
+      crop: "ink", padding: 0,
+    });
+    expect(file?.data).toContain('viewBox="18 -12 164 164"');
+    expect(file?.data).toContain("Ink &amp; paper. · 墨と紙。");
+  });
+
+  it("includes a reversed disc in the crop and separates the disc ink, foreground and paper", async () => {
+    const shape = { part: "frame", kind: "fill", group: 1, d: "M75 80h50v30H75Z" } as const;
+    const file = await exportCrestSvg("janome", {
+      drawing: { revision: 1, shapes: [shape], description: { en: "A rectangle.", ja: "長方形。" } },
+      crop: "ink", padding: 0, reversed: true, discRadius: 40,
+      color: "#123456", background: "#ffffff", discColor: "#abcdef",
+    });
+    expect(file?.data).toContain('viewBox="60 60 80 80"');
+    expect(file?.data).toContain('<rect x="60" y="60" width="80" height="80" fill="#ffffff"/>');
+    expect(file?.data).toContain('<circle cx="100" cy="100" r="40" fill="#123456"/>');
+    expect(file?.data).toContain('fill="#abcdef"');
+  });
+});
+
+describe("PNG export", () => {
+  afterEach(() => {
+    vi.unstubAllGlobals();
+    vi.restoreAllMocks();
+  });
+
+  const browser = ({ load = true, context = true, blob = new Blob(["artwork"], { type: "image/png" }) }: {
+    load?: boolean; context?: boolean; blob?: Blob | null;
+  } = {}) => {
+    class RasterImage {
+      onload?: () => void;
+      onerror?: () => void;
+      set src(_url: string) {
+        if (load) this.onload?.();
+        else this.onerror?.();
+      }
+    }
+    const drawImage = vi.fn();
+    const toBlob = vi.fn((done: (value: Blob | null) => void) => done(blob));
+    const canvas = { width: 0, height: 0, getContext: vi.fn(() => context ? { drawImage } : null), toBlob };
+    const createElement = vi.fn(() => canvas);
+    vi.stubGlobal("Image", RasterImage);
+    vi.stubGlobal("document", { createElement });
+    const createUrl = vi.spyOn(URL, "createObjectURL").mockReturnValue("blob:artwork");
+    const revokeUrl = vi.spyOn(URL, "revokeObjectURL").mockImplementation(() => undefined);
+    return { blob, canvas, createElement, createUrl, drawImage, revokeUrl, toBlob };
+  };
+
+  it("uses pixel dimensions for the SVG and canvas, returns the encoded PNG and releases the source URL", async () => {
+    const raster = browser();
+    const file = await exportCrestPng("janome", 256, { millimeters: 80 });
+    const svg = raster.createUrl.mock.calls[0][0];
+    assert(svg instanceof Blob);
+    const source = await svg.text();
+    expect(source).toContain('<svg width="256" height="256"');
+    expect(source).not.toContain("80mm");
+    expect(raster.createElement).toHaveBeenCalledWith("canvas");
+    expect(raster.canvas).toMatchObject({ width: 256, height: 256 });
+    expect(raster.canvas.getContext).toHaveBeenCalledWith("2d");
+    expect(raster.drawImage).toHaveBeenCalledWith(expect.any(Object), 0, 0, 256, 256);
+    expect(raster.toBlob).toHaveBeenCalledWith(expect.any(Function), "image/png");
+    expect(file).toMatchObject({ filename: `janome-r${manifest("janome")?.revision}-v${VERSION}-256px.png`, data: raster.blob });
+    expect(raster.revokeUrl).toHaveBeenCalledExactlyOnceWith("blob:artwork");
+  });
+
+  it.each([
+    [{ load: false }, "The SVG could not be loaded"],
+    [{ context: false }, "A canvas is required to export PNG"],
+    [{ blob: null }, "The PNG could not be encoded"],
+  ] as const)("releases the source URL if rasterization fails (%j)", async (failure, message) => {
+    const { revokeUrl } = browser(failure);
+    await expect(exportCrestPng("janome", 128)).rejects.toThrow(message);
+    expect(revokeUrl).toHaveBeenCalledExactlyOnceWith("blob:artwork");
+  });
+
+  it("does not allocate a browser URL for an unknown crest or a fractional size", async () => {
+    const { createUrl } = browser();
+    await expect(exportCrestPng("unknown-crest", 128)).resolves.toBeNull();
+    await expect(exportCrestPng("janome", 127.5)).rejects.toThrow("pixels must be an integer");
+    expect(createUrl).not.toHaveBeenCalled();
   });
 });

@@ -322,7 +322,10 @@ const build = (): CustomElementConstructor => {
       const on = this.getAttribute("invert") === "on";
       if (svg === null || on === svg.hasAttribute("data-inverted")) return;
       svg.toggleAttribute("data-inverted", on);
-      if (!on) return svg.querySelectorAll(":scope > [data-disc]").forEach((node) => node.remove());
+      if (!on) {
+        svg.querySelectorAll(":scope > [data-disc]").forEach((node) => node.remove());
+        return;
+      }
       const make = (name: string): SVGGeometryElement => document.createElementNS("http://www.w3.org/2000/svg", name) as SVGGeometryElement;
       const [style, disc, probe] = [make("style"), make("circle"), make("path")];
       style.textContent = "svg[data-inverted]>:not(style,g[font-size],[data-disc]){color:var(--kamon-paper,Canvas)}";
@@ -476,7 +479,7 @@ const build = (): CustomElementConstructor => {
     async step(n: number): Promise<number> {
       const turn = ++this.drawing;
       // At once, so that a second key pressed before this one lands steps on from it.
-      if (this.construction !== null && n === n) this.stepped = Math.max(-1, Math.min(this.construction.steps.length - 1, Math.round(n)));
+      if (this.construction !== null && !Number.isNaN(n)) this.stepped = Math.max(-1, Math.min(this.construction.steps.length - 1, Math.round(n)));
 
       return (await import("./element-controls.js")).step(this as unknown as Host, n, turn);
     }
@@ -566,8 +569,12 @@ const build = (): CustomElementConstructor => {
           const [whole, animate] = await Promise.all([crestSteps(crestId), import("./animate.js")]);
           if (turn !== this.drawing) return;
           const construction = this.seen(whole, animate);
-          svg = construction === null ? null : animate.animatedSvg(construction, { speed: this.pace, loop: (this as unknown as KamonCrestElement).loop, exit: this.exiting(), guides: this.getAttribute("guides") !== "off", widthsKey: this.keyed(), id: `kc${(counter += 1)}` });
-          if (construction !== null) duration = (animate.durationOf(construction) - from) / this.pace;
+          if (construction === null) svg = null;
+          else {
+            counter += 1;
+            svg = animate.animatedSvg(construction, { speed: this.pace, loop: (this as unknown as KamonCrestElement).loop, exit: this.exiting(), guides: this.getAttribute("guides") !== "off", widthsKey: this.keyed(), id: `kc${counter}` });
+            duration = (animate.durationOf(construction) - from) / this.pace;
+          }
           this.construction = construction;
           this.tools = animate;
         } else {

@@ -93,7 +93,7 @@ You need Node 24 or later, pnpm and git.
 git clone https://github.com/<you>/kamon-crests.git
 cd kamon-crests
 pnpm install
-pnpm exec playwright install chromium   # once: the browser the pictures, the preview and the demo tests use
+pnpm exec playwright install chromium webkit   # once, for the demo tests and pictures
 git checkout -b draw/<crest-id>        # one branch per crest or small batch
 pnpm check                              # make sure it passes before you change anything
 ```
@@ -194,7 +194,7 @@ Read docs/construction-rules.md and docs/guides/draw-a-crest.md first.
    decimal places, numbers nudged a little at a time, scripts that compare against a picture.
 5. The words: is the Japanese name right, is the reading right, does the construction note match what
    the build does?
-6. Run `pnpm check` and `pnpm test:demo` and report the results.
+6. Run `pnpm check` and `KAMON_TEST_PORT=8451 pnpm test:demo` and report the results. Use your worktree's port if it has one.
 7. Commits: is every one authored by a person, with no co-author trailer naming a model or tool, no
    line saying a tool made the change, and no tool or model name anywhere?
 
