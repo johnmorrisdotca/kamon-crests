@@ -430,7 +430,7 @@ export const hosoMitsuDomoe = defineCrest({
   reading: "ほそみつどもえ",
   romaji: "hoso mitsudomoe",
   frame: "ring-thin",
-  motifs: [{ motif: "tomoe", count: 3, arrangement: "radial", turn: "left" }],
+  motifs: [{ motif: "tomoe", count: 3, arrangement: "radial" }],
   families: [],
   aliases: ["細三ッともゑ"],
   construction: {
@@ -452,7 +452,7 @@ export const komochiMitsuDomoe = defineCrest({
   reading: "こもちみつどもえ",
   romaji: "komochi mitsudomoe",
   frame: "none",
-  motifs: [{ motif: "tomoe", count: 3, arrangement: "radial", turn: "right" }],
+  motifs: [{ motif: "tomoe", count: 3, arrangement: "radial" }],
   families: [],
   aliases: ["子持三ッともゑ"],
   construction: {
@@ -496,7 +496,7 @@ export const hanareMitsuDomoe = defineCrest({
   reading: "はなれみつどもえ",
   romaji: "hanare mitsudomoe",
   frame: "none",
-  motifs: [{ motif: "tomoe", count: 3, arrangement: "radial", turn: "right" }],
+  motifs: [{ motif: "tomoe", count: 3, arrangement: "radial" }],
   families: [],
   aliases: ["たち□ともゑ"],
   construction: {
@@ -518,7 +518,7 @@ export const sujiIriMitsuDomoe = defineCrest({
   reading: "すじいりみつどもえ",
   romaji: "suji iri mitsudomoe",
   frame: "none",
-  motifs: [{ motif: "tomoe", count: 3, arrangement: "radial", turn: "right" }],
+  motifs: [{ motif: "tomoe", count: 3, arrangement: "radial" }],
   families: [],
   aliases: ["striped triple tomoe", "三ッ巴□せを"],
   construction: {
