@@ -4290,6 +4290,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `migi-futatsu-tomoe` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳にあるのは左向きの「左り二ッともゑ」（11コマ、右頁、三段目、右から一列目）だけです。この紋は、その図を左右反転したもので、寸法はすべてその図のとおりです。 | No cell of its own in the 1892 crest book: the book has only the left-turning 左り二ッともゑ (frame 11, right page, third row, first column). This is that cell reflected left to right, every number as there. |
 | `migi-futatsu-tomoe` family | 小山 (こやま) | Koyama |
 | `migi-futatsu-tomoe` family source | 小山（藤原氏秀郷流） — 沼田頼輔『日本紋章学』641コマ | Koyama (Fujiwara, Hidesato line) — Numata, Japanese Heraldry, frame 641 |
+| `hanare-mitsu-domoe` name | 離れ三つ巴 (はなれみつどもえ) | Three separated round tomoe |
+| `hanare-mitsu-domoe` construction | 丸い巴を三角に並べます。一つずつ、縁から巻いた白い切れ込みを入れます。 | Three round lobes stand in a triangle. Each circle has a curled paper cut that opens at its edge. |
+| `hanare-mitsu-domoe` note | 名は三つ離れた巴を表した仮のもので、紋帳の名には読めない字が残ります。一つの丸を120度ずつ回します。 | The working name describes the three separate tomoe, and the printed name is partly unread. Repeat the round unit by equal thirds. |
+| `hanare-mitsu-domoe` source, place | 右頁、一段目、右から四列目「たち□ともゑ」 | right page, first row, fourth column from the right: たち□ともゑ |
 | `hidari-mitsu-tomoe` name | 左三つ巴 (ひだりみつどもえ) | Left three-comma tomoe |
 | `hidari-mitsu-tomoe` construction | 本の三つ巴を左右に返します。外円を三等分し、丸い頭を、頭に接する肩の弧で外円につなぎます。外円上の一つ前の点から尾の弧を頭まで引きます。先のとがった三本の白いすき間も、巴とともに向きが逆になります。 | Reflect the printed three-comma form. Divide the outer circle into thirds, join each round head to it with a tangent shoulder and sweep the tail from the preceding rim point to the head. The three pointed paper channels turn the other way with the commas. |
 | `hidari-mitsu-tomoe` source, place | 右頁、三段目、右から二列目「右三ッともゑ」を左右反転 | right page, third row, second column from the right: 右三ッともゑ, reflected left to right |
@@ -4325,18 +4329,18 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hidari-mitsu-tomoe` family source | 石原、平井（宇多源氏佐々木庶流）、本間（清和源氏）、中沢（清和源氏） — 『日本紋章学』（1926年）639コマ | Ishihara · Hirai (Uda Genji, Sasaki junior branch) · Honma (Seiwa Genji) · Nakazawa (Seiwa Genji) — Japanese Heraldry (1926), frame 639 |
 | `hidari-mitsu-tomoe` family source | 松浦（嵯峨源氏）、堀、鎌田（藤原氏）、高山（平氏）、小池（藤原氏） — 『日本紋章学』（1926年）640コマ | Matsuura (Saga Genji) · Hori · Kamata (Fujiwara) · Takayama (Taira) · Koike (Fujiwara) — Japanese Heraldry (1926), frame 640 |
 | `hidari-mitsu-tomoe` family source | 桑原（菅原氏）、八木（日下部氏） — 『日本紋章学』（1926年）642コマ | Kuwabara (Sugawara clan) · Yagi (Kusakabe clan) — Japanese Heraldry (1926), frame 642 |
-| `kumi-tomoe` name | 組み巴 (くみともえ) | Interlaced tomoe |
-| `kumi-tomoe` construction | 三本の細い輪が、巻いた三つの頭の外側で組み合います。輪の先は次の帯の下を通り、頭の間に小さなあきができます。 | Three narrow rings weave around three curled heads. The ends of the rings pass under the next band and the heads enclose a small central opening. |
-| `kumi-tomoe` note | 一つの輪と頭を120度ずつ回します。白い切れ目は上を通る輪や頭に沿います。 | Turn a single band and head by equal thirds. The white cuts follow the overlying ring or head. |
-| `kumi-tomoe` source, place | 右頁、四段目、右から三列目「組ともゑ」 | right page, fourth row, third column from the right: 組ともゑ |
-| `hanare-mitsu-domoe` name | 離れ三つ巴 (はなれみつどもえ) | Three separated round tomoe |
-| `hanare-mitsu-domoe` construction | 丸い巴を三角に並べます。一つずつ、縁から巻いた白い切れ込みを入れます。 | Three round lobes stand in a triangle. Each circle has a curled paper cut that opens at its edge. |
-| `hanare-mitsu-domoe` note | 名は三つ離れた巴を表した仮のもので、紋帳の名には読めない字が残ります。一つの丸を120度ずつ回します。 | The working name describes the three separate tomoe, and the printed name is partly unread. Repeat the round unit by equal thirds. |
-| `hanare-mitsu-domoe` source, place | 右頁、一段目、右から四列目「たち□ともゑ」 | right page, first row, fourth column from the right: たち□ともゑ |
 | `komochi-mitsu-domoe` name | 子持ち三つ巴 (こもちみつどもえ) | Three tomoe with children |
 | `komochi-mitsu-domoe` construction | 広く曲がる三つの頭が、小さな巴を一つずつ抱きます。幅広い親と細い子を一緒に回します。 | Three wide curling heads each cradle a small second comma. The broad parents and their slender children turn together. |
 | `komochi-mitsu-domoe` note | 上の一対から大小の巴を作ります。組を120度ずつ離し、その中の小さな白を残します。 | Build the large and small comma from the upper pair. Set the three pairs 120° apart and keep the small gaps within them. |
 | `komochi-mitsu-domoe` source, place | 右頁、二段目、右から三列目「子持三ッともゑ」 | right page, second row, third column from the right: 子持三ッともゑ |
+| `kumi-tomoe` name | 組み巴 (くみともえ) | Interlaced tomoe |
+| `kumi-tomoe` construction | 三本の細い輪が、巻いた三つの頭の外側で組み合います。輪の先は次の帯の下を通り、頭の間に小さなあきができます。 | Three narrow rings weave around three curled heads. The ends of the rings pass under the next band and the heads enclose a small central opening. |
+| `kumi-tomoe` note | 一つの輪と頭を120度ずつ回します。白い切れ目は上を通る輪や頭に沿います。 | Turn a single band and head by equal thirds. The white cuts follow the overlying ring or head. |
+| `kumi-tomoe` source, place | 右頁、四段目、右から三列目「組ともゑ」 | right page, fourth row, third column from the right: 組ともゑ |
+| `suji-iri-mitsu-domoe` name | 筋入り三つ巴 (すじいりみつどもえ) | Three ribbed tomoe |
+| `suji-iri-mitsu-domoe` construction | 丸い中心と巻き込む一片を作ります。巻き目は接する二つの円弧で作り、湾曲した面に筋を扇状に引きます。一片を120度ずつ回します。 | Strike a round hub and a hooked sector. Its bend has two tangent circular arcs, with ruled ribs splayed across the curved panels. Repeat the sector by thirds of a turn. |
+| `suji-iri-mitsu-domoe` note | 銘の冒頭は三つ巴と読めますが、後半には判読しきれない箇所があります。筋を手がかりに名を付け、原図のまちまちな間隔は一片を回して整えました。 | The caption begins with three tomoe and its ending remains uncertain. The title describes the ribs. The irregular spacing of the print is made even by turning the first sector. |
+| `suji-iri-mitsu-domoe` source, place | 右頁、三段目、右から二列目「三ッ巴□せを」 | right page, third row, second column from the right: 三ッ巴□せを |
 | `migi-mitsu-tomoe` name | 右三つ巴 (みぎみつどもえ) | Right three-comma tomoe |
 | `migi-mitsu-tomoe` construction | 外円を三等分します。丸い頭を、頭に接する肩の弧で外円につなぎます。次の外円上の点から尾の内側の弧を頭まで引き、先のとがった白いすき間を残します。同じ巴を三分の一回転ずつ回して置きます。 | Divide the outer circle into three equal arcs. Join each round head to the rim with a tangent shoulder. Sweep the inner tail from the next rim point to the head, leaving a pointed paper channel. Repeat the same comma at each third turn. |
 | `migi-mitsu-tomoe` source, place | 右頁、三段目、右から二列目「右三ッともゑ」 | right page, third row, second column from the right: 右三ッともゑ |
@@ -4346,10 +4350,6 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `migi-mitsu-tomoe` family source | 野村（宇多源氏支流） — 沼田頼輔『日本紋章学』639コマ | Nomura (Uda Genji branch) — Numata, Japanese Heraldry, frame 639 |
 | `migi-mitsu-tomoe` family source | 馬場（清和源氏武田支流） — 『日本紋章学』（1926年）639コマ | Baba (Seiwa Genji, Takeda branch) — Japanese Heraldry (1926), frame 639 |
 | `migi-mitsu-tomoe` family source | 内山（藤原氏） — 『日本紋章学』（1926年）642コマ | Uchiyama (Fujiwara) — Japanese Heraldry (1926), frame 642 |
-| `suji-iri-mitsu-domoe` name | 筋入り三つ巴 (すじいりみつどもえ) | Three ribbed tomoe |
-| `suji-iri-mitsu-domoe` construction | 丸い中心と巻き込む一片を作ります。巻き目は接する二つの円弧で作り、湾曲した面に筋を扇状に引きます。一片を120度ずつ回します。 | Strike a round hub and a hooked sector. Its bend has two tangent circular arcs, with ruled ribs splayed across the curved panels. Repeat the sector by thirds of a turn. |
-| `suji-iri-mitsu-domoe` note | 銘の冒頭は三つ巴と読めますが、後半には判読しきれない箇所があります。筋を手がかりに名を付け、原図のまちまちな間隔は一片を回して整えました。 | The caption begins with three tomoe and its ending remains uncertain. The title describes the ribs. The irregular spacing of the print is made even by turning the first sector. |
-| `suji-iri-mitsu-domoe` source, place | 右頁、三段目、右から二列目「三ッ巴□せを」 | right page, third row, second column from the right: 三ッ巴□せを |
 | `maru-ni-hidari-futatsu-tomoe` name | 丸に左二つ巴 (まるにひだりふたつどもえ) | Left two-comma tomoe in a circle |
 | `maru-ni-hidari-futatsu-tomoe` construction | 直径の約10分の1の太さの輪の内側に、細い白線を残して左二つ巴を割り付けます。 | The left two-comma tomoe laid out in the room inside a ring about a tenth of the diameter thick, a narrow white line between them. |
 | `maru-ni-hidari-futatsu-tomoe` source, place | 右頁、四段目、右から一列目「丸に二ッともゑ」 | right page, fourth row, first column from the right: 丸に二ッともゑ |

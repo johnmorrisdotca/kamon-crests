@@ -997,12 +997,12 @@
 | 719 | `neji-tomoe` | 捩じ巴 | Twisted tomoe | tomoe | form | none | tomoe ×5 | 2958 |
 | 85 | `hidari-futatsu-tomoe` | 左二つ巴 | Left two-comma tomoe | tomoe | count | none | tomoe ×2 | 530 |
 | 86 | `migi-futatsu-tomoe` *variant* | 右二つ巴 | Right two-comma tomoe | tomoe | count | none | tomoe ×2 | 530 |
-| 87 | `hidari-mitsu-tomoe` | 左三つ巴 | Left three-comma tomoe | tomoe | count | none | tomoe ×3 | 633 |
-| 1135 | `kumi-tomoe` | 組み巴 | Interlaced tomoe | tomoe | count | none | tomoe ×3 | 1567 |
 | 1136 | `hanare-mitsu-domoe` | 離れ三つ巴 | Three separated round tomoe | tomoe | count | none | tomoe ×3 | 978 |
+| 87 | `hidari-mitsu-tomoe` | 左三つ巴 | Left three-comma tomoe | tomoe | count | none | tomoe ×3 | 633 |
 | 1134 | `komochi-mitsu-domoe` | 子持ち三つ巴 | Three tomoe with children | tomoe | count | none | tomoe ×3 | 1282 |
-| 88 | `migi-mitsu-tomoe` | 右三つ巴 | Right three-comma tomoe | tomoe | count | none | tomoe ×3 | 633 |
+| 1135 | `kumi-tomoe` | 組み巴 | Interlaced tomoe | tomoe | count | none | tomoe ×3 | 1567 |
 | 1148 | `suji-iri-mitsu-domoe` | 筋入り三つ巴 | Three ribbed tomoe | tomoe | count | none | tomoe ×3 | 21729 |
+| 88 | `migi-mitsu-tomoe` | 右三つ巴 | Right three-comma tomoe | tomoe | count | none | tomoe ×3 | 633 |
 | 139 | `maru-ni-hidari-futatsu-tomoe` | 丸に左二つ巴 | Left two-comma tomoe in a circle | tomoe | frame | ring-medium | tomoe ×2 | 678 |
 | 974 | `maru-ni-migi-futatsu-tomoe` *variant* | 丸に右二つ巴 | Right two-comma tomoe in a circle | tomoe | frame | ring-medium | tomoe ×2 | 678 |
 | 574 | `wachigai-tomoe` | 輪違い巴 | Two interlaced tomoe rings | tomoe | arrangement | none | tomoe ×2 | 1251 |

@@ -220,7 +220,7 @@ describe("composing", () => {
   });
 
   it("has guides before ink and each shape drawn exactly once, so the animation plays", () => {
-    for (const id of ["ume-bachi", "mitsuba-aoi", "hidari-hitotsu-tomoe", "kikyo", "agehacho", "mitsu-uroko"]) {
+    for (const id of ["ume-bachi", "mitsuba-aoi", "hidari-hitotsu-tomoe", units.get("bellflower").id, "agehacho", "mitsu-uroko"]) {
       const unit = unitConstructions.get(id);
       for (const combo of COMBOS) {
         const made = compose({ unit, ...combo }, TOOLS);
@@ -271,7 +271,7 @@ describe("composing", () => {
   });
 
   it("gives the animation its order: the circles by compass width, and the lines after", () => {
-    const made = compose({ unit: unitConstructions.get("kikyo"), frame: "ring-medium", arrangement: "ring", count: 5 }, TOOLS);
+    const made = compose({ unit: unitConstructions.get(units.get("bellflower").id), frame: "ring-medium", arrangement: "ring", count: 5 }, TOOLS);
     const kinds = made.guides.map((g) => g.type);
     expect(kinds.indexOf("line")).toBeGreaterThan(kinds.lastIndexOf("circle"));
     expect(made.guides[0].d).toBe(ringOf("ring-medium").guides[0].d);

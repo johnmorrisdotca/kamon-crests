@@ -6,8 +6,6 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
-## [1.17.0] - 2026-12-09
-
 ### Added
 
 - **筋入り三つ巴 (`suji-iri-mitsu-domoe`).** A three-tomoe round with splayed ribs and a round hub, from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、扇状の筋と丸い中心を持つ三つ巴を描きました。
@@ -79,6 +77,10 @@ All notable changes to this project are written here. The format follows
 - **三つ橘崩し (`mitsu-tachibana-kuzushi`).** Three inward-facing fruits round a small disc, from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、小さな丸を囲む橘の実三つを描きました。
 
 - **花橘 (`hana-tachibana`).** Budding sprays over a tachibana fruit from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、橘の実とつぼみの枝を描きました。
+
+## [1.17.0] - 2026-12-09
+
+### Added
 
 - **木村花梅 (`kimura-hana-ume`).** Overlapping plum blossoms on a bowed branch, drawn from frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、反った枝に重なる梅の花を描きました。
 

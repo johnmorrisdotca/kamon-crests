@@ -12355,6 +12355,20 @@ Variant: No cell of its own in the 1892 crest book: the book has only the left-t
 
 8 guides, 2 shapes, 18 steps.
 
+## Three separated round tomoe · 離れ三つ巴 (`hanare-mitsu-domoe`)
+
+Three round lobes stand in a triangle. Each circle has a curled paper cut that opens at its edge.
+
+丸い巴を三角に並べます。一つずつ、縁から巻いた白い切れ込みを入れます。
+
+Note: The working name describes the three separate tomoe, and the printed name is partly unread. Repeat the round unit by equal thirds. (名は三つ離れた巴を表した仮のもので、紋帳の名には読めない字が残ります。一つの丸を120度ずつ回します。)
+
+Measured: The three printed discs measure roughly 140–145 pixels across. Use circles of radius 44 on a radius of 51.5, and take the open white curl from the upper printed disc.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, first row, fourth column from the right: たち□ともゑ (右頁、一段目、右から四列目「たち□ともゑ」); public domain (保護期間満了); read 2026-12-09.
+
+9 guides, 3 shapes, 23 steps.
+
 ## Left three-comma tomoe · 左三つ巴 (`hidari-mitsu-tomoe`)
 
 Reflect the printed three-comma form. Divide the outer circle into thirds, join each round head to it with a tangent shoulder and sweep the tail from the preceding rim point to the head. The three pointed paper channels turn the other way with the commas.
@@ -12377,6 +12391,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 7 guides, 3 shapes, 16 steps.
 
+## Three tomoe with children · 子持ち三つ巴 (`komochi-mitsu-domoe`)
+
+Three wide curling heads each cradle a small second comma. The broad parents and their slender children turn together.
+
+広く曲がる三つの頭が、小さな巴を一つずつ抱きます。幅広い親と細い子を一緒に回します。
+
+Note: Build the large and small comma from the upper pair. Set the three pairs 120° apart and keep the small gaps within them. (上の一対から大小の巴を作ります。組を120度ずつ離し、その中の小さな白を残します。)
+
+Measured: The upper pair in frame 11 R r2c3 gives the rounded parent, about 170 pixels wide, and its roughly 96-pixel child. The two outlines are measured separately and the pair turns at exact thirds.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, second row, third column from the right: 子持三ッともゑ (右頁、二段目、右から三列目「子持三ッともゑ」); public domain (保護期間満了); read 2026-12-09.
+
+16 guides, 3 shapes, 36 steps.
+
 ## Interlaced tomoe · 組み巴 (`kumi-tomoe`)
 
 Three narrow rings weave around three curled heads. The ends of the rings pass under the next band and the heads enclose a small central opening.
@@ -12391,33 +12419,19 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 17 guides, 3 shapes, 49 steps.
 
-## Three separated round tomoe · 離れ三つ巴 (`hanare-mitsu-domoe`)
+## Three ribbed tomoe · 筋入り三つ巴 (`suji-iri-mitsu-domoe`)
 
-Three round lobes stand in a triangle. Each circle has a curled paper cut that opens at its edge.
+Strike a round hub and a hooked sector. Its bend has two tangent circular arcs, with ruled ribs splayed across the curved panels. Repeat the sector by thirds of a turn.
 
-丸い巴を三角に並べます。一つずつ、縁から巻いた白い切れ込みを入れます。
+丸い中心と巻き込む一片を作ります。巻き目は接する二つの円弧で作り、湾曲した面に筋を扇状に引きます。一片を120度ずつ回します。
 
-Note: The working name describes the three separate tomoe, and the printed name is partly unread. Repeat the round unit by equal thirds. (名は三つ離れた巴を表した仮のもので、紋帳の名には読めない字が残ります。一つの丸を120度ずつ回します。)
+Note: The caption begins with three tomoe and its ending remains uncertain. The title describes the ribs. The irregular spacing of the print is made even by turning the first sector. (銘の冒頭は三つ巴と読めますが、後半には判読しきれない箇所があります。筋を手がかりに名を付け、原図のまちまちな間隔は一片を回して整えました。)
 
-Measured: The three printed discs measure roughly 140–145 pixels across. Use circles of radius 44 on a radius of 51.5, and take the open white curl from the upper printed disc.
+Measured: Frame 8 R3 C2 shows three notched sectors, three contrasting fields of ribs in each, and a round hub. The rounded outer edge and the hub measure about 156 and 20 pixels in radius, giving 96 and 12 units. Set the curl with tangent radii 30 and 72 units from its measured bend. The printed notches lie at about 32°, 145°, and 246° from the right. Place them at 23°, 143°, and 263° to repeat the three sectors exactly. The visible cap, sweep and foot ribs fan from three separate centres measured in the print, with angular steps of 4.5°, 5.3° and 5.5° to regularise their spacing.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, first row, fourth column from the right: たち□ともゑ (右頁、一段目、右から四列目「たち□ともゑ」); public domain (保護期間満了); read 2026-12-09.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, right page, third row, second column from the right: 三ッ巴□せを (右頁、三段目、右から二列目「三ッ巴□せを」); public domain (保護期間満了); read 2026-12-09.
 
-9 guides, 3 shapes, 23 steps.
-
-## Three tomoe with children · 子持ち三つ巴 (`komochi-mitsu-domoe`)
-
-Three wide curling heads each cradle a small second comma. The broad parents and their slender children turn together.
-
-広く曲がる三つの頭が、小さな巴を一つずつ抱きます。幅広い親と細い子を一緒に回します。
-
-Note: Build the large and small comma from the upper pair. Set the three pairs 120° apart and keep the small gaps within them. (上の一対から大小の巴を作ります。組を120度ずつ離し、その中の小さな白を残します。)
-
-Measured: The upper pair in frame 11 R r2c3 gives the rounded parent, about 170 pixels wide, and its roughly 96-pixel child. The two outlines are measured separately and the pair turns at exact thirds.
-
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, second row, third column from the right: 子持三ッともゑ (右頁、二段目、右から三列目「子持三ッともゑ」); public domain (保護期間満了); read 2026-12-09.
-
-16 guides, 3 shapes, 36 steps.
+177 guides, 4 shapes, 216 steps.
 
 ## Right three-comma tomoe · 右三つ巴 (`migi-mitsu-tomoe`)
 
@@ -12434,20 +12448,6 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 - Family use / 使用の記録 — Uchiyama (Fujiwara) — Japanese Heraldry (1926), frame 642 / 内山（藤原氏） — 『日本紋章学』（1926年）642コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/642))
 
 7 guides, 3 shapes, 16 steps.
-
-## Three ribbed tomoe · 筋入り三つ巴 (`suji-iri-mitsu-domoe`)
-
-Strike a round hub and a hooked sector. Its bend has two tangent circular arcs, with ruled ribs splayed across the curved panels. Repeat the sector by thirds of a turn.
-
-丸い中心と巻き込む一片を作ります。巻き目は接する二つの円弧で作り、湾曲した面に筋を扇状に引きます。一片を120度ずつ回します。
-
-Note: The caption begins with three tomoe and its ending remains uncertain. The title describes the ribs. The irregular spacing of the print is made even by turning the first sector. (銘の冒頭は三つ巴と読めますが、後半には判読しきれない箇所があります。筋を手がかりに名を付け、原図のまちまちな間隔は一片を回して整えました。)
-
-Measured: Frame 8 R3 C2 shows three notched sectors, three contrasting fields of ribs in each, and a round hub. The rounded outer edge and the hub measure about 156 and 20 pixels in radius, giving 96 and 12 units. Set the curl with tangent radii 30 and 72 units from its measured bend. The printed notches lie at about 32°, 145°, and 246° from the right. Place them at 23°, 143°, and 263° to repeat the three sectors exactly. The visible cap, sweep and foot ribs fan from three separate centres measured in the print, with angular steps of 4.5°, 5.3° and 5.5° to regularise their spacing.
-
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, right page, third row, second column from the right: 三ッ巴□せを (右頁、三段目、右から二列目「三ッ巴□せを」); public domain (保護期間満了); read 2026-12-09.
-
-177 guides, 4 shapes, 216 steps.
 
 ## Left two-comma tomoe in a circle · 丸に左二つ巴 (`maru-ni-hidari-futatsu-tomoe`)
 
