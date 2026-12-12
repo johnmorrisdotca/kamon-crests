@@ -36,6 +36,8 @@ jobs:
           node-version: 24
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      # The container's user does not own the checkout, and git refuses to read the tags without this.
+      - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
       - name: The demo site, built
         timeout-minutes: 10
         run: pnpm site
