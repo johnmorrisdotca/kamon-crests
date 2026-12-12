@@ -163,9 +163,9 @@ test("says when the parts are a crest of the catalogue, links its card and names
 test("is that very crest when one copy is drawn the way the catalogue draws it, and new when nothing has its parts", async ({ page }) => {
   await open(page, "?frame=ring-medium&motif=bellflower&count=1&arr=single");
   const match = page.getByTestId("bld-match");
-  await expect(match).toHaveAttribute("data-found", "maru-ni-kikyo,maru-ni-toki-kikyo");
-  await expect(match).toHaveAttribute("data-same", "true,false");
-  await expect(match).toContainText("This is a crest in the catalogue: Bellflower in a circle");
+  await expect(match).toHaveAttribute("data-found", "maru-ni-hitotsu-kikyo");
+  await expect(match).toHaveAttribute("data-same", "false");
+  await expect(match).toContainText("The catalogue has a crest with these parts: One balloon flower in a circle, drawn its own way");
   await open(page, "?frame=ring-medium&motif=plum&count=3&arr=ring");
   await expect(page.getByTestId("bld-match")).toContainText("Not in the catalogue yet");
 });
@@ -199,7 +199,7 @@ test("keeps the crest as an SVG file named in both languages", async ({ page }) 
   expect(download.suggestedFilename()).toBe("kamon-ring-thin-bellflower-rows-3.svg");
   const svg = fs.readFileSync(await download.path(), "utf8");
   expect(svg).toContain('width="100mm"');
-  expect(svg).toMatch(/<title>Bellflower, three side by side in a thin ring \/ 丸に三つ並び桔梗<\/title>/);
+  expect(svg).toMatch(/<title>Balloon flower seen from the side, three side by side in a thin ring \/ 丸に三つ並び横見花桔梗<\/title>/);
   expect(svg).not.toContain("currentColor");
   expect(svg).not.toContain("@keyframes");
 });
