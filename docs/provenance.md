@@ -6936,6 +6936,18 @@ Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest boo
 
 178 guides, 1 shapes, 320 steps.
 
+## Single cloud · 一つ雲 (`hitotsu-kumo`)
+
+A peaked plume sits above one broad bank of cloud with a scalloped edge. A paper cleft separates them. Two curls turn inwards below it, with shorter white marks inside and beneath them.
+
+波打つ輪郭の大きな雲の上に、山形の雲を置きます。その間には白いすき間を残します。その下で二つの渦が内側に巻き、渦の内側と下に短い白い線が入ります。
+
+Note: The scallops, the plume and the curled interior lines are taken from the cell 一ッくも. The body is 190 units wide and 152 high (the plume 116 wide) in the package’s 200-unit field. The cell’s two sides differ, so the build is one side averaged by eye and reflected exactly across the vertical axis; the cell’s uneven curls and plume wings are made equal, and the plume’s highest point, about 8 units to the right of centre in the print, is centred. The small breaks in the printed outline are closed, and the interior lines are cut out of the fill as paper gaps. (「一ッくも」の図から輪郭のふくらみ、上の山形、内側の渦を取りました。幅は雲の体が190単位、高さが152単位（山形の幅は116単位）で、200単位の画面に収めました。図は左右が少しちがうので、片側を目で平均した形を垂直の軸で正確に反転しました。図の左右でちがう渦や山形のはしはそろえ、上のふくらみの頂点は図では中心より約8単位右にありますが、中央に置きました。輪郭の小さな途切れをつなぎ、内側の線は白いすき間として抜きました。)
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, right page, first row, fourth column from the right: 一ッくも (右頁、一段目、右から四列目「一ッくも」); public domain (保護期間満了); read 2026-12-12.
+
+3 guides, 2 shapes, 10 steps.
+
 ## Moon in the haze · 霞月 (`kasumi-zuki`)
 
 Rule three bars with round corners, the middle one the widest, and fill the gap between each pair except at its slot, which is closed at its inner end with a half-round. Strike two circles through the same two points, 49 across the radius, so that the space between them is a crescent 5.5 across at its widest, and cut it out of the haze.

@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **一つ雲 (`hitotsu-kumo`).** A single scalloped cloud with two inward curls and a peaked plume from frame 27 of the 1892 crest book. 1892年の紋帳の27コマから、二つの渦と山形のふくらみをもつ一つ雲を加えました。
+
 ## [1.17.0] - 2026-12-09
 
 ### Added
