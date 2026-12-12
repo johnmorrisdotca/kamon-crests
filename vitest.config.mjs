@@ -4,7 +4,7 @@ export default defineConfig({
   // Many tests pass over every crest, so they grow with the catalogue; a hosted runner is several times slower than a desk.
   test: {
     include: ["src/**/*.test.{ts,js}"],
-    testTimeout: 30_000,
+    testTimeout: 120_000,
     hookTimeout: 240_000,
     coverage: {
       provider: "v8",
