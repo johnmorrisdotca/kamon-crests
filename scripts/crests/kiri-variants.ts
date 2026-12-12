@@ -3,6 +3,7 @@ import { RING_GAP } from "../construct/builder.ts";
 import { R } from "../construct/geo.ts";
 import { mamezoKiriBuild, korinKiriBuild, kiriChoBuild, agemakiKiriBuild } from "./drawn/kiri-variants.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
+import { chuwaNiChochinGiriBuild } from "./drawn/chuwa-ni-chochin-giri.ts";
 import { defineCrest } from "./util.ts";
 import { chukageKiriBuild, maruNiChukageKiriBuild } from "./drawn/kiri-shadow.ts";
 import { mitsuOniKiriBuild } from "./drawn/mitsu-oni-kiri.ts";
@@ -263,4 +264,26 @@ export const mitsuOniKiri = defineCrest({
   build(c) {
     mitsuOniKiriBuild(c);
   },
+});
+
+export const chuwaNiChochinGiri = defineCrest({
+  id: "chuwa-ni-chochin-giri",
+  name: { en: "Lantern paulownia in a middle ring", ja: "中輪に提灯桐" },
+  reading: "ちゅうわにちょうちんぎり",
+  romaji: "chūwa ni chōchin giri",
+  frame: "ring-medium",
+  motifs: [{ motif: "paulownia", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["lantern paulownia", "中ワニちやうちん桐"],
+  construction: {
+    en: "Strike the measured ring. Draw the pointed crown, two inward curls and the scalloped lower band from reflected compass arcs. Leave four openings in the centre and a white line between the two scalloped layers.",
+    ja: "寸法を測った輪を打ちます。とがった頂、内へ巻く二つの曲線、波形の下帯を、左右対称の円弧で作ります。中央に四つの穴を抜き、二重の波形の間に白い線を残します。",
+  },
+  note: {
+    en: "The book calls this a middle ring. This drawing keeps the lighter printed ring and draws the shoulders in far enough to leave an even separation.",
+    ja: "紋帳では中輪と呼びます。原図に見える細めの輪を残し、両肩を少し内側に収めて輪との間に白を残しました。",
+  },
+  measured: "Frame 11 L3 C3 supplies the ring, reflected arc stations, and four openings. The outer and inner ring radii measure about 145 and 128 crop pixels. The drawing uses 0.66 units per crop pixel and 11-unit ring weight. The right side gives the arc stations, with the top shoulder shortened to clear the ring.",
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "left page, third row, third column from the right: 中ワニちやうちん桐", ja: "左頁、三段目、右から三列目「中ワニちやうちん桐」" }, read: "2026-12-09", measured: true },
+  build: chuwaNiChochinGiriBuild,
 });

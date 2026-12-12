@@ -28,6 +28,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `mitsu-yose-ura-ume` | 6382 | many fine details |
 | `ume-eda-maru` | 6998 | many fine details |
 | `yae-muko-ume` | 7417 | many fine details |
+| `tsutsumi-ume` | 6613 | many fine details |
 | `mitsuba-kaji-no-ha` | 10847 | many fine details |
 | `daki-kaji-no-ha` | 8449 | many fine details |
 | `maru-ni-daki-kaji-no-ha` | 8512 | many fine details |
@@ -44,6 +45,9 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `maru-ni-tsuru-gashiwa` | 8564 | scalloped leaves with fine veins cut out: many curves |
 | `maru-ni-karahana-fusen-ryo` | 8677 | many fine details |
 | `kikyo-no-chiru-eda` | 9765 | many fine details |
+| `mitsu-yose-kikyo-profile` | 8519 | many fine details |
+| `kasane-tachi-kikyo` | 13188 | many fine details |
+| `tachi-hana-kikyo` | 8033 | many fine details |
 | `hashiki-giku` | 13540 | many fine details |
 | `kiku-eda-maru` | 7678 | many fine details |
 | `kiku-no-maru` | 7699 | many fine details |
@@ -83,6 +87,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `maru-ni-sanbon-sugi` | 10647 | many fine details |
 | `wari-daikon` | 21682 | many fine details |
 | `nihon-take` | 7448 | many fine details |
+| `rokkaku-tachibana` | 6170 | many fine details |
 | `mitsu-yose-cha-no-mi` | 7433 | many fine details |
 | `itsutsu-cha-no-mi` | 10541 | many fine details |
 | `itowa-ni-mitsu-ken-cha-no-mi` | 6626 | many fine details |
@@ -121,6 +126,14 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `mitsu-kuromatsu` | 10098 | many fine details |
 | `hosowa-mitsu-matsu` | 10961 | many fine details |
 | `chuwa-itsutsu-matsu` | 17630 | many fine details |
+| `myoga-bishi` | 9471 | many fine details |
+| `hitotsu-myoga-tomoe` | 9196 | many fine details |
+| `chigai-myoga` | 8416 | many fine details |
+| `mitsu-myoga-kuzushi` | 16913 | many fine details |
+| `mitsu-oi-myoga` | 14145 | many fine details |
+| `mitsu-yose-myoga` | 10575 | many fine details |
+| `musubi-mitsu-myoga` | 13388 | many fine details |
+| `myoga-tomoe` | 17125 | many fine details |
 | `yamabuki-no-maru` | 8329 | many fine details |
 | `ran-no-eda` | 8033 | many fine details |
 | `ran-no-maru` | 10203 | many fine details |
@@ -170,6 +183,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `yatsu-yaguruma` | 7033 | many fine details |
 | `maru-ni-yatsu-yaguruma` | 7073 | many fine details |
 | `mitsu-yuiwata` | 6569 | many fine details |
+| `suji-iri-mitsu-domoe` | 21729 | many fine details |
 | `fusen-ryo` | 18053 | many fine details |
 | `karakusa-wa` | 8607 | many fine details |
 

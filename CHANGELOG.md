@@ -6,6 +6,78 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **筋入り三つ巴 (`suji-iri-mitsu-domoe`).** A three-tomoe round with splayed ribs and a round hub, from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、扇状の筋と丸い中心を持つ三つ巴を描きました。
+
+- **中輪に提灯桐 (`chuwa-ni-chochin-giri`).** Lantern-shaped paulownia with four openings and a scalloped band from frame 11 of the 1892 crest book. 1892年の紋帳の11コマから、四つの穴と波形の帯を持つ提灯桐を描きました。
+
+- **包み梅 (`tsutsumi-ume`).** Six plum blossoms and two buds over folded wrapping from frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、包みに梅の花六つと蕾二つを添えた紋を描きました。
+
+- **月に七つ星 (`tsuki-ni-nanatsu-boshi`).** Crescent with seven linked discs and a small pendant from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、七つの星を結ぶ線と小さな飾りを添えた三日月を描きました。
+
+- **立ち花桔梗 (`tachi-hana-kikyo`).** Standing balloon flowers from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、立ち花桔梗を描きました。
+
+- **重ね立ち桔梗 (`kasane-tachi-kikyo`).** Layered standing balloon flowers from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、重ね立ち桔梗を描きました。
+
+- **角枠に小花桔梗 (`kaku-kobana-kikyo`).** Small balloon flowers in a stepped frame from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、角枠に小花桔梗を描きました。
+
+- **横見花桔梗 (`yokomi-hana-kikyo`).** Balloon flower seen from the side from frame 40 of the 1892 crest book. 1892年の紋帳の40コマから、横見花桔梗を描きました。
+
+- **開き咲き桔梗 (`hirakisaki-kikyo`).** Open balloon flower from frame 40 of the 1892 crest book. 1892年の紋帳の40コマから、開き咲き桔梗を描きました。
+
+- **三つ寄せ元見桔梗 (`mitsu-yose-kikyo-profile`).** Three gathered balloon flower backs from frame 40 of the 1892 crest book. 1892年の紋帳の40コマから、三つ寄せ元見桔梗を描きました。
+
+- **違い桔梗 (`chigai-kikyo`).** Crossed balloon flowers from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、違い桔梗を描きました。
+
+- **桔梗枝丸 (`kikyo-eda-maru`).** Balloon flower branch round from frame 40 of the 1892 crest book. 1892年の紋帳の40コマから、桔梗枝丸を描きました。
+
+- **離れ三つ巴 (`hanare-mitsu-domoe`).** Three separated round tomoe from its own frame 11 cell in the 1892 crest book. 1892年の紋帳の11コマの図から、離れ三つ巴を描きました。
+
+- **組み巴 (`kumi-tomoe`).** Interlaced tomoe from its own frame 11 cell in the 1892 crest book. 1892年の紋帳の11コマの図から、組み巴を描きました。
+
+- **子持ち三つ巴 (`komochi-mitsu-domoe`).** Three tomoe with children from its own frame 11 cell in the 1892 crest book. 1892年の紋帳の11コマの図から、子持ち三つ巴を描きました。
+
+- **細三つ巴 (`hoso-mitsu-domoe`).** Three slender tomoe from its own frame 11 cell in the 1892 crest book. 1892年の紋帳の11コマの図から、細三つ巴を描きました。
+
+- **三つ寄せ茗荷 (`mitsu-yose-myoga`).** Three gathered myoga from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、三つ寄せ茗荷を描きました。
+
+- **茗荷菱 (`myoga-bishi`).** Myoga lozenge from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、茗荷菱を描きました。
+
+- **三つ茗荷崩し (`mitsu-myoga-kuzushi`).** Three stylized myoga from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、三つ茗荷崩しを描きました。
+
+- **一つ茗荷巴 (`hitotsu-myoga-tomoe`).** Single myoga whirl from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、一つ茗荷巴を描きました。
+
+- **三つ追い茗荷 (`mitsu-oi-myoga`).** Three chasing myoga from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、三つ追い茗荷を描きました。
+
+- **結び三つ茗荷 (`musubi-mitsu-myoga`).** Knotted three myoga from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、結び三つ茗荷を描きました。
+
+- **茗荷巴 (`myoga-tomoe`).** Myoga whirl from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、茗荷巴を描きました。
+
+- **違い茗荷 (`chigai-myoga`).** Crossed myoga from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、違い茗荷を描きました。
+
+- **稲垣茗荷 (`inagaki-myoga`).** Facing sprays and forked flower stalks from frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、左右の茗荷と枝分かれする花茎を描きました。
+
+- **三段松皮菱 (`sandan-matsukawa-bishi`).** A stepped lozenge from the distinct frame 43 cell in the 1892 crest book. 1892年の紋帳の43コマから、角が三段の菱を描きました。
+
+- **三つ松皮菱（立体） (`mitsu-matsukawa-bishi-solid`).** Three stepped lozenges folded round a cube, from frame 43 of the 1892 crest book. 1892年の紋帳の43コマから、立方体に見える三つ松皮菱を描きました。
+
+- **抱き橘 (`daki-tachibana`).** Two fruits between embracing leaves from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、抱き合う葉の間に実が二つ付く橘を描きました。
+
+- **裏橘 (`ura-tachibana`).** Five pointed leaves around the plain reverse of the fruit, from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、実の裏を五枚の葉で囲む橘を描きました。
+
+- **六角橘 (`rokkaku-tachibana`).** Three fruits in alternating corners of a hexagon, from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、六角の角一つおきに実を置く橘を描きました。
+
+- **枝橘 (`eda-tachibana`).** A single fruit on a forked branch from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、枝分かれする橘の実を描きました。
+
+- **光琳橘（左頁） (`korin-tachibana-left`).** The pointed crown and crossed branches of the left-page design, from frame 20 of the 1892 crest book. 1892年の紋帳の20コマ左頁から、とがった頂と交差する枝の橘を描きました。
+
+- **結び橘 (`musubi-tachibana`).** Two facing fruits joined by an angular knot, from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、角張った結び目でつながる二つの橘を描きました。
+
+- **三つ橘崩し (`mitsu-tachibana-kuzushi`).** Three inward-facing fruits round a small disc, from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、小さな丸を囲む橘の実三つを描きました。
+
+- **花橘 (`hana-tachibana`).** Budding sprays over a tachibana fruit from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、橘の実とつぼみの枝を描きました。
+
 ## [1.17.0] - 2026-12-09
 
 ### Added
