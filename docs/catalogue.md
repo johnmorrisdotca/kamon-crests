@@ -32,7 +32,7 @@
 | 1039 | `chigai-icho` | 違い銀杏 | Crossed ginkgo leaves | icho | arrangement | none | ginkgo ×2 | 3390 |
 | 731 | `icho-zuru` | 銀杏鶴 | Ginkgo crane | icho | combination | none | ginkgo ×1, crane ×1 | 1669 |
 | 741 | `chigai-ine` | 違い稲 | Crossed rice stalks | ine | base | none | rice ×2 | 12293 |
-| 1115 | `ine-no-maru` | 稲の丸 | Rice circle | ine | arrangement | none | rice ×1 | 4292 |
+| 1150 | `ine-no-maru` | 稲の丸 | Rice circle | ine | arrangement | none | rice ×1 | 4292 |
 | 6 | `ume-bachi` | 梅鉢 | Plum bowl | ume | base | none | plum ×5 | 729 |
 | 1086 | `goyo-ume` | 五用梅 | Five-panel plum blossom | ume | form | none | plum ×5 | 5587 |
 | 345 | `kage-neji-ume` | 陰捻じ梅 | Outlined twisting plum blossom | ume | form | none | plum ×5 | 5940 |
