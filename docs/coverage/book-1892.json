@@ -938,7 +938,7 @@
   {"frame": 34, "page": "L", "row": 3, "col": 1, "label": "三ッくるひてふ", "name": "三つ狂い蝶", "reading": "みつくるいちょう", "family": "蝶", "labelConfidence": "likely", "ourId": null},
   {"frame": 34, "page": "L", "row": 3, "col": 2, "label": "てふぐるま", "name": "蝶車", "reading": "ちょうぐるま", "family": "蝶", "labelConfidence": "sure", "ourId": null},
   {"frame": 34, "page": "L", "row": 3, "col": 3, "label": "八重てつせん", "name": "八重鉄線", "reading": "やえてっせん", "family": "鉄線", "labelConfidence": "sure", "ourId": "yae-tessen"},
-  {"frame": 34, "page": "L", "row": 3, "col": 4, "label": "三ッてつせん", "name": "三つ鉄線", "reading": "みつてっせん", "family": "鉄線", "labelConfidence": "sure", "ourId": null},
+  {"frame": 34, "page": "L", "row": 3, "col": 4, "label": "三ッてつせん", "name": "三つ鉄線", "reading": "みつてっせん", "family": "鉄線", "labelConfidence": "sure", "ourId": "mitsu-tessen"},
   {"frame": 34, "page": "L", "row": 4, "col": 1, "label": "ふせんてふひし", "name": "浮線蝶菱", "reading": "ふせんちょうびし", "family": "蝶", "labelConfidence": "sure", "ourId": "fusen-cho-bishi"},
   {"frame": 34, "page": "L", "row": 4, "col": 2, "label": "ふせんてふ", "name": "浮線蝶", "reading": "ふせんちょう", "family": "蝶", "labelConfidence": "sure", "ourId": "fusen-cho"},
   {"frame": 34, "page": "L", "row": 4, "col": 3, "label": "きくてつせん", "name": "菊鉄線", "reading": "きくてっせん", "family": "鉄線", "labelConfidence": "sure", "ourId": "kiku-tessen"},

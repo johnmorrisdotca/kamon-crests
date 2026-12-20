@@ -5097,7 +5097,10 @@
       ]
     },
     "34-L-3-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-tessen"
+      ]
     },
     "34-L-4-1": {
       "status": "drawn",
@@ -7059,8 +7062,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1023,
-      "missing": 217,
+      "drawn": 1024,
+      "missing": 216,
       "held": 56
     },
     "frames": {
@@ -7240,8 +7243,8 @@
       },
       "34": {
         "cells": 32,
-        "drawn": 17,
-        "missing": 14,
+        "drawn": 18,
+        "missing": 13,
         "held": 1
       },
       "35": {
@@ -7662,8 +7665,8 @@
       },
       "34L": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 6,
+        "drawn": 10,
+        "missing": 5,
         "held": 1
       },
       "35R": {
