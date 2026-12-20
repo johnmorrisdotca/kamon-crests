@@ -4458,17 +4458,17 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Embracing banana leaves · 抱き芭蕉 (`daki-basho`)
 
-The two blades retain separate lobe heights and angled rib fans from frame 8. Long midrib bands cross at the foot, with a white break in the lower band.
+Each midrib is one smooth line of tangent arcs: a single line from the leaf's tip that opens into a ribbon towards the foot. Four blocks of blade stand outside each midrib and one long blade inside it, and each is ruled with white rib lines at equal steps between the lines measured at its two ends. The right leaf lies over the left at the foot: its midrib is whole, and the left one passes under it.
 
-8コマの図に合わせ、左右の葉で裂け目の高さと葉脈の角度を変えました。下で二本の太い葉脈が交差し、下側に白いすき間を残します。
+葉の中心の筋は、なめらかにつないだ円弧で描きます。葉の先から一本の線で始まり、下へ向かって二本の線の帯に開きます。筋の外側に葉身を四つ、内側に長い葉身を一つ置き、それぞれ両端で測った線の間を等しく分けて、白い葉脈を引きます。下では右の葉が上になります。右の筋はそのまま通り、左の筋はその下をくぐります。
 
 Note: Two ribbed leaves curve around an open centre. Their stalks cross at the foot. (筋の通った二枚の葉が中央を囲みます。下で葉柄が交差します。)
 
-Measured: Frame 8, crop pixels. The upper outer blocks carry eleven and ten ribs. The right middle lobe starts at y = 132, 12 pixels below the left; the steepest lower inner ribs rise about 60 degrees from horizontal. The scale is 0.58 units per pixel, the rib cuts 3.5 pixels, and the midrib bands 7 pixels wide.
+Measured: Frame 8, crop pixels (the crop's corner is at 3030, 605 of the full-size frame), at the middle of the printed lines. The print is read as solid blades with its lines white: the rib lines are 3 pixels wide, and each midrib is a ribbon 8 pixels wide between two white lines of 3. The left midrib runs from the tip at (188, 46) through (99, 130), (90, 230) and (135, 302) to (212, 342), the right from (190, 46) through (257, 140), (246.5, 240) and (190, 311) to (128, 336). Each is a pen line of four tangent arcs and stays within about 4 pixels of the print's ribbon. Strips counted in the print: the top blocks have 12 on the left and 10 on the right, the outer blocks 6, 5 and 5 on the left and 6, 7 and 3 on the right, and the inner blades 11 and 18 on the left and 11 and 16 on the right. Within a block the print's rib spacing wavers by a few pixels and is made equal between the measured end lines. The two leaves are not mirrored: the right leaf's top block is shorter and its middle lobe starts lower, as printed. The scale is 0.58 units per pixel.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, right page, second row, second column from the right: たきはせを (右頁、二段目、右から二列目「たきはせを」); public domain (保護期間満了); read 2026-12-09.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, right page, second row, second column from the right: たきはせを (右頁、二段目、右から二列目「たきはせを」); public domain (保護期間満了); read 2026-12-21.
 
-274 guides, 4 shapes, 339 steps.
+297 guides, 4 shapes, 455 steps.
 
 ## Five lotus pods · 五つ蓮華 (`itsutsu-renge`)
 

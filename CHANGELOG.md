@@ -28,6 +28,10 @@ All notable changes to this project are written here. The format follows
 - **富士の山 (`fuji-no-yama`) is redrawn from its cell in frame 29** of the 1892 crest book, as the line drawing the book prints: a round middle peak between two shoulders, three wisps of mist with rolled hooks, and the open two-lobed curl at the foot. It was a solid silhouette.
 - **伊勢海老 (`ise-ebi`) is redrawn from its cell** in frame 43 of the 1892 crest book as the print has it: a white body in a heavy contour, where it had been a solid black shape. 1892年の紋帳の43コマに合わせて、黒く塗っていた伊勢海老を、白い体を線で囲む形に描き直しました。
 
+### Changed
+
+- **抱き芭蕉 (`daki-basho`) is redrawn from its cell in frame 8** of the 1892 crest book: each midrib is one smooth line of arcs that opens into a ribbon, and every block of blade has the outline and the number of rib lines counted in the cell. The midribs were lumpy and the blocks did not follow the cell.
+
 ## [1.17.0] - 2026-12-09
 
 ### Added
