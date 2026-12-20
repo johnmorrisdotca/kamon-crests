@@ -2,6 +2,7 @@ import { SHINSEN_MONCHO } from "./books.ts";
 import { awaNoMaruBuild } from "./drawn/awa-sprays.ts";
 import { mitsuAwaBuild } from "./drawn/mitsu-awa.ts";
 import { yotsuAwaBuild } from "./drawn/yotsu-awa.ts";
+import { mitsuKumiAwaBuild } from "./drawn/mitsu-kumi-awa.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
 
@@ -58,4 +59,22 @@ export const yotsuAwa = defineCrest({
   measured: "Measured from the book's cell in its pixels about the middle of the figure, at the middle of its printed line; the print is the same in all four quarters within its hand. The figure is 298 pixels across and about 207 tall, outer edge to outer edge. From the point at the top the outline is hollow, fitting a circle of 45.7 pixels centred 44.9 to the side and 116.7 up; it then turns round a shoulder that fits a circle of 21.5 about (47.8, 47.6), and that same circle carries on under the shoulder as the line between the body and the side head. That line runs into the round inner end of the side head, a circle of about 28 about (38, 0), which stops about 10 short of the middle. From the shoulder outward, the side head's edge is hollow, fitting a circle of 67.3 about (117, 93), and its far end is a circle of about 26. On a half-width of 96 those are 30 about (29.5, 76.6), 14.1 about (31.4, 31.3), 18.6 about (25.2, 0), 44.2 about (76.8, 61.1) and 17.1. The drawing keeps the centres, the neck's 30 and the hollow's 44.2, and takes the other three radii so that each circle touches the next: 15.4, 16.5 and 16.9. The cell is an outline print and is read as one black figure with the inner lines white, 3 wide, as the package reads its outline cells. The book prints a second, different figure under the same name on the same page (third row, third column from the right), which is not this crest.",
   source: cell(35, "right page, first row, fourth column from the right: 四ッあわ", "右頁、一段目、右から四列目「四ッあわ」"),
   build: yotsuAwaBuild,
+});
+
+export const mitsuKumiAwa = defineCrest({
+  id: "mitsu-kumi-awa",
+  name: { en: "Three joined millet heads", ja: "三つ組み粟" },
+  reading: "みつくみあわ",
+  romaji: "mitsu kumi awa",
+  frame: "ring-medium",
+  motifs: [{ motif: "millet", count: 3, arrangement: "triangle" }],
+  families: [],
+  aliases: ["三ッ組あわ"],
+  construction: {
+    en: "A figure of thin lines in a ring. Three six-sided cells meet at the centre like the meshes of a net: one above and two below, their corners stepped round three circles with the compass. The three corners farthest from the centre touch the white inside the ring. The sloping sides are ruled. Each of the five upright sides is a chain of four loops, two lines twisted together: every loop is a lens of two arcs of one radius through the same two points. The corners are rounded with the compass.",
+    ja: "輪の中の、細い線だけの紋です。六角形の目を三つ、網の目のように中心で合わせます。上に一つ、下に二つで、角はコンパスで三つの円を六つに区切って決めます。中心からいちばん遠い三つの角は、輪の内側の白にふれます。斜めの辺は定規で引きます。たての辺は五本とも、二本の線をより合わせた四つの輪のくさりにします。輪はどれも、同じ二つの点を通る同じ半径の弧二本でできたレンズ形です。角はコンパスで丸くします。",
+  },
+  measured: "From the cell, with the outside of its ring taken as 96 units (1.667 pixels to a unit): the ring is two thin lines from 87 to 96, and the top corner touches the inner one. A cell’s side is about 42, and the three cells meet at the ring’s centre. Each upright side has four loops, about 4.8 wide; the lines are about 1.5 wide. Ours has the package’s ring, so the three far corners touch its white at 75.7 and a side is 37.35. Ours has lines 2 wide and loops 9.3 long and 5.8 wide, wider than the print’s so that each stays open.",
+  source: cell(35, "right page, row 2, fourth column from the right: 三ッ組あわ", "右頁、二段目、右から四列目「三ッ組あわ」"),
+  build: mitsuKumiAwaBuild,
 });

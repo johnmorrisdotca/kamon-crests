@@ -285,6 +285,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 27 guides, 3 shapes, 41 steps.
 
+## Three joined millet heads · 三つ組み粟 (`mitsu-kumi-awa`)
+
+A figure of thin lines in a ring. Three six-sided cells meet at the centre like the meshes of a net: one above and two below, their corners stepped round three circles with the compass. The three corners farthest from the centre touch the white inside the ring. The sloping sides are ruled. Each of the five upright sides is a chain of four loops, two lines twisted together: every loop is a lens of two arcs of one radius through the same two points. The corners are rounded with the compass.
+
+輪の中の、細い線だけの紋です。六角形の目を三つ、網の目のように中心で合わせます。上に一つ、下に二つで、角はコンパスで三つの円を六つに区切って決めます。中心からいちばん遠い三つの角は、輪の内側の白にふれます。斜めの辺は定規で引きます。たての辺は五本とも、二本の線をより合わせた四つの輪のくさりにします。輪はどれも、同じ二つの点を通る同じ半径の弧二本でできたレンズ形です。角はコンパスで丸くします。
+
+Measured: From the cell, with the outside of its ring taken as 96 units (1.667 pixels to a unit): the ring is two thin lines from 87 to 96, and the top corner touches the inner one. A cell’s side is about 42, and the three cells meet at the ring’s centre. Each upright side has four loops, about 4.8 wide; the lines are about 1.5 wide. Ours has the package’s ring, so the three far corners touch its white at 75.7 and a side is 37.35. Ours has lines 2 wide and loops 9.3 long and 5.8 wide, wider than the print’s so that each stays open.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, right page, row 2, fourth column from the right: 三ッ組あわ (measured, and drawn with compass and ruler) (右頁、二段目、右から四列目「三ッ組あわ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+
+115 guides, 2 shapes, 131 steps.
+
 ## Four millet heads · 四つ粟 (`yotsu-awa`)
 
 Every curve is a compass circle that touches the next, and the figure is the same in all four quarters. The upright body comes to a point above and below: on each side of the point a large circle outside the figure hollows the outline, and a small circle inside rounds the shoulder below it. A long head lies on each side. Its far end is a circle that touches the outer circle, and its upper and lower edges are hollowed by large circles outside the figure, which run in to the body's shoulders. Its inner end is a circle set into the body's waist, touching the shoulder above and below. The line along the underside of each shoulder and round the inner end, which parts the head from the body, is a white line; the rest is one black figure.
