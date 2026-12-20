@@ -10,6 +10,10 @@ All notable changes to this project are written here. The format follows
 
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
+### Changed
+
+- **浪に燕 (`nami-ni-tsubame`) is redrawn from its cell** in frame 23 of the 1892 crest book as the print has it: swallows and waves in line, where they had been solid black shapes. 1892年の紋帳の23コマに合わせて、黒く塗っていた浪に燕を、線で描く形に描き直しました。
+
 ## [1.17.0] - 2026-12-09
 
 ### Added

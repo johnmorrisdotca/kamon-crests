@@ -528,7 +528,7 @@
 | 807 | `chigai-tsuno` | 違い角 | Crossed antlers | tsuno | arrangement | none | horn ×2 | 3259 |
 | 646 | `maru-ni-daki-tsuno` | 丸に抱き角 | Embracing antlers in a circle | tsuno | arrangement | ring-thin | horn ×2 | 5088 |
 | 899 | `oriawase-tsuno` | 折り合わせ角 | Two horns laid across each other | tsuno | arrangement | none | horn ×2 | 2860 |
-| 1069 | `nami-ni-tsubame` | 浪に燕 | Swallows in waves | tsubame | base | none | swallow ×3, wave ×3 | 10471 |
+| 1069 | `nami-ni-tsubame` | 浪に燕 | Swallows in waves | tsubame | base | none | swallow ×3, wave ×3 | 18376 |
 | 124 | `tsuru-no-maru` | 鶴の丸 | Crane in a circle | tsuru | base | none | crane ×1 | 18228 |
 | 545 | `cho-no-ji-tsuru` | 長の字鶴 | Crane in the character 長 | tsuru | form | none | crane ×1 | 697 |
 | 546 | `ori-zuru` | 折り鶴 | Folded paper crane | tsuru | form | none | crane ×1 | 904 |
