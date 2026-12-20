@@ -2859,6 +2859,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 94 guides, 7 shapes, 172 steps.
 
+## One spatterdock · 一つ河骨 (`hitotsu-kohone`)
+
+One pointed, ribbed leaf stands on a short stalk. Two curls sit at its base, one each side of the stalk.
+
+筋のあるとがった葉を一枚、短い茎の上に立てます。葉の付け根には、茎の両側に巻きを一つずつ置きます。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, right page, second row, fourth column from the right: 丸ニ一ッこうほね, without its ring (右頁、二段目、右から四列目「丸ニ一ッこうほね」の輪を除いたもの); public domain (保護期間満了); read 2026-12-21.
+
+Variant: No cell of its own in the 1892 crest book: the book prints the single spatterdock leaf only in a ring, 丸ニ一ッこうほね (frame 33, right page, second row, fourth column from the right), the package's maru-ni-hitotsu-kohone. This is that crest's leaf and stalk without the ring, unchanged but for their size: 2.1 times the leaf's own measure where the ringed crest uses 1.21, set at the middle of the page. The leaf is the one the package draws for all its spatterdocks, first measured from 三ッこうほね on the same page (first row, third column from the right); it is wider for its height than the leaf in the ringed cell, and its veins and curls are plainer. (1892年の紋帳に、この紋そのものの図はありません。紋帳の一つ河骨は、輪に入った「丸ニ一ッこうほね」（33コマ、右頁、二段目、右から四列目。このパッケージの「丸に一つ河骨」）だけです。この紋は、その「丸に一つ河骨」の葉と茎を輪なしで描いたものです。変えたのは大きさだけで、輪の中では葉のもとの寸法の1.21倍のところを2.1倍にし、頁のまん中に置いています。葉は、このパッケージの河骨に共通の葉で、同じ頁の「三ッこうほね」（一段目、右から三列目）から測ったものです。輪に入った図の葉とくらべると、高さのわりに幅が広く、筋と巻きは簡単です。)
+
+85 guides, 2 shapes, 120 steps.
+
 ## Five spatterdock leaves from behind · 五つ裏河骨 (`itsutsu-ura-kohone`)
 
 Five heart-shaped leaves seen from behind, points outward, round a disc of 10, each with a stalk from the disc to the middle of its leaf. A leaf's sides are arcs of 85 struck from its tip, each centre where that compass cuts a circle of 42 about the centre; its two lower corners are circles of 18 that touch the sides, their centres on a circle of 60.5. A stalk lies between two lines ruled through the centre, 10.5 degrees either side of the leaf's axis, and ends in a point whose edges run from the axis, 55 out, to where those lines cross a circle of 51.5. The stalk lies over its leaf, a white line clear of it, and a white line 2.5 wide parts it from the disc. One leaf and its stalk are drawn, then stepped round five times, clockwise.

@@ -63,6 +63,12 @@ export function maruHitotsuKohoneBuild(c: Builder): void {
   ink(c, leaf, { k: 1.21, at: [0, -103] });
 }
 
+export function hitotsuKohoneBuild(c: Builder): void {
+  c.guideCircle(C0, R);
+  ink(c, [thickSeg([0, -85], [0, -57.2], 6.8)], { k: 1 });
+  ink(c, leaf, { k: 2.1, at: [0, -114.5] });
+}
+
 export function futatsuTsuruKohoneBuild(c: Builder): void {
   c.guideCircle(C0, R);
   const oval = [

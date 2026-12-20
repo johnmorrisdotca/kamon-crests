@@ -67,6 +67,27 @@ export const maruNiHitotsuKohone = defineCrest({
   build: drawn.maruHitotsuKohoneBuild,
 });
 
+export const hitotsuKohone = defineCrest({
+  id: "hitotsu-kohone",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book prints the single spatterdock leaf only in a ring, 丸ニ一ッこうほね (frame 33, right page, second row, fourth column from the right), the package's maru-ni-hitotsu-kohone. This is that crest's leaf and stalk without the ring, unchanged but for their size: 2.1 times the leaf's own measure where the ringed crest uses 1.21, set at the middle of the page. The leaf is the one the package draws for all its spatterdocks, first measured from 三ッこうほね on the same page (first row, third column from the right); it is wider for its height than the leaf in the ringed cell, and its veins and curls are plainer.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の一つ河骨は、輪に入った「丸ニ一ッこうほね」（33コマ、右頁、二段目、右から四列目。このパッケージの「丸に一つ河骨」）だけです。この紋は、その「丸に一つ河骨」の葉と茎を輪なしで描いたものです。変えたのは大きさだけで、輪の中では葉のもとの寸法の1.21倍のところを2.1倍にし、頁のまん中に置いています。葉は、このパッケージの河骨に共通の葉で、同じ頁の「三ッこうほね」（一段目、右から三列目）から測ったものです。輪に入った図の葉とくらべると、高さのわりに幅が広く、筋と巻きは簡単です。",
+  },
+  name: { en: "One spatterdock", ja: "一つ河骨" },
+  reading: "ひとつこうほね",
+  romaji: "hitotsu kōhone",
+  frame: "none",
+  motifs: maruNiHitotsuKohone.motifs,
+  families: [],
+  aliases: [],
+  construction: {
+    en: "One pointed, ribbed leaf stands on a short stalk. Two curls sit at its base, one each side of the stalk.",
+    ja: "筋のあるとがった葉を一枚、短い茎の上に立てます。葉の付け根には、茎の両側に巻きを一つずつ置きます。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 33, place: { en: "right page, second row, fourth column from the right: 丸ニ一ッこうほね, without its ring", ja: "右頁、二段目、右から四列目「丸ニ一ッこうほね」の輪を除いたもの" }, read: "2026-12-21", measured: true },
+  build: drawn.hitotsuKohoneBuild,
+});
+
 export const futatsuTsuruKohone = defineCrest({
   id: "futatsu-tsuru-kohone",
   name: { en: "Two vine spatterdocks", ja: "二つ蔓河骨" },

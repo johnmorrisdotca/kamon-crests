@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **一つ河骨 (`hitotsu-kohone`), a variant.** The leaf and stalk of 丸に一つ河骨 (frame 33, 丸ニ一ッこうほね) without the ring, enlarged and centred; the book has no cell for it. 1892年の紋帳に図のない変わり形です。33コマの「丸ニ一ッこうほね」から描いた「丸に一つ河骨」の葉と茎を、輪なしで大きくしてまん中に置きました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09
