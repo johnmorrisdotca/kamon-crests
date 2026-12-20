@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **三つ鉄線 (`mitsu-tessen`).** A clematis of three whirling petals, from frame 34 of the 1892 crest book. 1892年の紋帳の34コマから、三枚の花びらが風車のように並ぶ鉄線を描きました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09
