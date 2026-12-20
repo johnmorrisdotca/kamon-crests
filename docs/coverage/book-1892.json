@@ -946,7 +946,7 @@
   {"frame": 35, "page": "R", "row": 1, "col": 1, "label": "生のおさの葉くづし", "name": "生の麻の葉崩し", "reading": "なまのあさのはくずし", "family": "麻の葉", "labelConfidence": "likely", "ourId": null},
   {"frame": 35, "page": "R", "row": 1, "col": 2, "label": "あさの葉くるま", "name": "麻の葉車", "reading": "あさのはぐるま", "family": "麻", "labelConfidence": "sure", "ourId": "asa-no-ha-guruma"},
   {"frame": 35, "page": "R", "row": 1, "col": 3, "label": "だきあわ", "name": "抱き粟", "reading": "だきあわ", "family": "粟", "labelConfidence": "sure", "ourId": null},
-  {"frame": 35, "page": "R", "row": 1, "col": 4, "label": "四ッあわ", "name": "四つ粟", "reading": "よつあわ", "family": "粟", "labelConfidence": "sure", "ourId": null},
+  {"frame": 35, "page": "R", "row": 1, "col": 4, "label": "四ッあわ", "name": "四つ粟", "reading": "よつあわ", "family": "粟", "labelConfidence": "sure", "ourId": "yotsu-awa"},
   {"frame": 35, "page": "R", "row": 2, "col": 1, "label": "あさの葉", "name": "麻の葉", "reading": "あさのは", "family": "麻", "labelConfidence": "sure", "ourId": "asa-no-ha"},
   {"frame": 35, "page": "R", "row": 2, "col": 2, "label": "細あさの葉", "name": "細麻の葉", "reading": "ほそあさのは", "family": "麻", "labelConfidence": "sure", "ourId": "hosowa-ni-asa-no-ha"},
   {"frame": 35, "page": "R", "row": 2, "col": 3, "label": "たち稲粟", "name": "立ち稲粟", "reading": "たちいねあわ", "family": "稲", "labelConfidence": "sure", "ourId": null},

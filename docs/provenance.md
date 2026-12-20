@@ -273,6 +273,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 27 guides, 3 shapes, 41 steps.
 
+## Four millet heads · 四つ粟 (`yotsu-awa`)
+
+Every curve is a compass circle that touches the next, and the figure is the same in all four quarters. The upright body comes to a point above and below: on each side of the point a large circle outside the figure hollows the outline, and a small circle inside rounds the shoulder below it. A long head lies on each side. Its far end is a circle that touches the outer circle, and its upper and lower edges are hollowed by large circles outside the figure, which run in to the body's shoulders. Its inner end is a circle set into the body's waist, touching the shoulder above and below. The line along the underside of each shoulder and round the inner end, which parts the head from the body, is a white line; the rest is one black figure.
+
+曲線はどれも、となりの円に接するコンパスの円で、形は上下左右とも同じです。たてに立つ胴は、上と下で先がとがります。先の左右では、形の外の大きい円が輪郭をへこませ、その下で、形の中の小さい円が肩を丸くします。左右には長い頭を一つずつ置きます。遠い端は外の円に接する円で、上と下の縁は、形の外の大きい円でへこませて、胴の肩までつなげます。近い端は、胴のくびれに入りこむ円で、上下の肩の円に接します。肩の下側と近い端のまわりの線は、頭と胴を分ける白い線にし、ほかは一つの黒い形にします。
+
+Measured: Measured from the book's cell in its pixels about the middle of the figure, at the middle of its printed line; the print is the same in all four quarters within its hand. The figure is 298 pixels across and about 207 tall, outer edge to outer edge. From the point at the top the outline is hollow, fitting a circle of 45.7 pixels centred 44.9 to the side and 116.7 up; it then turns round a shoulder that fits a circle of 21.5 about (47.8, 47.6), and that same circle carries on under the shoulder as the line between the body and the side head. That line runs into the round inner end of the side head, a circle of about 28 about (38, 0), which stops about 10 short of the middle. From the shoulder outward, the side head's edge is hollow, fitting a circle of 67.3 about (117, 93), and its far end is a circle of about 26. On a half-width of 96 those are 30 about (29.5, 76.6), 14.1 about (31.4, 31.3), 18.6 about (25.2, 0), 44.2 about (76.8, 61.1) and 17.1. The drawing keeps the centres, the neck's 30 and the hollow's 44.2, and takes the other three radii so that each circle touches the next: 15.4, 16.5 and 16.9. The cell is an outline print and is read as one black figure with the inner lines white, 3 wide, as the package reads its outline cells. The book prints a second, different figure under the same name on the same page (third row, third column from the right), which is not this crest.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, right page, first row, fourth column from the right: 四ッあわ (measured, and drawn with compass and ruler) (右頁、一段目、右から四列目「四ッあわ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+
+27 guides, 1 shapes, 40 steps.
+
 ## Three ginkgo leaves · 三つ銀杏 (`mitsu-icho`)
 
 Three fan-shaped leaves a third of a turn apart round a hub, filling a circle. Thirty equal small circles on one circle make the wavy edge. Between the leaves, three white lenses run from the hub to the edge, each two equal arcs. Each leaf has a ruled middle vein, an arc vein each side of it, and two small notches, each a short slit in from the rim that ends in a round hole, both cut away. The notches stand 24 degrees either side of each leaf's middle, on a crest of the wavy edge, with the hole 7 across, and are made equal where the cell's six loops stand at slightly unequal angles.

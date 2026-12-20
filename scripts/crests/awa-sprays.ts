@@ -1,6 +1,7 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { awaNoMaruBuild } from "./drawn/awa-sprays.ts";
 import { mitsuAwaBuild } from "./drawn/mitsu-awa.ts";
+import { yotsuAwaBuild } from "./drawn/yotsu-awa.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
 
@@ -39,4 +40,22 @@ export const mitsuAwa = defineCrest({
     "From the cell, in its pixels (1.85 to a unit, the crest's middle at 209.5, 190, halfway between the side loaves and on the middle one's axis). The print draws each loaf as two lines about 10 pixels apart, middle to middle; ours inks the band from the outer edge of the outer line to the middle of the inner one, 6.5 wide. The whites of all three loaves are about 31 units across with half-round tops: the middle one from 72.2 down to 24.3 below the middle (ours 72 to 24), the side ones' tops at 22.2 (ours 22), their feet at 67.6 (ours 67.5), and their centres 37.6 and 37 either side (ours 37.5). The band's outer top over the middle stands at 78.9 (ours 78.5); under the middle loaf the band is about 7.6 wide, middle to middle (ours 6.5, so its lower edge is about 2 units higher than the print's). The two side loaves differ, and ours are one loaf mirrored, at about the mean of the two: the white's outer side above the spur stands 53.2 out on the left and 53.8 on the right (ours 53, the edge of its half-round top), below it 58.9 and 53.5 (ours 56.5); the band's outer side below the spur 65.3 and 58.9 (ours 63, so the right loaf's band stands up to 4.1 units outside the print's line there); the spur's tip 71.6 and 68.9 out, about 25 below the middle (ours 70). The spur's two flanks are circles chosen to touch the band's outer sides, 0.5 and 36.5 below the middle, and to pass through that tip, radius 35 above and 12 below: the print's upper flank on the left stands 61.6, 64.6 and 69.2 out at 10.8, 16.2 and 21.6 below the middle (ours 61, 63.2 and 66.6), and only the tip was measured for the lower one. The white's foot has corners of radius 8, about the print's (6 to 9). The white's step out at the spur is a flare (ours a circle of radius 8 touching the upper side, meeting the lower side 22.6 below the middle; the left loaf's print runs out more sharply, by up to 2.4 units). The side loaves' inner sides lean outwards by about 5 units over their height in the print (ours upright at 22), so the paper between the two side loaves, under the middle one, is 31 wide in ours, between the bands' outer edges, where the print's widens from 35 to 40 going down.",
   source: { ...SHINSEN_MONCHO, frame: 35, place: { en: "right page, fourth row, third column from the right: 三ッあわ", ja: "右頁、四段目、右から三列目「三ッあわ」" }, read: "2026-12-06", measured: true },
   build: mitsuAwaBuild,
+});
+
+export const yotsuAwa = defineCrest({
+  id: "yotsu-awa",
+  name: { en: "Four millet heads", ja: "四つ粟" },
+  reading: "よつあわ",
+  romaji: "yotsu awa",
+  frame: "none",
+  motifs: [{ motif: "millet", count: 4, arrangement: "radial" }],
+  families: [],
+  aliases: ["四ッあわ"],
+  construction: {
+    en: "Every curve is a compass circle that touches the next, and the figure is the same in all four quarters. The upright body comes to a point above and below: on each side of the point a large circle outside the figure hollows the outline, and a small circle inside rounds the shoulder below it. A long head lies on each side. Its far end is a circle that touches the outer circle, and its upper and lower edges are hollowed by large circles outside the figure, which run in to the body's shoulders. Its inner end is a circle set into the body's waist, touching the shoulder above and below. The line along the underside of each shoulder and round the inner end, which parts the head from the body, is a white line; the rest is one black figure.",
+    ja: "曲線はどれも、となりの円に接するコンパスの円で、形は上下左右とも同じです。たてに立つ胴は、上と下で先がとがります。先の左右では、形の外の大きい円が輪郭をへこませ、その下で、形の中の小さい円が肩を丸くします。左右には長い頭を一つずつ置きます。遠い端は外の円に接する円で、上と下の縁は、形の外の大きい円でへこませて、胴の肩までつなげます。近い端は、胴のくびれに入りこむ円で、上下の肩の円に接します。肩の下側と近い端のまわりの線は、頭と胴を分ける白い線にし、ほかは一つの黒い形にします。",
+  },
+  measured: "Measured from the book's cell in its pixels about the middle of the figure, at the middle of its printed line; the print is the same in all four quarters within its hand. The figure is 298 pixels across and about 207 tall, outer edge to outer edge. From the point at the top the outline is hollow, fitting a circle of 45.7 pixels centred 44.9 to the side and 116.7 up; it then turns round a shoulder that fits a circle of 21.5 about (47.8, 47.6), and that same circle carries on under the shoulder as the line between the body and the side head. That line runs into the round inner end of the side head, a circle of about 28 about (38, 0), which stops about 10 short of the middle. From the shoulder outward, the side head's edge is hollow, fitting a circle of 67.3 about (117, 93), and its far end is a circle of about 26. On a half-width of 96 those are 30 about (29.5, 76.6), 14.1 about (31.4, 31.3), 18.6 about (25.2, 0), 44.2 about (76.8, 61.1) and 17.1. The drawing keeps the centres, the neck's 30 and the hollow's 44.2, and takes the other three radii so that each circle touches the next: 15.4, 16.5 and 16.9. The cell is an outline print and is read as one black figure with the inner lines white, 3 wide, as the package reads its outline cells. The book prints a second, different figure under the same name on the same page (third row, third column from the right), which is not this crest.",
+  source: cell(35, "right page, first row, fourth column from the right: 四ッあわ", "右頁、一段目、右から四列目「四ッあわ」"),
+  build: yotsuAwaBuild,
 });
