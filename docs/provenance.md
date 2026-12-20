@@ -11249,6 +11249,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 12 guides, 1 shapes, 18 steps.
 
+## Flat square · 平角 (`hira-kaku`)
+
+A square frame with its sides level and upright: the outer corners on the outer circle, the inner corners on a circle 26 inside it, the black between them. The two lines through the centre at 45 degrees meet the two circles in the eight corners, and the eight sides are ruled full length.
+
+辺を縦横にそろえた正方形の枠です。外側の角は外円の上、内側の角は外円より26内側の円の上に置き、その間を黒くします。中心を通る斜め45度の二本の直線が二つの円と交わる八つの点が角で、八つの辺は端から端まで引きます。
+
+Measured: The すみたち角 of the 1892 crest book (frame 19, right page, row 1, column 3 from the right), as the package's sumitachi-kaku reads it in the frame's own pixels: the outer square 300 across its corners and the inner one 219, so the inner is 0.72 of the outer and the band 0.14 of the outer side. Nothing else is measured: the frame is turned an eighth of a turn, the outer corners on the outer circle and the inner corners on a circle 26 inside it.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, right page, row 1, third column from the right: すみたち角, set flat (measured, and drawn with compass and ruler) (右頁、一段目、右から三列目「すみたち角」を平らに置いたもの（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-21.
+
+Variant: No cell of its own in the 1892 crest book: the book prints the plain square frame only stood on its corner, すみたち角 (frame 19, right page, first row, third column from the right), the package's sumitachi-kaku. This is that cell's frame, the same size and the same band, set flat with its sides level and upright. (1892年の紋帳に、この紋そのものの図はありません。紋帳にあるただの四角い枠は、角を上下左右に向けた「すみたち角」（19コマ、右頁、一段目、右から三列目。このパッケージの「隅立ち角」）だけです。この紋は、その図の枠を、大きさも枠の太さもそのままに、辺を縦横にそろえて置いたものです。)
+
+12 guides, 1 shapes, 18 steps.
+
 ## Three bars in a warped square · 歪み角に三 (`hizumi-kaku-ni-san`)
 
 A frame with four rounded points at top, bottom and both sides, and a concave curve between each pair, drawn as a band of equal width 0.1 of the radius. The points are arcs of four circles of radius 0.41 about centres 0.58 out on the two upright lines through the middle, and each concave curve is an arc of a circle of radius 0.55 about a centre 0.91 out on a diagonal, touching the two nearest circles. The band's inner edge uses the same centres with each radius changed by the band's width. Inside the frame stand three level bars, each 0.65 across and 0.18 high, a white of 0.14 between them.

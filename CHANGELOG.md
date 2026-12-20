@@ -9,6 +9,7 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **瓢箪 (`hyotan`).** The single gourd with no ring, a variant: the gourd of the 1892 book’s 丸にひようたん cell (frame 44), measured again from the cell. 1892年の紋帳に図のない「瓢箪」を、44コマの「丸にひようたん」の瓢箪を輪なしで描いた「紋帳にない紋」として加えました。
+- **平角 (`hira-kaku`).** The flat square frame, a variant: the 1892 book’s すみたち角 frame (frame 19) set with its sides level and upright. 1892年の紋帳に図のない「平角」を、19コマの「すみたち角」の枠を平らに置いた「紋帳にない紋」として加えました。
 
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
