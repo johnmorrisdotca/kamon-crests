@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **折れの三つ組亀甲 (`ore-no-mitsu-kumi-kikko`).** Three point-up hexagonal bands, one above and two below, each linked through the other two, from the おれの三ッ組きつかう cell (frame 41) of the 1892 crest book. 1892年の紋帳の41コマの「おれの三ッ組きつかう」から、上に一つ、下に二つ置いた亀甲の帯三つが、たがいにつながる紋を描きました。
+
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09
