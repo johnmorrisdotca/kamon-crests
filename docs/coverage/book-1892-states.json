@@ -5599,7 +5599,10 @@
       ]
     },
     "38-R-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "uesugi-zasa"
+      ]
     },
     "38-R-3-3": {
       "status": "drawn",
@@ -6921,8 +6924,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 979,
-      "missing": 252,
+      "drawn": 980,
+      "missing": 251,
       "held": 65
     },
     "frames": {
@@ -7126,8 +7129,8 @@
       },
       "38": {
         "cells": 32,
-        "drawn": 28,
-        "missing": 4,
+        "drawn": 29,
+        "missing": 3,
         "held": 0
       },
       "39": {
@@ -7566,8 +7569,8 @@
       },
       "38R": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 4,
+        "drawn": 13,
+        "missing": 3,
         "held": 0
       },
       "38L": {

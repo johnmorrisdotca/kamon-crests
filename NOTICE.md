@@ -1119,7 +1119,7 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 五つ唐鐶に井桁 (`itsutsu-karakan-ni-igeta`) was measured from frame 27 of the 1892 crest book (left page, first row, third column from the right, 五ッ唐環井げた).
 波巴 (`nami-domoe`) was measured from frame 23 of the 1892 crest book (left page, fourth row, first column from the right, 浪ともゑ). It was redrawn from that cell.
 
-上杉笹 (`uesugi-zasa`) was measured from [frame 38 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/38) (right page, third row, second column from the right, 上杉さゝ), read on 2026-12-09. 1892年の紋帳38コマ（右頁、三段目、右から二列目「上杉さゝ」）を2026年12月9日に読み、寸法を測りました。
+上杉笹 (`uesugi-zasa`) was measured from [frame 38 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/38) (right page, third row, second column from the right, 上杉ささ), read on 2026-12-21. 1892年の紋帳38コマ（右頁、三段目、右から二列目「上杉ささ」）を2026年12月21日に読み、寸法を測りました。
 
 蔓団扇 (`tsuru-uchiwa`) was measured from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (right page, third row, second column from the right, うちは), read on 2026-12-09. 1892年の紋帳26コマ（右頁、三段目、右から二列目「うちは」）を2026年12月9日に読み、寸法を測りました。
 
