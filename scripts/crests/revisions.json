@@ -1030,6 +1030,7 @@
   "tsuru-mokko": [{"revision":1,"version":"0.30.0","hash":"5922481dd3378e57"},{"revision":2,"version":"1.16.0","hash":"ce977cf71c4754bc"}],
   "tsuru-no-maru": [{"revision":1,"version":"0.37.0","hash":"91273037f8d8e13b"}],
   "tsuru-suzume": [{"revision":1,"version":"0.30.0","hash":"f36673e6e3eec7c6"}],
+  "tsuru-uchiwa": [{"revision":1,"version":"next","hash":"e93d8e955e4774e8"}],
   "tsuta": [{"revision":1,"version":"0.15.0","hash":"ccf6d6e933213615"}],
   "tsuta-bishi": [{"revision":1,"version":"1.17.0","hash":"6f6bfca6b47db6b6"}],
   "tsuyo-itowa-tosa-gashiwa": [{"revision":1,"version":"1.17.0","hash":"82542710c5d669d0"}],
