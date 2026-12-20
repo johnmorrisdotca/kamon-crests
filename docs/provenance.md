@@ -203,6 +203,18 @@ Compared with 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 32 guides, 1 shapes, 51 steps.
 
+## Slender hemp leaf · 細麻の葉 (`hoso-asa-no-ha`)
+
+The hemp leaf with slender points. Step the compass round the outer circle for the six points, and strike a second circle two fifths as wide for the six notches, each half way between two points. Join each point to the notches either side of it, and leave a thin white line from the centre to each point and to each notch, so that the star is twelve narrow kites.
+
+先の細い麻の葉です。コンパスで外の円周を六つに区切って六つの先を決め、幅が5分の2の円をもう一つ描いて、先と先の真ん中に六つの切れ込みを置きます。先とその両どなりの切れ込みを直線で結び、中心から各先と各切れ込みへ細い白線を残して、星形を十二の細い凧形に分けます。
+
+Measured: Measured from the book's cell in its pixels about the point where its lines meet. The six points reach 140 to 174 pixels, 156 on average, and stand within about five degrees of exact sixths of a turn; the six notches stand 56 to 67 pixels out, 63 on average, 0.40 of the reach of the points (the package's plain hemp leaf, from the cell two above, has 0.58). A line runs from the middle to every point and every notch. The print is by hand, wider than it is tall; ours is regular, the notches at 0.40 of the reach, and the lines are white lines of the plain hemp leaf's width.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, right page, third row, second column from the right: 細あさの葉 (measured, and drawn with compass and ruler) (右頁、三段目、右から二列目「細あさの葉」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-21.
+
+38 guides, 1 shapes, 57 steps.
+
 ## Three-part hemp leaf · 三つ割り麻の葉 (`mitsuwari-asa-no-ha`)
 
 Three groups of pointed leaves surround a triangular opening.

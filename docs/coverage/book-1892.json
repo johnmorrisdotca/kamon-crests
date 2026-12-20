@@ -952,7 +952,7 @@
   {"frame": 35, "page": "R", "row": 2, "col": 3, "label": "たち稲粟", "name": "立ち稲粟", "reading": "たちいねあわ", "family": "稲", "labelConfidence": "sure", "ourId": null},
   {"frame": 35, "page": "R", "row": 2, "col": 4, "label": "三ッ組あわ", "name": "三つ組み粟", "reading": "みつくみあわ", "family": "粟", "labelConfidence": "likely", "ourId": null},
   {"frame": 35, "page": "R", "row": 3, "col": 1, "label": "丸にあさの葉", "name": "丸に麻の葉", "reading": "まるにあさのは", "family": "麻", "labelConfidence": "sure", "ourId": "maru-ni-asa-no-ha"},
-  {"frame": 35, "page": "R", "row": 3, "col": 2, "label": "細あさの葉", "name": "細麻の葉", "reading": "ほそあさのは", "family": "麻", "labelConfidence": "sure", "ourId": null},
+  {"frame": 35, "page": "R", "row": 3, "col": 2, "label": "細あさの葉", "name": "細麻の葉", "reading": "ほそあさのは", "family": "麻", "labelConfidence": "sure", "ourId": "hoso-asa-no-ha"},
   {"frame": 35, "page": "R", "row": 3, "col": 3, "label": "四ッあわ", "name": "四つ粟", "reading": "よつあわ", "family": "粟", "labelConfidence": "sure", "ourId": null},
   {"frame": 35, "page": "R", "row": 3, "col": 4, "label": "五本骨日の丸扇", "name": "五本骨日の丸扇", "reading": "ごほんぼねひのまるおうぎ", "family": "扇", "labelConfidence": "sure", "ourId": "hinomaru-ogi"},
   {"frame": 35, "page": "R", "row": 4, "col": 1, "label": "三ッワリおさの葉", "name": "三つ割り麻の葉", "reading": "みつわりあさのは", "family": "麻の葉", "labelConfidence": "sure", "ourId": "mitsuwari-asa-no-ha"},

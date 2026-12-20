@@ -658,6 +658,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `asa-no-ha` name | 麻の葉 (あさのは) | Hemp leaf |
 | `asa-no-ha` construction | 六つの先を持つ星形に、中心から各先と各切れ込みへ細い白線を引き、十二の凧形に分けます。 | A six-pointed star, with a thin white line from the centre to each point and to each notch, so that it is twelve kites. |
 | `asa-no-ha` source, place | 右頁、二段目、右から一列目「あさの葉」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | right page, second row, first column counted from the right: あさの葉 (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) |
+| `hoso-asa-no-ha` name | 細麻の葉 (ほそあさのは) | Slender hemp leaf |
+| `hoso-asa-no-ha` construction | 先の細い麻の葉です。コンパスで外の円周を六つに区切って六つの先を決め、幅が5分の2の円をもう一つ描いて、先と先の真ん中に六つの切れ込みを置きます。先とその両どなりの切れ込みを直線で結び、中心から各先と各切れ込みへ細い白線を残して、星形を十二の細い凧形に分けます。 | The hemp leaf with slender points. Step the compass round the outer circle for the six points, and strike a second circle two fifths as wide for the six notches, each half way between two points. Join each point to the notches either side of it, and leave a thin white line from the centre to each point and to each notch, so that the star is twelve narrow kites. |
+| `hoso-asa-no-ha` source, place | 右頁、三段目、右から二列目「細あさの葉」（寸法を測り、コンパスと定規で描いたもの） | right page, third row, second column from the right: 細あさの葉 (measured, and drawn with compass and ruler) |
 | `mitsuwari-asa-no-ha` name | 三つ割り麻の葉 (みつわりあさのは) | Three-part hemp leaf |
 | `mitsuwari-asa-no-ha` construction | 先のとがった葉の三つの組で、三角の空きを囲みます。 | Three groups of pointed leaves surround a triangular opening. |
 | `mitsuwari-asa-no-ha` source, place | 右頁、四段目、右から一列目「三ッわりあさの葉」 | right page, fourth row, first column from the right: 三ッわりあさの葉 |

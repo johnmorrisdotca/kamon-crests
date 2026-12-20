@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **細麻の葉 (`hoso-asa-no-ha`).** The hemp leaf with slender points, its notches two fifths of the way out, from the 細あさの葉 cell (frame 35) of the 1892 crest book. 1892年の紋帳の35コマの「細あさの葉」から、切れ込みの深い、先の細い麻の葉を描きました。
+
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09
