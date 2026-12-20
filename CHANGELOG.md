@@ -136,6 +136,10 @@ All notable changes to this project are written here. The format follows
 
 - **浮線綾 (`fusen-ryo`) has its scrolls and half flowers redrawn from its cell in frame 32** of the 1892 crest book: each of the four figures is a fat scroll of four round lobes with two hooked bays, and each half flower is a solid base on the rim under a fan of broad pointed petals parted by white lines. The figures were thin-armed and read as manji, and the petals were thin.
 
+### Changed
+
+- **りょうの木瓜 (`ryo-no-mokko`) is redrawn from frame 14** of the 1892 crest book. Each cap is now three round lobes with the middle one farthest out, each tongue a round-ended leaf with straight sides to the centre, and the heart is three round lobes, one between each pair of tongues. 1892年の紋帳の14コマから描き直しました。ふくらみは丸を三つ合わせた形にし、舌形は先を丸く、両わきをまっすぐにして、中心は、舌形の間に一つずつ丸を置いた三つ丸の形にしました。
+
 ## [1.17.0] - 2026-12-09
 
 ### Added
