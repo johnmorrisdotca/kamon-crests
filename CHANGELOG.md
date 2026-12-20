@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **鍬形 (`kuwagata`).** One helmet horn with its circle, the horn of the 1892 book’s 三ッ違ひくはがた cell (frame 28), alone and upright: a variant, since the book has no cell for a single horn. 1892年の紋帳の28コマ「三ッ違ひくはがた」の鍬形一つを、まっすぐ立てて描きました。紋帳にこの紋そのものの図はないので、「紋帳にない紋」です。
+
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09

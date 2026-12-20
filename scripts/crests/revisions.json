@@ -470,6 +470,7 @@
   "kurusu": [{"revision":1,"version":"1.8.0","hash":"2cb82750cb8d4747"}],
   "kurusu-bishi": [{"revision":1,"version":"0.34.0","hash":"eaacc699b3683f69"}],
   "kutsuwa-bishi": [{"revision":1,"version":"0.34.0","hash":"9d8a069ee74e4ea7"}],
+  "kuwagata": [{"revision":1,"version":"next","hash":"b83ad1eaebe3f44a"}],
   "kuwana-uchiwa": [{"revision":1,"version":"0.35.0","hash":"a4b8e3f209f6c398"}],
   "kuyo": [{"revision":1,"version":"0.1.0","hash":"ef013e0c1df3a201"}],
   "kuzushi-tsuta": [{"revision":1,"version":"0.26.0","hash":"bef00ba6a2c1bceb"}],
