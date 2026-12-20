@@ -8230,6 +8230,16 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 19 guides, 2 shapes, 26 steps.
 
+## Key with cords · 鍵 (`kagi`)
+
+Rule the key from its rounded shaft into a rectangular spiral, with no ring. Leave a small eye at the foot of the shaft. Loop the cords below the head and to each side, with a tassel at each outer end.
+
+丸い軸の先から、角を曲がりながら内へ巻く鍵を、輪なしで引きます。軸の下に小さな穴をあけます。鍵の頭の下と軸の両側に紐を巻き、二つの端に房を付けます。
+
+Variant: No cell of its own in the 1892 crest book: the book prints a single key only in a ring, 丸ニ一ッかぎ (frame 17, right page, third row, third column from the right), the package's maru-ni-hitotsu-kagi; its other keys are two crossed in a ring and two bent into a lozenge. This is that cell's key and cords without the ring, moved onto the centre and 1.19 times the size, so that the farthest tassel stands just inside the layout circle. (1892年の紋帳に、この紋そのものの図はありません。紋帳の鍵一つの図は、輪に入った「丸ニ一ッかぎ」（17コマ、右頁、三段目、右から三列目。このパッケージの「丸に一つ鍵」）だけで、ほかの鍵の図は、輪の中で二本を交差させた形と、二本を菱に折った形です。この紋は、その図の鍵と紐を輪なしで描いたものです。中心に合わせて置き、大きさは1.19倍で、いちばん外の房が外の円のすぐ内側にとどきます。)
+
+230 guides, 7 shapes, 335 steps.
+
 ## Single key with cords in a circle · 丸に一つ鍵 (`maru-ni-hitotsu-kagi`)
 
 Rule the key from its rounded shaft into a rectangular spiral. Leave a small eye at the foot of the shaft. Loop the cords below the head and to each side, with a tassel at each outer end. Strike the enclosing ring.
