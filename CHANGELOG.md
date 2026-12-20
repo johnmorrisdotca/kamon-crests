@@ -10,6 +10,10 @@ All notable changes to this project are written here. The format follows
 
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
+### Changed
+
+- **雨雲 (`ama-gumo`) redrawn with full clouds.** Everything inside the outline of the 1892 book’s 雨くも cell (frame 27) is now ink, with the book’s lines as the white lines in it, and the empty middle is gone. The book draws no line between the two clouds in the middle, so there they are one mass. 1892年の紋帳の27コマの「雨くも」から、雨雲を描き直しました。外側の線の中をすべて墨にして、まん中の空きをなくしました。本はまん中に雲を分ける線を描いていないので、そこでは二つの雲がつながっています。
+
 ## [1.17.0] - 2026-12-09
 
 ### Added
