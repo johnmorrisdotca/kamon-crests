@@ -13,15 +13,15 @@ export const wariDaikon = defineCrest({
   families: [],
   aliases: ["ワリだいこん", "split radish", "Japanese radish"],
   note: {
-    en: "The two roots are mirrored. The curved leaf veins keep the uneven layout of the print.",
-    ja: "二つの根は左右対称です。葉脈の弧は紋帳の図に合わせ、左右を別々に描きます。",
+    en: "The two roots are mirror images about the upright through the middle of the circle. The leaves keep the uneven layout of the print: every line the cell draws in them is a white line, and those lines stop short of the round edge, which is the cell's circle.",
+    ja: "二つの根は、円の中心を通る縦の線で左右対称です。葉は紋帳の図のとおり左右で違い、図にある葉の線はすべて白い線にしました。白い線は外の円の手前で止まります。",
   },
   construction: {
-    en: "Frame 20 gives the mean shape for the mirrored roots. The divided crown keeps its open top blade and the short ribs in the lower-right fan.",
-    ja: "20コマの二つの根の形を平均し、左右対称にしました。葉の上端は開き、右下の葉先には短い葉脈まで入れました。",
+    en: "Frame 20's circle is the crest's round edge. The line between a root and the rest is the mean of the two printed roots, mirrored: a ruled line, an arc, a ruled line and an arc, each leaving the last without a bend. The ground between the roots is cut away up to the leaves. Each leaf line is read down its middle as arcs and ruled lines and cut 2 units wide, and the top blade stays open at its foot.",
+    ja: "20コマの円がこの紋の外の形です。根とほかの部分を分ける線は、図の二つの根を平均して左右対称にしました。直線、弧、直線、弧を、折れ目なくつないだ線です。根の間は葉の下まで白く抜きました。葉の線は一本ずつ中心を読み、弧と直線にして幅2で抜きました。上の葉は下が開いたままです。",
   },
-  measured: "Frame 20, in crop pixels. The shoulder heights of 151 and 156 give an adopted y of 153, and both roots narrow toward a 4-pixel gap at the foot. Main ribs are 4 pixels wide and the short ribs 3.1 pixels. The scale is 0.603 page units per pixel.",
-  source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, third row, fourth column from the right: ワリだいこん", ja: "左頁、三段目、右から四列目「ワリだいこん」" }, read: "2026-12-09", measured: true },
+  measured: "Frame 20, in the pixels of the crop that starts at (240, 880). The circle's line is centred on (180.9, 173), 154.6 pixels out to its middle and 157.2 to its outer edge, so the scale is 0.611 page units per pixel. The two printed roots differ by up to 12 pixels near the foot; the adopted line is their mean, through (43, 165.6), (84.7, 197.5) and (103.7, 254), within 2 pixels of that mean. The printed lines are 4 to 5 pixels wide; the white lines are 2 units (3.3 pixels). Of the 4,210 pixels of leaf line, 4,162 are carried, in 214 runs of 224 arcs and ruled lines fitted within 1.2 pixels; 12 specks shorter than 5 pixels are left out. The leaf lines stop 1.5 units inside the edge, the weight of the printed circle.",
+  source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, third row, fourth column from the right: ワリだいこん", ja: "左頁、三段目、右から四列目「ワリだいこん」" }, read: "2026-12-21", measured: true },
   build: wariDaikonBuild,
 });
 
