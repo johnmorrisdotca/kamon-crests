@@ -1,6 +1,6 @@
 # The catalogue
 
-1171 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1172 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -876,6 +876,7 @@
 | 868 | `mitsu-maribasami` | 三つ鞠挟み | Three ball holders | maribasami | arrangement | none | ball-holder ×3 | 1215 |
 | 428 | `tamazusa` | たまづさ | Angular folded letter | musubi-bumi | base | none | folded-letter ×1 | 267 |
 | 850 | `hiraki-bumi` | 開き文 | Opened letter | musubi-bumi | form | none | folded-letter ×1 | 1025 |
+| 1173 | `maru-ni-fumi` | 丸に文 | Folded letter in a circle | musubi-bumi | form | ring-medium | folded-letter ×1 | 1389 |
 | 61 | `chigai-ya` | 違い矢 | Crossed arrows | ya | base | none | arrow ×2 | 2198 |
 | 62 | `yahazu` *variant* | 矢筈 | Arrow nock | ya | form | none | arrow-nock ×1 | 232 |
 | 791 | `chigai-yahazu` | 違い矢筈 | Crossed arrow nocks | ya | form | none | arrow-nock ×2 | 391 |

@@ -1173,4 +1173,5 @@ export const NUMBERS: Record<string, number> = {
   "ore-no-mitsu-kumi-kikko": 1170,
   "maru-ni-ichi-no-ji": 1171,
   "hoso-asa-no-ha": 1172,
+  "maru-ni-fumi": 1173,
 };
