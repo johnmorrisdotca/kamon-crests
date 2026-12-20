@@ -22,6 +22,8 @@ All notable changes to this project are written here. The format follows
 - **板屋貝 (`itayagai`).** The single scallop with no ring, a variant: the 1892 crest book prints it only in a ring (frame 7), and this is that scallop without the ring. 1892年の紋帳に図のない「板屋貝」を、7コマの「中ワニ一ッいたや貝」の板屋貝を輪なしで描いた「紋帳にない紋」として加えました。
 
 - **一つ河骨 (`hitotsu-kohone`), a variant.** The leaf and stalk of 丸に一つ河骨 (frame 33, 丸ニ一ッこうほね) without the ring, enlarged and centred; the book has no cell for it. 1892年の紋帳に図のない変わり形です。33コマの「丸ニ一ッこうほね」から描いた「丸に一つ河骨」の葉と茎を、輪なしで大きくしてまん中に置きました。
+- **氷の雪輪 (`kori-no-yukiwa`).** Six points on a circle joined by six hollow arcs of the same radius, from the 氷のゆきワ cell (frame 41) of the 1892 crest book. 1892年の紋帳の41コマの「氷のゆきワ」から、円の上の六つの点を、同じ半径の内へへこむ弧六本でつないだ紋を描きました。
+
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 - **上杉笹 (`uesugi-zasa`).** Two sparrows meet beak to beak over nine bamboo-grass leaves inside a ring and a fine inner ring, from the 1892 book’s 上杉ささ cell (frame 38). 1892年の紋帳の38コマの「上杉ささ」から、輪と細い内側の輪の中で九枚の笹の葉の上に二羽の雀が向かい合う上杉笹を加えました。
 

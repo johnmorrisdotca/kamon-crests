@@ -1,6 +1,6 @@
 # The catalogue
 
-1127 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1128 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -613,6 +613,7 @@
 | 615 | `harukaze-no-yukiwa` | 春風の雪輪 | Spring wind snow ring | yukiwa | form | none | snow-ring ×1 | 2972 |
 | 931 | `itsutsu-yukiwa` | 五つ雪輪 | Snow ring of five | yukiwa | form | none | snow-ring ×1 | 1223 |
 | 277 | `iwakaze-no-yukiwa` | 岩風の雪輪 | Iwakaze snow ring | yukiwa | form | none | snow-ring ×1 | 806 |
+| 1164 | `kori-no-yukiwa` | 氷の雪輪 | Ice snow ring | yukiwa | form | none | snow-ring ×1 | 292 |
 | 278 | `kumo-no-yukiwa` | くもの雪輪 | Striped snow ring | yukiwa | form | none | snow-ring ×1 | 3509 |
 | 279 | `tsurara-yukiwa` | つらら雪輪 | Icicle snow ring | yukiwa | form | none | snow-ring ×1 | 2361 |
 | 840 | `yamakaze-no-yukiwa` | 山風の雪輪 | Mountain-wind snow ring | yukiwa | form | none | snow-ring ×1 | 1894 |

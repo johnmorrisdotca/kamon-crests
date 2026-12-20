@@ -7623,6 +7623,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 17 guides, 7 shapes, 34 steps.
 
+## Ice snow ring · 氷の雪輪 (`kori-no-yukiwa`)
+
+Strike the layout circle and step the compass round it from the top, at the same width, to mark six points. Keep the same width and strike a circle through each pair of neighbouring points, its centre outside the crest. The six arcs that bow inward between the points are the outline, and the shape is filled.
+
+外の円を描き、コンパスを同じ幅のまま、上から円のまわりに六つの点を打ちます。同じ幅で、となり合う二つの点を通る円を、中心を紋の外に置いて描きます。点と点の間で内へへこむ六本の弧が輪郭になり、中を塗ります。
+
+Measured: The cell is a plain outline with six points, one of them upright, and six hollow sides. The points stand 151 to 158 pixels from the middle, 155 on average, and within about two degrees of exact sixths of a turn. The middle of a side stands 111 to 122 pixels out, 0.71 to 0.78 of the reach of the points and 0.74 on average. The drawing puts the six points on the layout circle and takes each side from a circle of the same radius, which brings the middle of a side to 0.73 of the reach. The printed sides differ from one another by more than that; ours are all the same.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, left page, third row, second column from the right: 氷のゆきワ (measured, and drawn with compass and ruler) (左頁、三段目、右から二列目「氷のゆきワ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+
+7 guides, 1 shapes, 13 steps.
+
 ## Striped snow ring · くもの雪輪 (`kumo-no-yukiwa`)
 
 Three straight rays divide the circle into thirds. Parallel bands run from the sloping edges of each sector to the outer circle. At the end of each ray stand three narrow compass lenses, with the middle one on the ray.

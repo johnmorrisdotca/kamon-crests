@@ -6205,7 +6205,10 @@
       "status": "held"
     },
     "41-L-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kori-no-yukiwa"
+      ]
     },
     "41-L-3-3": {
       "status": "drawn",
@@ -6929,8 +6932,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 981,
-      "missing": 250,
+      "drawn": 982,
+      "missing": 249,
       "held": 65
     },
     "frames": {
@@ -7152,8 +7155,8 @@
       },
       "41": {
         "cells": 32,
-        "drawn": 17,
-        "missing": 11,
+        "drawn": 18,
+        "missing": 10,
         "held": 4
       },
       "42": {
@@ -7616,8 +7619,8 @@
       },
       "41L": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 6,
+        "drawn": 10,
+        "missing": 5,
         "held": 1
       },
       "42R": {

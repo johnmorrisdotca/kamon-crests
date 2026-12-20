@@ -1160,7 +1160,7 @@
   {"frame": 41, "page": "L", "row": 2, "col": 3, "label": "岩風のゆきワ", "name": "岩風の雪輪", "reading": "いわかぜのゆきわ", "family": "雪輪", "labelConfidence": "likely", "ourId": "iwakaze-no-yukiwa"},
   {"frame": 41, "page": "L", "row": 2, "col": 4, "label": "中ワ切込", "name": "中輪切り込み", "reading": "ちゅうわきりこみ", "family": "雪輪", "labelConfidence": "likely", "ourId": null},
   {"frame": 41, "page": "L", "row": 3, "col": 1, "label": "□のゆきワ", "name": null, "reading": null, "family": "雪輪", "labelConfidence": "unsure", "ourId": null},
-  {"frame": 41, "page": "L", "row": 3, "col": 2, "label": "氷のゆきワ", "name": "氷の雪輪", "reading": "こおりのゆきわ", "family": "雪輪", "labelConfidence": "likely", "ourId": null},
+  {"frame": 41, "page": "L", "row": 3, "col": 2, "label": "氷のゆきワ", "name": "氷の雪輪", "reading": "こおりのゆきわ", "family": "雪輪", "labelConfidence": "likely", "ourId": "kori-no-yukiwa"},
   {"frame": 41, "page": "L", "row": 3, "col": 3, "label": "ふきの雪ワ", "name": "蕗の雪輪", "reading": "ふきのゆきわ", "family": "雪輪", "labelConfidence": "sure", "ourId": "fuki-no-yukiwa"},
   {"frame": 41, "page": "L", "row": 3, "col": 4, "label": "山風の雪ワ", "name": "山風の雪輪", "reading": "やまかぜのゆきわ", "family": "雪輪", "labelConfidence": "sure", "ourId": "yamakaze-no-yukiwa"},
   {"frame": 41, "page": "L", "row": 4, "col": 1, "label": "くものゆきワ", "name": "くもの雪輪", "reading": "くものゆきわ", "family": "雪輪", "labelConfidence": "sure", "ourId": "kumo-no-yukiwa"},

@@ -2996,6 +2996,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `iwakaze-no-yukiwa` name | 岩風の雪輪 (いわかぜのゆきわ) | Iwakaze snow ring |
 | `iwakaze-no-yukiwa` construction | 丸い中心のまわりに、コンパスで作るレンズ形と、直線で作る細い棒を三つずつ交互に置きます。レンズ形の先は外円に届かせ、丸い中心との間に細い白いすき間を残します。いちばん上は直線の棒です。 | Three compass lenses alternate with three straight spokes around a round centre. Each lens reaches the outer circle, and a thin white gap parts it from the centre. The uppermost arm is a straight spoke. |
 | `iwakaze-no-yukiwa` source, place | 左頁、二段目、右から三列目「岩風のゆきワ」（寸法を測り、コンパスと定規で描いたもの） | left page, row 2, third column from the right: 岩風のゆきワ (measured, and drawn with compass and ruler) |
+| `kori-no-yukiwa` name | 氷の雪輪 (こおりのゆきわ) | Ice snow ring |
+| `kori-no-yukiwa` construction | 外の円を描き、コンパスを同じ幅のまま、上から円のまわりに六つの点を打ちます。同じ幅で、となり合う二つの点を通る円を、中心を紋の外に置いて描きます。点と点の間で内へへこむ六本の弧が輪郭になり、中を塗ります。 | Strike the layout circle and step the compass round it from the top, at the same width, to mark six points. Keep the same width and strike a circle through each pair of neighbouring points, its centre outside the crest. The six arcs that bow inward between the points are the outline, and the shape is filled. |
+| `kori-no-yukiwa` source, place | 左頁、三段目、右から二列目「氷のゆきワ」（寸法を測り、コンパスと定規で描いたもの） | left page, third row, second column from the right: 氷のゆきワ (measured, and drawn with compass and ruler) |
 | `kumo-no-yukiwa` name | くもの雪輪 (くものゆきわ) | Striped snow ring |
 | `kumo-no-yukiwa` construction | まっすぐな三本の線で円を三等分します。それぞれの区画の斜めの辺から外円まで、平行な帯を並べます。三本の線の先には細いレンズ形を三つずつ置き、真ん中のレンズ形を線の上にそろえます。 | Three straight rays divide the circle into thirds. Parallel bands run from the sloping edges of each sector to the outer circle. At the end of each ray stand three narrow compass lenses, with the middle one on the ray. |
 | `kumo-no-yukiwa` source, place | 左頁、四段目、右から一列目「くものゆきワ」（寸法を測り、コンパスと定規で描いたもの） | left page, row 4, first column from the right: くものゆきワ (measured, and drawn with compass and ruler) |
