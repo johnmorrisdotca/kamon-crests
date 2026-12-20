@@ -121,6 +121,10 @@ All notable changes to this project are written here. The format follows
 
 - **浪に燕 (`nami-ni-tsubame`) is redrawn from its cell** in frame 23 of the 1892 crest book as the print has it: swallows and waves in line, where they had been solid black shapes. 1892年の紋帳の23コマに合わせて、黒く塗っていた浪に燕を、線で描く形に描き直しました。
 
+### Changed
+
+- **槍違い打ち締め (`yari-chigai-uchishime`) is redrawn from its cell** in frame 27 of the 1892 crest book: the curls, legs and openings are now the print's sizes, measured to the middle of its outline, where the legs had been about half as wide and shorter. 1892年の紋帳の27コマを測り直して、槍違い打ち締めを描き直しました。細すぎて短かった脚と、巻きや穴の大きさを紋帳に合わせました。
+
 ## [1.17.0] - 2026-12-09
 
 ### Added
