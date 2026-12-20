@@ -8165,6 +8165,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 56 guides, 1 shapes, 66 steps.
 
+## Mountain snow ring · 山雪雪輪 (`yamayuki-yukiwa`)
+
+Step the compass round a circle for the six corners of a broad hexagonal band about a central disc. On each corner stands a long bud made of two wide arcs, rounded at its tip where it touches the outer circle. Two pointed leaves on each side lean out from the bud, each half of a slender lens. Three short straight bristles on each side rise from the bud near its tip. A narrow white line parts the bud from the band and the leaves from the bud. The same sprig is turned to all six corners.
+
+コンパスで円を六つに区切り、丸を囲む太い六角形の帯を描きます。六つの角に、二本の大きな弧でできた細長いつぼみを立てます。つぼみの先は丸め、外の円にふれさせます。つぼみの両側に、細いレンズ形の半分でできた先のとがった葉を二枚ずつ、外へ傾けて置きます。つぼみの先の近くから、短くまっすぐな線を両側に三本ずつ出します。つぼみと帯の間、葉とつぼみの間は細い白い線で分けます。同じ枝を六つの角に回して置きます。
+
+Measured: On a reach of 96 units the print’s outer hexagon has its corners about 58.5 from the middle at the outside of its line, the inner hexagon about 41.5 at the inside of its line, and the disc is about 14.5 in radius. The bud on the top corner is about 16 wide and ends at the outer circle. Its leaves leave the bud about 64 and 76 from the middle and end about 28 to the side. Its three bristles on each side are 4 to 5 apart, from about 84 outward, and rise a little toward their ends. The six sprigs differ in the print; the drawing takes the top one and turns it to the six corners. The print is in outline, and the drawing fills the band, the disc, the buds and the leaves.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, left page, row 1, fourth column from the right: 山雪ゆきワ (measured, and drawn with compass and ruler) (左頁、一段目、右から四列目「山雪ゆきワ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+
+48 guides, 8 shapes, 65 steps.
+
 ## Butterbur snow ring · 蕗の雪輪 (`fuki-no-yukiwa`)
 
 Rule six seams through the centre at every sixth of the way round, with a narrow white gap along each. In each wedge between two seams strike two equal circles of 24 across the radius, centred 71 out and 13.7 degrees either side of the wedge's middle, and fill the wedge out to them. Strike a round lobe of 45 across the radius behind each seam, centred 49 out, and leave a narrow white between it and the petals in front. Leave a hub of 13.3 across the radius white.

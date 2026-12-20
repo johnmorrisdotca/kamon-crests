@@ -6273,7 +6273,10 @@
       ]
     },
     "41-L-1-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "yamayuki-yukiwa"
+      ]
     },
     "41-L-2-1": {
       "status": "drawn",
@@ -7068,8 +7071,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1026,
-      "missing": 214,
+      "drawn": 1027,
+      "missing": 213,
       "held": 56
     },
     "frames": {
@@ -7291,8 +7294,8 @@
       },
       "41": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 6,
+        "drawn": 25,
+        "missing": 5,
         "held": 2
       },
       "42": {
@@ -7755,8 +7758,8 @@
       },
       "41L": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 4,
+        "drawn": 12,
+        "missing": 3,
         "held": 1
       },
       "42R": {
