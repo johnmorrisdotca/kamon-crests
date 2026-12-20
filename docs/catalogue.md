@@ -1,6 +1,6 @@
 # The catalogue
 
-1124 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1125 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -702,6 +702,7 @@
 | 57 | `maru-ni-kuginuki` | 丸に釘抜 | Nail-puller in a circle | kuginuki | frame | ring-medium | nail-puller ×1 | 394 |
 | 128 | `chigai-kuginuki` | 違い釘抜 | Crossed nail pullers | kuginuki | arrangement | none | nail-puller ×2 | 503 |
 | 563 | `maru-ni-chigai-kuginuki` | 丸に違い釘抜 | Crossed nail pullers in a circle | kuginuki | frame | ring-medium | nail-puller ×2 | 634 |
+| 1161 | `futatsu-kugishime-kannuki` | 二つ釘締め環抜き | Two linked nail pullers with a bar driven through | kuginuki | arrangement | none | nail-puller ×2 | 681 |
 | 905 | `itowa-ni-kasane-kuginuki` | 糸輪に重ね釘抜 | Layered nail pullers in a thin ring | kuginuki | arrangement | ring-thin | nail-puller ×2 | 699 |
 | 562 | `kuginuki-kuzushi` | 釘抜崩し | Interlaced rectangular nail pullers | kuginuki | arrangement | none | nail-puller ×2 | 393 |
 | 1002 | `maru-ni-kasane-kuginuki` *variant* | 丸に重ね釘抜 | Layered nail pullers in a circle | kuginuki | arrangement | ring-medium | nail-puller ×2 | 783 |
