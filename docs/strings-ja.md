@@ -3172,6 +3172,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `hanagasa-yonezawa` name | 花笠米沢 (はながさよねざわ) | Yonezawa flower hat |
 | `hanagasa-yonezawa` construction | 笠と骨の通る縁を打ち、その下に花模様の帯と柄を置きます。頂のまっすぐな枝を挟んで、左右に同じ小枝を広げます。 | Strike the canopy and its ribbed brim. Hang a band with flowers and ruled stem beneath it. Reflect the side sprigs around an upright sprig at the crown. |
 | `hanagasa-yonezawa` source, place | 左頁、一段目、右から一列目「花かさよねざは」 | left page, first row, first column from the right: 花かさよねざは |
+| `kasa` name | 笠 (かさ) | Woven hat |
+| `kasa` construction | 輪のない丸い笠を打ちます。縁の下で紐を二つ巻いて交差させ、それぞれに短い端をつなぎます。 | Strike a rounded woven canopy, with no ring. Curve two complete ties under its brim, with one crossing in front and a short tail attached to each. |
+| `kasa` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳に、この笠だけの図はありません。「丸にかさ」（16コマ、右頁、三段目、右から四列目。このパッケージの「丸に笠」）は細い輪に入った形で、ほかの笠の図は形がちがいます。この紋は、その図の笠と紐を輪なしで描いたものです。大きさは1.25倍で、つばの両端が外の円にとどきます。 | No cell of its own in the 1892 crest book: the book prints this hat alone nowhere; its 丸にかさ (frame 16, right page, third row, fourth column from the right), the package's maru-ni-kasa, has it in a thin ring, and its other hats are other forms. This is that cell's hat and ties without the ring, one and a quarter times the size, so that the brim's tips stand at the layout circle. |
 | `maru-ni-kasa` name | 丸に笠 (まるにかさ) | Woven hat in a circle |
 | `maru-ni-kasa` construction | 細い輪の中に丸い笠を打ちます。縁の下で紐を二つ巻いて交差させ、それぞれに短い端をつなぎます。 | Strike a rounded woven canopy inside a thin ring. Curve two complete ties under its brim, with one crossing in front and a short tail attached to each. |
 | `maru-ni-kasa` source, place | 右頁、三段目、右から四列目「丸にかさ」 | right page, third row, fourth column from the right: 丸にかさ |
