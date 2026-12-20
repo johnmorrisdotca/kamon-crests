@@ -10,6 +10,10 @@ All notable changes to this project are written here. The format follows
 
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
+### Changed
+
+- **軍配団扇 (`gunbai-uchiwa`) is redrawn in line from frame 26** of the 1892 crest book. Every line of the cell is drawn down its middle, so the two curling bands, the cord loops, the end tabs and the tassels are open outlines as the book prints them, where they were filled before, and the seven eyelets are equal rings. 1892年の紋帳の26コマから、線で描き直しました。紋帳の線を一本ずつ線のまん中でなぞり、これまで塗っていた二本の帯、紐の輪、両端の飾り、房を、紋帳と同じように線だけの形にしました。七つの穴は同じ大きさの輪です。
+
 ## [1.17.0] - 2026-12-09
 
 ### Added
