@@ -1,5 +1,5 @@
 import { dakiHyotanBuild } from "./drawn/daki-hyotan.ts";
-import { itsutsuHyotanBuild, maruNiHyotanBuild, mitsuChigaiHyotanBuild } from "./drawn/hyotan.ts";
+import { hyotanBuild, itsutsuHyotanBuild, maruNiHyotanBuild, mitsuChigaiHyotanBuild } from "./drawn/hyotan.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { mutsuHyotanBuild } from "./drawn/mutsu-hyotan.ts";
 import { defineCrest } from "./util.ts";
@@ -54,6 +54,29 @@ export const maruNiHyotan = defineCrest({
   build(c) {
     maruNiHyotanBuild(c, c.ring("ring-medium"));
   },
+});
+
+export const hyotan = defineCrest({
+  id: "hyotan",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book prints the single gourd only in a ring, 丸にひようたん (frame 44, right page, fourth row, third column from the right), the package's maru-ni-hyotan. This is that cell's gourd without the ring, measured again from the cell.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳にある一つの瓢箪は、輪に入った「丸にひようたん」（44コマ、右頁、四段目、右から三列目。このパッケージの「丸に瓢箪」）だけです。この紋は、その図の瓢箪を輪なしで描いたもので、寸法は図から測り直しました。",
+  },
+  measured:
+    "The 丸にひようたん of the 1892 crest book (frame 44, right page, row 4, column 3 from the right), read in the frame's own pixels from the middle of its printed line. The gourd is 270 high from the neck's top to the foot, and both ends lie on the ring's inner edge, so here both are arcs of the outer circle and 270 pixels are 192 units. Half widths, with how far down from the top: the neck 11 for the first 24; the small bulb 42 at 72; the waist 28 at 129; the large bulb 63 at 216; the foot's corners 48 at 258. Each bulb is fuller on its waist side than a circle: 21 below the small bulb's widest the half width is 39 where a circle gives 37, and 51 above the large bulb's widest it is 45 where a circle gives 37. In units: neck 8, small bulb 30 with its centre 51 down, waist 20, large bulb 45 with its centre 154 down, and the fuller sides circles of 40 and 60. The print stands the gourd 2 pixels left of the ring's middle and its two sides differ by up to 3 pixels; the drawing is on the axis and its left half is the mirror of its right. Where the neck opens into the small bulb the print is up to 4 pixels wider than the drawing, and the foot's corners come out 31 units from the axis where the print has 34.",
+  source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, fourth row, third column from the right: 丸にひようたん, without its ring (measured, and drawn with compass and ruler)", ja: "右頁、四段目、右から三列目「丸にひようたん」の輪を除いたもの（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-21", measured: true },
+  name: { en: "Gourd", ja: "瓢箪" },
+  reading: "ひょうたん",
+  romaji: "hyōtan",
+  frame: "none",
+  motifs: [{ motif: "bottle-gourd", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["hyotan", "bottle gourd", "ひようたん"],
+  construction: {
+    en: "One upright bottle gourd. The small bulb is a circle of 30 and the large bulb a circle of 45, both on the upright axis. Towards the waist each bulb is fuller: its side there is a wider circle, of 40 for the small bulb and 60 for the large one, that touches the bulb at its widest. Each side of the waist is a circle of 40 that touches both of those. The neck's sides are two upright lines 8 either side of the axis, and a circle of 8 that touches the line and the small bulb rounds each shoulder. The neck's top and the foot are arcs of the outer circle.",
+    ja: "瓢箪を一つ、まっすぐに立てます。上の小さな玉は半径30の円、下の大きな玉は半径45の円で、どちらも縦の軸の上に置きます。玉は、くびれに向かう側が少しふくらんでいます。そこは、玉のいちばん広いところで接する、ひと回り大きい円（上は半径40、下は半径60）で描きます。くびれの左右は、その二つの円に接する半径40の円です。首の両側は、軸から左右に8離れた縦の直線で、その直線と上の玉に接する半径8の円で肩を丸めます。首の上と底は、外円の弧です。",
+  },
+  build: hyotanBuild,
 });
 
 export const mitsuChigaiHyotan = defineCrest({
