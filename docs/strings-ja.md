@@ -2415,7 +2415,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-usagi` construction | 三羽の兎が左を向きます。丸い背と鼻、後ろへ流れる二本の耳を弧で描きます。少しずつ高くしながら手前から順に重ね、重なりには細い白い線を残します。 | The three rabbits look left. Compass arcs describe each rounded back, nose and pair of swept ears. One rabbit stands in front of the next in a gently rising row, with a narrow white line along each overlap. |
 | `mitsu-usagi` source, place | 左頁、三段目、右から一列目「三ッうさぎ」（寸法を測り、コンパスと定規で描いたもの） | left page, row 3, first column from the right: 三ッうさぎ (measured, and drawn with compass and ruler) |
 | `ise-ebi` name | 伊勢海老 (いせえび) | Japanese spiny lobster |
-| `ise-ebi` construction | 43コマの頭のとげと重なった殻に、形の異なる白い刻みを入れました。広がる尾のそばで、外の触角を同心の二本の弧にしました。 | The comb head and overlapping scalloped plates of frame 43 carry varied white cuts. A widening tail fan meets the two concentric edges of the outer feeler. |
+| `ise-ebi` construction | 43コマの図の線をそのまま墨にしました。白い体を太い線で囲み、とげのある頭、瓦のように重なる四枚の殻、筋の入った尾があります。外の触角は同心の二本の線です。 | The printed lines of frame 43 are the ink: a white body in a heavy contour, with a toothed head, four scalloped plates laid like tiles and a ribbed tail fan. The outer feeler is two concentric lines. |
 | `ise-ebi` note | 長い触角が空いた側を囲みます。殻と筋の入った尾が円をつくります。 | Long antennae curl around the open side. Separate shell plates and a ribbed tail complete the circle. |
 | `ise-ebi` source, place | 右頁、三段目、右から一列目「伊勢えび」 | right page, third row, first column from the right: 伊勢えび |
 | `mitsu-hamaguri` name | 三つ蛤 (みつはまぐり) | Three clams |

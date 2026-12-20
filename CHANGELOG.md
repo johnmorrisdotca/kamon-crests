@@ -10,6 +10,10 @@ All notable changes to this project are written here. The format follows
 
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
+### Changed
+
+- **伊勢海老 (`ise-ebi`) is redrawn from its cell** in frame 43 of the 1892 crest book as the print has it: a white body in a heavy contour, where it had been a solid black shape. 1892年の紋帳の43コマに合わせて、黒く塗っていた伊勢海老を、白い体を線で囲む形に描き直しました。
+
 ## [1.17.0] - 2026-12-09
 
 ### Added
