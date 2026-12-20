@@ -1125,6 +1125,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 
 三本杉 (`sanbon-sugi`) is the three cedars of 丸に三本杉 (`maru-ni-sanbon-sugi`, frame 45 of the 1892 crest book, left page, fourth row, first column from the right, 丸に三本杉) without the ring; the book has no cell for it. 1892年の紋帳に、この紋そのものの図はありません。45コマ（左頁、四段目、右から一列目「丸に三本杉」）から描いた「丸に三本杉」の三本の杉を、輪なしで描いたものです。
 
+山文字 (`yama-moji`) is the character of 細輪に山の字 (`hosowa-ni-yama-no-ji`, frame 29 of the 1892 crest book, right page, third row, second column from the right, 細ワニ山の字) without the ring; the book has no cell for it. 1892年の紋帳に、この紋そのものの図はありません。29コマ（右頁、三段目、右から二列目「細ワニ山の字」）から描いた「細輪に山の字」の字を、輪なしで描いたものです。
+
 蔓団扇 (`tsuru-uchiwa`) was measured from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (right page, third row, second column from the right, うちは), read on 2026-12-09. 1892年の紋帳26コマ（右頁、三段目、右から二列目「うちは」）を2026年12月9日に読み、寸法を測りました。
 
 軍配団扇 (`gunbai-uchiwa`) was measured from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (right page, fourth row, first column from the right, ぐんばいうちは), read on 2026-12-09. 1892年の紋帳26コマ（右頁、四段目、右から一列目「ぐんばいうちは」）を2026年12月9日に読み、寸法を測りました。

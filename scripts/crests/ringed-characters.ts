@@ -1,5 +1,5 @@
 import { SHINSEN_MONCHO } from "./books.ts";
-import { hosowaNiYamaNoJiBuild, maruNiHonNoJiBuild, maruNiINoJiBuild, atamaawaseKorinMitsuYamaNoJiBuild } from "./drawn/ringed-characters.ts";
+import { hosowaNiYamaNoJiBuild, maruNiHonNoJiBuild, maruNiINoJiBuild, atamaawaseKorinMitsuYamaNoJiBuild, yamaMojiBuild } from "./drawn/ringed-characters.ts";
 import { defineCrest } from "./util.ts";
 
 export const maruNiINoJi = defineCrest({
@@ -57,6 +57,27 @@ export const hosowaNiYamaNoJi = defineCrest({
   measured: "The crest book's ring is about 319 pixels across. The outer shoulders span about 270 pixels and the opening in the bowl about 94 pixels. The drawing uses 164 and 58 on a ring of diameter 192. The centre point is straight-sided above the broad neck and the sides reflect about the upright axis. The ring follows the printed qualifier 細ワ.",
   source: { ...SHINSEN_MONCHO, frame: 29, place: { en: "right page, third row, second column from the right: 細ワニ山の字", ja: "右頁、三段目、右から二列目「細ワニ山の字」" }, read: "2026-11-26", measured: true },
   build: hosowaNiYamaNoJiBuild,
+});
+
+export const yamaMoji = defineCrest({
+  id: "yama-moji",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book prints the single character 山 in a thin ring, 細ワニ山の字 (frame 29, right page, third row, second column from the right), the package's hosowa-ni-yama-no-ji, and in a lozenge (山の字ひし), but not alone. This is that ringed cell's character without the ring, unchanged but for its size: 1.14 times as large about the centre, so the tips of the two shoulders, the farthest points, are 95 of the page's 96 from the centre.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の「山」の一字は、細い輪に入った「細ワニ山の字」（29コマ、右頁、三段目、右から二列目。このパッケージの「細輪に山の字」）と、菱に入った「山の字ひし」だけで、字だけの図はありません。この紋は、その輪に入った図の字を輪なしで描いたものです。変えたのは大きさだけで、中心のまわりに1.14倍にしています。いちばん外にある左右の肩の先は、頁の96に対して中心から95のところです。",
+  },
+  name: { en: "Character mountain", ja: "山文字" },
+  reading: "やまもじ",
+  romaji: "yama moji",
+  frame: "none",
+  motifs: hosowaNiYamaNoJi.motifs,
+  families: [],
+  aliases: ["山の字"],
+  construction: {
+    en: "The centre point of 山 rises above two curved shoulders. Below the three points, two broad arcs form a bowl with a rounded opening.",
+    ja: "「山」の中央の先が二つの丸い肩より高く立ちます。三つの先の下は大きな弧で丸く囲み、内側に丸い空きを残します。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 29, place: { en: "right page, third row, second column from the right: 細ワニ山の字, without its ring", ja: "右頁、三段目、右から二列目「細ワニ山の字」の輪を除いたもの" }, read: "2026-12-21", measured: true },
+  build: yamaMojiBuild,
 });
 
 export const atamaawaseKorinMitsuYamaNoJi = defineCrest({

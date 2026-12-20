@@ -27,6 +27,7 @@ All notable changes to this project are written here. The format follows
 - **丸字の十文字 (`maruji-no-jumonji`).** A cross and the broad ring round it as one piece, with four quarter-round openings, from the 丸字の十文字 cell (frame 42) of the 1892 crest book. 1892年の紋帳の42コマの「丸字の十文字」から、十文字とまわりの太い輪が一つになり、四つの白いところが残る紋を描きました。
 
 - **三本杉 (`sanbon-sugi`), a variant.** The three cedars of 丸に三本杉 (frame 45, 丸に三本杉) without the ring, 1.14 times as large; the book has no cell for it. 1892年の紋帳に図のない変わり形です。45コマの「丸に三本杉」の三本の杉を、輪なしで1.14倍にしました。
+- **山文字 (`yama-moji`), a variant.** The character of 細輪に山の字 (frame 29, 細ワニ山の字) without the ring, 1.14 times as large; the book has no cell for it. 1892年の紋帳に図のない変わり形です。29コマの「細ワニ山の字」の字を、輪なしで1.14倍にしました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 - **上杉笹 (`uesugi-zasa`).** Two sparrows meet beak to beak over nine bamboo-grass leaves inside a ring and a fine inner ring, from the 1892 book’s 上杉ささ cell (frame 38). 1892年の紋帳の38コマの「上杉ささ」から、輪と細い内側の輪の中で九枚の笹の葉の上に二羽の雀が向かい合う上杉笹を加えました。
 

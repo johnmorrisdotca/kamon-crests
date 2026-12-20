@@ -92,6 +92,15 @@ export function maruNiHonNoJiBuild(c: Builder): void {
 }
 
 export function hosowaNiYamaNoJiBuild(c: Builder): void {
+  c.ring("ring-thin");
+  yamaNoJi(c, 1);
+}
+
+export function yamaMojiBuild(c: Builder): void {
+  yamaNoJi(c, 1.14);
+}
+
+function yamaNoJi(c: Builder, k: number): void {
   const centreTip: V = [0, 66];
   const shoulder: V = [-30, 57];
   const lowerNeck: V = [-14, 11];
@@ -107,8 +116,7 @@ export function hosowaNiYamaNoJiBuild(c: Builder): void {
   ];
   const full = [...half, ...reversedRun(half.map(mirrored))];
   const centre = [bow([-29, -24], [29, -24], 73, [0, -91]), bow([29, -24], [-29, -24], 30, [0, -16])];
-  c.ring("ring-thin");
-  c.fill("yama-no-ji", toPath(carve([full], [centre]), placing), "evenodd");
+  c.fill("yama-no-ji", toPath(carve([full], [centre]), { k }), "evenodd");
 }
 
 export function atamaawaseKorinMitsuYamaNoJiBuild(c: Builder): void {
