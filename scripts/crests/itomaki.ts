@@ -1,5 +1,5 @@
 import { SHINSEN_MONCHO } from "./books.ts";
-import { mitsuIrekoItomakiBuild } from "./drawn/itomaki.ts";
+import { itomakiBuild, mitsuIrekoItomakiBuild } from "./drawn/itomaki.ts";
 import { mutsuItomakiBuild } from "./drawn/mutsu-itomaki.ts";
 import { defineCrest } from "./util.ts";
 import { maruNiMitsuYoseItoBuild } from "./drawn/yose-ito.ts";
@@ -20,6 +20,26 @@ export const mitsuIrekoItomaki = defineCrest({
   measured: "Four profiles of about 157, 114, 74 and 35 in reach can be seen in the cell. The layout uses 96, 71, 47 and 23, and follows the same concave shape at each size.",
   source: { ...SHINSEN_MONCHO, frame: 7, place: { en: "left page, second row, second column from the right: 三ッ入子いとまき", ja: "左頁、二段目、右から二列目「三ッ入子いとまき」" }, read: "2026-11-26", measured: true },
   build: mitsuIrekoItomakiBuild,
+});
+
+export const itomaki = defineCrest({
+  id: "itomaki",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book prints a single plain spool nowhere; its 三ッ入子いとまき (frame 7, left page, second row, second column from the right), the package's mitsu-ireko-itomaki, nests spools about one centre, and its 糸付いとまき (frame 7, left page, third row, second column from the right) is a board wound with thread, another form. This is the outermost spool of the nested cell alone, at the same size.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳に、糸巻一つだけの図はありません。「三ッ入子いとまき」（7コマ、左頁、二段目、右から二列目。このパッケージの「三つ入れ子糸巻」）は、中心をそろえて糸巻を入れ子にした形で、「糸付いとまき」（7コマ、左頁、三段目、右から二列目）は糸を巻いた別の形です。この紋は、入れ子の図のいちばん外の糸巻だけを、同じ大きさで描いたものです。",
+  },
+  name: { en: "Thread spool", ja: "糸巻" },
+  reading: "いとまき",
+  romaji: "itomaki",
+  frame: "none",
+  motifs: [{ motif: "thread-spool", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["いとまき", "糸巻き", "spool"],
+  construction: {
+    en: "One concave-sided spool. Its four sides bow inward between four outward points, and a smaller profile of the same shape leaves the middle white.",
+    ja: "辺のくぼんだ糸巻を一つ描きます。四つの辺は四つの角の間で内側へ曲がり、同じ形の小さい輪郭で真ん中を白く抜きます。",
+  },
+  build: itomakiBuild,
 });
 
 export const mutsuItomaki = defineCrest({

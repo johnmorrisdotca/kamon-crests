@@ -19,3 +19,10 @@ export const mitsuIrekoItomakiBuild = (c: Builder): void => {
   c.fill("thread-spool", toPath([spool(96), spool(71)], { k: 1 }), "evenodd");
   c.fill("thread-spool", toPath([spool(47), spool(23)], { k: 1 }), "evenodd");
 };
+
+/** The outermost spool of the nested three, alone. */
+export const itomakiBuild = (c: Builder): void => {
+  c.guideCircle(C0, R);
+  c.guideSpokes(4, 0, R);
+  c.fill("thread-spool", toPath([spool(96), spool(71)], { k: 1 }), "evenodd");
+};
