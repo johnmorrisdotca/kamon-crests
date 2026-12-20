@@ -160,7 +160,7 @@
 | 17 | `maru-ni-kikyo` *variant* | 丸に桔梗 | Bellflower in a circle | kikyo | frame | ring-medium | bellflower ×5 | 1638 |
 | 980 | `maru-ni-yae-kikyo` *variant* | 丸に八重桔梗 | Double balloon flower in a circle | kikyo | frame | ring-medium | bellflower ×10 | 2590 |
 | 1138 | `chigai-kikyo` | 違い桔梗 | Crossed balloon flowers | kikyo | arrangement | none | bellflower ×2 | 5796 |
-| 1142 | `kaku-kobana-kikyo` | 角枠に小花桔梗 | Small balloon flowers in a stepped frame | kikyo | arrangement | none | bellflower ×2 | 5524 |
+| 1142 | `kaku-kobana-kikyo` | 角枠に小花桔梗 | Small balloon flowers in a stepped frame | kikyo | arrangement | none | bellflower ×2 | 7712 |
 | 1143 | `kasane-tachi-kikyo` | 重ね立ち桔梗 | Layered standing balloon flowers | kikyo | arrangement | none | bellflower ×2 | 13188 |
 | 291 | `kikyo-bishi` | 桔梗菱 | Balloon flower lozenge | kikyo | arrangement | none | bellflower ×2 | 2370 |
 | 1144 | `tachi-hana-kikyo` | 立ち花桔梗 | Standing balloon flowers | kikyo | arrangement | none | bellflower ×2 | 8033 |

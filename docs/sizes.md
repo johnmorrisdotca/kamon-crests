@@ -46,6 +46,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `maru-ni-karahana-fusen-ryo` | 8677 | many fine details |
 | `kikyo-no-chiru-eda` | 9765 | many fine details |
 | `mitsu-yose-kikyo-profile` | 8519 | many fine details |
+| `kaku-kobana-kikyo` | 7712 | many fine details |
 | `kasane-tachi-kikyo` | 13188 | many fine details |
 | `tachi-hana-kikyo` | 8033 | many fine details |
 | `hashiki-giku` | 13540 | many fine details |
