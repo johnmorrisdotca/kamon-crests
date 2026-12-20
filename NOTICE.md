@@ -876,6 +876,8 @@ Crests are measured only from the 1892 crest book, cell by cell as listed here. 
 
 箱亀甲 (`hako-kikko`) was measured from frame 41 of the 1892 crest book (right page, third row, second column from the right, はこきつかう).
 
+うねり亀甲 (`uneri-kikko`) was measured from [frame 41 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/41) (right page, fourth row, first column from the right, うねりきつかう), read on 2026-12-21. 1892年の紋帳41コマ（右頁、四段目、右から一列目「うねりきつかう」）を2026年12月21日に読み、寸法を測りました。
+
 細輪 (`hosowa`) was measured from frame 15 of the 1892 crest book (right page, second row, fourth column from the right, 細輪).
 
 三つクルス (`mitsu-kurusu`) was measured from frame 28 of the 1892 crest book (left page, second row, first column from the right, 三ッくるす).
