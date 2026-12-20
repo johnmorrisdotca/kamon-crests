@@ -22,7 +22,7 @@ All notable changes to this project are written here. The format follows
 
 - **角枠に小花桔梗 (`kaku-kobana-kikyo`).** Small balloon flowers in a stepped frame from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、角枠に小花桔梗を描きました。
 
-- **横見花桔梗 (`yokomi-hana-kikyo`).** Balloon flower seen from the side from frame 40 of the 1892 crest book. 1892年の紋帳の40コマから、横見花桔梗を描きました。
+- **横見花桔梗 (`yokomi-hana-kikyo`).** Balloon flower seen from the side from frame 40 of the 1892 crest book, with a motif of its own, 横見桔梗 (`bellflower-side`). 1892年の紋帳の40コマから、横見花桔梗を描きました。図柄は新しい「横見桔梗」です。
 
 - **開き咲き桔梗 (`hirakisaki-kikyo`).** Open balloon flower from frame 40 of the 1892 crest book. 1892年の紋帳の40コマから、開き咲き桔梗を描きました。
 
@@ -46,7 +46,7 @@ All notable changes to this project are written here. The format follows
 
 - **三つ茗荷崩し (`mitsu-myoga-kuzushi`).** Three stylized myoga from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、三つ茗荷崩しを描きました。
 
-- **一つ茗荷巴 (`hitotsu-myoga-tomoe`).** Single myoga whirl from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、一つ茗荷巴を描きました。
+- **一つ茗荷巴 (`hitotsu-myoga-tomoe`).** Single myoga whirl from its own cell in frame 42 of the 1892 crest book, with a motif of its own, 茗荷巴 (`ginger-whirl`). 1892年の紋帳の42コマから、一つ茗荷巴を描きました。図柄は新しい「茗荷巴」です。
 
 - **三つ追い茗荷 (`mitsu-oi-myoga`).** Three chasing myoga from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、三つ追い茗荷を描きました。
 

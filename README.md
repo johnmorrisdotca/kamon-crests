@@ -146,7 +146,7 @@ The crests of Japan's famous samurai, drawing themselves: Oda Nobunaga's quince,
 | Crests of an animal | 76 |
 | Crests of a made thing | 385 |
 | Crests of a plain shape | 219 |
-| Motifs in the vocabulary | 176 |
+| Motifs in the vocabulary | 178 |
 | Crests with a present-day user, with its source | 3 |
 
 <p align="center">

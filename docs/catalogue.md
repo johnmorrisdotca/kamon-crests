@@ -142,6 +142,7 @@
 | 173 | `ken-karahana` | 剣唐花 | Sword arabesque flower | karahana | combination | none | karahana ×1, sword ×5 | 2650 |
 | 16 | `kikyo` *variant* | 桔梗 | Bellflower | kikyo | base | none | bellflower ×5 | 1405 |
 | 1137 | `kikyo-eda-maru` | 桔梗枝丸 | Balloon flower branch round | kikyo | form | ring-thin | bellflower ×1 | 5605 |
+| 1141 | `yokomi-hana-kikyo` | 横見花桔梗 | Balloon flower seen from the side | kikyo | form | none | bellflower-side ×1 | 2977 |
 | 287 | `chukage-ura-kikyo` | 中陰裏桔梗 | Outlined reverse bellflower | kikyo | form | none | bellflower ×5 | 972 |
 | 1140 | `hirakisaki-kikyo` | 開き咲き桔梗 | Open balloon flower | kikyo | form | none | bellflower ×5 | 2155 |
 | 289 | `itsutsu-kikyo-gumi` | 五つ桔梗組み | Five interlocking bellflower petals | kikyo | form | none | bellflower ×5 | 486 |
@@ -150,7 +151,6 @@
 | 312 | `tsuru-kikyo` | 蔓桔梗 | Vine balloon flower | kikyo | form | none | bellflower ×5 | 5028 |
 | 165 | `yase-kikyo` | 痩せ桔梗 | Thin balloon flower | kikyo | form | none | bellflower ×5 | 1117 |
 | 327 | `maru-ni-hitotsu-kikyo` | 丸に一つ桔梗 | One balloon flower in a circle | kikyo | count | ring-medium | bellflower ×1 | 1738 |
-| 1141 | `yokomi-hana-kikyo` | 横見花桔梗 | Balloon flower seen from the side | kikyo | count | none | bellflower ×1 | 2977 |
 | 767 | `kikyo-no-chiru-eda` | 桔梗の散る枝 | Bellflower sprig | kikyo | count | none | bellflower ×3 | 9765 |
 | 288 | `mitsu-kumiawase-kikyo` | 三つ組合せ桔梗 | Three balloon flowers joined together | kikyo | count | none | bellflower ×3 | 1695 |
 | 1139 | `mitsu-yose-kikyo-profile` | 三つ寄せ元見桔梗 | Three gathered balloon flower backs | kikyo | count | none | bellflower ×3 | 8519 |
@@ -435,10 +435,10 @@
 | 664 | `hosowa-mitsu-matsu` | 細輪三つ松 | Three pines in a fine ring | matsu | arrangement | ring-thin | pine ×3 | 10961 |
 | 662 | `chuwa-itsutsu-matsu` | 中輪五つ松 | Five pines in a medium ring | matsu | arrangement | ring-medium | pine ×5 | 17630 |
 | 119 | `daki-myoga` | 抱き茗荷 | Embracing myoga | myoga | base | none | ginger ×2 | 4777 |
+| 1130 | `hitotsu-myoga-tomoe` | 一つ茗荷巴 | Single myoga whirl | myoga | form | none | ginger-whirl ×1 | 9196 |
 | 390 | `hanadaki-myoga` | 花抱き茗荷 | Two flowering ginger shoots | myoga | form | none | ginger ×2 | 4120 |
 | 1132 | `myoga-bishi` | 茗荷菱 | Myoga lozenge | myoga | form | none | ginger ×2 | 9471 |
 | 137 | `maru-ni-daki-myoga` *variant* | 丸に抱き茗荷 | Embracing myoga in a circle | myoga | frame | ring-medium | ginger ×2 | 4970 |
-| 1130 | `hitotsu-myoga-tomoe` | 一つ茗荷巴 | Single myoga whirl | myoga | arrangement | none | ginger ×1 | 9196 |
 | 1126 | `chigai-myoga` | 違い茗荷 | Crossed myoga | myoga | arrangement | none | ginger ×2 | 8416 |
 | 1131 | `mitsu-myoga-kuzushi` | 三つ茗荷崩し | Three stylized myoga | myoga | arrangement | none | ginger ×3 | 16913 |
 | 1129 | `mitsu-oi-myoga` | 三つ追い茗荷 | Three chasing myoga | myoga | arrangement | none | ginger ×3 | 14145 |

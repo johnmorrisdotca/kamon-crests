@@ -157,7 +157,7 @@ export const yokomiHanaKikyo = defineCrest({
   reading: "よこみはなききょう",
   romaji: "yokomi hana kikyō",
   frame: "none",
-  motifs: [{ motif: "bellflower", count: 1, arrangement: "single" }],
+  motifs: [{ motif: "bellflower-side", count: 1, arrangement: "single" }],
   families: [],
   aliases: ["よこ見花ききやう"],
   construction: {

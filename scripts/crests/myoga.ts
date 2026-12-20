@@ -144,7 +144,7 @@ export const hitotsuMyogaTomoe = defineCrest({
   reading: "ひとつみょうがどもえ",
   romaji: "hitotsu myōga domoe",
   frame: "none",
-  motifs: [{ motif: "ginger", count: 1, arrangement: "single" }],
+  motifs: [{ motif: "ginger-whirl", count: 1, arrangement: "single" }],
   families: [],
   aliases: ["一ッめうがともゑ"],
   construction: {

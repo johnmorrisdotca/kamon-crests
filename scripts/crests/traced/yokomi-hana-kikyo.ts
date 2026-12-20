@@ -12,5 +12,5 @@ M64.0 109.7L68.7 112.3C68.7 112.3 65.2 112.3 64.0 111.7C63.5 111.4 64.0 109.7 64
 export function yokomiHanaKikyoBuild(c: Builder): void {
   c.guideCircle(C0, R);
   c.precision(1);
-  c.fill("bellflower", unit, "evenodd");
+  c.fill("bellflower-side", unit, "evenodd");
 }

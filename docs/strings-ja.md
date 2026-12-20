@@ -74,6 +74,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `gentian` about | 秋に咲く釣鐘形の花で、尖った花びらで表されます。源氏の花です。 | An autumn flower of bell-shaped blue petals, shown with its pointed petals; the Minamoto's flower. |
 | term `bellflower` | 桔梗 (ききょう) | Bellflower |
 | term `bellflower` about | 五枚の尖った花びらを持つ星形の花で、土岐氏・明智氏の紋です。 | A star-shaped flower of five pointed petals; the Toki and Akechi's crest. |
+| term `bellflower-side` | 横見桔梗 (よこみききょう) | Bellflower seen from the side |
+| term `bellflower-side` about | 横から見た桔梗の花で、広い花びらの下にがくと短く曲がった茎があります。 | A balloon flower seen from the side: wide petals above a calyx and a short bent stem. |
 | term `sword-leaf` | 沢瀉 (おもだか) | Water plantain |
 | term `sword-leaf` about | 矢じり形の葉をつける水辺の草で、名が「面高」に通じることから武家に好まれました。 | A marsh plant with arrow-shaped leaves; warriors liked its name, which suggests "face up" in front of a foe. |
 | term `oak` | 柏 (かしわ) | Oak |
@@ -126,6 +128,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `clematis` about | 星形の花が咲くつるの植物です。とがった花びらや丸い花びらで表します。 | A climbing plant with a star-shaped flower, shown in several forms with pointed or rounded petals. |
 | term `ginger` | 茗荷 (みょうが) | Myoga ginger |
 | term `ginger` about | うろこのような皮に包まれた、茗荷の花のつぼみです。名前の音が、神や仏の見えない守りを意味する「冥加」と同じです。 | The bud of the myoga ginger, wrapped in scales; its name sounds like the word for the unseen protection of the gods and buddhas. |
+| term `ginger-whirl` | 茗荷巴 (みょうがどもえ) | Myoga whirl |
+| term `ginger-whirl` about | 茗荷一つを巴のように巻いた形で、外側の弧に葉が並びます。 | One myoga shoot curled round like a tomoe, its scales along the outer arc. |
 | term `walnut` | 胡桃 (くるみ) | Walnut |
 | term `walnut` about | 切れ込みのある外皮で描く実です。先のとがった葉を添えることもあります。 | A nut shown in its lobed hull, sometimes accompanied by pointed leaves. |
 | term `cedar` | 杉 (すぎ) | Cedar |
@@ -1174,6 +1178,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kikyo-eda-maru` construction | 細い輪の中で、葉と曲がった枝の間に花が一輪開きます。 | One open flower stands among leaves and curved branches within a thin ring. |
 | `kikyo-eda-maru` note | 枝のそれぞれの曲がり方を残し、細い輪の内側を白くあけます。細い曲線と花びらは紋帳に従います。 | Keep the irregular bends of the branches, and leave a paper gap inside the thin ring. The smaller curves and petals follow the cell. |
 | `kikyo-eda-maru` source, place | 左頁、一段目、右から一列目「桔梗枝丸」 | left page, first row, first column from the right: 桔梗枝丸 |
+| `yokomi-hana-kikyo` name | 横見花桔梗 (よこみはなききょう) | Balloon flower seen from the side |
+| `yokomi-hana-kikyo` construction | 横から見た花の広い花びらの下に、がくと短く曲がった茎が続きます。上の折れ目には扇状のおしべが見えます。 | The side view has wide petals above a calyx and a short bent stem. The fan of stamens stays visible at the upper fold. |
+| `yokomi-hana-kikyo` note | 茎の傾きと、左右で違う花びらの折れ方を残します。紙の小さな汚れは取り除きました。 | Keep the lean of the stem and the unequal folds of the paired edges. Clear isolated marks on the paper. |
+| `yokomi-hana-kikyo` source, place | 左頁、三段目、右から一列目「よこ見花ききやう」 | left page, third row, first column from the right: よこ見花ききやう |
 | `chukage-ura-kikyo` name | 中陰裏桔梗 (ちゅうかげうらききょう) | Outlined reverse bellflower |
 | `chukage-ura-kikyo` construction | 五つのとがった裂片を内外に並べ、花の裏側を囲む帯にします。それぞれの縁はコンパスの弧です。内側には五つの先を持つ小さながくを置き、曲がった茎を右に傾けます。 | Two sets of five pointed lobes form a band around the reverse of the flower. Each edge is a compass arc. A small five-pointed calyx sits inside, with a curved stem leaning to the right. |
 | `chukage-ura-kikyo` source, place | 右頁、三段目、右から四列目「中かげうらききやう」 | right page, third row, fourth column from the right: 中かげうらききやう |
@@ -1199,10 +1207,6 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-hitotsu-kikyo` name | 丸に一つ桔梗 (まるにひとつききょう) | One balloon flower in a circle |
 | `maru-ni-hitotsu-kikyo` construction | 輪の中に、横から見た桔梗を一輪立てます。短い巻きのまわりに、先のとがった奥の花びらが立ちます。手前の二枚は杯のような形から広がり、下には短い曲がった足を置きます。 | A single side-view flower stands inside a ring. Pointed rear petals rise around a short curl. The two front petals fan from a chalice-shaped base, which curves down to a short foot. |
 | `maru-ni-hitotsu-kikyo` source, place | 右頁、一段目、右から四列目「丸ニ一ッききやう」 | right page, first row, fourth column from the right: 丸ニ一ッききやう |
-| `yokomi-hana-kikyo` name | 横見花桔梗 (よこみはなききょう) | Balloon flower seen from the side |
-| `yokomi-hana-kikyo` construction | 横から見た花の広い花びらの下に、がくと短く曲がった茎が続きます。上の折れ目には扇状のおしべが見えます。 | The side view has wide petals above a calyx and a short bent stem. The fan of stamens stays visible at the upper fold. |
-| `yokomi-hana-kikyo` note | 茎の傾きと、左右で違う花びらの折れ方を残します。紙の小さな汚れは取り除きました。 | Keep the lean of the stem and the unequal folds of the paired edges. Clear isolated marks on the paper. |
-| `yokomi-hana-kikyo` source, place | 左頁、三段目、右から一列目「よこ見花ききやう」 | left page, third row, first column from the right: よこ見花ききやう |
 | `kikyo-no-chiru-eda` name | 桔梗の散る枝 (ききょうのちるえだ) | Bellflower sprig |
 | `kikyo-no-chiru-eda` construction | 墨で描いた桔梗を、大きさと向きを変えて三つ置きます。花の筋と枝のすき間を同じ幅で切り、先細りの枝に蕾を五つ置きます。 | Set three solid bellflower cups at different sizes and turns. Cut the rays and stalk seam in one paper width. Five buds sit on the tapering branches. |
 | `kikyo-no-chiru-eda` source, place | 左頁、二段目、右から三列目「桔梗のちる枝」 | left page, second row, third column from the right: 桔梗のちる枝 |
@@ -2282,6 +2286,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `daki-myoga` family source | 松本（清和源氏満快流） — 沼田頼輔『日本紋章学』337コマ | Matsumoto (Seiwa Genji, Mitsuyoshi line) — Numata, Japanese Heraldry, frame 337 |
 | `daki-myoga` family source | 増田（藤原氏山蔭流） — 沼田頼輔『日本紋章学』338コマ | Masuda (Fujiwara, Yamakage line) — Numata, Japanese Heraldry, frame 338 |
 | `daki-myoga` family source | 永田（宇多源氏佐々木支流） — 『日本紋章学』（1926年）338コマ | Nagata (Uda Genji, Sasaki branch) — Japanese Heraldry (1926), frame 338 |
+| `hitotsu-myoga-tomoe` name | 一つ茗荷巴 (ひとつみょうがどもえ) | Single myoga whirl |
+| `hitotsu-myoga-tomoe` construction | 丸い紋の下で、幅広い茗荷一つが内側へ巻きます。外側の弧に、大きさの違う葉とひだのある小さな先が続きます。 | One broad ginger shoot curls inward near the bottom of the round design. Unequal scales and a small frilled tail follow the outer arc. |
+| `hitotsu-myoga-tomoe` note | 丸い足と、大きさの違う葉の並びを紋帳のまま残します。巻いた茎の内側はあけます。 | Keep the rounded foot and the uneven order of the printed scales. The opening inside the curl stays clear. |
+| `hitotsu-myoga-tomoe` source, place | 右頁、二段目、右から四列目「一ッめうがともゑ」 | right page, second row, fourth column from the right: 一ッめうがともゑ |
 | `hanadaki-myoga` name | 花抱き茗荷 (はなだきみょうが) | Two flowering ginger shoots |
 | `hanadaki-myoga` construction | 弧を描く二本の茗荷で中央のあきを囲み、両側の低い位置に丸い花をつけます。 | Two arched ginger shoots frame an opening and carry round flowers low on either side. |
 | `hanadaki-myoga` source, place | 右頁、三段目、右から三列目「花抱めうが」 | right page, third row, third column from the right: 花抱めうが |
@@ -2293,10 +2301,6 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-daki-myoga` construction | 直径の約10分の1の太さの輪の内側に、二つのつぼみを収め、背中を輪から細い白線一本分だけ離します。 | The two buds inside a ring about a tenth of the diameter thick, their backs a narrow white line from it. |
 | `maru-ni-daki-myoga` source, place | 右頁、四段目、右から三列目「だきめうが」（茗荷の部分。この図に輪はなく、このパッケージの輪に入れています） | right page, fourth row, third column counted from the right: だきめうが (the plant, with no ring in the cell; set here in the package's ring) |
 | `maru-ni-daki-myoga` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の「だきめうが」（42コマ、右頁、四段目、右から三列目）は、葉が丸く閉じた抱き茗荷だけで、輪はありません。茗荷はその図から取り、このパッケージの中輪（ルール6）に入れています。輪の太さは今の絵から測ったものです（NOTICE.md）。 | No cell of its own in the 1892 crest book: the book's だきめうが (frame 42, right page, fourth row, third column) is the embracing ginger buds alone, their leaves closing a round, with no ring. Its plant comes from that cell, set in the package's medium ring (rule 6); the ring's weight was measured from a present-day picture (NOTICE.md). |
-| `hitotsu-myoga-tomoe` name | 一つ茗荷巴 (ひとつみょうがどもえ) | Single myoga whirl |
-| `hitotsu-myoga-tomoe` construction | 丸い紋の下で、幅広い茗荷一つが内側へ巻きます。外側の弧に、大きさの違う葉とひだのある小さな先が続きます。 | One broad ginger shoot curls inward near the bottom of the round design. Unequal scales and a small frilled tail follow the outer arc. |
-| `hitotsu-myoga-tomoe` note | 丸い足と、大きさの違う葉の並びを紋帳のまま残します。巻いた茎の内側はあけます。 | Keep the rounded foot and the uneven order of the printed scales. The opening inside the curl stays clear. |
-| `hitotsu-myoga-tomoe` source, place | 右頁、二段目、右から四列目「一ッめうがともゑ」 | right page, second row, fourth column from the right: 一ッめうがともゑ |
 | `chigai-myoga` name | 違い茗荷 (ちがいみょうが) | Crossed myoga |
 | `chigai-myoga` construction | とがった葉が扇状に広がる下で、茗荷が交わります。手前は曲がった茎がつながり、奥の茎は白い切れ目の下に続きます。 | The shoots cross beneath the fan of pointed scales. The front shoot keeps the uninterrupted curve and the rear shoot resumes below the cut. |
 | `chigai-myoga` note | 二つの曲がった足と重なりは紋帳に従います。版の小さな汚れを取り除きました。 | The two curled feet and their overlap follow the cell. Small woodblock flecks are cleared. |

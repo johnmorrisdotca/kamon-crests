@@ -1771,6 +1771,20 @@ Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest boo
 
 2 guides, 3 shapes, 10 steps.
 
+## Balloon flower seen from the side · 横見花桔梗 (`yokomi-hana-kikyo`)
+
+The side view has wide petals above a calyx and a short bent stem. The fan of stamens stays visible at the upper fold.
+
+横から見た花の広い花びらの下に、がくと短く曲がった茎が続きます。上の折れ目には扇状のおしべが見えます。
+
+Note: Keep the lean of the stem and the unequal folds of the paired edges. Clear isolated marks on the paper. (茎の傾きと、左右で違う花びらの折れ方を残します。紙の小さな汚れは取り除きました。)
+
+Measured: The side-facing bloom is about 290 pixels across in frame 40 L r3c1. Keep the calyx, curved foot and white cuts at the stamens at their positions in the cell.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, left page, third row, first column from the right: よこ見花ききやう (左頁、三段目、右から一列目「よこ見花ききやう」); public domain (保護期間満了); read 2026-12-09.
+
+1 guides, 1 shapes, 6 steps.
+
 ## Outlined reverse bellflower · 中陰裏桔梗 (`chukage-ura-kikyo`)
 
 Two sets of five pointed lobes form a band around the reverse of the flower. Each edge is a compass arc. A small five-pointed calyx sits inside, with a curved stem leaning to the right.
@@ -1868,20 +1882,6 @@ Measured: The ring spans approximately 306 pixels. Its two ruled boundaries are 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, right page, first row, fourth column from the right: 丸ニ一ッききやう (右頁、一段目、右から四列目「丸ニ一ッききやう」); public domain (保護期間満了); read 2026-11-26.
 
 64 guides, 4 shapes, 110 steps.
-
-## Balloon flower seen from the side · 横見花桔梗 (`yokomi-hana-kikyo`)
-
-The side view has wide petals above a calyx and a short bent stem. The fan of stamens stays visible at the upper fold.
-
-横から見た花の広い花びらの下に、がくと短く曲がった茎が続きます。上の折れ目には扇状のおしべが見えます。
-
-Note: Keep the lean of the stem and the unequal folds of the paired edges. Clear isolated marks on the paper. (茎の傾きと、左右で違う花びらの折れ方を残します。紙の小さな汚れは取り除きました。)
-
-Measured: The side-facing bloom is about 290 pixels across in frame 40 L r3c1. Keep the calyx, curved foot and white cuts at the stamens at their positions in the cell.
-
-Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, left page, third row, first column from the right: よこ見花ききやう (左頁、三段目、右から一列目「よこ見花ききやう」); public domain (保護期間満了); read 2026-12-09.
-
-1 guides, 1 shapes, 6 steps.
 
 ## Bellflower sprig · 桔梗の散る枝 (`kikyo-no-chiru-eda`)
 
@@ -5412,6 +5412,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 63 guides, 2 shapes, 95 steps.
 
+## Single myoga whirl · 一つ茗荷巴 (`hitotsu-myoga-tomoe`)
+
+One broad ginger shoot curls inward near the bottom of the round design. Unequal scales and a small frilled tail follow the outer arc.
+
+丸い紋の下で、幅広い茗荷一つが内側へ巻きます。外側の弧に、大きさの違う葉とひだのある小さな先が続きます。
+
+Note: Keep the rounded foot and the uneven order of the printed scales. The opening inside the curl stays clear. (丸い足と、大きさの違う葉の並びを紋帳のまま残します。巻いた茎の内側はあけます。)
+
+Measured: The print gives a roughly 320-pixel round outline where a broad curled foot ends below the centre. The scale contours and the narrow opening are cleaned directly from this cell.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, right page, second row, fourth column from the right: 一ッめうがともゑ (右頁、二段目、右から四列目「一ッめうがともゑ」); public domain (保護期間満了); read 2026-12-09.
+
+1 guides, 1 shapes, 6 steps.
+
 ## Two flowering ginger shoots · 花抱き茗荷 (`hanadaki-myoga`)
 
 Two arched ginger shoots frame an opening and carry round flowers low on either side.
@@ -5449,20 +5463,6 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 Variant: No cell of its own in the 1892 crest book: the book's だきめうが (frame 42, right page, fourth row, third column) is the embracing ginger buds alone, their leaves closing a round, with no ring. Its plant comes from that cell, set in the package's medium ring (rule 6); the ring's weight was measured from a present-day picture (NOTICE.md). (1892年の紋帳に、この紋そのものの図はありません。紋帳の「だきめうが」（42コマ、右頁、四段目、右から三列目）は、葉が丸く閉じた抱き茗荷だけで、輪はありません。茗荷はその図から取り、このパッケージの中輪（ルール6）に入れています。輪の太さは今の絵から測ったものです（NOTICE.md）。)
 
 65 guides, 3 shapes, 101 steps.
-
-## Single myoga whirl · 一つ茗荷巴 (`hitotsu-myoga-tomoe`)
-
-One broad ginger shoot curls inward near the bottom of the round design. Unequal scales and a small frilled tail follow the outer arc.
-
-丸い紋の下で、幅広い茗荷一つが内側へ巻きます。外側の弧に、大きさの違う葉とひだのある小さな先が続きます。
-
-Note: Keep the rounded foot and the uneven order of the printed scales. The opening inside the curl stays clear. (丸い足と、大きさの違う葉の並びを紋帳のまま残します。巻いた茎の内側はあけます。)
-
-Measured: The print gives a roughly 320-pixel round outline where a broad curled foot ends below the centre. The scale contours and the narrow opening are cleaned directly from this cell.
-
-Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, right page, second row, fourth column from the right: 一ッめうがともゑ (右頁、二段目、右から四列目「一ッめうがともゑ」); public domain (保護期間満了); read 2026-12-09.
-
-1 guides, 1 shapes, 6 steps.
 
 ## Crossed myoga · 違い茗荷 (`chigai-myoga`)
 

@@ -56,10 +56,10 @@ Families, the ones with the most still to draw first:
 | 竹 Bamboo | 1 | 7 | 6 |
 | 杜若 Rock iris (kakitsubata) | 3 | 9 | 6 |
 | 片喰 Wood sorrel | 11 | 17 | 6 |
-| 茗荷 Myoga ginger | 12 | 18 | 6 |
+| 茗荷 Myoga ginger | 11 | 17 | 6 |
 | 鉄線 Clematis | 4 | 9 | 5 |
 | 蔦 Ivy | 15 | 20 | 5 |
-| 桔梗 Balloon flower | 30 | 35 | 5 |
+| 桔梗 Balloon flower | 29 | 34 | 5 |
 | 虎杖 Knotweed | 0 | 4 | 4 |
 | 朝顔 Morning glory | 0 | 4 | 4 |
 | 粟 Millet | 2 | 6 | 4 |
@@ -119,8 +119,10 @@ Families, the ones with the most still to draw first:
 | 唐辛子 Chili pepper | 2 | 3 | 1 |
 | 山吹 Kerria | 4 | 5 | 1 |
 | 石竹 China pink | 5 | 6 | 1 |
+| 横見桔梗 Bellflower seen from the side | 1 | 1 | 0 |
 | 真桑 Makuwa melon | 1 | 1 | 0 |
 | 麻の葉 Hemp foliage | 1 | 1 | 0 |
+| 茗荷巴 Myoga whirl | 1 | 1 | 0 |
 | 梶の葉 Paper-mulberry leaf | 2 | 2 | 0 |
 | 紅葉 Maple leaf | 3 | 3 | 0 |
 | 木瓜の裂片 Quince lobes | 7 | 7 | 0 |
@@ -959,9 +961,8 @@ Families, the ones with the most still to draw first:
 - [ ] 七つ片喰 (nanatsu katabami) — Seven wood sorrels · tier 3
 - [ ] 菱に片喰 (hishi ni katabami) — Wood sorrel in a lozenge · tier 3
 
-### 茗荷 (Myoga ginger): 12 of 18
+### 茗荷 (Myoga ginger): 11 of 17
 
-- [x] 一つ茗荷巴 (hitotsu myōga domoe) — Single myoga whirl · ours only, not in the list → `hitotsu-myoga-tomoe`
 - [x] 茗荷巴 (myōga domoe) — Myoga whirl · ours only, not in the list → `myoga-tomoe`
 - [x] 抱き茗荷 (daki myōga) — Embracing myoga · tier 1 → `daki-myoga`
 - [x] 丸に抱き茗荷 (maru ni daki myōga) — Embracing myoga in a circle · tier 1 → `maru-ni-daki-myoga`
@@ -1015,7 +1016,7 @@ Families, the ones with the most still to draw first:
 - [ ] 石州蔦 (sekishū tsuta) — Sekishu ivy · tier 3
 - [ ] 利休蔦 (rikyū tsuta) — Rikyu ivy · tier 3
 
-### 桔梗 (Balloon flower): 30 of 35
+### 桔梗 (Balloon flower): 29 of 34
 
 - [x] 角枠に小花桔梗 (kakuwaku ni kobana kikyō) — Small balloon flowers in a stepped frame · ours only, not in the list → `kaku-kobana-kikyo`
 - [x] 重ね立ち桔梗 (kasane tachi kikyō) — Layered standing balloon flowers · ours only, not in the list → `kasane-tachi-kikyo`
@@ -1025,7 +1026,6 @@ Families, the ones with the most still to draw first:
 - [x] 開き咲き桔梗 (hirakisaki kikyō) — Open balloon flower · ours only, not in the list → `hirakisaki-kikyo`
 - [x] 丸に土岐桔梗 (maru ni Toki kikyō) — Toki balloon flower in a circle · ours only, not in the list → `maru-ni-toki-kikyo`
 - [x] 三つ寄せ元見桔梗 (mitsu yose motomi kikyō) — Three gathered balloon flower backs · ours only, not in the list → `mitsu-yose-kikyo-profile`
-- [x] 横見花桔梗 (yokomi hana kikyō) — Balloon flower seen from the side · ours only, not in the list → `yokomi-hana-kikyo`
 - [x] 桔梗 (kikyō) — Balloon flower · tier 1 → `kikyo`
 - [x] 丸に桔梗 (maru ni kikyō) — Balloon flower in a circle · tier 1 → `maru-ni-kikyo`
 - [x] 土岐桔梗 (toki kikyō) — Toki balloon flower · tier 2 → `toki-kikyo`
@@ -1396,6 +1396,10 @@ Families, the ones with the most still to draw first:
 - [x] 三つ割り石竹 (mitsu wari sekichiku) — Three-part China pink · tier 4 → `mitsu-wari-sekichiku`
 - [ ] 石竹蝶 (sekichiku chō) — China pink and butterfly · tier 3
 
+### 横見桔梗 (Bellflower seen from the side): 1 of 1
+
+- [x] 横見花桔梗 (yokomi hana kikyō) — Balloon flower seen from the side · ours only, not in the list → `yokomi-hana-kikyo`
+
 ### 真桑 (Makuwa melon): 1 of 1
 
 - [x] 三つ蔓真桑 (mitsu tsuru makuwa) — Three vining makuwa melons · tier 3 → `mitsu-tsuru-makuwa`
@@ -1403,6 +1407,10 @@ Families, the ones with the most still to draw first:
 ### 麻の葉 (Hemp foliage): 1 of 1
 
 - [x] 細輪に麻の葉 (hosowa ni asa no ha) — Hemp foliage in a fine ring · ours only, not in the list → `hosowa-ni-asa-no-ha`
+
+### 茗荷巴 (Myoga whirl): 1 of 1
+
+- [x] 一つ茗荷巴 (hitotsu myōga domoe) — Single myoga whirl · ours only, not in the list → `hitotsu-myoga-tomoe`
 
 ### 梶の葉 (Paper-mulberry leaf): 2 of 2
 

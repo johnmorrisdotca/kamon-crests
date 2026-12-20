@@ -28,5 +28,5 @@ M117.7 17.7C117.7 17.7 118.7 32.9 120.0 39.0C120.8 42.7 122.7 48.0 124.7 51.3C12
 export function hitotsuMyogaTomoeBuild(c: Builder): void {
   c.guideCircle(C0, R);
   c.precision(1);
-  c.fill("ginger", unit, "evenodd");
+  c.fill("ginger-whirl", unit, "evenodd");
 }
