@@ -9,6 +9,7 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
+- **上杉笹 (`uesugi-zasa`).** Two sparrows meet beak to beak over nine bamboo-grass leaves inside a ring and a fine inner ring, from the 1892 book’s 上杉ささ cell (frame 38). 1892年の紋帳の38コマの「上杉ささ」から、輪と細い内側の輪の中で九枚の笹の葉の上に二羽の雀が向かい合う上杉笹を加えました。
 
 ## [1.17.0] - 2026-12-09
 

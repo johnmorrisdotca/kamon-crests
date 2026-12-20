@@ -1637,6 +1637,11 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kamei-zasa` name | 亀井笹 (かめいざさ) | Kamei bamboo grass |
 | `kamei-zasa` construction | 二羽の雀を枝分かれした竹の幹に止まらせます。二重の細い輪の中で、五対の葉をつけた笹を二羽の間に伸ばします。 | Two sparrows perch on a forked bamboo trunk. A sprig with five leaf pairs rises between them within two fine rings. |
 | `kamei-zasa` source, place | 右頁、三段目、右から三列目「龜井ささ」 | right page, third row, third column from the right: 龜井ささ |
+| `uesugi-zasa` name | 上杉笹 (うえすぎざさ) | Uesugi bamboo grass |
+| `uesugi-zasa` construction | 輪と細い内側の輪の中で、九枚の笹の葉の上に二羽の雀がくちばしを合わせます。葉脈のある三枚の葉は内側の輪から中心へ向かい、その間に反った葉を六枚置きます。雀は白い顔のまわりに小さな丸い羽を三段並べ、頭の上に長い羽を九枚、内側の輪まで届く尾羽を五枚、下に羽を八枚広げます。 | Two sparrows meet beak to beak over nine bamboo-grass leaves, inside a ring and a fine inner ring. Three leaves with midribs stand on the inner ring and point at the centre, and six curved leaves lie between them. Each sparrow has a pale face with three rows of small rounded feathers round it, nine long feathers above the head, five tail feathers that reach the inner ring and eight feathers below. |
+| `uesugi-zasa` note | 二羽の雀は左右対称で、内側の輪に立つ三枚の葉は同じ葉を120度ずつ回したものです。紋帳の図では少しずつちがいます。図の内側にある近い二本の線は、一本の細い輪として描きます。 | The two sparrows are exact mirror images, and the three leaves that stand on the inner ring are one leaf turned by 120 degrees; the print's differ a little. The print's two close inner lines are drawn as one plain fine ring. |
+| `uesugi-zasa` source, place | 右頁、三段目、右から二列目「上杉ささ」 | right page, third row, second column from the right: 上杉ささ |
+| `uesugi-zasa` family | 上杉 (うえすぎ) | Uesugi |
 | `yonezu-zasa` name | 米津笹 (よねづざさ) | Yonezu bamboo grass |
 | `yonezu-zasa` construction | 二羽の雀が九枚の笹の葉の下でくちばしを合わせます。段をなす風切羽を二重の輪の内側いっぱいに広げます。 | Two sparrows meet beak to beak beneath nine bamboo-grass blades. Their tiered flight feathers spread against the inner ring of a double border. |
 | `yonezu-zasa` source, place | 右頁、四段目、右から二列目「米津ささ」 | right page, fourth row, second column from the right: 米津ささ |

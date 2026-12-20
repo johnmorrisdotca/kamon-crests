@@ -78,6 +78,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `kasane-sakura` | 6913 | many fine details |
 | `tabane-zakura` | 23275 | many fine details |
 | `kamei-zasa` | 10116 | many fine details |
+| `uesugi-zasa` | 19207 | many fine details |
 | `yonezu-zasa` | 21447 | many fine details |
 | `maru-ni-nihon-sugi` | 7009 | many fine details |
 | `maru-ni-sanbon-sugi` | 10647 | many fine details |
