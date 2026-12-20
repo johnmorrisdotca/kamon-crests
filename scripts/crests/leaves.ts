@@ -8,7 +8,7 @@ import { chojiBuild } from "./drawn/choji.ts";
 import { hiradoKajiBuild } from "./drawn/hirado-kaji.ts";
 import { kajiBuild } from "./drawn/kaji.ts";
 import { ichoBuild } from "./drawn/icho.ts";
-import { dakiHiiragiBuild, mitsuKenHiiragiBuild, narabiHiiragiBuild } from "./drawn/hiiragi.ts";
+import { dakiHiiragiBuild, mitsuKenHiiragiBuild, hitotsuHiiragiBuild, narabiHiiragiBuild } from "./drawn/hiiragi.ts";
 import { momijiBuild } from "./drawn/leafy.ts";
 import { mitsuGashiwaBuild } from "./drawn/mitsu-gashiwa.ts";
 import { standingOmodakaBuild } from "./drawn/standing-omodaka.ts";
@@ -512,6 +512,29 @@ export const maruNiNarabiHiiragi = defineCrest({
   build(c) {
     const inner = c.ring("ring-medium");
     narabiHiiragiBuild(c, "holly", inner - RING_GAP);
+  },
+});
+
+export const hitotsuHiiragi = defineCrest({
+  id: "hitotsu-hiiragi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: frame 44, where the book prints its holly, has the leaves in pairs and threes and in rings, but no single leaf. This is one leaf of the package's maru-ni-narabi-hiiragi, measured from 丸にならび柊 (frame 44, right page, fourth row, second column from the right), standing alone on the centre line with its whole stalk, unchanged but for its size and place: 1.02 times its own measure, so that its tip and the foot of its stalk are 94.4 of the page's 96 from the centre.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の柊が並ぶ44コマには、二枚や三枚の葉、輪に入った葉はありますが、一枚だけの葉はありません。この紋は、44コマ、右頁、四段目、右から二列目の「丸にならび柊」から測った、このパッケージの「丸に並び柊」の葉一枚を、柄をすべてつけて中心線の上に立てたものです。変えたのは大きさと場所だけで、もとの寸法の1.02倍にしています。葉の先と柄の下の端は、頁の96に対して中心から94.4のところです。",
+  },
+  name: { en: "One holly leaf", ja: "一つ柊" },
+  reading: "ひとつひいらぎ",
+  romaji: "hitotsu hiiragi",
+  frame: "none",
+  motifs: [{ motif: "holly", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: [],
+  construction: {
+    en: "One holly leaf standing upright on a thin stalk. The leaf's edge is shallow bays with a spine like a small flame between one and the next, four spines a side. A white midrib runs the whole length, and four white veins a side leave it and curve up, each with one short straight fork toward the edge. The right half is built first, then the stalk, then the left half, its mirror image.",
+    ja: "柊の葉を一枚、細い柄の上にまっすぐ立てます。葉の縁は、浅いへこみの間に、小さな炎のようなとげが立つ形で、とげは片側に四つです。白い葉脈は、まん中に上から下まで一本です。その両側に四本ずつ、まん中から出て上へ曲がる白い葉脈があり、それぞれから、縁に向かう短いまっすぐな枝が一本出ます。右半分、柄、左半分の順に作図します。左半分は右半分を裏返したものです。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, fourth row, second column counted from the right: 丸にならび柊, one leaf of the pair without the ring (measured, and drawn with compass and ruler)", ja: "右頁、四段目、右から二列目「丸にならび柊」の葉一枚を輪なしで描いたもの（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-21", measured: true },
+  build(c) {
+    hitotsuHiiragiBuild(c, "holly");
   },
 });
 

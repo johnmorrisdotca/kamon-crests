@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **一つ柊 (`hitotsu-hiiragi`), a variant.** One leaf of 丸に並び柊 (frame 44, 丸にならび柊) alone on the centre line with its whole stalk, without the ring; the book has no cell for it. 1892年の紋帳に図のない変わり形です。44コマの「丸にならび柊」の葉一枚を、輪なしで中心線の上に立てました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09
