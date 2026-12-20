@@ -8288,6 +8288,16 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 54 guides, 3 shapes, 70 steps.
 
+## Framed plaque · 額 (`gaku`)
+
+A plaque with no ring. Tangent compass arcs form the shallow waves around the outside. Four white seams mark the mitred corners. Three nested rectangles set out the inner band and the empty centre.
+
+輪のない額です。外縁の浅い波を、接するコンパスの弧でつなぎます。四隅の継ぎ目には白いすき間を入れます。三つの長方形を重ね、内側の帯と中央の空きを作ります。
+
+Variant: No cell of its own in the 1892 crest book: the book prints no plain plaque alone; its そのべがく (frame 19, right page, second row, second column from the right), the package's sonobe-gaku, has this plaque in a ring, and its がくニ二八 (frame 19, right page, first row, second column from the right) is another plaque with two characters on it. This is the そのべがく cell's plaque without the ring, on the centre and 1.28 times the size, so that its corners stand just inside the layout circle. (1892年の紋帳に、この紋そのものの図はありません。紋帳に、何も書いていない額だけの図はありません。「そのべがく」（19コマ、右頁、二段目、右から二列目。このパッケージの「園部額」）はこの額が輪に入った形で、「がくニ二八」（19コマ、右頁、一段目、右から二列目）は文字を二つ入れた別の額です。この紋は、「そのべがく」の図の額を輪なしで描いたものです。中心に置き、大きさは1.28倍で、四隅が外の円のすぐ内側にとどきます。)
+
+53 guides, 2 shapes, 66 steps.
+
 ## Plaque with the characters two and eight · 額に二八 (`gaku-ni-nihachi`)
 
 A plaque with rounded corners, paired curls and an inset rectangular band. Two ascending brush strokes form 二. Below, a tapered diagonal and a longer curved stroke form 八. The strokes use ruled edges and compass arcs.

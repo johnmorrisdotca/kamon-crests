@@ -13,6 +13,7 @@ All notable changes to this project are written here. The format follows
 - **笠 (`kasa`).** The woven hat and ties of the 1892 book’s 丸にかさ cell (frame 16) drawn without the ring: a variant, since the book has no cell for the hat alone. 1892年の紋帳の16コマ「丸にかさ」の笠と紐を、輪なしで描きました。紋帳にこの紋そのものの図はないので、「紋帳にない紋」です。
 - **糸巻 (`itomaki`).** One thread spool, the outermost of the 1892 book’s nested 三ッ入子いとまき (frame 7): a variant, since the book has no cell for a single spool. 1892年の紋帳の7コマ「三ッ入子いとまき」のいちばん外の糸巻を、一つだけ描きました。紋帳にこの紋そのものの図はないので、「紋帳にない紋」です。
 - **鍵 (`kagi`).** The key and cords of the 1892 book’s 丸ニ一ッかぎ cell (frame 17) drawn without the ring: a variant, since the book has no cell for the key alone. 1892年の紋帳の17コマ「丸ニ一ッかぎ」の鍵と紐を、輪なしで描きました。紋帳にこの紋そのものの図はないので、「紋帳にない紋」です。
+- **額 (`gaku`).** The wavy-edged plaque of the 1892 book’s そのべがく cell (frame 19) drawn without the ring: a variant, since the book has no cell for a plain plaque alone. 1892年の紋帳の19コマ「そのべがく」の額を、輪なしで描きました。紋帳にこの紋そのものの図はないので、「紋帳にない紋」です。
 
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
