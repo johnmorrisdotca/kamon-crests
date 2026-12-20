@@ -1,7 +1,7 @@
 import { RING_GAP } from "../construct/builder.ts";
 import { R } from "../construct/geo.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
-import { KASANE_KUGINUKI_REACH, chigaiKuginukiBuild, itowaNiKasaneKuginukiBuild, kasaneKuginukiBuild, kuginukiKuzushiBuild } from "./drawn/kuginuki.ts";
+import { KASANE_KUGINUKI_REACH, chigaiKuginukiBuild, itowaNiKasaneKuginukiBuild, kasaneKuginukiBuild, kuginukiKuzushiBuild, uchishimeKannukiBuild } from "./drawn/kuginuki.ts";
 import { defineCrest } from "./util.ts";
 
 const READ = "2026-11-27";
@@ -23,6 +23,24 @@ export const kuginukiKuzushi = defineCrest({
   measured: "The horizontal loop is wider than the height of the vertical loop. The four straight sides of each loop are balanced about the common centre, and the overlaps follow the four crossings in the print.",
   source: { ...SHINSEN_MONCHO, frame: 27, place: { en: "right page, first row, second column from the right: 釘抜くづし", ja: "右頁、一段目、右から二列目「釘抜くづし」" }, read: READ, measured: true },
   build: kuginukiKuzushiBuild,
+});
+
+export const uchishimeKannuki = defineCrest({
+  id: "uchishime-kannuki",
+  name: { en: "Nail puller with a bar driven through", ja: "打ち締め環抜き" },
+  reading: "うちしめかんぬき",
+  romaji: "uchishime kannuki",
+  frame: "none",
+  motifs: [{ motif: PART, count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["打メくワん抜", "打〆くわん抜", "barred nail puller"],
+  construction: {
+    en: "A square nail puller stood on its corner, its corners 71 from the centre and its hole's corners 25, with a level bar 28 thick driven through the hole. The bar lies over the left half of the square, goes down through the hole and comes out from under the right half, and its four corners stand on the outer circle. The piece beneath stops a narrow white short of the edges of the piece on top: the square beside the bar on the left, the bar beside the square's edges on the right, so the bar ends in a point inside the hole and begins again with a notch outside the right corner.",
+    ja: "角で立てた正方形の釘抜に、横向きの棒を穴に通します。釘抜の角は中心から71、穴の角は25のところに置き、棒の太さは28です。棒は釘抜の左半分の上を通り、穴をくぐって、右半分の下から出ます。棒の四つの角は外円の上に置きます。下になるほうは、上になるほうの縁の手前に細い白を残して止めます。左では釘抜が棒の縁の手前で止まり、右では棒が釘抜の縁の手前で止まるので、棒は穴の中でとがった形に終わり、右の角の外で切れ込みのある形でまた始まります。",
+  },
+  measured: "Frame 27, right page, row 1, column 1 from the right, in the frame's own pixels from the middle of the printed lines. The square's corners stand 110 from its middle, its hole's corners 38, and the bar is 44 thick with its ends 145 and 150 from the middle of the hole. So, against the square's corner distance as 1: the hole 0.35, the bar 0.40 thick and 1.34 long each way. The bar's corners are the farthest points, so they are set on the outer circle: the square's corners 71 from the centre, the hole's 25, the bar 14 either side of the level line. The print is turned about 3 degrees clockwise, its outer square stands about 8 pixels higher than its hole and bar, and the bar's left part is 45 thick and its right part 43; the drawing is level, the square, the hole and the bar share one centre, and the bar is one thickness and the same length both ways.",
+  source: { ...SHINSEN_MONCHO, frame: 27, place: { en: "right page, first row, first column from the right: 打メくワん抜", ja: "右頁、一段目、右から一列目「打メくワん抜」" }, read: "2026-12-21", measured: true },
+  build: uchishimeKannukiBuild,
 });
 
 export const maruNiChigaiKuginuki = defineCrest({

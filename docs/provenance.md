@@ -8640,6 +8640,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 12 guides, 1 shapes, 18 steps.
 
+## Nail puller with a bar driven through · 打ち締め環抜き (`uchishime-kannuki`)
+
+A square nail puller stood on its corner, its corners 71 from the centre and its hole's corners 25, with a level bar 28 thick driven through the hole. The bar lies over the left half of the square, goes down through the hole and comes out from under the right half, and its four corners stand on the outer circle. The piece beneath stops a narrow white short of the edges of the piece on top: the square beside the bar on the left, the bar beside the square's edges on the right, so the bar ends in a point inside the hole and begins again with a notch outside the right corner.
+
+角で立てた正方形の釘抜に、横向きの棒を穴に通します。釘抜の角は中心から71、穴の角は25のところに置き、棒の太さは28です。棒は釘抜の左半分の上を通り、穴をくぐって、右半分の下から出ます。棒の四つの角は外円の上に置きます。下になるほうは、上になるほうの縁の手前に細い白を残して止めます。左では釘抜が棒の縁の手前で止まり、右では棒が釘抜の縁の手前で止まるので、棒は穴の中でとがった形に終わり、右の角の外で切れ込みのある形でまた始まります。
+
+Measured: Frame 27, right page, row 1, column 1 from the right, in the frame's own pixels from the middle of the printed lines. The square's corners stand 110 from its middle, its hole's corners 38, and the bar is 44 thick with its ends 145 and 150 from the middle of the hole. So, against the square's corner distance as 1: the hole 0.35, the bar 0.40 thick and 1.34 long each way. The bar's corners are the farthest points, so they are set on the outer circle: the square's corners 71 from the centre, the hole's 25, the bar 14 either side of the level line. The print is turned about 3 degrees clockwise, its outer square stands about 8 pixels higher than its hole and bar, and the bar's left part is 45 thick and its right part 43; the drawing is level, the square, the hole and the bar share one centre, and the bar is one thickness and the same length both ways.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, right page, first row, first column from the right: 打メくワん抜 (右頁、一段目、右から一列目「打メくワん抜」); public domain (保護期間満了); read 2026-12-21.
+
+23 guides, 3 shapes, 34 steps.
+
 ## Nail-puller in a circle · 丸に釘抜 (`maru-ni-kuginuki`)
 
 The nail-puller laid out inside a ring about an eighth of the radius thick, its corners a narrow white from the ring and its hole's corners 0.24 of the way out.

@@ -80,6 +80,30 @@ export const kasaneKuginukiBuild = (c: Builder, k: number): void => {
   c.fill(PART, toPath(carveWhere(outlines, (p) => front(p) || (behind(p) && !clear(p))), { k }), "evenodd");
 };
 
+/**
+ * Frame 27, right r1c1. A square nail puller stood on its corner with a level bar driven through its hole: the bar lies over the
+ * left half of the square, goes down through the hole and comes out from under the right half. The piece beneath stops a narrow
+ * white short of the edges of the piece on top. The bar's four corners stand on the outer circle.
+ */
+export const uchishimeKannukiBuild = (c: Builder): void => {
+  const [corner, hole, half, paper] = [71, 25, 14, 1.6];
+  const reach = Math.sqrt(96 ** 2 - half ** 2);
+  const grow = paper * Math.SQRT2;
+  const lozenge = (h: number): Region => polygon([[0, h], [h, 0], [0, -h], [-h, 0]]);
+  const level = (y: number): Region => [seg([-reach, y], [reach, y])];
+  const upright = (x: number): Region => [seg([x, -half], [x, half])];
+  const far = ([x, y]: V): number => Math.abs(x) + Math.abs(y);
+  const inBar = ([x, y]: V): boolean => Math.abs(y) < half && Math.abs(x) < reach;
+  c.guideCircle(C0, 96);
+  c.guideCircle(C0, corner);
+  c.guideCircle(C0, hole);
+  c.guideLine([100, 4], [100, 196]);
+  c.guideLine([4, 100], [196, 100]);
+  c.fill(PART, toPath(carveWhere([...lozenge(corner), ...lozenge(hole), ...level(half + paper), ...level(-half - paper)], (p) => far(p) < corner && far(p) > hole && !(p[0] < 0 && Math.abs(p[1]) < half + paper)), { k: 1 }), "evenodd");
+  c.fill(PART, toPath(carveWhere([...level(half), ...level(-half), ...upright(-reach), ...lozenge(hole - grow)], (p) => inBar(p) && (p[0] < 0 || far(p) < hole - grow)), { k: 1 }), "evenodd");
+  c.fill(PART, toPath(carveWhere([...level(half), ...level(-half), ...upright(reach), ...lozenge(corner + grow)], (p) => inBar(p) && p[0] > 0 && far(p) > corner + grow), { k: 1 }), "evenodd");
+};
+
 /** The layered nail pullers in a thin ring. */
 export const itowaNiKasaneKuginukiBuild = (c: Builder): void => {
   c.precision(3);

@@ -15,6 +15,7 @@ All notable changes to this project are written here. The format follows
 - **鍵 (`kagi`).** The key and cords of the 1892 book’s 丸ニ一ッかぎ cell (frame 17) drawn without the ring: a variant, since the book has no cell for the key alone. 1892年の紋帳の17コマ「丸ニ一ッかぎ」の鍵と紐を、輪なしで描きました。紋帳にこの紋そのものの図はないので、「紋帳にない紋」です。
 - **額 (`gaku`).** The wavy-edged plaque of the 1892 book’s そのべがく cell (frame 19) drawn without the ring: a variant, since the book has no cell for a plain plaque alone. 1892年の紋帳の19コマ「そのべがく」の額を、輪なしで描きました。紋帳にこの紋そのものの図はないので、「紋帳にない紋」です。
 - **うねり亀甲 (`uneri-kikko`).** Three open tortoise-shell bands woven in a thin ring, each over one neighbour and under the other, from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、細輪の中で三つの開いた亀甲が組み合う紋を描きました。どの亀甲も、となりの一つの上を通り、もう一つの下をくぐります。
+- **打ち締め環抜き (`uchishime-kannuki`).** A square nail puller with a level bar driven through its hole, from frame 27 of the 1892 crest book. 1892年の紋帳の27コマから、角で立てた釘抜の穴に横向きの棒を通した紋を描きました。
 
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
