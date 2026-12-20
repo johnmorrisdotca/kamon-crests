@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **中輪切り込み (`chuwa-kirikomi`).** A medium ring round a hexagonal band and six shell panels parted by white lines, from the 中ワ切込 cell (frame 41) of the 1892 crest book. 1892年の紋帳の41コマの「中ワ切込」から、中輪の中に、六角形の帯と、白い線で分けた六つの亀甲形の面を描きました。
+
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09
