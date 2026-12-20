@@ -100,6 +100,7 @@ All notable changes to this project are written here. The format follows
 - **花橘 (`hana-tachibana`).** Budding sprays over a tachibana fruit from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、橘の実とつぼみの枝を描きました。
 - **折れの三つ組亀甲 (`ore-no-mitsu-kumi-kikko`).** Three point-up hexagonal bands, one above and two below, each linked through the other two, from the おれの三ッ組きつかう cell (frame 41) of the 1892 crest book. 1892年の紋帳の41コマの「おれの三ッ組きつかう」から、上に一つ、下に二つ置いた亀甲の帯三つが、たがいにつながる紋を描きました。
 
+- **丸に一の字 (`maru-ni-ichi-no-ji`), a variant.** The brushed 一 of 長門三つ星一の字 (frame 9, 長門三ッ星一の字) alone in the package's medium ring; the book has no cell for it. 1892年の紋帳に図のない変わり形です。9コマの「長門三ッ星一の字」の一の字だけを、標準の中輪に入れました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 - **上杉笹 (`uesugi-zasa`).** Two sparrows meet beak to beak over nine bamboo-grass leaves inside a ring and a fine inner ring, from the 1892 book’s 上杉ささ cell (frame 38). 1892年の紋帳の38コマの「上杉ささ」から、輪と細い内側の輪の中で九枚の笹の葉の上に二羽の雀が向かい合う上杉笹を加えました。
 

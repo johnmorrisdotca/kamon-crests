@@ -575,6 +575,7 @@
   "maru-ni-hon-no-ji": [{"revision":1,"version":"0.29.0","hash":"5039d100e5154c04"}],
   "maru-ni-hyotan": [{"revision":1,"version":"0.30.0","hash":"87bf9b46900129cd"}],
   "maru-ni-i-no-ji": [{"revision":1,"version":"1.17.0","hash":"0957fbcda00e3965"}],
+  "maru-ni-ichi-no-ji": [{"revision":1,"version":"next","hash":"7565246d1d392c9d"}],
   "maru-ni-ichimai-gashiwa": [{"revision":1,"version":"0.26.0","hash":"0191bf04f1d6e988"}],
   "maru-ni-igeta": [{"revision":1,"version":"0.1.0","hash":"5028e802f56a4f3f"},{"revision":2,"version":"1.17.0","hash":"f34bf4331db23781"}],
   "maru-ni-inazumabishi": [{"revision":1,"version":"1.17.0","hash":"6a148098799c77bd"}],
