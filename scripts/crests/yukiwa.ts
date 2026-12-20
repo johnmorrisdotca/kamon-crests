@@ -1,4 +1,5 @@
 import { SHINSEN_MONCHO } from "./books.ts";
+import { chuwaKirikomiBuild } from "./drawn/chuwa-kirikomi.ts";
 import { itsutsuYukiwaBuild } from "./drawn/itsutsu-yukiwa.ts";
 import { kokumochiYukiwaBuild } from "./drawn/kokumochi-yukiwa.ts";
 import { hanagurumaYukiwaBuild } from "./drawn/hanaguruma-yukiwa.ts";
@@ -167,4 +168,23 @@ export const koriNoYukiwa = defineCrest({
     ja: "外の円を描き、コンパスを同じ幅のまま、上から円のまわりに六つの点を打ちます。同じ幅で、となり合う二つの点を通る円を、中心を紋の外に置いて描きます。点と点の間で内へへこむ六本の弧が輪郭になり、中を塗ります。",
   },
   build: iceSnow,
+});
+
+export const chuwaKirikomi = defineCrest({
+  id: "chuwa-kirikomi",
+  name: { en: "Cut-in medium ring", ja: "中輪切り込み" },
+  reading: "ちゅうわきりこみ",
+  romaji: "chūwa kirikomi",
+  frame: "ring-medium",
+  motifs: [{ motif: "snow-ring", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["中ワ切込"],
+  source: cell(41, "left page, second row, fourth column from the right: 中ワ切込", "左頁、二段目、右から四列目「中ワ切込」"),
+  measured:
+    "Measured from the book's cell in its pixels about the middle dot, the ring's outer edge 147 pixels out. The cell is printed in outline and is read as the package reads its outline cells: the ring black, the band between the two middle hexagons black, the six panels round it black, and the single lines between them white lines. Every line inside the ring runs level or at 60 degrees to level. The middle hexagon has its corners left and right, about 76 pixels out, and the window in it about 61. A short line runs out from each corner to about 105 pixels, where two panels part, and a panel's outer side stands about 121 pixels out and is about 36 long. Taking the panels' outer corners as the reach of the motif, that is 45.6, 37, 63.5 and 72.7 of a reach of 75.7, with outer sides 21.5 long. The drawing takes 45.7 for the corners (the ring's inner edge over the square root of 3, so the corners are where the triangles through six points stepped round that edge cross), 36 for the window, 64 for the ends of the short lines and 72.4 for the outer sides, which then are 22.2 long, with white lines 2.4 wide. The printed ring is about half as wide as the package's medium ring and the panels stop a little short of it; ours is the standard ring with its white (rule 6).",
+  construction: {
+    en: "Strike the ring and step the compass round its inner edge from the top to mark six points. The two triangles through every other point cross at the six corners of the middle hexagon, which stand left and right. Every other line is parallel to one of those. A second hexagon inside the first leaves a band between them, and a white line follows the first on its outside. A white line runs out from each corner, and between each pair of them stands a panel: its outer side parallel to the hexagon's and its two short sides parallel to the white lines next along, so that the outline is notched where two panels part. The panels' outer corners stand on the circle the motif reaches.",
+    ja: "輪を描き、その内側の円のまわりに、コンパスで上から六つの点を打ちます。一つおきの点を通る二つの三角形が交わるところが、真ん中の六角形の六つの角で、角は左右に向きます。ほかの線はどれも、この線のどれかと平行です。内側にもう一つ六角形を引いて、間を帯にし、外側には白い線を一本沿わせます。角から外へ白い線を一本ずつ引き、その間に亀甲形の面を一つずつ置きます。面の外の辺は六角形の辺と平行に、短い二つの辺はとなりの白い線と平行にするので、面と面の分かれ目で輪郭に切れ込みができます。面の外の角は、模様がとどく円の上に置きます。",
+  },
+  build: chuwaKirikomiBuild,
 });

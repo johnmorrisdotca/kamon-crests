@@ -1,6 +1,6 @@
 # The catalogue
 
-1128 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1129 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -608,6 +608,7 @@
 | 797 | `itsutsu-yamagata` | 五つ山形 | Five mountain forms | yamagata | form | none | mountain ×5 | 636 |
 | 800 | `itsutsu-yamagata-guruma` | 五つ山形車 | Five mountain forms in a wheel | yamagata | form | none | mountain ×5 | 661 |
 | 121 | `yukiwa` | 雪輪 | Snow ring | yukiwa | base | none | snow-ring ×1 | 2821 |
+| 1165 | `chuwa-kirikomi` | 中輪切り込み | Cut-in medium ring | yukiwa | form | ring-medium | snow-ring ×1 | 1115 |
 | 779 | `hanaguruma-yukiwa` | 花車雪輪 | Flower wheel snow ring | yukiwa | form | none | snow-ring ×1 | 2957 |
 | 616 | `haru-no-yuki` | 春の雪 | Spring snow | yukiwa | form | none | snow-ring ×1 | 1698 |
 | 615 | `harukaze-no-yukiwa` | 春風の雪輪 | Spring wind snow ring | yukiwa | form | none | snow-ring ×1 | 2972 |

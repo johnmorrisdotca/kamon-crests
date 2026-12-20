@@ -6199,7 +6199,10 @@
       ]
     },
     "41-L-2-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "chuwa-kirikomi"
+      ]
     },
     "41-L-3-1": {
       "status": "held"
@@ -6932,8 +6935,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 982,
-      "missing": 249,
+      "drawn": 983,
+      "missing": 248,
       "held": 65
     },
     "frames": {
@@ -7155,8 +7158,8 @@
       },
       "41": {
         "cells": 32,
-        "drawn": 18,
-        "missing": 10,
+        "drawn": 19,
+        "missing": 9,
         "held": 4
       },
       "42": {
@@ -7619,8 +7622,8 @@
       },
       "41L": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 5,
+        "drawn": 11,
+        "missing": 4,
         "held": 1
       },
       "42R": {
