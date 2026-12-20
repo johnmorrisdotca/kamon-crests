@@ -298,7 +298,7 @@
 | 432 | `mitsu-wari-sekichiku` | 三つ割り石竹 | Three-part China pink | sekichiku | count | none | china-pink ×3 | 3227 |
 | 430 | `maru-ni-sekichiku` | 丸に石竹 | China pink in a circle | sekichiku | frame | ring-medium | china-pink ×1 | 5493 |
 | 431 | `nozoki-sekichiku` | 覗き石竹 | Peeping China pink | sekichiku | arrangement | ring-thin | china-pink ×1 | 1440 |
-| 1065 | `wari-daikon` | 割り大根 | Split daikon | daikon | base | none | daikon ×2 | 21682 |
+| 1065 | `wari-daikon` | 割り大根 | Split daikon | daikon | base | none | daikon ×2 | 16392 |
 | 1045 | `nihon-take` | 二本竹 | Two bamboo stalks | take | base | ring-medium | bamboo ×2 | 7448 |
 | 25 | `tachibana` | 橘 | Tachibana orange | tachibana | base | none | tachibana ×1 | 2653 |
 | 1119 | `eda-tachibana` | 枝橘 | Tachibana branch | tachibana | form | none | tachibana ×1 | 1911 |

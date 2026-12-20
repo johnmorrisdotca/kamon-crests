@@ -155,6 +155,10 @@ All notable changes to this project are written here. The format follows
 
 - **中輪に一つ板屋貝 (`chuwa-ni-hitotsu-itayagai`) and 板屋貝 (`itayagai`): the scallop redrawn from the cell.** The ribs are one fan under a wavy edge, parted by single white lines, where each rib used to be a separate round-ended finger. The ears are frilled, and the hinge is a round cup. 1892年の紋帳の7コマを測り直して、板屋貝を描き直しました。すじは一本ずつ離さず、波打つふちの下で白い線で分けました。耳のふちを波打たせ、ちょうつがいを丸いおわんにしました。
 
+### Changed
+
+- **割り大根 (`wari-daikon`) is redrawn from frame 20** of the 1892 crest book. Every line the cell draws in the leaves is now a white line, where about half were missing and the crown read as a dark mass; the lower-right leaf is whole, the top blade is open at its foot, and the two roots are exact mirror images drawn from the mean of the printed pair. 1892年の紋帳の20コマから描き直しました。これまで半分ほどしかなかった葉の線を、紋帳にある線すべて白い線にしました。右下の葉は全体を描き、上の葉は下を開け、二つの根は図の二つを平均して、左右ぴったり対称にしました。
+
 ## [1.17.0] - 2026-12-09
 
 ### Added
