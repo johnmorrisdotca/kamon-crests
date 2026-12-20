@@ -10497,17 +10497,17 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Crossed spears · 槍違い打ち締め (`yari-chigai-uchishime`)
 
-One curled spear form crosses its mirror. The straight sides taper to two thin ends and the head surrounds a long opening. A round eye sits by the curl. Where the parts cross, a white line parts the front from the back, and two equal strips of the rear shaft show through the open slot between the front rails.
+One member crosses its mirror. A ring with a narrow mouth makes the curl, and a round eye sits beside it. Two straight legs taper to rounded ends, either side of a long slot with a round crown. Where the parts cross, a white line parts the front from the back, and the rear member's two legs show through the front one's slot.
 
-巻きのある槍を、左右を入れ替えた同じ形と交差させます。直線の脇は二本の細い先へと細まり、頭には長い穴があります。巻きのそばには丸い穴をあけます。交わるところで手前と後ろを白く分け、手前の長いすき間から奥の柄を二筋のぞかせます。
+片方の形を、左右を入れ替えた同じ形と交差させます。口の開いた輪が巻きになり、そのそばに丸い穴をあけます。二本のまっすぐな脚は先へ細まり、先は丸く、間に頭の丸い長いすき間があります。交わるところで手前と後ろを白く分け、手前のすき間から奥の二本の脚をのぞかせます。
 
 Note: Two mirrored spear forms cross. Two strips of the rear shaft show through the open slot. (巻きのある槍を左右対称に置きます。手前の細長いすき間に奥の柄が二筋見えます。)
 
-Measured: Frame 27, in crop pixels. The two printed curl tips differ by about 13 pixels in height. The curls use one mirrored profile, with the break averaging the angles of the two mouths. The eyes are rounded to radius 3.9 pixels. The open slot runs from the parted tips to the rounded crown near (198, 99). The two strips are both 10.5 crop pixels wide, averaged from the printed crossings. One crop pixel corresponds to 0.59 page units.
+Measured: Frame 27, in crop pixels; every size is taken to the centre of the printed outline, with circles and lines fitted to it. The two printed members differ: the rear head sits about 13 pixels higher than the mirror image of the front one, its legs end up to 11 pixels further out, and its mouth opens about 49 degrees above the horizontal against 22. Adopted: one profile, the mean of the front member and the mirrored rear one, mirrored about the vertical axis (rule 16), so each drawn member lies about half those amounts from its print. The curl is a circle of radius 32.4 with a round opening of radius 18.2 set 4.6 toward the mouth, a slot 5.5 wide at 35.5 degrees. The eye has radius 4.5. The legs are straight, about 16 and 19 pixels wide below the head and 10 and 12 at their rounded ends. The slot's crown is a circle of radius 20.7 eased into the leg, the shoulder one of radius 39 and the flank one of radius 31, each touching its leg line. Not drawn: the narrow band the print leaves between the rear member's opening and the front leg, which has no counterpart on the other side. One crop pixel is 0.62 page units.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, right page, fourth row, first column from the right: やりちがひ打メ (右頁、四段目、右から一列目「やりちがひ打メ」); public domain (保護期間満了); read 2026-12-09.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, right page, fourth row, first column from the right: やりちがひ打メ (右頁、四段目、右から一列目「やりちがひ打メ」); public domain (保護期間満了); read 2026-12-21.
 
-33 guides, 3 shapes, 66 steps.
+21 guides, 2 shapes, 42 steps.
 
 ## Knotted cotton · 結綿 (`yuiwata`)
 

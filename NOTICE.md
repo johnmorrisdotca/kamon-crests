@@ -949,7 +949,7 @@ Crests are measured only from the 1892 crest book, cell by cell as listed here. 
 浪に燕 (`nami-ni-tsubame`) was measured from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (left page, first row, third column from the right, 浪につばめ), read on 2026-12-09. 1892年の紋帳23コマ（左頁、一段目、右から三列目「浪につばめ」）を2026年12月9日に読み、寸法を測りました。
 軍配団扇 (`gunbai-uchiwa`) was measured from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (right page, fourth row, first column from the right, ぐんばいうちは), read on 2026-12-09. 1892年の紋帳26コマ（右頁、四段目、右から一列目）を2026年12月9日に読み、寸法を測りました。
 
-槍違い打ち締め (`yari-chigai-uchishime`) was measured from [frame 27 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/27) (right page, fourth row, first column from the right, やりちがひ打メ), read on 2026-12-09. 1892年の紋帳27コマ（右頁、四段目、右から一列目）を2026年12月9日に読み、寸法を測りました。
+槍違い打ち締め (`yari-chigai-uchishime`) was measured from [frame 27 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/27) (right page, fourth row, first column from the right, やりちがひ打メ), read on 2026-12-21. 1892年の紋帳27コマ（右頁、四段目、右から一列目）を2026年12月21日に読み、寸法を測りました。
 
 富士の山 (`fuji-no-yama`) was measured from [frame 29 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/29) (right page, second row, second column from the right, ふじの山), read on 2026-12-09. 1892年の紋帳29コマ（右頁、二段目、右から二列目）を2026年12月9日に読み、寸法を測りました。
 
@@ -1133,7 +1133,7 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 
 星兜 (`hoshi-kabuto`) was measured from [frame 19 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/19) (left page, third row, second column from the right, ほしかぶと), read on 2026-12-09. 1892年の紋帳19コマ（左頁、三段目、右から二列目「ほしかぶと」）を2026年12月9日に読み、寸法を測りました。
 
-槍違い打ち締め (`yari-chigai-uchishime`) was measured from [frame 27 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/27) (right page, fourth row, first column from the right, やりちがひ打メ), read on 2026-12-09. 1892年の紋帳27コマ（右頁、四段目、右から一列目「やりちがひ打メ」）を2026年12月9日に読み、寸法を測りました。
+槍違い打ち締め (`yari-chigai-uchishime`) was measured from [frame 27 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/27) (right page, fourth row, first column from the right, やりちがひ打メ), read on 2026-12-21. 1892年の紋帳27コマ（右頁、四段目、右から一列目「やりちがひ打メ」）を2026年12月21日に読み、寸法を測りました。
 
 浮線綾 (`fusen-ryo`) was measured from [frame 32 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/32) (left page, first row, fourth column from the right, ふせんりやう), read on 2026-12-09. 1892年の紋帳32コマ（左頁、一段目、右から四列目「ふせんりやう」）を2026年12月9日に読み、寸法を測りました。
 

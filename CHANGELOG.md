@@ -10,6 +10,10 @@ All notable changes to this project are written here. The format follows
 
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
+### Changed
+
+- **槍違い打ち締め (`yari-chigai-uchishime`) is redrawn from its cell** in frame 27 of the 1892 crest book: the curls, legs and openings are now the print's sizes, measured to the middle of its outline, where the legs had been about half as wide and shorter. 1892年の紋帳の27コマを測り直して、槍違い打ち締めを描き直しました。細すぎて短かった脚と、巻きや穴の大きさを紋帳に合わせました。
+
 ## [1.17.0] - 2026-12-09
 
 ### Added
