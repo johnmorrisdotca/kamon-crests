@@ -8946,6 +8946,16 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 9 guides, 3 shapes, 20 steps.
 
+## Helmet horns · 鍬形 (`kuwagata`)
+
+One helmet horn, upright: a cup with a round foot whose sides flare out into two points, and a circle sitting in it with a white line round it. Each side is the same compass circles mirrored.
+
+鍬形を一つ、まっすぐ立てて描きます。丸い底の器の両わきが外へ反って二つの先になり、中に白い線で囲んだ円を置きます。左右は同じコンパスの円を対称に使います。
+
+Variant: No cell of its own in the 1892 crest book: the book prints no helmet horn alone; its 三ッ違ひくはがた (frame 28, right page, second row, first column from the right), the package's mitsu-chigai-kuwagata, turns three about the centre over three crossed bars, and its other two cells also have three. This is the one horn of that cell, with its circle, alone and upright, the middle of its ink on the centre, enlarged to reach the layout circle. (1892年の紋帳に、この紋そのものの図はありません。紋帳に、鍬形一つだけの図はありません。「三ッ違ひくはがた」（28コマ、右頁、二段目、右から一列目。このパッケージの「三つ違い鍬形」）は、交差した三本の棒の上に鍬形を三つ回して置いた形で、ほかの二つの図も鍬形が三つです。この紋は、その図の鍬形一つを、丸い飾りといっしょに、まっすぐ立てて中心に置き、外の円にとどく大きさで描いたものです。)
+
+10 guides, 1 shapes, 21 steps.
+
 ## Three starred helmet horns in a thin ring · 細輪に星付き三つ鍬形 (`hosowa-ni-hoshitsuki-mitsu-kuwagata`)
 
 Strike the arcs of the broad horn and its rounded panel. Leave a narrow white clearance around the panel and its round star. Turn the horn twice by a third of a turn so its points meet the other horns. Add the thin enclosing ring.

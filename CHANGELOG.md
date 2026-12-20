@@ -17,6 +17,7 @@ All notable changes to this project are written here. The format follows
 - **うねり亀甲 (`uneri-kikko`).** Three open tortoise-shell bands woven in a thin ring, each over one neighbour and under the other, from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、細輪の中で三つの開いた亀甲が組み合う紋を描きました。どの亀甲も、となりの一つの上を通り、もう一つの下をくぐります。
 - **打ち締め環抜き (`uchishime-kannuki`).** A square nail puller with a level bar driven through its hole, from frame 27 of the 1892 crest book. 1892年の紋帳の27コマから、角で立てた釘抜の穴に横向きの棒を通した紋を描きました。
 - **鉞 (`masakari`).** One battle axe, one of the two of the 1892 book’s 細二本まさかり cell (frame 30), without the ring: a variant, since the book has no cell for an axe alone. 1892年の紋帳の30コマ「細二本まさかり」の鉞一本を、輪なしで描きました。紋帳にこの紋そのものの図はないので、「紋帳にない紋」です。
+- **鍬形 (`kuwagata`).** One helmet horn with its circle, the horn of the 1892 book’s 三ッ違ひくはがた cell (frame 28), alone and upright: a variant, since the book has no cell for a single horn. 1892年の紋帳の28コマ「三ッ違ひくはがた」の鍬形一つを、まっすぐ立てて描きました。紋帳にこの紋そのものの図はないので、「紋帳にない紋」です。
 
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 - **上杉笹 (`uesugi-zasa`).** Two sparrows meet beak to beak over nine bamboo-grass leaves inside a ring and a fine inner ring, from the 1892 book’s 上杉ささ cell (frame 38). 1892年の紋帳の38コマの「上杉ささ」から、輪と細い内側の輪の中で九枚の笹の葉の上に二羽の雀が向かい合う上杉笹を加えました。

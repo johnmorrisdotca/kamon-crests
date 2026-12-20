@@ -110,6 +110,13 @@ export const mitsuChigaiKuwagataBuild = (c: Builder, part: string): void => {
   c.fill(part, toPath(kuwagataBars(), PLACING), "evenodd");
 };
 
+/** 鍬形: the one horn of 三つ違い鍬形, alone and upright, the middle of its ink on the centre, reaching the layout circle. */
+export const kuwagataBuild = (c: Builder, part: string): void => {
+  c.guideCircle(C0, R);
+  const { sets, placing } = centred([kuwagataHorn()], R);
+  c.fill(part, toPath(sets[0], placing), "evenodd");
+};
+
 /** 尾合わせ三つ鍬形: three of the same horns, brought together by their rounded feet (frame 28, right r1c1). */
 export const oawaseMitsuKuwagataBuild = (c: Builder, part: string): void => {
   const inset = 15;
