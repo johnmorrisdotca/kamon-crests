@@ -10,6 +10,10 @@ All notable changes to this project are written here. The format follows
 
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
+### Changed
+
+- **浮線綾 (`fusen-ryo`) has its scrolls and half flowers redrawn from its cell in frame 32** of the 1892 crest book: each of the four figures is a fat scroll of four round lobes with two hooked bays, and each half flower is a solid base on the rim under a fan of broad pointed petals parted by white lines. The figures were thin-armed and read as manji, and the petals were thin.
+
 ## [1.17.0] - 2026-12-09
 
 ### Added

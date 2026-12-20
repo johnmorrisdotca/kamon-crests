@@ -1,11 +1,14 @@
 // ふせんりやう, frame 32, left page, first row, fourth cell from the right.
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, bowedArc, carveWhere, disc, moved, reversedRun, rotated, toPath } from "../../construct/compass.ts";
+import { DEG, bowedArc, carveWhere, disc, inside, moved, reversedRun, rotated, seg, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 
 const placing = { k: 0.614 };
 const turned = (loops: Region[], angle: number): Region[] => loops.map((loop) => loop.map((piece) => rotated(piece, angle * DEG)));
 const shifted = (loops: Region[], offset: V): Region[] => loops.map((loop) => loop.map((piece) => moved(piece, offset)));
+
+const GAP = 2.7;
+const TIP = -2.2;
 
 const petal = (root: number, tip: number, bow: number): Region => [
   bowedArc([root, 0], [tip, 0], bow), bowedArc([tip, 0], [root, 0], bow),
@@ -17,34 +20,35 @@ export function fusenRyoBuild(c: Builder): void {
 
   const centrePetal = petal(12.5, 56, 4.35);
 
-  const rimFlower = (at: V, count: number, width: number, reach: number, bow: number): Region[] => {
-    const shoulder = reach - 7;
-    const blade: Region = [
-      bowedArc([6, 0], [shoulder, -bow], -2.2),
-      bowedArc([shoulder, -bow], [reach, 0], -0.6),
-      bowedArc([reach, 0], [shoulder, bow], -0.6),
-      bowedArc([shoulder, bow], [6, 0], -2.2),
-    ];
-    return shifted(Array.from({ length: count }, (_, index) =>
-      turned([blade], -90 - width / 2 + index * width / (count - 1))[0]), at);
-  };
+  // A half flower on the rim: a solid base, and pointed petals parted by white lines ruled through its centre.
   const rimCentre: V = [0, 154];
-  const cap = carveWhere([...disc(rimCentre, 12), ...disc([0, 0], 155)], ([x, y]) =>
-    Math.hypot(x, y - rimCentre[1]) < 12 && Math.hypot(x, y) < 155);
-  const large = [...cap.map(reversedRun), ...rimFlower(rimCentre, 9, 138, 59, 3.7)];
-  const small = turned([...cap.map(reversedRun), ...rimFlower(rimCentre, 7, 134, 45, 3.4)], -45);
-  // The four hooked arms of the diagonal figure, read from the upper left group.
-  const hook: Region = [
-    bowedArc([-9, 12], [-10, 22], 0.8),
-    bowedArc([-10, 22], [1, 30], 4.2),
-    bowedArc([1, 30], [13, 24], 4.8),
-    bowedArc([13, 24], [7, 19], 2.7),
-    bowedArc([7, 19], [2, 20], -1.1),
-    bowedArc([2, 20], [3, 13], -2.0),
-    bowedArc([3, 13], [12, 9], -2.0),
-  ];
-  const knot = [0, -90, -180, -270].flatMap((angle) => turned([hook], angle)[0]);
-  const first = shifted(turned([knot], 13), [-59, 59]);
+  const rimFlower = (count: number, width: number, reach: number, base: number): Region[] => {
+    const step = width / (count - 1);
+    const shoulder = reach * 0.55;
+    const out = (r: number, degrees: number): V => [rimCentre[0] + r * Math.cos(degrees * DEG), rimCentre[1] + r * Math.sin(degrees * DEG)];
+    const side = (index: number): number => -90 - width / 2 + (index - 0.5) * step;
+    const petals: Region = [
+      seg(rimCentre, out(shoulder, side(0))),
+      ...Array.from({ length: count }, (_, index) => [
+        bowedArc(out(shoulder, side(index)), out(reach, side(index + 0.5)), TIP),
+        bowedArc(out(reach, side(index + 0.5)), out(shoulder, side(index + 1)), TIP),
+      ]).flat(),
+      seg(out(shoulder, side(count)), rimCentre),
+    ];
+    const lines = Array.from({ length: count - 1 }, (_, index) => thickSeg(out(base, side(index + 1)), out(reach * 0.8, side(index + 1)), GAP));
+
+    return carveWhere([...petals, ...disc(rimCentre, base), ...disc([0, 0], 155), ...lines.flat()], (p) =>
+      Math.hypot(p[0], p[1]) < 155 && (inside(petals, p) || Math.hypot(p[0] - rimCentre[0], p[1] - rimCentre[1]) < base) && !lines.some((line) => inside(line, p)));
+  };
+  const large = rimFlower(9, 137, 58, 12);
+  const small = turned(rimFlower(7, 134, 41, 8), -45);
+  // The diagonal figure: four round lobes about a round middle. The two lobes on each side of the tangent are joined, and a round bay hooks in under the first lobe of each pair.
+  const lobes = ([[19, 0], [0, 19], [-19, 0], [0, -19]] as V[]).map((at) => disc(at, 11.5));
+  const joins = ([[-9.5, 9.5], [9.5, -9.5]] as V[]).map((at) => disc(at, 4.3));
+  const body = [...lobes, ...joins, disc([0, 0], 10.5)];
+  const bays = ([[8, 11], [-8, -11]] as V[]).map((at) => disc(at, 5.6));
+  const scroll = carveWhere([...body.flat(), ...bays.flat()], (p) => body.some((round) => inside(round, p)) && !bays.some((bay) => inside(bay, p)));
+  const first = shifted(scroll, [-60.8, 60.8]);
   // Strike the patterned edge and draw the first parts, then repeat them clockwise.
   c.group(() => {
     fill([reversedRun(disc([0, 0], 155)), reversedRun(disc([0, 0], 151))]);
@@ -53,8 +57,9 @@ export function fusenRyoBuild(c: Builder): void {
       const angle = -index * 22.5;
       fill(turned([centrePetal], 90 + angle));
       if (index % 4 !== 0) continue;
-      for (const loop of [...large, ...small]) fill(turned([loop], angle));
-      fill(turned(first, angle));
+      fill(turned(large.map(reversedRun), angle));
+      fill(turned(small.map(reversedRun), angle));
+      fill(turned(first.map(reversedRun), angle));
     }
   });
 }

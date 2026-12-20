@@ -4539,7 +4539,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `saizuchi-bishi` construction | 菱の四辺に角形の切り欠きを入れます。斜めの白い筋は中央の花菱に向かいます。花菱のまわりに細い白線を残し、外側の菱と分けます。 | A lozenge has rectangular bites in each side. White diagonal seams lead to the four-petalled flower in its centre. The small white outline around the flower keeps it distinct from the notched field. |
 | `saizuchi-bishi` source, place | 右頁、三段目、右から二列目「さいづちひし」 | right page, third row, second column from the right: さいづちひし |
 | `fusen-ryo` name | 浮線綾 (ふせんりょう) | Woven-ribbon pattern |
-| `fusen-ryo` construction | 32コマの十六弁の花を囲み、丸い巻きの図を四分の一回転ずつ置きます。縁の半花は幅を広くし、根元を輪につなげます。 | Four rounded scrolls turn in quarters around the sixteen-petal blossom from frame 32. Broad half flowers meet the patterned rim through solid bases. |
+| `fusen-ryo` construction | 32コマの十六弁の花を囲み、太い巻きの図を四分の一回転ずつ置きます。巻きの図は、丸い中心のまわりに丸いふくらみを四つ置き、向かい合う二つのふくらみの下に丸いくぼみを入れます。縁の半花は、輪の上の黒い根元から先の尖った花びらを扇の形に広げ、根元の中心を通る白い線で花びらを分けます。 | Four fat scrolls turn in quarters around the sixteen-petal blossom from frame 32. Each scroll is four round lobes about a round middle, with a round bay hooked in under two opposite lobes. Each half flower is a solid base on the rim and a fan of pointed petals, parted by white lines ruled through the centre of the base. |
 | `fusen-ryo` note | 巻きのある四つの図と半分の花を、正確に四等分して置きます。外側の細い線も文様の一部です。 | The four curled figures and the half flowers repeat at exact quarters. The thin outer line is part of the field. |
 | `fusen-ryo` source, place | 左頁、一段目、右から四列目「ふせんりやう」 | left page, first row, fourth column from the right: ふせんりやう |
 | `hidari-manji` name | 左万字 (ひだりまんじ) | Left manji |
