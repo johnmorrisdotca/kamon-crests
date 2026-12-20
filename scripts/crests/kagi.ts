@@ -1,5 +1,5 @@
 import { SHINSEN_MONCHO } from "./books.ts";
-import { kagiBishiBuild, maruNiHitotsuKagiBuild } from "./drawn/kagi-bishi.ts";
+import { kagiBishiBuild, kagiBuild, maruNiHitotsuKagiBuild } from "./drawn/kagi-bishi.ts";
 import { defineCrest } from "./util.ts";
 
 export const kagiBishi = defineCrest({
@@ -36,4 +36,24 @@ export const maruNiHitotsuKagi = defineCrest({
   measured: "The cell's ring is about 322 pixels across. The head of the key covers about 123 by 83 pixels and the shaft is about 13 pixels wide. On the working page the head is about 68 units wide and 41 high, with a rail 7.4 units wide. The ring's catalogue weight follows the printed band, and the cords remain off the ring.",
   source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "right page, third row, third column from the right: 丸ニ一ッかぎ", ja: "右頁、三段目、右から三列目「丸ニ一ッかぎ」" }, read: "2026-11-27", measured: true },
   build: maruNiHitotsuKagiBuild,
+});
+
+export const kagi = defineCrest({
+  id: "kagi",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book prints a single key only in a ring, 丸ニ一ッかぎ (frame 17, right page, third row, third column from the right), the package's maru-ni-hitotsu-kagi; its other keys are two crossed in a ring and two bent into a lozenge. This is that cell's key and cords without the ring, moved onto the centre and 1.19 times the size, so that the farthest tassel stands just inside the layout circle.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の鍵一つの図は、輪に入った「丸ニ一ッかぎ」（17コマ、右頁、三段目、右から三列目。このパッケージの「丸に一つ鍵」）だけで、ほかの鍵の図は、輪の中で二本を交差させた形と、二本を菱に折った形です。この紋は、その図の鍵と紐を輪なしで描いたものです。中心に合わせて置き、大きさは1.19倍で、いちばん外の房が外の円のすぐ内側にとどきます。",
+  },
+  name: { en: "Key with cords", ja: "鍵" },
+  reading: "かぎ",
+  romaji: "kagi",
+  frame: "none",
+  motifs: [{ motif: "key", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["かぎ", "一つ鍵", "single key"],
+  construction: {
+    en: "Rule the key from its rounded shaft into a rectangular spiral, with no ring. Leave a small eye at the foot of the shaft. Loop the cords below the head and to each side, with a tassel at each outer end.",
+    ja: "丸い軸の先から、角を曲がりながら内へ巻く鍵を、輪なしで引きます。軸の下に小さな穴をあけます。鍵の頭の下と軸の両側に紐を巻き、二つの端に房を付けます。",
+  },
+  build: kagiBuild,
 });
