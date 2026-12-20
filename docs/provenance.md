@@ -5450,6 +5450,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 19 guides, 3 shapes, 33 steps.
 
+## Three-tiered pine · 三階松 (`sangai-matsu`)
+
+Three crowns stand one over the other on one trunk, the widest at the foot and the middle one a little to the left. Each crown has an upright rib, a bowed branch and an even fan of needles that stop inside the crown, and its branch ends in a forked twig at either side. Each lower crown lies over the one above with a white line round it. Under the lower crown the trunk has a neck, a broad foot with two round arches cut into its base, and two bark marks a side.
+
+一本の幹に三段の葉を重ねます。いちばん下の段がいちばん広く、中段は少し左にあります。どの段にも縦の芯、弧を描く枝、葉の縁まで届かない松葉があり、枝は左右とも二つに分かれた小枝で終わります。下の段は上の段の上に重なり、まわりに白い線を残します。下段の下の幹は、細い首から広い根元へ広がり、根元の下に丸い切り込みを二つ、左右に樹皮の筋を二本ずつ入れます。
+
+Note: The middle crown stands a little to the left of the other two, as the book prints it. Each crown's two sides are mirror images, and the three crowns share one twig end and one even fan of needles; the print's differ. (中段は、紋帳の図のとおり、上段と下段より少し左にあります。各段は左右対称で、枝の先と松葉の並びは三段とも同じ作りです。紋帳の図では少しずつちがいます。)
+
+Measured: Read from the cell in its pixels (the cell is about 320 pixels tall). The crowns' ribs stand at 191, 166 and 192 across the cell (the lower one is set at 191, with the upper one) and their outlines run from 92 to 297, 46 to 297 and 72 to 322, so the middle crown is drawn 20 to the left of the other two, on its own upright axis. Tops at 10, 84 and 172 down the cell; branch roots at 54, 148 and 238. Each crown is drawn as one half and its mirror, from the mean of the print's left and right sides: the middle crown's left lobe hangs about 18 lower than its right one in the print. The twig ends reach 140, 156 and 150 from their crown's axis; the print's are forked unevenly and are drawn as one fork of two points. The print has seven to nine needles a side; they are drawn as seven, eight and eight, evenly fanned. The foot is 168 wide with two arches about 35 wide; the print's left arch is lower than its right. The small marks in the trunk between the crowns are drawn as one bark mark a side. Straight edges and the square ends of the white lines are turned to the nearest whole degree. The cell is in outline and is drawn here as solid black, with white lines 2.2 units wide for the ribs and branches and 2 units for the needles, the bark marks and the gaps between the crowns. The farthest points, the lower points of the lower crown's twig ends, are 190.5 pixels from the middle of the cell and are set at 95 of the page's 96.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, left page, third row, second column from the right: 三がいまつ (左頁、三段目、右から二列目「三がいまつ」); public domain (保護期間満了); read 2026-12-21.
+
+305 guides, 4 shapes, 404 steps.
+
 ## Pine-needle lozenge · 松葉菱 (`matsuba-bishi`)
 
 Two opposed needle pairs cross above and below the middle of a broad leaf-shaped lozenge.
