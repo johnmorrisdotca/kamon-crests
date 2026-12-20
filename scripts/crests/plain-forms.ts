@@ -4,7 +4,7 @@
 // docs/provenance.md.
 import { RING_GAP, RING_WEIGHT } from "../construct/builder.ts";
 import type { Builder } from "../construct/builder.ts";
-import { carve, disc, onPage as framePoint, seg, toPath } from "../construct/compass.ts";
+import { carve, carveWhere, disc, onPage as framePoint, seg, toPath } from "../construct/compass.ts";
 import type { Placing, Region } from "../construct/compass.ts";
 import { C0, CX, CY, R, circle, poly } from "../construct/geo.ts";
 import type { Pt } from "../construct/geo.ts";
@@ -304,6 +304,30 @@ export const maruNiJumonji = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 42, place: JUMONJI_PLACE, read: "2026-11-29", measured: true },
   build(c) {
     crossInRingBuild(c, "cross", 17.5, 36.5);
+  },
+});
+
+export const marujiNoJumonji = defineCrest({
+  id: "maruji-no-jumonji",
+  measured: "Measured from the book's cell in its pixels, the outer edge of the outline 155.5 from the middle. The cell is printed in outline: one round shape with four openings, each a quarter of a round. It is read as a black round with the four openings white, so the broad ring and the cross are one piece. The openings' round edges stand 95 to 101 pixels out, 98 on average (0.63 of the reach), and follow a circle about the middle. Their straight edges stand 33 to 40 pixels either side of the middle, 36 on average, so an arm of the cross is 0.46 of the reach across and the ring 0.37. The drawing takes 60.5 for the openings' circle and 44 across an arm on a reach of 96. The print's upright arm is about a tenth narrower than its level one; ours are the same.",
+  name: { en: "Round-character cross", ja: "丸字の十文字" },
+  reading: "まるじのじゅうもんじ",
+  romaji: "maruji no jūmonji",
+  frame: "none",
+  motifs: [{ motif: "cross", count: 1, arrangement: "single" }],
+  families: [],
+  construction: {
+    en: "Strike the outer circle and a second circle inside it, about three fifths as wide. Rule two upright and two level lines, the same distance either side of the centre, for the edges of the cross. The whole round is black but for four openings, each between two of the lines and an arc of the inner circle, so the cross and the broad ring round it are one piece.",
+    ja: "外の円を描き、その内側に、幅が約5分の3の円をもう一つ描きます。中心から左右と上下に同じだけ離して、たての直線を二本、横の直線を二本引き、十文字の縁にします。丸全体を黒くし、二本の直線と内側の円の弧にかこまれた四つのところだけを白く残すので、十文字とそのまわりの太い輪は一つの形になります。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "left page, second row, third column from the right: 丸字の十文字 (measured, and drawn with compass and ruler)", ja: "左頁、二段目、右から三列目「丸字の十文字」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-21", measured: true },
+  build(c) {
+    const [opening, h] = [60.5, 22];
+    c.guideCircle(C0, R);
+    c.guideCircle(C0, opening);
+    const edges = [-h, h].flatMap((at) => [seg([at, -200], [at, 200]), seg([-200, at], [200, at])]);
+    const openings = carveWhere([...disc([0, 0], opening), ...edges], ([x, y]) => Math.hypot(x, y) < opening && Math.abs(x) > h && Math.abs(y) > h);
+    c.fill("cross", toPath([disc([0, 0], R), ...openings], { k: 1 }), "evenodd");
   },
 });
 

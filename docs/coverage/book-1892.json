@@ -1189,7 +1189,7 @@
   {"frame": 42, "page": "L", "row": 1, "col": 4, "label": "しゆろびし", "name": "棕櫚菱", "reading": "しゅろびし", "family": "棕櫚", "labelConfidence": "sure", "ourId": null},
   {"frame": 42, "page": "L", "row": 2, "col": 1, "label": "じやの目", "name": "蛇の目", "reading": "じゃのめ", "family": "蛇の目", "labelConfidence": "sure", "ourId": "janome"},
   {"frame": 42, "page": "L", "row": 2, "col": 2, "label": "けんむめじやの目", "name": "剣梅蛇の目", "reading": "けんうめじゃのめ", "family": "蛇の目", "labelConfidence": "sure", "ourId": "ken-ume-janome"},
-  {"frame": 42, "page": "L", "row": 2, "col": 3, "label": "丸字の十文字", "name": "丸字の十文字", "reading": "まるじのじゅうもんじ", "family": "十字", "labelConfidence": "likely", "ourId": null},
+  {"frame": 42, "page": "L", "row": 2, "col": 3, "label": "丸字の十文字", "name": "丸字の十文字", "reading": "まるじのじゅうもんじ", "family": "十字", "labelConfidence": "likely", "ourId": "maruji-no-jumonji"},
   {"frame": 42, "page": "L", "row": 2, "col": 4, "label": "立しゆろ", "name": "立ち棕櫚", "reading": "たちしゅろ", "family": "棕櫚", "labelConfidence": "sure", "ourId": null},
   {"frame": 42, "page": "L", "row": 3, "col": 1, "label": "三ッワリ陰じやの目", "name": "三つ割り陰蛇の目", "reading": "みつわりかげじゃのめ", "family": "蛇の目", "labelConfidence": "sure", "ourId": "mitsuwari-kage-janome"},
   {"frame": 42, "page": "L", "row": 3, "col": 2, "label": "捻ぢじやの目", "name": "捻じ蛇の目", "reading": "ねじじゃのめ", "family": "蛇の目", "labelConfidence": "likely", "ourId": "itsutsu-neji-janome"},

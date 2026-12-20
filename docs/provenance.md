@@ -11998,6 +11998,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 24 guides, 14 shapes, 50 steps.
 
+## Round-character cross · 丸字の十文字 (`maruji-no-jumonji`)
+
+Strike the outer circle and a second circle inside it, about three fifths as wide. Rule two upright and two level lines, the same distance either side of the centre, for the edges of the cross. The whole round is black but for four openings, each between two of the lines and an arc of the inner circle, so the cross and the broad ring round it are one piece.
+
+外の円を描き、その内側に、幅が約5分の3の円をもう一つ描きます。中心から左右と上下に同じだけ離して、たての直線を二本、横の直線を二本引き、十文字の縁にします。丸全体を黒くし、二本の直線と内側の円の弧にかこまれた四つのところだけを白く残すので、十文字とそのまわりの太い輪は一つの形になります。
+
+Measured: Measured from the book's cell in its pixels, the outer edge of the outline 155.5 from the middle. The cell is printed in outline: one round shape with four openings, each a quarter of a round. It is read as a black round with the four openings white, so the broad ring and the cross are one piece. The openings' round edges stand 95 to 101 pixels out, 98 on average (0.63 of the reach), and follow a circle about the middle. Their straight edges stand 33 to 40 pixels either side of the middle, 36 on average, so an arm of the cross is 0.46 of the reach across and the ring 0.37. The drawing takes 60.5 for the openings' circle and 44 across an arm on a reach of 96. The print's upright arm is about a tenth narrower than its level one; ours are the same.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, left page, second row, third column from the right: 丸字の十文字 (measured, and drawn with compass and ruler) (左頁、二段目、右から三列目「丸字の十文字」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-21.
+
+6 guides, 1 shapes, 12 steps.
+
 ## Three-armed floral cross in a ring · 三つクルス (`mitsu-kurusu`)
 
 Built as クルス, with three arms. A ring with a crowned cap standing out from it on each arm. Inside, three arms flare from a round hub to the ring, each between two mirrored arcs of one large circle. Between them stand three broad petals with stepped, notched ends and a point on their middle; each petal's sides are the arms' circles struck a little smaller, so a white line of even width parts petal from arm, and a white lens runs down each petal from near the hub.

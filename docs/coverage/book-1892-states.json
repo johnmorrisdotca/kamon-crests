@@ -6345,7 +6345,10 @@
       ]
     },
     "42-L-2-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maruji-no-jumonji"
+      ]
     },
     "42-L-2-4": {
       "status": "missing"
@@ -6935,8 +6938,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 983,
-      "missing": 248,
+      "drawn": 984,
+      "missing": 247,
       "held": 65
     },
     "frames": {
@@ -7164,8 +7167,8 @@
       },
       "42": {
         "cells": 32,
-        "drawn": 15,
-        "missing": 13,
+        "drawn": 16,
+        "missing": 12,
         "held": 4
       },
       "43": {
@@ -7634,8 +7637,8 @@
       },
       "42L": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 4,
+        "drawn": 9,
+        "missing": 3,
         "held": 4
       },
       "43R": {
