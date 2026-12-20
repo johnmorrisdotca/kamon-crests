@@ -10279,6 +10279,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 35 guides, 3 shapes, 67 steps.
 
+## Folded letter in a circle · 丸に文 (`maru-ni-fumi`)
+
+A folded letter in a ring. One broad sheet lies behind, leaning to the right, with a narrow strip folded out along its right edge. In front of it, on the left, the paper is folded over in two leaves, an upper and a lower, which part along a bowed fold; a small corner is turned over at the upper left, a smaller one hangs where the two leaves meet at the left, and a narrow fold shows at the foot. The print's uneven shape is kept. Every edge is a ruled line or one arc through the points measured in the cell: the broad sheet's right edge is two arcs of radius 183 and 735 of the cell's pixels, the long edge where the leaves lie on the sheet 342, the fold between the leaves 199, the upper leaf's side and top 595 and 200, the turned corner 55 and the narrow fold 140. Each fold is a white line beside the edge of the leaf on top. The letter is enlarged until its farthest corner, the strip's, meets the white inside the ring.
+
+折りたたんだ文を、輪に入れます。うしろに広い紙が一枚、右へ傾いてあり、その右のふちに細い帯が折り出ています。手前の左側では、紙が上と下の二枚に折り重なり、二枚はゆるく曲がった折り目で分かれます。左上には小さく折り返した角があり、左で二枚が出会うところにはさらに小さな角が下がり、下には細い折りが見えます。図の左右でちがう形をそのまま残しました。ふちはどれも、図で測った点を通る直線か、一本の弧です。広い紙の右のふちは、図のピクセルで半径183と735の二本の弧、二枚が広い紙に重なる長いふちは半径342、二枚の間の折り目は199、上の一枚の横と上は595と200、折り返した角は55、下の細い折りは140です。折り目は、上になる紙のふちのすぐ外に、細い白い線で表します。文は、いちばん外の角（帯の角）が輪の内側の白にとどくまで大きくします。
+
+Measured: Frame 32, left page, row 1, column 3 from the right, in the frame's own pixels from the middle of the printed lines, x to the right and y up from the middle of the cell's ring (its inner line is 144.5 from the middle, its outer line 153.5). The corners: the upper left (-77, 110.5); the upper right (31, 130.5); the strip (73, 79.5), (106, 82), (137.8, -23.5) and back to the sheet near (112, -25); the sheet's right corner (121.5, -66.5); the foot (15, -137), the notch (-1.4, -121) and the lower leaf's foot (-9.5, -138); its left corners (-104, -81) and (-98, -46); the small corner (-106, -35) and (-93, -30); the upper leaf (-127, -41.5) and (-115.5, 67.5), and the turned corner's (-92, 78). The edges meet at (-47, 89), (3, 3) and (23, -69). Points read along each curved edge lie within 1.5 pixels of its arc, and within 2.3 for the fold between the leaves. The print's top edge bows up by about 2 pixels and the lower leaf's long edge wavers by as much; both are ruled straight here, and the strip's upper corner, a little blunt in the print, is sharp. The farthest corner is the strip's, 139.8 from the middle, where the cell's ring begins at 144.5: the cell's thin ring almost touches the letter. Here the ring is the package's medium ring with its white, so the letter is drawn at 0.54 of a unit to the pixel and reaches 75.7.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, first row, third column from the right: 丸にふみ (左頁、一段目、右から三列目「丸にふみ」); public domain (保護期間満了); read 2026-12-21.
+
+36 guides, 2 shapes, 66 steps.
+
 ## Crossed arrows · 違い矢 (`chigai-ya`)
 
 Two whole arrows crossed below their middles, each 50 degrees from upright, the feathered ends up; the one whose nock is at the upper right passes over, a narrow white each side of it. An arrow is a ruled shaft with a vane each side: the space between the shaft's white, an outer line and two slanting ends, crossed by two bands of three white lines. The arrow in front ends in a forked head, the black between two circles; the one behind in a leaf-shaped head, a circle drawn to a point by two circles that touch it, with a drop cut from it.
