@@ -1,7 +1,30 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import * as drawn from "./drawn/kikko-arrangements.ts";
+import { uneriKikkoBuild } from "./drawn/uneri-kikko.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest, fam } from "./util.ts";
+
+export const uneriKikko = defineCrest({
+  id: "uneri-kikko",
+  name: { en: "Winding tortoise shell", ja: "うねり亀甲" },
+  reading: "うねりきっこう",
+  romaji: "uneri kikkō",
+  frame: "ring-thin",
+  motifs: [{ motif: "tortoise-shell", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["うねりきつかう"],
+  construction: {
+    en: "Strike a circle above the centre and step the compass round it for a point-up hexagon. Strike a smaller circle about the same point for its round hole, and rule two upright lines to open the shell at its top corner. Build the same shell at each third turn. Each shell passes over the one before it and under the next, clockwise, at both places where they cross, and a narrow white line is left on the shell beneath.",
+    ja: "中心の上に円を描き、コンパスの開きを変えずに円周を六つに区切って、角が上を向く六角形を作ります。同じ点を中心に小さい円を描いて丸い穴にし、たての線を二本引いて上の角を開けます。同じ形を三分の一回転ずつ回して、三つ作ります。どの亀甲も、時計回りで一つ前の亀甲の上を通り、次の亀甲の下をくぐります。重なる二か所はどちらも同じ向きで、下になる亀甲に細い白いすき間を残します。",
+  },
+  note: {
+    en: "The print's three shells differ by a few pixels and stand a little right of the ring's centre. The drawing turns one shell by exact thirds about the centre of the thin ring.",
+    ja: "紋帳の三つの亀甲は少しずつ大きさが違い、輪の中心より少し右にあります。同じ形の亀甲を細輪の中心のまわりに三分の一回転ずつ回しました。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, fourth row, first column from the right: うねりきつかう", ja: "右頁、四段目、右から一列目「うねりきつかう」" }, read: "2026-12-21", measured: true },
+  measured: "Read from the cell, in print pixels. The ring is two lines about 305 across and 10.5 apart, a thirtieth of the diameter, which is the package's thin ring (6.4 units). Inside it stand three open bands, each a point-up hexagon outside and a circle inside: the hexagons are about 177, 163 and 179 wide across their upright sides and 190, 191 and 188 high, the round holes about 126 across, the hexagons' centres about 70, 73 and 75 apart, and each band is open about 26 wide at its outer corner (top, lower right, lower left). The weave is read at all six crossings from which band's outline runs through: the top band's lines are unbroken where it crosses the lower left band and stop where they meet the lower right band, the lower right band's run through the top band's and stop at the lower left's, and the lower left's run through the lower right's and stop at the top's. So each band lies over one neighbour and under the other at both of their crossings, and none alternates. Chosen (rule 16): one regular hexagon of radius 97 pixels (46 of the layout's units) with a hole of radius 63 (30), its centre 42 (20) from the crest's centre and open 13 (6) either side of its outer corner, turned by exact thirds about the ring's centre; the print's bands stand about 8 pixels right of that centre. Where a band passes under another the print's outlines meet; the drawing leaves a white line of 1.5 of the layout's units (2.1 of the page's, the width of the printed line) on the band beneath. The scale puts the corners at the mouths, the farthest points, at 86.1 units, the package's 3.5 of white inside the thin ring (rule 6); the print leaves about 11 pixels there (6.9 units), so the bands are about 4 percent larger in the ring than printed. The print has a speck at the middle of the weave and another in the lower right band; they are read as stray marks and are not drawn.",
+  build: uneriKikkoBuild,
+});
 
 export const mitsuKikkoKuzushi = defineCrest({
   id: "mitsu-kikko-kuzushi",
