@@ -4367,7 +4367,10 @@
       ]
     },
     "30-L-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "sangai-matsu"
+      ]
     },
     "30-L-3-3": {
       "status": "missing"
@@ -6913,8 +6916,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 977,
-      "missing": 254,
+      "drawn": 978,
+      "missing": 253,
       "held": 65
     },
     "frames": {
@@ -7070,8 +7073,8 @@
       },
       "30": {
         "cells": 32,
-        "drawn": 27,
-        "missing": 5,
+        "drawn": 28,
+        "missing": 4,
         "held": 0
       },
       "31": {
@@ -7468,8 +7471,8 @@
       },
       "30L": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 5,
+        "drawn": 12,
+        "missing": 4,
         "held": 0
       },
       "31R": {

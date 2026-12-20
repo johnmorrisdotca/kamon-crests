@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **三階松 (`sangai-matsu`).** Three pine crowns stacked on one trunk, without a ring, from the 1892 book’s 三がいまつ cell (frame 30). The book index read this cell as 二がいまつ (二階松); it is corrected to 三がいまつ (三階松). 1892年の紋帳の30コマの「三がいまつ」から、輪のない三階松を加えました。紋帳の索引ではこの図を「二がいまつ」（二階松）と読んでいましたが、「三がいまつ」（三階松）に直しました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09
