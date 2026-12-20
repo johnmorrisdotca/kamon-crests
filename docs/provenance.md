@@ -203,6 +203,18 @@ Compared with 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 32 guides, 1 shapes, 51 steps.
 
+## Stylized natural hemp leaf · 生の麻の葉崩し (`nama-no-asa-no-ha-kuzushi`)
+
+Six saw-toothed leaves stand round a small disc, a sixth of a turn apart. One leaf is ruled pointing up: its two edges leave its neighbours’ on the lines halfway between the leaves and run to the tip on the outer circle, each with three teeth. A tooth’s long edge runs out to its point, and a short edge cuts back under the point to a notch. A white vein runs up the middle of the leaf and stops short of the tip. White lines part each leaf from the next, and a white circle parts the leaves from the disc. The leaf is turned to the other five places.
+
+小さな丸のまわりに、のこぎりの歯のような縁の葉を六枚、6分の1回転ずつ回して置きます。上を向いた葉を一枚、定規で作図します。左右の縁は、となりの葉との間の線の上で分かれ、外の円の上の葉先まで進み、片側に三つずつ歯があります。歯の長い辺は外へ進んでとがり、短い辺は先の下へ切りこんで戻ります。葉の真ん中には白い筋を一本通し、葉先の手前で止めます。葉と葉の間は白い線で、葉と丸の間は白い円で分けます。この葉をほかの五か所へ回します。
+
+Measured: From the cell, with the leaf tips taken as 96 units from the centre (1.5625 pixels to a unit). The small circle is about 9 in radius at the middle of its line. The six leaves stand a sixth of a turn apart, and the lines between them run out to about 55. On the top leaf the tooth points stand about 27, 21 and 15 from the vein at 57, 69 and 82 from the centre, and each is cut back 6 to 8 across to a notch 2 to 4 nearer the centre. The print’s leaves differ, with two to five teeth a side; ours takes the top leaf’s right edge for every edge. Ours has tooth points at 27.5, 21 and 14.5 across and 57, 69.5 and 82 along, notches 7.5 in and 3 back, and the leaves part at 54. The print is in outline; ours fills the leaves and the disc, with white lines 2.4 wide where the print has lines inside the figure. The vein stops at 84 so that the tip is whole.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, right page, first row, first column from the right: 生のあさの葉くづし (右頁、一段目、右から一列目「生のあさの葉くづし」); public domain (保護期間満了); read 2026-12-21.
+
+106 guides, 7 shapes, 126 steps.
+
 ## Three-part hemp leaf · 三つ割り麻の葉 (`mitsuwari-asa-no-ha`)
 
 Three groups of pointed leaves surround a triangular opening.
