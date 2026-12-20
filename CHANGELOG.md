@@ -12,6 +12,10 @@ All notable changes to this project are written here. The format follows
 
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
+### Changed
+
+- **中輪に一つ板屋貝 (`chuwa-ni-hitotsu-itayagai`) and 板屋貝 (`itayagai`): the scallop redrawn from the cell.** The ribs are one fan under a wavy edge, parted by single white lines, where each rib used to be a separate round-ended finger. The ears are frilled, and the hinge is a round cup. 1892年の紋帳の7コマを測り直して、板屋貝を描き直しました。すじは一本ずつ離さず、波打つふちの下で白い線で分けました。耳のふちを波打たせ、ちょうつがいを丸いおわんにしました。
+
 ## [1.17.0] - 2026-12-09
 
 ### Added

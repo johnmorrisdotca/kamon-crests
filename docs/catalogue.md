@@ -470,10 +470,10 @@
 | 238 | `maru-ni-mitsu-hamaguri` | 丸に三つ蛤 | Three clams in a circle | kai | form | ring-thin | shell ×3 | 1828 |
 | 239 | `mitsu-kumiawase-itayagai` | 三つ組合せ板屋貝 | Three scallop shells joined together | kai | form | none | shell ×3 | 12449 |
 | 716 | `kabuto-gai` | 兜貝 | Helmet shell | kai | form | none | shell ×14 | 10906 |
-| 1150 | `itayagai` *variant* | 板屋貝 | Scallop shell | kai | count | none | shell ×1 | 2358 |
+| 1150 | `itayagai` *variant* | 板屋貝 | Scallop shell | kai | count | none | shell ×1 | 2916 |
 | 241 | `mukai-itayagai` | 向かい板屋貝 | Facing scallop shells | kai | count | none | shell ×2 | 9153 |
 | 240 | `yotsu-itayagai` | 四つ板屋貝 | Four scallop shells | kai | count | none | shell ×4 | 11829 |
-| 301 | `chuwa-ni-hitotsu-itayagai` | 中輪に一つ板屋貝 | One scallop in a medium ring | kai | frame | ring-medium | shell ×1 | 2131 |
+| 301 | `chuwa-ni-hitotsu-itayagai` | 中輪に一つ板屋貝 | One scallop in a medium ring | kai | frame | ring-medium | shell ×1 | 2994 |
 | 302 | `chuwa-ni-shiriawase-hamaguri` | 中輪に尻合わせ蛤 | Back-to-back clams in a medium ring | kai | arrangement | ring-medium | shell ×3 | 4595 |
 | 375 | `komonji-kame` | 古文字亀 | Turtle in an old character form | kame | base | ring-thin | turtle ×1 | 947 |
 | 771 | `kawari-kame-no-maru` | 変わり亀の丸 | Variant turtle circle | kame | form | none | turtle ×1 | 13853 |

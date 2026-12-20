@@ -1,7 +1,8 @@
 // Shells measured from frame 7 of the 1892 crest book, with the local y axis pointing up.
 import type { Builder } from "../../construct/builder.ts";
-import { arcTo, carve, circleThrough, DEG, disc, mirrored, onPage, rotated, seg, shortArc, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
-import type { Placing, Region, V } from "../../construct/compass.ts";
+import { RING_GAP, RING_WEIGHT } from "../../construct/builder.ts";
+import { arcTo, bowedArc, carve, circleThrough, DEG, disc, mirrored, onPage, reversed, reversedRun, rotated, seg, shortArc, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
+import type { Piece, Placing, Region, V } from "../../construct/compass.ts";
 
 const curve = (from: V, to: V, radius: number, hint: V) => shortArc(circleThrough(from, to, radius, hint), from, to);
 
@@ -165,30 +166,54 @@ export const mukaiItayagaiBuild = (c: Builder): void => {
   }
 };
 
-/** How the upright scallop's fan stands: its pitch, its corner rib's reach, its size against the rest and how far under the centre its ribs meet. */
-const [sector, cornerReach, fanSize, fanDrop] = [15, 97, 0.88, 24];
+/** The upright scallop's cell, in its own pixels: across from the fan's middle line, and down the cell. The ring's middle is 189 down. */
+const SHELL_MIDDLE = 189;
+const SHELL_TIP: V = [112.75, 153.25];
+const SHELL_EAR_TIP: V = [30.2, 284];
+/** The fan's corner tip, its farthest point from the ring's middle, meets the white inside the medium ring. */
+const SHELL_UNIT = (96 - RING_WEIGHT["ring-medium"] - RING_GAP) / Math.hypot(SHELL_TIP[0], SHELL_MIDDLE - SHELL_TIP[1]);
+const shellAt = ([x, y]: V): V => [x * SHELL_UNIT, (SHELL_MIDDLE - y) * SHELL_UNIT];
+const shellArc = (from: V, to: V, bow: number): Piece => bowedArc(shellAt(from), shellAt(to), bow * SHELL_UNIT);
+const whiteLine = (piece: Piece): Region => piece.t === "A" ? thickArc(piece.c, piece.r, 1.8, piece.a0, piece.a1) : thickSeg(piece.a, piece.b, 1.8);
+const bothSides = (regions: Region[]): Region[] => [...regions, ...regions.map((region) => region.map(mirrored))];
 
-/** The upright scallop has plain fan ribs and two grooved ears that hang below the fan on either side of its hinge. It is drawn at `k` of its size in the medium ring, with its own centre at `at`. */
+/**
+ * The upright scallop is one fan under a wavy edge, its eight ribs parted by seven white lines that run from the edge's
+ * hollows down to the hinge. Two frilled ears hang behind the fan, and a round cup closes the hinge. It is drawn at `k` of
+ * its size in the medium ring, with the ring's middle at `at`.
+ */
 const uprightScallop = (c: Builder, k: number, at: V): void => {
-  const reaches = [cornerReach, 94, 91, 89, 89, 91, 94, cornerReach];
-  const fan = reaches.map((reach, i) => scallopRib(reach, sector, 8).map((edge) => rotated(edge, -(i - 3.5) * sector * DEG)));
-  const top: V = [-33, -2];
-  const shoulder: V = [-41, -26];
-  const lower: V = [-35, -46];
-  const tip: V = [-20, -59];
-  const join: V = [-16, -30];
-  const ear = [curve(top, shoulder, 24, [-17, -19]), curve(shoulder, lower, 25, [-14, -37]), curve(lower, tip, 21, [-20, -43]), curve(tip, join, 39, [18, -54]), curve(join, top, 36, [-58, -6])];
-  const grooves = [rib([-36, -20], [-25, -7], 29, [-9, -30], 2), rib([-34, -32], [-23, -17], 31, [-8, -39], 2), rib([-30, -43], [-20, -26], 38, [-2, -51], 2)];
-  const panel = carve([ear], grooves);
-  c.fill("shell", toPath(panel, { k, at }));
-  c.fill("shell", toPath(panel, { k, at, mirror: true }));
-  c.fill("shell", toPath(fan, { k: fanSize * k, at: [at[0], at[1] - fanDrop * k] }));
+  const hollows: V[] = [[0, 104], [31.25, 109], [61.75, 118.75], [85, 134.75], SHELL_TIP];
+  const corner: V = [22.4, 239];
+  const edge = [6.5, 4.7, 2.7, 3.1].map((bow, i) => shellArc(hollows[i], hollows[i + 1], bow));
+  const flank = shellArc(SHELL_TIP, corner, -16.95);
+  const foot = shellArc(corner, [-corner[0], corner[1]], -3);
+  const side = [...edge, flank];
+  const fan: Region = [...side, foot, ...reversedRun(side.map(mirrored))];
 
-  const left: V = [-12, -31];
-  const right: V = [12, -31];
-  const foot: V = [0, -54];
-  const knob = [seg(left, right), curve(right, foot, 22, [-9, -32]), curve(foot, left, 22, [9, -32])];
-  c.fill("shell", toPath([knob], { k, at }));
+  const notch: V = [50.9, 205.5];
+  const step: V = [58.2, 229];
+  const ear: Region = [
+    shellArc([45, 193], notch, 2),
+    shellArc(notch, step, 3),
+    seg(shellAt(step), shellAt([63.4, 231.5])),
+    shellArc([63.4, 231.5], [56.9, 252], 3),
+    shellArc([56.9, 252], SHELL_EAR_TIP, 2.9),
+    shellArc(SHELL_EAR_TIP, [25.5, 222], -5.6),
+    seg(shellAt([25.5, 222]), shellAt([36, 200])),
+    seg(shellAt([36, 200]), shellAt([45, 193])),
+  ];
+  const cupSide = shellArc(corner, [15.4, 264], 2.5);
+  const cup: Region = [reversed(foot), cupSide, shellArc([15.4, 264], [-15.4, 264], 7), reversed(mirrored(cupSide))];
+
+  const ribs = [shellArc([31.8, 106.5], [4.2, 237], -4.85), shellArc([63.9, 117.4], [8.7, 237], -9.55), shellArc([86.75, 132.95], [16.5, 237], -11.5)].map(whiteLine);
+  const grooves = [shellArc([42, 201.8], [51.3, 205.7], 0), shellArc([38.3, 207.3], [58.6, 229.2], 1.4), shellArc([33.4, 215.7], [48.9, 243], 3.9), shellArc([29.7, 223.1], [42.4, 253], 3.7)].map(whiteLine);
+  const behind = flank.t === "A" ? [thickArc(flank.c, flank.r - 0.9, 1.8, flank.a0, flank.a1)] : [];
+  const hinge = whiteLine(shellArc([24.5, 239.6], [-24.5, 239.6], -3.2));
+  const middle = thickSeg(shellAt([0, 100]), shellAt([0, 237]), 1.8);
+
+  const shell = carve([fan, ...bothSides([ear]), cup], [...bothSides([...ribs, ...grooves, ...behind]), hinge, middle]);
+  c.fill("shell", toPath(shell, { k, at }));
 };
 
 export const chuwaNiHitotsuItayagaiBuild = (c: Builder): void => {
@@ -198,16 +223,15 @@ export const chuwaNiHitotsuItayagaiBuild = (c: Builder): void => {
 };
 
 /**
- * The upright scallop of the medium-ring crest with no ring. The point 8.5 over the scallop's own centre stands on the page's
- * centre, and the scallop is enlarged until the round ends of its two corner ribs touch the outer circle.
+ * The upright scallop of the medium-ring crest with no ring. The fan's two corner tips and the ears' two lower tips stand on
+ * the outer circle: the scallop is enlarged, and set lower, until the circle through the four of them is the outer circle.
  */
 export const itayagaiBuild = (c: Builder): void => {
   c.precision(3);
-  const lift = 8.5;
-  const half = sector * DEG / 2;
-  const mid = (cornerReach + 0.9) / (1 + Math.sin(half));
-  const end = { c: polar(fanSize * mid, 3.5 * sector), r: fanSize * (mid * Math.sin(half) - 0.9) };
-  const k = 96 / (Math.hypot(end.c[0], end.c[1] - fanDrop - lift) + end.r);
+  const tip = shellAt(SHELL_TIP);
+  const earTip = shellAt(SHELL_EAR_TIP);
+  const lift = (tip[0] ** 2 + tip[1] ** 2 - earTip[0] ** 2 - earTip[1] ** 2) / (2 * (tip[1] - earTip[1]));
+  const k = 96 / Math.hypot(tip[0], tip[1] - lift);
   c.guideCircle([100, 100], 96);
   uprightScallop(c, k, [0, -lift * k]);
 };
