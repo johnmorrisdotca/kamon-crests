@@ -150,6 +150,10 @@ All notable changes to this project are written here. The format follows
 
 - **雨雲 (`ama-gumo`) redrawn with full clouds.** Everything inside the outline of the 1892 book’s 雨くも cell (frame 27) is now ink, with the book’s lines as the white lines in it, and the empty middle is gone. The book draws no line between the two clouds in the middle, so there they are one mass. 1892年の紋帳の27コマの「雨くも」から、雨雲を描き直しました。外側の線の中をすべて墨にして、まん中の空きをなくしました。本はまん中に雲を分ける線を描いていないので、そこでは二つの雲がつながっています。
 
+### Changed
+
+- **中輪に一つ板屋貝 (`chuwa-ni-hitotsu-itayagai`) and 板屋貝 (`itayagai`): the scallop redrawn from the cell.** The ribs are one fan under a wavy edge, parted by single white lines, where each rib used to be a separate round-ended finger. The ears are frilled, and the hinge is a round cup. 1892年の紋帳の7コマを測り直して、板屋貝を描き直しました。すじは一本ずつ離さず、波打つふちの下で白い線で分けました。耳のふちを波打たせ、ちょうつがいを丸いおわんにしました。
+
 ## [1.17.0] - 2026-12-09
 
 ### Added
