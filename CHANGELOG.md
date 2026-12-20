@@ -10,6 +10,10 @@ All notable changes to this project are written here. The format follows
 
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
+### Changed
+
+- **富士の山 (`fuji-no-yama`) is redrawn from its cell in frame 29** of the 1892 crest book, as the line drawing the book prints: a round middle peak between two shoulders, three wisps of mist with rolled hooks, and the open two-lobed curl at the foot. It was a solid silhouette.
+
 ## [1.17.0] - 2026-12-09
 
 ### Added
