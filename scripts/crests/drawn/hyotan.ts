@@ -1,8 +1,8 @@
 // Bottle-gourd arrangements from frame 44 right of the 1892 crest book.
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
-import { circleThrough, mirrored, reversedRun, seg, shortArc, toPath } from "../../construct/compass.ts";
-import type { Region, V } from "../../construct/compass.ts";
+import { arcTo, circleCircle, circleThrough, mirrored, nearest, reversedRun, seg, shortArc, tangentCircle, toPath, touch } from "../../construct/compass.ts";
+import type { Circle, Region, V } from "../../construct/compass.ts";
 
 const gourdArc = (from: V, to: V, radius: number, hint: V): Region[number] =>
   shortArc(circleThrough(from, to, radius, hint), from, to);
@@ -52,6 +52,43 @@ export const maruNiHyotanBuild = (c: Builder, reach: number): void => {
   const outline = [seg([-stem[0], stem[1]], stem), ...side, ...reversedRun(side.map(mirrored))];
   c.guideLine([100, 11], [100, 189]);
   c.fill("bottle-gourd", toPath([outline], { k: reach / 100 }));
+};
+
+/**
+ * The single upright bottle gourd with no ring, as the cell of 丸にひようたん draws it: a neck with upright sides, a small bulb, a long
+ * waist and a large bulb. The neck's top and the foot are arcs of the outer circle, as they are arcs of the ring's inner edge in
+ * the cell. Each bulb is a circle on the upright axis, and is fuller towards the waist: there its side is a wider circle that
+ * touches the bulb at its widest. Each side of the waist is one circle that touches both of those, and a small circle that touches
+ * the neck's side and the small bulb rounds each shoulder.
+ */
+export const hyotanBuild = (c: Builder): void => {
+  c.precision(3);
+  const outer: Circle = { c: [0, 0], r: 96 };
+  const upper: Circle = { c: [0, 45], r: 30 };
+  const lower: Circle = { c: [0, -58], r: 45 };
+  const upperFlank: Circle = { c: [upper.r - 40, upper.c[1]], r: 40 };
+  const lowerFlank: Circle = { c: [lower.r - 60, lower.c[1]], r: 60 };
+  const neck = 8;
+  const round = 8;
+  const waist = tangentCircle(upperFlank, 1, lowerFlank, 1, 40, [60, 7]);
+  const shoulder: Circle = { c: [neck + round, upper.c[1] + Math.sqrt((upper.r + round) ** 2 - (neck + round) ** 2)], r: round };
+  const top: V = [neck, Math.sqrt(outer.r ** 2 - neck ** 2)];
+  const neckFoot: V = [neck, shoulder.c[1]];
+  const upperWide: V = [upper.r, upper.c[1]];
+  const lowerWide: V = [lower.r, lower.c[1]];
+  const foot = nearest(circleCircle(outer.c, outer.r, lower.c, lower.r), [30, -91]);
+  const side = [
+    seg(top, neckFoot),
+    arcTo(shoulder, neckFoot, touch(shoulder, upper), true),
+    arcTo(upper, touch(upper, shoulder), upperWide, false),
+    arcTo(upperFlank, upperWide, touch(upperFlank, waist), false),
+    arcTo(waist, touch(waist, upperFlank), touch(waist, lowerFlank), true),
+    arcTo(lowerFlank, touch(lowerFlank, waist), lowerWide, false),
+    arcTo(lower, lowerWide, foot, false),
+  ];
+  const outline = [arcTo(outer, [-top[0], top[1]], top, false), ...side, arcTo(outer, foot, [-foot[0], foot[1]], false), ...reversedRun(side.map(mirrored))];
+  c.guideCircle(C0, 96);
+  c.fill("bottle-gourd", toPath([outline], { k: 1 }));
 };
 
 /** A wider open arrangement of three inward-pointing bottle gourds. */
