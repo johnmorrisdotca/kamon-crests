@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **打ち締め環抜き (`uchishime-kannuki`).** A square nail puller with a level bar driven through its hole, from frame 27 of the 1892 crest book. 1892年の紋帳の27コマから、角で立てた釘抜の穴に横向きの棒を通した紋を描きました。
+
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09

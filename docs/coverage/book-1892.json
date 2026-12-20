@@ -687,7 +687,7 @@
   {"frame": 26, "page": "L", "row": 4, "col": 2, "label": "かげのくつワ", "name": "陰の轡", "reading": "かげのくつわ", "family": "轡", "labelConfidence": "sure", "ourId": "kage-no-kutsuwa"},
   {"frame": 26, "page": "L", "row": 4, "col": 3, "label": "くつわびし", "name": "轡菱", "reading": "くつわびし", "family": "轡", "labelConfidence": "sure", "ourId": "kutsuwa-bishi"},
   {"frame": 26, "page": "L", "row": 4, "col": 4, "label": "糸にかさね釘抜", "name": "糸輪に重ね釘抜き", "reading": "いとわにかさねくぎぬき", "family": "釘抜", "labelConfidence": "sure", "ourId": "itowa-ni-kasane-kuginuki"},
-  {"frame": 27, "page": "R", "row": 1, "col": 1, "label": "打メくワん抜", "name": "打ち締め環抜き", "reading": "うちしめかんぬき", "family": "釘抜", "labelConfidence": "likely", "ourId": null},
+  {"frame": 27, "page": "R", "row": 1, "col": 1, "label": "打メくワん抜", "name": "打ち締め環抜き", "reading": "うちしめかんぬき", "family": "釘抜", "labelConfidence": "likely", "ourId": "uchishime-kannuki"},
   {"frame": 27, "page": "R", "row": 1, "col": 2, "label": "釘抜くづし", "name": "釘抜崩し", "reading": "くぎぬきくずし", "family": "釘抜", "labelConfidence": "sure", "ourId": "kuginuki-kuzushi"},
   {"frame": 27, "page": "R", "row": 1, "col": 3, "label": "三ッワリ源氏車", "name": "三つ割り源氏車", "reading": "みつわりげんじぐるま", "family": "源氏車", "labelConfidence": "sure", "ourId": "mitsu-wari-genji-guruma"},
   {"frame": 27, "page": "R", "row": 1, "col": 4, "label": "一ッくも", "name": "一つ雲", "reading": "ひとつくも", "family": "雲", "labelConfidence": "sure", "ourId": null},
