@@ -165,12 +165,12 @@ export const mukaiItayagaiBuild = (c: Builder): void => {
   }
 };
 
-/** The upright scallop has plain fan ribs and two grooved ears that hang below the fan on either side of its hinge. */
-export const chuwaNiHitotsuItayagaiBuild = (c: Builder): void => {
-  c.precision(3);
-  c.ring("ring-medium");
-  const sector = 15;
-  const reaches = [97, 94, 91, 89, 89, 91, 94, 97];
+/** How the upright scallop's fan stands: its pitch, its corner rib's reach, its size against the rest and how far under the centre its ribs meet. */
+const [sector, cornerReach, fanSize, fanDrop] = [15, 97, 0.88, 24];
+
+/** The upright scallop has plain fan ribs and two grooved ears that hang below the fan on either side of its hinge. It is drawn at `k` of its size in the medium ring, with its own centre at `at`. */
+const uprightScallop = (c: Builder, k: number, at: V): void => {
+  const reaches = [cornerReach, 94, 91, 89, 89, 91, 94, cornerReach];
   const fan = reaches.map((reach, i) => scallopRib(reach, sector, 8).map((edge) => rotated(edge, -(i - 3.5) * sector * DEG)));
   const top: V = [-33, -2];
   const shoulder: V = [-41, -26];
@@ -180,15 +180,36 @@ export const chuwaNiHitotsuItayagaiBuild = (c: Builder): void => {
   const ear = [curve(top, shoulder, 24, [-17, -19]), curve(shoulder, lower, 25, [-14, -37]), curve(lower, tip, 21, [-20, -43]), curve(tip, join, 39, [18, -54]), curve(join, top, 36, [-58, -6])];
   const grooves = [rib([-36, -20], [-25, -7], 29, [-9, -30], 2), rib([-34, -32], [-23, -17], 31, [-8, -39], 2), rib([-30, -43], [-20, -26], 38, [-2, -51], 2)];
   const panel = carve([ear], grooves);
-  c.fill("shell", toPath(panel, { k: 1 }));
-  c.fill("shell", toPath(panel, { k: 1, mirror: true }));
-  c.fill("shell", toPath(fan, { k: 0.88, at: [0, -24] }));
+  c.fill("shell", toPath(panel, { k, at }));
+  c.fill("shell", toPath(panel, { k, at, mirror: true }));
+  c.fill("shell", toPath(fan, { k: fanSize * k, at: [at[0], at[1] - fanDrop * k] }));
 
   const left: V = [-12, -31];
   const right: V = [12, -31];
   const foot: V = [0, -54];
   const knob = [seg(left, right), curve(right, foot, 22, [-9, -32]), curve(foot, left, 22, [9, -32])];
-  c.fill("shell", toPath([knob], { k: 1 }));
+  c.fill("shell", toPath([knob], { k, at }));
+};
+
+export const chuwaNiHitotsuItayagaiBuild = (c: Builder): void => {
+  c.precision(3);
+  c.ring("ring-medium");
+  uprightScallop(c, 1, [0, 0]);
+};
+
+/**
+ * The upright scallop of the medium-ring crest with no ring. The point 8.5 over the scallop's own centre stands on the page's
+ * centre, and the scallop is enlarged until the round ends of its two corner ribs touch the outer circle.
+ */
+export const itayagaiBuild = (c: Builder): void => {
+  c.precision(3);
+  const lift = 8.5;
+  const half = sector * DEG / 2;
+  const mid = (cornerReach + 0.9) / (1 + Math.sin(half));
+  const end = { c: polar(fanSize * mid, 3.5 * sector), r: fanSize * (mid * Math.sin(half) - 0.9) };
+  const k = 96 / (Math.hypot(end.c[0], end.c[1] - fanDrop - lift) + end.r);
+  c.guideCircle([100, 100], 96);
+  uprightScallop(c, k, [0, -lift * k]);
 };
 
 /** A valve facing out. The straight run at the lip is broken by a short curved notch on either side of the hinge. */

@@ -1127,4 +1127,5 @@ export const NUMBERS: Record<string, number> = {
   "uesugi-zasa": 1159,
   "kuwagata": 1160,
   "futatsu-kugishime-kannuki": 1161,
+  "itayagai": 1162,
 };

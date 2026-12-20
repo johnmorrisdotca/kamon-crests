@@ -19,6 +19,7 @@ All notable changes to this project are written here. The format follows
 - **鉞 (`masakari`).** One battle axe, one of the two of the 1892 book’s 細二本まさかり cell (frame 30), without the ring: a variant, since the book has no cell for an axe alone. 1892年の紋帳の30コマ「細二本まさかり」の鉞一本を、輪なしで描きました。紋帳にこの紋そのものの図はないので、「紋帳にない紋」です。
 - **鍬形 (`kuwagata`).** One helmet horn with its circle, the horn of the 1892 book’s 三ッ違ひくはがた cell (frame 28), alone and upright: a variant, since the book has no cell for a single horn. 1892年の紋帳の28コマ「三ッ違ひくはがた」の鍬形一つを、まっすぐ立てて描きました。紋帳にこの紋そのものの図はないので、「紋帳にない紋」です。
 - **二つ釘締め環抜き (`futatsu-kugishime-kannuki`).** Two linked square nail pullers with a level bar driven through both holes, from frame 27 of the 1892 crest book. 1892年の紋帳の27コマから、鎖の輪のように組んだ二つの釘抜の穴に横向きの棒を通した紋を描きました。
+- **板屋貝 (`itayagai`).** The single scallop with no ring, a variant: the 1892 crest book prints it only in a ring (frame 7), and this is that scallop without the ring. 1892年の紋帳に図のない「板屋貝」を、7コマの「中ワニ一ッいたや貝」の板屋貝を輪なしで描いた「紋帳にない紋」として加えました。
 
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 - **上杉笹 (`uesugi-zasa`).** Two sparrows meet beak to beak over nine bamboo-grass leaves inside a ring and a fine inner ring, from the 1892 book’s 上杉ささ cell (frame 38). 1892年の紋帳の38コマの「上杉ささ」から、輪と細い内側の輪の中で九枚の笹の葉の上に二羽の雀が向かい合う上杉笹を加えました。
