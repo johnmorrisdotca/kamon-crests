@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **山文字 (`yama-moji`), a variant.** The character of 細輪に山の字 (frame 29, 細ワニ山の字) without the ring, 1.14 times as large; the book has no cell for it. 1892年の紋帳に図のない変わり形です。29コマの「細ワニ山の字」の字を、輪なしで1.14倍にしました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09

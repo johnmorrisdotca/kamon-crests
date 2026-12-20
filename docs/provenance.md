@@ -13804,6 +13804,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 16 guides, 2 shapes, 31 steps.
 
+## Character mountain · 山文字 (`yama-moji`)
+
+The centre point of 山 rises above two curved shoulders. Below the three points, two broad arcs form a bowl with a rounded opening.
+
+「山」の中央の先が二つの丸い肩より高く立ちます。三つの先の下は大きな弧で丸く囲み、内側に丸い空きを残します。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, right page, third row, second column from the right: 細ワニ山の字, without its ring (右頁、三段目、右から二列目「細ワニ山の字」の輪を除いたもの); public domain (保護期間満了); read 2026-12-21.
+
+Variant: No cell of its own in the 1892 crest book: the book prints the single character 山 in a thin ring, 細ワニ山の字 (frame 29, right page, third row, second column from the right), the package's hosowa-ni-yama-no-ji, and in a lozenge (山の字ひし), but not alone. This is that ringed cell's character without the ring, unchanged but for its size: 1.14 times as large about the centre, so the tips of the two shoulders, the farthest points, are 95 of the page's 96 from the centre. (1892年の紋帳に、この紋そのものの図はありません。紋帳の「山」の一字は、細い輪に入った「細ワニ山の字」（29コマ、右頁、三段目、右から二列目。このパッケージの「細輪に山の字」）と、菱に入った「山の字ひし」だけで、字だけの図はありません。この紋は、その輪に入った図の字を輪なしで描いたものです。変えたのは大きさだけで、中心のまわりに1.14倍にしています。いちばん外にある左右の肩の先は、頁の96に対して中心から95のところです。)
+
+15 guides, 1 shapes, 27 steps.
+
 ## Mountain character lozenge · 山の字菱 (`yama-no-ji-bishi`)
 
 Rule a lozenge 96 to each side and 77 up and down. Cut two circles of 19.2 across the radius, centred 32 either side of the middle and 23.4 above it, and bite each with a circle of 41.2 centred 13.2 to the middle side and 28.8 below the middle. Cut a flat triangle below them, its top an arc and its point 39 below the middle.

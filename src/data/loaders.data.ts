@@ -1114,6 +1114,7 @@ export const LOADERS: Record<string, () => Promise<{ default: string }>> = {
   "maru-ni-i-no-ji": () => import("../crests/maru-ni-i-no-ji.js"),
   "maru-ni-hon-no-ji": () => import("../crests/maru-ni-hon-no-ji.js"),
   "hosowa-ni-yama-no-ji": () => import("../crests/hosowa-ni-yama-no-ji.js"),
+  "yama-moji": () => import("../crests/yama-moji.js"),
   "yama-no-ji-bishi": () => import("../crests/yama-no-ji-bishi.js"),
   "atamaawase-korin-mitsu-yama-no-ji": () => import("../crests/atamaawase-korin-mitsu-yama-no-ji.js"),
 };
@@ -2231,6 +2232,7 @@ export const STEP_LOADERS: Record<string, () => Promise<{ default: Construction;
   "maru-ni-i-no-ji": () => import("../steps/maru-ni-i-no-ji.js"),
   "maru-ni-hon-no-ji": () => import("../steps/maru-ni-hon-no-ji.js"),
   "hosowa-ni-yama-no-ji": () => import("../steps/hosowa-ni-yama-no-ji.js"),
+  "yama-moji": () => import("../steps/yama-moji.js"),
   "yama-no-ji-bishi": () => import("../steps/yama-no-ji-bishi.js"),
   "atamaawase-korin-mitsu-yama-no-ji": () => import("../steps/atamaawase-korin-mitsu-yama-no-ji.js"),
 };
