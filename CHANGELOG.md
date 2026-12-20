@@ -40,6 +40,10 @@ All notable changes to this project are written here. The format follows
 
 - **茄子切り (`nasu-kiri`) has its upper sprig redrawn from its cell in frame 24** of the 1892 crest book: the side buds are closed round buds parted from their base by a white zigzag, and every tendril is a thread-weight spiral, with each side fruit's stalk forking into two spirals under one arch. The buds were small commas and the tendrils sat off the cell's.
 
+### Changed
+
+- **浪に燕 (`nami-ni-tsubame`) is redrawn from its cell** in frame 23 of the 1892 crest book as the print has it: swallows and waves in line, where they had been solid black shapes. 1892年の紋帳の23コマに合わせて、黒く塗っていた浪に燕を、線で描く形に描き直しました。
+
 ## [1.17.0] - 2026-12-09
 
 ### Added

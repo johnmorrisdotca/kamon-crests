@@ -948,7 +948,7 @@ Crests are measured only from the 1892 crest book, cell by cell as listed here. 
 
 伊勢海老 (`ise-ebi`) was vectorised from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, third row, first column from the right, 伊勢えび), read on 2026-12-21. 1892年の紋帳43コマ（右頁、三段目、右から一列目「伊勢えび」）を2026年12月21日に読み、図の線を描き起こしました。
 
-浪に燕 (`nami-ni-tsubame`) was measured from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (left page, first row, third column from the right, 浪につばめ), read on 2026-12-09. 1892年の紋帳23コマ（左頁、一段目、右から三列目「浪につばめ」）を2026年12月9日に読み、寸法を測りました。
+浪に燕 (`nami-ni-tsubame`) was vectorised from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (left page, first row, third column from the right, 浪につばめ), read on 2026-12-21. 1892年の紋帳23コマ（左頁、一段目、右から三列目「浪につばめ」）を2026年12月21日に読み、図の線を描き起こしました。
 軍配団扇 (`gunbai-uchiwa`) was measured from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (right page, fourth row, first column from the right, ぐんばいうちは), read on 2026-12-09. 1892年の紋帳26コマ（右頁、四段目、右から一列目）を2026年12月9日に読み、寸法を測りました。
 
 槍違い打ち締め (`yari-chigai-uchishime`) was measured from [frame 27 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/27) (right page, fourth row, first column from the right, やりちがひ打メ), read on 2026-12-09. 1892年の紋帳27コマ（右頁、四段目、右から一列目）を2026年12月9日に読み、寸法を測りました。
@@ -1319,7 +1319,7 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 
 伊勢海老 (`ise-ebi`) was vectorised from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, third row, first column from the right, 伊勢えび), read on 2026-12-21. 1892年の紋帳43コマ（右頁、三段目、右から一列目「伊勢えび」）を2026年12月21日に読み、図の線を描き起こしました。
 
-波に燕 (`nami-ni-tsubame`) was measured from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (left page, first row, third column from the right, 浪につばめ), read on 2026-12-09. 1892年の紋帳23コマ（左頁、一段目、右から三列目「浪につばめ」）を2026年12月9日に読み、寸法を測りました。
+波に燕 (`nami-ni-tsubame`) was vectorised from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (left page, first row, third column from the right, 浪につばめ), read on 2026-12-21. 1892年の紋帳23コマ（左頁、一段目、右から三列目「浪につばめ」）を2026年12月21日に読み、図の線を描き起こしました。
 
 二羽鵯 (`niwa-hiyodori`) was measured from [frame 44 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/44) (right page, fourth row, fourth column from the right, 二ひきひよとり), read on 2026-12-09. 1892年の紋帳44コマ（右頁、四段目、右から四列目「二ひきひよとり」）を2026年12月9日に読み、寸法を測りました。
 

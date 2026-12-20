@@ -149,7 +149,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `fusen-cho-bishi` | 11198 | many fine details |
 | `joge-no-musubicho` | 13612 | many fine details |
 | `mitsu-hana-cho` | 8771 | many fine details |
-| `nami-ni-tsubame` | 10471 | many fine details |
+| `nami-ni-tsubame` | 18376 | many fine details |
 | `tsuru-no-maru` | 18228 | many fine details |
 | `tobi-zuru` | 14511 | many fine details |
 | `niwa-hiyodori` | 7060 | many fine details |

@@ -6612,17 +6612,17 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Swallows in waves · 浪に燕 (`nami-ni-tsubame`)
 
-Frame 23 gives the upper birds separate eyes and beaks and the lower bird an upright wing. A fifth drop has a tail, and a short foam curl lies beside the upright wing.
+The printed lines of frame 23 are the ink: waves in line curl round three swallows. The two at the upper right overlap, each with its own eye, and the one below raises a wing. Five ring droplets lie between the curls; the fifth touches a line of the upper swallows.
 
-23コマの上の二羽は目とくちばしを描き分け、下の一羽は翼を立てています。五つ目のしぶきには尾があり、立った翼の脇に小さな波が巻きます。
+23コマの図の線をそのまま墨にしました。波の線が三羽の燕を囲みます。右上の二羽は重なり、それぞれに目があります。下の一羽は翼を立てています。波の間に輪のしぶきが五つあり、五つ目は上の燕の線に触れています。
 
 Note: Two swallows overlap above the third. Five droplets lie between the curls. (上の二羽が重なり、下に一羽が飛びます。波の間には五つのしぶきがあります。)
 
-Measured: Frame 23, in crop pixels. The upper eyes lie near (239, 98) and (281, 111). The rear bird opens its beak at x = 308. The fifth drop is centred at (163, 88); its tail ends at y = 103. Foam cuts are 4 pixels wide. The scale is 0.597 page units per pixel; bird overlaps leave 1.8–2.1 units of clearance.
+Measured: Frame 23, in crop pixels. The drawing sits in a circle 323 pixels across, set to 192 units (0.594 units per pixel). Adopted: the printed lines as vectorised, each line's width evened along its length and kept at 1.2 units or more, with isolated flecks removed. The round dot in the wave head at the upper left, as large as the lower swallow's eye, and the smaller one at the far left are kept as printed. The swallows' lines and the waves' lines are separate shapes that overlap by 1.5 pixels where they meet. Counted as swallow: the three heads with their eyes, the wings, the feather strokes, the two pointed shapes left of the lower bird's raised wing and the pair of long lines below its head. Counted as wave: everything else, the five rings and the rounded lobe beside the raised wing included.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, left page, first row, third column from the right, indexed as 浪につばめ (左頁、一段目、右から三列目（目録では「浪につばめ」）); public domain (保護期間満了); read 2026-12-09.
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, left page, first row, third column from the right, indexed as 浪につばめ (左頁、一段目、右から三列目（目録では「浪につばめ」）); public domain (保護期間満了); read 2026-12-21.
 
-260 guides, 12 shapes, 516 steps.
+1 guides, 3 shapes, 10 steps.
 
 ## Crane in a circle · 鶴の丸 (`tsuru-no-maru`)
 
