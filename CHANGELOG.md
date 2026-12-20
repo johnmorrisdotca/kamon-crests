@@ -78,6 +78,8 @@ All notable changes to this project are written here. The format follows
 
 - **花橘 (`hana-tachibana`).** Budding sprays over a tachibana fruit from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、橘の実とつぼみの枝を描きました。
 
+- **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
+
 ## [1.17.0] - 2026-12-09
 
 ### Added

@@ -7018,9 +7018,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1011,
+      "drawn": 1012,
       "missing": 228,
-      "held": 57
+      "held": 56
     },
     "frames": {
       "5": {
