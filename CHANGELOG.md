@@ -142,6 +142,10 @@ All notable changes to this project are written here. The format follows
 
 - **りょうの木瓜 (`ryo-no-mokko`) is redrawn from frame 14** of the 1892 crest book. Each cap is now three round lobes with the middle one farthest out, each tongue a round-ended leaf with straight sides to the centre, and the heart is three round lobes, one between each pair of tongues. 1892年の紋帳の14コマから描き直しました。ふくらみは丸を三つ合わせた形にし、舌形は先を丸く、両わきをまっすぐにして、中心は、舌形の間に一つずつ丸を置いた三つ丸の形にしました。
 
+### Changed
+
+- **雨雲 (`ama-gumo`) redrawn with full clouds.** Everything inside the outline of the 1892 book’s 雨くも cell (frame 27) is now ink, with the book’s lines as the white lines in it, and the empty middle is gone. The book draws no line between the two clouds in the middle, so there they are one mass. 1892年の紋帳の27コマの「雨くも」から、雨雲を描き直しました。外側の線の中をすべて墨にして、まん中の空きをなくしました。本はまん中に雲を分ける線を描いていないので、そこでは二つの雲がつながっています。
+
 ## [1.17.0] - 2026-12-09
 
 ### Added
