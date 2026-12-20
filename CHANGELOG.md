@@ -103,6 +103,7 @@ All notable changes to this project are written here. The format follows
 - **丸に一の字 (`maru-ni-ichi-no-ji`), a variant.** The brushed 一 of 長門三つ星一の字 (frame 9, 長門三ッ星一の字) alone in the package's medium ring; the book has no cell for it. 1892年の紋帳に図のない変わり形です。9コマの「長門三ッ星一の字」の一の字だけを、標準の中輪に入れました。
 - **細麻の葉 (`hoso-asa-no-ha`).** The hemp leaf with slender points, its notches two fifths of the way out, from the 細あさの葉 cell (frame 35) of the 1892 crest book. 1892年の紋帳の35コマの「細あさの葉」から、切れ込みの深い、先の細い麻の葉を描きました。
 - **丸に文 (`maru-ni-fumi`).** A folded letter in a ring, from frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、折りたたんだ文を輪に入れた紋を描きました。
+- **四つ粟 (`yotsu-awa`).** An upright body with a point above and below and a long round head set into it on each side, every curve a circle that touches the next, from the 四ッあわ cell (frame 35, first row) of the 1892 crest book. 1892年の紋帳の35コマ一段目の「四ッあわ」から、上下のとがった胴に、左右から長い丸い頭が入りこむ紋を描きました。
 
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 - **上杉笹 (`uesugi-zasa`).** Two sparrows meet beak to beak over nine bamboo-grass leaves inside a ring and a fine inner ring, from the 1892 book’s 上杉ささ cell (frame 38). 1892年の紋帳の38コマの「上杉ささ」から、輪と細い内側の輪の中で九枚の笹の葉の上に二羽の雀が向かい合う上杉笹を加えました。

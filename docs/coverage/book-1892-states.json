@@ -5133,7 +5133,10 @@
       "status": "missing"
     },
     "35-R-1-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "yotsu-awa"
+      ]
     },
     "35-R-2-1": {
       "status": "drawn",
@@ -7056,8 +7059,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1022,
-      "missing": 218,
+      "drawn": 1023,
+      "missing": 217,
       "held": 56
     },
     "frames": {
@@ -7243,8 +7246,8 @@
       },
       "35": {
         "cells": 32,
-        "drawn": 21,
-        "missing": 9,
+        "drawn": 22,
+        "missing": 8,
         "held": 2
       },
       "36": {
@@ -7665,8 +7668,8 @@
       },
       "35R": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 6,
+        "drawn": 11,
+        "missing": 5,
         "held": 0
       },
       "35L": {
