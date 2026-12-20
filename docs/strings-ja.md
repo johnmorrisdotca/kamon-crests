@@ -4424,8 +4424,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `komochi-mitsu-domoe` note | 上の一対から大小の巴を作ります。組を120度ずつ離し、その中の小さな白を残します。 | Build the large and small comma from the upper pair. Set the three pairs 120° apart and keep the small gaps within them. |
 | `komochi-mitsu-domoe` source, place | 右頁、二段目、右から三列目「子持三ッともゑ」 | right page, second row, third column from the right: 子持三ッともゑ |
 | `kumi-tomoe` name | 組み巴 (くみともえ) | Interlaced tomoe |
-| `kumi-tomoe` construction | 三本の細い輪が、巻いた三つの頭の外側で組み合います。輪の先は次の帯の下を通り、頭の間に小さなあきができます。 | Three narrow rings weave around three curled heads. The ends of the rings pass under the next band and the heads enclose a small central opening. |
-| `kumi-tomoe` note | 一つの輪と頭を120度ずつ回します。白い切れ目は上を通る輪や頭に沿います。 | Turn a single band and head by equal thirds. The white cuts follow the overlying ring or head. |
+| `kumi-tomoe` construction | 一つの巴を輪の形に巻きます。外側は、尾の先から丸い頭まで一つの円で、頭はその円に内側から接します。帯は尾の先から頭へ向かって、だんだん太くなります。この巴を三つ、三分の一回転ずつ回して組み合わせます。重なるところでは、どの巴も次の巴の上を通り、三つの頭の間に小さなあきができます。 | Each tomoe is curled into a ring. Its outer edge is one circle, from the tip of the tail round to the round head, which touches that circle from inside, and its band widens all the way from the tip to the head. Three of them, a third of a turn apart, are linked through one another. Wherever two meet, each passes over the next one round, and the heads enclose a small opening in the middle. |
+| `kumi-tomoe` note | 一つの巴を120度ずつ回します。白い切れ目は、上を通る巴のふちに沿います。 | Turn a single tomoe by equal thirds. The white cuts follow the edge of the tomoe that passes over. |
 | `kumi-tomoe` source, place | 右頁、四段目、右から三列目「組ともゑ」 | right page, fourth row, third column from the right: 組ともゑ |
 | `suji-iri-mitsu-domoe` name | 筋入り三つ巴 (すじいりみつどもえ) | Three ribbed tomoe |
 | `suji-iri-mitsu-domoe` construction | 丸い中心と巻き込む一片を作ります。巻き目は接する二つの円弧で作り、湾曲した面に筋を扇状に引きます。一片を120度ずつ回します。 | Strike a round hub and a hooked sector. Its bend has two tangent circular arcs, with ruled ribs splayed across the curved panels. Repeat the sector by thirds of a turn. |

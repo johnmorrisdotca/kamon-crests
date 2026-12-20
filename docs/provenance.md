@@ -12707,17 +12707,17 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Interlaced tomoe · 組み巴 (`kumi-tomoe`)
 
-Three narrow rings weave around three curled heads. The ends of the rings pass under the next band and the heads enclose a small central opening.
+Each tomoe is curled into a ring. Its outer edge is one circle, from the tip of the tail round to the round head, which touches that circle from inside, and its band widens all the way from the tip to the head. Three of them, a third of a turn apart, are linked through one another. Wherever two meet, each passes over the next one round, and the heads enclose a small opening in the middle.
 
-三本の細い輪が、巻いた三つの頭の外側で組み合います。輪の先は次の帯の下を通り、頭の間に小さなあきができます。
+一つの巴を輪の形に巻きます。外側は、尾の先から丸い頭まで一つの円で、頭はその円に内側から接します。帯は尾の先から頭へ向かって、だんだん太くなります。この巴を三つ、三分の一回転ずつ回して組み合わせます。重なるところでは、どの巴も次の巴の上を通り、三つの頭の間に小さなあきができます。
 
-Note: Turn a single band and head by equal thirds. The white cuts follow the overlying ring or head. (一つの輪と頭を120度ずつ回します。白い切れ目は上を通る輪や頭に沿います。)
+Note: Turn a single tomoe by equal thirds. The white cuts follow the edge of the tomoe that passes over. (一つの巴を120度ずつ回します。白い切れ目は、上を通る巴のふちに沿います。)
 
-Measured: The upper band and its head give a 55-unit band centreline radius, an 8-unit band width, and a position 32 units up. Widen the overlap cuts by 1.5 units and repeat at 120° intervals.
+Measured: Frame 11, in crop pixels (the crop's corner is at 2600, 1200 of the full-size frame); the three tomoe turn about (170, 181). The three outer circles are centred 51 to 57 pixels from that point and are 92 to 97 pixels in radius; one circle of radius 94.5, centred 54.6 pixels out, is used for all three. The heads are 25 to 28 pixels in radius and touch the outer circle from inside; 26 is used. The band between the two printed lines is 8 pixels wide an eighth of a turn from the tip, 14 at a quarter turn, 20 at a half turn and about 30 at the neck, and each tail's two lines meet in a point on the next tomoe's outer line. In the print the band's width steps where it passes under another band; here it widens evenly. Over and under are read from the print: wherever two meet, the upper tomoe is over the lower-left one, the lower-left over the lower-right, and the lower-right over the upper. The white cut beside a band that passes over is 1.65 units wide. The scale is 0.61 units per pixel.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, fourth row, third column from the right: 組ともゑ (右頁、四段目、右から三列目「組ともゑ」); public domain (保護期間満了); read 2026-12-09.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 11, right page, fourth row, third column from the right: 組ともゑ (右頁、四段目、右から三列目「組ともゑ」); public domain (保護期間満了); read 2026-12-21.
 
-17 guides, 3 shapes, 49 steps.
+9 guides, 3 shapes, 35 steps.
 
 ## Three ribbed tomoe · 筋入り三つ巴 (`suji-iri-mitsu-domoe`)
 
