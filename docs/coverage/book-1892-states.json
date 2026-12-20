@@ -5157,7 +5157,10 @@
       ]
     },
     "35-R-3-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hoso-asa-no-ha"
+      ]
     },
     "35-R-3-3": {
       "status": "missing"
@@ -7050,8 +7053,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1020,
-      "missing": 220,
+      "drawn": 1021,
+      "missing": 219,
       "held": 56
     },
     "frames": {
@@ -7237,8 +7240,8 @@
       },
       "35": {
         "cells": 32,
-        "drawn": 20,
-        "missing": 10,
+        "drawn": 21,
+        "missing": 9,
         "held": 2
       },
       "36": {
@@ -7659,8 +7662,8 @@
       },
       "35R": {
         "cells": 16,
-        "drawn": 9,
-        "missing": 7,
+        "drawn": 10,
+        "missing": 6,
         "held": 0
       },
       "35L": {
