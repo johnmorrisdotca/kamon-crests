@@ -3537,6 +3537,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 69 guides, 7 shapes, 130 steps.
 
+## Back-view tachibana · 裏橘 (`ura-tachibana`)
+
+The fruit is seen from behind: a plain body with a notch between two round shoulders and a neck that runs down into the calyx. A pointed leaf stands behind its top and a leaf lies behind it at either side. The calyx has a notch between two lobes and a sepal at either side of the neck, and its stem flares up from a square foot. Two lower leaves lie in front, their tips over the fruit, each with a full outer edge, a hollow inner edge and a base cut straight. Each part in front leaves a white line round it.
+
+実を裏から見た形です。実は無地で、二つの丸い肩の間に切れ込みがあり、下は細い首になってがくに入ります。実の上の後ろにとがった葉を一枚、左右の後ろに葉を一枚ずつ置きます。がくは二つの丸みの間に切れ込みがあり、首の両側に小さながく片が立ちます。茎は四角い根元から上へ広がります。手前に下の葉を二枚置き、葉の先は実に重なります。下の葉は外側がふくらみ、内側がへこみ、根元はまっすぐに切ります。手前の部分のまわりには白い線を残します。
+
+Note: The two halves are mirror images; the print's differ a little. The dot the print puts in each sepal is not drawn. (左右は同じ形です。紋帳の図では少しちがいます。紋帳でがくの中にある点は描いていません。)
+
+Measured: Read from the cell in its pixels (the cell is about 320 pixels square), from the middle of its lines, with the upright axis at 170 across the cell. The top leaf's tip is 11 down the cell and its sides meet the fruit 49 left and 56 right of the axis (drawn at 53). The fruit's notch is at 98, its shoulders rise to 75 at 40 left and 45 right (42.5), and its sides stand 104 left and 99 right at 125 down (101.5); its neck is 33 wide. The side leaves' tips are 157 left and 140 right at 80 and 77 down (148.5 at 78.5). The lower leaves' tips are 80 left and 73 right at 149 and 143 (76.5 at 146), their outer corners 114 left and 103 right at 266 and 272 (108.5 at 269), and their bases run from 28.5 at 210 to 52.5 at 248. The calyx notch is at 260 and the stem's foot is 55 wide at 308. Each part is drawn as one half and its mirror from the mean of the two sides. Straight edges are turned to the nearest whole degree. The cell is in outline and is drawn here as solid black with white lines 2.3 units wide. The farthest points are 163.5 pixels from the point on the axis 147 down the cell, and are set at 95 of the page's 96.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 20, left page, fourth row, second column from the right: うらたちばな (左頁、四段目、右から二列目「うらたちばな」); public domain (保護期間満了); read 2026-12-21.
+
+59 guides, 7 shapes, 118 steps.
+
 ## Double tachibana from the front · 八重向こう橘 (`yae-muko-tachibana`)
 
 Six pointed petals round a plain disc, each with a white rib from the disc nearly to its tip, and three short white arcs on the disc for the calyx. A petal is the lens two circles of one width share; each circle's centre is found with the compass set at that width on the petal's tip, where it cuts a circle about the crest's centre. Each petal lies over the next one clockwise, a white line clear of it, so one petal is drawn and stepped round six times, clockwise. The three marks are cut into the one disc.

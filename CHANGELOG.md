@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **裏橘 (`ura-tachibana`).** A tachibana fruit seen from behind, with five plain leaves and its stem, from the 1892 book’s うらたちばな cell (frame 20). 1892年の紋帳の20コマの「うらたちばな」から、実を裏から見た裏橘を加えました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09

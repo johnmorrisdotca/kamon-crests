@@ -1,5 +1,6 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import * as drawn from "./drawn/tachibana-boughs.ts";
+import { uraTachibanaBuild } from "./drawn/ura-tachibana.ts";
 import { yaeMukoTachibanaBuild } from "./drawn/yae-muko-tachibana.ts";
 import { defineCrest } from "./util.ts";
 
@@ -91,4 +92,26 @@ export const yaeMukoTachibana = defineCrest({
     "From the cell, in its pixels (1.656 to a unit, the petals' tips on the layout circle). The disc's line is a circle 74.3 pixels about its centre, 44.9 units (ours: the white line round the disc runs from 43.5 to 46). The six ribs stand at 1, 62, 124, 180, 245 and 304 degrees, within 5 degrees of exact sixths (ours on them), and the tips at 157 to 160.5 pixels out (ours all on the layout circle). The half-width of a petal, the mean of the six, is 25.5 degrees at 115 pixels out, 18.3 at 125, 11.7 at 135 and 5.6 at 145; taking the print's lines to be 1.8 units wide, the circle through the tip that best fits those edges, and the line between the petals at 95 and 105 pixels out, has a radius of 83.5 and stands 52.5 from the centre (ours 82, struck from the tip where it cuts a circle of 52, the nearest whole widths that fit as well: the error is within half a percent of the best fit's); ours is then within 2 degrees of the mean edge from 63 units out to the tip, and the top and bottom petals of the print are about 2 degrees wider than ours and the four side petals about 2 degrees narrower, so near their tips our four side petals stand up to about 3 units outside the print's line on the side facing the notch between them. Near the disc the petals run into each other; in four of the five places where it can be seen, the line between two petals is the edge of the one counter-clockwise, so ours lays each petal over the next one clockwise (in the print the top petal also lies over the one to its left). The three marks on the disc bow towards the centre, about 12 units out and 30 units long, at about 0, 112 and 248 degrees (ours on thirds), each about a circle of radius 21. The print's lines are about 3 pixels wide, 1.8 units; ours are white lines 2.5 wide, the package's usual weight, 0.7 heavier. The label writes the name 八重向ふ立ばな, with 立ばな for たちばな; ours writes it 橘, as the package's other tachibana crests do, and keeps the label as an alias.",
   source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, first row, third column from the right: 八重向ふ立ばな", ja: "左頁、一段目、右から三列目「八重向ふ立ばな」" }, read: "2026-12-06", measured: true },
   build: yaeMukoTachibanaBuild,
+});
+
+export const uraTachibana = defineCrest({
+  id: "ura-tachibana",
+  name: { en: "Back-view tachibana", ja: "裏橘" },
+  reading: "うらたちばな",
+  romaji: "ura tachibana",
+  frame: "none",
+  motifs: [{ motif: "tachibana", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["うらたちばな"],
+  note: {
+    en: "The two halves are mirror images; the print's differ a little. The dot the print puts in each sepal is not drawn.",
+    ja: "左右は同じ形です。紋帳の図では少しちがいます。紋帳でがくの中にある点は描いていません。",
+  },
+  construction: {
+    en: "The fruit is seen from behind: a plain body with a notch between two round shoulders and a neck that runs down into the calyx. A pointed leaf stands behind its top and a leaf lies behind it at either side. The calyx has a notch between two lobes and a sepal at either side of the neck, and its stem flares up from a square foot. Two lower leaves lie in front, their tips over the fruit, each with a full outer edge, a hollow inner edge and a base cut straight. Each part in front leaves a white line round it.",
+    ja: "実を裏から見た形です。実は無地で、二つの丸い肩の間に切れ込みがあり、下は細い首になってがくに入ります。実の上の後ろにとがった葉を一枚、左右の後ろに葉を一枚ずつ置きます。がくは二つの丸みの間に切れ込みがあり、首の両側に小さながく片が立ちます。茎は四角い根元から上へ広がります。手前に下の葉を二枚置き、葉の先は実に重なります。下の葉は外側がふくらみ、内側がへこみ、根元はまっすぐに切ります。手前の部分のまわりには白い線を残します。",
+  },
+  measured: "Read from the cell in its pixels (the cell is about 320 pixels square), from the middle of its lines, with the upright axis at 170 across the cell. The top leaf's tip is 11 down the cell and its sides meet the fruit 49 left and 56 right of the axis (drawn at 53). The fruit's notch is at 98, its shoulders rise to 75 at 40 left and 45 right (42.5), and its sides stand 104 left and 99 right at 125 down (101.5); its neck is 33 wide. The side leaves' tips are 157 left and 140 right at 80 and 77 down (148.5 at 78.5). The lower leaves' tips are 80 left and 73 right at 149 and 143 (76.5 at 146), their outer corners 114 left and 103 right at 266 and 272 (108.5 at 269), and their bases run from 28.5 at 210 to 52.5 at 248. The calyx notch is at 260 and the stem's foot is 55 wide at 308. Each part is drawn as one half and its mirror from the mean of the two sides. Straight edges are turned to the nearest whole degree. The cell is in outline and is drawn here as solid black with white lines 2.3 units wide. The farthest points are 163.5 pixels from the point on the axis 147 down the cell, and are set at 95 of the page's 96.",
+  source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, fourth row, second column from the right: うらたちばな", ja: "左頁、四段目、右から二列目「うらたちばな」" }, read: "2026-12-21", measured: true },
+  build: uraTachibanaBuild,
 });

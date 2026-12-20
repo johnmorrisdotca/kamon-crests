@@ -2642,7 +2642,10 @@
       "status": "missing"
     },
     "20-L-4-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "ura-tachibana"
+      ]
     },
     "20-L-4-3": {
       "status": "missing"
@@ -6913,8 +6916,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 977,
-      "missing": 254,
+      "drawn": 978,
+      "missing": 253,
       "held": 65
     },
     "frames": {
@@ -7010,8 +7013,8 @@
       },
       "20": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 10,
+        "drawn": 23,
+        "missing": 9,
         "held": 0
       },
       "21": {
@@ -7348,8 +7351,8 @@
       },
       "20L": {
         "cells": 16,
-        "drawn": 6,
-        "missing": 10,
+        "drawn": 7,
+        "missing": 9,
         "held": 0
       },
       "21R": {
