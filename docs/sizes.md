@@ -186,7 +186,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `maru-ni-yatsu-yaguruma` | 7073 | many fine details |
 | `mitsu-yuiwata` | 6569 | many fine details |
 | `suji-iri-mitsu-domoe` | 21729 | many fine details |
-| `fusen-ryo` | 18053 | many fine details |
+| `fusen-ryo` | 12173 | many fine details |
 | `karakusa-wa` | 8607 | many fine details |
 
 ## Worth knowing

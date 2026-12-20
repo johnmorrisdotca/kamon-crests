@@ -1102,7 +1102,7 @@
 | 229 | `tsunagi-bishi` | 繋ぎ菱 | Linked lozenges | hishi | arrangement | none | diamond ×5 | 355 |
 | 550 | `itowa-ni-mitsu-sangai-bishi` | 糸輪に三つ三階菱 | Three folded three-tier lozenges in a thread ring | hishi | arrangement | ring-thread | diamond ×9 | 852 |
 | 551 | `saizuchi-bishi` | 才槌菱 | Mallet lozenge with a flower | hishi | combination | none | diamond ×1, flower-lozenge ×1 | 2805 |
-| 1067 | `fusen-ryo` | 浮線綾 | Woven-ribbon pattern | fusen-ryo | base | none | woven-ribbon ×1 | 18053 |
+| 1067 | `fusen-ryo` | 浮線綾 | Woven-ribbon pattern | fusen-ryo | base | none | woven-ribbon ×1 | 12173 |
 | 105 | `hidari-manji` | 左万字 | Left manji | manji | base | none | manji ×1 | 275 |
 | 810 | `itowa-ni-musubi-manji` | 糸輪に結び万字 | Knotted manji in a thread ring | manji | form | ring-thread | manji ×1 | 1204 |
 | 804 | `manji-bishi` | 卍菱 | Manji lozenge | manji | form | none | manji ×1 | 407 |
