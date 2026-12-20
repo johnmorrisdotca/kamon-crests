@@ -157,6 +157,7 @@
   "goshichi-no-kiri": [{"revision":1,"version":"0.26.0","hash":"5f85d5f8dc52ea16"}],
   "goshichi-oni-kiri": [{"revision":1,"version":"0.34.0","hash":"39b2a91d04d2f4e6"}],
   "gotoku": [{"revision":1,"version":"0.31.0","hash":"748c77a506db39d4"}],
+  "goyo-tessen": [{"revision":1,"version":"next","hash":"bfe7ce4d256a92af"}],
   "goyo-ume": [{"revision":1,"version":"1.17.0","hash":"62b1b720352295be"}],
   "gunbai-uchiwa": [{"revision":1,"version":"1.17.0","hash":"60bf7de5fbcbc332"},{"revision":2,"version":"next","hash":"c4c1bfa8f8a89fa1"}],
   "ha-tsuki-mitsu-ume": [{"revision":1,"version":"1.17.0","hash":"aba07b1488588e1a"}],

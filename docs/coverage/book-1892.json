@@ -933,7 +933,7 @@
   {"frame": 34, "page": "L", "row": 1, "col": 4, "label": "三ッたちてつせん", "name": "三つ立ち鉄線", "reading": "みつたちてっせん", "family": "鉄線", "labelConfidence": "sure", "ourId": "mitsu-tachi-tessen"},
   {"frame": 34, "page": "L", "row": 2, "col": 1, "label": "上下のむすびてふ", "name": "上下の結び蝶", "reading": "じょうげのむすびちょう", "family": "蝶", "labelConfidence": "sure", "ourId": "joge-no-musubicho"},
   {"frame": 34, "page": "L", "row": 2, "col": 2, "label": "むすびてふ", "name": "結び蝶", "reading": "むすびちょう", "family": "蝶", "labelConfidence": "sure", "ourId": "musubicho"},
-  {"frame": 34, "page": "L", "row": 2, "col": 3, "label": "五ようてつせん", "name": "五葉鉄線", "reading": "ごようてっせん", "family": "鉄線", "labelConfidence": "sure", "ourId": null},
+  {"frame": 34, "page": "L", "row": 2, "col": 3, "label": "五ようてつせん", "name": "五葉鉄線", "reading": "ごようてっせん", "family": "鉄線", "labelConfidence": "sure", "ourId": "goyo-tessen"},
   {"frame": 34, "page": "L", "row": 2, "col": 4, "label": "てつせん", "name": "鉄線", "reading": "てっせん", "family": "鉄線", "labelConfidence": "sure", "ourId": "tessen"},
   {"frame": 34, "page": "L", "row": 3, "col": 1, "label": "三ッくるひてふ", "name": "三つ狂い蝶", "reading": "みつくるいちょう", "family": "蝶", "labelConfidence": "likely", "ourId": null},
   {"frame": 34, "page": "L", "row": 3, "col": 2, "label": "てふぐるま", "name": "蝶車", "reading": "ちょうぐるま", "family": "蝶", "labelConfidence": "sure", "ourId": null},

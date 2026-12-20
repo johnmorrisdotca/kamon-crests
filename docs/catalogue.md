@@ -1,6 +1,6 @@
 # The catalogue
 
-1179 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1180 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -370,6 +370,7 @@
 | 434 | `yae-tessen` | 八重鉄線 | Double clematis | tessen | form | none | clematis ×1 | 2186 |
 | 487 | `mitsu-tachi-tessen` | 三つ立ち鉄線 | Three upright clematis | tessen | count | none | clematis ×3 | 1112 |
 | 1175 | `mitsu-tessen` | 三つ鉄線 | Three-petalled clematis | tessen | count | none | clematis ×3 | 1417 |
+| 1181 | `goyo-tessen` | 五葉鉄線 | Five-petalled clematis | tessen | count | none | clematis ×5 | 2249 |
 | 940 | `kiku-tessen` | 菊鉄線 | Chrysanthemum clematis | tessen | combination | none | clematis ×1, chrysanthemum ×1 | 2657 |
 | 882 | `mitsu-togarashi` | 三つ唐辛子 | Three chili peppers | togarashi | base | ring-thread | chili-pepper ×3 | 3402 |
 | 883 | `itsutsu-togarashi` | 五つ唐辛子 | Five chili peppers | togarashi | count | none | chili-pepper ×5 | 4416 |

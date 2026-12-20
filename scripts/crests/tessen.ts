@@ -2,6 +2,7 @@ import { mitsuTachiTessenBuild, yaeTessenBuild } from "./drawn/tessen.ts";
 import { tessenBuild } from "./drawn/tessen-plain.ts";
 import { kikuTessenBuild } from "./drawn/kiku-tessen.ts";
 import { mitsuTessenBuild } from "./drawn/mitsu-tessen.ts";
+import { goyoTessenBuild } from "./drawn/goyo-tessen.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
@@ -102,4 +103,27 @@ export const mitsuTessen = defineCrest({
     "Frame 34, left page, row 3, column 4 from the right, in the frame's own pixels from the middle of the printed lines, x to the right and y up from the middle of the heart, for the petal that stands upright. The print's three petals were turned onto one another about the heart and one shape read from the three together; they differ from it by up to about 6 pixels, most at the outer lobes of the lower left petal, which the print draws smaller. The heart is a circle of radius 22.5. The three lobes: a circle of radius 40 about (-62.5, 84), one of 46 about (-13, 114.5) and one of 34 about (54.5, 102.5); circles fitted to the lines' ink gave 39.8 about (-62.5, 84.0), 45.9 about (-12.9, 114.6) and 33.2 about (53.5, 103.7), and the third was set so that the long edge touches it. The lobes meet in notches at (-58.1, 123.8) and (31.2, 127.3); the print's are near (-58, 124) and (31, 131). The long edge is ruled from the bend at (34, 42) to touch the third lobe at (76.0, 76.1), and an arc of radius 50 touching it at the bend carries it into the heart near (17, 15). The turned edge is a strip 10 wide: its inner side runs from the tip at (-34, 62) to the heart at 125 degrees, (-12.9, 18.4), and its outer side meets the first lobe near (-40, 51). The top lobe reaches 161.2 from the middle, which is set on the layout circle: 0.595 unit per pixel. The printed lines are opened as white lines 1.6 wide where the turned edge lies on the petal and round the heart.",
   source: { ...SHINSEN_MONCHO, frame: 34, place: { en: "left page, third row, fourth column from the right: 三ッてつせん", ja: "左頁、三段目、右から四列目「三ッてつせん」" }, read: "2026-12-21", measured: true },
   build: mitsuTessenBuild,
+});
+
+export const goyoTessen = defineCrest({
+  id: "goyo-tessen",
+  name: { en: "Five-petalled clematis", ja: "五葉鉄線" },
+  reading: "ごようてっせん",
+  romaji: "goyō tessen",
+  frame: "none",
+  motifs: [{ motif: "clematis", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["五ようてつせん"],
+  construction: {
+    en: "Five equal petals whirl about a small round heart, a fifth of a turn apart, each lying over the next. A petal's outer end is three lobes, each an arc of its own circle, meeting in two notches. From the last lobe the petal's long edge is ruled straight toward the heart, and an arc that touches the ruled edge turns it into the heart. Beside the long edge the petal's edge is turned over onto the next petal: a pointed flap between the long edge, the next petal's first lobe and an arc from the heart to a point on that lobe. The flap is drawn a white line in from its three sides, so that white lines part it from both petals, and a white line parts the petals from the heart. The top lobe of each petal touches the layout circle.",
+    ja: "同じ形の花びら五枚を、小さな丸い芯のまわりに五分の一回転ずつずらして並べます。どの花びらも、となりの花びらの上に重なります。花びらの外側は三つの丸い山で、山はそれぞれ別の円の弧で、二つの切れ込みで出会います。最後の山からは、長いふちを芯に向けてまっすぐ引き、その直線に接する弧で芯につなぎます。長いふちの横では、花びらのふちが折り返って、となりの花びらの上にのっています。折り返しは先のとがった形で、長いふち、となりの花びらの最初の山、そして芯からその山の上の一点までの弧に囲まれます。折り返しは三つの辺から白い線の幅だけ内側に描くので、白い線が折り返しと二枚の花びらを分けます。花びらと芯の間にも白い線を入れます。それぞれの花びらの真ん中の山は、外円に接します。",
+  },
+  note: {
+    en: "The print's five petals are unequal; one petal, read from the five together, is drawn five times.",
+    ja: "図の五枚の花びらは大きさがそろっていません。五枚を重ねて読んだ形を一枚決めて、それを五回描きました。",
+  },
+  measured:
+    "Frame 34, left page, row 2, column 3 from the right, in the frame's own pixels from the middle of the printed lines, x to the right and y up from the middle of the heart, for the petal that stands upright. The print's five petals were turned onto one another about the heart and one shape read from the five together; the print's petals are unequal (those on the right are larger than those on the left), and their outlines differ from the drawn petal by up to about 7 pixels. The heart is a circle of radius 22. The three lobes: a circle of radius 28.5 about (-57.5, 105.4), one of 37.5 about (-10, 127.5) and one of 28.5 about (40, 118); they meet in notches at (-47.2, 132.0) and (24.6, 142.0), and reach 148.6, 165.4 and 153.1 from the middle, where the mean of the print's five outlines reaches about 148, 165 and 153. The long edge is ruled through (43, 90) and (60.5, 110.5): it meets the last lobe at (68.4, 119.8), and from its bend at (25.9, 70) an arc of radius 82 touching it runs into the heart at (6.4, 21.0). The turned edge's under side is an arc of radius 93 from the same point of the heart to (75.1, 59.7), a point on the next petal's first lobe 33 degrees below the level of that lobe's middle. The long edge passes 3.3 from the next petal's first lobe; in the print the two lines run into one there. The top lobe's reach, 165.4, is set on the layout circle: 0.580 unit per pixel. The printed lines of the turned edge and the heart are opened as white lines 1.6 wide.",
+  source: { ...SHINSEN_MONCHO, frame: 34, place: { en: "left page, second row, third column from the right: 五ようてつせん", ja: "左頁、二段目、右から三列目「五ようてつせん」" }, read: "2026-12-21", measured: true },
+  build: goyoTessenBuild,
 });

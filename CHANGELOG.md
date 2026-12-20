@@ -111,6 +111,7 @@ All notable changes to this project are written here. The format follows
 - **山雪雪輪 (`yamayuki-yukiwa`).** A hexagonal band about a disc, with a bud, four leaves and six bristles on each corner, from the 山雪ゆきワ cell (frame 41) of the 1892 crest book. 1892年の紋帳の41コマの「山雪ゆきワ」から、丸を囲む六角形の帯の角ごとに、つぼみと四枚の葉と六本の細い線をつけた紋を描きました。
 - **三つ組み粟 (`mitsu-kumi-awa`).** Three six-sided cells joined like a net in a ring, their upright sides twisted chains of four loops, from the 三ッ組あわ cell (frame 35) of the 1892 crest book. 1892年の紋帳の35コマの「三ッ組あわ」から、輪の中に六角形の目を三つ網のように合わせ、たての辺を四つの輪のくさりにした紋を描きました。
 - **生の麻の葉崩し (`nama-no-asa-no-ha-kuzushi`).** Six saw-toothed hemp leaves round a small disc, each with a white vein, from the 生のあさの葉くづし cell (frame 35) of the 1892 crest book. 1892年の紋帳の35コマの「生のあさの葉くづし」から、小さな丸のまわりに、のこぎりの歯のような縁の麻の葉を六枚置いた紋を描きました。
+- **五葉鉄線 (`goyo-tessen`).** A clematis of five overlapping petals, from frame 34 of the 1892 crest book. 1892年の紋帳の34コマから、五枚の花びらが重なって並ぶ鉄線を描きました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 - **上杉笹 (`uesugi-zasa`).** Two sparrows meet beak to beak over nine bamboo-grass leaves inside a ring and a fine inner ring, from the 1892 book’s 上杉ささ cell (frame 38). 1892年の紋帳の38コマの「上杉ささ」から、輪と細い内側の輪の中で九枚の笹の葉の上に二羽の雀が向かい合う上杉笹を加えました。
 

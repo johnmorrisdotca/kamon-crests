@@ -5082,7 +5082,10 @@
       ]
     },
     "34-L-2-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "goyo-tessen"
+      ]
     },
     "34-L-2-4": {
       "status": "drawn",
@@ -7077,8 +7080,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1029,
-      "missing": 211,
+      "drawn": 1030,
+      "missing": 210,
       "held": 56
     },
     "frames": {
@@ -7258,8 +7261,8 @@
       },
       "34": {
         "cells": 32,
-        "drawn": 18,
-        "missing": 13,
+        "drawn": 19,
+        "missing": 12,
         "held": 1
       },
       "35": {
@@ -7680,8 +7683,8 @@
       },
       "34L": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 5,
+        "drawn": 11,
+        "missing": 4,
         "held": 1
       },
       "35R": {
