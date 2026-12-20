@@ -4518,6 +4518,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 70 guides, 7 shapes, 97 steps.
 
+## One holly leaf · 一つ柊 (`hitotsu-hiiragi`)
+
+One holly leaf standing upright on a thin stalk. The leaf's edge is shallow bays with a spine like a small flame between one and the next, four spines a side. A white midrib runs the whole length, and four white veins a side leave it and curve up, each with one short straight fork toward the edge. The right half is built first, then the stalk, then the left half, its mirror image.
+
+柊の葉を一枚、細い柄の上にまっすぐ立てます。葉の縁は、浅いへこみの間に、小さな炎のようなとげが立つ形で、とげは片側に四つです。白い葉脈は、まん中に上から下まで一本です。その両側に四本ずつ、まん中から出て上へ曲がる白い葉脈があり、それぞれから、縁に向かう短いまっすぐな枝が一本出ます。右半分、柄、左半分の順に作図します。左半分は右半分を裏返したものです。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, right page, fourth row, second column counted from the right: 丸にならび柊, one leaf of the pair without the ring (measured, and drawn with compass and ruler) (右頁、四段目、右から二列目「丸にならび柊」の葉一枚を輪なしで描いたもの（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-12-21.
+
+Variant: No cell of its own in the 1892 crest book: frame 44, where the book prints its holly, has the leaves in pairs and threes and in rings, but no single leaf. This is one leaf of the package's maru-ni-narabi-hiiragi, measured from 丸にならび柊 (frame 44, right page, fourth row, second column from the right), standing alone on the centre line with its whole stalk, unchanged but for its size and place: 1.02 times its own measure, so that its tip and the foot of its stalk are 94.4 of the page's 96 from the centre. (1892年の紋帳に、この紋そのものの図はありません。紋帳の柊が並ぶ44コマには、二枚や三枚の葉、輪に入った葉はありますが、一枚だけの葉はありません。この紋は、44コマ、右頁、四段目、右から二列目の「丸にならび柊」から測った、このパッケージの「丸に並び柊」の葉一枚を、柄をすべてつけて中心線の上に立てたものです。変えたのは大きさと場所だけで、もとの寸法の1.02倍にしています。葉の先と柄の下の端は、頁の96に対して中心から94.4のところです。)
+
+36 guides, 3 shapes, 54 steps.
+
 ## Embracing holly leaves · 抱き柊 (`daki-hiiragi`)
 
 Two holly leaves that embrace: each curves from its tip at the top of the axis round to the foot, with its spines on the outside, and the two stems cross under them. A leaf's outer edge is five shallow bays, each an arc of a large circle whose centre stands outside the leaf, with a spine like a small flame after each: a small circle hooks the edge up to the point and a second is the flame's round back, which runs down into the next bay; under the last a larger circle rounds the edge in to the foot. The inner edge makes the white between the two leaves a column of four hearts: each heart's side is a line ruled from its point on the axis to the far side of a small circle, its lobe, and the lobe's arc runs under to the axis, where the two leaves meet in a point and the next heart begins. The midrib is a white line along a circle about a grid point on the far side of the axis, and five white veins leave it on each side, ruled through grid points, each as long as the space between two circles about the midrib's centre. Each stem runs on from its own leaf's foot along a line ruled through two grid points, the left leaf's over the right's, with a white line between a stem and the other leaf and either side of the upper stem where the two cross. The right leaf is built first, then the left leaf where it stands, then the stems.

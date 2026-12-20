@@ -208,6 +208,7 @@
   "hitotsu-cha-no-mi": [{"revision":1,"version":"0.31.0","hash":"46bd96ebceb07f29"}],
   "hitotsu-choji": [{"revision":1,"version":"0.20.0","hash":"45d164c74f5e70de"}],
   "hitotsu-goma": [{"revision":1,"version":"0.36.0","hash":"f6924f3025c0d9b8"}],
+  "hitotsu-hiiragi": [{"revision":1,"version":"next","hash":"c73145940cd49d6b"}],
   "hitotsu-kakitsubata": [{"revision":1,"version":"0.37.0","hash":"e7fffbe6d9c4bf4c"}],
   "hitotsu-kama": [{"revision":1,"version":"0.36.0","hash":"29119a61b133dcb5"}],
   "hitotsu-kara-uchiwa": [{"revision":1,"version":"0.29.0","hash":"b687637c94b15692"}],
