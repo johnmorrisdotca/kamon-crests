@@ -93,7 +93,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `mitsu-tsuta` | 13780 | many fine details |
 | `chu-mitsu-tsuru-tsuta` | 14959 | many fine details |
 | `mitsumori-tsuta` | 13761 | many fine details |
-| `nasu-kiri` | 8572 | scalloped leaves with fine veins cut out: many curves |
+| `nasu-kiri` | 6786 | scalloped leaves with fine veins cut out: many curves |
 | `nadeshiko-no-maru` | 6346 | many fine details |
 | `maru-ni-nadeshiko` | 6157 | many fine details |
 | `eda-maru-nanten` | 17393 | many fine details |

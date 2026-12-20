@@ -1926,7 +1926,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `maru-ni-nashi-no-kiriguchi` construction | 八つのふくらみと丸い中心のある梨の切り口を、輪に収めます。 | The eight-lobed cut pear and its round centre sit inside a ring. |
 | `maru-ni-nashi-no-kiriguchi` source, place | 右頁、三段目、右から一列目「丸に梨の切口」 | right page, third row, first column from the right: 丸に梨の切口 |
 | `nasu-kiri` name | 茄子切り (なすびきり) | Cut eggplant |
-| `nasu-kiri` construction | 24コマの図に合わせて三つの実のへたを尖らせ、茎の閉じたつぼみに切れ込みを入れました。枝先は開いた渦巻きです。 | Frame 24 gives the three fruits their pointed calyxes and the upright stem its closed, notched buds. The stem ends turn into open spirals. |
+| `nasu-kiri` construction | 24コマの図に合わせて、三つの実のへたを尖らせました。茎の両わきのつぼみは、円と、茎の一点からその円に接する二本の線で描き、白いぎざぎざの線でつぼみと付け根を分けます。つるの渦巻きは、半周ごとに幅を小さくした円弧で描きます。左右の実の柄は二つの渦巻きに分かれ、その上に弧を一本かけます。 | Frame 24 gives the three fruits their pointed calyxes. Each side bud on the upright stem is a circle and the two lines that touch it from a point on the stem, parted from its base by a white zigzag. Every tendril is a spiral struck in half turns of shrinking width. A side fruit's stalk forks into two spirals under one arch. |
 | `nasu-kiri` note | 左右の実は鏡写しです。手前の実のへたには三つの尖りがあります。 | The side fruits are mirror images. The upright fruit carries a pointed three-tip calyx. |
 | `nasu-kiri` source, place | 右頁、一段目、右から四列目「なすびきり」 | right page, first row, fourth column from the right: なすびきり |
 | `nadeshiko` name | 撫子 (なでしこ) | Pink |

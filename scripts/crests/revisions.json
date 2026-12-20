@@ -873,7 +873,7 @@
   "narabi-ya": [{"revision":1,"version":"0.37.0","hash":"bef8fa734c145c2f"}],
   "nashi-no-hana": [{"revision":1,"version":"1.17.0","hash":"5af226959b7ea559"}],
   "nashi-no-kiriguchi": [{"revision":1,"version":"0.30.0","hash":"8bade7391e363f67"}],
-  "nasu-kiri": [{"revision":1,"version":"1.17.0","hash":"7a58c5f837605cb3"}],
+  "nasu-kiri": [{"revision":1,"version":"1.17.0","hash":"7a58c5f837605cb3"},{"revision":2,"version":"next","hash":"a64ff946ab1c5f31"}],
   "neji-botan": [{"revision":1,"version":"0.30.0","hash":"3d0e826a0728265c"}],
   "neji-kutsuwa": [{"revision":1,"version":"0.31.0","hash":"fbce5fba3f4b5a37"}],
   "neji-mokko": [{"revision":1,"version":"1.17.0","hash":"51bc8447ad54a5ab"}],

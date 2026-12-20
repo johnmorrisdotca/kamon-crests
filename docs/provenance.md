@@ -4322,17 +4322,17 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Cut eggplant · 茄子切り (`nasu-kiri`)
 
-Frame 24 gives the three fruits their pointed calyxes and the upright stem its closed, notched buds. The stem ends turn into open spirals.
+Frame 24 gives the three fruits their pointed calyxes. Each side bud on the upright stem is a circle and the two lines that touch it from a point on the stem, parted from its base by a white zigzag. Every tendril is a spiral struck in half turns of shrinking width. A side fruit's stalk forks into two spirals under one arch.
 
-24コマの図に合わせて三つの実のへたを尖らせ、茎の閉じたつぼみに切れ込みを入れました。枝先は開いた渦巻きです。
+24コマの図に合わせて、三つの実のへたを尖らせました。茎の両わきのつぼみは、円と、茎の一点からその円に接する二本の線で描き、白いぎざぎざの線でつぼみと付け根を分けます。つるの渦巻きは、半周ごとに幅を小さくした円弧で描きます。左右の実の柄は二つの渦巻きに分かれ、その上に弧を一本かけます。
 
 Note: The side fruits are mirror images. The upright fruit carries a pointed three-tip calyx. (左右の実は鏡写しです。手前の実のへたには三つの尖りがあります。)
 
-Measured: Frame 24, in crop pixels. The front fruit is about 110 pixels wide and reaches y = 301. The mirrored side feet average the roughly 8-pixel difference in the print. The central joint is about 40 pixels across and the top bud about 46. The curls are 4–5 pixels wide and the scale is 0.587 page units per pixel.
+Measured: Frame 24, in crop pixels. The front fruit is about 110 pixels wide and reaches y = 301. The mirrored side feet average the roughly 8-pixel difference in the print. The central joint is about 40 pixels across and the top bud about 46. Above the fruits every part is the mean of the print's left side and its mirrored right side, which differ by up to 8 pixels. The side bud's circle is centred at (135.5, 58) with radius 17, and its two lines meet on the stem at (171, 81.5). The stem spiral tops at (139, 92.5) and turns at radius 15, then 9.5. A side fruit's stalk forks at (68, 102.5) into an outer spiral that tops at (47, 96) and turns at radius 14.5, then 9, and an inner one that tops at (95.5, 83.5) and turns at radius 13, then 8.5; the arch over them passes through (66, 74.7). The printed line is about 4 pixels wide and is drawn at the thread weight, 2.4 units; the zigzag is 3.3 pixels wide. The scale is 0.587 page units per pixel.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, first row, fourth column from the right: なすびきり (右頁、一段目、右から四列目「なすびきり」); public domain (保護期間満了); read 2026-12-09.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, first row, fourth column from the right: なすびきり (右頁、一段目、右から四列目「なすびきり」); public domain (保護期間満了); read 2026-12-21.
 
-151 guides, 35 shapes, 260 steps.
+123 guides, 15 shapes, 234 steps.
 
 ## Pink · 撫子 (`nadeshiko`)
 
