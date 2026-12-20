@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **山雪雪輪 (`yamayuki-yukiwa`).** A hexagonal band about a disc, with a bud, four leaves and six bristles on each corner, from the 山雪ゆきワ cell (frame 41) of the 1892 crest book. 1892年の紋帳の41コマの「山雪ゆきワ」から、丸を囲む六角形の帯の角ごとに、つぼみと四枚の葉と六本の細い線をつけた紋を描きました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09

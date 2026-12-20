@@ -2,7 +2,7 @@ import { SHINSEN_MONCHO } from "./books.ts";
 import { itsutsuYukiwaBuild } from "./drawn/itsutsu-yukiwa.ts";
 import { kokumochiYukiwaBuild } from "./drawn/kokumochi-yukiwa.ts";
 import { hanagurumaYukiwaBuild } from "./drawn/hanaguruma-yukiwa.ts";
-import { harukazeSnow, iwakazeSnow, kumoSnow, springSnow, tsuraraSnow } from "./drawn/yukiwa-variants.ts";
+import { harukazeSnow, iwakazeSnow, kumoSnow, mountainSnow, springSnow, tsuraraSnow } from "./drawn/yukiwa-variants.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
 
@@ -57,6 +57,24 @@ export const tsuraraYukiwa = defineCrest({
     ja: "丸い中心を太い六角形の帯で囲みます。六つの角からまっすぐな軸を一本ずつ伸ばし、三本に分け、それぞれの先に小さな丸を置きます。枝と丸は6分の1回転ずつ回したところに作ります。",
   },
   build: tsuraraSnow,
+});
+
+export const yamayukiYukiwa = defineCrest({
+  id: "yamayuki-yukiwa",
+  name: { en: "Mountain snow ring", ja: "山雪雪輪" },
+  reading: "やまゆきゆきわ",
+  romaji: "yamayuki yukiwa",
+  frame: "none",
+  motifs: [{ motif: "snow-ring", count: 1, arrangement: "single" }],
+  families: [],
+  source: cell(41, "left page, row 1, fourth column from the right: 山雪ゆきワ", "左頁、一段目、右から四列目「山雪ゆきワ」"),
+  measured:
+    "On a reach of 96 units the print’s outer hexagon has its corners about 58.5 from the middle at the outside of its line, the inner hexagon about 41.5 at the inside of its line, and the disc is about 14.5 in radius. The bud on the top corner is about 16 wide and ends at the outer circle. Its leaves leave the bud about 64 and 76 from the middle and end about 28 to the side. Its three bristles on each side are 4 to 5 apart, from about 84 outward, and rise a little toward their ends. The six sprigs differ in the print; the drawing takes the top one and turns it to the six corners. The print is in outline, and the drawing fills the band, the disc, the buds and the leaves.",
+  construction: {
+    en: "Step the compass round a circle for the six corners of a broad hexagonal band about a central disc. On each corner stands a long bud made of two wide arcs, rounded at its tip where it touches the outer circle. Two pointed leaves on each side lean out from the bud, each half of a slender lens. Three short straight bristles on each side rise from the bud near its tip. A narrow white line parts the bud from the band and the leaves from the bud. The same sprig is turned to all six corners.",
+    ja: "コンパスで円を六つに区切り、丸を囲む太い六角形の帯を描きます。六つの角に、二本の大きな弧でできた細長いつぼみを立てます。つぼみの先は丸め、外の円にふれさせます。つぼみの両側に、細いレンズ形の半分でできた先のとがった葉を二枚ずつ、外へ傾けて置きます。つぼみの先の近くから、短くまっすぐな線を両側に三本ずつ出します。つぼみと帯の間、葉とつぼみの間は細い白い線で分けます。同じ枝を六つの角に回して置きます。",
+  },
+  build: mountainSnow,
 });
 
 export const kumoNoYukiwa = defineCrest({

@@ -1154,7 +1154,7 @@
   {"frame": 41, "page": "L", "row": 1, "col": 1, "label": "石持ゆきわ", "name": "石持ち雪輪", "reading": "こくもちゆきわ", "family": "雪輪", "labelConfidence": "sure", "ourId": "kokumochi-yukiwa"},
   {"frame": 41, "page": "L", "row": 1, "col": 2, "label": "山谷のゆきわ", "name": "山谷の雪輪", "reading": "やまたにのゆきわ", "family": "雪輪", "labelConfidence": "sure", "ourId": null},
   {"frame": 41, "page": "L", "row": 1, "col": 3, "label": "□風の雪ワ", "name": null, "reading": null, "family": "雪輪", "labelConfidence": "unsure", "ourId": "harukaze-no-yukiwa"},
-  {"frame": 41, "page": "L", "row": 1, "col": 4, "label": "山雪ゆきワ", "name": "山雪雪輪", "reading": "やまゆきゆきわ", "family": "雪輪", "labelConfidence": "likely", "ourId": null},
+  {"frame": 41, "page": "L", "row": 1, "col": 4, "label": "山雪ゆきワ", "name": "山雪雪輪", "reading": "やまゆきゆきわ", "family": "雪輪", "labelConfidence": "likely", "ourId": "yamayuki-yukiwa"},
   {"frame": 41, "page": "L", "row": 2, "col": 1, "label": "花ぐるまゆきわ", "name": "花車雪輪", "reading": "はなぐるまゆきわ", "family": "雪輪", "labelConfidence": "sure", "ourId": "hanaguruma-yukiwa"},
   {"frame": 41, "page": "L", "row": 2, "col": 2, "label": "□のゆきワ", "name": null, "reading": null, "family": "雪輪", "labelConfidence": "unsure", "ourId": "haru-no-yuki"},
   {"frame": 41, "page": "L", "row": 2, "col": 3, "label": "岩風のゆきワ", "name": "岩風の雪輪", "reading": "いわかぜのゆきわ", "family": "雪輪", "labelConfidence": "likely", "ourId": "iwakaze-no-yukiwa"},
