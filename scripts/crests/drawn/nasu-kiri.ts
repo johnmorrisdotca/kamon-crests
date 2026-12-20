@@ -1,6 +1,7 @@
 // なすびきり, frame 24, right page, first row, fourth cell from the right.
+import { WEIGHT } from "../../construct/builder.ts";
 import type { Builder } from "../../construct/builder.ts";
-import { bowedArc, carve, disc, mirrored, reversedRun, seg, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
+import { arcTo, bowedArc, carve, disc, mirrored, pieceEnd, pieceStart, reversedRun, seg, thickArc, thickSeg, toPath, vadd, vsub, vunit } from "../../construct/compass.ts";
 import type { Piece, Region, V } from "../../construct/compass.ts";
 import { fillPart, layerParts } from "../library/layers.ts";
 
@@ -20,17 +21,53 @@ const stroke = (a: V, m: V, b: V, width: number): Region => {
 };
 const mirror = (loop: Region): Region => reversedRun(loop.map(mirrored));
 
+const K = 0.587;
+const LINE = WEIGHT.thread / K;
+const SEAM = 3.3;
+
+/** A pen line through measured points: each is reached by the one arc, or the straight line, that leaves the last point along the pen's heading. */
+const penLine = (start: V, towards: V, points: V[]): Piece[] => {
+  let p = at(start);
+  let t = vunit(vsub(at(towards), p));
+
+  return points.map((point) => {
+    const q = at(point);
+    const d = vsub(q, p);
+    const u = vunit(d);
+    const off = d[1] * t[0] - d[0] * t[1];
+    const r = Math.abs(off) < 1e-9 ? 0 : (d[0] * d[0] + d[1] * d[1]) / (2 * off);
+    const piece = r === 0 ? seg(p, q) : arcTo({ c: [p[0] - t[1] * r, p[1] + t[0] * r], r: Math.abs(r) }, p, q, r > 0);
+    const along = t[0] * u[0] + t[1] * u[1];
+    t = [2 * along * u[0] - t[0], 2 * along * u[1] - t[1]];
+    p = q;
+
+    return piece;
+  });
+};
+
+const beside = (p: Piece, d: number): Piece => {
+  if (p.t === "A") return { ...p, r: p.r + (p.a1 > p.a0 ? -d : d) };
+  const u = vunit(vsub(p.b, p.a));
+  const n: V = [-u[1] * d, u[0] * d];
+
+  return seg(vadd(p.a, n), vadd(p.b, n));
+};
+
+/** The pen line inked `w` wide, its ends cut square. */
+const inked = (line: Piece[], w: number): Region => {
+  const left = line.map((p) => beside(p, w / 2));
+  const right = reversedRun(line.map((p) => beside(p, -w / 2)));
+
+  return [...left, seg(pieceEnd(left[left.length - 1]), pieceStart(right[0])), ...right, seg(pieceEnd(right[right.length - 1]), pieceStart(left[0]))];
+};
+
 export function nasuKiriBuild(c: Builder): void {
   c.precision(4);
-  const place = { k: 0.587 };
+  const place = { k: K };
   const fill = (loops: Region[]): void => c.fill("eggplant", toPath(loops, place), "evenodd");
 
-  // The tall shoot and its three closed buds.
-  const shoot = [
-    thickSeg(at([175, 60]), at([175, 139]), 9),
-    stroke([172, 94], [156, 82], [144, 75], 5),
-    stroke([178, 94], [194, 82], [206, 75], 5),
-  ];
+  // The tall shoot: its stem, the round bud at its top, and at each side a closed leaf-bud and a spiral.
+  const stem = thickSeg(at([175, 60]), at([175, 139]), 9);
   const bud: Region = [
     curve([154, 42], [154, 16], [175, 6]),
     curve([175, 6], [195, 16], [198, 41]),
@@ -42,41 +79,35 @@ export function nasuKiriBuild(c: Builder): void {
     [[151, 40], [169, 45]], [[169, 45], [176, 33]],
     [[176, 33], [186, 45]], [[186, 45], [200, 40]],
   ];
-  const sideBud: Region = [
-    curve([161, 87], [145, 80], [130, 77]),
-    curve([130, 77], [122, 69], [123, 57]),
-    curve([123, 57], [136, 47], [147, 54]),
-    curve([147, 54], [156, 62], [161, 87]),
-  ];
-  const notch: Region = [
-    line([132, 78], [134, 68]), line([134, 68], [142, 72]),
-    line([142, 72], [147, 63]), line([147, 63], [151, 76]),
-    line([151, 76], [158, 82]), line([158, 82], [132, 78]),
-  ];
-  const buds = carve([sideBud], [notch]);
-
-
-  const curls = [
-    stroke([170, 121], [157, 106], [144, 101], 5),
-    stroke([144, 101], [128, 104], [130, 120], 5),
-    stroke([130, 120], [141, 125], [146, 117], 5),
-    stroke([146, 117], [140, 112], [138, 116], 4),
-    stroke([80, 130], [72, 110], [87, 94], 5),
-    stroke([87, 94], [105, 94], [111, 103], 5),
-    stroke([111, 103], [104, 116], [96, 110], 5),
-    stroke([53, 102], [67, 85], [89, 93], 4.8),
-    stroke([73, 132], [69, 107], [54, 102], 4.8),
-    stroke([54, 102], [39, 105], [40, 117], 4.8),
-    stroke([40, 117], [45, 124], [53, 119], 4.8),
-    stroke([53, 119], [54, 113], [49, 112], 4.2),
-  ];
+  // A side bud is a circle and the two lines that touch it from a point on the stem; a white zigzag parts the bud from its sheath.
+  const round = { c: at([135.5, 58]), r: 17 };
+  const root = at([171, 81.5]);
+  const towards = Math.atan2(root[1] - round.c[1], root[0] - round.c[0]);
+  const open = Math.acos(round.r / Math.hypot(root[0] - round.c[0], root[1] - round.c[1]));
+  const touch = (side: number): V => [round.c[0] + round.r * Math.cos(towards + side * open), round.c[1] + round.r * Math.sin(towards + side * open)];
+  const sideBud: Region = [seg(root, touch(1)), arcTo(round, touch(1), touch(-1), true), seg(touch(-1), root)];
+  const zigzag = ([[158, 58.5], [138, 58.5], [142, 68.5], [137.5, 78.5]] as V[]).map(at);
+  const notch = [...zigzag.slice(1).map((q, i) => thickSeg(zigzag[i], q, SEAM)), disc(zigzag[1], SEAM / 2), disc(zigzag[2], SEAM / 2)];
+  const buds = carve([sideBud], notch);
+  // Each spiral is struck in half turns of shrinking width, and ends in a small hook.
+  const stemCurl = inked(penLine([173, 126.5], [173, 110], [[139, 92.5], [139, 122.5], [132.9, 105.7]]), LINE);
+  // A side fruit's tendril: a stalk that forks into an outer and an inner spiral, with one arch over the two.
+  const fork: V = [68, 102.5];
+  const tendril = carve([
+    thickSeg(at([76.5, 138]), at(fork), LINE),
+    inked(penLine(fork, [64, 99.5], [[47, 96], [47, 125], [41.2, 109.1]]), LINE),
+    inked(penLine(fork, [71.54, 93.15], [[95.5, 83.5], [95.5, 109.5], [101, 94.5]]), LINE),
+    stroke([46.5, 96.5], [66, 74.7], [82.5, 86.5], LINE),
+  ], []);
   c.group(() => {
-    fill(carve(shoot, []).map(reversedRun));
+    fill([reversedRun(stem)]);
     fill(carve([bud], budSeam.map(([a, b]) => thickSeg(at(a), at(b), 3.5))).map(reversedRun));
     fill(buds.map(reversedRun));
     fill(buds.map((loop) => loop.map(mirrored)));
-    for (const curl of curls) fill([reversedRun(curl)]);
-    for (const curl of curls) fill([mirror(reversedRun(curl))]);
+    fill([reversedRun(stemCurl)]);
+    fill([stemCurl.map(mirrored)]);
+    fill(tendril.map(reversedRun));
+    fill(tendril.map((loop) => loop.map(mirrored)));
   });
 
   // A sideways fruit and its three pointed calyx leaves.

@@ -36,6 +36,10 @@ All notable changes to this project are written here. The format follows
 
 - **抱き芭蕉 (`daki-basho`) is redrawn from its cell in frame 8** of the 1892 crest book: each midrib is one smooth line of arcs that opens into a ribbon, and every block of blade has the outline and the number of rib lines counted in the cell. The midribs were lumpy and the blocks did not follow the cell.
 
+### Changed
+
+- **茄子切り (`nasu-kiri`) has its upper sprig redrawn from its cell in frame 24** of the 1892 crest book: the side buds are closed round buds parted from their base by a white zigzag, and every tendril is a thread-weight spiral, with each side fruit's stalk forking into two spirals under one arch. The buds were small commas and the tendrils sat off the cell's.
+
 ## [1.17.0] - 2026-12-09
 
 ### Added
