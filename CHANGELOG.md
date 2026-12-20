@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **氷の雪輪 (`kori-no-yukiwa`).** Six points on a circle joined by six hollow arcs of the same radius, from the 氷のゆきワ cell (frame 41) of the 1892 crest book. 1892年の紋帳の41コマの「氷のゆきワ」から、円の上の六つの点を、同じ半径の内へへこむ弧六本でつないだ紋を描きました。
+
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09

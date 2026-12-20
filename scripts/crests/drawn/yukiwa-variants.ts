@@ -105,3 +105,14 @@ export const springSnow = (c: Builder): void => {
   ]);
   ink(c, [contour, disc([0, 0], 27.5)]);
 };
+
+export const iceSnow = (c: Builder): void => {
+  c.stepRound(R);
+  const corners = Array.from({ length: 6 }, (_, i) => at(R, 90 - 60 * i));
+  const sides = corners.map((corner, i) => {
+    const next = corners[(i + 1) % corners.length];
+
+    return shortArc(circleThrough(corner, next, R, at(2 * R, 60 - 60 * i)), corner, next);
+  });
+  ink(c, [sides]);
+};
