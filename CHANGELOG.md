@@ -10,6 +10,10 @@ All notable changes to this project are written here. The format follows
 
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
+### Changed
+
+- **抱き芭蕉 (`daki-basho`) is redrawn from its cell in frame 8** of the 1892 crest book: each midrib is one smooth line of arcs that opens into a ribbon, and every block of blade has the outline and the number of rib lines counted in the cell. The midribs were lumpy and the blocks did not follow the cell.
+
 ## [1.17.0] - 2026-12-09
 
 ### Added

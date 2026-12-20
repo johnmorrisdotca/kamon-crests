@@ -1959,7 +1959,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `daki-nanten` construction | 先細りの南天の枝を下で交差させ、その上に黒い実を重ねた同じ形の房を二つ置きます。各実には短い白い弧を一本入れます。 | Two tapering nandina branches cross below matching bunches of overlapping solid berries, with one short highlight in each berry. |
 | `daki-nanten` source, place | 右頁、一段目、右から一列目「だき南天」 | right page, first row, first column from the right: だき南天 |
 | `daki-basho` name | 抱き芭蕉 (だきばしょう) | Embracing banana leaves |
-| `daki-basho` construction | 8コマの図に合わせ、左右の葉で裂け目の高さと葉脈の角度を変えました。下で二本の太い葉脈が交差し、下側に白いすき間を残します。 | The two blades retain separate lobe heights and angled rib fans from frame 8. Long midrib bands cross at the foot, with a white break in the lower band. |
+| `daki-basho` construction | 葉の中心の筋は、なめらかにつないだ円弧で描きます。葉の先から一本の線で始まり、下へ向かって二本の線の帯に開きます。筋の外側に葉身を四つ、内側に長い葉身を一つ置き、それぞれ両端で測った線の間を等しく分けて、白い葉脈を引きます。下では右の葉が上になります。右の筋はそのまま通り、左の筋はその下をくぐります。 | Each midrib is one smooth line of tangent arcs: a single line from the leaf's tip that opens into a ribbon towards the foot. Four blocks of blade stand outside each midrib and one long blade inside it, and each is ruled with white rib lines at equal steps between the lines measured at its two ends. The right leaf lies over the left at the foot: its midrib is whole, and the left one passes under it. |
 | `daki-basho` note | 筋の通った二枚の葉が中央を囲みます。下で葉柄が交差します。 | Two ribbed leaves curve around an open centre. Their stalks cross at the foot. |
 | `daki-basho` source, place | 右頁、二段目、右から二列目「たきはせを」 | right page, second row, second column from the right: たきはせを |
 | `itsutsu-renge` name | 五つ蓮華 (いつつれんげ) | Five lotus pods |
