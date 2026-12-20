@@ -107,6 +107,7 @@ All notable changes to this project are written here. The format follows
 
 - **三つ鉄線 (`mitsu-tessen`).** A clematis of three whirling petals, from frame 34 of the 1892 crest book. 1892年の紋帳の34コマから、三枚の花びらが風車のように並ぶ鉄線を描きました。
 - **三階松 (`sangai-matsu`).** Three pine crowns stacked on one trunk, without a ring, from the 1892 book’s 三がいまつ cell (frame 30). The book index read this cell as 二がいまつ (二階松); it is corrected to 三がいまつ (三階松). 1892年の紋帳の30コマの「三がいまつ」から、輪のない三階松を加えました。紋帳の索引ではこの図を「二がいまつ」（二階松）と読んでいましたが、「三がいまつ」（三階松）に直しました。
+- **三つ星一つ引き (`mitsu-boshi-hitotsu-hiki`).** One level bar over three stars, from the 1892 book’s 三ッほし一ッ引 cell in frame 9. 1892年の紋帳の9コマの「三ッほし一ッ引」から、三つ星の上に棒が一本ある三つ星一つ引きを加えました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 - **上杉笹 (`uesugi-zasa`).** Two sparrows meet beak to beak over nine bamboo-grass leaves inside a ring and a fine inner ring, from the 1892 book’s 上杉ささ cell (frame 38). 1892年の紋帳の38コマの「上杉ささ」から、輪と細い内側の輪の中で九枚の笹の葉の上に二羽の雀が向かい合う上杉笹を加えました。
 

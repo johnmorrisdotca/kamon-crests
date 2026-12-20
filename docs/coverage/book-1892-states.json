@@ -730,7 +730,10 @@
       ]
     },
     "9-L-4-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mitsu-boshi-hitotsu-hiki"
+      ]
     },
     "10-R-1-1": {
       "status": "drawn",
@@ -7065,8 +7068,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1025,
-      "missing": 215,
+      "drawn": 1026,
+      "missing": 214,
       "held": 56
     },
     "frames": {
@@ -7096,8 +7099,8 @@
       },
       "9": {
         "cells": 32,
-        "drawn": 17,
-        "missing": 11,
+        "drawn": 18,
+        "missing": 10,
         "held": 4
       },
       "10": {
@@ -7368,8 +7371,8 @@
       },
       "9L": {
         "cells": 16,
-        "drawn": 6,
-        "missing": 8,
+        "drawn": 7,
+        "missing": 7,
         "held": 2
       },
       "10R": {

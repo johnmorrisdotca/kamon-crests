@@ -131,6 +131,31 @@ export const mitsuBoshiNiHitotsuHikiryo = defineCrest({
   },
 });
 
+export const mitsuBoshiHitotsuHiki = defineCrest({
+  id: "mitsu-boshi-hitotsu-hiki",
+  name: { en: "Three stars under one bar", ja: "三つ星一つ引き" },
+  reading: "みつほしひとつひき",
+  romaji: "mitsuhoshi hitotsu hiki",
+  frame: "none",
+  motifs: [{ motif: "star", count: 3, arrangement: "triangle" }, { motif: "bar", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["三ッほし一ッ引"],
+  note: {
+    en: "The book has two cells with this label. This one has the bar over the stars; the other, in frame 10, has it under them and is 三つ星に一つ引両.",
+    ja: "紋帳には同じ名前の図が二つあります。この図は棒が星の上にあります。もう一つは10コマにあり、棒が星の下にある「三つ星に一つ引両」です。",
+  },
+  measured: "Measured from the book's cell in its pixels. The cell is drawn in outline and the sizes are taken to the outer edge of its lines. The three circles are 93 to 98 across (mean 95.6), with their centres 103, 103 and 107 apart (mean 104.3), one above two; the print's upper circle sits about 3 left of the middle of the lower two. The bar is a plain rectangle 207.5 long and 47.5 high, 10.5 above the upper circle, and its middle is 2 left of that circle's. The drawing makes the three circles equal on an equilateral triangle with sides of 104, sets the bar square over their middle, and puts the crest's centre on the smallest circle that holds it, 0.6406 of the print's size.",
+  construction: {
+    en: "Three discs of one size, 30.6 in radius, stand on an equilateral triangle, one above two, with about 5.4 of white between them. Their centres are (0, 1.5), (33.3, -56.2) and (-33.3, -56.2). A level bar lies over them, 66.5 to each side between the level lines at 38.8 and 69.2, about 6.7 clear of the upper disc. Its corners and the lower discs reach the layout circle.",
+    ja: "同じ大きさの円を三つ、正三角形の頂点に、上に一つ、下に二つ並べます。円の半径は30.6で、中心は (0, 1.5)、(33.3, -56.2)、(-33.3, -56.2)、円と円のすき間は約5.4です。その上に横長の棒を一本置きます。棒は 38.8 と 69.2 の水平線の間にあり、中心から左右に66.5、上の円からは約6.7離れています。棒の角と下の二つの円は外の円に届きます。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 9, place: { en: "left page, fourth row, fourth column from the right: 三ッほし一ッ引 (one bar over three discs; measured, and drawn with compass and ruler)", ja: "左頁、四段目、右から四列目「三ッほし一ッ引」（三つの円の上に棒が一本ある図。寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-21", measured: true },
+  build(c) {
+    for (const at of [[0, 1.5], [33.3, -56.2], [-33.3, -56.2]] as V[]) c.fill("star", toPath([disc(at, 30.6)], PLACING));
+    c.fill("bar", toPath([bar(0, 66.5, 38.8, 69.2)], PLACING));
+  },
+});
+
 export const itsutsuIshi = defineCrest({
   id: "itsutsu-ishi",
   name: { en: "Five stones", ja: "五つ石" },

@@ -1203,6 +1203,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 
 三階松 (`sangai-matsu`) was measured from [frame 30 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/30) (left page, third row, second column from the right, 三がいまつ), read on 2026-12-21. 1892年の紋帳30コマ（左頁、三段目、右から二列目「三がいまつ」）を2026年12月21日に読み、寸法を測りました。
 
+三つ星一つ引き (`mitsu-boshi-hitotsu-hiki`) was measured from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (left page, fourth row, fourth column from the right, 三ッほし一ッ引), read on 2026-12-21. 1892年の紋帳9コマ（左頁、四段目、右から四列目「三ッほし一ッ引」）を2026年12月21日に読み、寸法を測りました。
+
 蔓団扇 (`tsuru-uchiwa`) was measured from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (right page, third row, second column from the right, うちは), read on 2026-12-09. 1892年の紋帳26コマ（右頁、三段目、右から二列目「うちは」）を2026年12月9日に読み、寸法を測りました。
 
 軍配団扇 (`gunbai-uchiwa`) was measured from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (right page, fourth row, first column from the right, ぐんばいうちは), read on 2026-12-09. 1892年の紋帳26コマ（右頁、四段目、右から一列目「ぐんばいうちは」）を2026年12月9日に読み、寸法を測りました。
