@@ -10139,6 +10139,16 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 63 guides, 5 shapes, 83 steps.
 
+## Battle axe · 鉞 (`masakari`)
+
+One broad axe head on an upright shaft, with no ring. Its bevel and three short marks are picked out in fine white gaps.
+
+幅の広い鉞を一本、柄をまっすぐ立てて、輪なしで描きます。刃の境と三本の短い線を細い白のすき間で表します。
+
+Variant: No cell of its own in the 1892 crest book: the book prints no axe alone; its 細二本まさかり (frame 30, left page, first row, first column from the right), the package's hoso-nihon-masakari, stands two such axes side by side in a thin ring, and its other axes are crossed or turned in threes and fives. This is one axe of that cell, on the centre, without the ring and 1.42 times the size. (1892年の紋帳に、この紋そのものの図はありません。紋帳に、鉞一本だけの図はありません。「細二本まさかり」（30コマ、左頁、一段目、右から一列目。このパッケージの「細二本鉞」）は同じ鉞を二本、細い輪の中に並べた形で、ほかの鉞の図は、交差させた形や、三本、五本を回した形です。この紋は、その図の鉞一本を、輪なしで中心に置き、1.42倍の大きさで描いたものです。)
+
+29 guides, 2 shapes, 42 steps.
+
 ## Two parallel axes in a thin ring · 細二本鉞 (`hoso-nihon-masakari`)
 
 Two broad axe heads face the same way on parallel upright shafts. Their bevels and three short marks are picked out in fine white gaps.
