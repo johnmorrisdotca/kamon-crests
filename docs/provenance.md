@@ -7130,17 +7130,17 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## Mount Fuji · 富士の山 (`fuji-no-yama`)
 
-Strike a symmetric dome above the two slopes and cut its sides as matching white channels. Fill the enclosed mountain and keep the open mist gaps between the three rightward wisps and the two lobes of the lower curl.
+Ink every printed line as a band of the thread weight and leave white on both sides. Strike a half circle for the middle peak over two upright sides that splay at the foot. Round each shoulder off the peak's side and run it down the slope. Rule the mist lines level, roll the left end of the two upper wisps into hooks of one radius, and carry the lowest wisp round the two lobes of the curl and out to the left as the foot of the mountain.
 
-左右対称の丸い頂を斜面の間に打ち、両側に同じ形の白い筋を抜きます。山は塗り、右へ伸びる霞三本と下の巻きの二つのふくらみの間を白く残します。
+紋帳の線を糸線の太さの帯にして、両側を白く残します。中央の頂は半円を打ち、両脇をまっすぐ下ろして、下で外へ開きます。肩は頂の脇から丸く回して、斜面へ下ろします。霞の線は水平に引き、上の二本は左の端を同じ半径で巻きます。いちばん下の一本は巻きの二つのふくらみを回り、山のすそとして左へ伸ばします。
 
-Note: A round summit rises above two shoulders. Three hooked wisps and an open S-shaped curl form the mist. (丸い頂の両側に肩があります。右の三本の巻きとすそのＳ字で霞を描きます。)
+Note: Drawn in line, as the book prints it: a round middle peak between two shoulders, three hooked wisps of mist at the right and a two-lobed curl at the foot. (紋帳のとおり、線で描きます。丸い頂の両側に肩があり、右に先を巻いた霞が三本、すそに二つのふくらみの巻きがあります。)
 
-Measured: From frame 29 in crop pixels: the summit reaches y = 26 and the shoulder junctions were levelled at y = 47. The 21-pixel summit radius comes from its measured span. The two 3.8-pixel channels are reflected and end at their mean height. The rightward wisp tips are near x = 324, 271 and 243, with open rolls below each. The two lobes of the lower S end near y = 264. The scale is 0.526 page units per pixel.
+Measured: From frame 29 in crop pixels (the crop's corner is at 3030, 580 of the full-size frame), at the middle of the printed lines, which are about 4 pixels wide and are drawn at the thread weight, 2.4. The middle peak is a half circle of radius 21 about (178, 58). Its sides are upright to y = 100 and splay to 34.5 from the axis at y = 145, near the mean of the print's 33.5 on the left and 36 on the right. The shoulders leave the peak at y = 57, and the two slopes are made the same down to y = 110, where both are 60 from the axis. Below that each is drawn as printed: the left slope runs through (94, 180) to the foot line at x = 43.5, the right slope to the top wisp at x = 271. The mist lines are ruled level at y = 166, 189.5, 210.5, 225, 242.5, 256.5 and 274. The print's foot line falls about 5 pixels towards its left end and is drawn level at 242.5, the height of the line across the curl. The open ends are at x = 336, 281 and 252 on the right and x = 29 on the left. The two rolled hooks are both of radius 9, turned through three eighths of a circle and run straight back onto the next line. The scale is 0.536 page units per pixel.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, right page, second row, second column from the right: ふじの山 (右頁、二段目、右から二列目「ふじの山」); public domain (保護期間満了); read 2026-12-09.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 29, right page, second row, second column from the right: ふじの山 (右頁、二段目、右から二列目「ふじの山」); public domain (保護期間満了); read 2026-12-21.
 
-39 guides, 1 shapes, 77 steps.
+67 guides, 1 shapes, 94 steps.
 
 ## Three stars · 三つ星 (`mitsu-boshi`)
 

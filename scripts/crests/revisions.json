@@ -101,7 +101,7 @@
   "eiraku-sen": [{"revision":1,"version":"0.22.0","hash":"4d693df2205c262c"}],
   "fuji-hanabishi": [{"revision":1,"version":"1.17.0","hash":"b7e0047196a21133"}],
   "fuji-no-maru": [{"revision":1,"version":"0.35.0","hash":"62fd85e3cbd23431"}],
-  "fuji-no-yama": [{"revision":1,"version":"1.17.0","hash":"e5f0f05c37667e2c"}],
+  "fuji-no-yama": [{"revision":1,"version":"1.17.0","hash":"e5f0f05c37667e2c"},{"revision":2,"version":"next","hash":"d852d4a0eb188948"}],
   "fuki-no-yukiwa": [{"revision":1,"version":"0.36.0","hash":"d3ef5c6c6b097fc9"}],
   "fukura-suzume": [{"revision":1,"version":"0.20.0","hash":"dcb433e9e7abd2be"}],
   "fukuro": [{"revision":1,"version":"0.31.0","hash":"8f796c87aab4cf07"},{"revision":2,"version":"1.17.0","hash":"d4613d2ba9ca3a67"}],
