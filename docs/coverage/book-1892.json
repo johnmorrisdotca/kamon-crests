@@ -943,7 +943,7 @@
   {"frame": 34, "page": "L", "row": 4, "col": 2, "label": "ふせんてふ", "name": "浮線蝶", "reading": "ふせんちょう", "family": "蝶", "labelConfidence": "sure", "ourId": "fusen-cho"},
   {"frame": 34, "page": "L", "row": 4, "col": 3, "label": "きくてつせん", "name": "菊鉄線", "reading": "きくてっせん", "family": "鉄線", "labelConfidence": "sure", "ourId": "kiku-tessen"},
   {"frame": 34, "page": "L", "row": 4, "col": 4, "label": "□おさの葉", "name": null, "reading": null, "family": "麻の葉", "labelConfidence": "unsure", "ourId": null},
-  {"frame": 35, "page": "R", "row": 1, "col": 1, "label": "生のおさの葉くづし", "name": "生の麻の葉崩し", "reading": "なまのあさのはくずし", "family": "麻の葉", "labelConfidence": "likely", "ourId": null},
+  {"frame": 35, "page": "R", "row": 1, "col": 1, "label": "生のおさの葉くづし", "name": "生の麻の葉崩し", "reading": "なまのあさのはくずし", "family": "麻の葉", "labelConfidence": "likely", "ourId": "nama-no-asa-no-ha-kuzushi"},
   {"frame": 35, "page": "R", "row": 1, "col": 2, "label": "あさの葉くるま", "name": "麻の葉車", "reading": "あさのはぐるま", "family": "麻", "labelConfidence": "sure", "ourId": "asa-no-ha-guruma"},
   {"frame": 35, "page": "R", "row": 1, "col": 3, "label": "だきあわ", "name": "抱き粟", "reading": "だきあわ", "family": "粟", "labelConfidence": "sure", "ourId": null},
   {"frame": 35, "page": "R", "row": 1, "col": 4, "label": "四ッあわ", "name": "四つ粟", "reading": "よつあわ", "family": "粟", "labelConfidence": "sure", "ourId": "yotsu-awa"},

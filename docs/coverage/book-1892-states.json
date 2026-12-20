@@ -5130,7 +5130,10 @@
       "status": "held"
     },
     "35-R-1-1": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "nama-no-asa-no-ha-kuzushi"
+      ]
     },
     "35-R-1-2": {
       "status": "drawn",
@@ -7074,8 +7077,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1028,
-      "missing": 212,
+      "drawn": 1029,
+      "missing": 211,
       "held": 56
     },
     "frames": {
@@ -7261,8 +7264,8 @@
       },
       "35": {
         "cells": 32,
-        "drawn": 23,
-        "missing": 7,
+        "drawn": 24,
+        "missing": 6,
         "held": 2
       },
       "36": {
@@ -7683,8 +7686,8 @@
       },
       "35R": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 4,
+        "drawn": 13,
+        "missing": 3,
         "held": 0
       },
       "35L": {
