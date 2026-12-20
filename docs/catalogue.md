@@ -1,6 +1,6 @@
 # The catalogue
 
-1113 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1114 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -617,6 +617,7 @@
 | 652 | `chuwa-ni-hitotsu-ikari` | 中輪に一つ錨 | Anchor in a ring | ikari | base | ring-thin | anchor ×1 | 726 |
 | 780 | `mitsu-tsuna-ikari` | 三つ綱錨 | Three anchors with rope | ikari | count | none | anchor ×3 | 10023 |
 | 351 | `mitsu-ireko-itomaki` | 三つ入れ子糸巻 | Three nested thread spools | itomaki | base | none | thread-spool ×3 | 618 |
+| 1150 | `itomaki` *variant* | 糸巻 | Thread spool | itomaki | arrangement | none | thread-spool ×1 | 380 |
 | 857 | `maru-ni-mitsu-yose-ito` | 丸に三つ寄せ糸 | Three gathered skeins in a circle | itomaki | arrangement | ring-medium | thread-spool ×3 | 837 |
 | 830 | `mutsu-itomaki` | 六つ糸巻 | Six thread-spool plates | itomaki | arrangement | none | thread-spool ×6 | 2199 |
 | 50 | `uchiwa` *variant* | 団扇 | Round fan | uchiwa | base | none | round-fan ×1 | 3013 |

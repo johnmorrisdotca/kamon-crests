@@ -7665,6 +7665,16 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 19 guides, 2 shapes, 30 steps.
 
+## Thread spool · 糸巻 (`itomaki`)
+
+One concave-sided spool. Its four sides bow inward between four outward points, and a smaller profile of the same shape leaves the middle white.
+
+辺のくぼんだ糸巻を一つ描きます。四つの辺は四つの角の間で内側へ曲がり、同じ形の小さい輪郭で真ん中を白く抜きます。
+
+Variant: No cell of its own in the 1892 crest book: the book prints a single plain spool nowhere; its 三ッ入子いとまき (frame 7, left page, second row, second column from the right), the package's mitsu-ireko-itomaki, nests spools about one centre, and its 糸付いとまき (frame 7, left page, third row, second column from the right) is a board wound with thread, another form. This is the outermost spool of the nested cell alone, at the same size. (1892年の紋帳に、この紋そのものの図はありません。紋帳に、糸巻一つだけの図はありません。「三ッ入子いとまき」（7コマ、左頁、二段目、右から二列目。このパッケージの「三つ入れ子糸巻」）は、中心をそろえて糸巻を入れ子にした形で、「糸付いとまき」（7コマ、左頁、三段目、右から二列目）は糸を巻いた別の形です。この紋は、入れ子の図のいちばん外の糸巻だけを、同じ大きさで描いたものです。)
+
+11 guides, 1 shapes, 18 steps.
+
 ## Three gathered skeins in a circle · 丸に三つ寄せ糸 (`maru-ni-mitsu-yose-ito`)
 
 Three straight-sided skeins of thread point in from a ring to a round knot, a third of a turn apart. The knot's three tabs stand out between them.

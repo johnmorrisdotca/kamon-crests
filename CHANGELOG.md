@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **糸巻 (`itomaki`).** One thread spool, the outermost of the 1892 book’s nested 三ッ入子いとまき (frame 7): a variant, since the book has no cell for a single spool. 1892年の紋帳の7コマ「三ッ入子いとまき」のいちばん外の糸巻を、一つだけ描きました。紋帳にこの紋そのものの図はないので、「紋帳にない紋」です。
+
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09
