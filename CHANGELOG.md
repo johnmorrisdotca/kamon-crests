@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **丸に一の字 (`maru-ni-ichi-no-ji`), a variant.** The brushed 一 of 長門三つ星一の字 (frame 9, 長門三ッ星一の字) alone in the package's medium ring; the book has no cell for it. 1892年の紋帳に図のない変わり形です。9コマの「長門三ッ星一の字」の一の字だけを、標準の中輪に入れました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09

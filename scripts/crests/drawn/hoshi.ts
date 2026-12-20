@@ -1,5 +1,5 @@
 // Three star arrangements from frame 10 of the 1892 crest book.
-import { WEIGHT, type Builder } from "../../construct/builder.ts";
+import { RING_GAP, WEIGHT, type Builder } from "../../construct/builder.ts";
 import { DEG, angleOf, carve, circleThrough, disc, onCircle, rotated, thickArc, toPath, type V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { outline } from "./eiraku.ts";
@@ -53,15 +53,24 @@ export const chuwaNiMitsuBoshiIchiBuild = (c: Builder): void => {
   c.fill("bar", toPath([stroke], { k: 1 }));
 };
 
+const brushedOne = outline([
+  "-60,74.8 60,74.8 0,67.7",
+  "60,74.8 62.7,37.7 72.8,55.9",
+  "62.7,37.7 -62.7,37.7 0,42.2",
+  "-62.7,37.7 -60,74.8 -72.8,55.9",
+]);
+
 export const nagatoMitsuBoshiIchiBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
   for (const centre of [[0, 0], [-33, -57.1], [33, -57.1]] as V[]) c.fill("star", toPath([disc(centre, 30)], { k: 1 }));
-  const stroke = outline([
-    "-60,74.8 60,74.8 0,67.7",
-    "60,74.8 62.7,37.7 72.8,55.9",
-    "62.7,37.7 -62.7,37.7 0,42.2",
-    "-62.7,37.7 -60,74.8 -72.8,55.9",
-  ]);
-  c.fill("bar", toPath([stroke], { k: 1 }));
+  c.fill("bar", toPath([brushedOne], { k: 1 }));
+};
+
+/** 長門三つ星一の字's brushed 一 alone, in the package's medium ring: its round ends, 72.8 from the middle and 55.9 up in that crest, are set on the level line through the centre, at the ring's clearance. */
+export const maruNiIchiNoJiBuild = (c: Builder): void => {
+  c.precision(3);
+  const inner = c.ring("ring-medium");
+  const k = (inner - RING_GAP) / 72.8;
+  c.fill("bar", toPath([brushedOne], { k, at: [0, -55.9 * k] }));
 };
