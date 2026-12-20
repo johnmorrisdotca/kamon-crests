@@ -3372,6 +3372,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 139 guides, 3 shapes, 235 steps.
 
+## Three cedars · 三本杉 (`sanbon-sugi`)
+
+Stand a tall cedar on the centre line and a shorter one on each side, the same tree mirrored. The middle crown lies over the side crowns with a white line round it. Leave the descending branch cuts white.
+
+中心線に高い杉を一本立て、左右に低い杉を一本ずつ、同じ形を裏返して立てます。中央の樹冠は左右の樹冠の上に重なり、まわりに白い線を残します。斜め下へ伸びる枝の切れ込みを白く残します。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, left page, row 4, first column from the right: 丸に三本杉, without its ring (measured, and drawn with compass and ruler) (左頁、四段目、右から一列目「丸に三本杉」の輪を除いたもの（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+
+Variant: No cell of its own in the 1892 crest book: the book prints the three cedars only in a ring, 丸に三本杉 (frame 45, left page, fourth row, first column from the right), the package's maru-ni-sanbon-sugi. These are that cell's three cedars without the ring, unchanged but for their size: 1.14 times as large about the centre, so the feet of the side trunks, the farthest points, are 94.5 of the page's 96 from the centre. (1892年の紋帳に、この紋そのものの図はありません。紋帳の三本杉は、輪に入った「丸に三本杉」（45コマ、左頁、四段目、右から一列目。このパッケージの「丸に三本杉」）だけです。この紋は、その図の三本の杉を輪なしで描いたものです。変えたのは大きさだけで、中心のまわりに1.14倍にしています。いちばん外にある左右の幹の下の端は、頁の96に対して中心から94.5のところです。)
+
+277 guides, 3 shapes, 435 steps.
+
 ## Three cedars in a circle · 丸に三本杉 (`maru-ni-sanbon-sugi`)
 
 Strike the ring. Stand a tall cedar on the centre line and a shorter one on each side, the same tree mirrored. The middle crown lies over the side crowns with a white line round it. Leave the descending branch cuts white.
