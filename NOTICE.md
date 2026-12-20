@@ -1123,6 +1123,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 
 一つ河骨 (`hitotsu-kohone`) is the leaf and stalk of 丸に一つ河骨 (`maru-ni-hitotsu-kohone`, frame 33 of the 1892 crest book, right page, second row, fourth column from the right, 丸ニ一ッこうほね) without the ring; the book has no cell for it. 1892年の紋帳に、この紋そのものの図はありません。33コマ（右頁、二段目、右から四列目「丸ニ一ッこうほね」）から描いた「丸に一つ河骨」の葉と茎を、輪なしで描いたものです。
 
+三本杉 (`sanbon-sugi`) is the three cedars of 丸に三本杉 (`maru-ni-sanbon-sugi`, frame 45 of the 1892 crest book, left page, fourth row, first column from the right, 丸に三本杉) without the ring; the book has no cell for it. 1892年の紋帳に、この紋そのものの図はありません。45コマ（左頁、四段目、右から一列目「丸に三本杉」）から描いた「丸に三本杉」の三本の杉を、輪なしで描いたものです。
+
 蔓団扇 (`tsuru-uchiwa`) was measured from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (right page, third row, second column from the right, うちは), read on 2026-12-09. 1892年の紋帳26コマ（右頁、三段目、右から二列目「うちは」）を2026年12月9日に読み、寸法を測りました。
 
 軍配団扇 (`gunbai-uchiwa`) was measured from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (right page, fourth row, first column from the right, ぐんばいうちは), read on 2026-12-09. 1892年の紋帳26コマ（右頁、四段目、右から一列目「ぐんばいうちは」）を2026年12月9日に読み、寸法を測りました。

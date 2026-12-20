@@ -1,6 +1,6 @@
 # The catalogue
 
-1130 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1131 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -276,7 +276,8 @@
 | 454 | `maru-ni-ippon-sugi` | 丸に一本杉 | One cedar in a circle | sugi | base | ring-thin | cedar ×1 | 3532 |
 | 455 | `itowa-ni-sugi` | 糸輪に杉 | Cedar in a thin ring | sugi | form | ring-thread | cedar ×1 | 3521 |
 | 456 | `maru-ni-nihon-sugi` | 丸に二本杉 | Two cedars in a circle | sugi | arrangement | ring-thin | cedar ×2 | 7009 |
-| 890 | `maru-ni-sanbon-sugi` | 丸に三本杉 | Three cedars in a circle | sugi | arrangement | ring-thin | cedar ×3 | 10647 |
+| 1167 | `sanbon-sugi` *variant* | 三本杉 | Three cedars | sugi | arrangement | none | cedar ×3 | 10734 |
+| 890 | `maru-ni-sanbon-sugi` | 丸に三本杉 | Three cedars in a circle | sugi | frame | ring-thin | cedar ×3 | 10647 |
 | 457 | `daki-sumire` | 抱き菫 | Embracing violets | sumire | base | none | violet ×2 | 3189 |
 | 429 | `sekichiku` | 石竹 | China pink | sekichiku | base | none | china-pink ×1 | 4787 |
 | 433 | `fusen-sekichiku` | 浮線石竹 | Floating-line China pink | sekichiku | form | none | china-pink ×1 | 3922 |
