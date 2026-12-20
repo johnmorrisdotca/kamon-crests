@@ -2433,15 +2433,19 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `kabuto-gai` name | 兜貝 (かぶとがい) | Helmet shell |
 | `kabuto-gai` construction | なめらかな貝と筋のある貝を七枚ずつ交互に置き、高い位置の蝶番から広げます。手前の貝を奥の貝に重ね、細い白いすき間で分けます。 | Seven smooth shells alternate with seven ribbed shells. The shells fan out from a high hinge, with the front shells overlapping the ones behind along fine white seams. |
 | `kabuto-gai` source, place | 右頁、一段目、右から三列目「かぶと貝」 | right page, first row, third column from the right: かぶと貝 |
-| `chuwa-ni-hitotsu-itayagai` name | 中輪に一つ板屋貝 (ちゅうわにひとついたやがい) | One scallop in a medium ring |
-| `chuwa-ni-hitotsu-itayagai` construction | 中輪の中に、丸いちょうつがいから上へ広がる八本のすじを収めます。すじは丸い先に向かって広がります。左右には耳が下がり、それぞれ三本の細い弧の溝を入れます。 | Eight plain ribs spread upwards from a rounded hinge inside a medium ring. Each rib widens towards a rounded end. A grooved ear hangs below the ribs at either side, with three narrow arc-shaped cuts in each ear. |
-| `chuwa-ni-hitotsu-itayagai` source, place | 右頁、一段目、右から一列目「中ワニ一ッいたや貝」（寸法を測り、コンパスと定規で描いたもの） | right page, row 1, first column from the right: 中ワニ一ッいたや貝 (measured, and drawn with compass and ruler) |
+| `itayagai` name | 板屋貝 (いたやがい) | Scallop shell |
+| `itayagai` construction | 「中輪に一つ板屋貝」の板屋貝を、輪なしで描きます。丸いちょうつがいから上へ、八本のすじが広がります。すじは丸い先に向かって広がります。左右には耳が下がり、それぞれ三本の細い弧の溝を入れます。両はしのすじの丸い先が外円に接するまで大きくし、耳の下の先も外円の近くまで届くように置きます。 | The scallop of the medium-ring crest with no ring. Eight plain ribs spread upwards from a rounded hinge, each widening towards a rounded end. A grooved ear hangs below the ribs at either side, with three narrow arc-shaped cuts in each ear. The scallop is enlarged until the round ends of its two corner ribs touch the outer circle, and it stands so that the ears' lower tips come almost as far out. |
+| `itayagai` source, place | 右頁、一段目、右から一列目「中ワニ一ッいたや貝」の輪を除いたもの（寸法を測り、コンパスと定規で描いたもの） | right page, row 1, first column from the right: 中ワニ一ッいたや貝, without its ring (measured, and drawn with compass and ruler) |
+| `itayagai` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳にある一つの板屋貝は、輪に入った「中ワニ一ッいたや貝」（7コマ、右頁、一段目、右から一列目。このパッケージの「中輪に一つ板屋貝」）だけです。この紋は、その紋の板屋貝を輪なしで描き、外円いっぱいに大きくしたものです。 | No cell of its own in the 1892 crest book: the book prints the single scallop only in a ring, 中ワニ一ッいたや貝 (frame 7, right page, first row, first column from the right), the package's chuwa-ni-hitotsu-itayagai. This is that crest's scallop without the ring, enlarged to fill the outer circle. |
 | `mukai-itayagai` name | 向かい板屋貝 (むかいいたやがい) | Facing scallop shells |
 | `mukai-itayagai` construction | 板屋貝を二つ、蝶番を向かい合わせて置きます。筋には、丸いくぼみと短い白い線を交互に入れます。 | Two scallops face one another at their hinges. The ribs alternate between round pits and short white seams. |
 | `mukai-itayagai` source, place | 右頁、二段目、右から一列目「向ひいたや貝」 | right page, second row, first column from the right: 向ひいたや貝 |
 | `yotsu-itayagai` name | 四つ板屋貝 (よついたやがい) | Four scallop shells |
 | `yotsu-itayagai` construction | 中心に小さな空きを残し、板屋貝を四方へ広げます。丸い先の筋に、小さなくぼみと白い線を入れます。 | Four scallops spread outward from a small opening. Each fan is made from rounded ribs marked with small pits and seams. |
 | `yotsu-itayagai` source, place | 右頁、四段目、右から一列目「四ッいたや貝」 | right page, fourth row, first column from the right: 四ッいたや貝 |
+| `chuwa-ni-hitotsu-itayagai` name | 中輪に一つ板屋貝 (ちゅうわにひとついたやがい) | One scallop in a medium ring |
+| `chuwa-ni-hitotsu-itayagai` construction | 中輪の中に、丸いちょうつがいから上へ広がる八本のすじを収めます。すじは丸い先に向かって広がります。左右には耳が下がり、それぞれ三本の細い弧の溝を入れます。 | Eight plain ribs spread upwards from a rounded hinge inside a medium ring. Each rib widens towards a rounded end. A grooved ear hangs below the ribs at either side, with three narrow arc-shaped cuts in each ear. |
+| `chuwa-ni-hitotsu-itayagai` source, place | 右頁、一段目、右から一列目「中ワニ一ッいたや貝」（寸法を測り、コンパスと定規で描いたもの） | right page, row 1, first column from the right: 中ワニ一ッいたや貝 (measured, and drawn with compass and ruler) |
 | `chuwa-ni-shiriawase-hamaguri` name | 中輪に尻合わせ蛤 (ちゅうわにしりあわせはまぐり) | Back-to-back clams in a medium ring |
 | `chuwa-ni-shiriawase-hamaguri` construction | 中輪の中に蛤を三つ収め、三角の白を囲んで外を向けます。それぞれの殻の広い上側に、左右四本ずつ成長線を弧で入れます。弧をつないで二枚の殻を分け、小さな弧でちょうつがいを表します。 | Three clams face outwards from a triangular opening inside a medium ring. The wide upper part of each shell is cut by four paired growth marks. A compound arc separates the two valves and a small arc marks the hinge. |
 | `chuwa-ni-shiriawase-hamaguri` source, place | 左頁、一段目、右から四列目「中ワニ尻合蛤」（寸法を測り、コンパスと定規で描いたもの） | left page, row 1, fourth column from the right: 中ワニ尻合蛤 (measured, and drawn with compass and ruler) |

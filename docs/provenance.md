@@ -5832,17 +5832,19 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 123 guides, 15 shapes, 272 steps.
 
-## One scallop in a medium ring · 中輪に一つ板屋貝 (`chuwa-ni-hitotsu-itayagai`)
+## Scallop shell · 板屋貝 (`itayagai`)
 
-Eight plain ribs spread upwards from a rounded hinge inside a medium ring. Each rib widens towards a rounded end. A grooved ear hangs below the ribs at either side, with three narrow arc-shaped cuts in each ear.
+The scallop of the medium-ring crest with no ring. Eight plain ribs spread upwards from a rounded hinge, each widening towards a rounded end. A grooved ear hangs below the ribs at either side, with three narrow arc-shaped cuts in each ear. The scallop is enlarged until the round ends of its two corner ribs touch the outer circle, and it stands so that the ears' lower tips come almost as far out.
 
-中輪の中に、丸いちょうつがいから上へ広がる八本のすじを収めます。すじは丸い先に向かって広がります。左右には耳が下がり、それぞれ三本の細い弧の溝を入れます。
+「中輪に一つ板屋貝」の板屋貝を、輪なしで描きます。丸いちょうつがいから上へ、八本のすじが広がります。すじは丸い先に向かって広がります。左右には耳が下がり、それぞれ三本の細い弧の溝を入れます。両はしのすじの丸い先が外円に接するまで大きくし、耳の下の先も外円の近くまで届くように置きます。
 
-Measured: The cell has a ring about 295 pixels across, with an upright fan about 226 across at the shoulders. The fan has eight plain radial ribs about 15 degrees apart, two broad hanging ears and one rounded hinge below. The drawing uses the package's medium ring, eight ribs on a 15-degree pitch and three rounded grooves on each ear.
+Measured: No new measurement: the scallop is the one the package drew from the 中ワニ一ッいたや貝 of the 1892 crest book (frame 7, right page, row 1, column 1 from the right), with its eight plain ribs on a 15-degree pitch, its two hanging ears with three grooves each and its rounded hinge. Without the ring it is 1.349 times the size it has in the medium ring. The point 8.5 over the ringed crest's centre stands on the centre here, which lets the round ends of the two corner ribs touch the outer circle while the ears' lower tips come to 95 of its 96.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 7, right page, row 1, first column from the right: 中ワニ一ッいたや貝 (measured, and drawn with compass and ruler) (右頁、一段目、右から一列目「中ワニ一ッいたや貝」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 7, right page, row 1, first column from the right: 中ワニ一ッいたや貝, without its ring (measured, and drawn with compass and ruler) (右頁、一段目、右から一列目「中ワニ一ッいたや貝」の輪を除いたもの（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
-46 guides, 5 shapes, 81 steps.
+Variant: No cell of its own in the 1892 crest book: the book prints the single scallop only in a ring, 中ワニ一ッいたや貝 (frame 7, right page, first row, first column from the right), the package's chuwa-ni-hitotsu-itayagai. This is that crest's scallop without the ring, enlarged to fill the outer circle. (1892年の紋帳に、この紋そのものの図はありません。紋帳にある一つの板屋貝は、輪に入った「中ワニ一ッいたや貝」（7コマ、右頁、一段目、右から一列目。このパッケージの「中輪に一つ板屋貝」）だけです。この紋は、その紋の板屋貝を輪なしで描き、外円いっぱいに大きくしたものです。)
+
+45 guides, 4 shapes, 77 steps.
 
 ## Facing scallop shells · 向かい板屋貝 (`mukai-itayagai`)
 
@@ -5867,6 +5869,18 @@ Measured: The four hinges point towards an opening, and the rounded tips of the 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 7, right page, fourth row, first column from the right: 四ッいたや貝 (右頁、四段目、右から一列目「四ッいたや貝」); public domain (保護期間満了); read 2026-11-26.
 
 46 guides, 8 shapes, 127 steps.
+
+## One scallop in a medium ring · 中輪に一つ板屋貝 (`chuwa-ni-hitotsu-itayagai`)
+
+Eight plain ribs spread upwards from a rounded hinge inside a medium ring. Each rib widens towards a rounded end. A grooved ear hangs below the ribs at either side, with three narrow arc-shaped cuts in each ear.
+
+中輪の中に、丸いちょうつがいから上へ広がる八本のすじを収めます。すじは丸い先に向かって広がります。左右には耳が下がり、それぞれ三本の細い弧の溝を入れます。
+
+Measured: The cell has a ring about 295 pixels across, with an upright fan about 226 across at the shoulders. The fan has eight plain radial ribs about 15 degrees apart, two broad hanging ears and one rounded hinge below. The drawing uses the package's medium ring, eight ribs on a 15-degree pitch and three rounded grooves on each ear.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 7, right page, row 1, first column from the right: 中ワニ一ッいたや貝 (measured, and drawn with compass and ruler) (右頁、一段目、右から一列目「中ワニ一ッいたや貝」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+
+46 guides, 5 shapes, 81 steps.
 
 ## Back-to-back clams in a medium ring · 中輪に尻合わせ蛤 (`chuwa-ni-shiriawase-hamaguri`)
 

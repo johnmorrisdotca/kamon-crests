@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **板屋貝 (`itayagai`).** The single scallop with no ring, a variant: the 1892 crest book prints it only in a ring (frame 7), and this is that scallop without the ring. 1892年の紋帳に図のない「板屋貝」を、7コマの「中ワニ一ッいたや貝」の板屋貝を輪なしで描いた「紋帳にない紋」として加えました。
+
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09
