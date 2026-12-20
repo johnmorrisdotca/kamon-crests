@@ -8304,6 +8304,16 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 137 guides, 5 shapes, 177 steps.
 
+## Woven hat · 笠 (`kasa`)
+
+Strike a rounded woven canopy, with no ring. Curve two complete ties under its brim, with one crossing in front and a short tail attached to each.
+
+輪のない丸い笠を打ちます。縁の下で紐を二つ巻いて交差させ、それぞれに短い端をつなぎます。
+
+Variant: No cell of its own in the 1892 crest book: the book prints this hat alone nowhere; its 丸にかさ (frame 16, right page, third row, fourth column from the right), the package's maru-ni-kasa, has it in a thin ring, and its other hats are other forms. This is that cell's hat and ties without the ring, one and a quarter times the size, so that the brim's tips stand at the layout circle. (1892年の紋帳に、この紋そのものの図はありません。紋帳に、この笠だけの図はありません。「丸にかさ」（16コマ、右頁、三段目、右から四列目。このパッケージの「丸に笠」）は細い輪に入った形で、ほかの笠の図は形がちがいます。この紋は、その図の笠と紐を輪なしで描いたものです。大きさは1.25倍で、つばの両端が外の円にとどきます。)
+
+32 guides, 11 shapes, 53 steps.
+
 ## Woven hat in a circle · 丸に笠 (`maru-ni-kasa`)
 
 Strike a rounded woven canopy inside a thin ring. Curve two complete ties under its brim, with one crossing in front and a short tail attached to each.

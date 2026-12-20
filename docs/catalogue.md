@@ -1,6 +1,6 @@
 # The catalogue
 
-1115 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1116 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -669,6 +669,7 @@
 | 266 | `gaku-ni-nihachi` | 額に二八 | Plaque with the characters two and eight | gaku | form | none | framed-plaque ×1 | 2088 |
 | 852 | `maru-ni-sanbon-gasa` | 丸に三本傘 | Three umbrellas in a ring | karakasa | base | ring-medium | umbrella ×3 | 2920 |
 | 736 | `hanagasa-yonezawa` | 花笠米沢 | Yonezawa flower hat | kasa | base | none | conical-hat ×1 | 5908 |
+| 1152 | `kasa` *variant* | 笠 | Woven hat | kasa | form | none | conical-hat ×1 | 1709 |
 | 777 | `maru-ni-kasa` | 丸に笠 | Woven hat in a circle | kasa | form | ring-thin | conical-hat ×1 | 1721 |
 | 851 | `mitsu-kasa-no-maru` | 三つ笠の丸 | Three hats in a round | kasa | count | none | conical-hat ×3 | 1675 |
 | 871 | `yagyu-gasa` | 柳生笠 | Yagyū hats | kasa | arrangement | none | conical-hat ×2 | 2099 |
