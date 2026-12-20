@@ -4,9 +4,9 @@ import type { Circle, Region, V } from "../../construct/compass.ts";
 import { fillPart, layerParts } from "../library/layers.ts";
 
 // りやうの瓜, frame 14 R r3c1, in the page's units about the crest's centre (y up): the band between circles of 90 and 70, a heart
-// of 25, a cap of three round lobes (15 about points 20 either side of the axis and 72 out, 16 about a point 80 out), and a tongue
+// of three round lobes (17.5 about a point 8.5 out, half way between two tongues), a cap of three round lobes (15 about points 20 either side of the axis and 72 out, 16 about a point 80 out), and a tongue
 // that is a circle of 18 about a point 49 out with a ruled side from each flank to the centre, stopped 3 short of it.
-export const RYO_NO_MOKKO = { band: [90, 70], heart: 25, lobe: [20, 72, 15], dome: [80, 16], tongue: [49, 18], hub: 3, vein: [11, 61, 3], white: 2 } as const;
+export const RYO_NO_MOKKO = { band: [90, 70], heart: [8.5, 17.5], lobe: [20, 72, 15], dome: [80, 16], tongue: [49, 18], hub: 3, vein: [11, 61, 3], white: 2 } as const;
 
 /** The band lies under the caps, and each tongue lies over its cap and the heart. */
 export function ryoNoMokkoBuild(c: Builder): void {
@@ -30,7 +30,7 @@ export function ryoNoMokkoBuild(c: Builder): void {
   const places = [0, 120, 240].map((turn) => ({ k: 1, turn }));
   layerParts(c, () => {
     fillPart(c, "quince-lobes", [disc(centre, band[0]), disc(centre, band[1])], { k: 1 });
-    fillPart(c, "quince-lobes", [disc(centre, heart)], { k: 1 });
+    for (const place of places) fillPart(c, "quince-lobes", [disc(onCircle(centre, heart[0], 30 * DEG), heart[1])], place);
     for (const place of places) fillPart(c, "quince-lobes", cap, place, white);
     for (const place of places) fillPart(c, "quince-lobes", leaf, place, white);
   }, true);
