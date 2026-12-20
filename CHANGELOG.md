@@ -10,6 +10,10 @@ All notable changes to this project are written here. The format follows
 
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
+### Changed
+
+- **りょうの木瓜 (`ryo-no-mokko`) is redrawn from frame 14** of the 1892 crest book. Each cap is now three round lobes with the middle one farthest out, each tongue a round-ended leaf with straight sides to the centre, and the heart is the size the cell shows between the tongues. 1892年の紋帳の14コマから描き直しました。ふくらみは丸を三つ合わせた形にし、舌形は先を丸く、両わきをまっすぐにして、中心の丸は紋帳の図の大きさに合わせました。
+
 ## [1.17.0] - 2026-12-09
 
 ### Added

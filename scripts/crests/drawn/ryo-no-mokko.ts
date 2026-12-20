@@ -1,32 +1,37 @@
 import type { Builder } from "../../construct/builder.ts";
-import { bowedArc, carve, disc, reversedRun, thickArc, thickSeg } from "../../construct/compass.ts";
-import type { Region, V } from "../../construct/compass.ts";
+import { DEG, arcTo, carve, carveWhere, disc, onCircle, reversedRun, thickSeg, vdist } from "../../construct/compass.ts";
+import type { Circle, Region, V } from "../../construct/compass.ts";
 import { fillPart, layerParts } from "../library/layers.ts";
 
-/** Frame 14 R r3c1: the band sits under the caps, and the tongues cross the caps and heart. */
+// りやうの瓜, frame 14 R r3c1, in the page's units about the crest's centre (y up): the band between circles of 90 and 70, a heart
+// of 25, a cap of three round lobes (15 about points 20 either side of the axis and 72 out, 16 about a point 80 out), and a tongue
+// that is a circle of 18 about a point 49 out with a ruled side from each flank to the centre, stopped 3 short of it.
+export const RYO_NO_MOKKO = { band: [90, 70], heart: 25, lobe: [20, 72, 15], dome: [80, 16], tongue: [49, 18], hub: 3, vein: [11, 61, 3], white: 2 } as const;
+
+/** The band lies under the caps, and each tongue lies over its cap and the heart. */
 export function ryoNoMokkoBuild(c: Builder): void {
-  c.precision(4);
-  const k = 0.63;
-  const at = ([x, y]: V): V => [x - 169, 160 - y];
-  const outline = (stations: [V, number][]): Region => stations.map(([p, bow], i) => bowedArc(at(p), at(stations[(i + 1) % stations.length][0]), bow));
-  const cap = outline([
-    [[138, 26], 7], [[161, 11], 5], [[185, 16], 3], [[192, 26], 3],
-    [[214, 29], 8], [[214, 58], 8], [[189, 75], 4], [[163, 74], 3],
-    [[136, 82], 6], [[111, 69], 8], [[110, 34], 3],
-  ]);
-  const tongue = outline([
-    [[163, 55], 7], [[181, 76], 4], [[173, 114], 2], [[165, 156], 4],
-    [[143, 122], 6], [[128, 90], 6], [[137, 65], 4],
-  ]);
-  const seam = bowedArc(at([159, 59]), at([162, 147]), -2.8);
-  const midrib = seam.t === "A" ? thickArc(seam.c, seam.r, 4.2, seam.a0, seam.a1) : thickSeg(seam.a, seam.b, 4.2);
-  const leaf = carve([tongue], [midrib]).map(reversedRun);
-  const ring = [disc([0, 0], 141), disc([0, 0], 115)];
-  const places = [0, 120, 240].map((turn) => ({ k, turn }));
+  const { band, heart, lobe, dome, tongue, hub, vein, white } = RYO_NO_MOKKO;
+  const centre: V = [0, 0];
+  const lobes: Circle[] = [{ c: [-lobe[0], lobe[1]], r: lobe[2] }, { c: [0, dome[0]], r: dome[1] }, { c: [lobe[0], lobe[1]], r: lobe[2] }];
+  const cap = carveWhere(lobes.flatMap((one) => disc(one.c, one.r)), (p) => lobes.some((one) => vdist(p, one.c) < one.r));
+
+  const end: Circle = { c: [0, tongue[0]], r: tongue[1] };
+  const lean = Math.asin(tongue[1] / tongue[0]);
+  const flank = (side: 1 | -1): V => onCircle(centre, Math.sqrt(tongue[0] ** 2 - tongue[1] ** 2), 90 * DEG - side * lean);
+  const foot = (side: 1 | -1): V => onCircle(centre, hub, 90 * DEG - side * lean);
+  const outline: Region = [
+    { t: "L", a: foot(1), b: flank(1) },
+    arcTo(end, flank(1), flank(-1), true),
+    { t: "L", a: flank(-1), b: foot(-1) },
+    arcTo({ c: centre, r: hub }, foot(-1), foot(1), false),
+  ];
+  const leaf = carve([outline], [thickSeg([0, vein[0]], [0, vein[1]], vein[2])]).map(reversedRun);
+
+  const places = [0, 120, 240].map((turn) => ({ k: 1, turn }));
   layerParts(c, () => {
-    fillPart(c, "quince-lobes", ring, { k });
-    fillPart(c, "quince-lobes", [disc([0, 0], 37)], { k });
-    for (const place of places) fillPart(c, "quince-lobes", [cap], place, 1.6);
-    for (const place of places) fillPart(c, "quince-lobes", leaf, place, 1.6);
+    fillPart(c, "quince-lobes", [disc(centre, band[0]), disc(centre, band[1])], { k: 1 });
+    fillPart(c, "quince-lobes", [disc(centre, heart)], { k: 1 });
+    for (const place of places) fillPart(c, "quince-lobes", cap, place, white);
+    for (const place of places) fillPart(c, "quince-lobes", leaf, place, white);
   }, true);
 }
