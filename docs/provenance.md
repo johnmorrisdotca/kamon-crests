@@ -273,6 +273,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 27 guides, 3 shapes, 41 steps.
 
+## Three joined millet heads · 三つ組み粟 (`mitsu-kumi-awa`)
+
+A figure of thin lines in a ring. Three six-sided cells meet at the centre like the meshes of a net: one above and two below, their corners stepped round three circles with the compass. The three corners farthest from the centre touch the white inside the ring. The sloping sides are ruled. Each of the five upright sides is a chain of four loops, two lines twisted together: every loop is a lens of two arcs of one radius through the same two points. The corners are rounded with the compass.
+
+輪の中の、細い線だけの紋です。六角形の目を三つ、網の目のように中心で合わせます。上に一つ、下に二つで、角はコンパスで三つの円を六つに区切って決めます。中心からいちばん遠い三つの角は、輪の内側の白にふれます。斜めの辺は定規で引きます。たての辺は五本とも、二本の線をより合わせた四つの輪のくさりにします。輪はどれも、同じ二つの点を通る同じ半径の弧二本でできたレンズ形です。角はコンパスで丸くします。
+
+Measured: From the cell, with the outside of its ring taken as 96 units (1.667 pixels to a unit): the ring is two thin lines from 87 to 96, and the top corner touches the inner one. A cell’s side is about 42, and the three cells meet at the ring’s centre. Each upright side has four loops, about 4.8 wide; the lines are about 1.5 wide. Ours has the package’s ring, so the three far corners touch its white at 75.7 and a side is 37.35. Ours has lines 2 wide and loops 9.3 long and 5.8 wide, wider than the print’s so that each stays open.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, right page, row 2, fourth column from the right: 三ッ組あわ (measured, and drawn with compass and ruler) (右頁、二段目、右から四列目「三ッ組あわ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+
+115 guides, 2 shapes, 131 steps.
+
 ## Three ginkgo leaves · 三つ銀杏 (`mitsu-icho`)
 
 Three fan-shaped leaves a third of a turn apart round a hub, filling a circle. Thirty equal small circles on one circle make the wavy edge. Between the leaves, three white lenses run from the hub to the edge, each two equal arcs. Each leaf has a ruled middle vein, an arc vein each side of it, and two small notches, each a short slit in from the rim that ends in a round hole, both cut away. The notches stand 24 degrees either side of each leaf's middle, on a crest of the wavy edge, with the hole 7 across, and are made equal where the cell's six loops stand at slightly unequal angles.

@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **三つ組み粟 (`mitsu-kumi-awa`).** Three six-sided cells joined like a net in a ring, their upright sides twisted chains of four loops, from the 三ッ組あわ cell (frame 35) of the 1892 crest book. 1892年の紋帳の35コマの「三ッ組あわ」から、輪の中に六角形の目を三つ網のように合わせ、たての辺を四つの輪のくさりにした紋を描きました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09
