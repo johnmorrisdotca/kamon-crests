@@ -34,16 +34,24 @@ const broadHead = (): Region[] => {
   return carve([head], [...bevel([-22, -29], [-22, 29]), ...grooves([-5, -1.2], [22, 1.4])]);
 };
 
-export const hosoNihonMasakariBuild = (c: Builder): void => {
-  const field = c.ring("ring-thin") - RING_GAP;
+const uprightAxe = (c: Builder, field: number, x: number): void => {
   const head = broadHead();
   const shaft = thickSeg([0, -74], [0, 72], 6.3);
-  for (const x of [-34, 34]) {
-    c.group(() => {
-      c.fill("axe", toPath([shaft], { k: field / R, at: [x, 0] }));
-      c.fill("axe", toPath(head, { k: field / 120, at: [x, 32] }), "evenodd");
-    });
-  }
+  c.group(() => {
+    c.fill("axe", toPath([shaft], { k: field / R, at: [x, 0] }));
+    c.fill("axe", toPath(head, { k: field / 120, at: [x, 32] }), "evenodd");
+  });
+};
+
+export const hosoNihonMasakariBuild = (c: Builder): void => {
+  const field = c.ring("ring-thin") - RING_GAP;
+  for (const x of [-34, 34]) uprightAxe(c, field, x);
+};
+
+/** One of the two axes, on the centre, with no ring and 1.42 times the size. */
+export const hitotsuMasakariBuild = (c: Builder): void => {
+  c.zoom(1.42);
+  uprightAxe(c, R - WEIGHT.thin - RING_GAP, 0);
 };
 
 export const hosoMitsuMasakariBuild = (c: Builder): void => {

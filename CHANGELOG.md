@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **鉞 (`masakari`).** One battle axe, one of the two of the 1892 book’s 細二本まさかり cell (frame 30), without the ring: a variant, since the book has no cell for an axe alone. 1892年の紋帳の30コマ「細二本まさかり」の鉞一本を、輪なしで描きました。紋帳にこの紋そのものの図はないので、「紋帳にない紋」です。
+
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09
