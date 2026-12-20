@@ -1,6 +1,6 @@
 # The catalogue
 
-1113 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1114 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -585,6 +585,7 @@
 | 827 | `hosokawa-kuyo` | 細川九曜 | Hosokawa nine luminaries | hoshi | arrangement | none | star ×9 | 1311 |
 | 49 | `ichimonji-mitsuboshi` | 一文字に三つ星 | One bar over three stars | hoshi | combination | none | star ×3, bar ×1 | 531 |
 | 900 | `itowa-ni-hoso-mitsu-boshi` | 糸輪に細三つ星 | Three slim stars with swords in a thread ring | hoshi | combination | ring-thread | star ×3, sword ×3 | 1118 |
+| 1150 | `mitsu-boshi-hitotsu-hiki` | 三つ星一つ引き | Three stars under one bar | hoshi | combination | none | star ×3, bar ×1 | 470 |
 | 230 | `mitsu-boshi-ni-hitotsu-hikiryo` | 三つ星に一つ引両 | Three stars over one bar | hoshi | combination | none | star ×3, bar ×1 | 428 |
 | 902 | `nagato-mitsu-boshi-ichi-no-ji` | 長門三つ星一の字 | Nagato three stars and a brushed one | hoshi | combination | none | star ×3, bar ×1 | 531 |
 | 809 | `ken-yotsu-boshi` | 剣四つ星 | Four stars with swords | hoshi | combination | none | star ×4, sword ×4 | 1175 |

@@ -142,7 +142,7 @@
   {"frame": 9, "page": "L", "row": 4, "col": 1, "label": "うら唐牡丹びし", "name": "裏唐牡丹菱", "reading": "うらからぼたんびし", "family": "牡丹", "labelConfidence": "likely", "ourId": null},
   {"frame": 9, "page": "L", "row": 4, "col": 2, "label": "糸ワニ石ぼたん", "name": "糸輪に石牡丹", "reading": "いとわにいしぼたん", "family": "牡丹", "labelConfidence": "sure", "ourId": null},
   {"frame": 9, "page": "L", "row": 4, "col": 3, "label": "長門三ッ星一の字", "name": "長門三つ星一の字", "reading": "ながとみつぼしいちのじ", "family": "星", "labelConfidence": "sure", "ourId": "ichimonji-mitsuboshi"},
-  {"frame": 9, "page": "L", "row": 4, "col": 4, "label": "三ッほし一ッ引", "name": "三つ星一つ引き", "reading": "みつほしひとつひき", "family": "星", "labelConfidence": "sure", "ourId": null},
+  {"frame": 9, "page": "L", "row": 4, "col": 4, "label": "三ッほし一ッ引", "name": "三つ星一つ引き", "reading": "みつほしひとつひき", "family": "星", "labelConfidence": "sure", "ourId": "mitsu-boshi-hitotsu-hiki"},
   {"frame": 10, "page": "R", "row": 1, "col": 1, "label": "釼四ッほし", "name": "剣四つ星", "reading": "けんよつぼし", "family": "星", "labelConfidence": "sure", "ourId": "ken-yotsu-boshi"},
   {"frame": 10, "page": "R", "row": 1, "col": 2, "label": "三ッほしくづし", "name": "三つ星崩し", "reading": "みつぼしくずし", "family": "星", "labelConfidence": "sure", "ourId": "mitsu-boshi-kuzushi"},
   {"frame": 10, "page": "R", "row": 1, "col": 3, "label": "九曜", "name": "九曜", "reading": "くよう", "family": "九曜", "labelConfidence": "sure", "ourId": "kuyo"},
