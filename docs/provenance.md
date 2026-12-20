@@ -4246,6 +4246,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 16 guides, 7 shapes, 38 steps.
 
+## Five-petalled clematis · 五葉鉄線 (`goyo-tessen`)
+
+Five equal petals whirl about a small round heart, a fifth of a turn apart, each lying over the next. A petal's outer end is three lobes, each an arc of its own circle, meeting in two notches. From the last lobe the petal's long edge is ruled straight toward the heart, and an arc that touches the ruled edge turns it into the heart. Beside the long edge the petal's edge is turned over onto the next petal: a pointed flap between the long edge, the next petal's first lobe and an arc from the heart to a point on that lobe. The flap is drawn a white line in from its three sides, so that white lines part it from both petals, and a white line parts the petals from the heart. The top lobe of each petal touches the layout circle.
+
+同じ形の花びら五枚を、小さな丸い芯のまわりに五分の一回転ずつずらして並べます。どの花びらも、となりの花びらの上に重なります。花びらの外側は三つの丸い山で、山はそれぞれ別の円の弧で、二つの切れ込みで出会います。最後の山からは、長いふちを芯に向けてまっすぐ引き、その直線に接する弧で芯につなぎます。長いふちの横では、花びらのふちが折り返って、となりの花びらの上にのっています。折り返しは先のとがった形で、長いふち、となりの花びらの最初の山、そして芯からその山の上の一点までの弧に囲まれます。折り返しは三つの辺から白い線の幅だけ内側に描くので、白い線が折り返しと二枚の花びらを分けます。花びらと芯の間にも白い線を入れます。それぞれの花びらの真ん中の山は、外円に接します。
+
+Note: The print's five petals are unequal; one petal, read from the five together, is drawn five times. (図の五枚の花びらは大きさがそろっていません。五枚を重ねて読んだ形を一枚決めて、それを五回描きました。)
+
+Measured: Frame 34, left page, row 2, column 3 from the right, in the frame's own pixels from the middle of the printed lines, x to the right and y up from the middle of the heart, for the petal that stands upright. The print's five petals were turned onto one another about the heart and one shape read from the five together; the print's petals are unequal (those on the right are larger than those on the left), and their outlines differ from the drawn petal by up to about 7 pixels. The heart is a circle of radius 22. The three lobes: a circle of radius 28.5 about (-57.5, 105.4), one of 37.5 about (-10, 127.5) and one of 28.5 about (40, 118); they meet in notches at (-47.2, 132.0) and (24.6, 142.0), and reach 148.6, 165.4 and 153.1 from the middle, where the mean of the print's five outlines reaches about 148, 165 and 153. The long edge is ruled through (43, 90) and (60.5, 110.5): it meets the last lobe at (68.4, 119.8), and from its bend at (25.9, 70) an arc of radius 82 touching it runs into the heart at (6.4, 21.0). The turned edge's under side is an arc of radius 93 from the same point of the heart to (75.1, 59.7), a point on the next petal's first lobe 33 degrees below the level of that lobe's middle. The long edge passes 3.3 from the next petal's first lobe; in the print the two lines run into one there. The top lobe's reach, 165.4, is set on the layout circle: 0.580 unit per pixel. The printed lines of the turned edge and the heart are opened as white lines 1.6 wide.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, left page, second row, third column from the right: 五ようてつせん (左頁、二段目、右から三列目「五ようてつせん」); public domain (保護期間満了); read 2026-12-21.
+
+13 guides, 6 shapes, 30 steps.
+
 ## Chrysanthemum clematis · 菊鉄線 (`kiku-tessen`)
 
 Six round petals, each ending in a small point, stand round a chrysanthemum. A petal is a circle of 37 about a point 56 out from the centre, so that it reaches 93; its point rises to the layout circle at 96 between two small circles of 5, each touching the petal's circle from outside and passing through the tip. The chrysanthemum has twelve petals on exact twelfths: each lies between two lines ruled half a white line inside its twelfth and ends in a cap of 7.5 that touches both lines, its centre 33.8 out. White lines 2.5 wide part the chrysanthemum's petals, go round the flower outside the caps, and part the petals from a disc of 6 at the middle. One clematis petal and the two chrysanthemum petals in its sixth are drawn, then stepped round six times, clockwise.
