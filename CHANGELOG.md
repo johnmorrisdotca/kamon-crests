@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **丸字の十文字 (`maruji-no-jumonji`).** A cross and the broad ring round it as one piece, with four quarter-round openings, from the 丸字の十文字 cell (frame 42) of the 1892 crest book. 1892年の紋帳の42コマの「丸字の十文字」から、十文字とまわりの太い輪が一つになり、四つの白いところが残る紋を描きました。
+
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09
