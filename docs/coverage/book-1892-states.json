@@ -6224,7 +6224,10 @@
       ]
     },
     "41-R-4-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "ore-no-mitsu-kumi-kikko"
+      ]
     },
     "41-R-4-3": {
       "status": "drawn",
@@ -7046,8 +7049,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1019,
-      "missing": 221,
+      "drawn": 1020,
+      "missing": 220,
       "held": 56
     },
     "frames": {
@@ -7269,8 +7272,8 @@
       },
       "41": {
         "cells": 32,
-        "drawn": 23,
-        "missing": 7,
+        "drawn": 24,
+        "missing": 6,
         "held": 2
       },
       "42": {
@@ -7727,8 +7730,8 @@
       },
       "41R": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 3,
+        "drawn": 13,
+        "missing": 2,
         "held": 1
       },
       "41L": {

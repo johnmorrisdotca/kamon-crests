@@ -128,6 +128,24 @@ export const hakoKikko = defineCrest({
   build: drawn.hakoKikkoBuild,
 });
 
+export const oreNoMitsuKumiKikko = defineCrest({
+  id: "ore-no-mitsu-kumi-kikko",
+  name: { en: "Bent three interlocked tortoise shells", ja: "折れの三つ組亀甲" },
+  reading: "おれのみつくみきっこう",
+  romaji: "ore no mitsu kumi kikkō",
+  frame: "none",
+  motifs: [{ motif: "tortoise-shell", count: 3, arrangement: "triangle" }],
+  families: [],
+  aliases: ["おれの三ッ組きつかう"],
+  source: cell(41, "right page, fourth row, second column from the right: おれの三ッ組きつかう", "右頁、四段目、右から二列目「おれの三ッ組きつかう」"),
+  measured: "Measured from the book's cell in its pixels. Three point-up hexagonal bands of one size, each about 106 pixels from its centre to a corner at the outer edge of its outer line, and about 14 across the band. One stands above and two below, their centres 44 to 52 pixels from the middle of the three, 49 on average, so the whole reaches 155. On a reach of 96 that is corners 65.7 from a centre, centres 30.3 from the middle and a band 8.7 across. The print is by hand and its three shells are not evenly placed: the lower two stand closer to each other than to the upper one. Ours are a third of a turn apart. Each pair of shells crosses twice. In the print the shell on top changes between the two crossings for two of the three pairs, so those shells are linked, and five of the six crossings are the same when the crest is turned a third of a turn. At the sixth, the upper crossing of the two lower shells, the print puts the lower left shell on top, which would leave that pair unlinked; ours follows the other five, so all three pairs are linked and the three shells are the same shell turned.",
+  construction: {
+    en: "Three point-up hexagonal bands of one size, one above and two below, a third of a turn apart about the centre, the top corner of the upper one on the outer circle. For each, strike a circle about its centre, step the compass round it for the six corners, and rule the sides full length, then a second hexagon inside for the band. Each band crosses each of the other two twice, passing under at one crossing and over at the other, so every pair is linked. Going clockwise from its top corner, a band passes under at its first two crossings and over at the next two. Where it passes under, it stops a thin white gap short of the band on top, on both sides.",
+    ja: "同じ大きさの、角が上を向く亀甲の帯を三つ、上に一つ、下に二つ、中心のまわりに3分の1回転ずつ離して置きます。上の亀甲のいちばん上の角は外の円の上に置きます。亀甲ごとに、その中心に円を描き、コンパスで円周を六つに区切って角を決め、辺を端から端まで引き、内側にもう一つ六角形を引いて帯にします。帯はほかの二つとそれぞれ二回交わり、一回は下を、もう一回は上を通るので、どの二つもつながります。上の角から時計回りにたどると、はじめの二回は下を、次の二回は上を通ります。下を通るところでは、上の帯の両側に細い白いすき間を残して止めます。",
+  },
+  build: drawn.oreNoMitsuKumiKikkoBuild,
+});
+
 export const chuwaNiWariKikko = defineCrest({
   id: "chuwa-ni-wari-kikko",
   name: { en: "Split tortoise shell in a medium ring", ja: "中輪に割り亀甲" },
