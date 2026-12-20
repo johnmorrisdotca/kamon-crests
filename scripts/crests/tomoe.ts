@@ -6,6 +6,11 @@ import type { Circle, Placing, Region, V } from "../construct/compass.ts";
 import { READ, SHINSEN_MONCHO } from "./books.ts";
 import { rightThreeTomoe, tomoePlateBuild } from "./drawn/tomoe-plate.ts";
 import { itakuraTomoeUnit, ringedThreeTomoe, tomoeBishiBuild, tomoeRimBuild } from "./drawn/tomoe-rim.ts";
+import { hosoMitsuDomoeBuild } from "./drawn/hoso-mitsu-domoe.ts";
+import { komochiMitsuDomoeBuild } from "./drawn/komochi-mitsu-domoe.ts";
+import { kumiTomoeBuild } from "./drawn/kumi-tomoe.ts";
+import { hanareMitsuDomoeBuild } from "./drawn/hanare-mitsu-domoe.ts";
+import { sujiIriMitsuDomoeBuild } from "./drawn/suji-iri-mitsu-domoe.ts";
 import { defineCrest, fam } from "./util.ts";
 
 // The outer circle is 100 about the centre, one unit a hundredth of its radius.
@@ -417,4 +422,114 @@ export const chuTomoeBishi = defineCrest({
   build(c) {
     tomoeBishiBuild(c, 7.4, 84, 63, 2.4, 47, 40);
   },
+});
+
+export const hosoMitsuDomoe = defineCrest({
+  id: "hoso-mitsu-domoe",
+  name: { en: "Three slender tomoe", ja: "細三つ巴" },
+  reading: "ほそみつどもえ",
+  romaji: "hoso mitsudomoe",
+  frame: "ring-thin",
+  motifs: [{ motif: "tomoe", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["細三ッともゑ"],
+  construction: {
+    en: "Three slender commas curl round the centre inside a thin ring. Each has a round head and a long tapered tail.",
+    ja: "細い輪の中で三つの巴が中心を回ります。丸い頭から長く細い尾が伸びます。",
+  },
+  note: {
+    en: "Use the ring width read from the print and leave 3.5 units inside it. Turn the single head and taper by equal thirds.",
+    ja: "紋帳で測った輪の幅を使い、内側に3.5単位の白を残します。一つの頭と尾を120度ずつ回します。",
+  },
+  measured: "The 11-pixel band around the approximately 290-pixel ring sets the 7.5-unit band. The longer upper comma sets the shared profile from its broad head through its taper, with the end broadened slightly to leave no thin sliver.",
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, first row, third column from the right: 細三ッともゑ", ja: "右頁、一段目、右から三列目「細三ッともゑ」" }, read: "2026-12-09", measured: true },
+  build: hosoMitsuDomoeBuild,
+});
+
+export const komochiMitsuDomoe = defineCrest({
+  id: "komochi-mitsu-domoe",
+  name: { en: "Three tomoe with children", ja: "子持ち三つ巴" },
+  reading: "こもちみつどもえ",
+  romaji: "komochi mitsudomoe",
+  frame: "none",
+  motifs: [{ motif: "tomoe", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["子持三ッともゑ"],
+  construction: {
+    en: "Three wide curling heads each cradle a small second comma. The broad parents and their slender children turn together.",
+    ja: "広く曲がる三つの頭が、小さな巴を一つずつ抱きます。幅広い親と細い子を一緒に回します。",
+  },
+  note: {
+    en: "Build the large and small comma from the upper pair. Set the three pairs 120° apart and keep the small gaps within them.",
+    ja: "上の一対から大小の巴を作ります。組を120度ずつ離し、その中の小さな白を残します。",
+  },
+  measured: "The upper pair in frame 11 R r2c3 gives the rounded parent, about 170 pixels wide, and its roughly 96-pixel child. The two outlines are measured separately and the pair turns at exact thirds.",
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, second row, third column from the right: 子持三ッともゑ", ja: "右頁、二段目、右から三列目「子持三ッともゑ」" }, read: "2026-12-09", measured: true },
+  build: komochiMitsuDomoeBuild,
+});
+
+export const kumiTomoe = defineCrest({
+  id: "kumi-tomoe",
+  name: { en: "Interlaced tomoe", ja: "組み巴" },
+  reading: "くみともえ",
+  romaji: "kumi tomoe",
+  frame: "none",
+  motifs: [{ motif: "tomoe", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["組ともゑ"],
+  construction: {
+    en: "Three narrow rings weave around three curled heads. The ends of the rings pass under the next band and the heads enclose a small central opening.",
+    ja: "三本の細い輪が、巻いた三つの頭の外側で組み合います。輪の先は次の帯の下を通り、頭の間に小さなあきができます。",
+  },
+  note: {
+    en: "Turn a single band and head by equal thirds. The white cuts follow the overlying ring or head.",
+    ja: "一つの輪と頭を120度ずつ回します。白い切れ目は上を通る輪や頭に沿います。",
+  },
+  measured: "The upper band and its head give a 55-unit band centreline radius, an 8-unit band width, and a position 32 units up. Widen the overlap cuts by 1.5 units and repeat at 120° intervals.",
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, fourth row, third column from the right: 組ともゑ", ja: "右頁、四段目、右から三列目「組ともゑ」" }, read: "2026-12-09", measured: true },
+  build: kumiTomoeBuild,
+});
+
+export const hanareMitsuDomoe = defineCrest({
+  id: "hanare-mitsu-domoe",
+  name: { en: "Three separated round tomoe", ja: "離れ三つ巴" },
+  reading: "はなれみつどもえ",
+  romaji: "hanare mitsudomoe",
+  frame: "none",
+  motifs: [{ motif: "tomoe", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["たち□ともゑ"],
+  construction: {
+    en: "Three round lobes stand in a triangle. Each circle has a curled paper cut that opens at its edge.",
+    ja: "丸い巴を三角に並べます。一つずつ、縁から巻いた白い切れ込みを入れます。",
+  },
+  note: {
+    en: "The working name describes the three separate tomoe, and the printed name is partly unread. Repeat the round unit by equal thirds.",
+    ja: "名は三つ離れた巴を表した仮のもので、紋帳の名には読めない字が残ります。一つの丸を120度ずつ回します。",
+  },
+  measured: "The three printed discs measure roughly 140–145 pixels across. Use circles of radius 44 on a radius of 51.5, and take the open white curl from the upper printed disc.",
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, first row, fourth column from the right: たち□ともゑ", ja: "右頁、一段目、右から四列目「たち□ともゑ」" }, read: "2026-12-09", measured: true },
+  build: hanareMitsuDomoeBuild,
+});
+
+export const sujiIriMitsuDomoe = defineCrest({
+  id: "suji-iri-mitsu-domoe",
+  name: { en: "Three ribbed tomoe", ja: "筋入り三つ巴" },
+  reading: "すじいりみつどもえ",
+  romaji: "suji iri mitsudomoe",
+  frame: "none",
+  motifs: [{ motif: "tomoe", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["striped triple tomoe", "三ッ巴□せを"],
+  construction: {
+    en: "Strike a round hub and a hooked sector. Its bend has two tangent circular arcs, with ruled ribs splayed across the curved panels. Repeat the sector by thirds of a turn.",
+    ja: "丸い中心と巻き込む一片を作ります。巻き目は接する二つの円弧で作り、湾曲した面に筋を扇状に引きます。一片を120度ずつ回します。",
+  },
+  note: {
+    en: "The caption begins with three tomoe and its ending remains uncertain. The title describes the ribs. The irregular spacing of the print is made even by turning the first sector.",
+    ja: "銘の冒頭は三つ巴と読めますが、後半には判読しきれない箇所があります。筋を手がかりに名を付け、原図のまちまちな間隔は一片を回して整えました。",
+  },
+  measured: "Frame 8 R3 C2 shows three notched sectors, three contrasting fields of ribs in each, and a round hub. The rounded outer edge and the hub measure about 156 and 20 pixels in radius, giving 96 and 12 units. Set the curl with tangent radii 30 and 72 units from its measured bend. The printed notches lie at about 32°, 145°, and 246° from the right. Place them at 23°, 143°, and 263° to repeat the three sectors exactly. The visible cap, sweep and foot ribs fan from three separate centres measured in the print, with angular steps of 4.5°, 5.3° and 5.5° to regularise their spacing.",
+  source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "right page, third row, second column from the right: 三ッ巴□せを", ja: "右頁、三段目、右から二列目「三ッ巴□せを」" }, read: "2026-12-09", measured: true },
+  build: sujiIriMitsuDomoeBuild,
 });
