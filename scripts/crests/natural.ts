@@ -1,4 +1,4 @@
-import { iseEbiBuild } from "./drawn/ise-ebi.ts";
+import { iseEbiBuild } from "./traced/ise-ebi.ts";
 import { dakiBashoBuild } from "./drawn/daki-basho.ts";
 import { dakiShuroBuild } from "./drawn/daki-shuro.ts";
 // Crests of living things: wisteria, gentian and bamboo grass, orange, butterfly, dragonfly, rabbit; and the nine stars.
@@ -580,11 +580,11 @@ export const iseEbi = defineCrest({
     ja: "長い触角が空いた側を囲みます。殻と筋の入った尾が円をつくります。",
   },
   construction: {
-    en: "The comb head and overlapping scalloped plates of frame 43 carry varied white cuts. A widening tail fan meets the two concentric edges of the outer feeler.",
-    ja: "43コマの頭のとげと重なった殻に、形の異なる白い刻みを入れました。広がる尾のそばで、外の触角を同心の二本の弧にしました。",
+    en: "The printed lines of frame 43 are the ink: a white body in a heavy contour, with a toothed head, four scalloped plates laid like tiles and a ribbed tail fan. The outer feeler is two concentric lines.",
+    ja: "43コマの図の線をそのまま墨にしました。白い体を太い線で囲み、とげのある頭、瓦のように重なる四枚の殻、筋の入った尾があります。外の触角は同心の二本の線です。",
   },
-  measured: "Frame 43, in crop pixels. The outer feeler sweeps about a centre at (169, 159); the two 3.2-pixel lines have radii 146 and 140.5. The eye is near (145, 67), the largest plate approaches (338, 179), and the tail reaches y = 320. The scallops and fan ribs follow the separate printed plates. The scale is 0.582 units per pixel and plate overlaps use a 2-unit clearance.",
-  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "right page, third row, first column from the right: 伊勢えび", ja: "右頁、三段目、右から一列目「伊勢えび」" }, read: "2026-12-09", measured: true },
+  measured: "Frame 43, in crop pixels. The drawing sits in a circle 327 pixels across, set to 192 units (0.587 units per pixel). Adopted: the printed lines as vectorised, each line's width evened along its length and kept at 1.2 units or more, with isolated flecks and the dot near the centre removed. The two lines of the outer feeler touch in places in the print and are redrawn as concentric arcs of radius 164.4 and 157.3 pixels about (201.3, 181.5), fitted to the print between 225 and 334 degrees. The head's top edge lies under the cell's rule and is closed with an arc of radius 157 pixels.",
+  source: { ...SHINSEN_MONCHO, frame: 43, place: { en: "right page, third row, first column from the right: 伊勢えび", ja: "右頁、三段目、右から一列目「伊勢えび」" }, read: "2026-12-21", vectorised: true },
   build: iseEbiBuild,
 });
 
