@@ -2,6 +2,7 @@ import { RING_GAP } from "../construct/builder.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { itsutsuUraKohoneBuild } from "./drawn/itsutsu-ura-kohone.ts";
 import * as drawn from "./drawn/spatterdock.ts";
+import { tsuruKohoneBuild } from "./drawn/tsuru-kohone.ts";
 import { defineCrest } from "./util.ts";
 
 export const mitsuKohone = defineCrest({
@@ -102,4 +103,22 @@ export const itsutsuUraKohone = defineCrest({
     "From the cell, in its pixels (1.594 to a unit, the line through the middle of each leaf's printed tip on the layout circle). The print stands turned about 3.9 degrees clockwise: its tips are at 5.5, 75.2, 147.6, 220.3 and 291.1 degrees, within 1.6 degrees of fifths from that turn; ours stands upright, a tip at the top. Each leaf of the print sits a little turned on its stalk: at 65 out the middle of a leaf is up to 4 to one side of the line through its tip. Ours is one leaf, set to the mean of the five: the leaves' half widths are 8.3 at 89 out, 20 at 81, 29.8 at 73, 35 at 65 and 36.1 at 57, and the lower edge is 40.4 to 43.7 out, 12 to 30 to the side; ours is within 1.5 of these, but up to 3.5 wider near the tip, where the print's sides curve in. The five leaves' half widths differ from their mean by up to 3.3. The printed leaves' lines touch at their widest; ours, drawn to the middle of the print's lines, leave a white line 3.1 wide there. A stalk's edges stand 8.3 to 11.7 degrees from its axis at 35 out (mean 10.1), widening a little toward the point, and each stalk is up to 4 degrees off its leaf's axis; ours are lines through the centre 10.5 degrees either side, on the axis. The point's apex is 53.8 to 55.9 out (ours 55), its shoulders about 10 to the side at 51 out. The disc's line is about 11.2 from its centre, which stands 2.3 left of the tips' centre; ours is centred, its white line from 10 to 12.5. In the print the point's outline is whole and the leaf's lower edge stops at it, so the stalk lies over the leaf; the leaf's notch is hidden under the point. The print's lines are about 2.5 wide.",
   source: { ...SHINSEN_MONCHO, frame: 33, place: { en: "right page, fourth row, third column from the right: 五ッうらこうほね", ja: "右頁、四段目、右から三列目「五ッうらこうほね」" }, read: "2026-12-06", measured: true },
   build: itsutsuUraKohoneBuild,
+});
+
+export const tsuruKohone = defineCrest({
+  id: "tsuru-kohone",
+  name: { en: "Vine spatterdock", ja: "蔓河骨" },
+  reading: "つるこうほね",
+  romaji: "tsuru kōhone",
+  frame: "none",
+  motifs: [{ motif: "spatterdock", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["つるこうほね"],
+  construction: {
+    en: "Three ribbed leaves stand a third of a turn apart around a round heart, one pointing up. Between the upper leaf and each lower leaf a vine runs out and forks into two curls that turn back toward the leaves. A stalk runs straight down between the lower leaves and ends in two curls that turn up and inward.",
+    ja: "筋のある三枚の葉を、丸い中心のまわりに三分の一回転ずつ置き、一枚を上に向けます。上の葉と下の葉の間には蔓を伸ばし、先を二つに分けて、葉のほうへ巻き戻します。下の二枚の葉の間にはまっすぐな茎を下ろし、先を上と内側へ巻く二つの巻きにします。",
+  },
+  measured: "In a crop whose corner is at (3075, 895) of the full-size frame, the round heart is at (157, 158) and about 17 pixels in radius, and the leaves point up and about 120 degrees to each side. Their tips are 146, 170 and 178 pixels out; here the three are equal, the package's spatterdock leaf at 0.93 of its size, about 80 units wide as in the print. At 0.576 units to the pixel, each vine forks about 77 units out, and its curls are 9.5 units in radius, their centres 72.5 units out and 21.6 to each side of the vine. The stalk is 7 units wide and ends 79 units down; its curls are 12.7 units in radius, centred 25.3 units to each side and 73.2 down. The vines are 4.6 units wide. The print's two sides differ by a few pixels and are made equal.",
+  source: { ...SHINSEN_MONCHO, frame: 33, place: { en: "right page, third row, second column from the right: つるこうほね", ja: "右頁、三段目、右から二列目「つるこうほね」" }, read: "2026-12-21", measured: true },
+  build: tsuruKohoneBuild,
 });

@@ -888,7 +888,7 @@
   {"frame": 33, "page": "R", "row": 2, "col": 3, "label": "三ッつるこうほね", "name": "三つ蔓河骨", "reading": "みつつるこうほね", "family": "河骨", "labelConfidence": "sure", "ourId": null},
   {"frame": 33, "page": "R", "row": 2, "col": 4, "label": "丸に一ッこうほね", "name": "丸に一つ河骨", "reading": "まるにひとつこうほね", "family": "河骨", "labelConfidence": "sure", "ourId": "maru-ni-hitotsu-kohone"},
   {"frame": 33, "page": "R", "row": 3, "col": 1, "label": "花ふんどう", "name": "花分銅", "reading": "はなふんどう", "family": "分銅", "labelConfidence": "sure", "ourId": "hana-fundo"},
-  {"frame": 33, "page": "R", "row": 3, "col": 2, "label": "つるこうほね", "name": "蔓河骨", "reading": "つるこうほね", "family": "河骨", "labelConfidence": "sure", "ourId": null},
+  {"frame": 33, "page": "R", "row": 3, "col": 2, "label": "つるこうほね", "name": "蔓河骨", "reading": "つるこうほね", "family": "河骨", "labelConfidence": "sure", "ourId": "tsuru-kohone"},
   {"frame": 33, "page": "R", "row": 3, "col": 3, "label": "三ッおひこうほね", "name": "三つ追い河骨", "reading": "みつおいこうほね", "family": "河骨", "labelConfidence": "sure", "ourId": null},
   {"frame": 33, "page": "R", "row": 3, "col": 4, "label": "琴の爪", "name": "琴の爪", "reading": "ことのつめ", "family": "琴爪", "labelConfidence": "sure", "ourId": "koto-no-tsume"},
   {"frame": 33, "page": "R", "row": 4, "col": 1, "label": "石持三ッふんどう", "name": "石持ち三つ分銅", "reading": "こくもちみつふんどう", "family": "分銅", "labelConfidence": "sure", "ourId": "kokumochi-mitsu-fundo"},

@@ -2859,6 +2859,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 94 guides, 7 shapes, 172 steps.
 
+## Vine spatterdock · 蔓河骨 (`tsuru-kohone`)
+
+Three ribbed leaves stand a third of a turn apart around a round heart, one pointing up. Between the upper leaf and each lower leaf a vine runs out and forks into two curls that turn back toward the leaves. A stalk runs straight down between the lower leaves and ends in two curls that turn up and inward.
+
+筋のある三枚の葉を、丸い中心のまわりに三分の一回転ずつ置き、一枚を上に向けます。上の葉と下の葉の間には蔓を伸ばし、先を二つに分けて、葉のほうへ巻き戻します。下の二枚の葉の間にはまっすぐな茎を下ろし、先を上と内側へ巻く二つの巻きにします。
+
+Measured: In a crop whose corner is at (3075, 895) of the full-size frame, the round heart is at (157, 158) and about 17 pixels in radius, and the leaves point up and about 120 degrees to each side. Their tips are 146, 170 and 178 pixels out; here the three are equal, the package's spatterdock leaf at 0.93 of its size, about 80 units wide as in the print. At 0.576 units to the pixel, each vine forks about 77 units out, and its curls are 9.5 units in radius, their centres 72.5 units out and 21.6 to each side of the vine. The stalk is 7 units wide and ends 79 units down; its curls are 12.7 units in radius, centred 25.3 units to each side and 73.2 down. The vines are 4.6 units wide. The print's two sides differ by a few pixels and are made equal.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, right page, third row, second column from the right: つるこうほね (右頁、三段目、右から二列目「つるこうほね」); public domain (保護期間満了); read 2026-12-21.
+
+128 guides, 30 shapes, 243 steps.
+
 ## Five spatterdock leaves from behind · 五つ裏河骨 (`itsutsu-ura-kohone`)
 
 Five heart-shaped leaves seen from behind, points outward, round a disc of 10, each with a stalk from the disc to the middle of its leaf. A leaf's sides are arcs of 85 struck from its tip, each centre where that compass cuts a circle of 42 about the centre; its two lower corners are circles of 18 that touch the sides, their centres on a circle of 60.5. A stalk lies between two lines ruled through the centre, 10.5 degrees either side of the leaf's axis, and ends in a point whose edges run from the axis, 55 out, to where those lines cross a circle of 51.5. The stalk lies over its leaf, a white line clear of it, and a white line 2.5 wide parts it from the disc. One leaf and its stalk are drawn, then stepped round five times, clockwise.

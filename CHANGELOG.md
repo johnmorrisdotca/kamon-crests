@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **蔓河骨 (`tsuru-kohone`).** Three spatterdock leaves with forked, curling vines from their own frame 33 cell in the 1892 crest book. 1892年の紋帳の33コマの図から、三枚の葉に巻いた蔓のついた蔓河骨を加えました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09
