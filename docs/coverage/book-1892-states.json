@@ -5295,7 +5295,10 @@
       ]
     },
     "35-L-3-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "itsutsu-ogi"
+      ]
     },
     "35-L-4-1": {
       "status": "drawn",
@@ -7098,8 +7101,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1036,
-      "missing": 204,
+      "drawn": 1037,
+      "missing": 203,
       "held": 56
     },
     "frames": {
@@ -7285,8 +7288,8 @@
       },
       "35": {
         "cells": 32,
-        "drawn": 24,
-        "missing": 6,
+        "drawn": 25,
+        "missing": 5,
         "held": 2
       },
       "36": {
@@ -7713,8 +7716,8 @@
       },
       "35L": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 3,
+        "drawn": 12,
+        "missing": 2,
         "held": 2
       },
       "36R": {

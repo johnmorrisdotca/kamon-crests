@@ -118,6 +118,7 @@ All notable changes to this project are written here. The format follows
 - **三羽雁 (`sanba-gan`).** Three flying geese, one below the other, from the 1892 book’s 三羽雁 cell (frame 18). 1892年の紋帳の18コマの「三羽雁」から、左上へ飛ぶ雁を三羽並べた三羽雁を加えました。
 - **流れ雪輪 (`nagare-yukiwa`).** Six thin spokes, each ending in a small star of beads, with a long and a short curved blade sweeping from every spoke, from the ながれゆきワ cell (frame 41) of the 1892 crest book. 1892年の紋帳の41コマの「ながれゆきワ」から、六本の細い軸の先に丸のついた小さな星を置き、軸ごとに長い葉と短い葉を流した紋を描きました。
 - **蔓河骨 (`tsuru-kohone`).** Three spatterdock leaves with forked, curling vines from their own frame 33 cell in the 1892 crest book. 1892年の紋帳の33コマの図から、三枚の葉に巻いた蔓のついた蔓河骨を加えました。
+- **五つ扇 (`itsutsu-ogi`).** Five open folding fans turned round the centre like a pinwheel, each lying over the next, from the 五ッあふぎ cell (frame 35) of the 1892 crest book. 1892年の紋帳の35コマの「五ッあふぎ」から、開いた扇を五つ、風車のように重ねて並べた紋を描きました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 - **上杉笹 (`uesugi-zasa`).** Two sparrows meet beak to beak over nine bamboo-grass leaves inside a ring and a fine inner ring, from the 1892 book’s 上杉ささ cell (frame 38). 1892年の紋帳の38コマの「上杉ささ」から、輪と細い内側の輪の中で九枚の笹の葉の上に二羽の雀が向かい合う上杉笹を加えました。
 

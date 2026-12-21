@@ -8684,6 +8684,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 49 guides, 6 shapes, 66 steps.
 
+## Five fans · 五つ扇 (`itsutsu-ogi`)
+
+Five open folding fans turn round the centre like a pinwheel, each lying over the next. The curved edge of every fan's paper passes through the centre, and its end stick runs out to the round edge.
+
+開いた扇を五つ、風車のように中心のまわりに並べ、それぞれ隣の扇の上に重ねます。どの扇も紙の丸い縁が中心を通り、親骨の先は外の円に届きます。
+
+Measured: The pivots stand on a circle about 0.62 of the outside radius and every fan opens 108 degrees, so its far corner reaches the outer circle; the print's five fans open about that much and differ a little from one to the next. The sticks show for about 0.27 of the outside radius, six between the end stick and the far edge and one along it. The print is in outline: the paper, sticks and cord knots are filled, and a white line parts each fan from the one over it.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, left page, third row, fourth column from the right: 五ッあふぎ (左頁、三段目、右から四列目「五ッあふぎ」); public domain (保護期間満了); read 2026-12-21.
+
+25 guides, 5 shapes, 37 steps.
+
 ## Six fans · 六つ扇 (`mutsu-ogi`)
 
 Six fans radiate from an open eye. Three grouped sets of ribs run to the round edge and three end at the short inner shoulders.
