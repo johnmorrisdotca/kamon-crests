@@ -1567,6 +1567,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `mitsu-kohone` name | 三つ河骨 (みつこうほね) | Three spatterdocks |
 | `mitsu-kohone` construction | 丸い中心のまわりに先のとがった河骨の葉を三枚並べます。各葉には太い白の中肋と弧を描く側脈を入れ、付け根に二つの巻きを置きます。 | Three pointed spatterdock leaves turn around a round heart. Each leaf has a broad white midrib, curved side veins and two curls at its foot. |
 | `mitsu-kohone` source, place | 右頁、一段目、右から三列目「三ッこうほね」 | right page, first row, third column from the right: 三ッこうほね |
+| `tsuru-kohone` name | 蔓河骨 (つるこうほね) | Vine spatterdock |
+| `tsuru-kohone` construction | 筋のある三枚の葉を、丸い中心のまわりに三分の一回転ずつ置き、一枚を上に向けます。上の葉と下の葉の間には蔓を伸ばし、先を二つに分けて、葉のほうへ巻き戻します。下の二枚の葉の間にはまっすぐな茎を下ろし、先を上と内側へ巻く二つの巻きにします。 | Three ribbed leaves stand a third of a turn apart around a round heart, one pointing up. Between the upper leaf and each lower leaf a vine runs out and forks into two curls that turn back toward the leaves. A stalk runs straight down between the lower leaves and ends in two curls that turn up and inward. |
+| `tsuru-kohone` source, place | 右頁、三段目、右から二列目「つるこうほね」 | right page, third row, second column from the right: つるこうほね |
 | `hitotsu-kohone` name | 一つ河骨 (ひとつこうほね) | One spatterdock |
 | `hitotsu-kohone` construction | 先のとがった葉を一枚、短い茎の上に立てます。葉のまん中に細長い白い筋が通り、その左右に先のとがった筋が五つずつ広がります。付け根には、茎の左右にうず巻きを一つずつ置きます。 | One pointed leaf stands on a short stalk. A long white midrib runs up its middle, five pointed veins fan out from it on each side, and two spiral curls sit at its base, one each side of the stalk. |
 | `hitotsu-kohone` source, place | 右頁、二段目、右から四列目「丸ニ一ッこうほね」の輪を除いたもの | right page, second row, fourth column from the right: 丸ニ一ッこうほね, without its ring |
