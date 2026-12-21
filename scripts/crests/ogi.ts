@@ -1,3 +1,4 @@
+import { itsutsuOgiBuild } from "./drawn/itsutsu-ogi.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { ogiChoBuild } from "./drawn/ogi-cho.ts";
@@ -213,6 +214,24 @@ export const mutsuOgi = defineCrest({
   measured: "The three long sets alternate with shorter sets. The short shoulders are about half the outside radius, and the spacing within the three repeats is evened.",
   source: { ...SHINSEN_MONCHO, frame: 36, place: { en: "right page, third row, first column from the right: 六ッあふぎ", ja: "右頁、三段目、右から一列目「六ッあふぎ」" }, read: "2026-11-26", measured: true },
   build: mutsuOgiBuild,
+});
+
+export const itsutsuOgi = defineCrest({
+  id: "itsutsu-ogi",
+  name: { en: "Five fans", ja: "五つ扇" },
+  reading: "いつつおうぎ",
+  romaji: "itsutsu ōgi",
+  frame: "none",
+  motifs: [{ motif: "fan", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["五ッあふぎ"],
+  construction: {
+    en: "Five open folding fans turn round the centre like a pinwheel, each lying over the next. The curved edge of every fan's paper passes through the centre, and its end stick runs out to the round edge.",
+    ja: "開いた扇を五つ、風車のように中心のまわりに並べ、それぞれ隣の扇の上に重ねます。どの扇も紙の丸い縁が中心を通り、親骨の先は外の円に届きます。",
+  },
+  measured: "The pivots stand on a circle about 0.62 of the outside radius and every fan opens 108 degrees, so its far corner reaches the outer circle; the print's five fans open about that much and differ a little from one to the next. The sticks show for about 0.27 of the outside radius, six between the end stick and the far edge and one along it. The print is in outline: the paper, sticks and cord knots are filled, and a white line parts each fan from the one over it.",
+  source: { ...SHINSEN_MONCHO, frame: 35, place: { en: "left page, third row, fourth column from the right: 五ッあふぎ", ja: "左頁、三段目、右から四列目「五ッあふぎ」" }, read: "2026-12-21", measured: true },
+  build: itsutsuOgiBuild,
 });
 
 export const nusaOgi = defineCrest({

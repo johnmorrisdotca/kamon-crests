@@ -970,7 +970,7 @@
   {"frame": 35, "page": "L", "row": 3, "col": 1, "label": "あふぎびし", "name": "扇菱", "reading": "おうぎびし", "family": "扇", "labelConfidence": "sure", "ourId": "ogi-bishi"},
   {"frame": 35, "page": "L", "row": 3, "col": 2, "label": "丹羽扇", "name": "丹羽扇", "reading": "にわおうぎ", "family": "扇", "labelConfidence": "sure", "ourId": "niwa-ogi"},
   {"frame": 35, "page": "L", "row": 3, "col": 3, "label": "中ひらきちがひ扇", "name": "中開き違い扇", "reading": "なかびらきちがいおうぎ", "family": "扇", "labelConfidence": "sure", "ourId": "nakahiraki-chigai-ogi"},
-  {"frame": 35, "page": "L", "row": 3, "col": 4, "label": "五ッあふぎ", "name": "五つ扇", "reading": "いつつおうぎ", "family": "扇", "labelConfidence": "sure", "ourId": null},
+  {"frame": 35, "page": "L", "row": 3, "col": 4, "label": "五ッあふぎ", "name": "五つ扇", "reading": "いつつおうぎ", "family": "扇", "labelConfidence": "sure", "ourId": "itsutsu-ogi"},
   {"frame": 35, "page": "L", "row": 4, "col": 1, "label": "三ッあふぎ", "name": "三つ扇", "reading": "みつおうぎ", "family": "扇", "labelConfidence": "sure", "ourId": "mitsu-ogi"},
   {"frame": 35, "page": "L", "row": 4, "col": 2, "label": "丸に二本扇", "name": "丸に二本扇", "reading": "まるににほんおうぎ", "family": "扇", "labelConfidence": "sure", "ourId": "maru-ni-nihon-ogi"},
   {"frame": 35, "page": "L", "row": 4, "col": 3, "label": "二ッ末ひろ", "name": "二つ末広", "reading": "ふたつすえひろ", "family": "扇", "labelConfidence": "sure", "ourId": null},

@@ -310,6 +310,7 @@
   "itsutsu-matsuba": [{"revision":1,"version":"0.32.0","hash":"39e80553e10e3b81"}],
   "itsutsu-matsukawa-bishi": [{"revision":1,"version":"0.36.0","hash":"83fc43b4d7718bf6"}],
   "itsutsu-neji-janome": [{"revision":1,"version":"0.31.0","hash":"41ab2eadf4d6a630"}],
+  "itsutsu-ogi": [{"revision":1,"version":"next","hash":"9d0efe825f84cdb9"}],
   "itsutsu-renge": [{"revision":1,"version":"0.31.0","hash":"62f4af8f22556549"}],
   "itsutsu-rinpo": [{"revision":1,"version":"0.33.0","hash":"72b03d4020873cd5"}],
   "itsutsu-tama": [{"revision":1,"version":"0.31.0","hash":"35b6824c716424e6"}],
