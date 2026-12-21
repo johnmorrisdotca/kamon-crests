@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **流れ雪輪 (`nagare-yukiwa`).** Six thin spokes, each ending in a small star of beads, with a long and a short curved blade sweeping from every spoke, from the ながれゆきワ cell (frame 41) of the 1892 crest book. 1892年の紋帳の41コマの「ながれゆきワ」から、六本の細い軸の先に丸のついた小さな星を置き、軸ごとに長い葉と短い葉を流した紋を描きました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09

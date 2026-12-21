@@ -1165,7 +1165,7 @@
   {"frame": 41, "page": "L", "row": 3, "col": 4, "label": "山風の雪ワ", "name": "山風の雪輪", "reading": "やまかぜのゆきわ", "family": "雪輪", "labelConfidence": "sure", "ourId": "yamakaze-no-yukiwa"},
   {"frame": 41, "page": "L", "row": 4, "col": 1, "label": "くものゆきワ", "name": "くもの雪輪", "reading": "くものゆきわ", "family": "雪輪", "labelConfidence": "sure", "ourId": "kumo-no-yukiwa"},
   {"frame": 41, "page": "L", "row": 4, "col": 2, "label": "つららゆきワ", "name": "氷柱雪輪", "reading": "つららゆきわ", "family": "雪輪", "labelConfidence": "likely", "ourId": "tsurara-yukiwa"},
-  {"frame": 41, "page": "L", "row": 4, "col": 3, "label": "ながれゆきワ", "name": "流れ雪輪", "reading": "ながれゆきわ", "family": "雪輪", "labelConfidence": "likely", "ourId": null},
+  {"frame": 41, "page": "L", "row": 4, "col": 3, "label": "ながれゆきワ", "name": "流れ雪輪", "reading": "ながれゆきわ", "family": "雪輪", "labelConfidence": "likely", "ourId": "nagare-yukiwa"},
   {"frame": 41, "page": "L", "row": 4, "col": 4, "label": "こほりゆきワ", "name": "氷雪輪", "reading": "こおりゆきわ", "family": "雪輪", "labelConfidence": "sure", "ourId": null},
   {"frame": 42, "page": "R", "row": 1, "col": 1, "label": "ちがひゆみ", "name": "違い弓", "reading": "ちがいゆみ", "family": "弓", "labelConfidence": "sure", "ourId": "chigai-yumi"},
   {"frame": 42, "page": "R", "row": 1, "col": 2, "label": "三ッゆひワた", "name": "三つ結綿", "reading": "みつゆいわた", "family": "結綿", "labelConfidence": "sure", "ourId": "mitsu-yuiwata"},
