@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **三羽雁 (`sanba-gan`).** Three flying geese, one below the other, from the 1892 book’s 三羽雁 cell (frame 18). 1892年の紋帳の18コマの「三羽雁」から、左上へ飛ぶ雁を三羽並べた三羽雁を加えました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09

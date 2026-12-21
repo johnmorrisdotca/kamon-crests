@@ -6046,6 +6046,20 @@ Variant: No cell of its own in the 1892 crest book: its むかひかりがね (f
 
 28 guides, 2 shapes, 51 steps.
 
+## Three flying geese · 三羽雁 (`sanba-gan`)
+
+Three equal geese fly up to the left, one below the other, the middle and the lowest further to the right. A goose has a long beak, a small head with a white eye, a neck stretched forward, and a near wing that sweeps down to the left from its body as one part with it, hollow below and full above. Its far wing is a curved blade that rises to the right behind the neck, with a white line where the body lies over it. A short white line marks the breast at the root of the near wing.
+
+同じ形の雁を三羽、左上へ飛ぶ向きに上下に並べ、中と下の雁を右へずらします。雁は長いくちばし、白い目のある小さな頭、前へ伸ばした首を持ちます。手前の翼は胴と一つの形で、胴から左下へ伸び、下の縁はへこみ、上の縁はふくらみます。向こう側の翼は首の後ろから右上へ立つ曲がった羽で、胴が重なるところに白い線を残します。手前の翼の付け根には、胸を表す短い白い線を入れます。
+
+Note: The three geese are drawn exactly alike, each where the print has it. In the print they differ: the lowest is the largest and its far wing stands more upright. (三羽は同じ形で、紋帳の図と同じ位置に置きます。紋帳の図では少しずつちがい、いちばん下の雁がいちばん大きく、向こう側の翼が立っています。)
+
+Measured: Read from the cell in its pixels, from the middle of its lines. The goose is measured from the middle one of the three: 104 from the tip of its beak to its rump; the beak 33 long and 8 high at its root; the near wing 117 from root to tip with its lower edge hollowed 16.5 and its upper edge bowed 10; the far wing 108 from root to tip, about 12 wide, hollowed 13 on its lower edge and bowed 17 on its upper. The top goose in the print is 108 long with wings of 104 and 106, and the lowest 133 long with wings of 115 and 92, its far wing more upright. From the middle goose the print's top one stands 62 to the left and 65 up, and the lowest 25 to the right and 78 down, each the mean of six points (the beak's tip, the crown, the root of the far wing, the rump and the two wing tips); the drawing keeps those places. Straight edges are turned to the nearest whole degree. The cell is in outline and is drawn here as solid black with white lines 2.5 units wide. The three geese fit a circle 152.24 pixels in radius, set at 95 of the page's 96.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 18, right page, first row, fourth column from the right: 三羽雁 (右頁、一段目、右から四列目「三羽雁」); public domain (保護期間満了); read 2026-12-21.
+
+52 guides, 6 shapes, 81 steps.
+
 ## Three geese in flight · 三羽雁金 (`sanba-karigane`)
 
 Three geese descend from upper left to lower right. Each has one wing higher than the other, a ringed eye, and a long hollow under the higher wing that ends in the point of the tail. A curved white line across the body meets the short ruled division in the beak.
