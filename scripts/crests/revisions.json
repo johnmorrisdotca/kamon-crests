@@ -658,6 +658,7 @@
   "maru-ni-tate-futatsu-hikiryo": [{"revision":1,"version":"0.5.0","hash":"236c3e42cb9f5ff1"}],
   "maru-ni-tate-mitsu-hikiryo": [{"revision":1,"version":"0.37.0","hash":"2cd4e8095ade045d"}],
   "maru-ni-toki-kikyo": [{"revision":1,"version":"1.12.0","hash":"b64658c0d01bc175"}],
+  "maru-ni-tsue-bato": [{"revision":1,"version":"next","hash":"85cea50cd085e0a8"}],
   "maru-ni-tsuru-gashiwa": [{"revision":1,"version":"1.7.0","hash":"d6c9f54897afbc3c"}],
   "maru-ni-tsuta": [{"revision":1,"version":"0.20.0","hash":"51d7b591e5fa15ca"}],
   "maru-ni-uchiwa": [{"revision":1,"version":"0.16.0","hash":"4af0f6ef6f55c98f"}],

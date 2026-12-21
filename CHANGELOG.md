@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **丸に杖鳩 (`maru-ni-tsue-bato`).** A dove on a staff in a ring, from the 1892 book’s 丸ニつえ鳩 cell (frame 8). 1892年の紋帳の8コマの「丸ニつえ鳩」から、丸輪の中の杖に鳩がとまる丸に杖鳩を加えました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09

@@ -6656,6 +6656,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 111 guides, 8 shapes, 161 steps.
 
+## Dove on a staff in a ring · 丸に杖鳩 (`maru-ni-tsue-bato`)
+
+A dove sits on the top of a straight staff that stands on the inside of the standard ring, on the upright line through its centre. The dove looks left: a square head with a white eye, a small beak at the foot of its face, a full breast and a belly that rises to the right. Its wing is spread to the right over its body, with a white line round it; four white lines part its five feathers and run out through their ends. The dove lies over the top of the staff with a white line between them.
+
+標準の丸輪の中に、まっすぐな杖を縦の中心線の上に立て、その上に鳩をとまらせます。鳩は左を向きます。四角ばった頭に白い目、顔の下に小さなくちばし、ふくらんだ胸、右へ上がる腹を持ちます。翼は胴の上で右へ広げ、まわりに白い線を残します。四本の白い線で五枚の羽に分け、線は羽の先まで通します。鳩は杖の先に重ね、間に白い線を残します。
+
+Note: The ring is the package's standard ring, heavier than the print's two lines, and the dove is set so that its longest feather reaches the white inside it. The staff is drawn solid and joins the ring. (輪は標準の丸輪で、紋帳の二本の線の輪より太くなっています。鳩は、いちばん長い羽の先が輪の内側の白に届く大きさです。杖は黒く塗り、輪につなげました。)
+
+Measured: Read from the cell in its pixels, from the middle of its lines. The ring's outer line is 145.5 in radius about (160.5, 166) and its inner line 127.5. The staff is 23.5 wide between its lines, its middle 1.5 left of the ring's centre; the drawing stands it on the centre line and keeps the dove where it sits on the staff. The dove is 179 from the tip of its beak to the end of its longest feather and 81 from crown to belly; the belly's lowest point stands 6 above the ring's centre. The head is 48 across and the face 23.5 high above the beak; the beak is 6 long. The eye is a dot about 5 across, drawn as a white dot 6 across. The wing is 119 from shoulder to the end of its longest feather and about 55 across its feathers' ends; its upper edge rises 17 above the shoulder. The longest feather's end is about 115 from the ring's centre, 12 short of the inner line; here it is set at the white inside the standard ring (16.8 wide, with 3.5 of white). The cell is in outline and is drawn here as solid black with white lines: 2 units wide between the feathers and 2.5 round the wing and the body. The print's feathers end in steps; here their ends lie on three arcs. Straight edges are turned to the nearest whole degree.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, right page, third row, third column from the right: 丸ニつえ鳩 (右頁、三段目、右から三列目「丸ニつえ鳩」); public domain (保護期間満了); read 2026-12-21.
+
+44 guides, 4 shapes, 86 steps.
+
 ## Two bulbuls · 二羽鵯 (`niwa-hiyodori`)
 
 The left bird holds its neck upright and lifts one foot. The right bird stretches its neck, showing a small crest on its head and an open tail. The print also gives the left bird a head tuft, which is not drawn. Each wing has bands and feather divisions measured separately from its part of the cell.

@@ -10,6 +10,7 @@ import { hachimanBatoBuild } from "./drawn/hachiman-bato.ts";
 import { kariganeBuild, mukaiKariganeBuild } from "./drawn/karigane.ts";
 import { suzumeBuild } from "./drawn/suzume.ts";
 import { tsuruBuild } from "./drawn/tsuru.ts";
+import { maruNiTsueBatoBuild } from "./drawn/maru-ni-tsue-bato.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
@@ -260,4 +261,27 @@ export const tomariTaka = defineCrest({
   measured: "From frame 21, in crop pixels. The upright wing reaches about (144, 17); the rounded right fan runs from (170, 104) to about x = 348. The eye is near (194, 183). The perch is about x = 52–294 at y = 195–211, and the upright continues to y = 323. The back feathers follow the print's rows, with the body's small arcs set to a 7-pixel radius and the wing's to 6, and their placement left as printed (about an 18-pixel pitch, not made exact, so rows are uneven by up to 4 pixels). The wing and fan interiors are reduced to solid black with a few white cuts where the print is densely textured, the body shows about six rows where the print shows seven or eight, the cord loops are thin where the print has a heavy band, and the beak and brow are simplified. The drawing uses 0.547 units per pixel.",
   source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "right page, third row, fourth column from the right: とまりたか", ja: "右頁、三段目、右から四列目「とまりたか」" }, read: "2026-12-09", measured: true },
   build: tomariTakaBuild,
+});
+
+export const maruNiTsueBato = defineCrest({
+  id: "maru-ni-tsue-bato",
+  name: { en: "Dove on a staff in a ring", ja: "丸に杖鳩" },
+  reading: "まるにつえばと",
+  romaji: "maru ni tsue bato",
+  frame: "ring-medium",
+  motifs: [{ motif: "dove", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["丸ニつえ鳩"],
+  note: {
+    en: "The ring is the package's standard ring, heavier than the print's two lines, and the dove is set so that its longest feather reaches the white inside it. The staff is drawn solid and joins the ring.",
+    ja: "輪は標準の丸輪で、紋帳の二本の線の輪より太くなっています。鳩は、いちばん長い羽の先が輪の内側の白に届く大きさです。杖は黒く塗り、輪につなげました。",
+  },
+  construction: {
+    en: "A dove sits on the top of a straight staff that stands on the inside of the standard ring, on the upright line through its centre. The dove looks left: a square head with a white eye, a small beak at the foot of its face, a full breast and a belly that rises to the right. Its wing is spread to the right over its body, with a white line round it; four white lines part its five feathers and run out through their ends. The dove lies over the top of the staff with a white line between them.",
+    ja: "標準の丸輪の中に、まっすぐな杖を縦の中心線の上に立て、その上に鳩をとまらせます。鳩は左を向きます。四角ばった頭に白い目、顔の下に小さなくちばし、ふくらんだ胸、右へ上がる腹を持ちます。翼は胴の上で右へ広げ、まわりに白い線を残します。四本の白い線で五枚の羽に分け、線は羽の先まで通します。鳩は杖の先に重ね、間に白い線を残します。",
+  },
+  measured:
+    "Read from the cell in its pixels, from the middle of its lines. The ring's outer line is 145.5 in radius about (160.5, 166) and its inner line 127.5. The staff is 23.5 wide between its lines, its middle 1.5 left of the ring's centre; the drawing stands it on the centre line and keeps the dove where it sits on the staff. The dove is 179 from the tip of its beak to the end of its longest feather and 81 from crown to belly; the belly's lowest point stands 6 above the ring's centre. The head is 48 across and the face 23.5 high above the beak; the beak is 6 long. The eye is a dot about 5 across, drawn as a white dot 6 across. The wing is 119 from shoulder to the end of its longest feather and about 55 across its feathers' ends; its upper edge rises 17 above the shoulder. The longest feather's end is about 115 from the ring's centre, 12 short of the inner line; here it is set at the white inside the standard ring (16.8 wide, with 3.5 of white). The cell is in outline and is drawn here as solid black with white lines: 2 units wide between the feathers and 2.5 round the wing and the body. The print's feathers end in steps; here their ends lie on three arcs. Straight edges are turned to the nearest whole degree.",
+  source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "right page, third row, third column from the right: 丸ニつえ鳩", ja: "右頁、三段目、右から三列目「丸ニつえ鳩」" }, read: "2026-12-21", measured: true },
+  build: maruNiTsueBatoBuild,
 });
