@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **飾り熨斗 (`kazari-noshi`), a decorative noshi,** drawn from its own cell in frame 26 of the 1892 crest book (right page, third row, fourth column from the right, かざりのし): a noshi folded round an egg-shaped opening and bound by a tie of three cords, with a ribbon running out to a folded end on each side and two cut tails below. 1892年の紋帳26コマ（右頁、三段目、右から四列目「かざりのし」）の図から描いた飾り熨斗です。卵の形の空きを包むように折った熨斗を三本の紐で結び、左右に先を折った帯が伸び、下に先を切った二本の帯が広がります。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09
