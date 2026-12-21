@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **光琳三階松 (`korin-sangai-matsu`).** Three soft pine crowns stacked a little out of line over a broad trunk, vectorised from frame 31 of the 1892 crest book. 1892年の紋帳の31コマから、やわらかな葉の段を三つ少しずつずらして重ねた松を描きました。
+
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09
