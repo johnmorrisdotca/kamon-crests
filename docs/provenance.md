@@ -8219,6 +8219,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 158 guides, 6 shapes, 171 steps.
 
+## Flowing snow ring · 流れ雪輪 (`nagare-yukiwa`)
+
+Three thin lines cross at the centre, a sixth of a turn apart. Each of the six spokes ends in a small bead, and five short rays leave the bead a sixth of a turn apart, each tipped with a larger bead; the outermost beads touch the outer circle. From every spoke two curved blades sweep out, a long one on the left and a short one on the right as the spoke points up. Each blade lies between two compass arcs that leave the spoke a little apart and meet at its tip. All six spokes are the same, so the blades turn one way round the centre.
+
+細い線を三本、6分の1回転ずつ回して中心で交わらせます。六本の軸の先に小さな丸を置き、そこから短い線を五本、6分の1回転ずつ開いて出し、先にそれぞれ少し大きい丸をつけます。いちばん外の丸は外の円にふれます。どの軸からも、曲がった葉を二枚出します。軸を上に向けたとき、左が長い葉、右が短い葉です。葉は、軸の少し離れた二つの点から出て葉先で合う、二本のコンパスの弧の間です。六本の軸はみな同じなので、葉は中心のまわりを同じ向きに流れます。
+
+Measured: From the cell, with the outermost beads’ far edges taken as 96 units from the centre (1.64 pixels to a unit). The six small circles on the spokes stand about 74 from the centre, and the five circles round each stand 18 to 23 from it, a sixth of a turn apart; the circles are about 4 in radius and the lines about 1.4 wide. On the top spoke the long blade leaves the spoke between about 24 and 32 from the centre and ends about 29 to the left and 57 up; the short blade leaves it between about 26 and 35 and ends about 20 to the right and 37 up. The blades differ from spoke to spoke in the print. Ours has beads of radius 4.2 at 17.8 from hubs of radius 3 at 74, lines 2 wide, a long blade from 22 and 32 on the spoke to a tip 32 across and 55 up, and a short blade from 24 and 31 to a tip 20 across and 36 up. The print is in outline; ours fills the small circles and the blades.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 41, left page, row 4, third column from the right: ながれゆきワ (measured, and drawn with compass and ruler) (左頁、四段目、右から三列目「ながれゆきワ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
+
+80 guides, 1 shapes, 92 steps.
+
 ## Icicle snow ring · つらら雪輪 (`tsurara-yukiwa`)
 
 A broad hexagonal band surrounds a central disc. One straight stem rises from each corner and forks into three branches, each tipped with a small disc. The branches and discs repeat at intervals of a sixth of a turn.

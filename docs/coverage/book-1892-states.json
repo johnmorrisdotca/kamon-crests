@@ -6354,7 +6354,10 @@
       ]
     },
     "41-L-4-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "nagare-yukiwa"
+      ]
     },
     "41-L-4-4": {
       "status": "missing"
@@ -7092,8 +7095,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1034,
-      "missing": 206,
+      "drawn": 1035,
+      "missing": 205,
       "held": 56
     },
     "frames": {
@@ -7315,8 +7318,8 @@
       },
       "41": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 5,
+        "drawn": 26,
+        "missing": 4,
         "held": 2
       },
       "42": {
@@ -7779,8 +7782,8 @@
       },
       "41L": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 3,
+        "drawn": 13,
+        "missing": 2,
         "held": 1
       },
       "42R": {
