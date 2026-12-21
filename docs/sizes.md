@@ -75,7 +75,9 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `kokumochi-gosan-no-kiri` | 7348 | scalloped leaves with fine veins cut out: many curves |
 | `kokumochi-jinuki-goshichi-no-kiri` | 7442 | scalloped leaves with fine veins cut out: many curves |
 | `mitsu-kohone` | 7351 | many fine details |
+| `hitotsu-kohone` | 6237 | many fine details |
 | `maru-ni-mitsu-kohone` | 7581 | many fine details |
+| `maru-ni-hitotsu-kohone` | 6291 | many fine details |
 | `futatsu-tsuru-kohone` | 6772 | many fine details |
 | `kohone-bishi` | 6155 | many fine details |
 | `chu-kage-kara-zakura` | 8672 | many fine details |

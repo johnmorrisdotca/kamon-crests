@@ -165,6 +165,10 @@ All notable changes to this project are written here. The format follows
 
 - **割り大根 (`wari-daikon`) is redrawn from frame 20** of the 1892 crest book. Every line the cell draws in the leaves is now a white line, where about half were missing and the crown read as a dark mass; the lower-right leaf is whole, the top blade is open at its foot, and the two roots are exact mirror images drawn from the mean of the printed pair. 1892年の紋帳の20コマから描き直しました。これまで半分ほどしかなかった葉の線を、紋帳にある線すべて白い線にしました。右下の葉は全体を描き、上の葉は下を開け、二つの根は図の二つを平均して、左右ぴったり対称にしました。
 
+### Changed
+
+- **丸に一つ河骨 (`maru-ni-hitotsu-kohone`) and its ring-less variant 一つ河骨 (`hitotsu-kohone`) have the cell's own leaf.** Both drew the package's shared spatterdock leaf, measured from 三ッこうほね. The leaf is now vectorised from 丸ニ一ッこうほね itself (frame 33): narrower for its height, with a white midrib, five pointed veins on each side, two spiral curls and a wedge of a stalk. 「丸に一つ河骨」と、輪のない「一つ河骨」の葉を、33コマの「丸ニ一ッこうほね」の図から写した葉に替えました。まん中の白い筋の左右に先のとがった筋が五つずつあり、付け根にうず巻きが二つあります。
+
 ## [1.17.0] - 2026-12-09
 
 ### Added

@@ -3049,15 +3049,15 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 ## One spatterdock · 一つ河骨 (`hitotsu-kohone`)
 
-One pointed, ribbed leaf stands on a short stalk. Two curls sit at its base, one each side of the stalk.
+One pointed leaf stands on a short stalk. A long white midrib runs up its middle, five pointed veins fan out from it on each side, and two spiral curls sit at its base, one each side of the stalk.
 
-筋のあるとがった葉を一枚、短い茎の上に立てます。葉の付け根には、茎の両側に巻きを一つずつ置きます。
+先のとがった葉を一枚、短い茎の上に立てます。葉のまん中に細長い白い筋が通り、その左右に先のとがった筋が五つずつ広がります。付け根には、茎の左右にうず巻きを一つずつ置きます。
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, right page, second row, fourth column from the right: 丸ニ一ッこうほね, without its ring (右頁、二段目、右から四列目「丸ニ一ッこうほね」の輪を除いたもの); public domain (保護期間満了); read 2026-12-21.
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, right page, second row, fourth column from the right: 丸ニ一ッこうほね, without its ring (右頁、二段目、右から四列目「丸ニ一ッこうほね」の輪を除いたもの); public domain (保護期間満了); read 2026-12-21.
 
-Variant: No cell of its own in the 1892 crest book: the book prints the single spatterdock leaf only in a ring, 丸ニ一ッこうほね (frame 33, right page, second row, fourth column from the right), the package's maru-ni-hitotsu-kohone. This is that crest's leaf and stalk without the ring, unchanged but for their size: 2.1 times the leaf's own measure where the ringed crest uses 1.21, set at the middle of the page. The leaf is the one the package draws for all its spatterdocks, first measured from 三ッこうほね on the same page (first row, third column from the right); it is wider for its height than the leaf in the ringed cell, and its veins and curls are plainer. (1892年の紋帳に、この紋そのものの図はありません。紋帳の一つ河骨は、輪に入った「丸ニ一ッこうほね」（33コマ、右頁、二段目、右から四列目。このパッケージの「丸に一つ河骨」）だけです。この紋は、その「丸に一つ河骨」の葉と茎を輪なしで描いたものです。変えたのは大きさだけで、輪の中では葉のもとの寸法の1.21倍のところを2.1倍にし、頁のまん中に置いています。葉は、このパッケージの河骨に共通の葉で、同じ頁の「三ッこうほね」（一段目、右から三列目）から測ったものです。輪に入った図の葉とくらべると、高さのわりに幅が広く、筋と巻きは簡単です。)
+Variant: No cell of its own in the 1892 crest book: the book prints the single spatterdock leaf only in a ring, 丸ニ一ッこうほね (frame 33, right page, second row, fourth column from the right), the package's maru-ni-hitotsu-kohone. This is that crest's leaf and stalk, vectorised from that cell, without the ring and unchanged but for their size and place: the smallest circle round leaf and stalk is the outer circle, radius 96, which makes them 1.47 times their size in the ringed crest. (1892年の紋帳に、この紋そのものの図はありません。紋帳の一つ河骨は、輪に入った「丸ニ一ッこうほね」（33コマ、右頁、二段目、右から四列目。このパッケージの「丸に一つ河骨」）だけです。この紋は、その図から写した「丸に一つ河骨」の葉と茎を、輪なしで描いたものです。変えたのは大きさと位置だけです。葉と茎を囲むいちばん小さい円が、半径96の外の円になるようにしました。輪に入った紋の葉と茎の1.47倍です。)
 
-85 guides, 2 shapes, 120 steps.
+1 guides, 1 shapes, 6 steps.
 
 ## Five spatterdock leaves from behind · 五つ裏河骨 (`itsutsu-ura-kohone`)
 
@@ -3085,15 +3085,15 @@ Variant: No cell of its own in the 1892 crest book: the motif is the package's �
 
 ## One spatterdock in a circle · 丸に一つ河骨 (`maru-ni-hitotsu-kohone`)
 
-One pointed, ribbed leaf rises from the foot of the circle. Two curls sit at its base around the stem.
+One pointed leaf stands on a short stalk, low in the circle. A long white midrib runs up its middle, five pointed veins fan out from it on each side, and two spiral curls sit at its base, one each side of the stalk.
 
-輪の下から、筋のあるとがった葉を一枚伸ばします。葉の付け根には茎を挟んで二つの巻きを置きます。
+輪の中の低いところに、先のとがった葉を一枚、短い茎の上に立てます。葉のまん中に細長い白い筋が通り、その左右に先のとがった筋が五つずつ広がります。付け根には、茎の左右にうず巻きを一つずつ置きます。
 
-Measured: The printed leaf sits low inside the circle with its stem near the foot. The drawing uses a thin package ring and leaves more clearance around a slightly smaller leaf.
+Measured: Vectorised from the cell. The page prints the leaf leaning 5.6 degrees, so the cell was stood upright first. The printed lines were thinned to their middles and inked again at one even width, 3 px of the scan (2 units here). The outer edge of the printed outline is the leaf's edge and the lines inside it are white lines. The long blade in the middle is white, as the midrib is in the package's other spatterdocks; the cell draws it in outline like the veins. Only the right half is kept, mirrored about the leaf's axis: the left half has crossed and loose lines low down. The tip is closed to a point where the print has a blot. The stalk is a plain wedge from the mean of the print's two stalk lines, 10 px wide under the leaf and 26 px at its foot; the print's stalk leans and curves to the left, ours stands straight. In the cell the ring is two lines 17 px apart, its inner edge 131 px from its centre; the lower lobes of the leaf come to that edge and the stalk stands on it. Ours has the package's thin ring (rule 6), 6.4 wide: leaf and stalk keep their place about the cell's ring centre and are scaled, 0.657 units to a px, so that the stalk's foot, the farthest point, is 86.1 from the centre, with the 3.5 gap inside the ring.
 
-Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, right page, second row, fourth column from the right: 丸ニ一ッこうほね (右頁、二段目、右から四列目「丸ニ一ッこうほね」); public domain (保護期間満了); read 2026-11-26.
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, right page, second row, fourth column from the right: 丸ニ一ッこうほね (右頁、二段目、右から四列目「丸ニ一ッこうほね」); public domain (保護期間満了); read 2026-12-21.
 
-86 guides, 3 shapes, 124 steps.
+2 guides, 2 shapes, 10 steps.
 
 ## Two vine spatterdocks · 二つ蔓河骨 (`futatsu-tsuru-kohone`)
 
