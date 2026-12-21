@@ -3636,7 +3636,10 @@
       ]
     },
     "26-R-3-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kazari-noshi"
+      ]
     },
     "26-R-4-1": {
       "status": "drawn",
@@ -7101,8 +7104,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1037,
-      "missing": 203,
+      "drawn": 1038,
+      "missing": 202,
       "held": 56
     },
     "frames": {
@@ -7234,8 +7237,8 @@
       },
       "26": {
         "cells": 32,
-        "drawn": 28,
-        "missing": 3,
+        "drawn": 29,
+        "missing": 2,
         "held": 1
       },
       "27": {
@@ -7602,8 +7605,8 @@
       },
       "26R": {
         "cells": 16,
-        "drawn": 15,
-        "missing": 1,
+        "drawn": 16,
+        "missing": 0,
         "held": 0
       },
       "26L": {

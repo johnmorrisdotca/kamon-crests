@@ -10397,6 +10397,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 98 guides, 1 shapes, 118 steps.
 
+## Decorative noshi · 飾り熨斗 (`kazari-noshi`)
+
+A noshi stands upright, folded round an egg-shaped opening and bound at the foot by a tie of three cords. On each side the paper is folded three times: an outer fold from the shoulder, a second fold whose point stands beside the notch at the top, and an inner strip whose top is folded in towards the middle. From the tie a ribbon runs out on each side to a folded end, a flap hanging from its crease with a corner of the paper showing behind, and two cut tails spread below. Every strip, flap and cord is black, with a white line between neighbours.
+
+熨斗をまっすぐに立て、卵の形の空きを包むように折り、下を三本の紐で結びます。左右それぞれ、紙は三つに折ってあります。肩からの外の折り、上のくぼみの横に先が立つ二つ目の折り、上をまん中へ折り込んだ内側の帯です。結びからは左右に帯が伸び、先を折ってあります。折り目から垂れる折り返しと、そのうしろにのぞく紙の角があります。下には先を切った二本の帯が広がります。帯、折り返し、紐はどれも黒で、となりとの間を白い線で分けます。
+
+Note: The print's left and right halves differ; they are drawn exactly equal, each the mean of the two. The outer fold and the panel inside the second fold each run out to a point at a different height on the two sides of the print (the outer fold 58 and 80 down, the panel 62 and 88 down); each is drawn at one height, 78 and 79.5 down. The print leaves the top of the opening open between the tips of the two inner strips; here the panel above ends there on a ruled line. The line between the two tails meets the tie 15 out, where the print has it about 18 out, so that neither tail is too thin at its root. (紋帳の図は左右で少し違います。二つの平均をとり、左右をまったく同じに描きました。外の折りと、二つ目の折りの内側の面は、細くなって終わる高さが紋帳では左右で違います。それぞれ一つの高さにそろえました。紋帳では、空きの上は内側の帯の先と先の間が開いています。ここでは、上の面をそこでまっすぐな線で止めました。下の二本の帯の間の線は、根元が細くなりすぎないように、紋帳より少し内側で結びに当てました。)
+
+Measured: Read from its own cell, in its pixels from the middle of the figure (the upright 2348 across the frame, the middle 1046 down). The print's two halves differ, most at the ribbon ends (the left one reaches 149 out, the right one 127), so each point is the mean of the left half and the mirrored right half, and each curved line is one arc through three such points or two arcs that join without a bend: the notch 128 up; the fold's point 32 out and 143 up; the shoulder 118 out and 122 up; the side 119.5 out at 30 up; the ribbon's top edge 34 down, from 107 to 138 out; the bend where the outer fold runs into the side, 80 out and 78 down; the three inner lines 102.5, 84.8 and 64.7 out at their widest, and the opening 44.6; the inner strip's corner 40.5 out and 70.5 up, and its tip 5 out and 58 up; the tie 44 across, from 89 to 121.5 down, its two lines 14 apart; the flap's foot 134.5 out and 97.5 down, and its heel 106.5 out and 103 down; the corner behind the flap 149 out and 78 down; the tails' cut from 80 out and 132 down to 45.5 out and 149 down. Chosen here: the scale (the middle of the printed line at the shoulder on the layout circle), the white line of 1.6, the black stopping 0.8 inside the middle of the printed line at the figure's edge, and the corners of the white lines rounded.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 26, right page, third row, fourth column from the right: かざりのし (右頁、三段目、右から四列目「かざりのし」); public domain (保護期間満了); read 2026-12-21.
+
+104 guides, 1 shapes, 130 steps.
+
 ## Knotted noshi · 結び熨斗 (`musubi-noshi`)
 
 Folded noshi strips follow the round outline and turn in toward the middle with cut ends. The two striped wraps cross the courses at the foot. The print is about 305 pixels wide and 300 high. Its top fold reaches about 150 pixels above the centre, and the wraps run up to opposite sides at different angles. The drawing keeps the separately measured hooked ends and wrap angles and uses a 151-pixel layout radius scaled to 96 units. The white seams are 3.6 print pixels wide, with each wrap divided into three even runs. The middle remains inked where the folds' lines stop without meeting.
