@@ -400,7 +400,7 @@
   {"frame": 17, "page": "L", "row": 4, "col": 3, "label": "おにかぢの葉", "name": "鬼梶の葉", "reading": "おにかじのは", "family": "梶", "labelConfidence": "sure", "ourId": null},
   {"frame": 17, "page": "L", "row": 4, "col": 4, "label": "雁金", "name": "雁金", "reading": "かりがね", "family": "雁金", "labelConfidence": "sure", "ourId": "karigane"},
   {"frame": 18, "page": "R", "row": 1, "col": 1, "label": "丸に雁金", "name": "丸に雁金", "reading": "まるにかりがね", "family": "雁金", "labelConfidence": "sure", "ourId": "maru-ni-karigane"},
-  {"frame": 18, "page": "R", "row": 1, "col": 2, "label": "細ワニ二羽かりがね", "name": "細輪に二羽雁金", "reading": "ほそわににわかりがね", "family": "雁金", "labelConfidence": "sure", "ourId": null},
+  {"frame": 18, "page": "R", "row": 1, "col": 2, "label": "細ワニ二羽かりがね", "name": "細輪に二羽雁金", "reading": "ほそわににわかりがね", "family": "雁金", "labelConfidence": "sure", "ourId": "hosowa-ni-niwa-karigane"},
   {"frame": 18, "page": "R", "row": 1, "col": 3, "label": "組合三ッかりがね", "name": "組合せ三つ雁金", "reading": "くみあわせみつかりがね", "family": "雁金", "labelConfidence": "sure", "ourId": "kumiawase-mitsu-karigane"},
   {"frame": 18, "page": "R", "row": 1, "col": 4, "label": "三羽雁", "name": "三羽雁", "reading": "さんばがん", "family": "雁金", "labelConfidence": "sure", "ourId": null},
   {"frame": 18, "page": "R", "row": 2, "col": 1, "label": "とびがん", "name": "飛び雁", "reading": "とびがん", "family": "雁金", "labelConfidence": "sure", "ourId": "tobi-gan"},

@@ -1,5 +1,7 @@
+import { hosowaNiNiwaKariganeBuild } from "./drawn/hosowa-ni-niwa-karigane.ts";
 import { kanawaKariganeBuild } from "./drawn/kanawa-karigane.ts";
 import { maruNiKariganeBuild, sanbaKariganeBuild, tobiGanBuild } from "./drawn/karigane-variants.ts";
+import { SHINSEN_MONCHO } from "./books.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
 
@@ -73,4 +75,26 @@ export const kanawaKarigane = defineCrest({
     ja: "中心をずらした円で胴を描き、内側を太く、外側を細くします。帯に頭を添え、隣の帯の下になる所に白いすき間を残します。",
   },
   build: kanawaKariganeBuild,
+});
+
+export const hosowaNiNiwaKarigane = defineCrest({
+  id: "hosowa-ni-niwa-karigane",
+  name: { en: "Two wild geese in a thin ring", ja: "細輪に二羽雁金" },
+  reading: "ほそわににわかりがね",
+  romaji: "hosowa ni niwa karigane",
+  frame: "ring-thin",
+  motifs: [{ motif: "goose", count: 2, arrangement: "stacked" }],
+  families: [],
+  aliases: ["細ワニ二羽かりがね"],
+  note: {
+    en: "The two geese are drawn exactly alike and stand on the upright axis. In the print the lower goose is a little larger, both stand a little to the left, and the left wing tips touch the ring.",
+    ja: "二羽は同じ形で、縦の軸の上に置きます。紋帳の図では下の雁が少し大きく、二羽とも少し左に寄り、左の翼の先が輪に触れています。",
+  },
+  construction: {
+    en: "Two equal geese stand one over the other inside the package's thin ring, each looking left. A goose's two wings are one part: a hump rises from the foot of the collar to each tip, and a hollow edge runs from each tip in to the point of the tail. The head stands behind the wings, with a white line between them, a white ring round the pupil, a white line parting the beak and a white arc for the cheek. The upper goose's wing tips reach the white inside the ring.",
+    ja: "同じ形の雁を二羽、細輪の中に上下に並べ、どちらも左を向かせます。左右の翼は一つの形です。襟の下の点から翼の先まで上にふくらむ弧を描き、翼の先から尾の先までは内側にへこむ弧を描きます。頭は翼の後ろに置き、翼との間に白い線を残します。目には白い輪、くちばしには白い線、頬には白い弧を入れます。上の雁の翼の先は、輪の内側の白まで届きます。",
+  },
+  measured: "Read from the cell in its pixels, from the middle of its lines. The ring is drawn as two lines, 288.5 across its outer edge and 265 across its inner (mean of height and width), about 7.8 units of band; the package's thin ring is 6.4 with 3.5 of white inside it. Each goose is measured from the foot of its collar: the upper one spans 228 between its wing tips, 57 from collar to tail and 55 from collar to crown; the lower one 242, 74 and 49. The drawing uses one goose for both: 235 between the tips, which stand 5 above the collar's foot; wing humps 19.5 high; 62 from collar to tail; 52 from collar to crown; the eye 8 in radius with a pupil of 3, 6.5 right of the collar and 32.5 above it; the beak's tip 41.5 left and 31 above. The collars stand 61 above and 56 below the ring's centre in the print and are drawn 62 above and 59 below, which leaves 7 between the upper tail and the lower crown (the print has 9). The geese stand 8 left of the ring's centre in the print and are drawn on the axis. Straight edges and the square ends of the cheek's white arc are turned to the nearest whole degree. The upper goose's wing tips, 135.3 from the centre, are set at the white inside the ring.",
+  source: { ...SHINSEN_MONCHO, frame: 18, place: { en: "right page, first row, second column from the right: 細ワニ二羽かりがね", ja: "右頁、一段目、右から二列目「細ワニ二羽かりがね」" }, read: "2026-12-21", measured: true },
+  build: hosowaNiNiwaKariganeBuild,
 });

@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **細輪に二羽雁金 (`hosowa-ni-niwa-karigane`).** Two wild geese, one over the other, in a thin ring, from the 1892 book’s 細ワニ二羽かりがね cell (frame 18). 1892年の紋帳の18コマの「細ワニ二羽かりがね」から、細輪の中に雁を上下に二羽並べた細輪に二羽雁金を加えました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09
