@@ -6656,6 +6656,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 111 guides, 8 shapes, 161 steps.
 
+## Facing doves · 向かい鳩 (`mukai-bato`)
+
+Two doves stand beak to beak, the one the mirror image of the other. A dove has a round head with a white ring round its pupil, a short pointed beak, a hollow throat and a full breast. Its folded wing lies over its body with a white line round it; two white lines cross the wing's shoulder and three run down its long feathers. The tail comes out from under the wing as four feathers parted by three white lines, and two small feet stand under the belly.
+
+二羽の鳩が向かい合い、くちばしを寄せます。一羽はもう一羽の鏡写しです。鳩は丸い頭に白い輪のある目、短くとがったくちばし、へこんだのど、ふくらんだ胸を持ちます。たたんだ翼は胴の上に重ね、まわりに白い線を残します。翼の肩には二本、長い羽には三本の白い線を入れます。尾は翼の下から出て、三本の白い線で四枚の羽に分かれます。腹の下に小さな足が二本あります。
+
+Note: The left dove of the print is drawn and mirrored. The print's doves differ a little: the right one holds the tips of its wing and its tail a little higher. (紋帳の図の左の鳩を描き、鏡写しにしました。紋帳の図では二羽が少しちがい、右の鳩は翼の先と尾の先が少し高くなっています。)
+
+Measured: Read from the cell in its pixels, from the middle of its lines, on the left dove. The head is about 54 across and its crown stands 30 above the beak's tip; the eye is a ring 16 across round a pupil of 7, the beak 18 long and 8 high at its root. The breast swells about 21 beyond the throat; the dove is 135 from crown to belly. The wing is 103 from shoulder to tip and about 44 at its widest; the tail's end is 51 across, and its tip lies 164 below the crown and 96 to the left of it. The beak's tip stands 2.5 from the upright line between the doves. The print's right dove differs: its wing's tip stands about 6 higher, and its tail's tip about 7 higher and 5 further out. The cell is in outline and is drawn here as solid black with white lines: 1.9 units wide in the feathers and 2.5 round the wing and the body. The print's scalloped shoulder feathers are two straight white lines here; its long feathers, five or six lines in the wing and five in the tail, are three lines each; and the small ticks on its breast and belly are left out. Straight edges are turned to the nearest whole degree. The middle of the doves' height is the centre, and the tails' tips, 168.7 pixels from it, are set at 95 of the page's 96.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, right page, fourth row, second column from the right: 向ひ鳩 (右頁、四段目、右から二列目「向ひ鳩」); public domain (保護期間満了); read 2026-12-21.
+
+81 guides, 10 shapes, 133 steps.
+
 ## Two bulbuls · 二羽鵯 (`niwa-hiyodori`)
 
 The left bird holds its neck upright and lifts one foot. The right bird stretches its neck, showing a small crest on its head and an open tail. The print also gives the left bird a head tuft, which is not drawn. Each wing has bands and feather divisions measured separately from its part of the cell.
