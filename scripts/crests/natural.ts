@@ -1,6 +1,7 @@
 import { iseEbiBuild } from "./drawn/ise-ebi.ts";
 import { dakiBashoBuild } from "./drawn/daki-basho.ts";
 import { dakiShuroBuild } from "./drawn/daki-shuro.ts";
+import { shuroBishiBuild } from "./drawn/shuro-bishi.ts";
 // Crests of living things: wisteria, gentian and bamboo grass, orange, butterfly, dragonfly, rabbit; and the nine stars.
 import { C0, CX, Path, R, circle, curveThrough, lens, polar } from "../construct/geo.ts";
 import { slit } from "../construct/motifs.ts";
@@ -608,4 +609,22 @@ export const dakiShuro = defineCrest({
   measured: "From frame 42, in crop pixels. The left tips are near y = 14, 57, 89, 123, 155 and 185. Their feet gather between crop x = 98 and x = 131 near y = 270–290. The print's outer tips differ by about 5 pixels in height and the left and right outer shoulders vary in width by up to about 7 pixels. The drawing uses the left profile on each side, mirrored about x = 175, so the right frond is made equal to the left: its outer tips move by up to 5 pixels and its outer shoulder by up to 7. The blade tips stop short of the middle of the printed tip lines, so the central channel is wider than the print's, and the print's straight corner cuts and base tick are drawn as a solid foot. The print is an outline and the blades are filled to the middle of its lines. The root beneath the fronds reaches y = 313 with a chosen 4-pixel parting at the centre. The drawing uses 0.608 page units per pixel.",
   source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "left page, fourth row, third column from the right: だきしゆろ", ja: "左頁、四段目、右から三列目「だきしゆろ」" }, read: "2026-12-09", measured: true },
   build: dakiShuroBuild,
+});
+
+export const shuroBishi = defineCrest({
+  id: "shuro-bishi",
+  name: { en: "Palm lozenge", ja: "棕櫚菱" },
+  reading: "しゅろびし",
+  romaji: "shuro bishi",
+  frame: "none",
+  motifs: [{ motif: "palm", count: 2, arrangement: "stacked" }],
+  families: [],
+  aliases: ["しゆろびし"],
+  construction: {
+    en: "A lozenge is ruled, wider than it is tall. A palm leaf spreads down from the upper corner and another up from the lower corner; the four quarters are the same. Each leaf has a small cap at its corner, parted from the blades by a bowed white line. Six white lines from the corner part the leaf into seven blades, and each blade has a white rib along its middle. The five middle blades end in compass arcs that meet point to point; the two outer blades run to the side corners along the lozenge’s edge. Between the two leaves an eye of white is left, closing just short of the side corners.",
+    ja: "横に長い菱形を定規で引きます。上の角から下へ、下の角から上へ、棕櫚の葉を一枚ずつ広げます。形は上下左右とも同じです。葉の角のところに小さな三角を置き、弓なりの白い線で葉と分けます。角から出る六本の白い線で葉を七枚に分け、それぞれの真ん中に白い筋を一本入れます。真ん中の五枚の先はコンパスの弧で丸くし、弧と弧は一点で合わせます。外の二枚は菱形の辺に沿って左右の角までのびます。二枚の葉の間には目の形の白を残し、左右の角の少し手前で閉じます。",
+  },
+  measured: "From the cell, with the lozenge’s half width taken as 96 units (1.589 pixels to a unit; the print leans a little, and is 93 wide on the left of its upright and 101 on the right). The upper and lower corners stand about 85 and 87 from the centre. Each cap’s foot is a shallow bow about 22 below its corner at the middle and 19 at the sides. The lines between the round-ended blades leave the corner at about 6 to 12, 24 and 38 degrees from the upright, and the lozenge’s side at 48. The blades’ round ends meet about 8 from the middle line and dip to about 3 or 4; the ribs run from about 58 to about 15. Ours has a half height of 85, lines between blades at 7.5, 22.5 and 37.5 degrees, ribs at 0, 15, 30 and 43 degrees between 15 and 54, round ends that meet at 9 and dip to 4, and an eye of white that closes 90 from the centre. The print is in outline; ours fills the caps and blades, with white lines 2.4 wide where the print has lines inside the figure.",
+  source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "left page, first row, fourth column from the right: しゆろびし", ja: "左頁、一段目、右から四列目「しゆろびし」" }, read: "2026-12-21", measured: true },
+  build: shuroBishiBuild,
 });

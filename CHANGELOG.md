@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **棕櫚菱 (`shuro-bishi`).** A lozenge of two palm leaves, each spread from a cap at its corner into seven ribbed blades, from the しゆろびし cell (frame 42) of the 1892 crest book. 1892年の紋帳の42コマの「しゆろびし」から、上下の角から七枚に分かれた棕櫚の葉を広げて菱形にした紋を描きました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 
 ## [1.17.0] - 2026-12-09
