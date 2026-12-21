@@ -7,6 +7,7 @@ import { namiNiChidoriBuild } from "./drawn/nami-ni-chidori.ts";
 import { R } from "../construct/geo.ts";
 import { chidoriBuild } from "./drawn/chidori.ts";
 import { hachimanBatoBuild } from "./drawn/hachiman-bato.ts";
+import { mukaiBatoBuild } from "./drawn/mukai-bato.ts";
 import { kariganeBuild, mukaiKariganeBuild } from "./drawn/karigane.ts";
 import { suzumeBuild } from "./drawn/suzume.ts";
 import { tsuruBuild } from "./drawn/tsuru.ts";
@@ -34,6 +35,29 @@ export const hachimanBato = defineCrest({
   measured: "Read from the cell, in print pixels: the cap is about 188 wide, the left tail reaches about 94 below the beak and the right about 105, and the print's posts lean about 10 degrees on the left and 4 on the right. Chosen: the left bird is taken and mirrored, so the tails are equal at 94 and not at their mean; the cap 184 wide and the posts splayed 7 degrees each, the mean lean; a scale that puts the tail tips at 94 of the layout radius 96 (a different 94 from the print's); feather cuts 3.4 to 3.6 wide; the wing scales and feather lines as white gaps; and the posts passing in front of the crossbar. The outer wing edge is a little rounder than the print's.",
   source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "right page, fourth row, third column from the right: 八幡はと", ja: "右頁、四段目、右から三列目「八幡はと」" }, read: "2026-12-08", measured: true },
   build: hachimanBatoBuild,
+});
+
+export const mukaiBato = defineCrest({
+  id: "mukai-bato",
+  name: { en: "Facing doves", ja: "向かい鳩" },
+  reading: "むかいばと",
+  romaji: "mukai bato",
+  frame: "none",
+  motifs: [{ motif: "dove", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["向ひ鳩"],
+  note: {
+    en: "The left dove of the print is drawn and mirrored. The print's doves differ a little: the right one holds the tips of its wing and its tail a little higher.",
+    ja: "紋帳の図の左の鳩を描き、鏡写しにしました。紋帳の図では二羽が少しちがい、右の鳩は翼の先と尾の先が少し高くなっています。",
+  },
+  construction: {
+    en: "Two doves stand beak to beak, the one the mirror image of the other. A dove has a round head with a white ring round its pupil, a short pointed beak, a hollow throat and a full breast. Its folded wing lies over its body with a white line round it; two white lines cross the wing's shoulder and three run down its long feathers. The tail comes out from under the wing as four feathers parted by three white lines, and two small feet stand under the belly.",
+    ja: "二羽の鳩が向かい合い、くちばしを寄せます。一羽はもう一羽の鏡写しです。鳩は丸い頭に白い輪のある目、短くとがったくちばし、へこんだのど、ふくらんだ胸を持ちます。たたんだ翼は胴の上に重ね、まわりに白い線を残します。翼の肩には二本、長い羽には三本の白い線を入れます。尾は翼の下から出て、三本の白い線で四枚の羽に分かれます。腹の下に小さな足が二本あります。",
+  },
+  measured:
+    "Read from the cell in its pixels, from the middle of its lines, on the left dove. The head is about 54 across and its crown stands 30 above the beak's tip; the eye is a ring 16 across round a pupil of 7, the beak 18 long and 8 high at its root. The breast swells about 21 beyond the throat; the dove is 135 from crown to belly. The wing is 103 from shoulder to tip and about 44 at its widest; the tail's end is 51 across, and its tip lies 164 below the crown and 96 to the left of it. The beak's tip stands 2.5 from the upright line between the doves. The print's right dove differs: its wing's tip stands about 6 higher, and its tail's tip about 7 higher and 5 further out. The cell is in outline and is drawn here as solid black with white lines: 1.9 units wide in the feathers and 2.5 round the wing and the body. The print's scalloped shoulder feathers are two straight white lines here; its long feathers, five or six lines in the wing and five in the tail, are three lines each; and the small ticks on its breast and belly are left out. Straight edges are turned to the nearest whole degree. The middle of the doves' height is the centre, and the tails' tips, 168.7 pixels from it, are set at 95 of the page's 96.",
+  source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "right page, fourth row, second column from the right: 向ひ鳩", ja: "右頁、四段目、右から二列目「向ひ鳩」" }, read: "2026-12-21", measured: true },
+  build: mukaiBatoBuild,
 });
 
 export const karigane = defineCrest({

@@ -1,6 +1,6 @@
 # The catalogue
 
-1190 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1191 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -581,6 +581,7 @@
 | 547 | `mitsu-uroko-zuru` | 三つ鱗鶴 | Three-scale crane | tsuru | arrangement | none | crane ×3 | 1012 |
 | 40 | `tonbo` *variant* | 蜻蛉 | Dragonfly | tonbo | base | none | dragonfly ×1 | 952 |
 | 1046 | `hachiman-bato` | 八幡鳩 | Hachiman doves | hato | base | none | dove ×2, torii ×1 | 5634 |
+| 1192 | `mukai-bato` | 向かい鳩 | Facing doves | hato | form | none | dove ×2 | 4271 |
 | 1191 | `maru-ni-tsue-bato` | 丸に杖鳩 | Dove on a staff in a ring | hato | arrangement | ring-medium | dove ×1 | 1633 |
 | 1054 | `niwa-hiyodori` | 二羽鵯 | Two bulbuls | hiyodori | base | none | bulbul ×2 | 7060 |
 | 1055 | `hoo` | 鳳凰 | Phoenix | hoo | base | none | phoenix ×1 | 13364 |

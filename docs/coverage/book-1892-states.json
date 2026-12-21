@@ -483,7 +483,10 @@
       "status": "missing"
     },
     "8-R-4-2": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "mukai-bato"
+      ]
     },
     "8-R-4-3": {
       "status": "drawn",
@@ -7110,8 +7113,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1040,
-      "missing": 200,
+      "drawn": 1041,
+      "missing": 199,
       "held": 56
     },
     "frames": {
@@ -7135,8 +7138,8 @@
       },
       "8": {
         "cells": 32,
-        "drawn": 22,
-        "missing": 7,
+        "drawn": 23,
+        "missing": 6,
         "held": 3
       },
       "9": {
@@ -7395,8 +7398,8 @@
       },
       "8R": {
         "cells": 16,
-        "drawn": 8,
-        "missing": 7,
+        "drawn": 9,
+        "missing": 6,
         "held": 1
       },
       "8L": {
