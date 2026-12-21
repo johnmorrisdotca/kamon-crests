@@ -3550,6 +3550,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 29 guides, 14 shapes, 67 steps.
 
+## Palm lozenge · 棕櫚菱 (`shuro-bishi`)
+
+A lozenge is ruled, wider than it is tall. A palm leaf spreads down from the upper corner and another up from the lower corner; the four quarters are the same. Each leaf has a small cap at its corner, parted from the blades by a bowed white line. Six white lines from the corner part the leaf into seven blades, and each blade has a white rib along its middle. The five middle blades end in compass arcs that meet point to point; the two outer blades run to the side corners along the lozenge’s edge. Between the two leaves an eye of white is left, closing just short of the side corners.
+
+横に長い菱形を定規で引きます。上の角から下へ、下の角から上へ、棕櫚の葉を一枚ずつ広げます。形は上下左右とも同じです。葉の角のところに小さな三角を置き、弓なりの白い線で葉と分けます。角から出る六本の白い線で葉を七枚に分け、それぞれの真ん中に白い筋を一本入れます。真ん中の五枚の先はコンパスの弧で丸くし、弧と弧は一点で合わせます。外の二枚は菱形の辺に沿って左右の角までのびます。二枚の葉の間には目の形の白を残し、左右の角の少し手前で閉じます。
+
+Measured: From the cell, with the lozenge’s half width taken as 96 units (1.589 pixels to a unit; the print leans a little, and is 93 wide on the left of its upright and 101 on the right). The upper and lower corners stand about 85 and 87 from the centre. Each cap’s foot is a shallow bow about 22 below its corner at the middle and 19 at the sides. The lines between the round-ended blades leave the corner at about 6 to 12, 24 and 38 degrees from the upright, and the lozenge’s side at 48. The blades’ round ends meet about 8 from the middle line and dip to about 3 or 4; the ribs run from about 58 to about 15. Ours has a half height of 85, lines between blades at 7.5, 22.5 and 37.5 degrees, ribs at 0, 15, 30 and 43 degrees between 15 and 54, round ends that meet at 9 and dip to 4, and an eye of white that closes 90 from the centre. The print is in outline; ours fills the caps and blades, with white lines 2.4 wide where the print has lines inside the figure.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 42, left page, first row, fourth column from the right: しゆろびし (左頁、一段目、右から四列目「しゆろびし」); public domain (保護期間満了); read 2026-12-21.
+
+77 guides, 1 shapes, 87 steps.
+
 ## One cedar in a circle · 丸に一本杉 (`maru-ni-ippon-sugi`)
 
 Strike the ring and rule the trunk on its centre line. Fill the crown in mirrored arcs and leave the descending branch cuts white.

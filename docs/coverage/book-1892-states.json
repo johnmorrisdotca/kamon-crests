@@ -6469,7 +6469,10 @@
       ]
     },
     "42-L-1-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "shuro-bishi"
+      ]
     },
     "42-L-2-1": {
       "status": "drawn",
@@ -7086,8 +7089,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1032,
-      "missing": 208,
+      "drawn": 1033,
+      "missing": 207,
       "held": 56
     },
     "frames": {
@@ -7315,8 +7318,8 @@
       },
       "42": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 3,
+        "drawn": 26,
+        "missing": 2,
         "held": 4
       },
       "43": {
@@ -7785,8 +7788,8 @@
       },
       "42L": {
         "cells": 16,
-        "drawn": 10,
-        "missing": 2,
+        "drawn": 11,
+        "missing": 1,
         "held": 4
       },
       "43R": {
