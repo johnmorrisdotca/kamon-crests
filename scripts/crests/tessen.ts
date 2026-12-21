@@ -93,7 +93,7 @@ export const mitsuTessen = defineCrest({
   aliases: ["三ッてつせん"],
   construction: {
     en: "Three equal petals whirl about a small round heart, a third of a turn apart. A petal's outer end is three lobes, each an arc of its own circle, meeting in two notches. From the last lobe one edge is ruled straight toward the heart, touching the lobe's circle, and an arc that touches the ruled edge turns it into the heart. On the petal's other side its edge is turned over: a narrow strip with a pointed tip runs from the first lobe down to the heart, and a white line parts it from the petal. A white line also parts the three petals from the heart. The top lobe of each petal touches the layout circle.",
-    ja: "同じ形の花びら三枚を、小さな丸い芯のまわりに三分の一回転ずつずらして、風車のように並べます。花びらの外側は三つの丸い山で、山はそれぞれ別の円の弧で、二つの切れ込みで出会います。最後の山からは、その円に接する直線を芯に向けて引き、その直線に接する弧で芯につなぎます。花びらの反対側では、ふちが折り返っています。先のとがった細い帯が、最初の山から芯まで下がり、白い線が帯と花びらを分けます。三枚の花びらと芯の間にも白い線を入れます。それぞれの花びらの真ん中の山は、外円に接します。",
+    ja: "同じ形の花びら三枚を、小さな丸い芯のまわりに三分の一回転ずつずらして、風車のように並べます。花びらの外側は三つの丸い山で、山はそれぞれ別の円の弧で、二つの切れ込みで出会います。最後の山からは、その円に接する直線を芯に向けて引き、その直線に接する弧で芯につなぎます。花びらの反対側では、ふちが折り返しています。先のとがった細い帯が、最初の山から芯まで下がり、白い線が帯と花びらを分けます。三枚の花びらと芯の間にも白い線を入れます。それぞれの花びらの真ん中の山は、外円に接します。",
   },
   note: {
     en: "The print's three petals differ by a few pixels; one petal, the mean of the three, is drawn three times.",
@@ -116,7 +116,7 @@ export const goyoTessen = defineCrest({
   aliases: ["五ようてつせん"],
   construction: {
     en: "Five equal petals whirl about a small round heart, a fifth of a turn apart, each lying over the next. A petal's outer end is three lobes, each an arc of its own circle, meeting in two notches. From the last lobe the petal's long edge is ruled straight toward the heart, and an arc that touches the ruled edge turns it into the heart. Beside the long edge the petal's edge is turned over onto the next petal: a pointed flap between the long edge, the next petal's first lobe and an arc from the heart to a point on that lobe. The flap is drawn a white line in from its three sides, so that white lines part it from both petals, and a white line parts the petals from the heart. The top lobe of each petal touches the layout circle.",
-    ja: "同じ形の花びら五枚を、小さな丸い芯のまわりに五分の一回転ずつずらして並べます。どの花びらも、となりの花びらの上に重なります。花びらの外側は三つの丸い山で、山はそれぞれ別の円の弧で、二つの切れ込みで出会います。最後の山からは、長いふちを芯に向けてまっすぐ引き、その直線に接する弧で芯につなぎます。長いふちの横では、花びらのふちが折り返って、となりの花びらの上にのっています。折り返しは先のとがった形で、長いふち、となりの花びらの最初の山、そして芯からその山の上の一点までの弧に囲まれます。折り返しは三つの辺から白い線の幅だけ内側に描くので、白い線が折り返しと二枚の花びらを分けます。花びらと芯の間にも白い線を入れます。それぞれの花びらの真ん中の山は、外円に接します。",
+    ja: "同じ形の花びら五枚を、小さな丸い芯のまわりに五分の一回転ずつずらして並べます。どの花びらも、となりの花びらの上に重なります。花びらの外側は三つの丸い山で、山はそれぞれ別の円の弧で、二つの切れ込みで出会います。最後の山からは、長いふちを芯に向けてまっすぐ引き、その直線に接する弧で芯につなぎます。長いふちの横では、花びらのふちが折り返して、となりの花びらの上にのっています。折り返しは先のとがった形で、長いふち、となりの花びらの最初の山、そして芯からその山の上の一点までの弧に囲まれます。折り返しは三つの辺から白い線の幅だけ内側に描くので、白い線が折り返しと二枚の花びらを分けます。花びらと芯の間にも白い線を入れます。それぞれの花びらの真ん中の山は、外円に接します。",
   },
   note: {
     en: "The print's five petals are unequal; one petal, read from the five together, is drawn five times.",

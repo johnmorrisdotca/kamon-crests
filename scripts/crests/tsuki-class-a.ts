@@ -82,7 +82,7 @@ export const tsukiNiNanatsuBoshi = defineCrest({
   },
   note: {
     en: "The partially legible caption is recorded as printed in the index. The title describes the seven stars. The taper and the small pendant follow the cell.",
-    ja: "判読しきれない銘は索引の翻刻に従い、七つの星にちなむ名を付けました。月の先端と小さな飾りは原図に従います。",
+    ja: "読みきれない名前は、索引に写された字に従い、七つの星にちなむ名を付けました。月の先端と小さな飾りは原図に従います。",
   },
   measured: "Frame 23 R2 C3 supplies the star centres, the seven connections, the pendant corners and the crescent. Fit the outer and inner arcs at about 160 and 156 scan pixels, with the inner centre about 20 pixels northwest of the outer centre. On the 100-unit setting-out drawing those radii are 100 and 98 units, with the cut set 12.8 units away at 128.7°. Equalise the printed star discs to a radius of 12.8 units and use 2.7-unit links from the measured bars.",
   source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "right page, second row, third column from the right: 月ニ□ぐん星", ja: "右頁、二段目、右から三列目「月ニ□ぐん星」" }, read: "2026-12-09", measured: true },

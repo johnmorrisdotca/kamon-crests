@@ -812,7 +812,7 @@ Rule the edges of the slanted wrapping and leave white lines between its solid f
 
 斜めの包みの縁を定規で引き、墨で塗った折り面の間に白い線を残します。横見の花六つと蕾二つを置き、包みと重なるところに白いすき間を残します。花の中の雄しべの間も白を残します。
 
-Note: The caption is partly legible and the catalogue title describes the wrapping. The folded paper is inked in separate panels, with white cuts along the creases and at the branches. The smallest stamen marks in the print are combined into visible gaps. (銘には判読しきれない箇所があるため、包みを手がかりに名を付けました。包みの面を分けて墨を入れ、折り目と枝に沿って白を残します。原図の細かな雄しべは見える太さの白い切れ目にまとめました。)
+Note: The caption is partly legible and the catalogue title describes the wrapping. The folded paper is inked in separate panels, with white cuts along the creases and at the branches. The smallest stamen marks in the print are combined into visible gaps. (紋帳の名前に読みきれない字があるため、包みを手がかりに名を付けました。包みの面を分けて墨を入れ、折り目と枝に沿って白を残します。原図の細かな雄しべは見える太さの白い切れ目にまとめました。)
 
 Measured: Frame 25 R2 C3 supplies the four wrapping corners, the directions and stops of the folds, the six unequal flower silhouettes, two buds, and the branch crossings. The crop runs about 316 pixels high from the upper flower to the lower corner. The drawing takes 0.56 crest units per crop pixel, with about four crop pixels left white along the measured folds. The margins beside the organic shapes follow their measured crossings.
 
@@ -4588,7 +4588,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Three equal petals whirl about a small round heart, a third of a turn apart. A petal's outer end is three lobes, each an arc of its own circle, meeting in two notches. From the last lobe one edge is ruled straight toward the heart, touching the lobe's circle, and an arc that touches the ruled edge turns it into the heart. On the petal's other side its edge is turned over: a narrow strip with a pointed tip runs from the first lobe down to the heart, and a white line parts it from the petal. A white line also parts the three petals from the heart. The top lobe of each petal touches the layout circle.
 
-同じ形の花びら三枚を、小さな丸い芯のまわりに三分の一回転ずつずらして、風車のように並べます。花びらの外側は三つの丸い山で、山はそれぞれ別の円の弧で、二つの切れ込みで出会います。最後の山からは、その円に接する直線を芯に向けて引き、その直線に接する弧で芯につなぎます。花びらの反対側では、ふちが折り返っています。先のとがった細い帯が、最初の山から芯まで下がり、白い線が帯と花びらを分けます。三枚の花びらと芯の間にも白い線を入れます。それぞれの花びらの真ん中の山は、外円に接します。
+同じ形の花びら三枚を、小さな丸い芯のまわりに三分の一回転ずつずらして、風車のように並べます。花びらの外側は三つの丸い山で、山はそれぞれ別の円の弧で、二つの切れ込みで出会います。最後の山からは、その円に接する直線を芯に向けて引き、その直線に接する弧で芯につなぎます。花びらの反対側では、ふちが折り返しています。先のとがった細い帯が、最初の山から芯まで下がり、白い線が帯と花びらを分けます。三枚の花びらと芯の間にも白い線を入れます。それぞれの花びらの真ん中の山は、外円に接します。
 
 Note: The print's three petals differ by a few pixels; one petal, the mean of the three, is drawn three times. (図の三枚の花びらは数ピクセルずつちがいます。三枚の平均の形を一枚決めて、それを三回描きました。)
 
@@ -4602,7 +4602,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Five equal petals whirl about a small round heart, a fifth of a turn apart, each lying over the next. A petal's outer end is three lobes, each an arc of its own circle, meeting in two notches. From the last lobe the petal's long edge is ruled straight toward the heart, and an arc that touches the ruled edge turns it into the heart. Beside the long edge the petal's edge is turned over onto the next petal: a pointed flap between the long edge, the next petal's first lobe and an arc from the heart to a point on that lobe. The flap is drawn a white line in from its three sides, so that white lines part it from both petals, and a white line parts the petals from the heart. The top lobe of each petal touches the layout circle.
 
-同じ形の花びら五枚を、小さな丸い芯のまわりに五分の一回転ずつずらして並べます。どの花びらも、となりの花びらの上に重なります。花びらの外側は三つの丸い山で、山はそれぞれ別の円の弧で、二つの切れ込みで出会います。最後の山からは、長いふちを芯に向けてまっすぐ引き、その直線に接する弧で芯につなぎます。長いふちの横では、花びらのふちが折り返って、となりの花びらの上にのっています。折り返しは先のとがった形で、長いふち、となりの花びらの最初の山、そして芯からその山の上の一点までの弧に囲まれます。折り返しは三つの辺から白い線の幅だけ内側に描くので、白い線が折り返しと二枚の花びらを分けます。花びらと芯の間にも白い線を入れます。それぞれの花びらの真ん中の山は、外円に接します。
+同じ形の花びら五枚を、小さな丸い芯のまわりに五分の一回転ずつずらして並べます。どの花びらも、となりの花びらの上に重なります。花びらの外側は三つの丸い山で、山はそれぞれ別の円の弧で、二つの切れ込みで出会います。最後の山からは、長いふちを芯に向けてまっすぐ引き、その直線に接する弧で芯につなぎます。長いふちの横では、花びらのふちが折り返して、となりの花びらの上にのっています。折り返しは先のとがった形で、長いふち、となりの花びらの最初の山、そして芯からその山の上の一点までの弧に囲まれます。折り返しは三つの辺から白い線の幅だけ内側に描くので、白い線が折り返しと二枚の花びらを分けます。花びらと芯の間にも白い線を入れます。それぞれの花びらの真ん中の山は、外円に接します。
 
 Note: The print's five petals are unequal; one petal, read from the five together, is drawn five times. (図の五枚の花びらは大きさがそろっていません。五枚を重ねて読んだ形を一枚決めて、それを五回描きました。)
 
@@ -5694,7 +5694,7 @@ Three curling shoots form a round whirl. Pointed scales fill the spaces between 
 
 曲がった茗荷を三つ回して丸い巴を作ります。丸い先の間にはとがった葉が並びます。
 
-Note: Turn one sector by equal thirds and keep its fine white veins. Smooth the outer curve where the three places meet. (一つの部分を120度ずつ回し、葉の細い白を残します。三つの部品が合う外側の曲線を整えました。)
+Note: Turn one sector by equal thirds and keep its fine white veins. Smooth the outer curve where the three places meet. (一つの部分を120度ずつ回し、葉の細い白を残します。三つの部分が合う外側の曲線を整えました。)
 
 Measured: The book gives a roughly 300-pixel circle, three curling ends and nested pointed scales. Use one 120° sector of the print after clearing the page rules and use exact turns for the other two. The continuous printed edge is drawn at radii 95 and 91.5, close to the bract tips.
 
@@ -7642,7 +7642,7 @@ Strike the crescent from two circles, then join seven equal star discs with rule
 
 二つの円から三日月を作り、同じ大きさの星を七つ打って直線で結びます。右上の星に四角い飾りを下げます。
 
-Note: The partially legible caption is recorded as printed in the index. The title describes the seven stars. The taper and the small pendant follow the cell. (判読しきれない銘は索引の翻刻に従い、七つの星にちなむ名を付けました。月の先端と小さな飾りは原図に従います。)
+Note: The partially legible caption is recorded as printed in the index. The title describes the seven stars. The taper and the small pendant follow the cell. (読みきれない名前は、索引に写された字に従い、七つの星にちなむ名を付けました。月の先端と小さな飾りは原図に従います。)
 
 Measured: Frame 23 R2 C3 supplies the star centres, the seven connections, the pendant corners and the crescent. Fit the outer and inner arcs at about 160 and 156 scan pixels, with the inner centre about 20 pixels northwest of the outer centre. On the 100-unit setting-out drawing those radii are 100 and 98 units, with the cut set 12.8 units away at 128.7°. Equalise the printed star discs to a radius of 12.8 units and use 2.7-unit links from the measured bars.
 
@@ -10977,7 +10977,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 A folded letter in a ring. One broad sheet lies behind, leaning to the right, with a narrow strip folded out along its right edge. In front of it, on the left, the paper is folded over in two leaves, an upper and a lower, which part along a bowed fold; a small corner is turned over at the upper left, a smaller one hangs where the two leaves meet at the left, and a narrow fold shows at the foot. The print's uneven shape is kept. Every edge is a ruled line or one arc through the points measured in the cell: the broad sheet's right edge is two arcs of radius 183 and 735 of the cell's pixels, the long edge where the leaves lie on the sheet 342, the fold between the leaves 199, the upper leaf's side and top 595 and 200, the turned corner 55 and the narrow fold 140. Each fold is a white line beside the edge of the leaf on top. The letter is enlarged until its farthest corner, the strip's, meets the white inside the ring.
 
-折りたたんだ文を、輪に入れます。うしろに広い紙が一枚、右へ傾いてあり、その右のふちに細い帯が折り出ています。手前の左側では、紙が上と下の二枚に折り重なり、二枚はゆるく曲がった折り目で分かれます。左上には小さく折り返した角があり、左で二枚が出会うところにはさらに小さな角が下がり、下には細い折りが見えます。図の左右でちがう形をそのまま残しました。ふちはどれも、図で測った点を通る直線か、一本の弧です。広い紙の右のふちは、図のピクセルで半径183と735の二本の弧、二枚が広い紙に重なる長いふちは半径342、二枚の間の折り目は199、上の一枚の横と上は595と200、折り返した角は55、下の細い折りは140です。折り目は、上になる紙のふちのすぐ外に、細い白い線で表します。文は、いちばん外の角（帯の角）が輪の内側の白にとどくまで大きくします。
+折りたたんだ文を、輪に入れます。うしろに広い紙が一枚、右へ傾いてあり、その右のふちに細い帯が折り返されて出ています。手前の左側では、紙が上と下の二枚に折り重なり、二枚はゆるく曲がった折り目で分かれます。左上には小さく折り返した角があり、左で二枚が出会うところにはさらに小さな角が下がり、下には細い折りが見えます。図の左右でちがう形をそのまま残しました。ふちはどれも、図で測った点を通る直線か、一本の弧です。広い紙の右のふちは、図のピクセルで半径183と735の二本の弧、二枚が広い紙に重なる長いふちは半径342、二枚の間の折り目は199、上の一枚の横と上は595と200、折り返した角は55、下の細い折りは140です。折り目は、上になる紙のふちのすぐ外に、細い白い線で表します。文は、いちばん外の角（帯の角）が輪の内側の白にとどくまで大きくします。
 
 Measured: Frame 32, left page, row 1, column 3 from the right, in the frame's own pixels from the middle of the printed lines, x to the right and y up from the middle of the cell's ring (its inner line is 144.5 from the middle, its outer line 153.5). The corners: the upper left (-77, 110.5); the upper right (31, 130.5); the strip (73, 79.5), (106, 82), (137.8, -23.5) and back to the sheet near (112, -25); the sheet's right corner (121.5, -66.5); the foot (15, -137), the notch (-1.4, -121) and the lower leaf's foot (-9.5, -138); its left corners (-104, -81) and (-98, -46); the small corner (-106, -35) and (-93, -30); the upper leaf (-127, -41.5) and (-115.5, 67.5), and the turned corner's (-92, 78). The edges meet at (-47, 89), (3, 3) and (23, -69). Points read along each curved edge lie within 1.5 pixels of its arc, and within 2.3 for the fold between the leaves. The print's top edge bows up by about 2 pixels and the lower leaf's long edge wavers by as much; both are ruled straight here, and the strip's upper corner, a little blunt in the print, is sharp. The farthest corner is the strip's, 139.8 from the middle, where the cell's ring begins at 144.5: the cell's thin ring almost touches the letter. Here the ring is the package's medium ring with its white, so the letter is drawn at 0.54 of a unit to the pixel and reaches 75.7.
 
@@ -12815,9 +12815,9 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 Strike a round hub and a hooked sector. Its bend has two tangent circular arcs, with ruled ribs splayed across the curved panels. Repeat the sector by thirds of a turn.
 
-丸い中心と巻き込む一片を作ります。巻き目は接する二つの円弧で作り、湾曲した面に筋を扇状に引きます。一片を120度ずつ回します。
+丸い中心と巻き込む一つ分を作ります。曲がりは接する二つの円弧で作り、曲がった面に筋を扇状に引きます。一つ分を120度ずつ回します。
 
-Note: The caption begins with three tomoe and its ending remains uncertain. The title describes the ribs. The irregular spacing of the print is made even by turning the first sector. (銘の冒頭は三つ巴と読めますが、後半には判読しきれない箇所があります。筋を手がかりに名を付け、原図のまちまちな間隔は一片を回して整えました。)
+Note: The caption begins with three tomoe and its ending remains uncertain. The title describes the ribs. The irregular spacing of the print is made even by turning the first sector. (名前のはじめは三つ巴と読めますが、後ろには読みきれない字があります。筋を手がかりに名を付け、原図のばらばらな間隔は、一つ分を回して整えました。)
 
 Measured: Frame 8 R3 C2 shows three notched sectors, three contrasting fields of ribs in each, and a round hub. The rounded outer edge and the hub measure about 156 and 20 pixels in radius, giving 96 and 12 units. Set the curl with tangent radii 30 and 72 units from its measured bend. The printed notches lie at about 32°, 145°, and 246° from the right. Place them at 23°, 143°, and 263° to repeat the three sectors exactly. The visible cap, sweep and foot ribs fan from three separate centres measured in the print, with angular steps of 4.5°, 5.3° and 5.5° to regularise their spacing.
 

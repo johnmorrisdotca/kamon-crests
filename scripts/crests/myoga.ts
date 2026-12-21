@@ -87,7 +87,7 @@ export const myogaTomoe = defineCrest({
   },
   note: {
     en: "Turn one sector by equal thirds and keep its fine white veins. Smooth the outer curve where the three places meet.",
-    ja: "一つの部分を120度ずつ回し、葉の細い白を残します。三つの部品が合う外側の曲線を整えました。",
+    ja: "一つの部分を120度ずつ回し、葉の細い白を残します。三つの部分が合う外側の曲線を整えました。",
   },
   measured: "The book gives a roughly 300-pixel circle, three curling ends and nested pointed scales. Use one 120° sector of the print after clearing the page rules and use exact turns for the other two. The continuous printed edge is drawn at radii 95 and 91.5, close to the bract tips.",
   source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "right page, first row, third column from the right: 茗荷ともゑ", ja: "右頁、一段目、右から三列目「茗荷ともゑ」" }, read: "2026-12-09", vectorised: true },

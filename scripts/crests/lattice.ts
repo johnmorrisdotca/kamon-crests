@@ -134,7 +134,7 @@ export const mitsuBoshiNiHitotsuHikiryo = defineCrest({
 export const mitsuBoshiHitotsuHiki = defineCrest({
   id: "mitsu-boshi-hitotsu-hiki",
   name: { en: "Three stars under one bar", ja: "三つ星一つ引き" },
-  reading: "みつほしひとつひき",
+  reading: "みつぼしひとつひき",
   romaji: "mitsuhoshi hitotsu hiki",
   frame: "none",
   motifs: [{ motif: "star", count: 3, arrangement: "triangle" }, { motif: "bar", count: 1, arrangement: "single" }],
