@@ -1,3 +1,4 @@
+import { korinSangaiMatsuBuild } from "./drawn/korin-sangai-matsu.ts";
 import { maruNiSangaiMatsuBuild } from "./drawn/maru-ni-sangai-matsu.ts";
 import { sangaiMatsuBuild } from "./drawn/sangai-matsu.ts";
 import { mitsuKuromatsuBuild } from "./drawn/mitsu-kuromatsu.ts";
@@ -127,4 +128,26 @@ export const maruNiSangaiMatsu = defineCrest({
   },
   source: { ...SHINSEN_MONCHO, frame: 30, place: { en: "left page, fourth row, second column from the right: 丸に三がい松", ja: "左頁、四段目、右から二列目「丸に三がい松」" }, read: "2026-12-08", measured: true },
   build: maruNiSangaiMatsuBuild,
+});
+
+export const korinSangaiMatsu = defineCrest({
+  id: "korin-sangai-matsu",
+  name: { en: "Kōrin three-tiered pine", ja: "光琳三階松" },
+  reading: "こうりんさんがいまつ",
+  romaji: "kōrin sangai matsu",
+  frame: "none",
+  motifs: [{ motif: "pine", count: 1, arrangement: "upright" }],
+  families: [],
+  aliases: ["光琳三がい松"],
+  construction: {
+    en: "Three soft, rounded crowns are stacked a little out of line, each lying over the one below, with a short piece of branch showing under each. The small needle marks inside the crowns are left white. The broad trunk below widens to its foot, with bark curls near its top and two arched roots at its foot. The outlines keep the cell's curves, and every printed line and mark is left white.",
+    ja: "丸みのあるやわらかな葉の段を三つ、少しずつずらして重ねます。どの段も下の段の上に重なり、段の下には枝が少しのぞきます。段の中の小さな松葉のしるしは白く残します。下の太い幹は根元へ向かって広がり、上のほうに樹皮の巻き、根元に弓形の根が二つあります。輪郭は紋帳の曲線のままで、紋帳の線としるしはすべて白く残します。",
+  },
+  note: {
+    en: "The print's trunk runs into the edge of its cell, so the foot here ends in a straight line at that edge.",
+    ja: "紋帳では幹がます目のふちに届いているので、根元はそのふちでまっすぐに終わります。",
+  },
+  measured: "Vectorised from a crop whose corner is at (3490, 585) of the full-size frame, at 0.57 units to the pixel with the crop's pixel (202, 180) at the centre. Each part between the printed lines is one shape, 0.8 pixels larger all round, so a printed line stays as a white line about 2 units wide. Printed marks of 14 pixels or more inside a part are left white, and smaller specks are left out. Nothing is mirrored or repeated: the three crowns are different drawings in the print.",
+  source: { ...SHINSEN_MONCHO, frame: 31, place: { en: "right page, second row, first column from the right: 光琳三がい松", ja: "右頁、二段目、右から一列目「光琳三がい松」" }, read: "2026-12-21", vectorised: true },
+  build: korinSangaiMatsuBuild,
 });

@@ -120,6 +120,8 @@ All notable changes to this project are written here. The format follows
 - **蔓河骨 (`tsuru-kohone`).** Three spatterdock leaves with forked, curling vines from their own frame 33 cell in the 1892 crest book. 1892年の紋帳の33コマの図から、三枚の葉に巻いた蔓のついた蔓河骨を加えました。
 - **五つ扇 (`itsutsu-ogi`).** Five open folding fans turned round the centre like a pinwheel, each lying over the next, from the 五ッあふぎ cell (frame 35) of the 1892 crest book. 1892年の紋帳の35コマの「五ッあふぎ」から、開いた扇を五つ、風車のように重ねて並べた紋を描きました。
 - **飾り熨斗 (`kazari-noshi`), a decorative noshi,** drawn from its own cell in frame 26 of the 1892 crest book (right page, third row, fourth column from the right, かざりのし): a noshi folded round an egg-shaped opening and bound by a tie of three cords, with a ribbon running out to a folded end on each side and two cut tails below. 1892年の紋帳26コマ（右頁、三段目、右から四列目「かざりのし」）の図から描いた飾り熨斗です。卵の形の空きを包むように折った熨斗を三本の紐で結び、左右に先を折った帯が伸び、下に先を切った二本の帯が広がります。
+- **光琳三階松 (`korin-sangai-matsu`).** Three soft pine crowns stacked a little out of line over a broad trunk, vectorised from frame 31 of the 1892 crest book. 1892年の紋帳の31コマから、やわらかな葉の段を三つ少しずつずらして重ねた松を描きました。
+
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 - **上杉笹 (`uesugi-zasa`).** Two sparrows meet beak to beak over nine bamboo-grass leaves inside a ring and a fine inner ring, from the 1892 book’s 上杉ささ cell (frame 38). 1892年の紋帳の38コマの「上杉ささ」から、輪と細い内側の輪の中で九枚の笹の葉の上に二羽の雀が向かい合う上杉笹を加えました。
 

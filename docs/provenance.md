@@ -5488,6 +5488,20 @@ Variant: No cell of its own in the 1892 crest book: frames 30 and 31, where the 
 
 84 guides, 4 shapes, 119 steps.
 
+## Kōrin three-tiered pine · 光琳三階松 (`korin-sangai-matsu`)
+
+Three soft, rounded crowns are stacked a little out of line, each lying over the one below, with a short piece of branch showing under each. The small needle marks inside the crowns are left white. The broad trunk below widens to its foot, with bark curls near its top and two arched roots at its foot. The outlines keep the cell's curves, and every printed line and mark is left white.
+
+丸みのあるやわらかな葉の段を三つ、少しずつずらして重ねます。どの段も下の段の上に重なり、段の下には枝が少しのぞきます。段の中の小さな松葉のしるしは白く残します。下の太い幹は根元へ向かって広がり、上のほうに樹皮の巻き、根元に弓形の根が二つあります。輪郭は紋帳の曲線のままで、紋帳の線としるしはすべて白く残します。
+
+Note: The print's trunk runs into the edge of its cell, so the foot here ends in a straight line at that edge. (紋帳では幹がます目のふちに届いているので、根元はそのふちでまっすぐに終わります。)
+
+Measured: Vectorised from a crop whose corner is at (3490, 585) of the full-size frame, at 0.57 units to the pixel with the crop's pixel (202, 180) at the centre. Each part between the printed lines is one shape, 0.8 pixels larger all round, so a printed line stays as a white line about 2 units wide. Printed marks of 14 pixels or more inside a part are left white, and smaller specks are left out. Nothing is mirrored or repeated: the three crowns are different drawings in the print.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 31, right page, second row, first column from the right: 光琳三がい松 (右頁、二段目、右から一列目「光琳三がい松」); public domain (保護期間満了); read 2026-12-21.
+
+1 guides, 10 shapes, 24 steps.
+
 ## Black pine · 黒松 (`kuro-matsu`)
 
 A scalloped pine canopy and curved branch stand above a row of straight trunks.
