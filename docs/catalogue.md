@@ -1,6 +1,6 @@
 # The catalogue
 
-1183 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1184 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -530,6 +530,7 @@
 | 681 | `chu-mitsu-karigane` | 中三つ雁金 | Medium three wild geese | karigane | frame | ring-thin | goose ×3 | 3082 |
 | 1182 | `hosowa-ni-niwa-karigane` | 細輪に二羽雁金 | Two wild geese in a thin ring | karigane | arrangement | ring-thin | goose ×2 | 1732 |
 | 34 | `mukai-hashiai-karigane` *variant* | 向かい嘴合い雁金 | Facing geese, beaks joined | karigane | arrangement | none | goose ×2 | 2025 |
+| 1185 | `sanba-gan` | 三羽雁 | Three flying geese | karigane | arrangement | none | goose ×3 | 1968 |
 | 318 | `sanba-karigane` | 三羽雁金 | Three geese in flight | karigane | arrangement | none | goose ×3 | 2280 |
 | 147 | `fukura-suzume` | ふくら雀 | Puffed sparrow | suzume | base | none | sparrow ×1 | 2761 |
 | 359 | `tsuru-suzume` | 蔓雀 | Vine sparrow | suzume | form | none | sparrow ×1 | 973 |

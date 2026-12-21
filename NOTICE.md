@@ -1207,6 +1207,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 
 細輪に二羽雁金 (`hosowa-ni-niwa-karigane`) was measured from [frame 18 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/18) (right page, first row, second column from the right, 細ワニ二羽かりがね), read on 2026-12-21. 1892年の紋帳18コマ（右頁、一段目、右から二列目「細ワニ二羽かりがね」）を2026年12月21日に読み、寸法を測りました。
 
+三羽雁 (`sanba-gan`) was measured from [frame 18 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/18) (right page, first row, fourth column from the right, 三羽雁), read on 2026-12-21. 1892年の紋帳18コマ（右頁、一段目、右から四列目「三羽雁」）を2026年12月21日に読み、寸法を測りました。
+
 蔓団扇 (`tsuru-uchiwa`) was measured from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (right page, third row, second column from the right, うちは), read on 2026-12-09. 1892年の紋帳26コマ（右頁、三段目、右から二列目「うちは」）を2026年12月9日に読み、寸法を測りました。
 
 軍配団扇 (`gunbai-uchiwa`) was measured from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (right page, fourth row, first column from the right, ぐんばいうちは), read on 2026-12-09. 1892年の紋帳26コマ（右頁、四段目、右から一列目「ぐんばいうちは」）を2026年12月9日に読み、寸法を測りました。

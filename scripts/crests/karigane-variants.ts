@@ -1,6 +1,7 @@
 import { hosowaNiNiwaKariganeBuild } from "./drawn/hosowa-ni-niwa-karigane.ts";
 import { kanawaKariganeBuild } from "./drawn/kanawa-karigane.ts";
 import { maruNiKariganeBuild, sanbaKariganeBuild, tobiGanBuild } from "./drawn/karigane-variants.ts";
+import { sanbaGanBuild } from "./drawn/sanba-gan.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
@@ -97,4 +98,25 @@ export const hosowaNiNiwaKarigane = defineCrest({
   measured: "Read from the cell in its pixels, from the middle of its lines. The ring is drawn as two lines, 288.5 across its outer edge and 265 across its inner (mean of height and width), about 7.8 units of band; the package's thin ring is 6.4 with 3.5 of white inside it. Each goose is measured from the foot of its collar: the upper one spans 228 between its wing tips, 57 from collar to tail and 55 from collar to crown; the lower one 242, 74 and 49. The drawing uses one goose for both: 235 between the tips, which stand 5 above the collar's foot; wing humps 19.5 high; 62 from collar to tail; 52 from collar to crown; the eye 8 in radius with a pupil of 3, 6.5 right of the collar and 32.5 above it; the beak's tip 41.5 left and 31 above. The collars stand 61 above and 56 below the ring's centre in the print and are drawn 62 above and 59 below, which leaves 7 between the upper tail and the lower crown (the print has 9). The geese stand 8 left of the ring's centre in the print and are drawn on the axis. Straight edges and the square ends of the cheek's white arc are turned to the nearest whole degree. The upper goose's wing tips, 135.3 from the centre, are set at the white inside the ring.",
   source: { ...SHINSEN_MONCHO, frame: 18, place: { en: "right page, first row, second column from the right: 細ワニ二羽かりがね", ja: "右頁、一段目、右から二列目「細ワニ二羽かりがね」" }, read: "2026-12-21", measured: true },
   build: hosowaNiNiwaKariganeBuild,
+});
+
+export const sanbaGan = defineCrest({
+  id: "sanba-gan",
+  name: { en: "Three flying geese", ja: "三羽雁" },
+  reading: "さんばがん",
+  romaji: "sanba gan",
+  frame: "none",
+  motifs: [{ motif: "goose", count: 3, arrangement: "stacked" }],
+  families: [],
+  note: {
+    en: "The three geese are drawn exactly alike, each where the print has it. In the print they differ: the lowest is the largest and its far wing stands more upright.",
+    ja: "三羽は同じ形で、紋帳の図と同じ位置に置きます。紋帳の図では少しずつちがい、いちばん下の雁がいちばん大きく、向こう側の翼が立っています。",
+  },
+  construction: {
+    en: "Three equal geese fly up to the left, one below the other, the middle and the lowest further to the right. A goose has a long beak, a small head with a white eye, a neck stretched forward, and a near wing that sweeps down to the left from its body as one part with it, hollow below and full above. Its far wing is a curved blade that rises to the right behind the neck, with a white line where the body lies over it. A short white line marks the breast at the root of the near wing.",
+    ja: "同じ形の雁を三羽、左上へ飛ぶ向きに上下に並べ、中と下の雁を右へずらします。雁は長いくちばし、白い目のある小さな頭、前へ伸ばした首を持ちます。手前の翼は胴と一つの形で、胴から左下へ伸び、下の縁はへこみ、上の縁はふくらみます。向こう側の翼は首の後ろから右上へ立つ曲がった羽で、胴が重なるところに白い線を残します。手前の翼の付け根には、胸を表す短い白い線を入れます。",
+  },
+  measured: "Read from the cell in its pixels, from the middle of its lines. The goose is measured from the middle one of the three: 104 from the tip of its beak to its rump; the beak 33 long and 8 high at its root; the near wing 117 from root to tip with its lower edge hollowed 16.5 and its upper edge bowed 10; the far wing 108 from root to tip, about 12 wide, hollowed 13 on its lower edge and bowed 17 on its upper. The top goose in the print is 108 long with wings of 104 and 106, and the lowest 133 long with wings of 115 and 92, its far wing more upright. From the middle goose the print's top one stands 62 to the left and 65 up, and the lowest 25 to the right and 78 down, each the mean of six points (the beak's tip, the crown, the root of the far wing, the rump and the two wing tips); the drawing keeps those places. Straight edges are turned to the nearest whole degree. The cell is in outline and is drawn here as solid black with white lines 2.5 units wide. The three geese fit a circle 152.24 pixels in radius, set at 95 of the page's 96.",
+  source: { ...SHINSEN_MONCHO, frame: 18, place: { en: "right page, first row, fourth column from the right: 三羽雁", ja: "右頁、一段目、右から四列目「三羽雁」" }, read: "2026-12-21", measured: true },
+  build: sanbaGanBuild,
 });

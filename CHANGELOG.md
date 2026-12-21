@@ -115,6 +115,7 @@ All notable changes to this project are written here. The format follows
 - **細輪に二羽雁金 (`hosowa-ni-niwa-karigane`).** Two wild geese, one over the other, in a thin ring, from the 1892 book’s 細ワニ二羽かりがね cell (frame 18). 1892年の紋帳の18コマの「細ワニ二羽かりがね」から、細輪の中に雁を上下に二羽並べた細輪に二羽雁金を加えました。
 - **重ね三つ分銅 (`kasane-mitsu-fundo`).** Three overlapping scale weights from their own frame 32 cell in the 1892 crest book. 1892年の紋帳の32コマの図から、三つの分銅を重ねた紋を加えました。
 - **棕櫚菱 (`shuro-bishi`).** A lozenge of two palm leaves, each spread from a cap at its corner into seven ribbed blades, from the しゆろびし cell (frame 42) of the 1892 crest book. 1892年の紋帳の42コマの「しゆろびし」から、上下の角から七枚に分かれた棕櫚の葉を広げて菱形にした紋を描きました。
+- **三羽雁 (`sanba-gan`).** Three flying geese, one below the other, from the 1892 book’s 三羽雁 cell (frame 18). 1892年の紋帳の18コマの「三羽雁」から、左上へ飛ぶ雁を三羽並べた三羽雁を加えました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
 - **上杉笹 (`uesugi-zasa`).** Two sparrows meet beak to beak over nine bamboo-grass leaves inside a ring and a fine inner ring, from the 1892 book’s 上杉ささ cell (frame 38). 1892年の紋帳の38コマの「上杉ささ」から、輪と細い内側の輪の中で九枚の笹の葉の上に二羽の雀が向かい合う上杉笹を加えました。
 

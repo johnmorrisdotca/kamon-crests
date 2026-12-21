@@ -2174,7 +2174,10 @@
       ]
     },
     "18-R-1-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "sanba-gan"
+      ]
     },
     "18-R-2-1": {
       "status": "drawn",
@@ -7089,8 +7092,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1033,
-      "missing": 207,
+      "drawn": 1034,
+      "missing": 206,
       "held": 56
     },
     "frames": {
@@ -7174,8 +7177,8 @@
       },
       "18": {
         "cells": 32,
-        "drawn": 29,
-        "missing": 3,
+        "drawn": 30,
+        "missing": 2,
         "held": 0
       },
       "19": {
@@ -7494,8 +7497,8 @@
       },
       "18R": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 3,
+        "drawn": 14,
+        "missing": 2,
         "held": 0
       },
       "18L": {
