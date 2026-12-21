@@ -1,4 +1,4 @@
-import { namiNiTsubameBuild } from "./drawn/nami-ni-tsubame.ts";
+import { namiNiTsubameBuild } from "./traced/nami-ni-tsubame.ts";
 import { hooBuild } from "./drawn/hoo.ts";
 import { niwaHiyodoriBuild } from "./drawn/niwa-hiyodori.ts";
 import { tomariTakaBuild } from "./drawn/tomari-taka.ts";
@@ -7,9 +7,11 @@ import { namiNiChidoriBuild } from "./drawn/nami-ni-chidori.ts";
 import { R } from "../construct/geo.ts";
 import { chidoriBuild } from "./drawn/chidori.ts";
 import { hachimanBatoBuild } from "./drawn/hachiman-bato.ts";
+import { mukaiBatoBuild } from "./drawn/mukai-bato.ts";
 import { kariganeBuild, mukaiKariganeBuild } from "./drawn/karigane.ts";
 import { suzumeBuild } from "./drawn/suzume.ts";
 import { tsuruBuild } from "./drawn/tsuru.ts";
+import { maruNiTsueBatoBuild } from "./drawn/maru-ni-tsue-bato.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
@@ -33,6 +35,29 @@ export const hachimanBato = defineCrest({
   measured: "Read from the cell, in print pixels: the cap is about 188 wide, the left tail reaches about 94 below the beak and the right about 105, and the print's posts lean about 10 degrees on the left and 4 on the right. Chosen: the left bird is taken and mirrored, so the tails are equal at 94 and not at their mean; the cap 184 wide and the posts splayed 7 degrees each, the mean lean; a scale that puts the tail tips at 94 of the layout radius 96 (a different 94 from the print's); feather cuts 3.4 to 3.6 wide; the wing scales and feather lines as white gaps; and the posts passing in front of the crossbar. The outer wing edge is a little rounder than the print's.",
   source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "right page, fourth row, third column from the right: 八幡はと", ja: "右頁、四段目、右から三列目「八幡はと」" }, read: "2026-12-08", measured: true },
   build: hachimanBatoBuild,
+});
+
+export const mukaiBato = defineCrest({
+  id: "mukai-bato",
+  name: { en: "Facing doves", ja: "向かい鳩" },
+  reading: "むかいばと",
+  romaji: "mukai bato",
+  frame: "none",
+  motifs: [{ motif: "dove", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["向ひ鳩"],
+  note: {
+    en: "The left dove of the print is drawn and mirrored. The print's doves differ a little: the right one holds the tips of its wing and its tail a little higher.",
+    ja: "紋帳の図の左の鳩を描き、鏡写しにしました。紋帳の図では二羽が少しちがい、右の鳩は翼の先と尾の先が少し高くなっています。",
+  },
+  construction: {
+    en: "Two doves stand beak to beak, the one the mirror image of the other. A dove has a round head with a white ring round its pupil, a short pointed beak, a hollow throat and a full breast. Its folded wing lies over its body with a white line round it; two white lines cross the wing's shoulder and three run down its long feathers. The tail comes out from under the wing as four feathers parted by three white lines, and two small feet stand under the belly.",
+    ja: "二羽の鳩が向かい合い、くちばしを寄せます。一羽はもう一羽の鏡写しです。鳩は丸い頭に白い輪のある目、短くとがったくちばし、へこんだのど、ふくらんだ胸を持ちます。たたんだ翼は胴の上に重ね、まわりに白い線を残します。翼の肩には二本、長い羽には三本の白い線を入れます。尾は翼の下から出て、三本の白い線で四枚の羽に分かれます。腹の下に小さな足が二本あります。",
+  },
+  measured:
+    "Read from the cell in its pixels, from the middle of its lines, on the left dove. The head is about 54 across and its crown stands 30 above the beak's tip; the eye is a ring 16 across round a pupil of 7, the beak 18 long and 8 high at its root. The breast swells about 21 beyond the throat; the dove is 135 from crown to belly. The wing is 103 from shoulder to tip and about 44 at its widest; the tail's end is 51 across, and its tip lies 164 below the crown and 96 to the left of it. The beak's tip stands 2.5 from the upright line between the doves. The print's right dove differs: its wing's tip stands about 6 higher, and its tail's tip about 7 higher and 5 further out. The cell is in outline and is drawn here as solid black with white lines: 1.9 units wide in the feathers and 2.5 round the wing and the body. The print's scalloped shoulder feathers are two straight white lines here; its long feathers, five or six lines in the wing and five in the tail, are three lines each; and the small ticks on its breast and belly are left out. Straight edges are turned to the nearest whole degree. The middle of the doves' height is the centre, and the tails' tips, 168.7 pixels from it, are set at 95 of the page's 96.",
+  source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "right page, fourth row, second column from the right: 向ひ鳩", ja: "右頁、四段目、右から二列目「向ひ鳩」" }, read: "2026-12-21", measured: true },
+  build: mukaiBatoBuild,
 });
 
 export const karigane = defineCrest({
@@ -166,11 +191,11 @@ export const namiNiTsubame = defineCrest({
     ja: "上の二羽が重なり、下に一羽が飛びます。波の間には五つのしぶきがあります。",
   },
   construction: {
-    en: "Frame 23 gives the upper birds separate eyes and beaks and the lower bird an upright wing. A fifth drop has a tail, and a short foam curl lies beside the upright wing.",
-    ja: "23コマの上の二羽は目とくちばしを描き分け、下の一羽は翼を立てています。五つ目のしぶきには尾があり、立った翼の脇に小さな波が巻きます。",
+    en: "The printed lines of frame 23 are the ink: waves in line curl round three swallows. The two at the upper right overlap, each with its own eye, and the one below raises a wing. Five ring droplets lie between the curls; the fifth touches a line of the upper swallows.",
+    ja: "23コマの図の線をそのまま墨にしました。波の線が三羽の燕を囲みます。右上の二羽は重なり、それぞれに目があります。下の一羽は翼を立てています。波の間に輪のしぶきが五つあり、五つ目は上の燕の線に触れています。",
   },
-  measured: "Frame 23, in crop pixels. The upper eyes lie near (239, 98) and (281, 111). The rear bird opens its beak at x = 308. The fifth drop is centred at (163, 88); its tail ends at y = 103. Foam cuts are 4 pixels wide. The scale is 0.597 page units per pixel; bird overlaps leave 1.8–2.1 units of clearance.",
-  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, first row, third column from the right, indexed as 浪につばめ", ja: "左頁、一段目、右から三列目（目録では「浪につばめ」）" }, read: "2026-12-09", measured: true },
+  measured: "Frame 23, in crop pixels. The drawing sits in a circle 323 pixels across, set to 192 units (0.594 units per pixel). Adopted: the printed lines as vectorised, each line's width evened along its length and kept at 1.2 units or more, with isolated flecks removed. The round dot in the wave head at the upper left, as large as the lower swallow's eye, and the smaller one at the far left are kept as printed. The swallows' lines and the waves' lines are separate shapes that overlap by 1.5 pixels where they meet. Counted as swallow: the three heads with their eyes, the wings, the feather strokes, the two pointed shapes left of the lower bird's raised wing and the pair of long lines below its head. Counted as wave: everything else, the five rings and the rounded lobe beside the raised wing included.",
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, first row, third column from the right, indexed as 浪につばめ", ja: "左頁、一段目、右から三列目（目録では「浪につばめ」）" }, read: "2026-12-21", vectorised: true },
   build: namiNiTsubameBuild,
 });
 
@@ -260,4 +285,27 @@ export const tomariTaka = defineCrest({
   measured: "From frame 21, in crop pixels. The upright wing reaches about (144, 17); the rounded right fan runs from (170, 104) to about x = 348. The eye is near (194, 183). The perch is about x = 52–294 at y = 195–211, and the upright continues to y = 323. The back feathers follow the print's rows, with the body's small arcs set to a 7-pixel radius and the wing's to 6, and their placement left as printed (about an 18-pixel pitch, not made exact, so rows are uneven by up to 4 pixels). The wing and fan interiors are reduced to solid black with a few white cuts where the print is densely textured, the body shows about six rows where the print shows seven or eight, the cord loops are thin where the print has a heavy band, and the beak and brow are simplified. The drawing uses 0.547 units per pixel.",
   source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "right page, third row, fourth column from the right: とまりたか", ja: "右頁、三段目、右から四列目「とまりたか」" }, read: "2026-12-09", measured: true },
   build: tomariTakaBuild,
+});
+
+export const maruNiTsueBato = defineCrest({
+  id: "maru-ni-tsue-bato",
+  name: { en: "Dove on a staff in a ring", ja: "丸に杖鳩" },
+  reading: "まるにつえばと",
+  romaji: "maru ni tsue bato",
+  frame: "ring-medium",
+  motifs: [{ motif: "dove", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["丸ニつえ鳩"],
+  note: {
+    en: "The ring is the package's standard ring, heavier than the print's two lines, and the dove is set so that its longest feather reaches the white inside it. The staff is drawn solid and joins the ring.",
+    ja: "輪は標準の丸輪で、紋帳の二本の線の輪より太くなっています。鳩は、いちばん長い羽の先が輪の内側の白に届く大きさです。杖は黒く塗り、輪につなげました。",
+  },
+  construction: {
+    en: "A dove sits on the top of a straight staff that stands on the inside of the standard ring, on the upright line through its centre. The dove looks left: a square head with a white eye, a small beak at the foot of its face, a full breast and a belly that rises to the right. Its wing is spread to the right over its body, with a white line round it; four white lines part its five feathers and run out through their ends. The dove lies over the top of the staff with a white line between them.",
+    ja: "標準の丸輪の中に、まっすぐな杖を縦の中心線の上に立て、その上に鳩をとまらせます。鳩は左を向きます。四角ばった頭に白い目、顔の下に小さなくちばし、ふくらんだ胸、右へ上がる腹を持ちます。翼は胴の上で右へ広げ、まわりに白い線を残します。四本の白い線で五枚の羽に分け、線は羽の先まで通します。鳩は杖の先に重ね、間に白い線を残します。",
+  },
+  measured:
+    "Read from the cell in its pixels, from the middle of its lines. The ring's outer line is 145.5 in radius about (160.5, 166) and its inner line 127.5. The staff is 23.5 wide between its lines, its middle 1.5 left of the ring's centre; the drawing stands it on the centre line and keeps the dove where it sits on the staff. The dove is 179 from the tip of its beak to the end of its longest feather and 81 from crown to belly; the belly's lowest point stands 6 above the ring's centre. The head is 48 across and the face 23.5 high above the beak; the beak is 6 long. The eye is a dot about 5 across, drawn as a white dot 6 across. The wing is 119 from shoulder to the end of its longest feather and about 55 across its feathers' ends; its upper edge rises 17 above the shoulder. The longest feather's end is about 115 from the ring's centre, 12 short of the inner line; here it is set at the white inside the standard ring (16.8 wide, with 3.5 of white). The cell is in outline and is drawn here as solid black with white lines: 2 units wide between the feathers and 2.5 round the wing and the body. The print's feathers end in steps; here their ends lie on three arcs. Straight edges are turned to the nearest whole degree.",
+  source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "right page, third row, third column from the right: 丸ニつえ鳩", ja: "右頁、三段目、右から三列目「丸ニつえ鳩」" }, read: "2026-12-21", measured: true },
+  build: maruNiTsueBatoBuild,
 });

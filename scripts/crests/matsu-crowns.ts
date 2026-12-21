@@ -1,4 +1,6 @@
+import { korinSangaiMatsuBuild } from "./drawn/korin-sangai-matsu.ts";
 import { maruNiSangaiMatsuBuild } from "./drawn/maru-ni-sangai-matsu.ts";
+import { sangaiMatsuBuild } from "./drawn/sangai-matsu.ts";
 import { mitsuKuromatsuBuild } from "./drawn/mitsu-kuromatsu.ts";
 import { kuroMatsuBuild } from "./drawn/matsu-crowns.ts";
 import { chuwaItsutsuMatsuBuild, hosowaMitsuMatsuBuild } from "./drawn/matsu-wheels.ts";
@@ -86,6 +88,28 @@ export const mitsuKuromatsu = defineCrest({
   build: mitsuKuromatsuBuild,
 });
 
+export const sangaiMatsu = defineCrest({
+  id: "sangai-matsu",
+  name: { en: "Three-tiered pine", ja: "三階松" },
+  reading: "さんがいまつ",
+  romaji: "sangai matsu",
+  frame: "none",
+  motifs: [{ motif: "pine", count: 1, arrangement: "upright" }],
+  families: [],
+  aliases: ["三がいまつ"],
+  note: {
+    en: "The middle crown stands a little to the left of the other two, as the book prints it. Each crown's two sides are mirror images, and the three crowns share one twig end and one even fan of needles; the print's differ.",
+    ja: "中段は、紋帳の図のとおり、上段と下段より少し左にあります。各段は左右対称で、枝の先と松葉の並びは三段とも同じ作りです。紋帳の図では少しずつちがいます。",
+  },
+  construction: {
+    en: "Three crowns stand one over the other on one trunk, the widest at the foot and the middle one a little to the left. Each crown has an upright rib, a bowed branch and an even fan of needles that stop inside the crown, and its branch ends in a forked twig at either side. Each lower crown lies over the one above with a white line round it. Under the lower crown the trunk has a neck, a broad foot with two round arches cut into its base, and two bark marks a side.",
+    ja: "一本の幹に三段の葉を重ねます。いちばん下の段がいちばん広く、中段は少し左にあります。どの段にも縦の芯、弧を描く枝、葉の縁まで届かない松葉があり、枝は左右とも二つに分かれた小枝で終わります。下の段は上の段の上に重なり、まわりに白い線を残します。下段の下の幹は、細い首から広い根元へ広がり、根元の下に丸い切り込みを二つ、左右に樹皮の筋を二本ずつ入れます。",
+  },
+  measured: "Read from the cell in its pixels (the cell is about 320 pixels tall). The crowns' ribs stand at 191, 166 and 192 across the cell (the lower one is set at 191, with the upper one) and their outlines run from 92 to 297, 46 to 297 and 72 to 322, so the middle crown is drawn 20 to the left of the other two, on its own upright axis. Tops at 10, 84 and 172 down the cell; branch roots at 54, 148 and 238. Each crown is drawn as one half and its mirror, from the mean of the print's left and right sides: the middle crown's left lobe hangs about 18 lower than its right one in the print. The twig ends reach 140, 156 and 150 from their crown's axis; the print's are forked unevenly and are drawn as one fork of two points. The print has seven to nine needles a side; they are drawn as seven, eight and eight, evenly fanned. The foot is 168 wide with two arches about 35 wide; the print's left arch is lower than its right. The small marks in the trunk between the crowns are drawn as one bark mark a side. Straight edges and the square ends of the white lines are turned to the nearest whole degree. The cell is in outline and is drawn here as solid black, with white lines 2.2 units wide for the ribs and branches and 2 units for the needles, the bark marks and the gaps between the crowns. The farthest points, the lower points of the lower crown's twig ends, are 190.5 pixels from the middle of the cell and are set at 95 of the page's 96.",
+  source: { ...SHINSEN_MONCHO, frame: 30, place: { en: "left page, third row, second column from the right: 三がいまつ", ja: "左頁、三段目、右から二列目「三がいまつ」" }, read: "2026-12-21", measured: true },
+  build: sangaiMatsuBuild,
+});
+
 export const maruNiSangaiMatsu = defineCrest({
   id: "maru-ni-sangai-matsu",
   name: { en: "Three-tiered pine in a circle", ja: "丸に三階松" },
@@ -104,4 +128,26 @@ export const maruNiSangaiMatsu = defineCrest({
   },
   source: { ...SHINSEN_MONCHO, frame: 30, place: { en: "left page, fourth row, second column from the right: 丸に三がい松", ja: "左頁、四段目、右から二列目「丸に三がい松」" }, read: "2026-12-08", measured: true },
   build: maruNiSangaiMatsuBuild,
+});
+
+export const korinSangaiMatsu = defineCrest({
+  id: "korin-sangai-matsu",
+  name: { en: "Kōrin three-tiered pine", ja: "光琳三階松" },
+  reading: "こうりんさんがいまつ",
+  romaji: "kōrin sangai matsu",
+  frame: "none",
+  motifs: [{ motif: "pine", count: 1, arrangement: "upright" }],
+  families: [],
+  aliases: ["光琳三がい松"],
+  construction: {
+    en: "Three soft, rounded crowns are stacked a little out of line, each lying over the one below, with a short piece of branch showing under each. The small needle marks inside the crowns are left white. The broad trunk below widens to its foot, with bark curls near its top and two arched roots at its foot. The outlines keep the cell's curves, and every printed line and mark is left white.",
+    ja: "丸みのあるやわらかな葉の段を三つ、少しずつずらして重ねます。どの段も下の段の上に重なり、段の下には枝が少しのぞきます。段の中の小さな松葉のしるしは白く残します。下の太い幹は根元へ向かって広がり、上のほうに樹皮の巻き、根元に弓形の根が二つあります。輪郭は紋帳の曲線のままで、紋帳の線としるしはすべて白く残します。",
+  },
+  note: {
+    en: "The print's trunk runs into the edge of its cell, so the foot here ends in a straight line at that edge.",
+    ja: "紋帳では幹がます目のふちに届いているので、根元はそのふちでまっすぐに終わります。",
+  },
+  measured: "Vectorised from a crop whose corner is at (3490, 585) of the full-size frame, at 0.57 units to the pixel with the crop's pixel (202, 180) at the centre. Each part between the printed lines is one shape, 0.8 pixels larger all round, so a printed line stays as a white line about 2 units wide. Printed marks of 14 pixels or more inside a part are left white, and smaller specks are left out. Nothing is mirrored or repeated: the three crowns are different drawings in the print.",
+  source: { ...SHINSEN_MONCHO, frame: 31, place: { en: "right page, second row, first column from the right: 光琳三がい松", ja: "右頁、二段目、右から一列目「光琳三がい松」" }, read: "2026-12-21", vectorised: true },
+  build: korinSangaiMatsuBuild,
 });

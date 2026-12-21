@@ -289,6 +289,7 @@ const MOTIF_FAMILY: Record<string, string> = {
   hollyhock: "aoi",
   gentian: "rindo",
   bellflower: "kikyo",
+  "bellflower-side": "kikyo",
   karahana: "karahana",
   "sword-leaf": "omodaka",
   oak: "kashiwa",
@@ -329,6 +330,7 @@ const MOTIF_FAMILY: Record<string, string> = {
   orchid: "ran",
   "paper-mulberry": "kaji",
   ginger: "myoga",
+  "ginger-whirl": "myoga",
   "tortoise-shell": "kikko",
   butterfly: "cho",
   dragon: "ryu",
@@ -471,6 +473,8 @@ const KIND_OF: Record<string, VariantKind> = {
   "itowa-ni-hobishi": "arrangement",
   "rokkaku-kumai-zasa": "arrangement",
   "maru-ni-chukage-kiri": "form",
+  "chuwa-ni-chochin-giri": "form",
+  "maru-ni-hitotsu-kikyo": "count",
   "itowa-ni-mitsuwari-igeta": "arrangement",
   "kabuto-gai": "form",
   "yotsume-hanabishi": "form",
@@ -558,6 +562,9 @@ const KIND_OF: Record<string, VariantKind> = {
   "maru-ni-hitotsu-hikiryo": "count",
   "matsukawa-bishi": "form",
   "kaga-umebachi": "house",
+  "inagaki-myoga": "house",
+  "hoso-mitsu-domoe": "form",
+  "kikyo-eda-maru": "form",
   "hojo-uroko": "house",
   "hotta-mokko": "house",
   "hirado-kaji": "house",
@@ -578,9 +585,11 @@ const KIND_OF: Record<string, VariantKind> = {
   "maru-ni-mitsu-wari-giku": "form",
   "maru-ni-kikko-ni-hanabishi": "form",
   "chuwa-ni-wari-kikko": "form",
+  "chuwa-kirikomi": "form",
   "mokko-ni-agehacho": "form",
   kurusu: "form",
   "mitsu-kurusu": "form",
+  "maru-ni-fumi": "form",
 };
 
 /** A frame variant's plain twin, where the parts name two crests: the left and the right manji, the 五三桐 and the 五七桐, the fan and the five-rib fan, and the plain and the Kaga plum bowl have the same parts. */
@@ -590,6 +599,9 @@ const TWIN_OF: Record<string, string> = {
   "itowa-ni-takara-musubi": "kaku-takara-musubi",
   "chu-mitsu-karigane": "kumiawase-mitsu-karigane",
   "maru-ni-igeta": "igeta",
+  "maru-ni-jumonji": "jumonji",
+  "maru-ni-juji": "jumonji",
+  "maru-ni-asa-no-ha": "asa-no-ha",
   "maru-ni-kiku-bishi": "kiku-bishi",
   "maru-ni-juroku-yae-giku": "juroku-yae-giku",
   "itowa-ni-kiku-bishi": "kiku-bishi",
@@ -598,6 +610,7 @@ const TWIN_OF: Record<string, string> = {
   "maru-ni-mitsuba-aoi": "mitsuba-aoi",
   "maru-ni-izutsu": "izutsu",
   "itowa-ni-hanabishi": "hanabishi",
+  "maru-ni-kuginuki": "kuginuki",
   "maru-ni-chigai-kuginuki": "chigai-kuginuki",
   "maru-ni-yae-ume": "yae-ume",
   "maru-ni-yukimochi-ne-zasa": "yukimochi-ne-zasa",
@@ -607,7 +620,7 @@ const TWIN_OF: Record<string, string> = {
   "maru-ni-mitsu-rinpo": "mitsu-rinpo",
   "maru-ni-inazumabishi": "inazumabishi",
   "maru-ni-sumitate-inazuma": "sumitate-inazuma",
-  "maru-ni-kuyo": "kuyo", "maru-ni-yamazakura": "yamazakura", "maru-ni-fundo": "fundo", "maru-ni-roku-mon-sen": "roku-mon-sen", "maru-ni-hinomaru-ogi": "hinomaru-ogi", "maru-ni-yae-kikyo": "yae-kikyo", "maru-ni-tsuru-gashiwa": "tsuru-gashiwa", "maru-ni-shiho-hanabishi": "shiho-hanabishi", "maru-ni-hira-yotsume": "hira-yotsume", "maru-ni-edo-nadeshiko": "edo-nadeshiko", "maru-ni-kara-mokko": "kara-mokko", "maru-ni-nadeshiko": "nadeshiko", "maru-ni-matsukawa-bishi": "matsukawa-bishi", "itowa-ni-mutsu-karahana": "mutsu-karahana", "itowa-ni-tsuta": "tsuta", "itowa-ni-itsutsu-tsuchi": "itsutsu-tsuchi", "hosowa-ni-yotsu-inazuma": "yotsu-inazuma", "maru-ni-itsutsu-choji": "itsutsu-choji", "maru-ni-mitsu-goma": "mitsu-goma", "maru-ni-mitsume": "mitsume", "maru-ni-hitotsu-cha-no-mi": "hitotsu-cha-no-mi", "maru-ni-chigai-gashiwa": "chigai-gashiwa", "maru-ni-ken-mokko": "ken-mokko", "maru-ni-genji-guruma": "genji-guruma", "maru-ni-yatsu-yaguruma": "yatsu-yaguruma", "maru-ni-hanabishi": "hanabishi", "maru-ni-agari-fuji": "agari-fuji", "maru-ni-chigai-kama": "chigai-kama", "maru-ni-daki-omodaka": "daki-omodaka", "maru-ni-sakura": "sakura", "maru-ni-sasa-rindo": "sasa-rindo", "maru-ni-ken-umebachi": "ken-umebachi", "maru-ni-daki-gashiwa": "daki-gashiwa", "maru-ni-sagari-fuji": "sagari-fuji", "chuwa-ni-karahana": "karahana", "maru-ni-kikyo": "kikyo", "maru-ni-mokko": "mokko", "iori-mokko": "mokko", "maru-ni-hidari-manji": "hidari-manji", "maru-ni-gosan-no-kiri": "gosan-no-kiri", "maru-ni-goshichi-no-kiri": "goshichi-no-kiri", "maru-ni-gosan-oni-kiri": "gosan-oni-kiri", "maru-ni-gohonbone-ogi": "gohonbone-ogi", "maru-ni-ume-bachi": "ume-bachi", "maru-ni-wari-bishi": "wari-bishi", "maru-ni-mitsu-uroko": "mitsu-uroko", "kikko-ni-hanabishi": "hanabishi", "maru-ni-tsuta": "tsuta", "maru-ni-daki-myoga": "daki-myoga", "maru-ni-yotsume": "yoko-yotsume", "maru-ni-uchiwa": "uchiwa", "maru-ni-karigane": "karigane", "maru-ni-agehacho": "agehacho", "maru-ni-katabami": "katabami", "kikko-ni-katabami": "katabami", "maru-ni-mitsu-icho": "mitsu-icho", "maru-ni-mitsu-gashiwa": "mitsu-gashiwa", "kikko-ni-mitsu-gashiwa": "mitsu-gashiwa", "hosowa-ni-imo-kashiwa": "imo-kashiwa", "maru-ni-mitsu-chigiri": "mitsu-chigiri", "maru-ni-nashi-no-kiriguchi": "nashi-no-kiriguchi", "maru-ni-tachibana": "tachibana", "maru-ni-suhama": "suhama", "maru-ni-sekichiku": "sekichiku", "maru-ni-ryugo": "ryugo", "itowa-ni-hitotsu-cha-no-mi": "hitotsu-cha-no-mi", "maru-ni-chochin": "chochin", "hosowa-ni-musubi-yotsume": "musubi-yotsume", "maru-ni-musubi-karigane": "musubi-karigane", "maru-ni-toki-kikyo": "toki-kikyo", "maru-ni-migi-manji": "migi-manji" };
+  "maru-ni-kuyo": "kuyo", "maru-ni-yamazakura": "yamazakura", "maru-ni-fundo": "fundo", "maru-ni-roku-mon-sen": "roku-mon-sen", "maru-ni-hinomaru-ogi": "hinomaru-ogi", "maru-ni-yae-kikyo": "yae-kikyo", "maru-ni-tsuru-gashiwa": "tsuru-gashiwa", "maru-ni-shiho-hanabishi": "shiho-hanabishi", "maru-ni-hira-yotsume": "hira-yotsume", "maru-ni-edo-nadeshiko": "edo-nadeshiko", "maru-ni-kara-mokko": "kara-mokko", "maru-ni-nadeshiko": "nadeshiko", "maru-ni-matsukawa-bishi": "matsukawa-bishi", "itowa-ni-mutsu-karahana": "mutsu-karahana", "itowa-ni-tsuta": "tsuta", "itowa-ni-itsutsu-tsuchi": "itsutsu-tsuchi", "hosowa-ni-yotsu-inazuma": "yotsu-inazuma", "maru-ni-itsutsu-choji": "itsutsu-choji", "maru-ni-mitsu-goma": "mitsu-goma", "maru-ni-mitsume": "mitsume", "maru-ni-hitotsu-cha-no-mi": "hitotsu-cha-no-mi", "maru-ni-chigai-gashiwa": "chigai-gashiwa", "maru-ni-ken-mokko": "ken-mokko", "maru-ni-genji-guruma": "genji-guruma", "maru-ni-yatsu-yaguruma": "yatsu-yaguruma", "maru-ni-hanabishi": "hanabishi", "maru-ni-agari-fuji": "agari-fuji", "maru-ni-chigai-kama": "chigai-kama", "maru-ni-daki-omodaka": "daki-omodaka", "maru-ni-sakura": "sakura", "maru-ni-sasa-rindo": "sasa-rindo", "maru-ni-ken-umebachi": "ken-umebachi", "maru-ni-daki-gashiwa": "daki-gashiwa", "maru-ni-sagari-fuji": "sagari-fuji", "chuwa-ni-karahana": "karahana", "maru-ni-kikyo": "kikyo", "maru-ni-mokko": "mokko", "iori-mokko": "mokko", "maru-ni-hidari-manji": "hidari-manji", "maru-ni-gosan-no-kiri": "gosan-no-kiri", "maru-ni-goshichi-no-kiri": "goshichi-no-kiri", "maru-ni-gosan-oni-kiri": "gosan-oni-kiri", "maru-ni-gohonbone-ogi": "gohonbone-ogi", "maru-ni-ume-bachi": "ume-bachi", "maru-ni-wari-bishi": "wari-bishi", "maru-ni-mitsu-uroko": "mitsu-uroko", "kikko-ni-hanabishi": "hanabishi", "maru-ni-tsuta": "tsuta", "maru-ni-daki-myoga": "daki-myoga", "maru-ni-yotsume": "yoko-yotsume", "maru-ni-uchiwa": "uchiwa", "maru-ni-karigane": "karigane", "maru-ni-agehacho": "agehacho", "maru-ni-katabami": "katabami", "kikko-ni-katabami": "katabami", "maru-ni-mitsu-icho": "mitsu-icho", "maru-ni-mitsu-gashiwa": "mitsu-gashiwa", "kikko-ni-mitsu-gashiwa": "mitsu-gashiwa", "hosowa-ni-imo-kashiwa": "imo-kashiwa", "maru-ni-mitsu-chigiri": "mitsu-chigiri", "maru-ni-nashi-no-kiriguchi": "nashi-no-kiriguchi", "maru-ni-tachibana": "tachibana", "maru-ni-suhama": "suhama", "maru-ni-sekichiku": "sekichiku", "maru-ni-ryugo": "ryugo", "itowa-ni-hitotsu-cha-no-mi": "hitotsu-cha-no-mi", "maru-ni-chochin": "chochin", "hosowa-ni-musubi-yotsume": "musubi-yotsume", "maru-ni-musubi-karigane": "musubi-karigane", "maru-ni-toki-kikyo": "toki-kikyo", "maru-ni-migi-manji": "migi-manji", "maru-ni-mitsu-kohone": "mitsu-kohone" };
 
 /** A place among the crests of one kind and one count where the parts would put it elsewhere: the rings by their weight, the stacked lozenges plain first. */
 const ORDER_HINT: Record<string, number> = { "hyojun-hosowa": 0.9, hosowa: 1, chuwa: 2, "hyojun-futowa": 2.4, futowa: 2.5, kokumochi: 3, "sangai-bishi": 1, "kasane-sangai-bishi": 2 };

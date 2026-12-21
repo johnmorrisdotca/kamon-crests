@@ -1,5 +1,5 @@
 import { SHINSEN_MONCHO } from "./books.ts";
-import { oawaseMitsuKuwagataBuild } from "./drawn/kuwagata.ts";
+import { kuwagataBuild, oawaseMitsuKuwagataBuild } from "./drawn/kuwagata.ts";
 import { defineCrest } from "./util.ts";
 
 export const oawaseMitsuKuwagata = defineCrest({
@@ -19,5 +19,27 @@ export const oawaseMitsuKuwagata = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 28, place: { en: "right page, first row, first column from the right: 尾合せ三ッくわがた", ja: "右頁、一段目、右から一列目「尾合せ三ッくわがた」" }, read: "2026-11-27", measured: true },
   build(c) {
     oawaseMitsuKuwagataBuild(c, "helmet-horn");
+  },
+});
+
+export const kuwagata = defineCrest({
+  id: "kuwagata",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book prints no helmet horn alone; its 三ッ違ひくはがた (frame 28, right page, second row, first column from the right), the package's mitsu-chigai-kuwagata, turns three about the centre over three crossed bars, and its other two cells also have three. This is the one horn of that cell, with its circle, alone and upright, the middle of its ink on the centre, enlarged to reach the layout circle.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳に、鍬形一つだけの図はありません。「三ッ違ひくはがた」（28コマ、右頁、二段目、右から一列目。このパッケージの「三つ違い鍬形」）は、交差した三本の棒の上に鍬形を三つ回して置いた形で、ほかの二つの図も鍬形が三つです。この紋は、その図の鍬形一つを、丸い飾りといっしょに、まっすぐ立てて中心に置き、外の円にとどく大きさで描いたものです。",
+  },
+  name: { en: "Helmet horns", ja: "鍬形" },
+  reading: "くわがた",
+  romaji: "kuwagata",
+  frame: "none",
+  motifs: [{ motif: "helmet-horn", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["くわがた", "一つ鍬形", "helmet crest"],
+  construction: {
+    en: "One helmet horn, upright: a cup with a round foot whose sides flare out into two points, and a circle sitting in it with a white line round it. Each side is the same compass circles mirrored.",
+    ja: "鍬形を一つ、まっすぐ立てて描きます。丸い底の器の両わきが外へ反って二つの先になり、中に白い線で囲んだ円を置きます。左右は同じコンパスの円を対称に使います。",
+  },
+  build(c) {
+    kuwagataBuild(c, "helmet-horn");
   },
 });

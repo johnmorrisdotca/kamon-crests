@@ -274,3 +274,35 @@ export function chuwaNiWariKikkoBuild(c: Builder): void {
   c.fill("tortoise-shell", toPath(shell, { k: 1 }));
   c.fill("karahana", toPath(flower, { k: 1 }));
 }
+
+// おれの三ッ組きつかう (折れの三つ組亀甲), frame 41: three point-up hexagonal bands, one above and two below, each linked through
+// the other two. Local units, y up.
+export const ORE_NO_MITSU_KUMI_KIKKO = { out: 30.3, radius: 65.7, band: 8.7, gap: 2.4 } as const;
+
+export function oreNoMitsuKumiKikkoBuild(c: Builder): void {
+  const s = ORE_NO_MITSU_KUMI_KIKKO;
+  c.precision(3);
+  c.guideCircle(C0, R);
+  const far = 400;
+  const dir = (deg: number): V => [Math.cos(deg * DEG), Math.sin(deg * DEG)];
+  const dot = (u: V, p: V): number => u[0] * p[0] + u[1] * p[1];
+  const faces = [0, 60, 120, 180, 240, 300];
+  const apothem = s.radius * Math.cos(30 * DEG);
+  // The full-length lines of the six sides of a point-up hexagon about `o`, `ap` from its centre.
+  const sides = (o: V, ap: number): Piece[] => faces.map((a) => {
+    const n = dir(a);
+    const p = vadd(o, vmul(n, ap));
+    const u: V = [-n[1], n[0]];
+    return seg(vsub(p, vmul(u, far)), vadd(p, vmul(u, far)));
+  });
+  const inHex = (o: V, ap: number, p: V): boolean => faces.every((a) => dot(dir(a), vsub(p, o)) <= ap);
+  const onBand = (o: V, p: V, margin = 0): boolean => inHex(o, apothem + margin, p) && !inHex(o, apothem - s.band - margin, p);
+  const [top, right, left] = [90, -30, 210].map((a) => vmul(dir(a), s.out));
+  // The top shell passes under the other two on its right half and over them on its left. The other two are the same shell turned.
+  const lines = [...sides(top, apothem), ...sides(top, apothem - s.band), ...[right, left].flatMap((o) => [...sides(o, apothem + s.gap), ...sides(o, apothem - s.band - s.gap)])];
+  const shell = carveWhere(lines, (p) => onBand(top, p) && !(p[0] > 0 && (onBand(right, p, s.gap) || onBand(left, p, s.gap))));
+  [top, right, left].forEach(([x, y], i) => {
+    c.stepRound(s.radius, [C0[0] + x, C0[1] - y]);
+    c.fill("tortoise-shell", toPath(shell.map((loop) => loop.map((edge) => rotated(edge, -120 * i * DEG))), { k: 1 }), "evenodd");
+  });
+}

@@ -13,15 +13,15 @@ export const wariDaikon = defineCrest({
   families: [],
   aliases: ["ワリだいこん", "split radish", "Japanese radish"],
   note: {
-    en: "The two roots are mirrored. The curved leaf veins keep the uneven layout of the print.",
-    ja: "二つの根は左右対称です。葉脈の弧は紋帳の図に合わせ、左右を別々に描きます。",
+    en: "The two roots are mirror images about the upright through the middle of the circle. The leaves keep the uneven layout of the print: every line the cell draws in them is a white line, and those lines stop short of the round edge, which is the cell's circle.",
+    ja: "二つの根は、円の中心を通る縦の線で左右対称です。葉は紋帳の図のとおり左右で違い、図にある葉の線はすべて白い線にしました。白い線は外の円の手前で止まります。",
   },
   construction: {
-    en: "Frame 20 gives the mean shape for the mirrored roots. The divided crown keeps its open top blade and the short ribs in the lower-right fan.",
-    ja: "20コマの二つの根の形を平均し、左右対称にしました。葉の上端は開き、右下の葉先には短い葉脈まで入れました。",
+    en: "Frame 20's circle is the crest's round edge. The line between a root and the rest is the mean of the two printed roots, mirrored: a ruled line, an arc, a ruled line and an arc, each leaving the last without a bend. The ground between the roots is cut away up to the leaves. Each leaf line is read down its middle as arcs and ruled lines and cut 2 units wide, and the top blade stays open at its foot.",
+    ja: "20コマの円がこの紋の外の形です。根とほかの部分を分ける線は、図の二つの根を平均して左右対称にしました。直線、弧、直線、弧を、折れ目なくつないだ線です。根の間は葉の下まで白く抜きました。葉の線は一本ずつ中心を読み、弧と直線にして幅2で抜きました。上の葉は下が開いたままです。",
   },
-  measured: "Frame 20, in crop pixels. The shoulder heights of 151 and 156 give an adopted y of 153, and both roots narrow toward a 4-pixel gap at the foot. Main ribs are 4 pixels wide and the short ribs 3.1 pixels. The scale is 0.603 page units per pixel.",
-  source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, third row, fourth column from the right: ワリだいこん", ja: "左頁、三段目、右から四列目「ワリだいこん」" }, read: "2026-12-09", measured: true },
+  measured: "Frame 20, in the pixels of the crop that starts at (240, 880). The circle's line is centred on (180.9, 173), 154.6 pixels out to its middle and 157.2 to its outer edge, so the scale is 0.611 page units per pixel. The two printed roots differ by up to 12 pixels near the foot; the adopted line is their mean, through (43, 165.6), (84.7, 197.5) and (103.7, 254), within 2 pixels of that mean. The printed lines are 4 to 5 pixels wide; the white lines are 2 units (3.3 pixels). Of the 4,210 pixels of leaf line, 4,162 are carried, in 214 runs of 224 arcs and ruled lines fitted within 1.2 pixels; 12 specks shorter than 5 pixels are left out. The leaf lines stop 1.5 units inside the edge, the weight of the printed circle.",
+  source: { ...SHINSEN_MONCHO, frame: 20, place: { en: "left page, third row, fourth column from the right: ワリだいこん", ja: "左頁、三段目、右から四列目「ワリだいこん」" }, read: "2026-12-21", measured: true },
   build: wariDaikonBuild,
 });
 
@@ -39,10 +39,10 @@ export const nasuKiri = defineCrest({
     ja: "左右の実は鏡写しです。手前の実のへたには三つの尖りがあります。",
   },
   construction: {
-    en: "Frame 24 gives the three fruits their pointed calyxes and the upright stem its closed, notched buds. The stem ends turn into open spirals.",
-    ja: "24コマの図に合わせて三つの実のへたを尖らせ、茎の閉じたつぼみに切れ込みを入れました。枝先は開いた渦巻きです。",
+    en: "Frame 24 gives the three fruits their pointed calyxes. Each side bud on the upright stem is a circle and the two lines that touch it from a point on the stem, parted from its base by a white zigzag. Every tendril is a spiral struck in half turns of shrinking width. A side fruit's stalk forks into two spirals under one arch.",
+    ja: "24コマの図に合わせて、三つの実のへたを尖らせました。茎の両わきのつぼみは、円と、茎の一点からその円に接する二本の線で描き、白いぎざぎざの線でつぼみと付け根を分けます。つるの渦巻きは、半周ごとに幅を小さくした円弧で描きます。左右の実の柄は二つの渦巻きに分かれ、その上に弧を一本かけます。",
   },
-  measured: "Frame 24, in crop pixels. The front fruit is about 110 pixels wide and reaches y = 301. The mirrored side feet average the roughly 8-pixel difference in the print. The central joint is about 40 pixels across and the top bud about 46. The curls are 4–5 pixels wide and the scale is 0.587 page units per pixel.",
-  source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "right page, first row, fourth column from the right: なすびきり", ja: "右頁、一段目、右から四列目「なすびきり」" }, read: "2026-12-09", measured: true },
+  measured: "Frame 24, in crop pixels. The front fruit is about 110 pixels wide and reaches y = 301. The mirrored side feet average the roughly 8-pixel difference in the print. The central joint is about 40 pixels across and the top bud about 46. Above the fruits every part is the mean of the print's left side and its mirrored right side, which differ by up to 8 pixels. The side bud's circle is centred at (135.5, 58) with radius 17, and its two lines meet on the stem at (171, 81.5). The stem spiral tops at (139, 92.5) and turns at radius 15, then 9.5. A side fruit's stalk forks at (68, 102.5) into an outer spiral that tops at (47, 96) and turns at radius 14.5, then 9, and an inner one that tops at (95.5, 83.5) and turns at radius 13, then 8.5; the arch over them passes through (66, 74.7). The printed line is about 4 pixels wide and is drawn at the thread weight, 2.4 units; the zigzag is 3.3 pixels wide. The scale is 0.587 page units per pixel.",
+  source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "right page, first row, fourth column from the right: なすびきり", ja: "右頁、一段目、右から四列目「なすびきり」" }, read: "2026-12-21", measured: true },
   build: nasuKiriBuild,
 });

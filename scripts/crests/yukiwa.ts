@@ -1,8 +1,9 @@
 import { SHINSEN_MONCHO } from "./books.ts";
+import { chuwaKirikomiBuild } from "./drawn/chuwa-kirikomi.ts";
 import { itsutsuYukiwaBuild } from "./drawn/itsutsu-yukiwa.ts";
 import { kokumochiYukiwaBuild } from "./drawn/kokumochi-yukiwa.ts";
 import { hanagurumaYukiwaBuild } from "./drawn/hanaguruma-yukiwa.ts";
-import { harukazeSnow, iwakazeSnow, kumoSnow, springSnow, tsuraraSnow } from "./drawn/yukiwa-variants.ts";
+import { flowingSnow, harukazeSnow, iceSnow, iwakazeSnow, kumoSnow, mountainSnow, springSnow, tsuraraSnow } from "./drawn/yukiwa-variants.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
 
@@ -57,6 +58,42 @@ export const tsuraraYukiwa = defineCrest({
     ja: "丸い中心を太い六角形の帯で囲みます。六つの角からまっすぐな軸を一本ずつ伸ばし、三本に分け、それぞれの先に小さな丸を置きます。枝と丸は6分の1回転ずつ回したところに作ります。",
   },
   build: tsuraraSnow,
+});
+
+export const yamayukiYukiwa = defineCrest({
+  id: "yamayuki-yukiwa",
+  name: { en: "Mountain snow ring", ja: "山雪雪輪" },
+  reading: "やまゆきゆきわ",
+  romaji: "yamayuki yukiwa",
+  frame: "none",
+  motifs: [{ motif: "snow-ring", count: 1, arrangement: "single" }],
+  families: [],
+  source: cell(41, "left page, row 1, fourth column from the right: 山雪ゆきワ", "左頁、一段目、右から四列目「山雪ゆきワ」"),
+  measured:
+    "On a reach of 96 units the print’s outer hexagon has its corners about 58.5 from the middle at the outside of its line, the inner hexagon about 41.5 at the inside of its line, and the disc is about 14.5 in radius. The bud on the top corner is about 16 wide and ends at the outer circle. Its leaves leave the bud about 64 and 76 from the middle and end about 28 to the side. Its three bristles on each side are 4 to 5 apart, from about 84 outward, and rise a little toward their ends. The six sprigs differ in the print; the drawing takes the top one and turns it to the six corners. The print is in outline, and the drawing fills the band, the disc, the buds and the leaves.",
+  construction: {
+    en: "Step the compass round a circle for the six corners of a broad hexagonal band about a central disc. On each corner stands a long bud made of two wide arcs, rounded at its tip where it touches the outer circle. Two pointed leaves on each side lean out from the bud, each half of a slender lens. Three short straight bristles on each side rise from the bud near its tip. A narrow white line parts the bud from the band and the leaves from the bud. The same sprig is turned to all six corners.",
+    ja: "コンパスで円を六つに区切り、丸を囲む太い六角形の帯を描きます。六つの角に、二本の大きな弧でできた細長いつぼみを立てます。つぼみの先は丸め、外の円にふれさせます。つぼみの両側に、細いレンズ形の半分でできた先のとがった葉を二枚ずつ、外へ傾けて置きます。つぼみの先の近くから、短くまっすぐな線を両側に三本ずつ出します。つぼみと帯の間、葉とつぼみの間は細い白い線で分けます。同じ枝を六つの角に回して置きます。",
+  },
+  build: mountainSnow,
+});
+
+export const nagareYukiwa = defineCrest({
+  id: "nagare-yukiwa",
+  name: { en: "Flowing snow ring", ja: "流れ雪輪" },
+  reading: "ながれゆきわ",
+  romaji: "nagare yukiwa",
+  frame: "none",
+  motifs: [{ motif: "snow-ring", count: 1, arrangement: "single" }],
+  families: [],
+  source: cell(41, "left page, row 4, third column from the right: ながれゆきワ", "左頁、四段目、右から三列目「ながれゆきワ」"),
+  measured:
+    "From the cell, with the outermost beads’ far edges taken as 96 units from the centre (1.64 pixels to a unit). The six small circles on the spokes stand about 74 from the centre, and the five circles round each stand 18 to 23 from it, a sixth of a turn apart; the circles are about 4 in radius and the lines about 1.4 wide. On the top spoke the long blade leaves the spoke between about 24 and 32 from the centre and ends about 29 to the left and 57 up; the short blade leaves it between about 26 and 35 and ends about 20 to the right and 37 up. The blades differ from spoke to spoke in the print. Ours has beads of radius 4.2 at 17.8 from hubs of radius 3 at 74, lines 2 wide, a long blade from 22 and 32 on the spoke to a tip 32 across and 55 up, and a short blade from 24 and 31 to a tip 20 across and 36 up. The print is in outline; ours fills the small circles and the blades.",
+  construction: {
+    en: "Three thin lines cross at the centre, a sixth of a turn apart. Each of the six spokes ends in a small bead, and five short rays leave the bead a sixth of a turn apart, each tipped with a larger bead; the outermost beads touch the outer circle. From every spoke two curved blades sweep out, a long one on the left and a short one on the right as the spoke points up. Each blade lies between two compass arcs that leave the spoke a little apart and meet at its tip. All six spokes are the same, so the blades turn one way round the centre.",
+    ja: "細い線を三本、6分の1回転ずつ回して中心で交わらせます。六本の軸の先に小さな丸を置き、そこから短い線を五本、6分の1回転ずつ開いて出し、先にそれぞれ少し大きい丸をつけます。いちばん外の丸は外の円にふれます。どの軸からも、曲がった葉を二枚出します。軸を上に向けたとき、左が長い葉、右が短い葉です。葉は、軸の少し離れた二つの点から出て葉先で合う、二本のコンパスの弧の間です。六本の軸はみな同じなので、葉は中心のまわりを同じ向きに流れます。",
+  },
+  build: flowingSnow,
 });
 
 export const kumoNoYukiwa = defineCrest({
@@ -148,4 +185,42 @@ export const itsutsuYukiwa = defineCrest({
     "From the cell, in its pixels (1.567 to a unit, the big bumps' outer edge on the layout circle), with the band inked from the outer edge of its outer line to the middle of its inner line, as for 雪輪. The inner line is a circle 110.7 from its centre, so 70.6 (ours 70.5). The outer line's own centre is about 6.4 pixels, 4 units, above the inner circle's; ours are one centre. This is the largest regularisation: measured from the inner circle's centre, the print's band is about 29 wide at the top bump and about 18 at the small bump at the bottom, where ours is 25.5 at every big bump and 24 at every small one, so ours is about 4 units narrower at the top and 6 wider at the bottom. About its own centre the outer edge rises and falls in five big bumps and five small ones in turn: the big bumps 41 to 50 degrees wide (mean 46, ours 46.6), reaching 95 to 96.9 (ours 96); the small ones 23 to 29 degrees wide (mean 26, ours 25.4), reaching 93.1 to 96.6 (mean 94.6, ours 94.5); the notches 87.7 to 91.8 out (mean 88.7, ours 89.7, a unit further out, where the two fitted circles meet). The print's notches are drawn with small jogs in the line; ours are clean points. Fitted one by one, the big bumps are circles of radius 46.5 to 57.7 whose centres stand 38.6 to 50.5 out (ours 53 at 43), and the small ones of radius 27.4 to 38.5 standing 56 to 65.6 out (ours 31 at 63.5). Each big bump holds a small loop of line whose inside is white, measured from the outer line's centre: 83.5 to 84.5 out (ours 84), 12 to 12.4 across from line middle to line middle along the line through the centre and about 11.8 across it (ours a white round of radius 6), its white inside a little longer than wide, about 8.8 by 10.4, the five within 4.3 degrees of exact fifths (ours on them). The loop hangs from the outer line: over each loop the print's outer line dips in to about 92.5, so a single line, about 3 wide, parts the loop's white from the outside. Ours keeps the bump round out to 96, so 6 of ink stand above the white round. The print's lines are about 3 wide.",
   source: { ...SHINSEN_MONCHO, frame: 15, place: { en: "right page, first row, fourth column from the right: 五ッ雪輪", ja: "右頁、一段目、右から四列目「五ッ雪輪」" }, read: "2026-12-06", measured: true },
   build: itsutsuYukiwaBuild,
+});
+
+export const koriNoYukiwa = defineCrest({
+  id: "kori-no-yukiwa",
+  name: { en: "Ice snow ring", ja: "氷の雪輪" },
+  reading: "こおりのゆきわ",
+  romaji: "kōri no yukiwa",
+  frame: "none",
+  motifs: [{ motif: "snow-ring", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["氷のゆきワ"],
+  source: cell(41, "left page, third row, second column from the right: 氷のゆきワ", "左頁、三段目、右から二列目「氷のゆきワ」"),
+  measured:
+    "The cell is a plain outline with six points, one of them upright, and six hollow sides. The points stand 151 to 158 pixels from the middle, 155 on average, and within about two degrees of exact sixths of a turn. The middle of a side stands 111 to 122 pixels out, 0.71 to 0.78 of the reach of the points and 0.74 on average. The drawing puts the six points on the layout circle and takes each side from a circle of the same radius, which brings the middle of a side to 0.73 of the reach. The printed sides differ from one another by more than that; ours are all the same.",
+  construction: {
+    en: "Strike the layout circle and step the compass round it from the top, at the same width, to mark six points. Keep the same width and strike a circle through each pair of neighbouring points, its centre outside the crest. The six arcs that bow inward between the points are the outline, and the shape is filled.",
+    ja: "外の円を描き、コンパスを同じ幅のまま、上から円のまわりに六つの点を打ちます。同じ幅で、となり合う二つの点を通る円を、中心を紋の外に置いて描きます。点と点の間で内へへこむ六本の弧が輪郭になり、中を塗ります。",
+  },
+  build: iceSnow,
+});
+
+export const chuwaKirikomi = defineCrest({
+  id: "chuwa-kirikomi",
+  name: { en: "Cut-in medium ring", ja: "中輪切り込み" },
+  reading: "ちゅうわきりこみ",
+  romaji: "chūwa kirikomi",
+  frame: "ring-medium",
+  motifs: [{ motif: "snow-ring", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["中ワ切込"],
+  source: cell(41, "left page, second row, fourth column from the right: 中ワ切込", "左頁、二段目、右から四列目「中ワ切込」"),
+  measured:
+    "Measured from the book's cell in its pixels about the middle dot, the ring's outer edge 147 pixels out. The cell is printed in outline and is read as the package reads its outline cells: the ring black, the band between the two middle hexagons black, the six panels round it black, and the single lines between them white lines. Every line inside the ring runs level or at 60 degrees to level. The middle hexagon has its corners left and right, about 76 pixels out, and the window in it about 61. A short line runs out from each corner to about 105 pixels, where two panels part, and a panel's outer side stands about 121 pixels out and is about 36 long. Taking the panels' outer corners as the reach of the motif, that is 45.6, 37, 63.5 and 72.7 of a reach of 75.7, with outer sides 21.5 long. The drawing takes 45.7 for the corners (the ring's inner edge over the square root of 3, so the corners are where the triangles through six points stepped round that edge cross), 36 for the window, 64 for the ends of the short lines and 72.4 for the outer sides, which then are 22.2 long, with white lines 2.4 wide. The printed ring is about half as wide as the package's medium ring and the panels stop a little short of it; ours is the standard ring with its white (rule 6).",
+  construction: {
+    en: "Strike the ring and step the compass round its inner edge from the top to mark six points. The two triangles through every other point cross at the six corners of the middle hexagon, which stand left and right. Every other line is parallel to one of those. A second hexagon inside the first leaves a band between them, and a white line follows the first on its outside. A white line runs out from each corner, and between each pair of them stands a panel: its outer side parallel to the hexagon's and its two short sides parallel to the white lines next along, so that the outline is notched where two panels part. The panels' outer corners stand on the circle the motif reaches.",
+    ja: "輪を描き、その内側の円のまわりに、コンパスで上から六つの点を打ちます。一つおきの点を通る二つの三角形が交わるところが、真ん中の六角形の六つの角で、角は左右に向きます。ほかの線はどれも、この線のどれかと平行です。内側にもう一つ六角形を引いて、間を帯にし、外側には白い線を一本沿わせます。角から外へ白い線を一本ずつ引き、その間に亀甲形の面を一つずつ置きます。面の外の辺は六角形の辺と平行に、短い二つの辺はとなりの白い線と平行にするので、面と面の分かれ目で輪郭に切れ込みができます。面の外の角は、模様がとどく円の上に置きます。",
+  },
+  build: chuwaKirikomiBuild,
 });

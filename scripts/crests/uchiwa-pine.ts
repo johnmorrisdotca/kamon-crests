@@ -54,14 +54,14 @@ export const gunbaiUchiwa = defineCrest({
   families: [],
   aliases: ["ぐんばいうちは", "signal fan", "military fan"],
   note: {
-    en: "Two curved blades frame seven eyelets and crossed laces. The cutouts keep the loops and the two tassels distinct.",
-    ja: "巻いた二枚の間に七つの穴があり、紐が交差します。輪になった紐と形の異なる二つの房は、白く抜いて描き分けます。",
+    en: "Two curling bands frame seven eyelets and crossed laces, with tied cord loops behind them and a tassel at each end. The crest is drawn in line, as the book prints it: every band, cord, tab and tassel is an outline with paper inside.",
+    ja: "巻いた二本の帯の間に七つの穴があり、紐が交差します。後ろには結んだ紐の輪があり、両端に房が付きます。紋帳と同じように線で描き、帯も紐も飾りも房も、中は白い紙のままです。",
   },
   construction: {
-    en: "Two lobes of the fan blade curve around the diagonal joining the two end tabs. Each lobe uses the curved edges read from its own side of the print. The cord loops pass behind the lobes, and two long diagonal runs cross the seven-eyelet lacing. The outlined bands are filled and the openings between the bands stay white. Tassels at the upper right and bottom retain their differently shaped heads.",
-    ja: "扇の左右が、両端の飾りを結ぶ斜めの線をはさんで巻いています。左右の外側と内側の弧は、それぞれ紋帳の線を測って引きます。輪になった紐は扇の後ろを通り、間には七つの穴を結ぶ紐と、斜めに長く走る二本の紐があります。二重線で囲まれた帯は塗り、帯の間は白く抜きます。右上と下の房は、別々の形を残しています。",
+    en: "Every printed line is drawn down its middle as a run of arcs. The outlines of the two curling bands and of the two end tabs are 2 units wide, and the cords, the laces, the small pointed piece tied to the upper-left eyelet and the tassels are 1.5. The seven eyelets are equal rings at the middles of their printed holes. The bands, cords, tabs and tassel heads stay open, as the book prints them, and nothing is filled. Where the print runs the lower tab and tassel into the frame line of its cell, they are closed along that line.",
+    ja: "紋帳の線を一本ずつ、線のまん中を通る弧をつないで描きます。巻いた二本の帯と両端の飾りの輪郭は幅2単位、紐と、かがりの紐と、左上の穴につながる小さなとがった形と、房は幅1.5単位です。七つの穴は、紋帳の穴のまん中に置いた同じ大きさの輪です。帯、紐、飾り、房の頭は紋帳のとおり線だけで描き、中は塗りません。下の飾りと房は紋帳ではコマの枠の線につながっているので、その線に沿って閉じます。",
   },
-  measured: "The centre of the two rounded lobes is about (144, 164) pixels in the crop, with the left and right extremes about 123 and 115 pixels away on opposite diagonals. The two curling bands were measured separately: the upper reaches crop y = 37 pixels and the lower y = 282. Their bands run 12 to 17 pixels wide along their widest curved edges. The seven open points of the diagonal fastening stand where they do in the cell and are regularised to 9-pixel outer and 4.5-pixel inner radii. The 4.5-pixel cords, two long lace runs and differently tapered tassels are measured from the same cell. The blade bands, tabs and cord bands are read as ink and the spaces between them are paper. The design is scaled at 0.506 page units per pixel.",
-  source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "right page, fourth row, first column from the right: ぐんばいうちは", ja: "右頁、四段目、右から一列目「ぐんばいうちは」" }, read: "2026-12-09", measured: true },
+  measured: "The lines are read from the 1892 cell in a crop that starts at (3480, 1200) of the frame, about the crest's middle at (175, 180), at 0.506 page units per pixel. Each printed line was thinned to its middle, and 236 arcs were fitted to those middles, each within about 1 pixel of its line. The outlines of the bands and tabs print 4 to 5 pixels wide and are drawn 4, as are the six ribs of the upper tassel; the cords and laces print about 3 and are drawn 3. The seven eyelet holes print with radii of 4.9 to 6.5 pixels and are made equal at 5.5, in rings 4 pixels wide. Two short breaks in the print are joined: the knob of the lower tassel where its cord enters, and the long lace just below the top eyelet. The frame line hides the bottom-left corner of the lower tab, which is closed with two short lines.",
+  source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "right page, fourth row, first column from the right: ぐんばいうちは", ja: "右頁、四段目、右から一列目「ぐんばいうちは」" }, read: "2026-12-21", measured: true },
   build: gunbaiUchiwaBuild,
 });

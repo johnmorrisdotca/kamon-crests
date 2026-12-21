@@ -185,16 +185,16 @@ export const mikazukiBuild = (
 };
 
 /** The hemp leaf, 麻の葉: a six-pointed star, a thin white line from the centre to each point and to each notch, so it is twelve kites. */
-export const asanohaBuild = (c: Builder, part: string, reach: number): void => {
+export const asanohaBuild = (c: Builder, part: string, reach: number, notch = 100 / Math.sqrt(3)): void => {
   const placing: Placing = { k: reach / 100 };
   const corners: V[] = [];
   const white: Region[] = [];
   for (let i = 0; i < 6; i += 1) {
-    corners.push(polar(100, 90 + 60 * i), polar(100 / Math.sqrt(3), 120 + 60 * i));
-    white.push(thickSeg([0, 0], polar(100, 90 + 60 * i), 2.2), thickSeg([0, 0], polar(100 / Math.sqrt(3), 120 + 60 * i), 2.2));
+    corners.push(polar(100, 90 + 60 * i), polar(notch, 120 + 60 * i));
+    white.push(thickSeg([0, 0], polar(100, 90 + 60 * i), 2.2), thickSeg([0, 0], polar(notch, 120 + 60 * i), 2.2));
   }
   c.stepRound(reach);
-  c.guideCircle(C0, reach / Math.sqrt(3));
+  c.guideCircle(C0, (reach * notch) / 100);
   c.guideSpokes(12, 0, reach);
   c.fill(part, toPath(carve([polygon(corners)], white), placing));
 };

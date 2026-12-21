@@ -1572,7 +1572,8 @@
   "familyEn": "Pine",
   "tier": 1,
   "sources": [
-   "ja.wikipedia 家紋の一覧 (name only)"
+   "ja.wikipedia 家紋の一覧 (name only)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 30, left page, row 3, column 2 (name only)"
   ],
   "houses": []
  },
@@ -1882,8 +1883,7 @@
   "familyEn": "Pine",
   "tier": 3,
   "sources": [
-   "ja.wikipedia 家紋の一覧 (name only)",
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 30, left page, row 3, column 2 (name only)"
+   "ja.wikipedia 家紋の一覧 (name only)"
   ],
   "houses": []
  },
@@ -5867,6 +5867,7 @@
   "familyEn": "Rice",
   "tier": 1,
   "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 5, left page, row 1, column 2",
    "ja.wikipedia 家紋の一覧 (name only)"
   ],
   "houses": []
@@ -14054,6 +14055,7 @@
   "familyEn": "Cloud",
   "tier": 1,
   "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 27, right page, row 1, column 4",
    "ja.wikipedia 家紋の一覧 (name list)",
    "benricho.org 家紋 index (name only)"
   ],

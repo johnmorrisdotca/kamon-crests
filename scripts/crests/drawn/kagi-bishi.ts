@@ -66,9 +66,7 @@ const cordBand = (knots: V[], width: number): Region => {
 };
 
 /** One spiral key in a ring, with open cord loops and two tassels. */
-export const maruNiHitotsuKagiBuild = (c: Builder): void => {
-  c.precision(3);
-  c.ring("ring-medium");
+const keyWithCords = (c: Builder, at: V = [0, 0]): void => {
   const corners: V[] = [[21, -65], [21, 50], [-47, 50], [-47, 9], [-10, 9], [-10, 29], [-29, 29]];
   const edge = [...railSide(corners, 3.7), ...railSide(corners, -3.7).reverse()];
   const body: Region = edge.map((point, i) => seg(point, edge[(i + 1) % edge.length]));
@@ -89,7 +87,7 @@ export const maruNiHitotsuKagiBuild = (c: Builder): void => {
   const knots = [disc([1, -21], 3.7), disc([20, -22], 4.9), disc([45, -28], 3.7)];
   const knotOver = carve([clear[2]], knots);
   const rightOverLeft = carve([clear[0]], [knots[1]]);
-  const fill = (regions: Region[]): void => c.fill("key", toPath(regions, { k: 1 }), "evenodd");
+  const fill = (regions: Region[]): void => c.fill("key", toPath(regions, { k: 1, at }), "evenodd");
   c.group(() => {
     fill(carve([body, disc(corners[0], 3.7)], [eye, ...clear]));
     fill(carve([filled[3]], [clear[0], clear[1], ...knotOver]));
@@ -111,6 +109,19 @@ export const maruNiHitotsuKagiBuild = (c: Builder): void => {
     disc([0, 0], 4.7),
     brush,
   ], shades);
-  c.fill("key", toPath(tassel, { k: 1, at: [51, 8], turn: -8 }), "evenodd");
-  c.fill("key", toPath(tassel, { k: 1, at: [-25, -57], turn: 111 }), "evenodd");
+  c.fill("key", toPath(tassel, { k: 1, at: [51 + at[0], 8 + at[1]], turn: -8 }), "evenodd");
+  c.fill("key", toPath(tassel, { k: 1, at: [-25 + at[0], -57 + at[1]], turn: 111 }), "evenodd");
+};
+
+export const maruNiHitotsuKagiBuild = (c: Builder): void => {
+  c.precision(3);
+  c.ring("ring-medium");
+  keyWithCords(c);
+};
+
+/** The same key and cords with no ring, moved onto the centre and 1.19 times the size. */
+export const kagiBuild = (c: Builder): void => {
+  c.precision(3);
+  c.zoom(1.19);
+  keyWithCords(c, [1, 9]);
 };

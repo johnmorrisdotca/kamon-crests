@@ -6,9 +6,107 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.18.0] - 2026-12-21
+
 ### Added
 
+- **瓢箪 (`hyotan`).** The single gourd with no ring, a variant: the gourd of the 1892 book’s 丸にひようたん cell (frame 44), measured again from the cell. 1892年の紋帳に図のない「瓢箪」を、44コマの「丸にひようたん」の瓢箪を輪なしで描いた「紋帳にない紋」として加えました。
+- **平角 (`hira-kaku`).** The flat square frame, a variant: the 1892 book’s すみたち角 frame (frame 19) set with its sides level and upright. 1892年の紋帳に図のない「平角」を、19コマの「すみたち角」の枠を平らに置いた「紋帳にない紋」として加えました。
+- **笠 (`kasa`).** The woven hat and ties of the 1892 book’s 丸にかさ cell (frame 16) drawn without the ring: a variant, since the book has no cell for the hat alone. 1892年の紋帳の16コマ「丸にかさ」の笠と紐を、輪なしで描きました。紋帳にこの紋そのものの図はないので、「紋帳にない紋」です。
+- **糸巻 (`itomaki`).** One thread spool, the outermost of the 1892 book’s nested 三ッ入子いとまき (frame 7): a variant, since the book has no cell for a single spool. 1892年の紋帳の7コマ「三ッ入子いとまき」のいちばん外の糸巻を、一つだけ描きました。紋帳にこの紋そのものの図はないので、「紋帳にない紋」です。
+- **鍵 (`kagi`).** The key and cords of the 1892 book’s 丸ニ一ッかぎ cell (frame 17) drawn without the ring: a variant, since the book has no cell for the key alone. 1892年の紋帳の17コマ「丸ニ一ッかぎ」の鍵と紐を、輪なしで描きました。紋帳にこの紋そのものの図はないので、「紋帳にない紋」です。
+- **額 (`gaku`).** The wavy-edged plaque of the 1892 book’s そのべがく cell (frame 19) drawn without the ring: a variant, since the book has no cell for a plain plaque alone. 1892年の紋帳の19コマ「そのべがく」の額を、輪なしで描きました。紋帳にこの紋そのものの図はないので、「紋帳にない紋」です。
+- **うねり亀甲 (`uneri-kikko`).** Three open tortoise-shell bands woven in a thin ring, each over one neighbour and under the other, from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、細輪の中で三つの開いた亀甲が組み合う紋を描きました。どの亀甲も、となりの一つの上を通り、もう一つの下をくぐります。
+- **打ち締め環抜き (`uchishime-kannuki`).** A square nail puller with a level bar driven through its hole, from frame 27 of the 1892 crest book. 1892年の紋帳の27コマから、角で立てた釘抜の穴に横向きの棒を通した紋を描きました。
+- **鉞 (`masakari`).** One battle axe, one of the two of the 1892 book’s 細二本まさかり cell (frame 30), without the ring: a variant, since the book has no cell for an axe alone. 1892年の紋帳の30コマ「細二本まさかり」の鉞一本を、輪なしで描きました。紋帳にこの紋そのものの図はないので、「紋帳にない紋」です。
+- **鍬形 (`kuwagata`).** One helmet horn with its circle, the horn of the 1892 book’s 三ッ違ひくはがた cell (frame 28), alone and upright: a variant, since the book has no cell for a single horn. 1892年の紋帳の28コマ「三ッ違ひくはがた」の鍬形一つを、まっすぐ立てて描きました。紋帳にこの紋そのものの図はないので、「紋帳にない紋」です。
+- **二つ釘締め環抜き (`futatsu-kugishime-kannuki`).** Two linked square nail pullers with a level bar driven through both holes, from frame 27 of the 1892 crest book. 1892年の紋帳の27コマから、鎖の輪のように組んだ二つの釘抜の穴に横向きの棒を通した紋を描きました。
+- **板屋貝 (`itayagai`).** The single scallop with no ring, a variant: the 1892 crest book prints it only in a ring (frame 7), and this is that scallop without the ring. 1892年の紋帳に図のない「板屋貝」を、7コマの「中ワニ一ッいたや貝」の板屋貝を輪なしで描いた「紋帳にない紋」として加えました。
+- **一つ河骨 (`hitotsu-kohone`), a variant.** The leaf and stalk of 丸に一つ河骨 (frame 33, 丸ニ一ッこうほね) without the ring, enlarged and centred; the book has no cell for it. 1892年の紋帳に図のない変わり形です。33コマの「丸ニ一ッこうほね」から描いた「丸に一つ河骨」の葉と茎を、輪なしで大きくしてまん中に置きました。
+- **氷の雪輪 (`kori-no-yukiwa`).** Six points on a circle joined by six hollow arcs of the same radius, from the 氷のゆきワ cell (frame 41) of the 1892 crest book. 1892年の紋帳の41コマの「氷のゆきワ」から、円の上の六つの点を、同じ半径の内へへこむ弧六本でつないだ紋を描きました。
+- **中輪切り込み (`chuwa-kirikomi`).** A medium ring round a hexagonal band and six shell panels parted by white lines, from the 中ワ切込 cell (frame 41) of the 1892 crest book. 1892年の紋帳の41コマの「中ワ切込」から、中輪の中に、六角形の帯と、白い線で分けた六つの亀甲形の面を描きました。
+- **丸字の十文字 (`maruji-no-jumonji`).** A cross and the broad ring round it as one piece, with four quarter-round openings, from the 丸字の十文字 cell (frame 42) of the 1892 crest book. 1892年の紋帳の42コマの「丸字の十文字」から、十文字とまわりの太い輪が一つになり、四つの白いところが残る紋を描きました。
+- **三本杉 (`sanbon-sugi`), a variant.** The three cedars of 丸に三本杉 (frame 45, 丸に三本杉) without the ring, 1.14 times as large; the book has no cell for it. 1892年の紋帳に図のない変わり形です。45コマの「丸に三本杉」の三本の杉を、輪なしで1.14倍にしました。
+- **山文字 (`yama-moji`), a variant.** The character of 細輪に山の字 (frame 29, 細ワニ山の字) without the ring, 1.14 times as large; the book has no cell for it. 1892年の紋帳に図のない変わり形です。29コマの「細ワニ山の字」の字を、輪なしで1.14倍にしました。
+- **一つ柊 (`hitotsu-hiiragi`), a variant.** One leaf of 丸に並び柊 (frame 44, 丸にならび柊) alone on the centre line with its whole stalk, without the ring; the book has no cell for it. 1892年の紋帳に図のない変わり形です。44コマの「丸にならび柊」の葉一枚を、輪なしで中心線の上に立てました。
+- **筋入り三つ巴 (`suji-iri-mitsu-domoe`).** A three-tomoe round with splayed ribs and a round hub, from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、扇状の筋と丸い中心を持つ三つ巴を描きました。
+- **中輪に提灯桐 (`chuwa-ni-chochin-giri`).** Lantern-shaped paulownia with four openings and a scalloped band from frame 11 of the 1892 crest book. 1892年の紋帳の11コマから、四つの穴と波形の帯を持つ提灯桐を描きました。
+- **包み梅 (`tsutsumi-ume`).** Six plum blossoms and two buds over folded wrapping from frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、包みに梅の花六つと蕾二つを添えた紋を描きました。
+- **月に七つ星 (`tsuki-ni-nanatsu-boshi`).** Crescent with seven linked discs and a small pendant from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、七つの星を結ぶ線と小さな飾りを添えた三日月を描きました。
+- **立ち花桔梗 (`tachi-hana-kikyo`).** Standing balloon flowers from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、立ち花桔梗を描きました。
+- **重ね立ち桔梗 (`kasane-tachi-kikyo`).** Layered standing balloon flowers from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、重ね立ち桔梗を描きました。
+- **角枠に小花桔梗 (`kaku-kobana-kikyo`).** Small balloon flowers in a stepped frame from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、角枠に小花桔梗を描きました。
+- **横見花桔梗 (`yokomi-hana-kikyo`).** Balloon flower seen from the side from frame 40 of the 1892 crest book, with a motif of its own, 横見桔梗 (`bellflower-side`). 1892年の紋帳の40コマから、横見花桔梗を描きました。図柄は新しい「横見桔梗」です。
+- **開き咲き桔梗 (`hirakisaki-kikyo`).** Open balloon flower from frame 40 of the 1892 crest book. 1892年の紋帳の40コマから、開き咲き桔梗を描きました。
+- **三つ寄せ元見桔梗 (`mitsu-yose-kikyo-profile`).** Three gathered balloon flower backs from frame 40 of the 1892 crest book. 1892年の紋帳の40コマから、三つ寄せ元見桔梗を描きました。
+- **違い桔梗 (`chigai-kikyo`).** Crossed balloon flowers from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、違い桔梗を描きました。
+- **桔梗枝丸 (`kikyo-eda-maru`).** Balloon flower branch round from frame 40 of the 1892 crest book. 1892年の紋帳の40コマから、桔梗枝丸を描きました。
+- **離れ三つ巴 (`hanare-mitsu-domoe`).** Three separated round tomoe from its own frame 11 cell in the 1892 crest book. 1892年の紋帳の11コマの図から、離れ三つ巴を描きました。
+- **組み巴 (`kumi-tomoe`).** Interlaced tomoe from its own frame 11 cell in the 1892 crest book. 1892年の紋帳の11コマの図から、組み巴を描きました。
+- **子持ち三つ巴 (`komochi-mitsu-domoe`).** Three tomoe with children from its own frame 11 cell in the 1892 crest book. 1892年の紋帳の11コマの図から、子持ち三つ巴を描きました。
+- **細三つ巴 (`hoso-mitsu-domoe`).** Three slender tomoe from its own frame 11 cell in the 1892 crest book. 1892年の紋帳の11コマの図から、細三つ巴を描きました。
+- **三つ寄せ茗荷 (`mitsu-yose-myoga`).** Three gathered myoga from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、三つ寄せ茗荷を描きました。
+- **茗荷菱 (`myoga-bishi`).** Myoga lozenge from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、茗荷菱を描きました。
+- **三つ茗荷崩し (`mitsu-myoga-kuzushi`).** Three stylized myoga from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、三つ茗荷崩しを描きました。
+- **一つ茗荷巴 (`hitotsu-myoga-tomoe`).** Single myoga whirl from its own cell in frame 42 of the 1892 crest book, with a motif of its own, 茗荷巴 (`ginger-whirl`). 1892年の紋帳の42コマから、一つ茗荷巴を描きました。図柄は新しい「茗荷巴」です。
+- **三つ追い茗荷 (`mitsu-oi-myoga`).** Three chasing myoga from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、三つ追い茗荷を描きました。
+- **結び三つ茗荷 (`musubi-mitsu-myoga`).** Knotted three myoga from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、結び三つ茗荷を描きました。
+- **茗荷巴 (`myoga-tomoe`).** Myoga whirl from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、茗荷巴を描きました。
+- **違い茗荷 (`chigai-myoga`).** Crossed myoga from its own cell in frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、違い茗荷を描きました。
+- **稲垣茗荷 (`inagaki-myoga`).** Facing sprays and forked flower stalks from frame 42 of the 1892 crest book. 1892年の紋帳の42コマから、左右の茗荷と枝分かれする花茎を描きました。
+- **三段松皮菱 (`sandan-matsukawa-bishi`).** A stepped lozenge from the distinct frame 43 cell in the 1892 crest book. 1892年の紋帳の43コマから、角が三段の菱を描きました。
+- **三つ松皮菱（立体） (`mitsu-matsukawa-bishi-solid`).** Three stepped lozenges folded round a cube, from frame 43 of the 1892 crest book. 1892年の紋帳の43コマから、立方体に見える三つ松皮菱を描きました。
+- **抱き橘 (`daki-tachibana`).** Two fruits between embracing leaves from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、抱き合う葉の間に実が二つ付く橘を描きました。
+- **裏橘 (`ura-tachibana`).** Five pointed leaves around the plain reverse of the fruit, from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、実の裏を五枚の葉で囲む橘を描きました。
+- **六角橘 (`rokkaku-tachibana`).** Three fruits in alternating corners of a hexagon, from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、六角の角一つおきに実を置く橘を描きました。
+- **枝橘 (`eda-tachibana`).** A single fruit on a forked branch from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、枝分かれする橘の実を描きました。
+- **光琳橘（左頁） (`korin-tachibana-left`).** The pointed crown and crossed branches of the left-page design, from frame 20 of the 1892 crest book. 1892年の紋帳の20コマ左頁から、とがった頂と交差する枝の橘を描きました。
+- **結び橘 (`musubi-tachibana`).** Two facing fruits joined by an angular knot, from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、角張った結び目でつながる二つの橘を描きました。
+- **三つ橘崩し (`mitsu-tachibana-kuzushi`).** Three inward-facing fruits round a small disc, from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、小さな丸を囲む橘の実三つを描きました。
+- **花橘 (`hana-tachibana`).** Budding sprays over a tachibana fruit from frame 20 of the 1892 crest book. 1892年の紋帳の20コマから、橘の実とつぼみの枝を描きました。
+- **折れの三つ組亀甲 (`ore-no-mitsu-kumi-kikko`).** Three point-up hexagonal bands, one above and two below, each linked through the other two, from the おれの三ッ組きつかう cell (frame 41) of the 1892 crest book. 1892年の紋帳の41コマの「おれの三ッ組きつかう」から、上に一つ、下に二つ置いた亀甲の帯三つが、たがいにつながる紋を描きました。
+- **丸に一の字 (`maru-ni-ichi-no-ji`), a variant.** The brushed 一 of 長門三つ星一の字 (frame 9, 長門三ッ星一の字) alone in the package's medium ring; the book has no cell for it. 1892年の紋帳に図のない変わり形です。9コマの「長門三ッ星一の字」の一の字だけを、標準の中輪に入れました。
+- **細麻の葉 (`hoso-asa-no-ha`).** The hemp leaf with slender points, its notches two fifths of the way out, from the 細あさの葉 cell (frame 35) of the 1892 crest book. 1892年の紋帳の35コマの「細あさの葉」から、切れ込みの深い、先の細い麻の葉を描きました。
+- **丸に文 (`maru-ni-fumi`).** A folded letter in a ring, from frame 32 of the 1892 crest book. 1892年の紋帳の32コマから、折りたたんだ文を輪に入れた紋を描きました。
+- **四つ粟 (`yotsu-awa`).** An upright body with a point above and below and a long round head set into it on each side, every curve a circle that touches the next, from the 四ッあわ cell (frame 35, first row) of the 1892 crest book. 1892年の紋帳の35コマ一段目の「四ッあわ」から、上下のとがった胴に、左右から長い丸い頭が入りこむ紋を描きました。
+- **三つ鉄線 (`mitsu-tessen`).** A clematis of three whirling petals, from frame 34 of the 1892 crest book. 1892年の紋帳の34コマから、三枚の花びらが風車のように並ぶ鉄線を描きました。
+- **三階松 (`sangai-matsu`).** Three pine crowns stacked on one trunk, without a ring, from the 1892 book’s 三がいまつ cell (frame 30). The book index read this cell as 二がいまつ (二階松); it is corrected to 三がいまつ (三階松). 1892年の紋帳の30コマの「三がいまつ」から、輪のない三階松を加えました。紋帳の索引ではこの図を「二がいまつ」（二階松）と読んでいましたが、「三がいまつ」（三階松）に直しました。
+- **三つ星一つ引き (`mitsu-boshi-hitotsu-hiki`).** One level bar over three stars, from the 1892 book’s 三ッほし一ッ引 cell in frame 9. 1892年の紋帳の9コマの「三ッほし一ッ引」から、三つ星の上に棒が一本ある三つ星一つ引きを加えました。
+- **山雪雪輪 (`yamayuki-yukiwa`).** A hexagonal band about a disc, with a bud, four leaves and six bristles on each corner, from the 山雪ゆきワ cell (frame 41) of the 1892 crest book. 1892年の紋帳の41コマの「山雪ゆきワ」から、丸を囲む六角形の帯の角ごとに、つぼみと四枚の葉と六本の細い線をつけた紋を描きました。
+- **三つ組み粟 (`mitsu-kumi-awa`).** Three six-sided cells joined like a net in a ring, their upright sides twisted chains of four loops, from the 三ッ組あわ cell (frame 35) of the 1892 crest book. 1892年の紋帳の35コマの「三ッ組あわ」から、輪の中に六角形の目を三つ網のように合わせ、たての辺を四つの輪のくさりにした紋を描きました。
+- **生の麻の葉崩し (`nama-no-asa-no-ha-kuzushi`).** Six saw-toothed hemp leaves round a small disc, each with a white vein, from the 生のあさの葉くづし cell (frame 35) of the 1892 crest book. 1892年の紋帳の35コマの「生のあさの葉くづし」から、小さな丸のまわりに、のこぎりの歯のような縁の麻の葉を六枚置いた紋を描きました。
+- **五葉鉄線 (`goyo-tessen`).** A clematis of five overlapping petals, from frame 34 of the 1892 crest book. 1892年の紋帳の34コマから、五枚の花びらが重なって並ぶ鉄線を描きました。
+- **細輪に二羽雁金 (`hosowa-ni-niwa-karigane`).** Two wild geese, one over the other, in a thin ring, from the 1892 book’s 細ワニ二羽かりがね cell (frame 18). 1892年の紋帳の18コマの「細ワニ二羽かりがね」から、細輪の中に雁を上下に二羽並べた細輪に二羽雁金を加えました。
+- **重ね三つ分銅 (`kasane-mitsu-fundo`).** Three overlapping scale weights from their own frame 32 cell in the 1892 crest book. 1892年の紋帳の32コマの図から、三つの分銅を重ねた紋を加えました。
+- **棕櫚菱 (`shuro-bishi`).** A lozenge of two palm leaves, each spread from a cap at its corner into seven ribbed blades, from the しゆろびし cell (frame 42) of the 1892 crest book. 1892年の紋帳の42コマの「しゆろびし」から、上下の角から七枚に分かれた棕櫚の葉を広げて菱形にした紋を描きました。
+- **三羽雁 (`sanba-gan`).** Three flying geese, one below the other, from the 1892 book’s 三羽雁 cell (frame 18). 1892年の紋帳の18コマの「三羽雁」から、左上へ飛ぶ雁を三羽並べた三羽雁を加えました。
+- **流れ雪輪 (`nagare-yukiwa`).** Six thin spokes, each ending in a small star of beads, with a long and a short curved blade sweeping from every spoke, from the ながれゆきワ cell (frame 41) of the 1892 crest book. 1892年の紋帳の41コマの「ながれゆきワ」から、六本の細い軸の先に丸のついた小さな星を置き、軸ごとに長い葉と短い葉を流した紋を描きました。
+- **蔓河骨 (`tsuru-kohone`).** Three spatterdock leaves with forked, curling vines from their own frame 33 cell in the 1892 crest book. 1892年の紋帳の33コマの図から、三枚の葉に巻いた蔓のついた蔓河骨を加えました。
+- **五つ扇 (`itsutsu-ogi`).** Five open folding fans turned round the centre like a pinwheel, each lying over the next, from the 五ッあふぎ cell (frame 35) of the 1892 crest book. 1892年の紋帳の35コマの「五ッあふぎ」から、開いた扇を五つ、風車のように重ねて並べた紋を描きました。
+- **飾り熨斗 (`kazari-noshi`), a decorative noshi,** drawn from its own cell in frame 26 of the 1892 crest book (right page, third row, fourth column from the right, かざりのし): a noshi folded round an egg-shaped opening and bound by a tie of three cords, with a ribbon running out to a folded end on each side and two cut tails below. 1892年の紋帳26コマ（右頁、三段目、右から四列目「かざりのし」）の図から描いた飾り熨斗です。卵の形の空きを包むように折った熨斗を三本の紐で結び、左右に先を折った帯が伸び、下に先を切った二本の帯が広がります。
+- **光琳三階松 (`korin-sangai-matsu`).** Three soft pine crowns stacked a little out of line over a broad trunk, vectorised from frame 31 of the 1892 crest book. 1892年の紋帳の31コマから、やわらかな葉の段を三つ少しずつずらして重ねた松を描きました。
+- **丸に杖鳩 (`maru-ni-tsue-bato`).** A dove on a staff in a ring, from the 1892 book’s 丸ニつえ鳩 cell (frame 8). 1892年の紋帳の8コマの「丸ニつえ鳩」から、丸輪の中の杖に鳩がとまる丸に杖鳩を加えました。
+- **向かい鳩 (`mukai-bato`).** Two doves standing beak to beak, from the 1892 book’s 向ひ鳩 cell (frame 8). 1892年の紋帳の8コマの「向ひ鳩」から、二羽の鳩が向かい合う向かい鳩を加えました。
 - **蔓団扇 (`tsuru-uchiwa`).** A round fan with a two-leaf vine from the 1892 book’s うちは cell (frame 26). 1892年の紋帳の26コマの「うちは」から、二枚の葉のついた蔓を描いた団扇を加えました。
+- **上杉笹 (`uesugi-zasa`).** Two sparrows meet beak to beak over nine bamboo-grass leaves inside a ring and a fine inner ring, from the 1892 book’s 上杉ささ cell (frame 38). 1892年の紋帳の38コマの「上杉ささ」から、輪と細い内側の輪の中で九枚の笹の葉の上に二羽の雀が向かい合う上杉笹を加えました。
+- **稲の丸 (`ine-no-maru`).** Four rice ears on a tied bundle curled into a circle, from frame 5 of the 1892 crest book. 1892年の紋帳の5コマから、四本の穂をつけた稲の束を輪に曲げた紋を加えました。
+- **一つ雲 (`hitotsu-kumo`).** A single scalloped cloud with two inward curls and a peaked plume from frame 27 of the 1892 crest book. 1892年の紋帳の27コマから、二つの渦と山形のふくらみをもつ一つ雲を加えました。
+
+### Changed
+
+- **富士の山 (`fuji-no-yama`) is redrawn from its cell in frame 29** of the 1892 crest book, as the line drawing the book prints: a round middle peak between two shoulders, three wisps of mist with rolled hooks, and the open two-lobed curl at the foot. It was a solid silhouette.
+- **伊勢海老 (`ise-ebi`) is redrawn from its cell** in frame 43 of the 1892 crest book as the print has it: a white body in a heavy contour, where it had been a solid black shape. 1892年の紋帳の43コマに合わせて、黒く塗っていた伊勢海老を、白い体を線で囲む形に描き直しました。
+- **抱き芭蕉 (`daki-basho`) is redrawn from its cell in frame 8** of the 1892 crest book: each midrib is one smooth line of arcs that opens into a ribbon, and every block of blade has the outline and the number of rib lines counted in the cell. The midribs were lumpy and the blocks did not follow the cell.
+- **茄子切り (`nasu-kiri`) has its upper sprig redrawn from its cell in frame 24** of the 1892 crest book: the side buds are closed round buds parted from their base by a white zigzag, and every tendril is a thread-weight spiral, with each side fruit's stalk forking into two spirals under one arch. The buds were small commas and the tendrils sat off the cell's.
+- **浪に燕 (`nami-ni-tsubame`) is redrawn from its cell** in frame 23 of the 1892 crest book as the print has it: swallows and waves in line, where they had been solid black shapes. 1892年の紋帳の23コマに合わせて、黒く塗っていた浪に燕を、線で描く形に描き直しました。
+- **槍違い打ち締め (`yari-chigai-uchishime`) is redrawn from its cell** in frame 27 of the 1892 crest book: the curls, legs and openings are now the print's sizes, measured to the middle of its outline, where the legs had been about half as wide and shorter. 1892年の紋帳の27コマを測り直して、槍違い打ち締めを描き直しました。細すぎて短かった脚と、巻きや穴の大きさを紋帳に合わせました。
+- **軍配団扇 (`gunbai-uchiwa`) is redrawn in line from frame 26** of the 1892 crest book. Every line of the cell is drawn down its middle, so the two curling bands, the cord loops, the end tabs and the tassels are open outlines as the book prints them, where they were filled before, and the seven eyelets are equal rings. 1892年の紋帳の26コマから、線で描き直しました。紋帳の線を一本ずつ線のまん中でなぞり、これまで塗っていた二本の帯、紐の輪、両端の飾り、房を、紋帳と同じように線だけの形にしました。七つの穴は同じ大きさの輪です。
+- **浮線綾 (`fusen-ryo`) has its scrolls and half flowers redrawn from its cell in frame 32** of the 1892 crest book: each of the four figures is a fat scroll of four round lobes with two hooked bays, and each half flower is a solid base on the rim under a fan of broad pointed petals parted by white lines. The figures were thin-armed and read as manji, and the petals were thin.
+- **りょうの木瓜 (`ryo-no-mokko`) is redrawn from frame 14** of the 1892 crest book. Each cap is now three round lobes with the middle one farthest out, each tongue a round-ended leaf with straight sides to the centre, and the heart is three round lobes, one between each pair of tongues. 1892年の紋帳の14コマから描き直しました。ふくらみは丸を三つ合わせた形にし、舌形は先を丸く、両わきをまっすぐにして、中心は、舌形の間に一つずつ丸を置いた三つ丸の形にしました。
+- **雨雲 (`ama-gumo`) redrawn with full clouds.** Everything inside the outline of the 1892 book’s 雨くも cell (frame 27) is now ink, with the book’s lines as the white lines in it, and the empty middle is gone. The book draws no line between the two clouds in the middle, so there they are one mass. 1892年の紋帳の27コマの「雨くも」から、雨雲を描き直しました。外側の線の中をすべて墨にして、まん中の空きをなくしました。本はまん中に雲を分ける線を描いていないので、そこでは二つの雲がつながっています。
+- **中輪に一つ板屋貝 (`chuwa-ni-hitotsu-itayagai`) and 板屋貝 (`itayagai`): the scallop redrawn from the cell.** The ribs are one fan under a wavy edge, parted by single white lines, where each rib used to be a separate round-ended finger. The ears are frilled, and the hinge is a round cup. 1892年の紋帳の7コマを測り直して、板屋貝を描き直しました。すじは一本ずつ離さず、波打つふちの下で白い線で分けました。耳のふちを波打たせ、ちょうつがいを丸いおわんにしました。
+- **割り大根 (`wari-daikon`) is redrawn from frame 20** of the 1892 crest book. Every line the cell draws in the leaves is now a white line, where about half were missing and the crown read as a dark mass; the lower-right leaf is whole, the top blade is open at its foot, and the two roots are exact mirror images drawn from the mean of the printed pair. 1892年の紋帳の20コマから描き直しました。これまで半分ほどしかなかった葉の線を、紋帳にある線すべて白い線にしました。右下の葉は全体を描き、上の葉は下を開け、二つの根は図の二つを平均して、左右ぴったり対称にしました。
+- **丸に一つ河骨 (`maru-ni-hitotsu-kohone`) and its ring-less variant 一つ河骨 (`hitotsu-kohone`) have the cell's own leaf.** Both drew the package's shared spatterdock leaf, measured from 三ッこうほね. The leaf is now vectorised from 丸ニ一ッこうほね itself (frame 33): narrower for its height, with a white midrib, five pointed veins on each side, two spiral curls and a wedge of a stalk. 「丸に一つ河骨」と、輪のない「一つ河骨」の葉を、33コマの「丸ニ一ッこうほね」の図から写した葉に替えました。まん中の白い筋の左右に先のとがった筋が五つずつあり、付け根にうず巻きが二つあります。
 
 ## [1.17.0] - 2026-12-09
 
@@ -2078,7 +2176,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.17.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.18.0...HEAD
+[1.18.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.17.0...v1.18.0
 [1.17.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.16.0...v1.17.0
 [1.16.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.15.0...v1.16.0
 [1.15.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.14.0...v1.15.0

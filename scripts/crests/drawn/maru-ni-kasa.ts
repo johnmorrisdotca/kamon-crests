@@ -28,9 +28,7 @@ function band(c: Builder, arc: Arc, width: number, keyline = 0): void {
   });
 }
 
-export const maruNiKasaBuild = (c: Builder): void => {
-  c.precision(3);
-  c.ring("ring-thin");
+const hat = (c: Builder): void => {
   c.group(() => layerParts(c, () => {
     const joint: V = [-22, 19];
     const loop = arcA(joint, 38, 217 * DEG, 340 * DEG) as Arc;
@@ -50,4 +48,17 @@ export const maruNiKasaBuild = (c: Builder): void => {
     }
     fillPart(c, motif, [crown], { k: 1 });
   }));
+};
+
+export const maruNiKasaBuild = (c: Builder): void => {
+  c.precision(3);
+  c.ring("ring-thin");
+  hat(c);
+};
+
+/** The same hat with no ring, one and a quarter times the size: the brim's tips stand at the layout circle. */
+export const kasaBuild = (c: Builder): void => {
+  c.precision(3);
+  c.zoom(1.25);
+  hat(c);
 };

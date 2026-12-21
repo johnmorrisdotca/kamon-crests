@@ -1,6 +1,6 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { hanagasaYonezawaBuild } from "./drawn/kasa.ts";
-import { maruNiKasaBuild } from "./drawn/maru-ni-kasa.ts";
+import { kasaBuild, maruNiKasaBuild } from "./drawn/maru-ni-kasa.ts";
 import { mitsuKasaNoMaruBuild } from "./drawn/mitsu-kasa-no-maru.ts";
 import { defineCrest } from "./util.ts";
 import { yagyuGasaBuild } from "./drawn/yagyu-gasa.ts";
@@ -39,6 +39,26 @@ export const maruNiKasa = defineCrest({
   measured: "The hat covers about 250 pixels of the 311-pixel ring. Equal compass arcs shape both shoulders and the two ties. The path of each short tail meets the lower course of its tie below the brim.",
   source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "right page, third row, fourth column from the right: 丸にかさ", ja: "右頁、三段目、右から四列目「丸にかさ」" }, read: "2026-11-28", measured: true },
   build: maruNiKasaBuild,
+});
+
+export const kasa = defineCrest({
+  id: "kasa",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book prints this hat alone nowhere; its 丸にかさ (frame 16, right page, third row, fourth column from the right), the package's maru-ni-kasa, has it in a thin ring, and its other hats are other forms. This is that cell's hat and ties without the ring, one and a quarter times the size, so that the brim's tips stand at the layout circle.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳に、この笠だけの図はありません。「丸にかさ」（16コマ、右頁、三段目、右から四列目。このパッケージの「丸に笠」）は細い輪に入った形で、ほかの笠の図は形がちがいます。この紋は、その図の笠と紐を輪なしで描いたものです。大きさは1.25倍で、つばの両端が外の円にとどきます。",
+  },
+  name: { en: "Woven hat", ja: "笠" },
+  reading: "かさ",
+  romaji: "kasa",
+  frame: "none",
+  motifs: [{ motif: "conical-hat", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["かさ", "sedge hat", "hat"],
+  construction: {
+    en: "Strike a rounded woven canopy, with no ring. Curve two complete ties under its brim, with one crossing in front and a short tail attached to each.",
+    ja: "輪のない丸い笠を打ちます。縁の下で紐を二つ巻いて交差させ、それぞれに短い端をつなぎます。",
+  },
+  build: kasaBuild,
 });
 
 export const mitsuKasaNoMaru = defineCrest({

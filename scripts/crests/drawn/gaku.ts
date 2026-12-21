@@ -14,7 +14,7 @@ const rectangle = (x: number, y: number): Region => [
 
 const halfTurn = (outline: Region): Region => outline.map((edge) => rotated(edge, Math.PI));
 
-export function sonobeGakuBuild(c: Builder): void {
+function wavyPlaque(c: Builder, ringed: boolean): void {
   // Tangent circles alternate between the crest of each roll and the shallow bay next to it.
   const topRadius = 12;
   const topStep = 16;
@@ -58,10 +58,20 @@ export function sonobeGakuBuild(c: Builder): void {
     return thickSeg(from, to, WEIGHT.hair);
   }));
 
-  c.ring("ring-medium");
-  const placing = { k: 1, at: [0, -1] satisfies V };
+  if (ringed) c.ring("ring-medium");
+  else c.zoom(1.28);
+  const placing = { k: 1, at: [0, ringed ? -1 : 0] satisfies V };
   c.fill(PLAQUE, toPath([outside, rectangle(27, 49), ...bevels], placing), "evenodd");
   c.fill(PLAQUE, toPath([rectangle(22, 44), rectangle(16, 38)], placing), "evenodd");
+}
+
+export function sonobeGakuBuild(c: Builder): void {
+  wavyPlaque(c, true);
+}
+
+/** The same plaque with no ring, on the centre and 1.28 times the size. */
+export function gakuBuild(c: Builder): void {
+  wavyPlaque(c, false);
 }
 
 function brushBar(left: V, right: V, r: number): Region {

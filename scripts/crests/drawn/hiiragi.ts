@@ -113,6 +113,16 @@ export const narabiHiiragiBuild = (c: Builder, part: string, room: number): void
   }
 };
 
+/** One upright holly leaf, 一つ柊: the pair's leaf alone on the axis with its whole stalk, 1.02 times its own size and 4.6 up, so that the tip and the stalk's foot are as far from the centre as each other. */
+export const hitotsuHiiragiBuild = (c: Builder, part: string): void => {
+  const one = leaf();
+  const placing: Placing = { k: 1.02, at: [0, 4.6] };
+
+  c.fill(part, toPath(one.half.map((loop) => loop.map(mirrored)), placing));
+  c.fill(part, toPath(one.stem, placing));
+  c.fill(part, toPath(one.half, placing));
+};
+
 /** The embracing pair, 抱き柊, in its own frame: the right leaf, whose midrib is a white line along a circle about a grid point left of the axis. */
 const RIB: Circle = { c: [-59, 3], r: 109 };
 /**

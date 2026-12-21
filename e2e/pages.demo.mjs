@@ -6,14 +6,14 @@ import { expect, test } from "@playwright/test";
 test.use({ colorScheme: "light", reducedMotion: "reduce" });
 
 const pages = [
-  { name: "catalogue", url: "/?lang=en", ready: "main[data-ready='true']", screenshot: true },
+  { name: "catalogue", url: "/?lang=en", ready: "main[data-ready='true']", screenshot: true, mask: "#count" },
   { name: "search", url: "/search.html?lang=en&q=paulownia", ready: "#search-results [data-group='crests'] .search-tile", screenshot: true },
   { name: "build", url: "/build/?lang=en", ready: "#bld-pic svg", screenshot: true },
   { name: "coverage", url: "/coverage/?lang=en&ch=animals&tier=1", ready: "main[data-ready='true']" },
   { name: "API", url: "/api.html?lang=en", ready: ".api-contents" },
 ];
 
-for (const { name, url, ready, screenshot } of pages) {
+for (const { name, url, ready, screenshot, mask } of pages) {
   test(`${name} passes the accessibility scan`, async ({ page }) => {
     await page.goto(url);
     await expect(page.locator(ready).first()).toBeVisible();
@@ -32,7 +32,7 @@ for (const { name, url, ready, screenshot } of pages) {
       await page.goto(url);
       await expect(page.locator(ready).first()).toBeVisible();
       await page.evaluate(() => document.fonts.ready);
-      await expect(page).toHaveScreenshot(`${name}.png`, { animations: "disabled" });
+      await expect(page).toHaveScreenshot(`${name}.png`, { animations: "disabled", mask: mask === undefined ? [] : [page.locator(mask)] });
     });
   }
 }

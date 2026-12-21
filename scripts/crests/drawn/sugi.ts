@@ -101,9 +101,7 @@ export const maruNiNihonSugiBuild = (c: Builder): void => {
   treeAt(c, { ...tree, x: -tree.x });
 };
 
-export const maruNiSanbonSugiBuild = (c: Builder): void => {
-  c.precision(3);
-  c.ring("ring-thin", undefined, 11.1);
+const threeCedars = (c: Builder): void => {
   const middle: Tree = { x: 0, top: 79, bottom: -62, foot: -81.5, width: 31, trunk: 6.8 };
   const side: Tree = { x: -51, top: 63, bottom: -54.5, foot: -63.5, width: 26, trunk: 4.5 };
   const room = cedar({ ...middle, top: middle.top + 2, bottom: middle.bottom - 2, width: middle.width + 2 }).crown.map((piece) => moved(piece, [-side.x, 0]));
@@ -111,4 +109,16 @@ export const maruNiSanbonSugiBuild = (c: Builder): void => {
   c.fill("cedar", toPath(beside, { k: 1, at: [side.x, 0] }));
   treeAt(c, middle);
   c.fill("cedar", toPath(beside, { k: 1, mirror: true, at: [-side.x, 0] }));
+};
+
+export const maruNiSanbonSugiBuild = (c: Builder): void => {
+  c.precision(3);
+  c.ring("ring-thin", undefined, 11.1);
+  threeCedars(c);
+};
+
+export const sanbonSugiBuild = (c: Builder): void => {
+  c.precision(3);
+  c.zoom(1.14);
+  threeCedars(c);
 };

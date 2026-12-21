@@ -1,5 +1,5 @@
 import { SHINSEN_MONCHO } from "./books.ts";
-import { hosoMitsuMasakariBuild, hosoNihonMasakariBuild, itsutsuMasakariBuild } from "./drawn/masakari-variants.ts";
+import { hosoMitsuMasakariBuild, hosoNihonMasakariBuild, itsutsuMasakariBuild, hitotsuMasakariBuild } from "./drawn/masakari-variants.ts";
 import { defineCrest } from "./util.ts";
 
 export const hosoNihonMasakari = defineCrest({
@@ -18,6 +18,26 @@ export const hosoNihonMasakari = defineCrest({
   measured: "The printed ring is about 153 in radius; the two shaft centres are about 111 apart. Their exposed lower lengths are about 129. Each scalloped head has three short marks in the printed cell.",
   source: { ...SHINSEN_MONCHO, frame: 30, place: { en: "left page, first row, first column from the right: 細二本まさかり", ja: "左頁、一段目、右から一列目「細二本まさかり」" }, read: "2026-11-26", measured: true },
   build: hosoNihonMasakariBuild,
+});
+
+export const masakari = defineCrest({
+  id: "masakari",
+  variantSource: {
+    en: "No cell of its own in the 1892 crest book: the book prints no axe alone; its 細二本まさかり (frame 30, left page, first row, first column from the right), the package's hoso-nihon-masakari, stands two such axes side by side in a thin ring, and its other axes are crossed or turned in threes and fives. This is one axe of that cell, on the centre, without the ring and 1.42 times the size.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳に、鉞一本だけの図はありません。「細二本まさかり」（30コマ、左頁、一段目、右から一列目。このパッケージの「細二本鉞」）は同じ鉞を二本、細い輪の中に並べた形で、ほかの鉞の図は、交差させた形や、三本、五本を回した形です。この紋は、その図の鉞一本を、輪なしで中心に置き、1.42倍の大きさで描いたものです。",
+  },
+  name: { en: "Battle axe", ja: "鉞" },
+  reading: "まさかり",
+  romaji: "masakari",
+  frame: "none",
+  motifs: [{ motif: "axe", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["まさかり", "一本鉞", "axe"],
+  construction: {
+    en: "One broad axe head on an upright shaft, with no ring. Its bevel and three short marks are picked out in fine white gaps.",
+    ja: "幅の広い鉞を一本、柄をまっすぐ立てて、輪なしで描きます。刃の境と三本の短い線を細い白のすき間で表します。",
+  },
+  build: hitotsuMasakariBuild,
 });
 
 export const hosoMitsuMasakari = defineCrest({

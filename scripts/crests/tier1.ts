@@ -8,13 +8,14 @@ import { arcTo, carve, circleCircle, disc, lineCircle, nearest, onPage, seg, toP
 import type { Placing, Region, V } from "../construct/compass.ts";
 import { wariBishiBuild } from "./drawn/families.ts";
 import { mitsuInazumaBuild, yotsuInazumaBuild } from "./drawn/inazuma.ts";
-import { amaGumoBuild } from "./drawn/kumo.ts";
+import { amaGumoBuild } from "./traced/ama-gumo.ts";
 import { dakiTakanohaBuild } from "./drawn/dakitaka.ts";
 import { mitsuChigaiKuwagataBuild } from "./drawn/kuwagata.ts";
 import { chigaiKuginukiBuild } from "./drawn/kuginuki.ts";
 import { YAGURUMA_REACH, yatsuYagurumaBuild } from "./drawn/yaguruma.ts";
 import { maruNiDakiNamiBuild } from "./drawn/nami.ts";
 import { namiDomoeBuild } from "./drawn/nami-domoe.ts";
+import { hitotsuKumoBuild } from "./traced/hitotsu-kumo.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 
@@ -344,10 +345,37 @@ export const namiDomoe = defineCrest({
   build: namiDomoeBuild,
 });
 
+export const hitotsuKumo = defineCrest({
+  id: "hitotsu-kumo",
+  name: { en: "Single cloud", ja: "一つ雲" },
+  reading: "ひとつくも",
+  romaji: "hitotsu kumo",
+  frame: "none",
+  motifs: [{ motif: "cloud", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["雲", "一ッくも", "kumo", "cloud"],
+  construction: {
+    en: "A peaked plume sits above one broad bank of cloud with a scalloped edge. A paper cleft separates them. From the cleft two white lines run down on each side: one turns round an open hook and sweeps out, round and down to the foot of the cloud, and one curves under the hook. Shorter white arcs lie inside the sweep, below the hooks and low in the middle, and four short marks lie in the plume.",
+    ja: "波打つ輪郭の大きな雲の上に、山形の雲を置きます。その間には白いすき間を残します。すき間から左右に二本ずつ白い線が下へのびます。一本は開いた渦を巻いてから外へ回り、雲の下のほうまで続きます。もう一本は渦の下をくぐります。渦の外回りの内側、渦の下、中央の下のほうに短い白い弧があり、山形の中にも短い線が四本あります。",
+  },
+  note: {
+    en: "The scallops, the plume and the curled interior lines are taken from the cell 一ッくも. The body is 190 units wide and 152 high (the plume 116 wide) in the package’s 200-unit field. The cell’s two sides differ, so the outline is one side averaged by eye and reflected exactly across the vertical axis; the plume’s highest point, about 8 units to the right of centre in the print, is centred. Every inside line is one of the cell’s own lines, drawn as a white line 2.4 units wide on the printed line’s centre. The lines the cell draws on both sides (the curl, the arc under it, the short arc below and the arc inside the sweep) are the mean of the two sides, reflected exactly; the right curl’s line is broken in the print and is read as one line, as on the left. The three loose arcs low in the middle and the four marks in the plume are not pairs and stand where the cell has them. The curl and the arc under it open into the cleft, as the printed lines run up to the plume. The cleft is 5 to 6 units wide, the distance between the centres of the two printed lines that bound it. The small breaks in the printed outline are closed.",
+    ja: "「一ッくも」の図から輪郭のふくらみ、上の山形、内側の渦を取りました。幅は雲の体が190単位、高さが152単位（山形の幅は116単位）で、200単位の画面に収めました。図は左右が少しちがうので、輪郭は片側を目で平均した形を垂直の軸で正確に反転しました。上のふくらみの頂点は図では中心より約8単位右にありますが、中央に置きました。内側の線はどれも図にある線で、図の線の中心に幅2.4単位の白い線として描きました。図の左右両方にある線（渦の線、その下の弧、さらに下の短い弧、外回りの内側の弧）は左右の平均を取り、正確に反転しました。右の渦の線は図では途中で切れていますが、左と同じ一本の線として読みました。中央の下の三本の弧と山形の中の四本の線は左右の組ではないので、図の位置のままです。図の線が山形のほうへ続いているので、渦の線とその下の弧は白いすき間につながっています。すき間の幅は5から6単位で、すき間をはさむ図の二本の線の中心の間の距離です。輪郭の小さな途切れをつなぎました。",
+  },
+  source: {
+    ...SHINSEN_MONCHO, frame: 27, read: "2026-12-21", vectorised: true,
+    place: {
+      en: "right page, first row, fourth column from the right: 一ッくも",
+      ja: "右頁、一段目、右から四列目「一ッくも」",
+    },
+  },
+  build: hitotsuKumoBuild,
+});
+
 export const amaGumo = defineCrest({
   id: "ama-gumo",
-  measured: "The 雨くも of the 1892 crest book (frame 27, right page, second row, the leftmost cell), taken from the book in the cell's own units, the layout circle 96: two clouds that chase each other round an open middle, each ending in a curling head, the one at the top and the other at the foot, with streaks of cloud along them. The book draws them in thin lines; ours is solid, like the other crests: the clouds, chosen by hand as the space inside their outline, are ink, and the book's lines are white gaps of their own width. The open middle is closed by four short arcs, each struck through the two ends it joins and bowed a little into the cloud, where the book leaves the clouds' inner side open. The outline is the book's lines vectorised and outlined in arcs and ruled lines to within about a unit. The reading あまぐも: the label 雨くも gives くも for 雲 and no kana for 雨, and a standard dictionary gives the word 雨雲 the one reading あまぐも. No Wikimedia Commons number was taken.",
-  source: { ...SHINSEN_MONCHO, frame: 27, place: { en: "right page, second row, the leftmost cell: 雨くも (the clouds' lines vectorised from the book and made the white lines in solid ink)", ja: "右頁、二段目の左はし「雨くも」（雲の線は本から写し取って墨の中の白い線にしたもの）" }, read: "2026-11-26" },
+  measured: "The 雨くも of the 1892 crest book (frame 27, right page, second row, the leftmost cell), vectorised from the book. The cell's outline and inner lines were thinned to their middle lines and inked again 3.1 pixels wide, 1.9 units, and the paper the outline encloses is the ink, so the book's lines are the white lines in it. The smallest circle round the ink, 155 pixels in radius, is the layout circle 96: 0.62 units to a pixel. Two clouds chase each other, each ending in a curling head, the larger at the top and the smaller at the foot, with streaks of cloud along their tails. The book draws no line on the clouds' inner side, so the middle is ink as well, and there the two clouds are one mass: they are parted only where the book draws a line, under the upper head and round the lower head. No parting line of our own is added. Closed by hand: the outline's peak, which runs into the cell's rule, and a gap of 5 pixels where the outline stops short of the lower head. Taken out as marks of the print: four dots in the middle and in the lower head, three short stubs that hang from the heads' outlines, and a stub, a blot and a tick on the lines at the left. Kept as printed: the dot in the lower head's curl, the short dash beside the left streaks, and the heads' unequal sizes. The reading あまぐも: the label 雨くも gives くも for 雲 and no kana for 雨, and a standard dictionary gives the word 雨雲 the one reading あまぐも. No Wikimedia Commons number was taken.",
+  source: { ...SHINSEN_MONCHO, frame: 27, place: { en: "right page, second row, the leftmost cell: 雨くも (the clouds' lines vectorised from the book and made the white lines in solid ink)", ja: "右頁、二段目の左はし「雨くも」（雲の線は本から写し取って墨の中の白い線にしたもの）" }, read: "2026-12-21", vectorised: true },
   name: { en: "Rain clouds", ja: "雨雲" },
   reading: "あまぐも",
   romaji: "ama gumo",
@@ -356,12 +384,10 @@ export const amaGumo = defineCrest({
   families: [],
   aliases: ["rain cloud", "clouds", "ama gumo", "雨くも"],
   construction: {
-    en: "Two clouds that chase each other round an open middle, each ending in a curling head. The clouds are a mass of ink, and the book's own brush lines are the white lines in them, their edges arcs of circles struck in full and ruled lines. Where the book leaves the clouds' inner side open, four short arcs close it across the middle, each bowed a little into the cloud.",
-    ja: "まん中をあけて、追いかけあう二つの雲を描きます。どちらの雲も、先がうずを巻く頭になります。雲は墨のかたまりで、本に描かれた筆の線が、その中の白い線になります。白い線のふちは、全部の円を描いたうえで、その弧と直線で作図します。本で雲の内側が開いているところは、雲の側へ少しふくらんだ四つの短い弧で、まん中との境を閉じます。",
+    en: "Two clouds chase each other, each ending in a curling head, the larger at the top and the smaller at the foot. Everything inside the book's outline is ink, and the book's own lines are the white lines in it: one under the upper head, one round the lower head, and open streaks along the tails. The book draws no line between the clouds in the middle, so there they are one mass.",
+    ja: "二つの雲が追いかけあいます。どちらも先がうずを巻く頭になり、上の頭は大きく、下の頭は小さめです。本の外側の線の中はすべて墨で、本の線がその中の白い線になります。上の頭の下の線、下の頭を囲む線、尾に沿った短いすじです。本はまん中に雲を分ける線を描いていないので、まん中では二つの雲がひとつにつながります。",
   },
-  build(c) {
-    amaGumoBuild(c, "cloud");
-  },
+  build: amaGumoBuild,
 });
 
 export const mitsuChigaiKuwagata = defineCrest({
