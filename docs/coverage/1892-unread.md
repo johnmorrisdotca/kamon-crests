@@ -4,7 +4,6 @@ Names in 伊呂波分新撰紋帳 (1892), NDL 780550 (volume 1), that could not 
 
 | Frame | Page | Row | Column | What can be read |
 | ---: | --- | ---: | ---: | --- |
-| 5 | left | 1 | 2 | read as 「?ッ稲の丸」, the rest not legible |
 | 5 | left | 2 | 3 | name not legible |
 | 6 | right | 1 | 1 | read as 「?いづつ」, the rest not legible |
 | 6 | right | 1 | 4 | read as 「?いげた」, the rest not legible |

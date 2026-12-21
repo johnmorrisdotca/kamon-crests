@@ -1,6 +1,6 @@
 [
   {"frame": 5, "page": "L", "row": 1, "col": 1, "label": "違い稲", "name": "違い稲", "reading": "ちがいいね", "family": "稲", "labelConfidence": "sure", "ourId": "chigai-ine"},
-  {"frame": 5, "page": "L", "row": 1, "col": 2, "label": "一ッい稲の丸", "name": null, "reading": null, "family": null, "labelConfidence": "unsure", "ourId": null},
+  {"frame": 5, "page": "L", "row": 1, "col": 2, "label": "一ッい稲の丸", "name": "一つ稲の丸", "reading": "ひとついねのまる", "family": "稲", "labelConfidence": "sure", "ourId": "ine-no-maru"},
   {"frame": 5, "page": "L", "row": 1, "col": 3, "label": "いてふ菱", "name": "銀杏菱", "reading": "いちょうびし", "family": "銀杏", "labelConfidence": "sure", "ourId": null},
   {"frame": 5, "page": "L", "row": 1, "col": 4, "label": "いてふ鶴", "name": "銀杏鶴", "reading": "いちょうづる", "family": "銀杏", "labelConfidence": "sure", "ourId": "icho-zuru"},
   {"frame": 5, "page": "L", "row": 2, "col": 1, "label": "稲菱", "name": "稲菱", "reading": "いねびし", "family": "稲", "labelConfidence": "sure", "ourId": null},
