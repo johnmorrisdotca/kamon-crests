@@ -347,8 +347,10 @@ export class Builder {
       const g = circles.get(i);
       if (g !== undefined) {
         const centred = dist(g.c, C0) < ON;
+        // By the centre as written out (to hundredths), so that the guides laid out again from the data come in this order.
+        const at: Pt = [Math.round(g.c[0] * 100) / 100, Math.round(g.c[1] * 100) / 100];
 
-        return [0, parts.indexOf(this.guides[i].part), centred ? 0 : 1, Math.round(g.r * 100) * (centred ? -1 : 1), centred ? -1 : Math.round(clockOf(g.c) * 100), Math.round(dist(g.c, C0) * 100)];
+        return [0, parts.indexOf(this.guides[i].part), centred ? 0 : 1, Math.round(g.r * 100) * (centred ? -1 : 1), centred ? -1 : Math.round(clockOf(at) * 100), Math.round(dist(at, C0) * 100)];
       }
 
       return [1, parts.indexOf(this.guides[i].part), ...lines.get(i)!];
