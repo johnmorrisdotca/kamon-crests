@@ -468,7 +468,10 @@
       ]
     },
     "8-R-3-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "maru-ni-tsue-bato"
+      ]
     },
     "8-R-3-4": {
       "status": "drawn",
@@ -7107,8 +7110,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1039,
-      "missing": 201,
+      "drawn": 1040,
+      "missing": 200,
       "held": 56
     },
     "frames": {
@@ -7132,8 +7135,8 @@
       },
       "8": {
         "cells": 32,
-        "drawn": 21,
-        "missing": 8,
+        "drawn": 22,
+        "missing": 7,
         "held": 3
       },
       "9": {
@@ -7392,8 +7395,8 @@
       },
       "8R": {
         "cells": 16,
-        "drawn": 7,
-        "missing": 8,
+        "drawn": 8,
+        "missing": 7,
         "held": 1
       },
       "8L": {
