@@ -176,6 +176,7 @@ All notable changes to this project are written here. The format follows
 
 - **丸に一つ河骨 (`maru-ni-hitotsu-kohone`) and its ring-less variant 一つ河骨 (`hitotsu-kohone`) have the cell's own leaf.** Both drew the package's shared spatterdock leaf, measured from 三ッこうほね. The leaf is now vectorised from 丸ニ一ッこうほね itself (frame 33): narrower for its height, with a white midrib, five pointed veins on each side, two spiral curls and a wedge of a stalk. 「丸に一つ河骨」と、輪のない「一つ河骨」の葉を、33コマの「丸ニ一ッこうほね」の図から写した葉に替えました。まん中の白い筋の左右に先のとがった筋が五つずつあり、付け根にうず巻きが二つあります。
 - **稲の丸 (`ine-no-maru`).** Four rice ears on a tied bundle curled into a circle, from frame 5 of the 1892 crest book. 1892年の紋帳の5コマから、四本の穂をつけた稲の束を輪に曲げた紋を加えました。
+- **一つ雲 (`hitotsu-kumo`).** A single scalloped cloud with two inward curls and a peaked plume from frame 27 of the 1892 crest book. 1892年の紋帳の27コマから、二つの渦と山形のふくらみをもつ一つ雲を加えました。
 
 ## [1.17.0] - 2026-12-09
 

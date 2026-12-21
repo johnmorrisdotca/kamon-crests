@@ -3782,7 +3782,10 @@
       ]
     },
     "27-R-1-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hitotsu-kumo"
+      ]
     },
     "27-R-2-1": {
       "status": "drawn",
@@ -7116,8 +7119,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1042,
-      "missing": 199,
+      "drawn": 1043,
+      "missing": 198,
       "held": 55
     },
     "frames": {
@@ -7255,8 +7258,8 @@
       },
       "27": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 7,
+        "drawn": 26,
+        "missing": 6,
         "held": 0
       },
       "28": {
@@ -7629,8 +7632,8 @@
       },
       "27R": {
         "cells": 16,
-        "drawn": 12,
-        "missing": 4,
+        "drawn": 13,
+        "missing": 3,
         "held": 0
       },
       "27L": {
