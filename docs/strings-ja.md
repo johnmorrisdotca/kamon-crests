@@ -3794,6 +3794,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chukage-fundo` name | 中陰分銅 (ちゅうかげふんどう) | Outlined scale weight |
 | `chukage-fundo` construction | 円盤の左右を円で欠き取り、外周と二つの欠けに沿って内側を大きく白く抜き、太い輪郭を残します。 | Cut a round notch into each side of the disc. Leave a large white opening inside, following the outer circle and the two notches to form a broad black outline. |
 | `chukage-fundo` source, place | 右頁、一段目、右から一列目「中かげふん銅」 | right page, first row, first column from the right: 中かげふん銅 |
+| `kasane-mitsu-fundo` name | 重ね三つ分銅 (かさねみつふんどう) | Three overlapping scale weights |
+| `kasane-mitsu-fundo` construction | 円盤の両端を丸く欠き取った分銅を三つ、三分の一回転ずつ回して重ねます。内側の欠けは紋の中心で一つに重なり、丸いあきになります。どの分銅も次の分銅の上に重なり、下の分銅を横切るところでは、丸いふちに沿って白い線を入れます。 | Each weight is a disc with a round notch cut into each end. Three of them stand a third of a turn apart, with their inner notches falling together on the middle of the crest as one round opening. Each weight lies over the next one round, and a white line follows its round edge where it crosses the weight beneath. |
+| `kasane-mitsu-fundo` note | 紋帳の名は「かさね三ッふんどう」と読みました。図も三つの分銅を重ねた形です。 | The label is read here as かさね三ッふんどう, overlapping three weights, which is what the cell shows. |
+| `kasane-mitsu-fundo` source, place | 左頁、三段目、右から四列目「かさね三ッふんどう」 | left page, third row, fourth column from the right: かさね三ッふんどう |
 | `maru-ni-fundo` name | 丸に分銅 (まるにふんどう) | Scale weight in a circle |
 | `maru-ni-fundo` construction | 分銅を縮めて、直径の約10分の1の太さの輪の中に、狭いすき間を残して収めます。 | The scale weight scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it. |
 | `maru-ni-fundo` source, place | 左頁、四段目、右から四列目「ふんどう」（寸法を測り、コンパスと定規で描いたもの） | left page, fourth row, fourth column counted from the right: ふんどう (measured, and drawn with compass and ruler) |

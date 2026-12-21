@@ -4782,7 +4782,10 @@
       ]
     },
     "32-L-3-4": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "kasane-mitsu-fundo"
+      ]
     },
     "32-L-4-1": {
       "status": "drawn",
@@ -7083,8 +7086,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 1031,
-      "missing": 209,
+      "drawn": 1032,
+      "missing": 208,
       "held": 56
     },
     "frames": {
@@ -7252,8 +7255,8 @@
       },
       "32": {
         "cells": 32,
-        "drawn": 25,
-        "missing": 4,
+        "drawn": 26,
+        "missing": 3,
         "held": 3
       },
       "33": {
@@ -7662,8 +7665,8 @@
       },
       "32L": {
         "cells": 16,
-        "drawn": 11,
-        "missing": 3,
+        "drawn": 12,
+        "missing": 2,
         "held": 2
       },
       "33R": {

@@ -1,6 +1,6 @@
 # The catalogue
 
-1181 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1182 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (`origin: "variant"`); its provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -849,6 +849,7 @@
 | 315 | `hana-fundo` | 花分銅 | Flower scale weight | fundo | form | none | weight ×1 | 3056 |
 | 314 | `maru-ni-hana-fundo` | 丸に花分銅 | Flower scale weight in a circle | fundo | form | ring-medium | weight ×1 | 951 |
 | 645 | `chukage-fundo` | 中陰分銅 | Outlined scale weight | fundo | tone | none | weight ×1 | 513 |
+| 1183 | `kasane-mitsu-fundo` | 重ね三つ分銅 | Three overlapping scale weights | fundo | count | none | weight ×3 | 912 |
 | 983 | `maru-ni-fundo` *variant* | 丸に分銅 | Scale weight in a circle | fundo | frame | ring-medium | weight ×1 | 608 |
 | 622 | `kokumochi-mitsu-fundo` | 石持ち三つ分銅 | Three scale weights on a black disc | fundo | arrangement | none | weight ×3 | 515 |
 | 953 | `ippon-hei` | 一本幣 | Single gohei wand | hei | base | none | hei ×1 | 2480 |

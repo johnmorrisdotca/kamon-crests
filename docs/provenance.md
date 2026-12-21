@@ -10555,6 +10555,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 6 guides, 1 shapes, 14 steps.
 
+## Three overlapping scale weights · 重ね三つ分銅 (`kasane-mitsu-fundo`)
+
+Each weight is a disc with a round notch cut into each end. Three of them stand a third of a turn apart, with their inner notches falling together on the middle of the crest as one round opening. Each weight lies over the next one round, and a white line follows its round edge where it crosses the weight beneath.
+
+円盤の両端を丸く欠き取った分銅を三つ、三分の一回転ずつ回して重ねます。内側の欠けは紋の中心で一つに重なり、丸いあきになります。どの分銅も次の分銅の上に重なり、下の分銅を横切るところでは、丸いふちに沿って白い線を入れます。
+
+Note: The label is read here as かさね三ッふんどう, overlapping three weights, which is what the cell shows. (紋帳の名は「かさね三ッふんどう」と読みました。図も三つの分銅を重ねた形です。)
+
+Measured: In a crop whose corner is at (290, 890) of the full-size frame, the three round bodies are about 88 pixels in radius, with their centres about 73 pixels from the middle of the figure at (168, 174); the notches are about 26 pixels in radius, the inner one on the middle and the outer one as far beyond the body's centre. At 0.57 units to the pixel these are set to 50, 42 and 15 units, so the outer notch circles stay on the page. The print's three weights differ by several pixels and lean about 6 degrees; here they are exact copies with one upright. The upper weight lies over the lower left, the lower left over the lower right, and the lower right over the upper. The white line is 1.65 units.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 32, left page, third row, fourth column from the right: かさね三ッふんどう (左頁、三段目、右から四列目「かさね三ッふんどう」); public domain (保護期間満了); read 2026-12-21.
+
+6 guides, 3 shapes, 23 steps.
+
 ## Scale weight in a circle · 丸に分銅 (`maru-ni-fundo`)
 
 The scale weight scaled to fit a ring about a tenth of the diameter thick, a narrow gap inside it.
