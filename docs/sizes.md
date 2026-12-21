@@ -21,6 +21,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `ken-mitsu-aoi` | 12063 | leaves of many small cells between their veins: many arcs |
 | `awa-no-maru` | 6715 | many fine details |
 | `chigai-ine` | 12293 | many fine details |
+| `ine-no-maru` | 8984 | many fine details |
 | `kaoi-muko-ume` | 6243 | leaves of many small cells between their veins: many arcs |
 | `muko-neji-ume` | 8182 | many fine details |
 | `kimura-hana-ume` | 7288 | many fine details |
