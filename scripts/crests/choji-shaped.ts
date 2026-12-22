@@ -2,6 +2,7 @@ import { chigaiChojiBuild, chojiBishiBuild, chojiTsuruBishiBuild, mitsumoriChoji
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 import { migiMitsuChojiTomoeBuild } from "./drawn/choji-triple.ts";
+import { mitsuWariKageawaseChojiBuild } from "./drawn/mitsu-wari-kageawase-choji.ts";
 import { RING_GAP } from "../construct/builder.ts";
 
 export const chojiBishi = defineCrest({
@@ -102,4 +103,22 @@ export const maruNiMitsumoriChoji = defineCrest({
     c.ring("ring-medium");
     mitsumoriChojiBuild(c, 0.973);
   },
+});
+
+export const mitsuWariKageawaseChoji = defineCrest({
+  id: "mitsu-wari-kageawase-choji",
+  name: { en: "Three split cloves joined in outline", ja: "三つ割り陰合わせ丁子" },
+  reading: "みつわりかげあわせちょうじ",
+  romaji: "mitsu wari kageawase chōji",
+  frame: "none",
+  motifs: [{ motif: "clove", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッワリ陰合丁子"],
+  construction: {
+    en: "Strike a circle and mark three points on it a third of a turn apart. About each point strike the round end of a clove, and keep only what lies inside the circle. Under each sits a large bud: its lower half is half a circle, its sides open towards the clove, and it touches the buds of the other two cloves. A side bud on each hand is an arc from the middle bud that touches the arc of the next clove's side bud, and from there one ruled line runs out to the circle. A short line runs from the clove into each bud. Everything is drawn as a thin line.",
+    ja: "円を描き、円周に三分の一回りごとに三つの点を取ります。それぞれの点を中心に丁子の丸い端を描き、円の内側だけを残します。その下に大きなつぼみを置きます。下半分は半円で、両側は丁子へ向かって開き、ほかの二つの丁子のつぼみと触れ合います。左右のつぼみは、まん中のつぼみから伸びる弧で、隣の丁子のつぼみの弧と触れ、そこから円までまっすぐな線を一本引きます。丁子からそれぞれのつぼみへ短い線を入れます。すべて細い線で描きます。",
+  },
+  measured: "Frame 12, in frame pixels about the middle of the printed circle (2327.7, 1029.2), read down the middle of the lines; each number is the mean of the three printed cloves and of their two sides. The circle's outer edge is 150.06 in radius and its line about 4.5 wide. Each clove's round end is a circle of 54 about a point of the circle. Its middle bud is half a circle of 48.5 about a point 56 from the centre, so the three touch, and its sides are arcs of 81 about points level with that one and 32.5 across the axis, running up to the clove. Each side bud is an arc of 51 that touches the line between two cloves 125 from the centre; the printed pairs of side buds meet at the circle in two places and 38 inside it in the third, and the drawing joins every pair 22.7 inside it with one ruled line. The middle tick runs 34 in from the clove's end and the side ticks from (46, 119.6) to (72, 101). The drawing sets the three cloves at exact thirds and its lines 3 wide on the 96 of the layout circle. A small mark printed at the middle of the circle, the size of the cell's other specks, is left out.",
+  source: { ...SHINSEN_MONCHO, frame: 12, place: { en: "right page, third row, fourth column from the right: 三ッワリ陰合丁子", ja: "右頁、三段目、右から四列目「三ッワリ陰合丁子」" }, read: "2026-12-22", measured: true },
+  build: mitsuWariKageawaseChojiBuild,
 });
