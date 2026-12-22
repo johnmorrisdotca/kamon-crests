@@ -15,6 +15,7 @@ const eye: V = [0, -29.5];
 const hole = 11.5;
 const bow: V = [31.5, -24.5];
 const bowRadius = 17;
+const foot = 6.01;
 
 const half: Region = [
   ...measuredBoundary([0, 50], [
@@ -89,7 +90,7 @@ function threaded(): Region[] {
 /** One end of the rope: it leaves the ring beside the foot, crosses the upright and rises straight to the knot on the far side. */
 function end(c: Builder, side: 1 | -1): void {
   const runs = [{ length: 8 * 57 * DEG, bend: side * 57 }, { length: 17.7 }, { length: 12 * 42 * DEG, bend: side * 42 }, { length: 11 }];
-  cordBand.build(c, onCircle([0, 0], rim, (-90 + side * 6) * DEG), -side * 97, runs.reduce((sum, run) => sum + run.length, 0), {
+  cordBand.build(c, onCircle([0, 0], rim, (-90 + side * foot) * DEG), -side * 97, runs.reduce((sum, run) => sum + run.length, 0), {
     motif, width: cord, paper: PAPER, keyline: PAPER, twist, runs,
   });
 }
@@ -98,7 +99,7 @@ export const hitotsuTsunaIkariBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
   c.group(() => layerParts(c, () => {
-    cordBand.build(c, onCircle([0, 0], rim, -84 * DEG), 84, 348 * DEG * rim, {
+    cordBand.build(c, onCircle([0, 0], rim, (foot - 90) * DEG), 90 - foot, (360 - 2 * foot) * DEG * rim, {
       motif, width: 6, paper: PAPER, twist: { pitch: 6.85, angle: 32 },
       runs: [{ length: 1, bend: -174 }, { length: 1, bend: -174 }],
     });
