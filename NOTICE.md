@@ -61,6 +61,7 @@ share-alike source. No raster is embedded. The shapes of the crests are describe
 
 ### The period book
 
+- 竹輪に三階松 (`takewa-ni-sangai-matsu`) was vectorised from [frame 31](https://dl.ndl.go.jp/pid/780550/1/31), right page, first row, first column from the right (竹わニ三がい松). Read 2026-12-22. / 2026年12月22日に31コマ右頁、一段目、右から一列目「竹わニ三がい松」を確認しました。
 - 切竹笹 (`kiri-take-zasa`) was vectorised from [frame 37](https://dl.ndl.go.jp/pid/780550/1/37), left page, second row, third column from the right (切竹さゝ). Read 2026-12-22. / 2026年12月22日に37コマ左頁、二段目、右から三列目「切竹さゝ」を確認しました。
 - 丸に割り細柊 (`maru-ni-wari-hoso-hiiragi`) was vectorised from [frame 44](https://dl.ndl.go.jp/pid/780550/1/44), right page, third row, first column from the right (丸ニわり細ひらぎ). Read 2026-12-22. / 2026年12月22日に44コマ右頁、三段目、右から一列目「丸ニわり細ひらぎ」を確認しました。
 - 稲の丸 (`ine-no-maru`) was vectorised from [frame 5](https://dl.ndl.go.jp/pid/780550/1/5), left page, first row, second column from the right (一ッい稲の丸). Read 2026-12-12, and again on 2026-12-21 when its ears and cut ends were redrawn. / 2026年12月12日に5コマ左頁一段目右から二列目を確認しました。穂と切り口を描き直した2026年12月21日にもう一度読みました。
