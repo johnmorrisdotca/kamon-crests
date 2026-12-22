@@ -913,7 +913,7 @@
   {"frame": 33, "page": "L", "row": 4, "col": 4, "label": "むかひ□てふ", "name": null, "reading": null, "family": "蝶", "labelConfidence": "unsure", "ourId": null},
   {"frame": 34, "page": "R", "row": 1, "col": 1, "label": "池田てふ", "name": "池田蝶", "reading": "いけだちょう", "family": "蝶", "labelConfidence": "sure", "ourId": null},
   {"frame": 34, "page": "R", "row": 1, "col": 2, "label": "こてふ", "name": "小蝶", "reading": "こちょう", "family": "蝶", "labelConfidence": "sure", "ourId": "kocho"},
-  {"frame": 34, "page": "R", "row": 1, "col": 3, "label": "むすびてふ", "name": "結び蝶", "reading": "むすびちょう", "family": "蝶", "labelConfidence": "sure", "ourId": null},
+  {"frame": 34, "page": "R", "row": 1, "col": 3, "label": "むかひてふ", "name": "対い蝶", "reading": "むかいちょう", "family": "蝶", "labelConfidence": "sure", "ourId": null},
   {"frame": 34, "page": "R", "row": 1, "col": 4, "label": "月星てふ", "name": "月星蝶", "reading": "つきほしちょう", "family": "蝶", "labelConfidence": "sure", "ourId": "tsukihoshi-cho"},
   {"frame": 34, "page": "R", "row": 2, "col": 1, "label": "周防てふ", "name": "周防蝶", "reading": "すおうちょう", "family": "蝶", "labelConfidence": "sure", "ourId": "suo-cho"},
   {"frame": 34, "page": "R", "row": 2, "col": 2, "label": "おぐらてふ", "name": "おぐら蝶", "reading": "おぐらちょう", "family": "蝶", "labelConfidence": "likely", "ourId": "ogura-cho"},

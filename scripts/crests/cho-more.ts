@@ -1,6 +1,7 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { ikedaChoBuild } from "./drawn/ikeda-cho.ts";
 import { kawariGenjiChoBuild } from "./drawn/kawari-genji-cho.ts";
+import { mukaiChoBuild } from "./drawn/mukai-cho.ts";
 import { yoroiChoBishiBuild } from "./drawn/yoroi-cho-bishi.ts";
 import { defineCrest } from "./util.ts";
 
@@ -26,6 +27,30 @@ export const yoroiChoBishi = defineCrest({
     ja: "羽一枚で菱の半分を作り、縁に二つ山の切れ込みを四か所入れます。輪の目を三つ、ぎざぎざの白い線を二本、短い筋を六本入れ、左右に写します。頭から伸びる二本の触角は内側へ曲がって上で向かい合い、その上に小さな空きを残します。中央には頭と、先のとがった二つの胴と、その間の細い帯を置きます。",
   },
   build: yoroiChoBishiBuild,
+});
+
+export const mukaiCho = defineCrest({
+  id: "mukai-cho",
+  name: { en: "Facing butterflies", ja: "対い蝶" },
+  reading: "むかいちょう",
+  romaji: "mukai chō",
+  frame: "none",
+  motifs: [{ motif: "butterfly", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["むかひてふ", "向かい蝶", "向い蝶"],
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 34,
+    place: { en: "right page, first row, third column from the right: むかひてふ", ja: "右頁、一段目、右から三列目「むかひてふ」" },
+    read: "2026-12-22",
+    measured: true,
+  },
+  measured: "Measured from the frame at its full size. The two printed butterflies differ, so one is drawn from the mean of the two and mirrored exactly. Its hindwing, with two rounded tails, follows the right one; the left one's edge is only wavy. Its near wing has four veins, as on the right; the left one has five. The two short marks under each of its four ringed eyes are all of one size, and its three legs are one leg set three times.",
+  construction: {
+    en: "Two swallowtails stand face to face. In each, the tall near wing has three ringed eyes, a double wavy line and four veins, and the narrow far wing shows one eye in front of it. The hindwing with its two tails lies behind. One feeler curls inward beside each wing, and below are the head with its rolled tongue and three bent legs. The second butterfly is the exact mirror of the first.",
+    ja: "二羽の揚羽蝶を向かい合わせます。それぞれ、背の高い手前の羽に輪の目を三つ、波形の線を二本、筋を四本入れ、その前に輪の目が一つある細い奥の羽を見せます。後ろには尾が二つある羽を置きます。二枚の羽のわきで触角を内側へ巻き、下には舌を巻いた頭と、曲がった脚を三本描きます。もう一羽は、これを左右に写したものです。",
+  },
+  build: mukaiChoBuild,
 });
 
 export const kawariGenjiCho = defineCrest({
