@@ -29,7 +29,12 @@ export const maruNiKumaiZasa = defineCrest({
     en: "The nine bamboo-grass leaves inside a ring about a tenth of the diameter thick, their tips a narrow white line from it.",
     ja: "直径の約10分の1の太さの輪の内側に、九枚笹を収め、葉の先を輪から細い白線一本分だけ離します。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "left page, fourth row, fourth column counted from the right (the leftmost): 丸に九枚笹", ja: "左頁、四段目、右から四列目（いちばん左）「丸に九枚笹」" }, read: READ_AT, measured: true },
+  measured: "The nine leaves are 九枚笹 (kumai-zasa)'s, unchanged but for their size. The ring is the package's medium ring (rule 6: 0.087 of the diameter, the white inside it 0.018, the leaves reaching 0.79 of the radius), the same for every ringed crest and not read from this cell. The cell was read again on 2026-12-22 to see how it differs. It prints three circles: the ring's outer edge 151.8 px from the centre, the ring's inner edge at 125.0 px (a ring about 0.088 of its diameter thick), and a third circle just inside that, at 117.0 px, 0.77 of the ring's outer radius, which the leaf ends meet. The white of about 5 on our page, where ours is 3.5, is measured from the second circle to the third, that is from the ring's inner edge to the circle the leaf ends lie on. The third circle is not drawn here: the package's ring is one ring with one white inside it and the leaves to that white. Those differences are kept, as rule 6 says. No number comes from any other drawing: the leaves' size in the ring is the package's standard one.",
+  note: {
+    en: "The cell prints three circles. The outer two are the ring, and the leaf ends meet the third, just inside it. The package draws its own standard ring and the standard white inside it (rule 6) instead, with the leaves to that white, and leaves the third circle out.",
+    ja: "紋帳の図には、円が三本あります。外の二本が輪で、葉の先は、そのすぐ内側の三本目にとどいています。このパッケージでは、図のとおりではなく、決まりの輪と輪の内側の白（ルール6）を使い、葉の先をその白まで広げています。三本目の円は描いていません。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "left page, fourth row, fourth column counted from the right (the leftmost): 丸に九枚笹", ja: "左頁、四段目、右から四列目（いちばん左）「丸に九枚笹」" }, read: "2026-12-22", measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
     kumaiZasaBuild(c, "bamboo-grass", inner - RING_GAP);
@@ -53,18 +58,23 @@ export const maruNiTsuta = defineCrest({
     en: "The ivy leaf inside a ring about a tenth of the diameter thick, a narrow white line between them.",
     ja: "直径の約10分の1の太さの輪の内側に、蔦の葉を収め、輪とのあいだに細い白線を残します。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 22, place: { en: "left page, fourth row, first column counted from the right: 丸に蔦", ja: "左頁、四段目、右から一列目「丸に蔦」" }, read: READ_AT, measured: true },
+  measured: "The leaf is 蔦 (tsuta)'s, unchanged but for its size: it was measured from the plain ivy cell of the same frame (frame 22, right page, fourth row, fourth column from the right: つた), not from this ringed cell. Beside this cell's leaf it has fewer veins, its small ring at the middle stands higher and its lower lobe is shorter; the leaf's shape was not changed here. The ring is the package's medium ring (rule 6: 0.087 of the diameter, the white inside it 0.018, the leaf reaching 0.79 of the radius), the same for every ringed crest and not read from this cell. The cell, read on 2026-12-22, draws a thinner ring with the leaf almost touching it: between the middles of its two printed lines (152.1 and 135.8 px from the centre) the ring is about 0.053 of its diameter thick, and about 0.06 when taken from the outer ink edge (154.2 px) to the middle of the inner line, and the leaf's side lobes reach 0.84 to 0.85 of the ring's outer radius (129.5 to 132 px), the lower lobe 0.83 and the upper lobes 0.79. Rule 6 keeps the package's ring and white where a cell does this, so the leaf's farthest point meets the ring's white, 75.7 from the centre (it stopped at 71.2 before, a number that was not the rule's and not the cell's). No number comes from any other drawing.",
+  note: {
+    en: "The leaf is the package's 蔦, measured from the plain ivy cell of the same frame (frame 22, right page, fourth row, fourth column from the right: つた), not from this ringed cell. Beside the ringed cell's leaf it has fewer veins, its small ring at the middle stands higher and its lower lobe is shorter. The ring and the white inside it are the package's standard ones (rule 6), not the cell's thinner ring, which the leaf almost touches.",
+    ja: "葉は、このパッケージの「蔦」です。同じ22コマの、輪のない図（右頁、四段目、右から四列目「つた」）から測ったもので、この輪のある図から測ったものではありません。輪のある図の葉とくらべると、葉脈が少なく、真ん中の小さい輪がより高いところにあり、下の裂片が短くなっています。輪と輪の内側の白は、このパッケージの決まりのもの（ルール6）です。図の輪はもっと細く、葉がほとんど輪にふれています。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 22, place: { en: "left page, fourth row, first column counted from the right: 丸に蔦", ja: "左頁、四段目、右から一列目「丸に蔦」" }, read: "2026-12-22", measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
-    tsutaBuild(c, "ivy", inner - 8);
+    tsutaBuild(c, "ivy", inner - RING_GAP);
   },
 });
 
 export const maruNiDakiMyoga = defineCrest({
   id: "maru-ni-daki-myoga",
   variantSource: {
-    en: "No cell of its own in the 1892 crest book: the book's だきめうが (frame 42, right page, fourth row, third column) is the embracing ginger buds alone, their leaves closing a round, with no ring. Its plant comes from that cell, set in the package's medium ring (rule 6); the ring's weight was measured from a present-day picture (NOTICE.md).",
-    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の「だきめうが」（42コマ、右頁、四段目、右から三列目）は、葉が丸く閉じた抱き茗荷だけで、輪はありません。茗荷はその図から取り、このパッケージの中輪（ルール6）に入れています。輪の太さは今の絵から測ったものです（NOTICE.md）。",
+    en: "No cell of its own in the 1892 crest book: the book's だきめうが (frame 42, right page, fourth row, third column) is the embracing ginger buds alone, their leaves closing a round, with no ring. Its plant comes from that cell, set in the package's medium ring with the package's white inside it (rule 6): the standard ring and the standard size in it, the same as the package's other crests in a medium ring, and not read from a picture of this crest.",
+    ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の「だきめうが」（42コマ、右頁、四段目、右から三列目）は、葉が丸く閉じた抱き茗荷だけで、輪はありません。茗荷はその図から取り、このパッケージの中輪（ルール6）に、輪の内側の白を残して入れています。輪も、輪の中での大きさも、このパッケージの中輪のほかの紋と同じ決まりのもので、この紋の今の絵から測ったものではありません。",
   },
   name: { en: "Embracing myoga in a circle", ja: "丸に抱き茗荷" },
   reading: "まるにだきみょうが",

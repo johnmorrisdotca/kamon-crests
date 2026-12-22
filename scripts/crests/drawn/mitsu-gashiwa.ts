@@ -67,10 +67,14 @@ const leaf = (hair: number): Region[] => {
   return [...holes, reversedRun(outline)];
 };
 
-/** 三つ柏: three oak leaves a third of a turn apart, their stalks on a disc in a white ring; `reach` is where the tips stand, on the page. */
-export const mitsuGashiwaBuild = (c: Builder, part: string, reach: number): void => {
+/**
+ * 三つ柏: three oak leaves a third of a turn apart, their stalks on a disc in a white ring; `reach` is where the tips stand, on the
+ * page. A white line is `vein` wide on the page when it is given, and the hair weight scaled with the leaves when it is not.
+ */
+export const mitsuGashiwaBuild = (c: Builder, part: string, reach: number, vein?: number): void => {
   const placing: Placing = { k: reach / TIP };
-  const one = leaf(HAIR);
+  const hair = vein === undefined ? HAIR : (vein * TIP) / reach;
+  const one = leaf(hair);
   for (const turn of [0, -120, 120]) c.group(() => c.fill(part, toPath(turned(one, turn), placing), "evenodd"));
-  c.fill(part, toPath([reversedRun(disc([0, 0], HUB - HAIR / 2))], placing));
+  c.fill(part, toPath([reversedRun(disc([0, 0], HUB - hair / 2))], placing));
 };

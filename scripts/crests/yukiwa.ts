@@ -2,6 +2,9 @@ import { SHINSEN_MONCHO } from "./books.ts";
 import { chuwaKirikomiBuild } from "./drawn/chuwa-kirikomi.ts";
 import { itsutsuYukiwaBuild } from "./drawn/itsutsu-yukiwa.ts";
 import { kokumochiYukiwaBuild } from "./drawn/kokumochi-yukiwa.ts";
+import { koriYukiwaBuild } from "./drawn/kori-yukiwa.ts";
+import { maruYukiwaBuild } from "./drawn/maru-yukiwa.ts";
+import { yamataniNoYukiwaBuild } from "./drawn/yamatani-no-yukiwa.ts";
 import { hanagurumaYukiwaBuild } from "./drawn/hanaguruma-yukiwa.ts";
 import { flowingSnow, harukazeSnow, iceSnow, iwakazeSnow, kumoSnow, mountainSnow, springSnow, tsuraraSnow } from "./drawn/yukiwa-variants.ts";
 import { cell } from "./kaku-meyui.ts";
@@ -223,4 +226,61 @@ export const chuwaKirikomi = defineCrest({
     ja: "輪を描き、その内側の円のまわりに、コンパスで上から六つの点を打ちます。一つおきの点を通る二つの三角形が交わるところが、真ん中の六角形の六つの角で、角は左右に向きます。ほかの線はどれも、この線のどれかと平行です。内側にもう一つ六角形を引いて、間を帯にし、外側には白い線を一本沿わせます。角から外へ白い線を一本ずつ引き、その間に亀甲形の面を一つずつ置きます。面の外の辺は六角形の辺と平行に、短い二つの辺はとなりの白い線と平行にするので、面と面の分かれ目で輪郭に切れ込みができます。面の外の角は、模様がとどく円の上に置きます。",
   },
   build: chuwaKirikomiBuild,
+});
+
+export const koriYukiwa = defineCrest({
+  id: "kori-yukiwa",
+  name: { en: "Layered ice snow ring", ja: "氷雪輪" },
+  reading: "こおりゆきわ",
+  romaji: "kōri yukiwa",
+  frame: "none",
+  motifs: [{ motif: "snow-ring", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["こほりゆきワ"],
+  source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "left page, fourth row, fourth column from the right: こほりゆきワ", ja: "左頁、四段目、右から四列目「こほりゆきワ」" }, read: "2026-12-22", measured: true },
+  measured:
+    "From the cell, with the points of the teeth taken as 96 units from the middle (1.74 pixels to a unit). The cell is printed in outline and is read as the package reads its outline cells: every piece black and the printed lines white lines. The six teeth point 94 to 97 out, on the lines halfway between the petals, and leave the outline 80 to 88 out and 6.5 to 10 degrees either side of their own line (ours 83.9 out at 8.6 degrees); between a tooth and a petal's tip the outline runs nearly straight. The six outer petals' tips stand 86 to 90.5 out (ours 88) and neighbouring petals meet on the round line inside them; each side bows 4.8 to 7 out from its chord of about 51 (ours 5.7, an arc of width 60). The round line inside them is 47.6 to 54 out (ours 50), and the six petals inside it meet 25 to 34 out, on the next round line, which is 28.5 to 30 out (ours 29); their sides bow 2.3 to 3 (ours 3.2, an arc of width 34). The star in the middle has its points on that line, 25 to 29 out, and its notches 11 to 14.5 out (ours 12); its sides are nearly straight (ours bow 1, an arc of width 50). The printed lines are about 1.5 wide; our white lines are 2. The print is squeezed against the cell's left border, its middle petals stand up to 12 degrees off their sixths and two of them are blunt where their sides reach the round line a little apart; ours are exact sixths, every petal comes to a point as the outer ones do, and the three round figures share one centre.",
+  construction: {
+    en: "Strike the layout circle and four circles inside it, and rule six lines through the centre, a twelfth of a turn apart, which make twelve rays from it. Six pointed petals stand on every other ray with their tips on the largest inner circle. Each side of a petal is an arc of one compass width from the tip to the point where the ray beside it meets the next circle in, so neighbouring petals meet there. Six smaller petals stand in the same way between the second circle and the third, and inside the third a star of six arms runs in to notches on the smallest circle. Outside the petals the outline runs straight from each petal's tip to the foot of a pointed tooth, which stands on the ray between two petals and reaches the layout circle. Everything is inked; the petals' sides, the star's sides and the second and third circles are white lines.",
+    ja: "外の円と、その内側に四つの円を描き、中心を通る線を12分の1回転ずつ回して六本引きます。中心からは十二本の線が出ます。その一本おきの線の上に、先のとがった花びらを六枚置き、先を内側のいちばん大きい円に合わせます。花びらの両側は同じコンパスの幅の弧で、先から、となりの線が次の円と交わる点まで引きます。となり合う花びらはその点で出会います。二番目の円と三番目の円の間にも、同じようにして小さい花びらを六枚置きます。三番目の円の中には六つの先を持つ星を置き、星の切れ込みをいちばん小さい円に合わせます。花びらの外側の輪郭は、花びらの先からとがった歯の付け根まで直線で引きます。歯は花びらと花びらの間の線の上に一つずつ立て、外の円までとどかせます。全体を墨で塗り、花びらの両側の弧、星の辺、二番目と三番目の円を白い線で残します。",
+  },
+  build: koriYukiwaBuild,
+});
+
+export const maruYukiwa = defineCrest({
+  id: "maru-yukiwa",
+  name: { en: "Bumped snow disc", ja: "丸雪輪" },
+  reading: "まるゆきわ",
+  romaji: "maru yukiwa",
+  frame: "none",
+  motifs: [{ motif: "snow-ring", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["ゆきワ"],
+  source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, fourth row, fourth column from the right: ゆきワ", ja: "右頁、四段目、右から四列目「ゆきワ」" }, read: "2026-12-22", measured: true },
+  measured:
+    "From the cell, in units of which the bumps' crowns stand 96 from the middle (1.59 pixels to a unit). The print is not quite round: about the middle taken its crowns stand 92 to 101 out. The edge is one line that rises and falls in twelve bumps, a wide one and a narrow one in turn. The notches stand 86 to 96.5 out (mean 89.6, ours 89.6); the wide bumps are 29 to 40 degrees wide (mean 35.7, ours 36) and the narrow ones 21 to 32 (mean 24.3, ours 24). Under the crown of each wide bump the line curls into a small loop that hangs from the edge, about 10 across from line middle to line middle (ours a white round of radius 5), the six within 7 degrees of exact sixths (ours on them, the first at the top). The printed line is about 3 wide and is the top of the loop as well, so one line parts the loop's white from the outside; ours leaves 3 of ink above each white round. The print is in outline; ours fills the disc. The printed bumps differ from one another; ours are two circles, of radius 41 standing 55 out and of radius 25 standing 71 out, at exact sixths.",
+  construction: {
+    en: "A whole disc whose edge rises and falls in twelve round bumps, a wide one and a narrow one in turn. Every bump is a circle that reaches the layout circle. Just under the crown of each wide bump a small round is left white. One unit, a wide bump with half a narrow bump either side, is built in full and set round the centre a sixth of a turn apart, clockwise, six in all.",
+    ja: "外の縁に大小の丸い山がかわるがわる十二個並ぶ、中まで塗った円です。山はどれも一つの円で、外の円に届きます。大きい山のいただきのすぐ内側に、小さな丸を一つずつ白く抜きます。大きい山一つと、その両側の小さい山の半分ずつを一組として作図し、時計回りに60度ずつまわして、全部で六組を並べます。",
+  },
+  build: maruYukiwaBuild,
+});
+
+export const yamataniNoYukiwa = defineCrest({
+  id: "yamatani-no-yukiwa",
+  name: { en: "Mountain-and-valley snow ring", ja: "山谷の雪輪" },
+  reading: "やまたにのゆきわ",
+  romaji: "yamatani no yukiwa",
+  frame: "none",
+  motifs: [{ motif: "snow-ring", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["山谷のゆきわ"],
+  source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "left page, first row, second column from the right: 山谷のゆきわ", ja: "左頁、一段目、右から二列目「山谷のゆきわ」" }, read: "2026-12-22", measured: true },
+  measured:
+    "From the cell, with the end teeth of the five leaves that stand clear of the cell's top border taken as 96 units from the middle (1.62 pixels to a unit). The cell is printed in outline and is read as the package reads its outline cells: the star and the leaves black and the printed lines between them white lines. The six four-sided areas shut in between two leaves and a point of the star are left as ground, since their sides are only the leaves' own edges. The star is six lozenges about the middle: its notches stand 25 to 27.5 out (ours 26), at the top, the bottom and every sixth, and its points 44 to 46.5 out (ours 45, the notch times the square root of 3, so that each lozenge is true). A leaf is read across and out from the middle along its own line, as the mean of the two sides of the five clear leaves: the corner above the foot 13 across and 50 out; the first tooth 33 across and 55 out, which is on the line between two leaves, where it meets the next leaf's first tooth (ours 64.5 from the middle on that line); a hollow 15 across and 66 out; the second tooth 34 across and 76 out; a hollow 12 across and 80.5 out; the end tooth 25 across and 93 out; and the notch in the end 87 out. The leaves differ widely in the print: a tooth stands up to 9 across and 6 out from the mean, a leaf's own line up to 10 degrees from its sixth, the top leaf is pressed under the cell's border and ends 8 short, and the edges are a little hollow where ours are ruled straight. Ours is one leaf at exact sixths. The printed lines are about 2 wide, as our white lines are.",
+  construction: {
+    en: "Strike the layout circle and a small circle about the centre, and step the compass round the small circle from the top to mark the star's six notches. Rule the lines from the centre through the marks: they part the star's six lozenges, which stand a white line apart. The lines through neighbouring marks cross at the star's six points. In each notch stands a leaf of ruled lines. Its foot fills the notch, a white line off the star, and narrows from the star's points to a corner on either side. Beyond the corners three teeth stand out on each side with a hollow between one and the next: the first meets the first tooth of the next leaf on the line between the two leaves, the second stands furthest out to the side, and the two end teeth stand on the layout circle with a notch between them. The areas shut in between two leaves and a point of the star stay white. The six leaves are one leaf at each sixth of a turn.",
+    ja: "外の円と、中心のまわりの小さい円を描き、コンパスを同じ幅のまま、小さい円の上をいちばん上から進めて、星の六つのくぼみに印をつけます。中心から印を通る線を引きます。この線が六つの菱を分け、菱と菱の間は白い線にします。となり合う印を通る線が交わるところが、星の六つの先です。くぼみごとに、定規の線だけで作る葉を一枚立てます。葉の足はくぼみを埋め、星との間に白い線を一本残して、星の先から左右の角へ向かって細くなります。角から先は、左右に歯を三つずつ出し、歯と歯の間をへこませます。一つ目の歯は、となりの葉の一つ目の歯と、二枚の葉の間の線の上で出会います。二つ目の歯はいちばん横に張り出し、先の二つの歯は外の円の上にあって、間に切れ込みがあります。二枚の葉と星の先に囲まれたところは白く残します。六枚の葉は同じ形で、6分の1回転ずつ回したところに置きます。",
+  },
+  build: yamataniNoYukiwaBuild,
 });

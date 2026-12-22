@@ -1,6 +1,8 @@
 import { RING_GAP } from "../construct/builder.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { chuwaNiTachiFukuroBuild } from "./drawn/chuwa-ni-tachi-fukuro.ts";
+import { itowaNiMaruFukuroBuild } from "./drawn/itowa-ni-maru-fukuro.ts";
+import { mitsuFukuroBuild } from "./drawn/mitsu-fukuro.ts";
 import { PAIRED_BAG_REACH, futatsuFukuroBuild, fukuroBuild, hosowaNiFutatsuFukuroBuild, itowaNiKakuFukuroBuild } from "./drawn/fukuro.ts";
 import { defineCrest } from "./util.ts";
 
@@ -99,4 +101,48 @@ export const chuwaNiTachiFukuro = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "left page, fourth row, first column from the right: 中ワニ立ふくろ", ja: "左頁、四段目、右から一列目「中ワニ立ふくろ」" }, read: "2026-11-27", measured: true },
   build: chuwaNiTachiFukuroBuild,
   placementBuild: { module: new URL("./drawn/chuwa-ni-tachi-fukuro.ts", import.meta.url), export: "chuwaNiTachiFukuroBuild" },
+});
+
+export const itowaNiMaruFukuro = defineCrest({
+  id: "itowa-ni-maru-fukuro",
+  name: { en: "Round bag in a thread ring", ja: "糸輪に丸袋" },
+  reading: "いとわにまるふくろ",
+  romaji: "itowa ni maru fukuro",
+  frame: "ring-thread",
+  motifs: [{ motif: "bag", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["糸ワニ丸ふくろ"],
+  construction: {
+    en: "Strike the ring at the width the cell shows. Draw the round pouch from its foot up both sides alike, and the gathered mouth with its folds as the cell has them. Tie the neck with a round knot and two cord loops on each side. Cut the pleats, three scrolls and the small landscape at the foot as white lines.",
+    ja: "糸輪を図の幅で打ちます。丸い袋の胴を底から左右同じ形に引き、口のひだは図のとおりに描きます。首を丸い結び目と左右二つずつの紐の輪で結びます。胴のひだ、三つの渦、下の小さな景色は白い線で入れます。",
+  },
+  measured: "The cell is an outline drawing with a ring about 311 pixels across. The middles of the ring's two printed lines stand 5.7 units apart, so the ring is 5.5 wide. The pouch is 106 wide and reaches 77.5 below the middle. The mouth rises to 85 above it. The upper loops of the bow reach 39 from the upright and the lower loops 47. Every white line is 1.5 wide: a width chosen for this drawing, narrower than the 1.8 of the published paired bags (二つ袋) because the lines at the foot of the cell stand as little as 4 units apart.",
+  note: {
+    en: "The cloth and the cords are ink and each printed line is a white line. The print's bag stands about 5 units right of the middle of its ring and is centred here. The two sides of the pouch were averaged. The loops of the bow, which the print draws about 2 units higher on the left than on the right, are made alike, and the knot is a plain circle with two crossing lines. The folds of the mouth and the patterns on the cloth keep their unlike sides.",
+    ja: "布と紐を墨にし、図の線は白い線にしました。図の袋は輪の中心より約5右にありますが、ここでは中心に置きました。胴は左右を平均しました。図では紐の輪が左で約2高く、右で低くなっていますが、左右同じ形にし、結び目は丸に二本の線を交差させました。口のひだと布の模様は、図のとおり左右で違います。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "left page, second row, second column from the right: 糸ワニ丸ふくろ", ja: "左頁、二段目、右から二列目「糸ワニ丸ふくろ」" }, read: "2026-12-22", measured: true },
+  build: itowaNiMaruFukuroBuild,
+});
+
+export const mitsuFukuro = defineCrest({
+  id: "mitsu-fukuro",
+  name: { en: "Three bags", ja: "三つ袋" },
+  reading: "みつふくろ",
+  romaji: "mitsu fukuro",
+  frame: "none",
+  motifs: [{ motif: "bag", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッふくろ"],
+  construction: {
+    en: "Strike the layout circle and three spokes. On the upright spoke draw one bag with its pouch to the middle: the tied neck across the spoke, the pouch below it, and the open mouth above it spreading to a scalloped rim on the circle. Turn the same bag to the other two spokes.",
+    ja: "割り付けの円と三本の軸を打ちます。上の軸に、胴を中心に向けた袋を一つ描きます。軸をまたいで首を結び、その下に胴、その上に開いた口を広げ、波形の縁を円に合わせます。同じ袋を残りの二本の軸に回します。",
+  },
+  measured: "The cell is an outline drawing about 320 pixels across. Each bag is tied 62.4 from the middle with a band 5.6 wide. Its pouch is 80 wide and comes to 7.9 from the middle. Its mouth spreads 58 degrees to each side of its spoke and its scalloped rim lies between 91.5 and 96 from the middle. Every white line is 1.8 wide, the width the published paired bags (二つ袋) use, the slit along the tie included.",
+  note: {
+    en: "The cloth is ink and each printed line is a white line. One bag was drawn from the means of the three printed bags, which differ by a few units, and both its sides are made alike. The print's top bag sits about 4 units lower than the other two, and its pouches touch near the middle; here a small gap is left between them. The folds inside each mouth are drawn as one curved lip line a side, and the two small curls on its rim are round cuts that open through the rim.",
+    ja: "布を墨にし、図の線は白い線にしました。図の三つの袋は少しずつ形が違うので、三つを平均した袋を一つ描き、左右も同じ形にしました。図では上の袋がほかの二つより約4低く、胴どうしが中心の近くでふれていますが、ここでは少しすき間をあけました。口の中のひだは左右一本ずつの曲がった線にまとめ、縁の二つの小さな巻きは、縁に開いた丸い切り込みにしました。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "left page, third row, first column from the right: 三ッふくろ", ja: "左頁、三段目、右から一列目「三ッふくろ」" }, read: "2026-12-22", measured: true },
+  build: mitsuFukuroBuild,
 });

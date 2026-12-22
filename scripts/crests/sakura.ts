@@ -1,5 +1,6 @@
 import { RING_GAP } from "../construct/builder.ts";
-import { SAKURA_REACH, sakuraBuild, edoSakuraBuild, yaeSakuraBuild, hosokawaSakuraBuild, kasaneSakuraBuild, chuKageSakuraBuild, chuKageUraSakuraBuild, chiriSakuraBuild, chuKageKaraZakuraBuild, sakuraiSakuraBuild, mitsuWariYamazakuraBuild, hashikiSakuraBuild, yaeUraSakuraBuild } from "./drawn/sakura.ts";
+import { SAKURA_REACH, sakuraBuild, edoSakuraBuild, yaeSakuraBuild, hosokawaSakuraBuild, kasaneSakuraBuild, chuKageSakuraBuild, chuKageUraSakuraBuild, chiriSakuraBuild, chuKageKaraZakuraBuild, sakuraiSakuraBuild, mitsuWariYamazakuraBuild, hashikiSakuraBuild, yaeUraSakuraBuild, fusenZakuraBuild } from "./drawn/sakura.ts";
+import { warabiZakuraBuild } from "./drawn/warabi-zakura.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
@@ -218,6 +219,50 @@ export const yaeUraSakura = defineCrest({
   measured: "The outer and inner ranks each contain five petals. The lower two rays of the calyx are shorter than the upper three, and the stalk joins the central fork before curving into the lower right petal.",
   source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "right page, second row, fourth column from the right: 八重うら櫻", ja: "右頁、二段目、右から四列目「八重うら櫻」" }, read: "2026-11-27", measured: true },
   build: yaeUraSakuraBuild,
+});
+
+export const fusenZakura = defineCrest({
+  id: "fusen-zakura",
+  name: { en: "Floating-pattern cherry blossom", ja: "浮線桜" },
+  reading: "ふせんざくら",
+  romaji: "fusen zakura",
+  frame: "none",
+  motifs: [{ motif: "cherry", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["ふせんさくら", "浮線綾桜", "fusen sakura"],
+  construction: {
+    en: "A cherry blossom of five notched petals stands at the middle of a circle drawn as one thin line. Four more blossoms look in from the circle, at the top, the bottom and each side, their hearts on the circle itself: the middle petal of each is whole and points at the centre, and the petal each side of it is cut off by the circle. Between each pair of rim blossoms stands a small bud, three rounds joined into one, on a short bent base that tapers in to the middle blossom and joins it. Every petal carries a white stamen with a pointed head, its straight shaft ruled once on its centreline, and narrow white lines part the petals from one another and from their hearts.",
+    ja: "細い線の円の真ん中に、切れ込みのある花びら五枚の桜を置きます。円の上、下、左、右からも桜が一輪ずつのぞきます。その花の芯は円の線の上にあります。真ん中の花びらは全部見えて中心を向き、両どなりの花びらは円で切れます。となり合う縁の花の間に、小さなつぼみを一つずつ置きます。つぼみは丸三つをつないだ形で、少し曲がった短い軸が、先を細くしながら真ん中の花までのびてつながります。どの花びらにも、先のとがった白いしべを一本入れ、まっすぐな軸は中心の線を一度だけ引きます。花びらどうしの間と、花びらと芯の間は、細い白線で分けます。",
+  },
+  note: {
+    en: "Read from its own cell. The middle blossom's petal, and each rim blossom's middle petal, is the petal of the package's 桜, measured from frame 37, right page, first row, third column from the right. The four rim blossoms are drawn alike; in the cell the lower and left ones are larger than the upper and right ones. Each bud is three joined rounds on a short bent base tied to the middle blossom, as in the cell; the four are drawn alike and each base runs straight in towards the centre, where the cell ties each to the nearest meeting of two petals. The rim blossoms' hearts are half rounds of 5.4, narrower than the cell's shallow ones (about 22 across and 7 deep), and the buds stand 61 out, halfway between the rim blossoms, within the cell's 60 to 62; both are the drawing's choices.",
+    ja: "図から測りました。真ん中の花の花びらと、縁の花の真ん中の花びらは、このパッケージの桜の花びらです。これは37コマの右頁、一段目、右から三列目の図から測ったものです。縁の四つの花は同じ形に描きました。図では下と左の花が、上と右の花より大きくなっています。つぼみは、図と同じように、丸三つをつないで、少し曲がった短い軸で真ん中の花につなぎました。四つとも同じ形で、軸は中心へまっすぐ向けています。図では、いちばん近い花びらの合わせ目につないでいます。縁の花の芯は半径5.4の半円で、図の浅くて広い芯（幅およそ22、深さ7）より細くなっています。つぼみは中心から61、縁の花と花のまん中に置きました（図では60から62）。芯の半径とつぼみの位置は、この作図で決めました。",
+  },
+  measured: "Read from its own cell in the print's pixels about the circle's centre and set on the page so that the circle's outer edge stands 96 out, the print being one outline, so each piece is black out to the middle of its line. The circle is one line of the print, drawn 2.4 wide. The middle blossom's petals reach about 0.5 of the radius in the cell (46 to 49 of 96) and its heart is 8 across the outline; the drawing's reach 48, round a heart of 6.2 with a white line round it. It is the petal of the package's 桜 (the same page's cell), five times. Each rim blossom's heart is a shallow round on the circle, in the cell's upper blossom about 22 across where it meets the circle and 7 deep; the drawing's is a half round of 5.4, 10.8 across, a choice of the drawing that keeps the same proportion to its petals as the middle blossom's heart of 6.2. Its middle petal reaches 40 from the heart in the upper blossom and up to 50 in the left one; the drawing's reach 42 in all four, which leaves 6 between it and the middle blossom's upper petal (the cell's 7 to 10). Its side petals are larger than the middle one and run along the circle: in the cell's upper blossom the lobe nearer the middle petal is an arc of a circle of about 15 about a point 36 to the side and 21 in from the heart, the notch stands 50 to the side and 27 in, and the outer lobe is an arc of about 9.3 about a point 58 to the side and 21 in, cut off by the circle; the drawing strikes the lobes at 16.5 about (35, 21.5), so that the first meets the white line beside the middle petal, and 11 about (58.5, 20.5), so that neighbouring blossoms' side petals stand a narrow white apart where they reach the circle, as the cell's meet there; each side is the mirror of the other. The side petals' stamens are turned 64 degrees from the middle one (the cell's about 67) and reach 31.6 from the heart (the cell's about 33). The buds stand about 60 to 62 out on the lines halfway between the rim blossoms, each a cluster of three joined rounds with a short angular base, about 3 wide, tied to the middle blossom where two of its petals meet; the drawing's stand 61 out, three rounds of 4.6 struck 4.5 from the bud's centre so that they join into one, on the package's tapering branch for a base, 3.4 wide in the bud and 1.6 at its end 41 out, inside the middle blossom's petal, bowed by 0.12 of its length. The four buds are one bud turned four times, so each base points at the centre and meets the petal that stands there. The stamens' straight shafts are white lines ruled once on their centrelines. Every white line is the package's paper hairline of 1.15. No Wikimedia Commons picture or present-day drawing is used.",
+  source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "right page, fourth row, second column from the right: ふせんさくら (measured, and drawn with compass and ruler)", ja: "右頁、四段目、右から二列目「ふせんさくら」（計測し、コンパスと定規で作図）" }, read: "2026-12-22", measured: true },
+  build: fusenZakuraBuild,
+});
+
+export const warabiZakura = defineCrest({
+  id: "warabi-zakura",
+  name: { en: "Bracken cherry blossom", ja: "蕨桜" },
+  reading: "わらびざくら",
+  romaji: "warabi zakura",
+  frame: "none",
+  motifs: [{ motif: "cherry", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["ワらびさくら", "わらび桜", "warabi sakura"],
+  construction: {
+    en: "A cherry blossom whose five petals are drawn as bands, round a heart. Each petal is two bands that leave the heart side by side with the next petal's, bow apart, turn over at the top and come down together along the petal's middle line, where each ends in a small curl like a bracken shoot. The two bands of a petal are joined along that line; neighbouring petals stand a narrow white line apart where they come closest. A straight stamen with a round end runs up the middle of each petal, and a narrow white line parts the heart from the bands and stamens.",
+    ja: "五枚の花びらを帯で描いた桜です。真ん中に丸い芯を置きます。花びらは二本の帯でできています。帯は、となりの花びらの帯と並んで芯のそばから出て、外へふくらみ、上で折り返して、花びらの真ん中の線に沿って下ります。先は、わらびの芽のように小さく巻きます。一枚の花びらの二本の帯は、真ん中の線でつながります。となりの花びらとは、いちばん近いところで細い白線一本ぶん離します。花びらの真ん中には、先の丸いまっすぐなしべを一本ずつ入れます。芯と帯やしべの間は、細い白線で分けます。",
+  },
+  note: {
+    en: "Read from its own cell. One petal is drawn and turned five times: the cell's upper one, its head struck a little wider because the cell's other four petals are wider. The cell's petals differ in size and lean. Where the cell's neighbouring bands touch at one point, the drawing leaves a narrow white line.",
+    ja: "図から測りました。花びら一枚を描き、五回まわしました。もとは図の上の花びらです。図のほかの四枚はもっと幅が広いので、帯の折り返しを少し大きくしました。図の花びらは、大きさや傾きが少しずつちがいます。図でとなりの帯が一点で触れているところは、細い白線を残しました。",
+  },
+  measured: "Read from its own cell in the print's pixels about the middle of the heart, in units of 1.5 pixels, in which the upper petal reaches 91.5 from the centre, the print being one outline, so each band is black out to the middle of its two lines. The heart is a round of 13.3 to the middle of its line; the drawing's is 13.1 with a white line round it. The upper petal's left band: its head turns over between a circle of 19 about a point 19 to the left and 72.5 up and one of 11 about a point 17.5 to the left and 70.5 up, so the band is about 9.5 wide on the outside, 10 on top and 6.5 where it comes down beside the middle line. The cell's other four petals are wider than the upper one, their heads standing closer to their neighbours', so the drawing strikes the head a little larger: 20.5 about (-19.5, 72.5) and 12.2 about (-18.3, 70.5), which keeps those widths and joins the two heads along the middle line from 66 to 79 up, as the cell's lines merge there. From the heart the band runs up beside the next petal's band, the two parted by a narrow lens of ground from 17 to 56 out along the line between the petals, at most about 7 across; at 56 out the two bands touch at one point and the outer edge turns up into the head. The drawing's outer edge is an arc of 85 that leaves the heart 0.9 from that line, then one arc of 58.3 that touches it, comes to 0.6 from the line at 50 out and touches the head's circle 184 degrees round it, so the edge turns up into the head with no corner. The inner edge passes 7.5 to the left at 30 up, 10.5 at 37 and 22 at 55 in the cell; the drawing's is an arc of 66.7 about (-70.9, 9.6) through those places, joined to the head's inner round by an arc that leaves it 170 degrees round. The curl at the band's end is about 13 across with an eye of about 6 in the cell; the drawing's is a circle of 6.6 touching the middle line 69.5 up, with an eye of 3.2, the tail ending 135 degrees round. The stamens are single lines in the cell, from the heart to about 42 out; the drawing's are 2.6 wide with a round end. The whole is scaled so that the heads' farthest points stand on the layout circle. Every white line is 1.2 in these units. No Wikimedia Commons picture or present-day drawing is used.",
+  source: { ...SHINSEN_MONCHO, frame: 15, place: { en: "right page, fourth row, second column from the right: ワらびさくら (measured, and drawn with compass and ruler)", ja: "右頁、四段目、右から二列目「ワらびさくら」（計測し、コンパスと定規で作図）" }, read: "2026-12-22", measured: true },
+  build: warabiZakuraBuild,
 });
 
 export const maruNiSakura = defineCrest({

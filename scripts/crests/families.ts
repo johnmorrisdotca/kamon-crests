@@ -238,6 +238,7 @@ const FAMILY_OF: Record<string, string> = {
   "hana-yamagata": "yamagata",
   "chigai-mitsu-yamagata": "yamagata",
   "yotsu-yamagata": "yamagata",
+  "yotsu-yamagata-ori": "yamagata",
   "yotsu-ireko-yamabishi": "yamagata",
   "itsutsu-yama": "yama",
   shichiyo: "shichiyo",
@@ -249,6 +250,7 @@ const FAMILY_OF: Record<string, string> = {
   "maru-ni-kuyo": "kuyo",
   "kaku-kuyo": "kuyo",
   "sasa-rindo": "rindo",
+  "shochikubai-rindo": "rindo",
   "maru-ni-sasa-rindo": "rindo",
   "oda-mokko": "mokko",
   "mokko-ni-ume-bachi": "mokko",
@@ -527,6 +529,7 @@ const KIND_OF: Record<string, VariantKind> = {
   "hosowa-ni-futatsu-fukuro": "arrangement",
   "itowa-ni-kaku-fukuro": "form",
   "chuwa-ni-tachi-fukuro": "form",
+  "itowa-ni-maru-fukuro": "form",
   "chuwa-ni-hitotsu-kasane-masu": "arrangement",
   "maru-ni-mitsu-kuchinashi": "arrangement",
   "kuchinashi-bishi": "form",
@@ -537,6 +540,9 @@ const KIND_OF: Record<string, VariantKind> = {
   "maru-ni-hyotan": "arrangement",
   "nozoki-sekichiku": "arrangement",
   "itowa-ni-mitsu-wari-rindo": "arrangement",
+  "itowa-ni-mitsu-momiji": "arrangement",
+  "maru-ni-mitsu-sasa": "arrangement",
+  "mitsu-suehiro": "arrangement",
   "maru-ni-maribasami": "form",
   "maru-ni-chigai-chigiri": "arrangement",
   "sakai-katabami": "house",
@@ -620,6 +626,7 @@ const TWIN_OF: Record<string, string> = {
   "maru-ni-mitsu-rinpo": "mitsu-rinpo",
   "maru-ni-inazumabishi": "inazumabishi",
   "maru-ni-sumitate-inazuma": "sumitate-inazuma",
+  "maru-ni-tachi-aoi": "tachi-aoi",
   "maru-ni-kuyo": "kuyo", "maru-ni-yamazakura": "yamazakura", "maru-ni-fundo": "fundo", "maru-ni-roku-mon-sen": "roku-mon-sen", "maru-ni-hinomaru-ogi": "hinomaru-ogi", "maru-ni-yae-kikyo": "yae-kikyo", "maru-ni-tsuru-gashiwa": "tsuru-gashiwa", "maru-ni-shiho-hanabishi": "shiho-hanabishi", "maru-ni-hira-yotsume": "hira-yotsume", "maru-ni-edo-nadeshiko": "edo-nadeshiko", "maru-ni-kara-mokko": "kara-mokko", "maru-ni-nadeshiko": "nadeshiko", "maru-ni-matsukawa-bishi": "matsukawa-bishi", "itowa-ni-mutsu-karahana": "mutsu-karahana", "itowa-ni-tsuta": "tsuta", "itowa-ni-itsutsu-tsuchi": "itsutsu-tsuchi", "hosowa-ni-yotsu-inazuma": "yotsu-inazuma", "maru-ni-itsutsu-choji": "itsutsu-choji", "maru-ni-mitsu-goma": "mitsu-goma", "maru-ni-mitsume": "mitsume", "maru-ni-hitotsu-cha-no-mi": "hitotsu-cha-no-mi", "maru-ni-chigai-gashiwa": "chigai-gashiwa", "maru-ni-ken-mokko": "ken-mokko", "maru-ni-genji-guruma": "genji-guruma", "maru-ni-yatsu-yaguruma": "yatsu-yaguruma", "maru-ni-hanabishi": "hanabishi", "maru-ni-agari-fuji": "agari-fuji", "maru-ni-chigai-kama": "chigai-kama", "maru-ni-daki-omodaka": "daki-omodaka", "maru-ni-sakura": "sakura", "maru-ni-sasa-rindo": "sasa-rindo", "maru-ni-ken-umebachi": "ken-umebachi", "maru-ni-daki-gashiwa": "daki-gashiwa", "maru-ni-sagari-fuji": "sagari-fuji", "chuwa-ni-karahana": "karahana", "maru-ni-kikyo": "kikyo", "maru-ni-mokko": "mokko", "iori-mokko": "mokko", "maru-ni-hidari-manji": "hidari-manji", "maru-ni-gosan-no-kiri": "gosan-no-kiri", "maru-ni-goshichi-no-kiri": "goshichi-no-kiri", "maru-ni-gosan-oni-kiri": "gosan-oni-kiri", "maru-ni-gohonbone-ogi": "gohonbone-ogi", "maru-ni-ume-bachi": "ume-bachi", "maru-ni-wari-bishi": "wari-bishi", "maru-ni-mitsu-uroko": "mitsu-uroko", "kikko-ni-hanabishi": "hanabishi", "maru-ni-tsuta": "tsuta", "maru-ni-daki-myoga": "daki-myoga", "maru-ni-yotsume": "yoko-yotsume", "maru-ni-uchiwa": "uchiwa", "maru-ni-karigane": "karigane", "maru-ni-agehacho": "agehacho", "maru-ni-katabami": "katabami", "kikko-ni-katabami": "katabami", "maru-ni-mitsu-icho": "mitsu-icho", "maru-ni-mitsu-gashiwa": "mitsu-gashiwa", "kikko-ni-mitsu-gashiwa": "mitsu-gashiwa", "hosowa-ni-imo-kashiwa": "imo-kashiwa", "maru-ni-mitsu-chigiri": "mitsu-chigiri", "maru-ni-nashi-no-kiriguchi": "nashi-no-kiriguchi", "maru-ni-tachibana": "tachibana", "maru-ni-suhama": "suhama", "maru-ni-sekichiku": "sekichiku", "maru-ni-ryugo": "ryugo", "itowa-ni-hitotsu-cha-no-mi": "hitotsu-cha-no-mi", "maru-ni-chochin": "chochin", "hosowa-ni-musubi-yotsume": "musubi-yotsume", "maru-ni-musubi-karigane": "musubi-karigane", "maru-ni-toki-kikyo": "toki-kikyo", "maru-ni-migi-manji": "migi-manji", "maru-ni-mitsu-kohone": "mitsu-kohone" };
 
 /** A place among the crests of one kind and one count where the parts would put it elsewhere: the rings by their weight, the stacked lozenges plain first. */

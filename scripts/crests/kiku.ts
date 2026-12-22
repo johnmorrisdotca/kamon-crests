@@ -13,6 +13,9 @@ import { kikuNoMaruBuild } from "./drawn/kiku-no-maru.ts";
 import { kikuEdaMaruBuild } from "./drawn/kiku-eda-maru.ts";
 import { mitsubaGikuBuild } from "./drawn/mitsuba-giku.ts";
 import { hashikiGikuBuild } from "./drawn/hashiki-giku.ts";
+import { fusenRyoGikuBuild } from "./drawn/fusen-ryo-giku.ts";
+import { hatsukiKikuBishiBuild } from "./drawn/hatsuki-kiku-bishi.ts";
+import { ranGikuBuild } from "./traced/ran-giku.ts";
 
 export const kikuSui = defineCrest({
   id: "kiku-sui",
@@ -624,4 +627,58 @@ export const hashikiGiku = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 39, place: { en: "right page, third row, second column from the right: 葉しききく", ja: "右頁、三段目、右から二列目「葉しききく」" }, read: "2026-11-27", measured: true },
   placementBuild: { module: new URL("./drawn/hashiki-giku.ts", import.meta.url), export: "hashikiGikuBuild" },
   build: hashikiGikuBuild,
+});
+
+export const fusenRyoGiku = defineCrest({
+  id: "fusen-ryo-giku",
+  name: { en: "Chrysanthemum with a floating figured border", ja: "浮線綾菊" },
+  reading: "ふせんりょうぎく",
+  romaji: "fusen ryō giku",
+  frame: "none",
+  motifs: [{ motif: "chrysanthemum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["ふせんりやう菊"],
+  construction: {
+    en: "A twelve-petalled chrysanthemum stands in the middle of a thin circle. Four half chrysanthemums open inward from the circle, of seven petals at the top and bottom and six at the left and right, with their outermost petals lying along the circle. A three-lobed leaf with white veins points to the circle between each pair.",
+    ja: "細い円の中央に、花びら十二枚の菊を置きます。円から内へ向けて半分の菊を四つ開きます。上と下は花びら七枚、左と右は六枚で、いちばん外の花びらは円に沿わせます。そのあいだに、白い葉脈のある三つに分かれた葉を一枚ずつ、円へ向けて置きます。",
+  },
+  measured: "Frame 39: the circle is a thin line, 2.4 wide, 0.025 of the radius. The middle flower has twelve petals that reach 0.40 of the radius, round a small centre with a dot. Each fan opens from a hub of radius 10 centred on the circle, as read on the top and right fans of frame 39; the bottom and left fans are those two turned half way round. The top and bottom fans have seven petals: a middle petal in a wedge of 42 degrees that reaches 38 from the hub's centre, a petal to either side leaning 32.5 degrees in a wedge of 23 that reaches 43.5, one leaning 50.5 in a wedge of 13 that reaches 55, and a rim petal from 57 degrees whose outer edge is the circle and whose round end reaches 69, where the print's reaches about 71, so that neighbouring fans stand clear of each other and of the leaf tip between them. The left and right fans have six petals, three to either side of a white seam on the level axis: petals leaning 15 and 45 degrees in wedges of 30 that reach 33 and 45, and a rim petal from 60 degrees along the circle that reaches 63, as the print's does. Each of the four leaves has a pointed middle lobe that reaches 0.90 of the radius and a round lobe to either side; in the print the middle lobe is 6 to 13 wide at the same height and the veins differ from leaf to leaf, so one mean leaf, exactly symmetric, is turned to the four places. Every printed line is a white line 1.6 wide between solid fills.",
+  source: { ...SHINSEN_MONCHO, frame: 39, place: { en: "left page, fourth row, first column from the right: ふせんりやう菊", ja: "左頁、四段目、右から一列目「ふせんりやう菊」" }, read: "2026-12-22", measured: true },
+  build: fusenRyoGikuBuild,
+});
+
+export const hatsukiKikuBishi = defineCrest({
+  id: "hatsuki-kiku-bishi",
+  name: { en: "Chrysanthemum lozenge with leaves", ja: "葉付き菊菱" },
+  reading: "はつききくびし",
+  romaji: "hatsuki kiku bishi",
+  frame: "none",
+  motifs: [{ motif: "chrysanthemum", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["菊びし", "菊菱"],
+  construction: {
+    en: "A lozenge is outlined by a thin line. Half a chrysanthemum fans up from the lower corner: seven petals parted by white lines ruled from the corner, with rounded tops, round a small heart. Three leaves with white veins lie above it: a long one along the upper left side, a broad one in the middle with its tip under the long one, and a small one in the right corner. The paper between the leaves and above the petals is left white.",
+    ja: "細い線の菱の中に、下の角から菊の花の半分を扇のように開きます。花びらは七枚で、角から引いた白い直線で分け、先を弧で丸くし、角に小さな丸い中心を置きます。その上に、白い葉脈のある葉を三枚置きます。左上の辺に沿う長い葉、その下に先を入れた中央の広い葉、右の角の小さな葉です。葉と葉のあいだと花びらの上の紙は、白いまま残します。",
+  },
+  measured: "Frame 40: the lozenge is 1.22 times as wide as it is high (97.4 from the centre to a side corner and 79.5 to the top corner in the units read; the side corners are set on the layout circle, and the top and bottom corners where the upright axis crosses a circle 0.816 of its size). Its outline is a line 2 wide; every other printed line is a white line 1.6 wide where it parts two fills, and the edge of the fill where it faces paper. The flower's lines leave the lower corner at 28 and 42.5 degrees from the upright, and the two beside the middle petal meet 27.5 above the corner, with one line down from there to the heart. The print's lines stand 1 to 3 further left than their mirror images, and ours are the mean, exactly mirrored. The heart is a circle of 12 about a point 8.5 above the corner. Each petal's top is an arc through its lines' ends and a point read between them, the two sides made equal. The three leaves are freehand and are not repeats, so each edge and vein is an arc of a whole-number radius, or a ruled line, through three points read from the cell. The middle leaf's right end is closed with a ruled line where the print's edge stops short, and its upper left lies under the long leaf with a white line between them.",
+  source: { ...SHINSEN_MONCHO, frame: 40, place: { en: "right page, second row, first column from the right: 菊びし", ja: "右頁、二段目、右から一列目「菊びし」" }, read: "2026-12-22", measured: true },
+  build: hatsukiKikuBishiBuild,
+});
+
+export const ranGiku = defineCrest({
+  id: "ran-giku",
+  name: { en: "Orchid chrysanthemum", ja: "蘭菊" },
+  reading: "らんぎく",
+  romaji: "ran giku",
+  frame: "none",
+  motifs: [{ motif: "chrysanthemum", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["らんきく"],
+  construction: {
+    en: "Long, narrow petals twist and curl out on every side of an oval heart, lying over and under one another as in the book. Every printed line is left white in solid ink.",
+    ja: "花のだ円形の芯から、細長い花びらが、ねじれたり巻いたりしながら四方へ広がります。花びらは紋帳のとおりに重なり合います。紋帳の線はすべて、墨の中の白い線として残します。",
+  },
+  measured: "The らんきく of the 1892 crest book (frame 39, left page, fourth row, fourth column from the right), vectorised from the book. Each part of paper between the printed lines is one ink shape, grown half a pixel all round, so the book's lines stay as the white lines, about 2 units wide. The smallest circle round the ink, 150 pixels in radius, is the layout circle 96: 0.64 units to a pixel. Closed by hand: the lowest petal's outline, which the print leaves open for about 7 pixels at its left end, is joined to the petal above it with one short line. Two parts of paper smaller than 25 square pixels, beside the heart, are left out as specks. The gaps between petals that are open to the paper outside stay white. Nothing is made symmetric: the flower is freehand and has no repeat.",
+  source: { ...SHINSEN_MONCHO, frame: 39, place: { en: "left page, fourth row, fourth column from the right: らんきく", ja: "左頁、四段目、右から四列目「らんきく」" }, read: "2026-12-22", vectorised: true },
+  build: ranGikuBuild,
 });

@@ -52,9 +52,12 @@ The code of this package is under the MIT licence (see [LICENSE](LICENSE)). So i
 A family crest is a design centuries old. No one owns the design, and a design is not a drawing: each maker draws it afresh from
 its rules, and each drawing is its maker's. The geometric crests in this package are drawn from their construction. The organic
 crests in the table below were vectorised from a crest book whose protection has expired. Outlines were cleaned of print noise
-and ink spread. Symmetric parts were mirrored or turned exactly. No scan, crop or picture of the book is in the package or the repository: only the paths drawn from it, and this citation. Nothing is taken
-from a modern crest book, a piece of software, a font or a clip-art set (whose drawings are their own), no share-alike source is used,
-and no raster is embedded. The shapes of the crests are described in `docs/provenance.md`.
+and ink spread. Symmetric parts were mirrored or turned exactly. No scan, crop or picture of the book is in the package or the repository: only the paths drawn from it, and this citation. The few crests
+listed under "Crests measured from present-day pictures" below are the exception: their drawings still carry proportions read, as numbers,
+from present-day pictures, some of them share-alike, and one of them, 千鳥, re-strikes a construction from a modern manual. No picture,
+scan or outline from any of those sources is in the package, but those numbers stay in those drawings for as long as they ship. Nothing
+else is taken from a modern crest book, a piece of software, a font or a clip-art set (whose drawings are their own) or from a
+share-alike source. No raster is embedded. The shapes of the crests are described in `docs/provenance.md`.
 
 ### The period book
 
@@ -69,6 +72,10 @@ and no raster is embedded. The shapes of the crests are described in `docs/prove
 - 竜三つ剣に一の字 (`ryo-mitsu-ken-ni-ichi-no-ji`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, first row, second column from the right (りやう三ッけんニ一の字). Read 2026-12-09. / 2026年12月9日に14コマ右頁一段目右から二列目を確認しました。
 - りょうの木瓜 (`ryo-no-mokko`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, third row, first column from the right (りやうの瓜). Read 2026-12-09, and again on 2026-12-21 when it was redrawn. / 2026年12月9日に14コマ右頁三段目右から一列目を確認し、描き直した2026年12月21日にもう一度確認しました。
 - 雨雲 (`ama-gumo`) was vectorised from [frame 27](https://dl.ndl.go.jp/pid/780550/1/27), right page, second row, the leftmost column (雨くも). Read 2026-12-21. / 2026年12月21日に27コマ右頁二段目の左はしを確認しました。
+- 蘭菊 (`ran-giku`) was vectorised from [frame 39](https://dl.ndl.go.jp/pid/780550/1/39), left page, fourth row, fourth column from the right (らんきく). Read 2026-12-22. / 2026年12月22日に39コマ左頁四段目右から四列目を確認しました。
+- 裏唐牡丹菱 (`ura-kara-botan-bishi`) was vectorised from [frame 9](https://dl.ndl.go.jp/pid/780550/1/9), left page, fourth row, first column from the right (うら唐牡丹びし); its right half is the left half mirrored. Read 2026-12-22. / 2026年12月22日に9コマ左頁四段目右から一列目を確認しました。右半分は左半分を写した形です。
+- 違い大根 (`chigai-daikon`) was vectorised from [frame 20](https://dl.ndl.go.jp/pid/780550/1/20), left page, second row, fourth column from the right (ちがひ大根). Read 2026-12-22. / 2026年12月22日に20コマ左頁二段目右から四列目を確認しました。
+- 石持ち宝珠 (`kokumochi-hoju`) was vectorised from [frame 21](https://dl.ndl.go.jp/pid/780550/1/21), left page, second row, second column from the right (石持ニほたま). Read 2026-12-22. / 2026年12月22日に21コマ左頁二段目右から二列目を確認しました。
 
 伊呂波分新撰紋帳 (*Iroha-wake shinsen monchō*), edited by 井上勝五郎 (Inoue Katsugorō), published by 薫志堂 (Kunshidō), Tokyo, 1892
 (明治25年). National Diet Library Digital Collections, [info:ndljp/pid/780550](https://dl.ndl.go.jp/pid/780550), call number 特59-56,
@@ -80,6 +87,8 @@ at a time, and through the same scan's public-domain copy on Wikimedia Commons (
 | --- | --- | --- |
 | `chuwa-ni-hitotsu-ikari` | 7 | right page, third row, fourth column from the right: 中ワニ一ッいかり |
 | `gion-mamori-bishi` | 31 | left page, first row, fourth column from the right: きおん守ひし |
+| `mitsu-hana-mamori` | 31 | left page, fourth row, third column from the right: 三ッ花まもり |
+| `tate-mamori` | 32 | right page, first row, first column from the right: たてまもり |
 | `maru-ni-mitsu-rinpo-kuzushi` | 13 | left page, first row, second column from the right: 丸ニ三ッりんぼう崩 |
 | `rinpo-bishi` | 13 | left page, third row, second column from the right: りんぼうひし |
 | `kagi-bishi` | 17 | right page, first row, fourth column from the right: かぎびし |
@@ -117,6 +126,8 @@ at a time, and through the same scan's public-domain copy on Wikimedia Commons (
 | `teasobi-uchiwa` | 26 | right page, second row, third column from the right: 手あそびうちは |
 | `hosowa-ni-futatsu-fukuro` | 32 | left page, first row, second column from the right: 細ワニ二ッ袋 |
 | `itowa-ni-kaku-fukuro` | 32 | left page, third row, second column from the right: 糸ワニ角袋 |
+| `itowa-ni-maru-fukuro` | 32 | left page, second row, second column from the right: 糸ワニ丸ふくろ |
+| `mitsu-fukuro` | 32 | left page, third row, first column from the right: 三ッふくろ |
 | `mitsu-tachi-tessen` | 34 | left page, first row, fourth column from the right: 三ッたちてつせん |
 | `itowa-ni-tsuchi` | 23 | right page, second row, first column from the right: 糸ワニつち |
 | `yuiwata` | 42 | right page, third row, first column from the right: ゆひワた |
@@ -252,17 +263,17 @@ Every other crest is a compass-and-ruler construction too, checked against the s
 the tomoe, the hawk feather shared by the upright feathers, the pair in the melon and the pair in the solid disc (`scripts/crests/drawn/takanoha.ts`), and
 the three ginkgo leaves (`mitsu-icho`, `maru-ni-mitsu-icho`) are compass-and-ruler constructions written for
 this package: every edge is an arc of a circle of the layout or a ruled line (`scripts/construct/compass.ts`, `scripts/crests/drawn/`).
-Their proportions (how large a head, a lobe or a bar is, and where it stands) were measured from pictures of the crests; no outline or
+The tomoe and the hawk feathers were redrawn from their cells in the 1892 book (frames 11 and 21), as their entries below say, and their
+proportions do not come from pictures. The hollyhock's proportions (how large a lobe is, and where it stands) were measured, as numbers
+only, from pictures of the crests, and it is listed under "Crests measured from present-day pictures" below; no outline or
 pixel of any picture was traced or copied. The ginkgo was checked against the 1892 book as well (frame 5, left page, 三ついてふ), and its proportions were measured
 from that page. The hollyhock leaf's veins were measured from frame 37 (right page, first row, first column from the right: 三ツあふひ, which the book draws
 with its leaves' tips outwards) and checked against the single leaf of frame 36 (left page, second row, third column from the right: 一ツつるあふひ). The one-comma tomoe (`hidari-hitotsu-tomoe`, `migi-hitotsu-tomoe`) was measured from frame 11 (right page, second
-row, fourth column: 左り一ツ巴), and the Oda quince (`oda-mokko`) from frame 28 (right page, second row, second column, and fourth
-row, third column). The ivy leaf (`tsuta`) was measured from frame 22 (right page, fourth row, fourth column: つた), the embracing ginger (`daki-myoga`) from frame 42 (right page, fourth row, third column: だきめうが). The flower lozenge (`hanabishi`) was measured from frame 8 (left page, first row, first column: 花びし). The standing hollyhock (`tachi-aoi`, and `maru-ni-tachi-aoi` in its ring) was measured from frame 36 (left page, third row, third column: 立あふひ). The Gion amulet (`gion-mamori`) was measured from frame 31 (left page, third row, third column: ぎおんまもり). The wood sorrel (`katabami`, `kikko-ni-katabami`) was measured from frame 15 (left
+row, fourth column: 左り一ツ巴), and the Oda quince (`oda-mokko`) from frame 28 (right page, second row, third column from the right, and fourth
+row, second column from the right). The white ring round the Oda quince's centre disc has no line in those cells: its width was set in the drawing and is unresolved until the drawing is reviewed. The ivy leaf (`tsuta`) was measured from frame 22 (right page, fourth row, fourth column: つた), the embracing ginger (`daki-myoga`) from frame 42 (right page, fourth row, third column: だきめうが). The flower lozenge (`hanabishi`) was measured from frame 8 (left page, first row, first column: 花びし). The standing hollyhock (`tachi-aoi`, and `maru-ni-tachi-aoi` in its ring) was measured from frame 36 (left page, third row, third column: 立あふひ). The Gion amulet (`gion-mamori`) was measured from frame 31 (left page, third row, third column: ぎおんまもり). The wood sorrel (`katabami`, `kikko-ni-katabami`) was measured from frame 15 (left
 page, fourth row, third column from the right: 片ばミ), and the round fan (`uchiwa`, `maru-ni-uchiwa`) from frame 26 (right page, fourth row,
-third column: 丸にうちは). The swallowtail (`agehacho`) was checked against frame 34 (right page,
-second row, third column from the right: 上羽てふ), and the Ogura butterfly (`ogura-cho`) was measured from the cell next to it (second column from the right: おぐらてふ). The nine bamboo-grass leaves (`kumai-zasa`) were measured from frame 37 (left page, fourth row, first column: 丸に九枚笹, without its ring), and the single pine (`hitotsu-matsu`) from frame 30 (left page, second row, second column from the right: 一ツまつ). The scale weight (`fundo`) was measured from frame 32 (left page, fourth row, fourth column: ふんどう). The tortoise-shell crests with the flower lozenge (`kikko-ni-hanabishi`, `mitsumori-kikko-ni-hanabishi`, `maru-ni-mitsumori-kikko-ni-hanabishi`) were measured from frame 41 (right page, second row, second column counted from the right: 亀甲; first row, second column counted from the right: 三ッきっこう). Their thick bands and the ring were also read, as numbers only, from the Wikimedia Commons pictures Japanese Crest mitumori Kikkou ni Hanabishi (CC BY-SA 3.0) and Japanese Crest Maru ni mitumori Kikkou ni Hanabishi (CC BY-SA 4.0); nothing of them is in the package. The ringed variants were measured from the cells that name them: 丸に九枚笹 (`maru-ni-kumai-zasa`) from frame 37 (left page, fourth row, fourth column counted from the right, the leftmost), 丸に蔦 (`maru-ni-tsuta`) from frame 22 (left page, fourth row, first column counted from the right), the ringed 抱き茗荷 (`maru-ni-daki-myoga`) from frame 42 (right page, fourth row, third column counted from the right: だきめうが), 丸に麻の葉 (`maru-ni-asa-no-ha`) from frame 35 (right page, third row, first column counted from the right), 丸に二ツともゑ (`maru-ni-hidari-futatsu-tomoe`) from frame 11 (right page, fourth row, first column counted from the right). Their sizes in the ring were also read, as numbers only, from the Wikimedia Commons pictures Maru ni Kumai Zasa inverted (public domain), Japanese crest Maru ni Tuta and Maru ni Daki Myouga (CC BY-SA); nothing of them is in the package. The weights of the rings are measured from fifteen ringed crests, as `docs/provenance.md` says under "Rings". The single clove (`hitotsu-choji`) was measured from frame 12 (right page, first row, first column: 丸に一ッ丁子, without its ring). The paper-mulberry leaf (`kaji-no-ha`) was measured from frame 17 (left page, second row, second column: 梶の葉). The puffed sparrow (`fukura-suzume`) was measured from frame 45 (left page, first row, second column: ふくらすゞめ) The crossed battle axes (`chigai-masakari`) were measured from frame 30 (right page, third row, fourth column counted from the right: ちがひまさかり). The Yongle coin (`eiraku-sen`) was measured, and its four characters outlined, from frame 45 (right page, second row, second column counted from the right: 永楽銭). The cube of lightning spirals (`mitsu-inazuma`) was measured from frame 6 (left page, third row, third column counted from the right: 三ッいなづま). The four lightning spirals (`yotsu-inazuma`) were measured from frame 6 (left page, first row, fourth column counted from the right, the leftmost: 四ッいなづま). The crossed battle axes in a ring (`maru-ni-chigai-masakari`) were measured from frame 30 (right page, fourth row, the cell at the page's left edge: 丸にちがひまさかり). The embracing waves in a circle (`maru-ni-daki-nami`) were vectorised from frame 23 (left page, third row, second column counted from the right: 丸に抱き波). The rain clouds (`ama-gumo`) were vectorised from frame 27 (right page, second row, the leftmost column: 雨くも). The three crossed helmet horns (`mitsu-chigai-kuwagata`) were measured from frame 28 (right page, second row, the rightmost column: 三ッ違ひくはがた). The eight-arrow wheel (`yatsu-yaguruma`) was measured from frame 29 (left page, fourth row, second column counted from the right: 八ッ矢車). The embracing hawk feathers (`daki-takanoha`) were measured from frame 21 (right page, fourth row, third column counted from the right: だき鷹).
 third column: 丸にうちは). The swallowtail (`agehacho`) was measured from frame 34 (right page,
-second row, third column from the right: 上羽てふ), and the Ogura butterfly (`ogura-cho`) from the cell next to it (second column from the right: おぐらてふ). The nine bamboo-grass leaves (`kumai-zasa`) were measured from frame 37 (left page, fourth row, first column: 丸に九枚笹, without its ring), and the single pine (`hitotsu-matsu`) from frame 30 (left page, second row, second column from the right: 一ツまつ). The scale weight (`fundo`) was measured from frame 32 (left page, fourth row, fourth column: ふんどう). The tortoise-shell crests with the flower lozenge (`kikko-ni-hanabishi`, `mitsumori-kikko-ni-hanabishi`, `maru-ni-mitsumori-kikko-ni-hanabishi`) were measured from frame 41 (right page, second row, second column counted from the right: 亀甲; first row, second column counted from the right: 三ッきっこう). Their thick bands and the ring were also read, as numbers only, from the Wikimedia Commons pictures Japanese Crest mitumori Kikkou ni Hanabishi (CC BY-SA 3.0) and Japanese Crest Maru ni mitumori Kikkou ni Hanabishi (CC BY-SA 4.0); nothing of them is in the package. The ringed variants were measured from the cells that name them: 丸に九枚笹 (`maru-ni-kumai-zasa`) from frame 37 (left page, fourth row, fourth column counted from the right, the leftmost), 丸に蔦 (`maru-ni-tsuta`) from frame 22 (left page, fourth row, first column counted from the right), the ringed 抱き茗荷 (`maru-ni-daki-myoga`) from frame 42 (right page, fourth row, third column counted from the right: だきめうが), 丸に麻の葉 (`maru-ni-asa-no-ha`) from frame 35 (right page, third row, first column counted from the right), 丸に二ツともゑ (`maru-ni-hidari-futatsu-tomoe`) from frame 11 (right page, fourth row, first column counted from the right), and 丸に一本鷹 and 丸に二本鷹 (`maru-ni-hitotsu-takanoha`, `maru-ni-narabi-takanoha`) from frame 21 (right page, second row, second and first columns counted from the right). Their sizes in the ring were also read, as numbers only, from the Wikimedia Commons pictures Maru ni Kumai Zasa inverted (public domain), Japanese crest Maru ni Tuta, Maru ni Daki Myouga and Japanese crest Maru ni Narabi Takanoha (CC BY-SA); nothing of them is in the package. The weights of the rings are measured from fifteen ringed crests, as `docs/provenance.md` says under "Rings". The single clove (`hitotsu-choji`) was measured from frame 12 (right page, first row, first column: 丸に一ッ丁子, without its ring). The paper-mulberry leaf (`kaji-no-ha`) was measured from frame 17 (left page, second row, second column: 梶の葉). The puffed sparrow (`fukura-suzume`) was measured from frame 45 (left page, first row, second column: ふくらすゞめ) The crossed battle axes (`chigai-masakari`) were measured from frame 30 (right page, third row, fourth column counted from the right: ちがひまさかり). The Yongle coin (`eiraku-sen`) was measured, and its four characters outlined, from frame 45 (right page, second row, second column counted from the right: 永楽銭). The cube of lightning spirals (`mitsu-inazuma`) was measured from frame 6 (left page, third row, third column counted from the right: 三ッいなづま). The four lightning spirals (`yotsu-inazuma`) were measured from frame 6 (left page, first row, fourth column counted from the right, the leftmost: 四ッいなづま). The crossed battle axes in a ring (`maru-ni-chigai-masakari`) were measured from frame 30 (right page, fourth row, the cell at the page's left edge: 丸にちがひまさかり). The embracing waves in a circle (`maru-ni-daki-nami`) were vectorised from frame 23 (left page, third row, second column counted from the right: 丸に抱き波). The rain clouds (`ama-gumo`) were vectorised from frame 27 (right page, second row, the leftmost column: 雨くも). The three crossed helmet horns (`mitsu-chigai-kuwagata`) were measured from frame 28 (right page, second row, the rightmost column: 三ッ違ひくはがた). The eight-arrow wheel (`yatsu-yaguruma`) was measured from frame 29 (left page, fourth row, second column counted from the right: 八ッ矢車). The embracing hawk feathers (`daki-takanoha`) were measured from frame 21 (right page, fourth row, third column counted from the right: だき鷹).
+second row, third column from the right: 上羽てふ), and the Ogura butterfly (`ogura-cho`) from the cell next to it (second column from the right: おぐらてふ). The nine bamboo-grass leaves (`kumai-zasa`) were measured from frame 37 (left page, fourth row, first column: 丸に九枚笹, without its ring), and the single pine (`hitotsu-matsu`) from frame 30 (left page, second row, second column from the right: 一ツまつ). The scale weight (`fundo`) was measured from frame 32 (left page, fourth row, fourth column: ふんどう). 亀甲に花菱 (`kikko-ni-hanabishi`) and 三つ盛り亀甲に花菱 (`mitsumori-kikko-ni-hanabishi`) were measured from frame 41 (right page, second row, second column counted from the right: 亀甲; first row, second column counted from the right: 三ッきっこう) and redrawn from those cells on 2026-12-22: their bands, their white lines and their round flowers of four petals come from the cells, and no number in them comes from a picture. The three-shell crest uses both cells: its small flowers take the shape of their lobes from the 亀甲 cell, where the flower is large enough to measure. Four variants with no cell of their own use those redrawn shells, as their notes say: 丸に亀甲に花菱 (`maru-ni-kikko-ni-hanabishi`), 三つ盛り亀甲 (`mitsumori-kikko`), 糸輪に三つ盛り亀甲に花菱 (`itowa-ni-mitsumori-kikko-ni-hanabishi`) and 亀甲に三つ柏 (`kikko-ni-mitsu-gashiwa`). The ringed 丸に三つ盛り亀甲に花菱 (`maru-ni-mitsumori-kikko-ni-hanabishi`) keeps its earlier drawing, which still uses the old picture-derived bands: its three shells follow the same 三ッきっこう cell, but their bands (35, 25, 23 and 21) were read, as numbers only, from the Wikimedia Commons pictures Japanese Crest mitumori Kikkou ni Hanabishi (CC BY-SA 3.0) and Japanese Crest Maru ni mitumori Kikkou ni Hanabishi (CC BY-SA 4.0), and are not the bands measured from the book for the crests above. No picture or outline of them is in the package; those numbers are in this one drawing while it ships. Its ring is now the package's medium ring. The crest is listed under "Crests measured from present-day pictures" below. The ringed variants are cited to the cells that name them: 丸に九枚笹 (`maru-ni-kumai-zasa`) from frame 37 (left page, fourth row, fourth column counted from the right, the leftmost), 丸に蔦 (`maru-ni-tsuta`) from frame 22 (left page, fourth row, first column counted from the right), the ringed 抱き茗荷 (`maru-ni-daki-myoga`) from frame 42 (right page, fourth row, third column counted from the right: だきめうが), 丸に麻の葉 (`maru-ni-asa-no-ha`) from frame 35 (right page, third row, first column counted from the right), 丸に二ツともゑ (`maru-ni-hidari-futatsu-tomoe`) from frame 11 (right page, fourth row, first column counted from the right), and 丸に一本鷹 and 丸に二本鷹 (`maru-ni-hitotsu-takanoha`, `maru-ni-narabi-takanoha`) from frame 21 (right page, second row, second and first columns counted from the right). Each of these is set in the package's medium ring with its farthest point at the ring's white. That ring (0.087 of the diameter) and that white (0.018) are the package's rule (construction rule 6): they are not measured from these cells, and not from pictures of these crests. For two of them the motif comes from another cell than the one cited here: the leaf of 丸に蔦 is `tsuta`'s, measured from the plain ivy cell of frame 22 (right page, fourth row, fourth column from the right: つた), with the ringed cell compared only, and the plant of the ringed 抱き茗荷 is `daki-myoga`'s, from the frame 42 cell, which has no ring; the book has no ringed cell for it, and its ring and its size in the ring are the same standard ones. The leaves of 丸に九枚笹 are from its own ringed cell, which also prints a third circle inside its ring that is not drawn here. The notes of 丸に九枚笹 and 丸に蔦 say how their cells differ from the package's ring. The weights of the rings are measured from fifteen ringed crests, as `docs/provenance.md` says under "Rings". The single clove (`hitotsu-choji`) was measured from frame 12 (right page, first row, first column: 丸に一ッ丁子, without its ring). The paper-mulberry leaf (`kaji-no-ha`) was measured from frame 17 (left page, second row, second column: 梶の葉). The puffed sparrow (`fukura-suzume`) was measured from frame 45 (left page, first row, second column: ふくらすゞめ) The crossed battle axes (`chigai-masakari`) were measured from frame 30 (right page, third row, fourth column counted from the right: ちがひまさかり). The Yongle coin (`eiraku-sen`) was measured, and its four characters outlined, from frame 45 (right page, second row, second column counted from the right: 永楽銭). The cube of lightning spirals (`mitsu-inazuma`) was measured from frame 6 (left page, third row, third column counted from the right: 三ッいなづま). The four lightning spirals (`yotsu-inazuma`) were measured from frame 6 (left page, first row, fourth column counted from the right, the leftmost: 四ッいなづま). The crossed battle axes in a ring (`maru-ni-chigai-masakari`) were measured from frame 30 (right page, fourth row, the cell at the page's left edge: 丸にちがひまさかり). The embracing waves in a circle (`maru-ni-daki-nami`) were vectorised from frame 23 (left page, third row, second column counted from the right: 丸に抱き波). The rain clouds (`ama-gumo`) were vectorised from frame 27 (right page, second row, the leftmost column: 雨くも). The three crossed helmet horns (`mitsu-chigai-kuwagata`) were measured from frame 28 (right page, second row, the rightmost column: 三ッ違ひくはがた). The eight-arrow wheel (`yatsu-yaguruma`) was measured from frame 29 (left page, fourth row, second column counted from the right: 八ッ矢車). The embracing hawk feathers (`daki-takanoha`) were measured from frame 21 (right page, fourth row, third column counted from the right: だき鷹).
 
 太田木瓜 (`ota-mokko`) was measured from [frame 28 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/28) (right page, third row, third column from the right), read on 2026-12-08.
 
@@ -830,6 +841,11 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 抱き南天 (`daki-nanten`) was measured from frame 24 of the 1892 crest book (right page, first row, first column from the right).
 枝丸南天 (`eda-maru-nanten`) was measured from frame 24 of the 1892 crest book (right page, second row, first column from the right).
+亀甲南天 (`kikko-nanten`) was measured from frame 23 of the 1892 crest book (left page, third row, fourth column from the right, 亀甲南天).
+三つ追い南天 (`mitsu-oi-nanten`) was measured from frame 23 of the 1892 crest book (left page, second row, fourth column from the right, 三ッおひ南天).
+三つ割り南天 (`mitsuwari-nanten`) was measured from frame 23 of the 1892 crest book (left page, first row, fourth column from the right, 三ッワリ南天).
+結び南天 (`musubi-nanten`) was measured from frame 23 of the 1892 crest book (left page, fourth row, third column from the right, むすび南天).
+南天菱 (`nanten-bishi`) was measured from frame 23 of the 1892 crest book (left page, third row, third column from the right, 南天びし).
 
 八重裏桜 (`yae-ura-sakura`) was measured from frame 37 of the 1892 crest book (right page, second row, fourth column from the right).
 結び藤 (`musubi-fuji`) was measured from frame 32 of the 1892 crest book (right page, fourth row, fourth column from the right).
@@ -944,7 +960,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 米津笹 (`yonezu-zasa`) was measured from frame 38 of the 1892 crest book (right page, fourth row, second column from the right).
 
-Crests are measured only from the 1892 crest book, cell by cell as listed here. A few earlier crests were measured, as numbers only, from present-day pictures: those with a cell in the book are being redrawn from it, and those without one are kept for now and listed under "Crests measured from present-day pictures" below. No picture, drawing or outline from any of them is included, and no share-alike material is in the package. Each construction is struck afresh from its circles and lines.
+New crests are measured only from the 1892 crest book, cell by cell as listed here. A few earlier crests were measured, as numbers only, from present-day pictures, some of them share-alike, and one (千鳥) follows a modern manual's construction: those with a cell in the book are being redrawn from it, and those without one are kept for now and listed under "Crests measured from present-day pictures" below. No picture, scan or outline from any of those sources is included; the numbers read from them are still in the listed drawings while they ship. Each construction is struck afresh from its circles and lines.
 
 中輪に割り亀甲 (`chuwa-ni-wari-kikko`) was measured from frame 40 of the 1892 crest book (left page, first row, fourth column from the right, 中ワニ割きつかう).
 
@@ -1035,6 +1051,10 @@ Crests are measured only from the 1892 crest book, cell by cell as listed here. 
 
 花州浜 (`hana-suhama`) was measured from [frame 45 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/45) (left page, third row, third column from the right, 花すはま), read on 2026-12-09. 1892年の紋帳45コマ（左頁、三段目、右から三列目）を2026年12月9日に読み、寸法を測りました。
 
+立烏帽子 (`tate-eboshi`) was measured from [frame 42 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/42) (left page, second row, fourth column from the right, 立ゑぼし), read on 2026-12-22. 1892年の紋帳42コマ（左頁、二段目、右から四列目）を2026年12月22日に読み、寸法を測りました。
+
+三つ茶の実 (`mitsu-cha-no-mi`) was measured from [frame 12 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/12) (left page, third row, third column from the right, 三ッ茶のみ), read on 2026-12-22. 1892年の紋帳12コマ（左頁、三段目、右から三列目）を2026年12月22日に読み、寸法を測りました。
+
 ## Names, readings and houses
 
 The Japanese names, their readings and the houses recorded as bearing each crest are historical facts, written here in the package's
@@ -1084,6 +1104,10 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 
 七宝竜胆 (`shippo-rindo`) was measured from frame 13 of the 1892 crest book (right page, fourth row, second column from the right).
 糸輪に三つ割り竜胆 (`itowa-ni-mitsu-wari-rindo`) was measured from frame 13 of the 1892 crest book (right page, first row, second column from the right).
+竜胆 (`rindo`) was measured from [frame 13 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/13) (right page, third row, fourth column from the right, りんだう), read on 2026-12-22. 1892年の紋帳13コマ（右頁、三段目、右から四列目「りんだう」）を2026年12月22日に読み、寸法を測りました。
+三つ竜胆 (`mitsu-rindo`) was measured from [frame 13 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/13) (right page, second row, second column from the right, 三ッりんだう), read on 2026-12-22. 1892年の紋帳13コマ（右頁、二段目、右から二列目「三ッりんだう」）を2026年12月22日に読み、寸法を測りました。
+三つ笹竜胆 (`mitsu-sasa-rindo`) was measured from [frame 13 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/13) (right page, second row, third column from the right, 三ッさゝりんだう), read on 2026-12-22. 1892年の紋帳13コマ（右頁、二段目、右から三列目「三ッさゝりんだう」）を2026年12月22日に読み、寸法を測りました。
+松竹梅竜胆 (`shochikubai-rindo`) was measured from [frame 13 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/13) (right page, third row, third column from the right, 松竹梅りんだう), read on 2026-12-22. 1892年の紋帳13コマ（右頁、三段目、右から三列目「松竹梅りんだう」）を2026年12月22日に読み、寸法を測りました。
 
 五の字輪鼓 (`go-no-ji-ringo`) was measured from frame 13 of the 1892 crest book (left page, second row, fourth column from the right).
 
@@ -1177,6 +1201,11 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 剣三つ葵 (`ken-mitsu-aoi`) was measured from frame 36 of the 1892 crest book (left page, first row, second column from the right, けん三ッあふひ). Its leaf was redrawn from that cell.
 六つ葵車 (`mutsu-aoi-guruma`) was measured from frame 36 of the 1892 crest book (left page, first row, first column from the right, 六ッ葵車). Its leaf was redrawn from that cell.
 松葉葵 (`matsuba-aoi`) was measured from frame 31 of the 1892 crest book (left page, first row, first column from the right, 松葉あふひ).
+二葉振り分け葵 (`futaba-furiwake-aoi`) was measured from frame 36 of the 1892 crest book (left page, fourth row, first column from the right, 二葉ふりわけ葵).
+花付き五つ葵 (`hanatsuki-itsutsu-aoi`) was measured from frame 37 of the 1892 crest book (right page, third row, first column from the right, 花附五ッ葵).
+細輪に花立ち葵 (`hosowa-ni-hana-tachi-aoi`) was measured from frame 36 of the 1892 crest book (left page, third row, second column from the right, 細わに花立葵).
+五つ剣葵 (`itsutsu-ken-aoi`) was measured from frame 36 of the 1892 crest book (left page, second row, first column from the right, 五ッけん葵).
+立ち葵菱 (`tachi-aoi-bishi`) was measured from frame 36 of the 1892 crest book (left page, third row, fourth column from the right, 立あふひびし).
 雪持ち根笹 (`yukimochi-ne-zasa`) was measured from frame 38 of the 1892 crest book (right page, fourth row, first column from the right, ゆきもち根さゝ).
 雪持ち熊笹 (`yukimochi-kuma-zasa`) was measured from frame 38 of the 1892 crest book (right page, first row, first column from the right, ゆきもちくまささ).
 結び笹 (`musubi-sasa`) was measured from frame 37 of the 1892 crest book (left page, fourth row, third column from the right, むすびささ).
@@ -1376,6 +1405,8 @@ The other hawk-feather crests were redrawn from their own cells of the 1892 cres
 五つ中啓扇 (`itsutsu-chukei-ogi`) was measured from frame 35 of the 1892 crest book (right page, fourth row, fourth column from the right, 五ツちうけいあふぎ).
 松葉車 (`matsuba-guruma`) was measured from frame 31 of the 1892 crest book (right page, second row, third column from the right, 松葉くるま).
 一本幣 (`ippon-hei`) was measured from frame 10 of the 1892 crest book (left page, second row, fourth column from the right, 一本幣).
+
+割り掛け一本幣 (`warikake-ippon-hei`) was measured from frame 10 of the 1892 crest book (left page, third row, fourth column from the right, わりかけ一本へい), read on 2026-12-22.
 割り桐 (`wari-giri`) was measured from frame 38 of the 1892 crest book (left page, first row, third column from the right, わりきり).
 
 ## Not copyright: two notes on the crests themselves
@@ -1389,7 +1420,7 @@ These are stated as facts, not as legal advice, and the licence of this package 
 
 ## Crests measured from present-day pictures
 
-The shapes of these crests were measured, as numbers only, from present-day pictures, because the 1892 crest book has no cell for them in the same form. They are kept until the owner decides; no picture, drawing or outline from any of the pictures is included.
+The shapes of these crests were measured, as numbers only, from present-day pictures, because the 1892 crest book has no cell for them in the same form; one of them, 千鳥, follows a construction from a modern manual, as its entry says. Some of the pictures are share-alike. They are kept until the owner decides. No picture, scan or outline from any of those sources is included, but the dimensions read from them are in these drawings for as long as they ship.
 
 - 鳥居 (`torii`)
 - 三つ葉葵 (`mitsuba-aoi`) and 丸に三つ葉葵 (`maru-ni-mitsuba-aoi`): the book's 37 right page, first row, first column faces the other way.
@@ -1399,10 +1430,9 @@ The shapes of these crests were measured, as numbers only, from present-day pict
 - 二つ引両 (`futatsu-hikiryo`), 三つ引両 (`mitsu-hikiryo`), 丸に三つ引両 (`maru-ni-mitsu-hikiryo`) and 丸に竪二つ引両 (`maru-ni-tate-futatsu-hikiryo`)
 - 丸に籠目 (`maru-ni-kagome`)
 - 丸に井筒 (`maru-ni-izutsu`)
-- 千鳥 (`chidori`)
+- 千鳥 (`chidori`): the book has the plover only with waves (frame 23, left page, first row, second column from the right: 浪に千鳥) and no plover alone. Its drawing re-strikes, step by step, the compass construction shown in a modern crest-drawing manual; it is more than numbers read from a picture. It will be rebuilt from a public-domain source when one with a plain plover is found.
 - 丸に九曜 (`maru-ni-kuyo`) and 角九曜 (`kaku-kuyo`): the book's 10 right page, first row, third column is plain, eight round discs about one.
-- 丸に抱き茗荷 (`maru-ni-daki-myoga`): the plant comes from the book's 42 right page, fourth row, third column, but the book has no ringed cell; its ring was measured from a present-day picture.
-- 丸に三つ盛り亀甲に花菱 (`maru-ni-mitsumori-kikko-ni-hanabishi`): the book's 41 right page, first row, second column is the form without a ring, and the book has no ringed cell; its bands and ring were measured from a present-day picture.
+- 丸に三つ盛り亀甲に花菱 (`maru-ni-mitsumori-kikko-ni-hanabishi`): the book's 41 right page, first row, second column is the form without a ring, and the book has no ringed cell. Its drawing still uses the old bands (35, 25, 23 and 21), read as numbers only from the Wikimedia Commons pictures Japanese Crest mitumori Kikkou ni Hanabishi (CC BY-SA 3.0) and Japanese Crest Maru ni mitumori Kikkou ni Hanabishi (CC BY-SA 4.0), not the bands since measured from the book for 三つ盛り亀甲に花菱. Its ring is now the package's medium ring.
 
 ## Third-party development tools
 
@@ -1418,3 +1448,49 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 二羽鵯 (`niwa-hiyodori`) was measured from [frame 44 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/44) (right page, fourth row, fourth column from the right, 二ひきひよとり), read on 2026-12-09. 1892年の紋帳44コマ（右頁、四段目、右から四列目「二ひきひよとり」）を2026年12月9日に読み、寸法を測りました。
 
 止まり鷹 (`tomari-taka`) was measured from [frame 21 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/21) (right page, third row, fourth column from the right, とまりたか), read on 2026-12-09. 1892年の紋帳21コマ（右頁、三段目、右から四列目「とまりたか」）を2026年12月9日に読み、寸法を測りました。
+
+丸に違い柊 (`maru-ni-chigai-hiiragi`) was measured from [frame 44 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/44) (right page, third row, second column from the right, 丸にちがひ柊), read on 2026-11-30. 1892年の紋帳44コマ（右頁、三段目、右から二列目「丸にちがひ柊」）を2026年11月30日に読み、寸法を測りました。
+
+糸輪に三つ紅葉 (`itowa-ni-mitsu-momiji`) was measured from [frame 44 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/44) (left page, second row, fourth column from the right, 糸に三ッもみぢ), read on 2026-12-22. 1892年の紋帳44コマ（左頁、二段目、右から四列目「糸に三ッもみぢ」）を2026年12月22日に読み、寸法を測りました。
+
+浮線桜 (`fusen-zakura`) was measured from [frame 37 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/37) (right page, fourth row, second column from the right, ふせんさくら), read on 2026-12-22. 1892年の紋帳37コマ（右頁、四段目、右から二列目「ふせんさくら」）を2026年12月22日に読み、寸法を測りました。
+
+蕨桜 (`warabi-zakura`) was measured from [frame 15 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/15) (right page, fourth row, second column from the right, ワらびさくら), read on 2026-12-22. 1892年の紋帳15コマ（右頁、四段目、右から二列目「ワらびさくら」）を2026年12月22日に読み、寸法を測りました。
+蝶車 (`cho-guruma`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (left page, third row, second column from the right, てふぐるま), read on 2026-12-22. 1892年の紋帳34コマ（左頁、三段目、右から二列目「てふぐるま」）を2026年12月22日に読み、寸法を測りました。
+
+三つ狂い蝶 (`mitsu-kurui-cho`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (left page, third row, first column from the right, 三ッくるひてふ), read on 2026-12-22. 1892年の紋帳34コマ（左頁、三段目、右から一列目「三ッくるひてふ」）を2026年12月22日に読み、寸法を測りました。
+
+吉田蝶 (`yoshida-cho`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (right page, third row, first column from the right, よし田てふ), read on 2026-12-22. 1892年の紋帳34コマ（右頁、三段目、右から一列目「よし田てふ」）を2026年12月22日に読み、寸法を測りました。
+
+追い掛け二つ亀 (`oikake-futatsu-kame`) was measured from [frame 19 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/19) (left page, second row, first column from the right, おひかけ二ッかめ), read on 2026-12-22. 1892年の紋帳19コマ（左頁、二段目、右から一列目「おひかけ二ッかめ」）を2026年12月22日に読み、寸法を測りました。
+
+丸に葉付き茄子 (`maru-ni-ha-tsuki-nasu`) was measured from [frame 24 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/24) (right page, third row, third column from the right, 丸ニ葉つきなすび), read on 2026-12-22. 1892年の紋帳24コマ（右頁、三段目、右から三列目「丸ニ葉つきなすび」）を2026年12月22日に読み、寸法を測りました。
+
+三つ寄せ蔓茄子 (`mitsu-yose-tsuru-nasu`) was measured from [frame 24 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/24) (right page, fourth row, third column from the right, 三ッよせつるなすび), read on 2026-12-22. 1892年の紋帳24コマ（右頁、四段目、右から三列目「三ッよせつるなすび」）を2026年12月22日に読み、寸法を測りました。
+
+細輪に花蕨 (`hosowa-ni-hana-warabi`) was measured from [frame 15 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/15) (right page, second row, second column from the right, 細ワ花ワらび), read on 2026-12-22. 1892年の紋帳15コマ（右頁、二段目、右から二列目「細ワ花ワらび」）を2026年12月22日に読み、寸法を測りました。
+
+一つ折れ芭蕉の丸 (`hitotsu-ore-basho-no-maru`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, first row, second column from the right, 一ッばせを丸), read on 2026-12-22. 1892年の紋帳8コマ（右頁、一段目、右から二列目「一ッばせを丸」）を2026年12月22日に読み、寸法を測りました。
+抱き竹の丸 (`daki-take-no-maru`) was measured from [frame 37 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/37) (left page, second row, second column from the right, だき竹の丸), read on 2026-12-22. 1892年の紋帳37コマ（左頁、二段目、右から二列目「だき竹の丸」）を2026年12月22日に読み、寸法を測りました。
+
+丸に切竹笹 (`maru-ni-kiri-take-zasa`) was measured from [frame 37 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/37) (left page, first row, second column from the right, 丸に切竹笹), read on 2026-12-22. 1892年の紋帳37コマ（左頁、一段目、右から二列目「丸に切竹笹」）を2026年12月22日に読み、寸法を測りました。
+
+丸に三つ笹 (`maru-ni-mitsu-sasa`) was measured from [frame 37 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/37) (left page, second row, fourth column from the right, 丸に三ッささ), read on 2026-12-22. 1892年の紋帳37コマ（左頁、二段目、右から四列目「丸に三ッささ」）を2026年12月22日に読み、寸法を測りました。
+
+吉田笹 (`yoshida-zasa`) was measured from [frame 38 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/38) (right page, second row, third column from the right, 吉田さゝ), read on 2026-12-22. 1892年の紋帳38コマ（右頁、二段目、右から三列目「吉田さゝ」）を2026年12月22日に読み、寸法を測りました。
+氷雪輪 (`kori-yukiwa`) was measured from [frame 41 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/41) (left page, fourth row, fourth column from the right, こほりゆきワ), read on 2026-12-22. 1892年の紋帳41コマ（左頁、四段目、右から四列目「こほりゆきワ」）を2026年12月22日に読み、寸法を測りました。
+
+丸雪輪 (`maru-yukiwa`) was measured from [frame 41 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/41) (right page, fourth row, fourth column from the right, ゆきワ), read on 2026-12-22. 1892年の紋帳41コマ（右頁、四段目、右から四列目「ゆきワ」）を2026年12月22日に読み、寸法を測りました。
+
+山谷の雪輪 (`yamatani-no-yukiwa`) was measured from [frame 41 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/41) (left page, first row, second column from the right, 山谷のゆきわ), read on 2026-12-22. 1892年の紋帳41コマ（左頁、一段目、右から二列目「山谷のゆきわ」）を2026年12月22日に読み、寸法を測りました。
+
+織り四つ山形 (`yotsu-yamagata-ori`) was measured from [frame 28 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/28) (left page, fourth row, second column from the right, 四ッ山がた), read on 2026-12-22. 1892年の紋帳28コマ（左頁、四段目、右から二列目「四ッ山がた」）を2026年12月22日に読み、寸法を測りました。
+
+丸に一つ鱗 (`maru-ni-hitotsu-uroko`) was measured from [frame 25 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/25) (left page, first row, third column from the right, 丸ニ一ッうろこ), read on 2026-12-22. 1892年の紋帳25コマ（左頁、一段目、右から三列目「丸ニ一ッうろこ」）を2026年12月22日に読み、寸法を測りました。
+一つ綱錨 (`hitotsu-tsuna-ikari`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (right page, fourth row, fourth column from the right, 一ッつないかり), read on 2026-12-22. 1892年の紋帳7コマ（右頁、四段目、右から四列目「一ッつないかり」）を2026年12月22日に読み、寸法を測りました。
+
+三つ割り錨 (`mitsu-wari-ikari`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, first row, first column from the right, 三ッワリいかり), read on 2026-12-22. 1892年の紋帳7コマ（左頁、一段目、右から一列目「三ッワリいかり」）を2026年12月22日に読み、寸法を測りました。
+
+四つ錨 (`yotsu-ikari`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, second row, first column from the right, 四ッいかり), read on 2026-12-22. 1892年の紋帳7コマ（左頁、二段目、右から一列目「四ッいかり」）を2026年12月22日に読み、寸法を測りました。
+
+丸に違い鍵 (`maru-ni-chigai-kagi`) was measured from [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (right page, fourth row, third column from the right, 丸に違ひ鍵), read on 2026-12-22. 1892年の紋帳17コマ（右頁、四段目、右から三列目「丸に違ひ鍵」）を2026年12月22日に読み、寸法を測りました。
