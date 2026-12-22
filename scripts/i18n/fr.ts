@@ -605,6 +605,7 @@ export default {
     "yoshida-cho": "Papillons des Yoshida",
     "yoroi-cho-bishi": "Losange de papillon en armure",
     "ikeda-cho": "Papillons des Ikeda",
+    "kawari-genji-cho": "Papillon genji, variante",
     "hoso-daki-tsuno": "Bois enlacés, fins",
     "chigai-tsuno": "Bois croisés",
     "maru-ni-daki-tsuno": "Bois enlacés dans un cercle",

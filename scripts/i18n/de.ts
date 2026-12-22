@@ -605,6 +605,7 @@ export default {
     "yoshida-cho": "Yoshida-Schmetterlinge",
     "yoroi-cho-bishi": "Raute mit Rüstungsschmetterling",
     "ikeda-cho": "Ikeda-Schmetterlinge",
+    "kawari-genji-cho": "Abgewandelter Genji-Schmetterling",
     "hoso-daki-tsuno": "Schlanke, sich umarmende Geweihe",
     "chigai-tsuno": "Gekreuzte Geweihe",
     "maru-ni-daki-tsuno": "Sich umarmende Geweihe im Kreis",

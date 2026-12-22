@@ -605,6 +605,7 @@ export default {
     "yoshida-cho": "Mariposas de los Yoshida",
     "yoroi-cho-bishi": "Rombo de mariposa con armadura",
     "ikeda-cho": "Mariposas de los Ikeda",
+    "kawari-genji-cho": "Mariposa Genji, variante",
     "hoso-daki-tsuno": "Astas delgadas abrazadas",
     "chigai-tsuno": "Astas cruzadas",
     "maru-ni-daki-tsuno": "Astas abrazadas en un círculo",

@@ -1,5 +1,6 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { ikedaChoBuild } from "./drawn/ikeda-cho.ts";
+import { kawariGenjiChoBuild } from "./drawn/kawari-genji-cho.ts";
 import { yoroiChoBishiBuild } from "./drawn/yoroi-cho-bishi.ts";
 import { defineCrest } from "./util.ts";
 
@@ -25,6 +26,30 @@ export const yoroiChoBishi = defineCrest({
     ja: "羽一枚で菱の半分を作り、縁に二つ山の切れ込みを四か所入れます。輪の目を三つ、ぎざぎざの白い線を二本、短い筋を六本入れ、左右に写します。頭から伸びる二本の触角は内側へ曲がって上で向かい合い、その上に小さな空きを残します。中央には頭と、先のとがった二つの胴と、その間の細い帯を置きます。",
   },
   build: yoroiChoBishiBuild,
+});
+
+export const kawariGenjiCho = defineCrest({
+  id: "kawari-genji-cho",
+  name: { en: "Altered Genji butterfly", ja: "変わり源氏蝶" },
+  reading: "かわりげんじちょう",
+  romaji: "kawari genji chō",
+  frame: "none",
+  motifs: [{ motif: "butterfly", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["かはり源氏てふ"],
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 34,
+    place: { en: "right page, second row, fourth column from the right: かはり源氏てふ", ja: "右頁、二段目、右から四列目「かはり源氏てふ」" },
+    read: "2026-12-22",
+    measured: true,
+  },
+  measured: "Measured from the frame at its full size, where the butterfly is 294 pixels wide and 288 high. The print's body leans about 2 degrees; here it is upright, and each mark is the mean of the two sides. Each forewing has five dots, as on the left (the right has four and a speck), and six short strokes, as on the left (the right has five). The two dots in the body are drawn level, where the print sets one a little lower.",
+  construction: {
+    en: "The butterfly is seen from above with its wings spread. Each forewing sweeps up to a point and carries a white border line, five dots, six short strokes and a small double scroll near the body. Behind it the hindwing is a band with three hanging scales, and three long rounded tails fan out below, each with a white line inside. A crown with two side points, two ringed eyes and two curling feelers finish the head.",
+    ja: "羽を広げた蝶を上から見た形です。前の羽は先を上へ反らせ、縁の白い線、五つの点、短い筋六本、胴のそばの小さな渦二つを入れます。後ろの羽は帯の形で、うろこの形を三つ下げ、その下に先の丸い長い尾を三本ずつ広げ、内側に白い線を入れます。頭には左右にとがった飾りと、輪の目二つと、先を巻いた触角二本をつけます。",
+  },
+  build: kawariGenjiChoBuild,
 });
 
 export const ikedaCho = defineCrest({

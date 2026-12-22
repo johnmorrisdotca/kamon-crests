@@ -918,7 +918,7 @@
   {"frame": 34, "page": "R", "row": 2, "col": 1, "label": "周防てふ", "name": "周防蝶", "reading": "すおうちょう", "family": "蝶", "labelConfidence": "sure", "ourId": "suo-cho"},
   {"frame": 34, "page": "R", "row": 2, "col": 2, "label": "おぐらてふ", "name": "おぐら蝶", "reading": "おぐらちょう", "family": "蝶", "labelConfidence": "likely", "ourId": "ogura-cho"},
   {"frame": 34, "page": "R", "row": 2, "col": 3, "label": "上羽てふ", "name": "上羽蝶", "reading": "あげはちょう", "family": "蝶", "labelConfidence": "sure", "ourId": "agehacho"},
-  {"frame": 34, "page": "R", "row": 2, "col": 4, "label": "源氏てふ", "name": "源氏蝶", "reading": "げんじちょう", "family": "蝶", "labelConfidence": "sure", "ourId": null},
+  {"frame": 34, "page": "R", "row": 2, "col": 4, "label": "かはり源氏てふ", "name": "変わり源氏蝶", "reading": "かわりげんじちょう", "family": "蝶", "labelConfidence": "likely", "ourId": null},
   {"frame": 34, "page": "R", "row": 3, "col": 1, "label": "よし田てふ", "name": "吉田蝶", "reading": "よしだちょう", "family": "蝶", "labelConfidence": "sure", "ourId": "yoshida-cho"},
   {"frame": 34, "page": "R", "row": 3, "col": 2, "label": "真むきてふ", "name": "真向き蝶", "reading": "まむきちょう", "family": "蝶", "labelConfidence": "sure", "ourId": "mamuki-cho"},
   {"frame": 34, "page": "R", "row": 3, "col": 3, "label": "てふともゑ", "name": "蝶巴", "reading": "ちょうどもえ", "family": "蝶", "labelConfidence": "sure", "ourId": "cho-domoe"},

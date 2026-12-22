@@ -605,6 +605,7 @@ export default {
     "yoshida-cho": "요시다 나비",
     "yoroi-cho-bishi": "갑옷 나비 마름모",
     "ikeda-cho": "이케다 나비",
+    "kawari-genji-cho": "변형 겐지 나비",
     "hoso-daki-tsuno": "가늘게 감싸 안은 뿔",
     "chigai-tsuno": "엇갈린 뿔",
     "maru-ni-daki-tsuno": "원 안에 감싸 안은 뿔",

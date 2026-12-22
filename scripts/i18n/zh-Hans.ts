@@ -605,6 +605,7 @@ export default {
     "yoshida-cho": "吉田蝴蝶",
     "yoroi-cho-bishi": "铠蝶菱形",
     "ikeda-cho": "池田蝴蝶",
+    "kawari-genji-cho": "变体源氏蝴蝶",
     "hoso-daki-tsuno": "纤细相抱的鹿角",
     "chigai-tsuno": "交叉的鹿角",
     "maru-ni-daki-tsuno": "圆框内相抱的鹿角",
