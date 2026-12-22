@@ -6,6 +6,9 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **銀杏菱 (`icho-bishi`).** Ginkgo lozenge from frame 5 of the 1892 crest book. 1892年の紋帳の5コマから銀杏菱を描きました。
 ## [1.20.0] - 2026-12-22
 
 ### Added
