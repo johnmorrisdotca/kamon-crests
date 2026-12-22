@@ -1420,3 +1420,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 止まり鷹 (`tomari-taka`) was measured from [frame 21 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/21) (right page, third row, fourth column from the right, とまりたか), read on 2026-12-09. 1892年の紋帳21コマ（右頁、三段目、右から四列目「とまりたか」）を2026年12月9日に読み、寸法を測りました。
 
 一つ綱錨 (`hitotsu-tsuna-ikari`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (right page, fourth row, fourth column from the right, 一ッつないかり), read on 2026-12-22. 1892年の紋帳7コマ（右頁、四段目、右から四列目「一ッつないかり」）を2026年12月22日に読み、寸法を測りました。
+
+三つ割り錨 (`mitsu-wari-ikari`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, first row, first column from the right, 三ッワリいかり), read on 2026-12-22. 1892年の紋帳7コマ（左頁、一段目、右から一列目「三ッワリいかり」）を2026年12月22日に読み、寸法を測りました。

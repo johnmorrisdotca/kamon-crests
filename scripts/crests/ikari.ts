@@ -2,6 +2,7 @@ import { SHINSEN_MONCHO } from "./books.ts";
 import { chuwaNiHitotsuIkariBuild } from "./drawn/ikari.ts";
 import { mitsuTsunaIkariBuild } from "./drawn/mitsu-tsuna-ikari.ts";
 import { hitotsuTsunaIkariBuild } from "./drawn/hitotsu-tsuna-ikari.ts";
+import { mitsuWariIkariBuild } from "./drawn/mitsu-wari-ikari.ts";
 import { defineCrest } from "./util.ts";
 
 export const chuwaNiHitotsuIkari = defineCrest({
@@ -56,4 +57,22 @@ export const hitotsuTsunaIkari = defineCrest({
   measured: "With the rope ring's outer edge at 96 units the ring is about 6 wide. The flukes reach 67 units to either side, the upper pair tipped 44 above the centre and the lower pair 21, and the shank is 14 wide. The eye is 29.5 below the centre, 16 in radius with an opening of 11.5. The printed bows are uneven: the left one about 47 wide and 36 high, the right one about 37 and 42, and the knot stands about 4 units left of the shank. They are drawn as one round loop of 17 units, mirrored 31.5 to either side, and the rope ends that cross at the foot are mirrored too. The turn beneath the eye, the short length at its lower right and the two plain strands at its left are placed as printed.",
   source: { ...SHINSEN_MONCHO, frame: 7, place: { en: "right page, fourth row, fourth column from the right: 一ッつないかり", ja: "右頁、四段目、右から四列目「一ッつないかり」" }, read: "2026-12-22", measured: true },
   build: hitotsuTsunaIkariBuild,
+});
+
+export const mitsuWariIkari = defineCrest({
+  id: "mitsu-wari-ikari",
+  name: { en: "Three split anchors", ja: "三つ割り錨" },
+  reading: "みつわりいかり",
+  romaji: "mitsu wari ikari",
+  frame: "none",
+  motifs: [{ motif: "anchor", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッワリいかり", "三つ割り碇"],
+  construction: {
+    en: "Three anchors split down the shank turn round a ring made of their shanks. Each has a half-round eye on the ring. Two curved flukes rise from the ring a third of a turn on and sweep back towards the middle, with a pointed gap between them.",
+    ja: "柄で縦に割った錨を三つ、柄を輪にして回します。それぞれ、輪の上に半円の環を置きます。輪を三分の一回ったところから、曲がった爪を二本、中へ向けて伸ばし、爪の間を先のとがった白で分けます。",
+  },
+  measured: "The cell's outer circle is about 296 pixels across. Its three eyes stand at 32, 145 and 263 degrees and are drawn a third of a turn apart from 27 degrees: each a half ring of radius 17 with an opening of 11.5, centred 89 units from the middle. The band along the rim is printed from nothing to about 9 units wide and is drawn 6 wide all the way round. The three pairs of flukes differ in the print by up to 10 units, so each edge is the mean of the three after turning them onto one another: the outer fluke's tip 38 units from the centre, the inner one's 15, and the gap between them closing 79 out. A white line 2 units wide parts the flukes from the rim and from the eye, where the print rules its rim line past them.",
+  source: { ...SHINSEN_MONCHO, frame: 7, place: { en: "left page, first row, first column from the right: 三ッワリいかり", ja: "左頁、一段目、右から一列目「三ッワリいかり」" }, read: "2026-12-22", measured: true },
+  build: mitsuWariIkariBuild,
 });
