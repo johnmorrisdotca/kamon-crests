@@ -2,7 +2,7 @@
 // from the right: 五ッけん葵) and drawn with compass and ruler. Units are the cell's: the leaf tips stand 97.5 from the middle.
 import { WEIGHT } from "../../construct/builder.ts";
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, carve, circleThrough, disc, mirrored, reversedRun, rotated, seg, shortArc, thickSeg, toPath } from "../../construct/compass.ts";
+import { DEG, carve, circleThrough, disc, mirrored, reversedRun, rotated, seg, shortArc, toPath } from "../../construct/compass.ts";
 import type { V } from "../../construct/compass.ts";
 import { R } from "../../construct/geo.ts";
 import { bookLeaf, fillBookLeaf, lobeDiscs } from "./aoi-book-leaf.ts";
@@ -15,6 +15,8 @@ const LEAF: BookLeaf = { tip: 39, lobe: { c: [12, 5], r: 16 }, curl: { c: [7, 0]
 const OUT = 58.5;
 const K = R / (OUT + LEAF.tip);
 const HUB = 10.5;
+/** A leaf's stalk, upright from the middle: one edge, from under the round middle to the line across the leaf's curls. */
+const STALK: [V, V] = [[2.1, 8], [12.5, OUT]];
 /** A sword's shoulder and its point, upright from the middle; its neck starts under the round middle. */
 const NECK: V = [1.5, 8];
 const SHOULDER: V = [16.8, 79.7];
@@ -30,15 +32,16 @@ export function itsutsuKenAoiBuild(c: Builder): void {
   c.guideSpokes(10, 0, R);
   const hair = WEIGHT.hair / K;
   const parts = bookLeaf(LEAF, hair);
-  // Two thin spokes run from the round middle to each leaf's curls, and end on its lobes' circles.
-  const spokes = carve([thickSeg([-1.5, 8], [-11.75, 50], WEIGHT.thread / K), thickSeg([1.5, 8], [11.75, 50], WEIGHT.thread / K)], lobeDiscs(parts, OUT, 1, 0));
+  // One stalk widens from the round middle to each leaf, between the cell's two lines, and ends on the leaf's lobes' circles.
+  const left = (p: V): V => [-p[0], p[1]];
+  const stalk = carve([[seg(STALK[0], STALK[1]), seg(STALK[1], left(STALK[1])), seg(left(STALK[1]), left(STALK[0])), seg(left(STALK[0]), STALK[0])]], lobeDiscs(parts, OUT, 1, 0));
   // A sword flares from its neck to its shoulders and is ruled from them to its point; it stops a white line short of the leaves either side of it.
   const half = [arc(NECK, SHOULDER, 200, [200, 30]), seg(SHOULDER, POINT)];
   const sword = [...half, ...reversedRun(half.map(mirrored)), seg([-NECK[0], NECK[1]], NECK)];
   const lobes = BESIDE.flatMap((turn) => lobeDiscs(parts, OUT, 1, hair).map((region) => region.map((piece) => rotated(piece, -turn * DEG))));
   const cutSword = carve([sword], lobes);
   for (const turn of [0, 72, 144, 216, 288]) {
-    c.fill("hollyhock", toPath(spokes, { k: K, turn }));
+    c.fill("hollyhock", toPath(stalk, { k: K, turn }));
     fillBookLeaf(c, parts, { k: K, at: aoiStand(turn, OUT * K), turn });
     c.fill("sword", toPath(cutSword, { k: K, turn: turn + 36 }));
   }
