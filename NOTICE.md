@@ -1323,6 +1323,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 向かい杜若菱 (`mukai-kakitsubata-bishi`) was measured from frame 17 of the 1892 crest book (left page, first row, first column from the right).
 
 一つ杜若 (`hitotsu-kakitsubata`) was measured from frame 17 of the 1892 crest book (left page, third row, first column from the right).
+折り杜若 (`ori-kakitsubata`) was vectorised from [frame 17](https://dl.ndl.go.jp/pid/780550/1/17) of the 1892 crest book (left page, fourth row, first column from the right, 折り杜若), read 2026-12-22. / 2026年12月22日に17コマ左頁、四段目、右から一列目「折り杜若」を描き起こしました。
+
 杜若花の丸 (`kakitsubata-hana-no-maru`) was measured from frame 17 of the 1892 crest book (left page, second row, first column from the right).
 
 三つ寄せ茶の実 (`mitsu-yose-cha-no-mi`) was measured from frame 12 of the 1892 crest book (left page, fourth row, third column from the right).
@@ -1534,3 +1536,6 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 海老の丸 (`ebi-no-maru`) was vectorised from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, first row, second column from the right, 海老の丸), read on 2026-12-22. 1892年の紋帳43コマ（右頁、一段目、右から二列目「海老の丸」）を2026年12月22日に読み、図の線を描き起こしました。
 
 向かい海老 (`mukai-ebi`) was vectorised from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, fourth row, first column from the right, むかひゑび), read on 2026-12-22. 1892年の紋帳43コマ（右頁、四段目、右から一列目「むかひゑび」）を2026年12月22日に読み、図の線を描き起こしました。
+追い掛け菱杜若 (`oikake-bishi-kakitsubata`) was vectorised from [frame 17](https://dl.ndl.go.jp/pid/780550/1/17) of the 1892 crest book (right page, third row, fourth column from the right, おひかけびしかきつばた), read 2026-12-22. / 2026年12月22日に17コマ右頁、三段目、右から四列目「おひかけびしかきつばた」を読みました。
+
+三つ割り撫子 (`mitsuwari-nadeshiko`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780550/1/24) of the 1892 crest book (right page, fourth row, second column from the right, 三ッワリなでしこ), read 2026-12-22. / 2026年12月22日に24コマ右頁、四段目、右から二列目「三ッワリなでしこ」を読みました。

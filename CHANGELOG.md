@@ -43,6 +43,9 @@ All notable changes to this project are written here. The format follows
 - **立ち波に兎 (`tachi-nami-ni-usagi`).** A front-facing rabbit with spread ears between banks of rising waves, from frame 23 of the 1892 crest book. 1892年の紋帳23コマから、立ち上がる波の間に耳を広げた正面向きの兎を描きました。
 - **下り亀 (`kudari-kame`).** A turtle points down into the opening of its circular mantle, from frame 19 of the 1892 crest book. 1892年の紋帳19コマから、円い蓑毛の開きへ下向きに頭を出す亀を描きました。
 - **蓬莱亀 (`horai-kame`).** A diagonal turtle with staggered shell plates and a swept, pointed mantle, from frame 19 of the 1892 crest book. 1892年の紋帳19コマから、甲板が段違いに並ぶ甲羅と、先のとがった蓑毛を持つ斜め向きの亀を描きました。
+- **三つ割り撫子 (`mitsuwari-nadeshiko`).** Three pinks meet along stepped, toothed seams. Their half-round hearts face out, and narrow veins fan inward from each heart. From frame 24 of the 1892 crest book. 1892年の紋帳の24コマから描きました。撫子三輪を段のあるぎざぎざの境で合わせます。半円形の花芯を外に向け、細い筋を花芯から内側へ広げます。
+- **追い掛け菱杜若 (`oikake-bishi-kakitsubata`).** Two irises sit across a rounded lozenge. Leaf blades turn sharply down from the top corner and up from the bottom corner. The petals have pale teardrop marks. From frame 17 of the 1892 crest book. 1892年の紋帳の17コマから描きました。丸みのある菱に杜若を二輪置きます。葉は菱の上下の角から折り返し、花びらに白いしずく形を残します。
+- **折り杜若 (`ori-kakitsubata`).** A bent spray of iris with one open flower and one partly closed flower, from frame 17 of the 1892 crest book. 1892年の紋帳の17コマから、開いた花と半開きの花が付く折り杜若を描きました。
 
 ### Changed
 
