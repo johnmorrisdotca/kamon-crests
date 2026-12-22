@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **中立ち波 (`chutachi-nami`).** Four tiers of waves rise inside a thin ring, with the largest pair at the base and the curled tips opening outward. Drawn from frame 23 of the 1892 crest book. 細い輪の中に、外向きに巻く波を四段立てます。いちばん大きな左右の波を足元に置きます。 1892年の紋帳の23コマから描きました。
+
 - **踊り波 (`odori-nami`).** A group of slender curling waves rises above five running banks of water in a thin ring. Drawn from frame 23 of the 1892 crest book. 細い輪の中で、五段の波筋の上に巻き上がる細い波を並べます。 1892年の紋帳の23コマから描きました。
 
 - **三つ割り波 (`mitsuwari-nami`).** Three banks divide the circle. Each has a large inward hook with smaller scalloped curls behind it. Drawn from frame 23 of the 1892 crest book. 三つの波のうねりが円を三つに割ります。それぞれの大きな内巻きの後ろに、小さな波頭が続きます。 1892年の紋帳の23コマから描きました。

@@ -373,4 +373,7 @@ modules.push(mitsuwariNami);
 import * as odoriNami from "./odori-nami.ts";
 modules.push(odoriNami);
 
+import * as chutachiNami from "./chutachi-nami.ts";
+modules.push(chutachiNami);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
