@@ -26,6 +26,14 @@ All notable changes to this project are written here. The format follows
 - **三つ割り波 (`mitsuwari-nami`).** Three equal groups of waves divide the circle, five waves to a group. A long bank curls in at the middle, a second large curl follows it, and three smaller waves close the group. Drawn from frame 23 of the 1892 crest book. 同じ形の波の組三つで円を三つに割ります。一組は五つの波です。長い波が中心で巻き、大きな波頭がもう一つ続き、小さな波三つがその後ろに並びます。 1892年の紋帳の23コマから描きました。
 - **追い掛け波 (`oikake-nami`).** Nine waves chase each other round an open centre. Each ends in a large round curl, lies over the wave behind it, and carries a scalloped band of foam on its inner side. Drawn from frame 23 of the 1892 crest book. 九つの波が、白く開いた中心のまわりを追い掛け合います。どの波も先が大きく丸く巻き、後ろの波の上に重なります。内側には波形の泡の帯が付きます。 1892年の紋帳の23コマから描きました。
 - **向かい波 (`mukai-nami`).** Pairs of inward-curling waves face each other in four tiers. The lowest pair joins in a broad swell with white waterlines inside it. Drawn from frame 23 of the 1892 crest book. 内向きに巻く波を左右から向かい合わせ、四段に重ねます。いちばん下の二つは広いうねりでつながり、その中に白い波の線を引きます。 1892年の紋帳の23コマから描きました。
+- **抱き粟 (`daki-awa`).** Two millet plants with four ears and long blades embrace in a circle. Vectorised from frame 35 of the 1892 crest book. 穂が四本ある二本の粟が、長い葉と一緒に抱き合って円を作る紋です。1892年の紋帳の35コマから描き起こしました。
+- **二つ稲 (`futatsu-ine`).** Two bound rice sheaves bow round an open centre. Drawn from frame 5 of the 1892 crest book. 結んだ稲の束二つが円を作る紋です。1892年の紋帳の5コマから描きました。
+- **稲菱 (`ine-bishi`).** Two small rice sheaves turn inside a lozenge. Drawn from frame 5 of the 1892 crest book. 菱の中で、小さな稲の束二つが向きを変えて並ぶ紋です。1892年の紋帳の5コマから描きました。
+- **二葉葵 (`futaba-aoi`).** Two hollyhock leaves hang from arching stalks on one twig. Vectorised from frame 36 of the 1892 crest book. 一本の小枝から弓なりに伸びた茎に、葵の葉が二枚下がる紋です。1892年の紋帳の36コマから描き起こしました。
+- **丸に左離れ葵 (`maru-ni-hidari-hanare-aoi`).** Three hollyhock leaves on a split foot stand inside a ring. Drawn from frame 36 of the 1892 crest book. 輪の中で、白い線で分けた根もとから葵の葉が三枚立つ紋です。1892年の紋帳の36コマから描きました。
+- **一つ蔓葵 (`hitotsu-tsuru-aoi`).** Two vines curl into a circle round one upright hollyhock leaf. Vectorised from frame 36 of the 1892 crest book. 二本の蔓が輪になり、中に葵の葉が一枚立つ紋です。1892年の紋帳の36コマから描き起こしました。
+- **変わり四つ粟 (`kawari-yotsu-awa`).** Four hollow millet heads stand round an open cross. Vectorised from frame 35 of the 1892 crest book. 中を抜いた粟の穂四つが十字形のすき間を囲む紋です。1892年の紋帳の35コマから描き起こしました。
+- **花付き二葉葵 (`hanatsuki-futaba-aoi`).** A two-leaved hollyhock with a flower, a small leaf and a spray of buds. Vectorised from frame 36 of the 1892 crest book. 葉が二枚の葵に、花と小さな葉とつぼみの房が付いた紋です。1892年の紋帳の36コマから描き起こしました。
 
 ### Changed
 
