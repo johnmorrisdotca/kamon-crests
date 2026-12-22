@@ -1,8 +1,8 @@
 // 割り掛け一本幣 (warikake ippon hei), read from its own cell in the 1892 crest book (frame 10, left page, third row, fourth
 // column from the right): a staff standing up the middle in front of a tall five-sided head, and on each side three blocks of
 // folded paper stepping outward and down, with two split strips of three blocks hanging under the first. One side is drawn,
-// the right, each corner the mean of the cell's two sides, and turned over for the left. The points are in units of the page
-// from its middle.
+// the right, each corner the mean of the cell's two sides, and turned over for the left; the line down the first block is the
+// right side's alone, as in the cell. The points are in units of the page from its middle.
 import type { Builder } from "../../construct/builder.ts";
 import { carve, seg, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
@@ -32,6 +32,8 @@ const STRIPS: V[][][] = [
 ];
 /** The fold across the corner of the inner strip's middle block. */
 const FOLD: [V, V] = [[34, -12.4], [25, -27.6]];
+/** The line down the right side's first block: from its upper corner by the head to the split between the strips, and on past both edges. */
+const SEAM: [V, V] = [[18.8, 67.8], [33.4, 26.6]];
 
 const outline = (corners: V[]): Region => corners.map((corner, i) => seg(corner, corners[(i + 1) % corners.length]));
 const over = ([x, y]: V): V => [-x, y];
@@ -76,7 +78,8 @@ export const warikakeIpponHeiBuild = (c: Builder): void => {
     for (const side of [(p: V): V => p, over]) {
       for (const [block, above] of LAID) {
         const fold = block === NEAR_MID ? [thickSeg(side(FOLD[0]), side(FOLD[1]), GAP)] : [];
-        c.fill(motif, toPath(carve([outline(block.map(side))], [...above.map((front) => grown(front.map(side))), ...fold]), { k: 1 }), "evenodd");
+        const seam = block === FIRST && side !== over ? [thickSeg(SEAM[0], SEAM[1], GAP)] : [];
+        c.fill(motif, toPath(carve([outline(block.map(side))], [...above.map((front) => grown(front.map(side))), ...fold, ...seam]), { k: 1 }), "evenodd");
       }
     }
     c.fill(motif, toPath([outline(STAFF_BAR)], { k: 1 }), "evenodd");
