@@ -7,8 +7,8 @@ import { W } from "./area.ts";
 const GENTIAN = "gentian";
 const centre: V = [0, 0];
 const HUB = 10.5;
-const FIELD = 60;
-const RIM = 70;
+const FIELD = 59.4;
+const RIM = 70.6;
 const web = (turn: number): Circle => ({ c: at(116, turn), r: 78 });
 
 function at(radius: number, turn: number): V {

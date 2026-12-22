@@ -77,7 +77,6 @@ export function mitsuSasaRindoBuild(c: Builder): void {
   const rim = 67;
   const band = 3.2;
   const room = rim - band - PAPER;
-  const heart = 80.5;
 
   c.precision(2);
   c.guideCircle(C0, R);
@@ -91,26 +90,8 @@ export function mitsuSasaRindoBuild(c: Builder): void {
       blade(c, turn, [0, room], [0, 0], 30, true);
     }));
     c.group(() => {
-      gentianFlower.build(c, turned([0, heart], turn), turn, R - heart, { motif: GENTIAN, mark: "veins", paper: WEIGHT.hair });
-      for (const side of [-1, 1]) gentianFlower.build(c, at(heart, turn + side * 38.5), turn + side * 38.5, R - heart, { motif: GENTIAN, mark: "veins", width: .78, paper: WEIGHT.hair });
+      gentianFlower.build(c, turned([0, 77.5], turn), turn, R - 77.5, { motif: GENTIAN, mark: "veins", form: "tall", paper: WEIGHT.hair });
+      for (const side of [-1, 1]) gentianFlower.build(c, at(76.5, turn + side * 38.5), turn + side * 38.5, R - 76.5, { motif: GENTIAN, mark: "veins", form: "small", paper: WEIGHT.hair });
     });
-  }
-}
-
-export function rikyuRindoBuild(c: Builder): void {
-  const rim = 63.5;
-
-  c.precision(2);
-  c.guideCircle(C0, R);
-  c.guideCircle(C0, rim);
-  for (const turn of TURNS) {
-    c.group(() => layerParts(c, () => {
-      for (const side of [-1, 1]) gentianFlower.build(c, at(76, turn + side * 37), turn + side * 37, 13, { motif: GENTIAN, keyline: PAPER, paper: PAPER });
-      for (const side of [-1, 1]) fillPart(c, SASA, huggingLeaf(rim, side, 257, 130), { k: 1, turn }, PAPER);
-      for (const side of [-1, 1]) blade(c, turn, [0, rim - 2], at(40, side * 60), 19);
-      blade(c, turn, [0, rim], [0, 0], 26, true);
-      blade(c, turn, [-13, rim + 2], [13, rim + 2], 8, false, false);
-      gentianFlower.build(c, turned([0, 79], turn), turn, 17, { motif: GENTIAN, keyline: PAPER, paper: PAPER });
-    }));
   }
 }
