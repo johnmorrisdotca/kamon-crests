@@ -11,6 +11,7 @@ export const maruNiHitotsuUrokoBuild = (c: Builder): void => {
   c.precision(3);
   const reach = c.ring("ring-medium") - RING_GAP;
   c.guideCircle(C0, reach);
+  c.stepRound(2 * s.base);
   c.guideCircle(C0, s.apex);
   c.guideLine([CX, CY - R], [CX, CY + R]);
   const half = Math.sqrt(reach * reach - s.base * s.base);
