@@ -19,10 +19,9 @@ const apex: V = [0, 95];
 const sideAt: V = [-10.7, 37.1];
 const side: Circle = { c: sideAt, r: vdist(sideAt, apex) };
 const edgeAt = (y: number): number => side.c[0] + Math.sqrt(side.r ** 2 - (y - side.c[1]) ** 2);
-const rim = 2.2;
 
 const wheel = 33.2;
-const neck: Circle = { c: O, r: wheel + 1.7 };
+const neck: Circle = { c: O, r: wheel + PAPER };
 const seamAlong: V = [Math.cos(30 * DEG), Math.sin(30 * DEG)];
 const seamFrom: V = vmul([-seamAlong[1], seamAlong[0]], PAPER / 2);
 const reach = vsub(seamFrom, side.c);
@@ -43,23 +42,23 @@ const bodyHalf = 5.4;
 const bodyTip: V = [0, 92.3];
 const bodyLine = bowedArc([bodyHalf, base], bodyTip, -2.25) as Arc;
 const bodyAt = (y: number): number => bodyLine.c[0] + Math.sqrt(bodyLine.r ** 2 - (y - bodyLine.c[1]) ** 2);
-const short = (from: V, to: V): V => vsub(to, vmul(vunit(vsub(to, from)), rim));
+const past = (from: V, to: V): V => vadd(to, vunit(vsub(to, from)));
 const rib = (from: number, to: number): Region => {
   const start: V = [bodyAt(from), from];
-  return thickSeg(start, short(start, [edgeAt(to), to]), PAPER);
+  return thickSeg(start, past(start, [edgeAt(to), to]), PAPER);
 };
 
 const eye: V = [10.3, 41];
 const eyeOut = vadd(eye, [2.4, .3]);
 const cuts = both([
   thickArc(bodyLine.c, bodyLine.r, PAPER, bodyLine.a0, bodyLine.a1),
-  thickSeg([0, base], [edgeAt(base) - rim, base], PAPER),
+  thickSeg([0, base], [edgeAt(base) + 1, base], PAPER),
   thickSeg([bodyHalf, 33], [bodyHalf, base], PAPER),
-  thickSeg([4.4, 64.6], [0, 70.6], 1.5),
+  thickSeg([4.4, 64.6], [0, 70.6], PAPER),
   rib(54.9, 59.5), rib(60.5, 67.2), rib(66.1, 73.8), rib(71.7, 79.4), rib(77.3, 84.4), rib(82.9, 88.9),
-  cut([bodyHalf, 46.4], short([bodyHalf, 46.4], [edgeAt(40), 40]), 1),
-  thickSeg(eyeOut, short(eyeOut, [edgeAt(33.2), 33.2]), PAPER),
-  thickSeg([bodyHalf, 37.5], short([bodyHalf, 37.5], corner), PAPER),
+  cut([bodyHalf, 46.4], past([bodyHalf, 46.4], [edgeAt(40), 40]), 1),
+  thickSeg(eyeOut, past(eyeOut, [edgeAt(33.2), 33.2]), PAPER),
+  thickSeg([bodyHalf, 37.5], past([bodyHalf, 37.5], corner), PAPER),
   disc(eye, 2.5),
 ]);
 const pupils = both([disc(eye, 1.2)]);
@@ -69,7 +68,7 @@ const fanInk = carveWhere([fan, ...cuts, ...pupils].flat(), (point) =>
 const hub = 7.3;
 const spokes = Array.from({ length: 16 }, (_, i) => {
   const turn = (11.25 + 22.5 * i) * DEG;
-  return thickSeg(onCircle(O, hub, turn), onCircle(O, wheel - 2.4, turn), PAPER);
+  return thickSeg(onCircle(O, hub, turn), onCircle(O, wheel + PAPER / 2, turn), PAPER);
 });
 const wheelParts = [disc(O, wheel), disc(O, hub + PAPER / 2), disc(O, hub - PAPER / 2), disc(O, 1.2), ...spokes];
 const wheelInk = carveWhere(wheelParts.flat(), (point) => {
