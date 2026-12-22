@@ -30,8 +30,8 @@ export function countDocuments(records, motifs) {
     "Crests in a ring": ["輪の付いた家紋", records.filter((record) => record.frame.startsWith("ring-")).length],
     "Crests of a plant": ["植物紋", kindCount("plant")],
     "Crests of an animal": ["動物紋", kindCount("animal")],
-    "Crests of a made thing": ["器物の家紋", kindCount("object")],
-    "Crests of a plain shape": ["単純な図形の家紋", kindCount("shape")],
+    "Crests of a made thing": ["器物紋", kindCount("object")],
+    "Crests of a plain shape": ["図形紋", kindCount("shape")],
     "Motifs in the vocabulary": ["用語集の図柄", motifs.length],
     "Crests with a present-day user, with its source": ["現在の使用者を出典付きで記録した家紋", records.filter((record) => record.usedBy.length > 0).length],
   };

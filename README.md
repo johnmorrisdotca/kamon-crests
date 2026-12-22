@@ -3,7 +3,7 @@
 <p align="center"><strong>Kamon 家紋: Japanese family crests as SVG, drawn from the compass-and-ruler construction each one is made by, and broken into parts a site can search.</strong><br>
 Every crest is described by its frame, its motif, how many of it there are and how they are arranged, so a page can ask for every crest with paulownia, every ringed crest, every crest with three of something. One module per crest, a lookup that loads one by its id, a <code>&lt;kamon-crest&gt;</code> element to embed one anywhere, and a construction animation for every crest but the few still being redrawn: the compass circles and ruler lines, each shape traced and filled in, the guides rubbed out. <!-- count:dependencies -->Zero dependencies<!-- /count -->.</p>
 
-<p align="center" lang="ja"><strong>Kamon Crests は、日本の家紋を、それぞれの割付（コンパスと定規による作図）に沿って SVG で描いたパッケージです。サイトから構成部品で検索できます。</strong><br>どの家紋にも、枠・図柄・数・配置の情報があり、桐の紋、輪の付いた紋、同じ図柄が三つある紋などを探せます。家紋ごとにモジュールがあり、ID で一つずつ読み込めます。<code>&lt;kamon-crest&gt;</code> 要素を使えば、どのページにも埋め込めます。描き直し中の数点を除き、コンパスで円を描き、定規で線を引き、形をなぞって塗り、補助線を消すまでの作図をアニメーションで見られます。<!-- count:dependencies-ja -->依存関係はありません<!-- /count -->。</p>
+<p align="center" lang="ja"><strong>Kamon Crests は、日本の家紋を、それぞれの割付（コンパスと定規による作図）に沿って SVG で描いたパッケージです。家紋は構成部品に分けてあるので、サイトで部品から検索できます。</strong><br>どの家紋にも、枠・図柄・数・配置の情報があり、桐の紋、輪の付いた紋、同じ図柄が三つある紋などを探せます。家紋ごとにモジュールがあり、ID で一つずつ読み込めます。<code>&lt;kamon-crest&gt;</code> 要素を使えば、どのページにも埋め込めます。描き直し中の数点を除き、コンパスで円を描き、定規で線を引き、形をなぞって塗り、補助線を消すまでの作図をアニメーションで見られます。<!-- count:dependencies-ja -->依存関係はありません<!-- /count -->。</p>
 
 <p align="center">
   <a href="https://github.com/johnmorrisdotca/kamon-crests/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/johnmorrisdotca/kamon-crests/actions/workflows/ci.yml/badge.svg"></a>
@@ -21,7 +21,7 @@ Every crest is described by its frame, its motif, how many of it there are and h
 <p align="center"><strong><!-- count:coverage-missing -->1,735<!-- /count --> crests are still waiting to be drawn, and you can draw one.</strong><br>
 Take a crest from the <a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22">draw a crest issues</a> (the <a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22good+first+issue%22">easy ones</a> to start, or a <a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3Asamurai">famous samurai's</a>), build it from the 1892 crest book with your favourite AI agent, and your name goes on it here and on the demo. <a href="./docs/guides/draw-a-crest.md"><strong>How to help →</strong></a></p>
 
-<p align="center" lang="ja"><strong>まだ描かれていない家紋が <!-- count:coverage-missing -->1,735<!-- /count --> 点あります。あなたもその一つを描けます。</strong><br><a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22">家紋を描く課題</a>から一つ選んでください。<a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22good+first+issue%22">取りかかりやすいもの</a>や、<a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3Asamurai">有名な武将の家紋</a>もあります。使い慣れた AI エージェントと一緒に1892年の紋帳をもとに描くと、ここにもデモにも、描いた方として名前が載ります。 <a href="./docs/guides/ja/draw-a-crest.md"><strong>協力する方法 →</strong></a></p>
+<p align="center" lang="ja"><strong>まだ描かれていない家紋が <!-- count:coverage-missing -->1,735<!-- /count --> 点あります。あなたもその一つを描けます。</strong><br><a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22">家紋を描く Issue</a> から一つ選んでください。<a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22good+first+issue%22">取りかかりやすいもの</a>や、<a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3Asamurai">有名な武将の家紋</a>もあります。使い慣れた AI エージェントと一緒に1892年の紋帳をもとに描くと、ここにもデモにも、描いた方として名前が載ります。 <a href="./docs/guides/ja/draw-a-crest.md"><strong>協力する方法 →</strong></a></p>
 
 <p align="center">
 <picture>
@@ -147,7 +147,7 @@ Install the scoped name: an unscoped `kamon-crests` on npm, if there is one, is 
 ## Features / 機能
 
 - <!-- count:catalogue -->1248 crests<!-- /count -->: clan crests (Tokugawa, Takeda, Sanada, Oda, Shimazu, Hojo, Mori, Ashikaga and others), the paulownia and chrysanthemum, and the plants, animals, objects and plain shapes the crests are made of.
-  <br><!-- count:catalogue-ja -->家紋1248点<!-- /count -->を収録しています。徳川家、武田家、真田家、織田家、島津家、北条家、毛利家、足利家などの家紋、桐や菊の紋のほか、植物・動物・道具・単純な図形を図柄にした紋があります。
+  <br><!-- count:catalogue-ja -->家紋1248点<!-- /count -->を収録しています。徳川家、武田家、真田家、織田家、島津家、北条家、毛利家、足利家などの家紋、桐や菊の紋のほか、植物・動物・器物・単純な図形を図柄にした紋があります。
 - A vocabulary of parts, in English and Japanese with readings, and every crest described by it. Each part's name is also given in Chinese (Simplified and Traditional), German, French, Spanish and Korean.
   <br>部品の用語を日本語と英語でそろえ、読みも添えています。すべての家紋をこの用語で説明しています。部品名は、中国語（簡体字と繁体字）、ドイツ語、フランス語、スペイン語、韓国語でも表示できます。
 - A construction animation for every crest but the few still being redrawn, which are shown finished. It is plain SVG and CSS.
@@ -161,7 +161,7 @@ Install the scoped name: an unscoped `kamon-crests` on npm, if there is one, is 
 - The order of the crest books: every crest has a family (the motif it is a version of), a plain form it is a variant of, a kind of variant and a catalogue number, and the catalogue and the manifest follow them ([families](./docs/guides/parts-and-search.md#families-and-the-books-order)).
   <br>紋帳の順に並べます。どの家紋にも、系統（どの図柄の仲間か）、基本形、変わり紋の種類、通し番号があり、家紋一覧と一覧データはこの順に従います。[家紋帳の順と「種類」](./docs/guides/ja/parts-and-search.md#家紋帳の順と種類)をご覧ください。
 - A `<kamon-crest>` custom element, with colour, size, animation, speed, loop (with a choice of ways for the finished crest to leave) and replay, and `controls` to pause, step and scrub the drawing.
-  <br>`<kamon-crest>` カスタム要素では、色・大きさ・アニメーション・再生速度・繰り返し（完成図の消え方も指定できます）・再描画を設定できます。`controls` を付けると、一時停止、手順送り、スライダーでの移動ができます。
+  <br>`<kamon-crest>` カスタム要素では、色・大きさ・アニメーション・再生速度・繰り返し（完成図の消え方も指定できます）・もう一度再生を設定できます。`controls` を付けると、一時停止、手順送り、スライダーでの移動ができます。
 - <!-- count:dependencies -->Zero dependencies<!-- /count -->, ESM, TypeScript types.
   <br><!-- count:dependencies-ja -->依存関係はありません<!-- /count -->。ESM 形式で、TypeScript の型が付属します。
 
@@ -173,8 +173,8 @@ Install the scoped name: an unscoped `kamon-crests` on npm, if there is one, is 
 | Crests in a ring<br>輪の付いた家紋 | 330 |
 | Crests of a plant<br>植物紋 | 547 |
 | Crests of an animal<br>動物紋 | 88 |
-| Crests of a made thing<br>器物の家紋 | 415 |
-| Crests of a plain shape<br>単純な図形の家紋 | 226 |
+| Crests of a made thing<br>器物紋 | 415 |
+| Crests of a plain shape<br>図形紋 | 226 |
 | Motifs in the vocabulary<br>用語集の図柄 | 178 |
 | Crests with a present-day user, with its source<br>現在の使用者を出典付きで記録した家紋 | 3 |
 
@@ -206,7 +206,7 @@ npm install @johnmorrisdotca/kamon-crests
 
 Node 24 or later on a server; any current browser. The package has no runtime dependencies and makes no network request of its own.
 
-サーバーでは Node 24 以降、ブラウザーは現行のものであれば使えます。実行時の依存関係はなく、このパッケージ自身がネットワークに要求を出すこともありません。
+サーバーでは Node 24 以降、ブラウザーは現行のものであれば使えます。実行時の依存関係はなく、このパッケージ自体が通信することもありません。
 
 ### Which guide do I need? / どのガイドを読めばよいか
 
@@ -488,7 +488,7 @@ The [development guide](./docs/guides/reference/development.md) lists the comman
 
 Bug reports, ideas, corrections to the Japanese and pull requests are welcome; open an issue first for anything bigger than a typo. **Most of the crests the books list are still to draw, and you can help:** [Draw a crest](docs/guides/draw-a-crest.md) shows how, and the [issues labelled draw a crest](https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22) are crests waiting for someone. [CONTRIBUTING.md](./CONTRIBUTING.md) has the house rules and, particular to this package, how to draw a crest from its construction. Taking part follows the [Code of Conduct](./CODE_OF_CONDUCT.md).
 
-不具合の報告、提案、日本語の修正、プルリクエストを歓迎します。誤字の修正より大きな変更は、まず課題を立ててください。**紋帳にある家紋の大半はこれから描くもので、あなたも協力できます。** [家紋を描く](docs/guides/ja/draw-a-crest.md)に手順があり、[家紋を描くラベルの付いた課題](https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22)から、まだ描かれていない家紋を選べます。[CONTRIBUTING.md](./CONTRIBUTING.md)には、共通の決まりと、このパッケージで家紋を作図から描く手順が載っています。参加する際は[行動規範](./CODE_OF_CONDUCT.md)に従ってください。
+不具合の報告、提案、日本語の修正、プルリクエストを歓迎します。誤字の修正より大きな変更は、まず Issue を立ててください。**紋帳にある家紋の大半はこれから描くもので、あなたも協力できます。** [家紋を描く](docs/guides/ja/draw-a-crest.md)に手順があり、[draw a crest ラベルの付いた Issue](https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22)から、まだ描かれていない家紋を選べます。[CONTRIBUTING.md](./CONTRIBUTING.md)には、共通の決まりと、このパッケージで家紋を作図から描く手順が載っています。参加する際は[行動規範](./CODE_OF_CONDUCT.md)に従ってください。
 
 ### People who helped / 協力してくださった方々
 
@@ -499,7 +499,7 @@ Kamon Crests の家紋を描いてくださった方と、描いた家紋を載�
 <!-- contributors:start -->
 No one yet: the first name here could be yours. [Draw a crest](docs/guides/draw-a-crest.md) shows how, and the [issues labelled draw a crest](https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22) are crests waiting for someone.
 
-まだ協力者はいません。最初に名前が載るのは、あなたかもしれません。[家紋を描く](docs/guides/ja/draw-a-crest.md)に手順があり、[家紋を描くラベルの付いた課題](https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22)から、まだ描かれていない家紋を選べます。
+まだ協力者はいません。最初に名前が載るのは、あなたかもしれません。[家紋を描く](docs/guides/ja/draw-a-crest.md)に手順があり、[draw a crest ラベルの付いた Issue](https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22)から、まだ描かれていない家紋を選べます。
 <!-- contributors:end -->
 
 ## Changes / 変更履歴
@@ -512,4 +512,4 @@ No one yet: the first name here could be yours. [Draw a crest](docs/guides/draw-
 
 MIT, © 2026 John Morris: see [LICENSE](./LICENSE). The drawings are made for this package and are under the same licence. [NOTICE.md](./NOTICE.md) records where the names and the facts come from.
 
-MIT ライセンスです。2026年の著作権表示は上記の [LICENSE](./LICENSE) をご覧ください。図はこのパッケージのために描いたもので、同じライセンスが適用されます。名前や事実の出どころは [NOTICE.md](./NOTICE.md) に記しています。
+MIT ライセンスです（© 2026 John Morris）。[LICENSE](./LICENSE) をご覧ください。図はこのパッケージのために描いたもので、同じライセンスが適用されます。名前や事実の出どころは [NOTICE.md](./NOTICE.md) に記しています。

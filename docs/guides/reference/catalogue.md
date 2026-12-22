@@ -4,7 +4,7 @@
 
 The crests of Japan's famous samurai, drawing themselves: Oda Nobunaga's quince, Tokugawa Ieyasu's three hollyhock leaves, Takeda Shingen's lozenges, Sanada Yukimura's six coins, Toyotomi Hideyoshi's paulownia, Date Masamune's nine luminaries and more, each with a line on who they were. The [Samurai page](https://johnmorrisdotca.github.io/kamon-crests/samurai/) has them all; a crest still to draw, such as Uesugi Kenshin's bamboo and sparrows, links to the issue where you can take it.
 
-日本の有名な武将の家紋が描かれていく様子を見られます。上に挙げた武将の紋は、順に木瓜、三つ葵、菱、六文銭、桐、九曜です。ほかの武将の家紋もあり、それぞれどのような人物だったかを一行で紹介しています。[武将とその家紋](https://johnmorrisdotca.github.io/kamon-crests/samurai/)ですべて見られます。上で例に挙げた竹に雀のように、まだ描かれていない紋からは、自分で引き受けられる課題を開けます。
+日本の有名な武将の家紋が描かれていく様子を見られます。織田信長の木瓜、徳川家康の三つ葵、武田信玄の菱、真田幸村の六文銭、豊臣秀吉の桐、伊達政宗の九曜などがあり、それぞれの人物を一行で紹介しています。[武将とその家紋](https://johnmorrisdotca.github.io/kamon-crests/samurai/)ですべて見られます。上杉謙信の竹に雀のように、まだ描かれていない紋には、引き受けられる Issue へのリンクがあります。
 
 ## Coverage / 収録状況
 
