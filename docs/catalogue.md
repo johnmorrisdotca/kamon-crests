@@ -218,16 +218,16 @@
 | 1022 | `maru-ni-kiku-ichi` | variant | 丸に菊一 | Chrysanthemum and bar in a circle | kiku | frame | ring-medium | chrysanthemum ×9, bar ×1 | 1908 |
 | 199 | `kiku-sui` | book | 菊水 | Chrysanthemum on water | kiku | combination | none | chrysanthemum ×9, wave ×1 | 2638 |
 | 213 | `kokumochi-jushi-giku` | book | 石持ち十四菊 | Fourteen-petal chrysanthemum on a black disc | kiku | combination | none | chrysanthemum ×14, black-disc ×1 | 2380 |
-| 20 | `gosan-no-kiri` | variant | 五三桐 | Paulownia, five-three-five | kiri | base | none | paulownia ×3 | 5788 |
+| 20 | `gosan-no-kiri` | variant | 五三桐 | Paulownia, three-five-three | kiri | base | none | paulownia ×3 | 5788 |
 | 1147 | `chuwa-ni-chochin-giri` | book | 中輪に提灯桐 | Lantern paulownia in a middle ring | kiri | form | ring-medium | paulownia ×1 | 2016 |
 | 679 | `agemaki-kiri` | book | 総角桐 | Paulownia cord knot | kiri | form | none | paulownia ×3 | 2820 |
 | 677 | `chukage-kiri` | book | 中陰桐 | Mid-shadow paulownia | kiri | form | none | paulownia ×3 | 3443 |
 | 676 | `chukage-oni-kiri` | book | 中陰鬼桐 | Mid-shadow serrated paulownia | kiri | form | none | paulownia ×3 | 3471 |
-| 957 | `gosan-oni-kiri` | variant | 五三鬼桐 | Serrated paulownia, five-three-five | kiri | form | none | paulownia ×3 | 4758 |
-| 21 | `goshichi-no-kiri` | book | 五七桐 | Paulownia, seven-five-seven | kiri | form | none | paulownia ×3 | 7180 |
+| 957 | `gosan-oni-kiri` | variant | 五三鬼桐 | Serrated paulownia, three-five-three | kiri | form | none | paulownia ×3 | 4758 |
+| 21 | `goshichi-no-kiri` | book | 五七桐 | Paulownia, five-seven-five | kiri | form | none | paulownia ×3 | 7180 |
 | 678 | `goshichi-oni-kiri` | book | 五七鬼桐 | Serrated paulownia, five-seven-five | kiri | form | none | paulownia ×3 | 5465 |
 | 673 | `hana-kiri` | book | 花桐 | Star-flowered paulownia | kiri | form | none | paulownia ×3 | 5011 |
-| 978 | `kage-gosan-no-kiri` | variant | 陰五三桐 | Outlined paulownia, five-three-five | kiri | form | none | paulownia ×3 | 9300 |
+| 978 | `kage-gosan-no-kiri` | variant | 陰五三桐 | Outlined paulownia, three-five-three | kiri | form | none | paulownia ×3 | 9300 |
 | 994 | `kage-goshichi-no-kiri` | variant | 陰五七桐 | Outlined paulownia, five-seven-five | kiri | form | none | paulownia ×3 | 12802 |
 | 554 | `kiri-cho` | book | 桐蝶 | Paulownia butterfly | kiri | form | none | paulownia ×3 | 2254 |
 | 1094 | `korin-kara-kiri` | book | 光琳唐桐 | Kōrin-style Chinese paulownia | kiri | form | none | paulownia ×3 | 6006 |
@@ -238,7 +238,7 @@
 | 938 | `taiko-kiri` | book | 太閤桐 | Taikō paulownia | kiri | form | none | paulownia ×3 | 4739 |
 | 570 | `uzumi-kiri` | book | 埋み桐 | Buried-flower paulownia | kiri | form | none | paulownia ×3 | 6451 |
 | 22 | `maru-ni-gosan-no-kiri` | book | 丸に五三桐 | Paulownia in a circle | kiri | frame | ring-medium | paulownia ×3 | 5942 |
-| 958 | `maru-ni-gosan-oni-kiri` | variant | 丸に五三鬼桐 | Serrated paulownia, five-three-five, in a circle | kiri | frame | ring-medium | paulownia ×3 | 4844 |
+| 958 | `maru-ni-gosan-oni-kiri` | variant | 丸に五三鬼桐 | Serrated paulownia, three-five-three, in a circle | kiri | frame | ring-medium | paulownia ×3 | 4844 |
 | 955 | `maru-ni-goshichi-no-kiri` | variant | 丸に五七桐 | Five-seven-five paulownia in a circle | kiri | frame | ring-medium | paulownia ×3 | 7407 |
 | 700 | `kiri-bishi` | book | 桐菱 | Paulownia lozenge | kiri | arrangement | none | paulownia ×1 | 6477 |
 | 674 | `mukai-kiri-bishi` | book | 向かい桐菱 | Facing paulownias in a lozenge | kiri | arrangement | none | paulownia ×2 | 4584 |

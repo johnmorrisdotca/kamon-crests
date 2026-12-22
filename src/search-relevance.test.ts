@@ -61,7 +61,7 @@ const queries = [
   ["Butterflies", "agehacho"],
   ["swallowtail butterfly", "agehacho"],
   ["paulownia", "gosan-no-kiri"],
-  ["Paulownia, five-three-five", "gosan-no-kiri"],
+  ["Paulownia, three-five-three", "gosan-no-kiri"],
   ["Hanging wisteria", "sagari-fuji"],
   ["wisteria", "sagari-fuji"],
   ["Wisteria wreath", "fuji-no-maru"],

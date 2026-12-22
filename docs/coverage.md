@@ -474,7 +474,7 @@ Families, the ones with the most still to draw first:
 - [x] 総角桐 (agemaki giri) — Paulownia cord knot · ours only, not in the list → `agemaki-kiri`
 - [x] 埋み桐 (uzumi giri) — Buried-flower paulownia · ours only, not in the list → `uzumi-kiri`
 - [x] 織部桐 (oribe giri) — Oribe paulownia · ours only, not in the list → `oribe-kiri`
-- [x] 陰五三桐 (kage gosan no kiri) — Outlined paulownia, five-three-five · ours only, not in the list → `kage-gosan-no-kiri`
+- [x] 陰五三桐 (kage gosan no kiri) — Outlined paulownia, three-five-three · ours only, not in the list → `kage-gosan-no-kiri`
 - [x] 陰五七桐 (kage goshichi no kiri) — Outlined paulownia, five-seven-five · ours only, not in the list → `kage-goshichi-no-kiri`
 - [x] 石持ち地抜き五七桐 (kokumochi jinuki goshichi no kiri) — Five-seven-five paulownia cut out of a black disc · ours only, not in the list → `kokumochi-jinuki-goshichi-no-kiri`
 - [x] 五七鬼桐 (goshichi oni kiri) — Serrated paulownia, five-seven-five · ours only, not in the list → `goshichi-oni-kiri`
@@ -482,7 +482,7 @@ Families, the ones with the most still to draw first:
 - [x] 中陰桐 (chukage giri) — Mid-shadow paulownia · ours only, not in the list → `chukage-kiri`
 - [x] 中輪に提灯桐 (chūwa ni chōchin giri) — Lantern paulownia in a middle ring · ours only, not in the list → `chuwa-ni-chochin-giri`
 - [x] 豆蔵桐 (mamezo kiri) — Balancing-doll paulownia · ours only, not in the list → `mamezo-kiri`
-- [x] 丸に五三鬼桐 (maru ni gosan oni kiri) — Serrated paulownia, five-three-five, in a circle · ours only, not in the list → `maru-ni-gosan-oni-kiri`
+- [x] 丸に五三鬼桐 (maru ni gosan oni kiri) — Serrated paulownia, three-five-three, in a circle · ours only, not in the list → `maru-ni-gosan-oni-kiri`
 - [x] 丸に中陰桐 (maru ni chukage giri) — Mid-shadow paulownia in a circle · ours only, not in the list → `maru-ni-chukage-kiri`
 - [x] 三つ割り桐 (mitsu wari giri) — Three-part divided paulownia · ours only, not in the list → `mitsu-wari-kiri`
 - [x] 割り桐 (wari giri) — Split paulownia · ours only, not in the list → `wari-giri`
