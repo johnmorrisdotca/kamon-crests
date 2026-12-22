@@ -12,6 +12,7 @@ import { roundTurtleShell } from "../library/turtle-shell-rounded.ts";
 type Mark = readonly [x: number, y: number, bow?: number];
 const motif = "turtle";
 const O: V = [0, 0];
+const clear = PAPER + 1.1;
 
 const outline = (marks: readonly Mark[]): Region => marks.map(([x, y, bow], i) => {
   const [u, v] = marks[(i + 1) % marks.length];
@@ -39,16 +40,32 @@ const crossing = (a: Circle, b: Circle): [V, V] => {
   return [vadd(foot, vmul([-y, x], off)), vadd(foot, vmul([y, -x], off))];
 };
 
-/** White hairs between two circles that cross: each passes through both crossings, and they stop short of them by turns. */
+/** White hairs between two circles that cross: each passes through both crossings. The hairs close up towards a crossing, so each stops where it would come within a line of a hair laid before it: the middle hair runs furthest in, then the hairs halfway to it. */
 const hairs = (base: Circle, edge: Circle, count: number): Region[] => {
   const ends = crossing(base, edge);
   const out = vunit(vsub(base.c, edge.c));
   const widest = vadd(base.c, vmul(out, base.r));
   const narrow = vadd(edge.c, vmul(out, edge.r));
+  const centre = vmul(vadd(ends[0], ends[1]), .5);
+  const half = vdist(ends[0], centre);
+  const midOf = (i: number): V => vadd(widest, vmul(vsub(narrow, widest), i / (count + 1)));
+  const lean = (i: number): number => {
+    const [x, y] = vsub(midOf(i), centre);
+    return 2 * Math.atan((x * out[0] + y * out[1]) / half);
+  };
+  const setback: number[] = [];
+  const lay = (lo: number, hi: number): void => {
+    if (hi - lo < 2) return;
+    const i = Math.round((lo + hi) / 2);
+    setback[i] = clear / Math.min(Math.abs(lean(i) - lean(lo)), Math.abs(lean(hi) - lean(i)));
+    lay(lo, i);
+    lay(i, hi);
+  };
+  lay(0, count + 1);
   return Array.from({ length: count }, (_, i) => {
-    const mid = vadd(widest, vmul(vsub(narrow, widest), (i + 1) / (count + 1)));
+    const mid = midOf(i + 1);
     const hair = through(ends[0], ends[1], mid);
-    const short = 2 * Math.asin((i % 2 === 0 ? 30 : 15) / (2 * hair.r));
+    const short = 2 * Math.asin(setback[i + 1] / (2 * hair.r));
     const middle = angleOf(hair.c, mid);
     const swing = (to: V): number => {
       let a = angleOf(hair.c, to) - middle;
@@ -85,8 +102,10 @@ const head = outline([
   [10, 6, 0], [12, -6, 0], [-11, -6, 0], [-12, 5, .5], [-16, 12, -.5], [-24, 19, -1], [-28.5, 22.5, 1], [-31.5, 26, .5],
 ]);
 const eye: V = [-11.5, 27.5];
-export const turtleHead = carveWhere([head, thickSeg([-34, 28], [-24.5, 24.5], PAPER), disc(eye, 3.4), disc(eye, 1.6)].flat(), (point) =>
-  vdist(point, eye) < 1.6 || (inside(head, point) && vdist(point, eye) > 3.4 && !inside(thickSeg([-34, 28], [-24.5, 24.5], PAPER), point)));
+const headWith = (mouth: Region): Region[] => carveWhere([head, mouth, disc(eye, 3.4), disc(eye, 1.6)].flat(), (point) =>
+  vdist(point, eye) < 1.6 || (inside(head, point) && vdist(point, eye) > 3.4 && !inside(mouth, point)));
+export const turtleHead = headWith(thickSeg([-34, 28], [-24.5, 24.5], PAPER));
+const openHead = headWith(outline([[-18.5, 24], [-35, 29.2], [-33, 20.5]]));
 
 const claw = outline([
   [0, 0, 0], [-8, 3, 1], [-15, 8, 1], [-16, 14, 2], [-10, 14, 0], [-13, 19, 2],
@@ -95,7 +114,7 @@ const claw = outline([
 export const turtleClaw = carve([claw], [thickSeg([-4, 8], [-8, 16], PAPER / .64)]);
 
 const beard = [outline([
-  [-47, -24, 0], [-26, -33, 0], [-15, -37, 0], [-24, -38.5, 0], [-14, -43, 0], [-25, -44, 0], [-17, -49, 0], [-36, -47, 1], [-50, -36, 1],
+  [-47, -24, 0], [-26, -33, 1.2], [-16, -37.5, -1], [-29, -38.5, 1.2], [-14, -43, -1], [-30, -44, 1.2], [-17, -48.5, 0], [-36, -47, 1], [-50, -36, 1],
 ])];
 
 export function oikakeFutatsuKameBuild(c: Builder): void {
@@ -105,11 +124,11 @@ export function oikakeFutatsuKameBuild(c: Builder): void {
     fillPart(c, motif, mantle, { k: 1 });
     turtleMantle.build(c, [-13, 10], 105.5, 49, { motif, keyline: PAPER, depth: .54, sweep: 90, fibres: 4, mirror: true });
     fillPart(c, motif, beard, { k: 1 }, PAPER);
-    fillPart(c, motif, turtleHead, { k: .55, at: [-39, -27], turn: 48, mirror: true }, PAPER);
-    roundTurtleShell.build(c, [-48, -3], 155, 46, { motif, paper: PAPER, keyline: PAPER });
+    fillPart(c, motif, openHead, { k: .55, at: [-39, -27], turn: 48, mirror: true }, PAPER);
+    roundTurtleShell.build(c, [-46.5, -3], 155, 46, { motif, paper: PAPER, keyline: PAPER });
     fillPart(c, motif, turtleHead, { k: 1, at: [41, -2] }, PAPER);
     fillPart(c, motif, turtleClaw, { k: .8, at: [10, -9], turn: -80 }, PAPER);
     fillPart(c, motif, turtleClaw, { k: .5, at: [66, -12], turn: 110 }, PAPER);
-    roundTurtleShell.build(c, [36, -44], 4, 82, { motif, paper: PAPER, keyline: PAPER });
+    roundTurtleShell.build(c, [36.9, -44], 4, 80, { motif, paper: PAPER, keyline: PAPER });
   }));
 }

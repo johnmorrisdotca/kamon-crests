@@ -1456,8 +1456,6 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 
 吉田蝶 (`yoshida-cho`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (right page, third row, first column from the right, よし田てふ), read on 2026-12-22. 1892年の紋帳34コマ（右頁、三段目、右から一列目「よし田てふ」）を2026年12月22日に読み、寸法を測りました。
 
-花兎 (`hana-usagi`) was measured from [frame 25 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/25) (left page, fourth row, first column from the right, 花うさぎ), read on 2026-12-22. 1892年の紋帳25コマ（左頁、四段目、右から一列目「花うさぎ」）を2026年12月22日に読み、寸法を測りました。
-
 追い掛け二つ亀 (`oikake-futatsu-kame`) was measured from [frame 19 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/19) (left page, second row, first column from the right, おひかけ二ッかめ), read on 2026-12-22. 1892年の紋帳19コマ（左頁、二段目、右から一列目「おひかけ二ッかめ」）を2026年12月22日に読み、寸法を測りました。
 
 三つ亀の丸 (`mitsu-kame-no-maru`) was measured from [frame 19 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/19) (left page, fourth row, first column from the right, 三ッかめの丸), read on 2026-12-22. 1892年の紋帳19コマ（左頁、四段目、右から一列目「三ッかめの丸」）を2026年12月22日に読み、寸法を測りました。
