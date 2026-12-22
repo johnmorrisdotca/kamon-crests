@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **高麗亀 (`kouraigame`).** A diagonal turtle with staggered shell plates and a swept, pointed mantle, from frame 19 of the 1892 crest book. 1892年の紋帳19コマから、甲板が段違いに並ぶ甲羅と、先のとがった蓑毛を持つ斜め向きの亀を描きました。
+
 ## [1.19.0] - 2026-12-22
 
 ### Added
