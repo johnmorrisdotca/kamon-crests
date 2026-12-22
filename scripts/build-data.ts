@@ -16,6 +16,7 @@ import { NUMBERS } from "./crests/numbers.ts";
 import { RENAMED } from "./crests/renamed.ts";
 import { COUNT_WORDS, DESCRIBED_PARTS, FAMILY_SEARCH_TERMS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, OLD_KANJI, RING_WORDS, STOP_WORDS } from "./crests/search-terms.ts";
 import { USED_BY } from "./crests/used-by.ts";
+import { WARRIOR_HOUSES } from "./crests/warrior-houses.ts";
 import { BUDGET_BYTES, CEILING_BYTES } from "./data-config.ts";
 import { writeCountDocuments } from "./display-counts.mjs";
 import { WORDS } from "../demo/words.js";
@@ -240,6 +241,7 @@ writeFileSync(
   "src/data/families.data.ts",
   `${HEADER}import type { Chapter, MotifFamily } from "../manifest.types";\n\n/** The crest books' ${CHAPTERS.length} chapters, in their order. */\nexport const CHAPTER_LIST: readonly Chapter[] = ${JSON.stringify(CHAPTERS)};\n\n/** Every motif family, in the books' order: by chapter, then by the reading of its name. */\nexport const FAMILY_LIST: readonly MotifFamily[] = ${JSON.stringify(familyOrder.map((one) => ({ id: one.id, chapter: one.chapter, ja: one.ja, reading: one.reading, en: one.en, base: one.base })))};\n`,
 );
+writeFileSync("src/data/warrior-houses.data.ts", `${HEADER}import type { WarriorHouse } from "../manifest.types";\n\nexport const WARRIOR_HOUSE_LIST: readonly WarriorHouse[] = ${JSON.stringify(WARRIOR_HOUSES)};\n`);
 writeFileSync("src/data/records.data.ts", `${HEADER}import type { CrestRecord } from "../manifest.types";\n\n/** Every crest's record: names, parts, families, who uses it, and how big its drawing is. */\nexport const RECORDS: readonly CrestRecord[] = ${JSON.stringify(records)};\n`);
 writeSimilar(records, built.map(({ svg }) => svg), libraryUsage);
 
@@ -386,6 +388,13 @@ for (const group of [FRAMES, MOTIFS, ARRANGEMENTS, TURNS, ORIGINS]) {
   }
 }
 for (const one of familyOrder) row(`family \`${one.id}\``, `${one.ja} (${one.reading})`, one.en);
+for (const house of WARRIOR_HOUSES) {
+  row("warrior house", `${house.ja} (${house.reading})`, house.en);
+  row(`warrior house ${house.en}, about`, house.about.ja, house.about.en);
+  for (const crest of house.crests) {
+    for (const { title } of crest.sources) row(`warrior house ${house.en}, \`${crest.id}\` source`, title.ja, title.en);
+  }
+}
 for (const { def } of built) {
   row(`\`${def.id}\` name`, `${def.name.ja} (${def.reading})`, def.name.en);
   for (const alias of def.searchAliases ?? []) row(`\`${def.id}\` search alias`, alias.ja, alias.en);

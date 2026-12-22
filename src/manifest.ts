@@ -5,8 +5,9 @@ import { CHAPTER_LIST, FAMILY_LIST } from "./data/families.data";
 import { currentId } from "./current";
 import { RENAMED } from "./data/renamed.data";
 import { RECORDS } from "./data/records.data";
+import { WARRIOR_HOUSE_LIST } from "./data/warrior-houses.data";
 import { mustBeString } from "./svg";
-import type { Chapter, CrestRecord, MotifFamily } from "./manifest.types";
+import type { Chapter, CrestRecord, MotifFamily, WarriorHouse } from "./manifest.types";
 
 /**
  * Every crest's record, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the
@@ -82,6 +83,20 @@ export const CHAPTERS: readonly Chapter[] = CHAPTER_LIST;
  */
 export const MOTIF_FAMILIES: readonly MotifFamily[] = FAMILY_LIST;
 
+/**
+ * Warrior houses and their confirmed crest links. Match a house to a crest record's `families` by Japanese name.
+ * Each link cites the sources for that house's use of the crest.
+ *
+ * @example
+ * ```ts
+ * import { WARRIOR_HOUSES, manifest } from "@johnmorrisdotca/kamon-crests/manifest";
+ *
+ * const asano = WARRIOR_HOUSES.find(({ ja }) => ja === "浅野");
+ * console.log(asano?.crests.map(({ id }) => manifest(id)?.name.ja));
+ * ```
+ */
+export const WARRIOR_HOUSES: readonly WarriorHouse[] = WARRIOR_HOUSE_LIST;
+
 const FAMILY_BY_ID: ReadonlyMap<string, MotifFamily> = new Map(FAMILY_LIST.map((one) => [one.id, one]));
 
 /**
@@ -122,4 +137,4 @@ export const variantsOf = (id: string): CrestRecord[] => {
   return record === null ? [] : RECORDS.filter((other) => other.family === record.family);
 };
 
-export type { Chapter, CrestName, CrestOrigin, CrestRecord, CrestRevision, CrestStats, FamilyUse, MotifFamily, MotifUse, RevisionsFile, UsedBy, VariantKind } from "./manifest.types";
+export type { Chapter, CrestName, CrestOrigin, CrestRecord, CrestRevision, CrestStats, FamilyUse, MotifFamily, MotifUse, RevisionsFile, UsedBy, VariantKind, WarriorHouse } from "./manifest.types";

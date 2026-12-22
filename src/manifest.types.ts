@@ -1,5 +1,7 @@
 // The shape of a crest's record in the manifest.
 
+import type { CrestId } from "./data/ids.data";
+
 /**
  * A name in both languages, with the Japanese's reading and its romaji.
  *
@@ -53,6 +55,32 @@ export interface FamilyUse {
   en: string;
   ja: string;
   reading?: string;
+}
+
+/**
+ * A warrior house, with a short description in English and Japanese and sources for each confirmed crest.
+ *
+ * @example
+ * ```ts
+ * import { WARRIOR_HOUSES, type WarriorHouse } from "@johnmorrisdotca/kamon-crests/manifest";
+ *
+ * const house: WarriorHouse | undefined = WARRIOR_HOUSES.find((entry) => entry.ja === "浅野");
+ * console.log(house?.crests.map(({ id }) => id));
+ * ```
+ */
+export interface WarriorHouse {
+  readonly en: string;
+  readonly ja: string;
+  /** The Japanese name in hiragana. */
+  readonly reading: string;
+  readonly about: { readonly en: string; readonly ja: string };
+  readonly crests: readonly {
+    readonly id: CrestId;
+    readonly sources: readonly {
+      readonly title: { readonly en: string; readonly ja: string };
+      readonly url: string;
+    }[];
+  }[];
 }
 
 /**

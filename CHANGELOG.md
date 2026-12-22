@@ -6,6 +6,14 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **Warrior houses.** The manifest exports `WARRIOR_HOUSES`, with short descriptions in English and Japanese and sources for each confirmed crest. 武家の短い紹介を英語と日本語で加え、確認できた家紋ごとに出典を付けました。
+
+### Changed
+
+- **Family links.** Restored Asano's ringed crossed feathers, named Asano on the Geishu form, cited the plain crossed feathers, removed Fukushima from three scales, moved Hojo scales to the Odawara Hojo, and added Hatakeyama to two bars and Tsutsui to the plum bowl. 浅野・福島・北条・畠山・筒井と家紋の結びつきを見直しました。
+
 ## [1.19.0] - 2026-12-22
 
 ### Added
