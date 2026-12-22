@@ -62,7 +62,7 @@ const lines: Region[] = [
   bend({ c: [-33, -22.5], r: 10.5 }, 90, 270),
   bend({ c: [-20, -25], r: 8 }, 90, 270),
   bend({ c: [26, -42.25], r: 9.25 }, 90, -90),
-  bend({ c: [55.5, -45], r: 10.5 }, 90, -90), line(-34.5, 55.5, 51), line(-55.5, 55.5, 45.5),
+  bend({ c: [55.5, -45], r: 10.5 }, 90, -90), line(-34.5, 55.5, 52.2), line(-55.5, 55.5, 46),
 ];
 
 /** Where the plant stands before the stream: the outer edges of its outside stems, a white line further out, and all between them. */
@@ -74,6 +74,6 @@ const plantGap = [edge, seg(low, [-low[0], low[1]]), reversed(mirrored(edge)), s
 
 export function mizuOmodakaBuild(c: Builder): void {
   c.guideCircle(C0, R);
-  c.fill("sword-leaf", toPath(carve([stream], [...lines, plantGap]), { k: 1 }), "evenodd");
+  c.fill("stream", toPath(carve([stream], [...lines, plantGap]), { k: 1 }), "evenodd");
   standingOmodakaBuild(c, "sword-leaf", PLANT);
 }
