@@ -13,6 +13,7 @@ All notable changes to this project are written here. The format follows
 - **山谷の雪輪 (`yamatani-no-yukiwa`).** A star of six lozenges with a jagged leaf of ruled lines standing in each of its notches, from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、六つの菱の星のくぼみごとに、定規の線で作るぎざぎざの葉を立てた山谷の雪輪を描きました。
 - **織り四つ山形 (`yotsu-yamagata-ori`).** Four chevron bands woven in two pairs, two closing a lozenge and two with their points at the centre, from the second cell labelled 四ッ山がた in frame 28 of the 1892 crest book. 1892年の紋帳の28コマ「四ッ山がた」から、菱形を作る二つの山形と、先を中心で合わせた二つの山形を、上下に組んで描きました。
 - **中入り五つ金輪 (`itsutsu-kanawa-naka`).** Five linked rings, one in the middle and four round it, from the cell labelled 五ッかなワ in frame 16 of the 1892 crest book. 1892年の紋帳の16コマ「五ッかなワ」から、まん中に一つ、まわりに四つの輪をつないだ金輪を描きました。
+- **丸に一つ鱗 (`maru-ni-hitotsu-uroko`).** One flat triangle in a ring, from frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、輪の中に平たい三角形を一つ置いた紋を描きました。
 
 ## [1.18.0] - 2026-12-21
 

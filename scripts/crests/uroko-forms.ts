@@ -1,4 +1,5 @@
 import { SHINSEN_MONCHO } from "./books.ts";
+import { maruNiHitotsuUrokoBuild } from "./drawn/maru-ni-hitotsu-uroko.ts";
 import * as drawn from "./drawn/uroko-forms.ts";
 import { defineCrest } from "./util.ts";
 
@@ -75,4 +76,22 @@ export const ryoMitsuUroko = defineCrest({
     "Read from its own cell, in its pixels, at the middle of the printed lines. A scale is about 138 across at its corners and 100 at its foot, 80 from the corners to the foot; its point stands 24 above the corners (20 in the front scale, 24 and 27 in the lower two) and its dips 8 below them, 32 out from the middle. The inner triangle rises from a base 24 across on the foot to 3 above the corners. The ribs, three a side, run from 22 to 66 below the corners (21 to 59 in the front scale, about 24 to 76 in the lower two), 27, 40 and 53 out at their tops, and point to a spot 155 below the corners. The lower pair's corners meet under the front scale, whose foot lies on their corner line. The print's three scales differ by up to 10 in these sizes (the front scale is shallower, its corners 8 apart in height), and its ribs are uneven in number, length and spacing; the drawing makes the three scales exactly equal and each exactly symmetric, with three ribs a side, and sets the crest's centre on the smallest circle that holds it. The printed lines, about 3 pixels wide, are white gaps 3 pixels wide (2 units of the 200 page), and the white that parts the front scale from the two behind is as wide, ruled on lines set off from its foot and sides.",
   source: { ...SHINSEN_MONCHO, frame: 14, place: { en: "right page, fourth row, first column from the right: りやう三ッうろこ", ja: "右頁、四段目、右から一列目「りやう三ッうろこ」" }, read: "2026-12-09", measured: true },
   build: drawn.ryoMitsuUrokoBuild,
+});
+
+export const maruNiHitotsuUroko = defineCrest({
+  id: "maru-ni-hitotsu-uroko",
+  name: { en: "One scale in a ring", ja: "丸に一つ鱗" },
+  reading: "まるにひとつうろこ",
+  romaji: "maru ni hitotsu uroko",
+  frame: "ring-medium",
+  motifs: [{ motif: "scale", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["丸ニ一ッうろこ"],
+  source: { ...SHINSEN_MONCHO, frame: 25, place: { en: "left page, first row, third column from the right: 丸ニ一ッうろこ (measured, and drawn with compass and ruler)", ja: "左頁、一段目、右から三列目「丸ニ一ッうろこ」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-22", measured: true },
+  measured: "From the cell, with a circle fitted to the ring's outer line taken as 96 units (1.61 pixels to a unit). The cell shows one flat triangle in a ring, its apex up and its base level, printed in outline and read as black. The label beside it is 丸ニ一ッうろこ: a small ニ and under it the one stroke of 一 above ッ. The two are easily read together as 三, but the picture shows one scale. In the print the triangle's apex stands 51 above the middle, its base 28.5 below, and its base corners 75 to either side, 80 from the middle, where they touch the ring's inner line; the ring's two lines are 96 and 83.5 from the middle. Ours keeps the package's ring and the white inside it (rule 6), so the base corners stand 75.7 from the middle, a white line off the ring, and the triangle is the print's drawn in about the middle by the same part: its apex 48 above and its base 27 below.",
+  construction: {
+    en: "Strike the ring, and inside it the circle the scale reaches to, a white line off the ring. Rule the upright line through the centre and strike a circle of radius 48 to mark the apex on it. Rule a level line 27 below the centre: where it meets the reach circle are the two base corners. Rule the two sides from the apex to the base corners.",
+    ja: "輪を描き、その内側に、輪から白い線の幅だけ離して、鱗がとどく円を描きます。中心を通る縦の線を引き、半径48の円を描いて、線の上に頂点の印をつけます。中心から27下に横の線を引きます。その線が、鱗がとどく円と交わる二つの点が底の角です。頂点から二つの底の角へ線を引きます。",
+  },
+  build: maruNiHitotsuUrokoBuild,
 });
