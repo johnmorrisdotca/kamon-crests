@@ -34,6 +34,9 @@ All notable changes to this project are written here. The format follows
 - **一つ蔓葵 (`hitotsu-tsuru-aoi`).** Two vines curl into a circle round one upright hollyhock leaf. Vectorised from frame 36 of the 1892 crest book. 二本の蔓が輪になり、中に葵の葉が一枚立つ紋です。1892年の紋帳の36コマから描き起こしました。
 - **変わり四つ粟 (`kawari-yotsu-awa`).** Four hollow millet heads stand round an open cross. Vectorised from frame 35 of the 1892 crest book. 中を抜いた粟の穂四つが十字形のすき間を囲む紋です。1892年の紋帳の35コマから描き起こしました。
 - **花付き二葉葵 (`hanatsuki-futaba-aoi`).** A two-leaved hollyhock with a flower, a small leaf and a spray of buds. Vectorised from frame 36 of the 1892 crest book. 葉が二枚の葵に、花と小さな葉とつぼみの房が付いた紋です。1892年の紋帳の36コマから描き起こしました。
+- **竹輪に三階松 (`takewa-ni-sangai-matsu`).** A pine with two crowns stands inside a ring of six bamboo lengths. Drawn from frame 31 of the 1892 crest book. 六本の竹をつないだ輪の中に、二段の松が立つ紋です。1892年の紋帳の31コマから描きました。
+- **切竹笹 (`kiri-take-zasa`).** A cut bamboo cane with two joints carries two sprays of five leaves and small bare twigs. Vectorised from frame 37 of the 1892 crest book. 節の二つある切り竹に、五枚葉の笹が二か所と、葉のない小枝が付いた紋です。1892年の紋帳の37コマから描き起こしました。
+- **丸に割り柊 (`maru-ni-wari-hiiragi`).** Two holly leaves with crossed stalks face each other round a pointed opening, inside a ring. Vectorised from frame 44 of the 1892 crest book. 輪の中で、軸を交わらせた柊の葉二枚が向かい合う紋です。1892年の紋帳の44コマから描き起こしました。
 
 ### Changed
 
