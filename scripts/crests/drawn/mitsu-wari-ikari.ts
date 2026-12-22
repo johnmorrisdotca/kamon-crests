@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, angleOf, arcTo, carveWhere, disc, inside, lineLine, onCircle, rotated, seg, toPath, vdist, vsub } from "../../construct/compass.ts";
+import { DEG, angleOf, arcTo, carveWhere, disc, inside, lineLine, onCircle, seg, toPath, vdist, vsub } from "../../construct/compass.ts";
 import type { Piece, Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 
@@ -49,15 +49,19 @@ const field = disc([0, 0], inner - white);
 const guard = disc(eye, 17 + white);
 const arms = carveWhere([...flukes, ...field, ...guard], (p) => inside(flukes, p) && inside(field, p) && !inside(guard, p));
 
-const turned = (region: Region, turn: number): Region => region.map((piece) => rotated(piece, -turn * DEG));
-const rim = [disc([0, 0], 96), disc([0, 0], inner)];
-const eyes = [0, 120, 240].map((turn) => [turned(disc(eye, 17), turn), turned(disc(eye, 11.5), turn)]);
-const frame = carveWhere([...rim.flat(), ...eyes.flat(2)], (p) => inside(rim[0], p) && (!inside(rim[1], p) || eyes.some(([outer, opening]) => inside(outer, p) && !inside(opening, p))));
+const lap = disc([0, 0], inner + 1);
+const ring = [disc(eye, 17), disc(eye, 11.5)];
+const halfEye = carveWhere([...ring.flat(), ...lap], (p) => inside(lap, p) && inside(ring[0], p) && !inside(ring[1], p));
 
 export const mitsuWariIkariBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
   c.guideCircle(C0, inner);
-  c.fill(motif, toPath(frame, { k: 1 }), "evenodd");
-  for (const turn of [0, 120, 240]) c.group(() => c.fill(motif, toPath(arms, { k: 1, turn }), "evenodd"));
+  c.fill(motif, toPath([disc([0, 0], 96), disc([0, 0], inner)], { k: 1 }), "evenodd");
+  for (const turn of [0, 120, 240]) {
+    c.group(() => {
+      c.fill(motif, toPath(halfEye, { k: 1, turn }), "evenodd");
+      c.fill(motif, toPath(arms, { k: 1, turn }), "evenodd");
+    });
+  }
 };
