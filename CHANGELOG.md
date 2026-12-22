@@ -14,6 +14,7 @@ All notable changes to this project are written here. The format follows
 - **対い蝶 (`mukai-cho`).** Two swallowtails standing face to face, each the mirror of the other. 二羽の揚羽蝶が向かい合って立つ、左右対称の紋です。
 - **光琳蝶 (`korin-cho`).** A butterfly from the side with its wings raised, in the Kōrin manner. 羽を立てた蝶を横から見た、光琳風の紋です。
 - **三つ小蝶 (`mitsu-kocho`).** Three small butterflies in a ring, heads inward, their wing tips close but not touching. 頭を中へ向けた小さな蝶を三羽、輪の形に並べた紋です。羽の先は、近づいてもふれません。
+- **左右の対い蝶 (`sayu-no-mukai-cho`).** Two butterflies from above, facing each other from the left and the right, their wings making a circle. 上から見た二羽の蝶が左右で向かい合い、羽で円を作る紋です。
 
 ## [1.21.0] - 2026-12-22
 

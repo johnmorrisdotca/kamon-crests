@@ -929,7 +929,7 @@
   {"frame": 34, "page": "R", "row": 4, "col": 4, "label": "三ッこてふ", "name": "三つ小蝶", "reading": "みつこちょう", "family": "蝶", "labelConfidence": "sure", "ourId": null},
   {"frame": 34, "page": "L", "row": 1, "col": 1, "label": "丸に上羽てふ", "name": "丸に上羽蝶", "reading": "まるにあげはちょう", "family": "蝶", "labelConfidence": "sure", "ourId": "maru-ni-agehacho"},
   {"frame": 34, "page": "L", "row": 1, "col": 2, "label": "三ッよせてふ", "name": "三つ寄せ蝶", "reading": "みつよせちょう", "family": "蝶", "labelConfidence": "sure", "ourId": null},
-  {"frame": 34, "page": "L", "row": 1, "col": 3, "label": "むすびてふ", "name": "結び蝶", "reading": "むすびちょう", "family": "蝶", "labelConfidence": "sure", "ourId": null},
+  {"frame": 34, "page": "L", "row": 1, "col": 3, "label": "むかひてふ", "name": "対い蝶", "reading": "むかいちょう", "family": "蝶", "labelConfidence": "sure", "ourId": null},
   {"frame": 34, "page": "L", "row": 1, "col": 4, "label": "三ッたちてつせん", "name": "三つ立ち鉄線", "reading": "みつたちてっせん", "family": "鉄線", "labelConfidence": "sure", "ourId": "mitsu-tachi-tessen"},
   {"frame": 34, "page": "L", "row": 2, "col": 1, "label": "上下のむすびてふ", "name": "上下の結び蝶", "reading": "じょうげのむすびちょう", "family": "蝶", "labelConfidence": "sure", "ourId": "joge-no-musubicho"},
   {"frame": 34, "page": "L", "row": 2, "col": 2, "label": "むすびてふ", "name": "結び蝶", "reading": "むすびちょう", "family": "蝶", "labelConfidence": "sure", "ourId": "musubicho"},

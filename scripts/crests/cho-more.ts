@@ -4,6 +4,7 @@ import { kawariGenjiChoBuild } from "./drawn/kawari-genji-cho.ts";
 import { korinChoBuild } from "./drawn/korin-cho.ts";
 import { mitsuKochoBuild } from "./drawn/mitsu-kocho.ts";
 import { mukaiChoBuild } from "./drawn/mukai-cho.ts";
+import { sayuNoMukaiChoBuild } from "./drawn/sayu-no-mukai-cho.ts";
 import { yoroiChoBishiBuild } from "./drawn/yoroi-cho-bishi.ts";
 import { defineCrest } from "./util.ts";
 
@@ -149,4 +150,28 @@ export const mitsuKocho = defineCrest({
     ja: "三羽の小さな蝶を、円を三等分した位置に、頭を中へ向けて置きます。真ん中は広く空け、となり合う羽の先は、ふれずに近づけます。前の羽は模様のない、先のとがった形で、後ろに短い羽がつきます。丸い頭に輪の目を二つ、先のとがった胴に白い線を一本入れ、目から伸びる二本の触角は先を内側へ巻きます。",
   },
   build: mitsuKochoBuild,
+});
+
+export const sayuNoMukaiCho = defineCrest({
+  id: "sayu-no-mukai-cho",
+  name: { en: "Left and right facing butterflies", ja: "左右の対い蝶" },
+  reading: "さゆうのむかいちょう",
+  romaji: "sayū no mukai chō",
+  frame: "none",
+  motifs: [{ motif: "butterfly", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["むかひてふ"],
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 34,
+    place: { en: "left page, first row, third column from the right: むかひてふ", ja: "左頁、一段目、右から三列目「むかひてふ」" },
+    read: "2026-12-22",
+    measured: true,
+  },
+  measured: "Measured from the frame at its full size. The print's four quarters differ a little, so each mark is their mean, and the two butterflies and their two sides are exact mirrors. Every printed quarter has two ringed eyes with two short arcs each, a double wavy line, four veins in the forewing and four in the hindwing. The book labels this cell むかひてふ, as it does the side-view pair on its right page; the name here adds 左右 (left and right), after 上下 (upper and lower) in the cell below it.",
+  construction: {
+    en: "Two butterflies seen from above face each other across an open middle, one at the left and one at the right, and their wings make a circle. Each forewing has two ringed eyes with two short arcs below them, a double wavy line and four veins. The hindwing has a scalloped edge and four veins. Two feelers follow the front edges of the wings, and their curled ends meet those of the other butterfly. The book labels it simply 'facing butterflies'.",
+    ja: "上から見た二羽の蝶を左右に置き、広く空けた真ん中をはさんで向かい合わせ、羽で円を作ります。前の羽には、短い弧を二本ずつそえた輪の目を二つ、波形の線を二本、筋を四本入れます。後ろの羽は縁を波形にし、筋を四本入れます。二本の触角は羽の前の縁に沿い、巻いた先が相手の触角の先と出会います。紋帳での名前は「むかひてふ」だけです。",
+  },
+  build: sayuNoMukaiChoBuild,
 });
