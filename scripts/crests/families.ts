@@ -529,10 +529,12 @@ const KIND_OF: Record<string, VariantKind> = {
   "mokko-ni-agehacho": "form",
   kurusu: "form",
   "mitsu-kurusu": "form",
+  "hana-suhama": "form",
 };
 
 /** A frame variant's plain twin, where the parts name two crests: the left and the right manji, the 五三桐 and the 五七桐, the fan and the five-rib fan, and the plain and the Kaga plum bowl have the same parts. */
 const TWIN_OF: Record<string, string> = {
+  "hana-suhama": "suhama",
   "itowa-ni-takara-musubi": "kaku-takara-musubi",
   "chu-mitsu-karigane": "kumiawase-mitsu-karigane",
   "maru-ni-igeta": "igeta",
