@@ -9,6 +9,7 @@ import { hiradoKajiBuild } from "./drawn/hirado-kaji.ts";
 import { kajiBuild } from "./drawn/kaji.ts";
 import { ichoBuild } from "./drawn/icho.ts";
 import { dakiHiiragiBuild, mitsuKenHiiragiBuild, hitotsuHiiragiBuild, narabiHiiragiBuild } from "./drawn/hiiragi.ts";
+import { hiiragiTomoeBuild } from "./drawn/hiiragi-tomoe.ts";
 import { momijiBuild } from "./drawn/leafy.ts";
 import { mitsuGashiwaBuild } from "./drawn/mitsu-gashiwa.ts";
 import { standingOmodakaBuild } from "./drawn/standing-omodaka.ts";
@@ -576,6 +577,26 @@ export const maruNiDakiHiiragi = defineCrest({
   build(c) {
     const inner = c.ring("ring-medium");
     dakiHiiragiBuild(c, "holly", inner - RING_GAP);
+  },
+});
+
+export const hiiragiTomoe = defineCrest({
+  id: "hiiragi-tomoe",
+  measured: "The 柊ともゑ of the 1892 crest book (frame 44, right page, row 1, column 2 from the right), measured as numbers only, in units of the radius at the leaves' tips. Three holly leaves wind round a disc about 0.11 across its radius, a third of a turn apart. Each leaf's midrib leaves the disc, turns down round a circle about 0.27 across its radius, and climbs a larger circle that touches it, about 0.89, to the leaf's tip on the rim. Between two leaves a line runs from the disc to the next leaf's tip, along a circle about 0.62 across its radius, with a heart about 0.22 wide on it and two drops hanging under the heart. The outer edge runs clockwise from the tip: the tip's round back for about 38 degrees, then four spines like flames about 19 degrees apart, each with a small round bay about 0.17 deep before it, and a deeper bay under the next leaf's tip. Veins leave the midrib on both sides, most of them forked. The book draws it in outline and unevenly: the upper right leaf is the smallest and the clearest, the left and the lower leaves reach up to 0.06 further out, the spines differ in size and lean, and the three lines between the leaves carry a heart with two drops (upper right), two spines and a pointed bud (left) and a round bud and two flames (below). Ours is regular: three equal leaves, each the upper right leaf with its heart, its drops and its veins, and four equal spines; solid, as a crest is worn, every printed line a white line, the heart and the drops left white as the gaps between one leaf's edge and the next",
+  name: { en: "Holly leaves in a tomoe", ja: "柊巴" },
+  reading: "ひいらぎともえ",
+  romaji: "hiiragi tomoe",
+  frame: "none",
+  motifs: [{ motif: "holly", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["hiiragi", "holly", "holly osmanthus", "holly tomoe", "柊", "ひいらぎ", "柊ともゑ"],
+  construction: {
+    en: "Three holly leaves wind round a small disc in the middle, a third of a turn apart, like the commas of a tomoe. Each leaf rises from the white ring about the disc and ends in a tip on the rim. A white line parts each leaf from the one before it: an arc of a circle through the centre, from the ring to the leaf's tip. On it stands a white heart, its point toward the tip: two round lobes, and two sides ruled from the point to the lobes' far sides. Two white drops hang under the heart on the leaf's own side, each a round end and two sides ruled from its point to touch the round. A leaf's outer edge runs clockwise from its tip: first along the rim, then the tip's round back, then four spines like flames. Each spine has a small round bay before it, which touches the back before it; a hollow side, an arc from the bay out to the point; and a round back, a circle of one width from the point down to the next bay. The last back runs into a deeper bay under the next leaf's tip. The midrib is a white line along a circle from the ring, down and round, then along a larger circle that touches it, up to the tip. White veins are ruled from the midrib, each as long as a circle about its start, and a fork is ruled from most of them to a circle about where it leaves the vein. The upper right leaf is built first, then the other two where they stand, clockwise, then the disc.",
+    ja: "柊の葉三枚が、まん中の小さい丸のまわりを、巴のように回る紋です。葉は三分の一回転ずつ離して置きます。葉は丸のまわりの白い輪から始まり、外の円の上の葉先で終わります。葉と前の葉の間は、白い線で分けます。この線は中心を通る円の弧で、白い輪から葉先まで引きます。線の上には、先を葉先に向けた白いハートを置きます。ハートは丸い山二つと、先から山の遠い側へ引いた二本の直線でできています。ハートの下には、葉の側に白いしずくが二つ下がります。しずくは、丸い先と、とがった先から丸に接するように引いた二本の直線でできています。葉の外の縁は、葉先から時計回りに進みます。はじめは外の円に沿い、次に葉先の丸い背、そのあとに炎のようなとげが四つ続きます。とげの手前には、前の背に接する小さい丸いへこみがあります。へこみからとげの先までは内側の辺で、弧で引きます。とげの丸い背は同じ幅の円の弧で、先から次のへこみまで下がります。最後の背は、次の葉先の下の深いへこみにつながります。まん中の白い葉脈は、白い輪から円に沿って下へ回り、それに接する大きい円に沿って葉先まで上がります。白い葉脈は、まん中の葉脈からまっすぐ引き、長さはその始まりを中心にした円までです。多くの葉脈からは枝を一本引き、長さは分かれるところを中心にした円までです。右上の葉を先に作図し、残りの二枚をその場で時計回りに作図してから、丸を作図します。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, first row, second column counted from the right: 柊ともゑ (measured, and drawn with compass and ruler)", ja: "右頁、一段目、右から二列目「柊ともゑ」（寸法を測り、コンパスと定規で描いたもの）" }, read: "2026-12-22", measured: true },
+  build(c) {
+    hiiragiTomoeBuild(c, "holly");
   },
 });
 
