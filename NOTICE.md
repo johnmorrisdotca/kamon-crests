@@ -1464,3 +1464,10 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 細輪に三つ杜若 (`hosowa-ni-mitsu-kakitsubata`) was measured from [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (right page, fourth row, fourth column from the right, 細わニ三ッ杜若), read on 2026-12-22. 1892年の紋帳17コマ（右頁、四段目、右から四列目「細わニ三ッ杜若」）を2026年12月22日に読み、寸法を測りました。
 
 一つ折れ芭蕉の丸 (`hitotsu-ore-basho-no-maru`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, first row, second column from the right, 一ッばせを丸), read on 2026-12-22. 1892年の紋帳8コマ（右頁、一段目、右から二列目「一ッばせを丸」）を2026年12月22日に読み、寸法を測りました。
+抱き竹の丸 (`daki-take-no-maru`) was measured from [frame 37 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/37) (left page, second row, second column from the right, だき竹の丸), read on 2026-12-22. 1892年の紋帳37コマ（左頁、二段目、右から二列目「だき竹の丸」）を2026年12月22日に読み、寸法を測りました。
+
+丸に切竹笹 (`maru-ni-kiri-take-zasa`) was measured from [frame 37 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/37) (left page, first row, second column from the right, 丸に切竹笹), read on 2026-12-22. 1892年の紋帳37コマ（左頁、一段目、右から二列目「丸に切竹笹」）を2026年12月22日に読み、寸法を測りました。
+
+丸に三つ笹 (`maru-ni-mitsu-sasa`) was measured from [frame 37 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/37) (left page, second row, fourth column from the right, 丸に三ッささ), read on 2026-12-22. 1892年の紋帳37コマ（左頁、二段目、右から四列目「丸に三ッささ」）を2026年12月22日に読み、寸法を測りました。
+
+吉田笹 (`yoshida-zasa`) was measured from [frame 38 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/38) (right page, second row, third column from the right, 吉田さゝ), read on 2026-12-22. 1892年の紋帳38コマ（右頁、二段目、右から三列目「吉田さゝ」）を2026年12月22日に読み、寸法を測りました。
