@@ -1,6 +1,6 @@
 import type { Builder } from "../../construct/builder.ts";
 import { thickSeg, toPath } from "../../construct/compass.ts";
-import { C0, R, parsePath } from "../../construct/geo.ts";
+import { C0, parsePath, R } from "../../construct/geo.ts";
 
 // The right-hand leaf, folded along its midrib, with the white lines between its veins left open.
 const LEAF = [

@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { C0, R, circle, parsePath } from "../../construct/geo.ts";
+import { C0, circle, parsePath, R } from "../../construct/geo.ts";
 
 // The blades and stalks of the left half.
 const BLADES = [

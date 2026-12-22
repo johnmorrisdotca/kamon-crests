@@ -1,8 +1,8 @@
 // 梅形沢瀉, frame 14 L r3c1. Five arrowhead leaves joined tip to tip close a plum outline; the kites between them are open.
 // The frame: x to the right, y up, in the page's own units. The upright kite and the leaf to its right are struck, then stepped round by fifths.
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, carve, circleCircle, circleThrough, disc, mirrored, nearest, onCircle, reversed, rotated, shortArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Circle, Region, V } from "../../construct/compass.ts";
+import { carve, circleCircle, circleThrough, DEG, disc, mirrored, nearest, onCircle, reversed, rotated, shortArc, thickSeg, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 
 const GAP = 2.2;

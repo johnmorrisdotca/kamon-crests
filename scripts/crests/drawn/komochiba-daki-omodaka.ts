@@ -1,8 +1,8 @@
 // 子持ち葉抱き沢瀉, frame 14 L r2c2. Two arrowhead leaves close a round about a flowering stem, and a young leaf lies over their feet.
 // The frame: x to the right, y up, in the page's own units. The right half is struck and the left one is its mirror.
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, arcTo, bowedArc, carve, circleCircle, disc, mirrored, nearest, reversedRun, thickArc, thickSeg, toPath, touch } from "../../construct/compass.ts";
 import type { Circle, Region, V } from "../../construct/compass.ts";
+import { arcTo, bowedArc, carve, circleCircle, DEG, disc, mirrored, nearest, reversedRun, thickArc, thickSeg, toPath, touch } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { blossom } from "./daki-omodaka.ts";
 

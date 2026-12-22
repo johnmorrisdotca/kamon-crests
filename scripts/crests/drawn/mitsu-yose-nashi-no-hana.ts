@@ -1,9 +1,9 @@
 import type { Builder } from "../../construct/builder.ts";
 import { WEIGHT } from "../../construct/builder.ts";
-import {
-  DEG, arcTo, carve, circleCircle, disc, mirrored, nearest, onCircle, reversedRun, rotated, thickSeg, toPath, touch,
-} from "../../construct/compass.ts";
 import type { Circle, Region, V } from "../../construct/compass.ts";
+import {arcTo, carve, circleCircle, 
+  DEG, disc, mirrored, nearest, onCircle, reversedRun, rotated, thickSeg, toPath, touch,
+} from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 
 const ORIGIN: V = [0, 0];

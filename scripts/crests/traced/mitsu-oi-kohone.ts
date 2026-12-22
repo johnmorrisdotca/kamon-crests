@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { C0, R, circle, parsePath } from "../../construct/geo.ts";
+import { C0, circle, parsePath, R } from "../../construct/geo.ts";
 
 // One spatterdock leaf with its stalk, the upper one: the outline is two thirds the upper leaf and one third the mean of the three.
 const LEAF = [

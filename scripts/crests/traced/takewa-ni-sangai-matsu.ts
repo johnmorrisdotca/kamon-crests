@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { C0, R, parsePath } from "../../construct/geo.ts";
+import { C0, parsePath, R } from "../../construct/geo.ts";
 
 // One length of cane, from the top joint to the next one counter-clockwise, with its sheath and two streaks.
 const CANE = [

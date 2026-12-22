@@ -1,9 +1,9 @@
 import type { Builder } from "../../construct/builder.ts";
 import { RING_GAP, WEIGHT } from "../../construct/builder.ts";
-import { bowedArc, carve, disc, onPage, seg, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Placing, V } from "../../construct/compass.ts";
-import { bookLeaf, fillBookLeaf } from "./aoi-book-leaf.ts";
+import { bowedArc, carve, disc, onPage, seg, thickSeg, toPath } from "../../construct/compass.ts";
 import type { BookLeaf } from "./aoi-book-leaf.ts";
+import { bookLeaf, fillBookLeaf } from "./aoi-book-leaf.ts";
 
 const LEAF: BookLeaf = {
   tip: 41,

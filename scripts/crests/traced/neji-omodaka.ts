@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { C0, R, circle, parsePath } from "../../construct/geo.ts";
+import { C0, circle, parsePath, R } from "../../construct/geo.ts";
 
 // One arrowhead leaf, the upper one: its body, and the ink between its two inner ribs, which the open notch parts.
 const LEAF = [

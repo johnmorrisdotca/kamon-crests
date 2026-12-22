@@ -1,8 +1,8 @@
 // 三つ蔓河骨, frame 33 R r2c3. Three ribbed leaves hang inside a ring of vine; beside each leaf's stalk a shoot leaves the vine and curls in.
 // The frame: x to the right, y up, in the page's own units. One leaf with its stalk and shoot is struck, then stepped round by thirds.
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, angleOf, bowedArc, carve, disc, thickArc, toPath, vadd, vmul, vsub, vunit } from "../../construct/compass.ts";
 import type { Circle, Placing, Region, V } from "../../construct/compass.ts";
+import { angleOf, bowedArc, carve, DEG, disc, thickArc, toPath, vadd, vmul, vsub, vunit } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { spatterdockLeaf } from "./spatterdock.ts";
 

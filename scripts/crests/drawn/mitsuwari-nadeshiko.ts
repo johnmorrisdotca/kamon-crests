@@ -1,6 +1,6 @@
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, arcTo, carve, carveWhere, circleThrough, disc, inside, mirrored, reversedRun, seg, shortArc, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Piece, Region, V } from "../../construct/compass.ts";
+import { arcTo, carve, carveWhere, circleThrough, DEG, disc, inside, mirrored, reversedRun, seg, shortArc, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 
 type Arc = Extract<Piece, { t: "A" }>;

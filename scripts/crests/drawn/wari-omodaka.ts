@@ -1,8 +1,8 @@
 // 割り沢瀉, frame 14 L r4c1. One arrowhead leaf split down the middle: two halves meet at the top and part below, a sprig in the split and two stalks under them.
 // The frame: x to the right, y up, in the page's own units. The right half is struck and the left one is its mirror.
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, arcTo, bowedArc, carve, disc, mirrored, onCircle, reversed, seg, thickArc, thickSeg, toPath, vadd, vmul, vsub } from "../../construct/compass.ts";
 import type { Circle, Region, V } from "../../construct/compass.ts";
+import { arcTo, bowedArc, carve, DEG, disc, mirrored, onCircle, reversed, seg, thickArc, thickSeg, toPath, vadd, vmul, vsub } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 
 const GAP = 2.2;

@@ -1,6 +1,6 @@
 import type { Builder } from "../../construct/builder.ts";
-import { bowedArc, carve, disc, moved, thickArc, thickSeg } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
+import { bowedArc, carve, disc, moved, thickArc, thickSeg } from "../../construct/compass.ts";
 import { fillPart, layerParts } from "../library/layers.ts";
 
 type Station = [x: number, y: number, bow?: number];

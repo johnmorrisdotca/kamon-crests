@@ -1,6 +1,6 @@
 import type { Builder } from "../../construct/builder.ts";
-import { bowedArc, carve, disc, pieceEnd, seg, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Piece, Region, V } from "../../construct/compass.ts";
+import { bowedArc, carve, disc, pieceEnd, seg, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
 import { C0 } from "../../construct/geo.ts";
 
 const motif = "ginkgo";
