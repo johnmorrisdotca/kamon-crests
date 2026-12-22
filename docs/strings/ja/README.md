@@ -765,6 +765,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `cov_title` | 収録状況 | Coverage |
 | demo `cov_blurb` | 家紋帳に載っている名前のある家紋を並べ、ここで描き終えたものを示します。描いた数が少ない種類が、次に描くものです。 | Every named crest the crest books list, and how many of them are drawn here. The families with the most still to draw are the thin ones. |
 | demo `cov_total` | {total}件中{have}件を描きました | {have} of {total} drawn |
+| demo `cov_book_total` | 紋帳に載っている{total}件の名前のうち、{have}件に対応する家紋を描きました。 | {have} of {total} names listed in the books have a drawing. |
 | demo `cov_chapters` | 分類 | Chapters |
 | demo `cov_chapter_all` | すべての分類 | All chapters |
 | demo `cov_ch_plants` | 植物紋 | Plants |
