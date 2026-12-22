@@ -2,6 +2,7 @@ import { RING_GAP } from "../construct/builder.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { chuwaNiTachiFukuroBuild } from "./drawn/chuwa-ni-tachi-fukuro.ts";
 import { itowaNiMaruFukuroBuild } from "./drawn/itowa-ni-maru-fukuro.ts";
+import { mitsuFukuroBuild } from "./drawn/mitsu-fukuro.ts";
 import { PAIRED_BAG_REACH, futatsuFukuroBuild, fukuroBuild, hosowaNiFutatsuFukuroBuild, itowaNiKakuFukuroBuild } from "./drawn/fukuro.ts";
 import { defineCrest } from "./util.ts";
 
@@ -122,4 +123,26 @@ export const itowaNiMaruFukuro = defineCrest({
   },
   source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "left page, second row, second column from the right: 糸ワニ丸ふくろ", ja: "左頁、二段目、右から二列目「糸ワニ丸ふくろ」" }, read: "2026-12-22", measured: true },
   build: itowaNiMaruFukuroBuild,
+});
+
+export const mitsuFukuro = defineCrest({
+  id: "mitsu-fukuro",
+  name: { en: "Three bags", ja: "三つ袋" },
+  reading: "みつふくろ",
+  romaji: "mitsu fukuro",
+  frame: "none",
+  motifs: [{ motif: "bag", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッふくろ"],
+  construction: {
+    en: "Strike the layout circle and three spokes. On the upright spoke draw one bag with its pouch to the middle: the tied neck across the spoke, the pouch below it, and the open mouth above it spreading to a scalloped rim on the circle. Turn the same bag to the other two spokes.",
+    ja: "割り付けの円と三本の軸を打ちます。上の軸に、胴を中心に向けた袋を一つ描きます。軸をまたいで首を結び、その下に胴、その上に開いた口を広げ、波形の縁を円に合わせます。同じ袋を残りの二本の軸に回します。",
+  },
+  measured: "The cell is an outline drawing about 320 pixels across. Each bag is tied 62.4 from the middle with a band 5.6 wide. Its pouch is 80 wide and comes to 7.9 from the middle. Its mouth spreads 58 degrees to each side of its spoke and its scalloped rim lies between 91.5 and 96 from the middle. Every white line is 1.8 wide.",
+  note: {
+    en: "The cloth is ink and each printed line is a white line. One bag was drawn from the means of the three printed bags, which differ by a few units, and both its sides are made alike. The print's top bag sits about 4 units lower than the other two, and its pouches touch near the middle; here a small gap is left between them.",
+    ja: "布を墨にし、図の線は白い線にしました。図の三つの袋は少しずつ形が違うので、三つを平均した袋を一つ描き、左右も同じ形にしました。図では上の袋が約4低く、胴どうしが中心の近くでふれていますが、ここでは少しすき間をあけました。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "left page, third row, first column from the right: 三ッふくろ", ja: "左頁、三段目、右から一列目「三ッふくろ」" }, read: "2026-12-22", measured: true },
+  build: mitsuFukuroBuild,
 });

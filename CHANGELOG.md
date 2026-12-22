@@ -9,6 +9,7 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **糸輪に丸袋 (`itowa-ni-maru-fukuro`).** A round drawstring bag with its cord tied in a bow, in a thread ring, from frame 32 of the 1892 crest book. 1892年の紋帳の32コマ「糸ワニ丸ふくろ」から、ひもをちょう結びにした丸い袋を糸輪の中に描きました。
+- **三つ袋 (`mitsu-fukuro`).** Three drawstring bags, pouches to the middle and open mouths round the outside, from frame 32 of the 1892 crest book. 1892年の紋帳の32コマ「三ッふくろ」から、胴を中心に向け、口を外に開いた袋を三つ描きました。
 
 ## [1.18.0] - 2026-12-21
 
