@@ -1,12 +1,12 @@
 // The entry @johnmorrisdotca/kamon-crests/manifest: every crest's record, with its names, reading, parts, families,
 // present-day users and the size of its drawing. Heavier than the main entry; load it when a page lists or searches.
 
-import { CHAPTER_LIST, FAMILY_LIST } from "./data/families.data";
+import { CHAPTER_LIST, FAMILY_LIST, TAG_LIST } from "./data/families.data";
 import { currentId } from "./current";
 import { RENAMED } from "./data/renamed.data";
 import { RECORDS } from "./data/records.data";
 import { mustBeString } from "./svg";
-import type { Chapter, CrestRecord, MotifFamily } from "./manifest.types";
+import type { Chapter, CrestRecord, CrestTag, MotifFamily } from "./manifest.types";
 
 /**
  * Every crest's record, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the
@@ -70,6 +70,18 @@ export const RENAMED_IDS: Readonly<Record<string, string>> = RENAMED;
 export const CHAPTERS: readonly Chapter[] = CHAPTER_LIST;
 
 /**
+ * The catalogue's tag vocabulary, with English and Japanese names, readings and parent ids.
+ *
+ * @example
+ * ```ts
+ * import { TAGS } from "@johnmorrisdotca/kamon-crests/manifest";
+ *
+ * console.log(TAGS.find(({ id }) => id === "bird")?.ja); // "鳥"
+ * ```
+ */
+export const TAGS: readonly CrestTag[] = TAG_LIST;
+
+/**
  * Every motif family, in the order of the books: by chapter, then by the reading of its name (gojūon). A family is the crests that are
  * versions of one motif: the wisteria (`fuji`), the paulownia (`kiri`), the tomoe. A family has at least one crest, its base.
  *
@@ -122,4 +134,4 @@ export const variantsOf = (id: string): CrestRecord[] => {
   return record === null ? [] : RECORDS.filter((other) => other.family === record.family);
 };
 
-export type { Chapter, CrestName, CrestOrigin, CrestRecord, CrestRevision, CrestStats, FamilyUse, MotifFamily, MotifUse, RevisionsFile, UsedBy, VariantKind } from "./manifest.types";
+export type { Chapter, CrestName, CrestOrigin, CrestRecord, CrestRevision, CrestStats, CrestTag, FamilyUse, MotifFamily, MotifUse, RevisionsFile, UsedBy, VariantKind } from "./manifest.types";

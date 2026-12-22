@@ -6,6 +6,25 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.20.0] - 2026-12-22
+
+### Added
+
+- **Bilingual tags for every crest.** Search for kinds of motifs such as birds or flowers, filter with `findCrests({ tag })`, and get labels from `TAGS` and counts from `facets().tags`. すべての家紋に日英のタグを追加しました。「鳥」や「花」など、紋の題材の種類で検索したり、タグで絞り込んだりできます。タグの名前は `TAGS`、家紋の数は `facets().tags` で取得できます。
+
+### Changed
+
+- **Guide lines are thinner and lighter.** The underdrawing is ruled at 0.4 instead of 0.8 and shown fainter, so the inked outline stands clear of it in a busy crest. 下書きの線を細く（0.8から0.4へ）、薄くしました。線の多い紋でも、墨の輪郭がはっきり見えます。
+- **The step note for a white line** now reads "Rule the two edges of the white line" (白い線の両側を引く).
+- **The catalogue has an Origin column.** `docs/catalogue.md` says `book` for a crest with a cell of its own in the 1892 crest book and `variant` for one with none, in a column of its own instead of a mark beside the id. 一覧（`docs/catalogue.md`）に出どころの列を加えました。紋帳に図のある紋は `book`、ない紋は `variant` です。
+
+### Fixed
+
+- **A white line is never inked.** The player used to draw each white line as a black bar as wide as the line and take it away at the fill. It now rules the line's two edges, thin, and the strip between them stays paper from the first stroke to the finished crest. This shows in the 590 crests that have white lines; no finished drawing changes. これまでは白い線を、その幅の黒い線で引いてから、塗るときに消していました。今は線の両側だけを細く引き、その間は最初から最後まで紙の白のままです。白い線のある590の紋で変わります。完成した紋は変わりません。
+- **A guide line is struck once.** Where a part is turned to another place, a guide that lands on one already there is not struck again, so lines through the centre no longer build up darker and thicker than the rest. 回した先で、すでにある線と同じ場所に重なる下書きの線は、もう一度引きません。中心を通る線だけが濃く太くなることがなくなりました。
+- **覗き梅鉢 (`nozoki-umebachi`) is redrawn from its cell.** The bottom of the crest had been misread: it showed thin loose rays where frame 24 of the 1892 crest book has a round heart on the ring and a fan of five broad cells parted by four white lines. The heart and the five cells are now drawn as the cell has them. 輪の下の部分を読みちがえていました。細いしべではなく、1892年の紋帳の24コマの図のとおり、輪の上の丸い芯と、四本の白い線で分けた五つの広い区画の扇を描き直しました。
+- **才槌菱 (`saizuchi-bishi`) counts 52 guide lines, not 51.** Two lines exactly a twentieth apart were counted as one. ちょうど二十分の一だけ離れた二本の線を一本と数えていました。
+
 ## [1.19.0] - 2026-12-22
 
 ### Added
@@ -2248,7 +2267,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.19.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.20.0...HEAD
+[1.20.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.19.0...v1.20.0
 [1.19.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.18.0...v1.19.0
 [1.18.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.17.0...v1.18.0
 [1.17.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.16.0...v1.17.0

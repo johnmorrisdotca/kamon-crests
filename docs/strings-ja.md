@@ -36,6 +36,66 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | search: motif `sword-leaf` | 沢瀉 | arrowhead |
 | search: `mitsumori` | 三つ盛り (みつもり) | Three clustered |
 | search: `floret` | 小花 (しょうか) | Floret |
+| tag `animal` | 動物 (どうぶつ) | Animal |
+| search: tag `animal` | 生き物 / いきもの | animals / creature / creatures |
+| tag `bird` | 鳥 (とり) | Bird |
+| search: tag `bird` | 鳥類 / ちょうるい / トリ | birds / avian |
+| tag `insect` | 昆虫 (こんちゅう) | Insect |
+| search: tag `insect` | 虫 / むし | insects / bug / bugs |
+| tag `fish-and-shellfish` | 魚介類 (ぎょかいるい) | Fish and shellfish |
+| search: tag `fish-and-shellfish` | 魚介 / ぎょかい / 魚 / さかな / 貝類 / かいるい | fish / fishes / shellfish / sea life |
+| tag `mythical-creature` | 架空の生き物 (かくうのいきもの) | Mythical creature |
+| search: tag `mythical-creature` | 伝説の生き物 / でんせつのいきもの | mythical creatures / legendary creature / legendary creatures |
+| tag `plant` | 植物 (しょくぶつ) | Plant |
+| search: tag `plant` | 草木 / くさき | plants / flora |
+| tag `flower` | 花 (はな) | Flower |
+| search: tag `flower` | お花 / おはな / ハナ | flowers / blossom / blossoms |
+| tag `tree` | 木 (き) | Tree |
+| search: tag `tree` | 樹木 / じゅもく | trees / woody plant |
+| tag `fruit-and-vegetable` | 果物や野菜 (くだものややさい) | Fruit and vegetable |
+| search: tag `fruit-and-vegetable` | 果物 / くだもの / 野菜 / やさい / 木の実 / きのみ | fruit / fruits / vegetable / vegetables / produce / nut / nuts |
+| tag `grass-and-leaf` | 草や葉 (くさやは) | Grass and leaf |
+| search: tag `grass-and-leaf` | 草 / くさ / 葉 / は / 葉っぱ / はっぱ | grass / grasses / leaf / leaves / foliage |
+| tag `grain` | 穀物 (こくもつ) | Grain |
+| search: tag `grain` | 穀類 / こくるい | grains / cereal / cereals |
+| tag `object` | 物 (もの) | Object |
+| search: tag `object` | 品物 / しなもの | objects / item / items |
+| tag `tool` | 道具 (どうぐ) | Tool |
+| search: tag `tool` | 用具 / ようぐ | tools / implement / implements |
+| tag `weapon` | 武器 (ぶき) | Weapon |
+| search: tag `weapon` | 武具 / ぶぐ | weapons / arms |
+| tag `armour` | 鎧や兜 (よろいやかぶと) | Armour |
+| search: tag `armour` | 鎧 / よろい / 兜 / かぶと / 甲冑 / かっちゅう | armor / protective gear |
+| tag `vessel` | 入れ物 (いれもの) | Vessel |
+| search: tag `vessel` | 容器 / ようき / 器 / うつわ | vessels / container / containers |
+| tag `clothing` | 衣服 (いふく) | Clothing |
+| search: tag `clothing` | 服 / ふく / かぶり物 / かぶりもの | clothes / garment / garments / headwear |
+| tag `building` | 建物 (たてもの) | Building |
+| search: tag `building` | 建築 / けんちく / 建造物 / けんぞうぶつ | buildings / architecture |
+| tag `vehicle` | 乗り物 (のりもの) | Vehicle |
+| search: tag `vehicle` | 乗物 / 交通 / こうつう | vehicles / transport / transportation |
+| tag `musical-instrument` | 楽器 (がっき) | Musical instrument |
+| search: tag `musical-instrument` | 音楽 / おんがく | musical instruments / music |
+| tag `toy-and-game` | おもちゃや遊び (おもちゃやあそび) | Toy and game |
+| search: tag `toy-and-game` | おもちゃ / 玩具 / がんぐ / 遊び / あそび | toy / toys / game / games / plaything / playthings |
+| tag `sky-and-weather` | 空や天気 (そらやてんき) | Sky and weather |
+| search: tag `sky-and-weather` | 空 / そら / 天気 / てんき / 気象 / きしょう | sky / skies / weather |
+| tag `sun-moon-and-stars` | 太陽や月や星 (たいようやつきやほし) | Sun, moon and stars |
+| search: tag `sun-moon-and-stars` | 天体 / てんたい | celestial bodies / heavenly bodies / astronomy |
+| tag `water` | 水 (みず) | Water |
+| search: tag `water` | 水の流れ / みずのながれ / ミズ | waters / flowing water |
+| tag `mountain-and-land` | 山や地形 (やまやちけい) | Mountain and land |
+| search: tag `mountain-and-land` | 山 / やま / 地形 / ちけい | mountain / mountains / land / landform / landforms |
+| tag `pattern` | 模様 (もよう) | Pattern |
+| search: tag `pattern` | 文様 / もんよう / 柄 / がら | patterns / ornament / ornaments |
+| tag `geometric-shape` | 図形 (ずけい) | Geometric shape |
+| search: tag `geometric-shape` | 形 / かたち / 幾何学模様 / きかがくもよう | geometric shapes / shape / shapes / geometry |
+| tag `written-character` | 文字 (もじ) | Written character |
+| search: tag `written-character` | 字 / じ / モジ | written characters / character / characters / letter / letters / writing |
+| tag `number` | 数字 (すうじ) | Number |
+| search: tag `number` | 数 / かず | numbers / numeral / numerals |
+| tag `religious-or-lucky-motif` | 信仰や縁起 (しんこうやえんぎ) | Religious or lucky motif |
+| search: tag `religious-or-lucky-motif` | 信仰 / しんこう / 縁起物 / えんぎもの / お守り / おまもり | religious symbol / religious symbols / lucky charm / lucky charms / auspicious |
 | term `none` | 枠なし (わくなし) | No frame |
 | term `none` about | 図柄だけで、まわりに枠がありません。 | The motif stands on its own, with nothing round it. |
 | term `ring-thread` | 糸輪 (いとわ) | Thread ring |
@@ -817,7 +877,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `chu-kage-ebira-ume` construction | 二重の輪郭の花びら三枚の上に、浅い扇形に雄しべを広げます。開いたがくから茎を下へ、片側へ曲げます。 | Three double-edged lobes sit under a shallow fan of stamens. The calyx is open and the stalk turns down to one side. |
 | `chu-kage-ebira-ume` source, place | 右頁、二段目、右から四列目「中かげゑびら梅」 | right page, second row, fourth column from the right: 中かげゑびら梅 |
 | `nozoki-umebachi` name | 覗き梅鉢 (のぞきうめばち) | Peeping plum bowl |
-| `nozoki-umebachi` construction | 輪の下の縁から花びらを三枚のぞかせます。中央の花びらは円で、両脇の花びらは輪の内側の円で切ります。丸い中心の上端と短いしべだけを見せます。 | Three petals peek up above the lower rim. The middle petal is a disc and the next two are clipped by the circle inside the ring. Only the top of the heart and a few short rays show. |
+| `nozoki-umebachi` construction | 輪の下の縁から花びらが三枚のぞきます。中央の花びらは円のまま、両脇の円と丸い芯は輪の内側で切ります。扇は芯から一本の外弧まで広がり、両脇の円に沿って輪の縁まで下ります。定規で引いた四本の白い仕切りで、扇を五つの墨の区画に分けます。 | Three petals peek above the lower rim. The middle petal is a full disc, and the rim clips the side discs and the flower's circular heart. The fan runs from the heart to a single outer arc and down along the side discs to the rim. Four ruled white partings divide it into five solid cells. |
+| `nozoki-umebachi` note | 24コマ、左頁、二段目、右から三列目の図で、芯の中心から見た仕切りの中心は、垂直から左へ約52度と20度、右へ約18度と55度です。仕切りの幅は2.5単位とし、中心を垂直から左右それぞれ54度と19度にそろえました。芯の半径は18で、中心は輪の中心から96単位下です。扇の外弧は、輪の中心から18単位下を中心とする半径48の測定円の下側の弧です。この円弧を扇全体に通したため、原図で中央の花びらに接する箇所には白が残ります。標準の細輪の幅は6.4単位です。 | In frame 24, left page, second row, third from the right, the divider midlines seen from the heart's centre are about 52° left, 20° left, 18° right and 55° right of upright. The drawn partings are 2.5 units wide, centred at 54° and 19° on each side for exact mirror symmetry. The heart has radius 18 and is centred 96 units below the ring centre. The crown uses the lower arc of the measured circle of radius 48, centred 18 units below the ring centre. Continuing that single arc across the fan leaves white under the middle disc where the print joins it. The standard thin ring is 6.4 units wide. |
 | `nozoki-umebachi` source, place | 左頁、二段目、右から三列目「のぞきむめばち」 | left page, second row, third column from the right: のぞきむめばち |
 | `nozoki-muko-ume` name | 覗き向こう梅 (のぞきむこううめ) | Peeping front-facing plum blossom |
 | `nozoki-muko-ume` construction | 重なった五枚の花びらが、細い輪の下からのぞきます。縁から見える花の中心を起点に、しべを十三本扇形に広げます。 | Five overlapping petals peek up from the bottom of a thin ring. Thirteen stamens fan out from the part of the heart above the rim. |

@@ -990,7 +990,7 @@
   "noshi-no-maru": [{"revision":1,"version":"0.36.0","hash":"1233c5de71ac34a2"}],
   "nozoki-muko-ume": [{"revision":1,"version":"1.17.0","hash":"a5168ecd636c3644"}],
   "nozoki-sekichiku": [{"revision":1,"version":"0.30.0","hash":"13e15c88e08987ea"}],
-  "nozoki-umebachi": [{"revision":1,"version":"0.25.0","hash":"b8b2ef1b3715be57"}],
+  "nozoki-umebachi": [{"revision":1,"version":"0.25.0","hash":"b8b2ef1b3715be57"},{"revision":2,"version":"1.20.0","hash":"631a560767e39b4b"}],
   "nusa-ogi": [{"revision":1,"version":"0.35.0","hash":"69b40529cfadc437"}],
   "oawase-mitsu-kuwagata": [{"revision":1,"version":"0.32.0","hash":"b6d17aff10b60de3"}],
   "oboro-kuyo": [{"revision":1,"version":"0.32.0","hash":"02f5fd7232a01457"}],
