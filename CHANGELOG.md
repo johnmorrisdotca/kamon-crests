@@ -9,6 +9,7 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **三つ末広 (`mitsu-suehiro`).** Three open fans turned about the centre in a fine ring, each with a broad straight stick, a fine bowed one and five stick ends behind its pivot, from the 1892 book’s 三ッ末ひろ cell (frame 35). 1892年の紋帳の35コマの「三ッ末ひろ」から、細い輪の中に開いた扇を三つ並べた三つ末広を加えました。扇にはそれぞれ、太くまっすぐな親骨と、細く少しふくらんだ親骨があり、要の後ろに五本の骨尻が開きます。
+- **重ね熨斗 (`kasane-noshi`).** Three noshi bundles laid over one another about a round knot, each a tied bundle of strips with a pointed panel at its head and a looped end hanging opposite it, from the 1892 book’s かさねのし cell (frame 26). 1892年の紋帳の26コマの「かさねのし」から、丸い結び目のまわりに三つの熨斗を重ねた重ね熨斗を加えました。熨斗はそれぞれ、帯で束ねた細い筋と先のとがった頭を持ち、その向かい側に輪になった端が下がります。
 
 ## [1.18.0] - 2026-12-21
 
