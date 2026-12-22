@@ -9,6 +9,7 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **二葉振り分け葵 (`futaba-furiwake-aoi`).** Two hollyhock leaves side by side in a ring, one tip up and one tip down, each on a stalk that sweeps round into the ring, from frame 36 of the 1892 crest book. 1892年の紋帳の36コマから、輪の中に葵の葉を二枚、上向きと下向きに並べ、それぞれの茎が弧を描いて輪につながる紋を描きました。
+- **花付き五つ葵 (`hanatsuki-itsutsu-aoi`).** Five hollyhock leaves around a round centre with a flower between each pair, from frame 37 of the 1892 crest book. 1892年の紋帳の37コマから、丸い中心のまわりに葵の葉を五枚置き、葉の間に花を一つずつ置いた紋を描きました。
 
 ## [1.18.0] - 2026-12-21
 
