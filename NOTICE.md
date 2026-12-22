@@ -61,6 +61,7 @@ share-alike source. No raster is embedded. The shapes of the crests are describe
 
 ### The period book
 
+- 三つ重ね掛け雲 (`mitsu-kasane-kake-gumo`) was vectorised from [frame 27](https://dl.ndl.go.jp/pid/780550/1/27), left page, first row, first column from the right (三ッかさねかけ雲). Read 2026-12-22. / 2026年12月22日に27コマ左頁一段目右から一列目を確認しました。
 - 中立ち波 (`chutachi-nami`) was vectorised from [frame 23](https://dl.ndl.go.jp/pid/780550/1/23), left page, fourth row, second column from the right (中立浪). Read 2026-12-22. / 2026年12月22日に23コマ左頁四段目右から二列目を確認しました。
 - 踊り波 (`odori-nami`) was vectorised from [frame 23](https://dl.ndl.go.jp/pid/780550/1/23), left page, third row, first column from the right (おどりなみ). Read 2026-12-22. / 2026年12月22日に23コマ左頁三段目右から一列目を確認しました。
 - 三つ割り波 (`mitsuwari-nami`) was vectorised from [frame 23](https://dl.ndl.go.jp/pid/780550/1/23), left page, second row, second column from the right (三ッワリなみ). Read 2026-12-22. / 2026年12月22日に23コマ左頁二段目右から二列目を確認しました。
