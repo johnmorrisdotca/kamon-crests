@@ -421,9 +421,6 @@ modules.push(futabaAoi);
 import * as hanatsukiFutabaAoi from "./hanatsuki-futaba-aoi.ts";
 modules.push(hanatsukiFutabaAoi);
 
-import * as ineBishi from "./ine-bishi.ts";
-modules.push(ineBishi);
-
 import * as futatsuIne from "./futatsu-ine.ts";
 modules.push(futatsuIne);
 

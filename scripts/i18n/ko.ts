@@ -45,7 +45,6 @@ export default {
     "icho-zuru": "은행잎 학",
     "chigai-ine": "엇갈린 벼 이삭",
     "ine-no-maru": "벼의 원형",
-    "ine-bishi": "벼 마름모",
     "futatsu-ine": "볏단 둘",
     "ume-bachi": "매화 사발 (우메바치)",
     "goyo-ume": "다섯 구획의 매화",

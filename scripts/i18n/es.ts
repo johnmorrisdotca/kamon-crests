@@ -45,7 +45,6 @@ export default {
     "icho-zuru": "Grulla de ginkgo",
     "chigai-ine": "Espigas de arroz cruzadas",
     "ine-no-maru": "Tallos de arroz en círculo",
-    "ine-bishi": "Rombo de arroz",
     "futatsu-ine": "Dos gavillas de arroz",
     "ume-bachi": "Cuenco de flor de ciruelo",
     "goyo-ume": "Flor de ciruelo de cinco secciones",

@@ -28,7 +28,6 @@ All notable changes to this project are written here. The format follows
 - **向かい波 (`mukai-nami`).** Pairs of inward-curling waves face each other in four tiers. The lowest pair joins in a broad swell with white waterlines inside it. Drawn from frame 23 of the 1892 crest book. 内向きに巻く波を左右から向かい合わせ、四段に重ねます。いちばん下の二つは広いうねりでつながり、その中に白い波の線を引きます。 1892年の紋帳の23コマから描きました。
 - **抱き粟 (`daki-awa`).** Two millet plants with four ears and long blades embrace in a circle. Vectorised from frame 35 of the 1892 crest book. 穂が四本ある二本の粟が、長い葉と一緒に抱き合って円を作る紋です。1892年の紋帳の35コマから描き起こしました。
 - **二つ稲 (`futatsu-ine`).** Two bound rice sheaves bow round an open centre. Drawn from frame 5 of the 1892 crest book. 結んだ稲の束二つが円を作る紋です。1892年の紋帳の5コマから描きました。
-- **稲菱 (`ine-bishi`).** Two small rice sheaves turn inside a lozenge. Drawn from frame 5 of the 1892 crest book. 菱の中で、小さな稲の束二つが向きを変えて並ぶ紋です。1892年の紋帳の5コマから描きました。
 - **二葉葵 (`futaba-aoi`).** Two hollyhock leaves hang from arching stalks on one twig. Vectorised from frame 36 of the 1892 crest book. 一本の小枝から弓なりに伸びた茎に、葵の葉が二枚下がる紋です。1892年の紋帳の36コマから描き起こしました。
 - **丸に左離れ葵 (`maru-ni-hidari-hanare-aoi`).** Three hollyhock leaves on a split foot stand inside a ring. Drawn from frame 36 of the 1892 crest book. 輪の中で、白い線で分けた根もとから葵の葉が三枚立つ紋です。1892年の紋帳の36コマから描きました。
 - **一つ蔓葵 (`hitotsu-tsuru-aoi`).** Two vines curl into a circle round one upright hollyhock leaf. Vectorised from frame 36 of the 1892 crest book. 二本の蔓が輪になり、中に葵の葉が一枚立つ紋です。1892年の紋帳の36コマから描き起こしました。

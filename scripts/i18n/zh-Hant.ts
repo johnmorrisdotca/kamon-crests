@@ -45,7 +45,6 @@ export default {
     "icho-zuru": "銀杏葉形的鶴",
     "chigai-ine": "交叉的稻穗",
     "ine-no-maru": "稻穗圍成的圓",
-    "ine-bishi": "稻穗菱形",
     "futatsu-ine": "兩束稻穗",
     "ume-bachi": "梅缽",
     "goyo-ume": "五瓣分區梅花",

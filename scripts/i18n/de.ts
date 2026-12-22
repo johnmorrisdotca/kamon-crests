@@ -45,7 +45,6 @@ export default {
     "icho-zuru": "Ginkgo-Kranich",
     "chigai-ine": "Gekreuzte Reishalme",
     "ine-no-maru": "Reishalme im Rund",
-    "ine-bishi": "Reisraute",
     "futatsu-ine": "Zwei Reisgarben",
     "ume-bachi": "Pflaumenschale",
     "goyo-ume": "Pflaumenblüte mit fünf Feldern",

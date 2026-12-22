@@ -45,7 +45,6 @@ export default {
     "icho-zuru": "Grue de ginkgo",
     "chigai-ine": "Tiges de riz croisées",
     "ine-no-maru": "Tiges de riz en rond",
-    "ine-bishi": "Losange de riz",
     "futatsu-ine": "Deux gerbes de riz",
     "ume-bachi": "Bol de prunier",
     "goyo-ume": "Fleur de prunier à cinq panneaux",
