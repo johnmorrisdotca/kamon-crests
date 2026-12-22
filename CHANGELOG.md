@@ -6,6 +6,17 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **Guide lines are thinner and lighter.** The underdrawing is ruled at 0.4 instead of 0.8 and shown fainter, so the inked outline stands clear of it in a busy crest. 下書きの線を細く（0.8から0.4へ）、薄くしました。線の多い紋でも、墨の輪郭がはっきり見えます。
+- **The step note for a white line** now reads "Rule the two edges of the white line" (白い線の両側を引く).
+
+### Fixed
+
+- **A white line is never inked.** The player used to draw each white line as a black bar as wide as the line and take it away at the fill. It now rules the line's two edges, thin, and the strip between them stays paper from the first stroke to the finished crest. This shows in the 590 crests that have white lines; no finished drawing changes. これまでは白い線を、その幅の黒い線で引いてから、塗るときに消していました。今は線の両側だけを細く引き、その間は最初から最後まで紙の白のままです。白い線のある590の紋で変わります。完成した紋は変わりません。
+- **A guide line is struck once.** Where a part is turned to another place, a guide that lands on one already there is not struck again, so lines through the centre no longer build up darker and thicker than the rest. 回した先で、すでにある線と同じ場所に重なる下書きの線は、もう一度引きません。中心を通る線だけが濃く太くなることがなくなりました。
+- **才槌菱 (`saizuchi-bishi`) counts 52 guide lines, not 51.** Two lines exactly a twentieth apart were counted as one. ちょうど二十分の一だけ離れた二本の線を一本と数えていました。
+
 ## [1.19.0] - 2026-12-22
 
 ### Added

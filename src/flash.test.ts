@@ -24,9 +24,9 @@ describe("the guides flash before they fade", () => {
     }
     // The group of guides, faint while they are struck, is brighter for the flash, short of full strength.
     const [group] = stopsOf(svg, /gs/);
-    expect(group[0][1]).toContain("opacity:.55");
+    expect(group[0][1]).toContain("opacity:.32");
     expect(group.some(([, style]) => style === "opacity:.85")).toBe(true);
-    expect(svg).toMatch(/<g class="[\w-]+-gs" opacity=".55">/);
+    expect(svg).toMatch(/<g class="[\w-]+-gs" opacity=".32">/);
   });
 
   it("rubbing out, the flash and its gap included, takes about a second", () => {

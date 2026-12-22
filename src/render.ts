@@ -144,8 +144,84 @@ const outlineOf = (shape: Shape, weight = ".6", d = shape.d): string => (shape.k
 const whiteSteps = (shapes: readonly Shape[], run: readonly number[]): Extract<Step, { op: "white" }>[] =>
   run.flatMap((index) => shapes[index].white?.map((_, line) => ({ op: "white", shape: index, line }) as const) ?? []);
 
+/**
+ * The two edges of a white line: the strip between them is never inked, so the pen rules its sides and the fill leaves it white.
+ *
+ * @param d - The white line's own path, down its middle: straight runs and compass arcs.
+ * @param width - How wide the white line is.
+ * @returns One path: for each run of the line, its edge on one side and then on the other.
+ *
+ * @example
+ * ```ts
+ * whiteEdges("M100 34v15", 2.4); // "M98.8 34l0 15m2.4 -15l0 15"
+ * ```
+ */
+export const whiteEdges = (d: string, width: number): string => {
+  const tokens = d.match(/[a-z]|-?\d*\.?\d+/gi) ?? [];
+  const take = (): number => Number(tokens[i++]);
+  let [x, y, i, k, out] = [0, 0, 0, "", ""];
+  let pen: [number, number] | null = null;
+  // One run's edges, each from where it starts: the pen lifts between them.
+  let run: ((side: number) => { from: [number, number]; d: string; to: [number, number] } | null)[] = [];
+  const rule = (): void => {
+    for (const side of [1, -1]) {
+      for (const edge of run.flatMap((piece) => piece(side) ?? [])) {
+        const joined = pen !== null && Math.hypot(pen[0] - edge.from[0], pen[1] - edge.from[1]) < 0.002;
+        if (!joined) out += pen === null ? `M${n3(edge.from[0])} ${n3(edge.from[1])}` : `m${n3(edge.from[0] - pen[0])} ${n3(edge.from[1] - pen[1])}`;
+        out += edge.d;
+        pen = edge.to;
+      }
+    }
+    run = [];
+  };
+  while (i < tokens.length) {
+    if (/[a-z]/i.test(tokens[i])) k = tokens[i++];
+    const away = k === k.toLowerCase();
+    const [x0, y0] = [x, y];
+    if (k === "m" || k === "M") {
+      rule();
+      [x, y] = [(away ? x : 0) + take(), (away ? y : 0) + take()];
+      k = away ? "l" : "L";
+      continue;
+    }
+    let [r, large, sweep] = [0, 0, 0];
+    if (k === "a" || k === "A") [r, , , large, sweep] = [take(), take(), take(), take(), take()];
+    if (k === "h" || k === "H") x = (away ? x : 0) + take();
+    else if (k === "v" || k === "V") y = (away ? y : 0) + take();
+    else [x, y] = [(away ? x : 0) + take(), (away ? y : 0) + take()];
+    const [dx, dy] = [x - x0, y - y0];
+    const chord = Math.hypot(dx, dy);
+    if (chord < 0.001) continue;
+    if (r === 0) {
+      run.push((side) => {
+        const [nx, ny] = [(-dy / chord) * side * (width / 2), (dx / chord) * side * (width / 2)];
+
+        return { from: [x0 + nx, y0 + ny], d: `l${n3(dx)} ${n3(dy)}`, to: [x0 + nx + dx, y0 + ny + dy] };
+      });
+      continue;
+    }
+    // The arc's centre, from its ends, its radius and its two flags.
+    const round = Math.max(r, chord / 2);
+    const off = (large === sweep ? -1 : 1) * Math.sqrt(Math.max(0, round * round - (chord * chord) / 4)) / (chord / 2);
+    const [cx, cy] = [(x0 + x0 + dx) / 2 - (off * dy) / 2, (y0 + y0 + dy) / 2 + (off * dx) / 2];
+    run.push((side) => {
+      // Clockwise, the left of the pen is towards the centre.
+      const wide = round + (sweep === 1 ? -1 : 1) * side * (width / 2);
+      if (wide < 0.05) return null;
+      const from: [number, number] = [cx + ((x0 - cx) * wide) / round, cy + ((y0 - cy) * wide) / round];
+      const to: [number, number] = [cx + ((x0 + dx - cx) * wide) / round, cy + ((y0 + dy - cy) * wide) / round];
+
+      return { from, d: `a${n3(wide)} ${n3(wide)} 0 ${large} ${sweep} ${n3(to[0] - from[0])} ${n3(to[1] - from[1])}`, to };
+    });
+  }
+  rule();
+
+  return out;
+};
+
+// A white line is shown by its two edges, at the pen's width or a third of the line's where that is less: the strip itself stays paper.
 const whitePath = (d: string, width: number, extra = ""): string =>
-  `<path fill="none" stroke="currentColor" stroke-linecap="butt" stroke-width="${width}"${extra} d="${d}"/>`;
+  `<path fill="none" stroke="currentColor" stroke-linecap="butt" stroke-width="${n3(Math.min(0.5, width / 3))}"${extra} d="${whiteEdges(d, width)}"/>`;
 
 /**
  * The steps a construction is played in, by the six phases (see `Step`): the circles of the underdrawing, each run of one part and
@@ -1007,14 +1083,14 @@ export const stepSvg = (source: Construction, step: number, options: Pick<Animat
 
     return [];
   });
-  const line = (g: Guide): string => `<path fill="none" stroke="currentColor" stroke-width=".4" opacity=".55" d="${g.d}"/>`;
+  const line = (g: Guide): string => `<path fill="none" stroke="currentColor" stroke-width=".4" opacity=".32" d="${g.d}"/>`;
   const places = guides.length === 0 ? [] : done.flatMap((one) => placesOf(construction, one));
   const layout = `${guides.map(line).join("")}${places.filter((place) => place.guides.length > 0).map((place) => `<g transform="${place.transform}">${place.guides.map(line).join("")}</g>`).join("")}`;
   const marks = shown ? marksOf(construction, done).map((mark) => `${options.centres === false ? "" : `<circle cx="${mark.x}" cy="${mark.y}" r=".9"/>`}${options.widths === false ? "" : `<text x="${mark.tx}" y="${mark.ty}" font-size="5" font-family="sans-serif">${mark.width}</text>`}`) : [];
 
   // The compass arm of the step just done, where its last curve ended: a circle struck, or the last arc inked.
   const last = done[done.length - 1];
-  const curve = options.compassArm === false || last === undefined ? [] : last.op === "guide" ? roundOf(construction.guides[last.guide]) : last.op === "trace" ? last.shapes.flatMap((i) => arcsOf(construction.shapes[i].outline ?? construction.shapes[i].d)) : last.op === "white" ? arcsOf(construction.shapes[last.shape].white![last.line][0]) : [];
+  const curve = options.compassArm === false || last === undefined ? [] : last.op === "guide" ? roundOf(construction.guides[last.guide]) : last.op === "trace" ? last.shapes.flatMap((i) => arcsOf(construction.shapes[i].outline ?? construction.shapes[i].d)) : last.op === "white" ? arcsOf(whiteEdges(...construction.shapes[last.shape].white![last.line])) : [];
   const arm = curve.length === 0 ? "" : armOf(construction, curve[curve.length - 1], 'stroke="currentColor" stroke-width=".5"', true, last?.op === "white" ? construction.shapes[last.shape] : undefined);
 
   // The key's room stays once the guides are rubbed out, so the drawing keeps one size from the first step to the finished crest.
@@ -1282,9 +1358,10 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
           const span = whiteAt[index]?.[j];
           if (span === undefined) return;
           const own = `b${index}-${j}`;
-          const arcs = arcsOf(d);
+          const arcs = arcsOf(whiteEdges(d, width));
           arm(arcs, span.t0, span.t1, "", shape);
-          setFor(arcs, span.t0, span.t1);
+          // The key shows the width the line is set out at: the compass opens half the line's width either side of it.
+          setFor(arcsOf(d), span.t0, span.t1);
           body.push(whitePath(d, width, ` class="${prefix}-${own} ${prefix}-b" pathLength="1"`));
           ruled(own, span);
         });
@@ -1365,7 +1442,7 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
   // The flash: the guides' group goes from its usual faintness to bright, and back once they are gone.
   if (guideBody.length > 0 && plan.fade >= 0) {
     rules.push(animate("gs"));
-    keyframes.push(`@keyframes ${prefix}-gs{0%,${pct(plan.fade)}{opacity:.55;${ease}}${pct(plan.fade + FLASH * 0.4)},${pct(plan.fade + FLASH + plan.rub)}{opacity:.85}100%{opacity:.55}}`);
+    keyframes.push(`@keyframes ${prefix}-gs{0%,${pct(plan.fade)}{opacity:.32;${ease}}${pct(plan.fade + FLASH * 0.4)},${pct(plan.fade + FLASH + plan.rub)}{opacity:.85}100%{opacity:.32}}`);
   }
   const base = `${key === null ? "" : `${classOf("k")}{opacity:0}`}${classOf("h")}{fill:none;stroke:currentColor;stroke-width:1.3;stroke-opacity:0;stroke-dasharray:1 1}${classOf("o")}{fill:none;stroke:currentColor;stroke-width:.5;stroke-opacity:0;stroke-dasharray:1 1}${classOf("g")}{fill:none;stroke:currentColor;stroke-width:.4;stroke-dasharray:1 1;opacity:0}${classOf("f")}{stroke:currentColor;stroke-width:1.1;stroke-opacity:0;stroke-dasharray:1 1}${classOf("c")},${classOf("w")},${classOf("a")}{opacity:0;font:5px sans-serif;stroke:currentColor;stroke-width:.5}`;
   // The switches: an option here, or `centres`, `widths` or `fill` set to `off` on the element (or anything else) the drawing is in.
@@ -1380,5 +1457,5 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
   // Strokes drawn as lines take dashes to be drawn in; their finished state is whole.
   const css = `${base}${rules.join("")}${exitCss.join("")}${held}${keyframes.join("")}${reduced}${switches}`;
   // Guides come first in the document, so that the shapes sit on top of them.
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${key?.box ?? VIEW_BOX}" fill="currentColor" stroke-linecap="round" stroke-linejoin="round"${chosen === "" ? "" : ` data-exit="${chosen}"`}><style>${escapeText(css)}</style>${guideBody.length === 0 ? "" : `<g class="${prefix}-gs" opacity=".55">${guideBody.join("")}</g>`}${marks.join("")}${drawn}${arms.join("")}${keyed}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${key?.box ?? VIEW_BOX}" fill="currentColor" stroke-linecap="round" stroke-linejoin="round"${chosen === "" ? "" : ` data-exit="${chosen}"`}><style>${escapeText(css)}</style>${guideBody.length === 0 ? "" : `<g class="${prefix}-gs" opacity=".32">${guideBody.join("")}</g>`}${marks.join("")}${drawn}${arms.join("")}${keyed}</svg>`;
 };

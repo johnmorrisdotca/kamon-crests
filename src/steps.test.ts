@@ -8,7 +8,7 @@ import { LOADERS, STEP_LOADERS } from "./data/loaders.data";
 import { MANIFEST } from "./manifest";
 import { stepCaption } from "./animate";
 import { CREST_ELEMENT_ATTRIBUTES } from "./element";
-import { animatedSvg as drawnSvg, durationOf, fullBuilt, staticSvg, stepSvg as shownSvg, stepsOf, stepTimes } from "./render";
+import { animatedSvg as drawnSvg, durationOf, fullBuilt, staticSvg, stepSvg as shownSvg, stepsOf, stepTimes, whiteEdges } from "./render";
 import { animatedSvg as playedSvg, stepSvg as heldSvg } from "./render";
 
 // The widths key, the pen's ink and the places built in full have their own tests (key.test.ts): these hold the rest of the drawing as it was, with them off.
@@ -81,8 +81,8 @@ describe("every crest's construction", () => {
       const said = (lang: "en" | "ja"): string[] => construction.steps.map((step) => stepCaption(step, construction, lang));
       phase.forEach((n, i) => {
         if (construction.steps[i].op === "white") {
-          expect(said("en")[i]).toBe("Rule the white line in one stroke");
-          expect(said("ja")[i]).toBe("白い線を一筆で引く");
+          expect(said("en")[i]).toBe("Rule the two edges of the white line");
+          expect(said("ja")[i]).toBe("白い線の両側を引く");
           return;
         }
         expect(said("en")[i]).toMatch([/^Guide lines: /, /^Guide lines: rule the (lines through the centre, edge to edge, clockwise|parallel lines, edge to edge, from the top down)$/, /^Trace only what is needed: /, /^Thicken the outline$/, /^(Fill the |Build )/, /^Finished: /][n - 1]);
@@ -236,7 +236,7 @@ describe("every crest's construction", () => {
       const inked = construction.steps.flatMap((step) => (step.op === "draw" || (step.op === "turn" && step.outlineOnly !== true) ? step.shapes : [])).flatMap((i) => {
         const shape = construction.shapes[i];
 
-        return [shape.outline ?? shape.d, ...(shape.white ?? []).map(([d]) => d)].flatMap((d) => arcsOf(d).map((arc) => ({ ...arc, shape })));
+        return [shape.outline ?? shape.d, ...(shape.white ?? []).map(([d, width]) => whiteEdges(d, width))].flatMap((d) => arcsOf(d).map((arc) => ({ ...arc, shape })));
       });
       expect(arms).toHaveLength(struck.length + inked.length);
       struck.forEach((guide, k) => {
@@ -274,7 +274,7 @@ describe("every crest's construction", () => {
       construction.steps.forEach((step, n) => {
         const held = armsOf(stepSvg(construction, n), still);
         const guide = step.op === "guide" ? construction.guides[step.guide] : undefined;
-        const arcs = step.op === "trace" ? step.shapes.flatMap((i) => arcsOf(construction.shapes[i].outline ?? construction.shapes[i].d)) : step.op === "white" ? arcsOf(construction.shapes[step.shape].white![step.line][0]) : [];
+        const arcs = step.op === "trace" ? step.shapes.flatMap((i) => arcsOf(construction.shapes[i].outline ?? construction.shapes[i].d)) : step.op === "white" ? arcsOf(whiteEdges(...construction.shapes[step.shape].white![step.line])) : [];
         expect(armsOf(stepSvg(construction, n, { compassArm: false }), still)).toEqual([]);
         if (guide?.type === "circle") {
           expect(held).toHaveLength(1);
@@ -351,7 +351,7 @@ describe("a construction held at a step", () => {
       const touched = new Set(done.flatMap((one) => (one.op === "trace" || one.op === "thicken" || one.op === "draw" || one.op === "turn" ? one.shapes : [])));
       const filled = new Set(done.flatMap((one) => (one.op === "draw" || (one.op === "turn" && one.outlineOnly !== true) ? one.shapes : [])));
       const shapes = icho.shapes.flatMap((shape, i) => (touched.has(i) ? [filled.has(i) ? shape.d : shape.outline ?? shape.d].filter(Boolean) : []));
-      const white = done.flatMap((one) => (one.op === "white" && !filled.has(one.shape) ? [icho.shapes[one.shape].white![one.line][0]] : []));
+      const white = done.flatMap((one) => (one.op === "white" && !filled.has(one.shape) ? [whiteEdges(...icho.shapes[one.shape].white![one.line])] : []));
       // After the turn, every other leaf's circles and lines are struck at its place too.
       // Each of the two turns builds one other place.
       const placed = step.op === "fade" ? [] : done.filter((one) => one.op === "turn").flatMap((_, k) => places[k]);
@@ -381,9 +381,9 @@ describe("a construction held at a step", () => {
     expect(marks(stepSvg(icho, first, { widths: false }))).toEqual(Array.from({ length: n }, () => "circle"));
     expect(marks(stepSvg(icho, first, { guides: false }))).toEqual([]);
     expect(marks(stepSvg(icho, 999))).toEqual([]);
-    // The player keeps one centreline per white cut in line art as well.
+    // Line art keeps the two edges of each white cut, never a line down its middle.
     const art = stepSvg(icho, 999, { fill: false });
-    expect(paths(art)).toEqual([...icho.shapes.map((shape) => shape.outline ?? shape.d), ...icho.steps.flatMap((step) => step.op === "draw" ? step.shapes.flatMap((i) => icho.shapes[i].white?.map(([d]) => d) ?? []) : [])]);
+    expect(paths(art)).toEqual([...icho.shapes.map((shape) => shape.outline ?? shape.d), ...icho.steps.flatMap((step) => step.op === "draw" ? step.shapes.flatMap((i) => icho.shapes[i].white?.map(([d, width]) => whiteEdges(d, width)) ?? []) : [])]);
     expect(tagsOf(art).filter((tag) => tag.name === "path").every((tag) => tag.attributes.fill === "none")).toBe(true);
     // The animation carries the same marks, and the three switches as rules an attribute on the element turns on.
     const svg = animatedSvg(icho, { id: "t" });
