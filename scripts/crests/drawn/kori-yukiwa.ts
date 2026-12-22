@@ -1,10 +1,10 @@
-// 氷雪輪 (こほりゆきワ), frame 41 of the 1892 crest book: three rounds of six pointed petals, one inside the next, in a toothed
+// 氷雪輪 (こほりゆきワ), frame 41 of the 1892 crest book: two rounds of six pointed petals round a six-pointed star, in a toothed
 // outline, parted by white lines.
 //
 // The frame: the centre at (0, 0), x to the right, y up, in the page's own units. Every piece of ink stands alone between white
-// lines, so each is built once at the top and stepped round the other five places, clockwise.
+// lines. The pieces of one sixth are built once at the top and stepped round the other five places together, clockwise.
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, carveWhere, circleThrough, disc, rotated, seg, toPath, vdist } from "../../construct/compass.ts";
+import { DEG, bandEdge, carveWhere, circleThrough, disc, rotated, seg, toPath, vdist } from "../../construct/compass.ts";
 import type { Circle, Piece, Placing, Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 
@@ -23,7 +23,13 @@ const at = (r: number, clock: number): V => [r * Math.sin(clock * DEG), r * Math
 const clockOf = (p: V): number => Math.atan2(p[0], p[1]) / DEG;
 const spun = (p: V, clock: number): V => [p[0] * Math.cos(clock * DEG) + p[1] * Math.sin(clock * DEG), p[1] * Math.cos(clock * DEG) - p[0] * Math.sin(clock * DEG)];
 const within = (circle: Circle, grow: number, p: V): boolean => vdist(circle.c, p) < circle.r + grow;
-const grown = (circle: Circle, grow: number): Region => disc(circle.c, circle.r + grow);
+/**
+ * The edge of a white line: the circle `grow` off the line's own circle, marked with that circle as its centreline. The petal's
+ * edge carries the line's width, so the line is ruled once; the ground's edge of the same line carries none and is left to it.
+ */
+const grown = (circle: Circle, grow: number, width: number = 0): Region => disc(circle.c, circle.r + grow).map((edge) => bandEdge(edge, disc(circle.c, circle.r)[0], width, grow < 0 ? -1 : 1));
+/** The edge of the white line round a circle about the centre: outside it under a petal, which carries the line, and inside it over the next round's ground. */
+const round = (r: number, grow: number, width: number = 0): Region => disc(O, r + grow).map((edge) => bandEdge(edge, disc(O, r)[0], width, grow < 0 ? -1 : 1));
 
 const s = KORI_YUKIWA;
 const half = s.white / 2;
@@ -45,7 +51,7 @@ const between = (p: V): boolean => clockOf(p) > 0 && clockOf(p) < 60;
 
 /** A petal: the lens between its two sides, each taken in by half the white line, down to the white line round the next circle in. */
 const petal = (i: number): Region[] =>
-  carveWhere([...grown(right[i], -half), ...grown(left[i], -half), ...disc(O, joins[i] + half)], (p) => p[1] > 0 && within(right[i], -half, p) && within(left[i], -half, p) && vdist(O, p) > joins[i] + half);
+  carveWhere([...grown(right[i], -half, s.white), ...grown(left[i], -half, s.white), ...round(joins[i], half, s.white)], (p) => p[1] > 0 && within(right[i], -half, p) && within(left[i], -half, p) && vdist(O, p) > joins[i] + half);
 
 /** The ground between two petals of a round, out to the round's own edge. */
 const ground = (i: number, edge: Piece[], inEdge: (p: V) => boolean): Region[] =>
@@ -53,25 +59,25 @@ const ground = (i: number, edge: Piece[], inEdge: (p: V) => boolean): Region[] =
 
 /** An arm of the star: the lens between its two sides, cut off along the lines of the arms either side of it, where the arms run into one another. */
 const arm = carveWhere(
-  [...grown(right[2], -half), ...grown(left[2], -half), seg(O, at(s.tips[2], 60)), seg(O, at(s.tips[2], -60))],
+  [...grown(right[2], -half, s.white), ...grown(left[2], -half, s.white), ...[60, -60].map((clock) => bandEdge(seg(O, at(s.tips[2], clock)), seg(O, at(s.tips[2], clock)), 0, -Math.sign(clock)))],
   (p) => Math.abs(clockOf(p)) < 60 && within(right[2], -half, p) && within(left[2], -half, p),
 );
 
 const units: Region[][] = [
   ground(0, outline, inOutline),
   petal(0),
-  ground(1, disc(O, s.tips[1] - half), (p) => vdist(O, p) < s.tips[1] - half),
+  ground(1, round(s.tips[1], -half), (p) => vdist(O, p) < s.tips[1] - half),
   petal(1),
-  ground(2, disc(O, s.tips[2] - half), (p) => vdist(O, p) < s.tips[2] - half),
+  ground(2, round(s.tips[2], -half), (p) => vdist(O, p) < s.tips[2] - half),
   arm,
 ];
 
-/** Strikes the layout, then inks each piece at the top and steps it round, clockwise, from the outside in. */
+/** Strikes the layout, then inks the pieces of the sixth at the top and steps them round together, clockwise. */
 export const koriYukiwaBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
   for (const r of [...s.tips, s.notch]) c.guideCircle(C0, r);
   c.guideSpokes(6, 0, R);
   c.guideSpokes(6, 30, R);
-  for (const unit of units) for (const turn of TURNS) c.fill("snow-ring", toPath(unit.map((loop) => loop.map((piece) => rotated(piece, -turn * DEG))), PLACING));
+  for (const turn of TURNS) c.fill("snow-ring", toPath(units.flat().map((loop) => loop.map((piece) => rotated(piece, -turn * DEG))), PLACING));
 };
