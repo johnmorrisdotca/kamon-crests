@@ -1424,3 +1424,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 三つ割り錨 (`mitsu-wari-ikari`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, first row, first column from the right, 三ッワリいかり), read on 2026-12-22. 1892年の紋帳7コマ（左頁、一段目、右から一列目「三ッワリいかり」）を2026年12月22日に読み、寸法を測りました。
 
 四つ錨 (`yotsu-ikari`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, second row, first column from the right, 四ッいかり), read on 2026-12-22. 1892年の紋帳7コマ（左頁、二段目、右から一列目「四ッいかり」）を2026年12月22日に読み、寸法を測りました。
+
+丸に違い鍵 (`maru-ni-chigai-kagi`) was measured from [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (right page, fourth row, third column from the right, 丸に違ひ鍵), read on 2026-12-22. 1892年の紋帳17コマ（右頁、四段目、右から三列目「丸に違ひ鍵」）を2026年12月22日に読み、寸法を測りました。
