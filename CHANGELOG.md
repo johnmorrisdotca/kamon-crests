@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **いかり鳩 (`ikari-bato`).** A standing dove in profile, from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、立った鳩の横姿を描きました。
+
 ## [1.19.0] - 2026-12-22
 
 ### Added
