@@ -58,7 +58,7 @@ package makes no network request of its own.
 
 Crest names, construction notes, houses and present-day users are in English and Japanese, and names carry their readings and romaji. Part
 names, step captions and controls are also in Simplified and Traditional Chinese, German, French, Spanish and Korean. The demo and the
-documentation are in English and Japanese. [strings-ja.md](strings-ja.md) sets every Japanese string beside its English so that it can be
+documentation are in English and Japanese. [strings/ja/README.md](strings/ja/README.md) sets every Japanese string beside its English so that it can be
 checked.
 
 ## How a crest is built

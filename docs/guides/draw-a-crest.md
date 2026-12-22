@@ -109,7 +109,7 @@ node scripts/preview.ts out.png 8452 <crest-id> --size 300 --guides   # a pictur
 pnpm check      # the gate: lint, types, build, docs, tests, sizes, the packed package
 ```
 
-Never edit anything under `src/crests/`, `src/steps/`, `src/data/`, or `docs/catalogue.md`, `docs/sizes.md`, `docs/strings-ja.md`, `docs/provenance.md` or `docs/coverage.md` by hand: `pnpm data` writes all of them but the last, which `pnpm coverage` writes.
+Never edit anything under `src/crests/`, `src/steps/`, `src/data/`, or `docs/catalogue.md`, `docs/sizes.md`, `docs/strings/ja/`, `docs/provenance.md` or `docs/coverage.md` by hand: `pnpm data` writes all of them but the last, which `pnpm coverage` writes.
 
 ## The side-by-side sheet
 

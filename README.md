@@ -455,7 +455,7 @@ Any current browser: the element needs custom elements, `IntersectionObserver` i
 
 ## Languages
 
-The crests' names, with their readings in hiragana and romaji, the construction notes, the houses and the present-day users are in English and in Japanese. The part names, the step captions and the controls are also in Chinese (Simplified and Traditional), German, French, Spanish and Korean. A crest's read-out name stays English or Japanese. The demo and the documentation are in English and Japanese. The Japanese has not yet been read by a native reader: [docs/strings-ja.md](./docs/strings-ja.md) lists every Japanese string beside its English. The captions, part names and control words in the other languages are in [docs/strings-captions.md](./docs/strings-captions.md). Corrections are welcome.
+The crests' names, with their readings in hiragana and romaji, the construction notes, the houses and the present-day users are in English and in Japanese. The part names, the step captions and the controls are also in Chinese (Simplified and Traditional), German, French, Spanish and Korean. A crest's read-out name stays English or Japanese. The demo and the documentation are in English and Japanese. The Japanese has not yet been read by a native reader: [docs/strings/ja/README.md](./docs/strings/ja/README.md) lists every Japanese string beside its English. The captions, part names and control words in the other languages are in [docs/strings-captions.md](./docs/strings-captions.md). Corrections are welcome.
 
 ## Roadmap
 
