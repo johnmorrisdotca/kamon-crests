@@ -1,6 +1,5 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { itomakiBuild, mitsuIrekoItomakiBuild } from "./drawn/itomaki.ts";
-import { itotsukiItomakiBuild } from "./drawn/itotsuki-itomaki.ts";
 import { mutsuItomakiBuild } from "./drawn/mutsu-itomaki.ts";
 import { defineCrest } from "./util.ts";
 import { maruNiMitsuYoseItoBuild } from "./drawn/yose-ito.ts";
@@ -77,22 +76,4 @@ export const maruNiMitsuYoseIto = defineCrest({
   measured: "The book's crest, in its pixels from the ring's centre: the ring from 125.5 to 149.5, drawn at that width (0.16 of its radius); each skein's outer corners 121 out and 20 degrees either side of its middle, its inner corners 50 out and 40 degrees either side (the book's lower two lean a little); the knot a disc of 20, its tabs 15 wide and reaching 52 out. The book's knot also shows two small loops of cord beside the lower tab, left out here.",
   source: { ...SHINSEN_MONCHO, frame: 7, place: { en: "left page, first row, third column from the right: 丸ニ三ッよせいと", ja: "左頁、一段目、右から三列目「丸ニ三ッよせいと」" }, read: "2026-11-28", measured: true },
   build: maruNiMitsuYoseItoBuild,
-});
-
-export const itotsukiItomaki = defineCrest({
-  id: "itotsuki-itomaki",
-  name: { en: "Spool wound with thread", ja: "糸付き糸巻" },
-  reading: "いとつきいとまき",
-  romaji: "itotsuki itomaki",
-  frame: "none",
-  motifs: [{ motif: "thread-spool", count: 1, arrangement: "single" }],
-  families: [],
-  aliases: ["糸付いとまき", "糸付糸巻"],
-  construction: {
-    en: "A square board stands on its corner. Four hanks of thread, each of six strands, lie along its four sides and turn about the middle like a windmill. Each hank starts beneath the one before it, fans a little as it goes, and ends in six round ends that pass over the next edge of the board. The board shows at the four corners and as a small square in the middle.",
-    ja: "四角い板を角で立てます。六筋ずつの糸の束を四つ、板の四辺に沿って置き、真ん中のまわりを風車のように回します。束は前の束の下から出て、少し開きながら進み、板の次の辺を越えて丸い端を六つ並べます。板は四つの角と、真ん中の小さな四角に見えます。",
-  },
-  measured: "The board's corners are printed 92 to 98 units from the centre and are drawn 96 out. The four hanks end 8, 18, 25 and 31 units from the nearest corner of the board and are 41 to 48 wide there; each is drawn 2 units along the edge from its middle, 45 wide, in six strands 7.5 apart with white lines 2 wide. The inner edge of a hank leans 6 degrees from the board's side and the outer edge 14, so the hank fans, as the print's do by 6 to 18 degrees. The round ends pass 5 units over the edge; the print's pass 2 to 9.",
-  source: { ...SHINSEN_MONCHO, frame: 7, place: { en: "left page, third row, second column from the right: 糸付いとまき", ja: "左頁、三段目、右から二列目「糸付いとまき」" }, read: "2026-12-22", measured: true },
-  build: itotsukiItomakiBuild,
 });
