@@ -1,6 +1,8 @@
 // Tortoise-shell hexagons with the flower lozenge in them: one, and three in a triangle, and the three in a ring.
 import { RING_GAP } from "../construct/builder.ts";
 import type { Builder } from "../construct/builder.ts";
+import { carveWhere, disc, seg, toPath, vdist, vlen } from "../construct/compass.ts";
+import type { Piece, V } from "../construct/compass.ts";
 import { C0, ngonPoints, poly } from "../construct/geo.ts";
 import type { Path, Pt } from "../construct/geo.ts";
 import { hanabishiBuild } from "./drawn/hanabishi.ts";
@@ -8,7 +10,7 @@ import { mitsuGashiwaBuild } from "./drawn/mitsu-gashiwa.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 
-const READ_AT = "2026-11-25";
+const READ_AT = "2026-12-22";
 
 /** A hexagon with a corner up about `at`: `r` is its circumradius. */
 const hexAt = (r: number, at: Pt): Path => poly(ngonPoints(6, r, 0, at));
@@ -28,6 +30,46 @@ const kikkoShell = (c: Builder, at: Pt, r: [number, number, number, number], par
   c.fill(part, hexAt(r[2], at).join(hexAt(r[3], at)), "evenodd");
 };
 
+/**
+ * The round flower of the tortoise-shell cells of frame 41 (亀甲 and 三ッきっこう), in its own frame: the centre at (0, 0), y up, a
+ * petal's tip at 100. Four petals of one size, each three round lobes on a disc about the centre, the middle lobe the longest;
+ * a white line on each diagonal parts two petals, a white bar with a round end lies along each petal from the middle, and the
+ * middle is a disc in a white ring.
+ */
+const SHELL_FLOWER = { lobes: [{ c: [0, 70], r: 30 }, { c: [30, 52], r: 34 }, { c: [-30, 52], r: 34 }] as { c: V; r: number }[], body: 80, hub: 16, bar: [12, 49] };
+
+/** That flower about `at` on the page, a petal's tip `reach` from its middle, its white lines `line` wide on the page. */
+const shellFlower = (c: Builder, part: string, at: Pt, reach: number, line: number): void => {
+  const k = reach / 100;
+  const w = line / k;
+  const far = 400;
+  const { lobes, body, hub, bar: [barWidth, barTo] } = SHELL_FLOWER;
+  const upright = (x: number): Piece => seg([x, -far], [x, far]);
+  const slant = (rise: number, off: number): Piece => seg([-far, -far * rise + off * Math.SQRT2], [far, far * rise + off * Math.SQRT2]);
+  const petal = carveWhere(
+    [
+      ...lobes.flatMap((lobe) => disc(lobe.c, lobe.r)), ...disc([0, 0], body), ...disc([0, 0], hub + w),
+      slant(1, w / 2), slant(-1, w / 2), upright(barWidth / 2), upright(-barWidth / 2), ...disc([0, barTo], barWidth / 2),
+    ],
+    (p) => {
+      if (p[1] - Math.abs(p[0]) < (w / 2) * Math.SQRT2 || vlen(p) < hub + w) return false;
+      if (vlen(p) > body && !lobes.some((lobe) => vdist(p, lobe.c) < lobe.r)) return false;
+
+      return !((Math.abs(p[0]) < barWidth / 2 && p[1] < barTo) || vdist(p, [0, barTo]) < barWidth / 2);
+    },
+  );
+  const placing = { k, at: [at[0] - C0[0], C0[1] - at[1]] as V };
+  for (const r of [reach, hub * k + line, hub * k]) c.guideCircle(at, r);
+  for (const turn of [0, 90, 180, 270]) c.fill(part, toPath(petal, { ...placing, turn }));
+  c.fill(part, toPath([disc([0, 0], hub)], placing));
+};
+
+/** The tortoise shell of 亀甲 (frame 41, right page, second row, second column): its four radii, the flower's reach and its white lines. */
+const SHELL: { r: [number, number, number, number]; reach: number; line: number } = { r: [92, 58, 52.5, 49.5], reach: 41, line: 2.5 };
+
+/** The three shells of 三ッきっこう (frame 41, right page, first row, second column): their places on the page, their four radii, the flowers' reach and their white lines. */
+const SHELLS: { at: Pt[]; r: [number, number, number, number]; reach: number; line: number } = { at: [[100, 51], [142, 124], [58, 124]], r: [47, 31.5, 27.5, 24.5], reach: 20, line: 1.5 };
+
 /** The three shells of 三ッきっこう (frame 41), their places on the page, their four radii and the flowers' reach. */
 const MITSUMORI: { at: Pt[]; r: [number, number, number, number]; reach: number } = { at: [[100, 51], [142, 124], [58, 124]], r: [47, 33, 30, 28], reach: 22 };
 
@@ -44,13 +86,15 @@ export const kikkoNiHanabishi = defineCrest({
   families: [],
   aliases: ["hanabishi in a tortoise shell", "kikko hanabishi"],
   construction: {
-    en: "A tortoise-shell hexagon, one corner up: a thick band, a narrow white line, a thin line, and inside it the flower lozenge, its side petals a narrow white line from the thin one.",
-    ja: "角を上にした亀甲です。太い帯、細い白線、細い線の順に重ね、その内側に花菱を収めます。左右の花びらの先は、細い線から白線一本分だけ離します。",
+    en: "A tortoise-shell hexagon, one corner up: a thick band, a narrow white line, a thin line, and inside it the flower lozenge, its side petals a narrow white line from the thin one. The flower is the cell's: four petals of one size, so it is round and not a lozenge.",
+    ja: "角を上にした亀甲です。太い帯、細い白線、細い線の順に重ね、その内側に花菱を収めます。左右の花びらの先は、細い線から白線一本分だけ離します。花は紋帳の図のとおり、同じ大きさの花びら四枚で、菱形ではなく丸い形です。",
   },
+  measured: "Measured from 亀甲 in frame 41 of the 1892 crest book (right page, second row, second column from the right), at the frame's full size, 4180 pixels wide, along lines from the hexagon's centre, and brought to the page with the outer edge of the outer line at 92 (1.75 pixels to a unit). The cell prints three hexagons, none quite regular: each was fitted side by side and its six sides averaged (rule 16). The outer line's middle stands 158.7 pixels out at a corner and the second line's 101.4: the thick band is the ink between them, from 92 in to 58. The third line, 89.4 pixels out and 4.6 wide, is the thin line itself: 52.5 to 49.5. The flower's four petals reach 42.6 up, 42.9 down, 39.4 to the right and about 42 to the left of its own middle, which the print sets a little above the hexagon's. They are drawn equal, 41 from the hexagon's centre, so that the side petals stand a narrow white (1.9) from the thin line, as the right one does in the cell. A petal's edge, read every 7.5 degrees, has a middle lobe at the reach, a dip to about 0.91 of the reach 15 degrees either side of it, a shoulder lobe of about 0.94 at 30 degrees and the notch between two petals at about 0.86 on the diagonal: three circles, of 0.30 of the reach about a point 0.70 out, and of 0.34 about points 0.60 out and 30 degrees either side. The middle is a printed circle from 6.3 to 9.0 out: a disc of 6.6 in a white ring 2.5 wide. The lines between the petals are 2.6 to 3 wide: white lines of 2.5 on the diagonals. The stamens are printed bars about 5 wide that end about 22.5 out: white bars 4.9 wide with round ends 22.6 out. No number comes from any other drawing.",
   source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, second row, second column counted from the right: 亀甲, a hexagon of one thick and two thin lines round a four-petalled flower (measured, and drawn with compass and ruler)", ja: "右頁、二段目、右から二列目「亀甲」（太い線一本と細い線二本の六角形に、四枚の花びらの花が入った形。寸法を測り、コンパスと定規で描いたもの）" }, read: READ_AT, measured: true },
   build(c) {
-    c.stepRound(92);
-    kikkoHanabishi(c, C0, [92, 64, 59, 54], 44);
+    c.stepRound(SHELL.r[0]);
+    kikkoShell(c, C0, SHELL.r);
+    shellFlower(c, "flower-lozenge", C0, SHELL.reach, SHELL.line);
   },
 });
 
@@ -64,12 +108,17 @@ export const mitsumoriKikkoNiHanabishi = defineCrest({
   families: [fam("Azai", "浅井", "あざい")],
   aliases: ["three hexagons with flower lozenges", "Azai crest"],
   construction: {
-    en: "Three tortoise-shell hexagons, one corner up, one above two, each a narrow white line from the next, each with a thick band, a narrow white line, a thin line and a flower lozenge: the top one first, then the lower right and the lower left.",
-    ja: "角を上にした亀甲を三つ、品の字に並べます。隣どうしは細い白線一本分だけ離します。どの亀甲も、太い帯、細い白線、細い線の順に重ね、その内側に花菱を収めます。上、右下、左下の順に作図します。",
+    en: "Three tortoise-shell hexagons, one corner up, one above two, each a narrow white line from the next, each with a thick band, a narrow white line, a thin line and a flower lozenge: the top one first, then the lower right and the lower left. The flowers are the cell's: four petals of one size, so they are round and not lozenges.",
+    ja: "角を上にした亀甲を三つ、品の字に並べます。隣どうしは細い白線一本分だけ離します。どの亀甲も、太い帯、細い白線、細い線の順に重ね、その内側に花菱を収めます。上、右下、左下の順に作図します。花は紋帳の図のとおり、同じ大きさの花びら四枚で、菱形ではなく丸い形です。",
   },
+  measured: "Measured from 三ッきっこう in frame 41 of the 1892 crest book (right page, first row, second column from the right), at the frame's full size, 4180 pixels wide. The three hexagons share their sides in the print. Fitted side by side, their outer lines' middles are 69.2 pixels from each centre on average (79.9 at a corner), and the centres are 136 to 141 apart, twice that, so each centre stands a corner's length from the crest's middle. The shared printed line is the white line between two shells, 2.6 to 2.8 wide, and the top corner is set on the layout circle, 96 out (0.61 units to a pixel): that gives the centres (100, 51), (142, 124) and (58, 124) and an outer corner radius of 47. In each shell the second line's middle is 51.0 to 52.9 pixels out at a corner over the three shells, and the third 41.7 to 43.6, about 5 wide: the thick band runs from 47 in to 31.5, and the thin line from 27.5 to 24.5. The flowers are too small in the print to measure lobe by lobe. Where they can be read they are the round four-petalled flower of 亀甲 in the same frame (second row, second column), which is drawn here at their size: petals on the upright and level lines, lines between them on the diagonals, stamens to about 0.55 of the reach, a small ring at the middle. In the print they fill the thin line's opening and touch it. Ours reach 20, a white of 1.2 from the thin line at the sides, with white lines 1.5 wide. No number comes from any other drawing.",
   source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, first row, second column counted from the right: 三ッきっこう (three hexagons, one above two, with a flower in each; measured, and drawn with compass and ruler)", ja: "右頁、一段目、右から二列目「三ッきっこう」（品の字に並んだ三つの亀甲に、それぞれ花が入った形。寸法を測り、コンパスと定規で描いたもの）" }, read: READ_AT, measured: true },
   build(c) {
-    for (const at of MITSUMORI.at) kikkoHanabishi(c, at, MITSUMORI.r, MITSUMORI.reach);
+    for (const at of SHELLS.at) {
+      c.stepRound(SHELLS.r[0], at);
+      kikkoShell(c, at, SHELLS.r);
+      shellFlower(c, "flower-lozenge", at, SHELLS.reach, SHELLS.line);
+    }
   },
 });
 

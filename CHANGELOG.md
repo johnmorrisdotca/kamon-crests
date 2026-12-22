@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **亀甲に花菱 (`kikko-ni-hanabishi`) and 三つ盛り亀甲に花菱 (`mitsumori-kikko-ni-hanabishi`) are redrawn from their cells in frame 41** of the 1892 crest book: the thick band is wider and the opening smaller, as the cells print them, and the flower is the cells' round flower of four equal petals with bold white stamens, where it had been a wide lozenge flower. No number in them comes from a present-day picture now. 亀甲に花菱と三つ盛り亀甲に花菱を、1892年の紋帳の41コマの図から描き直しました。太い帯は広く、中の白いところは小さくなりました。花は、横に長い花菱から、同じ大きさの花びら四枚の丸い花に変わりました。今の絵から取った数字は、もうありません。
+
 ## [1.18.0] - 2026-12-21
 
 ### Added
