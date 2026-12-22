@@ -49,6 +49,7 @@ All notable changes to this project are written here. The format follows
 - **枝丸の瓢 (`eda-maru-no-hisago`).** A gourd vine that curls into a circle, from frame 44 of the 1892 crest book. 1892年の紋帳の44コマから、枝が円をなす瓢の紋を描きました。
 - **三つ寄せ梨の花 (`mitsu-yose-nashi-no-hana`).** Three pear blossoms, each with two long and two short petals over four rounded lobes, from frame 24. 紋帳の24コマから、長短二枚ずつの花びらを丸い裂片四枚に重ねた梨の花を三つ描きました。
 - **鳥兜 (`torikabuto`).** The bird helmet of court dance, from frame 10 of the 1892 crest book. 1892年の紋帳の10コマから、舞楽でかぶる鳥兜を描きました。
+- **銀杏菱 (`icho-bishi`).** Ginkgo lozenge from frame 5 of the 1892 crest book. 1892年の紋帳の5コマから銀杏菱を描きました。
 
 ### Changed
 
