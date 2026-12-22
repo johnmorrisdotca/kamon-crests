@@ -24,12 +24,22 @@ export const WARRIOR_HOUSES: readonly WarriorHouse[] = [
     ],
   },
   {
+    en: "Amago", ja: "尼子", reading: "あまご",
+    about: { en: "Sengoku lords of Izumo, a branch of the Kyogoku.", ja: "出雲を治めた戦国大名で、京極家の分家です。" },
+    crests: [
+      { id: "hira-yotsume", sources: [
+        { title: HARIMAYA, url: "http://www2.harimaya.com/sengoku/html/amago_k.html" },
+        { title: WIKIPEDIA, url: "https://ja.wikipedia.org/wiki/%E5%B0%BC%E5%AD%90%E6%B0%8F" },
+      ] },
+    ],
+  },
+  {
     en: "Ando", ja: "安藤", reading: "あんどう",
     about: { en: "A house with one line as fudai daimyo of Iwakitaira and another as senior retainers of Kii at Tanabe.", ja: "磐城平の譜代大名になった家と、紀州藩の家老として田辺を治めた家があります。" },
     crests: [
-      // Unconfirmed: only a general-interest site names this crest for the Iwakitaira house.
       { id: "agari-fuji", sources: [
         { title: { en: "Kisetsu Mimiyori Information", ja: "季節の耳より情報局" }, url: "https://kisetsumimiyori.com/iwakitairahan/" },
+        { title: HARIMAYA, url: "http://www.harimaya.com/o_kamon1/daimyo/dm_mon/table.html" },
       ] },
     ],
   },
@@ -85,6 +95,17 @@ export const WARRIOR_HOUSES: readonly WarriorHouse[] = [
       { id: "tsuki-hoshi", sources: [
         { title: WIKIPEDIA, url: "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E6%B0%8F" },
         { title: HARIMAYA, url: "http://www2.harimaya.com/sengoku/html/tiba_k.html" },
+      ] },
+    ],
+  },
+  {
+    en: "Date", ja: "伊達", reading: "だて",
+    about: { en: "Daimyo of Sendai through the Edo period.", ja: "江戸時代に仙台藩を治めた大名の家です。" },
+    crests: [
+      { id: "kuyo", sources: [
+        { title: { en: "Japanese Heraldry (National Diet Library)", ja: "日本紋章学（国立国会図書館）" }, url: "https://dl.ndl.go.jp/pid/1879378/1/195" },
+        { title: HARIMAYA, url: "http://www2.harimaya.com/sengoku/html/date_k.html" },
+        { title: WIKIPEDIA, url: "https://ja.wikipedia.org/wiki/%E4%BC%8A%E9%81%94%E6%B0%8F" },
       ] },
     ],
   },
@@ -187,10 +208,9 @@ export const WARRIOR_HOUSES: readonly WarriorHouse[] = [
     en: "Hosokawa", ja: "細川", reading: "ほそかわ",
     about: { en: "Muromachi shogunal deputies and later daimyo of Kumamoto.", ja: "室町幕府で管領を務め、のちに熊本藩を治めました。" },
     crests: [
-      // Wrong variant: the house's own form is 細川九曜 (hosokawa-kuyo), whose definition does not name the house yet.
-      { id: "kuyo", sources: [
+      { id: "hosokawa-kuyo", sources: [
         { title: WIKIPEDIA, url: "https://ja.wikipedia.org/wiki/%E7%B4%B0%E5%B7%9D%E6%B0%8F" },
-        { title: HARIMAYA, url: "http://www2.harimaya.com/sengoku/html/hosokawa.html" },
+        { title: HARIMAYA, url: "http://www.harimaya.com/o_kamon1/daimyo/dm_mon/table.html" },
       ] },
     ],
   },
@@ -220,6 +240,16 @@ export const WARRIOR_HOUSES: readonly WarriorHouse[] = [
       { id: "agehacho", sources: [
         { title: HARIMAYA, url: "http://www2.harimaya.com/sengoku/html/ikeda.html" },
         { title: WIKIPEDIA, url: "https://ja.wikipedia.org/wiki/%E6%B1%A0%E7%94%B0%E6%B0%8F" },
+      ] },
+    ],
+  },
+  {
+    en: "Imagawa", ja: "今川", reading: "いまがわ",
+    about: { en: "Lords of Suruga, a branch of the Ashikaga line.", ja: "駿河を治めた大名で、足利一門の家です。" },
+    crests: [
+      { id: "futatsu-hikiryo", sources: [
+        { title: { en: "Japanese Heraldry (National Diet Library)", ja: "日本紋章学（国立国会図書館）" }, url: "https://dl.ndl.go.jp/pid/1879378/1/668" },
+        { title: HARIMAYA, url: "http://www2.harimaya.com/sengoku/html/imaga_k.html" },
       ] },
     ],
   },
@@ -428,6 +458,16 @@ export const WARRIOR_HOUSES: readonly WarriorHouse[] = [
     ],
   },
   {
+    en: "Mori (Mino)", ja: "森", reading: "もり",
+    about: { en: "A Mino house that served Oda Nobunaga and later held the Ako domain.", ja: "美濃の家で織田信長に仕え、のちに赤穂藩を治めました。" },
+    crests: [
+      { id: "tsuru-no-maru", sources: [
+        { title: HARIMAYA, url: "http://www2.harimaya.com/sengoku/html/mori_k.html" },
+        { title: WIKIPEDIA, url: "https://ja.wikipedia.org/wiki/%E6%A3%AE%E6%B0%8F" },
+      ] },
+    ],
+  },
+  {
     en: "Nakagawa", ja: "中川", reading: "なかがわ",
     about: { en: "Tozama daimyo of Oka.", ja: "岡藩を治めた外様大名の家です。" },
     crests: [
@@ -466,6 +506,17 @@ export const WARRIOR_HOUSES: readonly WarriorHouse[] = [
     ],
   },
   {
+    en: "Ogasawara", ja: "小笠原", reading: "おがさわら",
+    about: { en: "Shugo of Shinano who later ruled Kokura as daimyo.", ja: "信濃の守護を務め、江戸時代には小倉藩を治めました。" },
+    crests: [
+      { id: "sangai-bishi", sources: [
+        { title: { en: "Japanese Heraldry (National Diet Library)", ja: "日本紋章学（国立国会図書館）" }, url: "https://dl.ndl.go.jp/pid/1879378/1/656" },
+        { title: HARIMAYA, url: "http://www2.harimaya.com/sengoku/html/ogasa_k.html" },
+        { title: WIKIPEDIA, url: "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%AC%A0%E5%8E%9F%E6%B0%8F" },
+      ] },
+    ],
+  },
+  {
     en: "Okubo", ja: "大久保", reading: "おおくぼ",
     about: { en: "Fudai daimyo of Odawara.", ja: "小田原藩を治めた譜代大名の家です。" },
     crests: [
@@ -482,6 +533,16 @@ export const WARRIOR_HOUSES: readonly WarriorHouse[] = [
       { id: "kikyo", sources: [
         { title: WIKIPEDIA, url: "https://ja.wikipedia.org/wiki/%E5%A4%AA%E7%94%B0%E6%B0%8F" },
         { title: HARIMAYA, url: "http://www2.harimaya.com/sengoku/html/ota_k.html" },
+      ] },
+    ],
+  },
+  {
+    en: "Saito (Mino)", ja: "斎藤", reading: "さいとう",
+    about: { en: "Deputy governors of Mino in the Muromachi period.", ja: "室町時代に美濃の守護代を務めた家です。" },
+    crests: [
+      { id: "nadeshiko", sources: [
+        { title: HARIMAYA, url: "http://www2.harimaya.com/sengoku/html/saito_k.html" },
+        { title: WIKIPEDIA, url: "https://ja.wikipedia.org/wiki/%E6%96%8E%E8%97%A4%E6%B0%8F" },
       ] },
     ],
   },
@@ -549,6 +610,27 @@ export const WARRIOR_HOUSES: readonly WarriorHouse[] = [
     ],
   },
   {
+    en: "So", ja: "宗", reading: "そう",
+    about: { en: "Lords of Tsushima, including through the Edo period.", ja: "対馬を治めた家で、江戸時代も藩主を務めました。" },
+    crests: [
+      { id: "yotsume-yui", sources: [
+        { title: HARIMAYA, url: "http://www2.harimaya.com/sengoku/html/sou_k.html" },
+        { title: WIKIPEDIA, url: "https://ja.wikipedia.org/wiki/%E5%AE%97%E6%B0%8F" },
+      ] },
+    ],
+  },
+  {
+    en: "Soma", ja: "相馬", reading: "そうま",
+    about: { en: "A branch of the Chiba that ruled the Nakamura domain in Mutsu.", ja: "千葉家の分家で、陸奥の中村藩を治めました。" },
+    crests: [
+      { id: "kuyo", sources: [
+        { title: { en: "Japanese Heraldry (National Diet Library)", ja: "日本紋章学（国立国会図書館）" }, url: "https://dl.ndl.go.jp/pid/1879378/1/195" },
+        { title: HARIMAYA, url: "http://www2.harimaya.com/sengoku/html/souma_k.html" },
+        { title: WIKIPEDIA, url: "https://ja.wikipedia.org/wiki/%E7%9B%B8%E9%A6%AC%E6%B0%8F" },
+      ] },
+    ],
+  },
+  {
     en: "Tachibana", ja: "立花", reading: "たちばな",
     about: { en: "Daimyo of Yanagawa.", ja: "柳川藩を治めた家です。" },
     crests: [
@@ -569,6 +651,16 @@ export const WARRIOR_HOUSES: readonly WarriorHouse[] = [
       { id: "takeda-bishi", sources: [
         { title: WIKIPEDIA, url: "https://ja.wikipedia.org/wiki/%E7%94%B2%E6%96%90%E6%AD%A6%E7%94%B0%E6%B0%8F" },
         { title: HARIMAYA, url: "http://www2.harimaya.com/sengoku/html/takeda.html" },
+      ] },
+    ],
+  },
+  {
+    en: "Todo", ja: "藤堂", reading: "とうどう",
+    about: { en: "The house of Todo Takatora, daimyo of Tsu in Ise.", ja: "藤堂高虎の家で、伊勢の津藩を治めました。" },
+    crests: [
+      { id: "todo-tsuta", sources: [
+        { title: HARIMAYA, url: "http://www.harimaya.com/kamon/column/tsuta.html" },
+        { title: WIKIPEDIA, url: "https://ja.wikipedia.org/wiki/%E8%97%A4%E5%A0%82%E6%B0%8F" },
       ] },
     ],
   },
@@ -664,12 +756,33 @@ export const WARRIOR_HOUSES: readonly WarriorHouse[] = [
     ],
   },
   {
+    en: "Wakisaka", ja: "脇坂", reading: "わきさか",
+    about: { en: "Daimyo of Tatsuno in Harima from 1672 to the Meiji Restoration.", ja: "1672年から明治維新まで、播磨の龍野藩を治めました。" },
+    crests: [
+      { id: "wachigai", sources: [
+        { title: { en: "Japanese Heraldry (National Diet Library)", ja: "日本紋章学（国立国会図書館）" }, url: "https://dl.ndl.go.jp/pid/1879378/1/697" },
+        { title: HARIMAYA, url: "http://www2.harimaya.com/sengoku/html/wakisa_k.html" },
+        { title: WIKIPEDIA, url: "https://ja.wikipedia.org/wiki/%E8%84%87%E5%9D%82%E6%B0%8F" },
+      ] },
+    ],
+  },
+  {
     en: "Watanabe", ja: "渡辺", reading: "わたなべ",
     about: { en: "A warrior clan of the Saga Genji based in Settsu.", ja: "摂津を拠点とした嵯峨源氏の武家です。" },
     crests: [
       // Unconfirmed: the cited article shows 三つ星に一文字 and does not say it has this ring.
       { id: "chuwa-ni-mitsu-boshi-ni-ichi-no-ji", sources: [
         { title: WIKIPEDIA, url: "https://ja.wikipedia.org/wiki/%E6%B8%A1%E8%BE%BA%E6%B0%8F" },
+      ] },
+    ],
+  },
+  {
+    en: "Yagyu", ja: "柳生", reading: "やぎゅう",
+    about: { en: "Daimyo of Yagyu in Yamato and sword teachers to the Tokugawa shoguns.", ja: "大和の柳生藩主で、徳川将軍家の剣術の指南役を務めました。" },
+    crests: [
+      { id: "yagyu-gasa", sources: [
+        { title: HARIMAYA, url: "http://www2.harimaya.com/sengoku/html/yagyu_k.html" },
+        { title: WIKIPEDIA, url: "https://ja.wikipedia.org/wiki/%E6%9F%B3%E7%94%9F%E6%B0%8F" },
       ] },
     ],
   },
