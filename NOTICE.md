@@ -61,6 +61,7 @@ share-alike source. No raster is embedded. The shapes of the crests are describe
 
 ### The period book
 
+- 三つ割り沢瀉 (`mitsuwari-omodaka`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), left page, second row, first column from the right (三ッワリ澤瀉). Read 2026-12-22. / 2026年12月22日に14コマ左頁、二段目、右から一列目「三ッワリ澤瀉」を確認しました。
 - 三つ沢瀉の丸 (`mitsu-omodaka-no-maru`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), left page, first row, second column from the right (三ッおもだか丸). Read 2026-12-22. / 2026年12月22日に14コマ左頁、一段目、右から二列目「三ッおもだか丸」を確認しました。
 - 中輪に抱き沢瀉 (`chuwa-ni-daki-omodaka`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, fourth row, third column from the right (中ワニだき沢瀉). Read 2026-12-22. / 2026年12月22日に14コマ右頁、四段目、右から三列目「中ワニだき沢瀉」を確認しました。
 - 三つ盛り沢瀉 (`mitsumori-omodaka`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, third row, fourth column from the right (三ッ森おもだか). Read 2026-12-22. / 2026年12月22日に14コマ右頁、三段目、右から四列目「三ッ森おもだか」を確認しました。

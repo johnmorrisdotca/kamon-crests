@@ -82,6 +82,7 @@ export default {
     "nagato-omodaka": "長門澤瀉",
     "mitsu-omodaka": "三片澤瀉",
     "mitsu-tachi-omodaka": "三片直立的澤瀉",
+    "mitsuwari-omodaka": "三等分的澤瀉",
     "mitsu-omodaka-no-maru": "三片澤瀉圍成的圓",
     "chuwa-ni-daki-omodaka": "中圈內相抱的澤瀉",
     "mitsumori-omodaka": "三片簇擁的澤瀉",

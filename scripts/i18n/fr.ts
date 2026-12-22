@@ -82,6 +82,7 @@ export default {
     "nagato-omodaka": "Sagittaire de Nagato",
     "mitsu-omodaka": "Trois sagittaires",
     "mitsu-tachi-omodaka": "Trois sagittaires dressées",
+    "mitsuwari-omodaka": "Trois sagittaires divisées",
     "mitsu-omodaka-no-maru": "Trois sagittaires en rond",
     "chuwa-ni-daki-omodaka": "Sagittaires enlacées dans un anneau moyen",
     "mitsumori-omodaka": "Trois sagittaires groupées",
