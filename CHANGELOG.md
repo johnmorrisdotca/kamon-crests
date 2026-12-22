@@ -11,6 +11,7 @@ All notable changes to this project are written here. The format follows
 - **氷雪輪 (`kori-yukiwa`).** Three rounds of six pointed petals, one inside the next, in a toothed outline, with a star in the middle, from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、とがった花びらを六枚ずつ三重に重ね、まん中に星を置き、外の輪郭に歯を立てた紋を描きました。
 - **丸雪輪 (`maru-yukiwa`).** A whole disc with twelve round bumps on its edge and a small white round under the crown of each wide bump, from the cell labelled ゆきワ in frame 41 of the 1892 crest book. 1892年の紋帳の41コマ「ゆきワ」から、縁に大小十二の丸い山が並び、大きい山ごとに小さな白い丸を抜いた、中まで塗った雪輪を描きました。
 - **山谷の雪輪 (`yamatani-no-yukiwa`).** A star of six lozenges with a jagged leaf of ruled lines standing in each of its notches, from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、六つの菱の星のくぼみごとに、定規の線で作るぎざぎざの葉を立てた山谷の雪輪を描きました。
+- **織り四つ山形 (`yotsu-yamagata-ori`).** Four chevron bands woven in two pairs, two closing a lozenge and two with their points at the centre, from the second cell labelled 四ッ山がた in frame 28 of the 1892 crest book. 1892年の紋帳の28コマ「四ッ山がた」から、菱形を作る二つの山形と、先を中心で合わせた二つの山形を、上下に組んで描きました。
 
 ## [1.18.0] - 2026-12-21
 
