@@ -4,6 +4,7 @@ import { itsutsuYukiwaBuild } from "./drawn/itsutsu-yukiwa.ts";
 import { kokumochiYukiwaBuild } from "./drawn/kokumochi-yukiwa.ts";
 import { koriYukiwaBuild } from "./drawn/kori-yukiwa.ts";
 import { maruYukiwaBuild } from "./drawn/maru-yukiwa.ts";
+import { yamataniNoYukiwaBuild } from "./drawn/yamatani-no-yukiwa.ts";
 import { hanagurumaYukiwaBuild } from "./drawn/hanaguruma-yukiwa.ts";
 import { flowingSnow, harukazeSnow, iceSnow, iwakazeSnow, kumoSnow, mountainSnow, springSnow, tsuraraSnow } from "./drawn/yukiwa-variants.ts";
 import { cell } from "./kaku-meyui.ts";
@@ -263,4 +264,23 @@ export const maruYukiwa = defineCrest({
     ja: "外の縁に大小の丸い山がかわるがわる十二個並ぶ、中まで塗った円です。山はどれも一つの円で、外の円に届きます。大きい山のいただきのすぐ内側に、小さな丸を一つずつ白く抜きます。大きい山一つと、その両側の小さい山の半分ずつを一組として作図し、時計回りに60度ずつまわして、全部で六組を並べます。",
   },
   build: maruYukiwaBuild,
+});
+
+export const yamataniNoYukiwa = defineCrest({
+  id: "yamatani-no-yukiwa",
+  name: { en: "Mountain-and-valley snow ring", ja: "山谷の雪輪" },
+  reading: "やまたにのゆきわ",
+  romaji: "yamatani no yukiwa",
+  frame: "none",
+  motifs: [{ motif: "snow-ring", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["山谷のゆきわ"],
+  source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "left page, first row, second column from the right: 山谷のゆきわ", ja: "左頁、一段目、右から二列目「山谷のゆきわ」" }, read: "2026-12-22", measured: true },
+  measured:
+    "From the cell, with the end teeth of the five leaves that stand clear of the cell's top border taken as 96 units from the middle (1.62 pixels to a unit). The cell is printed in outline and is read as the package reads its outline cells: the star and the leaves black and the printed lines between them white lines. The six four-sided areas shut in between two leaves and a point of the star are left as ground, since their sides are only the leaves' own edges. The star is six lozenges about the middle: its notches stand 25 to 27.5 out (ours 26), at the top, the bottom and every sixth, and its points 44 to 46.5 out (ours 45, the notch times the square root of 3, so that each lozenge is true). A leaf is read across and out from the middle along its own line, as the mean of the two sides of the five clear leaves: the corner above the foot 13 across and 50 out; the first tooth 33 across and 55 out, which is on the line between two leaves, where it meets the next leaf's first tooth (ours 64.5 from the middle on that line); a hollow 15 across and 66 out; the second tooth 34 across and 76 out; a hollow 12 across and 80.5 out; the end tooth 25 across and 93 out; and the notch in the end 87 out. The leaves differ widely in the print: a tooth stands up to 9 across and 6 out from the mean, a leaf's own line up to 10 degrees from its sixth, the top leaf is pressed under the cell's border and ends 8 short, and the edges are a little hollow where ours are ruled straight. Ours is one leaf at exact sixths. The printed lines are about 2 wide, as our white lines are.",
+  construction: {
+    en: "Strike the layout circle and a small circle about the centre, and rule six lines from the centre, the first upright and the rest a sixth of a turn apart. Where they meet the small circle are the star's six notches. The lines through neighbouring notches cross at the star's six points, and the six lines from the centre part its six lozenges, which stand a white line apart. In each notch stands a leaf of ruled lines. Its foot fills the notch, a white line off the star, and narrows from the star's points to a corner on either side. Beyond the corners three teeth stand out on each side with a hollow between one and the next: the first meets the first tooth of the next leaf on the line between the two leaves, the second stands furthest out to the side, and the two end teeth stand on the layout circle with a notch between them. The areas shut in between two leaves and a point of the star stay white. The six leaves are one leaf at each sixth of a turn.",
+    ja: "外の円と、中心のまわりの小さい円を描き、中心から線を六本、一本目をまっすぐ上に、あとは6分の1回転ずつ回して引きます。線が小さい円と交わるところが、星の六つのくぼみです。となり合うくぼみを通る線が交わるところが星の六つの先で、中心からの六本の線が六つの菱を分けます。菱と菱の間は白い線にします。くぼみごとに、定規の線だけで作る葉を一枚立てます。葉の足はくぼみを埋め、星との間に白い線を一本残して、星の先から左右の角へ向かって細くなります。角から先は、左右に歯を三つずつ出し、歯と歯の間をへこませます。一つ目の歯は、となりの葉の一つ目の歯と、二枚の葉の間の線の上で出会います。二つ目の歯はいちばん横に張り出し、先の二つの歯は外の円の上にあって、間に切れ込みがあります。二枚の葉と星の先に囲まれたところは白く残します。六枚の葉は同じ形で、6分の1回転ずつ回したところに置きます。",
+  },
+  build: yamataniNoYukiwaBuild,
 });

@@ -1422,3 +1422,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 氷雪輪 (`kori-yukiwa`) was measured from [frame 41 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/41) (left page, fourth row, fourth column from the right, こほりゆきワ), read on 2026-12-22. 1892年の紋帳41コマ（左頁、四段目、右から四列目「こほりゆきワ」）を2026年12月22日に読み、寸法を測りました。
 
 丸雪輪 (`maru-yukiwa`) was measured from [frame 41 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/41) (right page, fourth row, fourth column from the right, ゆきワ), read on 2026-12-22. 1892年の紋帳41コマ（右頁、四段目、右から四列目「ゆきワ」）を2026年12月22日に読み、寸法を測りました。
+
+山谷の雪輪 (`yamatani-no-yukiwa`) was measured from [frame 41 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/41) (left page, first row, second column from the right, 山谷のゆきわ), read on 2026-12-22. 1892年の紋帳41コマ（左頁、一段目、右から二列目「山谷のゆきわ」）を2026年12月22日に読み、寸法を測りました。
