@@ -7,7 +7,7 @@ export function byId<T extends HTMLElement = HTMLElement>(id: string): T {
 type HtmlTag = keyof HTMLElementTagNameMap;
 type ElementProps<K extends HtmlTag> = Omit<Partial<HTMLElementTagNameMap[K]>, "textContent"> & { textContent?: string | null };
 
-export function make<K extends HtmlTag>(tag: K, props: ElementProps<K> = {}, ...children: (Node | string)[]): HTMLElementTagNameMap[K] {
+export function make<K extends HtmlTag>(tag: K, props?: ElementProps<K>, ...children: (Node | string)[]): HTMLElementTagNameMap[K] {
   const node = Object.assign(document.createElement(tag), props);
   node.append(...children);
   return node;
