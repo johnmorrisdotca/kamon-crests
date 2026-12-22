@@ -607,6 +607,7 @@ export default {
     "ikeda-cho": "Mariposas de los Ikeda",
     "kawari-genji-cho": "Mariposa Genji, variante",
     "mukai-cho": "Mariposas enfrentadas",
+    "korin-cho": "Mariposa de Kōrin",
     "hoso-daki-tsuno": "Astas delgadas abrazadas",
     "chigai-tsuno": "Astas cruzadas",
     "maru-ni-daki-tsuno": "Astas abrazadas en un círculo",

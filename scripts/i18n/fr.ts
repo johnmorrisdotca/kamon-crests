@@ -607,6 +607,7 @@ export default {
     "ikeda-cho": "Papillons des Ikeda",
     "kawari-genji-cho": "Papillon genji, variante",
     "mukai-cho": "Papillons face à face",
+    "korin-cho": "Papillon de Kōrin",
     "hoso-daki-tsuno": "Bois enlacés, fins",
     "chigai-tsuno": "Bois croisés",
     "maru-ni-daki-tsuno": "Bois enlacés dans un cercle",

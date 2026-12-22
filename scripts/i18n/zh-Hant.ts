@@ -607,6 +607,7 @@ export default {
     "ikeda-cho": "池田蝴蝶",
     "kawari-genji-cho": "變體源氏蝴蝶",
     "mukai-cho": "相對的蝴蝶",
+    "korin-cho": "光琳蝴蝶",
     "hoso-daki-tsuno": "纖細相抱的鹿角",
     "chigai-tsuno": "交叉的鹿角",
     "maru-ni-daki-tsuno": "圓框內相抱的鹿角",

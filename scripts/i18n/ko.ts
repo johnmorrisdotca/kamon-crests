@@ -607,6 +607,7 @@ export default {
     "ikeda-cho": "이케다 나비",
     "kawari-genji-cho": "변형 겐지 나비",
     "mukai-cho": "마주 보는 나비",
+    "korin-cho": "고린 나비",
     "hoso-daki-tsuno": "가늘게 감싸 안은 뿔",
     "chigai-tsuno": "엇갈린 뿔",
     "maru-ni-daki-tsuno": "원 안에 감싸 안은 뿔",

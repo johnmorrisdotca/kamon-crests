@@ -902,7 +902,7 @@
   {"frame": 33, "page": "L", "row": 2, "col": 1, "label": "おしことぢ", "name": "押し琴柱", "reading": "おしことじ", "family": "琴柱", "labelConfidence": "likely", "ourId": "oshi-kotoji"},
   {"frame": 33, "page": "L", "row": 2, "col": 2, "label": "五とく", "name": "五徳", "reading": "ごとく", "family": "五徳", "labelConfidence": "sure", "ourId": "gotoku"},
   {"frame": 33, "page": "L", "row": 2, "col": 3, "label": "三ッこま", "name": "三つ独楽", "reading": "みつごま", "family": "独楽", "labelConfidence": "sure", "ourId": "mitsu-goma"},
-  {"frame": 33, "page": "L", "row": 2, "col": 4, "label": "こうまんてふ", "name": "こうまん蝶", "reading": "こうまんちょう", "family": "蝶", "labelConfidence": "likely", "ourId": null},
+  {"frame": 33, "page": "L", "row": 2, "col": 4, "label": "こうりんてふ", "name": "光琳蝶", "reading": "こうりんちょう", "family": "蝶", "labelConfidence": "sure", "ourId": null},
   {"frame": 33, "page": "L", "row": 3, "col": 1, "label": "三ッたてことぢ", "name": "三つ立て琴柱", "reading": "みつたてことじ", "family": "琴柱", "labelConfidence": "sure", "ourId": "mitsu-tate-kotoji"},
   {"frame": 33, "page": "L", "row": 3, "col": 2, "label": "将棋こま", "name": "将棋駒", "reading": "しょうぎごま", "family": "将棋駒", "labelConfidence": "sure", "ourId": "shogi-koma"},
   {"frame": 33, "page": "L", "row": 3, "col": 3, "label": "一ッこま", "name": "一つ独楽", "reading": "ひとつごま", "family": "独楽", "labelConfidence": "sure", "ourId": "hitotsu-goma"},

@@ -1,6 +1,7 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { ikedaChoBuild } from "./drawn/ikeda-cho.ts";
 import { kawariGenjiChoBuild } from "./drawn/kawari-genji-cho.ts";
+import { korinChoBuild } from "./drawn/korin-cho.ts";
 import { mukaiChoBuild } from "./drawn/mukai-cho.ts";
 import { yoroiChoBishiBuild } from "./drawn/yoroi-cho-bishi.ts";
 import { defineCrest } from "./util.ts";
@@ -99,4 +100,28 @@ export const ikedaCho = defineCrest({
     ja: "大きな円のまわりに三羽の蝶を置き、頭を中心へ向けます。三羽は円を三等分した位置にあり、羽の先が隣どうしで出会います。羽の縁は弧をつないだ形で、点を三つ、筋を二本入れ、後ろの羽との間に白い線を残します。目から伸びる二本の触角は円に沿い、先を内側へ曲げます。",
   },
   build: ikedaChoBuild,
+});
+
+export const korinCho = defineCrest({
+  id: "korin-cho",
+  name: { en: "Kōrin butterfly", ja: "光琳蝶" },
+  reading: "こうりんちょう",
+  romaji: "kōrin chō",
+  frame: "none",
+  motifs: [{ motif: "butterfly", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["こうりんてふ"],
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 33,
+    place: { en: "left page, second row, fourth column from the right: こうりんてふ", ja: "左頁、二段目、右から四列目「こうりんてふ」" },
+    read: "2026-12-22",
+    measured: true,
+  },
+  measured: "Measured from the frame at its full size, with the small wobbles of the outline smoothed. The paired lines inside each forewing, which nearly close on each other in the print, are drawn as two white blades. The three near legs are one leg set three times and the three far legs one claw set three times, so they do not follow each printed leg exactly.",
+  construction: {
+    en: "The butterfly is seen from the side with its wings raised. The tall near forewing has three ringed eyes and two white blades inside a line that follows its edge. The far forewing stands at the left with one eye and two blades, and the hindwing spreads at the right with a second tail behind it and six lines. One feeler curls above, the other runs under the far wing. Below are the round head with a rolled tongue, three near legs and three thin far ones.",
+    ja: "羽を立てた蝶を横から見た形です。背の高い手前の前の羽には、縁に沿う線の内側に輪の目を三つと白い葉の形を二つ入れます。左には輪の目が一つと葉の形が二つある奥の羽、右には線が六本ある後ろの羽を広げ、その後ろにもう一つの尾を見せます。触角は一本を上で巻き、もう一本を奥の羽の下に通します。下には舌を巻いた丸い頭、手前の脚三本、奥の細い脚三本を描きます。",
+  },
+  build: korinChoBuild,
 });

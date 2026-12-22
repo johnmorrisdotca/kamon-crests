@@ -607,6 +607,7 @@ export default {
     "ikeda-cho": "Ikeda-Schmetterlinge",
     "kawari-genji-cho": "Abgewandelter Genji-Schmetterling",
     "mukai-cho": "Einander zugewandte Schmetterlinge",
+    "korin-cho": "Kōrin-Schmetterling",
     "hoso-daki-tsuno": "Schlanke, sich umarmende Geweihe",
     "chigai-tsuno": "Gekreuzte Geweihe",
     "maru-ni-daki-tsuno": "Sich umarmende Geweihe im Kreis",
