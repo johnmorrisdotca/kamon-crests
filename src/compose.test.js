@@ -13,8 +13,9 @@ import { STEP_LOADERS } from "./data/loaders.data";
 import { MANIFEST } from "./manifest";
 import { MOTIFS, TURNS, countName } from "./parts";
 import { animatedSvg, fullBuilt, staticSvg, stepsOf } from "./render";
+import { lateWhiteLines, orderFills } from "./white-order";
 
-const TOOLS = { fullBuilt, stepsOf };
+const TOOLS = { fullBuilt, orderFills, stepsOf };
 const record = (id) => MANIFEST.find((one) => one.id === id);
 const construction = async (id) => (await STEP_LOADERS[id]()).default;
 const units = unitsOf(MANIFEST);
@@ -233,6 +234,33 @@ describe("composing", () => {
         expect(svg).toContain("@keyframes");
         expect(svg).not.toMatch(/NaN|undefined/);
         expect(staticSvg(made)).not.toMatch(/NaN|undefined/);
+      }
+    }
+  });
+
+  it.each([
+    ["chigai-icho", { frame: "ring-medium" }],
+    ["mitsu-tsuru-aoi-maru", { frame: "ring-thin" }],
+    ["mitsu-tsuru-aoi-maru", { arrangement: "radial", count: 3 }],
+    ["mitsu-tsuru-aoi-maru", { frame: "ring-thin", arrangement: "radial", count: 5, mirror: true }],
+    ["mitsu-tsuru-aoi-maru", { arrangement: "facing", count: 2 }],
+  ])("rules both edges of a white line before any fill across it: %s %o", async (id, combo) => {
+    const made = compose({ unit: await construction(id), ...combo }, TOOLS);
+    // Laid out without waiting, a fill comes before a white line across it, so each of these needs the order.
+    const unordered = stepsOf(made.guides, made.shapes);
+    expect(lateWhiteLines(made.shapes, unordered).size).toBeGreaterThan(0);
+    for (const built of [made, fullBuilt(made)]) expect([...lateWhiteLines(built.shapes, built.steps)]).toEqual([]);
+    const filled = (steps) => steps.flatMap((step) => (step.op === "draw" || (step.op === "turn" && step.outlineOnly !== true) ? step.shapes : [])).sort((a, b) => a - b);
+    expect(filled(made.steps)).toEqual(made.shapes.map((_, i) => i));
+    const ruled = (steps) => steps.filter((step) => step.op === "white");
+    expect(ruled(made.steps)).toEqual(ruled(unordered));
+  });
+
+  it("keeps white lines before the fills across them for every motif, frame and arrangement", () => {
+    for (const [motif, one] of units) {
+      for (const combo of COMBOS) {
+        const made = compose({ unit: unitConstructions.get(one.id), ...combo }, TOOLS);
+        expect([...lateWhiteLines(made.shapes, made.steps)], `${motif} ${JSON.stringify(combo)}`).toEqual([]);
       }
     }
   });

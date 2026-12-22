@@ -1,6 +1,6 @@
-import { edgesOf, pointAt } from "../../src/path-geometry.ts";
-import { placeKey } from "../../src/render.ts";
-import type { Shape, Step } from "../../src/render.ts";
+import { edgesOf, pointAt } from "./path-geometry.ts";
+import { placeKey } from "./render.ts";
+import type { Shape, Step } from "./render.ts";
 
 type Point = [number, number];
 type Segment = [Point, Point];

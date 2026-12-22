@@ -1,10 +1,10 @@
 import { describe, expect, it } from "vitest";
 
-import { lateWhiteLines, orderFills } from "../scripts/construct/white-order";
 import { CREST_IDS } from "./data/ids.data";
 import { STEP_LOADERS } from "./data/loaders.data";
 import { fullBuilt } from "./render";
 import type { Shape, Step } from "./render";
+import { lateWhiteLines, orderFills } from "./white-order";
 
 const fill: Step = { op: "draw", part: "test", shapes: [0] };
 const rule: Step = { op: "white", shape: 1, line: 0 };
