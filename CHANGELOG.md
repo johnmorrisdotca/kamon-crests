@@ -11,7 +11,6 @@ All notable changes to this project are written here. The format follows
 - **抱き竹の丸 (`daki-take-no-maru`).** Two bamboo canes bent into one ring, their notched tips meeting at the top and their feet spliced below, each with three fans of leaves, from frame 37 of the 1892 crest book. 1892年の紋帳の37コマから、二本の竹を曲げて輪にし、上で先を合わせ、下でつなぎ、それぞれに葉の房を三つつけた紋を描きました。
 - **丸に切竹笹 (`maru-ni-kiri-take-zasa`).** A cut bamboo cane in a thin ring, with five long leaves falling from its upper joint over a curved lower joint and a widening foot, from frame 37 of the 1892 crest book. 1892年の紋帳の37コマから、細い輪の中に切った竹を立て、上の節から五枚の長い葉を垂らした紋を描きました。
 - **丸に三つ笹 (`maru-ni-mitsu-sasa`).** Three sprays of five bamboo-grass leaves in a ring, hanging from roots near the ring and meeting at the centre, each root with a forked twig, from frame 37 of the 1892 crest book. 1892年の紋帳の37コマから、輪の中に五枚葉の笹を三つ、根もとを外にして中心で合わせ、根もとに小枝を立てた紋を描きました。
-- **六角竹笹折り蔓 (`rokkaku-take-sasa-ori-tsuru`).** Six cut lengths of bamboo set as a hexagon, round a short cane with a leaf folded over its top and a leaf either side, from frame 37 of the 1892 crest book. 1892年の紋帳の37コマから、切った竹六本を六角につなぎ、中に短い竹を立て、上に折った葉を、両わきに葉を一枚ずつ置いた紋を描きました。
 - **吉田笹 (`yoshida-zasa`).** Six lengths of bamboo cane joined in a ring, with three fans of bamboo-grass leaves inside it and two sparrows flying beak to beak, from frame 38 of the 1892 crest book. 1892年の紋帳の38コマから、六本の竹を節でつないだ輪の中に、三枚葉の笹を三つと、くちばしを合わせて飛ぶ二羽の雀を置いた紋を描きました。
 
 ## [1.18.0] - 2026-12-21
