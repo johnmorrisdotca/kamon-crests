@@ -382,4 +382,7 @@ modules.push(mitsuOiKohone);
 import * as dakiKohone from "./daki-kohone.ts";
 modules.push(dakiKohone);
 
+import * as edaKohone from "./eda-kohone.ts";
+modules.push(edaKohone);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
