@@ -13,8 +13,10 @@ const markers = (text, values) => text.replace(countMarker, (original, key) =>
   key in values ? "<!-- count:" + key + " -->" + values[key] + "<!-- /count -->" : original,
 );
 
+const dependencyCount = (pkg) => Object.keys({ ...pkg.dependencies, ...pkg.optionalDependencies, ...pkg.peerDependencies }).length;
+
 export function dependencyLabel(pkg) {
-  const count = Object.keys({ ...pkg.dependencies, ...pkg.optionalDependencies, ...pkg.peerDependencies }).length;
+  const count = dependencyCount(pkg);
   return count === 0 ? "Zero dependencies" : count === 1 ? "1 dependency" : number(count) + " dependencies";
 }
 
@@ -24,28 +26,35 @@ export function countDocuments(records, motifs) {
   const labels = new Map(motifs.map((motif) => [motif.id, motif.kind]));
   const kindCount = (kind) => records.filter((record) => record.motifs.some((use) => labels.get(use.motif) === kind)).length;
   const table = {
-    Crests: records.length,
-    "Crests in a ring": records.filter((record) => record.frame.startsWith("ring-")).length,
-    "Crests of a plant": kindCount("plant"),
-    "Crests of an animal": kindCount("animal"),
-    "Crests of a made thing": kindCount("object"),
-    "Crests of a plain shape": kindCount("shape"),
-    "Motifs in the vocabulary": motifs.length,
-    "Crests with a present-day user, with its source": records.filter((record) => record.usedBy.length > 0).length,
+    Crests: ["家紋", records.length],
+    "Crests in a ring": ["輪の付いた家紋", records.filter((record) => record.frame.startsWith("ring-")).length],
+    "Crests of a plant": ["植物紋", kindCount("plant")],
+    "Crests of an animal": ["動物紋", kindCount("animal")],
+    "Crests of a made thing": ["器物の家紋", kindCount("object")],
+    "Crests of a plain shape": ["単純な図形の家紋", kindCount("shape")],
+    "Motifs in the vocabulary": ["用語集の図柄", motifs.length],
+    "Crests with a present-day user, with its source": ["現在の使用者を出典付きで記録した家紋", records.filter((record) => record.usedBy.length > 0).length],
   };
   const corner = coverage.chapters.flatMap((chapter) => chapter.families).find((family) => family.family === "隅切り角");
   const values = {
     catalogue: records.length + " crests",
+    "catalogue-ja": "家紋" + records.length + "点",
     "coverage-missing": number(coverage.total.missing),
     "book-names": number(coverage.entries.filter((entry) => !entry.extra).length),
     "corner-squares": number(corner.have) + " of " + number(corner.total) + " are drawn.",
     "corner-squares-ja": number(corner.total) + "の家紋のうち、" + number(corner.have) + "が描かれています。",
     dependencies: dependencyLabel(pkg),
+    "dependencies-ja": dependencyCount(pkg) === 0 ? "依存関係はありません" : "依存関係は" + number(dependencyCount(pkg)) + "件です",
   };
   const aoi = records.find((record) => record.id === "mitsuba-aoi");
   const aoiSize = (aoi.bytes / 1024).toLocaleString("en-US", { maximumFractionDigits: 1 });
   const readme = markers(read("README.md"), values)
-    .replace(/^\| ([^|\n]+) \| \d+ \|$/gmu, (row, label) => label in table ? "| " + label + " | " + table[label] + " |" : row)
+    .replace(/^\| What \| How many \|$/mu, "| What / 項目 | How many / 件数 |")
+    .replace(/^\| ([^|\n]+?)(?:<br>[^|\n]+)? \| \d+ \|$/gmu, (row, label) => {
+      if (!Object.hasOwn(table, label)) return row;
+      const [ja, count] = table[label];
+      return "| " + label + "<br>" + ja + " | " + count + " |";
+    })
     .replace(/(innerHTML = aoi; \/\/ about )[\d.]+ KB(?= of paths)/u, (_, lead) => lead + aoiSize + " KB");
   pkg.description = pkg.description.replace(/(?:Zero|\d[\d,]*) dependenc(?:y|ies)(?=\.$)/u, values.dependencies);
 
