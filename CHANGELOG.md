@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **三つ追い河骨 (`mitsu-oi-kohone`).** Three long leaves on bent stalks chase one another round a disc. Drawn from frame 33 of the 1892 crest book. 曲がった茎の先の三枚の葉が、丸のまわりを追いかける紋です。1892年の紋帳の33コマから描きました。
 - **三つ蔓河骨 (`mitsu-tsuru-kohone`).** Three leaves and three curling shoots grow from a ring of vine. Drawn from frame 33 of the 1892 crest book. 蔓の輪から三枚の葉と三本の巻いた蔓が出る紋です。1892年の紋帳の33コマから描きました。
 - **捻じ沢瀉 (`neji-omodaka`).** Five curled arrowhead leaves turn round a disc. Drawn from frame 14 of the 1892 crest book. 五枚の沢瀉の葉が、先を丸く曲げて中心のまわりを回る紋です。1892年の紋帳の14コマから描きました。
 - **子持ち葉抱き沢瀉 (`komochiba-daki-omodaka`).** Two arrowhead leaves embrace a flowering stem with a young leaf in front. Drawn from frame 14 of the 1892 crest book. 二枚の沢瀉の葉で花の茎を抱き、手前に小さな葉を一枚重ねた紋です。1892年の紋帳の14コマから描きました。

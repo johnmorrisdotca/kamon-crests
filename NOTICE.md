@@ -61,6 +61,7 @@ share-alike source. No raster is embedded. The shapes of the crests are describe
 
 ### The period book
 
+- 三つ追い河骨 (`mitsu-oi-kohone`) was vectorised from [frame 33](https://dl.ndl.go.jp/pid/780550/1/33), right page, third row, third column from the right (三ッおひこうほね). Read 2026-12-22. / 2026年12月22日に33コマ右頁、三段目、右から三列目「三ッおひこうほね」を確認しました。
 - 三つ蔓河骨 (`mitsu-tsuru-kohone`) was measured from [frame 33](https://dl.ndl.go.jp/pid/780550/1/33), right page, second row, third column from the right (三ッつるこうほね). Read 2026-12-22. / 2026年12月22日に33コマ右頁、二段目、右から三列目「三ッつるこうほね」を確認しました。
 - 捻じ沢瀉 (`neji-omodaka`) was vectorised from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), left page, fourth row, second column from the right (ねぢおもだか). Read 2026-12-22. / 2026年12月22日に14コマ左頁、四段目、右から二列目「ねぢおもだか」を確認しました。
 - 子持ち葉抱き沢瀉 (`komochiba-daki-omodaka`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), left page, second row, second column from the right (子持葉だき沢瀉). Read 2026-12-22. / 2026年12月22日に14コマ左頁、二段目、右から二列目「子持葉だき沢瀉」を確認しました。
