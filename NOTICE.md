@@ -830,6 +830,11 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 抱き南天 (`daki-nanten`) was measured from frame 24 of the 1892 crest book (right page, first row, first column from the right).
 枝丸南天 (`eda-maru-nanten`) was measured from frame 24 of the 1892 crest book (right page, second row, first column from the right).
+亀甲南天 (`kikko-nanten`) was measured from frame 23 of the 1892 crest book (left page, third row, fourth column from the right, 亀甲南天).
+三つ追い南天 (`mitsu-oi-nanten`) was measured from frame 23 of the 1892 crest book (left page, second row, fourth column from the right, 三ッおひ南天).
+三つ割り南天 (`mitsuwari-nanten`) was measured from frame 23 of the 1892 crest book (left page, first row, fourth column from the right, 三ッワリ南天).
+結び南天 (`musubi-nanten`) was measured from frame 23 of the 1892 crest book (left page, fourth row, third column from the right, むすび南天).
+南天菱 (`nanten-bishi`) was measured from frame 23 of the 1892 crest book (left page, third row, third column from the right, 南天びし).
 
 八重裏桜 (`yae-ura-sakura`) was measured from frame 37 of the 1892 crest book (right page, second row, fourth column from the right).
 結び藤 (`musubi-fuji`) was measured from frame 32 of the 1892 crest book (right page, fourth row, fourth column from the right).

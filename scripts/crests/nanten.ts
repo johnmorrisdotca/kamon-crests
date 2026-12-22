@@ -5,6 +5,11 @@ import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
 import { dakiNantenBuild } from "./drawn/daki-nanten.ts";
 import { edaMaruNantenBuild } from "./drawn/eda-maru-nanten.ts";
+import { kikkoNantenBuild } from "./drawn/kikko-nanten.ts";
+import { mitsuOiNantenBuild } from "./drawn/mitsu-oi-nanten.ts";
+import { mitsuwariNantenBuild } from "./drawn/mitsuwari-nanten.ts";
+import { musubiNantenBuild } from "./drawn/musubi-nanten.ts";
+import { nantenBishiBuild } from "./drawn/nanten-bishi.ts";
 
 export const mitsuNanten = defineCrest({
   id: "mitsu-nanten",
@@ -88,4 +93,99 @@ export const edaMaruNanten = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "right page, second row, first column from the right: 枝丸南天", ja: "右頁、二段目、右から一列目「枝丸南天」" }, read: "2026-11-27", measured: true },
   placementBuild: { module: new URL("./drawn/eda-maru-nanten.ts", import.meta.url), export: "edaMaruNantenBuild" },
   build: edaMaruNantenBuild,
+});
+
+export const kikkoNanten = defineCrest({
+  id: "kikko-nanten",
+  name: { en: "Tortoise-shell nandina", ja: "亀甲南天" },
+  reading: "きっこうなんてん",
+  romaji: "kikkō nanten",
+  frame: "none",
+  motifs: [{ motif: "nanten", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: [],
+  construction: {
+    en: "Six leaves lie along the sides of a hexagon, two from each of three clasps set at every other corner. Inside, four veined leaves cross over seventeen berries: one in the middle, four round it and twelve outside.",
+    ja: "六角形の辺に沿って葉を六枚置きます。葉は一つおきの角に置いた三つの留めから二枚ずつ出ます。中には、葉脈のある葉四枚を、十七の実の上に重ねます。実はまん中に一つ、そのまわりに四つ、外に十二です。",
+  },
+  measured: "Frame 23 gives a regular hexagon with a corner at the top. Each side leaf is about 22 units deep at its middle, with its vein about 10 units inside the side. The clasps are bands about 9 units wide that reach 18 units along each side. The rosette is about 50 units in radius, with its leaves 38 degrees from level and reaching 56 units. The cell's sides, leaves and berries are uneven. They are drawn equal, the rosette is centred, and the oval middle berry is drawn round.",
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, third row, fourth column from the right: 亀甲南天", ja: "左頁、三段目、右から四列目「亀甲南天」" }, read: "2026-12-22", measured: true },
+  placementBuild: { module: new URL("./drawn/kikko-nanten.ts", import.meta.url), export: "kikkoNantenBuild" },
+  build: kikkoNantenBuild,
+});
+
+export const mitsuOiNanten = defineCrest({
+  id: "mitsu-oi-nanten",
+  name: { en: "Three chasing nandina", ja: "三つ追い南天" },
+  reading: "みつおいなんてん",
+  romaji: "mitsu oi nanten",
+  frame: "none",
+  motifs: [{ motif: "nanten", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッおひ南天"],
+  construction: {
+    en: "Three nodes stand on a circle, a third of a turn apart. From each, two leaves lie along the circle, one long veined leaf points towards the next node and a stem with seven berries runs towards the centre.",
+    ja: "円の上に三つの節を三等分に置きます。それぞれの節から、円に沿う葉を二枚、次の節のほうへ向かう葉脈のある長い葉を一枚、中心へ向かう七つの実の枝を一本出します。",
+  },
+  measured: "Frame 23 gives nodes about 16 units in radius on a circle of 96. The rim leaves are about 24 units deep at their middle, with a vein half way. The long leaf runs about 100 units from under its node. The seven berries of each spray, about 5 units in radius, are the mean of the three sprays turned onto one another. The three units differ by a few units in the cell and are drawn the same. The cell draws only half of the top long leaf, and it is drawn whole like the other two.",
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, second row, fourth column from the right: 三ッおひ南天", ja: "左頁、二段目、右から四列目「三ッおひ南天」" }, read: "2026-12-22", measured: true },
+  placementBuild: { module: new URL("./drawn/mitsu-oi-nanten.ts", import.meta.url), export: "mitsuOiNantenBuild" },
+  build: mitsuOiNantenBuild,
+});
+
+export const mitsuwariNanten = defineCrest({
+  id: "mitsuwari-nanten",
+  name: { en: "Three-part nandina", ja: "三つ割り南天" },
+  reading: "みつわりなんてん",
+  romaji: "mitsuwari nanten",
+  frame: "none",
+  motifs: [{ motif: "nanten", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッワリ南天"],
+  construction: {
+    en: "Three nodes stand on a circle, a third of a turn apart. From each, two leaves lie along the circle and one veined leaf runs to the centre, where the three meet and part the circle in three. In each part a stem with seven berries hangs from a rim leaf.",
+    ja: "円の上に三つの節を三等分に置きます。それぞれの節から、円に沿う葉を二枚、中心へ向かう葉脈のある葉を一枚出します。三枚の葉は中心で出会い、円を三つに割ります。割ったそれぞれの中に、円に沿う葉から七つの実の枝が一本下がります。",
+  },
+  measured: "Frame 23 gives nodes about 18 units in radius on a circle of 96. The rim leaves are about 21 units deep at their middle, with a vein about 5 units inside the circle, which the cell prints as a second line round the rim. The three leaves to the centre are about 27 units wide. The seven berries of the spray, about 5.5 units in radius, are read from the upper left part, where the cell prints them round; the other two parts print them as ovals a few units off, and all three are drawn the same.",
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, first row, fourth column from the right: 三ッワリ南天", ja: "左頁、一段目、右から四列目「三ッワリ南天」" }, read: "2026-12-22", measured: true },
+  placementBuild: { module: new URL("./drawn/mitsuwari-nanten.ts", import.meta.url), export: "mitsuwariNantenBuild" },
+  build: mitsuwariNantenBuild,
+});
+
+export const musubiNanten = defineCrest({
+  id: "musubi-nanten",
+  name: { en: "Knotted nandina", ja: "結び南天" },
+  reading: "むすびなんてん",
+  romaji: "musubi nanten",
+  frame: "none",
+  motifs: [{ motif: "nanten", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["むすび南天"],
+  construction: {
+    en: "Four leaves lie along a circle, tied by a node at the top and a node at the bottom, their tips meeting at the left and the right. A stem with seven berries hangs from the top node. From the bottom node rise one upright veined leaf and, on each side of it, a stem with seven berries, the last one larger.",
+    ja: "円に沿う四枚の葉を、上と下の節で結び、葉先を左右で合わせます。上の節からは七つの実の枝が一本下がります。下の節からは、葉脈のあるまっすぐな葉が一枚と、その左右に七つの実の枝が一本ずつ立ち、枝先の実だけを大きくします。",
+  },
+  measured: "Frame 23 gives nodes about 19 units in radius on a circle of 96. The rim leaves are about 34 units deep at their middle, with a vein half way; the cell's lower leaves are a few units narrower than its upper ones, and all four are drawn the same. The upright leaf is about 80 units long and 27 wide. Berries are about 6 units in radius, the last berry of each rising spray about 8.5. The cell's hanging stem stands 6 units left of the middle and its two rising sprays differ by a few units; the hanging spray is drawn on the middle line and the rising sprays as mirror images, from the mean of the two.",
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, fourth row, third column from the right: むすび南天", ja: "左頁、四段目、右から三列目「むすび南天」" }, read: "2026-12-22", measured: true },
+  placementBuild: { module: new URL("./drawn/musubi-nanten.ts", import.meta.url), export: "musubiNantenBuild" },
+  build: musubiNantenBuild,
+});
+
+export const nantenBishi = defineCrest({
+  id: "nanten-bishi",
+  name: { en: "Nandina lozenge", ja: "南天菱" },
+  reading: "なんてんびし",
+  romaji: "nanten bishi",
+  frame: "none",
+  motifs: [{ motif: "nanten", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["南天びし"],
+  construction: {
+    en: "Four leaves lie along the sides of a lozenge, tied by a node at the top corner and a node at the bottom corner, and joined at the left and the right corner. From each node a flared stalk carries a bunch of seven berries towards the centre, so that the two bunches face each other.",
+    ja: "菱形の四つの辺に沿って葉を四枚置き、上の角と下の角の節で結び、左右の角でつなぎます。それぞれの節から、先の広がった軸に七つの実の房を一つ付けて中心へ向け、二つの房を向かい合わせます。",
+  },
+  measured: "Frame 23 gives a lozenge 96 units to its side corners and about 76 to its top and bottom corners, with nodes about 13.5 units in radius. The leaves are about 19 units deep at their middle, with a vein about 4 units inside the side, which the cell prints as a second line along the lozenge. The stalk is about 8 units wide at the node and 28 at the bunch. The berries are about 5.5 units in radius and the one nearest the centre 6.6. The cell's berries overlap, the side ones part hidden behind the middle ones; all seven are drawn whole, a white line apart, so that no berry's highlight is cut. The cell's lower bunch sits about 2 units lower than the upper one turned over, and its four leaves differ by a few units; both bunches and all four leaves are drawn the same.",
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, third row, third column from the right: 南天びし", ja: "左頁、三段目、右から三列目「南天びし」" }, read: "2026-12-22", measured: true },
+  placementBuild: { module: new URL("./drawn/nanten-bishi.ts", import.meta.url), export: "nantenBishiBuild" },
+  build: nantenBishiBuild,
 });

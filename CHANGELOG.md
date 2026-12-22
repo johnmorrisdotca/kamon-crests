@@ -6,6 +6,14 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **亀甲南天 (`kikko-nanten`).** Six nandina leaves along the sides of a hexagon, tied by three clasps, round a rosette of four leaves and seventeen berries, from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、三つの留めで結んだ南天の葉六枚で亀甲を作り、中に葉四枚と十七の実を重ねた紋を描きました。
+- **三つ追い南天 (`mitsu-oi-nanten`).** Three nodes on a circle, each with two leaves along the rim, one long leaf pointing at the next node and a stem of seven berries, from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、円の上の三つの節それぞれに、円に沿う葉二枚、次の節へ向かう長い葉一枚、七つの実の枝一本を付けた紋を描きました。
+- **三つ割り南天 (`mitsuwari-nanten`).** Three nodes on a circle, each with two leaves along the rim and one leaf to the centre, parting the circle in three, with a stem of seven berries in each part, from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、円の上の三つの節それぞれに、円に沿う葉二枚と中心へ向かう葉一枚を付けて円を三つに割り、それぞれの中に七つの実の枝を一本入れた紋を描きました。
+- **結び南天 (`musubi-nanten`).** Four leaves along a circle, tied at the top and the bottom, with a stem of seven berries hanging from the top node and one upright leaf between two stems of seven berries rising from the bottom node, from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、円に沿う葉四枚を上下の節で結び、上の節から七つの実の枝を一本下げ、下の節からまっすぐな葉一枚と七つの実の枝二本を立てた紋を描きました。
+- **南天菱 (`nanten-bishi`).** Four leaves along the sides of a lozenge, tied at the top and the bottom corner, with two bunches of seven berries facing each other on flared stalks, from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、菱形の辺に沿う葉四枚を上下の角の節で結び、先の広がった軸に付けた七つの実の房二つを向かい合わせた紋を描きました。
+
 ## [1.18.0] - 2026-12-21
 
 ### Added
