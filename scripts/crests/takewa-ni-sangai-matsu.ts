@@ -16,6 +16,10 @@ export const takewaNiSangaiMatsu = defineCrest({
     ja: "同じ長さの竹を六本、端と端を寄せて輪に並べます。どの竹も、片方の端に小さな丸い皮を二つ白い線で描き、そこから白い筋を二本伸ばします。輪の中には松を立てます。松の葉のかたまりは上下に二段で、どちらも縁に丸いふくらみが五つあり、弓なりの白い線から白い松葉を枝分かれさせます。幹は二段の間と下に見えます。二段の間では左右に先の割れた枝先が出て、下では根もとへ広がります。幹の皮は短い白い曲線で表します。松の左右は鏡写しです。",
   },
   measured: "The pine is vectorised from the middle of the printed lines, 1.67 pixels of the full-size scan to the unit: its outlines are the mean of their two halves, its needles and bark marks the left half's, evened. It is drawn at 0.97 of its printed size so that it stands clear of the ring, which the print lets it touch. The ring is struck: its outer edge 96 and its inner 69.9 from the centre, as the cell's mean, in six exact sixths. In the print each length bulges a little between its joints and the six joints all differ; the sheaths and streaks here are the plainest reading of them, the same at each. The label says three tiers; the cell draws two crowns.",
+  note: {
+    en: "The label says three tiers (三がい), but the cell draws two crowns; the name keeps the label's word.",
+    ja: "紋帳の名前は「三がい」（三階）ですが、図の松は二段です。名前は紋帳のとおりにしました。",
+  },
   source: {
     ...SHINSEN_MONCHO,
     frame: 31,
