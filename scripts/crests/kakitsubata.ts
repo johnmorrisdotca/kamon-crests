@@ -1,6 +1,6 @@
 // Rock irises (kakitsubata), measured from the labelled cells in the 1892 crest book.
 import { SHINSEN_MONCHO } from "./books.ts";
-import { hitotsuKakitsubataBuild, hosowaNiMitsuKakitsubataBuild, mukaiKakitsubataBishiBuild, kakitsubataHanaNoMaruBuild } from "./drawn/kakitsubata.ts";
+import { hitotsuKakitsubataBuild, mukaiKakitsubataBishiBuild, kakitsubataHanaNoMaruBuild } from "./drawn/kakitsubata.ts";
 import { defineCrest } from "./util.ts";
 
 export const mukaiKakitsubataBishi = defineCrest({
@@ -55,26 +55,4 @@ export const kakitsubataHanaNoMaru = defineCrest({
   measured: "Frame 17, in units of the page: the cell's ink is about 305 pixels across, drawn here as 192, so a unit is about 1.59 pixels. The outer line is about 3 wide and a second line runs about 12 inside it; the left lines cross the level line at 84, 73 and 66 left of the middle and the innermost pair ends in a point near (-40, -57). The curled leaf is 7 to 8 wide and ends near (-30, -52). The heart is about 39 wide, from 10 below the middle to its point at 50 below, on an upright line about 30 right of the middle; the fingers' tips stand 5 to 13 above the middle from 8 to 55 right; the left petal is about 37 across, the right petal runs from 50 to 80 right, and the knot lies 82 to 92 right and 22 to 26 below. The bud hangs from 88 to 30 above the middle. The lower leaf's upper edge passes (0, -77) and (17, -68). The cell is freehand: three thin leaf lines run from the knot along the foot and end free near (5, -80), (17, -83) and (35, -80), and the leaves are of uneven width. Here the outer line is a ring 3.1 wide, the space between it and the line inside it is a narrow leaf on each side that stops 1.8 short of the ring, each leaf is a blade between two compass arcs that share its tip, the three thin lines at the lower right are three narrow leaves with their tips where the cell's lines end, and the cell's outlines are white gaps.",
   source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "left page, second row, first column from the right: 杜若花の丸", ja: "左頁、二段目、右から一列目「杜若花の丸」" }, read: "2026-11-29", measured: true },
   build: kakitsubataHanaNoMaruBuild,
-});
-
-export const hosowaNiMitsuKakitsubata = defineCrest({
-  id: "hosowa-ni-mitsu-kakitsubata",
-  name: { en: "Three irises in a thin ring", ja: "細輪に三つ杜若" },
-  reading: "ほそわにみつかきつばた",
-  romaji: "hosowa ni mitsu kakitsubata",
-  frame: "ring-thin",
-  motifs: [{ motif: "rock-iris", count: 3, arrangement: "radial" }],
-  families: [],
-  aliases: ["細わニ三ッ杜若", "細三つ杜若", "hoso mitsu kakitsubata"],
-  construction: {
-    en: "Three irises stand inside a thin ring, their fingers toward the ring and their feet toward the middle, each a third of a turn from the last. Each flower has a row of seven round-topped fingers along the ring, a wide heart-shaped petal under them with a thin white line down from its notch, and a round petal to each side with a short curved white line in it. A small pointed knot lies beside the outer corner of each side petal, so two knots lie side by side between each pair of flowers, and a small lens lies across the foot under the heart's point.",
-    ja: "細い輪の中に杜若を三つ置きます。花は三分の一回転ずつ回し、筋を輪の側へ、付け根を中央へ向けます。花は、輪に沿って先の丸い筋を七本並べ、その下に幅の広いハート形の花びらを置き、切れ込みから下へ細い白い線を一本入れます。左右に丸い花びらを一枚ずつ出し、中に短い曲がった白い線を入れます。左右の花びらの外の角のそばに小さなとがった結び目を置くので、花と花の間に結び目が二つ並びます。ハート形の先の下に、小さなレンズ形を横に置きます。",
-  },
-  note: {
-    en: "The cell's label reads 細わニ三ッ杜若, three irises in a thin ring, and the picture shows that; a list of the book's cells gives it as 細三つ杜若. The cell is freehand: its three flowers lean, differ in size (the hearts are about 58, 40 and 45 wide) and are not evenly spaced, each heart is drawn as two round lobes, the right one over the left, and the side petals are fuller and run into the heart. Here one flower, the same on both sides, is turned to three places a third of a turn apart; the heart is the package's iris heart with a white line down its middle, the side petals are discs, and the two knots between neighbouring flowers, which the print sets one along the line halfway and one beside it, mirror each other across that line. The print's outlines are white gaps here. The ring is the width the cell shows.",
-    ja: "図の札は「細わニ三ッ杜若」（細い輪に杜若三つ）と読め、絵もそのとおりです。紋帳の図の一覧では「細三つ杜若」となっています。図は自由に描かれていて、三つの花は傾き、大きさがちがい（ハート形の幅は約58、40、45）、間隔もそろっていません。ハート形は丸いふくらみ二つを右を上にして重ねた形で、左右の花びらはもっと大きく、ハート形につながっています。ここでは、左右が同じ形の花を一つ描き、三分の一回転ずつ三か所に置きました。ハート形はこの紋集の杜若のハート形で、中央に白い線を一本入れています。左右の花びらは円です。花と花の間の二つの結び目は、図では一つが中間の線の上、もう一つがその横にありますが、ここでは中間の線をはさんで対称に置いています。図の線は、ここでは白いすき間です。輪の幅は図のとおりです。",
-  },
-  measured: "Frame 17, in units of the page. The ring is two printed lines, their middles 152.4 and 143.2 pixels from the centre (2284.6, 1385), read along eight rays; a unit is 1.587 pixels and the ring is 5.8 wide. Upper flower, read 2 units to the left of the upright line and set on it here: seven fingers 7 to 8 wide across 60, from 68 up to 82 at the ends and 87 in the middle (drawn 7.2 wide, 9.5 apart, tops on a circle of radius 84); the heart 58 wide from 66 down to its point at 19, as two lobes of radius about 15 (drawn as lobes of radius 15.5 about 13.5 to each side, 50 up); the line down from the notch ends 34 up; the side petals reach 62.5 to 65 out, from 37 to 71 up, near circles of radius 17 to 17.5 about (45, 54) (drawn radius 18.5 about (44.5, 53)); the creases run from (33, 66) to (44.5, 54); the knots are 15 to 17 long and 5 thick near (60, 35), drawn 15 long and 3.6 thick beside the line halfway to the next flower; the foot lens is 21 long and 4.5 thick, 16 up. The other two flowers, turned upright, have fingers across about 40 and hearts 40 and 45 wide.",
-  source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "right page, fourth row, fourth column from the right: 細わニ三ッ杜若", ja: "右頁、四段目、右から四列目「細わニ三ッ杜若」" }, read: "2026-12-22", measured: true },
-  build: hosowaNiMitsuKakitsubataBuild,
 });

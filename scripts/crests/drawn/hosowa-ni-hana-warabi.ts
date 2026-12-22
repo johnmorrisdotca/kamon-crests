@@ -5,7 +5,7 @@ import type { Circle, Region, V } from "../../construct/compass.ts";
 
 const RING = 9;
 const LINE = 2;
-const HEART = { white: 15, black: 12.5 };
+const HEART = { white: 14.75, black: 12.75 };
 const OUTER: Circle = { c: [-7, 44], r: 28.5 };
 const INNER: Circle = { c: [2, 42.5], r: 27 };
 const HEAD: Circle = { c: [-6.7, 63], r: 5.5 };

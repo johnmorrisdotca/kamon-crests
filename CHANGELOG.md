@@ -40,9 +40,7 @@ All notable changes to this project are written here. The format follows
 - **三つ亀の丸 (`mitsu-kame-no-maru`).** Three turtles in a ring, each trailing a mantle of hair behind the next, from the 1892 book’s 三ッかめの丸 cell (frame 19). 1892年の紋帳の19コマの「三ッかめの丸」から、三匹の亀が蓑毛を流して輪になる三つ亀の丸を加えました。
 - **丸に葉付き茄子 (`maru-ni-ha-tsuki-nasu`).** An upright eggplant with a broad toothed leaf to each side, in a ring, measured from the 1892 book’s 丸ニ葉つきなすび cell (frame 24). 1892年の紋帳の24コマ「丸ニ葉つきなすび」から、輪の中に茄子を立て、左右に広い葉を付けた紋を測って描きました。
 - **三つ寄せ蔓茄子 (`mitsu-yose-tsuru-nasu`).** Three round eggplants drawn together at the centre, their vines making the circle and ending in curled tendrils, measured from the 1892 book’s 三ッよせつるなすび cell (frame 24). 1892年の紋帳の24コマ「三ッよせつるなすび」から、丸い茄子を三つ中心に寄せ、蔓で円を作って先を巻いた紋を測って描きました。
-- **三つ割り蘭 (`mitsu-wari-ran`).** Three fans of orchid leaves that fill a circle, measured from the 1892 book’s 三ッワリ蘭 cell (frame 24). 1892年の紋帳の24コマ「三ッワリ蘭」から、蘭の葉の束三つで円をうめる紋を測って描きました。
 - **細輪に花蕨 (`hosowa-ni-hana-warabi`).** Two upright fern loops round a heart with four pointed bars, in a thin ring, measured from the 1892 book’s 細ワ花ワらび cell (frame 15). 1892年の紋帳の15コマ「細ワ花ワらび」から、細い輪の中に蕨の輪を上下に立て、芯から先のとがった棒を四本出した紋を測って描きました。
-- **細輪に三つ杜若 (`hosowa-ni-mitsu-kakitsubata`).** Three irises in a thin ring, their fingers toward the ring, measured from the 1892 book’s 細わニ三ッ杜若 cell (frame 17). 1892年の紋帳の17コマ「細わニ三ッ杜若」から、細い輪の中に杜若を三つ、筋を輪の側へ向けて置いた紋を測って描きました。
 - **一つ折れ芭蕉の丸 (`hitotsu-ore-basho-no-maru`).** One banana leaf coiled into a roundel, its stalk out at the lower right, measured from the 1892 book’s 一ッばせを丸 cell (frame 8). 1892年の紋帳の8コマ「一ッばせを丸」から、芭蕉の葉一枚を丸く巻き、葉柄を右下へ出した紋を測って描きました。
 ### Changed
 

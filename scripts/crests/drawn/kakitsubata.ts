@@ -222,29 +222,3 @@ export function kakitsubataHanaNoMaruBuild(c: Builder): void {
   c.ring("ring-thread", R, 3.1);
   for (const part of roundelParts()) c.group(() => c.fill(iris, toPath(part, { k: 1 }), "evenodd"));
 }
-
-/** One iris of the three: a row of fingers toward the ring, a heart under them, a round petal to each side with a knot beside its outer corner, and a lens across the foot. */
-function ringIrisParts(): Region[][] {
-  const fingers = [-28.5, -19, -9.5, 0, 9.5, 19, 28.5].map((x): Region => {
-    const top = Math.sqrt(84 * 84 - x * x);
-
-    return [seg([x - 3.6, 68.5], [x - 3.6, top]), arcA([x, top], 3.6, Math.PI, 0), seg([x + 3.6, top], [x + 3.6, 68.5]), seg([x + 3.6, 68.5], [x - 3.6, 68.5])];
-  });
-  const lobe: V = [13.5, 50];
-  const body = carve([heart(15.5, [0, 19], lobe, -25 * DEG)], [lens([0, 56], [0, 33], 1)]);
-  const room = heart(17.5, [0, 16], lobe, -25 * DEG);
-  const crease = blade([33.5, 66], [44.5, 53.5], 3.2, 1.2);
-  const knot = lens([50.9, 33], [63.9, 40.5], 1.8);
-  const side = [...carve([disc([44.5, 53], 18.5)], [room, crease, lens([49.2, 32], [65.6, 41.5], 3.8)]), knot];
-
-  return [[...side, ...side.map(flipped)], body, fingers, [lens([-10.5, 14.6], [10.5, 14.6], 2.3)]];
-}
-
-/** Three irises in a thin ring, their fingers toward the ring and their feet toward the middle. */
-export function hosowaNiMitsuKakitsubataBuild(c: Builder): void {
-  c.precision(2);
-  c.ring("ring-thin", R, 5.8);
-  for (const turn of [0, 120, 240]) {
-    for (const part of ringIrisParts()) c.group(() => c.fill(iris, toPath(part, { k: 1, turn }), "evenodd"));
-  }
-}
