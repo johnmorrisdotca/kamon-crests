@@ -13,8 +13,8 @@ export const maruNiHaTsukiNasu = defineCrest({
   families: [],
   aliases: ["丸ニ葉つきなすび", "maru ni hatsuki nasu", "aubergine"],
   construction: {
-    en: "One eggplant stands upright in a ring. Its calyx has a point in the middle and narrows to a straight stalk with a cut end, a narrow sheath to each side. A broad toothed leaf spreads from the stalk to each side, its veins white, its lower edge rolled where it follows the ring. The right half is the left half turned over.",
-    ja: "輪の中に、茄子を一つ立てます。へたは中央がとがり、下へ細くなってまっすぐな茎につながります。茎の下は切り口で、左右に細い葉の付け根が沿います。茎の左右に、ぎざぎざのある広い葉を一枚ずつ広げ、葉脈を白く残します。葉の下の縁は輪に沿って巻いています。右半分は左半分を裏返した形です。",
+    en: "One eggplant stands upright in a ring. Its calyx has a point in the middle and narrows to a straight stalk with a cut end, a narrow gap of ground to each side between it and the leaf. A broad toothed leaf spreads from the stalk to each side, its veins white and placed as in the cell's left leaf, its lower edge rolled where it follows the ring. The right half is the left half turned over.",
+    ja: "輪の中に、茄子を一つ立てます。へたは中央がとがり、下へ細くなってまっすぐな茎につながります。茎の下は切り口で、茎と葉のあいだの左右に細いすき間を白く残します。茎の左右に、ぎざぎざのある広い葉を一枚ずつ広げ、葉脈は図の左の葉の位置で白く残します。葉の下の縁は輪に沿って巻いています。右半分は左半分を裏返した形です。",
   },
   note: {
     en: "In the cell the leaves touch the ring and the two leaves differ a little. Here the leaves stop at the package's white inside the ring, and the right leaf is the left leaf mirrored. The print's fruit and stalk stand about 2 units apart; here both are on the centre line.",

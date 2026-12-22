@@ -39,7 +39,7 @@ export function maruNiHaTsukiNasubiBuild(c: Builder): void {
     ...reversedRun([mirrored(flank)]),
   ];
 
-  // The calyx, the stalk and the two sheaths beside it are one block; the printed lines inside it are ruled white.
+  // The calyx and the stalk are one block; the narrow gap to each side of it, out to the leaf, is ground.
   const crown: V[] = [[29, -6.5], [18.5, -6.5], [9, -14.7], [0, -0.5], [-9, -14.7], [-18.5, -6.5], [-29, -6.5]];
   const side: Piece[] = [
     curve([-29, -6.5], [-25, -17.5], [-17, -24.5]),
@@ -48,7 +48,8 @@ export function maruNiHaTsukiNasubiBuild(c: Builder): void {
   ];
   const block: Region = [...side, ...reversedRun(side.map(mirrored)), ...lines(crown)];
   const cup: Piece[] = [curve([-24.5, -6.5], [-14.5, -17.5], [-5.5, -24]), ...lines([[-5.5, -24], [-5.5, -52], [-11.5, -52]])];
-  const inner = [...both(cup), ...pen(lines(crown), LINE)];
+  const gap: Region = [...side.slice(0, 2), ...lines([[-11.5, -52], [-5.5, -52], [-5.5, -24]]), ...reversedRun([cup[0]]), seg([-24.5, -6.5], [-29, -6.5])];
+  const inner = [...both(cup), ...pen(lines(crown), LINE), gap, mirror(gap)];
   const edge = [...both(side.slice(0, 3)), ...pen(lines(crown), LINE)];
 
   // One leaf, drawn on the left and mirrored: its teeth, the rolled edge along the ring, and its veins.
