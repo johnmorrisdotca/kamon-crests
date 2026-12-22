@@ -10,6 +10,7 @@ All notable changes to this project are written here. The format follows
 
 - **柊巴 (`hiiragi-tomoe`).** Three holly leaves winding round a small disc as a tomoe, each with its spined edge outward and a white heart and two drops on the line to the next leaf, from frame 44 of the 1892 crest book. 1892年の紋帳の44コマから、小さな丸のまわりに柊の葉三枚を巴の形に巻いた紋を描きました。どの葉もとげのある縁を外に向け、次の葉との境に白いハート形と二つのしずく形を入れます。
 - **丸に違い柊 (`maru-ni-chigai-hiiragi`).** Two holly leaves crossed in a ring, the front leaf parted from the back one by a white line, from frame 44 of the 1892 crest book. 1892年の紋帳の44コマから、輪の中で柊の葉二枚を交差させた紋を描きました。前の葉と後ろの葉の間に白い線を入れます。
+- **糸輪に三つ紅葉 (`itowa-ni-mitsu-momiji`).** Three maple leaves with their tips to the centre and their cut stalks to a narrow ring, from frame 44 of the 1892 crest book. 1892年の紋帳の44コマから、細い輪の中で紅葉三枚の葉先を中心へ向け、短い茎を輪へ向けた紋を描きました。
 
 ## [1.18.0] - 2026-12-21
 

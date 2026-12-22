@@ -7,6 +7,7 @@ import { tatsutagawaBuild } from "./drawn/maple-stream.ts";
 import { defineCrest } from "./util.ts";
 import { edaMomijiBuild } from "./drawn/eda-momiji.ts";
 import { maruNiMitsuMomijiBuild } from "./drawn/maru-ni-mitsu-momiji.ts";
+import { itowaNiMitsuMomijiBuild } from "./drawn/itowa-ni-mitsu-momiji.ts";
 
 export const tatsutagawa = defineCrest({
   id: "tatsutagawa",
@@ -123,6 +124,28 @@ export const maruNiMitsuMomiji = defineCrest({
   build(c) {
     maruNiMitsuMomijiBuild(c, c.ring("ring-medium"));
   },
+});
+
+export const itowaNiMitsuMomiji = defineCrest({
+  id: "itowa-ni-mitsu-momiji",
+  name: { en: "Three maple leaves in a thread ring", ja: "糸輪に三つ紅葉" },
+  reading: "いとわにみつもみじ",
+  romaji: "itowa ni mitsu momiji",
+  frame: "ring-thread",
+  motifs: [{ motif: "maple", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["糸に三ッもみぢ", "糸輪に三ッ紅葉", "itowa ni mitsu momiji"],
+  construction: {
+    en: "Three equal maple leaves stand inside a narrow ring with their tips towards the centre, one at the top and the others a third of a turn round. Each is the package's maple leaf: seven pointed lobes, five white veins and a white arc at its foot. The three tips stop just short of the centre, and the second lobes of neighbouring leaves stand one narrow white line apart. Behind each leaf a short stalk, a little wider at its end, runs out to the white inside the ring and is cut there on a circle about the centre; the leaf's two hind lobes reach the same circle.",
+    ja: "細い輪の中に、同じ紅葉を三枚、葉先を中心へ向けて置きます。一枚は上に、残りの二枚は三分の一回転ずつ回したところです。葉はどれもこのパッケージの紅葉です。先のとがった裂片が七つ、白い葉脈が五本あり、付け根に白い弧を入れます。三つの葉先は中心の少し手前で止めます。となりの葉と向き合う二番目の裂片の先は、細い白線一本ぶん離します。葉の後ろには短い茎を付けます。茎は先が少し広く、輪の内側の白まで伸ばして、中心を中心とする円で切ります。葉のいちばん後ろの二つの裂片も、同じ円にとどきます。",
+  },
+  note: {
+    en: "Read from its own cell. The ring is drawn at the width the cell shows, 0.12 of the radius, not the package's thread weight. The leaves are the package's maple leaf, turned three times. It lies close over the cell's two lower leaves; the cell's upper leaf is larger and wider, its second and third lobes reaching about a quarter further to the side.",
+    ja: "図から測りました。輪は図のとおり半径の0.12の幅で、このパッケージの糸輪の太さではありません。葉はこのパッケージの紅葉を三回まわしたものです。図の下の二枚とほぼ重なります。図の上の葉はそれより大きく幅も広く、二番目と三番目の裂片が四分の一ほど外へ広がっています。",
+  },
+  measured: "Read from its own cell in the print's pixels about the ring's centre, the print being one outline, so each piece is black out to the middle of its line. The ring is about 306 pixels across its outer edge and 269 across the inner edge of its inner line, a band 0.12 of the radius: the drawing gives the ring 11.5 of its 96, with the package's white (3.5) inside it. The three leaves stand with their tips together at the centre and their feet towards the ring, a third of a turn apart; the upper leaf's foot arc is 96 pixels above the centre, 0.63 of the ring's radius, and the drawing's stands 0.62 out. In the cell the tips of neighbouring leaves' second lobes touch on the line between the two leaves; the drawing leaves the package's paper hairline (1.15) between them, which sets the tips 1.6 short of the centre, and the leaf's size (58.0 from where its veins meet to its tip) is the one that brings its hind lobes to the ring's white. The leaf is the package's maple leaf, measured from the 紅葉 cell of the same page (third row, fourth column from the right): against this cell's upper leaf, the largest of the three, its second lobes stand 0.65 of its length to the side where the cell's stand about 0.83, its third lobes 0.74 where the cell's stand about 0.98, and its hind lobes 0.44 where the cell's stand about 0.57; the cell's two lower leaves are smaller and narrower, and the drawing's leaf lies close over them. Each stalk in the cell is a short piece a little wider at its end, cut by the ring's inner line, about 19 to 32 pixels across (12 to 20 of the radius's 96); the drawing's is 9.9 wide at the leaf and 13.3 at its end, which is an arc of the circle of the ring's white. The cell's three leaves differ in size and its lobe edges are ragged; the drawing turns one leaf three times (rule 16). Every white line is the package's paper hairline of 1.15. No Wikimedia Commons picture or present-day drawing is used.",
+  source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "left page, second row, fourth column from the right: 糸に三ッもみぢ (measured, and drawn with compass and ruler)", ja: "左頁、二段目、右から四列目「糸に三ッもみぢ」（計測し、コンパスと定規で作図）" }, read: "2026-12-22", measured: true },
+  build: itowaNiMitsuMomijiBuild,
 });
 
 export const chigaiMomiji = defineCrest({

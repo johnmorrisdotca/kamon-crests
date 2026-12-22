@@ -537,6 +537,7 @@ const KIND_OF: Record<string, VariantKind> = {
   "maru-ni-hyotan": "arrangement",
   "nozoki-sekichiku": "arrangement",
   "itowa-ni-mitsu-wari-rindo": "arrangement",
+  "itowa-ni-mitsu-momiji": "arrangement",
   "maru-ni-maribasami": "form",
   "maru-ni-chigai-chigiri": "arrangement",
   "sakai-katabami": "house",
