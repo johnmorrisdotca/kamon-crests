@@ -452,7 +452,7 @@
   {"frame": 19, "page": "L", "row": 1, "col": 3, "label": "□の立かぶと", "name": null, "reading": null, "family": "兜", "labelConfidence": "unsure", "ourId": null},
   {"frame": 19, "page": "L", "row": 1, "col": 4, "label": "細ワニ結び四ッ目", "name": "細輪に結び四つ目", "reading": "ほそわにむすびよつめ", "family": "目結", "labelConfidence": "sure", "ourId": "hosowa-ni-musubi-yotsume"},
   {"frame": 19, "page": "L", "row": 2, "col": 1, "label": "おひかけ二ッかめ", "name": "追い掛け二つ亀", "reading": "おいかけふたつがめ", "family": "亀", "labelConfidence": "sure", "ourId": "oikake-futatsu-kame"},
-  {"frame": 19, "page": "L", "row": 2, "col": 2, "label": "かうらいかめ", "name": "高麗亀", "reading": "こうらいがめ", "family": "亀", "labelConfidence": "sure", "ourId": null},
+  {"frame": 19, "page": "L", "row": 2, "col": 2, "label": "ほうらいかめ", "name": "蓬莱亀", "reading": "ほうらいがめ", "family": "亀", "labelConfidence": "sure", "ourId": null},
   {"frame": 19, "page": "L", "row": 2, "col": 3, "label": "横四ッ目", "name": "横四つ目", "reading": "よこよつめ", "family": "目結", "labelConfidence": "sure", "ourId": "yoko-yotsume"},
   {"frame": 19, "page": "L", "row": 2, "col": 4, "label": "かけ四ッ目", "name": "掛け四つ目", "reading": "かけよつめ", "family": "目結", "labelConfidence": "sure", "ourId": "kake-yotsume"},
   {"frame": 19, "page": "L", "row": 3, "col": 1, "label": "くだり亀", "name": "下り亀", "reading": "くだりがめ", "family": "亀", "labelConfidence": "sure", "ourId": null},

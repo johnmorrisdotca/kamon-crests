@@ -1495,7 +1495,7 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 
 丸に違い鍵 (`maru-ni-chigai-kagi`) was measured from [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (right page, fourth row, third column from the right, 丸に違ひ鍵), read on 2026-12-22. 1892年の紋帳17コマ（右頁、四段目、右から三列目「丸に違ひ鍵」）を2026年12月22日に読み、寸法を測りました。
 
-高麗亀 (`kouraigame`) was vectorised from [frame 19 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/19) (left page, second row, second column from the right, かうらいかめ), read on 2026-12-22. 1892年の紋帳19コマ（左頁、二段目、右から二列目「かうらいかめ」）を2026年12月22日に読み、図の線を描き起こしました。
+蓬莱亀 (`horai-kame`) was vectorised from [frame 19 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/19) (left page, second row, second column from the right, ほうらいかめ), read on 2026-12-22. 1892年の紋帳19コマ（左頁、二段目、右から二列目「ほうらいかめ」）を2026年12月22日に読み、図の線を描き起こしました。
 
 下り亀 (`kudari-kame`) was vectorised from [frame 19 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/19) (left page, third row, first column from the right, くだり亀), read on 2026-12-22. 1892年の紋帳19コマ（左頁、三段目、右から一列目「くだり亀」）を2026年12月22日に読み、図の線を描き起こしました。
 
