@@ -69,6 +69,10 @@ All notable changes to this project are written here. The format follows
 - **山谷の雪輪 (`yamatani-no-yukiwa`).** A star of six lozenges with a jagged leaf of ruled lines standing in each of its notches, from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、六つの菱の星のくぼみごとに、定規の線で作るぎざぎざの葉を立てた山谷の雪輪を描きました。
 - **織り四つ山形 (`yotsu-yamagata-ori`).** Four chevron bands woven in two pairs, two closing a lozenge and two with their points at the centre, from the second cell labelled 四ッ山がた in frame 28 of the 1892 crest book. 1892年の紋帳の28コマ「四ッ山がた」から、菱形を作る二つの山形と、先を中心で合わせた二つの山形を、上下に組んで描きました。
 - **丸に一つ鱗 (`maru-ni-hitotsu-uroko`).** One flat triangle in a ring, from frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、輪の中に平たい三角形を一つ置いた紋を描きました。
+- **丸に違い鍵 (`maru-ni-chigai-kagi`).** Two crossed keys with square spiral heads in a ring, a cord with loops and knots joining their grips. Measured from frame 17 of the 1892 crest book. 1892年の紋帳17コマの「丸に違ひ鍵」を測って描きました。輪の中で鍵を二本交差させ、輪とひょうたん形の結びを付けた紐で持ち手をつなぎます。
+- **四つ錨 (`yotsu-ikari`).** Two large anchors above and below and two small ones at the sides, their shanks meeting at a square block. Measured from frame 7 of the 1892 crest book. 1892年の紋帳7コマの「四ッいかり」を測って描きました。大きい錨を上下に、小さい錨を左右に置き、柄を真ん中の四角でつなぎます。
+- **三つ割り錨 (`mitsu-wari-ikari`).** Three anchors split down the shank turn round a ring made of their shanks, each with a half-round eye on the ring. Measured from frame 7 of the 1892 crest book. 1892年の紋帳7コマの「三ッワリいかり」を測って描きました。柄で割った錨を三つ、柄を輪にして回し、それぞれ輪の上に半円の環を置きます。
+- **一つ綱錨 (`hitotsu-tsuna-ikari`).** One anchor inside a twisted rope ring whose ends cross at the foot and tie a bow at the anchor’s eye. Measured from frame 7 of the 1892 crest book. 1892年の紋帳7コマの「一ッつないかり」を測って描きました。撚り綱の輪の中に錨を一つ置き、綱の両端を下で交差させ、錨の環のところで蝶結びにします。
 
 ## [1.18.0] - 2026-12-21
 

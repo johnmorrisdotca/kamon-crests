@@ -1,4 +1,5 @@
 import { SHINSEN_MONCHO } from "./books.ts";
+import { maruNiChigaiKagiBuild } from "./drawn/chigai-kagi.ts";
 import { kagiBishiBuild, kagiBuild, maruNiHitotsuKagiBuild } from "./drawn/kagi-bishi.ts";
 import { defineCrest } from "./util.ts";
 
@@ -56,4 +57,22 @@ export const kagi = defineCrest({
     ja: "丸い軸の先から、角を曲がりながら内へ巻く鍵を、輪なしで引きます。軸の下に小さな穴をあけます。鍵の頭の下と軸の両側に紐を巻き、二つの端に房を付けます。",
   },
   build: kagiBuild,
+});
+
+export const maruNiChigaiKagi = defineCrest({
+  id: "maru-ni-chigai-kagi",
+  name: { en: "Crossed keys with a cord in a circle", ja: "丸に違い鍵" },
+  reading: "まるにちがいかぎ",
+  romaji: "maru ni chigai kagi",
+  frame: "ring-medium",
+  motifs: [{ motif: "key", count: 2, arrangement: "crossed" }],
+  families: [],
+  aliases: ["丸に違ひ鍵"],
+  construction: {
+    en: "Two keys cross, with their square spiral heads at the upper left and right and their broad grips below. The key that rises to the right lies over the other. Each head winds inwards in right angles, with two steps in its outer turn, and each grip has a small eye at its foot. Beneath the keys a cord hangs in two short curves from the two eyes to the middle and carries two loops with two gourd-shaped knots between them. Strike the enclosing ring.",
+    ja: "二本の鍵を交差させ、角ばって巻く頭を左右の上に、太い持ち手を下に置きます。右上へ伸びる鍵が上になります。頭は直角に曲がりながら内へ巻き、外の一巻きに段を二つ付けます。持ち手の下の端には小さな穴をあけます。鍵の下で、二つの穴から紐を短い弧にして真ん中へ垂らし、紐に輪を二つ、その間にひょうたん形の結びを二つ付けます。外に輪を打ちます。",
+  },
+  measured: "The cell's ring is about 311 pixels across, and its band measures about 14 to 15 units; the package's standard medium ring, 16.8 wide, is drawn. The shafts run at 50 degrees to the level and cross about 10 units above the centre. Each neck is 7.4 units wide. The two grips are printed about 14 and 19 wide and are drawn 16.4. The head's sides are drawn square to the shaft, where the print leans them by about 3 degrees. The keys are drawn at 0.97 of the measured size, so that the heads, which touch the ring in the print, stand clear of it. The cord, its loops and its knots are a reading of a small and blurred print: they are drawn evenly about the middle, the loops 11 units wide and 21 high and the knots 17 high, each knot's two lobes joined at a waist as printed. The cord is 3 wide, the width of the print's cord line, and hangs as printed in two short curves, each an arc of radius 40 from a grip's eye down and up to the middle beneath the knots.",
+  source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "right page, fourth row, third column from the right: 丸に違ひ鍵", ja: "右頁、四段目、右から三列目「丸に違ひ鍵」" }, read: "2026-12-22", measured: true },
+  build: maruNiChigaiKagiBuild,
 });
