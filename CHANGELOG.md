@@ -10,6 +10,7 @@ All notable changes to this project are written here. The format follows
 
 - **中向かい鶴 (`chu-mukai-zuru`).** Two facing cranes in a ring, their bills together on the centre line, from frame 21 of the 1892 crest book. 1892年の紋帳の21コマから、輪の中で向かい合い、くちばしをまん中で合わせた二羽の鶴を描きました。
 - **中陰鶴の丸 (`chukage-tsuru-no-maru`).** One crane curled into a circle with its wings raised, drawn in bands between an outline and a shadow crest, from frame 21 of the 1892 crest book. 1892年の紋帳の21コマから、羽を上げて丸くなった一羽の鶴を、中くらいの太さの線で描きました。
+- **石持ち三つ鶴 (`kokumochi-mitsu-zuru`).** Three cranes left white on a black disc, each the one before turned a third of the way round, from frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、黒い丸の中に三羽の鶴を白く抜いた紋を描きました。三羽は同じ形で、三分の一ずつ回っています。
 
 ## [1.18.0] - 2026-12-21
 
