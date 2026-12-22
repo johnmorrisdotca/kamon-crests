@@ -5,7 +5,7 @@
 // by hand and in outline, and it fills its square to the corners; the points are in the cell's units from its middle, and
 // the page takes them at 0.93 so that the lower corners stay on the layout circle.
 import type { Builder } from "../../construct/builder.ts";
-import { arcTo, carve, disc, onCircle, pieceEnd, reversedRun, seg, thickArc, thickSeg, vadd, vmul, vsub, vunit } from "../../construct/compass.ts";
+import { arcTo, carve, disc, onCircle, onPage, pieceEnd, reversedRun, seg, thickArc, thickSeg, vadd, vmul, vsub, vunit } from "../../construct/compass.ts";
 import type { Circle, Piece, Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { fillPart, layerParts } from "../library/layers.ts";
@@ -14,10 +14,10 @@ const motif = "gion-amulet";
 const DEG = Math.PI / 180;
 /** The cell's units to the page's. */
 const K = 0.93;
-/** The white line round a piece that lies beside or over another. */
-const GAP = 2.4;
-/** A white line drawn inside a piece, and the thin ring's width. */
-const LINE = 1.8;
+/** Every white line, on the page, and the same width in the cell's units. */
+const GAP = 2.5;
+const LINE = GAP / K;
+/** The thin ring's width. */
 const CORD = 2.4;
 /** The scrolls: the upright through each one's middle, and their width. */
 const SCROLLS = [-21.5, 27.5];
@@ -70,18 +70,19 @@ const leafEdge: Piece[] = [
 const leafFoot = line(via([64, -81.5], [66, -70], [64, -55]), [61, -40], [57, -28], [53, -21]);
 const leaf: Region = [...leafInner, ...leafEdge, ...leafFoot, seg([53, -21], [55.5, 6])];
 const veins: Piece[] = [via([60, -2], [70, 7], [78, 23]), seg([60, -9], [86, -9]), via([60, -15], [70, -25], [74.5, -43])];
-const dots = [disc([85.5, 17.5], 2.3), disc([85, -37], 2.3)];
+const dots = [disc([85.5, 17.5], 2.3), thickSeg([85.5, 17.5], [92.5, 16], LINE), disc([85, -37], 2.3), thickSeg([85, -37], [92, -34.5], LINE)];
 
-// The stem below the band and its two lobes, with the narrow loop where they part.
+// The stem below the band and its two lobes, with the narrow opening where they part.
 const leftLobeTop = [seg([-6, -17], [-6, -44]), ...line(leaving([-6, -44], [0, -1], [-9.5, -55]), [-18, -65], [-30, -72], [-45, -76.5], [-60, -78], [-71, -75.5])];
 const leftLobeFoot = [via([-71, -75.5], [-55, -88], [-36.5, -90.5]), via([-36.5, -90.5], [-20, -95.5], [-4, -87]), via([-4, -87], [-1.8, -81], [-0.5, -75.5])];
-const rightLobeTop = [seg([9, -17], [9, -44]), ...line(leaving([9, -44], [0, -1], [12, -57]), [20, -68], [30, -75.5], [42, -82], [52, -84.5], [63, -82])];
-const rightLobeFoot = [via([63, -82], [50, -88.8], [34, -91]), via([34, -91], [18, -96.5], [4.5, -87]), via([4.5, -87], [2.2, -81], [1, -75.5])];
-const lobes: Region = [...leftLobeTop, ...leftLobeFoot, seg([-0.5, -75.5], [1, -75.5]), ...reversedRun(rightLobeFoot), ...reversedRun(rightLobeTop), seg([9, -17], [-6, -17])];
-const loop: Piece[] = [via([0.3, -75.5], [-3, -62], [0.3, -48.5]), via([0.3, -48.5], [3.8, -62], [0.3, -75.5])];
+const rightLobeTop = [seg([9, -17], [9, -44]), ...line(leaving([9, -44], [0, -1], [12, -57]), [20, -68], [30, -75.5], [42, -82], [52, -84.5], [66.5, -78])];
+const rightLobeFoot = [via([64, -81.5], [50, -88.8], [34, -91]), via([34, -91], [18, -96.5], [4.5, -87]), via([4.5, -87], [2.2, -81], [1, -75.5])];
+const lobes: Region = [...leftLobeTop, ...leftLobeFoot, seg([-0.5, -75.5], [1, -75.5]), ...reversedRun(rightLobeFoot), seg([64, -81.5], [66.5, -78]), ...reversedRun(rightLobeTop), seg([9, -17], [-6, -17])];
+const loop: Region = [via([0.3, -72.5], [-3, -61], [0.3, -48.5]), via([0.3, -48.5], [3.8, -61], [0.3, -72.5])];
 
 // The thin ring behind the scrolls, wider than it is high: a side arc each way, a flatter arc above and one below, the
-// lower one cut off at the scrolls. The two short cords between the scrolls start free on the left.
+// lower one cut off at the scrolls. Between the scrolls the upper line is the ring's own upper arc; the lower one is a
+// short cord that starts free on the left.
 const SIDE_LEFT: Circle = { c: [-15, -7], r: 36 };
 const SIDE_RIGHT: Circle = { c: [17, -7], r: 36 };
 const OVER: Circle = { c: [1, -19], r: 56 };
@@ -112,17 +113,31 @@ const curlOuter = line(via([-32.5, 28], [-40, 44], [-55, 53.5]), [-76, 49.5], [-
 const curlInner = line(via([-70, -36], [-76, -32], [-80, -22]), [-80.5, 0], [-77, 18], [-70, 30], [-61, 36], [-52, 33.5], [-46, 25], [-44, 15]);
 const curl: Region = [...curlOuter, seg([-65, -57], HEAD.c), seg(HEAD.c, [-70, -36]), ...curlInner, seg([-44, 15], [-32.5, 28])];
 
-// A scroll: its upper part with the rolled end and the spindle, and its lower part with the stub of the spindle.
-const scrollTop = (x: number): Region[] => carve(
-  [[seg([x - HALF, BAND_TOP + GAP], [x - HALF, 34]), via([x - HALF, 34], [x, 40], [x + HALF, 34]), seg([x + HALF, 34], [x + HALF, BAND_TOP + GAP]), seg([x + HALF, BAND_TOP + GAP], [x - HALF, BAND_TOP + GAP])], thickSeg([x, 38], [x, 48.5], 3)],
-  band([via([x - 7.5, 34], [x, 36.3], [x + 7.5, 34]), via([x - 7.5, 34], [x, 31.5], [x + 7.5, 34])], LINE),
-);
-const scrollFoot = (x: number): Region[] => carve(
-  [[seg([x - HALF, BAND_FOOT - GAP], [x + HALF, BAND_FOOT - GAP]), seg([x + HALF, BAND_FOOT - GAP], [x + HALF, -47]), via([x + HALF, -47], [x, -51.5], [x - HALF, -47]), seg([x - HALF, -47], [x - HALF, BAND_FOOT - GAP])], thickSeg([x - 3.5, -50], [x - 3.5, -59], 2.6)],
+// A scroll: its upper part with the rolled end and the spindle, and its lower part with the stub of the spindle. The
+// rolled end is a white line round a pointed oval.
+const ROLL_UP = through3([-6.2, 34], [0, 36.3], [6.2, 34]);
+const ROLL_DOWN = through3([-6.2, 34], [0, 31], [6.2, 34]);
+/** The rolled end's pointed oval, grown or shrunk evenly. */
+const roll = (grow: number): Region => {
+  const [up, down] = [ROLL_UP.r + grow, ROLL_DOWN.r + grow];
+  const y = (up * up - down * down + ROLL_DOWN.c[1] ** 2 - ROLL_UP.c[1] ** 2) / (2 * (ROLL_DOWN.c[1] - ROLL_UP.c[1]));
+  const x = Math.sqrt(up * up - (y - ROLL_UP.c[1]) ** 2);
+
+  return [arcTo({ c: ROLL_UP.c, r: up }, [-x, y], [x, y], false), arcTo({ c: ROLL_DOWN.c, r: down }, [x, y], [-x, y], false)];
+};
+const scrollTop: Region[] = [
+  ...carve(
+    [[seg([-HALF, BAND_TOP + LINE], [-HALF, 34]), via([-HALF, 34], [0, 40], [HALF, 34]), seg([HALF, 34], [HALF, BAND_TOP + LINE]), seg([HALF, BAND_TOP + LINE], [-HALF, BAND_TOP + LINE])], thickSeg([0, 38], [0, 48.5], 3)],
+    [roll(LINE / 2)],
+  ),
+  roll(-LINE / 2),
+];
+const scrollFoot: Region[] = carve(
+  [[seg([-HALF, BAND_FOOT - LINE], [HALF, BAND_FOOT - LINE]), seg([HALF, BAND_FOOT - LINE], [HALF, -47]), via([HALF, -47], [0, -51.5], [-HALF, -47]), seg([-HALF, -47], [-HALF, BAND_FOOT - LINE])], thickSeg([-3.5, -50], [-3.5, -59], 2.6)],
   [],
 );
 
-// The band: a rounded end each way, and between the scrolls an oval with a small curl inside.
+// The band: a rounded end each way, and between the scrolls an oval with a small tick inside.
 const LEFT_END = -54.5;
 const RIGHT_END = 59;
 const leftEnd: Region = [via([LEFT_END + 4.5, BAND_TOP], [LEFT_END, BAND_MID], [LEFT_END + 4.5, BAND_FOOT]), seg([LEFT_END + 4.5, BAND_FOOT], [SCROLLS[0] - HALF, BAND_FOOT]), seg([SCROLLS[0] - HALF, BAND_FOOT], [SCROLLS[0] - HALF, BAND_TOP]), seg([SCROLLS[0] - HALF, BAND_TOP], [LEFT_END + 4.5, BAND_TOP])];
@@ -135,7 +150,7 @@ const ovalLine: Piece[] = [
   via(oval(8.4, 3.6), oval(10.2, 0), oval(8.4, -3.6)),
   via(oval(8.4, -3.6), oval(0, -6.4), oval(-8.4, -3.6)),
   via(oval(-8.4, -3.6), oval(-10.2, 0), oval(-8.4, 3.6)),
-  via(oval(-6.5, -3.4), oval(-4, -3.6), oval(-3.3, -1)),
+  seg(oval(-7, -4.6), oval(-3, -1.6)),
 ];
 
 // The lozenge on each scroll, with its four eyes.
@@ -147,22 +162,24 @@ const lozenge = (middle: V, wide: number, high: number): Region => {
 
   return corners.map((corner, i) => seg(corner, corners[(i + 1) % 4]));
 };
-const eyed = (x: number): Region[] => carve(
-  [lozenge([x, BAND_MID], WIDE, HIGH)],
-  [[0, HIGH / 2], [WIDE / 2, 0], [0, -HIGH / 2], [-WIDE / 2, 0]].map(([dx, dy]) => lozenge([x + dx, BAND_MID + dy], (WIDE / 2) * EYE, (HIGH / 2) * EYE)),
+const eyed: Region[] = carve(
+  [lozenge([0, BAND_MID], WIDE, HIGH)],
+  [[0, HIGH / 2], [WIDE / 2, 0], [0, -HIGH / 2], [-WIDE / 2, 0]].map(([dx, dy]) => lozenge([dx, BAND_MID + dy], (WIDE / 2) * EYE, (HIGH / 2) * EYE)),
 );
 
 export const tateMamoriBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
+  c.guideLine(onPage([-100, BAND_MID], { k: K }), onPage([100, BAND_MID], { k: K }));
+  for (const x of SCROLLS) c.guideLine(onPage([x, -100], { k: K }), onPage([x, 100], { k: K }));
   c.group(() => layerParts(c, () => {
-    fillPart(c, motif, carve([lobes], band(loop, LINE)), { k: K });
-    fillPart(c, motif, carve([leaf], [...band(veins, LINE), ...dots]), { k: K }, GAP);
+    fillPart(c, motif, carve([lobes], [loop]), { k: K });
+    fillPart(c, motif, carve([leaf], [...band(veins, LINE), ...dots]), { k: K });
     fillPart(c, motif, carve([curl, disc(HEAD.c, HEAD.r)], []), { k: K });
     fillPart(c, motif, [hook], { k: K });
     fillPart(c, motif, carve(band(ring, CORD), []), { k: K }, GAP);
-    fillPart(c, motif, SCROLLS.flatMap((x) => [...scrollTop(x), ...scrollFoot(x)]), { k: K }, GAP);
-    fillPart(c, motif, carve([leftEnd, rightEnd, between], band(ovalLine, LINE)), { k: K }, GAP);
-    fillPart(c, motif, SCROLLS.flatMap(eyed), { k: K });
+    for (const x of SCROLLS) fillPart(c, motif, [...scrollTop, ...scrollFoot], { k: K, at: [x * K, 0] }, GAP);
+    fillPart(c, motif, carve([leftEnd, rightEnd, between], [...band([...ovalLine, sweep(SIDE_RIGHT, -22, 22)], LINE), disc(oval(-3, -1.6), LINE / 2)]), { k: K }, GAP);
+    for (const x of SCROLLS) fillPart(c, motif, eyed, { k: K, at: [x * K, 0] });
   }));
 };
