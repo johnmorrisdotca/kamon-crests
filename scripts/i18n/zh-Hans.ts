@@ -82,6 +82,7 @@ export default {
     "nagato-omodaka": "长门泽泻",
     "mitsu-omodaka": "三片泽泻",
     "mitsu-tachi-omodaka": "三片直立的泽泻",
+    "mizu-omodaka": "流水中的泽泻",
     "momiji": "枫叶",
     "eda-momiji": "枫枝",
     "kaede-ori-eda": "折下的枫枝",

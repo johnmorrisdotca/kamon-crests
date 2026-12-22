@@ -82,6 +82,7 @@ export default {
     "nagato-omodaka": "Sagitaria de Nagato",
     "mitsu-omodaka": "Tres sagitarias",
     "mitsu-tachi-omodaka": "Tres sagitarias erguidas",
+    "mizu-omodaka": "Sagitaria en agua corriente",
     "momiji": "Hoja de arce",
     "eda-momiji": "Rama de arce",
     "kaede-ori-eda": "Rama de arce quebrada",

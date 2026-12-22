@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **水沢瀉 (`mizu-omodaka`).** A water plantain stands in a winding stream of three strands. Drawn from frame 14 of the 1892 crest book. 三つの筋に分かれた流れの中に沢瀉が立つ紋です。1892年の紋帳の14コマから描きました。
+
 ## [1.21.0] - 2026-12-22
 
 ### Added
