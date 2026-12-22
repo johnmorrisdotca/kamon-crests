@@ -352,5 +352,7 @@ import * as kokumochiKatabami from "./kokumochi-katabami.ts";
 
 import * as headwear from "./headwear.ts";
 modules.push(headwear);
+import * as nasubi from "./nasubi.ts";
+modules.push(nasubi);
 
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

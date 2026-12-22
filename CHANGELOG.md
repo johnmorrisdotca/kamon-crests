@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **丸に葉付き茄子 (`maru-ni-ha-tsuki-nasu`).** An upright eggplant with a broad toothed leaf to each side, in a ring, measured from the 1892 book’s 丸ニ葉つきなすび cell (frame 24). 1892年の紋帳の24コマ「丸ニ葉つきなすび」から、輪の中に茄子を立て、左右に広い葉を付けた紋を測って描きました。
+
 ## [1.18.0] - 2026-12-21
 
 ### Added
