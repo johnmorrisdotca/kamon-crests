@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **上杉笹 (`uesugi-zasa`), the Uesugi bamboo grass and sparrows.** Two sparrows beak to beak in a double ring, with bamboo-grass leaves behind them, from the 1892 crest book (frame 38, 上杉さゝ). The two birds fill a round with a white almond above the beaks and a white heart below; each has a round head with a short beak and a ringed eye, a collar of scales, feathers fanned about the head and a tail of four feathers out to the side. Measured from the cell as numbers only.
 - **板倉巴 (`itakura-tomoe`), the Itakura tomoe.** Nine three-comma tomoe, one in the middle and eight round it, from the 1892 crest book (frame 11, 板倉ともゑ): each is set out on its own centre in the same turn, none turned about the middle. Radii measured from the cell as fractions of the layout circle: 35 for the middle one, 26 for the eight, on a ring of 69.
 
 ## [0.24.0] - 2026-11-26
