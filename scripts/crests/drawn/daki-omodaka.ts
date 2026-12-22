@@ -49,7 +49,7 @@ const ribs: Region[] = [
 ];
 
 /** A blossom: equal circles in a ring about a middle circle, the first at a given angle. */
-const blossom = (middle: V, count: number, radius: number, out: number, first: number): Region[] => [
+export const blossom = (middle: V, count: number, radius: number, out: number, first: number): Region[] => [
   disc(middle, radius),
   ...Array.from({ length: count }, (_, i) => disc(onCircle(middle, out, (first + (i * 360) / count) * DEG), radius)),
 ];

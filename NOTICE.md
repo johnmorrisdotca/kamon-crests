@@ -61,6 +61,14 @@ share-alike source. No raster is embedded. The shapes of the crests are describe
 
 ### The period book
 
+- 抱き河骨 (`daki-kohone`) was vectorised from [frame 33](https://dl.ndl.go.jp/pid/780550/1/33), right page, fourth row, second column from the right (だきこうほね). Read 2026-12-22. / 2026年12月22日に33コマ右頁、四段目、右から二列目「だきこうほね」を確認しました。
+- 枝河骨 (`eda-kohone`) was vectorised from [frame 33](https://dl.ndl.go.jp/pid/780550/1/33), right page, first row, second column from the right (枝こうほね). Read 2026-12-22. / 2026年12月22日に33コマ右頁、一段目、右から二列目「枝こうほね」を確認しました。
+- 三つ追い河骨 (`mitsu-oi-kohone`) was vectorised from [frame 33](https://dl.ndl.go.jp/pid/780550/1/33), right page, third row, third column from the right (三ッおひこうほね). Read 2026-12-22. / 2026年12月22日に33コマ右頁、三段目、右から三列目「三ッおひこうほね」を確認しました。
+- 三つ蔓河骨 (`mitsu-tsuru-kohone`) was measured from [frame 33](https://dl.ndl.go.jp/pid/780550/1/33), right page, second row, third column from the right (三ッつるこうほね). Read 2026-12-22. / 2026年12月22日に33コマ右頁、二段目、右から三列目「三ッつるこうほね」を確認しました。
+- 捻じ沢瀉 (`neji-omodaka`) was vectorised from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), left page, fourth row, second column from the right (ねぢおもだか). Read 2026-12-22. / 2026年12月22日に14コマ左頁、四段目、右から二列目「ねぢおもだか」を確認しました。
+- 子持ち葉抱き沢瀉 (`komochiba-daki-omodaka`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), left page, second row, second column from the right (子持葉だき沢瀉). Read 2026-12-22. / 2026年12月22日に14コマ左頁、二段目、右から二列目「子持葉だき沢瀉」を確認しました。
+- 割り沢瀉 (`wari-omodaka`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), left page, fourth row, first column from the right (ワリおもだか). Read 2026-12-22. / 2026年12月22日に14コマ左頁、四段目、右から一列目「ワリおもだか」を確認しました。
+- 梅形沢瀉 (`ume-nari-omodaka`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), left page, third row, first column from the right (むめなりおもだか). Read 2026-12-22. / 2026年12月22日に14コマ左頁、三段目、右から一列目「むめなりおもだか」を確認しました。
 - 稲の丸 (`ine-no-maru`) was vectorised from [frame 5](https://dl.ndl.go.jp/pid/780550/1/5), left page, first row, second column from the right (一ッい稲の丸). Read 2026-12-12, and again on 2026-12-21 when its ears and cut ends were redrawn. / 2026年12月12日に5コマ左頁一段目右から二列目を確認しました。穂と切り口を描き直した2026年12月21日にもう一度読みました。
 - 一つ雲 (`hitotsu-kumo`) was vectorised from [frame 27](https://dl.ndl.go.jp/pid/780550/1/27), right page, first row, fourth column from the right (一ッくも). Read 2026-12-12, and again on 2026-12-21 when its inside lines were redrawn. / 2026年12月12日に27コマ右頁一段目右から四列目を確認しました。内側の線を描き直した2026年12月21日にもう一度読みました。
 - 雨竜の丸 (`amaryo-no-maru`) was vectorised from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, second row, first column from the right (雨りやう丸). Read 2026-12-09. / 2026年12月9日に14コマ右頁二段目右から一列目を確認しました。

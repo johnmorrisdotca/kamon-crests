@@ -361,4 +361,28 @@ modules.push(nasubi);
 import * as basho from "./basho.ts";
 modules.push(basho);
 
+import * as umeNariOmodaka from "./ume-nari-omodaka.ts";
+modules.push(umeNariOmodaka);
+
+import * as wariOmodaka from "./wari-omodaka.ts";
+modules.push(wariOmodaka);
+
+import * as komochibaDakiOmodaka from "./komochiba-daki-omodaka.ts";
+modules.push(komochibaDakiOmodaka);
+
+import * as nejiOmodaka from "./neji-omodaka.ts";
+modules.push(nejiOmodaka);
+
+import * as mitsuTsuruKohone from "./mitsu-tsuru-kohone.ts";
+modules.push(mitsuTsuruKohone);
+
+import * as mitsuOiKohone from "./mitsu-oi-kohone.ts";
+modules.push(mitsuOiKohone);
+
+import * as dakiKohone from "./daki-kohone.ts";
+modules.push(dakiKohone);
+
+import * as edaKohone from "./eda-kohone.ts";
+modules.push(edaKohone);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

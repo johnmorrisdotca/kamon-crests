@@ -9,6 +9,14 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **Warrior houses.** The manifest exports `WARRIOR_HOUSES`, with short descriptions in English and Japanese and sources for each confirmed crest. 武家の短い紹介を英語と日本語で加え、確認できた家紋ごとに出典を付けました。 Each house has an `id`, a record's family entry carries it as `house` for the confirmed links, and `warriorHouse`, `houseCrests` and `crestHouses` look them up, so match on the id and not on the name. 武家ごとに `id` を付けました。確認できた組み合わせでは、家紋の記録にも同じ `id` が `house` として入ります。名前ではなく `id` で調べてください。
+- **抱き河骨 (`daki-kohone`).** Two folded leaves embrace an upright flower inside a thread ring. Drawn from frame 33 of the 1892 crest book. 糸輪の中で、二枚の葉がまっすぐ立つ花を抱く紋です。1892年の紋帳の33コマから描きました。
+- **枝河骨 (`eda-kohone`).** A branch with six flowers, two leaves, a bud and a tendril. Drawn from frame 33 of the 1892 crest book. 六つの花と二枚の葉、つぼみと蔓の付いた枝の紋です。1892年の紋帳の33コマから描きました。
+- **三つ追い河骨 (`mitsu-oi-kohone`).** Three long leaves on bent stalks chase one another round a disc. Drawn from frame 33 of the 1892 crest book. 曲がった茎の先の三枚の葉が、丸のまわりを追いかける紋です。1892年の紋帳の33コマから描きました。
+- **三つ蔓河骨 (`mitsu-tsuru-kohone`).** Three leaves and three curling shoots grow from a ring of vine. Drawn from frame 33 of the 1892 crest book. 蔓の輪から三枚の葉と三本の巻いた蔓が出る紋です。1892年の紋帳の33コマから描きました。
+- **捻じ沢瀉 (`neji-omodaka`).** Five curled arrowhead leaves turn round a disc. Drawn from frame 14 of the 1892 crest book. 五枚の沢瀉の葉が、先を丸く曲げて中心のまわりを回る紋です。1892年の紋帳の14コマから描きました。
+- **子持ち葉抱き沢瀉 (`komochiba-daki-omodaka`).** Two arrowhead leaves embrace a flowering stem with a young leaf in front. Drawn from frame 14 of the 1892 crest book. 二枚の沢瀉の葉で花の茎を抱き、手前に小さな葉を一枚重ねた紋です。1892年の紋帳の14コマから描きました。
+- **割り沢瀉 (`wari-omodaka`).** An arrowhead leaf split in two, with a flowering sprig on each side of the split. Drawn from frame 14 of the 1892 crest book. 一枚の沢瀉の葉を左右に割り、割れ目に花の枝を立てた紋です。1892年の紋帳の14コマから描きました。
+- **梅形沢瀉 (`ume-nari-omodaka`).** Five arrowhead leaves close a plum outline, with open kites between them. Drawn from frame 14 of the 1892 crest book. 五枚の沢瀉の葉で梅の形を作り、葉の間を凧形に抜いた紋です。1892年の紋帳の14コマから描きました。
 
 ### Changed
 
