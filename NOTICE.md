@@ -4,6 +4,7 @@ The code of this package is under the MIT licence (see [LICENSE](LICENSE)). So i
 
 | What | Made from | Terms |
 | --- | --- | --- |
+| `torikabuto` | 10 | left page, fourth row, fourth column from the right: 鳥かぶと |
 | `nusa-ogi` | 36 | right page, second row, first column from the right: ぬさあふぎ |
 | `maru-ni-hitotsu-kagi` | 17 | right page, third row, third column from the right: 丸ニ一ッかぎ |
 | `niwa-ogi` | 35 | left page, third row, second column from the right: 丹羽扇 |
@@ -61,6 +62,35 @@ share-alike source. No raster is embedded. The shapes of the crests are describe
 
 ### The period book
 
+- 抱き河骨 (`daki-kohone`) was vectorised from [frame 33](https://dl.ndl.go.jp/pid/780550/1/33), right page, fourth row, second column from the right (だきこうほね). Read 2026-12-22. / 2026年12月22日に33コマ右頁、四段目、右から二列目「だきこうほね」を確認しました。
+- 枝河骨 (`eda-kohone`) was vectorised from [frame 33](https://dl.ndl.go.jp/pid/780550/1/33), right page, first row, second column from the right (枝こうほね). Read 2026-12-22. / 2026年12月22日に33コマ右頁、一段目、右から二列目「枝こうほね」を確認しました。
+- 三つ追い河骨 (`mitsu-oi-kohone`) was vectorised from [frame 33](https://dl.ndl.go.jp/pid/780550/1/33), right page, third row, third column from the right (三ッおひこうほね). Read 2026-12-22. / 2026年12月22日に33コマ右頁、三段目、右から三列目「三ッおひこうほね」を確認しました。
+- 三つ蔓河骨 (`mitsu-tsuru-kohone`) was measured from [frame 33](https://dl.ndl.go.jp/pid/780550/1/33), right page, second row, third column from the right (三ッつるこうほね). Read 2026-12-22. / 2026年12月22日に33コマ右頁、二段目、右から三列目「三ッつるこうほね」を確認しました。
+- 捻じ沢瀉 (`neji-omodaka`) was vectorised from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), left page, fourth row, second column from the right (ねぢおもだか). Read 2026-12-22. / 2026年12月22日に14コマ左頁、四段目、右から二列目「ねぢおもだか」を確認しました。
+- 子持ち葉抱き沢瀉 (`komochiba-daki-omodaka`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), left page, second row, second column from the right (子持葉だき沢瀉). Read 2026-12-22. / 2026年12月22日に14コマ左頁、二段目、右から二列目「子持葉だき沢瀉」を確認しました。
+- 割り沢瀉 (`wari-omodaka`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), left page, fourth row, first column from the right (ワリおもだか). Read 2026-12-22. / 2026年12月22日に14コマ左頁、四段目、右から一列目「ワリおもだか」を確認しました。
+- 梅形沢瀉 (`ume-nari-omodaka`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), left page, third row, first column from the right (むめなりおもだか). Read 2026-12-22. / 2026年12月22日に14コマ左頁、三段目、右から一列目「むめなりおもだか」を確認しました。
+- 御幣雲 (`gohei-gumo`) was vectorised from [frame 27](https://dl.ndl.go.jp/pid/780550/1/27), right page, third row, fourth column from the right (御幣くも). Read 2026-12-22. / 2026年12月22日に27コマ右頁三段目右から四列目を確認しました。
+- 八重雲 (`yae-gumo`) was vectorised from [frame 27](https://dl.ndl.go.jp/pid/780550/1/27), right page, fourth row, third column from the right (八重くも). Read 2026-12-22. / 2026年12月22日に27コマ右頁四段目右から三列目を確認しました。
+- 巴雲 (`tomoe-gumo`) was vectorised from [frame 27](https://dl.ndl.go.jp/pid/780550/1/27), right page, fourth row, fourth column from the right (ともゑくも). Read 2026-12-22. / 2026年12月22日に27コマ右頁四段目右から四列目を確認しました。
+- 三つ重ね掛け雲 (`mitsu-kasane-kake-gumo`) was vectorised from [frame 27](https://dl.ndl.go.jp/pid/780550/1/27), left page, first row, first column from the right (三ッかさねかけ雲). Read 2026-12-22. / 2026年12月22日に27コマ左頁一段目右から一列目を確認しました。
+- 中輪に立ち波 (`chuwa-ni-tachi-nami`) was vectorised from [frame 23](https://dl.ndl.go.jp/pid/780550/1/23), left page, fourth row, second column from the right (中わ立なみ). Read 2026-12-22. / 2026年12月22日に23コマ左頁四段目右から二列目を確認しました。
+- 踊り波 (`odori-nami`) was vectorised from [frame 23](https://dl.ndl.go.jp/pid/780550/1/23), left page, third row, first column from the right (おどりなみ). Read 2026-12-22. / 2026年12月22日に23コマ左頁三段目右から一列目を確認しました。
+- 三つ割り波 (`mitsuwari-nami`) was vectorised from [frame 23](https://dl.ndl.go.jp/pid/780550/1/23), left page, second row, second column from the right (三ッワリなみ). Read 2026-12-22. / 2026年12月22日に23コマ左頁二段目右から二列目を確認しました。
+- 追い掛け波 (`oikake-nami`) was vectorised from [frame 23](https://dl.ndl.go.jp/pid/780550/1/23), left page, second row, first column from the right (おひかけなみ). Read 2026-12-22. / 2026年12月22日に23コマ左頁二段目右から一列目を確認しました。
+- 向かい波 (`mukai-nami`) was vectorised from [frame 23](https://dl.ndl.go.jp/pid/780550/1/23), right page, third row, fourth column from the right (むかひ浪). Read 2026-12-22. / 2026年12月22日に23コマ右頁三段目右から四列目を確認しました。
+- 抱き粟 (`daki-awa`) was vectorised from [frame 35](https://dl.ndl.go.jp/pid/780550/1/35), right page, first row, third column from the right (だきあわ). Read 2026-12-22. / 2026年12月22日に35コマ右頁、一段目、右から三列目「だきあわ」を確認しました。
+- 二つ稲 (`futatsu-ine`) was vectorised from [frame 5](https://dl.ndl.go.jp/pid/780550/1/5), left page, third row, first column from the right (二ッい祢). Read 2026-12-22. / 2026年12月22日に5コマ左頁、三段目、右から一列目「二ッい祢」を確認しました。
+- 二葉葵 (`futaba-aoi`) was vectorised from [frame 36](https://dl.ndl.go.jp/pid/780550/1/36), left page, first row, fourth column from the right (二葉あふひ). Read 2026-12-22. / 2026年12月22日に36コマ左頁、一段目、右から四列目「二葉あふひ」を確認しました。
+- 丸に左離れ葵 (`maru-ni-hidari-hanare-aoi`) was measured from [frame 36](https://dl.ndl.go.jp/pid/780550/1/36), right page, fourth row, fourth column from the right (丸ニ左りはなれ葵). Read 2026-12-22. / 2026年12月22日に36コマ右頁、四段目、右から四列目「丸ニ左りはなれ葵」を確認しました。
+- 一つ蔓葵 (`hitotsu-tsuru-aoi`) was vectorised from [frame 36](https://dl.ndl.go.jp/pid/780550/1/36), left page, second row, third column from the right (一ッつるあふひ). Read 2026-12-22. / 2026年12月22日に36コマ左頁、二段目、右から三列目「一ッつるあふひ」を確認しました。
+- 変わり四つ粟 (`kawari-yotsu-awa`) was vectorised from [frame 35](https://dl.ndl.go.jp/pid/780550/1/35), right page, third row, third column from the right (四ッあわ). Read 2026-12-22. / 2026年12月22日に35コマ右頁、三段目、右から三列目「四ッあわ」を確認しました。
+- 花付き二葉葵 (`hanatsuki-futaba-aoi`) was vectorised from [frame 36](https://dl.ndl.go.jp/pid/780550/1/36), left page, fourth row, third column from the right (二葉あふひ). Read 2026-12-22. / 2026年12月22日に36コマ左頁、四段目、右から三列目「二葉あふひ」を確認しました。
+- 竹輪に三階松 (`takewa-ni-sangai-matsu`) was vectorised from [frame 31](https://dl.ndl.go.jp/pid/780550/1/31), right page, first row, first column from the right (竹わニ三がい松). Read 2026-12-22. / 2026年12月22日に31コマ右頁、一段目、右から一列目「竹わニ三がい松」を確認しました。
+- 切竹笹 (`kiri-take-zasa`) was vectorised from [frame 37](https://dl.ndl.go.jp/pid/780550/1/37), left page, second row, third column from the right (切竹さゝ). Read 2026-12-22. / 2026年12月22日に37コマ左頁、二段目、右から三列目「切竹さゝ」を確認しました。
+- 丸に割り柊 (`maru-ni-wari-hiiragi`) was vectorised from [frame 44](https://dl.ndl.go.jp/pid/780550/1/44), right page, third row, first column from the right (丸ニわりひいらぎ). Read 2026-12-22. / 2026年12月22日に44コマ右頁、三段目、右から一列目「丸ニわりひいらぎ」を確認しました。
+- 枝丸の瓢 (`eda-maru-no-hisago`) was vectorised from [frame 44](https://dl.ndl.go.jp/pid/780550/1/44), right page, third row, fourth column from the right: 枝丸の瓢. Read 2026-12-22. / 2026年12月22日に44コマ右頁、三段目、右から四列目「枝丸の瓢」を確認しました。
+- 三つ寄せ梨の花 (`mitsu-yose-nashi-no-hana`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780550/1/24), right page, second row, second column from the right: 三ッよせ梨の花. Read 2026-12-22. / 2026年12月22日に24コマ右頁、二段目、右から二列目「三ッよせ梨の花」を確認し、寸法を測りました。
 - 稲の丸 (`ine-no-maru`) was vectorised from [frame 5](https://dl.ndl.go.jp/pid/780550/1/5), left page, first row, second column from the right (一ッい稲の丸). Read 2026-12-12, and again on 2026-12-21 when its ears and cut ends were redrawn. / 2026年12月12日に5コマ左頁一段目右から二列目を確認しました。穂と切り口を描き直した2026年12月21日にもう一度読みました。
 - 一つ雲 (`hitotsu-kumo`) was vectorised from [frame 27](https://dl.ndl.go.jp/pid/780550/1/27), right page, first row, fourth column from the right (一ッくも). Read 2026-12-12, and again on 2026-12-21 when its inside lines were redrawn. / 2026年12月12日に27コマ右頁一段目右から四列目を確認しました。内側の線を描き直した2026年12月21日にもう一度読みました。
 - 雨竜の丸 (`amaryo-no-maru`) was vectorised from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, second row, first column from the right (雨りやう丸). Read 2026-12-09. / 2026年12月9日に14コマ右頁二段目右から一列目を確認しました。
@@ -1296,6 +1326,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 向かい杜若菱 (`mukai-kakitsubata-bishi`) was measured from frame 17 of the 1892 crest book (left page, first row, first column from the right).
 
 一つ杜若 (`hitotsu-kakitsubata`) was measured from frame 17 of the 1892 crest book (left page, third row, first column from the right).
+折り杜若 (`ori-kakitsubata`) was vectorised from [frame 17](https://dl.ndl.go.jp/pid/780550/1/17) of the 1892 crest book (left page, fourth row, first column from the right, 折り杜若), read 2026-12-22. / 2026年12月22日に17コマ左頁、四段目、右から一列目「折り杜若」を描き起こしました。
+
 杜若花の丸 (`kakitsubata-hana-no-maru`) was measured from frame 17 of the 1892 crest book (left page, second row, first column from the right).
 
 三つ寄せ茶の実 (`mitsu-yose-cha-no-mi`) was measured from frame 12 of the 1892 crest book (left page, fourth row, third column from the right).
@@ -1494,3 +1526,14 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 四つ錨 (`yotsu-ikari`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, second row, first column from the right, 四ッいかり), read on 2026-12-22. 1892年の紋帳7コマ（左頁、二段目、右から一列目「四ッいかり」）を2026年12月22日に読み、寸法を測りました。
 
 丸に違い鍵 (`maru-ni-chigai-kagi`) was measured from [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (right page, fourth row, third column from the right, 丸に違ひ鍵), read on 2026-12-22. 1892年の紋帳17コマ（右頁、四段目、右から三列目「丸に違ひ鍵」）を2026年12月22日に読み、寸法を測りました。
+
+稲荷鳩 (`inari-bato`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, first row, fourth column from the right: いなりはと), read on 2026-12-22. 1892年の紋帳8コマ（右頁、一段目、右から四列目「いなりはと」）を2026年12月22日に読み、寸法を測りました。
+
+親子鳩 (`oyako-bato`) was vectorised from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, second row, fourth column from the right), read on 2026-12-22. 1892年の紋帳8コマ（右頁、二段目、右から四列目）を2026年12月22日に読み、図を描き起こしました。
+蓬莱亀 (`horai-kame`) was vectorised from [frame 19 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/19) (left page, second row, second column from the right, ほうらいかめ), read on 2026-12-22. 1892年の紋帳19コマ（左頁、二段目、右から二列目「ほうらいかめ」）を2026年12月22日に読み、図の線を描き起こしました。
+
+向かい海老 (`mukai-ebi`) was vectorised from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, fourth row, first column from the right, むかひゑび), read on 2026-12-22. 1892年の紋帳43コマ（右頁、四段目、右から一列目「むかひゑび」）を2026年12月22日に読み、図の線を描き起こしました。
+追い掛け菱杜若 (`oikake-bishi-kakitsubata`) was vectorised from [frame 17](https://dl.ndl.go.jp/pid/780550/1/17) of the 1892 crest book (right page, third row, fourth column from the right, おひかけびしかきつばた), read 2026-12-22. / 2026年12月22日に17コマ右頁、三段目、右から四列目「おひかけびしかきつばた」を読みました。
+
+三つ割り撫子 (`mitsuwari-nadeshiko`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780550/1/24) of the 1892 crest book (right page, fourth row, second column from the right, 三ッワリなでしこ), read 2026-12-22. / 2026年12月22日に24コマ右頁、四段目、右から二列目「三ッワリなでしこ」を読みました。
+銀杏菱 (`icho-bishi`) was drawn from [frame 5 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/5) (left page, first row, third column from the right: いてふ菱), read on 2026-12-22. 1892年の紋帳5コマ（左頁、一段目、右から三列目「いてふ菱」）を2026年12月22日に読み、描きました。

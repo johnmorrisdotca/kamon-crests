@@ -77,6 +77,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 96 guides, 73 shapes, 190 steps.
 
+## One vining hollyhock · 一つ蔓葵 (`hitotsu-tsuru-aoi`)
+
+Two thick vines rise from one foot, bow out into a circle and curl in at the top on either side of a white line. Inside the circle one hollyhock leaf stands with its tip up, its veins white: two of them close in a long pointed shape up the middle, and the others branch to the edge. Two round lobes with white curls sit at the foot of the leaf, and below them a short stem widens to a curved foot that stands on the vines, parted from them by a white line. The left half is the mirror of the right.
+
+太い蔓が二本、下の同じところから出て、左右に弓なりに広がって輪を作り、上で白い線をはさんで内側へ巻きます。輪の中には葵の葉を一枚、先を上にして立てます。葉脈は白く抜きます。二本は中央で細長いとがった形を作り、ほかは縁へ枝分かれします。葉の下の方には、白い渦の付いた丸いふくらみが左右に一つずつあり、その下で短い茎が広がり、丸みのある根もとが白い線をはさんで蔓の上に立ちます。左右は鏡写しです。
+
+Measured: Vectorised from the middle of the printed lines, 1.59 pixels of the full-size scan to the unit, and smoothed. Every outline is the mean of its two printed halves; the veins are the right half's, mirrored. Both edges of the vines are brought on to circles about the centre, 96 and 84.1 from it, except at the curls; the print's are a little pointed at the sides. The stem's foot is a circle of 82.1 about the centre, 2 above the vines, where the print draws the one line. The leaf stands 2 clear of the vines, where the print lets its side points touch them. White lines are 2 wide.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, second row, third column from the right: 一ッつるあふひ (左頁、二段目、右から三列目「一ッつるあふひ」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 17 shapes, 38 steps.
+
 ## Two parted hollyhock leaves · 二葉振り分け葵 (`futaba-furiwake-aoi`)
 
 Two hollyhock leaves stand side by side inside a ring, the left one tip up and the right one tip down, each leaning a little. Each leaf's stalk leaves its notch, sweeps round between two circles and runs into the ring, so that the ring and the two stalks are one piece: the right leaf's stalk goes up and round to the left, the left leaf's down and round to the right. A leaf is a heart: a round lobe each side of the stem and a side ruled from the tip to touch each lobe. A small curl stands beside the stem in each lobe, pointed blades fan from the curl toward the edge with a white line round each, and a bud lies on the middle line.
@@ -139,6 +151,30 @@ Variant: No cell of its own in the 1892 crest book: the book has 三ッあふひ
 
 67 guides, 10 shapes, 227 steps.
 
+## Two-leaved hollyhock · 二葉葵 (`futaba-aoi`)
+
+Two heart-shaped hollyhock leaves hang from two thin stalks. Each stalk rises from the same twig, arches over at the top and comes down to the notch of its leaf, the right leaf higher than the left; where the stalks cross, a white line parts them. The leaves have white veins that branch to the edge and a white curl on each side of the notch. The twig slants up to the right and bears two short side twigs.
+
+ハート形の葵の葉が二枚、細い茎から下がります。二本の茎は同じ小枝から出て、上で弓なりに曲がり、葉のくぼみにつながります。右の葉は左の葉より高い所にあります。茎が交わるところは白い線で分けます。葉脈は白く抜いて縁まで枝分かれさせ、くぼみの両側には白い渦を一つずつ入れます。小枝は右上へ伸び、短い枝が二本付きます。
+
+Measured: Vectorised from the middle of the printed lines, 1.79 pixels of the full-size scan to the unit, and smoothed. One leaf is used twice at the places and slants the cell gives: the upper leaf of the print, its two halves averaged and its length brought to the mean of the two leaves, which differ by about a fifth. The veins are read from that leaf's left half. The stalks and twigs are single strokes 2.7 wide. White lines are 1.8 wide. The crest is not symmetrical, as in the print.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, first row, fourth column from the right: 二葉あふひ (左頁、一段目、右から四列目「二葉あふひ」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 25 shapes, 54 steps.
+
+## Two-leaved hollyhock with a flower · 花付き二葉葵 (`hanatsuki-futaba-aoi`)
+
+A hollyhock plant with two leaves, a flower and a spray of buds. The flower, with a curved white line across it, stands in the middle; a leaf hangs from an arching stalk at the upper left and another points up to the right, and two tendrils curl between them. Below the flower a forked twig bears a small leaf with white veins and a spray of twelve round buds on the left, set along a thin stem that runs to its tip. The two hollyhock leaves are alike, with white branching veins and a white curl on each side of the notch.
+
+葉二枚、花、つぼみの房が付いた葵です。中央に花を置き、弓なりの白い線を一本入れます。左上の葉は弓なりの茎から下がり、右の葉は先を右上へ向け、間には巻いたひげが二本あります。花の下の枝分かれした小枝には、左側に、白い葉脈のある小さな葉と、丸いつぼみ十二個の房が付きます。房の中には細い軸が先まで通ります。葵の葉は二枚とも同じ形で、葉脈は白く枝分かれし、くぼみの両側に白い渦が一つずつあります。
+
+Measured: Vectorised from the middle of the printed lines, 1.8 pixels of the full-size scan to the unit, and smoothed. One leaf is used twice at the places and slants the cell gives. Its veins are those of the plain Two-leaved hollyhock in frame 36, left page, first row, fourth column, because this cell prints them too small and blotted to follow. The buds are twelve even grains, joined to their stem, and the flower is made even about its own axis. Stalks are single strokes. White lines are 1.7 wide. The book prints the same name on both cells, so the flower is added to this name here.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, left page, fourth row, third column from the right: 二葉あふひ (左頁、四段目、右から三列目「二葉あふひ」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 37 shapes, 78 steps.
+
 ## Flowering standing hollyhock in a fine ring · 細輪に花立ち葵 (`hosowa-ni-hana-tachi-aoi`)
 
 A ring encloses a standing hollyhock in flower. An upright stem rises from a level foot to a five-pointed star flower, which has a dot and a curved line in it. A thin stalk goes on above the flower to a pointed bud at the top, with two round-edged lobes each side of it, one above the other. A curved branch each side of the stem, between two circles, rises from its own foot and carries a leaf that points outward. A leaf is a heart: a round lobe each side of the stem and a side ruled from the tip to touch each lobe. A small curl stands beside the stem in each lobe, pointed blades fan from the curl toward the edge with a white line round each, and a bud lies on the middle line.
@@ -162,6 +198,20 @@ Measured: The two leaves have different sizes in the print. The larger leaf poin
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 31, left page, first row, first column from the right: 松葉あふひ (左頁、一段目、右から一列目「松葉あふひ」); public domain (保護期間満了); read 2026-11-27.
 
 67 guides, 3 shapes, 106 steps.
+
+## Left-parted hollyhock in a circle · 丸に左離れ葵 (`maru-ni-hidari-hanare-aoi`)
+
+Three hollyhock leaves stand on one broad foot inside a ring: one upright, one on a branch to each side, the left one tilted a little up. A white line runs down the right side of the upright stem to the ground, so the right branch is parted from the rest, and the foot widens to a level base. The leaves are alike, each with round lobes, two white curls and pointed veins outlined in white.
+
+輪の中で、広がった根もとから葵の葉が三枚立ちます。一枚はまっすぐ上を向き、左右の枝に一枚ずつ付き、左の葉は少し上を向きます。まっすぐな茎の右側に白い線を下まで通し、右の枝をほかから分けます。根もとは下へ広がり、底は水平です。葉は三枚とも同じ形で、丸いふくらみ、二つの白い渦、白い線で囲んだ先のとがった葉脈があります。
+
+Note: The label is cursive, and the reading of はなれ (hanare, parted) in the name is still to be confirmed by a second reader. (紋帳の名前はくずし字です。「はなれ」という読みは、もう一人の読み手による確認を待っています。)
+
+Measured: Measured at the middle of the printed lines, 1.75 pixels of the full-size scan to the unit. The leaf is struck and ruled as the package's other book hollyhocks are, 41 from the point between its curls to its tip, as the mean of the cell's three; its five pointed veins a side stand for the print's forked ones. The left leaf points 7 degrees above the level and the right leaf is level. The foot's base is 90 wide. The ring is the package's, 16.8 wide with a white of 3.5 inside it, where the cell draws a thinner one of about 11; the leaves and the foot are drawn at 0.938 of the sizes given here so that the foot's corners reach that white.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 36, right page, fourth row, fourth column from the right: 丸ニ左りはなれ葵 (右頁、四段目、右から四列目「丸ニ左りはなれ葵」); public domain (保護期間満了); read 2026-12-22.
+
+177 guides, 41 shapes, 233 steps.
 
 ## Standing hollyhock · 立ち葵 (`tachi-aoi`)
 
@@ -345,6 +395,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 85 guides, 3 shapes, 119 steps.
 
+## Embracing millet · 抱き粟 (`daki-awa`)
+
+Two millet plants bow toward each other and close into a circle: the tips of the outer blades meet at the top, and all the blades and stalks run together into one base at the foot. The outer edge is a long blade on each side, with a white line down it; inside it an ear of round grains hangs from its stalk near the top, then comes a second long blade with a white line, and in the middle an upright ear on a stalk that bows out from the foot, with a small blade beside it. Two short leaves cross under the middle ears, the one from the right on top. All but the crossing is mirrored.
+
+二本の粟が向かい合って曲がり、円を作ります。外の葉の先は上で合い、葉と茎は下で一つの根もとにまとまります。いちばん外は左右とも、白い線の入った長い葉です。その内側では、上の方で丸い粒の穂が茎の先に垂れます。次に、白い線の入った長い葉がもう一枚あり、中央では、下から弓なりに出た茎の先に穂が立ち、わきに小さな葉が付きます。中央の穂の下では短い葉二枚が交わり、右から出た葉が上を通ります。交わるところのほかは鏡写しです。
+
+Measured: Vectorised from the middle of the printed lines, 1.61 pixels of the full-size scan to the unit, and smoothed. The left half is drawn and the right is its mirror; the print's right half stands a little higher. The outer edge is brought on to the circle of 96. The stalks, the small blade and the two crossing leaves are smooth curves through points read from the print. The grains are equal circles of 2.3 set in even rows inside the outline of each printed ear, 33 in the outer one and 32 in the inner, about as many as the uneven printed ones. The printed veins of the two crossing leaves are left out, being too short to stay clear.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, right page, first row, third column from the right: だきあわ (右頁、一段目、右から三列目「だきあわ」); public domain (保護期間満了); read 2026-12-22.
+
+66 guides, 135 shapes, 83 steps.
+
 ## Three millet heads · 三つ粟 (`mitsu-awa`)
 
 Three upright loaves in one band: a tall one in the middle and a lower, wider one each side, each white inside with a half-round top. Each side loaf is wider below than above, and its band comes to a sharp spur on the outer edge where the two widths meet. Each half-round is a circle, the band's edge a circle a band's width further out; the spur is where two circles cross, each touching one of the band's outer sides. The middle loaf, the topmost, is drawn first, then the right one, then the right one mirrored to the left.
@@ -368,6 +430,18 @@ Measured: From the cell, with the outside of its ring taken as 96 units (1.667 p
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, right page, row 2, fourth column from the right: 三ッ組あわ (measured, and drawn with compass and ruler) (右頁、二段目、右から四列目「三ッ組あわ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
 115 guides, 2 shapes, 131 steps.
+
+## Four millet heads, hollow form · 変わり四つ粟 (`kawari-yotsu-awa`)
+
+Four hollow millet heads stand round an open cross, each a thick black outline with white inside. A head runs from a rounded end near the upright axis to another near the level axis; between the two its outer side comes to one corner and its inner side to another. The four heads are one shape mirrored in both axes.
+
+中を白く抜いた粟の穂を四つ、十字形のすき間をあけて置きます。穂はどれも太い黒い線の輪郭だけです。縦の軸の近くと横の軸の近くに丸い端があり、その間で、外側と内側に角が一つずつできます。四つの穂は、同じ形を上下左右に鏡写しにしたものです。
+
+Measured: Vectorised from the middle of the printed lines, 1.39 pixels of the full-size scan to the unit, and smoothed. The head is the mean of the four in the cell, mirrored in both axes. Its band is 7.2 wide all round; the printed band varies. The heads stand 2 apart at the upright and level axes, where the print's gaps are uneven. The book prints the same name here as on the crest in the first row, fourth column of the same page, so this one is called a variation.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 35, right page, third row, third column from the right: 四ッあわ (右頁、三段目、右から三列目「四ッあわ」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 4 shapes, 12 steps.
 
 ## Four millet heads · 四つ粟 (`yotsu-awa`)
 
@@ -437,6 +511,16 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 50 guides, 2 shapes, 103 steps.
 
+## Ginkgo lozenge · 銀杏菱 (`icho-bishi`)
+
+The frame 5 cell gives the ruled lozenge (192 by 138 on the page), the scalloped edges of the two fans and the fan veins. The upper fan ends in a point that lies over the lower fan. Three small ringed curls sit on the scalloped edges, at the left, the middle and the right. The veins and edges are two units wide.
+
+紋帳の5コマから菱形の幅192と高さ138、二枚の扇形の葉の波形の縁、葉脈を取りました。上の葉は先がとがり、下の葉に重なります。波形の縁には小さな輪を左、中央、右に一つずつ、三つ置きます。葉脈と縁の線は幅2にそろえました。
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 5, left page, first row, third column from the right: いてふ菱 (左頁、一段目、右から三列目「いてふ菱」); public domain (保護期間満了); read 2026-12-22.
+
+94 guides, 1 shapes, 177 steps.
+
 ## Ginkgo crane · 銀杏鶴 (`icho-zuru`)
 
 A scalloped ginkgo fan opens into two curved wings above the long neck of a crane. Five pale veins follow the fan’s three lobes.
@@ -473,6 +557,18 @@ Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest boo
 
 3 guides, 66 shapes, 20 steps.
 
+## Two rice sheaves · 二つ稲 (`futatsu-ine`)
+
+Two bound sheaves of rice bow round an open centre and make a full circle, one the other turned half round. The cut ends of each sheaf are parted in five by white lines and tied with bands that slant across the stalks. From the bands the blades and stalks sweep round the circle to points, two ears of grain lie over them, and a third ear on a short thin stalk points into the centre from the innermost blade, which curls in below it.
+
+結んだ稲の束二つが、中央をあけて弓なりに曲がり、一つの円になります。片方はもう片方を半回転させた形です。どちらの束も、切り口を白い線で五つに分け、斜めの帯で茎を結びます。帯の先からは葉と茎が円に沿って伸び、先が細くなります。その上に二本の穂が重なり、三本目の穂は、いちばん内側の葉から短く細い茎で中央へ向き、その葉は穂の下で内側へ巻きます。
+
+Measured: Drawn from the cell's upper left sheaf, 1.54 pixels of the full-size scan to the unit, and repeated by an exact half turn; the lower right one in the print differs a little. Its lines are smooth curves through points read from the middle of the printed lines, and its outer edge is the circle of 96. The blades are even bands about the centre, because the print's many thin strokes there would close up. The grains are even and pointed, set along each ear where the print has them, without the finest bristles. White lines are one width.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 5, left page, third row, first column from the right: 二ッい祢 (左頁、三段目、右から一列目「二ッい祢」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 70 shapes, 12 steps.
+
 ## Plum bowl · 梅鉢 (`ume-bachi`)
 
 Five equal discs on a circle round the centre, each a little apart from its neighbours, and in the middle a plain disc three quarters of one of them across.
@@ -483,6 +579,8 @@ Measured: The plain 梅鉢 of the 1892 crest book (frame 24, row 3, column 3 fro
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, third row, second column from the right: ほしむめばち (星梅鉢, five discs round a plain middle disc) (左頁、三段目、右から二列目「ほしむめばち」（星梅鉢。五つの円が、中に何もない円を囲む図）); public domain (保護期間満了); read 2026-12-07.
 
+- Family use / 使用の記録 — Tsutsui — Harimaya lists the plum bowl for the Tsutsui clan / 筒井 — 播磨屋「筒井氏」に梅鉢が載っています。 ([Source / 出典](http://www2.harimaya.com/sengoku/html/tutui_k.html))
+- Family use / 使用の記録 — Tsutsui — Japanese Wikipedia, Tsutsui clan, records the plum bowl / 筒井 — 日本語版ウィキペディア「筒井氏」に梅鉢が載っています。 ([Source / 出典](https://ja.wikipedia.org/wiki/%E7%AD%92%E4%BA%95%E6%B0%8F))
 - Family use / 使用の記録 — Sugawara (Sugawara-descended houses and the Tenmangū tradition) — Numata, Japanese Heraldry, plum chapter, cited by Kanazawa City Library / 菅原（菅原氏の流れをくむ家と天満宮の信仰） — 金沢市図書館の調べ方案内が引く沼田頼輔『日本紋章学』梅の章 ([Source / 出典](https://crd.ndl.go.jp/reference/entry/index.php?id=1000361639&page=ref_view))
 - Family use / 使用の記録 — Fukuda (Genji, line not recorded) · Yokoyama (Sugawara clan) — Numata, Japanese Heraldry, frame 298 / 福田（源氏、系統不明）、横山（菅原氏） — 沼田頼輔『日本紋章学』298コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/298))
 - Family use / 使用の記録 — Nishikawa (Fujiwara) — Japanese Heraldry (1926), frame 298 / 西川（藤原氏） — 『日本紋章学』（1926年）298コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/298))
@@ -960,6 +1058,30 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 37 guides, 2 shapes, 56 steps.
 
+## Twisted arrowheads · 捻じ沢瀉 (`neji-omodaka`)
+
+Five arrowhead leaves turn clockwise round a solid disc. Each leaf's long upper lobe curls over to a point that touches the back of the next leaf, and its two short lobes run in to the disc with an open notch between them. Three white ribs meet in the leaf, one to each lobe, and the space under each curl is left open.
+
+丸い中心のまわりに、五枚の沢瀉の葉を時計回りに並べます。葉の長い上の裂片は丸く曲がり、先がとなりの葉の背に届きます。短い二つの裂片は中心へ向かい、その間を白く抜きます。葉の中で白い葉脈が三本合わさり、それぞれの裂片へ伸びます。曲がった先の内側も白く抜きます。
+
+Measured: Vectorised from the middle of the printed lines. The five leaves were read one by one, turned on to the upper one and averaged, and the mean was smoothed and turned by exact fifths. The five differ from the mean by up to 11 units, most at the ends of the long curls. The disc is drawn in outline in the print and is solid here, with the white line that parts it from the leaves; it is 32 across and the line is 2.2 wide. In the print the three lines at the tip of each curl run together, so the rib there opens a little way in from the tip.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, left page, fourth row, second column from the right: ねぢおもだか (左頁、四段目、右から二列目「ねぢおもだか」); public domain (保護期間満了); read 2026-12-22.
+
+2 guides, 11 shapes, 18 steps.
+
+## Plum-shaped arrowheads · 梅形沢瀉 (`ume-nari-omodaka`)
+
+Five arrowhead leaves stand round the centre and meet tip to tip, so that their outer edges close a plum outline of five round bays. Each bay is one circle of 46, its centre 50 from the middle. Three white ribs are ruled in each leaf from a small white round, one to the centre and one to each of its other two tips. Between neighbouring leaves a kite with inward-curving sides is left open.
+
+五枚の沢瀉の葉を中心のまわりに並べ、葉先どうしを合わせます。外側の縁がつながって、五つの丸みのある梅の形になります。丸みはどれも半径46の円で、その中心は紋の中心から50のところにあります。それぞれの葉には小さな白い丸を置き、そこから中心と左右の葉先へ、白い葉脈を三本、定規で引きます。となり合う葉の間は、辺が内側へ反った凧形に白く抜きます。
+
+Measured: Read on the middle of the printed lines, 1.55 pixels of the full-size scan to the unit, and evened to exact fifths. In the print the five tips stand 93 to 98 from the centre (ours 96, on the layout circle), the notches between the bays 73 to 81 (ours 75.8) and the small rounds 61 to 68 (ours 63). The mean of the five bays is a circle of 46 about a point 50 out, within 2 units all along. A kite's corners are 11 to 21 to the side of its axis and 48 to 58 out (ours 16 and 50); its upper sides are arcs of 62 from a top 90 out, its lower sides arcs of 62 to a foot 9 out, and where the print's sides close to one line at the top and at the centre ours stop in a point. The ribs from a round to the tips bend a little in the print, some in and some out, and are ruled straight here. The ribs are white lines 2.2 wide and the rounds 7.6 across. A stray stroke outside the upper right bay is left out.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, left page, third row, first column from the right: むめなりおもだか (左頁、三段目、右から一列目「むめなりおもだか」); public domain (保護期間満了); read 2026-12-22.
+
+61 guides, 1 shapes, 84 steps.
+
 ## Embracing arrowheads · 抱き沢瀉 (`daki-omodaka`)
 
 Two arrowhead leaves close a round about an upright flowering stem. Each leaf's outer edge lies on the round. Its long upper lobe narrows to a tip at the top, where the two leaves' tips touch; below, one barb turns in toward the stem and the other runs on down the round, with a notch between them. Three white ribs run from a small white round near the outer edge: a long curved one to the tip, and one ruled to each barb's point. A stalk is ruled from each notch down to the foot of the stem. On the stem are a bud of three circles at the top, two pairs of small blossoms of four circles on short branches, and one pair of large blossoms of five circles. The left leaf is struck and the right leaf is its mirror.
@@ -1011,6 +1133,30 @@ Measured: The long leaf openings mirror each other and close near the foot of th
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, third row, second column from the right: 長門澤瀉 (右頁、三段目、右から二列目「長門澤瀉」); public domain (保護期間満了); read 2026-11-26.
 
 66 guides, 2 shapes, 101 steps.
+
+## Split arrowhead · 割り沢瀉 (`wari-omodaka`)
+
+One arrowhead leaf is split down the middle. Its two halves meet at the top and part below, their outer edges on one circle. In each half two white ribs run from a white round near the rim, one to the top and one to the lower point. A sprig of five blossoms stands in the split on each side, and two stalks curve round under the leaf. The right half is struck and the left half is its mirror.
+
+一枚の沢瀉の葉を縦に割った形です。左右の半分は上で合わさり、下へ行くほど開きます。外側の縁は一つの円の上にあります。それぞれの半分には、縁の近くの白い丸から、上の先と下の先へ白い葉脈を二本引きます。割れ目の左右に五輪の花の枝を立て、葉の下に二本の茎を弧で回します。右半分を作図し、左半分はその鏡写しにします。
+
+Measured: Read on the middle of the printed lines, 1.54 pixels of the full-size scan to the unit; every point is the mean of the cell's two halves. The rim is a circle of 96. The inner corner stands 53 from the axis and 9 above the centre, and the lower point 10 from the axis and 55 below. The inner edge is two arcs that meet smoothly 35 from the axis. The two halves differ most at the rounds: 16 above the centre on the left and level with it on the right in the print, 8 above on both sides here, 10 across. The ribs are white lines 2.2 wide; the upper one stops short of the top, where the print's lines run together. Four lines run under the leaf in the print. They are read as two stalks, the outer one 5 thick at the foot and the inner one 6, with 6 of white between them, and each is a crescent between two circles. A white line parts them from the leaf over them. The print's blossoms are small hand-drawn outlines of two to four lobes, 11 to 17 across; here each is three equal circles, as on the package's standing arrowhead, with their count and places from the cell. A stray mark between the two sprigs is left out.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, left page, fourth row, first column from the right: ワリおもだか (左頁、四段目、右から一列目「ワリおもだか」); public domain (保護期間満了); read 2026-12-22.
+
+41 guides, 6 shapes, 77 steps.
+
+## Embracing arrowheads with a young leaf · 子持ち葉抱き沢瀉 (`komochiba-daki-omodaka`)
+
+Two arrowhead leaves close a round about an upright flowering stem, with a small dent at mid-height on each side. In each leaf three white ribs run from a white round to the tip at the top, to the barb that turns in and to the foot. A smaller arrowhead leaf stands in front, over the feet of the stem and of the two leaves, with a white line round it. The stem carries a bud, two pairs of small blossoms and one pair of large ones. The right half is struck and the left half is its mirror.
+
+二枚の沢瀉の葉で、まっすぐ立つ花の茎を丸く囲みます。左右の縁の中ほどに小さなくぼみがあります。それぞれの葉には、白い丸から上の先、内へ曲がる先、下の先へ、白い葉脈を三本引きます。茎と二枚の葉の根元の手前に小さな沢瀉の葉を一枚重ね、そのまわりを細く白く抜きます。茎には、つぼみを一つ、小さな花を二対、大きな花を一対付けます。右半分を作図し、左半分はその鏡写しにします。
+
+Measured: Read on the middle of the printed lines, 1.61 pixels of the full-size scan to the unit; every point is the mean of the cell's two halves. The round is a circle of 96, and the dent on each side is 7 deep, 3 above the centre, between two circles of 22 that touch the round from inside. A leaf's inner edge runs from the top through (42, 36) to a corner at (50.5, 12); its round is at (69, 3), and the notch its stalk leaves from is at (60, -22). The front leaf's tip is 7 above the centre, its round 40 below and its two lower points at 53 to each side and 76 below. The ribs and the line round the front leaf are 2 wide. The flowers are drawn by hand in the print; here they are made as on the package's embracing arrowheads (だき沢瀉, frame 14, right page, fourth row, second column), circles in the cell's places. The print's small blossoms are longer than ours, 17 to 19 across, and the short stroke inside each large blossom is left out. In the print the line of the round closes under the stalks; here the stalks and the stem end on the round.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, left page, second row, second column from the right: 子持葉だき沢瀉 (左頁、二段目、右から二列目「子持葉だき沢瀉」); public domain (保護期間満了); read 2026-12-22.
+
+87 guides, 7 shapes, 154 steps.
 
 ## Three water plantains · 三つ沢瀉 (`mitsu-omodaka`)
 
@@ -1197,6 +1343,30 @@ Measured: Frame 17, in units of the page: the cell's ink is about 305 pixels acr
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, left page, second row, first column from the right: 杜若花の丸 (左頁、二段目、右から一列目「杜若花の丸」); public domain (保護期間満了); read 2026-11-29.
 
 78 guides, 8 shapes, 153 steps.
+
+## Folded iris · 折り杜若 (`ori-kakitsubata`)
+
+A folded spray of iris rises from a broad blade. The open flower at upper left has rounded falls and a fan of narrow standards. A partly closed flower on the right bends back over the blade. The lines between the petals and the folds of the leaves are left white.
+
+幅の広い折れた葉のあいだから、杜若の花が立ち上がります。左上の花には、丸い大きな花びらと、扇のように並ぶ細い花びらがあります。右の半開きの花は葉の上に折り返します。花びらの境と葉の折れ目は白く残します。
+
+Measured: Traced from frame 17, left page, row 4, column 1, at 1.65 scan pixels to a unit, about 188 units wide and 176 tall. The flowers, stalks and leaves join as they do in print. The printed lines between petals, stalks and leaves are kept as paper cuts, and their wiggles are smoothed. The tips of the thinnest leaves stop a little short of the print.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, left page, fourth row, first column from the right: 折り杜若 (左頁、四段目、右から一列目「折り杜若」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 1 shapes, 6 steps.
+
+## Chasing iris lozenge · 追い掛け菱杜若 (`oikake-bishi-kakitsubata`)
+
+Two irises sit across a rounded lozenge. Leaf blades turn sharply down from the top corner and up from the bottom corner. The petals have pale teardrop marks.
+
+丸みのある菱に杜若を二輪置きます。葉は菱の上下の角から折り返し、花びらに白いしずく形を残します。
+
+Measured: Traced from frame 17, right page, row 3, column 4, at 1.6 scan pixels to a unit, about 186 units wide and 163 tall. The lozenge has broad bands at upper left and lower right and thin lines at the other two sides, as printed. The flowers and leaves join as they do in print. The printed lines between them are kept as paper cuts, and their wiggles are smoothed.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 17, right page, third row, fourth column from the right, おひかけびしかきつばた (右頁、三段目、右から四列目「おひかけびしかきつばた」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 1 shapes, 6 steps.
 
 ## Paper-mulberry leaf · 梶の葉 (`kaji-no-ha`)
 
@@ -3171,6 +3341,30 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 94 guides, 7 shapes, 172 steps.
 
+## Three chasing spatterdocks · 三つ追い河骨 (`mitsu-oi-kohone`)
+
+Three long spatterdock leaves chase one another counterclockwise round a small disc. From the disc each stalk runs out, bends round the tip of the leaf that follows and comes back into the cleft of its own leaf. A white midrib tapers to the tip, white veins cut each side into teeth, and two small curls sit at the foot.
+
+小さな丸のまわりを、細長い河骨の葉が三枚、反時計回りに追いかけます。茎は丸から外へ伸び、後ろの葉の先を回り込むように曲がって、自分の葉の付け根に入ります。葉には先へ細くなる白い中肋と、縁まで届く白い葉脈を入れ、付け根に小さな巻きを二つ置きます。
+
+Measured: Vectorised from the middle of the printed lines, 1.67 pixels of the full-size scan to the unit. The three leaves differ in the print. The outline drawn is two thirds the upper leaf, the clearest, and one third the mean of the three; it is turned by exact thirds, so the two lower leaves stand up to a few units off their printed places. The print cuts the leaf into teeth with a pair of lines each; here one white line parts each tooth from the next, and they are evenly spaced. The disc is 27.4 across and solid.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, right page, third row, third column from the right: 三ッおひこうほね (右頁、三段目、右から三列目「三ッおひこうほね」); public domain (保護期間満了); read 2026-12-22.
+
+2 guides, 7 shapes, 14 steps.
+
+## Three vine spatterdocks · 三つ蔓河骨 (`mitsu-tsuru-kohone`)
+
+A ring of vine sends off three stalks and three shoots. Each stalk leaves the ring on a long arc and ends at the foot of a spatterdock leaf; beside it a shoot leaves the ring on a tighter arc and curls in at its end. One leaf with its stalk and shoot is struck, then stepped round by thirds.
+
+蔓で輪を作り、そこから茎と若い蔓を三本ずつ内側へ出します。茎は長い弧を描いて輪を離れ、河骨の葉の付け根につながります。となりの若い蔓は小さめの弧を描き、先をくるりと巻きます。葉と茎と若い蔓を一組作図し、三分の一ずつ回します。
+
+Measured: Read on the middle of the printed lines, 1.57 pixels of the full-size scan to the unit. The ring, the stalks and the shoots are 4.4 wide, the printed vine's own width. The leaf is the package's spatterdock leaf (三つ河骨, frame 33, right page, first row, third column) at 0.84 of its size: as wide as the printed leaves and a little shorter, and even, where the print's three leaves differ and their veins are drawn as teeth. The printed leaves touch the ring; here they stand just clear of it. In the print the three stalks leave the ring up to about 7 degrees off exact thirds; here they are exact.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, right page, second row, third column from the right: 三ッつるこうほね (右頁、二段目、右から三列目「三ッつるこうほね」); public domain (保護期間満了); read 2026-12-22.
+
+95 guides, 16 shapes, 182 steps.
+
 ## Vine spatterdock · 蔓河骨 (`tsuru-kohone`)
 
 Three ribbed leaves stand a third of a turn apart around a round heart, one pointing up. Between the upper leaf and each lower leaf a vine runs out and forks into two curls that turn back toward the leaves. A stalk runs straight down between the lower leaves and ends in two curls that turn up and inward.
@@ -3182,6 +3376,18 @@ Measured: In a crop whose corner is at (3075, 895) of the full-size frame, the r
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, right page, third row, second column from the right: つるこうほね (右頁、三段目、右から二列目「つるこうほね」); public domain (保護期間満了); read 2026-12-21.
 
 128 guides, 30 shapes, 243 steps.
+
+## Flowering spatterdock branch · 枝河骨 (`eda-kohone`)
+
+A branch leans up to the left from two cut stalks at the lower right. It carries six five-petalled flowers seen from the side, an open leaf at the right with a broad white midrib, a folded leaf at the left with its tip down, and near the foot a bud beside a curled tendril. A white line crosses each flower, and another parts a flower from the one behind it.
+
+右下の二本の茎から、枝が左上へ伸びます。横から見た五弁の花を六つ付け、右には、太い白い中肋が入った葉を開き、左には二つに折れた葉を先を下にして下げます。下のほうには、つぼみと、くるりと巻いた蔓を並べます。花には白い線を一本ずつ入れ、重なる花の間も白い線で分けます。
+
+Measured: Vectorised from the middle of the printed lines, 1.73 pixels of the full-size scan to the unit. The smallest circle round the branch is the layout circle. The six flowers are one flower, the mean of the four that are printed whole and of its own mirror image, put in the six printed places at their own turns and at 98 percent of their own sizes; the second and third are moved by up to about 3 units to leave room for white. The upper flower's stalk is printed close against the second flower and passes clear to the right of it here, about 6 units away at most. The branch is one piece, as it is printed: the stem runs on from the lower right petal of the fifth flower, the sixth flower's lower left petal rests on it, and it is set about 2 units lower there; the fourth flower's left petal joins the branch where the stalks part. The open leaf's stalk passes between the third flower and the leaf down to the top of the fourth flower, up to about 12 units right of the print, where it comes down on that flower's left shoulder. The two leaves and the bud keep the printed outline; their toothed veins are one white line a tooth. The white lines are 2 wide and the stalks 3.4.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, right page, first row, second column from the right: 枝こうほね (右頁、一段目、右から二列目「枝こうほね」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 31 shapes, 24 steps.
 
 ## One spatterdock · 一つ河骨 (`hitotsu-kohone`)
 
@@ -3230,6 +3436,18 @@ Measured: Vectorised from the cell. The page prints the leaf leaning 5.6 degrees
 Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, right page, second row, fourth column from the right: 丸ニ一ッこうほね (右頁、二段目、右から四列目「丸ニ一ッこうほね」); public domain (保護期間満了); read 2026-12-21.
 
 2 guides, 2 shapes, 10 steps.
+
+## Embracing spatterdocks · 抱き河骨 (`daki-kohone`)
+
+Inside a thread ring, two folded spatterdock leaves curve up on either side of a straight stem that rises from the ring to an open five-petalled flower. White veins part each leaf along its toothed midrib, and its foot rolls into a small curl. A shallow cup shows under the flower on both sides of the stem. The left side is the mirror of the right.
+
+糸輪の下から茎をまっすぐ立て、先に五弁の花を正面から付けます。茎の左右に、二つに折れた河骨の葉を一枚ずつ、上へ反らせて向かい合わせます。葉の中はぎざぎざの中肋と葉脈を白く抜き、付け根を小さく巻きます。花の下には、茎の左右に浅いがくをのぞかせます。左側は右側の鏡写しです。
+
+Measured: Vectorised from the middle of the printed lines, 1.69 pixels of the full-size scan to the unit. The leaf is the cell's right-hand one, the clearer of the two, smoothed; the left one is its mirror, where the print's left leaf is a little different and has its own veins. The flower and the cup under it are the mean of their two halves. The flower's lower right lobe is printed wider than the left one, so the mean stands about 6 units inside it. The stem is a straight bar 8.4 wide and the ring is the package's thread ring; the print's ring is not quite round. The printed lines inside the leaves and the flower are white lines 2 wide.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, right page, fourth row, second column from the right: だきこうほね (右頁、四段目、右から二列目「だきこうほね」); public domain (保護期間満了); read 2026-12-22.
+
+6 guides, 23 shapes, 24 steps.
 
 ## Two vine spatterdocks · 二つ蔓河骨 (`futatsu-tsuru-kohone`)
 
@@ -3745,6 +3963,18 @@ Measured: Read from the cell, in print pixels about the centre of the cane ring;
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 38, right page, second row, third column from the right: 吉田さゝ (右頁、二段目、右から三列目「吉田さゝ」); public domain (保護期間満了); read 2026-12-22.
 
 127 guides, 17 shapes, 216 steps.
+
+## Cut bamboo and bamboo grass · 切竹笹 (`kiri-take-zasa`)
+
+A thick bamboo cane stands upright, cut at the top and widening to its foot, with a joint half way down and another near the foot. Five leaves spread from a twig above the upper joint and five more from one above the lower joint, each leaf with a white midrib. Small bare twigs stick out on both sides; where a twig or a sheath lies on the cane it is a white line. Below the lower joint the foot shows the arcs of cut roots and a row of small root dots.
+
+太い竹を一本まっすぐ立てます。上は切り口で、根もとへ行くほど広がり、節は中ほどと根もと近くの二か所です。上の節の上に出た小枝から葉を五枚、下の節の上に出た小枝からも五枚広げ、どの葉も中肋を白く抜きます。左右には葉のない小枝が出ます。竹に重なる小枝や皮は白い線で表します。下の節より下の根もとには、切った根の弧と、小さな点の列を白く抜きます。
+
+Measured: Vectorised from the middle of the printed lines, 1.72 pixels of the full-size scan to the unit, and smoothed. The cut top is one even arc and the two sides of the cane are straight above the lower leaves; the print's waver a little. The printed twigs are single strokes: outside the cane they are ink 2.7 wide, on it white lines 2 wide. Each midrib stops short of its tip. The root dots are nine even rounds where the print has some twelve uneven specks, and a stray nick in the cane's left side is left out. The printed right side of the foot is broken into dots and is closed here.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, left page, second row, third column from the right: 切竹さゝ (左頁、二段目、右から三列目「切竹さゝ」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 31 shapes, 66 steps.
 
 ## Embracing palms · 抱き棕櫚 (`daki-shuro`)
 
@@ -4938,6 +5168,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 17 guides, 7 shapes, 30 steps.
 
+## Three gathered pear blossoms · 三つ寄せ梨の花 (`mitsu-yose-nashi-no-hana`)
+
+Three blossoms turn around the centre. Each has four rounded lobes behind four marked petals and a round heart. The two long petals run across the flower, and the two short petals point along its radius.
+
+花を三つ、中心のまわりに回して置きます。どの花も、丸い中心と筋のある四枚の花びらの後ろに、丸い裂片を四枚置きます。長い花びら二枚は花を横切り、短い二枚は半径に沿わせます。
+
+Note: Scaled from frame 24 about (3260, 751), at 100/167 units per frame pixel. The flower hearts sit 54 units out at exact thirds. The top blossom supplies the averaged pairs of long petals (70 units), short petals (38 units) and rear lobes. The white separations and rays use the package’s 1.6-unit hairline. (24コマの中心座標 (3260, 751) を基準に、1ピクセルを100/167単位として測りました。花の中心は、半径54の円の上に等しい間隔で置きました。上の花をもとに、長い花びら（70単位）と短い花びら（38単位）はそれぞれ二枚の平均を取り、奥の裂片も平均して描きました。花びらの間と筋の白は、このパッケージの細線の幅1.6単位です。)
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, second row, second column from the right: 三ッよせ梨の花 (右頁、二段目、右から二列目「三ッよせ梨の花」); public domain (保護期間満了); read 2026-12-22.
+
+33 guides, 18 shapes, 72 steps.
+
 ## Pear cross-section in a circle · 丸に梨の切り口 (`maru-ni-nashi-no-kiriguchi`)
 
 The eight-lobed cut pear and its round centre sit inside a ring.
@@ -5027,6 +5269,18 @@ Measured: Frame 24, in units where the ring's outer edge is 96 (about 158 pixels
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, first row, third column from the right: なでしこ丸 (右頁、一段目、右から三列目「なでしこ丸」); public domain (保護期間満了); read 2026-11-29.
 
 203 guides, 37 shapes, 294 steps.
+
+## Three-part pink · 三つ割り撫子 (`mitsuwari-nadeshiko`)
+
+Three pinks meet along stepped, toothed seams. Their half-round hearts face out, and narrow veins fan inward from each heart.
+
+撫子三輪を段のあるぎざぎざの境で合わせます。半円形の花芯を外に向け、細い筋を花芯から内側へ広げます。
+
+Measured: Frame 24, right page, row 4, column 2. The earlier measured section is regularised to a 96-unit radius and three 120-degree sectors. The cell shows a broad petal between two narrow side petals and a half-round heart about 30 units wide. The steps in the petal margins and their joins follow this cell.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, fourth row, second column from the right, 三ッワリなでしこ (右頁、四段目、右から二列目「三ッワリなでしこ」); public domain (保護期間満了); read 2026-12-22.
+
+62 guides, 6 shapes, 110 steps.
 
 ## Pink in a circle · 丸に撫子 (`maru-ni-nadeshiko`)
 
@@ -5270,6 +5524,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 128 guides, 7 shapes, 189 steps.
 
+## Split holly leaves in a circle · 丸に割り柊 (`maru-ni-wari-hiiragi`)
+
+Two holly leaves stand inside a ring with their toothed edges to it, meet at one point at the top with their stalks, and leave a pointed opening between them. Each leaf hangs on one side of a long bowed stalk, which is black and parted from the leaf by a white line. The outer edge of the leaf is cut into six points by five deep rounded bays, and six white veins, five of them forked, run into it from the stalk. The two stalks cross at the foot, the right-hand one on top, and end just inside the ring. The left leaf is the mirror of the right.
+
+輪の中に、柊の葉を二枚、ぎざぎざの縁を輪に向けて立てます。葉先と軸の先は上で一点に集まり、二枚の間は両端のとがった形にあきます。葉は、弓なりの長い軸の外側に片側だけ付き、軸と葉の間は白い線で分けます。葉の外側の縁は、丸く深い切れこみ五つで六つのとげに分かれます。軸から葉へ白い葉脈を六本出し、そのうち五本は途中で二つに分かれます。二本の軸は下で交わり、右の軸が上を通って、輪のすぐ内側で終わります。左の葉は右の葉の鏡写しです。
+
+Measured: Vectorised from the middle of the printed lines, 1.62 pixels of the full-size scan to the unit. The leaf is the cell's right-hand one, the clearer of the two, smoothed; its ends are brought on to the axis, which the print crosses about 3 units to the right at the top and at the foot, and the left leaf is its mirror. The print's left leaf has its bays and veins up to about 9 units higher or lower. The ring is the package's, 16.8 wide with a white of 3.5 inside it, where the cell draws a thinner one of about 11.3 with the leaves run into it; the leaves are drawn at 0.913 of their printed size to stand inside it. White lines are 2 wide.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, right page, third row, first column from the right: 丸ニわりひいらぎ (右頁、三段目、右から一列目「丸ニわりひいらぎ」); public domain (保護期間満了); read 2026-12-22.
+
+2 guides, 6 shapes, 18 steps.
+
 ## Three holly leaves with swords · 三つ剣柊 (`mitsu-ken-hiiragi`)
 
 Three holly leaves stand on the white ring about a disc, a third of a turn apart, and a sword points out between each two. Six lines ruled through the centre part the leaves from the swords, each a white line. A leaf's edge, from its tip down, is the tip's round back, then three spines, each a small round bay, a hook along a large circle that climbs from the bay to the point, and a round back from the point down to the next bay. The last back runs into the line beside the sword, and that spine lies over the sword with a white line about it. The midrib is a white line up the leaf's axis, and three white veins leave it on each side, ruled through grid points, each as long as a circle about its start, with a fork ruled from each to a circle about where it leaves. A sword is the space between two of the lines through the centre, and its point is ruled from a circle of 97 on each line to a circle of 112 on its axis. The upright leaf is built first, its right half then its mirror, then the other two where they stand, clockwise; then the swords, clockwise from the upper right; then the disc.
@@ -5367,6 +5633,18 @@ Measured: The book's cell, in its pixels from the middle of the pair: the band o
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, right page, third row, third column from the right: むすびひようたん (右頁、三段目、右から三列目「むすびひようたん」); public domain (保護期間満了); read 2026-11-28.
 
 13 guides, 2 shapes, 30 steps.
+
+## Gourd in a branch circle · 枝丸の瓢 (`eda-maru-no-hisago`)
+
+A trailing branch makes a circle around two bottle gourds, five veined leaves and a three-lobed flower. The hanging gourd and the sloping gourd share the same waisted profile.
+
+枝が円を描き、その中に瓢を二つ、葉脈のある葉を五枚、三つに分かれた花を一つ置きます。垂れた瓢と斜めの瓢は、同じくびれのある形です。
+
+Note: Vectorised from frame 44 about (2260, 1052), at 100/171 units per frame pixel. The two gourds share the cell’s waisted profile, with the lower one tilted and slightly larger. The circular branch follows the outside of the cell, widening at the bottom left. Leaves keep their individual outlines, with veins and crossings parted by about 2 units of paper. (44コマの中心座標 (2260, 1052) を基準に、1ピクセルを100/171単位として写し取りました。二つの瓢は図のとおり同じくびれの形で、下の瓢は斜めで、少し大きくなっています。円をなす枝は図の外周に沿い、左下で太くなります。葉は一枚ずつの輪郭を残し、葉脈と重なる所を約2単位の白で分けました。)
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 44, right page, third row, fourth column from the right: 枝丸の瓢 (右頁、三段目、右から四列目「枝丸の瓢」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 1 shapes, 6 steps.
 
 ## Hanging wisteria · 下がり藤 (`sagari-fuji`)
 
@@ -5963,6 +6241,20 @@ Measured: The labelled cell gives the five sectors, the relative width of the cr
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 30, left page, second row, third column from the right: 中ワ五ッまつ (左頁、二段目、右から三列目「中ワ五ッまつ」); public domain (保護期間満了); read 2026-11-27.
 
 92 guides, 17 shapes, 127 steps.
+
+## Tiered pine in a bamboo ring · 竹輪に三階松 (`takewa-ni-sangai-matsu`)
+
+Six equal lengths of bamboo are set end to end in a ring. At one end of each a pair of small rounded sheaths is outlined in white and two white streaks run on from them. Inside stands a pine with two crowns, one above the other, each with five rounded lobes and white needles that branch from a curved white line. The trunk shows between the crowns, with a split branch end on each side, and below them, where it widens to the foot; the bark is marked with short white curves. The left half of the pine is the mirror of the right.
+
+同じ長さの竹を六本、端と端を寄せて輪に並べます。どの竹も、片方の端に小さな丸い皮を二つ白い線で描き、そこから白い筋を二本伸ばします。輪の中には松を立てます。松の葉のかたまりは上下に二段で、どちらも縁に丸いふくらみが五つあり、弓なりの白い線から白い松葉を枝分かれさせます。幹は二段の間と下に見えます。二段の間では左右に先の割れた枝先が出て、下では根もとへ広がります。幹の皮は短い白い曲線で表します。松の左右は鏡写しです。
+
+Note: The label says three tiers (三がい), but the cell draws two crowns; the name keeps the label's word. (紋帳の名前は「三がい」（三階）ですが、図の松は二段です。名前は紋帳のとおりにしました。)
+
+Measured: The pine is vectorised from the middle of the printed lines, 1.67 pixels of the full-size scan to the unit: its outlines are the mean of their two halves, its needles and bark marks the left half's, evened. It is drawn at 0.97 of its printed size so that it stands clear of the ring, which the print lets it touch. The ring is struck: its outer edge 96 and its inner 69.9 from the centre, as the cell's mean, in six exact sixths. In the print each length bulges a little between its joints and the six joints all differ; the sheaths and streaks here are the plainest reading of them, the same at each. The label says three tiers; the cell draws two crowns.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 31, right page, first row, first column from the right: 竹わニ三がい松 (右頁、一段目、右から一列目「竹わニ三がい松」); public domain (保護期間満了); read 2026-12-22.
+
+2 guides, 25 shapes, 32 steps.
 
 ## Embracing myoga · 抱き茗荷 (`daki-myoga`)
 
@@ -6782,6 +7074,18 @@ Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest boo
 
 1 guides, 1 shapes, 6 steps.
 
+## Facing lobsters · 向かい海老 (`mukai-ebi`)
+
+Lay two opposite lobsters by turning the same ribbed body a half turn. Run one feeler from each head along the outside and bend the other back through the open middle.
+
+節のある同じ形の胴を半回転させて、二尾の海老を向かい合わせます。それぞれの頭から一本の触角を外へ回し、もう一本を開いた中央へ折り返します。
+
+Measured: Two lobsters form a circle, one head at lower left and the other at upper right. Each has three arched shell plates, a two-lobed tail, three bent visible legs, and feelers that follow the outside and bend back through the middle. The paired bodies differ a little in the print. The rebuilt left unit is used at both places, with exactly 180 degrees between them, and the marks on their plates are spaced evenly.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 43, right page, fourth row, first column from the right: むかひゑび (右頁、四段目、右から一列目「むかひゑび」); public domain (保護期間満了); read 2026-12-22.
+
+2 guides, 2 shapes, 10 steps.
+
 ## Three clams · 三つ蛤 (`mitsu-hamaguri`)
 
 Three open clams turn about the centre. Compass arcs define both valves and their growth lines.
@@ -6927,6 +7231,18 @@ Measured: The rounded mantle curves around the opening above the turtle and join
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, left page, first row, first column from the right: 變りかめの丸 (左頁、一段目、右から一列目「變りかめの丸」); public domain (保護期間満了); read 2026-11-27.
 
 363 guides, 6 shapes, 592 steps.
+
+## Hōrai turtle · 蓬莱亀 (`horai-kame`)
+
+Lay two sweeps of hair down to a single point. Set the turtle across them, with its head to the upper left and three exposed clawed feet. Fill the shell and leave white seams along the plates and inside its broad rim.
+
+二筋の蓑毛を流して、先を一つにまとめます。その上に亀を斜めに置き、頭を左上に向け、爪のある足を三本のぞかせます。甲羅を塗り、甲羅の模様の境目と、幅の広い縁の内側を白く残します。
+
+Measured: The turtle lies on the rising diagonal of the cell, with its muzzle at upper left and the point of the swept mantle at lower right. The shell occupies about three fifths of the span. The same cell supplies the three exposed feet, staggered plates and two sets of mantle fibres. The broken hatching on the neck is filled solid and the irregular cuts are smoothed to a common paper width.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, left page, second row, second column from the right: ほうらいかめ (左頁、二段目、右から二列目「ほうらいかめ」); public domain (保護期間満了); read 2026-12-22.
+
+2 guides, 2 shapes, 10 steps.
 
 ## Two chasing turtles · 追い掛け二つ亀 (`oikake-futatsu-kame`)
 
@@ -7182,6 +7498,7 @@ Measured: Measured from 違鷹 in frame 21 of the 1892 crest book (right page, f
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, fourth row, first column from the right: 違鷹 (右頁、四段目、右から一列目「違鷹」); public domain (保護期間満了); read 2026-12-06.
 
+- Family use / 使用の記録 — Asano — Japanese Wikipedia, Asano clan, records crossed hawk feathers / 浅野 — 日本語版ウィキペディア「浅野氏」に違い鷹の羽の記載があります。 ([Source / 出典](https://ja.wikipedia.org/wiki/%E6%B5%85%E9%87%8E%E6%B0%8F))
 - Family use / 使用の記録 — Ota (Fujiwara, Hidesato line) · Ono (Taira, Yoshifumi line, Chichibu branch) · Kobayashi (Fujiwara branch) · Goto (Fujiwara, Toshihito line) · Noguchi (Fujiwara, Yoshikado line) — Numata, Japanese Heraldry, frame 453 / 太田（藤原氏秀郷流）、小野（平氏良文流秩父支流）、小林（藤原氏支流）、後藤（藤原氏利仁流）、野口（藤原氏良門流） — 沼田頼輔『日本紋章学』453コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/453))
 - Family use / 使用の記録 — Nishimura (Fujiwara branch) · Yamaguchi (Tatara clan) · Yamamoto (Fujiwara branch) — Numata, Japanese Heraldry, frame 454 / 西村（藤原氏支流）、山口（多多良氏）、山本（藤原氏支流） — 沼田頼輔『日本紋章学』454コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/454))
 - Family use / 使用の記録 — Nagai (Taira) · Hayakawa (Genji, branch unrecorded) · Tomita — Japanese Heraldry (1926), frame 453 / 永井（平氏）、早川（源氏・支流不明）、富田 — 『日本紋章学』（1926年）453コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/453))
@@ -7214,6 +7531,8 @@ Note: Two feathers cross inside the ring. Curled marks fill the panels between t
 Measured: Frame 21 gives the separately measured tips and bases, the shaft and bar positions, the curl diameters and the narrow rim. Coordinates are read about the crossing at (167, 159) in the cell crop and scaled at 0.595 units per pixel.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, third row, first column from the right, げいしう鷹 (likely) (右頁、三段目、右から一列目、げいしう鷹（と思われる）); public domain (保護期間満了); read 2026-12-09.
+
+- Family use / 使用の記録 — Asano of Hiroshima — Japanese Wikipedia, Asano clan, names the Geishu hawk feathers for the main house / 広島の浅野家 — 日本語版ウィキペディア「浅野氏」に本家の紋として芸州鷹の羽が載っています。 ([Source / 出典](https://ja.wikipedia.org/wiki/%E6%B5%85%E9%87%8E%E6%B0%8F))
 
 327 guides, 3 shapes, 477 steps.
 
@@ -7251,6 +7570,8 @@ Measured: Measured from 丸にちがひ鷹 in frame 21 of the 1892 crest book (r
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, first row, first column from the right: 丸にちがひ鷹 (右頁、一段目、右から一列目「丸にちがひ鷹」); public domain (保護期間満了); read 2026-12-06.
 
+- Family use / 使用の記録 — Asano — Harimaya shows crossed hawk feathers in a ring for the Asano clan / 浅野 — 播磨屋「浅野氏」に丸に違い鷹の羽が載っています。 ([Source / 出典](http://www2.harimaya.com/sengoku/html/asano_k.html))
+- Family use / 使用の記録 — Asano — Japanese Wikipedia, Hawk-feather crests, records the ringed form for the Ako house / 浅野 — 日本語版ウィキペディア「鷹の羽」に赤穂浅野家の紋として丸に違い鷹の羽が載っています。 ([Source / 出典](https://ja.wikipedia.org/wiki/%E9%B7%B9%E3%81%AE%E7%BE%BD))
 - Family use / 使用の記録 — Kikuchi — Japanese Wikipedia, Kikuchi clan: crest 並び鷹の羽, and in Mutsu 丸に並び鷹の羽 and 丸に違い鷹の羽 / 菊池 — 日本語版ウィキペディア「菊池氏」。家紋は並び鷹の羽。陸奥では丸に並び鷹の羽・丸に違い鷹の羽 ([Source / 出典](https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%B1%A0%E6%B0%8F))
 
 79 guides, 3 shapes, 119 steps.
@@ -7782,6 +8103,20 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 81 guides, 10 shapes, 133 steps.
 
+## Parent and child doves · 親子鳩 (`oyako-bato`)
+
+Two doves face each other below a twelve-petalled chrysanthemum. One book contour gives both birds, with white cuts for the scalloped wing feathers and three long tail feathers.
+
+十二弁の菊の下に二羽の鳩が向かい合います。二羽とも紋帳の左の鳩の輪郭を使い、右の鳩は鏡写しにします。翼の丸い羽と三枚の長い尾羽は、白いすき間で分けます。
+
+Note: The printed right dove is narrower and slightly lower. The mirrored birds use the left outline and are brought inward by five units on either side. (紋帳の右の鳩はやや細く、少し低くなっています。左の輪郭を鏡写しにし、両方とも内側に五単位ずつ寄せました。)
+
+Measured: The left dove was vectorised from a 304-pixel crop of the cell and mirrored about the flower’s axis. The crop is offset about 18 pixels left of that axis. The flower has twelve equal 30-degree petals, a radius of 49 units and a centre 41 units above the middle of the crest. The pair in the print differ in height and tail reach; the mirrored pair is moved 5 units inward on each side to average their span.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, right page, row 2, column 4 from the right: おやこ鳩 (右頁、二段目、右から四列目「おやこ鳩」); public domain (保護期間満了); read 2026-12-22.
+
+20 guides, 15 shapes, 45 steps.
+
 ## Dove on a staff in a ring · 丸に杖鳩 (`maru-ni-tsue-bato`)
 
 A dove sits on the top of a straight staff that stands on the inside of the standard ring, on the upright line through its centre. The dove looks left: a square head with a white eye, a small beak at the foot of its face, a full breast and a belly that rises to the right. Its wing is spread to the right over its body, with a white line round it; four white lines part its five feathers and run out through their ends. The dove lies over the top of the staff with a white line between them.
@@ -7795,6 +8130,20 @@ Measured: Read from the cell in its pixels, from the middle of its lines. The ri
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, right page, third row, third column from the right: 丸ニつえ鳩 (右頁、三段目、右から三列目「丸ニつえ鳩」); public domain (保護期間満了); read 2026-12-21.
 
 44 guides, 4 shapes, 86 steps.
+
+## Inari dove · 稲荷鳩 (`inari-bato`)
+
+A left-facing dove with a round head, a ringed eye and a full breast. The folded wing carries two rows of short scallops above longer curled marks. The three tail feathers spread below it. The feet repeat one three-toed outline.
+
+丸い頭に輪の形の目を置き、胸をふくらませた左向きの鳩です。たたんだ翼には短い弧を二段に並べ、その下に長く曲がる筋を入れます。翼の下から三枚の尾羽を広げ、足には、指が三本ある同じ形を二つ使います。
+
+Note: The print’s feet differ slightly. Both use one three-toed outline here. (紋帳では二本の足の形が少しちがいますが、ここでは両方に同じ三本指の形を使いました。)
+
+Measured: The dove is drawn from the centres of the printed lines in a 320-pixel crop of the cell, centred between the bill and the farthest tail feather. The 200-unit page takes 0.625 units per scan pixel, putting the diagonal inside the layout circle. The coordinates in the drawing were read from that crop enlarged about 2.57 times, so they are placed at 0.243 units each. The eye is rounded and the two feet use one outline, shifted down and towards the tail for the nearer foot. The printed feather divisions and overlap lines are 2-unit paper cuts.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 8, right page, first row, fourth column from the right: いなりはと (右頁、一段目、右から四列目「いなりはと」); public domain (保護期間満了); read 2026-12-22.
+
+119 guides, 2 shapes, 196 steps.
 
 ## Two bulbuls · 二羽鵯 (`niwa-hiyodori`)
 
@@ -8100,6 +8449,58 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 31 guides, 1 shapes, 43 steps.
 
+## Comma-shaped cloud · 巴雲 (`tomoe-gumo`)
+
+One broad cloud with a scalloped edge winds inward to a single curl, and narrow streaks follow the turn.
+
+縁が波打つ大きな雲が、内側へ巻き込んで一つの渦になります。その巻きに沿って細いすじが流れます。
+
+Note: Every line comes from ともゑくも. The cloud is one turning shape, not a repeat, so it keeps the cell's uneven shoulders and streaks; only the wobble of the cut lines is smoothed. The long line that parts the foot of the cloud from the outer bank runs on, unbroken, to the tip of the curl. The printed lines are white lines 2.4 units wide on their centres. The outline is open in the print at the right, where the upper bank ends, and at the lower left, where the outer bank meets the foot; both are closed along the curve. Loose specks and a few short burrs on the lines are left out. (線はすべて「ともゑくも」の図から取りました。くり返しではなく一つの巻いた形なので、不ぞろいなふくらみとすじは図のまま残し、彫りの細かなふるえだけをなめらかにしました。雲の足元と外側を分ける長い線は、途切れずに渦の先まで続きます。図の線の中心に幅2.4単位の白い線を入れました。輪郭は、図では上の雲が終わる右側と、外側の雲が足元に出会う左下で開いています。どちらも曲線の流れに沿って閉じました。離れた点と、線から出た短いひげは除きました。)
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, right page, fourth row, fourth column from the right: ともゑくも (右頁、四段目、右から四列目「ともゑくも」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 4 shapes, 12 steps.
+
+## Three overlapping clouds · 三つ重ね掛け雲 (`mitsu-kasane-kake-gumo`)
+
+Three cloud banks overlap around a small open centre. Each has one curled end and two following streaks.
+
+雲三つを、小さな白い中心のまわりに重ねます。それぞれに巻き一つと、それに沿うすじ二本を入れます。
+
+Note: Each cloud laps over the next one round the circle in 三ッかさねかけ雲. The cell's three clouds are the same shape with small differences, so the outline, the curl and the two streaks are the mean of the three, turned by exact thirds. The leading edge of each cloud runs on into its curl as one line, as printed. The printed lines are white lines 2.4 units wide on their centres. The small three-sided space in the middle is left open. The streaks stop short of the neighbouring cloud, where two of the six touch it in the print. (「三ッかさねかけ雲」の図では、三つの雲が順にとなりの雲の上に重なります。三つは同じ形で少しずつちがうだけなので、輪郭、巻き、二本のすじは三つの平均を取り、正確に三分の一回転ずつ置きました。雲の前の縁は、図のとおり一本の線のまま巻きにつながります。図の線の中心に幅2.4単位の白い線を入れました。真ん中の小さな三角のすき間は白く残しました。すじは、図では六本のうち二本がとなりの雲に触れていますが、どれも手前で止めました。)
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, left page, first row, first column from the right: 三ッかさねかけ雲 (左頁、一段目、右から一列目「三ッかさねかけ雲」); public domain (保護期間満了); read 2026-12-22.
+
+4 guides, 3 shapes, 13 steps.
+
+## Layered clouds · 八重雲 (`yae-gumo`)
+
+Five scalloped cloud banks lap one over the next round the circle, with a scrolling rosette of smaller cloud on top of them in the middle.
+
+波打つ縁の雲五つが、順にとなりへ重なりながら円く並びます。その真ん中の上に、渦を巻く小さな雲を重ねます。
+
+Note: The five banks of 八重くも are the same part drawn five times by hand, each with four scallops, a lip along its edge, a small fold and three streaks. The rosette is not a repeat and stands as the cell has it, a little left of the middle, with its scrolled heart and the smaller fold under its foot. (「八重くも」の五つの雲は、同じ形を手で五回描いたものです。どれも四つのふくらみ、縁に沿った細い帯、小さな折り返し、三本のすじを持ちます。中央の渦はくり返しではないので、図のとおり中心より少し左に置き、巻いた芯と下の小さな折り返しも残しました。)
+
+Measured: The bank's edge and lip are the mean of the cell's five, turned by exact fifths and lapped as printed, each over the next one anticlockwise. The fold and streaks are those of the upper bank, set at the middle of the bank as in the others. The printed lines are white lines 2.4 units wide on their centres. Several small breaks in the rosette's lines are closed, among them the one in the short line at the right of its heart, which runs on to the long line below it as printed and stands about 1 unit further in from the line outside it.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, right page, fourth row, third column from the right: 八重くも (右頁、四段目、右から三列目「八重くも」); public domain (保護期間満了); read 2026-12-22.
+
+6 guides, 16 shapes, 41 steps.
+
+## Gohei wand in clouds · 御幣雲 (`gohei-gumo`)
+
+A gohei wand with two folded paper streamers leans out of a curl of cloud, inside a round bank of clouds with scrolls and streaks.
+
+渦とすじのある雲の輪の中で、二本の紙垂を付けた御幣が、巻いた雲から斜めに立ち上がります。
+
+Note: Every part comes from 御幣くも. The staff stands in a ring of cloud, drawn as a true circle. (どの部分も「御幣くも」の図から取りました。串の根元は雲の輪の中に立ち、この輪は真円にしました。)
+
+Measured: The wand leans about 26 degrees to the right, as measured. Its staff, its five-sided head and the folds of its paper are ruled with straight edges: four folds hang on the left and four on the right, and the two sides differ as they do in the cell. The cloud is not a repeat and keeps the cell's uneven scrolls and streaks, with the wobble of the cut lines smoothed. The printed lines are white lines 2.4 units wide on their centres. The outline is closed at the right and at the lower left, where the print leaves it open. Four hairline ticks that cross the narrow bands, and loose specks, are left out.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 27, right page, third row, fourth column from the right: 御幣くも (右頁、三段目、右から四列目「御幣くも」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 12 shapes, 10 steps.
+
 ## Nine luminaries · 九曜 (`kuyo`)
 
 A large disc with eight smaller discs round it, each a little clear of its neighbours and of the large one.
@@ -8268,6 +8669,18 @@ Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest boo
 
 119 guides, 3 shapes, 201 steps.
 
+## Dancing waves · 踊り波 (`odori-nami`)
+
+A group of slender curling waves rises above five running banks of water in a thin ring.
+
+細い輪の中で、五段の波筋の上に巻き上がる細い波を並べます。
+
+Note: The label おどりなみ was read on the strip at the right of the cell. The waves retain the cell’s uneven heights and directions. Open water between the curling bands is paper. The ring is circularized at the measured 9.4-unit width on radius 96. The lowest bands end about 2.3 units short of the ring, where the cell draws them up to its inner edge. (図の右に書かれた名前で「おどりなみ」と確認しました。波の高さと向きの違いは図のままです。波頭の帯の間は白地です。輪は半径96単位、図で測った幅9.4単位の真円にしました。下の波筋は図では輪の内側に届きますが、ここでは輪の手前に約2.3単位の白を残しました。)
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, left page, third row, first column from the right: おどりなみ (左頁、三段目、右から一列目「おどりなみ」); public domain (保護期間満了); read 2026-12-22.
+
+2 guides, 18 shapes, 42 steps.
+
 ## Wave tomoe · 波巴 (`nami-domoe`)
 
 Three broad waves chase each other round the rim. Strike each crown on its spoke and leave a paper channel on the inner tail circle. Three equal-width paper lines follow concentric arcs from tail to crown. Two tangent arcs ease each shoulder into a smaller circle holding three foam curls. Turn the whole wave by one third and two thirds of a circle.
@@ -8279,6 +8692,60 @@ Measured: In the 1892 cell the upper swell leads round about 2 degrees clockwise
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, left page, fourth row, first column from the right: 浪ともゑ (measured and drawn with compass and ruler) (左頁、四段目、右から一列目「浪ともゑ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
 
 44 guides, 12 shapes, 82 steps.
+
+## Standing waves in a medium ring · 中輪に立ち波 (`chuwa-ni-tachi-nami`)
+
+Inside the medium ring, four tiers of waves rise with their curled tips opening outward. The largest pair stands at the foot.
+
+中輪の中に、外向きに巻く波を四段立てます。いちばん大きな左右の波を足元に置きます。
+
+Note: The four tiers, the ribbon of water under each curl and the broad foot come from 中わ立なみ. The cell's left and right sides differ a little, so each line is a mean of the two, reflected exactly across the upright axis. (「中わ立なみ」の図から、四段の波、波頭の下に沿う細い水の帯、広い足元を取りました。図は左右が少しちがうので、どの線も左右の平均を取り、縦の軸で正確に反転しました。)
+
+Measured: The second and lowest banks lean to the right side, which is the clearer one in the print. The upper two banks move by up to 6 units from one side of the print, the rest by under 4. The printed lines inside the waves are white lines 2.4 units wide on their centres. The ring is the package's standard medium ring, 16.8 units wide, where the print's is about 10.8, and the waves are about 7 percent smaller than printed so that their farthest points stop at the white inside it. In the print the lowest left curl and the right side of the foot touch the ring.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, left page, fourth row, second column from the right: 中わ立なみ (左頁、四段目、右から二列目「中わ立なみ」); public domain (保護期間満了); read 2026-12-22.
+
+3 guides, 9 shapes, 25 steps.
+
+## Facing waves · 向かい波 (`mukai-nami`)
+
+Pairs of inward-curling waves face each other in four tiers. The lowest pair joins in a broad swell with white waterlines inside it.
+
+内向きに巻く波を左右から向かい合わせ、四段に重ねます。いちばん下の二つは広いうねりでつながり、その中に白い波の線を引きます。
+
+Note: The four tiers, the round curl of each wave, the foam under it and the foot are read from the cell むかひ浪. The left side is the clearer one and sets the right side to match; in the print the right-hand curls hang a little lower. (「むかひ浪」の図から、四段の波、丸く巻いた波頭、その下の泡の帯、足元を取りました。形のはっきりしている左側を基準にして、右側をそろえました。図では右の波頭が少し下がっています。)
+
+Measured: The middle of the foot is at about the mean of the print's two halves, placed by hand: the white waterlines and the lower edge cross the upright axis in one smooth rise, where the print's run down a little to the right. The heads of the curls are parts of true circles. The widest tier is about 189 units wide on the 200-unit field, and the printed lines are white lines 2.4 units wide on their centres. The space between the curls is open ground. The loose print dots are left out.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, right page, third row, fourth column from the right: むかひ浪 (右頁、三段目、右から四列目「むかひ浪」); public domain (保護期間満了); read 2026-12-22.
+
+2 guides, 8 shapes, 21 steps.
+
+## Chasing waves · 追い掛け波 (`oikake-nami`)
+
+Nine waves chase each other round an open centre. Each ends in a large round curl, lies over the wave behind it, and carries a scalloped band of foam on its inner side.
+
+九つの波が、白く開いた中心のまわりを追い掛け合います。どの波も先が大きく丸く巻き、後ろの波の上に重なります。内側には波形の泡の帯が付きます。
+
+Note: The wave is the one at the lower right of おひかけなみ, drawn once with its round head, its outer edge of three scallops and its band of foam, then turned by exact ninths, each over the one before it as printed. The print spaces its nine waves unevenly and draws their heads at different sizes. Here every head is part of a true circle about 20 units across; it is 12 percent smaller than the printed one and about 6 units nearer the centre, so that nine fit side by side. The printed lines are white lines 2.4 units wide on their centres. The centre and the bay inside each wave are open ground. (「おひかけなみ」の図の右下の波を取りました。丸い波頭、三つのふくらみがある外の縁、泡の帯を一度描き、正確に九分の一回転ずつ置いて、図のとおり順に重ねました。図の九つの波は、間隔も波頭の大きさもそろっていません。ここでは波頭をどれも直径約20単位の円の一部にしました。九つが並ぶように、図の波頭より12パーセント小さくし、中心へ約6単位寄せました。図の線の中心に幅2.4単位の白い線を入れました。中心と、それぞれの波の内側は白地です。)
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, left page, second row, first column from the right: おひかけなみ (左頁、二段目、右から一列目「おひかけなみ」); public domain (保護期間満了); read 2026-12-22.
+
+10 guides, 18 shapes, 31 steps.
+
+## Three-part waves · 三つ割り波 (`mitsuwari-nami`)
+
+Three equal groups of waves divide the circle, five waves to a group. A long bank curls in at the middle, a second large curl follows it, and three smaller waves close the group.
+
+同じ形の波の組三つで円を三つに割ります。一組は五つの波です。長い波が中心で巻き、大きな波頭がもう一つ続き、小さな波三つがその後ろに並びます。
+
+Note: The group is read from the lower half of 三ッワリなみ, five waves running clockwise from the small one at the right to the large curl at the lower left, and turned by exact thirds; the print's three groups differ by hand. (「三ッワリなみ」の図の下半分から一組を取りました。右の小さな波から左下の大きな波頭まで、右回りに並ぶ五つの波です。これを正確に三分の一回転ずつ置きました。図の三つの組は手描きで少しずつちがいます。)
+
+Measured: Each wave lies over the one before it, with its scalloped edge, its round head and, on all but the smallest, a band of foam inside. The round of each head is part of a true circle. The printed lines are white lines 2.4 units wide on their centres. The bays inside the curls and the gap between the three heads in the middle are open ground. The end of the largest of the three small waves is closed in a taper where the print meets the frame of the cell.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 23, left page, second row, second column from the right: 三ッワリなみ (左頁、二段目、右から二列目「三ッワリなみ」); public domain (保護期間満了); read 2026-12-22.
+
+4 guides, 27 shapes, 13 steps.
 
 ## Mount Fuji · 富士の山 (`fuji-no-yama`)
 
@@ -9815,6 +10282,18 @@ Measured: Frame 19, in the native crop. The bowl rises to about crop y = 55 and 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 19, left page, third row, second column from the right: ほしかぶと (左頁、三段目、右から二列目「ほしかぶと」); public domain (保護期間満了); read 2026-12-09.
 
 197 guides, 10 shapes, 318 steps.
+
+## Bird helmet · 鳥兜 (`torikabuto`)
+
+The bird helmet is a tall hat worn in court dance, not a warrior’s helmet. The frame 10 cell gives the crown shaped like a bird’s beak, the band across it, the scalloped flaps that spread behind and below, and the knotted cord. The contours are smoothed at their joins and the printed seams are reserved as paper.
+
+鳥兜は舞楽でかぶる物で、武士の兜ではありません。10コマの図から、鳥のくちばしのような頭の部分、横に渡る帯、後ろと下へ広がる波形の垂れ、結んだ紐を描きます。曲線のつなぎ目を整え、図の筋を白く抜きます。
+
+Measured: Traced from frame 10, left page, row 4, column 4, at 1.65 scan pixels to a unit. The outline keeps the uneven shape of the print. The band crosses the cell from the left edge up to the knot of the cord, and the printed seams are paper cuts of near-even width.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, left page, fourth row, fourth column from the right: 鳥かぶと (左頁、四段目、右から四列目「鳥かぶと」); public domain (保護期間満了); read 2026-12-22.
+
+2 guides, 4 shapes, 13 steps.
 
 ## Two opposed sickles · 二つ鎌 (`futatsu-kama`)
 
@@ -12739,7 +13218,7 @@ Compared: The book's cell was read on 2026-12-06 for comparison only. In its pix
 
 Compared with 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, left page, second row, second column counted from the right: 三ッうろこ (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) (左頁、二段目、右から二列目「三ッうろこ」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません）); public domain (保護期間満了); read 2026-12-06.
 
-- Family use / 使用の記録 — Fukushima (Seiwa Genji) · Okumura (Taira) · Uehara (Taira) · Koga (Ryū clan) — Japanese Heraldry (1926), frame 701 / 福島（清和源氏）、奥村（平氏）、上原（平氏）、古賀（劉氏） — 『日本紋章学』（1926年）701コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/701))
+- Family use / 使用の記録 — Okumura (Taira) · Uehara (Taira) · Koga (Ryū clan) — Japanese Heraldry (1926), frame 701 / 奥村（平氏）、上原（平氏）、古賀（劉氏） — 『日本紋章学』（1926年）701コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/701))
 
 8 guides, 3 shapes, 19 steps.
 
@@ -12812,6 +13291,8 @@ A wide triangle, 176 across and 77 high, with its base corners on the outer circ
 Measured: Measured from the book's cell, in its pixels, at the outer edge of the printed outline: the apex 140 above the base and the base corners 318 apart, so 0.44 high to wide; the lines that join the midpoints of the sides are printed at the middle of the sides, and the three corner triangles touch at those points. The base corners stand 174 from the middle of the triangle's height. The drawing takes the triangle 77 high and 176 across, centred, with its base corners on the outer circle of 96; the plain 三つ鱗 (`mitsu-uroko`) is the book's upright triangle.
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 25, left page, first row, second column counted from the right: 北条鱗, ほうでううろこ (measured, and drawn with compass and ruler) (左頁、一段目、右から二列目「北条鱗」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-29.
+
+- Family use / 使用の記録 — Hojo of Odawara — Japanese Wikipedia, Later Hojo clan, records the flattened scales / 小田原の後北条家 — 日本語版ウィキペディア「後北条氏」に横長の北条鱗が載っています。 ([Source / 出典](https://ja.wikipedia.org/wiki/%E5%BE%8C%E5%8C%97%E6%9D%A1%E6%B0%8F))
 
 7 guides, 3 shapes, 16 steps.
 
@@ -14203,6 +14684,8 @@ Measured: The Wikimedia Commons picture Japanese Crest soroi Futatu Hiki, read a
 
 Variant: No cell of its own in the 1892 crest book: the book's two bars are in a ring, 七ッワリ二ッ引 (frame 43, left page, fourth row, third column), and there are no two bars alone. It is a plain geometric construction of two level bars. Its proportions were measured from present-day pictures (NOTICE.md), not from the book. (1892年の紋帳に、この紋そのものの図はありません。紋帳の二つ引は輪に入った「七ッワリ二ッ引」（43コマ、左頁、四段目、右から三列目）だけで、二つ引だけの図はありません。横の棒を二本並べた簡単な作図です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。)
 
+- Family use / 使用の記録 — Hatakeyama — Harimaya lists two bars for the Hatakeyama clan / 畠山 — 播磨屋「畠山氏」に二つ引両が載っています。 ([Source / 出典](http://www2.harimaya.com/sengoku/html/hatake.html))
+- Family use / 使用の記録 — Hatakeyama — Japanese Wikipedia, Hatakeyama clan, records two bars / 畠山 — 日本語版ウィキペディア「畠山氏」に二つ引両が載っています。 ([Source / 出典](https://ja.wikipedia.org/wiki/%E7%95%A0%E5%B1%B1%E6%B0%8F))
 - Family use / 使用の記録 — Ichikawa (Uda Genji, Sasaki junior branch) — Numata, Japanese Heraldry, frame 671 / 市川（宇多源氏佐々木庶流） — 沼田頼輔『日本紋章学』671コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/671))
 - Family use / 使用の記録 — Hattori (Fujiwara) — Japanese Heraldry (1926), frame 672 / 服部（藤原氏） — 『日本紋章学』（1926年）672コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/672))
 - Family use / 使用の記録 — Matsuoka · Shinohara · Tomita · Matsuura (Saga Genji) · Takayama (Seiwa Genji, Ashikaga branch) · Sekiguchi (Seiwa Genji, Ashikaga branch) — Japanese Heraldry (1926), frame 671 / 松岡、篠原、富田、松浦（嵯峨源氏）、高山（清和源氏足利支流）、関口（清和源氏足利支流） — 『日本紋章学』（1926年）671コマ ([Source / 出典](https://dl.ndl.go.jp/pid/1879378/1/671))

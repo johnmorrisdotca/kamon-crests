@@ -11,4 +11,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `daki-hiiragi` name | 相抱的柊葉 | 抱き柊 (だきひいらぎ) | Embracing holly leaves |
 | `maru-ni-daki-hiiragi` name | 圓框內相抱的柊葉 | 丸に抱き柊 (まるにだきひいらぎ) | Embracing holly leaves in a circle |
 | `maru-ni-chigai-hiiragi` name | 圓框內交叉的柊葉 | 丸に違い柊 (まるにちがいひいらぎ) | Crossed holly leaves in a circle |
+| `maru-ni-wari-hiiragi` name | 圓框內對分的柊葉 | 丸に割り柊 (まるにわりひいらぎ) | Split holly leaves in a circle |
 | `mitsu-ken-hiiragi` name | 帶劍的三片柊葉 | 三つ剣柊 (みつけんひいらぎ) | Three holly leaves with swords |

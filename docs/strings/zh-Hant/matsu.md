@@ -27,3 +27,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ori-matsuba-bishi` name | 折疊的松針菱形 | 折り松葉菱 (おりまつばびし) | Folded pine-needle lozenge |
 | `hosowa-mitsu-matsu` name | 細圈內的三株松 | 細輪三つ松 (ほそわみつまつ) | Three pines in a fine ring |
 | `chuwa-itsutsu-matsu` name | 中圈內的五株松 | 中輪五つ松 (ちゅうわいつつまつ) | Five pines in a medium ring |
+| `takewa-ni-sangai-matsu` name | 竹環內的三層松 | 竹輪に三階松 (たけわにさんがいまつ) | Tiered pine in a bamboo ring |

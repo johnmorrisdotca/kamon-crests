@@ -9,5 +9,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `nadeshiko` name | 撫子 | 撫子 (なでしこ) | Pink |
 | `edo-nadeshiko` name | 江戶撫子 | 江戸撫子 (えどなでしこ) | Edo pink |
 | `nadeshiko-no-maru` name | 圓環中的撫子 | 撫子の丸 (なでしこのまる) | Pink in a ring |
+| `mitsuwari-nadeshiko` name | 三等分的撫子 | 三つ割り撫子 (みつわりなでしこ) | Three-part pink |
 | `maru-ni-nadeshiko` name | 圓框內的撫子 | 丸に撫子 (まるになでしこ) | Pink in a circle |
 | `maru-ni-edo-nadeshiko` name | 圓框內的江戶撫子 | 丸に江戸撫子 (まるにえどなでしこ) | Edo pink in a circle |

@@ -1,5 +1,7 @@
 // The shape of a crest's record in the manifest.
 
+import type { CrestId } from "./data/ids.data";
+
 /**
  * A name in both languages, with the Japanese's reading and its romaji.
  *
@@ -39,7 +41,8 @@ export interface MotifUse {
 }
 
 /**
- * A family, clan or house that bore the crest.
+ * A family, clan or house that bore the crest. `house` is the id of the `WarriorHouse` whose sourced link this entry is; an entry without
+ * it is a family name alone, even where a house has the same Japanese name.
  *
  * @example
  * ```ts
@@ -53,6 +56,35 @@ export interface FamilyUse {
   en: string;
   ja: string;
   reading?: string;
+  house?: string;
+}
+
+/**
+ * A warrior house, with a short description in English and Japanese and sources for each confirmed crest.
+ *
+ * @example
+ * ```ts
+ * import { WARRIOR_HOUSES, type WarriorHouse } from "@johnmorrisdotca/kamon-crests/manifest";
+ *
+ * const house: WarriorHouse | undefined = WARRIOR_HOUSES.find((entry) => entry.id === "asano");
+ * console.log(house?.crests.map(({ id }) => id));
+ * ```
+ */
+export interface WarriorHouse {
+  /** A stable id, such as `asano` or `hojo-odawara`: what a record's family entry carries as `house`. */
+  readonly id: string;
+  readonly en: string;
+  readonly ja: string;
+  /** The Japanese name in hiragana. */
+  readonly reading: string;
+  readonly about: { readonly en: string; readonly ja: string };
+  readonly crests: readonly {
+    readonly id: CrestId;
+    readonly sources: readonly {
+      readonly title: { readonly en: string; readonly ja: string };
+      readonly url: string;
+    }[];
+  }[];
 }
 
 /**

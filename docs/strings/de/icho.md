@@ -11,4 +11,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-icho` name | Fünf Ginkgoblätter | 五つ銀杏 (いつついちょう) | Five ginkgo leaves |
 | `maru-ni-mitsu-icho` name | Drei Ginkgoblätter im Kreis | 丸に三つ銀杏 (まるにみついちょう) | Three ginkgo leaves in a circle |
 | `chigai-icho` name | Gekreuzte Ginkgoblätter | 違い銀杏 (ちがいいちょう) | Crossed ginkgo leaves |
+| `icho-bishi` name | Ginkgoraute | 銀杏菱 (いちょうびし) | Ginkgo lozenge |
 | `icho-zuru` name | Ginkgo-Kranich | 銀杏鶴 (いちょうづる) | Ginkgo crane |

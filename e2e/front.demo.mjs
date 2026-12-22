@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-import { WORDS } from "../demo/words.js";
+import { WORDS } from "../scripts/demo-words.ts";
 
 const tabs = [
   ["catalogue", WORDS.en.tab_catalogue],
@@ -58,12 +58,12 @@ test("ranks descriptions, filters by first kana, and links to an undrawn book ce
   await page.reload();
   await expect(page.locator("#kana")).toHaveValue("き");
   await page.getByLabel(WORDS.en.search_kana, { exact: true }).selectOption("");
-  await search.fill("ichōbishi");
+  await search.fill("ikedachō");
   const undrawn = page.getByRole("region", { name: WORDS.en.search_book_title });
-  await expect(undrawn.getByRole("link", { name: "銀杏菱", exact: true })).toBeVisible();
-  await undrawn.getByRole("link", { name: "銀杏菱", exact: true }).click();
+  await expect(undrawn.getByRole("link", { name: "池田蝶", exact: true })).toBeVisible();
+  await undrawn.getByRole("link", { name: "池田蝶", exact: true }).click();
   await expect(page.getByRole("tab", { name: WORDS.en.pageBook })).toHaveAttribute("aria-selected", "true");
-  await expect(page.locator("#cell-5-L-1-3")).toBeFocused();
+  await expect(page.locator("#cell-34-R-1-1")).toBeFocused();
 });
 
 test("folds filters by default, remembers the fold, and lets a closed chip be removed", async ({ page }) => {

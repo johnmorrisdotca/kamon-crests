@@ -9,11 +9,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-uroko` construction | 正三角形の各辺の中点を結び、三つの角の三角形だけを描いて、中央の逆三角形は空けておきます。 | An equilateral triangle halved on each side; the three corner triangles are drawn and the middle one is left open. |
 | `mitsu-uroko` source, place | 左頁、二段目、右から二列目「三ッうろこ」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | left page, second row, second column counted from the right: 三ッうろこ (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) |
 | `mitsu-uroko` family | 北条 (ほうじょう) | Hojo (Kamakura) |
-| `mitsu-uroko` family | 福島 (ふくしま) | Fukushima |
 | `mitsu-uroko` family | 奥村 (おくむら) | Okumura |
 | `mitsu-uroko` family | 上原 (うえはら) | Uehara |
 | `mitsu-uroko` family | 古賀 (こが) | Koga |
-| `mitsu-uroko` family source | 福島（清和源氏）、奥村（平氏）、上原（平氏）、古賀（劉氏） — 『日本紋章学』（1926年）701コマ | Fukushima (Seiwa Genji) · Okumura (Taira) · Uehara (Taira) · Koga (Ryū clan) — Japanese Heraldry (1926), frame 701 |
+| `mitsu-uroko` family source | 奥村（平氏）、上原（平氏）、古賀（劉氏） — 『日本紋章学』（1926年）701コマ | Okumura (Taira) · Uehara (Taira) · Koga (Ryū clan) — Japanese Heraldry (1926), frame 701 |
 | `maru-ni-mitsu-uroko` name | 丸に三つ鱗 (まるにみつうろこ) | Three scales in a circle |
 | `maru-ni-mitsu-uroko` construction | 直径の約10分の1の太さの輪の中に、三つ鱗を、角が輪に触れないよう少し離して収めます。 | The three scales set inside a ring of about a tenth of the diameter, the triangle's corners a finger's width off it. |
 | `maru-ni-mitsu-uroko` source, place | 左頁、三段目、右から二列目「丸に三ッ鱗」（同じ紋。この絵は、2026年12月6日にこの図と見比べただけで、寸法はこの図から測っていません） | left page, third row, second column counted from the right: 丸に三ッ鱗 (the same crest; the drawing was compared with this cell on 2026-12-06, not measured from it) |
@@ -33,4 +32,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hojo-uroko` name | 北条鱗 (ほうじょううろこ) | Hojo scales |
 | `hojo-uroko` construction | 横176、高さ77の、横に長い三角形を置き、底の両端の角を外円の上に置きます。三つの辺それぞれの中点を結ぶ直線を、端から端まで引きます。角の三つの三角形に墨を入れ、真ん中の逆さの三角形は白く残すので、三つは角でふれ合います。直線は六本です。三つの辺と、三本の中点の線です。 | A wide triangle, 176 across and 77 high, with its base corners on the outer circle. The lines that join the midpoints of its three sides are ruled full length; the three corner triangles are inked and the middle one is left white, so that the three touch at their corners. Six lines are ruled: the three sides and the three midlines. |
 | `hojo-uroko` source, place | 左頁、一段目、右から二列目「北条鱗」（寸法を測り、コンパスと定規で描いたもの） | left page, first row, second column counted from the right: 北条鱗, ほうでううろこ (measured, and drawn with compass and ruler) |
-| `hojo-uroko` family | 北条 (ほうじょう) | Hojo |
+| `hojo-uroko` family | 後北条 (ごほうじょう) | Hojo (Odawara) |
+| `hojo-uroko` family source | 小田原の後北条家 — 日本語版ウィキペディア「後北条氏」に横長の北条鱗が載っています。 | Hojo of Odawara — Japanese Wikipedia, Later Hojo clan, records the flattened scales |

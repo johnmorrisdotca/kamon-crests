@@ -6,6 +6,57 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.22.0] - 2026-12-23
+
+### Added
+
+- **Warrior houses.** The manifest exports `WARRIOR_HOUSES`, with short descriptions in English and Japanese and sources for each confirmed crest. 武家の短い紹介を英語と日本語で加え、確認できた家紋ごとに出典を付けました。 Each house has an `id`, a record's family entry carries it as `house` for the confirmed links, and `warriorHouse`, `houseCrests` and `crestHouses` look them up, so match on the id and not on the name. 武家ごとに `id` を付けました。確認できた組み合わせでは、家紋の記録にも同じ `id` が `house` として入ります。名前ではなく `id` で調べてください。
+- **38 new crests from the 1892 crest book,** listed below. 1892年の紋帳から描いた新しい紋38個を、下に並べました。
+- **抱き河骨 (`daki-kohone`).** Two folded leaves embrace an upright flower inside a thread ring. Drawn from frame 33 of the 1892 crest book. 糸輪の中で、二枚の葉がまっすぐ立つ花を抱く紋です。1892年の紋帳の33コマから描きました。
+- **枝河骨 (`eda-kohone`).** A branch with six flowers, two leaves, a bud and a tendril. Drawn from frame 33 of the 1892 crest book. 六つの花と二枚の葉、つぼみと蔓の付いた枝の紋です。1892年の紋帳の33コマから描きました。
+- **三つ追い河骨 (`mitsu-oi-kohone`).** Three long leaves on bent stalks chase one another round a disc. Drawn from frame 33 of the 1892 crest book. 曲がった茎の先の三枚の葉が、丸のまわりを追いかける紋です。1892年の紋帳の33コマから描きました。
+- **三つ蔓河骨 (`mitsu-tsuru-kohone`).** Three leaves and three curling shoots grow from a ring of vine. Drawn from frame 33 of the 1892 crest book. 蔓の輪から三枚の葉と三本の巻いた蔓が出る紋です。1892年の紋帳の33コマから描きました。
+- **捻じ沢瀉 (`neji-omodaka`).** Five curled arrowhead leaves turn round a disc. Drawn from frame 14 of the 1892 crest book. 五枚の沢瀉の葉が、先を丸く曲げて中心のまわりを回る紋です。1892年の紋帳の14コマから描きました。
+- **子持ち葉抱き沢瀉 (`komochiba-daki-omodaka`).** Two arrowhead leaves embrace a flowering stem with a young leaf in front. Drawn from frame 14 of the 1892 crest book. 二枚の沢瀉の葉で花の茎を抱き、手前に小さな葉を一枚重ねた紋です。1892年の紋帳の14コマから描きました。
+- **割り沢瀉 (`wari-omodaka`).** An arrowhead leaf split in two, with a flowering sprig on each side of the split. Drawn from frame 14 of the 1892 crest book. 一枚の沢瀉の葉を左右に割り、割れ目に花の枝を立てた紋です。1892年の紋帳の14コマから描きました。
+- **梅形沢瀉 (`ume-nari-omodaka`).** Five arrowhead leaves close a plum outline, with open kites between them. Drawn from frame 14 of the 1892 crest book. 五枚の沢瀉の葉で梅の形を作り、葉の間を凧形に抜いた紋です。1892年の紋帳の14コマから描きました。
+- **御幣雲 (`gohei-gumo`).** A gohei wand with two folded paper streamers leans out of a curl of cloud, inside a round bank of clouds with scrolls and streaks. Drawn from frame 27 of the 1892 crest book. 渦とすじのある雲の輪の中で、二本の紙垂を付けた御幣が、巻いた雲から斜めに立ち上がります。 1892年の紋帳の27コマから描きました。
+- **八重雲 (`yae-gumo`).** Five scalloped cloud banks lap one over the next round the circle, with a scrolling rosette of smaller cloud on top of them in the middle. Drawn from frame 27 of the 1892 crest book. 波打つ縁の雲五つが、順にとなりへ重なりながら円く並びます。その真ん中の上に、渦を巻く小さな雲を重ねます。 1892年の紋帳の27コマから描きました。
+- **巴雲 (`tomoe-gumo`).** One broad cloud with a scalloped edge winds inward to a single curl, and narrow streaks follow the turn. Drawn from frame 27 of the 1892 crest book. 縁が波打つ大きな雲が、内側へ巻き込んで一つの渦になります。その巻きに沿って細いすじが流れます。 1892年の紋帳の27コマから描きました。
+- **三つ重ね掛け雲 (`mitsu-kasane-kake-gumo`).** Three cloud banks overlap around a small open centre. Each has one curled end and two following streaks. Drawn from frame 27 of the 1892 crest book. 雲三つを、小さな白い中心のまわりに重ねます。それぞれに巻き一つと、それに沿うすじ二本を入れます。 1892年の紋帳の27コマから描きました。
+- **中輪に立ち波 (`chuwa-ni-tachi-nami`).** Inside the medium ring, four tiers of waves rise with their curled tips opening outward. The largest pair stands at the foot. Drawn from frame 23 of the 1892 crest book. 中輪の中に、外向きに巻く波を四段立てます。いちばん大きな左右の波を足元に置きます。 1892年の紋帳の23コマから描きました。
+- **踊り波 (`odori-nami`).** A group of slender curling waves rises above five running banks of water in a thin ring. Drawn from frame 23 of the 1892 crest book. 細い輪の中で、五段の波筋の上に巻き上がる細い波を並べます。 1892年の紋帳の23コマから描きました。
+- **三つ割り波 (`mitsuwari-nami`).** Three equal groups of waves divide the circle, five waves to a group. A long bank curls in at the middle, a second large curl follows it, and three smaller waves close the group. Drawn from frame 23 of the 1892 crest book. 同じ形の波の組三つで円を三つに割ります。一組は五つの波です。長い波が中心で巻き、大きな波頭がもう一つ続き、小さな波三つがその後ろに並びます。 1892年の紋帳の23コマから描きました。
+- **追い掛け波 (`oikake-nami`).** Nine waves chase each other round an open centre. Each ends in a large round curl, lies over the wave behind it, and carries a scalloped band of foam on its inner side. Drawn from frame 23 of the 1892 crest book. 九つの波が、白く開いた中心のまわりを追い掛け合います。どの波も先が大きく丸く巻き、後ろの波の上に重なります。内側には波形の泡の帯が付きます。 1892年の紋帳の23コマから描きました。
+- **向かい波 (`mukai-nami`).** Pairs of inward-curling waves face each other in four tiers. The lowest pair joins in a broad swell with white waterlines inside it. Drawn from frame 23 of the 1892 crest book. 内向きに巻く波を左右から向かい合わせ、四段に重ねます。いちばん下の二つは広いうねりでつながり、その中に白い波の線を引きます。 1892年の紋帳の23コマから描きました。
+- **抱き粟 (`daki-awa`).** Two millet plants with four ears and long blades embrace in a circle. Vectorised from frame 35 of the 1892 crest book. 穂が四本ある二本の粟が、長い葉と一緒に抱き合って円を作る紋です。1892年の紋帳の35コマから描き起こしました。
+- **二つ稲 (`futatsu-ine`).** Two bound rice sheaves bow round an open centre. Drawn from frame 5 of the 1892 crest book. 結んだ稲の束二つが円を作る紋です。1892年の紋帳の5コマから描きました。
+- **二葉葵 (`futaba-aoi`).** Two hollyhock leaves hang from arching stalks on one twig. Vectorised from frame 36 of the 1892 crest book. 一本の小枝から弓なりに伸びた茎に、葵の葉が二枚下がる紋です。1892年の紋帳の36コマから描き起こしました。
+- **丸に左離れ葵 (`maru-ni-hidari-hanare-aoi`).** Three hollyhock leaves on a split foot stand inside a ring. Drawn from frame 36 of the 1892 crest book. 輪の中で、白い線で分けた根もとから葵の葉が三枚立つ紋です。1892年の紋帳の36コマから描きました。
+- **一つ蔓葵 (`hitotsu-tsuru-aoi`).** Two vines curl into a circle round one upright hollyhock leaf. Vectorised from frame 36 of the 1892 crest book. 二本の蔓が輪になり、中に葵の葉が一枚立つ紋です。1892年の紋帳の36コマから描き起こしました。
+- **変わり四つ粟 (`kawari-yotsu-awa`).** Four hollow millet heads stand round an open cross. Vectorised from frame 35 of the 1892 crest book. 中を抜いた粟の穂四つが十字形のすき間を囲む紋です。1892年の紋帳の35コマから描き起こしました。
+- **花付き二葉葵 (`hanatsuki-futaba-aoi`).** A two-leaved hollyhock with a flower, a small leaf and a spray of buds. Vectorised from frame 36 of the 1892 crest book. 葉が二枚の葵に、花と小さな葉とつぼみの房が付いた紋です。1892年の紋帳の36コマから描き起こしました。
+- **竹輪に三階松 (`takewa-ni-sangai-matsu`).** A pine with two crowns stands inside a ring of six bamboo lengths. Drawn from frame 31 of the 1892 crest book. 六本の竹をつないだ輪の中に、二段の松が立つ紋です。1892年の紋帳の31コマから描きました。
+- **切竹笹 (`kiri-take-zasa`).** A cut bamboo cane with two joints carries two sprays of five leaves and small bare twigs. Vectorised from frame 37 of the 1892 crest book. 節の二つある切り竹に、五枚葉の笹が二か所と、葉のない小枝が付いた紋です。1892年の紋帳の37コマから描き起こしました。
+- **丸に割り柊 (`maru-ni-wari-hiiragi`).** Two holly leaves with crossed stalks face each other round a pointed opening, inside a ring. Vectorised from frame 44 of the 1892 crest book. 輪の中で、軸を交わらせた柊の葉二枚が向かい合う紋です。1892年の紋帳の44コマから描き起こしました。
+- **親子鳩 (`oyako-bato`).** Facing doves beneath a chrysanthemum, from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、菊の下で向かい合う二羽の鳩を描きました。
+- **稲荷鳩 (`inari-bato`).** A standing dove in profile, from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、立った鳩の横姿を描きました。
+- **向かい海老 (`mukai-ebi`).** Two lobsters facing each other, turned half a circle apart with their feelers curved through the centre, from frame 43 of the 1892 crest book. 1892年の紋帳43コマから、半回転して向かい合い、中央へ触角を曲げる二尾の海老を描きました。
+- **蓬莱亀 (`horai-kame`).** A diagonal turtle with staggered shell plates and a swept, pointed mantle, from frame 19 of the 1892 crest book. 1892年の紋帳19コマから、模様が段違いに並ぶ甲羅と、先のとがった蓑毛を持つ斜め向きの亀を描きました。
+- **三つ割り撫子 (`mitsuwari-nadeshiko`).** Three pinks meet along stepped, toothed seams. Their half-round hearts face out, and narrow veins fan inward from each heart. From frame 24 of the 1892 crest book. 1892年の紋帳の24コマから描きました。撫子三輪を段のあるぎざぎざの境で合わせます。半円形の花芯を外に向け、細い筋を花芯から内側へ広げます。
+- **追い掛け菱杜若 (`oikake-bishi-kakitsubata`).** Two irises sit across a rounded lozenge. Leaf blades turn sharply down from the top corner and up from the bottom corner. The petals have pale teardrop marks. From frame 17 of the 1892 crest book. 1892年の紋帳の17コマから描きました。丸みのある菱に杜若を二輪置きます。葉は菱の上下の角から折り返し、花びらに白いしずく形を残します。
+- **折り杜若 (`ori-kakitsubata`).** A bent spray of iris with one open flower and one partly closed flower, from frame 17 of the 1892 crest book. 1892年の紋帳の17コマから、開いた花と半開きの花が付く折り杜若を描きました。
+- **枝丸の瓢 (`eda-maru-no-hisago`).** A gourd vine that curls into a circle, from frame 44 of the 1892 crest book. 1892年の紋帳の44コマから、枝が円をなす瓢の紋を描きました。
+- **三つ寄せ梨の花 (`mitsu-yose-nashi-no-hana`).** Three pear blossoms, each with two long and two short petals over four rounded lobes, from frame 24. 紋帳の24コマから、長短二枚ずつの花びらを丸い裂片四枚に重ねた梨の花を三つ描きました。
+- **鳥兜 (`torikabuto`).** The bird helmet of court dance, from frame 10 of the 1892 crest book. 1892年の紋帳の10コマから、舞楽でかぶる鳥兜を描きました。
+- **銀杏菱 (`icho-bishi`).** Ginkgo lozenge from frame 5 of the 1892 crest book. 1892年の紋帳の5コマから銀杏菱を描きました。
+
+### Changed
+
+- **Family links.** Restored Asano's ringed crossed feathers, named Asano on the Geishu form, cited the plain crossed feathers, removed Fukushima from three scales, moved Hojo scales to the Odawara Hojo, and added Hatakeyama to two bars and Tsutsui to the plum bowl. 浅野・福島・北条・畠山・筒井と家紋の結びつきを見直しました。
+- **A README in English and Japanese.** The tables of entry points and calls, the longer examples, the catalogue notes and the development commands moved to `docs/guides/reference/`. README を英語と日本語で書きました。エントリーと関数の表、長い使用例、家紋一覧の説明、開発用のコマンドは `docs/guides/reference/` に移しました。
+- **The demo is written in TypeScript** and checked against the package's types. デモをTypeScriptで書き、パッケージの型に合っているか確認するようにしました。
+
 ## [1.21.0] - 2026-12-22
 
 ### Added

@@ -31,7 +31,7 @@ import { crest } from "@johnmorrisdotca/kamon-crests/load";
 const svg = await crest("maru-ni-juji", { color: "#8a1c1c" });
 ```
 
-Use the root for the ids and helpers, `/load` for an id chosen at run time, `/manifest` for names and facts, `/search` to find crests by their parts, `/animate` for the construction animation, and the optional `/element/define` entry for the `<kamon-crest>` tag. The README lists [every entry](../../README.md#the-entries).
+Use the root for the ids and helpers, `/load` for an id chosen at run time, `/manifest` for names and facts, `/search` to find crests by their parts, `/animate` for the construction animation, and the optional `/element/define` entry for the `<kamon-crest>` tag. The package reference lists [every entry](reference/package.md#the-entries--エントリー一覧).
 
 ## In a page with one tag
 

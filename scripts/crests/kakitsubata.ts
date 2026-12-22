@@ -1,6 +1,7 @@
 // Rock irises (kakitsubata), measured from the labelled cells in the 1892 crest book.
 import { SHINSEN_MONCHO } from "./books.ts";
 import { hitotsuKakitsubataBuild, mukaiKakitsubataBishiBuild, kakitsubataHanaNoMaruBuild } from "./drawn/kakitsubata.ts";
+import { oriKakitsubataBuild } from "./traced/ori-kakitsubata.ts";
 import { defineCrest } from "./util.ts";
 
 export const mukaiKakitsubataBishi = defineCrest({
@@ -55,4 +56,22 @@ export const kakitsubataHanaNoMaru = defineCrest({
   measured: "Frame 17, in units of the page: the cell's ink is about 305 pixels across, drawn here as 192, so a unit is about 1.59 pixels. The outer line is about 3 wide and a second line runs about 12 inside it; the left lines cross the level line at 84, 73 and 66 left of the middle and the innermost pair ends in a point near (-40, -57). The curled leaf is 7 to 8 wide and ends near (-30, -52). The heart is about 39 wide, from 10 below the middle to its point at 50 below, on an upright line about 30 right of the middle; the fingers' tips stand 5 to 13 above the middle from 8 to 55 right; the left petal is about 37 across, the right petal runs from 50 to 80 right, and the knot lies 82 to 92 right and 22 to 26 below. The bud hangs from 88 to 30 above the middle. The lower leaf's upper edge passes (0, -77) and (17, -68). The cell is freehand: three thin leaf lines run from the knot along the foot and end free near (5, -80), (17, -83) and (35, -80), and the leaves are of uneven width. Here the outer line is a ring 3.1 wide, the space between it and the line inside it is a narrow leaf on each side that stops 1.8 short of the ring, each leaf is a blade between two compass arcs that share its tip, the three thin lines at the lower right are three narrow leaves with their tips where the cell's lines end, and the cell's outlines are white gaps.",
   source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "left page, second row, first column from the right: 杜若花の丸", ja: "左頁、二段目、右から一列目「杜若花の丸」" }, read: "2026-11-29", measured: true },
   build: kakitsubataHanaNoMaruBuild,
+});
+
+export const oriKakitsubata = defineCrest({
+  id: "ori-kakitsubata",
+  name: { en: "Folded iris", ja: "折り杜若" },
+  reading: "おりかきつばた",
+  romaji: "ori kakitsubata",
+  frame: "none",
+  motifs: [{ motif: "rock-iris", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["折杜若"],
+  construction: {
+    en: "A folded spray of iris rises from a broad blade. The open flower at upper left has rounded falls and a fan of narrow standards. A partly closed flower on the right bends back over the blade. The lines between the petals and the folds of the leaves are left white.",
+    ja: "幅の広い折れた葉のあいだから、杜若の花が立ち上がります。左上の花には、丸い大きな花びらと、扇のように並ぶ細い花びらがあります。右の半開きの花は葉の上に折り返します。花びらの境と葉の折れ目は白く残します。",
+  },
+  measured: "Traced from frame 17, left page, row 4, column 1, at 1.65 scan pixels to a unit, about 188 units wide and 176 tall. The flowers, stalks and leaves join as they do in print. The printed lines between petals, stalks and leaves are kept as paper cuts, and their wiggles are smoothed. The tips of the thinnest leaves stop a little short of the print.",
+  source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "left page, fourth row, first column from the right: 折り杜若", ja: "左頁、四段目、右から一列目「折り杜若」" }, read: "2026-12-22", vectorised: true },
+  build: oriKakitsubataBuild,
 });

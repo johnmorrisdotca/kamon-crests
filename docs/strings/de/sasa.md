@@ -25,3 +25,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `uesugi-zasa` name | Uesugi-Zwergbambus | 上杉笹 (うえすぎざさ) | Uesugi bamboo grass |
 | `yonezu-zasa` name | Yonezu-Zwergbambus | 米津笹 (よねづざさ) | Yonezu bamboo grass |
 | `yoshida-zasa` name | Yoshida-Zwergbambus | 吉田笹 (よしだざさ) | Yoshida bamboo grass |
+| `kiri-take-zasa` name | Geschnittener Bambus und Zwergbambus | 切竹笹 (きりたけざさ) | Cut bamboo and bamboo grass |

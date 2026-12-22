@@ -11,4 +11,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-icho` name | 五片银杏叶 | 五つ銀杏 (いつついちょう) | Five ginkgo leaves |
 | `maru-ni-mitsu-icho` name | 圆框内的三片银杏叶 | 丸に三つ銀杏 (まるにみついちょう) | Three ginkgo leaves in a circle |
 | `chigai-icho` name | 交叉的银杏叶 | 違い銀杏 (ちがいいちょう) | Crossed ginkgo leaves |
+| `icho-bishi` name | 银杏菱形 | 銀杏菱 (いちょうびし) | Ginkgo lozenge |
 | `icho-zuru` name | 银杏叶形的鹤 | 銀杏鶴 (いちょうづる) | Ginkgo crane |

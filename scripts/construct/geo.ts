@@ -5,8 +5,7 @@
 // The page is 200 by 200 with the crest's centre at (100, 100). Angles are clock angles: 0 is straight up and 90 is
 // to the right, so "rotate by 120" turns a motif a third of the way clockwise, as a kamon is turned.
 
-import { writePath } from "../../demo/path-writer.js";
-import type { PathSegment } from "../../demo/path-writer.js";
+import { type PathSegment, writePath } from "./path-writer.ts";
 
 export type Pt = [number, number];
 

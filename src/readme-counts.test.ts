@@ -8,7 +8,7 @@ import { MOTIFS, motifTerm } from "./parts";
 import { findCrests } from "./search";
 
 const readme = readFileSync("README.md", "utf8");
-const row = (label: string): number => Number(new RegExp(`^\\| ${label} \\| (\\d+) \\|$`, "m").exec(readme)?.[1]);
+const row = (label: string): number => Number(new RegExp(`^\\| ${label}<br>[^|\\n]+ \\| (\\d+) \\|$`, "m").exec(readme)?.[1]);
 const kindCount = (kind: string): number => MANIFEST.filter((record) => record.motifs.some((use) => motifTerm(use.motif)?.kind === kind)).length;
 
 describe("the README's counts", () => {

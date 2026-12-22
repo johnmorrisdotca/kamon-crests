@@ -11,8 +11,11 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ume-bachi` family | 菅原 (すがわら) | Sugawara (Tenjin shrines) |
 | `ume-bachi` family | 福田 (ふくだ) | Fukuda |
 | `ume-bachi` family | 横山 (よこやま) | Yokoyama |
+| `ume-bachi` family | 筒井 (つつい) | Tsutsui |
 | `ume-bachi` family | 西川 (にしかわ) | Nishikawa |
 | `ume-bachi` family | 福井 (ふくい) | Fukui |
+| `ume-bachi` family source | 筒井 — 播磨屋「筒井氏」に梅鉢が載っています。 | Tsutsui — Harimaya lists the plum bowl for the Tsutsui clan |
+| `ume-bachi` family source | 筒井 — 日本語版ウィキペディア「筒井氏」に梅鉢が載っています。 | Tsutsui — Japanese Wikipedia, Tsutsui clan, records the plum bowl |
 | `ume-bachi` family source | 菅原（菅原氏の流れをくむ家と天満宮の信仰） — 金沢市図書館の調べ方案内が引く沼田頼輔『日本紋章学』梅の章 | Sugawara (Sugawara-descended houses and the Tenmangū tradition) — Numata, Japanese Heraldry, plum chapter, cited by Kanazawa City Library |
 | `ume-bachi` family source | 福田（源氏、系統不明）、横山（菅原氏） — 沼田頼輔『日本紋章学』298コマ | Fukuda (Genji, line not recorded) · Yokoyama (Sugawara clan) — Numata, Japanese Heraldry, frame 298 |
 | `ume-bachi` family source | 西川（藤原氏） — 『日本紋章学』（1926年）298コマ | Nishikawa (Fujiwara) — Japanese Heraldry (1926), frame 298 |

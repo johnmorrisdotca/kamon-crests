@@ -8,3 +8,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `ine` description | Forme de base de cette famille : Tiges de riz croisées. Motifs : Céréale. | この系統の基本の紋は「違い稲」です。題材は穀物です。 | The base crest of this family is “Crossed rice stalks”. Motifs: Grain. |
 | `chigai-ine` name | Tiges de riz croisées | 違い稲 (ちがいいね) | Crossed rice stalks |
 | `ine-no-maru` name | Tiges de riz en rond | 稲の丸 (いねのまる) | Rice circle |
+| `futatsu-ine` name | Deux gerbes de riz | 二つ稲 (ふたついね) | Two rice sheaves |

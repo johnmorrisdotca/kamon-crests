@@ -1,12 +1,11 @@
 // Builds the static demo for GitHub Pages into ./site: the page, written here from the family's shared header and footer,
 // with the family's stylesheet, Kamon Crests' own, the page's script and its words, and the built package beside it.
-import { cpSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import process from "node:process";
+import { build } from "esbuild";
 
-import { buildSync } from "esbuild";
-
-import { WORDS } from "../demo/words.js";
+import { WORDS } from "./demo-words.ts";
 import { API_CSS, API_WORDS, apiBody, apiPage } from "./api.mjs";
 import { bookData } from "./book-data.mjs";
 import { coverage } from "./coverage-data.mjs";
@@ -477,7 +476,7 @@ const searchPage = `<!doctype html>
 `;
 
 // The Build page: a reader composes a crest from the package's own drawings (a frame, a motif, how many, how they are set out, which way
-// it turns) and it draws itself the way every crest does. The logic is demo/compose.js and the page's script demo/build.js: demo only,
+// it turns) and it draws itself the way every crest does. The logic is demo/compose.ts and the page's script demo/build.ts: demo only,
 // nothing of it is in the package, and nothing runs on a server.
 const BUILD_PLAYER = { player: "bld-player", restart: "bld-restart", back: "bld-back", toggle: "bld-toggle", forward: "bld-forward", scrub: "bld-scrub", speed: "bld-speed", caption: "bld-caption" };
 const buildPage = () => {
@@ -553,7 +552,28 @@ const buildPage = () => {
 
 rmSync("site", { recursive: true, force: true });
 mkdirSync("site", { recursive: true });
-cpSync("demo", "site", { recursive: true });
+cpSync("demo", "site", { recursive: true, filter: (source) => !source.endsWith(".ts") });
+// Emit each browser module at its existing URL. The imports are mapped to the
+// package and shared modules below, before the build stamp is applied.
+const demoEntries = readdirSync("demo")
+  .filter((file) => file.endsWith(".ts") && !["family.ts", "site-data.ts"].includes(file))
+  .map((file) => [file.slice(0, -3), join("demo", file)]);
+const entryPoints = {
+  ...Object.fromEntries(demoEntries),
+  "path-writer": "scripts/construct/path-writer.ts",
+  words: "scripts/demo-words.ts",
+};
+await build({
+  entryPoints,
+  outdir: "site",
+  format: "esm",
+  target: "es2022",
+  charset: "utf8",
+  define: {
+    __LATEST_RELEASES__: JSON.stringify(latest),
+    __LATEST_JAPANESE__: JSON.stringify(latestJapanese),
+  },
+});
 // The shared detail view, from the installed kazoku-ui (KAZOKU_UI_DIST names another build): only the files it imports are copied.
 const kazokuDist = process.env.KAZOKU_UI_DIST ?? "node_modules/@johnmorrisdotca/kazoku-ui/dist";
 const kazokuFiles = new Set();
@@ -570,10 +590,9 @@ for (const file of kazokuFiles) {
 // The page imports the ESM build and shows the SVG files; the type declarations are left out.
 cpSync("dist", "site/dist", { recursive: true, filter: (source) => !/\.d\.ts$/.test(source) });
 // The Build page puts its fills after the white lines that cross them with the builder's own code, which is not in the package.
-buildSync({ entryPoints: ["src/white-order.ts"], outfile: "site/white-order.js", bundle: true, format: "esm", target: "es2022", charset: "utf8", logLevel: "error" });
+await build({ entryPoints: ["src/white-order.ts"], outfile: "site/white-order.js", bundle: true, format: "esm", target: "es2022", charset: "utf8", logLevel: "error" });
 writeFileSync("site/index.html", page(shortlistArchive(revisionHistory, "site/archive")));
 writeFileSync("site/search.html", searchPage);
-writeFileSync("site/latest-data.js", `export const releases = ${JSON.stringify(latest)};\nexport const japanese = ${JSON.stringify(latestJapanese)};\n`);
 // The Coverage page, from docs/coverage/kamon.json and the built package: demo only, nothing of it is in the package.
 mkdirSync("site/coverage", { recursive: true });
 writeFileSync("site/coverage/index.html", coveragePage(coverageList));
@@ -600,7 +619,27 @@ writeFileSync("site/api.html", apiPage({ id, name: "Kamon Crests", icon: ICON, a
 const stamp = process.env.GITHUB_SHA?.slice(0, 7) ?? JSON.parse(readFileSync("package.json", "utf8")).version;
 for (const name of readdirSync("site", { recursive: true })) {
   const file = join("site", name);
-  if (name.endsWith(".js")) writeFileSync(file, readFileSync(file, "utf8").replace(/(\bfrom\s*|\bimport\s*\(?\s*)(["'])(\.\.?\/[^"']+\.js)\2/g, `$1$2$3?v=${stamp}$2`));
+  if (name.endsWith(".js")) {
+    const isDemo = Object.hasOwn(entryPoints, name.slice(0, -3));
+    const source = readFileSync(file, "utf8").replace(/(\bfrom\s*|\bimport\s*\(?\s*)(["'])(\.\.?\/[^"']+\.js|@johnmorrisdotca\/kazoku-ui\/detail-view\/define)\2/g, (_match, prefix, quote, target) => {
+      let address = target;
+      if (isDemo) {
+        if (target === "../src/white-order.js") address = "./white-order.js";
+        else if (target.startsWith("../src/")) address = target.replace("../src/", "./dist/");
+        else if (target === "../scripts/construct/path-writer.js") address = "./path-writer.js";
+        else if (target === "../scripts/demo-words.js") address = "./words.js";
+        else if (target === "@johnmorrisdotca/kazoku-ui/detail-view/define") address = "./kazoku-ui/detail-view/define.js";
+      }
+      return `${prefix}${quote}${address}?v=${stamp}${quote}`;
+    });
+    if (isDemo) {
+      for (const [, still, lazy] of source.matchAll(/^(?:import\s*(?:[^"'`;]*?\bfrom\s*)?|export\s[^"'`;]*?\bfrom\s*)["']([^"']+)["']|\bimport\(\s*["']([^"']+)["']/gm)) {
+        const target = still ?? lazy;
+        if (!/^\.\.?\//.test(target) || !existsSync(join(file, "..", target.split("?")[0]))) throw new Error(`site/${name} imports ${target}, which is not in the site: map it in scripts/site.mjs`);
+      }
+    }
+    writeFileSync(file, source);
+  }
   if (name.endsWith(".html")) writeFileSync(file, readFileSync(file, "utf8").replace(/(<script\b[^>]*\ssrc=|<link\b[^>]*\shref=)"(?![a-z]+:|\/\/)([^"?#]+)"/g, `$1"$2?v=${stamp}"`));
 }
 console.log("site/ is ready: serve it with `node scripts/serve.mjs 8450`, or let the Pages workflow publish it.");

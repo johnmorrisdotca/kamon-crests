@@ -7,3 +7,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `kabuto` | 투구 | 兜 (かぶと) | Helmet |
 | family `kabuto` description | 이 계통의 기본 무늬는 ‘별 모양 징이 박힌 투구’입니다. 소재는 갑옷과 투구입니다. | この系統の基本の紋は「星兜」です。題材は鎧や兜です。 | The base crest of this family is “Star-studded helmet”. Motifs: Armour. |
 | `hoshi-kabuto` name | 별 모양 징이 박힌 투구 | 星兜 (ほしかぶと) | Star-studded helmet |
+| `torikabuto` name | 새 투구 (궁중 춤 모자) | 鳥兜 (とりかぶと) | Bird helmet |

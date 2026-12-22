@@ -27,3 +27,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ori-matsuba-bishi` name | Rombo de agujas de pino plegadas | 折り松葉菱 (おりまつばびし) | Folded pine-needle lozenge |
 | `hosowa-mitsu-matsu` name | Tres pinos en un aro fino | 細輪三つ松 (ほそわみつまつ) | Three pines in a fine ring |
 | `chuwa-itsutsu-matsu` name | Cinco pinos en un aro medio | 中輪五つ松 (ちゅうわいつつまつ) | Five pines in a medium ring |
+| `takewa-ni-sangai-matsu` name | Pino de tres niveles en un anillo de bambú | 竹輪に三階松 (たけわにさんがいまつ) | Tiered pine in a bamboo ring |

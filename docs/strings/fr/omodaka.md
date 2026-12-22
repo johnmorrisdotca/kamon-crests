@@ -10,9 +10,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itowa-ni-omodaka` name | Sagittaire dans un anneau filiforme | 糸輪に沢瀉 (いとわにおもだか) | Water plantain in a thin ring |
 | `maru-ni-omodaka` name | Sagittaire dressée dans un cercle | 丸に立ち沢瀉 (まるにたちおもだか) | Standing water plantain in a circle |
 | `muko-omodaka` name | Sagittaire vue de face | 向こう沢瀉 (むこうおもだか) | Front-facing water plantain |
+| `neji-omodaka` name | Sagittaires torsadées | 捻じ沢瀉 (ねじおもだか) | Twisted arrowheads |
+| `ume-nari-omodaka` name | Sagittaires en forme de fleur de prunier | 梅形沢瀉 (うめなりおもだか) | Plum-shaped arrowheads |
 | `daki-omodaka` name | Sagittaires enlacées | 抱き沢瀉 (だきおもだか) | Embracing arrowheads |
 | `maru-ni-daki-omodaka` name | Sagittaires enlacées dans un cercle | 丸に抱き沢瀉 (まるにだきおもだか) | Embracing arrowheads in a circle |
 | `dakiawase-omodaka` name | Deux feuilles de sagittaire enlacées | 抱き合わせ沢瀉 (だきあわせおもだか) | Pair of embracing arrowheads |
 | `nagato-omodaka` name | Sagittaire de Nagato | 長門沢瀉 (ながとおもだか) | Nagato arrowhead |
+| `wari-omodaka` name | Sagittaire divisée | 割り沢瀉 (わりおもだか) | Split arrowhead |
+| `komochiba-daki-omodaka` name | Sagittaires enlacées avec une jeune feuille | 子持ち葉抱き沢瀉 (こもちばだきおもだか) | Embracing arrowheads with a young leaf |
 | `mitsu-omodaka` name | Trois sagittaires | 三つ沢瀉 (みつおもだか) | Three water plantains |
 | `mitsu-tachi-omodaka` name | Trois sagittaires dressées | 三つ立ち沢瀉 (みつたちおもだか) | Three standing water plantains |

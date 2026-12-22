@@ -14,3 +14,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `daki-hyotan` name | 相抱的葫芦 | 抱き瓢箪 (だきひょうたん) | Embracing gourds |
 | `daki-hyotan` description | 弯曲的茎在叶下交叉。 | 葉の下で茎が交差します。 | The curved stalks cross below the leaf. |
 | `musubi-hyotan` name | 打结的葫芦 | 結び瓢箪 (むすびひょうたん) | Tied gourds |
+| `eda-maru-no-hisago` name | 枝条圆圈内的葫芦 | 枝丸の瓢 (えだまるのひさご) | Gourd in a branch circle |

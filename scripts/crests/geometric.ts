@@ -221,14 +221,13 @@ export const mitsuUroko = defineCrest({
   motifs: [{ motif: "scale", count: 3, arrangement: "triangle" }],
   families: [
     fam("Hojo (Kamakura)", "北条", "ほうじょう"),
-    fam("Fukushima", "福島", "ふくしま"),
     fam("Okumura", "奥村", "おくむら"),
     fam("Uehara", "上原", "うえはら"),
     fam("Koga", "古賀", "こが"),
   ],
   familySources: [
-    { en: "Fukushima (Seiwa Genji) · Okumura (Taira) · Uehara (Taira) · Koga (Ryū clan) — Japanese Heraldry (1926), frame 701",
-      ja: "福島（清和源氏）、奥村（平氏）、上原（平氏）、古賀（劉氏） — 『日本紋章学』（1926年）701コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/701" },
+    { en: "Okumura (Taira) · Uehara (Taira) · Koga (Ryū clan) — Japanese Heraldry (1926), frame 701",
+      ja: "奥村（平氏）、上原（平氏）、古賀（劉氏） — 『日本紋章学』（1926年）701コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/701" },
   ],
   aliases: ["hojo", "triforce", "triangles"],
   construction: {

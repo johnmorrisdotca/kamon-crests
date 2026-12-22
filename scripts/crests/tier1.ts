@@ -196,7 +196,11 @@ export const hojoUroko = defineCrest({
   romaji: "Hōjō uroko",
   frame: "none",
   motifs: [{ motif: "scale", count: 3, arrangement: "triangle" }],
-  families: [fam("Hojo", "北条", "ほうじょう")],
+  families: [fam("Hojo (Odawara)", "後北条", "ごほうじょう")],
+  familySources: [
+    { en: "Hojo of Odawara — Japanese Wikipedia, Later Hojo clan, records the flattened scales",
+      ja: "小田原の後北条家 — 日本語版ウィキペディア「後北条氏」に横長の北条鱗が載っています。", url: "https://ja.wikipedia.org/wiki/%E5%BE%8C%E5%8C%97%E6%9D%A1%E6%B0%8F" },
+  ],
   aliases: ["hojo uroko", "hojo scales", "houjou uroko", "wide three scales", "北条三つ鱗"],
   construction: {
     en: "A wide triangle, 176 across and 77 high, with its base corners on the outer circle. The lines that join the midpoints of its three sides are ruled full length; the three corner triangles are inked and the middle one is left white, so that the three touch at their corners. Six lines are ruled: the three sides and the three midlines.",

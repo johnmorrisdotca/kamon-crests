@@ -8,36 +8,46 @@ authors:
 license: MIT
 repository-code: "https://github.com/johnmorrisdotca/kamon-crests"
 url: "https://johnmorrisdotca.github.io/kamon-crests/"
-version: 1.21.0
-date-released: 2026-12-22
+version: 1.22.0
+date-released: 2026-12-23
 keywords:
   - kamon
   - 家紋
-  - mon
-  - family-crest
   - japanese-family-crests
-  - crests
   - heraldry
-  - japan
-  - japanese
+  - samurai
+  - 武将
+  - japanese-history
   - japanese-culture
   - japanese-design
-  - svg
-  - svg-icons
-  - icons
-  - svg-animation
-  - line-drawing
+  - genealogy
+  - crest-catalogue
+  - crest-book
+  - 紋帳
   - compass-and-straightedge
+  - 割付
   - geometric-construction
-  - tokugawa
+  - line-drawing
   - paulownia
   - hollyhock
   - tomoe
   - chrysanthemum
   - wisteria
   - cherry-blossom
-  - custom-element
+  - tokugawa
+  - svg
+  - svg-icons
+  - svg-animation
+  - png
+  - json
+  - artwork-export
+  - faceted-search
+  - similarity-search
+  - lazy-loading
   - web-component
+  - javascript
   - typescript
-  - zero-dependencies
+  - react
+  - vue
+  - svelte
   - esm

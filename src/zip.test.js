@@ -2,7 +2,7 @@ import { Buffer } from "node:buffer";
 
 import { expect, it } from "vitest";
 
-import { zip } from "../demo/zip.js";
+import { zip } from "../demo/zip.ts";
 
 it("stores UTF-8 filenames and data, with checksums and a directory that points back to each file", async () => {
   const blob = zip([{ filename: "first.svg", data: "123456789" }, { filename: "家紋.svg", data: "<title>家紋</title>" }]);

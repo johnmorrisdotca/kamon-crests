@@ -1,4 +1,4 @@
-// The Build page's logic (demo/compose.js): a crest composed from the package's own drawings is still a compass-and-ruler construction.
+// The Build page's logic (demo/compose.ts): a crest composed from the package's own drawings is still a compass-and-ruler construction.
 // A composed crest is held to what every crest is held to: arcs of circles struck first and ruled lines, nothing outside the page,
 // guides before ink, each shape drawn once. One copy with no frame is the catalogue's crest itself, and one in a ring is the catalogue's
 // ringed crest where that is drawn the same way. The names, and the crests of the catalogue that have the same parts, are the grammar's.
@@ -7,8 +7,8 @@ import { describe, expect, it } from "vitest";
 import { RING_GAP as BUILDER_GAP, RING_WEIGHT as BUILDER_WEIGHT } from "../scripts/construct/builder.ts";
 import { Path } from "../scripts/construct/geo.ts";
 import { offGuides, unstruck } from "../scripts/test-helpers";
-import { WORDS } from "../demo/words.js";
-import { ARRANGEMENT_COUNTS, COUNTS, FRAME_IDS, RING_GAP, RING_WEIGHT, canBuild, compose, layOut, nameOf, parsePath, placePath, placings, reachOf, ringOf, roomOf, sameDrawing, sameParts, unitFor, unitsOf, writePath } from "../demo/compose.js";
+import { WORDS } from "../scripts/demo-words.ts";
+import { ARRANGEMENT_COUNTS, COUNTS, FRAME_IDS, RING_GAP, RING_WEIGHT, canBuild, compose, layOut, nameOf, parsePath, placePath, placings, reachOf, ringOf, roomOf, sameDrawing, sameParts, unitFor, unitsOf, writePath } from "../demo/compose.ts";
 import { STEP_LOADERS } from "./data/loaders.data";
 import { MANIFEST } from "./manifest";
 import { MOTIFS, TURNS, countName } from "./parts";
@@ -221,7 +221,7 @@ describe("composing", () => {
   });
 
   it("has guides before ink and each shape drawn exactly once, so the animation plays", () => {
-    for (const id of ["ume-bachi", "mitsuba-aoi", "hidari-hitotsu-tomoe", "kikyo", "agehacho", "mitsu-uroko"]) {
+    for (const id of ["ume-bachi", "hitotsu-tsuru-aoi", "hidari-hitotsu-tomoe", "kikyo", "agehacho", "mitsu-uroko"]) {
       const unit = unitConstructions.get(id);
       for (const combo of COMBOS) {
         const made = compose({ unit, ...combo }, TOOLS);

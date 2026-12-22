@@ -17,9 +17,10 @@ import { RENAMED } from "./crests/renamed.ts";
 import { COUNT_WORDS, DESCRIBED_PARTS, FAMILY_SEARCH_TERMS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, OLD_KANJI, RING_WORDS, STOP_WORDS } from "./crests/search-terms.ts";
 import { TAG_DEFINITIONS, expandTags } from "./crests/tags.ts";
 import { USED_BY } from "./crests/used-by.ts";
+import { WARRIOR_HOUSES } from "./crests/warrior-houses.ts";
 import { BUDGET_BYTES, CEILING_BYTES } from "./data-config.ts";
 import { writeCountDocuments } from "./display-counts.mjs";
-import { WORDS } from "../demo/words.js";
+import { WORDS } from "./demo-words.ts";
 import { loadPartsLibrary, writePartsLibrary } from "./parts-library.ts";
 import { writeSimilar } from "./similar-data.ts";
 import { REASONS } from "../src/similar-reasons.ts";
@@ -132,6 +133,19 @@ const bytesOf = (text: string): number => Buffer.byteLength(text, "utf8");
 const lines: string[] = [];
 const records: CrestRecord[] = [];
 
+// A crest's families, with each house that links it tagged by its id. An entry of the same name on a crest the house does not link stays
+// untagged. A house's line, given in brackets after its English name, is not part of the family name.
+const familiesOf = (def: (typeof ALL)[number]): CrestRecord["families"] => {
+  const families: CrestRecord["families"] = [...def.families];
+  for (const house of WARRIOR_HOUSES.filter((one) => one.crests.some(({ id }) => id === def.id))) {
+    const at = families.findIndex((one) => one.ja === house.ja && one.house === undefined);
+    if (at === -1) families.push({ en: house.en.replace(/ \(.*\)$/, ""), ja: house.ja, reading: house.reading, house: house.id });
+    else families[at] = { ...families[at], house: house.id };
+  }
+
+  return families;
+};
+
 for (const { def, construction, made, redrawing, svg } of built) {
   writeFileSync(
     `src/crests/${def.id}.ts`,
@@ -172,7 +186,7 @@ export { svg };
     origin: def.variantSource === undefined ? "book" : "variant",
     frame: def.frame,
     motifs: def.motifs,
-    families: def.families,
+    families: familiesOf(def),
     tags: tagsForCrest(def, place.family),
     aliases: def.aliases ?? [],
     ...(def.note === undefined ? {} : { note: def.note }),
@@ -243,6 +257,28 @@ writeFileSync("src/data/names.data.ts", `${HEADER}\n/** Each crest's name: Engli
 writeFileSync(
   "src/data/families.data.ts",
   `${HEADER}import type { Chapter, CrestTag, MotifFamily } from "../manifest.types";\n\n/** The crest books' ${CHAPTERS.length} chapters, in their order. */\nexport const CHAPTER_LIST: readonly Chapter[] = ${JSON.stringify(CHAPTERS)};\n\n/** Every motif family, in the books' order: by chapter, then by the reading of its name. */\nexport const FAMILY_LIST: readonly MotifFamily[] = ${JSON.stringify(familyOrder.map((one) => ({ ...one, tags: expandTags(one.tags) })))};\n\n/** The catalogue's tag vocabulary. */\nexport const TAG_LIST: readonly CrestTag[] = ${JSON.stringify(TAG_DEFINITIONS.map(({ search: _search, ...tag }) => tag))};\n`,
+);
+// A source cites many links, so the warrior houses' file writes each title and each source once and puts them back on load.
+const houseTitles: string[] = [];
+const houseSources: string[] = [];
+const indexIn = (table: string[], entry: string) => (table.includes(entry) ? table.indexOf(entry) : table.push(entry) - 1);
+const packedHouses = WARRIOR_HOUSES.map((house) => ({
+  ...house,
+  crests: house.crests.map(({ id, sources }) => ({ id, sources: sources.map(({ title, url }) => indexIn(houseSources, `[${indexIn(houseTitles, JSON.stringify(title))},${JSON.stringify(url)}]`)) })),
+}));
+writeFileSync(
+  "src/data/warrior-houses.data.ts",
+  `${HEADER}import type { WarriorHouse } from "../manifest.types";
+
+const TITLES: readonly { readonly en: string; readonly ja: string }[] = [${houseTitles.join(",")}];
+const SOURCES: readonly (readonly [number, string])[] = [${houseSources.join(",")}];
+const HOUSES: readonly (Omit<WarriorHouse, "crests"> & { readonly crests: readonly { readonly id: WarriorHouse["crests"][number]["id"]; readonly sources: readonly number[] }[] })[] = ${JSON.stringify(packedHouses)};
+
+export const WARRIOR_HOUSE_LIST: readonly WarriorHouse[] = HOUSES.map((house) => ({
+  ...house,
+  crests: house.crests.map(({ id, sources }) => ({ id, sources: sources.map((at) => ({ title: { ...TITLES[SOURCES[at][0]] }, url: SOURCES[at][1] })) })),
+}));
+`,
 );
 writeFileSync("src/data/records.data.ts", `${HEADER}import type { CrestRecord } from "../manifest.types";\n\n/** Every crest's record: names, parts, families, tags, who uses it, and how big its drawing is. */\nexport const RECORDS: readonly CrestRecord[] = ${JSON.stringify(records)};\n`);
 writeSimilar(records, built.map(({ svg }) => svg), libraryUsage);
@@ -398,6 +434,13 @@ for (const group of [FRAMES, MOTIFS, ARRANGEMENTS, TURNS, ORIGINS]) {
   for (const one of group) {
     row(`term \`${one.id}\``, `${one.ja} (${one.reading})`, one.en);
     row(`term \`${one.id}\` about`, one.about.ja, one.about.en);
+  }
+}
+for (const house of WARRIOR_HOUSES) {
+  row("warrior house", `${house.ja} (${house.reading})`, house.en);
+  row(`warrior house ${house.en}, about`, house.about.ja, house.about.en);
+  for (const crest of house.crests) {
+    for (const { title } of crest.sources) row(`warrior house ${house.en}, \`${crest.id}\` source`, title.ja, title.en);
   }
 }
 for (const { def } of built) {

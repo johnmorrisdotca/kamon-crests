@@ -1,0 +1,33 @@
+import { SHINSEN_MONCHO } from "./books.ts";
+import { odoriNamiBuild } from "./traced/odori-nami.ts";
+import { defineCrest } from "./util.ts";
+
+export const odoriNami = defineCrest({
+  id: "odori-nami",
+  name: { en: "Dancing waves", ja: "踊り波" },
+  reading: "おどりなみ",
+  romaji: "odori nami",
+  frame: "ring-thin",
+  motifs: [{ motif: "wave", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["おどりなみ"],
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 23,
+    place: {
+      en: "left page, third row, first column from the right: おどりなみ",
+      ja: "左頁、三段目、右から一列目「おどりなみ」",
+    },
+    read: "2026-12-22",
+    vectorised: true,
+  },
+  construction: {
+    en: "A group of slender curling waves rises above five running banks of water in a thin ring.",
+    ja: "細い輪の中で、五段の波筋の上に巻き上がる細い波を並べます。",
+  },
+  note: {
+    en: "The label おどりなみ was read on the strip at the right of the cell. The waves retain the cell’s uneven heights and directions. Open water between the curling bands is paper. The ring is circularized at the measured 9.4-unit width on radius 96. The lowest bands end about 2.3 units short of the ring, where the cell draws them up to its inner edge.",
+    ja: "図の右に書かれた名前で「おどりなみ」と確認しました。波の高さと向きの違いは図のままです。波頭の帯の間は白地です。輪は半径96単位、図で測った幅9.4単位の真円にしました。下の波筋は図では輪の内側に届きますが、ここでは輪の手前に約2.3単位の白を残しました。",
+  },
+  build: odoriNamiBuild,
+});

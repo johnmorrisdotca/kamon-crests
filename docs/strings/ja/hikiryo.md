@@ -10,6 +10,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futatsu-hikiryo` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の二つ引は輪に入った「七ッワリ二ッ引」（43コマ、左頁、四段目、右から三列目）だけで、二つ引だけの図はありません。横の棒を二本並べた簡単な作図です。寸法は今の絵から測ったもので（NOTICE.md）、紋帳からではありません。 | No cell of its own in the 1892 crest book: the book's two bars are in a ring, 七ッワリ二ッ引 (frame 43, left page, fourth row, third column), and there are no two bars alone. It is a plain geometric construction of two level bars. Its proportions were measured from present-day pictures (NOTICE.md), not from the book. |
 | `futatsu-hikiryo` family | 足利 (あしかが) | Ashikaga |
 | `futatsu-hikiryo` family | 市川 (いちかわ) | Ichikawa |
+| `futatsu-hikiryo` family | 畠山 (はたけやま) | Hatakeyama |
 | `futatsu-hikiryo` family | 服部 (はっとり) | Hattori |
 | `futatsu-hikiryo` family | 松岡 (まつおか) | Matsuoka |
 | `futatsu-hikiryo` family | 篠原 (しのはら) | Shinohara |
@@ -18,6 +19,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futatsu-hikiryo` family | 石橋 (いしばし) | Ishibashi |
 | `futatsu-hikiryo` family | 高山 (たかやま) | Takayama |
 | `futatsu-hikiryo` family | 関口 (せきぐち) | Sekiguchi |
+| `futatsu-hikiryo` family source | 畠山 — 播磨屋「畠山氏」に二つ引両が載っています。 | Hatakeyama — Harimaya lists two bars for the Hatakeyama clan |
+| `futatsu-hikiryo` family source | 畠山 — 日本語版ウィキペディア「畠山氏」に二つ引両が載っています。 | Hatakeyama — Japanese Wikipedia, Hatakeyama clan, records two bars |
 | `futatsu-hikiryo` family source | 市川（宇多源氏佐々木庶流） — 沼田頼輔『日本紋章学』671コマ | Ichikawa (Uda Genji, Sasaki junior branch) — Numata, Japanese Heraldry, frame 671 |
 | `futatsu-hikiryo` family source | 服部（藤原氏） — 『日本紋章学』（1926年）672コマ | Hattori (Fujiwara) — Japanese Heraldry (1926), frame 672 |
 | `futatsu-hikiryo` family source | 松岡、篠原、富田、松浦（嵯峨源氏）、高山（清和源氏足利支流）、関口（清和源氏足利支流） — 『日本紋章学』（1926年）671コマ | Matsuoka · Shinohara · Tomita · Matsuura (Saga Genji) · Takayama (Seiwa Genji, Ashikaga branch) · Sekiguchi (Seiwa Genji, Ashikaga branch) — Japanese Heraldry (1926), frame 671 |

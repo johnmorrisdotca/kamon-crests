@@ -31,7 +31,7 @@ import { crest } from "@johnmorrisdotca/kamon-crests/load";
 const svg = await crest("maru-ni-juji", { color: "#8a1c1c" });
 ```
 
-ルートはIDと道具、`/load` は実行時に決まるID、`/manifest` は名前と事実、`/search` は部品による検索、`/animate` は作図アニメーション、任意の `/element/define` は `<kamon-crest>` タグのためのものです。すべてのエントリーは、READMEの[エントリー一覧](../../../README.md#the-entries)にあります。
+ルートはIDと道具、`/load` は実行時に決まるID、`/manifest` は名前と事実、`/search` は部品による検索、`/animate` は作図アニメーション、任意の `/element/define` は `<kamon-crest>` タグのためのものです。すべてのエントリーは、パッケージリファレンスの[エントリー一覧](../reference/package.md#the-entries--エントリー一覧)にあります。
 
 ## タグ一つで置く
 
