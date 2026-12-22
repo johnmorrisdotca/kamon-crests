@@ -46,6 +46,8 @@ All notable changes to this project are written here. The format follows
 - **三つ割り撫子 (`mitsuwari-nadeshiko`).** Three pinks meet along stepped, toothed seams. Their half-round hearts face out, and narrow veins fan inward from each heart. From frame 24 of the 1892 crest book. 1892年の紋帳の24コマから描きました。撫子三輪を段のあるぎざぎざの境で合わせます。半円形の花芯を外に向け、細い筋を花芯から内側へ広げます。
 - **追い掛け菱杜若 (`oikake-bishi-kakitsubata`).** Two irises sit across a rounded lozenge. Leaf blades turn sharply down from the top corner and up from the bottom corner. The petals have pale teardrop marks. From frame 17 of the 1892 crest book. 1892年の紋帳の17コマから描きました。丸みのある菱に杜若を二輪置きます。葉は菱の上下の角から折り返し、花びらに白いしずく形を残します。
 - **折り杜若 (`ori-kakitsubata`).** A bent spray of iris with one open flower and one partly closed flower, from frame 17 of the 1892 crest book. 1892年の紋帳の17コマから、開いた花と半開きの花が付く折り杜若を描きました。
+- **枝丸の瓢 (`eda-maru-no-hisago`).** A gourd vine that curls into a circle, from frame 44 of the 1892 crest book. 1892年の紋帳の44コマから、枝が円をなす瓢の紋を描きました。
+- **三つ寄せ梨の花 (`mitsu-yose-nashi-no-hana`).** Three pear blossoms, each with two long and two short petals over four rounded lobes, from frame 24. 紋帳の24コマから、長短二枚ずつの花びらを丸い裂片四枚に重ねた梨の花を三つ描きました。
 
 ### Changed
 
