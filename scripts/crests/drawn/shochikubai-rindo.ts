@@ -56,29 +56,37 @@ const PETAL = 8.3;
 const petals: V[] = [0, 72, 144, 216, 288].map((turn) => [HEART[0] + 17.8 * Math.sin((turn * Math.PI) / 180), HEART[1] + 17.8 * Math.cos((turn * Math.PI) / 180)]);
 const blossom = any(round(HEART, 5.75), ...petals.map((centre) => round(centre, PETAL)));
 
-// Its stalk: a cup 15 wide at the foot and 34 at the lip, and a stem 9.5 wide that runs up between the two lower petals.
+// Its stalk: a cup 15 wide at the foot and 34 at the lip, and two short shoulders that rise from the lip to the two lower petals,
+// 5.4 either side of the axis, the middle open between them.
 const LIP = 29;
-const stalk = less(
-  any(within(ruled([[-7.5, NECK + W], [7.5, NECK + W], [17, LIP], [-17, LIP]])), within(ruled([[-4.75, LIP - 1], [4.75, LIP - 1], [4.75, HEART[1] - 12], [-4.75, HEART[1] - 12]]))),
-  ...petals.map((centre) => round(centre, PETAL + W)),
+const SHOULDER = 5.4;
+const stalk = any(
+  within(ruled([[-7.5, NECK + W], [7.5, NECK + W], [17, LIP], [-17, LIP]])),
+  ...[-1, 1].map((side) => within(thickSeg([side * SHOULDER, LIP - 1], [side * SHOULDER, 36], W))),
 );
 
-// A pine: three circles for its crown above a floor struck at 73, a white bough with two twigs and a fork, a short trunk on the
-// outer leaf, a spur at its inner end and three needles below it.
+// A pine: three circles for its crown above a floor struck at 73, a white bough struck from the floor's centre with two twigs and
+// a fork, a short trunk on the outer leaf, a spur at the crown's inner end and three needles that leave the trunk below it.
 const FLOOR: Circle = { c: [55, -45], r: 73 };
 const LOBES: Circle[] = [{ c: [41, 35], r: 10 }, { c: [61, 38.5], r: 13 }, { c: [79, 30], r: 10.5 }];
-const BOUGH = 32.5;
-const FORK: V = [68, BOUGH];
+const BOUGH: Circle = { c: FLOOR.c, r: 78.5 };
+const onBough = (x: number): V => [x, BOUGH.c[1] + Math.sqrt(BOUGH.r ** 2 - (x - BOUGH.c[0]) ** 2)];
 const crown = less(
   any(all(any(...LOBES.map((lobe) => round(lobe.c, lobe.r))), outside(FLOOR)), stroke([38, 27], [25, 23.5])),
-  stroke([40, BOUGH], FORK),
-  stroke([50, BOUGH], [46, 40]),
-  stroke([59, BOUGH], [59.5, 42.5]),
-  stroke(FORK, [75.5, 36]),
-  stroke(FORK, [79, 27.5]),
+  line(BOUGH, onBough(40), onBough(80)),
+  round(onBough(40), W / 2),
+  round(onBough(80), W / 2),
+  stroke(onBough(50), [46, 40]),
+  stroke(onBough(59), [59.5, 42.5]),
+  stroke(onBough(68), [75.5, 36]),
 );
-const trunk = less(all(within(ruled([[53, 32], [66.5, 30], [58.5, 14], [53, 14]])), round(FLOOR.c, FLOOR.r - W)), outerGap);
-const needles = any(stroke([44, 22.5], [35, 20.5]), stroke([70, 22], [85.5, 15.5]), stroke([67, 18.5], [79.5, 11]));
+const trunk = less(
+  all(
+    any(within(ruled([[53, 32], [66.5, 30], [58.5, 14], [53, 14]])), stroke([54.5, 24.8], [35, 20.5]), stroke([62, 25.4], [85.5, 15.5]), stroke([60.5, 22.4], [79.5, 11])),
+    round(FLOOR.c, FLOOR.r - W),
+  ),
+  outerGap,
+);
 
 export function shochikubaiRindoBuild(c: Builder): void {
   c.guideCircle(C0, R);
@@ -87,11 +95,9 @@ export function shochikubaiRindoBuild(c: Builder): void {
     ink(c, "bamboo-grass", leaf);
     ink(c, "bamboo-grass", leaf, true);
   }
-  ink(c, "plum", stalk);
-  ink(c, "plum", blossom);
+  ink(c, "plum", any(blossom, stalk));
   for (const mirror of [false, true]) {
     ink(c, "pine", trunk, mirror);
     ink(c, "pine", crown, mirror);
-    ink(c, "pine", needles, mirror);
   }
 }
