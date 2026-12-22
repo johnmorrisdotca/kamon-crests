@@ -51,6 +51,7 @@ Why so strict: one traced crest can force every user of the package to change li
 - The guides are struck first, then the shapes in the order they would be inked, because the animation is made from that order.
 - Everything stays inside the 200 by 200 page, and the line weights are the package's (`scripts/construct/builder.ts`).
 - Every name and note is in English and Japanese, with the reading in hiragana. If you cannot write the Japanese, say so in the pull request and we will.
+- A new crest also needs its name in all six files under `scripts/i18n/` (`de.ts`, `es.ts`, `fr.ts`, `ko.ts`, `zh-Hans.ts` and `zh-Hant.ts`), or `pnpm data` stops with "Missing <lang> crest translation for <id>". A reader checks them in `docs/strings/<lang>/`.
 
 ## Where to start: easy crests first
 

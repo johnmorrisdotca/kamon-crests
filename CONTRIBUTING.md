@@ -128,6 +128,7 @@ and CI checks that it does.
 - **Cut holes with the even-odd rule.** A vein or a slit inside a leaf is a hole in the same path (`c.fill(part, path, "evenodd")`), wholly
   inside the shape; there are no masks, clips or colours in a crest.
 - **Words in both languages.** A new name, house or note has its Japanese, and its reading; say in the pull request if you cannot write it.
+- **The name in six more languages.** A new crest needs its name in all six files under `scripts/i18n/` (`de.ts`, `es.ts`, `fr.ts`, `ko.ts`, `zh-Hans.ts` and `zh-Hant.ts`), or `pnpm data` stops with "Missing <lang> crest translation for <id>". A reader checks them in `docs/strings/<lang>/`.
 - **Facts need a source.** A present-day user goes in `scripts/crests/used-by.ts` only with a public page that says so, and the day it was read.
   Leave out what you cannot source. Never draw a company's logo.
 - **Sizes**: a crest over the budget is listed in `docs/sizes.md`, and the size test holds the list; a crest over the ceiling stops the build.

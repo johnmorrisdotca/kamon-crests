@@ -5,6 +5,7 @@ import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 
 import { BUDGET_BYTES, CEILING_BYTES } from "../scripts/data-config";
+import { LOCALE_LANGUAGES } from "./languages";
 import { MANIFEST, RENAMED_IDS } from "./manifest";
 
 const KB = 1024;
@@ -26,6 +27,15 @@ describe("the built entries", () => {
     // /names is the table of every crest's two names: it too grows with the crests, and by no more than a crest's id and names.
     expect(size("dist/names.js")).toBeLessThan(0.5 * KB + 72 * MANIFEST.length);
     for (const file of ["dist/index.js", "dist/load.js", "dist/element.js", "dist/element-controls.js"]) expect(readFileSync(file, "utf8"), file).not.toContain("<path");
+  });
+
+  it("keep the catalogue translations out of the main entry, and import nothing into them", () => {
+    size("dist/index.js");
+    expect(readFileSync("dist/index.js", "utf8")).not.toContain("i18n");
+    for (const lang of LOCALE_LANGUAGES) {
+      size(`dist/i18n/${lang}.js`);
+      expect(readFileSync(`dist/i18n/${lang}.js`, "utf8"), lang).not.toMatch(/^\s*import\b|\bimport\(/m);
+    }
   });
 
   it("loads the grouped book and site index only when requested from /search", () => {

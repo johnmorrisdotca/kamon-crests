@@ -8,11 +8,17 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
-- **Catalogue translations in six languages.** Import `/i18n/fr`, `/i18n/de`, `/i18n/es`, `/i18n/ko`, `/i18n/zh-Hans` or `/i18n/zh-Hant` for descriptive crest names, motif family names and descriptions, chapter names, tag labels and short visual descriptions. Each language has its own entry. 紋の説明名、系統名とその説明、章名、タグ名、短い紋の説明を六つの言語で読めます。言語ごとに読み込めます。
+- **Catalogue translations in six languages.** Import `/i18n/fr`, `/i18n/de`, `/i18n/es`, `/i18n/ko`, `/i18n/zh-Hans` or `/i18n/zh-Hant` for `CREST_NAMES`, `MOTIF_FAMILY_NAMES`, `MOTIF_FAMILY_DESCRIPTIONS`, `CHAPTER_NAMES`, `TAG_NAMES` and `CREST_DESCRIPTIONS` (short visual descriptions of some crests). Each language has its own entry. Their types, `LocaleLanguage` and `LOCALE_LANGUAGES` come from `/manifest`. 紋の説明名、系統名とその説明、章名、タグ名、一部の紋の短い説明を六つの言語で読めます。言語ごとに読み込めます。型と言語の一覧は `/manifest` から読み込めます。
 
 ### Changed
 
 - **Review sheets by language and family.** Each language has an index and a `CHANGED.md` with new or revised strings since the last release. Captions, controls and part names are beside the catalogue sheets. 翻訳の確認表を言語と系統ごとに分けました。各言語の目次から、前のリリース以降に加わった文や変わった文を確認できます。手順の文、操作ボタンの名前、部品名も同じ場所にあります。
+
+### Fixed
+
+- **The flower counts in six English paulownia names.** `gosan-no-kiri`, `gosan-oni-kiri`, `maru-ni-gosan-oni-kiri`, `kage-gosan-no-kiri` and `kokumochi-gosan-no-kiri` now say three-five-three, and `goshichi-no-kiri` says five-seven-five. 桐の紋六つの英語名で、花の数を直しました。五三桐の五つは「3・5・3」、五七桐は「5・7・5」です。
+- **22 part names in six languages.** They were missing in Simplified and Traditional Chinese, German, French, Spanish and Korean, and are now there. 六つの言語で抜けていた部品名22件を加えました。
+- **`termName("book")` and `termName("variant")`** return the name of the origin instead of the id. `termName("book")` と `termName("variant")` は、id ではなく出どころの名前を返すようになりました。
 
 ## [1.20.0] - 2026-12-22
 
