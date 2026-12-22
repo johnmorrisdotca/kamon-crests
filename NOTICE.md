@@ -1473,3 +1473,12 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 丸に三つ笹 (`maru-ni-mitsu-sasa`) was measured from [frame 37 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/37) (left page, second row, fourth column from the right, 丸に三ッささ), read on 2026-12-22. 1892年の紋帳37コマ（左頁、二段目、右から四列目「丸に三ッささ」）を2026年12月22日に読み、寸法を測りました。
 
 吉田笹 (`yoshida-zasa`) was measured from [frame 38 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/38) (right page, second row, third column from the right, 吉田さゝ), read on 2026-12-22. 1892年の紋帳38コマ（右頁、二段目、右から三列目「吉田さゝ」）を2026年12月22日に読み、寸法を測りました。
+氷雪輪 (`kori-yukiwa`) was measured from [frame 41 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/41) (left page, fourth row, fourth column from the right, こほりゆきワ), read on 2026-12-22. 1892年の紋帳41コマ（左頁、四段目、右から四列目「こほりゆきワ」）を2026年12月22日に読み、寸法を測りました。
+
+丸雪輪 (`maru-yukiwa`) was measured from [frame 41 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/41) (right page, fourth row, fourth column from the right, ゆきワ), read on 2026-12-22. 1892年の紋帳41コマ（右頁、四段目、右から四列目「ゆきワ」）を2026年12月22日に読み、寸法を測りました。
+
+山谷の雪輪 (`yamatani-no-yukiwa`) was measured from [frame 41 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/41) (left page, first row, second column from the right, 山谷のゆきわ), read on 2026-12-22. 1892年の紋帳41コマ（左頁、一段目、右から二列目「山谷のゆきわ」）を2026年12月22日に読み、寸法を測りました。
+
+織り四つ山形 (`yotsu-yamagata-ori`) was measured from [frame 28 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/28) (left page, fourth row, second column from the right, 四ッ山がた), read on 2026-12-22. 1892年の紋帳28コマ（左頁、四段目、右から二列目「四ッ山がた」）を2026年12月22日に読み、寸法を測りました。
+
+丸に一つ鱗 (`maru-ni-hitotsu-uroko`) was measured from [frame 25 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/25) (left page, first row, third column from the right, 丸ニ一ッうろこ), read on 2026-12-22. 1892年の紋帳25コマ（左頁、一段目、右から三列目「丸ニ一ッうろこ」）を2026年12月22日に読み、寸法を測りました。

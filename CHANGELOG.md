@@ -64,6 +64,11 @@ All notable changes to this project are written here. The format follows
 - **三つ茶の実 (`mitsu-cha-no-mi`).** Three tea fruits turned towards the centre, their leaves and stalks following one circle, from the 三ッ茶のみ cell (frame 12) of the 1892 crest book. 1892年の紋帳の12コマの「三ッ茶のみ」から、実を中心へ向け、葉と茎の外側が一つの円になる三つ茶の実を描きました。
 - **違い大根 (`chigai-daikon`).** Two daikon with soft, wavy leaves, their roots crossed at the foot, from the ちがひ大根 cell (frame 20) of the 1892 crest book. 1892年の紋帳の20コマの「ちがひ大根」から、やわらかく波うつ葉の大根二本を、根を下で交差させて描きました。
 - **石持ち宝珠 (`kokumochi-hoju`).** A sacred jewel with its band of flames, white on a black disc, from the 石持ニほたま cell (frame 21) of the 1892 crest book. 1892年の紋帳の21コマの「石持ニほたま」から、黒い円に白く抜いた宝珠と炎を描きました。
+- **氷雪輪 (`kori-yukiwa`).** Two tiers of six pointed petals round a six-pointed star, in a toothed outline, from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、とがった花びらを六枚ずつ二重に重ね、まん中に六つの先を持つ星を置き、外の輪郭に歯を立てた紋を描きました。
+- **丸雪輪 (`maru-yukiwa`).** A whole disc with twelve round bumps on its edge and a small white round under the crown of each wide bump, from the cell labelled ゆきワ in frame 41 of the 1892 crest book. 1892年の紋帳の41コマ「ゆきワ」から、縁に大小十二の丸い山が並び、大きい山ごとに小さな白い丸を抜いた、中まで塗った雪輪を描きました。
+- **山谷の雪輪 (`yamatani-no-yukiwa`).** A star of six lozenges with a jagged leaf of ruled lines standing in each of its notches, from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、六つの菱の星のくぼみごとに、定規の線で作るぎざぎざの葉を立てた山谷の雪輪を描きました。
+- **織り四つ山形 (`yotsu-yamagata-ori`).** Four chevron bands woven in two pairs, two closing a lozenge and two with their points at the centre, from the second cell labelled 四ッ山がた in frame 28 of the 1892 crest book. 1892年の紋帳の28コマ「四ッ山がた」から、菱形を作る二つの山形と、先を中心で合わせた二つの山形を、上下に組んで描きました。
+- **丸に一つ鱗 (`maru-ni-hitotsu-uroko`).** One flat triangle in a ring, from frame 25 of the 1892 crest book. 1892年の紋帳の25コマから、輪の中に平たい三角形を一つ置いた紋を描きました。
 
 ## [1.18.0] - 2026-12-21
 
