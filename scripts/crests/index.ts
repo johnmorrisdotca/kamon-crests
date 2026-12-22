@@ -354,5 +354,7 @@ import * as headwear from "./headwear.ts";
 modules.push(headwear);
 import * as nasubi from "./nasubi.ts";
 modules.push(nasubi);
+import * as ran from "./ran.ts";
+modules.push(ran);
 
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
