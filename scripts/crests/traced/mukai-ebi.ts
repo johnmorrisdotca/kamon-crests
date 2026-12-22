@@ -16,7 +16,7 @@ M49.6 131.6C48.3 132.8 49.1 134.7 50.8 134.7C52.6 134.7 53.4 132.5 52.0 131.4C51
 M32.7 135.6C31.9 136.4 31.8 137.1 32.5 138.0C33.6 139.4 35.8 138.6 35.8 136.8C35.8 135.1 34.0 134.3 32.7 135.6Z
 `);
 
-export function musubiEbiBuild(c: Builder): void {
+export function mukaiEbiBuild(c: Builder): void {
   c.precision(1);
   c.guideCircle(C0, R);
   c.guideCircle([100, 100], 62);

@@ -1503,4 +1503,4 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 
 海老の丸 (`ebi-no-maru`) was vectorised from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, first row, second column from the right, 海老の丸), read on 2026-12-22. 1892年の紋帳43コマ（右頁、一段目、右から二列目「海老の丸」）を2026年12月22日に読み、図の線を描き起こしました。
 
-結び海老 (`musubi-ebi`) was vectorised from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, fourth row, first column from the right, むすびえび), read on 2026-12-22. 1892年の紋帳43コマ（右頁、四段目、右から一列目「むすびえび」）を2026年12月22日に読み、図の線を描き起こしました。
+向かい海老 (`mukai-ebi`) was vectorised from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, fourth row, first column from the right, むかひゑび), read on 2026-12-22. 1892年の紋帳43コマ（右頁、四段目、右から一列目「むかひゑび」）を2026年12月22日に読み、図の線を描き起こしました。
