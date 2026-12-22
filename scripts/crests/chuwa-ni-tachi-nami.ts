@@ -6,7 +6,7 @@ export const chuwaNiTachiNami = defineCrest({
   id: "chuwa-ni-tachi-nami",
   name: { en: "Standing waves in a medium ring", ja: "中輪に立ち波" },
   reading: "ちゅうわにたちなみ",
-  romaji: "chuwa ni tachi nami",
+  romaji: "chūwa ni tachi nami",
   frame: "ring-medium",
   motifs: [{ motif: "wave", count: 4, arrangement: "stacked" }],
   families: [],
