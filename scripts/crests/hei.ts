@@ -1,5 +1,6 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { ipponHeiBuild } from "./drawn/ippon-hei.ts";
+import { warikakeIpponHeiBuild } from "./drawn/warikake-ippon-hei.ts";
 import { defineCrest } from "./util.ts";
 
 export const ipponHei = defineCrest({
@@ -19,4 +20,26 @@ export const ipponHei = defineCrest({
     "From the cell, in its pixels (1.6 to a unit; the centre on the fold line, with the head's tip and the outer streamers' lowest outer corners on the layout circle). The cell folds onto itself about an upright line, which was found by turning and sliding a mirror image of the cell until it fitted best; the tilt that fitted best was none. What was read as the intent: a wand that is the same on both sides, each corner the mean of the cell's two sides, and the bands' three arcs about one centre. The two sides of the print differ: the right side's bands stand 6 to 7 pixels higher than the left's, and its outer streamer is shorter (its foot 23 pixels higher). Ours takes the mean of each pair of corners: the outer streamer's corners moved by about 8 units at most (12.8 pixels) to reach it, the middle and inner streamers' by up to 4, the head's corners by up to 2. The head: the print's tip stands 5 pixels left of the fold line and its two top edges lean unequally; ours has its tip on the line, the shoulders 29.5 pixels either side (left 31.5, right 27.6) and the foot 20 either side (left 18.5, right 21.5), the foot's printed line 141 pixels down. The staff: printed lines at 205 and 217.5 pixels (a centre 0.75 right of the fold), from 81 down to 308; ours is centred, 12.5 pixels (8 units) between the lines' middles. The bands: the three arcs, both sides together, fit circles about one point on the fold line within 2 to 4 pixels (the 4 being the two sides' difference in height); with that point on the head's tip, radii of 122.5, 90.2 and 54.9 pixels, within 1.9, 3.9 and 3.6; ours are struck from the tip, at 76.5, 56.5 and 34.5. The bands' straight top edges and the upper band's end are the mean of the two sides' fitted lines. The streamers: every fold and side was fitted as a line to the printed line's middle, and each corner is where two meet. The left side's outer streamer shows a short step (16 pixels) where its first fold meets the middle streamer; the right side has none, and ours takes the mean corner, with no step. Where two neighbouring streamers' sides come near the bands' arc, a few printed lines stop 3 to 5 pixels short of it; they are read as reaching it, since a line that stopped short would leave a streamer's outline open. The print's lines are about 2.5 pixels wide; ours are white lines 2.5 units (4 pixels) wide down their middles, the family's usual white line, so a little heavier than the print's. No Commons picture was used.",
   source: { ...SHINSEN_MONCHO, frame: 10, place: { en: "left page, second row, fourth column from the right: 一本幣", ja: "左頁、二段目、右から四列目「一本幣」" }, read: "2026-12-07", measured: true },
   build: ipponHeiBuild,
+});
+
+export const warikakeIpponHei = defineCrest({
+  id: "warikake-ippon-hei",
+  name: { en: "Single gohei wand with split streamers", ja: "割り掛け一本幣" },
+  reading: "わりかけいっぽんへい",
+  romaji: "warikake ippon hei",
+  frame: "none",
+  motifs: [{ motif: "hei", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["わりかけ一本へい"],
+  construction: {
+    en: "A staff stands up the middle in front of a tall five-sided head. On each side three four-sided blocks of paper step outward and down from beside the head, each lying over the next. Under the first block the paper is split into two strips of three blocks each; the middle block of the strip by the staff has a fold across its corner. The head's tip stands on the top of the layout circle, its shoulders 17.5 either side at 89 and its foot 12.5 either side at 22. The staff is 8 wide, from 68, inside the head, down to -95.5. One side is drawn from corners read from the cell and turned over for the other, and the right side's first block alone has a line down it, from its upper corner by the head to the split between the strips; every printed line is a white line 2.5 wide, with sharp corners.",
+    ja: "背の高い五角形の頭の前に、串がまっすぐ立ちます。左右それぞれに、四角い紙が三枚、頭の横から外へ下へと段になり、上の紙が次の紙に重なります。一枚目の下では紙が二本に分かれ、それぞれ三枚ずつ下がります。串に近いほうの二枚目には、角を横切る折り目があります。頭の先は割り付けの円のいちばん上にあり、肩は左右に17.5、高さ89、下の角は左右に12.5、高さ22です。串は幅8で、頭の中の高さ68から、下は-95.5までです。片側を図から読んだ角で描き、裏返してもう片側にします。右側の一枚目にだけ、頭の横の上の角から、下で紙が二本に分かれる所まで、斜めの線を入れます。図の線はすべて幅2.5の白い線にし、角はとがらせます。",
+  },
+  measured: "The cell is an outline drawing about 310 pixels high, 1.615 pixels to a unit, with the head's tip and the staff's foot on the layout circle. Each corner is the mean of the cell's two sides. Most pairs of corners differ by up to about 7 units, and the feet of the lowest blocks by about 11: they hang to -58 on the left and -47 on the right. On the left the first block is 20 wide and stands clear of the head; on the right it is 13 wide at the top and has a slanting line down it. The first block reaches from 66.5 down to 28.5, the second from 41.5 to 0.5 and the third from 10.5 to -27, 84 from the upright at its outer foot. The two strips hang from 28.5 to about -50.",
+  note: {
+    en: "The paper and the staff are ink and each printed line is a white line, as the single wand (一本幣) has them. The print's two sides are unlike; one side was drawn from the mean of each pair of corners and turned over, so neither printed side is matched exactly. The slanting line down the right side's first block, which carries the split between the two strips up to the block's upper corner, is kept as a white line on the right only; the left side's first block is plain, as the print has it, so the two first blocks have the same outline but are not alike inside.",
+    ja: "紙と串を墨にし、図の線は白い線にしました。一本幣と同じ描き方です。図は左右で形が違うので、左右の角を平均して片側を描き、裏返しました。そのため、図の左右どちらともぴったりは合いません。右側の一枚目にある斜めの線は、下の二本の分かれ目を上の角までのばした線で、右側だけに白い線で入れました。左側の一枚目は、図のとおり線がありません。そのため、左右の一枚目は輪郭は同じですが、中は同じではありません。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 10, place: { en: "left page, third row, fourth column from the right: わりかけ一本へい", ja: "左頁、三段目、右から四列目「わりかけ一本へい」" }, read: "2026-12-22", measured: true },
+  build: warikakeIpponHeiBuild,
 });

@@ -73,6 +73,11 @@ All notable changes to this project are written here. The format follows
 - **四つ錨 (`yotsu-ikari`).** Two large anchors above and below and two small ones at the sides, their shanks meeting at a square block. Measured from frame 7 of the 1892 crest book. 1892年の紋帳7コマの「四ッいかり」を測って描きました。大きい錨を上下に、小さい錨を左右に置き、柄を真ん中の四角でつなぎます。
 - **三つ割り錨 (`mitsu-wari-ikari`).** Three anchors split down the shank turn round a ring made of their shanks, each with a half-round eye on the ring. Measured from frame 7 of the 1892 crest book. 1892年の紋帳7コマの「三ッワリいかり」を測って描きました。柄で割った錨を三つ、柄を輪にして回し、それぞれ輪の上に半円の環を置きます。
 - **一つ綱錨 (`hitotsu-tsuna-ikari`).** One anchor inside a twisted rope ring whose ends cross at the foot and tie a bow at the anchor’s eye. Measured from frame 7 of the 1892 crest book. 1892年の紋帳7コマの「一ッつないかり」を測って描きました。撚り綱の輪の中に錨を一つ置き、綱の両端を下で交差させ、錨の環のところで蝶結びにします。
+- **糸輪に丸袋 (`itowa-ni-maru-fukuro`).** A round drawstring bag with its cord tied in a bow, in a thread ring, from frame 32 of the 1892 crest book. 1892年の紋帳の32コマ「糸ワニ丸ふくろ」から、ひもをちょう結びにした丸い袋を糸輪の中に描きました。
+- **三つ袋 (`mitsu-fukuro`).** Three drawstring bags, pouches to the middle and open mouths round the outside, from frame 32 of the 1892 crest book. 1892年の紋帳の32コマ「三ッふくろ」から、胴を中心に向け、口を外に開いた袋を三つ描きました。
+- **三つ花守り (`mitsu-hana-mamori`).** An amulet of two crossed scrolls on a ring with a hooked band above, a ribbon on the right, a round-headed band on the left and a leaf below, from frame 31 of the 1892 crest book. 1892年の紋帳の31コマ「三ッ花まもり」から、輪の上で交差する二本の巻物に、上のかぎ形の帯、右のリボン、左の丸い頭の帯、下の葉をそえた守りを描きました。
+- **たてまもり (`tate-mamori`).** An amulet of two upright scrolls held by a band with four-eyed lozenges, on a thin ring, with a hooked band above, a curled band on the left, a scalloped leaf on the right and two pointed lobes below, from frame 32 of the 1892 crest book. 1892年の紋帳の32コマ「たてまもり」から、四つ目の菱のある帯でとめた縦の巻物二本を細い輪に重ね、上のかぎ形の帯、左の巻いた帯、右の葉、下の二枚の葉をそえた守りを描きました。
+- **割り掛け一本幣 (`warikake-ippon-hei`).** A single gohei wand whose paper steps outward in three blocks a side and hangs split into two strips under the first, from frame 10 of the 1892 crest book. 1892年の紋帳の10コマ「わりかけ一本へい」から、紙が左右に三段になり、一枚目の下で二本に分かれて下がる一本幣を描きました。
 
 ## [1.18.0] - 2026-12-21
 

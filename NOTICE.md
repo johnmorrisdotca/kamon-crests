@@ -87,6 +87,8 @@ at a time, and through the same scan's public-domain copy on Wikimedia Commons (
 | --- | --- | --- |
 | `chuwa-ni-hitotsu-ikari` | 7 | right page, third row, fourth column from the right: 中ワニ一ッいかり |
 | `gion-mamori-bishi` | 31 | left page, first row, fourth column from the right: きおん守ひし |
+| `mitsu-hana-mamori` | 31 | left page, fourth row, third column from the right: 三ッ花まもり |
+| `tate-mamori` | 32 | right page, first row, first column from the right: たてまもり |
 | `maru-ni-mitsu-rinpo-kuzushi` | 13 | left page, first row, second column from the right: 丸ニ三ッりんぼう崩 |
 | `rinpo-bishi` | 13 | left page, third row, second column from the right: りんぼうひし |
 | `kagi-bishi` | 17 | right page, first row, fourth column from the right: かぎびし |
@@ -124,6 +126,8 @@ at a time, and through the same scan's public-domain copy on Wikimedia Commons (
 | `teasobi-uchiwa` | 26 | right page, second row, third column from the right: 手あそびうちは |
 | `hosowa-ni-futatsu-fukuro` | 32 | left page, first row, second column from the right: 細ワニ二ッ袋 |
 | `itowa-ni-kaku-fukuro` | 32 | left page, third row, second column from the right: 糸ワニ角袋 |
+| `itowa-ni-maru-fukuro` | 32 | left page, second row, second column from the right: 糸ワニ丸ふくろ |
+| `mitsu-fukuro` | 32 | left page, third row, first column from the right: 三ッふくろ |
 | `mitsu-tachi-tessen` | 34 | left page, first row, fourth column from the right: 三ッたちてつせん |
 | `itowa-ni-tsuchi` | 23 | right page, second row, first column from the right: 糸ワニつち |
 | `yuiwata` | 42 | right page, third row, first column from the right: ゆひワた |
@@ -1401,6 +1405,8 @@ The other hawk-feather crests were redrawn from their own cells of the 1892 cres
 五つ中啓扇 (`itsutsu-chukei-ogi`) was measured from frame 35 of the 1892 crest book (right page, fourth row, fourth column from the right, 五ツちうけいあふぎ).
 松葉車 (`matsuba-guruma`) was measured from frame 31 of the 1892 crest book (right page, second row, third column from the right, 松葉くるま).
 一本幣 (`ippon-hei`) was measured from frame 10 of the 1892 crest book (left page, second row, fourth column from the right, 一本幣).
+
+割り掛け一本幣 (`warikake-ippon-hei`) was measured from frame 10 of the 1892 crest book (left page, third row, fourth column from the right, わりかけ一本へい), read on 2026-12-22.
 割り桐 (`wari-giri`) was measured from frame 38 of the 1892 crest book (left page, first row, third column from the right, わりきり).
 
 ## Not copyright: two notes on the crests themselves
