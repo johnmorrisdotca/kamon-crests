@@ -988,14 +988,15 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 横見梅 (`yokomi-ume`) was measured from frame 25 of the 1892 crest book (left page, first row, first column from the right).
 中巴菱 (`chu-tomoe-bishi`) was measured from frame 11 of the 1892 crest book (right page, second row, fourth column from the right).
 三つ寄せ松葉 (`mitsuyose-matsuba`) was measured from frame 31 of the 1892 crest book (right page, second row, fourth column from the right).
-三つ唐環 (`mitsu-kara-kan`) was measured from frame 27 of the 1892 crest book (left page, first row, second column from the right).
-
 丸に違い柊 (`maru-ni-chigai-hiiragi`) was measured from frame 44 of the 1892 crest book (right page, third row, second column from the right).
-
+向こう梅崩し (`muko-ume-kuzushi`) was measured from frame 25 of the 1892 crest book (right page, third row, first column from the right: むかふ梅くづし).
+三つ唐環 (`mitsu-kara-kan`) was measured from frame 27 of the 1892 crest book (left page, first row, second column from the right).
+向かい鶴 (`mukai-zuru`) was measured from frame 22 of the 1892 crest book (right page, first row, second column from the right: 向ひ鶴).
 太閤桐 (`taiko-kiri`) was measured from frame 38 of the 1892 crest book (left page, second row, fourth column from the right).
+中向かい鶴 (`chu-mukai-zuru`) was measured from frame 21 of the 1892 crest book (left page, second row, fourth column from the right: 中向ひ鶴).
 中輪に割り亀甲 (`chuwa-ni-wari-kikko`) was measured from frame 40 of the 1892 crest book (left page, first row, fourth column from the right).
-
 梔子菱 (`kuchinashi-bishi`) was measured from frame 27 of the 1892 crest book (left page, fourth row, fourth column from the right).
+抱き竹の丸 (`daki-take-no-maru`) was measured from frame 37 of the 1892 crest book (left page, second row, second column from the right: だき竹の丸).
 
 ## Not copyright: two notes on the crests themselves
 
