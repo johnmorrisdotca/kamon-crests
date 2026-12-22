@@ -114,7 +114,6 @@ at a time, and through the same scan's public-domain copy on Wikimedia Commons (
 | `hanagata-izutsu` | 6 | right page, first row, second column from the right: 花形いづつ |
 | `sumitate-izutsu` | 6 | right page, third row, first column from the right: 角立いづつ |
 | `sumitate-hoso-izutsu` | 6 | right page, fourth row, first column from the right: 角立細いづつ |
-| `ireko-kan-izutsu` | 27 | left page, third row, third column from the right: 入子くワん井づつ |
 | `oawase-mitsu-kuwagata` | 28 | right page, first row, first column from the right: 尾合せ三ッくわがた |
 | `korin-tachibana` | 20 | right page, fourth row, fourth column from the right: 光林橘 |
 | `teasobi-uchiwa` | 26 | right page, second row, third column from the right: 手あそびうちは |
