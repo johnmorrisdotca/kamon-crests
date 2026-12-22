@@ -70,9 +70,6 @@ const SHELL: { r: [number, number, number, number]; reach: number; line: number 
 /** The three shells of 三ッきっこう (frame 41, right page, first row, second column): their places on the page, their four radii, the flowers' reach and their white lines. */
 const SHELLS: { at: Pt[]; r: [number, number, number, number]; reach: number; line: number } = { at: [[100, 51], [142, 124], [58, 124]], r: [47, 31.5, 27.5, 24.5], reach: 20, line: 1.5 };
 
-/** The three shells of 三ッきっこう (frame 41), their places on the page, their four radii and the flowers' reach. */
-const MITSUMORI: { at: Pt[]; r: [number, number, number, number]; reach: number } = { at: [[100, 51], [142, 124], [58, 124]], r: [47, 33, 30, 28], reach: 22 };
-
 /** A place on the page brought `k` of the way from the crest's centre. */
 const toward = (at: Pt, k: number): Pt => [C0[0] + (at[0] - C0[0]) * k, C0[1] + (at[1] - C0[1]) * k];
 
@@ -215,8 +212,11 @@ export const itowaNiMitsumoriKikkoNiHanabishi = defineCrest({
   },
   build(c) {
     const k = (c.ring("ring-thread") - RING_GAP) / 96;
-    const r = MITSUMORI.r.map((one) => one * k) as [number, number, number, number];
-    for (const at of MITSUMORI.at) kikkoHanabishi(c, toward(at, k), r, MITSUMORI.reach * k);
+    const r = SHELLS.r.map((one) => one * k) as [number, number, number, number];
+    for (const at of SHELLS.at) {
+      kikkoShell(c, toward(at, k), r);
+      shellFlower(c, "flower-lozenge", toward(at, k), SHELLS.reach * k, SHELLS.line * k);
+    }
   },
 });
 
