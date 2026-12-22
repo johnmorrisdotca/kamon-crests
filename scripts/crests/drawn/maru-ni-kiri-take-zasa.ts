@@ -25,10 +25,16 @@ function cut(a: V, b: V, bow: number, from = 0, to = 1): Region {
   return thickArc(edge.c, edge.r, LINE, Math.min(at(from), at(to)), Math.max(at(from), at(to)));
 }
 
-/** One leaf from its base to its tip: `left` and `right` are how far each edge bows out, and the midrib runs between them. */
-function leaf(base: V, tip: V, left: number, right: number): Region[] {
+// One blade gives all five leaves: its upper edge bows out by 0.13 of its length and its lower edge by 0.09.
+const UPPER = .13;
+const LOWER = .09;
+
+/** One leaf from its base to its tip, the one blade at this length, with the midrib between its edges. */
+function leaf(base: V, tip: V): Region[] {
   const a = point(base);
   const b = point(tip);
+  const length = Math.hypot(b[0] - a[0], b[1] - a[1]);
+  const [left, right] = b[0] > a[0] ? [UPPER * length, LOWER * length] : [LOWER * length, UPPER * length];
 
   return carve([[bowedArc(a, b, left), bowedArc(b, a, right)]], [cut(a, b, (left - right) / 2, .1, .9)]);
 }
@@ -49,7 +55,15 @@ const cane: Region = [
 ];
 const upright = (x: number, top: number, bottom: number) => thickSeg(point([AXIS + x, top]), point([AXIS + x, bottom]), LINE);
 const flutes = [upright(-41, -94, -40), upright(-26, -82, -40), upright(26, -82, -40), upright(41, -94, -40)];
-const foot = [upright(-39, 66, 100), upright(-19, 66, 100), upright(2, 96, 106), upright(21, 96, 106), upright(41, 96, 106)];
+const slant = (from: V, to: V) => thickSeg(point([AXIS + from[0], from[1]]), point([AXIS + to[0], to[1]]), LINE);
+// Two long grooves fork above the rim, and three short marks hook into it.
+const foot = [
+  upright(-39, 66, 97), slant([-39, 97], [-50, 104]), slant([-39, 97], [-24, 110]),
+  upright(-19, 66, 94), slant([-19, 94], [-30, 104.8]), slant([-19, 94], [-5, 110]),
+  upright(2, 96, 104), slant([2, 104], [10, 110]),
+  upright(21, 96, 104), slant([21, 104], [29, 110]),
+  upright(41, 96, 110),
+];
 const rim = cut(point([AXIS - FOOT - 2, 110]), point([AXIS + FOOT + 2, 110]), -3);
 
 // Two pointed sheaths stand on the lower joint, the first with a twig.
@@ -57,20 +71,20 @@ function sheath(left: V, apex: V, right: V): Region {
   return [bowedArc(point(left), point(apex), -1.5), bowedArc(point(apex), point(right), -1.5), seg(point(right), point(left))];
 }
 const sheaths = [sheath([0, 47], [16, 31], [32, 47]), sheath([32, 47], [46, 31], [62, 47])];
-const twig = thickSeg(point([16, 40]), point([16, 13]), 5);
+const twig = thickSeg(point([16, 33]), point([16, 13]), LINE);
 
 /** A cut bamboo cane in a ring, with five long leaves falling from its upper joint: three to the left and two to the right. */
 export function maruNiKiriTakeZasaBuild(c: Builder): void {
   c.precision(3);
   c.ring("ring-thin", R, RING * K);
   layerParts(c, () => {
-    fillPart(c, bamboo, carve([cane], [...flutes, ...foot, rim]), { k: K });
-    fillPart(c, bamboo, carve([...sheaths, twig], []), { k: K }, PAPER);
+    fillPart(c, bamboo, carve([cane], [...flutes, ...foot, rim, twig]), { k: K });
+    fillPart(c, bamboo, sheaths, { k: K }, PAPER);
     bambooJoint.build(c, vmul(point([AXIS, 53]), K), 0, 124 * K, { motif: bamboo, keyline: PAPER, height: 11 * K });
-    fillPart(c, sasa, leaf([2, -38], [121, 9], 15, 9), { k: K }, PAPER);
-    fillPart(c, sasa, leaf([2, -32], [83, 52], 17, 14), { k: K }, PAPER);
-    fillPart(c, sasa, leaf([-2, -46], [-146, -13], 6, 22), { k: K }, PAPER);
-    fillPart(c, sasa, leaf([-3, -44], [-140, 34], 12, 19), { k: K }, PAPER);
-    fillPart(c, sasa, leaf([-2, -40], [-93, 49], 22, 16), { k: K }, PAPER);
+    fillPart(c, sasa, leaf([2, -38], [121, 9]), { k: K }, PAPER);
+    fillPart(c, sasa, leaf([2, -32], [83, 52]), { k: K }, PAPER);
+    fillPart(c, sasa, leaf([-2, -46], [-152, -11.6]), { k: K }, PAPER);
+    fillPart(c, sasa, leaf([-3, -44], [-140, 34]), { k: K }, PAPER);
+    fillPart(c, sasa, leaf([-2, -40], [-93, 49]), { k: K }, PAPER);
   }, true);
 }
