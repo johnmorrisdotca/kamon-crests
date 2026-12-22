@@ -1,5 +1,6 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { itowaNiYotsuRindoBuild, mitsubaRindoBuild, shippoRindoBuild } from "./drawn/gentian-leaves.ts";
+import { mitsuRindoBuild } from "./drawn/gentian-sprays.ts";
 import { defineCrest } from "./util.ts";
 
 export const mitsubaRindo = defineCrest({
@@ -54,4 +55,22 @@ export const shippoRindo = defineCrest({
   measured: "The outer circle is about 301 pixels across and the four border flowers reach a little beyond it. The centre flower spans about 151 pixels between its tips. The layout uses a circle 170 across and a centre flower 90 across. The book’s four curved divisions become compass arcs, with the border flowers placed on the axes.",
   source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "right page, fourth row, second column from the right: 七宝りんだう", ja: "右頁、四段目、右から二列目「七宝りんだう」" }, read: "2026-11-26", measured: true },
   build: shippoRindoBuild,
+});
+
+export const mitsuRindo = defineCrest({
+  id: "mitsu-rindo",
+  name: { en: "Three gentians", ja: "三つ竜胆" },
+  reading: "みつりんどう",
+  romaji: "mitsu rindō",
+  frame: "none",
+  motifs: [{ motif: "gentian", count: 3, arrangement: "radial" }, { motif: "bamboo-grass", count: 15, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッりんだう"],
+  construction: {
+    en: "Three sprays of bamboo grass and gentian stand with their flowers outward and their leaves towards the centre. In each, a broad middle leaf with a round top runs to the centre, a leaf on either side reaches the neighbouring spray's leaf, and an outer leaf on either side closes the outline. A five-pointed flower sits on a small calyx at the neck, and a smaller flower seen from the side shows over each outer leaf. A leaf in front is parted from the one behind by a hairline of paper.",
+    ja: "笹竜胆を三つ、花を外に、葉を中心に向けて置きます。まん中の葉は上を丸くして中心まで伸ばし、その両側の葉はとなりの笹竜胆の葉と先を合わせ、いちばん外の葉が全体の輪郭を作ります。葉の付け根の小さな萼の上に、先のとがった花びら五枚の花を置き、外の葉の上から、横から見た小さな花をのぞかせます。手前の葉と後ろの葉の間は、細い白い線で分けます。",
+  },
+  measured: "Read at the frame's full size, 1.56 pixels to a unit, the centre where the three middle leaves meet. In the upper spray the middle leaf runs from the neck 60 above the centre down to the centre and is 30 wide, its top round. The leaves beside it end 59 from the centre and the outer leaves 93 from the centre, both on the lines 60 degrees to either side of the spray's axis, where they meet the neighbouring spray's leaves; they are about 22 and 21 wide (the print's range from 14 to 25). The calyx is 16 wide and about 9.5 tall. The flower's heart is 79 above the centre, its upright tip 17 from the heart, its side tips 25 to either side and 4 above the heart, its lower tips 16.5 to either side and 14.5 below, the corners between them at 10.5 to either side and 8.5 above, 14.5 to either side and 4.5 below, and 9 below on the axis; a curved line 20 long marks its face. A side flower's middle tip stands 42.5 to the side and 84.5 above the centre, its side tips 14 to either side and 7 lower, the corners between them 6.3 to either side and 9.3 lower. The three sprays are made equal turns of the upper one and each spray is made symmetric. The book prints the crest in outline; the leaves and flowers are solid here, with the midribs and the lines between overlapping parts left as paper 1.15 wide.",
+  source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "right page, second row, second column from the right: 三ッりんだう", ja: "右頁、二段目、右から二列目「三ッりんだう」" }, read: "2026-12-22", measured: true },
+  build: mitsuRindoBuild,
 });
