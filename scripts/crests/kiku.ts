@@ -14,6 +14,7 @@ import { kikuEdaMaruBuild } from "./drawn/kiku-eda-maru.ts";
 import { mitsubaGikuBuild } from "./drawn/mitsuba-giku.ts";
 import { hashikiGikuBuild } from "./drawn/hashiki-giku.ts";
 import { fusenRyoGikuBuild } from "./drawn/fusen-ryo-giku.ts";
+import { hatsukiKikuBishiBuild } from "./drawn/hatsuki-kiku-bishi.ts";
 
 export const kikuSui = defineCrest({
   id: "kiku-sui",
@@ -643,4 +644,22 @@ export const fusenRyoGiku = defineCrest({
   measured: "Frame 39: the circle is a thin line, about 0.025 of the diameter. The middle flower has twelve petals that reach 0.40 of the radius, round a small centre with a dot. The top and bottom fans have seven petals each, in wedges of 42, 23, 13 and 12 degrees out from the fan's middle, with round ends that stop on a nearly level line; the print cuts the left and right fans with five or six broader petals, and all four are drawn as the seven-petal fan. The outer petal of each fan is about 3 shorter than the print's, so that neighbouring fans stand clear of each other and of the leaf tip between them. Each of the four leaves has a pointed middle lobe that reaches 0.90 of the radius and a round lobe to either side; in the print the middle lobe is 6 to 13 wide at the same height and the veins differ from leaf to leaf, so one mean leaf, exactly symmetric, is turned to the four places. Every printed line is a white line 1.6 wide between solid fills.",
   source: { ...SHINSEN_MONCHO, frame: 39, place: { en: "left page, fourth row, first column from the right: ふせんりやう菊", ja: "左頁、四段目、右から一列目「ふせんりやう菊」" }, read: "2026-12-22", measured: true },
   build: fusenRyoGikuBuild,
+});
+
+export const hatsukiKikuBishi = defineCrest({
+  id: "hatsuki-kiku-bishi",
+  name: { en: "Chrysanthemum lozenge with leaves", ja: "葉付き菊菱" },
+  reading: "はつききくびし",
+  romaji: "hatsuki kiku bishi",
+  frame: "none",
+  motifs: [{ motif: "chrysanthemum", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["菊びし", "菊菱"],
+  construction: {
+    en: "A lozenge is outlined by a thin line. Half a chrysanthemum fans up from the lower corner: seven petals parted by white lines ruled from the corner, with rounded tops, round a small heart. Three leaves with white veins lie above it: a long one along the upper left side, a broad one in the middle with its tip under the long one, and a small one in the right corner. The paper between the leaves and above the petals is left white.",
+    ja: "細い線の菱の中に、下の角から菊の花の半分を扇のように開きます。花びらは七枚で、角から引いた白い直線で分け、先を弧で丸くし、角に小さな丸い中心を置きます。その上に、白い葉脈のある葉を三枚置きます。左上の辺に沿う長い葉、その下に先を入れた中央の広い葉、右の角の小さな葉です。葉と葉のあいだと花びらの上の紙は、白いまま残します。",
+  },
+  measured: "Frame 40: the lozenge is 1.22 times as wide as it is high (97.4 by 79.5 in the units read, set with its side corners on the layout circle). Its outline is a line 2 wide; every other printed line is a white line 1.6 wide where it parts two fills, and the edge of the fill where it faces paper. The flower's lines leave the lower corner at 28 and 42.5 degrees from the upright, and the two beside the middle petal meet 27.5 above the corner, with one line down from there to the heart. The print's lines stand 1 to 3 further left than their mirror images, and ours are the mean, exactly mirrored. The heart is a circle of 12 about a point 8.5 above the corner. Each petal's top is an arc through its lines' ends and a point read between them, the two sides made equal. The three leaves are freehand and are not repeats, so each edge and vein is an arc of a whole-number radius, or a ruled line, through three points read from the cell. The middle leaf's right end is closed with a ruled line where the print's edge stops short, and its upper left lies under the long leaf with a white line between them.",
+  source: { ...SHINSEN_MONCHO, frame: 40, place: { en: "right page, second row, first column from the right: 菊びし", ja: "右頁、二段目、右から一列目「菊びし」" }, read: "2026-12-22", measured: true },
+  build: hatsukiKikuBishiBuild,
 });
