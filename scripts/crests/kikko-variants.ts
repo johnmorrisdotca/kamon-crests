@@ -164,9 +164,10 @@ export const maruNiKikkoNiHanabishi = defineCrest({
     ja: "直径の約10分の1の太さの輪の中に、花菱の入った亀甲を収めます。亀甲の上と下の角は、輪から細い白線一本分だけ離します。",
   },
   build(c) {
-    const k = (c.ring("ring-medium") - RING_GAP) / 92;
-    c.stepRound(92 * k);
-    kikkoHanabishi(c, C0, [92 * k, 64 * k, 59 * k, 54 * k], 44 * k);
+    const k = (c.ring("ring-medium") - RING_GAP) / SHELL.r[0];
+    c.stepRound(SHELL.r[0] * k);
+    kikkoShell(c, C0, SHELL.r.map((one) => one * k) as [number, number, number, number]);
+    shellFlower(c, "flower-lozenge", C0, SHELL.reach * k, SHELL.line * k);
   },
 });
 
