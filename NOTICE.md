@@ -306,7 +306,7 @@ The sword wood sorrel (`ken-katabami`) was measured from frame 15 (left page, fi
 
 The ringed wood sorrel (`maru-ni-katabami`) was measured from its own cell in frame 15 (left page, third row, third column from the right: 丸に片ばミ); fitted the same way, its leaves agree with the plain wood sorrel's cell directly below it, and it keeps the plain crest's leaves.
 
-丸に離れ剣片喰 (`maru-ni-hanare-ken-katabami`) was measured from [frame 15 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/15) (left page, third row, fourth column from the right: いなりはと), read on 2026-12-09.
+丸に離れ剣片喰 (`maru-ni-hanare-ken-katabami`) was measured from [frame 15 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/15) (left page, third row, fourth column from the right), read on 2026-12-09.
 
 捻じ木瓜 (`neji-mokko`) was measured from [frame 28 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/28) (right page, first row, third column from the right, 捻ぢ瓜), read on 2026-12-09.
 
@@ -332,7 +332,7 @@ The ringed wood sorrel (`maru-ni-katabami`) was measured from its own cell in fr
 
 四つ蔓柏 (`yotsu-tsuru-gashiwa`) was measured from [frame 16 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/16) (left page, fourth row, third column from the right, 四ッ□るかしワ), read on 2026-12-09.
 
-太輪に蔓片喰 (`futowa-ni-tsuru-katabami`) was measured from [frame 15 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/15) (left page, fourth row, fourth column from the right: いなりはと), read on 2026-12-09.
+太輪に蔓片喰 (`futowa-ni-tsuru-katabami`) was measured from [frame 15 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/15) (left page, fourth row, fourth column from the right), read on 2026-12-09.
 
 The sword balloon flower (`ken-kikyo`) was measured from frame 40 (right page, fourth row, fourth column from the right: 釼ききやう).
 
@@ -674,7 +674,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 三つ立ち蕨 (`mitsu-tachi-warabi`) was measured from frame 15 of the 1892 crest book (right page, second row, third column from the right).
 
-三つ割り立ち葵 (`mitsu-wari-tachi-aoi`) was measured from frame 36 of the 1892 crest book (left page, second row, fourth column from the right: いなりはと), read on 2026-12-08, its leaf drawn as the hollyhock family's leaf from that cell. Its leaf was earlier measured from a present-day picture; nothing of it is left in it.
+三つ割り立ち葵 (`mitsu-wari-tachi-aoi`) was measured from frame 36 of the 1892 crest book (left page, second row, fourth column from the right), read on 2026-12-08, its leaf drawn as the hollyhock family's leaf from that cell. Its leaf was earlier measured from a present-day picture; nothing of it is left in it.
 
 祇園守 (`gion-mamori`) was measured from frame 31 of the 1892 crest book (left page, third row, third column from the right), read on 2026-12-08. It earlier followed a present-day picture's proportions; nothing of them is left in it.
 
@@ -869,7 +869,7 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 剣四つ目 (`ken-yotsume`) was measured from frame 20 of the 1892 crest book (right page, second row, second column from the right).
 熨斗の丸 (`noshi-no-maru`) was measured from frame 26 of the 1892 crest book (right page, second row, fourth column from the right).
 束ね熨斗 (`tabane-noshi`) was measured from frame 26 of the 1892 crest book (right page, third row, third column from the right).
-結び熨斗 (`musubi-noshi`) was measured from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (right page, first row, fourth column from the right: いなりはと), read on 2026-12-08.
+結び熨斗 (`musubi-noshi`) was measured from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (right page, first row, fourth column from the right), read on 2026-12-08.
 一つ熨斗 (`hitotsu-noshi`) was measured from its own cell in [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (left page, second row, first column from the right, 一ッのし), read on 2026-12-08.
 山風の雪輪 (`yamakaze-no-yukiwa`) was measured from frame 41 of the 1892 crest book (left page, third row, fourth column from the right).
 朧洲浜 (`oboro-suhama`) was measured from frame 45 of the 1892 crest book (left page, first row, fourth column from the right).
@@ -1497,4 +1497,4 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 
 稲荷鳩 (`inari-bato`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, first row, fourth column from the right: いなりはと), read on 2026-12-22. 1892年の紋帳8コマ（右頁、一段目、右から四列目「いなりはと」）を2026年12月22日に読み、寸法を測りました。
 
-親子鳩 (`oyako-bato`) was vectorised from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, second row, fourth column from the right: いなりはと), read on 2026-12-22. 1892年の紋帳8コマ（右頁、二段目、右から四列目）を2026年12月22日に読み、図を描き起こしました。
+親子鳩 (`oyako-bato`) was vectorised from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, second row, fourth column from the right), read on 2026-12-22. 1892年の紋帳8コマ（右頁、二段目、右から四列目）を2026年12月22日に読み、図を描き起こしました。
