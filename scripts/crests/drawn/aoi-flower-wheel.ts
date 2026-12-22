@@ -17,8 +17,11 @@ const LEAF: BookLeaf = { tip: 40, lobe: { c: [12.5, 7], r: 16.5 }, curl: { c: [6
 const OUT = 56;
 const K = R / (OUT + LEAF.tip);
 const HUB = 14;
+/** A leaf's stem, upright from the middle: one edge, from under the round middle to the line across the leaf's curls. */
+const STEM: [V, V] = [[4, 12], [5.5, OUT]];
 
-// A flower, pointing up from the middle: a stalk 4.5 wide opens into two wings, with a pointed petal between them and a ringed eye.
+// A flower, pointing up from the middle: a stalk 4.5 wide opens into two wings, with a pointed petal between them and a ringed eye
+// that a white line crosses.
 const STALK = 2.25;
 const OPEN: V = [STALK, 61];
 const WING: V = [23, 79.5];
@@ -35,18 +38,19 @@ export function hanatsukiItsutsuAoiBuild(c: Builder): void {
   c.guideSpokes(10, 0, R);
   const hair = WEIGHT.hair;
   const parts = bookLeaf(LEAF, hair / K);
-  // Two thin spokes run from the round middle to each leaf's curls, and end on its lobes' circles.
-  const spokes = carve([thickSeg([-4, 12], [-5.5, OUT], WEIGHT.thread), thickSeg([4, 12], [5.5, OUT], WEIGHT.thread)], lobeDiscs(parts, OUT, K, 0));
+  // One stem runs from the round middle to each leaf, between the cell's two lines, and ends on the leaf's lobes' circles.
+  const left = (p: V): V => [-p[0], p[1]];
+  const stem = carve([[seg(STEM[0], STEM[1]), seg(STEM[1], left(STEM[1])), seg(left(STEM[1]), left(STEM[0])), seg(left(STEM[0]), STEM[0])]], lobeDiscs(parts, OUT, K, 0));
   const side = [seg([STALK, 12], OPEN), seg(OPEN, WING), seg(WING, INSIDE), seg(INSIDE, POINT)];
   const outline: Region = [...side, ...reversedRun(side.map(mirrored)), seg([-STALK, 12], [STALK, 12])];
   const fold = thickSeg(FOLD[0], FOLD[1], hair);
   const flower = [
     ...carve([outline], [fold, fold.map(mirrored), disc(FOLD[0], hair / 2), disc(FOLD[1], hair / 2), disc([-FOLD[1][0], FOLD[1][1]], hair / 2)]),
     disc(EYE, 4.5 + hair / 2),
-    disc(EYE, 4.5 - hair / 2),
+    ...carve([disc(EYE, 4.5 - hair / 2)], [thickSeg([-6, EYE[1]], [6, EYE[1]], hair)]),
   ];
   for (const turn of [0, 72, 144, 216, 288]) {
-    c.fill(PART, toPath(spokes, { k: 1, turn }));
+    c.fill(PART, toPath(stem, { k: 1, turn }));
     fillBookLeaf(c, parts, { k: K, at: aoiPlace(turn, OUT * K), turn });
     c.fill(PART, toPath(flower, { k: 1, turn: turn + 36 }), "evenodd");
   }
