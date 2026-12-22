@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, carveWhere, circleCircle, circleThrough, disc, nearest, seg, shortArc, toPath, vdist } from "../../construct/compass.ts";
+import { DEG, carveWhere, circleCircle, circleThrough, disc, nearest, rotated, seg, shortArc, toPath, vdist } from "../../construct/compass.ts";
 import type { Circle, Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { W } from "./area.ts";
@@ -72,11 +72,6 @@ export function rindoBuild(c: Builder): void {
   c.guideSpokes(16, 0, R);
   c.fill(GENTIAN, toPath([disc(centre, RIM - W / 2), disc(centre, FIELD + W / 2)], { k: 1 }), "evenodd");
   c.fill(GENTIAN, toPath([disc(centre, HUB - W / 2)], { k: 1 }));
-  for (let turn = 0; turn < 360; turn += 45) c.fill(GENTIAN, toPath(blade, { k: 1, turn }));
-  for (let turn = 0; turn < 360; turn += 45) c.fill(GENTIAN, toPath(flower, { k: 1, turn }));
-  for (let turn = 0; turn < 360; turn += 45) c.fill(GENTIAN, toPath(lap, { k: 1, turn }));
-  for (let turn = 0; turn < 360; turn += 45) c.fill(GENTIAN, toPath([large], { k: 1, turn }));
-  for (let turn = 0; turn < 360; turn += 45) {
-    for (const offset of [16, 29]) c.fill(GENTIAN, toPath([small], { k: 1, turn: turn + offset }));
-  }
+  const eighth = [...blade, ...flower, ...lap, large, ...[16, 29].map((offset) => small.map((piece) => rotated(piece, -offset * DEG)))];
+  for (let turn = 0; turn < 360; turn += 45) c.fill(GENTIAN, toPath(eighth, { k: 1, turn }));
 }
