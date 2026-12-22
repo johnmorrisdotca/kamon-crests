@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **捻じ沢瀉 (`neji-omodaka`).** Five curled arrowhead leaves turn round a disc. Drawn from frame 14 of the 1892 crest book. 五枚の沢瀉の葉が、先を丸く曲げて中心のまわりを回る紋です。1892年の紋帳の14コマから描きました。
 - **子持ち葉抱き沢瀉 (`komochiba-daki-omodaka`).** Two arrowhead leaves embrace a flowering stem with a young leaf in front. Drawn from frame 14 of the 1892 crest book. 二枚の沢瀉の葉で花の茎を抱き、手前に小さな葉を一枚重ねた紋です。1892年の紋帳の14コマから描きました。
 - **割り沢瀉 (`wari-omodaka`).** An arrowhead leaf split in two, with a flowering sprig on each side of the split. Drawn from frame 14 of the 1892 crest book. 一枚の沢瀉の葉を左右に割り、割れ目に花の枝を立てた紋です。1892年の紋帳の14コマから描きました。
 - **梅形沢瀉 (`ume-nari-omodaka`).** Five arrowhead leaves close a plum outline, with open kites between them. Drawn from frame 14 of the 1892 crest book. 五枚の沢瀉の葉で梅の形を作り、葉の間を凧形に抜いた紋です。1892年の紋帳の14コマから描きました。

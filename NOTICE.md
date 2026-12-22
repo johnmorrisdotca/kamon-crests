@@ -61,6 +61,7 @@ share-alike source. No raster is embedded. The shapes of the crests are describe
 
 ### The period book
 
+- 捻じ沢瀉 (`neji-omodaka`) was vectorised from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), left page, fourth row, second column from the right (ねぢおもだか). Read 2026-12-22. / 2026年12月22日に14コマ左頁、四段目、右から二列目「ねぢおもだか」を確認しました。
 - 子持ち葉抱き沢瀉 (`komochiba-daki-omodaka`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), left page, second row, second column from the right (子持葉だき沢瀉). Read 2026-12-22. / 2026年12月22日に14コマ左頁、二段目、右から二列目「子持葉だき沢瀉」を確認しました。
 - 割り沢瀉 (`wari-omodaka`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), left page, fourth row, first column from the right (ワリおもだか). Read 2026-12-22. / 2026年12月22日に14コマ左頁、四段目、右から一列目「ワリおもだか」を確認しました。
 - 梅形沢瀉 (`ume-nari-omodaka`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), left page, third row, first column from the right (むめなりおもだか). Read 2026-12-22. / 2026年12月22日に14コマ左頁、三段目、右から一列目「むめなりおもだか」を確認しました。
