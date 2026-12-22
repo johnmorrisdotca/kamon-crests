@@ -256,7 +256,28 @@ writeFileSync(
   "src/data/families.data.ts",
   `${HEADER}import type { Chapter, CrestTag, MotifFamily } from "../manifest.types";\n\n/** The crest books' ${CHAPTERS.length} chapters, in their order. */\nexport const CHAPTER_LIST: readonly Chapter[] = ${JSON.stringify(CHAPTERS)};\n\n/** Every motif family, in the books' order: by chapter, then by the reading of its name. */\nexport const FAMILY_LIST: readonly MotifFamily[] = ${JSON.stringify(familyOrder.map((one) => ({ ...one, tags: expandTags(one.tags) })))};\n\n/** The catalogue's tag vocabulary. */\nexport const TAG_LIST: readonly CrestTag[] = ${JSON.stringify(TAG_DEFINITIONS.map(({ search: _search, ...tag }) => tag))};\n`,
 );
-writeFileSync("src/data/warrior-houses.data.ts", `${HEADER}import type { WarriorHouse } from "../manifest.types";\n\nexport const WARRIOR_HOUSE_LIST: readonly WarriorHouse[] = ${JSON.stringify(WARRIOR_HOUSES)};\n`);
+// A source cites many links, so the warrior houses' file writes each title and each source once and puts them back on load.
+const houseTitles: string[] = [];
+const houseSources: string[] = [];
+const indexIn = (table: string[], entry: string) => (table.includes(entry) ? table.indexOf(entry) : table.push(entry) - 1);
+const packedHouses = WARRIOR_HOUSES.map((house) => ({
+  ...house,
+  crests: house.crests.map(({ id, sources }) => ({ id, sources: sources.map(({ title, url }) => indexIn(houseSources, `[${indexIn(houseTitles, JSON.stringify(title))},${JSON.stringify(url)}]`)) })),
+}));
+writeFileSync(
+  "src/data/warrior-houses.data.ts",
+  `${HEADER}import type { WarriorHouse } from "../manifest.types";
+
+const TITLES: readonly { readonly en: string; readonly ja: string }[] = [${houseTitles.join(",")}];
+const SOURCES: readonly (readonly [number, string])[] = [${houseSources.join(",")}];
+const HOUSES: readonly (Omit<WarriorHouse, "crests"> & { readonly crests: readonly { readonly id: WarriorHouse["crests"][number]["id"]; readonly sources: readonly number[] }[] })[] = ${JSON.stringify(packedHouses)};
+
+export const WARRIOR_HOUSE_LIST: readonly WarriorHouse[] = HOUSES.map((house) => ({
+  ...house,
+  crests: house.crests.map(({ id, sources }) => ({ id, sources: sources.map((at) => ({ title: { ...TITLES[SOURCES[at][0]] }, url: SOURCES[at][1] })) })),
+}));
+`,
+);
 writeFileSync("src/data/records.data.ts", `${HEADER}import type { CrestRecord } from "../manifest.types";\n\n/** Every crest's record: names, parts, families, tags, who uses it, and how big its drawing is. */\nexport const RECORDS: readonly CrestRecord[] = ${JSON.stringify(records)};\n`);
 writeSimilar(records, built.map(({ svg }) => svg), libraryUsage);
 
