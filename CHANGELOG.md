@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **糸付き糸巻 (`itotsuki-itomaki`).** A square board on its corner wound with four hanks of thread that turn about the middle. Measured from frame 7 of the 1892 crest book. 1892年の紋帳7コマの「糸付いとまき」を測って描きました。角で立てた四角い板に、糸の束を四つ、風車のように巻きます。
 - **丸に違い鍵 (`maru-ni-chigai-kagi`).** Two crossed keys with square spiral heads in a ring, a cord with loops and knots joining their grips. Measured from frame 17 of the 1892 crest book. 1892年の紋帳17コマの「丸に違ひ鍵」を測って描きました。輪の中で鍵を二本交差させ、持ち手を紐でつなぎます。
 - **四つ錨 (`yotsu-ikari`).** Two large anchors above and below and two small ones at the sides, their shanks meeting at a square block. Measured from frame 7 of the 1892 crest book. 1892年の紋帳7コマの「四ッいかり」を測って描きました。大きい錨を上下に、小さい錨を左右に置き、柄を真ん中の四角でつなぎます。
 - **三つ割り錨 (`mitsu-wari-ikari`).** Three anchors split down the shank turn round a ring made of their shanks, each with a half-round eye on the ring. Measured from frame 7 of the 1892 crest book. 1892年の紋帳7コマの「三ッワリいかり」を測って描きました。柄で割った錨を三つ、柄を輪にして回します。
