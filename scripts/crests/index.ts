@@ -364,9 +364,6 @@ modules.push(basho);
 import * as mitsuYoseNashiNoHana from "./mitsu-yose-nashi-no-hana.ts";
 modules.push(mitsuYoseNashiNoHana);
 
-import * as mitsuwariMokkoFrame28 from "./mitsuwari-mokko-frame-28.ts";
-modules.push(mitsuwariMokkoFrame28);
-
 import * as edaHanaNoHisago from "./eda-hana-no-hisago.ts";
 modules.push(edaHanaNoHisago);
 
