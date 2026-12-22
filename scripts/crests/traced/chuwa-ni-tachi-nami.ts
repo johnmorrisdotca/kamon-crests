@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { parsePath, R } from "../../construct/geo.ts";
+import { parsePath } from "../../construct/geo.ts";
 
 const OUTLINES = [
   `M125.3 42.4C122.3 42.6 119.8 44.3 115.6 49.1C112.6 52.6 112.1 53.2 111.4 54.5C110.7 56 109.9 59.4 110.2 59.9
