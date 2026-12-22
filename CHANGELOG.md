@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **竜胆 (`rindo`).** The gentian wheel of frame 13 of the 1892 crest book: eight narrow leaves from a round hub to a ring, eight petals inside the ring, and large and small pointed flowers around it. 1892年の紋帳の13コマから、丸い中心から輪へ細い葉を八枚伸ばし、輪の内側に花びらを八枚、輪の外に大小の花を並べた竜胆を描きました。
+
 ## [1.18.0] - 2026-12-21
 
 ### Added
