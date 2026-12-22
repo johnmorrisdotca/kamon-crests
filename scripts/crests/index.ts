@@ -385,4 +385,31 @@ modules.push(dakiKohone);
 import * as edaKohone from "./eda-kohone.ts";
 modules.push(edaKohone);
 
+import * as mukaiNami from "./mukai-nami.ts";
+modules.push(mukaiNami);
+
+import * as oikakeNami from "./oikake-nami.ts";
+modules.push(oikakeNami);
+
+import * as mitsuwariNami from "./mitsuwari-nami.ts";
+modules.push(mitsuwariNami);
+
+import * as odoriNami from "./odori-nami.ts";
+modules.push(odoriNami);
+
+import * as chuwaNiTachiNami from "./chuwa-ni-tachi-nami.ts";
+modules.push(chuwaNiTachiNami);
+
+import * as mitsuKasaneKakeGumo from "./mitsu-kasane-kake-gumo.ts";
+modules.push(mitsuKasaneKakeGumo);
+
+import * as tomoeGumo from "./tomoe-gumo.ts";
+modules.push(tomoeGumo);
+
+import * as yaeGumo from "./yae-gumo.ts";
+modules.push(yaeGumo);
+
+import * as goheiGumo from "./gohei-gumo.ts";
+modules.push(goheiGumo);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
