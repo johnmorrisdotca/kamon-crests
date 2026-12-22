@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **梅形沢瀉 (`ume-nari-omodaka`).** Five arrowhead leaves close a plum outline, with open kites between them. Drawn from frame 14 of the 1892 crest book. 五枚の沢瀉の葉で梅の形を作り、葉の間を凧形に抜いた紋です。1892年の紋帳の14コマから描きました。
+
 ## [1.20.0] - 2026-12-22
 
 ### Added
