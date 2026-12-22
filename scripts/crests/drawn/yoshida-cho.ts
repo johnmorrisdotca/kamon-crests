@@ -37,7 +37,7 @@ const fan: Region = [
   seg(foot, corner),
 ];
 
-const base = 49.3;
+const base = 49.325;
 const bodyHalf = 5.4;
 const bodyTip: V = [0, 92.3];
 const bodyLine = bowedArc([bodyHalf, base], bodyTip, -2.25) as Arc;
