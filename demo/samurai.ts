@@ -1,16 +1,24 @@
 // The Samurai tab uses its own cards and the same crest dialog as the catalogue.
-import { MANIFEST, manifest } from "./dist/manifest.js";
+import { byId as $, make } from "./dom.js";
+import type { KamonCrestElement } from "../src/element.js";
+import type { Say } from "../scripts/demo-words.js";
+import { MANIFEST, manifest } from "../src/manifest.js";
 
-export function mountSamurai({ say, ja, onOpen, preview }) {
-  const people = JSON.parse(document.getElementById("samurai-data").textContent);
-  const make = (tag, props, ...children) => {
-    const node = Object.assign(document.createElement(tag), props);
-    node.append(...children);
-    return node;
-  };
+type Names = { en: string; ja: string };
+type Wanted = Names & { link: string };
+type Samurai = Names & { id: string; reading: string; years: string; house: Names; line: Names; source: string; crests: string[]; wanted: Wanted[] };
+type SamuraiOptions = {
+  say: Say;
+  ja: () => boolean;
+  onOpen: (event: MouseEvent, id: string) => void;
+  preview: (link: HTMLAnchorElement, picture: KamonCrestElement) => void;
+};
 
-  const crestTile = (id) => {
-    const record = manifest(id);
+export function mountSamurai({ say, ja, onOpen, preview }: SamuraiOptions) {
+  const people: Samurai[] = JSON.parse($("samurai-data").textContent!);
+
+  const crestTile = (id: string) => {
+    const record = manifest(id)!;
     const name = ja() ? record.name.ja : record.name.en;
     const picture = document.createElement("kamon-crest");
     picture.setAttribute("crest", id);
@@ -26,7 +34,7 @@ export function mountSamurai({ say, ja, onOpen, preview }) {
     return link;
   };
 
-  const wantedTile = (want) => {
+  const wantedTile = (want: Wanted) => {
     const picture = make("span", { className: "pic" }, make("span", { className: "ghost" }));
     const label = make("span", { className: "label" },
       make("span", { className: "name", textContent: ja() ? want.ja : `${want.en} · ${want.ja}` }),
@@ -36,7 +44,7 @@ export function mountSamurai({ say, ja, onOpen, preview }) {
     return link;
   };
 
-  const card = (one, crests, wanted) => {
+  const card = (one: Samurai, crests: string[], wanted: Wanted[]) => {
     const name = make("h3", {},
       make("span", { textContent: ja() ? one.ja : one.en }),
       make("small", { textContent: ja() ? `${one.reading} · ${one.en}` : `${one.ja} · ${one.reading}` }));
@@ -49,17 +57,17 @@ export function mountSamurai({ say, ja, onOpen, preview }) {
     return node;
   };
 
-  const foldName = (text) => text.normalize("NFKC")
+  const foldName = (text: string) => text.normalize("NFKC")
     .replace(/[ァ-ヶ]/g, (kana) => String.fromCharCode(kana.charCodeAt(0) - 0x60))
     .normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   return {
     ids: new Set(people.flatMap(({ crests }) => crests)),
-    surnameCrests(text) {
+    surnameCrests(text: string) {
       const name = foldName(text.trim());
       return name === "" ? [] : MANIFEST.filter(({ families }) => families.some(({ en, ja, reading }) =>
         [en, en.split(" (", 1)[0], ja, reading ?? ""].some((spelling) => foldName(spelling) === name))).map(({ id }) => id);
     },
-    named(text) {
+    named(text: string) {
       const words = foldName(text.trim()).split(/[\s-]+/).filter(Boolean);
       if (words.length === 0) return [];
       return people.filter(({ id, ja, en, reading, house }) => {
@@ -67,17 +75,17 @@ export function mountSamurai({ say, ja, onOpen, preview }) {
         return words.every((word) => names.includes(word));
       });
     },
-    render(found, named, showWanted, surnameCrests) {
+    render(found: ReadonlySet<string>, named: Samurai[], showWanted: boolean, surnameCrests: string[]) {
       const surnameTiles = surnameCrests.filter((id) => found.has(id) && !named.some((one) => one.crests.includes(id))).map(crestTile);
-      document.getElementById("samurai-surname").hidden = surnameTiles.length === 0;
-      document.getElementById("samurai-surname-crests").replaceChildren(...surnameTiles);
+      $("samurai-surname").hidden = surnameTiles.length === 0;
+      $("samurai-surname-crests").replaceChildren(...surnameTiles);
       const selected = named.length > 0 ? named : surnameCrests.length > 0 ? [] : people;
       const cards = selected.flatMap((one) => {
         const crests = one.crests.filter((id) => found.has(id));
         const wanted = showWanted ? one.wanted : [];
         return crests.length > 0 || wanted.length > 0 ? [card(one, crests, wanted)] : [];
       });
-      document.getElementById("samurai").replaceChildren(...cards);
+      $("samurai").replaceChildren(...cards);
       return cards.length > 0 || surnameTiles.length > 0;
     },
   };

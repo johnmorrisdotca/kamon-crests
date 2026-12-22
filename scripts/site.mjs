@@ -475,7 +475,7 @@ const searchPage = `<!doctype html>
 `;
 
 // The Build page: a reader composes a crest from the package's own drawings (a frame, a motif, how many, how they are set out, which way
-// it turns) and it draws itself the way every crest does. The logic is demo/compose.js and the page's script demo/build.js: demo only,
+// it turns) and it draws itself the way every crest does. The logic is demo/compose.ts and the page's script demo/build.ts: demo only,
 // nothing of it is in the package, and nothing runs on a server.
 const BUILD_PLAYER = { player: "bld-player", restart: "bld-restart", back: "bld-back", toggle: "bld-toggle", forward: "bld-forward", scrub: "bld-scrub", speed: "bld-speed", caption: "bld-caption" };
 const buildPage = () => {
@@ -551,12 +551,26 @@ const buildPage = () => {
 
 rmSync("site", { recursive: true, force: true });
 mkdirSync("site", { recursive: true });
-cpSync("demo", "site", { recursive: true });
+cpSync("demo", "site", { recursive: true, filter: (source) => !source.endsWith(".ts") });
+// Emit each browser module at its existing URL. The imports are mapped to the
+// package and shared modules below, before the build stamp is applied.
+const demoEntries = readdirSync("demo")
+  .filter((file) => file.endsWith(".ts") && !["family.ts", "site-data.ts"].includes(file))
+  .map((file) => [file.slice(0, -3), join("demo", file)]);
+const entryPoints = {
+  ...Object.fromEntries(demoEntries),
+  "path-writer": "scripts/construct/path-writer.ts",
+  words: "scripts/demo-words.ts",
+};
 await build({
-  entryPoints: { "path-writer": "scripts/construct/path-writer.ts", words: "scripts/demo-words.ts" },
+  entryPoints,
   outdir: "site",
   format: "esm",
   target: "es2022",
+  define: {
+    __LATEST_RELEASES__: JSON.stringify(latest),
+    __LATEST_JAPANESE__: JSON.stringify(latestJapanese),
+  },
 });
 // The shared detail view, from the installed kazoku-ui (KAZOKU_UI_DIST names another build): only the files it imports are copied.
 const kazokuDist = process.env.KAZOKU_UI_DIST ?? "node_modules/@johnmorrisdotca/kazoku-ui/dist";
@@ -575,7 +589,6 @@ for (const file of kazokuFiles) {
 cpSync("dist", "site/dist", { recursive: true, filter: (source) => !/\.d\.ts$/.test(source) });
 writeFileSync("site/index.html", page(shortlistArchive(revisionHistory, "site/archive")));
 writeFileSync("site/search.html", searchPage);
-writeFileSync("site/latest-data.js", `export const releases = ${JSON.stringify(latest)};\nexport const japanese = ${JSON.stringify(latestJapanese)};\n`);
 // The Coverage page, from docs/coverage/kamon.json and the built package: demo only, nothing of it is in the package.
 mkdirSync("site/coverage", { recursive: true });
 writeFileSync("site/coverage/index.html", coveragePage(coverageList));
@@ -603,8 +616,15 @@ const stamp = process.env.GITHUB_SHA?.slice(0, 7) ?? JSON.parse(readFileSync("pa
 for (const name of readdirSync("site", { recursive: true })) {
   const file = join("site", name);
   if (name.endsWith(".js")) {
-    const source = readFileSync(file, "utf8").replace(/(\bfrom\s*|\bimport\s*\(?\s*)(["'])(\.\.?\/[^"']+\.js)\2/g, (match, prefix, quote, target) => {
-      const address = name === "compose.js" && target === "../scripts/construct/path-writer.js" ? "./path-writer.js" : target;
+    const isDemo = Object.hasOwn(entryPoints, name.slice(0, -3));
+    const source = readFileSync(file, "utf8").replace(/(\bfrom\s*|\bimport\s*\(?\s*)(["'])(\.\.?\/[^"']+\.js|@johnmorrisdotca\/kazoku-ui\/detail-view\/define)\2/g, (_match, prefix, quote, target) => {
+      let address = target;
+      if (isDemo) {
+        if (target.startsWith("../src/")) address = target.replace("../src/", "./dist/");
+        else if (target === "../scripts/construct/path-writer.js") address = "./path-writer.js";
+        else if (target === "../scripts/demo-words.js") address = "./words.js";
+        else if (target === "@johnmorrisdotca/kazoku-ui/detail-view/define") address = "./kazoku-ui/detail-view/define.js";
+      }
       return `${prefix}${quote}${address}?v=${stamp}${quote}`;
     });
     writeFileSync(file, source);

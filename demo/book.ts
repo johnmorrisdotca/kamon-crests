@@ -1,56 +1,60 @@
 // The Book tab, with its own frame and filters. The demo owns the address and opens the shared crest card.
-import { WORDS } from "./words.js";
-import { findBookCells } from "./dist/search.js";
+import { byId as $, make } from "./dom.js";
+import { type DemoLanguage, type Say, WORDS } from "../scripts/demo-words.js";
+import type { BookCell, BookData } from "./site-data.js";
+import { findBookCells } from "../src/search.js";
 
 export const BOOK_PARAMS = ["frame", "page", "family", "status", "q"];
 
-export function mountBook({ language, say, asked, onOpen, onChange }) {
-  const $ = (id) => document.getElementById(id);
-  const { cells, families, counts } = JSON.parse($("book-data").textContent);
+type BookOptions = {
+  language: { lang: DemoLanguage };
+  say: Say;
+  asked: URLSearchParams;
+  onOpen: (event: MouseEvent, id: string) => void;
+  onChange: () => void;
+};
+
+export function mountBook({ language, say, asked, onOpen, onChange }: BookOptions) {
+  const { cells, families, counts }: BookData = JSON.parse($("book-data").textContent!);
   const familyNames = new Map(families.map(({ ja, en }) => [ja, en ?? WORDS.en[`book_family_${ja}`]]));
-  for (const cell of cells) cell.familyEn = familyNames.get(cell.family);
+  for (const cell of cells) cell.familyEn = familyNames.get(cell.family ?? "");
   const undrawn = cells.filter(({ status }) => status === "missing");
   const frames = Object.keys(counts.frames).map(Number);
-  const pageKey = ({ frame, page }) => `${frame}${page}`;
+  const pageKey = ({ frame, page }: { frame: number; page: string | undefined }) => `${frame}${page}`;
   const pages = new Set(Object.keys(counts.pages));
-  const statuses = ["drawn", "missing", "held"];
+  const statuses: readonly string[] = ["drawn", "missing", "held"];
   const incoming = asked.get("tab") === "book" ? asked : new URLSearchParams();
   const askedFrame = Number(incoming.get("frame"));
-  const askedFamily = incoming.get("family");
-  const askedStatus = incoming.get("status");
+  const askedFamily = incoming.get("family") ?? "";
+  const askedStatus = incoming.get("status") ?? "";
   const state = {
     frame: frames.includes(askedFrame) ? askedFrame : frames[0],
-    page: incoming.get("page") === "L" ? "L" : "R",
+    page: (incoming.get("page") === "L" ? "L" : "R") as BookCell["page"],
     family: families.some(({ ja }) => ja === askedFamily) ? askedFamily : "",
     status: statuses.includes(askedStatus) ? askedStatus : "",
     query: (incoming.get("q") ?? "").slice(0, 80),
     anchor: incoming === asked && location.hash.startsWith("#cell-") ? location.hash : "",
   };
 
-  const number = (value) => value.toLocaleString(language.lang);
-  const ndl = (frame) => `https://dl.ndl.go.jp/pid/780550/1/${frame}`;
-  const make = (tag, props, ...children) => {
-    const node = Object.assign(document.createElement(tag), props);
-    node.append(...children);
-    return node;
-  };
-  const option = (value, text, lang = "") => make("option", { value, textContent: text, lang });
+  const number = (value: number) => value.toLocaleString(language.lang);
+  const ndl = (frame: number) => `https://dl.ndl.go.jp/pid/780550/1/${frame}`;
+  const option = (value: string, text: string, lang = "") => make("option", { value, textContent: text, lang });
   const pageButtons = [...$("book-pages").querySelectorAll("button")];
   const frameButtons = new Map(frames.map((frame) => [
-    frame, make("button", { type: "button", className: "fam-button", textContent: frame }),
+    frame, make("button", { type: "button", className: "fam-button", textContent: String(frame) }),
   ]));
 
   function setWords() {
-    $("book-family").replaceChildren(
+    $<HTMLSelectElement>("book-family").replaceChildren(
       option("", say("book_all_families")),
       ...families.map(({ ja, en }) => {
         const english = en ?? WORDS.en[`book_family_${ja}`];
         return language.lang === "ja" || english === undefined ? option(ja, ja, "ja") : option(ja, english);
       }),
     );
-    $("book-status").replaceChildren(option("", say("cov_status_all")), ...statuses.map((status) => option(status, say(`book_status_${status}`))));
-    $("book-family").value = state.family;
-    $("book-status").value = state.status;
+    $<HTMLSelectElement>("book-status").replaceChildren(option("", say("cov_status_all")), ...statuses.map((status) => option(status, say(`book_status_${status}`))));
+    $<HTMLSelectElement>("book-family").value = state.family;
+    $<HTMLSelectElement>("book-status").value = state.status;
     for (const [frame, button] of frameButtons) button.setAttribute("aria-label", say("book_frame_n", { frame }));
   }
 
@@ -61,26 +65,26 @@ export function mountBook({ language, say, asked, onOpen, onChange }) {
     ), state.query);
   }
 
-  function selectPage(frame, preferredPage) {
+  function selectPage(frame: number, preferredPage: BookCell["page"]) {
     state.frame = frame;
     state.page = pages.has(pageKey({ frame, page: preferredPage })) ? preferredPage : preferredPage === "R" ? "L" : "R";
   }
 
-  function showFirstMatch(matches) {
+  function showFirstMatch(matches: BookCell[]) {
     if (matches.length > 0 && !matches.some((cell) => pageKey(cell) === pageKey(state))) {
       selectPage(matches[0].frame, matches[0].page);
     }
   }
 
-  function writeUrl(query) {
-    query.set("frame", state.frame);
+  function writeUrl(query: URLSearchParams) {
+    query.set("frame", String(state.frame));
     query.set("page", state.page);
     for (const [key, value] of [["family", state.family], ["status", state.status], ["q", state.query]]) {
       if (value !== "") query.set(key, value);
     }
   }
 
-  function tile(cell) {
+  function tile(cell: BookCell) {
     const { frame, page, row, col, label, ourId, name, reading, nameEn, status } = cell;
     const item = make("li", { className: "book-cell", id: `cell-${frame}-${page}-${row}-${col}` });
     Object.assign(item.dataset, { row, col, status });
@@ -109,9 +113,9 @@ export function mountBook({ language, say, asked, onOpen, onChange }) {
 
     item.append(picture, make("strong", { className: "book-label", lang: "ja", textContent: label }));
     if (status !== "held") {
-      item.append(make("span", { className: "book-name", lang: "ja", textContent: name }));
-      item.append(make("span", { className: "book-reading", lang: "ja", textContent: reading }));
-      if (language.lang === "en" && nameEn !== null) item.append(make("span", { className: "book-reading", textContent: nameEn }));
+      item.append(make("span", { className: "book-name", lang: "ja", textContent: name ?? null }));
+      item.append(make("span", { className: "book-reading", lang: "ja", textContent: reading ?? null }));
+      if (language.lang === "en" && nameEn !== null) item.append(make("span", { className: "book-reading", textContent: nameEn ?? null }));
     }
     const place = say("book_place", { frame, page: say(`book_page_${page}`), row, col: say(`book_col_${col}`) });
     const source = make("a", { className: "book-cell-source", href: ndl(frame), target: "_blank", rel: "noopener", textContent: place });
@@ -142,12 +146,12 @@ export function mountBook({ language, say, asked, onOpen, onChange }) {
       cells: number(matches.length), drawn: number(summary.drawn), missing: number(summary.missing),
       held: number(summary.held), shown: number(all ? counts.pages[pageKey(state)].cells : view.length),
     });
-    $("book-source").href = ndl(state.frame);
+    $<HTMLAnchorElement>("book-source").href = ndl(state.frame);
     $("book-grid").replaceChildren(...view.map(tile));
     $("book-grid").hidden = view.length === 0;
     $("book-empty").hidden = view.length > 0;
     const strip = $("book-frames");
-    const button = frameButtons.get(state.frame);
+    const button = frameButtons.get(state.frame)!;
     if (button.offsetLeft < strip.scrollLeft) strip.scrollLeft = button.offsetLeft;
     else if (button.offsetLeft + button.offsetWidth > strip.scrollLeft + strip.clientWidth) {
       strip.scrollLeft = button.offsetLeft + button.offsetWidth - strip.clientWidth + 4;
@@ -160,7 +164,7 @@ export function mountBook({ language, say, asked, onOpen, onChange }) {
     render();
   }
 
-  function changeFrame(frame) {
+  function changeFrame(frame: number) {
     const matching = matchingCells().filter((cell) => cell.frame === frame);
     const alternate = matching.some((cell) => cell.page === state.page) ? state.page : matching[0]?.page;
     selectPage(frame, alternate ?? state.page);
@@ -178,22 +182,22 @@ export function mountBook({ language, say, asked, onOpen, onChange }) {
       ArrowRight: frames[Math.min(frames.length - 1, current + 1)],
       Home: frames[0],
       End: frames.at(-1),
-    }[event.key];
+    }[event.key as "ArrowLeft" | "ArrowRight" | "Home" | "End"];
     if (next === undefined) return;
     event.preventDefault();
     changeFrame(next);
-    frameButtons.get(next).focus();
+    frameButtons.get(next)!.focus();
   });
   for (const button of pageButtons) {
     button.addEventListener("click", () => {
-      selectPage(state.frame, button.dataset.bookPage);
+      selectPage(state.frame, button.dataset.bookPage as BookCell["page"]);
       changeView();
     });
   }
-  for (const [id, key, event] of [["book-search", "query", "input"], ["book-family", "family", "change"], ["book-status", "status", "change"]]) {
+  for (const [id, key, event] of [["book-search", "query", "input"], ["book-family", "family", "change"], ["book-status", "status", "change"]] as const) {
     $(id).addEventListener(event, (change) => {
-      if (change.isComposing) return;
-      state[key] = $(id).value;
+      if ((change as InputEvent).isComposing) return;
+      state[key] = $<HTMLInputElement | HTMLSelectElement>(id).value;
       const matches = matchingCells();
       if (key === "query" && state.query.trim() !== "" && matches.length > 0) selectPage(matches[0].frame, matches[0].page);
       else showFirstMatch(matches);
@@ -201,27 +205,27 @@ export function mountBook({ language, say, asked, onOpen, onChange }) {
     });
   }
 
-  $("book-search").value = state.query;
+  $<HTMLInputElement>("book-search").value = state.query;
   selectPage(state.frame, state.page);
   if (!frames.includes(askedFrame)) showFirstMatch(matchingCells());
   return {
     writeUrl,
-    showUndrawn(text) {
+    showUndrawn(text: string) {
       const query = text.trim();
       const matches = /[\p{L}\p{N}]/u.test(query) ? findBookCells(undrawn, query) : [];
       $("search-book").hidden = matches.length === 0;
       const bookUrl = new URL(location.pathname, location.href);
-      bookUrl.search = new URLSearchParams({ tab: "book", status: "missing", q: query, lang: language.lang });
+      bookUrl.search = new URLSearchParams({ tab: "book", status: "missing", q: query, lang: language.lang }).toString();
       const names = matches.slice(0, 8).map((cell) => {
         const href = new URL(bookUrl);
         const { frame, page, row, col, reading, name, label } = cell;
-        href.searchParams.set("frame", frame);
+        href.searchParams.set("frame", String(frame));
         href.searchParams.set("page", page);
         href.hash = `cell-${frame}-${page}-${row}-${col}`;
-        return make("li", {}, make("a", { href, lang: "ja", textContent: name ?? label }), ...(reading ? [make("small", { lang: "ja", textContent: reading })] : []));
+        return make("li", {}, make("a", { href: href.href, lang: "ja", textContent: name ?? label }), ...(reading ? [make("small", { lang: "ja", textContent: reading ?? null })] : []));
       });
       $("search-book-results").replaceChildren(...names);
-      const more = $("search-book-more");
+      const more = $<HTMLAnchorElement>("search-book-more");
       more.hidden = matches.length <= names.length;
       more.href = bookUrl.href;
       more.textContent = say("search_book_more", { n: number(matches.length) });
@@ -233,7 +237,7 @@ export function mountBook({ language, say, asked, onOpen, onChange }) {
       render();
     },
     focusCell() {
-      const cell = state.anchor === "" ? null : $(state.anchor.slice(1));
+      const cell = state.anchor === "" ? null : document.getElementById(state.anchor.slice(1));
       if (cell !== null) {
         cell.scrollIntoView({ block: "nearest" });
         cell.focus({ preventScroll: true });

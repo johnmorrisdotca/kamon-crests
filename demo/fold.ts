@@ -2,7 +2,7 @@
 // Options and Parts, and the Build page's Options, are all this. (Never a <details>: the page's own button, with aria-expanded.)
 
 /** Whether the first of these keys that holds a value holds "open". Several keys let a fold keep what an older name of it kept. */
-export const wasOpen = (...keys) => {
+export const wasOpen = (...keys: string[]) => {
   try {
     const kept = keys.map((key) => localStorage.getItem(key)).find((value) => value !== null);
     return kept === "open";
@@ -11,7 +11,7 @@ export const wasOpen = (...keys) => {
   }
 };
 
-export const keepOpen = (key, open) => {
+export const keepOpen = (key: string, open: boolean) => {
   try {
     localStorage.setItem(key, open ? "open" : "closed");
   } catch {
@@ -20,13 +20,13 @@ export const keepOpen = (key, open) => {
 };
 
 /** Shows or hides the panel and says so on the button. */
-export const showPanel = (button, panel, open) => {
+export const showPanel = (button: HTMLElement, panel: HTMLElement, open: boolean) => {
   panel.hidden = !open;
   button.setAttribute("aria-expanded", String(open));
 };
 
 /** A fold that opens and closes by its button and keeps its state under `keys[0]` (older names are still read). */
-export const mountFold = (button, panel, ...keys) => {
+export const mountFold = (button: HTMLElement, panel: HTMLElement, ...keys: [string, ...string[]]) => {
   showPanel(button, panel, wasOpen(...keys));
   button.addEventListener("click", () => {
     const open = panel.hidden;

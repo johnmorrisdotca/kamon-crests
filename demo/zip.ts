@@ -1,7 +1,7 @@
 // A ZIP with stored files. The preview and its export need no compression library.
 const encoder = new TextEncoder();
 
-const crcOf = (bytes) => {
+const crcOf = (bytes: Uint8Array) => {
   let crc = 0xffffffff;
   for (const byte of bytes) {
     crc ^= byte;
@@ -11,9 +11,9 @@ const crcOf = (bytes) => {
   return (crc ^ 0xffffffff) >>> 0;
 };
 
-export function zip(files) {
-  const local = [];
-  const directory = [];
+export function zip(files: readonly { filename: string; data: string }[]) {
+  const local: BlobPart[] = [];
+  const directory: BlobPart[] = [];
   let offset = 0;
   let directorySize = 0;
   for (const { filename, data } of files) {
