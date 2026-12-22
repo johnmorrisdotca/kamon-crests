@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { C0, R, parsePath } from "../../construct/geo.ts";
+import { C0, parsePath, R } from "../../construct/geo.ts";
 
 // The two-stalked stem with every stalk that leaves it, and the tendril.
 const STEM = [
