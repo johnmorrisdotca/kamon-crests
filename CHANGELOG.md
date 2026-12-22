@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **三つ寄せ梨の花 (`mitsu-yose-nashi-no-hana`).** Three pear blossoms, each with two long and two short petals over four rounded lobes, from frame 24. 紋帳の24コマから、長短二枚ずつの花びらを丸い裂片四枚に重ねた梨の花を三つ描きました。
+
 ## [1.19.0] - 2026-12-22
 
 ### Added
