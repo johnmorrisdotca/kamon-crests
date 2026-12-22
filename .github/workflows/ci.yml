@@ -10,8 +10,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-        with:
-          fetch-depth: 0
       - uses: pnpm/action-setup@v6
       - uses: actions/setup-node@v7
         with:
@@ -23,12 +21,9 @@ jobs:
       - name: The crests are what the committed definitions make
         run: |
           pnpm data
-          if git describe --tags --exact-match --match 'v[0-9]*' HEAD >/dev/null 2>&1; then
-            # A new tag rolls the comparison forward. The tagged sheets retain the review for that release.
-            git diff --exit-code -- src docs README.md package.json ':(exclude,glob)docs/strings/*/CHANGED.md'
-          else
-            git diff --exit-code -- src docs README.md package.json
-          fi
+          # CHANGED.md compares against the newest release tag, so its bytes change when a tag is made.
+          git add -N src docs
+          git diff --exit-code -- src docs README.md package.json ':(exclude,glob)docs/strings/*/CHANGED.md'
   demo:
     runs-on: ubuntu-latest
     container: mcr.microsoft.com/playwright:v1.64.0-noble
