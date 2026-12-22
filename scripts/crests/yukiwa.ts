@@ -3,6 +3,7 @@ import { chuwaKirikomiBuild } from "./drawn/chuwa-kirikomi.ts";
 import { itsutsuYukiwaBuild } from "./drawn/itsutsu-yukiwa.ts";
 import { kokumochiYukiwaBuild } from "./drawn/kokumochi-yukiwa.ts";
 import { koriYukiwaBuild } from "./drawn/kori-yukiwa.ts";
+import { maruYukiwaBuild } from "./drawn/maru-yukiwa.ts";
 import { hanagurumaYukiwaBuild } from "./drawn/hanaguruma-yukiwa.ts";
 import { flowingSnow, harukazeSnow, iceSnow, iwakazeSnow, kumoSnow, mountainSnow, springSnow, tsuraraSnow } from "./drawn/yukiwa-variants.ts";
 import { cell } from "./kaku-meyui.ts";
@@ -243,4 +244,23 @@ export const koriYukiwa = defineCrest({
     ja: "外の円と、その内側に四つの円を描き、中心を通る線を12分の1回転ずつ回して十二本引きます。一本おきの線の上に、先のとがった花びらを六枚置き、先を内側のいちばん大きい円に合わせます。花びらの両側は同じコンパスの幅の弧で、先から、となりの線が次の円と交わる点まで引きます。となり合う花びらはその点で出会います。二番目の円と三番目の円の間にも、同じようにして小さい花びらを六枚置きます。三番目の円の中には六つの先を持つ星を置き、星の切れ込みをいちばん小さい円に合わせます。花びらの外側の輪郭は、花びらの先からまっすぐ引き、花びらと花びらの間の線の上に、外の円にとどくとがった歯を一つ立てます。全体を墨で塗り、花びらと星の両側の弧と、二番目と三番目の円を白い線で残します。",
   },
   build: koriYukiwaBuild,
+});
+
+export const maruYukiwa = defineCrest({
+  id: "maru-yukiwa",
+  name: { en: "Bumped snow disc", ja: "丸雪輪" },
+  reading: "まるゆきわ",
+  romaji: "maru yukiwa",
+  frame: "none",
+  motifs: [{ motif: "snow-ring", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["ゆきワ"],
+  source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "right page, fourth row, fourth column from the right: ゆきワ", ja: "右頁、四段目、右から四列目「ゆきワ」" }, read: "2026-12-22", measured: true },
+  measured:
+    "From the cell, in units of which the bumps' crowns stand 96 from the middle (1.59 pixels to a unit). The print is not quite round: about the middle taken its crowns stand 92 to 101 out. The edge is one line that rises and falls in twelve bumps, a wide one and a narrow one in turn. The notches stand 86 to 96.5 out (mean 89.6, ours 89.6); the wide bumps are 29 to 40 degrees wide (mean 35.7, ours 36) and the narrow ones 21 to 32 (mean 24.3, ours 24). Under the crown of each wide bump the line curls into a small loop that hangs from the edge, about 10 across from line middle to line middle (ours a white round of radius 5), the six within 7 degrees of exact sixths (ours on them, the first at the top). The printed line is about 3 wide and is the top of the loop as well, so one line parts the loop's white from the outside; ours leaves 3 of ink above each white round. The print is in outline; ours fills the disc. The printed bumps differ from one another; ours are two circles, of radius 41 standing 55 out and of radius 25 standing 71 out, at exact sixths.",
+  construction: {
+    en: "A whole disc whose edge rises and falls in twelve round bumps, a wide one and a narrow one in turn. Every bump is a circle that reaches the layout circle. Just under the crown of each wide bump a small round is left white. One unit, a wide bump with half a narrow bump either side, is built in full and set round the centre a sixth of a turn apart, clockwise, six in all.",
+    ja: "外の縁に大小の丸い山がかわるがわる十二個並ぶ、中まで塗った円です。山はどれも一つの円で、外の円に届きます。大きい山のいただきのすぐ内側に、小さな丸を一つずつ白く抜きます。大きい山一つと、その両側の小さい山の半分ずつを一組として作図し、時計回りに60度ずつまわして、全部で六組を並べます。",
+  },
+  build: maruYukiwaBuild,
 });

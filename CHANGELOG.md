@@ -9,6 +9,7 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **氷雪輪 (`kori-yukiwa`).** Three rounds of six pointed petals, one inside the next, in a toothed outline, with a star in the middle, from frame 41 of the 1892 crest book. 1892年の紋帳の41コマから、とがった花びらを六枚ずつ三重に重ね、まん中に星を置き、外の輪郭に歯を立てた紋を描きました。
+- **丸雪輪 (`maru-yukiwa`).** A whole disc with twelve round bumps on its edge and a small white round under the crown of each wide bump, from the cell labelled ゆきワ in frame 41 of the 1892 crest book. 1892年の紋帳の41コマ「ゆきワ」から、縁に大小十二の丸い山が並び、大きい山ごとに小さな白い丸を抜いた、中まで塗った雪輪を描きました。
 
 ## [1.18.0] - 2026-12-21
 
