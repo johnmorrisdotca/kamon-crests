@@ -8,6 +8,7 @@ import { edaMaruNantenBuild } from "./drawn/eda-maru-nanten.ts";
 import { kikkoNantenBuild } from "./drawn/kikko-nanten.ts";
 import { mitsuOiNantenBuild } from "./drawn/mitsu-oi-nanten.ts";
 import { mitsuwariNantenBuild } from "./drawn/mitsuwari-nanten.ts";
+import { musubiNantenBuild } from "./drawn/musubi-nanten.ts";
 
 export const mitsuNanten = defineCrest({
   id: "mitsu-nanten",
@@ -148,4 +149,23 @@ export const mitsuwariNanten = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, first row, fourth column from the right: 三ッワリ南天", ja: "左頁、一段目、右から四列目「三ッワリ南天」" }, read: "2026-12-22", measured: true },
   placementBuild: { module: new URL("./drawn/mitsuwari-nanten.ts", import.meta.url), export: "mitsuwariNantenBuild" },
   build: mitsuwariNantenBuild,
+});
+
+export const musubiNanten = defineCrest({
+  id: "musubi-nanten",
+  name: { en: "Knotted nandina", ja: "結び南天" },
+  reading: "むすびなんてん",
+  romaji: "musubi nanten",
+  frame: "none",
+  motifs: [{ motif: "nanten", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["むすび南天"],
+  construction: {
+    en: "Four leaves lie along a circle, tied by a node at the top and a node at the bottom, their tips meeting at the left and the right. A stem with seven berries hangs from the top node. From the bottom node rise one upright veined leaf and, on each side of it, a stem with seven berries, the last one larger.",
+    ja: "円に沿う四枚の葉を、上と下の節で結び、葉先を左右で合わせます。上の節からは七つの実の枝が一本下がります。下の節からは、葉脈のあるまっすぐな葉が一枚と、その左右に七つの実の枝が一本ずつ立ち、枝先の実だけを大きくします。",
+  },
+  measured: "Frame 23 gives nodes about 19 units in radius on a circle of 96. The rim leaves are about 34 units deep at their middle, with a vein half way; the cell's lower leaves are a few units narrower than its upper ones, and all four are drawn the same. The upright leaf is about 80 units long and 27 wide. Berries are about 6 units in radius, the last berry of each rising spray about 8.5. The cell's hanging stem stands 6 units left of the middle and its two rising sprays differ by a few units; the hanging spray is drawn on the middle line and the rising sprays as mirror images, from the mean of the two.",
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, fourth row, third column from the right: むすび南天", ja: "左頁、四段目、右から三列目「むすび南天」" }, read: "2026-12-22", measured: true },
+  placementBuild: { module: new URL("./drawn/musubi-nanten.ts", import.meta.url), export: "musubiNantenBuild" },
+  build: musubiNantenBuild,
 });
