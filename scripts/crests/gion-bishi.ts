@@ -1,6 +1,7 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { gionMamoriBishiBuild } from "./drawn/gion-bishi.ts";
 import { mitsuHanaMamoriBuild } from "./drawn/mitsu-hana-mamori.ts";
+import { tateMamoriBuild } from "./drawn/tate-mamori.ts";
 import { tsuruKuzushiGionMamoriBuild } from "./drawn/tsuru-kuzushi-gion-mamori.ts";
 import { defineCrest } from "./util.ts";
 
@@ -60,4 +61,25 @@ export const mitsuHanaMamori = defineCrest({
   },
   source: { ...SHINSEN_MONCHO, frame: 31, place: { en: "left page, fourth row, third column from the right: 三ッ花まもり", ja: "左頁、四段目、右から三列目「三ッ花まもり」" }, read: "2026-12-22", measured: true },
   build: mitsuHanaMamoriBuild,
+});
+
+export const tateMamori = defineCrest({
+  id: "tate-mamori",
+  name: { en: "Upright amulet", ja: "たてまもり" },
+  reading: "たてまもり",
+  romaji: "tate mamori",
+  frame: "none",
+  motifs: [{ motif: "gion-amulet", count: 1, arrangement: "single" }],
+  families: [],
+  construction: {
+    en: "Stand two equal scrolls upright on their spindles and lay the band across them, with a four-eyed lozenge on each scroll and an oval between them. Strike the thin flattened ring behind them from two side arcs and a flatter arc above and below. Carry the hooked band with its forked tail over the top, curl the left band round to its head, spread the scalloped leaf from the band's right end, and bring the stem down to its two pointed lobes.",
+    ja: "同じ形の巻物を二本、軸ごと縦に立て、その上に帯を横に渡します。帯には巻物ごとに四つ目の菱を、あいだに楕円を入れます。うしろの細くて横長の輪は、左右の弧と、上下のゆるい弧で打ちます。先が二つに分かれたかぎ形の帯を上に回し、左の帯を丸い頭まで巻き、帯の右の端から波形の縁の葉を広げ、下には茎から先のとがった二枚の葉を出します。",
+  },
+  measured: "The cell is an outline drawing about 305 pixels across that fills its square to the corners, so its units are taken at 0.93 on the page. In the cell's units the scrolls are 19.5 wide with their middles 49 apart, the band is 25 high and 113.5 long, and the ring is 104 wide and 88 high. The hooked band reaches 96 above the middle and the left band 96 to the left. White lines beside and over a piece are 2.4 wide and lines inside a piece 1.8.",
+  note: {
+    en: "Each piece is ink and a white line parts it from the piece it lies beside or over; the ring and the two cords between the scrolls, which the print draws with one line, are thin ink lines. The two scrolls, which the print draws 17 and 22 wide and 3 apart in height, are made alike. Where the band crosses a scroll the square is left white with the lozenge in ink. The ring's line across the band's right end is left out, the two curls on the leaf's edge are round holes, and the left side of the ring is drawn a few units inside the print's.",
+    ja: "それぞれの部分を墨にし、となりや上に重なる部分とのあいだは白い線で分けました。輪と、巻物のあいだの二本の紐は、図では一本の線なので、細い墨の線にしました。図では二本の巻物の幅が17と22、高さも3違いますが、同じ形にそろえました。帯が巻物に重なる四角は白く残し、菱を墨にしました。帯の右の端を横切る輪の線は描かず、葉の縁の二つの巻きは丸い穴にし、輪の左側は図より少し内側になっています。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "right page, first row, first column from the right: たてまもり", ja: "右頁、一段目、右から一列目「たてまもり」" }, read: "2026-12-22", measured: true },
+  build: tateMamoriBuild,
 });

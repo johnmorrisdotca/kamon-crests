@@ -81,6 +81,7 @@ at a time, and through the same scan's public-domain copy on Wikimedia Commons (
 | `chuwa-ni-hitotsu-ikari` | 7 | right page, third row, fourth column from the right: 中ワニ一ッいかり |
 | `gion-mamori-bishi` | 31 | left page, first row, fourth column from the right: きおん守ひし |
 | `mitsu-hana-mamori` | 31 | left page, fourth row, third column from the right: 三ッ花まもり |
+| `tate-mamori` | 32 | right page, first row, first column from the right: たてまもり |
 | `maru-ni-mitsu-rinpo-kuzushi` | 13 | left page, first row, second column from the right: 丸ニ三ッりんぼう崩 |
 | `rinpo-bishi` | 13 | left page, third row, second column from the right: りんぼうひし |
 | `kagi-bishi` | 17 | right page, first row, fourth column from the right: かぎびし |
