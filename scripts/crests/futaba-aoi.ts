@@ -10,7 +10,7 @@ export const futabaAoi = defineCrest({
   frame: "none",
   motifs: [{ motif: "hollyhock", count: 2, arrangement: "hanging" }],
   families: [],
-  aliases: ["二ッ葉あふひ"],
+  aliases: ["二葉あふひ"],
   construction: {
     en: "Two heart-shaped hollyhock leaves hang from two thin stalks. Each stalk rises from the same twig, arches over at the top and comes down to the notch of its leaf, the right leaf higher than the left; where the stalks cross, a white line parts them. The leaves have white veins that branch to the edge and a white curl on each side of the notch. The twig slants up to the right and bears two short side twigs.",
     ja: "ハート形の葵の葉が二枚、細い茎から下がります。二本の茎は同じ小枝から出て、上で弓なりに曲がり、葉のくぼみにつながります。右の葉は左の葉より高い所にあります。茎が交わるところは白い線で分けます。葉脈は白く抜いて縁まで枝分かれさせ、くぼみの両側には白い渦を一つずつ入れます。小枝は右上へ伸び、短い枝が二本付きます。",
@@ -19,7 +19,7 @@ export const futabaAoi = defineCrest({
   source: {
     ...SHINSEN_MONCHO,
     frame: 36,
-    place: { en: "left page, first row, fourth column from the right: 二ッ葉あふひ", ja: "左頁、一段目、右から四列目「二ッ葉あふひ」" },
+    place: { en: "left page, first row, fourth column from the right: 二葉あふひ", ja: "左頁、一段目、右から四列目「二葉あふひ」" },
     read: "2026-12-22",
     vectorised: true,
   },

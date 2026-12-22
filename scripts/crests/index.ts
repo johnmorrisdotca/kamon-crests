@@ -361,14 +361,14 @@ modules.push(nasubi);
 import * as basho from "./basho.ts";
 modules.push(basho);
 
-import * as futatsuTsuruAoi from "./futatsu-tsuru-aoi.ts";
-modules.push(futatsuTsuruAoi);
+import * as hitotsuTsuruAoi from "./hitotsu-tsuru-aoi.ts";
+modules.push(hitotsuTsuruAoi);
 
 import * as futabaAoi from "./futaba-aoi.ts";
 modules.push(futabaAoi);
 
-import * as hanaTsukiFutabaAoi from "./hana-tsuki-futaba-aoi.ts";
-modules.push(hanaTsukiFutabaAoi);
+import * as hanatsukiFutabaAoi from "./hanatsuki-futaba-aoi.ts";
+modules.push(hanatsukiFutabaAoi);
 
 import * as ineBishi from "./ine-bishi.ts";
 modules.push(ineBishi);
