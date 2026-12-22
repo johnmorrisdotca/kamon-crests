@@ -15,7 +15,6 @@ import { mitsubaGikuBuild } from "./drawn/mitsuba-giku.ts";
 import { hashikiGikuBuild } from "./drawn/hashiki-giku.ts";
 import { fusenRyoGikuBuild } from "./drawn/fusen-ryo-giku.ts";
 import { hatsukiKikuBishiBuild } from "./drawn/hatsuki-kiku-bishi.ts";
-import { kikuNiMizuBuild } from "./drawn/kiku-ni-mizu.ts";
 import { ranGikuBuild } from "./traced/ran-giku.ts";
 
 export const kikuSui = defineCrest({
@@ -664,26 +663,6 @@ export const hatsukiKikuBishi = defineCrest({
   measured: "Frame 40: the lozenge is 1.22 times as wide as it is high (97.4 by 79.5 in the units read, set with its side corners on the layout circle). Its outline is a line 2 wide; every other printed line is a white line 1.6 wide where it parts two fills, and the edge of the fill where it faces paper. The flower's lines leave the lower corner at 28 and 42.5 degrees from the upright, and the two beside the middle petal meet 27.5 above the corner, with one line down from there to the heart. The print's lines stand 1 to 3 further left than their mirror images, and ours are the mean, exactly mirrored. The heart is a circle of 12 about a point 8.5 above the corner. Each petal's top is an arc through its lines' ends and a point read between them, the two sides made equal. The three leaves are freehand and are not repeats, so each edge and vein is an arc of a whole-number radius, or a ruled line, through three points read from the cell. The middle leaf's right end is closed with a ruled line where the print's edge stops short, and its upper left lies under the long leaf with a white line between them.",
   source: { ...SHINSEN_MONCHO, frame: 40, place: { en: "right page, second row, first column from the right: 菊びし", ja: "右頁、二段目、右から一列目「菊びし」" }, read: "2026-12-22", measured: true },
   build: hatsukiKikuBishiBuild,
-});
-
-export const kikuNiMizu = defineCrest({
-  id: "kiku-ni-mizu",
-  name: { en: "Chrysanthemum and water", ja: "菊に水" },
-  reading: "きくにみず",
-  romaji: "kiku ni mizu",
-  frame: "none",
-  motifs: [{ motif: "chrysanthemum", count: 1, arrangement: "single" }, { motif: "stream", count: 1, arrangement: "single" }],
-  families: [],
-  aliases: ["きくニみづ"],
-  construction: {
-    en: "A sixteen-petal chrysanthemum lies on flowing water among eight leaves, with a bare branch of buds rising behind it on the left. The water is ruled lines: a block of six on the left, three bands that turn back round half circles on the right, and below, four bands that turn back on the left, one inside the next, over two more ruled lines. The leaves and the flower lie over the water with a white line round each.",
-    ja: "流れる水の上に、十六枚の花びらの菊を八枚の葉の中に置き、左のうしろに、つぼみのある枝を立てます。水は定規で引いた線で表します。左に六本の線のひとかたまり、右に半円で折り返す三本の帯、下に、左で折り返して内へ内へと重なる四本の帯と、その下の二本の線です。葉と花は水の上に重ね、まわりに白い線を残します。",
-  },
-  measured: "Frame 39: the whole picture is set 0.95 of the size read, on the layout circle. The water lines are 2.2 wide and are read at their middles: six on the left 5.42 apart; on the right, half circles of 14.3, 8.3 and 2.7 with a short crescent between the inner two; below, bands turning back at 79.5, 72, 64.5 and 57 left of the middle, with their lower lines 4.75 apart and the right end cut on one slanting line. The print's lines waver by up to 1.5 and are drawn level and evenly spaced. The flower is drawn as one ring of sixteen equal petals reaching 24 from its centre, where the print crowds a ring of short petals inside a ring of longer ones. The eight leaves are the package's lobed chrysanthemum leaf, each set from its foot to the tip read from the cell; the print's leaves are freehand, with rounder lobes. The branch, its three twigs and the two stalks are ruled bands with round ends, of the widths read (4.5 to 6.5).",
-  source: { ...SHINSEN_MONCHO, frame: 39, place: { en: "left page, first row, first column from the right: きくニみづ", ja: "左頁、一段目、右から一列目「きくニみづ」" }, read: "2026-12-22", measured: true },
-  build(c) {
-    kikuNiMizuBuild(c);
-  },
 });
 
 export const ranGiku = defineCrest({
