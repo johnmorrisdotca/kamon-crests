@@ -364,4 +364,7 @@ modules.push(basho);
 import * as mitsuYoseNashiNoHana from "./mitsu-yose-nashi-no-hana.ts";
 modules.push(mitsuYoseNashiNoHana);
 
+import * as mitsuwariMokkoFrame28 from "./mitsuwari-mokko-frame-28.ts";
+modules.push(mitsuwariMokkoFrame28);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
