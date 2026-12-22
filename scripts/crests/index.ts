@@ -354,8 +354,6 @@ import * as headwear from "./headwear.ts";
 modules.push(headwear);
 import * as nasubi from "./nasubi.ts";
 modules.push(nasubi);
-import * as ran from "./ran.ts";
-modules.push(ran);
 import * as basho from "./basho.ts";
 modules.push(basho);
 

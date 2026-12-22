@@ -1423,8 +1423,6 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 
 三つ寄せ蔓茄子 (`mitsu-yose-tsuru-nasu`) was measured from [frame 24 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/24) (right page, fourth row, third column from the right, 三ッよせつるなすび), read on 2026-12-22. 1892年の紋帳24コマ（右頁、四段目、右から三列目「三ッよせつるなすび」）を2026年12月22日に読み、寸法を測りました。
 
-三つ割り蘭 (`mitsu-wari-ran`) was measured from [frame 24 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/24) (right page, fourth row, fourth column from the right, 三ッワリ蘭), read on 2026-12-22. 1892年の紋帳24コマ（右頁、四段目、右から四列目「三ッワリ蘭」）を2026年12月22日に読み、寸法を測りました。
-
 細輪に花蕨 (`hosowa-ni-hana-warabi`) was measured from [frame 15 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/15) (right page, second row, second column from the right, 細ワ花ワらび), read on 2026-12-22. 1892年の紋帳15コマ（右頁、二段目、右から二列目「細ワ花ワらび」）を2026年12月22日に読み、寸法を測りました。
 
 一つ折れ芭蕉の丸 (`hitotsu-ore-basho-no-maru`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, first row, second column from the right, 一ッばせを丸), read on 2026-12-22. 1892年の紋帳8コマ（右頁、一段目、右から二列目「一ッばせを丸」）を2026年12月22日に読み、寸法を測りました。
