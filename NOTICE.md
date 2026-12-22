@@ -69,6 +69,7 @@ and no raster is embedded. The shapes of the crests are described in `docs/prove
 - 竜三つ剣に一の字 (`ryo-mitsu-ken-ni-ichi-no-ji`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, first row, second column from the right (りやう三ッけんニ一の字). Read 2026-12-09. / 2026年12月9日に14コマ右頁一段目右から二列目を確認しました。
 - りょうの木瓜 (`ryo-no-mokko`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, third row, first column from the right (りやうの瓜). Read 2026-12-09, and again on 2026-12-21 when it was redrawn. / 2026年12月9日に14コマ右頁三段目右から一列目を確認し、描き直した2026年12月21日にもう一度確認しました。
 - 雨雲 (`ama-gumo`) was vectorised from [frame 27](https://dl.ndl.go.jp/pid/780550/1/27), right page, second row, the leftmost column (雨くも). Read 2026-12-21. / 2026年12月21日に27コマ右頁二段目の左はしを確認しました。
+- 違い大根 (`chigai-daikon`) was vectorised from [frame 20](https://dl.ndl.go.jp/pid/780550/1/20), left page, second row, fourth column from the right (ちがひ大根). Read 2026-12-22. / 2026年12月22日に20コマ左頁二段目右から四列目を確認しました。
 
 伊呂波分新撰紋帳 (*Iroha-wake shinsen monchō*), edited by 井上勝五郎 (Inoue Katsugorō), published by 薫志堂 (Kunshidō), Tokyo, 1892
 (明治25年). National Diet Library Digital Collections, [info:ndljp/pid/780550](https://dl.ndl.go.jp/pid/780550), call number 特59-56,
