@@ -1,9 +1,9 @@
 // Cherry blossoms measured from frame 37 of the 1892 crest book.
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
-import { DEG, arcA, carve, carveWhere, circleThrough, disc, inside, mirrored, reversed, reversedRun, rotated, seg, shortArc, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
+import { DEG, arcA, bandEdge, carve, carveWhere, circleThrough, disc, inside, mirrored, reversed, reversedRun, rotated, seg, shortArc, moved, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
-import { branchTaper } from "../library/branch-taper.ts";
+import { branchTaper, branchTaperOutline } from "../library/branch-taper.ts";
 import { fillPart, layerParts } from "../library/layers.ts";
 import { PAPER } from "../library/part.ts";
 
@@ -372,12 +372,30 @@ const FUSEN_LOBES = [[35, 21.5, 16.5], [58.5, 20.5, 11]];
 const FUSEN_BODY = 41;
 /** The side petal's stamen: its size as a fraction of a full blossom's, and its turn from the middle petal. */
 const FUSEN_SIDE_STAMEN = [0.62, 64];
-/** The buds between the rim blossoms: how far out they stand, and each of their three rounds' distance from the bud's centre and radius. */
-const FUSEN_BUD = [61, 5.4, 4.1];
+/** The buds between the rim blossoms: how far out they stand, and each of their three joined rounds' distance from the bud's centre and radius. */
+const FUSEN_BUD = [61, 4.5, 4.6];
+/** A bud's base, the stock tapering branch: from inside the bud in to the middle blossom, its width at each end, and its bow as a fraction of its length. */
+const FUSEN_BASE = { from: 59, to: 41, width: 3.4, end: 1.6, bend: 0.12 };
 
-const fusenStamen = (k: number, from: number): Region => polygon([
-  [-FUSEN_LINE / 2, from], [FUSEN_LINE / 2, from], [FUSEN_LINE / 2, 38 * k], [5.2 * k, 44 * k], [0, 51 * k], [-5.2 * k, 44 * k], [-FUSEN_LINE / 2, 38 * k],
-]);
+/** A stamen: a white line up the middle of a petal, ruled once on its centreline, with a pointed head. */
+const fusenStamen = (k: number, from: number): Region => {
+  const loop = polygon([
+    [-FUSEN_LINE / 2, from], [FUSEN_LINE / 2, from], [FUSEN_LINE / 2, 38 * k], [5.2 * k, 44 * k], [0, 51 * k], [-5.2 * k, 44 * k], [-FUSEN_LINE / 2, 38 * k],
+  ]);
+  const shaft = seg([0, from], [0, 38 * k]);
+  bandEdge(loop[1], shaft, FUSEN_LINE, 1);
+  bandEdge(loop[6], shaft, FUSEN_LINE, 1);
+  return loop;
+};
+
+/** A bud about its own centre, outward up: three rounds joined into one, on a short bent base that runs in to the middle blossom. */
+const fusenBud = (): Region[] => {
+  const [out, apart, round] = FUSEN_BUD;
+  const { from, to, width, end, bend } = FUSEN_BASE;
+  const length = from - to;
+  const base = turned(resized([branchTaperOutline(width / length, bend, end / length)], length), 180)[0].map((piece) => moved(piece, [0, (from + to) / 2 - out]));
+  return carve([...[0, 120, 240].map((turn) => disc(at(apart, turn), round)), base], []);
+};
 
 const fusenPetal = (reach: number, heart: number): Region[] => {
   const k = reach / (Math.hypot(...CAP.c) + CAP.r);
@@ -407,13 +425,13 @@ const fusenRim = (): Region[] => {
   return [...fusenPetal(FUSEN_REACH[1], heart), ...side(1), ...side(-1), ...core];
 };
 
-/** A cherry blossom in a circle, four more blossoms looking in from the circle and a bud of three rounds between each pair. */
+/** A cherry blossom in a circle, four more blossoms looking in from the circle and a three-lobed bud on a short base between each pair. */
 export const fusenZakuraBuild = (c: Builder): void => {
   c.precision(3);
   const rim = fusenRim();
   const middle = fusenPetal(FUSEN_REACH[0], FUSEN_HEART[0]);
-  const [out, apart, round] = FUSEN_BUD;
-  const bud = [0, 120, 240].map((turn) => disc(at(apart, turn), round));
+  const out = FUSEN_BUD[0];
+  const bud = fusenBud();
   c.guideCircle(C0, 96);
   c.guideSpokes(8, 0, 96);
   c.fill(PART, toPath([disc(ORIGIN, 96), disc(ORIGIN, 96 - FUSEN_RING)], { k: 1 }), "evenodd");
