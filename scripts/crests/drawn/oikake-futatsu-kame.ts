@@ -12,7 +12,7 @@ import { roundTurtleShell } from "../library/turtle-shell-rounded.ts";
 type Mark = readonly [x: number, y: number, bow?: number];
 const motif = "turtle";
 const O: V = [0, 0];
-const clear = PAPER + 1.1;
+const clear = 2 * PAPER;
 
 const outline = (marks: readonly Mark[]): Region => marks.map(([x, y, bow], i) => {
   const [u, v] = marks[(i + 1) % marks.length];
