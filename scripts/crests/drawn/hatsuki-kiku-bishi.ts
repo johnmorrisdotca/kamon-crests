@@ -5,7 +5,7 @@ import { C0, R } from "../../construct/geo.ts";
 import { measuredBoundary } from "../../construct/measured-boundary.ts";
 
 const motif = "chrysanthemum";
-/** The cell's lozenge is 97.4 wide and 79.5 high in the units it was measured in; it is set on the layout circle. */
+/** The cell's lozenge is 97.4 from its centre to a side corner and 79.5 to its top corner in the units it was measured in; its side corners are set on the layout circle. */
 const SIDE = 97.4;
 const TIP = 79.5;
 const PLACING: Placing = { k: R / SIDE };
@@ -111,6 +111,9 @@ const flower = carveWhere([...crown, ...outer, ...ribs.flat(), ...heartLine.flat
 export const hatsukiKikuBishiBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
+  c.guideCircle(C0, TIP * PLACING.k);
+  c.guideLine([100, 4], [100, 196]);
+  c.guideLine([4, 100], [196, 100]);
   c.fill(motif, toPath([outer, inner], PLACING), "evenodd");
   c.fill(motif, toPath(flower, PLACING), "evenodd");
   c.fill(motif, toPath(leafInk(middleLoop, middleVeins, [leftLoop], over), PLACING), "evenodd");
