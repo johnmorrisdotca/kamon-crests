@@ -4,7 +4,7 @@
 // The frame: the centre at (0, 0), x to the right, y up, in the page's own units. The leaf at the top is written as its right half,
 // from its foot in the star's notch out to its end, and mirrored; the other five are the same leaf turned.
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, lineLine, mirrored, reversedRun, rotated, seg, toPath, vadd, vmul, vsub } from "../../construct/compass.ts";
+import { DEG, bandEdge, lineLine, mirrored, reversedRun, rotated, seg, toPath, vadd, vmul, vsub } from "../../construct/compass.ts";
 import type { Piece, Placing, Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 
@@ -25,12 +25,17 @@ const at = (r: number, clock: number): V => [r * Math.sin(clock * DEG), r * Math
 const closed = (points: V[]): Region => points.map((point, i) => seg(point, points[(i + 1) % points.length]));
 const point = s.notch * Math.sqrt(3);
 
-/** The lozenge between the top notch and the next, clockwise: its corners drawn in about its middle, so that half the white line is left on every side. */
+/**
+ * The lozenge between the top notch and the next, clockwise: its corners drawn in about its middle, so that half the white line is
+ * left on every side. Each side is the edge of a white line whose centreline is the star's own line; the lozenge carries the line
+ * on three sides, and leaves the fourth to the next lozenge.
+ */
 const lozenge = ((): Region => {
   const middle = at(point / 2, 30);
   const keep = 1 - half / ((s.notch * Math.sin(60 * DEG)) / 2);
+  const corners: V[] = [[0, 0], at(s.notch, 0), at(point, 30), at(s.notch, 60)];
 
-  return closed(([[0, 0], at(s.notch, 0), at(point, 30), at(s.notch, 60)] as V[]).map((corner) => vadd(middle, vmul(vsub(corner, middle), keep))));
+  return closed(corners.map((corner) => vadd(middle, vmul(vsub(corner, middle), keep)))).map((edge, i) => bandEdge(edge, seg(corners[i], corners[(i + 1) % 4]), i < 3 ? s.white : 0, 1, true));
 })();
 
 /** The leaf at the top: its foot fills the notch, half the white line off the star, and narrows from the star's points to the corner. */
@@ -41,15 +46,17 @@ const leaf = ((): Region => {
   const [first, second] = s.hollows.map(([x, y]): V => [x, y]);
   const side: V[] = [heel, corner, at(s.meet, 30), first, [s.second[0], s.second[1]], second, [s.end, Math.sqrt(R * R - s.end * s.end)]];
   const right: Piece[] = [foot, ...side, [0, s.dip] as V].map((from, i, all) => seg(from, all[i + 1] ?? from)).slice(0, -1);
+  // The foot's side is the other edge of the white line the lozenge beside it carries.
+  bandEdge(right[0], seg(at(s.notch, 0), at(point, 30)), 0, -1, true);
 
   return [...right, ...reversedRun(right.map(mirrored))];
 })();
 
-/** Strikes the layout and the circle of the star's notches, rules the six lines from the centre, then inks the six lozenges and the six leaves, clockwise from the top. */
+/** Strikes the layout, steps the compass round the circle of the star's notches, rules the six lines from the centre, then inks the six lozenges and the six leaves, clockwise from the top. */
 export const yamataniNoYukiwaBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
-  c.guideCircle(C0, s.notch);
+  c.stepRound(s.notch);
   c.guideSpokes(6, 0, R);
   for (const unit of [lozenge, leaf]) for (const turn of TURNS) c.fill("snow-ring", toPath([unit.map((piece) => rotated(piece, -turn * DEG))], PLACING));
 };
