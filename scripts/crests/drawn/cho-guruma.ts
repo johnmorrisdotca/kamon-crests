@@ -11,6 +11,7 @@ type Arc = Extract<Piece, { t: "A" }>;
 const motif = "butterfly";
 const O: V = [0, 0];
 const hub = 10.5;
+const rim = 2.1;
 const next = (piece: Piece): Piece => rotated(piece, -60 * DEG);
 const arc = (a: V, b: V, bow: number): Arc => bowedArc(a, b, bow) as Arc;
 const cut = (a: V, b: V, bow: number, width = PAPER): Region => {
@@ -71,7 +72,6 @@ const eyeMarks = eyes.flatMap((eye) => {
 const edges = [
   along(leading, PAPER), thickSeg(elbow, hubLeft, PAPER),
   along(leadingNext, PAPER), thickSeg(pieceStart(spokeNext), pieceEnd(spokeNext), PAPER),
-  thickArc(O, hub, PAPER, 70 * DEG, 140 * DEG),
 ];
 const wing = carve([sector], [...edges, ...waves, ...ribs, ...eyeMarks]);
 
@@ -113,5 +113,5 @@ export function choGurumaBuild(c: Builder): void {
       c.fill(motif, toPath(hook, { k: 1, turn }), "evenodd");
     });
   }
-  c.fill(motif, toPath([disc(O, hub - PAPER / 2)], { k: 1 }));
+  c.fill(motif, toPath([disc(O, hub + rim), disc(O, hub)], { k: 1 }), "evenodd");
 }
