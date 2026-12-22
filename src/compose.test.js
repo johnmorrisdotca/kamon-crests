@@ -221,7 +221,7 @@ describe("composing", () => {
   });
 
   it("has guides before ink and each shape drawn exactly once, so the animation plays", () => {
-    for (const id of ["ume-bachi", "mitsuba-aoi", "hidari-hitotsu-tomoe", "kikyo", "agehacho", "mitsu-uroko"]) {
+    for (const id of ["ume-bachi", "hitotsu-tsuru-aoi", "hidari-hitotsu-tomoe", "kikyo", "agehacho", "mitsu-uroko"]) {
       const unit = unitConstructions.get(id);
       for (const combo of COMBOS) {
         const made = compose({ unit, ...combo }, TOOLS);
