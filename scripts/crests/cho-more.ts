@@ -195,7 +195,7 @@ export const onbeCho = defineCrest({
     read: "2026-12-22",
     measured: true,
   },
-  measured: "Measured from the frame at its full size. The bodies in the print lean about 3 degrees and its four quarters differ, so each mark is their mean, upright, and the two butterflies and their sides are exact mirrors. Each forewing has two ringed eyes with two short strokes each and five veins; the print's lower right wing has four. Each hindwing has five veins; the print's lower right one has six.",
+  measured: "Measured from the frame at its full size. The bodies in the print lean about 3 degrees and its four quarters differ, so each mark is their mean, upright, and the two butterflies and their sides are exact mirrors. Each forewing has two ringed eyes with two short strokes each and five veins; the print's lower right wing has four. Each hindwing has five veins; the print's lower right one has six. The book prints 遠部てふ with no reading beside it; おんべ (Onbe) is our own reading of the name.",
   construction: {
     en: "Two butterflies seen from above meet head to head, one upright and one upside down, and their wings make a diamond. Each forewing has two ringed eyes with two short strokes beside them, a double wavy line and five veins, and each hindwing has five veins. The feelers of the two cross at the left and right of the heads and reach the other's wings.",
     ja: "上から見た二羽の蝶を、頭を向かい合わせて上下に置き、羽で菱の形を作ります。前の羽には、短い線を二本ずつそえた輪の目を二つ、波形の線を二本、筋を五本入れ、後ろの羽にも筋を五本入れます。二羽の触角は頭の左右で交わり、相手の羽までとどきます。",
