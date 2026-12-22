@@ -285,7 +285,7 @@
   {"frame": 14, "page": "R", "row": 3, "col": 4, "label": "三ッ森おもだか", "name": "三つ盛り沢瀉", "reading": "みつもりおもだか", "family": "沢瀉", "labelConfidence": "sure", "ourId": null},
   {"frame": 14, "page": "R", "row": 4, "col": 1, "label": "りやう三ッうろこ", "name": "竜三つ鱗", "reading": "りょうみつうろこ", "family": "龍", "labelConfidence": "sure", "ourId": "ryo-mitsu-uroko"},
   {"frame": 14, "page": "R", "row": 4, "col": 2, "label": "だき沢瀉", "name": "抱き沢瀉", "reading": "だきおもだか", "family": "沢瀉", "labelConfidence": "sure", "ourId": "daki-omodaka"},
-  {"frame": 14, "page": "R", "row": 4, "col": 3, "label": "中だき沢瀉", "name": "中抱き沢瀉", "reading": "ちゅうだきおもだか", "family": "沢瀉", "labelConfidence": "sure", "ourId": null},
+  {"frame": 14, "page": "R", "row": 4, "col": 3, "label": "中ワニだき沢瀉", "name": "中輪に抱き沢瀉", "reading": "ちゅうわにだきおもだか", "family": "沢瀉", "labelConfidence": "sure", "ourId": null},
   {"frame": 14, "page": "R", "row": 4, "col": 4, "label": "三ッ沢瀉", "name": "三つ沢瀉", "reading": "みつおもだか", "family": "沢瀉", "labelConfidence": "sure", "ourId": "mitsu-omodaka"},
   {"frame": 14, "page": "L", "row": 1, "col": 1, "label": "三ッ立おもだか", "name": "三つ立ち沢瀉", "reading": "みつたちおもだか", "family": "沢瀉", "labelConfidence": "sure", "ourId": "mitsu-tachi-omodaka"},
   {"frame": 14, "page": "L", "row": 1, "col": 2, "label": "三ッおもだか丸", "name": "三つ沢瀉の丸", "reading": "みつおもだかのまる", "family": "沢瀉", "labelConfidence": "sure", "ourId": null},
