@@ -367,4 +367,7 @@ modules.push(mitsuYoseNashiNoHana);
 import * as mitsuwariMokkoFrame28 from "./mitsuwari-mokko-frame-28.ts";
 modules.push(mitsuwariMokkoFrame28);
 
+import * as edaHanaNoHisago from "./eda-hana-no-hisago.ts";
+modules.push(edaHanaNoHisago);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
