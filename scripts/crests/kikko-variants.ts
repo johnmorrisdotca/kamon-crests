@@ -214,7 +214,7 @@ export const itowaNiMitsumoriKikkoNiHanabishi = defineCrest({
   aliases: ["three hexagons with flower lozenges in a thread ring"],
   construction: {
     en: "The three hexagons of 三つ盛り亀甲に花菱 with their round four-petalled flowers, one above two, inside a ring as fine as a thread, each of the three outer corners the same narrow white from the ring.",
-    ja: "糸のように細い輪の中に、「三つ盛り亀甲に花菱」の三つの亀甲と丸い花を品の字に収めます。外側の三つの角は、どれも輪から同じ細い白だけ離します。",
+    ja: "糸のように細い輪の中に、「三つ盛り亀甲に花菱」の三つの亀甲を品の字に並べ、それぞれに花びら四枚の丸い花を入れます。外側の三つの角は、どれも輪から同じ細い白だけ離します。",
   },
   build(c) {
     const k = (c.ring("ring-thread") - RING_GAP) / 96;

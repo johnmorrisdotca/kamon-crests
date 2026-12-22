@@ -59,11 +59,11 @@ export const chigaiDaikon = defineCrest({
   aliases: ["ちがひ大根", "crossed radishes", "Japanese radish"],
   construction: {
     en: "Two daikon stand side by side with their leaves up and cross their roots at the foot. Each has a soft, wavy bunch of leaves with every vein a white line, two curved lines across the top of the root below the line where the leaves join it, and a long root that bends inward to a point. The inner leaf tips nearly touch above the middle. The left root lies over the right one, which is cut clear of it by a white line.",
-    ja: "葉を上にした大根を二本ならべ、下で根を交差させます。どちらも、波のようにやわらかい葉のたばに葉の筋を白い線で入れ、葉の付け根の線の下、根の上のほうに曲がった線を二本入れ、長い根を内側へ曲げて先をとがらせます。内側の葉の先は、中央の上でほとんど触れ合います。左の根が右の根の上に重なり、右の根は白い線で切り離します。",
+    ja: "葉を上にした大根を二本ならべ、下で根を交差させます。どちらも、やわらかく波打つ葉のたばに、葉脈を一本ずつ白い線で入れ、葉の付け根の線の下、根の上のほうに曲がった線を二本入れ、長い根を内側へ曲げて先をとがらせます。内側の葉の先は、中央の上でほとんど触れ合います。左の根が右の根の上に重なり、右の根は白い線で切り離します。",
   },
   note: {
     en: "The cell ちがひ大根 prints the two radishes as outlines. The left one, whose root lies in front and is complete, is taken from the cell: its outline runs down the middle of the printed line and is filled, and the lines inside it are thinned to their middles and cut again as white lines 2 units wide. The two free edges of the root are each one smooth curve, within 2.2 pixels of the print. The right radish is the mirror image of the left about the upright through the middle, cut 2 units clear where it passes behind; the cell draws its leaves a little differently by hand. The radish is turned 2.6 degrees inward about the point where the roots cross, (413.8, 849.1), so that the two inner leaf tips stand 2 units apart as the cell's nearly touch; the cell leans only its right radish. The scale is 0.570 page units per pixel of the frame, about the point (413.8, 728.5).",
-    ja: "「ちがひ大根」の図は二本の大根を輪郭線で描いています。根が手前にあって全体が見える左の一本を図から取りました。輪郭は図の線の中心を通して塗り、内側の線は中心まで細くしてから幅2単位の白い線にしました。根の二本のふちは、それぞれ一本のなめらかな曲線で、図との差は2.2ピクセル以内です。右の大根は、中心を通る縦の線で左を鏡写しにしたもので、後ろを通るところは2単位あけて切りました。図では右の葉は手描きで少し違います。大根は、根が交わる点 (413.8, 849.1) を中心に内側へ2.6度回しました。図では内側の葉の先がほとんど触れ合うので、二つの先の間を2単位にするためです。図で内側へ傾いているのは右の大根だけです。縮尺はコマの1ピクセルが0.570単位で、中心は (413.8, 728.5) です。",
+    ja: "「ちがひ大根」の図は二本の大根を輪郭線で描いています。根が手前にあって全体が見える左の一本を図から取りました。輪郭は図の線の中心をたどり、その内側を塗りつぶしました。内側の線は中心をたどり、幅2単位の白い線で描き直しました。根の二本のふちは、それぞれ一本のなめらかな曲線で、図との差は2.2ピクセル以内です。右の大根は、中心を通る縦の線で左を鏡写しにしたもので、後ろを通るところは2単位あけて切りました。図では右の葉は手描きで少し違います。大根は、根が交わる点 (413.8, 849.1) を中心に内側へ2.6度回しました。図では内側の葉の先がほとんど触れ合うので、二つの先の間を2単位にするためです。図で内側へ傾いているのは右の大根だけです。縮尺はコマの1ピクセルが0.570単位で、中心は (413.8, 728.5) です。",
   },
   source: {
     ...SHINSEN_MONCHO, frame: 20, read: "2026-12-22", vectorised: true,

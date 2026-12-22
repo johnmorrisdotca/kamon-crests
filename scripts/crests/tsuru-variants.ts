@@ -31,7 +31,7 @@ export const tobiZuru = defineCrest({
 export const chukageTsuruNoMaru = defineCrest({
   id: "chukage-tsuru-no-maru",
   name: { en: "Mid-shadow crane in a circle", ja: "中陰鶴の丸" },
-  reading: "ちゅうかげづるのまる",
+  reading: "ちゅうかげつるのまる",
   romaji: "chūkage zuru no maru",
   frame: "none",
   motifs: [{ motif: "crane", count: 1, arrangement: "single" }],

@@ -63,7 +63,7 @@ export const tateEboshi = defineCrest({
   },
   construction: {
     en: "The tall crown rises from a flared foot to a point, with a seam down its middle and a pointed fold on each shoulder. A band under a white line closes the foot. On each side a cord ends in a blade above a round loop, and runs on behind the loop to the cap.",
-    ja: "広がった裾から、先のとがった高い帽子を立てます。真ん中に縫い目を一本入れ、両肩に先のとがった折り目を置きます。裾は白い線の下の帯で閉じます。左右の紐は、丸い輪の上で先が広がり、輪の後ろを通って帽子につながります。",
+    ja: "広がった裾から、先のとがった高い帽子を立てます。真ん中に縫い目を一本入れ、両肩に先のとがった折り目を置きます。裾は白い線の下の帯で閉じます。左右の紐は、丸い輪の上で先が刃の形になり、輪の後ろを通って帽子につながります。",
   },
   measured: "Frame 42, in frame pixels about the seam at x = 367. Each half-width is the mean of the printed left and right sides, which differ by up to 9 pixels: the shoulder is 51.5 pixels from the seam at y = 632, the fold's outer and inner curves are 60 and 37 out at y = 677, and the foot is 87.5 out from y = 824 to 846. The apex is at y = 584 and the band's middle runs from y = 857 to 884. The loop of cord is read as a circle about (269.5, 776.5), 30.5 pixels to its outer edge and 20 to its inner, with straight tails that run in behind the cap. The cord is 11 pixels wide. The white lines are 2 units (3.1 pixels) where the printed lines are about 4.5 pixels. The scale is 0.64 page units per pixel.",
   source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "left page, second row, fourth column from the right: 立ゑぼし", ja: "左頁、二段目、右から四列目「立ゑぼし」" }, read: "2026-12-22", measured: true },

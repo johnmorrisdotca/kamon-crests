@@ -676,7 +676,7 @@ export const ranGiku = defineCrest({
   aliases: ["らんきく"],
   construction: {
     en: "Long, narrow petals twist and curl out on every side of an oval heart, lying over and under one another as in the book. Every printed line is left white in solid ink.",
-    ja: "だ円形の花の中心から、細長い花びらが、ねじれたり巻いたりしながら四方へ広がります。花びらは紋帳のとおりに重なり合います。紋帳の線はすべて、墨の中の白い線として残します。",
+    ja: "花のだ円形の芯から、細長い花びらが、ねじれたり巻いたりしながら四方へ広がります。花びらは紋帳のとおりに重なり合います。紋帳の線はすべて、墨の中の白い線として残します。",
   },
   measured: "The らんきく of the 1892 crest book (frame 39, left page, fourth row, fourth column from the right), vectorised from the book. Each part of paper between the printed lines is one ink shape, grown half a pixel all round, so the book's lines stay as the white lines, about 2 units wide. The smallest circle round the ink, 150 pixels in radius, is the layout circle 96: 0.64 units to a pixel. Closed by hand: the lowest petal's outline, which the print leaves open for about 7 pixels at its left end, is joined to the petal above it with one short line. Two parts of paper smaller than 25 square pixels, beside the heart, are left out as specks. The gaps between petals that are open to the paper outside stay white. Nothing is made symmetric: the flower is freehand and has no repeat.",
   source: { ...SHINSEN_MONCHO, frame: 39, place: { en: "left page, fourth row, fourth column from the right: らんきく", ja: "左頁、四段目、右から四列目「らんきく」" }, read: "2026-12-22", vectorised: true },
