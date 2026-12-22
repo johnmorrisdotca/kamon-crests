@@ -2,7 +2,6 @@ import { SHINSEN_MONCHO } from "./books.ts";
 import { chuMukaiZuruBuild } from "./drawn/chu-mukai-zuru.ts";
 import { chukageTsuruNoMaruBuild } from "./drawn/chukage-tsuru-no-maru.ts";
 import { kokumochiMitsuZuruBuild } from "./drawn/kokumochi-mitsu-zuru.ts";
-import { mukaiZuruBuild } from "./drawn/mukai-zuru.ts";
 import { tobiZuruBuild } from "./drawn/tobi-zuru.ts";
 import { defineCrest } from "./util.ts";
 
@@ -105,29 +104,4 @@ export const kokumochiMitsuZuru = defineCrest({
   },
   placementBuild: { module: new URL("./drawn/kokumochi-mitsu-zuru.ts", import.meta.url), export: "kokumochiMitsuZuruBuild" },
   build: kokumochiMitsuZuruBuild,
-});
-
-export const mukaiZuru = defineCrest({
-  id: "mukai-zuru",
-  name: { en: "Facing cranes", ja: "向かい鶴" },
-  reading: "むかいづる",
-  romaji: "mukaizuru",
-  frame: "none",
-  motifs: [{ motif: "crane", count: 2, arrangement: "facing" }],
-  families: [],
-  aliases: ["向ひ鶴"],
-  source: {
-    ...SHINSEN_MONCHO,
-    frame: 22,
-    place: { en: "right page, first row, second column from the right, 向ひ鶴", ja: "右頁、一段目、右から二列目「向ひ鶴」" },
-    read: "2026-12-22",
-    measured: true,
-  },
-  measured: "The disc is 322 pixels across and 305 down in the 22 R1 C2 cell, and the line the two bills meet on stands about 10 pixels right of its middle. Ours is round, and the two birds mirror each other about its middle. The heads, the bills, the line down each throat with its turn at the bottom, the breast fronts and the kite between the breasts and the crossed tails are measured in the cell; the breast fronts are the mean of its two birds, the throat line is the left bird's. The wing feathers are stations read in the same cell. Exact reflection places the second crane.",
-  construction: {
-    en: "Two cranes face each other in a disc, their raised wings filling it to the edge. The heads stand in a white arch between the wings and the bills meet on the centre line, holding a sprig. A white line runs down each throat and turns back at the bottom. The breasts bow towards each other, and below them a white kite opens down to the tails, which cross at the bottom. White lines mark the feathers.",
-    ja: "丸の中で二羽の鶴が向かい合い、上げた翼が丸のふちまで広がります。翼の間の白いあきに頭を置き、くちばしをまん中で合わせて小枝をくわえます。のどから下へ白い筋を一本引き、下で折り返します。胸はたがいにふくらみ、その下に白いひし形があいて、いちばん下で尾が交わります。羽は白い筋で分けます。",
-  },
-  placementBuild: { module: new URL("./drawn/mukai-zuru.ts", import.meta.url), export: "mukaiZuruBuild" },
-  build: mukaiZuruBuild,
 });
