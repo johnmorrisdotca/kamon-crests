@@ -6,7 +6,7 @@
 //
 // Every function is pure and takes what it needs, so a test runs it on the built package and the page runs it on the same files.
 
-import { writePath } from "./path-writer.js";
+import { writePath } from "../scripts/construct/path-writer.js";
 export { writePath };
 
 const C = 100;

@@ -3,6 +3,7 @@
 import { cpSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import process from "node:process";
+import { build } from "esbuild";
 
 import { WORDS } from "../demo/words.js";
 import { API_CSS, API_WORDS, apiBody, apiPage } from "./api.mjs";
@@ -551,6 +552,12 @@ const buildPage = () => {
 rmSync("site", { recursive: true, force: true });
 mkdirSync("site", { recursive: true });
 cpSync("demo", "site", { recursive: true });
+await build({
+  entryPoints: { "path-writer": "scripts/construct/path-writer.ts" },
+  outdir: "site",
+  format: "esm",
+  target: "es2022",
+});
 // The shared detail view, from the installed kazoku-ui (KAZOKU_UI_DIST names another build): only the files it imports are copied.
 const kazokuDist = process.env.KAZOKU_UI_DIST ?? "node_modules/@johnmorrisdotca/kazoku-ui/dist";
 const kazokuFiles = new Set();
@@ -595,7 +602,13 @@ writeFileSync("site/api.html", apiPage({ id, name: "Kamon Crests", icon: ICON, a
 const stamp = process.env.GITHUB_SHA?.slice(0, 7) ?? JSON.parse(readFileSync("package.json", "utf8")).version;
 for (const name of readdirSync("site", { recursive: true })) {
   const file = join("site", name);
-  if (name.endsWith(".js")) writeFileSync(file, readFileSync(file, "utf8").replace(/(\bfrom\s*|\bimport\s*\(?\s*)(["'])(\.\.?\/[^"']+\.js)\2/g, `$1$2$3?v=${stamp}$2`));
+  if (name.endsWith(".js")) {
+    const source = readFileSync(file, "utf8").replace(/(\bfrom\s*|\bimport\s*\(?\s*)(["'])(\.\.?\/[^"']+\.js)\2/g, (match, prefix, quote, target) => {
+      const address = name === "compose.js" && target === "../scripts/construct/path-writer.js" ? "./path-writer.js" : target;
+      return `${prefix}${quote}${address}?v=${stamp}${quote}`;
+    });
+    writeFileSync(file, source);
+  }
   if (name.endsWith(".html")) writeFileSync(file, readFileSync(file, "utf8").replace(/(<script\b[^>]*\ssrc=|<link\b[^>]*\shref=)"(?![a-z]+:|\/\/)([^"?#]+)"/g, `$1"$2?v=${stamp}"`));
 }
 console.log("site/ is ready: serve it with `node scripts/serve.mjs 8450`, or let the Pages workflow publish it.");
