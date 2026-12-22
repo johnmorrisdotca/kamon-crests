@@ -1426,3 +1426,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 丸に三つ笹 (`maru-ni-mitsu-sasa`) was measured from [frame 37 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/37) (left page, second row, fourth column from the right, 丸に三ッささ), read on 2026-12-22. 1892年の紋帳37コマ（左頁、二段目、右から四列目「丸に三ッささ」）を2026年12月22日に読み、寸法を測りました。
 
 六角竹笹折り蔓 (`rokkaku-take-sasa-ori-tsuru`) was measured from [frame 37 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/37) (left page, first row, third column from the right, 六角竹ささ折つる), read on 2026-12-22. 1892年の紋帳37コマ（左頁、一段目、右から三列目「六角竹ささ折つる」）を2026年12月22日に読み、寸法を測りました。
+
+吉田笹 (`yoshida-zasa`) was measured from [frame 38 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/38) (right page, second row, third column from the right, 吉田さゝ), read on 2026-12-22. 1892年の紋帳38コマ（右頁、二段目、右から三列目「吉田さゝ」）を2026年12月22日に読み、寸法を測りました。

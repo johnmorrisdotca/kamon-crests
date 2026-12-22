@@ -1,6 +1,7 @@
 import { RING_GAP } from "../construct/builder.ts";
 import { maruNiKiriTakeZasaBuild } from "./drawn/maru-ni-kiri-take-zasa.ts";
 import { rokkakuTakeSasaOriTsuruBuild } from "./drawn/rokkaku-take-sasa-ori-tsuru.ts";
+import { yoshidaZasaBuild } from "./drawn/yoshida-zasa.ts";
 import { dakiTakeNoMaruBuild } from "./drawn/daki-take-no-maru.ts";
 import { yonezuZasaBuild } from "./drawn/yonezu-zasa.ts";
 import { kameiZasaBuild } from "./drawn/kamei-zasa.ts";
@@ -251,4 +252,30 @@ export const rokkakuTakeSasaOriTsuru = defineCrest({
   },
   source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "left page, first row, third column from the right: 六角竹ささ折つる", ja: "左頁、一段目、右から三列目「六角竹ささ折つる」" }, read: "2026-12-22", measured: true },
   build: rokkakuTakeSasaOriTsuruBuild,
+});
+
+export const yoshidaZasa = defineCrest({
+  id: "yoshida-zasa",
+  name: { en: "Yoshida bamboo grass", ja: "吉田笹" },
+  reading: "よしだざさ",
+  romaji: "yoshida zasa",
+  aliases: ["吉田ささ"],
+  frame: "none",
+  motifs: [
+    { motif: "bamboo-grass", count: 9, arrangement: "ring" },
+    { motif: "sparrow", count: 2, arrangement: "facing" },
+    { motif: "bamboo", count: 6, arrangement: "ring" },
+  ],
+  families: [{ en: "Yoshida", ja: "吉田", reading: "よしだ" }],
+  construction: {
+    en: "Six lengths of bamboo cane are joined in a ring, each joint a curved collar and each length marked with two streaks. Three fans of three bamboo-grass leaves grow inward from the top joint and the two lower side joints: the top fan hangs down with a leaf to either side, and each lower fan sends one leaf up the side and two along the foot. In the middle two sparrows fly beak to beak, each with one wing raised and one lowered.",
+    ja: "六本の竹を節でつないで輪にします。節は弧を描く帯で、竹には一本ごとに筋を二本入れます。上の節と下の左右の節から、三枚葉の笹を内側へ出します。上の笹は真ん中の葉を下げて左右に一枚ずつ開き、下の笹は一枚を横に沿って上へ、二枚を下に沿って伸ばします。中央では二羽の雀が、片方の翼を上げ、片方を下げて飛び、くちばしを合わせます。",
+  },
+  measured: "Read from the cell, in print pixels about the centre of the cane ring; the ring's outer line has a radius of about 158 (156 to 159 on the four sides) and is drawn as 96 units. The cane's inner line is at about 114 (106 at the top, 112 at the right and the foot, 121 at the left). The joints stand at about 3, 60, 116, 177, 236 and 297 degrees from the top and are drawn at 0, 60, 118, 180, 242 and 300, mirror images left and right. The top fan's middle leaf is 67 long and about 22 wide; its side leaves end about 61 left and 79 right of the axis and about 50 above the centre, drawn 67 either side. Each lower fan's upright leaf is about 70 long, and its two lower leaves end near the axis about 72 and about 101 below the centre. The sparrows' beaks meet on the axis 1 below the centre; each bird is about 107 from beak to tail tip in the cell and is the library's flying sparrow, which was measured from this cell, at size 60, so its tail is a little shorter than the print's, and its raised wing reaches 54 above the centre as in the cell. Chosen: the ring is a true circle where the print's is uneven; the cane is solid black with a curved collar at each joint and two white streaks in each length, where the cell has two or three uneven streaks; the left side is the mirror image of the right. The cell is drawn in outline and is drawn here as solid black with white lines 1.15 units wide.",
+  note: {
+    en: "The cane ring is a true circle and solid black, with white streaks and curved collars at the joints; the cell draws it in outline and a little out of round. The left half is the mirror image of the right. The sparrows are the library's flying sparrow, measured from this cell.",
+    ja: "竹の輪は正円にして黒く塗り、筋を白く抜き、節は弧を描く帯にしました。紋帳の図は輪郭だけで、少しゆがんでいます。左半分は右半分を左右反転したものです。雀は、この図から寸法を取った部品「横向きの飛び雀」を使いました。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "right page, second row, third column from the right: 吉田さゝ", ja: "右頁、二段目、右から三列目「吉田さゝ」" }, read: "2026-12-22", measured: true },
+  build: yoshidaZasaBuild,
 });
