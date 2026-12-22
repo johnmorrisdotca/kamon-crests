@@ -364,4 +364,7 @@ modules.push(basho);
 import * as umeNariOmodaka from "./ume-nari-omodaka.ts";
 modules.push(umeNariOmodaka);
 
+import * as wariOmodaka from "./wari-omodaka.ts";
+modules.push(wariOmodaka);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
