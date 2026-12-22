@@ -13,6 +13,7 @@ All notable changes to this project are written here. The format follows
 - **稲菱 (`ine-bishi`).** Two small rice sheaves turn inside a lozenge. Drawn from frame 5 of the 1892 crest book. 菱の中で、小さな稲の束二つが向きを変えて並ぶ紋です。1892年の紋帳の5コマから描きました。
 - **二葉葵 (`futaba-aoi`).** Two hollyhock leaves hang from arching stalks on one twig. Vectorised from frame 36 of the 1892 crest book. 一本の小枝から弓なりに伸びた茎に、葵の葉が二枚下がる紋です。1892年の紋帳の36コマから描き起こしました。
 - **二つ蔓葵 (`futatsu-tsuru-aoi`).** Two vines curl into a circle round one upright hollyhock leaf. Vectorised from frame 36 of the 1892 crest book. 二本の蔓が輪になり、中に葵の葉が一枚立つ紋です。1892年の紋帳の36コマから描き起こしました。
+- **変わり四つ粟 (`kawari-yotsu-awa`).** Four hollow millet heads stand round an open cross. Vectorised from frame 35 of the 1892 crest book. 中を抜いた粟の穂四つが十字形のすき間を囲む紋です。1892年の紋帳の35コマから描き起こしました。
 - **花付き二葉葵 (`hana-tsuki-futaba-aoi`).** A two-leaved hollyhock with a flower, a small leaf and a spray of buds. Vectorised from frame 36 of the 1892 crest book. 葉が二枚の葵に、花と小さな葉とつぼみの房が付いた紋です。1892年の紋帳の36コマから描き起こしました。
 
 ## [1.20.0] - 2026-12-22
