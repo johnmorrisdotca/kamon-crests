@@ -6,6 +6,14 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **鎧蝶菱 (`yoroi-cho-bishi`).** A butterfly whose spread wings fill a diamond, with four two-lobed bites in each wing's edge. 羽を広げた蝶で菱の形を作り、羽の縁に二つ山の切れ込みを四か所ずつ入れた紋です。
+- **池田蝶 (`ikeda-cho`).** Three butterflies round one open circle, heads to the middle. 大きく空いた円のまわりに、頭を中心へ向けた蝶を三羽並べた紋です。
+- **変わり源氏蝶 (`kawari-genji-cho`).** A butterfly from above, with dotted wings, three round-tipped tails on each side and two curling feelers. 上から見た蝶で、羽に点があり、先の丸い尾が左右に三本ずつ、先を巻いた触角が二本あります。
+- **対い蝶 (`mukai-cho`).** Two swallowtails standing face to face, each the mirror of the other. 二羽の揚羽蝶が向かい合って立つ、左右対称の紋です。
+- **光琳蝶 (`korin-cho`).** A butterfly from the side with its wings raised, in the Kōrin manner. 羽を立てた蝶を横から見た、光琳風の紋です。
+
 ## [1.22.0] - 2026-12-23
 
 ### Added

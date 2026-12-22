@@ -1537,3 +1537,13 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 
 三つ割り撫子 (`mitsuwari-nadeshiko`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780550/1/24) of the 1892 crest book (right page, fourth row, second column from the right, 三ッワリなでしこ), read 2026-12-22. / 2026年12月22日に24コマ右頁、四段目、右から二列目「三ッワリなでしこ」を読みました。
 銀杏菱 (`icho-bishi`) was drawn from [frame 5 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/5) (left page, first row, third column from the right: いてふ菱), read on 2026-12-22. 1892年の紋帳5コマ（左頁、一段目、右から三列目「いてふ菱」）を2026年12月22日に読み、描きました。
+
+鎧蝶菱 (`yoroi-cho-bishi`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (right page, third row, fourth column from the right, よろひてふひし), read on 2026-12-22. 1892年の紋帳34コマ（右頁、三段目、右から四列目「よろひてふひし」）を2026年12月22日に読み、寸法を測りました。
+
+池田蝶 (`ikeda-cho`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (right page, first row, first column from the right, 池田てふ), read on 2026-12-22. 1892年の紋帳34コマ（右頁、一段目、右から一列目「池田てふ」）を2026年12月22日に読み、寸法を測りました。
+
+変わり源氏蝶 (`kawari-genji-cho`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (right page, second row, fourth column from the right, かはり源氏てふ), read on 2026-12-22. 1892年の紋帳34コマ（右頁、二段目、右から四列目「かはり源氏てふ」）を2026年12月22日に読み、寸法を測りました。
+
+対い蝶 (`mukai-cho`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (right page, first row, third column from the right, むかひてふ), read on 2026-12-22. 1892年の紋帳34コマ（右頁、一段目、右から三列目「むかひてふ」）を2026年12月22日に読み、寸法を測りました。
+
+光琳蝶 (`korin-cho`) was measured from [frame 33 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/33) (left page, second row, fourth column from the right, こうりんてふ), read on 2026-12-22. 1892年の紋帳33コマ（左頁、二段目、右から四列目「こうりんてふ」）を2026年12月22日に読み、寸法を測りました。
