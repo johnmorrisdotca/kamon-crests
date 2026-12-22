@@ -156,8 +156,8 @@ const statuses = bookStates.cells as Record<string, { status: string }>;
 const missing = bookIndex.filter(({ frame, page, row, col }) => statuses[`${frame}-${page}-${row}-${col}`].status === "missing");
 
 describe("undrawn book cells", () => {
-  it.each(["池田蝶", "池田てふ", "イケダチョー", "ikedachō", "ikedatyou"])("ranks frame 34 R1C1 first for %s", (text) => {
-    expect(findBookCells(missing, text)[0]).toMatchObject({ frame: 34, page: "R", row: 1, col: 1 });
+  it.each(["石竹蝶", "石竹てふ", "セキチクチョー", "sekichikuchō", "sekitikutyou"])("ranks frame 45 R2C4 first for %s", (text) => {
+    expect(findBookCells(missing, text)[0]).toMatchObject({ frame: 45, page: "R", row: 2, col: 4 });
   });
 
   it("keeps the input order for empty text and ranks a cell's own name over a family match", () => {
@@ -198,11 +198,11 @@ const groupedQueries = [
   ["三つ盛り", "frames", "mitsumori"],
   ["ミツモリ", "frames", "mitsumori"],
   ["three clustered", "frames", "mitsumori"],
-  ["池田蝶", "book", "34-R-1-1"],
-  ["池田てふ", "book", "34-R-1-1"],
-  ["ikedachō", "book", "34-R-1-1"],
-  ["Ikeda butterfly", "book", "34-R-1-1"],
-  ["34r1c1", "book", "34-R-1-1"],
+  ["石竹蝶", "book", "45-R-2-4"],
+  ["石竹てふ", "book", "45-R-2-4"],
+  ["sekichikuchō", "book", "45-R-2-4"],
+  ["China pink and butterfly", "book", "45-R-2-4"],
+  ["45r2c4", "book", "45-R-2-4"],
   ["frame 12", "book", "12-R"],
   ["frame 12 right", "book", "12-R"],
   ["12コマ目", "book", "12-R"],
@@ -252,7 +252,7 @@ describe("grouped search relevance", () => {
     for (const place of ["21-R-4-3", "21 R 4 c3", "21 R r4 c3"]) {
       expect(await firstTarget(place), place).toMatchObject({ kind: "book-cell", frame: 21, page: "R", row: 4, col: 3 });
     }
-    expect(await firstTarget("ikedachō")).toEqual({ kind: "book-cell", frame: 34, page: "R", row: 1, col: 1, status: "missing", crestId: null });
+    expect(await firstTarget("sekichikuchō")).toEqual({ kind: "book-cell", frame: 45, page: "R", row: 2, col: 4, status: "missing", crestId: null });
     expect(await firstTarget("Uesugi Kenshin")).toEqual({ kind: "person", personId: "uesugi-kenshin", crestIds: [] });
     expect(await firstTarget("徳川")).toEqual({ kind: "clan", house: "徳川", personIds: ["tokugawa-ieyasu"] });
     expect(await firstTarget("Loading crests")).toEqual({ kind: "guide", guideId: "loading-crests" });

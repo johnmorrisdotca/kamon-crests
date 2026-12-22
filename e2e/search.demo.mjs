@@ -16,12 +16,12 @@ test("opens grouped search from the catalogue and follows a motif family filter"
 });
 
 test("opens an undrawn book cell from the Japanese grouped search", async ({ page }) => {
-  const query = new URLSearchParams({ q: "池田てふ", lang: "ja" });
+  const query = new URLSearchParams({ q: "石竹てふ", lang: "ja" });
   await page.goto(`/search.html?${query}`);
   await expect(page.getByRole("heading", { name: /^紋帳のページと図柄/ })).toBeVisible();
   await page.locator('[data-group="book"] a').first().click();
-  await expect(page).toHaveURL(/tab=book.*#cell-34-R-1-1/);
-  await expect(page.locator("#cell-34-R-1-1")).toBeFocused();
+  await expect(page).toHaveURL(/tab=book.*#cell-45-R-2-4/);
+  await expect(page.locator("#cell-45-R-2-4")).toBeFocused();
 });
 
 test("takes an exact person result to the Samurai card even when its crest is undrawn", async ({ page }) => {
