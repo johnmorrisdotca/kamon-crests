@@ -10,7 +10,7 @@ All notable changes to this project are written here. The format follows
 
 - **親子鳩 (`oyako-bato`).** Facing doves beneath a chrysanthemum, from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、菊の下で向かい合う二羽の鳩を描きました。
 
-- **いかり鳩 (`ikari-bato`).** A standing dove in profile, from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、立った鳩の横姿を描きました。
+- **稲荷鳩 (`inari-bato`).** A standing dove in profile, from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、立った鳩の横姿を描きました。
 
 ## [1.19.0] - 2026-12-22
 

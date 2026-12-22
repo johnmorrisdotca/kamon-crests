@@ -54,7 +54,7 @@ const body = carve([
   cut([229, 502], [296, 566], 0),
 ]);
 
-export const ikariBatoBuild = (c: Builder): void => {
+export const inariBatoBuild = (c: Builder): void => {
   c.precision(3);
   layerParts(c, () => {
     const placing = { k: 0.243 };
