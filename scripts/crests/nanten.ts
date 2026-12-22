@@ -7,6 +7,7 @@ import { dakiNantenBuild } from "./drawn/daki-nanten.ts";
 import { edaMaruNantenBuild } from "./drawn/eda-maru-nanten.ts";
 import { kikkoNantenBuild } from "./drawn/kikko-nanten.ts";
 import { mitsuOiNantenBuild } from "./drawn/mitsu-oi-nanten.ts";
+import { mitsuwariNantenBuild } from "./drawn/mitsuwari-nanten.ts";
 
 export const mitsuNanten = defineCrest({
   id: "mitsu-nanten",
@@ -128,4 +129,23 @@ export const mitsuOiNanten = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, second row, fourth column from the right: 三ッおひ南天", ja: "左頁、二段目、右から四列目「三ッおひ南天」" }, read: "2026-12-22", measured: true },
   placementBuild: { module: new URL("./drawn/mitsu-oi-nanten.ts", import.meta.url), export: "mitsuOiNantenBuild" },
   build: mitsuOiNantenBuild,
+});
+
+export const mitsuwariNanten = defineCrest({
+  id: "mitsuwari-nanten",
+  name: { en: "Three-part nandina", ja: "三つ割り南天" },
+  reading: "みつわりなんてん",
+  romaji: "mitsuwari nanten",
+  frame: "none",
+  motifs: [{ motif: "nanten", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッワリ南天"],
+  construction: {
+    en: "Three nodes stand on a circle, a third of a turn apart. From each, two leaves lie along the circle and one veined leaf runs to the centre, where the three meet and part the circle in three. In each part a stem with seven berries hangs from a rim leaf.",
+    ja: "円の上に三つの節を三等分に置きます。それぞれの節から、円に沿う葉を二枚、中心へ向かう葉脈のある葉を一枚出します。三枚の葉は中心で出会い、円を三つに割ります。割ったそれぞれの中に、円に沿う葉から七つの実の枝が一本下がります。",
+  },
+  measured: "Frame 23 gives nodes about 18 units in radius on a circle of 96. The rim leaves are about 21 units deep at their middle, with a vein about 5 units inside the circle, which the cell prints as a second line round the rim. The three leaves to the centre are about 27 units wide. The seven berries of the spray, about 5.5 units in radius, are read from the upper left part, where the cell prints them round; the other two parts print them as ovals a few units off, and all three are drawn the same.",
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, first row, fourth column from the right: 三ッワリ南天", ja: "左頁、一段目、右から四列目「三ッワリ南天」" }, read: "2026-12-22", measured: true },
+  placementBuild: { module: new URL("./drawn/mitsuwari-nanten.ts", import.meta.url), export: "mitsuwariNantenBuild" },
+  build: mitsuwariNantenBuild,
 });
