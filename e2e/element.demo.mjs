@@ -301,7 +301,7 @@ test("isolate(part) shows one part alone, held still, and clear() shows the whol
   await host(page, '<kamon-crest id="a" crest="maru-ni-mitsuba-aoi" loading="eager"></kamon-crest>');
   const crest = page.locator("#a");
   await expect(crest.locator("svg")).toHaveCount(1);
-  const look = () => crest.locator("svg > path").evaluateAll((paths) => ({ full: paths.filter((p) => !p.hasAttribute("opacity")).length, faint: paths.filter((p) => p.getAttribute("opacity") === ".12").length, guides: paths.filter((p) => p.getAttribute("opacity") === ".55").length }));
+  const look = () => crest.locator("svg > path").evaluateAll((paths) => ({ full: paths.filter((p) => !p.hasAttribute("opacity")).length, faint: paths.filter((p) => p.getAttribute("opacity") === ".12").length, guides: paths.filter((p) => p.getAttribute("opacity") === ".32").length }));
   const whole = await look();
   expect(whole).toMatchObject({ faint: 0, guides: 0 });
   // The frame: the ring and its two circles, the leaves faint.
