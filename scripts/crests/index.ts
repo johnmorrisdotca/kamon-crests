@@ -367,4 +367,7 @@ modules.push(musubiNami);
 import * as oikakeNami from "./oikake-nami.ts";
 modules.push(oikakeNami);
 
+import * as mitsuwariNami from "./mitsuwari-nami.ts";
+modules.push(mitsuwariNami);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

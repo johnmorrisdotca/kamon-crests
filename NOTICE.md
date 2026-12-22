@@ -61,6 +61,7 @@ share-alike source. No raster is embedded. The shapes of the crests are describe
 
 ### The period book
 
+- 三つ割り波 (`mitsuwari-nami`) was vectorised from [frame 23](https://dl.ndl.go.jp/pid/780550/1/23), left page, second row, second column from the right (三ッワリなみ). Read 2026-12-22. / 2026年12月22日に23コマ左頁二段目右から二列目を確認しました。
 - 追い掛け波 (`oikake-nami`) was vectorised from [frame 23](https://dl.ndl.go.jp/pid/780550/1/23), left page, second row, first column from the right (おひかけなみ). Read 2026-12-22. / 2026年12月22日に23コマ左頁二段目右から一列目を確認しました。
 - 結び波 (`musubi-nami`) was vectorised from [frame 23](https://dl.ndl.go.jp/pid/780550/1/23), right page, third row, fourth column from the right (むすび浪). Read 2026-12-22. / 2026年12月22日に23コマ右頁三段目右から四列目を確認しました。
 - 稲の丸 (`ine-no-maru`) was vectorised from [frame 5](https://dl.ndl.go.jp/pid/780550/1/5), left page, first row, second column from the right (一ッい稲の丸). Read 2026-12-12, and again on 2026-12-21 when its ears and cut ends were redrawn. / 2026年12月12日に5コマ左頁一段目右から二列目を確認しました。穂と切り口を描き直した2026年12月21日にもう一度読みました。
