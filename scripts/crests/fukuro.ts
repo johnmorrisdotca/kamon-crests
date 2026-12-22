@@ -138,10 +138,10 @@ export const mitsuFukuro = defineCrest({
     en: "Strike the layout circle and three spokes. On the upright spoke draw one bag with its pouch to the middle: the tied neck across the spoke, the pouch below it, and the open mouth above it spreading to a scalloped rim on the circle. Turn the same bag to the other two spokes.",
     ja: "割り付けの円と三本の軸を打ちます。上の軸に、胴を中心に向けた袋を一つ描きます。軸をまたいで首を結び、その下に胴、その上に開いた口を広げ、波形の縁を円に合わせます。同じ袋を残りの二本の軸に回します。",
   },
-  measured: "The cell is an outline drawing about 320 pixels across. Each bag is tied 62.4 from the middle with a band 5.6 wide. Its pouch is 80 wide and comes to 7.9 from the middle. Its mouth spreads 58 degrees to each side of its spoke and its scalloped rim lies between 91.5 and 96 from the middle. Every white line is 1.8 wide.",
+  measured: "The cell is an outline drawing about 320 pixels across. Each bag is tied 62.4 from the middle with a band 5.6 wide. Its pouch is 80 wide and comes to 7.9 from the middle. Its mouth spreads 58 degrees to each side of its spoke and its scalloped rim lies between 91.5 and 96 from the middle. Every white line is 1.8 wide, the width the published paired bags (二つ袋) use, the slit along the tie included.",
   note: {
-    en: "The cloth is ink and each printed line is a white line. One bag was drawn from the means of the three printed bags, which differ by a few units, and both its sides are made alike. The print's top bag sits about 4 units lower than the other two, and its pouches touch near the middle; here a small gap is left between them.",
-    ja: "布を墨にし、図の線は白い線にしました。図の三つの袋は少しずつ形が違うので、三つを平均した袋を一つ描き、左右も同じ形にしました。図では上の袋が約4低く、胴どうしが中心の近くでふれていますが、ここでは少しすき間をあけました。",
+    en: "The cloth is ink and each printed line is a white line. One bag was drawn from the means of the three printed bags, which differ by a few units, and both its sides are made alike. The print's top bag sits about 4 units lower than the other two, and its pouches touch near the middle; here a small gap is left between them. The folds inside each mouth are drawn as one curved lip line a side, and the two small curls on its rim are round cuts that open through the rim.",
+    ja: "布を墨にし、図の線は白い線にしました。図の三つの袋は少しずつ形が違うので、三つを平均した袋を一つ描き、左右も同じ形にしました。図では上の袋が約4低く、胴どうしが中心の近くでふれていますが、ここでは少しすき間をあけました。口の中のひだは左右一本ずつの曲がった線にまとめ、縁の二つの小さな巻きは、縁に開いた丸い切り込みにしました。",
   },
   source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "left page, third row, first column from the right: 三ッふくろ", ja: "左頁、三段目、右から一列目「三ッふくろ」" }, read: "2026-12-22", measured: true },
   build: mitsuFukuroBuild,

@@ -56,9 +56,9 @@ const pleat = [via([11, CORD - 5.5], [18, CORD - 17], [15.5, CORD - 31])];
 
 const bag = (c: Builder, turn: number): void => {
   c.group(() => {
-    c.fill(motif, toPath(carve([mouth], [...bothSides(lip).flatMap(white), thickSeg([0, CORD + 3.1], [0, CORD + 24], WHITE), disc(round(26, 87), 2.25), disc(round(-26, 87), 2.25)]), { k: 1, turn }), "evenodd");
+    c.fill(motif, toPath(carve([mouth], [...bothSides(lip).flatMap(white), thickSeg([0, CORD + 3.1], [0, CORD + 24], WHITE), disc(round(26, 90.2), 2.25), disc(round(-26, 90.2), 2.25)]), { k: 1, turn }), "evenodd");
     c.fill(motif, toPath(carve([pouch], [...bothSides(pleat).flatMap(white), thickSeg([0, CORD - 3.4], [0, CORD - 32], WHITE)]), { k: 1, turn }), "evenodd");
-    c.fill(motif, toPath([thickSeg([-20.5, CORD], [20.5, CORD], 5.6), thickSeg([-17, CORD], [17, CORD], 1.2)], { k: 1, turn }), "evenodd");
+    c.fill(motif, toPath([thickSeg([-20.5, CORD], [20.5, CORD], 5.6), thickSeg([-17, CORD], [17, CORD], WHITE)], { k: 1, turn }), "evenodd");
   });
 };
 
