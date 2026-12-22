@@ -96,11 +96,21 @@ export const nozokiUmebachi = defineCrest({
   families: [],
   aliases: ["peeping plum", "のぞき梅鉢", "のぞきむめばち"],
   construction: {
-    en: "Three petals peek up above the lower rim. The middle petal is a disc and the next two are clipped by the circle inside the ring. Only the top of the heart and a few short rays show.",
-    ja: "輪の下の縁から花びらを三枚のぞかせます。中央の花びらは円で、両脇の花びらは輪の内側の円で切ります。丸い中心の上端と短いしべだけを見せます。",
+    en: "Three petals peek above the lower rim. The middle petal is a full disc, and the rim clips the side discs and the flower's circular heart. The fan runs from the heart to a single outer arc and down along the side discs to the rim. Four ruled white partings divide it into five solid cells.",
+    ja: "輪の下の縁から花びらが三枚のぞきます。中央の花びらは円のまま、両脇の円と丸い芯は輪の内側で切ります。扇は芯から一本の外弧まで広がり、両脇の円に沿って輪の縁まで下ります。定規で引いた四本の白い仕切りで、扇を五つの墨の区画に分けます。",
   },
-  measured: "Frame 24: the middle disc is about one third of the inside diameter and its centre lies just under two fifths of the radius below the middle of the ring. The two neighbouring discs rise to near the middle disc’s centre line and stand a fine gap away. Short rays and the upper edge of the heart are visible.",
-  source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "left page, second row, third column from the right: のぞきむめばち", ja: "左頁、二段目、右から三列目「のぞきむめばち」" }, read: "2026-11-26", measured: true },
+  note: {
+    en: "In frame 24, left page, second row, third from the right, the divider midlines seen from the heart's centre are about 52° left, 20° left, 18° right and 55° right of upright. The drawn partings are 2.5 units wide, centred at 54° and 19° on each side for exact mirror symmetry. The heart has radius 18 and is centred 96 units below the ring centre. The crown uses the lower arc of the measured circle of radius 48, centred 18 units below the ring centre. Continuing that single arc across the fan leaves white under the middle disc where the print joins it. The standard thin ring is 6.4 units wide.",
+    ja: "24コマ、左頁、二段目、右から三列目の図で、芯の中心から見た仕切りの中心は、垂直から左へ約52度と20度、右へ約18度と55度です。仕切りの幅は2.5単位とし、中心を垂直から左右それぞれ54度と19度にそろえました。芯の半径は18で、中心は輪の中心から96単位下です。扇の外弧は、輪の中心から18単位下を中心とする半径48の測定円の下側の弧です。この円弧を扇全体に通したため、原図で中央の花びらに接する箇所には白が残ります。標準の細輪の幅は6.4単位です。",
+  },
+  measured: "The roughly 611-pixel outer diameter of this cell is 192 page units. The heart's upper arc gives a radius of 18 and a centre 96 below the ring centre. Read from that centre, the midlines between the five cells run about 52° left, 20° left, 18° right and 55° right of upright, rounded to mirror pairs at 54° and 19°. The outer arc is taken from the inner pair's tips, on a radius of 48 centred 18 below the ring centre. The middle petal is centred 29 below the ring centre with radius 30. The side petals average 64 to either side and 63 below, with radius 32. The fan ends at the lower intersections of the outer arc, side-disc clearances and rim. The print's ring is about 5.4 wide. The package's thin ring is 6.4 wide, and the clearances and partings are 2.5 wide, from shared printed lines roughly 8 pixels wide.",
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 24,
+    place: { en: "left page, second row, third column from the right: のぞきむめばち", ja: "左頁、二段目、右から三列目「のぞきむめばち」" },
+    read: "2026-12-22",
+    measured: true,
+  },
   build(c) {
     nozokiPlumBuild(c, c.ring("ring-thin"));
   },
