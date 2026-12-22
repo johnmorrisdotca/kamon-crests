@@ -61,6 +61,7 @@ share-alike source. No raster is embedded. The shapes of the crests are describe
 
 ### The period book
 
+- 稲菱 (`ine-bishi`) was vectorised from [frame 5](https://dl.ndl.go.jp/pid/780550/1/5), left page, second row, first column from the right (稲菱). Read 2026-12-22. / 2026年12月22日に5コマ左頁、二段目、右から一列目「稲菱」を確認しました。
 - 二葉葵 (`futaba-aoi`) was vectorised from [frame 36](https://dl.ndl.go.jp/pid/780550/1/36), left page, first row, fourth column from the right (二ッ葉あふひ). Read 2026-12-22. / 2026年12月22日に36コマ左頁、一段目、右から四列目「二ッ葉あふひ」を確認しました。
 - 二つ蔓葵 (`futatsu-tsuru-aoi`) was vectorised from [frame 36](https://dl.ndl.go.jp/pid/780550/1/36), left page, second row, third column from the right (二ッつるあふひ). Read 2026-12-22. / 2026年12月22日に36コマ左頁、二段目、右から三列目「二ッつるあふひ」を確認しました。
 - 花付き二葉葵 (`hana-tsuki-futaba-aoi`) was vectorised from [frame 36](https://dl.ndl.go.jp/pid/780550/1/36), left page, fourth row, third column from the right (二ッ葉あふひ). Read 2026-12-22. / 2026年12月22日に36コマ左頁、四段目、右から三列目「二ッ葉あふひ」を確認しました。

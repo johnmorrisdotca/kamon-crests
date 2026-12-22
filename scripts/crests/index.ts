@@ -370,4 +370,7 @@ modules.push(futabaAoi);
 import * as hanaTsukiFutabaAoi from "./hana-tsuki-futaba-aoi.ts";
 modules.push(hanaTsukiFutabaAoi);
 
+import * as ineBishi from "./ine-bishi.ts";
+modules.push(ineBishi);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
