@@ -360,3 +360,67 @@ export const yaeUraSakuraBuild = (c: Builder): void => {
     fillPart(c, PART, [disc(foot, 1.55)], { k: 1 });
   });
 };
+
+/** 浮線桜: the one white line of every parting, stamen and heart, and the width of the circle's own line. */
+const FUSEN_LINE = PAPER;
+const FUSEN_RING = 2.4;
+/** How far the petals reach from the heart, and the heart's radius: the middle blossom first, then a rim blossom's middle petal. */
+const FUSEN_REACH = [48, 42];
+const FUSEN_HEART = [6.2, 5.4];
+/** A rim blossom's side petal, seen from its heart on the rim with the middle petal pointing up: two lobes, each a circle's centre and radius, and the round body between them and the heart. */
+const FUSEN_LOBES = [[35, 21.5, 16.5], [58.5, 20.5, 11]];
+const FUSEN_BODY = 41;
+/** The side petal's stamen: its size as a fraction of a full blossom's, and its turn from the middle petal. */
+const FUSEN_SIDE_STAMEN = [0.62, 64];
+/** The buds between the rim blossoms: how far out they stand, and each of their three rounds' distance from the bud's centre and radius. */
+const FUSEN_BUD = [61, 5.4, 4.1];
+
+const fusenStamen = (k: number, from: number): Region => polygon([
+  [-FUSEN_LINE / 2, from], [FUSEN_LINE / 2, from], [FUSEN_LINE / 2, 38 * k], [5.2 * k, 44 * k], [0, 51 * k], [-5.2 * k, 44 * k], [-FUSEN_LINE / 2, 38 * k],
+]);
+
+const fusenPetal = (reach: number, heart: number): Region[] => {
+  const k = reach / (Math.hypot(...CAP.c) + CAP.r);
+  return carve(resized(frontPetal(cherryPetal(83, 43, 27), FUSEN_LINE / (2 * k), (heart + FUSEN_LINE) / k), k), [fusenStamen(k, heart)]);
+};
+
+/** A blossom whose heart stands on the circle: the middle petal whole, the two side petals cut by the circle. */
+const fusenRim = (): Region[] => {
+  const heart = FUSEN_HEART[1];
+  const white = heart + FUSEN_LINE;
+  const hub: V = [0, 96];
+  const room = 96 - FUSEN_RING / 2;
+  const inRoom = (p: V): boolean => Math.hypot(p[0] - hub[0], p[1] - hub[1]) < room;
+  const side = (s: number): Region[] => {
+    const lobes = FUSEN_LOBES.map(([x, y, r]) => ({ c: [s * x, y] as V, r }));
+    const along: V = [s * Math.sin(HALF), Math.cos(HALF)];
+    const across: V = [s * Math.cos(HALF), -Math.sin(HALF)];
+    const foot: V = [(across[0] * FUSEN_LINE) / 2, (across[1] * FUSEN_LINE) / 2];
+    const ray = turned([fusenStamen(FUSEN_SIDE_STAMEN[0], heart)], s * FUSEN_SIDE_STAMEN[1])[0];
+    return carveWhere([
+      ...lobes.flatMap(({ c, r }) => disc(c, r)), ...disc(ORIGIN, FUSEN_BODY), ...disc(ORIGIN, white), ...disc(hub, room), ...ray,
+      seg(foot, [foot[0] + along[0] * 120, foot[1] + along[1] * 120]),
+    ], (p) => inRoom(p) && Math.hypot(...p) > white && p[0] * across[0] + p[1] * across[1] > FUSEN_LINE / 2
+      && (Math.hypot(...p) < FUSEN_BODY || lobes.some(({ c, r }) => Math.hypot(p[0] - c[0], p[1] - c[1]) < r)) && !inside(ray, p));
+  };
+  const core = carveWhere([...disc(ORIGIN, heart), ...disc(hub, room)], (p) => Math.hypot(...p) < heart && inRoom(p));
+  return [...fusenPetal(FUSEN_REACH[1], heart), ...side(1), ...side(-1), ...core];
+};
+
+/** A cherry blossom in a circle, four more blossoms looking in from the circle and a bud of three rounds between each pair. */
+export const fusenZakuraBuild = (c: Builder): void => {
+  c.precision(3);
+  const rim = fusenRim();
+  const middle = fusenPetal(FUSEN_REACH[0], FUSEN_HEART[0]);
+  const [out, apart, round] = FUSEN_BUD;
+  const bud = [0, 120, 240].map((turn) => disc(at(apart, turn), round));
+  c.guideCircle(C0, 96);
+  c.guideSpokes(8, 0, 96);
+  c.fill(PART, toPath([disc(ORIGIN, 96), disc(ORIGIN, 96 - FUSEN_RING)], { k: 1 }), "evenodd");
+  for (const turn of [0, 90, 180, 270]) {
+    c.fill(PART, toPath(rim, { k: 1, at: at(96, turn), turn: turn + 180 }));
+    c.fill(PART, toPath(bud, { k: 1, at: at(out, turn + 45), turn: turn + 45 }));
+  }
+  for (const turn of TURNS) c.fill(PART, toPath(middle, { k: 1, turn }));
+  c.fill(PART, toPath([disc(ORIGIN, FUSEN_HEART[0])], { k: 1 }));
+};
