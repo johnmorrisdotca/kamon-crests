@@ -671,10 +671,14 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | warrior house | 秋山 (あきやま) | Akiyama |
 | warrior house Akiyama, about | 甲斐源氏の一族で、武田の武将の秋山信友を出しました。 | A Kai Genji house that included the Takeda general Akiyama Nobutomo. |
 | warrior house Akiyama, `sangai-bishi` source | 日本語版ウィキペディア | Japanese Wikipedia |
+| warrior house | 尼子 (あまご) | Amago |
+| warrior house Amago, about | 出雲を治めた戦国大名で、京極家の分家です。 | Sengoku lords of Izumo, a branch of the Kyogoku. |
+| warrior house Amago, `hira-yotsume` source | 播磨屋 | Harimaya |
+| warrior house Amago, `hira-yotsume` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house | 安藤 (あんどう) | Ando |
-| warrior house Ando, about | 磐城平や紀伊田辺を治めた譜代大名の家です。 | Fudai daimyo of Iwakitaira and Kii Tanabe. |
+| warrior house Ando, about | 磐城平の譜代大名になった家と、紀州藩の家老として田辺を治めた家があります。 | A house with one line as fudai daimyo of Iwakitaira and another as senior retainers of Kii at Tanabe. |
 | warrior house Ando, `agari-fuji` source | 季節の耳より情報局 | Kisetsu Mimiyori Information |
-| warrior house Ando, `agari-fuji` source | 家紋の索引 | Family Crest Index |
+| warrior house Ando, `agari-fuji` source | 播磨屋 | Harimaya |
 | warrior house | 浅野 (あさの) | Asano |
 | warrior house Asano, about | 広島藩主の家で、分家は1701年まで赤穂を治めました。 | Daimyo of Hiroshima, with a branch that ruled Ako until 1701. |
 | warrior house Asano, `chigai-takanoha` source | 播磨屋 | Harimaya |
@@ -685,8 +689,6 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | warrior house Asano, `geishu-takanoha` source | 播磨屋 | Harimaya |
 | warrior house | 足利 (あしかが) | Ashikaga |
 | warrior house Ashikaga, about | 室町幕府の将軍を出した家です。 | The house that led the Muromachi shogunate. |
-| warrior house Ashikaga, `gosan-no-kiri` source | 日本語版ウィキペディア | Japanese Wikipedia |
-| warrior house Ashikaga, `gosan-no-kiri` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house Ashikaga, `futatsu-hikiryo` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house Ashikaga, `ni-hikiryo` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house | 浅井 (あざい) | Azai |
@@ -700,6 +702,11 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | warrior house Chiba, `kuyo` source | 千葉市 | Chiba City |
 | warrior house Chiba, `tsuki-hoshi` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house Chiba, `tsuki-hoshi` source | 播磨屋 | Harimaya |
+| warrior house | 伊達 (だて) | Date |
+| warrior house Date, about | 江戸時代に仙台藩を治めた大名の家です。 | Daimyo of Sendai through the Edo period. |
+| warrior house Date, `kuyo` source | 日本紋章学（国立国会図書館） | Japanese Heraldry (National Diet Library) |
+| warrior house Date, `kuyo` source | 播磨屋 | Harimaya |
+| warrior house Date, `kuyo` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house | 遠藤 (えんどう) | Endo |
 | warrior house Endo, about | 郡上藩を治め、のちに三上藩の藩主となりました。 | Daimyo of Gujo and later Mikami. |
 | warrior house Endo, `kikko-hanabishi` source | 日本語版ウィキペディア | Japanese Wikipedia |
@@ -709,6 +716,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | warrior house Fukushima, `omodaka` source | 播磨屋 | Harimaya |
 | warrior house Fukushima, `omodaka` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house Fukushima, `gosan-no-kiri` source | 播磨屋 | Harimaya |
+| warrior house Fukushima, `gosan-no-kiri` source | 日本紋章学（国立国会図書館） | Japanese Heraldry (National Diet Library) |
 | warrior house | 蜂須賀 (はちすか) | Hachisuka |
 | warrior house Hachisuka, about | 徳島藩を治めた外様大名の家です。 | Tozama daimyo of Tokushima. |
 | warrior house Hachisuka, `maru-ni-hidari-manji` source | 日本語版ウィキペディア | Japanese Wikipedia |
@@ -733,12 +741,12 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | warrior house Honda, `tachi-aoi` source | 播磨屋 | Harimaya |
 | warrior house Honda, `maru-ni-tachi-aoi` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house | 堀 (ほり) | Hori |
-| warrior house Hori, about | 堀直政の系統で、新発田などの藩主を出しました。 | The line of Hori Naomasa, with daimyo at Shibata and elsewhere. |
+| warrior house Hori, about | 堀直政の系統で、村松藩、須坂藩、椎谷藩の藩主を出しました。 | The line of Hori Naomasa, with daimyo at Muramatsu, Suzaka, and Shiiya. |
 | warrior house Hori, `kikko-hanabishi` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house | 細川 (ほそかわ) | Hosokawa |
 | warrior house Hosokawa, about | 室町幕府で管領を務め、のちに熊本藩を治めました。 | Muromachi shogunal deputies and later daimyo of Kumamoto. |
-| warrior house Hosokawa, `kuyo` source | 日本語版ウィキペディア | Japanese Wikipedia |
-| warrior house Hosokawa, `kuyo` source | 播磨屋 | Harimaya |
+| warrior house Hosokawa, `hosokawa-kuyo` source | 日本語版ウィキペディア | Japanese Wikipedia |
+| warrior house Hosokawa, `hosokawa-kuyo` source | 播磨屋 | Harimaya |
 | warrior house | 堀田 (ほった) | Hotta |
 | warrior house Hotta, about | 佐倉などを治めた譜代大名の家で、江戸幕府で老中を務めました。 | Fudai daimyo of Sakura and councillors to the Tokugawa shoguns. |
 | warrior house Hotta, `hotta-mokko` source | 日本語版ウィキペディア | Japanese Wikipedia |
@@ -750,6 +758,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | warrior house Ikeda, about | 岡山藩と鳥取藩を治めた外様大名の家です。 | Tozama daimyo of Okayama and Tottori. |
 | warrior house Ikeda, `agehacho` source | 播磨屋 | Harimaya |
 | warrior house Ikeda, `agehacho` source | 日本語版ウィキペディア | Japanese Wikipedia |
+| warrior house | 今川 (いまがわ) | Imagawa |
+| warrior house Imagawa, about | 駿河を治めた大名で、足利一門の家です。 | Lords of Suruga, a branch of the Ashikaga line. |
+| warrior house Imagawa, `futatsu-hikiryo` source | 日本紋章学（国立国会図書館） | Japanese Heraldry (National Diet Library) |
+| warrior house Imagawa, `futatsu-hikiryo` source | 播磨屋 | Harimaya |
 | warrior house | 稲垣 (いながき) | Inagaki |
 | warrior house Inagaki, about | 鳥羽藩などを治めた譜代大名の家です。 | Fudai daimyo of Toba and other domains. |
 | warrior house Inagaki, `inagaki-myoga` source | 日本語版ウィキペディア | Japanese Wikipedia |
@@ -797,7 +809,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | warrior house Kuroda, `kokumochi` source | 福岡市博物館 | Fukuoka City Museum |
 | warrior house | 京極 (きょうごく) | Kyogoku |
 | warrior house Kyogoku, about | 佐々木一族の分家で、丸亀藩などを治めました。 | A Sasaki branch that ruled Marugame and other domains. |
-| warrior house Kyogoku, `yotsume-yui` source | 日本語版ウィキペディア | Japanese Wikipedia |
+| warrior house Kyogoku, `yotsume-yui` source | 日本紋章学（国立国会図書館） | Japanese Heraldry (National Diet Library) |
 | warrior house | 前田 (まえだ) | Maeda |
 | warrior house Maeda, about | 金沢を拠点に加賀藩を治めた外様大名の家です。 | Tozama daimyo based at Kanazawa in Kaga. |
 | warrior house Maeda, `ken-umebachi` source | 日本語版ウィキペディア | Japanese Wikipedia |
@@ -820,6 +832,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | warrior house Mizuno, about | 福山藩や岡崎藩などを治めた譜代大名の家です。 | Fudai daimyo at Fukuyama, Okazaki, and other domains. |
 | warrior house Mizuno, `omodaka` source | 播磨屋 | Harimaya |
 | warrior house Mizuno, `omodaka` source | 日本語版ウィキペディア | Japanese Wikipedia |
+| warrior house Mizuno, `omodaka` source | 日本紋章学（国立国会図書館） | Japanese Heraldry (National Diet Library) |
 | warrior house | 望月 (もちづき) | Mochizuki |
 | warrior house Mochizuki, about | 信濃の滋野一族に属する武家です。 | A Shinano warrior house of the Shigeno clan. |
 | warrior house Mochizuki, `sagari-fuji` source | 日本語版ウィキペディア | Japanese Wikipedia |
@@ -828,6 +841,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | warrior house Mori (Choshu), about | 萩を拠点に長州藩を治めた外様大名の家です。 | Tozama daimyo of Choshu based at Hagi. |
 | warrior house Mori (Choshu), `ichimonji-mitsuboshi` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house Mori (Choshu), `ichimonji-mitsuboshi` source | 播磨屋 | Harimaya |
+| warrior house | 森 (もり) | Mori (Mino) |
+| warrior house Mori (Mino), about | 美濃の家で織田信長に仕え、のちに赤穂藩を治めました。 | A Mino house that served Oda Nobunaga and later held the Ako domain. |
+| warrior house Mori (Mino), `tsuru-no-maru` source | 播磨屋 | Harimaya |
+| warrior house Mori (Mino), `tsuru-no-maru` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house | 中川 (なかがわ) | Nakagawa |
 | warrior house Nakagawa, about | 岡藩を治めた外様大名の家です。 | Tozama daimyo of Oka. |
 | warrior house Nakagawa, `daki-gashiwa` source | 日本語版ウィキペディア | Japanese Wikipedia |
@@ -842,7 +859,11 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | warrior house | 小田 (おだ) | Oda (Hitachi) |
 | warrior house Oda (Hitachi), about | 鎌倉時代から戦国時代にかけて常陸にいた領主の家です。 | Lords in Hitachi from the Kamakura through the Sengoku period. |
 | warrior house Oda (Hitachi), `suhama` source | 播磨屋 | Harimaya |
-| warrior house Oda (Hitachi), `suhama` source | 日本語版ウィキペディア | Japanese Wikipedia |
+| warrior house | 小笠原 (おがさわら) | Ogasawara |
+| warrior house Ogasawara, about | 信濃の守護を務め、江戸時代には小倉藩を治めました。 | Shugo of Shinano who later ruled Kokura as daimyo. |
+| warrior house Ogasawara, `sangai-bishi` source | 日本紋章学（国立国会図書館） | Japanese Heraldry (National Diet Library) |
+| warrior house Ogasawara, `sangai-bishi` source | 播磨屋 | Harimaya |
+| warrior house Ogasawara, `sangai-bishi` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house | 大久保 (おおくぼ) | Okubo |
 | warrior house Okubo, about | 小田原藩を治めた譜代大名の家です。 | Fudai daimyo of Odawara. |
 | warrior house Okubo, `okubo-fuji` source | 播磨屋 | Harimaya |
@@ -851,11 +872,15 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | warrior house Ota, about | 太田道灌の系統で、掛川藩を治めた譜代大名を出しました。 | The line of Ota Dokan, with fudai daimyo at Kakegawa. |
 | warrior house Ota, `kikyo` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house Ota, `kikyo` source | 播磨屋 | Harimaya |
+| warrior house | 斎藤 (さいとう) | Saito (Mino) |
+| warrior house Saito (Mino), about | 室町時代に美濃の守護代を務めた家です。 | Deputy governors of Mino in the Muromachi period. |
+| warrior house Saito (Mino), `nadeshiko` source | 播磨屋 | Harimaya |
+| warrior house Saito (Mino), `nadeshiko` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house | 酒井 (さかい) | Sakai |
 | warrior house Sakai, about | 庄内藩、姫路藩、小浜藩などを治めた譜代大名の家です。 | Fudai daimyo of Shonai, Himeji, Obama, and other domains. |
 | warrior house Sakai, `ken-katabami` source | 播磨屋 | Harimaya |
-| warrior house Sakai, `ken-katabami` source | 日本語版ウィキペディア | Japanese Wikipedia |
-| warrior house Sakai, `sakai-katabami` source | 日本語版ウィキペディア | Japanese Wikipedia |
+| warrior house Sakai, `ken-katabami` source | 日本紋章学（国立国会図書館） | Japanese Heraldry (National Diet Library) |
+| warrior house Sakai, `sakai-katabami` source | ドイツ語版ウィキペディア | German Wikipedia |
 | warrior house | 真田 (さなだ) | Sanada |
 | warrior house Sanada, about | 信濃の戦国時代の武家で、のちに松代藩を治めました。 | A Sengoku house of Shinano that later ruled Matsushiro. |
 | warrior house Sanada, `musubi-karigane` source | 日本語版ウィキペディア | Japanese Wikipedia |
@@ -866,7 +891,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | warrior house Sasaki, about | 近江の源氏の一族で、六角家や京極家が出ました。 | An Omi Genji clan that included the Rokkaku and Kyogoku lines. |
 | warrior house Sasaki, `yotsume-yui` source | 播磨屋 | Harimaya |
 | warrior house Sasaki, `yotsume-yui` source | 日本語版ウィキペディア | Japanese Wikipedia |
-| warrior house Sasaki, `hira-yotsume` source | 日本語版ウィキペディア | Japanese Wikipedia |
+| warrior house Sasaki, `hira-yotsume` source | 日本紋章学（国立国会図書館） | Japanese Heraldry (National Diet Library) |
 | warrior house | 佐竹 (さたけ) | Satake |
 | warrior house Satake, about | 常陸の領主で、のちに秋田の久保田藩を治めました。 | Lords of Hitachi who later ruled Kubota in Akita. |
 | warrior house Satake, `hinomaru-ogi` source | 日本語版ウィキペディア | Japanese Wikipedia |
@@ -876,6 +901,15 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | warrior house Shimazu, `maru-ni-juji` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house Shimazu, `maru-ni-juji` source | 播磨屋 | Harimaya |
 | warrior house Shimazu, `maru-ni-jumonji` source | 日本語版ウィキペディア | Japanese Wikipedia |
+| warrior house | 宗 (そう) | So |
+| warrior house So, about | 対馬を治めた家で、江戸時代も藩主を務めました。 | Lords of Tsushima, including through the Edo period. |
+| warrior house So, `yotsume-yui` source | 播磨屋 | Harimaya |
+| warrior house So, `yotsume-yui` source | 日本語版ウィキペディア | Japanese Wikipedia |
+| warrior house | 相馬 (そうま) | Soma |
+| warrior house Soma, about | 千葉家の分家で、陸奥の中村藩を治めました。 | A branch of the Chiba that ruled the Nakamura domain in Mutsu. |
+| warrior house Soma, `kuyo` source | 日本紋章学（国立国会図書館） | Japanese Heraldry (National Diet Library) |
+| warrior house Soma, `kuyo` source | 播磨屋 | Harimaya |
+| warrior house Soma, `kuyo` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house | 立花 (たちばな) | Tachibana |
 | warrior house Tachibana, about | 柳川藩を治めた家です。 | Daimyo of Yanagawa. |
 | warrior house Tachibana, `gion-mamori` source | 日本語版ウィキペディア | Japanese Wikipedia |
@@ -886,6 +920,10 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | warrior house Takeda, `hanabishi` source | 播磨屋 | Harimaya |
 | warrior house Takeda, `takeda-bishi` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house Takeda, `takeda-bishi` source | 播磨屋 | Harimaya |
+| warrior house | 藤堂 (とうどう) | Todo |
+| warrior house Todo, about | 藤堂高虎の家で、伊勢の津藩を治めました。 | The house of Todo Takatora, daimyo of Tsu in Ise. |
+| warrior house Todo, `todo-tsuta` source | 播磨屋 | Harimaya |
+| warrior house Todo, `todo-tsuta` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house | 土岐 (とき) | Toki |
 | warrior house Toki, about | 室町時代に美濃の守護を務め、のちに沼田藩を治めました。 | Governors of Mino in the Muromachi period and later daimyo of Numata. |
 | warrior house Toki, `kikyo` source | 日本語版ウィキペディア | Japanese Wikipedia |
@@ -922,14 +960,22 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | warrior house | 和田 (わだ) | Wada |
 | warrior house Wada, about | 甲賀の和田惟政の家で、のちに徳川家に仕えました。 | The Koka house of Wada Koremasa, later retainers of the Tokugawa. |
 | warrior house Wada, `shichiyo` source | 播磨屋 | Harimaya |
+| warrior house | 脇坂 (わきさか) | Wakisaka |
+| warrior house Wakisaka, about | 1672年から明治維新まで、播磨の龍野藩を治めました。 | Daimyo of Tatsuno in Harima from 1672 to the Meiji Restoration. |
+| warrior house Wakisaka, `wachigai` source | 日本紋章学（国立国会図書館） | Japanese Heraldry (National Diet Library) |
+| warrior house Wakisaka, `wachigai` source | 播磨屋 | Harimaya |
+| warrior house Wakisaka, `wachigai` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house | 渡辺 (わたなべ) | Watanabe |
 | warrior house Watanabe, about | 摂津を拠点とした嵯峨源氏の武家です。 | A warrior clan of the Saga Genji based in Settsu. |
 | warrior house Watanabe, `chuwa-ni-mitsu-boshi-ni-ichi-no-ji` source | 日本語版ウィキペディア | Japanese Wikipedia |
+| warrior house | 柳生 (やぎゅう) | Yagyu |
+| warrior house Yagyu, about | 大和の柳生藩主で、徳川将軍家の剣術の指南役を務めました。 | Daimyo of Yagyu in Yamato and sword teachers to the Tokugawa shoguns. |
+| warrior house Yagyu, `yagyu-gasa` source | 播磨屋 | Harimaya |
+| warrior house Yagyu, `yagyu-gasa` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house | 山内 (やまうち) | Yamauchi (Tosa) |
 | warrior house Yamauchi (Tosa), about | 土佐藩を治めた外様大名の家です。 | Tozama daimyo of Tosa. |
 | warrior house Yamauchi (Tosa), `mitsu-gashiwa` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | warrior house Yamauchi (Tosa), `mitsu-gashiwa` source | 日本語版ウィキペディア | Japanese Wikipedia |
-| warrior house Yamauchi (Tosa), `maru-ni-mitsu-gashiwa` source | 日本語版ウィキペディア | Japanese Wikipedia |
 | `mitsuba-aoi` name | 三つ葉葵 (みつばあおい) | Three hollyhock leaves |
 | `mitsuba-aoi` search alias | 三ッあふひ | Three hollyhock leaves |
 | `mitsuba-aoi` construction | 心形の葉を三枚、120度ずつ離し、葉先を中心に、二つの丸い葉の耳を外側に向けて置き、葉の間を白い茎で分けます。すべての縁はコンパスの円の弧か、定規の直線です。葉の耳は一つの円、まっすぐな辺は二つの格子点を通る直線、葉脈は幅1.7の白い弧で、まっすぐな線は一本もありません。葉の半分ごとに、切れ込みの横の渦から縁へ、七本の白い葉脈が扇のように広がります（最後の一本は中央の葉脈から出ます）。どれも切れ込みの方へふくらみます。下の六本からは枝が一本ずつ出て、反対の方へふくらみ、一つ前の葉脈が縁に届くところで終わります。そのため、葉脈の間の黒い部分は、渦の側と縁の側がとがり、真ん中が太い、木の葉の形になります。となり合う先と先の間には、小さなとがった形が入ります。二つの耳の間には、中心近くから葉の軸に沿って黒い紡錘形が伸び、切れ込みで尖って終わります。その横で、葉の輪郭が鉤のついた渦に巻き込みます。 | Three heart-shaped leaves a third of a turn apart, each with its point at the centre and its two round lobes outside, white stems between them. Every edge is an arc of a compass circle or a ruled line: each lobe is one circle, its straight side a line through two grid points, and its veins are white arcs 1.7 wide, every one bowed. In each half of a leaf seven veins fan out from the curl beside the notch to the edge (the last leaves the midrib), each bowing towards the notch; from each of the lower six a branch bows the other way and ends where the vein before it ends. So the black cell between two veins is a lens, pointed at the curl and at the edge, with a smaller pointed cell between each pair of tips. Between the two lobes a black spindle runs up the leaf's axis from near the centre and ends in a point at the notch; beside it the outline rolls into a curl with a hook. |

@@ -131,6 +131,19 @@ const bytesOf = (text: string): number => Buffer.byteLength(text, "utf8");
 const lines: string[] = [];
 const records: CrestRecord[] = [];
 
+// A crest's families, with each house that links it tagged by its id. An entry of the same name on a crest the house does not link stays
+// untagged. A house's line, given in brackets after its English name, is not part of the family name.
+const familiesOf = (def: (typeof ALL)[number]): CrestRecord["families"] => {
+  const families: CrestRecord["families"] = [...def.families];
+  for (const house of WARRIOR_HOUSES.filter((one) => one.crests.some(({ id }) => id === def.id))) {
+    const at = families.findIndex((one) => one.ja === house.ja && one.house === undefined);
+    if (at === -1) families.push({ en: house.en.replace(/ \(.*\)$/, ""), ja: house.ja, reading: house.reading, house: house.id });
+    else families[at] = { ...families[at], house: house.id };
+  }
+
+  return families;
+};
+
 for (const { def, construction, made, redrawing, svg } of built) {
   writeFileSync(
     `src/crests/${def.id}.ts`,
@@ -171,7 +184,7 @@ export { svg };
     origin: def.variantSource === undefined ? "book" : "variant",
     frame: def.frame,
     motifs: def.motifs,
-    families: def.families,
+    families: familiesOf(def),
     tags: tagsForCrest(def, place.family),
     aliases: def.aliases ?? [],
     ...(def.note === undefined ? {} : { note: def.note }),

@@ -41,7 +41,8 @@ export interface MotifUse {
 }
 
 /**
- * A family, clan or house that bore the crest.
+ * A family, clan or house that bore the crest. `house` is the id of the `WarriorHouse` whose sourced link this entry is; an entry without
+ * it is a family name alone, even where a house has the same Japanese name.
  *
  * @example
  * ```ts
@@ -55,6 +56,7 @@ export interface FamilyUse {
   en: string;
   ja: string;
   reading?: string;
+  house?: string;
 }
 
 /**
@@ -64,11 +66,13 @@ export interface FamilyUse {
  * ```ts
  * import { WARRIOR_HOUSES, type WarriorHouse } from "@johnmorrisdotca/kamon-crests/manifest";
  *
- * const house: WarriorHouse | undefined = WARRIOR_HOUSES.find((entry) => entry.ja === "浅野");
+ * const house: WarriorHouse | undefined = WARRIOR_HOUSES.find((entry) => entry.id === "asano");
  * console.log(house?.crests.map(({ id }) => id));
  * ```
  */
 export interface WarriorHouse {
+  /** A stable id, such as `asano` or `hojo-odawara`: what a record's family entry carries as `house`. */
+  readonly id: string;
   readonly en: string;
   readonly ja: string;
   /** The Japanese name in hiragana. */
