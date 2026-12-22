@@ -3,7 +3,7 @@
 <p align="center"><strong>Kamon 家紋: Japanese family crests as SVG, drawn from the compass-and-ruler construction each one is made by, and broken into parts a site can search.</strong><br>
 Every crest is described by its frame, its motif, how many of it there are and how they are arranged, so a page can ask for every crest with paulownia, every ringed crest, every crest with three of something. One module per crest, a lookup that loads one by its id, a <code>&lt;kamon-crest&gt;</code> element to embed one anywhere, and a construction animation for every crest but the few still being redrawn: the compass circles and ruler lines, each shape traced and filled in, the guides rubbed out. <!-- count:dependencies -->Zero dependencies<!-- /count -->.</p>
 
-<p align="center" lang="ja"><strong>Kamon Crests は、日本の家紋を、それぞれの割付（コンパスと定規による作図）に沿って SVG で描いたパッケージです。サイトから構成部品で検索できます。</strong><br>どの家紋にも、枠・図柄・数・配置の情報があり、桐の紋、輪の付いた紋、同じ図柄が三つある紋などを探せます。家紋ごとにモジュールがあり、ID で一つずつ読み込めます。<code>&lt;kamon-crest&gt;</code> 要素を使えば、どのページにも埋め込めます。描き直し中の数点を除き、コンパスで円を描き、定規で線を引き、形をなぞって塗り、補助線を消すまでの作図をアニメーションで見られます。<!-- count:dependencies-ja --><!-- /count -->。</p>
+<p align="center" lang="ja"><strong>Kamon Crests は、日本の家紋を、それぞれの割付（コンパスと定規による作図）に沿って SVG で描いたパッケージです。サイトから構成部品で検索できます。</strong><br>どの家紋にも、枠・図柄・数・配置の情報があり、桐の紋、輪の付いた紋、同じ図柄が三つある紋などを探せます。家紋ごとにモジュールがあり、ID で一つずつ読み込めます。<code>&lt;kamon-crest&gt;</code> 要素を使えば、どのページにも埋め込めます。描き直し中の数点を除き、コンパスで円を描き、定規で線を引き、形をなぞって塗り、補助線を消すまでの作図をアニメーションで見られます。<!-- count:dependencies-ja -->依存関係はありません<!-- /count -->。</p>
 
 <p align="center">
   <a href="https://github.com/johnmorrisdotca/kamon-crests/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/johnmorrisdotca/kamon-crests/actions/workflows/ci.yml/badge.svg"></a>
@@ -14,14 +14,14 @@ Every crest is described by its frame, its motif, how many of it there are and h
   <a href="https://www.npmjs.com/package/@johnmorrisdotca/kamon-crests#provenance"><img alt="Published with npm provenance" src="https://img.shields.io/badge/npm-provenance-2f5d4a"></a>
 </p>
 
-<p align="center"><a href="https://johnmorrisdotca.github.io/kamon-crests/"><strong>Try it →</strong></a> · <a href="https://johnmorrisdotca.github.io/kamon-crests/api.html">API reference</a> · <a href="./docs/guides/getting-started.md">Getting started</a> · <a href="#which-guide-do-i-need">Which guide do I need?</a> · <a href="./docs/guides/how-crests-are-constructed.md">How crests are constructed</a> · <a href="https://johnmorrisdotca.github.io/kamon-crests/samurai/">Samurai and their crests</a> · <a href="./docs/guides/ja/getting-started.md">日本語のガイド</a></p>
+<p align="center"><a href="https://johnmorrisdotca.github.io/kamon-crests/"><strong>Try it →</strong></a> · <a href="https://johnmorrisdotca.github.io/kamon-crests/api.html">API reference</a> · <a href="./docs/guides/getting-started.md">Getting started</a> · <a href="#which-guide-do-i-need--どのガイドを読めばよいか">Which guide do I need?</a> · <a href="./docs/guides/how-crests-are-constructed.md">How crests are constructed</a> · <a href="https://johnmorrisdotca.github.io/kamon-crests/samurai/">Samurai and their crests</a> · <a href="./docs/guides/ja/getting-started.md">日本語のガイド</a></p>
 
-<p align="center" lang="ja"><a href="https://johnmorrisdotca.github.io/kamon-crests/"><strong>試してみる →</strong></a> · <a href="https://johnmorrisdotca.github.io/kamon-crests/api.html">API リファレンス</a> · <a href="./docs/guides/ja/getting-started.md">はじめに</a> · <a href="#which-guide-do-i-need">どのガイドを読めばよいか</a> · <a href="./docs/guides/ja/how-crests-are-constructed.md">家紋の作図</a> · <a href="https://johnmorrisdotca.github.io/kamon-crests/samurai/">武将とその家紋</a></p>
+<p align="center" lang="ja"><a href="https://johnmorrisdotca.github.io/kamon-crests/"><strong>試してみる →</strong></a> · <a href="https://johnmorrisdotca.github.io/kamon-crests/api.html">API リファレンス</a> · <a href="./docs/guides/ja/getting-started.md">はじめに</a> · <a href="#which-guide-do-i-need--どのガイドを読めばよいか">どのガイドを読めばよいか</a> · <a href="./docs/guides/ja/how-crests-are-constructed.md">家紋の作図</a> · <a href="https://johnmorrisdotca.github.io/kamon-crests/samurai/">武将とその家紋</a></p>
 
 <p align="center"><strong><!-- count:coverage-missing -->1,735<!-- /count --> crests are still waiting to be drawn, and you can draw one.</strong><br>
 Take a crest from the <a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22">draw a crest issues</a> (the <a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22good+first+issue%22">easy ones</a> to start, or a <a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3Asamurai">famous samurai's</a>), build it from the 1892 crest book with your favourite AI agent, and your name goes on it here and on the demo. <a href="./docs/guides/draw-a-crest.md"><strong>How to help →</strong></a></p>
 
-<p align="center" lang="ja"><strong>まだ描かれていない家紋が <!-- count:coverage-missing --><!-- /count --> 点あります。あなたもその一つを描けます。</strong><br><a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22">家紋を描く課題</a>から一つ選んでください。<a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22good+first+issue%22">取りかかりやすいもの</a>や、<a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3Asamurai">有名な武将の家紋</a>もあります。使い慣れた AI エージェントと一緒に1892年の紋帳をもとに描くと、ここにもデモにも、描いた方として名前が載ります。 <a href="./docs/guides/ja/draw-a-crest.md"><strong>協力する方法 →</strong></a></p>
+<p align="center" lang="ja"><strong>まだ描かれていない家紋が <!-- count:coverage-missing -->1,735<!-- /count --> 点あります。あなたもその一つを描けます。</strong><br><a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22">家紋を描く課題</a>から一つ選んでください。<a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22good+first+issue%22">取りかかりやすいもの</a>や、<a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3Asamurai">有名な武将の家紋</a>もあります。使い慣れた AI エージェントと一緒に1892年の紋帳をもとに描くと、ここにもデモにも、描いた方として名前が載ります。 <a href="./docs/guides/ja/draw-a-crest.md"><strong>協力する方法 →</strong></a></p>
 
 <p align="center">
 <picture>
@@ -43,7 +43,7 @@ Take a crest from the <a href="https://github.com/johnmorrisdotca/kamon-crests/i
 
 Kamon Crests is the crest set a site can add when it wants a family crest as a real vector, not a clip-art picture: <!-- count:catalogue -->1248 crests<!-- /count -->, every one drawn for this package: the geometric ones from the construction (割付, *wari-tsuke*) that their shape is set out by, with the circles struck with a compass and the lines ruled, and the leaves and flowers vectorised from public-domain Meiji crest books and made exactly symmetric, at proportions and line weights that are the same from one crest to the next. Each crest is a module of its own, so a page carries only the crests it imports.
 
-Kamon Crests なら、サイトに家紋をクリップアートではなくベクター画像として載せられます。収録する <!-- count:catalogue-ja --><!-- /count --> は、すべてこのパッケージのために描いたものです。幾何学的な紋は、その形を決める割付（わりつけ）に沿って、コンパスで円を描き、定規で線を引きます。葉や花の紋は、著作権の切れた明治の紋帳からベクター化し、正確な対称に整えています。比率と線の太さは、家紋どうしでそろえています。家紋ごとにモジュールが分かれているので、ページはインポートした家紋だけを読み込みます。
+Kamon Crests なら、サイトに家紋をクリップアートではなくベクター画像として載せられます。収録する<!-- count:catalogue-ja -->家紋1248点<!-- /count -->は、すべてこのパッケージのために描いたものです。幾何学的な紋は、その形を決める割付（わりつけ）に沿って、コンパスで円を描き、定規で線を引きます。葉や花の紋は、著作権の切れた明治の紋帳からベクター化し、正確な対称に整えています。比率と線の太さは、家紋どうしでそろえています。家紋ごとにモジュールが分かれているので、ページはインポートした家紋だけを読み込みます。
 
 ## The best of it / 特長
 
@@ -92,8 +92,8 @@ Kamon Crests なら、サイトに家紋をクリップアートではなくベ�
 <br><em lang="ja">現在の使用者は出典付きの事実として記録します。描くのは家紋だけで、使用者のロゴは描きません。</em>
 </p>
 
-- **`<kamon-crest>`, one tag in any page.** Change `crest`, `size` or `color`, add `animate` to draw it step by step, and the crest follows, with no framework and no bundler ([embed it](#4-embed-it-anywhere)).
-  <br>**`<kamon-crest>` なら、タグ一つでページに置けます。** `crest`、`size`、`color` を変えると表示に反映され、`animate` を付けると一手ずつ描きます。フレームワークもバンドラーも不要です。[埋め込みの例](#4-embed-it-anywhere)をご覧ください。
+- **`<kamon-crest>`, one tag in any page.** Change `crest`, `size` or `color`, add `animate` to draw it step by step, and the crest follows, with no framework and no bundler ([embed it](#4-embed-it-anywhere--どのページにも埋め込む)).
+  <br>**`<kamon-crest>` なら、タグ一つでページに置けます。** `crest`、`size`、`color` を変えると表示に反映され、`animate` を付けると一手ずつ描きます。フレームワークもバンドラーも不要です。[埋め込みの例](#4-embed-it-anywhere--どのページにも埋め込む)をご覧ください。
 
 <p align="center">
 <picture>
@@ -127,9 +127,9 @@ await crest("nope");                              // null: not the id of a crest
 <kamon-crest crest="kikyo" size="96" animate></kamon-crest>
 ```
 
-Install the scoped name: an unscoped `kamon-crests` on npm, if there is one, is somebody else's package. Not sure where to start? See [which guide do I need](#which-guide-do-i-need).
+Install the scoped name: an unscoped `kamon-crests` on npm, if there is one, is somebody else's package. Not sure where to start? See [which guide do I need](#which-guide-do-i-need--どのガイドを読めばよいか).
 
-インストールにはスコープ付きの名前を使ってください。npm にスコープのない `kamon-crests` がある場合、それは別の人のパッケージです。どこから始めるか迷ったら、[ガイド一覧](#which-guide-do-i-need)をご覧ください。
+インストールにはスコープ付きの名前を使ってください。npm にスコープのない `kamon-crests` がある場合、それは別の人のパッケージです。どこから始めるか迷ったら、[ガイド一覧](#which-guide-do-i-need--どのガイドを読めばよいか)をご覧ください。
 
 ## Who it is for / こんな方に
 
@@ -147,7 +147,7 @@ Install the scoped name: an unscoped `kamon-crests` on npm, if there is one, is 
 ## Features / 機能
 
 - <!-- count:catalogue -->1248 crests<!-- /count -->: clan crests (Tokugawa, Takeda, Sanada, Oda, Shimazu, Hojo, Mori, Ashikaga and others), the paulownia and chrysanthemum, and the plants, animals, objects and plain shapes the crests are made of.
-  <br><!-- count:catalogue-ja --><!-- /count -->を収録しています。徳川家、武田家、真田家、織田家、島津家、北条家、毛利家、足利家などの家紋、桐や菊の紋のほか、植物・動物・道具・単純な図形を図柄にした紋があります。
+  <br><!-- count:catalogue-ja -->家紋1248点<!-- /count -->を収録しています。徳川家、武田家、真田家、織田家、島津家、北条家、毛利家、足利家などの家紋、桐や菊の紋のほか、植物・動物・道具・単純な図形を図柄にした紋があります。
 - A vocabulary of parts, in English and Japanese with readings, and every crest described by it. Each part's name is also given in Chinese (Simplified and Traditional), German, French, Spanish and Korean.
   <br>部品の用語を日本語と英語でそろえ、読みも添えています。すべての家紋をこの用語で説明しています。部品名は、中国語（簡体字と繁体字）、ドイツ語、フランス語、スペイン語、韓国語でも表示できます。
 - A construction animation for every crest but the few still being redrawn, which are shown finished. It is plain SVG and CSS.
@@ -163,20 +163,20 @@ Install the scoped name: an unscoped `kamon-crests` on npm, if there is one, is 
 - A `<kamon-crest>` custom element, with colour, size, animation, speed, loop (with a choice of ways for the finished crest to leave) and replay, and `controls` to pause, step and scrub the drawing.
   <br>`<kamon-crest>` カスタム要素では、色・大きさ・アニメーション・再生速度・繰り返し（完成図の消え方も指定できます）・再描画を設定できます。`controls` を付けると、一時停止、手順送り、スライダーでの移動ができます。
 - <!-- count:dependencies -->Zero dependencies<!-- /count -->, ESM, TypeScript types.
-  <br><!-- count:dependencies-ja --><!-- /count -->。ESM 形式で、TypeScript の型が付属します。
+  <br><!-- count:dependencies-ja -->依存関係はありません<!-- /count -->。ESM 形式で、TypeScript の型が付属します。
 
 ### What's in it / 収録内容
 
-| What | How many |
+| What / 項目 | How many / 件数 |
 | --- | --- |
-| Crests | 1248 |
-| Crests in a ring | 330 |
-| Crests of a plant | 547 |
-| Crests of an animal | 88 |
-| Crests of a made thing | 415 |
-| Crests of a plain shape | 226 |
-| Motifs in the vocabulary | 178 |
-| Crests with a present-day user, with its source | 3 |
+| Crests<br>家紋 | 1248 |
+| Crests in a ring<br>輪の付いた家紋 | 330 |
+| Crests of a plant<br>植物紋 | 547 |
+| Crests of an animal<br>動物紋 | 88 |
+| Crests of a made thing<br>器物の家紋 | 415 |
+| Crests of a plain shape<br>単純な図形の家紋 | 226 |
+| Motifs in the vocabulary<br>用語集の図柄 | 178 |
+| Crests with a present-day user, with its source<br>現在の使用者を出典付きで記録した家紋 | 3 |
 
 <p align="center">
 <picture>
@@ -212,12 +212,12 @@ Node 24 or later on a server; any current browser. The package has no runtime de
 
 | I want to / やりたいこと | Go to / 読むもの |
 | --- | --- |
-| Show one crest on a page<br>ページに家紋を一つ表示する | [Example 1](#1-one-crest-one-module), then [Loading crests](./docs/guides/loading-crests.md) for colour, a background, or an image element<br>[使用例1](#1-one-crest-one-module)、色・背景・画像要素は[家紋の読み込み](./docs/guides/ja/loading-crests.md) |
-| Load a crest by its id<br>ID で家紋を読み込む | [Example 2](#2-a-crest-chosen-at-run-time) and [Loading crests](./docs/guides/loading-crests.md)<br>[使用例2](#2-a-crest-chosen-at-run-time)と[家紋の読み込み](./docs/guides/ja/loading-crests.md) |
-| Search crests by their parts, names or houses<br>部品・名前・家で家紋を探す | [Example 3](#3-find-crests-by-their-parts) and [Parts and search](./docs/guides/parts-and-search.md)<br>[使用例3](#3-find-crests-by-their-parts)と[部品と検索](./docs/guides/ja/parts-and-search.md) |
+| Show one crest on a page<br>ページに家紋を一つ表示する | [Example 1](#1-one-crest-one-module--1つの家紋を1つのモジュールで), then [Loading crests](./docs/guides/loading-crests.md) for colour, a background, or an image element<br>[使用例1](#1-one-crest-one-module--1つの家紋を1つのモジュールで)、色・背景・画像要素は[家紋の読み込み](./docs/guides/ja/loading-crests.md) |
+| Load a crest by its id<br>ID で家紋を読み込む | [Example 2](#2-a-crest-chosen-at-run-time--実行時に家紋を選ぶ) and [Loading crests](./docs/guides/loading-crests.md)<br>[使用例2](#2-a-crest-chosen-at-run-time--実行時に家紋を選ぶ)と[家紋の読み込み](./docs/guides/ja/loading-crests.md) |
+| Search crests by their parts, names or houses<br>部品・名前・家で家紋を探す | [Example 3](./docs/guides/reference/examples.md#3-find-crests-by-their-parts--部品から家紋を探す) and [Parts and search](./docs/guides/parts-and-search.md)<br>[使用例3](./docs/guides/reference/examples.md#3-find-crests-by-their-parts--部品から家紋を探す)と[部品と検索](./docs/guides/ja/parts-and-search.md) |
 | Find crests similar to a crest<br>似ている家紋を探す | [Similar crests](./docs/guides/parts-and-search.md#similar-crests) · [日本語](./docs/guides/ja/parts-and-search.md#似ている家紋) |
-| Play the construction animation<br>作図アニメーションを再生する | [Example 5](#5-draw-it-step-by-step) and [How crests are constructed](./docs/guides/how-crests-are-constructed.md#the-animation)<br>[使用例5](#5-draw-it-step-by-step)と[アニメーション](./docs/guides/ja/how-crests-are-constructed.md#アニメーション) |
-| Use the `<kamon-crest>` element<br>`<kamon-crest>` 要素を使う | [Example 4](#4-embed-it-anywhere) and [The element](./docs/guides/element-and-events.md); for React, Vue or Svelte, examples 6 to 8<br>[使用例4](#4-embed-it-anywhere)と[要素](./docs/guides/ja/element-and-events.md)。React、Vue、Svelte については使用例6〜8をご覧ください |
+| Play the construction animation<br>作図アニメーションを再生する | [Example 5](./docs/guides/reference/examples.md#5-draw-it-step-by-step--一手ずつ描く) and [How crests are constructed](./docs/guides/how-crests-are-constructed.md#the-animation)<br>[使用例5](./docs/guides/reference/examples.md#5-draw-it-step-by-step--一手ずつ描く)と[アニメーション](./docs/guides/ja/how-crests-are-constructed.md#アニメーション) |
+| Use the `<kamon-crest>` element<br>`<kamon-crest>` 要素を使う | [Example 4](#4-embed-it-anywhere--どのページにも埋め込む) and [The element](./docs/guides/element-and-events.md); for React, Vue or Svelte, examples 6 to 8<br>[使用例4](#4-embed-it-anywhere--どのページにも埋め込む)と[要素](./docs/guides/ja/element-and-events.md)。React、Vue、Svelte については使用例6〜8をご覧ください |
 | Sort crests from simple to hard<br>家紋を簡単なものから難しいものへ並べる | [Complexity](./docs/guides/complexity.md)<br>[複雑さ](./docs/guides/ja/complexity.md) |
 | Know where a drawing comes from, and whether I may use it<br>図の出どころと使えるかどうかを知る | [Using these crests](./docs/guides/using-these-crests.md), [Used today](./docs/guides/used-today.md) and [NOTICE.md](./NOTICE.md)<br>[家紋の利用について](./docs/guides/ja/using-these-crests.md)、[現在の使用](./docs/guides/ja/used-today.md)、[NOTICE.md](./NOTICE.md) |
 | Fix a crest that is black, missing or not moving<br>家紋が黒い、出ない、動かないときに直す | [Troubleshooting](./docs/guides/troubleshooting.md)<br>[うまくいかないとき](./docs/guides/ja/troubleshooting.md) |
@@ -230,6 +230,10 @@ Node 24 or later on a server; any current browser. The package has no runtime de
 Every guide is also in Japanese, in `docs/guides/ja/`. [Getting started](./docs/guides/getting-started.md) is the same table, with the first steps.
 
 各ガイドの日本語版は `docs/guides/ja/` にあります。[はじめに](./docs/guides/ja/getting-started.md)には同じ一覧と、最初の手順を載せています。
+
+The reference guides above include both languages in each file.
+
+上のリファレンスガイドには、各ファイルに英語と日本語をまとめています。
 
 ## Examples / 使用例
 
@@ -321,14 +325,14 @@ See the [API reference](https://johnmorrisdotca.github.io/kamon-crests/api.html)
 
 ## Theming / 色と背景
 
-A crest is drawn in the colour of the text around it (`currentColor`), with no background. Set `color` on the crest or on a parent, or give `paint()` or the element a `color`. A page with a dark theme needs nothing more: the crest follows its text. `background` puts a square of a colour behind a crest. The line weights are fixed, so that crests sit together: a thin ring is a thirtieth of the diameter, a medium ring a tenth.
+The package guide explains [crest colour, background, and ring weights](./docs/guides/reference/package.md#theming--色と背景).
 
-家紋は周囲の文字色（`currentColor`）で、背景なしで描きます。家紋か親要素に `color` を設定するか、`paint()` や要素に `color` を渡してください。ダークテーマでも、家紋は文字色に合わせて表示されます。`background` を指定すると家紋の後ろに指定色の正方形を置けます。家紋どうしがそろって見えるよう、線の太さは決まっています。細輪は直径の30分の1、中太輪は10分の1です。
+色・背景・輪の太さは、パッケージガイドの[色と背景](./docs/guides/reference/package.md#theming--色と背景)をご覧ください。
 
 ## Limits / 制限
 
 - The catalogue is <!-- count:catalogue -->1248 crests<!-- /count -->, not the thousands that exist. Each is a well-known design; more are added by release.
-  <br>数千ある家紋のうち、ここで収録しているのは<!-- count:catalogue-ja --><!-- /count -->です。どれもよく知られている図案で、リリースのたびに増えていきます。
+  <br>数千ある家紋のうち、ここで収録しているのは<!-- count:catalogue-ja -->家紋1248点<!-- /count -->です。どれもよく知られている図案で、リリースのたびに増えていきます。
 - The drawings follow each design's usual construction and are this package's own: another maker's drawing of the same crest will differ in small things. That is how crests have always been: a crest is a design, and each maker draws it afresh.
   <br>このパッケージの図は、家紋ごとの一般的な作図に沿って独自に描いています。同じ家紋でも作者が違えば細部は少し違います。家紋はもともと図案で、作者ごとに描き起こすものです。
 - The families listed are the houses generally recorded as bearing a crest; many crests were borne by many houses.
@@ -342,7 +346,7 @@ A crest is drawn in the colour of the text around it (`currentColor`), with no b
 
 The element is `role="img"` with an `aria-label` of the crest's name in English or Japanese (by `lang`), or of its `label`; with `controls` on a crest that is animated it holds buttons and a slider, so it is `role="group"` instead (`controls` on a still crest draws no controls and leaves it `role="img"`), and the controls are labelled in the element's language. The construction animation is SVG and CSS only; a reader whose system asks for less motion is shown the finished crest at once, and the element then draws no animation. A crest drawn through `paint()` with a `title` carries a `<title>` and `role="img"`. The demo's controls are buttons of 44 pixels or more, in a row. A few small folds hide settings until asked for (a crest card's Options and Parts, the Build page's Options, and the catalogue's filters); each is a button with `aria-expanded`, and nothing else is folded away.
 
-要素は `role="img"` を持ち、`aria-label` には `lang` に応じた英語または日本語の家紋名か、指定された `label` が入ります。動く家紋に `controls` を付けると、ボタンとスライダーが付くので `role="group"` になり、操作部には要素と同じ言語のラベルが付きます。静止した家紋では `controls` を付けても操作部は出ず、`role="img"` のままです。作図アニメーションは SVG と CSS だけで動きます。端末で動きを減らす設定を選んでいる場合、要素はアニメーションを再生せず、完成した家紋をすぐに表示します。`paint()` に `title` を指定して描いた家紋には、`<title>` と `role="img"` が付きます。デモの操作部には44ピクセル以上のボタンが一列に並びます。家紋カードの「設定」と「部品」、組み立てページの「設定」、家紋一覧の絞り込みは、開くまで内容を折りたたんでいます。それぞれ `aria-expanded` が付いたボタンで開けます。ほかに折りたたんでいるものはありません。
+要素は `role="img"` を持ち、`aria-label` には `lang` に応じた英語または日本語の家紋名か、指定された `label` が入ります。動く家紋に `controls` を付けると、ボタンとスライダーが付くので `role="group"` になり、操作部には要素と同じ言語のラベルが付きます。静止した家紋では `controls` を付けても操作部は出ず、`role="img"` のままです。作図アニメーションは SVG と CSS だけで動きます。端末で動きを減らす設定を選んでいる場合、要素はアニメーションを再生せず、完成した家紋をすぐに表示します。`paint()` に `title` を指定して描いた家紋には、`<title>` と `role="img"` が付きます。デモの操作部には44ピクセル以上のボタンが一列に並びます。家紋カードの「オプション」と「部品」、組み立てページの「オプション」、家紋一覧の絞り込みは、開くまで内容を折りたたんでいます。それぞれ `aria-expanded` が付いたボタンで開けます。ほかに折りたたんでいるものはありません。
 
 ## Browser support / 対応ブラウザー
 
@@ -369,9 +373,9 @@ The crests' names, with their readings in hiragana and romaji, the construction 
 
 ## Architecture / 構造
 
-A crest is written as a small function that strikes its guides and draws its shapes, each shape belonging to one of its parts; `scripts/build-data.ts` runs it and writes the crest's module, its construction and its record. The package carries only the strings. The layout is the family's, after [Hata](https://github.com/johnmorrisdotca/hata): `index` (ids and helpers), `load` (a crest by its id), `manifest`, `parts`, `search`, `animate`, `names`, `element`. See [the architecture guide](./docs/guides/architecture.md).
+See [how the package generates and loads crests](./docs/guides/reference/development.md#architecture--構造).
 
-家紋は、補助線を引き、部品ごとの図形を描く小さな関数で定義します。`scripts/build-data.ts` がこの関数を実行し、家紋のモジュール、作図データ、レコードを書き出します。パッケージが持つのは文字列だけです。構成は関連パッケージの [Hata](https://github.com/johnmorrisdotca/hata) と同じで、`index`（ID と補助関数）、`load`（ID で家紋を読み込む）、`manifest`、`parts`、`search`、`animate`、`names`、`element` に分かれています。[構造のガイド](./docs/guides/ja/architecture.md)をご覧ください。
+家紋の生成と読み込みについては、開発ガイドの[構造](./docs/guides/reference/development.md#architecture--構造)をご覧ください。
 
 ## The name / 名前の由来
 
