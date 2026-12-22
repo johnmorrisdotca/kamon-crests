@@ -1525,3 +1525,12 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 稲荷鳩 (`inari-bato`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, first row, fourth column from the right: いなりはと), read on 2026-12-22. 1892年の紋帳8コマ（右頁、一段目、右から四列目「いなりはと」）を2026年12月22日に読み、寸法を測りました。
 
 親子鳩 (`oyako-bato`) was vectorised from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, second row, fourth column from the right), read on 2026-12-22. 1892年の紋帳8コマ（右頁、二段目、右から四列目）を2026年12月22日に読み、図を描き起こしました。
+蓬莱亀 (`horai-kame`) was vectorised from [frame 19 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/19) (left page, second row, second column from the right, ほうらいかめ), read on 2026-12-22. 1892年の紋帳19コマ（左頁、二段目、右から二列目「ほうらいかめ」）を2026年12月22日に読み、図の線を描き起こしました。
+
+下り亀 (`kudari-kame`) was vectorised from [frame 19 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/19) (left page, third row, first column from the right, くだり亀), read on 2026-12-22. 1892年の紋帳19コマ（左頁、三段目、右から一列目「くだり亀」）を2026年12月22日に読み、図の線を描き起こしました。
+
+立ち波に兎 (`tachi-nami-ni-usagi`) was vectorised from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (left page, first row, first column from the right, 立なみニうさぎ), read on 2026-12-22. 1892年の紋帳23コマ（左頁、一段目、右から一列目「立なみニうさぎ」）を2026年12月22日に読み、図の線を描き起こしました。
+
+海老の丸 (`ebi-no-maru`) was vectorised from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, first row, second column from the right, 海老の丸), read on 2026-12-22. 1892年の紋帳43コマ（右頁、一段目、右から二列目「海老の丸」）を2026年12月22日に読み、図の線を描き起こしました。
+
+向かい海老 (`mukai-ebi`) was vectorised from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, fourth row, first column from the right, むかひゑび), read on 2026-12-22. 1892年の紋帳43コマ（右頁、四段目、右から一列目「むかひゑび」）を2026年12月22日に読み、図の線を描き起こしました。

@@ -38,6 +38,11 @@ All notable changes to this project are written here. The format follows
 - **丸に割り柊 (`maru-ni-wari-hiiragi`).** Two holly leaves with crossed stalks face each other round a pointed opening, inside a ring. Vectorised from frame 44 of the 1892 crest book. 輪の中で、軸を交わらせた柊の葉二枚が向かい合う紋です。1892年の紋帳の44コマから描き起こしました。
 - **親子鳩 (`oyako-bato`).** Facing doves beneath a chrysanthemum, from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、菊の下で向かい合う二羽の鳩を描きました。
 - **稲荷鳩 (`inari-bato`).** A standing dove in profile, from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、立った鳩の横姿を描きました。
+- **向かい海老 (`mukai-ebi`).** Two lobsters facing each other, turned half a circle apart with their feelers curved through the centre, from frame 43 of the 1892 crest book. 1892年の紋帳43コマから、半回転して向かい合い、中央へ触角を曲げる二尾の海老を描きました。
+- **海老の丸 (`ebi-no-maru`).** A lobster curled into a circle by its shell, fan tail and long feelers, from frame 43 of the 1892 crest book. 1892年の紋帳43コマから、殻と扇形の尾、長い触角で円をつくる海老を描きました。
+- **立ち波に兎 (`tachi-nami-ni-usagi`).** A front-facing rabbit with spread ears between banks of rising waves, from frame 23 of the 1892 crest book. 1892年の紋帳23コマから、立ち上がる波の間に耳を広げた正面向きの兎を描きました。
+- **下り亀 (`kudari-kame`).** A turtle points down into the opening of its circular mantle, from frame 19 of the 1892 crest book. 1892年の紋帳19コマから、円い蓑毛の開きへ下向きに頭を出す亀を描きました。
+- **蓬莱亀 (`horai-kame`).** A diagonal turtle with staggered shell plates and a swept, pointed mantle, from frame 19 of the 1892 crest book. 1892年の紋帳19コマから、甲板が段違いに並ぶ甲羅と、先のとがった蓑毛を持つ斜め向きの亀を描きました。
 
 ### Changed
 
