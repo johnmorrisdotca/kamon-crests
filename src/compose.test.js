@@ -7,7 +7,7 @@ import { describe, expect, it } from "vitest";
 import { RING_GAP as BUILDER_GAP, RING_WEIGHT as BUILDER_WEIGHT } from "../scripts/construct/builder.ts";
 import { Path } from "../scripts/construct/geo.ts";
 import { offGuides, unstruck } from "../scripts/test-helpers";
-import { WORDS } from "../demo/words.js";
+import { WORDS } from "../scripts/demo-words.ts";
 import { ARRANGEMENT_COUNTS, COUNTS, FRAME_IDS, RING_GAP, RING_WEIGHT, canBuild, compose, layOut, nameOf, parsePath, placePath, placings, reachOf, ringOf, roomOf, sameDrawing, sameParts, unitFor, unitsOf, writePath } from "../demo/compose.js";
 import { STEP_LOADERS } from "./data/loaders.data";
 import { MANIFEST } from "./manifest";

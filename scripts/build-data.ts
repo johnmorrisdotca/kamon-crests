@@ -19,7 +19,7 @@ import { TAG_DEFINITIONS, expandTags } from "./crests/tags.ts";
 import { USED_BY } from "./crests/used-by.ts";
 import { BUDGET_BYTES, CEILING_BYTES } from "./data-config.ts";
 import { writeCountDocuments } from "./display-counts.mjs";
-import { WORDS } from "../demo/words.js";
+import { WORDS } from "./demo-words.ts";
 import { loadPartsLibrary, writePartsLibrary } from "./parts-library.ts";
 import { writeSimilar } from "./similar-data.ts";
 import { REASONS } from "../src/similar-reasons.ts";

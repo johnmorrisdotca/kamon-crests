@@ -4,7 +4,7 @@ import fs from "node:fs";
 
 import { expect, test } from "@playwright/test";
 
-import { WORDS } from "../demo/words.js";
+import { WORDS } from "../scripts/demo-words.ts";
 import { settleDraw, showTab } from "./card-ready.mjs";
 
 const SWITCHES = ["guides", "centres", "widths", "fill", "compass-arm", "widths-key", "ink-draw", "full-build", "exits", "invert"];

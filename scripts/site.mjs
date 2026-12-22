@@ -5,7 +5,7 @@ import { join } from "node:path";
 import process from "node:process";
 import { build } from "esbuild";
 
-import { WORDS } from "../demo/words.js";
+import { WORDS } from "./demo-words.ts";
 import { API_CSS, API_WORDS, apiBody, apiPage } from "./api.mjs";
 import { bookData } from "./book-data.mjs";
 import { coverage } from "./coverage-data.mjs";
@@ -553,7 +553,7 @@ rmSync("site", { recursive: true, force: true });
 mkdirSync("site", { recursive: true });
 cpSync("demo", "site", { recursive: true });
 await build({
-  entryPoints: { "path-writer": "scripts/construct/path-writer.ts" },
+  entryPoints: { "path-writer": "scripts/construct/path-writer.ts", words: "scripts/demo-words.ts" },
   outdir: "site",
   format: "esm",
   target: "es2022",

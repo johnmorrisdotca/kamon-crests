@@ -4,7 +4,7 @@ import { expect, test } from "@playwright/test";
 
 import { closeButton } from "./card-ready.mjs";
 
-import { WORDS } from "../demo/words.js";
+import { WORDS } from "../scripts/demo-words.ts";
 
 const variants = ["maru-ni-hidari-mitsu-tomoe", "hidari-mitsu-tomoe", "maru-ni-hidari-futatsu-tomoe"];
 const save = async (page, selector) => {

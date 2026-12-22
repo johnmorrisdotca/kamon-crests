@@ -1,5 +1,8 @@
+export type DemoLanguage = "en" | "ja";
+export type Say = (key: string | undefined, values?: Readonly<Record<string, string | number | null | undefined>>) => string;
+
 // The demo's words, in English and Japanese. Every [data-say] element is given words[lang][key] as text, never as HTML.
-export const WORDS = {
+const words = {
   en: {
     pitch: "Japanese family crests as SVG, drawn from their compass-and-ruler construction, broken into parts you can search, with every crest able to draw itself step by step.",
     name: "Kamon 家紋 are the crests of Japan's families.",
@@ -719,3 +722,7 @@ export const WORDS = {
     moreText: "パッケージを追加し、ページで見せる家紋だけを読み込みます。家紋は一つずつ独立したモジュールで、要素を使えばどこにでも置けます。",
   },
 };
+
+// Keep both dictionaries in step while allowing keys supplied by the page markup.
+export const WORDS: Readonly<Record<DemoLanguage, Readonly<Record<string, string>>>> =
+  words satisfies { en: Record<keyof typeof words.ja, string>; ja: Record<keyof typeof words.en, string> };
