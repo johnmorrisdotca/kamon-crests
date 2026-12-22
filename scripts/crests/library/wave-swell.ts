@@ -126,7 +126,7 @@ export const waveSwell = definePart<SwellOptions>({
   sources: [
     { frame: 23, page: "L", row: 2, col: 1, label: "おひかけなみ" },
     { frame: 23, page: "L", row: 2, col: 2, label: "三ッワリなみ" },
-    { frame: 23, page: "L", row: 1, col: 1, label: "立ち波兎" },
+    { frame: 23, page: "L", row: 1, col: 1, label: "立なみニうさぎ" },
     { frame: 23, page: "L", row: 4, col: 1, label: "浪ともゑ" },
   ],
   stock: true,
