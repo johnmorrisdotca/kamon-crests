@@ -184,7 +184,7 @@ Node 24 or later on a server; any current browser. The package has no runtime de
 | `@johnmorrisdotca/kamon-crests/steps/<id>` | One crest's construction: guides, shapes and steps; and `description`, its line of text about how it is set out, in English and Japanese. |
 | `@johnmorrisdotca/kamon-crests/load` | `crest`, `crestDataUri`, `crestSteps`, `crestConstruction` and `animatedCrest`: a crest by its id, fetched when wanted. |
 | `@johnmorrisdotca/kamon-crests/export` | `exportCrestSvg` and `exportCrestPng` prepare artwork with a versioned filename. |
-| `@johnmorrisdotca/kamon-crests/manifest` | Every crest's record: names, readings, parts, houses, present-day users, size, catalogue number, revision and family; the families and chapters, `variantsOf`, `RENAMED_IDS` (old ids that still work), and `WARRIOR_HOUSES` (bilingual house descriptions and sources for confirmed crest links). |
+| `@johnmorrisdotca/kamon-crests/manifest` | Every crest's record: names, readings, parts, houses, present-day users, size, catalogue number, revision and family; the families and chapters, `variantsOf`, `RENAMED_IDS` (old ids that still work), and `WARRIOR_HOUSES` (bilingual house descriptions and sources for confirmed crest links), with `warriorHouse`, `houseCrests` and `crestHouses` to look them up by the house id that a record's `families` entry carries as `house`. |
 | `@johnmorrisdotca/kamon-crests/parts` | The vocabulary: frames, motifs, arrangements, turns, and counts. `term` finds a part by its id, and `termName(id, lang)` gives its name in one of the eight languages. |
 | `@johnmorrisdotca/kamon-crests/search` | `findCrests`, `findBookCells`, `searchKamon`, `rankCrests`, `topCrests`, `GRADES`, `facets` and `partsOf`. |
 | `@johnmorrisdotca/kamon-crests/similar` | `similarTo` ranks neighbours with bilingual reasons. `similarityBetween` scores any pair. The data loads on demand. |
@@ -387,6 +387,9 @@ Every export has a summary, its parameters and what it returns, and an example, 
 | `similarityBetween(a, b)` | `/similar` | The weighted score for any pair of crests. |
 | `isolated(construction, part, show?)` | `/animate` | One part's steps, the rest of the crest faint: what `<kamon-crest>.isolate(part)` shows. |
 | `manifest(id)` | `/manifest` | A crest's record. |
+| `warriorHouse(id)` | `/manifest` | A warrior house by its id, such as `asano`. |
+| `houseCrests(id)` | `/manifest` | The records of the crests a warrior house is linked to. |
+| `crestHouses(id)` | `/manifest` | The warrior houses linked to a crest. |
 | `term(id)` | `/parts` | A part by its id, with its Japanese, reading and a line on what it is. |
 | `paint(svg, options)` | the root | A crest in a colour, on a background, with a title. |
 

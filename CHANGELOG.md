@@ -8,7 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
-- **Warrior houses.** The manifest exports `WARRIOR_HOUSES`, with short descriptions in English and Japanese and sources for each confirmed crest. 武家の短い紹介を英語と日本語で加え、確認できた家紋ごとに出典を付けました。
+- **Warrior houses.** The manifest exports `WARRIOR_HOUSES`, with short descriptions in English and Japanese and sources for each confirmed crest. 武家の短い紹介を英語と日本語で加え、確認できた家紋ごとに出典を付けました。 Each house has an `id`, a record's family entry carries it as `house` for the confirmed links, and `warriorHouse`, `houseCrests` and `crestHouses` look them up, so match on the id and not on the name. 武家ごとに `id` を付けました。確認できた組み合わせでは、家紋の記録にも同じ `id` が `house` として入ります。名前ではなく `id` で調べてください。
 
 ### Changed
 
