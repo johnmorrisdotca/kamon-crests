@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **下り亀 (`kudari-kame`).** A turtle points down into the opening of its circular mantle, from frame 19 of the 1892 crest book. 1892年の紋帳19コマから、円い蓑毛の開きへ下向きに頭を出す亀を描きました。
 - **高麗亀 (`kouraigame`).** A diagonal turtle with staggered shell plates and a swept, pointed mantle, from frame 19 of the 1892 crest book. 1892年の紋帳19コマから、甲板が段違いに並ぶ甲羅と、先のとがった蓑毛を持つ斜め向きの亀を描きました。
 
 ## [1.19.0] - 2026-12-22
