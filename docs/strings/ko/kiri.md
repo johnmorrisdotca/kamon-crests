@@ -37,5 +37,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-wari-kiri` name | 삼등분한 오동나무 | 三つ割り桐 (みつわりぎり) | Three-part divided paulownia |
 | `hana-kiri-guruma` name | 오동꽃 수레바퀴 | 花桐車 (はなきりぐるま) | Paulownia flower wheel |
 | `kiri-no-hana-guruma` name | 꽃차례가 안으로 향한 오동나무 수레바퀴 | 桐の花車 (きりのはなぐるま) | Paulownia wheel with inward flower spikes |
-| `kokumochi-gosan-no-kiri` name | 검은 원 위의 오동나무 3-5-3 | 石持ち五三桐 (こくもちごさんのきり) | Five-three-five paulownia on a black disc |
+| `kokumochi-gosan-no-kiri` name | 검은 원 위의 오동나무 3-5-3 | 石持ち五三桐 (こくもちごさんのきり) | Three-five-three paulownia on a black disc |
 | `kokumochi-jinuki-goshichi-no-kiri` name | 검은 원에서 도려낸 오동나무, 5-7-5 | 石持ち地抜き五七桐 (こくもちじぬきごしちのきり) | Five-seven-five paulownia cut out of a black disc |

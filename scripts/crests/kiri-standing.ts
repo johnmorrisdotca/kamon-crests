@@ -38,7 +38,7 @@ export const oribeKiri = defineCrest({
 
 export const kokumochiGosanKiri = defineCrest({
   id: "kokumochi-gosan-no-kiri",
-  name: { en: "Five-three-five paulownia on a black disc", ja: "石持ち五三桐" },
+  name: { en: "Three-five-three paulownia on a black disc", ja: "石持ち五三桐" },
   reading: "こくもちごさんのきり",
   romaji: "kokumochi gosan no kiri",
   frame: "none",

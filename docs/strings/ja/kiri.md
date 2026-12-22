@@ -157,7 +157,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kiri-no-hana-guruma` construction | 三対の葉脈がある広い葉六枚を外へ向け、葉ごとに花を五つつけた花穂を内へ向けます。図の上の葉は横約137画素、縦約80画素で、作図では幅78、奥行き47単位です。 | Six broad leaves with three pairs of veins face out, each with a five-floret spike pointing in. The top leaf measures about 137 × 80 pixels in the cell, giving a width of 78 and a depth of 47 units. |
 | `kiri-no-hana-guruma` note | 図の六枚の葉は中心から155〜167画素に達します。作図では60度ずつ回して95単位にそろえ、葉脈と花の間を幅2単位残しました。 | The print's six spokes reach 155–167 pixels. Set them at 60° intervals and 95 units from the centre, with 2-unit veins and floret seams. |
 | `kiri-no-hana-guruma` source, place | 左頁、一段目、右から二列目「きりのとう車」 | left page, first row, second column from the right: きりのとう車 |
-| `kokumochi-gosan-no-kiri` name | 石持ち五三桐 (こくもちごさんのきり) | Five-three-five paulownia on a black disc |
+| `kokumochi-gosan-no-kiri` name | 石持ち五三桐 (こくもちごさんのきり) | Three-five-three paulownia on a black disc |
 | `kokumochi-gosan-no-kiri` construction | 黒い円から五三桐を白く抜きます。花の茎と丸く刻んだ葉を白くし、葉脈を黒く残します。 | The three-five-three paulownia opens in a solid disc. The flower stalks and scalloped leaves are cut out in white, leaving the veins dark. |
 | `kokumochi-gosan-no-kiri` source, place | 左頁、二段目、右から二列目「こくもち五三きり」 | left page, second row, second column from the right: こくもち五三きり |
 | `kokumochi-jinuki-goshichi-no-kiri` name | 石持ち地抜き五七桐 (こくもちじぬきごしちのきり) | Five-seven-five paulownia cut out of a black disc |

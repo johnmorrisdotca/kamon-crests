@@ -37,5 +37,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-wari-kiri` name | Paulownia dividida en tres partes | 三つ割り桐 (みつわりぎり) | Three-part divided paulownia |
 | `hana-kiri-guruma` name | Rueda de flor de paulownia | 花桐車 (はなきりぐるま) | Paulownia flower wheel |
 | `kiri-no-hana-guruma` name | Rueda de paulownia con espigas hacia dentro | 桐の花車 (きりのはなぐるま) | Paulownia wheel with inward flower spikes |
-| `kokumochi-gosan-no-kiri` name | Paulownia tres-cinco-tres sobre disco negro | 石持ち五三桐 (こくもちごさんのきり) | Five-three-five paulownia on a black disc |
+| `kokumochi-gosan-no-kiri` name | Paulownia tres-cinco-tres sobre disco negro | 石持ち五三桐 (こくもちごさんのきり) | Three-five-three paulownia on a black disc |
 | `kokumochi-jinuki-goshichi-no-kiri` name | Paulownia cinco-siete-cinco calada en un disco negro | 石持ち地抜き五七桐 (こくもちじぬきごしちのきり) | Five-seven-five paulownia cut out of a black disc |

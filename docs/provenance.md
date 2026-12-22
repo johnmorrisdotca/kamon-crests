@@ -3087,7 +3087,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 51 guides, 12 shapes, 73 steps.
 
-## Five-three-five paulownia on a black disc · 石持ち五三桐 (`kokumochi-gosan-no-kiri`)
+## Three-five-three paulownia on a black disc · 石持ち五三桐 (`kokumochi-gosan-no-kiri`)
 
 The three-five-three paulownia opens in a solid disc. The flower stalks and scalloped leaves are cut out in white, leaving the veins dark.
 

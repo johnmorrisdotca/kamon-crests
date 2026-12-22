@@ -249,7 +249,7 @@
 | 578 | `mitsu-wari-kiri` | book | 三つ割り桐 | Three-part divided paulownia | kiri | arrangement | none | paulownia ×3 | 5947 |
 | 569 | `hana-kiri-guruma` | book | 花桐車 | Paulownia flower wheel | kiri | arrangement | none | paulownia ×6 | 7563 |
 | 1096 | `kiri-no-hana-guruma` | book | 桐の花車 | Paulownia wheel with inward flower spikes | kiri | arrangement | none | paulownia ×6 | 8122 |
-| 675 | `kokumochi-gosan-no-kiri` | book | 石持ち五三桐 | Five-three-five paulownia on a black disc | kiri | combination | none | paulownia ×3, black-disc ×1 | 7348 |
+| 675 | `kokumochi-gosan-no-kiri` | book | 石持ち五三桐 | Three-five-three paulownia on a black disc | kiri | combination | none | paulownia ×3, black-disc ×1 | 7348 |
 | 956 | `kokumochi-jinuki-goshichi-no-kiri` | variant | 石持ち地抜き五七桐 | Five-seven-five paulownia cut out of a black disc | kiri | combination | none | paulownia ×3, black-disc ×1 | 7442 |
 | 437 | `mitsuwari-kuchinashi` | book | 三つ割り梔子 | Three-part gardenia | kuchinashi | base | none | gardenia ×3 | 729 |
 | 934 | `kuchinashi-bishi` | book | 梔子菱 | Gardenia lozenge | kuchinashi | form | none | gardenia ×1 | 1497 |

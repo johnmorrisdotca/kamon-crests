@@ -329,7 +329,7 @@ New and changed rows since `v1.20.0`.
 | `mitsu-wari-kiri` name | 삼등분한 오동나무 | 三つ割り桐 (みつわりぎり) | Three-part divided paulownia |
 | `hana-kiri-guruma` name | 오동꽃 수레바퀴 | 花桐車 (はなきりぐるま) | Paulownia flower wheel |
 | `kiri-no-hana-guruma` name | 꽃차례가 안으로 향한 오동나무 수레바퀴 | 桐の花車 (きりのはなぐるま) | Paulownia wheel with inward flower spikes |
-| `kokumochi-gosan-no-kiri` name | 검은 원 위의 오동나무 3-5-3 | 石持ち五三桐 (こくもちごさんのきり) | Five-three-five paulownia on a black disc |
+| `kokumochi-gosan-no-kiri` name | 검은 원 위의 오동나무 3-5-3 | 石持ち五三桐 (こくもちごさんのきり) | Three-five-three paulownia on a black disc |
 | `kokumochi-jinuki-goshichi-no-kiri` name | 검은 원에서 도려낸 오동나무, 5-7-5 | 石持ち地抜き五七桐 (こくもちじぬきごしちのきり) | Five-seven-five paulownia cut out of a black disc |
 | family `kuchinashi` | 치자 | 梔子 (くちなし) | Gardenia |
 | family `kuchinashi` description | 이 계통의 기본 무늬는 ‘삼등분한 치자’입니다. 소재는 꽃, 나무입니다. | この系統の基本の紋は「三つ割り梔子」です。題材は花、木です。 | The base crest of this family is “Three-part gardenia”. Motifs: Flower, Tree. |
