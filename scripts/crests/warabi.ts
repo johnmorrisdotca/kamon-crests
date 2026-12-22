@@ -1,3 +1,4 @@
+import { hosowaNiHanaWarabiBuild } from "./drawn/hosowa-ni-hana-warabi.ts";
 import { mitsuTachiWarabiBuild, hanaWarabiBuild, mitsuwariWarabiBuild } from "./drawn/warabi.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
@@ -89,4 +90,26 @@ export const mitsuwariWarabi = defineCrest({
   measured: "The labelled cell supplies the thin circumference, three rounded feet, inward forked stems and six hooks at the ends of the inner arcs. The drawing evens the thirds and leaves paper around the feet.",
   source: { ...SHINSEN_MONCHO, frame: 15, place: { en: "right page, first row, third column from the right: 三ッわりワらび", ja: "右頁、一段目、右から三列目「三ッわりワらび」" }, read: "2026-11-28", measured: true },
   build: mitsuwariWarabiBuild,
+});
+
+export const hosowaNiHanaWarabi = defineCrest({
+  id: "hosowa-ni-hana-warabi",
+  name: { en: "Bracken blossom in a thin ring", ja: "細輪に花蕨" },
+  reading: "ほそわにはなわらび",
+  romaji: "hosowa ni hana warabi",
+  frame: "ring-thin",
+  motifs: [{ motif: "bracken", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["細ワ花ワらび"],
+  construction: {
+    en: "A thin ring, a white line inside it, and a round black field cut back to a point in four places, a little above and below the level at each side. In the field stand two fern loops, one above and one below a black heart. Each loop is two white fronds that rise from the heart, swell at the sides, thin over the top and end in a round head that hangs down beside the centre line, a black parting between the two heads. From the heart's thin white ring a white bar with a broad pointed end runs up, down and to each side; the side bars are the longer.",
+    ja: "細い輪の内側に白い線を一本おき、その中を丸い黒地にします。黒地は、左右それぞれの水平より少し上と少し下の四か所で、内へとがって切れこみます。黒地の中に、黒い丸い芯の上と下に蕨の輪を一つずつ立てます。輪はどちらも白い蕨二本でできています。蕨は芯から立ち上がり、横でふくらみ、上で細くなり、先は丸い頭になって中心の線のそばに下がります。二つの頭のあいだは黒い線で分けます。芯を囲む細い白い輪から、先が広くとがった白い棒を上下左右に出します。左右の棒のほうが長くなっています。",
+  },
+  note: {
+    en: "Measured from its own cell in the 1892 crest book (frame 15), and read as the package's 花蕨 is: the field is black, and the fronds, the bars and the heart's ring are the white between the print's paired lines. The print's single line inside the ring is a white line 2 wide, and the four small triangles it shuts in between that line and the field are ground. The print's lower loop reaches about 10 units farther from the heart than its upper one, and its side bars sit about 5 units below the heart's level; here both loops are the mean of the two, exact reflections, and the bars are on the centre lines. The fronds' feet meet the heart at the mean of the upper and lower loops' angles. The small mark printed in the middle of the heart is left out. The heart is the size of 花蕨's.",
+    ja: "1892年の紋帳にあるこの紋の図（15コマ）から測り、この紋集の花蕨と同じ読み方で描きました。地は黒で、蕨、棒、芯の輪は、図の二本の線のあいだの白です。輪の内側の一本の線は幅2の白い線にし、その線と黒地のあいだに図が囲む四つの小さな三角は地として白く残しました。図では、下の輪が上の輪より約10長く、左右の棒は芯の高さより約5下にあります。ここでは、上下の輪を二つの平均にしてきっちり対称にし、棒は中心の線の上に置きました。蕨の足が芯につく角度も、上下の輪の平均です。芯の中央に刷られた小さな点は描いていません。芯の大きさは花蕨と同じです。",
+  },
+  measured: "Frame 15, in units of the page. The middle of the ring's outer printed line is 148.7 pixels from the centre (3167, 714.5), so a unit is 1.549 pixels; the middle of the inner line is at 86, drawn as a ring 9 wide, a white line from 87 to 85 and the field inside 85. The heart's printed circle has radius 13.9 (drawn as 花蕨's, black to 12.5 and white to 15). Upper loop: outer edge 35.4 to each side at 39 above the centre and 67.8 at the top, inner edge 25.1 to the side, heads 10.8 wide hanging to 53; lower loop: 35.1 to each side at 45 below, 78.2 at the bottom, heads to 62.7. Drawn: outer edge a circle of radius 28.5 about (7, 44) mirrored, inner edge a circle of radius 27 about (2, 42.5) on the other side of the centre line, a head of radius 5.5 about (6.7, 63), a parting 2.4 wide. The fronds' feet are read at 13 and 41 degrees above the level in the upper loop and about 50 and 57 below it in the lower, drawn at 31 and 49. Upright bars: 9.8 wide at the heart, 17.5 to 19 across the shoulders at 27, tips at 33.5 and 35.1 (drawn 10.4, 17.6, 34). Side bars: 5 to 6 wide, shoulders 17.3 to 18.3 across at 32.7, tips at 39.2 and 40.2 (drawn 6.2, 17.4, 39.7). The four cut-backs are read between 14 and 20 and between 33 and 42 degrees from the level, their points at 22 to 30 degrees, 72.8 to 76 from the centre (drawn 16 to 38 degrees, the point at 27 degrees, 74.8 out).",
+  source: { ...SHINSEN_MONCHO, frame: 15, place: { en: "right page, second row, second column from the right: 細ワ花ワらび", ja: "右頁、二段目、右から二列目「細ワ花ワらび」" }, read: "2026-12-22", measured: true },
+  build: hosowaNiHanaWarabiBuild,
 });
