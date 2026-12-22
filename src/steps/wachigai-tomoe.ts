@@ -18,7 +18,7 @@ const shapes: Shape[] = [{"part":"tomoe","kind":"fill","d":"M65 100h18.061a18.74
  * console.log(construction.steps.length); // 44
  * ```
  */
-const construction: Construction = { guides, shapes, steps: stepsOf(guides, shapes) };
+const construction: Construction = { guides, shapes, steps: [{"op":"centres","guides":[0]},{"op":"guide","guide":0},{"op":"centres","guides":[1]},{"op":"guide","guide":1},{"op":"centres","guides":[2]},{"op":"guide","guide":2},{"op":"centres","guides":[3]},{"op":"guide","guide":3},{"op":"centres","guides":[4]},{"op":"guide","guide":4},{"op":"centres","guides":[5]},{"op":"guide","guide":5},{"op":"centres","guides":[6]},{"op":"guide","guide":6},{"op":"centres","guides":[7]},{"op":"guide","guide":7},{"op":"centres","guides":[8]},{"op":"guide","guide":8},{"op":"centres","guides":[9]},{"op":"guide","guide":9},{"op":"centres","guides":[10]},{"op":"guide","guide":10},{"op":"centres","guides":[11]},{"op":"guide","guide":11},{"op":"centres","guides":[12]},{"op":"guide","guide":12},{"op":"guide","guide":13},{"op":"guide","guide":14},{"op":"guide","guide":15},{"op":"guide","guide":16},{"op":"trace","shapes":[0]},{"op":"white","shape":0,"line":0},{"op":"white","shape":0,"line":1},{"op":"white","shape":0,"line":2},{"op":"white","shape":0,"line":3},{"op":"thicken","shapes":[0]},{"op":"turn","shapes":[1],"outlineOnly":true},{"op":"white","shape":1,"line":0},{"op":"white","shape":1,"line":1},{"op":"white","shape":1,"line":2},{"op":"white","shape":1,"line":3},{"op":"draw","part":"tomoe","shapes":[0]},{"op":"draw","part":"tomoe","shapes":[1]},{"op":"fade"}] };
 
 /**
  * How Two interlaced tomoe rings (`wachigai-tomoe`) is constructed, in a line in each language: the text a crest's card shows beside its steps.

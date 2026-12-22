@@ -3,6 +3,7 @@ import { basename } from "node:path";
 
 import type { Plugin } from "esbuild";
 import { defineConfig } from "tsup";
+import { LOCALE_LANGUAGES } from "./src/languages.ts";
 
 // One entry for each crest (src/crests/<id>.ts) and each construction (src/steps/<id>.ts), written by scripts/build-data.ts.
 // Their types are written by scripts/build-extras.ts, one small file each, rather than by a TypeScript build per crest.
@@ -33,7 +34,8 @@ const shared = {
   esbuildPlugins: [imports],
 };
 
-const entries = { index: "src/index.ts", load: "src/load.ts", export: "src/export.ts", manifest: "src/manifest.ts", parts: "src/parts.ts", search: "src/search.ts", similar: "src/similar.ts", animate: "src/animate.ts", names: "src/names.ts", element: "src/element.ts", "element-define": "src/element-define.ts", jsx: "src/jsx.ts" };
+const localeEntries = Object.fromEntries(LOCALE_LANGUAGES.map((lang) => [`i18n/${lang}`, `src/i18n/${lang}.ts`]));
+const entries = { ...localeEntries, index: "src/index.ts", load: "src/load.ts", export: "src/export.ts", manifest: "src/manifest.ts", parts: "src/parts.ts", search: "src/search.ts", similar: "src/similar.ts", animate: "src/animate.ts", names: "src/names.ts", element: "src/element.ts", "element-define": "src/element-define.ts", jsx: "src/jsx.ts" };
 const { manifest, ...codeEntries } = entries;
 const similarityData = Object.fromEntries(readdirSync("src/data")
   .filter((file) => /^similar-[a-z]+\.data\.ts$/.test(file))

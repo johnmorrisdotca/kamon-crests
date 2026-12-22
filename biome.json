@@ -12,7 +12,7 @@
       "!docs/coverage.md",
       "!docs/provenance.md",
       "!docs/sizes.md",
-      "!docs/strings-ja.md"
+      "!!docs/strings"
     ]
   },
   "linter": {

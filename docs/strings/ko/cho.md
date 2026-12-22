@@ -1,0 +1,26 @@
+# Butterfly · 蝶
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | ko | 日本語 | English |
+| --- | --- | --- | --- |
+| family `cho` | 나비 | 蝶 (ちょう) | Butterfly |
+| family `cho` description | 이 계통의 기본 무늬는 ‘호랑나비’입니다. 소재는 곤충입니다. | この系統の基本の紋は「揚羽蝶」です。題材は昆虫です。 | The base crest of this family is “Swallowtail butterfly”. Motifs: Insect. |
+| `agehacho` name | 호랑나비 | 揚羽蝶 (あげはちょう) | Swallowtail butterfly |
+| `bizen-cho` name | 비젠 나비 | 備前蝶 (びぜんちょう) | Bizen butterfly |
+| `fusen-cho` name | 부선(浮線) 나비 | 浮線蝶 (ふせんちょう) | Floating-line butterfly |
+| `kocho` name | 작은 나비 | 小蝶 (こちょう) | Small butterfly |
+| `mamuki-cho` name | 정면을 향한 나비 | 真向き蝶 (まむきちょう) | Front-view butterfly |
+| `maru-ni-agehacho` name | 원 안의 호랑나비 | 丸に揚羽蝶 (まるにあげはちょう) | Swallowtail butterfly in a circle |
+| `mokko-ni-agehacho` name | 모과 테두리 안의 호랑나비 | 木瓜に揚羽蝶 (もっこうにあげはちょう) | Swallowtail in a lobed frame |
+| `musubicho` name | 매듭 나비 | 結び蝶 (むすびちょう) | Knotted butterfly |
+| `ogura-cho` name | 오구라 나비 | 小倉蝶 (おぐらちょう) | Ogura butterfly |
+| `suo-cho` name | 스오 나비 | 周防蝶 (すおうちょう) | Suō butterfly |
+| `tsukihoshi-cho` name | 달과 별 나비 | 月星蝶 (つきほしちょう) | Moon-and-star butterfly |
+| `cho-domoe` name | 나비 도모에 | 蝶巴 (ちょうどもえ) | Butterflies in a tomoe |
+| `mitsu-kurui-cho` name | 어지러이 나는 나비 셋 | 三つ狂い蝶 (みつくるいちょう) | Three frenzied butterflies |
+| `cho-guruma` name | 나비 수레바퀴 | 蝶車 (ちょうぐるま) | Butterfly wheel |
+| `fusen-cho-bishi` name | 부선(浮線) 나비 마름모 | 浮線蝶菱 (ふせんちょうびし) | Floating-line butterfly diamond |
+| `joge-no-musubicho` name | 위아래의 매듭 나비 | 上下の結び蝶 (じょうげのむすびちょう) | Upper and lower knotted butterflies |
+| `mitsu-hana-cho` name | 꽃 나비 셋 | 三つ花蝶 (みつはなちょう) | Three flower butterflies |
+| `yoshida-cho` name | 요시다 나비 | 吉田蝶 (よしだちょう) | Yoshida butterflies |

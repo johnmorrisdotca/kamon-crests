@@ -2685,7 +2685,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 41 guides, 2 shapes, 54 steps.
 
-## Paulownia, five-three-five · 五三桐 (`gosan-no-kiri`)
+## Paulownia, three-five-three · 五三桐 (`gosan-no-kiri`)
 
 Three broad leaves below, the middle one hanging and the two beside it spread; above them three upright spikes, five florets on the middle one and three on each of the others. All three leaves hang from the small circle where they meet. The middle leaf is a rounded heart: its two upper edges are one compass width mirrored, and round its body are five scallops of one width. A side leaf is longer and narrower and made the same way; it is turned out until its midrib falls one for every two it runs, and it passes under the middle leaf. A white midrib runs straight from the small circle to the leaf's tip. On each side of it are four white veins. The first leaves the small circle and the other three leave the midrib lower down, one below the other. Each sweeps out and then down beside the leaf's edge, inside the vein above it, and stops on a circle about the small circle's centre, short of the edge. The upper veins are long and the lowest is short, and none reaches the tip. Each vein is the white between two circles two apart. A spike is a thin upright stalk that rises from behind the leaves, with one floret on its top and pairs of florets below it on short side stems, each clear of its neighbours and of the stalk. A floret is a bud of three discs: a round head and two round shoulders. A side stem is the band between two circles two apart: it leaves the stalk outwards and turns up into the bud. The left half is struck first and the right half is struck in place as its mirror.
 
@@ -2761,7 +2761,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 187 guides, 7 shapes, 221 steps.
 
-## Serrated paulownia, five-three-five · 五三鬼桐 (`gosan-oni-kiri`)
+## Serrated paulownia, three-five-three · 五三鬼桐 (`gosan-oni-kiri`)
 
 The five-seven serrated paulownia's three sharp-toothed leaves, with fewer florets on its jagged spikes: on the middle spike two pairs below the top one, five in all, and on each side spike one pair below the top one, three in all. The side spikes are shorter than the five-seven's.
 
@@ -2773,7 +2773,7 @@ Variant: No cell of its own in the 1892 crest book: frames 38 and 39, where the 
 
 191 guides, 7 shapes, 252 steps.
 
-## Paulownia, seven-five-seven · 五七桐 (`goshichi-no-kiri`)
+## Paulownia, five-seven-five · 五七桐 (`goshichi-no-kiri`)
 
 The same plan as the five-three paulownia with more and smaller florets: seven on the middle spike and five on each of the others. Below the top floret the middle spike has three pairs and each side spike two. The spikes stand a little taller than the five-three paulownia's. The left half is struck first and the right half is struck in place as its mirror.
 
@@ -2817,7 +2817,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 268 guides, 7 shapes, 348 steps.
 
-## Outlined paulownia, five-three-five · 陰五三桐 (`kage-gosan-no-kiri`)
+## Outlined paulownia, three-five-three · 陰五三桐 (`kage-gosan-no-kiri`)
 
 The five-three paulownia drawn in outline: every leaf, every bud and the small circle where the leaves meet is a thin line inside its own edge, the line's inner edge on circles of the same centres one line-width smaller, and the inside left white. A bud is outlined as one shape: where the discs it is made of overlap, their edges inside one another are left out, and where two edges cross, the line's inner edge turns on a small circle round the crossing, its radius one line width. The midribs and the veins, white gaps in the plain crest, are thin lines of the same width, each stopping where the white one stops. The stalks (3 wide) and the short side stems (2 wide) stay solid, as they are already about as thin as the line, and stop at the line of the bud they carry. The side leaves still pass under the middle leaf, their lines stopping just short of its edge. The middle spike, the joint and the whole middle leaf are struck first; then the left side, and the right side struck in place as its mirror.
 
@@ -2955,7 +2955,7 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 89 guides, 9 shapes, 160 steps.
 
-## Serrated paulownia, five-three-five, in a circle · 丸に五三鬼桐 (`maru-ni-gosan-oni-kiri`)
+## Serrated paulownia, three-five-three, in a circle · 丸に五三鬼桐 (`maru-ni-gosan-oni-kiri`)
 
 The five-three serrated paulownia scaled to fill a ring about a tenth of the diameter thick, a narrow even gap inside it.
 
@@ -3087,9 +3087,9 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 51 guides, 12 shapes, 73 steps.
 
-## Five-three-five paulownia on a black disc · 石持ち五三桐 (`kokumochi-gosan-no-kiri`)
+## Three-five-three paulownia on a black disc · 石持ち五三桐 (`kokumochi-gosan-no-kiri`)
 
-The five-three-five paulownia opens in a solid disc. The flower stalks and scalloped leaves are cut out in white, leaving the veins dark.
+The three-five-three paulownia opens in a solid disc. The flower stalks and scalloped leaves are cut out in white, leaving the veins dark.
 
 黒い円から五三桐を白く抜きます。花の茎と丸く刻んだ葉を白くし、葉脈を黒く残します。
 
@@ -3654,7 +3654,7 @@ Measured: The horizontal span is wider than the vertical. Broad leaves meet near
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, left page, third row, fourth column from the right: さゝひし (左頁、三段目、右から四列目「さゝひし」); public domain (保護期間満了); read 2026-11-26.
 
-19 guides, 7 shapes, 37 steps.
+19 guides, 7 shapes, 38 steps.
 
 ## Stylized nine bamboo-grass leaves in a ring · 丸に九枚笹崩し (`maru-ni-kumai-zasa-kuzushi`)
 
@@ -4595,7 +4595,7 @@ Measured: The book's shorter heads leave room for the rounded petals. The three 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, right page, fourth row, second column from the right: 右三ッ丁子ともへ (右頁、四段目、右から二列目「右三ッ丁子ともへ」); public domain (保護期間満了); read 2026-11-27.
 
-22 guides, 6 shapes, 53 steps.
+22 guides, 6 shapes, 56 steps.
 
 ## Ivy · 蔦 (`tsuta`)
 
@@ -6543,7 +6543,7 @@ Measured: The outer circle is about 301 pixels across and the four border flower
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, right page, fourth row, second column from the right: 七宝りんだう (右頁、四段目、右から二列目「七宝りんだう」); public domain (保護期間満了); read 2026-11-26.
 
-72 guides, 14 shapes, 118 steps.
+72 guides, 14 shapes, 123 steps.
 
 ## Pine, bamboo and plum gentian · 松竹梅竜胆 (`shochikubai-rindo`)
 
@@ -6666,7 +6666,7 @@ Measured: Read at the frame's full size, 1.56 pixels to a unit, the centre where
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, right page, second row, second column from the right: 三ッりんだう (右頁、二段目、右から二列目「三ッりんだう」); public domain (保護期間満了); read 2026-12-22.
 
-57 guides, 27 shapes, 167 steps.
+57 guides, 27 shapes, 168 steps.
 
 ## Three bamboo-grass gentians · 三つ笹竜胆 (`mitsu-sasa-rindo`)
 

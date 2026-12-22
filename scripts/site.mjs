@@ -4,6 +4,8 @@ import { cpSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } f
 import { join } from "node:path";
 import process from "node:process";
 
+import { buildSync } from "esbuild";
+
 import { WORDS } from "../demo/words.js";
 import { API_CSS, API_WORDS, apiBody, apiPage } from "./api.mjs";
 import { bookData } from "./book-data.mjs";
@@ -392,6 +394,7 @@ const coveragePage = (list) => {
           <div class="cov-total" data-testid="total">
             <p class="big"><span id="total-text" data-testid="total-text"></span><small id="total-percent"></small></p>
             <span id="total-bar"></span>
+            <p class="blurb" id="book-total" data-have="${list.bookTotal.have}" data-total="${list.bookTotal.total}"></p>
           </div>
           <h3 data-say="cov_chapters"></h3>
           <ul class="cov-list cov-bars" id="bars" data-testid="bars"></ul>
@@ -566,6 +569,8 @@ for (const file of kazokuFiles) {
 }
 // The page imports the ESM build and shows the SVG files; the type declarations are left out.
 cpSync("dist", "site/dist", { recursive: true, filter: (source) => !/\.d\.ts$/.test(source) });
+// The Build page puts its fills after the white lines that cross them with the builder's own code, which is not in the package.
+buildSync({ entryPoints: ["src/white-order.ts"], outfile: "site/white-order.js", bundle: true, format: "esm", target: "es2022", charset: "utf8", logLevel: "error" });
 writeFileSync("site/index.html", page(shortlistArchive(revisionHistory, "site/archive")));
 writeFileSync("site/search.html", searchPage);
 writeFileSync("site/latest-data.js", `export const releases = ${JSON.stringify(latest)};\nexport const japanese = ${JSON.stringify(latestJapanese)};\n`);

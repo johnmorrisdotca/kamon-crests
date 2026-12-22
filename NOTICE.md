@@ -1061,7 +1061,7 @@ The Japanese names, their readings and the houses recorded as bearing each crest
 own words. They are not copied from a crest book or from any database's text, and no share-alike source is used. They come from the
 author's own knowledge of the history, and have not yet been checked against a printed reference by a second person; a house is
 listed only where it is generally recorded as bearing the crest, and the list for a crest is short on purpose. A correction, with
-its source, is welcome as an issue. Every Japanese string is listed beside its English in [docs/strings-ja.md](docs/strings-ja.md),
+its source, is welcome as an issue. Every Japanese string is listed beside its English in [docs/strings/ja/README.md](docs/strings/ja/README.md),
 and has not yet been read by a native reader.
 
 ## Present-day users

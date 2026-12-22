@@ -321,7 +321,7 @@ describe("every place in full", () => {
   });
 
   for (const [id, construction] of turned) {
-    it(`${id} builds each place as the first unit was, clockwise, one after another, in its own position, and is the same crest`, () => {
+    it(`${id} outlines each place as the first unit was, clockwise, one after another, in its own position, then fills it, and is the same crest`, () => {
       const full = fullBuilt(construction);
       // The finished drawing is the same: the same shapes, the same last frame.
       expect(full.shapes).toBe(construction.shapes);
@@ -338,7 +338,7 @@ describe("every place in full", () => {
         const { part, turn, flip } = construction.shapes[i];
         return `${part} ${turn} ${flip === true}`;
       };
-      const expectedRuns: string[] = [];
+      const expectedRuns: { shapes: number[]; traces: number }[] = [];
       let expected = construction.steps.length - construction.steps.filter((step) => step.op === "turn").length;
       const places = new Set<string>();
       for (const step of construction.steps) {
@@ -348,14 +348,15 @@ describe("every place in full", () => {
           const key = shapeKey(i);
           keys.set(key, [...(keys.get(key) ?? []), i]);
         }
-        for (const [key, shapes] of keys) {
-          expectedRuns.push(key);
+        const clockwise = ([i]: number[]): number => (((construction.shapes[i].turn ?? 0) % 360) + 360) % 360;
+        for (const [key, shapes] of [...keys].sort(([, a], [, b]) => clockwise(a) - clockwise(b))) {
           const again = places.has(key);
           places.add(key);
           const part = construction.shapes[shapes[0]].part;
           const own = construction.guides.flatMap((guide, i) => (guide.unit === 0 && guide.part === part && !(/^M100 ([\d.]+)a([\d.]+) /.test(guide.d) && Math.abs(Number(/^M100 ([\d.]+)a/.exec(guide.d)![1]) + radius(guide.d) - 100) < 0.01) ? [i] : []));
           const unit = construction.steps.filter((one) => (one.op === "centres" && one.guides.some((k) => own.includes(k))) || ((one.op === "guide" || one.op === "mark") && own.includes(one.guide))).length;
           const groups = shapes.filter((i, k) => k === 0 || construction.shapes[shapes[k - 1]].group !== construction.shapes[i].group).length;
+          expectedRuns.push({ shapes, traces: step.outlineOnly === true ? 1 : groups });
           expected += (again ? 0 : unit) + (step.outlineOnly === true ? 2 : 2 * groups + 1);
         }
       }
@@ -374,36 +375,44 @@ describe("every place in full", () => {
         if (step.place !== undefined) expect(there.has(where(full.guides[step.guide])), `guide ${step.guide}`).toBe(false);
         there.add(where(full.guides[step.guide]));
       }
-      // Every place has the unit's own guide steps, in the same order and kinds, then trace, thicken and draw; the places go clockwise and each is done before the next.
-      const placeNumber = (step: (typeof full.steps)[number]): string => (step.place ?? []).join("/");
-      const runs: (typeof full.steps)[] = [];
-      full.steps.forEach((step, n) => {
-        if (step.place === undefined) return;
-        const active = runs.at(-1);
-        // Two parts can share a place number. After its fills, the next setup or trace starts a new part's run.
-        const startsRun = active?.at(-1)?.op === "draw" && step.op !== "draw";
-        if (active !== undefined && !startsRun && full.steps[n - 1]?.place !== undefined && placeNumber(active[0]) === placeNumber(step)) active.push(step);
-        else runs.push([step]);
-      });
-      expect(runs.length).toBe(expectedRuns.length);
-      const observedRuns: string[] = [];
-      for (const mine of runs) {
-        const keys = new Set(mine.flatMap((step) => ("shapes" in step ? step.shapes.map(shapeKey) : [])));
-        expect([...keys], `shape identity at place ${placeNumber(mine[0])}`).toHaveLength(1);
-        observedRuns.push(...keys);
+      for (const step of placed) if ("shapes" in step) expect(new Set(step.shapes.map(shapeKey)).size, `shapes of place ${step.place!.join("/")}`).toBe(1);
+      // Every place has the unit's own guide steps, then its traces, its white lines and one thickening; the places go clockwise and each is outlined before the next. Only a fill of an earlier place can come in between.
+      const outlines: (typeof placed)[] = [[]];
+      for (const step of placed) {
+        if (step.op === "draw") continue;
+        outlines.at(-1)!.push(step);
+        if (step.op === "thicken") outlines.push([]);
+      }
+      expect(outlines.pop()).toEqual([]);
+      expect(outlines.length).toBe(expectedRuns.length);
+      outlines.forEach((mine, k) => {
+        const { shapes, traces } = expectedRuns[k];
+        expect(new Set(mine.map((step) => step.place!.join("/"))).size).toBe(1);
         const kinds = mine.map((step) => step.op);
-        expect(kinds.indexOf("trace")).toBeGreaterThan(kinds.lastIndexOf("guide"));
-        expect(kinds.filter((op) => op === "thicken")).toHaveLength(1);
-        expect(kinds.filter((op) => op === "trace").length).toBe(kinds.filter((op) => op === "draw").length);
-        expect(kinds.slice(0, kinds.indexOf("trace")).every((op) => op === "centres" || op === "guide" || op === "mark")).toBe(true);
+        expect(kinds.join(" ")).toMatch(/^((centres|guide|mark) )*(trace )+(white )*thicken$/);
+        expect(mine.flatMap((step) => (step.op === "trace" ? step.shapes : []))).toEqual(shapes);
+        expect(mine.at(-1)).toMatchObject({ op: "thicken", shapes });
+        expect(kinds.filter((op) => op === "trace")).toHaveLength(traces);
+        for (const step of mine) if (step.op === "white") expect(shapes).toContain(step.shape);
+        const from = full.steps.indexOf(mine[0]);
+        const to = full.steps.indexOf(mine.at(-1)!);
+        const between = full.steps.slice(from, to + 1).filter((step) => !mine.includes(step));
+        expect(between.every((step) => step.op === "draw" && !step.shapes.some((i) => shapes.includes(i)))).toBe(true);
+        // Its fills come after its outline, as many as its traces and in the same order.
+        const drawn = full.steps.flatMap((step, i) => (step.op === "draw" && step.shapes.some((one) => shapes.includes(one)) ? [{ i, step }] : []));
+        expect(drawn).toHaveLength(traces);
+        expect(drawn.flatMap(({ step }) => step.shapes)).toEqual(shapes);
+        for (const { i, step } of drawn) {
+          expect(i).toBeGreaterThan(to);
+          expect(step.place).toEqual(mine[0].place);
+        }
         // Built in its own position: the circles are struck at their own centres, drawn from their own tops.
         for (const step of mine) {
           if (step.op !== "guide" || full.guides[step.guide].type !== "circle") continue;
           const [x, y] = full.guides[step.guide].at!;
           expect(full.guides[step.guide].d.startsWith(`M${x} ${Math.round((y - radius(full.guides[step.guide].d)) * 1000) / 1000}a`)).toBe(true);
         }
-      }
-      expect(observedRuns.sort()).toEqual(expectedRuns.sort());
+      });
       // Counting from 1 at the unit, a part's places are numbered one after another.
       const numbers = placed.map((step) => step.place!).filter((place, k, all) => k === 0 || place.join() !== all[k - 1].join());
       for (const [n, total] of numbers) {

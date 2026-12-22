@@ -8,6 +8,7 @@ import { crestSteps } from "./dist/load.js";
 import { MANIFEST } from "./dist/manifest.js";
 import { ARRANGEMENTS, FRAMES, MOTIFS, TURNS, countName } from "./dist/parts.js";
 import { fullBuilt, staticSvg, stepsOf } from "./dist/animate.js";
+import { orderFills } from "./white-order.js";
 import { mountColours } from "./colours.js";
 import { mountFold } from "./fold.js";
 import { ComposedHost } from "./composed.js";
@@ -38,7 +39,7 @@ const KINDS = ["plant", "animal", "object", "shape", "sky"];
 const MOTIF_LIST = MOTIFS.filter((one) => UNITS.has(one.id));
 const ARRANGEMENT_LIST = ARRANGEMENTS.filter((one) => one.id in ARRANGEMENT_COUNTS);
 const TABS = ["frame", "motif", "count", "arrangement", "turn"];
-const TOOLS = { fullBuilt, stepsOf };
+const TOOLS = { fullBuilt, orderFills, stepsOf };
 
 const asked = new URLSearchParams(location.search);
 const pick = (value, allowed, fallback) => (allowed.includes(value) ? value : fallback);

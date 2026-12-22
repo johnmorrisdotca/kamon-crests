@@ -2,7 +2,7 @@
 import { crestConstruction, crestSteps } from "./load.js";
 import { manifest } from "./manifest.js";
 import { edgesOf, pointAt, TAU } from "./path-geometry";
-import { staticSvg, stepsOf, VIEW_BOX } from "./render";
+import { firstRepeat, staticSvg, VIEW_BOX } from "./render";
 import type { Shape } from "./render";
 import { escapeText } from "./svg";
 import { VERSION } from "./version";
@@ -153,7 +153,7 @@ export async function exportCrestSvg(id: string, options: CrestExportOptions = {
   const { drawing, part, firstUnit, ring, reversed, discRadius, discColor, fill = true, crop, language, millimeters } = options;
   const [construction, description] = drawing === undefined
     ? await Promise.all([crestSteps(record.id), crestConstruction(record.id)])
-    : [{ guides: [], shapes: [...drawing.shapes], steps: firstUnit ? stepsOf([], drawing.shapes) : [] }, drawing.description];
+    : [{ guides: [], shapes: [...drawing.shapes], steps: [] }, drawing.description];
   if (construction === null || description === null) throw new Error("The crest's construction is missing");
   const revision = inRange(drawing?.revision ?? record.revision, 1, record.revision, "revision");
   if (!Number.isInteger(revision)) throw new RangeError("revision must be an integer");
@@ -167,10 +167,8 @@ export async function exportCrestSvg(id: string, options: CrestExportOptions = {
   if (part !== undefined) {
     shapes = shapes.filter((shape) => shape.part === part);
     if (firstUnit) {
-      const { isolated } = await import("./animate.js");
-      const view = isolated(construction, part, "count");
-      const selected = new Set(view.steps.slice(0, (view.rest ?? -1) + 1).flatMap((step) => step.op === "draw" || step.op === "turn" ? step.shapes : []));
-      if (selected.size > 0) shapes = construction.shapes.filter((_, index) => selected.has(index));
+      const unit = firstRepeat(construction.shapes, part);
+      if (unit.length > 0) shapes = unit.map((index) => construction.shapes[index]);
     }
   } else if (ring === false && removable) shapes = shapes.filter((shape) => shape.part !== "frame");
   if (shapes.length === 0) throw new RangeError("The selected part has no artwork");

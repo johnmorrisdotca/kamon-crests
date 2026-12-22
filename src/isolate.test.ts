@@ -2,7 +2,7 @@
 import { describe, expect, it } from "vitest";
 
 import { ALL } from "../scripts/crests/index";
-import { offGuides, tagsOf } from "../scripts/test-helpers";
+import { offGuides, repeatOf, tagsOf } from "../scripts/test-helpers";
 import { isolated } from "./animate";
 import { CREST_IDS } from "./data/ids.data";
 import { STEP_LOADERS } from "./data/loaders.data";
@@ -69,6 +69,23 @@ describe("every crest's parts", () => {
         const inks = new Set(shown.steps.flatMap((step) => (step.op === "trace" || step.op === "draw" || step.op === "turn" ? step.shapes : [])));
         const inked = { ...shown, shapes: shown.shapes.map((shape, i) => (inks.has(i) && !(vectorisedIds.has(id) && /c/i.test(shape.d)) ? shape : { ...shape, d: "" })) };
         expect(offGuides(inked), `${part.kind} ${part.id}`).toEqual({ arcs: 0, edges: 0, ends: 0, curves: 0 });
+      }
+    });
+
+    it(`${id} rests the count of each part on one of the motif, solid, with nothing of its other places on the page`, () => {
+      if (construction.redrawing === true) return;
+      for (const part of new Set(construction.shapes.map((shape) => shape.part))) {
+        const shown = isolated(construction, part, "count");
+        const unit = repeatOf(construction, part);
+        const solid = tagsOf(stepSvg(shown, shown.rest!, { widthsKey: false })).filter((tag) => tag.name === "path" && tag.attributes.fill !== "none" && tag.attributes.opacity !== ".12");
+        const filled = shown.steps.slice(0, shown.rest! + 1).flatMap((step) => (step.op === "draw" || (step.op === "turn" && step.outlineOnly !== true) ? step.shapes : []));
+        expect([...filled].sort((a, b) => a - b), part).toEqual(unit);
+        expect(solid.length, part).toBe(unit.filter((i) => construction.shapes[i].kind === "fill").length);
+        const begun = shown.steps.slice(0, shown.rest! + 1).flatMap((step) => ("shapes" in step ? step.shapes : []));
+        for (const i of begun) expect(construction.shapes[i].turn ?? 0, part).toBe(0);
+        // Every shape of the part is still filled once by the end.
+        const all = shown.steps.flatMap((step) => (step.op === "draw" || (step.op === "turn" && step.outlineOnly !== true) ? step.shapes : []));
+        expect(all.sort((a, b) => a - b), part).toEqual(construction.shapes.flatMap((shape, i) => (shape.part === part ? [i] : [])));
       }
     });
 

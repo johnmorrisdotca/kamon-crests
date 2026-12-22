@@ -339,7 +339,7 @@ export const placings = (arrangement, count, room, reach, framed) => {
  *
  * @param options - `unit`: the construction of a crest with no frame; `frame`: "none", "ring-thin" or "ring-medium"; `arrangement` and `count`
  *   (see `ARRANGEMENT_COUNTS`); `mirror`: the unit mirrored left to right.
- * @param tools - `fullBuilt` and `stepsOf`, from the package's `/animate`.
+ * @param tools - `fullBuilt` and `stepsOf`, from the package's `/animate`, and `orderFills`, from `src/white-order.ts`.
  * @returns A construction: guides, shapes and the steps that draw them, as any crest has.
  */
 export const compose = ({ unit, frame = "none", arrangement = "single", count = 1, mirror = false }, tools) => {
@@ -411,7 +411,7 @@ export const compose = ({ unit, frame = "none", arrangement = "single", count = 
   }
   const laid = layOut(guides);
 
-  return { guides: laid, shapes, steps: tools.stepsOf(laid, shapes) };
+  return { guides: laid, shapes, steps: tools.orderFills(shapes, tools.stepsOf(laid, shapes)) };
 };
 
 /** Whether two sets of shapes are the same drawing: the same shapes, each with the same moves, lines and arcs, every point within `within`. */

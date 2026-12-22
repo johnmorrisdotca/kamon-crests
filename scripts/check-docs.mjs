@@ -14,6 +14,8 @@ import process from "node:process";
 
 import ts from "typescript";
 
+import { LOCALE_LANGUAGES } from "../src/languages.ts";
+
 const ROOT = join(import.meta.dirname, "..");
 const PACKAGE = "@johnmorrisdotca/kamon-crests";
 const DIST = join(ROOT, "dist");
@@ -31,6 +33,7 @@ const entries = [
   ["@johnmorrisdotca/kamon-crests/names", "names.d.ts"],
   ["@johnmorrisdotca/kamon-crests/element", "element.d.ts"],
   ["@johnmorrisdotca/kamon-crests/element/define", "element-define.d.ts"],
+  ...LOCALE_LANGUAGES.map((lang) => [`${PACKAGE}/i18n/${lang}`, `i18n/${lang}.d.ts`]),
   ...crests.map((file) => [`@johnmorrisdotca/kamon-crests/crests/${file.slice(0, -5)}`, `crests/${file}`]),
   ...steps.map((file) => [`@johnmorrisdotca/kamon-crests/steps/${file.slice(0, -5)}`, `steps/${file}`]),
 ];
