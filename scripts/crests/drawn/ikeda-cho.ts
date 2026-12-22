@@ -21,9 +21,9 @@ const both = (half: readonly Mark[]): Region => shape([
 const about = (r: number, turn: number, corner?: 1): Mark => [r * Math.sin(turn * DEG), r * Math.cos(turn * DEG), corner];
 
 const opening = { c: [0, 0] as V, r: 350 * k };
-const tip = about(350, 59.4, 1);
+const tip = about(350, 63, 1);
 const outer = smoothRun(place([
-  tip, [314, 240], [364, 318, 1], [348, 378], [358, 440, 1], [320, 498], [313, 562, 1],
+  tip, [324, 236], [364, 318, 1], [348, 378], [358, 440, 1], [320, 498], [313, 562, 1],
 ]), false);
 const foot: V = [0, -opening.r];
 const forewing: Region = [
@@ -44,16 +44,17 @@ const abdomen = both([[0, 480, 1], [38, 480, 1], [42, 540], [0, 650, 1]]);
 const thorax = both([[0, 388, 1], [40, 388, 1], [38, 440], [0, 520, 1]]);
 const head = both([[0, 298], [30, 304], [35, 340], [42, 388, 1], [0, 394]]);
 const eye = p(58, 346);
-const feeler = shape([
-  about(341, 8, 1), about(337, 25), about(332, 42), about(318, 50), about(294, 51.5), about(286, 48), about(298, 45.5), about(306, 40), about(312, 26), about(324, 8, 1),
-]);
+const feeler = carve([
+  ...stripRun(place([about(332, 8, 1), about(331, 24), about(328, 36), about(323, 43.5), about(316.6, 47), about(301, 48.2), about(285.4, 47), about(279, 44), about(285, 41, 1)]), 2.6),
+  disc(p(about(285, 41)[0], about(285, 41)[1]), 1.7),
+], []);
 
 const flipped = (loops: Region[]): Region[] => loops.map((loop) => loop.map(mirrored));
 const flip = (part: Part): Part => ({ ink: flipped(part.ink), edge: part.edge?.map(mirrored) });
 const wings: Part[] = [
   { ink: hindInk, edge: hindwing },
   { ink: foreInk, edge: forewing },
-  { ink: [feeler], edge: feeler },
+  { ink: feeler, edge: feeler[0] },
   { ink: [disc(eye, 3.2), disc(eye, 1.7)], edge: disc(eye, 3.2) },
 ];
 const inks = stacked([
