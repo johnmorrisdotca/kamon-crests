@@ -200,7 +200,7 @@ const tile = (one: Entry) => {
     make("small", { textContent: `${one.reading} · ${one.romaji}` }),
     make("small", { className: "tier", textContent: one.extra ? say("cov_not_listed") : say("cov_tier_n", { n: one.tier }) }),
   ];
-  let pic;
+  let pic: HTMLElement;
   if (drawn) {
     pic = Object.assign(document.createElement("kamon-crest"), {});
     pic.setAttribute("crest", String(one.have));
