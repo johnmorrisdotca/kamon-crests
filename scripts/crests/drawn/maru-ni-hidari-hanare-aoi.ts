@@ -1,8 +1,7 @@
 import type { Builder } from "../../construct/builder.ts";
-import { WEIGHT } from "../../construct/builder.ts";
+import { RING_GAP, WEIGHT } from "../../construct/builder.ts";
 import { bowedArc, carve, disc, onPage, seg, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Placing, V } from "../../construct/compass.ts";
-import { C0, R } from "../../construct/geo.ts";
 import { bookLeaf, fillBookLeaf } from "./aoi-book-leaf.ts";
 import type { BookLeaf } from "./aoi-book-leaf.ts";
 
@@ -23,9 +22,8 @@ const LEAVES: Placing[] = [
 
 export function maruNiHidariHanareAoiBuild(c: Builder): void {
   c.precision(4);
-  c.guideCircle(C0, R);
   const hair = WEIGHT.hair;
-  c.ring("ring-medium", R, 11);
+  c.zoom((c.ring("ring-medium") - RING_GAP) / Math.hypot(45, 67));
 
   const leaf = bookLeaf(LEAF, hair);
   const lobes = LEAVES.flatMap((placing) => leaf.lobes.map(({ c: centre, r }) => {
