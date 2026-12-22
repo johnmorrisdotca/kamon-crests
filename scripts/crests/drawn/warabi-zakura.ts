@@ -29,9 +29,12 @@ const CURL_EYE = 3.2;
 const CURL_END = 135 * DEG;
 /** The band's outer edge leaves the heart this far from the line between petals. */
 const FOOT = 0.9;
-/** The band's outer edge bows away from the line between petals and comes back to it this far out, where it turns up into the head. */
-const WAIST = { out: 57, gap: LINE / 2, r: 85 };
-/** The outer edge meets the head this many degrees round the head's circle. */
+/**
+ * The band's outer edge bows away from the line between petals along a circle of this radius, then turns up into the head along
+ * one circle that touches the bow, comes this near the line between petals and touches the head's round.
+ */
+const WAIST = { gap: LINE / 2, r: 85 };
+/** That circle meets the head this many degrees round the head's circle. */
 const SHOULDER = 184 * DEG;
 /** The band's inner edge from the heart up, and where on the head's inner round the arc that joins the two begins. */
 const SPINE: Circle = { c: [-70.9, 9.6], r: 66.7 };
@@ -43,13 +46,13 @@ const STAMEN = { to: 42, w: 2.6 };
 const petal = (): Region => {
   const footOut = onCircle(O, HEART, EDGE - Math.asin(FOOT / HEART));
   const footIn = nearest(circleCircle(O, HEART, SPINE.c, SPINE.r), [0, HEART]);
-  const waist = beside(WAIST.out, WAIST.gap);
-  const bow: Circle = { c: nearest(circleCircle(footOut, WAIST.r, waist, WAIST.r), beside(35, -WAIST.r)), r: WAIST.r };
   const shoulder = onCircle(HEAD.c, HEAD.r, SHOULDER);
   const inward = vunit(vsub(HEAD.c, shoulder));
-  const gap = vsub(shoulder, waist);
-  const reach = -(gap[0] * gap[0] + gap[1] * gap[1]) / (2 * (inward[0] * gap[0] + inward[1] * gap[1]));
+  const across = (p: V): number => p[0] * ACROSS[0] + p[1] * ACROSS[1];
+  const reach = (across(shoulder) - WAIST.gap) / (1 - across(inward));
   const rise: Circle = { c: vadd(shoulder, vmul(inward, reach)), r: reach };
+  const bow: Circle = { c: nearest(circleCircle(footOut, WAIST.r, rise.c, WAIST.r + rise.r), beside(35, -WAIST.r)), r: WAIST.r };
+  const waist = touch(bow, rise);
   const crown: V = [0, HEAD.c[1] + Math.sqrt(HEAD.r * HEAD.r - HEAD.c[0] * HEAD.c[0])];
   const outer: Piece[] = [arcTo(bow, footOut, waist, true), arcTo(rise, waist, shoulder, false), arcTo(HEAD, shoulder, crown, false)];
 

@@ -1438,8 +1438,6 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 
 止まり鷹 (`tomari-taka`) was measured from [frame 21 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/21) (right page, third row, fourth column from the right, とまりたか), read on 2026-12-09. 1892年の紋帳21コマ（右頁、三段目、右から四列目「とまりたか」）を2026年12月9日に読み、寸法を測りました。
 
-柊巴 (`hiiragi-tomoe`) was measured from [frame 44 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/44) (right page, first row, second column from the right, 柊ともゑ), read on 2026-12-22. 1892年の紋帳44コマ（右頁、一段目、右から二列目「柊ともゑ」）を2026年12月22日に読み、寸法を測りました。
-
 丸に違い柊 (`maru-ni-chigai-hiiragi`) was measured from [frame 44 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/44) (right page, third row, second column from the right, 丸にちがひ柊), read on 2026-11-30. 1892年の紋帳44コマ（右頁、三段目、右から二列目「丸にちがひ柊」）を2026年11月30日に読み、寸法を測りました。
 
 糸輪に三つ紅葉 (`itowa-ni-mitsu-momiji`) was measured from [frame 44 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/44) (left page, second row, fourth column from the right, 糸に三ッもみぢ), read on 2026-12-22. 1892年の紋帳44コマ（左頁、二段目、右から四列目「糸に三ッもみぢ」）を2026年12月22日に読み、寸法を測りました。

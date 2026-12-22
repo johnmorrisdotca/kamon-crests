@@ -2,12 +2,10 @@
 // from the right). The leaf stands in its own frame: the centre at (0, 0), x to the right, y up, the layout circle at 100.
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
-import { DEG, angleOf, arcTo, carveWhere, circleCircle, disc, inside, mirrored, nearest, pieceEnd, pieceStart, rotated, seg, shortArc, toPath, vdist } from "../../construct/compass.ts";
+import { DEG, angleOf, arcTo, bandEdge, carveWhere, circleCircle, disc, inside, mirrored, nearest, pieceEnd, pieceStart, rotated, seg, shortArc, toPath, vdist } from "../../construct/compass.ts";
 import type { Circle, Piece, Placing, V } from "../../construct/compass.ts";
+import { PAPER } from "../library/part.ts";
 import { longLast } from "./leafy.ts";
-
-/** The white lines: the midrib and the white about the leaf on top, and a vein. */
-const [LINE, FORK] = [2, 1.5];
 
 const within = (circ: Circle, p: V, grow = 0): boolean => vdist(circ.c, p) < circ.r + grow;
 /** The endless line through two points, as a piece long enough to cross the whole crest. */
@@ -93,17 +91,17 @@ const away = (piece: Piece, p: V): number => {
 /**
  * The whole crossed leaf as the leaf beneath it sees it, its frame `turn` degrees counter-clockwise from that leaf's: its two
  * halves and its stalk, and a white line about them, bounded by circles and lines offset from its edge and by small circles about
- * the points where its pieces meet.
+ * the points where its pieces meet. `line` is the white line's width in the leaf's frame.
  */
-const overLeaf = (turn: number): Over => {
+const overLeaf = (turn: number, line: number): Over => {
   const edge = crossEdge();
   const whole = [...edge, seg(pieceEnd(edge[edge.length - 1]), pieceStart(edge[0]))];
   const { half: h, top, foot } = CROSS_STEM;
   const stalk = [seg([-h, top], [h, top]), seg([h, top], [h, foot]), seg([h, foot], [-h, foot]), seg([-h, foot], [-h, top])];
   const rim = [...edge, ...edge.map(mirrored), ...stalk];
-  const offsets = rim.flatMap((piece): Piece[] => (piece.t === "A" ? [...disc(piece.c, piece.r + LINE), ...disc(piece.c, piece.r - LINE)] : [beside([piece.a, piece.b], LINE), beside([piece.a, piece.b], -LINE)]));
+  const offsets = rim.flatMap((piece): Piece[] => (piece.t === "A" ? [...disc(piece.c, piece.r + line), ...disc(piece.c, piece.r - line)] : [beside([piece.a, piece.b], line), beside([piece.a, piece.b], -line)]));
   const ends = new Map(rim.flatMap((piece) => [pieceStart(piece), pieceEnd(piece)]).map((p): [string, V] => [p.map((v) => v.toFixed(6)).join(), p]));
-  const points = [...ends.values()].flatMap((p) => disc(p, LINE));
+  const points = [...ends.values()].flatMap((p) => disc(p, line));
   const a = turn * DEG;
   const into = (p: V): V => [p[0] * Math.cos(a) - p[1] * Math.sin(a), p[0] * Math.sin(a) + p[1] * Math.cos(a)];
 
@@ -113,22 +111,31 @@ const overLeaf = (turn: number): Over => {
       const q = into(p);
       const on = inside(whole, [Math.abs(q[0]), q[1]]) || (Math.abs(q[0]) < h && q[1] < top && q[1] > foot);
 
-      return on || rim.some((piece) => away(piece, q) < LINE);
+      return on || rim.some((piece) => away(piece, q) < line);
     },
   };
 };
 
-/** The crossed leaf's right half and its stalk in its own frame, kept inside the circle `room`, and out of what a leaf `over` it covers. */
-const crossLeaf = (room: Circle, over?: Over): { half: Piece[][]; stem: Piece[][] } => {
+/**
+ * The crossed leaf's right half and its stalk in its own frame, kept inside the circle `room`, and out of what a leaf `over` it
+ * covers. The midrib and the veins are white lines `line` wide, each cut once on its centreline; the midrib is ruled with the
+ * half that is `first`, and the other half only leaves its edge out.
+ */
+const crossLeaf = (room: Circle, line: number, first: boolean, over?: Over): { half: Piece[][]; stem: Piece[][] } => {
   const walls = [...disc(room.c, room.r), ...(over?.outlines ?? [])];
   const open = (p: V): boolean => within(room, p) && (over === undefined || !over.covered(p));
   const reach = (s: [V, V], p: V): number => ((s[1][0] - s[0][0]) * (p[0] - s[0][0]) + (s[1][1] - s[0][1]) * (p[1] - s[0][1])) / vdist(s[0], s[1]);
-  const veined = (p: V): boolean => CROSS_VEINS.some((s) => Math.abs(leftOf(s, p)) < FORK / 2 && reach(s, p) > 0 && vdist(s[0], p) < vdist(s[0], s[1]));
+  const veined = (p: V): boolean => CROSS_VEINS.some((s) => Math.abs(leftOf(s, p)) < line / 2 && reach(s, p) > 0 && vdist(s[0], p) < vdist(s[0], s[1]));
   const edge = crossEdge();
   const whole = [...edge, seg(pieceEnd(edge[edge.length - 1]), pieceStart(edge[0]))];
   const half = carveWhere(
-    [...edge, ruled([LINE / 2, 0], [LINE / 2, 10]), ...CROSS_VEINS.flatMap((s) => [beside(s, FORK / 2), beside(s, -FORK / 2), ...disc(s[0], vdist(s[0], s[1]))]), ...walls],
-    (p) => open(p) && p[0] > LINE / 2 && inside(whole, p) && !veined(p),
+    [
+      ...edge,
+      bandEdge(ruled([line / 2, 0], [line / 2, 10]), ruled([0, 0], [0, 10]), first ? line : 0, 1),
+      ...CROSS_VEINS.flatMap((s) => [bandEdge(beside(s, line / 2), ruled(s[0], s[1]), line, -1), bandEdge(beside(s, -line / 2), ruled(s[0], s[1]), line, 1), ...disc(s[0], vdist(s[0], s[1]))]),
+      ...walls,
+    ],
+    (p) => open(p) && p[0] > line / 2 && inside(whole, p) && !veined(p),
   );
   const { half: h, top, foot } = CROSS_STEM;
   const stem = carveWhere(
@@ -142,7 +149,8 @@ const crossLeaf = (room: Circle, over?: Over): { half: Piece[][]; stem: Piece[][
 /**
  * Two holly leaves crossed, 違い柊, in the room inside a ring: each turned 49 degrees from upright, the one whose tip is on the
  * right over the other, with a white line about it, their stalks running on to the room's edge. The leaf on top is built first,
- * its left half, its stalk, then its right half; then the leaf beneath where it stands.
+ * its left half, its stalk, then its right half; then the leaf beneath where it stands. Every white line (the midribs, the veins
+ * and the white about the leaf on top) is the package's paper line, one width on the page; it is not a measurement of the cell.
  */
 export const chigaiHiiragiBuild = (c: Builder, part: string, room: number): void => {
   const k = (room / 100) * CROSS.k;
@@ -152,11 +160,12 @@ export const chigaiHiiragiBuild = (c: Builder, part: string, room: number): void
   const centre: V = [(at[1] * Math.sin(a)) / k, (-at[1] * Math.cos(a)) / k];
   const wall = (side: 1 | -1): Circle => ({ c: [side * centre[0], centre[1]], r: room / k });
   // The leaf beneath is the mirror of the one on top, so the top leaf's frame is turned twice the angle from its own, mirrored.
-  const over = overLeaf(2 * CROSS.turn);
+  const line = PAPER / k;
+  const over = overLeaf(2 * CROSS.turn, line);
   const flipped: Over = { outlines: over.outlines.map(mirrored), covered: (p) => over.covered([-p[0], p[1]]) };
   const leaves: { outer: ReturnType<typeof crossLeaf>; inner: ReturnType<typeof crossLeaf>; placing: Placing }[] = [
-    { outer: crossLeaf(wall(1)), inner: crossLeaf(wall(-1)), placing: { k, at, turn: CROSS.turn } },
-    { outer: crossLeaf(wall(1), flipped), inner: crossLeaf(wall(-1), over), placing: { k, at, turn: -CROSS.turn, mirror: true } },
+    { outer: crossLeaf(wall(1), line, false), inner: crossLeaf(wall(-1), line, true), placing: { k, at, turn: CROSS.turn } },
+    { outer: crossLeaf(wall(1), line, false, flipped), inner: crossLeaf(wall(-1), line, true, over), placing: { k, at, turn: -CROSS.turn, mirror: true } },
   ];
   const flip = (loops: Piece[][]): Piece[][] => loops.map((loop) => loop.map(mirrored));
 
