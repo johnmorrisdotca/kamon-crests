@@ -185,4 +185,5 @@ export const NUMBERS: Record<string, number> = {
   "maru-ni-daki-nami": 182,
   "ama-gumo": 183,
   "itakura-tomoe": 185,
+  "uesugi-zasa": 186,
 };

@@ -11,6 +11,7 @@ import { kashiwaBuild as kashiwa3, momijiBuild, omodakaBuild as omodaka3 } from 
 import { myogaBuild } from "./drawn/myoga.ts";
 import { matsuBuild } from "./drawn/matsu.ts";
 import { kumaiZasaBuild } from "./drawn/sasa.ts";
+import { uesugiZasaBuild } from "./drawn/uesugi.ts";
 import { tsutaBuild } from "./drawn/tsuta.ts";
 import { RING_GAP } from "../construct/builder.ts";
 import { defineCrest, fam } from "./util.ts";
@@ -292,6 +293,29 @@ export const kumaiZasa = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "left page, fourth row, first column: 丸に九枚笹 (measured, and drawn with compass and ruler, without its ring)", ja: "左頁、四段目の一列目「丸に九枚笹」（寸法を測り、輪をのぞいて、コンパスと定規で描いたもの）" }, read: READ, measured: true },
   build(c) {
     kumaiZasaBuild(c, "bamboo-grass", R);
+  },
+});
+
+export const uesugiZasa = defineCrest({
+  id: "uesugi-zasa",
+  measured: "The 上杉さゝ of the 1892 crest book (frame 38, right page, row 3, the second cell from the right), measured as numbers only, in hundredths of the radius of its outer ring, by eye off an enlarged crop, so good to a few parts. An outer ring about 3 thick, and inside it two thin lines close together, 82 and 86 out. The two birds fill a round of about 54 about the centre, with an almond of white between them above the beaks (up to 52, about 18 either side of the axis) and a pointed heart of white below (down to 55, about 20 either side). A head is about 30 long and 30 deep, its middle 21 from the axis, with a short beak whose tip meets the other bird's on the axis just under the centre and a dark eye forward of its middle. Round the back of the head is a collar of two or three rows of small round scales, 15 to 28 from the head's middle. Outside the collar the feathers fan to the edge of the round, above and below. A tail of about five strokes stands out sideways from the round, 64 to 82 out, from 25 up to 17 down. Behind the birds are bamboo-grass leaves: a broad one on the axis at the top, with a midrib, from the inner ring down between the birds; one to each upper side, its tip 79 out and about 62 degrees round from the top; one to each lower side, its tip about 122 degrees round; one along each side behind the tail; and at the foot two narrow leaves a side that meet in a point on the axis 79 down. Ours: the round is 55, the head a circle of 15 with its middle 21 from the axis, the collar one row of scales 17 to 22 from the head's middle, the feathers from 24 out to the round, a twenty-fourth of a turn each, and the tail four feathers out to 79. The eye is a white ring round a dot, as the bird is solid. The book's feathers meet over the top leaf and under the heart; ours stop at the white between the birds. The leaf along each side behind the tail is left out, and the foot has one narrow leaf a side and one leaf on the axis where the book has two a side. The outer ring is the package's thin ring, heavier than the book's line, and the two thin lines are one thread ring. Nothing is taken from Wikimedia Commons or from any modern book. The reading: the book's label gives 上杉 in kanji and さゝ in kana; 上杉 has the one reading うえすぎ (広辞苑, 「上杉」).",
+  name: { en: "Uesugi bamboo grass and sparrows", ja: "上杉笹" },
+  reading: "うえすぎざさ",
+  romaji: "uesugi-zasa",
+  frame: "ring-thin",
+  motifs: [
+    { motif: "bamboo-grass", count: 8, arrangement: "radial" },
+    { motif: "sparrow", count: 2, arrangement: "facing" },
+  ],
+  families: [fam("Uesugi", "上杉", "うえすぎ")],
+  aliases: ["uesugi", "take ni suzume", "bamboo and sparrows", "竹に雀", "たけにすずめ", "上杉"],
+  construction: {
+    en: "Two sparrows beak to beak inside two rings, with bamboo-grass leaves behind them. The outer ring is thin and the inner one a thread, both about the centre. The two birds fill a round about the centre. The white between them is an almond above the beaks and a heart below, each the lens between a circle and its mirror. A head is a circle. Its beak is ruled from a tip on the axis through two points on the head, so the two tips touch. The eye is a white ring round a dot. Everything else of the bird is set out about the head's centre: a white line round the head, a collar of scales, another white line, and feathers out to the edge of the round. The white lines between scales and between feathers are ruled through the head's centre, a twenty-fourth of a turn apart. The tail is four feathers that stand out sideways from behind the round, between lines ruled through the same centre. A leaf is the lens between two circles of one width. The top leaf stands on the axis with a white midrib and the bottom leaf hangs on it; three more show on each side, each two clear of whatever lies over it. The leaves stop two short of the round and of the inner ring. The left half is struck first and the right half is struck in place as its mirror.",
+    ja: "二つの輪の中で、二羽の雀がくちばしを合わせ、後ろに笹の葉を置いた紋です。外の輪は細く、内の輪は糸のように細く、どちらも中心から描きます。二羽の雀は、中心から描いた円の中に収めます。雀の間の白いすき間は、くちばしの上がアーモンド形、下がハート形で、どちらも円とその左右反転の円が重なる形です。頭は円です。くちばしは、中心線の上の先から、頭の上の二つの点へ直線を引きます。二羽のくちばしの先は、中心線の上で合います。目は、点を囲む白い輪です。雀のほかの部分は、すべて頭の中心から描きます。頭のまわりに白い線、うろこの帯、もう一本の白い線、その外に、大きな円の縁までの羽根です。うろこの間と羽根の間の白い線は、頭の中心を通る直線で、15度ずつ離します。尾は四枚の羽根で、大きな円の後ろから横へ出します。尾の羽根の間の線も、頭の中心を通ります。笹の葉は、同じ幅の円二つが重なるレンズ形です。上の葉は中心線の上に立て、白い葉脈を一本通します。下の葉は中心線の上に垂らします。左右には葉が三枚ずつ見え、上に重なるものから2だけ離します。葉は、雀の円と内の輪の手前で止めます。左半分を先に作図し、右半分は左右反転させて、その場で作図します。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "right page, third row, the second cell from the right: 上杉さゝ (measured, and drawn with compass and ruler)", ja: "右頁、三段目、右から二つ目「上杉さゝ」（寸法を測り、コンパスと定規で描いたもの）" }, read: READ, measured: true },
+  build(c) {
+    uesugiZasaBuild(c, "bamboo-grass", "sparrow");
   },
 });
 
