@@ -11,6 +11,7 @@ All notable changes to this project are written here. The format follows
 - **竜胆 (`rindo`).** The gentian wheel of frame 13 of the 1892 crest book: eight narrow leaves from a round hub to a ring, eight petals inside the ring, and large and small pointed flowers around it. 1892年の紋帳の13コマから、丸い中心から輪へ細い葉を八枚伸ばし、輪の内側に花びらを八枚、輪の外に大小の花を並べた竜胆を描きました。
 - **三つ竜胆 (`mitsu-rindo`).** Three sprays of bamboo grass and gentian set with their flowers outward and their leaves meeting at the centre, from frame 13 of the 1892 crest book. 1892年の紋帳の13コマから、笹竜胆を三つ、花を外に、葉を中心に向けて置いた紋を描きました。
 - **三つ笹竜胆 (`mitsu-sasa-rindo`).** Three sprays of bamboo grass and gentian inside a fine ring, with nine veined flowers standing outside it, from frame 13 of the 1892 crest book. 1892年の紋帳の13コマから、細い輪の中に笹竜胆の葉を三組置き、輪の外に筋のある花を九つ並べた紋を描きました。
+- **利休竜胆 (`rikyu-rindo`).** Three sprays of bamboo grass and gentian whose outer leaves together make a circle, with nine flowers outside it, from frame 13 of the 1892 crest book. 1892年の紋帳の13コマから、笹竜胆を三つ、外の葉で一つの円を作るように置き、その外に花を九つ並べた紋を描きました。
 
 ## [1.18.0] - 2026-12-21
 
