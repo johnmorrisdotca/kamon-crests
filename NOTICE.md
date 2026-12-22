@@ -61,7 +61,7 @@ share-alike source. No raster is embedded. The shapes of the crests are describe
 
 ### The period book
 
-- 御幣雲 (`gohei-gumo`) was vectorised from [frame 27](https://dl.ndl.go.jp/pid/780550/1/27), right page, third row, fourth column from the right (WAND). Read 2026-12-22. / 2026年12月22日に27コマ右頁三段目右から四列目を確認しました。
+- 御幣雲 (`gohei-gumo`) was vectorised from [frame 27](https://dl.ndl.go.jp/pid/780550/1/27), right page, third row, fourth column from the right (御幣くも). Read 2026-12-22. / 2026年12月22日に27コマ右頁三段目右から四列目を確認しました。
 - 八重雲 (`yae-gumo`) was vectorised from [frame 27](https://dl.ndl.go.jp/pid/780550/1/27), right page, fourth row, third column from the right (八重くも). Read 2026-12-22. / 2026年12月22日に27コマ右頁四段目右から三列目を確認しました。
 - 巴雲 (`tomoe-gumo`) was vectorised from [frame 27](https://dl.ndl.go.jp/pid/780550/1/27), right page, fourth row, fourth column from the right (ともゑくも). Read 2026-12-22. / 2026年12月22日に27コマ右頁四段目右から四列目を確認しました。
 - 三つ重ね掛け雲 (`mitsu-kasane-kake-gumo`) was vectorised from [frame 27](https://dl.ndl.go.jp/pid/780550/1/27), left page, first row, first column from the right (三ッかさねかけ雲). Read 2026-12-22. / 2026年12月22日に27コマ左頁一段目右から一列目を確認しました。

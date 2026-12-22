@@ -10,13 +10,13 @@ export const goheiGumo = defineCrest({
   frame: "none",
   motifs: [{ motif: "cloud", count: 1, arrangement: "single" }, { motif: "hei", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["WAND"],
+  aliases: ["御幣くも"],
   source: {
     ...SHINSEN_MONCHO,
     frame: 27,
     place: {
-      en: "right page, third row, fourth column from the right: WAND",
-      ja: "右頁、三段目、右から四列目「WAND」",
+      en: "right page, third row, fourth column from the right: 御幣くも",
+      ja: "右頁、三段目、右から四列目「御幣くも」",
     },
     read: "2026-12-22",
     vectorised: true,
