@@ -25,3 +25,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `uesugi-zasa` name | Bambú enano de los Uesugi | 上杉笹 (うえすぎざさ) | Uesugi bamboo grass |
 | `yonezu-zasa` name | Bambú enano de los Yonezu | 米津笹 (よねづざさ) | Yonezu bamboo grass |
 | `yoshida-zasa` name | Bambú enano de los Yoshida | 吉田笹 (よしだざさ) | Yoshida bamboo grass |
+| `kiri-take-zasa` name | Bambú cortado y bambú enano | 切竹笹 (きりたけざさ) | Cut bamboo and bamboo grass |

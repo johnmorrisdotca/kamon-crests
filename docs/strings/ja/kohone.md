@@ -8,9 +8,18 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-kohone` name | 三つ河骨 (みつこうほね) | Three spatterdocks |
 | `mitsu-kohone` construction | 丸い中心のまわりに先のとがった河骨の葉を三枚並べます。各葉には太い白の中肋と弧を描く側脈を入れ、付け根に二つの巻きを置きます。 | Three pointed spatterdock leaves turn around a round heart. Each leaf has a broad white midrib, curved side veins and two curls at its foot. |
 | `mitsu-kohone` source, place | 右頁、一段目、右から三列目「三ッこうほね」 | right page, first row, third column from the right: 三ッこうほね |
+| `mitsu-oi-kohone` name | 三つ追い河骨 (みつおいこうほね) | Three chasing spatterdocks |
+| `mitsu-oi-kohone` construction | 小さな丸のまわりを、細長い河骨の葉が三枚、反時計回りに追いかけます。茎は丸から外へ伸び、後ろの葉の先を回り込むように曲がって、自分の葉の付け根に入ります。葉には先へ細くなる白い中肋と、縁まで届く白い葉脈を入れ、付け根に小さな巻きを二つ置きます。 | Three long spatterdock leaves chase one another counterclockwise round a small disc. From the disc each stalk runs out, bends round the tip of the leaf that follows and comes back into the cleft of its own leaf. A white midrib tapers to the tip, white veins cut each side into teeth, and two small curls sit at the foot. |
+| `mitsu-oi-kohone` source, place | 右頁、三段目、右から三列目「三ッおひこうほね」 | right page, third row, third column from the right: 三ッおひこうほね |
+| `mitsu-tsuru-kohone` name | 三つ蔓河骨 (みつつるこうほね) | Three vine spatterdocks |
+| `mitsu-tsuru-kohone` construction | 蔓で輪を作り、そこから茎と若い蔓を三本ずつ内側へ出します。茎は長い弧を描いて輪を離れ、河骨の葉の付け根につながります。となりの若い蔓は小さめの弧を描き、先をくるりと巻きます。葉と茎と若い蔓を一組作図し、三分の一ずつ回します。 | A ring of vine sends off three stalks and three shoots. Each stalk leaves the ring on a long arc and ends at the foot of a spatterdock leaf; beside it a shoot leaves the ring on a tighter arc and curls in at its end. One leaf with its stalk and shoot is struck, then stepped round by thirds. |
+| `mitsu-tsuru-kohone` source, place | 右頁、二段目、右から三列目「三ッつるこうほね」 | right page, second row, third column from the right: 三ッつるこうほね |
 | `tsuru-kohone` name | 蔓河骨 (つるこうほね) | Vine spatterdock |
 | `tsuru-kohone` construction | 筋のある三枚の葉を、丸い中心のまわりに三分の一回転ずつ置き、一枚を上に向けます。上の葉と下の葉の間には蔓を伸ばし、先を二つに分けて、葉のほうへ巻き戻します。下の二枚の葉の間にはまっすぐな茎を下ろし、先を上と内側へ巻く二つの巻きにします。 | Three ribbed leaves stand a third of a turn apart around a round heart, one pointing up. Between the upper leaf and each lower leaf a vine runs out and forks into two curls that turn back toward the leaves. A stalk runs straight down between the lower leaves and ends in two curls that turn up and inward. |
 | `tsuru-kohone` source, place | 右頁、三段目、右から二列目「つるこうほね」 | right page, third row, second column from the right: つるこうほね |
+| `eda-kohone` name | 枝河骨 (えだこうほね) | Flowering spatterdock branch |
+| `eda-kohone` construction | 右下の二本の茎から、枝が左上へ伸びます。横から見た五弁の花を六つ付け、右には、太い白い中肋が入った葉を開き、左には二つに折れた葉を先を下にして下げます。下のほうには、つぼみと、くるりと巻いた蔓を並べます。花には白い線を一本ずつ入れ、重なる花の間も白い線で分けます。 | A branch leans up to the left from two cut stalks at the lower right. It carries six five-petalled flowers seen from the side, an open leaf at the right with a broad white midrib, a folded leaf at the left with its tip down, and near the foot a bud beside a curled tendril. A white line crosses each flower, and another parts a flower from the one behind it. |
+| `eda-kohone` source, place | 右頁、一段目、右から二列目「枝こうほね」 | right page, first row, second column from the right: 枝こうほね |
 | `hitotsu-kohone` name | 一つ河骨 (ひとつこうほね) | One spatterdock |
 | `hitotsu-kohone` construction | 先のとがった葉を一枚、短い茎の上に立てます。葉のまん中に細長い白い筋が通り、その左右に先のとがった筋が五つずつ広がります。付け根には、茎の左右にうず巻きを一つずつ置きます。 | One pointed leaf stands on a short stalk. A long white midrib runs up its middle, five pointed veins fan out from it on each side, and two spiral curls sit at its base, one each side of the stalk. |
 | `hitotsu-kohone` source, place | 右頁、二段目、右から四列目「丸ニ一ッこうほね」の輪を除いたもの | right page, second row, fourth column from the right: 丸ニ一ッこうほね, without its ring |
@@ -25,6 +34,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-hitotsu-kohone` name | 丸に一つ河骨 (まるにひとつこうほね) | One spatterdock in a circle |
 | `maru-ni-hitotsu-kohone` construction | 輪の中の低いところに、先のとがった葉を一枚、短い茎の上に立てます。葉のまん中に細長い白い筋が通り、その左右に先のとがった筋が五つずつ広がります。付け根には、茎の左右にうず巻きを一つずつ置きます。 | One pointed leaf stands on a short stalk, low in the circle. A long white midrib runs up its middle, five pointed veins fan out from it on each side, and two spiral curls sit at its base, one each side of the stalk. |
 | `maru-ni-hitotsu-kohone` source, place | 右頁、二段目、右から四列目「丸ニ一ッこうほね」 | right page, second row, fourth column from the right: 丸ニ一ッこうほね |
+| `daki-kohone` name | 抱き河骨 (だきこうほね) | Embracing spatterdocks |
+| `daki-kohone` construction | 糸輪の下から茎をまっすぐ立て、先に五弁の花を正面から付けます。茎の左右に、二つに折れた河骨の葉を一枚ずつ、上へ反らせて向かい合わせます。葉の中はぎざぎざの中肋と葉脈を白く抜き、付け根を小さく巻きます。花の下には、茎の左右に浅いがくをのぞかせます。左側は右側の鏡写しです。 | Inside a thread ring, two folded spatterdock leaves curve up on either side of a straight stem that rises from the ring to an open five-petalled flower. White veins part each leaf along its toothed midrib, and its foot rolls into a small curl. A shallow cup shows under the flower on both sides of the stem. The left side is the mirror of the right. |
+| `daki-kohone` source, place | 右頁、四段目、右から二列目「だきこうほね」 | right page, fourth row, second column from the right: だきこうほね |
 | `futatsu-tsuru-kohone` name | 二つ蔓河骨 (ふたつつるこうほね) | Two vine spatterdocks |
 | `futatsu-tsuru-kohone` construction | 筋のある二枚の葉を上下に向けます。横に並ぶ二つの輪を丸い中心で合わせ、四つの巻きにつなげます。 | Two ribbed leaves point up and down. A pair of sideways loops meets at the round heart and turns into four curls. |
 | `futatsu-tsuru-kohone` source, place | 右頁、二段目、右から二列目「二ッつる川骨」 | right page, second row, second column from the right: 二ッつる川骨 |

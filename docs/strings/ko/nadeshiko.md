@@ -9,5 +9,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `nadeshiko` name | 술패랭이꽃 | 撫子 (なでしこ) | Pink |
 | `edo-nadeshiko` name | 에도 술패랭이꽃 | 江戸撫子 (えどなでしこ) | Edo pink |
 | `nadeshiko-no-maru` name | 술패랭이꽃의 원형 | 撫子の丸 (なでしこのまる) | Pink in a ring |
+| `mitsuwari-nadeshiko` name | 삼등분한 술패랭이꽃 | 三つ割り撫子 (みつわりなでしこ) | Three-part pink |
 | `maru-ni-nadeshiko` name | 원 안의 술패랭이꽃 | 丸に撫子 (まるになでしこ) | Pink in a circle |
 | `maru-ni-edo-nadeshiko` name | 원 안의 에도 술패랭이꽃 | 丸に江戸撫子 (まるにえどなでしこ) | Edo pink in a circle |

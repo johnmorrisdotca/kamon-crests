@@ -14,3 +14,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `daki-hyotan` name | Sich umarmende Kalebassen | 抱き瓢箪 (だきひょうたん) | Embracing gourds |
 | `daki-hyotan` description | Die gebogenen Stiele kreuzen sich unter dem Blatt. | 葉の下で茎が交差します。 | The curved stalks cross below the leaf. |
 | `musubi-hyotan` name | Verknüpfte Kalebassen | 結び瓢箪 (むすびひょうたん) | Tied gourds |
+| `eda-maru-no-hisago` name | Kalebasse im Zweigkreis | 枝丸の瓢 (えだまるのひさご) | Gourd in a branch circle |

@@ -11,13 +11,17 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-tsuru-aoi-maru` name | Trois roses trémières à vrilles en rond | 三つ蔓葵丸 (みつつるあおいまる) | Round of three vining hollyhocks |
 | `mitsu-wari-aoi` name | Rose trémière divisée en trois | 三つ割り葵 (みつわりあおい) | Three-part split hollyhock |
 | `mitsu-wari-tachi-aoi` name | Rose trémière dressée divisée en trois | 三つ割り立ち葵 (みつわりたちあおい) | Three-part split standing hollyhock |
+| `hitotsu-tsuru-aoi` name | Une rose trémière à vrilles | 一つ蔓葵 (ひとつつるあおい) | One vining hollyhock |
 | `futaba-furiwake-aoi` name | Deux feuilles de rose trémière écartées | 二葉振り分け葵 (ふたばふりわけあおい) | Two parted hollyhock leaves |
 | `hanatsuki-itsutsu-aoi` name | Cinq feuilles de rose trémière avec fleurs | 花付き五つ葵 (はなつきいつつあおい) | Five hollyhock leaves with flowers |
 | `aoi-guruma` name | Roue de rose trémière | 葵車 (あおいぐるま) | Hollyhock wheel |
 | `mutsu-aoi-guruma` name | Six roses trémières en roue | 六つ葵車 (むつあおいぐるま) | Six hollyhocks in a wheel |
 | `maru-ni-mitsuba-aoi` name | Trois feuilles de rose trémière dans un cercle | 丸に三つ葉葵 (まるにみつばあおい) | Three hollyhock leaves in a circle |
+| `futaba-aoi` name | Deux feuilles de rose trémière | 二葉葵 (ふたばあおい) | Two-leaved hollyhock |
+| `hanatsuki-futaba-aoi` name | Deux feuilles de rose trémière avec fleur | 花付き二葉葵 (はなつきふたばあおい) | Two-leaved hollyhock with a flower |
 | `hosowa-ni-hana-tachi-aoi` name | Rose trémière dressée en fleurs dans un anneau fin | 細輪に花立ち葵 (ほそわにはなたちあおい) | Flowering standing hollyhock in a fine ring |
 | `matsuba-aoi` name | Rose trémière à aiguilles de pin | 松葉葵 (まつばあおい) | Pine-needle hollyhock |
+| `maru-ni-hidari-hanare-aoi` name | Rose trémière détachée à gauche dans un cercle | 丸に左離れ葵 (まるにひだりはなれあおい) | Left-parted hollyhock in a circle |
 | `tachi-aoi` name | Rose trémière dressée | 立ち葵 (たちあおい) | Standing hollyhock |
 | `maru-ni-tachi-aoi` name | Rose trémière dressée dans un cercle | 丸に立ち葵 (まるにたちあおい) | Standing hollyhock in a circle |
 | `tachi-aoi-bishi` name | Losange de rose trémière dressée | 立ち葵菱 (たちあおいびし) | Standing hollyhock lozenge |

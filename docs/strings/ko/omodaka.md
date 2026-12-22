@@ -10,9 +10,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itowa-ni-omodaka` name | 실 고리 안의 벗풀 | 糸輪に沢瀉 (いとわにおもだか) | Water plantain in a thin ring |
 | `maru-ni-omodaka` name | 원 안의 세운 벗풀 | 丸に立ち沢瀉 (まるにたちおもだか) | Standing water plantain in a circle |
 | `muko-omodaka` name | 정면에서 본 벗풀 | 向こう沢瀉 (むこうおもだか) | Front-facing water plantain |
+| `neji-omodaka` name | 비틀린 벗풀 | 捻じ沢瀉 (ねじおもだか) | Twisted arrowheads |
+| `ume-nari-omodaka` name | 매화 모양의 벗풀 | 梅形沢瀉 (うめなりおもだか) | Plum-shaped arrowheads |
 | `daki-omodaka` name | 감싸 안은 벗풀 | 抱き沢瀉 (だきおもだか) | Embracing arrowheads |
 | `maru-ni-daki-omodaka` name | 원 안에 감싸 안은 벗풀 | 丸に抱き沢瀉 (まるにだきおもだか) | Embracing arrowheads in a circle |
 | `dakiawase-omodaka` name | 서로 감싸 안은 벗풀 한 쌍 | 抱き合わせ沢瀉 (だきあわせおもだか) | Pair of embracing arrowheads |
 | `nagato-omodaka` name | 나가토 벗풀 | 長門沢瀉 (ながとおもだか) | Nagato arrowhead |
+| `wari-omodaka` name | 갈라진 벗풀 | 割り沢瀉 (わりおもだか) | Split arrowhead |
+| `komochiba-daki-omodaka` name | 새끼 잎을 둔 감싸 안은 벗풀 | 子持ち葉抱き沢瀉 (こもちばだきおもだか) | Embracing arrowheads with a young leaf |
 | `mitsu-omodaka` name | 벗풀 셋 | 三つ沢瀉 (みつおもだか) | Three water plantains |
 | `mitsu-tachi-omodaka` name | 세운 벗풀 셋 | 三つ立ち沢瀉 (みつたちおもだか) | Three standing water plantains |

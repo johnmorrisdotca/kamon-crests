@@ -25,3 +25,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `uesugi-zasa` name | 上杉竹葉 | 上杉笹 (うえすぎざさ) | Uesugi bamboo grass |
 | `yonezu-zasa` name | 米津竹葉 | 米津笹 (よねづざさ) | Yonezu bamboo grass |
 | `yoshida-zasa` name | 吉田竹葉 | 吉田笹 (よしだざさ) | Yoshida bamboo grass |
+| `kiri-take-zasa` name | 截竹與竹葉 | 切竹笹 (きりたけざさ) | Cut bamboo and bamboo grass |

@@ -11,4 +11,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `daki-hiiragi` name | Feuilles d’osmanthe enlacées | 抱き柊 (だきひいらぎ) | Embracing holly leaves |
 | `maru-ni-daki-hiiragi` name | Feuilles d’osmanthe enlacées dans un cercle | 丸に抱き柊 (まるにだきひいらぎ) | Embracing holly leaves in a circle |
 | `maru-ni-chigai-hiiragi` name | Feuilles d’osmanthe croisées dans un cercle | 丸に違い柊 (まるにちがいひいらぎ) | Crossed holly leaves in a circle |
+| `maru-ni-wari-hiiragi` name | Feuilles d’osmanthe divisées dans un cercle | 丸に割り柊 (まるにわりひいらぎ) | Split holly leaves in a circle |
 | `mitsu-ken-hiiragi` name | Trois feuilles d’osmanthe avec épées | 三つ剣柊 (みつけんひいらぎ) | Three holly leaves with swords |

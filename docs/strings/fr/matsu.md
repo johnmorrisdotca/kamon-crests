@@ -27,3 +27,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ori-matsuba-bishi` name | Losange d’aiguilles de pin pliées | 折り松葉菱 (おりまつばびし) | Folded pine-needle lozenge |
 | `hosowa-mitsu-matsu` name | Trois pins dans un anneau fin | 細輪三つ松 (ほそわみつまつ) | Three pines in a fine ring |
 | `chuwa-itsutsu-matsu` name | Cinq pins dans un anneau moyen | 中輪五つ松 (ちゅうわいつつまつ) | Five pines in a medium ring |
+| `takewa-ni-sangai-matsu` name | Pin à trois étages dans un anneau de bambou | 竹輪に三階松 (たけわにさんがいまつ) | Tiered pine in a bamboo ring |

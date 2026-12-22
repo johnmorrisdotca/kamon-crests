@@ -10,9 +10,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itowa-ni-omodaka` name | 极细圈内的泽泻 | 糸輪に沢瀉 (いとわにおもだか) | Water plantain in a thin ring |
 | `maru-ni-omodaka` name | 圆框内直立的泽泻 | 丸に立ち沢瀉 (まるにたちおもだか) | Standing water plantain in a circle |
 | `muko-omodaka` name | 正面泽泻 | 向こう沢瀉 (むこうおもだか) | Front-facing water plantain |
+| `neji-omodaka` name | 扭转的泽泻 | 捻じ沢瀉 (ねじおもだか) | Twisted arrowheads |
+| `ume-nari-omodaka` name | 梅花形的泽泻 | 梅形沢瀉 (うめなりおもだか) | Plum-shaped arrowheads |
 | `daki-omodaka` name | 相抱的泽泻 | 抱き沢瀉 (だきおもだか) | Embracing arrowheads |
 | `maru-ni-daki-omodaka` name | 圆框内相抱的泽泻 | 丸に抱き沢瀉 (まるにだきおもだか) | Embracing arrowheads in a circle |
 | `dakiawase-omodaka` name | 相抱的一对泽泻 | 抱き合わせ沢瀉 (だきあわせおもだか) | Pair of embracing arrowheads |
 | `nagato-omodaka` name | 长门泽泻 | 長門沢瀉 (ながとおもだか) | Nagato arrowhead |
+| `wari-omodaka` name | 分割的泽泻 | 割り沢瀉 (わりおもだか) | Split arrowhead |
+| `komochiba-daki-omodaka` name | 带幼叶的相抱泽泻 | 子持ち葉抱き沢瀉 (こもちばだきおもだか) | Embracing arrowheads with a young leaf |
 | `mitsu-omodaka` name | 三片泽泻 | 三つ沢瀉 (みつおもだか) | Three water plantains |
 | `mitsu-tachi-omodaka` name | 三片直立的泽泻 | 三つ立ち沢瀉 (みつたちおもだか) | Three standing water plantains |

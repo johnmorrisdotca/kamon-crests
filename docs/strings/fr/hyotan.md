@@ -14,3 +14,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `daki-hyotan` name | Gourdes enlacées | 抱き瓢箪 (だきひょうたん) | Embracing gourds |
 | `daki-hyotan` description | Les tiges courbes se croisent sous la feuille. | 葉の下で茎が交差します。 | The curved stalks cross below the leaf. |
 | `musubi-hyotan` name | Gourdes nouées | 結び瓢箪 (むすびひょうたん) | Tied gourds |
+| `eda-maru-no-hisago` name | Gourde dans un cercle de branches | 枝丸の瓢 (えだまるのひさご) | Gourd in a branch circle |

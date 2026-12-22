@@ -11,13 +11,17 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-tsuru-aoi-maru` name | Drei rankende Stockrosen im Kreis | 三つ蔓葵丸 (みつつるあおいまる) | Round of three vining hollyhocks |
 | `mitsu-wari-aoi` name | Dreifach geteilte Stockrose | 三つ割り葵 (みつわりあおい) | Three-part split hollyhock |
 | `mitsu-wari-tachi-aoi` name | Dreifach geteilte stehende Stockrose | 三つ割り立ち葵 (みつわりたちあおい) | Three-part split standing hollyhock |
+| `hitotsu-tsuru-aoi` name | Eine rankende Stockrose | 一つ蔓葵 (ひとつつるあおい) | One vining hollyhock |
 | `futaba-furiwake-aoi` name | Zwei gespreizte Stockrosenblätter | 二葉振り分け葵 (ふたばふりわけあおい) | Two parted hollyhock leaves |
 | `hanatsuki-itsutsu-aoi` name | Fünf Stockrosenblätter mit Blüten | 花付き五つ葵 (はなつきいつつあおい) | Five hollyhock leaves with flowers |
 | `aoi-guruma` name | Stockrosenrad | 葵車 (あおいぐるま) | Hollyhock wheel |
 | `mutsu-aoi-guruma` name | Sechs Stockrosen im Rad | 六つ葵車 (むつあおいぐるま) | Six hollyhocks in a wheel |
 | `maru-ni-mitsuba-aoi` name | Drei Stockrosenblätter im Kreis | 丸に三つ葉葵 (まるにみつばあおい) | Three hollyhock leaves in a circle |
+| `futaba-aoi` name | Zwei Stockrosenblätter | 二葉葵 (ふたばあおい) | Two-leaved hollyhock |
+| `hanatsuki-futaba-aoi` name | Zwei Stockrosenblätter mit Blüte | 花付き二葉葵 (はなつきふたばあおい) | Two-leaved hollyhock with a flower |
 | `hosowa-ni-hana-tachi-aoi` name | Stehende blühende Stockrose im dünnen Ring | 細輪に花立ち葵 (ほそわにはなたちあおい) | Flowering standing hollyhock in a fine ring |
 | `matsuba-aoi` name | Stockrose mit Kiefernnadeln | 松葉葵 (まつばあおい) | Pine-needle hollyhock |
+| `maru-ni-hidari-hanare-aoi` name | Links abgesetzte Stockrose im Kreis | 丸に左離れ葵 (まるにひだりはなれあおい) | Left-parted hollyhock in a circle |
 | `tachi-aoi` name | Stehende Stockrose | 立ち葵 (たちあおい) | Standing hollyhock |
 | `maru-ni-tachi-aoi` name | Stehende Stockrose im Kreis | 丸に立ち葵 (まるにたちあおい) | Standing hollyhock in a circle |
 | `tachi-aoi-bishi` name | Raute aus stehender Stockrose | 立ち葵菱 (たちあおいびし) | Standing hollyhock lozenge |

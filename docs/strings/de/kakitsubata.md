@@ -9,3 +9,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mukai-kakitsubata-bishi` name | Einander zugewandte Iris in der Raute | 向かい杜若菱 (むかいかきつばたびし) | Facing iris lozenge |
 | `hitotsu-kakitsubata` name | Einzelne Iris | 一つ杜若 (ひとつかきつばた) | Single iris |
 | `kakitsubata-hana-no-maru` name | Irisblüte im Kreis | 杜若花の丸 (かきつばたはなのまる) | Iris flower roundel |
+| `ori-kakitsubata` name | Geknickte Iris | 折り杜若 (おりかきつばた) | Folded iris |
+| `oikake-bishi-kakitsubata` name | Einander folgende Iris in der Raute | 追い掛け菱杜若 (おいかけびしかきつばた) | Chasing iris lozenge |

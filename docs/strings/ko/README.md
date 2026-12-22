@@ -4,15 +4,15 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 
 | Family | 日本語 | Crests |
 | --- | --- | --- |
-| [Aoi (hollyhock leaf)](aoi.md) | 葵 | 19 |
+| [Aoi (hollyhock leaf)](aoi.md) | 葵 | 23 |
 | [Hemp](asa.md) | 麻 | 7 |
-| [Millet](awa.md) | 粟 | 4 |
-| [Ginkgo](icho.md) | 銀杏 | 6 |
-| [Rice](ine.md) | 稲 | 2 |
+| [Millet](awa.md) | 粟 | 6 |
+| [Ginkgo](icho.md) | 銀杏 | 7 |
+| [Rice](ine.md) | 稲 | 3 |
 | [Plum](ume.md) | 梅 | 33 |
-| [Arrowhead (omodaka)](omodaka.md) | 沢瀉 | 10 |
+| [Arrowhead (omodaka)](omodaka.md) | 沢瀉 | 14 |
 | [Maple](kaede.md) | 楓 | 10 |
-| [Rock iris (kakitsubata)](kakitsubata.md) | 杜若 | 3 |
+| [Rock iris (kakitsubata)](kakitsubata.md) | 杜若 | 5 |
 | [Paper mulberry (kaji)](kaji.md) | 梶 | 7 |
 | [Oak leaf (kashiwa)](kashiwa.md) | 柏 | 22 |
 | [Wood sorrel](katabami.md) | 片喰 | 11 |
@@ -22,9 +22,9 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Paulownia](kiri.md) | 桐 | 33 |
 | [Gardenia](kuchinashi.md) | 梔子 | 3 |
 | [Walnut](kurumi.md) | 胡桃 | 1 |
-| [Spatterdock (kōhone)](kohone.md) | 河骨 | 8 |
+| [Spatterdock (kōhone)](kohone.md) | 河骨 | 12 |
 | [Cherry blossom](sakura.md) | 桜 | 20 |
-| [Bamboo grass](sasa.md) | 笹 | 19 |
+| [Bamboo grass](sasa.md) | 笹 | 20 |
 | [Palm](shuro.md) | 棕櫚 | 2 |
 | [Cedar](sugi.md) | 杉 | 5 |
 | [Violet](sumire.md) | 菫 | 1 |
@@ -37,19 +37,19 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Ivy](tsuta.md) | 蔦 | 16 |
 | [Clematis](tessen.md) | 鉄線 | 6 |
 | [Chili pepper](togarashi.md) | 唐辛子 | 2 |
-| [Pear](nashi.md) | 梨 | 3 |
+| [Pear](nashi.md) | 梨 | 4 |
 | [Eggplant](nasu.md) | 茄子 | 3 |
-| [Pink (dianthus)](nadeshiko.md) | 撫子 | 5 |
+| [Pink (dianthus)](nadeshiko.md) | 撫子 | 6 |
 | [Nandina](nanten.md) | 南天 | 9 |
 | [Banana plant](basho.md) | 芭蕉 | 2 |
 | [Lotus](hasu.md) | 蓮 | 1 |
-| [Holly osmanthus](hiiragi.md) | 柊 | 6 |
-| [Gourd](hyotan.md) | 瓢箪 | 7 |
+| [Holly osmanthus](hiiragi.md) | 柊 | 7 |
+| [Gourd](hyotan.md) | 瓢箪 | 8 |
 | [Wisteria](fuji.md) | 藤 | 18 |
 | [Peony](botan.md) | 牡丹 | 6 |
 | [Mistletoe](hoya.md) | 寄生木 | 1 |
 | [Makuwa melon](makuwa.md) | 真桑 | 1 |
-| [Pine](matsu.md) | 松 | 21 |
+| [Pine](matsu.md) | 松 | 22 |
 | [Myoga ginger](myoga.md) | 茗荷 | 12 |
 | [Quince blossom (mokko)](mokko.md) | 木瓜 | 24 |
 | [Kerria](yamabuki.md) | 山吹 | 4 |
@@ -57,9 +57,9 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Gentian](rindo.md) | 竜胆 | 13 |
 | [Bracken](warabi.md) | 蕨 | 5 |
 | [Rabbit](usagi.md) | 兎 | 2 |
-| [Lobster / shrimp](ebi.md) | 海老 | 1 |
+| [Lobster / shrimp](ebi.md) | 海老 | 2 |
 | [Shell](kai.md) | 貝 | 10 |
-| [Turtle](kame.md) | 亀 | 3 |
+| [Turtle](kame.md) | 亀 | 4 |
 | [Wild goose](karigane.md) | 雁金 | 15 |
 | [Sparrow](suzume.md) | 雀 | 3 |
 | [Hawk](taka.md) | 鷹 | 1 |
@@ -70,16 +70,16 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Swallow](tsubame.md) | 燕 | 1 |
 | [Crane](tsuru.md) | 鶴 | 6 |
 | [Dragonfly](tonbo.md) | 蜻蛉 | 1 |
-| [Dove](hato.md) | 鳩 | 3 |
+| [Dove](hato.md) | 鳩 | 5 |
 | [Bulbul](hiyodori.md) | 鵯 | 1 |
 | [Phoenix](hoo.md) | 鳳凰 | 1 |
 | [Dragon](ryu.md) | 龍 | 6 |
 | [Lightning](inazuma.md) | 稲妻 | 13 |
-| [Cloud](kumo.md) | 雲 | 3 |
+| [Cloud](kumo.md) | 雲 | 7 |
 | [Nine luminaries](kuyo.md) | 九曜 | 6 |
 | [Seven luminaries](shichiyo.md) | 七曜 | 2 |
 | [Moon](tsuki.md) | 月 | 4 |
-| [Wave](nami.md) | 波 | 2 |
+| [Wave](nami.md) | 波 | 7 |
 | [Mount Fuji](fuji-yama.md) | 富士 | 1 |
 | [Star](hoshi.md) | 星 | 16 |
 | [Mountain](yama.md) | 山 | 3 |
@@ -98,7 +98,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Thread reel](kase.md) | 桛 | 2 |
 | [Metal ring](kanawa.md) | 金輪 | 3 |
 | [Bell (temple)](kane.md) | 鐘 | 1 |
-| [Helmet](kabuto.md) | 兜 | 1 |
+| [Helmet](kabuto.md) | 兜 | 2 |
 | [Sickle](kama.md) | 鎌 | 7 |
 | [Pot stand](kamashiki.md) | 釜敷 | 3 |
 | [Gion amulet](gion-mamori.md) | 祇園守 | 5 |

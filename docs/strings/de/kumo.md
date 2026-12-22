@@ -9,3 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ama-gumo` name | Regenwolken | 雨雲 (あまぐも) | Rain clouds |
 | `hitotsu-kumo` name | Eine Wolke | 一つ雲 (ひとつくも) | Single cloud |
 | `kasumi-zuki` name | Mond im Dunst | 霞月 (かすみづき) | Moon in the haze |
+| `tomoe-gumo` name | Wolken-Tomoe | 巴雲 (ともえぐも) | Comma-shaped cloud |
+| `mitsu-kasane-kake-gumo` name | Drei sich überlagernde Wolken | 三つ重ね掛け雲 (みつかさねかけぐも) | Three overlapping clouds |
+| `yae-gumo` name | Geschichtete Wolken | 八重雲 (やえぐも) | Layered clouds |
+| `gohei-gumo` name | Gohei-Ritualstab in Wolken | 御幣雲 (ごへいぐも) | Gohei wand in clouds |

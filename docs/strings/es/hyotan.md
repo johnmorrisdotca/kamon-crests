@@ -14,3 +14,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `daki-hyotan` name | Calabazas abrazadas | 抱き瓢箪 (だきひょうたん) | Embracing gourds |
 | `daki-hyotan` description | Los tallos curvos se cruzan bajo la hoja. | 葉の下で茎が交差します。 | The curved stalks cross below the leaf. |
 | `musubi-hyotan` name | Calabazas atadas | 結び瓢箪 (むすびひょうたん) | Tied gourds |
+| `eda-maru-no-hisago` name | Calabaza en un círculo de ramas | 枝丸の瓢 (えだまるのひさご) | Gourd in a branch circle |

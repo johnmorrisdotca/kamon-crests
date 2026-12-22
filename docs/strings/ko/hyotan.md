@@ -14,3 +14,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `daki-hyotan` name | 감싸 안은 조롱박 | 抱き瓢箪 (だきひょうたん) | Embracing gourds |
 | `daki-hyotan` description | 굽은 줄기가 잎 아래에서 엇갈립니다. | 葉の下で茎が交差します。 | The curved stalks cross below the leaf. |
 | `musubi-hyotan` name | 묶은 조롱박 | 結び瓢箪 (むすびひょうたん) | Tied gourds |
+| `eda-maru-no-hisago` name | 가지 원 안의 조롱박 | 枝丸の瓢 (えだまるのひさご) | Gourd in a branch circle |

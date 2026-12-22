@@ -9,5 +9,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `nadeshiko` name | Prachtnelke | 撫子 (なでしこ) | Pink |
 | `edo-nadeshiko` name | Edo-Prachtnelke | 江戸撫子 (えどなでしこ) | Edo pink |
 | `nadeshiko-no-maru` name | Prachtnelke im Kreis | 撫子の丸 (なでしこのまる) | Pink in a ring |
+| `mitsuwari-nadeshiko` name | Dreifach geteilte Prachtnelke | 三つ割り撫子 (みつわりなでしこ) | Three-part pink |
 | `maru-ni-nadeshiko` name | Prachtnelke im Kreis | 丸に撫子 (まるになでしこ) | Pink in a circle |
 | `maru-ni-edo-nadeshiko` name | Edo-Prachtnelke im Kreis | 丸に江戸撫子 (まるにえどなでしこ) | Edo pink in a circle |
