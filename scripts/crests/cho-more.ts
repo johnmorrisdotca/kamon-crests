@@ -1,4 +1,5 @@
 import { SHINSEN_MONCHO } from "./books.ts";
+import { genjiChoBuild } from "./drawn/genji-cho.ts";
 import { ikedaChoBuild } from "./drawn/ikeda-cho.ts";
 import { kawariGenjiChoBuild } from "./drawn/kawari-genji-cho.ts";
 import { korinChoBuild } from "./drawn/korin-cho.ts";
@@ -199,4 +200,28 @@ export const onbeCho = defineCrest({
     ja: "上から見た二羽の蝶を、頭を向かい合わせて上下に置き、羽で菱の形を作ります。前の羽には、短い線を二本ずつそえた輪の目を二つ、波形の線を二本、筋を五本入れ、後ろの羽にも筋を五本入れます。二羽の触角は頭の左右で交わり、相手の羽までとどきます。",
   },
   build: onbeChoBuild,
+});
+
+export const genjiCho = defineCrest({
+  id: "genji-cho",
+  name: { en: "Genji butterfly", ja: "源氏蝶" },
+  reading: "げんじちょう",
+  romaji: "genji chō",
+  frame: "none",
+  motifs: [{ motif: "butterfly", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["源氏てふ"],
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 34,
+    place: { en: "right page, fourth row, third column from the right: 源氏てふ", ja: "右頁、四段目、右から三列目「源氏てふ」" },
+    read: "2026-12-22",
+    measured: true,
+  },
+  measured: "Measured from the frame at its full size. The print's tail leans about 4 degrees to the right and its two sides differ, so each mark is their mean, upright and mirrored. Both printed sides have, in each forewing, one heart, four round spots, two two-lobed bites in the edge, a double wavy line and four double bars. The curl at the top of each middle wing is open to the outside, as on the print's left.",
+  construction: {
+    en: "The butterfly is seen from above with its head at the bottom and its tail fanned out at the top. Each forewing has a heart, four round spots, two two-lobed bites in its edge, a double wavy line and four long bars by the body. Behind it are a narrow hindwing, a wing that curls over at its end, and one spreading tail with a scalloped top. The body is two rounded sections with arches inside, and below are the flared head, two ringed eyes and two curling feelers.",
+    ja: "頭を下に、尾を上に広げた蝶を、上から見た形です。前の羽には、ハートの形を一つ、丸い点を四つ、縁に二つ山の切れ込みを二か所、波形の線を二本、胴のそばに長い帯を四本入れます。その後ろに、細い羽と、先が巻いた羽と、上の縁が波形の尾を広げます。胴は丸い形を二つ重ね、中に弓形の線を入れます。下には、すその開いた頭、輪の目二つ、先を巻いた触角二本を描きます。",
+  },
+  build: genjiChoBuild,
 });
