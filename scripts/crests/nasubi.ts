@@ -1,6 +1,6 @@
 // Eggplants (nasubi), measured from the labelled cells in the 1892 crest book.
 import { SHINSEN_MONCHO } from "./books.ts";
-import { maruNiHaTsukiNasubiBuild } from "./drawn/nasubi.ts";
+import { maruNiHaTsukiNasubiBuild, mitsuYoseTsuruNasubiBuild } from "./drawn/nasubi.ts";
 import { defineCrest } from "./util.ts";
 
 export const maruNiHaTsukiNasu = defineCrest({
@@ -23,4 +23,26 @@ export const maruNiHaTsukiNasu = defineCrest({
   measured: "Frame 24, in units of the page. The ring's outer edge is 157.7 pixels from its centre and its inner edge 130.8, so a unit is 1.643 pixels and the ring is 16.4 wide, drawn as the package's 16.8. The fruit is a half circle of radius 32.5 about a point 24.5 above the centre, over two flanks of radius 61.5 that meet the calyx 25.5 to each side. The calyx's points are read at (0, -0.5) and (18.5, -6.5) with valleys at (9, -14.7). The stalk is 11 wide from 24 to 52 below the centre and 14 wide below its shoulders, cut at 73.5. The left leaf's tips are read at (-76.5, -4) and (-75.5, -28), its top tooth at (-51.5, 1) and its lower step at (-38.5, -59); they are drawn 1 to 5 units nearer the centre to leave the white inside the ring. The printed lines are 4 to 5 pixels wide and are drawn as white lines 2 wide.",
   source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "right page, third row, third column from the right: 丸ニ葉つきなすび", ja: "右頁、三段目、右から三列目「丸ニ葉つきなすび」" }, read: "2026-12-22", measured: true },
   build: maruNiHaTsukiNasubiBuild,
+});
+
+export const mitsuYoseTsuruNasu = defineCrest({
+  id: "mitsu-yose-tsuru-nasu",
+  name: { en: "Three vine eggplants drawn together", ja: "三つ寄せ蔓茄子" },
+  reading: "みつよせつるなすび",
+  romaji: "mitsu yose tsuru nasubi",
+  frame: "none",
+  motifs: [{ motif: "eggplant", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッよせつるなすび", "mitsuyose tsuru nasu", "aubergine"],
+  construction: {
+    en: "Three round eggplants meet at the centre, each with a three-pointed calyx that narrows to a stalk. The stalk runs into a vine that follows the circle both ways. One way, the vine leaves the circle before the next fruit's vine and ends in two curled tendrils, one down the inside of the circle and one toward the fruit; the other way, it stops behind the next vine's tendril. The three thirds are one drawing turned.",
+    ja: "丸い茄子を三つ、中心で寄せます。それぞれのへたは三つにとがり、細くなって茎につながります。茎は、円に沿って左右へ伸びる蔓になります。蔓の片方は、となりの蔓の手前で円を離れ、先を巻いた二本の蔓に分かれます。一本は円の内側に沿って下がり、もう一本は実のほうへ向かいます。蔓のもう片方は、となりの巻いた蔓の後ろで止まります。同じ形を三分の一回転ずつ置きます。",
+  },
+  note: {
+    en: "The print's three thirds differ: the fruits by about 2 units, the calyx points by up to 4, and the tendrils most of all. At the foot, where the circle is pressed against the cell's border, the two tendrils rise side by side like a lyre; in the other two gaps the vine leaves the circle and forks, and that is the form drawn here in all three. Each curl is a round knob on its stem with a short white cut where the print's line turns back.",
+    ja: "図の三つの部分は少しずつちがいます。実は約2、へたのとがりは最大で4ちがい、巻いた蔓がいちばん大きくちがいます。下では、円がコマの枠に押されて、二本の蔓がたて琴のように並んで立っています。ほかの二か所では、蔓が円を離れてから二本に分かれます。ここでは三か所ともその形で描いています。巻いた先は、茎の先の丸い形で描き、図の線が折り返すところに短い白い切り込みを入れています。",
+  },
+  measured: "Frame 24, in units of the page. The outer line of the vine is 157.3 pixels from the centre to its middle and the inner line 144, so a unit is 1.639 pixels and the vine is 8 wide, every edge drawn on the middle of its printed line. The fruits average 28.4 in radius, their centres 34.5 from the crest's centre, which leaves 3 of white where two fruits come nearest. The calyx points are the mean of the three thirds: tips on the fruit's outline 57 degrees to each side of its stalk, the middle point 10.7 above the fruit's centre, the notches 8.1 to each side. The stalk is 11.2 wide. The tendril's stem is 8 wide and stands 68.5 to 76.5 to the side of the stalk's line; the knobs are means of the three gaps, radius 8.6 about (-67.9, 21.3) and 7.6 about (-48.2, 48.5). The vine leaves the circle 42 degrees round from the stalk on an arc of radius 20, and the next vine's end is cut back on an arc of radius 22.",
+  source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "right page, fourth row, third column from the right: 三ッよせつるなすび", ja: "右頁、四段目、右から三列目「三ッよせつるなすび」" }, read: "2026-12-22", measured: true },
+  build: mitsuYoseTsuruNasubiBuild,
 });
