@@ -7,6 +7,7 @@ import { tabaneNoshiBuild } from "./drawn/tabane-noshi.ts";
 import { hitotsuNoshiBuild } from "./drawn/hitotsu-noshi.ts";
 import { musubiNoshiBuild } from "./drawn/musubi-noshi.ts";
 import { kazariNoshiBuild } from "./drawn/kazari-noshi.ts";
+import { kasaneNoshiBuild } from "./drawn/kasane-noshi.ts";
 
 export const musubiNoshi = defineCrest({
   id: "musubi-noshi",
@@ -144,4 +145,23 @@ export const kazariNoshi = defineCrest({
   },
   source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "right page, third row, fourth column from the right: かざりのし", ja: "右頁、三段目、右から四列目「かざりのし」" }, read: "2026-12-21", measured: true },
   build: kazariNoshiBuild,
+});
+
+export const kasaneNoshi = defineCrest({
+  id: "kasane-noshi",
+  name: { en: "Layered noshi", ja: "重ね熨斗" },
+  reading: "かさねのし",
+  romaji: "kasane noshi",
+  frame: "none",
+  motifs: [{ motif: "noshi", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["かさねのし"],
+  construction: {
+    en: "Three bundles of noshi strips stand round a round knot, one straight up and the others a third of a turn to either side, and three heart-shaped loops of noshi lie over them, one between each two bundles. A bundle is four strips running out from the knot, bound by a tie of two cords, and spread above the tie into three panels: a middle one cut to a point and one on each side cut on a slant. A loop is two curled strips, each a mirror of the other. Its outer line leaves the knot as an arc of a circle of 60 and runs without a bend into the round of the lobe, a circle of 22; its inner line does the same into a circle of 13.5. The two strips' ends meet in a cleft on the loop's axis, and a pointed tongue stands in the opening. Every strip, cord, panel and loop is black, with a white line between neighbours, and the knot is a black disc inside a white line. The bundle that stands straight up and the loop that hangs straight down are set out, and the same two are built at the places a third of a turn round.",
+    ja: "丸い結び目のまわりに、熨斗の束を三つ置きます。一つは真上に、残りの二つは3分の1回転ずつ離します。その上に、ハートの形に巻いた熨斗を三つ、束と束の間に一つずつ重ねます。束は、結び目から伸びる四本の帯を二本の紐で結び、その先を三枚に広げたものです。まん中の一枚は先をとがらせ、両側の二枚は先を斜めに切ります。巻いた熨斗は、左右が鏡写しの二本の帯です。外側の線は、結び目から半径60の円の弧で出て、折れずに半径22の円のふくらみへつながります。内側の線は同じようにして半径13.5の円へつながります。二本の帯の先は軸の上の切れ目で向かい合い、空きの中に先のとがった小さな帯が立ちます。帯、紐、広げた先、巻いた熨斗はどれも黒で、となりとの間を白い線で分けます。結び目は白い線で囲んだ黒い丸です。真上の束と真下の巻いた熨斗を作図し、同じものを3分の1回転ずつ先の二か所にも作ります。",
+  },
+  measured:
+    "Read from its own cell in units of 1.7 pixels of the full-size scan, from the middle of the printed circle at the centre, and drawn 1.06 times that size so that the farthest points stand near the layout circle. What was read as the intent: three equal bundles and three equal loops on exact thirds, each with its left half the mirror of its right. The print's loops point to 35, 153 and 271 degrees and its bundles lie up to 5 degrees off thirds; ours are at 30, 150 and 270, with the bundles at 90, 210 and 330. The six half loops differ: their lobes reach 85 to 95 from the centre, 91 at the mean, and ours reach 90; the hanging loop's halves are 29 and 45 wide in the print, and ours are 38.5. The loop's lines: the outer line's lobe is a circle of 22 centred 16.5 off the axis and 66 out, its side an arc of a circle of 60 that leaves the knot 27 degrees off the axis; the inner line's lobe is a circle of 13.5 centred 12.5 off the axis and 58 out, its side an arc of a circle of 60 from the tongue's root; these lie within about 2 of the mean of the print's half loops. The tongue's shoulders are 8 off the axis and 35 out and its point is 43 out; the print's three tongues reach 42 at the mean. The tie is from 38.5 to 49.5 out with its middle line 44 out, as the upright bundle prints it; the two lower ties' lines bend a little in the print and are ruled straight here. The upright bundle prints three strips below its tie and the lower two print four; ours have four. The middle panel's shoulders are 15 off the axis and 80.5 out and its point 90 out (the print's three are 88 to 94); a side panel's outer corner is 29 off the axis and 84.5 out, and its slanted end runs down under the loop beside it. The printed circle at the centre is 12 to the middle of its line; ours is a black disc inside a white line on that circle. The print's lines are about 2.6 wide; ours are white lines 1.9 wide down their middles. No other drawing was looked at for this crest.",
+  source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "left page, first row, first column from the right: かさねのし", ja: "左頁、一段目、右から一列目「かさねのし」" }, read: "2026-12-22", measured: true },
+  build: kasaneNoshiBuild,
 });
