@@ -22,6 +22,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `chigai-takanoha` family | 岡 (おか) | Oka |
 | `chigai-takanoha` family | 富田 (とみた) | Tomita |
 | `chigai-takanoha` family | 八木 (やぎ) | Yagi |
+| `chigai-takanoha` family source | 浅野 — 日本語版ウィキペディア「浅野氏」に違い鷹の羽の記載があります。 | Asano — Japanese Wikipedia, Asano clan, records crossed hawk feathers |
 | `chigai-takanoha` family source | 太田（藤原氏秀郷流）、小野（平氏良文流秩父支流）、小林（藤原氏支流）、後藤（藤原氏利仁流）、野口（藤原氏良門流） — 沼田頼輔『日本紋章学』453コマ | Ota (Fujiwara, Hidesato line) · Ono (Taira, Yoshifumi line, Chichibu branch) · Kobayashi (Fujiwara branch) · Goto (Fujiwara, Toshihito line) · Noguchi (Fujiwara, Yoshikado line) — Numata, Japanese Heraldry, frame 453 |
 | `chigai-takanoha` family source | 西村（藤原氏支流）、山口（多多良氏）、山本（藤原氏支流） — 沼田頼輔『日本紋章学』454コマ | Nishimura (Fujiwara branch) · Yamaguchi (Tatara clan) · Yamamoto (Fujiwara branch) — Numata, Japanese Heraldry, frame 454 |
 | `chigai-takanoha` family source | 永井（平氏）、早川（源氏・支流不明）、富田 — 『日本紋章学』（1926年）453コマ | Nagai (Taira) · Hayakawa (Genji, branch unrecorded) · Tomita — Japanese Heraldry (1926), frame 453 |
@@ -34,6 +35,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `geishu-takanoha` construction | 紋帳の輪は直径約322画素、幅約15画素なので、幅を9.2単位にします。二枚の羽を直角に重ね、線で区切った羽弁に半径5.5〜22画素の弧で渦を作ります。 | The ring is about 322 pixels across and its band about 15 pixels thick, set to 9.2 units. The two feathers cross at a right angle, with 5.5- to 22-pixel arcs repeating in the panels between the ruled divisions. |
 | `geishu-takanoha` note | 輪の中で羽が二枚交差します。白い線で区切った羽弁に渦を入れます。 | Two feathers cross inside the ring. Curled marks fill the panels between the white divisions. |
 | `geishu-takanoha` source, place | 右頁、三段目、右から一列目、げいしう鷹（と思われる） | right page, third row, first column from the right, げいしう鷹 (likely) |
+| `geishu-takanoha` family | 浅野 (あさの) | Asano |
+| `geishu-takanoha` family source | 広島の浅野家 — 日本語版ウィキペディア「浅野氏」に本家の紋として芸州鷹の羽が載っています。 | Asano of Hiroshima — Japanese Wikipedia, Asano clan, names the Geishu hawk feathers for the main house |
 | `kokumochi-chigai-takanoha` name | 石持ち違い鷹の羽 (こくもちちがいたかのは) | Crossed hawk feathers in a solid disc |
 | `kokumochi-chigai-takanoha` construction | 黒い円の中に、二枚の鷹の羽を白く抜きます。羽は円の真ん中で直角に交差させ、それぞれ垂直から45度傾け、先が右上を向く羽を手前にします。羽は、定規で引いた二本の辺と、羽と同じ幅の半円二つでできます。羽先と羽軸の端は、円のふちのすぐ内側に置きます。羽軸は二本の黒い線で表します。斑は二か所で、それぞれ四本の黒い山形です。山形の腕は、紙面の縦と横に合わせます。根元の円を羽の内側にあと三回描き、その三本の弧を、綿毛として黒い線で入れます。 | A solid disc with two crossed feathers left white in it, crossed at right angles at the disc's middle, each half a right angle from upright, the one whose tip is at the upper right in front. A feather is two ruled sides and two half circles of its own width, its tip and the end of its shaft just inside the disc's edge. The shaft is two black lines, and two bars of four black chevrons cross the feather, their arms upright and level on the page. The quill end's circle is struck three more times inside the feather, as three black arcs of down. |
 | `kokumochi-chigai-takanoha` source, place | 右頁、三段目、右から二列目「石持違鷹」 | right page, third row, second column from the right: 石持違鷹 |
@@ -43,7 +46,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-chigai-takanoha` name | 丸に違い鷹の羽 (まるにちがいたかのは) | Crossed hawk feathers in a circle |
 | `maru-ni-chigai-takanoha` construction | 直径の約10分の1の太さの輪の中に違い鷹の羽を収め、羽軸の端を輪から細い白線一本分だけ離します。羽の先はそれより少し内側です。 | The crossed feathers inside a ring about a tenth of the diameter thick, the ends of their shafts a narrow white line from it and their tips a little further in. |
 | `maru-ni-chigai-takanoha` source, place | 右頁、一段目、右から一列目「丸にちがひ鷹」 | right page, first row, first column from the right: 丸にちがひ鷹 |
+| `maru-ni-chigai-takanoha` family | 浅野 (あさの) | Asano |
 | `maru-ni-chigai-takanoha` family | 菊池 (きくち) | Kikuchi |
+| `maru-ni-chigai-takanoha` family source | 浅野 — 播磨屋「浅野氏」に丸に違い鷹の羽が載っています。 | Asano — Harimaya shows crossed hawk feathers in a ring for the Asano clan |
+| `maru-ni-chigai-takanoha` family source | 浅野 — 日本語版ウィキペディア「鷹の羽」に赤穂浅野家の紋として丸に違い鷹の羽が載っています。 | Asano — Japanese Wikipedia, Hawk-feather crests, records the ringed form for the Ako house |
 | `maru-ni-chigai-takanoha` family source | 菊池 — 日本語版ウィキペディア「菊池氏」。家紋は並び鷹の羽。陸奥では丸に並び鷹の羽・丸に違い鷹の羽 | Kikuchi — Japanese Wikipedia, Kikuchi clan: crest 並び鷹の羽, and in Mutsu 丸に並び鷹の羽 and 丸に違い鷹の羽 |
 | `maru-ni-hitotsu-takanoha` name | 丸に一つ鷹の羽 (まるにひとつたかのは) | One hawk feather in a circle |
 | `maru-ni-hitotsu-takanoha` construction | 直径の約10分の1の太さの輪の内側に、鷹の羽を一枚、先を上にして立てます。羽は、定規で引いた二本の辺と、半円より少し平たい二つの弧でできます。羽軸は、端から端まで通る二本の白線で表します。斑は二か所で、真ん中より上に三本、下に四本の白い山形を、頂点を羽軸の上に置き、腕を羽先のほうへ上げて入れます。根元の弧を羽の内側にあと二回描き、その二本の弧を綿毛として白く抜きます。 | One hawk feather standing upright, tip up, inside a ring about a tenth of the diameter thick. The feather is two ruled sides and two arcs a little flatter than half circles. Its shaft is two white lines from end to end. A bar of three white chevrons crosses it above the middle and a bar of four below, their points on the shaft and their arms rising towards the tip. The quill end's arc is struck twice more inside the feather, as two white arcs of down. |
