@@ -6,6 +6,7 @@ import { defineCrest } from "./util.ts";
 import { dakiNantenBuild } from "./drawn/daki-nanten.ts";
 import { edaMaruNantenBuild } from "./drawn/eda-maru-nanten.ts";
 import { kikkoNantenBuild } from "./drawn/kikko-nanten.ts";
+import { mitsuOiNantenBuild } from "./drawn/mitsu-oi-nanten.ts";
 
 export const mitsuNanten = defineCrest({
   id: "mitsu-nanten",
@@ -108,4 +109,23 @@ export const kikkoNanten = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, third row, fourth column from the right: 亀甲南天", ja: "左頁、三段目、右から四列目「亀甲南天」" }, read: "2026-12-22", measured: true },
   placementBuild: { module: new URL("./drawn/kikko-nanten.ts", import.meta.url), export: "kikkoNantenBuild" },
   build: kikkoNantenBuild,
+});
+
+export const mitsuOiNanten = defineCrest({
+  id: "mitsu-oi-nanten",
+  name: { en: "Three chasing nandina", ja: "三つ追い南天" },
+  reading: "みつおいなんてん",
+  romaji: "mitsu oi nanten",
+  frame: "none",
+  motifs: [{ motif: "nanten", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッおひ南天"],
+  construction: {
+    en: "Three nodes stand on a circle, a third of a turn apart. From each, two leaves lie along the circle, one long veined leaf points towards the next node and a stem with seven berries runs towards the centre.",
+    ja: "円の上に三つの節を三等分に置きます。それぞれの節から、円に沿う葉を二枚、次の節のほうへ向かう葉脈のある長い葉を一枚、中心へ向かう七つの実の枝を一本出します。",
+  },
+  measured: "Frame 23 gives nodes about 16 units in radius on a circle of 96. The rim leaves are about 24 units deep at their middle, with a vein half way. The long leaf runs about 100 units from under its node. The seven berries of each spray, about 5 units in radius, are the mean of the three sprays turned onto one another. The three units differ by a few units in the cell and are drawn the same. The cell draws only half of the top long leaf, and it is drawn whole like the other two.",
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, second row, fourth column from the right: 三ッおひ南天", ja: "左頁、二段目、右から四列目「三ッおひ南天」" }, read: "2026-12-22", measured: true },
+  placementBuild: { module: new URL("./drawn/mitsu-oi-nanten.ts", import.meta.url), export: "mitsuOiNantenBuild" },
+  build: mitsuOiNantenBuild,
 });
