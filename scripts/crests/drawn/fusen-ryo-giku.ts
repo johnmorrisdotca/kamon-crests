@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, arcTo, carve, carveWhere, disc, inside, mirrored, moved, onCircle, reversedRun, rotated, seg, shortArc, thickSeg, toPath, vadd, vmul, vsub, vunit } from "../../construct/compass.ts";
+import { DEG, arcTo, carve, carveWhere, circleCircle, disc, inside, mirrored, moved, nearest, onCircle, reversedRun, rotated, seg, shortArc, thickSeg, toPath, vadd, vmul, vsub, vunit } from "../../construct/compass.ts";
 import type { Circle, Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { fillPart, layerParts } from "../library/layers.ts";
@@ -12,22 +12,49 @@ const LINE = 2.4;
 const origin: V = [0, 0];
 const quarters = [0, 90, 180, 270];
 
-/** A fan's petals: the lean of each from the fan's middle, half its wedge and its length from the hub's centre on the ring. */
-const FAN: readonly [lean: number, half: number, reach: number][] = [[0, 21, 38], [32.5, 11.5, 43.5], [50.5, 6.5, 55], [63, 6, 67]];
+/** A fan: each petal's lean from the fan's middle, half its wedge and its length from the hub's centre on the ring; then the lean where the rim petal starts and how far along that line its round end begins. The rim petal's outer edge is the ring, and its round end touches the line and the ring. */
+interface Fan {
+  petals: readonly [lean: number, half: number, reach: number][];
+  rimFrom: number;
+  rimAt: number;
+}
+const CROWN: Fan = { petals: [[0, 21, 38], [32.5, 11.5, 43.5], [50.5, 6.5, 55]], rimFrom: 57, rimAt: 61 };
+const FLANK: Fan = { petals: [[15, 15, 33], [45, 15, 45]], rimFrom: 60, rimAt: 57 };
 const HUB: V = [0, R];
 const HUB_RADIUS = 10;
 
-const fan = (): Region[] => {
+const fan = ({ petals: wedges, rimFrom, rimAt }: Fan): Region[] => {
   const fence = disc(origin, R);
   const heart = disc(HUB, HUB_RADIUS);
-  const petals = FAN.flatMap(([lean, half, reach]) => {
-    const { region } = chrysanthemumPetal(HUB_RADIUS + WHITE, reach, half, WHITE / 2);
+  const base = HUB_RADIUS + WHITE;
+  const petals = wedges.flatMap(([lean, half, reach]) => {
+    const { region } = chrysanthemumPetal(base, reach, half, WHITE / 2);
     const sides = lean === 0 ? [0] : [lean, -lean];
 
     return sides.map((side) => region.map((piece) => moved(rotated(piece, (180 + side) * DEG), HUB)));
   });
+  const along: V = [Math.sin(rimFrom * DEG), -Math.cos(rimFrom * DEG)];
+  const across: V = [Math.cos(rimFrom * DEG), Math.sin(rimFrom * DEG)];
+  const onLine = (s: number): V => vadd(vadd(HUB, vmul(across, WHITE / 2)), vmul(along, s));
+  const shoulder = onLine(rimAt);
+  const radius = (R ** 2 - shoulder[0] ** 2 - shoulder[1] ** 2) / (2 * (shoulder[0] * across[0] + shoulder[1] * across[1] + R));
+  const cap: Circle = { c: vadd(shoulder, vmul(across, radius)), r: radius };
+  const ring: Circle = { c: origin, r: R };
+  const foot = onLine(Math.sqrt(base ** 2 - (WHITE / 2) ** 2));
+  const onRing = vmul(vunit(cap.c), R);
+  const corner = nearest(circleCircle(origin, R, HUB, base), [R, R]);
+  const rim: Region = [
+    seg(foot, shoulder),
+    arcTo(cap, shoulder, onRing, true),
+    arcTo(ring, onRing, corner, true),
+    arcTo({ c: HUB, r: base }, corner, foot, false),
+  ];
 
-  return carveWhere([...petals.flat(), ...heart, ...fence], (p) => inside(fence, p) && (inside(heart, p) || petals.some((petal) => inside(petal, p))));
+  return [
+    ...carveWhere([...petals.flat(), ...heart, ...fence], (p) => inside(fence, p) && (inside(heart, p) || petals.some((petal) => inside(petal, p)))),
+    rim,
+    rim.map(mirrored),
+  ];
 };
 
 /** A petal of the middle flower: ruled sides, a shallow round end and small round corners. */
@@ -97,8 +124,10 @@ export const fusenRyoGikuBuild = (c: Builder): void => {
   c.guideCircle(C0, R);
   c.guideSpokes(8);
   c.fill(motif, toPath([disc(origin, R), disc(origin, R - LINE)], { k: 1 }), "evenodd");
-  const border = fan();
-  for (const turn of quarters) c.fill(motif, toPath(border, { k: 1, turn }), "evenodd");
+  const crown = fan(CROWN);
+  const flank = fan(FLANK);
+  for (const turn of [0, 180]) c.fill(motif, toPath(crown, { k: 1, turn }), "evenodd");
+  for (const turn of [90, 270]) c.fill(motif, toPath(flank, { k: 1, turn }), "evenodd");
   const blade = leaf();
   layerParts(c, () => {
     for (const turn of quarters) fillPart(c, motif, blade, { k: 1, turn: turn + 45 });
