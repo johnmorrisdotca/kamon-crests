@@ -361,8 +361,8 @@ modules.push(nasubi);
 import * as basho from "./basho.ts";
 modules.push(basho);
 
-import * as maruNiWariHosoHiiragi from "./maru-ni-wari-hoso-hiiragi.ts";
-modules.push(maruNiWariHosoHiiragi);
+import * as maruNiWariHiiragi from "./maru-ni-wari-hiiragi.ts";
+modules.push(maruNiWariHiiragi);
 
 import * as kiriTakeZasa from "./kiri-take-zasa.ts";
 modules.push(kiriTakeZasa);
