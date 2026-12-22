@@ -1182,6 +1182,7 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 細輪に花立ち葵 (`hosowa-ni-hana-tachi-aoi`) was measured from frame 36 of the 1892 crest book (left page, third row, second column from the right, 細わに花立葵).
 五つ剣葵 (`itsutsu-ken-aoi`) was measured from frame 36 of the 1892 crest book (left page, second row, first column from the right, 五ッけん葵).
 立ち葵菱 (`tachi-aoi-bishi`) was measured from frame 36 of the 1892 crest book (left page, third row, fourth column from the right, 立あふひびし).
+裏花葵 (`ura-hana-aoi`) was measured from frame 36 of the 1892 crest book (left page, second row, second column from the right, うら花あふひ).
 雪持ち根笹 (`yukimochi-ne-zasa`) was measured from frame 38 of the 1892 crest book (right page, fourth row, first column from the right, ゆきもち根さゝ).
 雪持ち熊笹 (`yukimochi-kuma-zasa`) was measured from frame 38 of the 1892 crest book (right page, first row, first column from the right, ゆきもちくまささ).
 結び笹 (`musubi-sasa`) was measured from frame 37 of the 1892 crest book (left page, fourth row, third column from the right, むすびささ).

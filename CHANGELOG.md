@@ -13,6 +13,7 @@ All notable changes to this project are written here. The format follows
 - **細輪に花立ち葵 (`hosowa-ni-hana-tachi-aoi`).** A standing hollyhock in flower inside a ring: a star flower on an upright stem, a bud above it and a leaf on a curved branch each side, from frame 36 of the 1892 crest book. 1892年の紋帳の36コマから、輪の中に、まっすぐな茎の先に星形の花とつぼみをつけ、左右の曲がった枝に葉を一枚ずつつけた立ち葵を描きました。
 - **五つ剣葵 (`itsutsu-ken-aoi`).** Five hollyhock leaves around a round centre with a sword between each pair, from frame 36 of the 1892 crest book. 1892年の紋帳の36コマから、丸い中心のまわりに葵の葉を五枚置き、葉の間に剣を一本ずつ伸ばした紋を描きました。
 - **立ち葵菱 (`tachi-aoi-bishi`).** A standing hollyhock drawn to fill a lozenge: three leaves, and a foot that comes to a point at the bottom, from frame 36 of the 1892 crest book. 1892年の紋帳の36コマから、三枚の葉と、下で一点にとがる根元で菱形におさめた立ち葵を描きました。
+- **裏花葵 (`ura-hana-aoi`).** A hollyhock flower seen from behind: six veined petals in a round, with the calyx and its three sepals in the middle, from frame 36 of the 1892 crest book. 1892年の紋帳の36コマから、後ろから見た葵の花を描きました。筋のある六枚の花びらを丸く並べ、まん中にがくと三つのがく片を置きます。
 
 ## [1.18.0] - 2026-12-21
 
