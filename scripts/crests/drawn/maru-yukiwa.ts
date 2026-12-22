@@ -6,7 +6,7 @@
 // little wider than its sixth, so that each overlaps the next by OVERLAP and no seam shows between them.
 import type { Builder } from "../../construct/builder.ts";
 import { C0, R } from "../../construct/geo.ts";
-import { DEG, carveWhere, disc, rotated, seg, toPath, vdist } from "../../construct/compass.ts";
+import { DEG, bandEdge, carveWhere, disc, rotated, seg, toPath, vdist } from "../../construct/compass.ts";
 import type { Piece, Placing, V } from "../../construct/compass.ts";
 
 const PLACING: Placing = { k: 1 };
@@ -39,9 +39,9 @@ const ink = (p: V): boolean => {
   return inUnit && inside && ears.every((e) => vdist(e, p) > EAR.r);
 };
 
-/** The unit that stands at the top: the disc out to its bumps, less the white round of its ear. */
+/** The unit that stands at the top: the disc out to its bumps, less the white round of its ear. Its two straight sides lie under its neighbours, and are left out of the trace. */
 const unit = ((): Piece[][] => {
-  const outlines: Piece[] = [...bumps.flatMap((b) => disc(b.c, b.r)), ...disc(at(EAR.out, 0), EAR.r), ...[-HALF, HALF].map((deg) => seg([0, 0], at(130, deg)))];
+  const outlines: Piece[] = [...bumps.flatMap((b) => disc(b.c, b.r)), ...disc(at(EAR.out, 0), EAR.r), ...[-HALF, HALF].map((deg) => bandEdge(seg([0, 0], at(130, deg)), seg([0, 0], at(130, deg)), 0, -Math.sign(deg)))];
 
   return carveWhere(outlines, ink);
 })();
