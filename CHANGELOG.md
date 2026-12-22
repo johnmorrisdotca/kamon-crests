@@ -12,6 +12,7 @@ All notable changes to this project are written here. The format follows
 - **丸に違い柊 (`maru-ni-chigai-hiiragi`).** Two holly leaves crossed in a ring, the front leaf parted from the back one by a white line, from frame 44 of the 1892 crest book. 1892年の紋帳の44コマから、輪の中で柊の葉二枚を交差させた紋を描きました。前の葉と後ろの葉の間に白い線を入れます。
 - **糸輪に三つ紅葉 (`itowa-ni-mitsu-momiji`).** Three maple leaves with their tips to the centre and their cut stalks to a narrow ring, from frame 44 of the 1892 crest book. 1892年の紋帳の44コマから、細い輪の中で紅葉三枚の葉先を中心へ向け、短い茎を輪へ向けた紋を描きました。
 - **浮線桜 (`fusen-zakura`).** A cherry blossom in a circle with four more blossoms looking in from the circle and a small bud between each pair, from frame 37 of the 1892 crest book. 1892年の紋帳の37コマから、円の真ん中に桜を置き、円の上下左右からも桜がのぞき、その間に小さなつぼみを置いた紋を描きました。
+- **蕨桜 (`warabi-zakura`).** A cherry blossom whose five petals are bands that curl in at the tips like young bracken, from frame 15 of the 1892 crest book. 1892年の紋帳の15コマから、五枚の花びらを帯で描き、その先を蕨のように内へ巻いた桜の紋を描きました。
 
 ## [1.18.0] - 2026-12-21
 

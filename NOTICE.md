@@ -1426,3 +1426,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 糸輪に三つ紅葉 (`itowa-ni-mitsu-momiji`) was measured from [frame 44 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/44) (left page, second row, fourth column from the right, 糸に三ッもみぢ), read on 2026-12-22. 1892年の紋帳44コマ（左頁、二段目、右から四列目「糸に三ッもみぢ」）を2026年12月22日に読み、寸法を測りました。
 
 浮線桜 (`fusen-zakura`) was measured from [frame 37 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/37) (right page, fourth row, second column from the right, ふせんさくら), read on 2026-12-22. 1892年の紋帳37コマ（右頁、四段目、右から二列目「ふせんさくら」）を2026年12月22日に読み、寸法を測りました。
+
+蕨桜 (`warabi-zakura`) was measured from [frame 15 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/15) (right page, fourth row, second column from the right, ワらびさくら), read on 2026-12-22. 1892年の紋帳15コマ（右頁、四段目、右から二列目「ワらびさくら」）を2026年12月22日に読み、寸法を測りました。
