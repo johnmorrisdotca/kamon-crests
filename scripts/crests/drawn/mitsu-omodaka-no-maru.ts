@@ -36,24 +36,25 @@ const END: V = [70, 52];
 const STEM = bowedArc([12, 60.5], END, 5);
 if (STEM.t !== "A") throw new Error("the sprig's stem is an arc");
 const along = (t: number): V => onCircle(STEM.c, STEM.r, STEM.a0 + (STEM.a1 - STEM.a0) * t);
-const FLOWERS: [from: number, centre: V][] = [[0.1, [25.5, 79.5]], [0.32, [43, 75]], [0.6, [58.5, 67]], [0.28, [38.5, 48.5]], [0.5, [53, 46]]];
+const FLOWERS: [from: number, centre: V][] = [[0.17, [26.5, 79.5]], [0.32, [43, 75]], [0.6, [58.5, 67]], [0.28, [40.2, 49.8]], [0.5, [54.3, 46.8]]];
 const flower = (from: V, centre: V, size: number): Region[] => {
   const direction = Math.atan2(centre[1] - from[1], centre[0] - from[0]);
   return [0, 120, 240].map((turn) => disc(onCircle(centre, 3.2 * size, direction + turn * DEG), 3.6 * size));
 };
-const sprig = [
+const outside = [bent(TIP, SHOULDER, 3.8, GAP * 2), bent(SHOULDER, SIDE, 4, GAP * 2)];
+const sprig = carve([
   thickArc(STEM.c, STEM.r, 3.6, STEM.a0, STEM.a1), ...flower(along(0.8), END, 1.25),
   ...FLOWERS.flatMap(([from, centre]) => [thickSeg(along(from), centre, 2.6), ...flower(along(from), centre, 1.1)]),
-];
+], [leaf, ...outside]);
 
 export function mitsuOmodakaNoMaruBuild(c: Builder): void {
   const ink = (loops: Region[]): void => c.fill("sword-leaf", toPath(loops, { k: 1 }), "evenodd");
   c.guideCircle(C0, R);
   ink([disc(CENTRE, DISC)]);
-  const face = carve([leaf, ...sprig, ...sprig.map(mirror)], ribs);
+  const face = carve([leaf], ribs);
   for (const turn of [0, 120, 240]) {
     c.group(() => {
-      for (const part of [face, stalks]) ink(part.map((region) => region.map((piece) => rotated(piece, -turn * DEG))));
+      for (const part of [face, stalks, sprig, sprig.map(mirror)]) ink(part.map((region) => region.map((piece) => rotated(piece, -turn * DEG))));
     });
   }
 }
