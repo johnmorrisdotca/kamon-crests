@@ -27,6 +27,11 @@ All notable changes to this project are written here. The format follows
 - **菊に水 (`kiku-ni-mizu`).** A chrysanthemum among leaves on bands of flowing water, with a branch of buds behind it, from frame 39 of the 1892 crest book. 1892年の紋帳の39コマから、流れる水の帯の上に、葉に囲まれた菊と、つぼみのある枝を描きました。
 - **蘭菊 (`ran-giku`).** A chrysanthemum of long petals that twist and curl round an oval heart, vectorised from the らんきく cell (frame 39) of the 1892 crest book. 1892年の紋帳の39コマの「らんきく」から、細長い花びらがねじれて広がる菊を写し取りました。
 - **裏唐牡丹菱 (`ura-kara-botan-bishi`).** A peony seen from behind inside scrolling tendrils set as a lozenge, vectorised from the うら唐牡丹びし cell (frame 9) of the 1892 crest book, the right half mirrored from the left. 1892年の紋帳の9コマの「うら唐牡丹びし」から、裏から見た牡丹を菱の形の唐草で囲んだ紋を写し取りました。右半分は左半分を写した形です。
+- **柊巴 (`hiiragi-tomoe`).** Three holly leaves winding round a small disc as a tomoe, each with its spined edge outward and a white heart and two drops on the line to the next leaf, from frame 44 of the 1892 crest book. 1892年の紋帳の44コマから、小さな丸のまわりに柊の葉三枚を巴の形に巻いた紋を描きました。どの葉もとげのある縁を外に向け、次の葉との境に白いハート形と二つのしずく形を入れます。
+- **丸に違い柊 (`maru-ni-chigai-hiiragi`).** Two holly leaves crossed in a ring, the front leaf parted from the back one by a white line, from frame 44 of the 1892 crest book. 1892年の紋帳の44コマから、輪の中で柊の葉二枚を交差させた紋を描きました。前の葉と後ろの葉の間に白い線を入れます。
+- **糸輪に三つ紅葉 (`itowa-ni-mitsu-momiji`).** Three maple leaves with their tips to the centre and their cut stalks to a narrow ring, from frame 44 of the 1892 crest book. 1892年の紋帳の44コマから、細い輪の中で紅葉三枚の葉先を中心へ向け、短い茎を輪へ向けた紋を描きました。
+- **浮線桜 (`fusen-zakura`).** A cherry blossom in a circle with four more blossoms looking in from the circle and a small bud between each pair, from frame 37 of the 1892 crest book. 1892年の紋帳の37コマから、円の真ん中に桜を置き、円の上下左右からも桜がのぞき、その間に小さなつぼみを置いた紋を描きました。
+- **蕨桜 (`warabi-zakura`).** A cherry blossom whose five petals are bands that curl in at the tips like young bracken, from frame 15 of the 1892 crest book. 1892年の紋帳の15コマから、五枚の花びらを帯で描き、その先を蕨のように内へ巻いた桜の紋を描きました。
 
 ## [1.18.0] - 2026-12-21
 
