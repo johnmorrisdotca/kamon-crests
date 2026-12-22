@@ -376,4 +376,7 @@ modules.push(ineBishi);
 import * as futatsuIne from "./futatsu-ine.ts";
 modules.push(futatsuIne);
 
+import * as dakiAwa from "./daki-awa.ts";
+modules.push(dakiAwa);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

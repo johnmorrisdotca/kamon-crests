@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **抱き粟 (`daki-awa`).** Two millet plants with four ears and long blades embrace in a circle. Vectorised from frame 35 of the 1892 crest book. 穂が四本ある二本の粟が、長い葉と一緒に抱き合って円を作る紋です。1892年の紋帳の35コマから描き起こしました。
 - **二つ稲 (`futatsu-ine`).** Two bound rice sheaves bow round an open centre. Drawn from frame 5 of the 1892 crest book. 結んだ稲の束二つが円を作る紋です。1892年の紋帳の5コマから描きました。
 - **稲菱 (`ine-bishi`).** Two small rice sheaves turn inside a lozenge. Drawn from frame 5 of the 1892 crest book. 菱の中で、小さな稲の束二つが向きを変えて並ぶ紋です。1892年の紋帳の5コマから描きました。
 - **二葉葵 (`futaba-aoi`).** Two hollyhock leaves hang from arching stalks on one twig. Vectorised from frame 36 of the 1892 crest book. 一本の小枝から弓なりに伸びた茎に、葵の葉が二枚下がる紋です。1892年の紋帳の36コマから描き起こしました。
