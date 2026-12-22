@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **The pen inks each outline in about the same time, and the whole ink in about ten seconds.** With `ink-draw="on"` (`inkDraw: true`), no outline takes longer than about 0.6 of a second, a trace or a thickening takes 0.6 to 4 seconds (half that for a repeat), and a crest's ink is held to about 10 seconds. 墨入れは輪郭一本0.6秒まで、家紋全体で十秒ほどになりました。
+
 ## [1.18.0] - 2026-12-21
 
 ### Added
