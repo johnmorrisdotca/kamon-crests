@@ -4,6 +4,7 @@
 import type { Builder } from "../../construct/builder.ts";
 import { arcTo, bowedArc, carveWhere, disc, inside, mirrored, pieceEnd, reversedRun, seg, thickArc, thickSeg, toPath, vadd, vmul, vsub, vunit } from "../../construct/compass.ts";
 import type { Piece, Region, V } from "../../construct/compass.ts";
+import { C0, R } from "../../construct/geo.ts";
 
 const heading = (p: Piece): V => {
   if (p.t === "L") return vunit(vsub(p.b, p.a));
@@ -47,7 +48,7 @@ export function mitsuChaNoMiBuild(c: Builder): void {
   const rim = 154.1;
   const k = 96 / rim;
   const w = 2 / k;
-  c.guideCircle([0, 0], 96);
+  c.guideCircle(C0, R);
   const flip = (loop: Region): Region => reversedRun(loop.map(mirrored));
   const within = (bands: Region[], p: V): boolean => bands.some((each) => inside(each, p));
 
@@ -77,17 +78,16 @@ export function mitsuChaNoMiBuild(c: Builder): void {
 
   // The leaf lies along the rim from the stalk to the point where it meets the next fruit's leaf.
   const tip: V = [rim * Math.sin(Math.PI / 3), rim / 2];
-  const inward: V = [-Math.sin(Math.PI / 3), -0.5];
   const heel = vadd(shoulder, vmul(vunit([corner[1] - shoulder[1], shoulder[0] - corner[0]]), w));
   const edge = run([tip, [100, 74.2], [63, 87.5]]);
   const leaf: Region = [arcTo({ c: [0, 0], r: rim }, tip, corner, true), barEnd, seg(shoulder, heel), bowedArc(heel, [44, 103], -1), seg([44, 103], [63, 87.5]), ...reversedRun(edge)];
-  const vein = run([[120, 82.5], [98, 92], [78, 105], [50, 133]]).map((p) => band(p, w));
-  const meeting = thickSeg(vadd(tip, vmul(inward, -6)), vadd(tip, vmul(inward, 12)), w);
-  const barEdge = band(barEnd, 2 * w);
+  // The vein starts at the line between stalk and leaf and stops short of the tip. That line stops short of the rim.
+  const vein = run([[127, 80.3], [98, 92], [78, 105], [50, 133], [38, 138]]).map((p) => band(p, w));
+  const barEdge = barEnd.t === "A" ? band({ ...barEnd, a0: barEnd.a0 + (Math.sign(barEnd.a1 - barEnd.a0) * 3) / k / barEnd.r }, 2 * w) : band(barEnd, 2 * w);
 
   const fruit = carveWhere([stalk, body, ...stemEdge, ...lines].flat(), (p) => inside(stalk, p) || (inside(body, p) && !within(stemEdge, p) && !within(lines, p)));
   const lobe = carveWhere([cap, body, ...notchEdge].flat(), (p) => inside(cap, p) && !inside(body, p) && !within(notchEdge, p));
-  const blade = carveWhere([leaf, body, barEdge, meeting, ...bodyEdge, ...vein].flat(), (p) => inside(leaf, p) && !inside(body, p) && !inside(barEdge, p) && !inside(meeting, p) && !within(bodyEdge, p) && !within(vein, p));
+  const blade = carveWhere([leaf, body, barEdge, ...bodyEdge, ...vein].flat(), (p) => inside(leaf, p) && !inside(body, p) && !inside(barEdge, p) && !within(bodyEdge, p) && !within(vein, p));
 
   for (const turn of [0, 120, 240]) {
     const fill = (loops: Region[]): void => c.fill("tea-fruit", toPath(loops.map(reversedRun), { k, turn }), "evenodd");
