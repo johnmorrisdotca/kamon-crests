@@ -578,7 +578,6 @@ export default {
     "kawari-kame-no-maru": "변형 거북의 원형",
     "oikake-futatsu-kame": "서로 뒤쫓는 거북 둘",
     "horai-kame": "봉래 거북",
-    "kudari-kame": "내려가는 거북",
     "karigane": "기러기",
     "kokumochi-musubi-karigane": "검은 원 위의 매듭 기러기",
     "musubi-karigane": "매듭 기러기",

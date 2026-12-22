@@ -578,7 +578,6 @@ export default {
     "kawari-kame-no-maru": "變體龜形圓",
     "oikake-futatsu-kame": "兩隻首尾相隨的龜",
     "horai-kame": "蓬萊龜",
-    "kudari-kame": "下行龜",
     "karigane": "雁",
     "kokumochi-musubi-karigane": "黑圓底上打結的雁",
     "musubi-karigane": "打結的雁",

@@ -578,7 +578,6 @@ export default {
     "kawari-kame-no-maru": "Círculo de tortuga, variante",
     "oikake-futatsu-kame": "Dos tortugas que se persiguen",
     "horai-kame": "Tortuga de Hōrai",
-    "kudari-kame": "Tortuga descendente",
     "karigane": "Ganso salvaje",
     "kokumochi-musubi-karigane": "Ganso salvaje anudado sobre disco negro",
     "musubi-karigane": "Ganso salvaje anudado",

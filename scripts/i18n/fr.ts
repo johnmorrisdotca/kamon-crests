@@ -578,7 +578,6 @@ export default {
     "kawari-kame-no-maru": "Cercle de tortue, variante",
     "oikake-futatsu-kame": "Deux tortues se poursuivant",
     "horai-kame": "Tortue de Hōrai",
-    "kudari-kame": "Tortue descendante",
     "karigane": "Oie sauvage",
     "kokumochi-musubi-karigane": "Oie sauvage nouée sur disque noir",
     "musubi-karigane": "Oie sauvage nouée",

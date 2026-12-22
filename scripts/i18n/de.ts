@@ -578,7 +578,6 @@ export default {
     "kawari-kame-no-maru": "Abgewandelter Schildkrötenkreis",
     "oikake-futatsu-kame": "Zwei Schildkröten, die einander folgen",
     "horai-kame": "Hōrai-Schildkröte",
-    "kudari-kame": "Absteigende Schildkröte",
     "karigane": "Wildgans",
     "kokumochi-musubi-karigane": "Geknotete Wildgans auf schwarzer Scheibe",
     "musubi-karigane": "Geknotete Wildgans",
