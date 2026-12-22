@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **折り杜若 (`ori-kakitsubata`).** A bent spray of iris with one open flower and one partly closed flower, from frame 17 of the 1892 crest book. 1892年の紋帳の17コマから、開いた花と半開きの花が付く折り杜若を描きました。
+
 ## [1.19.0] - 2026-12-22
 
 ### Added

@@ -1296,6 +1296,8 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 向かい杜若菱 (`mukai-kakitsubata-bishi`) was measured from frame 17 of the 1892 crest book (left page, first row, first column from the right).
 
 一つ杜若 (`hitotsu-kakitsubata`) was measured from frame 17 of the 1892 crest book (left page, third row, first column from the right).
+折り杜若 (`ori-kakitsubata`) was vectorised from [frame 17](https://dl.ndl.go.jp/pid/780550/1/17) of the 1892 crest book (left page, fourth row, first column from the right, 折り杜若), read 2026-12-22. / 2026年12月22日に17コマ左頁、四段目、右から一列目「折り杜若」を描き起こしました。
+
 杜若花の丸 (`kakitsubata-hana-no-maru`) was measured from frame 17 of the 1892 crest book (left page, second row, first column from the right).
 
 三つ寄せ茶の実 (`mitsu-yose-cha-no-mi`) was measured from frame 12 of the 1892 crest book (left page, fourth row, third column from the right).
