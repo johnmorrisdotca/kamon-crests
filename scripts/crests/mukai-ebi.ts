@@ -15,7 +15,7 @@ export const mukaiEbi = defineCrest({
   measured: "Two lobsters form a circle, one head at lower left and the other at upper right. Each has three arched shell plates, a two-lobed tail, three bent visible legs, and feelers that follow the outside and bend back through the middle. The paired bodies differ a little in the print. The rebuilt left unit is used at both places, with exactly 180 degrees between them, and the marks on their plates are spaced evenly.",
   construction: {
     en: "Lay two opposite lobsters by turning the same ribbed body a half turn. Run one feeler from each head along the outside and bend the other back through the open middle.",
-    ja: "筋のある同じ体を半回転させ、二尾の海老を向かい合わせます。それぞれの頭から一本の触角を外へ回し、もう一本を開いた中央へ折り返します。",
+    ja: "節のある同じ形の胴を半回転させて、二尾の海老を向かい合わせます。それぞれの頭から一本の触角を外へ回し、もう一本を開いた中央へ折り返します。",
   },
   build: mukaiEbiBuild,
 });

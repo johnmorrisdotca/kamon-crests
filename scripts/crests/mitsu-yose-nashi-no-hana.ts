@@ -17,7 +17,7 @@ export const mitsuYoseNashiNoHana = defineCrest({
   },
   note: {
     en: "Scaled from frame 24 about (3260, 751), at 100/167 units per frame pixel. The flower hearts sit 54 units out at exact thirds. The top blossom supplies the averaged pairs of long petals (70 units), short petals (38 units) and rear lobes. The white separations and rays use the package’s 1.6-unit hairline.",
-    ja: "24コマの中心座標 (3260, 751) を基準に、1ピクセルを100/167単位として測りました。花の中心を半径54の円に三等分して置きます。上の花から、長い花びら（70単位）、短い花びら（38単位）、奥の裂片を、それぞれの平均で描きました。花びらの間と筋の白は、このパッケージの細線の幅1.6単位です。",
+    ja: "24コマの中心座標 (3260, 751) を基準に、1ピクセルを100/167単位として測りました。花の中心は、半径54の円の上に等しい間隔で置きました。上の花をもとに、長い花びら（70単位）と短い花びら（38単位）はそれぞれ二枚の平均を取り、奥の裂片も平均して描きました。花びらの間と筋の白は、このパッケージの細線の幅1.6単位です。",
   },
   source: {
     ...SHINSEN_MONCHO, frame: 24, read: "2026-12-22", measured: true,

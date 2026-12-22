@@ -561,7 +561,7 @@ export const WARRIOR_HOUSES: readonly WarriorHouse[] = [
   },
   {
     id: "sanada", en: "Sanada", ja: "真田", reading: "さなだ",
-    about: { en: "A Sengoku house of Shinano that later ruled Matsushiro.", ja: "信濃の戦国時代の武家で、のちに松代藩を治めました。" },
+    about: { en: "A Sengoku house of Shinano that later ruled Matsushiro.", ja: "戦国時代の信濃の武家で、のちに松代藩を治めました。" },
     crests: [
       { id: "musubi-karigane", sources: [
         { title: WIKIPEDIA, url: "https://ja.wikipedia.org/wiki/%E7%9C%9F%E7%94%B0%E6%B0%8F" },
