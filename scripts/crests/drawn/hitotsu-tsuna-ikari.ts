@@ -101,7 +101,7 @@ export const hitotsuTsunaIkariBuild = (c: Builder): void => {
   c.group(() => layerParts(c, () => {
     cordBand.build(c, onCircle([0, 0], rim, (foot - 90) * DEG), 90 - foot, (360 - 2 * foot) * DEG * rim, {
       motif, width: 6, paper: PAPER, twist: { pitch: 6.85, angle: 32 },
-      runs: [{ length: 1, bend: -174 }, { length: 1, bend: -174 }],
+      runs: [{ length: 1, bend: foot - 180 }, { length: 1, bend: foot - 180 }],
     });
     end(c, 1);
     end(c, -1);
