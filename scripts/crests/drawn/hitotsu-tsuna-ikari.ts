@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, angleOf, arcTo, carve, carveWhere, disc, inside, lineLine, mirrored, onCircle, seg, thickSeg, vdist, vsub } from "../../construct/compass.ts";
+import { DEG, angleOf, arcTo, carve, carveWhere, disc, inside, lineLine, mirrored, onCircle, seg, thickArc, thickSeg, vdist, vsub } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { measuredBoundary } from "../../construct/measured-boundary.ts";
@@ -71,18 +71,19 @@ function loop(c: Builder, side: 1 | -1): void {
   });
 }
 
-/** The two strands that pass through the eye, kept inside its opening. */
+/** The rope through the eye, kept inside its opening: one twisted strand rising to the right and two short returns curving off its left. */
 function threaded(): Region[] {
   const opening = disc(eye, hole - PAPER);
   const along: V = [Math.cos(38 * DEG), Math.sin(38 * DEG)];
   const across: V = [-along[1], along[0]];
-  const strands = [-1, 1].flatMap((side) => {
-    const middle: V = [eye[0] + side * (cord + PAPER) / 2 * across[0], eye[1] + side * (cord + PAPER) / 2 * across[1]];
-    const at = (t: number, s = 0): V => [middle[0] + t * along[0] + s * across[0], middle[1] + t * along[1] + s * across[1]];
-    const cuts = [-10, -5, 0, 5, 10].map((t) => thickSeg(at(t - 1.6 + side, -cord / 2 + PAPER), at(t + 1.6 + side, cord / 2 - PAPER), PAPER));
-    return carve([thickSeg(at(-14), at(14), cord)], cuts);
-  });
-  return carveWhere([...strands.flat(), ...opening], (p) => inside(opening, p) && strands.filter((loop) => inside(loop, p)).length % 2 === 1);
+  const at = (t: number, s = 0): V => [eye[0] + t * along[0] + s * across[0], eye[1] + t * along[1] + s * across[1]];
+  const cuts = [-10, -5, 0, 5, 10].map((t) => thickSeg(at(t - 1.6, -cord / 2 + PAPER), at(t + 1.6, cord / 2 - PAPER), PAPER));
+  const strand = carve([thickSeg(at(-14), at(14), cord)], cuts);
+  const returns = [thickArc(eye, 7.5, 3, 70 * DEG, 145 * DEG), thickArc(eye, 7.5, 3, 160 * DEG, 206 * DEG)];
+  return carveWhere(
+    [...strand.flat(), ...returns.flat(), ...opening],
+    (p) => inside(opening, p) && (strand.filter((loop) => inside(loop, p)).length % 2 === 1 || returns.some((loop) => inside(loop, p))),
+  );
 }
 
 /** One end of the rope: it leaves the ring beside the foot, crosses the upright and rises straight to the knot on the far side. */
