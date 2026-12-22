@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **亀甲南天 (`kikko-nanten`).** Six nandina leaves along the sides of a hexagon, tied by three clasps, round a rosette of four leaves and seventeen berries, from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、三つの留めで結んだ南天の葉六枚で亀甲を作り、中に葉四枚と十七の実を重ねた紋を描きました。
+
 ## [1.18.0] - 2026-12-21
 
 ### Added

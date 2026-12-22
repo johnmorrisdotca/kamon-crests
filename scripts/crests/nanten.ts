@@ -5,6 +5,7 @@ import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
 import { dakiNantenBuild } from "./drawn/daki-nanten.ts";
 import { edaMaruNantenBuild } from "./drawn/eda-maru-nanten.ts";
+import { kikkoNantenBuild } from "./drawn/kikko-nanten.ts";
 
 export const mitsuNanten = defineCrest({
   id: "mitsu-nanten",
@@ -88,4 +89,23 @@ export const edaMaruNanten = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 24, place: { en: "right page, second row, first column from the right: 枝丸南天", ja: "右頁、二段目、右から一列目「枝丸南天」" }, read: "2026-11-27", measured: true },
   placementBuild: { module: new URL("./drawn/eda-maru-nanten.ts", import.meta.url), export: "edaMaruNantenBuild" },
   build: edaMaruNantenBuild,
+});
+
+export const kikkoNanten = defineCrest({
+  id: "kikko-nanten",
+  name: { en: "Tortoise-shell nandina", ja: "亀甲南天" },
+  reading: "きっこうなんてん",
+  romaji: "kikkō nanten",
+  frame: "none",
+  motifs: [{ motif: "nanten", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: [],
+  construction: {
+    en: "Six leaves lie along the sides of a hexagon, two from each of three clasps set at every other corner. Inside, four veined leaves cross over seventeen berries: one in the middle, four round it and twelve outside.",
+    ja: "六角形の辺に沿って葉を六枚置きます。葉は一つおきの角に置いた三つの留めから二枚ずつ出ます。中には、葉脈のある葉四枚を、十七の実の上に重ねます。実はまん中に一つ、そのまわりに四つ、外に十二です。",
+  },
+  measured: "Frame 23 gives a regular hexagon with a corner at the top. Each side leaf is about 22 units deep at its middle, with its vein about 10 units inside the side. The clasps are bands about 9 units wide that reach 18 units along each side. The rosette is about 50 units in radius, with its leaves 38 degrees from level and reaching 56 units. The cell's sides, leaves and berries are uneven. They are drawn equal, the rosette is centred, and the oval middle berry is drawn round.",
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, third row, fourth column from the right: 亀甲南天", ja: "左頁、三段目、右から四列目「亀甲南天」" }, read: "2026-12-22", measured: true },
+  placementBuild: { module: new URL("./drawn/kikko-nanten.ts", import.meta.url), export: "kikkoNantenBuild" },
+  build: kikkoNantenBuild,
 });
