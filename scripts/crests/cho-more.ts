@@ -1,8 +1,13 @@
 import { SHINSEN_MONCHO } from "./books.ts";
+import { genjiChoBuild } from "./drawn/genji-cho.ts";
 import { ikedaChoBuild } from "./drawn/ikeda-cho.ts";
 import { kawariGenjiChoBuild } from "./drawn/kawari-genji-cho.ts";
 import { korinChoBuild } from "./drawn/korin-cho.ts";
+import { mitsuKochoBuild } from "./drawn/mitsu-kocho.ts";
+import { mitsuYoseChoBuild } from "./drawn/mitsu-yose-cho.ts";
 import { mukaiChoBuild } from "./drawn/mukai-cho.ts";
+import { onbeChoBuild } from "./drawn/onbe-cho.ts";
+import { sayuNoMukaiChoBuild } from "./drawn/sayu-no-mukai-cho.ts";
 import { yoroiChoBishiBuild } from "./drawn/yoroi-cho-bishi.ts";
 import { defineCrest } from "./util.ts";
 
@@ -124,4 +129,124 @@ export const korinCho = defineCrest({
     ja: "羽を立てた蝶を横から見た形です。背の高い手前の前の羽には、縁に沿う線の内側に輪の目を三つと白い葉の形を二つ入れます。左には輪の目が一つと葉の形が二つある奥の羽、右には短い線が五本ある後ろの羽を広げ、その後ろにもう一つの尾を見せます。触角は一本を上で巻き、もう一本を奥の羽の下に通します。下には舌を巻いた丸い頭、手前の脚三本、奥の細い脚三本を描きます。",
   },
   build: korinChoBuild,
+});
+
+export const mitsuKocho = defineCrest({
+  id: "mitsu-kocho",
+  name: { en: "Three small butterflies", ja: "三つ小蝶" },
+  reading: "みつこちょう",
+  romaji: "mitsu kochō",
+  frame: "none",
+  motifs: [{ motif: "butterfly", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッこてふ"],
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 34,
+    place: { en: "right page, fourth row, fourth column from the right: 三ッこてふ", ja: "右頁、四段目、右から四列目「三ッこてふ」" },
+    read: "2026-12-22",
+    measured: true,
+  },
+  measured: "Measured from the frame at its full size. The three printed butterflies differ a little, so one is drawn from their mean, with its two sides alike, and turned by exact thirds. The cell's border cuts the lower hindwings, so those follow the upper two. Neighbouring wing tips come close without meeting, as printed.",
+  construction: {
+    en: "Three small butterflies sit round an open middle with their heads inward, each a third of a turn from the next, their wing tips close but not touching. Each has two plain pointed forewings with straight edges, two short hindwings, a round head with two ringed eyes, and a pointed body with one white line down it. Two feelers curl inward from the eyes.",
+    ja: "三羽の小さな蝶を、円を三等分した位置に、頭を中へ向けて置きます。真ん中は広く空け、となり合う羽の先は、ふれずに近づけます。前の羽は模様のない、先のとがった形で、後ろに短い羽がつきます。丸い頭に輪の目を二つ、先のとがった胴に白い線を一本入れ、目から伸びる二本の触角は先を内側へ巻きます。",
+  },
+  build: mitsuKochoBuild,
+});
+
+export const sayuNoMukaiCho = defineCrest({
+  id: "sayu-no-mukai-cho",
+  name: { en: "Left and right facing butterflies", ja: "左右の対い蝶" },
+  reading: "さゆうのむかいちょう",
+  romaji: "sayū no mukai chō",
+  frame: "none",
+  motifs: [{ motif: "butterfly", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["むかひてふ"],
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 34,
+    place: { en: "left page, first row, third column from the right: むかひてふ", ja: "左頁、一段目、右から三列目「むかひてふ」" },
+    read: "2026-12-22",
+    measured: true,
+  },
+  measured: "Measured from the frame at its full size. The print's four quarters differ a little, so each mark is their mean, and the two butterflies and their two sides are exact mirrors. Every printed quarter has two ringed eyes with two short arcs each, a double wavy line, four veins in the forewing and four in the hindwing. The book labels this cell むかひてふ, as it does the side-view pair on its right page; the name here adds 左右 (left and right), after 上下 (upper and lower) in the cell below it.",
+  construction: {
+    en: "Two butterflies seen from above face each other across an open middle, one at the left and one at the right, and their wings make a circle. Each forewing has two ringed eyes with two short arcs below them, a double wavy line and four veins. The hindwing has a scalloped edge and four veins. Two feelers follow the front edges of the wings, and their curled ends meet those of the other butterfly. The book labels it simply 'facing butterflies'.",
+    ja: "上から見た二羽の蝶を左右に置き、広く空けた真ん中をはさんで向かい合わせ、羽で円を作ります。前の羽には、短い弧を二本ずつそえた輪の目を二つ、波形の線を二本、筋を四本入れます。後ろの羽は縁を波形にし、筋を四本入れます。二本の触角は羽の前の縁に沿い、巻いた先が相手の触角の先と出会います。紋帳での名前は「むかひてふ」だけです。",
+  },
+  build: sayuNoMukaiChoBuild,
+});
+
+export const onbeCho = defineCrest({
+  id: "onbe-cho",
+  name: { en: "Onbe butterflies", ja: "遠部蝶" },
+  reading: "おんべちょう",
+  romaji: "onbe chō",
+  frame: "none",
+  motifs: [{ motif: "butterfly", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["遠部てふ"],
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 34,
+    place: { en: "right page, fourth row, first column from the right: 遠部てふ", ja: "右頁、四段目、右から一列目「遠部てふ」" },
+    read: "2026-12-22",
+    measured: true,
+  },
+  measured: "Measured from the frame at its full size. The bodies in the print lean about 3 degrees and its four quarters differ, so each mark is their mean, upright, and the two butterflies and their sides are exact mirrors. Each forewing has two ringed eyes with two short strokes each and five veins; the print's lower right wing has four. Each hindwing has five veins; the print's lower right one has six. The book prints 遠部てふ with no reading beside it; おんべ (Onbe) is our own reading of the name.",
+  construction: {
+    en: "Two butterflies seen from above meet head to head, one upright and one upside down, and their wings make a diamond. Each forewing has two ringed eyes with two short strokes beside them, a double wavy line and five veins, and each hindwing has five veins. The feelers of the two cross at the left and right of the heads and reach the other's wings.",
+    ja: "上から見た二羽の蝶を、頭を向かい合わせて上下に置き、羽で菱の形を作ります。前の羽には、短い線を二本ずつそえた輪の目を二つ、波形の線を二本、筋を五本入れ、後ろの羽にも筋を五本入れます。二羽の触角は頭の左右で交わり、相手の羽までとどきます。",
+  },
+  build: onbeChoBuild,
+});
+
+export const genjiCho = defineCrest({
+  id: "genji-cho",
+  name: { en: "Genji butterfly", ja: "源氏蝶" },
+  reading: "げんじちょう",
+  romaji: "genji chō",
+  frame: "none",
+  motifs: [{ motif: "butterfly", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["源氏てふ"],
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 34,
+    place: { en: "right page, fourth row, third column from the right: 源氏てふ", ja: "右頁、四段目、右から三列目「源氏てふ」" },
+    read: "2026-12-22",
+    measured: true,
+  },
+  measured: "Measured from the frame at its full size. The print's tail leans about 4 degrees to the right and its two sides differ, so each mark is their mean, upright and mirrored. Both printed sides have, in each forewing, one heart, four round spots, two two-lobed bites in the edge, a double wavy line and four double bars. The curl at the top of each middle wing is open to the outside, as on the print's left. In the print the wing's edge line closes the upper bite on both sides; in ours that bite is open.",
+  construction: {
+    en: "The butterfly is seen from above with its head at the bottom and its tail fanned out at the top. Each forewing has a heart, four round spots, two two-lobed bites in its edge, a double wavy line and four long bars by the body. Behind it are a narrow hindwing, a wing that curls over at its end, and one spreading tail with a scalloped top. The body is two rounded sections with arches inside, and below are the flared head, two ringed eyes and two curling feelers.",
+    ja: "頭を下に、尾を上に広げた蝶を、上から見た形です。前の羽には、ハートの形を一つ、丸い点を四つ、縁に二つ山の切れ込みを二か所、波形の線を二本、胴のそばに長い帯を四本入れます。その後ろに、細い羽と、先が巻いた羽と、上の縁が波形の尾を広げます。胴は丸い形を二つ重ね、中に弓形の線を入れます。下には、すその開いた頭、輪の目二つ、先を巻いた触角二本を描きます。",
+  },
+  build: genjiChoBuild,
+});
+
+export const mitsuYoseCho = defineCrest({
+  id: "mitsu-yose-cho",
+  name: { en: "Three gathered butterflies", ja: "三つ寄せ蝶" },
+  reading: "みつよせちょう",
+  romaji: "mitsu yose chō",
+  frame: "none",
+  motifs: [{ motif: "butterfly", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッよせてふ"],
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 34,
+    place: { en: "left page, first row, second column from the right: 三ッよせてふ", ja: "左頁、一段目、右から二列目「三ッよせてふ」" },
+    read: "2026-12-22",
+    measured: true,
+  },
+  measured: "Measured from the frame at its full size. The three printed butterflies differ, and one's legs are blotted, so one butterfly is drawn from the mean of the three and turned by exact thirds. The legs follow the two clear ones, four bent legs each, slightly shortened to stay clear of the next butterfly's feeler. One lower point of the hindwing, seen on one printed butterfly only, is left out.",
+  construction: {
+    en: "Three swallowtails seen from the side gather with their heads at the middle and their wings outward, each a third of a turn from the next. Each has a near forewing with three ringed eyes, a far forewing with two, and a double wavy line in both. A lobed hindwing with four veins shows a second tail behind it. There are two curling feelers, four bent legs, and a round head with a rolled tongue.",
+    ja: "横から見た三羽の揚羽蝶を、頭を真ん中に寄せ、羽を外へ向けて、円を三等分した位置に置きます。手前の前の羽には輪の目を三つ、奥の前の羽には二つ入れ、どちらにも波形の線を二本入れます。筋が四本ある後ろの羽の向こうに、もう一つの尾を見せます。先を巻いた触角が二本、曲がった脚が四本あり、丸い頭には巻いた舌がつきます。",
+  },
+  build: mitsuYoseChoBuild,
 });
