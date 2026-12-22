@@ -6,6 +6,8 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+- Added the generated `docs/coverage/matches.json` with the catalogue crest and match reason for each matched book name. 紋帳の名前に対応する家紋と照合の種類を確認できる、自動生成の `docs/coverage/matches.json` を追加しました。
+
 ## [1.20.0] - 2026-12-22
 
 ### Added

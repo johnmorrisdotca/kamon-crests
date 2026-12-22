@@ -110,6 +110,8 @@ const render = () => {
   $("total-text").textContent = say("cov_total", { have: number(all.have), total: number(all.total) });
   $("total-percent").textContent = percent(all.have, all.total);
   $("total-bar").replaceChildren(bar(all.have, all.total));
+  const book = $("book-total");
+  book.textContent = say("cov_book_total", { have: number(Number(book.dataset.have)), total: number(Number(book.dataset.total)) });
 
   // One bar for each chapter: its name, what is drawn of it, and a press to list only it.
   $("bars").replaceChildren(

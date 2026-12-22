@@ -5,7 +5,7 @@ import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 import process from "node:process";
 
-import { coverage } from "./coverage-data.mjs";
+import { coverage, matchesJson } from "./coverage-data.mjs";
 
 const root = join(import.meta.dirname, "..");
 
@@ -62,6 +62,7 @@ if (import.meta.main) {
   const { total, ours, entries } = data;
   const extras = entries.filter((entry) => entry.extra === true);
   writeFileSync(join(root, "docs", "coverage.md"), coverageMarkdown(data));
+  writeFileSync(join(root, "docs", "coverage", "matches.json"), matchesJson(entries));
   console.log(`docs/coverage.md: ${total.have} of ${total.total} drawn (${percent(total)}); ${extras.length} of our ${ours} crests are in no entry${extras.length === 0 ? "" : `: ${extras.map((entry) => entry.ja).join(", ")}`}.`);
   if (total.have !== ours) {
     console.error(`The counts disagree: ${total.have} drawn, ${ours} crests in the package.`);

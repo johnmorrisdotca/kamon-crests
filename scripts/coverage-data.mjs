@@ -118,6 +118,19 @@ export function match(entries, ours, motifs) {
   return list;
 }
 
+/** The book entries in source order, with one JSON object per line. */
+export function matchesJson(entries) {
+  const rows = entries.filter((entry) => entry.extra !== true).map(({ ja, reading, have, by }) => {
+    let match = null;
+    if (have !== null) {
+      const method = by.replace(/ \(loose\)$/, "");
+      match = { id: have, by: method, quality: by === method ? "exact" : "loose" };
+    }
+    return `  ${JSON.stringify({ ja, reading: reading ?? null, match })}`;
+  });
+  return `[\n${rows.join(",\n")}\n]\n`;
+}
+
 /** The counts of a set of entries: how many, how many drawn, and the tier 1 and tier 2 still missing. */
 export function count(entries) {
   const have = entries.filter((entry) => entry.have !== null).length;
@@ -170,7 +183,14 @@ export function coverageFrom(records, motifs) {
     return { ...chapter, entries: inside, families, ...count(inside) };
   });
 
-  return { entries: marked, chapters, total: count(marked), ours: records.length, emptyBookFamilies: emptyBookFamilies(records) };
+  return {
+    entries: marked,
+    chapters,
+    total: count(marked),
+    bookTotal: count(marked.filter((entry) => entry.extra !== true)),
+    ours: records.length,
+    emptyBookFamilies: emptyBookFamilies(records),
+  };
 }
 
 export async function coverage() {
