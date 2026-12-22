@@ -1,6 +1,7 @@
 import { RING_GAP } from "../construct/builder.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { chuwaNiTachiFukuroBuild } from "./drawn/chuwa-ni-tachi-fukuro.ts";
+import { itowaNiMaruFukuroBuild } from "./drawn/itowa-ni-maru-fukuro.ts";
 import { PAIRED_BAG_REACH, futatsuFukuroBuild, fukuroBuild, hosowaNiFutatsuFukuroBuild, itowaNiKakuFukuroBuild } from "./drawn/fukuro.ts";
 import { defineCrest } from "./util.ts";
 
@@ -99,4 +100,26 @@ export const chuwaNiTachiFukuro = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "left page, fourth row, first column from the right: 中ワニ立ふくろ", ja: "左頁、四段目、右から一列目「中ワニ立ふくろ」" }, read: "2026-11-27", measured: true },
   build: chuwaNiTachiFukuroBuild,
   placementBuild: { module: new URL("./drawn/chuwa-ni-tachi-fukuro.ts", import.meta.url), export: "chuwaNiTachiFukuroBuild" },
+});
+
+export const itowaNiMaruFukuro = defineCrest({
+  id: "itowa-ni-maru-fukuro",
+  name: { en: "Round bag in a thread ring", ja: "糸輪に丸袋" },
+  reading: "いとわにまるふくろ",
+  romaji: "itowa ni maru fukuro",
+  frame: "ring-thread",
+  motifs: [{ motif: "bag", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["糸ワニ丸ふくろ"],
+  construction: {
+    en: "Strike the ring at the width the cell shows. Draw the round pouch from its foot up both sides alike, and the gathered mouth with its folds as the cell has them. Tie the neck with a round knot and two cord loops on each side. Cut the pleats, three scrolls and the small landscape at the foot as white lines.",
+    ja: "糸輪を図の幅で打ちます。丸い袋の胴を底から左右同じ形に引き、口のひだは図のとおりに描きます。首を丸い結び目と左右二つずつの紐の輪で結びます。胴のひだ、三つの渦、下の小さな景色は白い線で入れます。",
+  },
+  measured: "The cell is an outline drawing with a ring about 311 pixels across. The middles of the ring's two printed lines stand 5.7 units apart, so the ring is 5.5 wide. The pouch is 106 wide and reaches 77.5 below the middle. The mouth rises to 85 above it. The upper loops of the bow reach 39 from the upright and the lower loops 47. Every white line is 1.5 wide.",
+  note: {
+    en: "The cloth and the cords are ink and each printed line is a white line. The print's bag stands about 5 units right of the middle of its ring and is centred here. The two sides of the pouch were averaged. The loops of the bow, which the print draws about 2 units higher on the left than on the right, are made alike, and the knot is a plain circle with two crossing lines. The folds of the mouth and the patterns on the cloth keep their unlike sides.",
+    ja: "布と紐を墨にし、図の線は白い線にしました。図の袋は輪の中心より約5右にありますが、ここでは中心に置きました。胴は左右を平均しました。図では紐の輪が左で約2高く、右で低くなっていますが、左右同じ形にし、結び目は丸に二本の線を交差させました。口のひだと布の模様は、図のとおり左右で違います。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "left page, second row, second column from the right: 糸ワニ丸ふくろ", ja: "左頁、二段目、右から二列目「糸ワニ丸ふくろ」" }, read: "2026-12-22", measured: true },
+  build: itowaNiMaruFukuroBuild,
 });

@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **糸輪に丸袋 (`itowa-ni-maru-fukuro`).** A round drawstring bag with its cord tied in a bow, in a thread ring, from frame 32 of the 1892 crest book. 1892年の紋帳の32コマ「糸ワニ丸ふくろ」から、ひもをちょう結びにした丸い袋を糸輪の中に描きました。
+
 ## [1.18.0] - 2026-12-21
 
 ### Added
