@@ -2,6 +2,7 @@ import { SHINSEN_MONCHO } from "./books.ts";
 import { ikedaChoBuild } from "./drawn/ikeda-cho.ts";
 import { kawariGenjiChoBuild } from "./drawn/kawari-genji-cho.ts";
 import { korinChoBuild } from "./drawn/korin-cho.ts";
+import { mitsuKochoBuild } from "./drawn/mitsu-kocho.ts";
 import { mukaiChoBuild } from "./drawn/mukai-cho.ts";
 import { yoroiChoBishiBuild } from "./drawn/yoroi-cho-bishi.ts";
 import { defineCrest } from "./util.ts";
@@ -124,4 +125,28 @@ export const korinCho = defineCrest({
     ja: "羽を立てた蝶を横から見た形です。背の高い手前の前の羽には、縁に沿う線の内側に輪の目を三つと白い葉の形を二つ入れます。左には輪の目が一つと葉の形が二つある奥の羽、右には短い線が五本ある後ろの羽を広げ、その後ろにもう一つの尾を見せます。触角は一本を上で巻き、もう一本を奥の羽の下に通します。下には舌を巻いた丸い頭、手前の脚三本、奥の細い脚三本を描きます。",
   },
   build: korinChoBuild,
+});
+
+export const mitsuKocho = defineCrest({
+  id: "mitsu-kocho",
+  name: { en: "Three small butterflies", ja: "三つ小蝶" },
+  reading: "みつこちょう",
+  romaji: "mitsu kochō",
+  frame: "none",
+  motifs: [{ motif: "butterfly", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッこてふ"],
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 34,
+    place: { en: "right page, fourth row, fourth column from the right: 三ッこてふ", ja: "右頁、四段目、右から四列目「三ッこてふ」" },
+    read: "2026-12-22",
+    measured: true,
+  },
+  measured: "Measured from the frame at its full size. The three printed butterflies differ a little, so one is drawn from their mean, with its two sides alike, and turned by exact thirds. The cell's border cuts the lower hindwings, so those follow the upper two. Neighbouring wing tips come close without meeting, as printed.",
+  construction: {
+    en: "Three small butterflies sit round an open middle with their heads inward, each a third of a turn from the next, their wing tips close but not touching. Each has two plain pointed forewings with straight edges, two short hindwings, a round head with two ringed eyes, and a pointed body with one white line down it. Two feelers curl inward from the eyes.",
+    ja: "三羽の小さな蝶を、円を三等分した位置に、頭を中へ向けて置きます。真ん中は広く空け、となり合う羽の先は、ふれずに近づけます。前の羽は模様のない、先のとがった形で、後ろに短い羽がつきます。丸い頭に輪の目を二つ、先のとがった胴に白い線を一本入れ、目から伸びる二本の触角は先を内側へ巻きます。",
+  },
+  build: mitsuKochoBuild,
 });

@@ -1504,3 +1504,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 対い蝶 (`mukai-cho`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (right page, first row, third column from the right, むかひてふ), read on 2026-12-22. 1892年の紋帳34コマ（右頁、一段目、右から三列目「むかひてふ」）を2026年12月22日に読み、寸法を測りました。
 
 光琳蝶 (`korin-cho`) was measured from [frame 33 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/33) (left page, second row, fourth column from the right, こうりんてふ), read on 2026-12-22. 1892年の紋帳33コマ（左頁、二段目、右から四列目「こうりんてふ」）を2026年12月22日に読み、寸法を測りました。
+
+三つ小蝶 (`mitsu-kocho`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (right page, fourth row, fourth column from the right, 三ッこてふ), read on 2026-12-22. 1892年の紋帳34コマ（右頁、四段目、右から四列目「三ッこてふ」）を2026年12月22日に読み、寸法を測りました。
