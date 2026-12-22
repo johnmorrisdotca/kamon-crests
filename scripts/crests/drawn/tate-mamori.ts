@@ -74,10 +74,10 @@ const dots = [disc([85.5, 17.5], 2.3), thickSeg([85.5, 17.5], [92.5, 16], LINE),
 
 // The stem below the band and its two lobes, with the narrow opening where they part.
 const leftLobeTop = [seg([-6, -17], [-6, -44]), ...line(leaving([-6, -44], [0, -1], [-9.5, -55]), [-18, -65], [-30, -72], [-45, -76.5], [-60, -78], [-71, -75.5])];
-const leftLobeFoot = [via([-71, -75.5], [-55, -88], [-36.5, -90.5]), via([-36.5, -90.5], [-20, -95.5], [-4, -87]), via([-4, -87], [-1.8, -81], [-0.5, -75.5])];
+const leftLobeFoot = [via([-71, -75.5], [-55, -88], [-36.5, -90.5]), via([-36.5, -90.5], [-20, -95.5], [-4, -87]), via([-4, -87], [-1.8, -81], [-0.5, -75.6])];
 const rightLobeTop = [seg([9, -17], [9, -44]), ...line(leaving([9, -44], [0, -1], [12, -57]), [20, -68], [30, -75.5], [42, -82], [52, -84.5], [66.5, -78])];
-const rightLobeFoot = [via([64, -81.5], [50, -88.8], [34, -91]), via([34, -91], [18, -96.5], [4.5, -87]), via([4.5, -87], [2.2, -81], [1, -75.5])];
-const lobes: Region = [...leftLobeTop, ...leftLobeFoot, seg([-0.5, -75.5], [1, -75.5]), ...reversedRun(rightLobeFoot), seg([64, -81.5], [66.5, -78]), ...reversedRun(rightLobeTop), seg([9, -17], [-6, -17])];
+const rightLobeFoot = [via([64, -81.5], [50, -88.8], [34, -91]), via([34, -91], [18, -96.5], [4.5, -87]), via([4.5, -87], [2.2, -81], [1, -75.6])];
+const lobes: Region = [...leftLobeTop, ...leftLobeFoot, seg([-0.5, -75.6], [1, -75.6]), ...reversedRun(rightLobeFoot), via([64, -81.5], [65.4, -79.86], [66.5, -78]), ...reversedRun(rightLobeTop), seg([9, -17], [-6, -17])];
 const loop: Region = [via([0.3, -72.5], [-3, -61], [0.3, -48.5]), via([0.3, -48.5], [3.8, -61], [0.3, -72.5])];
 
 // The thin ring behind the scrolls, wider than it is high: a side arc each way, a flatter arc above and one below, the
