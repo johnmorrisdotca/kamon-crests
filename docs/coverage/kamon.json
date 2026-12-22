@@ -4105,9 +4105,11 @@
   "familyEn": "Palm",
   "tier": 3,
   "sources": [
-   "benricho.org 家紋 index (name only)"
+   "benricho.org 家紋 index (name only)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 42, left page, row 3, column 3 (name only)"
   ],
-  "houses": []
+  "houses": [],
+  "bookSpelling": "しゆろ"
  },
  {
   "ja": "椿の花",
@@ -17784,9 +17786,11 @@
   "familyEn": "Court cap",
   "tier": 3,
   "sources": [
-   "benricho.org 家紋の図鑑 name index (name only)"
+   "benricho.org 家紋の図鑑 name index (name only)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 42, left page, row 2, column 4 (name only)"
   ],
-  "houses": []
+  "houses": [],
+  "bookSpelling": "立ゑぼし"
  },
  {
   "ja": "武家烏帽子",
@@ -38547,22 +38551,7 @@
   "houses": [],
   "bookSpelling": "しゆろびし"
  },
- {
-  "ja": "立ち棕櫚",
-  "reading": "たちしゅろ",
-  "romaji": "tachi shuro",
-  "en": "Upright palm",
-  "chapter": "plants",
-  "family": "棕櫚",
-  "familyReading": "しゅろ",
-  "familyEn": "Palm",
-  "tier": 3,
-  "sources": [
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 42, left page, row 2, column 4 (name only)"
-  ],
-  "houses": [],
-  "bookSpelling": "立しゆろ"
- },
+
  {
   "ja": "抱き棕櫚",
   "reading": "だきしゅろ",

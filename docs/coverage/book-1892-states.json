@@ -6092,7 +6092,10 @@
       ]
     },
     "42-L-3-3": {
-      "status": "held"
+      "status": "drawn",
+      "crestIds": [
+        "shuro"
+      ]
     },
     "42-L-3-4": {
       "status": "held"
@@ -6635,9 +6638,9 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 893,
+      "drawn": 894,
       "missing": 320,
-      "held": 83
+      "held": 82
     },
     "frames": {
       "5": {
@@ -6864,9 +6867,9 @@
       },
       "42": {
         "cells": 32,
-        "drawn": 14,
+        "drawn": 15,
         "missing": 14,
-        "held": 4
+        "held": 3
       },
       "43": {
         "cells": 32,
@@ -7334,9 +7337,9 @@
       },
       "42L": {
         "cells": 16,
-        "drawn": 7,
+        "drawn": 8,
         "missing": 5,
-        "held": 4
+        "held": 3
       },
       "43R": {
         "cells": 16,

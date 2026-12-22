@@ -6,6 +6,14 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **棕櫚 (`shuro`), palm leaf.** Fourteen leaflets, seven a side, spread from a five-sided cap on a short flared stem, each the same narrow blade with a pointed tip and a white midrib, the lowest pair lying almost flat, measured from its own cell in frame 42 of the 1892 crest book (しゆろ, left page, third row, third column from the right). The leaflet is a shared part, so later palm crests are drawn from the same blade. A new motif, `palm` (棕櫚), and a new family, 棕櫚.
+
+### Fixed
+
+- **The coverage list's 立ち棕櫚 is gone.** The book index read the label of frame 42, left page, row 2, column 4 as 立しゆろ; it reads 立ゑぼし, beside a court cap, so that cell now stands for 立て烏帽子 and the plain 棕櫚 entry takes the palm cell, row 3, column 3, whose label reads しゆろ.
+
 ## [1.10.0] - 2026-12-08
 
 ### Added

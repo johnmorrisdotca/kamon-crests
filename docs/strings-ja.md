@@ -108,6 +108,8 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | term `chili-pepper` about | 先のとがった細長い唐辛子の実です。縦に筋があり、先が曲がります。とがった葉を添えて描きます。 | The long pointed pod of the chili pepper, ridged along its length and curved at the tip, drawn with the plant's pointed leaves. |
 | term `mistletoe` | 寄生木 (ほや) | Mistletoe |
 | term `mistletoe` about | ほかの木の枝に生える植物です。上から見た形で、縁が波形の葉を丸く重ねて描きます。 | A plant that grows on the branches of other trees, drawn from above as a round rosette of frilled leaves. |
+| term `palm` | 棕櫚 (しゅろ) | Palm |
+| term `palm` about | 棕櫚の大きな葉です。細長い小さな葉を、柄の先から扇のように広げます。 | The hemp palm, a fan of narrow pleated leaflets spread from the top of its stalk. |
 | term `kerria` | 山吹 (やまぶき) | Kerria |
 | term `kerria` about | 春に黄色い花を咲かせる山吹です。五枚または八重の花びらと、縁がぎざぎざの葉で描きます。 | The yellow spring flower of the kerria bush, drawn with five or many petals and its saw-edged leaves. |
 | term `rock-iris` | 杜若 (かきつばた) | Rock iris |
@@ -383,6 +385,7 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | family `kohone` | 河骨 (こうほね) | Spatterdock (kōhone) |
 | family `sakura` | 桜 (さくら) | Cherry blossom |
 | family `sasa` | 笹 (ささ) | Bamboo grass |
+| family `shuro` | 棕櫚 (しゅろ) | Palm |
 | family `sugi` | 杉 (すぎ) | Cedar |
 | family `sumire` | 菫 (すみれ) | Violet |
 | family `sekichiku` | 石竹 (せきちく) | China pink |
@@ -1235,6 +1238,9 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | `yonezu-zasa` name | 米津笹 (よねづざさ) | Yonezu bamboo grass |
 | `yonezu-zasa` construction | 二羽の雀が九枚の笹の葉の下でくちばしを合わせます。段をなす風切羽を二重の輪の内側いっぱいに広げます。 | Two sparrows meet beak to beak beneath nine bamboo-grass blades. Their tiered flight feathers spread against the inner ring of a double border. |
 | `yonezu-zasa` source, place | 右頁、四段目、右から二列目「米津ささ」 | right page, fourth row, second column from the right: 米津ささ |
+| `shuro` name | 棕櫚 (しゅろ) | Palm leaf |
+| `shuro` construction | 短い柄の先から、細い葉を左右対称に七枚ずつ広げます。葉はどれも同じ、先のとがった細長い形で、真ん中に白い筋を一本入れます。葉は下のものほど短く、いちばん下の二枚はほぼ横に寝ます。葉の付け根は、先を上に向けた五角形の要に集まり、その下の柄はすそを広げて、平らな足になります。 | Fourteen leaflets spread from the top of a short stem, seven on each side, the same on both sides. Every leaflet is the same narrow blade with a pointed tip and a white midrib; they grow shorter toward the bottom, where the lowest pair lie almost flat. Their roots meet a five-sided cap with its point upward, on a stem that flares to a flat foot. |
+| `shuro` source, place | 左頁、三段目、右から三列目「しゆろ」 | left page, third row, third column from the right: しゆろ |
 | `maru-ni-ippon-sugi` name | 丸に一本杉 (まるにいっぽんすぎ) | One cedar in a circle |
 | `maru-ni-ippon-sugi` construction | 輪を打ち、中心線に幹を引きます。樹冠を左右反転した弧で塗り、斜め下へ伸びる枝の切れ込みを白く残します。 | Strike the ring and rule the trunk on its centre line. Fill the crown in mirrored arcs and leave the descending branch cuts white. |
 | `maru-ni-ippon-sugi` source, place | 左頁、一段目、右から一列目「丸ニ一本杉」（寸法を測り、コンパスと定規で描いたもの） | left page, row 1, first column from the right: 丸ニ一本杉 (measured, and drawn with compass and ruler) |
