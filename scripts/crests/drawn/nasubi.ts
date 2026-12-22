@@ -22,6 +22,8 @@ const pen = (run: Piece[], w: number): Region[] => [
 ];
 
 const LINE = 2;
+const ELBOW = 4;
+const RETURN = 3.5;
 
 export function maruNiHaTsukiNasubiBuild(c: Builder): void {
   c.precision(3);
@@ -124,6 +126,14 @@ export function mitsuYoseTsuruNasubiBuild(c: Builder): void {
   const under: V = [-68.5, 47.5];
   const cusp = lineCircle(under, [under[0] + Math.cos(along), under[1] + Math.sin(along)], near.c, near.r).sort((p, q) => p[0] - q[0])[0];
   const heel: V = [-68.5, far.c[1] + Math.sqrt(far.r * far.r - 0.6 * 0.6)];
+  // The inside corner of the fork is rounded: an arc that touches the branch's lower edge and the stem's side.
+  const half = (along + Math.PI / 2) / 2;
+  const reach = ELBOW / Math.tan(half);
+  const elbow = curve(
+    [under[0] + reach * Math.cos(along), under[1] + reach * Math.sin(along)],
+    [under[0] + (ELBOW / Math.sin(half) - ELBOW) * Math.cos(along - half), under[1] + (ELBOW / Math.sin(half) - ELBOW) * Math.sin(along - half)],
+    [under[0], under[1] - reach],
+  );
   const bend = { c: [-56.5, Math.sqrt(76 * 76 - 56.5 * 56.5)] as V, r: 20 };
   const leave: V = [bend.c[0] * OUTER / 76, bend.c[1] * OUTER / 76];
 
@@ -140,8 +150,9 @@ export function mitsuYoseTsuruNasubiBuild(c: Builder): void {
     arcTo({ c: O, r: INNER }, [-top[0], top[1]], fork, true),
     seg(fork, over),
     arcTo(near, over, cusp, false),
-    seg(cusp, under),
-    seg(under, heel),
+    seg(cusp, pieceStart(elbow)),
+    elbow,
+    seg(pieceEnd(elbow), heel),
     arcTo(far, heel, [-76.5, far.c[1]], false),
     seg([-76.5, far.c[1]], [-76.5, bend.c[1]]),
     arcTo(bend, [-76.5, bend.c[1]], leave, false),
@@ -151,7 +162,14 @@ export function mitsuYoseTsuruNasubiBuild(c: Builder): void {
     arcTo({ c: O, r: INNER }, faceEnd, top, true),
   ];
   const seam = pen(lines(crown), LINE);
-  const curl = [...pen([seg(heel, [heel[0], heel[1] - 5])], LINE), ...pen([seg(cusp, [cusp[0] + 5 * Math.cos(along), cusp[1] + 5 * Math.sin(along)])], LINE)];
+  // Where the print's line turns back into each knob: a white line that leaves the stem's edge and curls a third of a turn to the left.
+  const back = (from: V, heading: number): Region[] => {
+    const about: V = [from[0] - RETURN * Math.sin(heading), from[1] + RETURN * Math.cos(heading)];
+    const at = (turn: number): V => [about[0] + RETURN * Math.cos(heading - Math.PI / 2 + turn), about[1] + RETURN * Math.sin(heading - Math.PI / 2 + turn)];
+
+    return pen([curve(from, at(Math.PI / 3), at(2 * Math.PI / 3))], LINE);
+  };
+  const curl = [...back(heel, -Math.PI / 2), ...back(cusp, along)];
   const fruit = carve([disc(heart, 28.4)], [vine, ...seam]);
   const stem = carve([vine], [...seam, ...curl]);
 
