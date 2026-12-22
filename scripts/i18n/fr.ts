@@ -603,6 +603,7 @@ export default {
     "joge-no-musubicho": "Papillons noués, haut et bas",
     "mitsu-hana-cho": "Trois papillons fleuris",
     "yoshida-cho": "Papillons des Yoshida",
+    "yoroi-cho-bishi": "Losange de papillon en armure",
     "hoso-daki-tsuno": "Bois enlacés, fins",
     "chigai-tsuno": "Bois croisés",
     "maru-ni-daki-tsuno": "Bois enlacés dans un cercle",

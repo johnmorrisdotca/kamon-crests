@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **鎧蝶菱 (`yoroi-cho-bishi`).** A butterfly whose spread wings fill a diamond, with four two-lobed bites in each wing's edge. 羽を広げた蝶で菱の形を作り、羽の縁に二つ山の切れ込みを四か所ずつ入れた紋です。
+
 ## [1.21.0] - 2026-12-22
 
 ### Added

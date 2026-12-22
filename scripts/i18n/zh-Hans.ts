@@ -603,6 +603,7 @@ export default {
     "joge-no-musubicho": "上下相对的打结蝴蝶",
     "mitsu-hana-cho": "三只花形蝴蝶",
     "yoshida-cho": "吉田蝴蝶",
+    "yoroi-cho-bishi": "铠蝶菱形",
     "hoso-daki-tsuno": "纤细相抱的鹿角",
     "chigai-tsuno": "交叉的鹿角",
     "maru-ni-daki-tsuno": "圆框内相抱的鹿角",
