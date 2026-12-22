@@ -11,6 +11,7 @@ All notable changes to this project are written here. The format follows
 - **蝶車 (`cho-guruma`).** Six butterfly wings turning as a wheel about a round hub, each with a curled feeler, from the 1892 book’s てふぐるま cell (frame 34). 1892年の紋帳の34コマの「てふぐるま」から、六枚の蝶の羽が車のように回る蝶車を加えました。
 - **三つ狂い蝶 (`mitsu-kurui-cho`).** Three butterflies with their heads together at the centre, from the 1892 book’s 三ッくるひてふ cell (frame 34). 1892年の紋帳の34コマの「三ッくるひてふ」から、三羽の蝶が頭を寄せ合う三つ狂い蝶を加えました。
 - **吉田蝶 (`yoshida-cho`).** Three fan-shaped butterflies round a wheel, from the 1892 book’s よし田てふ cell (frame 34). 1892年の紋帳の34コマの「よし田てふ」から、扇の形の蝶三羽が車を囲む吉田蝶を加えました。
+- **花兎 (`hana-usagi`).** A rabbit among waves inside an arch, from the 1892 book’s 花うさぎ cell (frame 25). 1892年の紋帳の25コマの「花うさぎ」から、上が丸い枠の中で波に囲まれた兎の花兎を加えました。
 
 ## [1.18.0] - 2026-12-21
 

@@ -1424,3 +1424,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 三つ狂い蝶 (`mitsu-kurui-cho`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (left page, third row, first column from the right, 三ッくるひてふ), read on 2026-12-22. 1892年の紋帳34コマ（左頁、三段目、右から一列目「三ッくるひてふ」）を2026年12月22日に読み、寸法を測りました。
 
 吉田蝶 (`yoshida-cho`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (right page, third row, first column from the right, よし田てふ), read on 2026-12-22. 1892年の紋帳34コマ（右頁、三段目、右から一列目「よし田てふ」）を2026年12月22日に読み、寸法を測りました。
+
+花兎 (`hana-usagi`) was measured from [frame 25 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/25) (left page, fourth row, first column from the right, 花うさぎ), read on 2026-12-22. 1892年の紋帳25コマ（左頁、四段目、右から一列目「花うさぎ」）を2026年12月22日に読み、寸法を測りました。
