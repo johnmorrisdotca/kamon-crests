@@ -11,7 +11,7 @@ All notable changes to this project are written here. The format follows
 - **立烏帽子 (`tate-eboshi`).** The standing court cap with a cord and a loop on each side, from the 立ゑぼし cell (frame 42) of the 1892 crest book. 1892年の紋帳の42コマの「立ゑぼし」から、左右に紐と輪のある立烏帽子を描きました。
 - **三つ茶の実 (`mitsu-cha-no-mi`).** Three tea fruits turned towards the centre, their leaves and stalks following one circle, from the 三ッ茶のみ cell (frame 12) of the 1892 crest book. 1892年の紋帳の12コマの「三ッ茶のみ」から、実を中心へ向け、葉と茎の外側が一つの円になる三つ茶の実を描きました。
 - **違い大根 (`chigai-daikon`).** Two daikon with soft, wavy leaves, their roots crossed at the foot, from the ちがひ大根 cell (frame 20) of the 1892 crest book. 1892年の紋帳の20コマの「ちがひ大根」から、やわらかく波うつ葉の大根二本を、根を下で交差させて描きました。
-- **石持ち宝珠 (`kokumochi-hoju`).** A sacred jewel with its band of flames, white on a black disc, from the 石持ほたま cell (frame 21) of the 1892 crest book. 1892年の紋帳の21コマの「石持ほたま」から、黒い円に白く抜いた宝珠と炎を描きました。
+- **石持ち宝珠 (`kokumochi-hoju`).** A sacred jewel with its band of flames, white on a black disc, from the 石持ニほたま cell (frame 21) of the 1892 crest book. 1892年の紋帳の21コマの「石持ニほたま」から、黒い円に白く抜いた宝珠と炎を描きました。
 
 ## [1.18.0] - 2026-12-21
 
