@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **二葉振り分け葵 (`futaba-furiwake-aoi`).** Two hollyhock leaves side by side in a ring, one tip up and one tip down, each on a stalk that sweeps round into the ring, from frame 36 of the 1892 crest book. 1892年の紋帳の36コマから、輪の中に葵の葉を二枚、上向きと下向きに並べ、それぞれの茎が弧を描いて輪につながる紋を描きました。
+
 ## [1.18.0] - 2026-12-21
 
 ### Added

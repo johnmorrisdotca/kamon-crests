@@ -6,6 +6,7 @@ import { defineCrest } from "./util.ts";
 import { mutsuAoiGurumaBuild } from "./drawn/aoi-leaf-wheel.ts";
 import { matsubaAoiBuild } from "./drawn/aoi-pine-needle.ts";
 import { mitsuTsuruAoiBuild } from "./drawn/aoi-vine-leaves.ts";
+import { futabaFuriwakeAoiBuild } from "./drawn/aoi-furiwake.ts";
 
 export const itowaNiItsutsuUraAoi = defineCrest({
   id: "itowa-ni-itsutsu-ura-aoi",
@@ -112,4 +113,22 @@ export const mizuNiAoi = defineCrest({
   measured: "The three leaf stations, rooted stalks and two bends were measured from the 1892 cell. The side leaves mirror one another. Every stem joins the top rail, and all four stream rails carry through both turns.",
   source: { ...SHINSEN_MONCHO, frame: 36, place: { en: "right page, third row, fourth column from the right: 水ニあふひ", ja: "右頁、三段目、右から四列目「水ニあふひ」" }, read: "2026-11-27", measured: true },
   build: mizuNiAoiBuild,
+});
+
+export const futabaFuriwakeAoi = defineCrest({
+  id: "futaba-furiwake-aoi",
+  name: { en: "Two parted hollyhock leaves", ja: "二葉振り分け葵" },
+  reading: "ふたばふりわけあおい",
+  romaji: "futaba furiwake aoi",
+  frame: "none",
+  motifs: [{ motif: "hollyhock", count: 2, arrangement: "radial" }],
+  families: [],
+  aliases: ["二葉ふりわけ葵"],
+  construction: {
+    en: "Two hollyhock leaves stand side by side inside a ring, the left one tip up and the right one tip down, each leaning a little. Each leaf's stalk leaves its notch, sweeps round between two circles and runs into the ring, so that the ring and the two stalks are one piece: the right leaf's stalk goes up and round to the left, the left leaf's down and round to the right. A leaf is a heart: a round lobe each side of the stem and a side ruled from the tip to touch each lobe. A small curl stands beside the stem in each lobe, pointed blades fan from the curl toward the edge with a white line round each, and a bud lies on the middle line.",
+    ja: "輪の中に葵の葉を二枚、横に並べます。左の葉は葉先を上へ、右の葉は葉先を下へ向け、どちらも少し傾けます。それぞれの葉の切れ込みから茎を出し、二つの円の間を弧を描いて回して輪につなぎます。輪と二本の茎は一つの形になります。右の葉の茎は上から左へ、左の葉の茎は下から右へ回ります。葉はハート形で、茎の両側に丸い裂片を一つずつ描き、葉先からそれぞれの裂片に接する直線を定規で引きます。それぞれの裂片の中の茎のそばに小さな渦を一つずつ置き、渦から葉の縁へ向けて先のとがった葉脈を扇のように並べ、それぞれを細い白線で囲み、中央の線の上につぼみ形を置きます。",
+  },
+  measured: "Measured from 二葉ふりわけ葵 in frame 36 of the 1892 crest book (left page, fourth row, first column from the right), at the frame's full size. The unit is 1.69 pixels of the frame: the ring's outer line is 96 from the middle. The book's circle is flattened against the top of its cell (92 up, 96 down and to each side); it is drawn round. The ring's inner line is read 86 to 87 from the middle on the left, the right and the bottom, and drawn 86.5. The cell is the same turned half a turn, and each number is the mean of its two halves. The point between a leaf's curls is read 41 left and 19 down for the left leaf and 43 right and 14 up for the right one, and drawn 41 and 16.5. The tips are 46.7 and 47.2 from there, leaning 10 and 5 degrees: drawn 47 and 7 degrees. A leaf is 81 to 85.5 wide, its lobes end about 16.5 below the point between the curls and its notch is about 9 below it: a lobe is a circle of radius 24 about a point 17.5 to the side and 7.5 up. The curls are about 5 in radius, 9.5 to each side. The bud is about 9 wide and runs from about 8 above the point between the curls to the tip; here it is drawn from 6 to 42, so that the white line round it stays inside the tip. The book's leaf sides bow outward and its blades are of several lengths; here a side is ruled from the tip to touch the lobe, and the six blades a side are the pointed blades of 立ち葵, 0.22 as wide as they are long and starting 6 beyond the curl's circle. In the book the two leaves' outlines touch at the middle and touch the ring's inner line; here a white line parts them. Each stalk is the space between two circles, read along the middle of the book's two lines. The right leaf's stalk in the book runs lower than the left leaf's does when that is turned half a turn, by up to 12 at its middle; the mean of the two is drawn. The stalk's middle line, read through seven points, is a circle of radius 98 about a point 43 left and 24 down, to within 1. The stalk is 6 to 7 wide at the leaf and 8 to 8.5 at the ring: its outer side is a circle of radius 102 about that point, and its inner side a circle of radius 94 about a point 2 to the right of it. The stalks stop a white line short of the lobes, as 立ち葵's stems do. Every white line is the package's hair weight, 1.6 on the page.",
+  source: { ...SHINSEN_MONCHO, frame: 36, place: { en: "left page, fourth row, first column from the right: 二葉ふりわけ葵", ja: "左頁、四段目、右から一列目「二葉ふりわけ葵」" }, read: "2026-12-21", measured: true },
+  build: futabaFuriwakeAoiBuild,
 });
