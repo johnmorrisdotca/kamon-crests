@@ -390,6 +390,26 @@ Every export has a summary, its parameters and what it returns, and an example, 
 | `term(id)` | `/parts` | A part by its id, with its Japanese, reading and a line on what it is. |
 | `paint(svg, options)` | the root | A crest in a colour, on a background, with a title. |
 
+### Tags
+
+Each crest's `tags` list includes its motif families' tags and broader tags. Read
+`TAGS` from `/manifest` for the English and Japanese labels, hiragana readings
+and parent ids.
+
+```ts
+import { TAGS } from "@johnmorrisdotca/kamon-crests/manifest";
+import { facets, findCrests, searchKamon } from "@johnmorrisdotca/kamon-crests/search";
+
+const birds = findCrests({ tag: "bird" });
+const birdLabel = TAGS.find(({ id }) => id === "bird");
+const birdCount = facets().tags.bird;
+const groups = await searchKamon("birds");
+```
+
+Use `findCrests({ tag: ["bird", "insect"] })` to match either tag, or combine a
+tag with other filters. Free-text queries in `findCrests()` and `searchKamon()`
+match tag labels and search words in either language, after exact crest names.
+
 ## Theming
 
 A crest is drawn in the colour of the text around it (`currentColor`), with no background. Set `color` on the crest or on a parent, or give `paint()` or the element a `color`. A page with a dark theme needs nothing more: the crest follows its text. `background` puts a square of a colour behind a crest. The line weights are fixed, so that crests sit together: a thin ring is a thirtieth of the diameter, a medium ring a tenth.

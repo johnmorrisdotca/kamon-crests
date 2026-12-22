@@ -11,10 +11,11 @@ import { statsOf } from "./construct/stats.ts";
 import { stepsModuleSource } from "./steps-module.ts";
 import { bookData, writeBookStates } from "./book-data.mjs";
 import { ALL } from "./crests/index.ts";
-import { CHAPTERS, FAMILIES, placeAll } from "./crests/families.ts";
+import { CHAPTERS, FAMILIES, placeAll, tagsForCrest } from "./crests/families.ts";
 import { NUMBERS } from "./crests/numbers.ts";
 import { RENAMED } from "./crests/renamed.ts";
 import { COUNT_WORDS, DESCRIBED_PARTS, FAMILY_SEARCH_TERMS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, OLD_KANJI, RING_WORDS, STOP_WORDS } from "./crests/search-terms.ts";
+import { TAG_DEFINITIONS, expandTags } from "./crests/tags.ts";
 import { USED_BY } from "./crests/used-by.ts";
 import { WARRIOR_HOUSES } from "./crests/warrior-houses.ts";
 import { BUDGET_BYTES, CEILING_BYTES } from "./data-config.ts";
@@ -156,20 +157,22 @@ export { svg };
   );
   writeFileSync(`src/steps/${def.id}.ts`, await stepsModuleSource(HEADER, def, construction));
   const secondsGuide = construction.guides.length;
+  const place = placeOf(def.id);
   records.push({
     id: def.id,
     no: numbers[def.id],
     ...currentOf(ledger[def.id]),
     name: { en: def.name.en, ja: def.name.ja, reading: def.reading, romaji: def.romaji },
-    family: placeOf(def.id).family,
-    familyReading: (familyOf.get(placeOf(def.id).family) as { reading: string }).reading,
-    base: placeOf(def.id).base,
-    variantKind: placeOf(def.id).variantKind,
-    variantRank: placeOf(def.id).variantRank,
+    family: place.family,
+    familyReading: (familyOf.get(place.family) as { reading: string }).reading,
+    base: place.base,
+    variantKind: place.variantKind,
+    variantRank: place.variantRank,
     origin: def.variantSource === undefined ? "book" : "variant",
     frame: def.frame,
     motifs: def.motifs,
     families: def.families,
+    tags: tagsForCrest(def, place.family),
     aliases: def.aliases ?? [],
     ...(def.note === undefined ? {} : { note: def.note }),
     usedBy: USED_BY[def.id] ?? [],
@@ -180,8 +183,7 @@ export { svg };
     stats: statsOf(made),
     ...(redrawing ? { redrawing: true } : {}),
   });
-  const place = placeOf(def.id);
-  lines.push(`| ${numbers[def.id]} | \`${def.id}\`${def.variantSource === undefined ? "" : " *variant*"} | ${def.name.ja} | ${def.name.en} | ${place.family} | ${place.variantKind} | ${def.frame} | ${def.motifs.map((use) => `${use.motif} ×${use.count}`).join(", ")} | ${bytesOf(svg)} |`);
+  lines.push(`| ${numbers[def.id]} | \`${def.id}\` | ${def.variantSource === undefined ? "book" : "variant"} | ${def.name.ja} | ${def.name.en} | ${place.family} | ${place.variantKind} | ${def.frame} | ${def.motifs.map((use) => `${use.motif} ×${use.count}`).join(", ")} | ${bytesOf(svg)} |`);
 }
 
 const { index: bookIndex, states: bookStates, links: bookLinks } = writeBookStates(built.map(({ def }) => ({ id: def.id, no: numbers[def.id], source: def.source, origin: def.variantSource === undefined ? "book" : "variant" })));
@@ -239,10 +241,10 @@ ${ids.map((id) => `  ${JSON.stringify(id)}: () => import("../steps/${id}.js"),`)
 writeFileSync("src/data/names.data.ts", `${HEADER}\n/** Each crest's name: English, then Japanese. Small, so that the element and the lookups can name a crest without the whole manifest. */\nexport const NAMES: Record<string, readonly [string, string]> = ${JSON.stringify(Object.fromEntries(built.map(({ def }) => [def.id, [def.name.en, def.name.ja]])))};\n`);
 writeFileSync(
   "src/data/families.data.ts",
-  `${HEADER}import type { Chapter, MotifFamily } from "../manifest.types";\n\n/** The crest books' ${CHAPTERS.length} chapters, in their order. */\nexport const CHAPTER_LIST: readonly Chapter[] = ${JSON.stringify(CHAPTERS)};\n\n/** Every motif family, in the books' order: by chapter, then by the reading of its name. */\nexport const FAMILY_LIST: readonly MotifFamily[] = ${JSON.stringify(familyOrder.map((one) => ({ id: one.id, chapter: one.chapter, ja: one.ja, reading: one.reading, en: one.en, base: one.base })))};\n`,
+  `${HEADER}import type { Chapter, CrestTag, MotifFamily } from "../manifest.types";\n\n/** The crest books' ${CHAPTERS.length} chapters, in their order. */\nexport const CHAPTER_LIST: readonly Chapter[] = ${JSON.stringify(CHAPTERS)};\n\n/** Every motif family, in the books' order: by chapter, then by the reading of its name. */\nexport const FAMILY_LIST: readonly MotifFamily[] = ${JSON.stringify(familyOrder.map((one) => ({ ...one, tags: expandTags(one.tags) })))};\n\n/** The catalogue's tag vocabulary. */\nexport const TAG_LIST: readonly CrestTag[] = ${JSON.stringify(TAG_DEFINITIONS.map(({ search: _search, ...tag }) => tag))};\n`,
 );
 writeFileSync("src/data/warrior-houses.data.ts", `${HEADER}import type { WarriorHouse } from "../manifest.types";\n\nexport const WARRIOR_HOUSE_LIST: readonly WarriorHouse[] = ${JSON.stringify(WARRIOR_HOUSES)};\n`);
-writeFileSync("src/data/records.data.ts", `${HEADER}import type { CrestRecord } from "../manifest.types";\n\n/** Every crest's record: names, parts, families, who uses it, and how big its drawing is. */\nexport const RECORDS: readonly CrestRecord[] = ${JSON.stringify(records)};\n`);
+writeFileSync("src/data/records.data.ts", `${HEADER}import type { CrestRecord } from "../manifest.types";\n\n/** Every crest's record: names, parts, families, tags, who uses it, and how big its drawing is. */\nexport const RECORDS: readonly CrestRecord[] = ${JSON.stringify(records)};\n`);
 writeSimilar(records, built.map(({ svg }) => svg), libraryUsage);
 
 mkdirSync("docs", { recursive: true });
@@ -278,6 +280,7 @@ ${over.map(({ def, svg }) => `| \`${def.id}\` | ${bytesOf(svg)} | ${def.id.inclu
 - The element is now held to 17 KB (it is 16.4 KB): \`invert="on"\` cuts the crest out of a disc of its colour, which took it past 15 KB.
 - The element is now held to 18 KB (it is 17.7 KB), and \`/animate\` to 55 KB (it is 54.0 KB): the captions and part names in eight languages add their words to the built entries.
 - \`/animate\` is now held to 61 KB for the separate centreline strokes and their compass settings. Each crest still ships the same finished SVG.
+- \`/animate\` is now held to 66 KB (it is 63.8 KB): the player works out the two edges of each white line from the line's centre and width, and a turned place strikes no guide that is already there.
 - A crest's \`/steps/<id>\` module is now held to 62 KB, up from 50 KB: each white line is its own centreline stroke with its own step, which added about 14 KB to the two crests with the most white lines: \`nami-ni-chidori\` is 59.6 KB (it was about 45) and \`wari-daikon\` 56.9 KB (it was about 42). Every other crest is under 46 KB. Each crest still ships the same finished SVG.
 - The manifest is held to 4 KB and 850 bytes a crest, down from 1,350: a record no longer carries its \`construction\` text (English and Japanese, 54% of the records' field data), which now loads with the crest's steps through \`crestConstruction(id)\`, so no page that lists, searches or sorts the crests pays for it. The manifest fell from 164,515 to 96,371 bytes, about 775 bytes a crest, so the 850 leaves about 10% of headroom.
 - A crest's \`/steps/<id>\` module is held to 50 KB, up from 48 KB: it now also holds the crest's construction text, up to about 1.4 KB, and the largest (\`agehacho\`) went from about 48.6 KB to 50.0 KB. The text rides in the steps module, not in a chunk of its own, because the card already loads the steps, and a second table of loaders would have added to \`/load\` for every crest.
@@ -290,10 +293,10 @@ writeFileSync(
   "docs/catalogue.md",
   `# The catalogue
 
-${built.length} crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. \`No\` is a crest's catalogue number: given once, in this order, and never changed. A crest marked *variant* has no cell of its own in the 1892 crest book (\`origin: "variant"\`); its provenance names the cells its parts come from. Written by \`pnpm data\`; do not edit it by hand.
+${built.length} crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. \`No\` is a crest's catalogue number: given once, in this order, and never changed. \`Origin\` is \`book\` for a crest with a cell of its own in the 1892 crest book and \`variant\` for one with none (the record's \`origin\`); a variant's provenance names the cells its parts come from. Written by \`pnpm data\`; do not edit it by hand.
 
-| No | Id | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| No | Id | Origin | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ${lines.join("\n")}
 `,
 );
@@ -325,7 +328,8 @@ ${built.map(({ def, construction }) => `## ${def.name.en} \u00b7 ${def.name.ja} 
 const ja: string[] = [];
 const row = (where: string, jaText: string, enText: string): void => void ja.push(`| ${where} | ${jaText.replace(/\|/g, "\\|")} | ${enText.replace(/\|/g, "\\|")} |`);
 const searchAliases = Object.fromEntries(built.flatMap(({ def }) => def.searchAliases === undefined ? [] : [[def.id, def.searchAliases.flatMap(({ en, ja }) => [en, ja])]]));
-writeFileSync("src/data/search.data.ts", HEADER + Object.entries({ COUNT_WORDS, FAMILY_SEARCH_TERMS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, OLD_KANJI, RING_WORDS, STOP_WORDS, SEARCH_ALIASES: searchAliases })
+const tagSearchTerms = Object.fromEntries(TAG_DEFINITIONS.map(({ id, search }) => [id, [...search.en, ...search.ja]]));
+writeFileSync("src/data/search.data.ts", HEADER + Object.entries({ COUNT_WORDS, FAMILY_SEARCH_TERMS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, OLD_KANJI, RING_WORDS, STOP_WORDS, SEARCH_ALIASES: searchAliases, TAG_SEARCH_TERMS: tagSearchTerms })
   .map(([name, value]) => `export const ${name} = ${JSON.stringify(value)};`)
   .join("\n") + "\n");
 for (const [old, current] of Object.entries(OLD_KANJI)) row("search: old and current kanji", `${old} / ${current}`, "Old / current character form");
@@ -334,6 +338,10 @@ row("search: ring frame", RING_WORDS.ja.join(" / "), RING_WORDS.en.join(" / "));
 for (const [id, alias] of Object.entries(FAMILY_SEARCH_TERMS)) row(`search: family \`${id}\``, alias.ja.join(" / "), alias.en.join(" / "));
 for (const [id, alias] of Object.entries(MOTIF_SEARCH_TERMS)) row(`search: motif \`${id}\``, alias.ja, alias.en.join(" / "));
 for (const one of [...NAMED_ARRANGEMENTS, ...DESCRIBED_PARTS]) row(`search: \`${one.id}\``, `${one.ja} (${one.reading})`, one.en);
+for (const { id, en, ja, reading, search } of TAG_DEFINITIONS) {
+  row(`tag \`${id}\``, `${ja} (${reading})`, en);
+  row(`search: tag \`${id}\``, search.ja.join(" / "), search.en.join(" / "));
+}
 
 const covered = JSON.parse(readFileSync("docs/coverage/kamon.json", "utf8")) as { family: string; familyEn?: string; en?: string; sources?: string[] }[];
 const book = bookData(bookIndex, records, [

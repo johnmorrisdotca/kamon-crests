@@ -1420,7 +1420,7 @@ These are stated as facts, not as legal advice, and the licence of this package 
 
 ## Crests measured from present-day pictures
 
-The shapes of these crests were measured, as numbers only, from present-day pictures, because the 1892 crest book has no cell for them in the same form; one of them, 千鳥, follows a construction from a modern manual, as its entry says. Some of the pictures are share-alike. They are kept until the owner decides. No picture, scan or outline from any of those sources is included, but the dimensions read from them are in these drawings for as long as they ship.
+The shapes of these crests were measured, as numbers only, from present-day pictures, because the 1892 crest book has no cell for them in the same form; one of them, 千鳥, follows a construction from a modern manual, as its entry says. Some of the pictures are share-alike. No picture, scan or outline from any of those sources is included, but the dimensions read from them are in these drawings for as long as they ship.
 
 - 鳥居 (`torii`)
 - 三つ葉葵 (`mitsuba-aoi`) and 丸に三つ葉葵 (`maru-ni-mitsuba-aoi`): the book's 37 right page, first row, first column faces the other way.

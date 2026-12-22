@@ -95,7 +95,8 @@ export const statsOf = (construction: Construction): CrestStats => {
   // again, flipped over and turned with it. One that lands on a circle or a line already there is the same one, and counts once.
   const struck: { c: XY; r: number }[] = [];
   const ruled: [XY, XY][] = [];
-  const near = (p: XY, q: XY): boolean => Math.hypot(p[0] - q[0], p[1] - q[1]) < SAME;
+  // Read to a thousandth, so two guides exactly a twentieth apart are two whatever the rounding in a turn's sum.
+  const near = (p: XY, q: XY): boolean => Math.round(Math.hypot(p[0] - q[0], p[1] - q[1]) * 1000) < SAME * 1000;
   const strike = (guide: Construction["guides"][number], place?: { turn?: number; flip?: boolean }): void => {
     const a = ((place?.turn ?? 0) * Math.PI) / 180;
     const there = (p: XY): XY => {

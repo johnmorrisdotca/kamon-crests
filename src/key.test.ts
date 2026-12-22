@@ -332,7 +332,7 @@ describe("every place in full", () => {
       expect(full.steps.slice(0, first)).toEqual(construction.steps.slice(0, first));
       expect(full.steps.filter((step) => step.op === "turn")).toEqual([]);
       expect(full.steps[full.steps.length - 1]).toEqual({ op: "fade" });
-      // The step count is the unit's steps plus, for each place, its guides' steps, its traces, its thickening and its fills.
+      // The step count is the unit's steps plus, for each place, its guides' steps, its traces, its thickening and its fills; a place leaves out a guide that would land on one already there, so it is that count at most.
       const placed = full.steps.filter((step) => step.place !== undefined);
       const shapeKey = (i: number): string => {
         const { part, turn, flip } = construction.shapes[i];
@@ -360,7 +360,20 @@ describe("every place in full", () => {
         }
       }
       expect(places.size).toBeGreaterThan(0);
-      expect(full.steps.length).toBe(expected);
+      expect(full.steps.length).toBeLessThanOrEqual(expected);
+      const where = (guide: Construction["guides"][number]): string => {
+        if (guide.type === "circle") return `${guide.at!.map((n) => Math.round(n * 100)).join(" ")} ${Math.round(radius(guide.d) * 100)}`;
+        const [x, y, dx, dy = 0] = guide.d.match(/-?[\d.]+/g)!.map(Number);
+        const end = /h/.test(guide.d) ? [x + dx, y] : /v/.test(guide.d) ? [x, y + dx] : [x + dx, y + dy];
+
+        return [[x, y], end].map((point) => point.map((n) => Math.round(n * 100)).join(" ")).sort().join(" ");
+      };
+      const there = new Set<string>();
+      for (const step of full.steps) {
+        if (step.op !== "guide") continue;
+        if (step.place !== undefined) expect(there.has(where(full.guides[step.guide])), `guide ${step.guide}`).toBe(false);
+        there.add(where(full.guides[step.guide]));
+      }
       // Every place has the unit's own guide steps, in the same order and kinds, then trace, thicken and draw; the places go clockwise and each is done before the next.
       const placeNumber = (step: (typeof full.steps)[number]): string => (step.place ?? []).join("/");
       const runs: (typeof full.steps)[] = [];

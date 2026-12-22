@@ -1,7 +1,7 @@
 // Plum forms measured from labelled cells in the 1892 crest book, in a plane with its y axis up.
 import type { Builder } from "../../construct/builder.ts";
-import { C0 } from "../../construct/geo.ts";
-import { DEG, carve, carveWhere, circleThrough, disc, inside, mirrored, reversed, shortArc, onPage, rotated, seg, thickArc, thickSeg, toPath, touch, vdist } from "../../construct/compass.ts";
+import { C0, R } from "../../construct/geo.ts";
+import { DEG, carve, carveWhere, circleCircle, circleThrough, disc, inside, mirrored, nearest, onCircle, onPage, reversed, reversedRun, rotated, seg, shortArc, thickArc, thickSeg, toPath, touch, vdist } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { longLast } from "./leafy.ts";
 
@@ -64,17 +64,45 @@ export const utenaPlumBuild = (c: Builder, reach: number): void => {
   c.fill("plum", toPath(carve([calyx, stalk], []), placing));
 };
 
-/** The peeping bowl rises from behind the lower rim. Its cropped discs follow one strike of the inside circle. */
+/** Three petal discs and five filled cells rise from a heart cut by the lower rim. */
 export const nozokiPlumBuild = (c: Builder, inner: number): void => {
-  const placing = { k: inner / 100 };
-  const ground = disc(CENTRE, 98);
-  const heads: Region[] = [disc([-65, -64], 37), disc([0, -38], 31), disc([65, -64], 37)];
-  const heart = disc([0, -108], 21);
-  const rays: Region[] = [[-33, -96], [-20, -79], [-8, -75], [8, -75], [20, -79], [33, -96]].map(([x, y]) => thickSeg([x * 0.55, -102], [x, y], 4));
-  const clipped = (shape: Region): Region[] => carveWhere([...shape, ...ground], (p) => vdist(CENTRE,p) < 98 && inside(shape,p));
+  c.precision(3);
+  const placing = { k: 1 };
+  const gap = 2.5;
+  const rim = { c: CENTRE, r: inner - gap };
+  const heart: V = [0, -96];
+  const middle: V = [0, -29];
+  const side: V = [64, -63];
+  const crown = { c: [0, -18] as V, r: 48 };
+  const sideClearance = { c: side, r: 32 + gap };
 
-  c.guideCircle(C0, inner * 0.98);
-  for (const set of [heads, rays, [heart]]) c.fill("plum", toPath(set.flatMap(clipped), placing));
+  // The lower crossings bound the full fan: across its crown, down past the side discs, and along the rim.
+  const shoulder = nearest(circleCircle(sideClearance.c, sideClearance.r, crown.c, crown.r), heart);
+  const foot = nearest(circleCircle(sideClearance.c, sideClearance.r, rim.c, rim.r), heart);
+  const sideArc = shortArc(sideClearance, shoulder, foot);
+  const fan = [
+    shortArc(crown, [-shoulder[0], shoulder[1]], shoulder),
+    sideArc,
+    shortArc(rim, foot, [-foot[0], foot[1]]),
+    reversed(mirrored(sideArc)),
+  ];
+  const partings = [-54, -19, 19, 54].map((angle) => thickSeg(heart, onCircle(heart, R, (90 - angle) * DEG), gap));
+
+  const field = disc(rim.c, rim.r);
+  const clippedDisc = (shape: Region): Region[] => carveWhere([...field, ...shape], (p) => inside(field, p) && inside(shape, p));
+  const flank = clippedDisc(disc(side, 32));
+  const ink = (regions: Region[]) => c.fill("plum", toPath(regions.map(reversedRun), placing));
+
+  c.guideCircle(C0, rim.r);
+  c.gapCircle(onPage(heart, placing), 18 + gap);
+  c.gapCircle(onPage(side, placing), sideClearance.r);
+  c.gapCircle(onPage([-side[0], side[1]], placing), sideClearance.r);
+  c.guideCircle(onPage(crown.c, placing), crown.r);
+  ink([disc(middle, 30)]);
+  ink(flank);
+  ink(carve([fan], [disc(heart, 18 + gap), ...partings]));
+  ink(clippedDisc(disc(heart, 18)));
+  ink(flank.map((loop) => reversedRun(loop.map(mirrored))));
 };
 
 /** Twenty equally spaced curved stamens turn in the same direction as the seams. */

@@ -43,7 +43,8 @@ describe("every crest's counts", () => {
 // The counts are what the animation does: each is counted here from the drawing it plays, by another reading of its paths.
 describe("every crest's counts are the animation's", () => {
   type XY = [number, number];
-  const near = (p: XY, q: XY): boolean => Math.hypot(p[0] - q[0], p[1] - q[1]) < 0.05;
+  // Two guides a twentieth apart are two: the distance is read to a thousandth, so no rounding in a sum can make them one.
+  const near = (p: XY, q: XY): boolean => Math.round(Math.hypot(p[0] - q[0], p[1] - q[1]) * 1000) < 50;
   for (const [id, construction] of constructions) {
     it(`${id} counts the distinct circles struck, lines ruled and arcs inked in its animation, over every place a turn builds`, () => {
       const circles: { c: XY; r: number }[] = [];
