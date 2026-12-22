@@ -4,6 +4,7 @@ import { chukageTsuruNoMaruBuild } from "./drawn/chukage-tsuru-no-maru.ts";
 import { kokumochiMitsuZuruBuild } from "./drawn/kokumochi-mitsu-zuru.ts";
 import { mukaiZuruBuild } from "./drawn/mukai-zuru.ts";
 import { tobiZuruBuild } from "./drawn/tobi-zuru.ts";
+import { tsuruBishiBuild } from "./drawn/tsuru-bishi.ts";
 import { defineCrest } from "./util.ts";
 
 export const tobiZuru = defineCrest({
@@ -130,4 +131,29 @@ export const mukaiZuru = defineCrest({
   },
   placementBuild: { module: new URL("./drawn/mukai-zuru.ts", import.meta.url), export: "mukaiZuruBuild" },
   build: mukaiZuruBuild,
+});
+
+export const tsuruBishi = defineCrest({
+  id: "tsuru-bishi",
+  name: { en: "Crane lozenge", ja: "鶴菱" },
+  reading: "つるびし",
+  romaji: "tsuru bishi",
+  frame: "none",
+  motifs: [{ motif: "crane", count: 2, arrangement: "radial" }],
+  families: [],
+  aliases: ["鶴びし"],
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 22,
+    place: { en: "right page, first row, third column from the right, 鶴びし", ja: "右頁、一段目、右から三列目「鶴びし」" },
+    read: "2026-12-22",
+    measured: true,
+  },
+  measured: "The lozenge is 315 pixels from side point to side point and 278 from top to bottom in the 22 R1 C3 cell. The four wing fields are the wing part measured in this cell. The heads, the eyes, the bills, the mouth lines and the line the two birds share through the centre are measured in the cell, as the mean of its two birds; the white lines are as wide as the cell's printed lines. The scales and the long feathers in the two points are set out evenly, not read one by one. An exact half turn places the second crane.",
+  construction: {
+    en: "Two cranes fill a lozenge, one the other turned half way round. Each body fills one point, with rows of scales and long feathers at the tip, and its wings spread down both sides in curved bands. The two heads lie in the white field across the middle, one facing left and one right, each bill pointing into the space beside the other bird's neck. A ruled border closes the lozenge.",
+    ja: "菱の中に鶴を二羽入れます。一羽はもう一羽を半回転させたものです。体は上と下の角を埋め、うろこを段に並べて、先に長い羽を入れます。翼は弧の帯にして両側へ広げます。まん中の白いあきに頭を二つ置き、一つは左、一つは右を向かせて、くちばしを相手の首の横へのばします。まわりを菱の線で囲みます。",
+  },
+  placementBuild: { module: new URL("./drawn/tsuru-bishi.ts", import.meta.url), export: "tsuruBishiBuild" },
+  build: tsuruBishiBuild,
 });
