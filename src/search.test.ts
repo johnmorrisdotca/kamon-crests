@@ -2,9 +2,57 @@
 import { describe, expect, it } from "vitest";
 
 import { MANIFEST, manifest } from "./manifest";
-import { facets, findCrests, partsOf, rankCrests } from "./search";
+import { facets, findCrests, partsOf, rankCrests, searchKamon } from "./search";
 
 const ids = (query: Parameters<typeof findCrests>[0]): string[] => findCrests(query).map((record) => record.id);
+
+describe("search by tag", () => {
+  it.each([
+    ["fukura-suzume", ["bird", "birds", "avian", "鳥", "とり", "鳥類"]],
+    ["kikyo", ["flower", "花", "はな"]],
+    ["momiji", ["tree", "木", "き"]],
+    ["ise-ebi", ["fish", "魚", "さかな"]],
+    ["tonbo", ["insect", "昆虫", "むし"]],
+  ])("finds %s by a kind of motif in either language", async (id, words) => {
+    for (const word of words) {
+      expect(ids({ text: word }), word).toContain(id);
+      const groups = await searchKamon(word, MANIFEST.length);
+      expect(groups.find(({ kind }) => kind === "crests")?.items.map((item) => item.id), word).toContain(id);
+    }
+  });
+
+  it("shows the puffed sparrow in the default bird preview", async () => {
+    const groups = await searchKamon("bird");
+    const crests = groups.find(({ kind }) => kind === "crests");
+    expect(crests?.items.map(({ id }) => id)).toContain("fukura-suzume");
+    expect(crests?.count).toBeGreaterThanOrEqual(findCrests({ tag: "bird" }).length);
+  });
+
+  it("matches tag ids alongside other filters and gives an empty result for an unknown tag", () => {
+    const birds = MANIFEST.filter(({ tags }) => tags.includes("bird"));
+    expect(findCrests({ tag: "bird" })).toEqual(birds);
+    expect(findCrests({ tag: "animal" })).toEqual(expect.arrayContaining(birds));
+    expect(findCrests({ tag: ["bird", "insect"], ring: true })).toEqual(
+      MANIFEST.filter(({ tags, frame }) => (tags.includes("bird") || tags.includes("insect")) && frame.startsWith("ring-")),
+    );
+    expect(ids({ tag: "made-up-tag" })).toEqual([]);
+  });
+
+  it("counts distinct crests per tag, including parent tags and tags from a second motif", () => {
+    const counts = facets().tags;
+    expect(counts.bird).toBe(findCrests({ tag: "bird" }).length);
+    expect(counts.animal).toBeGreaterThan(counts.bird);
+    const bambooGrass = MANIFEST.filter(({ id }) => id === "yoshida-zasa" || id === "kumai-zasa");
+    expect(facets(bambooGrass, { tag: "bird" }).tags).toEqual({
+      animal: 1, bird: 1, "grass-and-leaf": 1, plant: 1,
+    });
+  });
+
+  it("returns no grouped matches for a made-up word", async () => {
+    await expect(searchKamon("zzzznorftag")).resolves.toEqual([]);
+    expect(ids({ text: "zzzznorftag" })).toEqual([]);
+  });
+});
 
 describe("findCrests", () => {
   it.each([

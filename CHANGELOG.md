@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **Bilingual tags for every crest.** Search for kinds of motifs such as birds or flowers, filter with `findCrests({ tag })`, and get labels from `TAGS` and counts from `facets().tags`. すべての家紋に日英のタグを追加しました。「鳥」や「花」など、紋の題材の種類で検索したり、タグで絞り込んだりできます。タグの名前は `TAGS`、家紋の数は `facets().tags` で取得できます。
+
 ## [1.19.0] - 2026-12-22
 
 ### Added
