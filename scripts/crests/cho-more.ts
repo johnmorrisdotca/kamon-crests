@@ -56,7 +56,7 @@ export const mukaiCho = defineCrest({
 
 export const kawariGenjiCho = defineCrest({
   id: "kawari-genji-cho",
-  name: { en: "Altered Genji butterfly", ja: "変わり源氏蝶" },
+  name: { en: "Variant Genji butterfly", ja: "変わり源氏蝶" },
   reading: "かわりげんじちょう",
   romaji: "kawari genji chō",
   frame: "none",
