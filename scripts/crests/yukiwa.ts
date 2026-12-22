@@ -2,6 +2,7 @@ import { SHINSEN_MONCHO } from "./books.ts";
 import { chuwaKirikomiBuild } from "./drawn/chuwa-kirikomi.ts";
 import { itsutsuYukiwaBuild } from "./drawn/itsutsu-yukiwa.ts";
 import { kokumochiYukiwaBuild } from "./drawn/kokumochi-yukiwa.ts";
+import { koriYukiwaBuild } from "./drawn/kori-yukiwa.ts";
 import { hanagurumaYukiwaBuild } from "./drawn/hanaguruma-yukiwa.ts";
 import { flowingSnow, harukazeSnow, iceSnow, iwakazeSnow, kumoSnow, mountainSnow, springSnow, tsuraraSnow } from "./drawn/yukiwa-variants.ts";
 import { cell } from "./kaku-meyui.ts";
@@ -223,4 +224,23 @@ export const chuwaKirikomi = defineCrest({
     ja: "輪を描き、その内側の円のまわりに、コンパスで上から六つの点を打ちます。一つおきの点を通る二つの三角形が交わるところが、真ん中の六角形の六つの角で、角は左右に向きます。ほかの線はどれも、この線のどれかと平行です。内側にもう一つ六角形を引いて、間を帯にし、外側には白い線を一本沿わせます。角から外へ白い線を一本ずつ引き、その間に亀甲形の面を一つずつ置きます。面の外の辺は六角形の辺と平行に、短い二つの辺はとなりの白い線と平行にするので、面と面の分かれ目で輪郭に切れ込みができます。面の外の角は、模様がとどく円の上に置きます。",
   },
   build: chuwaKirikomiBuild,
+});
+
+export const koriYukiwa = defineCrest({
+  id: "kori-yukiwa",
+  name: { en: "Layered ice snow ring", ja: "氷雪輪" },
+  reading: "こおりゆきわ",
+  romaji: "kōri yukiwa",
+  frame: "none",
+  motifs: [{ motif: "snow-ring", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["こほりゆきワ"],
+  source: { ...SHINSEN_MONCHO, frame: 41, place: { en: "left page, fourth row, fourth column from the right: こほりゆきワ", ja: "左頁、四段目、右から四列目「こほりゆきワ」" }, read: "2026-12-22", measured: true },
+  measured:
+    "From the cell, with the points of the teeth taken as 96 units from the middle (1.74 pixels to a unit). The cell is printed in outline and is read as the package reads its outline cells: every piece black and the printed lines white lines. The six teeth point 94 to 97 out, on the lines halfway between the petals, and leave the outline 80 to 88 out and 6.5 to 10 degrees either side of their own line (ours 83.9 out at 8.6 degrees); between a tooth and a petal's tip the outline runs nearly straight. The six outer petals' tips stand 86 to 90.5 out (ours 88) and neighbouring petals meet on the round line inside them; each side bows 4.8 to 7 out from its chord of about 51 (ours 5.7, an arc of width 60). The round line inside them is 47.6 to 54 out (ours 50), and the six petals inside it meet 25 to 34 out, on the next round line, which is 28.5 to 30 out (ours 29); their sides bow 2.3 to 3 (ours 3.2, an arc of width 34). The star in the middle has its points on that line, 25 to 29 out, and its notches 11 to 14.5 out (ours 12); its sides are nearly straight (ours bow 1, an arc of width 50). The printed lines are about 1.5 wide; our white lines are 2. The print is squeezed against the cell's left border, its middle petals stand up to 12 degrees off their sixths and two of them are blunt where their sides reach the round line a little apart; ours are exact sixths, every petal comes to a point as the outer ones do, and the three round figures share one centre.",
+  construction: {
+    en: "Strike the layout circle and four circles inside it, and rule twelve lines through the centre, a twelfth of a turn apart. Six pointed petals stand on every other line with their tips on the largest inner circle. Each side of a petal is an arc of one compass width from the tip to the point where the line beside it meets the next circle in, so neighbouring petals meet there. Six smaller petals stand in the same way between the second circle and the third, and inside the third a star of six arms runs in to notches on the smallest circle. Outside the petals the outline runs straight from each petal's tip to the foot of a pointed tooth, which stands on the line between two petals and reaches the layout circle. Everything is inked; the petals' sides, the star's sides and the second and third circles are white lines.",
+    ja: "外の円と、その内側に四つの円を描き、中心を通る線を12分の1回転ずつ回して十二本引きます。一本おきの線の上に、先のとがった花びらを六枚置き、先を内側のいちばん大きい円に合わせます。花びらの両側は同じコンパスの幅の弧で、先から、となりの線が次の円と交わる点まで引きます。となり合う花びらはその点で出会います。二番目の円と三番目の円の間にも、同じようにして小さい花びらを六枚置きます。三番目の円の中には六つの先を持つ星を置き、星の切れ込みをいちばん小さい円に合わせます。花びらの外側の輪郭は、花びらの先からまっすぐ引き、花びらと花びらの間の線の上に、外の円にとどくとがった歯を一つ立てます。全体を墨で塗り、花びらと星の両側の弧と、二番目と三番目の円を白い線で残します。",
+  },
+  build: koriYukiwaBuild,
 });
