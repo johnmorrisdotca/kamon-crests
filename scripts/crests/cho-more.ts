@@ -120,8 +120,8 @@ export const korinCho = defineCrest({
   },
   measured: "Measured from the frame at its full size, with the small wobbles of the outline smoothed. The paired lines inside each forewing, which nearly close on each other in the print, are drawn as two white blades. The three near legs are one leg set three times and the three far legs one claw set three times, so they do not follow each printed leg exactly.",
   construction: {
-    en: "The butterfly is seen from the side with its wings raised. The tall near forewing has three ringed eyes and two white blades inside a line that follows its edge. The far forewing stands at the left with one eye and two blades, and the hindwing spreads at the right with a second tail behind it and six lines. One feeler curls above, the other runs under the far wing. Below are the round head with a rolled tongue, three near legs and three thin far ones.",
-    ja: "羽を立てた蝶を横から見た形です。背の高い手前の前の羽には、縁に沿う線の内側に輪の目を三つと白い葉の形を二つ入れます。左には輪の目が一つと葉の形が二つある奥の羽、右には線が六本ある後ろの羽を広げ、その後ろにもう一つの尾を見せます。触角は一本を上で巻き、もう一本を奥の羽の下に通します。下には舌を巻いた丸い頭、手前の脚三本、奥の細い脚三本を描きます。",
+    en: "The butterfly is seen from the side with its wings raised. The tall near forewing has three ringed eyes and two white blades inside a line that follows its edge. The far forewing stands at the left with one eye and two blades, and the hindwing spreads at the right with a second tail behind it and five short lines. One feeler curls above, the other runs under the far wing. Below are the round head with a rolled tongue, three near legs and three thin far ones.",
+    ja: "羽を立てた蝶を横から見た形です。背の高い手前の前の羽には、縁に沿う線の内側に輪の目を三つと白い葉の形を二つ入れます。左には輪の目が一つと葉の形が二つある奥の羽、右には短い線が五本ある後ろの羽を広げ、その後ろにもう一つの尾を見せます。触角は一本を上で巻き、もう一本を奥の羽の下に通します。下には舌を巻いた丸い頭、手前の脚三本、奥の細い脚三本を描きます。",
   },
   build: korinChoBuild,
 });

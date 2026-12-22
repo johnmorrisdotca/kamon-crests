@@ -6,6 +6,7 @@ import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stacked, stripRun } from "../../construct/smooth-run.ts";
 import type { Mark } from "../../construct/smooth-run.ts";
 import { PAPER } from "../library/part.ts";
+import { choLeg } from "./cho-leg.ts";
 
 const motif = "butterfly";
 const k = 0.149;
@@ -64,15 +65,11 @@ const hindwing = shape([
 const hindInk = carve([hindwing], [
   ...line([[738, 1010, 1], [768, 912], [830, 847], [910, 795], [985, 740], [1045, 674], [1072, 620], [1086, 580], [1106, 569], [1118, 606], [1134, 638], [1098, 682], [1060, 726], [1056, 764], [1082, 814], [1120, 842], [1128, 884], [1096, 932], [1090, 982], [1050, 1010], [1016, 1044], [930, 1062, 1]]),
   ...line([[990, 780, 1], [880, 868], [778, 1034, 1]]),
-  ...line([[990, 836, 1], [910, 900], [842, 1020, 1]]),
+  ...line([[990, 836, 1], [910, 900], [836, 1034, 1]]),
   ...line([[1036, 860, 1], [950, 925], [890, 1020, 1]]),
-  ...line([[1080, 890, 1], [1000, 940], [930, 1020, 1]]),
+  ...line([[1080, 890, 1], [1000, 940], [920, 1034, 1]]),
   ...line([[1064, 972, 1], [1018, 996], [976, 1024, 1]]),
 ]);
-const leg = (x: number, y: number): Region => shape(([
-  [-42, 28], [-4, 0], [30, 20], [32, 62], [14, 128], [30, 180], [52, 230, 1], [14, 210], [-40, 198, 1], [-26, 148], [2, 84, 1], [-32, 94], [-66, 116, 1], [-52, 68],
-] as const satisfies readonly Mark[]).map(([dx, dy, corner]): Mark => [x + dx, y + dy, corner]));
-
 const head = shape([
   [466, 1060], [476, 1004], [530, 966], [600, 957], [654, 974], [686, 1024], [688, 1090], [652, 1140], [604, 1176], [530, 1184], [472, 1200], [462, 1224], [492, 1250],
   [470, 1274], [416, 1266], [393, 1228], [404, 1172], [448, 1130],
@@ -83,7 +80,7 @@ const farEye = disc(p(446, 1092), 3.2);
 export function korinChoBuild(c: Builder): void {
   c.precision(3);
   c.guideCircle(C0, R);
-  const legs = [leg(908, 1008), leg(820, 1006), leg(730, 1000)];
+  const legs = [[908, 1008], [820, 1006], [730, 1000]].map(([x, y]) => shape(choLeg(x, y, 0.95)));
   c.group(() => {
     for (const ink of stacked([
       { ink: farFeeler },
