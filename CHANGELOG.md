@@ -11,7 +11,6 @@ All notable changes to this project are written here. The format follows
 - **三つ末広 (`mitsu-suehiro`).** Three open fans turned about the centre in a fine ring, each with a broad straight stick, a fine bowed one and five stick ends behind its pivot, from the 1892 book’s 三ッ末ひろ cell (frame 35). 1892年の紋帳の35コマの「三ッ末ひろ」から、細い輪の中に開いた扇を三つ並べた三つ末広を加えました。扇にはそれぞれ、太くまっすぐな親骨と、細く少しふくらんだ親骨があり、要の後ろに五本の骨尻が開きます。
 - **重ね熨斗 (`kasane-noshi`).** Three noshi bundles laid over one another about a round knot, each a tied bundle of strips with a pointed panel at its head and a looped end hanging opposite it, from the 1892 book’s かさねのし cell (frame 26). 1892年の紋帳の26コマの「かさねのし」から、丸い結び目のまわりに三つの熨斗を重ねた重ね熨斗を加えました。熨斗はそれぞれ、帯で束ねた細い筋と先のとがった頭を持ち、その向かい側に輪になった端が下がります。
 - **房下がり扇丸 (`fusa-sagari-ogi-maru`).** An open slat fan over the upper part of a ring, with a looped cord under each shoulder falling to two tassels that meet below the fan and a knot on the ring’s foot, from the 1892 book’s 房さがり扇丸 cell (frame 36). 1892年の紋帳の36コマの「房さがり扇丸」から、輪の上の部分に開いた檜扇を重ねた房下がり扇丸を加えました。扇の両肩の下で輪に結んだ紐が下がり、二つの房が扇の下で向かい合い、輪の下端に結び目がつきます。
-- **三つ檜扇 (`mitsu-hi-ogi`).** Three open slat fans turned about the centre in a fine ring, each with seven bound slats, a plain guard with its rivet, five slat ends behind the pivot and a tasselled cord in the wedge beside it, from the 1892 book’s 三ッ檜扇 cell (frame 35). 1892年の紋帳の35コマの「三ッ檜扇」から、細い輪の中に開いた檜扇を三つ回して並べた三つ檜扇を加えました。扇にはそれぞれ、綴じ目のある七枚の板、鋲のついた親骨、要の後ろの五本の板の端があり、隣のすき間に房のついた紐が下がります。
 
 ## [1.18.0] - 2026-12-21
 
