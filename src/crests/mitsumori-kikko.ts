@@ -2,7 +2,7 @@
 
 /**
  * The crest 三つ盛り亀甲 (Three hexagons), `mitsumori-kikko`, as an SVG string: viewBox 200 by 200, drawn in the page's text colour
- * (`currentColor`) with no background, 6 shapes, 852 bytes. It is drawn from its compass-and-ruler
+ * (`currentColor`) with no background, 6 shapes, 1020 bytes. It is drawn from its compass-and-ruler
  * construction for this package, and is MIT like the rest of it.
  *
  * @example
@@ -14,7 +14,7 @@
  * console.log(host.querySelector("svg")?.getAttribute("viewBox")); // "0 0 200 200"
  * ```
  */
-const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M100 4l40.7 23.5v47l-40.7 23.5-40.7-23.5v-47zm0 14l28.58 16.5v33l-28.58 16.5-28.58-16.5v-33z\"/><path fill-rule=\"evenodd\" d=\"M100 21l25.98 15v30l-25.98 15-25.98-15v-30zm0 2l24.25 14v28l-24.25 14-24.25-14v-28z\"/><path fill-rule=\"evenodd\" d=\"M142 77l40.7 23.5v47l-40.7 23.5-40.7-23.5v-47zm0 14l28.58 16.5v33l-28.58 16.5-28.58-16.5v-33z\"/><path fill-rule=\"evenodd\" d=\"M142 94l25.98 15v30l-25.98 15-25.98-15v-30zm0 2l24.25 14v28l-24.25 14-24.25-14v-28z\"/><path fill-rule=\"evenodd\" d=\"M58 77l40.7 23.5v47l-40.7 23.5-40.7-23.5v-47zm0 14l28.58 16.5v33l-28.58 16.5-28.58-16.5v-33z\"/><path fill-rule=\"evenodd\" d=\"M58 94l25.98 15v30l-25.98 15-25.98-15v-30zm0 2l24.25 14v28l-24.25 14-24.25-14v-28z\"/></svg>";
+const svg = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" fill=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path fill-rule=\"evenodd\" d=\"M100 4l40.89 23.61v47.22l-40.89 23.61-40.89-23.61v-47.22zm0 15.72l27.28 15.75v31.5l-27.28 15.75-27.28-15.75v-31.5z\"/><path fill-rule=\"evenodd\" d=\"M100 23.72l23.82 13.75v27.5l-23.82 13.75-23.82-13.75v-27.5zm0 3l21.22 12.25v24.5l-21.22 12.25-21.22-12.25v-24.5z\"/><path fill-rule=\"evenodd\" d=\"M142.24 77.17l40.9 23.61v47.22l-40.9 23.61-40.89-23.61v-47.22zm0 15.72l27.28 15.75v31.5l-27.28 15.75-27.28-15.75v-31.5z\"/><path fill-rule=\"evenodd\" d=\"M142.24 96.89l23.82 13.75v27.5l-23.82 13.75-23.81-13.75v-27.5zm0 3l21.22 12.25v24.5l-21.22 12.25-21.21-12.25v-24.5z\"/><path fill-rule=\"evenodd\" d=\"M57.76 77.17l40.89 23.61v47.22l-40.89 23.61-40.9-23.61v-47.22zm0 15.72l27.28 15.75v31.5l-27.28 15.75-27.28-15.75v-31.5z\"/><path fill-rule=\"evenodd\" d=\"M57.76 96.89l23.81 13.75v27.5l-23.81 13.75-23.82-13.75v-27.5zm0 3l21.21 12.25v24.5l-21.21 12.25-21.22-12.25v-24.5z\"/></svg>";
 
 export default svg;
 export { svg };
