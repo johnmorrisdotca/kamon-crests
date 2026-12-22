@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **三つ末広 (`mitsu-suehiro`).** Three open fans turned about the centre in a fine ring, each with a broad straight stick, a fine bowed one and five stick ends behind its pivot, from the 1892 book’s 三ッ末ひろ cell (frame 35). 1892年の紋帳の35コマの「三ッ末ひろ」から、細い輪の中に開いた扇を三つ並べた三つ末広を加えました。扇にはそれぞれ、太くまっすぐな親骨と、細く少しふくらんだ親骨があり、要の後ろに五本の骨尻が開きます。
+
 ## [1.18.0] - 2026-12-21
 
 ### Added
