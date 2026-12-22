@@ -1,7 +1,6 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { chuMukaiZuruBuild } from "./drawn/chu-mukai-zuru.ts";
 import { chukageTsuruNoMaruBuild } from "./drawn/chukage-tsuru-no-maru.ts";
-import { kokumochiMitsuZuruBuild } from "./drawn/kokumochi-mitsu-zuru.ts";
 import { tobiZuruBuild } from "./drawn/tobi-zuru.ts";
 import { defineCrest } from "./util.ts";
 
@@ -78,30 +77,4 @@ export const chukageTsuruNoMaru = defineCrest({
   },
   placementBuild: { module: new URL("./drawn/chukage-tsuru-no-maru.ts", import.meta.url), export: "chukageTsuruNoMaruBuild" },
   build: chukageTsuruNoMaruBuild,
-});
-
-export const kokumochiMitsuZuru = defineCrest({
-  id: "kokumochi-mitsu-zuru",
-  name: { en: "Three cranes on a black disc", ja: "石持ち三つ鶴" },
-  reading: "こくもちみつづる",
-  romaji: "kokumochi mitsu zuru",
-  frame: "none",
-  motifs: [{ motif: "crane", count: 3, arrangement: "radial" }],
-  families: [],
-  aliases: ["石もち三ッつる", "石持三つ鶴"],
-  source: {
-    ...SHINSEN_MONCHO,
-    frame: 22,
-    place: { en: "right page, fourth row, second column from the right: 石もち三ッつる", ja: "右頁、四段目、右から二列目「石もち三ッつる」" },
-    read: "2026-12-22",
-    measured: true,
-  },
-  measured:
-    "The 1892 crest book's 石もち三ッつる (frame 22, right page, row 4, second column from the right), printed in outline. Its disc is 314 pixels across at the outside of its printed line, 0.61 of a unit to the pixel. 石持ち is a black disc with the crest left white on it, as the package's other 石持ち crests have it, so the ground between the birds is ink, the birds are paper, and each printed line inside a bird is a black line 2 wide; the rim is 2.4 wide. The print's three birds are not one bird turned: turned onto each other their heads sit up to 20 pixels apart, and the top bird's neck hangs about 25 pixels nearer the centre than the others'. One bird is drawn from the mean of the three and turned twice by a third of a turn. Its places, in pixels from the centre with its tail at the top: the eye at (-69, 52), the bill's point at (-106, 17), the corner under the left wing's tip at (-122, 61), the root of the neck at (-22, 80) and the far end of the breast at (32, 80). The head is a circle 19 in radius. The feathers are regular where the print's are uneven: seven long feathers on the left wing and six on the right, a second rank, and bowed lines for the scales beside the tail. The print's sprigs are black marks on paper; here they are white on the black ground, a stem with four twigs. The print hatches the bills; here each is white with a black line for the mouth.",
-  construction: {
-    en: "A black disc with three cranes left white on it, each the one before turned a third of the way round. A bird's tail is at the rim, with a wing spread on either side as far as the next bird's. The neck curves in from the breast, and the bill holds a sprig. The ground between the three necks is black. The eye is a black ring about a dot, and the cheek, the mouth, the stripe down the neck and every feather line are black. Each wing has a column of scales beside the tail, a second rank, and long feathers that run out to the rim.",
-    ja: "黒い丸の中に、三羽の鶴を白く抜きます。一羽を描き、三分の一ずつ回して三羽にします。尾は縁にあり、翼は両側へ、となりの鶴の翼まで広がります。首は胸から内側へ曲がり、くちばしに小枝をくわえます。三羽の首の間は黒地です。目は黒い輪と点で、頬、口、首の筋、羽の線はすべて黒です。翼は、尾のそばのうろこの列、次の列、縁までのびる長い羽の順に並びます。",
-  },
-  placementBuild: { module: new URL("./drawn/kokumochi-mitsu-zuru.ts", import.meta.url), export: "kokumochiMitsuZuruBuild" },
-  build: kokumochiMitsuZuruBuild,
 });
