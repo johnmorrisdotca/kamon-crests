@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **抱き竹の丸 (`daki-take-no-maru`).** Two bamboo canes bent into one ring, their notched tips meeting at the top and their feet spliced below, each with three fans of leaves, from frame 37 of the 1892 crest book. 1892年の紋帳の37コマから、二本の竹を曲げて輪にし、上で先を合わせ、下でつなぎ、それぞれに葉の房を三つつけた紋を描きました。
+
 ## [1.18.0] - 2026-12-21
 
 ### Added

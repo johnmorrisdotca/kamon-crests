@@ -1,4 +1,5 @@
 import { RING_GAP } from "../construct/builder.ts";
+import { dakiTakeNoMaruBuild } from "./drawn/daki-take-no-maru.ts";
 import { yonezuZasaBuild } from "./drawn/yonezu-zasa.ts";
 import { kameiZasaBuild } from "./drawn/kamei-zasa.ts";
 import { yukimochiNeZasaBuild } from "./drawn/sasa-snow-roots.ts";
@@ -177,4 +178,26 @@ export const uesugiZasa = defineCrest({
   measured: "Read from the cell, in print pixels about the ring centre: the outer ring line has a radius of 147.2 and the two close inner lines 127.5 and 120.8. The ring keeps the cell's width, 0.134 of the radius. The two inner lines are read as one plain fine ring; the small ties between them come about every 17 degrees in the upper half and unevenly below, and are read as the print's ink, not as bamboo joints. The top leaf is 52 wide with its midrib 3 right of the axis, set on the axis here. The two lower leaves that stand on the ring are about 48 wide at about 202 and 214 degrees; they are drawn as the top leaf turned 120 degrees, and their hidden ends are cut short under the sparrows. The curved leaves meet the inner ring at 153 degrees and at the foot; the lower pair ends at 221.5 degrees, the mean of 215.8 on the left and 226.7 on the right, and its midrib leaves the foot at 146.7 degrees on both sides. Only the tip of each side leaf shows beside the tail; it is drawn as the upper curved leaf mirrored about 153 degrees at 0.55 of its size. One sparrow is measured on the left and mirrored: a head 51 across, nine long feathers 11.1 degrees apart about a point by the eye, eight lower feathers 9.5 degrees apart about the head, and five tail feathers set at the mean of the left tail (57 tall at the ring) and the right (36). The small feathers are read as three rows 6.5 apart, drawn as 12, 14 and 16 where the print shows about 38 on a side. The printed beaks meet 2 left of the axis and are set on it. The cell is drawn in outline and is drawn here as solid black with white lines 1.15 units wide.",
   source: { ...SHINSEN_MONCHO, frame: 38, place: { en: "right page, third row, second column from the right: 上杉ささ", ja: "右頁、三段目、右から二列目「上杉ささ」" }, read: "2026-12-21", measured: true },
   build: uesugiZasaBuild,
+});
+
+export const dakiTakeNoMaru = defineCrest({
+  id: "daki-take-no-maru",
+  name: { en: "Embracing bamboo roundel", ja: "抱き竹の丸" },
+  reading: "だきたけのまる",
+  romaji: "daki take no maru",
+  frame: "none",
+  motifs: [{ motif: "bamboo", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["だき竹の丸"],
+  construction: {
+    en: "Two bamboo canes are bent into one ring. Their notched tips meet at the top and leave a diamond of paper, and a splice of two scored panels binds their feet. Each cane carries three fans of leaves: three leaves above, five at the middle and five below.",
+    ja: "二本の竹を曲げて一つの輪にします。上では切り込みを入れた先を合わせて菱形の白を残し、下は刻みを入れた二つの面でつなぎます。竹にはそれぞれ葉の房を三つつけます。上は三枚、中と下は五枚です。",
+  },
+  note: {
+    en: "The right cane is the left one mirrored; in the print the top join and the fans beside it sit a little to the right. Every leaf is one leaf at the length the cell shows.",
+    ja: "右の竹は左の竹を裏返したものです。紋帳では上の合わせ目とその両側の葉が少し右に寄っています。葉はどれも同じ形で、長さだけ図に合わせました。",
+  },
+  measured: "Read from the cell, in print pixels about the ring centre: the canes' outer edge has a radius of 155 and their inner edge 113. The diamond at the top is about 64 wide and 30 tall and stands about 14 right of the axis; it is set on the axis here, with the join running through it from edge to edge. The splice has upright lines 38 and 31 either side of the axis and one on it, and three short scores in each panel. The fan roots stand at 25 and 34 degrees from the top (left and right) at a radius of about 130, at 60 and 72 degrees at about 112, and at 110 and 116 degrees at about 116; each pair is set at its mean, 29, 66 and 113 degrees. Leaf directions and lengths are the means of the left fan and the mirrored right fan: three leaves 50, 48 and 38 long above, five 57 long at the middle, and five 70, 47, 52, 62 and 69 long below. One lens 0.36 as wide as it is long gives every leaf. The cell is drawn in outline and is drawn here as solid black with white lines 1.15 units wide.",
+  source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "left page, second row, second column from the right: だき竹の丸", ja: "左頁、二段目、右から二列目「だき竹の丸」" }, read: "2026-12-22", measured: true },
+  build: dakiTakeNoMaruBuild,
 });
