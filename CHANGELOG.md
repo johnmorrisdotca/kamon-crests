@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **三つ葵 (`mitsu-aoi`).** Three hollyhock leaves with their tips outward round a disc, a short stem to each leaf, from the 三ッあふひ cell (frame 37) of the 1892 crest book. 1892年の紋帳の37コマの「三ッあふひ」から、丸い中心のまわりに葵の葉を三枚、葉先を外に向けて描きました。
+
 ## [1.18.0] - 2026-12-21
 
 ### Added

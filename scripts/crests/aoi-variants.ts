@@ -6,6 +6,7 @@ import { defineCrest } from "./util.ts";
 import { mutsuAoiGurumaBuild } from "./drawn/aoi-leaf-wheel.ts";
 import { matsubaAoiBuild } from "./drawn/aoi-pine-needle.ts";
 import { mitsuTsuruAoiBuild } from "./drawn/aoi-vine-leaves.ts";
+import { mitsuAoiBuild } from "./drawn/mitsu-aoi.ts";
 
 export const itowaNiItsutsuUraAoi = defineCrest({
   id: "itowa-ni-itsutsu-ura-aoi",
@@ -112,4 +113,22 @@ export const mizuNiAoi = defineCrest({
   measured: "The three leaf stations, rooted stalks and two bends were measured from the 1892 cell. The side leaves mirror one another. Every stem joins the top rail, and all four stream rails carry through both turns.",
   source: { ...SHINSEN_MONCHO, frame: 36, place: { en: "right page, third row, fourth column from the right: 水ニあふひ", ja: "右頁、三段目、右から四列目「水ニあふひ」" }, read: "2026-11-27", measured: true },
   build: mizuNiAoiBuild,
+});
+
+export const mitsuAoi = defineCrest({
+  id: "mitsu-aoi",
+  name: { en: "Three hollyhocks", ja: "三つ葵" },
+  reading: "みつあおい",
+  romaji: "mitsu aoi",
+  frame: "none",
+  motifs: [{ motif: "hollyhock", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: [],
+  construction: {
+    en: "Three hollyhock leaves point outward around a round middle, a third of a turn apart, the first upright, each a white line from the next. A leaf is a heart: a round lobe each side of the middle line and a side ruled from the tip to touch each lobe. Beside the middle line in each lobe stands a small curl, and a white line runs from the curl round to the lobe's edge, so that a plain scroll lies along the foot of the leaf on each side. A pointed bud lies on the middle line. White veins run out from the point between the two curls and part in two near the edge, so that each side of the leaf is divided into five pointed blades. A short stem lies between the round middle and the foot of each leaf, a white line round it.",
+    ja: "丸い中心のまわりに葵の葉を三枚、3分の1回転ずつ向きを変えて置き、葉先を外に向けます。一枚目はまっすぐ上に向け、となりの葉との間には白い線を一本分あけます。葉はハート形で、中央の線の両側に丸い裂片を一つずつ描き、葉先からそれぞれの裂片に接する直線を定規で引きます。それぞれの裂片には、中央の線のそばに小さな渦を一つ置き、渦から裂片の縁まで白い線を一本引いて、葉のつけ根の両側に巻いた形を作ります。中央の線の上には、先のとがったつぼみ形を一つ置きます。二つの渦の間の点から白い葉脈を外へ引き、縁の近くで二つに分けて、葉の片側を先のとがった五つの部分に分けます。丸い中心とそれぞれの葉のつけ根との間には短い茎を置き、まわりに白い線を残します。",
+  },
+  measured: "Measured from 三ッあふひ in frame 37 of the 1892 crest book (right page, first row, first column from the right), at the frame's full size. The unit is a hundredth of the leaf tips' reach from the middle, 1.62 pixels of the frame; the middle is the point the three tips stand evenly round, and the printed round middle sits about 3 off it. Three leaves point outward at even thirds of a turn, the first upright. The print's three leaves differ a little in size; the leaf is the mean of their six halves, each read about the leaf's own middle line. Its tip is drawn 98 from the middle (the print's drawn-out points reach about 99.5, and its sides, ruled on, meet at 96 to 97). The point between the two curls stands 38 from the middle (read 39.75, 37 and 36), so the tip is 60 above it. Each lobe is a circle about a point 21 to the side and 46 from the middle, fitted to the outer edge with a radius of 28.5 and drawn 28.1, so that two leaves stand exactly one white line apart where the book's touch. The curl is a circle of radius 7.5 about a point 11.5 to the side (read 6.5 to 8). The bud on the middle line was read from about 5 to 58 above the point between the curls and 15.5 wide between the middles of its lines; it is drawn from 5 to 56 and 14 wide, so that the white line round it stays inside the tip. The blades' tips on the edge were read 30.7, 46.2, 59.2, 71.9 and 87.1 degrees from the middle line, seen from the point between the curls, and are drawn evenly at 29, 43.5, 58, 72.5 and 87; a smaller tip at about 15 degrees is left out. A vein runs between two blades from the curl, parts in two 30 from the point between the curls (the print's part a little past half way to the edge) and runs to the tip either side; the bud's side parts at 26 in the same way. The scroll's tail runs from the curl's outer side to the lobe's edge about 42 to the side and 11 below the point between the curls (read 42.5 and 12.5), and a line on the middle line parts the two scrolls from the notch up to the foot of the bud, as in the cell. The round middle is a circle of radius 16.4, to the middle of the book's line. Six short lines join it to the leaves, 30 degrees either side of each leaf's line (read 32.5, 92.7, 157, 207.5, 280 and 329.5 degrees round from the upright); the space they bound between the middle and each leaf's notch is the stem, and the spaces between the leaves are left white. Every white line is the package's thread, 2.4, the width of the book's own line here (2 to 3). The bows of the veins and of the tail, how far a line is carried past the edge and where the first vein starts are how the leaf is drawn here, not readings. The heart, the curl with its half-size hook and the bud are struck as the hollyhock family's leaf is, from this cell's numbers. What differs from the cell: the book's blades lie over one another and are of several lengths, and here they are one even fan; the book draws each scroll as an open outline with a heavier head, and here it is the family's curl and one tail line; the book's lobes are a little flatter beneath with a small corner at the scroll's tip, and here they are round, so the notch stands about 3 nearer the middle and the stems are shorter than the book's; the three leaves are drawn alike.",
+  source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "right page, first row, first column from the right: 三ッあふひ", ja: "右頁、一段目、右から一列目「三ッあふひ」" }, read: "2026-12-22", measured: true },
+  build: mitsuAoiBuild,
 });
