@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **二つ蔓葵 (`futatsu-tsuru-aoi`).** Two vines curl into a circle round one upright hollyhock leaf. Vectorised from frame 36 of the 1892 crest book. 二本の蔓が輪になり、中に葵の葉が一枚立つ紋です。1892年の紋帳の36コマから描き起こしました。
+
 ## [1.20.0] - 2026-12-22
 
 ### Added
