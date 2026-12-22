@@ -457,4 +457,7 @@ modules.push(mitsuYoseNashiNoHana);
 import * as edaMaruNoHisago from "./eda-maru-no-hisago.ts";
 modules.push(edaMaruNoHisago);
 
+import * as torikabuto from "./torikabuto.ts";
+modules.push(torikabuto);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

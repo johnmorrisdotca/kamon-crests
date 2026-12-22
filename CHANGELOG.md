@@ -48,6 +48,7 @@ All notable changes to this project are written here. The format follows
 - **折り杜若 (`ori-kakitsubata`).** A bent spray of iris with one open flower and one partly closed flower, from frame 17 of the 1892 crest book. 1892年の紋帳の17コマから、開いた花と半開きの花が付く折り杜若を描きました。
 - **枝丸の瓢 (`eda-maru-no-hisago`).** A gourd vine that curls into a circle, from frame 44 of the 1892 crest book. 1892年の紋帳の44コマから、枝が円をなす瓢の紋を描きました。
 - **三つ寄せ梨の花 (`mitsu-yose-nashi-no-hana`).** Three pear blossoms, each with two long and two short petals over four rounded lobes, from frame 24. 紋帳の24コマから、長短二枚ずつの花びらを丸い裂片四枚に重ねた梨の花を三つ描きました。
+- **鳥兜 (`torikabuto`).** The bird helmet of court dance, from frame 10 of the 1892 crest book. 1892年の紋帳の10コマから、舞楽でかぶる鳥兜を描きました。
 
 ### Changed
 
