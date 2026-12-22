@@ -12,6 +12,7 @@ All notable changes to this project are written here. The format follows
 - **丸に亀甲に花菱 (`maru-ni-kikko-ni-hanabishi`) takes the redrawn shell and flower of 亀甲に花菱**, measured from frame 41 of the 1892 crest book and made smaller to stand in the package's ring. 丸に亀甲に花菱の亀甲と花を、41コマの図から描き直した「亀甲に花菱」のものに替えました。
 - **三つ盛り亀甲 (`mitsumori-kikko`) takes the redrawn bands of 三つ盛り亀甲に花菱**, measured from frame 41 of the 1892 crest book: a wider thick band and a smaller opening. 三つ盛り亀甲の帯を、41コマの図から描き直した「三つ盛り亀甲に花菱」の帯に替えました。太い帯は広く、中の白いところは小さくなりました。
 - **糸輪に三つ盛り亀甲に花菱 (`itowa-ni-mitsumori-kikko-ni-hanabishi`) takes the redrawn shells and flowers of 三つ盛り亀甲に花菱**, measured from frame 41 of the 1892 crest book and made smaller to stand in its thin ring. 糸輪に三つ盛り亀甲に花菱の亀甲と花を、41コマの図から描き直した「三つ盛り亀甲に花菱」のものに替えました。
+- **亀甲に三つ柏 (`kikko-ni-mitsu-gashiwa`) takes the redrawn shell of 亀甲に花菱**, measured from frame 41 of the 1892 crest book; its three oak leaves are a little smaller, their tips 41 from the centre where they were 44. 亀甲に三つ柏の亀甲を、41コマの図から描き直した「亀甲に花菱」の亀甲に替えました。三枚の柏の葉は少し小さくなりました（葉の先は、中心から44だったものが41になりました）。
 
 ## [1.18.0] - 2026-12-21
 
