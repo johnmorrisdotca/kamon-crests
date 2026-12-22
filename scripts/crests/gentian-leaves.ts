@@ -1,6 +1,6 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { itowaNiYotsuRindoBuild, mitsubaRindoBuild, shippoRindoBuild } from "./drawn/gentian-leaves.ts";
-import { mitsuRindoBuild, mitsuSasaRindoBuild, rikyuRindoBuild } from "./drawn/gentian-sprays.ts";
+import { mitsuRindoBuild, mitsuSasaRindoBuild } from "./drawn/gentian-sprays.ts";
 import { shochikubaiRindoBuild } from "./drawn/shochikubai-rindo.ts";
 import { defineCrest } from "./util.ts";
 
@@ -92,24 +92,6 @@ export const mitsuSasaRindo = defineCrest({
   measured: "Read at the frame's full size, 1.714 pixels to a unit, the centre that of the ring. The ring's two printed circles are about 68 and 64.5 from the centre; it is drawn from 67 to 63.8, and the leaves keep a hairline inside it. The middle leaf runs from the ring to the centre and is 30 wide, its top round. The leaves beside it end 40 from the centre on the lines 60 degrees to either side of the spray's axis and are 22 wide. Each outer leaf runs from the neck to the same 60-degree line along the inside of the ring; its inner edge is struck at 116 and passes about 4.5 inside the chord, so the leaf is about 13 wide, and its midrib is struck at 148. The large flowers are the shared gentian flower with five veins, heart 80.5 from the centre, upright tip on the layout circle, about 46 across (the print's about 47). Their veins are white lines 1.6 wide, the leaves' midribs and partings 1.15. The small flowers stand 38.5 degrees to either side, the same flower drawn 0.78 as wide (the print's are about 40 across). The print's flowers have a longer upright tip and shorter lower tips than the shared flower, its lower sprays sit lower and larger than the upper one, and its leaves meet a little above the ring's centre; all three sprays are equal turns of the upper one, made symmetric about its axis.",
   source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "right page, second row, third column from the right: 三ッさゝりんだう", ja: "右頁、二段目、右から三列目「三ッさゝりんだう」" }, read: "2026-12-22", measured: true },
   build: mitsuSasaRindoBuild,
-});
-
-export const rikyuRindo = defineCrest({
-  id: "rikyu-rindo",
-  name: { en: "Rikyū gentian", ja: "利休竜胆" },
-  reading: "りきゅうりんどう",
-  romaji: "rikyū rindō",
-  frame: "none",
-  motifs: [{ motif: "gentian", count: 9, arrangement: "radial" }, { motif: "bamboo-grass", count: 15, arrangement: "radial" }],
-  families: [],
-  aliases: ["利休りんだう"],
-  construction: {
-    en: "Three sprays of bamboo grass and gentian stand with their leaves towards the centre, their outer leaves together making a circle, and their flowers outside it. In each spray a middle leaf with a round top runs from the circle to the centre, a leaf on either side reaches the neighbouring spray's leaf, and a narrow outer leaf on either side follows the circle to the neighbouring spray's. A five-pointed flower marked with a curved line sits on a small calyx at the neck, with a smaller flower on either side of it, nine in all. A leaf in front is parted from the one behind by a hairline of paper.",
-    ja: "笹竜胆を三つ、葉を中心に向けて置きます。いちばん外の葉をつなげて一つの円にし、花はその外に置きます。まん中の葉は上を丸くして円から中心まで伸ばし、その両側の葉はとなりの笹竜胆の葉と先を合わせ、いちばん外の細い葉は円に沿わせて、となりの葉と先を合わせます。葉の付け根の小さな萼の上に、白い弧を一本入れた先のとがった花びら五枚の花を置き、その両側に小さい花を置いて、全部で九つにします。手前の葉と後ろの葉の間は、細い白い線で分けます。",
-  },
-  measured: "Read at the frame's full size, 1.77 pixels to a unit, the centre that of the circle. The printed circle is about 63.5 from the centre and is the outer edge of the six outer leaves. The middle leaf runs from the circle to the centre and is 26 wide, its top round. The leaves beside it end 40 from the centre on the lines 60 degrees to either side of the spray's axis and are 19 wide. Each outer leaf runs from the neck to the same 60-degree line; its inner edge is struck at 257 and passes about 2 inside the chord, so the leaf is about 10.5 wide, and its midrib is struck at 130. The calyx is 26 wide and 8 tall. The large flowers are the shared gentian flower, heart 79 from the centre and upright tip on the layout circle (the print's tips are 17 above the heart, its side tips 24 to either side). The small flowers are the same flower with its tip 13 from its heart, hearts 76 from the centre and 37 degrees to either side of the axis; the print's lean a little towards the large flower and are drawn upright here. The print's lower sprays sit lower and larger than the upper one; all three are equal turns of the upper one, made symmetric about its axis.",
-  source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "right page, second row, first column from the right: 利休りんだう", ja: "右頁、二段目、右から一列目「利休りんだう」" }, read: "2026-12-22", measured: true },
-  build: rikyuRindoBuild,
 });
 
 export const shochikubaiRindo = defineCrest({

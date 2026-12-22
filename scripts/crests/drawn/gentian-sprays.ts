@@ -96,21 +96,3 @@ export function mitsuSasaRindoBuild(c: Builder): void {
     });
   }
 }
-
-export function rikyuRindoBuild(c: Builder): void {
-  const rim = 63.5;
-
-  c.precision(2);
-  c.guideCircle(C0, R);
-  c.guideCircle(C0, rim);
-  for (const turn of TURNS) {
-    c.group(() => layerParts(c, () => {
-      for (const side of [-1, 1]) gentianFlower.build(c, at(76, turn + side * 37), turn + side * 37, 13, { motif: GENTIAN, keyline: PAPER, paper: PAPER });
-      for (const side of [-1, 1]) fillPart(c, SASA, huggingLeaf(rim, side, 257, 130), { k: 1, turn }, PAPER);
-      for (const side of [-1, 1]) blade(c, turn, [0, rim - 2], at(40, side * 60), 19);
-      blade(c, turn, [0, rim], [0, 0], 26, true);
-      blade(c, turn, [-13, rim + 2], [13, rim + 2], 8, false, false);
-      gentianFlower.build(c, turned([0, 79], turn), turn, 17, { motif: GENTIAN, keyline: PAPER, paper: PAPER });
-    }));
-  }
-}
