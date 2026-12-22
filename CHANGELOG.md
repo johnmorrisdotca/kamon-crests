@@ -22,7 +22,7 @@ All notable changes to this project are written here. The format follows
 
 - **三つ割り波 (`mitsuwari-nami`).** Three banks divide the circle. Each has a large inward hook with smaller scalloped curls behind it. Drawn from frame 23 of the 1892 crest book. 三つの波のうねりが円を三つに割ります。それぞれの大きな内巻きの後ろに、小さな波頭が続きます。 1892年の紋帳の23コマから描きました。
 
-- **追い掛け波 (`oikake-nami`).** Nine inward-curled waves chase each other around an open centre. A narrow scalloped foam band follows each bank. Drawn from frame 23 of the 1892 crest book. 内側へ巻く九つの波が、白く開いた中心のまわりを追い掛け合います。各波のうねりに沿って、細い波頭の帯を置きます。 1892年の紋帳の23コマから描きました。
+- **追い掛け波 (`oikake-nami`).** Nine waves chase each other round an open centre. Each ends in a large round curl, lies over the wave behind it, and carries a scalloped band of foam on its inner side. Drawn from frame 23 of the 1892 crest book. 九つの波が、白く開いた中心のまわりを追い掛け合います。どの波も先が大きく丸く巻き、後ろの波の上に重なります。内側には波形の泡の帯が付きます。 1892年の紋帳の23コマから描きました。
 
 - **向かい波 (`mukai-nami`).** Pairs of inward-curling waves face each other in four tiers. The lowest pair joins in a broad swell with white waterlines inside it. Drawn from frame 23 of the 1892 crest book. 内向きに巻く波を左右から向かい合わせ、四段に重ねます。いちばん下の二つは広いうねりでつながり、その中に白い波の線を引きます。 1892年の紋帳の23コマから描きました。
 
