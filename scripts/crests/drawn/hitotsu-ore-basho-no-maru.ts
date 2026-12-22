@@ -24,7 +24,7 @@ const FOLD = { right: { at: 38, way: 38 }, left: { at: 183, way: 132 }, low: { a
 const STEP: [V, V] = [[-8, -54], [-12, -92]];
 const FOOT = -92;
 /** Which way the ribs run, by where on the midrib they start. */
-const UPPER: [number, number][] = [[40, 25], [90, 72], [135, 122], [160, 127], [181, 131]];
+const UPPER: [number, number][] = [[40, 25], [90, 72], [135, 122], [160, 127], [175, 130]];
 const SIDE: [number, number][] = [[187, 165], [222, 188]];
 const UNDER: [number, number][] = [[256, -93], [330, -118]];
 /** The three ribs under the left fold: how far along the fold each starts, and which way it runs. */
