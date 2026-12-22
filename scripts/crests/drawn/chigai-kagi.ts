@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, arcA, carve, disc, onCircle, seg, shortArc, thickArc, thickSeg } from "../../construct/compass.ts";
+import { DEG, arcA, carve, circleThrough, disc, mirrored, onCircle, seg, shortArc, thickArc, thickSeg } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { fillPart, layerParts } from "../library/layers.ts";
 import { PAPER } from "../library/part.ts";
@@ -25,8 +25,10 @@ const body: Region = [
 const eye = at(-70, -4.2);
 const key = carve([body], [disc(eye, 2.5)]);
 
-const sag: V = [0, 72];
-const reach = Math.atan2(eye[1] - sag[1], eye[0]);
+const meet: V = [0, -50.3];
+const hang = circleThrough(eye, meet, 40, [24, 0]);
+const toward = (p: V): number => Math.atan2(p[1] - hang.c[1], p[0] - hang.c[0]);
+const curve = thickArc(hang.c, hang.r, cord, toward(meet) - 2 * DEG, toward(eye));
 const loop = (x: number, half: number): Region => [
   seg([x + half, -51.5], [x + half, -41.5]),
   arcA([x, -41.5], half, 0, Math.PI),
@@ -40,10 +42,10 @@ export const maruNiChigaiKagiBuild = (c: Builder): void => {
   c.group(() => layerParts(c, () => {
     fillPart(c, motif, key, { k });
     fillPart(c, motif, key, { k, mirror: true }, PAPER);
-    fillPart(c, motif, [thickArc(sag, 131, cord, -Math.PI - reach, reach)], { k }, PAPER);
+    fillPart(c, motif, carve([curve, curve.map(mirrored)], []), { k }, PAPER);
     for (const side of [-1, 1]) {
-      fillPart(c, motif, [thickSeg([side * 6.6, -50], [side * 6.6, -58.6], cord)], { k });
-      fillPart(c, motif, carve([disc([side * 6.6, -35], 3.2), disc([side * 6.6, -44.8], 5.5)], []), { k });
+      fillPart(c, motif, [thickSeg([side * 6.6, -50], [side * 6.6, -53.3], cord)], { k });
+      fillPart(c, motif, carve([disc([side * 6.6, -36.8], 3.2), disc([side * 6.6, -44.8], 5.5)], []), { k });
       fillPart(c, motif, [loop(side * 19.5, 5.5), loop(side * 19.5, 2.5)], { k });
     }
   }));

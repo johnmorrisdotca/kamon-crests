@@ -8,7 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
-- **丸に違い鍵 (`maru-ni-chigai-kagi`).** Two crossed keys with square spiral heads in a ring, a cord with loops and knots joining their grips. Measured from frame 17 of the 1892 crest book. 1892年の紋帳17コマの「丸に違ひ鍵」を測って描きました。輪の中で鍵を二本交差させ、持ち手を紐でつなぎます。
+- **丸に違い鍵 (`maru-ni-chigai-kagi`).** Two crossed keys with square spiral heads in a ring, a cord with loops and knots joining their grips. Measured from frame 17 of the 1892 crest book. 1892年の紋帳17コマの「丸に違ひ鍵」を測って描きました。輪の中で鍵を二本交差させ、輪とひょうたん形の結びを付けた紐で持ち手をつなぎます。
 - **四つ錨 (`yotsu-ikari`).** Two large anchors above and below and two small ones at the sides, their shanks meeting at a square block. Measured from frame 7 of the 1892 crest book. 1892年の紋帳7コマの「四ッいかり」を測って描きました。大きい錨を上下に、小さい錨を左右に置き、柄を真ん中の四角でつなぎます。
 - **三つ割り錨 (`mitsu-wari-ikari`).** Three anchors split down the shank turn round a ring made of their shanks, each with a half-round eye on the ring. Measured from frame 7 of the 1892 crest book. 1892年の紋帳7コマの「三ッワリいかり」を測って描きました。柄で割った錨を三つ、柄を輪にして回し、それぞれ輪の上に半円の環を置きます。
 - **一つ綱錨 (`hitotsu-tsuna-ikari`).** One anchor inside a twisted rope ring whose ends cross at the foot and tie a bow at the anchor’s eye. Measured from frame 7 of the 1892 crest book. 1892年の紋帳7コマの「一ッつないかり」を測って描きました。撚り綱の輪の中に錨を一つ置き、綱の両端を下で交差させ、錨の環のところで蝶結びにします。
