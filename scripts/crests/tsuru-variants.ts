@@ -1,5 +1,4 @@
 import { SHINSEN_MONCHO } from "./books.ts";
-import { chuMukaiZuruBuild } from "./drawn/chu-mukai-zuru.ts";
 import { chukageTsuruNoMaruBuild } from "./drawn/chukage-tsuru-no-maru.ts";
 import { tobiZuruBuild } from "./drawn/tobi-zuru.ts";
 import { defineCrest } from "./util.ts";
@@ -27,31 +26,6 @@ export const tobiZuru = defineCrest({
   },
   placementBuild: { module: new URL("./drawn/tobi-zuru.ts", import.meta.url), export: "tobiZuruBuild" },
   build: tobiZuruBuild,
-});
-
-export const chuMukaiZuru = defineCrest({
-  id: "chu-mukai-zuru",
-  name: { en: "Medium facing cranes", ja: "中向かい鶴" },
-  reading: "ちゅうむかいづる",
-  romaji: "chū mukaizuru",
-  frame: "ring-thin",
-  motifs: [{ motif: "crane", count: 2, arrangement: "facing" }],
-  families: [],
-  aliases: ["中向ひ鶴"],
-  source: {
-    ...SHINSEN_MONCHO,
-    frame: 21,
-    place: { en: "left page, second row, fourth column from the right, 中向ひ鶴", ja: "左頁、二段目、右から四列目「中向ひ鶴」" },
-    read: "2026-12-22",
-    measured: true,
-  },
-  measured: "The ring is 314 pixels across and 305 down in the 21 L2 C4 cell, with 14 pixels between the middles of its two printed lines. Ours is round, at the mean of the two. The crowns, the bills that meet on the centre line, the breast fronts, the long feathers inside the opening and the tail points are measured in the same cell, as the mean of its two birds. Exact reflection places the second crane.",
-  construction: {
-    en: "Open white feather lines along the shoulders and breasts of two cranes inside a ring. Let the two stout bills hang together on the centre line, lay a long pointed feather inside each side of the opening, and bring the two tail points together above the ring.",
-    ja: "輪の中に鶴を二羽置き、肩と胸の羽に白い筋を入れます。太いくちばしをまん中で下へ合わせます。あいた所の両側に、先のとがった長い羽を一枚ずつ添え、二つの尾の先を輪の上で向かい合わせます。",
-  },
-  placementBuild: { module: new URL("./drawn/chu-mukai-zuru.ts", import.meta.url), export: "chuMukaiZuruBuild" },
-  build: chuMukaiZuruBuild,
 });
 
 export const chukageTsuruNoMaru = defineCrest({
