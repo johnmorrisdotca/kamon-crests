@@ -373,8 +373,8 @@ modules.push(mitsuwariNami);
 import * as odoriNami from "./odori-nami.ts";
 modules.push(odoriNami);
 
-import * as chutachiNami from "./chutachi-nami.ts";
-modules.push(chutachiNami);
+import * as chuwaNiTachiNami from "./chuwa-ni-tachi-nami.ts";
+modules.push(chuwaNiTachiNami);
 
 import * as mitsuKasaneKakeGumo from "./mitsu-kasane-kake-gumo.ts";
 modules.push(mitsuKasaneKakeGumo);

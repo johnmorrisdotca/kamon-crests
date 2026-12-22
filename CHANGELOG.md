@@ -16,7 +16,7 @@ All notable changes to this project are written here. The format follows
 
 - **三つ重ね掛け雲 (`mitsu-kasane-kake-gumo`).** Three cloud banks overlap around a small open centre. Each has one curled end and two following streaks. Drawn from frame 27 of the 1892 crest book. 雲三つを、小さな白い中心のまわりに重ねます。それぞれに巻き一つと、それに沿うすじ二本を入れます。 1892年の紋帳の27コマから描きました。
 
-- **中立ち波 (`chutachi-nami`).** Four tiers of waves rise inside a thin ring, with the largest pair at the base and the curled tips opening outward. Drawn from frame 23 of the 1892 crest book. 細い輪の中に、外向きに巻く波を四段立てます。いちばん大きな左右の波を足元に置きます。 1892年の紋帳の23コマから描きました。
+- **中輪に立ち波 (`chuwa-ni-tachi-nami`).** Inside the medium ring, four tiers of waves rise with their curled tips opening outward. The largest pair stands at the foot. Drawn from frame 23 of the 1892 crest book. 中輪の中に、外向きに巻く波を四段立てます。いちばん大きな左右の波を足元に置きます。 1892年の紋帳の23コマから描きました。
 
 - **踊り波 (`odori-nami`).** A group of slender curling waves rises above five running banks of water in a thin ring. Drawn from frame 23 of the 1892 crest book. 細い輪の中で、五段の波筋の上に巻き上がる細い波を並べます。 1892年の紋帳の23コマから描きました。
 
