@@ -923,7 +923,7 @@
   {"frame": 34, "page": "R", "row": 3, "col": 2, "label": "真むきてふ", "name": "真向き蝶", "reading": "まむきちょう", "family": "蝶", "labelConfidence": "sure", "ourId": "mamuki-cho"},
   {"frame": 34, "page": "R", "row": 3, "col": 3, "label": "てふともゑ", "name": "蝶巴", "reading": "ちょうどもえ", "family": "蝶", "labelConfidence": "sure", "ourId": "cho-domoe"},
   {"frame": 34, "page": "R", "row": 3, "col": 4, "label": "よろひてふひし", "name": "鎧蝶菱", "reading": "よろいちょうびし", "family": "蝶", "labelConfidence": "likely", "ourId": null},
-  {"frame": 34, "page": "R", "row": 4, "col": 1, "label": "違源てふ", "name": "違い源蝶", "reading": "ちがいげんちょう", "family": "蝶", "labelConfidence": "likely", "ourId": null},
+  {"frame": 34, "page": "R", "row": 4, "col": 1, "label": "遠部てふ", "name": "遠部蝶", "reading": "おんべちょう", "family": "蝶", "labelConfidence": "likely", "ourId": null},
   {"frame": 34, "page": "R", "row": 4, "col": 2, "label": "三ッ花てふ", "name": "三つ花蝶", "reading": "みつはなちょう", "family": "蝶", "labelConfidence": "sure", "ourId": "mitsu-hana-cho"},
   {"frame": 34, "page": "R", "row": 4, "col": 3, "label": "源氏てふ", "name": "源氏蝶", "reading": "げんじちょう", "family": "蝶", "labelConfidence": "sure", "ourId": null},
   {"frame": 34, "page": "R", "row": 4, "col": 4, "label": "三ッこてふ", "name": "三つ小蝶", "reading": "みつこちょう", "family": "蝶", "labelConfidence": "sure", "ourId": null},
