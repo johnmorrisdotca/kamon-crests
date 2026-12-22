@@ -63,6 +63,11 @@ All notable changes to this project are written here. The format follows
 - **石持ち三つ鶴 (`kokumochi-mitsu-zuru`).** Three cranes left white on a black disc, each the one before turned a third of the way round, from frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、黒い丸の中に三羽の鶴を白く抜いた紋を描きました。三羽は同じ形で、三分の一ずつ回っています。
 - **向かい鶴 (`mukai-zuru`).** Two cranes facing each other in a disc with their wings raised, their bills meeting on a sprig, from frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、翼を上げて丸の中で向かい合い、くちばしを合わせて小枝をくわえた二羽の鶴を描きました。
 - **鶴菱 (`tsuru-bishi`).** Two cranes filling a lozenge, one the other turned half way round, their heads lying across the middle, from frame 22 of the 1892 crest book. 1892年の紋帳の22コマから、菱の中に二羽の鶴を入れた紋を描きました。一羽はもう一羽を半回転させたもので、頭はまん中に並びます。
+- **二葉振り分け葵 (`futaba-furiwake-aoi`).** Two hollyhock leaves side by side in a ring, one tip up and one tip down, each on a stalk that sweeps round into the ring, from frame 36 of the 1892 crest book. 1892年の紋帳の36コマから、輪の中に葵の葉を二枚、上向きと下向きに並べ、それぞれの茎が弧を描いて輪につながる紋を描きました。
+- **花付き五つ葵 (`hanatsuki-itsutsu-aoi`).** Five hollyhock leaves around a round centre with a flower between each pair, from frame 37 of the 1892 crest book. 1892年の紋帳の37コマから、丸い中心のまわりに葵の葉を五枚置き、葉の間に花を一つずつ置いた紋を描きました。
+- **細輪に花立ち葵 (`hosowa-ni-hana-tachi-aoi`).** A standing hollyhock in flower inside a ring: a star flower on an upright stem, a bud above it and a leaf on a curved branch each side, from frame 36 of the 1892 crest book. 1892年の紋帳の36コマから、輪の中に、まっすぐな茎の先に星形の花とつぼみをつけ、左右の曲がった枝に葉を一枚ずつつけた立ち葵を描きました。
+- **五つ剣葵 (`itsutsu-ken-aoi`).** Five hollyhock leaves around a round centre with a sword between each pair, from frame 36 of the 1892 crest book. 1892年の紋帳の36コマから、丸い中心のまわりに葵の葉を五枚置き、葉の間に剣を一本ずつ伸ばした紋を描きました。
+- **立ち葵菱 (`tachi-aoi-bishi`).** A standing hollyhock drawn to fill a lozenge: three leaves, and a foot that comes to a point at the bottom, from frame 36 of the 1892 crest book. 1892年の紋帳の36コマから、三枚の葉と、下で一点にとがる根元で菱形におさめた立ち葵を描きました。
 
 ## [1.18.0] - 2026-12-21
 
