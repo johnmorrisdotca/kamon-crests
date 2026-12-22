@@ -1496,3 +1496,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 丸に違い鍵 (`maru-ni-chigai-kagi`) was measured from [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (right page, fourth row, third column from the right, 丸に違ひ鍵), read on 2026-12-22. 1892年の紋帳17コマ（右頁、四段目、右から三列目「丸に違ひ鍵」）を2026年12月22日に読み、寸法を測りました。
 
 鎧蝶菱 (`yoroi-cho-bishi`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (right page, third row, fourth column from the right, よろひてふひし), read on 2026-12-22. 1892年の紋帳34コマ（右頁、三段目、右から四列目「よろひてふひし」）を2026年12月22日に読み、寸法を測りました。
+
+池田蝶 (`ikeda-cho`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (right page, first row, first column from the right, 池田てふ), read on 2026-12-22. 1892年の紋帳34コマ（右頁、一段目、右から一列目「池田てふ」）を2026年12月22日に読み、寸法を測りました。

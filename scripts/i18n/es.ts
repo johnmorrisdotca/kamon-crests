@@ -604,6 +604,7 @@ export default {
     "mitsu-hana-cho": "Tres mariposas de flor",
     "yoshida-cho": "Mariposas de los Yoshida",
     "yoroi-cho-bishi": "Rombo de mariposa con armadura",
+    "ikeda-cho": "Mariposas de los Ikeda",
     "hoso-daki-tsuno": "Astas delgadas abrazadas",
     "chigai-tsuno": "Astas cruzadas",
     "maru-ni-daki-tsuno": "Astas abrazadas en un círculo",

@@ -604,6 +604,7 @@ export default {
     "mitsu-hana-cho": "Drei Blütenschmetterlinge",
     "yoshida-cho": "Yoshida-Schmetterlinge",
     "yoroi-cho-bishi": "Raute mit Rüstungsschmetterling",
+    "ikeda-cho": "Ikeda-Schmetterlinge",
     "hoso-daki-tsuno": "Schlanke, sich umarmende Geweihe",
     "chigai-tsuno": "Gekreuzte Geweihe",
     "maru-ni-daki-tsuno": "Sich umarmende Geweihe im Kreis",
