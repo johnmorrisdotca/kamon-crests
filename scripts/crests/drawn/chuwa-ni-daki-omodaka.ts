@@ -33,9 +33,9 @@ const leaf: Region = [
   bowedArc(FOOT, NOTCH, 1.5), bowedArc(NOTCH, BARB, 3), bowedArc(BARB, CORNER, 7.5), seg(CORNER, WAIST), bowedArc(WAIST, TOP, -5),
 ];
 /** The long rib stops short of the top, where the two leaves meet. */
-const LONG = bowedArc(TOP, JOINT, 15.5);
+const LONG = bowedArc([3, 80], JOINT, 15);
 if (LONG.t !== "A") throw new Error("the long rib is an arc");
-const ribs: Region[] = [thickArc(LONG.c, LONG.r, GAP, LONG.a0 - 12 * DEG, LONG.a1), bent(JOINT, [13.5, -42.5], -2, GAP), bent(JOINT, [33, -69], 7, GAP), disc(JOINT, JOINT_R)];
+const ribs: Region[] = [thickArc(LONG.c, LONG.r, GAP, LONG.a0 - 5 * DEG, LONG.a1), bent(JOINT, [13.5, -42.5], -2, GAP), bent(JOINT, [33, -69], 7, GAP), disc(JOINT, JOINT_R)];
 
 const STEM = 7;
 const STALK = 4;
@@ -51,7 +51,7 @@ const right: Region[] = [
 const smile = bent([10.5, 13.5], [20.5, 13.5], -1.6, GAP);
 const spray = [thickSeg([0, -80], [0, 62], STEM), ...right, ...right.map(mirror), disc([-4.6, 62], 4.8), disc([4.6, 62], 4.8), disc([0, 68], 5.2)];
 
-const stalk = thickSeg([42, -35.5], [-26, -80], STALK);
+const stalk = thickSeg([41.5, -40], [-26, -80.5], STALK);
 const beyond = carve([disc(RIM.c, 100)], [disc(RIM.c, RIM.r)]).flat();
 const stemGap = thickSeg([0, -90], [0, 0], STEM + GAP * 2);
 
