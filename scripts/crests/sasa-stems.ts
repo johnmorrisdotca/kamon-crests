@@ -1,5 +1,6 @@
 import { RING_GAP } from "../construct/builder.ts";
 import { maruNiKiriTakeZasaBuild } from "./drawn/maru-ni-kiri-take-zasa.ts";
+import { rokkakuTakeSasaOriTsuruBuild } from "./drawn/rokkaku-take-sasa-ori-tsuru.ts";
 import { dakiTakeNoMaruBuild } from "./drawn/daki-take-no-maru.ts";
 import { yonezuZasaBuild } from "./drawn/yonezu-zasa.ts";
 import { kameiZasaBuild } from "./drawn/kamei-zasa.ts";
@@ -225,4 +226,29 @@ export const maruNiKiriTakeZasa = defineCrest({
   },
   source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "left page, first row, second column from the right: 丸に切竹笹", ja: "左頁、一段目、右から二列目「丸に切竹笹」" }, read: "2026-12-22", measured: true },
   build: maruNiKiriTakeZasaBuild,
+});
+
+export const rokkakuTakeSasaOriTsuru = defineCrest({
+  id: "rokkaku-take-sasa-ori-tsuru",
+  name: { en: "Bamboo hexagon with bamboo grass and a folded tendril", ja: "六角竹笹折り蔓" },
+  reading: "ろっかくたけささおりつる",
+  romaji: "rokkaku take sasa ori tsuru",
+  aliases: ["六角竹ささ折つる"],
+  frame: "none",
+  motifs: [
+    { motif: "bamboo-grass", count: 3, arrangement: "rows" },
+    { motif: "bamboo", count: 7, arrangement: "ring" },
+  ],
+  families: [],
+  construction: {
+    en: "Six cut lengths of bamboo are set end to end as a hexagon, with a gap at every corner. Inside, a short cane stands on the two lower lengths. A leaf is folded over its top to the left, and a leaf on a short stalk lies to either side of it, both pointing right.",
+    ja: "切った竹を六本、角ごとにすき間をあけて六角につなぎます。中には短い竹を一本、下の二本の上に立てます。その上に葉を一枚、左へ折ってかぶせ、両わきには短い柄のついた葉を一枚ずつ、どちらも右向きに置きます。",
+  },
+  measured: "Read from the cell, in print pixels about the middle of the hexagon; 171 print pixels are drawn as 95 units. The print's hexagon is about 310 wide and 305 tall and fills its cell, whose lower border clips its lowest corner; it is drawn 302 wide and 312 tall, the lowest corner completed. The upper lengths of cane are about 49 wide, the side lengths 57 and the lower lengths 36 to 45, and the ends at the top and bottom corners stand 10 apart. The standing cane is 43 to 50 wide and 86 to 93 tall, and its left edge is 8 left of the middle. The folded leaf runs 97 from the cane's top right corner to its tip on the left, and its turned-back flap rises 38 above that tip. The left leaf is 65 long and 30 across its folded end, the right leaf 98 long and 27 across its cut end. Chosen: the hexagon is made mirror-symmetric, each length on the left the mirror image of the one on the right, with its corners at the mean of the two readings (the print's two sides differ by up to about 15, most in the lower lengths); every edge of a cane is a straight line where the print's lines waver and round the ends; each length carries two flutes at the same places on both sides, near where the cell shows them; the cut end is ruled across the clockwise end of five lengths, as the cell shows it, and left out on the right length, where the leaf crosses it; the lines in the cell between the standing cane and each side leaf are read as a short stalk. The cell is drawn in outline and is drawn here as solid black with white lines 1.15 units wide.",
+  note: {
+    en: "The cell is a loose brush drawing in outline, and it is drawn here in solid black with straight edges. The hexagon is made mirror-symmetric, and it is a little flatter than a regular hexagon, as in the cell. The book's label is written 折つる in kana; it is read here as 折り蔓 (a folded tendril), and the cell shows no crane.",
+    ja: "図は輪郭だけの、のびのびした筆の絵で、ここでは黒く塗り、縁をまっすぐにしました。六角は左右対称にしました。図と同じく、正六角形より少し平たくなっています。紋帳の名前は仮名で「折つる」と書いてあり、ここでは「折り蔓」（折れたつる）と読みました。図に鶴は見えません。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "left page, first row, third column from the right: 六角竹ささ折つる", ja: "左頁、一段目、右から三列目「六角竹ささ折つる」" }, read: "2026-12-22", measured: true },
+  build: rokkakuTakeSasaOriTsuruBuild,
 });
