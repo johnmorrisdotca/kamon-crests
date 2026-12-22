@@ -29,10 +29,12 @@ const FOOT = -67;
 const INNER: Circle = { c: [70, -31], r: 62 };
 const OUTER: Circle = { c: [60.75, -32], r: 43.75 };
 
-// The flower: a five-pointed star about a point on the upright line, one point up, with a dot and a curved line in it.
+// The flower: a five-pointed star about a point on the upright line, one point up and broad across its two side points, with a dot and a curved line in it.
 const FLOWER: V = [0, 19];
 const POINTS = 24;
 const NOTCHES = 13.5;
+/** The two side points stand this far from the upright line, at the height an even star's would. */
+const SHOULDERS = 26;
 const DOT: Circle = { c: [0, 20.5], r: 1.5 };
 const SMILE: Circle = { c: [0, 26.5], r: 13 };
 const SMILE_HALF = 53;
@@ -55,7 +57,11 @@ const ruled = (a: V, b: V, d = 0): Piece => {
 
   return seg([from[0] - along[0] * 300, from[1] - along[1] * 300], [from[0] + along[0] * 300, from[1] + along[1] * 300]);
 };
-const star = (i: number): V => onCircle(FLOWER, i % 2 === 0 ? POINTS : NOTCHES, (90 - 36 * i) * DEG);
+const star = (i: number): V => {
+  const corner = onCircle(FLOWER, i % 2 === 0 ? POINTS : NOTCHES, (90 - 36 * i) * DEG);
+
+  return i === 2 || i === 8 ? [Math.sign(corner[0]) * SHOULDERS, corner[1]] : corner;
+};
 
 /** Draws the ring at the cell's width and the flowering hollyhock inside it, its farthest point at the ring's white. */
 export function hosowaNiHanaTachiAoiBuild(c: Builder): void {
