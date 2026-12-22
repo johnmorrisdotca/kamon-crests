@@ -96,7 +96,6 @@ export default {
     "neji-omodaka": "Sagittaires torsadées",
     "mitsuwari-omodaka": "Trois sagittaires divisées",
     "mitsu-omodaka-no-maru": "Trois sagittaires en rond",
-    "chuwa-ni-daki-omodaka": "Sagittaires enlacées dans un anneau moyen",
     "mitsumori-omodaka": "Trois sagittaires groupées",
     "mizu-omodaka": "Sagittaire dans l’eau courante",
     "momiji": "Feuille d’érable",

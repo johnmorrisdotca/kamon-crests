@@ -96,7 +96,6 @@ export default {
     "neji-omodaka": "Gedrehte Pfeilkräuter",
     "mitsuwari-omodaka": "Drei geteilte Pfeilkräuter",
     "mitsu-omodaka-no-maru": "Drei Pfeilkräuter im Kreis",
-    "chuwa-ni-daki-omodaka": "Sich umarmendes Pfeilkraut im mittleren Ring",
     "mitsumori-omodaka": "Drei gehäufte Pfeilkräuter",
     "mizu-omodaka": "Pfeilkraut im fließenden Wasser",
     "momiji": "Ahornblatt",

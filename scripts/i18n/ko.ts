@@ -96,7 +96,6 @@ export default {
     "neji-omodaka": "비틀린 벗풀",
     "mitsuwari-omodaka": "삼등분한 벗풀",
     "mitsu-omodaka-no-maru": "벗풀 셋의 원형",
-    "chuwa-ni-daki-omodaka": "중간 고리 안에 감싸 안은 벗풀",
     "mitsumori-omodaka": "모아 놓은 벗풀 셋",
     "mizu-omodaka": "흐르는 물속의 벗풀",
     "momiji": "단풍잎",

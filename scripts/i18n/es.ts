@@ -96,7 +96,6 @@ export default {
     "neji-omodaka": "Sagitarias retorcidas",
     "mitsuwari-omodaka": "Tres sagitarias divididas",
     "mitsu-omodaka-no-maru": "Tres sagitarias en círculo",
-    "chuwa-ni-daki-omodaka": "Sagitarias abrazadas en un aro medio",
     "mitsumori-omodaka": "Tres sagitarias agrupadas",
     "mizu-omodaka": "Sagitaria en agua corriente",
     "momiji": "Hoja de arce",

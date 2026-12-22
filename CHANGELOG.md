@@ -10,7 +10,6 @@ All notable changes to this project are written here. The format follows
 
 - **三つ割り沢瀉 (`mitsuwari-omodaka`).** Three split arrowhead leaves turn round a circle, each with a sprig of five flowers. Drawn from frame 14 of the 1892 crest book. 割った沢瀉の葉を三枚、円の中に回して置き、それぞれに五つの花の枝を付けた紋です。1892年の紋帳の14コマから描きました。
 - **三つ沢瀉の丸 (`mitsu-omodaka-no-maru`).** Three water plantain leaves meet tip to tip round a disc, with six flowering sprigs closing the round. Drawn from frame 14 of the 1892 crest book. 三枚の沢瀉の葉の先を合わせ、六本の花の枝で丸く囲んだ紋です。1892年の紋帳の14コマから描きました。
-- **中輪に抱き沢瀉 (`chuwa-ni-daki-omodaka`).** Two arrowhead leaves embrace a flowering stem inside a medium ring, and their stalks cross behind its foot. Drawn from frame 14 of the 1892 crest book. 中輪の中で、二枚の沢瀉の葉が花の茎を抱き、柄が茎の根元の後ろで交差する紋です。1892年の紋帳の14コマから描きました。
 - **三つ盛り沢瀉 (`mitsumori-omodaka`).** Three standing water plantains, one above two. Drawn from frame 14 of the 1892 crest book. まっすぐ立つ沢瀉を、上に一つ、下に二つ置いた紋です。1892年の紋帳の14コマから描きました。
 - **水沢瀉 (`mizu-omodaka`).** A water plantain stands in a winding stream of three strands. Drawn from frame 14 of the 1892 crest book. 三つの筋に分かれた流れの中に沢瀉が立つ紋です。1892年の紋帳の14コマから描きました。
 - **鎧蝶菱 (`yoroi-cho-bishi`).** A butterfly whose spread wings fill a diamond, with four two-lobed bites in each wing's edge. 羽を広げた蝶で菱の形を作り、羽の縁に二つ山の切れ込みを四か所ずつ入れた紋です。

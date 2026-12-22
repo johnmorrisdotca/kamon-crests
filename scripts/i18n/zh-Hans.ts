@@ -96,7 +96,6 @@ export default {
     "neji-omodaka": "扭转的泽泻",
     "mitsuwari-omodaka": "三等分的泽泻",
     "mitsu-omodaka-no-maru": "三片泽泻围成的圆",
-    "chuwa-ni-daki-omodaka": "中圈内相抱的泽泻",
     "mitsumori-omodaka": "三片簇拥的泽泻",
     "mizu-omodaka": "流水中的泽泻",
     "momiji": "枫叶",
