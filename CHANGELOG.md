@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **浮線綾菊 (`fusen-ryo-giku`).** A twelve-petal chrysanthemum in a thin circle with four leaves, and four seven-petal fans of chrysanthemum on the circle, from frame 39 of the 1892 crest book. 1892年の紋帳の39コマから、細い輪の中に十二枚の花びらの菊と四枚の葉を置き、輪の上に七枚の花びらの扇の形の菊を四つ並べた紋を描きました。
+
 ## [1.18.0] - 2026-12-21
 
 ### Added

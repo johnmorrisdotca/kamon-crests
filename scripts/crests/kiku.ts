@@ -13,6 +13,7 @@ import { kikuNoMaruBuild } from "./drawn/kiku-no-maru.ts";
 import { kikuEdaMaruBuild } from "./drawn/kiku-eda-maru.ts";
 import { mitsubaGikuBuild } from "./drawn/mitsuba-giku.ts";
 import { hashikiGikuBuild } from "./drawn/hashiki-giku.ts";
+import { fusenRyoGikuBuild } from "./drawn/fusen-ryo-giku.ts";
 
 export const kikuSui = defineCrest({
   id: "kiku-sui",
@@ -624,4 +625,22 @@ export const hashikiGiku = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 39, place: { en: "right page, third row, second column from the right: 葉しききく", ja: "右頁、三段目、右から二列目「葉しききく」" }, read: "2026-11-27", measured: true },
   placementBuild: { module: new URL("./drawn/hashiki-giku.ts", import.meta.url), export: "hashikiGikuBuild" },
   build: hashikiGikuBuild,
+});
+
+export const fusenRyoGiku = defineCrest({
+  id: "fusen-ryo-giku",
+  name: { en: "Chrysanthemum with a floating figured border", ja: "浮線綾菊" },
+  reading: "ふせんりょうぎく",
+  romaji: "fusen ryō giku",
+  frame: "none",
+  motifs: [{ motif: "chrysanthemum", count: 5, arrangement: "radial" }],
+  families: [],
+  aliases: ["ふせんりやう菊"],
+  construction: {
+    en: "A twelve-petalled chrysanthemum stands in the middle of a thin circle. Four half chrysanthemums of seven petals open inward from the circle, and a three-lobed leaf with white veins points to the circle between each pair.",
+    ja: "細い円の中央に、花びら十二枚の菊を置きます。円から内へ向けて、花びら七枚の半分の菊を四つ開き、そのあいだに、白い葉脈のある三つに分かれた葉を一枚ずつ、円へ向けて置きます。",
+  },
+  measured: "Frame 39: the circle is a thin line, about 0.025 of the diameter. The middle flower has twelve petals that reach 0.40 of the radius, round a small centre with a dot. The top and bottom fans have seven petals each, in wedges of 42, 23, 13 and 12 degrees out from the fan's middle, with round ends that stop on a nearly level line; the print cuts the left and right fans with five or six broader petals, and all four are drawn as the seven-petal fan. The outer petal of each fan is about 3 shorter than the print's, so that neighbouring fans stand clear of each other and of the leaf tip between them. Each of the four leaves has a pointed middle lobe that reaches 0.90 of the radius and a round lobe to either side; in the print the middle lobe is 6 to 13 wide at the same height and the veins differ from leaf to leaf, so one mean leaf, exactly symmetric, is turned to the four places. Every printed line is a white line 1.6 wide between solid fills.",
+  source: { ...SHINSEN_MONCHO, frame: 39, place: { en: "left page, fourth row, first column from the right: ふせんりやう菊", ja: "左頁、四段目、右から一列目「ふせんりやう菊」" }, read: "2026-12-22", measured: true },
+  build: fusenRyoGikuBuild,
 });
