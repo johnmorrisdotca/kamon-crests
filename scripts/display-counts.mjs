@@ -1,7 +1,7 @@
 // The counts the README, guides, coverage and package description show.
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 
-import { coverageFrom } from "./coverage-data.mjs";
+import { coverageFrom, matchesJson } from "./coverage-data.mjs";
 import { coverageMarkdown } from "./coverage.mjs";
 
 const file = (name) => new URL("../" + name, import.meta.url);
@@ -37,7 +37,7 @@ export function countDocuments(records, motifs) {
   const values = {
     catalogue: records.length + " crests",
     "coverage-missing": number(coverage.total.missing),
-    "book-names": number(coverage.entries.filter((entry) => !entry.extra).length),
+    "book-names": number(coverage.bookTotal.total),
     "corner-squares": number(corner.have) + " of " + number(corner.total) + " are drawn.",
     "corner-squares-ja": number(corner.total) + "の家紋のうち、" + number(corner.have) + "が描かれています。",
     dependencies: dependencyLabel(pkg),
@@ -52,6 +52,7 @@ export function countDocuments(records, motifs) {
   return {
     "README.md": readme,
     "docs/coverage.md": coverageMarkdown(coverage),
+    "docs/coverage/matches.json": matchesJson(coverage.entries),
     "docs/guides/draw-a-crest.md": markers(read("docs/guides/draw-a-crest.md"), values),
     "docs/guides/ja/draw-a-crest.md": markers(read("docs/guides/ja/draw-a-crest.md"), values),
     "package.json": JSON.stringify(pkg, null, 2) + "\n",
@@ -60,6 +61,6 @@ export function countDocuments(records, motifs) {
 
 export function writeCountDocuments(records, motifs) {
   for (const [name, text] of Object.entries(countDocuments(records, motifs))) {
-    if (read(name) !== text) writeFileSync(file(name), text);
+    if (!existsSync(file(name)) || read(name) !== text) writeFileSync(file(name), text);
   }
 }

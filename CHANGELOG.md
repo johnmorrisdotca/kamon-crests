@@ -9,6 +9,7 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **Catalogue translations in six languages.** Import `/i18n/fr`, `/i18n/de`, `/i18n/es`, `/i18n/ko`, `/i18n/zh-Hans` or `/i18n/zh-Hant` for `CREST_NAMES`, `MOTIF_FAMILY_NAMES`, `MOTIF_FAMILY_DESCRIPTIONS`, `CHAPTER_NAMES`, `TAG_NAMES` and `CREST_DESCRIPTIONS` (short visual descriptions of some crests). Each language has its own entry. Their types, `LocaleLanguage` and `LOCALE_LANGUAGES` come from `/manifest`. 紋の説明名、系統名とその説明、章名、タグ名、一部の紋の短い説明を六つの言語で読めます。言語ごとに読み込めます。型と言語の一覧は `/manifest` から読み込めます。
+- **Which crest each book name matched.** The generated `docs/coverage/matches.json` gives, for each matched name in the 1892 crest book, the catalogue crest and how it matched (name, alias or reading). 紋帳の名前に対応する家紋と照合の種類を確認できる、自動生成の `docs/coverage/matches.json` を追加しました。
 
 ### Changed
 

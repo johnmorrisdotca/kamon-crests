@@ -392,6 +392,7 @@ const coveragePage = (list) => {
           <div class="cov-total" data-testid="total">
             <p class="big"><span id="total-text" data-testid="total-text"></span><small id="total-percent"></small></p>
             <span id="total-bar"></span>
+            <p class="blurb" id="book-total" data-have="${list.bookTotal.have}" data-total="${list.bookTotal.total}"></p>
           </div>
           <h3 data-say="cov_chapters"></h3>
           <ul class="cov-list cov-bars" id="bars" data-testid="bars"></ul>
