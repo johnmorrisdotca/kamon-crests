@@ -17,9 +17,9 @@ const dataRows = (markdown: string): string[] => markdown.split(/\r?\n/).filter(
 export function reviewBaseline() {
   const tags = execFileSync("git", ["tag", "--merged", "HEAD", "--sort=-version:refname", "--list", "v*"], { encoding: "utf8" });
   const tag = tags.split("\n").find((one) => /^v\d+\.\d+\.\d+$/.test(one));
-  const read = (path: string): string => {
-    if (tag === undefined) return "";
-    const result = spawnSync("git", ["show", `${tag}:${path}`], { encoding: "utf8", maxBuffer: 16 * 1024 * 1024 });
+  const read = (...paths: string[]): string => {
+    if (tag === undefined || paths.length === 0) return "";
+    const result = spawnSync("git", ["show", ...paths.map((path) => `${tag}:${path}`)], { encoding: "utf8", maxBuffer: 16 * 1024 * 1024 });
     if (result.error) throw result.error;
     if (result.status === 0) return result.stdout;
     if (/does not exist in|exists on disk, but not in/.test(result.stderr)) return "";
@@ -36,17 +36,18 @@ export function writeReviewSheets(
   families: ReviewFamily[],
   shared: string[],
   baseline: ReturnType<typeof reviewBaseline>,
-  legacyRows: string[],
+  legacyRows: readonly string[],
+  captions?: readonly string[],
 ): void {
   const dir = `docs/strings/${lang}`;
   const files = new Map<string, string>();
   const generated = "Written by `pnpm data`. Corrections go in the source.";
-  const table = (rows: string[], headings = columns): string =>
+  const table = (rows: readonly string[], headings = columns): string =>
     [reviewRow(...headings), reviewRow(...headings.map(() => "---")), ...rows].join("\n");
   const index = families.map(({ id, en, ja, count }) => reviewRow(`[${en}](${id}.md)`, ja, String(count)));
   files.set("README.md", `# String review (${lang})
 
-${generated} See [changes since the last release](CHANGED.md).
+${generated} See [changes since the last release](CHANGED.md).${captions === undefined ? "" : " See [captions, parts and controls](captions.md)."}
 
 ${table(index, ["Family", "日本語", "Crests"])}
 
@@ -63,9 +64,19 @@ ${table(rows)}
 `);
   }
 
+  if (captions !== undefined) {
+    files.set("captions.md", `# Captions, parts and controls (${lang})
+
+${generated} [Review index](README.md).
+In captions, \`{n}\`, \`{total}\`, \`{width}\` and \`{name}\` mark numbers or part names filled in by the player.
+
+${table(captions)}
+`);
+  }
+
   const previous = baseline.paths(dir).filter((file) => !file.endsWith("/CHANGED.md"));
-  const released = new Set(previous.length === 0 ? legacyRows : previous.flatMap((path) => dataRows(baseline.read(path))));
-  const changed = [...shared, ...families.flatMap(({ rows }) => rows)].filter((row) => !released.has(row));
+  const released = new Set(previous.length === 0 ? legacyRows : dataRows(baseline.read(...previous)));
+  const changed = [...shared, ...families.flatMap(({ rows }) => rows), ...(captions ?? [])].filter((row) => !released.has(row));
   files.set("CHANGED.md", `# String changes (${lang})
 
 ${baseline.tag === undefined ? "No release tag was found. All current rows are shown." : `New and changed rows since \`${baseline.tag}\`.`}

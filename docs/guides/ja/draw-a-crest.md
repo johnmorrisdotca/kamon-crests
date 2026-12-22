@@ -109,7 +109,7 @@ node scripts/preview.ts out.png 8452 <crest-id> --size 300 --guides   # 家紋�
 pnpm check      # 関門：リント、型、ビルド、文書、テスト、サイズ、パッケージ
 ```
 
-`src/crests/`、`src/steps/`、`src/data/` の中、`docs/catalogue.md`、`docs/sizes.md`、`docs/strings/ja/`、`docs/provenance.md`、`docs/coverage.md` は手で編集しないでください。最後の一つは `pnpm coverage` が、ほかはすべて `pnpm data` が生成します。
+`src/crests/`、`src/steps/`、`src/data/` の中、`docs/catalogue.md`、`docs/sizes.md`、`docs/strings/`、`docs/provenance.md`、`docs/coverage.md` は手で編集しないでください。最後の一つは `pnpm coverage` が、ほかはすべて `pnpm data` が生成します。
 
 ## 比較シート
 

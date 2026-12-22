@@ -1,0 +1,26 @@
+# Square · 角
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | de | 日本語 | English |
+| --- | --- | --- | --- |
+| family `kaku` | Quadrat | 角 (かく) | Square |
+| family `kaku` description | Die Grundform dieser Familie ist „Quadrat mit abgeschnittenen Ecken“. Motive: Geometrische Form. | この系統の基本の紋は「隅切り角」です。題材は図形です。 | The base crest of this family is “Cut-corner square”. Motifs: Geometric shape. |
+| `sumikiri-kaku` name | Quadrat mit abgeschnittenen Ecken | 隅切り角 (すみきりかく) | Cut-corner square |
+| `hakkaku-mochi` name | Achteck mit runder Öffnung | 八角持 (はっかくもち) | Octagon with a round opening |
+| `hira-kaku` name | Gerade stehendes Quadrat | 平角 (ひらかく) | Flat square |
+| `hizumi-kaku-ni-san` name | Drei Balken im verzogenen Quadrat | 歪み角に三 (ひずみかくにさん) | Three bars in a warped square |
+| `kakuiri-kaku` name | Quadrat mit gestuften Ecken | 角入り角 (かくいりかく) | Square with stepped corners |
+| `oriiri-kaku` name | Eingefaltetes Quadrat | 折り入り角 (おりいりかく) | Folded-in square |
+| `sumiiri-kaku` name | Quadrat mit eingezogenen Ecken | 隅入り角 (すみいりかく) | Inset-corner square |
+| `sumitachi-kaku` name | Quadrat über Eck | 隅立ち角 (すみたちかく) | Square on its corner |
+| `teppo-kaku` name | Quadrat mit runder Öffnung | 鉄砲角 (てっぽうかく) | Square with a round opening |
+| `kaku-chigai` name | Gekreuzte Quadratrahmen | 角違い (かくちがい) | Crossed square frames |
+| `kasane-kaku` name | Gestapelte Quadrate | 重ね角 (かさねかく) | Stacked squares |
+| `komochi-kaku` name | Elternquadrat mit Kindquadrat | 子持ち角 (こもちかく) | Parent and child squares |
+| `musubi-kaku` name | Geknotetes Quadrat | 結び角 (むすびかく) | Knotted square |
+| `kage-kaku` name | Quadrat in Umrissform | 陰角 (かげかく) | Shadow square |
+| `maru-ni-uke` name | Quadrat in vier Haken im Kreis | 丸にうけ (まるにうけ) | Square in four hooks in a ring |
+| `yatsu-ireko-kaku` name | Acht ineinandergeschachtelte Quadratrahmen | 八つ入れ子角 (やついれこかく) | Eight nested square frames |
+| `itowa-ni-yotsu-kaku-chigai` name | Vier gekreuzte Quadrate im Fadenring | 糸輪に四つ角違い (いとわによつかくちがい) | Four crossed squares in a thread ring |
+| `sumikiri-kaku-ni-mitsu-hikiryo` name | Drei Balken im Quadrat mit abgeschnittenen Ecken | 隅切り角に三つ引両 (すみきりかくにみつひきりょう) | Three bars in a cut-corner square |

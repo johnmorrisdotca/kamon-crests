@@ -455,7 +455,16 @@ Any current browser: the element needs custom elements, `IntersectionObserver` i
 
 ## Languages
 
-The crests' names, with their readings in hiragana and romaji, the construction notes, the houses and the present-day users are in English and in Japanese. The part names, the step captions and the controls are also in Chinese (Simplified and Traditional), German, French, Spanish and Korean. A crest's read-out name stays English or Japanese. The demo and the documentation are in English and Japanese. The Japanese has not yet been read by a native reader: [docs/strings/ja/README.md](./docs/strings/ja/README.md) lists every Japanese string beside its English. The captions, part names and control words in the other languages are in [docs/strings-captions.md](./docs/strings-captions.md). Corrections are welcome.
+English and Japanese are in `/manifest`. Import one of six additional languages for the descriptive crest names, motif families and their descriptions, chapter names, tag labels and short visual descriptions where available.
+
+```ts
+import { crests, families, chapters, tags, descriptions } from "@johnmorrisdotca/kamon-crests/i18n/fr";
+
+console.log(crests["mitsuba-aoi"], families.aoi.description, chapters.plants, tags.bird);
+console.log(descriptions["daki-basho"]);
+```
+
+The entry points are `/i18n/fr`, `/i18n/de`, `/i18n/es`, `/i18n/ko`, `/i18n/zh-Hans` and `/i18n/zh-Hant`. Each holds one language. The same five tables are available as the default export. Step captions, part names and player controls also support these languages. A crest's read-out name uses English or Japanese. The [review sheets](./docs/strings/README.md) show the strings by family and list changes since the last release. The translations are awaiting native review.
 
 ## Roadmap
 

@@ -1,0 +1,29 @@
+# Pine · 松
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | zh-Hant | 日本語 | English |
+| --- | --- | --- | --- |
+| family `matsu` | 松 | 松 (まつ) | Pine |
+| family `matsu` description | 這一族的基本紋樣是「一株松」。題材：樹。 | この系統の基本の紋は「一つ松」です。題材は木です。 | The base crest of this family is “One pine”. Motifs: Tree. |
+| `hitotsu-matsu` name | 一株松 | 一つ松 (ひとつまつ) | One pine |
+| `maru-ni-sangai-matsu` name | 圓內三層松 | 丸に三階松 (まるにさんがいまつ) | Three-tiered pine in a circle |
+| `mitsu-kuromatsu` name | 三株黑松 | 三つ黒松 (みつくろまつ) | Three black pines |
+| `mitsu-matsuba` name | 三簇彎曲的松針 | 三つ松葉 (みつまつば) | Three curved pine needles |
+| `mitsu-matsuba-matsukasa` name | 三簇松針與松果 | 三つ松葉松笠 (みつまつばまつかさ) | Three pine needles and cones |
+| `mitsu-wari-kuro-matsu` name | 三等分的黑松 | 三つ割り黒松 (みつわりくろまつ) | Three divided black pines |
+| `mitsuyose-matsuba` name | 三簇聚攏的松針 | 三つ寄せ松葉 (みつよせまつば) | Three clustered pine needles |
+| `rokkaku-matsuba` name | 六角形松針 | 六角松葉 (ろっかくまつば) | Hexagonal pine needles |
+| `tsunagi-matsuba` name | 相連的松針 | 繋ぎ松葉 (つなぎまつば) | Linked pine needles |
+| `yotsu-wari-matsu` name | 四等分的松 | 四つ割り松 (よつわりまつ) | Four divided pine sections |
+| `itsutsu-matsuba` name | 五簇松針 | 五つ松葉 (いつつまつば) | Five pine needles |
+| `matsuba-guruma` name | 松針輪 | 松葉車 (まつばぐるま) | Pine-needle wheel |
+| `maru-ni-hitotsu-matsu` name | 圓內一株松 | 丸に一つ松 (まるにひとつまつ) | One pine in a circle |
+| `korin-sangai-matsu` name | 光琳三層松 | 光琳三階松 (こうりんさんがいまつ) | Kōrin three-tiered pine |
+| `kuro-matsu` name | 黑松 | 黒松 (くろまつ) | Black pine |
+| `maru-ni-hitotsu-matsuba` name | 圓框內的一簇松針 | 丸に一つ松葉 (まるにひとつまつば) | Single pine needle in a ring |
+| `sangai-matsu` name | 三層松 | 三階松 (さんがいまつ) | Three-tiered pine |
+| `matsuba-bishi` name | 松針菱形 | 松葉菱 (まつばびし) | Pine-needle lozenge |
+| `ori-matsuba-bishi` name | 折疊的松針菱形 | 折り松葉菱 (おりまつばびし) | Folded pine-needle lozenge |
+| `hosowa-mitsu-matsu` name | 細圈內的三株松 | 細輪三つ松 (ほそわみつまつ) | Three pines in a fine ring |
+| `chuwa-itsutsu-matsu` name | 中圈內的五株松 | 中輪五つ松 (ちゅうわいつつまつ) | Five pines in a medium ring |

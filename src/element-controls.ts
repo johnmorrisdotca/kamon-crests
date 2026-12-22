@@ -2,6 +2,7 @@
 // is set) and the still drawing of one step (when `step()`, `isolate()` or `clear()` is first called). The element imports this
 // file as dist/element-controls.js; it is not an entry of the package.
 
+import { CONTROL_WORDS } from "./caption-strings.js";
 import { crestSteps } from "./load.js";
 import type { Lang } from "./parts.js";
 import type { Construction } from "./render.js";
@@ -36,17 +37,6 @@ export interface Host extends HTMLElement {
 
 const CSS_ID = "kamon-controls-style";
 const CSS_TEXT = `[controls]:has(>.kamon-controls){height:auto!important;line-height:1.3}[controls]:has(>.kamon-controls)>svg{height:auto;aspect-ratio:var(--kamon-w,1)/var(--kamon-h,1)}.kamon-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.25em;font:12px/1.3 system-ui,sans-serif;cursor:auto}.kamon-controls button{font:inherit;min-width:2.2em;min-height:2.2em}.kamon-controls input{flex:1;min-width:3em}.kamon-controls span{flex-basis:100%;min-height:1.3em}`;
-const WORDS: Record<Lang, { back: string; play: string; pause: string; forward: string; step: string }> = {
-  en: { back: "Step back", play: "Play", pause: "Pause", forward: "Step forward", step: "Step" },
-  ja: { back: "前の手順", play: "再生", pause: "一時停止", forward: "次の手順", step: "手順" },
-  "zh-Hans": { back: "上一步", play: "播放", pause: "暂停", forward: "下一步", step: "步骤" },
-  "zh-Hant": { back: "上一步", play: "播放", pause: "暫停", forward: "下一步", step: "步驟" },
-  de: { back: "Schritt zurück", play: "Wiedergabe", pause: "Pause", forward: "Schritt vor", step: "Schritt" },
-  fr: { back: "Étape précédente", play: "Lecture", pause: "Pause", forward: "Étape suivante", step: "Étape" },
-  es: { back: "Paso anterior", play: "Reproducir", pause: "Pausa", forward: "Paso siguiente", step: "Paso" },
-  ko: { back: "이전 단계", play: "재생", pause: "일시 정지", forward: "다음 단계", step: "단계" },
-};
-
 /** The controls under the crest: made once, then kept in step with the drawing. */
 export const bar = (host: Host, lang: Lang): void => {
   const construction = host.construction;
@@ -58,7 +48,7 @@ export const bar = (host: Host, lang: Lang): void => {
   const into = root.nodeType === 11 && "host" in root ? (root as ShadowRoot) : host.ownerDocument.head;
   if (into.querySelector(`#${CSS_ID}`) === null) into.prepend(Object.assign(host.ownerDocument.createElement("style"), { id: CSS_ID, textContent: CSS_TEXT }));
   let controls = host.querySelector<HTMLElement>(":scope > .kamon-controls");
-  const words = WORDS[lang];
+  const words = CONTROL_WORDS[lang];
   if (controls === null) {
     controls = host.ownerDocument.createElement("span");
     controls.className = "kamon-controls";

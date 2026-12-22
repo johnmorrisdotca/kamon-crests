@@ -1,0 +1,10 @@
+# Bamboo · 竹
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | es | 日本語 | English |
+| --- | --- | --- | --- |
+| family `take` | Bambú | 竹 (たけ) | Bamboo |
+| family `take` description | La forma básica de esta familia es «Dos tallos de bambú». Motivos: Hierbas y hojas. | この系統の基本の紋は「二本竹」です。題材は草や葉です。 | The base crest of this family is “Two bamboo stalks”. Motifs: Grass and leaf. |
+| `nihon-take` name | Dos tallos de bambú | 二本竹 (にほんたけ) | Two bamboo stalks |
+| `daki-take-no-maru` name | Tallos de bambú que se abrazan en círculo | 抱き竹の丸 (だきたけのまる) | Embracing bamboo roundel |

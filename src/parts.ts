@@ -2,6 +2,8 @@
 // Every term has its English, its Japanese, the Japanese's reading in hiragana and in romaji, and a line saying what it is.
 // A crest's record names its parts by these ids, so a site can search crests by them and a demo can explain each.
 
+import type { LANGUAGES } from "./languages.js";
+
 /**
  * A word in both languages, with its reading: a frame, a motif, an arrangement or a turn.
  *
@@ -37,7 +39,7 @@ export interface Term {
  * console.log(lang); // "fr"
  * ```
  */
-export type Lang = "en" | "ja" | "zh-Hans" | "zh-Hant" | "de" | "fr" | "es" | "ko";
+export type Lang = (typeof LANGUAGES)[number];
 
 /**
  * A motif is a term with a kind: what sort of thing it is.

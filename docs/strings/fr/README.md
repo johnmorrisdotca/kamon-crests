@@ -1,0 +1,215 @@
+# String review (fr)
+
+Written by `pnpm data`. Corrections go in the source. See [changes since the last release](CHANGED.md). See [captions, parts and controls](captions.md).
+
+| Family | 日本語 | Crests |
+| --- | --- | --- |
+| [Aoi (hollyhock leaf)](aoi.md) | 葵 | 19 |
+| [Hemp](asa.md) | 麻 | 7 |
+| [Millet](awa.md) | 粟 | 4 |
+| [Ginkgo](icho.md) | 銀杏 | 6 |
+| [Rice](ine.md) | 稲 | 2 |
+| [Plum](ume.md) | 梅 | 33 |
+| [Arrowhead (omodaka)](omodaka.md) | 沢瀉 | 10 |
+| [Maple](kaede.md) | 楓 | 10 |
+| [Rock iris (kakitsubata)](kakitsubata.md) | 杜若 | 3 |
+| [Paper mulberry (kaji)](kaji.md) | 梶 | 7 |
+| [Oak leaf (kashiwa)](kashiwa.md) | 柏 | 22 |
+| [Wood sorrel](katabami.md) | 片喰 | 11 |
+| [Karahana (arabesque flower)](karahana.md) | 唐花 | 13 |
+| [Balloon flower](kikyo.md) | 桔梗 | 30 |
+| [Chrysanthemum](kiku.md) | 菊 | 37 |
+| [Paulownia](kiri.md) | 桐 | 33 |
+| [Gardenia](kuchinashi.md) | 梔子 | 3 |
+| [Walnut](kurumi.md) | 胡桃 | 1 |
+| [Spatterdock (kōhone)](kohone.md) | 河骨 | 8 |
+| [Cherry blossom](sakura.md) | 桜 | 20 |
+| [Bamboo grass](sasa.md) | 笹 | 19 |
+| [Palm](shuro.md) | 棕櫚 | 2 |
+| [Cedar](sugi.md) | 杉 | 5 |
+| [Violet](sumire.md) | 菫 | 1 |
+| [China pink](sekichiku.md) | 石竹 | 5 |
+| [Radish (daikon)](daikon.md) | 大根 | 2 |
+| [Bamboo](take.md) | 竹 | 2 |
+| [Tachibana citrus](tachibana.md) | 橘 | 16 |
+| [Tea fruit](cha-no-mi.md) | 茶の実 | 12 |
+| [Clove](choji.md) | 丁子 | 23 |
+| [Ivy](tsuta.md) | 蔦 | 16 |
+| [Clematis](tessen.md) | 鉄線 | 6 |
+| [Chili pepper](togarashi.md) | 唐辛子 | 2 |
+| [Pear](nashi.md) | 梨 | 3 |
+| [Eggplant](nasu.md) | 茄子 | 3 |
+| [Pink (dianthus)](nadeshiko.md) | 撫子 | 5 |
+| [Nandina](nanten.md) | 南天 | 9 |
+| [Banana plant](basho.md) | 芭蕉 | 2 |
+| [Lotus](hasu.md) | 蓮 | 1 |
+| [Holly osmanthus](hiiragi.md) | 柊 | 6 |
+| [Gourd](hyotan.md) | 瓢箪 | 7 |
+| [Wisteria](fuji.md) | 藤 | 18 |
+| [Peony](botan.md) | 牡丹 | 6 |
+| [Mistletoe](hoya.md) | 寄生木 | 1 |
+| [Makuwa melon](makuwa.md) | 真桑 | 1 |
+| [Pine](matsu.md) | 松 | 21 |
+| [Myoga ginger](myoga.md) | 茗荷 | 12 |
+| [Quince blossom (mokko)](mokko.md) | 木瓜 | 24 |
+| [Kerria](yamabuki.md) | 山吹 | 4 |
+| [Orchid](ran.md) | 蘭 | 2 |
+| [Gentian](rindo.md) | 竜胆 | 13 |
+| [Bracken](warabi.md) | 蕨 | 5 |
+| [Rabbit](usagi.md) | 兎 | 2 |
+| [Lobster / shrimp](ebi.md) | 海老 | 1 |
+| [Shell](kai.md) | 貝 | 10 |
+| [Turtle](kame.md) | 亀 | 3 |
+| [Wild goose](karigane.md) | 雁金 | 15 |
+| [Sparrow](suzume.md) | 雀 | 3 |
+| [Hawk](taka.md) | 鷹 | 1 |
+| [Hawk feather](takanoha.md) | 鷹の羽 | 14 |
+| [Plover](chidori.md) | 千鳥 | 2 |
+| [Butterfly](cho.md) | 蝶 | 18 |
+| [Horn](tsuno.md) | 角 | 4 |
+| [Swallow](tsubame.md) | 燕 | 1 |
+| [Crane](tsuru.md) | 鶴 | 6 |
+| [Dragonfly](tonbo.md) | 蜻蛉 | 1 |
+| [Dove](hato.md) | 鳩 | 3 |
+| [Bulbul](hiyodori.md) | 鵯 | 1 |
+| [Phoenix](hoo.md) | 鳳凰 | 1 |
+| [Dragon](ryu.md) | 龍 | 6 |
+| [Lightning](inazuma.md) | 稲妻 | 13 |
+| [Cloud](kumo.md) | 雲 | 3 |
+| [Nine luminaries](kuyo.md) | 九曜 | 6 |
+| [Seven luminaries](shichiyo.md) | 七曜 | 2 |
+| [Moon](tsuki.md) | 月 | 4 |
+| [Wave](nami.md) | 波 | 2 |
+| [Mount Fuji](fuji-yama.md) | 富士 | 1 |
+| [Star](hoshi.md) | 星 | 16 |
+| [Mountain](yama.md) | 山 | 3 |
+| [Mountain form](yamagata.md) | 山形 | 13 |
+| [Snow ring](yukiwa.md) | 雪輪 | 18 |
+| [Anchor](ikari.md) | 錨 | 5 |
+| [Thread spool](itomaki.md) | 糸巻 | 4 |
+| [Round fan](uchiwa.md) | 団扇 | 13 |
+| [Court cap](eboshi.md) | 烏帽子 | 2 |
+| [Folding fan](ogi.md) | 扇 | 28 |
+| [Oar](kai-paddle.md) | 櫂 | 3 |
+| [Key](kagi.md) | 鍵 | 4 |
+| [Framed plaque](gaku.md) | 額 | 3 |
+| [Umbrella](karakasa.md) | 傘 | 1 |
+| [Hat](kasa.md) | 笠 | 5 |
+| [Thread reel](kase.md) | 桛 | 2 |
+| [Metal ring](kanawa.md) | 金輪 | 3 |
+| [Bell (temple)](kane.md) | 鐘 | 1 |
+| [Helmet](kabuto.md) | 兜 | 1 |
+| [Sickle](kama.md) | 鎌 | 7 |
+| [Pot stand](kamashiki.md) | 釜敷 | 3 |
+| [Gion amulet](gion-mamori.md) | 祇園守 | 5 |
+| [Nail puller](kuginuki.md) | 釘抜 | 9 |
+| [Horse bit](kutsuwa.md) | 轡 | 8 |
+| [Wheel](kuruma.md) | 車 | 7 |
+| [Helmet horns](kuwagata.md) | 鍬形 | 4 |
+| [War fan](gunbai.md) | 軍配 | 1 |
+| [Brazier trivet](gotoku.md) | 五徳 | 1 |
+| [Koto bridge](kotoji.md) | 琴柱 | 6 |
+| [Spinning top](koma.md) | 独楽 | 5 |
+| [Fan paper](jigami.md) | 地紙 | 3 |
+| [Shamisen bridge](shamigoma.md) | 三味駒 | 2 |
+| [Shogi piece](shogi-koma.md) | 将棋駒 | 3 |
+| [Hood](zukin.md) | 頭巾 | 3 |
+| [Sandbar tray](suhama.md) | 州浜 | 6 |
+| [Coin](zeni.md) | 銭 | 6 |
+| [Treasure knot](takara-musubi.md) | 宝結び | 4 |
+| [Weaving beam](chigiri.md) | 榺 | 5 |
+| [Paper lantern](chochin.md) | 提灯 | 4 |
+| [Mallet](tsuchi.md) | 槌 | 6 |
+| [Hand drum](tsuzumi.md) | 鼓 | 5 |
+| [Noshi (ceremonial strip)](noshi.md) | 熨斗 | 8 |
+| [Shuttlecock](hane.md) | 羽根 | 3 |
+| [Bag](fukuro.md) | 袋 | 7 |
+| [Boat](fune.md) | 船 | 2 |
+| [Scale weight](fundo.md) | 分銅 | 7 |
+| [Ritual paper streamer](hei.md) | 幣 | 2 |
+| [Sake flask](heishi.md) | 瓶子 | 4 |
+| [Sail](ho.md) | 帆 | 6 |
+| [Sacred jewel](hoju.md) | 宝珠 | 4 |
+| [Battle axe](masakari.md) | 鉞 | 6 |
+| [Measuring box](masu.md) | 枡 | 8 |
+| [Balancing doll (mamezō)](mamezo.md) | 豆蔵 | 1 |
+| [Ball clamp](maribasami.md) | 鞠挟 | 3 |
+| [Folded letter](musubi-bumi.md) | 結び文 | 3 |
+| [Arrow](ya.md) | 矢 | 18 |
+| [Spear](yari.md) | 槍 | 1 |
+| [Knotted cotton](yuiwata.md) | 結綿 | 3 |
+| [Bow](yumi.md) | 弓 | 2 |
+| [String-spun spool (ryūgo)](ryugo.md) | 輪鼓 | 7 |
+| [Dharma wheel (rinpo)](rinpo.md) | 輪宝 | 8 |
+| [Hermitage](iori.md) | 庵 | 1 |
+| [Well frame (square lattice)](igeta.md) | 井桁 | 10 |
+| [Well curb (diamond frame)](izutsu.md) | 井筒 | 13 |
+| [Torii gate](torii.md) | 鳥居 | 1 |
+| [Paving stones](ishidatami.md) | 石畳 | 6 |
+| [Single bar](ichimonji.md) | 一文字 | 2 |
+| [Scale](uroko.md) | 鱗 | 7 |
+| [Square](kaku.md) | 角 | 18 |
+| [Basket eye](kagome.md) | 籠目 | 2 |
+| [Curled band](kan.md) | 環 | 7 |
+| [Tortoise shell](kikko.md) | 亀甲 | 13 |
+| [Seven treasures](shippo.md) | 七宝 | 4 |
+| [Snake's eye](janome.md) | 蛇の目 | 6 |
+| [Cross](juji.md) | 十字 | 8 |
+| [Tomoe](tomoe.md) | 巴 | 23 |
+| [Flower lozenge](hanabishi.md) | 花菱 | 29 |
+| [Bar](hikiryo.md) | 引両 | 11 |
+| [Lozenge](hishi.md) | 菱 | 27 |
+| [Woven-ribbon pattern](fusen-ryo.md) | 浮線綾 | 1 |
+| [Manji](manji.md) | 卍 | 11 |
+| [Knot-eye](meyui.md) | 目結 | 23 |
+| [Ring](wa.md) | 輪 | 17 |
+| [Linked rings](wachigai.md) | 輪違い | 11 |
+| [Character "five"](go-no-ji.md) | 五の字 | 1 |
+| [Character "three"](san-no-ji.md) | 三の字 | 1 |
+| [Character ten](ju-no-ji.md) | 十の字 | 1 |
+| [Character "small"](sho-no-ji.md) | 小 | 1 |
+| [Hiragana](hiragana.md) | ひらがな | 1 |
+| [Character "origin"](hon-no-ji.md) | 本 | 1 |
+| [Character "mountain"](yama-no-ji.md) | 山 | 4 |
+
+## Shared strings
+
+| Where | fr | 日本語 | English |
+| --- | --- | --- | --- |
+| chapter `plants` | Plantes | 植物紋 | Plants |
+| chapter `animals` | Animaux | 動物紋 | Animals |
+| chapter `nature` | Nature et ciel | 自然紋・天文紋 | Nature and sky |
+| chapter `objects` | Objets et outils | 器物紋 | Objects and tools |
+| chapter `buildings` | Architectures | 建造物紋 | Buildings |
+| chapter `patterns` | Motifs et formes | 文様紋・図形紋 | Patterns and shapes |
+| chapter `characters` | Caractères et écriture | 文字紋 | Characters and writing |
+| tag `animal` | Animal | 動物 (どうぶつ) | Animal |
+| tag `bird` | Oiseau | 鳥 (とり) | Bird |
+| tag `insect` | Insecte | 昆虫 (こんちゅう) | Insect |
+| tag `fish-and-shellfish` | Poissons et fruits de mer | 魚介類 (ぎょかいるい) | Fish and shellfish |
+| tag `mythical-creature` | Créature mythique | 架空の生き物 (かくうのいきもの) | Mythical creature |
+| tag `plant` | Plante | 植物 (しょくぶつ) | Plant |
+| tag `flower` | Fleur | 花 (はな) | Flower |
+| tag `tree` | Arbre | 木 (き) | Tree |
+| tag `fruit-and-vegetable` | Fruits et légumes | 果物や野菜 (くだものややさい) | Fruit and vegetable |
+| tag `grass-and-leaf` | Herbes et feuilles | 草や葉 (くさやは) | Grass and leaf |
+| tag `grain` | Céréale | 穀物 (こくもつ) | Grain |
+| tag `object` | Objet | 物 (もの) | Object |
+| tag `tool` | Outil | 道具 (どうぐ) | Tool |
+| tag `weapon` | Arme | 武器 (ぶき) | Weapon |
+| tag `armour` | Armure | 鎧や兜 (よろいやかぶと) | Armour |
+| tag `vessel` | Récipient | 入れ物 (いれもの) | Vessel |
+| tag `clothing` | Vêtement | 衣服 (いふく) | Clothing |
+| tag `building` | Bâtiment | 建物 (たてもの) | Building |
+| tag `vehicle` | Véhicule | 乗り物 (のりもの) | Vehicle |
+| tag `musical-instrument` | Instrument de musique | 楽器 (がっき) | Musical instrument |
+| tag `toy-and-game` | Jouets et jeux | おもちゃや遊び (おもちゃやあそび) | Toy and game |
+| tag `sky-and-weather` | Ciel et météo | 空や天気 (そらやてんき) | Sky and weather |
+| tag `sun-moon-and-stars` | Soleil, lune et étoiles | 太陽や月や星 (たいようやつきやほし) | Sun, moon and stars |
+| tag `water` | Eau | 水 (みず) | Water |
+| tag `mountain-and-land` | Montagnes et reliefs | 山や地形 (やまやちけい) | Mountain and land |
+| tag `pattern` | Motif | 模様 (もよう) | Pattern |
+| tag `geometric-shape` | Forme géométrique | 図形 (ずけい) | Geometric shape |
+| tag `written-character` | Caractère écrit | 文字 (もじ) | Written character |
+| tag `number` | Nombre | 数字 (すうじ) | Number |
+| tag `religious-or-lucky-motif` | Motif religieux ou porte-bonheur | 信仰や縁起 (しんこうやえんぎ) | Religious or lucky motif |

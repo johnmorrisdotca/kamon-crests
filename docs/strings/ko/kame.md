@@ -1,0 +1,11 @@
+# Turtle · 亀
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | ko | 日本語 | English |
+| --- | --- | --- | --- |
+| family `kame` | 거북 | 亀 (かめ) | Turtle |
+| family `kame` description | 이 계열의 기본 무늬는 ‘옛 글자 모양 거북’입니다. 소재는 동물입니다. | この系統の基本の紋は「古文字亀」です。題材は動物です。 | The base crest of this family is “Turtle in an old character form”. Motifs: Animal. |
+| `komonji-kame` name | 옛 글자 모양 거북 | 古文字亀 (こもんじがめ) | Turtle in an old character form |
+| `kawari-kame-no-maru` name | 변형 거북의 원형 | 変わり亀の丸 (かわりかめのまる) | Variant turtle circle |
+| `oikake-futatsu-kame` name | 서로 뒤쫓는 거북 두 마리 | 追い掛け二つ亀 (おいかけふたつがめ) | Two chasing turtles |

@@ -1,0 +1,11 @@
+# Pear · 梨
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | ko | 日本語 | English |
+| --- | --- | --- | --- |
+| family `nashi` | 배 | 梨 (なし) | Pear |
+| family `nashi` description | 이 계열의 기본 무늬는 ‘배의 단면’입니다. 소재는 과일과 채소, 나무입니다. | この系統の基本の紋は「梨の切り口」です。題材は果物や野菜、木です。 | The base crest of this family is “Pear cross-section”. Motifs: Fruit and vegetable, Tree. |
+| `nashi-no-kiriguchi` name | 배의 단면 | 梨の切り口 (なしのきりくち) | Pear cross-section |
+| `nashi-no-hana` name | 배꽃 | 梨の花 (なしのはな) | Pear blossom |
+| `maru-ni-nashi-no-kiriguchi` name | 원 안의 배 단면 | 丸に梨の切り口 (まるになしのきりくち) | Pear cross-section in a circle |

@@ -1,5 +1,6 @@
 // The parts data is consistent: every part a crest names is in the vocabulary, every term has both languages and a
 // reading, and every crest has both its names, its construction note and its families.
+import { LANGUAGES } from "./languages";
 import { readFileSync } from "node:fs";
 
 import { describe, expect, it } from "vitest";
@@ -38,9 +39,8 @@ describe("the vocabulary", () => {
   });
 
   it("names every term in every language", () => {
-    const langs = ["en", "ja", "zh-Hans", "zh-Hant", "de", "fr", "es", "ko"] as const;
     for (const id of [...all.map((one) => one.id), "frame"]) {
-      for (const lang of langs) {
+      for (const lang of LANGUAGES) {
         const name = termName(id, lang);
         expect(name.trim(), `${id} ${lang}`).not.toBe("");
         expect(name, `${id} ${lang}`).not.toContain("undefined");

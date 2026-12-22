@@ -1,0 +1,13 @@
+# Anchor · 錨
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | zh-Hans | 日本語 | English |
+| --- | --- | --- | --- |
+| family `ikari` | 锚 | 錨 (いかり) | Anchor |
+| family `ikari` description | 这一族的基本纹样是「中圈内的一枚锚」。题材：交通工具。 | この系統の基本の紋は「中輪に一つ錨」です。題材は乗り物です。 | The base crest of this family is “Anchor in a ring”. Motifs: Vehicle. |
+| `chuwa-ni-hitotsu-ikari` name | 中圈内的一枚锚 | 中輪に一つ錨 (ちゅうわにひとついかり) | Anchor in a ring |
+| `hitotsu-tsuna-ikari` name | 绳系锚 | 一つ綱錨 (ひとつつないかり) | Anchor tied with rope |
+| `mitsu-tsuna-ikari` name | 三枚带绳的锚 | 三つ綱錨 (みつつないかり) | Three anchors with rope |
+| `mitsu-wari-ikari` name | 三把剖分锚 | 三つ割り錨 (みつわりいかり) | Three split anchors |
+| `yotsu-ikari` name | 四把锚 | 四つ錨 (よついかり) | Four anchors |

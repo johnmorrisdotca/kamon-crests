@@ -1,0 +1,26 @@
+# Square · 角
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | zh-Hant | 日本語 | English |
+| --- | --- | --- | --- |
+| family `kaku` | 方框 | 角 (かく) | Square |
+| family `kaku` description | 這一族的基本紋樣是「切角方框」。題材：幾何圖形。 | この系統の基本の紋は「隅切り角」です。題材は図形です。 | The base crest of this family is “Cut-corner square”. Motifs: Geometric shape. |
+| `sumikiri-kaku` name | 切角方框 | 隅切り角 (すみきりかく) | Cut-corner square |
+| `hakkaku-mochi` name | 帶圓孔的八角形 | 八角持 (はっかくもち) | Octagon with a round opening |
+| `hira-kaku` name | 平置方形 | 平角 (ひらかく) | Flat square |
+| `hizumi-kaku-ni-san` name | 歪斜方框中的三條線 | 歪み角に三 (ひずみかくにさん) | Three bars in a warped square |
+| `kakuiri-kaku` name | 帶階梯角的方框 | 角入り角 (かくいりかく) | Square with stepped corners |
+| `oriiri-kaku` name | 折入的方框 | 折り入り角 (おりいりかく) | Folded-in square |
+| `sumiiri-kaku` name | 角內凹的方框 | 隅入り角 (すみいりかく) | Inset-corner square |
+| `sumitachi-kaku` name | 以角朝上的方框 | 隅立ち角 (すみたちかく) | Square on its corner |
+| `teppo-kaku` name | 帶圓孔的方框 | 鉄砲角 (てっぽうかく) | Square with a round opening |
+| `kaku-chigai` name | 交叉的方框 | 角違い (かくちがい) | Crossed square frames |
+| `kasane-kaku` name | 疊放的方框 | 重ね角 (かさねかく) | Stacked squares |
+| `komochi-kaku` name | 子母方框 | 子持ち角 (こもちかく) | Parent and child squares |
+| `musubi-kaku` name | 打結的方框 | 結び角 (むすびかく) | Knotted square |
+| `kage-kaku` name | 陰線方框 | 陰角 (かげかく) | Shadow square |
+| `maru-ni-uke` name | 圓框內被四個鉤抱住的方框 | 丸にうけ (まるにうけ) | Square in four hooks in a ring |
+| `yatsu-ireko-kaku` name | 八個套疊的方框 | 八つ入れ子角 (やついれこかく) | Eight nested square frames |
+| `itowa-ni-yotsu-kaku-chigai` name | 極細圈內交叉的四個方框 | 糸輪に四つ角違い (いとわによつかくちがい) | Four crossed squares in a thread ring |
+| `sumikiri-kaku-ni-mitsu-hikiryo` name | 切角方框內的三道橫條 | 隅切り角に三つ引両 (すみきりかくにみつひきりょう) | Three bars in a cut-corner square |

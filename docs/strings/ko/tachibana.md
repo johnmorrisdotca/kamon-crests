@@ -1,0 +1,24 @@
+# Tachibana citrus · 橘
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | ko | 日本語 | English |
+| --- | --- | --- | --- |
+| family `tachibana` | 귤 (다치바나) | 橘 (たちばな) | Tachibana citrus |
+| family `tachibana` description | 이 계열의 기본 무늬는 ‘다치바나 귤’입니다. 소재는 과일과 채소, 나무입니다. | この系統の基本の紋は「橘」です。題材は果物や野菜、木です。 | The base crest of this family is “Tachibana orange”. Motifs: Fruit and vegetable, Tree. |
+| `tachibana` name | 다치바나 귤 | 橘 (たちばな) | Tachibana orange |
+| `eda-tachibana` name | 다치바나 가지 | 枝橘 (えだたちばな) | Tachibana branch |
+| `hana-tachibana` name | 꽃 핀 다치바나 | 花橘 (はなたちばな) | Flowering tachibana |
+| `kokumochi-tachibana` name | 검은 원 위의 다치바나 | 石持ち橘 (こくもちたちばな) | Tachibana in a filled roundel |
+| `korin-tachibana` name | 고린 다치바나 | 光琳橘 (こうりんたちばな) | Kōrin tachibana |
+| `korin-tachibana-left` name | 고린 다치바나 (왼쪽 면 도안) | 光琳橘（左頁） (こうりんたちばな) | Kōrin tachibana (left-page design) |
+| `tachibana-kuzushi` name | 변형한 다치바나 | 橘崩し (たちばなくずし) | Stylized tachibana |
+| `ura-tachibana` name | 뒤에서 본 다치바나 | 裏橘 (うらたちばな) | Reverse tachibana |
+| `yae-muko-tachibana` name | 정면에서 본 겹다치바나 | 八重向こう橘 (やえむこうたちばな) | Double tachibana from the front |
+| `mitsu-tachibana-kuzushi` name | 변형한 다치바나 세 개 | 三つ橘崩し (みつたちばなくずし) | Three stylized tachibana |
+| `rokkaku-tachibana` name | 육각형 다치바나 | 六角橘 (ろっかくたちばな) | Hexagonal tachibana |
+| `maru-ni-tachibana` name | 원 안의 다치바나 귤 | 丸に橘 (まるにたちばな) | Tachibana orange in a circle |
+| `itowa-ni-tachibana` name | 실 고리 안의 다치바나 | 糸輪に橘 (いとわにたちばな) | Tachibana in a thin ring |
+| `daki-tachibana` name | 서로 감싸는 다치바나 | 抱き橘 (だきたちばな) | Embracing tachibana |
+| `musubi-tachibana` name | 묶인 다치바나 | 結び橘 (むすびたちばな) | Knotted tachibana |
+| `hikone-tachibana` name | 히코네 다치바나 | 彦根橘 (ひこねたちばな) | Hikone tachibana |

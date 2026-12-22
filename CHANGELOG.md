@@ -6,6 +6,14 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **Catalogue translations in six languages.** Import `/i18n/fr`, `/i18n/de`, `/i18n/es`, `/i18n/ko`, `/i18n/zh-Hans` or `/i18n/zh-Hant` for descriptive crest names, motif family names and descriptions, chapter names, tag labels and short visual descriptions. Each language has its own entry. 紋の説明名、系統名とその説明、章名、タグ名、短い紋の説明を六つの言語で読めます。言語ごとに読み込めます。
+
+### Changed
+
+- **Review sheets by language and family.** Each language has an index and a `CHANGED.md` with new or revised strings since the last release. Captions, controls and part names are beside the catalogue sheets. 翻訳の確認表を言語と系統ごとに分けました。各言語の目次から、前のリリース以降に加わった文や変わった文を確認できます。手順の文、操作ボタンの名前、部品名も同じ場所にあります。
+
 ## [1.20.0] - 2026-12-22
 
 ### Added
@@ -843,7 +851,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
-- **Step captions, part names and the controls in eight languages.** `stepCaption`, the new `termName(id, lang)` and the `<kamon-crest>` player's buttons now speak Chinese (Simplified and Traditional), German, French, Spanish and Korean as well as English and Japanese; `Lang` is the type of the eight codes. The element reads the page's language (`zh-CN` and `zh-SG` are Simplified, `zh-TW`, `zh-HK` and `zh-MO` Traditional). A crest's own name stays English or Japanese. `docs/strings-captions.md` lists every string beside its English.
+- **Step captions, part names and the controls in eight languages.** `stepCaption`, the new `termName(id, lang)` and the `<kamon-crest>` player's buttons now speak Chinese (Simplified and Traditional), German, French, Spanish and Korean as well as English and Japanese; `Lang` is the type of the eight codes. The element reads the page's language (`zh-CN` and `zh-SG` are Simplified, `zh-TW`, `zh-HK` and `zh-MO` Traditional). A crest's own name stays English or Japanese. The [caption review sheets](docs/strings/README.md) list the strings beside their English.
 
 ## [1.0.0] - 2026-12-03
 

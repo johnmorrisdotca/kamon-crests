@@ -1,0 +1,9 @@
+# Woven-ribbon pattern · 浮線綾
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | ko | 日本語 | English |
+| --- | --- | --- | --- |
+| family `fusen-ryo` | 리본을 짠 무늬 | 浮線綾 (ふせんりょう) | Woven-ribbon pattern |
+| family `fusen-ryo` description | 이 계열의 기본 무늬는 ‘리본을 짠 무늬’입니다. 소재는 무늬입니다. | この系統の基本の紋は「浮線綾」です。題材は模様です。 | The base crest of this family is “Woven-ribbon pattern”. Motifs: Pattern. |
+| `fusen-ryo` name | 리본을 짠 무늬 | 浮線綾 (ふせんりょう) | Woven-ribbon pattern |

@@ -1,0 +1,21 @@
+# Tortoise shell · 亀甲
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | fr | 日本語 | English |
+| --- | --- | --- | --- |
+| family `kikko` | Carapace de tortue | 亀甲 (きっこう) | Tortoise shell |
+| family `kikko` description | La forme de base de cette famille est « Carapace de tortue ». Motifs : Motif, Forme géométrique. | この系統の基本の紋は「亀甲」です。題材は模様、図形です。 | The base crest of this family is “Tortoise shell”. Motifs: Pattern, Geometric shape. |
+| `kikko` name | Carapace de tortue | 亀甲 (きっこう) | Tortoise shell |
+| `chuwa-ni-wari-kikko` name | Carapace de tortue fendue dans un anneau moyen | 中輪に割り亀甲 (ちゅうわにわりきっこう) | Split tortoise shell in a medium ring |
+| `kikko-hanabishi` name | Losange fleuri en rond et carapace de tortue | 亀甲花菱 (きっこうはなびし) | Flower lozenge in a roundel and tortoise shell |
+| `sorikata-kikko-kuzushi` name | Carapace de tortue ouverte et courbe | 反り形亀甲崩し (そりかたきっこうくずし) | Open curved tortoise shell |
+| `uneri-kikko` name | Carapace de tortue ondulante | うねり亀甲 (うねりきっこう) | Winding tortoise shell |
+| `bishamon-kikko` name | Carapace de tortue de Bishamon | 毘沙門亀甲 (びしゃもんきっこう) | Bishamon tortoise shell |
+| `mitsu-kikko-kuzushi` name | Trois carapaces de tortue ouvertes | 三つ亀甲崩し (みつきっこうくずし) | Three open tortoise shells |
+| `mitsumori-kikko` name | Trois hexagones | 三つ盛り亀甲 (みつもりきっこう) | Three hexagons |
+| `mitsuyori-kikko-mochi` name | Trois carapaces de tortue réunies à ouvertures rondes | 三つ寄り亀甲持ち (みつよりきっこうもち) | Three gathered tortoise shells with round openings |
+| `ore-no-mitsu-kumi-kikko` name | Trois carapaces de tortue repliées et entrelacées | 折れの三つ組亀甲 (おれのみつくみきっこう) | Bent three interlocked tortoise shells |
+| `hako-kikko` name | Carapace de tortue en forme de boîte | 箱亀甲 (はこきっこう) | Box tortoise shell |
+| `itowa-ni-kikko-kuzushi` name | Carapace de tortue stylisée dans un anneau filiforme | 糸輪に亀甲崩し (いとわにきっこうくずし) | Stylised tortoise shell in a thread ring |
+| `mitsuwari-kumiawase-kikko` name | Carapaces de tortue assemblées et divisées en trois | 三つ割り組合せ亀甲 (みつわりくみあわせきっこう) | Three-way split joined tortoise shells |

@@ -105,8 +105,8 @@ node scripts/preview.ts out.png 8452 <ids...> --size 300 --cols 6 [--guides]   #
 
 A crest is a definition in `scripts/crests/`: its id, its names (English, Japanese, the reading in hiragana, romaji), its frame, its
 motifs with their counts and arrangements, the houses that bore it, a line on its construction in both languages, and a `build`
-function that draws it. Everything under `src/crests/`, `src/steps/` and `src/data/`, and `docs/catalogue.md`, `docs/sizes.md`,
-`docs/strings/ja/` and `docs/provenance.md`, is written by `scripts/build-data.ts`, and `docs/coverage.md` by `pnpm coverage`; never edit one by hand. `pnpm data` run twice leaves the tree as it was,
+function that draws it. Everything under `src/crests/`, `src/steps/`, `src/data/` and `src/i18n/`, as well as `docs/catalogue.md`, `docs/sizes.md`,
+`docs/strings/` and `docs/provenance.md`, is written by `scripts/build-data.ts`, and `docs/coverage.md` by `pnpm coverage`; never edit one by hand. `pnpm data` run twice leaves the tree as it was,
 and CI checks that it does.
 
 - **Draw it from its construction.** Strike the guides first (`c.guideCircle`, `c.guideLine`: the compass circles and ruler lines of its

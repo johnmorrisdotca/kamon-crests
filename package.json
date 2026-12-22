@@ -94,6 +94,30 @@
       "types": "./dist/names.d.ts",
       "default": "./dist/names.js"
     },
+    "./i18n/zh-Hans": {
+      "types": "./dist/i18n/zh-Hans.d.ts",
+      "default": "./dist/i18n/zh-Hans.js"
+    },
+    "./i18n/zh-Hant": {
+      "types": "./dist/i18n/zh-Hant.d.ts",
+      "default": "./dist/i18n/zh-Hant.js"
+    },
+    "./i18n/de": {
+      "types": "./dist/i18n/de.d.ts",
+      "default": "./dist/i18n/de.js"
+    },
+    "./i18n/fr": {
+      "types": "./dist/i18n/fr.d.ts",
+      "default": "./dist/i18n/fr.js"
+    },
+    "./i18n/es": {
+      "types": "./dist/i18n/es.d.ts",
+      "default": "./dist/i18n/es.js"
+    },
+    "./i18n/ko": {
+      "types": "./dist/i18n/ko.d.ts",
+      "default": "./dist/i18n/ko.js"
+    },
     "./animate": {
       "types": "./dist/animate.d.ts",
       "default": "./dist/animate.js"

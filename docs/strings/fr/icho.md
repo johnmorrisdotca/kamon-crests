@@ -1,0 +1,14 @@
+# Ginkgo · 銀杏
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | fr | 日本語 | English |
+| --- | --- | --- | --- |
+| family `icho` | Ginkgo | 銀杏 (いちょう) | Ginkgo |
+| family `icho` description | La forme de base de cette famille est « Trois feuilles de ginkgo ». Motifs : Arbre, Herbes et feuilles. | この系統の基本の紋は「三つ銀杏」です。題材は木、草や葉です。 | The base crest of this family is “Three ginkgo leaves”. Motifs: Tree, Grass and leaf. |
+| `mitsu-icho` name | Trois feuilles de ginkgo | 三つ銀杏 (みついちょう) | Three ginkgo leaves |
+| `rokkaku-icho` name | Ginkgo hexagonal | 六角銀杏 (ろっかくいちょう) | Hexagonal ginkgo |
+| `itsutsu-icho` name | Cinq feuilles de ginkgo | 五つ銀杏 (いつついちょう) | Five ginkgo leaves |
+| `maru-ni-mitsu-icho` name | Trois feuilles de ginkgo dans un cercle | 丸に三つ銀杏 (まるにみついちょう) | Three ginkgo leaves in a circle |
+| `chigai-icho` name | Feuilles de ginkgo croisées | 違い銀杏 (ちがいいちょう) | Crossed ginkgo leaves |
+| `icho-zuru` name | Grue de ginkgo | 銀杏鶴 (いちょうづる) | Ginkgo crane |

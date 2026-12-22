@@ -24,6 +24,7 @@ import { loadPartsLibrary, writePartsLibrary } from "./parts-library.ts";
 import { writeSimilar } from "./similar-data.ts";
 import { REASONS } from "../src/similar-reasons.ts";
 import { currentOf, hashOf, readLedger, updateLedger, writeLedger } from "./revisions.mjs";
+import { writeCatalogueLanguages } from "./i18n/build.ts";
 import { legacyJapaneseRows, reviewBaseline, reviewRow, writeReviewSheets } from "./review-sheets.ts";
 import { SAMURAI } from "./samurai.mjs";
 import type { CrestPartUsage } from "./parts-library.ts";
@@ -422,5 +423,7 @@ for (const key of Object.keys(WORDS.ja)) row(`demo \`${key}\``, WORDS.ja[key], W
 for (const reason of REASONS) row(`similarity \`${reason.id}\``, reason.ja, reason.en);
 const baseline = reviewBaseline();
 writeReviewSheets("ja", ["Where", "日本語", "English"], japaneseFamilies, sharedJapanese, baseline, legacyJapaneseRows(baseline));
+writeCatalogueLanguages(records, familyOrder, CHAPTERS, TAG_DEFINITIONS, baseline);
 rmSync("docs/strings-ja.md", { force: true });
+rmSync("docs/strings-captions.md", { force: true });
 console.log(`${built.length} crests written`);

@@ -1,0 +1,14 @@
+# Mallet · 槌
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | zh-Hans | 日本語 | English |
+| --- | --- | --- | --- |
+| family `tsuchi` | 木槌 | 槌 (つち) | Mallet |
+| family `tsuchi` description | 这一族的基本纹样是「极细圈内的木槌」。题材：工具。 | この系統の基本の紋は「糸輪に槌」です。題材は道具です。 | The base crest of this family is “Mallet in a thread ring”. Motifs: Tool. |
+| `itowa-ni-tsuchi` name | 极细圈内的木槌 | 糸輪に槌 (いとわにつち) | Mallet in a thread ring |
+| `tsuchi` name | 槌 | 槌 (つち) | Mallet |
+| `mitsu-yoko-tsuchi` name | 三个横放的圆头槌 | 三つ横槌 (みつよこづち) | Three rounded mallet heads |
+| `itsutsu-tsuchi` name | 五把木槌 | 五つ槌 (いつつづち) | Five mallets |
+| `tsuchi-guruma` name | 木槌组成的车轮 | 槌車 (つちぐるま) | Wheel of mallets |
+| `itowa-ni-itsutsu-tsuchi` name | 丝环内五把槌 | 糸輪に五つ槌 (いとわにいつつづち) | Five mallets in a thread ring |

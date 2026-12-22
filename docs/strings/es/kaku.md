@@ -1,0 +1,26 @@
+# Square · 角
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | es | 日本語 | English |
+| --- | --- | --- | --- |
+| family `kaku` | Cuadrado | 角 (かく) | Square |
+| family `kaku` description | La forma básica de esta familia es «Cuadrado de esquinas cortadas». Motivos: Figura geométrica. | この系統の基本の紋は「隅切り角」です。題材は図形です。 | The base crest of this family is “Cut-corner square”. Motifs: Geometric shape. |
+| `sumikiri-kaku` name | Cuadrado de esquinas cortadas | 隅切り角 (すみきりかく) | Cut-corner square |
+| `hakkaku-mochi` name | Octágono con apertura redonda | 八角持 (はっかくもち) | Octagon with a round opening |
+| `hira-kaku` name | Cuadrado de base horizontal | 平角 (ひらかく) | Flat square |
+| `hizumi-kaku-ni-san` name | Tres barras en un cuadrado deformado | 歪み角に三 (ひずみかくにさん) | Three bars in a warped square |
+| `kakuiri-kaku` name | Cuadrado con esquinas escalonadas | 角入り角 (かくいりかく) | Square with stepped corners |
+| `oriiri-kaku` name | Cuadrado plegado hacia dentro | 折り入り角 (おりいりかく) | Folded-in square |
+| `sumiiri-kaku` name | Cuadrado con esquinas entrantes | 隅入り角 (すみいりかく) | Inset-corner square |
+| `sumitachi-kaku` name | Cuadrado sobre una esquina | 隅立ち角 (すみたちかく) | Square on its corner |
+| `teppo-kaku` name | Cuadrado con apertura redonda | 鉄砲角 (てっぽうかく) | Square with a round opening |
+| `kaku-chigai` name | Marcos cuadrados cruzados | 角違い (かくちがい) | Crossed square frames |
+| `kasane-kaku` name | Cuadrados apilados | 重ね角 (かさねかく) | Stacked squares |
+| `komochi-kaku` name | Cuadrado con cuadrado interior | 子持ち角 (こもちかく) | Parent and child squares |
+| `musubi-kaku` name | Cuadrado anudado | 結び角 (むすびかく) | Knotted square |
+| `kage-kaku` name | Cuadrado en contorno | 陰角 (かげかく) | Shadow square |
+| `maru-ni-uke` name | Cuadrado en cuatro ganchos en un círculo | 丸にうけ (まるにうけ) | Square in four hooks in a ring |
+| `yatsu-ireko-kaku` name | Ocho marcos cuadrados encajados | 八つ入れ子角 (やついれこかく) | Eight nested square frames |
+| `itowa-ni-yotsu-kaku-chigai` name | Cuatro cuadrados cruzados en un aro de hilo | 糸輪に四つ角違い (いとわによつかくちがい) | Four crossed squares in a thread ring |
+| `sumikiri-kaku-ni-mitsu-hikiryo` name | Tres barras en un cuadrado de esquinas cortadas | 隅切り角に三つ引両 (すみきりかくにみつひきりょう) | Three bars in a cut-corner square |

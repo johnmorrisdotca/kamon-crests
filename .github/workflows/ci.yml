@@ -23,7 +23,12 @@ jobs:
       - name: The crests are what the committed definitions make
         run: |
           pnpm data
-          git diff --exit-code -- src docs README.md package.json
+          if git describe --tags --exact-match --match 'v[0-9]*' HEAD >/dev/null 2>&1; then
+            # A new tag rolls the comparison forward. The tagged sheets retain the review for that release.
+            git diff --exit-code -- src docs README.md package.json ':(exclude,glob)docs/strings/*/CHANGED.md'
+          else
+            git diff --exit-code -- src docs README.md package.json
+          fi
   demo:
     runs-on: ubuntu-latest
     container: mcr.microsoft.com/playwright:v1.64.0-noble
