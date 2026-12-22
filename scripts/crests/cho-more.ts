@@ -172,8 +172,8 @@ export const sayuNoMukaiCho = defineCrest({
   },
   measured: "Measured from the frame at its full size. The print's four quarters differ a little, so each mark is their mean, and the two butterflies and their two sides are exact mirrors. Every printed quarter has two ringed eyes with two short arcs each, a double wavy line, four veins in the forewing and four in the hindwing. The book labels this cell むかひてふ, as it does the side-view pair on its right page; the name here adds 左右 (left and right), after 上下 (upper and lower) in the cell below it.",
   construction: {
-    en: "Two butterflies seen from above face each other across an open middle, one at the left and one at the right, and their wings make a circle. Each forewing has two ringed eyes with two short arcs below them, a double wavy line and four veins. The hindwing has a scalloped edge and four veins. Two feelers follow the front edges of the wings, and their curled ends meet those of the other butterfly. The book labels it simply 'facing butterflies'.",
-    ja: "上から見た二羽の蝶を左右に置き、広く空けた真ん中をはさんで向かい合わせ、羽で円を作ります。前の羽には、短い弧を二本ずつそえた輪の目を二つ、波形の線を二本、筋を四本入れます。後ろの羽は縁を波形にし、筋を四本入れます。二本の触角は羽の前の縁に沿い、巻いた先が相手の触角の先と出会います。紋帳での名前は「むかひてふ」だけです。",
+    en: "Two butterflies seen from above face each other across an open middle, one at the left and one at the right, and their wings make a circle. Each forewing has two ringed eyes with two short arcs below them, a double wavy line and four veins. The hindwing has a scalloped edge and four veins. Two feelers follow the front edges of the wings, and their curled ends meet those of the other butterfly. The book's label reads むかひてふ (facing butterflies); 左右 (left and right) is our addition to tell it from 対い蝶, the other pair of facing butterflies.",
+    ja: "上から見た二羽の蝶を左右に置き、広く空けた真ん中をはさんで向かい合わせ、羽で円を作ります。前の羽には、短い弧を二本ずつそえた輪の目を二つ、波形の線を二本、筋を四本入れます。後ろの羽は縁を波形にし、筋を四本入れます。二本の触角は羽の前の縁に沿い、巻いた先が相手の触角の先と出会います。紋帳の名前は「むかひてふ」（向かい蝶）です。「左右」は、対い蝶と区別するために、こちらで付け足した言葉です。",
   },
   build: sayuNoMukaiChoBuild,
 });
@@ -218,7 +218,7 @@ export const mitsuYoseCho = defineCrest({
     read: "2026-12-22",
     measured: true,
   },
-  measured: "Measured from the frame at its full size. The three printed butterflies differ, and one's legs are blotted, so one butterfly is drawn from the mean of the three and turned by exact thirds. The legs follow the two clear ones, four bent legs each, slightly shortened to stay clear of the next butterfly's feeler. One lower point of the hindwing, seen on one printed butterfly only, is left out.",
+  measured: "Measured from the frame at its full size. The three printed butterflies differ, and one's legs are blotted, so one butterfly is drawn from the mean of the three and turned by exact thirds. The legs follow the two clear ones, four bent legs each, slightly shortened to stay clear of the next butterfly's feeler. One lower point of the hindwing, seen on one printed butterfly only, is left out. The first vein of the near wing ends short of the head, where the print runs it nearly to the head.",
   construction: {
     en: "Three swallowtails seen from the side gather with their heads at the middle and their wings outward, each a third of a turn from the next. Each has a near forewing with three ringed eyes, a far forewing with two, and a double wavy line in both. A lobed hindwing with four veins shows a second tail behind it. There are two curling feelers, four bent legs, and a round head with a rolled tongue.",
     ja: "横から見た三羽の揚羽蝶を、頭を真ん中に寄せ、羽を外へ向けて、円を三等分した位置に置きます。手前の前の羽には輪の目を三つ、奥の前の羽には二つ入れ、どちらにも波形の線を二本入れます。筋が四本ある後ろの羽の向こうに、もう一つの尾を見せます。先を巻いた触角が二本、曲がった脚が四本あり、丸い頭には巻いた舌がつきます。",
