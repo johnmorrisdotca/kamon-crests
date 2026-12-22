@@ -805,22 +805,42 @@ export const stepTimes = (construction: Timing): number[] => timeline(constructi
 const placesOf = (construction: Construction, step: Step): { turn: number; transform: string; guides: Guide[]; ids: number[]; shapes: number[] }[] => {
   if (step.op !== "turn") return [];
   const struck = new Set(construction.steps.flatMap((one) => (one.op === "guide" ? [one.guide] : [])));
-  const places = new Map<string, { turn: number; transform: string; guides: Guide[]; ids: number[]; shapes: number[] }>();
-  for (const index of step.shapes) {
-    const shape = construction.shapes[index];
-    const key = placeKey(shape);
-    const ids = construction.guides.flatMap((guide, i) => {
-      // A circle is written from its top.
-      const about = /^M100 ([\d.]+)a([\d.]+) /.exec(guide.d);
+  // A guide that lands on one already there (a line through the centre turned onto itself or onto another spoke) is not struck again: drawn twice, it only looks heavier.
+  const there = new Set(construction.guides.flatMap((guide, i) => (struck.has(i) ? [standing(guide)] : [])));
+  let sorted: { turn: number; transform: string; guides: Guide[]; ids: number[]; shapes: number[] }[] = [];
+  // The turns before this one first: what they struck is there too.
+  for (const one of [...construction.steps.slice(0, Math.max(0, construction.steps.indexOf(step))), step]) {
+    if (one.op !== "turn") continue;
+    const places = new Map<string, { turn: number; transform: string; guides: Guide[]; ids: number[]; shapes: number[] }>();
+    for (const index of one.shapes) {
+      const shape = construction.shapes[index];
+      const key = placeKey(shape);
+      const ids = construction.guides.flatMap((guide, i) => {
+        // A circle is written from its top.
+        const about = /^M100 ([\d.]+)a([\d.]+) /.exec(guide.d);
 
-      return struck.has(i) && guide.unit === 0 && guide.part === shape.part && !(about !== null && Math.abs(Number(about[1]) + Number(about[2]) - 100) < 0.01) ? [i] : [];
-    });
-    if (!places.has(key)) places.set(key, { turn: (((shape.turn ?? 0) % 360) + 360) % 360, transform: `rotate(${n3(shape.turn ?? 0)} 100 100)${shape.flip === true ? " matrix(-1 0 0 1 200 0)" : ""}`, guides: ids.map((i) => construction.guides[i]), ids, shapes: [] });
-    places.get(key)!.shapes.push(index);
+        return struck.has(i) && guide.unit === 0 && guide.part === shape.part && !(about !== null && Math.abs(Number(about[1]) + Number(about[2]) - 100) < 0.01) ? [i] : [];
+      });
+      if (!places.has(key)) places.set(key, { turn: (((shape.turn ?? 0) % 360) + 360) % 360, transform: `rotate(${n3(shape.turn ?? 0)} 100 100)${shape.flip === true ? " matrix(-1 0 0 1 200 0)" : ""}`, guides: ids.map((i) => construction.guides[i]), ids, shapes: [] });
+      places.get(key)!.shapes.push(index);
+    }
+
+    // Clockwise from the unit; a sort keeps places of one angle (the unit flipped, or two parts) in the order they are drawn.
+    sorted = [...places.values()].sort((a, b) => a.turn - b.turn);
+    for (const place of sorted) {
+      const { turn = 0, flip } = construction.shapes[place.shapes[0]];
+      place.ids = place.ids.filter((id) => {
+        const key = standing(guideAt(construction.guides[id], turn, flip === true));
+        if (there.has(key)) return false;
+        there.add(key);
+
+        return true;
+      });
+      place.guides = place.ids.map((id) => construction.guides[id]);
+    }
   }
 
-  // Clockwise from the unit; a sort keeps places of one angle (the unit flipped, or two parts) in the order they are drawn.
-  return [...places.values()].sort((a, b) => a.turn - b.turn);
+  return sorted;
 };
 
 /** Where a point of the unit stands at a place: mirrored left to right when the place is a mirror, then turned clockwise about the centre. */
@@ -844,6 +864,16 @@ const guideAt = (guide: Guide, turn: number, flip: boolean): Guide => {
   const [from, end] = [to([x, y]), to(/h/.test(guide.d) ? [x + dx, y] : /v/.test(guide.d) ? [x, y + dx] : [x + dx, y + dy])];
 
   return { ...rest, d: `M${from[0]} ${from[1]}l${n3(end[0] - from[0])} ${n3(end[1] - from[1])}` };
+};
+
+/** Where a guide stands: two guides with the same answer are one circle, or one line ruled either way. */
+const standing = (guide: Guide): string => {
+  const near = (n: number): number => Math.round(n * 100);
+  if (guide.type === "circle") return guide.at === undefined ? guide.d : `circle ${guide.at.map(near).join(" ")} ${near(Number(/a([\d.]+)/.exec(guide.d)?.[1]))}`;
+  const [x, y, dx, dy = 0] = (guide.d.match(/-?[\d.]+/g) ?? []).map(Number);
+  const end = /h/.test(guide.d) ? [x + dx, y] : /v/.test(guide.d) ? [x, y + dx] : [x + dx, y + dy];
+
+  return `line ${[[x, y].map(near).join(" "), end.map(near).join(" ")].sort().join(" ")}`;
 };
 
 /**
@@ -977,7 +1007,7 @@ export const stepSvg = (source: Construction, step: number, options: Pick<Animat
 
     return [];
   });
-  const line = (g: Guide): string => `<path fill="none" stroke="currentColor" stroke-width=".8" opacity=".55" d="${g.d}"/>`;
+  const line = (g: Guide): string => `<path fill="none" stroke="currentColor" stroke-width=".4" opacity=".55" d="${g.d}"/>`;
   const places = guides.length === 0 ? [] : done.flatMap((one) => placesOf(construction, one));
   const layout = `${guides.map(line).join("")}${places.filter((place) => place.guides.length > 0).map((place) => `<g transform="${place.transform}">${place.guides.map(line).join("")}</g>`).join("")}`;
   const marks = shown ? marksOf(construction, done).map((mark) => `${options.centres === false ? "" : `<circle cx="${mark.x}" cy="${mark.y}" r=".9"/>`}${options.widths === false ? "" : `<text x="${mark.tx}" y="${mark.ty}" font-size="5" font-family="sans-serif">${mark.width}</text>`}`) : [];
@@ -1337,7 +1367,7 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
     rules.push(animate("gs"));
     keyframes.push(`@keyframes ${prefix}-gs{0%,${pct(plan.fade)}{opacity:.55;${ease}}${pct(plan.fade + FLASH * 0.4)},${pct(plan.fade + FLASH + plan.rub)}{opacity:.85}100%{opacity:.55}}`);
   }
-  const base = `${key === null ? "" : `${classOf("k")}{opacity:0}`}${classOf("h")}{fill:none;stroke:currentColor;stroke-width:1.3;stroke-opacity:0;stroke-dasharray:1 1}${classOf("o")}{fill:none;stroke:currentColor;stroke-width:.5;stroke-opacity:0;stroke-dasharray:1 1}${classOf("g")}{fill:none;stroke:currentColor;stroke-width:.8;stroke-dasharray:1 1;opacity:0}${classOf("f")}{stroke:currentColor;stroke-width:1.1;stroke-opacity:0;stroke-dasharray:1 1}${classOf("c")},${classOf("w")},${classOf("a")}{opacity:0;font:5px sans-serif;stroke:currentColor;stroke-width:.5}`;
+  const base = `${key === null ? "" : `${classOf("k")}{opacity:0}`}${classOf("h")}{fill:none;stroke:currentColor;stroke-width:1.3;stroke-opacity:0;stroke-dasharray:1 1}${classOf("o")}{fill:none;stroke:currentColor;stroke-width:.5;stroke-opacity:0;stroke-dasharray:1 1}${classOf("g")}{fill:none;stroke:currentColor;stroke-width:.4;stroke-dasharray:1 1;opacity:0}${classOf("f")}{stroke:currentColor;stroke-width:1.1;stroke-opacity:0;stroke-dasharray:1 1}${classOf("c")},${classOf("w")},${classOf("a")}{opacity:0;font:5px sans-serif;stroke:currentColor;stroke-width:.5}`;
   // The switches: an option here, or `centres`, `widths` or `fill` set to `off` on the element (or anything else) the drawing is in.
   // With the fill off the crest stays line art: each shape's own outline, never filled.
   const off = (name: string, set: boolean | undefined, style: string): string => `${set === false ? "" : `[${name}=off] `}${classOf(name[0])}{${style}}`;

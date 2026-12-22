@@ -161,12 +161,14 @@ describe("isolated", () => {
     expect(leaf.length).toBeLessThan(aoi.shapes.length);
     const built = shown.steps.length - 2;
     expect(paths(stepSvg(shown, built)).filter((path) => !path.guide)).toHaveLength(aoi.shapes.length);
-    // The half leaf's own guides are struck again for its flip, and then at each of the two other places for both halves.
+    // The half leaf's own guides are struck again for its flip, and then at each of the two other places for both halves, but for a guide that would land on one already there: the mirrored circles, and the lines through the centre.
     const own = aoi.guides.filter((guide) => guide.part === "hollyhock" && !aboutCentre(guide.d)).map((guide) => guide.d);
     const mirror = shown.steps.findIndex((step) => step.op === "turn");
     expect(paths(stepSvg(shown, mirror - 1)).some((path) => path.placed)).toBe(false);
-    expect(paths(stepSvg(shown, shown.rest!)).filter((path) => path.placed).map((path) => path.d)).toEqual(own);
-    expect(paths(stepSvg(shown, built)).filter((path) => path.placed)).toHaveLength(own.length * 5);
+    const flipped = paths(stepSvg(shown, shown.rest!)).filter((path) => path.placed).map((path) => path.d);
+    expect(flipped.every((d) => own.includes(d))).toBe(true);
+    expect(flipped).toHaveLength(own.length - 11);
+    expect(paths(stepSvg(shown, built)).filter((path) => path.placed)).toHaveLength((own.length - 11) * 3 + (own.length - 3) * 2);
     // A motif that is not repeated rests with all of it drawn.
     const one = isolated(by.janome, "snake-eye", "count");
     expect(paths(stepSvg(one, one.rest!)).filter((path) => !path.guide && !path.faint)).toHaveLength(by.janome.shapes.length);

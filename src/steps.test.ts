@@ -179,11 +179,13 @@ describe("every crest's construction", () => {
         // A place's own guides, where it has any, are struck there after the place before is done and before its shapes are inked.
         const own = construction.guides.some((guide) => guide.part === construction.shapes[step.shapes[0]].part && !aboutCentre(guide.d));
         round.forEach((place, k) => {
-          if (!own) return;
-          const struck = groups[group++];
-          expect(struck.transform).toBe(place.transform);
+          // A place strikes none when each of its guides would land on one already there.
+          const struck = groups[group];
+          if (!own || struck?.transform !== place.transform) return;
           const [, from, to] = frames(struck.name);
-          expect(to).toBeLessThanOrEqual(place.start + 0.002);
+          // Guides struck after this place is inked are a later turn's, at the same place: every group is still counted below.
+          if (to > place.start + 0.002) return;
+          group += 1;
           if (k > 0) expect(from).toBeGreaterThan(round[k - 1].end - 0.002);
         });
       }
@@ -327,6 +329,11 @@ describe("a construction held at a step", () => {
   const paths = (svg: string): string[] => tagsOf(svg).filter((tag) => tag.name === "path").map((tag) => tag.attributes.d);
   // The ginkgo's own guides, but for the circles about the centre, which a turn leaves where they are.
   const own = icho.guides.filter((guide) => !aboutCentre(guide.d)).map((guide) => guide.d);
+  // At another place a guide that would land on one already there is not struck again: the three lines through the centre turn onto each other, and a side circle onto its mirror's.
+  const spokes = ["M100 4v192", "M183.14 52l-166.28 96", "M16.86 52l166.28 96"];
+  const sides = ["M30.16 44.32a15.36 15.36 0 1 1 0 30.72 15.36 15.36 0 1 1 0-30.72z", "M169.84 44.32a15.36 15.36 0 1 1 0 30.72 15.36 15.36 0 1 1 0-30.72z"];
+  const places = [own.filter((d) => ![sides[0], ...spokes].includes(d)), own.filter((d) => ![...sides, ...spokes].includes(d))];
+  const turned = places.flat();
 
   it("is the empty page before the first step, and the finished crest after the last", () => {
     for (const [, construction] of constructions) {
@@ -346,7 +353,8 @@ describe("a construction held at a step", () => {
       const shapes = icho.shapes.flatMap((shape, i) => (touched.has(i) ? [filled.has(i) ? shape.d : shape.outline ?? shape.d].filter(Boolean) : []));
       const white = done.flatMap((one) => (one.op === "white" && !filled.has(one.shape) ? [icho.shapes[one.shape].white![one.line][0]] : []));
       // After the turn, every other leaf's circles and lines are struck at its place too.
-      const placed = step.op === "fade" ? [] : done.flatMap((one) => (one.op === "turn" ? [...new Set(one.shapes.map((i) => icho.shapes[i].unit))].flatMap(() => own) : []));
+      // Each of the two turns builds one other place.
+      const placed = step.op === "fade" ? [] : done.filter((one) => one.op === "turn").flatMap((_, k) => places[k]);
       expect(paths(svg)).toEqual([...guides, ...placed, ...shapes, ...white]);
       expect(svg).not.toMatch(/<style|animation/);
     });
@@ -387,7 +395,10 @@ describe("a construction held at a step", () => {
   it("strikes the unit's guides at each other place in the animation, clockwise, before the unit is inked there", () => {
     const svg = animatedSvg(icho, { id: "t" });
     const placed = tagsOf(svg).filter((tag) => /^t-p\d+ t-g$/.test(tag.attributes.class ?? ""));
-    expect(placed.map((tag) => tag.attributes.d)).toEqual([...own, ...own]);
+    expect(placed.map((tag) => tag.attributes.d)).toEqual(turned);
+    // Nine luminaries: its spokes are ruled once, and each of the seven other places strikes only its own disc.
+    const kuyo = tagsOf(animatedSvg(constructions.find(([id]) => id === "kuyo")![1], { id: "t" })).filter((tag) => /^t-p\d+ t-g$/.test(tag.attributes.class ?? ""));
+    expect(kuyo.map((tag) => /^M100 5a23\.5 /.test(tag.attributes.d))).toEqual(Array.from({ length: 7 }, () => true));
     // A third of a turn clockwise first, then two thirds (written -120).
     expect(svg.indexOf('<g transform="rotate(120 100 100)"><path class="t-p0 ')).toBeGreaterThan(0);
     expect(svg.indexOf('<g transform="rotate(-120 100 100)"><path class="t-p1 ')).toBeGreaterThan(0);
@@ -454,7 +465,7 @@ describe("the animated SVG", () => {
     expect(svg).toContain("@media (prefers-reduced-motion:reduce)");
     expect(svg).toContain("animation:none!important");
     // The base styles are the finished state: guides hidden, outlines hidden.
-    expect(svg).toMatch(/\.x-g\{fill:none;stroke:currentColor;stroke-width:\.8;stroke-dasharray:1 1;opacity:0\}/);
+    expect(svg).toMatch(/\.x-g\{fill:none;stroke:currentColor;stroke-width:\.4;stroke-dasharray:1 1;opacity:0\}/);
     expect(svg).toMatch(/\.x-f\{stroke:currentColor;stroke-width:1\.1;stroke-opacity:0;stroke-dasharray:1 1\}/);
   });
 
