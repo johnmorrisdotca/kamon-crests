@@ -4,6 +4,7 @@ import type { Construction } from "../../src/render.ts";
 import type { CrestDef } from "../crests/types.ts";
 import { partsUsedBy } from "../crests/library/part.ts";
 import { Builder } from "./builder.ts";
+import { orderFills } from "./white-order.ts";
 
 export const make = (def: Pick<CrestDef, "build">, captureParts?: (parts: ReadonlySet<string>) => void): Construction => {
   const builder = new Builder();
@@ -12,5 +13,5 @@ export const make = (def: Pick<CrestDef, "build">, captureParts?: (parts: Readon
 
   const guides = builder.laidOut();
 
-  return { guides, shapes: builder.shapes, steps: stepsOf(guides, builder.shapes) };
+  return { guides, shapes: builder.shapes, steps: orderFills(builder.shapes, stepsOf(guides, builder.shapes)) };
 };

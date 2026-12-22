@@ -2,10 +2,12 @@ import assert from "node:assert/strict";
 
 import { afterEach, describe, expect, it, vi } from "vitest";
 
-import { tagsOf } from "../scripts/test-helpers";
+import { repeatOf, tagsOf } from "../scripts/test-helpers";
+import { CREST_IDS } from "./data/ids.data";
 import { exportCrestPng, exportCrestSvg } from "./export";
-import { crest } from "./load";
+import { crest, crestSteps } from "./load";
 import { manifest } from "./manifest";
+import { staticSvg } from "./render";
 import { VERSION } from "./version";
 
 describe("crest artwork exports", () => {
@@ -48,6 +50,22 @@ describe("crest artwork exports", () => {
     const part = (await exportCrestSvg(id, { part: "tomoe", firstUnit: true, crop: "ink", fill: false }))!;
     expect(part.data).toContain('<path fill="none" stroke="#000000" stroke-width=".6"');
     expect(tagsOf(part.data).filter(({ name }) => name === "path")).toHaveLength(1);
+  });
+
+  it("exports as the first repeat of every part of every crest the shapes filled before the first turn, whatever order the steps are played in", async () => {
+    const paths = (svg: string): string[] => tagsOf(svg).flatMap(({ name, attributes }) => (name === "path" ? [attributes.d] : []));
+    const counts: Record<string, number> = {};
+    for (const id of CREST_IDS) {
+      const construction = (await crestSteps(id))!;
+      if (construction.redrawing === true) continue;
+      for (const part of new Set(construction.shapes.map((shape) => shape.part))) {
+        const unit = repeatOf(construction, part).map((i) => construction.shapes[i]);
+        counts[`${id} ${part}`] = unit.length;
+        const file = (await exportCrestSvg(id, { part, firstUnit: true }))!;
+        expect(paths(file.data), `${id} ${part}`).toEqual(paths(staticSvg({ guides: [], shapes: unit })));
+      }
+    }
+    expect(counts).toMatchObject({ "kori-yukiwa snow-ring": 1, "mitsu-tsuru-aoi-maru hollyhock": 15, "cho-domoe butterfly": 3 });
   });
 
   it("rejects unsupported artwork selections and unsafe colours, and reports unknown IDs", async () => {

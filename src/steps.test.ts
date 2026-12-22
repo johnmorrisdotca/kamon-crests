@@ -7,6 +7,7 @@ import type { Tag } from "../scripts/test-helpers";
 import { CREST_IDS } from "./data/ids.data";
 import { LOADERS, STEP_LOADERS } from "./data/loaders.data";
 import { MANIFEST } from "./manifest";
+import type { Construction } from "./render";
 import { stepCaption } from "./animate";
 import { CREST_ELEMENT_ATTRIBUTES } from "./element";
 import { animatedSvg as drawnSvg, durationOf, fullBuilt, staticSvg, stepSvg as shownSvg, stepsOf, stepTimes, whiteEdges } from "./render";
@@ -24,6 +25,16 @@ const aboutCentre = (d: string): boolean => {
   return top !== null && Math.abs(Number(top[1]) + Number(top[2]) - 100) < 0.01;
 };
 
+/** Where a turned shape's place is, in degrees clockwise from the unit. */
+const clockwise = (construction: Construction, i: number): number => (((construction.shapes[i].turn ?? 0) % 360) + 360) % 360;
+/** The shapes of a step, those of a turn a place at a time, clockwise. */
+const inOrder = (construction: Construction, step: { op: string; shapes: number[] }): number[] => (step.op === "turn" ? [...step.shapes].sort((a, b) => clockwise(construction, a) - clockwise(construction, b)) : step.shapes);
+/** The steps that outline or rule, each as the shapes, guides or line it puts down; a turn's shapes singly, whether it fills them too or not. */
+const laidDown = (construction: Construction, steps: Construction["steps"]): string[] =>
+  steps.flatMap((step) => (step.op === "draw" ? [] : step.op === "turn" ? inOrder(construction, step).map((i) => `turn ${i}`) : [JSON.stringify(step)]));
+/** Every shape in the order it is filled. */
+const filledIn = (construction: Construction, steps: Construction["steps"]): number[] => steps.flatMap((step) => (step.op === "draw" || (step.op === "turn" && step.outlineOnly !== true) ? inOrder(construction, step) : []));
+
 const every = await Promise.all(CREST_IDS.map(async (id) => [id, (await STEP_LOADERS[id]()).default, (await LOADERS[id]()).default] as const));
 // A crest still being redrawn has no steps to hold to these; what it gives instead is held at the end.
 const constructions = every.filter(([, construction]) => construction.redrawing !== true);
@@ -36,7 +47,10 @@ describe("every crest's construction", () => {
       expect(construction.guides.length, "guides").toBeGreaterThan(0);
       expect(construction.shapes.length, "shapes").toBeGreaterThan(0);
       expect(construction.steps.length, "steps").toBeGreaterThan(construction.guides.length);
-      expect(construction.steps).toEqual(stepsOf(construction.guides, construction.shapes));
+      // A fill can wait for a white line; nothing else leaves its place, and the fills keep their own order.
+      const laidOut = stepsOf(construction.guides, construction.shapes);
+      expect(laidDown(construction, construction.steps)).toEqual(laidDown(construction, laidOut));
+      expect(filledIn(construction, construction.steps)).toEqual(filledIn(construction, laidOut));
       const guides = construction.steps.flatMap((step) => (step.op === "guide" ? [step.guide] : []));
       expect(guides).toEqual(construction.guides.map((_, i) => i));
       const drawn = construction.steps.flatMap((step) => (step.op === "draw" || (step.op === "turn" && step.outlineOnly !== true) ? step.shapes : []));
@@ -133,15 +147,43 @@ describe("every crest's construction", () => {
       }
     });
 
-    it(`${id} turns only a unit already drawn`, () => {
+    it(`${id} turns only a unit already traced and thickened, and fills a place after its own outline`, () => {
+      const waits = JSON.stringify(construction.steps) !== JSON.stringify(stepsOf(construction.guides, construction.shapes));
       construction.steps.forEach((step, i) => {
         if (step.op === "draw" && construction.shapes[step.shapes[0]].turn !== undefined) {
-          const ready = construction.steps.slice(0, i).reverse().find((one) => one.op !== "white");
-          expect(ready).toMatchObject({ op: "turn", outlineOnly: true, shapes: step.shapes });
+          const outline = construction.steps.findIndex((one) => one.op === "turn" && one.outlineOnly === true && one.shapes.join() === step.shapes.join());
+          expect(outline).toBeGreaterThanOrEqual(0);
+          expect(outline).toBeLessThan(i);
+          // Between the two are the place's own white lines. Where a fill waits, there are also later places' outlines and white lines, and fills that come before this one.
+          for (const between of construction.steps.slice(outline + 1, i)) {
+            if (between.op === "white" && step.shapes.includes(between.shape)) continue;
+            expect(waits).toBe(true);
+            if (between.op === "white" || between.op === "draw") continue;
+            expect(between).toMatchObject({ op: "turn", outlineOnly: true });
+          }
         }
         if (step.op !== "turn") return;
-        expect(["draw", "turn"]).toContain(construction.steps[i - 1].op);
+        for (const op of ["trace", "thicken"] as const) {
+          const done = new Set(construction.steps.slice(0, i).flatMap((one) => (one.op === op ? one.shapes : [])));
+          for (const index of step.shapes) {
+            const { part } = construction.shapes[index];
+            const unit = construction.shapes.flatMap((shape, k) => (shape.part === part && shape.turn === undefined ? [k] : []));
+            expect(unit.length).toBeGreaterThan(0);
+            expect(unit.every((k) => done.has(k))).toBe(true);
+          }
+        }
         for (const index of step.shapes) expect(construction.shapes[index].turn).toBeTypeOf("number");
+      });
+    });
+
+    it(`${id} builds its places clockwise from one turn step to the next`, () => {
+      const run = (i: number): number => construction.shapes.slice(0, i).filter((shape) => shape.turn === undefined).length;
+      const built = construction.steps.flatMap((step) => (step.op === "turn" ? inOrder(construction, step) : []));
+      built.forEach((index, k) => {
+        if (k === 0) return;
+        // The shapes turned after one unit shape are one round; the next round starts again from the top.
+        expect(run(index)).toBeGreaterThanOrEqual(run(built[k - 1]));
+        if (run(index) === run(built[k - 1])) expect(clockwise(construction, index)).toBeGreaterThanOrEqual(clockwise(construction, built[k - 1]));
       });
     });
 

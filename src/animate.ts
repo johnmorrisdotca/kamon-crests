@@ -4,7 +4,7 @@
 import { CAPTIONS, type CaptionKey } from "./caption-strings.js";
 import { termName } from "./parts.js";
 import type { Lang } from "./parts.js";
-import { animatedSvg, durationOf, EXITS, fullBuilt, loopSeconds, staticSvg, stepSvg, stepsOf, stepTimes } from "./render";
+import { animatedSvg, durationOf, EXITS, firstRepeat, fullBuilt, loopSeconds, staticSvg, stepSvg, stepsOf, stepTimes } from "./render";
 import type { AnimateOptions, Construction, Exit, Guide, Shape, Step } from "./render";
 
 /**
@@ -153,7 +153,7 @@ export const isolated = (construction: Construction, part: string, show?: "count
   const own = (i: number): boolean => i < construction.guides.length && (guides[i].part === part || before.has(i));
   // The lines of an arrangement are ruled after the part's own guides, before the first trace.
   let ruled = !axes;
-  let rest = -1;
+  let turned = -1;
   for (const step of construction.steps) {
     if ((step.op === "guide" || step.op === "mark") && own(step.guide)) steps.push(step);
     if (step.op === "centres" && step.guides.some(own)) steps.push({ ...step, guides: step.guides.filter(own) });
@@ -169,10 +169,19 @@ export const isolated = (construction: Construction, part: string, show?: "count
     const whole = step.op === "turn" ? shapes.filter((i) => construction.shapes[i].turn === 0) : shapes;
     const others = shapes.filter((i) => !whole.includes(i));
     if (whole.length > 0) steps.push({ ...step, shapes: whole });
-    if (others.length > 0 && rest < 0 && show === "count") rest = steps.length - 1;
+    if (others.length > 0 && turned < 0 && show === "count") turned = steps.length;
     if (others.length > 0) steps.push({ ...step, shapes: others });
   }
-  if (rest < 0) rest = steps.length - 1;
+  let rest = steps.length - 1;
+  if (turned >= 0) {
+    // A fill of the one shown can wait for a white line of another place. Here it comes before the turn.
+    const unit = new Set(firstRepeat(construction.shapes, part));
+    const later = steps.splice(turned);
+    const waited = later.filter((step) => (step.op === "white" ? unit.has(step.shape) : "shapes" in step && step.shapes.every((i) => unit.has(i))));
+    steps.push(...waited);
+    rest = steps.length - 1;
+    steps.push(...later.filter((step) => !waited.includes(step)));
+  }
   if (steps.some((step) => step.op === "guide")) steps.push({ op: "fade" });
 
   return { guides, shapes: construction.shapes, steps, rest };
