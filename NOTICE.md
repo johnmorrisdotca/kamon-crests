@@ -1498,3 +1498,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 高麗亀 (`kouraigame`) was vectorised from [frame 19 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/19) (left page, second row, second column from the right, かうらいかめ), read on 2026-12-22. 1892年の紋帳19コマ（左頁、二段目、右から二列目「かうらいかめ」）を2026年12月22日に読み、図の線を描き起こしました。
 
 下り亀 (`kudari-kame`) was vectorised from [frame 19 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/19) (left page, third row, first column from the right, くだり亀), read on 2026-12-22. 1892年の紋帳19コマ（左頁、三段目、右から一列目「くだり亀」）を2026年12月22日に読み、図の線を描き起こしました。
+
+立ち波兎 (`tachi-nami-usagi`) was vectorised from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (left page, first row, first column from the right, 立ち浪うさぎ), read on 2026-12-22. 1892年の紋帳23コマ（左頁、一段目、右から一列目「立ち浪うさぎ」）を2026年12月22日に読み、図の線を描き起こしました。
