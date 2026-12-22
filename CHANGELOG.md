@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **踊り波 (`odori-nami`).** A group of slender curling waves rises above five running banks of water in a thin ring. Drawn from frame 23 of the 1892 crest book. 細い輪の中で、五段の波筋の上に巻き上がる細い波を並べます。 1892年の紋帳の23コマから描きました。
+
 - **三つ割り波 (`mitsuwari-nami`).** Three banks divide the circle. Each has a large inward hook with smaller scalloped curls behind it. Drawn from frame 23 of the 1892 crest book. 三つの波のうねりが円を三つに割ります。それぞれの大きな内巻きの後ろに、小さな波頭が続きます。 1892年の紋帳の23コマから描きました。
 
 - **追い掛け波 (`oikake-nami`).** Nine inward-curled waves chase each other around an open centre. A narrow scalloped foam band follows each bank. Drawn from frame 23 of the 1892 crest book. 内側へ巻く九つの波が、白く開いた中心のまわりを追い掛け合います。各波のうねりに沿って、細い波頭の帯を置きます。 1892年の紋帳の23コマから描きました。
