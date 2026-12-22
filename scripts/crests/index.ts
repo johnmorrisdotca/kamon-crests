@@ -361,4 +361,7 @@ modules.push(nasubi);
 import * as basho from "./basho.ts";
 modules.push(basho);
 
+import * as oniKabuto from "./oni-kabuto.ts";
+modules.push(oniKabuto);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

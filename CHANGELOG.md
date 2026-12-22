@@ -6,6 +6,9 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **鬼兜 (`oni-kabuto`).** Demon helmet from frame 10 of the 1892 crest book. 1892年の紋帳の10コマから鬼兜を描きました。
 ## [1.19.0] - 2026-12-22
 
 ### Added

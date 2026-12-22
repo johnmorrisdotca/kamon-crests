@@ -4,6 +4,7 @@ The code of this package is under the MIT licence (see [LICENSE](LICENSE)). So i
 
 | What | Made from | Terms |
 | --- | --- | --- |
+| `oni-kabuto` | 10 | left page, fourth row, fourth column from the right: 鬼かぶと |
 | `nusa-ogi` | 36 | right page, second row, first column from the right: ぬさあふぎ |
 | `maru-ni-hitotsu-kagi` | 17 | right page, third row, third column from the right: 丸ニ一ッかぎ |
 | `niwa-ogi` | 35 | left page, third row, second column from the right: 丹羽扇 |
