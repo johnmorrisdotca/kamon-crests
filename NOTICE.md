@@ -1037,6 +1037,8 @@ Crests are measured only from the 1892 crest book, cell by cell as listed here. 
 
 立烏帽子 (`tate-eboshi`) was measured from [frame 42 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/42) (left page, second row, fourth column from the right, 立ゑぼし), read on 2026-12-22. 1892年の紋帳42コマ（左頁、二段目、右から四列目）を2026年12月22日に読み、寸法を測りました。
 
+三つ茶の実 (`mitsu-cha-no-mi`) was measured from [frame 12 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/12) (left page, third row, third column from the right, 三ッ茶のみ), read on 2026-12-22. 1892年の紋帳12コマ（左頁、三段目、右から三列目）を2026年12月22日に読み、寸法を測りました。
+
 ## Names, readings and houses
 
 The Japanese names, their readings and the houses recorded as bearing each crest are historical facts, written here in the package's

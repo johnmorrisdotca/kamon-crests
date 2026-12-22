@@ -1,5 +1,6 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { RING_GAP } from "../construct/builder.ts";
+import { mitsuChaNoMiBuild } from "./drawn/mitsu-cha-no-mi.ts";
 import * as drawn from "./drawn/tea-fruit.ts";
 import { defineCrest } from "./util.ts";
 
@@ -200,4 +201,22 @@ export const itsutsuChaNoMi = defineCrest({
   measured: "The labelled cell supplies the round centre, alternating fruit heads and long leaves. The drawing evens the five turns and uses the same paper width beside every leaf.",
   source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "right page, first row, first column from the right: 五ッ茶のみ", ja: "右頁、一段目、右から一列目「五ッ茶のみ」" }, read: "2026-11-28", measured: true },
   build: drawn.itsutsuChaNoMiBuild,
+});
+
+export const mitsuChaNoMi = defineCrest({
+  id: "mitsu-cha-no-mi",
+  name: { en: "Three tea fruits", ja: "三つ茶の実" },
+  reading: "みつちゃのみ",
+  romaji: "mitsu cha no mi",
+  frame: "none",
+  motifs: [{ motif: "tea-fruit", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッ茶のみ"],
+  construction: {
+    en: "Three tea fruits turn towards the centre, a third of a turn apart. Each hangs from a short bar of stalk under the rim and has three white arches, three short ticks at the stem and a round cap at its far end. Its two veined leaves lie along the rim and meet the next fruit's leaves at a point, so that the leaves and stalks together follow one circle.",
+    ja: "茶の実三つを、三分の一回りずつずらして中心へ向けます。実はそれぞれ、縁のすぐ内側にある短い横棒の形の茎から下がり、白い弧の筋を三本、茎の先に短い筋を三本、中心側の端に丸いふくらみを持ちます。筋のある葉二枚は縁に沿って伸び、隣の実の葉と一点で出会うので、葉と茎の外側が一つの円になります。",
+  },
+  measured: "Frame 12, in frame pixels about the middle of the printed circle (870.5, 1062.7), whose outer edge has a radius of 154.1. Each point is the mean of the three printed fruits and of their two sides, with the stalk turned straight up. The stalk's bar meets the rim 42 either side of the axis and is 23 deep; its stem is 23 wide and ends 106 from the centre. The fruit is 136 wide at 64 from the centre, its notch is 45 from the centre and its cap reaches to 10. The middle arch is 32 across at its widest and runs from 48 to 89 from the centre; the outer arches start 30 from the axis and reach 38.5 from it. The leaf's inner edge leaves the rim 60 degrees round from the stalk, passes (100, 74.2) and meets the fruit at (63, 87.5); its vein runs from (120, 82.5) to (50, 133). The three printed fruits differ: they are turned a few degrees from exact thirds, the top one's cap is flatter and the two lower ones' are rounder. The drawing repeats one mirrored fruit in exact thirds. The cell is printed in outline: it is filled here, its lines are left white, 2 units wide, and its one circle is the outer edge of the leaves and stalks. A tick in the top cap and two dots beside the top stem, each printed once only, are left out. The scale is 96 page units to 154.1 pixels.",
+  source: { ...SHINSEN_MONCHO, frame: 12, place: { en: "left page, third row, third column from the right: 三ッ茶のみ", ja: "左頁、三段目、右から三列目「三ッ茶のみ」" }, read: "2026-12-22", measured: true },
+  build: mitsuChaNoMiBuild,
 });

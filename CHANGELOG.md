@@ -9,6 +9,7 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **立烏帽子 (`tate-eboshi`).** The standing court cap with a cord and a loop on each side, from the 立ゑぼし cell (frame 42) of the 1892 crest book. 1892年の紋帳の42コマの「立ゑぼし」から、左右に紐と輪のある立烏帽子を描きました。
+- **三つ茶の実 (`mitsu-cha-no-mi`).** Three tea fruits turned towards the centre, their leaves and stalks following one circle, from the 三ッ茶のみ cell (frame 12) of the 1892 crest book. 1892年の紋帳の12コマの「三ッ茶のみ」から、実を中心へ向け、葉と茎の外側が一つの円になる三つ茶の実を描きました。
 
 ## [1.18.0] - 2026-12-21
 
