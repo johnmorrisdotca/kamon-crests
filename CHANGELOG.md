@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **御幣雲 (`gohei-gumo`).** A gohei wand with two folded paper streamers leans out of a curl of cloud, inside a round bank of clouds with scrolls and streaks. Drawn from frame 27 of the 1892 crest book. 渦や、すじのある円い雲の中に、二本の紙垂を付けた御幣が、巻いた雲から斜めに立ち上がります。 1892年の紋帳の27コマから描きました。
+
 - **八重雲 (`yae-gumo`).** Five scalloped cloud banks lap one over the next round the circle, with a scrolling rosette of smaller cloud on top of them in the middle. Drawn from frame 27 of the 1892 crest book. 波打つ縁の雲五つが、順にとなりへ重なりながら円く並びます。その真ん中の上に、渦を巻く小さな雲を重ねます。 1892年の紋帳の27コマから描きました。
 
 - **巴雲 (`tomoe-gumo`).** One broad cloud with a scalloped edge winds inward to a single curl, and narrow streaks follow the turn. Drawn from frame 27 of the 1892 crest book. 縁が波打つ大きな雲が、内側へ巻き込んで一つの渦になります。その巻きに沿って細いすじが流れます。 1892年の紋帳の27コマから描きました。
