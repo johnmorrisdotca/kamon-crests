@@ -29,7 +29,7 @@
   },
   "overrides": [
     {
-      "includes": ["demo/**/*.js"],
+      "includes": ["demo/**/*.ts"],
       "javascript": { "globals": ["familyHelp", "familyLanguage"] }
     }
   ]

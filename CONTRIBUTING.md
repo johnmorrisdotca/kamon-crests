@@ -97,6 +97,13 @@ pnpm contributors     # write the README's "People who helped" from scripts/cont
 node scripts/preview.ts out.png 8452 <ids...> --size 300 --cols 6 [--guides]   # draw crests from their definitions to look at (it opens no server; the port is only named)
 ```
 
+### Editing the demo
+
+Edit the browser modules in `demo/` and the page templates in `scripts/site.mjs`.
+`pnpm typecheck` checks the demo against the package's TypeScript source.
+`pnpm site` builds the package and emits the demo modules as JavaScript in `site/`.
+Edit the demo's English and Japanese words together in `scripts/demo-words.ts`.
+
 ### Adding a crest
 
 **New here? Start with [Draw a crest: a guide for contributors](docs/guides/draw-a-crest.md)**: how to take a crest from the [issues labelled draw a crest](https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22), find it in the public-domain 1892 book, build it, check it on a side-by-side sheet, and open the pull request, with prompts for your AI agent. Its rules on sources and on attribution are strict.

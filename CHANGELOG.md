@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- The demo is written in TypeScript and checked against the package's types. デモをTypeScriptで書き、パッケージの型に合っているか確認するようにしました。
+
 ## [1.20.0] - 2026-12-22
 
 ### Added
