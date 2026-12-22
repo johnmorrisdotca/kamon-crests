@@ -1,6 +1,7 @@
 // Crests of leaves and lobes, struck and ruled, each in its own frame: the centre at (0, 0), x to the right, y up, the layout
-// circle at 100. The quince was measured from pictures of the crests and checked against the crest book of 1892
-// (伊呂波分新撰紋帳: frame 28 for the quince); the maple is from its own cell in that book, named beside it.
+// circle at 100. The quince is measured from its cells in the crest book of 1892 (伊呂波分新撰紋帳, frame 28), with a
+// present-day picture read beside them for comparison only, as the crest's note says; the maple is from its own cell in
+// that book, named beside it.
 import type { Builder } from "../../construct/builder.ts";
 import { C0 } from "../../construct/geo.ts";
 import { DEG, carve, carveWhere, circleCircle, circleThrough, disc, lineCircle, mirrored, nearest, onPage, reversed, reversedRun, rotated, seg, shortArc, thickArc, thickSeg, toPath, touch, vdist } from "../../construct/compass.ts";
