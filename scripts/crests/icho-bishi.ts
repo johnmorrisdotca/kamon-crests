@@ -12,8 +12,8 @@ export const ichoBishi = defineCrest({
   families: [],
   aliases: ["いてふ菱"],
   construction: {
-    en: "The frame 5 cell gives the ruled lozenge (192 by 138 on the page), the curling seam and the fan veins. The second fan is an exact half-turn of the first. The veins and seam are two units wide, and the two small openings in each fan meet the seam.",
-    ja: "紋帳の5コマから菱形の幅192と高さ138、曲がる境目、扇形の葉脈を取りました。一枚目を半回転させて二枚目を置き、葉脈と境目を幅2にそろえました。各葉の小さな抜き二つは境目につなぎます。",
+    en: "The frame 5 cell gives the ruled lozenge (192 by 138 on the page), the scalloped edges of the two fans and the fan veins. The upper fan ends in a point that lies over the lower fan. Three small ringed curls sit on the scalloped edges, at the left, the middle and the right. The veins and edges are two units wide.",
+    ja: "紋帳の5コマから菱形の幅192と高さ138、二枚の扇形の葉の波形の縁、葉脈を取りました。上の葉は先がとがり、下の葉に重なります。波形の縁には小さな輪を左、中央、右に一つずつ、三つ置きます。葉脈と縁の線は幅2にそろえました。",
   },
   source: {
     ...SHINSEN_MONCHO,

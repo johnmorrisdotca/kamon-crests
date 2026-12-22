@@ -1,6 +1,6 @@
 import type { Builder } from "../../construct/builder.ts";
-import { bowedArc, carve, disc, pieceEnd, reversedRun, rotated, seg, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
-import type { Piece, Region } from "../../construct/compass.ts";
+import { bowedArc, carve, disc, pieceEnd, seg, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
+import type { Piece, Region, V } from "../../construct/compass.ts";
 import { C0 } from "../../construct/geo.ts";
 
 const motif = "ginkgo";
@@ -12,28 +12,46 @@ function band(piece: Piece): Region {
     : thickSeg(piece.a, piece.b, paper);
 }
 
-const leftSeam: Piece[] = [
-  seg([-96, 0], [-79, 0]),
-  bowedArc([-79, 0], [-62, -4], 1.8),
-  bowedArc([-62, -4], [-43, -7], 1.4),
-  bowedArc([-43, -7], [-24, -8], 1.5),
-  bowedArc([-24, -8], [0, 0], 2.6),
+const upperEdge: Piece[] = [
+  seg([-96, 0], [-78, 1]),
+  bowedArc([-78, 1], [-64, -2], -1),
+  bowedArc([-64, -2], [-43, -3], -1),
+  bowedArc([-43, -3], [-25, -5], -2),
+  bowedArc([-25, -5], [-7, -4.5], -1.8),
+  bowedArc([-7, -4.5], [10, -2], -1),
+  bowedArc([10, -2], [29, 3], -1.4),
+  bowedArc([29, 3], [14, 11], 0.6),
 ];
-const seam = [...leftSeam, ...reversedRun(leftSeam.map((part) => rotated(part, Math.PI)))];
-const upper = [...reversedRun(seam), seg([-96, 0], [0, 69]), seg([0, 69], [96, 0])];
+const lowerEdge: Piece[] = [
+  bowedArc([14, 11], [31, 9], 3),
+  bowedArc([31, 9], [48, 5], 4),
+  bowedArc([48, 5], [64, 2.5], 1.4),
+  bowedArc([64, 2.5], [82, 0], 1.6),
+  seg([82, 0], [96, 0]),
+];
+const seam = [...upperEdge, ...lowerEdge];
+const lozenge: Region = [seg([-96, 0], [0, -69]), seg([0, -69], [96, 0]), seg([96, 0], [0, 69]), seg([0, 69], [-96, 0])];
 const veins: Piece[] = [
   bowedArc([-31, 49], [-4, 44], -1.9),
-  bowedArc([-4, 44], [68, 0], 13),
+  bowedArc([-4, 44], [66, 3], 13),
   bowedArc([-24, 47], [-60, 12], 3),
   bowedArc([-17, 45], [-25, 12], 1.2),
   bowedArc([-11, 45], [-2, 12], -1.9),
-  bowedArc([-3, 44], [27, 5], -9),
+  bowedArc([-3, 40], [14, 11], -3.4),
+  bowedArc([-70, -3], [-3, -46], -7),
+  bowedArc([-3, -46], [11, -39], 1.6),
+  bowedArc([11, -39], [30.5, -47], 3),
+  bowedArc([3.5, -41], [-11, -11], -3.4),
+  bowedArc([12.4, -38], [9.6, -7], -0.8),
+  bowedArc([22, -40], [35.6, 1], -2.4),
+  bowedArc([29, -43], [77, -6.5], 2),
 ];
-const cuts = [...veins.map(band), disc([-57, -2], 4), disc([-6, 0.8], 3.7)];
-const top = carve([upper], [
-  ...seam.map(band),
-  ...seam.slice(0, -1).map((piece) => disc(pieceEnd(piece), paper / 2)),
-  ...cuts,
+const curls: V[] = [[-56.5, 2.6], [-4.5, 0.6], [64, -2.4]];
+const leaves = carve([lozenge], [
+  ...[...seam, ...veins].map(band),
+  ...seam.slice(0, -1).map((piece) => disc(pieceEnd(piece), 1.1)),
+  ...([[-4, 44], [-3, -46], [11, -39]] as V[]).map((joint) => disc(joint, 1.05)),
+  ...curls.map((centre) => disc(centre, 5.2)),
 ]);
 
 export function ichoBishiBuild(c: Builder): void {
@@ -41,6 +59,5 @@ export function ichoBishiBuild(c: Builder): void {
   c.guideCircle(C0, 96);
   c.guideCircle(C0, 69);
   c.guideSpokes(4);
-  c.fill(motif, toPath(top, { k: 1 }), "evenodd");
-  c.fill(motif, toPath(top.map((loop) => loop.map((piece) => rotated(piece, Math.PI))), { k: 1 }), "evenodd");
+  c.fill(motif, toPath([...leaves, ...curls.map((centre) => disc(centre, 3.2))], { k: 1 }), "evenodd");
 }
