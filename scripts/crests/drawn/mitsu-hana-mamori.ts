@@ -11,10 +11,8 @@ import { fillPart, layerParts } from "../library/layers.ts";
 const motif = "gion-amulet";
 const O: V = [0, 0];
 const DEG = Math.PI / 180;
-/** The white line round a piece that lies beside or over another, as the Gion amulet has it. */
+/** Every white line: round a piece that lies beside or over another, and inside the leaf, as the Gion amulet has it. */
 const GAP = 2.5;
-/** A white line drawn inside the leaf. */
-const VEIN = 1.6;
 const RING_OUT = 63;
 const RING_IN = 45;
 /** A scroll: a flat bar through the middle at half a right angle, so wide and so long either way. */
@@ -46,17 +44,19 @@ const goingOn = (before: Piece, to: V): Piece =>
   leaving(pieceEnd(before), before.t === "L" ? vunit(vsub(before.b, before.a)) : vmul([-Math.sin(before.a1), Math.cos(before.a1)], before.a1 > before.a0 ? 1 : -1), to);
 /** A curve of the print: its first piece, then an arc to each point after it, each leaving the piece before without a bend. */
 const line = (first: Piece, ...ends: V[]): Piece[] => ends.reduce((pieces, end) => [...pieces, goingOn(pieces[pieces.length - 1], end)], [first]);
-const vein = (pieces: Piece[]): Region[] => pieces.map((piece) => (piece.t === "L" ? thickSeg(piece.a, piece.b, VEIN) : thickArc(piece.c, piece.r, VEIN, piece.a0, piece.a1)));
+const vein = (pieces: Piece[]): Region[] => pieces.map((piece) => (piece.t === "L" ? thickSeg(piece.a, piece.b, GAP) : thickArc(piece.c, piece.r, GAP, piece.a0, piece.a1)));
 const on = (degrees: number, far = R): V => onCircle(O, far, degrees * DEG);
 /** The point so far along the scroll that rises to the right, and so far across it to the upper left. */
 const rising = (along: number, across = 0): V => [(along - across) / Math.SQRT2, (along + across) / Math.SQRT2];
 /** The same on the scroll that falls to the right, across it to the upper right. */
 const falling = (along: number, across = 0): V => [(along + across) / Math.SQRT2, (across - along) / Math.SQRT2];
 
-// The hooked band over the top: a pointed tail on the left, a notch, and the band round to the upper scroll's end.
+// The hooked band over the top: a pointed tail on the left with a short second point under it, and the band round to the
+// upper scroll's end.
 const hookOuter = line(arcTo({ c: O, r: R }, on(143), on(72), false), [43, 81], [48.5, 66], rising(66.5, 7.5));
 const hookInner = line(via(rising(58, 8.5), [37, 63], [5, 84]), [-45, 62]);
 const hook: Region = [...hookOuter, seg(rising(66.5, 7.5), rising(58, 8.5)), ...hookInner, seg([-45, 62], on(143))];
+const spur: Region = [seg([-45, 62], [-53, 57]), seg([-53, 57], [-36, 58]), seg([-36, 58], [-35, 66]), seg([-35, 66], [-45, 62])];
 
 // The thin crescent between the band and the ring.
 const crescent: Region = [via([-30, 57], [3, 71.5], [34, 54.5]), via([34, 54.5], [2, 61], [-30, 57])];
@@ -92,22 +92,24 @@ const leaf: Region = [
 const veins: Piece[][] = [
   line(via([-20, -70.5], [-5, -80], [3, -85]), [15, -90], [26, -93.5]),
   [via([3, -85], [-12, -90.5], [-31, -92.5])],
-  line(via([-27, -40.5], [0, -60], [30, -69]), [60, -68], [76.5, -60.5]),
+  line(via([-27, -40.5], [0, -60], [30, -69]), [60, -67], [76.5, -59.3]),
   [seg([31, -44], [8.5, -62.8])],
   [seg([41, -54.5], [28.5, -68.8])],
 ];
 const bites = [disc(foot(28, R - 2), 3.2), disc(foot(-28, R - 2), 3.2)];
+// The paper under the two lobes of the leaf at the foot, between their edges and the cell's border.
+const under: Region = [via([-31, -92.5], [-12, -90.5], [3, -85]), ...line(via([-20, -70.5], [-5, -80], [3, -85]), [15, -90], [26, -93.5]).slice(1), seg([26, -93.5], [26, -100]), seg([26, -100], [-31, -100]), seg([-31, -100], [-31, -92.5])];
 
 export const mitsuHanaMamoriBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
   c.group(() => layerParts(c, () => {
-    fillPart(c, motif, [hook], { k: 1 });
+    fillPart(c, motif, carve([hook, spur], []), { k: 1 });
     fillPart(c, motif, [crescent], { k: 1 });
     fillPart(c, motif, [ribbon], { k: 1 });
     fillPart(c, motif, carve([band, disc(HEAD.c, HEAD.r)], []), { k: 1 });
     fillPart(c, motif, [disc(O, RING_OUT), disc(O, RING_IN)], { k: 1 }, GAP);
-    fillPart(c, motif, carve([leaf], [...veins.flatMap(vein), ...bites]), { k: 1 }, GAP);
+    fillPart(c, motif, carve([leaf], [...veins.flatMap(vein), ...bites, under]), { k: 1 }, GAP);
     fillPart(c, motif, [thickSeg(falling(-BAR_END), falling(BAR_END), BAR)], { k: 1 }, GAP);
     fillPart(c, motif, [thickSeg(rising(-BAR_END), rising(BAR_END), BAR)], { k: 1 }, GAP);
   }));
