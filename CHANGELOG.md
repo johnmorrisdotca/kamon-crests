@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **巴雲 (`tomoe-gumo`).** One broad cloud with a scalloped edge winds inward to a single curl, and narrow streaks follow the turn. Drawn from frame 27 of the 1892 crest book. 縁が波打つ大きな雲が、内側へ巻き込んで一つの渦になります。その巻きに沿って細いすじが流れます。 1892年の紋帳の27コマから描きました。
+
 - **三つ重ね掛け雲 (`mitsu-kasane-kake-gumo`).** Three cloud banks overlap around a small open centre. Each has one curled end and two following streaks. Drawn from frame 27 of the 1892 crest book. 雲三つを、小さな白い中心のまわりに重ねます。それぞれに巻き一つと、それに沿うすじ二本を入れます。 1892年の紋帳の27コマから描きました。
 
 - **中立ち波 (`chutachi-nami`).** Four tiers of waves rise inside a thin ring, with the largest pair at the base and the curled tips opening outward. Drawn from frame 23 of the 1892 crest book. 細い輪の中に、外向きに巻く波を四段立てます。いちばん大きな左右の波を足元に置きます。 1892年の紋帳の23コマから描きました。

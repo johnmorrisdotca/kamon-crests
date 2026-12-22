@@ -379,4 +379,7 @@ modules.push(chutachiNami);
 import * as mitsuKasaneKakeGumo from "./mitsu-kasane-kake-gumo.ts";
 modules.push(mitsuKasaneKakeGumo);
 
+import * as tomoeGumo from "./tomoe-gumo.ts";
+modules.push(tomoeGumo);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
