@@ -72,9 +72,13 @@ const units: Region[][] = [
   arm,
 ];
 
-/** Strikes the layout, then inks the pieces of the sixth at the top and steps them round together, clockwise. */
+/**
+ * Strikes the layout, then inks the pieces of the sixth at the top and steps them round together, clockwise. Written to two
+ * decimals: at three, the star's top point stands exactly on the middle line of a row of a quarter-unit grid, where a count of
+ * crossings along the row pairs the pieces of the one shape wrongly and inks across a white line.
+ */
 export const koriYukiwaBuild = (c: Builder): void => {
-  c.precision(3);
+  c.precision(2);
   c.guideCircle(C0, R);
   for (const r of [...s.tips, s.notch]) c.guideCircle(C0, r);
   c.guideSpokes(6, 0, R);
