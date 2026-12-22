@@ -1089,6 +1089,11 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 
 七宝竜胆 (`shippo-rindo`) was measured from frame 13 of the 1892 crest book (right page, fourth row, second column from the right).
 糸輪に三つ割り竜胆 (`itowa-ni-mitsu-wari-rindo`) was measured from frame 13 of the 1892 crest book (right page, first row, second column from the right).
+竜胆 (`rindo`) was measured from [frame 13 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/13) (right page, third row, fourth column from the right, りんだう), read on 2026-12-22. 1892年の紋帳13コマ（右頁、三段目、右から四列目「りんだう」）を2026年12月22日に読み、寸法を測りました。
+三つ竜胆 (`mitsu-rindo`) was measured from [frame 13 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/13) (right page, second row, second column from the right, 三ッりんだう), read on 2026-12-22. 1892年の紋帳13コマ（右頁、二段目、右から二列目「三ッりんだう」）を2026年12月22日に読み、寸法を測りました。
+三つ笹竜胆 (`mitsu-sasa-rindo`) was measured from [frame 13 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/13) (right page, second row, third column from the right, 三ッさゝりんだう), read on 2026-12-22. 1892年の紋帳13コマ（右頁、二段目、右から三列目「三ッさゝりんだう」）を2026年12月22日に読み、寸法を測りました。
+利休竜胆 (`rikyu-rindo`) was measured from [frame 13 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/13) (right page, second row, first column from the right, 利休りんだう), read on 2026-12-22. 1892年の紋帳13コマ（右頁、二段目、右から一列目「利休りんだう」）を2026年12月22日に読み、寸法を測りました。
+松竹梅竜胆 (`shochikubai-rindo`) was measured from [frame 13 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/13) (right page, third row, third column from the right, 松竹梅りんだう), read on 2026-12-22. 1892年の紋帳13コマ（右頁、三段目、右から三列目「松竹梅りんだう」）を2026年12月22日に読み、寸法を測りました。
 
 五の字輪鼓 (`go-no-ji-ringo`) was measured from frame 13 of the 1892 crest book (left page, second row, fourth column from the right).
 

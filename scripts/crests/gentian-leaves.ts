@@ -1,5 +1,7 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { itowaNiYotsuRindoBuild, mitsubaRindoBuild, shippoRindoBuild } from "./drawn/gentian-leaves.ts";
+import { mitsuRindoBuild, mitsuSasaRindoBuild, rikyuRindoBuild } from "./drawn/gentian-sprays.ts";
+import { shochikubaiRindoBuild } from "./drawn/shochikubai-rindo.ts";
 import { defineCrest } from "./util.ts";
 
 export const mitsubaRindo = defineCrest({
@@ -54,4 +56,76 @@ export const shippoRindo = defineCrest({
   measured: "The outer circle is about 301 pixels across and the four border flowers reach a little beyond it. The centre flower spans about 151 pixels between its tips. The layout uses a circle 170 across and a centre flower 90 across. The book’s four curved divisions become compass arcs, with the border flowers placed on the axes.",
   source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "right page, fourth row, second column from the right: 七宝りんだう", ja: "右頁、四段目、右から二列目「七宝りんだう」" }, read: "2026-11-26", measured: true },
   build: shippoRindoBuild,
+});
+
+export const mitsuRindo = defineCrest({
+  id: "mitsu-rindo",
+  name: { en: "Three gentians", ja: "三つ竜胆" },
+  reading: "みつりんどう",
+  romaji: "mitsu rindō",
+  frame: "none",
+  motifs: [{ motif: "gentian", count: 3, arrangement: "radial" }, { motif: "bamboo-grass", count: 15, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッりんだう"],
+  construction: {
+    en: "Three sprays of bamboo grass and gentian stand with their flowers outward and their leaves towards the centre. In each, a broad middle leaf with a round top runs to the centre, a leaf on either side reaches the neighbouring spray's leaf, and an outer leaf on either side closes the outline. A five-pointed flower sits on a small calyx at the neck, and a smaller flower seen from the side shows over each outer leaf. A leaf in front is parted from the one behind by a hairline of paper.",
+    ja: "笹竜胆を三つ、花を外に、葉を中心に向けて置きます。まん中の葉は上を丸くして中心まで伸ばし、その両側の葉はとなりの笹竜胆の葉と先を合わせ、いちばん外の葉が全体の輪郭を作ります。葉の付け根の小さな萼の上に、先のとがった花びら五枚の花を置き、外の葉の上から、横から見た小さな花をのぞかせます。手前の葉と後ろの葉の間は、細い白い線で分けます。",
+  },
+  measured: "Read at the frame's full size, 1.56 pixels to a unit, the centre where the three middle leaves meet. In the upper spray the middle leaf runs from the neck 60 above the centre down to the centre and is 30 wide, its top round. The leaves beside it end 59 from the centre and the outer leaves 93 from the centre, both on the lines 60 degrees to either side of the spray's axis, where they meet the neighbouring spray's leaves; they are about 22 and 21 wide (the print's range from 14 to 25). The calyx is 16 wide and about 9.5 tall. The flower's heart is 79 above the centre, its upright tip 17 from the heart, its side tips 25 to either side and 4 above the heart, its lower tips 16.5 to either side and 14.5 below, the corners between them at 10.5 to either side and 8.5 above, 14.5 to either side and 4.5 below, and 9 below on the axis; a curved line 20 long marks its face. A side flower's middle tip stands 42.5 to the side and 84.5 above the centre, its side tips 14 to either side and 7 lower, the corners between them 6.3 to either side and 9.3 lower. The three sprays are made equal turns of the upper one and each spray is made symmetric. The book prints the crest in outline; the leaves and flowers are solid here, with the midribs and the lines between overlapping parts left as paper 1.15 wide.",
+  source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "right page, second row, second column from the right: 三ッりんだう", ja: "右頁、二段目、右から二列目「三ッりんだう」" }, read: "2026-12-22", measured: true },
+  build: mitsuRindoBuild,
+});
+
+export const mitsuSasaRindo = defineCrest({
+  id: "mitsu-sasa-rindo",
+  name: { en: "Three bamboo-grass gentians", ja: "三つ笹竜胆" },
+  reading: "みつささりんどう",
+  romaji: "mitsu sasa rindō",
+  frame: "none",
+  motifs: [{ motif: "gentian", count: 9, arrangement: "radial" }, { motif: "bamboo-grass", count: 15, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッさゝりんだう"],
+  construction: {
+    en: "Three sprays of bamboo grass and gentian stand inside a fine ring with their leaves towards the centre and their flowers outside the ring. In each spray a broad middle leaf with a round top runs from the ring to the centre, a leaf on either side reaches the neighbouring spray's leaf, and a narrow outer leaf on either side follows the inside of the ring to the neighbouring spray's. Over each spray a five-pointed flower with five veins stands on the ring, with a narrower flower on either side of it, nine in all. A leaf in front is parted from the one behind by a hairline of paper.",
+    ja: "細い輪の中に、笹竜胆を三つ、葉を中心に、花を輪の外に向けて置きます。まん中の葉は上を丸くして輪から中心まで伸ばし、その両側の葉はとなりの笹竜胆の葉と先を合わせ、いちばん外の細い葉は輪の内側に沿わせて、となりの葉と先を合わせます。輪の外には、葉の上に、筋を五本入れた先のとがった花びら五枚の花を置き、その両側に少し細い花を置いて、全部で九つにします。手前の葉と後ろの葉の間は、細い白い線で分けます。",
+  },
+  measured: "Read at the frame's full size, 1.714 pixels to a unit, the centre that of the ring. The ring's two printed circles are about 68 and 64.5 from the centre; it is drawn from 67 to 63.8, and the leaves keep a hairline inside it. The middle leaf runs from the ring to the centre and is 30 wide, its top round. The leaves beside it end 40 from the centre on the lines 60 degrees to either side of the spray's axis and are 22 wide. Each outer leaf runs from the neck to the same 60-degree line along the inside of the ring; its inner edge is struck at 116 and passes about 4.5 inside the chord, so the leaf is about 13 wide, and its midrib is struck at 148. The large flowers are the shared gentian flower with five veins, heart 80.5 from the centre, upright tip on the layout circle, about 46 across (the print's about 47). Their veins are white lines 1.6 wide, the leaves' midribs and partings 1.15. The small flowers stand 38.5 degrees to either side, the same flower drawn 0.78 as wide (the print's are about 40 across). The print's flowers have a longer upright tip and shorter lower tips than the shared flower, its lower sprays sit lower and larger than the upper one, and its leaves meet a little above the ring's centre; all three sprays are equal turns of the upper one, made symmetric about its axis.",
+  source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "right page, second row, third column from the right: 三ッさゝりんだう", ja: "右頁、二段目、右から三列目「三ッさゝりんだう」" }, read: "2026-12-22", measured: true },
+  build: mitsuSasaRindoBuild,
+});
+
+export const rikyuRindo = defineCrest({
+  id: "rikyu-rindo",
+  name: { en: "Rikyū gentian", ja: "利休竜胆" },
+  reading: "りきゅうりんどう",
+  romaji: "rikyū rindō",
+  frame: "none",
+  motifs: [{ motif: "gentian", count: 9, arrangement: "radial" }, { motif: "bamboo-grass", count: 15, arrangement: "radial" }],
+  families: [],
+  aliases: ["利休りんだう"],
+  construction: {
+    en: "Three sprays of bamboo grass and gentian stand with their leaves towards the centre, their outer leaves together making a circle, and their flowers outside it. In each spray a middle leaf with a round top runs from the circle to the centre, a leaf on either side reaches the neighbouring spray's leaf, and a narrow outer leaf on either side follows the circle to the neighbouring spray's. A five-pointed flower marked with a curved line sits on a small calyx at the neck, with a smaller flower on either side of it, nine in all. A leaf in front is parted from the one behind by a hairline of paper.",
+    ja: "笹竜胆を三つ、葉を中心に向けて置きます。いちばん外の葉をつなげて一つの円にし、花はその外に置きます。まん中の葉は上を丸くして円から中心まで伸ばし、その両側の葉はとなりの笹竜胆の葉と先を合わせ、いちばん外の細い葉は円に沿わせて、となりの葉と先を合わせます。葉の付け根の小さな萼の上に、白い弧を一本入れた先のとがった花びら五枚の花を置き、その両側に小さい花を置いて、全部で九つにします。手前の葉と後ろの葉の間は、細い白い線で分けます。",
+  },
+  measured: "Read at the frame's full size, 1.77 pixels to a unit, the centre that of the circle. The printed circle is about 63.5 from the centre and is the outer edge of the six outer leaves. The middle leaf runs from the circle to the centre and is 26 wide, its top round. The leaves beside it end 40 from the centre on the lines 60 degrees to either side of the spray's axis and are 19 wide. Each outer leaf runs from the neck to the same 60-degree line; its inner edge is struck at 257 and passes about 2 inside the chord, so the leaf is about 10.5 wide, and its midrib is struck at 130. The calyx is 26 wide and 8 tall. The large flowers are the shared gentian flower, heart 79 from the centre and upright tip on the layout circle (the print's tips are 17 above the heart, its side tips 24 to either side). The small flowers are the same flower with its tip 13 from its heart, hearts 76 from the centre and 37 degrees to either side of the axis; the print's lean a little towards the large flower and are drawn upright here. The print's lower sprays sit lower and larger than the upper one; all three are equal turns of the upper one, made symmetric about its axis.",
+  source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "right page, second row, first column from the right: 利休りんだう", ja: "右頁、二段目、右から一列目「利休りんだう」" }, read: "2026-12-22", measured: true },
+  build: rikyuRindoBuild,
+});
+
+export const shochikubaiRindo = defineCrest({
+  id: "shochikubai-rindo",
+  name: { en: "Pine, bamboo and plum gentian", ja: "松竹梅竜胆" },
+  reading: "しょうちくばいりんどう",
+  romaji: "shōchikubai rindō",
+  frame: "none",
+  motifs: [{ motif: "bamboo-grass", count: 5, arrangement: "upright" }, { motif: "plum", count: 1, arrangement: "upright" }, { motif: "pine", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["松竹梅りんだう"],
+  construction: {
+    en: "Five bamboo-grass leaves hang in a fan as in 笹竜胆, their tops ruled level at the neck, the middle one straight down. In place of the gentian flowers stand a plum blossom and two pines. The blossom, five round petals about a round heart, sits on a stalk that widens down to the neck and runs up to a point between the two lower petals. A pine stands on each outer leaf: a crown of three round lobes over a curved floor, with a white bough, two twigs and a fork in it, on a short trunk, with a spur at its inner end and three needles below. The leaves' sides are arcs of circles, except an outer leaf's under side, which is ruled, and each leaf has a white midrib; the leaf in front is parted from the one behind by a thin white line. The right half is set out and the left mirrors it.",
+    ja: "笹竜胆と同じように、笹の葉を五枚、扇のように下へ広げます。葉の上の端は付け根で水平にそろえ、まん中の葉はまっすぐ下に向けます。竜胆の花の代わりに、梅の花を一つと松を二つ置きます。梅は、丸い芯のまわりに丸い花びらを五枚並べ、下に向かって細くなる萼の上にのせます。萼の先は、下の花びら二枚の間でとがらせます。松は外側の葉の上に一つずつ置きます。丸い山を三つ並べた冠の下の縁を弧にし、冠の中に白い枝と小枝を入れ、短い幹の上にのせます。冠の内側の端から短い枝を出し、冠の下に松葉を三本そえます。葉の縁は円の弧ですが、外側の葉の下の縁だけは定規で引きます。葉にはどれも白い葉脈を入れ、手前の葉と後ろの葉の間は細い白い線で分けます。右側を先に作図し、左側はそれを左右対称に写します。",
+  },
+  measured: "Read at the frame's full size, 1.7 pixels to a unit, the axis on the middle leaf's midrib. The cell is drawn freely and its two halves differ: the left leaves and pine reach up to 11 units further from the axis than the right, and each number is the mean of the two. The leaves' tops meet a level line 15 above the centre. The middle leaf is 50.5 wide 25 below the centre and its tip is 82 below: each side is a circle of 77. A leaf beside it has a circle of 80 on its outer side and one of 200 on its inner, crossing at its tip 66.5 to the side and 64.5 below. An outer leaf has a circle of 46.1 above and a ruled line below, meeting at its tip 92 to the side and 22 below, and a midrib struck at 120. The plum's heart is 55 above the centre and 5.75 in radius, its five petals 8.3 in radius and 17.8 from the heart (the print's petals range from 7.5 to 10). Its stalk is 15 wide at the foot and 34 wide 29 above the centre, and its stem between the lower petals is 9.5 wide. A pine's crown is three circles of 10, 13 and 10.5, centred 41, 61 and 79 to the side and 35, 38.5 and 30 above the centre, over a floor struck at 73 from a point 55 to the side and 45 below; its bough is level, 32.5 above the centre. The print's left pine is 63 wide and its right 50, and the two differ in their twigs; two twigs and a fork are drawn in each. The trunk is 12 wide at the crown and 8 at the leaf. White lines are 2.4 wide.",
+  source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "right page, third row, third column from the right: 松竹梅りんだう", ja: "右頁、三段目、右から三列目「松竹梅りんだう」" }, read: "2026-12-22", measured: true },
+  build: shochikubaiRindoBuild,
 });

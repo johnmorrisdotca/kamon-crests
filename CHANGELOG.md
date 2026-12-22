@@ -13,6 +13,11 @@ All notable changes to this project are written here. The format follows
 - **三つ割り南天 (`mitsuwari-nanten`).** Three nodes on a circle, each with two leaves along the rim and one leaf to the centre, parting the circle in three, with a stem of seven berries in each part, from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、円の上の三つの節それぞれに、円に沿う葉二枚と中心へ向かう葉一枚を付けて円を三つに割り、それぞれの中に七つの実の枝を一本入れた紋を描きました。
 - **結び南天 (`musubi-nanten`).** Four leaves along a circle, tied at the top and the bottom, with a stem of seven berries hanging from the top node and one upright leaf between two stems of seven berries rising from the bottom node, from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、円に沿う葉四枚を上下の節で結び、上の節から七つの実の枝を一本下げ、下の節からまっすぐな葉一枚と七つの実の枝二本を立てた紋を描きました。
 - **南天菱 (`nanten-bishi`).** Four leaves along the sides of a lozenge, tied at the top and the bottom corner, with two bunches of seven berries facing each other on flared stalks, from frame 23 of the 1892 crest book. 1892年の紋帳の23コマから、菱形の辺に沿う葉四枚を上下の角の節で結び、先の広がった軸に付けた七つの実の房二つを向かい合わせた紋を描きました。
+- **竜胆 (`rindo`).** The gentian wheel of frame 13 of the 1892 crest book: eight narrow leaves from a round hub to a ring, eight petals inside the ring, and large and small pointed flowers around it. 1892年の紋帳の13コマから、丸い中心から輪へ細い葉を八枚伸ばし、輪の内側に花びらを八枚、輪の外に大小の花を並べた竜胆を描きました。
+- **三つ竜胆 (`mitsu-rindo`).** Three sprays of bamboo grass and gentian set with their flowers outward and their leaves meeting at the centre, from frame 13 of the 1892 crest book. 1892年の紋帳の13コマから、笹竜胆を三つ、花を外に、葉を中心に向けて置いた紋を描きました。
+- **三つ笹竜胆 (`mitsu-sasa-rindo`).** Three sprays of bamboo grass and gentian inside a fine ring, with nine veined flowers standing outside it, from frame 13 of the 1892 crest book. 1892年の紋帳の13コマから、細い輪の中に笹竜胆の葉を三組置き、輪の外に筋のある花を九つ並べた紋を描きました。
+- **利休竜胆 (`rikyu-rindo`).** Three sprays of bamboo grass and gentian whose outer leaves together make a circle, with nine flowers outside it, from frame 13 of the 1892 crest book. 1892年の紋帳の13コマから、笹竜胆を三つ、外の葉で一つの円を作るように置き、その外に花を九つ並べた紋を描きました。
+- **松竹梅竜胆 (`shochikubai-rindo`).** The leaf fan of 笹竜胆 with a plum blossom in place of its middle flower and a pine in place of each side flower, from frame 13 of the 1892 crest book. 1892年の紋帳の13コマから、笹竜胆の葉の上に、まん中の花の代わりに梅の花を、両側の花の代わりに松を置いた紋を描きました。
 
 ## [1.18.0] - 2026-12-21
 

@@ -249,6 +249,7 @@ const FAMILY_OF: Record<string, string> = {
   "maru-ni-kuyo": "kuyo",
   "kaku-kuyo": "kuyo",
   "sasa-rindo": "rindo",
+  "shochikubai-rindo": "rindo",
   "maru-ni-sasa-rindo": "rindo",
   "oda-mokko": "mokko",
   "mokko-ni-ume-bachi": "mokko",
