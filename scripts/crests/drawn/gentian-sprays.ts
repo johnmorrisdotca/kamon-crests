@@ -77,7 +77,6 @@ export function mitsuSasaRindoBuild(c: Builder): void {
   const rim = 67;
   const band = 3.2;
   const room = rim - band - PAPER;
-  const heart = 80.5;
 
   c.precision(2);
   c.guideCircle(C0, R);
@@ -91,8 +90,8 @@ export function mitsuSasaRindoBuild(c: Builder): void {
       blade(c, turn, [0, room], [0, 0], 30, true);
     }));
     c.group(() => {
-      gentianFlower.build(c, turned([0, heart], turn), turn, R - heart, { motif: GENTIAN, mark: "veins", paper: WEIGHT.hair });
-      for (const side of [-1, 1]) gentianFlower.build(c, at(heart, turn + side * 38.5), turn + side * 38.5, R - heart, { motif: GENTIAN, mark: "veins", width: .78, paper: WEIGHT.hair });
+      gentianFlower.build(c, turned([0, 77.5], turn), turn, R - 77.5, { motif: GENTIAN, mark: "veins", form: "tall", paper: WEIGHT.hair });
+      for (const side of [-1, 1]) gentianFlower.build(c, at(76.5, turn + side * 38.5), turn + side * 38.5, R - 76.5, { motif: GENTIAN, mark: "veins", form: "small", paper: WEIGHT.hair });
     });
   }
 }
