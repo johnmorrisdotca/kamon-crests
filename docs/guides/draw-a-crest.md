@@ -60,7 +60,7 @@ Your first crest should be a simple one. Geometric crests and new frames for mot
 
 - **A motif already drawn, in a ring or another frame.** For example 丸に一つ巴 (one tomoe in a circle) or 丸に三つ菱 (three lozenges in a circle). The motif's build already exists, so you place it in the package's ring. See how `maru-ni-kaji-no-ha` was done.
 - **Lozenges (菱)**: 三つ菱, 二階菱, 五階菱, 違い菱.
-- **Squares with the corners cut (隅切り角)**: <!-- count:corner-squares -->0 of 20 are drawn.<!-- /count -->
+- **Squares with the corners cut (隅切り角)**: <!-- count:corner-squares -->11 of 20 are drawn.<!-- /count -->
 - **Four eyes and three eyes (目結)**: 隅立て四つ目 (the Rokkaku house's crest), 三つ目.
 - **Tortoise shell (亀甲)**: 一重亀甲, then the hexagon with a motif inside.
 - **Diagonal crosses (筋違)** and **single bars (一文字)**.

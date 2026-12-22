@@ -476,7 +476,8 @@
       "status": "drawn",
       "crestIds": [
         "hanabishi",
-        "maru-ni-hanabishi"
+        "maru-ni-hanabishi",
+        "sumikiri-kaku-ni-hanabishi"
       ]
     },
     "8-L-1-2": {
@@ -525,7 +526,8 @@
     "8-L-3-1": {
       "status": "drawn",
       "crestIds": [
-        "ken-hanabishi"
+        "ken-hanabishi",
+        "sumikiri-kaku-ni-ken-hanabishi"
       ]
     },
     "8-L-3-2": {
@@ -675,7 +677,8 @@
     "9-L-2-4": {
       "status": "drawn",
       "crestIds": [
-        "mitsu-boshi"
+        "mitsu-boshi",
+        "sumikiri-kaku-ni-mitsu-boshi"
       ]
     },
     "9-L-3-1": {
@@ -934,7 +937,8 @@
       "status": "drawn",
       "crestIds": [
         "hidari-mitsu-tomoe",
-        "migi-mitsu-tomoe"
+        "migi-mitsu-tomoe",
+        "sumikiri-kaku-ni-hidari-mitsu-tomoe"
       ]
     },
     "11-R-3-3": {
@@ -1275,7 +1279,8 @@
       "status": "drawn",
       "crestIds": [
         "sasa-rindo",
-        "maru-ni-sasa-rindo"
+        "maru-ni-sasa-rindo",
+        "sumikiri-kaku-ni-sasa-rindo"
       ]
     },
     "13-R-3-2": {
@@ -1431,7 +1436,8 @@
     "14-R-2-3": {
       "status": "drawn",
       "crestIds": [
-        "omodaka"
+        "omodaka",
+        "sumikiri-kaku-ni-omodaka"
       ]
     },
     "14-R-2-4": {
@@ -1468,7 +1474,8 @@
       "status": "drawn",
       "crestIds": [
         "daki-omodaka",
-        "maru-ni-daki-omodaka"
+        "maru-ni-daki-omodaka",
+        "sumikiri-kaku-ni-daki-omodaka"
       ]
     },
     "14-R-4-3": {
@@ -1659,7 +1666,8 @@
     "15-L-1-4": {
       "status": "drawn",
       "crestIds": [
-        "ken-katabami"
+        "ken-katabami",
+        "sumikiri-kaku-ni-ken-katabami"
       ]
     },
     "15-L-2-1": {
@@ -1722,7 +1730,8 @@
     "15-L-4-3": {
       "status": "drawn",
       "crestIds": [
-        "katabami"
+        "katabami",
+        "sumikiri-kaku-ni-katabami"
       ]
     },
     "15-L-4-4": {
@@ -1904,7 +1913,8 @@
       "status": "drawn",
       "crestIds": [
         "daki-gashiwa",
-        "maru-ni-daki-gashiwa"
+        "maru-ni-daki-gashiwa",
+        "sumikiri-kaku-ni-daki-gashiwa"
       ]
     },
     "17-R-1-2": {
@@ -2547,7 +2557,8 @@
     "20-L-3-3": {
       "status": "drawn",
       "crestIds": [
-        "tachibana"
+        "tachibana",
+        "sumikiri-kaku-ni-tachibana"
       ]
     },
     "20-L-3-4": {
@@ -2628,7 +2639,8 @@
     "21-R-4-1": {
       "status": "drawn",
       "crestIds": [
-        "chigai-takanoha"
+        "chigai-takanoha",
+        "sumikiri-kaku-ni-chigai-takanoha"
       ]
     },
     "21-R-4-2": {
@@ -2803,7 +2815,8 @@
       "status": "drawn",
       "crestIds": [
         "tsuta",
-        "itowa-ni-tsuta"
+        "itowa-ni-tsuta",
+        "sumikiri-kaku-ni-tsuta"
       ]
     },
     "22-L-1-1": {
@@ -3080,7 +3093,8 @@
     "24-R-3-2": {
       "status": "drawn",
       "crestIds": [
-        "nadeshiko"
+        "nadeshiko",
+        "sumikiri-kaku-ni-nadeshiko"
       ]
     },
     "24-R-3-3": {
@@ -3937,7 +3951,8 @@
     "29-L-1-1": {
       "status": "drawn",
       "crestIds": [
-        "chigai-ya"
+        "chigai-ya",
+        "sumikiri-kaku-ni-chigai-ya"
       ]
     },
     "29-L-1-2": {
@@ -4406,7 +4421,8 @@
       "status": "drawn",
       "crestIds": [
         "agari-fuji",
-        "maru-ni-agari-fuji"
+        "maru-ni-agari-fuji",
+        "sumikiri-kaku-ni-agari-fuji"
       ]
     },
     "32-R-3-4": {
@@ -4422,7 +4438,8 @@
       "status": "drawn",
       "crestIds": [
         "sagari-fuji",
-        "maru-ni-sagari-fuji"
+        "maru-ni-sagari-fuji",
+        "sumikiri-kaku-ni-sagari-fuji"
       ]
     },
     "32-R-4-3": {
@@ -4713,7 +4730,8 @@
     "34-R-2-3": {
       "status": "drawn",
       "crestIds": [
-        "agehacho"
+        "agehacho",
+        "sumikiri-kaku-ni-agehacho"
       ]
     },
     "34-R-2-4": {
@@ -4878,7 +4896,8 @@
         "hinomaru-ogi",
         "gohonbone-ogi",
         "maru-ni-gohonbone-ogi",
-        "maru-ni-hinomaru-ogi"
+        "maru-ni-hinomaru-ogi",
+        "sumikiri-kaku-ni-hinomaru-ogi"
       ]
     },
     "35-R-4-1": {
@@ -5118,7 +5137,8 @@
     "36-L-3-3": {
       "status": "drawn",
       "crestIds": [
-        "tachi-aoi"
+        "tachi-aoi",
+        "sumikiri-kaku-ni-tachi-aoi"
       ]
     },
     "36-L-3-4": {
@@ -5461,7 +5481,8 @@
       "crestIds": [
         "gosan-no-kiri",
         "maru-ni-gosan-no-kiri",
-        "kage-gosan-no-kiri"
+        "kage-gosan-no-kiri",
+        "sumikiri-kaku-ni-gosan-no-kiri"
       ]
     },
     "38-L-4-1": {
@@ -6037,7 +6058,8 @@
       "status": "drawn",
       "crestIds": [
         "daki-myoga",
-        "maru-ni-daki-myoga"
+        "maru-ni-daki-myoga",
+        "sumikiri-kaku-ni-daki-myoga"
       ]
     },
     "42-R-4-4": {
@@ -6391,7 +6413,8 @@
     "44-L-2-1": {
       "status": "drawn",
       "crestIds": [
-        "mokko"
+        "mokko",
+        "sumikiri-kaku-ni-mokko"
       ]
     },
     "44-L-2-2": {
@@ -6559,7 +6582,8 @@
       "status": "drawn",
       "crestIds": [
         "suhama",
-        "maru-ni-suhama"
+        "maru-ni-suhama",
+        "sumikiri-kaku-ni-suhama"
       ]
     },
     "45-L-1-4": {

@@ -19,6 +19,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `maru-ni-tachi-aoi` | 11658 | leaves of many small cells between their veins: many arcs |
 | `itowa-ni-itsutsu-ura-aoi` | 6417 | leaves of many small cells between their veins: many arcs |
 | `ken-mitsu-aoi` | 12063 | leaves of many small cells between their veins: many arcs |
+| `sumikiri-kaku-ni-tachi-aoi` | 9772 | leaves of many small cells between their veins: many arcs |
 | `awa-no-maru` | 6715 | many fine details |
 | `chigai-ine` | 12293 | many fine details |
 | `muko-neji-ume` | 8182 | many fine details |
@@ -88,6 +89,8 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `futatsu-fuji` | 7911 | many fine details |
 | `musubi-fuji` | 13059 | many fine details |
 | `yatsu-fuji` | 18208 | many fine details |
+| `sumikiri-kaku-ni-agari-fuji` | 6412 | scalloped leaves with fine veins cut out: many curves |
+| `sumikiri-kaku-ni-sagari-fuji` | 6582 | scalloped leaves with fine veins cut out: many curves |
 | `naito-fuji` | 7839 | many fine details |
 | `okubo-fuji` | 8000 | many fine details |
 | `muko-botan` | 8037 | many fine details |
@@ -119,6 +122,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `fusen-cho-bishi` | 11198 | many fine details |
 | `joge-no-musubicho` | 13612 | many fine details |
 | `mitsu-hana-cho` | 8771 | many fine details |
+| `sumikiri-kaku-ni-agehacho` | 8890 | scalloped leaves with fine veins cut out: many curves |
 | `tsuru-no-maru` | 18228 | many fine details |
 | `tobi-zuru` | 14511 | many fine details |
 | `mitsu-tsuna-ikari` | 10023 | many fine details |
