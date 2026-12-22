@@ -1500,3 +1500,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 下り亀 (`kudari-kame`) was vectorised from [frame 19 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/19) (left page, third row, first column from the right, くだり亀), read on 2026-12-22. 1892年の紋帳19コマ（左頁、三段目、右から一列目「くだり亀」）を2026年12月22日に読み、図の線を描き起こしました。
 
 立ち波兎 (`tachi-nami-usagi`) was vectorised from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (left page, first row, first column from the right, 立ち浪うさぎ), read on 2026-12-22. 1892年の紋帳23コマ（左頁、一段目、右から一列目「立ち浪うさぎ」）を2026年12月22日に読み、図の線を描き起こしました。
+
+海老の丸 (`ebi-no-maru`) was vectorised from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, first row, second column from the right, 海老の丸), read on 2026-12-22. 1892年の紋帳43コマ（右頁、一段目、右から二列目「海老の丸」）を2026年12月22日に読み、図の線を描き起こしました。
