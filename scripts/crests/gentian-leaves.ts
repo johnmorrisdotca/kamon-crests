@@ -1,6 +1,7 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { itowaNiYotsuRindoBuild, mitsubaRindoBuild, shippoRindoBuild } from "./drawn/gentian-leaves.ts";
 import { mitsuRindoBuild, mitsuSasaRindoBuild, rikyuRindoBuild } from "./drawn/gentian-sprays.ts";
+import { shochikubaiRindoBuild } from "./drawn/shochikubai-rindo.ts";
 import { defineCrest } from "./util.ts";
 
 export const mitsubaRindo = defineCrest({
@@ -109,4 +110,22 @@ export const rikyuRindo = defineCrest({
   measured: "Read at the frame's full size, 1.77 pixels to a unit, the centre that of the circle. The printed circle is about 63.5 from the centre and is the outer edge of the six outer leaves. The middle leaf runs from the circle to the centre and is 26 wide, its top round. The leaves beside it end 40 from the centre on the lines 60 degrees to either side of the spray's axis and are 19 wide. Each outer leaf runs from the neck to the same 60-degree line; its inner edge is struck at 257 and passes about 2 inside the chord, so the leaf is about 10.5 wide, and its midrib is struck at 130. The calyx is 26 wide and 8 tall. The large flowers are the shared gentian flower, heart 79 from the centre and upright tip on the layout circle (the print's tips are 17 above the heart, its side tips 24 to either side). The small flowers are the same flower with its tip 13 from its heart, hearts 76 from the centre and 37 degrees to either side of the axis; the print's lean a little towards the large flower and are drawn upright here. The print's lower sprays sit lower and larger than the upper one; all three are equal turns of the upper one, made symmetric about its axis.",
   source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "right page, second row, first column from the right: 利休りんだう", ja: "右頁、二段目、右から一列目「利休りんだう」" }, read: "2026-12-22", measured: true },
   build: rikyuRindoBuild,
+});
+
+export const shochikubaiRindo = defineCrest({
+  id: "shochikubai-rindo",
+  name: { en: "Pine, bamboo and plum gentian", ja: "松竹梅竜胆" },
+  reading: "しょうちくばいりんどう",
+  romaji: "shōchikubai rindō",
+  frame: "none",
+  motifs: [{ motif: "bamboo-grass", count: 5, arrangement: "upright" }, { motif: "plum", count: 1, arrangement: "upright" }, { motif: "pine", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["松竹梅りんだう"],
+  construction: {
+    en: "Five bamboo-grass leaves hang in a fan as in 笹竜胆, their tops ruled level at the neck, the middle one straight down. In place of the gentian flowers stand a plum blossom and two pines. The blossom, five round petals about a round heart, sits on a stalk that widens down to the neck and runs up to a point between the two lower petals. A pine stands on each outer leaf: a crown of three round lobes over a curved floor, with a white bough, two twigs and a fork in it, on a short trunk, with a spur at its inner end and three needles below. The leaves' sides are arcs of circles, except an outer leaf's under side, which is ruled, and each leaf has a white midrib; the leaf in front is parted from the one behind by a thin white line. The right half is set out and the left mirrors it.",
+    ja: "笹竜胆と同じように、笹の葉を五枚、扇のように下へ広げます。葉の上の端は付け根で水平にそろえ、まん中の葉はまっすぐ下に向けます。竜胆の花の代わりに、梅の花を一つと松を二つ置きます。梅は、丸い芯のまわりに丸い花びらを五枚並べ、下に向かって細くなる萼の上にのせます。萼の先は、下の花びら二枚の間でとがらせます。松は外側の葉の上に一つずつ置きます。丸い山を三つ並べた冠の下の縁を弧にし、冠の中に白い枝と小枝を入れ、短い幹の上にのせます。冠の内側の端から短い枝を出し、冠の下に松葉を三本そえます。葉の縁は円の弧ですが、外側の葉の下の縁だけは定規で引きます。葉にはどれも白い葉脈を入れ、手前の葉と後ろの葉の間は細い白い線で分けます。右側を先に作図し、左側はそれを左右対称に写します。",
+  },
+  measured: "Read at the frame's full size, 1.7 pixels to a unit, the axis on the middle leaf's midrib. The cell is drawn freely and its two halves differ: the left leaves and pine reach up to 11 units further from the axis than the right, and each number is the mean of the two. The leaves' tops meet a level line 15 above the centre. The middle leaf is 50.5 wide 25 below the centre and its tip is 82 below: each side is a circle of 77. A leaf beside it has a circle of 80 on its outer side and one of 200 on its inner, crossing at its tip 66.5 to the side and 64.5 below. An outer leaf has a circle of 46.1 above and a ruled line below, meeting at its tip 92 to the side and 22 below, and a midrib struck at 120. The plum's heart is 55 above the centre and 5.75 in radius, its five petals 8.3 in radius and 17.8 from the heart (the print's petals range from 7.5 to 10). Its stalk is 15 wide at the foot and 34 wide 29 above the centre, and its stem between the lower petals is 9.5 wide. A pine's crown is three circles of 10, 13 and 10.5, centred 41, 61 and 79 to the side and 35, 38.5 and 30 above the centre, over a floor struck at 73 from a point 55 to the side and 45 below; its bough is level, 32.5 above the centre. The print's left pine is 63 wide and its right 50, and the two differ in their twigs; two twigs and a fork are drawn in each. The trunk is 12 wide at the crown and 8 at the leaf. White lines are 2.4 wide.",
+  source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "right page, third row, third column from the right: 松竹梅りんだう", ja: "右頁、三段目、右から三列目「松竹梅りんだう」" }, read: "2026-12-22", measured: true },
+  build: shochikubaiRindoBuild,
 });

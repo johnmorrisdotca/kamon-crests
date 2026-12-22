@@ -12,6 +12,7 @@ All notable changes to this project are written here. The format follows
 - **三つ竜胆 (`mitsu-rindo`).** Three sprays of bamboo grass and gentian set with their flowers outward and their leaves meeting at the centre, from frame 13 of the 1892 crest book. 1892年の紋帳の13コマから、笹竜胆を三つ、花を外に、葉を中心に向けて置いた紋を描きました。
 - **三つ笹竜胆 (`mitsu-sasa-rindo`).** Three sprays of bamboo grass and gentian inside a fine ring, with nine veined flowers standing outside it, from frame 13 of the 1892 crest book. 1892年の紋帳の13コマから、細い輪の中に笹竜胆の葉を三組置き、輪の外に筋のある花を九つ並べた紋を描きました。
 - **利休竜胆 (`rikyu-rindo`).** Three sprays of bamboo grass and gentian whose outer leaves together make a circle, with nine flowers outside it, from frame 13 of the 1892 crest book. 1892年の紋帳の13コマから、笹竜胆を三つ、外の葉で一つの円を作るように置き、その外に花を九つ並べた紋を描きました。
+- **松竹梅竜胆 (`shochikubai-rindo`).** The leaf fan of 笹竜胆 with a plum blossom in place of its middle flower and a pine in place of each side flower, from frame 13 of the 1892 crest book. 1892年の紋帳の13コマから、笹竜胆の葉の上に、まん中の花の代わりに梅の花を、両側の花の代わりに松を置いた紋を描きました。
 
 ## [1.18.0] - 2026-12-21
 
