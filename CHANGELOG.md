@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **丸に割り細柊 (`maru-ni-wari-hoso-hiiragi`).** Two narrow holly leaves with crossed stalks face each other round a pointed opening, inside a ring. Vectorised from frame 44 of the 1892 crest book. 輪の中で、軸を交わらせた細い柊の葉二枚が向かい合う紋です。1892年の紋帳の44コマから描き起こしました。
+
 ## [1.20.0] - 2026-12-22
 
 ### Added
