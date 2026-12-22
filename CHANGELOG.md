@@ -36,6 +36,8 @@ All notable changes to this project are written here. The format follows
 - **竹輪に三階松 (`takewa-ni-sangai-matsu`).** A pine with two crowns stands inside a ring of six bamboo lengths. Drawn from frame 31 of the 1892 crest book. 六本の竹をつないだ輪の中に、二段の松が立つ紋です。1892年の紋帳の31コマから描きました。
 - **切竹笹 (`kiri-take-zasa`).** A cut bamboo cane with two joints carries two sprays of five leaves and small bare twigs. Vectorised from frame 37 of the 1892 crest book. 節の二つある切り竹に、五枚葉の笹が二か所と、葉のない小枝が付いた紋です。1892年の紋帳の37コマから描き起こしました。
 - **丸に割り柊 (`maru-ni-wari-hiiragi`).** Two holly leaves with crossed stalks face each other round a pointed opening, inside a ring. Vectorised from frame 44 of the 1892 crest book. 輪の中で、軸を交わらせた柊の葉二枚が向かい合う紋です。1892年の紋帳の44コマから描き起こしました。
+- **親子鳩 (`oyako-bato`).** Facing doves beneath a chrysanthemum, from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、菊の下で向かい合う二羽の鳩を描きました。
+- **稲荷鳩 (`inari-bato`).** A standing dove in profile, from frame 8 of the 1892 crest book. 1892年の紋帳の8コマから、立った鳩の横姿を描きました。
 
 ### Changed
 
