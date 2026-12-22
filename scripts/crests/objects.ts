@@ -43,6 +43,8 @@ export const chigaiTakanoha = defineCrest({
     fam("Yagi", "八木", "やぎ"),
   ],
   familySources: [
+    { en: "Asano — Japanese Wikipedia, Asano clan, records crossed hawk feathers",
+      ja: "浅野 — 日本語版ウィキペディア「浅野氏」に違い鷹の羽の記載があります。", url: "https://ja.wikipedia.org/wiki/%E6%B5%85%E9%87%8E%E6%B0%8F" },
     { en: "Ota (Fujiwara, Hidesato line) · Ono (Taira, Yoshifumi line, Chichibu branch) · Kobayashi (Fujiwara branch) · Goto (Fujiwara, Toshihito line) · Noguchi (Fujiwara, Yoshikado line) — Numata, Japanese Heraldry, frame 453",
       ja: "太田（藤原氏秀郷流）、小野（平氏良文流秩父支流）、小林（藤原氏支流）、後藤（藤原氏利仁流）、野口（藤原氏良門流） — 沼田頼輔『日本紋章学』453コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/453" },
     { en: "Nishimura (Fujiwara branch) · Yamaguchi (Tatara clan) · Yamamoto (Fujiwara branch) — Numata, Japanese Heraldry, frame 454",
@@ -72,9 +74,14 @@ export const maruNiChigaiTakanoha = defineCrest({
   frame: "ring-medium",
   motifs: [{ motif: "hawk-feather", count: 2, arrangement: "crossed" }],
   families: [
+    fam("Asano", "浅野", "あさの"),
     fam("Kikuchi", "菊池", "きくち"),
   ],
   familySources: [
+    { en: "Asano — Harimaya shows crossed hawk feathers in a ring for the Asano clan",
+      ja: "浅野 — 播磨屋「浅野氏」に丸に違い鷹の羽が載っています。", url: "http://www2.harimaya.com/sengoku/html/asano_k.html" },
+    { en: "Asano — Japanese Wikipedia, Hawk-feather crests, records the ringed form for the Ako house",
+      ja: "浅野 — 日本語版ウィキペディア「鷹の羽」に赤穂浅野家の紋として丸に違い鷹の羽が載っています。", url: "https://ja.wikipedia.org/wiki/%E9%B7%B9%E3%81%AE%E7%BE%BD" },
     { en: "Kikuchi — Japanese Wikipedia, Kikuchi clan: crest 並び鷹の羽, and in Mutsu 丸に並び鷹の羽 and 丸に違い鷹の羽",
       ja: "菊池 — 日本語版ウィキペディア「菊池氏」。家紋は並び鷹の羽。陸奥では丸に並び鷹の羽・丸に違い鷹の羽", url: "https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%B1%A0%E6%B0%8F" },
   ],

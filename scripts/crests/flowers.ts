@@ -59,10 +59,15 @@ export const umeBachi = defineCrest({
   motifs: [{ motif: "plum", count: 5, arrangement: "radial" }],
   families: [
     fam("Sugawara (Tenjin shrines)", "菅原", "すがわら"), fam("Fukuda", "福田", "ふくだ"), fam("Yokoyama", "横山", "よこやま"),
+    fam("Tsutsui", "筒井", "つつい"),
     fam("Nishikawa", "西川", "にしかわ"),
     fam("Fukui", "福井", "ふくい"),
   ],
   familySources: [
+    { en: "Tsutsui — Harimaya lists the plum bowl for the Tsutsui clan",
+      ja: "筒井 — 播磨屋「筒井氏」に梅鉢が載っています。", url: "http://www2.harimaya.com/sengoku/html/tutui_k.html" },
+    { en: "Tsutsui — Japanese Wikipedia, Tsutsui clan, records the plum bowl",
+      ja: "筒井 — 日本語版ウィキペディア「筒井氏」に梅鉢が載っています。", url: "https://ja.wikipedia.org/wiki/%E7%AD%92%E4%BA%95%E6%B0%8F" },
     { en: "Sugawara (Sugawara-descended houses and the Tenmangū tradition) — Numata, Japanese Heraldry, plum chapter, cited by Kanazawa City Library",
       ja: "菅原（菅原氏の流れをくむ家と天満宮の信仰） — 金沢市図書館の調べ方案内が引く沼田頼輔『日本紋章学』梅の章", url: "https://crd.ndl.go.jp/reference/entry/index.php?id=1000361639&page=ref_view" },
     { en: "Fukuda (Genji, line not recorded) · Yokoyama (Sugawara clan) — Numata, Japanese Heraldry, frame 298",

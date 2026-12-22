@@ -359,6 +359,7 @@ export const futatsuHikiryo = defineCrest({
   motifs: [{ motif: "line", count: 2, arrangement: "rows" }],
   families: [
     fam("Ashikaga", "足利", "あしかが"), fam("Ichikawa", "市川", "いちかわ"),
+    fam("Hatakeyama", "畠山", "はたけやま"),
     fam("Hattori", "服部", "はっとり"),
     fam("Matsuoka", "松岡", "まつおか"),
     fam("Shinohara", "篠原", "しのはら"),
@@ -369,6 +370,10 @@ export const futatsuHikiryo = defineCrest({
     fam("Sekiguchi", "関口", "せきぐち"),
   ],
   familySources: [
+    { en: "Hatakeyama — Harimaya lists two bars for the Hatakeyama clan",
+      ja: "畠山 — 播磨屋「畠山氏」に二つ引両が載っています。", url: "http://www2.harimaya.com/sengoku/html/hatake.html" },
+    { en: "Hatakeyama — Japanese Wikipedia, Hatakeyama clan, records two bars",
+      ja: "畠山 — 日本語版ウィキペディア「畠山氏」に二つ引両が載っています。", url: "https://ja.wikipedia.org/wiki/%E7%95%A0%E5%B1%B1%E6%B0%8F" },
     { en: "Ichikawa (Uda Genji, Sasaki junior branch) — Numata, Japanese Heraldry, frame 671",
       ja: "市川（宇多源氏佐々木庶流） — 沼田頼輔『日本紋章学』671コマ", url: "https://dl.ndl.go.jp/pid/1879378/1/671" },
     { en: "Hattori (Fujiwara) — Japanese Heraldry (1926), frame 672",

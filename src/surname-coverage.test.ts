@@ -16,7 +16,7 @@ const linked = `
   関 渡部 岩田 中西 服部 樋口 福島 川上 永井 松岡 田口 山中 土屋 矢野
   秋山 石原 松浦 吉岡 小池 馬場 大久保 野田 小沢 川村 星野 黒田 堀
   尾崎 望月 永田 熊谷 内藤 松村 西山 大谷 平井 大島 岩本 片山 本間 早川 横田
-  岡崎 大石 鎌田 成田 宮田 小田 石橋 篠原 須藤 河野 大沢 小西 高山 栗原
+  岡崎 大石 鎌田 成田 宮田 小田 石橋 篠原 須藤 河野 大沢 小西 高山 栗原 浅野
   伊東 三宅 福井 大森 奥村 岡 内山 片岡 松永 桑原 関口 富田 古賀 八木
   中沢 上原 今村 小泉 川島
 `.trim().split(/\s+/);
@@ -24,7 +24,7 @@ const wanted = `
   安田 大橋 中尾 奥田
 `.trim().split(/\s+/);
 const noSource = `
-  菊地 森本 北川 田辺 浅野 南 吉村 松下 大西 古川 沢田 広瀬 荒木 荒井 松原 吉野 白石
+  菊地 森本 北川 田辺 南 吉村 松下 大西 古川 沢田 広瀬 荒木 荒井 松原 吉野 白石
 `.trim().split(/\s+/);
 const wantedRows = readFileSync("docs/coverage/surnames.md", "utf8").split("## No qualifying source yet")[0];
 const queued = [...wantedRows.matchAll(/^\| (\S+) \([^|]+\) \| [^|]+ \| [^|]+ \| \[[^|]+\]\(https:\/\/[^)]+\)/gm)]

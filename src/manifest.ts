@@ -5,8 +5,9 @@ import { CHAPTER_LIST, FAMILY_LIST, TAG_LIST } from "./data/families.data";
 import { currentId } from "./current";
 import { RENAMED } from "./data/renamed.data";
 import { RECORDS } from "./data/records.data";
+import { WARRIOR_HOUSE_LIST } from "./data/warrior-houses.data";
 import { mustBeString } from "./svg";
-import type { Chapter, CrestRecord, CrestTag, MotifFamily } from "./manifest.types";
+import type { Chapter, CrestRecord, CrestTag, MotifFamily, WarriorHouse } from "./manifest.types";
 
 /**
  * Every crest's record, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the
@@ -94,6 +95,76 @@ export const TAGS: readonly CrestTag[] = TAG_LIST;
  */
 export const MOTIF_FAMILIES: readonly MotifFamily[] = FAMILY_LIST;
 
+/**
+ * Warrior houses and their confirmed crest links. A crest record's `families` entry for one of these links carries the house's id as
+ * `house`: match on that id, never on the name, which other families share.
+ * Each link cites the sources for that house's use of the crest.
+ *
+ * @example
+ * ```ts
+ * import { WARRIOR_HOUSES, manifest } from "@johnmorrisdotca/kamon-crests/manifest";
+ *
+ * const asano = WARRIOR_HOUSES.find(({ id }) => id === "asano");
+ * console.log(asano?.crests.map(({ id }) => manifest(id)?.name.ja));
+ * ```
+ */
+export const WARRIOR_HOUSES: readonly WarriorHouse[] = WARRIOR_HOUSE_LIST;
+
+const HOUSE_BY_ID: ReadonlyMap<string, WarriorHouse> = new Map(WARRIOR_HOUSE_LIST.map((one) => [one.id, one]));
+
+/**
+ * One warrior house.
+ *
+ * @param id - A house's id, such as `asano` or `hojo-odawara`.
+ * @returns The house, or `null` when there is no such house.
+ * @throws TypeError when `id` is not a string.
+ *
+ * @example
+ * ```ts
+ * import { warriorHouse } from "@johnmorrisdotca/kamon-crests/manifest";
+ *
+ * console.log(warriorHouse("hojo-odawara")?.ja); // "後北条"
+ * console.log(warriorHouse("nope"));             // null
+ * ```
+ */
+export const warriorHouse = (id: string): WarriorHouse | null => HOUSE_BY_ID.get(mustBeString(id, "id").trim().toLowerCase()) ?? null;
+
+/**
+ * The crests a warrior house is linked to, in the order of the books.
+ *
+ * @param id - A house's id, such as `asano`.
+ * @returns The records of the crests, or an empty list when there is no such house.
+ * @throws TypeError when `id` is not a string.
+ *
+ * @example
+ * ```ts
+ * import { houseCrests } from "@johnmorrisdotca/kamon-crests/manifest";
+ *
+ * console.log(houseCrests("akechi").map((record) => record.id)); // ["kikyo"]
+ * ```
+ */
+export const houseCrests = (id: string): CrestRecord[] => {
+  const house = warriorHouse(id);
+
+  return house === null ? [] : RECORDS.filter((record) => record.families.some((family) => family.house === house.id));
+};
+
+/**
+ * The warrior houses linked to a crest.
+ *
+ * @param id - A crest's id, loosely written.
+ * @returns The houses, or an empty list when no house is linked or there is no such crest.
+ * @throws TypeError when `id` is not a string.
+ *
+ * @example
+ * ```ts
+ * import { crestHouses } from "@johnmorrisdotca/kamon-crests/manifest";
+ *
+ * console.log(crestHouses("kikyo").some((house) => house.id === "akechi")); // true
+ * ```
+ */
+export const crestHouses = (id: string): WarriorHouse[] => (manifest(id)?.families ?? []).flatMap(({ house }) => (house === undefined ? [] : [HOUSE_BY_ID.get(house) as WarriorHouse]));
+
 const FAMILY_BY_ID: ReadonlyMap<string, MotifFamily> = new Map(FAMILY_LIST.map((one) => [one.id, one]));
 
 /**
@@ -134,6 +205,6 @@ export const variantsOf = (id: string): CrestRecord[] => {
   return record === null ? [] : RECORDS.filter((other) => other.family === record.family);
 };
 
-export type { Chapter, CrestName, CrestOrigin, CrestRecord, CrestRevision, CrestStats, CrestTag, FamilyUse, MotifFamily, MotifUse, RevisionsFile, UsedBy, VariantKind } from "./manifest.types";
+export type { Chapter, CrestName, CrestOrigin, CrestRecord, CrestRevision, CrestStats, CrestTag, FamilyUse, MotifFamily, MotifUse, RevisionsFile, UsedBy, VariantKind, WarriorHouse } from "./manifest.types";
 export { LOCALE_LANGUAGES, type LocaleLanguage } from "./languages";
 export type { ChapterNames, CrestDescriptions, CrestNames, LocaleTables, MotifFamilyDescriptions, MotifFamilyNames, TagNames } from "./locale.types";

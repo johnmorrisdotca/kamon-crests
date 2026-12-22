@@ -2,7 +2,7 @@ import { SHINSEN_MONCHO } from "./books.ts";
 import { kokumochiChigaiTakanohaBuild } from "./drawn/takanoha.ts";
 import { fusenTakanohaBuild } from "./drawn/fusen-takanoha.ts";
 import { dakiIriTakanohaBuild, geishuTakanohaBuild } from "./drawn/takanoha-spots.ts";
-import { defineCrest } from "./util.ts";
+import { defineCrest, fam } from "./util.ts";
 
 const READ = "2026-11-27";
 
@@ -13,7 +13,11 @@ export const geishuTakanoha = defineCrest({
   romaji: "geishū taka no ha",
   frame: "ring-thin",
   motifs: [{ motif: "hawk-feather", count: 2, arrangement: "crossed" }],
-  families: [],
+  families: [fam("Asano", "浅野", "あさの")],
+  familySources: [
+    { en: "Asano of Hiroshima — Japanese Wikipedia, Asano clan, names the Geishu hawk feathers for the main house",
+      ja: "広島の浅野家 — 日本語版ウィキペディア「浅野氏」に本家の紋として芸州鷹の羽が載っています。", url: "https://ja.wikipedia.org/wiki/%E6%B5%85%E9%87%8E%E6%B0%8F" },
+  ],
   aliases: ["げいしう鷹", "藝州鷹の羽", "げいしゅうたかのはもん"],
   construction: {
     en: "The ring is about 322 pixels across and its band about 15 pixels thick, set to 9.2 units. The two feathers cross at a right angle, with 5.5- to 22-pixel arcs repeating in the panels between the ruled divisions.",
