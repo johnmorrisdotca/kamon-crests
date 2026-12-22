@@ -8,7 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
-- **枝花の瓢 (`eda-hana-no-hisago`).** A flowering gourd vine that curls into a circle, from frame 44 of the 1892 crest book. 1892年の紋帳の44コマから、枝が円をなす瓢の紋を描きました。
+- **枝丸の瓢 (`eda-maru-no-hisago`).** A gourd vine that curls into a circle, from frame 44 of the 1892 crest book. 1892年の紋帳の44コマから、枝が円をなす瓢の紋を描きました。
 - **三つ寄せ梨の花 (`mitsu-yose-nashi-no-hana`).** Three pear blossoms, each with two long and two short petals over four rounded lobes, from frame 24. 紋帳の24コマから、長短二枚ずつの花びらを丸い裂片四枚に重ねた梨の花を三つ描きました。
 
 ## [1.19.0] - 2026-12-22

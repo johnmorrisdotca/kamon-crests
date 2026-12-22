@@ -30,7 +30,7 @@ M118.5 160.7C116.7 162.8 114.8 166.4 113.8 169.8L113.5 171L113.8 171C114.2 171 1
 M105.2 166.5C105.5 168.3 106.4 170.4 107.5 172.1C108.1 173 108.4 173.3 108.6 173.3C109.2 173.3 110.7 172.7 111.7 172.2L112.6 171.7L112.3 171.4C111.9 171.2 107.3 167.7 106 166.7L105.1 166L105.2 166.5Z
 `;
 
-export function edaHanaNoHisagoBuild(c: Builder): void {
+export function edaMaruNoHisagoBuild(c: Builder): void {
   c.precision(1);
   c.guideCircle(C0, R);
   c.fill("bottle-gourd", parsePath(contour), "evenodd");
