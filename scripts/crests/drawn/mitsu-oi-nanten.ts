@@ -57,13 +57,11 @@ export function mitsuOiNantenBuild(c: Builder): void {
   c.guideCircle(C0, R);
   c.group(() => layerParts(c, () => {
     for (const turn of turns) {
-      fillPart(c, motif, rimLeaf, { k: 1, turn });
-      fillPart(c, motif, rimLeaf, { k: 1, turn, mirror: true });
-    }
-    for (const turn of turns) {
       const { centre, turn: lean, length } = axis(turned(leafRoot, turn), turned(leafTip, turn));
-      leafLens.build(c, centre, lean, length, { motif, width: .28, paper: PAPER, keyline: PAPER });
+      leafLens.build(c, centre, lean, length, { motif, width: .28, paper: PAPER });
     }
+    for (const turn of turns) fillPart(c, motif, rimLeaf, { k: 1, turn }, PAPER);
+    for (const turn of turns) fillPart(c, motif, rimLeaf, { k: 1, turn, mirror: true });
     for (const turn of turns) fillPart(c, motif, [node], { k: 1, turn }, PAPER);
   }));
   c.group(() => {

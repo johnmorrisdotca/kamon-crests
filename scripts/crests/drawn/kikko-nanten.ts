@@ -1,8 +1,8 @@
 // 亀甲南天, 1892 crest book, frame 23, left page, third row, fourth column.
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, onCircle, seg } from "../../construct/compass.ts";
+import { DEG, arcTo, carve, disc, onCircle, seg, thickArc, touch } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
-import { C0, R } from "../../construct/geo.ts";
+import { R } from "../../construct/geo.ts";
 import { berry } from "../library/berry.ts";
 import { fillPart, layerParts } from "../library/layers.ts";
 import { leafLens } from "../library/leaf-lens.ts";
@@ -37,11 +37,28 @@ const outerBerries: V[] = [[0, 37], [40, 0]];
 const innerBerries: V[] = [[0, 19.5], [21, 0]];
 const quarters: V[] = [[1, 1], [-1, 1], [-1, -1], [1, -1]];
 const leafTurn = 52;
+const ovalWide = 12;
+const ovalHigh = 9.8;
+const ovalEnd = 7;
+const ovalFlat = ((ovalWide - ovalEnd) ** 2 + ovalHigh ** 2 - ovalEnd ** 2) / (2 * (ovalHigh - ovalEnd));
+const [jx, jy] = touch({ c: [0, ovalHigh - ovalFlat], r: ovalFlat }, { c: [ovalWide - ovalEnd, 0], r: ovalEnd });
+const oval: Region = [
+  arcTo({ c: [0, ovalHigh - ovalFlat], r: ovalFlat }, [jx, jy], [-jx, jy], true),
+  arcTo({ c: [ovalEnd - ovalWide, 0], r: ovalEnd }, [-jx, jy], [-jx, -jy], true),
+  arcTo({ c: [0, ovalFlat - ovalHigh], r: ovalFlat }, [-jx, -jy], [jx, -jy], true),
+  arcTo({ c: [ovalWide - ovalEnd, 0], r: ovalEnd }, [jx, -jy], [jx, jy], true),
+];
+const shineCentre: V = [-.5, .4];
+const ovalBerry = carve([oval], [
+  thickArc(shineCentre, 5, PAPER, 90 * DEG, 174 * DEG),
+  disc(onCircle(shineCentre, 5, 90 * DEG), PAPER / 2),
+  disc(onCircle(shineCentre, 5, 174 * DEG), PAPER / 2),
+]);
 
 /** Six leaves between three clasps make the shell. Four leaves and seventeen berries make the rosette inside it. */
 export function kikkoNantenBuild(c: Builder): void {
   c.precision(3);
-  c.guideCircle(C0, R);
+  c.stepRound(R);
   c.group(() => layerParts(c, () => {
     for (const turn of [60, 180, 300]) {
       fillPart(c, motif, leaf, { k: 1, turn });
@@ -64,6 +81,6 @@ export function kikkoNantenBuild(c: Builder): void {
     for (const turn of [leafTurn, 180 - leafTurn, 180 + leafTurn, 360 - leafTurn]) {
       leafLens.build(c, onCircle([0, 0], 33, (90 - turn) * DEG), turn, 46, { motif, width: .24, paper: PAPER, keyline: PAPER });
     }
-    berry.build(c, [0, 0], 0, 11, { motif, paper: PAPER, keyline: PAPER });
+    fillPart(c, motif, ovalBerry, { k: 1 }, PAPER);
   }));
 }
