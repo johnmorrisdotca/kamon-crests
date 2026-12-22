@@ -9,6 +9,7 @@ import { kikkoNantenBuild } from "./drawn/kikko-nanten.ts";
 import { mitsuOiNantenBuild } from "./drawn/mitsu-oi-nanten.ts";
 import { mitsuwariNantenBuild } from "./drawn/mitsuwari-nanten.ts";
 import { musubiNantenBuild } from "./drawn/musubi-nanten.ts";
+import { nantenBishiBuild } from "./drawn/nanten-bishi.ts";
 
 export const mitsuNanten = defineCrest({
   id: "mitsu-nanten",
@@ -168,4 +169,23 @@ export const musubiNanten = defineCrest({
   source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, fourth row, third column from the right: むすび南天", ja: "左頁、四段目、右から三列目「むすび南天」" }, read: "2026-12-22", measured: true },
   placementBuild: { module: new URL("./drawn/musubi-nanten.ts", import.meta.url), export: "musubiNantenBuild" },
   build: musubiNantenBuild,
+});
+
+export const nantenBishi = defineCrest({
+  id: "nanten-bishi",
+  name: { en: "Nandina lozenge", ja: "南天菱" },
+  reading: "なんてんびし",
+  romaji: "nanten bishi",
+  frame: "none",
+  motifs: [{ motif: "nanten", count: 2, arrangement: "facing" }],
+  families: [],
+  aliases: ["南天びし"],
+  construction: {
+    en: "Four leaves lie along the sides of a lozenge, tied by a node at the top corner and a node at the bottom corner, and joined at the left and the right corner. From each node a flared stalk carries a bunch of seven berries towards the centre, so that the two bunches face each other.",
+    ja: "菱形の四つの辺に沿って葉を四枚置き、上の角と下の角の節で結び、左右の角でつなぎます。それぞれの節から、先の広がった軸に七つの実の房を一つ付けて中心へ向け、二つの房を向かい合わせます。",
+  },
+  measured: "Frame 23 gives a lozenge 96 units to its side corners and about 76 to its top and bottom corners, with nodes about 13.5 units in radius. The leaves are about 19 units deep at their middle, with a vein about 4 units inside the side, which the cell prints as a second line along the lozenge. The stalk is about 8 units wide at the node and 28 at the bunch. The berries are about 5.5 units in radius and the one nearest the centre 6.6. The cell's berries overlap, the side ones part hidden behind the middle ones; all seven are drawn whole, a white line apart, so that no berry's highlight is cut. The cell's lower bunch sits about 2 units lower than the upper one turned over, and its four leaves differ by a few units; both bunches and all four leaves are drawn the same.",
+  source: { ...SHINSEN_MONCHO, frame: 23, place: { en: "left page, third row, third column from the right: 南天びし", ja: "左頁、三段目、右から三列目「南天びし」" }, read: "2026-12-22", measured: true },
+  placementBuild: { module: new URL("./drawn/nanten-bishi.ts", import.meta.url), export: "nantenBishiBuild" },
+  build: nantenBishiBuild,
 });
