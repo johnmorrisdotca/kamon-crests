@@ -1,6 +1,7 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { hoshiKabutoBuild } from "./drawn/hoshi-kabuto.ts";
 import { taishoEboshiBuild } from "./drawn/taisho-eboshi.ts";
+import { tateEboshiBuild } from "./drawn/tate-eboshi.ts";
 import { defineCrest } from "./util.ts";
 
 export const taishoEboshi = defineCrest({
@@ -45,4 +46,26 @@ export const hoshiKabuto = defineCrest({
   measured: "Frame 19, in the native crop. The bowl rises to about crop y = 55 and its foot to y = 140. The two horn tips differ by 5 to 9 pixels and are made equal about x = 174 in the drawing, and the horn curls are reduced to 4-pixel gaps. The rivet columns lie on the seams where the print sets them inside the panels, the finial disc above the bowl is not in the print, and the apron meets at a small notch at the bottom centre. The print is an outline, and the helmet is filled with the lines left white. The bottoms of the three neck rows lie at y = 172, 204 and 239. The plate gaps have a chosen width of 4 pixels, and the rivet holes a radius of 4.1 pixels, based on the irregular printed cutouts. The curling marks on the horns are separate 4-pixel gaps. The apron reaches y = 270 and the drawing uses 0.532 page units to a pixel.",
   source: { ...SHINSEN_MONCHO, frame: 19, place: { en: "left page, third row, second column from the right: ほしかぶと", ja: "左頁、三段目、右から二列目「ほしかぶと」" }, read: "2026-12-09", measured: true },
   build: hoshiKabutoBuild,
+});
+
+export const tateEboshi = defineCrest({
+  id: "tate-eboshi",
+  name: { en: "Standing court cap", ja: "立烏帽子" },
+  reading: "たてえぼし",
+  romaji: "tate eboshi",
+  frame: "none",
+  motifs: [{ motif: "eboshi-cap", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["立ゑぼし", "立ち烏帽子", "tall court cap", "upright eboshi"],
+  note: {
+    en: "The two sides are mirror images. The print is an outline, and the cap is filled with its lines left white.",
+    ja: "左右は鏡写しです。輪郭だけの図を黒く塗り、図の線を白く残しました。",
+  },
+  construction: {
+    en: "The tall crown rises from a flared foot to a point, with a seam down its middle and a pointed fold on each shoulder. A band under a white line closes the foot. On each side a cord ends in a blade above a round loop, and runs on behind the loop to the cap.",
+    ja: "広がった裾から、先のとがった高い帽子を立てます。真ん中に縫い目を一本入れ、両肩に先のとがった折り目を置きます。裾は白い線の下の帯で閉じます。左右の紐は、丸い輪の上で先が広がり、輪の後ろを通って帽子につながります。",
+  },
+  measured: "Frame 42, in frame pixels about the seam at x = 367. Each half-width is the mean of the printed left and right sides, which differ by up to 9 pixels: the shoulder is 51.5 pixels from the seam at y = 632, the fold's outer and inner curves are 60 and 37 out at y = 677, and the foot is 87.5 out from y = 824 to 846. The apex is at y = 584 and the band's middle runs from y = 857 to 884. The loop of cord is read as a circle about (269.5, 776.5), 30.5 pixels to its outer edge and 20 to its inner, with straight tails that run in behind the cap. The cord is 11 pixels wide. The white lines are 2 units (3.1 pixels) where the printed lines are about 4.5 pixels. The scale is 0.64 page units per pixel.",
+  source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "left page, second row, fourth column from the right: 立ゑぼし", ja: "左頁、二段目、右から四列目「立ゑぼし」" }, read: "2026-12-22", measured: true },
+  build: tateEboshiBuild,
 });

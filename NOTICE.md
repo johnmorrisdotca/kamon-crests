@@ -74,6 +74,8 @@ share-alike source. No raster is embedded. The shapes of the crests are describe
 - 雨雲 (`ama-gumo`) was vectorised from [frame 27](https://dl.ndl.go.jp/pid/780550/1/27), right page, second row, the leftmost column (雨くも). Read 2026-12-21. / 2026年12月21日に27コマ右頁二段目の左はしを確認しました。
 - 蘭菊 (`ran-giku`) was vectorised from [frame 39](https://dl.ndl.go.jp/pid/780550/1/39), left page, fourth row, fourth column from the right (らんきく). Read 2026-12-22. / 2026年12月22日に39コマ左頁四段目右から四列目を確認しました。
 - 裏唐牡丹菱 (`ura-kara-botan-bishi`) was vectorised from [frame 9](https://dl.ndl.go.jp/pid/780550/1/9), left page, fourth row, first column from the right (うら唐牡丹びし); its right half is the left half mirrored. Read 2026-12-22. / 2026年12月22日に9コマ左頁四段目右から一列目を確認しました。右半分は左半分を写した形です。
+- 違い大根 (`chigai-daikon`) was vectorised from [frame 20](https://dl.ndl.go.jp/pid/780550/1/20), left page, second row, fourth column from the right (ちがひ大根). Read 2026-12-22. / 2026年12月22日に20コマ左頁二段目右から四列目を確認しました。
+- 石持ち宝珠 (`kokumochi-hoju`) was vectorised from [frame 21](https://dl.ndl.go.jp/pid/780550/1/21), left page, second row, second column from the right (石持ニほたま). Read 2026-12-22. / 2026年12月22日に21コマ左頁二段目右から二列目を確認しました。
 
 伊呂波分新撰紋帳 (*Iroha-wake shinsen monchō*), edited by 井上勝五郎 (Inoue Katsugorō), published by 薫志堂 (Kunshidō), Tokyo, 1892
 (明治25年). National Diet Library Digital Collections, [info:ndljp/pid/780550](https://dl.ndl.go.jp/pid/780550), call number 特59-56,
@@ -1044,6 +1046,10 @@ New crests are measured only from the 1892 crest book, cell by cell as listed he
 舟 (`fune`) was measured from [frame 32 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/32) (left page, third row, third column from the right, ふ□), read on 2026-12-09. 1892年の紋帳32コマ（左頁、三段目、右から三列目）を2026年12月9日に読み、寸法を測りました。
 
 花州浜 (`hana-suhama`) was measured from [frame 45 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/45) (left page, third row, third column from the right, 花すはま), read on 2026-12-09. 1892年の紋帳45コマ（左頁、三段目、右から三列目）を2026年12月9日に読み、寸法を測りました。
+
+立烏帽子 (`tate-eboshi`) was measured from [frame 42 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/42) (left page, second row, fourth column from the right, 立ゑぼし), read on 2026-12-22. 1892年の紋帳42コマ（左頁、二段目、右から四列目）を2026年12月22日に読み、寸法を測りました。
+
+三つ茶の実 (`mitsu-cha-no-mi`) was measured from [frame 12 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/12) (left page, third row, third column from the right, 三ッ茶のみ), read on 2026-12-22. 1892年の紋帳12コマ（左頁、三段目、右から三列目）を2026年12月22日に読み、寸法を測りました。
 
 ## Names, readings and houses
 

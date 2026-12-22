@@ -62,6 +62,10 @@ All notable changes to this project are written here. The format follows
 - **細輪に花立ち葵 (`hosowa-ni-hana-tachi-aoi`).** A standing hollyhock in flower inside a ring: a star flower on an upright stem, a bud above it and a leaf on a curved branch each side, from frame 36 of the 1892 crest book. 1892年の紋帳の36コマから、輪の中に、まっすぐな茎の先に星形の花とつぼみをつけ、左右の曲がった枝に葉を一枚ずつつけた立ち葵を描きました。
 - **五つ剣葵 (`itsutsu-ken-aoi`).** Five hollyhock leaves around a round centre with a sword between each pair, from frame 36 of the 1892 crest book. 1892年の紋帳の36コマから、丸い中心のまわりに葵の葉を五枚置き、葉の間に剣を一本ずつ伸ばした紋を描きました。
 - **立ち葵菱 (`tachi-aoi-bishi`).** A standing hollyhock drawn to fill a lozenge: three leaves, and a foot that comes to a point at the bottom, from frame 36 of the 1892 crest book. 1892年の紋帳の36コマから、三枚の葉と、下で一点にとがる根元で菱形におさめた立ち葵を描きました。
+- **立烏帽子 (`tate-eboshi`).** The standing court cap with a cord and a loop on each side, from the 立ゑぼし cell (frame 42) of the 1892 crest book. 1892年の紋帳の42コマの「立ゑぼし」から、左右に紐と輪のある立烏帽子を描きました。
+- **三つ茶の実 (`mitsu-cha-no-mi`).** Three tea fruits turned towards the centre, their leaves and stalks following one circle, from the 三ッ茶のみ cell (frame 12) of the 1892 crest book. 1892年の紋帳の12コマの「三ッ茶のみ」から、実を中心へ向け、葉と茎の外側が一つの円になる三つ茶の実を描きました。
+- **違い大根 (`chigai-daikon`).** Two daikon with soft, wavy leaves, their roots crossed at the foot, from the ちがひ大根 cell (frame 20) of the 1892 crest book. 1892年の紋帳の20コマの「ちがひ大根」から、やわらかく波うつ葉の大根二本を、根を下で交差させて描きました。
+- **石持ち宝珠 (`kokumochi-hoju`).** A sacred jewel with its band of flames, white on a black disc, from the 石持ニほたま cell (frame 21) of the 1892 crest book. 1892年の紋帳の21コマの「石持ニほたま」から、黒い円に白く抜いた宝珠と炎を描きました。
 
 ## [1.18.0] - 2026-12-21
 
