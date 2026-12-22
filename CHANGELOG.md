@@ -19,7 +19,6 @@ All notable changes to this project are written here. The format follows
 - **光琳蝶 (`korin-cho`).** A butterfly from the side with its wings raised, in the Kōrin manner. 羽を立てた蝶を横から見た、光琳風の紋です。
 - **三つ小蝶 (`mitsu-kocho`).** Three small butterflies in a ring, heads inward, their wing tips close but not touching. 頭を中へ向けた小さな蝶を三羽、輪の形に並べた紋です。羽の先は、近づいてもふれません。
 - **左右の対い蝶 (`sayu-no-mukai-cho`).** Two butterflies from above, facing each other from the left and the right, their wings making a circle. 上から見た二羽の蝶が左右で向かい合い、羽で円を作る紋です。
-- **遠部蝶 (`onbe-cho`).** Two butterflies head to head, their wings making a diamond and their feelers crossing at both sides. 二羽の蝶が上下で頭を向かい合わせ、羽で菱の形を作る紋です。触角は左右で交わります。
 - **源氏蝶 (`genji-cho`).** A butterfly from above, head down and tail fanned out, with a heart and four spots in each forewing. 頭を下に、尾を上に広げた蝶の紋です。前の羽に、ハートの形が一つと点が四つずつあります。
 - **三つ寄せ蝶 (`mitsu-yose-cho`).** Three swallowtails from the side, gathered with their heads at the middle. 横から見た三羽の揚羽蝶が、頭を真ん中に寄せた紋です。
 

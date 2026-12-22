@@ -1556,8 +1556,6 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 
 左右の対い蝶 (`sayu-no-mukai-cho`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (left page, first row, third column from the right, むかひてふ), read on 2026-12-22. 1892年の紋帳34コマ（左頁、一段目、右から三列目「むかひてふ」）を2026年12月22日に読み、寸法を測りました。
 
-遠部蝶 (`onbe-cho`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (right page, fourth row, first column from the right, 遠部てふ), read on 2026-12-22. 1892年の紋帳34コマ（右頁、四段目、右から一列目「遠部てふ」）を2026年12月22日に読み、寸法を測りました。
-
 源氏蝶 (`genji-cho`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (right page, fourth row, third column from the right, 源氏てふ), read on 2026-12-22. 1892年の紋帳34コマ（右頁、四段目、右から三列目「源氏てふ」）を2026年12月22日に読み、寸法を測りました。
 
 三つ寄せ蝶 (`mitsu-yose-cho`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (left page, first row, second column from the right, 三ッよせてふ), read on 2026-12-22. 1892年の紋帳34コマ（左頁、一段目、右から二列目「三ッよせてふ」）を2026年12月22日に読み、寸法を測りました。
