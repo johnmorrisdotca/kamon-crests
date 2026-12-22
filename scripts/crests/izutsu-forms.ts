@@ -2,6 +2,7 @@ import { RING_GAP } from "../construct/builder.ts";
 import { R } from "../construct/geo.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { hanagataIzutsuBuild, izutsuBuild } from "./drawn/families.ts";
+import { irekoKanIzutsuBuild } from "./drawn/ireko-kan-izutsu.ts";
 import { defineCrest } from "./util.ts";
 
 const READ = "2026-11-27";
@@ -89,4 +90,26 @@ export const sumitateHosoIzutsu = defineCrest({
   build(c) {
     izutsuBuild(c, PART, R, { turn: 45, inner: 42, outer: 69 });
   },
+});
+
+export const irekoKanIzutsu = defineCrest({
+  id: "ireko-kan-izutsu",
+  name: { en: "Well curb in nested curled bands", ja: "入れ子環井筒" },
+  reading: "いれこかんいづつ",
+  romaji: "ireko kan izutsu",
+  frame: "none",
+  motifs: [{ motif: PART, count: 1, arrangement: "single" }, { motif: "curled-band", count: 10, arrangement: "radial" }],
+  families: [],
+  aliases: ["入子くワん井づつ"],
+  construction: {
+    en: "Strike the layout circle and set five thin curled bands end to end round it, each a fifth of the circle with a round end inside the rim at each joint; one joint is at the foot. Across each joint bow a wider curled band toward the middle, its arc struck from a centre outside the circle and its round ends just inside the rim. Rule the upright well frame in the middle: four rails round a square opening, their ends standing out.",
+    ja: "割り付けの円を打ち、その円にそって細い環を五つ、端と端を向かい合わせて並べます。一つの環は円の五分の一で、両端は円の内側で丸くなり、つなぎ目の一つは真下に置きます。それぞれのつなぎ目の内側には、太めの環を中心に向けて反らせます。この環の弧は円の外に中心をとり、両端は縁のすぐ内側で丸くなります。中央には、四本の桟で四角い空きを囲み、桟の端を突き出した井筒をまっすぐに置きます。",
+  },
+  measured: "The cell is an outline drawing with a rim about 296 pixels across, 1.54 pixels to a unit. The rim's two printed lines stand 4 apart, so its bands are 4 wide. Each nested band is 7 wide, on an arc of radius 74 struck from 131 out, so it comes to 57 from the middle. The well frame's opening is 33.5 square, its rails 14.9 wide and 88.8 long: the cell's 36, 16 and 95.5 taken at 0.93.",
+  note: {
+    en: "The bands and the frame are ink where the print draws their outlines. The print's five joints stand unevenly (76, 72.5 and 63 degrees apart) and its two upper nested bands are shallower than the others, to clear the frame's corners; here the bands stand at equal fifths and are all alike, so the frame is drawn at 0.93 of its printed size to clear them. The rim is parted at every joint, where the print parts it plainly only at the foot. The curled ends are round ends, as the other curled bands have them.",
+    ja: "環と井筒は、図では輪郭だけですが、墨で塗りました。図では五つのつなぎ目の間が76度、72.5度、63度とそろっておらず、上の二つの内側の環は井筒の角をよけて浅くなっています。ここでは環を五等分に置いて同じ形にしたので、ぶつからないように井筒を図の0.93の大きさにしました。図では縁がはっきり切れているのは真下だけですが、ここではどのつなぎ目でも切りました。巻いた端は、ほかの環の紋と同じく丸い端にしました。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 27, place: { en: "left page, third row, third column from the right: 入子くワん井づつ", ja: "左頁、三段目、右から三列目「入子くワん井づつ」" }, read: "2026-12-22", measured: true },
+  build: irekoKanIzutsuBuild,
 });
