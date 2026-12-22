@@ -1,4 +1,5 @@
 import { edgesOf, pointAt } from "../../src/path-geometry.ts";
+import { placeKey } from "../../src/render.ts";
 import type { Shape, Step } from "../../src/render.ts";
 
 type Point = [number, number];
@@ -130,7 +131,20 @@ export function lateWhiteLines(shapes: readonly Shape[], steps: readonly Step[])
   return wait;
 }
 
-/** Keep the ruling order and the relative order of fills. A turn that also fills can wait as a whole. */
+/** A turn that waits, a place at a time: its outlines, which stay where they were, and its fills, which wait. */
+function split(shapes: readonly Shape[], turn: Step & { op: "turn" }): { outlines: Step[]; draws: Step[] } {
+  const clockwise = ([i]: number[]): number => (((shapes[i].turn ?? 0) % 360) + 360) % 360;
+  const places = [...new Set(turn.shapes.map((i) => placeKey(shapes[i])))]
+    .map((key) => turn.shapes.filter((i) => placeKey(shapes[i]) === key))
+    .sort((a, b) => clockwise(a) - clockwise(b));
+
+  return {
+    outlines: places.map((place) => ({ op: "turn", shapes: place, outlineOnly: true })),
+    draws: places.map((place) => ({ op: "draw", part: shapes[place[0]].part, shapes: place })),
+  };
+}
+
+/** Keep the ruling order, the clockwise order of places and the relative order of fills. Only a fill waits, never an outline. */
 export function orderFills(shapes: readonly Shape[], steps: Step[]): Step[] {
   const wait = lateWhiteLines(shapes, steps);
   if (wait.size === 0) return steps;
@@ -139,7 +153,11 @@ export function orderFills(shapes: readonly Shape[], steps: Step[]): Step[] {
   let after = -1;
   steps.forEach((step, i) => {
     if (fills(step) && (after > i || wait.has(i))) {
-      pending.push(step);
+      if (step.op === "turn") {
+        const { outlines, draws } = split(shapes, step);
+        result.push(...outlines);
+        pending.push(...draws);
+      } else pending.push(step);
       after = Math.max(after, wait.get(i) ?? i);
     } else result.push(step);
     if (i === after) result.push(...pending.splice(0));

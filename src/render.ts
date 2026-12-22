@@ -124,6 +124,17 @@ export interface Construction {
   redrawing?: true;
 }
 
+/**
+ * One of a part's motif, by its shapes' numbers: the shapes drawn where they stand, and their flips, up to the run of turned shapes
+ * that first takes the motif to another place. All of them when it goes to none.
+ */
+export const firstRepeat = (shapes: readonly Shape[], part: string): number[] => {
+  const other = shapes.findIndex((shape) => shape.part === part && shape.turn !== undefined && shape.turn !== 0);
+  const next = other < 0 ? -1 : shapes.findIndex((shape, i) => i > other && shape.turn === undefined);
+
+  return shapes.flatMap((shape, i) => (shape.part === part && (shape.turn === undefined || shape.turn === 0) && (next < 0 || i < next) ? [i] : []));
+};
+
 /** The page every crest is drawn on: 200 by 200, the crest's centre at 100, 100. */
 export const VIEW_BOX = "0 0 200 200";
 
@@ -227,6 +238,7 @@ const whitePath = (d: string, width: number, extra = ""): string =>
  * The steps a construction is played in, by the six phases (see `Step`): the circles of the underdrawing, each run of one part and
  * one compass width after a step that marks its centres; the lines ruled; each group of shapes traced; the outlines thickened;
  * each group filled, and after a unit the shapes that are it turned, built at their places as one step; then the guides rubbed out.
+ * A crest's own steps can differ in one way: a fill waits there until every white line that crosses it is ruled.
  *
  * @param guides - The layout guides, in the order they are struck.
  * @param shapes - The shapes, in the order they are drawn; shapes of one group and one part are drawn together.
@@ -683,7 +695,7 @@ const PLACES = 4.5;
 const PACE: Record<string, [number, number]> = { centres: [0.3, 0.3], mark: [0.6, 0.6], trace: [0.9, 0.42], thicken: [0.5, 0.5], draw: [0.4, 0.25] };
 
 /** Which place a turned shape is at: shapes of one part, one turn and one flip are one place. */
-const placeKey = (shape: Shape): string => `${shape.part} ${shape.turn} ${shape.flip === true}`;
+export const placeKey = (shape: Shape): string => `${shape.part} ${shape.turn} ${shape.flip === true}`;
 
 /** What the pace of a construction is read from: its steps, and (for the pen's ink) its shapes and whether the ink is drawn. */
 type Timing = Pick<Construction, "steps"> & Partial<Pick<Construction, "shapes" | "inkDraw" | "rubOutSeconds">>;
@@ -988,7 +1000,10 @@ export const fullBuilt = (construction: Construction): Construction => {
     }
   }
   const counted = new Map<string, number>();
+  let outlined: number[] = [];
   construction.steps.forEach((step, i) => {
+    // A place is thickened once its last white line is ruled; an earlier place's fill can come between two of them.
+    const thickens = construction.steps.slice(i + 1).find((one) => one.op !== "draw")?.op !== "white";
     if (step.op !== "turn") {
       const index = step.op === "white" ? step.shape : step.op === "draw" ? step.shapes[0] : undefined;
       const shape = index === undefined ? undefined : construction.shapes[index];
@@ -996,8 +1011,8 @@ export const fullBuilt = (construction: Construction): Construction => {
       if (place === undefined) steps.push(step);
       else {
         const at: { place: [number, number] } = { place: [place, total.get(shape!.part)!] };
-        if (step.op === "draw") steps.push({ op: "thicken", shapes: step.shapes, ...at });
         steps.push({ ...step, ...at });
+        if (step.op === "white" && thickens) steps.push({ op: "thicken", shapes: outlined, ...at });
       }
     }
     for (const place of turns[i]) {
@@ -1026,8 +1041,11 @@ export const fullBuilt = (construction: Construction): Construction => {
         if (before !== undefined && construction.shapes[before].group === construction.shapes[index].group && construction.shapes[before].part === part) runs[runs.length - 1].push(index);
         else runs.push([index]);
       }
-      if (step.op === "turn" && step.outlineOnly === true) steps.push({ op: "trace", shapes: place.shapes, ...at });
-      else {
+      if (step.op === "turn" && step.outlineOnly === true) {
+        outlined = place.shapes;
+        steps.push({ op: "trace", shapes: outlined, ...at });
+        if (thickens) steps.push({ op: "thicken", shapes: outlined, ...at });
+      } else {
         for (const run of runs) steps.push({ op: "trace", shapes: run, ...at });
         steps.push({ op: "thicken", shapes: place.shapes, ...at });
         for (const run of runs) steps.push({ op: "draw", part, shapes: run, ...at });

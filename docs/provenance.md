@@ -3654,7 +3654,7 @@ Measured: The horizontal span is wider than the vertical. Broad leaves meet near
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 37, left page, third row, fourth column from the right: さゝひし (左頁、三段目、右から四列目「さゝひし」); public domain (保護期間満了); read 2026-11-26.
 
-19 guides, 7 shapes, 37 steps.
+19 guides, 7 shapes, 38 steps.
 
 ## Stylized nine bamboo-grass leaves in a ring · 丸に九枚笹崩し (`maru-ni-kumai-zasa-kuzushi`)
 
@@ -4595,7 +4595,7 @@ Measured: The book's shorter heads leave room for the rounded petals. The three 
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 12, right page, fourth row, second column from the right: 右三ッ丁子ともへ (右頁、四段目、右から二列目「右三ッ丁子ともへ」); public domain (保護期間満了); read 2026-11-27.
 
-22 guides, 6 shapes, 53 steps.
+22 guides, 6 shapes, 56 steps.
 
 ## Ivy · 蔦 (`tsuta`)
 
@@ -6543,7 +6543,7 @@ Measured: The outer circle is about 301 pixels across and the four border flower
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, right page, fourth row, second column from the right: 七宝りんだう (右頁、四段目、右から二列目「七宝りんだう」); public domain (保護期間満了); read 2026-11-26.
 
-72 guides, 14 shapes, 118 steps.
+72 guides, 14 shapes, 123 steps.
 
 ## Pine, bamboo and plum gentian · 松竹梅竜胆 (`shochikubai-rindo`)
 
@@ -6666,7 +6666,7 @@ Measured: Read at the frame's full size, 1.56 pixels to a unit, the centre where
 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 13, right page, second row, second column from the right: 三ッりんだう (右頁、二段目、右から二列目「三ッりんだう」); public domain (保護期間満了); read 2026-12-22.
 
-57 guides, 27 shapes, 167 steps.
+57 guides, 27 shapes, 168 steps.
 
 ## Three bamboo-grass gentians · 三つ笹竜胆 (`mitsu-sasa-rindo`)
 

@@ -1,5 +1,8 @@
 // What the tests use to look inside a crest's SVG: its paths' coordinates, with no DOM.
 
+import { stepsOf } from "../src/render.ts";
+import type { Construction } from "../src/render.ts";
+
 /** The tags and attributes of a crest's SVG, as plain data. */
 export interface Tag {
   name: string;
@@ -373,4 +376,17 @@ export const notFullLength = (construction: Pick<Laid, "guides">, within = 0.05)
   }
 
   return count;
+};
+
+/** One of a part's motif: its shapes filled before the first step that takes it to another place, in the order the shapes are laid out. */
+export const repeatOf = ({ guides, shapes }: Pick<Construction, "guides" | "shapes">, part: string): number[] => {
+  const repeat: number[] = [];
+  for (const step of stepsOf(guides, shapes)) {
+    if (step.op !== "draw" && step.op !== "turn") continue;
+    const mine = step.shapes.filter((i) => shapes[i].part === part);
+    if (step.op === "draw" || step.outlineOnly !== true) repeat.push(...mine.filter((i) => (shapes[i].turn ?? 0) === 0));
+    if (mine.some((i) => (shapes[i].turn ?? 0) !== 0)) break;
+  }
+
+  return repeat.sort((a, b) => a - b);
 };

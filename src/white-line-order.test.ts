@@ -24,11 +24,18 @@ it("allows a fill at the strip's edge or around a hole that contains the strip",
   for (const shape of [beside, around]) expect(lateWhiteLines([shape, strip], [fill, rule]).size).toBe(0);
 });
 
-it("keeps an atomic turn and the relative order of fills when they wait", () => {
-  const turn: Step = { op: "turn", shapes: [0] };
+it("leaves a waiting turn's outlines where they were, clockwise, and keeps the relative order of fills", () => {
+  const turn: Step = { op: "turn", shapes: [0, 3] };
   const next: Step = { op: "draw", part: "test", shapes: [2] };
-  const shapes = [square("M15 8h5v4h-5z"), strip, square("M40 40h5v5h-5z")];
-  expect(orderFills(shapes, [turn, next, rule])).toEqual([rule, turn, next]);
+  const shapes = [{ ...square("M15 8h5v4h-5z"), turn: -90 }, strip, square("M40 40h5v5h-5z"), { ...square("M60 60h5v5h-5z"), turn: 90 }];
+  expect(orderFills(shapes, [turn, next, rule])).toEqual([
+    { op: "turn", shapes: [3], outlineOnly: true },
+    { op: "turn", shapes: [0], outlineOnly: true },
+    rule,
+    { op: "draw", part: "test", shapes: [3] },
+    { op: "draw", part: "test", shapes: [0] },
+    next,
+  ]);
 });
 
 describe("white lines before crossing fills", () => {

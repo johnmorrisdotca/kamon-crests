@@ -8,7 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Fixed
 
-- **White-line edges are ruled before crossing fills.** The player waits to fill a crossing part until both edges of the white line are on the page. 白い線を横切る部分は、白い線の両側を引いてから塗ります。
+- **A white line is ruled before the parts it crosses are filled.** The player now waits to fill a part until both edges of every white line that crosses it are on the page. This changes the steps of 63 crests: their order and their indices in `steps`, and in 45 of them the length of the animation, by up to a second and a half. Four of the 63 also have more steps than before. No finished drawing changes. `stepsOf()` no longer gives the steps of these 63 crests, so read them from `crestSteps()` or `/steps/<id>`. Their steps are written out in 62 of the `/steps` modules, which grow by 1.2 KB on average and 7.5 KB at most (compressed, they are no bigger on average); the 18 `/steps` modules that work their steps out as they load grow by about 6 KB each (2 KB compressed). 白い線の両側の縁を引いてから、その線が横切る部分を塗るようにしました。63の紋で、`steps` の中の順番と番号が変わります。そのうち45の紋では、アニメーションの長さも最大で約1.5秒変わります。4つの紋では手順の数が増えます。完成した紋は変わりません。この63の紋の手順は `stepsOf()` では作れなくなったので、`crestSteps()` か `/steps/<id>` から読んでください。このうち62の紋は `/steps` のファイルに手順をそのまま書くため、ファイルが平均で1.2 KB、最大で7.5 KB大きくなります（圧縮すると、平均では大きくなりません）。読み込むときに手順を計算する18の `/steps` のファイルは、それぞれ約6 KB大きくなります（圧縮すると約2 KB）。
 
 ## [1.20.0] - 2026-12-22
 
