@@ -1,4 +1,5 @@
 import { RING_GAP } from "../construct/builder.ts";
+import { maruNiKiriTakeZasaBuild } from "./drawn/maru-ni-kiri-take-zasa.ts";
 import { dakiTakeNoMaruBuild } from "./drawn/daki-take-no-maru.ts";
 import { yonezuZasaBuild } from "./drawn/yonezu-zasa.ts";
 import { kameiZasaBuild } from "./drawn/kamei-zasa.ts";
@@ -200,4 +201,28 @@ export const dakiTakeNoMaru = defineCrest({
   measured: "Read from the cell, in print pixels about the ring centre: the canes' outer edge has a radius of 155 and their inner edge 113. The diamond at the top is about 64 wide and 30 tall and stands about 14 right of the axis; it is set on the axis here, with the join running through it from edge to edge. The splice has upright lines 38 and 31 either side of the axis and one on it, and three short scores in each panel. The fan roots stand at 25 and 34 degrees from the top (left and right) at a radius of about 130, at 60 and 72 degrees at about 112, and at 110 and 116 degrees at about 116; each pair is set at its mean, 29, 66 and 113 degrees. Leaf directions and lengths are the means of the left fan and the mirrored right fan: three leaves 50, 48 and 38 long above, five 57 long at the middle, and five 70, 47, 52, 62 and 69 long below. One lens 0.36 as wide as it is long gives every leaf. The cell is drawn in outline and is drawn here as solid black with white lines 1.15 units wide.",
   source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "left page, second row, second column from the right: だき竹の丸", ja: "左頁、二段目、右から二列目「だき竹の丸」" }, read: "2026-12-22", measured: true },
   build: dakiTakeNoMaruBuild,
+});
+
+export const maruNiKiriTakeZasa = defineCrest({
+  id: "maru-ni-kiri-take-zasa",
+  name: { en: "Cut bamboo and bamboo grass in a circle", ja: "丸に切竹笹" },
+  reading: "まるにきりたけざさ",
+  romaji: "maru ni kiri take zasa",
+  frame: "ring-thin",
+  motifs: [
+    { motif: "bamboo-grass", count: 5, arrangement: "hanging" },
+    { motif: "bamboo", count: 1, arrangement: "upright" },
+  ],
+  families: [],
+  construction: {
+    en: "A bamboo cane cut above and below stands in a thin ring. Five long leaves fall from its upper joint, three to the left and two to the right, and cover its middle. Below them a curved joint carries two pointed sheaths and a twig, and the foot widens to a rim with short root marks.",
+    ja: "上下を切った竹を細い輪の中に立てます。上の節から長い葉が五枚、左に三枚、右に二枚垂れて、竹の中ほどをおおいます。その下の曲がった節に、先のとがった皮を二つと小枝を置き、根もとは広がって、短い根の刻みのある縁で終わります。",
+  },
+  measured: "Read from the cell, in print pixels: the ring's outer line has a radius of about 155 and the ring is 13 wide, 0.084 of the radius, drawn at that width. The cane is 109 wide with its axis 9.5 right of the ring centre; its cut top stands 14 below the ring and its foot, 122 wide, 15 above it. The lower joint is 124 wide and 11 tall. The leaves leave the upper joint 27 to 41 above the ring centre and end at tips read from the cell: on the left 137, 131 and 84 left of the centre and 8 above, 39 below and 54 below it, on the right 130 and 92 right of it and 14 and 57 below. The three left tips come within 4 of the ring, which the print's touch. Chosen: the cane is made mirror-symmetric about its own axis (the print's foot leans a little to the right), its flutes are set at the mean of the left and right pairs, the cut top and the foot are drawn as shallow arcs where the print's lines waver, and the joint is the library's curved collar. The left leaves lie over the right ones and each lower leaf over the one above, as in the cell. The cell is drawn in outline and is drawn here as solid black with white lines 1.15 units wide.",
+  note: {
+    en: "The cane is mirror-symmetric about its own axis, and its cut top and foot are smooth shallow arcs; the print's lines waver. The ring keeps the cell's width, thinner than the usual ring.",
+    ja: "竹は中心線で左右対称にし、切り口と根もとはなめらかな浅い弧にしました。紋帳の線は少しゆれています。輪は図の太さのままで、ふつうの輪より細くなっています。",
+  },
+  source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "left page, first row, second column from the right: 丸に切竹笹", ja: "左頁、一段目、右から二列目「丸に切竹笹」" }, read: "2026-12-22", measured: true },
+  build: maruNiKiriTakeZasaBuild,
 });
