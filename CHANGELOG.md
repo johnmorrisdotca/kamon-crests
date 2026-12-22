@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **揚羽蝶 (`agehacho`) gets back the marks its cell draws.** The 1.4.0 redraw from 上羽てふ (frame 34 of the 1892 crest book) left out some small marks to keep the crest's steps under the 50 KB ceiling; now that the steps format is lighter they are drawn: the second dash under each of the five eyes (each pair equal and parallel), the pointed lobe at the far wing's foot, its third fan line, the hindwing's fifth rib, a third left leg with its foot turned forward, the hook of the lower feeler's inner line, and the band's foot with the print's break, slant and bends. The hindwing's third and fourth ribs are re-read so their feet sit on the cell's lines.
+
 ## [1.10.0] - 2026-12-08
 
 ### Added
