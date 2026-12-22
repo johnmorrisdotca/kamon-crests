@@ -71,7 +71,7 @@ export const oriKakitsubata = defineCrest({
     en: "A folded spray of iris rises from a broad blade. The open flower at upper left has rounded falls and a fan of narrow standards. A partly closed flower on the right bends back over the blade. The lines between the petals and the folds of the leaves are left white.",
     ja: "幅広く折れた葉から杜若の枝が立ち上がります。左上の花は丸い外花被片と、扇状に並ぶ細い内花被片を持ちます。右の半開きの花は葉の上に折り返します。花びらの境と葉の折れ目は白く残します。",
   },
-  measured: "The folds, petal profiles and their placement follow the organic contours of frame 17, left page, row 4, column 1. The broad blade spans about 175 units. The larger flower spans about 84 units including its pointed outer pieces. Print wiggles are smoothed and the interior separations are opened into narrow paper gaps.",
+  measured: "Traced from frame 17, left page, row 4, column 1, at 1.65 scan pixels to a unit, about 188 units wide and 176 tall. The flowers, stalks and leaves join as they do in print. The printed lines between petals, stalks and leaves are kept as paper cuts, and their wiggles are smoothed. The tips of the thinnest leaves stop a little short of the print.",
   source: { ...SHINSEN_MONCHO, frame: 17, place: { en: "left page, fourth row, first column from the right: 折り杜若", ja: "左頁、四段目、右から一列目「折り杜若」" }, read: "2026-12-22", vectorised: true },
   build: oriKakitsubataBuild,
 });
