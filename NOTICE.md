@@ -61,6 +61,7 @@ share-alike source. No raster is embedded. The shapes of the crests are describe
 
 ### The period book
 
+- 結び波 (`musubi-nami`) was vectorised from [frame 23](https://dl.ndl.go.jp/pid/780550/1/23), right page, third row, fourth column from the right (むすび浪). Read 2026-12-22. / 2026年12月22日に23コマ右頁三段目右から四列目を確認しました。
 - 稲の丸 (`ine-no-maru`) was vectorised from [frame 5](https://dl.ndl.go.jp/pid/780550/1/5), left page, first row, second column from the right (一ッい稲の丸). Read 2026-12-12, and again on 2026-12-21 when its ears and cut ends were redrawn. / 2026年12月12日に5コマ左頁一段目右から二列目を確認しました。穂と切り口を描き直した2026年12月21日にもう一度読みました。
 - 一つ雲 (`hitotsu-kumo`) was vectorised from [frame 27](https://dl.ndl.go.jp/pid/780550/1/27), right page, first row, fourth column from the right (一ッくも). Read 2026-12-12, and again on 2026-12-21 when its inside lines were redrawn. / 2026年12月12日に27コマ右頁一段目右から四列目を確認しました。内側の線を描き直した2026年12月21日にもう一度読みました。
 - 雨竜の丸 (`amaryo-no-maru`) was vectorised from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, second row, first column from the right (雨りやう丸). Read 2026-12-09. / 2026年12月9日に14コマ右頁二段目右から一列目を確認しました。

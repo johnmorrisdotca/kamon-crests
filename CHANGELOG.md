@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **結び波 (`musubi-nami`).** Four pairs of inward-curling wave heads rise in tiers. The lowest pair joins in a broad swell with nested white waterlines. Drawn from frame 23 of the 1892 crest book. 内向きに巻く波頭を二つずつ四段に重ねます。最下段の二つは広いうねりでつながり、その中に白い波筋を重ねます。 1892年の紋帳の23コマから描きました。
+
 ## [1.19.0] - 2026-12-22
 
 ### Added
