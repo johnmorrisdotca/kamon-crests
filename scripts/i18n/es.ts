@@ -82,6 +82,7 @@ export default {
     "nagato-omodaka": "Sagitaria de Nagato",
     "mitsu-omodaka": "Tres sagitarias",
     "mitsu-tachi-omodaka": "Tres sagitarias erguidas",
+    "mitsu-omodaka-no-maru": "Tres sagitarias en círculo",
     "chuwa-ni-daki-omodaka": "Sagitarias abrazadas en un aro medio",
     "mitsumori-omodaka": "Tres sagitarias agrupadas",
     "mizu-omodaka": "Sagitaria en agua corriente",

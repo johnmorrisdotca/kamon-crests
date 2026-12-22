@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **三つ沢瀉の丸 (`mitsu-omodaka-no-maru`).** Three water plantain leaves meet tip to tip round a disc, with six flowering sprigs closing the round. Drawn from frame 14 of the 1892 crest book. 三枚の沢瀉の葉の先を合わせ、六本の花の枝で丸く囲んだ紋です。1892年の紋帳の14コマから描きました。
 - **中輪に抱き沢瀉 (`chuwa-ni-daki-omodaka`).** Two arrowhead leaves embrace a flowering stem inside a medium ring, and their stalks cross behind its foot. Drawn from frame 14 of the 1892 crest book. 中輪の中で、二枚の沢瀉の葉が花の茎を抱き、柄が茎の根元の後ろで交差する紋です。1892年の紋帳の14コマから描きました。
 - **三つ盛り沢瀉 (`mitsumori-omodaka`).** Three standing water plantains, one above two. Drawn from frame 14 of the 1892 crest book. まっすぐ立つ沢瀉を、上に一つ、下に二つ置いた紋です。1892年の紋帳の14コマから描きました。
 - **水沢瀉 (`mizu-omodaka`).** A water plantain stands in a winding stream of three strands. Drawn from frame 14 of the 1892 crest book. 三つの筋に分かれた流れの中に沢瀉が立つ紋です。1892年の紋帳の14コマから描きました。
