@@ -361,8 +361,8 @@ modules.push(nasubi);
 import * as basho from "./basho.ts";
 modules.push(basho);
 
-import * as musubiNami from "./musubi-nami.ts";
-modules.push(musubiNami);
+import * as mukaiNami from "./mukai-nami.ts";
+modules.push(mukaiNami);
 
 import * as oikakeNami from "./oikake-nami.ts";
 modules.push(oikakeNami);

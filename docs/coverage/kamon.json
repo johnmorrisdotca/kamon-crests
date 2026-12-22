@@ -34822,10 +34822,10 @@
   "bookSpelling": "かすみ月"
  },
  {
-  "ja": "結び波",
-  "reading": "むすびなみ",
-  "romaji": "musubi nami",
-  "en": "Knotted wave",
+  "ja": "向かい波",
+  "reading": "むかいなみ",
+  "romaji": "mukai nami",
+  "en": "Facing waves",
   "chapter": "nature",
   "family": "波",
   "familyReading": "なみ",
@@ -34835,7 +34835,7 @@
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 23, right page, row 3, column 4 (name only)"
   ],
   "houses": [],
-  "bookSpelling": "むすび浪"
+  "bookSpelling": "むかひ浪"
  },
  {
   "ja": "月星",

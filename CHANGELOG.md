@@ -24,7 +24,7 @@ All notable changes to this project are written here. The format follows
 
 - **追い掛け波 (`oikake-nami`).** Nine inward-curled waves chase each other around an open centre. A narrow scalloped foam band follows each bank. Drawn from frame 23 of the 1892 crest book. 内側へ巻く九つの波が、白く開いた中心のまわりを追い掛け合います。各波のうねりに沿って、細い波頭の帯を置きます。 1892年の紋帳の23コマから描きました。
 
-- **結び波 (`musubi-nami`).** Four pairs of inward-curling wave heads rise in tiers. The lowest pair joins in a broad swell with nested white waterlines. Drawn from frame 23 of the 1892 crest book. 内向きに巻く波頭を二つずつ四段に重ねます。最下段の二つは広いうねりでつながり、その中に白い波筋を重ねます。 1892年の紋帳の23コマから描きました。
+- **向かい波 (`mukai-nami`).** Pairs of inward-curling waves face each other in four tiers. The lowest pair joins in a broad swell with white waterlines inside it. Drawn from frame 23 of the 1892 crest book. 内向きに巻く波を左右から向かい合わせ、四段に重ねます。いちばん下の二つは広いうねりでつながり、その中に白い波の線を引きます。 1892年の紋帳の23コマから描きました。
 
 ## [1.19.0] - 2026-12-22
 
