@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **切竹笹 (`kiri-take-zasa`).** A cut bamboo cane with two joints carries two sprays of five leaves and small bare twigs. Vectorised from frame 37 of the 1892 crest book. 節の二つある切り竹に、五枚葉の笹が二か所と、葉のない小枝が付いた紋です。1892年の紋帳の37コマから描き起こしました。
 - **丸に割り細柊 (`maru-ni-wari-hoso-hiiragi`).** Two narrow holly leaves with crossed stalks face each other round a pointed opening, inside a ring. Vectorised from frame 44 of the 1892 crest book. 輪の中で、軸を交わらせた細い柊の葉二枚が向かい合う紋です。1892年の紋帳の44コマから描き起こしました。
 
 ## [1.20.0] - 2026-12-22
