@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, arcA, carve, mirrored, onCircle, reversedRun, rotated, seg, toPath } from "../../construct/compass.ts";
+import { DEG, arcA, carveWhere, inside, mirrored, onCircle, reversedRun, rotated, seg, thickArc, toPath } from "../../construct/compass.ts";
 import type { Piece, Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { flow } from "./mitsu-wari-ikari.ts";
@@ -48,10 +48,19 @@ const field = both([
 ]);
 
 const fourfold = (region: Region): Region[] => [region, region.map(mirrored), region.map(below), region.map((piece) => rotated(piece, Math.PI))];
-const anchors = carve([outline], [armGap, armGap.map(mirrored), field, field.map(mirrored), ...fourfold(hole), square(hub + white / 2, 5.5)]);
+const rib = flow([-52, 8], [-53.6, 21], [[-51.2, 32]])[0];
+const hornLine: Region = rib.t === "A" ? thickArc(rib.c, rib.r, white, rib.a0, rib.a1) : [];
+const paper = [armGap, armGap.map(mirrored), field, field.map(mirrored), ...fourfold(hole), ...fourfold(hornLine), square(hub + white / 2, 5.5)];
+const lap = 0.5;
+const quadrant: Region = [seg([-110, -lap], [lap, -lap]), seg([lap, -lap], [lap, 110]), seg([lap, 110], [-110, 110]), seg([-110, 110], [-110, -lap])];
+const quarter = carveWhere([...outline, ...paper.flat(), ...quadrant], (p) => inside(quadrant, p) && inside(outline, p) && !paper.some((gap) => inside(gap, p)));
 
 export const yotsuIkariBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
-  c.fill(motif, toPath([...anchors, square(hub - white / 2, 3.5)], { k: 1 }), "evenodd");
+  c.guideSpokes(4, 0, R);
+  for (const placing of [{ k: 1 }, { k: 1, mirror: true }, { k: 1, turn: 180 }, { k: 1, mirror: true, turn: 180 }]) {
+    c.group(() => c.fill(motif, toPath(quarter, placing), "evenodd"));
+  }
+  c.fill(motif, toPath([square(hub - white / 2, 3.5)], { k: 1 }));
 };
