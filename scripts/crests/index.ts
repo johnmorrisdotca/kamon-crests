@@ -364,4 +364,7 @@ modules.push(basho);
 import * as futatsuTsuruAoi from "./futatsu-tsuru-aoi.ts";
 modules.push(futatsuTsuruAoi);
 
+import * as futabaAoi from "./futaba-aoi.ts";
+modules.push(futabaAoi);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
