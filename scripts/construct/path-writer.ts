@@ -1,15 +1,24 @@
+type Point = [number, number];
+
+export type PathSegment =
+  | { c: "M"; p: Point }
+  | { c: "L"; p: Point }
+  | { c: "C"; a: Point; b: Point; p: Point }
+  | { c: "A"; r: number; large: 0 | 1; sweep: 0 | 1; p: Point }
+  | { c: "Z" };
+
 /** Write relative path data from integer coordinates at the selected precision. */
-export function writePath(segments, decimals = 3, snap = false) {
+export function writePath(segments: readonly PathSegment[], decimals = 3, snap = false) {
   const unit = 10 ** decimals;
   const rulerTolerance = .005 * unit;
-  const round = ([x, y]) => [Math.round(x * unit), Math.round(y * unit)];
-  const fmt = (n) => (n / unit).toFixed(decimals).replace(/(\.\d*?)0+$/, "$1").replace(/\.$/, "");
+  const round = ([x, y]: Point): Point => [Math.round(x * unit), Math.round(y * unit)];
+  const fmt = (n: number) => (n / unit).toFixed(decimals).replace(/(\.\d*?)0+$/, "$1").replace(/\.$/, "");
   let out = "";
   let last = "";
-  let cur = [0, 0];
-  let start = [0, 0];
-  let move;
-  const emit = (letter, numbers) => {
+  let cur: Point = [0, 0];
+  let start: Point = [0, 0];
+  let move: Point | undefined;
+  const emit = (letter: string, numbers: readonly number[]) => {
     const body = numbers.map(fmt).join(" ").replaceAll(" -", "-");
     out += letter === last && letter !== "m" ? (body.startsWith("-") ? body : ` ${body}`) : `${letter}${body}`;
     last = letter;

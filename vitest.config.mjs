@@ -8,7 +8,7 @@ export default defineConfig({
     hookTimeout: 240_000,
     coverage: {
       provider: "v8",
-      include: ["src/**/*.ts", "demo/**/*.js", "scripts/**/*.{mjs,ts}"],
+      include: ["src/**/*.ts", "demo/**/*.ts", "scripts/**/*.{mjs,ts}"],
       exclude: ["**/*.test.*", "**/*.d.ts", "src/{crests,steps,data}/**", "scripts/fixtures/**", "scripts/test-helpers.ts"],
       reporter: ["text-summary", "json-summary", "html"],
       thresholds: { lines: 89, branches: 68, functions: 88, statements: 88 },

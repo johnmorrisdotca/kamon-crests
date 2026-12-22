@@ -1,17 +1,16 @@
-// The player's buttons for a host that has <kamon-crest>'s hands (see composed.js): from the start, step back, play and pause,
+// The player's buttons for a host that has <kamon-crest>'s hands (see composed.ts): from the start, step back, play and pause,
 // step forward, a scrubber with one stop for each step (the first is the empty page), the speed choice, and the step's caption while
 // the drawing is held. The buttons are the card's own (scripts/player-markup.mjs) and say the card's own words.
-import { stepCaption } from "./dist/animate.js";
+import type { ComposedHost } from "./composed.js";
+import type { DemoLanguage, Say } from "../scripts/demo-words.js";
+import { byId } from "./dom.js";
+import { stepCaption } from "../src/animate.js";
 
-/**
- * @param {object} options
- * @param {import("./composed.js").ComposedHost} options.host What the buttons drive.
- * @param {Record<string, string>} options.ids The id of each control: restart, back, toggle, forward, scrub, speed and caption.
- * @param {(key: string, values?: object) => string} options.say The page's words.
- * @param {() => "en" | "ja"} options.lang The page's language.
- */
-export const wirePlayer = ({ host, ids, say, lang }) => {
-  const $ = (name) => document.getElementById(ids[name]);
+type Control = "restart" | "back" | "toggle" | "forward" | "scrub" | "speed" | "caption";
+
+export const wirePlayer = ({ host, ids, say, lang }: { host: ComposedHost; ids: Record<Control, string>; say: Say; lang: () => DemoLanguage }) => {
+  const $ = (name: Control) => byId(ids[name]);
+  const scrub = byId<HTMLInputElement>(ids.scrub);
   let frame = 0;
   let shown = "";
   const sync = () => {
@@ -24,8 +23,8 @@ export const wirePlayer = ({ host, ids, say, lang }) => {
       return;
     }
     shown = state;
-    $("scrub").max = String(n);
-    $("scrub").value = String(playing || host.paused ? at + 1 : n);
+    scrub.max = String(n);
+    scrub.value = String(playing || host.paused ? at + 1 : n);
     $("toggle").textContent = playing ? "Ⅱ" : "▶";
     $("toggle").setAttribute("aria-label", say(playing ? "player_pause" : "player_play"));
     // The caption is for a drawing held still: while it plays, a live region would speak every step.
@@ -43,11 +42,11 @@ export const wirePlayer = ({ host, ids, say, lang }) => {
   $("toggle").addEventListener("click", () => void (host.playing ? host.pause() : host.play()));
   $("back").addEventListener("click", () => void host.step(host.at - 1));
   $("forward").addEventListener("click", () => void host.step(host.at + 1));
-  $("scrub").addEventListener("input", (event) => void host.step(Number(event.target.value) - 1));
-  for (const node of document.querySelectorAll(`#${ids.speed} button`)) {
+  scrub.addEventListener("input", () => void host.step(Number(scrub.value) - 1));
+  for (const node of document.querySelectorAll<HTMLButtonElement>(`#${ids.speed} button`)) {
     node.addEventListener("click", () => {
       host.speed = Number(node.dataset.value);
-      for (const other of document.querySelectorAll(`#${ids.speed} button`)) other.setAttribute("aria-pressed", String(other === node));
+      for (const other of document.querySelectorAll<HTMLButtonElement>(`#${ids.speed} button`)) other.setAttribute("aria-pressed", String(other === node));
     });
   }
 

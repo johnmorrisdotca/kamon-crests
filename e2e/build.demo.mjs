@@ -5,7 +5,7 @@ import fs from "node:fs";
 
 import { expect, test } from "@playwright/test";
 
-import { WORDS } from "../demo/words.js";
+import { WORDS } from "../scripts/demo-words.ts";
 import { FAMILY_WORDS } from "@johnmorrisdotca/kazoku-ui/family-template";
 import { settleCard } from "./card-ready.mjs";
 

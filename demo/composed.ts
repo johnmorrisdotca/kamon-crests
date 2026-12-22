@@ -3,22 +3,22 @@
 // instead of a crest of the catalogue. It draws with the package's own animate tools, so it looks and keeps time as the card does.
 // It draws again only when it is given a construction or asked to play: the ink and the paper are the page's CSS, and the speed takes the
 // drawing on from where it is.
-import { animatedSvg, durationOf, stepAt, stepSvg, stepTimes } from "./dist/animate.js";
+import { type Construction, animatedSvg, durationOf, stepAt, stepSvg, stepTimes } from "../src/animate.js";
 
 export class ComposedHost extends EventTarget {
-  #node;
-  #construction = null;
+  #node: HTMLElement;
+  #construction: Construction | null = null;
   #began = 0;
   #pace = 1;
-  #held = null;
-  #stepped = null;
-  #timer = null;
+  #held: number | null = null;
+  #stepped: number | null = null;
+  #timer: number | undefined;
   #counter = 0;
   #base = 1;
   #speed = 1;
 
-  /** @param {HTMLElement} node The box the drawing is put in. */
-  constructor(node) {
+  /** The box the drawing is put in. */
+  constructor(node: HTMLElement) {
     super();
     this.#node = node;
   }
@@ -69,11 +69,11 @@ export class ComposedHost extends EventTarget {
     return this.#construction?.steps.length ?? 0;
   }
 
-  #emit(name) {
+  #emit(name: string) {
     this.dispatchEvent(new CustomEvent(name, { detail: { step: this.at, steps: this.steps } }));
   }
 
-  #show(svg) {
+  #show(svg: string) {
     this.#counter += 1;
     this.#node.innerHTML = svg;
     this.#node.dataset.drawn = String(this.#counter);
@@ -81,7 +81,7 @@ export class ComposedHost extends EventTarget {
 
   // Draws the animation from `from` seconds in (at speed 1), at the pace of the crest and the speed asked for.
   #draw(from = 0) {
-    const construction = this.#construction;
+    const construction = this.#construction!;
     clearTimeout(this.#timer);
     this.#held = null;
     this.#stepped = null;
@@ -91,11 +91,11 @@ export class ComposedHost extends EventTarget {
     const svg = animatedSvg(construction, { speed: this.#pace, id: `kcb${this.#counter + 1}` });
     this.#began = performance.now() - (from / this.#pace) * 1000;
     this.#show(from > 0 ? svg.replace("<svg ", `<svg style="--kamon-at:${-from / this.#pace}s" `) : svg);
-    this.#timer = setTimeout(() => this.#emit("kamon-end"), ((durationOf(construction) - from) / this.#pace) * 1000);
+    this.#timer = window.setTimeout(() => this.#emit("kamon-end"), ((durationOf(construction) - from) / this.#pace) * 1000);
   }
 
   /** Puts a new construction in: drawn from the start, or at once as the finished crest. */
-  set(construction, { animate }) {
+  set(construction: Construction, { animate }: { animate: boolean }) {
     this.#construction = construction;
     if (animate) {
       this.#draw(0);
@@ -129,12 +129,12 @@ export class ComposedHost extends EventTarget {
     if (this.#construction === null || this.#held !== null) return;
     this.#held = Math.min(this.#second, durationOf(this.#construction));
     clearTimeout(this.#timer);
-    this.#node.querySelector(":scope > svg")?.style.setProperty("--kamon-play", "paused");
+    this.#node.querySelector<SVGSVGElement>(":scope > svg")?.style.setProperty("--kamon-play", "paused");
     this.#emit("kamon-pause");
   }
 
   /** Holds the drawing with steps 0 to `n` done (-1 is the empty page); the last step is the finished crest. */
-  step(n) {
+  step(n: number) {
     const construction = this.#construction;
     if (construction === null) return Promise.resolve(-1);
     clearTimeout(this.#timer);

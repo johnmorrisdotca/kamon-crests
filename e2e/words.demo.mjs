@@ -1,7 +1,7 @@
 // The page's words: in English and in Japanese, nothing a person reads is a key of a word table instead of the word.
 import { expect, test } from "@playwright/test";
 
-import { WORDS } from "../demo/words.js";
+import { WORDS } from "../scripts/demo-words.ts";
 import { FAMILY_WORDS } from "@johnmorrisdotca/kazoku-ui/family-template";
 
 const KEYS = new Set([WORDS.en, WORDS.ja, FAMILY_WORDS.en, FAMILY_WORDS.ja].flatMap((words) => Object.keys(words)));

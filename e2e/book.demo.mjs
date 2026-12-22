@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 
 import { settleCard } from "./card-ready.mjs";
 
-import { WORDS } from "../demo/words.js";
+import { WORDS } from "../scripts/demo-words.ts";
 
 const book = async (page) => {
   await page.goto("/?tab=book&lang=en");

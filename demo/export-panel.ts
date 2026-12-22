@@ -1,6 +1,8 @@
-import { exportCrestPng, exportCrestSvg } from "./dist/export.js";
+import type { Say } from "../scripts/demo-words.js";
+import { byId } from "./dom.js";
+import { type CrestExportOptions, exportCrestPng, exportCrestSvg } from "../src/export.js";
 
-export const saveFile = (name, blob) => {
+export const saveFile = (name: string, blob: Blob) => {
   const href = URL.createObjectURL(blob);
   const link = Object.assign(document.createElement("a"), { href, download: name });
   document.body.append(link);
@@ -9,9 +11,9 @@ export const saveFile = (name, blob) => {
   setTimeout(() => URL.revokeObjectURL(href), 30000);
 };
 
-export const copyText = (text) => navigator.clipboard.writeText(text);
+export const copyText = (text: string) => navigator.clipboard.writeText(text);
 
-const copySvg = (svg) => {
+const copySvg = (svg: Promise<string>) => {
   // Start the write in the click handler so browsers can keep the user's activation while the SVG loads.
   if (typeof ClipboardItem === "function" && typeof navigator.clipboard?.write === "function") {
     const text = svg.then((data) => new Blob([data], { type: "text/plain" }));
@@ -23,28 +25,36 @@ const copySvg = (svg) => {
   return svg.then(copyText);
 };
 
-export function mountExportPanel({ prefix, say, selection, onChange }) {
-  const field = (name) => document.getElementById(prefix + name);
+type ExportPanelOptions = {
+  prefix: string;
+  say: Say;
+  selection: () => { id: string; options: CrestExportOptions };
+  onChange?: () => void;
+};
+
+export function mountExportPanel({ prefix, say, selection, onChange }: ExportPanelOptions) {
+  const field = (name: string) => byId(prefix + name);
+  const input = (name: string) => byId<HTMLInputElement>(prefix + name);
   const panel = field("export-panel");
   const status = field("export-status");
   let message = 0;
-  const actions = [...panel.querySelectorAll("button[data-export]")];
+  const actions = [...panel.querySelectorAll<HTMLButtonElement>("button[data-export]")];
   const ring = field("export-ring");
   const crops = [...field("export-crop").querySelectorAll("button")];
-  const crop = () => crops.find((button) => button.getAttribute("aria-pressed") === "true").dataset.value;
-  const update = (available, hasRing = false) => {
+  const crop = () => crops.find((button) => button.getAttribute("aria-pressed") === "true")!.dataset.value as CrestExportOptions["crop"];
+  const update = (available: boolean, hasRing = false) => {
     for (const button of actions) button.disabled = !available;
     ring.hidden = !hasRing;
   };
-  const settings = () => {
-    const print = field("export-mm").value;
-    return { crop: crop(), padding: crop() === "ink" ? Number(field("export-padding").value) : undefined, millimeters: print === "" ? undefined : Number(print), ring: ring.getAttribute("aria-pressed") === "true" };
+  const settings = (): CrestExportOptions => {
+    const print = input("export-mm").value;
+    return { crop: crop(), padding: crop() === "ink" ? Number(input("export-padding").value) : undefined, millimeters: print === "" ? undefined : Number(print), ring: ring.getAttribute("aria-pressed") === "true" };
   };
   const clear = () => {
     message += 1;
     status.textContent = "";
   };
-  const run = async (action, failure, success, where = status) => {
+  const run = async (action: () => Promise<void>, failure: string, success?: string, where = status) => {
     const request = ++message;
     try {
       where.textContent = say("export_working");
@@ -55,7 +65,7 @@ export function mountExportPanel({ prefix, say, selection, onChange }) {
     }
   };
   const changed = () => {
-    field("export-padding").disabled = crop() !== "ink";
+    input("export-padding").disabled = crop() !== "ink";
     clear();
     onChange?.();
   };
@@ -69,13 +79,19 @@ export function mountExportPanel({ prefix, say, selection, onChange }) {
     ring.setAttribute("aria-pressed", String(ring.getAttribute("aria-pressed") !== "true"));
     changed();
   });
-  const file = (id, options, format) => format === "png" ? exportCrestPng(id, Number(field("png-size").value), options) : exportCrestSvg(id, options);
   for (const button of actions) {
     button.addEventListener("click", () => {
       const format = button.dataset.export;
       void run(async () => {
         const { id, options } = selection();
-        const load = file(id, { ...settings(), ...options }, format).then((result) => {
+        const artwork = { ...settings(), ...options };
+        if (format === "png") {
+          const result = await exportCrestPng(id, Number(input("png-size").value), artwork);
+          if (result === null) throw new Error();
+          saveFile(result.filename, result.data);
+          return;
+        }
+        const load = exportCrestSvg(id, artwork).then((result) => {
           if (result === null) throw new Error();
           return result;
         });
@@ -84,7 +100,7 @@ export function mountExportPanel({ prefix, say, selection, onChange }) {
           return;
         }
         const result = await load;
-        saveFile(result.filename, format === "png" ? result.data : new Blob([result.data], { type: "image/svg+xml" }));
+        saveFile(result.filename, new Blob([result.data], { type: "image/svg+xml" }));
       }, format === "copy" ? "copy_failed" : "export_failed", format === "copy" ? "copied" : undefined);
     });
   }

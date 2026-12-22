@@ -13,6 +13,7 @@ All notable changes to this project are written here. The format follows
 ### Changed
 
 - **Family links.** Restored Asano's ringed crossed feathers, named Asano on the Geishu form, cited the plain crossed feathers, removed Fukushima from three scales, moved Hojo scales to the Odawara Hojo, and added Hatakeyama to two bars and Tsutsui to the plum bowl. 浅野・福島・北条・畠山・筒井と家紋の結びつきを見直しました。
+- The demo is written in TypeScript and checked against the package's types. デモをTypeScriptで書き、パッケージの型に合っているか確認するようにしました。
 
 ## [1.21.0] - 2026-12-22
 
