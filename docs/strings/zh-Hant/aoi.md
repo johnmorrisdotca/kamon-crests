@@ -5,23 +5,23 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | zh-Hant | 日本語 | English |
 | --- | --- | --- | --- |
 | family `aoi` | 葵葉 | 葵 (あおい) | Aoi (hollyhock leaf) |
-| family `aoi` description | 這一族的基本紋樣是「三片葵葉」。題材：草和葉。 | この系統の基本の紋は「三つ葉葵」です。題材は草や葉です。 | The base crest of this family is “Three hollyhock leaves”. Motifs: Grass and leaf. |
+| family `aoi` description | 這一類別的基本紋樣是「三片葵葉」。題材：草和葉。 | この系統の基本の紋は「三つ葉葵」です。題材は草や葉です。 | The base crest of this family is “Three hollyhock leaves”. Motifs: Grass and leaf. |
 | `mitsuba-aoi` name | 三片葵葉 | 三つ葉葵 (みつばあおい) | Three hollyhock leaves |
 | `mitsu-tsuru-aoi` name | 三片帶蔓的葵葉 | 三つ蔓葵 (みつつるあおい) | Three vining hollyhocks |
 | `mitsu-tsuru-aoi-maru` name | 三片帶蔓葵葉圍成的圓 | 三つ蔓葵丸 (みつつるあおいまる) | Round of three vining hollyhocks |
 | `mitsu-wari-aoi` name | 三等分的葵葉 | 三つ割り葵 (みつわりあおい) | Three-part split hollyhock |
 | `mitsu-wari-tachi-aoi` name | 三等分的直立葵葉 | 三つ割り立ち葵 (みつわりたちあおい) | Three-part split standing hollyhock |
-| `futaba-furiwake-aoi` name | 兩片分展葵葉 | 二葉振り分け葵 (ふたばふりわけあおい) | Two parted hollyhock leaves |
-| `hanatsuki-itsutsu-aoi` name | 五片帶花葵葉 | 花付き五つ葵 (はなつきいつつあおい) | Five hollyhock leaves with flowers |
+| `futaba-furiwake-aoi` name | 兩片左右分開的葵葉 | 二葉振り分け葵 (ふたばふりわけあおい) | Two parted hollyhock leaves |
+| `hanatsuki-itsutsu-aoi` name | 帶花的五片葵葉 | 花付き五つ葵 (はなつきいつつあおい) | Five hollyhock leaves with flowers |
 | `aoi-guruma` name | 葵葉車輪 | 葵車 (あおいぐるま) | Hollyhock wheel |
 | `mutsu-aoi-guruma` name | 六片葵葉組成的車輪 | 六つ葵車 (むつあおいぐるま) | Six hollyhocks in a wheel |
 | `maru-ni-mitsuba-aoi` name | 圓框內的三片葵葉 | 丸に三つ葉葵 (まるにみつばあおい) | Three hollyhock leaves in a circle |
-| `hosowa-ni-hana-tachi-aoi` name | 細環內直立花葵 | 細輪に花立ち葵 (ほそわにはなたちあおい) | Flowering standing hollyhock in a fine ring |
+| `hosowa-ni-hana-tachi-aoi` name | 細圈內開花的直立葵葉 | 細輪に花立ち葵 (ほそわにはなたちあおい) | Flowering standing hollyhock in a fine ring |
 | `matsuba-aoi` name | 松針形葵葉 | 松葉葵 (まつばあおい) | Pine-needle hollyhock |
 | `tachi-aoi` name | 直立的葵葉 | 立ち葵 (たちあおい) | Standing hollyhock |
 | `maru-ni-tachi-aoi` name | 圓框內直立的葵葉 | 丸に立ち葵 (まるにたちあおい) | Standing hollyhock in a circle |
-| `tachi-aoi-bishi` name | 直立葵菱 | 立ち葵菱 (たちあおいびし) | Standing hollyhock lozenge |
+| `tachi-aoi-bishi` name | 直立葵葉菱形 | 立ち葵菱 (たちあおいびし) | Standing hollyhock lozenge |
 | `itowa-ni-itsutsu-ura-aoi` name | 極細圈內五片葵葉的背面 | 糸輪に五つ裏葵 (いとわにいつつうらあおい) | Five reverse hollyhocks in a thread ring |
 | `ken-mitsu-aoi` name | 帶劍的三片葵葉 | 剣三つ葵 (けんみつあおい) | Three hollyhock leaves with swords |
 | `mizu-ni-aoi` name | 流水中的葵葉 | 水に葵 (みずにあおい) | Hollyhock in running water |
-| `itsutsu-ken-aoi` name | 五片帶劍葵葉 | 五つ剣葵 (いつつけんあおい) | Five hollyhock leaves with swords |
+| `itsutsu-ken-aoi` name | 帶劍的五片葵葉 | 五つ剣葵 (いつつけんあおい) | Five hollyhock leaves with swords |

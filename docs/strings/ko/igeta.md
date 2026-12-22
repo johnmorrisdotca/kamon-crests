@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | ko | 日本語 | English |
 | --- | --- | --- | --- |
 | family `igeta` | 우물 틀 (이게타) | 井桁 (いげた) | Well frame (square lattice) |
-| family `igeta` description | 이 계열의 기본 무늬는 ‘우물 틀’입니다. 소재는 건물입니다. | この系統の基本の紋は「井桁」です。題材は建物です。 | The base crest of this family is “Well frame”. Motifs: Building. |
+| family `igeta` description | 이 계통의 기본 무늬는 ‘우물 틀’입니다. 소재는 건물입니다. | この系統の基本の紋は「井桁」です。題材は建物です。 | The base crest of this family is “Well frame”. Motifs: Building. |
 | `igeta` name | 우물 틀 | 井桁 (いげた) | Well frame |
 | `musubi-igeta` name | 매듭 우물 틀 | 結び井桁 (むすびいげた) | Knotted well frame |
 | `ori-igeta` name | 접은 우물 틀 | 折り井桁 (おりいげた) | Folded well frame |

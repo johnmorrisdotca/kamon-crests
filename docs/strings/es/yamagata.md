@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `yamagata` | Forma de montaña | 山形 (やまがた) | Mountain form |
-| family `yamagata` description | La forma básica de esta familia es «Camino de montaña en un círculo». Motivos: Montañas y relieve. | この系統の基本の紋は「丸に山道」です。題材は山や地形です。 | The base crest of this family is “Mountain path in a circle”. Motifs: Mountain and land. |
+| family `yamagata` description | La forma básica de esta familia es «Camino de montaña en un círculo». Temas: Montañas y relieve. | この系統の基本の紋は「丸に山道」です。題材は山や地形です。 | The base crest of this family is “Mountain path in a circle”. Motifs: Mountain and land. |
 | `maru-ni-yamamichi` name | Camino de montaña en un círculo | 丸に山道 (まるにやまみち) | Mountain path in a circle |
 | `yamagata` name | Forma de montaña | 山形 (やまがた) | Mountain form |
 | `hana-yamagata` name | Forma de montaña floral | 花山形 (はなやまがた) | Flower mountain form |
@@ -16,6 +16,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-kumiawase-yamagata` name | Tres formas de montaña unidas | 三つ組合せ山形 (みつくみあわせやまがた) | Three mountain forms joined together |
 | `yotsu-ireko-yamabishi` name | Cuatro rombos de montaña encajados | 四つ入れ子山菱 (よついれこやまびし) | Four nested mountain groups |
 | `yotsu-yamagata` name | Cuatro formas de montaña | 四つ山形 (よつやまがた) | Four mountain forms |
-| `yotsu-yamagata-ori` name | Cuatro formas montañosas entretejidas | 織り四つ山形 (おりよつやまがた) | Four woven mountain forms |
+| `yotsu-yamagata-ori` name | Cuatro formas de montaña entretejidas | 織り四つ山形 (おりよつやまがた) | Four woven mountain forms |
 | `itsutsu-yamagata` name | Cinco formas de montaña | 五つ山形 (いつつやまがた) | Five mountain forms |
 | `itsutsu-yamagata-guruma` name | Cinco formas de montaña en rueda | 五つ山形車 (いつつやまがたぐるま) | Five mountain forms in a wheel |

@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `rindo` | Genciana | 竜胆 (りんどう) | Gentian |
-| family `rindo` description | La forma básica de esta familia es «Bambú enano y genciana». Motivos: Flor. | この系統の基本の紋は「笹竜胆」です。題材は花です。 | The base crest of this family is “Bamboo grass and gentian”. Motifs: Flower. |
+| family `rindo` description | La forma básica de esta familia es «Bambú enano y genciana». Temas: Flor. | この系統の基本の紋は「笹竜胆」です。題材は花です。 | The base crest of this family is “Bamboo grass and gentian”. Motifs: Flower. |
 | `sasa-rindo` name | Bambú enano y genciana | 笹竜胆 (ささりんどう) | Bamboo grass and gentian |
 | `shippo-rindo` name | Genciana en un motivo de siete tesoros | 七宝竜胆 (しっぽうりんどう) | Gentian in seven treasures |
 | `shochikubai-rindo` name | Genciana con pino, bambú y ciruelo | 松竹梅竜胆 (しょうちくばいりんどう) | Pine, bamboo and plum gentian |

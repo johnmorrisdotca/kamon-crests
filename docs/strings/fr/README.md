@@ -180,7 +180,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | chapter `animals` | Animaux | 動物紋 | Animals |
 | chapter `nature` | Nature et ciel | 自然紋・天文紋 | Nature and sky |
 | chapter `objects` | Objets et outils | 器物紋 | Objects and tools |
-| chapter `buildings` | Architectures | 建造物紋 | Buildings |
+| chapter `buildings` | Constructions | 建造物紋 | Buildings |
 | chapter `patterns` | Motifs et formes | 文様紋・図形紋 | Patterns and shapes |
 | chapter `characters` | Caractères et écriture | 文字紋 | Characters and writing |
 | tag `animal` | Animal | 動物 (どうぶつ) | Animal |

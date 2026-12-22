@@ -13,7 +13,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-inazumabishi` name | Blitzraute im Kreis | 丸に稲妻菱 (まるにいなずまびし) | Lightning lozenge in a circle |
 | `rokkaku-inazuma` name | Sechseckiger Blitz | 六角稲妻 (ろっかくいなずま) | Hexagonal lightning |
 | `sumitate-inazuma` name | Blitzquadrat über Eck | 隅立て稲妻 (すみたていなずま) | Lightning square on its corner |
-| `maru-ni-sumitate-inazuma` name | Auf die Spitze gestelltes Blitzquadrat im Kreis | 丸に隅立て稲妻 (まるにすみたていなずま) | Lightning square on its corner in a circle |
+| `maru-ni-sumitate-inazuma` name | Blitzquadrat über Eck im Kreis | 丸に隅立て稲妻 (まるにすみたていなずま) | Lightning square on its corner in a circle |
 | `sumitate-jumonji-inazuma` name | Blitzkreuz im Quadrat über Eck | 隅立て十文字稲妻 (すみたてじゅうもんじいなずま) | Lightning cross in a square on point |
 | `yotsu-inazuma` name | Vier Blitzspiralen | 四つ稲妻 (よついなづま) | Four lightning spirals |
 | `hosowa-ni-yotsu-inazuma` name | Vier Blitzspiralen im dünnen Ring | 細輪に四つ稲妻 (ほそわによついなづま) | Four lightning spirals in a thin ring |

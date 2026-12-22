@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | ko | 日本語 | English |
 | --- | --- | --- | --- |
 | family `kotoji` | 고토 줄받침 | 琴柱 (ことじ) | Koto bridge |
-| family `kotoji` description | 이 계열의 기본 무늬는 ‘세운 고토 줄받침’입니다. 소재는 악기입니다. | この系統の基本の紋は「押し琴柱」です。題材は楽器です。 | The base crest of this family is “Upright koto bridge”. Motifs: Musical instrument. |
+| family `kotoji` description | 이 계통의 기본 무늬는 ‘세운 고토 줄받침’입니다. 소재는 악기입니다. | この系統の基本の紋は「押し琴柱」です。題材は楽器です。 | The base crest of this family is “Upright koto bridge”. Motifs: Musical instrument. |
 | `oshi-kotoji` name | 세운 고토 줄받침 | 押し琴柱 (おしことじ) | Upright koto bridge |
 | `koto-no-tsume` name | 고토 손톱 | 琴の爪 (ことのつめ) | Koto plectra |
 | `maru-ni-mitsu-kotoji` name | 원 안의 고토 줄받침 셋 | 丸に三つ琴柱 (まるにみつことじ) | Three koto bridges in a circle |

@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | ko | 日本語 | English |
 | --- | --- | --- | --- |
 | family `heishi` | 술병 (헤이시) | 瓶子 (へいし) | Sake flask |
-| family `heishi` description | 이 계열의 기본 무늬는 ‘술병 둘’입니다. 소재는 그릇입니다. | この系統の基本の紋は「二つ瓶子」です。題材は入れ物です。 | The base crest of this family is “Two sake flasks”. Motifs: Vessel. |
+| family `heishi` description | 이 계통의 기본 무늬는 ‘술병 둘’입니다. 소재는 그릇입니다. | この系統の基本の紋は「二つ瓶子」です。題材は入れ物です。 | The base crest of this family is “Two sake flasks”. Motifs: Vessel. |
 | `futatsu-heishi` name | 술병 둘 | 二つ瓶子 (ふたつへいし) | Two sake flasks |
 | `maru-ni-heishi` name | 원 안의 술병 | 丸に瓶子 (まるにへいし) | Sake flask in a circle |
 | `mitsu-heishi` name | 술병 셋 | 三つ瓶子 (みつへいし) | Three sake flasks |

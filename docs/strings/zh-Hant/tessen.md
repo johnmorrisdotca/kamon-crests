@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | zh-Hant | 日本語 | English |
 | --- | --- | --- | --- |
 | family `tessen` | 鐵線蓮 | 鉄線 (てっせん) | Clematis |
-| family `tessen` description | 這一族的基本紋樣是「鐵線蓮」。題材：花。 | この系統の基本の紋は「鉄線」です。題材は花です。 | The base crest of this family is “Clematis”. Motifs: Flower. |
+| family `tessen` description | 這一類別的基本紋樣是「鐵線蓮」。題材：花。 | この系統の基本の紋は「鉄線」です。題材は花です。 | The base crest of this family is “Clematis”. Motifs: Flower. |
 | `tessen` name | 鐵線蓮 | 鉄線 (てっせん) | Clematis |
 | `yae-tessen` name | 重瓣鐵線蓮 | 八重鉄線 (やえてっせん) | Double clematis |
 | `mitsu-tachi-tessen` name | 三朵直立的鐵線蓮 | 三つ立ち鉄線 (みつたちてっせん) | Three upright clematis |

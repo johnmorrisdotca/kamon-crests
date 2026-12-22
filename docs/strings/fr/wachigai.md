@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `wachigai` | Anneaux enlacés | 輪違い (わちがい) | Linked rings |
-| family `wachigai` description | La forme de base de cette famille est « Anneaux enlacés ». Motifs : Forme géométrique. | この系統の基本の紋は「輪違い」です。題材は図形です。 | The base crest of this family is “Linked rings”. Motifs: Geometric shape. |
+| family `wachigai` description | Forme de base de cette famille : Anneaux enlacés. Motifs : Forme géométrique. | この系統の基本の紋は「輪違い」です。題材は図形です。 | The base crest of this family is “Linked rings”. Motifs: Geometric shape. |
 | `wachigai` name | Anneaux enlacés | 輪違い (わちがい) | Linked rings |
 | `wachigai-ju` name | Croix d’anneaux enlacés | 輪違い十 (わちがいじゅう) | Linked-ring cross |
 | `maru-ni-wachigai` name | Anneaux enlacés dans un cercle | 丸に輪違い (まるにわちがい) | Linked rings in a circle |

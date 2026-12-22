@@ -16,6 +16,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ura-karahana` name | Rückseite einer Arabeskenblüte | 裏唐花 (うらからはな) | Back of an arabesque flower |
 | `karahana-fusen-ryo` name | Arabeskenblüte mit schwebender Bordüre | 唐花浮線綾 (からはなふせんりょう) | Arabesque flower with a floating figured border |
 | `chuwa-ni-karahana` name | Arabeskenblüte im mittleren Ring | 中輪に唐花 (ちゅうわにからはな) | Arabesque flower in a medium ring (chūwa) |
-| `itowa-ni-mutsu-karahana` name | Sechsblättrige Arabeskenblüte im fadenfeinen Ring | 糸輪に六つ唐花 (いとわにむつからはな) | Six-petalled arabesque flower in a thread ring |
+| `itowa-ni-mutsu-karahana` name | Sechsblättrige Arabeskenblüte im Fadenring | 糸輪に六つ唐花 (いとわにむつからはな) | Six-petalled arabesque flower in a thread ring |
 | `mitsuwari-karahana` name | Drei geteilte Arabeskenblüten | 三つ割り唐花 (みつわりからはな) | Three split arabesque flowers |
 | `ken-karahana` name | Arabeskenblüte mit Schwert | 剣唐花 (けんからはな) | Sword arabesque flower |

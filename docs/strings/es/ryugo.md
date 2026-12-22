@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `ryugo` | Carrete de cuerda (ryūgo) | 輪鼓 (りゅうご) | String-spun spool (ryūgo) |
-| family `ryugo` description | La forma básica de esta familia es «Carrete de cuerda». Motivos: Juguetes y juegos. | この系統の基本の紋は「輪鼓」です。題材はおもちゃや遊びです。 | The base crest of this family is “String-spun spool”. Motifs: Toy and game. |
+| family `ryugo` description | La forma básica de esta familia es «Carrete de cuerda». Temas: Juguetes y juegos. | この系統の基本の紋は「輪鼓」です。題材はおもちゃや遊びです。 | The base crest of this family is “String-spun spool”. Motifs: Toy and game. |
 | `ryugo` name | Carrete de cuerda | 輪鼓 (りゅうご) | String-spun spool |
 | `mutsu-kasane-ryugo` name | Seis carretes de cuerda superpuestos en un hexágono | 六つ重ね輪鼓 (むつかさねりゅうご) | Six string-spun spools in a hexagon |
 | `maru-ni-ryugo` name | Carrete de cuerda en un círculo | 丸に輪鼓 (まるにりゅうご) | String-spun spool in a circle |

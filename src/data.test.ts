@@ -48,6 +48,12 @@ describe("the vocabulary", () => {
     }
   });
 
+  it("names a crest's origin in every language", () => {
+    expect(termName("book", "en")).toBe("From the book");
+    expect(termName("variant", "de")).toBe("Variante");
+    for (const lang of LANGUAGES) expect(termName("book", lang), lang).not.toBe("book");
+  });
+
   it("looks a term up by its id", () => {
     expect(term("tomoe")?.ja).toBe("巴");
     expect(term("ring-thin")?.ja).toBe("細輪");

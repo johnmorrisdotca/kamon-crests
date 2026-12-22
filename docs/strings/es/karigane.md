@@ -5,19 +5,19 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `karigane` | Ganso salvaje | 雁金 (かりがね) | Wild goose |
-| family `karigane` description | La forma básica de esta familia es «Ganso salvaje». Motivos: Ave. | この系統の基本の紋は「雁金」です。題材は鳥です。 | The base crest of this family is “Wild goose”. Motifs: Bird. |
+| family `karigane` description | La forma básica de esta familia es «Ganso salvaje». Temas: Ave. | この系統の基本の紋は「雁金」です。題材は鳥です。 | The base crest of this family is “Wild goose”. Motifs: Bird. |
 | `karigane` name | Ganso salvaje | 雁金 (かりがね) | Wild goose |
-| `kokumochi-musubi-karigane` name | Ganso silvestre anudado sobre un disco negro | 石持ち結び雁金 (こくもちむすびかりがね) | Knotted wild goose on a black disc |
-| `musubi-karigane` name | Ganso silvestre anudado | 結び雁金 (むすびかりがね) | Knotted wild goose |
+| `kokumochi-musubi-karigane` name | Ganso salvaje anudado sobre disco negro | 石持ち結び雁金 (こくもちむすびかりがね) | Knotted wild goose on a black disc |
+| `musubi-karigane` name | Ganso salvaje anudado | 結び雁金 (むすびかりがね) | Knotted wild goose |
 | `tobi-gan` name | Ganso en vuelo | 飛び雁 (とびがん) | Flying goose |
 | `daizen-karigane` name | Gansos salvajes de los Daizen | 大膳雁金 (だいぜんかりがね) | Daizen wild geese |
 | `kanawa-karigane` name | Gansos salvajes entrelazados | 金輪雁金 (かなわかりがね) | Interlaced wild geese |
 | `kumiawase-mitsu-karigane` name | Tres gansos salvajes unidos | 組合せ三つ雁金 (くみあわせみつかりがね) | Three wild geese joined together |
 | `itsutsu-karigane` name | Cinco gansos salvajes | 五つ雁金 (いつつかりがね) | Five wild geese |
 | `maru-ni-karigane` name | Ganso salvaje en un círculo | 丸に雁金 (まるにかりがね) | Wild goose in a circle |
-| `maru-ni-musubi-karigane` name | Ganso silvestre anudado en un círculo | 丸に結び雁金 (まるにむすびかりがね) | Knotted wild goose in a circle |
+| `maru-ni-musubi-karigane` name | Ganso salvaje anudado en un círculo | 丸に結び雁金 (まるにむすびかりがね) | Knotted wild goose in a circle |
 | `chu-mitsu-karigane` name | Tres gansos salvajes, tamaño medio | 中三つ雁金 (ちゅうみつかりがね) | Medium three wild geese |
-| `hosowa-ni-niwa-karigane` name | Dos gansos silvestres en un anillo fino | 細輪に二羽雁金 (ほそわににわかりがね) | Two wild geese in a thin ring |
+| `hosowa-ni-niwa-karigane` name | Dos gansos salvajes en un aro fino | 細輪に二羽雁金 (ほそわににわかりがね) | Two wild geese in a thin ring |
 | `mukai-hashiai-karigane` name | Gansos enfrentados, con los picos unidos | 向かい嘴合い雁金 (むかいはしあいかりがね) | Facing geese, beaks joined |
 | `sanba-gan` name | Tres gansos en vuelo | 三羽雁 (さんばがん) | Three flying geese |
 | `sanba-karigane` name | Tres gansos en vuelo | 三羽雁金 (さんばかりがね) | Three geese in flight |

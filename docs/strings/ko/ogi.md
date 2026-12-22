@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | ko | 日本語 | English |
 | --- | --- | --- | --- |
 | family `ogi` | 쥘부채 | 扇 (おうぎ) | Folding fan |
-| family `ogi` description | 이 계열의 기본 무늬는 ‘쥘부채’입니다. 소재는 물건입니다. | この系統の基本の紋は「扇」です。題材は物です。 | The base crest of this family is “Open fan”. Motifs: Object. |
+| family `ogi` description | 이 계통의 기본 무늬는 ‘쥘부채’입니다. 소재는 물건입니다. | この系統の基本の紋は「扇」です。題材は物です。 | The base crest of this family is “Open fan”. Motifs: Object. |
 | `ogi` name | 쥘부채 | 扇 (おうぎ) | Open fan |
 | `gangi-ogi` name | 계단 모양 쥘부채 | 雁木扇 (がんぎおうぎ) | Stepped folding fan |
 | `genji-hi-ogi` name | 겐지 편백 부채 | 源氏檜扇 (げんじひおうぎ) | Genji cypress fan |
@@ -16,21 +16,21 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `nusa-ogi` name | 술 늘어진 쥘부채 | 幣扇 (ぬさおうぎ) | Folding fan with trailing tassels |
 | `ogi-cho` name | 쥘부채 나비 | 扇蝶 (おうぎちょう) | Fan butterfly |
 | `mitsu-kumiawase-ogi` name | 맞물린 쥘부채 셋 | 三つ組合せ扇 (みつくみあわせおうぎ) | Three folding fans joined together |
-| `itsutsu-chukei-ogi` name | 반쯤 펼친 부채 다섯 개 | 五つ中啓扇 (いつつちゅうけいおうぎ) | Five half-open fans |
-| `itsutsu-ogi` name | 부채 다섯 개 | 五つ扇 (いつつおうぎ) | Five fans |
+| `itsutsu-chukei-ogi` name | 반쯤 펼친 쥘부채 다섯 | 五つ中啓扇 (いつつちゅうけいおうぎ) | Five half-open fans |
+| `itsutsu-ogi` name | 쥘부채 다섯 | 五つ扇 (いつつおうぎ) | Five fans |
 | `mutsu-ogi` name | 쥘부채 여섯 | 六つ扇 (むつおうぎ) | Six fans |
 | `ogi-guruma` name | 쥘부채 수레바퀴 | 扇車 (おうぎぐるま) | Folding-fan wheel |
 | `maru-ni-gohonbone-ogi` name | 원 안의 살 다섯 쥘부채 | 丸に五本骨扇 (まるにごほんぼねおうぎ) | Five-rib fan in a circle |
-| `mitsu-ogi` name | 접부채 세 개 | 三つ扇 (みつおうぎ) | Three folding fans |
+| `mitsu-ogi` name | 쥘부채 셋 | 三つ扇 (みつおうぎ) | Three folding fans |
 | `chigai-ogi` name | 엇갈린 쥘부채 둘 | 違い扇 (ちがいおうぎ) | Two crossed folding fans |
-| `maru-ni-chigai-ogi` name | 원 안의 엇갈린 접부채 두 개 | 丸に違い扇 (まるにちがいおうぎ) | Two crossed folding fans in a circle |
+| `maru-ni-chigai-ogi` name | 원 안의 엇갈린 쥘부채 둘 | 丸に違い扇 (まるにちがいおうぎ) | Two crossed folding fans in a circle |
 | `kasane-ogi` name | 겹친 쥘부채 둘 | 重ね扇 (かさねおうぎ) | Two overlapping folding fans |
 | `maru-ni-nihon-ogi` name | 원 안의 쥘부채 둘 | 丸に二本扇 (まるににほんおうぎ) | Two folding fans in a circle |
 | `nakahiraki-chigai-ogi` name | 반쯤 펼친 엇갈린 쥘부채 둘 | 中開き違い扇 (なかひらきちがいおうぎ) | Two crossed half-open folding fans |
 | `ogi-bishi` name | 쥘부채 마름모 | 扇菱 (おうぎびし) | Folding-fan lozenge |
-| `mitsu-suehiro` name | 스에히로 부채 세 개 | 三つ末広 (みつすえひろ) | Three suehiro fans |
+| `mitsu-suehiro` name | 스에히로 부채 셋 | 三つ末広 (みつすえひろ) | Three suehiro fans |
 | `sanbon-chigai-ogi` name | 엇갈린 쥘부채 셋 | 三本違い扇 (さんぼんちがいおうぎ) | Three crossed folding fans |
 | `igeta-ogi` name | 우물 틀 안의 쥘부채 | 井桁扇 (いげたおうぎ) | Folding fans in a well frame |
 | `akita-hana-ogi` name | 아키타 꽃 쥘부채 | 秋田花扇 (あきたはなおうぎ) | Akita flower fan |
 | `hinomaru-ogi` name | 히노마루 쥘부채 | 日の丸扇 (ひのまるおうぎ) | Sun-disc fan |
-| `maru-ni-hinomaru-ogi` name | 원 안의 해 원무늬 부채 | 丸に日の丸扇 (まるにひのまるおうぎ) | Sun-disc fan in a circle |
+| `maru-ni-hinomaru-ogi` name | 원 안의 히노마루 쥘부채 | 丸に日の丸扇 (まるにひのまるおうぎ) | Sun-disc fan in a circle |

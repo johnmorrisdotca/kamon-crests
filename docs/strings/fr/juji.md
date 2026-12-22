@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `juji` | Croix | 十字 (じゅうじ) | Cross |
-| family `juji` description | La forme de base de cette famille est « Croix simple ». Motifs : Forme géométrique. | この系統の基本の紋は「十文字」です。題材は図形です。 | The base crest of this family is “Plain cross”. Motifs: Geometric shape. |
+| family `juji` description | Forme de base de cette famille : Croix simple. Motifs : Forme géométrique. | この系統の基本の紋は「十文字」です。題材は図形です。 | The base crest of this family is “Plain cross”. Motifs: Geometric shape. |
 | `jumonji` name | Croix simple | 十文字 (じゅうもんじ) | Plain cross |
 | `kurusu` name | Croix fleurie dans un anneau | クルス (くるす) | Floral cross in a ring |
 | `maruji-no-jumonji` name | Croix aux traits arrondis | 丸字の十文字 (まるじのじゅうもんじ) | Round-character cross |

@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `kama` | Faucille | 鎌 (かま) | Sickle |
-| family `kama` description | La forme de base de cette famille est « Deux faucilles opposées ». Motifs : Outil. | この系統の基本の紋は「二つ鎌」です。題材は道具です。 | The base crest of this family is “Two opposed sickles”. Motifs: Tool. |
+| family `kama` description | Forme de base de cette famille : Deux faucilles opposées. Motifs : Outil. | この系統の基本の紋は「二つ鎌」です。題材は道具です。 | The base crest of this family is “Two opposed sickles”. Motifs: Tool. |
 | `futatsu-kama` name | Deux faucilles opposées | 二つ鎌 (ふたつかま) | Two opposed sickles |
 | `maru-ni-hitotsu-kama` name | Une faucille à cordon dans un cercle | 丸に一つ鎌 (まるにひとつかま) | Single corded sickle in a circle |
 | `hitotsu-kama` name | Une faucille à cordon | 一つ鎌 (ひとつがま) | Single corded sickle |

@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `rinpo` | Roue du Dharma (rinpō) | 輪宝 (りんぽう) | Dharma wheel (rinpo) |
-| family `rinpo` description | La forme de base de cette famille est « Roue du Dharma modifiée ». Motifs : Objet, Motif religieux ou porte-bonheur. | この系統の基本の紋は「輪宝崩し」です。題材は物、信仰や縁起です。 | The base crest of this family is “Altered Dharma wheel”. Motifs: Object, Religious or lucky motif. |
+| family `rinpo` description | Forme de base de cette famille : Roue du Dharma modifiée. Motifs : Objet, Motif religieux ou porte-bonheur. | この系統の基本の紋は「輪宝崩し」です。題材は物、信仰や縁起です。 | The base crest of this family is “Altered Dharma wheel”. Motifs: Object, Religious or lucky motif. |
 | `rinpo-kuzushi` name | Roue du Dharma modifiée | 輪宝崩し (りんぽうくずし) | Altered Dharma wheel |
 | `itsutsu-rinpo` name | Roue du Dharma à cinq rayons | 五つ輪宝 (いつつりんぽう) | Five-spoked Dharma wheel |
 | `ken-rinpo` name | Roue du Dharma à épée | 剣輪宝 (けんりんぽう) | Sword Dharma wheel |

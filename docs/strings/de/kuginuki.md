@@ -14,4 +14,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futatsu-kugishime-kannuki` name | Zwei verbundene Nagelzieher mit eingeschlagenem Querbalken | 二つ釘締め環抜き (ふたつくぎしめかんぬき) | Two linked nail pullers with a bar driven through |
 | `itowa-ni-kasane-kuginuki` name | Übereinanderliegende Nagelzieher im Fadenring | 糸輪に重ね釘抜 (いとわにかさねくぎぬき) | Layered nail pullers in a thin ring |
 | `kuginuki-kuzushi` name | Verflochtene rechteckige Nagelzieher | 釘抜崩し (くぎぬきくずし) | Interlaced rectangular nail pullers |
-| `maru-ni-kasane-kuginuki` name | Überlagerte Nagelzieher im Kreis | 丸に重ね釘抜 (まるにかさねくぎぬき) | Layered nail pullers in a circle |
+| `maru-ni-kasane-kuginuki` name | Übereinanderliegende Nagelzieher im Kreis | 丸に重ね釘抜 (まるにかさねくぎぬき) | Layered nail pullers in a circle |

@@ -5,9 +5,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | zh-Hant | 日本語 | English |
 | --- | --- | --- | --- |
 | family `ikari` | 錨 | 錨 (いかり) | Anchor |
-| family `ikari` description | 這一族的基本紋樣是「中圈內的一枚錨」。題材：交通工具。 | この系統の基本の紋は「中輪に一つ錨」です。題材は乗り物です。 | The base crest of this family is “Anchor in a ring”. Motifs: Vehicle. |
+| family `ikari` description | 這一類別的基本紋樣是「中圈內的一枚錨」。題材：交通工具。 | この系統の基本の紋は「中輪に一つ錨」です。題材は乗り物です。 | The base crest of this family is “Anchor in a ring”. Motifs: Vehicle. |
 | `chuwa-ni-hitotsu-ikari` name | 中圈內的一枚錨 | 中輪に一つ錨 (ちゅうわにひとついかり) | Anchor in a ring |
-| `hitotsu-tsuna-ikari` name | 繩繫錨 | 一つ綱錨 (ひとつつないかり) | Anchor tied with rope |
+| `hitotsu-tsuna-ikari` name | 一枚帶繩的錨 | 一つ綱錨 (ひとつつないかり) | Anchor tied with rope |
 | `mitsu-tsuna-ikari` name | 三枚帶繩的錨 | 三つ綱錨 (みつつないかり) | Three anchors with rope |
-| `mitsu-wari-ikari` name | 三把剖分錨 | 三つ割り錨 (みつわりいかり) | Three split anchors |
-| `yotsu-ikari` name | 四把錨 | 四つ錨 (よついかり) | Four anchors |
+| `mitsu-wari-ikari` name | 三等分的錨 | 三つ割り錨 (みつわりいかり) | Three split anchors |
+| `yotsu-ikari` name | 四枚錨 | 四つ錨 (よついかり) | Four anchors |

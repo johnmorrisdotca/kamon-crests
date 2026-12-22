@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `kuginuki` | Sacaclavos | 釘抜 (くぎぬき) | Nail puller |
-| family `kuginuki` description | La forma básica de esta familia es «Sacaclavos». Motivos: Herramienta. | この系統の基本の紋は「釘抜」です。題材は道具です。 | The base crest of this family is “Nail-puller”. Motifs: Tool. |
+| family `kuginuki` description | La forma básica de esta familia es «Sacaclavos». Temas: Herramienta. | この系統の基本の紋は「釘抜」です。題材は道具です。 | The base crest of this family is “Nail-puller”. Motifs: Tool. |
 | `kuginuki` name | Sacaclavos | 釘抜 (くぎぬき) | Nail-puller |
 | `uchishime-kannuki` name | Sacaclavos atravesado por una barra encajada | 打ち締め環抜き (うちしめかんぬき) | Nail puller with a bar driven through |
 | `maru-ni-kuginuki` name | Sacaclavos en un círculo | 丸に釘抜 (まるにくぎぬき) | Nail-puller in a circle |

@@ -14,6 +14,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-sumitate-manji` name | Manji über Eck im Kreis | 丸に隅立て万字 (まるにすみたてまんじ) | Corner-up manji in a circle |
 | `migi-manji` name | Rechtes Manji | 右万字 (みぎまんじ) | Right manji |
 | `maru-ni-hidari-manji` name | Linkes Manji im Kreis | 丸に左万字 (まるにひだりまんじ) | Left manji in a circle |
-| `maru-ni-migi-manji` name | Rechtsgewandtes Manji im Kreis | 丸に右万字 (まるにみぎまんじ) | Right manji in a circle |
+| `maru-ni-migi-manji` name | Rechtes Manji im Kreis | 丸に右万字 (まるにみぎまんじ) | Right manji in a circle |
 | `mitsu-kumiawase-manji-kuzushi` name | Drei verbundene, aufgelöste Manji | 三つ組合せ卍崩し (みつくみあわせまんじくずし) | Three joined loose manji |
 | `yotsu-kumiai-manji` name | Vier verbundene Manji | 四つ組み合い万字 (よつくみあいまんじ) | Four joined manji |

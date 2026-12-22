@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | ko | 日本語 | English |
 | --- | --- | --- | --- |
 | family `kutsuwa` | 재갈 | 轡 (くつわ) | Horse bit |
-| family `kutsuwa` description | 이 계열의 기본 무늬는 ‘굵은 재갈’입니다. 소재는 탈것, 도구입니다. | この系統の基本の紋は「太轡」です。題材は乗り物、道具です。 | The base crest of this family is “Thick horse bit”. Motifs: Vehicle, Tool. |
+| family `kutsuwa` description | 이 계통의 기본 무늬는 ‘굵은 재갈’입니다. 소재는 탈것, 도구입니다. | この系統の基本の紋は「太轡」です。題材は乗り物、道具です。 | The base crest of this family is “Thick horse bit”. Motifs: Vehicle, Tool. |
 | `futo-kutsuwa` name | 굵은 재갈 | 太轡 (ふとくつわ) | Thick horse bit |
 | `hana-kutsuwa` name | 꽃 재갈 | 花轡 (はなくつわ) | Flower horse bit |
 | `kaku-kutsuwa` name | 네모 재갈 | 角轡 (かくくつわ) | Square horse bit |

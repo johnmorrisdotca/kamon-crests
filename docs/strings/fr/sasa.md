@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `sasa` | Bambou nain | 笹 (ささ) | Bamboo grass |
-| family `sasa` description | La forme de base de cette famille est « Neuf feuilles de bambou nain ». Motifs : Herbes et feuilles. | この系統の基本の紋は「九枚笹」です。題材は草や葉です。 | The base crest of this family is “Nine bamboo-grass leaves”. Motifs: Grass and leaf. |
+| family `sasa` description | Forme de base de cette famille : Neuf feuilles de bambou nain. Motifs : Herbes et feuilles. | この系統の基本の紋は「九枚笹」です。題材は草や葉です。 | The base crest of this family is “Nine bamboo-grass leaves”. Motifs: Grass and leaf. |
 | `kumai-zasa` name | Neuf feuilles de bambou nain | 九枚笹 (くまいざさ) | Nine bamboo-grass leaves |
 | `sanmai-kuma-zasa` name | Trois feuilles de bambou nain kuma | 三枚熊笹 (さんまいくまざさ) | Three bear bamboo-grass leaves |
 | `sasa-guruma` name | Roue de bambou nain | 笹車 (ささぐるま) | Bamboo-grass wheel |
@@ -14,7 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-kumai-zasa` name | Neuf feuilles de bambou nain dans un cercle | 丸に九枚笹 (まるにくまいざさ) | Nine bamboo-grass leaves in a circle |
 | `yukimochi-kuma-zasa` name | Bambou nain kuma chargé de neige | 雪持ち熊笹 (ゆきもちくまざさ) | Snow-laden bear bamboo grass |
 | `yukimochi-ne-zasa` name | Bambou nain à racines chargé de neige | 雪持ち根笹 (ゆきもちねざさ) | Snow-laden root bamboo grass |
-| `maru-ni-yukimochi-ne-zasa` name | Bambou nain enneigé avec racines dans un cercle | 丸に雪持ち根笹 (まるにゆきもちねざさ) | Snow-laden root bamboo grass in a circle |
+| `maru-ni-yukimochi-ne-zasa` name | Bambou nain à racines chargé de neige dans un cercle | 丸に雪持ち根笹 (まるにゆきもちねざさ) | Snow-laden root bamboo grass in a circle |
 | `maru-ni-mitsu-sasa` name | Trois rameaux de bambou nain dans un cercle | 丸に三つ笹 (まるにみつささ) | Three bamboo-grass sprays in a circle |
 | `musubi-sasa` name | Feuilles de bambou nain nouées | 結び笹 (むすびささ) | Tied bamboo-grass leaves |
 | `sasa-bishi` name | Losange de bambou nain | 笹菱 (ささびし) | Bamboo-grass lozenge |

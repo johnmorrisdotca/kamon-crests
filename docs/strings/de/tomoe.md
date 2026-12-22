@@ -21,7 +21,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `suji-iri-mitsu-domoe` name | Drei gerippte Tomoe | 筋入り三つ巴 (すじいりみつどもえ) | Three ribbed tomoe |
 | `migi-mitsu-tomoe` name | Rechtes Drei-Tomoe | 右三つ巴 (みぎみつどもえ) | Right three-comma tomoe |
 | `maru-ni-hidari-futatsu-tomoe` name | Linkes Zwei-Tomoe im Kreis | 丸に左二つ巴 (まるにひだりふたつどもえ) | Left two-comma tomoe in a circle |
-| `maru-ni-migi-futatsu-tomoe` name | Zwei rechtsdrehende Tomoe im Kreis | 丸に右二つ巴 (まるにみぎふたつどもえ) | Right two-comma tomoe in a circle |
+| `maru-ni-migi-futatsu-tomoe` name | Rechtes Zwei-Tomoe im Kreis | 丸に右二つ巴 (まるにみぎふたつどもえ) | Right two-comma tomoe in a circle |
 | `wachigai-tomoe` name | Zwei verflochtene Tomoe-Ringe | 輪違い巴 (わちがいともえ) | Two interlaced tomoe rings |
 | `kanawa-tomoe` name | Drei ineinandergreifende Metallring-Tomoe | 金輪巴 (かなわともえ) | Three interlaced metal-ring tomoe |
 | `mitsuyori-hitotsu-tomoe` name | Drei zusammengestellte Einzel-Tomoe | 三つ寄り一つ巴 (みつよりひとつどもえ) | Three gathered single-comma tomoe |

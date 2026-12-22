@@ -5,9 +5,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `sakura` | Fleur de cerisier | 桜 (さくら) | Cherry blossom |
-| family `sakura` description | La forme de base de cette famille est « Cerisier de montagne ». Motifs : Fleur, Arbre. | この系統の基本の紋は「山桜」です。題材は花、木です。 | The base crest of this family is “Mountain cherry”. Motifs: Flower, Tree. |
+| family `sakura` description | Forme de base de cette famille : Cerisier de montagne. Motifs : Fleur, Arbre. | この系統の基本の紋は「山桜」です。題材は花、木です。 | The base crest of this family is “Mountain cherry”. Motifs: Flower, Tree. |
 | `yamazakura` name | Cerisier de montagne | 山桜 (やまざくら) | Mountain cherry |
-| `fusen-zakura` name | Fleur de cerisier à motif flottant | 浮線桜 (ふせんざくら) | Floating-pattern cherry blossom |
+| `fusen-zakura` name | Fleur de cerisier à lignes flottantes | 浮線桜 (ふせんざくら) | Floating-pattern cherry blossom |
 | `chu-kage-kara-zakura` name | Fleur de cerisier chinois en contour moyen | 中陰唐桜 (ちゅうかげからざくら) | Kara cherry blossom in middle shadow |
 | `chu-kage-sakura` name | Fleur de cerisier en contour moyen | 中陰桜 (ちゅうかげざくら) | Cherry blossom in middle shadow |
 | `chu-kage-ura-sakura` name | Revers d’une fleur de cerisier en contour moyen | 中陰裏桜 (ちゅうかげうらざくら) | Back of a cherry blossom in middle shadow |

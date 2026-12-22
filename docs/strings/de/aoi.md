@@ -16,11 +16,11 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `aoi-guruma` name | Stockrosenrad | 葵車 (あおいぐるま) | Hollyhock wheel |
 | `mutsu-aoi-guruma` name | Sechs Stockrosen im Rad | 六つ葵車 (むつあおいぐるま) | Six hollyhocks in a wheel |
 | `maru-ni-mitsuba-aoi` name | Drei Stockrosenblätter im Kreis | 丸に三つ葉葵 (まるにみつばあおい) | Three hollyhock leaves in a circle |
-| `hosowa-ni-hana-tachi-aoi` name | Aufrechte blühende Stockrose im dünnen Ring | 細輪に花立ち葵 (ほそわにはなたちあおい) | Flowering standing hollyhock in a fine ring |
+| `hosowa-ni-hana-tachi-aoi` name | Stehende blühende Stockrose im dünnen Ring | 細輪に花立ち葵 (ほそわにはなたちあおい) | Flowering standing hollyhock in a fine ring |
 | `matsuba-aoi` name | Stockrose mit Kiefernnadeln | 松葉葵 (まつばあおい) | Pine-needle hollyhock |
 | `tachi-aoi` name | Stehende Stockrose | 立ち葵 (たちあおい) | Standing hollyhock |
 | `maru-ni-tachi-aoi` name | Stehende Stockrose im Kreis | 丸に立ち葵 (まるにたちあおい) | Standing hollyhock in a circle |
-| `tachi-aoi-bishi` name | Raute aus aufrechter Stockrose | 立ち葵菱 (たちあおいびし) | Standing hollyhock lozenge |
+| `tachi-aoi-bishi` name | Raute aus stehender Stockrose | 立ち葵菱 (たちあおいびし) | Standing hollyhock lozenge |
 | `itowa-ni-itsutsu-ura-aoi` name | Fünf rückseitige Stockrosen im Fadenring | 糸輪に五つ裏葵 (いとわにいつつうらあおい) | Five reverse hollyhocks in a thread ring |
 | `ken-mitsu-aoi` name | Drei Stockrosenblätter mit Schwertern | 剣三つ葵 (けんみつあおい) | Three hollyhock leaves with swords |
 | `mizu-ni-aoi` name | Stockrose im fließenden Wasser | 水に葵 (みずにあおい) | Hollyhock in running water |

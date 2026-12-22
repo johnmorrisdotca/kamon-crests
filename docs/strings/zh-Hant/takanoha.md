@@ -5,18 +5,18 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | zh-Hant | 日本語 | English |
 | --- | --- | --- | --- |
 | family `takanoha` | 鷹羽 | 鷹の羽 (たかのは) | Hawk feather |
-| family `takanoha` description | 這一族的基本紋樣是「交叉的鷹羽」。題材：鳥。 | この系統の基本の紋は「違い鷹の羽」です。題材は鳥です。 | The base crest of this family is “Crossed hawk feathers”. Motifs: Bird. |
+| family `takanoha` description | 這一類別的基本紋樣是「交叉的鷹羽」。題材：鳥。 | この系統の基本の紋は「違い鷹の羽」です。題材は鳥です。 | The base crest of this family is “Crossed hawk feathers”. Motifs: Bird. |
 | `chigai-takanoha` name | 交叉的鷹羽 | 違い鷹の羽 (ちがいたかのは) | Crossed hawk feathers |
-| `daki-iri-takanoha` name | 交錯摺端斑鷹羽 | 抱き入り鷹の羽 (だきいりたかのは) | Crossed spotted hawk feathers with folded ends |
+| `daki-iri-takanoha` name | 交叉摺端斑鷹羽 | 抱き入り鷹の羽 (だきいりたかのは) | Crossed spotted hawk feathers with folded ends |
 | `daki-iri-takanoha` description | 兩片交錯羽毛的分區內布滿圓斑。兩個摺端都露在左邊。 | 交差した二枚の羽の区切りに丸い斑を入れます。左には二つの折り返しが見えます。 | Round spots fill the panels of two crossed feathers. The two folded ends remain visible on the left. |
-| `geishu-takanoha` name | 藝州交錯鷹羽 | 芸州鷹の羽 (げいしゅうたかのは) | Geishū crossed hawk feathers |
+| `geishu-takanoha` name | 藝州交叉鷹羽 | 芸州鷹の羽 (げいしゅうたかのは) | Geishū crossed hawk feathers |
 | `geishu-takanoha` description | 兩片羽毛在環內交叉。白線隔開的各區內都有捲紋。 | 輪の中で羽が二枚交差します。白い線で区切った羽弁に渦を入れます。 | Two feathers cross inside the ring. Curled marks fill the panels between the white divisions. |
 | `kokumochi-chigai-takanoha` name | 黑圓底上交叉的鷹羽 | 石持ち違い鷹の羽 (こくもちちがいたかのは) | Crossed hawk feathers in a solid disc |
 | `sanmai-chigai-takanoha` name | 三枚交叉的鷹羽 | 三枚違い鷹の羽 (さんまいちがいたかのは) | Three crossed hawk feathers |
 | `maru-ni-chigai-takanoha` name | 圓框內交叉的鷹羽 | 丸に違い鷹の羽 (まるにちがいたかのは) | Crossed hawk feathers in a circle |
 | `maru-ni-hitotsu-takanoha` name | 圓框內的一枚鷹羽 | 丸に一つ鷹の羽 (まるにひとつたかのは) | One hawk feather in a circle |
 | `daki-takanoha` name | 相抱的鷹羽 | 抱き鷹の羽 (だきたかのは) | Embracing hawk feathers |
-| `maru-ni-daki-takanoha` name | 圓內相抱鷹羽 | 丸に抱き鷹の羽 (まるにだきたかのは) | Embracing hawk feathers in a circle |
+| `maru-ni-daki-takanoha` name | 圓框內相抱的鷹羽 | 丸に抱き鷹の羽 (まるにだきたかのは) | Embracing hawk feathers in a circle |
 | `maru-ni-narabi-takanoha` name | 圓框內並排的兩枚鷹羽 | 丸に並び鷹の羽 (まるにならびたかのは) | Two hawk feathers side by side in a circle |
 | `fusen-takanoha` name | 浮線鷹羽 | 浮線鷹の羽 (ふせんたかのは) | Floating-line hawk feathers |
 | `maru-ni-sanmai-takanoha` name | 圓框內的三枚鷹羽 | 丸に三枚鷹の羽 (まるにさんまいたかのは) | Three hawk feathers in a circle |

@@ -13,7 +13,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sumitate-hoso-izutsu` name | Schlanke Brunneneinfassung über Eck | 隅立て細井筒 (すみたてほそいづつ) | Thin well curb on point |
 | `sumitate-izutsu` name | Brunneneinfassung über Eck | 隅立て井筒 (すみたていづつ) | Well curb on point |
 | `maru-ni-izutsu` name | Brunneneinfassung im Kreis | 丸に井筒 (まるにいづつ) | Well curb in a circle |
-| `maru-ni-sumitate-izutsu` name | Auf die Spitze gestellter Brunnenrahmen im Kreis | 丸に隅立て井筒 (まるにすみたていづつ) | Well curb on point in a circle |
+| `maru-ni-sumitate-izutsu` name | Brunneneinfassung über Eck im Kreis | 丸に隅立て井筒 (まるにすみたていづつ) | Well curb on point in a circle |
 | `fusen-izutsu` name | Brunneneinfassung mit Schwebelinien | 浮線井筒 (ふせんいづつ) | Floating-line well curb |
 | `kara-izutsu` name | Chinesische Brunneneinfassung | 唐井筒 (からいづつ) | Chinese-style well curb |
 | `wachigai-i` name | Verbundene Brunnenbänder | 輪違い井 (わちがいい) | Linked well bands |

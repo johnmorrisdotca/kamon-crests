@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `asa` | Cáñamo | 麻 (あさ) | Hemp |
-| family `asa` description | La forma básica de esta familia es «Hoja de cáñamo». Motivos: Hierbas y hojas. | この系統の基本の紋は「麻の葉」です。題材は草や葉です。 | The base crest of this family is “Hemp leaf”. Motifs: Grass and leaf. |
+| family `asa` description | La forma básica de esta familia es «Hoja de cáñamo». Temas: Hierbas y hojas. | この系統の基本の紋は「麻の葉」です。題材は草や葉です。 | The base crest of this family is “Hemp leaf”. Motifs: Grass and leaf. |
 | `asa-no-ha` name | Hoja de cáñamo | 麻の葉 (あさのは) | Hemp leaf |
 | `hoso-asa-no-ha` name | Hoja de cáñamo estrecha | 細麻の葉 (ほそあさのは) | Slender hemp leaf |
 | `nama-no-asa-no-ha-kuzushi` name | Hoja natural de cáñamo estilizada | 生の麻の葉崩し (なまのあさのはくずし) | Stylized natural hemp leaf |

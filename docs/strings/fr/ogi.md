@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `ogi` | Éventail pliant | 扇 (おうぎ) | Folding fan |
-| family `ogi` description | La forme de base de cette famille est « Éventail ouvert ». Motifs : Objet. | この系統の基本の紋は「扇」です。題材は物です。 | The base crest of this family is “Open fan”. Motifs: Object. |
+| family `ogi` description | Forme de base de cette famille : Éventail ouvert. Motifs : Objet. | この系統の基本の紋は「扇」です。題材は物です。 | The base crest of this family is “Open fan”. Motifs: Object. |
 | `ogi` name | Éventail ouvert | 扇 (おうぎ) | Open fan |
 | `gangi-ogi` name | Éventail pliant en gradins | 雁木扇 (がんぎおうぎ) | Stepped folding fan |
 | `genji-hi-ogi` name | Éventail de cyprès des Genji | 源氏檜扇 (げんじひおうぎ) | Genji cypress fan |

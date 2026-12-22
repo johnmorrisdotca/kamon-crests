@@ -5,17 +5,17 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | ko | 日本語 | English |
 | --- | --- | --- | --- |
 | family `kikko` | 귀갑 | 亀甲 (きっこう) | Tortoise shell |
-| family `kikko` description | 이 계열의 기본 무늬는 ‘귀갑’입니다. 소재는 무늬, 기하학 도형입니다. | この系統の基本の紋は「亀甲」です。題材は模様、図形です。 | The base crest of this family is “Tortoise shell”. Motifs: Pattern, Geometric shape. |
+| family `kikko` description | 이 계통의 기본 무늬는 ‘귀갑’입니다. 소재는 무늬, 기하학 도형입니다. | この系統の基本の紋は「亀甲」です。題材は模様、図形です。 | The base crest of this family is “Tortoise shell”. Motifs: Pattern, Geometric shape. |
 | `kikko` name | 귀갑 | 亀甲 (きっこう) | Tortoise shell |
-| `chuwa-ni-wari-kikko` name | 중간 굵기 테두리 안의 갈라진 거북등 | 中輪に割り亀甲 (ちゅうわにわりきっこう) | Split tortoise shell in a medium ring |
+| `chuwa-ni-wari-kikko` name | 중간 고리 안의 나눈 귀갑 | 中輪に割り亀甲 (ちゅうわにわりきっこう) | Split tortoise shell in a medium ring |
 | `kikko-hanabishi` name | 귀갑 안의 둥근 꽃마름모 | 亀甲花菱 (きっこうはなびし) | Flower lozenge in a roundel and tortoise shell |
 | `sorikata-kikko-kuzushi` name | 휘어서 열린 귀갑 | 反り形亀甲崩し (そりかたきっこうくずし) | Open curved tortoise shell |
-| `uneri-kikko` name | 굽이치는 거북등 | うねり亀甲 (うねりきっこう) | Winding tortoise shell |
+| `uneri-kikko` name | 굽이치는 귀갑 | うねり亀甲 (うねりきっこう) | Winding tortoise shell |
 | `bishamon-kikko` name | 비샤몬 귀갑 | 毘沙門亀甲 (びしゃもんきっこう) | Bishamon tortoise shell |
 | `mitsu-kikko-kuzushi` name | 열린 귀갑 셋 | 三つ亀甲崩し (みつきっこうくずし) | Three open tortoise shells |
-| `mitsumori-kikko` name | 육각형 세 개 | 三つ盛り亀甲 (みつもりきっこう) | Three hexagons |
+| `mitsumori-kikko` name | 모아 놓은 귀갑 셋 | 三つ盛り亀甲 (みつもりきっこう) | Three hexagons |
 | `mitsuyori-kikko-mochi` name | 둥근 구멍을 둔 귀갑 셋 | 三つ寄り亀甲持ち (みつよりきっこうもち) | Three gathered tortoise shells with round openings |
-| `ore-no-mitsu-kumi-kikko` name | 굽혀 맞물린 거북등 세 개 | 折れの三つ組亀甲 (おれのみつくみきっこう) | Bent three interlocked tortoise shells |
-| `hako-kikko` name | 상자 모양 거북등 | 箱亀甲 (はこきっこう) | Box tortoise shell |
+| `ore-no-mitsu-kumi-kikko` name | 꺾어 맞물린 귀갑 셋 | 折れの三つ組亀甲 (おれのみつくみきっこう) | Bent three interlocked tortoise shells |
+| `hako-kikko` name | 상자 모양 귀갑 | 箱亀甲 (はこきっこう) | Box tortoise shell |
 | `itowa-ni-kikko-kuzushi` name | 실 고리 안의 변형 귀갑 | 糸輪に亀甲崩し (いとわにきっこうくずし) | Stylised tortoise shell in a thread ring |
 | `mitsuwari-kumiawase-kikko` name | 삼등분해 맞물린 귀갑 | 三つ割り組合せ亀甲 (みつわりくみあわせきっこう) | Three-way split joined tortoise shells |

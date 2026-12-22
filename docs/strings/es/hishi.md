@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `hishi` | Rombo | 菱 (ひし) | Lozenge |
-| family `hishi` description | La forma básica de esta familia es «Un rombo». Motivos: Figura geométrica. | この系統の基本の紋は「一つ菱」です。題材は図形です。 | The base crest of this family is “Single lozenge”. Motifs: Geometric shape. |
+| family `hishi` description | La forma básica de esta familia es «Un rombo». Temas: Figura geométrica. | この系統の基本の紋は「一つ菱」です。題材は図形です。 | The base crest of this family is “Single lozenge”. Motifs: Geometric shape. |
 | `hitotsu-bishi` name | Un rombo | 一つ菱 (ひとつびし) | Single lozenge |
 | `dai-hishi` name | Rombo con muescas | だい菱 (だいひし) | Notched lozenge |
 | `i-no-ji-bishi` name | Rombo del carácter イ | イの字菱 (いのじびし) | Lozenge of the character イ |
@@ -24,7 +24,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsumori-sangai-bishi` name | Tres rombos de tres niveles agrupados | 三つ盛り三階菱 (みつもりさんがいびし) | Three gathered three-tier lozenges |
 | `sangai-bishi` name | Rombo de tres niveles | 三階菱 (さんがいびし) | Three-storey lozenge |
 | `kasane-sangai-bishi` name | Rombo de tres niveles apilado | 重ね三階菱 (かさねさんがいびし) | Stacked three-storey lozenge |
-| `maru-ni-kasane-sangai-bishi` name | Rombos apilados de tres niveles en un círculo | 丸に重ね三階菱 (まるにかさねさんがいびし) | Stacked three-storey lozenge in a circle |
+| `maru-ni-kasane-sangai-bishi` name | Rombo de tres niveles apilado en un círculo | 丸に重ね三階菱 (まるにかさねさんがいびし) | Stacked three-storey lozenge in a circle |
 | `takeda-bishi` name | Rombos de los Takeda | 武田菱 (たけだびし) | Takeda lozenges |
 | `wari-bishi` name | Rombo dividido | 割菱 (わりびし) | Split lozenge |
 | `maru-ni-wari-bishi` name | Rombo dividido en un círculo | 丸に割菱 (まるにわりびし) | Split lozenge in a circle |

@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | zh-Hant | 日本語 | English |
 | --- | --- | --- | --- |
 | family `fune` | 船 | 船 (ふね) | Boat |
-| family `fune` description | 這一族的基本紋樣是「揚帆的船」。題材：交通工具。 | この系統の基本の紋は「帆掛け船」です。題材は乗り物です。 | The base crest of this family is “Ship under sail”. Motifs: Vehicle. |
+| family `fune` description | 這一類別的基本紋樣是「揚帆的船」。題材：交通工具。 | この系統の基本の紋は「帆掛け船」です。題材は乗り物です。 | The base crest of this family is “Ship under sail”. Motifs: Vehicle. |
 | `hokake-bune` name | 揚帆的船 | 帆掛け船 (ほかけぶね) | Ship under sail |
 | `fune` name | 小船 | 舟 (ふね) | Boat |
-| `fune` description | 彎曲的船身上豎著一根桅桿，成對白色針腳沿甲板排列。 | 弧を描く船体の中央に一本の帆柱が立ちます。甲板に沿って左右に同じ白い縫い目を並べます。 | A single mast rises above a curved hull. Paired white stitches follow the deck. |
+| `fune` description | 弧形船身中央豎著一根桅桿，成對的白色針腳沿甲板左右對稱排列。 | 弧を描く船体の中央に一本の帆柱が立ちます。甲板に沿って左右に同じ白い縫い目を並べます。 | A single mast rises above a curved hull. Paired white stitches follow the deck. |

@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `kaede` | Érable | 楓 (かえで) | Maple |
-| family `kaede` description | La forme de base de cette famille est « Feuille d’érable ». Motifs : Arbre, Herbes et feuilles. | この系統の基本の紋は「紅葉」です。題材は木、草や葉です。 | The base crest of this family is “Maple leaf”. Motifs: Tree, Grass and leaf. |
+| family `kaede` description | Forme de base de cette famille : Feuille d’érable. Motifs : Arbre, Herbes et feuilles. | この系統の基本の紋は「紅葉」です。題材は木、草や葉です。 | The base crest of this family is “Maple leaf”. Motifs: Tree, Grass and leaf. |
 | `momiji` name | Feuille d’érable | 紅葉 (もみじ) | Maple leaf |
 | `eda-momiji` name | Rameau d’érable | 枝紅葉 (えだもみじ) | Maple branch |
 | `kaede-ori-eda` name | Rameau d’érable brisé | 楓折り枝 (かえでおりえだ) | Snapped branch of maple |

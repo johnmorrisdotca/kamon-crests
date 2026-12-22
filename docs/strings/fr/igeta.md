@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `igeta` | Cadre de puits (carré) | 井桁 (いげた) | Well frame (square lattice) |
-| family `igeta` description | La forme de base de cette famille est « Cadre de puits ». Motifs : Bâtiment. | この系統の基本の紋は「井桁」です。題材は建物です。 | The base crest of this family is “Well frame”. Motifs: Building. |
+| family `igeta` description | Forme de base de cette famille : Cadre de puits. Motifs : Bâtiment. | この系統の基本の紋は「井桁」です。題材は建物です。 | The base crest of this family is “Well frame”. Motifs: Building. |
 | `igeta` name | Cadre de puits | 井桁 (いげた) | Well frame |
 | `musubi-igeta` name | Cadre de puits noué | 結び井桁 (むすびいげた) | Knotted well frame |
 | `ori-igeta` name | Cadre de puits plié | 折り井桁 (おりいげた) | Folded well frame |

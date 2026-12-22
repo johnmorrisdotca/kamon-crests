@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `masu` | Caja medidora (masu) | 枡 (ます) | Measuring box |
-| family `masu` description | La forma básica de esta familia es «Caja medidora en contorno». Motivos: Recipiente, Herramienta. | この系統の基本の紋は「陰の枡」です。題材は入れ物、道具です。 | The base crest of this family is “Outlined measuring box”. Motifs: Vessel, Tool. |
+| family `masu` description | La forma básica de esta familia es «Caja medidora en contorno». Temas: Recipiente, Herramienta. | この系統の基本の紋は「陰の枡」です。題材は入れ物、道具です。 | The base crest of this family is “Outlined measuring box”. Motifs: Vessel, Tool. |
 | `kage-no-masu` name | Caja medidora en contorno | 陰の枡 (かげのます) | Outlined measuring box |
 | `chuwa-ni-masu` name | Caja medidora en un aro medio | 中輪に枡 (ちゅうわにます) | Measuring box in a medium ring |
 | `chuwa-ni-mitsu-masu` name | Tres cajas medidoras en un aro medio | 中三つ枡 (ちゅうみつます) | Three measuring boxes in a ring |

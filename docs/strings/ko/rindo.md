@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | ko | 日本語 | English |
 | --- | --- | --- | --- |
 | family `rindo` | 용담 | 竜胆 (りんどう) | Gentian |
-| family `rindo` description | 이 계열의 기본 무늬는 ‘조릿대와 용담’입니다. 소재는 꽃입니다. | この系統の基本の紋は「笹竜胆」です。題材は花です。 | The base crest of this family is “Bamboo grass and gentian”. Motifs: Flower. |
+| family `rindo` description | 이 계통의 기본 무늬는 ‘조릿대와 용담’입니다. 소재는 꽃입니다. | この系統の基本の紋は「笹竜胆」です。題材は花です。 | The base crest of this family is “Bamboo grass and gentian”. Motifs: Flower. |
 | `sasa-rindo` name | 조릿대와 용담 | 笹竜胆 (ささりんどう) | Bamboo grass and gentian |
 | `shippo-rindo` name | 칠보 안의 용담 | 七宝竜胆 (しっぽうりんどう) | Gentian in seven treasures |
 | `shochikubai-rindo` name | 소나무·대나무·매화를 곁들인 용담 | 松竹梅竜胆 (しょうちくばいりんどう) | Pine, bamboo and plum gentian |
@@ -17,5 +17,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itowa-ni-yotsu-rindo` name | 실 고리 안의 용담 넷 | 糸輪に四つ竜胆 (いとわによつりんどう) | Four gentians in a thread ring |
 | `asagao-rindo` name | 나팔꽃 용담 | 朝顔竜胆 (あさがおりんどう) | Morning-glory gentian |
 | `rindo` name | 용담 | 竜胆 (りんどう) | Gentian |
-| `mitsu-rindo` name | 용담 세 개 | 三つ竜胆 (みつりんどう) | Three gentians |
-| `mitsu-sasa-rindo` name | 조릿대를 곁들인 용담 세 개 | 三つ笹竜胆 (みつささりんどう) | Three bamboo-grass gentians |
+| `mitsu-rindo` name | 용담 셋 | 三つ竜胆 (みつりんどう) | Three gentians |
+| `mitsu-sasa-rindo` name | 조릿대를 곁들인 용담 셋 | 三つ笹竜胆 (みつささりんどう) | Three bamboo-grass gentians |

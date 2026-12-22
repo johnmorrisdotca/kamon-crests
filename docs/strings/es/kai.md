@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `kai` | Concha | 貝 (かい) | Shell |
-| family `kai` description | La forma básica de esta familia es «Tres almejas». Motivos: Peces y mariscos. | この系統の基本の紋は「三つ蛤」です。題材は魚介類です。 | The base crest of this family is “Three clams”. Motifs: Fish and shellfish. |
+| family `kai` description | La forma básica de esta familia es «Tres almejas». Temas: Peces y mariscos. | この系統の基本の紋は「三つ蛤」です。題材は魚介類です。 | The base crest of this family is “Three clams”. Motifs: Fish and shellfish. |
 | `mitsu-hamaguri` name | Tres almejas | 三つ蛤 (みつはまぐり) | Three clams |
 | `maru-ni-futatsu-hamaguri` name | Dos almejas en un círculo | 丸に二つ蛤 (まるにふたつはまぐり) | Two clams in a circle |
 | `maru-ni-mitsu-hamaguri` name | Tres almejas en un círculo | 丸に三つ蛤 (まるにみつはまぐり) | Three clams in a circle |

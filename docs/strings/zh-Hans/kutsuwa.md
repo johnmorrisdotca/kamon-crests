@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | zh-Hans | 日本語 | English |
 | --- | --- | --- | --- |
 | family `kutsuwa` | 马衔 | 轡 (くつわ) | Horse bit |
-| family `kutsuwa` description | 这一族的基本纹样是「粗马衔」。题材：交通工具、工具。 | この系統の基本の紋は「太轡」です。題材は乗り物、道具です。 | The base crest of this family is “Thick horse bit”. Motifs: Vehicle, Tool. |
+| family `kutsuwa` description | 这一类别的基本纹样是“粗马衔”。题材：交通工具、工具。 | この系統の基本の紋は「太轡」です。題材は乗り物、道具です。 | The base crest of this family is “Thick horse bit”. Motifs: Vehicle, Tool. |
 | `futo-kutsuwa` name | 粗马衔 | 太轡 (ふとくつわ) | Thick horse bit |
 | `hana-kutsuwa` name | 花形马衔 | 花轡 (はなくつわ) | Flower horse bit |
 | `kaku-kutsuwa` name | 方形马衔 | 角轡 (かくくつわ) | Square horse bit |

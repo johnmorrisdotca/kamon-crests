@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `sasa` | Bambú enano | 笹 (ささ) | Bamboo grass |
-| family `sasa` description | La forma básica de esta familia es «Nueve hojas de bambú enano». Motivos: Hierbas y hojas. | この系統の基本の紋は「九枚笹」です。題材は草や葉です。 | The base crest of this family is “Nine bamboo-grass leaves”. Motifs: Grass and leaf. |
+| family `sasa` description | La forma básica de esta familia es «Nueve hojas de bambú enano». Temas: Hierbas y hojas. | この系統の基本の紋は「九枚笹」です。題材は草や葉です。 | The base crest of this family is “Nine bamboo-grass leaves”. Motifs: Grass and leaf. |
 | `kumai-zasa` name | Nueve hojas de bambú enano | 九枚笹 (くまいざさ) | Nine bamboo-grass leaves |
 | `sanmai-kuma-zasa` name | Tres hojas de bambú kumazasa | 三枚熊笹 (さんまいくまざさ) | Three bear bamboo-grass leaves |
 | `sasa-guruma` name | Rueda de bambú enano | 笹車 (ささぐるま) | Bamboo-grass wheel |
@@ -14,7 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-kumai-zasa` name | Nueve hojas de bambú enano en un círculo | 丸に九枚笹 (まるにくまいざさ) | Nine bamboo-grass leaves in a circle |
 | `yukimochi-kuma-zasa` name | Bambú kumazasa cargado de nieve | 雪持ち熊笹 (ゆきもちくまざさ) | Snow-laden bear bamboo grass |
 | `yukimochi-ne-zasa` name | Bambú enano de raíz cargado de nieve | 雪持ち根笹 (ゆきもちねざさ) | Snow-laden root bamboo grass |
-| `maru-ni-yukimochi-ne-zasa` name | Bambú enano con raíces cubierto de nieve en un círculo | 丸に雪持ち根笹 (まるにゆきもちねざさ) | Snow-laden root bamboo grass in a circle |
+| `maru-ni-yukimochi-ne-zasa` name | Bambú enano de raíz cargado de nieve en un círculo | 丸に雪持ち根笹 (まるにゆきもちねざさ) | Snow-laden root bamboo grass in a circle |
 | `maru-ni-mitsu-sasa` name | Tres ramas de bambú enano en un círculo | 丸に三つ笹 (まるにみつささ) | Three bamboo-grass sprays in a circle |
 | `musubi-sasa` name | Hojas de bambú enano anudadas | 結び笹 (むすびささ) | Tied bamboo-grass leaves |
 | `sasa-bishi` name | Rombo de bambú enano | 笹菱 (ささびし) | Bamboo-grass lozenge |

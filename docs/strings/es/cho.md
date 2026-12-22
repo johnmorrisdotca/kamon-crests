@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `cho` | Mariposa | 蝶 (ちょう) | Butterfly |
-| family `cho` description | La forma básica de esta familia es «Mariposa macaón». Motivos: Insecto. | この系統の基本の紋は「揚羽蝶」です。題材は昆虫です。 | The base crest of this family is “Swallowtail butterfly”. Motifs: Insect. |
+| family `cho` description | La forma básica de esta familia es «Mariposa macaón». Temas: Insecto. | この系統の基本の紋は「揚羽蝶」です。題材は昆虫です。 | The base crest of this family is “Swallowtail butterfly”. Motifs: Insect. |
 | `agehacho` name | Mariposa macaón | 揚羽蝶 (あげはちょう) | Swallowtail butterfly |
 | `bizen-cho` name | Mariposa de Bizen | 備前蝶 (びぜんちょう) | Bizen butterfly |
 | `fusen-cho` name | Mariposa de línea flotante | 浮線蝶 (ふせんちょう) | Floating-line butterfly |

@@ -5,9 +5,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `karigane` | Oie sauvage | 雁金 (かりがね) | Wild goose |
-| family `karigane` description | La forme de base de cette famille est « Oie sauvage ». Motifs : Oiseau. | この系統の基本の紋は「雁金」です。題材は鳥です。 | The base crest of this family is “Wild goose”. Motifs: Bird. |
+| family `karigane` description | Forme de base de cette famille : Oie sauvage. Motifs : Oiseau. | この系統の基本の紋は「雁金」です。題材は鳥です。 | The base crest of this family is “Wild goose”. Motifs: Bird. |
 | `karigane` name | Oie sauvage | 雁金 (かりがね) | Wild goose |
-| `kokumochi-musubi-karigane` name | Oie sauvage nouée sur un disque noir | 石持ち結び雁金 (こくもちむすびかりがね) | Knotted wild goose on a black disc |
+| `kokumochi-musubi-karigane` name | Oie sauvage nouée sur disque noir | 石持ち結び雁金 (こくもちむすびかりがね) | Knotted wild goose on a black disc |
 | `musubi-karigane` name | Oie sauvage nouée | 結び雁金 (むすびかりがね) | Knotted wild goose |
 | `tobi-gan` name | Oie en vol | 飛び雁 (とびがん) | Flying goose |
 | `daizen-karigane` name | Oies sauvages des Daizen | 大膳雁金 (だいぜんかりがね) | Daizen wild geese |

@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `igeta` | Marco de pozo (igeta) | 井桁 (いげた) | Well frame (square lattice) |
-| family `igeta` description | La forma básica de esta familia es «Marco de pozo». Motivos: Edificio. | この系統の基本の紋は「井桁」です。題材は建物です。 | The base crest of this family is “Well frame”. Motifs: Building. |
+| family `igeta` description | La forma básica de esta familia es «Marco de pozo». Temas: Edificio. | この系統の基本の紋は「井桁」です。題材は建物です。 | The base crest of this family is “Well frame”. Motifs: Building. |
 | `igeta` name | Marco de pozo | 井桁 (いげた) | Well frame |
 | `musubi-igeta` name | Marco de pozo anudado | 結び井桁 (むすびいげた) | Knotted well frame |
 | `ori-igeta` name | Marco de pozo plegado | 折り井桁 (おりいげた) | Folded well frame |

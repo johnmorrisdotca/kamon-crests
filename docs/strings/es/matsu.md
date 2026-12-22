@@ -5,9 +5,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `matsu` | Pino | 松 (まつ) | Pine |
-| family `matsu` description | La forma básica de esta familia es «Un pino». Motivos: Árbol. | この系統の基本の紋は「一つ松」です。題材は木です。 | The base crest of this family is “One pine”. Motifs: Tree. |
+| family `matsu` description | La forma básica de esta familia es «Un pino». Temas: Árbol. | この系統の基本の紋は「一つ松」です。題材は木です。 | The base crest of this family is “One pine”. Motifs: Tree. |
 | `hitotsu-matsu` name | Un pino | 一つ松 (ひとつまつ) | One pine |
-| `maru-ni-sangai-matsu` name | Pino de tres pisos en un círculo | 丸に三階松 (まるにさんがいまつ) | Three-tiered pine in a circle |
+| `maru-ni-sangai-matsu` name | Pino de tres niveles en un círculo | 丸に三階松 (まるにさんがいまつ) | Three-tiered pine in a circle |
 | `mitsu-kuromatsu` name | Tres pinos negros | 三つ黒松 (みつくろまつ) | Three black pines |
 | `mitsu-matsuba` name | Tres agujas de pino curvas | 三つ松葉 (みつまつば) | Three curved pine needles |
 | `mitsu-matsuba-matsukasa` name | Tres agujas de pino y conos | 三つ松葉松笠 (みつまつばまつかさ) | Three pine needles and cones |
@@ -19,10 +19,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itsutsu-matsuba` name | Cinco agujas de pino | 五つ松葉 (いつつまつば) | Five pine needles |
 | `matsuba-guruma` name | Rueda de agujas de pino | 松葉車 (まつばぐるま) | Pine-needle wheel |
 | `maru-ni-hitotsu-matsu` name | Un pino en un círculo | 丸に一つ松 (まるにひとつまつ) | One pine in a circle |
-| `korin-sangai-matsu` name | Pino de tres pisos de Kōrin | 光琳三階松 (こうりんさんがいまつ) | Kōrin three-tiered pine |
+| `korin-sangai-matsu` name | Pino de tres niveles de Kōrin | 光琳三階松 (こうりんさんがいまつ) | Kōrin three-tiered pine |
 | `kuro-matsu` name | Pino negro | 黒松 (くろまつ) | Black pine |
 | `maru-ni-hitotsu-matsuba` name | Una aguja de pino en un círculo | 丸に一つ松葉 (まるにひとつまつば) | Single pine needle in a ring |
-| `sangai-matsu` name | Pino de tres pisos | 三階松 (さんがいまつ) | Three-tiered pine |
+| `sangai-matsu` name | Pino de tres niveles | 三階松 (さんがいまつ) | Three-tiered pine |
 | `matsuba-bishi` name | Rombo de agujas de pino | 松葉菱 (まつばびし) | Pine-needle lozenge |
 | `ori-matsuba-bishi` name | Rombo de agujas de pino plegadas | 折り松葉菱 (おりまつばびし) | Folded pine-needle lozenge |
 | `hosowa-mitsu-matsu` name | Tres pinos en un aro fino | 細輪三つ松 (ほそわみつまつ) | Three pines in a fine ring |

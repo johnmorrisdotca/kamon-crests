@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `uchiwa` | Abanico redondo | 団扇 (うちわ) | Round fan |
-| family `uchiwa` description | La forma básica de esta familia es «Abanico redondo». Motivos: Objeto. | この系統の基本の紋は「団扇」です。題材は物です。 | The base crest of this family is “Round fan”. Motifs: Object. |
+| family `uchiwa` description | La forma básica de esta familia es «Abanico redondo». Temas: Objeto. | この系統の基本の紋は「団扇」です。題材は物です。 | The base crest of this family is “Round fan”. Motifs: Object. |
 | `uchiwa` name | Abanico redondo | 団扇 (うちわ) | Round fan |
 | `ha-uchiwa` name | Abanico de plumas | 羽団扇 (はうちわ) | Feather fan |
 | `hitotsu-kara-uchiwa` name | Un abanico redondo chino | 一つ唐団扇 (ひとつからうちわ) | One Chinese round fan |

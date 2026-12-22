@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `kiku` | Chrysanthème | 菊 (きく) | Chrysanthemum |
-| family `kiku` description | La forme de base de cette famille est « Chrysanthème à seize pétales ». Motifs : Fleur. | この系統の基本の紋は「十六八重表菊」です。題材は花です。 | The base crest of this family is “Sixteen-petal chrysanthemum”. Motifs: Flower. |
+| family `kiku` description | Forme de base de cette famille : Chrysanthème à seize pétales. Motifs : Fleur. | この系統の基本の紋は「十六八重表菊」です。題材は花です。 | The base crest of this family is “Sixteen-petal chrysanthemum”. Motifs: Flower. |
 | `juroku-yae-giku` name | Chrysanthème à seize pétales | 十六八重表菊 (じゅうろくやえおもてぎく) | Sixteen-petal chrysanthemum |
 | `hashiki-giku` name | Chrysanthème sur feuilles | 葉敷き菊 (はしきぎく) | Chrysanthemum on leaves |
 | `kiku-eda-maru` name | Rameau de chrysanthème en rond | 菊枝丸 (きくえだまる) | Chrysanthemum branch round |
@@ -33,7 +33,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-kiku-bishi` name | Trois losanges de chrysanthème | 三つ菊菱 (みつきくびし) | Three chrysanthemum lozenges |
 | `mitsuba-giku` name | Chrysanthème à trois feuilles | 三つ葉菊 (みつばぎく) | Three-leaf chrysanthemum |
 | `ouchi-kiku-guruma` name | Roue de chrysanthème des Ōuchi | 大内菊車 (おおうちきくぐるま) | Ōuchi chrysanthemum wheel |
-| `fusen-ryo-giku` name | Chrysanthème à bordure flottante ornée | 浮線綾菊 (ふせんりょうぎく) | Chrysanthemum with a floating figured border |
+| `fusen-ryo-giku` name | Chrysanthème à bordure flottante | 浮線綾菊 (ふせんりょうぎく) | Chrysanthemum with a floating figured border |
 | `maru-ni-juroku-yae-giku` name | Chrysanthème à seize pétales dans un cercle | 丸に十六八重表菊 (まるにじゅうろくやえおもてぎく) | Sixteen-petal chrysanthemum in a circle |
 | `itowa-ni-kiku-bishi` name | Losange de chrysanthème dans un anneau filiforme | 糸輪に菊菱 (いとわにきくびし) | Chrysanthemum lozenge in a thread ring |
 | `maru-ni-kiku-bishi` name | Losange de chrysanthème dans un cercle | 丸に菊菱 (まるにきくびし) | Chrysanthemum lozenge in a circle |

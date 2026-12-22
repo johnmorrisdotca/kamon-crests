@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | ko | 日本語 | English |
 | --- | --- | --- | --- |
 | family `ho` | 돛 | 帆 (ほ) | Sail |
-| family `ho` description | 이 계열의 기본 무늬는 ‘원 안의 돛’입니다. 소재는 탈것입니다. | この系統の基本の紋は「丸に帆」です。題材は乗り物です。 | The base crest of this family is “Sail in a circle”. Motifs: Vehicle. |
+| family `ho` description | 이 계통의 기본 무늬는 ‘원 안의 돛’입니다. 소재는 탈것입니다. | この系統の基本の紋は「丸に帆」です。題材は乗り物です。 | The base crest of this family is “Sail in a circle”. Motifs: Vehicle. |
 | `maru-ni-ho` name | 원 안의 돛 | 丸に帆 (まるにほ) | Sail in a circle |
 | `futatsu-ho-tomoe` name | 도는 돛 둘 | 二つ帆巴 (ふたつほともえ) | Two turning sails |
 | `maru-ni-mitsu-ho` name | 원 안의 돛 셋 | 丸に三つ帆 (まるにみつほ) | Three sails in a ring |

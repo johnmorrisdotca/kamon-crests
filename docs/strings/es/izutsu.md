@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `izutsu` | Brocal de pozo (izutsu) | 井筒 (いづつ) | Well curb (diamond frame) |
-| family `izutsu` description | La forma básica de esta familia es «Brocal de pozo». Motivos: Edificio. | この系統の基本の紋は「井筒」です。題材は建物です。 | The base crest of this family is “Well curb”. Motifs: Building. |
+| family `izutsu` description | La forma básica de esta familia es «Brocal de pozo». Temas: Edificio. | この系統の基本の紋は「井筒」です。題材は建物です。 | The base crest of this family is “Well curb”. Motifs: Building. |
 | `izutsu` name | Brocal de pozo | 井筒 (いづつ) | Well curb |
 | `hanagata-izutsu` name | Brocal de pozo en forma de flor | 花形井筒 (はながたいづつ) | Flower-shaped well curb |
 | `orikomi-izutsu` name | Brocal de pozo con pliegue hacia dentro | 折り込み井筒 (おりこみいづつ) | Inward-folded well curb |
@@ -13,7 +13,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sumitate-hoso-izutsu` name | Brocal de pozo delgado sobre una esquina | 隅立て細井筒 (すみたてほそいづつ) | Thin well curb on point |
 | `sumitate-izutsu` name | Brocal de pozo sobre una esquina | 隅立て井筒 (すみたていづつ) | Well curb on point |
 | `maru-ni-izutsu` name | Brocal de pozo en un círculo | 丸に井筒 (まるにいづつ) | Well curb in a circle |
-| `maru-ni-sumitate-izutsu` name | Brocal sobre un vértice en un círculo | 丸に隅立て井筒 (まるにすみたていづつ) | Well curb on point in a circle |
+| `maru-ni-sumitate-izutsu` name | Brocal de pozo sobre una esquina en un círculo | 丸に隅立て井筒 (まるにすみたていづつ) | Well curb on point in a circle |
 | `fusen-izutsu` name | Brocal de pozo de línea flotante | 浮線井筒 (ふせんいづつ) | Floating-line well curb |
 | `kara-izutsu` name | Brocal de pozo de estilo chino | 唐井筒 (からいづつ) | Chinese-style well curb |
 | `wachigai-i` name | Bandas de pozo enlazadas | 輪違い井 (わちがいい) | Linked well bands |

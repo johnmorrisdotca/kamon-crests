@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `hoshi` | Estrella | 星 (ほし) | Star |
-| family `hoshi` description | La forma básica de esta familia es «Tres estrellas». Motivos: Sol, luna y estrellas. | この系統の基本の紋は「三つ星」です。題材は太陽や月や星です。 | The base crest of this family is “Three stars”. Motifs: Sun, moon and stars. |
+| family `hoshi` description | La forma básica de esta familia es «Tres estrellas». Temas: Sol, luna y estrellas. | この系統の基本の紋は「三つ星」です。題材は太陽や月や星です。 | The base crest of this family is “Three stars”. Motifs: Sun, moon and stars. |
 | `mitsu-boshi` name | Tres estrellas | 三つ星 (みつぼし) | Three stars |
 | `maru-ni-mitsu-boshi` name | Tres estrellas en un círculo | 丸に三つ星 (まるにみつぼし) | Three stars in a circle |
 | `chuwa-ni-mitsu-boshi-ni-ichi-no-ji` name | Tres estrellas y un trazo de pincel en un aro medio | 中輪に三つ星に一の字 (ちゅうわにみつぼしにいちのじ) | Three stars and a brushed one in a medium ring |

@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `kaku` | Carré | 角 (かく) | Square |
-| family `kaku` description | La forme de base de cette famille est « Carré aux angles coupés ». Motifs : Forme géométrique. | この系統の基本の紋は「隅切り角」です。題材は図形です。 | The base crest of this family is “Cut-corner square”. Motifs: Geometric shape. |
+| family `kaku` description | Forme de base de cette famille : Carré aux angles coupés. Motifs : Forme géométrique. | この系統の基本の紋は「隅切り角」です。題材は図形です。 | The base crest of this family is “Cut-corner square”. Motifs: Geometric shape. |
 | `sumikiri-kaku` name | Carré aux angles coupés | 隅切り角 (すみきりかく) | Cut-corner square |
 | `hakkaku-mochi` name | Octogone à ouverture ronde | 八角持 (はっかくもち) | Octagon with a round opening |
 | `hira-kaku` name | Carré à plat | 平角 (ひらかく) | Flat square |

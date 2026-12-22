@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `noshi` | Noshi (tira ceremonial) | 熨斗 (のし) | Noshi (ceremonial strip) |
-| family `noshi` description | La forma básica de esta familia es «Tres noshi atados». Motivos: Objeto, Motivo religioso o de buena suerte. | この系統の基本の紋は「三つ束ね熨斗」です。題材は物、信仰や縁起です。 | The base crest of this family is “Three bundled noshi”. Motifs: Object, Religious or lucky motif. |
+| family `noshi` description | La forma básica de esta familia es «Tres noshi atados». Temas: Objeto, Motivo religioso o de buena suerte. | この系統の基本の紋は「三つ束ね熨斗」です。題材は物、信仰や縁起です。 | The base crest of this family is “Three bundled noshi”. Motifs: Object, Religious or lucky motif. |
 | `mitsu-tabane-noshi` name | Tres noshi atados | 三つ束ね熨斗 (みつたばねのし) | Three bundled noshi |
 | `hitotsu-noshi` name | Un solo noshi | 一つ熨斗 (ひとつのし) | Single noshi |
 | `kazari-noshi` name | Noshi ornamental | 飾り熨斗 (かざりのし) | Decorative noshi |

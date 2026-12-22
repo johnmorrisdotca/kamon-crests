@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | zh-Hans | 日本語 | English |
 | --- | --- | --- | --- |
 | family `awa` | 粟 | 粟 (あわ) | Millet |
-| family `awa` description | 这一族的基本纹样是「粟穗围成的圆」。题材：谷物。 | この系統の基本の紋は「粟の丸」です。題材は穀物です。 | The base crest of this family is “Millet circle”. Motifs: Grain. |
+| family `awa` description | 这一类别的基本纹样是“粟穗围成的圆”。题材：谷物。 | この系統の基本の紋は「粟の丸」です。題材は穀物です。 | The base crest of this family is “Millet circle”. Motifs: Grain. |
 | `awa-no-maru` name | 粟穗围成的圆 | 粟の丸 (あわのまる) | Millet circle |
 | `mitsu-awa` name | 三穗小米 | 三つ粟 (みつあわ) | Three millet heads |
 | `mitsu-kumi-awa` name | 三穗相连的小米 | 三つ組み粟 (みつくみあわ) | Three joined millet heads |

@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `ya` | Flecha | 矢 (や) | Arrow |
-| family `ya` description | La forma básica de esta familia es «Flechas cruzadas». Motivos: Arma. | この系統の基本の紋は「違い矢」です。題材は武器です。 | The base crest of this family is “Crossed arrows”. Motifs: Weapon. |
+| family `ya` description | La forma básica de esta familia es «Flechas cruzadas». Temas: Arma. | この系統の基本の紋は「違い矢」です。題材は武器です。 | The base crest of this family is “Crossed arrows”. Motifs: Weapon. |
 | `chigai-ya` name | Flechas cruzadas | 違い矢 (ちがいや) | Crossed arrows |
 | `yahazu` name | Muesca de flecha | 矢筈 (やはず) | Arrow nock |
 | `chigai-yahazu` name | Muescas de flecha cruzadas | 違い矢筈 (ちがいやはず) | Crossed arrow nocks |

@@ -54,11 +54,11 @@ New and changed rows since `v1.20.0`.
 | `aoi-guruma` name | Stockrosenrad | 葵車 (あおいぐるま) | Hollyhock wheel |
 | `mutsu-aoi-guruma` name | Sechs Stockrosen im Rad | 六つ葵車 (むつあおいぐるま) | Six hollyhocks in a wheel |
 | `maru-ni-mitsuba-aoi` name | Drei Stockrosenblätter im Kreis | 丸に三つ葉葵 (まるにみつばあおい) | Three hollyhock leaves in a circle |
-| `hosowa-ni-hana-tachi-aoi` name | Aufrechte blühende Stockrose im dünnen Ring | 細輪に花立ち葵 (ほそわにはなたちあおい) | Flowering standing hollyhock in a fine ring |
+| `hosowa-ni-hana-tachi-aoi` name | Stehende blühende Stockrose im dünnen Ring | 細輪に花立ち葵 (ほそわにはなたちあおい) | Flowering standing hollyhock in a fine ring |
 | `matsuba-aoi` name | Stockrose mit Kiefernnadeln | 松葉葵 (まつばあおい) | Pine-needle hollyhock |
 | `tachi-aoi` name | Stehende Stockrose | 立ち葵 (たちあおい) | Standing hollyhock |
 | `maru-ni-tachi-aoi` name | Stehende Stockrose im Kreis | 丸に立ち葵 (まるにたちあおい) | Standing hollyhock in a circle |
-| `tachi-aoi-bishi` name | Raute aus aufrechter Stockrose | 立ち葵菱 (たちあおいびし) | Standing hollyhock lozenge |
+| `tachi-aoi-bishi` name | Raute aus stehender Stockrose | 立ち葵菱 (たちあおいびし) | Standing hollyhock lozenge |
 | `itowa-ni-itsutsu-ura-aoi` name | Fünf rückseitige Stockrosen im Fadenring | 糸輪に五つ裏葵 (いとわにいつつうらあおい) | Five reverse hollyhocks in a thread ring |
 | `ken-mitsu-aoi` name | Drei Stockrosenblätter mit Schwertern | 剣三つ葵 (けんみつあおい) | Three hollyhock leaves with swords |
 | `mizu-ni-aoi` name | Stockrose im fließenden Wasser | 水に葵 (みずにあおい) | Hollyhock in running water |
@@ -95,34 +95,34 @@ New and changed rows since `v1.20.0`.
 | `ume-bachi` name | Pflaumenschale | 梅鉢 (うめばち) | Plum bowl |
 | `goyo-ume` name | Pflaumenblüte mit fünf Feldern | 五用梅 (ごよううめ) | Five-panel plum blossom |
 | `kage-neji-ume` name | Gedrehte Pflaumenblüte in Umrissform | 陰捻じ梅 (かげねじうめ) | Outlined twisting plum blossom |
-| `kaoi-muko-ume` name | Duftende Pflaumenblüte in Vorderansicht | 香い向こう梅 (かおいむこううめ) | Fragrant front-facing plum blossom |
+| `kaoi-muko-ume` name | Duftende Pflaumenblüte, frontal | 香い向こう梅 (かおいむこううめ) | Fragrant front-facing plum blossom |
 | `maru-ni-ume-bachi` name | Pflaumenschale im Kreis | 丸に梅鉢 (まるにうめばち) | Plum bowl in a circle |
 | `muko-neji-ume` name | Gedrehte Pflaumenblüte, frontal | 向こう捻じ梅 (むこうねじうめ) | Twisted front-facing plum blossom |
-| `muko-ume-kuzushi` name | Stilisierte Pflaumenblüte in Vorderansicht | 向こう梅崩し (むこううめくずし) | Stylised front-facing plum blossom |
-| `ura-neji-ume` name | Gedrehte Pflaumenblüte in Rückansicht | 裏捻じ梅 (うらねじうめ) | Twisted rear-facing plum blossom |
+| `muko-ume-kuzushi` name | Stilisierte Pflaumenblüte, frontal | 向こう梅崩し (むこううめくずし) | Stylised front-facing plum blossom |
+| `ura-neji-ume` name | Gedrehte Pflaumenblüte von hinten | 裏捻じ梅 (うらねじうめ) | Twisted rear-facing plum blossom |
 | `utena-umebachi` name | Pflaumenschale mit Kelch | うてな梅鉢 (うてなうめばち) | Calyx plum bowl |
-| `wari-umebachi` name | Geteilte Pflaumenblütenschale | 割り梅鉢 (わりうめばち) | Split plum bowl |
+| `wari-umebachi` name | Geteilte Pflaumenschale | 割り梅鉢 (わりうめばち) | Split plum bowl |
 | `kimura-hana-ume` name | Blühende Kimura-Pflaume | 木村花梅 (きむらはなうめ) | Kimura flowering plum |
 | `ha-tsuki-mitsu-ume` name | Drei Pflaumenblüten mit Blättern | 葉付き三つ梅 (はつきみつうめ) | Three leafy plum blossoms |
-| `mitsu-wari-ume` name | Drei angeschnittene Pflaumenblüten | 三つ割り梅 (みつわりうめ) | Three cut plum blossoms |
+| `mitsu-wari-ume` name | Drei geteilte Pflaumenblüten | 三つ割り梅 (みつわりうめ) | Three cut plum blossoms |
 | `mitsu-yose-ura-ume` name | Drei zusammengestellte Pflaumenblüten von hinten | 三つ寄せ裏梅 (みつよせうらうめ) | Three back-view plums drawn together |
 | `mitsumori-ume` name | Drei gehäufte Pflaumenblüten | 三つ盛り梅 (みつもりうめ) | Three clustered plum blossoms |
-| `mitsuwari-umebachi` name | Drei geteilte Pflaumenblütenschalen | 三つ割り梅鉢 (みつわりうめばち) | Three split plum bowls |
+| `mitsuwari-umebachi` name | Drei geteilte Pflaumenschalen | 三つ割り梅鉢 (みつわりうめばち) | Three split plum bowls |
 | `ume-eda-maru` name | Pflaumenzweig im Rund | 梅枝丸 (うめえだまる) | Plum branch round |
 | `yae-muko-ume` name | Gefüllte Pflaumenblüte, frontal | 八重向こう梅 (やえむこううめ) | Double front-facing plum blossom |
 | `yae-ume` name | Gefüllte Pflaumenblüte | 八重梅 (やえうめ) | Double plum blossom |
-| `maru-ni-yae-ume` name | Doppelte Pflaumenblüte im Kreis | 丸に八重梅 (まるにやえうめ) | Double plum blossom in a circle |
+| `maru-ni-yae-ume` name | Gefüllte Pflaumenblüte im Kreis | 丸に八重梅 (まるにやえうめ) | Double plum blossom in a circle |
 | `chu-kage-ebira-ume` name | Köcher-Pflaumenblüte in mittlerer Umrissform | 中陰箙梅 (ちゅうかげえびらうめ) | Quiver plum blossom in middle shadow |
 | `nozoki-umebachi` name | Hervorlugende Pflaumenschale | 覗き梅鉢 (のぞきうめばち) | Peeping plum bowl |
-| `nozoki-muko-ume` name | Teils sichtbare Pflaumenblüte in Vorderansicht | 覗き向こう梅 (のぞきむこううめ) | Peeping front-facing plum blossom |
+| `nozoki-muko-ume` name | Hervorlugende Pflaumenblüte, frontal | 覗き向こう梅 (のぞきむこううめ) | Peeping front-facing plum blossom |
 | `yokomi-ume` name | Pflaumenblüte in Seitenansicht | 横見梅 (よこみうめ) | Side-view plum blossom |
-| `chu-kage-ura-ume-cho` name | Pflaumenblütenschmetterling in Rückansicht mit mittlerer Kontur | 中陰裏梅蝶 (ちゅうかげうらうめちょう) | Medium-shadow reverse plum butterfly |
+| `chu-kage-ura-ume-cho` name | Pflaumenblütenschmetterling von hinten in mittlerer Umrissform | 中陰裏梅蝶 (ちゅうかげうらうめちょう) | Medium-shadow reverse plum butterfly |
 | `ume-ageha-cho` name | Schwalbenschwanz aus Pflaumenblüten | 梅上げ葉蝶 (うめあげはちょう) | Plum swallowtail butterfly |
-| `ume-zuru` name | Pflaume und Kranich | 梅鶴 (うめづる) | Plum and crane |
+| `ume-zuru` name | Pflaumen-Kranich | 梅鶴 (うめづる) | Plum and crane |
 | `karigane-ume` name | Wildgänse und Pflaume | 雁金梅 (かりがねうめ) | Wild geese and plum |
-| `ken-umebachi` name | Pflaumenblütenschale mit Schwertern | 剣梅鉢 (けんうめばち) | Sword plum bowl |
-| `maru-ni-ken-umebachi` name | Pflaumenblütenschale mit Schwertern im Kreis | 丸に剣梅鉢 (まるにけんうめばち) | Sword plum bowl in a circle |
-| `youken-umebachi` name | Pflaumenblütenschale mit kurzen Schwertern | 幼剣梅鉢 (ようけんうめばち) | Short-sword plum bowl |
+| `ken-umebachi` name | Pflaumenschale mit Schwertern | 剣梅鉢 (けんうめばち) | Sword plum bowl |
+| `maru-ni-ken-umebachi` name | Pflaumenschale mit Schwertern im Kreis | 丸に剣梅鉢 (まるにけんうめばち) | Sword plum bowl in a circle |
+| `youken-umebachi` name | Pflaumenschale mit kurzen Schwertern | 幼剣梅鉢 (ようけんうめばち) | Short-sword plum bowl |
 | `tsutsumi-ume` name | Pflaumenblüten in gefalteter Hülle | 包み梅 (つつみうめ) | Plum blossoms with folded wrapping |
 | `kaga-umebachi` name | Kaga-Pflaumenschale | 加賀梅鉢 (かがうめばち) | Kaga plum bowl |
 | family `omodaka` | Pfeilkraut (Omodaka) | 沢瀉 (おもだか) | Arrowhead (omodaka) |
@@ -130,9 +130,9 @@ New and changed rows since `v1.20.0`.
 | `omodaka` name | Stehendes Pfeilkraut | 立ち沢瀉 (たちおもだか) | Standing water plantain |
 | `itowa-ni-omodaka` name | Pfeilkraut im Fadenring | 糸輪に沢瀉 (いとわにおもだか) | Water plantain in a thin ring |
 | `maru-ni-omodaka` name | Stehendes Pfeilkraut im Kreis | 丸に立ち沢瀉 (まるにたちおもだか) | Standing water plantain in a circle |
-| `muko-omodaka` name | Pfeilkraut in Vorderansicht | 向こう沢瀉 (むこうおもだか) | Front-facing water plantain |
-| `daki-omodaka` name | Sich umschließendes Pfeilkraut | 抱き沢瀉 (だきおもだか) | Embracing arrowheads |
-| `maru-ni-daki-omodaka` name | Sich umschließendes Pfeilkraut im Kreis | 丸に抱き沢瀉 (まるにだきおもだか) | Embracing arrowheads in a circle |
+| `muko-omodaka` name | Pfeilkraut, frontal | 向こう沢瀉 (むこうおもだか) | Front-facing water plantain |
+| `daki-omodaka` name | Sich umarmendes Pfeilkraut | 抱き沢瀉 (だきおもだか) | Embracing arrowheads |
+| `maru-ni-daki-omodaka` name | Sich umarmendes Pfeilkraut im Kreis | 丸に抱き沢瀉 (まるにだきおもだか) | Embracing arrowheads in a circle |
 | `dakiawase-omodaka` name | Zwei sich umarmende Pfeilkrautblätter | 抱き合わせ沢瀉 (だきあわせおもだか) | Pair of embracing arrowheads |
 | `nagato-omodaka` name | Nagato-Pfeilkraut | 長門沢瀉 (ながとおもだか) | Nagato arrowhead |
 | `mitsu-omodaka` name | Drei Pfeilkräuter | 三つ沢瀉 (みつおもだか) | Three water plantains |
@@ -146,7 +146,7 @@ New and changed rows since `v1.20.0`.
 | `kaede-eda-maru` name | Ahornzweig im Kreis | 楓枝丸 (かえでえだまる) | Maple bough in a thin ring |
 | `maru-ni-momiji` name | Ahornblatt im Kreis | 丸に紅葉 (まるにもみじ) | Maple leaf in a circle |
 | `chigai-momiji` name | Gekreuzte Ahornblätter | 違い紅葉 (ちがいもみじ) | Crossed maple leaves |
-| `itowa-ni-mitsu-momiji` name | Drei Ahornblätter im fadenfeinen Ring | 糸輪に三つ紅葉 (いとわにみつもみじ) | Three maple leaves in a thread ring |
+| `itowa-ni-mitsu-momiji` name | Drei Ahornblätter im Fadenring | 糸輪に三つ紅葉 (いとわにみつもみじ) | Three maple leaves in a thread ring |
 | `maru-ni-mitsu-momiji` name | Drei Ahornblätter am Stamm im Kreis | 丸に三つ紅葉 (まるにみつもみじ) | Three maple leaves on a trunk in a circle |
 | `tatsutagawa` name | Ahorn am Tatsuta-Fluss | 立田川 (たつたがわ) | Tatsuta River maple |
 | family `kakitsubata` | Iris (Kakitsubata) | 杜若 (かきつばた) | Rock iris (kakitsubata) |
@@ -160,24 +160,24 @@ New and changed rows since `v1.20.0`.
 | `mitsuba-kaji-no-ha` name | Drei Papiermaulbeerblätter | 三つ梶の葉 (みつかじのは) | Three paper-mulberry leaves |
 | `maru-ni-kaji-no-ha` name | Papiermaulbeerblatt im Kreis | 丸に梶の葉 (まるにかじのは) | Paper-mulberry leaf in a circle |
 | `daki-kaji-no-ha` name | Sich umarmende Papiermaulbeerblätter | 抱き梶の葉 (だきかじのは) | Embracing paper-mulberry leaves |
-| `maru-ni-daki-kaji-no-ha` name | Sich umschließende Papiermaulbeerblätter im Kreis | 丸に抱き梶の葉 (まるにだきかじのは) | Embracing paper-mulberry leaves in a circle |
+| `maru-ni-daki-kaji-no-ha` name | Sich umarmende Papiermaulbeerblätter im Kreis | 丸に抱き梶の葉 (まるにだきかじのは) | Embracing paper-mulberry leaves in a circle |
 | `hosowa-ni-mitsu-kaji` name | Drei Papiermaulbeerblätter im dünnen Ring | 細輪に三つ梶 (ほそわにみつかじ) | Three paper-mulberry leaves in a thin ring |
 | `hirado-kaji` name | Hirado-Papiermaulbeerblatt | 平戸梶 (ひらどかじ) | Hirado paper-mulberry leaf |
 | family `kashiwa` | Eichenblatt (Kashiwa) | 柏 (かしわ) | Oak leaf (kashiwa) |
 | family `kashiwa` description | Die Grundform dieser Familie ist „Drei Eichenblätter“. Motive: Baum, Gräser und Blätter. | この系統の基本の紋は「三つ柏」です。題材は木、草や葉です。 | The base crest of this family is “Three oak leaves”. Motifs: Tree, Grass and leaf. |
 | `mitsu-gashiwa` name | Drei Eichenblätter | 三つ柏 (みつがしわ) | Three oak leaves |
 | `imo-kashiwa` name | Drei kleinschuppige Eichenblätter | いも柏 (いもかしわ) | Three small-scaled oak leaves |
-| `itowa-ni-musubi-gashiwa` name | Verknotete Eichenblätter im fadenfeinen Ring | 糸輪に結び柏 (いとわにむすびがしわ) | Fine-line knotted oak leaves |
+| `itowa-ni-musubi-gashiwa` name | Geknotete Eichenblätter im Fadenring | 糸輪に結び柏 (いとわにむすびがしわ) | Fine-line knotted oak leaves |
 | `itowa-ni-musubi-gashiwa` description | Drei glatte Bänder kreuzen sich zu einem Knoten. Die schmalen Bänder lassen die drei Blattformen offen. | なめらかな帯を三つ組みます。細い帯の内側に、三枚の葉の形が白く残ります。 | Three smooth bands cross in a knot. The narrow bands leave the three leaf shapes open. |
 | `kabu-gashiwa` name | Drei spitze Eichenblätter | かぶ柏 (かぶかしわ) | Three pointed oak leaves |
 | `kashiwa-tomoe` name | Drei Eichenblätter im Wirbel | 柏巴 (かしわともえ) | Three turning oak leaves |
 | `kashiwa-tomoe` description | Drei breite Eichenblätter drehen sich um einen runden Knotenpunkt. Eine weiße Fuge trennt die Blätter an jeder Überlappung. | 幅広い三枚の柏が丸い中心をめぐります。重なった葉の境には白いすき間を残します。 | Three broad oak blades turn around a round joint. A white seam separates the blades at each overlap. |
 | `maru-ni-demitsu-kashiwa` name | Drei ausgebreitete Eichenblätter im Kreis | 丸に出三つ柏 (まるにでみつかしわ) | Three spreading oak leaves in a circle |
 | `maru-ni-demitsu-kashiwa` description | Drei breite Eichenblätter ragen über den Innenrand des Rings. Ein runder Knotenpunkt verbindet sie. | 幅広い三枚の柏が輪の内側の縁に重なります。三枚の葉は丸い中心に集まります。 | Three broad oak leaves cross the ring's inner edge. The round joint holds the three leaves together. |
-| `musubi-gashiwa` name | Verknotete Eichenblätter | 結び柏 (むすびがしわ) | Knotted oak leaves |
+| `musubi-gashiwa` name | Geknotete Eichenblätter | 結び柏 (むすびがしわ) | Knotted oak leaves |
 | `musubi-gashiwa` description | Drei gewellte Bänder bilden einen Eichenblattknoten. Eine weiße Unterbrechung zeigt, welches Band unten verläuft. | 波形の帯を三つ組み、柏の葉の形にします。白いすき間で下を通る帯を示します。 | Three scalloped bands form an oak-leaf knot. A white break shows which band passes underneath. |
 | `tsuru-gashiwa` name | Rankende Eichenblätter | 蔓柏 (つるがしわ) | Trailing oak leaves |
-| `tsuyo-itowa-tosa-gashiwa` name | Tosa-Eichenblätter im fadenfeinen Ring | 通用糸輪土佐柏 (つうよういとわとさかしわ) | Tosa oak leaves in a thread ring |
+| `tsuyo-itowa-tosa-gashiwa` name | Tosa-Eichenblätter im Fadenring | 通用糸輪土佐柏 (つうよういとわとさかしわ) | Tosa oak leaves in a thread ring |
 | `tsuyo-itowa-tosa-gashiwa` description | Ein fadenfeiner Ring umgibt drei spitze Eichenblätter. Sie treffen an einem kleinen runden Knotenpunkt zusammen. | 糸輪でとがった三枚の柏を囲みます。三枚の葉は小さな丸い中心に集まります。 | A thread ring surrounds three pointed oak leaves. The leaves meet at a small round joint. |
 | `maru-ni-ichimai-gashiwa` name | Ein Eichenblatt im Kreis | 丸に一枚柏 (まるにいちまいかしわ) | One oak leaf in a circle |
 | `yotsu-tsuru-gashiwa` name | Vier Eichenblätter mit rankenden Stielen | 四つ蔓柏 (よつつるがしわ) | Four trailing oak leaves |
@@ -191,7 +191,7 @@ New and changed rows since `v1.20.0`.
 | `chudaki-gashiwa` name | Zwei stark gebogene Eichenblätter | 中抱き柏 (ちゅうだきかしわ) | Two deeply curved oak leaves |
 | `chudaki-gashiwa` description | Zwei gebogene Eichenblätter berühren sich oben beinahe. Ihre gekreuzten Stiele fassen die Öffnung unten ein. | 曲がった二枚の柏の葉先が上で近づきます。下では交差した柄がすき間を囲みます。 | Two curved oak leaves almost close at the top. Their crossed stalks frame the opening below. |
 | `daki-gashiwa` name | Sich umarmende Eichenblätter | 抱き柏 (だきかしわ) | Embracing oak leaves |
-| `maru-ni-daki-gashiwa` name | Sich umschließende Eichenblätter im Kreis | 丸に抱き柏 (まるにだきかしわ) | Embracing oak leaves in a circle |
+| `maru-ni-daki-gashiwa` name | Sich umarmende Eichenblätter im Kreis | 丸に抱き柏 (まるにだきかしわ) | Embracing oak leaves in a circle |
 | `mitsuba-gashiwa` name | Drei gekerbte Eichenblätter | 三つ葉柏 (みつばがしわ) | Three notched oak leaves |
 | `sanmai-gashiwa` name | Drei Eichenblätter, eines aufrecht | 三枚柏 (さんまいがしわ) | Three oak leaves, one upright |
 | family `katabami` | Sauerklee | 片喰 (かたばみ) | Wood sorrel |
@@ -208,7 +208,7 @@ New and changed rows since `v1.20.0`.
 | `maru-ni-hanare-ken-katabami` name | Sauerklee mit abgesetzten Schwertern im Kreis | 丸に離れ剣片喰 (まるにはなれけんかたばみ) | Separated sword wood sorrel in a circle |
 | `maru-ni-hanare-ken-katabami` description | Drei breite Klingen wechseln sich mit drei herzförmigen Blättern ab. | 幅広い剣とハート形の葉を三つずつ交互に並べます。 | Three broad blades alternate with three heart-shaped leaves. |
 | `maru-ni-ken-katabami` name | Sauerklee mit Schwert im Kreis | 丸に剣片喰 (まるにけんかたばみ) | Sword wood sorrel in a circle |
-| `kokumochi-katabami` name | Sauerklee auf einer schwarzen Scheibe | 石持ち片喰 (こくもちかたばみ) | Wood sorrel on a black disc |
+| `kokumochi-katabami` name | Sauerklee auf schwarzer Scheibe | 石持ち片喰 (こくもちかたばみ) | Wood sorrel on a black disc |
 | `sakai-katabami` name | Sakai-Sauerklee | 酒井片喰 (さかいかたばみ) | Sakai wood sorrel |
 | family `karahana` | Karahana (Arabeskenblüte) | 唐花 (からはな) | Karahana (arabesque flower) |
 | family `karahana` description | Die Grundform dieser Familie ist „Arabeskenblüte“. Motive: Blüte, Muster. | この系統の基本の紋は「唐花」です。題材は花、模様です。 | The base crest of this family is “Arabesque flower”. Motifs: Flower, Pattern. |
@@ -222,7 +222,7 @@ New and changed rows since `v1.20.0`.
 | `ura-karahana` name | Rückseite einer Arabeskenblüte | 裏唐花 (うらからはな) | Back of an arabesque flower |
 | `karahana-fusen-ryo` name | Arabeskenblüte mit schwebender Bordüre | 唐花浮線綾 (からはなふせんりょう) | Arabesque flower with a floating figured border |
 | `chuwa-ni-karahana` name | Arabeskenblüte im mittleren Ring | 中輪に唐花 (ちゅうわにからはな) | Arabesque flower in a medium ring (chūwa) |
-| `itowa-ni-mutsu-karahana` name | Sechsblättrige Arabeskenblüte im fadenfeinen Ring | 糸輪に六つ唐花 (いとわにむつからはな) | Six-petalled arabesque flower in a thread ring |
+| `itowa-ni-mutsu-karahana` name | Sechsblättrige Arabeskenblüte im Fadenring | 糸輪に六つ唐花 (いとわにむつからはな) | Six-petalled arabesque flower in a thread ring |
 | `mitsuwari-karahana` name | Drei geteilte Arabeskenblüten | 三つ割り唐花 (みつわりからはな) | Three split arabesque flowers |
 | `ken-karahana` name | Arabeskenblüte mit Schwert | 剣唐花 (けんからはな) | Sword arabesque flower |
 | family `kikyo` | Ballonblume | 桔梗 (ききょう) | Balloon flower |
@@ -231,7 +231,7 @@ New and changed rows since `v1.20.0`.
 | `kikyo-eda-maru` name | Ballonblumenzweig im Rund | 桔梗枝丸 (ききょうえだまる) | Balloon flower branch round |
 | `yokomi-hana-kikyo` name | Ballonblume in Seitenansicht | 横見花桔梗 (よこみはなききょう) | Balloon flower seen from the side |
 | `chukage-ura-kikyo` name | Rückseitige Ballonblume in mittlerer Umrissform | 中陰裏桔梗 (ちゅうかげうらききょう) | Outlined reverse bellflower |
-| `hirakisaki-kikyo` name | Offene Ballonblüte | 開き咲き桔梗 (ひらきさきききょう) | Open balloon flower |
+| `hirakisaki-kikyo` name | Offene Ballonblume | 開き咲き桔梗 (ひらきさきききょう) | Open balloon flower |
 | `itsutsu-kikyo-gumi` name | Fünf ineinandergreifende Ballonblumenblätter | 五つ桔梗組み (いつつききょうぐみ) | Five interlocking bellflower petals |
 | `kotoji-kikyo` name | Ballonblume mit Koto-Steg | 琴柱桔梗 (ことじききょう) | Koto-bridge bellflower |
 | `musubi-kikyo` name | Geknotete Ballonblume | 結び桔梗 (むすびききょう) | Knotted balloon flower |
@@ -240,19 +240,19 @@ New and changed rows since `v1.20.0`.
 | `maru-ni-hitotsu-kikyo` name | Eine Ballonblume im Kreis | 丸に一つ桔梗 (まるにひとつききょう) | One balloon flower in a circle |
 | `kikyo-no-chiru-eda` name | Ballonblumenzweig | 桔梗の散る枝 (ききょうのちるえだ) | Bellflower sprig |
 | `mitsu-kumiawase-kikyo` name | Drei verbundene Ballonblumen | 三つ組合せ桔梗 (みつくみあわせききょう) | Three balloon flowers joined together |
-| `mitsu-yose-kikyo-profile` name | Drei gruppierte Ballonblüten in Rückansicht | 三つ寄せ元見桔梗 (みつよせもとみききょう) | Three gathered balloon flower backs |
+| `mitsu-yose-kikyo-profile` name | Drei zusammengestellte Ballonblumen von hinten | 三つ寄せ元見桔梗 (みつよせもとみききょう) | Three gathered balloon flower backs |
 | `mutsu-musubi-kikyo` name | Sechs geknotete Ballonblumen | 六つ結び桔梗 (むつむすびききょう) | Six knotted balloon flowers |
 | `hana-kikyo` name | Blüten-Ballonblume | 花桔梗 (はなききょう) | Flower balloon flower |
 | `yae-kikyo` name | Gefüllte Ballonblume | 八重桔梗 (やえききょう) | Double balloon flower |
 | `maru-ni-kikyo` name | Ballonblume im Kreis | 丸に桔梗 (まるにききょう) | Bellflower in a circle |
-| `maru-ni-yae-kikyo` name | Doppelte Ballonblüte im Kreis | 丸に八重桔梗 (まるにやえききょう) | Double balloon flower in a circle |
-| `chigai-kikyo` name | Gekreuzte Ballonblüten | 違い桔梗 (ちがいききょう) | Crossed balloon flowers |
-| `kaku-kobana-kikyo` name | Kleine Ballonblüten im gestuften Rahmen | 角枠に小花桔梗 (かくわくにこばなききょう) | Small balloon flowers in a stepped frame |
-| `kasane-tachi-kikyo` name | Übereinanderliegende stehende Ballonblüten | 重ね立ち桔梗 (かさねたちききょう) | Layered standing balloon flowers |
+| `maru-ni-yae-kikyo` name | Gefüllte Ballonblume im Kreis | 丸に八重桔梗 (まるにやえききょう) | Double balloon flower in a circle |
+| `chigai-kikyo` name | Gekreuzte Ballonblumen | 違い桔梗 (ちがいききょう) | Crossed balloon flowers |
+| `kaku-kobana-kikyo` name | Kleine Ballonblumen im gestuften Rahmen | 角枠に小花桔梗 (かくわくにこばなききょう) | Small balloon flowers in a stepped frame |
+| `kasane-tachi-kikyo` name | Übereinanderliegende stehende Ballonblumen | 重ね立ち桔梗 (かさねたちききょう) | Layered standing balloon flowers |
 | `kikyo-bishi` name | Ballonblumenraute | 桔梗菱 (ききょうびし) | Balloon flower lozenge |
-| `tachi-hana-kikyo` name | Aufrechte Ballonblüten | 立ち花桔梗 (たちはなききょう) | Standing balloon flowers |
+| `tachi-hana-kikyo` name | Aufrechte Ballonblumen | 立ち花桔梗 (たちはなききょう) | Standing balloon flowers |
 | `ken-kikyo` name | Ballonblume mit Schwert | 剣桔梗 (けんききょう) | Sword balloon flower |
-| `maru-ni-ken-kikyo` name | Ballonblüte mit Schwertern im Kreis | 丸に剣桔梗 (まるにけんききょう) | Sword balloon flower in a circle |
+| `maru-ni-ken-kikyo` name | Ballonblume mit Schwert im Kreis | 丸に剣桔梗 (まるにけんききょう) | Sword balloon flower in a circle |
 | `kikyo-cho` name | Ballonblumen-Schmetterling | 桔梗蝶 (ききょうちょう) | Balloon flower butterfly |
 | `kokumochi-kikyo` name | Ballonblume auf schwarzer Scheibe | 石持ち桔梗 (こくもちききょう) | Bellflower on a black disc |
 | `toki-kikyo` name | Toki-Ballonblume | 土岐桔梗 (ときききょう) | Toki balloon flower |
@@ -273,8 +273,8 @@ New and changed rows since `v1.20.0`.
 | `ura-giku` name | Chrysantheme von hinten | 裏菊 (うらぎく) | Chrysanthemum seen from behind |
 | `ura-kiku-bishi` name | Chrysanthemenraute von hinten | 裏菊菱 (うらぎくびし) | Lozenge chrysanthemum from behind |
 | `yae-uragiku` name | Gefüllte Chrysantheme von hinten | 八重裏菊 (やえうらぎく) | Double chrysanthemum from behind |
-| `kage-mitsu-wari-giku` name | Drei geteilte Chrysanthemen als Kontur | 陰三つ割り菊 (かげみつわりぎく) | Three split chrysanthemums in outline |
-| `kage-kiku-bishi` name | Chrysanthemenraute als Kontur | 陰菊菱 (かげきくびし) | Chrysanthemum lozenge in outline |
+| `kage-mitsu-wari-giku` name | Drei geteilte Chrysanthemen in Umrissform | 陰三つ割り菊 (かげみつわりぎく) | Three split chrysanthemums in outline |
+| `kage-kiku-bishi` name | Chrysanthemenraute in Umrissform | 陰菊菱 (かげきくびし) | Chrysanthemum lozenge in outline |
 | `hatsuki-kiku-bishi` name | Chrysanthemenraute mit Blättern | 葉付き菊菱 (はつききくびし) | Chrysanthemum lozenge with leaves |
 | `kaburo-yae-giku` name | Vielschichtige Chrysantheme mit hängenden Blütenblättern | 禿八重菊 (かぶろやえぎく) | Layered chrysanthemum with drooping petals |
 | `kiku-no-eda` name | Chrysanthemenzweig | 菊の枝 (きくのえだ) | Chrysanthemum branch |
@@ -286,9 +286,9 @@ New and changed rows since `v1.20.0`.
 | `mitsu-kiku-bishi` name | Drei Chrysanthemenrauten | 三つ菊菱 (みつきくびし) | Three chrysanthemum lozenges |
 | `mitsuba-giku` name | Dreiblättrige Chrysantheme | 三つ葉菊 (みつばぎく) | Three-leaf chrysanthemum |
 | `ouchi-kiku-guruma` name | Ōuchi-Chrysanthemenrad | 大内菊車 (おおうちきくぐるま) | Ōuchi chrysanthemum wheel |
-| `fusen-ryo-giku` name | Chrysantheme mit schwebender gemusterter Borte | 浮線綾菊 (ふせんりょうぎく) | Chrysanthemum with a floating figured border |
+| `fusen-ryo-giku` name | Chrysantheme mit schwebender Bordüre | 浮線綾菊 (ふせんりょうぎく) | Chrysanthemum with a floating figured border |
 | `maru-ni-juroku-yae-giku` name | Sechzehnblättrige Chrysantheme im Kreis | 丸に十六八重表菊 (まるにじゅうろくやえおもてぎく) | Sixteen-petal chrysanthemum in a circle |
-| `itowa-ni-kiku-bishi` name | Chrysanthemenraute im fadenfeinen Ring | 糸輪に菊菱 (いとわにきくびし) | Chrysanthemum lozenge in a thread ring |
+| `itowa-ni-kiku-bishi` name | Chrysanthemenraute im Fadenring | 糸輪に菊菱 (いとわにきくびし) | Chrysanthemum lozenge in a thread ring |
 | `maru-ni-kiku-bishi` name | Chrysanthemenraute im Kreis | 丸に菊菱 (まるにきくびし) | Chrysanthemum lozenge in a circle |
 | `maru-ni-futatsu-wari-kiku` name | Zwei halbe Chrysanthemen im Kreis | 丸に二つ割り菊 (まるにふたつわりぎく) | Two half chrysanthemums in a circle |
 | `kiku-zuru` name | Chrysanthemen-Kranich | 菊鶴 (きくづる) | Chrysanthemum crane |
@@ -297,40 +297,40 @@ New and changed rows since `v1.20.0`.
 | `kiku-sui` name | Chrysantheme auf dem Wasser | 菊水 (きくすい) | Chrysanthemum on water |
 | `kokumochi-jushi-giku` name | Vierzehnblättrige Chrysantheme auf schwarzer Scheibe | 石持ち十四菊 (こくもちじゅうしぎく) | Fourteen-petal chrysanthemum on a black disc |
 | family `kiri` | Paulownia | 桐 (きり) | Paulownia |
-| family `kiri` description | Die Grundform dieser Familie ist „Paulownia, fünf-drei-fünf“. Motive: Blüte, Baum. | この系統の基本の紋は「五三桐」です。題材は花、木です。 | The base crest of this family is “Paulownia, five-three-five”. Motifs: Flower, Tree. |
-| `gosan-no-kiri` name | Paulownia, fünf-drei-fünf | 五三桐 (ごさんのきり) | Paulownia, five-three-five |
-| `chuwa-ni-chochin-giri` name | Laternenpaulownie im mittelbreiten Ring | 中輪に提灯桐 (ちゅうわにちょうちんぎり) | Lantern paulownia in a middle ring |
+| family `kiri` description | Die Grundform dieser Familie ist „Paulownia, drei-fünf-drei“. Motive: Blüte, Baum. | この系統の基本の紋は「五三桐」です。題材は花、木です。 | The base crest of this family is “Paulownia, three-five-three”. Motifs: Flower, Tree. |
+| `gosan-no-kiri` name | Paulownia, drei-fünf-drei | 五三桐 (ごさんのきり) | Paulownia, three-five-three |
+| `chuwa-ni-chochin-giri` name | Laternen-Paulownia im mittleren Ring | 中輪に提灯桐 (ちゅうわにちょうちんぎり) | Lantern paulownia in a middle ring |
 | `agemaki-kiri` name | Paulownia mit Schnurknoten | 総角桐 (あげまきぎり) | Paulownia cord knot |
 | `chukage-kiri` name | Paulownia in mittlerer Umrissform | 中陰桐 (ちゅうかげぎり) | Mid-shadow paulownia |
 | `chukage-oni-kiri` name | Gezackte Paulownia in mittlerer Umrissform | 中陰鬼桐 (ちゅうかげおにきり) | Mid-shadow serrated paulownia |
-| `gosan-oni-kiri` name | Gezähnte Paulownie mit fünf, drei und fünf Blüten | 五三鬼桐 (ごさんおにきり) | Serrated paulownia, five-three-five |
-| `goshichi-no-kiri` name | Paulownia, fünf-sieben-fünf | 五七桐 (ごしちのきり) | Paulownia, seven-five-seven |
+| `gosan-oni-kiri` name | Gezackte Paulownia, drei-fünf-drei | 五三鬼桐 (ごさんおにきり) | Serrated paulownia, three-five-three |
+| `goshichi-no-kiri` name | Paulownia, fünf-sieben-fünf | 五七桐 (ごしちのきり) | Paulownia, five-seven-five |
 | `goshichi-oni-kiri` name | Gezackte Paulownia, fünf-sieben-fünf | 五七鬼桐 (ごしちおにきり) | Serrated paulownia, five-seven-five |
 | `hana-kiri` name | Sternblütige Paulownia | 花桐 (はなぎり) | Star-flowered paulownia |
-| `kage-gosan-no-kiri` name | Paulownie mit fünf, drei und fünf Blüten als Kontur | 陰五三桐 (かげごさんのきり) | Outlined paulownia, five-three-five |
-| `kage-goshichi-no-kiri` name | Paulownie mit fünf, sieben und fünf Blüten als Kontur | 陰五七桐 (かげごしちのきり) | Outlined paulownia, five-seven-five |
+| `kage-gosan-no-kiri` name | Paulownia, drei-fünf-drei, in Umrissform | 陰五三桐 (かげごさんのきり) | Outlined paulownia, three-five-three |
+| `kage-goshichi-no-kiri` name | Paulownia, fünf-sieben-fünf, in Umrissform | 陰五七桐 (かげごしちのきり) | Outlined paulownia, five-seven-five |
 | `kiri-cho` name | Paulownia-Schmetterling | 桐蝶 (きりちょう) | Paulownia butterfly |
-| `korin-kara-kiri` name | Chinesische Paulownie im Kōrin-Stil | 光琳唐桐 (こうりんからきり) | Kōrin-style Chinese paulownia |
+| `korin-kara-kiri` name | Chinesische Paulownia im Kōrin-Stil | 光琳唐桐 (こうりんからきり) | Kōrin-style Chinese paulownia |
 | `korin-kiri` name | Kōrin-Paulownia | 光琳桐 (こうりんぎり) | Korin paulownia |
 | `maru-ni-chukage-kiri` name | Paulownia in mittlerer Umrissform, im Kreis | 丸に中陰桐 (まるにちゅうかげぎり) | Mid-shadow paulownia in a circle |
-| `midare-kiri` name | Ausgebreitete Paulownie | 乱れ桐 (みだれぎり) | Spreading paulownia |
+| `midare-kiri` name | Ausgebreitete Paulownia | 乱れ桐 (みだれぎり) | Spreading paulownia |
 | `oribe-kiri` name | Oribe-Paulownia | 織部桐 (おりべぎり) | Oribe paulownia |
-| `taiko-kiri` name | Taikō-Paulownie | 太閤桐 (たいこうぎり) | Taikō paulownia |
+| `taiko-kiri` name | Taikō-Paulownia | 太閤桐 (たいこうぎり) | Taikō paulownia |
 | `uzumi-kiri` name | Paulownia mit eingelassener Blüte | 埋み桐 (うずみぎり) | Buried-flower paulownia |
 | `maru-ni-gosan-no-kiri` name | Paulownia im Kreis | 丸に五三桐 (まるにごさんのきり) | Paulownia in a circle |
-| `maru-ni-gosan-oni-kiri` name | Gezähnte Paulownie mit fünf, drei und fünf Blüten im Kreis | 丸に五三鬼桐 (まるにごさんおにきり) | Serrated paulownia, five-three-five, in a circle |
-| `maru-ni-goshichi-no-kiri` name | Paulownie mit fünf, sieben und fünf Blüten im Kreis | 丸に五七桐 (まるにごしちのきり) | Five-seven-five paulownia in a circle |
+| `maru-ni-gosan-oni-kiri` name | Gezackte Paulownia, drei-fünf-drei, im Kreis | 丸に五三鬼桐 (まるにごさんおにきり) | Serrated paulownia, three-five-three, in a circle |
+| `maru-ni-goshichi-no-kiri` name | Paulownia, fünf-sieben-fünf, im Kreis | 丸に五七桐 (まるにごしちのきり) | Five-seven-five paulownia in a circle |
 | `kiri-bishi` name | Paulowniaraute | 桐菱 (きりびし) | Paulownia lozenge |
 | `mukai-kiri-bishi` name | Einander zugewandte Paulownien in der Raute | 向かい桐菱 (むかいきりびし) | Facing paulownias in a lozenge |
-| `wari-giri` name | Geteilte Paulownie | 割り桐 (わりぎり) | Split paulownia |
+| `wari-giri` name | Geteilte Paulownia | 割り桐 (わりぎり) | Split paulownia |
 | `kiri-guruma` name | Gezacktes Paulowniarad | 桐車 (きりぐるま) | Serrated paulownia wheel |
 | `mamezo-kiri` name | Paulownia mit Balancierpuppe | 豆蔵桐 (まめぞうぎり) | Balancing-doll paulownia |
-| `mitsu-oni-kiri` name | Drei gezähnte Paulownien | 三つ鬼桐 (みつおにきり) | Three serrated paulownias |
+| `mitsu-oni-kiri` name | Drei gezackte Paulownien | 三つ鬼桐 (みつおにきり) | Three serrated paulownias |
 | `mitsu-wari-kiri` name | Dreifach geteilte Paulownia | 三つ割り桐 (みつわりぎり) | Three-part divided paulownia |
 | `hana-kiri-guruma` name | Paulownia-Blütenrad | 花桐車 (はなきりぐるま) | Paulownia flower wheel |
-| `kiri-no-hana-guruma` name | Paulownienrad mit nach innen gerichteten Blütenrispen | 桐の花車 (きりのはなぐるま) | Paulownia wheel with inward flower spikes |
-| `kokumochi-gosan-no-kiri` name | Paulownia, fünf-drei-fünf, auf schwarzer Scheibe | 石持ち五三桐 (こくもちごさんのきり) | Five-three-five paulownia on a black disc |
-| `kokumochi-jinuki-goshichi-no-kiri` name | Paulownie mit fünf, sieben und fünf Blüten aus einer schwarzen Scheibe ausgespart | 石持ち地抜き五七桐 (こくもちじぬきごしちのきり) | Five-seven-five paulownia cut out of a black disc |
+| `kiri-no-hana-guruma` name | Paulowniarad mit nach innen gerichteten Blütenrispen | 桐の花車 (きりのはなぐるま) | Paulownia wheel with inward flower spikes |
+| `kokumochi-gosan-no-kiri` name | Paulownia, drei-fünf-drei, auf schwarzer Scheibe | 石持ち五三桐 (こくもちごさんのきり) | Five-three-five paulownia on a black disc |
+| `kokumochi-jinuki-goshichi-no-kiri` name | Paulownia, fünf-sieben-fünf, aus schwarzer Scheibe ausgespart | 石持ち地抜き五七桐 (こくもちじぬきごしちのきり) | Five-seven-five paulownia cut out of a black disc |
 | family `kuchinashi` | Gardenie | 梔子 (くちなし) | Gardenia |
 | family `kuchinashi` description | Die Grundform dieser Familie ist „Dreifach geteilte Gardenie“. Motive: Blüte, Baum. | この系統の基本の紋は「三つ割り梔子」です。題材は花、木です。 | The base crest of this family is “Three-part gardenia”. Motifs: Flower, Tree. |
 | `mitsuwari-kuchinashi` name | Dreifach geteilte Gardenie | 三つ割り梔子 (みつわりくちなし) | Three-part gardenia |
@@ -344,7 +344,7 @@ New and changed rows since `v1.20.0`.
 | `mitsu-kohone` name | Drei Teichrosen | 三つ河骨 (みつこうほね) | Three spatterdocks |
 | `tsuru-kohone` name | Rankende Teichrose | 蔓河骨 (つるこうほね) | Vine spatterdock |
 | `hitotsu-kohone` name | Eine Teichrose | 一つ河骨 (ひとつこうほね) | One spatterdock |
-| `itsutsu-ura-kohone` name | Fünf Teichrosenblätter in Rückansicht | 五つ裏河骨 (いつつうらこうほね) | Five spatterdock leaves from behind |
+| `itsutsu-ura-kohone` name | Fünf Teichrosenblätter von hinten | 五つ裏河骨 (いつつうらこうほね) | Five spatterdock leaves from behind |
 | `maru-ni-mitsu-kohone` name | Drei Teichrosen im Kreis | 丸に三つ河骨 (まるにみつこうほね) | Three spatterdocks in a circle |
 | `maru-ni-hitotsu-kohone` name | Eine Teichrose im Kreis | 丸に一つ河骨 (まるにひとつこうほね) | One spatterdock in a circle |
 | `futatsu-tsuru-kohone` name | Zwei rankende Teichrosen | 二つ蔓河骨 (ふたつつるこうほね) | Two vine spatterdocks |
@@ -381,11 +381,11 @@ New and changed rows since `v1.20.0`.
 | `maru-ni-kumai-zasa` name | Neun Zwergbambusblätter im Kreis | 丸に九枚笹 (まるにくまいざさ) | Nine bamboo-grass leaves in a circle |
 | `yukimochi-kuma-zasa` name | Schneebedeckter Bären-Zwergbambus | 雪持ち熊笹 (ゆきもちくまざさ) | Snow-laden bear bamboo grass |
 | `yukimochi-ne-zasa` name | Schneebedeckter Wurzel-Zwergbambus | 雪持ち根笹 (ゆきもちねざさ) | Snow-laden root bamboo grass |
-| `maru-ni-yukimochi-ne-zasa` name | Schneebedeckter Zwergbambus mit Wurzeln im Kreis | 丸に雪持ち根笹 (まるにゆきもちねざさ) | Snow-laden root bamboo grass in a circle |
+| `maru-ni-yukimochi-ne-zasa` name | Schneebedeckter Wurzel-Zwergbambus im Kreis | 丸に雪持ち根笹 (まるにゆきもちねざさ) | Snow-laden root bamboo grass in a circle |
 | `maru-ni-mitsu-sasa` name | Drei Zwergbambuszweige im Kreis | 丸に三つ笹 (まるにみつささ) | Three bamboo-grass sprays in a circle |
 | `musubi-sasa` name | Geknotete Zwergbambusblätter | 結び笹 (むすびささ) | Tied bamboo-grass leaves |
 | `sasa-bishi` name | Zwergbambusraute | 笹菱 (ささびし) | Bamboo-grass lozenge |
-| `maru-ni-kumai-zasa-kuzushi` name | Stilisierte neun Zwergbambusblätter im Kreis | 丸に九枚笹崩し (まるにくまいざさくずし) | Stylized nine bamboo-grass leaves in a ring |
+| `maru-ni-kumai-zasa-kuzushi` name | Neun stilisierte Zwergbambusblätter im Kreis | 丸に九枚笹崩し (まるにくまいざさくずし) | Stylized nine bamboo-grass leaves in a ring |
 | `rokkaku-kumai-zasa` name | Neun Zwergbambusblätter im Sechseck | 六角九枚笹 (ろっかくくまいざさ) | Nine bamboo-grass leaves in a hexagon |
 | `kamei-zasa` name | Kamei-Zwergbambus | 亀井笹 (かめいざさ) | Kamei bamboo grass |
 | `maru-ni-kiri-take-zasa` name | Geschnittener Bambus und Zwergbambus im Kreis | 丸に切竹笹 (まるにきりたけざさ) | Cut bamboo and bamboo grass in a circle |
@@ -393,15 +393,15 @@ New and changed rows since `v1.20.0`.
 | `yonezu-zasa` name | Yonezu-Zwergbambus | 米津笹 (よねづざさ) | Yonezu bamboo grass |
 | `yoshida-zasa` name | Yoshida-Zwergbambus | 吉田笹 (よしだざさ) | Yoshida bamboo grass |
 | family `shuro` | Palme | 棕櫚 (しゅろ) | Palm |
-| family `shuro` description | Die Grundform dieser Familie ist „Sich umschließende Palmwedel“. Motive: Baum. | この系統の基本の紋は「抱き棕櫚」です。題材は木です。 | The base crest of this family is “Embracing palms”. Motifs: Tree. |
-| `daki-shuro` name | Sich umschließende Palmwedel | 抱き棕櫚 (だきしゅろ) | Embracing palms |
+| family `shuro` description | Die Grundform dieser Familie ist „Sich umarmende Palmwedel“. Motive: Baum. | この系統の基本の紋は「抱き棕櫚」です。題材は木です。 | The base crest of this family is “Embracing palms”. Motifs: Tree. |
+| `daki-shuro` name | Sich umarmende Palmwedel | 抱き棕櫚 (だきしゅろ) | Embracing palms |
 | `shuro-bishi` name | Palmwedelraute | 棕櫚菱 (しゅろびし) | Palm lozenge |
 | family `sugi` | Japanische Zeder (Sugi) | 杉 (すぎ) | Cedar |
 | family `sugi` description | Die Grundform dieser Familie ist „Eine Zeder im Kreis“. Motive: Baum. | この系統の基本の紋は「丸に一本杉」です。題材は木です。 | The base crest of this family is “One cedar in a circle”. Motifs: Tree. |
 | `maru-ni-ippon-sugi` name | Eine Zeder im Kreis | 丸に一本杉 (まるにいっぽんすぎ) | One cedar in a circle |
 | `itowa-ni-sugi` name | Zeder im Fadenring | 糸輪に杉 (いとわにすぎ) | Cedar in a thin ring |
 | `maru-ni-nihon-sugi` name | Zwei Zedern im Kreis | 丸に二本杉 (まるににほんすぎ) | Two cedars in a circle |
-| `sanbon-sugi` name | Drei Sicheltannen | 三本杉 (さんぼんすぎ) | Three cedars |
+| `sanbon-sugi` name | Drei Zedern | 三本杉 (さんぼんすぎ) | Three cedars |
 | `maru-ni-sanbon-sugi` name | Drei Zedern im Kreis | 丸に三本杉 (まるにさんぼんすぎ) | Three cedars in a circle |
 | family `sumire` | Veilchen | 菫 (すみれ) | Violet |
 | family `sumire` description | Die Grundform dieser Familie ist „Sich umarmende Veilchen“. Motive: Blüte. | この系統の基本の紋は「抱き菫」です。題材は花です。 | The base crest of this family is “Embracing violets”. Motifs: Flower. |
@@ -420,24 +420,24 @@ New and changed rows since `v1.20.0`.
 | family `take` | Bambus | 竹 (たけ) | Bamboo |
 | family `take` description | Die Grundform dieser Familie ist „Zwei Bambushalme“. Motive: Gräser und Blätter. | この系統の基本の紋は「二本竹」です。題材は草や葉です。 | The base crest of this family is “Two bamboo stalks”. Motifs: Grass and leaf. |
 | `nihon-take` name | Zwei Bambushalme | 二本竹 (にほんたけ) | Two bamboo stalks |
-| `daki-take-no-maru` name | Sich umschließende Bambushalme im Rund | 抱き竹の丸 (だきたけのまる) | Embracing bamboo roundel |
+| `daki-take-no-maru` name | Sich umarmende Bambushalme im Rund | 抱き竹の丸 (だきたけのまる) | Embracing bamboo roundel |
 | family `tachibana` | Tachibana-Zitrus | 橘 (たちばな) | Tachibana citrus |
 | family `tachibana` description | Die Grundform dieser Familie ist „Tachibana-Zitrus“. Motive: Obst und Gemüse, Baum. | この系統の基本の紋は「橘」です。題材は果物や野菜、木です。 | The base crest of this family is “Tachibana orange”. Motifs: Fruit and vegetable, Tree. |
 | `tachibana` name | Tachibana-Zitrus | 橘 (たちばな) | Tachibana orange |
-| `eda-tachibana` name | Tachibanazweig | 枝橘 (えだたちばな) | Tachibana branch |
+| `eda-tachibana` name | Tachibana-Zweig | 枝橘 (えだたちばな) | Tachibana branch |
 | `hana-tachibana` name | Blühende Tachibana | 花橘 (はなたちばな) | Flowering tachibana |
 | `kokumochi-tachibana` name | Tachibana-Zitrus auf schwarzer Scheibe | 石持ち橘 (こくもちたちばな) | Tachibana in a filled roundel |
 | `korin-tachibana` name | Kōrin-Tachibana | 光琳橘 (こうりんたちばな) | Kōrin tachibana |
-| `korin-tachibana-left` name | Kōrin-Tachibana (Motiv der linken Seite) | 光琳橘（左頁） (こうりんたちばな) | Kōrin tachibana (left-page design) |
+| `korin-tachibana-left` name | Kōrin-Tachibana (Entwurf der linken Buchseite) | 光琳橘（左頁） (こうりんたちばな) | Kōrin tachibana (left-page design) |
 | `tachibana-kuzushi` name | Stilisierter Tachibana-Zitrus | 橘崩し (たちばなくずし) | Stylized tachibana |
-| `ura-tachibana` name | Tachibana in Rückansicht | 裏橘 (うらたちばな) | Reverse tachibana |
-| `yae-muko-tachibana` name | Doppelte Tachibana in Vorderansicht | 八重向こう橘 (やえむこうたちばな) | Double tachibana from the front |
+| `ura-tachibana` name | Tachibana von hinten | 裏橘 (うらたちばな) | Reverse tachibana |
+| `yae-muko-tachibana` name | Gefüllte Tachibana, frontal | 八重向こう橘 (やえむこうたちばな) | Double tachibana from the front |
 | `mitsu-tachibana-kuzushi` name | Drei stilisierte Tachibanas | 三つ橘崩し (みつたちばなくずし) | Three stylized tachibana |
 | `rokkaku-tachibana` name | Sechseckige Tachibana | 六角橘 (ろっかくたちばな) | Hexagonal tachibana |
 | `maru-ni-tachibana` name | Tachibana-Zitrus im Kreis | 丸に橘 (まるにたちばな) | Tachibana orange in a circle |
 | `itowa-ni-tachibana` name | Tachibana-Zitrus im Fadenring | 糸輪に橘 (いとわにたちばな) | Tachibana in a thin ring |
-| `daki-tachibana` name | Sich umschließende Tachibanas | 抱き橘 (だきたちばな) | Embracing tachibana |
-| `musubi-tachibana` name | Verknotete Tachibanas | 結び橘 (むすびたちばな) | Knotted tachibana |
+| `daki-tachibana` name | Sich umarmende Tachibanas | 抱き橘 (だきたちばな) | Embracing tachibana |
+| `musubi-tachibana` name | Geknotete Tachibanas | 結び橘 (むすびたちばな) | Knotted tachibana |
 | `hikone-tachibana` name | Hikone-Tachibana | 彦根橘 (ひこねたちばな) | Hikone tachibana |
 | family `cha-no-mi` | Teefrucht | 茶の実 (ちゃのみ) | Tea fruit |
 | family `cha-no-mi` description | Die Grundform dieser Familie ist „Teefrucht, frontal“. Motive: Obst und Gemüse. | この系統の基本の紋は「向こう茶の実」です。題材は果物や野菜です。 | The base crest of this family is “Front-facing tea fruit”. Motifs: Fruit and vegetable. |
@@ -481,7 +481,7 @@ New and changed rows since `v1.20.0`.
 | family `tsuta` | Efeu | 蔦 (つた) | Ivy |
 | family `tsuta` description | Die Grundform dieser Familie ist „Efeu“. Motive: Gräser und Blätter. | この系統の基本の紋は「蔦」です。題材は草や葉です。 | The base crest of this family is “Ivy”. Motifs: Grass and leaf. |
 | `tsuta` name | Efeu | 蔦 (つた) | Ivy |
-| `chukage-tsuta` name | Efeu mit mittlerer Kontur | 中陰蔦 (ちゅうかげつた) | Mid-shadow ivy |
+| `chukage-tsuta` name | Efeu in mittlerer Umrissform | 中陰蔦 (ちゅうかげつた) | Mid-shadow ivy |
 | `kokumochi-tsuta` name | Efeu auf schwarzer Scheibe | 石持ち蔦 (こくもちつた) | Ivy in a filled roundel |
 | `korin-tsuta` name | Kōrin-Efeu | 光琳蔦 (こうりんつた) | Kōrin ivy |
 | `kuzushi-tsuta` name | Stilisierter Efeu | 崩し蔦 (くずしつた) | Stylised ivy |
@@ -490,20 +490,20 @@ New and changed rows since `v1.20.0`.
 | `tsuta-bishi` name | Efeuraute | 蔦菱 (つたびし) | Ivy lozenge |
 | `mitsu-tsuru-tsuta` name | Drei Efeublätter mit umschließenden Ranken | 三つ蔓蔦 (みつつるつた) | Three ivy leaves with enclosing vines |
 | `mitsu-tsuta` name | Drei nach innen gerichtete Efeublätter | 三つ蔦 (みつつた) | Three ivy leaves turned inward |
-| `itowa-ni-tsuta` name | Efeu im fadenfeinen Ring | 糸輪に蔦 (いとわにつた) | Ivy in a thread ring |
+| `itowa-ni-tsuta` name | Efeu im Fadenring | 糸輪に蔦 (いとわにつた) | Ivy in a thread ring |
 | `maru-ni-tsuta` name | Efeu im Kreis | 丸に蔦 (まるにつた) | Ivy in a circle |
 | `chuwa-ni-oni-tsuta` name | Gezackter Efeu im mittleren Ring | 中輪鬼蔦 (ちゅうわおにつた) | Demon ivy in a medium ring |
 | `chu-mitsu-tsuru-tsuta` name | Drei eingerollte Efeublätter im dünnen Ring | 中三つ蔓蔦 (ちゅうみつつるつた) | Three curled ivy leaves in a thin ring |
-| `mitsumori-tsuta` name | Drei aufrechte Efeublätter | 三つ盛り蔦 (みつもりつた) | Three upright ivy leaves |
+| `mitsumori-tsuta` name | Drei gehäufte Efeublätter | 三つ盛り蔦 (みつもりつた) | Three upright ivy leaves |
 | `todo-tsuta` name | Tōdō-Efeu | 藤堂蔦 (とうどうづた) | Tōdō ivy |
 | family `tessen` | Clematis | 鉄線 (てっせん) | Clematis |
-| family `tessen` description | Die Grundform dieser Familie ist „Waldrebe“. Motive: Blüte. | この系統の基本の紋は「鉄線」です。題材は花です。 | The base crest of this family is “Clematis”. Motifs: Flower. |
-| `tessen` name | Waldrebe | 鉄線 (てっせん) | Clematis |
+| family `tessen` description | Die Grundform dieser Familie ist „Clematis“. Motive: Blüte. | この系統の基本の紋は「鉄線」です。題材は花です。 | The base crest of this family is “Clematis”. Motifs: Flower. |
+| `tessen` name | Clematis | 鉄線 (てっせん) | Clematis |
 | `yae-tessen` name | Gefüllte Clematis | 八重鉄線 (やえてっせん) | Double clematis |
 | `mitsu-tachi-tessen` name | Drei aufrechte Clematis | 三つ立ち鉄線 (みつたちてっせん) | Three upright clematis |
-| `mitsu-tessen` name | Dreiblättrige Waldrebenblüte | 三つ鉄線 (みつてっせん) | Three-petalled clematis |
-| `goyo-tessen` name | Fünfblättrige Waldrebenblüte | 五葉鉄線 (ごようてっせん) | Five-petalled clematis |
-| `kiku-tessen` name | Chrysanthemenförmige Waldrebe | 菊鉄線 (きくてっせん) | Chrysanthemum clematis |
+| `mitsu-tessen` name | Dreiblättrige Clematis | 三つ鉄線 (みつてっせん) | Three-petalled clematis |
+| `goyo-tessen` name | Fünfblättrige Clematis | 五葉鉄線 (ごようてっせん) | Five-petalled clematis |
+| `kiku-tessen` name | Chrysanthemen-Clematis | 菊鉄線 (きくてっせん) | Chrysanthemum clematis |
 | family `togarashi` | Chili | 唐辛子 (とうがらし) | Chili pepper |
 | family `togarashi` description | Die Grundform dieser Familie ist „Drei Chilischoten“. Motive: Obst und Gemüse. | この系統の基本の紋は「三つ唐辛子」です。題材は果物や野菜です。 | The base crest of this family is “Three chili peppers”. Motifs: Fruit and vegetable. |
 | `mitsu-togarashi` name | Drei Chilischoten | 三つ唐辛子 (みつとうがらし) | Three chili peppers |
@@ -517,28 +517,28 @@ New and changed rows since `v1.20.0`.
 | family `nasu` description | Die Grundform dieser Familie ist „Geschnittene Aubergine“. Motive: Obst und Gemüse. | この系統の基本の紋は「茄子切り」です。題材は果物や野菜です。 | The base crest of this family is “Cut eggplant”. Motifs: Fruit and vegetable. |
 | `nasu-kiri` name | Geschnittene Aubergine | 茄子切り (なすびきり) | Cut eggplant |
 | `maru-ni-ha-tsuki-nasu` name | Aubergine mit Blättern im Kreis | 丸に葉付き茄子 (まるにはつきなすび) | Eggplant with leaves in a circle |
-| `mitsu-yose-tsuru-nasu` name | Drei zusammengeführte rankende Auberginen | 三つ寄せ蔓茄子 (みつよせつるなすび) | Three vine eggplants drawn together |
+| `mitsu-yose-tsuru-nasu` name | Drei zusammengestellte rankende Auberginen | 三つ寄せ蔓茄子 (みつよせつるなすび) | Three vine eggplants drawn together |
 | family `nadeshiko` | Prachtnelke | 撫子 (なでしこ) | Pink (dianthus) |
 | family `nadeshiko` description | Die Grundform dieser Familie ist „Prachtnelke“. Motive: Blüte. | この系統の基本の紋は「撫子」です。題材は花です。 | The base crest of this family is “Pink”. Motifs: Flower. |
 | `nadeshiko` name | Prachtnelke | 撫子 (なでしこ) | Pink |
 | `edo-nadeshiko` name | Edo-Prachtnelke | 江戸撫子 (えどなでしこ) | Edo pink |
 | `nadeshiko-no-maru` name | Prachtnelke im Kreis | 撫子の丸 (なでしこのまる) | Pink in a ring |
-| `maru-ni-nadeshiko` name | Nelke im Kreis | 丸に撫子 (まるになでしこ) | Pink in a circle |
-| `maru-ni-edo-nadeshiko` name | Edo-Nelke im Kreis | 丸に江戸撫子 (まるにえどなでしこ) | Edo pink in a circle |
+| `maru-ni-nadeshiko` name | Prachtnelke im Kreis | 丸に撫子 (まるになでしこ) | Pink in a circle |
+| `maru-ni-edo-nadeshiko` name | Edo-Prachtnelke im Kreis | 丸に江戸撫子 (まるにえどなでしこ) | Edo pink in a circle |
 | family `nanten` | Nandina (Himmelsbambus) | 南天 (なんてん) | Nandina |
 | family `nanten` description | Die Grundform dieser Familie ist „Drei Nandinen“. Motive: Gräser und Blätter. | この系統の基本の紋は「三つ南天」です。題材は草や葉です。 | The base crest of this family is “Three nandina”. Motifs: Grass and leaf. |
 | `mitsu-nanten` name | Drei Nandinen | 三つ南天 (みつなんてん) | Three nandina |
 | `eda-maru-nanten` name | Nandinazweig im Kreis | 枝丸南天 (えだまるなんてん) | Nandina branch in a ring |
 | `mitsu-oi-nanten` name | Drei Nandinen, die einander folgen | 三つ追い南天 (みつおいなんてん) | Three chasing nandina |
-| `mitsuwari-nanten` name | Dreigeteilte Nandine | 三つ割り南天 (みつわりなんてん) | Three-part nandina |
+| `mitsuwari-nanten` name | Dreifach geteilte Nandine | 三つ割り南天 (みつわりなんてん) | Three-part nandina |
 | `eda-nanten` name | Nandinazweig | 枝南天 (えだなんてん) | Nandina spray |
 | `kikko-nanten` name | Nandine im Schildkrötenpanzer | 亀甲南天 (きっこうなんてん) | Tortoise-shell nandina |
-| `musubi-nanten` name | Verknotete Nandine | 結び南天 (むすびなんてん) | Knotted nandina |
+| `musubi-nanten` name | Geknotete Nandine | 結び南天 (むすびなんてん) | Knotted nandina |
 | `daki-nanten` name | Sich umarmende Nandinen | 抱き南天 (だきなんてん) | Embracing nandina |
 | `nanten-bishi` name | Nandinenraute | 南天菱 (なんてんびし) | Nandina lozenge |
 | family `basho` | Bananenstaude | 芭蕉 (ばしょう) | Banana plant |
-| family `basho` description | Die Grundform dieser Familie ist „Sich umschließende Bananenblätter“. Motive: Gräser und Blätter. | この系統の基本の紋は「抱き芭蕉」です。題材は草や葉です。 | The base crest of this family is “Embracing banana leaves”. Motifs: Grass and leaf. |
-| `daki-basho` name | Sich umschließende Bananenblätter | 抱き芭蕉 (だきばしょう) | Embracing banana leaves |
+| family `basho` description | Die Grundform dieser Familie ist „Sich umarmende Bananenblätter“. Motive: Gräser und Blätter. | この系統の基本の紋は「抱き芭蕉」です。題材は草や葉です。 | The base crest of this family is “Embracing banana leaves”. Motifs: Grass and leaf. |
+| `daki-basho` name | Sich umarmende Bananenblätter | 抱き芭蕉 (だきばしょう) | Embracing banana leaves |
 | `daki-basho` description | Zwei gerippte Blätter biegen sich um eine offene Mitte. Ihre Stiele kreuzen sich unten. | 筋の通った二枚の葉が中央を囲みます。下で葉柄が交差します。 | Two ribbed leaves curve around an open centre. Their stalks cross at the foot. |
 | `hitotsu-ore-basho-no-maru` name | Ein gefaltetes Bananenblatt im Rund | 一つ折れ芭蕉の丸 (ひとつおればしょうのまる) | One folded banana leaf roundel |
 | `hitotsu-ore-basho-no-maru` description | Ein einzelnes Bananenblatt ist zum Rund gebogen. Sein Stiel ragt unten rechts heraus. | 一枚の芭蕉の葉を丸く曲げ、葉柄を右下へ出した紋です。 | A single banana leaf bent round into a roundel, with its stalk out at the lower right. |
@@ -548,39 +548,39 @@ New and changed rows since `v1.20.0`.
 | family `hiiragi` | Osmanthus (Hiiragi) | 柊 (ひいらぎ) | Holly osmanthus |
 | family `hiiragi` description | Die Grundform dieser Familie ist „Zwei Osmanthusblätter nebeneinander im Kreis“. Motive: Baum, Gräser und Blätter. | この系統の基本の紋は「丸に並び柊」です。題材は木、草や葉です。 | The base crest of this family is “Two holly leaves side by side in a circle”. Motifs: Tree, Grass and leaf. |
 | `maru-ni-narabi-hiiragi` name | Zwei Osmanthusblätter nebeneinander im Kreis | 丸に並び柊 (まるにならびひいらぎ) | Two holly leaves side by side in a circle |
-| `hitotsu-hiiragi` name | Ein Stechpalmenblatt | 一つ柊 (ひとつひいらぎ) | One holly leaf |
+| `hitotsu-hiiragi` name | Ein Osmanthusblatt | 一つ柊 (ひとつひいらぎ) | One holly leaf |
 | `daki-hiiragi` name | Sich umarmende Osmanthusblätter | 抱き柊 (だきひいらぎ) | Embracing holly leaves |
 | `maru-ni-daki-hiiragi` name | Sich umarmende Osmanthusblätter im Kreis | 丸に抱き柊 (まるにだきひいらぎ) | Embracing holly leaves in a circle |
-| `maru-ni-chigai-hiiragi` name | Gekreuzte Stechpalmenblätter im Kreis | 丸に違い柊 (まるにちがいひいらぎ) | Crossed holly leaves in a circle |
+| `maru-ni-chigai-hiiragi` name | Gekreuzte Osmanthusblätter im Kreis | 丸に違い柊 (まるにちがいひいらぎ) | Crossed holly leaves in a circle |
 | `mitsu-ken-hiiragi` name | Drei Osmanthusblätter mit Schwertern | 三つ剣柊 (みつけんひいらぎ) | Three holly leaves with swords |
 | family `hyotan` | Kalebasse | 瓢箪 (ひょうたん) | Gourd |
 | family `hyotan` description | Die Grundform dieser Familie ist „Fünf Kalebassen“. Motive: Obst und Gemüse. | この系統の基本の紋は「五つ瓢箪」です。題材は果物や野菜です。 | The base crest of this family is “Five gourds”. Motifs: Fruit and vegetable. |
 | `itsutsu-hyotan` name | Fünf Kalebassen | 五つ瓢箪 (いつつひょうたん) | Five gourds |
-| `hyotan` name | Flaschenkürbis | 瓢箪 (ひょうたん) | Gourd |
+| `hyotan` name | Kalebasse | 瓢箪 (ひょうたん) | Gourd |
 | `mitsu-chigai-hyotan` name | Drei schräg gekreuzte Kalebassen | 三つ違い瓢箪 (みつちがいひょうたん) | Three angled gourds |
 | `mutsu-hyotan` name | Sechs Kalebassen | 六つ瓢箪 (むつひょうたん) | Six gourds |
 | `maru-ni-hyotan` name | Kalebasse im Kreis | 丸に瓢箪 (まるにひょうたん) | Gourd in a circle |
-| `daki-hyotan` name | Sich umschließende Flaschenkürbisse | 抱き瓢箪 (だきひょうたん) | Embracing gourds |
+| `daki-hyotan` name | Sich umarmende Kalebassen | 抱き瓢箪 (だきひょうたん) | Embracing gourds |
 | `daki-hyotan` description | Die gebogenen Stiele kreuzen sich unter dem Blatt. | 葉の下で茎が交差します。 | The curved stalks cross below the leaf. |
 | `musubi-hyotan` name | Verknüpfte Kalebassen | 結び瓢箪 (むすびひょうたん) | Tied gourds |
 | family `fuji` | Glyzine | 藤 (ふじ) | Wisteria |
 | family `fuji` description | Die Grundform dieser Familie ist „Hängende Glyzine“. Motive: Blüte. | この系統の基本の紋は「下がり藤」です。題材は花です。 | The base crest of this family is “Hanging wisteria”. Motifs: Flower. |
 | `sagari-fuji` name | Hängende Glyzine | 下がり藤 (さがりふじ) | Hanging wisteria |
 | `hana-fuji` name | Glyzinenblüte | 花藤 (はなふじ) | Wisteria flower |
-| `sagari-bara-fuji` name | Hängender Blauregen mit verstreuten Blüten | 下がり散藤 (さがりばらふじ) | Hanging wisteria with scattered florets |
+| `sagari-bara-fuji` name | Hängende Glyzine mit verstreuten Blüten | 下がり散藤 (さがりばらふじ) | Hanging wisteria with scattered florets |
 | `shibata-fuji` name | Shibata-Glyzine | 柴田藤 (しばたふじ) | Shibata wisteria |
-| `tsuru-fuji` name | Rankender Blauregen | 蔓藤 (つるふじ) | Vine wisteria |
+| `tsuru-fuji` name | Rankende Glyzine | 蔓藤 (つるふじ) | Vine wisteria |
 | `maru-ni-sagari-fuji` name | Hängende Glyzine im Kreis | 丸に下がり藤 (まるにさがりふじ) | Hanging wisteria in a circle |
-| `katate-fuji` name | Einhand-Blauregen | 片手藤 (かたてふじ) | One-hand wisteria |
+| `katate-fuji` name | Einhand-Glyzine | 片手藤 (かたてふじ) | One-hand wisteria |
 | `agari-fuji` name | Aufsteigende Glyzine | 上がり藤 (あがりふじ) | Rising wisteria |
-| `maru-ni-agari-fuji` name | Aufsteigender Blauregen im Kreis | 丸に上がり藤 (まるにあがりふじ) | Rising wisteria in a circle |
-| `fuji-hanabishi` name | Blauregenblütenraute | 藤花菱 (ふじはなびし) | Wisteria flower lozenge |
+| `maru-ni-agari-fuji` name | Aufsteigende Glyzine im Kreis | 丸に上がり藤 (まるにあがりふじ) | Rising wisteria in a circle |
+| `fuji-hanabishi` name | Glyzinenblütenraute | 藤花菱 (ふじはなびし) | Wisteria flower lozenge |
 | `fuji-no-maru` name | Glyzinenkranz | 藤の丸 (ふじのまる) | Wisteria wreath |
 | `futatsu-fuji` name | Zwei Glyzinenzweige | 二つ藤 (ふたつふじ) | Two wisteria sprays |
-| `futatsu-fuji-domoe` name | Zwei Blauregen-Tomoe | 二つ藤巴 (ふたつふじどもえ) | Two wisteria tomoe |
+| `futatsu-fuji-domoe` name | Zwei Glyzinen-Tomoe | 二つ藤巴 (ふたつふじどもえ) | Two wisteria tomoe |
 | `musubi-fuji` name | Geknotete Glyzine | 結び藤 (むすびふじ) | Knotted wisteria |
 | `yatsu-fuji` name | Acht Glyzinenzweige | 八つ藤 (やつふじ) | Eight wisteria sprays |
-| `ando-fuji` name | Andō-Blauregen | 安藤藤 (あんどうふじ) | Andō wisteria |
+| `ando-fuji` name | Andō-Glyzine | 安藤藤 (あんどうふじ) | Andō wisteria |
 | `naito-fuji` name | Naitō-Glyzine | 内藤藤 (ないとうふじ) | Naitō wisteria |
 | `okubo-fuji` name | Ōkubo-Glyzine | 大久保藤 (おおくぼふじ) | Ōkubo wisteria |
 | family `botan` | Pfingstrose | 牡丹 (ぼたん) | Peony |
@@ -590,7 +590,7 @@ New and changed rows since `v1.20.0`.
 | `neji-botan` name | Gedrehte Pfingstrose | 捻じ牡丹 (ねじぼたん) | Twisted peony |
 | `owari-botan` name | Große geteilte Pfingstrose | 大割り牡丹 (おおわりぼたん) | Large split peony |
 | `ura-botan` name | Pfingstrose von hinten | 裏牡丹 (うらぼたん) | Back-view peony |
-| `ura-kara-botan-bishi` name | Chinesische Pfingstrosenraute in Rückansicht | 裏唐牡丹菱 (うらからぼたんびし) | Back-view Chinese peony lozenge |
+| `ura-kara-botan-bishi` name | Chinesische Pfingstrosenraute von hinten | 裏唐牡丹菱 (うらからぼたんびし) | Back-view Chinese peony lozenge |
 | family `hoya` | Mistel | 寄生木 (ほや) | Mistletoe |
 | family `hoya` description | Die Grundform dieser Familie ist „Mistel“. Motive: Gräser und Blätter. | この系統の基本の紋は「寄生木」です。題材は草や葉です。 | The base crest of this family is “Mistletoe”. Motifs: Grass and leaf. |
 | `hoya` name | Mistel | 寄生木 (ほや) | Mistletoe |
@@ -623,17 +623,17 @@ New and changed rows since `v1.20.0`.
 | family `myoga` | Myoga-Ingwer | 茗荷 (みょうが) | Myoga ginger |
 | family `myoga` description | Die Grundform dieser Familie ist „Sich umarmende Myoga“. Motive: Obst und Gemüse. | この系統の基本の紋は「抱き茗荷」です。題材は果物や野菜です。 | The base crest of this family is “Embracing myoga”. Motifs: Fruit and vegetable. |
 | `daki-myoga` name | Sich umarmende Myoga | 抱き茗荷 (だきみょうが) | Embracing myoga |
-| `hitotsu-myoga-tomoe` name | Ein Myōga-Wirbel | 一つ茗荷巴 (ひとつみょうがどもえ) | Single myoga whirl |
+| `hitotsu-myoga-tomoe` name | Ein Myoga-Wirbel | 一つ茗荷巴 (ひとつみょうがどもえ) | Single myoga whirl |
 | `hanadaki-myoga` name | Zwei blühende Ingwersprosse | 花抱き茗荷 (はなだきみょうが) | Two flowering ginger shoots |
-| `myoga-bishi` name | Myōga-Raute | 茗荷菱 (みょうがびし) | Myoga lozenge |
+| `myoga-bishi` name | Myoga-Raute | 茗荷菱 (みょうがびし) | Myoga lozenge |
 | `maru-ni-daki-myoga` name | Sich umarmende Myoga im Kreis | 丸に抱き茗荷 (まるにだきみょうが) | Embracing myoga in a circle |
-| `chigai-myoga` name | Gekreuzte Myōga | 違い茗荷 (ちがいみょうが) | Crossed myoga |
-| `mitsu-myoga-kuzushi` name | Drei stilisierte Myōga | 三つ茗荷崩し (みつみょうがくずし) | Three stylized myoga |
-| `mitsu-oi-myoga` name | Drei Myōga, die einander folgen | 三つ追い茗荷 (みつおいみょうが) | Three chasing myoga |
-| `mitsu-yose-myoga` name | Drei gruppierte Myōga | 三つ寄せ茗荷 (みつよせみょうが) | Three gathered myoga |
-| `musubi-mitsu-myoga` name | Drei verknotete Myōga | 結び三つ茗荷 (むすびみつみょうが) | Knotted three myoga |
-| `myoga-tomoe` name | Myōga-Wirbel | 茗荷巴 (みょうがどもえ) | Myoga whirl |
-| `inagaki-myoga` name | Inagaki-Myōga | 稲垣茗荷 (いながきみょうが) | Inagaki myoga |
+| `chigai-myoga` name | Gekreuzte Myoga | 違い茗荷 (ちがいみょうが) | Crossed myoga |
+| `mitsu-myoga-kuzushi` name | Drei stilisierte Myoga | 三つ茗荷崩し (みつみょうがくずし) | Three stylized myoga |
+| `mitsu-oi-myoga` name | Drei Myoga, die einander folgen | 三つ追い茗荷 (みつおいみょうが) | Three chasing myoga |
+| `mitsu-yose-myoga` name | Drei zusammengestellte Myoga | 三つ寄せ茗荷 (みつよせみょうが) | Three gathered myoga |
+| `musubi-mitsu-myoga` name | Drei geknotete Myoga | 結び三つ茗荷 (むすびみつみょうが) | Knotted three myoga |
+| `myoga-tomoe` name | Myoga-Wirbel | 茗荷巴 (みょうがどもえ) | Myoga whirl |
+| `inagaki-myoga` name | Inagaki-Myoga | 稲垣茗荷 (いながきみょうが) | Inagaki myoga |
 | family `mokko` | Quittenblüte | 木瓜 (もっこう) | Quince blossom (mokko) |
 | family `mokko` description | Die Grundform dieser Familie ist „Quittenblüte“. Motive: Blüte, Geometrische Form. | この系統の基本の紋は「木瓜」です。題材は花、図形です。 | The base crest of this family is “Quince blossom”. Motifs: Flower, Geometric shape. |
 | `mokko` name | Quittenblüte | 木瓜 (もっこう) | Quince blossom |
@@ -655,8 +655,8 @@ New and changed rows since `v1.20.0`.
 | `iori-mokko` name | Quittenblüte in der Hütte | 庵木瓜 (いおりもっこう) | Quince blossom in a hut |
 | `maru-ni-mokko` name | Quittenblüte im Kreis | 丸に木瓜 (まるにもっこう) | Quince blossom in a circle |
 | `maru-ni-kara-mokko` name | Chinesische Quittenblüte im Kreis | 丸に唐木瓜 (まるにからもっこう) | Chinese quince blossom in a circle |
-| `maru-ni-ken-mokko` name | Quittenblüte mit Schwertern im Kreis | 丸に剣木瓜 (まるにけんもっこう) | Sword quince blossom in a circle |
-| `itowa-ni-nozoki-mokko` name | Teils sichtbare Quittenblüte im fadenfeinen Ring | 糸輪に覗き木瓜 (いとわにのぞきもっこう) | Peeping quince blossom in a thread ring |
+| `maru-ni-ken-mokko` name | Quittenblüte mit Schwert im Kreis | 丸に剣木瓜 (まるにけんもっこう) | Sword quince blossom in a circle |
+| `itowa-ni-nozoki-mokko` name | Hervorlugende Quittenblüte im Fadenring | 糸輪に覗き木瓜 (いとわにのぞきもっこう) | Peeping quince blossom in a thread ring |
 | `mitsuwari-mokko` name | Drei geteilte Quittenblüten | 三つ割り木瓜 (みつわりもっこう) | Three split quince blossoms |
 | `tsuru-mokko` name | Quittenblüte mit Ranken | 蔓木瓜 (つるもっこう) | Quince blossom with vines |
 | `uri-ni-chigai-takanoha` name | Gekreuzte Habichtsfedern in der Melone | 瓜に違い鷹の羽 (うりにちがいたかのは) | Crossed hawk feathers in a melon |
@@ -722,15 +722,15 @@ New and changed rows since `v1.20.0`.
 | family `karigane` | Wildgans | 雁金 (かりがね) | Wild goose |
 | family `karigane` description | Die Grundform dieser Familie ist „Wildgans“. Motive: Vogel. | この系統の基本の紋は「雁金」です。題材は鳥です。 | The base crest of this family is “Wild goose”. Motifs: Bird. |
 | `karigane` name | Wildgans | 雁金 (かりがね) | Wild goose |
-| `kokumochi-musubi-karigane` name | Verknotete Wildgans auf einer schwarzen Scheibe | 石持ち結び雁金 (こくもちむすびかりがね) | Knotted wild goose on a black disc |
-| `musubi-karigane` name | Verknotete Wildgans | 結び雁金 (むすびかりがね) | Knotted wild goose |
+| `kokumochi-musubi-karigane` name | Geknotete Wildgans auf schwarzer Scheibe | 石持ち結び雁金 (こくもちむすびかりがね) | Knotted wild goose on a black disc |
+| `musubi-karigane` name | Geknotete Wildgans | 結び雁金 (むすびかりがね) | Knotted wild goose |
 | `tobi-gan` name | Fliegende Gans | 飛び雁 (とびがん) | Flying goose |
 | `daizen-karigane` name | Daizen-Wildgänse | 大膳雁金 (だいぜんかりがね) | Daizen wild geese |
 | `kanawa-karigane` name | Verflochtene Wildgänse | 金輪雁金 (かなわかりがね) | Interlaced wild geese |
 | `kumiawase-mitsu-karigane` name | Drei verbundene Wildgänse | 組合せ三つ雁金 (くみあわせみつかりがね) | Three wild geese joined together |
 | `itsutsu-karigane` name | Fünf Wildgänse | 五つ雁金 (いつつかりがね) | Five wild geese |
 | `maru-ni-karigane` name | Wildgans im Kreis | 丸に雁金 (まるにかりがね) | Wild goose in a circle |
-| `maru-ni-musubi-karigane` name | Verknotete Wildgans im Kreis | 丸に結び雁金 (まるにむすびかりがね) | Knotted wild goose in a circle |
+| `maru-ni-musubi-karigane` name | Geknotete Wildgans im Kreis | 丸に結び雁金 (まるにむすびかりがね) | Knotted wild goose in a circle |
 | `chu-mitsu-karigane` name | Drei mittlere Wildgänse | 中三つ雁金 (ちゅうみつかりがね) | Medium three wild geese |
 | `hosowa-ni-niwa-karigane` name | Zwei Wildgänse im dünnen Ring | 細輪に二羽雁金 (ほそわににわかりがね) | Two wild geese in a thin ring |
 | `mukai-hashiai-karigane` name | Einander zugewandte Gänse, Schnäbel verbunden | 向かい嘴合い雁金 (むかいはしあいかりがね) | Facing geese, beaks joined |
@@ -751,13 +751,13 @@ New and changed rows since `v1.20.0`.
 | `daki-iri-takanoha` name | Gekreuzte gefleckte Habichtsfedern mit umgebogenen Enden | 抱き入り鷹の羽 (だきいりたかのは) | Crossed spotted hawk feathers with folded ends |
 | `daki-iri-takanoha` description | Runde Flecken füllen die Felder zweier gekreuzter Federn. Beide umgebogenen Enden sind links sichtbar. | 交差した二枚の羽の区切りに丸い斑を入れます。左には二つの折り返しが見えます。 | Round spots fill the panels of two crossed feathers. The two folded ends remain visible on the left. |
 | `geishu-takanoha` name | Gekreuzte Geishū-Habichtsfedern | 芸州鷹の羽 (げいしゅうたかのは) | Geishū crossed hawk feathers |
-| `geishu-takanoha` description | Zwei Federn kreuzen sich im Ring. Eingerollte Zeichen füllen die Felder zwischen den weißen Trennlinien. | 輪の中で羽が二枚交差します。白い線で区切った羽弁に渦を入れます。 | Two feathers cross inside the ring. Curled marks fill the panels between the white divisions. |
+| `geishu-takanoha` description | Zwei Federn kreuzen sich im Ring. Kringel füllen die Felder zwischen den weißen Trennlinien. | 輪の中で羽が二枚交差します。白い線で区切った羽弁に渦を入れます。 | Two feathers cross inside the ring. Curled marks fill the panels between the white divisions. |
 | `kokumochi-chigai-takanoha` name | Gekreuzte Habichtsfedern auf schwarzer Scheibe | 石持ち違い鷹の羽 (こくもちちがいたかのは) | Crossed hawk feathers in a solid disc |
 | `sanmai-chigai-takanoha` name | Drei gekreuzte Habichtsfedern | 三枚違い鷹の羽 (さんまいちがいたかのは) | Three crossed hawk feathers |
 | `maru-ni-chigai-takanoha` name | Gekreuzte Habichtsfedern im Kreis | 丸に違い鷹の羽 (まるにちがいたかのは) | Crossed hawk feathers in a circle |
 | `maru-ni-hitotsu-takanoha` name | Eine Habichtsfeder im Kreis | 丸に一つ鷹の羽 (まるにひとつたかのは) | One hawk feather in a circle |
 | `daki-takanoha` name | Sich umarmende Habichtsfedern | 抱き鷹の羽 (だきたかのは) | Embracing hawk feathers |
-| `maru-ni-daki-takanoha` name | Sich umschließende Habichtsfedern im Kreis | 丸に抱き鷹の羽 (まるにだきたかのは) | Embracing hawk feathers in a circle |
+| `maru-ni-daki-takanoha` name | Sich umarmende Habichtsfedern im Kreis | 丸に抱き鷹の羽 (まるにだきたかのは) | Embracing hawk feathers in a circle |
 | `maru-ni-narabi-takanoha` name | Zwei Habichtsfedern nebeneinander im Kreis | 丸に並び鷹の羽 (まるにならびたかのは) | Two hawk feathers side by side in a circle |
 | `fusen-takanoha` name | Habichtsfedern mit Schwebelinien | 浮線鷹の羽 (ふせんたかのは) | Floating-line hawk feathers |
 | `maru-ni-sanmai-takanoha` name | Drei Habichtsfedern im Kreis | 丸に三枚鷹の羽 (まるにさんまいたかのは) | Three hawk feathers in a circle |
@@ -802,7 +802,7 @@ New and changed rows since `v1.20.0`.
 | family `tsuru` description | Die Grundform dieser Familie ist „Kranich im Kreis“. Motive: Vogel. | この系統の基本の紋は「鶴の丸」です。題材は鳥です。 | The base crest of this family is “Crane in a circle”. Motifs: Bird. |
 | `tsuru-no-maru` name | Kranich im Kreis | 鶴の丸 (つるのまる) | Crane in a circle |
 | `cho-no-ji-tsuru` name | Kranich im Zeichen 長 | 長の字鶴 (ちょうのじづる) | Crane in the character 長 |
-| `chukage-tsuru-no-maru` name | Kranich mit mittlerer Kontur im Kreis | 中陰鶴の丸 (ちゅうかげつるのまる) | Mid-shadow crane in a circle |
+| `chukage-tsuru-no-maru` name | Kranich in mittlerer Umrissform im Kreis | 中陰鶴の丸 (ちゅうかげつるのまる) | Mid-shadow crane in a circle |
 | `ori-zuru` name | Gefalteter Papierkranich | 折り鶴 (おりづる) | Folded paper crane |
 | `tobi-zuru` name | Fliegender Kranich | 飛び鶴 (とびづる) | Flying crane |
 | `mitsu-uroko-zuru` name | Kranich mit drei Schuppen | 三つ鱗鶴 (みつうろこづる) | Three-scale crane |
@@ -813,7 +813,7 @@ New and changed rows since `v1.20.0`.
 | family `hato` description | Die Grundform dieser Familie ist „Hachiman-Tauben“. Motive: Vogel. | この系統の基本の紋は「八幡鳩」です。題材は鳥です。 | The base crest of this family is “Hachiman doves”. Motifs: Bird. |
 | `hachiman-bato` name | Hachiman-Tauben | 八幡鳩 (はちまんばと) | Hachiman doves |
 | `mukai-bato` name | Einander zugewandte Tauben | 向かい鳩 (むかいばと) | Facing doves |
-| `maru-ni-tsue-bato` name | Taube auf einem Stab im Ring | 丸に杖鳩 (まるにつえばと) | Dove on a staff in a ring |
+| `maru-ni-tsue-bato` name | Taube auf einem Stab im Kreis | 丸に杖鳩 (まるにつえばと) | Dove on a staff in a ring |
 | family `hiyodori` | Bülbül | 鵯 (ひよどり) | Bulbul |
 | family `hiyodori` description | Die Grundform dieser Familie ist „Zwei Bülbüls“. Motive: Vogel. | この系統の基本の紋は「二羽鵯」です。題材は鳥です。 | The base crest of this family is “Two bulbuls”. Motifs: Bird. |
 | `niwa-hiyodori` name | Zwei Bülbüls | 二羽鵯 (にわひよどり) | Two bulbuls |
@@ -824,10 +824,10 @@ New and changed rows since `v1.20.0`.
 | family `ryu` description | Die Grundform dieser Familie ist „Regendrache im Kreis“. Motive: Fabelwesen. | この系統の基本の紋は「雨竜の丸」です。題材は架空の生き物です。 | The base crest of this family is “Rain dragon in a circle”. Motifs: Mythical creature. |
 | `amaryo-no-maru` name | Regendrache im Kreis | 雨竜の丸 (あまりょうのまる) | Rain dragon in a circle |
 | `ryu-no-maru` name | Drache im Kreis | 竜の丸 (りょうのまる) | Dragon in a circle |
-| `ryu-no-maru-frame-13` name | Drache in Vorderansicht im Kreis | 竜の丸（正面） (りゅうのまる) | Front-facing dragon in a circle |
+| `ryu-no-maru-frame-13` name | Drache, frontal, im Kreis | 竜の丸（正面） (りゅうのまる) | Front-facing dragon in a circle |
 | `ryo-mitsu-ken-ni-ichi-no-ji` name | Drei Drachenschwerter und ein Balken | 竜三つ剣に一の字 (りょうみつけんにいちのじ) | Three dragon swords and a bar |
 | `ryo-mitsu-uroko` name | Drei Drachenschuppen | 竜三つ鱗 (りょうみつうろこ) | Three dragon scales |
-| `ryo-mitsu-uroko` description | Drei gleich geformte Schuppenspitzen. | 同じ形の鱗です。 | Three matching scale crowns. |
+| `ryo-mitsu-uroko` description | Drei gleich geformte Schuppen. | 同じ形の鱗です。 | Three matching scale crowns. |
 | `irechigai-amaryo` name | Verschlungene Regendrachen | 入れ違い雨竜 (いれちがいあまりょう) | Interlocked rain dragons |
 | family `inazuma` | Blitz | 稲妻 (いなずま) | Lightning |
 | family `inazuma` description | Die Grundform dieser Familie ist „Drei Blitzspiralen“. Motive: Himmel und Wetter. | この系統の基本の紋は「三つ稲妻」です。題材は空や天気です。 | The base crest of this family is “Three lightning spirals”. Motifs: Sky and weather. |
@@ -838,7 +838,7 @@ New and changed rows since `v1.20.0`.
 | `maru-ni-inazumabishi` name | Blitzraute im Kreis | 丸に稲妻菱 (まるにいなずまびし) | Lightning lozenge in a circle |
 | `rokkaku-inazuma` name | Sechseckiger Blitz | 六角稲妻 (ろっかくいなずま) | Hexagonal lightning |
 | `sumitate-inazuma` name | Blitzquadrat über Eck | 隅立て稲妻 (すみたていなずま) | Lightning square on its corner |
-| `maru-ni-sumitate-inazuma` name | Auf die Spitze gestelltes Blitzquadrat im Kreis | 丸に隅立て稲妻 (まるにすみたていなずま) | Lightning square on its corner in a circle |
+| `maru-ni-sumitate-inazuma` name | Blitzquadrat über Eck im Kreis | 丸に隅立て稲妻 (まるにすみたていなずま) | Lightning square on its corner in a circle |
 | `sumitate-jumonji-inazuma` name | Blitzkreuz im Quadrat über Eck | 隅立て十文字稲妻 (すみたてじゅうもんじいなずま) | Lightning cross in a square on point |
 | `yotsu-inazuma` name | Vier Blitzspiralen | 四つ稲妻 (よついなづま) | Four lightning spirals |
 | `hosowa-ni-yotsu-inazuma` name | Vier Blitzspiralen im dünnen Ring | 細輪に四つ稲妻 (ほそわによついなづま) | Four lightning spirals in a thin ring |
@@ -872,8 +872,8 @@ New and changed rows since `v1.20.0`.
 | `maru-ni-daki-nami` name | Sich umarmende Wellen im Kreis | 丸に抱き波 (まるにだきなみ) | Embracing waves in a circle |
 | `nami-domoe` name | Wellen-Tomoe | 波巴 (なみどもえ) | Wave tomoe |
 | family `fuji-yama` | Fuji | 富士 (ふじ) | Mount Fuji |
-| family `fuji-yama` description | Die Grundform dieser Familie ist „Fuji“. Motive: Berge und Gelände. | この系統の基本の紋は「富士の山」です。題材は山や地形です。 | The base crest of this family is “Mount Fuji”. Motifs: Mountain and land. |
-| `fuji-no-yama` name | Fuji | 富士の山 (ふじのやま) | Mount Fuji |
+| family `fuji-yama` description | Die Grundform dieser Familie ist „Berg Fuji“. Motive: Berge und Gelände. | この系統の基本の紋は「富士の山」です。題材は山や地形です。 | The base crest of this family is “Mount Fuji”. Motifs: Mountain and land. |
+| `fuji-no-yama` name | Berg Fuji | 富士の山 (ふじのやま) | Mount Fuji |
 | family `hoshi` | Stern | 星 (ほし) | Star |
 | family `hoshi` description | Die Grundform dieser Familie ist „Drei Sterne“. Motive: Sonne, Mond und Sterne. | この系統の基本の紋は「三つ星」です。題材は太陽や月や星です。 | The base crest of this family is “Three stars”. Motifs: Sun, moon and stars. |
 | `mitsu-boshi` name | Drei Sterne | 三つ星 (みつぼし) | Three stars |
@@ -915,7 +915,7 @@ New and changed rows since `v1.20.0`.
 | family `yukiwa` | Schneering | 雪輪 (ゆきわ) | Snow ring |
 | family `yukiwa` description | Die Grundform dieser Familie ist „Schneering“. Motive: Himmel und Wetter. | この系統の基本の紋は「雪輪」です。題材は空や天気です。 | The base crest of this family is “Snow ring”. Motifs: Sky and weather. |
 | `yukiwa` name | Schneering | 雪輪 (ゆきわ) | Snow ring |
-| `chuwa-kirikomi` name | Eingeschnittener mittelbreiter Ring | 中輪切り込み (ちゅうわきりこみ) | Cut-in medium ring |
+| `chuwa-kirikomi` name | Eingeschnittener mittlerer Ring | 中輪切り込み (ちゅうわきりこみ) | Cut-in medium ring |
 | `hanaguruma-yukiwa` name | Schneering mit Blütenrad | 花車雪輪 (はなぐるまゆきわ) | Flower wheel snow ring |
 | `haru-no-yuki` name | Frühlingsschnee | 春の雪 (はるのゆき) | Spring snow |
 | `harukaze-no-yukiwa` name | Schneering im Frühlingswind | 春風の雪輪 (はるかぜのゆきわ) | Spring wind snow ring |
@@ -929,7 +929,7 @@ New and changed rows since `v1.20.0`.
 | `tsurara-yukiwa` name | Eiszapfen-Schneering | つらら雪輪 (つららゆきわ) | Icicle snow ring |
 | `yamakaze-no-yukiwa` name | Schneering im Bergwind | 山風の雪輪 (やまかぜのゆきわ) | Mountain-wind snow ring |
 | `yamatani-no-yukiwa` name | Schneering mit Bergen und Tälern | 山谷の雪輪 (やまたにのゆきわ) | Mountain-and-valley snow ring |
-| `yamayuki-yukiwa` name | Bergschneering | 山雪雪輪 (やまゆきゆきわ) | Mountain snow ring |
+| `yamayuki-yukiwa` name | Bergschnee-Schneering | 山雪雪輪 (やまゆきゆきわ) | Mountain snow ring |
 | `fuki-no-yukiwa` name | Pestwurz-Schneering | 蕗の雪輪 (ふきのゆきわ) | Butterbur snow ring |
 | `kokumochi-yukiwa` name | Schneering auf schwarzer Scheibe | 石持ち雪輪 (こくもちゆきわ) | Snow ring on a black disc |
 | family `ikari` | Anker | 錨 (いかり) | Anchor |
@@ -993,11 +993,11 @@ New and changed rows since `v1.20.0`.
 | `igeta-ogi` name | Faltfächer im Brunnenrahmen | 井桁扇 (いげたおうぎ) | Folding fans in a well frame |
 | `akita-hana-ogi` name | Akita-Blütenfächer | 秋田花扇 (あきたはなおうぎ) | Akita flower fan |
 | `hinomaru-ogi` name | Fächer mit Sonnenscheibe | 日の丸扇 (ひのまるおうぎ) | Sun-disc fan |
-| `maru-ni-hinomaru-ogi` name | Sonnenscheibenfächer im Kreis | 丸に日の丸扇 (まるにひのまるおうぎ) | Sun-disc fan in a circle |
+| `maru-ni-hinomaru-ogi` name | Fächer mit Sonnenscheibe im Kreis | 丸に日の丸扇 (まるにひのまるおうぎ) | Sun-disc fan in a circle |
 | family `kai-paddle` | Ruder | 櫂 (かい) | Oar |
 | family `kai-paddle` description | Die Grundform dieser Familie ist „Gekreuzte Ruder im Fadenring“. Motive: Fahrzeug, Werkzeug. | この系統の基本の紋は「糸輪に違い櫂」です。題材は乗り物、道具です。 | The base crest of this family is “Crossed paddles in a thread ring”. Motifs: Vehicle, Tool. |
 | `itowa-ni-chigai-kai` name | Gekreuzte Ruder im Fadenring | 糸輪に違い櫂 (いとわにちがいかい) | Crossed paddles in a thread ring |
-| `maru-ni-chigai-kai` name | Gekreuzte Paddel im Kreis | 丸に違い櫂 (まるにちがいかい) | Crossed paddles in a circle |
+| `maru-ni-chigai-kai` name | Gekreuzte Ruder im Kreis | 丸に違い櫂 (まるにちがいかい) | Crossed paddles in a circle |
 | `sanbon-kai` name | Drei Ruder | 三本櫂 (さんぼんかい) | Three paddles |
 | family `kagi` | Schlüssel | 鍵 (かぎ) | Key |
 | family `kagi` description | Die Grundform dieser Familie ist „Schlüsselraute“. Motive: Werkzeug. | この系統の基本の紋は「鍵菱」です。題材は道具です。 | The base crest of this family is “Key lozenge”. Motifs: Tool. |
@@ -1066,7 +1066,7 @@ New and changed rows since `v1.20.0`.
 | `futatsu-kugishime-kannuki` name | Zwei verbundene Nagelzieher mit eingeschlagenem Querbalken | 二つ釘締め環抜き (ふたつくぎしめかんぬき) | Two linked nail pullers with a bar driven through |
 | `itowa-ni-kasane-kuginuki` name | Übereinanderliegende Nagelzieher im Fadenring | 糸輪に重ね釘抜 (いとわにかさねくぎぬき) | Layered nail pullers in a thin ring |
 | `kuginuki-kuzushi` name | Verflochtene rechteckige Nagelzieher | 釘抜崩し (くぎぬきくずし) | Interlaced rectangular nail pullers |
-| `maru-ni-kasane-kuginuki` name | Überlagerte Nagelzieher im Kreis | 丸に重ね釘抜 (まるにかさねくぎぬき) | Layered nail pullers in a circle |
+| `maru-ni-kasane-kuginuki` name | Übereinanderliegende Nagelzieher im Kreis | 丸に重ね釘抜 (まるにかさねくぎぬき) | Layered nail pullers in a circle |
 | family `kutsuwa` | Pferdetrense | 轡 (くつわ) | Horse bit |
 | family `kutsuwa` description | Die Grundform dieser Familie ist „Dicke Pferdetrense“. Motive: Fahrzeug, Werkzeug. | この系統の基本の紋は「太轡」です。題材は乗り物、道具です。 | The base crest of this family is “Thick horse bit”. Motifs: Vehicle, Tool. |
 | `futo-kutsuwa` name | Dicke Pferdetrense | 太轡 (ふとくつわ) | Thick horse bit |
@@ -1131,12 +1131,12 @@ New and changed rows since `v1.20.0`.
 | family `zukin` | Kapuze | 頭巾 (ずきん) | Hood |
 | family `zukin` description | Die Grundform dieser Familie ist „Drei Kriegshauben“. Motive: Kleidung. | この系統の基本の紋は「三つ陣頭巾」です。題材は衣服です。 | The base crest of this family is “Three campaign hoods”. Motifs: Clothing. |
 | `mitsu-jin-zukin` name | Drei Kriegshauben | 三つ陣頭巾 (みつじんずきん) | Three campaign hoods |
-| `itowa-ni-mutsu-zukin` name | Sechs Kapuzen im dünnen Ring | 糸輪に六つ頭巾 (いとわにむつずきん) | Six hoods in a thin ring |
+| `itowa-ni-mutsu-zukin` name | Sechs Kapuzen im Fadenring | 糸輪に六つ頭巾 (いとわにむつずきん) | Six hoods in a thin ring |
 | `chuwa-ni-hitotsu-zukin` name | Eine Kapuze im mittleren Ring | 中輪に一つ頭巾 (ちゅうわにひとつずきん) | One hood in a medium ring |
 | family `suhama` | Sandbank-Tablett | 州浜 (すはま) | Sandbar tray |
 | family `suhama` description | Die Grundform dieser Familie ist „Sandbank-Tablett“. Motive: Gefäß, Berge und Gelände. | この系統の基本の紋は「州浜」です。題材は入れ物、山や地形です。 | The base crest of this family is “Sandbar tray”. Motifs: Vessel, Mountain and land. |
 | `suhama` name | Sandbank-Tablett | 州浜 (すはま) | Sandbar tray |
-| `hana-suhama` name | Blütenförmiges Sandbanktablett | 花州浜 (はなすはま) | Flower sandbar tray |
+| `hana-suhama` name | Blüten-Sandbank-Tablett | 花州浜 (はなすはま) | Flower sandbar tray |
 | `hanagata-suhama` name | Blütenförmiges Sandbank-Tablett | 花形州浜 (はながたすはま) | Flower-shaped sandbar tray |
 | `oboro-suhama` name | Weiches Sandbank-Tablett | 朧洲浜 (おぼろすはま) | Soft sandbar tray |
 | `suhama-kirikuchi` name | Schnittfläche eines Sandbank-Tabletts | 州浜切り口 (すはまきりくち) | Cut face of a sandbar tray |
@@ -1171,11 +1171,11 @@ New and changed rows since `v1.20.0`.
 | family `tsuchi` | Holzhammer | 槌 (つち) | Mallet |
 | family `tsuchi` description | Die Grundform dieser Familie ist „Holzhammer im Fadenring“. Motive: Werkzeug. | この系統の基本の紋は「糸輪に槌」です。題材は道具です。 | The base crest of this family is “Mallet in a thread ring”. Motifs: Tool. |
 | `itowa-ni-tsuchi` name | Holzhammer im Fadenring | 糸輪に槌 (いとわにつち) | Mallet in a thread ring |
-| `tsuchi` name | Schlägel | 槌 (つち) | Mallet |
+| `tsuchi` name | Holzhammer | 槌 (つち) | Mallet |
 | `mitsu-yoko-tsuchi` name | Drei abgerundete Hammerköpfe | 三つ横槌 (みつよこづち) | Three rounded mallet heads |
 | `itsutsu-tsuchi` name | Fünf Holzhämmer | 五つ槌 (いつつづち) | Five mallets |
 | `tsuchi-guruma` name | Rad aus Holzhämmern | 槌車 (つちぐるま) | Wheel of mallets |
-| `itowa-ni-itsutsu-tsuchi` name | Fünf Schlägel im fadenfeinen Ring | 糸輪に五つ槌 (いとわにいつつづち) | Five mallets in a thread ring |
+| `itowa-ni-itsutsu-tsuchi` name | Fünf Holzhämmer im Fadenring | 糸輪に五つ槌 (いとわにいつつづち) | Five mallets in a thread ring |
 | family `tsuzumi` | Handtrommel | 鼓 (つづみ) | Hand drum |
 | family `tsuzumi` description | Die Grundform dieser Familie ist „Handtrommel mit Schnur“. Motive: Musikinstrument. | この系統の基本の紋は「紐付き鼓」です。題材は楽器です。 | The base crest of this family is “Hand drum with cord”. Motifs: Musical instrument. |
 | `himotsuki-tsuzumi` name | Handtrommel mit Schnur | 紐付き鼓 (ひもつきつづみ) | Hand drum with cord |
@@ -1187,8 +1187,8 @@ New and changed rows since `v1.20.0`.
 | family `noshi` description | Die Grundform dieser Familie ist „Drei gebündelte Noshi“. Motive: Gegenstand, Religiöses Motiv oder Glückszeichen. | この系統の基本の紋は「三つ束ね熨斗」です。題材は物、信仰や縁起です。 | The base crest of this family is “Three bundled noshi”. Motifs: Object, Religious or lucky motif. |
 | `mitsu-tabane-noshi` name | Drei gebündelte Noshi | 三つ束ね熨斗 (みつたばねのし) | Three bundled noshi |
 | `hitotsu-noshi` name | Ein Noshi | 一つ熨斗 (ひとつのし) | Single noshi |
-| `kazari-noshi` name | Ziernoshi | 飾り熨斗 (かざりのし) | Decorative noshi |
-| `musubi-noshi` name | Verknotetes Noshi | 結び熨斗 (むすびのし) | Knotted noshi |
+| `kazari-noshi` name | Zier-Noshi | 飾り熨斗 (かざりのし) | Decorative noshi |
+| `musubi-noshi` name | Geknotetes Noshi | 結び熨斗 (むすびのし) | Knotted noshi |
 | `noshi-cho` name | Schmetterling aus gefaltetem Papier | 熨斗蝶 (のしちょう) | Butterfly of folded paper |
 | `tabane-noshi` name | Gebündelte Noshi | 束ね熨斗 (たばねのし) | Bundled noshi |
 | `kasane-noshi` name | Überlagerte Noshi | 重ね熨斗 (かさねのし) | Layered noshi |
@@ -1203,7 +1203,7 @@ New and changed rows since `v1.20.0`.
 | `fukuro` name | Beutel | 袋 (ふくろ) | Bag |
 | `chuwa-ni-tachi-fukuro` name | Aufrechter Zugbeutel im mittleren Ring | 中輪に立ち袋 (ちゅうわにたちふくろ) | Upright drawstring bag in a circle |
 | `itowa-ni-kaku-fukuro` name | Eckiger Beutel im Fadenring | 糸輪に角袋 (いとわにかくふくろ) | Square bag in a thread ring |
-| `itowa-ni-maru-fukuro` name | Runder Beutel im fadenfeinen Ring | 糸輪に丸袋 (いとわにまるふくろ) | Round bag in a thread ring |
+| `itowa-ni-maru-fukuro` name | Runder Beutel im Fadenring | 糸輪に丸袋 (いとわにまるふくろ) | Round bag in a thread ring |
 | `mitsu-fukuro` name | Drei Beutel | 三つ袋 (みつふくろ) | Three bags |
 | `hosowa-ni-futatsu-fukuro` name | Zwei Beutel im dünnen Ring | 細輪に二つ袋 (ほそわにふたつふくろ) | Two bags in a thin ring |
 | `maru-ni-futatsu-fukuro` name | Zwei Beutel im Kreis | 丸に二つ袋 (まるにふたつふくろ) | Two bags in a circle |
@@ -1218,8 +1218,8 @@ New and changed rows since `v1.20.0`.
 | `hana-fundo` name | Blüten-Waagengewicht | 花分銅 (はなふんどう) | Flower scale weight |
 | `maru-ni-hana-fundo` name | Blüten-Waagengewicht im Kreis | 丸に花分銅 (まるにはなふんどう) | Flower scale weight in a circle |
 | `chukage-fundo` name | Waagengewicht in mittlerer Umrissform | 中陰分銅 (ちゅうかげふんどう) | Outlined scale weight |
-| `kasane-mitsu-fundo` name | Drei überlagerte Waagegewichte | 重ね三つ分銅 (かさねみつふんどう) | Three overlapping scale weights |
-| `maru-ni-fundo` name | Waagegewicht im Kreis | 丸に分銅 (まるにふんどう) | Scale weight in a circle |
+| `kasane-mitsu-fundo` name | Drei überlagerte Waagengewichte | 重ね三つ分銅 (かさねみつふんどう) | Three overlapping scale weights |
+| `maru-ni-fundo` name | Waagengewicht im Kreis | 丸に分銅 (まるにふんどう) | Scale weight in a circle |
 | `kokumochi-mitsu-fundo` name | Drei Waagengewichte auf schwarzer Scheibe | 石持ち三つ分銅 (こくもちみつふんどう) | Three scale weights on a black disc |
 | family `hei` | Ritueller Papierstreifen | 幣 (へい) | Ritual paper streamer |
 | family `hei` description | Die Grundform dieser Familie ist „Ein Gohei-Ritualstab“. Motive: Gegenstand, Religiöses Motiv oder Glückszeichen. | この系統の基本の紋は「一本幣」です。題材は物、信仰や縁起です。 | The base crest of this family is “Single gohei wand”. Motifs: Object, Religious or lucky motif. |
@@ -1325,7 +1325,7 @@ New and changed rows since `v1.20.0`.
 | `mitsu-rinpo` name | Dharma-Rad mit sechs Knäufen | 三つ輪宝 (みつりんぽう) | Dharma wheel with six knobs |
 | `mutsu-rinpo-kuzushi` name | Sechsspeichiges, abgewandeltes Dharma-Rad | 六つ輪宝崩し (むつりんぽうくずし) | Six-spoked altered Dharma wheel |
 | `rinpo-bishi` name | Dharma-Rad-Raute | 輪宝菱 (りんぽうびし) | Dharma wheel lozenge |
-| `maru-ni-mitsu-rinpo` name | Dharmarad mit sechs Knäufen im Kreis | 丸に三つ輪宝 (まるにみつりんぽう) | Dharma wheel with six knobs in a circle |
+| `maru-ni-mitsu-rinpo` name | Dharma-Rad mit sechs Knäufen im Kreis | 丸に三つ輪宝 (まるにみつりんぽう) | Dharma wheel with six knobs in a circle |
 | `maru-ni-mitsu-rinpo-kuzushi` name | Drei abgewandelte Radblätter im Kreis | 丸に三つ輪宝崩し (まるにみつりんぽうくずし) | Three altered wheel blades in a circle |
 | family `iori` | Einsiedelei | 庵 (いおり) | Hermitage |
 | family `iori` description | Die Grundform dieser Familie ist „Einsiedelei“. Motive: Bauwerk. | この系統の基本の紋は「庵」です。題材は建物です。 | The base crest of this family is “Hermitage”. Motifs: Building. |
@@ -1351,7 +1351,7 @@ New and changed rows since `v1.20.0`.
 | `sumitate-hoso-izutsu` name | Schlanke Brunneneinfassung über Eck | 隅立て細井筒 (すみたてほそいづつ) | Thin well curb on point |
 | `sumitate-izutsu` name | Brunneneinfassung über Eck | 隅立て井筒 (すみたていづつ) | Well curb on point |
 | `maru-ni-izutsu` name | Brunneneinfassung im Kreis | 丸に井筒 (まるにいづつ) | Well curb in a circle |
-| `maru-ni-sumitate-izutsu` name | Auf die Spitze gestellter Brunnenrahmen im Kreis | 丸に隅立て井筒 (まるにすみたていづつ) | Well curb on point in a circle |
+| `maru-ni-sumitate-izutsu` name | Brunneneinfassung über Eck im Kreis | 丸に隅立て井筒 (まるにすみたていづつ) | Well curb on point in a circle |
 | `fusen-izutsu` name | Brunneneinfassung mit Schwebelinien | 浮線井筒 (ふせんいづつ) | Floating-line well curb |
 | `kara-izutsu` name | Chinesische Brunneneinfassung | 唐井筒 (からいづつ) | Chinese-style well curb |
 | `wachigai-i` name | Verbundene Brunnenbänder | 輪違い井 (わちがいい) | Linked well bands |
@@ -1376,7 +1376,7 @@ New and changed rows since `v1.20.0`.
 | family `uroko` description | Die Grundform dieser Familie ist „Drei Schuppen“. Motive: Muster, Geometrische Form. | この系統の基本の紋は「三つ鱗」です。題材は模様、図形です。 | The base crest of this family is “Three scales”. Motifs: Pattern, Geometric shape. |
 | `mitsu-uroko` name | Drei Schuppen | 三つ鱗 (みつうろこ) | Three scales |
 | `maru-ni-mitsu-uroko` name | Drei Schuppen im Kreis | 丸に三つ鱗 (まるにみつうろこ) | Three scales in a circle |
-| `maru-ni-hitotsu-uroko` name | Eine Schuppe im Ring | 丸に一つ鱗 (まるにひとつうろこ) | One scale in a ring |
+| `maru-ni-hitotsu-uroko` name | Eine Schuppe im Kreis | 丸に一つ鱗 (まるにひとつうろこ) | One scale in a ring |
 | `chuwa-ni-futatsu-uroko` name | Zwei einander zugewandte Schuppen im mittleren Ring | 中輪に二つ鱗 (ちゅうわにふたつうろこ) | Two facing scales in a medium circle |
 | `hosowa-ni-itsutsu-uroko` name | Fünf kreisende Schuppen im dünnen Ring | 細輪に五つ鱗 (ほそわにいつつうろこ) | Five pinwheel scales in a thin circle |
 | `seimei-uroko` name | Seimei-Schuppen mit sechs Spitzen | 清明鱗 (せいめいうろこ) | Seimei six-point scales |
@@ -1408,7 +1408,7 @@ New and changed rows since `v1.20.0`.
 | family `kan` | Bandring | 環 (かん) | Curled band |
 | family `kan` description | Die Grundform dieser Familie ist „Drei Bandringe“. Motive: Muster, Geometrische Form. | この系統の基本の紋は「三つ環」です。題材は模様、図形です。 | The base crest of this family is “Three curled bands”. Motifs: Pattern, Geometric shape. |
 | `mitsu-kan` name | Drei Bandringe | 三つ環 (みつかん) | Three curled bands |
-| `mitsu-kara-kan` name | Drei Kara-Bänder | 三つ唐環 (みつからかん) | Three Kara bands |
+| `mitsu-kara-kan` name | Drei chinesische Bandringe | 三つ唐環 (みつからかん) | Three Kara bands |
 | `kan-bishi` name | Raute aus Bandringen | 環菱 (かんびし) | Lozenge of curled bands |
 | `itsutsu-kan` name | Fünf Bandringe | 五つ環 (いつつかん) | Five curled bands |
 | `mutsu-kan` name | Sechs Bandringe | 六つ環 (むつかん) | Six curled bands |
@@ -1417,15 +1417,15 @@ New and changed rows since `v1.20.0`.
 | family `kikko` | Schildkrötenpanzer | 亀甲 (きっこう) | Tortoise shell |
 | family `kikko` description | Die Grundform dieser Familie ist „Schildkrötenpanzer“. Motive: Muster, Geometrische Form. | この系統の基本の紋は「亀甲」です。題材は模様、図形です。 | The base crest of this family is “Tortoise shell”. Motifs: Pattern, Geometric shape. |
 | `kikko` name | Schildkrötenpanzer | 亀甲 (きっこう) | Tortoise shell |
-| `chuwa-ni-wari-kikko` name | Geteilter Schildkrötenpanzer im mittelbreiten Ring | 中輪に割り亀甲 (ちゅうわにわりきっこう) | Split tortoise shell in a medium ring |
+| `chuwa-ni-wari-kikko` name | Geteilter Schildkrötenpanzer im mittleren Ring | 中輪に割り亀甲 (ちゅうわにわりきっこう) | Split tortoise shell in a medium ring |
 | `kikko-hanabishi` name | Blütenraute im Schildkrötenpanzer | 亀甲花菱 (きっこうはなびし) | Flower lozenge in a roundel and tortoise shell |
 | `sorikata-kikko-kuzushi` name | Offener, geschwungener Schildkrötenpanzer | 反り形亀甲崩し (そりかたきっこうくずし) | Open curved tortoise shell |
 | `uneri-kikko` name | Gewundener Schildkrötenpanzer | うねり亀甲 (うねりきっこう) | Winding tortoise shell |
 | `bishamon-kikko` name | Bishamon-Schildkrötenpanzer | 毘沙門亀甲 (びしゃもんきっこう) | Bishamon tortoise shell |
 | `mitsu-kikko-kuzushi` name | Drei offene Schildkrötenpanzer | 三つ亀甲崩し (みつきっこうくずし) | Three open tortoise shells |
-| `mitsumori-kikko` name | Drei Sechsecke | 三つ盛り亀甲 (みつもりきっこう) | Three hexagons |
+| `mitsumori-kikko` name | Drei gehäufte Schildkrötenpanzer | 三つ盛り亀甲 (みつもりきっこう) | Three hexagons |
 | `mitsuyori-kikko-mochi` name | Drei zusammengestellte Schildkrötenpanzer mit runden Öffnungen | 三つ寄り亀甲持ち (みつよりきっこうもち) | Three gathered tortoise shells with round openings |
-| `ore-no-mitsu-kumi-kikko` name | Drei gebogene, verschlungene Schildkrötenpanzer | 折れの三つ組亀甲 (おれのみつくみきっこう) | Bent three interlocked tortoise shells |
+| `ore-no-mitsu-kumi-kikko` name | Drei geknickte, ineinandergreifende Schildkrötenpanzer | 折れの三つ組亀甲 (おれのみつくみきっこう) | Bent three interlocked tortoise shells |
 | `hako-kikko` name | Kastenförmiger Schildkrötenpanzer | 箱亀甲 (はこきっこう) | Box tortoise shell |
 | `itowa-ni-kikko-kuzushi` name | Stilisierter Schildkrötenpanzer im Fadenring | 糸輪に亀甲崩し (いとわにきっこうくずし) | Stylised tortoise shell in a thread ring |
 | `mitsuwari-kumiawase-kikko` name | Dreifach geteilte, verbundene Schildkrötenpanzer | 三つ割り組合せ亀甲 (みつわりくみあわせきっこう) | Three-way split joined tortoise shells |
@@ -1446,9 +1446,9 @@ New and changed rows since `v1.20.0`.
 | family `juji` | Kreuz | 十字 (じゅうじ) | Cross |
 | family `juji` description | Die Grundform dieser Familie ist „Einfaches Kreuz“. Motive: Geometrische Form. | この系統の基本の紋は「十文字」です。題材は図形です。 | The base crest of this family is “Plain cross”. Motifs: Geometric shape. |
 | `jumonji` name | Einfaches Kreuz | 十文字 (じゅうもんじ) | Plain cross |
-| `kurusu` name | Florales Kreuz im Ring | クルス (くるす) | Floral cross in a ring |
+| `kurusu` name | Blütenkreuz im Ring | クルス (くるす) | Floral cross in a ring |
 | `maruji-no-jumonji` name | Kreuz mit gerundeten Schriftzügen | 丸字の十文字 (まるじのじゅうもんじ) | Round-character cross |
-| `mitsu-kurusu` name | Dreiarmiges florales Kreuz im Ring | 三つクルス (みつくるす) | Three-armed floral cross in a ring |
+| `mitsu-kurusu` name | Dreiarmiges Blütenkreuz im Ring | 三つクルス (みつくるす) | Three-armed floral cross in a ring |
 | `mitsuwari-kurusu` name | Drei geteilte Blütenkreuze | 三つ割りクルス (みつわりくるす) | Three divided floral crosses |
 | `maru-ni-juji` name | Kreuz im Kreis | 丸に十字 (まるにじゅうじ) | Cross in a circle |
 | `maru-ni-jumonji` name | Einfaches Kreuz im Kreis | 丸に十文字 (まるにじゅうもんじ) | Plain cross in a circle |
@@ -1470,7 +1470,7 @@ New and changed rows since `v1.20.0`.
 | `suji-iri-mitsu-domoe` name | Drei gerippte Tomoe | 筋入り三つ巴 (すじいりみつどもえ) | Three ribbed tomoe |
 | `migi-mitsu-tomoe` name | Rechtes Drei-Tomoe | 右三つ巴 (みぎみつどもえ) | Right three-comma tomoe |
 | `maru-ni-hidari-futatsu-tomoe` name | Linkes Zwei-Tomoe im Kreis | 丸に左二つ巴 (まるにひだりふたつどもえ) | Left two-comma tomoe in a circle |
-| `maru-ni-migi-futatsu-tomoe` name | Zwei rechtsdrehende Tomoe im Kreis | 丸に右二つ巴 (まるにみぎふたつどもえ) | Right two-comma tomoe in a circle |
+| `maru-ni-migi-futatsu-tomoe` name | Rechtes Zwei-Tomoe im Kreis | 丸に右二つ巴 (まるにみぎふたつどもえ) | Right two-comma tomoe in a circle |
 | `wachigai-tomoe` name | Zwei verflochtene Tomoe-Ringe | 輪違い巴 (わちがいともえ) | Two interlaced tomoe rings |
 | `kanawa-tomoe` name | Drei ineinandergreifende Metallring-Tomoe | 金輪巴 (かなわともえ) | Three interlaced metal-ring tomoe |
 | `mitsuyori-hitotsu-tomoe` name | Drei zusammengestellte Einzel-Tomoe | 三つ寄り一つ巴 (みつよりひとつどもえ) | Three gathered single-comma tomoe |
@@ -1482,7 +1482,7 @@ New and changed rows since `v1.20.0`.
 | family `hanabishi` description | Die Grundform dieser Familie ist „Blütenraute“. Motive: Blüte, Geometrische Form. | この系統の基本の紋は「花菱」です。題材は花、図形です。 | The base crest of this family is “Flower lozenge”. Motifs: Flower, Geometric shape. |
 | `hanabishi` name | Blütenraute | 花菱 (はなびし) | Flower lozenge |
 | `hanabishi-kuzushi` name | Frei gezeichnete Blütenraute | 花菱崩し (はなびしくずし) | Freely drawn flower lozenge |
-| `maru-ni-kikko-ni-hanabishi` name | Blütenraute im Sechseck mit Kreis | 丸に亀甲に花菱 (まるにきっこうにはなびし) | Flower lozenge in a hexagon in a circle |
+| `maru-ni-kikko-ni-hanabishi` name | Blütenraute im Sechseck im Kreis | 丸に亀甲に花菱 (まるにきっこうにはなびし) | Flower lozenge in a hexagon in a circle |
 | `musubi-hanabishi` name | Geknotete Blütenraute | 結び花菱 (むすびはなびし) | Knotted flower lozenge |
 | `shiho-hanabishi` name | Vierseitige Blütenraute | 四方花菱 (しほうはなびし) | Four-way flower lozenge |
 | `shiho-tsuru-hanabishi` name | Vierseitige Blütenraute mit Ranken | 四方蔓花菱 (しほうつるはなびし) | Four-way vine flower lozenge |
@@ -1499,10 +1499,10 @@ New and changed rows since `v1.20.0`.
 | `itowa-ni-hanabishi` name | Blütenraute im Fadenring | 糸輪に花菱 (いとわにはなびし) | Flower lozenge in a thread ring |
 | `maru-ni-hanabishi` name | Blütenraute im Kreis | 丸に花菱 (まるにはなびし) | Flower lozenge in a circle |
 | `kikko-ni-hanabishi` name | Blütenraute im Sechseck | 亀甲に花菱 (きっこうにはなびし) | Flower lozenge in a hexagon |
-| `maru-ni-shiho-hanabishi` name | Allseitige Blütenraute im Kreis | 丸に四方花菱 (まるにしほうはなびし) | Four-way flower lozenge in a circle |
+| `maru-ni-shiho-hanabishi` name | Vierseitige Blütenraute im Kreis | 丸に四方花菱 (まるにしほうはなびし) | Four-way flower lozenge in a circle |
 | `maru-ni-oni-hanabishi` name | Grobe Blütenraute im Kreis | 丸に鬼花菱 (まるにおにはなびし) | Rough flower lozenge in a circle |
 | `wari-hanabishi` name | Geteilte Blütenraute | 割り花菱 (わりはなびし) | Split flower lozenge |
-| `itowa-ni-mitsumori-kikko-ni-hanabishi` name | Blütenraute in drei Sechsecken im fadenfeinen Ring | 糸輪に三つ盛り亀甲に花菱 (いとわにみつもりきっこうにはなびし) | Flower lozenge in three hexagons in a thread ring |
+| `itowa-ni-mitsumori-kikko-ni-hanabishi` name | Blütenraute in drei Sechsecken im Fadenring | 糸輪に三つ盛り亀甲に花菱 (いとわにみつもりきっこうにはなびし) | Flower lozenge in three hexagons in a thread ring |
 | `maru-ni-mitsumori-kikko-ni-hanabishi` name | Blütenraute in drei Sechsecken im Kreis | 丸に三つ盛り亀甲に花菱 (まるにみつもりきっこうにはなびし) | Flower lozenge in three hexagons in a circle |
 | `mitsumori-kikko-ni-hanabishi` name | Blütenraute in drei Sechsecken | 三つ盛り亀甲に花菱 (みつもりきっこうにはなびし) | Flower lozenge in three hexagons |
 | `yotsu-hanabishi` name | Vier Blütenrauten | 四つ花菱 (よつはなびし) | Four flower lozenges |
@@ -1515,7 +1515,7 @@ New and changed rows since `v1.20.0`.
 | `maru-ni-hitotsu-hikiryo` name | Ein Balken im Kreis | 丸に一つ引両 (まるにひとつひきりょう) | One bar in a circle |
 | `mitsu-hikiryo` name | Drei Balken | 三つ引両 (みつひきりょう) | Three bars |
 | `ni-hikiryo` name | Zwei Balken im Kreis | 丸に二つ引両 (まるにふたつひきりょう) | Two bars in a circle |
-| `nanatsuwari-futatsu-hikiryo` name | Zwei Balken im siebenteiligen Ring | 七つ割り二つ引両 (ななつわりふたつひきりょう) | Two bars in a ring, divided in seven |
+| `nanatsuwari-futatsu-hikiryo` name | Zwei Balken im Ring, in Siebenteilung | 七つ割り二つ引両 (ななつわりふたつひきりょう) | Two bars in a ring, divided in seven |
 | `maru-ni-hanare-mitsu-hikiryo` name | Drei getrennte Balken im Kreis | 丸に離れ三つ引両 (まるにはなれみつひきりょう) | Three separate bars in a circle |
 | `maru-ni-mitsu-hikiryo` name | Drei Balken im Kreis | 丸に三つ引両 (まるにみつひきりょう) | Three bars in a circle |
 | `maru-ni-tate-futatsu-hikiryo` name | Zwei senkrechte Balken im Kreis | 丸に竪二つ引両 (まるにたてふたつひきりょう) | Two upright bars in a circle |
@@ -1542,7 +1542,7 @@ New and changed rows since `v1.20.0`.
 | `mitsumori-sangai-bishi` name | Drei zusammengestellte dreistufige Rauten | 三つ盛り三階菱 (みつもりさんがいびし) | Three gathered three-tier lozenges |
 | `sangai-bishi` name | Dreistöckige Raute | 三階菱 (さんがいびし) | Three-storey lozenge |
 | `kasane-sangai-bishi` name | Gestapelte dreistöckige Raute | 重ね三階菱 (かさねさんがいびし) | Stacked three-storey lozenge |
-| `maru-ni-kasane-sangai-bishi` name | Gestapelte dreistufige Rauten im Kreis | 丸に重ね三階菱 (まるにかさねさんがいびし) | Stacked three-storey lozenge in a circle |
+| `maru-ni-kasane-sangai-bishi` name | Gestapelte dreistöckige Raute im Kreis | 丸に重ね三階菱 (まるにかさねさんがいびし) | Stacked three-storey lozenge in a circle |
 | `takeda-bishi` name | Takeda-Rauten | 武田菱 (たけだびし) | Takeda lozenges |
 | `wari-bishi` name | Geteilte Raute | 割菱 (わりびし) | Split lozenge |
 | `maru-ni-wari-bishi` name | Geteilte Raute im Kreis | 丸に割菱 (まるにわりびし) | Split lozenge in a circle |
@@ -1564,7 +1564,7 @@ New and changed rows since `v1.20.0`.
 | `maru-ni-sumitate-manji` name | Manji über Eck im Kreis | 丸に隅立て万字 (まるにすみたてまんじ) | Corner-up manji in a circle |
 | `migi-manji` name | Rechtes Manji | 右万字 (みぎまんじ) | Right manji |
 | `maru-ni-hidari-manji` name | Linkes Manji im Kreis | 丸に左万字 (まるにひだりまんじ) | Left manji in a circle |
-| `maru-ni-migi-manji` name | Rechtsgewandtes Manji im Kreis | 丸に右万字 (まるにみぎまんじ) | Right manji in a circle |
+| `maru-ni-migi-manji` name | Rechtes Manji im Kreis | 丸に右万字 (まるにみぎまんじ) | Right manji in a circle |
 | `mitsu-kumiawase-manji-kuzushi` name | Drei verbundene, aufgelöste Manji | 三つ組合せ卍崩し (みつくみあわせまんじくずし) | Three joined loose manji |
 | `yotsu-kumiai-manji` name | Vier verbundene Manji | 四つ組み合い万字 (よつくみあいまんじ) | Four joined manji |
 | family `meyui` | Knotenauge | 目結 (めゆい) | Knot-eye |
@@ -1586,11 +1586,11 @@ New and changed rows since `v1.20.0`.
 | `tsunagi-kokonotsume` name | Neun verbundene Knotenaugen | 繋ぎ九つ目 (つなぎここのつめ) | Linked nine eyes |
 | `juroku-me` name | Sechzehn Knotenaugen | 十六目 (じゅうろくめ) | Sixteen eyes |
 | `maru-ni-sumitate-yotsume` name | Vier Knotenaugen über Eck im Kreis | 丸に隅立て四つ目 (まるにすみたてよつめ) | Four eyes on their corners in a circle |
-| `maru-ni-mitsume` name | Drei Augen im Kreis | 丸に三つ目 (まるにみつめ) | Three eyes in a circle |
+| `maru-ni-mitsume` name | Drei Knotenaugen im Kreis | 丸に三つ目 (まるにみつめ) | Three eyes in a circle |
 | `hosowa-ni-musubi-yotsume` name | Vier geknüpfte Knotenaugen im dünnen Ring | 細輪に結び四つ目 (ほそわにむすびよつめ) | Knotted four eyes in a thin ring |
 | `maru-ni-yotsume` name | Vier Knotenaugen im Kreis | 丸に四つ目 (まるによつめ) | Four eyes in a circle |
 | `hira-yotsume` name | Vier flache Knotenaugen | 平四つ目 (ひらよつめ) | Flat four eyes |
-| `maru-ni-hira-yotsume` name | Vier gerade stehende Augen im Kreis | 丸に平四つ目 (まるにひらよつめ) | Flat four eyes in a circle |
+| `maru-ni-hira-yotsume` name | Vier flache Knotenaugen im Kreis | 丸に平四つ目 (まるにひらよつめ) | Flat four eyes in a circle |
 | `chuwa-ni-mitsu-yotsume-bishi` name | Drei Vier-Augen-Rauten im mittleren Ring | 中輪に三つ四つ目菱 (ちゅうわにみつよつめびし) | Three four-eye lozenges in a medium ring |
 | family `wa` | Ring | 輪 (わ) | Ring |
 | family `wa` description | Die Grundform dieser Familie ist „Fadenring“. Motive: Geometrische Form. | この系統の基本の紋は「糸輪」です。題材は図形です。 | The base crest of this family is “Thread ring”. Motifs: Geometric shape. |
@@ -1649,25 +1649,25 @@ New and changed rows since `v1.20.0`.
 | `yama-no-ji-bishi` name | Raute mit dem Zeichen „Berg“ | 山の字菱 (やまのじびし) | Mountain character lozenge |
 | `atamaawase-korin-mitsu-yama-no-ji` name | Drei Kōrin-Bergzeichen, Köpfe zusammen | 頭合わせ光琳三つ山の字 (あたまあわせこうりんみつやまのじ) | Three Kōrin mountain characters, heads together |
 | part `bellflower-side` | Ballonblume von der Seite | 横見桔梗 | Bellflower seen from the side |
-| part `bamboo` | Bamboo | 竹 | Bamboo |
-| part `palm` | Palm | 棕櫚 | Palm |
-| part `bulbul` | Bulbul | 鵯 | Bulbul |
+| part `bamboo` | Bambus | 竹 | Bamboo |
+| part `palm` | Palme | 棕櫚 | Palm |
+| part `bulbul` | Bülbül | 鵯 | Bulbul |
 | part `ginger-whirl` | Myoga-Tomoe | 茗荷巴 | Myoga whirl |
-| part `basho-leaf` | Banana leaf | 芭蕉 | Banana leaf |
-| part `daikon` | Daikon radish | 大根 | Daikon radish |
-| part `eggplant` | Eggplant | 茄子 | Eggplant |
-| part `woven-ribbon` | Woven-ribbon pattern | 浮線綾 | Woven-ribbon pattern |
-| part `spiny-lobster` | Spiny lobster | 伊勢海老 | Spiny lobster |
-| part `swallow` | Swallow | 燕 | Swallow |
-| part `dragon` | Dragon | 竜 | Dragon |
-| part `dove` | Dove | 鳩 | Dove |
-| part `phoenix` | Phoenix | 鳳凰 | Phoenix |
-| part `hawk` | Hawk | 鷹 | Hawk |
-| part `perch` | Perch | 止まり木 | Perch |
-| part `eboshi-cap` | Court cap | 烏帽子 | Court cap |
-| part `kabuto-helmet` | Helmet | 兜 | Helmet |
-| part `war-fan` | War fan | 軍配 | War fan |
+| part `basho-leaf` | Bananenblatt | 芭蕉 | Banana leaf |
+| part `daikon` | Daikon-Rettich | 大根 | Daikon radish |
+| part `eggplant` | Aubergine | 茄子 | Eggplant |
+| part `woven-ribbon` | Muster aus gewebten Bändern | 浮線綾 | Woven-ribbon pattern |
+| part `spiny-lobster` | Japanische Languste | 伊勢海老 | Spiny lobster |
+| part `swallow` | Schwalbe | 燕 | Swallow |
+| part `dragon` | Drache | 竜 | Dragon |
+| part `dove` | Taube | 鳩 | Dove |
+| part `phoenix` | Phönix | 鳳凰 | Phoenix |
+| part `hawk` | Habicht | 鷹 | Hawk |
+| part `perch` | Sitzstange | 止まり木 | Perch |
+| part `eboshi-cap` | Hofkappe (Eboshi) | 烏帽子 | Court cap |
+| part `kabuto-helmet` | Helm | 兜 | Helmet |
+| part `war-fan` | Kriegsfächer | 軍配 | War fan |
 | part `hei` | Gohei-Stab | 幣 | Ritual paper streamer |
-| part `spear` | Spear | 槍 | Spear |
-| part `mount-fuji` | Mount Fuji | 富士 | Mount Fuji |
-| part `i-no-ji` | Hiragana i | いの字 | Hiragana i |
+| part `spear` | Speer | 槍 | Spear |
+| part `mount-fuji` | Berg Fuji | 富士 | Mount Fuji |
+| part `i-no-ji` | Hiragana „i“ | いの字 | Hiragana i |

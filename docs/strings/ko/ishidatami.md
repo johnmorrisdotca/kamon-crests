@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | ko | 日本語 | English |
 | --- | --- | --- | --- |
 | family `ishidatami` | 포석 (이시다타미) | 石畳 (いしだたみ) | Paving stones |
-| family `ishidatami` description | 이 계열의 기본 무늬는 ‘포석 수레바퀴’입니다. 소재는 무늬, 기하학 도형입니다. | この系統の基本の紋は「石畳車」です。題材は模様、図形です。 | The base crest of this family is “Stone-pavement wheel”. Motifs: Pattern, Geometric shape. |
+| family `ishidatami` description | 이 계통의 기본 무늬는 ‘포석 수레바퀴’입니다. 소재는 무늬, 기하학 도형입니다. | この系統の基本の紋は「石畳車」です。題材は模様、図形です。 | The base crest of this family is “Stone-pavement wheel”. Motifs: Pattern, Geometric shape. |
 | `ishidatami-guruma` name | 포석 수레바퀴 | 石畳車 (いしだたみぐるま) | Stone-pavement wheel |
 | `mitsuwari-ishidatami` name | 삼등분한 포석 | 三つ割り石畳 (みつわりいしだたみ) | Three-part paving stones |
 | `maru-ni-mitsu-ishi` name | 원 안의 돌 셋 | 丸に三つ石 (まるにみついし) | Three stones in a circle |

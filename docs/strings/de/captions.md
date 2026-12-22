@@ -49,9 +49,9 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `sword-leaf` | Pfeilkraut | 沢瀉 | Water plantain |
 | part `oak` | Eiche | 柏 | Oak |
 | part `bamboo-grass` | Bambusgras | 笹 | Bamboo grass |
-| part `bamboo` | Bamboo | 竹 | Bamboo |
-| part `palm` | Palm | 棕櫚 | Palm |
-| part `bulbul` | Bulbul | 鵯 | Bulbul |
+| part `bamboo` | Bambus | 竹 | Bamboo |
+| part `palm` | Palme | 棕櫚 | Palm |
+| part `bulbul` | Bülbül | 鵯 | Bulbul |
 | part `dianthus` | Nelke | 撫子 | Pink (dianthus) |
 | part `china-pink` | Chinesische Nelke | 石竹 | China pink |
 | part `tea-fruit` | Teefrucht | 茶の実 | Tea fruit |
@@ -84,19 +84,19 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `chili-pepper` | Chilischote | 唐辛子 | Chili pepper |
 | part `mistletoe` | Mistel | 寄生木 | Mistletoe |
 | part `kerria` | Kerrie | 山吹 | Kerria |
-| part `basho-leaf` | Banana leaf | 芭蕉 | Banana leaf |
-| part `daikon` | Daikon radish | 大根 | Daikon radish |
-| part `eggplant` | Eggplant | 茄子 | Eggplant |
-| part `woven-ribbon` | Woven-ribbon pattern | 浮線綾 | Woven-ribbon pattern |
-| part `spiny-lobster` | Spiny lobster | 伊勢海老 | Spiny lobster |
-| part `swallow` | Swallow | 燕 | Swallow |
+| part `basho-leaf` | Bananenblatt | 芭蕉 | Banana leaf |
+| part `daikon` | Daikon-Rettich | 大根 | Daikon radish |
+| part `eggplant` | Aubergine | 茄子 | Eggplant |
+| part `woven-ribbon` | Muster aus gewebten Bändern | 浮線綾 | Woven-ribbon pattern |
+| part `spiny-lobster` | Japanische Languste | 伊勢海老 | Spiny lobster |
+| part `swallow` | Schwalbe | 燕 | Swallow |
 | part `rock-iris` | Japanische Schwertlilie | 杜若 | Rock iris |
 | part `orchid` | Orchidee | 蘭 | Orchid |
 | part `paper-mulberry` | Papiermaulbeerblatt | 梶の葉 | Paper-mulberry leaf |
 | part `tortoise-shell` | Schildkrötenpanzer | 亀甲 | Tortoise shell |
 | part `shell` | Muschel | 貝 | Shell |
 | part `butterfly` | Schwalbenschwanz | 蝶 | Swallowtail butterfly |
-| part `dragon` | Dragon | 竜 | Dragon |
+| part `dragon` | Drache | 竜 | Dragon |
 | part `dragonfly` | Libelle | 蜻蛉 | Dragonfly |
 | part `rabbit` | Hase | 兎 | Rabbit |
 | part `goose` | Wildgans | 雁金 | Wild goose |
@@ -104,24 +104,24 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `turtle` | Schildkröte | 亀 | Turtle |
 | part `sparrow` | Spatz | 雀 | Sparrow |
 | part `plover` | Regenpfeifer | 千鳥 | Plover |
-| part `dove` | Dove | 鳩 | Dove |
+| part `dove` | Taube | 鳩 | Dove |
 | part `crane` | Kranich | 鶴 | Crane |
-| part `phoenix` | Phoenix | 鳳凰 | Phoenix |
-| part `hawk` | Hawk | 鷹 | Hawk |
-| part `perch` | Perch | 止まり木 | Perch |
+| part `phoenix` | Phönix | 鳳凰 | Phoenix |
+| part `hawk` | Habicht | 鷹 | Hawk |
+| part `perch` | Sitzstange | 止まり木 | Perch |
 | part `tomoe` | Tomoe | 巴 | Tomoe |
 | part `hawk-feather` | Habichtfeder | 鷹の羽 | Hawk feather |
 | part `sword` | Schwert | 剣 | Sword |
 | part `arrow` | Pfeil | 矢 | Arrow |
 | part `arrow-nock` | Pfeilnocke | 矢筈 | Arrow nock |
 | part `hood` | Kapuze | 頭巾 | Hood |
-| part `eboshi-cap` | Court cap | 烏帽子 | Court cap |
-| part `kabuto-helmet` | Helmet | 兜 | Helmet |
+| part `eboshi-cap` | Hofkappe (Eboshi) | 烏帽子 | Court cap |
+| part `kabuto-helmet` | Helm | 兜 | Helmet |
 | part `fire-bell` | Feuerglocke | 半鐘 | Fire bell |
 | part `conical-hat` | Kegelhut | 笠 | Conical hat |
 | part `umbrella` | Schirm | 傘 | Umbrella |
 | part `round-fan` | Runder Fächer | 団扇 | Round fan |
-| part `war-fan` | War fan | 軍配 | War fan |
+| part `war-fan` | Kriegsfächer | 軍配 | War fan |
 | part `kara-uchiwa` | Chinesischer runder Fächer | 唐団扇 | Chinese round fan |
 | part `fan` | Faltfächer | 扇 | Folding fan |
 | part `wheel` | Wagenrad | 車 | Cart wheel |
@@ -171,11 +171,11 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `dharma-wheel` | Dharmarad | 輪宝 | Dharma wheel |
 | part `nail-puller` | Nagelzieher | 釘抜 | Nail-puller |
 | part `knot` | Knoten | 結び | Knot |
-| part `spear` | Spear | 槍 | Spear |
+| part `spear` | Speer | 槍 | Spear |
 | part `axe` | Streitaxt | 鉞 | Battle axe |
 | part `helmet-horn` | Helmhörner | 鍬形 | Helmet horns |
 | part `mountain-path` | Bergpfad | 山道 | Mountain path |
-| part `mount-fuji` | Mount Fuji | 富士 | Mount Fuji |
+| part `mount-fuji` | Berg Fuji | 富士 | Mount Fuji |
 | part `lightning` | Blitz | 稲妻 | Lightning |
 | part `stream` | Fließendes Wasser | 流水 | Flowing water |
 | part `wave` | Welle | 波 | Wave |
@@ -199,7 +199,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `sho-no-ji` | Schriftzeichen Klein | 小の字 | Character small |
 | part `san-no-ji` | Schriftzeichen Drei | 三の字 | Character three |
 | part `hon-no-ji` | Schriftzeichen Ursprung | 本の字 | Character origin |
-| part `i-no-ji` | Hiragana i | いの字 | Hiragana i |
+| part `i-no-ji` | Hiragana „i“ | いの字 | Hiragana i |
 | part `yama-no-ji` | Schriftzeichen Berg | 山の字 | Character mountain |
 | part `star` | Stern | 星 | Star |
 | part `diamond` | Raute | 菱 | Diamond |

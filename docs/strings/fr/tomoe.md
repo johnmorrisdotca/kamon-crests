@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `tomoe` | Tomoe | 巴 (ともえ) | Tomoe |
-| family `tomoe` description | La forme de base de cette famille est « Tomoe gauche à une virgule ». Motifs : Motif, Forme géométrique. | この系統の基本の紋は「左一つ巴」です。題材は模様、図形です。 | The base crest of this family is “Left one-comma tomoe”. Motifs: Pattern, Geometric shape. |
+| family `tomoe` description | Forme de base de cette famille : Tomoe gauche à une virgule. Motifs : Motif, Forme géométrique. | この系統の基本の紋は「左一つ巴」です。題材は模様、図形です。 | The base crest of this family is “Left one-comma tomoe”. Motifs: Pattern, Geometric shape. |
 | `hidari-hitotsu-tomoe` name | Tomoe gauche à une virgule | 左一つ巴 (ひだりひとつどもえ) | Left one-comma tomoe |
 | `migi-hitotsu-tomoe` name | Tomoe droit à une virgule | 右一つ巴 (みぎひとつどもえ) | Right one-comma tomoe |
 | `hoso-mitsu-domoe` name | Trois tomoe élancés | 細三つ巴 (ほそみつどもえ) | Three slender tomoe |
@@ -21,7 +21,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `suji-iri-mitsu-domoe` name | Trois tomoe nervurés | 筋入り三つ巴 (すじいりみつどもえ) | Three ribbed tomoe |
 | `migi-mitsu-tomoe` name | Tomoe droit à trois virgules | 右三つ巴 (みぎみつどもえ) | Right three-comma tomoe |
 | `maru-ni-hidari-futatsu-tomoe` name | Tomoe gauche à deux virgules dans un cercle | 丸に左二つ巴 (まるにひだりふたつどもえ) | Left two-comma tomoe in a circle |
-| `maru-ni-migi-futatsu-tomoe` name | Deux tomoe tournés à droite dans un cercle | 丸に右二つ巴 (まるにみぎふたつどもえ) | Right two-comma tomoe in a circle |
+| `maru-ni-migi-futatsu-tomoe` name | Tomoe droit à deux virgules dans un cercle | 丸に右二つ巴 (まるにみぎふたつどもえ) | Right two-comma tomoe in a circle |
 | `wachigai-tomoe` name | Deux anneaux de tomoe entrelacés | 輪違い巴 (わちがいともえ) | Two interlaced tomoe rings |
 | `kanawa-tomoe` name | Trois tomoe en anneaux métalliques entrelacés | 金輪巴 (かなわともえ) | Three interlaced metal-ring tomoe |
 | `mitsuyori-hitotsu-tomoe` name | Trois tomoe à une virgule réunis | 三つ寄り一つ巴 (みつよりひとつどもえ) | Three gathered single-comma tomoe |

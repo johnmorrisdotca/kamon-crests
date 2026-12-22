@@ -5,13 +5,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | ko | 日本語 | English |
 | --- | --- | --- | --- |
 | family `omodaka` | 벗풀 (오모다카) | 沢瀉 (おもだか) | Arrowhead (omodaka) |
-| family `omodaka` description | 이 계열의 기본 무늬는 ‘세운 벗풀’입니다. 소재는 풀과 잎입니다. | この系統の基本の紋は「立ち沢瀉」です。題材は草や葉です。 | The base crest of this family is “Standing water plantain”. Motifs: Grass and leaf. |
+| family `omodaka` description | 이 계통의 기본 무늬는 ‘세운 벗풀’입니다. 소재는 풀과 잎입니다. | この系統の基本の紋は「立ち沢瀉」です。題材は草や葉です。 | The base crest of this family is “Standing water plantain”. Motifs: Grass and leaf. |
 | `omodaka` name | 세운 벗풀 | 立ち沢瀉 (たちおもだか) | Standing water plantain |
 | `itowa-ni-omodaka` name | 실 고리 안의 벗풀 | 糸輪に沢瀉 (いとわにおもだか) | Water plantain in a thin ring |
 | `maru-ni-omodaka` name | 원 안의 세운 벗풀 | 丸に立ち沢瀉 (まるにたちおもだか) | Standing water plantain in a circle |
 | `muko-omodaka` name | 정면에서 본 벗풀 | 向こう沢瀉 (むこうおもだか) | Front-facing water plantain |
-| `daki-omodaka` name | 서로 감싸는 벗풀 | 抱き沢瀉 (だきおもだか) | Embracing arrowheads |
-| `maru-ni-daki-omodaka` name | 원 안에서 서로 감싸는 벗풀 | 丸に抱き沢瀉 (まるにだきおもだか) | Embracing arrowheads in a circle |
+| `daki-omodaka` name | 감싸 안은 벗풀 | 抱き沢瀉 (だきおもだか) | Embracing arrowheads |
+| `maru-ni-daki-omodaka` name | 원 안에 감싸 안은 벗풀 | 丸に抱き沢瀉 (まるにだきおもだか) | Embracing arrowheads in a circle |
 | `dakiawase-omodaka` name | 서로 감싸 안은 벗풀 한 쌍 | 抱き合わせ沢瀉 (だきあわせおもだか) | Pair of embracing arrowheads |
 | `nagato-omodaka` name | 나가토 벗풀 | 長門沢瀉 (ながとおもだか) | Nagato arrowhead |
 | `mitsu-omodaka` name | 벗풀 셋 | 三つ沢瀉 (みつおもだか) | Three water plantains |

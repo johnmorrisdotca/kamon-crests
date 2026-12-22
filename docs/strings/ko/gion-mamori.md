@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | ko | 日本語 | English |
 | --- | --- | --- | --- |
 | family `gion-mamori` | 기온 부적 | 祇園守 (ぎおんまもり) | Gion amulet |
-| family `gion-mamori` description | 이 계열의 기본 무늬는 ‘기온 부적’입니다. 소재는 물건, 신앙 또는 길상 무늬입니다. | この系統の基本の紋は「祇園守」です。題材は物、信仰や縁起です。 | The base crest of this family is “Gion amulet”. Motifs: Object, Religious or lucky motif. |
+| family `gion-mamori` description | 이 계통의 기본 무늬는 ‘기온 부적’입니다. 소재는 물건, 신앙 또는 길상 무늬입니다. | この系統の基本の紋は「祇園守」です。題材は物、信仰や縁起です。 | The base crest of this family is “Gion amulet”. Motifs: Object, Religious or lucky motif. |
 | `gion-mamori` name | 기온 부적 | 祇園守 (ぎおんまもり) | Gion amulet |
 | `gion-mamori-bishi` name | 마름모 안의 기온 부적 | 祇園守菱 (ぎおんまもりびし) | Gion amulet in a lozenge |
 | `mitsu-hana-mamori` name | 꽃 세 송이 부적 | 三つ花守り (みつはなまもり) | Three-flower amulet |

@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | zh-Hant | 日本語 | English |
 | --- | --- | --- | --- |
 | family `igeta` | 井字框 | 井桁 (いげた) | Well frame (square lattice) |
-| family `igeta` description | 這一族的基本紋樣是「井字框」。題材：建築。 | この系統の基本の紋は「井桁」です。題材は建物です。 | The base crest of this family is “Well frame”. Motifs: Building. |
+| family `igeta` description | 這一類別的基本紋樣是「井字框」。題材：建築。 | この系統の基本の紋は「井桁」です。題材は建物です。 | The base crest of this family is “Well frame”. Motifs: Building. |
 | `igeta` name | 井字框 | 井桁 (いげた) | Well frame |
 | `musubi-igeta` name | 打結的井字框 | 結び井桁 (むすびいげた) | Knotted well frame |
 | `ori-igeta` name | 折疊的井字框 | 折り井桁 (おりいげた) | Folded well frame |

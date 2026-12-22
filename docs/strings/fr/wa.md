@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `wa` | Anneau | 輪 (わ) | Ring |
-| family `wa` description | La forme de base de cette famille est « Anneau filiforme ». Motifs : Forme géométrique. | この系統の基本の紋は「糸輪」です。題材は図形です。 | The base crest of this family is “Thread ring”. Motifs: Geometric shape. |
+| family `wa` description | Forme de base de cette famille : Anneau filiforme. Motifs : Forme géométrique. | この系統の基本の紋は「糸輪」です。題材は図形です。 | The base crest of this family is “Thread ring”. Motifs: Geometric shape. |
 | `itowa` name | Anneau filiforme | 糸輪 (いとわ) | Thread ring |
 | `gangi-wa` name | Anneau en gradins | 雁木輪 (がんぎわ) | Stepped ring |
 | `genji-wa` name | Anneau genji | 源氏輪 (げんじわ) | Genji ring |

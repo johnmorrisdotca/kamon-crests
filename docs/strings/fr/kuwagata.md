@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `kuwagata` | Cornes de casque | 鍬形 (くわがた) | Helmet horns |
-| family `kuwagata` description | La forme de base de cette famille est « Trois cornes de casque croisées ». Motifs : Armure. | この系統の基本の紋は「三つ違い鍬形」です。題材は鎧や兜です。 | The base crest of this family is “Three crossed helmet horns”. Motifs: Armour. |
+| family `kuwagata` description | Forme de base de cette famille : Trois cornes de casque croisées. Motifs : Armure. | この系統の基本の紋は「三つ違い鍬形」です。題材は鎧や兜です。 | The base crest of this family is “Three crossed helmet horns”. Motifs: Armour. |
 | `mitsu-chigai-kuwagata` name | Trois cornes de casque croisées | 三つ違い鍬形 (みつちがいくわがた) | Three crossed helmet horns |
 | `oawase-mitsu-kuwagata` name | Trois cornes de casque, base contre base | 尾合わせ三つ鍬形 (おあわせみつくわがた) | Three helmet horns tail to tail |
 | `kuwagata` name | Cornes de casque | 鍬形 (くわがた) | Helmet horns |

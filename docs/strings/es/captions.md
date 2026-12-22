@@ -49,8 +49,8 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `sword-leaf` | Sagitaria (omodaka) | 沢瀉 | Water plantain |
 | part `oak` | Roble | 柏 | Oak |
 | part `bamboo-grass` | Bambú enano | 笹 | Bamboo grass |
-| part `bamboo` | Bamboo | 竹 | Bamboo |
-| part `palm` | Palm | 棕櫚 | Palm |
+| part `bamboo` | Bambú | 竹 | Bamboo |
+| part `palm` | Palmera | 棕櫚 | Palm |
 | part `bulbul` | Bulbul | 鵯 | Bulbul |
 | part `dianthus` | Clavelina | 撫子 | Pink (dianthus) |
 | part `china-pink` | Clavel chino | 石竹 | China pink |
@@ -84,19 +84,19 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `chili-pepper` | Chile | 唐辛子 | Chili pepper |
 | part `mistletoe` | Muérdago | 寄生木 | Mistletoe |
 | part `kerria` | Kerria | 山吹 | Kerria |
-| part `basho-leaf` | Banana leaf | 芭蕉 | Banana leaf |
-| part `daikon` | Daikon radish | 大根 | Daikon radish |
-| part `eggplant` | Eggplant | 茄子 | Eggplant |
-| part `woven-ribbon` | Woven-ribbon pattern | 浮線綾 | Woven-ribbon pattern |
-| part `spiny-lobster` | Spiny lobster | 伊勢海老 | Spiny lobster |
-| part `swallow` | Swallow | 燕 | Swallow |
+| part `basho-leaf` | Hoja de banano | 芭蕉 | Banana leaf |
+| part `daikon` | Rábano blanco (daikon) | 大根 | Daikon radish |
+| part `eggplant` | Berenjena | 茄子 | Eggplant |
+| part `woven-ribbon` | Motivo de cintas tejidas | 浮線綾 | Woven-ribbon pattern |
+| part `spiny-lobster` | Langosta espinosa japonesa | 伊勢海老 | Spiny lobster |
+| part `swallow` | Golondrina | 燕 | Swallow |
 | part `rock-iris` | Iris japonés | 杜若 | Rock iris |
 | part `orchid` | Orquídea | 蘭 | Orchid |
 | part `paper-mulberry` | Hoja de morera de papel | 梶の葉 | Paper-mulberry leaf |
 | part `tortoise-shell` | Caparazón de tortuga | 亀甲 | Tortoise shell |
 | part `shell` | Concha | 貝 | Shell |
 | part `butterfly` | Mariposa cola de golondrina | 蝶 | Swallowtail butterfly |
-| part `dragon` | Dragon | 竜 | Dragon |
+| part `dragon` | Dragón | 竜 | Dragon |
 | part `dragonfly` | Libélula | 蜻蛉 | Dragonfly |
 | part `rabbit` | Conejo | 兎 | Rabbit |
 | part `goose` | Ganso salvaje | 雁金 | Wild goose |
@@ -104,24 +104,24 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `turtle` | Tortuga | 亀 | Turtle |
 | part `sparrow` | Gorrión | 雀 | Sparrow |
 | part `plover` | Chorlito | 千鳥 | Plover |
-| part `dove` | Dove | 鳩 | Dove |
+| part `dove` | Paloma | 鳩 | Dove |
 | part `crane` | Grulla | 鶴 | Crane |
-| part `phoenix` | Phoenix | 鳳凰 | Phoenix |
-| part `hawk` | Hawk | 鷹 | Hawk |
-| part `perch` | Perch | 止まり木 | Perch |
+| part `phoenix` | Fénix | 鳳凰 | Phoenix |
+| part `hawk` | Halcón | 鷹 | Hawk |
+| part `perch` | Percha | 止まり木 | Perch |
 | part `tomoe` | Tomoe | 巴 | Tomoe |
 | part `hawk-feather` | Pluma de halcón | 鷹の羽 | Hawk feather |
 | part `sword` | Espada | 剣 | Sword |
 | part `arrow` | Flecha | 矢 | Arrow |
 | part `arrow-nock` | Muesca de flecha | 矢筈 | Arrow nock |
 | part `hood` | Capucha | 頭巾 | Hood |
-| part `eboshi-cap` | Court cap | 烏帽子 | Court cap |
-| part `kabuto-helmet` | Helmet | 兜 | Helmet |
+| part `eboshi-cap` | Tocado cortesano (eboshi) | 烏帽子 | Court cap |
+| part `kabuto-helmet` | Casco | 兜 | Helmet |
 | part `fire-bell` | Campana de alarma | 半鐘 | Fire bell |
 | part `conical-hat` | Sombrero cónico | 笠 | Conical hat |
 | part `umbrella` | Paraguas | 傘 | Umbrella |
 | part `round-fan` | Abanico redondo | 団扇 | Round fan |
-| part `war-fan` | War fan | 軍配 | War fan |
+| part `war-fan` | Abanico de guerra | 軍配 | War fan |
 | part `kara-uchiwa` | Abanico redondo chino | 唐団扇 | Chinese round fan |
 | part `fan` | Abanico plegable | 扇 | Folding fan |
 | part `wheel` | Rueda de carro | 車 | Cart wheel |
@@ -171,11 +171,11 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `dharma-wheel` | Rueda del dharma | 輪宝 | Dharma wheel |
 | part `nail-puller` | Sacaclavos | 釘抜 | Nail-puller |
 | part `knot` | Nudo | 結び | Knot |
-| part `spear` | Spear | 槍 | Spear |
+| part `spear` | Lanza | 槍 | Spear |
 | part `axe` | Hacha de guerra | 鉞 | Battle axe |
 | part `helmet-horn` | Cuernos de casco | 鍬形 | Helmet horns |
 | part `mountain-path` | Senda de montaña | 山道 | Mountain path |
-| part `mount-fuji` | Mount Fuji | 富士 | Mount Fuji |
+| part `mount-fuji` | Monte Fuji | 富士 | Mount Fuji |
 | part `lightning` | Rayo | 稲妻 | Lightning |
 | part `stream` | Agua corriente | 流水 | Flowing water |
 | part `wave` | Ola | 波 | Wave |

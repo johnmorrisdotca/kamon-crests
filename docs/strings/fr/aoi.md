@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `aoi` | Aoi (feuille de rose trémière) | 葵 (あおい) | Aoi (hollyhock leaf) |
-| family `aoi` description | La forme de base de cette famille est « Trois feuilles de rose trémière ». Motifs : Herbes et feuilles. | この系統の基本の紋は「三つ葉葵」です。題材は草や葉です。 | The base crest of this family is “Three hollyhock leaves”. Motifs: Grass and leaf. |
+| family `aoi` description | Forme de base de cette famille : Trois feuilles de rose trémière. Motifs : Herbes et feuilles. | この系統の基本の紋は「三つ葉葵」です。題材は草や葉です。 | The base crest of this family is “Three hollyhock leaves”. Motifs: Grass and leaf. |
 | `mitsuba-aoi` name | Trois feuilles de rose trémière | 三つ葉葵 (みつばあおい) | Three hollyhock leaves |
 | `mitsu-tsuru-aoi` name | Trois roses trémières à vrilles | 三つ蔓葵 (みつつるあおい) | Three vining hollyhocks |
 | `mitsu-tsuru-aoi-maru` name | Trois roses trémières à vrilles en rond | 三つ蔓葵丸 (みつつるあおいまる) | Round of three vining hollyhocks |

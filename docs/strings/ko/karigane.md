@@ -5,9 +5,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | ko | 日本語 | English |
 | --- | --- | --- | --- |
 | family `karigane` | 기러기 | 雁金 (かりがね) | Wild goose |
-| family `karigane` description | 이 계열의 기본 무늬는 ‘기러기’입니다. 소재는 새입니다. | この系統の基本の紋は「雁金」です。題材は鳥です。 | The base crest of this family is “Wild goose”. Motifs: Bird. |
+| family `karigane` description | 이 계통의 기본 무늬는 ‘기러기’입니다. 소재는 새입니다. | この系統の基本の紋は「雁金」です。題材は鳥です。 | The base crest of this family is “Wild goose”. Motifs: Bird. |
 | `karigane` name | 기러기 | 雁金 (かりがね) | Wild goose |
-| `kokumochi-musubi-karigane` name | 검은 원판 위의 매듭 기러기 | 石持ち結び雁金 (こくもちむすびかりがね) | Knotted wild goose on a black disc |
+| `kokumochi-musubi-karigane` name | 검은 원 위의 매듭 기러기 | 石持ち結び雁金 (こくもちむすびかりがね) | Knotted wild goose on a black disc |
 | `musubi-karigane` name | 매듭 기러기 | 結び雁金 (むすびかりがね) | Knotted wild goose |
 | `tobi-gan` name | 날아가는 기러기 | 飛び雁 (とびがん) | Flying goose |
 | `daizen-karigane` name | 다이젠 기러기 | 大膳雁金 (だいぜんかりがね) | Daizen wild geese |
@@ -17,7 +17,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-karigane` name | 원 안의 기러기 | 丸に雁金 (まるにかりがね) | Wild goose in a circle |
 | `maru-ni-musubi-karigane` name | 원 안의 매듭 기러기 | 丸に結び雁金 (まるにむすびかりがね) | Knotted wild goose in a circle |
 | `chu-mitsu-karigane` name | 중간 크기 기러기 셋 | 中三つ雁金 (ちゅうみつかりがね) | Medium three wild geese |
-| `hosowa-ni-niwa-karigane` name | 가는 테두리 안의 기러기 두 마리 | 細輪に二羽雁金 (ほそわににわかりがね) | Two wild geese in a thin ring |
+| `hosowa-ni-niwa-karigane` name | 가는 고리 안의 기러기 둘 | 細輪に二羽雁金 (ほそわににわかりがね) | Two wild geese in a thin ring |
 | `mukai-hashiai-karigane` name | 부리를 맞댄 기러기 한 쌍 | 向かい嘴合い雁金 (むかいはしあいかりがね) | Facing geese, beaks joined |
-| `sanba-gan` name | 날아가는 기러기 세 마리 | 三羽雁 (さんばがん) | Three flying geese |
+| `sanba-gan` name | 기러기 세 마리 | 三羽雁 (さんばがん) | Three flying geese |
 | `sanba-karigane` name | 날아가는 기러기 세 마리 | 三羽雁金 (さんばかりがね) | Three geese in flight |

@@ -5,10 +5,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | zh-Hans | 日本語 | English |
 | --- | --- | --- | --- |
 | family `tsuru` | 鹤 | 鶴 (つる) | Crane |
-| family `tsuru` description | 这一族的基本纹样是「圆形的鹤」。题材：鸟。 | この系統の基本の紋は「鶴の丸」です。題材は鳥です。 | The base crest of this family is “Crane in a circle”. Motifs: Bird. |
+| family `tsuru` description | 这一类别的基本纹样是“圆形的鹤”。题材：鸟。 | この系統の基本の紋は「鶴の丸」です。題材は鳥です。 | The base crest of this family is “Crane in a circle”. Motifs: Bird. |
 | `tsuru-no-maru` name | 圆形的鹤 | 鶴の丸 (つるのまる) | Crane in a circle |
 | `cho-no-ji-tsuru` name | “长”字形的鹤 | 長の字鶴 (ちょうのじづる) | Crane in the character 長 |
-| `chukage-tsuru-no-maru` name | 圆内中线勾勒的鹤 | 中陰鶴の丸 (ちゅうかげつるのまる) | Mid-shadow crane in a circle |
+| `chukage-tsuru-no-maru` name | 中阴线的圆形鹤 | 中陰鶴の丸 (ちゅうかげつるのまる) | Mid-shadow crane in a circle |
 | `ori-zuru` name | 纸鹤 | 折り鶴 (おりづる) | Folded paper crane |
 | `tobi-zuru` name | 飞鹤 | 飛び鶴 (とびづる) | Flying crane |
 | `mitsu-uroko-zuru` name | 三片鳞纹与鹤 | 三つ鱗鶴 (みつうろこづる) | Three-scale crane |

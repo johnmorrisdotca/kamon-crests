@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `choji` | Clou de girofle | 丁子 (ちょうじ) | Clove |
-| family `choji` description | La forme de base de cette famille est « Un clou de girofle ». Motifs : Fleur. | この系統の基本の紋は「一つ丁子」です。題材は花です。 | The base crest of this family is “One clove”. Motifs: Flower. |
+| family `choji` description | Forme de base de cette famille : Un clou de girofle. Motifs : Fleur. | この系統の基本の紋は「一つ丁子」です。題材は花です。 | The base crest of this family is “One clove”. Motifs: Flower. |
 | `hitotsu-choji` name | Un clou de girofle | 一つ丁子 (ひとつちょうじ) | One clove |
 | `futowa-ni-tsuru-choji` name | Clous de girofle à vrilles dans un anneau épais | 太輪に蔓丁子 (ふとわにつるちょうじ) | Vine cloves in a thick ring |
 | `mitsu-choji` name | Trois clous de girofle | 三つ丁子 (みつちょうじ) | Three cloves |

@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `matsu` | Pin | 松 (まつ) | Pine |
-| family `matsu` description | La forme de base de cette famille est « Un pin ». Motifs : Arbre. | この系統の基本の紋は「一つ松」です。題材は木です。 | The base crest of this family is “One pine”. Motifs: Tree. |
+| family `matsu` description | Forme de base de cette famille : Un pin. Motifs : Arbre. | この系統の基本の紋は「一つ松」です。題材は木です。 | The base crest of this family is “One pine”. Motifs: Tree. |
 | `hitotsu-matsu` name | Un pin | 一つ松 (ひとつまつ) | One pine |
 | `maru-ni-sangai-matsu` name | Pin à trois étages dans un cercle | 丸に三階松 (まるにさんがいまつ) | Three-tiered pine in a circle |
 | `mitsu-kuromatsu` name | Trois pins noirs | 三つ黒松 (みつくろまつ) | Three black pines |

@@ -24,7 +24,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsumori-sangai-bishi` name | Drei zusammengestellte dreistufige Rauten | 三つ盛り三階菱 (みつもりさんがいびし) | Three gathered three-tier lozenges |
 | `sangai-bishi` name | Dreistöckige Raute | 三階菱 (さんがいびし) | Three-storey lozenge |
 | `kasane-sangai-bishi` name | Gestapelte dreistöckige Raute | 重ね三階菱 (かさねさんがいびし) | Stacked three-storey lozenge |
-| `maru-ni-kasane-sangai-bishi` name | Gestapelte dreistufige Rauten im Kreis | 丸に重ね三階菱 (まるにかさねさんがいびし) | Stacked three-storey lozenge in a circle |
+| `maru-ni-kasane-sangai-bishi` name | Gestapelte dreistöckige Raute im Kreis | 丸に重ね三階菱 (まるにかさねさんがいびし) | Stacked three-storey lozenge in a circle |
 | `takeda-bishi` name | Takeda-Rauten | 武田菱 (たけだびし) | Takeda lozenges |
 | `wari-bishi` name | Geteilte Raute | 割菱 (わりびし) | Split lozenge |
 | `maru-ni-wari-bishi` name | Geteilte Raute im Kreis | 丸に割菱 (まるにわりびし) | Split lozenge in a circle |

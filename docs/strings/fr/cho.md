@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `cho` | Papillon | 蝶 (ちょう) | Butterfly |
-| family `cho` description | La forme de base de cette famille est « Machaon ». Motifs : Insecte. | この系統の基本の紋は「揚羽蝶」です。題材は昆虫です。 | The base crest of this family is “Swallowtail butterfly”. Motifs: Insect. |
+| family `cho` description | Forme de base de cette famille : Machaon. Motifs : Insecte. | この系統の基本の紋は「揚羽蝶」です。題材は昆虫です。 | The base crest of this family is “Swallowtail butterfly”. Motifs: Insect. |
 | `agehacho` name | Machaon | 揚羽蝶 (あげはちょう) | Swallowtail butterfly |
 | `bizen-cho` name | Papillon de Bizen | 備前蝶 (びぜんちょう) | Bizen butterfly |
 | `fusen-cho` name | Papillon à lignes flottantes | 浮線蝶 (ふせんちょう) | Floating-line butterfly |

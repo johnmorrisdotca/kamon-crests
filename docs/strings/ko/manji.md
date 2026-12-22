@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | ko | 日本語 | English |
 | --- | --- | --- | --- |
 | family `manji` | 만자 (卍) | 卍 (まんじ) | Manji |
-| family `manji` description | 이 계열의 기본 무늬는 ‘왼쪽 만자’입니다. 소재는 무늬, 기하학 도형, 신앙 또는 길상 무늬입니다. | この系統の基本の紋は「左万字」です。題材は模様、図形、信仰や縁起です。 | The base crest of this family is “Left manji”. Motifs: Pattern, Geometric shape, Religious or lucky motif. |
+| family `manji` description | 이 계통의 기본 무늬는 ‘왼쪽 만자’입니다. 소재는 무늬, 기하학 도형, 신앙 또는 길상 무늬입니다. | この系統の基本の紋は「左万字」です。題材は模様、図形、信仰や縁起です。 | The base crest of this family is “Left manji”. Motifs: Pattern, Geometric shape, Religious or lucky motif. |
 | `hidari-manji` name | 왼쪽 만자 | 左万字 (ひだりまんじ) | Left manji |
 | `itowa-ni-musubi-manji` name | 실 고리 안의 매듭 만자 | 糸輪に結び万字 (いとわにむすびまんじ) | Knotted manji in a thread ring |
 | `manji-bishi` name | 만자 마름모 | 卍菱 (まんじびし) | Manji lozenge |

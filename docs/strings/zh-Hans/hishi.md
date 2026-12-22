@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | zh-Hans | 日本語 | English |
 | --- | --- | --- | --- |
 | family `hishi` | 菱形 | 菱 (ひし) | Lozenge |
-| family `hishi` description | 这一族的基本纹样是「单个菱形」。题材：几何图形。 | この系統の基本の紋は「一つ菱」です。題材は図形です。 | The base crest of this family is “Single lozenge”. Motifs: Geometric shape. |
+| family `hishi` description | 这一类别的基本纹样是“单个菱形”。题材：几何图形。 | この系統の基本の紋は「一つ菱」です。題材は図形です。 | The base crest of this family is “Single lozenge”. Motifs: Geometric shape. |
 | `hitotsu-bishi` name | 单个菱形 | 一つ菱 (ひとつびし) | Single lozenge |
 | `dai-hishi` name | 缺口菱形 | だい菱 (だいひし) | Notched lozenge |
 | `i-no-ji-bishi` name | “イ”字菱形 | イの字菱 (いのじびし) | Lozenge of the character イ |
@@ -16,7 +16,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `uke-bishi` name | 被四个钩抱住的菱形 | うけ菱 (うけびし) | Lozenge in four hooks |
 | `itsutsu-matsukawa-bishi` name | 五个松皮菱 | 五つ松皮菱 (いつつまつかわびし) | Five pine-bark lozenges |
 | `maru-ni-hitotsu-bishi` name | 圆框内的单个菱形 | 丸に一つ菱 (まるにひとつびし) | Single lozenge in a circle |
-| `maru-ni-matsukawa-bishi` name | 圆内松皮菱 | 丸に松皮菱 (まるにまつかわびし) | Pine-bark lozenge in a circle |
+| `maru-ni-matsukawa-bishi` name | 圆框内的松皮菱 | 丸に松皮菱 (まるにまつかわびし) | Pine-bark lozenge in a circle |
 | `maru-ni-sori-bishi` name | 圆框内的弧边菱形 | 丸に反り菱 (まるにそりびし) | Curved lozenge in a circle |
 | `chigai-bishi` name | 相连的两个菱形环 | 違い菱 (ちがいびし) | Two linked lozenge rings |
 | `futatsu-bishi` name | 两个菱形 | 二つ菱 (ふたつびし) | Two lozenges |
@@ -24,7 +24,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsumori-sangai-bishi` name | 三个聚拢的三层菱形 | 三つ盛り三階菱 (みつもりさんがいびし) | Three gathered three-tier lozenges |
 | `sangai-bishi` name | 三层菱形 | 三階菱 (さんがいびし) | Three-storey lozenge |
 | `kasane-sangai-bishi` name | 叠放的三层菱形 | 重ね三階菱 (かさねさんがいびし) | Stacked three-storey lozenge |
-| `maru-ni-kasane-sangai-bishi` name | 圆内叠合三层菱 | 丸に重ね三階菱 (まるにかさねさんがいびし) | Stacked three-storey lozenge in a circle |
+| `maru-ni-kasane-sangai-bishi` name | 圆框内叠放的三层菱形 | 丸に重ね三階菱 (まるにかさねさんがいびし) | Stacked three-storey lozenge in a circle |
 | `takeda-bishi` name | 武田菱 | 武田菱 (たけだびし) | Takeda lozenges |
 | `wari-bishi` name | 分割的菱形 | 割菱 (わりびし) | Split lozenge |
 | `maru-ni-wari-bishi` name | 圆框内分割的菱形 | 丸に割菱 (まるにわりびし) | Split lozenge in a circle |

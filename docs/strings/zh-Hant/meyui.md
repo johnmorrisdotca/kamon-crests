@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | zh-Hant | 日本語 | English |
 | --- | --- | --- | --- |
 | family `meyui` | 目結（方眼） | 目結 (めゆい) | Knot-eye |
-| family `meyui` description | 這一族的基本紋樣是「四眼」。題材：紋樣、幾何圖形。 | この系統の基本の紋は「四つ目結」です。題材は模様、図形です。 | The base crest of this family is “Four eyes”. Motifs: Pattern, Geometric shape. |
+| family `meyui` description | 這一類別的基本紋樣是「四眼」。題材：紋樣、幾何圖形。 | この系統の基本の紋は「四つ目結」です。題材は模様、図形です。 | The base crest of this family is “Four eyes”. Motifs: Pattern, Geometric shape. |
 | `yotsume-yui` name | 四眼 | 四つ目結 (よつめゆい) | Four eyes |
 | `mitsume` name | 三眼 | 三つ目 (みつめ) | Three eyes |
 | `hishi-yotsume` name | 菱形四眼 | 菱四つ目 (ひしよつめ) | Lozenge four eyes |
@@ -23,9 +23,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tsunagi-kokonotsume` name | 相連的九眼 | 繋ぎ九つ目 (つなぎここのつめ) | Linked nine eyes |
 | `juroku-me` name | 十六眼 | 十六目 (じゅうろくめ) | Sixteen eyes |
 | `maru-ni-sumitate-yotsume` name | 圓框內斜置的四眼 | 丸に隅立て四つ目 (まるにすみたてよつめ) | Four eyes on their corners in a circle |
-| `maru-ni-mitsume` name | 圓內三眼 | 丸に三つ目 (まるにみつめ) | Three eyes in a circle |
+| `maru-ni-mitsume` name | 圓框內的三眼 | 丸に三つ目 (まるにみつめ) | Three eyes in a circle |
 | `hosowa-ni-musubi-yotsume` name | 細圈內打結的四眼 | 細輪に結び四つ目 (ほそわにむすびよつめ) | Knotted four eyes in a thin ring |
 | `maru-ni-yotsume` name | 圓框內的四眼 | 丸に四つ目 (まるによつめ) | Four eyes in a circle |
 | `hira-yotsume` name | 平置的四眼 | 平四つ目 (ひらよつめ) | Flat four eyes |
-| `maru-ni-hira-yotsume` name | 圓內平置四眼 | 丸に平四つ目 (まるにひらよつめ) | Flat four eyes in a circle |
+| `maru-ni-hira-yotsume` name | 圓框內平置的四眼 | 丸に平四つ目 (まるにひらよつめ) | Flat four eyes in a circle |
 | `chuwa-ni-mitsu-yotsume-bishi` name | 中圈內的三個四眼菱形 | 中輪に三つ四つ目菱 (ちゅうわにみつよつめびし) | Three four-eye lozenges in a medium ring |

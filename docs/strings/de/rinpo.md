@@ -12,5 +12,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-rinpo` name | Dharma-Rad mit sechs Knäufen | 三つ輪宝 (みつりんぽう) | Dharma wheel with six knobs |
 | `mutsu-rinpo-kuzushi` name | Sechsspeichiges, abgewandeltes Dharma-Rad | 六つ輪宝崩し (むつりんぽうくずし) | Six-spoked altered Dharma wheel |
 | `rinpo-bishi` name | Dharma-Rad-Raute | 輪宝菱 (りんぽうびし) | Dharma wheel lozenge |
-| `maru-ni-mitsu-rinpo` name | Dharmarad mit sechs Knäufen im Kreis | 丸に三つ輪宝 (まるにみつりんぽう) | Dharma wheel with six knobs in a circle |
+| `maru-ni-mitsu-rinpo` name | Dharma-Rad mit sechs Knäufen im Kreis | 丸に三つ輪宝 (まるにみつりんぽう) | Dharma wheel with six knobs in a circle |
 | `maru-ni-mitsu-rinpo-kuzushi` name | Drei abgewandelte Radblätter im Kreis | 丸に三つ輪宝崩し (まるにみつりんぽうくずし) | Three altered wheel blades in a circle |

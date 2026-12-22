@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `yamagata` | Forme de montagne | 山形 (やまがた) | Mountain form |
-| family `yamagata` description | La forme de base de cette famille est « Sentier de montagne dans un cercle ». Motifs : Montagnes et reliefs. | この系統の基本の紋は「丸に山道」です。題材は山や地形です。 | The base crest of this family is “Mountain path in a circle”. Motifs: Mountain and land. |
+| family `yamagata` description | Forme de base de cette famille : Sentier de montagne dans un cercle. Motifs : Montagnes et reliefs. | この系統の基本の紋は「丸に山道」です。題材は山や地形です。 | The base crest of this family is “Mountain path in a circle”. Motifs: Mountain and land. |
 | `maru-ni-yamamichi` name | Sentier de montagne dans un cercle | 丸に山道 (まるにやまみち) | Mountain path in a circle |
 | `yamagata` name | Forme de montagne | 山形 (やまがた) | Mountain form |
 | `hana-yamagata` name | Forme de montagne fleurie | 花山形 (はなやまがた) | Flower mountain form |

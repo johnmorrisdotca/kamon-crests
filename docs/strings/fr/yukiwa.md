@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `yukiwa` | Anneau de neige | 雪輪 (ゆきわ) | Snow ring |
-| family `yukiwa` description | La forme de base de cette famille est « Anneau de neige ». Motifs : Ciel et météo. | この系統の基本の紋は「雪輪」です。題材は空や天気です。 | The base crest of this family is “Snow ring”. Motifs: Sky and weather. |
+| family `yukiwa` description | Forme de base de cette famille : Anneau de neige. Motifs : Ciel et météo. | この系統の基本の紋は「雪輪」です。題材は空や天気です。 | The base crest of this family is “Snow ring”. Motifs: Sky and weather. |
 | `yukiwa` name | Anneau de neige | 雪輪 (ゆきわ) | Snow ring |
 | `chuwa-kirikomi` name | Anneau moyen entaillé | 中輪切り込み (ちゅうわきりこみ) | Cut-in medium ring |
 | `hanaguruma-yukiwa` name | Anneau de neige à roue fleurie | 花車雪輪 (はなぐるまゆきわ) | Flower wheel snow ring |

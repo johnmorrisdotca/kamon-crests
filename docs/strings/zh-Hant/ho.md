@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | zh-Hant | 日本語 | English |
 | --- | --- | --- | --- |
 | family `ho` | 帆 | 帆 (ほ) | Sail |
-| family `ho` description | 這一族的基本紋樣是「圓框內的帆」。題材：交通工具。 | この系統の基本の紋は「丸に帆」です。題材は乗り物です。 | The base crest of this family is “Sail in a circle”. Motifs: Vehicle. |
+| family `ho` description | 這一類別的基本紋樣是「圓框內的帆」。題材：交通工具。 | この系統の基本の紋は「丸に帆」です。題材は乗り物です。 | The base crest of this family is “Sail in a circle”. Motifs: Vehicle. |
 | `maru-ni-ho` name | 圓框內的帆 | 丸に帆 (まるにほ) | Sail in a circle |
 | `futatsu-ho-tomoe` name | 兩片旋轉的帆 | 二つ帆巴 (ふたつほともえ) | Two turning sails |
 | `maru-ni-mitsu-ho` name | 圓框內的三片帆 | 丸に三つ帆 (まるにみつほ) | Three sails in a ring |

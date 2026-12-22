@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `ogi` | Abanico plegable | 扇 (おうぎ) | Folding fan |
-| family `ogi` description | La forma básica de esta familia es «Abanico abierto». Motivos: Objeto. | この系統の基本の紋は「扇」です。題材は物です。 | The base crest of this family is “Open fan”. Motifs: Object. |
+| family `ogi` description | La forma básica de esta familia es «Abanico abierto». Temas: Objeto. | この系統の基本の紋は「扇」です。題材は物です。 | The base crest of this family is “Open fan”. Motifs: Object. |
 | `ogi` name | Abanico abierto | 扇 (おうぎ) | Open fan |
 | `gangi-ogi` name | Abanico plegable escalonado | 雁木扇 (がんぎおうぎ) | Stepped folding fan |
 | `genji-hi-ogi` name | Abanico de ciprés de los Genji | 源氏檜扇 (げんじひおうぎ) | Genji cypress fan |

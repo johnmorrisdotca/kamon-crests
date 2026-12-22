@@ -5,13 +5,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `tsuta` | Lierre | 蔦 (つた) | Ivy |
-| family `tsuta` description | La forme de base de cette famille est « Lierre ». Motifs : Herbes et feuilles. | この系統の基本の紋は「蔦」です。題材は草や葉です。 | The base crest of this family is “Ivy”. Motifs: Grass and leaf. |
+| family `tsuta` description | Forme de base de cette famille : Lierre. Motifs : Herbes et feuilles. | この系統の基本の紋は「蔦」です。題材は草や葉です。 | The base crest of this family is “Ivy”. Motifs: Grass and leaf. |
 | `tsuta` name | Lierre | 蔦 (つた) | Ivy |
 | `chukage-tsuta` name | Lierre en contour moyen | 中陰蔦 (ちゅうかげつた) | Mid-shadow ivy |
 | `kokumochi-tsuta` name | Lierre sur disque noir | 石持ち蔦 (こくもちつた) | Ivy in a filled roundel |
 | `korin-tsuta` name | Lierre de Kōrin | 光琳蔦 (こうりんつた) | Kōrin ivy |
 | `kuzushi-tsuta` name | Lierre stylisé | 崩し蔦 (くずしつた) | Stylised ivy |
-| `oni-tsuta` name | Lierre de démon | 鬼蔦 (おにつた) | Ogre ivy |
+| `oni-tsuta` name | Lierre denté | 鬼蔦 (おにつた) | Ogre ivy |
 | `owari-tsuta` name | Grand lierre divisé | 大割蔦 (おおわりつた) | Large split ivy |
 | `tsuta-bishi` name | Losange de lierre | 蔦菱 (つたびし) | Ivy lozenge |
 | `mitsu-tsuru-tsuta` name | Trois feuilles de lierre entourées de vrilles | 三つ蔓蔦 (みつつるつた) | Three ivy leaves with enclosing vines |
@@ -20,5 +20,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-tsuta` name | Lierre dans un cercle | 丸に蔦 (まるにつた) | Ivy in a circle |
 | `chuwa-ni-oni-tsuta` name | Lierre denté dans un anneau moyen | 中輪鬼蔦 (ちゅうわおにつた) | Demon ivy in a medium ring |
 | `chu-mitsu-tsuru-tsuta` name | Trois feuilles de lierre enroulées dans un anneau fin | 中三つ蔓蔦 (ちゅうみつつるつた) | Three curled ivy leaves in a thin ring |
-| `mitsumori-tsuta` name | Trois feuilles de lierre dressées | 三つ盛り蔦 (みつもりつた) | Three upright ivy leaves |
+| `mitsumori-tsuta` name | Trois feuilles de lierre groupées | 三つ盛り蔦 (みつもりつた) | Three upright ivy leaves |
 | `todo-tsuta` name | Lierre des Tōdō | 藤堂蔦 (とうどうづた) | Tōdō ivy |

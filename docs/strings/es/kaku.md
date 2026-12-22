@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `kaku` | Cuadrado | 角 (かく) | Square |
-| family `kaku` description | La forma básica de esta familia es «Cuadrado de esquinas cortadas». Motivos: Figura geométrica. | この系統の基本の紋は「隅切り角」です。題材は図形です。 | The base crest of this family is “Cut-corner square”. Motifs: Geometric shape. |
+| family `kaku` description | La forma básica de esta familia es «Cuadrado de esquinas cortadas». Temas: Figura geométrica. | この系統の基本の紋は「隅切り角」です。題材は図形です。 | The base crest of this family is “Cut-corner square”. Motifs: Geometric shape. |
 | `sumikiri-kaku` name | Cuadrado de esquinas cortadas | 隅切り角 (すみきりかく) | Cut-corner square |
 | `hakkaku-mochi` name | Octágono con apertura redonda | 八角持 (はっかくもち) | Octagon with a round opening |
 | `hira-kaku` name | Cuadrado de base horizontal | 平角 (ひらかく) | Flat square |

@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `fundo` | Poids de balance | 分銅 (ふんどう) | Scale weight |
-| family `fundo` description | La forme de base de cette famille est « Poids de balance ». Motifs : Outil. | この系統の基本の紋は「分銅」です。題材は道具です。 | The base crest of this family is “Scale weight”. Motifs: Tool. |
+| family `fundo` description | Forme de base de cette famille : Poids de balance. Motifs : Outil. | この系統の基本の紋は「分銅」です。題材は道具です。 | The base crest of this family is “Scale weight”. Motifs: Tool. |
 | `fundo` name | Poids de balance | 分銅 (ふんどう) | Scale weight |
 | `hana-fundo` name | Poids de balance fleuri | 花分銅 (はなふんどう) | Flower scale weight |
 | `maru-ni-hana-fundo` name | Poids de balance fleuri dans un cercle | 丸に花分銅 (まるにはなふんどう) | Flower scale weight in a circle |

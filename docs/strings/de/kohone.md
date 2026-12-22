@@ -9,7 +9,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-kohone` name | Drei Teichrosen | 三つ河骨 (みつこうほね) | Three spatterdocks |
 | `tsuru-kohone` name | Rankende Teichrose | 蔓河骨 (つるこうほね) | Vine spatterdock |
 | `hitotsu-kohone` name | Eine Teichrose | 一つ河骨 (ひとつこうほね) | One spatterdock |
-| `itsutsu-ura-kohone` name | Fünf Teichrosenblätter in Rückansicht | 五つ裏河骨 (いつつうらこうほね) | Five spatterdock leaves from behind |
+| `itsutsu-ura-kohone` name | Fünf Teichrosenblätter von hinten | 五つ裏河骨 (いつつうらこうほね) | Five spatterdock leaves from behind |
 | `maru-ni-mitsu-kohone` name | Drei Teichrosen im Kreis | 丸に三つ河骨 (まるにみつこうほね) | Three spatterdocks in a circle |
 | `maru-ni-hitotsu-kohone` name | Eine Teichrose im Kreis | 丸に一つ河骨 (まるにひとつこうほね) | One spatterdock in a circle |
 | `futatsu-tsuru-kohone` name | Zwei rankende Teichrosen | 二つ蔓河骨 (ふたつつるこうほね) | Two vine spatterdocks |

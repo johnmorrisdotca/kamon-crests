@@ -5,9 +5,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | zh-Hans | 日本語 | English |
 | --- | --- | --- | --- |
 | family `matsu` | 松 | 松 (まつ) | Pine |
-| family `matsu` description | 这一族的基本纹样是「一株松」。题材：树。 | この系統の基本の紋は「一つ松」です。題材は木です。 | The base crest of this family is “One pine”. Motifs: Tree. |
+| family `matsu` description | 这一类别的基本纹样是“一株松”。题材：树。 | この系統の基本の紋は「一つ松」です。題材は木です。 | The base crest of this family is “One pine”. Motifs: Tree. |
 | `hitotsu-matsu` name | 一株松 | 一つ松 (ひとつまつ) | One pine |
-| `maru-ni-sangai-matsu` name | 圆内三层松 | 丸に三階松 (まるにさんがいまつ) | Three-tiered pine in a circle |
+| `maru-ni-sangai-matsu` name | 圆框内的三层松 | 丸に三階松 (まるにさんがいまつ) | Three-tiered pine in a circle |
 | `mitsu-kuromatsu` name | 三株黑松 | 三つ黒松 (みつくろまつ) | Three black pines |
 | `mitsu-matsuba` name | 三簇弯曲的松针 | 三つ松葉 (みつまつば) | Three curved pine needles |
 | `mitsu-matsuba-matsukasa` name | 三簇松针与松果 | 三つ松葉松笠 (みつまつばまつかさ) | Three pine needles and cones |
@@ -17,8 +17,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tsunagi-matsuba` name | 相连的松针 | 繋ぎ松葉 (つなぎまつば) | Linked pine needles |
 | `yotsu-wari-matsu` name | 四等分的松 | 四つ割り松 (よつわりまつ) | Four divided pine sections |
 | `itsutsu-matsuba` name | 五簇松针 | 五つ松葉 (いつつまつば) | Five pine needles |
-| `matsuba-guruma` name | 松针轮 | 松葉車 (まつばぐるま) | Pine-needle wheel |
-| `maru-ni-hitotsu-matsu` name | 圆内一株松 | 丸に一つ松 (まるにひとつまつ) | One pine in a circle |
+| `matsuba-guruma` name | 松针车轮 | 松葉車 (まつばぐるま) | Pine-needle wheel |
+| `maru-ni-hitotsu-matsu` name | 圆框内的一株松 | 丸に一つ松 (まるにひとつまつ) | One pine in a circle |
 | `korin-sangai-matsu` name | 光琳三层松 | 光琳三階松 (こうりんさんがいまつ) | Kōrin three-tiered pine |
 | `kuro-matsu` name | 黑松 | 黒松 (くろまつ) | Black pine |
 | `maru-ni-hitotsu-matsuba` name | 圆框内的一簇松针 | 丸に一つ松葉 (まるにひとつまつば) | Single pine needle in a ring |

@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `asa` | Chanvre | 麻 (あさ) | Hemp |
-| family `asa` description | La forme de base de cette famille est « Feuille de chanvre ». Motifs : Herbes et feuilles. | この系統の基本の紋は「麻の葉」です。題材は草や葉です。 | The base crest of this family is “Hemp leaf”. Motifs: Grass and leaf. |
+| family `asa` description | Forme de base de cette famille : Feuille de chanvre. Motifs : Herbes et feuilles. | この系統の基本の紋は「麻の葉」です。題材は草や葉です。 | The base crest of this family is “Hemp leaf”. Motifs: Grass and leaf. |
 | `asa-no-ha` name | Feuille de chanvre | 麻の葉 (あさのは) | Hemp leaf |
 | `hoso-asa-no-ha` name | Feuille de chanvre élancée | 細麻の葉 (ほそあさのは) | Slender hemp leaf |
 | `nama-no-asa-no-ha-kuzushi` name | Feuille de chanvre naturelle stylisée | 生の麻の葉崩し (なまのあさのはくずし) | Stylized natural hemp leaf |

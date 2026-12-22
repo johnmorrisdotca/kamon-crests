@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `fundo` | Pesa de balanza | 分銅 (ふんどう) | Scale weight |
-| family `fundo` description | La forma básica de esta familia es «Pesa de balanza». Motivos: Herramienta. | この系統の基本の紋は「分銅」です。題材は道具です。 | The base crest of this family is “Scale weight”. Motifs: Tool. |
+| family `fundo` description | La forma básica de esta familia es «Pesa de balanza». Temas: Herramienta. | この系統の基本の紋は「分銅」です。題材は道具です。 | The base crest of this family is “Scale weight”. Motifs: Tool. |
 | `fundo` name | Pesa de balanza | 分銅 (ふんどう) | Scale weight |
 | `hana-fundo` name | Pesa de balanza floral | 花分銅 (はなふんどう) | Flower scale weight |
 | `maru-ni-hana-fundo` name | Pesa de balanza floral en un círculo | 丸に花分銅 (まるにはなふんどう) | Flower scale weight in a circle |

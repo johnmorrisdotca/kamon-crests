@@ -11,4 +11,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `neji-botan` name | Gedrehte Pfingstrose | 捻じ牡丹 (ねじぼたん) | Twisted peony |
 | `owari-botan` name | Große geteilte Pfingstrose | 大割り牡丹 (おおわりぼたん) | Large split peony |
 | `ura-botan` name | Pfingstrose von hinten | 裏牡丹 (うらぼたん) | Back-view peony |
-| `ura-kara-botan-bishi` name | Chinesische Pfingstrosenraute in Rückansicht | 裏唐牡丹菱 (うらからぼたんびし) | Back-view Chinese peony lozenge |
+| `ura-kara-botan-bishi` name | Chinesische Pfingstrosenraute von hinten | 裏唐牡丹菱 (うらからぼたんびし) | Back-view Chinese peony lozenge |

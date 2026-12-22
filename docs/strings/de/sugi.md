@@ -9,5 +9,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-ippon-sugi` name | Eine Zeder im Kreis | 丸に一本杉 (まるにいっぽんすぎ) | One cedar in a circle |
 | `itowa-ni-sugi` name | Zeder im Fadenring | 糸輪に杉 (いとわにすぎ) | Cedar in a thin ring |
 | `maru-ni-nihon-sugi` name | Zwei Zedern im Kreis | 丸に二本杉 (まるににほんすぎ) | Two cedars in a circle |
-| `sanbon-sugi` name | Drei Sicheltannen | 三本杉 (さんぼんすぎ) | Three cedars |
+| `sanbon-sugi` name | Drei Zedern | 三本杉 (さんぼんすぎ) | Three cedars |
 | `maru-ni-sanbon-sugi` name | Drei Zedern im Kreis | 丸に三本杉 (まるにさんぼんすぎ) | Three cedars in a circle |

@@ -18,5 +18,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-hanare-ken-katabami` name | Sauerklee mit abgesetzten Schwertern im Kreis | 丸に離れ剣片喰 (まるにはなれけんかたばみ) | Separated sword wood sorrel in a circle |
 | `maru-ni-hanare-ken-katabami` description | Drei breite Klingen wechseln sich mit drei herzförmigen Blättern ab. | 幅広い剣とハート形の葉を三つずつ交互に並べます。 | Three broad blades alternate with three heart-shaped leaves. |
 | `maru-ni-ken-katabami` name | Sauerklee mit Schwert im Kreis | 丸に剣片喰 (まるにけんかたばみ) | Sword wood sorrel in a circle |
-| `kokumochi-katabami` name | Sauerklee auf einer schwarzen Scheibe | 石持ち片喰 (こくもちかたばみ) | Wood sorrel on a black disc |
+| `kokumochi-katabami` name | Sauerklee auf schwarzer Scheibe | 石持ち片喰 (こくもちかたばみ) | Wood sorrel on a black disc |
 | `sakai-katabami` name | Sakai-Sauerklee | 酒井片喰 (さかいかたばみ) | Sakai wood sorrel |

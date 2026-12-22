@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | zh-Hans | 日本語 | English |
 | --- | --- | --- | --- |
 | family `yamagata` | 山形 | 山形 (やまがた) | Mountain form |
-| family `yamagata` description | 这一族的基本纹样是「圆框内的山路」。题材：山和地形。 | この系統の基本の紋は「丸に山道」です。題材は山や地形です。 | The base crest of this family is “Mountain path in a circle”. Motifs: Mountain and land. |
+| family `yamagata` description | 这一类别的基本纹样是“圆框内的山路”。题材：山和地形。 | この系統の基本の紋は「丸に山道」です。題材は山や地形です。 | The base crest of this family is “Mountain path in a circle”. Motifs: Mountain and land. |
 | `maru-ni-yamamichi` name | 圆框内的山路 | 丸に山道 (まるにやまみち) | Mountain path in a circle |
 | `yamagata` name | 山形 | 山形 (やまがた) | Mountain form |
 | `hana-yamagata` name | 花形山形 | 花山形 (はなやまがた) | Flower mountain form |

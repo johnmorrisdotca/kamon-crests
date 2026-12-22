@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `meyui` | Ojos anudados (meyui) | 目結 (めゆい) | Knot-eye |
-| family `meyui` description | La forma básica de esta familia es «Cuatro ojos». Motivos: Motivo, Figura geométrica. | この系統の基本の紋は「四つ目結」です。題材は模様、図形です。 | The base crest of this family is “Four eyes”. Motifs: Pattern, Geometric shape. |
+| family `meyui` description | La forma básica de esta familia es «Cuatro ojos». Temas: Motivo, Figura geométrica. | この系統の基本の紋は「四つ目結」です。題材は模様、図形です。 | The base crest of this family is “Four eyes”. Motifs: Pattern, Geometric shape. |
 | `yotsume-yui` name | Cuatro ojos | 四つ目結 (よつめゆい) | Four eyes |
 | `mitsume` name | Tres ojos | 三つ目 (みつめ) | Three eyes |
 | `hishi-yotsume` name | Cuatro ojos en rombo | 菱四つ目 (ひしよつめ) | Lozenge four eyes |
@@ -27,5 +27,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hosowa-ni-musubi-yotsume` name | Cuatro ojos anudados en un aro fino | 細輪に結び四つ目 (ほそわにむすびよつめ) | Knotted four eyes in a thin ring |
 | `maru-ni-yotsume` name | Cuatro ojos en un círculo | 丸に四つ目 (まるによつめ) | Four eyes in a circle |
 | `hira-yotsume` name | Cuatro ojos planos | 平四つ目 (ひらよつめ) | Flat four eyes |
-| `maru-ni-hira-yotsume` name | Cuatro ojos alineados en un círculo | 丸に平四つ目 (まるにひらよつめ) | Flat four eyes in a circle |
+| `maru-ni-hira-yotsume` name | Cuatro ojos planos en un círculo | 丸に平四つ目 (まるにひらよつめ) | Flat four eyes in a circle |
 | `chuwa-ni-mitsu-yotsume-bishi` name | Tres rombos de cuatro ojos en un aro medio | 中輪に三つ四つ目菱 (ちゅうわにみつよつめびし) | Three four-eye lozenges in a medium ring |

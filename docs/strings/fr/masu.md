@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `masu` | Boîte de mesure | 枡 (ます) | Measuring box |
-| family `masu` description | La forme de base de cette famille est « Boîte de mesure en contour ». Motifs : Récipient, Outil. | この系統の基本の紋は「陰の枡」です。題材は入れ物、道具です。 | The base crest of this family is “Outlined measuring box”. Motifs: Vessel, Tool. |
+| family `masu` description | Forme de base de cette famille : Boîte de mesure en contour. Motifs : Récipient, Outil. | この系統の基本の紋は「陰の枡」です。題材は入れ物、道具です。 | The base crest of this family is “Outlined measuring box”. Motifs: Vessel, Tool. |
 | `kage-no-masu` name | Boîte de mesure en contour | 陰の枡 (かげのます) | Outlined measuring box |
 | `chuwa-ni-masu` name | Boîte de mesure dans un anneau moyen | 中輪に枡 (ちゅうわにます) | Measuring box in a medium ring |
 | `chuwa-ni-mitsu-masu` name | Trois boîtes de mesure dans un anneau | 中三つ枡 (ちゅうみつます) | Three measuring boxes in a ring |

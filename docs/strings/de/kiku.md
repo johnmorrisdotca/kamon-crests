@@ -20,8 +20,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ura-giku` name | Chrysantheme von hinten | 裏菊 (うらぎく) | Chrysanthemum seen from behind |
 | `ura-kiku-bishi` name | Chrysanthemenraute von hinten | 裏菊菱 (うらぎくびし) | Lozenge chrysanthemum from behind |
 | `yae-uragiku` name | Gefüllte Chrysantheme von hinten | 八重裏菊 (やえうらぎく) | Double chrysanthemum from behind |
-| `kage-mitsu-wari-giku` name | Drei geteilte Chrysanthemen als Kontur | 陰三つ割り菊 (かげみつわりぎく) | Three split chrysanthemums in outline |
-| `kage-kiku-bishi` name | Chrysanthemenraute als Kontur | 陰菊菱 (かげきくびし) | Chrysanthemum lozenge in outline |
+| `kage-mitsu-wari-giku` name | Drei geteilte Chrysanthemen in Umrissform | 陰三つ割り菊 (かげみつわりぎく) | Three split chrysanthemums in outline |
+| `kage-kiku-bishi` name | Chrysanthemenraute in Umrissform | 陰菊菱 (かげきくびし) | Chrysanthemum lozenge in outline |
 | `hatsuki-kiku-bishi` name | Chrysanthemenraute mit Blättern | 葉付き菊菱 (はつききくびし) | Chrysanthemum lozenge with leaves |
 | `kaburo-yae-giku` name | Vielschichtige Chrysantheme mit hängenden Blütenblättern | 禿八重菊 (かぶろやえぎく) | Layered chrysanthemum with drooping petals |
 | `kiku-no-eda` name | Chrysanthemenzweig | 菊の枝 (きくのえだ) | Chrysanthemum branch |
@@ -33,9 +33,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-kiku-bishi` name | Drei Chrysanthemenrauten | 三つ菊菱 (みつきくびし) | Three chrysanthemum lozenges |
 | `mitsuba-giku` name | Dreiblättrige Chrysantheme | 三つ葉菊 (みつばぎく) | Three-leaf chrysanthemum |
 | `ouchi-kiku-guruma` name | Ōuchi-Chrysanthemenrad | 大内菊車 (おおうちきくぐるま) | Ōuchi chrysanthemum wheel |
-| `fusen-ryo-giku` name | Chrysantheme mit schwebender gemusterter Borte | 浮線綾菊 (ふせんりょうぎく) | Chrysanthemum with a floating figured border |
+| `fusen-ryo-giku` name | Chrysantheme mit schwebender Bordüre | 浮線綾菊 (ふせんりょうぎく) | Chrysanthemum with a floating figured border |
 | `maru-ni-juroku-yae-giku` name | Sechzehnblättrige Chrysantheme im Kreis | 丸に十六八重表菊 (まるにじゅうろくやえおもてぎく) | Sixteen-petal chrysanthemum in a circle |
-| `itowa-ni-kiku-bishi` name | Chrysanthemenraute im fadenfeinen Ring | 糸輪に菊菱 (いとわにきくびし) | Chrysanthemum lozenge in a thread ring |
+| `itowa-ni-kiku-bishi` name | Chrysanthemenraute im Fadenring | 糸輪に菊菱 (いとわにきくびし) | Chrysanthemum lozenge in a thread ring |
 | `maru-ni-kiku-bishi` name | Chrysanthemenraute im Kreis | 丸に菊菱 (まるにきくびし) | Chrysanthemum lozenge in a circle |
 | `maru-ni-futatsu-wari-kiku` name | Zwei halbe Chrysanthemen im Kreis | 丸に二つ割り菊 (まるにふたつわりぎく) | Two half chrysanthemums in a circle |
 | `kiku-zuru` name | Chrysanthemen-Kranich | 菊鶴 (きくづる) | Chrysanthemum crane |

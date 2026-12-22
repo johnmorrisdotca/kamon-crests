@@ -8,7 +8,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `hanabishi` description | Die Grundform dieser Familie ist „Blütenraute“. Motive: Blüte, Geometrische Form. | この系統の基本の紋は「花菱」です。題材は花、図形です。 | The base crest of this family is “Flower lozenge”. Motifs: Flower, Geometric shape. |
 | `hanabishi` name | Blütenraute | 花菱 (はなびし) | Flower lozenge |
 | `hanabishi-kuzushi` name | Frei gezeichnete Blütenraute | 花菱崩し (はなびしくずし) | Freely drawn flower lozenge |
-| `maru-ni-kikko-ni-hanabishi` name | Blütenraute im Sechseck mit Kreis | 丸に亀甲に花菱 (まるにきっこうにはなびし) | Flower lozenge in a hexagon in a circle |
+| `maru-ni-kikko-ni-hanabishi` name | Blütenraute im Sechseck im Kreis | 丸に亀甲に花菱 (まるにきっこうにはなびし) | Flower lozenge in a hexagon in a circle |
 | `musubi-hanabishi` name | Geknotete Blütenraute | 結び花菱 (むすびはなびし) | Knotted flower lozenge |
 | `shiho-hanabishi` name | Vierseitige Blütenraute | 四方花菱 (しほうはなびし) | Four-way flower lozenge |
 | `shiho-tsuru-hanabishi` name | Vierseitige Blütenraute mit Ranken | 四方蔓花菱 (しほうつるはなびし) | Four-way vine flower lozenge |
@@ -25,10 +25,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `itowa-ni-hanabishi` name | Blütenraute im Fadenring | 糸輪に花菱 (いとわにはなびし) | Flower lozenge in a thread ring |
 | `maru-ni-hanabishi` name | Blütenraute im Kreis | 丸に花菱 (まるにはなびし) | Flower lozenge in a circle |
 | `kikko-ni-hanabishi` name | Blütenraute im Sechseck | 亀甲に花菱 (きっこうにはなびし) | Flower lozenge in a hexagon |
-| `maru-ni-shiho-hanabishi` name | Allseitige Blütenraute im Kreis | 丸に四方花菱 (まるにしほうはなびし) | Four-way flower lozenge in a circle |
+| `maru-ni-shiho-hanabishi` name | Vierseitige Blütenraute im Kreis | 丸に四方花菱 (まるにしほうはなびし) | Four-way flower lozenge in a circle |
 | `maru-ni-oni-hanabishi` name | Grobe Blütenraute im Kreis | 丸に鬼花菱 (まるにおにはなびし) | Rough flower lozenge in a circle |
 | `wari-hanabishi` name | Geteilte Blütenraute | 割り花菱 (わりはなびし) | Split flower lozenge |
-| `itowa-ni-mitsumori-kikko-ni-hanabishi` name | Blütenraute in drei Sechsecken im fadenfeinen Ring | 糸輪に三つ盛り亀甲に花菱 (いとわにみつもりきっこうにはなびし) | Flower lozenge in three hexagons in a thread ring |
+| `itowa-ni-mitsumori-kikko-ni-hanabishi` name | Blütenraute in drei Sechsecken im Fadenring | 糸輪に三つ盛り亀甲に花菱 (いとわにみつもりきっこうにはなびし) | Flower lozenge in three hexagons in a thread ring |
 | `maru-ni-mitsumori-kikko-ni-hanabishi` name | Blütenraute in drei Sechsecken im Kreis | 丸に三つ盛り亀甲に花菱 (まるにみつもりきっこうにはなびし) | Flower lozenge in three hexagons in a circle |
 | `mitsumori-kikko-ni-hanabishi` name | Blütenraute in drei Sechsecken | 三つ盛り亀甲に花菱 (みつもりきっこうにはなびし) | Flower lozenge in three hexagons |
 | `yotsu-hanabishi` name | Vier Blütenrauten | 四つ花菱 (よつはなびし) | Four flower lozenges |

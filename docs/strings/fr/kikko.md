@@ -5,9 +5,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `kikko` | Carapace de tortue | 亀甲 (きっこう) | Tortoise shell |
-| family `kikko` description | La forme de base de cette famille est « Carapace de tortue ». Motifs : Motif, Forme géométrique. | この系統の基本の紋は「亀甲」です。題材は模様、図形です。 | The base crest of this family is “Tortoise shell”. Motifs: Pattern, Geometric shape. |
+| family `kikko` description | Forme de base de cette famille : Carapace de tortue. Motifs : Motif, Forme géométrique. | この系統の基本の紋は「亀甲」です。題材は模様、図形です。 | The base crest of this family is “Tortoise shell”. Motifs: Pattern, Geometric shape. |
 | `kikko` name | Carapace de tortue | 亀甲 (きっこう) | Tortoise shell |
-| `chuwa-ni-wari-kikko` name | Carapace de tortue fendue dans un anneau moyen | 中輪に割り亀甲 (ちゅうわにわりきっこう) | Split tortoise shell in a medium ring |
+| `chuwa-ni-wari-kikko` name | Carapace de tortue divisée dans un anneau moyen | 中輪に割り亀甲 (ちゅうわにわりきっこう) | Split tortoise shell in a medium ring |
 | `kikko-hanabishi` name | Losange fleuri en rond et carapace de tortue | 亀甲花菱 (きっこうはなびし) | Flower lozenge in a roundel and tortoise shell |
 | `sorikata-kikko-kuzushi` name | Carapace de tortue ouverte et courbe | 反り形亀甲崩し (そりかたきっこうくずし) | Open curved tortoise shell |
 | `uneri-kikko` name | Carapace de tortue ondulante | うねり亀甲 (うねりきっこう) | Winding tortoise shell |

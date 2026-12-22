@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `kuginuki` | Arrache-clou | 釘抜 (くぎぬき) | Nail puller |
-| family `kuginuki` description | La forme de base de cette famille est « Arrache-clou ». Motifs : Outil. | この系統の基本の紋は「釘抜」です。題材は道具です。 | The base crest of this family is “Nail-puller”. Motifs: Tool. |
+| family `kuginuki` description | Forme de base de cette famille : Arrache-clou. Motifs : Outil. | この系統の基本の紋は「釘抜」です。題材は道具です。 | The base crest of this family is “Nail-puller”. Motifs: Tool. |
 | `kuginuki` name | Arrache-clou | 釘抜 (くぎぬき) | Nail-puller |
 | `uchishime-kannuki` name | Arrache-clou traversé par une barre enfoncée | 打ち締め環抜き (うちしめかんぬき) | Nail puller with a bar driven through |
 | `maru-ni-kuginuki` name | Arrache-clou dans un cercle | 丸に釘抜 (まるにくぎぬき) | Nail-puller in a circle |

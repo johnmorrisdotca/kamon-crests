@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `meyui` | Œil noué | 目結 (めゆい) | Knot-eye |
-| family `meyui` description | La forme de base de cette famille est « Quatre yeux ». Motifs : Motif, Forme géométrique. | この系統の基本の紋は「四つ目結」です。題材は模様、図形です。 | The base crest of this family is “Four eyes”. Motifs: Pattern, Geometric shape. |
+| family `meyui` description | Forme de base de cette famille : Quatre yeux. Motifs : Motif, Forme géométrique. | この系統の基本の紋は「四つ目結」です。題材は模様、図形です。 | The base crest of this family is “Four eyes”. Motifs: Pattern, Geometric shape. |
 | `yotsume-yui` name | Quatre yeux | 四つ目結 (よつめゆい) | Four eyes |
 | `mitsume` name | Trois yeux | 三つ目 (みつめ) | Three eyes |
 | `hishi-yotsume` name | Quatre yeux en losange | 菱四つ目 (ひしよつめ) | Lozenge four eyes |

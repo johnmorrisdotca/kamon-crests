@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `hikiryo` | Barre | 引両 (ひきりょう) | Bar |
-| family `hikiryo` description | La forme de base de cette famille est « Deux barres ». Motifs : Motif, Forme géométrique. | この系統の基本の紋は「二つ引両」です。題材は模様、図形です。 | The base crest of this family is “Two bars”. Motifs: Pattern, Geometric shape. |
+| family `hikiryo` description | Forme de base de cette famille : Deux barres. Motifs : Motif, Forme géométrique. | この系統の基本の紋は「二つ引両」です。題材は模様、図形です。 | The base crest of this family is “Two bars”. Motifs: Pattern, Geometric shape. |
 | `futatsu-hikiryo` name | Deux barres | 二つ引両 (ふたつひきりょう) | Two bars |
 | `maru-ni-hitotsu-hikiryo` name | Une barre dans un cercle | 丸に一つ引両 (まるにひとつひきりょう) | One bar in a circle |
 | `mitsu-hikiryo` name | Trois barres | 三つ引両 (みつひきりょう) | Three bars |

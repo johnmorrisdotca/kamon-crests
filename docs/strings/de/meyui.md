@@ -23,9 +23,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tsunagi-kokonotsume` name | Neun verbundene Knotenaugen | 繋ぎ九つ目 (つなぎここのつめ) | Linked nine eyes |
 | `juroku-me` name | Sechzehn Knotenaugen | 十六目 (じゅうろくめ) | Sixteen eyes |
 | `maru-ni-sumitate-yotsume` name | Vier Knotenaugen über Eck im Kreis | 丸に隅立て四つ目 (まるにすみたてよつめ) | Four eyes on their corners in a circle |
-| `maru-ni-mitsume` name | Drei Augen im Kreis | 丸に三つ目 (まるにみつめ) | Three eyes in a circle |
+| `maru-ni-mitsume` name | Drei Knotenaugen im Kreis | 丸に三つ目 (まるにみつめ) | Three eyes in a circle |
 | `hosowa-ni-musubi-yotsume` name | Vier geknüpfte Knotenaugen im dünnen Ring | 細輪に結び四つ目 (ほそわにむすびよつめ) | Knotted four eyes in a thin ring |
 | `maru-ni-yotsume` name | Vier Knotenaugen im Kreis | 丸に四つ目 (まるによつめ) | Four eyes in a circle |
 | `hira-yotsume` name | Vier flache Knotenaugen | 平四つ目 (ひらよつめ) | Flat four eyes |
-| `maru-ni-hira-yotsume` name | Vier gerade stehende Augen im Kreis | 丸に平四つ目 (まるにひらよつめ) | Flat four eyes in a circle |
+| `maru-ni-hira-yotsume` name | Vier flache Knotenaugen im Kreis | 丸に平四つ目 (まるにひらよつめ) | Flat four eyes in a circle |
 | `chuwa-ni-mitsu-yotsume-bishi` name | Drei Vier-Augen-Rauten im mittleren Ring | 中輪に三つ四つ目菱 (ちゅうわにみつよつめびし) | Three four-eye lozenges in a medium ring |

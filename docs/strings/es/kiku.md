@@ -5,12 +5,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
 | family `kiku` | Crisantemo | 菊 (きく) | Chrysanthemum |
-| family `kiku` description | La forma básica de esta familia es «Crisantemo doble de dieciséis pétalos». Motivos: Flor. | この系統の基本の紋は「十六八重表菊」です。題材は花です。 | The base crest of this family is “Sixteen-petal chrysanthemum”. Motifs: Flower. |
+| family `kiku` description | La forma básica de esta familia es «Crisantemo doble de dieciséis pétalos». Temas: Flor. | この系統の基本の紋は「十六八重表菊」です。題材は花です。 | The base crest of this family is “Sixteen-petal chrysanthemum”. Motifs: Flower. |
 | `juroku-yae-giku` name | Crisantemo doble de dieciséis pétalos | 十六八重表菊 (じゅうろくやえおもてぎく) | Sixteen-petal chrysanthemum |
 | `hashiki-giku` name | Crisantemo sobre hojas | 葉敷き菊 (はしきぎく) | Chrysanthemum on leaves |
 | `kiku-eda-maru` name | Círculo de rama de crisantemo | 菊枝丸 (きくえだまる) | Chrysanthemum branch round |
 | `kiku-no-maru` name | Círculo de crisantemo | 菊の丸 (きくのまる) | Chrysanthemum round |
-| `maru-ni-mitsu-wari-giku` name | Tres crisantemos partidos en un círculo | 丸に三つ割り菊 (まるにみつわりぎく) | Three split chrysanthemums in a circle |
+| `maru-ni-mitsu-wari-giku` name | Tres crisantemos divididos en un círculo | 丸に三つ割り菊 (まるにみつわりぎく) | Three split chrysanthemums in a circle |
 | `mitsu-wari-giku` name | Tres crisantemos divididos | 三つ割り菊 (みつわりぎく) | Three split chrysanthemums |
 | `juroku-uragiku` name | Crisantemo de dieciséis pétalos visto por detrás | 十六裏菊 (じゅうろくうらぎく) | Sixteen-petal chrysanthemum from behind |
 | `kiku-bishi` name | Rombo de crisantemo | 菊菱 (きくびし) | Chrysanthemum lozenge |
@@ -20,7 +20,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ura-giku` name | Crisantemo visto por detrás | 裏菊 (うらぎく) | Chrysanthemum seen from behind |
 | `ura-kiku-bishi` name | Rombo de crisantemo visto por detrás | 裏菊菱 (うらぎくびし) | Lozenge chrysanthemum from behind |
 | `yae-uragiku` name | Crisantemo doble visto por detrás | 八重裏菊 (やえうらぎく) | Double chrysanthemum from behind |
-| `kage-mitsu-wari-giku` name | Tres crisantemos partidos en contorno | 陰三つ割り菊 (かげみつわりぎく) | Three split chrysanthemums in outline |
+| `kage-mitsu-wari-giku` name | Tres crisantemos divididos, en contorno | 陰三つ割り菊 (かげみつわりぎく) | Three split chrysanthemums in outline |
 | `kage-kiku-bishi` name | Rombo de crisantemo en contorno | 陰菊菱 (かげきくびし) | Chrysanthemum lozenge in outline |
 | `hatsuki-kiku-bishi` name | Rombo de crisantemo con hojas | 葉付き菊菱 (はつききくびし) | Chrysanthemum lozenge with leaves |
 | `kaburo-yae-giku` name | Crisantemo en capas con pétalos caídos | 禿八重菊 (かぶろやえぎく) | Layered chrysanthemum with drooping petals |
@@ -33,9 +33,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-kiku-bishi` name | Tres rombos de crisantemo | 三つ菊菱 (みつきくびし) | Three chrysanthemum lozenges |
 | `mitsuba-giku` name | Crisantemo de tres hojas | 三つ葉菊 (みつばぎく) | Three-leaf chrysanthemum |
 | `ouchi-kiku-guruma` name | Rueda de crisantemo de los Ōuchi | 大内菊車 (おおうちきくぐるま) | Ōuchi chrysanthemum wheel |
-| `fusen-ryo-giku` name | Crisantemo con cenefa flotante labrada | 浮線綾菊 (ふせんりょうぎく) | Chrysanthemum with a floating figured border |
-| `maru-ni-juroku-yae-giku` name | Crisantemo de dieciséis pétalos en un círculo | 丸に十六八重表菊 (まるにじゅうろくやえおもてぎく) | Sixteen-petal chrysanthemum in a circle |
-| `itowa-ni-kiku-bishi` name | Rombo de crisantemo en un anillo filiforme | 糸輪に菊菱 (いとわにきくびし) | Chrysanthemum lozenge in a thread ring |
+| `fusen-ryo-giku` name | Crisantemo con borde de línea flotante | 浮線綾菊 (ふせんりょうぎく) | Chrysanthemum with a floating figured border |
+| `maru-ni-juroku-yae-giku` name | Crisantemo doble de dieciséis pétalos en un círculo | 丸に十六八重表菊 (まるにじゅうろくやえおもてぎく) | Sixteen-petal chrysanthemum in a circle |
+| `itowa-ni-kiku-bishi` name | Rombo de crisantemo en un aro de hilo | 糸輪に菊菱 (いとわにきくびし) | Chrysanthemum lozenge in a thread ring |
 | `maru-ni-kiku-bishi` name | Rombo de crisantemo en un círculo | 丸に菊菱 (まるにきくびし) | Chrysanthemum lozenge in a circle |
 | `maru-ni-futatsu-wari-kiku` name | Dos medios crisantemos en un círculo | 丸に二つ割り菊 (まるにふたつわりぎく) | Two half chrysanthemums in a circle |
 | `kiku-zuru` name | Grulla de crisantemo | 菊鶴 (きくづる) | Chrysanthemum crane |

@@ -49,9 +49,9 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `sword-leaf` | 澤瀉 | 沢瀉 | Water plantain |
 | part `oak` | 槲樹 | 柏 | Oak |
 | part `bamboo-grass` | 細竹 | 笹 | Bamboo grass |
-| part `bamboo` | Bamboo | 竹 | Bamboo |
-| part `palm` | Palm | 棕櫚 | Palm |
-| part `bulbul` | Bulbul | 鵯 | Bulbul |
+| part `bamboo` | 竹 | 竹 | Bamboo |
+| part `palm` | 棕櫚 | 棕櫚 | Palm |
+| part `bulbul` | 鵯 | 鵯 | Bulbul |
 | part `dianthus` | 瞿麥 | 撫子 | Pink (dianthus) |
 | part `china-pink` | 石竹 | 石竹 | China pink |
 | part `tea-fruit` | 茶籽 | 茶の実 | Tea fruit |
@@ -84,19 +84,19 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `chili-pepper` | 辣椒 | 唐辛子 | Chili pepper |
 | part `mistletoe` | 槲寄生 | 寄生木 | Mistletoe |
 | part `kerria` | 棣棠 | 山吹 | Kerria |
-| part `basho-leaf` | Banana leaf | 芭蕉 | Banana leaf |
-| part `daikon` | Daikon radish | 大根 | Daikon radish |
-| part `eggplant` | Eggplant | 茄子 | Eggplant |
-| part `woven-ribbon` | Woven-ribbon pattern | 浮線綾 | Woven-ribbon pattern |
-| part `spiny-lobster` | Spiny lobster | 伊勢海老 | Spiny lobster |
-| part `swallow` | Swallow | 燕 | Swallow |
+| part `basho-leaf` | 芭蕉葉 | 芭蕉 | Banana leaf |
+| part `daikon` | 白蘿蔔 | 大根 | Daikon radish |
+| part `eggplant` | 茄子 | 茄子 | Eggplant |
+| part `woven-ribbon` | 浮線綾紋 | 浮線綾 | Woven-ribbon pattern |
+| part `spiny-lobster` | 日本龍蝦 | 伊勢海老 | Spiny lobster |
+| part `swallow` | 燕 | 燕 | Swallow |
 | part `rock-iris` | 燕子花 | 杜若 | Rock iris |
 | part `orchid` | 蘭 | 蘭 | Orchid |
 | part `paper-mulberry` | 構樹葉 | 梶の葉 | Paper-mulberry leaf |
 | part `tortoise-shell` | 龜甲紋 | 亀甲 | Tortoise shell |
 | part `shell` | 貝殼 | 貝 | Shell |
 | part `butterfly` | 鳳蝶 | 蝶 | Swallowtail butterfly |
-| part `dragon` | Dragon | 竜 | Dragon |
+| part `dragon` | 龍 | 竜 | Dragon |
 | part `dragonfly` | 蜻蜓 | 蜻蛉 | Dragonfly |
 | part `rabbit` | 兔 | 兎 | Rabbit |
 | part `goose` | 雁 | 雁金 | Wild goose |
@@ -104,24 +104,24 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `turtle` | 龜 | 亀 | Turtle |
 | part `sparrow` | 雀 | 雀 | Sparrow |
 | part `plover` | 鴴（千鳥） | 千鳥 | Plover |
-| part `dove` | Dove | 鳩 | Dove |
+| part `dove` | 鴿 | 鳩 | Dove |
 | part `crane` | 鶴 | 鶴 | Crane |
-| part `phoenix` | Phoenix | 鳳凰 | Phoenix |
-| part `hawk` | Hawk | 鷹 | Hawk |
-| part `perch` | Perch | 止まり木 | Perch |
+| part `phoenix` | 鳳凰 | 鳳凰 | Phoenix |
+| part `hawk` | 鷹 | 鷹 | Hawk |
+| part `perch` | 棲桿 | 止まり木 | Perch |
 | part `tomoe` | 巴紋 | 巴 | Tomoe |
 | part `hawk-feather` | 鷹羽 | 鷹の羽 | Hawk feather |
 | part `sword` | 劍 | 剣 | Sword |
 | part `arrow` | 箭 | 矢 | Arrow |
 | part `arrow-nock` | 箭括 | 矢筈 | Arrow nock |
 | part `hood` | 頭巾 | 頭巾 | Hood |
-| part `eboshi-cap` | Court cap | 烏帽子 | Court cap |
-| part `kabuto-helmet` | Helmet | 兜 | Helmet |
+| part `eboshi-cap` | 烏帽子 | 烏帽子 | Court cap |
+| part `kabuto-helmet` | 頭盔 | 兜 | Helmet |
 | part `fire-bell` | 火警鐘 | 半鐘 | Fire bell |
 | part `conical-hat` | 斗笠 | 笠 | Conical hat |
 | part `umbrella` | 傘 | 傘 | Umbrella |
 | part `round-fan` | 團扇 | 団扇 | Round fan |
-| part `war-fan` | War fan | 軍配 | War fan |
+| part `war-fan` | 軍配扇 | 軍配 | War fan |
 | part `kara-uchiwa` | 唐團扇 | 唐団扇 | Chinese round fan |
 | part `fan` | 摺扇 | 扇 | Folding fan |
 | part `wheel` | 車輪 | 車 | Cart wheel |
@@ -171,11 +171,11 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `dharma-wheel` | 輪寶 | 輪宝 | Dharma wheel |
 | part `nail-puller` | 起釘器 | 釘抜 | Nail-puller |
 | part `knot` | 繩結 | 結び | Knot |
-| part `spear` | Spear | 槍 | Spear |
+| part `spear` | 長矛 | 槍 | Spear |
 | part `axe` | 鉞 | 鉞 | Battle axe |
 | part `helmet-horn` | 鍬形盔飾 | 鍬形 | Helmet horns |
 | part `mountain-path` | 山道 | 山道 | Mountain path |
-| part `mount-fuji` | Mount Fuji | 富士 | Mount Fuji |
+| part `mount-fuji` | 富士山 | 富士 | Mount Fuji |
 | part `lightning` | 雷紋 | 稲妻 | Lightning |
 | part `stream` | 流水 | 流水 | Flowing water |
 | part `wave` | 波浪 | 波 | Wave |
@@ -199,7 +199,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `sho-no-ji` | 「小」字形 | 小の字 | Character small |
 | part `san-no-ji` | 「三」字形 | 三の字 | Character three |
 | part `hon-no-ji` | 「本」字形 | 本の字 | Character origin |
-| part `i-no-ji` | Hiragana i | いの字 | Hiragana i |
+| part `i-no-ji` | 「い」字形 | いの字 | Hiragana i |
 | part `yama-no-ji` | 「山」字形 | 山の字 | Character mountain |
 | part `star` | 星 | 星 | Star |
 | part `diamond` | 菱形 | 菱 | Diamond |

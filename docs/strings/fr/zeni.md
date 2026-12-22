@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `zeni` | Pièce de monnaie | 銭 (ぜに) | Coin |
-| family `zeni` description | La forme de base de cette famille est « Six pièces ». Motifs : Objet. | この系統の基本の紋は「六文銭」です。題材は物です。 | The base crest of this family is “Six coins”. Motifs: Object. |
+| family `zeni` description | Forme de base de cette famille : Six pièces. Motifs : Objet. | この系統の基本の紋は「六文銭」です。題材は物です。 | The base crest of this family is “Six coins”. Motifs: Object. |
 | `roku-mon-sen` name | Six pièces | 六文銭 (ろくもんせん) | Six coins |
 | `eiraku-sen` name | Pièce Yongle | 永楽銭 (えいらくせん) | Yongle coin |
 | `ni-mon-sen` name | Deux pièces | 二文銭 (にもんせん) | Two coins |

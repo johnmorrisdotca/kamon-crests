@@ -33,4 +33,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `igeta-ogi` name | Faltfächer im Brunnenrahmen | 井桁扇 (いげたおうぎ) | Folding fans in a well frame |
 | `akita-hana-ogi` name | Akita-Blütenfächer | 秋田花扇 (あきたはなおうぎ) | Akita flower fan |
 | `hinomaru-ogi` name | Fächer mit Sonnenscheibe | 日の丸扇 (ひのまるおうぎ) | Sun-disc fan |
-| `maru-ni-hinomaru-ogi` name | Sonnenscheibenfächer im Kreis | 丸に日の丸扇 (まるにひのまるおうぎ) | Sun-disc fan in a circle |
+| `maru-ni-hinomaru-ogi` name | Fächer mit Sonnenscheibe im Kreis | 丸に日の丸扇 (まるにひのまるおうぎ) | Sun-disc fan in a circle |

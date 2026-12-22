@@ -14,11 +14,11 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-kumai-zasa` name | Neun Zwergbambusblätter im Kreis | 丸に九枚笹 (まるにくまいざさ) | Nine bamboo-grass leaves in a circle |
 | `yukimochi-kuma-zasa` name | Schneebedeckter Bären-Zwergbambus | 雪持ち熊笹 (ゆきもちくまざさ) | Snow-laden bear bamboo grass |
 | `yukimochi-ne-zasa` name | Schneebedeckter Wurzel-Zwergbambus | 雪持ち根笹 (ゆきもちねざさ) | Snow-laden root bamboo grass |
-| `maru-ni-yukimochi-ne-zasa` name | Schneebedeckter Zwergbambus mit Wurzeln im Kreis | 丸に雪持ち根笹 (まるにゆきもちねざさ) | Snow-laden root bamboo grass in a circle |
+| `maru-ni-yukimochi-ne-zasa` name | Schneebedeckter Wurzel-Zwergbambus im Kreis | 丸に雪持ち根笹 (まるにゆきもちねざさ) | Snow-laden root bamboo grass in a circle |
 | `maru-ni-mitsu-sasa` name | Drei Zwergbambuszweige im Kreis | 丸に三つ笹 (まるにみつささ) | Three bamboo-grass sprays in a circle |
 | `musubi-sasa` name | Geknotete Zwergbambusblätter | 結び笹 (むすびささ) | Tied bamboo-grass leaves |
 | `sasa-bishi` name | Zwergbambusraute | 笹菱 (ささびし) | Bamboo-grass lozenge |
-| `maru-ni-kumai-zasa-kuzushi` name | Stilisierte neun Zwergbambusblätter im Kreis | 丸に九枚笹崩し (まるにくまいざさくずし) | Stylized nine bamboo-grass leaves in a ring |
+| `maru-ni-kumai-zasa-kuzushi` name | Neun stilisierte Zwergbambusblätter im Kreis | 丸に九枚笹崩し (まるにくまいざさくずし) | Stylized nine bamboo-grass leaves in a ring |
 | `rokkaku-kumai-zasa` name | Neun Zwergbambusblätter im Sechseck | 六角九枚笹 (ろっかくくまいざさ) | Nine bamboo-grass leaves in a hexagon |
 | `kamei-zasa` name | Kamei-Zwergbambus | 亀井笹 (かめいざさ) | Kamei bamboo grass |
 | `maru-ni-kiri-take-zasa` name | Geschnittener Bambus und Zwergbambus im Kreis | 丸に切竹笹 (まるにきりたけざさ) | Cut bamboo and bamboo grass in a circle |

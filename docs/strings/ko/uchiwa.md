@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | ko | 日本語 | English |
 | --- | --- | --- | --- |
 | family `uchiwa` | 둥근 부채 | 団扇 (うちわ) | Round fan |
-| family `uchiwa` description | 이 계열의 기본 무늬는 ‘둥근 부채’입니다. 소재는 물건입니다. | この系統の基本の紋は「団扇」です。題材は物です。 | The base crest of this family is “Round fan”. Motifs: Object. |
+| family `uchiwa` description | 이 계통의 기본 무늬는 ‘둥근 부채’입니다. 소재는 물건입니다. | この系統の基本の紋は「団扇」です。題材は物です。 | The base crest of this family is “Round fan”. Motifs: Object. |
 | `uchiwa` name | 둥근 부채 | 団扇 (うちわ) | Round fan |
 | `ha-uchiwa` name | 깃털 부채 | 羽団扇 (はうちわ) | Feather fan |
 | `hitotsu-kara-uchiwa` name | 당풍 둥근 부채 하나 | 一つ唐団扇 (ひとつからうちわ) | One Chinese round fan |

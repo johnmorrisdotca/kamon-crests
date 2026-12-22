@@ -5,10 +5,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | ko | 日本語 | English |
 | --- | --- | --- | --- |
 | family `kaku` | 네모 | 角 (かく) | Square |
-| family `kaku` description | 이 계열의 기본 무늬는 ‘모서리를 깎은 네모’입니다. 소재는 기하학 도형입니다. | この系統の基本の紋は「隅切り角」です。題材は図形です。 | The base crest of this family is “Cut-corner square”. Motifs: Geometric shape. |
+| family `kaku` description | 이 계통의 기본 무늬는 ‘모서리를 깎은 네모’입니다. 소재는 기하학 도형입니다. | この系統の基本の紋は「隅切り角」です。題材は図形です。 | The base crest of this family is “Cut-corner square”. Motifs: Geometric shape. |
 | `sumikiri-kaku` name | 모서리를 깎은 네모 | 隅切り角 (すみきりかく) | Cut-corner square |
 | `hakkaku-mochi` name | 둥근 구멍이 있는 팔각 | 八角持 (はっかくもち) | Octagon with a round opening |
-| `hira-kaku` name | 수평으로 놓인 사각형 | 平角 (ひらかく) | Flat square |
+| `hira-kaku` name | 납작한 네모 | 平角 (ひらかく) | Flat square |
 | `hizumi-kaku-ni-san` name | 일그러진 네모 안의 세 줄 | 歪み角に三 (ひずみかくにさん) | Three bars in a warped square |
 | `kakuiri-kaku` name | 계단 모서리 네모 | 角入り角 (かくいりかく) | Square with stepped corners |
 | `oriiri-kaku` name | 안으로 접은 네모 | 折り入り角 (おりいりかく) | Folded-in square |

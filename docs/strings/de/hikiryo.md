@@ -10,7 +10,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-hitotsu-hikiryo` name | Ein Balken im Kreis | 丸に一つ引両 (まるにひとつひきりょう) | One bar in a circle |
 | `mitsu-hikiryo` name | Drei Balken | 三つ引両 (みつひきりょう) | Three bars |
 | `ni-hikiryo` name | Zwei Balken im Kreis | 丸に二つ引両 (まるにふたつひきりょう) | Two bars in a circle |
-| `nanatsuwari-futatsu-hikiryo` name | Zwei Balken im siebenteiligen Ring | 七つ割り二つ引両 (ななつわりふたつひきりょう) | Two bars in a ring, divided in seven |
+| `nanatsuwari-futatsu-hikiryo` name | Zwei Balken im Ring, in Siebenteilung | 七つ割り二つ引両 (ななつわりふたつひきりょう) | Two bars in a ring, divided in seven |
 | `maru-ni-hanare-mitsu-hikiryo` name | Drei getrennte Balken im Kreis | 丸に離れ三つ引両 (まるにはなれみつひきりょう) | Three separate bars in a circle |
 | `maru-ni-mitsu-hikiryo` name | Drei Balken im Kreis | 丸に三つ引両 (まるにみつひきりょう) | Three bars in a circle |
 | `maru-ni-tate-futatsu-hikiryo` name | Zwei senkrechte Balken im Kreis | 丸に竪二つ引両 (まるにたてふたつひきりょう) | Two upright bars in a circle |

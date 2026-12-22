@@ -5,18 +5,18 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | Where | fr | 日本語 | English |
 | --- | --- | --- | --- |
 | family `hishi` | Losange | 菱 (ひし) | Lozenge |
-| family `hishi` description | La forme de base de cette famille est « Losange unique ». Motifs : Forme géométrique. | この系統の基本の紋は「一つ菱」です。題材は図形です。 | The base crest of this family is “Single lozenge”. Motifs: Geometric shape. |
+| family `hishi` description | Forme de base de cette famille : Losange unique. Motifs : Forme géométrique. | この系統の基本の紋は「一つ菱」です。題材は図形です。 | The base crest of this family is “Single lozenge”. Motifs: Geometric shape. |
 | `hitotsu-bishi` name | Losange unique | 一つ菱 (ひとつびし) | Single lozenge |
 | `dai-hishi` name | Losange cranté | だい菱 (だいひし) | Notched lozenge |
 | `i-no-ji-bishi` name | Losange avec le caractère イ | イの字菱 (いのじびし) | Lozenge of the character イ |
 | `kage-matsukawa-bishi` name | Losange en écorce de pin, en contour | 陰松皮菱 (かげまつかわびし) | Pine-bark lozenge in outline |
-| `sandan-matsukawa-bishi` name | Losange d’écorce de pin à trois étages | 三段松皮菱 (さんだんまつかわびし) | Three-tier pine-bark lozenge |
+| `sandan-matsukawa-bishi` name | Losange en écorce de pin à trois étages | 三段松皮菱 (さんだんまつかわびし) | Three-tier pine-bark lozenge |
 | `matsukawa-bishi` name | Losange en écorce de pin | 松皮菱 (まつかわびし) | Pine-bark lozenge |
-| `mitsu-matsukawa-bishi-solid` name | Trois losanges d’écorce de pin formant un cube | 三つ松皮菱（立体） (みつまつかわびし) | Three pine-bark lozenges in a cube |
+| `mitsu-matsukawa-bishi-solid` name | Trois losanges en écorce de pin formant un cube | 三つ松皮菱（立体） (みつまつかわびし) | Three pine-bark lozenges in a cube |
 | `uke-bishi` name | Losange dans quatre crochets | うけ菱 (うけびし) | Lozenge in four hooks |
 | `itsutsu-matsukawa-bishi` name | Cinq losanges en écorce de pin | 五つ松皮菱 (いつつまつかわびし) | Five pine-bark lozenges |
 | `maru-ni-hitotsu-bishi` name | Losange unique dans un cercle | 丸に一つ菱 (まるにひとつびし) | Single lozenge in a circle |
-| `maru-ni-matsukawa-bishi` name | Losange d’écorce de pin dans un cercle | 丸に松皮菱 (まるにまつかわびし) | Pine-bark lozenge in a circle |
+| `maru-ni-matsukawa-bishi` name | Losange en écorce de pin dans un cercle | 丸に松皮菱 (まるにまつかわびし) | Pine-bark lozenge in a circle |
 | `maru-ni-sori-bishi` name | Losange courbe dans un cercle | 丸に反り菱 (まるにそりびし) | Curved lozenge in a circle |
 | `chigai-bishi` name | Deux anneaux de losanges liés | 違い菱 (ちがいびし) | Two linked lozenge rings |
 | `futatsu-bishi` name | Deux losanges | 二つ菱 (ふたつびし) | Two lozenges |
@@ -24,7 +24,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsumori-sangai-bishi` name | Trois losanges à trois étages réunis | 三つ盛り三階菱 (みつもりさんがいびし) | Three gathered three-tier lozenges |
 | `sangai-bishi` name | Losange à trois étages | 三階菱 (さんがいびし) | Three-storey lozenge |
 | `kasane-sangai-bishi` name | Losange à trois étages superposés | 重ね三階菱 (かさねさんがいびし) | Stacked three-storey lozenge |
-| `maru-ni-kasane-sangai-bishi` name | Losanges superposés à trois étages dans un cercle | 丸に重ね三階菱 (まるにかさねさんがいびし) | Stacked three-storey lozenge in a circle |
+| `maru-ni-kasane-sangai-bishi` name | Losange à trois étages superposés dans un cercle | 丸に重ね三階菱 (まるにかさねさんがいびし) | Stacked three-storey lozenge in a circle |
 | `takeda-bishi` name | Losanges des Takeda | 武田菱 (たけだびし) | Takeda lozenges |
 | `wari-bishi` name | Losange divisé | 割菱 (わりびし) | Split lozenge |
 | `maru-ni-wari-bishi` name | Losange divisé dans un cercle | 丸に割菱 (まるにわりびし) | Split lozenge in a circle |
