@@ -82,6 +82,7 @@ export default {
     "nagato-omodaka": "나가토 벗풀",
     "mitsu-omodaka": "벗풀 셋",
     "mitsu-tachi-omodaka": "세운 벗풀 셋",
+    "mitsumori-omodaka": "모아 놓은 벗풀 셋",
     "mizu-omodaka": "흐르는 물속의 벗풀",
     "momiji": "단풍잎",
     "eda-momiji": "단풍 가지",

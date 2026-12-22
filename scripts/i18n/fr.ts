@@ -82,6 +82,7 @@ export default {
     "nagato-omodaka": "Sagittaire de Nagato",
     "mitsu-omodaka": "Trois sagittaires",
     "mitsu-tachi-omodaka": "Trois sagittaires dressées",
+    "mitsumori-omodaka": "Trois sagittaires groupées",
     "mizu-omodaka": "Sagittaire dans l’eau courante",
     "momiji": "Feuille d’érable",
     "eda-momiji": "Rameau d’érable",

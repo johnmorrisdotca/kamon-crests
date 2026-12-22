@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **三つ盛り沢瀉 (`mitsumori-omodaka`).** Three standing water plantains, one above two. Drawn from frame 14 of the 1892 crest book. まっすぐ立つ沢瀉を、上に一つ、下に二つ置いた紋です。1892年の紋帳の14コマから描きました。
 - **水沢瀉 (`mizu-omodaka`).** A water plantain stands in a winding stream of three strands. Drawn from frame 14 of the 1892 crest book. 三つの筋に分かれた流れの中に沢瀉が立つ紋です。1892年の紋帳の14コマから描きました。
 
 ## [1.21.0] - 2026-12-22

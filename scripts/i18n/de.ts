@@ -82,6 +82,7 @@ export default {
     "nagato-omodaka": "Nagato-Pfeilkraut",
     "mitsu-omodaka": "Drei Pfeilkräuter",
     "mitsu-tachi-omodaka": "Drei stehende Pfeilkräuter",
+    "mitsumori-omodaka": "Drei gehäufte Pfeilkräuter",
     "mizu-omodaka": "Pfeilkraut im fließenden Wasser",
     "momiji": "Ahornblatt",
     "eda-momiji": "Ahornzweig",
