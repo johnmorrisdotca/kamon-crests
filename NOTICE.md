@@ -1428,3 +1428,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 丸に違い鍵 (`maru-ni-chigai-kagi`) was measured from [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (right page, fourth row, third column from the right, 丸に違ひ鍵), read on 2026-12-22. 1892年の紋帳17コマ（右頁、四段目、右から三列目「丸に違ひ鍵」）を2026年12月22日に読み、寸法を測りました。
 
 糸付き糸巻 (`itotsuki-itomaki`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, third row, second column from the right, 糸付いとまき), read on 2026-12-22. 1892年の紋帳7コマ（左頁、三段目、右から二列目「糸付いとまき」）を2026年12月22日に読み、寸法を測りました。
+
+四つ羽根 (`yotsu-hane`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, fourth row, first column from the right, 四ッ羽根), read on 2026-12-22. 1892年の紋帳8コマ（右頁、四段目、右から一列目「四ッ羽根」）を2026年12月22日に読み、寸法を測りました。
