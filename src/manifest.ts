@@ -135,3 +135,5 @@ export const variantsOf = (id: string): CrestRecord[] => {
 };
 
 export type { Chapter, CrestName, CrestOrigin, CrestRecord, CrestRevision, CrestStats, CrestTag, FamilyUse, MotifFamily, MotifUse, RevisionsFile, UsedBy, VariantKind } from "./manifest.types";
+export { LOCALE_LANGUAGES, type LocaleLanguage } from "./languages";
+export type { ChapterNames, CrestDescriptions, CrestNames, LocaleTables, MotifFamilyDescriptions, MotifFamilyNames, TagNames } from "./locale.types";

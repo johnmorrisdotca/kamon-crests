@@ -55,7 +55,7 @@ describe("crest tags", () => {
   });
 
   it("lists the Japanese labels, readings and search words for review", () => {
-    const strings = readFileSync(new URL("../docs/strings-ja.md", import.meta.url), "utf8");
+    const strings = readFileSync(new URL("../docs/strings/ja/README.md", import.meta.url), "utf8");
     for (const { id, en, ja, reading, search } of TAG_DEFINITIONS) {
       expect(strings).toContain(`| tag \`${id}\` | ${ja} (${reading}) | ${en} |`);
       expect(strings).toContain(`| search: tag \`${id}\` | ${search.ja.join(" / ")} | ${search.en.join(" / ")} |`);

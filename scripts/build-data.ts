@@ -24,6 +24,8 @@ import { loadPartsLibrary, writePartsLibrary } from "./parts-library.ts";
 import { writeSimilar } from "./similar-data.ts";
 import { REASONS } from "../src/similar-reasons.ts";
 import { currentOf, hashOf, readLedger, updateLedger, writeLedger } from "./revisions.mjs";
+import { writeCatalogueLanguages } from "./i18n/build.ts";
+import { legacyJapaneseRows, reviewBaseline, reviewRow, writeReviewSheets } from "./review-sheets.ts";
 import { SAMURAI } from "./samurai.mjs";
 import type { CrestPartUsage } from "./parts-library.ts";
 
@@ -323,8 +325,13 @@ ${built.map(({ def, construction }) => `## ${def.name.en} \u00b7 ${def.name.ja} 
 );
 
 // Every Japanese string in the data, with its English, for the reviewer.
-const ja: string[] = [];
-const row = (where: string, jaText: string, enText: string): void => void ja.push(`| ${where} | ${jaText.replace(/\|/g, "\\|")} | ${enText.replace(/\|/g, "\\|")} |`);
+const sharedJapanese: string[] = [];
+const japaneseFamilies = familyOrder.map(({ id, ja, en, reading }) => ({
+  id, en, ja, count: 0, rows: [reviewRow(`family \`${id}\``, `${ja} (${reading})`, en)],
+}));
+const japaneseByFamily = new Map(japaneseFamilies.map((family) => [family.id, family]));
+let japaneseRows = sharedJapanese;
+const row = (where: string, jaText: string, enText: string): void => void japaneseRows.push(reviewRow(where, jaText, enText));
 const searchAliases = Object.fromEntries(built.flatMap(({ def }) => def.searchAliases === undefined ? [] : [[def.id, def.searchAliases.flatMap(({ en, ja }) => [en, ja])]]));
 const tagSearchTerms = Object.fromEntries(TAG_DEFINITIONS.map(({ id, search }) => [id, [...search.en, ...search.ja]]));
 writeFileSync("src/data/search.data.ts", HEADER + Object.entries({ COUNT_WORDS, FAMILY_SEARCH_TERMS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, OLD_KANJI, RING_WORDS, STOP_WORDS, SEARCH_ALIASES: searchAliases, TAG_SEARCH_TERMS: tagSearchTerms })
@@ -393,8 +400,11 @@ for (const group of [FRAMES, MOTIFS, ARRANGEMENTS, TURNS, ORIGINS]) {
     row(`term \`${one.id}\` about`, one.about.ja, one.about.en);
   }
 }
-for (const one of familyOrder) row(`family \`${one.id}\``, `${one.ja} (${one.reading})`, one.en);
 for (const { def } of built) {
+  const family = japaneseByFamily.get(placeOf(def.id).family);
+  if (family === undefined) throw new Error(`No review sheet family for ${def.id}`);
+  family.count++;
+  japaneseRows = family.rows;
   row(`\`${def.id}\` name`, `${def.name.ja} (${def.reading})`, def.name.en);
   for (const alias of def.searchAliases ?? []) row(`\`${def.id}\` search alias`, alias.ja, alias.en);
   row(`\`${def.id}\` construction`, def.construction.ja, def.construction.en);
@@ -408,17 +418,12 @@ for (const { def } of built) {
     row(`\`${def.id}\` used by, note`, user.note.ja, user.note.en);
   }
 }
+japaneseRows = sharedJapanese;
 for (const key of Object.keys(WORDS.ja)) row(`demo \`${key}\``, WORDS.ja[key], WORDS.en[key] ?? "");
 for (const reason of REASONS) row(`similarity \`${reason.id}\``, reason.ja, reason.en);
-writeFileSync(
-  "docs/strings-ja.md",
-  `# Japanese strings in the data
-
-Every Japanese string the data and the demo hold, with its English, for a native reader to review. Written by \`pnpm data\`; do not edit it by hand. Corrections go in the source (\`src/parts.ts\`, \`scripts/crests/\`).
-
-| Where | 日本語 | English |
-| --- | --- | --- |
-${ja.join("\n")}
-`,
-);
+const baseline = reviewBaseline();
+writeReviewSheets("ja", ["Where", "日本語", "English"], japaneseFamilies, sharedJapanese, baseline, legacyJapaneseRows(baseline));
+writeCatalogueLanguages(records, familyOrder, CHAPTERS, TAG_DEFINITIONS, baseline);
+rmSync("docs/strings-ja.md", { force: true });
+rmSync("docs/strings-captions.md", { force: true });
 console.log(`${built.length} crests written`);

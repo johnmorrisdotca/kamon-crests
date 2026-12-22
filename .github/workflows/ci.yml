@@ -21,7 +21,9 @@ jobs:
       - name: The crests are what the committed definitions make
         run: |
           pnpm data
-          git diff --exit-code -- src docs README.md package.json
+          # CHANGED.md compares against the newest release tag, so its bytes change when a tag is made.
+          git add -N src docs
+          git diff --exit-code -- src docs README.md package.json ':(exclude,glob)docs/strings/*/CHANGED.md'
   demo:
     runs-on: ubuntu-latest
     container: mcr.microsoft.com/playwright:v1.64.0-noble

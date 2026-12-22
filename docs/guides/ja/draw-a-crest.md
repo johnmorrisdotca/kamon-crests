@@ -51,6 +51,7 @@ description: まだ描かれていない家紋を、著作権の切れた1892年
 - まず補助線を引き、次に墨を入れる順に形を描きます。アニメーションはこの順に作られるからです。
 - すべてを200×200の紙の中に収め、線の太さはパッケージで決めた太さ（`scripts/construct/builder.ts`）を使います。
 - 名前と説明はすべて英語と日本語で書き、読みはひらがなで添えます。英語か日本語のどちらかが書けなければ、プルリクエストにそう書いてください。こちらで書きます。
+- 新しい家紋には、`scripts/i18n/` の六つのファイル（`de.ts`、`es.ts`、`fr.ts`、`ko.ts`、`zh-Hans.ts`、`zh-Hant.ts`）すべてに名前を書きます。足りないと `pnpm data` が「Missing <lang> crest translation for <id>」と表示して止まります。書いた名前は `docs/strings/<lang>/` で確認できます。
 
 ## どこから始めるか：まずはやさしい家紋から
 
@@ -109,7 +110,7 @@ node scripts/preview.ts out.png 8452 <crest-id> --size 300 --guides   # 家紋�
 pnpm check      # 関門：リント、型、ビルド、文書、テスト、サイズ、パッケージ
 ```
 
-`src/crests/`、`src/steps/`、`src/data/` の中、`docs/catalogue.md`、`docs/sizes.md`、`docs/strings-ja.md`、`docs/provenance.md`、`docs/coverage.md` は手で編集しないでください。最後の一つは `pnpm coverage` が、ほかはすべて `pnpm data` が生成します。
+`src/crests/`、`src/steps/`、`src/data/` の中、`docs/catalogue.md`、`docs/sizes.md`、`docs/strings/`、`docs/provenance.md`、`docs/coverage.md` は手で編集しないでください。最後の一つは `pnpm coverage` が、ほかはすべて `pnpm data` が生成します。
 
 ## 比較シート
 

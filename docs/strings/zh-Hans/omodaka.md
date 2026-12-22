@@ -1,0 +1,18 @@
+# Arrowhead (omodaka) · 沢瀉
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | zh-Hans | 日本語 | English |
+| --- | --- | --- | --- |
+| family `omodaka` | 泽泻 | 沢瀉 (おもだか) | Arrowhead (omodaka) |
+| family `omodaka` description | 这一类别的基本纹样是“直立的泽泻”。题材：草和叶。 | この系統の基本の紋は「立ち沢瀉」です。題材は草や葉です。 | The base crest of this family is “Standing water plantain”. Motifs: Grass and leaf. |
+| `omodaka` name | 直立的泽泻 | 立ち沢瀉 (たちおもだか) | Standing water plantain |
+| `itowa-ni-omodaka` name | 极细圈内的泽泻 | 糸輪に沢瀉 (いとわにおもだか) | Water plantain in a thin ring |
+| `maru-ni-omodaka` name | 圆框内直立的泽泻 | 丸に立ち沢瀉 (まるにたちおもだか) | Standing water plantain in a circle |
+| `muko-omodaka` name | 正面泽泻 | 向こう沢瀉 (むこうおもだか) | Front-facing water plantain |
+| `daki-omodaka` name | 相抱的泽泻 | 抱き沢瀉 (だきおもだか) | Embracing arrowheads |
+| `maru-ni-daki-omodaka` name | 圆框内相抱的泽泻 | 丸に抱き沢瀉 (まるにだきおもだか) | Embracing arrowheads in a circle |
+| `dakiawase-omodaka` name | 相抱的一对泽泻 | 抱き合わせ沢瀉 (だきあわせおもだか) | Pair of embracing arrowheads |
+| `nagato-omodaka` name | 长门泽泻 | 長門沢瀉 (ながとおもだか) | Nagato arrowhead |
+| `mitsu-omodaka` name | 三片泽泻 | 三つ沢瀉 (みつおもだか) | Three water plantains |
+| `mitsu-tachi-omodaka` name | 三片直立的泽泻 | 三つ立ち沢瀉 (みつたちおもだか) | Three standing water plantains |

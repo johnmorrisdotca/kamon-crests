@@ -6,6 +6,20 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **Catalogue translations in six languages.** Import `/i18n/fr`, `/i18n/de`, `/i18n/es`, `/i18n/ko`, `/i18n/zh-Hans` or `/i18n/zh-Hant` for `CREST_NAMES`, `MOTIF_FAMILY_NAMES`, `MOTIF_FAMILY_DESCRIPTIONS`, `CHAPTER_NAMES`, `TAG_NAMES` and `CREST_DESCRIPTIONS` (short visual descriptions of some crests). Each language has its own entry. Their types, `LocaleLanguage` and `LOCALE_LANGUAGES` come from `/manifest`. 紋の説明名、系統名とその説明、章名、タグ名、一部の紋の短い説明を六つの言語で読めます。言語ごとに読み込めます。型と言語の一覧は `/manifest` から読み込めます。
+
+### Changed
+
+- **Review sheets by language and family.** Each language has an index and a `CHANGED.md` with new or revised strings since the last release. Captions, controls and part names are beside the catalogue sheets. 翻訳の確認表を言語と系統ごとに分けました。各言語の目次から、前のリリース以降に加わった文や変わった文を確認できます。手順の文、操作ボタンの名前、部品名も同じ場所にあります。
+
+### Fixed
+
+- **The flower counts in six English paulownia names.** `gosan-no-kiri`, `gosan-oni-kiri`, `maru-ni-gosan-oni-kiri`, `kage-gosan-no-kiri` and `kokumochi-gosan-no-kiri` now say three-five-three, and `goshichi-no-kiri` says five-seven-five. 桐の紋六つの英語名で、花の数を直しました。五三桐の五つは「3・5・3」、五七桐は「5・7・5」です。
+- **22 part names in six languages.** They were missing in Simplified and Traditional Chinese, German, French, Spanish and Korean, and are now there. 六つの言語で抜けていた部品名22件を加えました。
+- **`termName("book")` and `termName("variant")`** return the name of the origin instead of the id. `termName("book")` と `termName("variant")` は、id ではなく出どころの名前を返すようになりました。
+
 ## [1.20.0] - 2026-12-22
 
 ### Added
@@ -843,7 +857,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
-- **Step captions, part names and the controls in eight languages.** `stepCaption`, the new `termName(id, lang)` and the `<kamon-crest>` player's buttons now speak Chinese (Simplified and Traditional), German, French, Spanish and Korean as well as English and Japanese; `Lang` is the type of the eight codes. The element reads the page's language (`zh-CN` and `zh-SG` are Simplified, `zh-TW`, `zh-HK` and `zh-MO` Traditional). A crest's own name stays English or Japanese. `docs/strings-captions.md` lists every string beside its English.
+- **Step captions, part names and the controls in eight languages.** `stepCaption`, the new `termName(id, lang)` and the `<kamon-crest>` player's buttons now speak Chinese (Simplified and Traditional), German, French, Spanish and Korean as well as English and Japanese; `Lang` is the type of the eight codes. The element reads the page's language (`zh-CN` and `zh-SG` are Simplified, `zh-TW`, `zh-HK` and `zh-MO` Traditional). A crest's own name stays English or Japanese. The [caption review sheets](docs/strings/README.md) list the strings beside their English.
 
 ## [1.0.0] - 2026-12-03
 
@@ -2138,7 +2152,7 @@ This is the first stable version. From here the package follows semantic version
 ### Added
 
 - **Twelve plain crests, the third round of geometric tier-1 crests.** The rings alone: 糸輪 (`itowa`), 細輪 (`hosowa`) and 中輪 (`chuwa`), each the layout circle and a circle struck inside it at the package's thread, thin and medium weights (2.4, 6.4 and 16.8 of the 192; the 1892 crest book's 細丸 reads 0.030 of the diameter, the thin ring's 0.033), and the black disc 石持ち (`kokumochi`). The crosses 十文字 (`jumonji`) and 丸に十文字 (`maru-ni-jumonji`, the Shimazu cross, its arms 0.204 of the ring's inner width across and 0.876 of it long, with a white gap to the ring), measured from three Wikimedia Commons pictures. The bars 二つ引両 (`futatsu-hikiryo`, recorded for the Ashikaga) and 三つ引両 (`mitsu-hikiryo`), each bar the space between level lines ruled full length, measured from two Commons pictures. The cut-corner square 隅切り角 (`sumikiri-kaku`), an octagon frame measured from the 1892 crest book (frame 45, 角切): its corners on the outer circle a third of the radius from the axes, its band 0.145 of the width. The manji 卍 as the ringed crest draws it, a square of nine cells with four narrow slits, ruled from twelve full-length lines: 左卍 (`hidari-manji`), its mirror 右卍 (`migi-manji`) and 丸に左万字 (`maru-ni-hidari-manji`, recorded for the Hachisuka), measured from a Commons picture and read against the book's 丸にまんじ (frame 30). Four new motifs, 輪 (`plain-ring`), 石持ち (`black-disc`), 隅切り角 (`cut-corner-square`) and 卍 (`manji`). Twelve more lines of the coverage list are ticked; 島津十文字, 足利二つ引両, 卍, 丸に卍 and 左万字 are found by name as aliases of the crests above. The crest count is now 106.
-- **A record can carry a note.** `CrestRecord.note`, `{ en, ja }`, is optional: the card shows it under the construction, in the page's language, and `docs/provenance.md` and `docs/strings-ja.md` list it. The three manji carry the same note: the manji (卍) is a Buddhist sign used as a Japanese family crest for centuries, unrelated to the Nazi swastika.
+- **A record can carry a note.** `CrestRecord.note`, `{ en, ja }`, is optional: the card shows it under the construction, in the page's language, and `docs/provenance.md` and `docs/strings/ja/` list it. The three manji carry the same note: the manji (卍) is a Buddhist sign used as a Japanese family crest for centuries, unrelated to the Nazi swastika.
 - **A coverage list.** `docs/coverage.md` and the demo's new Coverage page list 2,049 named crests from the crest name indexes, by chapter and family, each marked drawn or still to draw, with tiers for the base forms and famous crests (1), common variants (2) and rarer ones (3). 94 are drawn (4.6%). Names only: no pictures or text are copied. Run `pnpm coverage` to write it again.
 
 ### Changed

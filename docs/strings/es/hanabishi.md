@@ -1,0 +1,37 @@
+# Flower lozenge · 花菱
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | es | 日本語 | English |
+| --- | --- | --- | --- |
+| family `hanabishi` | Rombo floral | 花菱 (はなびし) | Flower lozenge |
+| family `hanabishi` description | La forma básica de esta familia es «Rombo floral». Temas: Flor, Figura geométrica. | この系統の基本の紋は「花菱」です。題材は花、図形です。 | The base crest of this family is “Flower lozenge”. Motifs: Flower, Geometric shape. |
+| `hanabishi` name | Rombo floral | 花菱 (はなびし) | Flower lozenge |
+| `hanabishi-kuzushi` name | Rombo floral de trazo libre | 花菱崩し (はなびしくずし) | Freely drawn flower lozenge |
+| `maru-ni-kikko-ni-hanabishi` name | Rombo floral en un hexágono dentro de un círculo | 丸に亀甲に花菱 (まるにきっこうにはなびし) | Flower lozenge in a hexagon in a circle |
+| `musubi-hanabishi` name | Rombo floral anudado | 結び花菱 (むすびはなびし) | Knotted flower lozenge |
+| `shiho-hanabishi` name | Rombo floral de cuatro direcciones | 四方花菱 (しほうはなびし) | Four-way flower lozenge |
+| `shiho-tsuru-hanabishi` name | Rombo floral de cuatro direcciones con zarcillos | 四方蔓花菱 (しほうつるはなびし) | Four-way vine flower lozenge |
+| `ura-hanabishi` name | Rombo floral del revés | 裏花菱 (うらはなびし) | Reverse flower lozenge |
+| `yotsume-hanabishi` name | Rombo floral de cuatro ojos | 四つ目花菱 (よつめはなびし) | Four-eye flower lozenge |
+| `chu-kage-hanabishi-kuzushi` name | Rombo floral de trazo libre en contorno medio | 中陰花菱崩し (ちゅうかげはなびしくずし) | Freely drawn flower lozenge in medium shadow |
+| `futokage-hanabishi` name | Rombo floral en contorno ancho | 太陰花菱 (ふとかげはなびし) | Flower lozenge in broad shadow outline |
+| `mitsu-hanabishi` name | Tres rombos florales | 三つ花菱 (みつはなびし) | Three flower lozenges |
+| `mitsu-wari-hanabishi` name | Rombo floral dividido en tres partes | 三つ割り花菱 (みつわりはなびし) | Three-part flower lozenge |
+| `mitsu-wari-musubi-hanabishi` name | Rombo floral anudado dividido en tres partes | 三つ割り結び花菱 (みつわりむすびはなびし) | Three-part knotted flower lozenge |
+| `mitsu-yose-hanabishi` name | Tres rombos florales juntos | 三つ寄せ花菱 (みつよせはなびし) | Three gathered flower lozenges |
+| `sumi-tate-wari-yotsu-hanabishi` name | Cuatro rombos florales divididos con una esquina hacia arriba | 隅立て割り四花菱 (すみたてわりよつはなびし) | Corner-up four split flower lozenges |
+| `hanabishi-fusen-ryo` name | Rombo floral con borde de línea flotante | 花菱浮線綾 (はなびしふせんりょう) | Flower lozenge with a floating figured border |
+| `itowa-ni-hanabishi` name | Rombo floral en un aro de hilo | 糸輪に花菱 (いとわにはなびし) | Flower lozenge in a thread ring |
+| `maru-ni-hanabishi` name | Rombo floral en un círculo | 丸に花菱 (まるにはなびし) | Flower lozenge in a circle |
+| `kikko-ni-hanabishi` name | Rombo floral en un hexágono | 亀甲に花菱 (きっこうにはなびし) | Flower lozenge in a hexagon |
+| `maru-ni-shiho-hanabishi` name | Rombo floral de cuatro direcciones en un círculo | 丸に四方花菱 (まるにしほうはなびし) | Four-way flower lozenge in a circle |
+| `maru-ni-oni-hanabishi` name | Rombo floral de pétalos puntiagudos en un círculo | 丸に鬼花菱 (まるにおにはなびし) | Rough flower lozenge in a circle |
+| `wari-hanabishi` name | Rombo floral dividido | 割り花菱 (わりはなびし) | Split flower lozenge |
+| `itowa-ni-mitsumori-kikko-ni-hanabishi` name | Rombo floral en tres hexágonos dentro de un aro de hilo | 糸輪に三つ盛り亀甲に花菱 (いとわにみつもりきっこうにはなびし) | Flower lozenge in three hexagons in a thread ring |
+| `maru-ni-mitsumori-kikko-ni-hanabishi` name | Rombo floral en tres hexágonos en un círculo | 丸に三つ盛り亀甲に花菱 (まるにみつもりきっこうにはなびし) | Flower lozenge in three hexagons in a circle |
+| `mitsumori-kikko-ni-hanabishi` name | Rombo floral en tres hexágonos | 三つ盛り亀甲に花菱 (みつもりきっこうにはなびし) | Flower lozenge in three hexagons |
+| `yotsu-hanabishi` name | Cuatro rombos florales | 四つ花菱 (よつはなびし) | Four flower lozenges |
+| `hanabishi-zuru` name | Grulla de rombo floral | 花菱鶴 (はなびしづる) | Flower-lozenge crane |
+| `ken-hanabishi` name | Rombo floral con espada | 剣花菱 (けんはなびし) | Sword flower lozenge |
+| `maru-ni-ken-hanabishi` name | Rombo floral con espada en un círculo | 丸に剣花菱 (まるにけんはなびし) | Sword flower lozenge in a circle |

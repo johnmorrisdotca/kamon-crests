@@ -1,4 +1,5 @@
 // The construction animation: every crest has steps, the steps cover every part, and the last frame is the static drawing.
+import { LANGUAGES } from "./languages";
 import { describe, expect, it } from "vitest";
 
 import { piecesOf, tagsOf } from "../scripts/test-helpers";
@@ -513,7 +514,6 @@ describe("the animated SVG", () => {
 });
 
 describe("captions in every language", () => {
-  const langs = ["en", "ja", "zh-Hans", "zh-Hant", "de", "fr", "es", "ko"] as const;
   const numbers = (text: string): string[] => (text.match(/\d+(?:\.\d+)?/g) ?? []).sort();
 
   it("names every step, with the same numbers as the English caption", () => {
@@ -522,7 +522,7 @@ describe("captions in every language", () => {
       for (const one of built === construction ? [construction] : [construction, built]) {
         for (const [index, step] of one.steps.entries()) {
           const englishNumbers = numbers(stepCaption(step, one, "en"));
-          for (const lang of langs) {
+          for (const lang of LANGUAGES) {
             const caption = stepCaption(step, one, lang);
             if (caption.trim() === "" || caption.includes("undefined") || numbers(caption).join() !== englishNumbers.join()) {
               const mode = built !== construction && one === built ? "full build" : "standard";

@@ -6,10 +6,10 @@ labels: translation
 ---
 
 Every Japanese string, a crest's name, its reading, its houses, its construction note and every line of the demo,
-is listed beside its English in `docs/strings-ja.md`. A crest's reading follows the kana label printed in its
+is listed beside its English in `docs/strings/ja/README.md`. A crest's reading follows the kana label printed in its
 crest book.
 
-**Which string or name** (a crest's id such as `maru-ni-kikyo`, or a demo string's key from `docs/strings-ja.md`):
+**Which string or name** (a crest's id such as `maru-ni-kikyo`, or a demo string's key from `docs/strings/ja/README.md`):
 
 **What it says now:**
 

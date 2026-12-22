@@ -1,0 +1,18 @@
+# Shell · 貝
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | ko | 日本語 | English |
+| --- | --- | --- | --- |
+| family `kai` | 조개 | 貝 (かい) | Shell |
+| family `kai` description | 이 계통의 기본 무늬는 ‘대합 셋’입니다. 소재는 물고기와 조개·갑각류입니다. | この系統の基本の紋は「三つ蛤」です。題材は魚介類です。 | The base crest of this family is “Three clams”. Motifs: Fish and shellfish. |
+| `mitsu-hamaguri` name | 대합 셋 | 三つ蛤 (みつはまぐり) | Three clams |
+| `maru-ni-futatsu-hamaguri` name | 원 안의 대합 둘 | 丸に二つ蛤 (まるにふたつはまぐり) | Two clams in a circle |
+| `maru-ni-mitsu-hamaguri` name | 원 안의 대합 셋 | 丸に三つ蛤 (まるにみつはまぐり) | Three clams in a circle |
+| `mitsu-kumiawase-itayagai` name | 맞물린 가리비 셋 | 三つ組合せ板屋貝 (みつくみあわせいたやがい) | Three scallop shells joined together |
+| `kabuto-gai` name | 투구 조개 | 兜貝 (かぶとがい) | Helmet shell |
+| `itayagai` name | 가리비 | 板屋貝 (いたやがい) | Scallop shell |
+| `mukai-itayagai` name | 마주 보는 가리비 | 向かい板屋貝 (むかいいたやがい) | Facing scallop shells |
+| `yotsu-itayagai` name | 가리비 넷 | 四つ板屋貝 (よついたやがい) | Four scallop shells |
+| `chuwa-ni-hitotsu-itayagai` name | 중간 고리 안의 가리비 하나 | 中輪に一つ板屋貝 (ちゅうわにひとついたやがい) | One scallop in a medium ring |
+| `chuwa-ni-shiriawase-hamaguri` name | 중간 고리 안에 등을 맞댄 대합 | 中輪に尻合わせ蛤 (ちゅうわにしりあわせはまぐり) | Back-to-back clams in a medium ring |

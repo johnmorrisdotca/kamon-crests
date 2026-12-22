@@ -1,0 +1,26 @@
+# Ginkgo · 銀杏
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | 日本語 | English |
+| --- | --- | --- |
+| family `icho` | 銀杏 (いちょう) | Ginkgo |
+| `mitsu-icho` name | 三つ銀杏 (みついちょう) | Three ginkgo leaves |
+| `mitsu-icho` construction | 扇形の葉を三枚、芯の円のまわりに120度ずつ離して置き、全体を円に収めます。一つの円周上に同じ大きさの小円を三十並べて、波打つ縁を作ります。葉の間には、同じ半径の二つの弧でできた白いレンズ形を、芯から縁まで三つ通します。各葉には、定規で引いた中央の葉脈、その左右に弧の葉脈、縁に小さな切り欠きを二つ入れます。切り欠きは、縁から入る短い切れ込みの先が小さな丸い穴になった形で、切れ込みも穴も白く抜きます。 | Three fan-shaped leaves a third of a turn apart round a hub, filling a circle. Thirty equal small circles on one circle make the wavy edge. Between the leaves, three white lenses run from the hub to the edge, each two equal arcs. Each leaf has a ruled middle vein, an arc vein each side of it, and two small notches, each a short slit in from the rim that ends in a round hole, both cut away. The notches stand 24 degrees either side of each leaf's middle, on a crest of the wavy edge, with the hole 7 across, and are made equal where the cell's six loops stand at slightly unequal angles. |
+| `mitsu-icho` source, place | 左頁、二段目、右から四列目「三ついてふ」（寸法を測り、コンパスと定規で描き直したもの） | left page, second row, fourth column counted from the right: 三ついてふ (measured, and drawn afresh with compass and ruler) |
+| `rokkaku-icho` name | 六角銀杏 (ろっかくいちょう) | Hexagonal ginkgo |
+| `rokkaku-icho` construction | 三枚の銀杏と丸い中心で、縁に小さなふくらみのある六角を作ります。 | Three ginkgo fans and a round heart form a gently scalloped hexagon. |
+| `rokkaku-icho` source, place | 左頁、四段目、右から四列目「六角いてふ」 | left page, fourth row, fourth column from the right: 六角いてふ |
+| `itsutsu-icho` name | 五つ銀杏 (いつついちょう) | Five ginkgo leaves |
+| `itsutsu-icho` construction | ふくらみのある五枚の銀杏を、白い弧に沿って丸い中心へ向けます。 | Five scalloped ginkgo leaves look inward along pale curves to a round heart. |
+| `itsutsu-icho` source, place | 左頁、二段目、右から二列目「五ッいてふ」 | left page, second row, second column from the right: 五ッいてふ |
+| `maru-ni-mitsu-icho` name | 丸に三つ銀杏 (まるにみついちょう) | Three ginkgo leaves in a circle |
+| `maru-ni-mitsu-icho` construction | 直径の約10分の1の太さの輪の中に三つ銀杏を収め、輪と波打つ縁の間に細い白線を残します。 | The three ginkgo leaves inside a ring about a tenth of the diameter thick, a narrow white line between the ring and their wavy edge. |
+| `maru-ni-mitsu-icho` variant source | 1892年の紋帳に、この紋そのものの図はありません。5コマに輪に入った三つ銀杏はありません。葉は、紋帳の「三ッいてふ」（5コマ、左頁、二段目、右から四列目）から描いたこのパッケージの「三つ銀杏」と同じで、このパッケージの中輪（ルール6）に入れています。 | No cell of its own in the 1892 crest book: frame 5 has no three ginkgo leaves in a ring. Its leaves are the package's 三つ銀杏 mitsu-icho, drawn from frame 5, left page, second row, fourth column (三ッいてふ), set in the package's medium ring (rule 6). |
+| `chigai-icho` name | 違い銀杏 (ちがいいちょう) | Crossed ginkgo leaves |
+| `chigai-icho` construction | 紋帳の二枚の葉は縁が波形で、片方の幅は約180ピクセルです。巻き込む内側の縁、縁の丸い切れ込み、枝分かれする葉脈、斜めに出る柄を測りました。葉の間の細長いあきから、切り抜き画像の中心をおよそ (159, 168) としました。形がよく分かる方の葉と曲がった柄をちょうど半回転させてもう一枚の葉にし、柄の短い水平な切り口を残しました。丸い切れ込みの半径は6ピクセル、白いすき間の幅は4ピクセルにそろえています。半回転させた葉の上の外側の縁は、紋帳の二枚目の葉より最大で約20ピクセル外に出ています。葉脈は紋帳の線が止まるところまでです。画像の1ピクセルを作図の0.646としました。 | The cell gives two scalloped fans, one about 180 pixels across, with curling inner edges, rounded edge notches, forked veins and slanting stalks. The oblong opening between them sets their centre at about (159, 168) in the crop. We give the clearer fan and curved stalk an exact half-turn for the second leaf, keep its short level cut, and use 6-pixel notch circles and 4-pixel white lines. The turned leaf's upper outer edge stands up to about 20 pixels outside the print's second leaf. The veins end inside each fan where the ink ends in the print. One crop pixel is 0.646 page units. |
+| `chigai-icho` note | 葉を半回転させて二枚にしました。 | The leaves repeat at a half-turn. |
+| `chigai-icho` source, place | 左頁、三段目、右から二列目「違いいてふ」 | left page, third row, second column from the right: 違いいてふ |
+| `icho-zuru` name | 銀杏鶴 (いちょうづる) | Ginkgo crane |
+| `icho-zuru` construction | 銀杏の葉が鶴の長い首の上で左右の翼に広がります。五本の白い葉脈を、三つに分かれた葉に通します。 | A scalloped ginkgo fan opens into two curved wings above the long neck of a crane. Five pale veins follow the fan’s three lobes. |
+| `icho-zuru` source, place | 左頁、一段目、右から四列目「いてふ鶴」 | left page, first row, fourth column from the right: いてふ鶴 |

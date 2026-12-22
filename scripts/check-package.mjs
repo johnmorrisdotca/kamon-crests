@@ -9,6 +9,7 @@ import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import process from "node:process";
 import { fileURLToPath } from "node:url";
+import { LOCALE_LANGUAGES } from "../src/languages.ts";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const pkg = JSON.parse(readFileSync(join(root, "package.json"), "utf8"));
@@ -84,6 +85,10 @@ import { crestName } from "${pkg.name}/names";
 import { defineCrest, CREST_ELEMENT_NAME } from "${pkg.name}/element";
 import "${pkg.name}/element/define";
 import "${pkg.name}/jsx";
+${LOCALE_LANGUAGES.map((lang, at) => `import * as locale${at} from "${pkg.name}/i18n/${lang}";`).join("\n")}
+for (const locale of [${LOCALE_LANGUAGES.map((_, at) => `locale${at}`).join(", ")}]) {
+  if (!locale.CREST_NAMES.janome || !locale.MOTIF_FAMILY_NAMES.aoi || !locale.MOTIF_FAMILY_DESCRIPTIONS.aoi || !locale.CHAPTER_NAMES.plants || !locale.TAG_NAMES.bird || !locale.CREST_DESCRIPTIONS["daki-basho"]) throw new Error("an /i18n entry answered wrongly");
+}
 const wanted = ${JSON.stringify(janome)};
 if (VERSION !== ${JSON.stringify(pkg.version)}) throw new Error("VERSION is " + VERSION);
 if (janome !== wanted || svg !== wanted) throw new Error("crests/janome is not the built SVG");
@@ -126,7 +131,7 @@ const file = readFileSync(createRequire(import.meta.url).resolve("${pkg.name}/sv
 if (file !== wanted) throw new Error("svg/janome.svg is not the module's SVG");
 const required = createRequire(import.meta.url)("${pkg.name}/crests/janome");
 if (required.default !== wanted) throw new Error("require() of crests/janome gave " + typeof required.default);
-console.log("every entry, crests/janome, steps/janome, /load, /animate, /parts, /search, /similar, /names, /element and the controls it loads, /jsx, svg/janome.svg, manifest.json and require()");
+console.log("every entry, crests/janome, steps/janome, /load, /animate, /parts, /search, /similar, /names, /element and the controls it loads, /jsx, every /i18n entry, svg/janome.svg, manifest.json and require()");
 `,
 );
 console.log(`ok   ${run(process.execPath, ["esm.mjs"], project).trim()}`);
@@ -139,8 +144,9 @@ import janome from "${pkg.name}/crests/janome";
 import construction from "${pkg.name}/steps/janome";
 import { crest, crestSteps, animatedCrest, type AnimatedOptions } from "${pkg.name}/load";
 import { exportCrestSvg, type CrestExport, type CrestExportOptions } from "${pkg.name}/export";
-import { manifest, type CrestRecord } from "${pkg.name}/manifest";
+import { LOCALE_LANGUAGES, manifest, type CrestRecord, type LocaleLanguage, type LocaleTables } from "${pkg.name}/manifest";
 import { term, type Term } from "${pkg.name}/parts";
+${LOCALE_LANGUAGES.map((lang, at) => `import * as locale${at} from "${pkg.name}/i18n/${lang}";`).join("\n")}
 import { findBookCells, findCrests, searchKamon, type BookSearchCell, type CrestQuery, type SearchGroup } from "${pkg.name}/search";
 import { similarTo, similarityBetween, type SimilarCrest, type SimilarOptions, type SimilarityMode } from "${pkg.name}/similar";
 import { animatedSvg, stepCaption, type AnimateOptions, type Construction } from "${pkg.name}/animate";
@@ -175,7 +181,10 @@ const name: string | null = crestName("janome", "ja");
 const define: (name?: string) => void = defineCrest;
 type Element = KamonCrestElement;
 const tagged: KamonCrestElement = document.createElement("kamon-crest");
-export { artwork, caption, define, first, found, frame, groups, id, later, name, painted, record, similar, similarity, steps, animated, svg, tagged, url, word };
+const locales: LocaleTables[] = [${LOCALE_LANGUAGES.map((_, at) => `locale${at}`).join(", ")}];
+const localeName: string = locales[0].CREST_NAMES[first];
+const localeLanguage: LocaleLanguage = LOCALE_LANGUAGES[0];
+export { localeLanguage, localeName, artwork, caption, define, first, found, frame, groups, id, later, name, painted, record, similar, similarity, steps, animated, svg, tagged, url, word };
 export type { Element };
 `,
 );

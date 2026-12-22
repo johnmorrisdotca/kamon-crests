@@ -61,7 +61,7 @@ for (const { kind, count, items } of groups) {
 
 The demo's **Search all** uses this query. It returns groups for crests, motif families, parts, clans and people, frames and arrangements, book pages and cells, variants, and guides. Groups with hits appear in order of their best match. Each count includes hits beyond the preview limit, which defaults to eight. Every item carries a target such as a crest id, a catalogue filter or a book location. A variant can appear in both the crests and variants groups. The book and site index loads when first searched.
 
-Fluent readers are welcome to review the [Japanese and English search terms](../strings-ja.md) in small batches. Start with 葵, 桐, 蝶, 桔梗 or 巴. Include the query you would use, the crest you expect first and any correction to its gloss. [Contributing](../../CONTRIBUTING.md)
+Fluent readers are welcome to review the [Japanese and English search terms](../strings/ja/README.md) in small batches. Start with 葵, 桐, 蝶, 桔梗 or 巴. Include the query you would use, the crest you expect first and any correction to its gloss. [Contributing](../../CONTRIBUTING.md)
 
 ## Similar crests
 

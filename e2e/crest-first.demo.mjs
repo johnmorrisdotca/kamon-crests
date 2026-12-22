@@ -66,7 +66,7 @@ test("names the crest with its reading over the Japanese name, the romaji on its
   await page.setViewportSize(SIZES[0][1]);
   await page.goto("/?lang=en&open=gosan-no-kiri", { waitUntil: "domcontentloaded" });
   await settleCard(page);
-  await expect(page.getByTestId("detail-title")).toHaveText("Paulownia, five-three-five");
+  await expect(page.getByTestId("detail-title")).toHaveText("Paulownia, three-five-three");
   const other = page.getByTestId("detail-other");
   await expect(other.locator("ruby")).toHaveText("五三桐ごさんのきり");
   await expect(other.locator("ruby rt")).toHaveText("ごさんのきり");
@@ -78,7 +78,7 @@ test("names the crest with its reading over the Japanese name, the romaji on its
   await page.goto("/?lang=ja&open=gosan-no-kiri", { waitUntil: "domcontentloaded" });
   await settleCard(page);
   await expect(page.getByTestId("detail-title").locator("ruby rt")).toHaveText("ごさんのきり");
-  await expect(page.getByTestId("detail-other")).toContainText("Paulownia, five-three-five");
+  await expect(page.getByTestId("detail-other")).toContainText("Paulownia, three-five-three");
 });
 
 test("keeps the rest in tabs: About, Draw, Variants, Similar crests and Use, each with what it held", async ({ page }) => {

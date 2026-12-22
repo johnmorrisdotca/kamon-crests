@@ -1,0 +1,11 @@
+# Rock iris (kakitsubata) · 杜若
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | ko | 日本語 | English |
+| --- | --- | --- | --- |
+| family `kakitsubata` | 제비붓꽃 (가키쓰바타) | 杜若 (かきつばた) | Rock iris (kakitsubata) |
+| family `kakitsubata` description | 이 계통의 기본 무늬는 ‘마주 보는 제비붓꽃 마름모’입니다. 소재는 꽃입니다. | この系統の基本の紋は「向かい杜若菱」です。題材は花です。 | The base crest of this family is “Facing iris lozenge”. Motifs: Flower. |
+| `mukai-kakitsubata-bishi` name | 마주 보는 제비붓꽃 마름모 | 向かい杜若菱 (むかいかきつばたびし) | Facing iris lozenge |
+| `hitotsu-kakitsubata` name | 제비붓꽃 하나 | 一つ杜若 (ひとつかきつばた) | Single iris |
+| `kakitsubata-hana-no-maru` name | 제비붓꽃의 원형 | 杜若花の丸 (かきつばたはなのまる) | Iris flower roundel |

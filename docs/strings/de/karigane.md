@@ -1,0 +1,23 @@
+# Wild goose · 雁金
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | de | 日本語 | English |
+| --- | --- | --- | --- |
+| family `karigane` | Wildgans | 雁金 (かりがね) | Wild goose |
+| family `karigane` description | Die Grundform dieser Familie ist „Wildgans“. Motive: Vogel. | この系統の基本の紋は「雁金」です。題材は鳥です。 | The base crest of this family is “Wild goose”. Motifs: Bird. |
+| `karigane` name | Wildgans | 雁金 (かりがね) | Wild goose |
+| `kokumochi-musubi-karigane` name | Geknotete Wildgans auf schwarzer Scheibe | 石持ち結び雁金 (こくもちむすびかりがね) | Knotted wild goose on a black disc |
+| `musubi-karigane` name | Geknotete Wildgans | 結び雁金 (むすびかりがね) | Knotted wild goose |
+| `tobi-gan` name | Fliegende Gans | 飛び雁 (とびがん) | Flying goose |
+| `daizen-karigane` name | Daizen-Wildgänse | 大膳雁金 (だいぜんかりがね) | Daizen wild geese |
+| `kanawa-karigane` name | Verflochtene Wildgänse | 金輪雁金 (かなわかりがね) | Interlaced wild geese |
+| `kumiawase-mitsu-karigane` name | Drei verbundene Wildgänse | 組合せ三つ雁金 (くみあわせみつかりがね) | Three wild geese joined together |
+| `itsutsu-karigane` name | Fünf Wildgänse | 五つ雁金 (いつつかりがね) | Five wild geese |
+| `maru-ni-karigane` name | Wildgans im Kreis | 丸に雁金 (まるにかりがね) | Wild goose in a circle |
+| `maru-ni-musubi-karigane` name | Geknotete Wildgans im Kreis | 丸に結び雁金 (まるにむすびかりがね) | Knotted wild goose in a circle |
+| `chu-mitsu-karigane` name | Drei mittlere Wildgänse | 中三つ雁金 (ちゅうみつかりがね) | Medium three wild geese |
+| `hosowa-ni-niwa-karigane` name | Zwei Wildgänse im dünnen Ring | 細輪に二羽雁金 (ほそわににわかりがね) | Two wild geese in a thin ring |
+| `mukai-hashiai-karigane` name | Einander zugewandte Gänse, Schnäbel verbunden | 向かい嘴合い雁金 (むかいはしあいかりがね) | Facing geese, beaks joined |
+| `sanba-gan` name | Drei fliegende Gänse | 三羽雁 (さんばがん) | Three flying geese |
+| `sanba-karigane` name | Drei Gänse im Flug | 三羽雁金 (さんばかりがね) | Three geese in flight |

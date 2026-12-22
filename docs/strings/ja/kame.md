@@ -1,0 +1,16 @@
+# Turtle · 亀
+
+Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
+
+| Where | 日本語 | English |
+| --- | --- | --- |
+| family `kame` | 亀 (かめ) | Turtle |
+| `komonji-kame` name | 古文字亀 (こもんじがめ) | Turtle in an old character form |
+| `komonji-kame` construction | 細輪の内側に、円弧で亀の頭と肩、外へ広がる四つの足を作ります。甲羅の左右に、直線で囲んだ小さな穴を四つずつ白く抜きます。左右は中心線を軸に左右反転した形にします。 | Circular arcs draw the turtle's head, the shoulders and the four swept feet inside a thin ring. Four small ruled openings are cut in each half of its shell. The two halves mirror across the upright axis. |
+| `komonji-kame` source, place | 左頁、一段目、右から二列目「古文字亀」（寸法を測り、コンパスと定規で描いたもの） | left page, row 1, second column from the right: 古文字亀 (measured, and drawn with compass and ruler) |
+| `kawari-kame-no-maru` name | 変わり亀の丸 (かわりかめのまる) | Variant turtle circle |
+| `kawari-kame-no-maru` construction | 弧の白い筋を亀の甲のまわりに通します。甲の縁の内側に正六角形の甲板を交互の列に並べます。細くとがった先が頭の脇に上がります。 | Sweep curved paper lines around the shell. Lay regular hexagonal plates in staggered rows inside the rim. A narrow tip rises beside the head. |
+| `kawari-kame-no-maru` source, place | 左頁、一段目、右から一列目「變りかめの丸」 | left page, first row, first column from the right: 變りかめの丸 |
+| `oikake-futatsu-kame` name | 追い掛け二つ亀 (おいかけふたつがめ) | Two chasing turtles |
+| `oikake-futatsu-kame` construction | 蓑毛を円で描き、大きな円三つが重なるところを白く抜きます。上に先のとがったアーチ形の開きができます。毛の筋は、それぞれの円が輪と交わる二点を通る円で引きます。左に、尾を上げた小さな亀を置きます。右に大きな亀を置き、甲の先を輪の下に合わせ、頭と、両肩につめのある足を描きます。 | Draw the mantle of hair as a disc, and open it where three large compass circles overlap, which leaves a pointed arch at the top. Rule the hairs as circles through the points where each of those circles crosses the ring. Lay the small turtle on the left with its raised tail. Lay the large turtle on the right with the point of its shell at the foot, then its head and a clawed foot at each shoulder. |
+| `oikake-futatsu-kame` source, place | 左頁、二段目、右から一列目「おひかけ二ッかめ」 | left page, second row, first column from the right: おひかけ二ッかめ |

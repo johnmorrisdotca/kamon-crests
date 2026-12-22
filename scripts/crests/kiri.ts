@@ -22,7 +22,7 @@ export const gosanNoKiri = defineCrest({
     en: "No cell of its own in the 1892 crest book: the book prints the five-three paulownia only in a ring, 丸に五三きり (frame 38, left page, third row, the leftmost cell), the package's maru-ni-gosan-no-kiri, and on a black disc, 石持五三きり (second row, second column from the right). This is the ringed cell's paulownia without the ring.",
     ja: "1892年の紋帳に、この紋そのものの図はありません。紋帳の五三桐は、輪に入った「丸に五三きり」（38コマ、左頁、三段目、いちばん左。このパッケージの「丸に五三桐」）と、黒い丸の中の「石持五三きり」（二段目、右から二列目）だけです。この紋は、輪に入った図の桐を輪なしで描いたものです。",
   },
-  name: { en: "Paulownia, five-three-five", ja: "五三桐" },
+  name: { en: "Paulownia, three-five-three", ja: "五三桐" },
   reading: "ごさんのきり",
   romaji: "gosan no kiri",
   frame: "none",
@@ -82,7 +82,7 @@ export const gosanNoKiri = defineCrest({
 
 export const goshichiNoKiri = defineCrest({
   id: "goshichi-no-kiri",
-  name: { en: "Paulownia, seven-five-seven", ja: "五七桐" },
+  name: { en: "Paulownia, five-seven-five", ja: "五七桐" },
   reading: "ごしちのきり",
   romaji: "goshichi no kiri",
   frame: "none",
@@ -230,7 +230,7 @@ export const kageGosanNoKiri = defineCrest({
     en: `No cell of its own in the 1892 crest book: ${KAGE_CELLS.en}. ${KAGE_PARTS.en} The outline is plain geometry: each leaf, each bud and the joint is a line the package's thread weight wide (2.4 of the page's 200) inside its own edge, the line's inner edge on circles of the same centres smaller by that width; each bud is outlined as one shape, the edges where its discs overlap left out and the line turning on a small circle, its radius one line width, at each crossing of its discs; and the white midribs and veins become lines of the same width.`,
     ja: `1892年の紋帳に、この紋そのものの図はありません。${KAGE_CELLS.ja}。${KAGE_PARTS.ja}輪郭は単純な幾何の作図です。葉、つぼみ、節を、それぞれの縁の内側に、このパッケージの糸輪と同じ太さ（ページの200のうち2.4）の線で描きます。線の内側の縁は、同じ中心で、その太さだけ半径を小さくした円です。つぼみは、重なった丸を一つの形としてまとめ、その輪郭を描きます。ほかの丸の内側に入る縁は描かず、縁と縁が交わる所では、半径が線の太さと同じ小さな円に沿って線が曲がります。白い中肋と葉脈も、同じ太さの線にします。`,
   },
-  name: { en: "Outlined paulownia, five-three-five", ja: "陰五三桐" },
+  name: { en: "Outlined paulownia, three-five-three", ja: "陰五三桐" },
   reading: "かげごさんのきり",
   romaji: "kage gosan no kiri",
   frame: "none",
