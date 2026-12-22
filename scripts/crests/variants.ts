@@ -29,7 +29,8 @@ export const maruNiKumaiZasa = defineCrest({
     en: "The nine bamboo-grass leaves inside a ring about a tenth of the diameter thick, their tips a narrow white line from it.",
     ja: "直径の約10分の1の太さの輪の内側に、九枚笹を収め、葉の先を輪から細い白線一本分だけ離します。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "left page, fourth row, fourth column counted from the right (the leftmost): 丸に九枚笹", ja: "左頁、四段目、右から四列目（いちばん左）「丸に九枚笹」" }, read: READ_AT, measured: true },
+  measured: "The nine leaves are 九枚笹 (kumai-zasa)'s, unchanged but for their size. The ring is the package's medium ring (rule 6: 0.087 of the diameter, the white inside it 0.018, the leaves reaching 0.79 of the radius), the same for every ringed crest and not read from this cell. The cell was read again on 2026-12-22 to see how it differs: its ring is about 0.088 of its diameter thick (outer edge 151.8 px from the centre, inner line 125.0 px), and its leaf ends lie on a circle 117.0 px from the centre, 0.77 of the ring's outer radius, so the white between leaves and ring is about 5 on our page where ours is 3.5. That difference is kept, as rule 6 says. No number comes from any other drawing: the leaves' size in the ring is the package's standard one.",
+  source: { ...SHINSEN_MONCHO, frame: 37, place: { en: "left page, fourth row, fourth column counted from the right (the leftmost): 丸に九枚笹", ja: "左頁、四段目、右から四列目（いちばん左）「丸に九枚笹」" }, read: "2026-12-22", measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
     kumaiZasaBuild(c, "bamboo-grass", inner - RING_GAP);
@@ -53,10 +54,11 @@ export const maruNiTsuta = defineCrest({
     en: "The ivy leaf inside a ring about a tenth of the diameter thick, a narrow white line between them.",
     ja: "直径の約10分の1の太さの輪の内側に、蔦の葉を収め、輪とのあいだに細い白線を残します。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 22, place: { en: "left page, fourth row, first column counted from the right: 丸に蔦", ja: "左頁、四段目、右から一列目「丸に蔦」" }, read: READ_AT, measured: true },
+  measured: "The leaf is 蔦 (tsuta)'s, unchanged but for its size. The ring is the package's medium ring (rule 6: 0.087 of the diameter, the white inside it 0.018, the leaf reaching 0.79 of the radius), the same for every ringed crest and not read from this cell. The cell, read on 2026-12-22, draws a thinner ring with the leaf almost touching it: between its two printed lines (152.1 and 135.8 px from the centre, the outer edge at 154.2 px) the ring is about 0.06 of its diameter thick, and the leaf's side lobes reach 0.84 to 0.85 of the ring's outer radius (129.5 to 132 px), the lower lobe 0.83 and the upper lobes 0.79. Rule 6 keeps the package's ring and white where a cell does this, so the leaf's farthest point meets the ring's white, 75.7 from the centre (it stopped at 71.2 before, a number that was not the rule's and not the cell's). No number comes from any other drawing.",
+  source: { ...SHINSEN_MONCHO, frame: 22, place: { en: "left page, fourth row, first column counted from the right: 丸に蔦", ja: "左頁、四段目、右から一列目「丸に蔦」" }, read: "2026-12-22", measured: true },
   build(c) {
     const inner = c.ring("ring-medium");
-    tsutaBuild(c, "ivy", inner - 8);
+    tsutaBuild(c, "ivy", inner - RING_GAP);
   },
 });
 

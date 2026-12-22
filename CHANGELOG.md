@@ -13,6 +13,7 @@ All notable changes to this project are written here. The format follows
 - **三つ盛り亀甲 (`mitsumori-kikko`) takes the redrawn bands of 三つ盛り亀甲に花菱**, measured from frame 41 of the 1892 crest book: a wider thick band and a smaller opening. 三つ盛り亀甲の帯を、41コマの図から描き直した「三つ盛り亀甲に花菱」の帯に替えました。太い帯は広く、中の白いところは小さくなりました。
 - **糸輪に三つ盛り亀甲に花菱 (`itowa-ni-mitsumori-kikko-ni-hanabishi`) takes the redrawn shells and flowers of 三つ盛り亀甲に花菱**, measured from frame 41 of the 1892 crest book and made smaller to stand in its thin ring. 糸輪に三つ盛り亀甲に花菱の亀甲と花を、41コマの図から描き直した「三つ盛り亀甲に花菱」のものに替えました。
 - **亀甲に三つ柏 (`kikko-ni-mitsu-gashiwa`) takes the redrawn shell of 亀甲に花菱**, measured from frame 41 of the 1892 crest book; its three oak leaves are a little smaller, their tips 41 from the centre where they were 44. 亀甲に三つ柏の亀甲を、41コマの図から描き直した「亀甲に花菱」の亀甲に替えました。三枚の柏の葉は少し小さくなりました（葉の先は、中心から44だったものが41になりました）。
+- **丸に蔦 (`maru-ni-tsuta`): the leaf fills the ring as every ringed crest does**, its farthest point at the ring's white (construction rule 6), so it is about 6% larger. The notes of 丸に蔦 and 丸に九枚笹 (`maru-ni-kumai-zasa`) now say that the ring and the size in it are the package's, and how each cell differs; no number in them comes from a present-day picture. The drawing of 丸に九枚笹 is unchanged. 丸に蔦の葉を、ほかの丸に入った紋と同じように、輪の内側の白いところまで広げました（約6％大きくなります）。丸に蔦と丸に九枚笹の注記に、輪と大きさはこのパッケージの決まりであることと、紋帳の図とのちがいを書きました。今の絵から取った数字はありません。丸に九枚笹の絵は変わっていません。
 
 ## [1.18.0] - 2026-12-21
 
