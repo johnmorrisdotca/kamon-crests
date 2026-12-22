@@ -4,6 +4,7 @@ import { ikedaChoBuild } from "./drawn/ikeda-cho.ts";
 import { kawariGenjiChoBuild } from "./drawn/kawari-genji-cho.ts";
 import { korinChoBuild } from "./drawn/korin-cho.ts";
 import { mitsuKochoBuild } from "./drawn/mitsu-kocho.ts";
+import { mitsuYoseChoBuild } from "./drawn/mitsu-yose-cho.ts";
 import { mukaiChoBuild } from "./drawn/mukai-cho.ts";
 import { onbeChoBuild } from "./drawn/onbe-cho.ts";
 import { sayuNoMukaiChoBuild } from "./drawn/sayu-no-mukai-cho.ts";
@@ -224,4 +225,28 @@ export const genjiCho = defineCrest({
     ja: "頭を下に、尾を上に広げた蝶を、上から見た形です。前の羽には、ハートの形を一つ、丸い点を四つ、縁に二つ山の切れ込みを二か所、波形の線を二本、胴のそばに長い帯を四本入れます。その後ろに、細い羽と、先が巻いた羽と、上の縁が波形の尾を広げます。胴は丸い形を二つ重ね、中に弓形の線を入れます。下には、すその開いた頭、輪の目二つ、先を巻いた触角二本を描きます。",
   },
   build: genjiChoBuild,
+});
+
+export const mitsuYoseCho = defineCrest({
+  id: "mitsu-yose-cho",
+  name: { en: "Three gathered butterflies", ja: "三つ寄せ蝶" },
+  reading: "みつよせちょう",
+  romaji: "mitsu yose chō",
+  frame: "none",
+  motifs: [{ motif: "butterfly", count: 3, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッよせてふ"],
+  source: {
+    ...SHINSEN_MONCHO,
+    frame: 34,
+    place: { en: "left page, first row, second column from the right: 三ッよせてふ", ja: "左頁、一段目、右から二列目「三ッよせてふ」" },
+    read: "2026-12-22",
+    measured: true,
+  },
+  measured: "Measured from the frame at its full size. The three printed butterflies differ, and one's legs are blotted, so one butterfly is drawn from the mean of the three and turned by exact thirds. The legs follow the two clear ones, four bent legs each.",
+  construction: {
+    en: "Three swallowtails seen from the side gather with their heads at the middle and their wings outward, each a third of a turn from the next. Each has a near forewing with three ringed eyes, a far forewing with two, and a double wavy line in both. A lobed hindwing with four veins shows a second tail behind it. There are two curling feelers, four bent legs, and a round head with a rolled tongue.",
+    ja: "横から見た三羽の揚羽蝶を、頭を真ん中に寄せ、羽を外へ向けて、円を三等分した位置に置きます。手前の前の羽には輪の目を三つ、奥の前の羽には二つ入れ、どちらにも波形の線を二本入れます。筋が四本ある後ろの羽の向こうに、もう一つの尾を見せます。先を巻いた触角が二本、曲がった脚が四本あり、丸い頭には巻いた舌がつきます。",
+  },
+  build: mitsuYoseChoBuild,
 });
