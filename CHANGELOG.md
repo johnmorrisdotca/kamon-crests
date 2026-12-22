@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **花州浜 (`hana-suhama`), flowered sandbar tray in a ring.** A sandbar shaped like a five-petal flower, the same on both sides, a pointed top petal between hollow flanks, pointed side petals and straight-footed lower petals, with a narrow slit ending in a round knob between every two petals, measured from its own cell in frame 45 of the 1892 crest book (花すはま, left page, third row, third column from the right).
+
 ## [1.10.0] - 2026-12-08
 
 ### Added

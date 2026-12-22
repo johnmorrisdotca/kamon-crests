@@ -6599,7 +6599,10 @@
       "status": "missing"
     },
     "45-L-3-3": {
-      "status": "missing"
+      "status": "drawn",
+      "crestIds": [
+        "hana-suhama"
+      ]
     },
     "45-L-3-4": {
       "status": "drawn",
@@ -6635,8 +6638,8 @@
   "counts": {
     "totals": {
       "cells": 1296,
-      "drawn": 893,
-      "missing": 320,
+      "drawn": 894,
+      "missing": 319,
       "held": 83
     },
     "frames": {
@@ -6882,8 +6885,8 @@
       },
       "45": {
         "cells": 32,
-        "drawn": 27,
-        "missing": 4,
+        "drawn": 28,
+        "missing": 3,
         "held": 1
       }
     },
@@ -7370,8 +7373,8 @@
       },
       "45L": {
         "cells": 16,
-        "drawn": 13,
-        "missing": 3,
+        "drawn": 14,
+        "missing": 2,
         "held": 0
       }
     }

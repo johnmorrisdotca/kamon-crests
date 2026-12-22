@@ -7667,6 +7667,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 6 guides, 1 shapes, 13 steps.
 
+## Flowered sandbar tray in a ring · 花州浜 (`hana-suhama`)
+
+A thin ring holds a sandbar shaped like a flower of five petals, the same on both sides. The top petal rises to a point between two hollow flanks; each side petal runs out to a point; each lower petal ends in a corner and a straight foot. Between every two petals a narrow white slit runs in and ends in a round knob.
+
+細い輪の中に、花びらが五枚ある花の形の州浜を、左右対称に置きます。上の花びらは、両わきをくぼませて先をとがらせます。両わきの花びらは、外へ伸ばして先をとがらせます。下の二枚の花びらは、先を角にして、底をまっすぐにします。どの花びらの間にも、細い白い切れ込みを入れ、その奥を丸い玉にします。
+
+Measured: Measured from the book's cell, turned back by the 1.5 degrees the print leans, about the middle of the flower, 0.615 of the package's units to one pixel of the frame, so that the lower petals' corners reach 86.1, the room inside the package's thin ring. Each line is read where the print's line runs down its middle, and the two halves are averaged. The top petal's point stands 79.8 up, between hollow flanks of radius 17; its shoulder is a run of arcs of 51 and 17. The side petals' points stand 80.1 out and 12.6 up, and the lower petals' corners 44.4 out and 73.8 down, the farthest ink. The slits run in to round knobs 9 across, centred 34.5 out at 50 degrees from the top, 39 out at 132 degrees and 44.3 down; the bottom slit is 4.3 wide. What was read as the intent: the two halves are made equal (the print's left side petal is about 3 units larger and its knobs sit up to 4 units deeper than the right's), and the five knobs are drawn alike, where the print's run 8.3 to 9 across. The ring is the package's thin ring (rule 6); the print's ring is two fine lines about 4 apart, a little off centre to the lower left, and ours is centred.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 45, left page, third row, third column from the right: 花すはま (左頁、三段目、右から三列目「花すはま」); public domain (保護期間満了); read 2026-12-07.
+
+51 guides, 2 shapes, 71 steps.
+
 ## Flower-shaped sandbar tray · 花形州浜 (`hanagata-suhama`)
 
 Three rounded crowns meet around a filled centre. Each crown has a large middle lobe and two smaller shoulders.
