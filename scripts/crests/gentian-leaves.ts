@@ -1,6 +1,6 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { itowaNiYotsuRindoBuild, mitsubaRindoBuild, shippoRindoBuild } from "./drawn/gentian-leaves.ts";
-import { mitsuRindoBuild } from "./drawn/gentian-sprays.ts";
+import { mitsuRindoBuild, mitsuSasaRindoBuild } from "./drawn/gentian-sprays.ts";
 import { defineCrest } from "./util.ts";
 
 export const mitsubaRindo = defineCrest({
@@ -73,4 +73,22 @@ export const mitsuRindo = defineCrest({
   measured: "Read at the frame's full size, 1.56 pixels to a unit, the centre where the three middle leaves meet. In the upper spray the middle leaf runs from the neck 60 above the centre down to the centre and is 30 wide, its top round. The leaves beside it end 59 from the centre and the outer leaves 93 from the centre, both on the lines 60 degrees to either side of the spray's axis, where they meet the neighbouring spray's leaves; they are about 22 and 21 wide (the print's range from 14 to 25). The calyx is 16 wide and about 9.5 tall. The flower's heart is 79 above the centre, its upright tip 17 from the heart, its side tips 25 to either side and 4 above the heart, its lower tips 16.5 to either side and 14.5 below, the corners between them at 10.5 to either side and 8.5 above, 14.5 to either side and 4.5 below, and 9 below on the axis; a curved line 20 long marks its face. A side flower's middle tip stands 42.5 to the side and 84.5 above the centre, its side tips 14 to either side and 7 lower, the corners between them 6.3 to either side and 9.3 lower. The three sprays are made equal turns of the upper one and each spray is made symmetric. The book prints the crest in outline; the leaves and flowers are solid here, with the midribs and the lines between overlapping parts left as paper 1.15 wide.",
   source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "right page, second row, second column from the right: 三ッりんだう", ja: "右頁、二段目、右から二列目「三ッりんだう」" }, read: "2026-12-22", measured: true },
   build: mitsuRindoBuild,
+});
+
+export const mitsuSasaRindo = defineCrest({
+  id: "mitsu-sasa-rindo",
+  name: { en: "Three bamboo-grass gentians", ja: "三つ笹竜胆" },
+  reading: "みつささりんどう",
+  romaji: "mitsu sasa rindō",
+  frame: "none",
+  motifs: [{ motif: "gentian", count: 9, arrangement: "radial" }, { motif: "bamboo-grass", count: 15, arrangement: "radial" }],
+  families: [],
+  aliases: ["三ッさゝりんだう"],
+  construction: {
+    en: "Three sprays of bamboo grass and gentian stand inside a fine ring with their leaves towards the centre and their flowers outside the ring. In each spray a broad middle leaf with a round top runs from the ring to the centre, a leaf on either side reaches the neighbouring spray's leaf, and a narrow outer leaf on either side follows the inside of the ring to the neighbouring spray's. Over each spray a five-pointed flower with five veins stands on the ring, with a narrower flower on either side of it, nine in all. A leaf in front is parted from the one behind by a hairline of paper.",
+    ja: "細い輪の中に、笹竜胆を三つ、葉を中心に、花を輪の外に向けて置きます。まん中の葉は上を丸くして輪から中心まで伸ばし、その両側の葉はとなりの笹竜胆の葉と先を合わせ、いちばん外の細い葉は輪の内側に沿わせて、となりの葉と先を合わせます。輪の外には、葉の上に、筋を五本入れた先のとがった花びら五枚の花を置き、その両側に少し細い花を置いて、全部で九つにします。手前の葉と後ろの葉の間は、細い白い線で分けます。",
+  },
+  measured: "Read at the frame's full size, 1.714 pixels to a unit, the centre that of the ring. The ring's two printed circles are about 68 and 64.5 from the centre; it is drawn from 67 to 63.8, and the leaves keep a hairline inside it. The middle leaf runs from the ring to the centre and is 30 wide, its top round. The leaves beside it end 40 from the centre on the lines 60 degrees to either side of the spray's axis and are 22 wide. Each outer leaf runs from the neck to the same 60-degree line along the inside of the ring; its inner edge is struck at 116 and passes about 4.5 inside the chord, so the leaf is about 13 wide, and its midrib is struck at 148. The large flowers are the shared gentian flower with five veins, heart 80.5 from the centre, upright tip on the layout circle, about 46 across (the print's about 47). Their veins are white lines 1.6 wide, the leaves' midribs and partings 1.15. The small flowers stand 38.5 degrees to either side, the same flower drawn 0.78 as wide (the print's are about 40 across). The print's flowers have a longer upright tip and shorter lower tips than the shared flower, its lower sprays sit lower and larger than the upper one, and its leaves meet a little above the ring's centre; all three sprays are equal turns of the upper one, made symmetric about its axis.",
+  source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "right page, second row, third column from the right: 三ッさゝりんだう", ja: "右頁、二段目、右から三列目「三ッさゝりんだう」" }, read: "2026-12-22", measured: true },
+  build: mitsuSasaRindoBuild,
 });

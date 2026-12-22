@@ -1,5 +1,6 @@
+import { WEIGHT } from "../../construct/builder.ts";
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, seg } from "../../construct/compass.ts";
+import { DEG, angleOf, carve, circleThrough, disc, onCircle, seg, shortArc, thickArc, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { gentianFlower } from "../library/gentian-flower.ts";
@@ -56,5 +57,42 @@ export function mitsuRindoBuild(c: Builder): void {
       blade(c, turn, [-8, 64.5], [8, 64.5], 9.5, false, false);
       gentianFlower.build(c, turned([0, 79], turn), turn, 17, { motif: GENTIAN, keyline: PAPER, paper: PAPER });
     }));
+  }
+}
+
+function huggingLeaf(room: number, side: number, under: number, vein: number): Region[] {
+  const foot: V = [0, room];
+  const tip = at(room, side * 60);
+  const inner = circleThrough(foot, tip, under, at(300, side * 30));
+  const rib = circleThrough(foot, tip, vein, at(-300, side * 30));
+  const from = angleOf(rib.c, foot);
+  const sweep = Math.atan2(Math.sin(angleOf(rib.c, tip) - from), Math.cos(angleOf(rib.c, tip) - from));
+  const [a0, a1] = [from + .14 * sweep, from + .86 * sweep];
+  const edge = [shortArc({ c: [0, 0], r: room }, foot, tip), shortArc(inner, tip, foot)];
+
+  return carve([edge], [thickArc(rib.c, rib.r, PAPER, a0, a1), disc(onCircle(rib.c, rib.r, a0), PAPER / 2), disc(onCircle(rib.c, rib.r, a1), PAPER / 2)]);
+}
+
+export function mitsuSasaRindoBuild(c: Builder): void {
+  const rim = 67;
+  const band = 3.2;
+  const room = rim - band - PAPER;
+  const heart = 80.5;
+
+  c.precision(2);
+  c.guideCircle(C0, R);
+  c.guideCircle(C0, rim);
+  c.guideCircle(C0, rim - band);
+  c.fill(GENTIAN, toPath([disc([0, 0], rim), disc([0, 0], rim - band)], { k: 1 }), "evenodd");
+  for (const turn of TURNS) {
+    c.group(() => layerParts(c, () => {
+      for (const side of [-1, 1]) fillPart(c, SASA, huggingLeaf(room, side, 116, 148), { k: 1, turn }, PAPER);
+      for (const side of [-1, 1]) blade(c, turn, [0, room - 2], at(40, side * 60), 22);
+      blade(c, turn, [0, room], [0, 0], 30, true);
+    }));
+    c.group(() => {
+      gentianFlower.build(c, turned([0, heart], turn), turn, R - heart, { motif: GENTIAN, mark: "veins", paper: WEIGHT.hair });
+      for (const side of [-1, 1]) gentianFlower.build(c, at(heart, turn + side * 38.5), turn + side * 38.5, R - heart, { motif: GENTIAN, mark: "veins", width: .78, paper: WEIGHT.hair });
+    });
   }
 }
