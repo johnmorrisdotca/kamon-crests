@@ -3,6 +3,7 @@ import { chuwaNiHitotsuIkariBuild } from "./drawn/ikari.ts";
 import { mitsuTsunaIkariBuild } from "./drawn/mitsu-tsuna-ikari.ts";
 import { hitotsuTsunaIkariBuild } from "./drawn/hitotsu-tsuna-ikari.ts";
 import { mitsuWariIkariBuild } from "./drawn/mitsu-wari-ikari.ts";
+import { yotsuIkariBuild } from "./drawn/yotsu-ikari.ts";
 import { defineCrest } from "./util.ts";
 
 export const chuwaNiHitotsuIkari = defineCrest({
@@ -75,4 +76,22 @@ export const mitsuWariIkari = defineCrest({
   measured: "The cell's outer circle is about 296 pixels across. Its three eyes stand at 32, 145 and 263 degrees and are drawn a third of a turn apart from 27 degrees: each a half ring of radius 17 with an opening of 11.5, centred 89 units from the middle. The band along the rim is printed from nothing to about 9 units wide and is drawn 6 wide all the way round. The three pairs of flukes differ in the print by up to 10 units, so each edge is the mean of the three after turning them onto one another: the outer fluke's tip 38 units from the centre, the inner one's 15, and the gap between them closing 79 out. A white line 2 units wide parts the flukes from the rim and from the eye, where the print rules its rim line past them.",
   source: { ...SHINSEN_MONCHO, frame: 7, place: { en: "left page, first row, first column from the right: 三ッワリいかり", ja: "左頁、一段目、右から一列目「三ッワリいかり」" }, read: "2026-12-22", measured: true },
   build: mitsuWariIkariBuild,
+});
+
+export const yotsuIkari = defineCrest({
+  id: "yotsu-ikari",
+  name: { en: "Four anchors", ja: "四つ錨" },
+  reading: "よついかり",
+  romaji: "yotsu ikari",
+  frame: "none",
+  motifs: [{ motif: "anchor", count: 4, arrangement: "radial" }],
+  families: [],
+  aliases: ["四ッいかり", "四つ碇"],
+  construction: {
+    en: "Two large anchors stand at the top and bottom with their heads outwards, and two small ones lie at the left and right. The four shanks meet at a square block in the middle. Each large anchor has a notch in its head and two pairs of flukes: the outer pair runs round the rim and joins the other anchor's at the sides, and the inner pair ends in points that a thin line joins. Each small anchor has a pair of short horned flukes and a pair of long ones that curl round a round opening and touch the large anchors' shanks.",
+    ja: "大きい錨を上下に二つ、頭を外へ向けて置き、小さい錨を左右に二つ寝かせます。四本の柄を真ん中の四角でつなぎます。大きい錨は頭に切れ込みがあり、爪が二対あります。外の爪は縁に沿って回り、横で向かいの錨の爪とつながります。内の爪は先がとがり、細い線で向かいの爪とつながります。小さい錨には、角のような短い爪が一対と、丸い抜きを巻いて大きい錨の柄に届く長い爪が一対あります。",
+  },
+  measured: "The cell's outline is about 296 pixels across and is drawn as a circle of 96 units with a notch 15 deep in each head; the print's notches are 17 deep at the top and 12 at the bottom. The print's four quarters differ by up to 6 units, so every edge is the mean of the four after mirroring them onto one another. The outer flukes are 5.5 wide at the sides. The gap between the two pairs of flukes is about 9 wide. The inner flukes end 7 units above and below the side axis, and the line that joins them is 2 wide, 70.6 units out. The round openings have a radius of 20 and are centred 14.6 and 23.6 units from the axes. The block is 24.4 units square, with a white line 2 wide round it. The print rules a second thin line inside each small anchor's horn: on its inner side in one quarter, its outer side in two and not at all in the fourth. It is left out, and so is the dot printed at the centre.",
+  source: { ...SHINSEN_MONCHO, frame: 7, place: { en: "left page, second row, first column from the right: 四ッいかり", ja: "左頁、二段目、右から一列目「四ッいかり」" }, read: "2026-12-22", measured: true },
+  build: yotsuIkariBuild,
 });

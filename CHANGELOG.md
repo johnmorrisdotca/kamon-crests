@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **四つ錨 (`yotsu-ikari`).** Two large anchors above and below and two small ones at the sides, their shanks meeting at a square block. Measured from frame 7 of the 1892 crest book. 1892年の紋帳7コマの「四ッいかり」を測って描きました。大きい錨を上下に、小さい錨を左右に置き、柄を真ん中の四角でつなぎます。
 - **三つ割り錨 (`mitsu-wari-ikari`).** Three anchors split down the shank turn round a ring made of their shanks, each with a half-round eye on the ring. Measured from frame 7 of the 1892 crest book. 1892年の紋帳7コマの「三ッワリいかり」を測って描きました。柄で割った錨を三つ、柄を輪にして回します。
 - **一つ綱錨 (`hitotsu-tsuna-ikari`).** One anchor inside a twisted rope ring whose ends cross at the foot and tie a bow at the anchor’s eye. Measured from frame 7 of the 1892 crest book. 1892年の紋帳7コマの「一ッつないかり」を測って描きました。撚り綱の輪の中に錨を一つ置き、綱の端を錨の環のところで結びます。
 
