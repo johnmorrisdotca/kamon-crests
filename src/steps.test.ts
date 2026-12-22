@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 
 import { piecesOf, tagsOf } from "../scripts/test-helpers";
 import type { Tag } from "../scripts/test-helpers";
+import { orderFills } from "../scripts/construct/white-order";
 import { CREST_IDS } from "./data/ids.data";
 import { LOADERS, STEP_LOADERS } from "./data/loaders.data";
 import { MANIFEST } from "./manifest";
@@ -35,7 +36,7 @@ describe("every crest's construction", () => {
       expect(construction.guides.length, "guides").toBeGreaterThan(0);
       expect(construction.shapes.length, "shapes").toBeGreaterThan(0);
       expect(construction.steps.length, "steps").toBeGreaterThan(construction.guides.length);
-      expect(construction.steps).toEqual(stepsOf(construction.guides, construction.shapes));
+      expect(construction.steps).toEqual(orderFills(construction.shapes, stepsOf(construction.guides, construction.shapes)));
       const guides = construction.steps.flatMap((step) => (step.op === "guide" ? [step.guide] : []));
       expect(guides).toEqual(construction.guides.map((_, i) => i));
       const drawn = construction.steps.flatMap((step) => (step.op === "draw" || (step.op === "turn" && step.outlineOnly !== true) ? step.shapes : []));
@@ -135,11 +136,10 @@ describe("every crest's construction", () => {
     it(`${id} turns only a unit already drawn`, () => {
       construction.steps.forEach((step, i) => {
         if (step.op === "draw" && construction.shapes[step.shapes[0]].turn !== undefined) {
-          const ready = construction.steps.slice(0, i).reverse().find((one) => one.op !== "white");
-          expect(ready).toMatchObject({ op: "turn", outlineOnly: true, shapes: step.shapes });
+          expect(construction.steps.slice(0, i)).toContainEqual({ op: "turn", outlineOnly: true, shapes: step.shapes });
         }
         if (step.op !== "turn") return;
-        expect(["draw", "turn"]).toContain(construction.steps[i - 1].op);
+        expect(construction.steps.slice(0, i).some((one) => one.op === "thicken")).toBe(true);
         for (const index of step.shapes) expect(construction.shapes[index].turn).toBeTypeOf("number");
       });
     });

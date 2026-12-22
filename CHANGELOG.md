@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- **White-line edges are ruled before crossing fills.** The player waits to fill a crossing part until both edges of the white line are on the page. 白い線を横切る部分は、白い線の両側を引いてから塗ります。
+
 ## [1.20.0] - 2026-12-22
 
 ### Added

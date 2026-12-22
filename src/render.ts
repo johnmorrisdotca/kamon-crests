@@ -67,7 +67,7 @@ export interface Shape {
  *
  * 1. the compass underdrawing, width by width: `centres` marks the centres of the circles of one width, `guide` strikes each circle, and `mark` steps the compass round a circle to mark a hexagon's corners;
  * 2. the ruled underdrawing: `guide`, for a line, rules it full length, from edge to edge of the layout circle;
- * 3. `trace`: only what is needed of the underdrawing is traced, a group of shapes' outlines, thin, along circles and lines already there. Each `white` step rules one white line at its full width;
+ * 3. `trace`: only what is needed of the underdrawing is traced, a group of shapes' outlines, thin, along circles and lines already there. Each `white` step rules the two edges of one white line;
  * 4. `thicken`: the traced outlines are made heavier;
  * 5. `draw` fills a group of shapes, and `turn` builds the unit again at each of its other places (the shapes that are that unit turned or mirrored): the same guides struck there, then its ink;
  * 6. `fade`: finished, the guides flash bold for a moment, then are rubbed out.
@@ -954,8 +954,8 @@ const standing = (guide: Guide): string => {
 
 /**
  * The same construction with every place built in full. A `turn` step builds the unit at its other places in one quick step; here each
- * place, clockwise from the unit, is built as the unit was, one after another: the unit's circles struck one by one at the place (with
- * their centres marked), its lines ruled, the place's shapes traced and thickened, then filled. Nothing is copied or flipped across: each
+ * place, clockwise from the unit, is built as the unit was: its circles struck one by one at the place (with their centres marked),
+ * its lines ruled, and its shapes traced, thickened and filled. A crossing fill can wait for a later place's white line. Each
  * place's circles and lines are written where they stand. The steps grow by the places, each marked `place`, and the shapes, so the finished crest, are the same.
  *
  * @param construction - A crest's construction (`crestSteps()` loads it).
