@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **Bilingual tags for every crest.** Search for kinds of motifs such as birds or flowers, filter with `findCrests({ tag })`, and get labels from `TAGS` and counts from `facets().tags`. すべての家紋に日英のタグを追加しました。「鳥」や「花」など、紋の題材の種類で検索したり、タグで絞り込んだりできます。タグの名前は `TAGS`、家紋の数は `facets().tags` で取得できます。
+
 ### Changed
 
 - **Guide lines are thinner and lighter.** The underdrawing is ruled at 0.4 instead of 0.8 and shown fainter, so the inked outline stands clear of it in a busy crest. 下書きの線を細く（0.8から0.4へ）、薄くしました。線の多い紋でも、墨の輪郭がはっきり見えます。

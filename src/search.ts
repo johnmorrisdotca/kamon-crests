@@ -1,7 +1,7 @@
-// The entry @johnmorrisdotca/kamon-crests/search: find crests by their parts, their names, their families and who uses them.
+// The entry @johnmorrisdotca/kamon-crests/search: find crests by their parts, names, families, tags and who uses them.
 
-import { COUNT_WORDS, FAMILY_SEARCH_TERMS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, RING_WORDS, SEARCH_ALIASES } from "./data/search.data.js";
-import { MANIFEST, MOTIF_FAMILIES, motifFamily } from "./manifest.js";
+import { COUNT_WORDS, FAMILY_SEARCH_TERMS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, RING_WORDS, SEARCH_ALIASES, TAG_SEARCH_TERMS } from "./data/search.data.js";
+import { MANIFEST, MOTIF_FAMILIES, TAGS, motifFamily } from "./manifest.js";
 import type { CrestOrigin, CrestRecord, CrestStats, MotifFamily } from "./manifest.js";
 import type { MotifUse } from "./manifest.types.js";
 import { ARRANGEMENTS, FRAMES, MOTIFS, ORIGINS, TURNS, countName, term } from "./parts.js";
@@ -50,7 +50,7 @@ export type CountRange = number | { min?: number; max?: number };
  * ```
  */
 export interface CrestQuery extends Partial<Record<CrestCount, CountRange>> {
-  /** A name, description, house, alias or user. Counts and frames in descriptions can also match the crest's parts. */
+  /** A name, description, house, alias, tag or user. Counts and frames in descriptions can also match the crest's parts. */
   text?: string;
   /** The first kana of the full Japanese reading. Hiragana and katakana both work. */
   initialKana?: string;
@@ -72,6 +72,8 @@ export interface CrestQuery extends Partial<Record<CrestCount, CountRange>> {
   family?: string;
   /** A motif family's id, or several: "fuji" for every wisteria, the crest and its variants (see `MOTIF_FAMILIES`). */
   motifFamily?: string | string[];
+  /** A tag's id, or several: "bird" for every bird crest (see `TAGS` in `/manifest`). */
+  tag?: string | string[];
   /** Where the crests come from: `book` for those with their own cell in the 1892 crest book, `variant` for those with none (`ORIGINS` in `/parts`). */
   origin?: CrestOrigin;
   /** True for crests that have a present-day user; a kind ("company", "government", "shrine-temple", "town", "team", "other") for crests used by that kind. */
@@ -93,6 +95,7 @@ type SearchField = ReturnType<typeof searchField>;
 const searchAliases: Readonly<Record<string, string[]>> = SEARCH_ALIASES;
 const familyAliases: Readonly<Record<string, { en: readonly string[]; ja: readonly string[] }>> = FAMILY_SEARCH_TERMS;
 const motifAliases: Readonly<Record<string, { en: string[]; ja: string }>> = MOTIF_SEARCH_TERMS;
+const tagTerms: Readonly<Record<string, readonly string[]>> = TAG_SEARCH_TERMS;
 const motifKinds = new Map(MOTIFS.map(({ id, kind }) => [id, kind]));
 const EXACT_NAME = 100;
 const EXACT_ALIAS = 90;
@@ -116,6 +119,13 @@ const fieldsForPart = (id: string): SearchField[] => {
 
 const bestMatch = (fields: readonly SearchField[], ask: SearchText): number =>
   fields.reduce((best, field) => Math.max(best, textMatch(field, ask)), 0);
+
+const tagFields = TAGS.map(({ id, en, ja, reading }) => ({
+  id, fields: [id, en, ja, reading, ...tagTerms[id]].map((name) => searchField(name)),
+}));
+
+const tagsMatching = (ask: SearchText): ReadonlySet<string> =>
+  new Set(tagFields.filter(({ fields }) => bestMatch(fields, ask) >= 2).map(({ id }) => id));
 
 const namedFields = ({ id, en, ja, reading, romaji }: { id: string; en: string; ja: string; reading?: string; romaji?: string }): SearchField[] => [
   searchField(id, true), searchField(en), searchField(ja), searchField(reading ?? ""),
@@ -193,7 +203,7 @@ const describeText = (text: string) => {
   return { ring, count, rest: words.join(" ") };
 };
 
-const rankText = (record: CrestRecord, ask: SearchText, words: SearchText[]): number => {
+const rankText = (record: CrestRecord, ask: SearchText, words: SearchText[], tags: ReadonlySet<string>): number => {
   if (ask.exact === "") return 0;
   const index = indexOf(record);
   const name = bestMatch(index.names, ask);
@@ -206,6 +216,7 @@ const rankText = (record: CrestRecord, ask: SearchText, words: SearchText[]): nu
   if (person >= 2) return 75 + person;
   const motif = bestMatch(index.motifs, ask);
   if (motif >= 2) return 70 + motif;
+  if (record.tags?.some((id) => tags.has(id))) return record.variantKind === "base" ? 65 : 64;
   if (name > 0) return 60;
   if (alias || family || person || motif) return 50;
   const fields = [...index.names, ...index.aliases, ...index.familyNames, ...index.people, ...index.motifs];
@@ -221,16 +232,19 @@ const matchQuery = (query: CrestQuery) => {
   const arrangements = list(query.arrangement);
   const family = query.family === undefined ? undefined : fold(query.family);
   const kin = list(query.motifFamily);
+  const tags = list(query.tag);
   const initial = hiragana(query.initialKana ?? "");
   const raw = query.text ?? "";
   const rawAsk = searchText(raw);
   const named = namedArrangements.find(({ fields }) => bestMatch(fields, rawAsk) >= 2);
   const text = named?.arrangement.romaji ?? raw;
   const asked = searchText(text);
+  const askedTags = tagsMatching(asked);
   const words = textWords(text).map(searchText);
   const description = describeText(text);
   const described = description.ring || description.count !== undefined;
   const details = searchText(description.rest);
+  const detailTags = described ? tagsMatching(details) : askedTags;
   const detailWords = textWords(description.rest).map(searchText);
 
   const matchesMotif = (use: MotifUse): boolean => {
@@ -259,13 +273,14 @@ const matchQuery = (query: CrestQuery) => {
     if (frames !== undefined && !frames.includes(record.frame)) return null;
     if (query.ring !== undefined && query.ring !== ring) return null;
     if (kin !== undefined && !kin.includes(record.family)) return null;
+    if (tags !== undefined && !record.tags?.some((id) => tags.includes(id))) return null;
     if (initial !== "" && !hiragana(record.name.reading).startsWith(initial)) return null;
     if (family !== undefined && !record.families.some((one) => [one.en, one.ja, one.reading ?? ""].some((name) => fold(name).includes(family)))) return null;
     if (query.origin !== undefined && record.origin !== query.origin) return null;
     if (query.usedBy === true && record.usedBy.length === 0) return null;
     if (typeof query.usedBy === "string" && !record.usedBy.some((user) => user.kind === query.usedBy)) return null;
 
-    const rank = rankText(record, asked, words);
+    const rank = rankText(record, asked, words, askedTags);
     const namedCrest = rank >= EXACT_NAME || rank === EXACT_ALIAS;
     if (description.ring && !ring && !namedCrest) return null;
     const uses = record.motifs.filter(matchesMotif);
@@ -275,18 +290,19 @@ const matchQuery = (query: CrestQuery) => {
     if (describedUses.length > 0) {
       const same = describedUses.filter(matchesMotif);
       if (same.length === 0) return null;
-      const rest = description.count === undefined && details.exact !== "" ? rankText(record, details, detailWords) : -1;
+      const rest = description.count === undefined && details.exact !== "" ? rankText(record, details, detailWords, detailTags) : -1;
       return { rank: namedCrest ? rank : Math.max(rank, rest, 30), uses: same };
     }
     if (description.count !== undefined || namedCrest) return namedCrest ? { rank, uses } : null;
-    const rest = rankText(record, details, detailWords);
+    const rest = rankText(record, details, detailWords, detailTags);
     return rank < 0 && rest < 0 ? null : { rank: Math.max(rank, rest, 30), uses };
   };
 };
 
 /**
- * Finds crests by their parts or by a person's description. Exact names lead text results, followed by a named
- * motif family in catalogue order, aliases, houses and parts. Ties keep catalogue order. An explicit `sort` sorts by that count.
+ * Finds crests by their parts, tags or by a person's description. Exact names lead text results, followed by a named
+ * motif family in catalogue order, aliases, houses, parts and tags. A tag match favours a family's base over its variants.
+ * Ties keep catalogue order. An explicit `sort` sorts by that count.
  *
  * @param query - What to find; see `CrestQuery`. An empty query finds every crest.
  * @returns The matching records (see `/manifest`).
@@ -301,6 +317,7 @@ const matchQuery = (query: CrestQuery) => {
  * console.log(findCrests({ text: "tokugawa" })[0]?.id);                        // "mitsuba-aoi"
  * console.log(findCrests({ text: "fuji" }).map((record) => record.id).slice(0, 2)); // ["sagari-fuji", "maru-ni-sagari-fuji"]: the wisteria family, its plain form first
  * console.log(findCrests({ text: "ともえ" }).length);                         // by reading
+ * console.log(findCrests({ tag: "bird" }).length);                             // birds, including sparrows
  * console.log(findCrests({ circles: 2 }).length);                              // every crest of exactly two circles
  * console.log(findCrests({ circles: { min: 10 }, sort: "strokes" })[0]?.id);   // of ten circles or more, the fewest strokes first
  * console.log(findCrests({ origin: "book" }).length);                          // the crests with their own cell in the 1892 book, the variants left out
@@ -431,10 +448,11 @@ export interface SearchGroup {
 
 /**
  * Searches the catalogue, parts, Samurai tab, 1892 book and guides together. Exact crest names come first.
+ * Catalogue results also match English and Japanese tag names and search words.
  * Results within each group and the groups themselves are ordered by relevance. Equal item ranks retain source order.
  * The book and site index loads on the first nonempty search.
  *
- * @param text - A name, description, part, person, clan, book reference or guide.
+ * @param text - A name, description, part, tag, person, clan, book reference or guide.
  * @param limit - Maximum items per group (default 8), or 0 for counts alone.
  * @returns Nonempty groups with their total counts and top items. Blank or unmatched queries return an empty array.
  *
@@ -624,7 +642,7 @@ export const rankCrests = (options: { by?: CrestCount; order?: "asc" | "desc"; r
 export const topCrests = (n = 10, records: readonly CrestRecord[] = MANIFEST): CrestRecord[] => rankCrests({ order: "desc" }, records.filter((record) => record.redrawing !== true)).slice(0, Math.max(0, n));
 
 /**
- * How many crests have each part: the numbers a page puts on its chips.
+ * How many crests have each part or tag: the numbers a page puts on its chips.
  *
  * @example
  * ```ts
@@ -642,10 +660,12 @@ export interface Facets {
   usedBy: Record<string, number>;
   /** How many are from the book and how many are variants. */
   origins: Record<string, number>;
+  /** How many crests have each tag, counting parents too. */
+  tags: Record<string, number>;
 }
 
 /**
- * Counts, over some crests, how many have each frame, motif, count, arrangement, kind of present-day user and origin: the
+ * Counts, over some crests, how many have each frame, motif, count, arrangement, kind of present-day user, origin and tag: the
  * numbers on a search page's chips, which change as the search narrows.
  *
  * @param records - The crests to count; every crest when left out.
@@ -659,10 +679,11 @@ export interface Facets {
  * console.log(facets().frames["none"] > 10);                    // true
  * console.log(facets(findCrests({ ring: true })).motifs.tomoe); // how many ringed crests have tomoe
  * console.log(facets().origins.variant);                        // how many crests are variants, with no cell of their own in the book
+ * console.log(facets().tags.bird);                              // how many crests have the bird tag
  * ```
  */
 export const facets = (records: readonly CrestRecord[] = MANIFEST, query?: CrestQuery): Facets & { kinds: Record<string, number>; turns: Record<string, number> } => {
-  const out = { frames: {}, motifs: {}, counts: {}, arrangements: {}, kinds: {}, turns: {}, usedBy: {}, origins: {} };
+  const out = { frames: {}, motifs: {}, counts: {}, arrangements: {}, kinds: {}, turns: {}, usedBy: {}, origins: {}, tags: {} };
   const bump = (table: Record<string, number>, key: string): void => {
     table[key] = (table[key] ?? 0) + 1;
   };
@@ -679,6 +700,7 @@ export const facets = (records: readonly CrestRecord[] = MANIFEST, query?: Crest
     for (const turn of new Set(uses.map((use) => use.turn))) if (turn !== undefined) bump(out.turns, turn);
     for (const kind of new Set(record.usedBy.map((user) => user.kind))) bump(out.usedBy, kind);
     bump(out.origins, record.origin);
+    for (const id of new Set(record.tags)) bump(out.tags, id);
   }
 
   return out;

@@ -167,6 +167,27 @@ export interface Chapter {
 }
 
 /**
+ * One catalogue tag, with its English and Japanese names and its place in the tag vocabulary.
+ *
+ * @example
+ * ```ts
+ * import { TAGS, type CrestTag } from "@johnmorrisdotca/kamon-crests/manifest";
+ *
+ * const bird: CrestTag | undefined = TAGS.find(({ id }) => id === "bird");
+ * console.log(bird?.ja, bird?.reading, bird?.parent); // "鳥" "とり" "animal"
+ * ```
+ */
+export interface CrestTag {
+  id: string;
+  en: string;
+  ja: string;
+  /** The Japanese name in hiragana. */
+  reading: string;
+  /** The id of the broader tag, when there is one. */
+  parent?: string;
+}
+
+/**
  * A motif family: the crests that are versions of one motif, such as every wisteria (`fuji`). It is not a house: `CrestRecord.families`
  * names the clans that bore a crest, and a record's `family` is the id of one of these.
  *
@@ -190,6 +211,8 @@ export interface MotifFamily {
   reading: string;
   /** The id of its plain form, which is the first of its crests. */
   base: string;
+  /** The ids of this family's tags, including their parents. */
+  tags: readonly string[];
 }
 
 /**
@@ -237,6 +260,8 @@ export interface CrestRecord {
   frame: string;
   motifs: MotifUse[];
   families: FamilyUse[];
+  /** The ids of the tags from its motif families, including their parents, in alphabetical order. */
+  tags: readonly string[];
   /** Other names it can be found by. */
   aliases: string[];
   /**

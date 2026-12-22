@@ -11,10 +11,11 @@ import { statsOf } from "./construct/stats.ts";
 import { stepsModuleSource } from "./steps-module.ts";
 import { bookData, writeBookStates } from "./book-data.mjs";
 import { ALL } from "./crests/index.ts";
-import { CHAPTERS, FAMILIES, placeAll } from "./crests/families.ts";
+import { CHAPTERS, FAMILIES, placeAll, tagsForCrest } from "./crests/families.ts";
 import { NUMBERS } from "./crests/numbers.ts";
 import { RENAMED } from "./crests/renamed.ts";
 import { COUNT_WORDS, DESCRIBED_PARTS, FAMILY_SEARCH_TERMS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, OLD_KANJI, RING_WORDS, STOP_WORDS } from "./crests/search-terms.ts";
+import { TAG_DEFINITIONS, expandTags } from "./crests/tags.ts";
 import { USED_BY } from "./crests/used-by.ts";
 import { BUDGET_BYTES, CEILING_BYTES } from "./data-config.ts";
 import { writeCountDocuments } from "./display-counts.mjs";
@@ -155,20 +156,22 @@ export { svg };
   );
   writeFileSync(`src/steps/${def.id}.ts`, await stepsModuleSource(HEADER, def, construction));
   const secondsGuide = construction.guides.length;
+  const place = placeOf(def.id);
   records.push({
     id: def.id,
     no: numbers[def.id],
     ...currentOf(ledger[def.id]),
     name: { en: def.name.en, ja: def.name.ja, reading: def.reading, romaji: def.romaji },
-    family: placeOf(def.id).family,
-    familyReading: (familyOf.get(placeOf(def.id).family) as { reading: string }).reading,
-    base: placeOf(def.id).base,
-    variantKind: placeOf(def.id).variantKind,
-    variantRank: placeOf(def.id).variantRank,
+    family: place.family,
+    familyReading: (familyOf.get(place.family) as { reading: string }).reading,
+    base: place.base,
+    variantKind: place.variantKind,
+    variantRank: place.variantRank,
     origin: def.variantSource === undefined ? "book" : "variant",
     frame: def.frame,
     motifs: def.motifs,
     families: def.families,
+    tags: tagsForCrest(def, place.family),
     aliases: def.aliases ?? [],
     ...(def.note === undefined ? {} : { note: def.note }),
     usedBy: USED_BY[def.id] ?? [],
@@ -179,7 +182,6 @@ export { svg };
     stats: statsOf(made),
     ...(redrawing ? { redrawing: true } : {}),
   });
-  const place = placeOf(def.id);
   lines.push(`| ${numbers[def.id]} | \`${def.id}\`${def.variantSource === undefined ? "" : " *variant*"} | ${def.name.ja} | ${def.name.en} | ${place.family} | ${place.variantKind} | ${def.frame} | ${def.motifs.map((use) => `${use.motif} ×${use.count}`).join(", ")} | ${bytesOf(svg)} |`);
 }
 
@@ -238,9 +240,9 @@ ${ids.map((id) => `  ${JSON.stringify(id)}: () => import("../steps/${id}.js"),`)
 writeFileSync("src/data/names.data.ts", `${HEADER}\n/** Each crest's name: English, then Japanese. Small, so that the element and the lookups can name a crest without the whole manifest. */\nexport const NAMES: Record<string, readonly [string, string]> = ${JSON.stringify(Object.fromEntries(built.map(({ def }) => [def.id, [def.name.en, def.name.ja]])))};\n`);
 writeFileSync(
   "src/data/families.data.ts",
-  `${HEADER}import type { Chapter, MotifFamily } from "../manifest.types";\n\n/** The crest books' ${CHAPTERS.length} chapters, in their order. */\nexport const CHAPTER_LIST: readonly Chapter[] = ${JSON.stringify(CHAPTERS)};\n\n/** Every motif family, in the books' order: by chapter, then by the reading of its name. */\nexport const FAMILY_LIST: readonly MotifFamily[] = ${JSON.stringify(familyOrder.map((one) => ({ id: one.id, chapter: one.chapter, ja: one.ja, reading: one.reading, en: one.en, base: one.base })))};\n`,
+  `${HEADER}import type { Chapter, CrestTag, MotifFamily } from "../manifest.types";\n\n/** The crest books' ${CHAPTERS.length} chapters, in their order. */\nexport const CHAPTER_LIST: readonly Chapter[] = ${JSON.stringify(CHAPTERS)};\n\n/** Every motif family, in the books' order: by chapter, then by the reading of its name. */\nexport const FAMILY_LIST: readonly MotifFamily[] = ${JSON.stringify(familyOrder.map((one) => ({ ...one, tags: expandTags(one.tags) })))};\n\n/** The catalogue's tag vocabulary. */\nexport const TAG_LIST: readonly CrestTag[] = ${JSON.stringify(TAG_DEFINITIONS.map(({ search: _search, ...tag }) => tag))};\n`,
 );
-writeFileSync("src/data/records.data.ts", `${HEADER}import type { CrestRecord } from "../manifest.types";\n\n/** Every crest's record: names, parts, families, who uses it, and how big its drawing is. */\nexport const RECORDS: readonly CrestRecord[] = ${JSON.stringify(records)};\n`);
+writeFileSync("src/data/records.data.ts", `${HEADER}import type { CrestRecord } from "../manifest.types";\n\n/** Every crest's record: names, parts, families, tags, who uses it, and how big its drawing is. */\nexport const RECORDS: readonly CrestRecord[] = ${JSON.stringify(records)};\n`);
 writeSimilar(records, built.map(({ svg }) => svg), libraryUsage);
 
 mkdirSync("docs", { recursive: true });
@@ -323,7 +325,8 @@ ${built.map(({ def, construction }) => `## ${def.name.en} \u00b7 ${def.name.ja} 
 const ja: string[] = [];
 const row = (where: string, jaText: string, enText: string): void => void ja.push(`| ${where} | ${jaText.replace(/\|/g, "\\|")} | ${enText.replace(/\|/g, "\\|")} |`);
 const searchAliases = Object.fromEntries(built.flatMap(({ def }) => def.searchAliases === undefined ? [] : [[def.id, def.searchAliases.flatMap(({ en, ja }) => [en, ja])]]));
-writeFileSync("src/data/search.data.ts", HEADER + Object.entries({ COUNT_WORDS, FAMILY_SEARCH_TERMS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, OLD_KANJI, RING_WORDS, STOP_WORDS, SEARCH_ALIASES: searchAliases })
+const tagSearchTerms = Object.fromEntries(TAG_DEFINITIONS.map(({ id, search }) => [id, [...search.en, ...search.ja]]));
+writeFileSync("src/data/search.data.ts", HEADER + Object.entries({ COUNT_WORDS, FAMILY_SEARCH_TERMS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, OLD_KANJI, RING_WORDS, STOP_WORDS, SEARCH_ALIASES: searchAliases, TAG_SEARCH_TERMS: tagSearchTerms })
   .map(([name, value]) => `export const ${name} = ${JSON.stringify(value)};`)
   .join("\n") + "\n");
 for (const [old, current] of Object.entries(OLD_KANJI)) row("search: old and current kanji", `${old} / ${current}`, "Old / current character form");
@@ -332,6 +335,10 @@ row("search: ring frame", RING_WORDS.ja.join(" / "), RING_WORDS.en.join(" / "));
 for (const [id, alias] of Object.entries(FAMILY_SEARCH_TERMS)) row(`search: family \`${id}\``, alias.ja.join(" / "), alias.en.join(" / "));
 for (const [id, alias] of Object.entries(MOTIF_SEARCH_TERMS)) row(`search: motif \`${id}\``, alias.ja, alias.en.join(" / "));
 for (const one of [...NAMED_ARRANGEMENTS, ...DESCRIBED_PARTS]) row(`search: \`${one.id}\``, `${one.ja} (${one.reading})`, one.en);
+for (const { id, en, ja, reading, search } of TAG_DEFINITIONS) {
+  row(`tag \`${id}\``, `${ja} (${reading})`, en);
+  row(`search: tag \`${id}\``, search.ja.join(" / "), search.en.join(" / "));
+}
 
 const covered = JSON.parse(readFileSync("docs/coverage/kamon.json", "utf8")) as { family: string; familyEn?: string; en?: string; sources?: string[] }[];
 const book = bookData(bookIndex, records, [

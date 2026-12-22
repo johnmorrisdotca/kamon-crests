@@ -36,6 +36,66 @@ Every Japanese string the data and the demo hold, with its English, for a native
 | search: motif `sword-leaf` | 沢瀉 | arrowhead |
 | search: `mitsumori` | 三つ盛り (みつもり) | Three clustered |
 | search: `floret` | 小花 (しょうか) | Floret |
+| tag `animal` | 動物 (どうぶつ) | Animal |
+| search: tag `animal` | 生き物 / いきもの | animals / creature / creatures |
+| tag `bird` | 鳥 (とり) | Bird |
+| search: tag `bird` | 鳥類 / ちょうるい / トリ | birds / avian |
+| tag `insect` | 昆虫 (こんちゅう) | Insect |
+| search: tag `insect` | 虫 / むし | insects / bug / bugs |
+| tag `fish-and-shellfish` | 魚介類 (ぎょかいるい) | Fish and shellfish |
+| search: tag `fish-and-shellfish` | 魚介 / ぎょかい / 魚 / さかな / 貝類 / かいるい | fish / fishes / shellfish / sea life |
+| tag `mythical-creature` | 架空の生き物 (かくうのいきもの) | Mythical creature |
+| search: tag `mythical-creature` | 伝説の生き物 / でんせつのいきもの | mythical creatures / legendary creature / legendary creatures |
+| tag `plant` | 植物 (しょくぶつ) | Plant |
+| search: tag `plant` | 草木 / くさき | plants / flora |
+| tag `flower` | 花 (はな) | Flower |
+| search: tag `flower` | お花 / おはな / ハナ | flowers / blossom / blossoms |
+| tag `tree` | 木 (き) | Tree |
+| search: tag `tree` | 樹木 / じゅもく | trees / woody plant |
+| tag `fruit-and-vegetable` | 果物や野菜 (くだものややさい) | Fruit and vegetable |
+| search: tag `fruit-and-vegetable` | 果物 / くだもの / 野菜 / やさい / 木の実 / きのみ | fruit / fruits / vegetable / vegetables / produce / nut / nuts |
+| tag `grass-and-leaf` | 草や葉 (くさやは) | Grass and leaf |
+| search: tag `grass-and-leaf` | 草 / くさ / 葉 / は / 葉っぱ / はっぱ | grass / grasses / leaf / leaves / foliage |
+| tag `grain` | 穀物 (こくもつ) | Grain |
+| search: tag `grain` | 穀類 / こくるい | grains / cereal / cereals |
+| tag `object` | 物 (もの) | Object |
+| search: tag `object` | 品物 / しなもの | objects / item / items |
+| tag `tool` | 道具 (どうぐ) | Tool |
+| search: tag `tool` | 用具 / ようぐ | tools / implement / implements |
+| tag `weapon` | 武器 (ぶき) | Weapon |
+| search: tag `weapon` | 武具 / ぶぐ | weapons / arms |
+| tag `armour` | 鎧や兜 (よろいやかぶと) | Armour |
+| search: tag `armour` | 鎧 / よろい / 兜 / かぶと / 甲冑 / かっちゅう | armor / protective gear |
+| tag `vessel` | 入れ物 (いれもの) | Vessel |
+| search: tag `vessel` | 容器 / ようき / 器 / うつわ | vessels / container / containers |
+| tag `clothing` | 衣服 (いふく) | Clothing |
+| search: tag `clothing` | 服 / ふく / かぶり物 / かぶりもの | clothes / garment / garments / headwear |
+| tag `building` | 建物 (たてもの) | Building |
+| search: tag `building` | 建築 / けんちく / 建造物 / けんぞうぶつ | buildings / architecture |
+| tag `vehicle` | 乗り物 (のりもの) | Vehicle |
+| search: tag `vehicle` | 乗物 / 交通 / こうつう | vehicles / transport / transportation |
+| tag `musical-instrument` | 楽器 (がっき) | Musical instrument |
+| search: tag `musical-instrument` | 音楽 / おんがく | musical instruments / music |
+| tag `toy-and-game` | おもちゃや遊び (おもちゃやあそび) | Toy and game |
+| search: tag `toy-and-game` | おもちゃ / 玩具 / がんぐ / 遊び / あそび | toy / toys / game / games / plaything / playthings |
+| tag `sky-and-weather` | 空や天気 (そらやてんき) | Sky and weather |
+| search: tag `sky-and-weather` | 空 / そら / 天気 / てんき / 気象 / きしょう | sky / skies / weather |
+| tag `sun-moon-and-stars` | 太陽や月や星 (たいようやつきやほし) | Sun, moon and stars |
+| search: tag `sun-moon-and-stars` | 天体 / てんたい | celestial bodies / heavenly bodies / astronomy |
+| tag `water` | 水 (みず) | Water |
+| search: tag `water` | 水の流れ / みずのながれ / ミズ | waters / flowing water |
+| tag `mountain-and-land` | 山や地形 (やまやちけい) | Mountain and land |
+| search: tag `mountain-and-land` | 山 / やま / 地形 / ちけい | mountain / mountains / land / landform / landforms |
+| tag `pattern` | 模様 (もよう) | Pattern |
+| search: tag `pattern` | 文様 / もんよう / 柄 / がら | patterns / ornament / ornaments |
+| tag `geometric-shape` | 図形 (ずけい) | Geometric shape |
+| search: tag `geometric-shape` | 形 / かたち / 幾何学模様 / きかがくもよう | geometric shapes / shape / shapes / geometry |
+| tag `written-character` | 文字 (もじ) | Written character |
+| search: tag `written-character` | 字 / じ / モジ | written characters / character / characters / letter / letters / writing |
+| tag `number` | 数字 (すうじ) | Number |
+| search: tag `number` | 数 / かず | numbers / numeral / numerals |
+| tag `religious-or-lucky-motif` | 信仰や縁起 (しんこうやえんぎ) | Religious or lucky motif |
+| search: tag `religious-or-lucky-motif` | 信仰 / しんこう / 縁起物 / えんぎもの / お守り / おまもり | religious symbol / religious symbols / lucky charm / lucky charms / auspicious |
 | term `none` | 枠なし (わくなし) | No frame |
 | term `none` about | 図柄だけで、まわりに枠がありません。 | The motif stands on its own, with nothing round it. |
 | term `ring-thread` | 糸輪 (いとわ) | Thread ring |
