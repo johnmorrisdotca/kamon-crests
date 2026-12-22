@@ -69,6 +69,8 @@ and no raster is embedded. The shapes of the crests are described in `docs/prove
 - 竜三つ剣に一の字 (`ryo-mitsu-ken-ni-ichi-no-ji`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, first row, second column from the right (りやう三ッけんニ一の字). Read 2026-12-09. / 2026年12月9日に14コマ右頁一段目右から二列目を確認しました。
 - りょうの木瓜 (`ryo-no-mokko`) was measured from [frame 14](https://dl.ndl.go.jp/pid/780550/1/14), right page, third row, first column from the right (りやうの瓜). Read 2026-12-09, and again on 2026-12-21 when it was redrawn. / 2026年12月9日に14コマ右頁三段目右から一列目を確認し、描き直した2026年12月21日にもう一度確認しました。
 - 雨雲 (`ama-gumo`) was vectorised from [frame 27](https://dl.ndl.go.jp/pid/780550/1/27), right page, second row, the leftmost column (雨くも). Read 2026-12-21. / 2026年12月21日に27コマ右頁二段目の左はしを確認しました。
+- 蘭菊 (`ran-giku`) was vectorised from [frame 39](https://dl.ndl.go.jp/pid/780550/1/39), left page, fourth row, fourth column from the right (らんきく). Read 2026-12-22. / 2026年12月22日に39コマ左頁四段目右から四列目を確認しました。
+- 裏唐牡丹菱 (`ura-kara-botan-bishi`) was vectorised from [frame 9](https://dl.ndl.go.jp/pid/780550/1/9), left page, fourth row, first column from the right (うら唐牡丹びし); its right half is the left half mirrored. Read 2026-12-22. / 2026年12月22日に9コマ左頁四段目右から一列目を確認しました。右半分は左半分を写した形です。
 
 伊呂波分新撰紋帳 (*Iroha-wake shinsen monchō*), edited by 井上勝五郎 (Inoue Katsugorō), published by 薫志堂 (Kunshidō), Tokyo, 1892
 (明治25年). National Diet Library Digital Collections, [info:ndljp/pid/780550](https://dl.ndl.go.jp/pid/780550), call number 特59-56,

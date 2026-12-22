@@ -22,6 +22,11 @@ All notable changes to this project are written here. The format follows
 - **重ね熨斗 (`kasane-noshi`).** Three noshi bundles laid over one another about a round knot, each a tied bundle of strips with a pointed panel at its head and a looped end hanging opposite it, from the 1892 book’s かさねのし cell (frame 26). 1892年の紋帳の26コマの「かさねのし」から、丸い結び目のまわりに三つの熨斗を重ねた重ね熨斗を加えました。熨斗はそれぞれ、帯で束ねた細い筋と先のとがった頭を持ち、その向かい側に輪になった端が下がります。
 - **房下がり扇丸 (`fusa-sagari-ogi-maru`).** An open slat fan over the upper part of a ring, with a looped cord under each shoulder falling to two tassels that meet below the fan and a knot on the ring’s foot, from the 1892 book’s 房さがり扇丸 cell (frame 36). 1892年の紋帳の36コマの「房さがり扇丸」から、輪の上の部分に開いた檜扇を重ねた房下がり扇丸を加えました。扇の両肩の下で輪に結んだ紐が下がり、二つの房が扇の下で向かい合い、輪の下端に結び目がつきます。
 - **三つ檜扇 (`mitsu-hi-ogi`).** Three open slat fans turned about the centre in a fine ring, each with seven bound slats, a plain guard with its rivet, five slat ends behind the pivot and a tasselled cord in the wedge beside it, from the 1892 book’s 三ッ檜扇 cell (frame 35). 1892年の紋帳の35コマの「三ッ檜扇」から、細い輪の中に開いた檜扇を三つ回して並べた三つ檜扇を加えました。扇にはそれぞれ、綴じ目のある七枚の板、鋲のついた親骨、要の後ろの五本の板の端があり、隣のすき間に房のついた紐が下がります。
+- **浮線綾菊 (`fusen-ryo-giku`).** A twelve-petal chrysanthemum in a thin circle with four leaves, and four seven-petal fans of chrysanthemum on the circle, from frame 39 of the 1892 crest book. 1892年の紋帳の39コマから、細い輪の中に十二枚の花びらの菊と四枚の葉を置き、輪の上に七枚の花びらの扇の形の菊を四つ並べた紋を描きました。
+- **葉付き菊菱 (`hatsuki-kiku-bishi`).** Half a chrysanthemum fanned from the lower corner of a lozenge, under three veined leaves, from the 菊びし cell (frame 40) of the 1892 crest book. 1892年の紋帳の40コマの「菊びし」から、菱の下の角から開く半分の菊と、その上の三枚の葉を描きました。
+- **菊に水 (`kiku-ni-mizu`).** A chrysanthemum among leaves on bands of flowing water, with a branch of buds behind it, from frame 39 of the 1892 crest book. 1892年の紋帳の39コマから、流れる水の帯の上に、葉に囲まれた菊と、つぼみのある枝を描きました。
+- **蘭菊 (`ran-giku`).** A chrysanthemum of long petals that twist and curl round an oval heart, vectorised from the らんきく cell (frame 39) of the 1892 crest book. 1892年の紋帳の39コマの「らんきく」から、細長い花びらがねじれて広がる菊を写し取りました。
+- **裏唐牡丹菱 (`ura-kara-botan-bishi`).** A peony seen from behind inside scrolling tendrils set as a lozenge, vectorised from the うら唐牡丹びし cell (frame 9) of the 1892 crest book, the right half mirrored from the left. 1892年の紋帳の9コマの「うら唐牡丹びし」から、裏から見た牡丹を菱の形の唐草で囲んだ紋を写し取りました。右半分は左半分を写した形です。
 
 ## [1.18.0] - 2026-12-21
 
