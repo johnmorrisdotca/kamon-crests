@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kamon Crests embed</title>
+    <meta name="description" content="One Japanese family crest, drawn as this page's address says, to sit in an iframe." />
+    <meta name="robots" content="noindex" />
+    <style>
+      :root { color-scheme: light dark; }
+      html, body { margin: 0; height: 100%; background: transparent; }
+      body { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; overflow: hidden; font-family: system-ui, sans-serif; }
+      #frame { flex: 1; min-height: 0; width: 100%; display: flex; align-items: center; justify-content: center; container-type: size; }
+      #frame kamon-crest { width: min(100cqw, 100cqh); height: min(100cqw, 100cqh); }
+      /* The controls stand under the crest, so the crest leaves them room. */
+      #frame kamon-crest[controls] { width: min(100cqw, 100cqh - 90px); }
+      #frame p { margin: 0 12px; text-align: center; }
+      kazoku-page-credits { margin: 0 8px 6px; text-align: center; }
+    </style>
+  </head>
+  <body>
+    <div id="frame" data-testid="frame"></div>
+    <kazoku-page-credits embed credits="Drawing: Kamon Crests (MIT)." credits-ja="図：Kamon Crests（MIT）。" href="./"></kazoku-page-credits>
+    <script type="module" src="kazoku-parts.js"></script>
+    <script type="module" src="embed.js"></script>
+  </body>
+</html>
