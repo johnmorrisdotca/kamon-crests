@@ -8,11 +8,15 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
-- **`withoutGuides`, `sameStep` and `sameSecond` in `/animate`.** `withoutGuides(construction)` gives the steps that are played with the guides off; `sameStep` and `sameSecond` find the step or the second with the same ink on the page when the guides are switched. `/animate` に `withoutGuides`、`sameStep`、`sameSecond` を加えました。`withoutGuides(construction)` は補助線なしで再生する手順を返します。`sameStep` と `sameSecond` は、補助線を切り替えたときに、ページの墨が同じになる手順と秒数を返します。
+- **`withoutGuides`, `sameStep` and `sameSecond` in `/animate`.** `withoutGuides(construction)` gives the steps that are played with the guides off; `sameStep` and `sameSecond` find the step or the second with the same ink on the page when the guides are switched. `/animate` に `withoutGuides`、`sameStep`、`sameSecond` を加えました。`withoutGuides(construction)` は補助線なしで再生する手順を返します。`sameStep` は手順を、`sameSecond` は秒数を返します。どちらも、補助線のオン・オフを切り替えたときに、描いた墨が変わらない位置です。
+
+### Changed
+
+- **`guides: false` and `guides="off"` now take no time for the guides. This changes behaviour for existing callers.** Durations are shorter. `at`, `step(n)` and the `step` and `steps` values in events count only inking steps, so a saved `step(5)` shows a different picture. `durationOf`, `stepTimes` and `stepAt` on the unfiltered crest no longer match that drawing: use `withoutGuides(c)`. `guides: false` と `guides="off"` の動きが変わります。今のコードにも影響します。再生時間は短くなります。`at`、`step(n)`、イベントの `step` と `steps` は、墨を入れる手順だけを数えます。そのため、保存しておいた `step(5)` は、以前と違う絵になります。元の家紋データをそのまま `durationOf`、`stepTimes`、`stepAt` に渡すと、この絵と合いません。`withoutGuides(c)` を渡してください。
 
 ### Fixed
 
-- **With the guides off, hidden steps take no time.** The first ink begins at once, and the duration, step numbers, captions and scrubber count only the steps that are shown. Switching the guides keeps the same ink on the page. With the guides on, playback is unchanged. 補助線を消すと、見えない手順に時間がかからなくなりました。墨はすぐに入り始め、全体の時間、手順の番号、説明、スライダーは、見える手順だけを数えます。補助線を切り替えても、ページの墨はそのままです。補助線を出しているときの再生は変わりません。
+- **With the guides off, hidden steps take no time.** The first ink begins at once, and the duration, step numbers, captions and scrubber count only the steps that are shown. Switching the guides keeps the same ink on the page. With the guides on, playback is unchanged. 補助線を消すと、見えない手順に時間がかからなくなりました。すぐに墨入れが始まります。再生時間、手順の番号、手順の説明、スライダーは、見える手順だけが対象です。補助線のオン・オフを切り替えても、それまでに描いた墨はそのままです。補助線を出しているときの再生は変わりません。
 
 ## [1.26.0] - 2026-12-23
 

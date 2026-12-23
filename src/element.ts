@@ -39,7 +39,7 @@ export const EXIT_NAMES: readonly Exit[] = ["fade", "scatter", "spin", "twirl", 
  * - `loop`: play again, after a pause, until the page is closed.
  * - `exit`: with `loop`, how the finished crest leaves before it is drawn again, after a two-second pause: `on` (or `random`) picks one of `fade`, `scatter`, `spin`, `twirl`, `fall` and `close` at random each time round, or name one of them. Left out or `off`, the finished crest is held a moment and drawn again.
  * - `invert`: `on` swaps the colours, as a crest is often shown on cloth: the crest in the page's colour (the `--kamon-paper` custom property, else the page's own background), cut out of a solid disc in the crest's colour. The widths key keeps the crest's colour.
- * - `guides`: `off` leaves the layout guides out of the animation.
+ * - `guides`: `off` leaves the layout guides out of the animation and takes no time for them: only the steps that ink are played, and `at`, `step(n)`, the captions and the events' step numbers count only those.
  * - `widths-key`: `on` adds the widths key (a ruler standing upright in a narrow margin beside the crest, marking the width the compass is set to, so the element's box is a little wider); `below` puts it under the crest instead (the box is taller). Left out, there is none. Read on the element or on anything it is in; set on the element, a change draws the animation again from where it is, not from the start.
  * - `ink-draw`: `on` has the pen draw every outline along its length over a few seconds; left out, the ink fades in quickly (changing it draws again from where it is).
  * - `rub-out-seconds`: the seconds the guides take to be rubbed out at the end, after they flash: 0 (gone at once) to 10; left out, 0.7 (changing it draws again from where it is).
@@ -594,8 +594,9 @@ const build = (): CustomElementConstructor => {
         this.show(from > 0 ? svg.replace("<svg ", `<svg style="--kamon-at:${-from / this.pace}s" `) : svg);
         this.emit("kamon-load", { crest: crestId });
         this.finish(true);
-        if (duration > 0 && !isOn(this, "loop")) {
-          this.finished = new Promise((resolve) => (this.done = resolve));
+        // A play not yet ended still ends, and says so, when it is drawn again at its end.
+        if ((duration > 0 || this.done) && !isOn(this, "loop")) {
+          if (!this.done) this.finished = new Promise((resolve) => (this.done = resolve));
           this.timer = setTimeout(() => {
             this.emit("kamon-end", { crest: crestId });
             this.done?.();

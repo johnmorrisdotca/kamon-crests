@@ -914,22 +914,25 @@ export const withoutGuides = (construction: Construction): Construction => {
  */
 export const stepTimes = (construction: Timing): number[] => timeline(construction).at.map((timed) => timed.t0);
 
-// The number of each step that inks and the second it begins, each list ending with the finished drawing.
-const marks = (construction: Construction): [number[], number[]] => {
-  const times = stepTimes(construction);
-  const at = construction.steps.flatMap((step, i) => (inks(step) ? [i] : []));
+// The numbers of the steps that ink, then of the last step: the finished drawing.
+const inked = (construction: Construction): number[] => [...construction.steps.flatMap((step, i) => (inks(step) ? [i] : [])), construction.steps.length - 1];
 
-  return [[...at, construction.steps.length - 1], [...at.map((i) => times[i]), durationOf(construction)]];
+// When each step that inks begins and ends, then the end of the drawing.
+const spans = (construction: Construction): Timed[] => {
+  const { at, total } = timeline(construction);
+
+  return [...at.filter((_, i) => inks(construction.steps[i])), { t0: total, t1: total }];
 };
 
 /**
- * The step of one construction with the same ink on the page as a step of another: the two are a construction and its
- * `withoutGuides`, either way round, so that a drawing held on a step stays put when the guides are switched.
+ * A helper for a player's guides toggle, for a drawing held on a step: the step of the other construction with the same ink
+ * on the page. The two are a construction and its `withoutGuides`, either way round.
  *
  * @param from - The construction the step is of.
  * @param to - The construction to find it in.
  * @param step - A step of `from`, or -1 for the empty page.
- * @returns A step of `to`, or -1 where nothing is inked yet.
+ * @returns The number of the step of `to` that matches the last inking step up to `step` (`to`'s last step when `step` is
+ * `from`'s last), or -1 where nothing is inked yet.
  *
  * @example
  * ```ts
@@ -939,16 +942,17 @@ const marks = (construction: Construction): [number[], number[]] => {
  * console.log(sameStep(construction, withoutGuides(construction), 0)); // -1: a guide step inks nothing
  * ```
  */
-export const sameStep = (from: Construction, to: Construction, step: number): number => marks(to)[0][marks(from)[0].filter((i) => i <= step).length - 1] ?? -1;
+export const sameStep = (from: Construction, to: Construction, step: number): number => inked(to)[inked(from).filter((i) => i <= step).length - 1] ?? -1;
 
 /**
- * The second into one construction with the same ink on the page as a second into another: the two are a construction and
- * its `withoutGuides`, either way round, so that a drawing that is playing goes on from where it is when the guides are switched.
+ * A helper for a player's guides toggle, for a drawing that is playing: the second into the other construction with the same
+ * ink on the page. The two are a construction and its `withoutGuides`, either way round. The latest inking step begun is as
+ * far through in both, since a long drawing held to a time limit can give one step different lengths in the two.
  *
  * @param from - The construction the second is into.
  * @param to - The construction to find it in.
  * @param second - Seconds from the start of `from`, at speed 1.
- * @returns Seconds from the start of `to`.
+ * @returns Seconds from the start of `to`, at speed 1: 0 before the first ink, and `to`'s duration once `from` has ended.
  *
  * @example
  * ```ts
@@ -960,10 +964,10 @@ export const sameStep = (from: Construction, to: Construction, step: number): nu
  * ```
  */
 export const sameSecond = (from: Construction, to: Construction, second: number): number => {
-  const [a, b] = [marks(from)[1], marks(to)[1]];
-  const k = a.filter((t) => t <= second).length - 1;
+  const [a, b] = [spans(from), spans(to)];
+  const k = a.filter((span) => span.t0 <= second).length - 1;
 
-  return k < 0 ? 0 : b[k] + Math.min(second - a[k], (b[k + 1] ?? b[k]) - b[k]);
+  return k < 0 ? 0 : b[k].t0 + (b[k].t1 - b[k].t0) * Math.min(1, (second - a[k].t0) / (a[k].t1 - a[k].t0 || 1));
 };
 
 /**
@@ -1146,7 +1150,7 @@ export const fullBuilt = (construction: Construction): Construction => {
  *
  * @param source - A crest's construction (`crestSteps()` loads it).
  * @param step - The index of the last step done; -1 is the empty page, and anything past the end is the finished crest.
- * @param options - `guides: false` leaves the layout out.
+ * @param options - `guides: false` leaves the layout undrawn; `step` still counts every step of the construction given. For the step numbers of a drawing played with the guides off, give it `withoutGuides(construction)`.
  * @returns The SVG string, with no animation.
  *
  * @example

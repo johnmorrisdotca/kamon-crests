@@ -1290,8 +1290,14 @@ const init = () => {
     (event.currentTarget as HTMLButtonElement).setAttribute("aria-pressed", String(detail.guides));
     if (detail.guides) crestElement().removeAttribute("guides");
     else crestElement().setAttribute("guides", "off");
-    // Playing, the steps the card counts change with the guides.
+    // The steps the card counts change with the guides. Held, the element says so itself; playing or ended, it does not.
     if (detail.playing) watch();
+    else if (!crestElement().paused) {
+      const n = seen().steps.length;
+      $<HTMLInputElement>("scrub").max = String(n);
+      $<HTMLInputElement>("scrub").value = String(n);
+      $("caption").dataset.step = String(n);
+    }
   });
   for (const node of document.querySelectorAll<HTMLButtonElement>("#speed button")) {
     node.addEventListener("click", () => {

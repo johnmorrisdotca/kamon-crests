@@ -750,6 +750,19 @@ test("Invert, on or off, mid-drawing or finished, leaves the drawing where it is
   }
 });
 
+test("switching the guides off after a play has ended counts only the inking steps", async ({ page }) => {
+  await options(page);
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto("/?open=maru-ni-juji");
+  await startDrawing(page);
+  const scrub = page.locator("#scrub");
+  await page.getByTestId("detail-crest").evaluate((e) => e.finished);
+  await expect(page.getByTestId("play-pause")).toHaveAttribute("aria-label", "Play");
+  await page.getByTestId("guides").click();
+  await expect(scrub).toHaveAttribute("max", "5");
+  await expect(scrub).toHaveValue("5");
+});
+
 test("speed, guides and loop take the drawing on from where it is, never back to step 1", async ({ page }) => {
   await options(page);
   await page.setViewportSize({ width: 1280, height: 900 });
