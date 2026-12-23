@@ -15,11 +15,7 @@ export const itowaNiEBotan = defineCrest({
     en: "Inside a thin ring a peony stands on a straight stalk. Two broad petals and a small pointed one make the back, three petals lie on each side, and a round petal in front runs straight into the stalk. A band crosses the stalk near the foot and carries a notched leaf with five veins on each side.",
     ja: "細い輪の中に、まっすぐな茎の牡丹を立てます。奥には広い花びら二枚と、先のとがった小さな花びらを置きます。左右には三枚ずつ花びらを重ね、手前の丸い花びらはそのまま茎につながります。茎の下のほうを帯が横切り、その両側に切れ込みのある葉を一枚ずつ付け、葉脈を五本ずつ入れます。",
   },
-  note: {
-    en: "The print's two sides differ a little. The left side is drawn and mirrored.",
-    ja: "紋帳では左右の形が少しちがいます。ここでは左側を描き、左右対称にしています。",
-  },
-  measured: "Vectorised from the left half of the cell, from the middle of the printed lines, 0.65 units to a pixel of the full-size scan. The ring is 6.4 wide, as printed. The small pointed petal is closed on both sides; the print leaves its right tip open. The printed right leaf reaches about 7 units lower than ours. The white lines are 2 wide and the veins 1.8. The first kana of the lower word is ゑ, the same form as in 伊勢ゑび and むかひゑび on frame 43; 絵 (picture) for it is our reading.",
+  measured: "Vectorised from the left half of the cell, from the middle of the printed lines, 0.65 units to a pixel of the full-size scan. The ring is 6.4 wide, as printed. The small pointed petal is closed on both sides; the print leaves its right tip open. The printed right leaf reaches about 7 units lower than ours. The white lines are 2 wide and the veins 1.8. The first kana of the lower word is ゑ, the same form as in 伊勢ゑび and むかひゑび on frame 43; 絵 (picture) for it is our reading. The left side is drawn and mirrored.",
   source: {
     ...SHINSEN_MONCHO,
     frame: 9,
