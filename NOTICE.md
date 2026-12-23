@@ -62,6 +62,7 @@ share-alike source. No raster is embedded. The shapes of the crests are describe
 
 ### The period book
 
+- 子持ち柊 (`komochi-hiiragi`) was vectorised from [frame 44](https://dl.ndl.go.jp/pid/780550/1/44), right page, fourth row, first column from the right (子持ひいらぎ). Read 2026-12-22. / 2026年12月22日に44コマ右頁、四段目、右から一列目「子持ひいらぎ」を確認しました。
 - 稲菱 (`ine-bishi`) was vectorised from [frame 5](https://dl.ndl.go.jp/pid/780550/1/5), left page, second row, first column from the right (い祢菱). Read 2026-12-22. / 2026年12月22日に5コマ左頁、二段目、右から一列目「い祢菱」を確認しました。
 - 抱き河骨 (`daki-kohone`) was vectorised from [frame 33](https://dl.ndl.go.jp/pid/780550/1/33), right page, fourth row, second column from the right (だきこうほね). Read 2026-12-22. / 2026年12月22日に33コマ右頁、四段目、右から二列目「だきこうほね」を確認しました。
 - 枝河骨 (`eda-kohone`) was vectorised from [frame 33](https://dl.ndl.go.jp/pid/780550/1/33), right page, first row, second column from the right (枝こうほね). Read 2026-12-22. / 2026年12月22日に33コマ右頁、一段目、右から二列目「枝こうほね」を確認しました。
