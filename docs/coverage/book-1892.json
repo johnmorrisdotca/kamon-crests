@@ -518,7 +518,7 @@
   {"frame": 21, "page": "L", "row": 2, "col": 1, "label": "丸に宝むすび", "name": "丸に宝結び", "reading": "まるにたからむすび", "family": "宝結び", "labelConfidence": "sure", "ourId": "maru-ni-takara-musubi"},
   {"frame": 21, "page": "L", "row": 2, "col": 2, "label": "石持ほたま", "name": "石持ち宝珠", "reading": "こくもちほうじゅ", "family": "宝珠", "labelConfidence": "sure", "ourId": "kokumochi-hoju"},
   {"frame": 21, "page": "L", "row": 2, "col": 3, "label": "三ッたうがらし", "name": "三つ唐辛子", "reading": "みつとうがらし", "family": "唐辛子", "labelConfidence": "sure", "ourId": "mitsu-togarashi"},
-  {"frame": 21, "page": "L", "row": 2, "col": 4, "label": "中わニ向ひつる", "name": "中輪に向かい鶴", "reading": "ちゅうわにむかいづる", "family": "鶴", "labelConfidence": "sure", "ourId": null},
+  {"frame": 21, "page": "L", "row": 2, "col": 4, "label": "中わニ南部つる", "name": "中輪に南部鶴", "reading": "ちゅうわになんぶづる", "family": "鶴", "labelConfidence": "sure", "ourId": null},
   {"frame": 21, "page": "L", "row": 3, "col": 1, "label": "宝むすび", "name": "宝結び", "reading": "たからむすび", "family": "宝結び", "labelConfidence": "sure", "ourId": "takara-musubi"},
   {"frame": 21, "page": "L", "row": 3, "col": 2, "label": "中ワニ玉", "name": "中輪に玉", "reading": "ちゅうわにたま", "family": "宝珠", "labelConfidence": "sure", "ourId": "chuwa-ni-tama"},
   {"frame": 21, "page": "L", "row": 3, "col": 3, "label": "五ッたうがらし", "name": "五つ唐辛子", "reading": "いつつとうがらし", "family": "唐辛子", "labelConfidence": "sure", "ourId": "itsutsu-togarashi"},

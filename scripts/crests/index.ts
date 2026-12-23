@@ -648,8 +648,8 @@ modules.push(mitsuKameNoMaru);
 import * as mukaiZuru from "./mukai-zuru.ts";
 modules.push(mukaiZuru);
 
-import * as chuwaNiMukaiZuru from "./chuwa-ni-mukai-zuru.ts";
-modules.push(chuwaNiMukaiZuru);
+import * as chuwaNiNanbuZuru from "./chuwa-ni-nanbu-zuru.ts";
+modules.push(chuwaNiNanbuZuru);
 
 import * as tsuruBishi from "./tsuru-bishi.ts";
 modules.push(tsuruBishi);
