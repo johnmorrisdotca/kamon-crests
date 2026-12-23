@@ -719,4 +719,7 @@ modules.push(futatsuMatsubaChichirin);
 import * as chichirinMatsubaBishi from "./chichirin-matsuba-bishi.ts";
 modules.push(chichirinMatsubaBishi);
 
+import * as mushikuiSanbonYa from "./mushikui-sanbon-ya.ts";
+modules.push(mushikuiSanbonYa);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
