@@ -8,16 +8,16 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
-- **三つ割り沢瀉 (`mitsuwari-omodaka`).** Three split arrowhead leaves turn round a circle, each with a sprig of five flowers. Drawn from frame 14 of the 1892 crest book. 割った沢瀉の葉を三枚、円の中に回して置き、それぞれに五つの花の枝を付けた紋です。1892年の紋帳の14コマから描きました。
+- **三つ割り沢瀉 (`mitsuwari-omodaka`).** Three split arrowhead leaves turn round a circle, each with a sprig of five flowers. Drawn from frame 14 of the 1892 crest book. 割った沢瀉の葉を三枚、円の中に回して置き、それぞれに花を五つ付けた枝を添えた紋です。1892年の紋帳の14コマから描きました。
 - **三つ沢瀉の丸 (`mitsu-omodaka-no-maru`).** Three water plantain leaves meet tip to tip round a disc, with six flowering sprigs closing the round. Drawn from frame 14 of the 1892 crest book. 三枚の沢瀉の葉の先を合わせ、六本の花の枝で丸く囲んだ紋です。1892年の紋帳の14コマから描きました。
 - **三つ盛り沢瀉 (`mitsumori-omodaka`).** Three standing water plantains, one above two. Drawn from frame 14 of the 1892 crest book. まっすぐ立つ沢瀉を、上に一つ、下に二つ置いた紋です。1892年の紋帳の14コマから描きました。
 - **水沢瀉 (`mizu-omodaka`).** A water plantain stands in a winding stream of three strands. Drawn from frame 14 of the 1892 crest book. 三つの筋に分かれた流れの中に沢瀉が立つ紋です。1892年の紋帳の14コマから描きました。
 - **鎧蝶菱 (`yoroi-cho-bishi`).** A butterfly whose spread wings fill a diamond, with four two-lobed bites in each wing's edge. 羽を広げた蝶で菱の形を作り、羽の縁に二つ山の切れ込みを四か所ずつ入れた紋です。
-- **池田蝶 (`ikeda-cho`).** Three butterflies round one open circle, heads to the middle. 大きく空いた円のまわりに、頭を中心へ向けた蝶を三羽並べた紋です。
+- **池田蝶 (`ikeda-cho`).** Three butterflies round one open circle, heads to the middle. 真ん中を丸く大きく空け、頭を中心へ向けた蝶を三羽並べた紋です。
 - **変わり源氏蝶 (`kawari-genji-cho`).** A butterfly from above, with dotted wings, three round-tipped tails on each side and two curling feelers. 上から見た蝶で、羽に点があり、先の丸い尾が左右に三本ずつ、先を巻いた触角が二本あります。
 - **対い蝶 (`mukai-cho`).** Two swallowtails standing face to face, each the mirror of the other. 二羽の揚羽蝶が向かい合って立つ、左右対称の紋です。
 - **光琳蝶 (`korin-cho`).** A butterfly from the side with its wings raised, in the Kōrin manner. 羽を立てた蝶を横から見た、光琳風の紋です。
-- **三つ小蝶 (`mitsu-kocho`).** Three small butterflies in a ring, heads inward, their wing tips close but not touching. 頭を中へ向けた小さな蝶を三羽、輪の形に並べた紋です。羽の先は、近づいてもふれません。
+- **三つ小蝶 (`mitsu-kocho`).** Three small butterflies in a ring, heads inward, their wing tips close but not touching. 頭を中へ向けた小さな蝶を三羽、輪の形に並べた紋です。となりどうしの羽の先は、ふれそうでふれません。
 - **左右の対い蝶 (`sayu-no-mukai-cho`).** Two butterflies from above, facing each other from the left and the right, their wings making a circle. 上から見た二羽の蝶が左右で向かい合い、羽で円を作る紋です。
 - **源氏蝶 (`genji-cho`).** A butterfly from above, head down and tail fanned out, with a heart and four spots in each forewing. 頭を下に、尾を上に広げた蝶の紋です。前の羽に、ハートの形が一つと点が四つずつあります。
 - **三つ寄せ蝶 (`mitsu-yose-cho`).** Three swallowtails from the side, gathered with their heads at the middle. 横から見た三羽の揚羽蝶が、頭を真ん中に寄せた紋です。
