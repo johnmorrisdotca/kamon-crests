@@ -1656,3 +1656,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 楓桐 (`kaede-kiri`) was vectorised from [frame 45 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/45) (right page, fourth row, first column from the right, 楓きり), read on 2026-12-23. 1892年の紋帳45コマ（右頁、四段目、右から一列目「楓きり」）を2026年12月23日に読み、図の線を描き起こしました。
 
 入れ子環井筒 (`ireko-kan-izutsu`) was vectorised from [frame 27 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/27) (left page, third row, third column from the right, 入子くワん井づつ), read on 2026-12-23. 1892年の紋帳27コマ（左頁、三段目、右から三列目「入子くワん井づつ」）を2026年12月23日に読み、図の線を描き起こしました。
+
+三つ割り蘭 (`mitsuwari-ran`) was vectorised from [frame 24 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/24) (right page, fourth row, fourth column from the right, 三ッわり蘭), read on 2026-12-23. 1892年の紋帳24コマ（右頁、四段目、右から四列目「三ッわり蘭」）を2026年12月23日に読み、図の線を描き起こしました。

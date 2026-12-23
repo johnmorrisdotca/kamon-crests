@@ -636,4 +636,7 @@ modules.push(kaedeKiri);
 import * as irekoKanIzutsu from "./ireko-kan-izutsu.ts";
 modules.push(irekoKanIzutsu);
 
+import * as mitsuwariRan from "./mitsuwari-ran.ts";
+modules.push(mitsuwariRan);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
