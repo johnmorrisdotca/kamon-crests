@@ -9,6 +9,7 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **捻じ崩し (`neji-kuzushi`).** A broad well curb with two narrow frames woven through it. Measured from frame 6 of the 1892 crest book. 太い井桁に、細長い枠を二つ織り込んだ紋です。1892年の紋帳の6コマから測って描きました。
+- **五つ寄せ瓶子 (`itsutsu-yose-heishi`).** Five tied sake flasks stand foot to foot round an open middle. Vectorised from frame 10 of the 1892 crest book. 結んだ瓶子が五つ、底を中央へ向けて並ぶ紋です。1892年の紋帳の10コマから描き起こしました。
 
 ## [1.25.0] - 2026-12-23
 
