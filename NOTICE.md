@@ -1537,3 +1537,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 
 三つ割り撫子 (`mitsuwari-nadeshiko`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780550/1/24) of the 1892 crest book (right page, fourth row, second column from the right, 三ッワリなでしこ), read 2026-12-22. / 2026年12月22日に24コマ右頁、四段目、右から二列目「三ッワリなでしこ」を読みました。
 銀杏菱 (`icho-bishi`) was drawn from [frame 5 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/5) (left page, first row, third column from the right: いてふ菱), read on 2026-12-22. 1892年の紋帳5コマ（左頁、一段目、右から三列目「いてふ菱」）を2026年12月22日に読み、描きました。
+
+葉牡丹 (`ha-botan`) was vectorised from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (left page, first row, third column from the right, 葉ぼたん), read on 2026-12-22. 1892年の紋帳9コマ（左頁、一段目、右から三列目「葉ぼたん」）を2026年12月22日に読み、図の線を描き起こしました。
