@@ -18,7 +18,7 @@ export const botanEdaMaru = defineCrest({
     en: "The outer edge of the ring is one compass circle, where the print wavers by a few units.",
     ja: "輪の外側はコンパスの円一つです。紋帳の輪郭は少しゆれています。",
   },
-  measured: "Vectorised from the middle of the printed lines, 0.63 units to a pixel of the full-size scan. Where the print closes the ring with a single line, at the lower left and the lower right, the ring is that line, 2.6 units wide. The white line in the ring at the top parts the two ends of the branch, as printed. The petals follow the printed lines, smoothed; the leaves and stems are smooth curves between their printed tips and notches. The white lines are 2 wide and the veins 1.8.",
+  measured: "Vectorised from the middle of the printed lines, 0.63 units to a pixel of the full-size scan. Where the print closes the ring with a single line, at the lower left and the lower right, the ring is that line, 2.6 units wide. The white line in the ring at the top parts the two ends of the branch, as printed. The small leaf at the left is parted from its shoot by the printed line and joined to it at the stalk, where the print is unclear. The petals follow the printed lines, smoothed; the leaves and stems are smooth curves between their printed tips and notches. The white lines are 2 wide and the veins 1.8.",
   source: {
     ...SHINSEN_MONCHO,
     frame: 9,
