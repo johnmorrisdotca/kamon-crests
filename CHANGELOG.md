@@ -19,6 +19,7 @@ All notable changes to this project are written here. The format follows
 - **蔓花菱 (`tsuru-hanabishi`).** A round-lobed flower lozenge with a curling vine at the end of each parting line. Measured from frame 8 of the 1892 crest book. 先の丸い花菱で、花びらの分かれ目の先に巻いた蔓が付く紋です。1892年の紋帳の8コマを測って描きました。
 - **蔓銀杏菱 (`tsuru-icho-bishi`).** Two ginkgo leaves make a lozenge, with a pair of vines above and below. Measured from frame 5 of the 1892 crest book. 二枚の銀杏の葉で菱を作り、上下に二本ずつの蔓を添えた紋です。1892年の紋帳の5コマを測って描きました。
 - **団扇打板 (`dansen-choban`).** A temple gong plate with a pointed head, a curling rim, a heart-shaped opening and a round hole. Measured from frame 11 of the 1892 crest book. 先のとがった頭と巻いた縁を持ち、ハート形の穴と丸い穴をあけた打板の紋です。1892年の紋帳の11コマを測って描きました。
+- **三つ割り打板 (`mitsu-wari-choban`).** Three temple gong plates share a disc, parted by three hooked arms. Measured from frame 11 of the 1892 crest book. 三枚の打板を一つの円に合わせ、先の曲がった三本の腕で分けた紋です。1892年の紋帳の11コマを測って描きました。
 
 ### Fixed
 
