@@ -55,6 +55,7 @@ export const mukaiCho = defineCrest({
     en: "Two swallowtails stand face to face. In each, the tall near wing has three ringed eyes, a double wavy line and four veins, and the narrow far wing shows one eye in front of it. The hindwing with its two tails lies behind. One feeler curls inward beside each wing, and below are the head with its rolled tongue and three bent legs. The second butterfly is the exact mirror of the first.",
     ja: "二羽の揚羽蝶を向かい合わせます。それぞれ、背の高い手前の羽に輪の目を三つ、波形の線を二本、筋を四本入れ、その前に輪の目が一つある細い奥の羽を見せます。後ろには尾が二つある羽を置きます。二枚の羽のわきで触角を内側へ巻き、下には舌を巻いた頭と、曲がった脚を三本描きます。もう一羽は、これを左右に写したものです。",
   },
+  placementBuild: { module: new URL("./drawn/mukai-cho.ts", import.meta.url), export: "mukaiChoBuild" },
   build: mukaiChoBuild,
 });
 
