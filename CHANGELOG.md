@@ -14,6 +14,7 @@ All notable changes to this project are written here. The format follows
 - **四つ羽根 (`yotsu-hane`).** A shuttlecock seen from its bead, with its feathers curved inside a thin circle. Measured from frame 8 of the 1892 crest book. 羽根突きの羽根を玉の側から見て、細い円の中に羽を曲げて収めた紋です。1892年の紋帳の8コマから測って描きました。
 - **三つ組合せ銀杏 (`mitsu-kumiawase-icho`).** Three ginkgo leaves fill a circle, with their stalks woven in the middle. Measured from frame 5 of the 1892 crest book. 三枚の銀杏の葉が円を埋め、中央で軸を組み合わせる紋です。1892年の紋帳の5コマから測って描きました。
 - **三つ寄せ銀杏 (`mitsu-yose-icho`).** Three ginkgo leaves fill a circle, and their stalks bend round the open middle. Measured from frame 5 of the 1892 crest book. 三枚の銀杏の葉が円を埋め、軸が中央のまわりを曲がる紋です。1892年の紋帳の5コマから測って描きました。
+- **糸輪に三つ銀杏菱 (`itowa-ni-mitsu-icho-bishi`).** Three ginkgo leaves make a lozenge inside a thin ring. Measured from frame 5 of the 1892 crest book. 三枚の銀杏の葉が、糸輪の中で菱の形を作る紋です。1892年の紋帳の5コマから測って描きました。
 
 ## [1.26.0] - 2026-12-23
 

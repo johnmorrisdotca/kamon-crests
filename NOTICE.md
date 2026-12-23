@@ -1664,3 +1664,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 三つ組合せ銀杏 (`mitsu-kumiawase-icho`) was measured from [frame 5 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/5) (left page, third row, fourth column from the right, 三ッ組合いてふ), read on 2026-12-23. 1892年の紋帳5コマ（左頁、三段目、右から四列目「三ッ組合いてふ」）を2026年12月23日に読み、寸法を測りました。
 
 三つ寄せ銀杏 (`mitsu-yose-icho`) was measured from [frame 5 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/5) (left page, fourth row, third column from the right, 三ッよせいてふ), read on 2026-12-23. 1892年の紋帳5コマ（左頁、四段目、右から三列目「三ッよせいてふ」）を2026年12月23日に読み、寸法を測りました。
+
+糸輪に三つ銀杏菱 (`itowa-ni-mitsu-icho-bishi`) was measured from [frame 5 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/5) (left page, third row, third column from the right, 糸ワ三ッいてふ菱), read on 2026-12-23. 1892年の紋帳5コマ（左頁、三段目、右から三列目「糸ワ三ッいてふ菱」）を2026年12月23日に読み、寸法を測りました。
