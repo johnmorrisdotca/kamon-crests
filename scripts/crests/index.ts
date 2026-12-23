@@ -464,4 +464,7 @@ modules.push(korinZuru);
 import * as mamukiTsuruNoMaru from "./mamuki-tsuru-no-maru.ts";
 modules.push(mamukiTsuruNoMaru);
 
+import * as maiZuru from "./mai-zuru.ts";
+modules.push(maiZuru);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

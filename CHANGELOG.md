@@ -10,6 +10,7 @@ All notable changes to this project are written here. The format follows
 
 - **光琳鶴 (`korin-zuru`).** A crane drawn as one round shape in the Korin manner. Vectorised from frame 22 of the 1892 crest book. 鶴を一つの丸い形にまとめた光琳風の紋です。1892年の紋帳の22コマから描き起こしました。
 - **真向き鶴の丸 (`mamuki-tsuru-no-maru`).** A crane seen from the front fills a circle with its two wings. Vectorised from frame 22 of the 1892 crest book. 正面から見た鶴が、二枚の翼で円を作る紋です。1892年の紋帳の22コマから描き起こしました。
+- **舞鶴 (`mai-zuru`).** A crane raises both wings in a circle round its turned head. Vectorised from frame 22 of the 1892 crest book. 両方の翼を上げて円を作り、中央で頭を横に向けた鶴の紋です。1892年の紋帳の22コマから描き起こしました。
 
 ## [1.22.0] - 2026-12-23
 
