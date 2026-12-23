@@ -1725,3 +1725,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 糸輪に打板菱 (`itowa-ni-choban-bishi`) was measured from [frame 11 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/11) (left page, first row, fourth column from the right, 糸わにちやうはん菱 (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳11コマ（左頁、一段目、右から四列目「糸わにちやうはん菱」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
 
 雪輪形半鐘 (`yukiwa-gata-hansho`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, fourth row, fourth column from the right, 雪わがたはん (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳8コマ（右頁、四段目、右から四列目「雪わがたはん」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+
+違い羽箒 (`chigai-haboki`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, third row, fourth column from the right, ちがひはほうき (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳7コマ（左頁、三段目、右から四列目「ちがひはほうき」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。

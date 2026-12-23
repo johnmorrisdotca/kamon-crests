@@ -23,6 +23,7 @@ All notable changes to this project are written here. The format follows
 - **打板菱 (`choban-bishi`).** A lozenge-shaped temple gong plate with curled openings and a flower on vines. Measured from frame 11 of the 1892 crest book. 左右から巻いた空きが入る菱形の打板に、蔓の付いた花を描いた紋です。1892年の紋帳の11コマを測って描きました。
 - **糸輪に打板菱 (`itowa-ni-choban-bishi`).** A lozenge-shaped temple gong plate with a lotus and curled openings hangs in a thin ring. Measured from frame 11 of the 1892 crest book. 細い輪の中に、蓮の花を描き、左右から巻いた空きを入れた菱形の打板を置いた紋です。1892年の紋帳の11コマを測って描きました。
 - **雪輪形半鐘 (`yukiwa-gata-hansho`).** A small hanging bell with petals on its shoulders and a wide rim cut like a snow ring. Measured from frame 8 of the 1892 crest book. 肩に花びらをかぶせ、広がった裾の縁を雪輪の形にした半鐘の紋です。1892年の紋帳の8コマを測って描きました。
+- **違い羽箒 (`chigai-haboki`).** Two feather brushes with round knobs and looped cords cross like an X. Measured from frame 7 of the 1892 crest book. 丸い玉と紐の付いた羽箒を二本、Xの字に交差させた紋です。1892年の紋帳の7コマを測って描きました。
 
 ### Fixed
 
