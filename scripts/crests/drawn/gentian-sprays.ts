@@ -128,7 +128,7 @@ export function rikyuRindoBuild(c: Builder): void {
   c.fill(SASA, toPath([disc([0, 0], rim), disc([0, 0], rim - band)], { k: 1 }), "evenodd");
   for (const turn of TURNS) {
     c.group(() => layerParts(c, () => {
-      for (const side of [-1, 1]) fillPart(c, SASA, huggingLeaf(rim, side, 257, 130, [.3, .82], [disc(circleThrough([0, rim - 2], at(40, side * 60), swell, [0, 0]).c, swell + PAPER)]), { k: 1, turn }, PAPER);
+      for (const side of [-1, 1]) fillPart(c, SASA, huggingLeaf(rim, side, 257, 130, [.3, .75], [disc(circleThrough([0, rim - 2], at(40, side * 60), swell, [0, 0]).c, swell + PAPER)]), { k: 1, turn }, PAPER);
       for (const side of [-1, 1]) shortBlade(c, turn, [0, rim - 2], at(40, side * 60), 19, 9.5);
       blade(c, turn, [0, rim - band - PAPER], [0, 1], 26, true);
     }));
