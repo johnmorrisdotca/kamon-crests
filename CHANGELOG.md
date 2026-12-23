@@ -6,9 +6,12 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.27.0] - 2026-12-23
+
 ### Added
 
 - **`withoutGuides`, `sameStep` and `sameSecond` in `/animate`.** `withoutGuides(construction)` gives the steps that are played with the guides off; `sameStep` and `sameSecond` find the step or the second with the same ink on the page when the guides are switched. `/animate` に `withoutGuides`、`sameStep`、`sameSecond` を加えました。`withoutGuides(construction)` は補助線なしで再生する手順を返します。`sameStep` と `sameSecond` は、補助線のオン・オフを切り替えても描いた墨が変わらない手順番号や秒数を返します。
+- **25 new crests from the 1892 crest book,** listed below. 1892年の紋帳から描いた新しい紋25個を、下に並べました。
 - **中輪に南部鶴 (`chuwa-ni-nanbu-zuru`).** Two cranes stand face to face inside a medium ring. Vectorised from frame 21 of the 1892 crest book. 中輪の中で、二羽の鶴が向かい合う紋です。1892年の紋帳の21コマから描き起こしました。
 - **向かい鶴 (`mukai-zuru`).** Two cranes face each other with one sprig between their bills. Vectorised from frame 22 of the 1892 crest book. 二羽の鶴が向かい合い、小さな枝を一本くわえる紋です。1892年の紋帳の22コマから描き起こしました。
 - **鶴菱 (`tsuru-bishi`).** Two cranes lie breast to breast and fill a lozenge with their wings. Vectorised from frame 22 of the 1892 crest book. 胸を合わせた二羽の鶴が、翼で菱の形を作る紋です。1892年の紋帳の22コマから描き起こしました。
@@ -42,6 +45,7 @@ All notable changes to this project are written here. The format follows
 ### Fixed
 
 - **With the guides off, hidden steps take no time.** The first ink begins at once, and the duration, step numbers, captions and scrubber count only the steps that are shown. Switching the guides keeps the same ink on the page. With the guides on, playback is unchanged. 補助線を消しているときは、見えない手順に時間がかからないようになりました。すぐに墨入れが始まります。再生時間、手順の番号、手順の説明、スライダーは、見える手順だけが対象です。補助線のオン・オフを切り替えても、それまでに描いた墨はそのままです。補助線を出しているときの再生は変わりません。
+- **The element’s own controls can no longer be selected as text.** A drag or a long press across the buttons of `<kamon-crest controls>` no longer highlights their words. 家紋の要素が持つ操作ボタンは、文字として選択できなくなりました。`<kamon-crest controls>` のボタンの上をドラッグや長押ししても、文字が反転しません。
 
 ## [1.26.0] - 2026-12-23
 
@@ -2463,7 +2467,7 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.21.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.27.0...HEAD
 [1.21.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.20.0...v1.21.0
 [1.20.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.19.0...v1.20.0
 [1.19.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.18.0...v1.19.0
