@@ -1601,3 +1601,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 桐に鳳凰 (`kiri-ni-hoo`) was vectorised from [frame 10 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/10) (right page, fourth row, fourth column from the right, 桐にほうわう), read on 2026-12-22. 1892年の紋帳10コマ（右頁、四段目、右から四列目「桐にほうわう」）を2026年12月22日に読み、図の線を描き起こしました。
 
 五つ寄せ瓶子 (`itsutsu-yose-heishi`) was vectorised from [frame 10 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/10) (left page, fourth row, third column from the right, 五ッよせへいし), read on 2026-12-23. 1892年の紋帳10コマ（左頁、四段目、右から三列目「五ッよせへいし」）を2026年12月23日に読み、図の線を描き起こしました。
+
+玉 (`tama`) was vectorised from [frame 21 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/21) (left page, first row, second column from the right, た満), read on 2026-12-23. 1892年の紋帳21コマ（左頁、一段目、右から二列目「た満」）を2026年12月23日に読み、図の線を描き起こしました。

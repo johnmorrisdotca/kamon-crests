@@ -512,7 +512,7 @@
   {"frame": 21, "page": "R", "row": 4, "col": 3, "label": "だき鷹", "name": "抱き鷹の羽", "reading": "だきたかのは", "family": "鷹の羽", "labelConfidence": "sure", "ourId": "daki-takanoha"},
   {"frame": 21, "page": "R", "row": 4, "col": 4, "label": "つがひ鷹", "name": "番い鷹", "reading": "つがいたか", "family": "鷹", "labelConfidence": "likely", "ourId": null},
   {"frame": 21, "page": "L", "row": 1, "col": 1, "label": "糸に宝結び", "name": "糸輪に宝結び", "reading": "いとわにたからむすび", "family": "宝結び", "labelConfidence": "sure", "ourId": "itowa-ni-takara-musubi"},
-  {"frame": 21, "page": "L", "row": 1, "col": 2, "label": "大玉", "name": "大玉", "reading": "おおだま", "family": "宝珠", "labelConfidence": "sure", "ourId": null},
+  {"frame": 21, "page": "L", "row": 1, "col": 2, "label": "た満", "name": "玉", "reading": "たま", "family": "宝珠", "labelConfidence": "sure", "ourId": null},
   {"frame": 21, "page": "L", "row": 1, "col": 3, "label": "中三ッ玉", "name": "中三つ玉", "reading": "ちゅうみつたま", "family": "宝珠", "labelConfidence": "sure", "ourId": "chuwa-ni-mitsu-tama"},
   {"frame": 21, "page": "L", "row": 1, "col": 4, "label": "五ッれんげ", "name": "五つ蓮華", "reading": "いつつれんげ", "family": "蓮", "labelConfidence": "likely", "ourId": "itsutsu-renge"},
   {"frame": 21, "page": "L", "row": 2, "col": 1, "label": "丸に宝むすび", "name": "丸に宝結び", "reading": "まるにたからむすび", "family": "宝結び", "labelConfidence": "sure", "ourId": "maru-ni-takara-musubi"},
