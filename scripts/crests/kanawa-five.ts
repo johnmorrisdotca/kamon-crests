@@ -31,8 +31,8 @@ export const itsutsuKanawaNaka = defineCrest({
   families: [],
   aliases: ["五ッかなワ"],
   construction: {
-    en: "Five equal rings are linked, one on the centre and four round it: above, right, below and left. The four centres lie 43 from the middle in a design of radius 96. Each ring has an outer edge of 53 and an inner edge of 44.5. A white line shows which ring passes over at each crossing.",
-    ja: "同じ大きさの金輪を五つ、中央に一つ、上と右と下と左に一つずつ置いて組みます。紋の半径を96とすると、まわりの四つの中心は中央から43の所です。輪の外側の半径は53、内側は44.5です。輪が重なる所には白い線を入れ、どちらが上かを示します。",
+    en: "Five equal rings are linked, one on the centre and four round it: above, right, below and left. The four centres lie 43 from the middle in a design of radius 96. Each ring has an outer edge of 53 and an inner edge of 44.5. A white line shows which ring passes over at each crossing. The book calls this crest only 五つ金輪, five linked rings; “one in the middle” (中入り) is our addition, to tell it from the other crest of that name.",
+    ja: "同じ大きさの金輪を五つ、中央に一つ、上と右と下と左に一つずつ置いて組みます。紋の半径を96とすると、まわりの四つの中心は中央から43の所です。輪の外側の半径は53、内側は44.5です。輪が重なる所には白い線を入れ、どちらが上かを示します。紋帳での名は「五つ金輪」だけです。同じ名の別の紋と分けるため、ここで「中入り」を付けました。",
   },
   measured: "In the printed cell the whole design is about 151 pixels in radius. The rings are about 83 in radius to the outer edge and 70 to the inner edge, and the four outer centres lie about 67 from the middle. The five rings, a few pixels apart in size in the print, are made equal, and the four centres are made exactly square. Each over and under is taken from the print, crossing by crossing. The run of the bottom ring between its two crossings with the top ring lies against the top ring's own edge in the print, and is left hidden there.",
   source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "left page, second row, second column from the right: 五ッかなワ", ja: "左頁、二段目、右から二列目「五ッかなワ」" }, read: "2026-12-23", measured: true },
