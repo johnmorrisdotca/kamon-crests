@@ -13,6 +13,7 @@ All notable changes to this project are written here. The format follows
 - **牡丹枝丸 (`botan-eda-maru`).** A peony branch bends into its own ring round a flower, its leaves and a bud. Vectorised from frame 9 of the 1892 crest book. 牡丹の枝が輪になり、花と葉とつぼみを囲む紋です。1892年の紋帳の9コマから描き起こしました。
 - **仙台牡丹 (`sendai-botan`).** Two lobed leaves rise round a wide flower and meet at two small buds. Vectorised from frame 9 of the 1892 crest book. 切れ込みの深い二枚の葉が広い花を囲み、上で小さなつぼみが向かい合う紋です。1892年の紋帳の9コマから描き起こしました。
 - **近衛牡丹 (`konoe-botan`).** A peony on a cut stem between two leafy boughs, each ending in a small flower. Vectorised from frame 9 of the 1892 crest book. 切った茎に立つ牡丹を、葉の茂る二本の枝が囲む紋です。枝の先には小さな花が付きます。1892年の紋帳の9コマから描き起こしました。
+- **利休牡丹 (`rikyu-botan`).** A five-petalled peony with six leaves, a bud on a stem and two crossed stalks. Vectorised from frame 9 of the 1892 crest book. 五枚の花びらの牡丹に、六枚の葉と、茎の先のつぼみと、交わる二本の茎を付けた紋です。1892年の紋帳の9コマから描き起こしました。
 
 ## [1.22.0] - 2026-12-23
 
