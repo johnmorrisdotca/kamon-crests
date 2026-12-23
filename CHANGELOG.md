@@ -10,6 +10,7 @@ All notable changes to this project are written here. The format follows
 
 - **Eight crests can be found by another of their names:** 竹に雀 for 仙台笹 (`sendai-zasa`), 五本骨扇に月丸 and 佐竹扇 for 日の丸扇 (`hinomaru-ogi`), 折敷に三文字 for 隅切り角に三の字 (`sumikiri-kaku-ni-san-no-ji`), 隅立て四つ目 for 四つ目結 (`yotsume-yui`), 丸に一文字 for 丸に一の字 (`maru-ni-ichi-no-ji`), 唐花菱 for 花菱 (`hanabishi`), 対い鶴 for 向かい鶴 (`mukai-zuru`) and 筋違 and 直違 for 丹羽違い棒 (`niwa-chigai-bo`). 八つの家紋を、よく使われる別の名前でも探せるようにしました。
 - **違い矢尻 (`chigai-yajiri`).** Three round arrowheads and three forked ones alternate round a small disc. Vectorised from frame 29 of the 1892 crest book. 丸い矢尻三つと二股の矢尻三つを、小さな丸のまわりに交互に並べます。1892年の紋帳の29コマから描き起こしました。
+- **折り返し (`orikaeshi`).** Squares nested one inside the other, each turned by an eighth, like a sheet folded in again and again. Measured from frame 14 of the 1892 crest book. 紙の角を何度も内へ折ったように、正方形を八分の一回転ずつ回しながら入れ子にします。1892年の紋帳の14コマの図から寸法を取りました。
 
 ### Fixed
 
