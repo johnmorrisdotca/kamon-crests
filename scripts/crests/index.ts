@@ -537,4 +537,7 @@ modules.push(hatoNoMaru);
 import * as komochiSanwaBato from "./komochi-sanwa-bato.ts";
 modules.push(komochiSanwaBato);
 
+import * as mitsuFukuraSuzume from "./mitsu-fukura-suzume.ts";
+modules.push(mitsuFukuraSuzume);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
