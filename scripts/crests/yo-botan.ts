@@ -4,7 +4,7 @@ import { defineCrest } from "./util.ts";
 
 export const yoBotan = defineCrest({
   id: "yo-botan",
-  name: { en: "Peony of five leaves", ja: "葉牡丹（五つ葉）" },
+  name: { en: "Leaf peony", ja: "葉牡丹" },
   reading: "ようぼたん",
   romaji: "yō botan",
   frame: "none",
