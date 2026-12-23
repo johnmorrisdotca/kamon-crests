@@ -761,7 +761,7 @@
   {"frame": 29, "page": "R", "row": 2, "col": 4, "label": "うら山吹", "name": "裏山吹", "reading": "うらやまぶき", "family": "山吹", "labelConfidence": "sure", "ourId": "ura-yamabuki"},
   {"frame": 29, "page": "R", "row": 3, "col": 1, "label": "三ッ山", "name": "三つ山", "reading": "みつやま", "family": "山", "labelConfidence": "sure", "ourId": "mitsu-yama"},
   {"frame": 29, "page": "R", "row": 3, "col": 2, "label": "細ワニ山の字", "name": "細輪に山の字", "reading": "ほそわにやまのじ", "family": "山", "labelConfidence": "sure", "ourId": "hosowa-ni-yama-no-ji"},
-  {"frame": 29, "page": "R", "row": 3, "col": 3, "label": "きく山ぶき", "name": "菊山吹", "reading": "きくやまぶき", "family": "山吹", "labelConfidence": "likely", "ourId": null},
+  {"frame": 29, "page": "R", "row": 3, "col": 3, "label": "きやう山ぶき", "name": "京山吹", "reading": "きょうやまぶき", "family": "山吹", "labelConfidence": "likely", "ourId": null},
   {"frame": 29, "page": "R", "row": 3, "col": 4, "label": "丸に一本矢", "name": "丸に一本矢", "reading": "まるにいっぽんや", "family": "矢", "labelConfidence": "sure", "ourId": "maru-ni-ippon-ya"},
   {"frame": 29, "page": "R", "row": 4, "col": 1, "label": "五ッ山", "name": "五つ山", "reading": "いつつやま", "family": "山", "labelConfidence": "sure", "ourId": "itsutsu-yama"},
   {"frame": 29, "page": "R", "row": 4, "col": 2, "label": "とり□三ッ山の字", "name": null, "reading": null, "family": "山", "labelConfidence": "unsure", "ourId": "atamaawase-korin-mitsu-yama-no-ji"},
