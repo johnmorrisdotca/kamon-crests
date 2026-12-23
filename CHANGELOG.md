@@ -10,6 +10,7 @@ All notable changes to this project are written here. The format follows
 
 - **中入り五つ金輪 (`itsutsu-kanawa-naka`).** Five equal rings link together, one of them in the middle. Measured from frame 16 of the 1892 crest book. 同じ大きさの金輪を五つ、一つを中央に置いて組んだ紋です。1892年の紋帳の16コマから測って描きました。
 - **糸付き糸巻 (`itotsuki-itomaki`).** Four flat hanks of thread cross on a square spool. Measured from frame 7 of the 1892 crest book. 四角い糸巻に、平たい糸の束を四つ組んだ紋です。1892年の紋帳の7コマから測って描きました。
+- **利休竜胆 (`rikyu-rindo`).** Three sprays of gentian leaves fill a thin circle, with nine flowers outside it. Measured from frame 13 of the 1892 crest book. 三つの笹竜胆の葉が細い円を埋め、その外に九つの花が並ぶ紋です。1892年の紋帳の13コマから測って描きました。
 
 ## [1.26.0] - 2026-12-23
 

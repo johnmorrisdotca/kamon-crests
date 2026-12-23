@@ -1,6 +1,6 @@
 import { WEIGHT } from "../../construct/builder.ts";
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, angleOf, carve, circleThrough, disc, onCircle, seg, shortArc, thickArc, toPath } from "../../construct/compass.ts";
+import { DEG, angleOf, bowedArc, carve, circleThrough, disc, onCircle, seg, shortArc, thickArc, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { gentianFlower } from "../library/gentian-flower.ts";
@@ -93,5 +93,39 @@ export function mitsuSasaRindoBuild(c: Builder): void {
       gentianFlower.build(c, turned([0, 77.5], turn), turn, R - 77.5, { motif: GENTIAN, mark: "veins", form: "tall", paper: WEIGHT.hair });
       for (const side of [-1, 1]) gentianFlower.build(c, at(76.5, turn + side * 38.5), turn + side * 38.5, R - 76.5, { motif: GENTIAN, mark: "veins", form: "small", paper: WEIGHT.hair });
     });
+  }
+}
+
+/** A small cap under a flower, its foot on the circle's inner edge: `lean` degrees to either side, its top `rise` above its foot's chord. */
+function calyx(room: number, lean: number, rise: number): Region[] {
+  const [left, right] = [at(room, -lean), at(room, lean)];
+
+  return [[shortArc({ c: [0, 0], r: room }, left, right), bowedArc(right, left, -rise)]];
+}
+
+export function rikyuRindoBuild(c: Builder): void {
+  const rim = 63.5;
+  const band = 2.4;
+
+  c.precision(2);
+  c.guideCircle(C0, R);
+  c.guideCircle(C0, rim);
+  c.guideCircle(C0, rim - band);
+  c.fill(SASA, toPath([disc([0, 0], rim), disc([0, 0], rim - band)], { k: 1 }), "evenodd");
+  for (const turn of TURNS) {
+    c.group(() => layerParts(c, () => {
+      for (const side of [-1, 1]) fillPart(c, SASA, huggingLeaf(rim, side, 257, 130), { k: 1, turn }, PAPER);
+      for (const side of [-1, 1]) blade(c, turn, [0, rim - 2], at(40, side * 60), 19);
+      blade(c, turn, [0, rim - band - PAPER], [0, 1], 26, true);
+    }));
+    c.group(() => layerParts(c, () => {
+      fillPart(c, SASA, calyx(rim - band, 14, 9.6), { k: 1, turn });
+      gentianFlower.build(c, turned([0, 79], turn), turn, 17, { motif: GENTIAN, keyline: PAPER, paper: PAPER });
+      for (const side of [-1, 1]) {
+        const lean = turn + side * 38.5;
+        fillPart(c, SASA, calyx(rim - band, 9, 7.2), { k: 1, turn: lean });
+        gentianFlower.build(c, at(76.8, lean), lean, 15, { motif: GENTIAN, form: "even", keyline: PAPER, paper: PAPER });
+      }
+    }));
   }
 }
