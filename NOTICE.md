@@ -1547,3 +1547,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 松葉丸に桐鶴 (`matsuba-maru-ni-kiri-zuru`) was vectorised from [frame 39 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/39) (right page, first row, second column from the right, 松ば丸 きりつる), read on 2026-12-22. 1892年の紋帳39コマ（右頁、一段目、右から二列目「松ば丸 きりつる」）を2026年12月22日に読み、図の線を描き起こしました。
 
 鷹の丸 (`taka-no-maru`) was vectorised from [frame 21 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/21) (right page, second row, fourth column from the right, たかの丸), read on 2026-12-22. 1892年の紋帳21コマ（右頁、二段目、右から四列目「たかの丸」）を2026年12月22日に読み、図の線を描き起こしました。
+
+番い鷹 (`tsugai-taka`) was vectorised from [frame 21 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/21) (right page, fourth row, fourth column from the right, つがひ鷹), read on 2026-12-22. 1892年の紋帳21コマ（右頁、四段目、右から四列目「つがひ鷹」）を2026年12月22日に読み、図の線を描き起こしました。

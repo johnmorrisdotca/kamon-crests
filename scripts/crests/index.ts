@@ -473,4 +473,7 @@ modules.push(matsubaMaruNiKiriZuru);
 import * as takaNoMaru from "./taka-no-maru.ts";
 modules.push(takaNoMaru);
 
+import * as tsugaiTaka from "./tsugai-taka.ts";
+modules.push(tsugaiTaka);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
