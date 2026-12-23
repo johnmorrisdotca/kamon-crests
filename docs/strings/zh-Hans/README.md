@@ -10,7 +10,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Ginkgo](icho.md) | 銀杏 | 7 |
 | [Rice](ine.md) | 稲 | 3 |
 | [Plum](ume.md) | 梅 | 33 |
-| [Arrowhead (omodaka)](omodaka.md) | 沢瀉 | 14 |
+| [Arrowhead (omodaka)](omodaka.md) | 沢瀉 | 18 |
 | [Maple](kaede.md) | 楓 | 10 |
 | [Rock iris (kakitsubata)](kakitsubata.md) | 杜若 | 5 |
 | [Paper mulberry (kaji)](kaji.md) | 梶 | 7 |
@@ -65,7 +65,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Hawk](taka.md) | 鷹 | 1 |
 | [Hawk feather](takanoha.md) | 鷹の羽 | 14 |
 | [Plover](chidori.md) | 千鳥 | 2 |
-| [Butterfly](cho.md) | 蝶 | 18 |
+| [Butterfly](cho.md) | 蝶 | 27 |
 | [Horn](tsuno.md) | 角 | 4 |
 | [Swallow](tsubame.md) | 燕 | 1 |
 | [Crane](tsuru.md) | 鶴 | 6 |

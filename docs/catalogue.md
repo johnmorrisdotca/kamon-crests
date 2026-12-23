@@ -1,6 +1,6 @@
 # The catalogue
 
-1286 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. `Origin` is `book` for a crest with a cell of its own in the 1892 crest book and `variant` for one with none (the record's `origin`); a variant's provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1299 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. `Origin` is `book` for a crest with a cell of its own in the 1892 crest book and `variant` for one with none (the record's `origin`); a variant's provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | Origin | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -86,6 +86,9 @@
 | 8 | `omodaka` | book | 立ち沢瀉 | Standing water plantain | omodaka | base | none | sword-leaf ×1 | 3353 |
 | 211 | `itowa-ni-omodaka` | book | 糸輪に沢瀉 | Water plantain in a thin ring | omodaka | form | ring-thin | sword-leaf ×1 | 3589 |
 | 9 | `maru-ni-omodaka` | book | 丸に立ち沢瀉 | Standing water plantain in a circle | omodaka | form | ring-medium | sword-leaf ×1 | 3678 |
+| 1288 | `mitsu-omodaka-no-maru` | book | 三つ沢瀉の丸 | Three water plantains in a round | omodaka | count | none | sword-leaf ×3 | 11055 |
+| 1289 | `mitsumori-omodaka` | book | 三つ盛り沢瀉 | Three clustered water plantains | omodaka | count | none | sword-leaf ×3 | 10041 |
+| 1290 | `mitsuwari-omodaka` | book | 三つ割り沢瀉 | Three split arrowheads | omodaka | count | none | sword-leaf ×3 | 5231 |
 | 926 | `muko-omodaka` | book | 向こう沢瀉 | Front-facing water plantain | omodaka | count | none | sword-leaf ×3 | 949 |
 | 1258 | `neji-omodaka` | book | 捻じ沢瀉 | Twisted arrowheads | omodaka | count | none | sword-leaf ×5 | 8643 |
 | 1259 | `ume-nari-omodaka` | book | 梅形沢瀉 | Plum-shaped arrowheads | omodaka | count | none | sword-leaf ×5 | 1854 |
@@ -97,6 +100,7 @@
 | 1261 | `komochiba-daki-omodaka` | book | 子持ち葉抱き沢瀉 | Embracing arrowheads with a young leaf | omodaka | arrangement | none | sword-leaf ×3 | 4465 |
 | 217 | `mitsu-omodaka` | book | 三つ沢瀉 | Three water plantains | omodaka | arrangement | none | sword-leaf ×3 | 4476 |
 | 216 | `mitsu-tachi-omodaka` | book | 三つ立ち沢瀉 | Three standing water plantains | omodaka | arrangement | none | sword-leaf ×3 | 2415 |
+| 1291 | `mizu-omodaka` | book | 水沢瀉 | Water plantain in a stream | omodaka | combination | none | sword-leaf ×1, stream ×1 | 4771 |
 | 10 | `momiji` | book | 紅葉 | Maple leaf | kaede | base | none | maple ×7 | 1143 |
 | 744 | `eda-momiji` | book | 枝紅葉 | Maple branch | kaede | count | none | maple ×1 | 4219 |
 | 749 | `kaede-ori-eda` | book | 楓折り枝 | Snapped branch of maple | kaede | count | none | maple ×1 | 4616 |
@@ -617,7 +621,10 @@
 | 38 | `agehacho` | book | 揚羽蝶 | Swallowtail butterfly | cho | base | none | butterfly ×1 | 8770 |
 | 762 | `bizen-cho` | book | 備前蝶 | Bizen butterfly | cho | form | none | butterfly ×1 | 7681 |
 | 755 | `fusen-cho` | book | 浮線蝶 | Floating-line butterfly | cho | form | none | butterfly ×1 | 9636 |
+| 1292 | `genji-cho` | book | 源氏蝶 | Genji butterfly | cho | form | none | butterfly ×1 | 22415 |
+| 1293 | `kawari-genji-cho` | book | 変わり源氏蝶 | Variant Genji butterfly | cho | form | none | butterfly ×1 | 23827 |
 | 325 | `kocho` | book | 小蝶 | Small butterfly | cho | form | none | butterfly ×1 | 3020 |
+| 1294 | `korin-cho` | book | 光琳蝶 | Kōrin butterfly | cho | form | none | butterfly ×1 | 21010 |
 | 756 | `mamuki-cho` | book | 真向き蝶 | Front-view butterfly | cho | form | none | butterfly ×1 | 12133 |
 | 39 | `maru-ni-agehacho` | book | 丸に揚羽蝶 | Swallowtail butterfly in a circle | cho | form | ring-medium | butterfly ×1 | 14234 |
 | 760 | `mokko-ni-agehacho` | book | 木瓜に揚羽蝶 | Swallowtail in a lobed frame | cho | form | mokko | butterfly ×1 | 9363 |
@@ -625,11 +632,17 @@
 | 954 | `ogura-cho` | book | 小倉蝶 | Ogura butterfly | cho | form | none | butterfly ×1 | 6819 |
 | 764 | `suo-cho` | book | 周防蝶 | Suō butterfly | cho | form | ring-thread | butterfly ×1 | 11697 |
 | 766 | `tsukihoshi-cho` | book | 月星蝶 | Moon-and-star butterfly | cho | form | none | butterfly ×1 | 10806 |
+| 1295 | `yoroi-cho-bishi` | book | 鎧蝶菱 | Armour butterfly diamond | cho | form | none | butterfly ×1 | 15534 |
 | 720 | `cho-domoe` | book | 蝶巴 | Butterflies in a tomoe | cho | count | none | butterfly ×3 | 16419 |
+| 1296 | `ikeda-cho` | book | 池田蝶 | Ikeda butterflies | cho | count | none | butterfly ×3 | 20110 |
+| 1297 | `mitsu-kocho` | book | 三つ小蝶 | Three small butterflies | cho | count | none | butterfly ×3 | 14261 |
 | 1228 | `mitsu-kurui-cho` | book | 三つ狂い蝶 | Three frenzied butterflies | cho | count | none | butterfly ×3 | 9711 |
+| 1298 | `mitsu-yose-cho` | book | 三つ寄せ蝶 | Three gathered butterflies | cho | count | none | butterfly ×3 | 23367 |
 | 1229 | `cho-guruma` | book | 蝶車 | Butterfly wheel | cho | count | none | butterfly ×6 | 15517 |
 | 765 | `fusen-cho-bishi` | book | 浮線蝶菱 | Floating-line butterfly diamond | cho | arrangement | none | butterfly ×2 | 11198 |
 | 761 | `joge-no-musubicho` | book | 上下の結び蝶 | Upper and lower knotted butterflies | cho | arrangement | none | butterfly ×2 | 13612 |
+| 1299 | `mukai-cho` | book | 対い蝶 | Facing butterflies | cho | arrangement | none | butterfly ×2 | 23649 |
+| 1300 | `sayu-no-mukai-cho` | book | 左右の対い蝶 | Left and right facing butterflies | cho | arrangement | none | butterfly ×2 | 23060 |
 | 728 | `mitsu-hana-cho` | book | 三つ花蝶 | Three flower butterflies | cho | arrangement | none | butterfly ×3 | 8771 |
 | 1230 | `yoshida-cho` | book | 吉田蝶 | Yoshida butterflies | cho | combination | none | butterfly ×3, wheel ×1 | 10231 |
 | 411 | `hoso-daki-tsuno` | book | 細抱き角 | Thin embracing antlers | tsuno | base | none | horn ×2 | 4197 |

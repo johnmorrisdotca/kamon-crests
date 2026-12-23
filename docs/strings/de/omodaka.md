@@ -9,6 +9,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `omodaka` name | Stehendes Pfeilkraut | 立ち沢瀉 (たちおもだか) | Standing water plantain |
 | `itowa-ni-omodaka` name | Pfeilkraut im Fadenring | 糸輪に沢瀉 (いとわにおもだか) | Water plantain in a thin ring |
 | `maru-ni-omodaka` name | Stehendes Pfeilkraut im Kreis | 丸に立ち沢瀉 (まるにたちおもだか) | Standing water plantain in a circle |
+| `mitsu-omodaka-no-maru` name | Drei Pfeilkräuter im Kreis | 三つ沢瀉の丸 (みつおもだかのまる) | Three water plantains in a round |
+| `mitsumori-omodaka` name | Drei gehäufte Pfeilkräuter | 三つ盛り沢瀉 (みつもりおもだか) | Three clustered water plantains |
+| `mitsuwari-omodaka` name | Drei geteilte Pfeilkräuter | 三つ割り沢瀉 (みつわりおもだか) | Three split arrowheads |
 | `muko-omodaka` name | Pfeilkraut, frontal | 向こう沢瀉 (むこうおもだか) | Front-facing water plantain |
 | `neji-omodaka` name | Gedrehte Pfeilkräuter | 捻じ沢瀉 (ねじおもだか) | Twisted arrowheads |
 | `ume-nari-omodaka` name | Pfeilkraut in Pflaumenblütenform | 梅形沢瀉 (うめなりおもだか) | Plum-shaped arrowheads |
@@ -20,3 +23,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `komochiba-daki-omodaka` name | Sich umarmendes Pfeilkraut mit jungem Blatt | 子持ち葉抱き沢瀉 (こもちばだきおもだか) | Embracing arrowheads with a young leaf |
 | `mitsu-omodaka` name | Drei Pfeilkräuter | 三つ沢瀉 (みつおもだか) | Three water plantains |
 | `mitsu-tachi-omodaka` name | Drei stehende Pfeilkräuter | 三つ立ち沢瀉 (みつたちおもだか) | Three standing water plantains |
+| `mizu-omodaka` name | Pfeilkraut im fließenden Wasser | 水沢瀉 (みずおもだか) | Water plantain in a stream |

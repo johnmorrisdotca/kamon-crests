@@ -9,7 +9,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `agehacho` name | Machaon | 揚羽蝶 (あげはちょう) | Swallowtail butterfly |
 | `bizen-cho` name | Papillon de Bizen | 備前蝶 (びぜんちょう) | Bizen butterfly |
 | `fusen-cho` name | Papillon à lignes flottantes | 浮線蝶 (ふせんちょう) | Floating-line butterfly |
+| `genji-cho` name | Papillon genji | 源氏蝶 (げんじちょう) | Genji butterfly |
+| `kawari-genji-cho` name | Papillon genji, variante | 変わり源氏蝶 (かわりげんじちょう) | Variant Genji butterfly |
 | `kocho` name | Petit papillon | 小蝶 (こちょう) | Small butterfly |
+| `korin-cho` name | Papillon de Kōrin | 光琳蝶 (こうりんちょう) | Kōrin butterfly |
 | `mamuki-cho` name | Papillon de face | 真向き蝶 (まむきちょう) | Front-view butterfly |
 | `maru-ni-agehacho` name | Machaon dans un cercle | 丸に揚羽蝶 (まるにあげはちょう) | Swallowtail butterfly in a circle |
 | `mokko-ni-agehacho` name | Machaon dans un cadre lobé | 木瓜に揚羽蝶 (もっこうにあげはちょう) | Swallowtail in a lobed frame |
@@ -17,10 +20,16 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ogura-cho` name | Papillon des Ogura | 小倉蝶 (おぐらちょう) | Ogura butterfly |
 | `suo-cho` name | Papillon de Suō | 周防蝶 (すおうちょう) | Suō butterfly |
 | `tsukihoshi-cho` name | Papillon lune et étoile | 月星蝶 (つきほしちょう) | Moon-and-star butterfly |
+| `yoroi-cho-bishi` name | Losange de papillon en armure | 鎧蝶菱 (よろいちょうびし) | Armour butterfly diamond |
 | `cho-domoe` name | Papillons en tomoe | 蝶巴 (ちょうどもえ) | Butterflies in a tomoe |
+| `ikeda-cho` name | Papillons des Ikeda | 池田蝶 (いけだちょう) | Ikeda butterflies |
+| `mitsu-kocho` name | Trois petits papillons | 三つ小蝶 (みつこちょう) | Three small butterflies |
 | `mitsu-kurui-cho` name | Trois papillons en vol effréné | 三つ狂い蝶 (みつくるいちょう) | Three frenzied butterflies |
+| `mitsu-yose-cho` name | Trois papillons rassemblés | 三つ寄せ蝶 (みつよせちょう) | Three gathered butterflies |
 | `cho-guruma` name | Roue de papillons | 蝶車 (ちょうぐるま) | Butterfly wheel |
 | `fusen-cho-bishi` name | Losange de papillon à lignes flottantes | 浮線蝶菱 (ふせんちょうびし) | Floating-line butterfly diamond |
 | `joge-no-musubicho` name | Papillons noués, haut et bas | 上下の結び蝶 (じょうげのむすびちょう) | Upper and lower knotted butterflies |
+| `mukai-cho` name | Papillons face à face | 対い蝶 (むかいちょう) | Facing butterflies |
+| `sayu-no-mukai-cho` name | Papillons face à face, à gauche et à droite | 左右の対い蝶 (さゆうのむかいちょう) | Left and right facing butterflies |
 | `mitsu-hana-cho` name | Trois papillons fleuris | 三つ花蝶 (みつはなちょう) | Three flower butterflies |
 | `yoshida-cho` name | Papillons des Yoshida | 吉田蝶 (よしだちょう) | Yoshida butterflies |
