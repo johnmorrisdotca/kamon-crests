@@ -639,4 +639,7 @@ modules.push(oniKajiNoHaBishi);
 import * as oniKajiNoHa from "./oni-kaji-no-ha.ts";
 modules.push(oniKajiNoHa);
 
+import * as hosowaNiMitsuKakitsubata from "./hosowa-ni-mitsu-kakitsubata.ts";
+modules.push(hosowaNiMitsuKakitsubata);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

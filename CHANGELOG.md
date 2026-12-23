@@ -11,6 +11,7 @@ All notable changes to this project are written here. The format follows
 - **花梶 (`hana-kaji`).** A flower of five broad, folded petals with twelve seeds in the middle. Vectorised from frame 17 of the 1892 crest book. ひだのある広い花びら五枚の中央に、十二の種が並ぶ花の紋です。1892年の紋帳の17コマから描き起こしました。
 - **鬼梶の葉菱 (`oni-kaji-no-ha-bishi`).** A sharp-toothed paper-mulberry leaf spreads into a lozenge. Vectorised from frame 17 of the 1892 crest book. ぎざぎざの鋭い梶の葉が、菱の形に広がる紋です。1892年の紋帳の17コマから描き起こしました。
 - **鬼梶の葉 (`oni-kaji-no-ha`).** A paper-mulberry leaf with deep lobes and sharp teeth. Vectorised from frame 17 of the 1892 crest book. 切れ込みが深く、ふちの鋭い梶の葉の紋です。1892年の紋帳の17コマから描き起こしました。
+- **細輪に三つ杜若 (`hosowa-ni-mitsu-kakitsubata`).** Three irises stand round the centre inside a thin ring. Vectorised from frame 17 of the 1892 crest book. 細輪の中に、三輪の杜若が並ぶ紋です。1892年の紋帳の17コマから描き起こしました。
 
 ## [1.26.0] - 2026-12-23
 
