@@ -19,8 +19,8 @@ export const itowaNiIchoBishi = defineCrest({
   source: {
     ...SHINSEN_MONCHO,
     frame: 5,
-    place: { en: "left page, fourth row, second column from the right: 糸ワにいてふ菱", ja: "左頁、四段目、右から二列目「糸ワにいてふ菱」" },
-    read: "2026-12-23",
+    place: { en: "left page, fourth row, second column from the right: 糸ワいてふびし", ja: "左頁、四段目、右から二列目「糸ワいてふびし」" },
+    read: "2026-12-22",
     vectorised: true,
   },
   build: itowaNiIchoBishiBuild,
