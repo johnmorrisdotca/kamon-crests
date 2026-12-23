@@ -4,7 +4,7 @@ import { defineCrest } from "./util.ts";
 
 export const orikaeshi = defineCrest({
   id: "orikaeshi",
-  name: { en: "Folded over", ja: "折り返し" },
+  name: { en: "Turned-back folds", ja: "折り返し" },
   reading: "おりかえし",
   romaji: "orikaeshi",
   frame: "none",
