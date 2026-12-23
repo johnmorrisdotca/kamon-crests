@@ -80,6 +80,7 @@ export const kawariGenjiCho = defineCrest({
     en: "The butterfly is seen from above with its wings spread. Each forewing sweeps up to a point and carries a white border line, five dots, six short strokes and a small double scroll near the body. Behind it the hindwing is a band with three hanging scales, and three long rounded tails fan out below, each with a white line inside. A crown with two side points, two ringed eyes and two curling feelers finish the head.",
     ja: "羽を広げた蝶を上から見た形です。前の羽は先を上へ反らせ、縁の白い線、五つの点、短い筋六本、胴のそばの小さな渦二つを入れます。後ろの羽は帯の形で、うろこの形を三つ下げ、その下に先の丸い長い尾を三本ずつ広げ、内側に白い線を入れます。頭には左右にとがった飾りと、輪の目二つと、先を巻いた触角二本をつけます。",
   },
+  placementBuild: { module: new URL("./drawn/kawari-genji-cho.ts", import.meta.url), export: "kawariGenjiChoBuild" },
   build: kawariGenjiChoBuild,
 });
 
