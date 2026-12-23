@@ -1613,3 +1613,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 結び三つ雁金 (`musubi-mitsu-karigane`) was vectorised from [frame 18 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/18) (right page, fourth row, second column from the right, 結び三ッかりがね), read on 2026-12-22. 1892年の紋帳18コマ（右頁、四段目、右から二列目「結び三ッかりがね」）を2026年12月22日に読み、図の線を描き起こしました。
 
 波に兎 (`nami-ni-usagi`) was vectorised from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (right page, fourth row, fourth column from the right, なみにうさぎ), read on 2026-12-22. 1892年の紋帳23コマ（右頁、四段目、右から四列目「なみにうさぎ」）を2026年12月22日に読み、図の線を描き起こしました。
+
+海老の丸 (`ebi-no-maru`) was vectorised from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, first row, second column from the right, 海老の丸), read on 2026-12-22. 1892年の紋帳43コマ（右頁、一段目、右から二列目「海老の丸」）を2026年12月22日に読み、図の線を描き起こしました。
