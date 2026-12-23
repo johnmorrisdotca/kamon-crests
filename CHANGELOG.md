@@ -14,6 +14,7 @@ All notable changes to this project are written here. The format follows
 - **細輪に三つ杜若 (`hosowa-ni-mitsu-kakitsubata`).** Three irises stand round the centre inside a thin ring. Vectorised from frame 17 of the 1892 crest book. 細輪の中に、三輪の杜若が並ぶ紋です。1892年の紋帳の17コマから描き起こしました。
 - **三つ亀の丸 (`mitsu-kame-no-maru`).** Three long-tailed turtles follow each other round a circle. Vectorised from frame 19 of the 1892 crest book. 毛の長い三匹の亀が、円を描いて互いを追う紋です。1892年の紋帳の19コマから描き起こしました。
 - **向かい鶴 (`mukai-zuru`).** Two cranes face each other with one sprig between their bills. Vectorised from frame 22 of the 1892 crest book. 二羽の鶴が向かい合い、小さな枝を一つくわえる紋です。1892年の紋帳の22コマから描き起こしました。
+- **中輪に向かい鶴 (`chuwa-ni-mukai-zuru`).** Two cranes stand face to face inside a medium ring. Vectorised from frame 21 of the 1892 crest book. 中輪の中で、二羽の鶴が向かい合う紋です。1892年の紋帳の21コマから描き起こしました。
 
 ## [1.26.0] - 2026-12-23
 
