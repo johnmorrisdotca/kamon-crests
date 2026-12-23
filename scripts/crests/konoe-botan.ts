@@ -19,7 +19,7 @@ export const konoeBotan = defineCrest({
     en: "The print's two sides differ. The leaves are drawn from its right side and the flower from its left, and each is mirrored.",
     ja: "紋帳では左右の形がちがいます。葉は右側から、花は左側から描き、それぞれ左右対称にしています。",
   },
-  measured: "Vectorised from the middle of the printed lines, 0.58 units to a pixel of the full-size scan. The right side's leaves are brought 4.5 percent nearer the stem, so that the crest is as wide as the print. The printed left leaves are set wider and stand up to about 12 units from these. The heart has 22 dots, in three rows. The dark areas on either side of the stem under the flower are read as a leaf behind, with the paper showing between it and the flower. The small flower at the upper left is clotted in the print and is the right one mirrored. The white lines are 1.9 wide and the veins 1.6.",
+  measured: "Vectorised from the middle of the printed lines, 0.56 units to a pixel of the full-size scan. The right side's leaves are brought 4.5 percent nearer the stem, so that the crest is as wide as the print. The printed left leaves are set wider and stand up to about 12 units from these. The print's flower has four side petals on the left and three on the right; here it has four on each side. The heart has 22 dots, in three rows; the print's are broken and number about 20 to 24. The dark areas on either side of the stem under the flower are read as a leaf behind, with the paper showing between it and the flower. The small flower at the upper left is clotted in the print and is the right one mirrored. The white lines are 1.9 wide and the veins 1.6.",
   source: {
     ...SHINSEN_MONCHO,
     frame: 9,
