@@ -15,6 +15,7 @@ All notable changes to this project are written here. The format follows
 - **島原扇 (`shimabara-ogi`).** Two open fans lie one above the other. Measured from frame 35 of the 1892 crest book. 開いた扇を上下に二本重ねた紋です。1892年の紋帳の35コマから測って描きました。
 - **高崎扇 (`takasaki-ogi`).** Three open fans with jagged edges turn round the middle and make a star of twelve points. Measured from frame 35 of the 1892 crest book. 先がぎざぎざの扇を三本、輪になるように並べた紋です。1892年の紋帳の35コマから測って描きました。
 - **棕櫚 (`shuro`).** One open palm leaf with fourteen leaflets stands on a short stalk. Measured from frame 42 of the 1892 crest book. 十四枚に分かれて開いた棕櫚の葉を一枚立てた紋です。1892年の紋帳の42コマから測って描きました。
+- **杵屋桜 (`kineya-zakura`).** Seven small cherry blossoms stand on long curved stalks. Measured from frame 37 of the 1892 crest book. 長く曲がった茎の先に、小さな桜の花が七つ咲く紋です。1892年の紋帳の37コマから測って描きました。
 
 ### Fixed
 
