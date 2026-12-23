@@ -722,4 +722,7 @@ modules.push(kannushiEboshi);
 import * as samuraiEboshi from "./samurai-eboshi.ts";
 modules.push(samuraiEboshi);
 
+import * as tsuruTsubaNiAoi from "./tsuru-tsuba-ni-aoi.ts";
+modules.push(tsuruTsubaNiAoi);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

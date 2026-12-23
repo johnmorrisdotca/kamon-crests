@@ -21,6 +21,7 @@ All notable changes to this project are written here. The format follows
 - **公家烏帽子 (`kuge-eboshi`).** A soft court cap lies folded back over its band, with looped cords and two tassels. Vectorised from frame 42 of the 1892 crest book. やわらかい烏帽子が後ろへ折れ、縁の下に紐の輪と房が下がる紋です。1892年の紋帳の42コマから描き起こしました。
 - **神主烏帽子 (`kannushi-eboshi`).** A long, soft priest's cap leans back over its band, with looped cords and two tassels. Vectorised from frame 43 of the 1892 crest book. 長くやわらかい烏帽子が後ろへ寝て、縁の下に紐の輪と房が下がる紋です。1892年の紋帳の43コマから描き起こしました。
 - **侍烏帽子 (`samurai-eboshi`).** A three-cornered front plate stands before a fan of upright pleats, with crossing cords and two tassels below. Vectorised from frame 42 of the 1892 crest book. 三角の前板の後ろに縦の折りひだが広がり、下に紐の輪と二つの房が付く紋です。1892年の紋帳の42コマから描き起こしました。
+- **蔓鍔に葵 (`tsuru-tsuba-ni-aoi`).** Three curling vines make a sword guard of six lobes, with a hollyhock leaf in each pair of curls. Measured from frame 36 of the 1892 crest book. 三本の蔓が巻いて六つのふくらみの鍔の形になり、中に葵の葉が三枚付く紋です。1892年の紋帳の36コマから測って描きました。
 
 ### Fixed
 
