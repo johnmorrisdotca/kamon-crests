@@ -1652,3 +1652,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 海老の丸 (`ebi-no-maru`) was vectorised from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, first row, second column from the right, 海老の丸), read on 2026-12-22. 1892年の紋帳43コマ（右頁、一段目、右から二列目「海老の丸」）を2026年12月22日に読み、図の線を描き起こしました。
 
 立ち波に兎 (`tachi-nami-ni-usagi`) was vectorised from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (left page, first row, first column from the right, 立なみニうさぎ), read on 2026-12-22. 1892年の紋帳23コマ（左頁、一段目、右から一列目「立なみニうさぎ」）を2026年12月22日に読み、図の線を描き起こしました。
+
+花梶 (`hana-kaji`) was vectorised from [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (left page, first row, fourth column from the right, 花かぢ), read on 2026-12-23. 1892年の紋帳17コマ（左頁、一段目、右から四列目「花かぢ」）を2026年12月23日に読み、図の線を描き起こしました。

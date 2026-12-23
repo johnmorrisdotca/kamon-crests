@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **花梶 (`hana-kaji`).** A flower of five broad, folded petals with twelve seeds in the middle. Vectorised from frame 17 of the 1892 crest book. ひだのある広い花びら五枚の中央に、十二の種が並ぶ花の紋です。1892年の紋帳の17コマから描き起こしました。
+
 ## [1.26.0] - 2026-12-23
 
 ### Added
