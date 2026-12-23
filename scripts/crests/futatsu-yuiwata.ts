@@ -20,7 +20,7 @@ export const futatsuYuiwata = defineCrest({
     ...SHINSEN_MONCHO,
     frame: 42,
     place: { en: "right page, second row, second column from the right: 二ッ結ワた", ja: "右頁、二段目、右から二列目「二ッ結ワた」" },
-    read: "2026-12-23",
+    read: "2026-12-22",
     vectorised: true,
   },
   build: futatsuYuiwataBuild,
