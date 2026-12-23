@@ -17,7 +17,6 @@ All notable changes to this project are written here. The format follows
 - **雪輪に違い折り熨斗 (`yukiwa-ni-chigai-ori-noshi`).** Two folded noshi cross inside a snow ring. Vectorised from frame 26 of the 1892 crest book. 雪輪の中で、折った二つの熨斗が交わる紋です。1892年の紋帳の26コマから描き起こしました。
 - **変わり鳥兜 (`kawari-torikabuto`).** A court dance hat with a bird’s head, a band, tassels and flaps. Vectorised from frame 11 of the 1892 crest book. 鳥の頭の形をした舞楽のかぶり物に、帯と房と垂れが付いた紋です。1892年の紋帳の11コマから描き起こしました。
 - **三つ組み鍬形 (`mitsugumi-kuwagata`).** Three pairs of helmet horns interlock like links round an open centre. Vectorised from frame 27 of the 1892 crest book. 三つの鍬形が、中央をあけて輪のように組み合う紋です。1892年の紋帳の27コマから描き起こしました。
-- **三つ寄せ三つ花竜胆 (`mitsu-yose-mitsu-hana-rindo`).** Three gentian sprays, each with three leaves and three flowers, meet at the centre. Vectorised from frame 13 of the 1892 crest book. 葉三枚と花三つの竜胆を、三組寄せ合わせた紋です。1892年の紋帳の13コマから描き起こしました。
 - **石竹蝶 (`sekichiku-cho`).** A butterfly made of toothed China pink petals. Vectorised from frame 45 of the 1892 crest book. ぎざぎざの石竹の花びらで蝶を形づくった紋です。1892年の紋帳の45コマから描き起こしました。
 - **真の大根 (`shin-no-daikon`).** An upright daikon between broad, veined leaves. Vectorised from frame 20 of the 1892 crest book. 葉脈のある大きな葉を左右に広げた、一本の大根の紋です。1892年の紋帳の20コマから描き起こしました。
 - **三つ蓮華 (`mitsu-renge`).** Three lotus pods and three veined leaves fill a circle. Vectorised from frame 21 of the 1892 crest book. 三つの蓮の実と、葉脈のある三枚の葉で円を作る紋です。1892年の紋帳の21コマから描き起こしました。

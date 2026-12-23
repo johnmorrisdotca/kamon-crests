@@ -558,9 +558,6 @@ modules.push(kawariTorikabuto);
 import * as mitsugumiKuwagata from "./mitsugumi-kuwagata.ts";
 modules.push(mitsugumiKuwagata);
 
-import * as mitsuYoseMitsuHanaRindo from "./mitsu-yose-mitsu-hana-rindo.ts";
-modules.push(mitsuYoseMitsuHanaRindo);
-
 import * as sekichikuCho from "./sekichiku-cho.ts";
 modules.push(sekichikuCho);
 
