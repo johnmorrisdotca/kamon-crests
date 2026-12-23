@@ -13,7 +13,7 @@ export const mukaiBotan = defineCrest({
   aliases: ["むかひ牡丹"],
   construction: {
     en: "Two peonies of twelve petals face each other across an open middle. Each grows on a short stalk from a thin ring, with one leaf curving up and one curving down along the ring. A white line beside the ring is the leaves' midrib, and side veins run in from it.",
-    ja: "十二枚の花びらの牡丹が二つ、開いた中央をはさんで向かい合います。花はどちらも、細い輪から出た短い茎に付きます。茎の上と下には葉が一枚ずつ、輪に沿って伸びます。輪のすぐ内側の白い線は葉の主脈で、そこから細い葉脈が入ります。",
+    ja: "十二枚の花びらの牡丹が二つ、空いた中央をはさんで向かい合います。花はどちらも、細い輪から出た短い茎に付きます。茎の上と下には葉が一枚ずつ、輪に沿って伸びます。輪のすぐ内側の白い線は葉の主脈で、そこから細い葉脈が入ります。",
   },
   measured: "Vectorised from the left half of the cell, from the middle of the printed lines, 0.65 units to a pixel of the full-size scan. The ring is the one printed line, 3.2 units wide, and is one true circle; the leaves lie on it, as printed. The printed right flower is set about 6 units lower and its far petals reach up to about 8 units nearer the middle. The three side veins of each leaf are kept. The white lines are 2 wide and the veins 1.8. The left side is drawn and mirrored. The petals of the printed right flower are also cut a little differently.",
   source: {

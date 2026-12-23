@@ -17,7 +17,7 @@ export const itowaNiEBotan = defineCrest({
   },
   note: {
     en: "The label's ゑ is read as 絵 (picture); it may mean 枝 (branch).",
-    ja: "名前の「ゑ」は「絵」と読みましたが、「枝」かもしれません。",
+    ja: "紋帳の「ゑ」は「絵」と読みましたが、「枝」かもしれません。",
   },
   measured: "Vectorised from the left half of the cell, from the middle of the printed lines, 0.65 units to a pixel of the full-size scan. The ring is 6.4 wide, as printed. The small pointed petal is closed on both sides; the print leaves its right tip open. The printed right leaf reaches about 7 units lower than ours. The white lines are 2 wide and the veins 1.8. The first kana of the lower word is ゑ, the same form as in 伊勢ゑび and むかひゑび on frame 43; 絵 (picture) for it is our reading. The left side is drawn and mirrored.",
   source: {
