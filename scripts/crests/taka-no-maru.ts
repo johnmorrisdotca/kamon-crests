@@ -12,10 +12,10 @@ export const takaNoMaru = defineCrest({
   families: [],
   aliases: ["たかの丸"],
   construction: {
-    en: "A hawk curls into a circle with its head at the upper middle, facing left. Small feathers cover the neck and scale-shaped ones the breast, and long feathers curve across the left wing. Feathers with pairs of white bars go all the way round the outside.",
-    ja: "体を丸めて円になった鷹です。上の中央の頭は左を向きます。首には細かい羽、胸には鱗の形の羽が重なり、左の翼には長い羽が弓なりに並びます。外側は、白い二本筋の入った羽がぐるりと囲みます。",
+    en: "A hawk curls into a circle with its head at the upper middle, facing left. Small feathers cover the neck and scale-shaped ones the breast, and long feathers curve across the left wing. Long feathers with pairs of white bars lie one after another along the outside and close the circle.",
+    ja: "体を丸めて円になった鷹です。上の中央の頭は左を向きます。首には細かい羽、胸には鱗の形の羽が重なり、左の翼には長い羽が弓なりに並びます。外側には、白い二本筋の入った長い羽が、円に沿ってぐるりと並びます。",
   },
-  measured: "Vectorised from the middle of the printed lines, 0.61 units to a pixel of the full-size scan. The smallest circle round the ink is the layout circle. The outer feathers are blotted together in the print; they are drawn as even barred feathers standing outward, with one long barred feather over the top on each side, so their number and places are ours. The neck and breast feathers are set in even rows, which take the place of the uneven printed ones. The bar pairs are 1.6 wide.",
+  measured: "Vectorised from the middle of the printed lines, 0.61 units to a pixel of the full-size scan. The outer feathers are blotted together in the print. Where they can be read, they lie along the ring and their bar pairs point outward, and they are drawn so all the way round; the number of feathers and bars and most of their places are ours. The neck and breast feathers are set in even rows in place of the uneven printed ones. The bars are 1.5 wide.",
   source: {
     ...SHINSEN_MONCHO,
     frame: 21,
