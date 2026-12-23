@@ -10,7 +10,7 @@ export const PAGES = [
   { page: "search", at: "search.html", say: "search" },
   { page: "build", at: "build/", say: "pageBuild" },
   { page: "coverage", at: "coverage/", say: "pageCoverage" },
-  { page: "docs", href: `${REPO}/tree/main/docs/guides`, say: "pageDocs", group: "resources" },
+  { page: "docs", at: "docs/", say: "pageDocs", group: "resources" },
   { page: "api", at: "api.html", say: "pageApi", group: "resources" },
   { page: "help", href: `${REPO}/blob/main/docs/guides/draw-a-crest.md`, say: "pageHelp", group: "resources" },
 ];

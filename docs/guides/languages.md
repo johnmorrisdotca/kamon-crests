@@ -1,6 +1,6 @@
 ---
 title: Languages
-section: reference
+section: how-to
 order: 13
 description: The languages of the names and words, and how to load each one.
 ---

@@ -24,10 +24,11 @@ A crest is drawn in `currentColor`. An `<img>` cannot see the page's text colour
 
 ## In an image
 
-```ts
+```ts no-run
 import { crestUrl } from "@johnmorrisdotca/kamon-crests";
 import { crestDataUri } from "@johnmorrisdotca/kamon-crests/load";
 
+const image = new Image();
 image.src = crestUrl("janome") ?? "";                                   // the file on the CDN, in black
 image.src = (await crestDataUri("janome", { color: "#8a1c1c" })) ?? ""; // painted red, as a data: URI
 ```

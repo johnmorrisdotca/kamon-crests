@@ -1,6 +1,6 @@
 ---
 title: 対応言語
-section: reference
+section: how-to
 order: 13
 description: 名前と文言の対応言語と、その読み込み方です。
 ---

@@ -1,16 +1,14 @@
 ---
 title: Complexity
-section: concept
+section: explanation
 order: 10
 description: A crest's score, its meter of 0 to 100 and its grade, and why arcs and compass widths weigh most.
 ---
-# Complexity: the score, the meter and the grade
-
 How hard a crest is to draw, as one number a page can sort by and show. It is made from the crest's counts and nothing else, so it is never typed by hand. The Japanese is in [ja/complexity.md](ja/complexity.md).
 
 ## The formula
 
-```
+```text
 score = 3 × arcs + 2 × circles + 1 × lines + 5 × (compass widths − 1)
 meter = round(25 × log10(score)), kept between 0 and 100
 grade = 1 to 5, in bands of the score: under 25, 25 to 99, 100 to 299, 300 to 999, 1000 and over

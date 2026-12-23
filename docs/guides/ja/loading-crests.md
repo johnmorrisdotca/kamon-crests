@@ -24,10 +24,11 @@ const svg = await crest("kikyo", { color: "#2b5f9e", background: "#f4efe4", titl
 
 ## 画像で使う
 
-```ts
+```ts no-run
 import { crestUrl } from "@johnmorrisdotca/kamon-crests";
 import { crestDataUri } from "@johnmorrisdotca/kamon-crests/load";
 
+const image = new Image();
 image.src = crestUrl("janome") ?? "";                                   // CDNにあるファイル。色は黒
 image.src = (await crestDataUri("janome", { color: "#8a1c1c" })) ?? ""; // 赤を塗った `data:` URI
 ```

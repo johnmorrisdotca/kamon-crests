@@ -1,6 +1,6 @@
 ---
 title: 家紋の利用について
-section: concept
+section: explanation
 order: 7
 description: 図の出どころ、ライセンス、いくつかの家紋についての二つの注意です。
 ---

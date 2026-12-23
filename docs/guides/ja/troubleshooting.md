@@ -1,6 +1,6 @@
 ---
 title: うまくいかないとき
-section: how-to
+section: troubleshooting
 order: 9
 description: 家紋が黒い、出ない、動かないときです。
 ---

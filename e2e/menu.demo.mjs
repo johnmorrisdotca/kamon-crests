@@ -35,7 +35,7 @@ for (const [path, here] of PAGES) {
     // The same links go to the same places from every page.
     const where = await links.evaluateAll((nodes) => nodes.map((node) => new URL(node.href).href));
     const origin = new URL(page.url()).origin;
-    expect(where).toEqual([`${origin}/`, `${origin}/search.html`, `${origin}/build/`, `${origin}/coverage/`, `${REPO}/tree/main/docs/guides`, `${origin}/api.html`, `${REPO}/blob/main/docs/guides/draw-a-crest.md`]);
+    expect(where).toEqual([`${origin}/`, `${origin}/search.html`, `${origin}/build/`, `${origin}/coverage/`, `${origin}/docs/`, `${origin}/api.html`, `${REPO}/blob/main/docs/guides/draw-a-crest.md`]);
   });
 }
 

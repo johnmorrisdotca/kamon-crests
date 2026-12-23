@@ -1,6 +1,6 @@
 ---
 title: Accessibility
-section: reference
+section: how-to
 order: 14
 description: What a screen reader hears, reduced motion, and the demo's controls.
 ---

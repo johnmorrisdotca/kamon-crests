@@ -1,6 +1,6 @@
 ---
 title: Used today
-section: concept
+section: explanation
 order: 6
 description: Who uses a crest today, stated as a fact with its source.
 ---

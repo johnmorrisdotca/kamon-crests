@@ -207,7 +207,7 @@ export async function exportCrestSvg(id: string, options: CrestExportOptions = {
  * import { exportCrestPng } from "@johnmorrisdotca/kamon-crests/export";
  *
  * const file = await exportCrestPng("kikyo", 512, { color: "#264568" });
- * if (file) image.src = URL.createObjectURL(file.data);
+ * if (file) new Image().src = URL.createObjectURL(file.data);
  * ```
  */
 export async function exportCrestPng(id: string, pixels: number, options: CrestExportOptions = {}): Promise<CrestExport<Blob> | null> {

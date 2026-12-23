@@ -1,6 +1,6 @@
 ---
 title: アクセシビリティ
-section: reference
+section: how-to
 order: 14
 description: 読み上げ、動きを減らす設定、デモの操作部についてです。
 ---

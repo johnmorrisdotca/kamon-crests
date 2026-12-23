@@ -1,6 +1,6 @@
 ---
 title: Architecture
-section: concept
+section: explanation
 order: 8
 description: How a crest is written, built and loaded.
 ---
