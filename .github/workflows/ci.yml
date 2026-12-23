@@ -42,7 +42,7 @@ jobs:
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
       - name: The demo site, built
         timeout-minutes: 10
-        run: pnpm site && pnpm exec kazoku-docs-site build
+        run: pnpm site && pnpm exec kazoku-docs-site build && node scripts/api-anchors.mjs
       - name: The demo in Chromium and WebKit, with screenshots and accessibility checks
         timeout-minutes: 30
         env:

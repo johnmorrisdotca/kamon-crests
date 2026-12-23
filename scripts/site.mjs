@@ -6,14 +6,13 @@ import process from "node:process";
 import { build } from "esbuild";
 
 import { WORDS } from "./demo-words.ts";
-import { API_CSS, API_WORDS, apiBody, apiPage } from "./api.mjs";
 import { bookData } from "./book-data.mjs";
 import { coverage } from "./coverage-data.mjs";
 import { contributedBy } from "./contributors.mjs";
 import { latestReleases } from "./latest-data.mjs";
 import { SAMURAI, wantedLink } from "./samurai.mjs";
 import { playerMarkup, speedMarkup } from "./player-markup.mjs";
-import { NAV_KEYS, partsScript, siteHeader } from "./site-header.mjs";
+import { partsScript, siteHeader } from "./site-header.mjs";
 import { shortlistArchive } from "./shortlist-archive.mjs";
 import { FAMILY_SCRIPT, familyFooter, familyHead, familyUnreviewed } from "@johnmorrisdotca/kazoku-ui/family-template";
 import { pageCreditsHtml, pageHeaderHtml } from "@johnmorrisdotca/kazoku-ui/page-frame";
@@ -43,15 +42,22 @@ const latestJapanese = Object.fromEntries(await Promise.all([...latestIds].map(a
 const revisionHistory = JSON.parse(readFileSync("dist/revisions.json", "utf8")).crests;
 
 const REPO = "https://github.com/johnmorrisdotca/kamon-crests";
-// The front page's line under its header and its credit line (kazoku-ui's page frame).
+// Each page's line under its header, saying what it shows, and the credit line (kazoku-ui's page frame).
+const frameTexts = (what, description, whatJa, descriptionJa) => ({ en: { name: "Kamon Crests", what, description }, ja: { name: "Kamon Crests 家紋", what: whatJa, description: descriptionJa } });
 const FRAME_TEXTS = {
-  en: { name: "Kamon Crests", what: "Japanese family crests as SVG", description: "Japanese family crests as SVG, drawn from their compass-and-ruler construction." },
-  ja: { name: "Kamon Crests 家紋", what: "日本の家紋をSVGで", description: "コンパスと定規の割付で描いた、日本の家紋のSVGです。" },
+  demo: frameTexts("The catalogue", "The catalogue of Japanese family crests, drawn from their compass-and-ruler construction.", "家紋の一覧", "コンパスと定規で作図した、日本の家紋の一覧です。"),
+  search: frameTexts("Search the crests", "Find a crest by its name, reading, parts, clan or book page.", "家紋の検索", "名前、読み、部品、家、紋帳のページから家紋を探します。"),
+  build: frameTexts("Build a crest", "Put a frame and a motif together and watch the crest draw itself.", "家紋の組み立て", "枠と図柄を組み合わせて、家紋が描かれていく様子を見られます。"),
+  coverage: frameTexts("Drawn and still to draw", "The crests the crest books list, with the ones drawn and the ones still to draw.", "収録状況", "紋帳に載る家紋のうち、描いたものとこれから描くものを示します。"),
 };
 const FRAME_CREDITS = {
   en: "Crest drawings made for this package (MIT), from the 1892 crest book.",
   ja: "家紋の図は、1892年の紋帳をもとに、このパッケージのために描いたものです（MIT）。",
 };
+
+// The line is the header's last row, so it comes before the header closes.
+const framedHeader = (page, base) => `${siteHeader({ id, page, base }).replace(/\s*<\/header>\s*$/, "")}\n      ${pageHeaderHtml(FRAME_TEXTS[page], { home: `${base}index.html` })}\n      </header>`;
+const frameCredits = () => pageCreditsHtml(FRAME_CREDITS, { href: `${REPO}/blob/main/NOTICE.md` });
 
 // A hollyhock-like trefoil of rings in the family's green.
 const ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%232f5d4a'/%3E%3Ccircle cx='50' cy='50' r='34' fill='none' stroke='%23f3efe4' stroke-width='6'/%3E%3Cg fill='%23f3efe4'%3E%3Ccircle cx='50' cy='34' r='9'/%3E%3Ccircle cx='36' cy='58' r='9'/%3E%3Ccircle cx='64' cy='58' r='9'/%3E%3C/g%3E%3C/svg%3E";
@@ -229,11 +235,11 @@ const page = (archived) => {
       ogTitle: "Kamon Crests 家紋 — Japanese family crests as SVG",
       ogDescription: `${MANIFEST.length} crests drawn from their construction, searchable by their parts, each able to draw itself step by step, in English and Japanese.`,
     }),
-    "frame:credits": pageCreditsHtml(FRAME_CREDITS, { href: `${REPO}/blob/main/NOTICE.md` }),
+    "frame:credits": frameCredits(),
     "site:icon": ICON,
     // The page's own line is the header's last row, so it comes before the header closes.
     "site:header": siteHeader({ id, page: "demo", base: "" }).replace(/\s*<\/header>\s*$/, ""),
-    "frame:header": `${pageHeaderHtml(FRAME_TEXTS)}\n      </header>`,
+    "frame:header": `${pageHeaderHtml(FRAME_TEXTS.demo)}\n      </header>`,
     "site:panels": [catalogue, samuraiPanel, latestPanel, bookPanel, parts, shortlistPanel].join("\n      "),
     "site:unreviewed": familyUnreviewed({ id }),
     "site:uses": uses.map((line) => `<li><code>${escapeHtml(line)}</code></li>`).join("\n          "),
@@ -285,7 +291,7 @@ const coveragePage = (list) => {
   </head>
   <body>
     <main>
-      ${siteHeader({ id, page: "coverage", base: "../" })}
+      ${framedHeader("coverage", "../")}
       <section class="fam-panels" aria-labelledby="cov-title">
         <div class="fam-panel">
           <h2 id="cov-title" data-say="cov_title"></h2>
@@ -310,6 +316,7 @@ const coveragePage = (list) => {
         </div>
       </section>
       ${familyUnreviewed({ id })}
+      ${frameCredits()}
       ${familyFooter({ id })}
     </main>
     <script type="application/json" id="coverage-data">${data}</script>
@@ -350,7 +357,7 @@ const searchPage = `<!doctype html>
   </head>
   <body>
     <main>
-      ${siteHeader({ id, page: "search", base: "" })}
+      ${framedHeader("search", "")}
       <section class="fam-panel search-page" aria-labelledby="search-title">
         <h2 id="search-title" data-say="search"></h2>
         <p class="search-intro" data-say="search_intro"></p>
@@ -366,6 +373,7 @@ const searchPage = `<!doctype html>
         <div id="search-results" data-testid="search-results"></div>
       </section>
       ${familyUnreviewed({ id })}
+      ${frameCredits()}
       ${familyFooter({ id })}
     </main>
     <script>${FAMILY_SCRIPT}</script>
@@ -400,7 +408,7 @@ const buildPage = () => {
   </head>
   <body>
     <main>
-      ${siteHeader({ id, page: "build", base: "../" })}
+      ${framedHeader("build", "../")}
       <section class="fam-panels" aria-labelledby="bld-title">
         <div class="fam-panel">
           <h2 id="bld-title" data-say="bld_title"></h2>
@@ -440,6 +448,7 @@ const buildPage = () => {
         </div>
       </section>
       ${familyUnreviewed({ id })}
+      ${frameCredits()}
       ${familyFooter({ id })}
     </main>
     <script>${FAMILY_SCRIPT}</script>
@@ -502,17 +511,6 @@ mkdirSync("site/build", { recursive: true });
 writeFileSync("site/build/index.html", buildPage());
 mkdirSync("site/samurai", { recursive: true });
 writeFileSync("site/samurai/index.html", redirectTab("samurai", `${WORDS.en.pageSamurai} · ${WORDS.ja.pageSamurai}`));
-// The API reference, made from the source: every export of every entry point, and a word on the crests' own entries.
-const api = apiBody();
-api.html = `<section class="api-entry" id="crests-"><h2><code>@johnmorrisdotca/kamon-crests/crests/&lt;id&gt;</code></h2>
-        <p>One module for each of the ${MANIFEST.length} crests, named by its id: <code>/crests/mitsuba-aoi</code>, <code>/crests/janome</code>. Each exports the crest's SVG string as its default export and as <code>svg</code>. The same SVG is a file at <code>@johnmorrisdotca/kamon-crests/svg/&lt;id&gt;.svg</code>, every crest's record is in <code>@johnmorrisdotca/kamon-crests/manifest.json</code>, and each crest's revisions are in <code>@johnmorrisdotca/kamon-crests/revisions.json</code>. <code>/steps/&lt;id&gt;</code> is the crest's construction, loaded only when it is drawn step by step.</p>
-        <pre>import aoi from "@johnmorrisdotca/kamon-crests/crests/mitsuba-aoi";
-import construction from "@johnmorrisdotca/kamon-crests/steps/mitsuba-aoi";</pre>
-      </section>\n${api.html}`;
-writeFileSync("site/api.css", API_CSS);
-// The reference page says the pages' names and the Menu's words as the demo does.
-const apiWords = Object.fromEntries(["en", "ja"].map((lang) => [lang, { ...API_WORDS[lang], ...Object.fromEntries(NAV_KEYS.map((key) => [key, WORDS[lang][key]])) }]));
-writeFileSync("site/api.html", apiPage({ id, name: "Kamon Crests", icon: ICON, api, header: siteHeader({ id, page: "api", base: "" }), head: '<link rel="stylesheet" href="accessibility.css" />', words: apiWords }));
 // GitHub Pages lets a browser keep a file for ten minutes, so the page of a new build could run the script of the last one. Every
 // local script and stylesheet address says which build it is from, in the pages and in each module's own imports (every import
 // of a module the same, or it would be loaded twice): the commit on Pages, the version in a build made by hand.
