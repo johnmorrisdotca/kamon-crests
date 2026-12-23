@@ -1725,3 +1725,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 銀杏崩し祇園守 (`icho-kuzushi-gion-mamori`) was vectorised from [frame 31 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/31) (left page, fourth row, fourth column from the right, いてうくづしぎおん守), read on 2026-12-23. 1892年の紋帳31コマ（左頁、四段目、右から四列目「いてうくづしぎおん守」）を2026年12月23日に読み、図の線を描き起こしました。
 
 神宝笠 (`shinpo-gasa`) was vectorised from [frame 16 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/16) (right page, fourth row, fourth column from the right, 神宝かさ), read on 2026-12-23. 1892年の紋帳16コマ（右頁、四段目、右から四列目「神宝かさ」）を2026年12月23日に読み、図の線を描き起こしました。
+
+折り熨斗蝶 (`ori-noshi-cho`) was vectorised from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (left page, fourth row, first column from the right, おりのし蝶), read on 2026-12-23. 1892年の紋帳26コマ（左頁、四段目、右から一列目「おりのし蝶」）を2026年12月23日に読み、図の線を描き起こしました。

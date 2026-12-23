@@ -23,6 +23,7 @@ All notable changes to this project are written here. The format follows
 - **虫喰い三本矢 (`mushikui-sanbon-ya`).** One upright and two slanting arrows, their feathers pierced with small holes as if worm-eaten. Vectorised from frame 29 of the 1892 crest book. まっすぐな矢一本と斜めの矢二本の羽根に、虫が喰ったような小さな穴を並べます。1892年の紋帳の29コマから描き起こしました。
 - **銀杏崩し祇園守 (`icho-kuzushi-gion-mamori`).** Crossed scrolls on a ring, with ginkgo leaves in place of the ribbons. Vectorised from frame 31 of the 1892 crest book. 輪の上で巻物が交わり、まわりの飾りを銀杏の葉に替えた祇園守です。1892年の紋帳の31コマから描き起こしました。
 - **神宝笠 (`shinpo-gasa`).** A wide hat with a cloth patterned with vines, loops of cord and two tassels. Vectorised from frame 16 of the 1892 crest book. 蔓模様の布を下げ、紐の輪と二つの房を付けた笠です。1892年の紋帳の16コマから描き起こしました。
+- **折り熨斗蝶 (`ori-noshi-cho`).** Three folded paper packets tied with cord in the shape of a butterfly. Vectorised from frame 26 of the 1892 crest book. 折った紙の包み三つを紐で結び、蝶の形にした熨斗です。1892年の紋帳の26コマから描き起こしました。
 
 ### Fixed
 

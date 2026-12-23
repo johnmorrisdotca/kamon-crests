@@ -728,4 +728,7 @@ modules.push(ichoKuzushiGionMamori);
 import * as shinpoGasa from "./shinpo-gasa.ts";
 modules.push(shinpoGasa);
 
+import * as oriNoshiCho from "./ori-noshi-cho.ts";
+modules.push(oriNoshiCho);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
