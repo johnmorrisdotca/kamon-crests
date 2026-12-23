@@ -18,7 +18,7 @@ export const irekoKanIzutsu = defineCrest({
     read: "2026-12-23",
     vectorised: true,
   },
-  measured: "The ring is about 307 pixels across in the cell. Its five joints sit at uneven steps in the print and are made equal fifths. The five inner bands are one shape, set as deep as the upper pair; the lower three reach about 9 units nearer the middle in the print. Each end of an inner band stops one white line short of the ring, where the print runs the ring's line across it. The well curb is made exactly square with even bars. The small dot at its centre is left out.",
+  measured: "The ring is about 307 pixels across in the cell. Its five joints sit at uneven steps in the print and are made equal fifths. The five inner bands are one shape, set as deep as the corners of the well curb allow; in the print they reach about 5 units nearer the middle on average, and 9 at most. Their ends are made true round heads that rest on the ring's white line. The well curb is made exactly square with even bars. The small dot at its centre is left out.",
   construction: {
     en: "Five thin bands with curled ends make a ring. Five more bands arch inward from it, each over one of the bands, and a well curb stands in the middle.",
     ja: "先を巻いた細い帯五本で環を作ります。その内側に、弓なりの帯を五本、環の帯ごとに一本ずつ重ね、中央に井筒を置きます。",
