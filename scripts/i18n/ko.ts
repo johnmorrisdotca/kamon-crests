@@ -1,6 +1,19 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "ha-botan": "둥글게 놓은 모란 잎",
+    "eda-botan": "모란 가지",
+    "botan-eda-maru": "모란 가지의 원형",
+    "sendai-botan": "센다이 모란",
+    "konoe-botan": "고노에 모란",
+    "rikyu-botan": "리큐 모란",
+    "mitsu-ran": "난초 셋",
+    "mamuki-ran": "정면에서 본 난초",
+    "mukai-botan": "마주 보는 모란",
+    "daki-kiku-no-ha": "감싸 안은 국화 잎",
+    "eda-ichiyo-botan": "한 잎 모란 가지",
+    "itowa-ni-e-botan": "실 고리 안의 그림 모란",
+    "hatsuki-kyo-giku": "잎 달린 교토 국화",
     "mitsuba-aoi": "세 잎 접시꽃",
     "mitsu-tsuru-aoi": "덩굴 접시꽃 셋",
     "mitsu-tsuru-aoi-maru": "덩굴 접시꽃 셋의 원형",

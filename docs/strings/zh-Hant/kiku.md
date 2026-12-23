@@ -23,6 +23,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kage-mitsu-wari-giku` name | 陰線三等分的菊花 | 陰三つ割り菊 (かげみつわりぎく) | Three split chrysanthemums in outline |
 | `kage-kiku-bishi` name | 陰線菊花菱形 | 陰菊菱 (かげきくびし) | Chrysanthemum lozenge in outline |
 | `hatsuki-kiku-bishi` name | 帶葉的菊花菱形 | 葉付き菊菱 (はつききくびし) | Chrysanthemum lozenge with leaves |
+| `hatsuki-kyo-giku` name | 帶葉的京菊 | 葉付き京菊 (はつききょうぎく) | Kyoto chrysanthemum with leaves |
 | `kaburo-yae-giku` name | 花瓣下垂的重瓣菊花 | 禿八重菊 (かぶろやえぎく) | Layered chrysanthemum with drooping petals |
 | `kiku-no-eda` name | 菊枝 | 菊の枝 (きくのえだ) | Chrysanthemum branch |
 | `kyo-giku` name | 京菊 | 京菊 (きょうぎく) | Kyoto chrysanthemum |
@@ -37,6 +38,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-juroku-yae-giku` name | 圓框內的十六瓣重瓣菊花 | 丸に十六八重表菊 (まるにじゅうろくやえおもてぎく) | Sixteen-petal chrysanthemum in a circle |
 | `itowa-ni-kiku-bishi` name | 極細圈內的菊花菱形 | 糸輪に菊菱 (いとわにきくびし) | Chrysanthemum lozenge in a thread ring |
 | `maru-ni-kiku-bishi` name | 圓框內的菊花菱形 | 丸に菊菱 (まるにきくびし) | Chrysanthemum lozenge in a circle |
+| `daki-kiku-no-ha` name | 相抱的菊葉 | 抱き菊の葉 (だききくのは) | Embracing chrysanthemum leaves |
 | `maru-ni-futatsu-wari-kiku` name | 圓框內的兩個半朵菊花 | 丸に二つ割り菊 (まるにふたつわりぎく) | Two half chrysanthemums in a circle |
 | `kiku-zuru` name | 菊花與鶴 | 菊鶴 (きくづる) | Chrysanthemum crane |
 | `kiku-ichi` name | 菊花與一字橫線 | 菊一 (きくいち) | Chrysanthemum and bar |

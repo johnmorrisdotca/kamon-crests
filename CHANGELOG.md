@@ -6,6 +6,25 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.24.0] - 2026-12-23
+
+### Added
+
+- **13 new crests from the 1892 crest book,** listed below. 1892年の紋帳から描いた新しい紋13個を、下に並べました。
+- **葉牡丹 (`ha-botan`).** Three cut stems with curling arms and six leaves make a ring round an open middle. Vectorised from frame 9 of the 1892 crest book. 巻いた枝と六枚の葉を持つ三つの茎が、開いた中心を囲む紋です。1892年の紋帳の9コマから描き起こしました。
+- **枝牡丹 (`eda-botan`).** A peony in full flower with four leaves and a bud on one branch. Vectorised from frame 9 of the 1892 crest book. 一本の枝に、開いた牡丹の花と四枚の葉とつぼみが付いた紋です。1892年の紋帳の9コマから描き起こしました。
+- **牡丹枝丸 (`botan-eda-maru`).** A peony branch bends into its own ring round a flower, its leaves and a bud. Vectorised from frame 9 of the 1892 crest book. 牡丹の枝が輪になり、花と葉とつぼみを囲む紋です。1892年の紋帳の9コマから描き起こしました。
+- **仙台牡丹 (`sendai-botan`).** Two lobed leaves rise round a wide flower and meet at two small buds. Vectorised from frame 9 of the 1892 crest book. 切れ込みの深い二枚の葉が広い花を囲み、上で小さなつぼみが向かい合う紋です。1892年の紋帳の9コマから描き起こしました。
+- **近衛牡丹 (`konoe-botan`).** A peony on a cut stem between two leafy boughs, each ending in a small flower. Vectorised from frame 9 of the 1892 crest book. 切った茎に立つ牡丹を、葉の茂る二本の枝が囲む紋です。枝の先には小さな花が付きます。1892年の紋帳の9コマから描き起こしました。
+- **利休牡丹 (`rikyu-botan`).** A five-petalled peony with six leaves, a bud on a stem and two crossed stalks. Vectorised from frame 9 of the 1892 crest book. 五枚の花びらの牡丹に、六枚の葉と、茎の先のつぼみと、交わる二本の茎を付けた紋です。1892年の紋帳の9コマから描き起こしました。
+- **三つ蘭 (`mitsu-ran`).** Three orchid flowers and three long leaves stand round a disc. Vectorised from frame 24 of the 1892 crest book. 三つの蘭の花と三枚の長い葉を、円のまわりに並べた紋です。1892年の紋帳の24コマから描き起こしました。
+- **真向き蘭 (`mamuki-ran`).** An orchid seen from the front, with seven petals and three curling tendrils round a round heart. Vectorised from frame 24 of the 1892 crest book. 正面から見た蘭で、丸い花芯のまわりに七枚の花びらと三本の巻いたひげが出る紋です。1892年の紋帳の24コマから描き起こしました。
+- **向かい牡丹 (`mukai-botan`).** Two peonies with their leaves face each other inside a thin ring. Vectorised from frame 9 of the 1892 crest book. 細い輪の中で、葉の付いた二つの牡丹が向かい合う紋です。1892年の紋帳の9コマから描き起こしました。
+- **抱き菊の葉 (`daki-kiku-no-ha`).** Two lobed chrysanthemum leaves rise from crossed stalks and meet at the top. Vectorised from frame 40 of the 1892 crest book. 切れ込みのある二枚の菊の葉が、交わる茎から立ち上がって上で向かい合う紋です。1892年の紋帳の40コマから描き起こしました。
+- **枝一葉牡丹 (`eda-ichiyo-botan`).** A peony on a cut branch, with one open flower and one half-open bud. Vectorised from frame 9 of the 1892 crest book. 切った枝に、開いた牡丹の花と開きかけの花が一つずつ付いた紋です。1892年の紋帳の9コマから描き起こしました。
+- **糸輪に絵牡丹 (`itowa-ni-e-botan`).** A peony with two leaves stands on a straight stalk inside a thin ring. Vectorised from frame 9 of the 1892 crest book. 細い輪の中に、二枚の葉を付けた牡丹がまっすぐな茎で立つ紋です。1892年の紋帳の9コマから描き起こしました。
+- **葉付き京菊 (`hatsuki-kyo-giku`).** A slanted chrysanthemum of fourteen petals lies before two tall lobed leaves. Vectorised from frame 39 of the 1892 crest book. 切れ込みのある高い二枚の葉の前に、斜めに見た十四枚の花びらの菊を置いた紋です。1892年の紋帳の39コマから描き起こしました。
+
 ## [1.23.0] - 2026-12-23
 
 ### Added

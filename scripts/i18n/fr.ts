@@ -1,6 +1,19 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "ha-botan": "Feuilles de pivoine en rond",
+    "eda-botan": "Rameau de pivoine",
+    "botan-eda-maru": "Rameau de pivoine en rond",
+    "sendai-botan": "Pivoine de Sendai",
+    "konoe-botan": "Pivoine des Konoe",
+    "rikyu-botan": "Pivoine de Rikyū",
+    "mitsu-ran": "Trois orchidées",
+    "mamuki-ran": "Orchidée vue de face",
+    "mukai-botan": "Pivoines face à face",
+    "daki-kiku-no-ha": "Feuilles de chrysanthème enlacées",
+    "eda-ichiyo-botan": "Rameau de pivoine à une feuille",
+    "itowa-ni-e-botan": "Pivoine peinte dans un anneau filiforme",
+    "hatsuki-kyo-giku": "Chrysanthème de Kyoto avec feuilles",
     "mitsuba-aoi": "Trois feuilles de rose trémière",
     "mitsu-tsuru-aoi": "Trois roses trémières à vrilles",
     "mitsu-tsuru-aoi-maru": "Trois roses trémières à vrilles en rond",

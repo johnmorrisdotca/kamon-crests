@@ -23,6 +23,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kage-mitsu-wari-giku` name | Tres crisantemos divididos, en contorno | 陰三つ割り菊 (かげみつわりぎく) | Three split chrysanthemums in outline |
 | `kage-kiku-bishi` name | Rombo de crisantemo en contorno | 陰菊菱 (かげきくびし) | Chrysanthemum lozenge in outline |
 | `hatsuki-kiku-bishi` name | Rombo de crisantemo con hojas | 葉付き菊菱 (はつききくびし) | Chrysanthemum lozenge with leaves |
+| `hatsuki-kyo-giku` name | Crisantemo de Kioto con hojas | 葉付き京菊 (はつききょうぎく) | Kyoto chrysanthemum with leaves |
 | `kaburo-yae-giku` name | Crisantemo en capas con pétalos caídos | 禿八重菊 (かぶろやえぎく) | Layered chrysanthemum with drooping petals |
 | `kiku-no-eda` name | Rama de crisantemo | 菊の枝 (きくのえだ) | Chrysanthemum branch |
 | `kyo-giku` name | Crisantemo de Kioto | 京菊 (きょうぎく) | Kyoto chrysanthemum |
@@ -37,6 +38,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-juroku-yae-giku` name | Crisantemo doble de dieciséis pétalos en un círculo | 丸に十六八重表菊 (まるにじゅうろくやえおもてぎく) | Sixteen-petal chrysanthemum in a circle |
 | `itowa-ni-kiku-bishi` name | Rombo de crisantemo en un aro de hilo | 糸輪に菊菱 (いとわにきくびし) | Chrysanthemum lozenge in a thread ring |
 | `maru-ni-kiku-bishi` name | Rombo de crisantemo en un círculo | 丸に菊菱 (まるにきくびし) | Chrysanthemum lozenge in a circle |
+| `daki-kiku-no-ha` name | Hojas de crisantemo abrazadas | 抱き菊の葉 (だききくのは) | Embracing chrysanthemum leaves |
 | `maru-ni-futatsu-wari-kiku` name | Dos medios crisantemos en un círculo | 丸に二つ割り菊 (まるにふたつわりぎく) | Two half chrysanthemums in a circle |
 | `kiku-zuru` name | Grulla de crisantemo | 菊鶴 (きくづる) | Chrysanthemum crane |
 | `kiku-ichi` name | Crisantemo y barra | 菊一 (きくいち) | Chrysanthemum and bar |

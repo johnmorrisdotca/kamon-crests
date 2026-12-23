@@ -1,20 +1,20 @@
 # String changes (es)
 
-New and changed rows since `v1.22.0`.
+New and changed rows since `v1.23.0`.
 [Review index](README.md).
 
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
-| `mitsu-omodaka-no-maru` name | Tres sagitarias en círculo | 三つ沢瀉の丸 (みつおもだかのまる) | Three water plantains in a round |
-| `mitsumori-omodaka` name | Tres sagitarias agrupadas | 三つ盛り沢瀉 (みつもりおもだか) | Three clustered water plantains |
-| `mitsuwari-omodaka` name | Tres sagitarias divididas | 三つ割り沢瀉 (みつわりおもだか) | Three split arrowheads |
-| `mizu-omodaka` name | Sagitaria en agua corriente | 水沢瀉 (みずおもだか) | Water plantain in a stream |
-| `genji-cho` name | Mariposa Genji | 源氏蝶 (げんじちょう) | Genji butterfly |
-| `kawari-genji-cho` name | Mariposa Genji, variante | 変わり源氏蝶 (かわりげんじちょう) | Variant Genji butterfly |
-| `korin-cho` name | Mariposa de Kōrin | 光琳蝶 (こうりんちょう) | Kōrin butterfly |
-| `yoroi-cho-bishi` name | Rombo de mariposa con armadura | 鎧蝶菱 (よろいちょうびし) | Armour butterfly diamond |
-| `ikeda-cho` name | Mariposas de los Ikeda | 池田蝶 (いけだちょう) | Ikeda butterflies |
-| `mitsu-kocho` name | Tres mariposas pequeñas | 三つ小蝶 (みつこちょう) | Three small butterflies |
-| `mitsu-yose-cho` name | Tres mariposas reunidas | 三つ寄せ蝶 (みつよせちょう) | Three gathered butterflies |
-| `mukai-cho` name | Mariposas enfrentadas | 対い蝶 (むかいちょう) | Facing butterflies |
-| `sayu-no-mukai-cho` name | Mariposas enfrentadas a izquierda y derecha | 左右の対い蝶 (さゆうのむかいちょう) | Left and right facing butterflies |
+| `hatsuki-kyo-giku` name | Crisantemo de Kioto con hojas | 葉付き京菊 (はつききょうぎく) | Kyoto chrysanthemum with leaves |
+| `daki-kiku-no-ha` name | Hojas de crisantemo abrazadas | 抱き菊の葉 (だききくのは) | Embracing chrysanthemum leaves |
+| `botan-eda-maru` name | Rama de peonía en círculo | 牡丹枝丸 (ぼたんえだまる) | Peony branch round |
+| `eda-botan` name | Rama de peonía | 枝牡丹 (えだぼたん) | Peony branch |
+| `eda-ichiyo-botan` name | Rama de peonía de una hoja | 枝一葉牡丹 (えだいちようぼたん) | One-leaf peony branch |
+| `itowa-ni-e-botan` name | Peonía dibujada en un aro de hilo | 糸輪に絵牡丹 (いとわにえぼたん) | Picture peony in a thin ring |
+| `konoe-botan` name | Peonía Konoe | 近衛牡丹 (このえぼたん) | Konoe peony |
+| `rikyu-botan` name | Peonía de Rikyū | 利休牡丹 (りきゅうぼたん) | Rikyū peony |
+| `sendai-botan` name | Peonía de Sendai | 仙台牡丹 (せんだいぼたん) | Sendai peony |
+| `ha-botan` name | Hojas de peonía en círculo | 葉牡丹 (はぼたん) | Peony leaves in a round |
+| `mukai-botan` name | Peonías enfrentadas | 向かい牡丹 (むかいぼたん) | Facing peonies |
+| `mamuki-ran` name | Orquídea de frente | 真向き蘭 (まむきらん) | Front-facing orchid |
+| `mitsu-ran` name | Tres orquídeas | 三つ蘭 (みつらん) | Three orchids |

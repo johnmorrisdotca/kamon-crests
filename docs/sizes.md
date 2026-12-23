@@ -70,6 +70,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `kiku-eda-maru` | 7678 | many fine details |
 | `kiku-no-maru` | 7699 | many fine details |
 | `kokonoe-giku` | 6874 | many fine details |
+| `hatsuki-kyo-giku` | 14708 | many fine details |
 | `kiku-no-eda` | 10078 | many fine details |
 | `kyo-giku` | 10297 | many fine details |
 | `mitsuba-ura-hon-giku` | 11281 | many fine details |
@@ -79,6 +80,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `mitsuba-giku` | 17424 | many fine details |
 | `ouchi-kiku-guruma` | 7411 | many fine details |
 | `fusen-ryo-giku` | 10684 | many fine details |
+| `daki-kiku-no-ha` | 15530 | many fine details |
 | `goshichi-no-kiri` | 7180 | scalloped leaves with fine veins cut out: many curves |
 | `kage-gosan-no-kiri` | 9300 | scalloped leaves with fine veins cut out: many curves |
 | `kage-goshichi-no-kiri` | 12802 | scalloped leaves with fine veins cut out: many curves |
@@ -162,9 +164,17 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `yatsu-fuji` | 18208 | many fine details |
 | `naito-fuji` | 7839 | many fine details |
 | `okubo-fuji` | 8000 | many fine details |
+| `botan-eda-maru` | 9672 | many fine details |
+| `eda-botan` | 8550 | many fine details |
+| `itowa-ni-e-botan` | 8332 | many fine details |
+| `konoe-botan` | 16591 | many fine details |
 | `muko-botan` | 8037 | many fine details |
+| `rikyu-botan` | 8441 | many fine details |
+| `sendai-botan` | 12782 | many fine details |
 | `ura-botan` | 7487 | many fine details |
 | `ura-kara-botan-bishi` | 11787 | many fine details |
+| `ha-botan` | 6786 | many fine details |
+| `mukai-botan` | 11643 | many fine details |
 | `hoya` | 7747 | many fine details |
 | `maru-ni-sangai-matsu` | 12210 | many fine details |
 | `mitsu-kuromatsu` | 10098 | many fine details |
@@ -184,6 +194,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `yamabuki-no-maru` | 8329 | many fine details |
 | `ran-no-eda` | 8033 | many fine details |
 | `ran-no-maru` | 10203 | many fine details |
+| `mitsu-ran` | 9942 | many fine details |
 | `mitsu-rindo` | 6965 | many fine details |
 | `mitsu-sasa-rindo` | 9047 | many fine details |
 | `ise-ebi` | 19405 | many fine details |

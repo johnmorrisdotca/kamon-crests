@@ -18,7 +18,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Wood sorrel](katabami.md) | 片喰 | 11 |
 | [Karahana (arabesque flower)](karahana.md) | 唐花 | 13 |
 | [Balloon flower](kikyo.md) | 桔梗 | 30 |
-| [Chrysanthemum](kiku.md) | 菊 | 37 |
+| [Chrysanthemum](kiku.md) | 菊 | 39 |
 | [Paulownia](kiri.md) | 桐 | 33 |
 | [Gardenia](kuchinashi.md) | 梔子 | 3 |
 | [Walnut](kurumi.md) | 胡桃 | 1 |
@@ -46,14 +46,14 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Holly osmanthus](hiiragi.md) | 柊 | 7 |
 | [Gourd](hyotan.md) | 瓢箪 | 8 |
 | [Wisteria](fuji.md) | 藤 | 18 |
-| [Peony](botan.md) | 牡丹 | 6 |
+| [Peony](botan.md) | 牡丹 | 15 |
 | [Mistletoe](hoya.md) | 寄生木 | 1 |
 | [Makuwa melon](makuwa.md) | 真桑 | 1 |
 | [Pine](matsu.md) | 松 | 22 |
 | [Myoga ginger](myoga.md) | 茗荷 | 12 |
 | [Quince blossom (mokko)](mokko.md) | 木瓜 | 24 |
 | [Kerria](yamabuki.md) | 山吹 | 4 |
-| [Orchid](ran.md) | 蘭 | 2 |
+| [Orchid](ran.md) | 蘭 | 4 |
 | [Gentian](rindo.md) | 竜胆 | 13 |
 | [Bracken](warabi.md) | 蕨 | 5 |
 | [Rabbit](usagi.md) | 兎 | 2 |

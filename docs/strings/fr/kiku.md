@@ -23,6 +23,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kage-mitsu-wari-giku` name | Trois chrysanthèmes divisés en contour | 陰三つ割り菊 (かげみつわりぎく) | Three split chrysanthemums in outline |
 | `kage-kiku-bishi` name | Losange de chrysanthème en contour | 陰菊菱 (かげきくびし) | Chrysanthemum lozenge in outline |
 | `hatsuki-kiku-bishi` name | Losange de chrysanthème avec feuilles | 葉付き菊菱 (はつききくびし) | Chrysanthemum lozenge with leaves |
+| `hatsuki-kyo-giku` name | Chrysanthème de Kyoto avec feuilles | 葉付き京菊 (はつききょうぎく) | Kyoto chrysanthemum with leaves |
 | `kaburo-yae-giku` name | Chrysanthème à pétales superposés et retombants | 禿八重菊 (かぶろやえぎく) | Layered chrysanthemum with drooping petals |
 | `kiku-no-eda` name | Rameau de chrysanthème | 菊の枝 (きくのえだ) | Chrysanthemum branch |
 | `kyo-giku` name | Chrysanthème de Kyoto | 京菊 (きょうぎく) | Kyoto chrysanthemum |
@@ -37,6 +38,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-juroku-yae-giku` name | Chrysanthème à seize pétales dans un cercle | 丸に十六八重表菊 (まるにじゅうろくやえおもてぎく) | Sixteen-petal chrysanthemum in a circle |
 | `itowa-ni-kiku-bishi` name | Losange de chrysanthème dans un anneau filiforme | 糸輪に菊菱 (いとわにきくびし) | Chrysanthemum lozenge in a thread ring |
 | `maru-ni-kiku-bishi` name | Losange de chrysanthème dans un cercle | 丸に菊菱 (まるにきくびし) | Chrysanthemum lozenge in a circle |
+| `daki-kiku-no-ha` name | Feuilles de chrysanthème enlacées | 抱き菊の葉 (だききくのは) | Embracing chrysanthemum leaves |
 | `maru-ni-futatsu-wari-kiku` name | Deux demi-chrysanthèmes dans un cercle | 丸に二つ割り菊 (まるにふたつわりぎく) | Two half chrysanthemums in a circle |
 | `kiku-zuru` name | Grue de chrysanthème | 菊鶴 (きくづる) | Chrysanthemum crane |
 | `kiku-ichi` name | Chrysanthème et barre | 菊一 (きくいち) | Chrysanthemum and bar |

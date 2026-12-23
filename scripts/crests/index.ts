@@ -471,4 +471,43 @@ modules.push(mitsuOmodakaNoMaru);
 import * as mitsuwariOmodaka from "./mitsuwari-omodaka.ts";
 modules.push(mitsuwariOmodaka);
 
+import * as haBotan from "./ha-botan.ts";
+modules.push(haBotan);
+
+import * as edaBotan from "./eda-botan.ts";
+modules.push(edaBotan);
+
+import * as botanEdaMaru from "./botan-eda-maru.ts";
+modules.push(botanEdaMaru);
+
+import * as sendaiBotan from "./sendai-botan.ts";
+modules.push(sendaiBotan);
+
+import * as konoeBotan from "./konoe-botan.ts";
+modules.push(konoeBotan);
+
+import * as rikyuBotan from "./rikyu-botan.ts";
+modules.push(rikyuBotan);
+
+import * as mitsuRan from "./mitsu-ran.ts";
+modules.push(mitsuRan);
+
+import * as mamukiRan from "./mamuki-ran.ts";
+modules.push(mamukiRan);
+
+import * as mukaiBotan from "./mukai-botan.ts";
+modules.push(mukaiBotan);
+
+import * as dakiKikuNoHa from "./daki-kiku-no-ha.ts";
+modules.push(dakiKikuNoHa);
+
+import * as edaIchiyoBotan from "./eda-ichiyo-botan.ts";
+modules.push(edaIchiyoBotan);
+
+import * as itowaNiEBotan from "./itowa-ni-e-botan.ts";
+modules.push(itowaNiEBotan);
+
+import * as hatsukiKyoGiku from "./hatsuki-kyo-giku.ts";
+modules.push(hatsukiKyoGiku);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

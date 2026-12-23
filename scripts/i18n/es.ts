@@ -1,6 +1,19 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "ha-botan": "Hojas de peonía en círculo",
+    "eda-botan": "Rama de peonía",
+    "botan-eda-maru": "Rama de peonía en círculo",
+    "sendai-botan": "Peonía de Sendai",
+    "konoe-botan": "Peonía Konoe",
+    "rikyu-botan": "Peonía de Rikyū",
+    "mitsu-ran": "Tres orquídeas",
+    "mamuki-ran": "Orquídea de frente",
+    "mukai-botan": "Peonías enfrentadas",
+    "daki-kiku-no-ha": "Hojas de crisantemo abrazadas",
+    "eda-ichiyo-botan": "Rama de peonía de una hoja",
+    "itowa-ni-e-botan": "Peonía dibujada en un aro de hilo",
+    "hatsuki-kyo-giku": "Crisantemo de Kioto con hojas",
     "mitsuba-aoi": "Tres hojas de malvarrosa",
     "mitsu-tsuru-aoi": "Tres malvarrosas con tallo",
     "mitsu-tsuru-aoi-maru": "Círculo de tres malvarrosas con tallo",
