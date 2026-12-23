@@ -1,6 +1,15 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "tachi-nami-ni-usagi": "Lièvre dans les vagues dressées",
+    "ebi-no-maru": "Langouste en rond",
+    "nami-ni-usagi": "Lièvre dans les vagues",
+    "musubi-mitsu-karigane": "Trois oies sauvages nouées",
+    "mukai-karigane": "Oies sauvages face à face",
+    "suzume-bishi": "Losange de moineau",
+    "mitsu-fukura-suzume": "Trois moineaux en boule",
+    "komochi-sanwa-bato": "Trois colombes, parent et petits",
+    "hato-no-maru": "Colombe en rond",
     "ha-botan": "Feuilles de pivoine en rond",
     "eda-botan": "Rameau de pivoine",
     "botan-eda-maru": "Rameau de pivoine en rond",

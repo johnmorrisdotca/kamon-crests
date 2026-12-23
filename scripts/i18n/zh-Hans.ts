@@ -1,6 +1,15 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "tachi-nami-ni-usagi": "直立波浪间的兔",
+    "ebi-no-maru": "圆形的龙虾",
+    "nami-ni-usagi": "浪间兔",
+    "musubi-mitsu-karigane": "三只打结的雁",
+    "mukai-karigane": "相对的双雁",
+    "suzume-bishi": "麻雀菱形",
+    "mitsu-fukura-suzume": "三只圆鼓鼓的麻雀",
+    "komochi-sanwa-bato": "子母三鸽",
+    "hato-no-maru": "圆形的鸽子",
     "ha-botan": "牡丹叶围成的圆",
     "eda-botan": "牡丹枝",
     "botan-eda-maru": "牡丹枝围成的圆",

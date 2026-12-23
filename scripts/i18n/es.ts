@@ -1,6 +1,15 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "tachi-nami-ni-usagi": "Conejo entre olas erguidas",
+    "ebi-no-maru": "Langosta en un círculo",
+    "nami-ni-usagi": "Conejo entre olas",
+    "musubi-mitsu-karigane": "Tres gansos salvajes anudados",
+    "mukai-karigane": "Gansos salvajes enfrentados",
+    "suzume-bishi": "Rombo de gorrión",
+    "mitsu-fukura-suzume": "Tres gorriones esponjados",
+    "komochi-sanwa-bato": "Tres palomas con crías",
+    "hato-no-maru": "Paloma en un círculo",
     "ha-botan": "Hojas de peonía en círculo",
     "eda-botan": "Rama de peonía",
     "botan-eda-maru": "Rama de peonía en círculo",
