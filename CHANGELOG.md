@@ -14,7 +14,7 @@ All notable changes to this project are written here. The format follows
 - **鬼花菱 (`oni-hanabishi`).** Four petals with sharp shoulders and pointed tips, set wide apart. Measured from frame 9 of the 1892 crest book. 肩も先もとがった四枚の花びらを、間を空けて並べた紋です。1892年の紋帳の9コマを測って描きました。
 - **葉牡丹（五つ葉） (`yo-botan`).** Five toothed peony leaves join round a small disc. Measured from frame 9 of the 1892 crest book. ぎざぎざの牡丹の葉五枚が、小さな丸のまわりにつながる紋です。1892年の紋帳の9コマを測って描きました。
 - **五つ桜碇 (`itsutsu-sakura-ikari`).** Five anchors stand in a circle, and the white between them makes a cherry blossom. Measured from frame 7 of the 1892 crest book. 碇を五つ丸く並べ、間に残る白が桜の花になる紋です。1892年の紋帳の7コマを測って描きました。
-- **角畳み三つ碇 (`kaku-datami-mitsu-ikari`).** Three thick anchors stand round a small disc, with a stamen between each pair. Measured from frame 7 of the 1892 crest book. 太い碇を三つ、小さな丸のまわりに並べ、間にしべを一本ずつ置いた紋です。1892年の紋帳の7コマを測って描きました。
+- **片喰三つ碇 (`katabami-mitsu-ikari`).** Three thick anchors stand round a small disc, with a stamen between each pair. Measured from frame 7 of the 1892 crest book. 太い碇を三つ、小さな丸のまわりに並べ、間にしべを一本ずつ置いた紋です。1892年の紋帳の7コマを測って描きました。
 - **碇桐 (`ikari-giri`).** An anchor with two pairs of flukes takes the place of the paulownia leaves, with three stalks of small flukes above. Measured from frame 7 of the 1892 crest book. 桐の葉の代わりに爪が二対ある碇を置き、上に小さな爪の茎を三本立てた紋です。1892年の紋帳の7コマを測って描きました。
 - **蔓花菱 (`tsuru-hanabishi`).** A round-lobed flower lozenge with a curling vine at the end of each parting line. Measured from frame 8 of the 1892 crest book. 先の丸い花菱で、花びらの分かれ目の先に巻いた蔓が付く紋です。1892年の紋帳の8コマを測って描きました。
 - **蔓銀杏菱 (`tsuru-icho-bishi`).** Two ginkgo leaves make a lozenge, with a pair of vines above and below. Measured from frame 5 of the 1892 crest book. 二枚の銀杏の葉で菱を作り、上下に二本ずつの蔓を添えた紋です。1892年の紋帳の5コマを測って描きました。

@@ -701,8 +701,8 @@ modules.push(yoBotan);
 import * as itsutsuSakuraIkari from "./itsutsu-sakura-ikari.ts";
 modules.push(itsutsuSakuraIkari);
 
-import * as kakuDatamiMitsuIkari from "./kaku-datami-mitsu-ikari.ts";
-modules.push(kakuDatamiMitsuIkari);
+import * as katabamiMitsuIkari from "./katabami-mitsu-ikari.ts";
+modules.push(katabamiMitsuIkari);
 
 import * as ikariGiri from "./ikari-giri.ts";
 modules.push(ikariGiri);

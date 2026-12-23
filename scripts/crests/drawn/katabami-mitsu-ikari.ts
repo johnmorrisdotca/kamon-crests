@@ -30,7 +30,7 @@ const stamen = carve([smoothRun(place([
 ]))], [disc([0, 0], hub + white)]);
 const turned = (loops: readonly Region[], i: number): Region[] => loops.map((loop) => loop.map((piece) => rotated(piece, (-360 * i * DEG) / count)));
 
-export const kakuDatamiMitsuIkariBuild = (c: Builder): void => {
+export const katabamiMitsuIkariBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
   c.group(() => {
