@@ -207,5 +207,7 @@ export function uwajimaZasaBuild(c: Builder): void {
   c.precision(1);
   c.guideCircle(C0, R);
   for (const shape of GRASS) c.fill("bamboo-grass", parsePath(shape), "evenodd");
-  for (const shape of SPARROWS) c.fill("sparrow", parsePath(shape), "evenodd");
+  c.group(() => {
+    for (const shape of SPARROWS) c.fill("sparrow", parsePath(shape), "evenodd");
+  });
 }
