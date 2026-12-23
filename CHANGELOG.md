@@ -9,6 +9,7 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **楓桐 (`kaede-kiri`).** Four maple leaves are set out in the shape of a paulownia crest. Vectorised from frame 45 of the 1892 crest book. 四枚の楓の葉を、桐紋の形に並べた紋です。1892年の紋帳の45コマから描き起こしました。
+- **入れ子環井筒 (`ireko-kan-izutsu`).** A well curb stands inside a ring of ten curled bands. Vectorised from frame 27 of the 1892 crest book. 先を巻いた十本の帯の環の中に、井筒を置いた紋です。1892年の紋帳の27コマから描き起こしました。
 
 ## [1.26.0] - 2026-12-23
 

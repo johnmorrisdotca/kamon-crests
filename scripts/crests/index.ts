@@ -633,4 +633,7 @@ modules.push(tachiNamiNiUsagi);
 import * as kaedeKiri from "./kaede-kiri.ts";
 modules.push(kaedeKiri);
 
+import * as irekoKanIzutsu from "./ireko-kan-izutsu.ts";
+modules.push(irekoKanIzutsu);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
