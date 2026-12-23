@@ -653,5 +653,43 @@ modules.push(chuwaNiNanbuZuru);
 
 import * as tsuruBishi from "./tsuru-bishi.ts";
 modules.push(tsuruBishi);
+import * as kaedeKiri from "./kaede-kiri.ts";
+modules.push(kaedeKiri);
+
+import * as irekoKanIzutsu from "./ireko-kan-izutsu.ts";
+modules.push(irekoKanIzutsu);
+
+import * as mitsuwariRan from "./mitsuwari-ran.ts";
+modules.push(mitsuwariRan);
+
+import * as uraHanaAoi from "./ura-hana-aoi.ts";
+modules.push(uraHanaAoi);
+
+import * as yashimaOgi from "./yashima-ogi.ts";
+modules.push(yashimaOgi);
+
+import * as hanaUsagi from "./hana-usagi.ts";
+modules.push(hanaUsagi);
+
+import * as hiiragiTomoe from "./hiiragi-tomoe.ts";
+modules.push(hiiragiTomoe);
+
+import * as rokkakuTakeSasaOriTsuru from "./rokkaku-take-sasa-ori-tsuru.ts";
+modules.push(rokkakuTakeSasaOriTsuru);
+
+import * as fusaSagariOgiMaru from "./fusa-sagari-ogi-maru.ts";
+modules.push(fusaSagariOgiMaru);
+
+import * as tachiIneAwa from "./tachi-ine-awa.ts";
+modules.push(tachiIneAwa);
+
+import * as mitsuHiOgi from "./mitsu-hi-ogi.ts";
+modules.push(mitsuHiOgi);
+
+import * as kikuNiMizu from "./kiku-ni-mizu.ts";
+modules.push(kikuNiMizu);
+
+import * as sendaiZasa from "./sendai-zasa.ts";
+modules.push(sendaiZasa);
 
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
