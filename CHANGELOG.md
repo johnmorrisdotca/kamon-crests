@@ -27,6 +27,7 @@ All notable changes to this project are written here. The format follows
 - **三宅輪宝 (`miyake-rinpo`).** A wheel of eight faceted spokes, with eight round holes in its ring and twenty-four pointed teeth outside. Measured from frame 13 of the 1892 crest book. 面取りした八本の輻と、八つの穴がある輪、外側の二十四のとがりを持つ輪宝です。1892年の紋帳の13コマの図から寸法を取りました。
 - **角立て兜 (`tsunotate-kabuto`).** A samurai helmet with a pair of deer antlers and a laced neck guard. Vectorised from frame 19 of the 1892 crest book. 鹿の角を二本立て、しころを左右に広げた兜です。1892年の紋帳の19コマから描き起こしました。
 - **龍頭兜 (`tatsugashira-kabuto`).** A samurai helmet with a dragon's head between two broad horns. Vectorised from frame 19 of the 1892 crest book. 幅の広い二本の角の間に龍の頭を付けた兜です。1892年の紋帳の19コマから描き起こしました。
+- **追い崩し祇園守 (`oikuzushi-gion-mamori`).** Two tied scrolls with ribbons and leaves that chase one another round them. Vectorised from frame 32 of the 1892 crest book. 紐で結んだ二本の巻物のまわりを、帯と葉が追いかけるように回る祇園守です。1892年の紋帳の32コマから描き起こしました。
 
 ### Fixed
 

@@ -1733,3 +1733,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 角立て兜 (`tsunotate-kabuto`) was vectorised from [frame 19 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/19) (left page, first row, third column from the right, つの立かぶと), read on 2026-12-23. 1892年の紋帳19コマ（左頁、一段目、右から三列目「つの立かぶと」）を2026年12月23日に読み、図の線を描き起こしました。
 
 龍頭兜 (`tatsugashira-kabuto`) was vectorised from [frame 19 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/19) (left page, fourth row, second column from the right, たつ頭かぶと), read on 2026-12-23. 1892年の紋帳19コマ（左頁、四段目、右から二列目「たつ頭かぶと」）を2026年12月23日に読み、図の線を描き起こしました。
+
+追い崩し祇園守 (`oikuzushi-gion-mamori`) was vectorised from [frame 32 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/32) (right page, second row, first column from the right, おひくづしぎおん守), read on 2026-12-23. 1892年の紋帳32コマ（右頁、二段目、右から一列目「おひくづしぎおん守」）を2026年12月23日に読み、図の線を描き起こしました。
