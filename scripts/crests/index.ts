@@ -737,4 +737,7 @@ modules.push(kikuOriEda);
 import * as fusenHanaRyo from "./fusen-hana-ryo.ts";
 modules.push(fusenHanaRyo);
 
+import * as mukaiBizenCho from "./mukai-bizen-cho.ts";
+modules.push(mukaiBizenCho);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
