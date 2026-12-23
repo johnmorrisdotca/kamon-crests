@@ -13,6 +13,7 @@ All notable changes to this project are written here. The format follows
 - **石竹蝶 (`sekichiku-cho`).** A butterfly made of toothed China pink petals. Vectorised from frame 45 of the 1892 crest book. ぎざぎざの石竹の花びらで蝶を形づくった紋です。1892年の紋帳の45コマから描き起こしました。
 - **真の大根 (`shin-no-daikon`).** An upright daikon between broad, veined leaves. Vectorised from frame 20 of the 1892 crest book. 葉脈のある大きな葉を左右に広げた、一本の大根の紋です。1892年の紋帳の20コマから描き起こしました。
 - **三つ蓮華 (`mitsu-renge`).** Three lotus pods and three veined leaves fill a circle. Vectorised from frame 21 of the 1892 crest book. 三つの蓮の実と、葉脈のある三枚の葉で円を作る紋です。1892年の紋帳の21コマから描き起こしました。
+- **追い掛け杜若 (`oikake-kakitsubata`).** Two irises chase each other inside a circle of their own long leaves. Vectorised from frame 17 of the 1892 crest book. 二輪の杜若が、自分の長い葉で作った円の中で互いを追う紋です。1892年の紋帳の17コマから描き起こしました。
 
 ## [1.25.0] - 2026-12-23
 

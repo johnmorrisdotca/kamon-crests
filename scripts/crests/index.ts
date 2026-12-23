@@ -546,4 +546,7 @@ modules.push(shinNoDaikon);
 import * as mitsuRenge from "./mitsu-renge.ts";
 modules.push(mitsuRenge);
 
+import * as oikakeKakitsubata from "./oikake-kakitsubata.ts";
+modules.push(oikakeKakitsubata);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
