@@ -4,7 +4,7 @@ import { defineCrest } from "./util.ts";
 
 export const tachiNamiNiUsagi = defineCrest({
   id: "tachi-nami-ni-usagi",
-  name: { en: "Rabbit in rising waves", ja: "立ち波に兎" },
+  name: { en: "Rabbit in standing waves", ja: "立ち波に兎" },
   reading: "たちなみにうさぎ",
   romaji: "tachinami ni usagi",
   frame: "none",
