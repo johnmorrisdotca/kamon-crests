@@ -12,6 +12,7 @@ All notable changes to this project are written here. The format follows
 - **違い矢尻 (`chigai-yajiri`).** Three round arrowheads and three forked ones alternate round a small disc. Vectorised from frame 29 of the 1892 crest book. 丸い矢尻三つと二股の矢尻三つを、小さな丸のまわりに交互に並べます。1892年の紋帳の29コマから描き起こしました。
 - **折り返し (`orikaeshi`).** Squares nested one inside the other, each turned by an eighth, like a sheet folded in again and again. Measured from frame 14 of the 1892 crest book. 紙の角を何度も内へ折ったように、正方形を八分の一回転ずつ回しながら入れ子にします。1892年の紋帳の14コマの図から寸法を取りました。
 - **太史角 (`taishi-kaku`).** A wide solid rectangle with one short white line inside each side. Measured from frame 19 of the 1892 crest book. 横長の黒い四角の、四つの辺の内側に短い白い線を一本ずつ入れます。1892年の紋帳の19コマの図から寸法を取りました。
+- **下がりの藤輪 (`sagari-no-fuji-wa`).** A round ring whose opening has three round lobes. Measured from frame 15 of the 1892 crest book. 内側を三つの丸い花びら形に抜いた輪です。1892年の紋帳の15コマの図から寸法を取りました。
 
 ### Fixed
 

@@ -1703,3 +1703,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 折り返し (`orikaeshi`) was measured from [frame 14 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/14) (left page, first row, third column from the right, をりかへ), read on 2026-12-23. 1892年の紋帳14コマ（左頁、一段目、右から三列目「をりかへ」）を2026年12月23日に読み、図から寸法を取りました。
 
 太史角 (`taishi-kaku`) was measured from [frame 19 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/19) (right page, first row, fourth column from the right, 太史角), read on 2026-12-23. 1892年の紋帳19コマ（右頁、一段目、右から四列目「太史角」）を2026年12月23日に読み、図から寸法を取りました。
+
+下がりの藤輪 (`sagari-no-fuji-wa`) was measured from [frame 15 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/15) (left page, first row, third column from the right, さがりのふじわ), read on 2026-12-23. 1892年の紋帳15コマ（左頁、一段目、右から三列目「さがりのふじわ」）を2026年12月23日に読み、図から寸法を取りました。

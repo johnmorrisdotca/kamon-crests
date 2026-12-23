@@ -695,4 +695,7 @@ modules.push(orikaeshi);
 import * as taishiKaku from "./taishi-kaku.ts";
 modules.push(taishiKaku);
 
+import * as sagariNoFujiWa from "./sagari-no-fuji-wa.ts";
+modules.push(sagariNoFujiWa);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
