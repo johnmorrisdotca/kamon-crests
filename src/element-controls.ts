@@ -31,6 +31,7 @@ export interface Host extends HTMLElement {
   seen(whole: Construction | null, tools: Tools): Construction | null;
   keyed(): false | "right" | "below";
   show(svg: string): void;
+  draw(force: boolean, from: number): void;
   finish(drawn: boolean): void;
   say(name: "kamon-step"): void;
 }
@@ -104,6 +105,19 @@ export const step = async (host: Host, n: number, turn: number): Promise<number>
   host.say("kamon-step");
 
   return host.stepped;
+};
+
+/** The guides switched on or off: the drawing goes on with the same ink on the page, not at the same second. */
+export const reguide = async (host: Host): Promise<void> => {
+  const { construction: old, tools, drawing } = host;
+  if (!old || !tools) return;
+  const next = host.seen(await crestSteps((host.getAttribute("crest") ?? "").trim()), tools);
+  if (!next || next.guidesOff === old.guidesOff || drawing !== host.drawing) return;
+  const [[was, a], [now, b]] = [tools.inkMarks(old), tools.inkMarks(next)];
+  if (host.stepped !== null || host.paused) return void host.step(now[was.filter((i) => i <= host.at).length - 1] ?? -1);
+  const second = host.second;
+  const k = a.filter((t) => t <= second).length - 1;
+  host.draw(true, k < 0 ? 0 : b[k] + Math.min(second - a[k], (b[k + 1] ?? b[k]) - b[k]));
 };
 
 /** A control or a key: hold the drawing or let it go on, step back or forward, or draw it again from the start. */

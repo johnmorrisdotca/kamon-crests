@@ -761,11 +761,16 @@ test("speed, guides and loop take the drawing on from where it is, never back to
   const stepNow = async () => Number(await caption.getAttribute("data-step"));
   // Held on a step well in: each control leaves it there.
   const total = Number(await page.locator("#scrub").getAttribute("max"));
-  await crest.evaluate((e, at) => e.step(at), Math.floor(total / 2));
+  // An inking step: with the guides off only those are counted, so its number is smaller then and the same again after.
+  await crest.evaluate((e, at) => e.step(at), total - 3);
   await page.waitForTimeout(300);
   const held = await stepNow();
   expect(held).toBeGreaterThan(5);
-  for (const press of [() => page.locator('#speed button[data-value="2"]').click(), () => page.getByTestId("guides").click(), () => page.getByTestId("guides").click(), () => page.getByTestId("loop").click(), () => page.getByTestId("loop").click()]) {
+  await page.getByTestId("guides").click();
+  await expect.poll(stepNow).toBeLessThan(held);
+  await page.getByTestId("guides").click();
+  await expect.poll(stepNow).toBe(held);
+  for (const press of [() => page.locator('#speed button[data-value="2"]').click(), () => page.getByTestId("loop").click(), () => page.getByTestId("loop").click()]) {
     await press();
     await page.waitForTimeout(200);
     expect(await stepNow()).toBe(held);

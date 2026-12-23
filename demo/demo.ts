@@ -12,7 +12,7 @@ import type { BookLinks } from "./site-data.js";
 import { crestConstruction, crestSteps } from "../src/load.js";
 import { type CrestName, type CrestRecord, type CrestStats, type MotifFamily, MANIFEST, manifest, motifFamily, variantsOf } from "../src/manifest.js";
 import { type MotifTerm, type Term, ARRANGEMENTS, FRAMES, MOTIFS, TURNS, countName, term } from "../src/parts.js";
-import { type Construction, type Shape, fullBuilt, isolated, stepCaption, stepSvg } from "../src/animate.js";
+import { type Construction, type Shape, fullBuilt, isolated, stepCaption, stepSvg, withoutGuides } from "../src/animate.js";
 import { type CrestCount, type CrestQuery, GRADES, facets, findCrests, rankCrests } from "../src/search.js";
 import { BOOK_PARAMS, mountBook } from "./book.js";
 import { type Colours, mountColours } from "./colours.js";
@@ -311,12 +311,12 @@ const previewTile = (tile: HTMLElement, picture: KamonCrestElement, tab: string)
     previewTimer = window.setTimeout(async () => {
       const [drawn, construction] = await prepared;
       if (!wanted()) return;
-      const first = construction?.steps.findIndex((step) => step.op === "trace" || step.op === "draw" || step.op === "turn") ?? -1;
-      if (!drawn || first < 0) return stopPreview();
+      if (!drawn || !construction?.steps.length) return stopPreview();
       try {
         // A hidden layout still has a duration. Keep the still until the first outline can be shown, then play from there.
         picture.setAttribute("animate", "");
-        await picture.step(first);
+        // With the guides off, the first step is the first outline.
+        await picture.step(0);
         if (wanted()) await picture.play();
       } catch {
         if (wanted()) stopPreview();
@@ -607,7 +607,10 @@ const setSwitches = () => {
   }
 };
 // The steps the card counts and captions are the crest's, with every place built in full when that is on.
-const seen = () => (isOn("full-build") ? fullBuilt(detail.view ?? detail.construction!) : (detail.view ?? detail.construction!));
+const seen = () => {
+  const built = isOn("full-build") ? fullBuilt(detail.view ?? detail.construction!) : (detail.view ?? detail.construction!);
+  return detail.guides ? built : withoutGuides(built);
+};
 // The finished crest as the switches have it: line art when the fill is off, the crest's own outlines.
 // The finished crest as an SVG string. A colour of the ink and a background (a square of the paper behind it) are written into the file only when given.
 const crestElement = () => $<KamonCrestElement>("detail-crest");
@@ -664,7 +667,7 @@ const pickPart = async (key: string) => {
 
 // The caption keeps the height of the crest's longest step, so the buttons under it never move as the steps go by.
 let captionTexts: string[] = [];
-const captionFor: { shown: Construction | null; lang: DemoLanguage | null } = { shown: null, lang: null };
+const captionFor: { shown: Construction["steps"][number] | null; count: number; lang: DemoLanguage | null } = { shown: null, count: 0, lang: null };
 const fitCaption = () => {
   const caption = $("caption");
   const width = caption.clientWidth;
@@ -699,8 +702,8 @@ const watch = () => {
   const n = shown.steps.length;
   const fitted = () => {
     // Measured once for each crest, view and language, not at every step.
-    if (captionFor.shown === shown && captionFor.lang === language.lang) return;
-    Object.assign(captionFor, { shown, lang: language.lang });
+    if (captionFor.shown === shown.steps[0] && captionFor.count === n && captionFor.lang === language.lang) return;
+    Object.assign(captionFor, { shown: shown.steps[0], count: n, lang: language.lang });
     captionTexts = [say("drawing"), say("done"), say("redrawing_note"), ...shown.steps.map((step, i) => `${say("step_of", { n: i + 1, total: n })} · ${stepCaption(step, shown, language.lang)}`)];
     fitCaption();
   };
@@ -1287,6 +1290,8 @@ const init = () => {
     (event.currentTarget as HTMLButtonElement).setAttribute("aria-pressed", String(detail.guides));
     if (detail.guides) crestElement().removeAttribute("guides");
     else crestElement().setAttribute("guides", "off");
+    // Playing, the steps the card counts change with the guides.
+    if (detail.playing) watch();
   });
   for (const node of document.querySelectorAll<HTMLButtonElement>("#speed button")) {
     node.addEventListener("click", () => {

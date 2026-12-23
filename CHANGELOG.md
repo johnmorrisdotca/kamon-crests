@@ -6,6 +6,14 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **`withoutGuides` and `inkMarks` in `/animate`.** `withoutGuides(construction)` gives the steps that are played with the guides off; `inkMarks(construction)` gives where each inking step stands and starts. `/animate` に `withoutGuides` と `inkMarks` を加えました。`withoutGuides(construction)` は補助線なしで再生する手順を返します。`inkMarks(construction)` は墨を入れる各手順の番号と開始の秒数を返します。
+
+### Fixed
+
+- **With the guides off, hidden steps take no time.** The first ink begins at once, and the duration, step numbers, captions and scrubber count only the steps that are shown. Switching the guides keeps the same ink on the page. With the guides on, playback is unchanged. 補助線を消すと、見えない手順に時間がかからなくなりました。墨はすぐに入り始め、全体の時間、手順の番号、説明、スライダーは、見える手順だけを数えます。補助線を切り替えても、ページの墨はそのままです。補助線を出しているときの再生は変わりません。
+
 ## [1.25.0] - 2026-12-23
 
 ### Added

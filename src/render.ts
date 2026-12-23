@@ -120,6 +120,8 @@ export interface Construction {
   inkDraw?: boolean;
   /** For a construction whose guides are rubbed out over this many seconds at the end (after they flash), as `rub-out-seconds` asks (the element sets it): `durationOf`, `stepTimes` and `stepAt` then count that time. 0 to 10; left out, 0.7. */
   rubOutSeconds?: number;
+  /** For a construction made by `withoutGuides`: its steps are only those that ink, the first beginning at 0 seconds and the last ending at the end. */
+  guidesOff?: true;
   /** For a crest still traced from a crest book and being redrawn as a compass construction: it has no guides and no steps, and is shown finished. */
   redrawing?: true;
 }
@@ -401,7 +403,7 @@ export interface AnimateOptions {
   exit?: boolean | Exit;
   /** A name for this drawing's styles, so that two on one page do not share them. Letters, digits and hyphens. */
   id?: string;
-  /** How much of the layout to show: the guides are drawn thin and rubbed out at the end. */
+  /** How much of the layout to show: the guides are drawn thin and rubbed out at the end. `false` leaves them out and takes no time for them: only the steps that ink are played (see `withoutGuides`). */
   guides?: boolean;
   /** `false` leaves out the dots that mark the circles' centres. */
   centres?: boolean;
@@ -698,7 +700,7 @@ const PACE: Record<string, [number, number]> = { centres: [0.3, 0.3], mark: [0.6
 export const placeKey = (shape: Shape): string => `${shape.part} ${shape.turn} ${shape.flip === true}`;
 
 /** What the pace of a construction is read from: its steps, and (for the pen's ink) its shapes and whether the ink is drawn. */
-type Timing = Pick<Construction, "steps"> & Partial<Pick<Construction, "shapes" | "inkDraw" | "rubOutSeconds">>;
+type Timing = Pick<Construction, "steps"> & Partial<Pick<Construction, "shapes" | "inkDraw" | "rubOutSeconds" | "guidesOff">>;
 
 /** The seconds the guides take to be rubbed out: what was asked for, held between 0 and FADE_MOST, or FADE when none (or no number) was. */
 const rubOf = (construction: Timing): number => {
@@ -831,7 +833,8 @@ const timeline = (construction: Timing): { at: Timed[]; fade: number; rub: numbe
   const mark = Math.min(PACE.centres[1], 3 / count("centres"));
   const white = Math.min(0.5, 4 / count("white"));
   const turnPace = Math.min(PLACE, PLACES / steps.filter((step) => step.op === "turn" && step.outlineOnly === true).length);
-  let t = 0.2;
+  const [lead, tail] = construction.guidesOff === true ? [0, 0] : [0.2, 0.3];
+  let t = lead;
   let end = t;
   let fade = -1;
   const at = steps.map((step, i): Timed => {
@@ -858,15 +861,41 @@ const timeline = (construction: Timing): { at: Timed[]; fade: number; rub: numbe
     return timed;
   });
 
-  const total = Math.max(t, end) + 0.3;
+  const total = (tail === 0 ? end : Math.max(t, end)) + tail;
   // Keep the quick build's pace with the extra ruling steps. The finish and the full build keep their own timing.
-  const drawingEnd = fade < 0 ? total - 0.3 : fade;
+  const drawingEnd = fade < 0 ? total - tail : fade;
   const limit = construction.inkDraw === true ? 38 : 23;
   if (drawingEnd <= limit || count("white") === 0 || steps.some((step) => step.place !== undefined)) return { at, fade, rub, total, ink };
   const scale = limit / drawingEnd;
   const time = (value: number): number => value <= drawingEnd ? value * scale : value - drawingEnd + limit;
 
   return { at: at.map(({ t0, t1, per }) => ({ t0: time(t0), t1: time(t1), ...(per === undefined ? {} : { per: per * scale }) })), fade: fade < 0 ? fade : limit, rub, total: time(total), ink };
+};
+
+const inks = (step: Step): boolean => "shapes" in step || step.op === "white";
+
+/**
+ * The construction as it is played with the guides off: only the steps that ink, so none of its time is spent on a guide,
+ * on a centre mark or on rubbing the guides out. `animatedSvg` does this itself for `guides: false`; give the result to
+ * `durationOf`, `stepTimes`, `stepAt`, `stepSvg` and `stepCaption` so that their times and step numbers are the same.
+ *
+ * @param construction - A crest's construction.
+ * @returns A new construction; the one given is not changed.
+ *
+ * @example
+ * ```ts
+ * import { durationOf, stepTimes, withoutGuides } from "@johnmorrisdotca/kamon-crests/animate";
+ * import construction from "@johnmorrisdotca/kamon-crests/steps/maru-ni-juji";
+ *
+ * const inked = withoutGuides(construction);
+ * console.log(stepTimes(inked)[0]);                          // 0
+ * console.log(durationOf(inked) < durationOf(construction)); // true
+ * ```
+ */
+export const withoutGuides = (construction: Construction): Construction => {
+  const { rest, steps } = construction;
+
+  return { ...construction, steps: steps.filter(inks), guidesOff: true, ...(rest === undefined ? {} : { rest: steps.slice(0, rest + 1).filter(inks).length - 1 }) };
 };
 
 /**
@@ -884,6 +913,30 @@ const timeline = (construction: Timing): { at: Timed[]; fade: number; rub: numbe
  * ```
  */
 export const stepTimes = (construction: Timing): number[] => timeline(construction).at.map((timed) => timed.t0);
+
+/**
+ * Where the drawing stands, whether the guides are on or off: the number of each step that inks and the second it begins,
+ * each list ending with the finished drawing (the last step, and the whole time). The same place in the two lists of a
+ * construction and of its `withoutGuides` is the same ink on the page.
+ *
+ * @param construction - A crest's construction.
+ * @returns The step numbers, then the seconds, at speed 1.
+ *
+ * @example
+ * ```ts
+ * import { inkMarks, withoutGuides } from "@johnmorrisdotca/kamon-crests/animate";
+ * import construction from "@johnmorrisdotca/kamon-crests/steps/janome";
+ *
+ * const [steps] = inkMarks(construction);
+ * console.log(steps.length === inkMarks(withoutGuides(construction))[0].length); // true
+ * ```
+ */
+export const inkMarks = (construction: Construction): [number[], number[]] => {
+  const times = stepTimes(construction);
+  const at = construction.steps.flatMap((step, i) => (inks(step) ? [i] : []));
+
+  return [[...at, construction.steps.length - 1], [...at.map((i) => times[i]), durationOf(construction)]];
+};
 
 /**
  * For a turn step: each other place the unit goes to, clockwise from the unit, with its shapes, the SVG transform that takes the
@@ -1186,11 +1239,11 @@ export const animatedSvg = (source: Construction, options: AnimateOptions = {}):
   if (source.redrawing === true) return staticSvg(source, { fill: options.fill });
   // With every place in full, the steps are those of `fullBuilt`.
   const built = options.fullBuild === true ? fullBuilt(source) : source;
-  const construction = { ...built, ...(options.inkDraw === undefined ? {} : { inkDraw: options.inkDraw }), ...(options.rubOutSeconds === undefined ? {} : { rubOutSeconds: options.rubOutSeconds }) };
+  const showGuides = options.guides !== false;
+  const construction = { ...(showGuides ? built : withoutGuides(built)), ...(options.inkDraw === undefined ? {} : { inkDraw: options.inkDraw }), ...(options.rubOutSeconds === undefined ? {} : { rubOutSeconds: options.rubOutSeconds }) };
   const speed = options.speed !== undefined && options.speed > 0 ? options.speed : 1;
   const loop = options.loop === true;
   const prefix = sanitize(options.id ?? "k");
-  const showGuides = options.guides !== false;
   const plan = timeline(construction);
   const key = showGuides ? keyOf(construction, options.widthsKey) : null;
   // The width the compass is set to, from when each circle is struck (or its centres marked).

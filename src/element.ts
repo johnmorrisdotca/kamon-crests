@@ -308,7 +308,8 @@ const build = (): CustomElementConstructor => {
       if (name === "invert") return void this.inverted();
       // Held, by a pause or a step, a new speed changes nothing on screen: the next play goes on at it.
       if (name === "speed" && (this.held !== null || this.stepped !== null)) return;
-      if (name === "widths-key" || name === "ink-draw" || name === "rub-out-seconds" || name === "exit" || name === "speed" || name === "guides" || name === "loop") {
+      if (name === "guides") return void import("./element-controls.js").then((more) => more.reguide(this as unknown as Host));
+      if (name === "widths-key" || name === "ink-draw" || name === "rub-out-seconds" || name === "exit" || name === "speed" || name === "loop") {
         if (this.construction === null) return;
         if (this.stepped !== null) void this.step(this.stepped);
         else if (this.held !== null) void this.step(this.at);
@@ -472,7 +473,9 @@ const build = (): CustomElementConstructor => {
       const inked = built !== null && this.option("ink-draw") === "on" ? { ...built, inkDraw: true } : built;
       const rub = Number.parseFloat(this.option("rub-out-seconds") ?? "");
 
-      return inked !== null && Number.isFinite(rub) ? { ...inked, rubOutSeconds: rub } : inked;
+      const timed = inked !== null && Number.isFinite(rub) ? { ...inked, rubOutSeconds: rub } : inked;
+
+      return timed && this.getAttribute("guides") === "off" ? tools.withoutGuides(timed) : timed;
     }
 
     // NaN is the step a part shown alone rests at.
