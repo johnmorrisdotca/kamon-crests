@@ -1545,3 +1545,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 牡丹枝丸 (`botan-eda-maru`) was vectorised from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (right page, second row, third column from the right, 牡丹枝丸), read on 2026-12-22. 1892年の紋帳9コマ（右頁、二段目、右から三列目「牡丹枝丸」）を2026年12月22日に読み、図の線を描き起こしました。
 
 仙台牡丹 (`sendai-botan`) was vectorised from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (left page, first row, second column from the right, 仙台ぼたん), read on 2026-12-22. 1892年の紋帳9コマ（左頁、一段目、右から二列目「仙台ぼたん」）を2026年12月22日に読み、図の線を描き起こしました。
+
+近衛牡丹 (`konoe-botan`) was vectorised from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (right page, fourth row, fourth column from the right, 近衛ぼたん), read on 2026-12-22. 1892年の紋帳9コマ（右頁、四段目、右から四列目「近衛ぼたん」）を2026年12月22日に読み、図の線を描き起こしました。
