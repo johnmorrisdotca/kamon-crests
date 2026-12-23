@@ -737,4 +737,7 @@ modules.push(miyakeRinpo);
 import * as tsunotateKabuto from "./tsunotate-kabuto.ts";
 modules.push(tsunotateKabuto);
 
+import * as tatsugashiraKabuto from "./tatsugashira-kabuto.ts";
+modules.push(tatsugashiraKabuto);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
