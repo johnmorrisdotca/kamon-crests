@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **中入り五つ金輪 (`itsutsu-kanawa-naka`).** Five equal rings link together, one of them in the middle. Measured from frame 16 of the 1892 crest book. 同じ大きさの金輪を五つ、一つを中央に置いて組んだ紋です。1892年の紋帳の16コマから測って描きました。
+
 ## [1.26.0] - 2026-12-23
 
 ### Added

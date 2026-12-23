@@ -1652,3 +1652,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 海老の丸 (`ebi-no-maru`) was vectorised from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, first row, second column from the right, 海老の丸), read on 2026-12-22. 1892年の紋帳43コマ（右頁、一段目、右から二列目「海老の丸」）を2026年12月22日に読み、図の線を描き起こしました。
 
 立ち波に兎 (`tachi-nami-ni-usagi`) was vectorised from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (left page, first row, first column from the right, 立なみニうさぎ), read on 2026-12-22. 1892年の紋帳23コマ（左頁、一段目、右から一列目「立なみニうさぎ」）を2026年12月22日に読み、図の線を描き起こしました。
+
+中入り五つ金輪 (`itsutsu-kanawa-naka`) was measured from [frame 16 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/16) (left page, second row, second column from the right, 五ッかなワ), read on 2026-12-23. 1892年の紋帳16コマ（左頁、二段目、右から二列目「五ッかなワ」）を2026年12月23日に読み、寸法を測りました。
