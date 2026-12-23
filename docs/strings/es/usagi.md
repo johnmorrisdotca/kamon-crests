@@ -10,3 +10,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-usagi` name | Tres conejos | 三つ兎 (みつうさぎ) | Three rabbits |
 | `nami-ni-usagi` name | Conejo entre olas | 波に兎 (なみにうさぎ) | Rabbit in waves |
 | `tachi-nami-ni-usagi` name | Conejo entre olas erguidas | 立ち波に兎 (たちなみにうさぎ) | Rabbit in standing waves |
+| `hana-usagi` name | Conejos bajo un arco de olas | 花兎 (はなうさぎ) | Hana-usagi rabbits |

@@ -13,3 +13,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mutsu-kan` name | 말린 띠 여섯 | 六つ環 (むつかん) | Six curled bands |
 | `kan-wa-tsunagi` name | 이어진 말린 띠 | 環輪つなぎ (かんわつなぎ) | Linked curled bands |
 | `yotsu-kara-kan-bishi` name | 당풍 말린 띠 넷의 마름모 | 四つ唐環菱 (よつからかんびし) | Lozenge of four Kara bands |
+| `ireko-kan-izutsu` name | 겹고리 속 우물 난간 | 入れ子環井筒 (いれこかんいづつ) | Well curb in nested rings |

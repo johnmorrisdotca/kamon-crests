@@ -10,4 +10,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ine-no-maru` name | 벼의 원형 | 稲の丸 (いねのまる) | Rice circle |
 | `daki-ine-no-maru` name | 감싸 안은 볏단의 원형 | 抱き稲の丸 (だきいねのまる) | Embracing rice circle |
 | `futatsu-ine` name | 볏단 둘 | 二つ稲 (ふたついね) | Two rice sheaves |
+| `tachi-ine-awa` name | 선 벼와 조 | 立ち稲粟 (たちいねあわ) | Standing rice and millet |
 | `ine-bishi` name | 벼 마름모 | 稲菱 (いねびし) | Rice lozenge |

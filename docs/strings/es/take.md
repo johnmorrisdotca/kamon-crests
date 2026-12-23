@@ -9,3 +9,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `nihon-take` name | Dos tallos de bambú | 二本竹 (にほんたけ) | Two bamboo stalks |
 | `wakatake-no-maru` name | Bambú joven en círculo | 若竹の丸 (わかたけのまる) | Young bamboo roundel |
 | `daki-take-no-maru` name | Tallos de bambú abrazados en círculo | 抱き竹の丸 (だきたけのまる) | Embracing bamboo roundel |
+| `sendai-zasa` name | Bambú enano y gorriones de Sendai | 仙台笹 (せんだいざさ) | Sendai bamboo and sparrows |

@@ -13,4 +13,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `komochi-daki-hiiragi` name | Hojas de falso acebo abrazadas con hoja pequeña | 子持ち抱き柊 (こもちだきひいらぎ) | Embracing holly leaves with a small leaf |
 | `maru-ni-chigai-hiiragi` name | Hojas de falso acebo cruzadas en un círculo | 丸に違い柊 (まるにちがいひいらぎ) | Crossed holly leaves in a circle |
 | `maru-ni-wari-hiiragi` name | Hojas de falso acebo divididas en un círculo | 丸に割り柊 (まるにわりひいらぎ) | Split holly leaves in a circle |
+| `hiiragi-tomoe` name | Tomoe de acebo | 柊巴 (ひいらぎともえ) | Holly tomoe |
 | `mitsu-ken-hiiragi` name | Tres hojas de falso acebo con espadas | 三つ剣柊 (みつけんひいらぎ) | Three holly leaves with swords |

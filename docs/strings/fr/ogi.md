@@ -15,6 +15,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `niwa-ogi` name | Éventail pliant des Niwa | 丹羽扇 (にわおうぎ) | Niwa folding fan |
 | `nusa-ogi` name | Éventail pliant à franges pendantes | 幣扇 (ぬさおうぎ) | Folding fan with trailing tassels |
 | `ogi-cho` name | Papillon d’éventail | 扇蝶 (おうぎちょう) | Fan butterfly |
+| `mitsu-hi-ogi` name | Trois éventails de cyprès | 三つ檜扇 (みつひおうぎ) | Three cypress fans |
 | `mitsu-kumiawase-ogi` name | Trois éventails pliants assemblés | 三つ組合せ扇 (みつくみあわせおうぎ) | Three folding fans joined together |
 | `itsutsu-chukei-ogi` name | Cinq éventails entrouverts | 五つ中啓扇 (いつつちゅうけいおうぎ) | Five half-open fans |
 | `itsutsu-ogi` name | Cinq éventails | 五つ扇 (いつつおうぎ) | Five fans |
@@ -34,3 +35,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `akita-hana-ogi` name | Éventail fleuri d’Akita | 秋田花扇 (あきたはなおうぎ) | Akita flower fan |
 | `hinomaru-ogi` name | Éventail au disque solaire | 日の丸扇 (ひのまるおうぎ) | Sun-disc fan |
 | `maru-ni-hinomaru-ogi` name | Éventail au disque solaire dans un cercle | 丸に日の丸扇 (まるにひのまるおうぎ) | Sun-disc fan in a circle |
+| `yashima-ogi` name | Éventail de Yashima | 八島扇 (やしまおうぎ) | Yashima fan |

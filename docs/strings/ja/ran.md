@@ -17,3 +17,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-ran` name | 三つ蘭 (みつらん) | Three orchids |
 | `mitsu-ran` construction | 小さな円のまわりに、短い茎の付いた蘭の花を三方に等しく並べます。花はどれも、細長いすき間のあるつぼみを、先のとがった花びらで二重に包み、左右に葉を二枚ずつ付けます。花と花の間には、中央に葉脈の通った長い葉を一枚ずつ置きます。 | Three orchids stand at equal thirds on short stalks round a small disc. Each has a bud with a lens-shaped opening, two pointed coverings round it, and two leaves on each side. Three long leaves, each with a midrib, fill the spaces between the flowers. |
 | `mitsu-ran` source, place | 左頁、二段目、右から一列目「三ッらん」 | left page, second row, first column from the right: 三ッらん |
+| `mitsuwari-ran` name | 三つ割り蘭 (みつわりらん) | Three-part orchid |
+| `mitsuwari-ran` construction | 円の上、左下、右下の三か所から、蘭の葉が広がります。それぞれ、長い葉がふちに沿って左右へ伸び、短い葉が中央へ向きます。三組の葉の形はそろっていません。 | Three sprays of orchid leaves start from three points on a circle, at the top and at the lower left and lower right. In each, long leaves run along the rim both ways and shorter ones point to the middle. The three sprays are not alike. |
+| `mitsuwari-ran` source, place | 右頁、四段目、右から四列目「三ッわり蘭」 | right page, fourth row, fourth column from the right: 三ッわり蘭 |

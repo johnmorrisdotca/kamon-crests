@@ -12,3 +12,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ori-kakitsubata` name | 꺾인 제비붓꽃 | 折り杜若 (おりかきつばた) | Folded iris |
 | `oikake-bishi-kakitsubata` name | 서로 뒤쫓는 제비붓꽃 마름모 | 追い掛け菱杜若 (おいかけびしかきつばた) | Chasing iris lozenge |
 | `oikake-kakitsubata` name | 서로 뒤쫓는 제비붓꽃 | 追い掛け杜若 (おいかけかきつばた) | Chasing irises |
+| `hosowa-ni-mitsu-kakitsubata` name | 가는 고리 안의 제비붓꽃 셋 | 細輪に三つ杜若 (ほそわにみつかきつばた) | Three irises in a thin ring |

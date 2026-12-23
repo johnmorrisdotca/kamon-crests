@@ -14,5 +14,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mamuki-tsuru-no-maru` name | 圓形的正面鶴 | 真向き鶴の丸 (まむきつるのまる) | Front-facing crane roundel |
 | `ori-zuru` name | 紙鶴 | 折り鶴 (おりづる) | Folded paper crane |
 | `tobi-zuru` name | 飛鶴 | 飛び鶴 (とびづる) | Flying crane |
+| `chuwa-ni-nanbu-zuru` name | 中圈內的南部鶴 | 中輪に南部鶴 (ちゅうわになんぶづる) | Nanbu cranes in a medium ring |
+| `mukai-zuru` name | 相對的雙鶴 | 向かい鶴 (むかいづる) | Facing cranes |
+| `tsuru-bishi` name | 雙鶴菱形 | 鶴菱 (つるびし) | Crane lozenge |
 | `mitsu-uroko-zuru` name | 三片鱗紋與鶴 | 三つ鱗鶴 (みつうろこづる) | Three-scale crane |
 | `matsuba-maru-ni-kiri-zuru` name | 松葉圈內的桐鶴 | 松葉丸に桐鶴 (まつばまるにきりづる) | Paulownia crane in a pine-needle ring |

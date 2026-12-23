@@ -40,6 +40,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ogi-cho` name | 扇蝶 (おうぎちょう) | Fan butterfly |
 | `ogi-cho` construction | 一つの要の上に角のある羽を三つ置きます。それぞれの羽に骨を引き、重なりに細い白い線を残します。両方の親骨の下に巻いた紐を通します。 | Lay three angular wings above a common hinge. Carry one group of ruled slats into each wing. Leave a narrow paper line along their overlapping sides and curl the cords under both guards. |
 | `ogi-cho` source, place | 左頁、二段目、右から四列目「あふぎてふ」 | left page, second row, fourth column from the right: あふぎてふ |
+| `mitsu-hi-ogi` name | 三つ檜扇 (みつひおうぎ) | Three cypress fans |
+| `mitsu-hi-ogi` construction | 八枚の板の檜扇三本を一つの中心のまわりに回し、円をいっぱいに埋めます。それぞれ七枚の板に窓があり、端の広い板に要の丸が付きます。その板のふちから結んだひもが下がり、ひもの輪が中央の近くに集まります。 | Three open fans of eight slats turn round one centre and fill a circle. Seven slats of each have a window, and the broad end slat has a rivet. A tied cord hangs from the edge of that slat, and its loops gather near the centre. |
+| `mitsu-hi-ogi` source, place | 左頁、四段目、右から四列目「三ッ檜扇」 | left page, fourth row, fourth column from the right: 三ッ檜扇 |
 | `mitsu-kumiawase-ogi` name | 三つ組合せ扇 (みつくみあわせおうぎ) | Three folding fans joined together |
 | `mitsu-kumiawase-ogi` construction | 閉じた扇を三本、中心に小さな空きを残して並べ、一本を真上に、残りの二本を左右に等しい角度で置きます。扇は先の広い二枚の地紙とまっすぐな親骨で作り、親骨の両側に細い白い線を残します。 | Three closed fans radiate from a small opening, one upright and the other two set equally to either side. Each has two tapered panels of paper and a straight spine, with a white seam on either side. |
 | `mitsu-kumiawase-ogi` source, place | 左頁、一段目、右から二列目「三ッ組合あふぎ」 | left page, first row, second column from the right: 三ッ組合あふぎ |
@@ -101,3 +104,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-hinomaru-ogi` construction | 直径の約10分の1の太さの輪の中に、日の丸扇を置きます。扇がちょうど収まる最小の円を、輪から細い白線一本分だけ離します。 | The sun-disc fan set in a ring about a tenth of the diameter thick, the smallest circle round the fan a narrow white line from the ring. |
 | `maru-ni-hinomaru-ogi` source, place | 右頁、三段目、右から四列目「五本骨日の丸扇」 | right page, third row, fourth column from the right: 五本骨日の丸扇 |
 | `maru-ni-hinomaru-ogi` variant source | 1892年の紋帳に、この紋そのものの図はありません。紋帳の扇が並ぶ35コマには「五本骨日の丸扇」（右頁、三段目、右から四列目）がありますが、輪はなく、輪に入った日の丸扇もありません。図柄は、その図から測った、このパッケージの「日の丸扇」です。「丸に五本骨扇」と同じように、このパッケージの中輪（ルール6）に入れ、扇がちょうど収まる最小の円を、輪から細い白線一本分だけ離しています。 | No cell of its own in the 1892 crest book: frame 35, where the book prints its fans, has 五本骨日の丸扇 (right page, third row, fourth column) with no ring, and no sun-disc fan in a ring. The motif is the package's 日の丸扇 hinomaru-ogi, measured from that cell, set in the package's medium ring (rule 6) the way 丸に五本骨扇 sets the plain fan: the smallest circle round the fan stands a narrow white line inside the ring. |
+| `yashima-ogi` name | 八島扇 (やしまおうぎ) | Yashima fan |
+| `yashima-ogi` construction | 日の丸のある開いた扇が、巻いた波の輪の上に浮かびます。扇の要の下の空いたところに、しぶきが六つ飛びます。名前は、屋島の戦いで射落とされた扇にちなみます。 | An open fan with a sun on it floats at the top of a circle of curling waves. Six drops of spray fly in the open space below its pivot. The name recalls the fan shot down at the battle of Yashima. |
+| `yashima-ogi` source, place | 右頁、四段目、右から二列目「八しまあふぎ」 | right page, fourth row, second column from the right: 八しまあふぎ |

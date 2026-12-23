@@ -10,3 +10,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-usagi` name | 토끼 셋 | 三つ兎 (みつうさぎ) | Three rabbits |
 | `nami-ni-usagi` name | 물결 속 토끼 | 波に兎 (なみにうさぎ) | Rabbit in waves |
 | `tachi-nami-ni-usagi` name | 세운 파도 속 토끼 | 立ち波に兎 (たちなみにうさぎ) | Rabbit in standing waves |
+| `hana-usagi` name | 하나우사기 토끼 | 花兎 (はなうさぎ) | Hana-usagi rabbits |

@@ -13,3 +13,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mutsu-kan` name | Six rubans enroulés | 六つ環 (むつかん) | Six curled bands |
 | `kan-wa-tsunagi` name | Rubans enroulés reliés | 環輪つなぎ (かんわつなぎ) | Linked curled bands |
 | `yotsu-kara-kan-bishi` name | Losange de quatre rubans enroulés chinois | 四つ唐環菱 (よつからかんびし) | Lozenge of four Kara bands |
+| `ireko-kan-izutsu` name | Margelle dans des rubans enroulés emboîtés | 入れ子環井筒 (いれこかんいづつ) | Well curb in nested rings |

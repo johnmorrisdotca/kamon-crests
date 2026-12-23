@@ -9,3 +9,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `nihon-take` name | 两根竹竿 | 二本竹 (にほんたけ) | Two bamboo stalks |
 | `wakatake-no-maru` name | 嫩竹围成的圆 | 若竹の丸 (わかたけのまる) | Young bamboo roundel |
 | `daki-take-no-maru` name | 相抱的竹子围成的圆 | 抱き竹の丸 (だきたけのまる) | Embracing bamboo roundel |
+| `sendai-zasa` name | 仙台竹雀 | 仙台笹 (せんだいざさ) | Sendai bamboo and sparrows |

@@ -30,6 +30,15 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tobi-zuru` name | 飛び鶴 (とびづる) | Flying crane |
 | `tobi-zuru` construction | 重ねた胸の羽の両側に同じ形の翼を広げます。その上に先のとがった尾羽を開き、曲がった足を二本伸ばします。羽のすき間は同じ幅です。 | Spread matching wings around the layered breast. Above it, fan pointed tail feathers and extend two curved legs. Cut the feather divisions in one paper width. |
 | `tobi-zuru` source, place | 右頁、三段目、右から二列目「飛鶴」 | right page, third row, second column from the right: 飛鶴 |
+| `chuwa-ni-nanbu-zuru` name | 中輪に南部鶴 (ちゅうわになんぶづる) | Nanbu cranes in a medium ring |
+| `chuwa-ni-nanbu-zuru` construction | 中輪の中で、二羽の鶴が向かい合います。くちばしを並べて下げ、胸に小さなうろこ模様があり、上げた翼が輪に沿います。 | Two cranes stand face to face inside a medium ring. Their bills hang down side by side, rows of small scales mark their breasts, and their raised wings follow the ring. |
+| `chuwa-ni-nanbu-zuru` source, place | 左頁、二段目、右から四列目「中わニ南部つる」 | left page, second row, fourth column from the right: 中わニ南部つる |
+| `mukai-zuru` name | 向かい鶴 (むかいづる) | Facing cranes |
+| `mukai-zuru` construction | 二羽の鶴が向かい合い、くちばしで小さな枝を一本くわえます。翼の先と尾が上と下で交わり、全体で円を作ります。 | Two cranes stand face to face and hold one small sprig between their bills. Their wings and tails cross at the top and the bottom and fill a circle. |
+| `mukai-zuru` source, place | 右頁、一段目、右から二列目「向ひ鶴」 | right page, first row, second column from the right: 向ひ鶴 |
+| `tsuru-bishi` name | 鶴菱 (つるびし) | Crane lozenge |
+| `tsuru-bishi` construction | 二羽の鶴が胸を合わせ、一羽を半回転させるともう一羽に重なります。間を一本の曲がった線で分け、広げた翼で菱の形を作ります。 | Two cranes lie breast to breast, one the other turned half round. One curved line parts them, and their spread wings fill the two halves of a lozenge. |
+| `tsuru-bishi` source, place | 右頁、一段目、右から三列目「鶴びし」 | right page, first row, third column from the right: 鶴びし |
 | `mitsu-uroko-zuru` name | 三つ鱗鶴 (みつうろこづる) | Three-scale crane |
 | `mitsu-uroko-zuru` construction | 先のとがった鶴の翼を三角に三つ配します。翼の下に曲がった首と左向きの頭を出し、翼の先に細い筋を入れます。 | Set three pointed crane wings in a triangle. Each has one curved neck and a small head facing left below the wing's base, with a fine stroke inside the point. |
 | `mitsu-uroko-zuru` source, place | 右頁、四段目、右から一列目「三ッうろこ鶴」（寸法を測り、コンパスと定規で描いたもの） | right page, row 4, first column from the right: 三ッうろこ鶴 (measured, and drawn with compass and ruler) |

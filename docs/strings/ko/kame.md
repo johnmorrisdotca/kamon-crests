@@ -10,3 +10,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kawari-kame-no-maru` name | 변형 거북의 원형 | 変わり亀の丸 (かわりかめのまる) | Variant turtle circle |
 | `horai-kame` name | 봉래 거북 | 蓬莱亀 (ほうらいがめ) | Hōrai turtle |
 | `oikake-futatsu-kame` name | 서로 뒤쫓는 거북 둘 | 追い掛け二つ亀 (おいかけふたつがめ) | Two chasing turtles |
+| `mitsu-kame-no-maru` name | 거북 셋의 원형 | 三つ亀の丸 (みつかめのまる) | Three turtles roundel |

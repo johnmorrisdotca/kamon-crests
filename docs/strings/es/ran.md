@@ -10,3 +10,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mamuki-ran` name | Orquídea de frente | 真向き蘭 (まむきらん) | Front-facing orchid |
 | `ran-no-maru` name | Círculo de orquídea | 蘭の丸 (らんのまる) | Orchid round |
 | `mitsu-ran` name | Tres orquídeas | 三つ蘭 (みつらん) | Three orchids |
+| `mitsuwari-ran` name | Orquídea dividida en tres partes | 三つ割り蘭 (みつわりらん) | Three-part orchid |

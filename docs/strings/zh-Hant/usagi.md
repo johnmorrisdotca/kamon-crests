@@ -10,3 +10,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-usagi` name | 三隻兔 | 三つ兎 (みつうさぎ) | Three rabbits |
 | `nami-ni-usagi` name | 浪間兔 | 波に兎 (なみにうさぎ) | Rabbit in waves |
 | `tachi-nami-ni-usagi` name | 直立波浪間的兔 | 立ち波に兎 (たちなみにうさぎ) | Rabbit in standing waves |
+| `hana-usagi` name | 花兔 | 花兎 (はなうさぎ) | Hana-usagi rabbits |
