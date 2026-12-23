@@ -20,7 +20,7 @@ export const mamezoBishi = defineCrest({
     ...SHINSEN_MONCHO,
     frame: 30,
     place: { en: "left page, second row, first column from the right: まめぞうひし", ja: "左頁、二段目、右から一列目「まめぞうひし」" },
-    read: "2026-12-23",
+    read: "2026-12-22",
     measured: true,
   },
   build: mamezoBishiBuild,
