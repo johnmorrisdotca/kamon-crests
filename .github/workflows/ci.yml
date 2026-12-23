@@ -48,6 +48,10 @@ jobs:
         env:
           KAMON_TEST_PORT: 8451
         run: pnpm exec playwright test
+      # Last: it builds the site again.
+      - name: Every way to use it (a script tag, an iframe, Node, TypeScript, Vite, React, Vue, Svelte, Angular), from the package as npm packs it
+        timeout-minutes: 15
+        run: pnpm test:usage
   package:
     runs-on: ${{ matrix.os }}
     strategy:

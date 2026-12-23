@@ -17,4 +17,11 @@ description: パッチ、マイナー、メジャーの各バージョンで変�
 
 家紋ごとに `revision`（1、2、3と増える改訂番号）と `revisedIn`（現在の図が初めて入ったバージョン）があります。どちらも家紋のレコードに入り、`@johnmorrisdotca/kamon-crests/revisions.json` にはすべての履歴があります。
 
+```ts
+import { manifest } from "@johnmorrisdotca/kamon-crests/manifest";
+
+const record = manifest("janome");
+console.log(record?.revision, record?.revisedIn); // 1 "0.1.0"
+```
+
 ページ上の家紋を今とまったく同じ姿で表示し続けたい場合は、範囲や `@1` で指定する代わりに、バージョンを固定してください（`"@johnmorrisdotca/kamon-crests": "1.0.0"`、CDN のアドレスでは `kamon-crests@1.0.0`）。以前のバージョンは npm と CDN に残ります。パッケージ自体には以前の図は入っていません。

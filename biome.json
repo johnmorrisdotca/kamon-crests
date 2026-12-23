@@ -33,6 +33,10 @@
     {
       "includes": ["demo/**/*.ts"],
       "javascript": { "globals": ["familyHelp", "familyLanguage"] }
+    },
+    {
+      "includes": ["examples/**/*.svelte", "examples/**/*.vue"],
+      "linter": { "rules": { "correctness": { "noUnusedVariables": "off", "noUnusedImports": "off" } } }
     }
   ]
 }
