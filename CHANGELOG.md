@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **楓桐 (`kaede-kiri`).** Four maple leaves are set out in the shape of a paulownia crest. Vectorised from frame 45 of the 1892 crest book. 四枚の楓の葉を、桐紋の形に並べた紋です。1892年の紋帳の45コマから描き起こしました。
+
 ## [1.26.0] - 2026-12-23
 
 ### Added
