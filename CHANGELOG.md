@@ -25,6 +25,7 @@ All notable changes to this project are written here. The format follows
 - **雪輪形半鐘 (`yukiwa-gata-hansho`).** A small hanging bell with petals on its shoulders and a wide rim cut like a snow ring. Measured from frame 8 of the 1892 crest book. 肩に花びらをかぶせ、広がった裾の縁を雪輪の形にした半鐘の紋です。1892年の紋帳の8コマを測って描きました。
 - **違い羽箒 (`chigai-haboki`).** Two feather brushes with round knobs and looped cords cross like an X. Measured from frame 7 of the 1892 crest book. 丸い玉と紐の付いた羽箒を二本、Xの字に交差させた紋です。1892年の紋帳の7コマを測って描きました。
 - **抱き羽箒 (`daki-haboki`).** Two feather brushes curve toward each other and fill a circle. Measured from frame 7 of the 1892 crest book. 二本の羽箒を左右から抱き合わせ、円の形にした紋です。1892年の紋帳の7コマを測って描きました。
+- **丸に葉敷き枝牡丹 (`maru-ni-hashiki-eda-botan`).** An open peony stands on a straight stem over two spread leaves inside a ring. Measured from frame 9 of the 1892 crest book. 輪の中に、牡丹の花を一輪立て、その下に葉を二枚敷くように広げた紋です。1892年の紋帳の9コマを測って描きました。
 
 ### Fixed
 
