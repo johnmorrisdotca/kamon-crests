@@ -1036,7 +1036,7 @@
   {"frame": 37, "page": "L", "row": 3, "col": 3, "label": "丸に九まい笹くづし", "name": "丸に九枚笹崩し", "reading": "まるにくまいささくずし", "family": "笹", "labelConfidence": "sure", "ourId": "maru-ni-kumai-zasa-kuzushi"},
   {"frame": 37, "page": "L", "row": 3, "col": 4, "label": "ささひし", "name": "笹菱", "reading": "ささびし", "family": "笹", "labelConfidence": "sure", "ourId": "sasa-bishi"},
   {"frame": 37, "page": "L", "row": 4, "col": 1, "label": "たばねさくら", "name": "束ね桜", "reading": "たばねざくら", "family": "桜", "labelConfidence": "sure", "ourId": "tabane-zakura"},
-  {"frame": 37, "page": "L", "row": 4, "col": 2, "label": "笹竹の丸", "name": "笹竹の丸", "reading": "ささたけのまる", "family": "笹", "labelConfidence": "sure", "ourId": null},
+  {"frame": 37, "page": "L", "row": 4, "col": 2, "label": "若竹の丸", "name": "若竹の丸", "reading": "わかたけのまる", "family": "笹", "labelConfidence": "likely", "ourId": null},
   {"frame": 37, "page": "L", "row": 4, "col": 3, "label": "むすびささ", "name": "結び笹", "reading": "むすびささ", "family": "笹", "labelConfidence": "sure", "ourId": "musubi-sasa"},
   {"frame": 37, "page": "L", "row": 4, "col": 4, "label": "丸に九枚笹", "name": "丸に九枚笹", "reading": "まるにくまいざさ", "family": "笹", "labelConfidence": "sure", "ourId": "maru-ni-kumai-zasa"},
   {"frame": 38, "page": "R", "row": 1, "col": 1, "label": "ゆきもちくまざさ", "name": "雪持ち熊笹", "reading": "ゆきもちくまざさ", "family": "笹", "labelConfidence": "sure", "ourId": "yukimochi-kuma-zasa"},
