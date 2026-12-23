@@ -105,6 +105,7 @@ export const ikedaCho = defineCrest({
     en: "Three butterflies sit round one large circle with their heads to the middle, each a third of a turn from the next and touching at the wing tips. Each wing has a scalloped edge, three dots, two veins and a line parting it from the hindwing. Two feelers follow the circle from the eyes and curl inward at their ends.",
     ja: "大きな円のまわりに三羽の蝶を置き、頭を中心へ向けます。三羽は円を三等分した位置にあり、羽の先が隣どうしで出会います。羽の縁は弧をつないだ形で、点を三つ、筋を二本入れ、後ろの羽との間に白い線を残します。目から伸びる二本の触角は円に沿い、先を内側へ巻きます。",
   },
+  placementBuild: { module: new URL("./drawn/ikeda-cho.ts", import.meta.url), export: "ikedaChoBuild" },
   build: ikedaChoBuild,
 });
 
