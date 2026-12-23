@@ -1715,3 +1715,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 割り矢 (`wari-ya`) was vectorised from [frame 29 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/29) (left page, second row, third column from the right, わり矢), read on 2026-12-23. 1892年の紋帳29コマ（左頁、二段目、右から三列目「わり矢」）を2026年12月23日に読み、図の線を描き起こしました。
 
 松葉ちちりん (`matsuba-chichirin`) was vectorised from [frame 31 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/31) (right page, third row, first column from the right, まつ葉ちゝりん), read on 2026-12-23. 1892年の紋帳31コマ（右頁、三段目、右から一列目「まつ葉ちゝりん」）を2026年12月23日に読み、図の線を描き起こしました。
+
+二つ松葉ちちりん (`futatsu-matsuba-chichirin`) was vectorised from [frame 31 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/31) (right page, third row, second column from the right, 二ツまつばちゝりん), read on 2026-12-23. 1892年の紋帳31コマ（右頁、三段目、右から二列目「二ツまつばちゝりん」）を2026年12月23日に読み、図の線を描き起こしました。
