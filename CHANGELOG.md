@@ -8,6 +8,15 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **花梶 (`hana-kaji`).** A flower of five broad, folded petals with twelve seeds in the middle. Vectorised from frame 17 of the 1892 crest book. ひだのある広い花びら五枚の中央に、十二の種が並ぶ花の紋です。1892年の紋帳の17コマから描き起こしました。
+- **鬼梶の葉菱 (`oni-kaji-no-ha-bishi`).** A sharp-toothed paper-mulberry leaf spreads into a lozenge. Vectorised from frame 17 of the 1892 crest book. ぎざぎざの鋭い梶の葉が、菱の形に広がる紋です。1892年の紋帳の17コマから描き起こしました。
+- **鬼梶の葉 (`oni-kaji-no-ha`).** A paper-mulberry leaf with deep lobes and sharp teeth. Vectorised from frame 17 of the 1892 crest book. 切れ込みが深く、ふちの鋭い梶の葉の紋です。1892年の紋帳の17コマから描き起こしました。
+- **細輪に三つ杜若 (`hosowa-ni-mitsu-kakitsubata`).** Three irises stand round the centre inside a thin ring. Vectorised from frame 17 of the 1892 crest book. 細輪の中に、三輪の杜若が並ぶ紋です。1892年の紋帳の17コマから描き起こしました。
+- **三つ亀の丸 (`mitsu-kame-no-maru`).** Three long-tailed turtles follow each other round a circle. Vectorised from frame 19 of the 1892 crest book. 毛の長い三匹の亀が、円を描いて互いを追う紋です。1892年の紋帳の19コマから描き起こしました。
+- **向かい鶴 (`mukai-zuru`).** Two cranes face each other with one sprig between their bills. Vectorised from frame 22 of the 1892 crest book. 二羽の鶴が向かい合い、小さな枝を一つくわえる紋です。1892年の紋帳の22コマから描き起こしました。
+- **中輪に南部鶴 (`chuwa-ni-nanbu-zuru`).** Two cranes stand face to face inside a medium ring. Vectorised from frame 21 of the 1892 crest book. 中輪の中で、二羽の鶴が向かい合う紋です。1892年の紋帳の21コマから描き起こしました。
+- **鶴菱 (`tsuru-bishi`).** Two cranes lie breast to breast and fill a lozenge with their wings. Vectorised from frame 22 of the 1892 crest book. 胸を合わせた二羽の鶴が、翼で菱の形を作る紋です。1892年の紋帳の22コマから描き起こしました。
+- **えばら三つ鶴 (`ebara-mitsu-zuru`).** Three cranes, each with a small sprig in its bill, follow each other round a circle. Vectorised from frame 22 of the 1892 crest book. 小さな枝をくわえた三羽の鶴が、円を描いて互いを追う紋です。1892年の紋帳の22コマから描き起こしました。
 - **`withoutGuides`, `sameStep` and `sameSecond` in `/animate`.** `withoutGuides(construction)` gives the steps that are played with the guides off; `sameStep` and `sameSecond` find the step or the second with the same ink on the page when the guides are switched. `/animate` に `withoutGuides`、`sameStep`、`sameSecond` を加えました。`withoutGuides(construction)` は補助線なしで再生する手順を返します。`sameStep` は手順を、`sameSecond` は秒数を返します。どちらも、補助線のオン・オフを切り替えたときに、描いた墨が変わらない位置です。
 - **中入り五つ金輪 (`itsutsu-kanawa-naka`).** Five equal rings link together, one of them in the middle. Measured from frame 16 of the 1892 crest book. 同じ大きさの金輪を五つ、一つを中央に置いて組んだ紋です。1892年の紋帳の16コマから測って描きました。
 - **糸付き糸巻 (`itotsuki-itomaki`).** Four flat hanks of thread cross on a square spool. Measured from frame 7 of the 1892 crest book. 四角い糸巻に、平たい糸の束を四つ組んだ紋です。1892年の紋帳の7コマから測って描きました。
