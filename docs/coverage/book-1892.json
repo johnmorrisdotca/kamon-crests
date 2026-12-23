@@ -304,7 +304,7 @@
   {"frame": 14, "page": "L", "row": 4, "col": 3, "label": "ひしワちがひ", "name": "菱輪違い", "reading": "ひしわちがい", "family": "輪違い", "labelConfidence": "sure", "ourId": "hishi-wachigai"},
   {"frame": 14, "page": "L", "row": 4, "col": 4, "label": "むすびワちがひ", "name": "結び輪違い", "reading": "むすびわちがい", "family": "輪違い", "labelConfidence": "sure", "ourId": "musubi-wachigai"},
   {"frame": 15, "page": "R", "row": 1, "col": 1, "label": "三ッわちがひ", "name": "三つ輪違い", "reading": "みつわちがい", "family": "輪違い", "labelConfidence": "sure", "ourId": "mitsu-wari-wachigai"},
-  {"frame": 15, "page": "R", "row": 1, "col": 2, "label": "片毛ワらび丸", "name": "片毛蕨丸", "reading": "かたげわらびまる", "family": "蕨", "labelConfidence": "likely", "ourId": null},
+  {"frame": 15, "page": "R", "row": 1, "col": 2, "label": "片手わらび丸", "name": "片手蕨丸", "reading": "かたてわらびまる", "family": "蕨", "labelConfidence": "sure", "ourId": null},
   {"frame": 15, "page": "R", "row": 1, "col": 3, "label": "三ッワリワらび", "name": "三つ割り蕨", "reading": "みつわりわらび", "family": "蕨", "labelConfidence": "sure", "ourId": "mitsuwari-warabi"},
   {"frame": 15, "page": "R", "row": 1, "col": 4, "label": "五ッ雪輪", "name": "五つ雪輪", "reading": "いつつゆきわ", "family": "雪輪", "labelConfidence": "sure", "ourId": "itsutsu-yukiwa"},
   {"frame": 15, "page": "R", "row": 2, "col": 1, "label": "丸に輪ちがひ", "name": "丸に輪違い", "reading": "まるにわちがい", "family": "輪違い", "labelConfidence": "sure", "ourId": "maru-ni-wachigai"},
