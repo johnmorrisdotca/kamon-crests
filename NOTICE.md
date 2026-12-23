@@ -1607,3 +1607,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 石竹蝶 (`sekichiku-cho`) was vectorised from [frame 45 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/45) (right page, second row, fourth column from the right, 石竹てふ), read on 2026-12-22. 1892年の紋帳45コマ（右頁、二段目、右から四列目「石竹てふ」）を2026年12月22日に読み、図の線を描き起こしました。
 
 真の大根 (`shin-no-daikon`) was vectorised from [frame 20 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/20) (left page, fourth row, fourth column from the right, 真のだいこん), read on 2026-12-22. 1892年の紋帳20コマ（左頁、四段目、右から四列目「真のだいこん」）を2026年12月22日に読み、図の線を描き起こしました。
+
+三つ蓮華 (`mitsu-renge`) was vectorised from [frame 21 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/21) (left page, fourth row, third column from the right, 三ッれんげ), read on 2026-12-22. 1892年の紋帳21コマ（左頁、四段目、右から三列目「三ッれんげ」）を2026年12月22日に読み、図の線を描き起こしました。
