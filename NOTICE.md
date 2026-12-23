@@ -1699,3 +1699,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 仙台笹 (`sendai-zasa`) was vectorised from [frame 38 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/38) (right page, first row, third column from the right, 仙台ささ), read on 2026-12-23. 1892年の紋帳38コマ（右頁、一段目、右から三列目「仙台ささ」）を2026年12月23日に読み、図の線を描き起こしました。
 
 落葉船 (`ochiba-bune`) was vectorised from [frame 32 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/32) (left page, fourth row, third column from the right, おちば船), read on 2026-12-23. 1892年の紋帳32コマ（左頁、四段目、右から三列目「おちば船」）を2026年12月23日に読み、図の線を描き起こしました。
+
+公家烏帽子 (`kuge-eboshi`) was vectorised from [frame 42 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/42) (left page, fourth row, fourth column from the right, 公家ゑぼし), read on 2026-12-23. 1892年の紋帳42コマ（左頁、四段目、右から四列目「公家ゑぼし」）を2026年12月23日に読み、図の線を描き起こしました。
