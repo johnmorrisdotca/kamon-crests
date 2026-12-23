@@ -158,7 +158,7 @@
   {"frame": 10, "page": "R", "row": 4, "col": 1, "label": "糸ワニ細三ッ星", "name": "糸輪に細三つ星", "reading": "いとわにほそみつぼし", "family": "星", "labelConfidence": "sure", "ourId": "itowa-ni-hoso-mitsu-boshi"},
   {"frame": 10, "page": "R", "row": 4, "col": 2, "label": "いんよう七ッほし", "name": "陰陽七つ星", "reading": "いんようななつぼし", "family": "星", "labelConfidence": "sure", "ourId": "inyo-nanatsu-boshi"},
   {"frame": 10, "page": "R", "row": 4, "col": 3, "label": "結び九曜", "name": "結び九曜", "reading": "むすびくよう", "family": "九曜", "labelConfidence": "sure", "ourId": "musubi-kuyo"},
-  {"frame": 10, "page": "R", "row": 4, "col": 4, "label": "桐に鳳凰", "name": "桐に鳳凰", "reading": "きりにほうおう", "family": "鳳凰", "labelConfidence": "sure", "ourId": null},
+  {"frame": 10, "page": "R", "row": 4, "col": 4, "label": "桐にほうわう", "name": "桐に鳳凰", "reading": "きりにほうおう", "family": "鳳凰", "labelConfidence": "sure", "ourId": null},
   {"frame": 10, "page": "L", "row": 1, "col": 1, "label": "鳳凰", "name": "鳳凰", "reading": "ほうおう", "family": "鳳凰", "labelConfidence": "sure", "ourId": "hoo"},
   {"frame": 10, "page": "L", "row": 1, "col": 2, "label": "二ッ帆ともゑ", "name": "二つ帆巴", "reading": "ふたつほどもえ", "family": "帆", "labelConfidence": "sure", "ourId": "futatsu-ho-tomoe"},
   {"frame": 10, "page": "L", "row": 1, "col": 3, "label": "丸に瓶子", "name": "丸に瓶子", "reading": "まるにへいし", "family": "瓶子", "labelConfidence": "sure", "ourId": "maru-ni-heishi"},
