@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **三つ組み鍬形 (`mitsugumi-kuwagata`).** Three pairs of helmet horns interlock like links round an open centre. Vectorised from frame 27 of the 1892 crest book. 三つの鍬形が、中央をあけて輪のように組み合う紋です。1892年の紋帳の27コマから描き起こしました。
+
 ## [1.25.0] - 2026-12-23
 
 ### Added

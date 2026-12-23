@@ -714,7 +714,7 @@
   {"frame": 27, "page": "L", "row": 3, "col": 1, "label": "くワんひし", "name": "環菱", "reading": "かんびし", "family": "環", "labelConfidence": "sure", "ourId": "kan-bishi"},
   {"frame": 27, "page": "L", "row": 3, "col": 2, "label": "四ッ唐くワんひし", "name": "四つ唐環菱", "reading": "よつからかんびし", "family": "環", "labelConfidence": "sure", "ourId": "yotsu-kara-kan-bishi"},
   {"frame": 27, "page": "L", "row": 3, "col": 3, "label": "入子くワん井づつ", "name": "入れ子環井筒", "reading": "いれこかんいづつ", "family": "井筒", "labelConfidence": "sure", "ourId": null},
-  {"frame": 27, "page": "L", "row": 3, "col": 4, "label": "三ッ組くちなし", "name": "三つ組み梔子", "reading": "みつぐみくちなし", "family": "梔子", "labelConfidence": "sure", "ourId": null},
+  {"frame": 27, "page": "L", "row": 3, "col": 4, "label": "三ッ組くわ形", "name": "三つ組み鍬形", "reading": "みつぐみくわがた", "family": "鍬形", "labelConfidence": "sure", "ourId": null},
   {"frame": 27, "page": "L", "row": 4, "col": 1, "label": "五ッくワん", "name": "五つ環", "reading": "いつつかん", "family": "環", "labelConfidence": "sure", "ourId": "itsutsu-kan"},
   {"frame": 27, "page": "L", "row": 4, "col": 2, "label": "六ッ環", "name": "六つ環", "reading": "むつかん", "family": "環", "labelConfidence": "sure", "ourId": "mutsu-kan"},
   {"frame": 27, "page": "L", "row": 4, "col": 3, "label": "三ッくるみ", "name": "三つ胡桃", "reading": "みつくるみ", "family": "胡桃", "labelConfidence": "sure", "ourId": "mitsu-kurumi"},

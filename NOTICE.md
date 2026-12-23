@@ -1599,3 +1599,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 鳳凰の丸 (`hoo-no-maru`) was vectorised from [frame 10 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/10) (left page, second row, first column from the right, 鳳凰の丸), read on 2026-12-22. 1892年の紋帳10コマ（左頁、二段目、右から一列目「鳳凰の丸」）を2026年12月22日に読み、図の線を描き起こしました。
 
 桐に鳳凰 (`kiri-ni-hoo`) was vectorised from [frame 10 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/10) (right page, fourth row, fourth column from the right, 桐にほうわう), read on 2026-12-22. 1892年の紋帳10コマ（右頁、四段目、右から四列目「桐にほうわう」）を2026年12月22日に読み、図の線を描き起こしました。
+
+三つ組み鍬形 (`mitsugumi-kuwagata`) was vectorised from [frame 27 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/27) (left page, third row, fourth column from the right, 三ッ組くわ形), read on 2026-12-22. 1892年の紋帳27コマ（左頁、三段目、右から四列目「三ッ組くわ形」）を2026年12月22日に読み、図の線を描き起こしました。
