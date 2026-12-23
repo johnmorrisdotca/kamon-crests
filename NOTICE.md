@@ -1559,3 +1559,29 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 源氏蝶 (`genji-cho`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (right page, fourth row, third column from the right, 源氏てふ), read on 2026-12-22. 1892年の紋帳34コマ（右頁、四段目、右から三列目「源氏てふ」）を2026年12月22日に読み、寸法を測りました。
 
 三つ寄せ蝶 (`mitsu-yose-cho`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (left page, first row, second column from the right, 三ッよせてふ), read on 2026-12-22. 1892年の紋帳34コマ（左頁、一段目、右から二列目「三ッよせてふ」）を2026年12月22日に読み、寸法を測りました。
+
+葉牡丹 (`ha-botan`) was vectorised from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (left page, first row, third column from the right, 葉ぼたん), read on 2026-12-22. 1892年の紋帳9コマ（左頁、一段目、右から三列目「葉ぼたん」）を2026年12月22日に読み、図の線を描き起こしました。
+
+枝牡丹 (`eda-botan`) was vectorised from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (right page, fourth row, third column from the right, 枝ぼたん), read on 2026-12-22. 1892年の紋帳9コマ（右頁、四段目、右から三列目「枝ぼたん」）を2026年12月22日に読み、図の線を描き起こしました。
+
+牡丹枝丸 (`botan-eda-maru`) was vectorised from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (right page, second row, third column from the right, 牡丹枝丸), read on 2026-12-22. 1892年の紋帳9コマ（右頁、二段目、右から三列目「牡丹枝丸」）を2026年12月22日に読み、図の線を描き起こしました。
+
+仙台牡丹 (`sendai-botan`) was vectorised from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (left page, first row, second column from the right, 仙台ぼたん), read on 2026-12-22. 1892年の紋帳9コマ（左頁、一段目、右から二列目「仙台ぼたん」）を2026年12月22日に読み、図の線を描き起こしました。
+
+近衛牡丹 (`konoe-botan`) was vectorised from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (right page, fourth row, fourth column from the right, 近衛ぼたん), read on 2026-12-22. 1892年の紋帳9コマ（右頁、四段目、右から四列目「近衛ぼたん」）を2026年12月22日に読み、図の線を描き起こしました。
+
+利休牡丹 (`rikyu-botan`) was vectorised from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (left page, second row, third column from the right, 利休ぼたん), read on 2026-12-22. 1892年の紋帳9コマ（左頁、二段目、右から三列目「利休ぼたん」）を2026年12月22日に読み、図の線を描き起こしました。
+
+三つ蘭 (`mitsu-ran`) was vectorised from [frame 24 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/24) (left page, second row, first column from the right, 三ッらん), read on 2026-12-22. 1892年の紋帳24コマ（左頁、二段目、右から一列目「三ッらん」）を2026年12月22日に読み、図の線を描き起こしました。
+
+真向き蘭 (`mamuki-ran`) was vectorised from [frame 24 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/24) (right page, third row, fourth column from the right, 真向らん), read on 2026-12-22. 1892年の紋帳24コマ（右頁、三段目、右から四列目「真向らん」）を2026年12月22日に読み、図の線を描き起こしました。
+
+向かい牡丹 (`mukai-botan`) was vectorised from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (left page, third row, third column from the right, むかひ牡丹), read on 2026-12-22. 1892年の紋帳9コマ（左頁、三段目、右から三列目「むかひ牡丹」）を2026年12月22日に読み、図の線を描き起こしました。
+
+抱き菊の葉 (`daki-kiku-no-ha`) was vectorised from [frame 40 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/40) (right page, first row, first column from the right, だききくの葉), read on 2026-12-22. 1892年の紋帳40コマ（右頁、一段目、右から一列目「だききくの葉」）を2026年12月22日に読み、図の線を描き起こしました。
+
+枝一葉牡丹 (`eda-ichiyo-botan`) was vectorised from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (left page, second row, second column from the right, 一葉ぼたん), read on 2026-12-22. 1892年の紋帳9コマ（左頁、二段目、右から二列目「一葉ぼたん」）を2026年12月22日に読み、図の線を描き起こしました。
+
+糸輪に絵牡丹 (`itowa-ni-e-botan`) was vectorised from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (left page, fourth row, second column from the right, 糸ワニゑぼたん), read on 2026-12-22. 1892年の紋帳9コマ（左頁、四段目、右から二列目「糸ワニゑぼたん」）を2026年12月22日に読み、図の線を描き起こしました。
+
+葉付き京菊 (`hatsuki-kyo-giku`) was vectorised from [frame 39 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/39) (left page, third row, third column from the right, きやう菊), read on 2026-12-22. 1892年の紋帳39コマ（左頁、三段目、右から三列目「きやう菊」）を2026年12月22日に読み、図の線を描き起こしました。
