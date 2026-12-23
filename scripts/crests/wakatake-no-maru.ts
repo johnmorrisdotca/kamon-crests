@@ -8,7 +8,7 @@ export const wakatakeNoMaru = defineCrest({
   reading: "わかたけのまる",
   romaji: "wakatake no maru",
   frame: "none",
-  motifs: [{ motif: "bamboo", count: 1, arrangement: "roundel" }],
+  motifs: [{ motif: "bamboo", count: 1, arrangement: "single" }],
   families: [],
   aliases: ["若竹の丸"],
   construction: {
