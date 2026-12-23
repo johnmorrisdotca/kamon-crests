@@ -1046,6 +1046,42 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 82 guides, 7 shapes, 121 steps.
 
+## Three water plantains in a round · 三つ沢瀉の丸 (`mitsu-omodaka-no-maru`)
+
+Three water plantain leaves stand round a solid disc, a third of a turn apart, and the tips of their long lobes meet. Three stalks run from the disc to each leaf. From the two outer notches of each leaf a curved sprig follows the round, with a flower at its end, three flowers outside it and two inside; a white line parts the sprig from the leaf. One leaf is struck with its stalks and sprigs and then turned by exact thirds.
+
+丸い中心のまわりに、三枚の沢瀉の葉を3分の1回転ずつ回して置き、長い裂片の先どうしを合わせます。中心からそれぞれの葉へ、茎を三本ずつ伸ばします。葉の外側の二つの切れ込みから、丸い形に沿って曲がる花の枝を一本ずつ出し、先に一つ、外側に三つ、内側に二つの花を付けます。枝と葉の間は細く白く抜きます。葉一枚を茎と枝と一緒に作図し、3分の1回転ずつ正確に回します。
+
+Measured: Read on the middle of the printed lines, 1.5 pixels of the full-size scan to the unit, about the middle of the disc. The three leaves and six sprigs were turned on to one another and averaged. A leaf's short lobe reaches 95 from the centre, its small round stands at 55, its outer notches 15.7 to each side at 61, and its long tips at 47.5, where they meet the next leaf's. In the print two pairs of tips meet and the lowest pair stands about 6 apart; here all three meet. The upper leaf is printed about 4 left of the middle. The disc is 10.5 in radius, drawn in outline in the print and solid here, with a white line between it and the stalks. A flower is three equal circles; the print's end flowers are larger, as here. The two inner flowers of each sprig were moved out 1 to 2 units to clear the white line. White lines are 1.8 wide.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, left page, first row, second column from the right: 三ッおもだか丸 (左頁、一段目、右から二列目「三ッおもだか丸」); public domain (保護期間満了); read 2026-12-22.
+
+59 guides, 13 shapes, 118 steps.
+
+## Three clustered water plantains · 三つ盛り沢瀉 (`mitsumori-omodaka`)
+
+Three standing water plantains, all upright, one above two. Each has a leaf of three lobes with a white rib in each lobe, a sprig of five small flowers on each side and three stems cut level at the foot. The three plants are the same plant built at three places.
+
+まっすぐ立つ沢瀉を三つ、上に一つ、下に二つ置きます。どれも、三つの裂片に白い葉脈を入れた葉が一枚、小花を五つ付けた枝が左右に一本ずつ、下端をそろえた三本の茎でできています。三つは同じ形で、三か所に同じように作ります。
+
+Measured: Read on the middle of the printed lines, 1.694 pixels of the full-size scan to the unit. The plant is the mean of the cell's three, each side the mean of the two, built as on the package's standing water plantain. From the small round of its leaf the upper tip is 46 above, the lower tips 34.4 to each side and 30.2 below, and the feet 46 below. The upper plant's round stands 50 above the centre and the lower two 47 to each side and 20.5 below. In the print the upper plant has shorter stems (about 42) set closer together, and the lower two longer ones (about 52). A flower is three equal circles in place of the print's packed, lobed outlines. The label's third character is read as 森, mori, written for 盛り: its three parts are each the character for tree, and the book uses mori for three upright figures stacked one above two.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, third row, fourth column from the right: 三ッ森おもだか (右頁、三段目、右から四列目「三ッ森おもだか」); public domain (保護期間満了); read 2026-12-22.
+
+129 guides, 18 shapes, 197 steps.
+
+## Three split arrowheads · 三つ割り沢瀉 (`mitsuwari-omodaka`)
+
+Three split arrowhead leaves stand round a circle, a third of a turn apart. The back of each lies on the rim. One lobe runs along the rim to a tip and the other turns in toward the middle, with a white rib to each from a small white round. Two stalks run along the rim from each leaf to the next, which lies over their ends. From the inner edge of each leaf a sprig of five flowers grows toward the middle. One leaf is struck with its stalks and sprig and then turned by exact thirds.
+
+割った沢瀉の葉を三枚、円の中に3分の1回転ずつ回して置きます。葉の背は円の縁に重なります。一つの裂片は縁に沿って先まで伸び、もう一つは内側へ曲がります。縁の近くの小さな白い丸から、それぞれの先へ白い葉脈を引きます。葉と葉の間には、縁に沿って二本の茎を通し、端は次の葉の下に入れます。葉の内側の縁からは、五つの花を付けた枝が中央へ伸びます。葉一枚を茎と枝と一緒に作図し、3分の1回転ずつ正確に回します。
+
+Measured: Read on the middle of the printed lines, 1.6 pixels of the full-size scan to the unit; the print's circle is 94.5 in radius and is 96 here. The three leaves were turned on to one another and averaged. The inner tips are printed 39 to 50 from the centre and stand at 44 here; the notch stands at 65, and the inner tips and sprigs are up to about 10 units from single printed ones. The four printed lines between the leaves are read as two stalks with white between them, as on the split arrowhead of the same page (ワリおもだか, fourth row, first column). The small round is printed against the rim and stands just inside it here. A flower is three equal circles. White lines are 2.2 wide.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, left page, second row, first column from the right: 三ッワリ澤瀉 (左頁、二段目、右から一列目「三ッワリ澤瀉」); public domain (保護期間満了); read 2026-12-22.
+
+45 guides, 9 shapes, 85 steps.
+
 ## Front-facing water plantain · 向こう沢瀉 (`muko-omodaka`)
 
 A leaf of three pointed lobes seen from the front, a third of a turn apart, each edge an arc. A thin white rib runs from a small round in the middle to near the tip of each lobe. In each notch between two lobes the tip of a leaf behind shows, a thin white clear of the lobes, with a white rib of its own.
@@ -1181,6 +1217,18 @@ Measured: The 三ッ立ちおもだか of the 1892 crest book (frame 14, left pa
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, left page, first row, first column counted from the right: 三ッ立ちおもだか (three heads on one stalk; measured, and drawn with compass and ruler) (左頁、一段目、右から一列目「三ッ立ちおもだか」（一本の茎に三枚の葉。寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
 65 guides, 14 shapes, 123 steps.
+
+## Water plantain in a stream · 水沢瀉 (`mizu-omodaka`)
+
+A standing water plantain rises from a winding stream. The stream is solid ink in three strands parted by white lines. It comes in from the upper right, bends round at the left and again at the right, and leaves at the lower left, its strands ending one short of another. White ripples lie in the two bends. The plant has one leaf of three lobes, two sprigs of five flowers and three stems. It stands in front of the upper run of the stream, with a white line round its stems.
+
+まっすぐ立つ沢瀉が、曲がりくねった流れの中から伸びます。流れは墨で塗り、白い線で三つの筋に分けます。流れは右上から入り、左で曲がり、右でもう一度曲がって、左下へ抜けます。筋の端は少しずつ長さを変えます。二つの曲がり目には白い波筋を入れます。沢瀉は、三つの裂片のある葉が一枚、五つの花の付いた枝が二本、茎が三本です。茎は流れの上の段の手前に立ち、まわりを細く白く抜きます。
+
+Measured: Read on the middle of the printed lines, 1.675 pixels of the full-size scan to the unit. The leaf's small round stands 3.5 right of the centre and 37 above it, as printed; its upper tip is 58.5 above the round and its lower tips 49.5 to each side and 37.5 below. The leaf, sprigs and stems are built as on the package's standing water plantain, each side the mean of the cell's two. The left sprig is printed more upright than the right one, so single flowers stand up to about 12 units from the print. A flower is three equal circles in place of the print's packed, lobed outlines. The runs of the stream are ruled level at 7.5 to 21.5, 28 to 38.5 and 46.5 to 62 below the centre, and its bends are half circles. The longest strand ends 93 right of the centre, 1 short of the print, so that it stays inside the layout circle. White lines are 1.6 wide in the stream and 1.8 in the leaf. In the print the innermost ripple of the left bend breaks off; here it runs on to the next line.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 14, right page, first row, fourth column from the right: 水沢瀉 (右頁、一段目、右から四列目「水沢瀉」); public domain (保護期間満了); read 2026-12-22.
+
+127 guides, 7 shapes, 193 steps.
 
 ## Maple leaf · 紅葉 (`momiji`)
 
@@ -7745,6 +7793,30 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 143 guides, 7 shapes, 268 steps.
 
+## Genji butterfly · 源氏蝶 (`genji-cho`)
+
+The butterfly is seen from above with its head at the bottom and its tail fanned out at the top. Each forewing has a heart, four round spots, two two-lobed bites in its edge, a double wavy line and four long bars by the body. Behind it are a narrow hindwing, a wing that curls over at its end, and one spreading tail with a scalloped top. The body is two rounded sections with arches inside, and below are the flared head, two ringed eyes and two curling feelers.
+
+頭を下に、尾を上に広げた蝶を、上から見た形です。前の羽には、ハートの形を一つ、丸い点を四つ、縁に二つ山の切れ込みを二か所、波形の線を二本、胴のそばに長い帯を四本入れます。その後ろに、細い羽と、先が巻いた羽と、上の縁が波形の尾を広げます。胴は丸い形を二つ重ね、中に弓形の線を入れます。下には、下が広がった形の頭、輪の目二つ、先を巻いた触角二本を描きます。
+
+Measured: Measured from the frame at its full size. The print's tail leans about 4 degrees to the right and its two sides differ, so each mark is their mean, upright and mirrored. Both printed sides have, in each forewing, one heart, four round spots, two two-lobed bites in the edge, a double wavy line and four double bars. The curl at the top of each middle wing is open to the outside, as on the print's left. In the print the wing's edge line closes the upper bite on both sides; in ours that bite is open.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, right page, fourth row, third column from the right: 源氏てふ (右頁、四段目、右から三列目「源氏てふ」); public domain (保護期間満了); read 2026-12-22.
+
+461 guides, 12 shapes, 955 steps.
+
+## Variant Genji butterfly · 変わり源氏蝶 (`kawari-genji-cho`)
+
+The butterfly is seen from above with its wings spread. Each forewing sweeps up to a point and carries a white border line, five dots, six short strokes and a small double scroll near the body. Behind it the hindwing is a band with three hanging scales, and three long rounded tails fan out below, each with a white line inside. A crown with two side points, two ringed eyes and two curling feelers finish the head.
+
+羽を広げた蝶を上から見た形です。前の羽は先をとがらせて上へ反らせ、縁の白い線、五つの点、短い筋六本、胴のそばの小さな渦二つを入れます。後ろの羽は帯の形で、下向きの丸い形を三つ下げ、その下に先の丸い長い尾を三本ずつ広げ、内側に白い線を入れます。頭には左右にとがった飾りと、輪の目二つと、先を巻いた触角二本をつけます。
+
+Measured: Measured from the frame at its full size, where the butterfly is 294 pixels wide and 288 high. The print's body leans about 2 degrees; here it is upright, and each mark is the mean of the two sides. Each forewing has five dots, as on the left (the right has four and a speck), and six short strokes, as on the left (the right has five). The two dots in the body are drawn level, where the print sets one a little lower.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, right page, second row, fourth column from the right: かはり源氏てふ (右頁、二段目、右から四列目「かはり源氏てふ」); public domain (保護期間満了); read 2026-12-22.
+
+382 guides, 13 shapes, 961 steps.
+
 ## Small butterfly · 小蝶 (`kocho`)
 
 Four rounded wings spread around a pointed body. Four white veins fan out in each upper wing, two in each lower wing, and the antennae end in compass curls above the eyes.
@@ -7756,6 +7828,18 @@ Measured: The wings span about 279 pixels. The small upper body sits close to th
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, right page, row 1, second column from the right: こてふ (measured, and drawn with compass and ruler) (右頁、一段目、右から二列目「こてふ」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
 96 guides, 3 shapes, 146 steps.
+
+## Kōrin butterfly · 光琳蝶 (`korin-cho`)
+
+The butterfly is seen from the side with its wings raised. The tall near forewing has three ringed eyes and two white blades inside a line that follows its edge. The far forewing stands at the left with one eye and two blades, and the hindwing spreads at the right with a second tail behind it and five short lines. One feeler curls above, the other runs under the far wing. Below are the round head with a rolled tongue, three near legs and three thin far ones.
+
+羽を立てた蝶を横から見た形です。背の高い手前の前の羽には、縁に沿う線の内側に輪の目を三つと白い葉の形を二つ入れます。左には輪の目が一つと葉の形が二つある奥の羽、右には短い線が五本ある後ろの羽を広げ、その後ろにもう一つの尾を見せます。触角は一本を上で巻き、もう一本を奥の羽の下に通します。下には舌を巻いた丸い頭、手前の脚三本、奥の細い脚三本を描きます。
+
+Measured: Measured from the frame at its full size, with the small wobbles of the outline smoothed. The paired lines inside each forewing, which nearly close on each other in the print, are drawn as two white blades. The three near legs are one leg set three times and the three far legs one claw set three times, so they do not follow each printed leg exactly.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 33, left page, second row, fourth column from the right: こうりんてふ (左頁、二段目、右から四列目「こうりんてふ」); public domain (保護期間満了); read 2026-12-22.
+
+618 guides, 11 shapes, 1329 steps.
 
 ## Front-view butterfly · 真向き蝶 (`mamuki-cho`)
 
@@ -7845,6 +7929,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 250 guides, 17 shapes, 389 steps.
 
+## Armour butterfly diamond · 鎧蝶菱 (`yoroi-cho-bishi`)
+
+One wing fills half a diamond, its edge cut by four two-lobed bites, with three ringed eyes, two jagged white lines and six short veins. Its mirror makes the other half. Two feelers bend inward from the head and meet under a small opening at the top, and the head, two pointed body sections and a narrow collar lie down the middle.
+
+羽一枚で菱の半分を作り、縁に二つ山の切れ込みを四か所入れます。輪の目を三つ、ぎざぎざの白い線を二本、短い筋を六本入れ、左右に写します。頭から伸びる二本の触角は内側へ曲がって上で合わさり、その上に小さな空きを残します。中央には頭と、二つに分かれた先のとがった胴を縦に並べ、その間に細い帯を置きます。
+
+Measured: Measured from the frame at its full size, where the crest is 315 pixels wide and 249 high. The print leans about 2 degrees; here it is upright. Its two wings are not quite alike, so each mark is the mean of the two sides and the halves are exact mirrors. Each wing keeps the print's four two-lobed bites in its edge, three ringed eyes, double jagged line and six short veins. The eyes beside the head are drawn as clear rings, where the print's right one is blotted.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, right page, third row, fourth column from the right: よろひてふひし (右頁、三段目、右から四列目「よろひてふひし」); public domain (保護期間満了); read 2026-12-22.
+
+248 guides, 10 shapes, 582 steps.
+
 ## Butterflies in a tomoe · 蝶巴 (`cho-domoe`)
 
 Three butterflies turn around the centre. Scalloped, dotted bands follow the outer wings, and arcs cut the veins and draw the two antennae on each butterfly.
@@ -7857,6 +7953,30 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 136 guides, 9 shapes, 236 steps.
 
+## Ikeda butterflies · 池田蝶 (`ikeda-cho`)
+
+Three butterflies sit round one large circle with their heads to the middle, each a third of a turn from the next and touching at the wing tips. Each wing has a scalloped edge, three dots, two veins and a line parting it from the hindwing. Two feelers follow the circle from the eyes and curl inward at their ends.
+
+大きな円のまわりに三羽の蝶を置き、頭を中心へ向けます。三羽は円を三等分した位置にあり、となりの蝶と羽の先がふれ合います。羽の縁は弧をつないだ形で、点を三つ、筋を二本入れ、後ろの羽との間に白い線を残します。目から伸びる二本の触角は円に沿い、先を内側へ巻きます。
+
+Measured: Measured from the frame at its full size. The clearest butterfly, the lower one, gives the unit, with each mark the mean of its two sides, and it is turned by exact thirds round an opening 52 units in radius. The upper two of the print stand 6 to 13 degrees off those thirds. The dots are all solid white, where a few of the print's are rings.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, right page, first row, first column from the right: 池田てふ (右頁、一段目、右から一列目「池田てふ」); public domain (保護期間満了); read 2026-12-22.
+
+87 guides, 33 shapes, 360 steps.
+
+## Three small butterflies · 三つ小蝶 (`mitsu-kocho`)
+
+Three small butterflies sit round an open middle with their heads inward, each a third of a turn from the next, their wing tips close but not touching. Each has two plain pointed forewings with straight edges, two short hindwings, a round head with two ringed eyes, and a pointed body with one white line down it. Two feelers curl inward from the eyes.
+
+三羽の小さな蝶を、円を三等分した位置に、頭を中へ向けて置きます。真ん中は広く空け、となり合う羽の先は、ふれる寸前まで近づけます。前の羽は模様のない、先のとがった形で、後ろに短い羽がつきます。丸い頭に輪の目を二つ、先のとがった胴に白い線を一本入れ、目から伸びる二本の触角は先を内側へ巻きます。
+
+Measured: Measured from the frame at its full size. The three printed butterflies differ a little, so one is drawn from their mean, with its two sides alike, and turned by exact thirds. The cell's border cuts the lower hindwings, so those follow the upper two. Neighbouring wing tips come close without meeting, as printed.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, right page, fourth row, fourth column from the right: 三ッこてふ (右頁、四段目、右から四列目「三ッこてふ」); public domain (保護期間満了); read 2026-12-22.
+
+79 guides, 24 shapes, 237 steps.
+
 ## Three frenzied butterflies · 三つ狂い蝶 (`mitsu-kurui-cho`)
 
 Build one butterfly with its head towards the centre. Compass arcs cut the scalloped wings between sharp points, ruled bars mark the wing cells, and each feeler curls into the round-sided opening. Turn the butterfly three times about the centre.
@@ -7868,6 +7988,18 @@ Measured: The lower butterfly of the cell in frame 34 gives the unit: a round he
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, left page, third row, first column from the right: 三ッくるひてふ (左頁、三段目、右から一列目「三ッくるひてふ」); public domain (保護期間満了); read 2026-12-22.
 
 81 guides, 9 shapes, 122 steps.
+
+## Three gathered butterflies · 三つ寄せ蝶 (`mitsu-yose-cho`)
+
+Three swallowtails seen from the side gather with their heads at the middle and their wings outward, each a third of a turn from the next. Each has a near forewing with three ringed eyes, a far forewing with two, and a double wavy line in both. A lobed hindwing with four veins shows a second tail behind it. There are two curling feelers, four bent legs, and a round head with a rolled tongue.
+
+横から見た三羽の揚羽蝶を、頭を真ん中に寄せ、羽を外へ向けて、円を三等分した位置に置きます。手前の前の羽には輪の目を三つ、奥の前の羽には二つ入れ、どちらにも波形の線を二本入れます。筋が四本ある後ろの羽の向こうに、もう一つの尾を見せます。どの蝶にも、先を巻いた触角が二本と曲がった脚が四本あり、丸い頭には巻いた舌がつきます。
+
+Measured: Measured from the frame at its full size. The three printed butterflies differ, and one's legs are blotted, so one butterfly is drawn from the mean of the three and turned by exact thirds. The legs follow the two clear ones, four bent legs each, slightly shortened to stay clear of the next butterfly's feeler. One lower point of the hindwing, seen on one printed butterfly only, is left out. The first vein of the near wing ends short of the head, where the print runs it nearly to the head.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, left page, first row, second column from the right: 三ッよせてふ (左頁、一段目、右から二列目「三ッよせてふ」); public domain (保護期間満了); read 2026-12-22.
+
+292 guides, 27 shapes, 657 steps.
 
 ## Butterfly wheel · 蝶車 (`cho-guruma`)
 
@@ -7904,6 +8036,30 @@ Measured: The two facing outlines, wing eye marks and hooked feelers are positio
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, left page, second row, first column from the right: 上下のむすびてふ (左頁、二段目、右から一列目「上下のむすびてふ」); public domain (保護期間満了); read 2026-11-27.
 
 179 guides, 12 shapes, 260 steps.
+
+## Facing butterflies · 対い蝶 (`mukai-cho`)
+
+Two swallowtails stand face to face. In each, the tall near wing has three ringed eyes, a double wavy line and four veins, and the narrow far wing shows one eye beside it, toward the middle. The hindwing with its two tails lies behind. One feeler curls inward beside each wing, and below are the head with its rolled tongue and three bent legs. The second butterfly is the exact mirror of the first.
+
+二羽の揚羽蝶を向かい合わせます。それぞれ、背の高い手前の羽に輪の目を三つ、波形の線を二本、筋を四本入れ、その内側に、輪の目が一つある細い奥の羽をのぞかせます。後ろには尾が二つある羽を置きます。二枚の羽のわきで触角を内側へ巻き、下には舌を巻いた頭と、曲がった脚を三本描きます。もう一羽は、これを左右に写したものです。
+
+Measured: Measured from the frame at its full size. The two printed butterflies differ, so one is drawn from the mean of the two and mirrored exactly. Its hindwing, with two rounded tails, follows the right one; the left one's edge is only wavy. Its near wing has four veins, as on the right; the left one has five. The two short marks under each of its four ringed eyes are all of one size, and its three legs are one bent leg set three times.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, right page, first row, third column from the right: むかひてふ (右頁、一段目、右から三列目「むかひてふ」); public domain (保護期間満了); read 2026-12-22.
+
+374 guides, 20 shapes, 909 steps.
+
+## Left and right facing butterflies · 左右の対い蝶 (`sayu-no-mukai-cho`)
+
+Two butterflies seen from above face each other across an open middle, one at the left and one at the right, and their wings make a circle. Each forewing has two ringed eyes with two short arcs below them, a double wavy line and four veins. The hindwing has a scalloped edge and four veins. Two feelers follow the front edges of the wings, and their curled ends meet those of the other butterfly. The book's label reads むかひてふ (facing butterflies); 左右 (left and right) is our addition to tell it from 対い蝶, the other pair of facing butterflies.
+
+上から見た二羽の蝶を左右に置き、広く空けた真ん中をはさんで向かい合わせ、羽で円を作ります。前の羽には、短い弧を二本ずつそえた輪の目を二つ、波形の線を二本、筋を四本入れます。後ろの羽は縁を波形にし、筋を四本入れます。二本の触角は羽の前の縁に沿い、巻いた先が相手の蝶の触角の先と合わさります。紋帳の名前は「むかひてふ」（対い蝶）です。「左右」は、対い蝶と区別するために、こちらで付け足した言葉です。
+
+Measured: Measured from the frame at its full size. The print's four quarters differ a little, so each mark is their mean, and the two butterflies and their two sides are exact mirrors. Every printed quarter has two ringed eyes with two short arcs each, a double wavy line, four veins in the forewing and four in the hindwing. The book labels this cell むかひてふ, as it does the side-view pair on its right page; the name here adds 左右 (left and right), after 上下 (upper and lower) in the cell below it.
+
+Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 34, left page, first row, third column from the right: むかひてふ (左頁、一段目、右から三列目「むかひてふ」); public domain (保護期間満了); read 2026-12-22.
+
+173 guides, 18 shapes, 559 steps.
 
 ## Three flower butterflies · 三つ花蝶 (`mitsu-hana-cho`)
 

@@ -9,6 +9,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `omodaka` name | 直立的泽泻 | 立ち沢瀉 (たちおもだか) | Standing water plantain |
 | `itowa-ni-omodaka` name | 极细圈内的泽泻 | 糸輪に沢瀉 (いとわにおもだか) | Water plantain in a thin ring |
 | `maru-ni-omodaka` name | 圆框内直立的泽泻 | 丸に立ち沢瀉 (まるにたちおもだか) | Standing water plantain in a circle |
+| `mitsu-omodaka-no-maru` name | 三片泽泻围成的圆 | 三つ沢瀉の丸 (みつおもだかのまる) | Three water plantains in a round |
+| `mitsumori-omodaka` name | 三片簇拥的泽泻 | 三つ盛り沢瀉 (みつもりおもだか) | Three clustered water plantains |
+| `mitsuwari-omodaka` name | 三等分的泽泻 | 三つ割り沢瀉 (みつわりおもだか) | Three split arrowheads |
 | `muko-omodaka` name | 正面泽泻 | 向こう沢瀉 (むこうおもだか) | Front-facing water plantain |
 | `neji-omodaka` name | 扭转的泽泻 | 捻じ沢瀉 (ねじおもだか) | Twisted arrowheads |
 | `ume-nari-omodaka` name | 梅花形的泽泻 | 梅形沢瀉 (うめなりおもだか) | Plum-shaped arrowheads |
@@ -20,3 +23,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `komochiba-daki-omodaka` name | 带幼叶的相抱泽泻 | 子持ち葉抱き沢瀉 (こもちばだきおもだか) | Embracing arrowheads with a young leaf |
 | `mitsu-omodaka` name | 三片泽泻 | 三つ沢瀉 (みつおもだか) | Three water plantains |
 | `mitsu-tachi-omodaka` name | 三片直立的泽泻 | 三つ立ち沢瀉 (みつたちおもだか) | Three standing water plantains |
+| `mizu-omodaka` name | 流水中的泽泻 | 水沢瀉 (みずおもだか) | Water plantain in a stream |
