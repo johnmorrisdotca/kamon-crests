@@ -241,7 +241,7 @@
   {"frame": 12, "page": "L", "row": 4, "col": 4, "label": "三ッやせ茶のみ", "name": "三つ痩せ茶の実", "reading": "みつやせちゃのみ", "family": "茶の実", "labelConfidence": "sure", "ourId": "mitsu-yase-cha-no-mi"},
   {"frame": 13, "page": "R", "row": 1, "col": 1, "label": "五ッ茶のみ", "name": "五つ茶の実", "reading": "いつつちゃのみ", "family": "茶の実", "labelConfidence": "sure", "ourId": "itsutsu-cha-no-mi"},
   {"frame": 13, "page": "R", "row": 1, "col": 2, "label": "糸に三ッ割りんだう", "name": "糸輪に三つ割り竜胆", "reading": "いとわにみつわりりんどう", "family": "竜胆", "labelConfidence": "sure", "ourId": "itowa-ni-mitsu-wari-rindo"},
-  {"frame": 13, "page": "R", "row": 1, "col": 3, "label": "三ッよせ三ッ花りんだう", "name": "三つ寄せ三つ花竜胆", "reading": "みつよせみつはなりんどう", "family": "竜胆", "labelConfidence": "likely", "ourId": null},
+  {"frame": 13, "page": "R", "row": 1, "col": 3, "label": "三ッよせ三ッ□りんどう", "name": "三つ寄せ三つ花竜胆", "reading": "みつよせみつはなりんどう", "family": "竜胆", "labelConfidence": "unsure", "ourId": null},
   {"frame": 13, "page": "R", "row": 1, "col": 4, "label": "りんだうびし", "name": "竜胆菱", "reading": "りんどうびし", "family": "竜胆", "labelConfidence": "sure", "ourId": "rindo-bishi"},
   {"frame": 13, "page": "R", "row": 2, "col": 1, "label": "利休りんだう", "name": "利休竜胆", "reading": "りきゅうりんどう", "family": "竜胆", "labelConfidence": "sure", "ourId": null},
   {"frame": 13, "page": "R", "row": 2, "col": 2, "label": "三ッりんだう", "name": "三つ竜胆", "reading": "みつりんどう", "family": "竜胆", "labelConfidence": "sure", "ourId": "mitsu-rindo"},
