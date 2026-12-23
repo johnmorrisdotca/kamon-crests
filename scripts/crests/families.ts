@@ -321,6 +321,7 @@ const MOTIF_FAMILY: Record<string, string> = {
   lotus: "hasu",
   hood: "zukin",
   "fire-bell": "kane",
+  "gong-plate": "kane",
   dianthus: "nadeshiko",
   "china-pink": "sekichiku",
   "tea-fruit": "cha-no-mi",

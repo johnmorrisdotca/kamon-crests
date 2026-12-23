@@ -1715,3 +1715,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 蔓花菱 (`tsuru-hanabishi`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (left page, third row, second column from the right, つる花びし (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳8コマ（左頁、三段目、右から二列目「つる花びし」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
 
 蔓銀杏菱 (`tsuru-icho-bishi`) was measured from [frame 5 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/5) (left page, second row, third column from the right, つるいてふびし (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳5コマ（左頁、二段目、右から三列目「つるいてふびし」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+
+団扇打板 (`dansen-choban`) was measured from [frame 11 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/11) (left page, first row, third column from the right, だんせんちやうはん (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳11コマ（左頁、一段目、右から三列目「だんせんちやうはん」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
