@@ -645,4 +645,7 @@ modules.push(uraHanaAoi);
 import * as yashimaOgi from "./yashima-ogi.ts";
 modules.push(yashimaOgi);
 
+import * as hanaUsagi from "./hana-usagi.ts";
+modules.push(hanaUsagi);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

@@ -1662,3 +1662,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 裏花葵 (`ura-hana-aoi`) was vectorised from [frame 36 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/36) (left page, second row, second column from the right, うら花あふひ), read on 2026-12-23. 1892年の紋帳36コマ（左頁、二段目、右から二列目「うら花あふひ」）を2026年12月23日に読み、図の線を描き起こしました。
 
 八島扇 (`yashima-ogi`) was vectorised from [frame 36 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/36) (right page, fourth row, second column from the right, 八しまあふぎ), read on 2026-12-23. 1892年の紋帳36コマ（右頁、四段目、右から二列目「八しまあふぎ」）を2026年12月23日に読み、図の線を描き起こしました。
+
+花兎 (`hana-usagi`) was vectorised from [frame 25 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/25) (left page, fourth row, first column from the right, 花うさぎ), read on 2026-12-23. 1892年の紋帳25コマ（左頁、四段目、右から一列目「花うさぎ」）を2026年12月23日に読み、図の線を描き起こしました。
