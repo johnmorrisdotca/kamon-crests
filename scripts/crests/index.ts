@@ -555,4 +555,7 @@ modules.push(dakiWakamatsu);
 import * as wakatakeNoMaru from "./wakatake-no-maru.ts";
 modules.push(wakatakeNoMaru);
 
+import * as uwajimaZasa from "./uwajima-zasa.ts";
+modules.push(uwajimaZasa);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

@@ -1053,7 +1053,7 @@
   {"frame": 38, "page": "R", "row": 3, "col": 4, "label": "乱れきり", "name": "乱れ桐", "reading": "みだれぎり", "family": "桐", "labelConfidence": "likely", "ourId": "midare-kiri"},
   {"frame": 38, "page": "R", "row": 4, "col": 1, "label": "ゆきもちささ", "name": "雪持ち笹", "reading": "ゆきもちざさ", "family": "笹", "labelConfidence": "sure", "ourId": "yukimochi-ne-zasa"},
   {"frame": 38, "page": "R", "row": 4, "col": 2, "label": "米津ささ", "name": "米津笹", "reading": "よねづざさ", "family": "笹", "labelConfidence": "sure", "ourId": "yonezu-zasa"},
-  {"frame": 38, "page": "R", "row": 4, "col": 3, "label": "かたくら笹", "name": "片倉笹", "reading": "かたくらざさ", "family": "笹", "labelConfidence": "likely", "ourId": null},
+  {"frame": 38, "page": "R", "row": 4, "col": 3, "label": "宇和島笹", "name": "宇和島笹", "reading": "うわじまざさ", "family": "笹", "labelConfidence": "likely", "ourId": null},
   {"frame": 38, "page": "R", "row": 4, "col": 4, "label": "向ひ桐びし", "name": "向かい桐菱", "reading": "むかいきりびし", "family": "桐", "labelConfidence": "sure", "ourId": "mukai-kiri-bishi"},
   {"frame": 38, "page": "L", "row": 1, "col": 1, "label": "うづみきり", "name": "埋み桐", "reading": "うずみぎり", "family": "桐", "labelConfidence": "sure", "ourId": "uzumi-kiri"},
   {"frame": 38, "page": "L", "row": 1, "col": 2, "label": "きりのとう車", "name": "桐の花車", "reading": "きりのはなぐるま", "family": "桐", "labelConfidence": "likely", "ourId": "kiri-no-hana-guruma"},

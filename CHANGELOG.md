@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **宇和島笹 (`uwajima-zasa`).** Two sparrows meet beak to beak inside two bent bamboo canes and two leafy branches. Drawn from frame 38 of the 1892 crest book. 二羽の雀がくちばしを合わせ、曲がった竹二本と葉の付いた枝二本が囲む紋です。1892年の紋帳の38コマから描きました。
 - **若竹の丸 (`wakatake-no-maru`).** One young bamboo cane is bent into a circle, with leafy and bare twigs growing inward. Drawn from frame 37 of the 1892 crest book. 若い竹一本を曲げて円にし、葉の付いた小枝と葉のない小枝を内側へ伸ばした紋です。1892年の紋帳の37コマから描きました。
 - **抱き若松 (`daki-wakamatsu`).** Two young pine boughs cross at the foot and embrace, filling a circle with needles. Drawn from frame 30 of the 1892 crest book. 若松の枝二本が下で交わって抱き合い、松葉で円を満たす紋です。1892年の紋帳の30コマから描きました。
 - **三つ割り若松 (`mitsuwari-wakamatsu`).** Three equal young pine boughs follow one another round the rim. Drawn from frame 30 of the 1892 crest book. 同じ形の若松の枝三本が、縁に沿って円を三つに分ける紋です。1892年の紋帳の30コマから描きました。

@@ -62,6 +62,7 @@ share-alike source. No raster is embedded. The shapes of the crests are describe
 
 ### The period book
 
+- 宇和島笹 (`uwajima-zasa`) was vectorised from [frame 38](https://dl.ndl.go.jp/pid/780550/1/38), right page, fourth row, third column from the right (宇和島笹). Read 2026-12-22. / 2026年12月22日に38コマ右頁、四段目、右から三列目「宇和島笹」を確認しました。
 - 若竹の丸 (`wakatake-no-maru`) was vectorised from [frame 37](https://dl.ndl.go.jp/pid/780550/1/37), left page, fourth row, second column from the right (若竹の丸). Read 2026-12-22. / 2026年12月22日に37コマ左頁、四段目、右から二列目「若竹の丸」を確認しました。
 - 抱き若松 (`daki-wakamatsu`) was vectorised from [frame 30](https://dl.ndl.go.jp/pid/780550/1/30), left page, first row, fourth column from the right (だき若まつ). Read 2026-12-22. / 2026年12月22日に30コマ左頁、一段目、右から四列目「だき若まつ」を確認しました。
 - 三つ割り若松 (`mitsuwari-wakamatsu`) was vectorised from [frame 30](https://dl.ndl.go.jp/pid/780550/1/30), left page, first row, third column from the right (三わり若まつ). Read 2026-12-22. / 2026年12月22日に30コマ左頁、一段目、右から三列目「三わり若まつ」を確認しました。
