@@ -510,4 +510,25 @@ modules.push(itowaNiEBotan);
 import * as hatsukiKyoGiku from "./hatsuki-kyo-giku.ts";
 modules.push(hatsukiKyoGiku);
 
+import * as korinZuru from "./korin-zuru.ts";
+modules.push(korinZuru);
+
+import * as mamukiTsuruNoMaru from "./mamuki-tsuru-no-maru.ts";
+modules.push(mamukiTsuruNoMaru);
+
+import * as maiZuru from "./mai-zuru.ts";
+modules.push(maiZuru);
+
+import * as matsubaMaruNiKiriZuru from "./matsuba-maru-ni-kiri-zuru.ts";
+modules.push(matsubaMaruNiKiriZuru);
+
+import * as takaNoMaru from "./taka-no-maru.ts";
+modules.push(takaNoMaru);
+
+import * as hooNoMaru from "./hoo-no-maru.ts";
+modules.push(hooNoMaru);
+
+import * as kiriNiHoo from "./kiri-ni-hoo.ts";
+modules.push(kiriNiHoo);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

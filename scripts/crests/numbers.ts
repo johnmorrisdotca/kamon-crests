@@ -1314,4 +1314,11 @@ export const NUMBERS: Record<string, number> = {
   "mukai-botan": 1311,
   "mamuki-ran": 1312,
   "mitsu-ran": 1313,
+  "taka-no-maru": 1314,
+  "korin-zuru": 1315,
+  "mai-zuru": 1316,
+  "mamuki-tsuru-no-maru": 1317,
+  "matsuba-maru-ni-kiri-zuru": 1318,
+  "hoo-no-maru": 1319,
+  "kiri-ni-hoo": 1320,
 };

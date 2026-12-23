@@ -9,6 +9,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tsuru-no-maru` name | 원 안의 학 | 鶴の丸 (つるのまる) | Crane in a circle |
 | `cho-no-ji-tsuru` name | 「長」 자 학 | 長の字鶴 (ちょうのじづる) | Crane in the character 長 |
 | `chukage-tsuru-no-maru` name | 원 안의 중간 윤곽선 학 | 中陰鶴の丸 (ちゅうかげつるのまる) | Mid-shadow crane in a circle |
+| `korin-zuru` name | 고린 학 | 光琳鶴 (こうりんづる) | Kōrin crane |
+| `mai-zuru` name | 춤추는 학 | 舞鶴 (まいづる) | Dancing crane |
+| `mamuki-tsuru-no-maru` name | 원 안의 정면을 향한 학 | 真向き鶴の丸 (まむきつるのまる) | Front-facing crane roundel |
 | `ori-zuru` name | 종이학 | 折り鶴 (おりづる) | Folded paper crane |
 | `tobi-zuru` name | 날아가는 학 | 飛び鶴 (とびづる) | Flying crane |
 | `mitsu-uroko-zuru` name | 비늘 셋 학 | 三つ鱗鶴 (みつうろこづる) | Three-scale crane |
+| `matsuba-maru-ni-kiri-zuru` name | 솔잎 고리 안의 오동나무 학 | 松葉丸に桐鶴 (まつばまるにきりづる) | Paulownia crane in a pine-needle ring |

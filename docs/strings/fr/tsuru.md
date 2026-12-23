@@ -9,6 +9,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tsuru-no-maru` name | Grue en rond | 鶴の丸 (つるのまる) | Crane in a circle |
 | `cho-no-ji-tsuru` name | Grue dans le caractère 長 | 長の字鶴 (ちょうのじづる) | Crane in the character 長 |
 | `chukage-tsuru-no-maru` name | Grue en rond, en contour moyen | 中陰鶴の丸 (ちゅうかげつるのまる) | Mid-shadow crane in a circle |
+| `korin-zuru` name | Grue de Kōrin | 光琳鶴 (こうりんづる) | Kōrin crane |
+| `mai-zuru` name | Grue dansante | 舞鶴 (まいづる) | Dancing crane |
+| `mamuki-tsuru-no-maru` name | Grue de face en rond | 真向き鶴の丸 (まむきつるのまる) | Front-facing crane roundel |
 | `ori-zuru` name | Grue en origami | 折り鶴 (おりづる) | Folded paper crane |
 | `tobi-zuru` name | Grue en vol | 飛び鶴 (とびづる) | Flying crane |
 | `mitsu-uroko-zuru` name | Grue à trois écailles | 三つ鱗鶴 (みつうろこづる) | Three-scale crane |
+| `matsuba-maru-ni-kiri-zuru` name | Grue de paulownia dans un anneau d’aiguilles de pin | 松葉丸に桐鶴 (まつばまるにきりづる) | Paulownia crane in a pine-needle ring |

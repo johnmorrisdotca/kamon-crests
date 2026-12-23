@@ -18,3 +18,10 @@ New and changed rows since `v1.23.0`.
 | `mukai-botan` name | Einander zugewandte Pfingstrosen | 向かい牡丹 (むかいぼたん) | Facing peonies |
 | `mamuki-ran` name | Orchidee, frontal | 真向き蘭 (まむきらん) | Front-facing orchid |
 | `mitsu-ran` name | Drei Orchideen | 三つ蘭 (みつらん) | Three orchids |
+| `taka-no-maru` name | Habicht im Kreis | 鷹の丸 (たかのまる) | Hawk roundel |
+| `korin-zuru` name | Kōrin-Kranich | 光琳鶴 (こうりんづる) | Kōrin crane |
+| `mai-zuru` name | Tanzender Kranich | 舞鶴 (まいづる) | Dancing crane |
+| `mamuki-tsuru-no-maru` name | Kranich, frontal, im Kreis | 真向き鶴の丸 (まむきつるのまる) | Front-facing crane roundel |
+| `matsuba-maru-ni-kiri-zuru` name | Paulownien-Kranich im Kiefernnadelring | 松葉丸に桐鶴 (まつばまるにきりづる) | Paulownia crane in a pine-needle ring |
+| `hoo-no-maru` name | Phönix im Kreis | 鳳凰の丸 (ほうおうのまる) | Phoenix roundel |
+| `kiri-ni-hoo` name | Phönix und Paulownia | 桐に鳳凰 (きりにほうおう) | Phoenix and paulownia |

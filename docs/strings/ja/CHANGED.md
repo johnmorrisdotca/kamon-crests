@@ -49,3 +49,24 @@ New and changed rows since `v1.23.0`.
 | `mitsu-ran` name | 三つ蘭 (みつらん) | Three orchids |
 | `mitsu-ran` construction | 小さな円のまわりに、短い茎の付いた蘭の花を三方に等しく並べます。花はどれも、細長いすき間のあるつぼみを、先のとがった花びらで二重に包み、左右に葉を二枚ずつ付けます。花と花の間には、中央に葉脈の通った長い葉を一枚ずつ置きます。 | Three orchids stand at equal thirds on short stalks round a small disc. Each has a bud with a lens-shaped opening, two pointed coverings round it, and two leaves on each side. Three long leaves, each with a midrib, fill the spaces between the flowers. |
 | `mitsu-ran` source, place | 左頁、二段目、右から一列目「三ッらん」 | left page, second row, first column from the right: 三ッらん |
+| `taka-no-maru` name | 鷹の丸 (たかのまる) | Hawk roundel |
+| `taka-no-maru` construction | 体を丸めて円になった鷹です。上の中央の頭は左を向きます。首には細かい羽、胸には鱗の形の羽が重なり、左の翼には長い羽が弓なりに並びます。外側には、白い二本筋の入った長い羽が、円に沿ってぐるりと並びます。 | A hawk curls into a circle with its head at the upper middle, facing left. Small feathers cover the neck and scale-shaped ones the breast, and long feathers curve across the left wing. Long feathers with pairs of white bars lie one after another along the outside and close the circle. |
+| `taka-no-maru` source, place | 右頁、二段目、右から四列目「たかの丸」 | right page, second row, fourth column from the right: たかの丸 |
+| `korin-zuru` name | 光琳鶴 (こうりんづる) | Kōrin crane |
+| `korin-zuru` construction | 鶴を一つの黒い丸い形にまとめた、光琳風の紋です。上に伸びる頭には輪で囲んだ目を入れます。右側の長い白い線が体と翼を分け、下の短い線が尾を示します。上には小さな菱形を置きます。 | A crane reduced to one round black shape in the Kōrin manner. The head reaches up with a ringed eye, a long white line down the right parts the body from the wing, and a short line at the foot marks the tail. A small lozenge stands at the top. |
+| `korin-zuru` source, place | 右頁、一段目、右から一列目「こうりんつる」 | right page, first row, first column from the right: こうりんつる |
+| `mai-zuru` name | 舞鶴 (まいづる) | Dancing crane |
+| `mai-zuru` construction | 両方の翼を上げて円を作る鶴です。空いた中央で、頭を横に向けます。左右の翼には長い羽が広がり、その内側に短い羽が並びます。胸には鱗の形の羽が重なり、尾の縁にはぎざぎざの線が入ります。 | A crane with both wings raised in a circle, its head turned to the side in the open middle. Long feathers fan out in each wing, with a row of short feathers inside. Scale-shaped feathers cover the breast, and a zigzag line edges the tail. |
+| `mai-zuru` source, place | 右頁、三段目、右から一列目「舞鶴」 | right page, third row, first column from the right: 舞鶴 |
+| `mamuki-tsuru-no-maru` name | 真向き鶴の丸 (まむきつるのまる) | Front-facing crane roundel |
+| `mamuki-tsuru-no-maru` construction | 正面から見た鶴が円いっぱいに広がる紋です。左右の大きな翼が上へ伸び、上で触れそうになります。中央の頭には目が二つあり、くちばしは下を向きます。下には尾羽が左に六枚、右に七枚広がります。 | A crane seen from the front fills a circle. Two broad wings rise on both sides and nearly meet at the top. The head stands in the middle with two eyes and a beak pointing down, and the tail feathers spread along the foot, six on the left and seven on the right. |
+| `mamuki-tsuru-no-maru` source, place | 右頁、二段目、右から三列目「真向つるの丸」 | right page, second row, third column from the right: 真向つるの丸 |
+| `matsuba-maru-ni-kiri-zuru` name | 松葉丸に桐鶴 (まつばまるにきりづる) | Paulownia crane in a pine-needle ring |
+| `matsuba-maru-ni-kiri-zuru` construction | 桐でできた鶴が輪の中を飛ぶ紋です。星の形の花三つが背になり、葉脈のある葉三枚が翼と体と尾になります。つぼみの付いた二本の茎は、後ろに伸びる足です。前に伸びる長いつぼみが、頭と首になります。輪は、一つの根元から曲げた二本の松葉です。 | A crane made of paulownia flies inside a ring. Three star-shaped flowers form the back, three leaves with veins form the wing, body and tail, and two budding stalks trail behind as legs. A long bud reaches forward as the head and neck. The ring is a pair of pine needles bent round from one foot. |
+| `matsuba-maru-ni-kiri-zuru` source, place | 右頁、一段目、右から二列目「松ば丸 きりつる」 | right page, first row, second column from the right: 松ば丸 きりつる |
+| `hoo-no-maru` name | 鳳凰の丸 (ほうおうのまる) | Phoenix roundel |
+| `hoo-no-maru` construction | 翼を広げて円を作る鳳凰です。空いた中央で、冠羽のある頭を左に向けます。左右の翼の長い羽は、白い線で分け、内側に短い羽を並べます。胸には二つの渦、体には鱗の形の羽があり、尾は中央に下がります。 | A phoenix spreads its wings into a circle, its crested head turned left in the open middle. White lines divide the long feathers of each wing, with a row of short feathers inside. Two curls mark the breast, scale-shaped feathers cover the body, and the tail comes down in the middle. |
+| `hoo-no-maru` source, place | 左頁、二段目、右から一列目「鳳凰の丸」 | left page, second row, first column from the right: 鳳凰の丸 |
+| `kiri-ni-hoo` name | 桐に鳳凰 (きりにほうおう) | Phoenix and paulownia |
+| `kiri-ni-hoo` construction | 桐の上に舞い降りる鳳凰です。中央の頭は左を向き、上に先のとがった羽が五枚立ちます。左右には、斜めの筋が入った長い羽が三枚ずつ垂れ、右では別の長い羽三枚がその上を横切ります。下に星の形の花三つとつぼみと小枝を付けた二本の枝があり、その下に葉脈のある葉が七枚並びます。 | A phoenix flies down over paulownia. Its head lies across the middle facing left, five pointed feathers stand on top, and three long plumes with slanting barbs hang on each side. Three long feathers sweep across the right-hand plumes. Below, two sprigs carry three star-shaped flowers, buds and twigs, and seven veined leaves lie along the foot. |
+| `kiri-ni-hoo` source, place | 右頁、四段目、右から四列目「桐にほうわう」 | right page, fourth row, fourth column from the right: 桐にほうわう |

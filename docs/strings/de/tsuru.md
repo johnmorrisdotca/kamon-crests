@@ -9,6 +9,10 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tsuru-no-maru` name | Kranich im Kreis | 鶴の丸 (つるのまる) | Crane in a circle |
 | `cho-no-ji-tsuru` name | Kranich im Zeichen 長 | 長の字鶴 (ちょうのじづる) | Crane in the character 長 |
 | `chukage-tsuru-no-maru` name | Kranich in mittlerer Umrissform im Kreis | 中陰鶴の丸 (ちゅうかげつるのまる) | Mid-shadow crane in a circle |
+| `korin-zuru` name | Kōrin-Kranich | 光琳鶴 (こうりんづる) | Kōrin crane |
+| `mai-zuru` name | Tanzender Kranich | 舞鶴 (まいづる) | Dancing crane |
+| `mamuki-tsuru-no-maru` name | Kranich, frontal, im Kreis | 真向き鶴の丸 (まむきつるのまる) | Front-facing crane roundel |
 | `ori-zuru` name | Gefalteter Papierkranich | 折り鶴 (おりづる) | Folded paper crane |
 | `tobi-zuru` name | Fliegender Kranich | 飛び鶴 (とびづる) | Flying crane |
 | `mitsu-uroko-zuru` name | Kranich mit drei Schuppen | 三つ鱗鶴 (みつうろこづる) | Three-scale crane |
+| `matsuba-maru-ni-kiri-zuru` name | Paulownien-Kranich im Kiefernnadelring | 松葉丸に桐鶴 (まつばまるにきりづる) | Paulownia crane in a pine-needle ring |

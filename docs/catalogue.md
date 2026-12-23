@@ -1,6 +1,6 @@
 # The catalogue
 
-1312 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. `Origin` is `book` for a crest with a cell of its own in the 1892 crest book and `variant` for one with none (the record's `origin`); a variant's provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1319 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. `Origin` is `book` for a crest with a cell of its own in the 1892 crest book and `variant` for one with none (the record's `origin`); a variant's provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | Origin | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -615,6 +615,7 @@
 | 359 | `tsuru-suzume` | book | 蔓雀 | Vine sparrow | suzume | form | none | sparrow ×1 | 973 |
 | 661 | `yotsu-kan-fukura-suzume` | book | 四つ環ふくら雀 | Puffed sparrow in four curled bands | suzume | combination | none | sparrow ×1, curled-band ×4 | 4604 |
 | 1053 | `tomari-taka` | book | 止まり鷹 | Perched hawk | taka | base | none | hawk ×1, perch ×1 | 13054 |
+| 1314 | `taka-no-maru` | book | 鷹の丸 | Hawk roundel | taka | form | none | hawk ×1 | 21860 |
 | 35 | `chigai-takanoha` | book | 違い鷹の羽 | Crossed hawk feathers | takanoha | base | none | hawk-feather ×2 | 3222 |
 | 1077 | `daki-iri-takanoha` | book | 抱き入り鷹の羽 | Crossed spotted hawk feathers with folded ends | takanoha | form | none | hawk-feather ×2 | 9987 |
 | 1076 | `geishu-takanoha` | book | 芸州鷹の羽 | Geishū crossed hawk feathers | takanoha | form | ring-thin | hawk-feather ×2 | 12640 |
@@ -666,9 +667,13 @@
 | 124 | `tsuru-no-maru` | book | 鶴の丸 | Crane in a circle | tsuru | base | none | crane ×1 | 18228 |
 | 545 | `cho-no-ji-tsuru` | book | 長の字鶴 | Crane in the character 長 | tsuru | form | none | crane ×1 | 697 |
 | 1231 | `chukage-tsuru-no-maru` | book | 中陰鶴の丸 | Mid-shadow crane in a circle | tsuru | form | none | crane ×1 | 9114 |
+| 1315 | `korin-zuru` | book | 光琳鶴 | Kōrin crane | tsuru | form | none | crane ×1 | 2474 |
+| 1316 | `mai-zuru` | book | 舞鶴 | Dancing crane | tsuru | form | none | crane ×1 | 18901 |
+| 1317 | `mamuki-tsuru-no-maru` | book | 真向き鶴の丸 | Front-facing crane roundel | tsuru | form | none | crane ×1 | 5812 |
 | 546 | `ori-zuru` | book | 折り鶴 | Folded paper crane | tsuru | form | none | crane ×1 | 904 |
 | 881 | `tobi-zuru` | book | 飛び鶴 | Flying crane | tsuru | form | none | crane ×1 | 14511 |
 | 547 | `mitsu-uroko-zuru` | book | 三つ鱗鶴 | Three-scale crane | tsuru | arrangement | none | crane ×3 | 1012 |
+| 1318 | `matsuba-maru-ni-kiri-zuru` | book | 松葉丸に桐鶴 | Paulownia crane in a pine-needle ring | tsuru | combination | none | crane ×1, paulownia ×1, pine ×1 | 10776 |
 | 40 | `tonbo` | variant | 蜻蛉 | Dragonfly | tonbo | base | none | dragonfly ×1 | 952 |
 | 1046 | `hachiman-bato` | book | 八幡鳩 | Hachiman doves | hato | base | none | dove ×2, torii ×1 | 5634 |
 | 1192 | `mukai-bato` | book | 向かい鳩 | Facing doves | hato | form | none | dove ×2 | 4271 |
@@ -677,6 +682,8 @@
 | 1277 | `inari-bato` | book | 稲荷鳩 | Inari dove | hato | arrangement | none | dove ×1 | 3712 |
 | 1054 | `niwa-hiyodori` | book | 二羽鵯 | Two bulbuls | hiyodori | base | none | bulbul ×2 | 7060 |
 | 1055 | `hoo` | book | 鳳凰 | Phoenix | hoo | base | none | phoenix ×1 | 13364 |
+| 1319 | `hoo-no-maru` | book | 鳳凰の丸 | Phoenix roundel | hoo | form | none | phoenix ×1 | 20565 |
+| 1320 | `kiri-ni-hoo` | book | 桐に鳳凰 | Phoenix and paulownia | hoo | combination | none | phoenix ×1, paulownia ×1 | 23011 |
 | 1047 | `amaryo-no-maru` | book | 雨竜の丸 | Rain dragon in a circle | ryu | base | none | dragon ×1 | 13290 |
 | 1048 | `ryu-no-maru` | book | 竜の丸 | Dragon in a circle | ryu | form | none | dragon ×1 | 21200 |
 | 1049 | `ryu-no-maru-frame-13` | book | 竜の丸（正面） | Front-facing dragon in a circle | ryu | form | none | dragon ×1 | 16250 |

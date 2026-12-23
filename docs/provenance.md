@@ -7702,6 +7702,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 343 guides, 23 shapes, 518 steps.
 
+## Hawk roundel · 鷹の丸 (`taka-no-maru`)
+
+A hawk curls into a circle with its head at the upper middle, facing left. Small feathers cover the neck and scale-shaped ones the breast, and long feathers curve across the left wing. Long feathers with pairs of white bars lie one after another along the outside and close the circle.
+
+体を丸めて円になった鷹です。上の中央の頭は左を向きます。首には細かい羽、胸には鱗の形の羽が重なり、左の翼には長い羽が弓なりに並びます。外側には、白い二本筋の入った長い羽が、円に沿ってぐるりと並びます。
+
+Measured: Vectorised from the middle of the printed lines, 0.61 units to a pixel of the full-size scan. The outer feathers are blotted together in the print. Where they can be read, they lie along the ring and their bar pairs point outward, and they are drawn so all the way round; the number of feathers and bars and most of their places are ours. The neck and breast feathers are set in even rows in place of the uneven printed ones. The bars are 1.5 wide.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 21, right page, second row, fourth column from the right: たかの丸 (右頁、二段目、右から四列目「たかの丸」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 1 shapes, 6 steps.
+
 ## Crossed hawk feathers · 違い鷹の羽 (`chigai-takanoha`)
 
 Two feathers of one size crossed at right angles at their middles, each half a right angle from upright, the one whose tip is at the upper right in front. A feather is two ruled sides and two half circles of its own width. Its shaft is two white lines along its whole length, and comes out past the quill end as a short bar. Two bars cross the feather, each three white chevrons with their points on the shaft, their arms upright and level on the page. The quill end's circle is struck twice more inside the feather, as two white arcs of down.
@@ -8351,6 +8363,42 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 282 guides, 1 shapes, 542 steps.
 
+## Kōrin crane · 光琳鶴 (`korin-zuru`)
+
+A crane reduced to one round black shape in the Kōrin manner. The head reaches up with a ringed eye, a long white line down the right parts the body from the wing, and a short line at the foot marks the tail. A small lozenge stands at the top.
+
+鶴を一つの黒い丸い形にまとめた、光琳風の紋です。上に伸びる頭には輪で囲んだ目を入れます。右側の長い白い線が体と翼を分け、下の短い線が尾を示します。上には小さな菱形を置きます。
+
+Measured: Vectorised from the middle of the printed lines, 0.63 units to a pixel of the full-size scan. The lozenge stands left of the middle, as printed. The label is read こうりんつる, with the り cut from 里. 光琳 (Kōrin, the painter) for it is our reading.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, right page, first row, first column from the right: こうりんつる (右頁、一段目、右から一列目「こうりんつる」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 1 shapes, 6 steps.
+
+## Dancing crane · 舞鶴 (`mai-zuru`)
+
+A crane with both wings raised in a circle, its head turned to the side in the open middle. Long feathers fan out in each wing, with a row of short feathers inside. Scale-shaped feathers cover the breast, and a zigzag line edges the tail.
+
+両方の翼を上げて円を作る鶴です。空いた中央で、頭を横に向けます。左右の翼には長い羽が広がり、その内側に短い羽が並びます。胸には鱗の形の羽が重なり、尾の縁にはぎざぎざの線が入ります。
+
+Measured: Vectorised from the middle of the printed lines, 0.63 units to a pixel of the full-size scan. Small kana beside the label, まひづる, give the reading. Counted: ten lines between the long feathers at the left and eleven at the right, five between the short ones on each side, seventeen breast feathers. A row of printed dots across the breast is left out. The blotted strokes on the neck are drawn as six even ones, and the blot behind the eye as three. The eye has a white ring, as in the published cranes. The tip of the beak is kept about 2 units clear of the wing, and a gap in the rim at the lower left is closed.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, right page, third row, first column from the right: 舞鶴 (右頁、三段目、右から一列目「舞鶴」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 1 shapes, 6 steps.
+
+## Front-facing crane roundel · 真向き鶴の丸 (`mamuki-tsuru-no-maru`)
+
+A crane seen from the front fills a circle. Two broad wings rise on both sides and nearly meet at the top. The head stands in the middle with two eyes and a beak pointing down, and the tail feathers spread along the foot, six on the left and seven on the right.
+
+正面から見た鶴が円いっぱいに広がる紋です。左右の大きな翼が上へ伸び、上で触れそうになります。中央の頭には目が二つあり、くちばしは下を向きます。下には尾羽が左に六枚、右に七枚広がります。
+
+Measured: Vectorised from the middle of the printed lines, 0.63 units to a pixel of the full-size scan. The head, eyes and beak are symmetric about their own middle line. The outer edge is one true circle; the print is a little wider, by up to about 2 units at the left. Specks round the figure are left out.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, right page, second row, third column from the right: 真向つるの丸 (右頁、二段目、右から三列目「真向つるの丸」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 1 shapes, 6 steps.
+
 ## Folded paper crane · 折り鶴 (`ori-zuru`)
 
 Rule the angular paper outline, with its neck upright and one tail point high on the right. White ruled seams describe the folded wings, beak and neck.
@@ -8386,6 +8434,18 @@ Measured: Three upright triangles surround an inverted triangular opening. Each 
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 22, right page, row 4, first column from the right: 三ッうろこ鶴 (measured, and drawn with compass and ruler) (右頁、四段目、右から一列目「三ッうろこ鶴」（寸法を測り、コンパスと定規で描いたもの）); public domain (保護期間満了); read 2026-11-26.
 
 51 guides, 3 shapes, 71 steps.
+
+## Paulownia crane in a pine-needle ring · 松葉丸に桐鶴 (`matsuba-maru-ni-kiri-zuru`)
+
+A crane made of paulownia flies inside a ring. Three star-shaped flowers form the back, three leaves with veins form the wing, body and tail, and two budding stalks trail behind as legs. A long bud reaches forward as the head and neck. The ring is a pair of pine needles bent round from one foot.
+
+桐でできた鶴が輪の中を飛ぶ紋です。星の形の花三つが背になり、葉脈のある葉三枚が翼と体と尾になります。つぼみの付いた二本の茎は、後ろに伸びる足です。前に伸びる長いつぼみが、頭と首になります。輪は、一つの根元から曲げた二本の松葉です。
+
+Measured: Vectorised from the middle of the printed lines, 0.61 units to a pixel of the full-size scan. Calling the head and neck a bud is our reading. The needles are drawn smooth and the outer one follows a true circle. The wing tip and tail tip are kept clear of the ring, which they touch in the print. The foot of the needles is pulled in by a few units. A small dash beside the flowers and some specks are left out. The print shows no eye and none is drawn. The label is read 松ば丸 きりつる; 桐鶴 (paulownia crane) follows the picture.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 39, right page, first row, second column from the right: 松ば丸 きりつる (右頁、一段目、右から二列目「松ば丸 きりつる」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 3 shapes, 10 steps.
 
 ## Dragonfly · 蜻蛉 (`tonbo`)
 
@@ -8494,6 +8554,30 @@ Measured: Frame 10, in crop pixels. The upper pair of tips lie about 11 and 19 p
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, left page, first row, first column from the right: 鳳凰 (左頁、一段目、右から一列目「鳳凰」); public domain (保護期間満了); read 2026-12-09.
 
 334 guides, 41 shapes, 579 steps.
+
+## Phoenix roundel · 鳳凰の丸 (`hoo-no-maru`)
+
+A phoenix spreads its wings into a circle, its crested head turned left in the open middle. White lines divide the long feathers of each wing, with a row of short feathers inside. Two curls mark the breast, scale-shaped feathers cover the body, and the tail comes down in the middle.
+
+翼を広げて円を作る鳳凰です。空いた中央で、冠羽のある頭を左に向けます。左右の翼の長い羽は、白い線で分け、内側に短い羽を並べます。胸には二つの渦、体には鱗の形の羽があり、尾は中央に下がります。
+
+Measured: Vectorised from the middle of the printed lines, 0.63 units to a pixel of the full-size scan. Fourteen lines divide the long feathers on each side, as printed. The body feathers are blotted in the print; they are set in even rows with a short mark in each, and the small ones on the right shoulder in even rows without marks. The gap between the wing tips at the top is open, as printed. The eye has a white ring. Specks round the figure are left out.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, left page, second row, first column from the right: 鳳凰の丸 (左頁、二段目、右から一列目「鳳凰の丸」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 1 shapes, 6 steps.
+
+## Phoenix and paulownia · 桐に鳳凰 (`kiri-ni-hoo`)
+
+A phoenix flies down over paulownia. Its head lies across the middle facing left, five pointed feathers stand on top, and three long plumes with slanting barbs hang on each side. Three long feathers sweep across the right-hand plumes. Below, two sprigs carry three star-shaped flowers, buds and twigs, and seven veined leaves lie along the foot.
+
+桐の上に舞い降りる鳳凰です。中央の頭は左を向き、上に先のとがった羽が五枚立ちます。左右には、斜めの筋が入った長い羽が三枚ずつ垂れ、右では別の長い羽三枚がその上を横切ります。下に星の形の花三つとつぼみと小枝を付けた二本の枝があり、その下に葉脈のある葉が七枚並びます。
+
+Measured: Vectorised from the middle of the printed lines, 0.64 units to a pixel of the full-size scan. The upper half is badly blotted in the print. Each long plume is drawn as one feather from the top to its tip, and its barbs are set evenly, so their number is ours. The feathers across the right-hand plumes are printed as three or four and drawn as three. The eye is a slanted black mark in the print and is a ringed dot here. The dark mass between the top feathers and the three rounded ones is left solid. The neck feathers are set in even rows. The leaves have fewer veins than the print, the long leaf at the lower left is drawn as two because its outline breaks, and one short twig under the left bud and a few specks are left out.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 10, right page, fourth row, fourth column from the right: 桐にほうわう (右頁、四段目、右から四列目「桐にほうわう」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 2 shapes, 8 steps.
 
 ## Rain dragon in a circle · 雨竜の丸 (`amaryo-no-maru`)
 

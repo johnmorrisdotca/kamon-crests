@@ -207,6 +207,7 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `horai-kame` | 8873 | many fine details |
 | `oikake-futatsu-kame` | 16160 | many fine details |
 | `tomari-taka` | 13054 | many fine details |
+| `taka-no-maru` | 21860 | many fine details |
 | `daki-iri-takanoha` | 9987 | many fine details |
 | `geishu-takanoha` | 12640 | many fine details |
 | `yatsu-takanoha` | 7115 | many fine details |
@@ -239,10 +240,14 @@ the reason, and a test holds this list to the data. Written by `pnpm data`; do n
 | `nami-ni-tsubame` | 18376 | many fine details |
 | `tsuru-no-maru` | 18228 | many fine details |
 | `chukage-tsuru-no-maru` | 9114 | many fine details |
+| `mai-zuru` | 18901 | many fine details |
 | `tobi-zuru` | 14511 | many fine details |
+| `matsuba-maru-ni-kiri-zuru` | 10776 | scalloped leaves with fine veins cut out: many curves |
 | `oyako-bato` | 8036 | many fine details |
 | `niwa-hiyodori` | 7060 | many fine details |
 | `hoo` | 13364 | many fine details |
+| `hoo-no-maru` | 20565 | many fine details |
+| `kiri-ni-hoo` | 23011 | scalloped leaves with fine veins cut out: many curves |
 | `amaryo-no-maru` | 13290 | many fine details |
 | `ryu-no-maru` | 21200 | many fine details |
 | `ryu-no-maru-frame-13` | 16250 | many fine details |
