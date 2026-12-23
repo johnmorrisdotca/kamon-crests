@@ -1707,3 +1707,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 下がりの藤輪 (`sagari-no-fuji-wa`) was measured from [frame 15 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/15) (left page, first row, third column from the right, さがりのふじわ), read on 2026-12-23. 1892年の紋帳15コマ（左頁、一段目、右から三列目「さがりのふじわ」）を2026年12月23日に読み、図から寸法を取りました。
 
 離れ雪輪 (`hanare-yukiwa`) was measured from [frame 15 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/15) (left page, first row, second column from the right, はなれゆきワ), read on 2026-12-23. 1892年の紋帳15コマ（左頁、一段目、右から二列目「はなれゆきワ」）を2026年12月23日に読み、図から寸法を取りました。
+
+糸輪に重ね山道 (`itowa-ni-kasane-yamamichi`) was measured from [frame 29 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/29) (right page, first row, first column from the right, 糸ワかさね山みち), read on 2026-12-23. 1892年の紋帳29コマ（右頁、一段目、右から一列目「糸ワかさね山みち」）を2026年12月23日に読み、図から寸法を取りました。

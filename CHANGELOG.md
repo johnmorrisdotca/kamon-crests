@@ -14,6 +14,7 @@ All notable changes to this project are written here. The format follows
 - **太史角 (`taishi-kaku`).** A wide solid rectangle with one short white line inside each side. Measured from frame 19 of the 1892 crest book. 横長の黒い四角の、四つの辺の内側に短い白い線を一本ずつ入れます。1892年の紋帳の19コマの図から寸法を取りました。
 - **下がりの藤輪 (`sagari-no-fuji-wa`).** A round ring whose opening has three round lobes. Measured from frame 15 of the 1892 crest book. 内側を三つの丸い花びら形に抜いた輪です。1892年の紋帳の15コマの図から寸法を取りました。
 - **離れ雪輪 (`hanare-yukiwa`).** A broad snow ring of eighteen bumps, with six round drops at its notches and a plain round opening. Measured from frame 15 of the 1892 crest book. 十八の丸い波と六つの小さな抜きがある、幅の広い雪輪です。中央は丸く抜けています。1892年の紋帳の15コマの図から寸法を取りました。
+- **糸輪に重ね山道 (`itowa-ni-kasane-yamamichi`).** A broad zigzag path and a narrow one lie one above the other across a thin ring. Measured from frame 29 of the 1892 crest book. 細い輪の中に、太い山道と細い山道を上下に重ねて渡します。1892年の紋帳の29コマの図から寸法を取りました。
 
 ### Fixed
 
