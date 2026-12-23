@@ -15,6 +15,7 @@ All notable changes to this project are written here. The format follows
 - **八島扇 (`yashima-ogi`).** An open fan floats on a circle of curling waves. Vectorised from frame 36 of the 1892 crest book. 開いた扇が、巻いた波の輪に浮かぶ紋です。1892年の紋帳の36コマから描き起こしました。
 - **花兎 (`hana-usagi`).** Two rabbits sit on the water inside an arch of curling waves. Vectorised from frame 25 of the 1892 crest book. 巻いた波のアーチの中で、二羽の兎が水の上にいる紋です。1892年の紋帳の25コマから描き起こしました。
 - **柊巴 (`hiiragi-tomoe`).** Three holly leaves whirl like a triple tomoe. Vectorised from frame 44 of the 1892 crest book. 三枚の柊の葉が、三つ巴のように回る紋です。1892年の紋帳の44コマから描き起こしました。
+- **六角竹笹折り鶴 (`rokkaku-take-sasa-ori-tsuru`).** A folded crane stands inside a hexagon of six bamboo leaves. Vectorised from frame 37 of the 1892 crest book. 六枚の笹の葉で作った六角の中に、折り鶴が立つ紋です。1892年の紋帳の37コマから描き起こしました。
 
 ## [1.26.0] - 2026-12-23
 
