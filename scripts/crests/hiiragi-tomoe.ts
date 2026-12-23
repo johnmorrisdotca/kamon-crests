@@ -18,7 +18,7 @@ export const hiiragiTomoe = defineCrest({
     read: "2026-12-23",
     vectorised: true,
   },
-  measured: "The crest is about 333 pixels across in the cell. The three leaves differ in the print, so each is drawn where it is printed and none is turned to make another. The spine at the top runs into the frame of the cell and is closed with a short plain edge. The printed lines become white cuts 2 units wide.",
+  measured: "The crest is about 333 pixels across in the cell. The three leaves differ in the print, so each is drawn where it is printed and none is turned to make another. One very short vein beside the tip of the left leaf is left out. The spine at the top runs into the frame of the cell and is closed with a short plain edge. The printed lines become white cuts 2 units wide.",
   construction: {
     en: "Three spiny holly leaves whirl round a small disc like a triple tomoe. Each is broad at the middle and sweeps along the rim to a point, with veins branching from a curved midrib. Gaps of odd shapes stay white where the spines of two leaves meet.",
     ja: "とげのある柊の葉三枚が、三つ巴のように小さな丸のまわりを回ります。葉は中央で広く、ふちに沿って細くなり、曲がった主脈から葉脈が枝分かれします。葉のとげが向き合うところに、形の違うすき間が白く残ります。",
