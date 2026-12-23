@@ -32,3 +32,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `noshi-no-maru` name | 熨斗の丸 (のしのまる) | Noshi strips in a ring |
 | `noshi-no-maru` construction | 五本の熨斗の紙を入れ子の輪に曲げ、それぞれ上で小さな三角に折り返します。下で結びにまとめ、いちばん内側の端は中で扇のように立ち上がります。 | Five strips of noshi paper are bent into nested loops, each folded over at the top in a small triangle. A tie gathers them at the foot, and the ends of the innermost strips fan up inside. |
 | `noshi-no-maru` source, place | 右頁、二段目、右から四列目「のし丸」 | right page, second row, fourth column from the right: のし丸 |
+| `yukiwa-ni-chigai-ori-noshi` name | 雪輪に違い折り熨斗 (ゆきわにちがいおりのし) | Crossed folded noshi in a snow ring |
+| `yukiwa-ni-chigai-ori-noshi` construction | 雪輪の中で、紙を折って包んだ二つの熨斗が交わります。包みは上で三つの面に開き、外側の面に中の帯の先がのぞきます。下の方を紐で結び、左右の輪から紐の端が一本ずつ出ます。雪輪には丸い山が十八あり、三つごとに丸い巻きが一つ、全部で六つあります。 | Two noshi folded in paper cross inside a snow ring. Each wrapper spreads into three folded panels with the end of the strip showing in the last, and is tied near its foot with a cord whose two bows have one loose end each. The ring has eighteen bumps, three between each pair of its six round curls. |
+| `yukiwa-ni-chigai-ori-noshi` source, place | 左頁、三段目、右から一列目「雪ワちがひ折のし」 | left page, third row, first column from the right: 雪ワちがひ折のし |

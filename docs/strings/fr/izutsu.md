@@ -8,6 +8,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `izutsu` description | Forme de base de cette famille : Margelle. Motifs : Bâtiment. | この系統の基本の紋は「井筒」です。題材は建物です。 | The base crest of this family is “Well curb”. Motifs: Building. |
 | `izutsu` name | Margelle | 井筒 (いづつ) | Well curb |
 | `hanagata-izutsu` name | Margelle en forme de fleur | 花形井筒 (はながたいづつ) | Flower-shaped well curb |
+| `izutsu-kuzushi` name | Margelle entrelacée sur la pointe | 井筒崩し (いづつくずし) | Woven well curb on point |
 | `orikomi-izutsu` name | Margelle pliée vers l’intérieur | 折り込み井筒 (おりこみいづつ) | Inward-folded well curb |
 | `orikumi-i` name | Margelle pliée et assemblée | 折り組み井 (おりくみい) | Joined folded well curb |
 | `sumitate-hoso-izutsu` name | Margelle fine sur la pointe | 隅立て細井筒 (すみたてほそいづつ) | Thin well curb on point |

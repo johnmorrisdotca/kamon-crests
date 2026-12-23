@@ -10,4 +10,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-warabi` name | Flor de helecho | 花蕨 (はなわらび) | Bracken blossom |
 | `hosowa-ni-hana-warabi` name | Flor de helecho en un aro fino | 細輪に花蕨 (ほそわにはなわらび) | Bracken blossom in a thin ring |
 | `maru-ni-hana-warabi` name | Flor de helecho en un círculo | 丸に花蕨 (まるにはなわらび) | Bracken blossom in a circle |
+| `katate-warabi-maru` name | Helecho de una mano en un círculo | 片手蕨丸 (かたてわらびまる) | One-hand bracken roundel |
 | `mitsuwari-warabi` name | Helecho dividido en tres partes | 三つ割り蕨 (みつわりわらび) | Three-part bracken |

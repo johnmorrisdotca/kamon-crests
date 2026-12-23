@@ -62,6 +62,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `rokkaku-kumai-zasa` name | 六角九枚笹 (ろっかくくまいざさ) | Nine bamboo-grass leaves in a hexagon |
 | `rokkaku-kumai-zasa` construction | 細い葉脈のある笹の葉を、六角形の一つおきの角に三枚向けます。六枚の曲がった葉を辺に沿わせます。 | Three narrow veined leaves radiate to alternate corners of a hexagon. Six curved leaves follow the sides. |
 | `rokkaku-kumai-zasa` source, place | 右頁、二段目、右から二列目「六角九枚ささ」 | right page, second row, second column from the right: 六角九枚ささ |
+| `uwajima-zasa` name | 宇和島笹 (うわじまざさ) | Uwajima bamboo grass |
+| `uwajima-zasa` construction | 二羽の雀が向かい合い、くちばしを合わせます。どちらも片方の翼を上げ、もう片方を下げます。下では、節で五つに分かれた丸い根元が二つ並び、その上でつながった二本の竹が、雀を囲むように曲がり、上でぎざぎざの切り口を向け合います。竹の肩からは四枚の葉の小枝が出ます。外側では葉の付いた枝二本が下から弧を描いて上がり、上に小さなあきを残します。葉は一本に二十三枚です。右半分は左半分の鏡写しです。 | Two sparrows face each other with their beaks joined, each with one wing raised and one lowered. Two bamboo canes join above two rounded roots of five segments each at the foot, bend round the birds and end in notched cuts that nearly meet above them. A sprig of four leaves grows from each cane's shoulder. Outside, two leafy branches rise from the foot and curve up to leave a small gap at the top, each with twenty-three leaves. The right half is the mirror of the left. |
+| `uwajima-zasa` source, place | 右頁、四段目、右から三列目「宇和島笹」 | right page, fourth row, third column from the right: 宇和島笹 |
 | `kamei-zasa` name | 亀井笹 (かめいざさ) | Kamei bamboo grass |
 | `kamei-zasa` construction | 二羽の雀を枝分かれした竹の幹に止まらせます。二重の細い輪の中で、五対の葉をつけた笹を二羽の間に伸ばします。 | Two sparrows perch on a forked bamboo trunk. A sprig with five leaf pairs rises between them within two fine rings. |
 | `kamei-zasa` source, place | 右頁、三段目、右から三列目「龜井ささ」 | right page, third row, third column from the right: 龜井ささ |

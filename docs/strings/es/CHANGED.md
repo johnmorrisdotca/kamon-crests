@@ -1,27 +1,40 @@
 # String changes (es)
 
-New and changed rows since `v1.23.0`.
+New and changed rows since `v1.25.0`.
 [Review index](README.md).
 
 | Where | es | 日本語 | English |
 | --- | --- | --- | --- |
-| `hatsuki-kyo-giku` name | Crisantemo de Kioto con hojas | 葉付き京菊 (はつききょうぎく) | Kyoto chrysanthemum with leaves |
-| `daki-kiku-no-ha` name | Hojas de crisantemo abrazadas | 抱き菊の葉 (だききくのは) | Embracing chrysanthemum leaves |
-| `botan-eda-maru` name | Rama de peonía en círculo | 牡丹枝丸 (ぼたんえだまる) | Peony branch round |
-| `eda-botan` name | Rama de peonía | 枝牡丹 (えだぼたん) | Peony branch |
-| `eda-ichiyo-botan` name | Rama de peonía de una hoja | 枝一葉牡丹 (えだいちようぼたん) | One-leaf peony branch |
-| `itowa-ni-e-botan` name | Peonía dibujada en un aro de hilo | 糸輪に絵牡丹 (いとわにえぼたん) | Picture peony in a thin ring |
-| `konoe-botan` name | Peonía Konoe | 近衛牡丹 (このえぼたん) | Konoe peony |
-| `rikyu-botan` name | Peonía de Rikyū | 利休牡丹 (りきゅうぼたん) | Rikyū peony |
-| `sendai-botan` name | Peonía de Sendai | 仙台牡丹 (せんだいぼたん) | Sendai peony |
-| `ha-botan` name | Hojas de peonía en círculo | 葉牡丹 (はぼたん) | Peony leaves in a round |
-| `mukai-botan` name | Peonías enfrentadas | 向かい牡丹 (むかいぼたん) | Facing peonies |
-| `mamuki-ran` name | Orquídea de frente | 真向き蘭 (まむきらん) | Front-facing orchid |
-| `mitsu-ran` name | Tres orquídeas | 三つ蘭 (みつらん) | Three orchids |
-| `taka-no-maru` name | Halcón en un círculo | 鷹の丸 (たかのまる) | Hawk roundel |
-| `korin-zuru` name | Grulla de Kōrin | 光琳鶴 (こうりんづる) | Kōrin crane |
-| `mai-zuru` name | Grulla danzante | 舞鶴 (まいづる) | Dancing crane |
-| `mamuki-tsuru-no-maru` name | Grulla de frente en un círculo | 真向き鶴の丸 (まむきつるのまる) | Front-facing crane roundel |
-| `matsuba-maru-ni-kiri-zuru` name | Grulla de paulownia en un aro de agujas de pino | 松葉丸に桐鶴 (まつばまるにきりづる) | Paulownia crane in a pine-needle ring |
-| `hoo-no-maru` name | Fénix en un círculo | 鳳凰の丸 (ほうおうのまる) | Phoenix roundel |
-| `kiri-ni-hoo` name | Fénix y paulownia | 桐に鳳凰 (きりにほうおう) | Phoenix and paulownia |
+| `itowa-ni-icho-bishi` name | Rombo de ginkgo en un aro de hilo | 糸輪に銀杏菱 (いとわにいちょうびし) | Ginkgo lozenge in a thin ring |
+| `daki-ine-no-maru` name | Gavillas de arroz abrazadas en círculo | 抱き稲の丸 (だきいねのまる) | Embracing rice circle |
+| `ine-bishi` name | Rombo de arroz | 稲菱 (いねびし) | Rice lozenge |
+| `oikake-kakitsubata` name | Iris que se persiguen | 追い掛け杜若 (おいかけかきつばた) | Chasing irises |
+| `uwajima-zasa` name | Bambú enano de Uwajima | 宇和島笹 (うわじまざさ) | Uwajima bamboo grass |
+| `sekichiku-cho` name | Mariposa de clavel chino | 石竹蝶 (せきちくちょう) | China pink butterfly |
+| `shin-no-daikon` name | Daikon en su forma verdadera | 真の大根 (しんのだいこん) | True daikon |
+| `wakatake-no-maru` name | Bambú joven en círculo | 若竹の丸 (わかたけのまる) | Young bamboo roundel |
+| `mitsu-renge` name | Tres frutos de loto | 三つ蓮華 (みつれんげ) | Three lotus pods |
+| `komochi-daki-hiiragi` name | Hojas de falso acebo abrazadas con hoja pequeña | 子持ち抱き柊 (こもちだきひいらぎ) | Embracing holly leaves with a small leaf |
+| `mitsuwari-wakamatsu` name | Tres pinos jóvenes divididos | 三つ割り若松 (みつわりわかまつ) | Three divided young pines |
+| `daki-wakamatsu` name | Pinos jóvenes abrazados | 抱き若松 (だきわかまつ) | Embracing young pines |
+| `wari-wakamatsu` name | Pino joven dividido | 割り若松 (わりわかまつ) | Split young pine |
+| `matsuba-zuru` name | Grulla de agujas de pino | 松葉鶴 (まつばづる) | Pine-needle crane |
+| `kyo-yamabuki` name | Kerria de Kioto | 京山吹 (きょうやまぶき) | Kyoto kerria |
+| `katate-warabi-maru` name | Helecho de una mano en un círculo | 片手蕨丸 (かたてわらびまる) | One-hand bracken roundel |
+| `nami-ni-usagi` name | Conejo entre olas | 波に兎 (なみにうさぎ) | Rabbit in waves |
+| `tachi-nami-ni-usagi` name | Conejo entre olas erguidas | 立ち波に兎 (たちなみにうさぎ) | Rabbit in standing waves |
+| `ebi-no-maru` name | Langosta en un círculo | 海老の丸 (えびのまる) | Lobster roundel |
+| `musubi-mitsu-karigane` name | Tres gansos salvajes anudados | 結び三つ雁金 (むすびみつかりがね) | Three knotted wild geese |
+| `mukai-karigane` name | Gansos salvajes enfrentados | 向かい雁金 (むかいかりがね) | Facing wild geese |
+| `suzume-bishi` name | Rombo de gorrión | 雀菱 (すずめびし) | Sparrow lozenge |
+| `mitsu-fukura-suzume` name | Tres gorriones esponjados | 三つふくら雀 (みつふくらすずめ) | Three puffed sparrows |
+| `hato-no-maru` name | Paloma en un círculo | 鳩の丸 (はとのまる) | Dove roundel |
+| `komochi-sanwa-bato` name | Tres palomas con crías | 子持ち三羽鳩 (こもちさんわばと) | Three doves with young |
+| `kawari-torikabuto` name | Casco de pájaro con cabeza de ave, variante | 変わり鳥兜 (かわりとりかぶと) | Variant bird helmet with a bird’s head |
+| `mitsugumi-kuwagata` name | Tres cuernos de casco entrelazados | 三つ組み鍬形 (みつぐみくわがた) | Three interlocked helmet horns |
+| `yukiwa-ni-chigai-ori-noshi` name | Noshi plegados cruzados en un aro de nieve | 雪輪に違い折り熨斗 (ゆきわにちがいおりのし) | Crossed folded noshi in a snow ring |
+| `itsutsu-yose-heishi` name | Cinco botellas de sake reunidas | 五つ寄せ瓶子 (いつつよせへいし) | Five gathered sake flasks |
+| `tama` name | Joya sagrada con tres llamas | 玉 (たま) | Sacred jewel with three flames |
+| `mamezo-bishi` name | Rombo de muñecos equilibristas | 豆蔵菱 (まめぞうびし) | Balancing dolls in a lozenge |
+| `futatsu-yuiwata` name | Dos manojos de algodón anudado | 二つ結綿 (ふたつゆいわた) | Two facing knotted cotton bundles |
+| `izutsu-kuzushi` name | Brocal de pozo entrelazado sobre la punta | 井筒崩し (いづつくずし) | Woven well curb on point |

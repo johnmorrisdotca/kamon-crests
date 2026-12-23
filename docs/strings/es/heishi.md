@@ -9,4 +9,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futatsu-heishi` name | Dos botellas de sake | 二つ瓶子 (ふたつへいし) | Two sake flasks |
 | `maru-ni-heishi` name | Botella de sake en un círculo | 丸に瓶子 (まるにへいし) | Sake flask in a circle |
 | `mitsu-heishi` name | Tres botellas de sake | 三つ瓶子 (みつへいし) | Three sake flasks |
+| `itsutsu-yose-heishi` name | Cinco botellas de sake reunidas | 五つ寄せ瓶子 (いつつよせへいし) | Five gathered sake flasks |
 | `sumikiri-kaku-ni-futatsu-heishi` name | Dos botellas de sake en un cuadrado de esquinas cortadas | 隅切り角に二つ瓶子 (すみきりかくにふたつへいし) | Two sake flasks in a cut-corner square |

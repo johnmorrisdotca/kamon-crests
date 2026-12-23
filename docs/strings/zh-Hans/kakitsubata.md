@@ -11,3 +11,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kakitsubata-hana-no-maru` name | 燕子花围成的圆 | 杜若花の丸 (かきつばたはなのまる) | Iris flower roundel |
 | `ori-kakitsubata` name | 弯折的燕子花 | 折り杜若 (おりかきつばた) | Folded iris |
 | `oikake-bishi-kakitsubata` name | 首尾相随的燕子花围成菱形 | 追い掛け菱杜若 (おいかけびしかきつばた) | Chasing iris lozenge |
+| `oikake-kakitsubata` name | 首尾相随的燕子花 | 追い掛け杜若 (おいかけかきつばた) | Chasing irises |
