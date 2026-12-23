@@ -654,4 +654,7 @@ modules.push(chuwaNiMukaiZuru);
 import * as tsuruBishi from "./tsuru-bishi.ts";
 modules.push(tsuruBishi);
 
+import * as edaNiMitsuZuru from "./eda-ni-mitsu-zuru.ts";
+modules.push(edaNiMitsuZuru);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

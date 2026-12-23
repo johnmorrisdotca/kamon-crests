@@ -16,6 +16,7 @@ All notable changes to this project are written here. The format follows
 - **向かい鶴 (`mukai-zuru`).** Two cranes face each other with one sprig between their bills. Vectorised from frame 22 of the 1892 crest book. 二羽の鶴が向かい合い、小さな枝を一つくわえる紋です。1892年の紋帳の22コマから描き起こしました。
 - **中輪に向かい鶴 (`chuwa-ni-mukai-zuru`).** Two cranes stand face to face inside a medium ring. Vectorised from frame 21 of the 1892 crest book. 中輪の中で、二羽の鶴が向かい合う紋です。1892年の紋帳の21コマから描き起こしました。
 - **鶴菱 (`tsuru-bishi`).** Two cranes lie breast to breast and fill a lozenge with their wings. Vectorised from frame 22 of the 1892 crest book. 胸を合わせた二羽の鶴が、翼で菱の形を作る紋です。1892年の紋帳の22コマから描き起こしました。
+- **枝に三つ鶴 (`eda-ni-mitsu-zuru`).** Three cranes, each with a small sprig in its bill, follow each other round a circle. Vectorised from frame 22 of the 1892 crest book. 小さな枝をくわえた三羽の鶴が、円を描いて互いを追う紋です。1892年の紋帳の22コマから描き起こしました。
 
 ## [1.26.0] - 2026-12-23
 
