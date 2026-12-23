@@ -710,4 +710,7 @@ modules.push(oikakeChoji);
 import * as wariYa from "./wari-ya.ts";
 modules.push(wariYa);
 
+import * as matsubaChichirin from "./matsuba-chichirin.ts";
+modules.push(matsubaChichirin);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

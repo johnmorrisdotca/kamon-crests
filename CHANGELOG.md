@@ -17,6 +17,7 @@ All notable changes to this project are written here. The format follows
 - **糸輪に重ね山道 (`itowa-ni-kasane-yamamichi`).** A broad zigzag path and a narrow one lie one above the other across a thin ring. Measured from frame 29 of the 1892 crest book. 細い輪の中に、太い山道と細い山道を上下に重ねて渡します。1892年の紋帳の29コマの図から寸法を取りました。
 - **追いかけ丁子 (`oikake-choji`).** Three bent cloves follow one another in a circle. Vectorised from frame 12 of the 1892 crest book. 曲がった丁子が三つ、追いかけ合うように円く並びます。1892年の紋帳の12コマから描き起こしました。
 - **割り矢 (`wari-ya`).** Two half-feathered arrows with bent shafts cross, their feathers barred in three places. Vectorised from frame 29 of the 1892 crest book. 羽根が片側だけの曲がった矢を二本交差させ、羽根の三か所に線を入れます。1892年の紋帳の29コマから描き起こしました。
+- **松葉ちちりん (`matsuba-chichirin`).** One large pine cone on a bent branch, with needles spread on both sides behind it. Vectorised from frame 31 of the 1892 crest book. 曲がった枝に大きな松かさが一つ立ち、後ろの左右に松葉が広がります。1892年の紋帳の31コマから描き起こしました。
 
 ### Fixed
 
