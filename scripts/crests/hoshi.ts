@@ -144,7 +144,7 @@ export const maruNiIchiNoJi = defineCrest({
   frame: "ring-medium",
   motifs: [{ motif: "bar", count: 1, arrangement: "single" }],
   families: [],
-  aliases: [],
+  aliases: ["丸に一文字"],
   source: nagatoMitsuBoshiIchiNoJi.source,
   construction: {
     en: "A medium ring encloses one brushed stroke, the character 一, across its middle. The stroke has a shallow sagging top, a rising bottom edge and rounded ends, with a narrow gap between each end and the ring.",

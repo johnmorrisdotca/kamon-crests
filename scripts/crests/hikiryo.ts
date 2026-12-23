@@ -82,7 +82,7 @@ export const niwaChigaiBo = defineCrest({
   frame: "none",
   motifs: [{ motif: "line", count: 2, arrangement: "crossed" }],
   families: [fam("Niwa", "丹羽", "にわ")],
-  aliases: ["丹羽ちがひ棒", "niwa chigai bo", "crossed bars"],
+  aliases: ["丹羽ちがひ棒", "niwa chigai bo", "crossed bars", "筋違", "直違"],
   construction: {
     en: "Two bars crossed in an X, each a fifth as wide as it is long, at 38 degrees above and below the level line, the corners of their ends on the outer circle. Every edge is ruled full length, and the crest is the space where the bars lie.",
     ja: "二本の棒をX字に交差させます。棒の太さは長さの約5分の1で、水平から上下に38度ずつ傾け、両端の角は外円の上に置きます。辺はどれも端から端まで引き、棒の重なった形が家紋になります。",
