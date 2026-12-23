@@ -45,8 +45,8 @@ const REPO = "https://github.com/johnmorrisdotca/kamon-crests";
 // Each page's line under its header, saying what it shows, and the credit line (kazoku-ui's page frame).
 const frameTexts = (what, description, whatJa, descriptionJa) => ({ en: { name: "Kamon Crests", what, description }, ja: { name: "Kamon Crests 家紋", what: whatJa, description: descriptionJa } });
 const FRAME_TEXTS = {
-  demo: frameTexts("The catalogue", "The catalogue of Japanese family crests, drawn from their compass-and-ruler construction.", "家紋の一覧", "コンパスと定規で作図した、日本の家紋の一覧です。"),
-  search: frameTexts("Search the crests", "Find a crest by its name, reading, parts, clan or book page.", "家紋の検索", "名前、読み、部品、家、紋帳のページから家紋を探します。"),
+  demo: frameTexts("The catalogue", "The catalogue of Japanese family crests, drawn from their compass-and-ruler construction.", "家紋一覧", "コンパスと定規で作図した、日本の家紋の一覧です。"),
+  search: frameTexts("Search the crests", "Find a crest by its name, reading, parts, clan or book page.", "家紋の検索", "名前、読み、部品、一族、紋帳のページから家紋を探します。"),
   build: frameTexts("Build a crest", "Put a frame and a motif together and watch the crest draw itself.", "家紋の組み立て", "枠と図柄を組み合わせて、家紋が描かれていく様子を見られます。"),
   coverage: frameTexts("Drawn and still to draw", "The crests the crest books list, with the ones drawn and the ones still to draw.", "収録状況", "紋帳に載る家紋のうち、描いたものとこれから描くものを示します。"),
 };
