@@ -24,6 +24,7 @@ All notable changes to this project are written here. The format follows
 - **蔓鍔に葵 (`tsuru-tsuba-ni-aoi`).** Three curling vines make a sword guard of six lobes, with a hollyhock leaf in each pair of curls. Measured from frame 36 of the 1892 crest book. 三本の蔓が巻いて六つのふくらみの鍔の形になり、中に葵の葉が三枚付く紋です。1892年の紋帳の36コマから測って描きました。
 - **水に葉敷き菊 (`mizu-ni-hashiki-giku`).** Half a chrysanthemum with two leaves rises out of a folded stream. Vectorised from frame 39 of the 1892 crest book. 折り返して流れる水から、半分の菊と二枚の葉がのぞく紋です。1892年の紋帳の39コマから描き起こしました。
 - **割り抱き葉菊 (`wari-daki-ha-giku`).** Two halves of a leaf cross their stalks and hold a twelve-petalled chrysanthemum between them. Vectorised from frame 39 of the 1892 crest book. 半分ずつに割れた葉が柄を交わらせ、十二枚の花びらの菊を抱く紋です。1892年の紋帳の39コマから描き起こしました。
+- **菊折り枝 (`kiku-ori-eda`).** A torn branch carries an open chrysanthemum, a half-open one and its leaves. Vectorised from frame 39 of the 1892 crest book. 折った枝に、開いた菊と半分開いた菊、葉が付く紋です。1892年の紋帳の39コマから描き起こしました。
 
 ### Fixed
 
