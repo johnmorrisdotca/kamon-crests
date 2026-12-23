@@ -203,6 +203,7 @@ export const genjiCho = defineCrest({
     en: "The butterfly is seen from above with its head at the bottom and its tail fanned out at the top. Each forewing has a heart, four round spots, two two-lobed bites in its edge, a double wavy line and four long bars by the body. Behind it are a narrow hindwing, a wing that curls over at its end, and one spreading tail with a scalloped top. The body is two rounded sections with arches inside, and below are the flared head, two ringed eyes and two curling feelers.",
     ja: "頭を下に、尾を上に広げた蝶を、上から見た形です。前の羽には、ハートの形を一つ、丸い点を四つ、縁に二つ山の切れ込みを二か所、波形の線を二本、胴のそばに長い帯を四本入れます。その後ろに、細い羽と、先が巻いた羽と、上の縁が波形の尾を広げます。胴は丸い形を二つ重ね、中に弓形の線を入れます。下には、すその開いた頭、輪の目二つ、先を巻いた触角二本を描きます。",
   },
+  placementBuild: { module: new URL("./drawn/genji-cho.ts", import.meta.url), export: "genjiChoBuild" },
   build: genjiChoBuild,
 });
 
