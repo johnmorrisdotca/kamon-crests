@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- **An arc that shrinks to a point no longer makes a guide circle without a centre.** No crest changes. 点まで縮んだ弧で、中心のない補助線の円ができないようにしました。紋の形は変わりません。
+
 ## [1.27.0] - 2026-12-23
 
 ### Added
