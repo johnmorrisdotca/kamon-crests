@@ -14,6 +14,7 @@ All notable changes to this project are written here. The format follows
 - **裏花葵 (`ura-hana-aoi`).** A hollyhock flower is seen from behind, with its calyx on top. Vectorised from frame 36 of the 1892 crest book. 葵の花を裏から見た形で、萼が手前に見える紋です。1892年の紋帳の36コマから描き起こしました。
 - **八島扇 (`yashima-ogi`).** An open fan floats on a circle of curling waves. Vectorised from frame 36 of the 1892 crest book. 開いた扇が、巻いた波の輪に浮かぶ紋です。1892年の紋帳の36コマから描き起こしました。
 - **花兎 (`hana-usagi`).** Two rabbits sit on the water inside an arch of curling waves. Vectorised from frame 25 of the 1892 crest book. 巻いた波のアーチの中で、二羽の兎が水の上にいる紋です。1892年の紋帳の25コマから描き起こしました。
+- **柊巴 (`hiiragi-tomoe`).** Three holly leaves whirl like a triple tomoe. Vectorised from frame 44 of the 1892 crest book. 三枚の柊の葉が、三つ巴のように回る紋です。1892年の紋帳の44コマから描き起こしました。
 
 ## [1.26.0] - 2026-12-23
 
