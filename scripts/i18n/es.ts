@@ -483,7 +483,7 @@ export default {
     "maru-ni-narabi-hiiragi": "Dos hojas de falso acebo, lado a lado, en un círculo",
     "hitotsu-hiiragi": "Una hoja de falso acebo",
     "daki-hiiragi": "Hojas de falso acebo abrazadas",
-    "komochi-hiiragi": "Hojas de falso acebo con hoja pequeña",
+    "komochi-daki-hiiragi": "Hojas de falso acebo abrazadas con hoja pequeña",
     "maru-ni-daki-hiiragi": "Hojas de falso acebo abrazadas en un círculo",
     "maru-ni-chigai-hiiragi": "Hojas de falso acebo cruzadas en un círculo",
     "mitsu-ken-hiiragi": "Tres hojas de falso acebo con espadas",

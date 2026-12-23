@@ -1243,7 +1243,7 @@
   {"frame": 44, "page": "R", "row": 3, "col": 2, "label": "丸にちがひ柊", "name": "丸に違い柊", "reading": "まるにちがいひいらぎ", "family": "柊", "labelConfidence": "sure", "ourId": "maru-ni-chigai-hiiragi"},
   {"frame": 44, "page": "R", "row": 3, "col": 3, "label": "むすびひようたん", "name": "結び瓢箪", "reading": "むすびひょうたん", "family": "瓢箪", "labelConfidence": "sure", "ourId": "musubi-hyotan"},
   {"frame": 44, "page": "R", "row": 3, "col": 4, "label": "枝丸の瓢", "name": "枝丸の瓢", "reading": "えだまるのひさご", "family": "瓢箪", "labelConfidence": "sure", "ourId": "eda-maru-no-hisago"},
-  {"frame": 44, "page": "R", "row": 4, "col": 1, "label": "子持□□ひいらぎ", "name": "子持ち柊", "reading": "こもちひいらぎ", "family": "柊", "labelConfidence": "likely", "ourId": null},
+  {"frame": 44, "page": "R", "row": 4, "col": 1, "label": "子持だきひいらぎ", "name": "子持ち抱き柊", "reading": "こもちだきひいらぎ", "family": "柊", "labelConfidence": "likely", "ourId": null},
   {"frame": 44, "page": "R", "row": 4, "col": 2, "label": "丸にならび柊", "name": "丸に並び柊", "reading": "まるにならびひいらぎ", "family": "柊", "labelConfidence": "sure", "ourId": "maru-ni-narabi-hiiragi"},
   {"frame": 44, "page": "R", "row": 4, "col": 3, "label": "丸にひようたん", "name": "丸に瓢箪", "reading": "まるにひょうたん", "family": "瓢箪", "labelConfidence": "sure", "ourId": "maru-ni-hyotan"},
   {"frame": 44, "page": "R", "row": 4, "col": 4, "label": "二ひきひよとり", "name": "二羽鵯", "reading": "にわひよどり", "family": "鵯", "labelConfidence": "likely", "ourId": "niwa-hiyodori"},

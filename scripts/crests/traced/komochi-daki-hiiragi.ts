@@ -155,7 +155,7 @@ L113.3 193.7L116.5 193.7C119.7 193.7 119.7 193.7 119.8 193.5C120.1 193.2 119.9 1
 C115.8 190.7 113.2 189.1 110.9 187.4C109.6 186.4 109 185.9 106.3 183.7C104.2 181.9 104.3 182 103.9 182.4Z`,
 ];
 
-export function komochiHiiragiBuild(c: Builder): void {
+export function komochiDakiHiiragiBuild(c: Builder): void {
   c.precision(1);
   c.guideCircle(C0, R);
   for (const shape of STALKS) c.fill("holly", parsePath(shape), "evenodd");

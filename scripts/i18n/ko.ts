@@ -483,7 +483,7 @@ export default {
     "maru-ni-narabi-hiiragi": "원 안에 나란한 구골나무 잎 둘",
     "hitotsu-hiiragi": "구골나무 잎 하나",
     "daki-hiiragi": "감싸 안은 구골나무 잎",
-    "komochi-hiiragi": "새끼를 둔 구골나무 잎",
+    "komochi-daki-hiiragi": "새끼를 둔 감싸 안은 구골나무 잎",
     "maru-ni-daki-hiiragi": "원 안에 감싸 안은 구골나무 잎",
     "maru-ni-chigai-hiiragi": "원 안의 엇갈린 구골나무 잎",
     "mitsu-ken-hiiragi": "검이 붙은 구골나무 잎 셋",

@@ -483,7 +483,7 @@ export default {
     "maru-ni-narabi-hiiragi": "Deux feuilles d’osmanthe côte à côte dans un cercle",
     "hitotsu-hiiragi": "Une feuille d’osmanthe",
     "daki-hiiragi": "Feuilles d’osmanthe enlacées",
-    "komochi-hiiragi": "Feuilles d’osmanthe avec une petite feuille",
+    "komochi-daki-hiiragi": "Feuilles d’osmanthe enlacées avec une petite feuille",
     "maru-ni-daki-hiiragi": "Feuilles d’osmanthe enlacées dans un cercle",
     "maru-ni-chigai-hiiragi": "Feuilles d’osmanthe croisées dans un cercle",
     "mitsu-ken-hiiragi": "Trois feuilles d’osmanthe avec épées",

@@ -483,7 +483,7 @@ export default {
     "maru-ni-narabi-hiiragi": "Zwei Osmanthusblätter nebeneinander im Kreis",
     "hitotsu-hiiragi": "Ein Osmanthusblatt",
     "daki-hiiragi": "Sich umarmende Osmanthusblätter",
-    "komochi-hiiragi": "Osmanthusblätter mit kleinem Blatt",
+    "komochi-daki-hiiragi": "Sich umarmende Osmanthusblätter mit kleinem Blatt",
     "maru-ni-daki-hiiragi": "Sich umarmende Osmanthusblätter im Kreis",
     "maru-ni-chigai-hiiragi": "Gekreuzte Osmanthusblätter im Kreis",
     "mitsu-ken-hiiragi": "Drei Osmanthusblätter mit Schwertern",

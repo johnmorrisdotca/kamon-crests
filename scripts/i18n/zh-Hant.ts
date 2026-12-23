@@ -483,7 +483,7 @@ export default {
     "maru-ni-narabi-hiiragi": "圓框內並排的兩片柊葉",
     "hitotsu-hiiragi": "一片柊葉",
     "daki-hiiragi": "相抱的柊葉",
-    "komochi-hiiragi": "子母柊葉",
+    "komochi-daki-hiiragi": "子母相抱的柊葉",
     "maru-ni-daki-hiiragi": "圓框內相抱的柊葉",
     "maru-ni-chigai-hiiragi": "圓框內交叉的柊葉",
     "mitsu-ken-hiiragi": "帶劍的三片柊葉",

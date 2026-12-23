@@ -579,8 +579,8 @@ modules.push(kyoYamabuki);
 import * as ineBishi from "./ine-bishi.ts";
 modules.push(ineBishi);
 
-import * as komochiHiiragi from "./komochi-hiiragi.ts";
-modules.push(komochiHiiragi);
+import * as komochiDakiHiiragi from "./komochi-daki-hiiragi.ts";
+modules.push(komochiDakiHiiragi);
 
 import * as matsubaZuru from "./matsuba-zuru.ts";
 modules.push(matsubaZuru);
