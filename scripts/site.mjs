@@ -1,4 +1,4 @@
-// Builds the static demo for GitHub Pages into ./site: the page, written here from the family's shared header and footer,
+// Builds the static demo for GitHub Pages into ./site: the pages, written here (the front page from demo/index.html) from the family's shared header and footer,
 // with the family's stylesheet, Kamon Crests' own, the page's script and its words, and the built package beside it.
 import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -16,6 +16,7 @@ import { playerMarkup, speedMarkup } from "./player-markup.mjs";
 import { NAV_KEYS, partsScript, siteHeader } from "./site-header.mjs";
 import { shortlistArchive } from "./shortlist-archive.mjs";
 import { FAMILY_SCRIPT, familyFooter, familyHead, familyUnreviewed } from "@johnmorrisdotca/kazoku-ui/family-template";
+import { pageCreditsHtml, pageHeaderHtml } from "@johnmorrisdotca/kazoku-ui/page-frame";
 
 const id = "kamon-crests";
 const { MANIFEST, MOTIF_FAMILIES } = await import(new URL("../dist/manifest.js", import.meta.url).href);
@@ -40,6 +41,17 @@ const latestJapanese = Object.fromEntries(await Promise.all([...latestIds].map(a
   return [id, note];
 })));
 const revisionHistory = JSON.parse(readFileSync("dist/revisions.json", "utf8")).crests;
+
+const REPO = "https://github.com/johnmorrisdotca/kamon-crests";
+// The front page's line under its header and its credit line (kazoku-ui's page frame).
+const FRAME_TEXTS = {
+  en: { name: "Kamon Crests", what: "Japanese family crests as SVG", description: "Japanese family crests as SVG, drawn from their compass-and-ruler construction." },
+  ja: { name: "Kamon Crests 家紋", what: "日本の家紋をSVGで", description: "コンパスと定規の割付で描いた、日本の家紋のSVGです。" },
+};
+const FRAME_CREDITS = {
+  en: "Crest drawings made for this package (MIT), from the 1892 crest book.",
+  ja: "家紋の図は、1892年の紋帳をもとに、このパッケージのために描いたものです（MIT）。",
+};
 
 // A hollyhock-like trefoil of rings in the family's green.
 const ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%232f5d4a'/%3E%3Ccircle cx='50' cy='50' r='34' fill='none' stroke='%23f3efe4' stroke-width='6'/%3E%3Cg fill='%23f3efe4'%3E%3Ccircle cx='50' cy='34' r='9'/%3E%3Ccircle cx='36' cy='58' r='9'/%3E%3Ccircle cx='64' cy='58' r='9'/%3E%3C/g%3E%3C/svg%3E";
@@ -146,99 +158,6 @@ const shortlistPanel = `<section class="fam-panel shortlist" id="shortlist-panel
       ${exportPanel("shortlist-")}
     </section>`;
 
-const dialog = `<kazoku-detail-view id="detail" class="detail" data-testid="detail" has-prev has-next>
-      <div slot="subject" class="stage-pic"><kamon-crest id="detail-crest" data-testid="detail-crest" animate replay="off" loading="eager"></kamon-crest></div>
-      <div slot="player" class="detail-player" id="detail-player" data-testid="detail-player">
-        <p class="caption" id="caption" data-testid="caption" aria-live="polite"></p>
-        ${playerMarkup()}
-        <div class="player-more">
-          ${speedMarkup()}
-          <button type="button" class="fam-button" id="guides" data-testid="guides" aria-pressed="true" data-say="guides"></button>
-        </div>
-      </div>
-      <h2 slot="title" id="detail-title" data-testid="detail-title"></h2>
-      <p slot="subtitle" class="detail-other" id="detail-other" data-testid="detail-other"></p>
-      <span slot="badge" class="detail-badge" id="detail-badge" data-testid="detail-badge" hidden></span>
-      <section slot="tab" id="detail-about" data-tab="about" data-testid="tab-about" data-label="About" data-label-ja="概要">
-        <p class="detail-facts" id="detail-facts" data-testid="detail-facts"></p>
-        <div class="fam-actions">
-          <button type="button" class="fam-button" id="detail-shortlist"></button>
-          <button type="button" class="fam-button" id="detail-view-shortlist"></button>
-        </div>
-        <p class="fam-fine export-status" id="detail-shortlist-status" role="status"></p>
-        <div class="detail-source">
-          <p class="detail-origin" id="detail-origin" data-testid="detail-origin" hidden></p>
-          <p class="detail-book" id="detail-book" data-testid="detail-book" hidden></p>
-          <p class="detail-by" id="detail-by" data-testid="detail-by" hidden></p>
-        </div>
-        <p class="detail-family" id="detail-family" data-testid="detail-family"></p>
-        <h3 data-say="construction"></h3>
-        <p id="construction-note" data-testid="construction-note"></p>
-        <p id="crest-note" class="fam-fine" data-testid="crest-note" hidden></p>
-        <h3 data-say="families"></h3>
-        <ul class="plain" id="families" data-testid="families"></ul>
-        <h3 data-say="used_by"></h3>
-        <ul class="users" id="used-by" data-testid="used-by"></ul>
-        <p class="fam-fine" data-say="used_note"></p>
-      </section>
-      <section slot="tab" id="detail-draw" data-tab="draw" data-testid="tab-draw" data-label="Draw" data-label-ja="作図">
-        <div class="controls">
-          <div class="card-folds" id="card-folds" data-testid="card-folds">
-            <div class="fold-buttons">
-              <button type="button" class="fam-button" id="options" data-testid="options" aria-expanded="false" aria-controls="options-panel"><span data-say="options"></span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 6l4.5 4.5L12.5 6"/></svg></button>
-              <button type="button" class="fam-button" id="card-parts" data-testid="card-parts" aria-expanded="false" aria-controls="card-parts-panel"><span data-say="parts"></span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 6l4.5 4.5L12.5 6"/></svg></button>
-            </div>
-            <div class="fold-panel" id="options-panel" data-testid="options-panel" role="group" data-say-label="options" hidden>
-              <div id="colours" data-testid="colours-host"></div>
-              <div class="fam-actions" id="options-switches" data-testid="options-switches">
-                <button type="button" class="fam-button" id="centres" data-testid="centres" aria-pressed="true" data-say="centres"></button>
-                <button type="button" class="fam-button" id="widths" data-testid="widths" aria-pressed="true" data-say="widths"></button>
-                <button type="button" class="fam-button" id="fill" data-testid="fill" aria-pressed="true" data-say="fill"></button>
-                <button type="button" class="fam-button" id="compass-arm" data-testid="compass-arm" aria-pressed="true" data-say="compass_arm"></button>
-                <button type="button" class="fam-button" id="widths-key" data-testid="widths-key" aria-pressed="true" data-say="widths_key"></button>
-                <button type="button" class="fam-button" id="ink-draw" data-testid="ink-draw" aria-pressed="true" data-say="ink_draw"></button>
-                <button type="button" class="fam-button" id="full-build" data-testid="full-build" aria-pressed="false" data-say="full_build"></button>
-                <button type="button" class="fam-button" id="exits" data-testid="exits" aria-pressed="true" data-say="exits"></button>
-                <button type="button" class="fam-button" id="invert" data-testid="invert" aria-pressed="false" data-say="invert"></button>
-              </div>
-            </div>
-            <div class="fold-panel" id="card-parts-panel" data-testid="card-parts-panel" hidden>
-              <div id="parts-row" data-testid="parts-row" role="group" data-say-label="parts"></div>
-              <p class="part-about" id="part-about" data-testid="part-about" aria-live="polite"></p>
-              <div class="fam-actions" id="part-actions" hidden>
-                <button type="button" class="fam-button" id="draw-part" data-testid="draw-part" data-say="draw_part"></button>
-                <a id="more-part" data-testid="more-part" data-say="more_part"></a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="facts" id="stats" data-testid="stats"></div>
-      </section>
-      <section slot="tab" id="variants-block" data-tab="variants" data-testid="variants-block" data-label="Variants" data-label-ja="バリエーション" data-off>
-        <p class="variants-count" id="variants-count" data-testid="variants-count"></p>
-        <div class="variants-row" id="variants" data-testid="variants" role="group" data-say-label="variants"></div>
-        <p class="variants-name" id="variants-name" data-testid="variants-name" aria-hidden="true"></p>
-      </section>
-      <section slot="tab" id="similar-section" data-tab="similar" data-testid="similar" data-label="Similar crests" data-label-ja="似ている家紋">
-        <div class="similar-head">
-          <h3 id="similar-title" tabindex="-1" data-say="similar_link"></h3>
-          <div class="fam-seg similar-modes" id="similar-modes" role="group" data-say-label="similar_by">${["all", "shape", "motif", "frame", "arrangement"].map((mode) => `<button type="button" data-mode="${mode}" aria-pressed="${mode === "all"}" data-say="similar_${mode}"></button>`).join("")}</div>
-        </div>
-        <div class="similar-body">
-          <p id="similar-status" class="fam-fine" role="status"></p>
-          <ol class="similar-row" id="similar-list" data-testid="similar-list"></ol>
-        </div>
-      </section>
-      <section slot="tab" id="detail-use" data-tab="use" data-testid="tab-use" data-label="Use" data-label-ja="使い方">
-        <h3 data-say="use_title"></h3>
-        <div class="embed" id="embed" data-testid="embed"></div>
-        <div class="fam-actions downloads">
-          <button type="button" class="fam-button" id="embed-copy" data-testid="embed-copy" data-say="copy_embed"></button>
-        </div>
-        <p class="fam-fine export-status" id="copied" data-testid="copied" role="status"></p>
-        ${exportPanel("", "100")}
-      </section>
-    </kazoku-detail-view>`;
 
 const uses = [
   `import crest from "@johnmorrisdotca/kamon-crests/crests/mitsuba-aoi";  // one crest, one module`,
@@ -298,63 +217,44 @@ const samuraiData = SAMURAI.map((one) => ({
   ...one, wanted: (one.wanted ?? []).map((want) => ({ ...want, link: wantedLink(want) })),
 }));
 
-const page = (archived) => `<!doctype html>
-<html lang="en">
-  <head>
-    ${familyHead({
+const similarModes = ["all", "shape", "motif", "frame", "arrangement"].map((mode) => `<button type="button" data-mode="${mode}" aria-pressed="${mode === "all"}" data-say="similar_${mode}"></button>`).join("");
+
+// The front page is demo/index.html; each <!--family:…-->, <!--frame:…--> and <!--site:…--> in it is filled here.
+const page = (archived) => {
+  const values = {
+    "family:head": familyHead({
       id,
       title: "Kamon Crests 家紋 — Japanese family crests as SVG",
       description: "Japanese family crests as SVG, drawn from their compass-and-ruler construction and broken into parts you can search: frame, motif, count and arrangement. Every crest can draw itself step by step. One module per crest, an element to embed one anywhere. Free and open source.",
       ogTitle: "Kamon Crests 家紋 — Japanese family crests as SVG",
       ogDescription: `${MANIFEST.length} crests drawn from their construction, searchable by their parts, each able to draw itself step by step, in English and Japanese.`,
-    })}
-    <link rel="icon" href="${ICON}" />
-    <link rel="stylesheet" href="family.css" />
-    <link rel="stylesheet" href="accessibility.css" />
-    <link rel="stylesheet" href="kamon.css" />
-    <link rel="stylesheet" href="samurai.css" />
-    <link rel="stylesheet" href="book.css" />
-  </head>
-  <body>
-    <main class="demo-main">
-      ${siteHeader({ id, page: "demo", base: "" })}
-      <div class="fam-tabs demo-tabs" id="tabs" role="tablist" data-testid="tabs">
-        <button type="button" role="tab" id="tab-catalogue" aria-controls="catalogue-panel" data-tab="catalogue" data-say="tab_catalogue"></button>
-        <button type="button" role="tab" id="tab-samurai" aria-controls="samurai-panel" data-tab="samurai" data-say="pageSamurai"></button>
-        <button type="button" role="tab" id="tab-latest" aria-controls="latest-panel" data-tab="latest" data-say="tab_latest"></button>
-        <button type="button" role="tab" id="tab-book" aria-controls="book-panel" data-tab="book" data-say="pageBook"></button>
-        <button type="button" role="tab" id="tab-complexity" aria-controls="catalogue-panel" data-tab="complexity" data-say="tab_complexity"></button>
-        <button type="button" role="tab" id="tab-parts" aria-controls="parts-panel" data-tab="parts" data-say="tab_parts"></button>
-        <button type="button" role="tab" id="tab-shortlist" aria-controls="shortlist-panel" data-tab="shortlist" data-say="tab_shortlist"></button>
-      </div>
-      ${catalogue}
-      ${samuraiPanel}
-      ${latestPanel}
-      ${bookPanel}
-      ${parts}
-      ${shortlistPanel}
-      ${familyUnreviewed({ id })}
-      <section class="more" aria-labelledby="more-title">
-        <h2 id="more-title" data-say="moreTitle"></h2>
-        <p data-say="moreText"></p>
-        <ul class="uses">
-          ${uses.map((line) => `<li><code>${escapeHtml(line)}</code></li>`).join("\n          ")}
-        </ul>
-      </section>
-      ${familyFooter({ id })}
-    </main>
-    ${dialog}
-    <script type="application/json" id="contributors-data">${JSON.stringify(contributedBy()).replace(/</g, "\\u003c")}</script>
-    <script>${FAMILY_SCRIPT}</script>
-    ${partsScript("")}
-    <script type="application/json" id="book-links">${inlineJson(book.links)}</script>
-    <script type="application/json" id="archived-revisions">${inlineJson(archived)}</script>
-    <script type="application/json" id="book-data">${inlineJson({ cells: book.cells, families: book.families, counts: book.counts })}</script>
-    <script type="application/json" id="samurai-data">${inlineJson(samuraiData)}</script>
-    <script type="module" src="demo.js"></script>
-  </body>
-</html>
-`;
+    }),
+    "frame:credits": pageCreditsHtml(FRAME_CREDITS, { href: `${REPO}/blob/main/NOTICE.md` }),
+    "site:icon": ICON,
+    // The page's own line is the header's last row, so it comes before the header closes.
+    "site:header": siteHeader({ id, page: "demo", base: "" }).replace(/\s*<\/header>\s*$/, ""),
+    "frame:header": `${pageHeaderHtml(FRAME_TEXTS)}\n      </header>`,
+    "site:panels": [catalogue, samuraiPanel, latestPanel, bookPanel, parts, shortlistPanel].join("\n      "),
+    "site:unreviewed": familyUnreviewed({ id }),
+    "site:uses": uses.map((line) => `<li><code>${escapeHtml(line)}</code></li>`).join("\n          "),
+    "site:footer": familyFooter({ id }),
+    "site:player": playerMarkup(),
+    "site:speed": speedMarkup(),
+    "site:similar-modes": similarModes,
+    "site:export": exportPanel("", "100"),
+    "site:contributors": JSON.stringify(contributedBy()).replace(/</g, "\\u003c"),
+    "site:scripts": `<script>${FAMILY_SCRIPT}</script>\n    ${partsScript("")}`,
+    "site:book-links": inlineJson(book.links),
+    "site:archived": inlineJson(archived),
+    "site:book-data": inlineJson({ cells: book.cells, families: book.families, counts: book.counts }),
+    "site:samurai-data": inlineJson(samuraiData),
+  };
+
+  return readFileSync("demo/index.html", "utf8").replace(/<!--((?:family|frame|site):[a-z-]+)-->/g, (_mark, key) => {
+    if (!(key in values)) throw new Error(`demo/index.html asks for ${key}, which scripts/site.mjs does not make`);
+    return values[key];
+  });
+};
 
 // The Coverage page: every named crest of the crest books, each ours (a drawing, linked to the catalogue) or still to draw (a dashed
 // placeholder). Its list is the page's own JSON, with short keys: j ja, r reading, o romaji, e en, c chapter, f family, fe family in
