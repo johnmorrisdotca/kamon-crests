@@ -13,6 +13,7 @@ All notable changes to this project are written here. The format follows
 - **変わり花菱崩し (`kawari-hanabishi-kuzushi`).** A flower lozenge with rounded shoulders, parted by four slim pointed openings. Measured from frame 8 of the 1892 crest book. 肩の丸い花菱を、先のとがった細い空き四つで分けた紋です。1892年の紋帳の8コマを測って描きました。
 - **鬼花菱 (`oni-hanabishi`).** Four petals with sharp shoulders and pointed tips, set wide apart. Measured from frame 9 of the 1892 crest book. 肩も先もとがった四枚の花びらを、間を空けて並べた紋です。1892年の紋帳の9コマを測って描きました。
 - **葉牡丹（五つ葉） (`yo-botan`).** Five toothed peony leaves join round a small disc. Measured from frame 9 of the 1892 crest book. ぎざぎざの牡丹の葉五枚が、小さな丸のまわりにつながる紋です。1892年の紋帳の9コマを測って描きました。
+- **五つ桜碇 (`itsutsu-sakura-ikari`).** Five anchors stand in a circle, and the white between them makes a cherry blossom. Measured from frame 7 of the 1892 crest book. 碇を五つ丸く並べ、間に残る白が桜の花になる紋です。1892年の紋帳の7コマを測って描きました。
 
 ### Fixed
 
