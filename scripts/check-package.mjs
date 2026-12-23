@@ -104,8 +104,8 @@ if (crestName("mitsuba-aoi", "ja") !== "三つ葉葵" || term("tomoe")?.ja !== "
 if (findCrests({ motif: "paulownia" }).length < 3 || facets().frames.none < 10) throw new Error("/search answered wrongly");
 if (findCrests({ text: "キキョー紋" })[0]?.id !== "kikyo") throw new Error("/search did not rank the exact reading first");
 if (findBookCells([{ label: "いてふ菱", reading: "いちょうびし", frame: 5 }], "ichōbishi")[0]?.frame !== 5) throw new Error("/search did not find the book cell");
-const groups = await searchKamon("sekichikuchō");
-if (groups[0]?.kind !== "book" || groups[0].items[0]?.id !== "45-R-2-4") throw new Error("/search did not load its book index from the installed package");
+const groups = await searchKamon("matsubachō");
+if (groups[0]?.kind !== "book" || groups[0].items[0]?.id !== "31-R-4-4") throw new Error("/search did not load its book index from the installed package");
 for (const by of ["all", "shape", "motif", "frame", "arrangement"]) {
   const [first] = await similarTo("maru-ni-mitsuba-aoi", { by, limit: 1 });
   if (!first?.reason.en || !first.reason.ja || first.score <= 0 || (by === "all" && first.id !== "mitsuba-aoi")) throw new Error("/similar answered wrongly in " + by);
