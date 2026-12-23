@@ -18,7 +18,7 @@ export const tachiIneAwa = defineCrest({
     read: "2026-12-23",
     vectorised: true,
   },
-  measured: "The circle is about 316 pixels across in the cell and is made one true circle. The blades, the bands and the cut stalks follow the print, with the wiggles smoothed. The 69 grains stand where they are printed, each drawn as one plain rounded shape. The outer blade thins to about 1.3 units at the foot, where the print has one thick line. The blotted knot is simplified, and some short ticks in the inner blade are left out. The printed lines become white cuts 2 units wide.",
+  measured: "The circle is about 316 pixels across in the cell and is made one true circle. The blades, the bands and the cut stalks follow the print, with the wiggles smoothed. The 72 grains stand where they are printed, each drawn as one plain rounded shape. The outer blade thins to about 1.3 units at the foot, where the print has one thick line. The blotted knot is simplified, and some short ticks in the inner blade are left out. The printed lines become white cuts 2 units wide.",
   construction: {
     en: "A sheaf tied at the lower right bends round into a circle. Its long blades sweep over the top to the left, two ears hang inside with round grains, and the cut stalks lie across the foot in six steps.",
     ja: "右下で結んだ束が、曲がって円を作ります。長い葉は上を回って左へ伸び、内側に丸い粒の穂が二本下がります。切った茎は下に六段に並びます。",
