@@ -1711,3 +1711,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 角畳み三つ碇 (`kaku-datami-mitsu-ikari`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, third row, first column from the right, かくだゝみ三ツいかり (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳7コマ（左頁、三段目、右から一列目「かくだゝみ三ツいかり」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
 
 碇桐 (`ikari-giri`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (right page, first row, fourth column from the right, いかりぎり (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳7コマ（右頁、一段目、右から四列目「いかりぎり」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+
+蔓花菱 (`tsuru-hanabishi`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (left page, third row, second column from the right, つる花びし (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳8コマ（左頁、三段目、右から二列目「つる花びし」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
