@@ -15,6 +15,7 @@ All notable changes to this project are written here. The format follows
 - **鷹の丸 (`taka-no-maru`).** A hawk curls into a circle inside its own barred feathers. Vectorised from frame 21 of the 1892 crest book. 筋の入った羽に囲まれて、鷹が体を丸めて円になる紋です。1892年の紋帳の21コマから描き起こしました。
 - **番い鷹 (`tsugai-taka`).** One hawk stands on a T-shaped perch hung with a bell and a tassel. Vectorised from frame 21 of the 1892 crest book. 鈴と房の付いた丁字形の止まり木に、一羽の鷹が立つ紋です。1892年の紋帳の21コマから描き起こしました。
 - **鳳凰の丸 (`hoo-no-maru`).** A phoenix spreads its wings into a circle round its crested head. Vectorised from frame 10 of the 1892 crest book. 鳳凰が翼を広げ、冠羽のある頭を囲んで円を作る紋です。1892年の紋帳の10コマから描き起こしました。
+- **桐に鳳凰 (`kiri-ni-hoo`).** A phoenix with six long plumes comes down over paulownia flowers and leaves. Vectorised from frame 10 of the 1892 crest book. 六枚の長い羽を垂らした鳳凰が、桐の花と葉の上に舞い降りる紋です。1892年の紋帳の10コマから描き起こしました。
 
 ## [1.22.0] - 2026-12-23
 
