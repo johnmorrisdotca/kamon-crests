@@ -6,8 +6,11 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.23.0] - 2026-12-23
+
 ### Added
 
+- **13 new crests from the 1892 crest book,** listed below. 1892年の紋帳から描いた新しい紋13個を、下に並べました。
 - **三つ割り沢瀉 (`mitsuwari-omodaka`).** Three split arrowhead leaves turn round a circle, each with a sprig of five flowers. Drawn from frame 14 of the 1892 crest book. 割った沢瀉の葉を三枚、円の中に回して置き、それぞれに花を五つ付けた枝を添えた紋です。1892年の紋帳の14コマから描きました。
 - **三つ沢瀉の丸 (`mitsu-omodaka-no-maru`).** Three water plantain leaves meet tip to tip round a disc, with six flowering sprigs closing the round. Drawn from frame 14 of the 1892 crest book. 三枚の沢瀉の葉の先を合わせ、六本の花の枝で丸く囲んだ紋です。1892年の紋帳の14コマから描きました。
 - **三つ盛り沢瀉 (`mitsumori-omodaka`).** Three standing water plantains, one above two. Drawn from frame 14 of the 1892 crest book. まっすぐ立つ沢瀉を、上に一つ、下に二つ置いた紋です。1892年の紋帳の14コマから描きました。
