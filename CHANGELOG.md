@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **鳩の丸 (`hato-no-maru`).** A dove spreads its wings into a circle round its head. Vectorised from frame 8 of the 1892 crest book. 鳩が翼を広げ、頭を囲んで円を作る紋です。1892年の紋帳の8コマから描き起こしました。
+
 ## [1.25.0] - 2026-12-23
 
 ### Added
