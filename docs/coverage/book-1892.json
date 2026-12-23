@@ -611,7 +611,7 @@
   {"frame": 24, "page": "L", "row": 1, "col": 2, "label": "けんむめばち", "name": "剣梅鉢", "reading": "けんうめばち", "family": "梅", "labelConfidence": "sure", "ourId": "ken-umebachi"},
   {"frame": 24, "page": "L", "row": 1, "col": 3, "label": "三ッワリむめばち", "name": "三つ割り梅鉢", "reading": "みつわりうめばち", "family": "梅", "labelConfidence": "sure", "ourId": "mitsuwari-umebachi"},
   {"frame": 24, "page": "L", "row": 1, "col": 4, "label": "八重梅", "name": "八重梅", "reading": "やえうめ", "family": "梅", "labelConfidence": "sure", "ourId": "yae-muko-ume"},
-  {"frame": 24, "page": "L", "row": 2, "col": 1, "label": "二ッらん", "name": "二つ蘭", "reading": "ふたつらん", "family": "蘭", "labelConfidence": "sure", "ourId": null},
+  {"frame": 24, "page": "L", "row": 2, "col": 1, "label": "三ッらん", "name": "三つ蘭", "reading": "みつらん", "family": "蘭", "labelConfidence": "sure", "ourId": null},
   {"frame": 24, "page": "L", "row": 2, "col": 2, "label": "加賀むめばち", "name": "加賀梅鉢", "reading": "かがうめばち", "family": "梅", "labelConfidence": "sure", "ourId": "kaga-umebachi"},
   {"frame": 24, "page": "L", "row": 2, "col": 3, "label": "のぞきむめばち", "name": "覗き梅鉢", "reading": "のぞきうめばち", "family": "梅", "labelConfidence": "sure", "ourId": "nozoki-umebachi"},
   {"frame": 24, "page": "L", "row": 2, "col": 4, "label": "八重むめ", "name": "八重梅", "reading": "やえうめ", "family": "梅", "labelConfidence": "sure", "ourId": "yae-ume"},
