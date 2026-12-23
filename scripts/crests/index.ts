@@ -531,4 +531,7 @@ modules.push(hooNoMaru);
 import * as kiriNiHoo from "./kiri-ni-hoo.ts";
 modules.push(kiriNiHoo);
 
+import * as ineBishi from "./ine-bishi.ts";
+modules.push(ineBishi);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

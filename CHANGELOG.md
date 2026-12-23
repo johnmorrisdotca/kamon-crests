@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **稲菱 (`ine-bishi`).** Two small rice sheaves turn inside a lozenge. Drawn from frame 5 of the 1892 crest book. 菱の中で、小さな稲の束二つが向きを変えて並ぶ紋です。1892年の紋帳の5コマから描きました。
+
 ## [1.25.0] - 2026-12-23
 
 ### Added
