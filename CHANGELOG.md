@@ -13,6 +13,7 @@ All notable changes to this project are written here. The format follows
 - **破れ麻の葉 (`yabure-asa-no-ha`).** Two hemp stars stand side by side with some of their leaves torn away. Measured from frame 34 of the 1892 crest book. 葉がところどころ欠けた麻の葉が二つ並ぶ紋です。1892年の紋帳の34コマから測って描きました。
 - **崩し亀甲花菱 (`kuzushi-kikko-hanabishi`).** A flower lozenge lies over a tall tortoise shell laid across a wide one. Measured from frame 41 of the 1892 crest book. 縦長と横長の亀甲を重ね、その上に花菱を置いた紋です。1892年の紋帳の41コマから測って描きました。
 - **島原扇 (`shimabara-ogi`).** Two open fans lie one above the other. Measured from frame 35 of the 1892 crest book. 開いた扇を上下に二本重ねた紋です。1892年の紋帳の35コマから測って描きました。
+- **高崎扇 (`takasaki-ogi`).** Three open fans with jagged edges turn round the middle and make a star of twelve points. Measured from frame 35 of the 1892 crest book. 先がぎざぎざの扇を三本、輪になるように並べた紋です。1892年の紋帳の35コマから測って描きました。
 
 ### Fixed
 
