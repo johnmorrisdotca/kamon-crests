@@ -18,6 +18,7 @@ All notable changes to this project are written here. The format follows
 - **六角竹笹折り鶴 (`rokkaku-take-sasa-ori-tsuru`).** A folded crane stands inside a hexagon of six bamboo leaves. Vectorised from frame 37 of the 1892 crest book. 六枚の笹の葉で作った六角の中に、折り鶴が立つ紋です。1892年の紋帳の37コマから描き起こしました。
 - **房下がり扇丸 (`fusa-sagari-ogi-maru`).** An open fan closes the top of a ring, and its two tassels meet below. Vectorised from frame 36 of the 1892 crest book. 開いた扇が輪の上をふさぎ、二つの房が下で向き合う紋です。1892年の紋帳の36コマから描き起こしました。
 - **立ち稲粟 (`tachi-ine-awa`).** A tied sheaf bends into a circle with two grainy ears inside. Vectorised from frame 35 of the 1892 crest book. 結んだ束が円を作り、その中に粒の付いた穂が二本下がる紋です。1892年の紋帳の35コマから描き起こしました。
+- **三つ檜扇 (`mitsu-hi-ogi`).** Three cypress-slat fans turn round one centre and fill a circle. Vectorised from frame 35 of the 1892 crest book. 三本の檜扇が一つの中心を回り、円を埋める紋です。1892年の紋帳の35コマから描き起こしました。
 
 ## [1.26.0] - 2026-12-23
 

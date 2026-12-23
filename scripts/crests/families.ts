@@ -481,6 +481,7 @@ export function tagsForCrest(def: CrestDef, family: string): TagId[] {
  * that the plain 梅鉢's has not. 三つ割り菊 is drawn in its cell's thin ring, so 丸に三つ割り菊 has no plain twin without a frame.
  */
 const KIND_OF: Record<string, VariantKind> = {
+  "mitsu-hi-ogi": "form",
   "maru-ni-tsue-bato": "arrangement",
   "nozoki-umebachi": "arrangement",
   "nozoki-muko-ume": "arrangement",
@@ -634,6 +635,7 @@ const KIND_OF: Record<string, VariantKind> = {
 
 /** A frame variant's plain twin, where the parts name two crests: the left and the right manji, the 五三桐 and the 五七桐, the fan and the five-rib fan, and the plain and the Kaga plum bowl have the same parts. */
 const TWIN_OF: Record<string, string> = {
+  "mitsu-ogi": "mitsu-kumiawase-ogi",
   "chuwa-ni-tama": "kokumochi-hoju",
   "futowa-ni-tsuru-katabami": "tsuru-katabami",
   "maru-ni-kaji-no-ha": "kaji-no-ha",
