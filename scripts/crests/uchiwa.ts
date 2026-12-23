@@ -75,21 +75,21 @@ export const haUchiwa = defineCrest({
   build: haUchiwaBuild,
 });
 
-export const shuroUchiwa = defineCrest({
-  id: "shuro-uchiwa",
-  name: { en: "Palm-leaf fan", ja: "棕櫚団扇" },
-  reading: "しゅろうちわ",
-  romaji: "shuro uchiwa",
+export const takanohaUchiwa = defineCrest({
+  id: "takanoha-uchiwa",
+  name: { en: "Hawk-feather fan", ja: "鷹の羽団扇" },
+  reading: "たかのはうちわ",
+  romaji: "takanoha uchiwa",
   frame: "none",
   motifs: [{ motif: "round-fan", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["棕櫚うちは", "しゅろうちは"],
+  aliases: ["鷹はうちハ", "鷹羽団扇"],
   construction: {
-    en: "Pleated palm blades spread in pairs around the upright one. Each blade has a rounded tip, a white midrib and three V-shaped pleats. The handle has two small scrolls.",
-    ja: "中央の一枚を真上に置き、折り目のある棕櫚の葉を左右に広げます。葉先を丸くし、白い中肋と三つのV字の折り目を入れます。柄には小さな巻きを二つ置きます。",
+    en: "Hawk feathers spread in pairs around the upright one. Each feather has a rounded tip, a white shaft and three V-shaped marks. The handle has two small scrolls.",
+    ja: "中央の羽を真上に置き、鷹の羽を左右に広げます。羽の先を丸くし、白い軸と三つのV字の模様を入れます。柄には小さな巻きを二つ置きます。",
   },
-  measured: "The print repeats a narrow blade with rounded ends, a centre line and chevron marks. Six tip positions on one side set out the half-fan. The tip radii range from 12 to 17 and the upper blade reaches 134 above its root. The small variations in the print's fold spacing are made regular.",
-  source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "right page, first row, second column from the right: 棕櫚うちは, with しゅろ beside the kanji", ja: "右頁、一段目、右から二列目「棕櫚うちは」（「しゅろ」の振り仮名）" }, read: "2026-11-26", measured: true },
+  measured: "The print repeats a narrow feather with rounded ends, a centre line and chevron marks. Six tip positions on one side set out the half-fan. The tip radii range from 12 to 17 and the upper feather reaches 134 above its root. The small variations in the print's fold spacing are made regular.",
+  source: { ...SHINSEN_MONCHO, frame: 26, place: { en: "right page, first row, second column from the right: 鷹はうちハ", ja: "右頁、一段目、右から二列目「鷹はうちハ」" }, read: "2026-11-26", measured: true },
   build: shuroUchiwaBuild,
 });
 

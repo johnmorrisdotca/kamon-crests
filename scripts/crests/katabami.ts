@@ -2,15 +2,15 @@ import { futowaNiTsuruKatabamiBuild, hanareKenKatabamiBuild, sakaiKatabamiBuild,
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest, fam } from "./util.ts";
 
-export const maruNiHanareKenKatabami = defineCrest({
-  id: "maru-ni-hanare-ken-katabami",
-  name: { en: "Separated sword wood sorrel in a circle", ja: "丸に離れ剣片喰" },
-  reading: "まるにはなれけんかたばみ",
-  romaji: "maru ni hanare ken katabami",
+export const maruNiJakushuKatabami = defineCrest({
+  id: "maru-ni-jakushu-katabami",
+  name: { en: "Wakasa wood sorrel in a circle", ja: "丸に若州片喰" },
+  reading: "まるにじゃくしゅうかたばみ",
+  romaji: "maru ni jakushū katabami",
   frame: "ring-medium",
   motifs: [{ motif: "wood-sorrel", count: 3, arrangement: "radial" }, { motif: "sword", count: 3, arrangement: "radial" }],
   families: [],
-  aliases: ["丸に離剣片喰", "はなれけんかたばみ", "hanare ken katabami"],
+  aliases: ["丸に若州かたばみ"],
   construction: {
     en: "The 299-pixel cell has a band about 19–20 pixels wide; on the 192-unit circle it is 12.5 units. The averaged blade tips reach 81 units, their shoulders stand 22 units from the axis, and the leaf lobes use 23-unit circles at (±19, 50); a 13-unit heart and about 2 units of white separate the parts.",
     ja: "紋帳の輪は直径約299画素、幅19〜20画素なので、直径192単位に対して幅12.5単位にします。剣先は中心から81単位、肩は軸から22単位とし、葉は（±19、50）を中心とする半径23単位の円で作り、半径13単位の芯と約2単位の白ですき間をそろえます。",

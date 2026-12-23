@@ -30,22 +30,22 @@ export const geishuTakanoha = defineCrest({
   build: geishuTakanohaBuild,
 });
 
-export const dakiIriTakanoha = defineCrest({
-  id: "daki-iri-takanoha",
-  name: { en: "Crossed spotted hawk feathers with folded ends", ja: "抱き入り鷹の羽" },
-  reading: "だきいりたかのは",
-  romaji: "daki iri taka no ha",
+export const fuiriTakanoha = defineCrest({
+  id: "fuiri-takanoha",
+  name: { en: "Speckled hawk feathers", ja: "斑入り鷹の羽" },
+  reading: "ふいりたかのは",
+  romaji: "fuiri takanoha",
   frame: "none",
   motifs: [{ motif: "hawk-feather", count: 2, arrangement: "crossed" }],
   families: [],
-  aliases: ["抱入たか", "抱き入鷹の羽", "抱入鷹の羽"],
+  aliases: ["ふ入たか"],
   construction: {
     en: "Frame 21 gives the two profiles and their diagonal shafts, with two curved fold lines at each left end. The spots measure about 12–15 pixels across and use a common 6.3-pixel radius, with the longest reach of 164 pixels fitted inside the 96-unit layout circle.",
     ja: "21コマの図から羽二枚の輪郭と斜めの軸を測り、左の両端に二本ずつ折り返しの弧を置きます。斑の直径は約12〜15画素なので半径6.3画素にそろえ、中心から最長164画素の図柄を半径96単位の円に収めます。",
   },
   measured: "Frame 21 gives the uneven end profiles, two folds, ruled panel boundaries and the separate spot positions. The dividing lines and crossing are cut once.",
   note: { en: "Round spots fill the panels of two crossed feathers. The two folded ends remain visible on the left.", ja: "交差した二枚の羽の区切りに丸い斑を入れます。左には二つの折り返しが見えます。" },
-  source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "right page, first row, second column from the right, 抱入たか", ja: "右頁、一段目、右から二列目、抱入たか" }, read: "2026-12-09", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 21, place: { en: "right page, first row, second column from the right, ふ入たか", ja: "右頁、一段目、右から二列目、ふ入たか" }, read: "2026-12-09", measured: true },
   placementBuild: { module: new URL("./drawn/takanoha-spots.ts", import.meta.url), export: "dakiIriTakanohaBuild" },
   build: dakiIriTakanohaBuild,
 });

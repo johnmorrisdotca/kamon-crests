@@ -41,15 +41,15 @@ export const tsuruKuzushiGionMamori = defineCrest({
   build: tsuruKuzushiGionMamoriBuild,
 });
 
-export const mitsuHanaMamori = defineCrest({
-  id: "mitsu-hana-mamori",
-  name: { en: "Three-flower amulet", ja: "三つ花守り" },
-  reading: "みつはなまもり",
-  romaji: "mitsu hana mamori",
+export const tachibanaMamori = defineCrest({
+  id: "tachibana-mamori",
+  name: { en: "Tachibana amulet", ja: "立花守" },
+  reading: "たちばなまもり",
+  romaji: "tachibana mamori",
   frame: "none",
   motifs: [{ motif: "gion-amulet", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["三ッ花まもり"],
+  aliases: ["立花まもり"],
   construction: {
     en: "Strike the ring about the middle and cross two flat scrolls over it at half a right angle, the one that rises to the right on top. Carry the hooked band over the top from the upper scroll's end to a pointed tail, with a thin crescent under it. Bring the ribbon down the right side, set the band with its round head on the left, and spread the leaf below with its veins and scalloped edge.",
     ja: "中心に輪を打ち、その上に平たい巻物を二本、斜め45度に交差させます。右上がりの巻物を上にします。上の巻物の端から、かぎ形の帯を上に回して先をとがらせ、その下に細い三日月を置きます。右にはリボンを下ろし、左には丸い頭のある帯を置き、下には筋と波形の縁のある葉を広げます。",
@@ -59,7 +59,7 @@ export const mitsuHanaMamori = defineCrest({
     en: "Each piece is ink and a white line parts it from the piece it lies beside or over. The ring and the scrolls are set about the middle, where the print has them a unit or two off. The lower edge of the leaf, which the print carries to about 101 at its lower corners, is drawn in to the layout circle. The short stroke under the tail of the hooked band is drawn as a small second point, and the two curls on the leaf's edge are plain round cuts.",
     ja: "それぞれの部分を墨にし、となりや上に重なる部分とのあいだは白い線で分けました。図では輪と巻物が中心から1、2ずれていますが、ここでは中心に置きました。葉の下の縁は、図では左右の下で約101まで出ていますが、割り付けの円の中に収めました。かぎ形の帯の先の下にある短い線は、小さな二つ目のとがりにし、葉の縁の二つの巻きは丸い切り込みにしました。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 31, place: { en: "left page, fourth row, third column from the right: 三ッ花まもり", ja: "左頁、四段目、右から三列目「三ッ花まもり」" }, read: "2026-12-22", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 31, place: { en: "left page, fourth row, third column from the right: 立花まもり", ja: "左頁、四段目、右から三列目「立花まもり」" }, read: "2026-12-22", measured: true },
   build: mitsuHanaMamoriBuild,
 });
 

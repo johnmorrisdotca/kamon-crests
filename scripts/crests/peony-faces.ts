@@ -75,20 +75,20 @@ export const mukoBotan = defineCrest({
   build: drawn.mukoBotanBuild,
 });
 
-export const uraKaraBotanBishi = defineCrest({
-  id: "ura-kara-botan-bishi",
-  name: { en: "Back-view Chinese peony lozenge", ja: "裏唐牡丹菱" },
-  reading: "うらからぼたんびし",
-  romaji: "ura kara botan bishi",
+export const karakusaBotanBishi = defineCrest({
+  id: "karakusa-botan-bishi",
+  name: { en: "Arabesque peony lozenge", ja: "唐草牡丹菱" },
+  reading: "からくさぼたんびし",
+  romaji: "karakusa botan bishi",
   frame: "none",
   motifs: [{ motif: "peony", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["うら唐牡丹びし"],
+  aliases: ["から草牡丹びし"],
   construction: {
-    en: "A peony seen from behind: a round calyx on a short stalk with six petals round it, parted by white lines. Round it, scrolling tendrils are set in the shape of a lozenge: a finial and two curls above, two curls on each side and a pair of curls below. The right half mirrors the left.",
-    ja: "裏から見た牡丹です。短い茎のついた丸いがくのまわりに、白い線で分けた六枚の花びらを置きます。そのまわりに、唐草の巻きを菱の形に並べます。上に飾りと二つの巻き、左右に二つずつの巻き、下に一組の巻きです。右半分は左半分を写した形です。",
+    en: "A peony: a round heart on a short stalk with six petals round it, parted by white lines. Round it, scrolling tendrils are set in the shape of a lozenge: a finial and two curls above, two curls on each side and a pair of curls below. The right half mirrors the left.",
+    ja: "牡丹です。短い茎のついた丸い花心のまわりに、白い線で分けた六枚の花びらを置きます。そのまわりに、唐草の巻きを菱の形に並べます。上に飾りと二つの巻き、左右に二つずつの巻き、下に一組の巻きです。右半分は左半分を写した形です。",
   },
-  measured: "The うら唐牡丹びし of the 1892 crest book (frame 9, left page, fourth row, first column from the right), vectorised from the book. Each shape the print outlines is ink to the outer edge of its outline, and a printed line that parts two shapes is thinned to its middle and drawn again as a white line 2.7 pixels, 1.8 units, wide. The right half is the left half mirrored about an upright line through the middle of the stalk: the print's right-hand scrolls are filled in and broken where its left-hand ones are outlined bands. The smallest circle round the ink, 143.7 pixels in radius, is the layout circle 96: 0.67 units to a pixel. Closed by hand: the upper left petal's outline, open in the print for about 8 pixels where it meets the petal below it, with one short line. At the bottom centre the print's two lower scrolls share one line, which stands 4 pixels left of the mirror line: the white line between them is drawn on the mirror line, from the narrow paper opening above it down to the small foot. The curled head of each middle side scroll is parted from its band by the white line of the print's inner hook. Print specks smaller than 55 square pixels and marks narrower than 1.2 units are left out, and the outlines are smoothed by a pixel.",
-  source: { ...SHINSEN_MONCHO, frame: 9, place: { en: "left page, fourth row, first column from the right: うら唐牡丹びし", ja: "左頁、四段目、右から一列目「うら唐牡丹びし」" }, read: "2026-12-22", vectorised: true },
+  measured: "The から草牡丹びし of the 1892 crest book (frame 9, left page, fourth row, first column from the right), vectorised from the book. Each shape the print outlines is ink to the outer edge of its outline, and a printed line that parts two shapes is thinned to its middle and drawn again as a white line 2.7 pixels, 1.8 units, wide. The right half is the left half mirrored about an upright line through the middle of the stalk: the print's right-hand scrolls are filled in and broken where its left-hand ones are outlined bands. The smallest circle round the ink, 143.7 pixels in radius, is the layout circle 96: 0.67 units to a pixel. Closed by hand: the upper left petal's outline, open in the print for about 8 pixels where it meets the petal below it, with one short line. At the bottom centre the print's two lower scrolls share one line, which stands 4 pixels left of the mirror line: the white line between them is drawn on the mirror line, from the narrow paper opening above it down to the small foot. The curled head of each middle side scroll is parted from its band by the white line of the print's inner hook. Print specks smaller than 55 square pixels and marks narrower than 1.2 units are left out, and the outlines are smoothed by a pixel.",
+  source: { ...SHINSEN_MONCHO, frame: 9, place: { en: "left page, fourth row, first column from the right: から草牡丹びし", ja: "左頁、四段目、右から一列目「から草牡丹びし」" }, read: "2026-12-22", vectorised: true },
   build: uraKaraBotanBishiBuild,
 });

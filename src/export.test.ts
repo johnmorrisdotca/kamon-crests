@@ -65,7 +65,7 @@ describe("crest artwork exports", () => {
         expect(paths(file.data), `${id} ${part}`).toEqual(paths(staticSvg({ guides: [], shapes: unit })));
       }
     }
-    expect(counts).toMatchObject({ "kori-yukiwa snow-ring": 1, "mitsu-tsuru-aoi-maru hollyhock": 15, "cho-domoe butterfly": 3 });
+    expect(counts).toMatchObject({ "komori-yukiwa snow-ring": 1, "mitsu-tsuru-aoi-maru hollyhock": 15, "cho-domoe butterfly": 3 });
   });
 
   it("rejects unsupported artwork selections and unsafe colours, and reports unknown IDs", async () => {

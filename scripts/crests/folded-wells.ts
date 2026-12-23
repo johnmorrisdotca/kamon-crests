@@ -38,16 +38,16 @@ export const orikomiIzutsu = defineCrest({
   build: orikomiIzutsuBuild,
 });
 
-export const oriIgeta = defineCrest({
-  id: "ori-igeta",
-  name: { en: "Folded well frame", ja: "折り井桁" },
-  reading: "おりいげた",
-  romaji: "ori igeta",
+export const futoIgeta = defineCrest({
+  id: "futo-igeta",
+  name: { en: "Thick well frame", ja: "太井桁" },
+  reading: "ふといげた",
+  romaji: "futo igeta",
   frame: "none",
   motifs: [{ motif: "well-frame", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["折いげた"],
-  source: cell(6, "right page, third row, third column from the right: 折いげた", "右頁、三段目、右から三列目「折いげた」"),
+  aliases: ["太いげた"],
+  source: cell(6, "right page, third row, third column from the right: 太いげた", "右頁、三段目、右から三列目「太いげた」"),
   measured: "The outlines span about 314 by 234 pixels. Four broad bars cross around a small lozenge and four shorter returns sit beside the outer runs. The bars and their shorter returns stay inside the layout circle. The drawing equalises the slants and leaves narrow spaces at crossings and fold edges.",
   construction: {
     en: "Cross two pairs of sloping bands. Let the bands alternate over and under around the central lozenge. Place a short folded return beside each outer run.",

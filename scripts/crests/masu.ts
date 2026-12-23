@@ -58,18 +58,18 @@ export const itowaNiSangaiMasu = defineCrest({
   build: itowaNiSangaiMasuBuild,
 });
 
-export const chuwaNiHitotsuKasaneMasu = defineCrest({
-  id: "chuwa-ni-hitotsu-kasane-masu",
-  name: { en: "One nested measuring box in a medium ring", ja: "中輪に一つ重ね枡" },
-  reading: "ちゅうわにひとつかさねます",
-  romaji: "chūwa ni hitotsu kasane masu",
+export const chuwaNiFutatsuKasaneMasu = defineCrest({
+  id: "chuwa-ni-futatsu-kasane-masu",
+  name: { en: "Two nested measuring boxes in a medium ring", ja: "中輪に二つ重ね枡" },
+  reading: "ちゅうわにふたつかさねます",
+  romaji: "chūwa ni futatsu kasane masu",
   frame: "ring-medium",
-  motifs: [{ motif: "measuring-box", count: 1, arrangement: "single" }],
+  motifs: [{ motif: "measuring-box", count: 2, arrangement: "stacked" }],
   families: [],
-  aliases: ["中ワニ一ッかさね升"],
+  aliases: ["中ワニ二ツかさね升"],
   construction: { en: "Nested square rims sit upright within the medium ring.", ja: "辺を上下左右に向けた正方形の枡の縁を重ね、中輪に収めます。" },
   measured: "The squares have a common centre, with the outer corners reaching toward the inner circle.",
-  source: { ...SHINSEN_MONCHO, frame: 31, place: { en: "left page, third row, second column from the right: 中ワニ一ッかさね升", ja: "左頁、三段目、右から二列目「中ワニ一ッかさね升」" }, read: "2026-11-26", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 31, place: { en: "left page, third row, second column from the right: 中ワニ二ツかさね升", ja: "左頁、三段目、右から二列目「中ワニ二ツかさね升」" }, read: "2026-11-26", measured: true },
   build(c) {
     chuwaNiHitotsuKasaneMasuBuild(c);
   },

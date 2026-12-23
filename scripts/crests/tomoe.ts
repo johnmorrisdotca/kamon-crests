@@ -359,20 +359,20 @@ export const itakuraTomoe = defineCrest({
   },
 });
 
-export const mitsuyoriHitotsuTomoe = defineCrest({
-  id: "mitsuyori-hitotsu-tomoe",
-  name: { en: "Three gathered single-comma tomoe", ja: "三つ寄り一つ巴" },
-  reading: "みつよりひとつどもえ",
-  romaji: "mitsuyori hitotsudomoe",
+export const mitsumoriHitotsuTomoe = defineCrest({
+  id: "mitsumori-hitotsu-tomoe",
+  name: { en: "Three clustered single-comma tomoe", ja: "三つ盛り一つ巴" },
+  reading: "みつもりひとつどもえ",
+  romaji: "mitsumori hitotsudomoe",
   frame: "none",
   motifs: [{ motif: "tomoe", count: 3, arrangement: "triangle", turn: "left" }],
   families: [],
-  aliases: ["三ッより一ッ巴"],
+  aliases: ["三ツもり一ツ巴"],
   construction: {
     en: "Set three equal one-comma tomoe on a circle, with one at the top and two below. Turn their tails to the lower right, keeping all three units parallel.",
     ja: "円周を三等分し、上に一つ、下に二つの一つ巴を置きます。三つとも同じ向きで、尾は右下へ向かいます。",
   },
-  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, third row, third column from the right: 三ッより一ッ巴", ja: "右頁、三段目、右から三列目「三ッより一ッ巴」" }, read: "2026-11-27", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 11, place: { en: "right page, third row, third column from the right: 三ツもり一ツ巴", ja: "右頁、三段目、右から三列目「三ツもり一ツ巴」" }, read: "2026-11-27", measured: true },
   measured: "In hundredths of the full layout radius, the unit circles have radius 44 and their centres lie on a circle of radius 52. The existing one-comma construction is turned 72 degrees on each centre.",
   build(c) {
     c.guideCircle(C0, 52);
@@ -512,24 +512,24 @@ export const hanareMitsuDomoe = defineCrest({
   build: hanareMitsuDomoeBuild,
 });
 
-export const sujiIriMitsuDomoe = defineCrest({
-  id: "suji-iri-mitsu-domoe",
-  name: { en: "Three ribbed tomoe", ja: "筋入り三つ巴" },
-  reading: "すじいりみつどもえ",
-  romaji: "suji iri mitsudomoe",
+export const mitsuDomoeBasho = defineCrest({
+  id: "mitsu-domoe-basho",
+  name: { en: "Three swirling plantain leaves", ja: "三つ巴芭蕉" },
+  reading: "みつどもえばしょう",
+  romaji: "mitsudomoe bashō",
   frame: "none",
-  motifs: [{ motif: "tomoe", count: 3, arrangement: "radial" }],
+  motifs: [{ motif: "basho-leaf", count: 3, arrangement: "radial" }],
   families: [],
-  aliases: ["striped triple tomoe", "三ッ巴□せを"],
+  aliases: ["三ツ巴はせを"],
   construction: {
-    en: "Strike a round hub and a hooked sector. Its bend has two tangent circular arcs, with ruled ribs splayed across the curved panels. Repeat the sector by thirds of a turn.",
-    ja: "丸い中心と巻き込む一つ分を作ります。曲がりは接する二つの円弧で作り、曲がった面に筋を扇状に引きます。一つ分を120度ずつ回します。",
+    en: "Strike a round hub and a hooked leaf. Its bend has two tangent circular arcs, with ruled veins splayed across the curved panels. Repeat the leaf by thirds of a turn.",
+    ja: "丸い中心と巻き込む葉を一枚作ります。曲がりは接する二つの円弧で作り、曲がった面に葉脈を扇状に引きます。葉を120度ずつ回します。",
   },
   note: {
-    en: "The caption begins with three tomoe and its ending remains uncertain. The title describes the ribs. The irregular spacing of the print is made even by turning the first sector.",
-    ja: "名前のはじめは三つ巴と読めますが、後ろには読みきれない字があります。筋を手がかりに名を付け、原図のばらばらな間隔は、一つ分を回して整えました。",
+    en: "The irregular spacing of the print is made even by turning the first leaf.",
+    ja: "原図のばらばらな間隔は、葉一枚分を回して整えました。",
   },
-  measured: "Frame 8 R3 C2 shows three notched sectors, three contrasting fields of ribs in each, and a round hub. The rounded outer edge and the hub measure about 156 and 20 pixels in radius, giving 96 and 12 units. Set the curl with tangent radii 30 and 72 units from its measured bend. The printed notches lie at about 32°, 145°, and 246° from the right. Place them at 23°, 143°, and 263° to repeat the three sectors exactly. The visible cap, sweep and foot ribs fan from three separate centres measured in the print, with angular steps of 4.5°, 5.3° and 5.5° to regularise their spacing.",
-  source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "right page, third row, second column from the right: 三ッ巴□せを", ja: "右頁、三段目、右から二列目「三ッ巴□せを」" }, read: "2026-12-09", measured: true },
+  measured: "Frame 8 R3 C2 shows three notched leaves, three contrasting fields of veins in each, and a round hub. The rounded outer edge and the hub measure about 156 and 20 pixels in radius, giving 96 and 12 units. Set the curl with tangent radii 30 and 72 units from its measured bend. The printed notches lie at about 32°, 145°, and 246° from the right. Place them at 23°, 143°, and 263° to repeat the three leaves exactly. The visible cap, sweep and foot veins fan from three separate centres measured in the print, with angular steps of 4.5°, 5.3° and 5.5° to regularise their spacing.",
+  source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "right page, third row, second column from the right: 三ツ巴はせを", ja: "右頁、三段目、右から二列目「三ツ巴はせを」" }, read: "2026-12-09", measured: true },
   build: sujiIriMitsuDomoeBuild,
 });

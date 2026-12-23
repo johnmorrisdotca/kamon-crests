@@ -59,16 +59,16 @@ export const itsutsuRinpo = defineCrest({
   build(c) { rinpoBuild(c, { spokes: 5, between: 2, hub: 13.5, cheek: 23 }); },
 });
 
-export const kenRinpo = defineCrest({
-  id: "ken-rinpo",
-  name: { en: "Sword Dharma wheel", ja: "剣輪宝" },
-  reading: "けんりんぽう",
-  romaji: "ken rinpo",
+export const kageRinpo = defineCrest({
+  id: "kage-rinpo",
+  name: { en: "Outlined Dharma wheel", ja: "陰輪宝" },
+  reading: "かげりんぽう",
+  romaji: "kage rinpō",
   frame: "none",
   motifs: [{ motif: PART, count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["けんりんぼう"],
-  source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "left page, second row, second column from the right: けんりんぼう", ja: "左頁、二段目、右から二列目「けんりんぼう」" }, read: READ, measured: true },
+  aliases: ["かげりんぼう"],
+  source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "left page, second row, second column from the right: かげりんぼう", ja: "左頁、二段目、右から二列目「かげりんぼう」" }, read: READ, measured: true },
   measured: "Six large pointed swords break the outer rim. Two small ornamented tips sit between each pair. Each large sword carries two narrow openings and lines up with a circular perforation in the rim.",
   construction: {
     en: "Strike the hub and rim and divide them into six. Rule one large sword and two small points in each sector, adding small white openings. Place a round hole in the rim behind each large sword.",

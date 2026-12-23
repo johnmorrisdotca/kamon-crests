@@ -94,15 +94,15 @@ export const myogaTomoe = defineCrest({
   build: myogaTomoeBuild,
 });
 
-export const musubiMitsuMyoga = defineCrest({
-  id: "musubi-mitsu-myoga",
-  name: { en: "Knotted three myoga", ja: "結び三つ茗荷" },
-  reading: "むすびみつみょうが",
-  romaji: "musubi mitsu myōga",
+export const mukoMitsuMyoga = defineCrest({
+  id: "muko-mitsu-myoga",
+  name: { en: "Three facing ginger buds", ja: "向こう三つ茗荷" },
+  reading: "むこうみつみょうが",
+  romaji: "mukō mitsu myōga",
   frame: "none",
   motifs: [{ motif: "ginger", count: 3, arrangement: "radial" }],
   families: [],
-  aliases: ["むすび三ッめうが"],
+  aliases: ["むかふ三ツめうが"],
   construction: {
     en: "Three broad curling shoots turn toward a small open middle. Smaller pointed scales crowd between and behind them.",
     ja: "幅広く曲がった茗荷を三つ置き、小さくあいた中心を囲みます。その間と後ろに小さなとがった葉を詰めます。",
@@ -112,7 +112,7 @@ export const musubiMitsuMyoga = defineCrest({
     ja: "三つの茗荷を120度ずつ回します。曲がった先の間にできる小さなすき間は白く残します。",
   },
   measured: "The lower repeat reaches about 145 print pixels from the central opening. The upright group is made of two curled branches with white veins and a fringed crown. The shapes from the lower sector repeat at 120° intervals.",
-  source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "right page, first row, fourth column from the right: むすび三ッめうが", ja: "右頁、一段目、右から四列目「むすび三ッめうが」" }, read: "2026-12-09", vectorised: true },
+  source: { ...SHINSEN_MONCHO, frame: 42, place: { en: "right page, first row, fourth column from the right: むかふ三ツめうが", ja: "右頁、一段目、右から四列目「むかふ三ツめうが」" }, read: "2026-12-09", vectorised: true },
   build: musubiMitsuMyogaBuild,
 });
 

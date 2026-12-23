@@ -2,20 +2,20 @@ import { C0, Path, R, circle, polar } from "../construct/geo.ts";
 import { cell } from "./kaku-meyui.ts";
 import { defineCrest } from "./util.ts";
 
-export const nejiWa = defineCrest({
-  id: "neji-wa",
-  name: { en: "Twisted ring", ja: "捻じ輪" },
-  reading: "ねじわ",
-  romaji: "neji wa",
+export const fujiWa = defineCrest({
+  id: "fuji-wa",
+  name: { en: "Wisteria ring", ja: "藤輪" },
+  reading: "ふじわ",
+  romaji: "fuji wa",
   frame: "none",
-  motifs: [{ motif: "plain-ring", count: 1, arrangement: "single" }],
+  motifs: [{ motif: "wisteria", count: 1, arrangement: "ring" }],
   families: [],
-  aliases: ["ねぢ輪", "ねじ輪"],
-  source: cell(15, "left page, row 4, second column from the right: ねぢ輪", "左頁、四段目、右から二列目「ねぢ輪」"),
+  aliases: ["ふじ輪"],
+  source: cell(15, "left page, row 4, second column from the right: ふじ輪", "左頁、四段目、右から二列目「ふじ輪」"),
   measured: "Sixteen slanted divisions appear on each side of a narrow concentric strip. The rounded ridges make the outside and inside edges scalloped, with the opening about two thirds of the diameter.",
   construction: {
-    en: "Strike the narrow central strip. Set sixteen slanted, rounded folds on each side, with white breaks between the folds. The outer caps face out and the inner caps face the opening.",
-    ja: "中央に細い輪を打ち、その両側に丸みを帯びた斜めのひだを十六ずつ配します。各ひだの間を細く白く残し、外のひだは外へ、内のひだは中央の空きへ向けます。",
+    en: "Strike the narrow central strip. Set sixteen slanted, rounded wisteria leaves on each side, with white breaks between them. The outer caps face out and the inner caps face the opening.",
+    ja: "中央に細い輪を打ち、その両側に丸みを帯びた斜めの藤の葉を十六ずつ配します。葉の間を細く白く残し、外の葉は外へ、内の葉は中央の空きへ向けます。",
   },
   build(c) {
     c.guideCircle(C0, R);

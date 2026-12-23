@@ -93,21 +93,21 @@ export const niwaChigaiBo = defineCrest({
   },
 });
 
-export const sumikiriKakuNiMitsuHikiryo = defineCrest({
-  id: "sumikiri-kaku-ni-mitsu-hikiryo",
+export const sumikiriKakuNiFutatsuHikiryo = defineCrest({
+  id: "sumikiri-kaku-ni-futatsu-hikiryo",
   measured:
-    "The 1892 crest book's 角切ニ三ッ引 (frame 43, left page, row 3, column 4 from the right), an eight-sided frame drawn as two outlines with six lines running from top left to bottom right across the inside, read as the positions of those lines in the frame's own pixels, counted along a line at half a right angle to them from the middle: the two slanting sides of the inner outline (144 and 152 out, one each side) and four lines between them (109 and 38 out on one side, 38 and 109 on the other), so that three bars lie between pairs of lines (a bar 35 across at each end and one 76 across in the middle, the two ends touching the corners of the frame) and a white about 70 across lies between the bars. The outer outline is 287 across with its flat sides 145 long and the inner 188 across with flat sides 109, so the inner is 0.65 of the outer. The drawing puts the outer corners on the outer circle (the outer eight-sided frame 83.4 out to its sides, the inner 0.654 of it) and the bars 45 and 16 each side of the middle across the slant, and, where the book's single line parts a bar from the frame, a narrow white line of 2, so that the three bars stand apart from the frame and from each other.",
-  source: cell(43, "left page, row 3, fourth column from the right: 角切ニ三ッ引", "左頁、三段目、右から四列目「角切ニ三ッ引」"),
-  name: { en: "Three bars in a cut-corner square", ja: "隅切り角に三つ引両" },
-  reading: "すみきりかくにみつひきりょう",
-  romaji: "sumikiri kaku ni mitsu hikiryō",
+    "The 1892 crest book's 角切ニ二ツ引 (frame 43, left page, row 3, column 4 from the right), an eight-sided frame drawn as two outlines with six lines running from top left to bottom right across the inside, read as the positions of those lines in the frame's own pixels, counted along a line at half a right angle to them from the middle: the two slanting sides of the inner outline (144 and 152 out, one each side) and four lines between them (109 and 38 out on one side, 38 and 109 on the other), so that three bars lie between pairs of lines (a bar 35 across at each end and one 76 across in the middle, the two ends touching the corners of the frame) and a white about 70 across lies between the bars. The outer outline is 287 across with its flat sides 145 long and the inner 188 across with flat sides 109, so the inner is 0.65 of the outer. The drawing puts the outer corners on the outer circle (the outer eight-sided frame 83.4 out to its sides, the inner 0.654 of it) and the bars 45 and 16 each side of the middle across the slant, and, where the book's single line parts a bar from the frame, a narrow white line of 2, so that the three bars stand apart from the frame and from each other.",
+  source: cell(43, "left page, row 3, fourth column from the right: 角切ニ二ツ引", "左頁、三段目、右から四列目「角切ニ二ツ引」"),
+  name: { en: "Two bars in a cut-corner square", ja: "隅切り角に二つ引両" },
+  reading: "すみきりかくにふたつひきりょう",
+  romaji: "sumikiri kaku ni futatsu hikiryō",
   frame: "none",
-  motifs: [{ motif: "cut-corner-square", count: 1, arrangement: "single" }, { motif: "line", count: 3, arrangement: "rows" }],
+  motifs: [{ motif: "cut-corner-square", count: 1, arrangement: "single" }, { motif: "line", count: 2, arrangement: "rows" }],
   families: [],
-  aliases: ["隅切り角に三つ引き", "角切に三つ引", "隅切角に三つ引", "sumikiri kaku ni mitsu hiki", "three bars in an octagon"],
+  aliases: ["角切ニ二ツ引", "隅切り角に二つ引き"],
   construction: {
-    en: "A frame of eight sides, its corners on the outer circle, about a sixth of its width thick, and inside it three separate bars from top left to bottom right at half a right angle: a middle bar 31 across and a bar 16 across at each end, a white of about 29 across between the bars, and a narrow white line between the bars and the frame. The frame's inner outline is the outer one scaled by 0.65. Every side is ruled full length.",
-    ja: "角が外円の上にある八角形の枠で、太さは幅の約6分の1です。その内側を、左上から右下へ斜め45度に、離れた三本の棒が入ります。真ん中の棒は幅31、両端の棒は幅16で、棒の間には幅29ほどの白があり、棒と枠の間には細い白線が一本あります。枠の内側の輪郭は外側の輪郭を0.65倍にしたもので、辺はどれも端から端まで引きます。",
+    en: "A frame of eight sides, its corners on the outer circle, about a sixth of its width thick. Inside it, at half a right angle from top left to bottom right, two broad white bars part a middle strip 31 across from a strip 16 across at each end, with a narrow white line between the strips and the frame. The frame's inner outline is the outer one scaled by 0.65. Every side is ruled full length.",
+    ja: "角が外円の上にある八角形の枠で、太さは幅の約6分の1です。その内側を、左上から右下へ斜め45度に、太い白の二本の引両が通り、真ん中の幅31の帯と両端の幅16の帯を分けます。帯と枠の間には細い白線が一本あります。枠の内側の輪郭は外側の輪郭を0.65倍にしたもので、辺はどれも端から端まで引きます。",
   },
   build(c) {
     const half = 83.4;

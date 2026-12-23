@@ -10,21 +10,21 @@ import { akitaHanaOgiBuild } from "./drawn/akita-hana-ogi.ts";
 import { itsutsuChukeiOgiBuild } from "./drawn/itsutsu-chukei-ogi.ts";
 import { mitsuSuehiroBuild } from "./drawn/mitsu-suehiro.ts";
 
-export const mitsuKumiawaseOgi = defineCrest({
-  id: "mitsu-kumiawase-ogi",
-  name: { en: "Three folding fans joined together", ja: "三つ組合せ扇" },
-  reading: "みつくみあわせおうぎ",
-  romaji: "mitsu kumiawase ōgi",
+export const mitsuShiriAwaseOgi = defineCrest({
+  id: "mitsu-shiri-awase-ogi",
+  name: { en: "Three fans, handles together", ja: "三つ尻合わせ扇" },
+  reading: "みつしりあわせおうぎ",
+  romaji: "mitsu shiri awase ōgi",
   frame: "none",
   motifs: [{ motif: "fan", count: 3, arrangement: "radial" }],
   families: [],
-  aliases: ["三ッ組合あふぎ"],
+  aliases: ["三ツ尻合あふぎ"],
   construction: {
     en: "Three closed fans radiate from a small opening, one upright and the other two set equally to either side. Each has two tapered panels of paper and a straight spine, with a white seam on either side.",
     ja: "閉じた扇を三本、中心に小さな空きを残して並べ、一本を真上に、残りの二本を左右に等しい角度で置きます。扇は先の広い二枚の地紙とまっすぐな親骨で作り、親骨の両側に細い白い線を残します。",
   },
   measured: "The upper fan's paper is 125 units long and 73 to 57 wide in the cell crop, and its spine projects about 28 beyond the paper. At the crest's scale these are rounded to 71, 42 to 32 and 16. The side fans are inclined about 16 and 28 degrees from horizontal in the print. Their axes are set at 22.5 degrees from horizontal on both sides.",
-  source: { ...SHINSEN_MONCHO, frame: 35, place: { en: "left page, first row, second column from the right: 三ッ組合あふぎ", ja: "左頁、一段目、右から二列目「三ッ組合あふぎ」" }, read: "2026-11-26", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 35, place: { en: "left page, first row, second column from the right: 三ツ尻合あふぎ", ja: "左頁、一段目、右から二列目「三ツ尻合あふぎ」" }, read: "2026-11-26", measured: true },
   build: mitsuKumiawaseOgiBuild,
 });
 
@@ -235,21 +235,21 @@ export const itsutsuOgi = defineCrest({
   build: itsutsuOgiBuild,
 });
 
-export const nusaOgi = defineCrest({
-  id: "nusa-ogi",
-  name: { en: "Folding fan with trailing tassels", ja: "幣扇" },
-  reading: "ぬさおうぎ",
-  romaji: "nusa ōgi",
+export const fusaOgi = defineCrest({
+  id: "fusa-ogi",
+  name: { en: "Tasselled fan", ja: "房扇" },
+  reading: "ふさおうぎ",
+  romaji: "fusa ōgi",
   frame: "none",
   motifs: [{ motif: "fan", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["ぬさあふぎ"],
+  aliases: ["ふさあふぎ"],
   construction: {
     en: "Strike the broad fan face and the inner arc. Rule the ribs about the pivot. Loop the short cords under the two guards, and curve two longer cords below the pivot, each ending in a knotted tassel.",
     ja: "広い扇面と内側の弧を打ち、要から骨を引きます。左右の親骨の下に短い紐を掛け、要の下には結び目と房のついた二本の長い紐を曲げて引きます。",
   },
   measured: "In the labelled cell the face is about 303 pixels across and the pivot stands about 172 pixels below its crown. On the working page the two radii of the face are 94 and 40 and the two guards stand 63 degrees from upright. The cord loops turn under the guards, with the asymmetrical trailing ends following the source.",
-  source: { ...SHINSEN_MONCHO, frame: 36, place: { en: "right page, second row, first column from the right: ぬさあふぎ", ja: "右頁、二段目、右から一列目「ぬさあふぎ」" }, read: "2026-11-27", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 36, place: { en: "right page, second row, first column from the right: 婦さあふぎ", ja: "右頁、二段目、右から一列目「婦さあふぎ」" }, read: "2026-11-27", measured: true },
   build: nusaOgiBuild,
 });
 
@@ -288,21 +288,21 @@ export const hakoOgi = defineCrest({
   build: hakoOgiBuild,
 });
 
-export const genjiHiOgi = defineCrest({
-  id: "genji-hi-ogi",
-  name: { en: "Genji cypress fan", ja: "源氏檜扇" },
-  reading: "げんじひおうぎ",
-  romaji: "genji hiōgi",
+export const gangiHiOgi = defineCrest({
+  id: "gangi-hi-ogi",
+  name: { en: "Stepped cypress fan", ja: "雁木檜扇" },
+  reading: "がんぎひおうぎ",
+  romaji: "gangi hiōgi",
   frame: "none",
   motifs: [{ motif: "fan", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["げんぢひあふぎ"],
+  aliases: ["がんぎひあふぎ"],
   construction: {
     en: "Rule eight stepped slats and a curved belt with seven bindings. Lay the decorated guard over the fan and pierce a small eye. Hang two pairs of knotted pendants from looped cords.",
     ja: "段を付けた八枚の骨を引き、七つの留め具のある弧の帯を重ねます。模様のある親骨に小さな要の穴を開け、輪にした紐から二対の結び房を下げます。",
   },
   measured: "Eight steps spread across the fan, with tips at radii from 88 to 107 on the working page. Seven straight bindings cross the band. Four equal pendants hang from loops beneath the slats and guard.",
-  source: { ...SHINSEN_MONCHO, frame: 36, place: { en: "right page, first row, first column from the right: げんぢひあふぎ", ja: "右頁、一段目、右から一列目「げんぢひあふぎ」" }, read: "2026-11-27", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 36, place: { en: "right page, first row, first column from the right: がんぎひあふぎ", ja: "右頁、一段目、右から一列目「がんぎひあふぎ」" }, read: "2026-11-27", measured: true },
   build: genjiHiOgiBuild,
 });
 

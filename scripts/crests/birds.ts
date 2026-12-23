@@ -243,25 +243,25 @@ export const hoo = defineCrest({
   build: hooBuild,
 });
 
-export const niwaHiyodori = defineCrest({
-  id: "niwa-hiyodori",
-  name: { en: "Two bulbuls", ja: "二羽鵯" },
-  reading: "にわひよどり",
-  romaji: "niwa hiyodori",
+export const nihikiHiyoko = defineCrest({
+  id: "nihiki-hiyoko",
+  name: { en: "Two chicks", ja: "二匹ひよこ" },
+  reading: "にひきひよこ",
+  romaji: "nihiki hiyoko",
   frame: "none",
-  motifs: [{ motif: "bulbul", count: 2, arrangement: "facing" }],
+  motifs: [{ motif: "chick", count: 2, arrangement: "facing" }],
   families: [],
-  aliases: ["二ひきひよとり", "二羽ひよどり", "ひよどり", "hiyodori", "bulbul"],
+  aliases: ["二ひきひよこ", "ひよこ"],
   note: {
-    en: "The birds turn toward each other with their heads at different heights. The left bird's head tuft is left out.",
-    ja: "二羽は頭の高さを変えて向き合います。左の鳥の頭の冠羽は描いていません。",
+    en: "The chicks turn toward each other with their heads at different heights. The left chick's head tuft is left out.",
+    ja: "二匹は頭の高さを変えて向き合います。左のひよこの頭の毛は描いていません。",
   },
   construction: {
-    en: "The left bird holds its neck upright and lifts one foot. The right bird stretches its neck, showing a small crest on its head and an open tail. The print also gives the left bird a head tuft, which is not drawn. Each wing has bands and feather divisions measured separately from its part of the cell.",
-    ja: "左の鳥は首を立てて片足を上げます。右の鳥は首を伸ばし、小さな冠羽と開いた尾を見せます。左の鳥にも紋帳では冠羽がありますが、描いていません。翼の横筋と羽の分かれ目は、左右の鳥それぞれについて別々に測りました。",
+    en: "The left chick holds its neck upright and lifts one foot. The right chick stretches its neck, showing a small tuft on its head and an open tail. The print also gives the left chick a head tuft, which is not drawn. Each wing has bands and feather divisions measured separately from its part of the cell.",
+    ja: "左のひよこは首を立てて片足を上げます。右のひよこは首を伸ばし、頭の小さな毛と開いた尾を見せます。左のひよこにも紋帳では頭の毛がありますが、描いていません。翼の横筋と羽の分かれ目は、左右それぞれについて別々に測りました。",
   },
-  measured: "From frame 44, in crop pixels. The upright bird's head reaches y = 23 and its beak reaches x = 172. The bird at the right has its beak at (174, 152) and its tail reaches x = 335. The intervening space and the unequal positions of each bird's feet were kept. The two birds are not repeats and nothing was made equal: the band and tail-bar widths of 3.2 to 5.0 pixels are as measured. The print's wing hatching (about 7 to 8 fine lines against 4 broad bands here), the open beaks, the left bird's head tuft and the toed feet are simplified or left out. The printed counter is ひき, and the catalogue reads 二羽 as にわ. The drawing uses 0.503 units per pixel, with most ruled and arced bands 3.2–5.0 crop pixels wide.",
-  source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, fourth row, fourth column from the right: 二ひきひよとり", ja: "右頁、四段目、右から四列目「二ひきひよとり」" }, read: "2026-12-09", measured: true },
+  measured: "From frame 44, in crop pixels. The upright chick's head reaches y = 23 and its beak reaches x = 172. The chick at the right has its beak at (174, 152) and its tail reaches x = 335. The intervening space and the unequal positions of each chick's feet were kept. The two chicks are not repeats and nothing was made equal: the band and tail-bar widths of 3.2 to 5.0 pixels are as measured. The print's wing hatching (about 7 to 8 fine lines against 4 broad bands here), the open beaks, the left chick's head tuft and the toed feet are simplified or left out. The drawing uses 0.503 units per pixel, with most ruled and arced bands 3.2–5.0 crop pixels wide.",
+  source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, fourth row, fourth column from the right: 二ひきひよこ", ja: "右頁、四段目、右から四列目「二ひきひよこ」" }, read: "2026-12-09", measured: true },
   build: niwaHiyodoriBuild,
 });
 

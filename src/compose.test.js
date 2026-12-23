@@ -341,7 +341,7 @@ describe("what the catalogue says of it", () => {
     expect(found("karahana", { arrangement: "ring", count: 3 })).toEqual(["mitsumori-karahana"]);
     expect(found("hidari-hitotsu-tomoe", { frame: "ring-medium", arrangement: "radial", count: 3 })).toEqual(["maru-ni-hidari-mitsu-tomoe"]);
     expect(found("hidari-hitotsu-tomoe", { frame: "ring-medium", arrangement: "radial", count: 3, mirror: true })).toEqual(["maru-ni-migi-mitsu-tomoe"]);
-    expect(found("hidari-hitotsu-tomoe", { arrangement: "ring", count: 3 })).toEqual(["mitsuyori-hitotsu-tomoe"]);
+    expect(found("hidari-hitotsu-tomoe", { arrangement: "ring", count: 3 })).toEqual(["mitsumori-hitotsu-tomoe"]);
     expect(found("hidari-hitotsu-tomoe", { arrangement: "ring", count: 7 })).toEqual(["tomoe-shichiyo"]);
   });
 

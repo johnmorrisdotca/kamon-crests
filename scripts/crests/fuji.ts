@@ -286,21 +286,21 @@ export const shibataFuji = defineCrest({
   },
 });
 
-export const musubiFuji = defineCrest({
-  id: "musubi-fuji",
-  name: { en: "Knotted wisteria", ja: "結び藤" },
-  reading: "むすびふじ",
-  romaji: "musubi fuji",
+export const mukaiFuji = defineCrest({
+  id: "mukai-fuji",
+  name: { en: "Facing wisteria", ja: "向かい藤" },
+  reading: "むかいふじ",
+  romaji: "mukai fuji",
   frame: "none",
   motifs: [{ motif: "wisteria", count: 2, arrangement: "ring" }],
   families: [],
-  aliases: ["むすびふぢ"],
+  aliases: ["むかひふぢ"],
   construction: {
     en: "Two opposing wisteria sprays form a round shape. Their paired stalks interlace and end in short curls.",
     ja: "向かい合う二房の藤を丸く並べます。それぞれの茎を編み合わせ、先端を短く巻きます。",
   },
   measured: "The printed racemes and the two central knots were measured from the 1892 cell. The racemes are exact half turns, and paper separates the raised strands where the stalks cross.",
-  source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "right page, fourth row, fourth column from the right: むすびふぢ", ja: "右頁、四段目、右から四列目「むすびふぢ」" }, read: "2026-11-27", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 32, place: { en: "right page, fourth row, fourth column from the right: むかひふぢ", ja: "右頁、四段目、右から四列目「むかひふぢ」" }, read: "2026-11-27", measured: true },
   build: musubiFujiBuild,
 });
 

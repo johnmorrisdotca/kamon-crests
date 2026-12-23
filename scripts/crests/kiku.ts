@@ -520,21 +520,21 @@ export const kikuZuru = defineCrest({
   build: kikuZuruBuild,
 });
 
-export const kikuNoEda = defineCrest({
-  id: "kiku-no-eda",
-  name: { en: "Chrysanthemum branch", ja: "菊の枝" },
-  reading: "きくのえだ",
-  romaji: "kiku no eda",
+export const kikuNoOrieda = defineCrest({
+  id: "kiku-no-orieda",
+  name: { en: "Broken-off chrysanthemum branch", ja: "菊の折り枝" },
+  reading: "きくのおりえだ",
+  romaji: "kiku no orieda",
   frame: "none",
   motifs: [{ motif: "chrysanthemum", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["きくの枝"],
+  aliases: ["きくの折枝"],
   construction: {
     en: "Six veined leaves grow on a tapering branch below a flower of rounded petals around an oval seed head.",
     ja: "先細りの枝に葉脈のある六枚の葉を付け、丸い花びらで囲んだ楕円形の花芯を上に置きます。",
   },
   measured: "The six leaf tips, branch, oval seed head and spread of the petals were measured from the 1892 cell.",
-  source: { ...SHINSEN_MONCHO, frame: 40, place: { en: "right page, first row, second column from the right: きくの枝", ja: "右頁、一段目、右から二列目「きくの枝」" }, read: "2026-11-27", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 40, place: { en: "right page, first row, second column from the right: きくの折枝", ja: "右頁、一段目、右から二列目「きくの折枝」" }, read: "2026-11-27", measured: true },
   build: kikuNoEdaBuild,
 });
 
