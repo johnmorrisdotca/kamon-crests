@@ -1608,6 +1608,6 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 
 糸輪に銀杏菱 (`itowa-ni-icho-bishi`) was vectorised from [frame 5 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/5) (left page, fourth row, second column from the right, 糸ワにいてふ菱), read on 2026-12-23. 1892年の紋帳5コマ（左頁、四段目、右から二列目「糸ワにいてふ菱」）を2026年12月23日に読み、図の線を描き起こしました。
 
-雪輪に違い折り熨斗 (`yukiwa-ni-chigai-ori-noshi`) was vectorised from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (left page, third row, first column from the right, 雪ワちがひ折のし), read on 2026-12-23. 1892年の紋帳26コマ（左頁、三段目、右から一列目「雪ワちがひ折のし」）を2026年12月23日に読み、図の線を描き起こしました。
+雪輪に違い折り熨斗 (`yukiwa-ni-chigai-ori-noshi`) was vectorised from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (left page, third row, first column from the right, 雪ワちがひ折のし), read on 2026-12-22. 1892年の紋帳26コマ（左頁、三段目、右から一列目「雪ワちがひ折のし」）を2026年12月22日に読み、図の線を描き起こしました。
 
 変わり鳥兜 (`kawari-torikabuto`) was vectorised from [frame 11 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/11) (right page, first row, first column from the right, かはり鳥かぶと), read on 2026-12-22. 1892年の紋帳11コマ（右頁、一段目、右から一列目「かはり鳥かぶと」）を2026年12月22日に読み、図の線を描き起こしました。
