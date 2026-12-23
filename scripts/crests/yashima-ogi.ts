@@ -21,7 +21,7 @@ export const yashimaOgi = defineCrest({
   measured: "The crest is about 296 pixels wide in the cell. The waves, the fan and the six drops are drawn where they are printed, with the wiggles smoothed. The drops, printed as small rings, are filled, and one keeps its pointed top. The blotted ribs of the fan are drawn as five thin even lines, and the slat beside the fan at the right is drawn plain. The printed lines become white cuts 2 units wide.",
   construction: {
     en: "An open fan with a sun on it floats at the top of a circle of curling waves. Six drops of spray fly in the open space below its pivot. The name recalls the fan shot down at the battle of Yashima.",
-    ja: "日の丸を描いた開いた扇が、巻いた波の輪の上に浮かびます。扇の要の下の空いたところに、しぶきが六つ飛びます。名は、屋島の戦いで射落とされた扇にちなみます。",
+    ja: "日の丸のある開いた扇が、巻いた波の輪の上に浮かびます。扇の要の下の空いたところに、しぶきが六つ飛びます。名前は、屋島の戦いで射落とされた扇にちなみます。",
   },
   build: yashimaOgiBuild,
 });

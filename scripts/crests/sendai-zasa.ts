@@ -21,7 +21,7 @@ export const sendaiZasa = defineCrest({
   measured: "The wreath is about 320 pixels wide in the cell. The left half is drawn and mirrored about the middle line. The right half of the print is a few units wider, and has 16 outer leaves where the left has 15. The leaves are drawn as plain ovals with one vein. The neck feathers of the sparrows run together in the print and are drawn as even rows. One very short shade line at the lower left is left out, and a white line stays between the two beaks. The printed lines become white cuts 1.6 to 2 units wide.",
   construction: {
     en: "Two bamboo canes bend up from the foot into a ring, and their cut ends stand open at the top. Double lines mark the joints, and twigs with single leaves grow outside and inside. Two sparrows meet beak to beak within, one wing raised and the tail feathers swept to the foot.",
-    ja: "二本の竹が下から左右に曲がって輪になり、上で切り口が向き合います。二本線で節を表し、外と内に葉の付いた小枝が出ます。輪の中で二羽の雀がくちばしを合わせ、羽を上に、尾を下に伸ばします。",
+    ja: "二本の竹が下から左右に曲がって輪になり、上で切り口が向き合います。二本線で節を表し、外と内に、葉が一枚ずつ付いた小枝が出ます。輪の中で二羽の雀がくちばしを合わせ、片方の羽を上げて、尾を下へ伸ばします。",
   },
   build: sendaiZasaBuild,
 });

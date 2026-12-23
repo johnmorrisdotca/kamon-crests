@@ -85,7 +85,7 @@ export const mitsuKumiawaseIcho = defineCrest({
   aliases: ["三ッ組合いてふ"],
   construction: {
     en: "Three ginkgo leaves fan out to one circle, 120 degrees apart, and meet at their corners. Each leaf has nine lobes, two small curls and three veins. Each stalk crosses the middle, over the stalk on one side and under the leaf on the other, and its cut end shows in the opening between two leaves. One leaf is drawn and turned three times.",
-    ja: "銀杏の葉を三枚、120度ずつ回して一つの円に広げ、角と角を合わせます。葉の縁には丸い山が九つ、小さな巻きが二つあり、葉の中に筋が三本あります。軸は中央で組み合い、一本の軸の上を通って隣の葉の下をくぐり、切り口が葉と葉の間に出ます。一枚を描き、三回まわします。",
+    ja: "銀杏の葉を三枚、120度ずつ回して円いっぱいに広げ、角と角を合わせます。葉の縁には丸い山が九つ、小さな巻きが二つあり、葉の中に筋が三本あります。三本の軸は中央で組み合います。どの軸も、片方の隣の軸の上を通り、もう片方の隣の葉の下をくぐって、切り口が葉と葉の間に出ます。一枚を描き、三回まわします。",
   },
   measured: "In the printed cell the leaves reach about 142 pixels from the middle. The three leaves differ in the print: the veins of the left and lower right leaves sit up to about 6 pixels away from the averaged ones, and the lobes are uneven in number and size. They are averaged into one leaf with nine equal lobes, turned exactly. The over and under of the stalks is as printed.",
   source: { ...SHINSEN_MONCHO, frame: 5, place: { en: "left page, third row, fourth column from the right: 三ッ組合いてふ", ja: "左頁、三段目、右から四列目「三ッ組合いてふ」" }, read: "2026-12-23", measured: true },
@@ -103,7 +103,7 @@ export const mitsuYoseIcho = defineCrest({
   aliases: ["三ッよせいてふ"],
   construction: {
     en: "Three ginkgo leaves fan out to one circle, 120 degrees apart, and meet at their corners. Each leaf has nine lobes, two small curls and three veins. Each stalk bends to one side from the foot of its leaf and runs out in the opening beside it, so that the three stalks turn the same way round the open middle. One leaf is drawn and turned three times.",
-    ja: "銀杏の葉を三枚、120度ずつ回して一つの円に広げ、角と角を合わせます。葉の縁には丸い山が九つ、小さな巻きが二つあり、葉の中に筋が三本あります。軸は葉の付け根から横に曲がり、隣の葉との間へ伸びます。三本の軸は、中央のまわりで同じ向きに回ります。一枚を描き、三回まわします。",
+    ja: "銀杏の葉を三枚、120度ずつ回して円いっぱいに広げ、角と角を合わせます。葉の縁には丸い山が九つ、小さな巻きが二つあり、葉の中に筋が三本あります。軸は葉の付け根から横に曲がり、隣の葉との間へ伸びます。三本の軸は、中央のまわりで同じ向きに回ります。一枚を描き、三回まわします。",
   },
   measured: "In the printed cell the leaves reach about 144 pixels from the middle. The three leaves differ by several pixels in the print and their lobes are uneven in number and size. They are averaged into one leaf with nine equal lobes, turned exactly.",
   source: { ...SHINSEN_MONCHO, frame: 5, place: { en: "left page, fourth row, third column from the right: 三ッよせいてふ", ja: "左頁、四段目、右から三列目「三ッよせいてふ」" }, read: "2026-12-23", measured: true },
