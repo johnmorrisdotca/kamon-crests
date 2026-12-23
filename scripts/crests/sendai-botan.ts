@@ -19,7 +19,7 @@ export const sendaiBotan = defineCrest({
     en: "The print's two leaves differ in outline. The left half is drawn and mirrored.",
     ja: "紋帳では左右の葉の形がちがいます。ここでは左半分を描き、左右対称にしています。",
   },
-  measured: "Vectorised from the left half of the cell, from the middle of the printed lines, 0.64 units to a pixel of the full-size scan. The flower stands about 9 pixels of the picture right of the leaves' middle in the left half and is moved by 3 units to share one middle line; the printed right leaf stands up to about 12 units higher and further out. The heart has 16 dots; the print has 15 or 16. The buds are clotted in the print: six pointed sepals are read there, and a pale petal that joins the other bud's. The white lines are 2 wide and the veins 1.9.",
+  measured: "Vectorised from the left half of the cell, from the middle of the printed lines, 0.64 units to a pixel of the full-size scan. The flower stands about 9 pixels of the picture right of the leaves' middle in the left half and is moved by 3 units to share one middle line; the printed right leaf stands up to about 12 units higher and further out. The heart has 16 dots; the print has 15 or 16. The buds are clotted in the print: six pointed sepals are read there, and a pale petal that joins the other bud's. The print's petal edges are finely waved; here they are smoothed to plain curves, except the front petal's top and the fold at the foot. The white lines are 2 wide and the veins 1.9.",
   source: {
     ...SHINSEN_MONCHO,
     frame: 9,
