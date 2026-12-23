@@ -13,6 +13,7 @@ All notable changes to this project are written here. The format follows
 - **玉 (`tama`).** A large sacred jewel with smaller jewels nested in it and three flames. Vectorised from frame 21 of the 1892 crest book. 大きな宝珠の中に小さな宝珠を重ね、三つの炎を付けた紋です。1892年の紋帳の21コマから描き起こしました。
 - **豆蔵菱 (`mamezo-bishi`).** Two balancing dolls stand foot to foot, and their weighted rods close a lozenge. Measured from frame 30 of the 1892 crest book. 二つの豆蔵が足を向け合い、重りの付いた棒で菱の形を作る紋です。1892年の紋帳の30コマから測って描きました。
 - **二つ結綿 (`futatsu-yuiwata`).** Two tied bundles of cotton face each other. Vectorised from frame 42 of the 1892 crest book. 二つの結綿が、上と下から向かい合う紋です。1892年の紋帳の42コマから描き起こしました。
+- **糸輪に銀杏菱 (`itowa-ni-icho-bishi`).** Two ginkgo leaves make a lozenge inside a thin ring. Vectorised from frame 5 of the 1892 crest book. 二枚の銀杏の葉が、糸輪の中で菱の形を作る紋です。1892年の紋帳の5コマから描き起こしました。
 
 ## [1.25.0] - 2026-12-23
 
