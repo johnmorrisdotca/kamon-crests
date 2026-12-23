@@ -1,11 +1,11 @@
 import { WEIGHT } from "../../construct/builder.ts";
 import type { Builder } from "../../construct/builder.ts";
-import { DEG, angleOf, bowedArc, carve, circleThrough, disc, onCircle, seg, shortArc, thickArc, toPath } from "../../construct/compass.ts";
+import { DEG, angleOf, bowedArc, carve, circleThrough, disc, onCircle, seg, shortArc, thickArc, thickSeg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { gentianFlower } from "../library/gentian-flower.ts";
 import { fillPart, layerParts } from "../library/layers.ts";
-import { leafLens } from "../library/leaf-lens.ts";
+import { leafLens, leafLensOutline } from "../library/leaf-lens.ts";
 import { PAPER } from "../library/part.ts";
 
 const GENTIAN = "gentian";
@@ -60,17 +60,29 @@ export function mitsuRindoBuild(c: Builder): void {
   }
 }
 
-function huggingLeaf(room: number, side: number, under: number, vein: number): Region[] {
+/** A leaf along the circle. Its vein runs over the `veined` share of its length, and `cleared` is taken out of it. */
+function huggingLeaf(room: number, side: number, under: number, vein: number, veined: V = [.14, .86], cleared: Region[] = []): Region[] {
   const foot: V = [0, room];
   const tip = at(room, side * 60);
   const inner = circleThrough(foot, tip, under, at(300, side * 30));
   const rib = circleThrough(foot, tip, vein, at(-300, side * 30));
   const from = angleOf(rib.c, foot);
   const sweep = Math.atan2(Math.sin(angleOf(rib.c, tip) - from), Math.cos(angleOf(rib.c, tip) - from));
-  const [a0, a1] = [from + .14 * sweep, from + .86 * sweep];
+  const [a0, a1] = [from + veined[0] * sweep, from + veined[1] * sweep];
   const edge = [shortArc({ c: [0, 0], r: room }, foot, tip), shortArc(inner, tip, foot)];
 
-  return carve([edge], [thickArc(rib.c, rib.r, PAPER, a0, a1), disc(onCircle(rib.c, rib.r, a0), PAPER / 2), disc(onCircle(rib.c, rib.r, a1), PAPER / 2)]);
+  return carve([edge], [thickArc(rib.c, rib.r, PAPER, a0, a1), disc(onCircle(rib.c, rib.r, a0), PAPER / 2), disc(onCircle(rib.c, rib.r, a1), PAPER / 2), ...cleared]);
+}
+
+/** A lens leaf whose foot stops `short` of the gather, so that it does not run out to a hair. */
+function shortBlade(c: Builder, turn: number, foot: V, tip: V, width: number, short: number): void {
+  const [a, b] = [turned(foot, turn), turned(tip, turn)];
+  const k = Math.hypot(b[0] - a[0], b[1] - a[1]);
+  const [low, high]: V[] = [[0, -.36], [0, .4]];
+  const line = PAPER / k;
+  const ink = carve([leafLensOutline(width / k)], [thickSeg(low, high, line), disc(low, line / 2), disc(high, line / 2), disc([0, -.5], short / k)]);
+
+  fillPart(c, SASA, ink, { k, at: [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], turn: Math.atan2(b[0] - a[0], b[1] - a[1]) / DEG }, PAPER);
 }
 
 export function mitsuSasaRindoBuild(c: Builder): void {
@@ -106,6 +118,8 @@ function calyx(room: number, lean: number, rise: number): Region[] {
 export function rikyuRindoBuild(c: Builder): void {
   const rim = 63.5;
   const band = 2.4;
+  /** The radius of the second leaves' edges: 19 across the leaf. */
+  const swell = ((40 ** 2 + (rim - 2) ** 2 - 40 * (rim - 2)) / 4 + 9.5 ** 2) / 19;
 
   c.precision(2);
   c.guideCircle(C0, R);
@@ -114,8 +128,8 @@ export function rikyuRindoBuild(c: Builder): void {
   c.fill(SASA, toPath([disc([0, 0], rim), disc([0, 0], rim - band)], { k: 1 }), "evenodd");
   for (const turn of TURNS) {
     c.group(() => layerParts(c, () => {
-      for (const side of [-1, 1]) fillPart(c, SASA, huggingLeaf(rim, side, 257, 130), { k: 1, turn }, PAPER);
-      for (const side of [-1, 1]) blade(c, turn, [0, rim - 2], at(40, side * 60), 19);
+      for (const side of [-1, 1]) fillPart(c, SASA, huggingLeaf(rim, side, 257, 130, [.3, .82], [disc(circleThrough([0, rim - 2], at(40, side * 60), swell, [0, 0]).c, swell + PAPER)]), { k: 1, turn }, PAPER);
+      for (const side of [-1, 1]) shortBlade(c, turn, [0, rim - 2], at(40, side * 60), 19, 9.5);
       blade(c, turn, [0, rim - band - PAPER], [0, 1], 26, true);
     }));
     c.group(() => layerParts(c, () => {
