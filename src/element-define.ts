@@ -1,3 +1,4 @@
+/** Importing this registers `<kamon-crest>`. */
 // The entry @johnmorrisdotca/kamon-crests/element/define (dist/element-define.js): importing it registers <kamon-crest>, the
 // one module of the package with an effect of its own, for a page that wants a single script tag:
 //

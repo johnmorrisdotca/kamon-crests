@@ -1,3 +1,4 @@
+/** Types for writing `<kamon-crest>` in React's JSX. */
 // The entry @johnmorrisdotca/kamon-crests/jsx: types only, no code. Import it once (`import "@johnmorrisdotca/kamon-crests/jsx"`) in an app that
 // writes <kamon-crest> in React's JSX; nothing declares it for you, so it cannot clash with a declaration the app has of its own.
 

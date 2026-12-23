@@ -1,3 +1,4 @@
+/** Every crest's record: its names, parts, families and users. */
 // The entry @johnmorrisdotca/kamon-crests/manifest: every crest's record, with its names, reading, parts, families,
 // present-day users and the size of its drawing. Heavier than the main entry; load it when a page lists or searches.
 

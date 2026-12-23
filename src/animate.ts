@@ -1,3 +1,4 @@
+/** The construction animation, step by step, as an SVG string. */
 // The entry @johnmorrisdotca/kamon-crests/animate: the construction animation, for a site that draws a crest's steps
 // itself or wants the SVG of the animation as a string. Pure functions on strings; the animation is SVG and CSS, no script.
 

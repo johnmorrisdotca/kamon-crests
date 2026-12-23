@@ -1,3 +1,4 @@
+/** Crests that look alike, with the reasons. */
 import { CREST_IDS, crestId } from "./index.js";
 import type { CrestId } from "./index.js";
 import { REASONS } from "./similar-reasons";

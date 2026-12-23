@@ -1,3 +1,4 @@
+/** A crest's name in English or Japanese, without the manifest. */
 // The entry @johnmorrisdotca/kamon-crests/names: a crest's name in English or Japanese, without the manifest.
 
 import { currentId } from "./current";

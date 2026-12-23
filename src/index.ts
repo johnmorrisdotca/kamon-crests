@@ -1,3 +1,4 @@
+/** The crest ids and the helpers that paint a crest's SVG, with no crest inside. */
 // Kamon crests 家紋: Japanese family crests as SVG, drawn from their compass-and-ruler construction. The main entry
 // carries the ids and the helpers, and no crest: each crest is its own module (@johnmorrisdotca/kamon-crests/crests/<id>),
 // and @johnmorrisdotca/kamon-crests/load fetches one by its id when it is wanted.

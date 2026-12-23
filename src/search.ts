@@ -1,3 +1,4 @@
+/** Finds crests by their parts, names, families, tags and users. */
 // The entry @johnmorrisdotca/kamon-crests/search: find crests by their parts, names, families, tags and who uses them.
 
 import { COUNT_WORDS, FAMILY_SEARCH_TERMS, MOTIF_SEARCH_TERMS, NAMED_ARRANGEMENTS, RING_WORDS, SEARCH_ALIASES, TAG_SEARCH_TERMS } from "./data/search.data.js";

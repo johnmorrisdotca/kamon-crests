@@ -1,3 +1,4 @@
+/** The `<kamon-crest>` custom element. */
 // The entry @johnmorrisdotca/kamon-crests/element: <kamon-crest>, a crest as a custom element, for a page with no
 // framework and for one with any:
 //

@@ -1,3 +1,4 @@
+/** Fetches a crest by its id when it is wanted. */
 // The entry @johnmorrisdotca/kamon-crests/load: a crest by its id, fetched when it is wanted. Each crest is its own
 // dynamic import, so a bundler makes a small chunk of each and a page downloads only the crests it shows.
 

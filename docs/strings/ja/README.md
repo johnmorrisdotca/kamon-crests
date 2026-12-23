@@ -1258,7 +1258,6 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `rel_uses` | この家紋を使用 | Uses this crest |
 | demo `rel_emblem` | 紋章 | Emblem |
 | demo `rel_name-derived` | 名称がこの図柄に由来 | Name comes from this design |
-| demo `use_title` | 使い方 | Use it |
 | demo `use_blurb` | 要素、モジュール、読み込みの例です。 | The element, the module, and the lookup. |
 | demo `tab_shortlist` | 比較リスト | Shortlist |
 | demo `shortlist_add` | 比較リストに追加 | Add to shortlist |
@@ -1282,6 +1281,14 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `shortlist_download` | SVGをまとめて保存（ZIP） | Download all SVGs (ZIP) |
 | demo `shortlist_export_selection` | 選択中：{name}。上の別の家紋を選ぶと切り替わります。 | Selected: {name}. Tap another crest above to switch. |
 | demo `shortlist_download_about` | 比較リストの家紋をすべて、上で選んだ色のSVGで保存します。名前・改訂番号・出典をまとめた manifest.json も入ります。 | Every crest on the list as SVG, in the colours above, with manifest.json giving names, revisions and sources. |
+| demo `embed_play` | 作図を再生 | Play the drawing |
+| demo `embed_controls` | 操作ボタン | Controls |
+| demo `embed_language` | 言語 | Language |
+| demo `embed_lang_page` | ページに合わせる | The page's |
+| demo `embed_svg` | SVGモジュール | SVG module |
+| demo `embed_load` | IDで読み込む | Load by id |
+| demo `embed_frame_note` | iframe 一つだけで、スクリプトは要りません。家紋と設定はアドレスで指定します。 | One iframe, with no script of your own. The address chooses the crest and its settings. |
+| demo `embed_credit` | 図：Kamon Crests（MIT）。 | Drawing: Kamon Crests (MIT). |
 | demo `export_title` | 書き出し | Export artwork |
 | demo `export_crop` | トリミング | Crop |
 | demo `export_original` | 元の表示範囲 | Original view box |
@@ -1295,7 +1302,6 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `export_working` | 書き出しの準備中… | Preparing artwork… |
 | demo `export_failed` | 書き出しに失敗しました。寸法を確認して、もう一度お試しください。 | Could not export the artwork. Check the dimensions and try again. |
 | demo `copy_svg` | SVGをコピー | Copy SVG |
-| demo `copy_embed` | 埋め込みコードをコピー | Copy embed code |
 | demo `copy_failed` | クリップボードにコピーできませんでした。 | Could not copy to the clipboard. |
 | demo `download_svg` | SVGを保存 | Download SVG |
 | demo `download_png` | PNGを保存 | Download PNG |
