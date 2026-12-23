@@ -1,6 +1,19 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "ha-botan": "Pfingstrosenblätter im Rund",
+    "eda-botan": "Pfingstrosenzweig",
+    "botan-eda-maru": "Pfingstrosenzweig im Rund",
+    "sendai-botan": "Sendai-Pfingstrose",
+    "konoe-botan": "Konoe-Pfingstrose",
+    "rikyu-botan": "Rikyu-Pfingstrose",
+    "mitsu-ran": "Drei Orchideen",
+    "mamuki-ran": "Orchidee, frontal",
+    "mukai-botan": "Einander zugewandte Pfingstrosen",
+    "daki-kiku-no-ha": "Sich umarmende Chrysanthemenblätter",
+    "eda-ichiyo-botan": "Zweig der einblättrigen Pfingstrose",
+    "itowa-ni-e-botan": "Bild-Pfingstrose im Fadenring",
+    "hatsuki-kyo-giku": "Kyoto-Chrysantheme mit Blättern",
     "mitsuba-aoi": "Drei Stockrosenblätter",
     "mitsu-tsuru-aoi": "Drei rankende Stockrosen",
     "mitsu-tsuru-aoi-maru": "Drei rankende Stockrosen im Kreis",

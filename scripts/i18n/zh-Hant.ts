@@ -1,6 +1,19 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "ha-botan": "牡丹葉圍成的圓",
+    "eda-botan": "牡丹枝",
+    "botan-eda-maru": "牡丹枝圍成的圓",
+    "sendai-botan": "仙台牡丹",
+    "konoe-botan": "近衛牡丹",
+    "rikyu-botan": "利休牡丹",
+    "mitsu-ran": "三朵蘭花",
+    "mamuki-ran": "正面蘭花",
+    "mukai-botan": "相對的牡丹",
+    "daki-kiku-no-ha": "相抱的菊葉",
+    "eda-ichiyo-botan": "單葉牡丹枝",
+    "itowa-ni-e-botan": "極細圈內的繪牡丹",
+    "hatsuki-kyo-giku": "帶葉的京菊",
     "mitsuba-aoi": "三片葵葉",
     "mitsu-tsuru-aoi": "三片帶蔓的葵葉",
     "mitsu-tsuru-aoi-maru": "三片帶蔓葵葉圍成的圓",
