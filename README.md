@@ -294,7 +294,7 @@ export const Crest = ({ id }: { id: string }) => <kamon-crest crest={id} size="9
 
 The second import adds `<kamon-crest>` to React's JSX types; [React, Vue, Svelte and Angular](./docs/guides/frameworks.md) says more.
 
-2番目のインポートは、React の JSX の型に `<kamon-crest>` を加えます。詳しくは[フレームワークで使う](./docs/guides/ja/frameworks.md)をご覧ください。
+2番目のインポートは、React の JSX の型に `<kamon-crest>` を加えます。詳しくは[React、Vue、Svelte、Angular で使う](./docs/guides/ja/frameworks.md)をご覧ください。
 
 ### 7. In Vue / Vue で使う
 

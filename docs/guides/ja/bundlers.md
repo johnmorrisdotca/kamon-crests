@@ -2,7 +2,7 @@
 title: Vite などのバンドラー
 section: how-to
 order: 18
-description: バンドルするページで、要素と読み込みの関数をインポートします。
+description: バンドラーを使うページで、要素と読み込み用の関数をインポートします。
 ---
 
 パッケージを入れて（`npm install @johnmorrisdotca/kamon-crests`）、インポートします。バンドラーは家紋ごとにファイルを分けるので、訪れた人は表示する家紋だけをダウンロードします。次は Vite のページです。`index.html`：
