@@ -654,4 +654,7 @@ modules.push(hiiragiTomoe);
 import * as rokkakuTakeSasaOriTsuru from "./rokkaku-take-sasa-ori-tsuru.ts";
 modules.push(rokkakuTakeSasaOriTsuru);
 
+import * as fusaSagariOgiMaru from "./fusa-sagari-ogi-maru.ts";
+modules.push(fusaSagariOgiMaru);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
