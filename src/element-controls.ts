@@ -36,7 +36,8 @@ export interface Host extends HTMLElement {
 }
 
 const CSS_ID = "kamon-controls-style";
-const CSS_TEXT = `[controls]:has(>.kamon-controls){height:auto!important;line-height:1.3}[controls]:has(>.kamon-controls)>svg{height:auto;aspect-ratio:var(--kamon-w,1)/var(--kamon-h,1)}.kamon-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.25em;font:12px/1.3 system-ui,sans-serif;cursor:auto}.kamon-controls button{font:inherit;min-width:2.2em;min-height:2.2em}.kamon-controls input{flex:1;min-width:3em}.kamon-controls span{flex-basis:100%;min-height:1.3em}`;
+const CSS_TEXT = `[controls]:has(>.kamon-controls){height:auto!important;line-height:1.3}[controls]:has(>.kamon-controls)>svg{height:auto;aspect-ratio:var(--kamon-w,1)/var(--kamon-h,1)}.kamon-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.25em;font:12px/1.3 system-ui,sans-serif;cursor:auto}.kamon-controls button{font:inherit;min-width:2.2em;min-height:2.2em}.kamon-controls input{flex:1;min-width:3em}.kamon-controls span{flex-basis:100%;min-height:1.3em}
+.kamon-controls{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}`;
 /** The controls under the crest: made once, then kept in step with the drawing. */
 export const bar = (host: Host, lang: Lang): void => {
   const construction = host.construction;
