@@ -8,7 +8,7 @@ const motif = "shuttlecock";
 const paper = 2;
 const band = 2.4;
 const bead = 12;
-const quill = 7;
+const quill = { upright: 9.7, level: 7 };
 const rim: Circle = { c: [0, 0], r: R };
 
 const through = (a: V, b: V, c: V): Circle => {
@@ -49,9 +49,9 @@ const outerLeaf = leaflet([54, 32], 10.5, 4.5, 0.86);
 const innerLeaf = leaflet([28, 20.5], 7.5, 6.5, 0.84);
 const other = (region: Region[]): Region[] => region.map((loop) => reversedRun(loop.map(mirrored)));
 
-const stem = (end: V): Region[] => carve([thickSeg([0, 0], end, quill)], [disc([0, 0], bead + paper)]);
-const upright = stem([0, 60]);
-const level = stem([56, 0]);
+const stem = (end: V, width: number): Region[] => carve([thickSeg([0, 0], end, width)], [disc([0, 0], bead + paper)]);
+const upright = stem([0, 60], quill.upright);
+const level = stem([56, 0], quill.level);
 
 export const yotsuHaneBuild = (c: Builder): void => {
   c.precision(2);

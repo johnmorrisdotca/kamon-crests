@@ -69,7 +69,7 @@ export const yotsuHane = defineCrest({
     en: "A shuttlecock is seen from its bead, inside a thin circle. Four quills leave the round bead. The upper and lower ones end in a spray of four small leaves, and the ones at the sides pass under a crossing feather. Long and short feathers curve along the rim, each with a line down its middle. One half is drawn and turned by 180 degrees.",
     ja: "羽根突きの羽根を、玉の側から見た形です。細い円の中央に丸い玉を置き、四本の軸を出します。上と下の軸の先には小さな葉が四枚ずつ付き、左右の軸の先は斜めの羽の下に入ります。縁に沿って長い羽と短い羽が曲がり、どの羽にも中央に線が通ります。半分を描き、180度まわします。",
   },
-  measured: "In the printed cell the circle is about 151 pixels in radius, the bead about 19 and the quills about 11 wide. The two halves of the print do not match when one is turned on the other. They are averaged into one half, turned exactly, whose feathers lie up to about 9 pixels from the printed ones. The small dot printed in the bead is left out.",
+  measured: "In the printed cell the circle is about 151 pixels in radius, and the bead about 19. The upper and lower quills are about 15 wide and are drawn so; the side quills are about 10 wide and are drawn 11. The two halves of the print do not match when one is turned on the other. They are averaged into one half, turned exactly, whose feathers lie up to about 9 pixels from the printed ones. The small dot printed in the bead is left out.",
   source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "right page, fourth row, first column from the right: 四ッ羽根", ja: "右頁、四段目、右から一列目「四ッ羽根」" }, read: "2026-12-23", measured: true },
   build: yotsuHaneBuild,
 });
