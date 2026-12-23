@@ -1656,3 +1656,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 花梶 (`hana-kaji`) was vectorised from [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (left page, first row, fourth column from the right, 花かぢ), read on 2026-12-23. 1892年の紋帳17コマ（左頁、一段目、右から四列目「花かぢ」）を2026年12月23日に読み、図の線を描き起こしました。
 
 鬼梶の葉菱 (`oni-kaji-no-ha-bishi`) was vectorised from [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (left page, second row, third column from the right, おにかぢのはびし), read on 2026-12-23. 1892年の紋帳17コマ（左頁、二段目、右から三列目「おにかぢのはびし」）を2026年12月23日に読み、図の線を描き起こしました。
+
+鬼梶の葉 (`oni-kaji-no-ha`) was vectorised from [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (left page, fourth row, third column from the right, おにかぢの葉), read on 2026-12-23. 1892年の紋帳17コマ（左頁、四段目、右から三列目「おにかぢの葉」）を2026年12月23日に読み、図の線を描き起こしました。

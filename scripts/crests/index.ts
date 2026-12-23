@@ -636,4 +636,7 @@ modules.push(hanaKaji);
 import * as oniKajiNoHaBishi from "./oni-kaji-no-ha-bishi.ts";
 modules.push(oniKajiNoHaBishi);
 
+import * as oniKajiNoHa from "./oni-kaji-no-ha.ts";
+modules.push(oniKajiNoHa);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
