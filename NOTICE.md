@@ -629,11 +629,9 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 
 重ね桜 (`kasane-sakura`) was measured from frame 37 of the 1892 crest book (right page, first row, fourth column from the right).
 
-
 中陰桜 (`chu-kage-sakura`) was measured from frame 37 of the 1892 crest book (right page, first row, second column from the right).
 
 中陰裏桜 (`chu-kage-ura-sakura`) was measured from frame 37 of the 1892 crest book (right page, second row, third column from the right).
-
 
 八つ藤 (`yatsu-fuji`) was measured from frame 32 of the 1892 crest book (right page, third row, second column from the right).
 陰捻じ梅 (`kage-neji-ume`) was measured from frame 25 of the 1892 crest book (right page, first row, fourth column from the right).
@@ -663,7 +661,6 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 いも柏 (`imo-kashiwa`) was measured from frame 16 of the 1892 crest book (left page, first row, third column from the right).
 
 細輪にいも柏 (`hosowa-ni-imo-kashiwa`) was measured from frame 16 of the 1892 crest book (left page, second row, third column from the right).
-
 
 かぶ柏 (`kabu-gashiwa`) was measured from frame 17 of the 1892 crest book (right page, fourth row, second column from the right).
 
@@ -741,7 +738,6 @@ The double plum blossom (`yae-ume`) was measured from frame 24 (left page, secon
 丸に提灯 (`maru-ni-chochin`) was measured from frame 11 of the 1892 crest book (left page, second row, third column from the right).
 
 三つ提灯 (`mitsu-chochin`) was measured from frame 11 of the 1892 crest book (left page, third row, fourth column from the right).
-
 
 三つ割り羽根 (`mitsuwari-hane`) was measured from frame 8 of the 1892 crest book (right page, third row, first column from the right).
 
@@ -1157,7 +1153,6 @@ hollyhock at Nikko Toshogu, and the Mitsui and Yamasa marks. Wikipedia and other
 細抱き角 (`hoso-daki-tsuno`) was measured from frame 23 of the 1892 crest book (right page, third row, second column from the right, 細だき角).
 
 丸に抱き角 (`maru-ni-daki-tsuno`) was measured from frame 23 of the 1892 crest book (right page, fourth row, first column from the right, 丸にだき角).
-
 
 石持ち瓜 (`kokumochi-uri`) was measured from frame 28 of the 1892 crest book (right page, third row, second column from the right, 石持瓜).
 花山形 (`hana-yamagata`) was measured from frame 28 of the 1892 crest book (left page, second row, fourth column from the right, 花山がた).
@@ -1652,3 +1647,53 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 海老の丸 (`ebi-no-maru`) was vectorised from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, first row, second column from the right, 海老の丸), read on 2026-12-22. 1892年の紋帳43コマ（右頁、一段目、右から二列目「海老の丸」）を2026年12月22日に読み、図の線を描き起こしました。
 
 立ち波に兎 (`tachi-nami-ni-usagi`) was vectorised from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (left page, first row, first column from the right, 立なみニうさぎ), read on 2026-12-22. 1892年の紋帳23コマ（左頁、一段目、右から一列目「立なみニうさぎ」）を2026年12月22日に読み、図の線を描き起こしました。
+
+糸付き糸巻 (`itotsuki-itomaki`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, third row, second column from the right, 糸付いとまき), read on 2026-12-23. 1892年の紋帳7コマ（左頁、三段目、右から二列目「糸付いとまき」）を2026年12月23日に読み、寸法を測りました。
+
+利休竜胆 (`rikyu-rindo`) was measured from [frame 13 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/13) (right page, second row, first column from the right, 利休りんだう), read on 2026-12-23. 1892年の紋帳13コマ（右頁、二段目、右から一列目「利休りんだう」）を2026年12月23日に読み、寸法を測りました。
+
+四つ羽根 (`yotsu-hane`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, fourth row, first column from the right, 四ッ羽根), read on 2026-12-23. 1892年の紋帳8コマ（右頁、四段目、右から一列目「四ッ羽根」）を2026年12月23日に読み、寸法を測りました。
+
+三つ組合せ銀杏 (`mitsu-kumiawase-icho`) was measured from [frame 5 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/5) (left page, third row, fourth column from the right, 三ッ組合いてふ), read on 2026-12-23. 1892年の紋帳5コマ（左頁、三段目、右から四列目「三ッ組合いてふ」）を2026年12月23日に読み、寸法を測りました。
+
+三つ寄せ銀杏 (`mitsu-yose-icho`) was measured from [frame 5 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/5) (left page, fourth row, third column from the right, 三ッよせいてふ), read on 2026-12-23. 1892年の紋帳5コマ（左頁、四段目、右から三列目「三ッよせいてふ」）を2026年12月23日に読み、寸法を測りました。
+
+糸輪に三つ銀杏菱 (`itowa-ni-mitsu-icho-bishi`) was measured from [frame 5 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/5) (left page, third row, third column from the right, 糸ワ三ッいてふ菱), read on 2026-12-23. 1892年の紋帳5コマ（左頁、三段目、右から三列目「糸ワ三ッいてふ菱」）を2026年12月23日に読み、寸法を測りました。
+
+花梶 (`hana-kaji`) was vectorised from [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (left page, first row, fourth column from the right, 花かぢ), read on 2026-12-23. 1892年の紋帳17コマ（左頁、一段目、右から四列目「花かぢ」）を2026年12月23日に読み、図の線を描き起こしました。
+
+鬼梶の葉菱 (`oni-kaji-no-ha-bishi`) was vectorised from [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (left page, second row, third column from the right, おにかぢのはびし), read on 2026-12-23. 1892年の紋帳17コマ（左頁、二段目、右から三列目「おにかぢのはびし」）を2026年12月23日に読み、図の線を描き起こしました。
+
+鬼梶の葉 (`oni-kaji-no-ha`) was vectorised from [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (left page, fourth row, third column from the right, おにかぢの葉), read on 2026-12-23. 1892年の紋帳17コマ（左頁、四段目、右から三列目「おにかぢの葉」）を2026年12月23日に読み、図の線を描き起こしました。
+
+細輪に三つ杜若 (`hosowa-ni-mitsu-kakitsubata`) was vectorised from [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (right page, fourth row, fourth column from the right, 細わニ三ッ杜若), read on 2026-12-23. 1892年の紋帳17コマ（右頁、四段目、右から四列目「細わニ三ッ杜若」）を2026年12月23日に読み、図の線を描き起こしました。
+
+三つ亀の丸 (`mitsu-kame-no-maru`) was vectorised from [frame 19 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/19) (left page, fourth row, first column from the right, 三ッかめの丸), read on 2026-12-23. 1892年の紋帳19コマ（左頁、四段目、右から一列目「三ッかめの丸」）を2026年12月23日に読み、図の線を描き起こしました。
+
+向かい鶴 (`mukai-zuru`) was vectorised from [frame 22 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/22) (right page, first row, second column from the right, 向ひ鶴), read on 2026-12-23. 1892年の紋帳22コマ（右頁、一段目、右から二列目「向ひ鶴」）を2026年12月23日に読み、図の線を描き起こしました。
+
+中輪に南部鶴 (`chuwa-ni-nanbu-zuru`) was vectorised from [frame 21 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/21) (left page, second row, fourth column from the right, 中わニ南部つる), read on 2026-12-23. 1892年の紋帳21コマ（左頁、二段目、右から四列目「中わニ南部つる」）を2026年12月23日に読み、図の線を描き起こしました。
+
+鶴菱 (`tsuru-bishi`) was vectorised from [frame 22 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/22) (right page, first row, third column from the right, 鶴びし), read on 2026-12-23. 1892年の紋帳22コマ（右頁、一段目、右から三列目「鶴びし」）を2026年12月23日に読み、図の線を描き起こしました。
+
+楓桐 (`kaede-kiri`) was vectorised from [frame 45 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/45) (right page, fourth row, first column from the right, 楓きり), read on 2026-12-23. 1892年の紋帳45コマ（右頁、四段目、右から一列目「楓きり」）を2026年12月23日に読み、図の線を描き起こしました。
+
+入れ子環井筒 (`ireko-kan-izutsu`) was vectorised from [frame 27 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/27) (left page, third row, third column from the right, 入子くワん井づつ), read on 2026-12-23. 1892年の紋帳27コマ（左頁、三段目、右から三列目「入子くワん井づつ」）を2026年12月23日に読み、図の線を描き起こしました。
+
+三つ割り蘭 (`mitsuwari-ran`) was vectorised from [frame 24 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/24) (right page, fourth row, fourth column from the right, 三ッわり蘭), read on 2026-12-23. 1892年の紋帳24コマ（右頁、四段目、右から四列目「三ッわり蘭」）を2026年12月23日に読み、図の線を描き起こしました。
+
+裏花葵 (`ura-hana-aoi`) was vectorised from [frame 36 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/36) (left page, second row, second column from the right, うら花あふひ), read on 2026-12-23. 1892年の紋帳36コマ（左頁、二段目、右から二列目「うら花あふひ」）を2026年12月23日に読み、図の線を描き起こしました。
+
+八島扇 (`yashima-ogi`) was vectorised from [frame 36 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/36) (right page, fourth row, second column from the right, 八しまあふぎ), read on 2026-12-23. 1892年の紋帳36コマ（右頁、四段目、右から二列目「八しまあふぎ」）を2026年12月23日に読み、図の線を描き起こしました。
+
+花兎 (`hana-usagi`) was vectorised from [frame 25 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/25) (left page, fourth row, first column from the right, 花うさぎ), read on 2026-12-23. 1892年の紋帳25コマ（左頁、四段目、右から一列目「花うさぎ」）を2026年12月23日に読み、図の線を描き起こしました。
+
+柊巴 (`hiiragi-tomoe`) was vectorised from [frame 44 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/44) (right page, first row, second column from the right, 柊ともゑ), read on 2026-12-23. 1892年の紋帳44コマ（右頁、一段目、右から二列目「柊ともゑ」）を2026年12月23日に読み、図の線を描き起こしました。
+
+立ち稲粟 (`tachi-ine-awa`) was vectorised from [frame 35 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/35) (right page, second row, third column from the right, たち稲粟), read on 2026-12-23. 1892年の紋帳35コマ（右頁、二段目、右から三列目「たち稲粟」）を2026年12月23日に読み、図の線を描き起こしました。
+
+三つ檜扇 (`mitsu-hi-ogi`) was vectorised from [frame 35 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/35) (left page, fourth row, fourth column from the right, 三ッ檜扇), read on 2026-12-23. 1892年の紋帳35コマ（左頁、四段目、右から四列目「三ッ檜扇」）を2026年12月23日に読み、図の線を描き起こしました。
+
+菊に水 (`kiku-ni-mizu`) was vectorised from [frame 39 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/39) (left page, first row, first column from the right, きくニみづ), read on 2026-12-23. 1892年の紋帳39コマ（左頁、一段目、右から一列目「きくニみづ」）を2026年12月23日に読み、図の線を描き起こしました。
+
+仙台笹 (`sendai-zasa`) was vectorised from [frame 38 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/38) (right page, first row, third column from the right, 仙台ささ), read on 2026-12-23. 1892年の紋帳38コマ（右頁、一段目、右から三列目「仙台ささ」）を2026年12月23日に読み、図の線を描き起こしました。

@@ -12,3 +12,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ori-kakitsubata` name | Geknickte Iris | 折り杜若 (おりかきつばた) | Folded iris |
 | `oikake-bishi-kakitsubata` name | Einander folgende Iris in der Raute | 追い掛け菱杜若 (おいかけびしかきつばた) | Chasing iris lozenge |
 | `oikake-kakitsubata` name | Einander folgende Iris | 追い掛け杜若 (おいかけかきつばた) | Chasing irises |
+| `hosowa-ni-mitsu-kakitsubata` name | Drei Iris im dünnen Ring | 細輪に三つ杜若 (ほそわにみつかきつばた) | Three irises in a thin ring |

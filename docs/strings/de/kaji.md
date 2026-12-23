@@ -7,6 +7,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `kaji` | Papiermaulbeere (Kaji) | 梶 (かじ) | Paper mulberry (kaji) |
 | family `kaji` description | Die Grundform dieser Familie ist „Papiermaulbeerblatt“. Motive: Baum, Gräser und Blätter. | この系統の基本の紋は「梶の葉」です。題材は木、草や葉です。 | The base crest of this family is “Paper-mulberry leaf”. Motifs: Tree, Grass and leaf. |
 | `kaji-no-ha` name | Papiermaulbeerblatt | 梶の葉 (かじのは) | Paper-mulberry leaf |
+| `hana-kaji` name | Papiermaulbeerblüte | 花梶 (はなかじ) | Paper-mulberry flower |
+| `oni-kaji-no-ha` name | Dämonen-Papiermaulbeerblatt | 鬼梶の葉 (おにかじのは) | Demon paper-mulberry leaf |
+| `oni-kaji-no-ha-bishi` name | Dämonen-Papiermaulbeerblatt in Rautenform | 鬼梶の葉菱 (おにかじのはびし) | Demon paper-mulberry leaf lozenge |
 | `mitsuba-kaji-no-ha` name | Drei Papiermaulbeerblätter | 三つ梶の葉 (みつかじのは) | Three paper-mulberry leaves |
 | `maru-ni-kaji-no-ha` name | Papiermaulbeerblatt im Kreis | 丸に梶の葉 (まるにかじのは) | Paper-mulberry leaf in a circle |
 | `daki-kaji-no-ha` name | Sich umarmende Papiermaulbeerblätter | 抱き梶の葉 (だきかじのは) | Embracing paper-mulberry leaves |

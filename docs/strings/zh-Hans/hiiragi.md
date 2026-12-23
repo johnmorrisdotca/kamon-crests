@@ -13,4 +13,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `komochi-daki-hiiragi` name | 子母相抱的柊叶 | 子持ち抱き柊 (こもちだきひいらぎ) | Embracing holly leaves with a small leaf |
 | `maru-ni-chigai-hiiragi` name | 圆框内交叉的柊叶 | 丸に違い柊 (まるにちがいひいらぎ) | Crossed holly leaves in a circle |
 | `maru-ni-wari-hiiragi` name | 圆框内对分的柊叶 | 丸に割り柊 (まるにわりひいらぎ) | Split holly leaves in a circle |
+| `hiiragi-tomoe` name | 柊巴 | 柊巴 (ひいらぎともえ) | Holly tomoe |
 | `mitsu-ken-hiiragi` name | 带剑的三片柊叶 | 三つ剣柊 (みつけんひいらぎ) | Three holly leaves with swords |

@@ -10,3 +10,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-usagi` name | Drei Hasen | 三つ兎 (みつうさぎ) | Three rabbits |
 | `nami-ni-usagi` name | Hase in den Wellen | 波に兎 (なみにうさぎ) | Rabbit in waves |
 | `tachi-nami-ni-usagi` name | Hase in stehenden Wellen | 立ち波に兎 (たちなみにうさぎ) | Rabbit in standing waves |
+| `hana-usagi` name | Hasen unter einem Wellenbogen | 花兎 (はなうさぎ) | Hana-usagi rabbits |

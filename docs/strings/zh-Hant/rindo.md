@@ -19,3 +19,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `rindo` name | 龍膽 | 竜胆 (りんどう) | Gentian |
 | `mitsu-rindo` name | 三朵龍膽 | 三つ竜胆 (みつりんどう) | Three gentians |
 | `mitsu-sasa-rindo` name | 三組竹葉與龍膽 | 三つ笹竜胆 (みつささりんどう) | Three bamboo-grass gentians |
+| `rikyu-rindo` name | 利休龍膽 | 利休竜胆 (りきゅうりんどう) | Rikyū gentian |

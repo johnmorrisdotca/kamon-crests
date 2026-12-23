@@ -19,3 +19,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `rindo` name | 용담 | 竜胆 (りんどう) | Gentian |
 | `mitsu-rindo` name | 용담 셋 | 三つ竜胆 (みつりんどう) | Three gentians |
 | `mitsu-sasa-rindo` name | 조릿대를 곁들인 용담 셋 | 三つ笹竜胆 (みつささりんどう) | Three bamboo-grass gentians |
+| `rikyu-rindo` name | 리큐 용담 | 利休竜胆 (りきゅうりんどう) | Rikyū gentian |

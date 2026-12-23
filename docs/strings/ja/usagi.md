@@ -17,3 +17,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tachi-nami-ni-usagi` name | 立ち波に兎 (たちなみにうさぎ) | Rabbit in standing waves |
 | `tachi-nami-ni-usagi` construction | 高い波が左右から立ち上がり、上で内側に巻いて円を作ります。中央の兎は正面を向き、耳を左右に大きく広げ、その後ろに丸い背を見せます。 | Tall waves rise on both sides and curl in at the top to make a circle. A rabbit faces forward in the middle, with its ears spread wide and its round back behind them. |
 | `tachi-nami-ni-usagi` source, place | 左頁、一段目、右から一列目「立なみニうさぎ」 | left page, first row, first column from the right: 立なみニうさぎ |
+| `hana-usagi` name | 花兎 (はなうさぎ) | Hana-usagi rabbits |
+| `hana-usagi` construction | 波が左右から立ち上がり、上で巻き合ってアーチ形になります。アーチの下では、正面を向いた兎が水の上にいて、その左後ろに、背を向けて耳を立てた兎がいます。 | Curling waves rise on both sides and meet overhead inside an arch. At its foot one rabbit faces forward on the water, and a second sits behind it at the left with its back turned and its ears up. |
+| `hana-usagi` source, place | 左頁、四段目、右から一列目「花うさぎ」 | left page, fourth row, first column from the right: 花うさぎ |

@@ -10,3 +10,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-usagi` name | Trois lièvres | 三つ兎 (みつうさぎ) | Three rabbits |
 | `nami-ni-usagi` name | Lièvre dans les vagues | 波に兎 (なみにうさぎ) | Rabbit in waves |
 | `tachi-nami-ni-usagi` name | Lièvre dans les vagues dressées | 立ち波に兎 (たちなみにうさぎ) | Rabbit in standing waves |
+| `hana-usagi` name | Lièvres sous une arche de vagues | 花兎 (はなうさぎ) | Hana-usagi rabbits |

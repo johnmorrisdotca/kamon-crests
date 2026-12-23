@@ -12,6 +12,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-wari-aoi` name | 三等分的葵叶 | 三つ割り葵 (みつわりあおい) | Three-part split hollyhock |
 | `mitsu-wari-tachi-aoi` name | 三等分的直立葵叶 | 三つ割り立ち葵 (みつわりたちあおい) | Three-part split standing hollyhock |
 | `hitotsu-tsuru-aoi` name | 一片带蔓的葵叶 | 一つ蔓葵 (ひとつつるあおい) | One vining hollyhock |
+| `ura-hana-aoi` name | 背面葵花 | 裏花葵 (うらはなあおい) | Hollyhock flower from behind |
 | `futaba-furiwake-aoi` name | 两片左右分开的葵叶 | 二葉振り分け葵 (ふたばふりわけあおい) | Two parted hollyhock leaves |
 | `hanatsuki-itsutsu-aoi` name | 带花的五片葵叶 | 花付き五つ葵 (はなつきいつつあおい) | Five hollyhock leaves with flowers |
 | `aoi-guruma` name | 葵叶车轮 | 葵車 (あおいぐるま) | Hollyhock wheel |

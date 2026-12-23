@@ -23,3 +23,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oikake-kakitsubata` name | 追い掛け杜若 (おいかけかきつばた) | Chasing irises |
 | `oikake-kakitsubata` construction | 二輪の杜若が、円を描いて互いを追います。長い葉がふちに沿って流れて円を作り、それぞれの花のそばでは、葉脈のある小さな葉が茎の先につきます。 | Two irises follow each other round a circle. Their long leaves sweep along the edge and make the circle, and a small veined leaf on a stalk lies beside each flower. |
 | `oikake-kakitsubata` source, place | 右頁、二段目、右から四列目「おひかけ杜若」 | right page, second row, fourth column from the right, おひかけ杜若 |
+| `hosowa-ni-mitsu-kakitsubata` name | 細輪に三つ杜若 (ほそわにみつかきつばた) | Three irises in a thin ring |
+| `hosowa-ni-mitsu-kakitsubata` construction | 細輪の中に、三輪の杜若が花の下側を中央へ向けて並びます。どの花も、ハート形の花びらの左右に広い花びらを置き、その上に細い花びらを七枚立て、両わきに小さな葉をつけます。ハートの右のふちは、下で左向きの葉につながります。 | Three irises stand round the centre inside a thin ring, their lower ends inward. Each has a heart-shaped petal between two broad petals, seven narrow petals above, and a small leaf at each side. The right edge of the heart runs on into a third leaf that points to the left. |
+| `hosowa-ni-mitsu-kakitsubata` source, place | 右頁、四段目、右から四列目「細わニ三ッ杜若」 | right page, fourth row, fourth column from the right: 細わニ三ッ杜若 |

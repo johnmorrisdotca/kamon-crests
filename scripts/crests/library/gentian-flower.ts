@@ -7,7 +7,7 @@ import type { PartOptions } from "./part.ts";
 interface FlowerOptions extends PartOptions {
   /** A curved line under the heart, five veins from the heart, or false for a plain flower. Defaults to the curved line. */
   mark?: "curve" | "veins" | false;
-  /** The wide flower of 三ッりんだう, or the tall large flower or the small flower of 三ッさゝりんだう. Defaults to the wide flower. */
+  /** The wide flower of 三ッりんだう, the tall large flower or the small flower of 三ッさゝりんだう, or the even small flower of 利休りんだう. Defaults to the wide flower. */
   form?: keyof typeof FORMS;
 }
 
@@ -16,6 +16,7 @@ interface FlowerOptions extends PartOptions {
 const FORMS = {
   wide: { right: [[0, 1], [.62, .5], [1.47, .22], [.85, -.265], [.97, -.853], [0, -.53]] as V[], lower: .58 },
   tall: { right: [[0, 1], [.43, .41], [1.24, .355], [.83, -.03], [.88, -.51], [0, -.29]] as V[], lower: .58 },
+  even: { right: [[0, 1], [.36, .42], [1.03, .3], [.6, -.2], [.66, -.82], [0, -.48]] as V[], lower: .5 },
   small: { right: [[0, 1], [.42, .37], [.977, .142], [.45, -.2], [.56, -.42], [0, -.2]] as V[], lower: .45 },
 };
 const bend = { c: [0, .68] as V, r: .9 };

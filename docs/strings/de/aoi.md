@@ -12,6 +12,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-wari-aoi` name | Dreifach geteilte Stockrose | 三つ割り葵 (みつわりあおい) | Three-part split hollyhock |
 | `mitsu-wari-tachi-aoi` name | Dreifach geteilte stehende Stockrose | 三つ割り立ち葵 (みつわりたちあおい) | Three-part split standing hollyhock |
 | `hitotsu-tsuru-aoi` name | Eine rankende Stockrose | 一つ蔓葵 (ひとつつるあおい) | One vining hollyhock |
+| `ura-hana-aoi` name | Stockrosenblüte von hinten | 裏花葵 (うらはなあおい) | Hollyhock flower from behind |
 | `futaba-furiwake-aoi` name | Zwei gespreizte Stockrosenblätter | 二葉振り分け葵 (ふたばふりわけあおい) | Two parted hollyhock leaves |
 | `hanatsuki-itsutsu-aoi` name | Fünf Stockrosenblätter mit Blüten | 花付き五つ葵 (はなつきいつつあおい) | Five hollyhock leaves with flowers |
 | `aoi-guruma` name | Stockrosenrad | 葵車 (あおいぐるま) | Hollyhock wheel |

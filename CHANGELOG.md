@@ -6,17 +6,46 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.27.0] - 2026-12-23
+
 ### Added
 
-- **`withoutGuides`, `sameStep` and `sameSecond` in `/animate`.** `withoutGuides(construction)` gives the steps that are played with the guides off; `sameStep` and `sameSecond` find the step or the second with the same ink on the page when the guides are switched. `/animate` に `withoutGuides`、`sameStep`、`sameSecond` を加えました。`withoutGuides(construction)` は補助線なしで再生する手順を返します。`sameStep` は手順を、`sameSecond` は秒数を返します。どちらも、補助線のオン・オフを切り替えたときに、描いた墨が変わらない位置です。
+- **`withoutGuides`, `sameStep` and `sameSecond` in `/animate`.** `withoutGuides(construction)` gives the steps that are played with the guides off; `sameStep` and `sameSecond` find the step or the second with the same ink on the page when the guides are switched. `/animate` に `withoutGuides`、`sameStep`、`sameSecond` を加えました。`withoutGuides(construction)` は補助線なしで再生する手順を返します。`sameStep` と `sameSecond` は、補助線のオン・オフを切り替えても描いた墨が変わらない手順番号や秒数を返します。
+- **25 new crests from the 1892 crest book,** listed below. 1892年の紋帳から描いた新しい紋25個を、下に並べました。
+- **中輪に南部鶴 (`chuwa-ni-nanbu-zuru`).** Two cranes stand face to face inside a medium ring. Vectorised from frame 21 of the 1892 crest book. 中輪の中で、二羽の鶴が向かい合う紋です。1892年の紋帳の21コマから描き起こしました。
+- **向かい鶴 (`mukai-zuru`).** Two cranes face each other with one sprig between their bills. Vectorised from frame 22 of the 1892 crest book. 二羽の鶴が向かい合い、小さな枝を一本くわえる紋です。1892年の紋帳の22コマから描き起こしました。
+- **鶴菱 (`tsuru-bishi`).** Two cranes lie breast to breast and fill a lozenge with their wings. Vectorised from frame 22 of the 1892 crest book. 胸を合わせた二羽の鶴が、翼で菱の形を作る紋です。1892年の紋帳の22コマから描き起こしました。
+- **三つ亀の丸 (`mitsu-kame-no-maru`).** Three long-tailed turtles follow each other round a circle. Vectorised from frame 19 of the 1892 crest book. 長い毛の尾を引く三匹の亀が、円を描いて追いかけ合う紋です。1892年の紋帳の19コマから描き起こしました。
+- **花兎 (`hana-usagi`).** Two rabbits sit on the water inside an arch of curling waves. Vectorised from frame 25 of the 1892 crest book. 巻いた波のアーチの中で、二羽の兎が水の上にいる紋です。1892年の紋帳の25コマから描き起こしました。
+- **花梶 (`hana-kaji`).** A flower of five broad, folded petals with twelve seeds in the middle. Vectorised from frame 17 of the 1892 crest book. ひだのある広い花びら五枚の中央に、種が十二個並ぶ花の紋です。1892年の紋帳の17コマから描き起こしました。
+- **鬼梶の葉 (`oni-kaji-no-ha`).** A paper-mulberry leaf with deep lobes and sharp teeth. Vectorised from frame 17 of the 1892 crest book. 切れ込みが深く、ふちがぎざぎざの梶の葉の紋です。1892年の紋帳の17コマから描き起こしました。
+- **鬼梶の葉菱 (`oni-kaji-no-ha-bishi`).** A sharp-toothed paper-mulberry leaf spreads into a lozenge. Vectorised from frame 17 of the 1892 crest book. ぎざぎざの鋭い梶の葉が、菱の形に広がる紋です。1892年の紋帳の17コマから描き起こしました。
+- **三つ組合せ銀杏 (`mitsu-kumiawase-icho`).** Three ginkgo leaves fill a circle, with their stalks woven in the middle. Measured from frame 5 of the 1892 crest book. 三枚の銀杏の葉が円を埋め、中央で軸を組み合わせる紋です。1892年の紋帳の5コマから測って描きました。
+- **三つ寄せ銀杏 (`mitsu-yose-icho`).** Three ginkgo leaves fill a circle, and their stalks bend round the open middle. Measured from frame 5 of the 1892 crest book. 三枚の銀杏の葉が円を埋め、軸があいた中央のまわりで曲がる紋です。1892年の紋帳の5コマから測って描きました。
+- **糸輪に三つ銀杏菱 (`itowa-ni-mitsu-icho-bishi`).** Three ginkgo leaves make a lozenge inside a thin ring. Measured from frame 5 of the 1892 crest book. 三枚の銀杏の葉が、糸輪の中で菱の形を作る紋です。1892年の紋帳の5コマから測って描きました。
+- **細輪に三つ杜若 (`hosowa-ni-mitsu-kakitsubata`).** Three irises stand round the centre inside a thin ring. Vectorised from frame 17 of the 1892 crest book. 細輪の中に、三輪の杜若が並ぶ紋です。1892年の紋帳の17コマから描き起こしました。
+- **利休竜胆 (`rikyu-rindo`).** Three sprays of gentian leaves fill a thin circle, with nine flowers outside it. Measured from frame 13 of the 1892 crest book. 三つの笹竜胆の葉が細い円を埋め、その外に九つの花が並ぶ紋です。1892年の紋帳の13コマから測って描きました。
+- **裏花葵 (`ura-hana-aoi`).** A hollyhock flower is seen from behind, with its calyx on top. Vectorised from frame 36 of the 1892 crest book. 葵の花を裏から見た形で、がくが手前に見える紋です。1892年の紋帳の36コマから描き起こしました。
+- **菊に水 (`kiku-ni-mizu`).** A chrysanthemum leans over a stream that turns back in round bends. Vectorised from frame 39 of the 1892 crest book. 丸く折り返す流れの上に、菊の花と葉がかかる紋です。1892年の紋帳の39コマから描き起こしました。
+- **三つ割り蘭 (`mitsuwari-ran`).** Three sprays of orchid leaves share a circle. Vectorised from frame 24 of the 1892 crest book. 三組の蘭の葉が、一つの円を分け合う紋です。1892年の紋帳の24コマから描き起こしました。
+- **楓桐 (`kaede-kiri`).** Four maple leaves are set out in the shape of a paulownia crest. Vectorised from frame 45 of the 1892 crest book. 四枚の楓の葉を、桐紋の形に並べた紋です。1892年の紋帳の45コマから描き起こしました。
+- **柊巴 (`hiiragi-tomoe`).** Three holly leaves whirl like a triple tomoe. Vectorised from frame 44 of the 1892 crest book. 三枚の柊の葉が、三つ巴のように回る紋です。1892年の紋帳の44コマから描き起こしました。
+- **仙台笹 (`sendai-zasa`).** Two sparrows meet beak to beak inside a ring of two bamboo canes. Vectorised from frame 38 of the 1892 crest book. 二本の竹の輪の中で、二羽の雀がくちばしを合わせる紋です。1892年の紋帳の38コマから描き起こしました。
+- **立ち稲粟 (`tachi-ine-awa`).** A tied sheaf bends into a circle with two grainy ears inside. Vectorised from frame 35 of the 1892 crest book. 結んだ束が円を作り、その中に粒の付いた穂が二本下がる紋です。1892年の紋帳の35コマから描き起こしました。
+- **八島扇 (`yashima-ogi`).** An open fan floats on a circle of curling waves. Vectorised from frame 36 of the 1892 crest book. 開いた扇が、巻いた波の輪に浮かぶ紋です。1892年の紋帳の36コマから描き起こしました。
+- **三つ檜扇 (`mitsu-hi-ogi`).** Three cypress-slat fans turn round one centre and fill a circle. Vectorised from frame 35 of the 1892 crest book. 三本の檜扇が一つの中心を回り、円を埋める紋です。1892年の紋帳の35コマから描き起こしました。
+- **入れ子環井筒 (`ireko-kan-izutsu`).** A well curb stands inside a ring of ten curled bands. Vectorised from frame 27 of the 1892 crest book. 先を巻いた十本の帯でできた環の中に、井筒を置いた紋です。1892年の紋帳の27コマから描き起こしました。
+- **糸付き糸巻 (`itotsuki-itomaki`).** Four flat hanks of thread cross on a square spool. Measured from frame 7 of the 1892 crest book. 四角い糸巻に、平たい糸の束を四つ組んだ紋です。1892年の紋帳の7コマから測って描きました。
+- **四つ羽根 (`yotsu-hane`).** A shuttlecock seen from its bead, with its feathers curved inside a thin circle. Measured from frame 8 of the 1892 crest book. 羽根突きの羽根を玉の側から見て、細い円の中に羽を曲げて収めた紋です。1892年の紋帳の8コマから測って描きました。
 
 ### Changed
 
-- **`guides: false` and `guides="off"` now take no time for the guides. This changes behaviour for existing callers.** Durations are shorter. `at`, `step(n)` and the `step` and `steps` values in events count only inking steps, so a saved `step(5)` shows a different picture. `durationOf`, `stepTimes` and `stepAt` on the unfiltered crest no longer match that drawing: use `withoutGuides(c)`. `guides: false` と `guides="off"` の動きが変わります。今のコードにも影響します。再生時間は短くなります。`at`、`step(n)`、イベントの `step` と `steps` は、墨を入れる手順だけを数えます。そのため、保存しておいた `step(5)` は、以前と違う絵になります。元の家紋データをそのまま `durationOf`、`stepTimes`、`stepAt` に渡すと、この絵と合いません。`withoutGuides(c)` を渡してください。
+- **`guides: false` and `guides="off"` now take no time for the guides. This changes behaviour for existing callers.** Durations are shorter. `at`, `step(n)` and the `step` and `steps` values in events count only inking steps, so a saved `step(5)` shows a different picture. `durationOf`, `stepTimes` and `stepAt` on the unfiltered crest no longer match that drawing: use `withoutGuides(c)`. `guides: false` と `guides="off"` では、補助線に時間を使わなくなりました。今のコードの動きも変わります。再生時間は短くなります。`at`、`step(n)`、イベントの `step` と `steps` は、墨を入れる手順だけを数えます。そのため、保存しておいた `step(5)` は、以前と違う絵になります。元の家紋データをそのまま `durationOf`、`stepTimes`、`stepAt` に渡すと、画面の絵と合いません。代わりに `withoutGuides(c)` を渡してください。
 
 ### Fixed
 
-- **With the guides off, hidden steps take no time.** The first ink begins at once, and the duration, step numbers, captions and scrubber count only the steps that are shown. Switching the guides keeps the same ink on the page. With the guides on, playback is unchanged. 補助線を消すと、見えない手順に時間がかからなくなりました。すぐに墨入れが始まります。再生時間、手順の番号、手順の説明、スライダーは、見える手順だけが対象です。補助線のオン・オフを切り替えても、それまでに描いた墨はそのままです。補助線を出しているときの再生は変わりません。
+- **With the guides off, hidden steps take no time.** The first ink begins at once, and the duration, step numbers, captions and scrubber count only the steps that are shown. Switching the guides keeps the same ink on the page. With the guides on, playback is unchanged. 補助線を消しているときは、見えない手順に時間がかからないようになりました。すぐに墨入れが始まります。再生時間、手順の番号、手順の説明、スライダーは、見える手順だけが対象です。補助線のオン・オフを切り替えても、それまでに描いた墨はそのままです。補助線を出しているときの再生は変わりません。
+- **The element’s own controls can no longer be selected as text.** A drag or a long press across the buttons of `<kamon-crest controls>` no longer highlights their words. `<kamon-crest>` 要素の操作ボタンは、文字として選択できなくなりました。`<kamon-crest controls>` のボタンの上でドラッグや長押しをしても、ボタンの文字は選択されません。
 
 ## [1.26.0] - 2026-12-23
 
@@ -2438,7 +2467,7 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.21.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.27.0...HEAD
 [1.21.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.20.0...v1.21.0
 [1.20.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.19.0...v1.20.0
 [1.19.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.18.0...v1.19.0

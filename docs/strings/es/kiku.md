@@ -40,6 +40,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-kiku-bishi` name | Rombo de crisantemo en un círculo | 丸に菊菱 (まるにきくびし) | Chrysanthemum lozenge in a circle |
 | `daki-kiku-no-ha` name | Hojas de crisantemo abrazadas | 抱き菊の葉 (だききくのは) | Embracing chrysanthemum leaves |
 | `maru-ni-futatsu-wari-kiku` name | Dos medios crisantemos en un círculo | 丸に二つ割り菊 (まるにふたつわりぎく) | Two half chrysanthemums in a circle |
+| `kiku-ni-mizu` name | Crisantemo y agua | 菊に水 (きくにみず) | Chrysanthemum and water |
 | `kiku-zuru` name | Grulla de crisantemo | 菊鶴 (きくづる) | Chrysanthemum crane |
 | `kiku-ichi` name | Crisantemo y barra | 菊一 (きくいち) | Chrysanthemum and bar |
 | `maru-ni-kiku-ichi` name | Crisantemo y barra en un círculo | 丸に菊一 (まるにきくいち) | Chrysanthemum and bar in a circle |

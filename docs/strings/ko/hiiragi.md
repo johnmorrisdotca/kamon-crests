@@ -13,4 +13,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `komochi-daki-hiiragi` name | 새끼를 둔 감싸 안은 구골나무 잎 | 子持ち抱き柊 (こもちだきひいらぎ) | Embracing holly leaves with a small leaf |
 | `maru-ni-chigai-hiiragi` name | 원 안의 엇갈린 구골나무 잎 | 丸に違い柊 (まるにちがいひいらぎ) | Crossed holly leaves in a circle |
 | `maru-ni-wari-hiiragi` name | 원 안의 갈라진 구골나무 잎 | 丸に割り柊 (まるにわりひいらぎ) | Split holly leaves in a circle |
+| `hiiragi-tomoe` name | 호랑가시 도모에 | 柊巴 (ひいらぎともえ) | Holly tomoe |
 | `mitsu-ken-hiiragi` name | 검이 붙은 구골나무 잎 셋 | 三つ剣柊 (みつけんひいらぎ) | Three holly leaves with swords |

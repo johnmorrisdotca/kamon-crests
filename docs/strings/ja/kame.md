@@ -17,3 +17,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oikake-futatsu-kame` name | 追い掛け二つ亀 (おいかけふたつがめ) | Two chasing turtles |
 | `oikake-futatsu-kame` construction | 蓑毛を円で描き、大きな円三つが重なるところを白く抜きます。上に先のとがったアーチ形の開きができます。毛の筋は、それぞれの円が輪と交わる二点を通る円で引きます。左に、尾を上げた小さな亀を置きます。右に大きな亀を置き、甲の先を輪の下に合わせ、頭と、両肩につめのある足を描きます。 | Draw the mantle of hair as a disc, and open it where three large compass circles overlap, which leaves a pointed arch at the top. Rule the hairs as circles through the points where each of those circles crosses the ring. Lay the small turtle on the left with its raised tail. Lay the large turtle on the right with the point of its shell at the foot, then its head and a clawed foot at each shoulder. |
 | `oikake-futatsu-kame` source, place | 左頁、二段目、右から一列目「おひかけ二ッかめ」 | left page, second row, first column from the right: おひかけ二ッかめ |
+| `mitsu-kame-no-maru` name | 三つ亀の丸 (みつかめのまる) | Three turtles roundel |
+| `mitsu-kame-no-maru` construction | 長い毛の尾を引く三匹の亀が、円を描いて追いかけ合います。どの亀にも、模様のある甲羅と爪のある二本の足があり、口を開いています。甲羅から長い毛がふちに沿って流れます。 | Three long-tailed turtles follow each other round a circle. Each has a patterned shell, two clawed feet and an open mouth, and a mantle of long hair sweeps from its shell along the edge. |
+| `mitsu-kame-no-maru` source, place | 左頁、四段目、右から一列目「三ッかめの丸」 | left page, fourth row, first column from the right: 三ッかめの丸 |

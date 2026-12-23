@@ -13,3 +13,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mutsu-kan` name | Seis bandas enrolladas | 六つ環 (むつかん) | Six curled bands |
 | `kan-wa-tsunagi` name | Bandas enrolladas enlazadas | 環輪つなぎ (かんわつなぎ) | Linked curled bands |
 | `yotsu-kara-kan-bishi` name | Rombo de cuatro bandas kara | 四つ唐環菱 (よつからかんびし) | Lozenge of four Kara bands |
+| `ireko-kan-izutsu` name | Brocal de pozo en anillos encajados | 入れ子環井筒 (いれこかんいづつ) | Well curb in nested rings |

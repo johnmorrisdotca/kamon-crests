@@ -40,6 +40,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-kiku-bishi` name | 원 안의 국화 마름모 | 丸に菊菱 (まるにきくびし) | Chrysanthemum lozenge in a circle |
 | `daki-kiku-no-ha` name | 감싸 안은 국화 잎 | 抱き菊の葉 (だききくのは) | Embracing chrysanthemum leaves |
 | `maru-ni-futatsu-wari-kiku` name | 원 안의 반쪽 국화 둘 | 丸に二つ割り菊 (まるにふたつわりぎく) | Two half chrysanthemums in a circle |
+| `kiku-ni-mizu` name | 국화와 물 | 菊に水 (きくにみず) | Chrysanthemum and water |
 | `kiku-zuru` name | 국화 학 | 菊鶴 (きくづる) | Chrysanthemum crane |
 | `kiku-ichi` name | 국화와 한 일 자 | 菊一 (きくいち) | Chrysanthemum and bar |
 | `maru-ni-kiku-ichi` name | 원 안의 국화와 한 일 자 | 丸に菊一 (まるにきくいち) | Chrysanthemum and bar in a circle |

@@ -1,5 +1,6 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { itomakiBuild, mitsuIrekoItomakiBuild } from "./drawn/itomaki.ts";
+import { itotsukiItomakiBuild } from "./drawn/itotsuki-itomaki.ts";
 import { mutsuItomakiBuild } from "./drawn/mutsu-itomaki.ts";
 import { defineCrest } from "./util.ts";
 import { maruNiMitsuYoseItoBuild } from "./drawn/yose-ito.ts";
@@ -76,4 +77,22 @@ export const maruNiMitsuYoseIto = defineCrest({
   measured: "The book's crest, in its pixels from the ring's centre: the ring from 125.5 to 149.5, drawn at that width (0.16 of its radius); each skein's outer corners 121 out and 20 degrees either side of its middle, its inner corners 50 out and 40 degrees either side (the book's lower two lean a little); the knot a disc of 20, its tabs 15 wide and reaching 52 out. The book's knot also shows two small loops of cord beside the lower tab, left out here.",
   source: { ...SHINSEN_MONCHO, frame: 7, place: { en: "left page, first row, third column from the right: 丸ニ三ッよせいと", ja: "左頁、一段目、右から三列目「丸ニ三ッよせいと」" }, read: "2026-11-28", measured: true },
   build: maruNiMitsuYoseItoBuild,
+});
+
+export const itotsukiItomaki = defineCrest({
+  id: "itotsuki-itomaki",
+  name: { en: "Spool wound with thread", ja: "糸付き糸巻" },
+  reading: "いとつきいとまき",
+  romaji: "itotsuki itomaki",
+  frame: "none",
+  motifs: [{ motif: "thread-spool", count: 1, arrangement: "single" }],
+  families: [],
+  aliases: ["糸付いとまき", "糸付糸巻"],
+  construction: {
+    en: "A square spool stands on its corner. Four flat hanks of thread cross round a small middle square, each passing over one neighbour and under the other. Each hank has six strands between curved lines and swells a little at its end. The four corners of the spool show between the hanks. One quarter is drawn and turned four times.",
+    ja: "四角い糸巻を、角を上にして置きます。平たい糸の束を四つ、小さな四角のまわりに組み、どの束も片方の隣の上を通り、もう片方の隣の下を通ります。束は曲線で六本に分け、先を少しふくらませます。束と束の間には糸巻の角が見えます。四分の一を描き、四回まわします。",
+  },
+  measured: "In the printed cell the spool reaches about 153 pixels from the middle to each corner. Each hank is about 70 across at its foot and 86 near its end, and is ruled into six strands. The hanks bow by about 9 to 14 over their length. The four quarters differ in the print and are averaged into one, turned exactly: most lines move by a few pixels, and the end of the lower left hank by about 18. The strand lines, uneven in the print, are spaced evenly.",
+  source: { ...SHINSEN_MONCHO, frame: 7, place: { en: "left page, third row, second column from the right: 糸付いとまき", ja: "左頁、三段目、右から二列目「糸付いとまき」" }, read: "2026-12-23", measured: true },
+  build: itotsukiItomakiBuild,
 });

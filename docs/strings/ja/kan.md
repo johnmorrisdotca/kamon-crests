@@ -26,3 +26,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `yotsu-kara-kan-bishi` name | 四つ唐環菱 (よつからかんびし) | Lozenge of four Kara bands |
 | `yotsu-kara-kan-bishi` construction | 一つの帯は、中央の山と両肩の巻きを接する弧でつないで作ります。帯を中央のまわりに四つ置き、左右の帯は少し外側に寄せます。 | Strike a crown and two curled shoulders for each curved band, joining them with tangent arcs. Turn four copies about the open centre, placing the two side bands a little farther out. |
 | `yotsu-kara-kan-bishi` source, place | 左頁、三段目、右から二列目「四ッ唐くワんひし」 | left page, third row, second column from the right: 四ッ唐くワんひし |
+| `ireko-kan-izutsu` name | 入れ子環井筒 (いれこかんいづつ) | Well curb in nested rings |
+| `ireko-kan-izutsu` construction | 先を巻いた細い帯五本で環を作ります。その内側に、弓なりの帯を五本、環の帯ごとに一本ずつ重ね、中央に井筒を置きます。 | Five thin bands with curled ends make a ring. Five more bands arch inward from it, each over one of the bands, and a well curb stands in the middle. |
+| `ireko-kan-izutsu` source, place | 左頁、三段目、右から三列目「入子くワん井づつ」 | left page, third row, third column from the right: 入子くワん井づつ |

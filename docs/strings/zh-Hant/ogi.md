@@ -15,6 +15,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `niwa-ogi` name | 丹羽摺扇 | 丹羽扇 (にわおうぎ) | Niwa folding fan |
 | `nusa-ogi` name | 帶垂穗的摺扇 | 幣扇 (ぬさおうぎ) | Folding fan with trailing tassels |
 | `ogi-cho` name | 扇形蝴蝶 | 扇蝶 (おうぎちょう) | Fan butterfly |
+| `mitsu-hi-ogi` name | 三檜扇 | 三つ檜扇 (みつひおうぎ) | Three cypress fans |
 | `mitsu-kumiawase-ogi` name | 三把相扣的摺扇 | 三つ組合せ扇 (みつくみあわせおうぎ) | Three folding fans joined together |
 | `itsutsu-chukei-ogi` name | 五把半開的摺扇 | 五つ中啓扇 (いつつちゅうけいおうぎ) | Five half-open fans |
 | `itsutsu-ogi` name | 五把摺扇 | 五つ扇 (いつつおうぎ) | Five fans |
@@ -34,3 +35,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `akita-hana-ogi` name | 秋田花扇 | 秋田花扇 (あきたはなおうぎ) | Akita flower fan |
 | `hinomaru-ogi` name | 帶日輪的摺扇 | 日の丸扇 (ひのまるおうぎ) | Sun-disc fan |
 | `maru-ni-hinomaru-ogi` name | 圓框內帶日輪的摺扇 | 丸に日の丸扇 (まるにひのまるおうぎ) | Sun-disc fan in a circle |
+| `yashima-ogi` name | 八島扇 | 八島扇 (やしまおうぎ) | Yashima fan |

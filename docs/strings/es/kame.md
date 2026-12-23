@@ -10,3 +10,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kawari-kame-no-maru` name | Círculo de tortuga, variante | 変わり亀の丸 (かわりかめのまる) | Variant turtle circle |
 | `horai-kame` name | Tortuga de Hōrai | 蓬莱亀 (ほうらいがめ) | Hōrai turtle |
 | `oikake-futatsu-kame` name | Dos tortugas que se persiguen | 追い掛け二つ亀 (おいかけふたつがめ) | Two chasing turtles |
+| `mitsu-kame-no-maru` name | Círculo de tres tortugas | 三つ亀の丸 (みつかめのまる) | Three turtles roundel |

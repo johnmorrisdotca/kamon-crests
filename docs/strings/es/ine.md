@@ -10,4 +10,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ine-no-maru` name | Tallos de arroz en círculo | 稲の丸 (いねのまる) | Rice circle |
 | `daki-ine-no-maru` name | Gavillas de arroz abrazadas en círculo | 抱き稲の丸 (だきいねのまる) | Embracing rice circle |
 | `futatsu-ine` name | Dos gavillas de arroz | 二つ稲 (ふたついね) | Two rice sheaves |
+| `tachi-ine-awa` name | Arroz y mijo erguidos | 立ち稲粟 (たちいねあわ) | Standing rice and millet |
 | `ine-bishi` name | Rombo de arroz | 稲菱 (いねびし) | Rice lozenge |

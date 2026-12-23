@@ -13,3 +13,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mutsu-kan` name | 六個環 | 六つ環 (むつかん) | Six curled bands |
 | `kan-wa-tsunagi` name | 相連的環 | 環輪つなぎ (かんわつなぎ) | Linked curled bands |
 | `yotsu-kara-kan-bishi` name | 四個唐環組成的菱形 | 四つ唐環菱 (よつからかんびし) | Lozenge of four Kara bands |
+| `ireko-kan-izutsu` name | 套環井筒 | 入れ子環井筒 (いれこかんいづつ) | Well curb in nested rings |

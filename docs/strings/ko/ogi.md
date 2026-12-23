@@ -15,6 +15,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `niwa-ogi` name | 니와 쥘부채 | 丹羽扇 (にわおうぎ) | Niwa folding fan |
 | `nusa-ogi` name | 술 늘어진 쥘부채 | 幣扇 (ぬさおうぎ) | Folding fan with trailing tassels |
 | `ogi-cho` name | 쥘부채 나비 | 扇蝶 (おうぎちょう) | Fan butterfly |
+| `mitsu-hi-ogi` name | 편백 부채 셋 | 三つ檜扇 (みつひおうぎ) | Three cypress fans |
 | `mitsu-kumiawase-ogi` name | 맞물린 쥘부채 셋 | 三つ組合せ扇 (みつくみあわせおうぎ) | Three folding fans joined together |
 | `itsutsu-chukei-ogi` name | 반쯤 펼친 쥘부채 다섯 | 五つ中啓扇 (いつつちゅうけいおうぎ) | Five half-open fans |
 | `itsutsu-ogi` name | 쥘부채 다섯 | 五つ扇 (いつつおうぎ) | Five fans |
@@ -34,3 +35,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `akita-hana-ogi` name | 아키타 꽃 쥘부채 | 秋田花扇 (あきたはなおうぎ) | Akita flower fan |
 | `hinomaru-ogi` name | 히노마루 쥘부채 | 日の丸扇 (ひのまるおうぎ) | Sun-disc fan |
 | `maru-ni-hinomaru-ogi` name | 원 안의 히노마루 쥘부채 | 丸に日の丸扇 (まるにひのまるおうぎ) | Sun-disc fan in a circle |
+| `yashima-ogi` name | 야시마 부채 | 八島扇 (やしまおうぎ) | Yashima fan |

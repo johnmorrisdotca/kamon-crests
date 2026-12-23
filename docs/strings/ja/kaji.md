@@ -10,6 +10,15 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kaji-no-ha` source, place | 左頁、二段目、右から二列目「梶の葉」（寸法を測り、コンパスと定規で描いたもの） | left page, second row, second column counted from the right: 梶の葉 (measured, and drawn with compass and ruler) |
 | `kaji-no-ha` family | 小松 (こまつ) | Komatsu |
 | `kaji-no-ha` family source | 小松 — 『日本紋章学』（1926年）333コマ | Komatsu — Japanese Heraldry (1926), frame 333 |
+| `hana-kaji` name | 花梶 (はなかじ) | Paper-mulberry flower |
+| `hana-kaji` construction | ふちが波打つ広い花びらが五枚の、梶の花です。奥に三枚が広がり、手前に二枚が垂れ、どれにも長いひだが白く入ります。中央に種が十二個並びます。 | A paper-mulberry flower has five broad, wavy-edged petals. Three spread behind and two hang in front, all with long white folds, and twelve seeds lie in the middle. |
+| `hana-kaji` source, place | 左頁、一段目、右から四列目「花かぢ」 | left page, first row, fourth column from the right: 花かぢ |
+| `oni-kaji-no-ha` name | 鬼梶の葉 (おにかじのは) | Demon paper-mulberry leaf |
+| `oni-kaji-no-ha` construction | 切れ込みの深い、ふちがぎざぎざの梶の葉が一枚です。中央の葉脈から、細い葉脈がすべての葉先へ白く分かれ、下に短い茎がつきます。 | One paper-mulberry leaf has deep lobes and sharp teeth. White veins run from the middle rib into every lobe, and a short stem stands below. |
+| `oni-kaji-no-ha` source, place | 左頁、四段目、右から三列目「おにかぢの葉」 | left page, fourth row, third column from the right: おにかぢの葉 |
+| `oni-kaji-no-ha-bishi` name | 鬼梶の葉菱 (おにかじのはびし) | Demon paper-mulberry leaf lozenge |
+| `oni-kaji-no-ha-bishi` construction | ぎざぎざの鋭い梶の葉が一枚、切れ込みのある葉先を広げて菱の形を作ります。中央の葉脈から、細い葉脈がすべての葉先へ白く分かれ、下に短い茎がつきます。 | One paper-mulberry leaf with sharp teeth spreads its lobes into a lozenge. White veins run from the middle rib into every lobe, and a short stem stands below. |
+| `oni-kaji-no-ha-bishi` source, place | 左頁、二段目、右から三列目「おにかぢのはびし」 | left page, second row, third column from the right: おにかぢのはびし |
 | `mitsuba-kaji-no-ha` name | 三つ梶の葉 (みつかじのは) | Three paper-mulberry leaves |
 | `mitsuba-kaji-no-ha` construction | 縁の丸い切れ込みをもつ梶の葉を三方向に回し、同じ形の柄を順に交差させます。 | One scalloped mulberry leaf turns three times, and the identical stalks cross in a cycle. |
 | `mitsuba-kaji-no-ha` source, place | 左頁、一段目、右から三列目「三ッかぢのは」 | left page, first row, third column from the right: 三ッかぢのは |

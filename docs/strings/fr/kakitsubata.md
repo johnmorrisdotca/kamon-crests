@@ -12,3 +12,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `ori-kakitsubata` name | Iris plié | 折り杜若 (おりかきつばた) | Folded iris |
 | `oikake-bishi-kakitsubata` name | Iris se poursuivant dans un losange | 追い掛け菱杜若 (おいかけびしかきつばた) | Chasing iris lozenge |
 | `oikake-kakitsubata` name | Iris se poursuivant | 追い掛け杜若 (おいかけかきつばた) | Chasing irises |
+| `hosowa-ni-mitsu-kakitsubata` name | Trois iris dans un anneau fin | 細輪に三つ杜若 (ほそわにみつかきつばた) | Three irises in a thin ring |

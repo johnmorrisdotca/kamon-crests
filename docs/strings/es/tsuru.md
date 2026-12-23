@@ -14,5 +14,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mamuki-tsuru-no-maru` name | Grulla de frente en un círculo | 真向き鶴の丸 (まむきつるのまる) | Front-facing crane roundel |
 | `ori-zuru` name | Grulla de papel plegado | 折り鶴 (おりづる) | Folded paper crane |
 | `tobi-zuru` name | Grulla en vuelo | 飛び鶴 (とびづる) | Flying crane |
+| `chuwa-ni-nanbu-zuru` name | Grullas de Nanbu en un aro medio | 中輪に南部鶴 (ちゅうわになんぶづる) | Nanbu cranes in a medium ring |
+| `mukai-zuru` name | Grullas enfrentadas | 向かい鶴 (むかいづる) | Facing cranes |
+| `tsuru-bishi` name | Rombo de grullas | 鶴菱 (つるびし) | Crane lozenge |
 | `mitsu-uroko-zuru` name | Grulla de tres escamas | 三つ鱗鶴 (みつうろこづる) | Three-scale crane |
 | `matsuba-maru-ni-kiri-zuru` name | Grulla de paulownia en un aro de agujas de pino | 松葉丸に桐鶴 (まつばまるにきりづる) | Paulownia crane in a pine-needle ring |
