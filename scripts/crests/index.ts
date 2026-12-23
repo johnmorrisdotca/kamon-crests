@@ -531,4 +531,28 @@ modules.push(hooNoMaru);
 import * as kiriNiHoo from "./kiri-ni-hoo.ts";
 modules.push(kiriNiHoo);
 
+import * as izutsuKuzushi from "./izutsu-kuzushi.ts";
+modules.push(izutsuKuzushi);
+
+import * as itsutsuYoseHeishi from "./itsutsu-yose-heishi.ts";
+modules.push(itsutsuYoseHeishi);
+
+import * as tama from "./tama.ts";
+modules.push(tama);
+
+import * as mamezoBishi from "./mamezo-bishi.ts";
+modules.push(mamezoBishi);
+
+import * as futatsuYuiwata from "./futatsu-yuiwata.ts";
+modules.push(futatsuYuiwata);
+
+import * as itowaNiIchoBishi from "./itowa-ni-icho-bishi.ts";
+modules.push(itowaNiIchoBishi);
+
+import * as yukiwaNiChigaiOriNoshi from "./yukiwa-ni-chigai-ori-noshi.ts";
+modules.push(yukiwaNiChigaiOriNoshi);
+
+import * as kawariTorikabuto from "./kawari-torikabuto.ts";
+modules.push(kawariTorikabuto);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

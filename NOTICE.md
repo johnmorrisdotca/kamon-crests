@@ -1599,3 +1599,15 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 鳳凰の丸 (`hoo-no-maru`) was vectorised from [frame 10 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/10) (left page, second row, first column from the right, 鳳凰の丸), read on 2026-12-22. 1892年の紋帳10コマ（左頁、二段目、右から一列目「鳳凰の丸」）を2026年12月22日に読み、図の線を描き起こしました。
 
 桐に鳳凰 (`kiri-ni-hoo`) was vectorised from [frame 10 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/10) (right page, fourth row, fourth column from the right, 桐にほうわう), read on 2026-12-22. 1892年の紋帳10コマ（右頁、四段目、右から四列目「桐にほうわう」）を2026年12月22日に読み、図の線を描き起こしました。
+
+五つ寄せ瓶子 (`itsutsu-yose-heishi`) was vectorised from [frame 10 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/10) (left page, fourth row, third column from the right, 五ッよせへいし), read on 2026-12-22. 1892年の紋帳10コマ（左頁、四段目、右から三列目「五ッよせへいし」）を2026年12月22日に読み、図の線を描き起こしました。
+
+玉 (`tama`) was vectorised from [frame 21 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/21) (left page, first row, second column from the right, た満), read on 2026-12-22. 1892年の紋帳21コマ（左頁、一段目、右から二列目「た満」）を2026年12月22日に読み、図の線を描き起こしました。
+
+二つ結綿 (`futatsu-yuiwata`) was vectorised from [frame 42 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/42) (right page, second row, second column from the right, 二ッ結ワた), read on 2026-12-22. 1892年の紋帳42コマ（右頁、二段目、右から二列目「二ッ結ワた」）を2026年12月22日に読み、図の線を描き起こしました。
+
+糸輪に銀杏菱 (`itowa-ni-icho-bishi`) was vectorised from [frame 5 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/5) (left page, fourth row, second column from the right, 糸ワいてふびし), read on 2026-12-22. 1892年の紋帳5コマ（左頁、四段目、右から二列目「糸ワいてふびし」）を2026年12月22日に読み、図の線を描き起こしました。
+
+雪輪に違い折り熨斗 (`yukiwa-ni-chigai-ori-noshi`) was vectorised from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (left page, third row, first column from the right, 雪ワちがひ折のし), read on 2026-12-22. 1892年の紋帳26コマ（左頁、三段目、右から一列目「雪ワちがひ折のし」）を2026年12月22日に読み、図の線を描き起こしました。
+
+変わり鳥兜 (`kawari-torikabuto`) was vectorised from [frame 11 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/11) (right page, first row, first column from the right, かはり鳥かぶと), read on 2026-12-22. 1892年の紋帳11コマ（右頁、一段目、右から一列目「かはり鳥かぶと」）を2026年12月22日に読み、図の線を描き起こしました。

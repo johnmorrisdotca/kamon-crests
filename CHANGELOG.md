@@ -6,6 +6,17 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **井筒崩し (`izutsu-kuzushi`).** A broad well curb with two narrow frames woven through it. Measured from frame 6 of the 1892 crest book. 太い井桁に、細長い枠を二つ織り込んだ紋です。1892年の紋帳の6コマから測って描きました。
+- **五つ寄せ瓶子 (`itsutsu-yose-heishi`).** Five tied sake flasks stand foot to foot round an open middle. Vectorised from frame 10 of the 1892 crest book. 結んだ瓶子が五つ、底を中央へ向けて並ぶ紋です。1892年の紋帳の10コマから描き起こしました。
+- **玉 (`tama`).** A large sacred jewel with smaller jewels nested in it and three flames. Vectorised from frame 21 of the 1892 crest book. 大きな宝珠の中に小さな宝珠を重ね、三つの炎を付けた紋です。1892年の紋帳の21コマから描き起こしました。
+- **豆蔵菱 (`mamezo-bishi`).** Two balancing dolls stand foot to foot, and their weighted rods close a lozenge. Measured from frame 30 of the 1892 crest book. 二つの豆蔵が足を向け合い、重りの付いた棒で菱の形を作る紋です。1892年の紋帳の30コマから測って描きました。
+- **二つ結綿 (`futatsu-yuiwata`).** Two tied bundles of cotton face each other. Vectorised from frame 42 of the 1892 crest book. 二つの結綿が、上と下から向かい合う紋です。1892年の紋帳の42コマから描き起こしました。
+- **糸輪に銀杏菱 (`itowa-ni-icho-bishi`).** Two ginkgo leaves make a lozenge inside a thin ring. Vectorised from frame 5 of the 1892 crest book. 二枚の銀杏の葉が、糸輪の中で菱の形を作る紋です。1892年の紋帳の5コマから描き起こしました。
+- **雪輪に違い折り熨斗 (`yukiwa-ni-chigai-ori-noshi`).** Two folded noshi cross inside a snow ring. Vectorised from frame 26 of the 1892 crest book. 雪輪の中で、折った二つの熨斗が交わる紋です。1892年の紋帳の26コマから描き起こしました。
+- **変わり鳥兜 (`kawari-torikabuto`).** A court dance hat with a bird’s head, a band, tassels and flaps. Vectorised from frame 11 of the 1892 crest book. 鳥の頭の形をした舞楽のかぶり物に、帯と房と垂れが付いた紋です。1892年の紋帳の11コマから描き起こしました。
+
 ## [1.25.0] - 2026-12-23
 
 ### Added
