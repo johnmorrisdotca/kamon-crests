@@ -549,4 +549,7 @@ modules.push(futatsuYuiwata);
 import * as itowaNiIchoBishi from "./itowa-ni-icho-bishi.ts";
 modules.push(itowaNiIchoBishi);
 
+import * as yukiwaNiChigaiOriNoshi from "./yukiwa-ni-chigai-ori-noshi.ts";
+modules.push(yukiwaNiChigaiOriNoshi);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

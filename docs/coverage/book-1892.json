@@ -679,7 +679,7 @@
   {"frame": 26, "page": "L", "row": 2, "col": 2, "label": "花くつわ", "name": "花轡", "reading": "はなくつわ", "family": "轡", "labelConfidence": "sure", "ourId": "hana-kutsuwa"},
   {"frame": 26, "page": "L", "row": 2, "col": 3, "label": "内田くつわ", "name": "内田轡", "reading": "うちだくつわ", "family": "轡", "labelConfidence": "sure", "ourId": "uchida-kutsuwa"},
   {"frame": 26, "page": "L", "row": 2, "col": 4, "label": "丸に釘ぬき", "name": "丸に釘抜き", "reading": "まるにくぎぬき", "family": "釘抜", "labelConfidence": "sure", "ourId": "maru-ni-kuginuki"},
-  {"frame": 26, "page": "L", "row": 3, "col": 1, "label": "ちがひのし", "name": "違い熨斗", "reading": "ちがいのし", "family": "熨斗", "labelConfidence": "sure", "ourId": null},
+  {"frame": 26, "page": "L", "row": 3, "col": 1, "label": "雪ワちがひ折のし", "name": "雪輪に違い折り熨斗", "reading": "ゆきわにちがいおりのし", "family": "熨斗", "labelConfidence": "sure", "ourId": null},
   {"frame": 26, "page": "L", "row": 3, "col": 2, "label": "ふとくつわ", "name": "太轡", "reading": "ふとくつわ", "family": "轡", "labelConfidence": "sure", "ourId": "futo-kutsuwa"},
   {"frame": 26, "page": "L", "row": 3, "col": 3, "label": "丸にくつわ", "name": "丸に轡", "reading": "まるにくつわ", "family": "轡", "labelConfidence": "sure", "ourId": "maru-ni-kutsuwa"},
   {"frame": 26, "page": "L", "row": 3, "col": 4, "label": "違ひ釘抜", "name": "違い釘抜", "reading": "ちがいくぎぬき", "family": "釘抜", "labelConfidence": "sure", "ourId": "chigai-kuginuki"},
