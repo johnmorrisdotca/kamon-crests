@@ -540,4 +540,7 @@ modules.push(mitsuYoseMitsuHanaRindo);
 import * as sekichikuCho from "./sekichiku-cho.ts";
 modules.push(sekichikuCho);
 
+import * as shinNoDaikon from "./shin-no-daikon.ts";
+modules.push(shinNoDaikon);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

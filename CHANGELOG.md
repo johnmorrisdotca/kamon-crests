@@ -11,6 +11,7 @@ All notable changes to this project are written here. The format follows
 - **三つ組み鍬形 (`mitsugumi-kuwagata`).** Three pairs of helmet horns interlock like links round an open centre. Vectorised from frame 27 of the 1892 crest book. 三つの鍬形が、中央をあけて輪のように組み合う紋です。1892年の紋帳の27コマから描き起こしました。
 - **三つ寄せ三つ花竜胆 (`mitsu-yose-mitsu-hana-rindo`).** Three gentian sprays, each with three leaves and three flowers, meet at the centre. Vectorised from frame 13 of the 1892 crest book. 葉三枚と花三つの竜胆を、三組寄せ合わせた紋です。1892年の紋帳の13コマから描き起こしました。
 - **石竹蝶 (`sekichiku-cho`).** A butterfly made of toothed China pink petals. Vectorised from frame 45 of the 1892 crest book. ぎざぎざの石竹の花びらで蝶を形づくった紋です。1892年の紋帳の45コマから描き起こしました。
+- **真の大根 (`shin-no-daikon`).** An upright daikon between broad, veined leaves. Vectorised from frame 20 of the 1892 crest book. 葉脈のある大きな葉を左右に広げた、一本の大根の紋です。1892年の紋帳の20コマから描き起こしました。
 
 ## [1.25.0] - 2026-12-23
 
