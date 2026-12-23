@@ -62,6 +62,7 @@ share-alike source. No raster is embedded. The shapes of the crests are describe
 
 ### The period book
 
+- 割り若松 (`wari-wakamatsu`) was vectorised from [frame 30](https://dl.ndl.go.jp/pid/780550/1/30), left page, third row, third column from the right (わりわか松). Read 2026-12-22. / 2026年12月22日に30コマ左頁、三段目、右から三列目「わりわか松」を確認しました。
 - 抱き稲の丸 (`daki-ine-no-maru`) was vectorised from [frame 5](https://dl.ndl.go.jp/pid/780550/1/5), left page, fourth row, first column from the right (抱い祢丸). Read 2026-12-22. / 2026年12月22日に5コマ左頁、四段目、右から一列目「抱い祢丸」を確認しました。
 - 松葉鶴 (`matsuba-zuru`) was vectorised from [frame 31](https://dl.ndl.go.jp/pid/780550/1/31), left page, second row, first column from the right (松葉つる). Read 2026-12-22. / 2026年12月22日に31コマ左頁、二段目、右から一列目「松葉つる」を確認しました。
 - 子持ち柊 (`komochi-hiiragi`) was vectorised from [frame 44](https://dl.ndl.go.jp/pid/780550/1/44), right page, fourth row, first column from the right (子持ひいらぎ). Read 2026-12-22. / 2026年12月22日に44コマ右頁、四段目、右から一列目「子持ひいらぎ」を確認しました。

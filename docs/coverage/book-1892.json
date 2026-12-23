@@ -809,7 +809,7 @@
   {"frame": 30, "page": "L", "row": 2, "col": 4, "label": "三ッくろ松", "name": "三つ黒松", "reading": "みつくろまつ", "family": "松", "labelConfidence": "sure", "ourId": "mitsu-kuromatsu"},
   {"frame": 30, "page": "L", "row": 3, "col": 1, "label": "三ッまめぞう", "name": "三つ豆蔵", "reading": "みつまめぞう", "family": "豆蔵", "labelConfidence": "likely", "ourId": "mitsu-mamezo"},
   {"frame": 30, "page": "L", "row": 3, "col": 2, "label": "三がいまつ", "name": "三階松", "reading": "さんがいまつ", "family": "松", "labelConfidence": "sure", "ourId": "sangai-matsu"},
-  {"frame": 30, "page": "L", "row": 3, "col": 3, "label": "つり松", "name": "釣り松", "reading": "つりまつ", "family": "松", "labelConfidence": "sure", "ourId": null},
+  {"frame": 30, "page": "L", "row": 3, "col": 3, "label": "わりわか松", "name": "割り若松", "reading": "わりわかまつ", "family": "松", "labelConfidence": "likely", "ourId": null},
   {"frame": 30, "page": "L", "row": 3, "col": 4, "label": "三ッワリ□松", "name": null, "reading": null, "family": "松", "labelConfidence": "unsure", "ourId": "mitsu-wari-kuro-matsu"},
   {"frame": 30, "page": "L", "row": 4, "col": 1, "label": "まめぞうきり", "name": "豆蔵桐", "reading": "まめぞうぎり", "family": "桐", "labelConfidence": "likely", "ourId": "mamezo-kiri"},
   {"frame": 30, "page": "L", "row": 4, "col": 2, "label": "丸に三がい松", "name": "丸に三階松", "reading": "まるにさんがいまつ", "family": "松", "labelConfidence": "sure", "ourId": "maru-ni-sangai-matsu"},
