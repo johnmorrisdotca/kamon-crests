@@ -704,4 +704,7 @@ modules.push(itsutsuSakuraIkari);
 import * as kakuDatamiMitsuIkari from "./kaku-datami-mitsu-ikari.ts";
 modules.push(kakuDatamiMitsuIkari);
 
+import * as ikariGiri from "./ikari-giri.ts";
+modules.push(ikariGiri);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
