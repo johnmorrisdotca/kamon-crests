@@ -1025,7 +1025,7 @@
   {"frame": 37, "page": "R", "row": 4, "col": 4, "label": "き□やさくら", "name": null, "reading": null, "family": "桜", "labelConfidence": "unsure", "ourId": null},
   {"frame": 37, "page": "L", "row": 1, "col": 1, "label": "櫻井さくら", "name": "桜井桜", "reading": "さくらいざくら", "family": "桜", "labelConfidence": "sure", "ourId": "sakurai-sakura"},
   {"frame": 37, "page": "L", "row": 1, "col": 2, "label": "丸に切竹笹", "name": "丸に切竹笹", "reading": "まるにきりたけざさ", "family": "笹", "labelConfidence": "sure", "ourId": "maru-ni-kiri-take-zasa"},
-  {"frame": 37, "page": "L", "row": 1, "col": 3, "label": "六角竹ささ折つる", "name": "六角竹笹折り蔓", "reading": "ろっかくたけささおりつる", "family": "笹", "labelConfidence": "likely", "ourId": null},
+  {"frame": 37, "page": "L", "row": 1, "col": 3, "label": "六角竹ささ折つる", "name": "六角竹笹折り鶴", "reading": "ろっかくたけささおりづる", "family": "笹", "labelConfidence": "unsure", "ourId": null},
   {"frame": 37, "page": "L", "row": 1, "col": 4, "label": "丸ニふと九枚ささ", "name": "丸に太九枚笹", "reading": "まるにふときゅうまいささ", "family": "笹", "labelConfidence": "sure", "ourId": "maru-ni-futo-kyumai-zasa"},
   {"frame": 37, "page": "L", "row": 2, "col": 1, "label": "ちり櫻", "name": "散り桜", "reading": "ちりざくら", "family": "桜", "labelConfidence": "likely", "ourId": "chiri-sakura"},
   {"frame": 37, "page": "L", "row": 2, "col": 2, "label": "だき竹の丸", "name": "抱き竹の丸", "reading": "だきたけのまる", "family": "竹", "labelConfidence": "sure", "ourId": "daki-take-no-maru"},
