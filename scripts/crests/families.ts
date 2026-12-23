@@ -638,6 +638,7 @@ const KIND_OF: Record<string, VariantKind> = {
 const TWIN_OF: Record<string, string> = {
   "mitsu-ogi": "mitsu-kumiawase-ogi",
   "chuwa-ni-tama": "kokumochi-hoju",
+  "chuwa-ni-daki-omodaka": "daki-omodaka",
   "futowa-ni-tsuru-katabami": "tsuru-katabami",
   "maru-ni-kaji-no-ha": "kaji-no-ha",
   "itowa-ni-takara-musubi": "kaku-takara-musubi",
