@@ -1551,3 +1551,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 利休牡丹 (`rikyu-botan`) was vectorised from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (left page, second row, third column from the right, 利休ぼたん), read on 2026-12-22. 1892年の紋帳9コマ（左頁、二段目、右から三列目「利休ぼたん」）を2026年12月22日に読み、図の線を描き起こしました。
 
 三つ蘭 (`mitsu-ran`) was vectorised from [frame 24 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/24) (left page, second row, first column from the right, 三ッらん), read on 2026-12-22. 1892年の紋帳24コマ（左頁、二段目、右から一列目「三ッらん」）を2026年12月22日に読み、図の線を描き起こしました。
+
+真向き蘭 (`mamuki-ran`) was vectorised from [frame 24 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/24) (right page, third row, fourth column from the right, 真向らん), read on 2026-12-22. 1892年の紋帳24コマ（右頁、三段目、右から四列目「真向らん」）を2026年12月22日に読み、図の線を描き起こしました。

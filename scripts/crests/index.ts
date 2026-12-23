@@ -479,4 +479,7 @@ modules.push(rikyuBotan);
 import * as mitsuRan from "./mitsu-ran.ts";
 modules.push(mitsuRan);
 
+import * as mamukiRan from "./mamuki-ran.ts";
+modules.push(mamukiRan);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
