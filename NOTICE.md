@@ -1601,3 +1601,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 桐に鳳凰 (`kiri-ni-hoo`) was vectorised from [frame 10 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/10) (right page, fourth row, fourth column from the right, 桐にほうわう), read on 2026-12-22. 1892年の紋帳10コマ（右頁、四段目、右から四列目「桐にほうわう」）を2026年12月22日に読み、図の線を描き起こしました。
 
 三つ組み鍬形 (`mitsugumi-kuwagata`) was vectorised from [frame 27 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/27) (left page, third row, fourth column from the right, 三ッ組くわ形), read on 2026-12-22. 1892年の紋帳27コマ（左頁、三段目、右から四列目「三ッ組くわ形」）を2026年12月22日に読み、図の線を描き起こしました。
+
+三つ寄せ三つ花竜胆 (`mitsu-yose-mitsu-hana-rindo`) was vectorised from [frame 13 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/13) (right page, first row, third column from the right, 三ッよせ三ッ□りんどう), read on 2026-12-22. 1892年の紋帳13コマ（右頁、一段目、右から三列目「三ッよせ三ッ□りんどう」）を2026年12月22日に読み、図の線を描き起こしました。
