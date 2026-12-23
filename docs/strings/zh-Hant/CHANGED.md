@@ -18,3 +18,10 @@ New and changed rows since `v1.23.0`.
 | `mukai-botan` name | 相對的牡丹 | 向かい牡丹 (むかいぼたん) | Facing peonies |
 | `mamuki-ran` name | 正面蘭花 | 真向き蘭 (まむきらん) | Front-facing orchid |
 | `mitsu-ran` name | 三朵蘭花 | 三つ蘭 (みつらん) | Three orchids |
+| `taka-no-maru` name | 圓形的鷹 | 鷹の丸 (たかのまる) | Hawk roundel |
+| `korin-zuru` name | 光琳鶴 | 光琳鶴 (こうりんづる) | Kōrin crane |
+| `mai-zuru` name | 舞鶴 | 舞鶴 (まいづる) | Dancing crane |
+| `mamuki-tsuru-no-maru` name | 圓形的正面鶴 | 真向き鶴の丸 (まむきつるのまる) | Front-facing crane roundel |
+| `matsuba-maru-ni-kiri-zuru` name | 松葉圈內的桐鶴 | 松葉丸に桐鶴 (まつばまるにきりづる) | Paulownia crane in a pine-needle ring |
+| `hoo-no-maru` name | 圓形的鳳凰 | 鳳凰の丸 (ほうおうのまる) | Phoenix roundel |
+| `kiri-ni-hoo` name | 桐與鳳凰 | 桐に鳳凰 (きりにほうおう) | Phoenix and paulownia |

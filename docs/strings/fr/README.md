@@ -62,17 +62,17 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Turtle](kame.md) | 亀 | 4 |
 | [Wild goose](karigane.md) | 雁金 | 15 |
 | [Sparrow](suzume.md) | 雀 | 3 |
-| [Hawk](taka.md) | 鷹 | 1 |
+| [Hawk](taka.md) | 鷹 | 2 |
 | [Hawk feather](takanoha.md) | 鷹の羽 | 14 |
 | [Plover](chidori.md) | 千鳥 | 2 |
 | [Butterfly](cho.md) | 蝶 | 27 |
 | [Horn](tsuno.md) | 角 | 4 |
 | [Swallow](tsubame.md) | 燕 | 1 |
-| [Crane](tsuru.md) | 鶴 | 6 |
+| [Crane](tsuru.md) | 鶴 | 10 |
 | [Dragonfly](tonbo.md) | 蜻蛉 | 1 |
 | [Dove](hato.md) | 鳩 | 5 |
 | [Bulbul](hiyodori.md) | 鵯 | 1 |
-| [Phoenix](hoo.md) | 鳳凰 | 1 |
+| [Phoenix](hoo.md) | 鳳凰 | 3 |
 | [Dragon](ryu.md) | 龍 | 6 |
 | [Lightning](inazuma.md) | 稲妻 | 13 |
 | [Cloud](kumo.md) | 雲 | 7 |

@@ -18,3 +18,10 @@ New and changed rows since `v1.23.0`.
 | `mukai-botan` name | Peonías enfrentadas | 向かい牡丹 (むかいぼたん) | Facing peonies |
 | `mamuki-ran` name | Orquídea de frente | 真向き蘭 (まむきらん) | Front-facing orchid |
 | `mitsu-ran` name | Tres orquídeas | 三つ蘭 (みつらん) | Three orchids |
+| `taka-no-maru` name | Halcón en un círculo | 鷹の丸 (たかのまる) | Hawk roundel |
+| `korin-zuru` name | Grulla de Kōrin | 光琳鶴 (こうりんづる) | Kōrin crane |
+| `mai-zuru` name | Grulla danzante | 舞鶴 (まいづる) | Dancing crane |
+| `mamuki-tsuru-no-maru` name | Grulla de frente en un círculo | 真向き鶴の丸 (まむきつるのまる) | Front-facing crane roundel |
+| `matsuba-maru-ni-kiri-zuru` name | Grulla de paulownia en un aro de agujas de pino | 松葉丸に桐鶴 (まつばまるにきりづる) | Paulownia crane in a pine-needle ring |
+| `hoo-no-maru` name | Fénix en un círculo | 鳳凰の丸 (ほうおうのまる) | Phoenix roundel |
+| `kiri-ni-hoo` name | Fénix y paulownia | 桐に鳳凰 (きりにほうおう) | Phoenix and paulownia |
