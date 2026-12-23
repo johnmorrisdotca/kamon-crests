@@ -9,6 +9,7 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **鳩の丸 (`hato-no-maru`).** A dove spreads its wings into a circle round its head. Vectorised from frame 8 of the 1892 crest book. 鳩が翼を広げ、頭を囲んで円を作る紋です。1892年の紋帳の8コマから描き起こしました。
+- **子持ち三羽鳩 (`komochi-sanwa-bato`).** A large dove sits above two smaller doves with raised wings. Vectorised from frame 8 of the 1892 crest book. 大きな鳩の下に、翼を上げた小さな鳩が二羽並ぶ紋です。1892年の紋帳の8コマから描き起こしました。
 
 ## [1.25.0] - 2026-12-23
 
