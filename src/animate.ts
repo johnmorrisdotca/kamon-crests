@@ -4,7 +4,7 @@
 import { CAPTIONS, type CaptionKey } from "./caption-strings.js";
 import { termName } from "./parts.js";
 import type { Lang } from "./parts.js";
-import { animatedSvg, durationOf, EXITS, firstRepeat, fullBuilt, loopSeconds, staticSvg, stepSvg, stepsOf, stepTimes } from "./render";
+import { animatedSvg, durationOf, EXITS, firstRepeat, fullBuilt, loopSeconds, sameSecond, sameStep, staticSvg, stepSvg, stepsOf, stepTimes, withoutGuides } from "./render";
 import type { AnimateOptions, Construction, Exit, Guide, Shape, Step } from "./render";
 
 /**
@@ -187,5 +187,5 @@ export const isolated = (construction: Construction, part: string, show?: "count
   return { guides, shapes: construction.shapes, steps, rest };
 };
 
-export { animatedSvg, durationOf, EXITS, fullBuilt, loopSeconds, staticSvg, stepSvg, stepsOf, stepTimes };
+export { animatedSvg, durationOf, EXITS, fullBuilt, loopSeconds, sameSecond, sameStep, staticSvg, stepSvg, stepsOf, stepTimes, withoutGuides };
 export type { AnimateOptions, Construction, Exit, Guide, Shape, Step };
