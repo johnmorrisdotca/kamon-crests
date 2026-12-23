@@ -1,6 +1,17 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "sendai-zasa": "Sendai-Zwergbambus mit Sperlingen",
+    "kiku-ni-mizu": "Chrysantheme und Wasser",
+    "mitsu-hi-ogi": "Drei Zypressenfächer",
+    "tachi-ine-awa": "Stehender Reis und Hirse",
+    "hiiragi-tomoe": "Stechpalmen-Tomoe",
+    "hana-usagi": "Hasen unter einem Wellenbogen",
+    "yashima-ogi": "Fächer von Yashima",
+    "ura-hana-aoi": "Stockrosenblüte von hinten",
+    "mitsuwari-ran": "Dreifach geteilte Orchidee",
+    "ireko-kan-izutsu": "Brunneneinfassung in verschachtelten Ringen",
+    "kaede-kiri": "Ahorn in Paulownienform",
     "tachi-nami-ni-usagi": "Hase in stehenden Wellen",
     "ebi-no-maru": "Languste im Kreis",
     "nami-ni-usagi": "Hase in den Wellen",

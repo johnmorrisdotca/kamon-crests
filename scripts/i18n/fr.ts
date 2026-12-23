@@ -1,6 +1,17 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "sendai-zasa": "Bambou nain et moineaux de Sendai",
+    "kiku-ni-mizu": "Chrysanthème et eau",
+    "mitsu-hi-ogi": "Trois éventails de cyprès",
+    "tachi-ine-awa": "Riz et millet dressés",
+    "hiiragi-tomoe": "Houx en tomoe",
+    "hana-usagi": "Lièvres sous une arche de vagues",
+    "yashima-ogi": "Éventail de Yashima",
+    "ura-hana-aoi": "Fleur de rose trémière vue de dos",
+    "mitsuwari-ran": "Orchidée divisée en trois",
+    "ireko-kan-izutsu": "Margelle dans des anneaux emboîtés",
+    "kaede-kiri": "Érable en forme de paulownia",
     "tachi-nami-ni-usagi": "Lièvre dans les vagues dressées",
     "ebi-no-maru": "Langouste en rond",
     "nami-ni-usagi": "Lièvre dans les vagues",

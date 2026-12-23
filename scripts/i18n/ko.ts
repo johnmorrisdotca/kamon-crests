@@ -1,6 +1,17 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "sendai-zasa": "센다이 조릿대와 참새",
+    "kiku-ni-mizu": "국화와 물",
+    "mitsu-hi-ogi": "편백 부채 셋",
+    "tachi-ine-awa": "선 벼와 조",
+    "hiiragi-tomoe": "호랑가시 도모에",
+    "hana-usagi": "하나우사기 토끼",
+    "yashima-ogi": "야시마 부채",
+    "ura-hana-aoi": "뒤에서 본 접시꽃",
+    "mitsuwari-ran": "삼등분한 난초",
+    "ireko-kan-izutsu": "겹고리 속 우물 난간",
+    "kaede-kiri": "오동 모양 단풍",
     "tachi-nami-ni-usagi": "세운 파도 속 토끼",
     "ebi-no-maru": "원 안의 닭새우",
     "nami-ni-usagi": "물결 속 토끼",
