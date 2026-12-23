@@ -674,12 +674,6 @@ modules.push(hanaUsagi);
 import * as hiiragiTomoe from "./hiiragi-tomoe.ts";
 modules.push(hiiragiTomoe);
 
-import * as rokkakuTakeSasaOriTsuru from "./rokkaku-take-sasa-ori-tsuru.ts";
-modules.push(rokkakuTakeSasaOriTsuru);
-
-import * as fusaSagariOgiMaru from "./fusa-sagari-ogi-maru.ts";
-modules.push(fusaSagariOgiMaru);
-
 import * as tachiIneAwa from "./tachi-ine-awa.ts";
 modules.push(tachiIneAwa);
 
