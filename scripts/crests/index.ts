@@ -710,4 +710,7 @@ modules.push(ikariGiri);
 import * as tsuruHanabishi from "./tsuru-hanabishi.ts";
 modules.push(tsuruHanabishi);
 
+import * as tsuruIchoBishi from "./tsuru-icho-bishi.ts";
+modules.push(tsuruIchoBishi);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
