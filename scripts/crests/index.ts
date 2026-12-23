@@ -494,4 +494,7 @@ modules.push(edaIchiyoBotan);
 import * as itowaNiEBotan from "./itowa-ni-e-botan.ts";
 modules.push(itowaNiEBotan);
 
+import * as hatsukiKyoGiku from "./hatsuki-kyo-giku.ts";
+modules.push(hatsukiKyoGiku);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

@@ -1561,3 +1561,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 枝一葉牡丹 (`eda-ichiyo-botan`) was vectorised from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (left page, second row, second column from the right, 一葉ぼたん), read on 2026-12-22. 1892年の紋帳9コマ（左頁、二段目、右から二列目「一葉ぼたん」）を2026年12月22日に読み、図の線を描き起こしました。
 
 糸輪に絵牡丹 (`itowa-ni-e-botan`) was vectorised from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (left page, fourth row, second column from the right, 糸ワニゑぼたん), read on 2026-12-22. 1892年の紋帳9コマ（左頁、四段目、右から二列目「糸ワニゑぼたん」）を2026年12月22日に読み、図の線を描き起こしました。
+
+葉付き京菊 (`hatsuki-kyo-giku`) was vectorised from [frame 39 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/39) (left page, third row, third column from the right, きやう菊), read on 2026-12-22. 1892年の紋帳39コマ（左頁、三段目、右から三列目「きやう菊」）を2026年12月22日に読み、図の線を描き起こしました。
