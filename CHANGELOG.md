@@ -24,6 +24,15 @@ All notable changes to this project are written here. The format follows
 - **追い掛け杜若 (`oikake-kakitsubata`).** Two irises chase each other inside a circle of their own long leaves. Vectorised from frame 17 of the 1892 crest book. 二輪の杜若が、自分の長い葉で作った円の中で互いを追う紋です。1892年の紋帳の17コマから描き起こしました。
 - **片手蕨丸 (`katate-warabi-maru`).** A tied bundle of bracken bends round into a circle, with curled fronds along its edge. Vectorised from frame 15 of the 1892 crest book. 結んだ蕨の束が曲がって円になり、ふちに巻いた芽が並ぶ紋です。1892年の紋帳の15コマから描き起こしました。
 - **京山吹 (`kyo-yamabuki`).** A many-petalled kerria flower opens below two sprays of toothed leaves. Vectorised from frame 29 of the 1892 crest book. ぎざぎざの葉の枝の下に、花びらの多い山吹が開く紋です。1892年の紋帳の29コマから描き起こしました。
+- **宇和島笹 (`uwajima-zasa`).** Two sparrows meet beak to beak inside two bent bamboo canes and two leafy branches. Drawn from frame 38 of the 1892 crest book. 二羽の雀がくちばしを合わせ、曲がった竹二本と葉の付いた枝二本が囲む紋です。1892年の紋帳の38コマから描きました。
+- **若竹の丸 (`wakatake-no-maru`).** One young bamboo cane is bent into a circle, with leafy and bare twigs growing inward. Drawn from frame 37 of the 1892 crest book. 若い竹一本を曲げて円にし、葉の付いた小枝と葉のない小枝を内側へ伸ばした紋です。1892年の紋帳の37コマから描きました。
+- **抱き若松 (`daki-wakamatsu`).** Two young pine boughs cross at the foot and embrace, filling a circle with needles. Drawn from frame 30 of the 1892 crest book. 若松の枝二本が下で交わって抱き合い、松葉で円を満たす紋です。1892年の紋帳の30コマから描きました。
+- **三つ割り若松 (`mitsuwari-wakamatsu`).** Three equal young pine boughs follow one another round the rim. Drawn from frame 30 of the 1892 crest book. 同じ形の若松の枝三本が、縁に沿って円を三つに分ける紋です。1892年の紋帳の30コマから描きました。
+- **割り若松 (`wari-wakamatsu`).** Two young pine boughs bow round the rim and carry four smaller ones. Drawn from frame 30 of the 1892 crest book. 若い松の太い枝二本が縁に沿って向かい合い、細い枝四本を付けた紋です。1892年の紋帳の30コマから描きました。
+- **抱き稲の丸 (`daki-ine-no-maru`).** Two bound rice sheaves curve up from the foot and embrace a round opening. Drawn from frame 5 of the 1892 crest book. 結んだ稲の束二つが下から左右に伸びて、丸い中央を抱く紋です。1892年の紋帳の5コマから描きました。
+- **松葉鶴 (`matsuba-zuru`).** Four pairs of pine needles make the shape of a flying crane. Vectorised from frame 31 of the 1892 crest book. 四組の松葉で飛ぶ鶴の形を作った紋です。1892年の紋帳の31コマから描き起こしました。
+- **子持ち柊 (`komochi-hiiragi`).** Two holly leaves with crossed stalks hold a smaller holly leaf between them. Vectorised from frame 44 of the 1892 crest book. 軸を交わらせた柊の葉二枚が、小さい柊の葉を抱く紋です。1892年の紋帳の44コマから描き起こしました。
+- **稲菱 (`ine-bishi`).** Two small rice sheaves turn inside a lozenge. Drawn from frame 5 of the 1892 crest book. 菱の中で、小さな稲の束二つが向きを変えて並ぶ紋です。1892年の紋帳の5コマから描きました。
 
 ## [1.25.0] - 2026-12-23
 
