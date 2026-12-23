@@ -728,4 +728,7 @@ modules.push(tsuruTsubaNiAoi);
 import * as mizuNiHashikiGiku from "./mizu-ni-hashiki-giku.ts";
 modules.push(mizuNiHashikiGiku);
 
+import * as wariDakiHaGiku from "./wari-daki-ha-giku.ts";
+modules.push(wariDakiHaGiku);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
