@@ -1729,3 +1729,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 折り熨斗蝶 (`ori-noshi-cho`) was vectorised from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (left page, fourth row, first column from the right, おりのし蝶), read on 2026-12-23. 1892年の紋帳26コマ（左頁、四段目、右から一列目「おりのし蝶」）を2026年12月23日に読み、図の線を描き起こしました。
 
 三宅輪宝 (`miyake-rinpo`) was measured from [frame 13 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/13) (right page, second row, fourth column from the right, 三宅りんぼう), read on 2026-12-23. 1892年の紋帳13コマ（右頁、二段目、右から四列目「三宅りんぼう」）を2026年12月23日に読み、図から寸法を取りました。
+
+角立て兜 (`tsunotate-kabuto`) was vectorised from [frame 19 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/19) (left page, first row, third column from the right, つの立かぶと), read on 2026-12-23. 1892年の紋帳19コマ（左頁、一段目、右から三列目「つの立かぶと」）を2026年12月23日に読み、図の線を描き起こしました。

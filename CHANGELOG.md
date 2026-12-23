@@ -25,6 +25,7 @@ All notable changes to this project are written here. The format follows
 - **神宝笠 (`shinpo-gasa`).** A wide hat with a cloth patterned with vines, loops of cord and two tassels. Vectorised from frame 16 of the 1892 crest book. 蔓模様の布を下げ、紐の輪と二つの房を付けた笠です。1892年の紋帳の16コマから描き起こしました。
 - **折り熨斗蝶 (`ori-noshi-cho`).** Three folded paper packets tied with cord in the shape of a butterfly. Vectorised from frame 26 of the 1892 crest book. 折った紙の包み三つを紐で結び、蝶の形にした熨斗です。1892年の紋帳の26コマから描き起こしました。
 - **三宅輪宝 (`miyake-rinpo`).** A wheel of eight faceted spokes, with eight round holes in its ring and twenty-four pointed teeth outside. Measured from frame 13 of the 1892 crest book. 面取りした八本の輻と、八つの穴がある輪、外側の二十四のとがりを持つ輪宝です。1892年の紋帳の13コマの図から寸法を取りました。
+- **角立て兜 (`tsunotate-kabuto`).** A samurai helmet with a pair of deer antlers and a laced neck guard. Vectorised from frame 19 of the 1892 crest book. 鹿の角を二本立て、しころを左右に広げた兜です。1892年の紋帳の19コマから描き起こしました。
 
 ### Fixed
 
