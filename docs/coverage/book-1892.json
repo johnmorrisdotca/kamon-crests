@@ -13,7 +13,7 @@
   {"frame": 5, "page": "L", "row": 3, "col": 4, "label": "三ッ組合いてふ", "name": "三つ組合せ銀杏", "reading": "みつくみあわせいちょう", "family": "銀杏", "labelConfidence": "sure", "ourId": null},
   {"frame": 5, "page": "L", "row": 4, "col": 1, "label": "抱い祢丸", "name": "抱き稲の丸", "reading": "だきいねのまる", "family": "稲", "labelConfidence": "sure", "ourId": "daki-ine-no-maru"},
   {"frame": 5, "page": "L", "row": 4, "col": 2, "label": "糸ワいてふびし", "name": "糸輪に銀杏菱", "reading": "いとわにいちょうびし", "family": "銀杏", "labelConfidence": "sure", "ourId": "itowa-ni-icho-bishi"},
-  {"frame": 5, "page": "L", "row": 4, "col": 3, "label": "三ッ寄せいてふ", "name": "三つ寄せ銀杏", "reading": "みつよせいちょう", "family": "銀杏", "labelConfidence": "sure", "ourId": null},
+  {"frame": 5, "page": "L", "row": 4, "col": 3, "label": "三ッよせいてふ", "name": "三つ寄せ銀杏", "reading": "みつよせいちょう", "family": "銀杏", "labelConfidence": "sure", "ourId": null},
   {"frame": 5, "page": "L", "row": 4, "col": 4, "label": "六角いてふ", "name": "六角銀杏", "reading": "ろっかくいちょう", "family": "銀杏", "labelConfidence": "sure", "ourId": "rokkaku-icho"},
   {"frame": 6, "page": "R", "row": 1, "col": 1, "label": "ふせんいづつ", "name": "浮線井筒", "reading": "ふせんいづつ", "family": "井筒", "labelConfidence": "sure", "ourId": "fusen-izutsu"},
   {"frame": 6, "page": "R", "row": 1, "col": 2, "label": "花形いづつ", "name": "花形井筒", "reading": "はながたいづつ", "family": "井筒", "labelConfidence": "sure", "ourId": "hanagata-izutsu"},

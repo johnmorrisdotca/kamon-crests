@@ -44,6 +44,22 @@ const drawn = (c: Builder, pieces: Region[][]): void => {
   for (const turn of turns) c.group(() => pieces.forEach((piece) => c.fill(motif, toPath(piece, { k: 1, turn }), "evenodd")));
 };
 
+const hookNeck = arc3([-14, 24.5], [0, 30.5], [14, 29.5]);
+const hooked: Leaf = {
+  foot: [arc3(leftCorner, [-48, 45.5], [-14, 24.5]), hookNeck, arc3([14, 29.5], [48, 46.5], rightCorner)],
+  veins: [seg([0, 36], [0, 76]), arc3([-8, 36], [-18, 49], [-42, 59]), arc3([8, 36], [18, 49], [42, 59])],
+};
+/** The circle that touches a level line at `low` from above and passes through `p`. */
+const resting = (low: V, p: V): Circle => {
+  const r = ((p[0] - low[0]) ** 2 + (p[1] - low[1]) ** 2) / (2 * (p[1] - low[1]));
+
+  return { c: [low[0], low[1] + r], r };
+};
+const hook = carve([[arc3([-14, 24.5], [24, 5.4], [74, 40.5]), seg([74, 40.5], [58, 39.3]), arcTo(resting([24, 16.3], [58, 39.3]), [58, 39.3], [24, 16.3], false), arcTo(resting([24, 16.3], [14, 29.5]), [24, 16.3], [14, 29.5], false), reversed(hookNeck)]], [band(hookNeck, 2 * white), disc([-14, 24.5], white), disc([14, 29.5], white)]);
+
+/** 三ッよせいてふ: each stalk bends under its own leaf to the corner on the right. */
+export const mitsuYoseIchoBuild = (c: Builder): void => drawn(c, [fan(hooked), hook]);
+
 const neck = arc3([-5, 20], [9, 25], [24, 23]);
 const crossed: Leaf = {
   foot: [arc3(leftCorner, [-29.5, 40], [-5, 20]), neck, arc3([24, 23], [48, 39.5], rightCorner)],
