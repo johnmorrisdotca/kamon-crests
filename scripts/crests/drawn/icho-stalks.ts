@@ -65,8 +65,11 @@ const crossed: Leaf = {
   foot: [arc3(leftCorner, [-29.5, 40], [-5, 20]), neck, arc3([24, 23], [48, 39.5], rightCorner)],
   veins: [seg([9, 31], [4.5, 75]), arc3([1, 31], [-12, 46], [-36, 56]), arc3([16.5, 31], [27, 46], [46, 60.5])],
 };
+const curl = through([4, -33], [-1, -41], [-8, -48]);
+/** Where the stalk's long edge takes up its end's curve, beneath the leaf that covers it. */
+const turnIn = onCircle(curl.c, curl.r, Math.atan2(-33 - curl.c[1], 4 - curl.c[0]) + 9 / curl.r);
 const stalk: Region = [
-  arc3([-5, 20], [6, -4], [4, -33]), arc3([4, -33], [-1, -41], [-8, -48]), seg([-8, -48], [-4, -58]),
+  arc3([-5, 20], [6, -4], turnIn), arcTo(curl, turnIn, [-8, -48], false), seg([-8, -48], [-4, -58]),
   arc3([-4, -58], [10, -43], [18, -20]), arc3([18, -20], [19, 2], [24, 23]), reversed(neck),
 ];
 const crossedFan: Region = [...scallops, ...crossed.foot];
