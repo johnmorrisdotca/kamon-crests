@@ -1662,3 +1662,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 細輪に三つ杜若 (`hosowa-ni-mitsu-kakitsubata`) was vectorised from [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (right page, fourth row, fourth column from the right, 細わニ三ッ杜若), read on 2026-12-23. 1892年の紋帳17コマ（右頁、四段目、右から四列目「細わニ三ッ杜若」）を2026年12月23日に読み、図の線を描き起こしました。
 
 三つ亀の丸 (`mitsu-kame-no-maru`) was vectorised from [frame 19 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/19) (left page, fourth row, first column from the right, 三ッかめの丸), read on 2026-12-23. 1892年の紋帳19コマ（左頁、四段目、右から一列目「三ッかめの丸」）を2026年12月23日に読み、図の線を描き起こしました。
+
+向かい鶴 (`mukai-zuru`) was vectorised from [frame 22 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/22) (right page, first row, second column from the right, 向ひ鶴), read on 2026-12-23. 1892年の紋帳22コマ（右頁、一段目、右から二列目「向ひ鶴」）を2026年12月23日に読み、図の線を描き起こしました。
