@@ -467,4 +467,7 @@ modules.push(edaBotan);
 import * as botanEdaMaru from "./botan-eda-maru.ts";
 modules.push(botanEdaMaru);
 
+import * as sendaiBotan from "./sendai-botan.ts";
+modules.push(sendaiBotan);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
