@@ -18,10 +18,10 @@ export const suzumeBishi = defineCrest({
     read: "2026-12-22",
     vectorised: true,
   },
-  measured: "The lozenge is about 330 pixels wide and 237 high in the cell and leans slightly. It is made level, 192 by 138 units, and the drawing inside is carried with its corners. Each wing keeps the feathers of its own side of the print, so the two are not mirror images. The specks above the head, on the cheek and among the feathers are left out, with three very short ticks in the upper feathers. The blotted beak is drawn as one plain shape and the eye as an even ring.",
+  measured: "The lozenge is about 330 pixels wide and 237 high in the cell and leans slightly. It is made level, 192 by 138 units, which moves its corners by up to 5 units and carries the drawing inside with them. The gap between the raised wings above the head is ground and stays white, so the top corner is open where the print closes it with a line. Several feather lines that stop just inside the edge in the print run out to it. Each wing keeps the feathers of its own side of the print, so the two are not mirror images. The specks above the head, on the cheek and among the feathers are left out, with three very short ticks in the upper feathers. The blotted beak is drawn as one plain shape and the eye as an even ring.",
   construction: {
-    en: "A sparrow facing left spreads its wings to fill a lozenge. Its feathers run out to all four edges, and its breast is covered with overlapping scales.",
-    ja: "左を向いた雀が翼を広げ、菱形をいっぱいに埋めます。羽は四つの辺に向かって伸び、胸にはうろこのような羽を重ねます。",
+    en: "A sparrow facing left spreads its wings to fill a lozenge. Its feathers run out to all four edges, its breast is covered with overlapping scales, and the gap above its head stays white.",
+    ja: "左を向いた雀が翼を広げ、菱形をいっぱいに埋めます。羽は四つの辺に向かって伸び、胸にはうろこのような羽を重ねます。頭の上の、翼と翼のあいだは白く残します。",
   },
   build: suzumeBishiBuild,
 });
