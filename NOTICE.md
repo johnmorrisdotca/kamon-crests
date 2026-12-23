@@ -1721,3 +1721,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 三つ割り打板 (`mitsu-wari-choban`) was measured from [frame 11 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/11) (left page, second row, fourth column from the right, 三ッわりちやうはん (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳11コマ（左頁、二段目、右から四列目「三ッわりちやうはん」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
 
 打板菱 (`choban-bishi`) was measured from [frame 11 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/11) (left page, fourth row, third column from the right, ちやうはんひし (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳11コマ（左頁、四段目、右から三列目「ちやうはんひし」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+
+糸輪に打板菱 (`itowa-ni-choban-bishi`) was measured from [frame 11 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/11) (left page, first row, fourth column from the right, 糸わにちやうはん菱 (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳11コマ（左頁、一段目、右から四列目「糸わにちやうはん菱」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。

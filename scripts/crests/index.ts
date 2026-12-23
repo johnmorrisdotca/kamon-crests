@@ -722,4 +722,7 @@ modules.push(mitsuWariChoban);
 import * as chobanBishi from "./choban-bishi.ts";
 modules.push(chobanBishi);
 
+import * as itowaNiChobanBishi from "./itowa-ni-choban-bishi.ts";
+modules.push(itowaNiChobanBishi);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
