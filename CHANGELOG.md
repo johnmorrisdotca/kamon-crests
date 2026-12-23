@@ -14,6 +14,7 @@ All notable changes to this project are written here. The format follows
 - **松葉丸に桐鶴 (`matsuba-maru-ni-kiri-zuru`).** A crane made of paulownia leaves and flowers flies inside a ring of two pine needles. Vectorised from frame 39 of the 1892 crest book. 桐の葉と花で作った鶴が、二本の松葉の輪の中を飛ぶ紋です。1892年の紋帳の39コマから描き起こしました。
 - **鷹の丸 (`taka-no-maru`).** A hawk curls into a circle inside its own barred feathers. Vectorised from frame 21 of the 1892 crest book. 筋の入った羽に囲まれて、鷹が体を丸めて円になる紋です。1892年の紋帳の21コマから描き起こしました。
 - **番い鷹 (`tsugai-taka`).** One hawk stands on a T-shaped perch hung with a bell and a tassel. Vectorised from frame 21 of the 1892 crest book. 鈴と房の付いた丁字形の止まり木に、一羽の鷹が立つ紋です。1892年の紋帳の21コマから描き起こしました。
+- **鳳凰の丸 (`hoo-no-maru`).** A phoenix spreads its wings into a circle round its crested head. Vectorised from frame 10 of the 1892 crest book. 鳳凰が翼を広げ、冠羽のある頭を囲んで円を作る紋です。1892年の紋帳の10コマから描き起こしました。
 
 ## [1.22.0] - 2026-12-23
 
