@@ -1,4 +1,5 @@
 import { maruNiMitsuHaneBuild, mitsuHaneBuild, mitsuwariHaneBuild } from "./drawn/hane.ts";
+import { yotsuHaneBuild } from "./drawn/yotsu-hane.ts";
 import { SHINSEN_MONCHO } from "./books.ts";
 import { defineCrest } from "./util.ts";
 
@@ -53,4 +54,22 @@ export const maruNiMitsuHane = defineCrest({
   measured: "The book's crest, in its pixels from the bead's centre: the ring from 128 to 150, drawn at that width (0.15 of its radius), and a thin ring inside it at 121; the bead 16 in radius; the spokes 7.5 wide, the first 7.3 degrees clockwise of upright; each vane's outer edge an arc from the spoke's end through (-37.5, 87.5) to its tip at (-67.5, 0), its inner edge back through (-22.5, 57.5). The book's spokes are a little irregular; here they are a third of a turn apart. Three thin skirt lines, at the inner ring's weight, each sweep from a spoke at 95 out through 108 at 35 degrees past it to the inner ring at 58 degrees past it.",
   source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "right page, second row, first column from the right: 丸に三ッ羽根", ja: "右頁、二段目、右から一列目「丸に三ッ羽根」" }, read: "2026-11-28", measured: true },
   build: maruNiMitsuHaneBuild,
+});
+
+export const yotsuHane = defineCrest({
+  id: "yotsu-hane",
+  name: { en: "Shuttlecock with four feathers", ja: "四つ羽根" },
+  reading: "よつはね",
+  romaji: "yotsu hane",
+  frame: "none",
+  motifs: [{ motif: "shuttlecock", count: 4, arrangement: "radial" }],
+  families: [],
+  aliases: ["四ッ羽根"],
+  construction: {
+    en: "A shuttlecock is seen from its bead, inside a thin circle. Four quills leave the round bead. The upper and lower ones end in a spray of four small leaves, and the ones at the sides pass under a crossing feather. Long and short feathers curve along the rim, each with a line down its middle. One half is drawn and turned by 180 degrees.",
+    ja: "羽根突きの羽根を、玉の側から見た形です。細い円の中央に丸い玉を置き、四本の軸を出します。上と下の軸の先には小さな葉が四枚ずつ付き、左右の軸の先は斜めの羽の下に入ります。縁に沿って長い羽と短い羽が曲がり、どの羽にも中央に線が通ります。半分を描き、180度まわします。",
+  },
+  measured: "In the printed cell the circle is about 151 pixels in radius, the bead about 19 and the quills about 11 wide. The two halves of the print do not match when one is turned on the other. They are averaged into one half, turned exactly, whose feathers lie up to about 9 pixels from the printed ones. The small dot printed in the bead is left out.",
+  source: { ...SHINSEN_MONCHO, frame: 8, place: { en: "right page, fourth row, first column from the right: 四ッ羽根", ja: "右頁、四段目、右から一列目「四ッ羽根」" }, read: "2026-12-23", measured: true },
+  build: yotsuHaneBuild,
 });
