@@ -710,4 +710,7 @@ modules.push(kineyaZakura);
 import * as yukiieNoYukiwa from "./yukiie-no-yukiwa.ts";
 modules.push(yukiieNoYukiwa);
 
+import * as ochibaBune from "./ochiba-bune.ts";
+modules.push(ochibaBune);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

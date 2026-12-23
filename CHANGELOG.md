@@ -17,6 +17,7 @@ All notable changes to this project are written here. The format follows
 - **棕櫚 (`shuro`).** One open palm leaf with fourteen leaflets stands on a short stalk. Measured from frame 42 of the 1892 crest book. 十四枚に分かれて開いた棕櫚の葉を一枚立てた紋です。1892年の紋帳の42コマから測って描きました。
 - **杵屋桜 (`kineya-zakura`).** Seven small cherry blossoms stand on long curved stalks. Measured from frame 37 of the 1892 crest book. 長く曲がった茎の先に、小さな桜の花が七つ咲く紋です。1892年の紋帳の37コマから測って描きました。
 - **雪家の雪輪 (`yukiie-no-yukiwa`).** Six stems with small paired leaves spread like a snow crystal. Measured from frame 41 of the 1892 crest book. 小さな葉の付いた六本の茎が、雪の結晶のように広がる紋です。1892年の紋帳の41コマから測って描きました。
+- **落葉船 (`ochiba-bune`).** A curled fallen leaf makes a boat, and a second leaf stands in it as the sail. Vectorised from frame 32 of the 1892 crest book. 反った落ち葉を船に、もう一枚の葉を帆に見立てた紋です。1892年の紋帳の32コマから描き起こしました。
 
 ### Fixed
 

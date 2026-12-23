@@ -1697,3 +1697,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 菊に水 (`kiku-ni-mizu`) was vectorised from [frame 39 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/39) (left page, first row, first column from the right, きくニみづ), read on 2026-12-23. 1892年の紋帳39コマ（左頁、一段目、右から一列目「きくニみづ」）を2026年12月23日に読み、図の線を描き起こしました。
 
 仙台笹 (`sendai-zasa`) was vectorised from [frame 38 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/38) (right page, first row, third column from the right, 仙台ささ), read on 2026-12-23. 1892年の紋帳38コマ（右頁、一段目、右から三列目「仙台ささ」）を2026年12月23日に読み、図の線を描き起こしました。
+
+落葉船 (`ochiba-bune`) was vectorised from [frame 32 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/32) (left page, fourth row, third column from the right, おちば船), read on 2026-12-23. 1892年の紋帳32コマ（左頁、四段目、右から三列目「おちば船」）を2026年12月23日に読み、図の線を描き起こしました。
