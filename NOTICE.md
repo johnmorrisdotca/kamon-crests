@@ -1660,3 +1660,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 利休竜胆 (`rikyu-rindo`) was measured from [frame 13 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/13) (right page, second row, first column from the right, 利休りんだう), read on 2026-12-23. 1892年の紋帳13コマ（右頁、二段目、右から一列目「利休りんだう」）を2026年12月23日に読み、寸法を測りました。
 
 四つ羽根 (`yotsu-hane`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, fourth row, first column from the right, 四ッ羽根), read on 2026-12-23. 1892年の紋帳8コマ（右頁、四段目、右から一列目「四ッ羽根」）を2026年12月23日に読み、寸法を測りました。
+
+三つ組合せ銀杏 (`mitsu-kumiawase-icho`) was measured from [frame 5 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/5) (left page, third row, fourth column from the right, 三ッ組合いてふ), read on 2026-12-23. 1892年の紋帳5コマ（左頁、三段目、右から四列目「三ッ組合いてふ」）を2026年12月23日に読み、寸法を測りました。
