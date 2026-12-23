@@ -9,6 +9,13 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **`withoutGuides`, `sameStep` and `sameSecond` in `/animate`.** `withoutGuides(construction)` gives the steps that are played with the guides off; `sameStep` and `sameSecond` find the step or the second with the same ink on the page when the guides are switched. `/animate` に `withoutGuides`、`sameStep`、`sameSecond` を加えました。`withoutGuides(construction)` は補助線なしで再生する手順を返します。`sameStep` は手順を、`sameSecond` は秒数を返します。どちらも、補助線のオン・オフを切り替えたときに、描いた墨が変わらない位置です。
+- **中入り五つ金輪 (`itsutsu-kanawa-naka`).** Five equal rings link together, one of them in the middle. Measured from frame 16 of the 1892 crest book. 同じ大きさの金輪を五つ、一つを中央に置いて組んだ紋です。1892年の紋帳の16コマから測って描きました。
+- **糸付き糸巻 (`itotsuki-itomaki`).** Four flat hanks of thread cross on a square spool. Measured from frame 7 of the 1892 crest book. 四角い糸巻に、平たい糸の束を四つ組んだ紋です。1892年の紋帳の7コマから測って描きました。
+- **利休竜胆 (`rikyu-rindo`).** Three sprays of gentian leaves fill a thin circle, with nine flowers outside it. Measured from frame 13 of the 1892 crest book. 三つの笹竜胆の葉が細い円を埋め、その外に九つの花が並ぶ紋です。1892年の紋帳の13コマから測って描きました。
+- **四つ羽根 (`yotsu-hane`).** A shuttlecock seen from its bead, with its feathers curved inside a thin circle. Measured from frame 8 of the 1892 crest book. 羽根突きの羽根を玉の側から見て、細い円の中に羽を曲げて収めた紋です。1892年の紋帳の8コマから測って描きました。
+- **三つ組合せ銀杏 (`mitsu-kumiawase-icho`).** Three ginkgo leaves fill a circle, with their stalks woven in the middle. Measured from frame 5 of the 1892 crest book. 三枚の銀杏の葉が円を埋め、中央で軸を組み合わせる紋です。1892年の紋帳の5コマから測って描きました。
+- **三つ寄せ銀杏 (`mitsu-yose-icho`).** Three ginkgo leaves fill a circle, and their stalks bend round the open middle. Measured from frame 5 of the 1892 crest book. 三枚の銀杏の葉が円を埋め、軸が中央のまわりを曲がる紋です。1892年の紋帳の5コマから測って描きました。
+- **糸輪に三つ銀杏菱 (`itowa-ni-mitsu-icho-bishi`).** Three ginkgo leaves make a lozenge inside a thin ring. Measured from frame 5 of the 1892 crest book. 三枚の銀杏の葉が、糸輪の中で菱の形を作る紋です。1892年の紋帳の5コマから測って描きました。
 
 ### Changed
 

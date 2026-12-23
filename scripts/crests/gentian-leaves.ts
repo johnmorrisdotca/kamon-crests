@@ -1,6 +1,6 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import { itowaNiYotsuRindoBuild, mitsubaRindoBuild, shippoRindoBuild } from "./drawn/gentian-leaves.ts";
-import { mitsuRindoBuild, mitsuSasaRindoBuild } from "./drawn/gentian-sprays.ts";
+import { mitsuRindoBuild, mitsuSasaRindoBuild, rikyuRindoBuild } from "./drawn/gentian-sprays.ts";
 import { shochikubaiRindoBuild } from "./drawn/shochikubai-rindo.ts";
 import { defineCrest } from "./util.ts";
 
@@ -110,4 +110,22 @@ export const shochikubaiRindo = defineCrest({
   measured: "Read at the frame's full size, 1.7 pixels to a unit, the axis on the middle leaf's midrib. The cell is drawn freely and its two halves differ: the left leaves and pine reach up to 11 units further from the axis than the right, and each number is the mean of the two. The leaves' tops meet a level line 15 above the centre. The middle leaf is 50.5 wide 25 below the centre and its tip is 82 below: each side is a circle of 77. A leaf beside it has a circle of 80 on its outer side and one of 200 on its inner, crossing at its tip 66.5 to the side and 64.5 below. An outer leaf has a circle of 46.1 above and a ruled line below, meeting at its tip 92 to the side and 22 below, and a midrib struck at 120. The plum's heart is 55 above the centre and 5.75 in radius, its five petals 8.3 in radius and 17.8 from the heart (the print's petals range from 7.5 to 10). Its stalk is 15 wide at the foot and 34 wide at its lip, 29 above the centre. In the print the lip stops short of the axis and turns up to the two lower petals, 4.8 from the axis on the right and 6 on the left: the two shoulders stand 5.4 either side, 2.4 wide, and the middle between them is open. A pine's crown is three circles of 10, 13 and 10.5, centred 41, 61 and 79 to the side and 35, 38.5 and 30 above the centre, over a floor struck at 73 from a point 55 to the side and 45 below; its bough is a shallow arc struck from the floor's centre at 78.5, from 40 to 80 to the side and 33.5 above the centre at its highest (the print's boughs fall towards their outer ends, the right one from 31.5 to 24.5 above the centre and the left one from 34.5 to 27). The print's left pine is 63 wide and its right 50, and the two differ in their twigs; two twigs and a fork are drawn in each. The trunk is 12 wide at the crown and 8 at the leaf. In the print the three needles join the trunk under the crown, the inner one at its inner edge about 23 above the centre and the two outer ones at its outer edge 20 to 24 above; each is carried into the trunk along its own line. White lines are 2.4 wide.",
   source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "right page, third row, third column from the right: 松竹梅りんだう", ja: "右頁、三段目、右から三列目「松竹梅りんだう」" }, read: "2026-12-22", measured: true },
   build: shochikubaiRindoBuild,
+});
+
+export const rikyuRindo = defineCrest({
+  id: "rikyu-rindo",
+  name: { en: "Rikyū gentian", ja: "利休竜胆" },
+  reading: "りきゅうりんどう",
+  romaji: "rikyū rindō",
+  frame: "none",
+  motifs: [{ motif: "gentian", count: 9, arrangement: "radial" }, { motif: "bamboo-grass", count: 15, arrangement: "radial" }],
+  families: [],
+  aliases: ["利休りんだう"],
+  construction: {
+    en: "Three sprays of gentian stand round the centre, 120 degrees apart. Each has five bamboo-grass leaves, and the two outer leaves follow a circle of radius 63.5 in a design of radius 96. A thin line closes that circle. Three flowers stand outside it over each spray, a large one in the middle and a smaller one on each side, each on a small cap that touches the circle.",
+    ja: "笹竜胆を三つ、中心のまわりに120度ずつ回して置きます。紋の半径を96とすると、外側の葉は半径63.5の円に沿い、細い線がその円を閉じます。葉は一枝に五枚です。円の外には、枝ごとに花を三つ並べます。中央の花は大きく、両側の花は少し小さく、どの花も円に付いた小さながくの上に開きます。",
+  },
+  measured: "In the printed cell the design is about 174 pixels in radius and the circle about 115. The large flowers have their hearts about 143 from the middle, and the small ones about 139, some 38 degrees to either side. The three sprays differ in the print and are made equal, and each spray is made the same on both sides. The leaves move by a few pixels for this, and the small flowers, which the print spaces unevenly, by up to about 14. Two things are regularised. The big middle leaves have closed round feet here, while in the print they run into the circle, the lower two narrowing to about 11 pixels there. All three large flowers have a cap, while the print shows one clearly only under the top flower. The side leaves end a little short of the point where they gather, and their veins stop inside the leaf.",
+  source: { ...SHINSEN_MONCHO, frame: 13, place: { en: "right page, second row, first column from the right: 利休りんだう", ja: "右頁、二段目、右から一列目「利休りんだう」" }, read: "2026-12-23", measured: true },
+  build: rikyuRindoBuild,
 });

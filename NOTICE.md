@@ -1652,3 +1652,17 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 海老の丸 (`ebi-no-maru`) was vectorised from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, first row, second column from the right, 海老の丸), read on 2026-12-22. 1892年の紋帳43コマ（右頁、一段目、右から二列目「海老の丸」）を2026年12月22日に読み、図の線を描き起こしました。
 
 立ち波に兎 (`tachi-nami-ni-usagi`) was vectorised from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (left page, first row, first column from the right, 立なみニうさぎ), read on 2026-12-22. 1892年の紋帳23コマ（左頁、一段目、右から一列目「立なみニうさぎ」）を2026年12月22日に読み、図の線を描き起こしました。
+
+中入り五つ金輪 (`itsutsu-kanawa-naka`) was measured from [frame 16 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/16) (left page, second row, second column from the right, 五ッかなワ), read on 2026-12-23. 1892年の紋帳16コマ（左頁、二段目、右から二列目「五ッかなワ」）を2026年12月23日に読み、寸法を測りました。
+
+糸付き糸巻 (`itotsuki-itomaki`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, third row, second column from the right, 糸付いとまき), read on 2026-12-23. 1892年の紋帳7コマ（左頁、三段目、右から二列目「糸付いとまき」）を2026年12月23日に読み、寸法を測りました。
+
+利休竜胆 (`rikyu-rindo`) was measured from [frame 13 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/13) (right page, second row, first column from the right, 利休りんだう), read on 2026-12-23. 1892年の紋帳13コマ（右頁、二段目、右から一列目「利休りんだう」）を2026年12月23日に読み、寸法を測りました。
+
+四つ羽根 (`yotsu-hane`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, fourth row, first column from the right, 四ッ羽根), read on 2026-12-23. 1892年の紋帳8コマ（右頁、四段目、右から一列目「四ッ羽根」）を2026年12月23日に読み、寸法を測りました。
+
+三つ組合せ銀杏 (`mitsu-kumiawase-icho`) was measured from [frame 5 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/5) (left page, third row, fourth column from the right, 三ッ組合いてふ), read on 2026-12-23. 1892年の紋帳5コマ（左頁、三段目、右から四列目「三ッ組合いてふ」）を2026年12月23日に読み、寸法を測りました。
+
+三つ寄せ銀杏 (`mitsu-yose-icho`) was measured from [frame 5 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/5) (left page, fourth row, third column from the right, 三ッよせいてふ), read on 2026-12-23. 1892年の紋帳5コマ（左頁、四段目、右から三列目「三ッよせいてふ」）を2026年12月23日に読み、寸法を測りました。
+
+糸輪に三つ銀杏菱 (`itowa-ni-mitsu-icho-bishi`) was measured from [frame 5 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/5) (left page, third row, third column from the right, 糸ワ三ッいてふ菱), read on 2026-12-23. 1892年の紋帳5コマ（左頁、三段目、右から三列目「糸ワ三ッいてふ菱」）を2026年12月23日に読み、寸法を測りました。

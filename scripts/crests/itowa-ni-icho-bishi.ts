@@ -1,4 +1,5 @@
 import { SHINSEN_MONCHO } from "./books.ts";
+import { itowaNiMitsuIchoBishiBuild } from "./drawn/itowa-ni-mitsu-icho-bishi.ts";
 import { itowaNiIchoBishiBuild } from "./traced/itowa-ni-icho-bishi.ts";
 import { defineCrest } from "./util.ts";
 
@@ -24,4 +25,22 @@ export const itowaNiIchoBishi = defineCrest({
     vectorised: true,
   },
   build: itowaNiIchoBishiBuild,
+});
+
+export const itowaNiMitsuIchoBishi = defineCrest({
+  id: "itowa-ni-mitsu-icho-bishi",
+  name: { en: "Three ginkgo leaves as a lozenge in a thin ring", ja: "糸輪に三つ銀杏菱" },
+  reading: "いとわにみついちょうびし",
+  romaji: "itowa ni mitsu ichō bishi",
+  frame: "ring-thin",
+  motifs: [{ motif: "ginkgo", count: 3, arrangement: "triangle" }],
+  families: [],
+  aliases: ["糸ワ三ッいてふ菱"],
+  construction: {
+    en: "Three ginkgo leaves make a lozenge inside a thin ring. One leaf opens upward and fills the upper half. The two below it mirror each other, and their folds gather towards the foot. The stalk of the upper leaf comes down between them and widens at both ends. The gap between the upper and lower leaves widens towards the stalk, and a narrow white wedge parts each lower leaf from the stalk at the foot. Curved white lines mark the veins and folds.",
+    ja: "糸輪の中に、三枚の銀杏の葉で菱の形を作ります。一枚は上へ開いて上の半分を埋めます。下の二枚は左右対称で、ひだが下の先へ集まります。上の葉の軸が二枚の間を下り、両端で広がります。上と下の葉の間は、軸に近づくほど広くあきます。足元では、下の葉と軸の間も細くあきます。筋とひだは、白い曲線で表します。",
+  },
+  measured: "In the printed cell the ring is about 148 pixels in radius and the lozenge reaches about 127 to each side, 98 up and 101 down. The left and right halves of the print differ by a few pixels and are averaged into one, mirrored exactly. On the left the print blots the gap between the upper and lower leaves almost shut, and on the right it opens to about 13 at a point 42 from the middle; the drawn gap lies between the two. The printed curls, not quite closed, are drawn as round holes. The printed ring's two lines are about 12 apart, and the band between them is drawn as solid ink, 11 wide.",
+  source: { ...SHINSEN_MONCHO, frame: 5, place: { en: "left page, third row, third column from the right: 糸ワ三ッいてふ菱", ja: "左頁、三段目、右から三列目「糸ワ三ッいてふ菱」" }, read: "2026-12-23", measured: true },
+  build: itowaNiMitsuIchoBishiBuild,
 });
