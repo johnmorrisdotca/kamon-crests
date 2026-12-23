@@ -527,7 +527,7 @@
   {"frame": 21, "page": "L", "row": 4, "col": 2, "label": "五ッたま", "name": "五つ玉", "reading": "いつつたま", "family": "宝珠", "labelConfidence": "sure", "ourId": "itsutsu-tama"},
   {"frame": 21, "page": "L", "row": 4, "col": 3, "label": "三ッれんげ", "name": "三つ蓮華", "reading": "みつれんげ", "family": "蓮", "labelConfidence": "likely", "ourId": null},
   {"frame": 21, "page": "L", "row": 4, "col": 4, "label": "中陰つるの丸", "name": "中陰鶴の丸", "reading": "ちゅうかげづるのまる", "family": "鶴", "labelConfidence": "sure", "ourId": "chukage-tsuru-no-maru"},
-  {"frame": 22, "page": "R", "row": 1, "col": 1, "label": "こうまんつる", "name": "こうまん鶴", "reading": "こうまんづる", "family": "鶴", "labelConfidence": "likely", "ourId": null},
+  {"frame": 22, "page": "R", "row": 1, "col": 1, "label": "こうりんつる", "name": "光琳鶴", "reading": "こうりんづる", "family": "鶴", "labelConfidence": "likely", "ourId": null},
   {"frame": 22, "page": "R", "row": 1, "col": 2, "label": "向ひ鶴", "name": "向かい鶴", "reading": "むかいづる", "family": "鶴", "labelConfidence": "sure", "ourId": null},
   {"frame": 22, "page": "R", "row": 1, "col": 3, "label": "鶴びし", "name": "鶴菱", "reading": "つるびし", "family": "鶴", "labelConfidence": "sure", "ourId": null},
   {"frame": 22, "page": "R", "row": 1, "col": 4, "label": "ちがひ鼓胴", "name": "違い鼓胴", "reading": "ちがいこどう", "family": "鼓", "labelConfidence": "sure", "ourId": "chigai-kodo"},
