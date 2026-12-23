@@ -1611,3 +1611,19 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 雪輪に違い折り熨斗 (`yukiwa-ni-chigai-ori-noshi`) was vectorised from [frame 26 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/26) (left page, third row, first column from the right, 雪ワちがひ折のし), read on 2026-12-22. 1892年の紋帳26コマ（左頁、三段目、右から一列目「雪ワちがひ折のし」）を2026年12月22日に読み、図の線を描き起こしました。
 
 変わり鳥兜 (`kawari-torikabuto`) was vectorised from [frame 11 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/11) (right page, first row, first column from the right, かはり鳥かぶと), read on 2026-12-22. 1892年の紋帳11コマ（右頁、一段目、右から一列目「かはり鳥かぶと」）を2026年12月22日に読み、図の線を描き起こしました。
+
+三つ組み鍬形 (`mitsugumi-kuwagata`) was vectorised from [frame 27 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/27) (left page, third row, fourth column from the right, 三ッ組くわ形), read on 2026-12-22. 1892年の紋帳27コマ（左頁、三段目、右から四列目「三ッ組くわ形」）を2026年12月22日に読み、図の線を描き起こしました。
+
+三つ寄せ三つ花竜胆 (`mitsu-yose-mitsu-hana-rindo`) was vectorised from [frame 13 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/13) (right page, first row, third column from the right, 三ッよせ三ッ□りんどう), read on 2026-12-22. 1892年の紋帳13コマ（右頁、一段目、右から三列目「三ッよせ三ッ□りんどう」）を2026年12月22日に読み、図の線を描き起こしました。
+
+石竹蝶 (`sekichiku-cho`) was vectorised from [frame 45 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/45) (right page, second row, fourth column from the right, 石竹てふ), read on 2026-12-22. 1892年の紋帳45コマ（右頁、二段目、右から四列目「石竹てふ」）を2026年12月22日に読み、図の線を描き起こしました。
+
+真の大根 (`shin-no-daikon`) was vectorised from [frame 20 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/20) (left page, fourth row, fourth column from the right, 真のだいこん), read on 2026-12-22. 1892年の紋帳20コマ（左頁、四段目、右から四列目「真のだいこん」）を2026年12月22日に読み、図の線を描き起こしました。
+
+三つ蓮華 (`mitsu-renge`) was vectorised from [frame 21 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/21) (left page, fourth row, third column from the right, 三ッれんげ), read on 2026-12-22. 1892年の紋帳21コマ（左頁、四段目、右から三列目「三ッれんげ」）を2026年12月22日に読み、図の線を描き起こしました。
+
+追い掛け杜若 (`oikake-kakitsubata`) was vectorised from [frame 17 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/17) (right page, second row, fourth column from the right, おひかけ杜若), read on 2026-12-22. 1892年の紋帳17コマ（右頁、二段目、右から四列目「おひかけ杜若」）を2026年12月22日に読み、図の線を描き起こしました。
+
+片手蕨丸 (`katate-warabi-maru`) was vectorised from [frame 15 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/15) (right page, first row, second column from the right, 片手わらび丸), read on 2026-12-22. 1892年の紋帳15コマ（右頁、一段目、右から二列目「片手わらび丸」）を2026年12月22日に読み、図の線を描き起こしました。
+
+京山吹 (`kyo-yamabuki`) was vectorised from [frame 29 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/29) (right page, third row, third column from the right, きやう山ぶき), read on 2026-12-22. 1892年の紋帳29コマ（右頁、三段目、右から三列目「きやう山ぶき」）を2026年12月22日に読み、図の線を描き起こしました。
