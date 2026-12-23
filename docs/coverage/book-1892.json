@@ -574,7 +574,7 @@
   {"frame": 23, "page": "R", "row": 4, "col": 1, "label": "丸にだき角", "name": "丸に抱き角", "reading": "まるにだきかく", "family": "角", "labelConfidence": "sure", "ourId": "maru-ni-daki-tsuno"},
   {"frame": 23, "page": "R", "row": 4, "col": 2, "label": "月ほし", "name": "月星", "reading": "つきほし", "family": "月", "labelConfidence": "sure", "ourId": "tsuki-hoshi"},
   {"frame": 23, "page": "R", "row": 4, "col": 3, "label": "糸ワニ六ッづきん", "name": "糸輪に六つ頭巾", "reading": "いとわにむつずきん", "family": "頭巾", "labelConfidence": "sure", "ourId": "itowa-ni-mutsu-zukin"},
-  {"frame": 23, "page": "R", "row": 4, "col": 4, "label": "立ちうさぎ", "name": "立ち兎", "reading": "たちうさぎ", "family": "兎", "labelConfidence": "sure", "ourId": null},
+  {"frame": 23, "page": "R", "row": 4, "col": 4, "label": "なみにうさぎ", "name": "波に兎", "reading": "なみにうさぎ", "family": "兎", "labelConfidence": "likely", "ourId": null},
   {"frame": 23, "page": "L", "row": 1, "col": 1, "label": "立なみニうさぎ", "name": "立ち波に兎", "reading": "たちなみにうさぎ", "family": "兎", "labelConfidence": "sure", "ourId": null},
   {"frame": 23, "page": "L", "row": 1, "col": 2, "label": "浪に千鳥", "name": "波に千鳥", "reading": "なみにちどり", "family": "千鳥", "labelConfidence": "sure", "ourId": "nami-ni-chidori"},
   {"frame": 23, "page": "L", "row": 1, "col": 3, "label": "浪につばめ", "name": "波に燕", "reading": "なみにつばめ", "family": "燕", "labelConfidence": "sure", "ourId": "nami-ni-tsubame"},

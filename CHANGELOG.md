@@ -14,6 +14,7 @@ All notable changes to this project are written here. The format follows
 - **雀菱 (`suzume-bishi`).** A sparrow spreads its wings to fill a lozenge. Vectorised from frame 45 of the 1892 crest book. 雀が翼を広げて菱形を埋める紋です。1892年の紋帳の45コマから描き起こしました。
 - **向かい雁金 (`mukai-karigane`).** Two knotted wild geese face each other, one above the other, with their beaks touching. Vectorised from frame 18 of the 1892 crest book. 翼を結んだ二羽の雁が上下に向かい合い、くちばしを合わせる紋です。1892年の紋帳の18コマから描き起こしました。
 - **結び三つ雁金 (`musubi-mitsu-karigane`).** Three knotted wild geese turn round one centre with their heads outside. Vectorised from frame 18 of the 1892 crest book. 翼を結んだ三羽の雁が、頭を外に出して回る紋です。1892年の紋帳の18コマから描き起こしました。
+- **波に兎 (`nami-ni-usagi`).** A rabbit crouches inside a circle of curling waves. Vectorised from frame 23 of the 1892 crest book. 巻いた波の輪の中に兎がうずくまる紋です。1892年の紋帳の23コマから描き起こしました。
 
 ## [1.25.0] - 2026-12-23
 
