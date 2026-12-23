@@ -1680,5 +1680,3 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 中輪に南部鶴 (`chuwa-ni-nanbu-zuru`) was vectorised from [frame 21 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/21) (left page, second row, fourth column from the right, 中わニ南部つる), read on 2026-12-23. 1892年の紋帳21コマ（左頁、二段目、右から四列目「中わニ南部つる」）を2026年12月23日に読み、図の線を描き起こしました。
 
 鶴菱 (`tsuru-bishi`) was vectorised from [frame 22 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/22) (right page, first row, third column from the right, 鶴びし), read on 2026-12-23. 1892年の紋帳22コマ（右頁、一段目、右から三列目「鶴びし」）を2026年12月23日に読み、図の線を描き起こしました。
-
-えばら三つ鶴 (`ebara-mitsu-zuru`) was vectorised from [frame 22 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/22) (right page, fourth row, second column from the right, ゑばら三ッつる), read on 2026-12-23. 1892年の紋帳22コマ（右頁、四段目、右から二列目「ゑばら三ッつる」）を2026年12月23日に読み、図の線を描き起こしました。
