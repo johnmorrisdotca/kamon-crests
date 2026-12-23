@@ -6,8 +6,11 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.26.0] - 2026-12-23
+
 ### Added
 
+- **33 new crests from the 1892 crest book,** listed below. 1892年の紋帳から描いた新しい紋33個を、下に並べました。
 - **井筒崩し (`izutsu-kuzushi`).** A broad well curb with two narrow frames woven through it. Measured from frame 6 of the 1892 crest book. 太い井桁に、細長い枠を二つ織り込んだ紋です。1892年の紋帳の6コマから測って描きました。
 - **五つ寄せ瓶子 (`itsutsu-yose-heishi`).** Five tied sake flasks stand foot to foot round an open middle. Vectorised from frame 10 of the 1892 crest book. 結んだ瓶子が五つ、底を中央へ向けて並ぶ紋です。1892年の紋帳の10コマから描き起こしました。
 - **玉 (`tama`).** A large sacred jewel with smaller jewels nested in it and three flames. Vectorised from frame 21 of the 1892 crest book. 大きな宝珠の中に小さな宝珠を重ね、三つの炎を付けた紋です。1892年の紋帳の21コマから描き起こしました。
