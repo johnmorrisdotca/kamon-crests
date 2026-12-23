@@ -8,6 +8,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `izutsu` description | 이 계통의 기본 무늬는 ‘우물 난간’입니다. 소재는 건물입니다. | この系統の基本の紋は「井筒」です。題材は建物です。 | The base crest of this family is “Well curb”. Motifs: Building. |
 | `izutsu` name | 우물 난간 | 井筒 (いづつ) | Well curb |
 | `hanagata-izutsu` name | 꽃 모양 우물 난간 | 花形井筒 (はながたいづつ) | Flower-shaped well curb |
+| `izutsu-kuzushi` name | 마름모로 세워 엮은 우물 난간 | 井筒崩し (いづつくずし) | Woven well curb on point |
 | `orikomi-izutsu` name | 안으로 접은 우물 난간 | 折り込み井筒 (おりこみいづつ) | Inward-folded well curb |
 | `orikumi-i` name | 접어 맞물린 우물 난간 | 折り組み井 (おりくみい) | Joined folded well curb |
 | `sumitate-hoso-izutsu` name | 모서리를 세운 가는 우물 난간 | 隅立て細井筒 (すみたてほそいづつ) | Thin well curb on point |

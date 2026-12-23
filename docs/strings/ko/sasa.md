@@ -20,6 +20,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sasa-bishi` name | 조릿대 마름모 | 笹菱 (ささびし) | Bamboo-grass lozenge |
 | `maru-ni-kumai-zasa-kuzushi` name | 고리 안에 변형한 조릿대 잎 아홉 | 丸に九枚笹崩し (まるにくまいざさくずし) | Stylized nine bamboo-grass leaves in a ring |
 | `rokkaku-kumai-zasa` name | 육각 안의 조릿대 잎 아홉 | 六角九枚笹 (ろっかくくまいざさ) | Nine bamboo-grass leaves in a hexagon |
+| `uwajima-zasa` name | 우와지마 조릿대 | 宇和島笹 (うわじまざさ) | Uwajima bamboo grass |
 | `kamei-zasa` name | 가메이 조릿대 | 亀井笹 (かめいざさ) | Kamei bamboo grass |
 | `maru-ni-kiri-take-zasa` name | 원 안의 자른 대나무와 조릿대 | 丸に切竹笹 (まるにきりたけざさ) | Cut bamboo and bamboo grass in a circle |
 | `uesugi-zasa` name | 우에스기 조릿대 | 上杉笹 (うえすぎざさ) | Uesugi bamboo grass |

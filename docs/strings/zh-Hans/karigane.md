@@ -13,11 +13,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `daizen-karigane` name | 大膳雁 | 大膳雁金 (だいぜんかりがね) | Daizen wild geese |
 | `kanawa-karigane` name | 环扣的雁 | 金輪雁金 (かなわかりがね) | Interlaced wild geese |
 | `kumiawase-mitsu-karigane` name | 三只相扣的雁 | 組合せ三つ雁金 (くみあわせみつかりがね) | Three wild geese joined together |
+| `musubi-mitsu-karigane` name | 三只打结的雁 | 結び三つ雁金 (むすびみつかりがね) | Three knotted wild geese |
 | `itsutsu-karigane` name | 五只雁 | 五つ雁金 (いつつかりがね) | Five wild geese |
 | `maru-ni-karigane` name | 圆框内的雁 | 丸に雁金 (まるにかりがね) | Wild goose in a circle |
 | `maru-ni-musubi-karigane` name | 圆框内打结的雁 | 丸に結び雁金 (まるにむすびかりがね) | Knotted wild goose in a circle |
 | `chu-mitsu-karigane` name | 中型的三只雁 | 中三つ雁金 (ちゅうみつかりがね) | Medium three wild geese |
 | `hosowa-ni-niwa-karigane` name | 细圈内的两只雁 | 細輪に二羽雁金 (ほそわににわかりがね) | Two wild geese in a thin ring |
 | `mukai-hashiai-karigane` name | 相对而喙相接的雁 | 向かい嘴合い雁金 (むかいはしあいかりがね) | Facing geese, beaks joined |
+| `mukai-karigane` name | 相对的双雁 | 向かい雁金 (むかいかりがね) | Facing wild geese |
 | `sanba-gan` name | 三只雁 | 三羽雁 (さんばがん) | Three flying geese |
 | `sanba-karigane` name | 三只飞雁 | 三羽雁金 (さんばかりがね) | Three geese in flight |

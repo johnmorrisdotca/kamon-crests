@@ -13,11 +13,13 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `daizen-karigane` name | Gansos salvajes de los Daizen | 大膳雁金 (だいぜんかりがね) | Daizen wild geese |
 | `kanawa-karigane` name | Gansos salvajes entrelazados | 金輪雁金 (かなわかりがね) | Interlaced wild geese |
 | `kumiawase-mitsu-karigane` name | Tres gansos salvajes unidos | 組合せ三つ雁金 (くみあわせみつかりがね) | Three wild geese joined together |
+| `musubi-mitsu-karigane` name | Tres gansos salvajes anudados | 結び三つ雁金 (むすびみつかりがね) | Three knotted wild geese |
 | `itsutsu-karigane` name | Cinco gansos salvajes | 五つ雁金 (いつつかりがね) | Five wild geese |
 | `maru-ni-karigane` name | Ganso salvaje en un círculo | 丸に雁金 (まるにかりがね) | Wild goose in a circle |
 | `maru-ni-musubi-karigane` name | Ganso salvaje anudado en un círculo | 丸に結び雁金 (まるにむすびかりがね) | Knotted wild goose in a circle |
 | `chu-mitsu-karigane` name | Tres gansos salvajes, tamaño medio | 中三つ雁金 (ちゅうみつかりがね) | Medium three wild geese |
 | `hosowa-ni-niwa-karigane` name | Dos gansos salvajes en un aro fino | 細輪に二羽雁金 (ほそわににわかりがね) | Two wild geese in a thin ring |
 | `mukai-hashiai-karigane` name | Gansos enfrentados, con los picos unidos | 向かい嘴合い雁金 (むかいはしあいかりがね) | Facing geese, beaks joined |
+| `mukai-karigane` name | Gansos salvajes enfrentados | 向かい雁金 (むかいかりがね) | Facing wild geese |
 | `sanba-gan` name | Tres gansos en vuelo | 三羽雁 (さんばがん) | Three flying geese |
 | `sanba-karigane` name | Tres gansos en vuelo | 三羽雁金 (さんばかりがね) | Three geese in flight |

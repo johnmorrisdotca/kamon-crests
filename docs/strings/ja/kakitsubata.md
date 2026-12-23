@@ -20,3 +20,6 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oikake-bishi-kakitsubata` name | 追い掛け菱杜若 (おいかけびしかきつばた) | Chasing iris lozenge |
 | `oikake-bishi-kakitsubata` construction | 丸みのある菱に杜若を二輪置きます。葉は菱の上下の角から折り返し、花びらに白いしずく形を残します。 | Two irises sit across a rounded lozenge. Leaf blades turn sharply down from the top corner and up from the bottom corner. The petals have pale teardrop marks. |
 | `oikake-bishi-kakitsubata` source, place | 右頁、三段目、右から四列目「おひかけびしかきつばた」 | right page, third row, fourth column from the right, おひかけびしかきつばた |
+| `oikake-kakitsubata` name | 追い掛け杜若 (おいかけかきつばた) | Chasing irises |
+| `oikake-kakitsubata` construction | 二輪の杜若が、円を描いて互いを追います。長い葉がふちに沿って流れて円を作り、それぞれの花のそばでは、葉脈のある小さな葉が茎の先につきます。 | Two irises follow each other round a circle. Their long leaves sweep along the edge and make the circle, and a small veined leaf on a stalk lies beside each flower. |
+| `oikake-kakitsubata` source, place | 右頁、二段目、右から四列目「おひかけ杜若」 | right page, second row, fourth column from the right, おひかけ杜若 |

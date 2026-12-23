@@ -10,4 +10,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-warabi` name | Adlerfarnblüte | 花蕨 (はなわらび) | Bracken blossom |
 | `hosowa-ni-hana-warabi` name | Adlerfarnblüte im dünnen Ring | 細輪に花蕨 (ほそわにはなわらび) | Bracken blossom in a thin ring |
 | `maru-ni-hana-warabi` name | Adlerfarnblüte im Kreis | 丸に花蕨 (まるにはなわらび) | Bracken blossom in a circle |
+| `katate-warabi-maru` name | Einhand-Adlerfarn im Kreis | 片手蕨丸 (かたてわらびまる) | One-hand bracken roundel |
 | `mitsuwari-warabi` name | Dreifach geteilter Adlerfarn | 三つ割り蕨 (みつわりわらび) | Three-part bracken |

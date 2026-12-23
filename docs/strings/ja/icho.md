@@ -11,6 +11,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `rokkaku-icho` name | 六角銀杏 (ろっかくいちょう) | Hexagonal ginkgo |
 | `rokkaku-icho` construction | 三枚の銀杏と丸い中心で、縁に小さなふくらみのある六角を作ります。 | Three ginkgo fans and a round heart form a gently scalloped hexagon. |
 | `rokkaku-icho` source, place | 左頁、四段目、右から四列目「六角いてふ」 | left page, fourth row, fourth column from the right: 六角いてふ |
+| `itowa-ni-icho-bishi` name | 糸輪に銀杏菱 (いとわにいちょうびし) | Ginkgo lozenge in a thin ring |
+| `itowa-ni-icho-bishi` construction | 糸輪の中で、上向きと下向きの二枚の銀杏の葉が菱の形を作ります。葉は先がとがり、左右の縁は波形で、両側に丸い巻きが一つずつ、葉脈が五本あります。葉柄は葉の中央から出て曲がり、二枚の葉の間を横へのびます。 | A thin ring holds two ginkgo leaves, one upright and one upside down, that make a lozenge together. Each leaf has a pointed middle lobe, scalloped sides, a round curl on each side and five veins. Its stem leaves the middle of the leaf, bends and runs back to one side between the two leaves. |
+| `itowa-ni-icho-bishi` source, place | 左頁、四段目、右から二列目「糸ワいてふびし」 | left page, fourth row, second column from the right: 糸ワいてふびし |
 | `itsutsu-icho` name | 五つ銀杏 (いつついちょう) | Five ginkgo leaves |
 | `itsutsu-icho` construction | ふくらみのある五枚の銀杏を、白い弧に沿って丸い中心へ向けます。 | Five scalloped ginkgo leaves look inward along pale curves to a round heart. |
 | `itsutsu-icho` source, place | 左頁、二段目、右から二列目「五ッいてふ」 | left page, second row, second column from the right: 五ッいてふ |

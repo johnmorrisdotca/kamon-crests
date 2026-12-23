@@ -6,6 +6,45 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.26.0] - 2026-12-23
+
+### Added
+
+- **33 new crests from the 1892 crest book,** listed below. 1892年の紋帳から描いた新しい紋33個を、下に並べました。
+- **井筒崩し (`izutsu-kuzushi`).** A broad well curb with two narrow frames woven through it. Measured from frame 6 of the 1892 crest book. 太い井桁に、細長い枠を二つ織り込んだ紋です。1892年の紋帳の6コマから測って描きました。
+- **五つ寄せ瓶子 (`itsutsu-yose-heishi`).** Five tied sake flasks stand foot to foot round an open middle. Vectorised from frame 10 of the 1892 crest book. 首に帯を結んだ瓶子が五つ、底を中央へ向けて並ぶ紋です。1892年の紋帳の10コマから描き起こしました。
+- **玉 (`tama`).** A large sacred jewel with smaller jewels nested in it and three flames. Vectorised from frame 21 of the 1892 crest book. 大きな宝珠の中に小さな宝珠を重ね、三つの炎を付けた紋です。1892年の紋帳の21コマから描き起こしました。
+- **豆蔵菱 (`mamezo-bishi`).** Two balancing dolls stand foot to foot, and their weighted rods close a lozenge. Measured from frame 30 of the 1892 crest book. 二つの豆蔵が足を向け合い、重りの付いた棒で菱の形を作る紋です。1892年の紋帳の30コマから測って描きました。
+- **二つ結綿 (`futatsu-yuiwata`).** Two tied bundles of cotton face each other. Vectorised from frame 42 of the 1892 crest book. 二つの結綿が、上と下から向かい合う紋です。1892年の紋帳の42コマから描き起こしました。
+- **糸輪に銀杏菱 (`itowa-ni-icho-bishi`).** Two ginkgo leaves make a lozenge inside a thin ring. Vectorised from frame 5 of the 1892 crest book. 二枚の銀杏の葉が、糸輪の中で菱の形を作る紋です。1892年の紋帳の5コマから描き起こしました。
+- **雪輪に違い折り熨斗 (`yukiwa-ni-chigai-ori-noshi`).** Two folded noshi cross inside a snow ring. Vectorised from frame 26 of the 1892 crest book. 雪輪の中で、折った二つの熨斗が交わる紋です。1892年の紋帳の26コマから描き起こしました。
+- **変わり鳥兜 (`kawari-torikabuto`).** A court dance hat with a bird’s head, a band, tassels and flaps. Vectorised from frame 11 of the 1892 crest book. 鳥の頭の形をした舞楽のかぶり物に、帯と房と垂れが付いた紋です。1892年の紋帳の11コマから描き起こしました。
+- **三つ組み鍬形 (`mitsugumi-kuwagata`).** Three pairs of helmet horns interlock like links round an open centre. Vectorised from frame 27 of the 1892 crest book. 三つの鍬形が、中央をあけて輪のように組み合う紋です。1892年の紋帳の27コマから描き起こしました。
+- **石竹蝶 (`sekichiku-cho`).** A butterfly made of toothed China pink petals. Vectorised from frame 45 of the 1892 crest book. ぎざぎざの石竹の花びらで蝶を形づくった紋です。1892年の紋帳の45コマから描き起こしました。
+- **真の大根 (`shin-no-daikon`).** An upright daikon between broad, veined leaves. Vectorised from frame 20 of the 1892 crest book. 葉脈のある大きな葉を左右に広げた、一本の大根の紋です。1892年の紋帳の20コマから描き起こしました。
+- **三つ蓮華 (`mitsu-renge`).** Three lotus pods and three veined leaves fill a circle. Vectorised from frame 21 of the 1892 crest book. 三つの蓮の実と、葉脈のある三枚の葉で円を作る紋です。1892年の紋帳の21コマから描き起こしました。
+- **追い掛け杜若 (`oikake-kakitsubata`).** Two irises chase each other inside a circle of their own long leaves. Vectorised from frame 17 of the 1892 crest book. 二輪の杜若が、長い葉でできた円の中で追いかけ合う紋です。1892年の紋帳の17コマから描き起こしました。
+- **片手蕨丸 (`katate-warabi-maru`).** A tied bundle of bracken bends round into a circle, with curled fronds along its edge. Vectorised from frame 15 of the 1892 crest book. 結んだ蕨の束が曲がって円になり、ふちに巻いた芽が並ぶ紋です。1892年の紋帳の15コマから描き起こしました。
+- **京山吹 (`kyo-yamabuki`).** A many-petalled kerria flower opens below two sprays of toothed leaves. Vectorised from frame 29 of the 1892 crest book. ぎざぎざの葉の枝の下に、花びらの多い山吹が開く紋です。1892年の紋帳の29コマから描き起こしました。
+- **宇和島笹 (`uwajima-zasa`).** Two sparrows meet beak to beak inside two bent bamboo canes and two leafy branches. Drawn from frame 38 of the 1892 crest book. くちばしを合わせた二羽の雀を、曲がった二本の竹と、葉の付いた二本の枝が囲む紋です。1892年の紋帳の38コマから描きました。
+- **若竹の丸 (`wakatake-no-maru`).** One young bamboo cane is bent into a circle, with leafy and bare twigs growing inward. Drawn from frame 37 of the 1892 crest book. 若い竹一本を曲げて円にし、葉の付いた小枝と葉のない小枝を内側へ伸ばした紋です。1892年の紋帳の37コマから描きました。
+- **抱き若松 (`daki-wakamatsu`).** Two young pine boughs cross at the foot and embrace, filling a circle with needles. Drawn from frame 30 of the 1892 crest book. 若松の枝二本が下で交わって抱き合い、松葉で円を満たす紋です。1892年の紋帳の30コマから描きました。
+- **三つ割り若松 (`mitsuwari-wakamatsu`).** Three equal young pine boughs follow one another round the rim. Drawn from frame 30 of the 1892 crest book. 同じ形の若松の枝三本が、縁に沿って円を三つに分ける紋です。1892年の紋帳の30コマから描きました。
+- **割り若松 (`wari-wakamatsu`).** Two young pine boughs bow round the rim and carry four smaller ones. Drawn from frame 30 of the 1892 crest book. 若い松の太い枝二本が縁に沿って向かい合い、細い枝四本を付けた紋です。1892年の紋帳の30コマから描きました。
+- **抱き稲の丸 (`daki-ine-no-maru`).** Two bound rice sheaves curve up from the foot and embrace a round opening. Drawn from frame 5 of the 1892 crest book. 結んだ稲の束二つが下から左右に伸び、中を丸くあけて抱き合う紋です。1892年の紋帳の5コマから描きました。
+- **松葉鶴 (`matsuba-zuru`).** Four pairs of pine needles make the shape of a flying crane. Vectorised from frame 31 of the 1892 crest book. 四組の松葉で飛ぶ鶴の形を作った紋です。1892年の紋帳の31コマから描き起こしました。
+- **子持ち抱き柊 (`komochi-daki-hiiragi`).** Two holly leaves with crossed stalks hold a smaller holly leaf between them. Vectorised from frame 44 of the 1892 crest book. 軸を交わらせた柊の葉二枚が、小さい柊の葉を抱く紋です。1892年の紋帳の44コマから描き起こしました。
+- **稲菱 (`ine-bishi`).** Two small rice sheaves turn inside a lozenge. Drawn from frame 5 of the 1892 crest book. 菱の中に、小さな稲の束二つを互い違いに置いた紋です。1892年の紋帳の5コマから描きました。
+- **鳩の丸 (`hato-no-maru`).** A dove spreads its wings into a circle round its head. Vectorised from frame 8 of the 1892 crest book. 鳩が翼を広げ、頭を囲んで円を作る紋です。1892年の紋帳の8コマから描き起こしました。
+- **子持ち三羽鳩 (`komochi-sanwa-bato`).** A large dove sits above two smaller doves with raised wings. Vectorised from frame 8 of the 1892 crest book. 大きな鳩の下に、翼を上げた小さな鳩が二羽並ぶ紋です。1892年の紋帳の8コマから描き起こしました。
+- **三つふくら雀 (`mitsu-fukura-suzume`).** Three puffed sparrows face outward and fill a circle with their wings. Vectorised from frame 45 of the 1892 crest book. 三羽のふくら雀が外を向き、翼で円を埋める紋です。1892年の紋帳の45コマから描き起こしました。
+- **雀菱 (`suzume-bishi`).** A sparrow spreads its wings to fill a lozenge. Vectorised from frame 45 of the 1892 crest book. 雀が翼を広げて菱形を埋める紋です。1892年の紋帳の45コマから描き起こしました。
+- **向かい雁金 (`mukai-karigane`).** Two knotted wild geese face each other, one above the other, with their beaks touching. Vectorised from frame 18 of the 1892 crest book. 翼を結んだ二羽の雁が上下に向かい合い、くちばしを合わせる紋です。1892年の紋帳の18コマから描き起こしました。
+- **結び三つ雁金 (`musubi-mitsu-karigane`).** Three knotted wild geese turn round one centre with their heads outside. Vectorised from frame 18 of the 1892 crest book. 翼を結んだ三羽の雁が、頭を外側にして丸く並ぶ紋です。1892年の紋帳の18コマから描き起こしました。
+- **波に兎 (`nami-ni-usagi`).** A rabbit crouches inside a circle of curling waves. Vectorised from frame 23 of the 1892 crest book. 巻いた波の輪の中に兎がうずくまる紋です。1892年の紋帳の23コマから描き起こしました。
+- **海老の丸 (`ebi-no-maru`).** A spiny lobster curls into a circle, closed by its long feeler. Vectorised from frame 43 of the 1892 crest book. 海老が体を曲げ、長いひげで円を閉じる紋です。1892年の紋帳の43コマから描き起こしました。
+- **立ち波に兎 (`tachi-nami-ni-usagi`).** A rabbit faces forward inside a circle of tall waves, with its ears spread wide. Vectorised from frame 23 of the 1892 crest book. 高い波の輪の中で、兎が耳を広げて正面を向く紋です。1892年の紋帳の23コマから描き起こしました。
+
 ## [1.25.0] - 2026-12-23
 
 ### Added

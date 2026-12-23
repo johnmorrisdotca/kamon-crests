@@ -8,6 +8,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `icho` description | Die Grundform dieser Familie ist „Drei Ginkgoblätter“. Motive: Baum, Gräser und Blätter. | この系統の基本の紋は「三つ銀杏」です。題材は木、草や葉です。 | The base crest of this family is “Three ginkgo leaves”. Motifs: Tree, Grass and leaf. |
 | `mitsu-icho` name | Drei Ginkgoblätter | 三つ銀杏 (みついちょう) | Three ginkgo leaves |
 | `rokkaku-icho` name | Sechseckiges Ginkgoblatt | 六角銀杏 (ろっかくいちょう) | Hexagonal ginkgo |
+| `itowa-ni-icho-bishi` name | Ginkgoraute im Fadenring | 糸輪に銀杏菱 (いとわにいちょうびし) | Ginkgo lozenge in a thin ring |
 | `itsutsu-icho` name | Fünf Ginkgoblätter | 五つ銀杏 (いつついちょう) | Five ginkgo leaves |
 | `maru-ni-mitsu-icho` name | Drei Ginkgoblätter im Kreis | 丸に三つ銀杏 (まるにみついちょう) | Three ginkgo leaves in a circle |
 | `chigai-icho` name | Gekreuzte Ginkgoblätter | 違い銀杏 (ちがいいちょう) | Crossed ginkgo leaves |
