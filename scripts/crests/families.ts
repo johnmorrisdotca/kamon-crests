@@ -650,6 +650,8 @@ const TWIN_OF: Record<string, string> = {
   "maru-ni-juroku-yae-giku": "juroku-yae-giku",
   "itowa-ni-kiku-bishi": "kiku-bishi",
   "maru-ni-chigai-takanoha": "chigai-takanoha",
+  "maru-ni-chigai-ya": "chigai-ya",
+  "maru-ni-hitotsu-matsu": "hitotsu-matsu",
   "maru-ni-hitotsu-bishi": "hitotsu-bishi",
   "maru-ni-mitsuba-aoi": "mitsuba-aoi",
   "maru-ni-izutsu": "izutsu",
