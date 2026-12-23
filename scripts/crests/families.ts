@@ -267,7 +267,7 @@ const FAMILY_OF: Record<string, string> = {
   izutsu: "izutsu",
   "maru-ni-izutsu": "izutsu",
   "hanagata-izutsu": "izutsu",
-  "neji-kuzushi": "izutsu",
+  "izutsu-kuzushi": "izutsu",
   "sumitate-izutsu": "izutsu",
   "sumitate-hoso-izutsu": "izutsu",
   "maru-ni-sumitate-izutsu": "izutsu",

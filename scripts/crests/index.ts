@@ -531,8 +531,8 @@ modules.push(hooNoMaru);
 import * as kiriNiHoo from "./kiri-ni-hoo.ts";
 modules.push(kiriNiHoo);
 
-import * as nejiKuzushi from "./neji-kuzushi.ts";
-modules.push(nejiKuzushi);
+import * as izutsuKuzushi from "./izutsu-kuzushi.ts";
+modules.push(izutsuKuzushi);
 
 import * as itsutsuYoseHeishi from "./itsutsu-yose-heishi.ts";
 modules.push(itsutsuYoseHeishi);

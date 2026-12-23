@@ -40,7 +40,7 @@ const upright = carve([box(-band.outer, -band.end, band.outer, band.end)], [
   box(-band.outer - paper, -band.outer - paper, -band.inner + paper, -band.inner + paper),
 ]);
 
-export function nejiKuzushiBuild(c: Builder): void {
+export function izutsuKuzushiBuild(c: Builder): void {
   c.precision(3);
   c.guideCircle(C0, R);
   c.guideSpokes(4, 45);

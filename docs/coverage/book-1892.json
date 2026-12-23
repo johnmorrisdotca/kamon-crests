@@ -24,7 +24,7 @@
   {"frame": 6, "page": "R", "row": 2, "col": 3, "label": "むすびいげた", "name": "結び井桁", "reading": "むすびいげた", "family": "井桁", "labelConfidence": "sure", "ourId": "musubi-igeta"},
   {"frame": 6, "page": "R", "row": 2, "col": 4, "label": "三ッいげた", "name": "三つ井桁", "reading": "みついげた", "family": "井桁", "labelConfidence": "sure", "ourId": "mitsu-igeta"},
   {"frame": 6, "page": "R", "row": 3, "col": 1, "label": "角立いづつ", "name": "隅立て井筒", "reading": "すみたていづつ", "family": "井筒", "labelConfidence": "sure", "ourId": "sumitate-izutsu"},
-  {"frame": 6, "page": "R", "row": 3, "col": 2, "label": "ねぢくづし", "name": "捻じ崩し", "reading": "ねじくずし", "family": "井筒", "labelConfidence": "likely", "ourId": null},
+  {"frame": 6, "page": "R", "row": 3, "col": 2, "label": "ゐづゝくづし", "name": "井筒崩し", "reading": "いづつくずし", "family": "井筒", "labelConfidence": "likely", "ourId": null},
   {"frame": 6, "page": "R", "row": 3, "col": 3, "label": "折いげた", "name": "折り井桁", "reading": "おりいげた", "family": "井桁", "labelConfidence": "likely", "ourId": "ori-igeta"},
   {"frame": 6, "page": "R", "row": 3, "col": 4, "label": "糸に三ッ割いげた", "name": "糸輪に三つ割り井桁", "reading": "いとわにみつわりいげた", "family": "井桁", "labelConfidence": "sure", "ourId": "itowa-ni-mitsuwari-igeta"},
   {"frame": 6, "page": "R", "row": 4, "col": 1, "label": "角立細いづつ", "name": "隅立て細井筒", "reading": "すみたてほそいづつ", "family": "井筒", "labelConfidence": "sure", "ourId": "sumitate-hoso-izutsu"},
