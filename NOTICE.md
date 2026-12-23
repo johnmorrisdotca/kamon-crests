@@ -1670,3 +1670,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 六角竹笹折り鶴 (`rokkaku-take-sasa-ori-tsuru`) was vectorised from [frame 37 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/37) (left page, first row, third column from the right, 六角竹ささ折つる), read on 2026-12-23. 1892年の紋帳37コマ（左頁、一段目、右から三列目「六角竹ささ折つる」）を2026年12月23日に読み、図の線を描き起こしました。
 
 房下がり扇丸 (`fusa-sagari-ogi-maru`) was vectorised from [frame 36 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/36) (right page, first row, third column from the right, 房さがり扇丸), read on 2026-12-23. 1892年の紋帳36コマ（右頁、一段目、右から三列目「房さがり扇丸」）を2026年12月23日に読み、図の線を描き起こしました。
+
+立ち稲粟 (`tachi-ine-awa`) was vectorised from [frame 35 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/35) (right page, second row, third column from the right, たち稲粟), read on 2026-12-23. 1892年の紋帳35コマ（右頁、二段目、右から三列目「たち稲粟」）を2026年12月23日に読み、図の線を描き起こしました。
