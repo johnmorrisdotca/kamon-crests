@@ -1541,3 +1541,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 葉牡丹 (`ha-botan`) was vectorised from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (left page, first row, third column from the right, 葉ぼたん), read on 2026-12-22. 1892年の紋帳9コマ（左頁、一段目、右から三列目「葉ぼたん」）を2026年12月22日に読み、図の線を描き起こしました。
 
 枝牡丹 (`eda-botan`) was vectorised from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (right page, fourth row, third column from the right, 枝ぼたん), read on 2026-12-22. 1892年の紋帳9コマ（右頁、四段目、右から三列目「枝ぼたん」）を2026年12月22日に読み、図の線を描き起こしました。
+
+牡丹枝丸 (`botan-eda-maru`) was vectorised from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (right page, second row, third column from the right, 牡丹枝丸), read on 2026-12-22. 1892年の紋帳9コマ（右頁、二段目、右から三列目「牡丹枝丸」）を2026年12月22日に読み、図の線を描き起こしました。
