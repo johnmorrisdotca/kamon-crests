@@ -651,4 +651,7 @@ modules.push(mukaiZuru);
 import * as chuwaNiMukaiZuru from "./chuwa-ni-mukai-zuru.ts";
 modules.push(chuwaNiMukaiZuru);
 
+import * as tsuruBishi from "./tsuru-bishi.ts";
+modules.push(tsuruBishi);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
