@@ -176,6 +176,7 @@ export const sayuNoMukaiCho = defineCrest({
     en: "Two butterflies seen from above face each other across an open middle, one at the left and one at the right, and their wings make a circle. Each forewing has two ringed eyes with two short arcs below them, a double wavy line and four veins. The hindwing has a scalloped edge and four veins. Two feelers follow the front edges of the wings, and their curled ends meet those of the other butterfly. The book's label reads むかひてふ (facing butterflies); 左右 (left and right) is our addition to tell it from 対い蝶, the other pair of facing butterflies.",
     ja: "上から見た二羽の蝶を左右に置き、広く空けた真ん中をはさんで向かい合わせ、羽で円を作ります。前の羽には、短い弧を二本ずつそえた輪の目を二つ、波形の線を二本、筋を四本入れます。後ろの羽は縁を波形にし、筋を四本入れます。二本の触角は羽の前の縁に沿い、巻いた先が相手の触角の先と出会います。紋帳の名前は「むかひてふ」（向かい蝶）です。「左右」は、対い蝶と区別するために、こちらで付け足した言葉です。",
   },
+  placementBuild: { module: new URL("./drawn/sayu-no-mukai-cho.ts", import.meta.url), export: "sayuNoMukaiChoBuild" },
   build: sayuNoMukaiChoBuild,
 });
 
