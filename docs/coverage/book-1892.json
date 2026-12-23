@@ -1072,7 +1072,7 @@
   {"frame": 38, "page": "L", "row": 4, "col": 3, "label": "桐びし", "name": "桐菱", "reading": "きりびし", "family": "桐", "labelConfidence": "sure", "ourId": "kiri-bishi"},
   {"frame": 38, "page": "L", "row": 4, "col": 4, "label": "こうりんどうきり", "name": "光琳唐桐", "reading": "こうりんからきり", "family": "桐", "labelConfidence": "likely", "ourId": "korin-kara-kiri"},
   {"frame": 39, "page": "R", "row": 1, "col": 1, "label": "きりてふ", "name": "桐蝶", "reading": "きりちょう", "family": "桐", "labelConfidence": "sure", "ourId": "kiri-cho"},
-  {"frame": 39, "page": "R", "row": 1, "col": 2, "label": "松がさ丸まつつる", "name": "松笠丸松鶴", "reading": "まつかさまるまつづる", "family": "鶴", "labelConfidence": "likely", "ourId": null},
+  {"frame": 39, "page": "R", "row": 1, "col": 2, "label": "松ば丸きりつる", "name": "松葉丸に桐鶴", "reading": "まつばまるにきりづる", "family": "鶴", "labelConfidence": "likely", "ourId": null},
   {"frame": 39, "page": "R", "row": 1, "col": 3, "label": "きやうきく", "name": "京菊", "reading": "きょうぎく", "family": "菊", "labelConfidence": "likely", "ourId": "kyo-giku"},
   {"frame": 39, "page": "R", "row": 1, "col": 4, "label": "三ッ葉きく", "name": "三つ葉菊", "reading": "みつばぎく", "family": "菊", "labelConfidence": "sure", "ourId": "mitsuba-giku"},
   {"frame": 39, "page": "R", "row": 2, "col": 1, "label": "花きり", "name": "花桐", "reading": "はなぎり", "family": "桐", "labelConfidence": "sure", "ourId": "hana-kiri"},
