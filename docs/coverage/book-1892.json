@@ -540,7 +540,7 @@
   {"frame": 22, "page": "R", "row": 3, "col": 3, "label": "紐付つづみ", "name": "紐付き鼓", "reading": "ひもつきつづみ", "family": "鼓", "labelConfidence": "sure", "ourId": "himotsuki-tsuzumi"},
   {"frame": 22, "page": "R", "row": 3, "col": 4, "label": "違ひつづみ", "name": "違い鼓", "reading": "ちがいつづみ", "family": "鼓", "labelConfidence": "sure", "ourId": "chigai-tsuzumi"},
   {"frame": 22, "page": "R", "row": 4, "col": 1, "label": "三ッうろこ鶴", "name": "三つ鱗鶴", "reading": "みつうろこづる", "family": "鶴", "labelConfidence": "sure", "ourId": "mitsu-uroko-zuru"},
-  {"frame": 22, "page": "R", "row": 4, "col": 2, "label": "ゑだニ三ッつる", "name": "枝に三つ鶴", "reading": "えだにみつづる", "family": "鶴", "labelConfidence": "unsure", "ourId": null},
+  {"frame": 22, "page": "R", "row": 4, "col": 2, "label": "ゑばら三ッつる", "name": "えばら三つ鶴", "reading": "えばらみつづる", "family": "鶴", "labelConfidence": "unsure", "ourId": null},
   {"frame": 22, "page": "R", "row": 4, "col": 3, "label": "つづみ", "name": "鼓", "reading": "つづみ", "family": "鼓", "labelConfidence": "sure", "ourId": "tsuzumi"},
   {"frame": 22, "page": "R", "row": 4, "col": 4, "label": "つた", "name": "蔦", "reading": "つた", "family": "蔦", "labelConfidence": "sure", "ourId": "tsuta"},
   {"frame": 22, "page": "L", "row": 1, "col": 1, "label": "大割蔦", "name": "大割蔦", "reading": "おおわりつた", "family": "蔦", "labelConfidence": "sure", "ourId": "owari-tsuta"},
