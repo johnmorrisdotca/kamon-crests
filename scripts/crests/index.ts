@@ -689,4 +689,7 @@ modules.push(sendaiZasa);
 import * as chuwaNiTsuchiyaIshi from "./chuwa-ni-tsuchiya-ishi.ts";
 modules.push(chuwaNiTsuchiyaIshi);
 
+import * as kawariHanabishiKuzushi from "./kawari-hanabishi-kuzushi.ts";
+modules.push(kawariHanabishiKuzushi);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
