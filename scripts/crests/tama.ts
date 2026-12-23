@@ -20,7 +20,7 @@ export const tama = defineCrest({
     ...SHINSEN_MONCHO,
     frame: 21,
     place: { en: "left page, first row, second column from the right: た満", ja: "左頁、一段目、右から二列目「た満」" },
-    read: "2026-12-23",
+    read: "2026-12-22",
     vectorised: true,
   },
   build: tamaBuild,
