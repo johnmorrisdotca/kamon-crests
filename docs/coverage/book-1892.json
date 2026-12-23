@@ -977,7 +977,7 @@
   {"frame": 35, "page": "L", "row": 4, "col": 4, "label": "三ッ檜扇", "name": "三つ檜扇", "reading": "みつひおうぎ", "family": "扇", "labelConfidence": "sure", "ourId": null},
   {"frame": 36, "page": "R", "row": 1, "col": 1, "label": "げんぢひあふぎ", "name": "源氏檜扇", "reading": "げんじひおうぎ", "family": "扇", "labelConfidence": "sure", "ourId": "genji-hi-ogi"},
   {"frame": 36, "page": "R", "row": 1, "col": 2, "label": "扇くるま", "name": "扇車", "reading": "おうぎぐるま", "family": "扇", "labelConfidence": "sure", "ourId": "ogi-guruma"},
-  {"frame": 36, "page": "R", "row": 1, "col": 3, "label": "房さがり扇丸", "name": "房下がり扇丸", "reading": "ふささがりおうぎまる", "family": "扇", "labelConfidence": "likely", "ourId": null},
+  {"frame": 36, "page": "R", "row": 1, "col": 3, "label": "房さがり扇丸", "name": "房下がり扇丸", "reading": "ふささがりおうぎまる", "family": "扇", "labelConfidence": "unsure", "ourId": null},
   {"frame": 36, "page": "R", "row": 1, "col": 4, "label": "がんぎあふぎ", "name": "雁木扇", "reading": "がんぎおうぎ", "family": "扇", "labelConfidence": "sure", "ourId": "gangi-ogi"},
   {"frame": 36, "page": "R", "row": 2, "col": 1, "label": "ぬさあふぎ", "name": "幣扇", "reading": "ぬさおうぎ", "family": "扇", "labelConfidence": "sure", "ourId": "nusa-ogi"},
   {"frame": 36, "page": "R", "row": 2, "col": 2, "label": "筥あふぎ", "name": "筥扇", "reading": "はこおうぎ", "family": "扇", "labelConfidence": "likely", "ourId": "hako-ogi"},

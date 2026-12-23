@@ -10,11 +10,11 @@ export const fusaSagariOgiMaru = defineCrest({
   frame: "none",
   motifs: [{ motif: "fan", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["房さがり扇丸"],
+  aliases: ["房さがり扇丸", "房きり扇丸"],
   source: {
     ...SHINSEN_MONCHO,
     frame: 36,
-    place: { en: "right page, first row, third column from the right: 房さがり扇丸", ja: "右頁、一段目、右から三列目「房さがり扇丸」" },
+    place: { en: "right page, first row, third column from the right: 房きり扇丸 or 房さがり扇丸 (label not settled: きり about 75%, さがり about 25%)", ja: "右頁、一段目、右から三列目「房きり扇丸」または「房さがり扇丸」（読みは未確定で、「きり」が約75%、「さがり」が約25%）" },
     read: "2026-12-23",
     vectorised: true,
   },
