@@ -20,7 +20,7 @@ export const itsutsuYoseHeishi = defineCrest({
     ...SHINSEN_MONCHO,
     frame: 10,
     place: { en: "left page, fourth row, third column from the right: 五ッよせへいし", ja: "左頁、四段目、右から三列目「五ッよせへいし」" },
-    read: "2026-12-23",
+    read: "2026-12-22",
     vectorised: true,
   },
   build: itsutsuYoseHeishiBuild,
