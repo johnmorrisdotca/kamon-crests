@@ -21,7 +21,7 @@ export const mitsuwariRan = defineCrest({
   measured: "The circle is about 311 pixels across in the cell and is made one true circle. The three sprays differ in their leaves in the print, so each is drawn where it is printed and none is turned to make another. The printed lines become white cuts 2 units wide, and their wiggles are smoothed.",
   construction: {
     en: "Three sprays of orchid leaves start from three points on a circle, at the top and at the lower left and lower right. In each, long leaves run along the rim both ways and shorter ones point to the middle. The three sprays are not alike.",
-    ja: "円の上、左下、右下の三か所から、蘭の葉が広がります。それぞれ、長い葉がふちに沿って左右へ伸び、短い葉が中央へ向きます。三つの葉の形はそろっていません。",
+    ja: "円の上、左下、右下の三か所から、蘭の葉が広がります。それぞれ、長い葉がふちに沿って左右へ伸び、短い葉が中央へ向きます。三組の葉の形はそろっていません。",
   },
   build: mitsuwariRanBuild,
 });
