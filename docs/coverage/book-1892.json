@@ -835,7 +835,7 @@
   {"frame": 31, "page": "L", "row": 1, "col": 2, "label": "三ッ升大割つた", "name": "三つ枡大割蔦", "reading": "みつますおおわりつた", "family": "蔦", "labelConfidence": "sure", "ourId": "mitsu-masu-owari-tsuta"},
   {"frame": 31, "page": "L", "row": 1, "col": 3, "label": "中ワニ升", "name": "中輪に升", "reading": "ちゅうわにます", "family": "升", "labelConfidence": "sure", "ourId": "chuwa-ni-masu"},
   {"frame": 31, "page": "L", "row": 1, "col": 4, "label": "ぎおんまもりびし", "name": "祇園守菱", "reading": "ぎおんまもりびし", "family": "祇園守", "labelConfidence": "sure", "ourId": "gion-mamori-bishi"},
-  {"frame": 31, "page": "L", "row": 2, "col": 1, "label": "松葉つる", "name": "松葉蔓", "reading": "まつばつる", "family": "松", "labelConfidence": "sure", "ourId": null},
+  {"frame": 31, "page": "L", "row": 2, "col": 1, "label": "松葉つる", "name": "松葉鶴", "reading": "まつばづる", "family": "松", "labelConfidence": "likely", "ourId": null},
   {"frame": 31, "page": "L", "row": 2, "col": 2, "label": "かさね升ニ梅", "name": "重ね升に梅", "reading": "かさねますにうめ", "family": "升", "labelConfidence": "sure", "ourId": "kasane-masu-ni-ume"},
   {"frame": 31, "page": "L", "row": 2, "col": 3, "label": "糸ワニ三がい升", "name": "糸輪に三階升", "reading": "いとわにさんがいます", "family": "升", "labelConfidence": "sure", "ourId": "itowa-ni-sangai-masu"},
   {"frame": 31, "page": "L", "row": 2, "col": 4, "label": "ぎおんまもり", "name": "祇園守", "reading": "ぎおんまもり", "family": "祇園守", "labelConfidence": "sure", "ourId": null},
