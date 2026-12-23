@@ -411,7 +411,7 @@
   {"frame": 18, "page": "R", "row": 3, "col": 2, "label": "中三ッ雁金", "name": "中三つ雁金", "reading": "ちゅうみつかりがね", "family": "雁金", "labelConfidence": "sure", "ourId": "chu-mitsu-karigane"},
   {"frame": 18, "page": "R", "row": 3, "col": 3, "label": "五ッ雁金", "name": "五つ雁金", "reading": "いつつかりがね", "family": "雁金", "labelConfidence": "sure", "ourId": "itsutsu-karigane"},
   {"frame": 18, "page": "R", "row": 3, "col": 4, "label": "釼から花", "name": "剣唐花", "reading": "けんからはな", "family": "唐花", "labelConfidence": "sure", "ourId": "ken-karahana"},
-  {"frame": 18, "page": "R", "row": 4, "col": 1, "label": "むすびかりがね", "name": "結び雁金", "reading": "むすびかりがね", "family": "雁金", "labelConfidence": "sure", "ourId": null},
+  {"frame": 18, "page": "R", "row": 4, "col": 1, "label": "むかひかりがね", "name": "向かい雁金", "reading": "むかいかりがね", "family": "雁金", "labelConfidence": "sure", "ourId": null},
   {"frame": 18, "page": "R", "row": 4, "col": 2, "label": "結び三ッかりがね", "name": "結び三つ雁金", "reading": "むすびみつかりがね", "family": "雁金", "labelConfidence": "sure", "ourId": null},
   {"frame": 18, "page": "R", "row": 4, "col": 3, "label": "金輪雁金", "name": "金輪雁金", "reading": "かなわかりがね", "family": "雁金", "labelConfidence": "sure", "ourId": "kanawa-karigane"},
   {"frame": 18, "page": "R", "row": 4, "col": 4, "label": "中から花", "name": "中唐花", "reading": "ちゅうからはな", "family": "唐花", "labelConfidence": "sure", "ourId": "chuwa-ni-karahana"},

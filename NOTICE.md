@@ -1607,3 +1607,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 三つふくら雀 (`mitsu-fukura-suzume`) was vectorised from [frame 45 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/45) (left page, second row, second column from the right, 三ッふくら雀), read on 2026-12-22. 1892年の紋帳45コマ（左頁、二段目、右から二列目「三ッふくら雀」）を2026年12月22日に読み、図の線を描き起こしました。
 
 雀菱 (`suzume-bishi`) was vectorised from [frame 45 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/45) (left page, third row, second column from the right, すゞめひし), read on 2026-12-22. 1892年の紋帳45コマ（左頁、三段目、右から二列目「すゞめひし」）を2026年12月22日に読み、図の線を描き起こしました。
+
+向かい雁金 (`mukai-karigane`) was vectorised from [frame 18 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/18) (right page, fourth row, first column from the right, むかひかりがね), read on 2026-12-22. 1892年の紋帳18コマ（右頁、四段目、右から一列目「むかひかりがね」）を2026年12月22日に読み、図の線を描き起こしました。
