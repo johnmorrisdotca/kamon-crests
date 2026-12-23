@@ -461,4 +461,7 @@ modules.push(torikabuto);
 import * as haBotan from "./ha-botan.ts";
 modules.push(haBotan);
 
+import * as edaBotan from "./eda-botan.ts";
+modules.push(edaBotan);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

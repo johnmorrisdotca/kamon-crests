@@ -9,6 +9,7 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **葉牡丹 (`ha-botan`).** Three cut stems with curling arms and six leaves make a ring round an open middle. Vectorised from frame 9 of the 1892 crest book. 巻いた枝と六枚の葉を持つ三つの茎が、開いた中心を囲む紋です。1892年の紋帳の9コマから描き起こしました。
+- **枝牡丹 (`eda-botan`).** A peony in full flower with four leaves and a bud on one branch. Vectorised from frame 9 of the 1892 crest book. 一本の枝に、開いた牡丹の花と四枚の葉とつぼみが付いた紋です。1892年の紋帳の9コマから描き起こしました。
 
 ## [1.22.0] - 2026-12-23
 

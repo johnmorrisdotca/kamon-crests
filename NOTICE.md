@@ -1539,3 +1539,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 銀杏菱 (`icho-bishi`) was drawn from [frame 5 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/5) (left page, first row, third column from the right: いてふ菱), read on 2026-12-22. 1892年の紋帳5コマ（左頁、一段目、右から三列目「いてふ菱」）を2026年12月22日に読み、描きました。
 
 葉牡丹 (`ha-botan`) was vectorised from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (left page, first row, third column from the right, 葉ぼたん), read on 2026-12-22. 1892年の紋帳9コマ（左頁、一段目、右から三列目「葉ぼたん」）を2026年12月22日に読み、図の線を描き起こしました。
+
+枝牡丹 (`eda-botan`) was vectorised from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (right page, fourth row, third column from the right, 枝ぼたん), read on 2026-12-22. 1892年の紋帳9コマ（右頁、四段目、右から三列目「枝ぼたん」）を2026年12月22日に読み、図の線を描き起こしました。
