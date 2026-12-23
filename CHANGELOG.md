@@ -45,7 +45,7 @@ All notable changes to this project are written here. The format follows
 ### Fixed
 
 - **With the guides off, hidden steps take no time.** The first ink begins at once, and the duration, step numbers, captions and scrubber count only the steps that are shown. Switching the guides keeps the same ink on the page. With the guides on, playback is unchanged. 補助線を消しているときは、見えない手順に時間がかからないようになりました。すぐに墨入れが始まります。再生時間、手順の番号、手順の説明、スライダーは、見える手順だけが対象です。補助線のオン・オフを切り替えても、それまでに描いた墨はそのままです。補助線を出しているときの再生は変わりません。
-- **The element’s own controls can no longer be selected as text.** A drag or a long press across the buttons of `<kamon-crest controls>` no longer highlights their words. 家紋の要素が持つ操作ボタンは、文字として選択できなくなりました。`<kamon-crest controls>` のボタンの上をドラッグや長押ししても、文字が反転しません。
+- **The element’s own controls can no longer be selected as text.** A drag or a long press across the buttons of `<kamon-crest controls>` no longer highlights their words. `<kamon-crest>` 要素の操作ボタンは、文字として選択できなくなりました。`<kamon-crest controls>` のボタンの上でドラッグや長押しをしても、ボタンの文字は選択されません。
 
 ## [1.26.0] - 2026-12-23
 
