@@ -1,2 +1,5 @@
 /* Keep the shared muted text readable against the light page. */
 :root { --muted: color-mix(in srgb, var(--ink) 72%, var(--page)); }
+/* The same header on every page: the introduction keeps its own height before its words arrive, and the page's line has a row to itself. */
+:root { --intro-room: 9rem; --intro-room-wide: 5.8rem; }
+header > kazoku-page-header { flex: 1 1 100%; }

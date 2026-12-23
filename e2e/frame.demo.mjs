@@ -28,3 +28,16 @@ test("marks the way home as this page on the front page", async ({ page }) => {
   await expect(line).toContainText("The catalogue");
   await expect(line.getByRole("link", { name: "Home" })).toHaveAttribute("aria-current", "page");
 });
+
+test("keeps the menu at one height and the way home beside the page's name on every page", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 800 });
+  const heights = new Set();
+  for (const path of ["", "search.html", "build/", "coverage/"]) {
+    await page.goto(`/${path}?lang=en`);
+    const line = page.locator("header kazoku-page-header");
+    await expect(line.getByRole("link", { name: "Home" })).toBeVisible();
+    heights.add(Math.round((await page.locator("header nav").first().boundingBox()).y));
+    expect((await line.boundingBox()).height, path).toBeLessThan(48);
+  }
+  expect([...heights]).toHaveLength(1);
+});
