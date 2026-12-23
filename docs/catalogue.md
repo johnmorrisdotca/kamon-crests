@@ -1,6 +1,6 @@
 # The catalogue
 
-1299 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. `Origin` is `book` for a crest with a cell of its own in the 1892 crest book and `variant` for one with none (the record's `origin`); a variant's provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
+1312 crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. `No` is a crest's catalogue number: given once, in this order, and never changed. `Origin` is `book` for a crest with a cell of its own in the 1892 crest book and `variant` for one with none (the record's `origin`); a variant's provenance names the cells its parts come from. Written by `pnpm data`; do not edit it by hand.
 
 | No | Id | Origin | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -216,6 +216,7 @@
 | 945 | `kage-mitsu-wari-giku` | variant | 陰三つ割り菊 | Three split chrysanthemums in outline | kiku | tone | ring-thin | chrysanthemum ×3 | 6019 |
 | 946 | `kage-kiku-bishi` | variant | 陰菊菱 | Chrysanthemum lozenge in outline | kiku | tone | none | chrysanthemum ×16 | 4905 |
 | 1201 | `hatsuki-kiku-bishi` | book | 葉付き菊菱 | Chrysanthemum lozenge with leaves | kiku | count | none | chrysanthemum ×1 | 4349 |
+| 1301 | `hatsuki-kyo-giku` | book | 葉付き京菊 | Kyoto chrysanthemum with leaves | kiku | count | none | chrysanthemum ×1 | 14708 |
 | 667 | `kaburo-yae-giku` | book | 禿八重菊 | Layered chrysanthemum with drooping petals | kiku | count | none | chrysanthemum ×1 | 4403 |
 | 747 | `kiku-no-eda` | book | 菊の枝 | Chrysanthemum branch | kiku | count | none | chrysanthemum ×1 | 10078 |
 | 782 | `kyo-giku` | book | 京菊 | Kyoto chrysanthemum | kiku | count | none | chrysanthemum ×1 | 10297 |
@@ -230,6 +231,7 @@
 | 943 | `maru-ni-juroku-yae-giku` | variant | 丸に十六八重表菊 | Sixteen-petal chrysanthemum in a circle | kiku | frame | ring-medium | chrysanthemum ×16 | 3789 |
 | 948 | `itowa-ni-kiku-bishi` | variant | 糸輪に菊菱 | Chrysanthemum lozenge in a thread ring | kiku | frame | ring-thread | chrysanthemum ×16 | 2755 |
 | 944 | `maru-ni-kiku-bishi` | variant | 丸に菊菱 | Chrysanthemum lozenge in a circle | kiku | frame | ring-medium | chrysanthemum ×16 | 2744 |
+| 1302 | `daki-kiku-no-ha` | book | 抱き菊の葉 | Embracing chrysanthemum leaves | kiku | arrangement | none | chrysanthemum ×2 | 15530 |
 | 665 | `maru-ni-futatsu-wari-kiku` | book | 丸に二つ割り菊 | Two half chrysanthemums in a circle | kiku | arrangement | ring-medium | chrysanthemum ×2 | 2741 |
 | 743 | `kiku-zuru` | book | 菊鶴 | Chrysanthemum crane | kiku | combination | none | chrysanthemum ×1, crane ×1 | 4636 |
 | 233 | `kiku-ichi` | book | 菊一 | Chrysanthemum and bar | kiku | combination | none | chrysanthemum ×9, bar ×1 | 1773 |
@@ -476,11 +478,20 @@
 | 243 | `naito-fuji` | book | 内藤藤 | Naitō wisteria | fuji | house | none | wisteria ×2 | 7839 |
 | 264 | `okubo-fuji` | book | 大久保藤 | Ōkubo wisteria | fuji | house | none | wisteria ×2 | 8000 |
 | 404 | `ichiyo-botan` | book | 一葉牡丹 | One-leaf peony | botan | base | none | peony ×1 | 4902 |
+| 1303 | `botan-eda-maru` | book | 牡丹枝丸 | Peony branch round | botan | form | none | peony ×1 | 9672 |
+| 1304 | `eda-botan` | book | 枝牡丹 | Peony branch | botan | form | none | peony ×1 | 8550 |
+| 1305 | `eda-ichiyo-botan` | book | 枝一葉牡丹 | One-leaf peony branch | botan | form | none | peony ×1 | 6129 |
+| 1306 | `itowa-ni-e-botan` | book | 糸輪に絵牡丹 | Picture peony in a thin ring | botan | form | ring-thin | peony ×1 | 8332 |
+| 1307 | `konoe-botan` | book | 近衛牡丹 | Konoe peony | botan | form | none | peony ×1 | 16591 |
 | 501 | `muko-botan` | book | 向こう牡丹 | Front-facing peony | botan | form | none | peony ×1 | 8037 |
 | 420 | `neji-botan` | book | 捻じ牡丹 | Twisted peony | botan | form | none | peony ×1 | 4822 |
 | 406 | `owari-botan` | book | 大割り牡丹 | Large split peony | botan | form | none | peony ×1 | 5804 |
+| 1308 | `rikyu-botan` | book | 利休牡丹 | Rikyū peony | botan | form | none | peony ×1 | 8441 |
+| 1309 | `sendai-botan` | book | 仙台牡丹 | Sendai peony | botan | form | none | peony ×1 | 12782 |
 | 405 | `ura-botan` | book | 裏牡丹 | Back-view peony | botan | form | none | peony ×1 | 7487 |
 | 1221 | `ura-kara-botan-bishi` | book | 裏唐牡丹菱 | Back-view Chinese peony lozenge | botan | form | none | peony ×1 | 11787 |
+| 1310 | `ha-botan` | book | 葉牡丹 | Peony leaves in a round | botan | count | none | peony ×3 | 6786 |
+| 1311 | `mukai-botan` | book | 向かい牡丹 | Facing peonies | botan | arrangement | none | peony ×2 | 11643 |
 | 884 | `hoya` | book | 寄生木 | Mistletoe | hoya | base | none | mistletoe ×1 | 7747 |
 | 503 | `mitsu-tsuru-makuwa` | book | 三つ蔓真桑 | Three vining makuwa melons | makuwa | base | none | makuwa-melon ×3 | 5386 |
 | 123 | `hitotsu-matsu` | book | 一つ松 | One pine | matsu | base | none | pine ×1 | 3128 |
@@ -546,7 +557,9 @@
 | 887 | `yamabuki-no-maru` | book | 山吹の丸 | Kerria in a ring | yamabuki | form | none | kerria ×1 | 8329 |
 | 886 | `mitsu-yamabuki` | book | 三つ山吹 | Three kerria | yamabuki | count | none | kerria ×3 | 4337 |
 | 746 | `ran-no-eda` | book | 蘭の枝 | Orchid branch | ran | base | none | orchid ×1 | 8033 |
+| 1312 | `mamuki-ran` | book | 真向き蘭 | Front-facing orchid | ran | form | none | orchid ×1 | 4919 |
 | 748 | `ran-no-maru` | book | 蘭の丸 | Orchid round | ran | form | ring-thin | orchid ×1 | 10203 |
+| 1313 | `mitsu-ran` | book | 三つ蘭 | Three orchids | ran | count | none | orchid ×3 | 9942 |
 | 31 | `sasa-rindo` | book | 笹竜胆 | Bamboo grass and gentian | rindo | base | none | bamboo-grass ×5, gentian ×3 | 2353 |
 | 366 | `shippo-rindo` | book | 七宝竜胆 | Gentian in seven treasures | rindo | form | none | gentian ×5, seven-treasures ×4 | 2357 |
 | 1222 | `shochikubai-rindo` | book | 松竹梅竜胆 | Pine, bamboo and plum gentian | rindo | form | none | bamboo-grass ×5, plum ×1, pine ×2 | 4063 |

@@ -23,6 +23,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kage-mitsu-wari-giku` name | 윤곽선만 그린 삼등분한 국화 | 陰三つ割り菊 (かげみつわりぎく) | Three split chrysanthemums in outline |
 | `kage-kiku-bishi` name | 윤곽선만 그린 국화 마름모 | 陰菊菱 (かげきくびし) | Chrysanthemum lozenge in outline |
 | `hatsuki-kiku-bishi` name | 잎 달린 국화 마름모 | 葉付き菊菱 (はつききくびし) | Chrysanthemum lozenge with leaves |
+| `hatsuki-kyo-giku` name | 잎 달린 교토 국화 | 葉付き京菊 (はつききょうぎく) | Kyoto chrysanthemum with leaves |
 | `kaburo-yae-giku` name | 꽃잎이 처진 겹국화 | 禿八重菊 (かぶろやえぎく) | Layered chrysanthemum with drooping petals |
 | `kiku-no-eda` name | 국화 가지 | 菊の枝 (きくのえだ) | Chrysanthemum branch |
 | `kyo-giku` name | 교토 국화 | 京菊 (きょうぎく) | Kyoto chrysanthemum |
@@ -37,6 +38,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-juroku-yae-giku` name | 원 안의 열여섯 꽃잎 겹국화 | 丸に十六八重表菊 (まるにじゅうろくやえおもてぎく) | Sixteen-petal chrysanthemum in a circle |
 | `itowa-ni-kiku-bishi` name | 실 고리 안의 국화 마름모 | 糸輪に菊菱 (いとわにきくびし) | Chrysanthemum lozenge in a thread ring |
 | `maru-ni-kiku-bishi` name | 원 안의 국화 마름모 | 丸に菊菱 (まるにきくびし) | Chrysanthemum lozenge in a circle |
+| `daki-kiku-no-ha` name | 감싸 안은 국화 잎 | 抱き菊の葉 (だききくのは) | Embracing chrysanthemum leaves |
 | `maru-ni-futatsu-wari-kiku` name | 원 안의 반쪽 국화 둘 | 丸に二つ割り菊 (まるにふたつわりぎく) | Two half chrysanthemums in a circle |
 | `kiku-zuru` name | 국화 학 | 菊鶴 (きくづる) | Chrysanthemum crane |
 | `kiku-ichi` name | 국화와 한 일 자 | 菊一 (きくいち) | Chrysanthemum and bar |

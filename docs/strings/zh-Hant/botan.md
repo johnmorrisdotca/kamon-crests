@@ -7,8 +7,17 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `botan` | 牡丹 | 牡丹 (ぼたん) | Peony |
 | family `botan` description | 這一類別的基本紋樣是「單葉牡丹」。題材：花。 | この系統の基本の紋は「一葉牡丹」です。題材は花です。 | The base crest of this family is “One-leaf peony”. Motifs: Flower. |
 | `ichiyo-botan` name | 單葉牡丹 | 一葉牡丹 (いちようぼたん) | One-leaf peony |
+| `botan-eda-maru` name | 牡丹枝圍成的圓 | 牡丹枝丸 (ぼたんえだまる) | Peony branch round |
+| `eda-botan` name | 牡丹枝 | 枝牡丹 (えだぼたん) | Peony branch |
+| `eda-ichiyo-botan` name | 單葉牡丹枝 | 枝一葉牡丹 (えだいちようぼたん) | One-leaf peony branch |
+| `itowa-ni-e-botan` name | 極細圈內的繪牡丹 | 糸輪に絵牡丹 (いとわにえぼたん) | Picture peony in a thin ring |
+| `konoe-botan` name | 近衛牡丹 | 近衛牡丹 (このえぼたん) | Konoe peony |
 | `muko-botan` name | 正面牡丹 | 向こう牡丹 (むこうぼたん) | Front-facing peony |
 | `neji-botan` name | 扭轉的牡丹 | 捻じ牡丹 (ねじぼたん) | Twisted peony |
 | `owari-botan` name | 大幅分割的牡丹 | 大割り牡丹 (おおわりぼたん) | Large split peony |
+| `rikyu-botan` name | 利休牡丹 | 利休牡丹 (りきゅうぼたん) | Rikyū peony |
+| `sendai-botan` name | 仙台牡丹 | 仙台牡丹 (せんだいぼたん) | Sendai peony |
 | `ura-botan` name | 背面牡丹 | 裏牡丹 (うらぼたん) | Back-view peony |
 | `ura-kara-botan-bishi` name | 背面唐牡丹菱形 | 裏唐牡丹菱 (うらからぼたんびし) | Back-view Chinese peony lozenge |
+| `ha-botan` name | 牡丹葉圍成的圓 | 葉牡丹 (はぼたん) | Peony leaves in a round |
+| `mukai-botan` name | 相對的牡丹 | 向かい牡丹 (むかいぼたん) | Facing peonies |

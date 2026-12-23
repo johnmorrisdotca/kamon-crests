@@ -1,20 +1,20 @@
 # String changes (ko)
 
-New and changed rows since `v1.22.0`.
+New and changed rows since `v1.23.0`.
 [Review index](README.md).
 
 | Where | ko | 日本語 | English |
 | --- | --- | --- | --- |
-| `mitsu-omodaka-no-maru` name | 벗풀 셋의 원형 | 三つ沢瀉の丸 (みつおもだかのまる) | Three water plantains in a round |
-| `mitsumori-omodaka` name | 모아 놓은 벗풀 셋 | 三つ盛り沢瀉 (みつもりおもだか) | Three clustered water plantains |
-| `mitsuwari-omodaka` name | 삼등분한 벗풀 | 三つ割り沢瀉 (みつわりおもだか) | Three split arrowheads |
-| `mizu-omodaka` name | 흐르는 물속의 벗풀 | 水沢瀉 (みずおもだか) | Water plantain in a stream |
-| `genji-cho` name | 겐지 나비 | 源氏蝶 (げんじちょう) | Genji butterfly |
-| `kawari-genji-cho` name | 변형 겐지 나비 | 変わり源氏蝶 (かわりげんじちょう) | Variant Genji butterfly |
-| `korin-cho` name | 고린 나비 | 光琳蝶 (こうりんちょう) | Kōrin butterfly |
-| `yoroi-cho-bishi` name | 갑옷 나비 마름모 | 鎧蝶菱 (よろいちょうびし) | Armour butterfly diamond |
-| `ikeda-cho` name | 이케다 나비 | 池田蝶 (いけだちょう) | Ikeda butterflies |
-| `mitsu-kocho` name | 작은 나비 셋 | 三つ小蝶 (みつこちょう) | Three small butterflies |
-| `mitsu-yose-cho` name | 모인 나비 셋 | 三つ寄せ蝶 (みつよせちょう) | Three gathered butterflies |
-| `mukai-cho` name | 마주 보는 나비 | 対い蝶 (むかいちょう) | Facing butterflies |
-| `sayu-no-mukai-cho` name | 좌우로 마주 보는 나비 | 左右の対い蝶 (さゆうのむかいちょう) | Left and right facing butterflies |
+| `hatsuki-kyo-giku` name | 잎 달린 교토 국화 | 葉付き京菊 (はつききょうぎく) | Kyoto chrysanthemum with leaves |
+| `daki-kiku-no-ha` name | 감싸 안은 국화 잎 | 抱き菊の葉 (だききくのは) | Embracing chrysanthemum leaves |
+| `botan-eda-maru` name | 모란 가지의 원형 | 牡丹枝丸 (ぼたんえだまる) | Peony branch round |
+| `eda-botan` name | 모란 가지 | 枝牡丹 (えだぼたん) | Peony branch |
+| `eda-ichiyo-botan` name | 한 잎 모란 가지 | 枝一葉牡丹 (えだいちようぼたん) | One-leaf peony branch |
+| `itowa-ni-e-botan` name | 실 고리 안의 그림 모란 | 糸輪に絵牡丹 (いとわにえぼたん) | Picture peony in a thin ring |
+| `konoe-botan` name | 고노에 모란 | 近衛牡丹 (このえぼたん) | Konoe peony |
+| `rikyu-botan` name | 리큐 모란 | 利休牡丹 (りきゅうぼたん) | Rikyū peony |
+| `sendai-botan` name | 센다이 모란 | 仙台牡丹 (せんだいぼたん) | Sendai peony |
+| `ha-botan` name | 둥글게 놓은 모란 잎 | 葉牡丹 (はぼたん) | Peony leaves in a round |
+| `mukai-botan` name | 마주 보는 모란 | 向かい牡丹 (むかいぼたん) | Facing peonies |
+| `mamuki-ran` name | 정면에서 본 난초 | 真向き蘭 (まむきらん) | Front-facing orchid |
+| `mitsu-ran` name | 난초 셋 | 三つ蘭 (みつらん) | Three orchids |

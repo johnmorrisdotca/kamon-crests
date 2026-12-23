@@ -2673,6 +2673,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 155 guides, 5 shapes, 255 steps.
 
+## Kyoto chrysanthemum with leaves · 葉付き京菊 (`hatsuki-kyo-giku`)
+
+A chrysanthemum of fourteen petals, seen from above at a slant, lies across the foot. Behind it two lobed leaves stand up and meet at the top. White midribs run into every lobe, with side veins on both sides.
+
+斜め上から見た十四枚の花びらの菊を、下に横たえるように置きます。その後ろから、切れ込みのある葉が二枚立ち上がり、上で向かい合います。葉のどの部分にも白い主脈が通り、両側に細い葉脈が付きます。
+
+Measured: Vectorised from the middle of the printed lines, 0.58 units to a pixel of the full-size scan. The printed flower stands about 4 units right of the leaves' middle and is moved to share one middle line, so its petals stand up to about 9 units from the print. The inner points of the two leaves are set 2 to 3 units further apart than printed so that they do not touch. The lowest vein of each leaf is raised about 1.5 units, clear of the flower. The white lines are 2 wide and the veins 1.7. The book prints きやう菊 here and きやうきく on the right page of the same frame (kyo-giku); 葉付き (with leaves) is our addition to tell the two apart. The leaves are drawn from the printed right side and the flower is the mean of its two sides, and each is mirrored. Three low short veins on the outer lobes are left out, one on the printed right side and two on the left.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 39, left page, third row, third column from the right: きやう菊 (左頁、三段目、右から三列目「きやう菊」); public domain (保護期間満了); read 2026-12-22.
+
+2 guides, 1 shapes, 7 steps.
+
 ## Layered chrysanthemum with drooping petals · 禿八重菊 (`kaburo-yae-giku`)
 
 Set the hub above the middle and draw pointed petals with two arcs meeting at each tip. Lengthen the lower petals and leave thin paper divisions where the second row shows between them.
@@ -2832,6 +2844,18 @@ The chrysanthemum lozenge inside a ring about a tenth of the diameter thick: its
 Variant: No cell of its own in the 1892 crest book: frames 39 and 40 have no chrysanthemum lozenge in a ring (39 R r2 c3 丸ニ二ッワリきく is two halved chrysanthemums in a ring, another crest). Its chrysanthemum lozenge is the package's 菊菱 kiku-bishi, measured from frame 39, left page, first row, fourth column (菊ひし), unchanged but for its size, set in the package's medium ring with the package's white inside it (rule 6). (1892年の紋帳に、この紋そのものの図はありません。39コマと40コマに、菊菱を輪に入れた図はありません（39コマ、右頁、二段目、右から三列目の「丸ニ二ッワリきく」は、二つに割った菊を輪に入れた別の紋です）。菊菱は、紋帳の「菊ひし」（39コマ、左頁、一段目、右から四列目）から測った、このパッケージの「菊菱」です。大きさだけを変え、このパッケージの中輪（ルール6）の中に、輪の内側の白を残して入れています。)
 
 45 guides, 18 shapes, 62 steps.
+
+## Embracing chrysanthemum leaves · 抱き菊の葉 (`daki-kiku-no-ha`)
+
+Two chrysanthemum leaves curve up from crossed stalks and meet at the top. Each has five lobes: the tall one at the top, two on the outside and two on the inside. White midribs run into every lobe, with side veins on both sides. The right leaf's stalk lies over the left one.
+
+交わる茎から二枚の菊の葉が立ち上がり、上で向かい合います。葉はどちらも五つに分かれます。上に長く伸びる一つと、外側の二つ、内側の二つです。どの部分にも白い主脈が通り、両側に細い葉脈が付きます。茎は右の葉のほうが上に重なります。
+
+Measured: Vectorised from the left leaf of the cell, from the middle of the printed lines, 0.55 units to a pixel of the full-size scan. The lowest inner lobe is blotted on the left, so its veins follow the printed right leaf; its tip is moved about 7 units out so that the two leaves stand apart. The printed right leaf stands up to about 8 units from ours. The white lines between the leaves are 2 wide and the veins 1.7. The last character of the label is cut in an unusual form; it is read as 葉 (leaf), which the picture shows. The left leaf is drawn and mirrored; the printed right leaf has one more fold low on its outer edge. The leaf tips touch in the print and are set 2 units apart. The printed right leaf also has a pointed tooth on the inner edge of its tall lobe and a folded tip above it, which are left out. The lobe edge above the inner curl and the curl itself are joined into one line.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 40, right page, first row, first column from the right: だききくの葉 (右頁、一段目、右から一列目「だききくの葉」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 1 shapes, 6 steps.
 
 ## Two half chrysanthemums in a circle · 丸に二つ割り菊 (`maru-ni-futatsu-wari-kiku`)
 
@@ -5950,6 +5974,72 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 165 guides, 12 shapes, 274 steps.
 
+## Peony branch round · 牡丹枝丸 (`botan-eda-maru`)
+
+The branch rises from the foot and runs round both sides, making the ring itself, thin at the lower left and broad at the right. Two leaves, and a side shoot with a small leaf under it, grow inward from it. A flower of twelve petals stands in the middle between two large leaves, and a round bud with three sepals rises behind it on a stem with a leaf and a shoot.
+
+根元から出た枝が左右に回り、それ自体が輪になります。輪は左下で細く、右で太くなります。輪からは内側へ、二枚の葉と、小さな葉の付いた小枝が出ます。中央には、大きな二枚の葉の間に十二枚の花びらの花を置き、その後ろに、葉と小枝の付いた茎と、三枚のがくの付いた丸いつぼみを立てます。
+
+Note: The outer edge of the ring is one compass circle, where the print wavers by a few units. (輪の外側はコンパスの円一つです。紋帳の輪郭は少しゆれています。)
+
+Measured: Vectorised from the middle of the printed lines, 0.63 units to a pixel of the full-size scan. Where the print closes the ring with a single line, at the lower left and the lower right, the ring is that line, 2.6 units wide. The white line in the ring at the top parts the two ends of the branch, as printed. The small leaf at the left is parted from its shoot by the printed line and joined to it at the stalk, where the print is unclear. The petals follow the printed lines, smoothed; the leaves and stems are smooth curves between their printed tips and notches. The white lines are 2 wide and the veins 1.8.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, right page, second row, third column from the right: 牡丹枝丸 (右頁、二段目、右から三列目「牡丹枝丸」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 1 shapes, 6 steps.
+
+## Peony branch · 枝牡丹 (`eda-botan`)
+
+A full flower of twelve petals sits on a short stalk above a bent branch. Below it a broad notched leaf spreads to the left and a pointed leaf rises to the right. A third leaf shows behind the flower on the left, and a thin stem behind it carries a leaf, a side shoot and a bud. White lines part the petals and draw the veins.
+
+曲がった枝の上に、十二枚の花びらの花を短い茎で立てます。下には、切れ込みのある広い葉が左へ、先のとがった葉が右へ伸びます。花の左奥に葉がもう一枚のぞき、後ろから立つ細い茎には葉と小枝とつぼみが付きます。花びらの境と葉脈は白い線で表します。
+
+Measured: Vectorised from the middle of the printed lines, 0.63 units to a pixel of the full-size scan. The smallest circle round the ink is the layout circle. The petals follow the printed lines, smoothed; the leaves and stems are drawn as smooth curves between their printed tips and notches. The print has a thin double line under the front petal; it is left out, and the paper between the leaf and the stalk runs up to the petal's white line. The white lines are 2 wide and the veins 1.8.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, right page, fourth row, third column from the right: 枝ぼたん (右頁、四段目、右から三列目「枝ぼたん」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 1 shapes, 6 steps.
+
+## One-leaf peony branch · 枝一葉牡丹 (`eda-ichiyo-botan`)
+
+A cut branch lies at the lower right. From it a straight stem rises to an open flower of nine petals with five pointed sepals under it, and an arching stem runs left to a half-open bud with four sepals. Three narrow shoots grow where the stems leave the branch.
+
+右下に切った枝を置きます。枝からは、まっすぐな茎が立って、九枚の花びらの開いた花を付け、花の下には先のとがったがくが五枚のぞきます。もう一本の茎は左へ弓なりに伸び、四枚のがくの付いた開きかけの花を付けます。茎の分かれ目からは、細い芽が三本出ます。
+
+Measured: Vectorised from the middle of the printed lines, 0.64 units to a pixel of the full-size scan. The smallest circle round the ink is the layout circle. The petals and stems are smooth curves between the printed corners. The arching stem is nearly closed up with ink in the print and is drawn as one solid stem. The book prints the same label, 一葉ぼたん, here and beside the cell to its right (ichiyo-botan); 枝 (branch) is our addition to tell the two apart. The white lines are 2 wide. The arching stem stands up to about 3 units above the printed one near the bud, and its lower edge up to about 4 units below it beside the shoots.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, left page, second row, second column from the right: 一葉ぼたん (左頁、二段目、右から二列目「一葉ぼたん」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 1 shapes, 6 steps.
+
+## Picture peony in a thin ring · 糸輪に絵牡丹 (`itowa-ni-e-botan`)
+
+Inside a thin ring a peony stands on a straight stalk. Two broad petals and a small pointed one make the back, three petals lie on each side, and a round petal in front runs straight into the stalk. A band crosses the stalk near the foot and carries a notched leaf with five veins on each side.
+
+細い輪の中に、まっすぐな茎の牡丹を立てます。奥には広い花びら二枚と、先のとがった小さな花びらを置きます。左右には三枚ずつ花びらを重ね、手前の丸い花びらはそのまま茎につながります。茎の下のほうを帯が横切り、その両側に切れ込みのある葉を一枚ずつ付け、葉脈を五本ずつ入れます。
+
+Note: The label's ゑ is read as 絵 (picture); it may mean 枝 (branch). (紋帳の「ゑ」は「絵」と読みましたが、「枝」かもしれません。)
+
+Measured: Vectorised from the left half of the cell, from the middle of the printed lines, 0.65 units to a pixel of the full-size scan. The ring is 6.4 wide, as printed. The small pointed petal is closed on both sides; the print leaves its right tip open. The printed right leaf reaches about 7 units lower than ours. The white lines are 2 wide and the veins 1.8. The first kana of the lower word is ゑ, the same form as in 伊勢ゑび and むかひゑび on frame 43; 絵 (picture) for it is our reading. The left side is drawn and mirrored.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, left page, fourth row, second column from the right: 糸ワニゑぼたん (左頁、四段目、右から二列目「糸ワニゑぼたん」); public domain (保護期間満了); read 2026-12-22.
+
+3 guides, 2 shapes, 11 steps.
+
+## Konoe peony · 近衛牡丹 (`konoe-botan`)
+
+A flower with a dotted heart stands on a straight stem with three cut roots. On each side a bough rises from the foot, with one large leaf and a narrow leaf below, four small leaves outside and two inside. A small six-petalled flower ends each bough at the top. White lines part the leaves and draw the veins.
+
+切った根が三本あるまっすぐな茎に、点を散らした花芯を持つ花を置きます。左右には根元から枝が立ち上がります。下に大きな葉と細い葉を一枚ずつ、外側に小さな葉を四枚、内側に二枚付けます。枝の先には、六枚の花びらの小さな花を付けます。葉の境と葉脈は白い線で表します。
+
+Note: The print's two sides differ. The leaves are drawn from its right side and the flower from its left, and each is mirrored. (紋帳では左右の形がちがいます。葉は右側、花は左側をもとに、それぞれ左右対称に描いています。)
+
+Measured: Vectorised from the middle of the printed lines, 0.56 units to a pixel of the full-size scan. The right side's leaves are brought 4.5 percent nearer the stem, so that the crest is as wide as the print. The printed left leaves are set wider and stand up to about 12 units from these. The print's flower has four side petals on the left and three on the right; here it has four on each side. The heart has 22 dots, in three rows; the print's are broken and number about 20 to 24. The dark areas on either side of the stem under the flower are read as a leaf behind, with the paper showing between it and the flower. The small flower at the upper left is clotted in the print and is the right one mirrored. The two small flowers meet in the print; here they stand about 3 units apart. The white lines are 1.9 wide and the veins 1.6.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, right page, fourth row, fourth column from the right: 近衛ぼたん (右頁、四段目、右から四列目「近衛ぼたん」); public domain (保護期間満了); read 2026-12-22.
+
+2 guides, 1 shapes, 7 steps.
+
 ## Front-facing peony · 向こう牡丹 (`muko-botan`)
 
 Three pointed folds alternate with three scalloped fans. Fine white veins follow each fold, and three curved cuts divide the round centre.
@@ -5986,6 +6076,32 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 161 guides, 15 shapes, 303 steps.
 
+## Rikyū peony · 利休牡丹 (`rikyu-botan`)
+
+A large flower of five petals sits in the middle, its petals marked only by five short white lines at the edge. On each side a wide three-pointed leaf and a smaller one below it show from behind. A straight stem rises from the top to a fork with two notched leaves and ends in a round bud with sepals. Below, two stalks cross and curl up at the ends.
+
+中央に五枚の花びらの大きな花を置きます。花びらの境は、縁の五本の短い白い線だけで示します。左右の後ろから、先が三つに分かれた広い葉と、その下に小さめの葉がのぞきます。上にはまっすぐな茎が伸び、切れ込みのある葉を二枚付け、先はがくのある丸いつぼみです。下では二本の茎が交わり、先が上へ巻きます。
+
+Measured: Vectorised from the middle of the printed lines, 0.63 units to a pixel of the full-size scan. The wide side leaves are the mean of the printed pair: the left one stands about 11 units higher than the right one in the print, so each of ours stands up to about 7 units from its own. The bottom petal line is moved about 7 units to the middle, and the crossed stalks about 4 units left. The small upper leaves have three veins each, as on the printed right leaf; the left one is partly clotted. The white lines are 2 wide and the veins 1.8. The two printed halves differ: one half is drawn and mirrored, and only the crossing of the stalks keeps its over and under. The lower leaves follow the printed right leaf. The printed left side leaf has a fourth short line, which is left out.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, left page, second row, third column from the right: 利休ぼたん (左頁、二段目、右から三列目「利休ぼたん」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 1 shapes, 6 steps.
+
+## Sendai peony · 仙台牡丹 (`sendai-botan`)
+
+Two deeply lobed leaves curve up from behind a wide flower and close the circle. The flower has six petals on each side, a dotted heart, a front petal with two slots, and a low petal with a wavy fold at the foot. At the top a short stem from each leaf ends in a small pointed bud, and the two meet in the middle.
+
+幅の広い花の後ろから、深い切れ込みのある葉が二枚、左右に立ち上がって円を作ります。花は左右に六枚ずつの花びらと、点を散らした花芯、二つの切れ込みのある手前の花びら、波形の折り返しのある下の花びらでできています。上では、それぞれの葉から出た短い茎の先に、とがった小さなつぼみが付き、中央で向かい合います。
+
+Note: The print's two leaves differ in outline. The left half is drawn and mirrored. (紋帳では左右の葉の形がちがいます。ここでは左半分を描き、左右対称にしています。)
+
+Measured: Vectorised from the left half of the cell, from the middle of the printed lines, 0.64 units to a pixel of the full-size scan. The flower stands about 9 pixels of the picture right of the leaves' middle in the left half and is moved by 3 units to share one middle line; the printed right leaf stands up to about 12 units higher and further out. The heart has 16 dots; the print has 15 or 16. The buds are clotted in the print: six pointed sepals are read there, and a pale petal that joins the other bud's. The print's petal edges are finely waved; here they are smoothed to plain curves, except the front petal's top and the fold at the foot. The white lines are 2 wide and the veins 1.9.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, left page, first row, second column from the right: 仙台ぼたん (左頁、一段目、右から二列目「仙台ぼたん」); public domain (保護期間満了); read 2026-12-22.
+
+2 guides, 1 shapes, 7 steps.
+
 ## Back-view peony · 裏牡丹 (`ura-botan`)
 
 Four broad lobes turn round a pointed calyx. Fine arcing veins fan out along each lobe, and small outer lobes show through the gaps. A curved white cut marks the calyx stalk.
@@ -6009,6 +6125,32 @@ Measured: The うら唐牡丹びし of the 1892 crest book (frame 9, left page, 
 Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, left page, fourth row, first column from the right: うら唐牡丹びし (左頁、四段目、右から一列目「うら唐牡丹びし」); public domain (保護期間満了); read 2026-12-22.
 
 1 guides, 1 shapes, 6 steps.
+
+## Peony leaves in a round · 葉牡丹 (`ha-botan`)
+
+Three cut stems stand at equal thirds, each with its cut end toward the open middle. Two arms leave each stem and curl to rounded ends, and a three-pointed leaf with three white veins grows on either side. Going round clockwise, each stem lies over the one before it: one of its two arms passes over that stem's arm, and the other passes under the next stem's. Where two arms cross, their ends curl round and almost meet.
+
+切った茎を三方に等しく並べ、切り口を空いた中央へ向けます。それぞれの茎から二本の枝が左右に出て、丸い先を内側へ巻きます。茎の両わきには、先が三つに分かれた葉を一枚ずつ付け、白い葉脈を三本入れます。時計回りに見て、それぞれの茎は一つ前の茎の上に重なります。二本の枝のうち一本が前の茎の枝の上を通り、もう一本は次の茎の枝の下を通ります。重なるところでは、二本の枝の先が巻いて向かい合い、触れそうになります。
+
+Note: The print's three stems and six leaves differ a little. Here one stem, the same on both sides, is turned three times. (紋帳では三つの茎と六枚の葉の形が少しずつちがいます。ここでは左右対称の茎を一つ作り、三方に回しています。)
+
+Measured: The middle of the crest is the mean of the three stem ends, 0.66 units to a pixel of the full-size scan. The arms are one band 8.5 units wide, the mean of the printed pairs of lines, with round ends; the print's ends are cut a little squarer and hook inward. At each crossing the two ends stand 2 units apart; in the print they touch at two crossings and stand about 2 units apart at the third. The lower arm and lower leaf of the left stem are the model. The turned stems stand up to about 7 units from the printed ones, and the hooks up to about 10. The white lines are 1.8 to 2 wide.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, left page, first row, third column from the right: 葉ぼたん (左頁、一段目、右から三列目「葉ぼたん」); public domain (保護期間満了); read 2026-12-22.
+
+4 guides, 3 shapes, 13 steps.
+
+## Facing peonies · 向かい牡丹 (`mukai-botan`)
+
+Two peonies of twelve petals face each other across an open middle. Each grows on a short stalk from a thin ring, with one leaf curving up and one curving down along the ring. A white line beside the ring is the leaves' midrib, and side veins run in from it.
+
+十二枚の花びらの牡丹が二つ、空いた中央をはさんで向かい合います。花はどちらも、細い輪から出た短い茎に付きます。茎の上と下には葉が一枚ずつ、輪に沿って伸びます。輪のすぐ内側の白い線は葉の主脈で、そこから細い葉脈が入ります。
+
+Measured: Vectorised from the left half of the cell, from the middle of the printed lines, 0.65 units to a pixel of the full-size scan. The ring is the one printed line, 3.2 units wide, and is one true circle; the leaves lie on it, as printed. The printed right flower is set about 6 units lower and its far petals reach up to about 8 units nearer the middle. The three side veins of each leaf are kept. The white lines are 2 wide and the veins 1.8. The left side is drawn and mirrored. The petals of the printed right flower are also cut a little differently.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 9, left page, third row, third column from the right: むかひ牡丹 (左頁、三段目、右から三列目「むかひ牡丹」); public domain (保護期間満了); read 2026-12-22.
+
+2 guides, 1 shapes, 7 steps.
 
 ## Mistletoe · 寄生木 (`hoya`)
 
@@ -6849,6 +6991,18 @@ Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest 
 
 178 guides, 10 shapes, 346 steps.
 
+## Front-facing orchid · 真向き蘭 (`mamuki-ran`)
+
+An orchid seen from the front. Seven petals of different shapes spread from a round heart: one at the top is folded across, one at the left curls into a small round end, and one at the right turns over near its tip. Three curling tendrils come from the heart between them, at the upper left, the upper right and the foot. The two sides are not alike.
+
+正面から見た蘭です。丸い花芯から、形のちがう七枚の花びらが広がります。上の一枚は途中で折れ、左の一枚は先が小さく丸まり、右の一枚は先の近くで裏返ります。左上、右上、下には、先の巻いたひげが花びらの間から出ます。左右は同じ形ではありません。
+
+Measured: Vectorised from the middle of the printed lines, 0.57 units to a pixel of the full-size scan, and drawn as smooth curves. The smallest circle round the ink is the layout circle. The heart is one true circle. The specks round the flower in the print are left out, and so is a small knob on the turned-over petal at the right. The white lines are 2 wide. The thin strip beside the upper left tendril ends about 5 units sooner than in the print.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, right page, third row, fourth column from the right: 真向らん (右頁、三段目、右から四列目「真向らん」); public domain (保護期間満了); read 2026-12-22.
+
+1 guides, 1 shapes, 6 steps.
+
 ## Orchid round · 蘭の丸 (`ran-no-maru`)
 
 Five straight or curved orchid leaves and three flowers rise from attached stems within a fine ring.
@@ -6860,6 +7014,18 @@ Measured: The leaf poses, flowers, stem curls and the thin ring were measured fr
 Measured from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, first row, first column from the right: 蘭の丸 (左頁、一段目、右から一列目「蘭の丸」); public domain (保護期間満了); read 2026-11-27.
 
 204 guides, 26 shapes, 387 steps.
+
+## Three orchids · 三つ蘭 (`mitsu-ran`)
+
+Three orchids stand at equal thirds on short stalks round a small disc. Each has a bud with a lens-shaped opening, two pointed coverings round it, and two leaves on each side. Three long leaves, each with a midrib, fill the spaces between the flowers.
+
+小さな円のまわりに、短い茎の付いた蘭の花を三方に等しく並べます。花はどれも、細長いすき間のあるつぼみを、先のとがった花びらで二重に包み、左右に葉を二枚ずつ付けます。花と花の間には、中央に葉脈の通った長い葉を一枚ずつ置きます。
+
+Measured: Vectorised from the middle of the printed lines, 0.58 units to a pixel of the full-size scan. One flower and one long leaf, the same on both sides, are the mean of the printed ones and are turned by exact thirds; leaf tips stand up to about 11 units from the print, most on the upper flower and the lower right. The white lines are 2 wide. The label reads 三ッらん (three orchids): the first character has three strokes. The lower two printed flowers agree and are the model; the upper one has a round covering and two separate leaves above it. The printed midribs run the full length of the long leaves; ours stop short at both ends.
+
+Drawn from 伊呂波分新撰紋帳 (Iroha-wake shinsen monchō (a new crest book in syllabary order), ed. Inoue Katsugorō, Kunshidō, 1892), [NDL 780550](https://dl.ndl.go.jp/pid/780550), frame 24, left page, second row, first column from the right: 三ッらん (左頁、二段目、右から一列目「三ッらん」); public domain (保護期間満了); read 2026-12-22.
+
+5 guides, 4 shapes, 17 steps.
 
 ## Bamboo grass and gentian · 笹竜胆 (`sasa-rindo`)
 
