@@ -6,7 +6,7 @@ export default {
     "botan-eda-maru": "Rama de peonía en círculo",
     "sendai-botan": "Peonía de Sendai",
     "konoe-botan": "Peonía Konoe",
-    "rikyu-botan": "Peonía de Rikyu",
+    "rikyu-botan": "Peonía de Rikyū",
     "mitsu-ran": "Tres orquídeas",
     "mamuki-ran": "Orquídea de frente",
     "mukai-botan": "Peonías enfrentadas",

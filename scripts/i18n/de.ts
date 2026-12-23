@@ -6,7 +6,7 @@ export default {
     "botan-eda-maru": "Pfingstrosenzweig im Rund",
     "sendai-botan": "Sendai-Pfingstrose",
     "konoe-botan": "Konoe-Pfingstrose",
-    "rikyu-botan": "Rikyu-Pfingstrose",
+    "rikyu-botan": "Rikyū-Pfingstrose",
     "mitsu-ran": "Drei Orchideen",
     "mamuki-ran": "Orchidee, frontal",
     "mukai-botan": "Einander zugewandte Pfingstrosen",
