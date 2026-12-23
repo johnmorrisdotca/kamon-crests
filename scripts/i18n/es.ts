@@ -724,6 +724,7 @@ export default {
     "sayu-no-mukai-cho": "Mariposas enfrentadas a izquierda y derecha",
     "genji-cho": "Mariposa Genji",
     "mitsu-yose-cho": "Tres mariposas reunidas",
+    "takebe-cho": "Mariposas de los Takebe",
     "hoso-daki-tsuno": "Astas delgadas abrazadas",
     "chigai-tsuno": "Astas cruzadas",
     "maru-ni-daki-tsuno": "Astas abrazadas en un círculo",

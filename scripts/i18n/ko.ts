@@ -724,6 +724,7 @@ export default {
     "sayu-no-mukai-cho": "좌우로 마주 보는 나비",
     "genji-cho": "겐지 나비",
     "mitsu-yose-cho": "모인 나비 셋",
+    "takebe-cho": "다케베 나비",
     "hoso-daki-tsuno": "가늘게 감싸 안은 뿔",
     "chigai-tsuno": "엇갈린 뿔",
     "maru-ni-daki-tsuno": "원 안에 감싸 안은 뿔",

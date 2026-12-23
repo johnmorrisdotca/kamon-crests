@@ -724,6 +724,7 @@ export default {
     "sayu-no-mukai-cho": "Papillons face à face, à gauche et à droite",
     "genji-cho": "Papillon genji",
     "mitsu-yose-cho": "Trois papillons rassemblés",
+    "takebe-cho": "Papillons des Takebe",
     "hoso-daki-tsuno": "Bois enlacés, fins",
     "chigai-tsuno": "Bois croisés",
     "maru-ni-daki-tsuno": "Bois enlacés dans un cercle",

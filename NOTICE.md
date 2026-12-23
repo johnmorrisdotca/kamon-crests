@@ -1717,3 +1717,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 筒守 (`tsutsu-mamori`) was measured from [frame 31 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/31) (left page, second row, fourth column from the right, つゝまもり), read on 2026-12-22. 1892年の紋帳31コマ（左頁、二段目、右から四列目「つゝまもり」）を2026年12月22日に読み、寸法を測りました。
 
 花入り三つ亀甲崩し (`hanairi-mitsu-kikko-kuzushi`) was measured from [frame 41 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/41) (right page, third row, first column from the right, 三ッきつかうくづし), read on 2026-12-22. 1892年の紋帳41コマ（右頁、三段目、右から一列目「三ッきつかうくづし」）を2026年12月22日に読み、寸法を測りました。
+
+建部蝶 (`takebe-cho`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (right page, fourth row, first column from the right, 建部てふ), read on 2026-12-22. 1892年の紋帳34コマ（右頁、四段目、右から一列目「建部てふ」）を2026年12月22日に読み、寸法を測りました。

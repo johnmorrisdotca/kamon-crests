@@ -724,6 +724,7 @@ export default {
     "sayu-no-mukai-cho": "Schmetterlinge, links und rechts einander zugewandt",
     "genji-cho": "Genji-Schmetterling",
     "mitsu-yose-cho": "Drei zusammengerückte Schmetterlinge",
+    "takebe-cho": "Takebe-Schmetterlinge",
     "hoso-daki-tsuno": "Schlanke, sich umarmende Geweihe",
     "chigai-tsuno": "Gekreuzte Geweihe",
     "maru-ni-daki-tsuno": "Sich umarmende Geweihe im Kreis",

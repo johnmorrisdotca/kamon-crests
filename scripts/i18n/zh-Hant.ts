@@ -724,6 +724,7 @@ export default {
     "sayu-no-mukai-cho": "左右相對的蝴蝶",
     "genji-cho": "源氏蝴蝶",
     "mitsu-yose-cho": "相聚的三隻蝴蝶",
+    "takebe-cho": "建部蝴蝶",
     "hoso-daki-tsuno": "纖細相抱的鹿角",
     "chigai-tsuno": "交叉的鹿角",
     "maru-ni-daki-tsuno": "圓框內相抱的鹿角",
