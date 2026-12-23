@@ -1711,3 +1711,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 糸輪に重ね山道 (`itowa-ni-kasane-yamamichi`) was measured from [frame 29 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/29) (right page, first row, first column from the right, 糸ワかさね山みち), read on 2026-12-23. 1892年の紋帳29コマ（右頁、一段目、右から一列目「糸ワかさね山みち」）を2026年12月23日に読み、図から寸法を取りました。
 
 追いかけ丁子 (`oikake-choji`) was vectorised from [frame 12 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/12) (right page, second row, third column from the right, おひかけちやうじ), read on 2026-12-23. 1892年の紋帳12コマ（右頁、二段目、右から三列目「おひかけちやうじ」）を2026年12月23日に読み、図の線を描き起こしました。
+
+割り矢 (`wari-ya`) was vectorised from [frame 29 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/29) (left page, second row, third column from the right, わり矢), read on 2026-12-23. 1892年の紋帳29コマ（左頁、二段目、右から三列目「わり矢」）を2026年12月23日に読み、図の線を描き起こしました。

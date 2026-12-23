@@ -16,6 +16,7 @@ All notable changes to this project are written here. The format follows
 - **離れ雪輪 (`hanare-yukiwa`).** A broad snow ring of eighteen bumps, with six round drops at its notches and a plain round opening. Measured from frame 15 of the 1892 crest book. 十八の丸い波と六つの小さな抜きがある、幅の広い雪輪です。中央は丸く抜けています。1892年の紋帳の15コマの図から寸法を取りました。
 - **糸輪に重ね山道 (`itowa-ni-kasane-yamamichi`).** A broad zigzag path and a narrow one lie one above the other across a thin ring. Measured from frame 29 of the 1892 crest book. 細い輪の中に、太い山道と細い山道を上下に重ねて渡します。1892年の紋帳の29コマの図から寸法を取りました。
 - **追いかけ丁子 (`oikake-choji`).** Three bent cloves follow one another in a circle. Vectorised from frame 12 of the 1892 crest book. 曲がった丁子が三つ、追いかけ合うように円く並びます。1892年の紋帳の12コマから描き起こしました。
+- **割り矢 (`wari-ya`).** Two half-feathered arrows with bent shafts cross, their feathers barred in three places. Vectorised from frame 29 of the 1892 crest book. 羽根が片側だけの曲がった矢を二本交差させ、羽根の三か所に線を入れます。1892年の紋帳の29コマから描き起こしました。
 
 ### Fixed
 
