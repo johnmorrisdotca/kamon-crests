@@ -1707,3 +1707,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 葉牡丹（五つ葉） (`yo-botan`) was measured from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (left page, third row, first column from the right, えうぼたん (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳9コマ（左頁、三段目、右から一列目「えうぼたん」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
 
 五つ桜碇 (`itsutsu-sakura-ikari`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, fourth row, first column from the right, 五ツ桜いかり (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳7コマ（左頁、四段目、右から一列目「五ツ桜いかり」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+
+角畳み三つ碇 (`kaku-datami-mitsu-ikari`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, third row, first column from the right, かくだゝみ三ツいかり (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳7コマ（左頁、三段目、右から一列目「かくだゝみ三ツいかり」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
