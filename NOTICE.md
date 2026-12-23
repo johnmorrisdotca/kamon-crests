@@ -1711,3 +1711,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 割り抱き葉菊 (`wari-daki-ha-giku`) was vectorised from [frame 39 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/39) (left page, second row, first column from the right, わりだきはぎく), read on 2026-12-23. 1892年の紋帳39コマ（左頁、二段目、右から一列目「わりだきはぎく」）を2026年12月23日に読み、図の線を描き起こしました。
 
 菊折り枝 (`kiku-ori-eda`) was vectorised from [frame 39 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/39) (right page, second row, fourth column from the right, きくをり枝), read on 2026-12-23. 1892年の紋帳39コマ（右頁、二段目、右から四列目「きくをり枝」）を2026年12月23日に読み、図の線を描き起こしました。
+
+浮線花綾 (`fusen-hana-ryo`) was vectorised from [frame 32 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/32) (left page, second row, fourth column from the right, ふせん花りやう), read on 2026-12-23. 1892年の紋帳32コマ（左頁、二段目、右から四列目「ふせん花りやう」）を2026年12月23日に読み、図の線を描き起こしました。
