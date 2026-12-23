@@ -914,28 +914,56 @@ export const withoutGuides = (construction: Construction): Construction => {
  */
 export const stepTimes = (construction: Timing): number[] => timeline(construction).at.map((timed) => timed.t0);
 
-/**
- * Where the drawing stands, whether the guides are on or off: the number of each step that inks and the second it begins,
- * each list ending with the finished drawing (the last step, and the whole time). The same place in the two lists of a
- * construction and of its `withoutGuides` is the same ink on the page.
- *
- * @param construction - A crest's construction.
- * @returns The step numbers, then the seconds, at speed 1.
- *
- * @example
- * ```ts
- * import { inkMarks, withoutGuides } from "@johnmorrisdotca/kamon-crests/animate";
- * import construction from "@johnmorrisdotca/kamon-crests/steps/janome";
- *
- * const [steps] = inkMarks(construction);
- * console.log(steps.length === inkMarks(withoutGuides(construction))[0].length); // true
- * ```
- */
-export const inkMarks = (construction: Construction): [number[], number[]] => {
+// The number of each step that inks and the second it begins, each list ending with the finished drawing.
+const marks = (construction: Construction): [number[], number[]] => {
   const times = stepTimes(construction);
   const at = construction.steps.flatMap((step, i) => (inks(step) ? [i] : []));
 
   return [[...at, construction.steps.length - 1], [...at.map((i) => times[i]), durationOf(construction)]];
+};
+
+/**
+ * The step of one construction with the same ink on the page as a step of another: the two are a construction and its
+ * `withoutGuides`, either way round, so that a drawing held on a step stays put when the guides are switched.
+ *
+ * @param from - The construction the step is of.
+ * @param to - The construction to find it in.
+ * @param step - A step of `from`, or -1 for the empty page.
+ * @returns A step of `to`, or -1 where nothing is inked yet.
+ *
+ * @example
+ * ```ts
+ * import { sameStep, withoutGuides } from "@johnmorrisdotca/kamon-crests/animate";
+ * import construction from "@johnmorrisdotca/kamon-crests/steps/janome";
+ *
+ * console.log(sameStep(construction, withoutGuides(construction), 0)); // -1: a guide step inks nothing
+ * ```
+ */
+export const sameStep = (from: Construction, to: Construction, step: number): number => marks(to)[0][marks(from)[0].filter((i) => i <= step).length - 1] ?? -1;
+
+/**
+ * The second into one construction with the same ink on the page as a second into another: the two are a construction and
+ * its `withoutGuides`, either way round, so that a drawing that is playing goes on from where it is when the guides are switched.
+ *
+ * @param from - The construction the second is into.
+ * @param to - The construction to find it in.
+ * @param second - Seconds from the start of `from`, at speed 1.
+ * @returns Seconds from the start of `to`.
+ *
+ * @example
+ * ```ts
+ * import { durationOf, sameSecond, withoutGuides } from "@johnmorrisdotca/kamon-crests/animate";
+ * import construction from "@johnmorrisdotca/kamon-crests/steps/janome";
+ *
+ * const inked = withoutGuides(construction);
+ * console.log(sameSecond(construction, inked, durationOf(construction)) === durationOf(inked)); // true
+ * ```
+ */
+export const sameSecond = (from: Construction, to: Construction, second: number): number => {
+  const [a, b] = [marks(from)[1], marks(to)[1]];
+  const k = a.filter((t) => t <= second).length - 1;
+
+  return k < 0 ? 0 : b[k] + Math.min(second - a[k], (b[k + 1] ?? b[k]) - b[k]);
 };
 
 /**

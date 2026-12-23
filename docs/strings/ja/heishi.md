@@ -14,6 +14,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-heishi` name | 三つ瓶子 (みつへいし) | Three sake flasks |
 | `mitsu-heishi` construction | 幅の広い瓶子を三つ、一つを上に二つを下に置きます。上の瓶子が手前で、下の二つの口覆いがその胴の脇に来ます。 | Three broad sake flasks stand one above two, the upper one in front, the lower ones' caps beside its pouch. |
 | `mitsu-heishi` source, place | 左頁、一段目、右から四列目「三ッ瓶子」 | left page, first row, fourth column from the right: 三ッ瓶子 |
+| `itsutsu-yose-heishi` name | 五つ寄せ瓶子 (いつつよせへいし) | Five gathered sake flasks |
+| `itsutsu-yose-heishi` construction | 五つの瓶子が、底を中央へ向けて並び、中に五角形のすき間を作ります。瓶子にはそれぞれ、縁が波形で両脇に丸い巻きのある絹の覆いと、首を結ぶ二本の帯と、胴の三本のひだと、両肩の紐の輪があります。 | Five sake flasks stand foot to foot round an open five-sided middle. Each has a silk cover with scalloped edges and a round curl on each side, a neck tied with two bands, three folds down its body and a loop of cord at each shoulder. |
+| `itsutsu-yose-heishi` source, place | 左頁、四段目、右から三列目「五ッよせへいし」 | left page, fourth row, third column from the right: 五ッよせへいし |
 | `sumikiri-kaku-ni-futatsu-heishi` name | 隅切り角に二つ瓶子 (すみきりかくにふたつへいし) | Two sake flasks in a cut-corner square |
 | `sumikiri-kaku-ni-futatsu-heishi` construction | 結び紐を垂らした瓶子を二つ立て、四隅を切った八辺の枠で囲みます。 | A pair of upright tied flasks stands inside an eight-sided frame with cut corners. |
 | `sumikiri-kaku-ni-futatsu-heishi` source, place | 左頁、二段目、右から三列目「すみ切角ニ二ッへいし」 | left page, second row, third column from the right: すみ切角ニ二ッへいし |

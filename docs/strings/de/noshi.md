@@ -14,3 +14,4 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tabane-noshi` name | Gebündelte Noshi | 束ね熨斗 (たばねのし) | Bundled noshi |
 | `kasane-noshi` name | Überlagerte Noshi | 重ね熨斗 (かさねのし) | Layered noshi |
 | `noshi-no-maru` name | Noshi-Streifen im Kreis | 熨斗の丸 (のしのまる) | Noshi strips in a ring |
+| `yukiwa-ni-chigai-ori-noshi` name | Gekreuzte gefaltete Noshi im Schneering | 雪輪に違い折り熨斗 (ゆきわにちがいおりのし) | Crossed folded noshi in a snow ring |

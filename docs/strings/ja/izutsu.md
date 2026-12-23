@@ -13,6 +13,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hanagata-izutsu` name | 花形井筒 (はながたいづつ) | Flower-shaped well curb |
 | `hanagata-izutsu` construction | 縦横と斜めの井筒の材を八角形の穴のまわりに組みます。交わる材の間から角ばった端が二つずつ四か所に出て、花形の外縁になります。 | Upright and diagonal well rails alternate around an octagonal opening. Four pairs of squared ends project between the crossed rails, giving the well its flower-shaped outline. |
 | `hanagata-izutsu` source, place | 右頁、一段目、右から二列目「花形いづつ」 | right page, first row, second column from the right: 花形いづつ |
+| `izutsu-kuzushi` name | 井筒崩し (いづつくずし) | Woven well curb on point |
+| `izutsu-kuzushi` construction | 四本の太い棒を組んだ井桁を角で立て、細長い枠を二つ、直角に織り込みます。細い帯は太い棒の上と下を交互に通り、二つの枠も中央でたがいに上と下を通ります。 | A broad well curb of four crossing bars stands on its corner, and two long narrow frames are woven through it at right angles. Every narrow band goes over one bar and under the next, and the two frames pass over and under each other in the middle. |
+| `izutsu-kuzushi` source, place | 右頁、三段目、右から二列目「ゐづゝくづし」 | right page, third row, second column from the right: ゐづゝくづし |
 | `orikomi-izutsu` name | 折り込み井筒 (おりこみいづつ) | Inward-folded well curb |
 | `orikomi-izutsu` construction | 正方形の角を落とし、四つの辺の中央に切れ込みを入れます。中央は菱形に白く抜き、角の四角い折り返しへ向かう斜めの筋を四本引きます。 | Cut the corners and notch the four sides of a square. Leave a lozenge open in the centre. Rule four diagonal seams leading through the square corner folds. |
 | `orikomi-izutsu` source, place | 左頁、二段目、右から一列目「折こミ井」（寸法を測り、コンパスと定規で描いたもの） | left page, second row, first column from the right: 折こミ井 (measured, and drawn with compass and ruler) |

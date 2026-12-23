@@ -12,6 +12,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-matsuba` name | 三簇彎曲的松針 | 三つ松葉 (みつまつば) | Three curved pine needles |
 | `mitsu-matsuba-matsukasa` name | 三簇松針與松果 | 三つ松葉松笠 (みつまつばまつかさ) | Three pine needles and cones |
 | `mitsu-wari-kuro-matsu` name | 三等分的黑松 | 三つ割り黒松 (みつわりくろまつ) | Three divided black pines |
+| `mitsuwari-wakamatsu` name | 三等分的嫩松 | 三つ割り若松 (みつわりわかまつ) | Three divided young pines |
 | `mitsuyose-matsuba` name | 三簇聚攏的松針 | 三つ寄せ松葉 (みつよせまつば) | Three clustered pine needles |
 | `rokkaku-matsuba` name | 六角形松針 | 六角松葉 (ろっかくまつば) | Hexagonal pine needles |
 | `tsunagi-matsuba` name | 相連的松針 | 繋ぎ松葉 (つなぎまつば) | Linked pine needles |
@@ -23,8 +24,11 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kuro-matsu` name | 黑松 | 黒松 (くろまつ) | Black pine |
 | `maru-ni-hitotsu-matsuba` name | 圓框內的一簇松針 | 丸に一つ松葉 (まるにひとつまつば) | Single pine needle in a ring |
 | `sangai-matsu` name | 三層松 | 三階松 (さんがいまつ) | Three-tiered pine |
+| `daki-wakamatsu` name | 相抱的嫩松 | 抱き若松 (だきわかまつ) | Embracing young pines |
 | `matsuba-bishi` name | 松針菱形 | 松葉菱 (まつばびし) | Pine-needle lozenge |
 | `ori-matsuba-bishi` name | 折疊的松針菱形 | 折り松葉菱 (おりまつばびし) | Folded pine-needle lozenge |
+| `wari-wakamatsu` name | 對分的嫩松 | 割り若松 (わりわかまつ) | Split young pine |
 | `hosowa-mitsu-matsu` name | 細圈內的三株松 | 細輪三つ松 (ほそわみつまつ) | Three pines in a fine ring |
 | `chuwa-itsutsu-matsu` name | 中圈內的五株松 | 中輪五つ松 (ちゅうわいつつまつ) | Five pines in a medium ring |
 | `takewa-ni-sangai-matsu` name | 竹環內的三層松 | 竹輪に三階松 (たけわにさんがいまつ) | Tiered pine in a bamboo ring |
+| `matsuba-zuru` name | 松針鶴 | 松葉鶴 (まつばづる) | Pine-needle crane |

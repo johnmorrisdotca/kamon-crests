@@ -12,6 +12,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-matsuba` name | Drei gebogene Kiefernnadeln | 三つ松葉 (みつまつば) | Three curved pine needles |
 | `mitsu-matsuba-matsukasa` name | Drei Kiefernnadeln und Zapfen | 三つ松葉松笠 (みつまつばまつかさ) | Three pine needles and cones |
 | `mitsu-wari-kuro-matsu` name | Drei geteilte Schwarzkiefern | 三つ割り黒松 (みつわりくろまつ) | Three divided black pines |
+| `mitsuwari-wakamatsu` name | Drei geteilte junge Kiefern | 三つ割り若松 (みつわりわかまつ) | Three divided young pines |
 | `mitsuyose-matsuba` name | Drei gehäufte Kiefernnadeln | 三つ寄せ松葉 (みつよせまつば) | Three clustered pine needles |
 | `rokkaku-matsuba` name | Sechseckige Kiefernnadeln | 六角松葉 (ろっかくまつば) | Hexagonal pine needles |
 | `tsunagi-matsuba` name | Verbundene Kiefernnadeln | 繋ぎ松葉 (つなぎまつば) | Linked pine needles |
@@ -23,8 +24,11 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kuro-matsu` name | Schwarzkiefer | 黒松 (くろまつ) | Black pine |
 | `maru-ni-hitotsu-matsuba` name | Eine Kiefernnadel im Kreis | 丸に一つ松葉 (まるにひとつまつば) | Single pine needle in a ring |
 | `sangai-matsu` name | Dreistufige Kiefer | 三階松 (さんがいまつ) | Three-tiered pine |
+| `daki-wakamatsu` name | Sich umarmende junge Kiefern | 抱き若松 (だきわかまつ) | Embracing young pines |
 | `matsuba-bishi` name | Kiefernnadelraute | 松葉菱 (まつばびし) | Pine-needle lozenge |
 | `ori-matsuba-bishi` name | Gefaltete Kiefernnadelraute | 折り松葉菱 (おりまつばびし) | Folded pine-needle lozenge |
+| `wari-wakamatsu` name | Geteilte junge Kiefer | 割り若松 (わりわかまつ) | Split young pine |
 | `hosowa-mitsu-matsu` name | Drei Kiefern im dünnen Ring | 細輪三つ松 (ほそわみつまつ) | Three pines in a fine ring |
 | `chuwa-itsutsu-matsu` name | Fünf Kiefern im mittleren Ring | 中輪五つ松 (ちゅうわいつつまつ) | Five pines in a medium ring |
 | `takewa-ni-sangai-matsu` name | Dreistufige Kiefer im Bambusring | 竹輪に三階松 (たけわにさんがいまつ) | Tiered pine in a bamboo ring |
+| `matsuba-zuru` name | Kranich aus Kiefernnadeln | 松葉鶴 (まつばづる) | Pine-needle crane |

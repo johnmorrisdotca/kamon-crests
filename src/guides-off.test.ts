@@ -2,7 +2,7 @@
 // step numbers count only the steps that ink.
 import { describe, expect, it } from "vitest";
 
-import { animatedSvg, durationOf, inkMarks, stepAt, stepTimes, withoutGuides } from "./animate.js";
+import { animatedSvg, durationOf, sameStep, stepAt, stepTimes, withoutGuides } from "./animate.js";
 import type { Construction, Step } from "./animate.js";
 import { reguide } from "./element-controls.js";
 import type { Host } from "./element-controls.js";
@@ -29,7 +29,10 @@ describe("the guides off", () => {
   it("switched while playing or held, goes on with the same ink", async () => {
     const whole = await of("maru-ni-juji");
     const inked = withoutGuides(whole);
-    const [[on, a], [off, b]] = [inkMarks(whole), inkMarks(inked)];
+    // The first two inking steps, with the guides on and off.
+    const on = whole.steps.flatMap((step, i) => (HIDDEN.includes(step.op) ? [] : [i]));
+    const off = inked.steps.map((_, i) => i);
+    const [a, b] = [on.map((i) => stepTimes(whole)[i]), stepTimes(inked)];
     const switched = async (from: Construction, to: Construction, at: Partial<Host>): Promise<number> => {
       let landed = NaN;
       await reguide({ construction: from, tools, drawing: 0, stepped: null, paused: false, getAttribute: () => "maru-ni-juji", seen: () => to, draw: (_: boolean, second: number) => (landed = second), step: async (n: number) => (landed = n), ...at } as unknown as Host);
@@ -44,6 +47,7 @@ describe("the guides off", () => {
     expect(await switched(whole, inked, { stepped: on[1], at: on[1] })).toBe(off[1]);
     expect(await switched(inked, whole, { stepped: off[1], at: off[1] })).toBe(on[1]);
     expect(await switched(whole, inked, { stepped: 0, at: 0 })).toBe(-1);
+    expect(sameStep(inked, whole, -1)).toBe(-1);
     expect(await switched(inked, whole, { stepped: inked.steps.length - 1, at: inked.steps.length - 1 })).toBe(whole.steps.length - 1);
     expect(await switched(whole, inked, { stepped: whole.steps.length - 1, at: whole.steps.length - 1 })).toBe(inked.steps.length - 1);
   });

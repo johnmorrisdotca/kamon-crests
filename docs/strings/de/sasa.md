@@ -20,6 +20,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sasa-bishi` name | Zwergbambusraute | 笹菱 (ささびし) | Bamboo-grass lozenge |
 | `maru-ni-kumai-zasa-kuzushi` name | Neun stilisierte Zwergbambusblätter im Kreis | 丸に九枚笹崩し (まるにくまいざさくずし) | Stylized nine bamboo-grass leaves in a ring |
 | `rokkaku-kumai-zasa` name | Neun Zwergbambusblätter im Sechseck | 六角九枚笹 (ろっかくくまいざさ) | Nine bamboo-grass leaves in a hexagon |
+| `uwajima-zasa` name | Uwajima-Zwergbambus | 宇和島笹 (うわじまざさ) | Uwajima bamboo grass |
 | `kamei-zasa` name | Kamei-Zwergbambus | 亀井笹 (かめいざさ) | Kamei bamboo grass |
 | `maru-ni-kiri-take-zasa` name | Geschnittener Bambus und Zwergbambus im Kreis | 丸に切竹笹 (まるにきりたけざさ) | Cut bamboo and bamboo grass in a circle |
 | `uesugi-zasa` name | Uesugi-Zwergbambus | 上杉笹 (うえすぎざさ) | Uesugi bamboo grass |

@@ -12,6 +12,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-matsuba` name | Tres agujas de pino curvas | 三つ松葉 (みつまつば) | Three curved pine needles |
 | `mitsu-matsuba-matsukasa` name | Tres agujas de pino y conos | 三つ松葉松笠 (みつまつばまつかさ) | Three pine needles and cones |
 | `mitsu-wari-kuro-matsu` name | Tres pinos negros divididos | 三つ割り黒松 (みつわりくろまつ) | Three divided black pines |
+| `mitsuwari-wakamatsu` name | Tres pinos jóvenes divididos | 三つ割り若松 (みつわりわかまつ) | Three divided young pines |
 | `mitsuyose-matsuba` name | Tres agujas de pino agrupadas | 三つ寄せ松葉 (みつよせまつば) | Three clustered pine needles |
 | `rokkaku-matsuba` name | Agujas de pino hexagonales | 六角松葉 (ろっかくまつば) | Hexagonal pine needles |
 | `tsunagi-matsuba` name | Agujas de pino enlazadas | 繋ぎ松葉 (つなぎまつば) | Linked pine needles |
@@ -23,8 +24,11 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kuro-matsu` name | Pino negro | 黒松 (くろまつ) | Black pine |
 | `maru-ni-hitotsu-matsuba` name | Una aguja de pino en un círculo | 丸に一つ松葉 (まるにひとつまつば) | Single pine needle in a ring |
 | `sangai-matsu` name | Pino de tres niveles | 三階松 (さんがいまつ) | Three-tiered pine |
+| `daki-wakamatsu` name | Pinos jóvenes abrazados | 抱き若松 (だきわかまつ) | Embracing young pines |
 | `matsuba-bishi` name | Rombo de agujas de pino | 松葉菱 (まつばびし) | Pine-needle lozenge |
 | `ori-matsuba-bishi` name | Rombo de agujas de pino plegadas | 折り松葉菱 (おりまつばびし) | Folded pine-needle lozenge |
+| `wari-wakamatsu` name | Pino joven dividido | 割り若松 (わりわかまつ) | Split young pine |
 | `hosowa-mitsu-matsu` name | Tres pinos en un aro fino | 細輪三つ松 (ほそわみつまつ) | Three pines in a fine ring |
 | `chuwa-itsutsu-matsu` name | Cinco pinos en un aro medio | 中輪五つ松 (ちゅうわいつつまつ) | Five pines in a medium ring |
 | `takewa-ni-sangai-matsu` name | Pino de tres niveles en un anillo de bambú | 竹輪に三階松 (たけわにさんがいまつ) | Tiered pine in a bamboo ring |
+| `matsuba-zuru` name | Grulla de agujas de pino | 松葉鶴 (まつばづる) | Pine-needle crane |

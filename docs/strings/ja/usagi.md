@@ -11,3 +11,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-usagi` name | 三つ兎 (みつうさぎ) | Three rabbits |
 | `mitsu-usagi` construction | 三羽の兎が左を向きます。丸い背と鼻、後ろへ流れる二本の耳を弧で描きます。少しずつ高くしながら手前から順に重ね、重なりには細い白い線を残します。 | The three rabbits look left. Compass arcs describe each rounded back, nose and pair of swept ears. One rabbit stands in front of the next in a gently rising row, with a narrow white line along each overlap. |
 | `mitsu-usagi` source, place | 左頁、三段目、右から一列目「三ッうさぎ」（寸法を測り、コンパスと定規で描いたもの） | left page, row 3, first column from the right: 三ッうさぎ (measured, and drawn with compass and ruler) |
+| `nami-ni-usagi` name | 波に兎 (なみにうさぎ) | Rabbit in waves |
+| `nami-ni-usagi` construction | 巻いた波が円を作り、中の空いたところに五つのしずくが飛びます。その下に、耳を後ろへ寝かせた左向きの兎がうずくまります。 | Curling waves close into a circle, and five drops fly in the opening. A rabbit facing left crouches at the foot of the opening with its ears laid back. |
+| `nami-ni-usagi` source, place | 右頁、四段目、右から四列目「なみにうさぎ」 | right page, fourth row, fourth column from the right: なみにうさぎ |
+| `tachi-nami-ni-usagi` name | 立ち波に兎 (たちなみにうさぎ) | Rabbit in standing waves |
+| `tachi-nami-ni-usagi` construction | 高い波が左右から立ち上がり、上で内側に巻いて円を作ります。中央の兎は正面を向き、耳を左右に大きく広げ、その後ろに丸い背を見せます。 | Tall waves rise on both sides and curl in at the top to make a circle. A rabbit faces forward in the middle, with its ears spread wide and its round back behind them. |
+| `tachi-nami-ni-usagi` source, place | 左頁、一段目、右から一列目「立なみニうさぎ」 | left page, first row, first column from the right: 立なみニうさぎ |

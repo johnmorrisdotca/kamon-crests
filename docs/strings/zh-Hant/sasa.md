@@ -20,6 +20,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sasa-bishi` name | 竹葉菱形 | 笹菱 (ささびし) | Bamboo-grass lozenge |
 | `maru-ni-kumai-zasa-kuzushi` name | 圓框內變形的九片竹葉 | 丸に九枚笹崩し (まるにくまいざさくずし) | Stylized nine bamboo-grass leaves in a ring |
 | `rokkaku-kumai-zasa` name | 六角形內的九片竹葉 | 六角九枚笹 (ろっかくくまいざさ) | Nine bamboo-grass leaves in a hexagon |
+| `uwajima-zasa` name | 宇和島竹葉 | 宇和島笹 (うわじまざさ) | Uwajima bamboo grass |
 | `kamei-zasa` name | 龜井竹葉 | 亀井笹 (かめいざさ) | Kamei bamboo grass |
 | `maru-ni-kiri-take-zasa` name | 圓框內的截竹與竹葉 | 丸に切竹笹 (まるにきりたけざさ) | Cut bamboo and bamboo grass in a circle |
 | `uesugi-zasa` name | 上杉竹葉 | 上杉笹 (うえすぎざさ) | Uesugi bamboo grass |

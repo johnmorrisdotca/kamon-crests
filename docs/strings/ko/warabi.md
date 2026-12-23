@@ -10,4 +10,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-warabi` name | 고사리꽃 | 花蕨 (はなわらび) | Bracken blossom |
 | `hosowa-ni-hana-warabi` name | 가는 고리 안의 고사리꽃 | 細輪に花蕨 (ほそわにはなわらび) | Bracken blossom in a thin ring |
 | `maru-ni-hana-warabi` name | 원 안의 고사리꽃 | 丸に花蕨 (まるにはなわらび) | Bracken blossom in a circle |
+| `katate-warabi-maru` name | 한 손 모양 고사리의 원형 | 片手蕨丸 (かたてわらびまる) | One-hand bracken roundel |
 | `mitsuwari-warabi` name | 삼등분한 고사리 | 三つ割り蕨 (みつわりわらび) | Three-part bracken |

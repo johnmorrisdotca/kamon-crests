@@ -8,6 +8,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `izutsu` description | Die Grundform dieser Familie ist „Brunneneinfassung“. Motive: Bauwerk. | この系統の基本の紋は「井筒」です。題材は建物です。 | The base crest of this family is “Well curb”. Motifs: Building. |
 | `izutsu` name | Brunneneinfassung | 井筒 (いづつ) | Well curb |
 | `hanagata-izutsu` name | Blütenförmige Brunneneinfassung | 花形井筒 (はながたいづつ) | Flower-shaped well curb |
+| `izutsu-kuzushi` name | Verflochtene Brunneneinfassung auf der Spitze | 井筒崩し (いづつくずし) | Woven well curb on point |
 | `orikomi-izutsu` name | Nach innen gefaltete Brunneneinfassung | 折り込み井筒 (おりこみいづつ) | Inward-folded well curb |
 | `orikumi-i` name | Verbundene gefaltete Brunneneinfassung | 折り組み井 (おりくみい) | Joined folded well curb |
 | `sumitate-hoso-izutsu` name | Schlanke Brunneneinfassung über Eck | 隅立て細井筒 (すみたてほそいづつ) | Thin well curb on point |
