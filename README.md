@@ -290,9 +290,9 @@ import "@johnmorrisdotca/kamon-crests/jsx";
 export const Crest = ({ id }: { id: string }) => <kamon-crest crest={id} size="96" animate />;
 ```
 
-The second import is types only and is yours to add: it declares `<kamon-crest>` in React's JSX types (React 18.3 or 19 types), with `animate`, `loop` and `controls` as booleans, so a misspelt attribute is an error. Without it nothing is declared, so it cannot clash with a declaration your app already has. Import the package's `/element/define` as well and `document.querySelector("kamon-crest")` is typed as `KamonCrestElement`. `animate={false}` and the other switches set to `false` are off: React 18 writes them as the text "false", and the element reads that as off. A `ref` gives the element, and its events (`kamon-end`, `kamon-error` and the others) are listened for with `addEventListener`, as React 18 has no `on` prop for them; React 19 also takes them as props (`onkamon-end`).
+The second import adds `<kamon-crest>` to React's JSX types; [React, Vue, Svelte and Angular](./docs/guides/frameworks.md) says more.
 
-2番目のインポートは型だけを読み込みます。自分のコードに追加すると、React の JSX 型（React 18.3 または 19 の型）に `<kamon-crest>` が宣言され、`animate`、`loop`、`controls` が真偽値になるので、属性名の入力間違いはエラーになります。追加しなければ何も宣言されず、アプリに既存の宣言があっても衝突しません。このパッケージの `/element/define` もインポートすると、`document.querySelector("kamon-crest")` の型は `KamonCrestElement` になります。`animate={false}` など、切り替えを `false` にするとオフになります。React 18 は文字列の「false」を書き出し、要素はそれをオフと読み取ります。`ref` で要素を取得できます。React 18 には `kamon-end` や `kamon-error` などに対応する `on` プロパティがないので、`addEventListener` でイベントを受け取ります。React 19 では `onkamon-end` のようにプロパティでも渡せます。
+2番目のインポートは、React の JSX の型に `<kamon-crest>` を加えます。詳しくは[フレームワークで使う](./docs/guides/ja/frameworks.md)をご覧ください。
 
 ### 7. In Vue / Vue で使う
 
@@ -344,9 +344,9 @@ The package guide explains [crest colour, background, and ring weights](./docs/g
 
 ## Accessibility / アクセシビリティ
 
-The element is `role="img"` with an `aria-label` of the crest's name in English or Japanese (by `lang`), or of its `label`; with `controls` on a crest that is animated it holds buttons and a slider, so it is `role="group"` instead (`controls` on a still crest draws no controls and leaves it `role="img"`), and the controls are labelled in the element's language. The construction animation is SVG and CSS only; a reader whose system asks for less motion is shown the finished crest at once, and the element then draws no animation. A crest drawn through `paint()` with a `title` carries a `<title>` and `role="img"`. The demo's controls are buttons of 44 pixels or more, in a row. A few small folds hide settings until asked for (a crest card's Options and Parts, the Build page's Options, and the catalogue's filters); each is a button with `aria-expanded`, and nothing else is folded away.
+The element is an image named after its crest, and a reader who asks for less motion sees the finished crest at once. [Accessibility](./docs/guides/accessibility.md) has the rest.
 
-要素は `role="img"` を持ち、`aria-label` には `lang` に応じた英語または日本語の家紋名か、指定された `label` が入ります。動く家紋に `controls` を付けると、ボタンとスライダーが付くので `role="group"` になり、操作部には要素と同じ言語のラベルが付きます。静止した家紋では `controls` を付けても操作部は出ず、`role="img"` のままです。作図アニメーションは SVG と CSS だけで動きます。端末で動きを減らす設定を選んでいる場合、要素はアニメーションを再生せず、完成した家紋をすぐに表示します。`paint()` に `title` を指定して描いた家紋には、`<title>` と `role="img"` が付きます。デモの操作部には44ピクセル以上のボタンが一列に並びます。家紋カードの「オプション」と「部品」、組み立てページの「オプション」、家紋一覧の絞り込みは、開くまで内容を折りたたんでいます。それぞれ `aria-expanded` が付いたボタンで開けます。ほかに折りたたんでいるものはありません。
+要素は家紋の名前を持つ画像として読み上げられます。動きを減らす設定では、完成した家紋をすぐに表示します。詳しくは[アクセシビリティ](./docs/guides/ja/accessibility.md)をご覧ください。
 
 ## Browser support / 対応ブラウザー
 
@@ -356,26 +356,9 @@ Any current browser: the element needs custom elements, `IntersectionObserver` i
 
 ## Languages / 対応言語
 
-English and Japanese are in `/manifest`. Six more languages have an entry each: `/i18n/fr`, `/i18n/de`, `/i18n/es`, `/i18n/ko`, `/i18n/zh-Hans` and `/i18n/zh-Hant`.
+English and Japanese are in `/manifest`; French, German, Spanish, Korean and both kinds of Chinese have an entry each. [Languages](./docs/guides/languages.md) says what each holds.
 
-英語と日本語は `/manifest` にあります。ほかの6言語には、それぞれ専用のエントリーがあります。`/i18n/fr`、`/i18n/de`、`/i18n/es`、`/i18n/ko`、`/i18n/zh-Hans`、`/i18n/zh-Hant` です。
-
-```ts
-import type { CrestId } from "@johnmorrisdotca/kamon-crests";
-import { CHAPTER_NAMES, CREST_DESCRIPTIONS, CREST_NAMES, MOTIF_FAMILY_DESCRIPTIONS, MOTIF_FAMILY_NAMES, TAG_NAMES } from "@johnmorrisdotca/kamon-crests/i18n/fr";
-
-const id: CrestId = "mitsuba-aoi";
-console.log(CREST_NAMES[id], CREST_DESCRIPTIONS["daki-basho"]);
-console.log(MOTIF_FAMILY_NAMES.aoi, MOTIF_FAMILY_DESCRIPTIONS.aoi, CHAPTER_NAMES.plants, TAG_NAMES.bird);
-```
-
-Each entry covers every crest name, motif family name and description, chapter and tag, and has a short description for only the crests listed in [`scripts/i18n/descriptions.ts`](./scripts/i18n/descriptions.ts). It has nothing for houses or construction notes. An id that has since been renamed is not resolved there: look it up in `RENAMED_IDS` from `/manifest` first. `CREST_NAMES` and `CREST_DESCRIPTIONS` are keyed by `CrestId`, and `CrestRecord.id` is a `string`, so check it with `isCrestId` before using it as a key.
-
-各エントリーには、すべての家紋名、図柄の系統の名前と説明、分類、タグが入っています。短い説明があるのは、[`scripts/i18n/descriptions.ts`](./scripts/i18n/descriptions.ts) に載っている家紋だけです。家や作図の説明はありません。以前の ID はここでは使えないので、先に `/manifest` の `RENAMED_IDS` で調べてください。`CREST_NAMES` と `CREST_DESCRIPTIONS` のキーは `CrestId` です。`CrestRecord.id` は `string` なので、キーに使う前に `isCrestId` で確かめてください。
-
-The types of the tables (`LocaleTables` and one for each table), `LocaleLanguage` and `LOCALE_LANGUAGES` come from `/manifest`. Step captions, part names and player controls also support these languages. A crest's read-out name uses English or Japanese. The [review sheets](./docs/strings/README.md) show the strings by family and list changes since the last release. The translations are awaiting native review.
-
-表の型（`LocaleTables` と各表の型）、`LocaleLanguage`、`LOCALE_LANGUAGES` は `/manifest` から読み込みます。手順の説明、部品名、再生の操作部も、これらの言語に対応しています。読み上げ用の家紋名は英語か日本語です。[確認用の一覧](./docs/strings/README.md)では、文言を系統ごとに見られ、前回のリリースからの変更も分かります。翻訳はまだ母語話者の確認を受けていません。
+英語と日本語は `/manifest` にあります。フランス語、ドイツ語、スペイン語、韓国語、2種類の中国語には専用のエントリーがあります。内容は[対応言語](./docs/guides/ja/languages.md)をご覧ください。
 
 ## Roadmap / 今後の予定
 
@@ -415,84 +398,142 @@ The traditional designs belong to no one, and every drawing in this package is m
 ### The family / 関連パッケージ
 
 <!-- family:start (made by kazoku-family-readme from @johnmorrisdotca/kazoku-ui/family-template; change that, not this) -->
-Kamon Crests is one of forty-three packages, each made for the same site, each at
-[github.com/johnmorrisdotca](https://github.com/johnmorrisdotca) or [github.com/spxis](https://github.com/spxis). The code of every one is MIT.
+Kamon Crests is one of forty-seven packages, each made for the same site, each at
+[github.com/johnmorrisdotca](https://github.com/johnmorrisdotca) or [github.com/spxis](https://github.com/spxis). Each is MIT unless it says otherwise.
 
-**Games — board**
+Kamon Crests は、同じサイトのために作られた 47 個のパッケージの一つです。どのパッケージも上の2か所のいずれかにあります。特に書かれていなければ、ライセンスは MIT です。
+
+**Games — board / ボードゲーム**
 
 - [Domino](https://github.com/johnmorrisdotca/domino) (ドミノ), [demo](https://johnmorrisdotca.github.io/domino/): dominoes and Mexican Train.
+  ドミノと Mexican Train。
 - [Gunjin](https://github.com/johnmorrisdotca/gunjin) (軍人), [demo](https://johnmorrisdotca.github.io/gunjin/): hidden-rank strategy games.
+  駒の階級を隠して遊ぶ戦略ゲーム。
 - [Narabe](https://github.com/johnmorrisdotca/narabe) (並べ), [demo](https://johnmorrisdotca.github.io/narabe/): abstract board games, one engine.
+  アブストラクトなボードゲームを一つのエンジンで。
 - [Sugoroku](https://github.com/johnmorrisdotca/sugoroku) (双六), [demo](https://johnmorrisdotca.github.io/sugoroku/): backgammon and its variants.
+  バックギャモンとその派生ルール。
 - [Tenka](https://github.com/johnmorrisdotca/tenka) (天下), [demo](https://johnmorrisdotca.github.io/tenka/): world conquest on a real map.
+  実際の地図で世界を征服。
 
-**Games — cards & tiles**
+**Games — cards & tiles / カードと牌のゲーム**
 
 - [Fuda Cards](https://github.com/johnmorrisdotca/fuda-cards) (札), [demo](https://johnmorrisdotca.github.io/fuda-cards/): collectible card frames.
+  コレクション用のカード枠。
 - [Hitotsu](https://github.com/johnmorrisdotca/hitotsu) (一つ), [demo](https://johnmorrisdotca.github.io/hitotsu/): a colour-card shedding game.
+  色つきのカードを出し切るゲーム。
 - [Jarajara](https://github.com/johnmorrisdotca/jarajara) (ジャラジャラ), [demo](https://johnmorrisdotca.github.io/jarajara/): mahjong tiles as SVG.
+  SVG の麻雀牌。
 - [Kumimoji](https://github.com/johnmorrisdotca/kumimoji) (組み文字), [demo](https://johnmorrisdotca.github.io/kumimoji/): a crossword tile race.
+  文字タイルをクロスワードのように並べて速さを競うゲーム。
 - [Toranpu](https://github.com/johnmorrisdotca/toranpu) (トランプ), [demo](https://johnmorrisdotca.github.io/toranpu/): playing cards and solitaires.
+  トランプとソリティア。
 
-**Games — puzzles**
+**Games — puzzles / パズルゲーム**
 
 - [Houseki](https://github.com/johnmorrisdotca/houseki) (宝石), [demo](https://johnmorrisdotca.github.io/houseki/): gem matching puzzles.
+  宝石をそろえるパズル。
 - [Jirai](https://github.com/johnmorrisdotca/jirai) (地雷), [demo](https://johnmorrisdotca.github.io/jirai/): minesweeper with no guessing.
+  当てずっぽうに頼らず解けるマインスイーパー。
 - [Karakuri](https://github.com/johnmorrisdotca/karakuri) (からくり), [demo](https://johnmorrisdotca.github.io/karakuri/): eight hyper-casual puzzles.
+  手軽に遊べる8種類のパズル。
 - [Kazu](https://github.com/johnmorrisdotca/kazu) (数), [demo](https://johnmorrisdotca.github.io/kazu/): Sudoku and other number puzzles.
+  数独などの数字パズル。
 - [Kyuubu](https://github.com/johnmorrisdotca/kyuubu) (キューブ), [demo](https://johnmorrisdotca.github.io/kyuubu/): a turning cube, 2×2 to 7×7.
+  回して遊ぶキューブ（2×2〜7×7）。
 - [Meikyuu](https://github.com/johnmorrisdotca/meikyuu) (迷宮), [demo](https://johnmorrisdotca.github.io/meikyuu/): mazes on many grids.
+  さまざまな形のマスで作る迷路。
 - [Suido](https://github.com/johnmorrisdotca/suido) (水道), [demo](https://johnmorrisdotca.github.io/suido/): a pipe puzzle.
+  パイプをつなぐパズル。
 - [Tobiishi](https://github.com/johnmorrisdotca/tobiishi) (飛び石), [demo](https://johnmorrisdotca.github.io/tobiishi/): peg solitaire.
+  ペグ・ソリティア。
 - [Tsunagi](https://github.com/johnmorrisdotca/tsunagi) (繋ぎ), [demo](https://johnmorrisdotca.github.io/tsunagi/): a line-joining logic puzzle.
+  線をつなぐ論理パズル。
 
-**Games — dice & random**
+**Games — dice & random / ダイスと乱数**
 
 - [Korokoro](https://github.com/johnmorrisdotca/korokoro) (コロコロ), [demo](https://johnmorrisdotca.github.io/korokoro/): dice and their odds.
+  ダイスと出目の確率。
 - [Tane](https://github.com/johnmorrisdotca/tane) (種), [demo](https://johnmorrisdotca.github.io/tane/): seeded random numbers.
+  シード値で再現できる乱数。
 
-**Language**
+**Language / ことばと文字**
 
 - [Bushu](https://github.com/johnmorrisdotca/bushu) (部首), [demo](https://johnmorrisdotca.github.io/bushu/): find a kanji by its parts.
+  漢字を部分から探す。
 - [Hikidashi](https://github.com/johnmorrisdotca/hikidashi) (引き出し), [demo](https://johnmorrisdotca.github.io/hikidashi/): small Japanese text tools.
+  日本語の文章に使える小さなツール。
 - [Jisho](https://github.com/johnmorrisdotca/jisho) (辞書), [demo](https://johnmorrisdotca.github.io/jisho/): Japanese words and kanji.
+  日本語の単語と漢字。
 - [Kotoba](https://github.com/johnmorrisdotca/kotoba) (言葉), [demo](https://johnmorrisdotca.github.io/kotoba/): word lists and word-game rules.
+  単語リストとことば遊びのルール。
 - [Nanori](https://github.com/johnmorrisdotca/nanori) (名乗り), [demo](https://johnmorrisdotca.github.io/nanori/): Japanese names for test data.
+  テストデータ用の日本人の名前。
 
 **Space Program X**
 
 - [Chikyu Earth](https://github.com/johnmorrisdotca/chikyu-earth) (地球), [demo](https://johnmorrisdotca.github.io/chikyu-earth/): a line-drawn globe.
+  線画の地球儀。
 - [Hoshi Stars](https://github.com/johnmorrisdotca/hoshi-stars) (星), [demo](https://johnmorrisdotca.github.io/hoshi-stars/): stars, constellations and sky maps.
+  恒星、星座、星図。
 - [Uchusen Rockets](https://github.com/johnmorrisdotca/uchusen-rockets) (宇宙船), [demo](https://johnmorrisdotca.github.io/uchusen-rockets/): rockets as drawings and 3D.
+  ロケットの図と3D表示。
 - [Wakusei Planets](https://github.com/johnmorrisdotca/wakusei-planets) (惑星), [demo](https://johnmorrisdotca.github.io/wakusei-planets/): the Sun, planets and moons.
+  太陽、惑星、衛星。
 
-**Geography & data**
+**Geography & data / 地理とデータ**
 
-- [address-plus](https://github.com/johnmorrisdotca/address-plus) (アドレスプラス), [demo](https://johnmorrisdotca.github.io/address-plus/): addresses in seven countries.
+- [Address Plus](https://github.com/johnmorrisdotca/address-plus) (アドレスプラス), [demo](https://johnmorrisdotca.github.io/address-plus/): addresses in seven countries.
+  7か国の住所。
 - [Chizu](https://github.com/johnmorrisdotca/chizu) (地図), [demo](https://johnmorrisdotca.github.io/chizu/): maps of the world and its regions.
+  世界と各地域の地図。
 - [Hako Devices](https://github.com/johnmorrisdotca/hako-devices) (箱), [demo](https://johnmorrisdotca.github.io/hako-devices/): computers, phones and consoles, drawn.
+  コンピューター、携帯電話、ゲーム機の図。
 - [Hata](https://github.com/johnmorrisdotca/hata) (旗), [demo](https://johnmorrisdotca.github.io/hata/): flags as SVG.
+  SVG の旗。
+- [Kinshu](https://github.com/johnmorrisdotca/kinshu) (金種), [demo](https://johnmorrisdotca.github.io/kinshu/): currencies, cash and exchange rates.
+  通貨、現金、為替レート。
 - [Koyomi Calendars](https://github.com/johnmorrisdotca/koyomi-calendars) (暦), [demo](https://johnmorrisdotca.github.io/koyomi-calendars/): calendar icons and months as SVG.
+  SVG のカレンダーアイコンと月間カレンダー。
 - [Kuni](https://github.com/johnmorrisdotca/kuni) (国), [demo](https://johnmorrisdotca.github.io/kuni/): countries and their regions.
+  国とその地域。
 
-**Sports**
+**Sports / スポーツ**
 
 - [Dougu Sports](https://github.com/johnmorrisdotca/dougu-sports) (道具), [demo](https://johnmorrisdotca.github.io/dougu-sports/): sports emblems and gear as SVG.
+  SVG のスポーツのエンブレムと用具。
 - [Kyogijo Stadiums](https://github.com/johnmorrisdotca/kyogijo-stadiums) (競技場), [demo](https://johnmorrisdotca.github.io/kyogijo-stadiums/): sports venues drawn to scale.
+  縮尺どおりに描いたスポーツ会場。
 - [Meigen Sports](https://github.com/johnmorrisdotca/meigen-sports) (名言), [demo](https://johnmorrisdotca.github.io/meigen-sports/): sports quotations and history.
+  スポーツの名言と歴史。
 - [Senshu Jerseys](https://github.com/johnmorrisdotca/senshu-jerseys) (選手), [demo](https://johnmorrisdotca.github.io/senshu-jerseys/): sports jerseys and kits as SVG.
+  スポーツのジャージーとユニフォーム一式を SVG で。
 - [Taisen Brackets](https://github.com/johnmorrisdotca/taisen-brackets) (対戦), [demo](https://johnmorrisdotca.github.io/taisen-brackets/): tournament brackets as SVG.
+  SVG のトーナメント表。
 
-**Emblems & heraldry**
+**Emblems & heraldry / 紋章と図案**
 
 - [Kamon Crests](https://github.com/johnmorrisdotca/kamon-crests) (家紋), [demo](https://johnmorrisdotca.github.io/kamon-crests/): Japanese family crests as SVG.
+  日本の家紋を SVG で。
 
-**Developer tools**
+**Fonts / フォント**
+
+- [Asanova](https://github.com/johnmorrisdotca/asanova) (アサノヴァ), [demo](https://johnmorrisdotca.github.io/asanova/): a single-case Latin and kana display font.
+  欧文大文字とかなの見出し用書体。
+- [Microma JP](https://github.com/johnmorrisdotca/michroma-jp) (ミクロマ): a wide Latin and kana display font.
+  横長の欧文・かな書体。
+
+**Developer tools / 開発ツール**
 
 - [REST in Pieces](https://github.com/spxis/rest-in-pieces) (レスト・イン・ピーシーズ), [demo](https://spxis.github.io/rest-in-pieces/): seeded test data and REST APIs.
+  シード値で再現できるテストデータと REST API。
+- [SumiLabu Client](https://github.com/johnmorrisdotca/sumilabu-client) (スミラブ・クライアント), [demo](https://johnmorrisdotca.github.io/sumilabu-client/): ticket and telemetry client.
+  チケットとテレメトリーのクライアント。
 
 
-**This package is Kamon Crests.** The demos of all forty-three share one header and footer, so each links the rest.
+**This package is Kamon Crests.** The demos of all forty-seven share one header and footer, so each links the rest.
+
+**このパッケージは Kamon Crests です。** 47 個のデモはすべて同じヘッダーとフッターを使い、どのデモからもほかのデモに移れます。
 <!-- family:end -->
 
 ## Development / 開発
