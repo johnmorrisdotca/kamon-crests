@@ -1705,3 +1705,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 神主烏帽子 (`kannushi-eboshi`) was vectorised from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, second row, first column from the right, 神主ゑぼし), read on 2026-12-23. 1892年の紋帳43コマ（右頁、二段目、右から一列目「神主ゑぼし」）を2026年12月23日に読み、図の線を描き起こしました。
 
 侍烏帽子 (`samurai-eboshi`) was vectorised from [frame 42 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/42) (left page, third row, fourth column from the right, さむらひゑぼし), read on 2026-12-23. 1892年の紋帳42コマ（左頁、三段目、右から四列目「さむらひゑぼし」）を2026年12月23日に読み、図の線を描き起こしました。
+
+水に葉敷き菊 (`mizu-ni-hashiki-giku`) was vectorised from [frame 39 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/39) (left page, first row, third column from the right, 水ニ葉しき菊), read on 2026-12-23. 1892年の紋帳39コマ（左頁、一段目、右から三列目「水ニ葉しき菊」）を2026年12月23日に読み、図の線を描き起こしました。
