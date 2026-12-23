@@ -1634,3 +1634,21 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 片手蕨丸 (`katate-warabi-maru`) was vectorised from [frame 15 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/15) (right page, first row, second column from the right, 片手わらび丸), read on 2026-12-22. 1892年の紋帳15コマ（右頁、一段目、右から二列目「片手わらび丸」）を2026年12月22日に読み、図の線を描き起こしました。
 
 京山吹 (`kyo-yamabuki`) was vectorised from [frame 29 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/29) (right page, third row, third column from the right, きやう山ぶき), read on 2026-12-22. 1892年の紋帳29コマ（右頁、三段目、右から三列目「きやう山ぶき」）を2026年12月22日に読み、図の線を描き起こしました。
+
+鳩の丸 (`hato-no-maru`) was vectorised from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, first row, third column from the right, はとの丸), read on 2026-12-22. 1892年の紋帳8コマ（右頁、一段目、右から三列目「はとの丸」）を2026年12月22日に読み、図の線を描き起こしました。
+
+子持ち三羽鳩 (`komochi-sanwa-bato`) was vectorised from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, second row, third column from the right, 子持三羽はと), read on 2026-12-22. 1892年の紋帳8コマ（右頁、二段目、右から三列目「子持三羽はと」）を2026年12月22日に読み、図の線を描き起こしました。
+
+三つふくら雀 (`mitsu-fukura-suzume`) was vectorised from [frame 45 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/45) (left page, second row, second column from the right, 三ッふくら雀), read on 2026-12-22. 1892年の紋帳45コマ（左頁、二段目、右から二列目「三ッふくら雀」）を2026年12月22日に読み、図の線を描き起こしました。
+
+雀菱 (`suzume-bishi`) was vectorised from [frame 45 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/45) (left page, third row, second column from the right, すゞめひし), read on 2026-12-22. 1892年の紋帳45コマ（左頁、三段目、右から二列目「すゞめひし」）を2026年12月22日に読み、図の線を描き起こしました。
+
+向かい雁金 (`mukai-karigane`) was vectorised from [frame 18 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/18) (right page, fourth row, first column from the right, むかひかりがね), read on 2026-12-22. 1892年の紋帳18コマ（右頁、四段目、右から一列目「むかひかりがね」）を2026年12月22日に読み、図の線を描き起こしました。
+
+結び三つ雁金 (`musubi-mitsu-karigane`) was vectorised from [frame 18 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/18) (right page, fourth row, second column from the right, 結び三ッかりがね), read on 2026-12-22. 1892年の紋帳18コマ（右頁、四段目、右から二列目「結び三ッかりがね」）を2026年12月22日に読み、図の線を描き起こしました。
+
+波に兎 (`nami-ni-usagi`) was vectorised from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (right page, fourth row, fourth column from the right, なみにうさぎ), read on 2026-12-22. 1892年の紋帳23コマ（右頁、四段目、右から四列目「なみにうさぎ」）を2026年12月22日に読み、図の線を描き起こしました。
+
+海老の丸 (`ebi-no-maru`) was vectorised from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, first row, second column from the right, 海老の丸), read on 2026-12-22. 1892年の紋帳43コマ（右頁、一段目、右から二列目「海老の丸」）を2026年12月22日に読み、図の線を描き起こしました。
+
+立ち波に兎 (`tachi-nami-ni-usagi`) was vectorised from [frame 23 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/23) (left page, first row, first column from the right, 立なみニうさぎ), read on 2026-12-22. 1892年の紋帳23コマ（左頁、一段目、右から一列目「立なみニうさぎ」）を2026年12月22日に読み、図の線を描き起こしました。

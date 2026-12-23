@@ -32,6 +32,15 @@ All notable changes to this project are written here. The format follows
 - **松葉鶴 (`matsuba-zuru`).** Four pairs of pine needles make the shape of a flying crane. Vectorised from frame 31 of the 1892 crest book. 四組の松葉で飛ぶ鶴の形を作った紋です。1892年の紋帳の31コマから描き起こしました。
 - **子持ち柊 (`komochi-hiiragi`).** Two holly leaves with crossed stalks hold a smaller holly leaf between them. Vectorised from frame 44 of the 1892 crest book. 軸を交わらせた柊の葉二枚が、小さい柊の葉を抱く紋です。1892年の紋帳の44コマから描き起こしました。
 - **稲菱 (`ine-bishi`).** Two small rice sheaves turn inside a lozenge. Drawn from frame 5 of the 1892 crest book. 菱の中で、小さな稲の束二つが向きを変えて並ぶ紋です。1892年の紋帳の5コマから描きました。
+- **鳩の丸 (`hato-no-maru`).** A dove spreads its wings into a circle round its head. Vectorised from frame 8 of the 1892 crest book. 鳩が翼を広げ、頭を囲んで円を作る紋です。1892年の紋帳の8コマから描き起こしました。
+- **子持ち三羽鳩 (`komochi-sanwa-bato`).** A large dove sits above two smaller doves with raised wings. Vectorised from frame 8 of the 1892 crest book. 大きな鳩の下に、翼を上げた小さな鳩が二羽並ぶ紋です。1892年の紋帳の8コマから描き起こしました。
+- **三つふくら雀 (`mitsu-fukura-suzume`).** Three puffed sparrows face outward and fill a circle with their wings. Vectorised from frame 45 of the 1892 crest book. 三羽のふくら雀が外を向き、翼で円を埋める紋です。1892年の紋帳の45コマから描き起こしました。
+- **雀菱 (`suzume-bishi`).** A sparrow spreads its wings to fill a lozenge. Vectorised from frame 45 of the 1892 crest book. 雀が翼を広げて菱形を埋める紋です。1892年の紋帳の45コマから描き起こしました。
+- **向かい雁金 (`mukai-karigane`).** Two knotted wild geese face each other, one above the other, with their beaks touching. Vectorised from frame 18 of the 1892 crest book. 翼を結んだ二羽の雁が上下に向かい合い、くちばしを合わせる紋です。1892年の紋帳の18コマから描き起こしました。
+- **結び三つ雁金 (`musubi-mitsu-karigane`).** Three knotted wild geese turn round one centre with their heads outside. Vectorised from frame 18 of the 1892 crest book. 翼を結んだ三羽の雁が、頭を外に出して回る紋です。1892年の紋帳の18コマから描き起こしました。
+- **波に兎 (`nami-ni-usagi`).** A rabbit crouches inside a circle of curling waves. Vectorised from frame 23 of the 1892 crest book. 巻いた波の輪の中に兎がうずくまる紋です。1892年の紋帳の23コマから描き起こしました。
+- **海老の丸 (`ebi-no-maru`).** A spiny lobster curls into a circle, closed by its long feeler. Vectorised from frame 43 of the 1892 crest book. 海老が体を曲げ、長いひげで円を閉じる紋です。1892年の紋帳の43コマから描き起こしました。
+- **立ち波に兎 (`tachi-nami-ni-usagi`).** A rabbit faces forward inside a circle of tall waves, with its ears spread wide. Vectorised from frame 23 of the 1892 crest book. 高い波の輪の中で、兎が耳を広げて正面を向く紋です。1892年の紋帳の23コマから描き起こしました。
 
 ## [1.25.0] - 2026-12-23
 
