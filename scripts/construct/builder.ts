@@ -56,7 +56,7 @@ const piecesOf = (path: Path): Piece[] => {
   for (const cmd of path.cmds) {
     const to = cmd.c === "Z" ? start : cmd.p;
     if (cmd.c === "M") start = to;
-    else if (cmd.c === "A") {
+    else if (cmd.c === "A" && dist(at, to) > 0) {
       const chord = dist(at, to);
       const r = Math.max(cmd.r, chord / 2);
       const u: Pt = [(at[1] - to[1]) / chord, (to[0] - at[0]) / chord];
