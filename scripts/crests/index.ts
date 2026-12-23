@@ -546,4 +546,7 @@ modules.push(dakiIneNoMaru);
 import * as wariWakamatsu from "./wari-wakamatsu.ts";
 modules.push(wariWakamatsu);
 
+import * as mitsuwariWakamatsu from "./mitsuwari-wakamatsu.ts";
+modules.push(mitsuwariWakamatsu);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

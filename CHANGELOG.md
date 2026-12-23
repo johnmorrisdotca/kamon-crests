@@ -8,6 +8,7 @@ All notable changes to this project are written here. The format follows
 
 ### Added
 
+- **三つ割り若松 (`mitsuwari-wakamatsu`).** Three equal young pine boughs follow one another round the rim. Drawn from frame 30 of the 1892 crest book. 同じ形の若松の枝三本が、縁に沿って円を三つに分ける紋です。1892年の紋帳の30コマから描きました。
 - **割り若松 (`wari-wakamatsu`).** Two young pine boughs bow round the rim and carry four smaller ones. Drawn from frame 30 of the 1892 crest book. 若い松の太い枝二本が縁に沿って向かい合い、細い枝四本を付けた紋です。1892年の紋帳の30コマから描きました。
 - **抱き稲の丸 (`daki-ine-no-maru`).** Two bound rice sheaves curve up from the foot and embrace a round opening. Drawn from frame 5 of the 1892 crest book. 結んだ稲の束二つが下から左右に伸びて、丸い中央を抱く紋です。1892年の紋帳の5コマから描きました。
 - **松葉鶴 (`matsuba-zuru`).** Four pairs of pine needles make the shape of a flying crane. Vectorised from frame 31 of the 1892 crest book. 四組の松葉で飛ぶ鶴の形を作った紋です。1892年の紋帳の31コマから描き起こしました。

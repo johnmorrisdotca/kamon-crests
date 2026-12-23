@@ -801,7 +801,7 @@
   {"frame": 30, "page": "R", "row": 4, "col": 4, "label": "丸にちがひまさかり", "name": "丸に違い鉞", "reading": "まるにちがいまさかり", "family": "鉞", "labelConfidence": "sure", "ourId": "maru-ni-chigai-masakari"},
   {"frame": 30, "page": "L", "row": 1, "col": 1, "label": "細二本まさかり", "name": "細二本鉞", "reading": "ほそにほんまさかり", "family": "鉞", "labelConfidence": "sure", "ourId": "hoso-nihon-masakari"},
   {"frame": 30, "page": "L", "row": 1, "col": 2, "label": "くろ松", "name": "黒松", "reading": "くろまつ", "family": "松", "labelConfidence": "sure", "ourId": "kuro-matsu"},
-  {"frame": 30, "page": "L", "row": 1, "col": 3, "label": "三ッ若まつ", "name": "三つ若松", "reading": "みつわかまつ", "family": "松", "labelConfidence": "sure", "ourId": null},
+  {"frame": 30, "page": "L", "row": 1, "col": 3, "label": "三わり若まつ", "name": "三つ割り若松", "reading": "みつわりわかまつ", "family": "松", "labelConfidence": "likely", "ourId": null},
   {"frame": 30, "page": "L", "row": 1, "col": 4, "label": "だき若まつ", "name": "抱き若松", "reading": "だきわかまつ", "family": "松", "labelConfidence": "sure", "ourId": null},
   {"frame": 30, "page": "L", "row": 2, "col": 1, "label": "まめぞうひし", "name": "豆蔵菱", "reading": "まめぞうびし", "family": "豆蔵", "labelConfidence": "likely", "ourId": null},
   {"frame": 30, "page": "L", "row": 2, "col": 2, "label": "一ッまつ", "name": "一つ松", "reading": "ひとつまつ", "family": "松", "labelConfidence": "sure", "ourId": "hitotsu-matsu"},
