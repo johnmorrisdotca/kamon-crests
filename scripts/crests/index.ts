@@ -543,4 +543,7 @@ modules.push(tama);
 import * as mamezoBishi from "./mamezo-bishi.ts";
 modules.push(mamezoBishi);
 
+import * as futatsuYuiwata from "./futatsu-yuiwata.ts";
+modules.push(futatsuYuiwata);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
