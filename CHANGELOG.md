@@ -11,6 +11,7 @@ All notable changes to this project are written here. The format follows
 - **Eight crests can be found by another of their names:** 竹に雀 for 仙台笹 (`sendai-zasa`), 五本骨扇に月丸 and 佐竹扇 for 日の丸扇 (`hinomaru-ogi`), 折敷に三文字 for 隅切り角に三の字 (`sumikiri-kaku-ni-san-no-ji`), 隅立て四つ目 for 四つ目結 (`yotsume-yui`), 丸に一文字 for 丸に一の字 (`maru-ni-ichi-no-ji`), 唐花菱 for 花菱 (`hanabishi`), 対い鶴 for 向かい鶴 (`mukai-zuru`) and 筋違 and 直違 for 丹羽違い棒 (`niwa-chigai-bo`). 八つの家紋を、よく使われる別の名前でも探せるようにしました。
 - **中輪に土屋石 (`chuwa-ni-tsuchiya-ishi`).** Three square stones, one above two, meet at their corners inside a medium ring. Measured from frame 7 of the 1892 crest book. 中輪の中で、上に一つ、下に二つの四角い石が、角でふれ合う紋です。1892年の紋帳の7コマを測って描きました。
 - **変わり花菱崩し (`kawari-hanabishi-kuzushi`).** A flower lozenge with rounded shoulders, parted by four slim pointed openings. Measured from frame 8 of the 1892 crest book. 肩の丸い花菱を、先のとがった細い空き四つで分けた紋です。1892年の紋帳の8コマを測って描きました。
+- **鬼花菱 (`oni-hanabishi`).** Four petals with sharp shoulders and pointed tips, set wide apart. Measured from frame 9 of the 1892 crest book. 肩も先もとがった四枚の花びらを、間を空けて並べた紋です。1892年の紋帳の9コマを測って描きました。
 
 ### Fixed
 

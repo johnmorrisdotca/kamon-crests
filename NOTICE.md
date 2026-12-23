@@ -1701,3 +1701,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 中輪に土屋石 (`chuwa-ni-tsuchiya-ishi`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (right page, second row, second column from the right, 中わニ土屋石 (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳7コマ（右頁、二段目、右から二列目「中わニ土屋石」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
 
 変わり花菱崩し (`kawari-hanabishi-kuzushi`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (left page, third row, third column from the right, 花ひし崩 (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳8コマ（左頁、三段目、右から三列目「花ひし崩」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+
+鬼花菱 (`oni-hanabishi`) was measured from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (right page, third row, second column from the right, おに花ひし (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳9コマ（右頁、三段目、右から二列目「おに花ひし」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
