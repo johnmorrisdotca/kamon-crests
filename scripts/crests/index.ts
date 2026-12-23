@@ -485,4 +485,7 @@ modules.push(mamukiRan);
 import * as mukaiBotan from "./mukai-botan.ts";
 modules.push(mukaiBotan);
 
+import * as dakiKikuNoHa from "./daki-kiku-no-ha.ts";
+modules.push(dakiKikuNoHa);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
