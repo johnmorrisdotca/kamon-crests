@@ -1731,3 +1731,5 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 抱き羽箒 (`daki-haboki`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, second row, fourth column from the right, だき羽ほうき (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳7コマ（左頁、二段目、右から四列目「だき羽ほうき」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
 
 丸に葉敷き枝牡丹 (`maru-ni-hashiki-eda-botan`) was measured from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (right page, third row, fourth column from the right, 丸ニ葉しき枝ぼたん (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳9コマ（右頁、三段目、右から四列目「丸ニ葉しき枝ぼたん」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+
+盛りの牡丹 (`sakari-no-botan`) was measured from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (left page, first row, first column from the right, さかりのぼたん (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳9コマ（左頁、一段目、右から一列目「さかりのぼたん」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。

@@ -26,6 +26,7 @@ All notable changes to this project are written here. The format follows
 - **違い羽箒 (`chigai-haboki`).** Two feather brushes with round knobs and looped cords cross like an X. Measured from frame 7 of the 1892 crest book. 丸い玉と紐の付いた羽箒を二本、Xの字に交差させた紋です。1892年の紋帳の7コマを測って描きました。
 - **抱き羽箒 (`daki-haboki`).** Two feather brushes curve toward each other and fill a circle. Measured from frame 7 of the 1892 crest book. 二本の羽箒を左右から抱き合わせ、円の形にした紋です。1892年の紋帳の7コマを測って描きました。
 - **丸に葉敷き枝牡丹 (`maru-ni-hashiki-eda-botan`).** An open peony stands on a straight stem over two spread leaves inside a ring. Measured from frame 9 of the 1892 crest book. 輪の中に、牡丹の花を一輪立て、その下に葉を二枚敷くように広げた紋です。1892年の紋帳の9コマを測って描きました。
+- **盛りの牡丹 (`sakari-no-botan`).** A wide peony lies at the foot with toothed leaves rising round it into a circle. Measured from frame 9 of the 1892 crest book. 大きく開いた牡丹の花から、ぎざぎざの葉が左右に立ち上がって円の形になる紋です。1892年の紋帳の9コマを測って描きました。
 
 ### Fixed
 
