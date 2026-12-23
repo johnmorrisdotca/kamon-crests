@@ -692,4 +692,7 @@ modules.push(kenJanome);
 import * as yabureAsaNoHa from "./yabure-asa-no-ha.ts";
 modules.push(yabureAsaNoHa);
 
+import * as kuzushiKikkoHanabishi from "./kuzushi-kikko-hanabishi.ts";
+modules.push(kuzushiKikkoHanabishi);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
