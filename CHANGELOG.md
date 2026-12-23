@@ -12,6 +12,7 @@ All notable changes to this project are written here. The format follows
 - **入れ子環井筒 (`ireko-kan-izutsu`).** A well curb stands inside a ring of ten curled bands. Vectorised from frame 27 of the 1892 crest book. 先を巻いた十本の帯の環の中に、井筒を置いた紋です。1892年の紋帳の27コマから描き起こしました。
 - **三つ割り蘭 (`mitsuwari-ran`).** Three sprays of orchid leaves share a circle. Vectorised from frame 24 of the 1892 crest book. 三組の蘭の葉が、一つの円を分け合う紋です。1892年の紋帳の24コマから描き起こしました。
 - **裏花葵 (`ura-hana-aoi`).** A hollyhock flower is seen from behind, with its calyx on top. Vectorised from frame 36 of the 1892 crest book. 葵の花を裏から見た形で、萼が手前に見える紋です。1892年の紋帳の36コマから描き起こしました。
+- **八島扇 (`yashima-ogi`).** An open fan floats on a circle of curling waves. Vectorised from frame 36 of the 1892 crest book. 開いた扇が、巻いた波の輪に浮かぶ紋です。1892年の紋帳の36コマから描き起こしました。
 
 ## [1.26.0] - 2026-12-23
 
