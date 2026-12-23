@@ -701,4 +701,7 @@ modules.push(shimabaraOgi);
 import * as takasakiOgi from "./takasaki-ogi.ts";
 modules.push(takasakiOgi);
 
+import * as shuro from "./shuro.ts";
+modules.push(shuro);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
