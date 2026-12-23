@@ -474,7 +474,7 @@ await build({
     __LATEST_JAPANESE__: JSON.stringify(latestJapanese),
   },
 });
-// The shared detail view, from the installed kazoku-ui (KAZOKU_UI_DIST names another build): only the files it imports are copied.
+// The shared detail view and embed panel, from the installed kazoku-ui (KAZOKU_UI_DIST names another build): only the files it imports are copied.
 const kazokuDist = process.env.KAZOKU_UI_DIST ?? "node_modules/@johnmorrisdotca/kazoku-ui/dist";
 const kazokuFiles = new Set();
 const collectKazoku = (file) => {
@@ -482,7 +482,7 @@ const collectKazoku = (file) => {
   kazokuFiles.add(file);
   for (const [, , , target] of readFileSync(join(kazokuDist, file), "utf8").matchAll(/(\bfrom\s*|\bimport\s*\(?\s*)(["'])(\.\.?\/[^"']+\.js)\2/g)) collectKazoku(join(file, "..", target).replaceAll("\\", "/"));
 };
-collectKazoku("detail-view/define.js");
+for (const entry of ["detail-view/define.js", "embed-panel/define.js", "embed-panel/index.js"]) collectKazoku(entry);
 for (const file of kazokuFiles) {
   mkdirSync(join("site/kazoku-ui", file, ".."), { recursive: true });
   cpSync(join(kazokuDist, file), join("site/kazoku-ui", file));
@@ -521,14 +521,14 @@ for (const name of readdirSync("site", { recursive: true })) {
   const file = join("site", name);
   if (name.endsWith(".js")) {
     const isDemo = Object.hasOwn(entryPoints, name.slice(0, -3));
-    const source = readFileSync(file, "utf8").replace(/(\bfrom\s*|\bimport\s*\(?\s*)(["'])(\.\.?\/[^"']+\.js|@johnmorrisdotca\/kazoku-ui\/detail-view\/define)\2/g, (_match, prefix, quote, target) => {
+    const source = readFileSync(file, "utf8").replace(/(\bfrom\s*|\bimport\s*\(?\s*)(["'])(\.\.?\/[^"']+\.js|@johnmorrisdotca\/kazoku-ui\/[a-z-]+(?:\/define)?)\2/g, (_match, prefix, quote, target) => {
       let address = target;
       if (isDemo) {
         if (target === "../src/white-order.js") address = "./white-order.js";
         else if (target.startsWith("../src/")) address = target.replace("../src/", "./dist/");
         else if (target === "../scripts/construct/path-writer.js") address = "./path-writer.js";
         else if (target === "../scripts/demo-words.js") address = "./words.js";
-        else if (target === "@johnmorrisdotca/kazoku-ui/detail-view/define") address = "./kazoku-ui/detail-view/define.js";
+        else if (target.startsWith("@johnmorrisdotca/kazoku-ui/")) address = `./kazoku-ui/${target.split("/")[2]}/${target.split("/")[3] ?? "index"}.js`;
       }
       return `${prefix}${quote}${address}?v=${stamp}${quote}`;
     });

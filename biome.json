@@ -9,6 +9,7 @@
       "!!src/data",
       "!!docs/parts-library",
       "!scripts/check-standard.mjs",
+      "!demo/index.html",
       "!docs/catalogue.md",
       "!docs/coverage.md",
       "!docs/provenance.md",

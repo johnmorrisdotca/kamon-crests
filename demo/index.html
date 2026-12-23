@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- The front page. scripts/site.mjs fills each <!--…--> below and writes site/index.html. -->
+<!-- The front page. scripts/site.mjs fills each comment below that names a part, and writes site/index.html. -->
 <html lang="en">
   <head>
     <!--family:head-->
@@ -119,12 +119,18 @@
         </div>
       </section>
       <section slot="tab" id="detail-use" data-tab="use" data-testid="tab-use" data-label="Use" data-label-ja="使い方">
-        <h3 data-say="use_title"></h3>
-        <div class="embed" id="embed" data-testid="embed"></div>
-        <div class="fam-actions downloads">
-          <button type="button" class="fam-button" id="embed-copy" data-testid="embed-copy" data-say="copy_embed"></button>
-        </div>
-        <p class="fam-fine export-status" id="copied" data-testid="copied" role="status"></p>
+        <kazoku-embed-panel id="embed" data-testid="embed" heading kinds="html module react vue angular svelte iframe svg load" docs-href="docs/">
+          <div slot="options" class="embed-options">
+            <div class="fam-actions">
+              <button type="button" class="fam-button" id="embed-play" data-testid="embed-play" data-say="embed_play"></button>
+              <button type="button" class="fam-button" id="embed-guides" data-testid="embed-guides" data-say="guides"></button>
+              <button type="button" class="fam-button" id="embed-controls" data-testid="embed-controls" data-say="embed_controls"></button>
+            </div>
+            <span class="fam-label" id="embed-languages-label" data-say="embed_language"></span>
+            <div class="fam-seg embed-languages" id="embed-languages" role="group" aria-labelledby="embed-languages-label"></div>
+            <div id="embed-colours"></div>
+          </div>
+        </kazoku-embed-panel>
         <!--site:export-->
       </section>
     </kazoku-detail-view>
