@@ -12,13 +12,10 @@ export const mitsuwariKa = defineCrest({
   families: [],
   aliases: ["三ッわりくわ"],
   construction: {
-    en: "Three half-quinces meet inside a circle. The circle cuts each flower at its heart. One broad lobe points inward, and two side lobes reach along the rim.",
-    ja: "半分にした木瓜を三つ、円の内側に合わせます。円は花の中心を通ります。幅広い裂片を一つ内側へ向け、左右の二つを円周に沿わせます。",
+    en: "Three quinces stand with their hearts on the outer circle, at the top and 120 degrees either side, and the circle cuts each in half. Of each, the inner half is drawn: half a flower, the curled band round it, a broad lobe that points to the middle and the halves of two side lobes along the rim. Where the side lobes of two neighbours meet, one straight white line running in from the rim parts them. One more parts each side lobe from the broad lobe beside it, so only a small white space with four points is left where the lines meet.",
+    ja: "木瓜を三つ、花の中心を外の円の上に置きます。位置は真上と、そこから左右120度です。円はどの木瓜も半分に切り、内側の半分だけを描きます。花の半分、そのまわりの巻き端の帯、中央へ向く幅の広い裂片、円に沿う左右の裂片の半分です。隣り合う木瓜の左右の裂片は、ふちから内へ伸びる一本のまっすぐな白い線で分けます。左右の裂片と幅の広い裂片の間も一本の白い線で分け、線が集まる所には、先が四つある小さな白い所だけが残ります。",
   },
-  note: {
-    en: "Read from frame 28 about (2334, 422) with the outer circle as 100. The inward lobes reach about 84 from their hearts and span about 84 across. The three halves are set at exact thirds. The curled bands and petals follow the published quince construction from frame 44, and the lobes are sized to the frame 28 cell.",
-    ja: "28コマの中心座標 (2334, 422) 付近の図で外円を100として測りました。内向きの裂片は花の中心から約84まで届き、幅は約84です。三つの半分を円の三等分の位置に置きました。巻き端の帯と花びらは44コマに基づく既出の木瓜の作図を用い、裂片の大きさは28コマの図に合わせました。",
-  },
+  measured: "Frame 28, with the circle as 100: each inward lobe reaches about 84 from its heart, and the three are 84 to 89 wide (89 here). The white line between two quinces runs in from the rim to 71 to 73 from the middle (73 here). The three halves are made equal and set at exact thirds. The flower, the band and the lobes are all drawn from this cell, not taken from 三つ割り木瓜 (mitsuwari-mokko, frame 44). The heavy marks on the rim beside each heart, the stamens of the side petals, are left out.",
   source: {
     ...SHINSEN_MONCHO, frame: 28, read: "2026-12-22", measured: true,
     place: {
