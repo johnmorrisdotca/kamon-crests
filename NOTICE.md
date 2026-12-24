@@ -1112,6 +1112,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 唐桃兜 (`karamomo-kabuto`) was measured from [frame 23](https://dl.ndl.go.jp/pid/780551/1/23), left page, first row, second column from the right (唐もゝかぶと). Read 2026-12-24. / 2026年12月24日に23コマ左頁、一段目、右から二列目「唐もゝかぶと」を確認しました。
 - かし立兜 (`kashidate-kabuto`) was measured from [frame 23](https://dl.ndl.go.jp/pid/780551/1/23), right page, second row, fourth column from the right (かし立兜). Read 2026-12-24. / 2026年12月24日に23コマ右頁、二段目、右から四列目「かし立兜」を確認しました。
 - 御幣立兜 (`goheidate-kabuto`) was measured from [frame 23](https://dl.ndl.go.jp/pid/780551/1/23), left page, first row, first column from the right (ごへい立かぶと). Read 2026-12-24. / 2026年12月24日に23コマ左頁、一段目、右から一列目「ごへい立かぶと」を確認しました。
+- 飛龍立兜 (`hiryudate-kabuto`) was measured from [frame 23](https://dl.ndl.go.jp/pid/780551/1/23), left page, second row, first column from the right (ひりう立かぶと). Read 2026-12-24. / 2026年12月24日に23コマ左頁、二段目、右から一列目「ひりう立かぶと」を確認しました。
 
 ## Names, readings and houses
 

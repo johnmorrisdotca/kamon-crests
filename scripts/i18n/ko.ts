@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "hiryudate-kabuto": "비룡을 세운 투구",
     "goheidate-kabuto": "고헤이를 세운 투구",
     "kashidate-kabuto": "떡갈나무 잎을 세운 투구",
     "karamomo-kabuto": "당복숭아 투구",

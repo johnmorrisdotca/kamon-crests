@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "hiryudate-kabuto": "Helm mit fliegendem Drachen",
     "goheidate-kabuto": "Helm mit Gohei-Ritualstab",
     "kashidate-kabuto": "Helm mit Eichenblättern",
     "karamomo-kabuto": "Helm in Form eines chinesischen Pfirsichs",

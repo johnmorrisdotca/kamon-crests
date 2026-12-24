@@ -19,6 +19,7 @@ All notable changes to this project are written here. The format follows
 - **唐桃兜 (`karamomo-kabuto`).** A plain helmet whose tall bowl folds over at the top, with a scalloped brow plate, two turned-back flaps and a laced neck guard. Measured from frame 23 of the 1891 crest book. 鉢の先が前へ折れた無地の兜に、波形のふちの眉庇、左右の吹返、糸でおどした錣を付けた紋です。1891年の紋帳の23コマの図から寸法を取りました。
 - **かし立兜 (`kashidate-kabuto`).** A helmet seen from the front with a ribbed bowl, an oak leaf standing out on each side, and a laced neck guard with solid feet. Measured from frame 23 of the 1891 crest book. 正面を向いた兜の紋です。筋の入った鉢の左右に柏の葉を一枚ずつ立て、糸でおどした錣を左右に下げます。1891年の紋帳の23コマの図から寸法を取りました。
 - **御幣立兜 (`goheidate-kabuto`).** A helmet turned a little to one side, with a studded, ribbed bowl, a gohei paper standing on a rod over its brow, and a laced neck guard. Measured from frame 23 of the 1891 crest book. 少し横を向いた兜の紋です。筋と鋲のある鉢の前に、棒に付けた御幣を立て、糸でおどした錣を左右に下げます。1891年の紋帳の23コマの図から寸法を取りました。
+- **飛龍立兜 (`hiryudate-kabuto`).** A helmet with a horned dragon's face on the front of its bowl, a feathered wing spread to the right, a row of studs below, and a laced neck guard. Measured from frame 23 of the 1891 crest book. 鉢の前に二本の角のある龍の顔を置き、右へ翼を広げた兜の紋です。龍の下には鋲を並べ、糸でおどした錣を左右に下げます。1891年の紋帳の23コマの図から寸法を取りました。
 
 ### Changed
 

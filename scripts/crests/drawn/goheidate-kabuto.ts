@@ -1,10 +1,10 @@
 import type { Builder } from "../../construct/builder.ts";
-import { carve, disc, thickArc, toPath } from "../../construct/compass.ts";
+import { carve, disc, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stacked, stripRun } from "../../construct/smooth-run.ts";
 import type { Mark, Part } from "../../construct/smooth-run.ts";
-import { bar, lacing, steps, stud, vein } from "./kabuto-parts.ts";
+import { bar, lacing, seam, steps, stud, vein } from "./kabuto-parts.ts";
 
 const white = 2.3;
 const rib = 2.1;
@@ -12,8 +12,6 @@ const lace = 1.8;
 const placing = { k: 0.84, at: [1, 6] as V };
 const part = (marks: readonly Mark[], lines: Region[] = []): Part => ({ ink: carve([smoothRun(marks)], lines), edge: smoothRun(marks) });
 const line = (marks: readonly Mark[]): Region[] => stripRun(marks, white);
-/** The white line between two rows: an arc of radius `r` about a centre right above its lowest point, `left` and `right` units to its two sides. */
-const seam = ([x, y]: V, r: number, left: number, right: number): Region => thickArc([x, y + r], r, white, -Math.PI / 2 - Math.asin(left / r), -Math.PI / 2 + Math.asin(right / r));
 
 // The bowl: ribs that spread from a round crown, and a row of studs down each panel between them.
 const ribs: Region[] = ([
@@ -60,7 +58,7 @@ const left = part([
   [-57, 8, 1], [-60.8, 2], [-61.6, -5, 1], [-69.6, -9.4], [-75.4, -18], [-78.2, -30.6, 1], [-83.4, -37], [-85, -45], [-84.6, -56.6, 1], [-90, -65], [-92, -74], [-88, -82], [-79, -87.4], [-60, -89.2], [-38, -87], [-17, -80], [-9, -72], [-8.6, -60], [-12.6, -49.6, 1],
   [-10.6, -40], [-6, -24.8, 1], [-2, -16, 1], [-28, 8, 1],
 ], [
-  seam([-46, -12.6], 34, 20, 22), seam([-47, -39.6], 62, 38, 44), seam([-58, -63.6], 64, 34, 52),
+  seam([-46, -12.6], 34, 20, 22, white), seam([-47, -39.6], 62, 38, 44, white), seam([-58, -63.6], 64, 34, 52, white),
   ...lacing([[-58, 2.6, 1], [-51, -1.2], [-43, -2.8], [-35, -3, 1]], [[-59.2, -5, 1], [-52, -8.4], [-43.6, -8.9], [-35.4, -7.4, 1]], 8, lace),
   ...lacing([[-63, -12.4, 1], [-55, -16], [-44, -17], [-34, -16.2], [-27.4, -18.6], [-20.6, -24.4, 1]], [[-73, -28.6, 1], [-62, -34], [-47, -35.8], [-32, -33.8], [-21.8, -30, 1]], 11, lace),
   ...lacing([[-77, -35.6, 1], [-70, -40], [-58, -43], [-44, -43.4], [-30, -40.8], [-13.8, -34.4, 1]], [[-81, -52.4, 1], [-74, -56.8], [-60, -59.8], [-46, -58.6], [-32, -54.4], [-18.4, -46.4, 1]], 11, lace),

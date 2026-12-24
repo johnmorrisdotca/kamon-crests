@@ -43,3 +43,6 @@ export const lacing = (upper: readonly Mark[], lower: readonly Mark[], n: number
   const foot = steps(lower, n);
   return steps(upper, n).map((top, i) => thickSeg(top, foot[i], width));
 };
+
+/** The white line between two rows: an arc of radius `r` about a centre right above its lowest point, `left` and `right` units to its two sides. */
+export const seam = ([x, y]: V, r: number, left: number, right: number, width: number): Region => thickArc([x, y + r], r, width, -Math.PI / 2 - Math.asin(left / r), -Math.PI / 2 + Math.asin(right / r));
