@@ -13,6 +13,7 @@ All notable changes to this project are written here. The format follows
 - **細輪に蓮華葉 (`hosowa-ni-renge-ha`).** One lotus leaf, folded across the middle, in a thin ring. Measured from frame 26 of the 1891 crest book. 真ん中で折れた蓮の葉を一枚、細い輪の中に入れた紋です。1891年の紋帳の26コマの図から寸法を取りました。
 - **蛇の目鷹の羽 (`janome-takanoha`).** Three hawk feathers bend round to make one thick ring with a round hole. Measured from frame 25 of the 1891 crest book. 三枚の鷹の羽を曲げてつなぎ、丸い穴のあいた太い輪にした紋です。1891年の紋帳の25コマの図から寸法を取りました。
 - **折れ鷹の羽 (`ore-takanoha`).** One hawk feather folded over near its middle, its tip half in front. Measured from frame 25 of the 1891 crest book. 一枚の鷹の羽を真ん中あたりで二つに折り、先の半分を手前に出した紋です。1891年の紋帳の25コマの図から寸法を取りました。
+- **折れ葉柊 (`oreba-hiiragi`).** One holly leaf folded over near its middle, its spiny tip half in front. Measured from frame 43 of the 1891 crest book. 一枚の柊の葉を真ん中あたりで折り、とげのある先の半分を手前に出した紋です。1891年の紋帳の43コマの図から寸法を取りました。
 
 ### Changed
 

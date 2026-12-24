@@ -1451,6 +1451,7 @@ export default {
     "hosowa-ni-renge-ha": "Feuille de lotus dans un anneau fin",
     "janome-takanoha": "Plumes de faucon en œil de serpent",
     "ore-takanoha": "Plume de faucon repliée",
+    "oreba-hiiragi": "Feuille d’osmanthe repliée",
   },
   families: {
     "hagoita": "Raquette de volant",

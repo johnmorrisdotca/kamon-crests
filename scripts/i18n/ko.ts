@@ -1451,6 +1451,7 @@ export default {
     "hosowa-ni-renge-ha": "가는 고리 안의 연잎",
     "janome-takanoha": "뱀눈 모양 매의 깃",
     "ore-takanoha": "접힌 매의 깃",
+    "oreba-hiiragi": "접힌 구골나무 잎",
   },
   families: {
     "hagoita": "하고이타",

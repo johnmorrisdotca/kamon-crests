@@ -1451,6 +1451,7 @@ export default {
     "hosowa-ni-renge-ha": "Hoja de loto en un aro fino",
     "janome-takanoha": "Plumas de halcón en ojo de serpiente",
     "ore-takanoha": "Pluma de halcón doblada",
+    "oreba-hiiragi": "Hoja de falso acebo doblada",
   },
   families: {
     "hagoita": "Pala de volante",

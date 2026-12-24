@@ -1451,6 +1451,7 @@ export default {
     "hosowa-ni-renge-ha": "Lotosblatt im dünnen Ring",
     "janome-takanoha": "Habichtsfedern als Schlangenauge",
     "ore-takanoha": "Gefaltete Habichtsfeder",
+    "oreba-hiiragi": "Gefaltetes Osmanthusblatt",
   },
   families: {
     "hagoita": "Federballschläger",

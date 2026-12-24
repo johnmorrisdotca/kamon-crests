@@ -1451,6 +1451,7 @@ export default {
     "hosowa-ni-renge-ha": "細圈內的蓮葉",
     "janome-takanoha": "蛇目鷹羽",
     "ore-takanoha": "摺疊的鷹羽",
+    "oreba-hiiragi": "摺疊的柊葉",
   },
   families: {
     "hagoita": "羽子板",
