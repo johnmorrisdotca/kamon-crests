@@ -24,9 +24,10 @@ const stamen = (top: number, wide: number, foot: number): Region[] => [
 ];
 const seam = thickSeg([38, 33.2], [62, 52.8], white);
 const seams = [seam, seam.map(mirrored)];
+const allSeams = [...seams, ...seams.map((loop) => loop.map((piece) => rotated(piece, 180 * DEG)))];
 
 const upper = carve([upperPetal], [disc([0, 0], heart + white), ...stamen(36.5, 4.6, 3.6), ...seams]);
-const side = carve([sidePetal], [disc([0, 0], heart + white), ...stamen(39.2, 4.6, 3.6), ...seams.map((loop) => loop.map((piece) => rotated(piece, 90 * DEG)))]);
+const side = carve([sidePetal], [disc([0, 0], heart + white), ...stamen(39.2, 4.6, 3.6), ...allSeams.map((loop) => loop.map((piece) => rotated(piece, 90 * DEG)))]);
 
 export const kawariHanabishiKuzushiBuild = (c: Builder): void => {
   c.precision(3);
