@@ -55,7 +55,7 @@ const flower: Part[] = [
 ];
 
 export const itowaNiChobanBishiBuild = (c: Builder): void => {
-  c.precision(2);
+  c.precision(3);
   c.ring("ring-thin", R, 5.6);
   const loops = stacked([{ ink: carve([plate], [drop, ...pair(curls)]) }, ...flower], white);
   c.group(() => {
