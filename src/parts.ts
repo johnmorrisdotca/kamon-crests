@@ -320,8 +320,8 @@ export const TURNS: readonly Term[] = [
 ];
 
 /**
- * Where a crest comes from, a record's `origin`: `book`, a crest with its own cell in the 1892 crest book, or `variant`, one with no cell
- * of its own there. Filter with `findCrests({ origin: "book" })` in `/search` to leave the variants out.
+ * Where a crest comes from, a record's `origin`: `book`, a crest drawn from its own cell in the 1892 or the 1891 crest book, or
+ * `variant`, one that is not. Filter with `findCrests({ origin: "book" })` in `/search` to leave the variants out.
  *
  * @example
  * ```ts
@@ -331,8 +331,8 @@ export const TURNS: readonly Term[] = [
  * ```
  */
 export const ORIGINS: readonly Term[] = [
-  t("book", "From the book", "紋帳にある紋", "もんちょうにあるもん", "monchō ni aru mon", "It has its own cell in the 1892 crest book (NDL 780550).", "1892年の紋帳（国立国会図書館 780550）に、この紋そのものの図があります。"),
-  t("variant", "Variant", "紋帳にない紋", "もんちょうにないもん", "monchō ni nai mon", "It has no cell of its own in the 1892 crest book. Its parts come from the book's cells or from a plain construction, and its provenance names them.", "1892年の紋帳に、この紋そのものの図はありません。部品は紋帳の図か簡単な作図から取っていて、どこから取ったかは出典の説明に書いています。"),
+  t("book", "From the book", "紋帳にある紋", "もんちょうにあるもん", "monchō ni aru mon", "It is drawn from its own cell in the 1892 crest book (NDL 780550) or the 1891 one (NDL 780551).", "1892年の紋帳（国立国会図書館 780550）か1891年の紋帳（同 780551）にある、この紋そのものの図から描いています。"),
+  t("variant", "Variant", "紋帳にない紋", "もんちょうにないもん", "monchō ni nai mon", "It is not drawn from a cell of its own. Its parts come from the crest books' cells or from a plain construction, and its provenance names them.", "紋帳のこの紋そのものの図から描いたものではありません。部品は紋帳の図か簡単な作図から取っていて、どこから取ったかは出典の説明に書いています。"),
 ];
 
 const NUMBERS: readonly [string, string, string][] = [

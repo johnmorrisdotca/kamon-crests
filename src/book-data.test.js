@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 
-import { bookCellKey, bookData, bookIndexText, bookLinks, bookPageKey, bookSourceCell, bookStates } from "../scripts/book-data.mjs";
+import { bookCellKey, bookData, bookIndexText, bookLinks, bookPageKey, bookSourceCell, bookStates, secondBookCell } from "../scripts/book-data.mjs";
 import { ALL } from "../scripts/crests/index.ts";
 import { NUMBERS } from "../scripts/crests/numbers.ts";
 import { RECORDS } from "./data/records.data.ts";
@@ -57,6 +57,19 @@ describe("1892 book data", () => {
     expect(bookSourceCell(source("left page, third row, the cell at the page's left edge"))).toEqual({ frame: 39, page: "L", row: 3, col: 4 });
     expect(bookSourceCell(source("in the middle of the spread", "右頁、四段目、右から二列目「菊」"))).toEqual({ frame: 39, page: "R", row: 4, col: 2 });
     expect(bookSourceCell(source("somewhere on the spread"))).toBeNull();
+  });
+
+  it("reads a cell of the 1891 book, two rows of five to a page, and keeps it out of the 1892 index", () => {
+    const second = (en, frame = 23) => ({ url: "https://dl.ndl.go.jp/pid/780551", frame, place: { en, ja: "" } });
+    const crestFromIt = crest("second", 1, "菊", second("right page, second row, fifth column from the right (きく)", 39));
+    const badlyCited = crest("bad", 2, "菊", second("right page, third row, first column from the right"));
+
+    expect(secondBookCell(second("left page, first row, fifth column from the right"))).toEqual({ frame: 23, page: "L", row: 1, col: 5 });
+    expect(secondBookCell(second("left page, third row, first column from the right"))).toBeNull();
+    expect(secondBookCell(second("left page, first row, first column from the right", 46))).toBeNull();
+    expect(secondBookCell(source("left page, first row, first column from the right"))).toBeNull();
+    expect(bookSourceCell(crestFromIt.source)).toBeNull();
+    expect(bookLinks([cell({})], [crestFromIt, badlyCited])).toEqual({ cells: new Map(), unmatched: ["bad"], shared: [] });
   });
 
   it("gives an undrawn cell its own English gloss instead of a related variant's name", () => {

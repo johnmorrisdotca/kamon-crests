@@ -75,7 +75,7 @@ export interface CrestQuery extends Partial<Record<CrestCount, CountRange>> {
   motifFamily?: string | string[];
   /** A tag's id, or several: "bird" for every bird crest (see `TAGS` in `/manifest`). */
   tag?: string | string[];
-  /** Where the crests come from: `book` for those with their own cell in the 1892 crest book, `variant` for those with none (`ORIGINS` in `/parts`). */
+  /** Where the crests come from: `book` for those drawn from their own cell in a crest book, `variant` for the rest (`ORIGINS` in `/parts`). */
   origin?: CrestOrigin;
   /** True for crests that have a present-day user; a kind ("company", "government", "shrine-temple", "town", "team", "other") for crests used by that kind. */
   usedBy?: boolean | "company" | "government" | "shrine-temple" | "town" | "team" | "other";
@@ -321,7 +321,7 @@ const matchQuery = (query: CrestQuery) => {
  * console.log(findCrests({ tag: "bird" }).length);                             // birds, including sparrows
  * console.log(findCrests({ circles: 2 }).length);                              // every crest of exactly two circles
  * console.log(findCrests({ circles: { min: 10 }, sort: "strokes" })[0]?.id);   // of ten circles or more, the fewest strokes first
- * console.log(findCrests({ origin: "book" }).length);                          // the crests with their own cell in the 1892 book, the variants left out
+ * console.log(findCrests({ origin: "book" }).length);                          // the crests drawn from their own cell in a crest book, the variants left out
  * ```
  */
 export const findCrests = (query: CrestQuery = {}): CrestRecord[] => {

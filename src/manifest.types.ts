@@ -167,9 +167,9 @@ export interface CrestStats {
 export type VariantKind = "base" | "form" | "tone" | "count" | "frame" | "arrangement" | "combination" | "house";
 
 /**
- * Where a crest comes from: `book` for a crest with its own cell in the 1892 crest book (NDL 780550), `variant` for one with no cell of
- * its own there, put together from parts drawn from the book or from a plain construction. `ORIGINS` in `/parts` names them in both
- * languages, and `findCrests({ origin })` in `/search` filters by them.
+ * Where a crest comes from: `book` for a crest drawn from its own cell in the 1892 crest book (NDL 780550) or the 1891 one (NDL 780551),
+ * `variant` for one that is not, put together from parts drawn from the books or from a plain construction. `ORIGINS` in `/parts` names
+ * them in both languages, and `findCrests({ origin })` in `/search` filters by them.
  *
  * @example
  * ```ts
@@ -286,7 +286,7 @@ export interface CrestRecord {
   variantKind: VariantKind;
   /** Its place among the crests of its family that are of its kind, from 1. */
   variantRank: number;
-  /** Where it comes from: `book` when it has its own cell in the 1892 crest book, `variant` when it has none. */
+  /** Where it comes from: `book` when it is drawn from its own cell in a crest book, `variant` when it is not. */
   origin: CrestOrigin;
   /** A frame's id: "none", "ring-thin", "ring-medium", "hexagon", "mokko". */
   frame: string;

@@ -47,8 +47,8 @@ Kamon Crests なら、サイトに家紋をクリップアートではなくベ�
 
 ## The best of it / 特長
 
-- **Drawn from the construction, or from a period crest book.** A geometric crest is a handful of circles, arcs, lines and curves placed by the rules that crest has always been drawn by. A leaf or flower crest is vectorised from a public-domain crest book of 1892 at the National Diet Library, cleaned into smooth curves and mirrored or turned exactly, with the book, the frame and the place on the page cited for each ([provenance](./docs/provenance.md)). Nothing embeds a raster, and the paths are clean at any size ([how crests are constructed](./docs/guides/how-crests-are-constructed.md)).
-  <br>**割付に沿って描くか、当時の紋帳から描き起こします。** 幾何学的な家紋は、昔からの作図の決まりに従って、いくつかの円・弧・直線・曲線を配置して描きます。葉や花の家紋は、国立国会図書館にある著作権の切れた1892年の紋帳からベクター化し、なめらかな曲線に整えて、正確に反転または回転させます。家紋ごとに紋帳、コマ、紙面上の位置を[出典](./docs/provenance.md)に記しています。ラスター画像は埋め込まず、どんな大きさでもパスはきれいなままです。[家紋の作図](./docs/guides/ja/how-crests-are-constructed.md)もご覧ください。
+- **Drawn from the construction, or from a period crest book.** A geometric crest is a handful of circles, arcs, lines and curves placed by the rules that crest has always been drawn by. A leaf or flower crest is vectorised from a public-domain crest book of 1892 or 1891 at the National Diet Library, cleaned into smooth curves and mirrored or turned exactly, with the book, the frame and the place on the page cited for each ([provenance](./docs/provenance.md)). Nothing embeds a raster, and the paths are clean at any size ([how crests are constructed](./docs/guides/how-crests-are-constructed.md)).
+  <br>**割付に沿って描くか、当時の紋帳から描き起こします。** 幾何学的な家紋は、昔からの作図の決まりに従って、いくつかの円・弧・直線・曲線を配置して描きます。葉や花の家紋は、国立国会図書館にある著作権の切れた1892年か1891年の紋帳からベクター化し、なめらかな曲線に整えて、正確に反転または回転させます。家紋ごとに紋帳、コマ、紙面上の位置を[出典](./docs/provenance.md)に記しています。ラスター画像は埋め込まず、どんな大きさでもパスはきれいなままです。[家紋の作図](./docs/guides/ja/how-crests-are-constructed.md)もご覧ください。
 
 <p align="center">
 <picture>
@@ -393,9 +393,9 @@ The designs are centuries old. The drawings are made for this package, from each
 
 ### Using these crests / 家紋の利用について
 
-The traditional designs belong to no one, and every drawing in this package is made for it, under the MIT licence: drawn from the crest's own construction or, for the leaf and flower crests, vectorised from a public-domain crest book of 1892 and made exactly symmetric. None is copied from a modern crest book, a piece of software or a clip-art set, whose drawings are their own. Two notes, as facts and not as legal advice. Japan's Trademark Act, Article 4(1)(i), does not allow the imperial chrysanthemum crest (菊花紋章), or a mark like it, to be registered as a trademark. And the paulownia is the Government of Japan's emblem. Both are here for reference, not for use as anyone's brand. Company logos are never drawn: the `usedBy` field only states a relation, with its source. See [using these crests](./docs/guides/using-these-crests.md).
+The traditional designs belong to no one, and every drawing in this package is made for it, under the MIT licence: drawn from the crest's own construction or, for the leaf and flower crests, vectorised from a public-domain crest book of 1892 or 1891 and made exactly symmetric. None is copied from a modern crest book, a piece of software or a clip-art set, whose drawings are their own. Two notes, as facts and not as legal advice. Japan's Trademark Act, Article 4(1)(i), does not allow the imperial chrysanthemum crest (菊花紋章), or a mark like it, to be registered as a trademark. And the paulownia is the Government of Japan's emblem. Both are here for reference, not for use as anyone's brand. Company logos are never drawn: the `usedBy` field only states a relation, with its source. See [using these crests](./docs/guides/using-these-crests.md).
 
-伝統的な図案は誰のものでもありません。すべての図はこのパッケージのために描いたもので、MIT ライセンスです。家紋ごとの作図に沿って描き、葉や花の紋は著作権の切れた1892年の紋帳からベクター化して、正確な対称に整えています。現代の紋帳・ソフトウェア・クリップアートの図はそれぞれの作者のもので、ここには転用していません。以下の二点は事実の説明であり、法的な助言ではありません。日本の商標法第4条第1項第1号は、菊花紋章やそれに似た標章を商標として登録することを認めていません。また、桐は日本政府の紋章です。どちらも参考のために収録しており、ブランドに使うためのものではありません。企業のロゴは描いていません。`usedBy` には関係だけを出典付きで記しています。[家紋の利用について](./docs/guides/ja/using-these-crests.md)をご覧ください。
+伝統的な図案は誰のものでもありません。すべての図はこのパッケージのために描いたもので、MIT ライセンスです。家紋ごとの作図に沿って描き、葉や花の紋は著作権の切れた1892年か1891年の紋帳からベクター化して、正確な対称に整えています。現代の紋帳・ソフトウェア・クリップアートの図はそれぞれの作者のもので、ここには転用していません。以下の二点は事実の説明であり、法的な助言ではありません。日本の商標法第4条第1項第1号は、菊花紋章やそれに似た標章を商標として登録することを認めていません。また、桐は日本政府の紋章です。どちらも参考のために収録しており、ブランドに使うためのものではありません。企業のロゴは描いていません。`usedBy` には関係だけを出典付きで記しています。[家紋の利用について](./docs/guides/ja/using-these-crests.md)をご覧ください。
 
 ### The family / 関連パッケージ
 

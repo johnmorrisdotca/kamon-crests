@@ -9,7 +9,7 @@ Read [Draw a crest: a guide for contributors](https://github.com/johnmorrisdotca
 
 **The crest** (Japanese name, romaji, and its line in `docs/coverage.md`):
 
-**The 1892 book cell** (NDL 780550: frame, left or right page, row, column), or "still looking":
+**The book cell** (the 1892 book, NDL 780550, or if it has none the 1891 one, NDL 780551: frame, left or right page, row, column), or "still looking":
 
 **The crest already drawn that it builds on**, if any:
 

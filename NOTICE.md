@@ -52,7 +52,7 @@ The code of this package is under the MIT licence (see [LICENSE](LICENSE)). So i
 
 A family crest is a design centuries old. No one owns the design, and a design is not a drawing: each maker draws it afresh from
 its rules, and each drawing is its maker's. The geometric crests in this package are drawn from their construction. The organic
-crests in the table below were vectorised from a crest book whose protection has expired. Outlines were cleaned of print noise
+crests in the lists below were vectorised from crest books whose protection has expired. Outlines were cleaned of print noise
 and ink spread. Symmetric parts were mirrored or turned exactly. No scan, crop or picture of the book is in the package or the repository: only the paths drawn from it, and this citation. The few crests
 listed under "Crests measured from present-day pictures" below are the exception: their drawings still carry proportions read, as numbers,
 from present-day pictures, some of them share-alike, and one of them, 千鳥, re-strikes a construction from a modern manual. No picture,
@@ -1094,6 +1094,12 @@ New crests are measured only from the 1892 crest book, cell by cell as listed he
 立烏帽子 (`tate-eboshi`) was measured from [frame 42 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/42) (left page, second row, fourth column from the right, 立ゑぼし), read on 2026-12-22. 1892年の紋帳42コマ（左頁、二段目、右から四列目）を2026年12月22日に読み、寸法を測りました。
 
 三つ茶の実 (`mitsu-cha-no-mi`) was measured from [frame 12 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/12) (left page, third row, third column from the right, 三ッ茶のみ), read on 2026-12-22. 1892年の紋帳12コマ（左頁、三段目、右から三列目）を2026年12月22日に読み、寸法を測りました。
+
+### The 1891 book
+
+明治新撰伊呂波分紋帳大全 (*Meiji shinsen Iroha-wake monchō taizen*), edited by 新井藤治郎 (Arai Tōjirō), published by 風祥堂 (Fūshōdō), Tokyo, 1891
+(明治24年), at the National Diet Library: [NDL 780551](https://dl.ndl.go.jp/pid/780551). The Library marks it 保護期間満了 (public domain). It is
+used only for crests the 1892 book has no cell for, and no scan or crop of it is in the package or the repository. The crests drawn from it:
 
 ## Names, readings and houses
 

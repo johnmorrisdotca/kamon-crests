@@ -2,7 +2,7 @@
 
 **For a new or redrawn crest**
 
-- The crest, and its cell in the 1892 book (NDL 780550: frame, page, row, column):
+- The crest, and its cell in the 1892 book (NDL 780550) or the 1891 one (NDL 780551): frame, page, row, column:
 - Any number taken from a Wikimedia Commons picture (a count, an aspect ratio, a main angle), or "none":
 - The side-by-side sheet (drag the PNG here): ours, the book cell, ours over the book cell, the Commons picture if any, our guides
 - What differs from the book, and why:
