@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "iori-zasa-fukura-suzume": "조릿대 암자 아래의 부푼 참새",
     "sagi-giri": "오동 모양 백로",
     "noshi-giri": "오동 모양 노시",
     "rikyu-giri": "리큐 오동",

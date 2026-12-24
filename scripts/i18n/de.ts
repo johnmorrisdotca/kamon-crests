@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "iori-zasa-fukura-suzume": "Aufgeplusterter Spatz unter einer Hütte aus Zwergbambus",
     "sagi-giri": "Reiher in Paulownienform",
     "noshi-giri": "Noshi in Paulownienform",
     "rikyu-giri": "Rikyū-Paulownie",
