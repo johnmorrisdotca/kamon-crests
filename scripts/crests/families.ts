@@ -498,6 +498,7 @@ const KIND_OF: Record<string, VariantKind> = {
   "maru-ni-takara-musubi": "form",
   "maru-ni-omodaka": "form",
   "itowa-ni-omodaka": "form",
+  "chuwa-ni-daki-omodaka": "form",
   "suo-cho": "form",
   "eda-maru-nanten": "form",
   "maru-ni-hidari-mitsu-tomoe": "form",
@@ -638,7 +639,6 @@ const KIND_OF: Record<string, VariantKind> = {
 const TWIN_OF: Record<string, string> = {
   "mitsu-ogi": "mitsu-kumiawase-ogi",
   "chuwa-ni-tama": "kokumochi-hoju",
-  "chuwa-ni-daki-omodaka": "daki-omodaka",
   "futowa-ni-tsuru-katabami": "tsuru-katabami",
   "maru-ni-kaji-no-ha": "kaji-no-ha",
   "itowa-ni-takara-musubi": "kaku-takara-musubi",
