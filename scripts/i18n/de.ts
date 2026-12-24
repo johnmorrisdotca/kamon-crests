@@ -1449,6 +1449,7 @@ export default {
     "asa-no-hana": "Hanfblüte",
     "tsuta-bana": "Efeublüten",
     "hosowa-ni-renge-ha": "Lotosblatt im dünnen Ring",
+    "janome-takanoha": "Habichtsfedern als Schlangenauge",
   },
   families: {
     "hagoita": "Federballschläger",

@@ -1449,6 +1449,7 @@ export default {
     "asa-no-hana": "麻之花",
     "tsuta-bana": "常春藤花",
     "hosowa-ni-renge-ha": "細圈內的蓮葉",
+    "janome-takanoha": "蛇目鷹羽",
   },
   families: {
     "hagoita": "羽子板",

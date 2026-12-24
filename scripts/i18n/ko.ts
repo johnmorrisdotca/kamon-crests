@@ -1449,6 +1449,7 @@ export default {
     "asa-no-hana": "삼꽃",
     "tsuta-bana": "담쟁이꽃",
     "hosowa-ni-renge-ha": "가는 고리 안의 연잎",
+    "janome-takanoha": "뱀눈 모양 매의 깃",
   },
   families: {
     "hagoita": "하고이타",

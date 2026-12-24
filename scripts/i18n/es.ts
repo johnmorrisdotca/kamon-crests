@@ -1449,6 +1449,7 @@ export default {
     "asa-no-hana": "Flor de cáñamo",
     "tsuta-bana": "Flores de hiedra",
     "hosowa-ni-renge-ha": "Hoja de loto en un aro fino",
+    "janome-takanoha": "Plumas de halcón en ojo de serpiente",
   },
   families: {
     "hagoita": "Pala de volante",

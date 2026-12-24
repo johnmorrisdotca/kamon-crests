@@ -1449,6 +1449,7 @@ export default {
     "asa-no-hana": "Fleur de chanvre",
     "tsuta-bana": "Fleurs de lierre",
     "hosowa-ni-renge-ha": "Feuille de lotus dans un anneau fin",
+    "janome-takanoha": "Plumes de faucon en œil de serpent",
   },
   families: {
     "hagoita": "Raquette de volant",
