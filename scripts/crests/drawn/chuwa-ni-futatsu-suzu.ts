@@ -9,6 +9,8 @@ const KNOB: Circle = { c: [0, 49], r: 7.5 };
 const COLLAR: Circle = { c: [0, 64], r: 23.2 };
 const HOLE: Circle = { c: [0, -37.5], r: 5.7 };
 const NECK = 2.5;
+/** The foot of a bell on the far side of its slot, which the left bell does not show. */
+const BEYOND: Region = [seg([0, HOLE.c[1]], [0, -60]), seg([0, -60], [25, -60]), seg([25, -60], [25, HOLE.c[1]]), seg([25, HOLE.c[1]], [0, HOLE.c[1]])];
 
 const line = (a: V, b: V, bow: number): Region => {
   const arc = bowedArc(a, b, bow);
@@ -81,6 +83,7 @@ export const chuwaNiFutatsuSuzuBuild = (c: Builder): void => {
   c.ring("ring-medium");
   const one = bell();
   const right: V = [22, 7];
+  const left: V = [-23, -3];
   c.fill("bell", toPath(placed(one, 5, right), { k: 1 }));
-  c.fill("bell", toPath(carve(placed(one, -20, [-23, -3]), [disc(right, BODY.r + WHITE)]), { k: 1 }));
+  c.fill("bell", toPath(carve(placed(one, -20, left), [disc(right, BODY.r + WHITE), ...placed([BEYOND], -20, left)]), { k: 1 }));
 };
