@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { arcA, carve, toPath } from "../../construct/compass.ts";
+import { arcA, carve, disc, mirrored, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { smoothRun, stripRun } from "../../construct/smooth-run.ts";
@@ -28,11 +28,13 @@ const lower: Mark[] = [
 const seam = [...upper, ...lower.slice(1), ...flip([...upper, ...lower.slice(1, -1)]).reverse()];
 const middle = p(0, -42);
 const hole: Region = [arcA(middle, 23.4 * k, 0, Math.PI), arcA(middle, 23.4 * k, Math.PI, 2 * Math.PI)];
-const heart = both([[0, 66, 1], [9.7, 53.9], [11.9, 49.7], [12.1, 44.7], [10.7, 41.8], [8.2, 40], [5.3, 39.5], [2.6, 40.5], [0.7, 42.7], [0, 46, 1]]);
+const heart = both([[0, 66, 1], [9.7, 53.9], [11.9, 49.7], [12.1, 44.7], [10.7, 41.8], [8.2, 40], [5.3, 39.5], [2.6, 40.2], [0, 41.6, 1]]);
+const curl = [...stripRun(place([[0.4, 38, 1], [0.9, 43], [3, 46.2], [5.6, 45.9], [6.3, 43.6, 1]]), white), disc(p(6.3, 43.6), white / 2)];
+const opening = carve([heart], [...curl, ...curl.map((loop) => loop.map(mirrored))]);
 
 export const dansenChobanBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
-  const ink = carve([plate], [...stripRun(place(seam), white), heart, hole]);
+  const ink = carve([plate], [...stripRun(place(seam), white), ...opening, hole]);
   c.fill(motif, toPath(ink, { k: 1 }), "evenodd");
 };
