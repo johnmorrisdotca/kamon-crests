@@ -11,6 +11,10 @@ export const yukiwaGataHansho = defineCrest({
   motifs: [{ motif: "fire-bell", count: 1, arrangement: "single" }],
   families: [],
   aliases: ["雪わがたはん"],
+  note: {
+    en: "The book's label says only 雪わがたはん (yukiwa-gata han). The drawing is a bell, so we took はん as short for 半鐘 (hanshō, a small hanging bell).",
+    ja: "紋帳の名札は「雪わがたはん」だけです。図が鐘の形なので、「はん」は半鐘を短く書いたものと考えました。",
+  },
   source: { ...cell(8, "right page, fourth row, fourth column from the right: 雪わがたはん", "右頁、四段目、右から四列目「雪わがたはん」"), read: "2026-12-23" },
   measured: "Read with half the width of the flared rim at 91 units and drawn at 0.87 of that, so the whole bell fits the page. The two printed halves differ by up to 5 units and the bell leans a little; each mark is their mean, so the halves are exact mirrors. The body is ink and every printed line is a white line; the fifteen printed rings on the body, three of them filled in, are plain white studs. The row of small dots has nine; one more on each side, half lost in the outline, is left out. The printed hanger has a thin inner line that is partly blotted; here it is solid. The four beads under the collar are evenly set; the print has them 3 units to one side.",
   construction: {
