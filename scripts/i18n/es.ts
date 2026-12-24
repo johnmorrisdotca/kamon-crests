@@ -1454,6 +1454,7 @@ export default {
     "oreba-hiiragi": "Hoja de falso acebo doblada",
     "kawari-tachibana-bishi": "Rombo de tachibana, variante",
     "mukai-tachibana-bishi": "Rombo de tachibana enfrentados",
+    "fusen-tachibana": "Tachibana de línea flotante",
   },
   families: {
     "hagoita": "Pala de volante",

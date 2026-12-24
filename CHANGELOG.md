@@ -16,6 +16,7 @@ All notable changes to this project are written here. The format follows
 - **折れ葉柊 (`oreba-hiiragi`).** One holly leaf folded over near its middle, its spiny tip half in front. Measured from frame 43 of the 1891 crest book. 一枚の柊の葉を真ん中あたりで折り、とげのある先の半分を手前に出した紋です。1891年の紋帳の43コマの図から寸法を取りました。
 - **変わり橘菱 (`kawari-tachibana-bishi`).** One tachibana fruit stands upright in a diamond made of its own leaves. Measured from frame 24 of the 1891 crest book. 葉で形づくった菱形の中に、橘の実を一つまっすぐ立てた紋です。1891年の紋帳の24コマの図から寸法を取りました。
 - **向かい橘菱 (`mukai-tachibana-bishi`).** Two tachibana fruits meet tip to tip in a diamond made of their long leaves. Measured from frame 24 of the 1891 crest book. 長い葉で形づくった菱形の中で、二つの橘の実が先を向かい合わせた紋です。1891年の紋帳の24コマの図から寸法を取りました。
+- **浮線橘 (`fusen-tachibana`).** One tachibana fruit with curling tendrils and long leaves that rise round it in a circle. Measured from frame 24 of the 1891 crest book. 橘の実一つのまわりに、巻いたつると長い葉を円く立ち上げた紋です。1891年の紋帳の24コマの図から寸法を取りました。
 
 ### Changed
 

@@ -1454,6 +1454,7 @@ export default {
     "oreba-hiiragi": "Feuille d’osmanthe repliée",
     "kawari-tachibana-bishi": "Losange de tachibana, variante",
     "mukai-tachibana-bishi": "Losange de tachibana face à face",
+    "fusen-tachibana": "Tachibana à lignes flottantes",
   },
   families: {
     "hagoita": "Raquette de volant",

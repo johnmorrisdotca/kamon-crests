@@ -1454,6 +1454,7 @@ export default {
     "oreba-hiiragi": "折叠的柊叶",
     "kawari-tachibana-bishi": "变体橘菱形",
     "mukai-tachibana-bishi": "相对橘菱形",
+    "fusen-tachibana": "浮线橘",
   },
   families: {
     "hagoita": "羽子板",
