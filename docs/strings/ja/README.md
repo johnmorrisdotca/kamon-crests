@@ -685,9 +685,9 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | term `right` | 右 (みぎ) | Right |
 | term `right` about | 尾が流れる向きで呼びます。頭が反時計回りに進み、尾がそのあとを時計回りに流れます。 | Named for the way the tails flow: clockwise, behind heads that lead counter-clockwise. |
 | term `book` | 紋帳にある紋 (もんちょうにあるもん) | From the book |
-| term `book` about | 1892年の紋帳（国立国会図書館 780550）に、この紋そのものの図があります。 | It has its own cell in the 1892 crest book (NDL 780550). |
+| term `book` about | 1892年の紋帳（国立国会図書館 780550）か1891年の紋帳（同 780551）にある、この紋そのものの図から描いています。 | It is drawn from its own cell in the 1892 crest book (NDL 780550) or the 1891 one (NDL 780551). |
 | term `variant` | 紋帳にない紋 (もんちょうにないもん) | Variant |
-| term `variant` about | 1892年の紋帳に、この紋そのものの図はありません。部品は紋帳の図か簡単な作図から取っていて、どこから取ったかは出典の説明に書いています。 | It has no cell of its own in the 1892 crest book. Its parts come from the book's cells or from a plain construction, and its provenance names them. |
+| term `variant` about | 紋帳のこの紋そのものの図から描いたものではありません。部品は紋帳の図か簡単な作図から取っていて、どこから取ったかは出典の説明に書いています。 | It is not drawn from a cell of its own. Its parts come from the crest books' cells or from a plain construction, and its provenance names them. |
 | warrior house | 明智 (あけち) | Akechi |
 | warrior house Akechi, about | 美濃の土岐家の分家で、明智光秀を出しました。 | A branch of the Mino Toki that included Akechi Mitsuhide. |
 | warrior house Akechi, `kikyo` source | 日本語版ウィキペディア | Japanese Wikipedia |
@@ -1188,7 +1188,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `origin_book` | 紋帳にある紋 | From the book |
 | demo `origin_variant` | 紋帳にない紋 | Variants |
 | demo `origin_variant_mark` | 紋帳にない紋 | Variant |
-| demo `origin_variant_about` | 1892年の紋帳に、この紋そのものの図はありません。部品がどこから来たかは出典の説明に書いています。 | Not in the 1892 crest book: it has no cell of its own there. Its provenance says where its parts come from. |
+| demo `origin_variant_about` | 紋帳のこの紋そのものの図から描いたものではありません。部品がどこから来たかは出典の説明に書いています。 | Not drawn from a cell of its own in a crest book. Its provenance says where its parts come from. |
 | demo `clear` | 解除 | Clear |
 | demo `shown` | {total}件中{n}件 | {n} of {total} crests |
 | demo `none_found` | これらの部品をすべて持つ家紋はありません。選択を一つ外すと広がります。 | No crest has all of those parts. Clear a choice to widen the search. |
