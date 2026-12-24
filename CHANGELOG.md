@@ -29,6 +29,24 @@ All notable changes to this project are written here. The format follows
 - **龍頭兜 (`tatsugashira-kabuto`).** A samurai helmet with a dragon's head between two broad horns. Vectorised from frame 19 of the 1892 crest book. 幅の広い二本の角の間に龍の頭を付けた兜です。1892年の紋帳の19コマから描き起こしました。
 - **追い崩し祇園守 (`oikuzushi-gion-mamori`).** Two tied scrolls with ribbons and leaves that chase one another round them. Vectorised from frame 32 of the 1892 crest book. 紐で結んだ二本の巻物のまわりを、帯と葉が追いかけるように回る祇園守です。1892年の紋帳の32コマから描き起こしました。
 - **松葉蝶 (`matsuba-cho`).** Pine needles bent into the shape of a butterfly. Vectorised from frame 31 of the 1892 crest book. 松葉を曲げて、蝶の形にした紋です。1892年の紋帳の31コマから描き起こしました。
+- **剣蛇の目 (`ken-janome`).** Three thick rings and three broad sword points stand round a small disc. Measured from frame 42 of the 1892 crest book. 小さな丸のまわりに、三つの太い輪と、先の広い三本の剣が並ぶ紋です。1892年の紋帳の42コマから測って描きました。
+- **破れ麻の葉 (`yabure-asa-no-ha`).** Two hemp stars stand side by side with some of their leaves torn away. Measured from frame 34 of the 1892 crest book. 葉がところどころ欠けた麻の葉が二つ並ぶ紋です。1892年の紋帳の34コマから測って描きました。
+- **崩し亀甲花菱 (`kuzushi-kikko-hanabishi`).** A flower lozenge lies over a tall tortoise shell laid across a wide one. Measured from frame 41 of the 1892 crest book. 縦長と横長の亀甲を重ね、その上に花菱を置いた紋です。1892年の紋帳の41コマから測って描きました。
+- **島原扇 (`shimabara-ogi`).** Two open fans lie one above the other. Measured from frame 35 of the 1892 crest book. 開いた扇を上下に二本重ねた紋です。1892年の紋帳の35コマから測って描きました。
+- **高崎扇 (`takasaki-ogi`).** Three open fans with jagged edges turn round the middle and make a star of twelve points. Measured from frame 35 of the 1892 crest book. 先がぎざぎざの扇を三本、輪になるように並べた紋です。1892年の紋帳の35コマから測って描きました。
+- **棕櫚 (`shuro`).** One open palm leaf with fourteen leaflets stands on a short stalk. Measured from frame 42 of the 1892 crest book. 十四枚に分かれて開いた棕櫚の葉を一枚立てた紋です。1892年の紋帳の42コマから測って描きました。
+- **杵屋桜 (`kineya-zakura`).** Seven small cherry blossoms stand on long curved stalks. Measured from frame 37 of the 1892 crest book. 長く曲がった茎の先に、小さな桜の花が七つ咲く紋です。1892年の紋帳の37コマから測って描きました。
+- **雪家の雪輪 (`sekka-no-yukiwa`).** Six stems with small paired leaves spread like a snow crystal. Measured from frame 41 of the 1892 crest book. 小さな葉の付いた六本の茎が、雪の結晶のように広がる紋です。1892年の紋帳の41コマから測って描きました。
+- **落葉船 (`ochiba-bune`).** A curled fallen leaf makes a boat, and a second leaf stands in it as the sail. Vectorised from frame 32 of the 1892 crest book. 反った落ち葉を船に、もう一枚の葉を帆に見立てた紋です。1892年の紋帳の32コマから描き起こしました。
+- **公家烏帽子 (`kuge-eboshi`).** A soft court cap lies folded back over its band, with looped cords and two tassels. Vectorised from frame 42 of the 1892 crest book. やわらかい烏帽子が後ろへ折れ、縁の下に紐の輪と房が下がる紋です。1892年の紋帳の42コマから描き起こしました。
+- **神主烏帽子 (`kannushi-eboshi`).** A long, soft priest's cap leans back over its band, with looped cords and two tassels. Vectorised from frame 43 of the 1892 crest book. 長くやわらかい烏帽子が後ろへ寝て、縁の下に紐の輪と房が下がる紋です。1892年の紋帳の43コマから描き起こしました。
+- **侍烏帽子 (`samurai-eboshi`).** A three-cornered front plate stands before a fan of upright pleats, with crossing cords and two tassels below. Vectorised from frame 42 of the 1892 crest book. 三角の前板の後ろに縦の折りひだが広がり、下に紐の輪と二つの房が付く紋です。1892年の紋帳の42コマから描き起こしました。
+- **蔓鍔に葵 (`tsuru-tsuba-ni-aoi`).** Three curling vines make a sword guard of six lobes, with a hollyhock leaf in each pair of curls. Measured from frame 36 of the 1892 crest book. 三本の蔓が巻いて六つのふくらみの鍔の形になり、中に葵の葉が三枚付く紋です。1892年の紋帳の36コマから測って描きました。
+- **水に葉敷き菊 (`mizu-ni-hashiki-giku`).** Half a chrysanthemum with two leaves rises out of a folded stream. Vectorised from frame 39 of the 1892 crest book. 折り返して流れる水から、半分の菊と二枚の葉がのぞく紋です。1892年の紋帳の39コマから描き起こしました。
+- **割り抱き葉菊 (`wari-daki-ha-giku`).** Two halves of a leaf cross their stalks and hold a twelve-petalled chrysanthemum between them. Vectorised from frame 39 of the 1892 crest book. 半分ずつに割れた葉が柄を交わらせ、十二枚の花びらの菊を抱く紋です。1892年の紋帳の39コマから描き起こしました。
+- **菊折り枝 (`kiku-ori-eda`).** A torn branch carries an open chrysanthemum, a half-open one and its leaves. Vectorised from frame 39 of the 1892 crest book. 折った枝に、開いた菊と半分開いた菊、葉が付く紋です。1892年の紋帳の39コマから描き起こしました。
+- **浮線花綾 (`fusen-hana-ryo`).** A flower with curled stamens stands between two winglike groups of petals. Vectorised from frame 32 of the 1892 crest book. 巻いたしべのある花を、羽のような花びらが両わきから囲む紋です。1892年の紋帳の32コマから描き起こしました。
+- **向かい備前蝶 (`mukai-bizen-cho`).** Two butterflies stand face to face, their forelegs joined and their feelers curled. Vectorised from frame 33 of the 1892 crest book. 二匹の蝶が前脚をつなぎ、触角を巻いて向かい合う紋です。1892年の紋帳の33コマから描き起こしました。
 
 ### Fixed
 

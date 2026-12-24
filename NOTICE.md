@@ -1759,3 +1759,21 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 花入り三つ亀甲崩し (`hanairi-mitsu-kikko-kuzushi`) was measured from [frame 41 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/41) (right page, third row, first column from the right, 三ッきつかうくづし), read on 2026-12-22. 1892年の紋帳41コマ（右頁、三段目、右から一列目「三ッきつかうくづし」）を2026年12月22日に読み、寸法を測りました。
 
 建部蝶 (`takebe-cho`) was measured from [frame 34 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/34) (right page, fourth row, first column from the right, 建部てふ), read on 2026-12-22. 1892年の紋帳34コマ（右頁、四段目、右から一列目「建部てふ」）を2026年12月22日に読み、寸法を測りました。
+
+落葉船 (`ochiba-bune`) was vectorised from [frame 32 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/32) (left page, fourth row, third column from the right, おちば船), read on 2026-12-23. 1892年の紋帳32コマ（左頁、四段目、右から三列目「おちば船」）を2026年12月23日に読み、図の線を描き起こしました。
+
+公家烏帽子 (`kuge-eboshi`) was vectorised from [frame 42 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/42) (left page, fourth row, fourth column from the right, 公家ゑぼし), read on 2026-12-23. 1892年の紋帳42コマ（左頁、四段目、右から四列目「公家ゑぼし」）を2026年12月23日に読み、図の線を描き起こしました。
+
+神主烏帽子 (`kannushi-eboshi`) was vectorised from [frame 43 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/43) (right page, second row, first column from the right, 神主ゑぼし), read on 2026-12-23. 1892年の紋帳43コマ（右頁、二段目、右から一列目「神主ゑぼし」）を2026年12月23日に読み、図の線を描き起こしました。
+
+侍烏帽子 (`samurai-eboshi`) was vectorised from [frame 42 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/42) (left page, third row, fourth column from the right, さむらひゑぼし), read on 2026-12-23. 1892年の紋帳42コマ（左頁、三段目、右から四列目「さむらひゑぼし」）を2026年12月23日に読み、図の線を描き起こしました。
+
+水に葉敷き菊 (`mizu-ni-hashiki-giku`) was vectorised from [frame 39 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/39) (left page, first row, third column from the right, 水ニ葉しき菊), read on 2026-12-23. 1892年の紋帳39コマ（左頁、一段目、右から三列目「水ニ葉しき菊」）を2026年12月23日に読み、図の線を描き起こしました。
+
+割り抱き葉菊 (`wari-daki-ha-giku`) was vectorised from [frame 39 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/39) (left page, second row, first column from the right, わりだきはぎく), read on 2026-12-23. 1892年の紋帳39コマ（左頁、二段目、右から一列目「わりだきはぎく」）を2026年12月23日に読み、図の線を描き起こしました。
+
+菊折り枝 (`kiku-ori-eda`) was vectorised from [frame 39 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/39) (right page, second row, fourth column from the right, きくをり枝), read on 2026-12-23. 1892年の紋帳39コマ（右頁、二段目、右から四列目「きくをり枝」）を2026年12月23日に読み、図の線を描き起こしました。
+
+浮線花綾 (`fusen-hana-ryo`) was vectorised from [frame 32 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/32) (left page, second row, fourth column from the right, ふせん花りやう), read on 2026-12-23. 1892年の紋帳32コマ（左頁、二段目、右から四列目「ふせん花りやう」）を2026年12月23日に読み、図の線を描き起こしました。
+
+向かい備前蝶 (`mukai-bizen-cho`) was vectorised from [frame 33 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/33) (left page, fourth row, fourth column from the right, むかひ備前てふ), read on 2026-12-23. 1892年の紋帳33コマ（左頁、四段目、右から四列目「むかひ備前てふ」）を2026年12月23日に読み、図の線を描き起こしました。
