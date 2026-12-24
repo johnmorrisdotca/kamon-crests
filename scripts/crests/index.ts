@@ -890,4 +890,7 @@ modules.push(asaNoHana);
 import * as tsutaBana from "./tsuta-bana.ts";
 modules.push(tsutaBana);
 
+import * as hosowaNiRengeHa from "./hosowa-ni-renge-ha.ts";
+modules.push(hosowaNiRengeHa);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

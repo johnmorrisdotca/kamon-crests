@@ -1103,6 +1103,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 
 - 麻の花 (`asa-no-hana`) was measured from [frame 37](https://dl.ndl.go.jp/pid/780551/1/37), right page, second row, first column from the right (あさのはな). Read 2026-12-24. / 2026年12月24日に37コマ右頁、二段目、右から一列目「あさのはな」を確認しました。
 - 蔦花 (`tsuta-bana`) was measured from [frame 27](https://dl.ndl.go.jp/pid/780551/1/27), left page, first row, second column from the right (つた花). Read 2026-12-24. / 2026年12月24日に27コマ左頁、一段目、右から二列目「つた花」を確認しました。
+- 細輪に蓮華葉 (`hosowa-ni-renge-ha`) was measured from [frame 26](https://dl.ndl.go.jp/pid/780551/1/26), right page, first row, fourth column from the right (細わニれんけ葉). Read 2026-12-24. / 2026年12月24日に26コマ右頁、一段目、右から四列目「細わニれんけ葉」を確認しました。
 
 ## Names, readings and houses
 

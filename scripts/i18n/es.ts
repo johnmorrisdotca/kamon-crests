@@ -1448,6 +1448,7 @@ export default {
     "sakari-no-botan": "Peonía en plena flor",
     "asa-no-hana": "Flor de cáñamo",
     "tsuta-bana": "Flores de hiedra",
+    "hosowa-ni-renge-ha": "Hoja de loto en un aro fino",
   },
   families: {
     "hagoita": "Pala de volante",

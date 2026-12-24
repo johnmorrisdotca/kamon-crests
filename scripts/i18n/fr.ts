@@ -1448,6 +1448,7 @@ export default {
     "sakari-no-botan": "Pivoine en pleine floraison",
     "asa-no-hana": "Fleur de chanvre",
     "tsuta-bana": "Fleurs de lierre",
+    "hosowa-ni-renge-ha": "Feuille de lotus dans un anneau fin",
   },
   families: {
     "hagoita": "Raquette de volant",

@@ -1448,6 +1448,7 @@ export default {
     "sakari-no-botan": "盛开的牡丹",
     "asa-no-hana": "麻之花",
     "tsuta-bana": "常春藤花",
+    "hosowa-ni-renge-ha": "细圈内的莲叶",
   },
   families: {
     "hagoita": "羽子板",

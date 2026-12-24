@@ -1448,6 +1448,7 @@ export default {
     "sakari-no-botan": "활짝 핀 모란",
     "asa-no-hana": "삼꽃",
     "tsuta-bana": "담쟁이꽃",
+    "hosowa-ni-renge-ha": "가는 고리 안의 연잎",
   },
   families: {
     "hagoita": "하고이타",

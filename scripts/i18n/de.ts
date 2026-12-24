@@ -1448,6 +1448,7 @@ export default {
     "sakari-no-botan": "Pfingstrose in voller Blüte",
     "asa-no-hana": "Hanfblüte",
     "tsuta-bana": "Efeublüten",
+    "hosowa-ni-renge-ha": "Lotosblatt im dünnen Ring",
   },
   families: {
     "hagoita": "Federballschläger",
