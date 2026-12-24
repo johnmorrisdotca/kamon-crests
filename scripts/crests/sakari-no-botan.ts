@@ -18,4 +18,5 @@ export const sakariNoBotan = defineCrest({
     ja: "下に、開いた大きな牡丹の花を、少し上から見た形で横たえます。手前に丸い花びら、それを包む幅の広い花びら、その下に一枚、左右に二枚ずつ、奥に四枚を重ね、縁はどれも波打たせます。花のうしろから、白い葉脈の入ったぎざぎざの大きな葉を左右に六枚ずつ立ち上げ、上で内へ曲げます。花と葉で円の形になり、真ん中に細い空きが残ります。",
   },
   build: sakariNoBotanBuild,
+  placementBuild: { module: new URL("./drawn/sakari-no-botan.ts", import.meta.url), export: "sakariNoBotanBuild" },
 });

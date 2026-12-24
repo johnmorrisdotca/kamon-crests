@@ -18,4 +18,5 @@ export const yukiwaGataHansho = defineCrest({
     ja: "丸い吊り輪で下がり、輪の中に小さなつまみがある鐘です。肩に花びらを七枚かぶせ、その下に玉を四つ付けた線と、九つの点を並べます。胴には二本ずつの白い線を渡し、その間に粒を三つずつ五列に置きます。粒の下には半分の花の座と、左右の雲があります。裾は大きく広がり、縁は雪輪のように丸い段と丸い切れ込みを付け、その内側に白い線を沿わせます。",
   },
   build: yukiwaGataHanshoBuild,
+  placementBuild: { module: new URL("./drawn/yukiwa-gata-hansho.ts", import.meta.url), export: "yukiwaGataHanshoBuild" },
 });

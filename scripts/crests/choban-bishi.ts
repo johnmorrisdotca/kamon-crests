@@ -18,4 +18,5 @@ export const chobanBishi = defineCrest({
     ja: "横に広い菱形の打板です。頭の先はとがり、左右に肩があり、下の縁は段のある波形です。頭と胴の間には、左右から空きが入り、内へ巻いて丸く終わります。頭には、先を上にしたハート形の穴をあけます。胴には花びら八枚の花を白い線で描き、その上と左右と下に、先を巻いた蔓を添えます。",
   },
   build: chobanBishiBuild,
+  placementBuild: { module: new URL("./drawn/choban-bishi.ts", import.meta.url), export: "chobanBishiBuild" },
 });
