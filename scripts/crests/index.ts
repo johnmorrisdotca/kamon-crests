@@ -707,8 +707,8 @@ modules.push(shuro);
 import * as kineyaZakura from "./kineya-zakura.ts";
 modules.push(kineyaZakura);
 
-import * as yukiieNoYukiwa from "./yukiie-no-yukiwa.ts";
-modules.push(yukiieNoYukiwa);
+import * as sekkaNoYukiwa from "./sekka-no-yukiwa.ts";
+modules.push(sekkaNoYukiwa);
 
 import * as ochibaBune from "./ochiba-bune.ts";
 modules.push(ochibaBune);

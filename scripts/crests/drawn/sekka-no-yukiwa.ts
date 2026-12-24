@@ -36,7 +36,7 @@ const head: Region = [
 ];
 const arm = carve([thickSeg([0, hub - 1], [0, level], stem), head, ...leaves.flatMap(({ foot, length, belly }) => [leaf(foot, length, belly, 1), leaf(foot, length, belly, -1)])], []);
 
-export const yukiieNoYukiwaBuild = (c: Builder): void => {
+export const sekkaNoYukiwaBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
   c.fill("snow-ring", toPath([disc([0, 0], hub)], { k: 1 }));
