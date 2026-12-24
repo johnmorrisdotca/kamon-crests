@@ -905,4 +905,7 @@ modules.push(orebaHiiragi);
 import * as kawariTachibanaBishi from "./kawari-tachibana-bishi.ts";
 modules.push(kawariTachibanaBishi);
 
+import * as mukaiTachibanaBishi from "./mukai-tachibana-bishi.ts";
+modules.push(mukaiTachibanaBishi);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

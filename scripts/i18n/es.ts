@@ -1453,6 +1453,7 @@ export default {
     "ore-takanoha": "Pluma de halcón doblada",
     "oreba-hiiragi": "Hoja de falso acebo doblada",
     "kawari-tachibana-bishi": "Rombo de tachibana, variante",
+    "mukai-tachibana-bishi": "Rombo de tachibana enfrentados",
   },
   families: {
     "hagoita": "Pala de volante",

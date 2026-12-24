@@ -1453,6 +1453,7 @@ export default {
     "ore-takanoha": "Gefaltete Habichtsfeder",
     "oreba-hiiragi": "Gefaltetes Osmanthusblatt",
     "kawari-tachibana-bishi": "Tachibana-Raute, Variante",
+    "mukai-tachibana-bishi": "Raute aus einander zugewandten Tachibana",
   },
   families: {
     "hagoita": "Federballschläger",

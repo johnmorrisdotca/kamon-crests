@@ -1453,6 +1453,7 @@ export default {
     "ore-takanoha": "접힌 매의 깃",
     "oreba-hiiragi": "접힌 구골나무 잎",
     "kawari-tachibana-bishi": "변형 다치바나 마름모",
+    "mukai-tachibana-bishi": "마주 보는 다치바나 마름모",
   },
   families: {
     "hagoita": "하고이타",
