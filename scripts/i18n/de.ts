@@ -1446,6 +1446,7 @@ export default {
     "daki-haboki": "Sich umarmende Federbesen",
     "maru-ni-hashiki-eda-botan": "Pfingstrosenzweig über Blättern im Kreis",
     "sakari-no-botan": "Pfingstrose in voller Blüte",
+    "asa-no-hana": "Hanfblüte",
   },
   families: {
     "hagoita": "Federballschläger",

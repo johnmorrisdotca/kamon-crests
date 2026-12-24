@@ -1101,6 +1101,8 @@ New crests are measured only from the 1892 crest book, cell by cell as listed he
 (明治24年), at the National Diet Library: [NDL 780551](https://dl.ndl.go.jp/pid/780551). The Library marks it 保護期間満了 (public domain). It is
 used only for crests the 1892 book has no cell for, and no scan or crop of it is in the package or the repository. The crests drawn from it:
 
+- 麻の花 (`asa-no-hana`) was measured from [frame 37](https://dl.ndl.go.jp/pid/780551/1/37), right page, second row, first column from the right (あさのはな). Read 2026-12-24. / 2026年12月24日に37コマ右頁、二段目、右から一列目「あさのはな」を確認しました。
+
 ## Names, readings and houses
 
 The Japanese names, their readings and the houses recorded as bearing each crest are historical facts, written here in the package's

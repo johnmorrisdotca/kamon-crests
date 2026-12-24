@@ -1446,6 +1446,7 @@ export default {
     "daki-haboki": "Plumeaux enlacés",
     "maru-ni-hashiki-eda-botan": "Rameau de pivoine sur feuilles dans un cercle",
     "sakari-no-botan": "Pivoine en pleine floraison",
+    "asa-no-hana": "Fleur de chanvre",
   },
   families: {
     "hagoita": "Raquette de volant",

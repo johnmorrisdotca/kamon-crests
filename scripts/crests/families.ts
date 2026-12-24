@@ -453,6 +453,7 @@ const MOTIF_FAMILY: Record<string, string> = {
   hexagram: "kagome",
   "hemp-leaf": "asa",
   "hemp-foliage": "asa",
+  "hemp-flower": "asa",
   "four-eyes": "meyui",
   crescent: "tsuki",
   "snow-ring": "yukiwa",

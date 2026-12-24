@@ -1446,6 +1446,7 @@ export default {
     "daki-haboki": "相抱的羽毛帚",
     "maru-ni-hashiki-eda-botan": "圓框內的襯葉牡丹枝",
     "sakari-no-botan": "盛開的牡丹",
+    "asa-no-hana": "麻之花",
   },
   families: {
     "hagoita": "羽子板",

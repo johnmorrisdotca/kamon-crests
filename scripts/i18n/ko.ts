@@ -1446,6 +1446,7 @@ export default {
     "daki-haboki": "감싸 안은 깃털 비",
     "maru-ni-hashiki-eda-botan": "원 안의 잎을 깐 모란 가지",
     "sakari-no-botan": "활짝 핀 모란",
+    "asa-no-hana": "삼꽃",
   },
   families: {
     "hagoita": "하고이타",
