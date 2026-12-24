@@ -59,6 +59,24 @@ All notable changes to this project are written here. The format follows
 - **筒守 (`tsutsu-mamori`).** Two scrolls cross over a thin ring and three level cords, inside a cord that ends in beads. Measured from frame 31 of the 1892 crest book. 二本の巻物が、細い輪と横のひも三本の上で交差する紋です。まわりのひもの端には玉が付きます。1892年の紋帳の31コマから測って描きました。
 - **花入り三つ亀甲崩し (`hanairi-mitsu-kikko-kuzushi`).** Three hexagons join in one thick outline round a flower of three petals. Measured from frame 41 of the 1892 crest book. 三つの六角形を一本の太い帯でつなぎ、中央に三枚の花びらの花を置く紋です。1892年の紋帳の41コマから測って描きました。
 - **建部蝶 (`takebe-cho`).** Two butterflies head to head, their wings making a diamond and their feelers crossing at both sides. Measured from frame 34 of the 1892 crest book. 二羽の蝶が上下で頭を向かい合わせ、羽で菱の形を作る紋です。触角は左右で交わります。1892年の紋帳の34コマから測って描きました。
+- **中輪に土屋石 (`chuwa-ni-tsuchiya-ishi`).** Three square stones, one above two, meet at their corners inside a medium ring. Measured from frame 7 of the 1892 crest book. 中輪の中で、上に一つ、下に二つの四角い石が、角でふれ合う紋です。1892年の紋帳の7コマを測って描きました。
+- **変わり花菱崩し (`kawari-hanabishi-kuzushi`).** A flower lozenge with rounded shoulders, parted by four slim pointed openings. Measured from frame 8 of the 1892 crest book. 肩の丸い花菱を、先のとがった細い空き四つで分けた紋です。1892年の紋帳の8コマを測って描きました。
+- **鬼花菱 (`oni-hanabishi`).** Four petals with sharp shoulders and pointed tips, set wide apart. Measured from frame 9 of the 1892 crest book. 肩も先もとがった四枚の花びらを、間を空けて並べた紋です。1892年の紋帳の9コマを測って描きました。
+- **ようぼたん (`yo-botan`).** Five toothed peony leaves join round a small disc. Measured from frame 9 of the 1892 crest book. ぎざぎざの牡丹の葉五枚が、小さな丸のまわりにつながる紋です。1892年の紋帳の9コマを測って描きました。
+- **五つ桜碇 (`itsutsu-sakura-ikari`).** Five anchors stand in a circle, and the white between them makes a cherry blossom. Measured from frame 7 of the 1892 crest book. 碇を五つ丸く並べ、間に残る白が桜の花になる紋です。1892年の紋帳の7コマを測って描きました。
+- **片喰三つ碇 (`katabami-mitsu-ikari`).** Three thick anchors stand round a small disc, with a stamen between each pair. Measured from frame 7 of the 1892 crest book. 太い碇を三つ、小さな丸のまわりに並べ、間にしべを一本ずつ置いた紋です。1892年の紋帳の7コマを測って描きました。
+- **碇桐 (`ikari-giri`).** An anchor with two pairs of flukes takes the place of the paulownia leaves, with three stalks of small flukes above. Measured from frame 7 of the 1892 crest book. 桐の葉の代わりに爪が二対ある碇を置き、上に小さな爪の茎を三本立てた紋です。1892年の紋帳の7コマを測って描きました。
+- **蔓花菱 (`tsuru-hanabishi`).** A round-lobed flower lozenge with a curling vine at the end of each parting line. Measured from frame 8 of the 1892 crest book. 先の丸い花菱で、花びらの分かれ目の先に巻いた蔓が付く紋です。1892年の紋帳の8コマを測って描きました。
+- **蔓銀杏菱 (`tsuru-icho-bishi`).** Two ginkgo leaves make a lozenge, with a pair of vines above and below. Measured from frame 5 of the 1892 crest book. 二枚の銀杏の葉で菱を作り、上下に二本ずつの蔓を添えた紋です。1892年の紋帳の5コマを測って描きました。
+- **団扇打板 (`dansen-choban`).** A temple gong plate with a pointed head, a curling rim, a heart-shaped opening and a round hole. Measured from frame 11 of the 1892 crest book. 先のとがった頭と巻いた縁を持ち、ハート形の穴と丸い穴をあけた打板の紋です。1892年の紋帳の11コマを測って描きました。
+- **三つ割り打板 (`mitsu-wari-choban`).** Three temple gong plates share a disc, parted by three hooked arms. Measured from frame 11 of the 1892 crest book. 三枚の打板を一つの円に合わせ、先の曲がった三本の腕で分けた紋です。1892年の紋帳の11コマを測って描きました。
+- **打板菱 (`choban-bishi`).** A lozenge-shaped temple gong plate with curled openings and a flower on vines. Measured from frame 11 of the 1892 crest book. 左右から巻いた空きが入る菱形の打板に、蔓の付いた花を描いた紋です。1892年の紋帳の11コマを測って描きました。
+- **糸輪に打板菱 (`itowa-ni-choban-bishi`).** A lozenge-shaped temple gong plate with a flower and curled openings hangs in a thin ring. Measured from frame 11 of the 1892 crest book. 細い輪の中に、花を描き、左右から巻いた空きを入れた菱形の打板を置いた紋です。1892年の紋帳の11コマを測って描きました。
+- **雪輪形半鐘 (`yukiwa-gata-hansho`).** A small hanging bell with petals on its shoulders and a wide rim cut like a snow ring. Measured from frame 8 of the 1892 crest book. 肩に花びらをかぶせ、広がった裾の縁を雪輪の形にした半鐘の紋です。1892年の紋帳の8コマを測って描きました。
+- **違い羽箒 (`chigai-haboki`).** Two feather brushes with round knobs and looped cords cross like an X. Measured from frame 7 of the 1892 crest book. 丸い玉と紐の付いた羽箒を二本、Xの字に交差させた紋です。1892年の紋帳の7コマを測って描きました。
+- **抱き羽箒 (`daki-haboki`).** Two feather brushes curve toward each other and fill a circle. Measured from frame 7 of the 1892 crest book. 二本の羽箒を左右から抱き合わせ、円の形にした紋です。1892年の紋帳の7コマを測って描きました。
+- **丸に葉敷き枝牡丹 (`maru-ni-hashiki-eda-botan`).** An open peony stands on a straight stem over two spread leaves inside a ring. Measured from frame 9 of the 1892 crest book. 輪の中に、牡丹の花を一輪立て、その下に葉を二枚敷くように広げた紋です。1892年の紋帳の9コマを測って描きました。
+- **盛りの牡丹 (`sakari-no-botan`).** A wide peony lies at the foot with toothed leaves rising round it into a circle. Measured from frame 9 of the 1892 crest book. 大きく開いた牡丹の花から、ぎざぎざの葉が左右に立ち上がって円の形になる紋です。1892年の紋帳の9コマを測って描きました。
 
 ### Fixed
 
