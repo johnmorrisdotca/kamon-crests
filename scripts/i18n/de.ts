@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "noshi-giri": "Noshi in Paulownienform",
     "rikyu-giri": "Rikyū-Paulownie",
     "kikyo-giri": "Ballonblume in Paulownienform",
     "kan-giri": "Bandringe in Paulownienform",
