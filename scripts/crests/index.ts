@@ -884,4 +884,40 @@ modules.push(maruNiHashikiEdaBotan);
 import * as sakariNoBotan from "./sakari-no-botan.ts";
 modules.push(sakariNoBotan);
 
+import * as yotsuChigaiIshi from "./yotsu-chigai-ishi.ts";
+modules.push(yotsuChigaiIshi);
+
+import * as komochiBishi from "./komochi-bishi.ts";
+modules.push(komochiBishi);
+
+import * as yoseKaku from "./yose-kaku.ts";
+modules.push(yoseKaku);
+
+import * as kokumochiI from "./kokumochi-i.ts";
+modules.push(kokumochiI);
+
+import * as itowaNiWariYotsume from "./itowa-ni-wari-yotsume.ts";
+modules.push(itowaNiWariYotsume);
+
+import * as nakatsuMokko from "./nakatsu-mokko.ts";
+modules.push(nakatsuMokko);
+
+import * as mitsuBunsen from "./mitsu-bunsen.ts";
+modules.push(mitsuBunsen);
+
+import * as mitsuTomoeJi from "./mitsu-tomoe-ji.ts";
+modules.push(mitsuTomoeJi);
+
+import * as maruNiINoKanji from "./maru-ni-i-no-kanji.ts";
+modules.push(maruNiINoKanji);
+
+import * as chuwaNiFutatsuSuzu from "./chuwa-ni-futatsu-suzu.ts";
+modules.push(chuwaNiFutatsuSuzu);
+
+import * as wariTsuno from "./wari-tsuno.ts";
+modules.push(wariTsuno);
+
+import * as mitsumoriTsuno from "./mitsumori-tsuno.ts";
+modules.push(mitsumoriTsuno);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

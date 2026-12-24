@@ -1101,6 +1101,19 @@ New crests are measured only from the 1892 crest book, cell by cell as listed he
 (明治24年), at the National Diet Library: [NDL 780551](https://dl.ndl.go.jp/pid/780551). The Library marks it 保護期間満了 (public domain). It is
 used only for crests the 1892 book has no cell for, and no scan or crop of it is in the package or the repository. The crests drawn from it:
 
+- 四つ違い石 (`yotsu-chigai-ishi`) was measured from [frame 8](https://dl.ndl.go.jp/pid/780551/1/8), right page, second row, third column from the right (四ツちがい石). Read 2026-12-24. / 2026年12月24日に8コマ右頁、二段目、右から三列目「四ツちがい石」を確認しました。
+- 子持ち菱 (`komochi-bishi`) was measured from [frame 42](https://dl.ndl.go.jp/pid/780551/1/42), right page, first row, first column from the right (子持いし). Read 2026-12-24. / 2026年12月24日に42コマ右頁、一段目、右から一列目「子持いし」を確認しました。
+- 寄せ角 (`yose-kaku`) was measured from [frame 23](https://dl.ndl.go.jp/pid/780551/1/23), right page, first row, second column from the right (よせ角). Read 2026-12-24. / 2026年12月24日に23コマ右頁、一段目、右から二列目「よせ角」を確認しました。
+- 石持ち井 (`kokumochi-i`) was measured from [frame 7](https://dl.ndl.go.jp/pid/780551/1/7), right page, first row, third column from the right (こく持井). Read 2026-12-24. / 2026年12月24日に7コマ右頁、一段目、右から三列目「こく持井」を確認しました。
+- 糸輪に割り四つ目 (`itowa-ni-wari-yotsume`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), right page, first row, first column from the right (糸わ割四ツ目). Read 2026-12-24. / 2026年12月24日に24コマ右頁、一段目、右から一列目「糸わ割四ツ目」を確認しました。
+- 中津木瓜 (`nakatsu-mokko`) was measured from [frame 44](https://dl.ndl.go.jp/pid/780551/1/44), right page, second row, first column from the right (中津木瓜). Read 2026-12-24. / 2026年12月24日に44コマ右頁、二段目、右から一列目「中津木瓜」を確認しました。
+- 三つ文銭 (`mitsu-bunsen`) was measured from [frame 44](https://dl.ndl.go.jp/pid/780551/1/44), left page, first row, second column from the right (文文銭). Read 2026-12-24. / 2026年12月24日に44コマ左頁、一段目、右から二列目「文文銭」を確認しました。
+- 三つ巴字 (`mitsu-tomoe-ji`) was measured from [frame 12](https://dl.ndl.go.jp/pid/780551/1/12), left page, first row, first column from the right (三ツ巴字). Read 2026-12-24. / 2026年12月24日に12コマ左頁、一段目、右から一列目「三ツ巴字」を確認しました。
+- 丸に井の字 (`maru-ni-i-no-kanji`) was measured from [frame 7](https://dl.ndl.go.jp/pid/780551/1/7), right page, second row, first column from the right (丸ニ井の字). Read 2026-12-24. / 2026年12月24日に7コマ右頁、二段目、右から一列目「丸ニ井の字」を確認しました。
+- 中輪に二つ鈴 (`chuwa-ni-futatsu-suzu`) was measured from [frame 45](https://dl.ndl.go.jp/pid/780551/1/45), right page, first row, first column from the right (中わ二ツすゞ). Read 2026-12-24. / 2026年12月24日に45コマ右頁、一段目、右から一列目「中わ二ツすゞ」を確認しました。
+- 割り角 (`wari-tsuno`) was measured from [frame 28](https://dl.ndl.go.jp/pid/780551/1/28), right page, first row, first column from the right (わりつの). Read 2026-12-24. / 2026年12月24日に28コマ右頁、一段目、右から一列目「わりつの」を確認しました。
+- 三つ盛り角 (`mitsumori-tsuno`) was measured from [frame 28](https://dl.ndl.go.jp/pid/780551/1/28), right page, first row, second column from the right (三ツもりつの). Read 2026-12-24. / 2026年12月24日に28コマ右頁、一段目、右から二列目「三ツもりつの」を確認しました。
+
 ## Names, readings and houses
 
 The Japanese names, their readings and the houses recorded as bearing each crest are historical facts, written here in the package's

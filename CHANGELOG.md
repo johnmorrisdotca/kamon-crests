@@ -6,6 +6,21 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **四つ違い石 (`yotsu-chigai-ishi`).** Four squares on their corners, each lying over the next like a pinwheel. Measured from frame 8 of the 1891 crest book. 角を上下左右に向けた正方形を四つ、風車のように順に重ねた紋です。1891年の紋帳の8コマの図から寸法を取りました。
+- **子持ち菱 (`komochi-bishi`).** A broad lozenge band, the parent, surrounds a thin lozenge line, its child. Measured from frame 42 of the 1891 crest book. 太い菱形の枠を親、その内側の細い菱形の線を子に見立てた紋です。1891年の紋帳の42コマの図から寸法を取りました。
+- **寄せ角 (`yose-kaku`).** Two equal rectangles cross on the slant, every edge shown by a white line. Measured from frame 23 of the 1891 crest book. 同じ大きさの長方形を二つ斜めに交差させ、重なる辺もすべて白い線で見せた紋です。1891年の紋帳の23コマの図から寸法を取りました。
+- **石持ち井 (`kokumochi-i`).** A black disc with eight round bites in its rim, which leave the eight ends of the character 井. Measured from frame 7 of the 1891 crest book. 黒い円の縁を八か所丸く切り取り、「井」の字の八つの端を残した紋です。1891年の紋帳の7コマの図から寸法を取りました。
+- **糸輪に割り四つ目 (`itowa-ni-wari-yotsume`).** A white X cuts a disc into four quarters in a thread ring, each with half a square eye at the rim. Measured from frame 24 of the 1891 crest book. 糸輪の中の円を白いXの形の線で四つに割り、それぞれの縁に四角い目を半分入れた紋です。1891年の紋帳の24コマの図から寸法を取りました。
+- **中津木瓜 (`nakatsu-mokko`).** The quince blossom with straight-edged lobes set in a wide cross. Measured from frame 44 of the 1891 crest book. 木瓜の四つの裂片を直線の四角にして、横長の十字に置いた紋です。1891年の紋帳の44コマの図から寸法を取りました。
+- **三つ文銭 (`mitsu-bunsen`).** Three coins, one above two, each with a square hole and the brush character 文 above it. Measured from frame 44 of the 1891 crest book. 四角い穴の上に筆で書いた「文」の字を入れた銭を、上に一枚、下に二枚並べた紋です。1891年の紋帳の44コマの図から寸法を取りました。
+- **三つ巴字 (`mitsu-tomoe-ji`).** The character 巴 in square strokes on each of the three faces of a cube. Measured from frame 12 of the 1891 crest book. 立方体の三つの面に、角ばった「巴」の字を一つずつ入れた紋です。1891年の紋帳の12コマの図から寸法を取りました。
+- **丸に井の字 (`maru-ni-i-no-kanji`).** The brush character 井, a well, in a medium ring. Measured from frame 7 of the 1891 crest book. 中輪の中に、筆で書いた「井」の字を入れた紋です。1891年の紋帳の7コマの図から寸法を取りました。
+- **中輪に二つ鈴 (`chuwa-ni-futatsu-suzu`).** Two round bells in a medium ring, the right one lying over the left. Measured from frame 45 of the 1891 crest book. 中輪の中に丸い鈴を二つ、右の鈴を手前に重ねた紋です。1891年の紋帳の45コマの図から寸法を取りました。
+- **割り角 (`wari-tsuno`).** Two antlers face each other on a split round knob and make one circle. Measured from frame 28 of the 1891 crest book. 割れた丸いこぶの上で二本の角を向かい合わせ、一つの円にした紋です。1891年の紋帳の28コマの図から寸法を取りました。
+- **三つ盛り角 (`mitsumori-tsuno`).** Three antlers bent into loops stand round a black disc, with nine short lines fanned across each bend. Measured from frame 28 of the 1891 crest book. 輪のように曲げた角を三本、黒い円のまわりに置き、曲がったところに短い線を九本ずつ入れた紋です。1891年の紋帳の28コマの図から寸法を取りました。
+
 ### Changed
 
 - **Crests can now come from a second public-domain crest book,** 明治新撰伊呂波分紋帳大全 of 1891 ([NDL 780551](https://dl.ndl.go.jp/pid/780551)), when the 1892 book has no cell for them. Each crest's provenance names its book. `origin: "book"` now means drawn from the crest's own cell in either book. 1892年の紋帳に図がない紋は、著作権の切れたもう一冊の紋帳『明治新撰伊呂波分紋帳大全』（1891年）からも描けるようになりました。どちらの紋帳から描いたかは、紋ごとの出典に書いています。`origin: "book"` は、どちらかの紋帳にある、その紋そのものの図から描いた紋という意味になりました。
