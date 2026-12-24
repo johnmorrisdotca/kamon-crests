@@ -1456,6 +1456,7 @@ export default {
     "mukai-tachibana-bishi": "Rombo de tachibana enfrentados",
     "fusen-tachibana": "Tachibana de línea flotante",
     "gyoyo-tachibana": "Tachibana en hoja de arnés",
+    "tachi-tachibana": "Tachibana erguido",
   },
   families: {
     "hagoita": "Pala de volante",

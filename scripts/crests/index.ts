@@ -914,4 +914,7 @@ modules.push(fusenTachibana);
 import * as gyoyoTachibana from "./gyoyo-tachibana.ts";
 modules.push(gyoyoTachibana);
 
+import * as tachiTachibana from "./tachi-tachibana.ts";
+modules.push(tachiTachibana);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

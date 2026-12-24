@@ -1456,6 +1456,7 @@ export default {
     "mukai-tachibana-bishi": "相對橘菱形",
     "fusen-tachibana": "浮線橘",
     "gyoyo-tachibana": "杏葉橘",
+    "tachi-tachibana": "直立的橘",
   },
   families: {
     "hagoita": "羽子板",

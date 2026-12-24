@@ -18,6 +18,7 @@ All notable changes to this project are written here. The format follows
 - **向かい橘菱 (`mukai-tachibana-bishi`).** Two tachibana fruits meet tip to tip in a diamond made of their long leaves. Measured from frame 24 of the 1891 crest book. 長い葉で形づくった菱形の中で、二つの橘の実が先を向かい合わせた紋です。1891年の紋帳の24コマの図から寸法を取りました。
 - **浮線橘 (`fusen-tachibana`).** One tachibana fruit with curling tendrils and long leaves that rise round it in a circle. Measured from frame 24 of the 1891 crest book. 橘の実一つのまわりに、巻いたつると長い葉を円く立ち上げた紋です。1891年の紋帳の24コマの図から寸法を取りました。
 - **杏葉橘 (`gyoyo-tachibana`).** One tachibana fruit at the foot of a circle of large pointed leaves, with two small buds at the top. Measured from frame 25 of the 1891 crest book. 先のとがった大きな葉を重ねて円をつくり、下に橘の実を一つ、上に小さなつぼみを二つ置いた紋です。1891年の紋帳の25コマの図から寸法を取りました。
+- **立ち橘 (`tachi-tachibana`).** A tachibana tree with a spreading foot, one fruit on top and one on each side. Measured from frame 25 of the 1891 crest book. 根もとの広がった橘の木に、上に一つ、左右に一つずつ実をつけた紋です。1891年の紋帳の25コマの図から寸法を取りました。
 
 ### Changed
 
