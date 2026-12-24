@@ -1452,6 +1452,7 @@ export default {
     "janome-takanoha": "Plumes de faucon en œil de serpent",
     "ore-takanoha": "Plume de faucon repliée",
     "oreba-hiiragi": "Feuille d’osmanthe repliée",
+    "kawari-tachibana-bishi": "Losange de tachibana, variante",
   },
   families: {
     "hagoita": "Raquette de volant",

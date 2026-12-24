@@ -1452,6 +1452,7 @@ export default {
     "janome-takanoha": "Habichtsfedern als Schlangenauge",
     "ore-takanoha": "Gefaltete Habichtsfeder",
     "oreba-hiiragi": "Gefaltetes Osmanthusblatt",
+    "kawari-tachibana-bishi": "Tachibana-Raute, Variante",
   },
   families: {
     "hagoita": "Federballschläger",

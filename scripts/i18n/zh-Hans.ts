@@ -1452,6 +1452,7 @@ export default {
     "janome-takanoha": "蛇目鹰羽",
     "ore-takanoha": "折叠的鹰羽",
     "oreba-hiiragi": "折叠的柊叶",
+    "kawari-tachibana-bishi": "变体橘菱形",
   },
   families: {
     "hagoita": "羽子板",
