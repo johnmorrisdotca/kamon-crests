@@ -311,7 +311,7 @@ describe("a search for a family", () => {
 
   it.each([
     ["gunbai-uchiwa", ["軍配", "ぐんばい", "gunbai", "war fan"]],
-    ["yari-chigai-uchishime", ["槍", "やり", "yari", "crossed spears"]],
+    ["yari-chigai-kuginuki", ["釘抜", "くぎぬき", "kuginuki", "crossed nail pincers"]],
     ["fuji-no-yama", ["富士", "ふじ", "fuji", "Mount Fuji"]],
     ["nami-ni-chidori", ["千鳥", "ちどり", "chidori", "plover"]],
     ["fune", ["舟", "ふね", "fune", "boat"]],

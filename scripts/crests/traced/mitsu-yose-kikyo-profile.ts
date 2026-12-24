@@ -20,5 +20,5 @@ export function mitsuYoseKikyoProfileBuild(c: Builder): void {
   c.guideCircle(C0, R);
   c.precision(1);
   c.guideSpokes(3);
-  for (const angle of [0, 120, 240]) c.fill("bellflower", unit.rotate(angle), "evenodd");
+  for (const angle of [0, 120, 240]) c.fill("bellflower-side", unit.rotate(angle), "evenodd");
 }

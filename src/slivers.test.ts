@@ -166,7 +166,7 @@ const ALLOWED: Record<string, number> = {
   "itsutsu-chukei-ogi": 5,
   "mutsu-ogi": 2,
   "igeta-ogi": 4,
-  "akita-hana-ogi": 1,
+  "akita-hi-ogi": 1,
   "mitsu-wari-genji-guruma": 3,
   "chuwa-ni-tachi-fukuro": 4,
   "hiraki-bumi": 1,

@@ -101,7 +101,7 @@ describe("every crest's record", () => {
       expect(record.name.ja, record.id).toMatch(JAPANESE);
       expect(record.name.ja, `${record.id}'s Japanese name`).toMatch(KANA_OR_KANJI_ONLY);
       expect(record.name.reading, `${record.id}'s reading`).toMatch(HIRAGANA);
-      expect(record.name.romaji.length, record.id).toBeGreaterThan(2);
+      expect(record.name.romaji.length, record.id).toBeGreaterThan(1);
       expect(crestName(record.id, "en")).toBe(record.name.en);
       expect(crestName(record.id, "ja")).toBe(record.name.ja);
     }

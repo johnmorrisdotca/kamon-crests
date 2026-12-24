@@ -99,20 +99,21 @@ export const nagareYukiwa = defineCrest({
   build: flowingSnow,
 });
 
-export const kumoNoYukiwa = defineCrest({
-  id: "kumo-no-yukiwa",
-  name: { en: "Striped snow ring", ja: "くもの雪輪" },
-  reading: "くものゆきわ",
-  romaji: "kumo no yukiwa",
+export const kumazasaNoYukiwa = defineCrest({
+  id: "kumazasa-no-yukiwa",
+  name: { en: "Bear bamboo-grass snow ring", ja: "熊笹の雪輪" },
+  reading: "くまざさのゆきわ",
+  romaji: "kumazasa no yukiwa",
   frame: "none",
-  motifs: [{ motif: "snow-ring", count: 1, arrangement: "single" }],
+  motifs: [{ motif: "snow-ring", count: 1, arrangement: "single" }, { motif: "bamboo-grass", count: 3, arrangement: "radial" }],
   families: [],
-  source: cell(41, "left page, row 4, first column from the right: くものゆきワ", "左頁、四段目、右から一列目「くものゆきワ」"),
+  aliases: ["くまさのゆきわ"],
+  source: cell(41, "left page, row 4, first column from the right: くまさのゆきわ", "左頁、四段目、右から一列目「くまさのゆきわ」"),
   measured:
     "The print has three equal sectors in a circle about 310 pixels across, with about nineteen parallel hatches to a sector and a three-leaf cluster on the end of each of the three dividing rays. The drawing takes a spacing of 7.5 and a line weight of 3.2, with each ray ending 70 from the middle at a cluster of narrow lenses.",
   construction: {
-    en: "Three straight rays divide the circle into thirds. Parallel bands run from the sloping edges of each sector to the outer circle. At the end of each ray stand three narrow compass lenses, with the middle one on the ray.",
-    ja: "まっすぐな三本の線で円を三等分します。それぞれの区画の斜めの辺から外円まで、平行な帯を並べます。三本の線の先には細いレンズ形を三つずつ置き、真ん中のレンズ形を線の上にそろえます。",
+    en: "Three straight rays divide the circle into thirds. Parallel bands run from the sloping edges of each sector to the outer circle. At the end of each ray stand three narrow bamboo-grass leaves drawn as compass lenses, with the middle one on the ray.",
+    ja: "まっすぐな三本の線で円を三等分します。それぞれの区画の斜めの辺から外円まで、平行な帯を並べます。三本の線の先にはレンズ形の細い熊笹の葉を三枚ずつ置き、真ん中のレンズ形を線の上にそろえます。",
   },
   build: kumoSnow,
 });

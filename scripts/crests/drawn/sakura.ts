@@ -260,9 +260,9 @@ export const chuKageKaraZakuraBuild = (c: Builder): void => {
   c.guideCircle(C0, 96);
   c.guideSpokes(5, 0, 96);
   const rimBands = traceEdges(rim, 2.7);
-  for (const turn of TURNS) c.fill(PART, toPath(rimBands, { k, turn }));
-  for (const turn of TURNS) c.fill(PART, toPath(inner, { k, turn }));
-  c.fill(PART, toPath([disc(ORIGIN, 14.15), disc(ORIGIN, 11.5)], { k }), "evenodd");
+  for (const turn of TURNS) c.fill("karahana", toPath(rimBands, { k, turn }));
+  for (const turn of TURNS) c.fill("karahana", toPath(inner, { k, turn }));
+  c.fill("karahana", toPath([disc(ORIGIN, 14.15), disc(ORIGIN, 11.5)], { k }), "evenodd");
 };
 
 /** A half flower opens inward from the layout circle. Two turns put the other flowers in place. */

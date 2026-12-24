@@ -21,7 +21,7 @@ const line = (start: V, end: V): Piece => seg(at(start), at(end));
 export function niwaHiyodoriBuild(c: Builder): void {
   c.precision(4);
   const place = { k: 0.503 };
-  const fill = (...loops: Region[]): void => c.fill("bulbul", toPath(loops, place), "evenodd");
+  const fill = (...loops: Region[]): void => c.fill("chick", toPath(loops, place), "evenodd");
 
   // Upper bird, with its long upright breast and the folded wing on its back.
   const upperBody = [

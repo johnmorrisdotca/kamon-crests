@@ -79,18 +79,18 @@ export const hyotan = defineCrest({
   build: hyotanBuild,
 });
 
-export const mitsuChigaiHyotan = defineCrest({
-  id: "mitsu-chigai-hyotan",
-  name: { en: "Three angled gourds", ja: "三つ違い瓢箪" },
-  reading: "みつちがいひょうたん",
-  romaji: "mitsu chigai hyōtan",
+export const mitsuGashiwaHyotan = defineCrest({
+  id: "mitsu-gashiwa-hyotan",
+  name: { en: "Three gourds set like oak leaves", ja: "三つ柏瓢箪" },
+  reading: "みつがしわひょうたん",
+  romaji: "mitsu gashiwa hyōtan",
   frame: "none",
   motifs: [{ motif: "bottle-gourd", count: 3, arrangement: "radial" }],
   families: [],
-  aliases: ["三ッちがひひようたん"],
+  aliases: ["三ッがしはひようたん"],
   construction: { en: "Three broad bottle gourds turn their narrow stems in toward the same point.", ja: "幅広の瓢箪を三つ並べ、細い茎を同じ中心へ向けます。" },
   measured: "Three axes from the open centre meet the wide ends of the bottles.",
-  source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, second row, third column from the right: 三ッちがひひようたん", ja: "右頁、二段目、右から三列目「三ッちがひひようたん」" }, read: "2026-11-26", measured: true },
+  source: { ...SHINSEN_MONCHO, frame: 44, place: { en: "right page, second row, third column from the right: 三ッがしはひようたん", ja: "右頁、二段目、右から三列目「三ッがしはひようたん」" }, read: "2026-11-26", measured: true },
   build(c) {
     mitsuChigaiHyotanBuild(c);
   },

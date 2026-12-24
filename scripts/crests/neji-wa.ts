@@ -19,7 +19,7 @@ export const fujiWa = defineCrest({
   },
   build(c) {
     c.guideCircle(C0, R);
-    c.fill("plain-ring", circle(C0, 79.9).join(circle(C0, 76.6)), "evenodd");
+    c.fill("wisteria", circle(C0, 79.9).join(circle(C0, 76.6)), "evenodd");
     const outerFoot = 81.2;
     const innerFoot = 75.3;
     for (let angle = 12; angle < 372; angle += 22.5) {
@@ -39,8 +39,8 @@ export const fujiWa = defineCrest({
         .A(27, 0, 1, polar(66, a - 4))
         .Z();
       c.group(() => {
-        c.fill("plain-ring", outer);
-        c.fill("plain-ring", inner);
+        c.fill("wisteria", outer);
+        c.fill("wisteria", inner);
       });
     }
   },

@@ -42,7 +42,7 @@ const lanternFace = (openings?: Region[]): Region[] => {
 export const chochinBuild = (c: Builder): void => {
   c.precision(3);
   c.guideLine([100, 4], [100, 196]);
-  c.fill("paper-lantern", toPath(lanternFace(), { k: 1 }));
+  c.fill("gong-plate", toPath(lanternFace(), { k: 1 }));
 };
 
 /** The same paired-curl lantern sits at the centre of the enclosing ring. */
@@ -50,7 +50,7 @@ export const maruNiChochinBuild = (c: Builder, room: number): void => {
   c.precision(3);
   c.guideLine([100, 100 - room], [100, 100 + room]);
   const lanternReach = 94.72085;
-  c.fill("paper-lantern", toPath(lanternFace(), { k: (room - RING_GAP) / lanternReach }));
+  c.fill("gong-plate", toPath(lanternFace(), { k: (room - RING_GAP) / lanternReach }));
 };
 
 /** Three broad, inverted lantern faces touch at the inner points of their bodies. */
@@ -83,7 +83,7 @@ export const mitsuChochinBuild = (c: Builder): void => {
   c.guideSpokes(6, 0, 96);
   for (const turn of [0, 120, 240]) {
     const at = onCircle([0, 0], 50, (90 - turn) * DEG);
-    c.fill("paper-lantern", toPath(shape, { k: 1, at, turn: turn + 180 }));
+    c.fill("gong-plate", toPath(shape, { k: 1, at, turn: turn + 180 }));
   }
 };
 
@@ -94,5 +94,5 @@ export const futowaNiChochinBuild = (c: Builder): void => {
   c.guideLine([100, 100 - room], [100, 100 + room]);
   const lanternReach = 94.72085;
   const openings = [disc([0, 59.7], 14.8), disc([-9.5, -45], 23.3)];
-  c.fill("paper-lantern", toPath(lanternFace(openings), { k: (room - 9.6) / lanternReach }));
+  c.fill("gong-plate", toPath(lanternFace(openings), { k: (room - 9.6) / lanternReach }));
 };

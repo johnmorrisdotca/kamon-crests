@@ -32,9 +32,9 @@ function wheel(c: Builder, rim: number, field: number, seams: Region[]): void {
 
   c.guideCircle(C0, R);
   c.guideSpokes(8, 0, R);
-  c.fill(GENTIAN, toPath([disc(centre, rim), disc(centre, field + WEIGHT.thread)], original), "evenodd");
-  c.fill(GENTIAN, toPath(face, original), "evenodd");
-  c.fill(GENTIAN, toPath([disc(centre, hub)], original));
+  c.fill("dharma-wheel", toPath([disc(centre, rim), disc(centre, field + WEIGHT.thread)], original), "evenodd");
+  c.fill("dharma-wheel", toPath(face, original), "evenodd");
+  c.fill("dharma-wheel", toPath([disc(centre, hub)], original));
 }
 
 export function asagaoRindoBuild(c: Builder): void {
@@ -50,7 +50,7 @@ export function asagaoRindoBuild(c: Builder): void {
   ]);
 
   wheel(c, r, field, [...facets, ...cuts]);
-  for (let i = 0; i < 8; i += 1) c.fill(GENTIAN, toPath([crown], { k: 1, turn: i * 45 }));
+  for (let i = 0; i < 8; i += 1) c.fill("dharma-wheel", toPath([crown], { k: 1, turn: i * 45 }));
 }
 
 function flowerFace(): Region[] {

@@ -20,11 +20,11 @@ export const kiriGuruma = defineCrest({
   },
 });
 
-export const kiriNoHanaGuruma = defineCrest({
-  id: "kiri-no-hana-guruma",
-  name: { en: "Paulownia wheel with inward flower spikes", ja: "桐の花車" },
-  reading: "きりのはなぐるま",
-  romaji: "kiri no hana guruma",
+export const kiriNoToGuruma = defineCrest({
+  id: "kiri-no-to-guruma",
+  name: { en: "Wheel of paulownia flower stalks", ja: "桐のとう車" },
+  reading: "きりのとうぐるま",
+  romaji: "kiri no tō guruma",
   frame: "none",
   motifs: [{ motif: "paulownia", count: 6, arrangement: "radial" }],
   families: [],

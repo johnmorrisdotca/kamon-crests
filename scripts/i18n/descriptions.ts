@@ -19,7 +19,7 @@ export const DESCRIPTIONS: Readonly<Record<string, Bi>> = {
   "ise-ebi": {"en":"Long antennae curl around the open side. Separate shell plates and a ribbed tail complete the circle.","ja":"長い触角が空いた側を囲みます。殻と筋の入った尾が円をつくります。"},
   "tomari-taka": {"en":"The hawk leans over a perch with its wings unevenly raised. Two cords loop below the perch.","ja":"鷹は翼を違う高さに広げて止まり木の上で身をかがめます。その下にひもが垂れます。"},
   "fuiri-takanoha": {"en":"Round spots fill the panels of two crossed feathers. The two folded ends remain visible on the left.","ja":"交差した二枚の羽の区切りに丸い斑を入れます。左には二つの折り返しが見えます。"},
-  "geishu-takanoha": {"en":"Two feathers cross inside the ring. Curled marks fill the panels between the white divisions.","ja":"輪の中で羽が二枚交差します。白い線で区切った羽弁に渦を入れます。"},
+  "abe-takanoha": {"en":"Two feathers cross inside the ring. Curled marks fill the panels between the white divisions.","ja":"輪の中で羽が二枚交差します。白い線で区切った羽弁に渦を入れます。"},
   "nami-ni-chidori": {"en":"Three plovers fly among rolling waves.","ja":"巻き上がる波の間を千鳥が三羽飛びます。"},
   "nami-ni-tsubame": {"en":"Two swallows overlap above the third. Five droplets lie between the curls.","ja":"上の二羽が重なり、下に一羽が飛びます。波の間には五つのしぶきがあります。"},
   "ryo-mitsu-uroko": {"en":"Three matching scale crowns.","ja":"同じ形の鱗です。"},

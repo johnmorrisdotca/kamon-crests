@@ -12,6 +12,123 @@ All notable changes to this project are written here. The format follows
 
 ### Fixed
 
+- **110 crest names were misread from the 1892 crest book and are corrected,** with their readings, English names, notes, families and translations. Every old id keeps working. No drawing changes. 1892年の紋帳の名前を読み違えていた紋110個の名前を直しました。読み、英語名、説明、紋の分類、翻訳も合わせて直しています。古いidはそのまま使えます。紋の形は変わりません。
+
+  | Old id | New id | New name |
+  | --- | --- | --- |
+  | `fusen-izutsu` | `fusen-icho` | 浮線銀杏 (Floating-line ginkgo) |
+  | `ori-igeta` | `futo-igeta` | 太井桁 (Thick well frame) |
+  | `mitsu-kumiawase-itayagai` | `mitsu-kashira-awase-itayagai` | 三つ頭合わせ板屋貝 (Three scallop shells, heads together) |
+  | `maru-ni-mitsu-yose-ito` | `maru-ni-mitsu-hagoita` | 丸に三つ羽子板 (Three battledores in a circle) |
+  | `mitsu-ireko-itomaki` | `mitsu-kasane-itomaki` | 三つ重ね糸巻 (Three nested thread spools) |
+  | `mitsu-wari-musubi-hanabishi` | `mitsu-wari-warabi-hanabishi` | 三つ割り蕨花菱 (Three-part bracken flower lozenge) |
+  | `musubi-hanabishi` | `warabi-hanabishi` | 蕨花菱 (Bracken flower lozenge) |
+  | `ura-kara-botan-bishi` | `karakusa-botan-bishi` | 唐草牡丹菱 (Arabesque peony lozenge) |
+  | `itowa-ni-hoso-mitsu-boshi` | `itowa-ni-ken-mitsu-boshi` | 糸輪に剣三つ星 (Three stars with swords in a thread ring) |
+  | `mitsuyori-hitotsu-tomoe` | `mitsumori-hitotsu-tomoe` | 三つ盛り一つ巴 (Three clustered single-comma tomoe) |
+  | `chochin` | `choban` | 打板 (Temple gong plate) |
+  | `maru-ni-chochin` | `maru-ni-choban` | 丸に打板 (Temple gong plate in a circle) |
+  | `mitsu-chochin` | `mitsu-choban` | 三つ打板 (Three temple gong plates) |
+  | `chuwa-ni-chochin-giri` | `chuwa-ni-choban-giri` | 中輪に打板桐 (Gong-plate paulownia in a medium ring) |
+  | `itowa-ni-choji-guruma` | `itowa-ni-choji-giri` | 糸輪に丁子桐 (Clove paulownia in a thread ring) |
+  | `rindo` | `rinpo` | 輪宝 (Dharma wheel) |
+  | `asagao-rindo` | `asagata-rinpo` | 麻形輪宝 (Hemp-leaf Dharma wheel) |
+  | `ken-rinpo` | `kage-rinpo` | 陰輪宝 (Outlined Dharma wheel) |
+  | `ryo-no-mokko` | `ryu-no-tsume` | 龍の爪 (Dragon's claws) |
+  | `maru-ni-hanare-ken-katabami` | `maru-ni-jakushu-katabami` | 丸に若州片喰 (Wakasa wood sorrel in a circle) |
+  | `neji-wa` | `fuji-wa` | 藤輪 (Wisteria ring) |
+  | `itowa-ni-musubi-gashiwa` | `itokage-musubi-gashiwa` | 糸陰結び柏 (Knotted oak leaves in thin outline) |
+  | `kabu-gashiwa` | `oni-gashiwa` | 鬼柏 (Demon oak leaves) |
+  | `ori-kakitsubata` | `nebiki-kakitsubata` | 根引き杜若 (Uprooted iris) |
+  | `chu-mitsu-karigane` | `chuwa-ni-mitsu-karigane` | 中輪に三つ雁金 (Three wild geese in a medium ring) |
+  | `chu-kage-kara-zakura` | `chu-kage-karahana` | 中陰唐花 (Arabesque flower in medium outline) |
+  | `kawari-kame-no-maru` | `nobori-kame-no-maru` | 登り亀の丸 (Climbing turtle circle) |
+  | `musubi-tachibana` | `mukai-tachibana` | 向かい橘 (Facing mandarin oranges) |
+  | `daki-iri-takanoha` | `fuiri-takanoha` | 斑入り鷹の羽 (Speckled hawk feathers) |
+  | `mitsu-jin-zukin` | `mitsu-zukin` | 三つ頭巾 (Three hoods) |
+  | `musubi-nanten` | `muko-nanten` | 向こう南天 (Nandina seen from the front) |
+  | `kaoi-muko-ume` | `nioi-muko-ume` | 匂い向こう梅 (Fragrant plum seen from the front) |
+  | `mitsu-yose-ura-ume` | `mitsu-yose-kage-ume` | 三つ寄せ陰梅 (Three gathered outlined plums) |
+  | `shuro-uchiwa` | `takanoha-uchiwa` | 鷹の羽団扇 (Hawk-feather fan) |
+  | `musubi-noshi` | `mukai-noshi` | 向かい熨斗 (Facing noshi) |
+  | `kasane-noshi` | `katabami-noshi` | 片喰熨斗 (Noshi wood sorrel) |
+  | `kan-wa-tsunagi` | `hananashi-kan-mokko` | 花なし鐶木瓜 (Quince of drawer handles, no flower) |
+  | `kuchinashi-bishi` | `kuwagata-bishi` | 鍬形菱 (Helmet-horn lozenge) |
+  | `uri` | `ka` | 窠 (Melon-frame flower) |
+  | `mitsu-kumiawase-yamagata` | `mitsu-kashira-awase-yamagata` | 三つ頭合わせ山形 (Three mountain forms, heads together) |
+  | `rokkaku-cha-no-mi` | `rokkaku-hane` | 六角羽根 (Hexagon of shuttlecocks) |
+  | `suji-iri-mitsu-domoe` | `mitsu-domoe-basho` | 三つ巴芭蕉 (Three swirling plantain leaves) |
+  | `tsuki-ni-nanatsu-boshi` | `tsuki-ni-hagunsei` | 月に破軍星 (Crescent moon and the Big Dipper) |
+  | `tsutsumi-ume` | `kozutsumi-ume` | 香包み梅 (Incense-wrapper plum) |
+  | `hana-yamabuki` | `daki-yamabuki` | 抱き山吹 (Embracing kerria) |
+  | `kuro-matsu` | `kushi-matsu` | 櫛松 (Comb pine) |
+  | `mitsu-kuromatsu` | `mitsu-karamatsu` | 三つ唐松 (Three larches) |
+  | `mitsu-wari-kuro-matsu` | `mitsu-wari-karamatsu` | 三つ割り唐松 (Three-part larch) |
+  | `chuwa-ni-hitotsu-kasane-masu` | `chuwa-ni-futatsu-kasane-masu` | 中輪に二つ重ね枡 (Two nested measuring boxes in a medium ring) |
+  | `mitsu-hana-mamori` | `tachibana-mamori` | 立花守 (Tachibana amulet) |
+  | `musubi-fuji` | `mukai-fuji` | 向かい藤 (Facing wisteria) |
+  | `kasane-mitsu-fundo` | `kanawa-fundo` | 金輪分銅 (Metal-ring scale weights) |
+  | `oshi-kotoji` | `kotoji` | 琴柱 (Koto bridge) |
+  | `mitsu-hana-cho` | `mitsu-tobi-cho` | 三つ飛び蝶 (Three flying butterflies) |
+  | `joge-no-musubicho` | `joge-no-mukai-cho` | 上下の向かい蝶 (Butterflies facing up and down) |
+  | `nama-no-asa-no-ha-kuzushi` | `shin-no-asa-no-ha-kuzushi` | 真の麻の葉崩し (Stylized true hemp leaf) |
+  | `tachi-ine-awa` | `tabane-awa` | 束ね粟 (Bundled millet) |
+  | `mitsu-kumi-awa` | `mitsu-kanaami` | 三つ金網 (Three wire-net meshes) |
+  | `kawari-yotsu-awa` | `yotsu-ami` | 四つ網 (Four net meshes) |
+  | `mitsu-awa` | `mitsu-ami` | 三つ網 (Three net meshes) |
+  | `mitsu-kumiawase-ogi` | `mitsu-shiri-awase-ogi` | 三つ尻合わせ扇 (Three fans, handles together) |
+  | `genji-hi-ogi` | `gangi-hi-ogi` | 雁木檜扇 (Stepped cypress fan) |
+  | `nusa-ogi` | `fusa-ogi` | 房扇 (Tasselled fan) |
+  | `futaba-furiwake-aoi` | `futaba-oikake-aoi` | 二葉追い掛け葵 (Two chasing hollyhock leaves) |
+  | `oribe-kiri` | `taishu-giri` | 対州桐 (Tsushima paulownia) |
+  | `kiku-no-eda` | `kiku-no-orieda` | 菊の折り枝 (Broken-off chrysanthemum branch) |
+  | `mutsu-musubi-kikyo` | `mutsu-musubi-kikko` | 六つ結び亀甲 (Six knotted tortoise shells) |
+  | `mitsu-yose-kikyo-profile` | `mitsu-yose-yokomi-kikyo` | 三つ寄せ横見桔梗 (Three gathered balloon flowers from the side) |
+  | `kasane-tachi-kikyo` | `nabeshima-gyoyo` | 鍋島杏葉 (Nabeshima harness leaf) |
+  | `tachi-hana-kikyo` | `hana-gyoyo` | 花杏葉 (Flowering harness leaf) |
+  | `chigai-kikyo` | `chigai-gyoyo` | 違い杏葉 (Crossed harness leaves) |
+  | `maru-ni-hitotsu-kikyo` | `maru-ni-hitotsu-gyoyo` | 丸に一つ杏葉 (One harness leaf in a circle) |
+  | `uneri-kikko` | `kanawa-kikko` | 金輪亀甲 (Metal-ring tortoise shell) |
+  | `ore-no-mitsu-kumi-kikko` | `oboro-mitsu-gumi-kikko` | 朧三つ組み亀甲 (Hazy three interlaced tortoise shells) |
+  | `hanaguruma-yukiwa` | `hanagata-yukiwa` | 花形雪輪 (Flower-shaped snow ring) |
+  | `kori-no-yukiwa` | `mizu-no-yukiwa` | 水の雪輪 (Water snow ring) |
+  | `fuki-no-yukiwa` | `fubuki-no-yukiwa` | 吹雪の雪輪 (Blizzard snow ring) |
+  | `kori-yukiwa` | `komori-yukiwa` | 籠もり雪輪 (Enclosed snow ring) |
+  | `musubi-mitsu-myoga` | `muko-mitsu-myoga` | 向こう三つ茗荷 (Three facing ginger buds) |
+  | `saizuchi-bishi` | `saiwai-bishi` | 幸菱 (Good-fortune lozenge) |
+  | `sandan-matsukawa-bishi` | `mizoguchi-bishi` | 溝口菱 (Mizoguchi lozenge) |
+  | `sumikiri-kaku-ni-mitsu-hikiryo` | `sumikiri-kaku-ni-futatsu-hikiryo` | 隅切り角に二つ引両 (Two bars in a cut-corner square) |
+  | `musubi-hyotan` | `mukai-hyotan` | 向かい瓢箪 (Facing gourds) |
+  | `niwa-hiyodori` | `nihiki-hiyoko` | 二匹ひよこ (Two chicks) |
+  | `maru-ni-mitsu-momiji` | `maru-ni-tachi-momiji` | 丸に立ち紅葉 (Standing maple in a circle) |
+  | `suhama-kirikuchi` | `sumi-no-kirikuchi` | 炭の切り口 (Cut end of charcoal) |
+  | `tsuru-suzume` | `tsuru-suhama` | 蔓州浜 (Vine sandbar) |
+  | `futowa-ni-chochin` | `futowa-ni-choban` | 太輪に打板 (Temple gong plate in a thick ring) |
+  | `suo-cho` | `inshu-cho` | 因州蝶 (Inshū butterfly) |
+  | `mitsu-hane` | `hitotsu-hane` | 一つ羽根 (One shuttlecock) |
+  | `komochi-sanwa-bato` | `kobato-sanba-bato` | 子鳩三羽鳩 (Three young doves) |
+  | `warikake-ippon-hei` | `kawari-ippon-hei` | 変わり一本幣 (Variant single gohei wand) |
+  | `itowa-ni-yotsu-kaku-chigai` | `itowa-ni-itsutsu-kaku-chigai` | 糸輪に五つ角違い (Five interlaced squares in a thread ring) |
+  | `hanagasa-yonezawa` | `hanagasa` | 花傘 (Flower umbrella) |
+  | `geishu-takanoha` | `abe-takanoha` | 阿部鷹の羽 (Abe hawk feathers) |
+  | `odori-nami` | `okuri-nami` | 送り波 (Following waves) |
+  | `uchishime-kannuki` | `kuginuki-ni-kannuki` | 釘抜に閂 (Nail puller with a door bar) |
+  | `yari-chigai-uchishime` | `yari-chigai-kuginuki` | 遣り違い釘抜 (Crossed nail-puller tongs) |
+  | `mitsu-yose-cho` | `mitsu-hase-cho` | 三つはせ蝶 (Three racing butterflies) |
+  | `mitsu-kurui-cho` | `mitsu-karaha-cho` | 三つから羽蝶 (Three butterflies with pointed wings) |
+  | `akita-hana-ogi` | `akita-hi-ogi` | 秋田檜扇 (Akita cypress fan) |
+  | `yonezu-zasa` | `yonezawa-zasa` | 米沢笹 (Yonezawa bamboo grass) |
+  | `kiri-no-hana-guruma` | `kiri-no-to-guruma` | 桐のとう車 (Wheel of paulownia flower stalks) |
+  | `hirakisaki-kikyo` | `hinata-ura-kikyo` | 日向裏桔梗 (Balloon flower from behind, solid form) |
+  | `kikyo-no-chiru-eda` | `kikyo-no-hana-zuru` | 桔梗の花鶴 (Balloon-flower blossom crane) |
+  | `kaku-kobana-kikyo` | `konabe-gyoyo` | 小鍋杏葉 (Konabe harness leaf) |
+  | `kumo-no-yukiwa` | `kumazasa-no-yukiwa` | 熊笹の雪輪 (Bear bamboo-grass snow ring) |
+  | `mitsu-chigai-hyotan` | `mitsu-gashiwa-hyotan` | 三つ柏瓢箪 (Three gourds set like oak leaves) |
+  | `maru-ni-tachi-mokko` | `maru-ni-tama-mokko` | 丸に玉木瓜 (Jewel quince blossom in a circle) |
+  | `futatsu-kugishime-kannuki` | `futatsu-kuginuki-ni-kannuki` | 二つ釘抜に閂 (Two nail pullers with a door bar) |
+
+  The families 提灯, 鵯 and 槍 are gone, as no crest is left in them; 打板, 羽子板, 網, 杏葉, 炭 and ひよこ are new. 提灯・鵯・槍の分類は紋がなくなったのでなくし、打板・羽子板・網・杏葉・炭・ひよこの分類を加えました。阿部鷹の羽 (`abe-takanoha`) is no longer recorded as a crest of the Asano house. 阿部鷹の羽を浅野家の紋とする記録は外しました。
+
 - **Two labels of the 1892 crest book are read correctly in the coverage list:** 堀田木瓜 (frame 44) and 三つ割り石畳 (frame 7). No crest changes. 収録状況の一覧で、1892年の紋帳の名前を二つ読み違えていたのを直しました（44コマの堀田木瓜、7コマの三つ割り石畳）。紋の形は変わりません。
 - **An arc that shrinks to a point no longer makes a guide circle without a centre.** No crest changes. 弧が点まで縮んだときに、中心のない補助線の円ができないようにしました。紋の形は変わりません。
 

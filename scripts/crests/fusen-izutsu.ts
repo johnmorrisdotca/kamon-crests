@@ -8,7 +8,7 @@ export const fusenIcho = defineCrest({
   reading: "ふせんいちょう",
   romaji: "fusen ichō",
   frame: "none",
-  motifs: [{ motif: "ginkgo", count: 1, arrangement: "single" }],
+  motifs: [{ motif: "ginkgo", count: 1, arrangement: "ring" }],
   families: [],
   aliases: ["ふせんいてふ"],
   source: { ...SHINSEN_MONCHO, frame: 6, place: { en: "right page, first row, first column from the right: ふせんいてふ", ja: "右頁、一段目、右から一列目「ふせんいてふ」" }, read: "2026-11-27", measured: true },

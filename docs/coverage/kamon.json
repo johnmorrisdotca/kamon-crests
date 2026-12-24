@@ -2787,10 +2787,10 @@
   "houses": []
  },
  {
-  "ja": "桐の花車",
-  "reading": "きりのはなぐるま",
-  "romaji": "kiri no hana guruma",
-  "en": "Paulownia wheel with inward flower spikes",
+  "ja": "桐のとう車",
+  "reading": "きりのとうぐるま",
+  "romaji": "kiri no tō guruma",
+  "en": "Wheel of paulownia flower stalks",
   "chapter": "plants",
   "family": "桐",
   "familyReading": "きり",
@@ -14298,7 +14298,8 @@
   "familyEn": "Umbrella",
   "tier": 3,
   "sources": [
-   "benricho.org 家紋の図鑑 name index (name only)"
+   "benricho.org 家紋の図鑑 name index (name only)",
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 16, left page, row 1, column 1 (name only)"
   ],
   "houses": []
  },
@@ -19442,22 +19443,6 @@
    "benricho.org 家紋の図鑑 name index (name only)"
   ],
   "houses": []
- },
- {
-  "ja": "花笠米沢",
-  "reading": "はながさよねざわ",
-  "romaji": "hanagasa yonezawa",
-  "en": "Yonezawa flower hat",
-  "chapter": "objects",
-  "family": "笠",
-  "familyReading": "かさ",
-  "familyEn": "Hat",
-  "tier": 3,
-  "sources": [
-   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 16, left page, row 1, column 1 (name only)"
-  ],
-  "houses": [],
-  "bookSpelling": "花かさよねざは"
  },
  {
   "ja": "深編笠",
@@ -32907,9 +32892,7 @@
    "長崎県の文化財「松浦家船旗」 https://www.pref.nagasaki.jp/bunkadb/index.php/view/299 (house only)",
    "ja.wikipedia 家紋の一覧 (name only)"
   ],
-  "houses": [
-   "松浦"
-  ]
+  "houses": ["松浦"]
  },
  {
   "ja": "花梶",
@@ -37911,10 +37894,10 @@
   "bookSpelling": "ゆきもちささ"
  },
  {
-  "ja": "米津笹",
-  "reading": "よねづざさ",
-  "romaji": "yonezuzasa",
-  "en": "Yonezu bamboo grass",
+  "ja": "米沢笹",
+  "reading": "よねざわざさ",
+  "romaji": "yonezawa zasa",
+  "en": "Yonezawa bamboo grass",
   "chapter": "plants",
   "family": "笹",
   "familyReading": "ささ",
@@ -37923,8 +37906,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 38, right page, row 4, column 2 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "米津ささ"
+  "houses": []
  },
  {
   "ja": "向かい桐菱",
@@ -40113,10 +40095,10 @@
   "bookSpelling": "五ッちうけいあふぎ"
  },
  {
-  "ja": "秋田花扇",
-  "reading": "あきたはなおうぎ",
-  "romaji": "akita hana ōgi",
-  "en": "Akita flower fan",
+  "ja": "秋田檜扇",
+  "reading": "あきたひおうぎ",
+  "romaji": "akita hi ōgi",
+  "en": "Akita cypress fan",
   "chapter": "objects",
   "family": "扇",
   "familyReading": "おうぎ",
@@ -40125,8 +40107,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 35, left page, row 1, column 1 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "秋田花あふぎ"
+  "houses": []
  },
  {
   "ja": "三つ尻合わせ扇",
@@ -41380,10 +41361,10 @@
   "bookSpelling": "古文字亀"
  },
  {
-  "ja": "糸輪に四つ角違い",
-  "reading": "いとわによつかくちがい",
-  "romaji": "itowa ni yotsu kaku chigai",
-  "en": "Four crossed squares in a thread ring",
+  "ja": "糸輪に五つ角違い",
+  "reading": "いとわにいつつかくちがい",
+  "romaji": "itowa ni itsutsu kaku chigai",
+  "en": "Five interlaced squares in a thread ring",
   "chapter": "patterns",
   "family": "角",
   "familyReading": "かく",
@@ -41392,8 +41373,7 @@
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 16, right page, row 2, column 2 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "糸ワニ四ッ角違"
+  "houses": []
  },
  {
   "ja": "蔓木瓜",
@@ -41751,20 +41731,19 @@
   "bookSpelling": "中ワニ一ッいかり"
  },
  {
-  "ja": "槍違い打ち締め",
-  "reading": "やりちがいうちしめ",
-  "romaji": "yari chigai uchishime",
-  "en": "Crossed spears",
+  "ja": "遣り違い釘抜",
+  "reading": "やりちがいくぎぬき",
+  "romaji": "yari chigai kuginuki",
+  "en": "Crossed nail-puller tongs",
   "chapter": "objects",
-  "family": "槍",
-  "familyReading": "やり",
-  "familyEn": "Spear",
+  "family": "釘抜",
+  "familyReading": "くぎぬき",
+  "familyEn": "Nail puller",
   "tier": 3,
   "sources": [
    "伊呂波分新撰紋帳 (1892), NDL 780550 frame 27, right page, row 4, column 1 (name only)"
   ],
-  "houses": [],
-  "bookSpelling": "やりちがひ打メ"
+  "houses": []
  },
  {
   "ja": "浮線綾",

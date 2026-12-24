@@ -62,15 +62,15 @@ const rim = new Path()
 
 export function kakuKobanaKikyoBuild(c: Builder): void {
   c.guideCircle(C0, R);
-  c.fill("bellflower", rim.scale(.95).join(rim.scale(.855)), "evenodd");
+  c.fill("harness-leaf", rim.scale(.95).join(rim.scale(.855)), "evenodd");
   c.precision(1);
-  c.fill("bellflower", shape(crown[0]).join(...crown.slice(1).map(shape)), "evenodd");
+  c.fill("harness-leaf", shape(crown[0]).join(...crown.slice(1).map(shape)), "evenodd");
   c.guideLine(C0, [100, 4]);
   const half = flower().join(shape(lens), shape(sepal), shape(inner));
   const bud = curveThrough(curveThrough(new Path().M(middle[0]), middle), middle.map((p): Pt => [200 - p[0], p[1]]).reverse()).Z();
   c.group(() => {
-    c.fill("bellflower", half.mirror(), "evenodd");
-    c.fill("bellflower", bud, "evenodd");
-    c.fill("bellflower", half, "evenodd");
+    c.fill("harness-leaf", half.mirror(), "evenodd");
+    c.fill("harness-leaf", bud, "evenodd");
+    c.fill("harness-leaf", half, "evenodd");
   });
 }

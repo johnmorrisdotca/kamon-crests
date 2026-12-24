@@ -72,7 +72,7 @@ export function yariChigaiUchishimeBuild(c: Builder): void {
   const back = unit.map((loop) => loop.map(mirrored));
 
   layerParts(c, () => {
-    fillPart(c, "spear", back, { k: 0.62 });
-    fillPart(c, "spear", unit, { k: 0.62 }, WEIGHT.hair);
+    fillPart(c, "nail-puller", back, { k: 0.62 });
+    fillPart(c, "nail-puller", unit, { k: 0.62 }, WEIGHT.hair);
   }, true);
 }

@@ -63,6 +63,6 @@ export function sujiIriMitsuDomoeBuild(c: Builder): void {
     const ribs = inside(cap, p) ? capRibs : inside(foot, p) ? sweepRibs : footRibs;
     return !ribs.some((rib) => inside(rib, p));
   });
-  c.fill("tomoe", toPath([disc(centre, hub)], { k: 1 }));
-  for (const turn of [0, 120, 240]) c.fill("tomoe", toPath(unit, { k: 1, turn }), "evenodd");
+  c.fill("basho-leaf", toPath([disc(centre, hub)], { k: 1 }));
+  for (const turn of [0, 120, 240]) c.fill("basho-leaf", toPath(unit, { k: 1, turn }), "evenodd");
 }

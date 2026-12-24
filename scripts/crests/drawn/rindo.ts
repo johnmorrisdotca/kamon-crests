@@ -4,7 +4,6 @@ import type { Circle, Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { W } from "./area.ts";
 
-const GENTIAN = "gentian";
 const centre: V = [0, 0];
 const HUB = 10.5;
 const FIELD = 59.4;
@@ -70,8 +69,8 @@ export function rindoBuild(c: Builder): void {
 
   c.guideCircle(C0, R);
   c.guideSpokes(16, 0, R);
-  c.fill(GENTIAN, toPath([disc(centre, RIM - W / 2), disc(centre, FIELD + W / 2)], { k: 1 }), "evenodd");
-  c.fill(GENTIAN, toPath([disc(centre, HUB - W / 2)], { k: 1 }));
+  c.fill("dharma-wheel", toPath([disc(centre, RIM - W / 2), disc(centre, FIELD + W / 2)], { k: 1 }), "evenodd");
+  c.fill("dharma-wheel", toPath([disc(centre, HUB - W / 2)], { k: 1 }));
   const eighth = [...blade, ...flower, ...lap, large, ...[16, 29].map((offset) => small.map((piece) => rotated(piece, -offset * DEG)))];
-  for (let turn = 0; turn < 360; turn += 45) c.fill(GENTIAN, toPath(eighth, { k: 1, turn }));
+  for (let turn = 0; turn < 360; turn += 45) c.fill("dharma-wheel", toPath(eighth, { k: 1, turn }));
 }

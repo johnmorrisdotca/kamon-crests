@@ -208,19 +208,19 @@ export const genjiCho = defineCrest({
   build: genjiChoBuild,
 });
 
-export const mitsuYoseCho = defineCrest({
-  id: "mitsu-yose-cho",
-  name: { en: "Three gathered butterflies", ja: "三つ寄せ蝶" },
-  reading: "みつよせちょう",
-  romaji: "mitsu yose chō",
+export const mitsuHaseCho = defineCrest({
+  id: "mitsu-hase-cho",
+  name: { en: "Three racing butterflies", ja: "三つはせ蝶" },
+  reading: "みつはせちょう",
+  romaji: "mitsu hase chō",
   frame: "none",
   motifs: [{ motif: "butterfly", count: 3, arrangement: "radial" }],
   families: [],
-  aliases: ["三ッよせてふ"],
+  aliases: ["三ッはせてふ"],
   source: {
     ...SHINSEN_MONCHO,
     frame: 34,
-    place: { en: "left page, first row, second column from the right: 三ッよせてふ", ja: "左頁、一段目、右から二列目「三ッよせてふ」" },
+    place: { en: "left page, first row, second column from the right: 三ッはせてふ", ja: "左頁、一段目、右から二列目「三ッはせてふ」" },
     read: "2026-12-22",
     measured: true,
   },

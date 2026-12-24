@@ -32,9 +32,9 @@ export const maruNiMitsuYoseItoBuild = (c: Builder): void => {
     return polygon([[a[0] - side[0], a[1] - side[1]], [b[0] - side[0], b[1] - side[1]], [b[0] + side[0], b[1] + side[1]], [a[0] + side[0], a[1] + side[1]]]);
   };
   const knot = disc([0, 0], KNOT.r);
-  for (const deg of [0, 120, 240]) c.fill("thread-spool", toPath(carve([skein(deg)], [disc([0, 0], KNOT.r + PARTING)]), placing));
+  for (const deg of [0, 120, 240]) c.fill("battledore", toPath(carve([skein(deg)], [disc([0, 0], KNOT.r + PARTING)]), placing));
   c.group(() => {
-    c.fill("thread-spool", toPath([knot], placing));
-    for (const deg of [60, 180, 300]) c.fill("thread-spool", toPath(carve([tab(deg)], [disc([0, 0], KNOT.r + PARTING)]), placing));
+    c.fill("battledore", toPath([knot], placing));
+    for (const deg of [60, 180, 300]) c.fill("battledore", toPath(carve([tab(deg)], [disc([0, 0], KNOT.r + PARTING)]), placing));
   });
 };

@@ -55,6 +55,6 @@ export const fusenIzutsuBuild = (c: Builder): void => {
   const scroll = carve(stem, [disc([tip[0] + 0.5, tip[1] - 2.9], 2.6)]);
   c.guideCircle(C0, R);
   for (const lobes of [sleeve, scroll, scroll.map(reflect), [disc(knot, 12.8)]]) {
-    c.fill("well-frame", toPath(lobes, { k: 0.98 }), "evenodd");
+    c.fill("ginkgo", toPath(lobes, { k: 0.98 }), "evenodd");
   }
 };

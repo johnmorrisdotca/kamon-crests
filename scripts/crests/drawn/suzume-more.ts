@@ -20,9 +20,9 @@ export const tsuruSuzumeBuild = (c: Builder): void => {
   const cap = disc(tip, 6.5);
   const joint = disc(shoulder, 3);
 
-  c.fill("sparrow", toPath([arch], { k: 1 }));
+  c.fill("sandbar", toPath([arch], { k: 1 }));
   for (const piece of [side, cap, joint]) {
-    c.fill("sparrow", toPath([piece], { k: 1 }));
-    c.fill("sparrow", toPath([piece.map(mirrored)], { k: 1 }));
+    c.fill("sandbar", toPath([piece], { k: 1 }));
+    c.fill("sandbar", toPath([piece.map(mirrored)], { k: 1 }));
   }
 };

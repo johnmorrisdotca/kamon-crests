@@ -48,7 +48,7 @@ const flower = carve([disc([0, 0], 5.7), ...[18, 90, 162, 234, 306].map(petal)],
 export const hanagasaYonezawaBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
-  const fill = (parts: Region[]): void => c.fill("conical-hat", toPath(parts, { k: 1 }), "evenodd");
+  const fill = (parts: Region[]): void => c.fill("umbrella", toPath(parts, { k: 1 }), "evenodd");
 
   const west: V = [-91, -12];
   const east: V = [91, -12];
