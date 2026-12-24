@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { C0, R, circle, parsePath, type Pt } from "../../construct/geo.ts";
+import { C0, R, parsePath, type Pt } from "../../construct/geo.ts";
 
 const shaft =
   "M96.6 7.9L96.6 192.1L103.4 192.1L103.4 7.9L96.6 7.9Z";
@@ -26,7 +26,8 @@ export const mushikuiSanbonYaBuild = (c: Builder): void => {
   c.precision(1);
   c.guideCircle(C0, R);
   c.guideLine([100, 4], [100, 196]);
-  const right = HOLES.reduce((path, at) => path.join(circle(at, 1.5)), parsePath(pieces));
+  const hole = parsePath("M101.5 100C101.5 100.83 100.83 101.5 100 101.5C99.17 101.5 98.5 100.83 98.5 100C98.5 99.17 99.17 98.5 100 98.5C100.83 98.5 101.5 99.17 101.5 100Z");
+  const right = parsePath(pieces).join(...HOLES.map(([x, y]) => hole.move(x - 100, y - 100)));
   c.fill("arrow", parsePath(shaft), "evenodd");
   c.group(() => {
     c.fill("arrow", right, "evenodd");
