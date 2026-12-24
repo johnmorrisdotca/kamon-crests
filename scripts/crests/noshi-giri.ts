@@ -10,11 +10,11 @@ export const noshiGiri = defineCrest({
   frame: "none",
   motifs: [{ motif: "paulownia", count: 1, arrangement: "single" }, { motif: "noshi", count: 1, arrangement: "single" }],
   families: [],
-  aliases: ["のしぎり"],
+  aliases: ["のしきり"],
   source: {
     ...MEIJI_MONCHO,
     frame: 31,
-    place: { en: "right page, first row, fifth column from the right: のしぎり", ja: "右頁、一段目、右から五列目「のしぎり」" },
+    place: { en: "right page, first row, fifth column from the right: のしきり", ja: "右頁、一段目、右から五列目「のしきり」" },
     read: "2026-12-24",
     measured: true,
   },
