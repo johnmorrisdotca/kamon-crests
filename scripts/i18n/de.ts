@@ -1454,6 +1454,7 @@ export default {
     "nakatsu-mokko": "Nakatsu-Quittenblüte",
     "mitsu-bunsen": "Drei Bunsen-Münzen",
     "mitsu-tomoe-ji": "Drei Tomoe-Schriftzeichen auf einem Würfel",
+    "maru-ni-i-no-kanji": "Zeichen „Brunnen“ im Kreis",
   },
   families: {
     "hagoita": "Federballschläger",
@@ -1628,6 +1629,7 @@ export default {
     "hon-no-ji": "Zeichen „Ursprung“",
     "yama-no-ji": "Zeichen „Berg“",
     "tomoe-no-ji": "Zeichen „Tomoe“",
+    "i-no-kanji": "Zeichen „Brunnen“",
   },
   chapters: {
     "plants": "Pflanzen",

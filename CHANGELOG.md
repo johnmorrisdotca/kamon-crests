@@ -16,6 +16,7 @@ All notable changes to this project are written here. The format follows
 - **中津木瓜 (`nakatsu-mokko`).** The quince blossom with straight-edged lobes set in a wide cross. Measured from frame 44 of the 1891 crest book. 木瓜の四つの裂片を直線の四角にして、横長の十字に置いた紋です。1891年の紋帳の44コマの図から寸法を取りました。
 - **三つ文銭 (`mitsu-bunsen`).** Three coins, one above two, each with a square hole and the brush character 文 above it. Measured from frame 44 of the 1891 crest book. 四角い穴の上に筆で書いた「文」の字を入れた銭を、上に一枚、下に二枚並べた紋です。1891年の紋帳の44コマの図から寸法を取りました。
 - **三つ巴字 (`mitsu-tomoe-ji`).** The character 巴 in square strokes on each of the three faces of a cube. Measured from frame 12 of the 1891 crest book. 立方体の三つの面に、角ばった「巴」の字を一つずつ入れた紋です。1891年の紋帳の12コマの図から寸法を取りました。
+- **丸に井の字 (`maru-ni-i-no-kanji`).** The brush character 井, a well, in a medium ring. Measured from frame 7 of the 1891 crest book. 中輪の中に、筆で書いた「井」の字を入れた紋です。1891年の紋帳の7コマの図から寸法を取りました。
 
 ### Changed
 

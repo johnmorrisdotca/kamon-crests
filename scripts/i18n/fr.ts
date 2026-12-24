@@ -1454,6 +1454,7 @@ export default {
     "nakatsu-mokko": "Fleur de cognassier de Nakatsu",
     "mitsu-bunsen": "Trois pièces Bunsen",
     "mitsu-tomoe-ji": "Trois caractères « tomoe » sur un cube",
+    "maru-ni-i-no-kanji": "Caractère « puits » dans un cercle",
   },
   families: {
     "hagoita": "Raquette de volant",
@@ -1628,6 +1629,7 @@ export default {
     "hon-no-ji": "Caractère « origine »",
     "yama-no-ji": "Caractère « montagne »",
     "tomoe-no-ji": "Caractère « tomoe »",
+    "i-no-kanji": "Caractère « puits »",
   },
   chapters: {
     "plants": "Plantes",
