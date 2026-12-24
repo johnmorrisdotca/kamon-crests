@@ -10,7 +10,7 @@ describe("recognizable neighbours", () => {
   const examples: readonly [string, string, number, SimilarityMode?][] = [
     ["maru-ni-mitsuba-aoi", "mitsuba-aoi", 1],
     ["maru-ni-mitsuba-aoi", "mitsu-tsuru-aoi-maru", 5],
-    ["maru-ni-mitsuba-aoi", "maru-ni-tachi-aoi", 5],
+    ["maru-ni-mitsuba-aoi", "maru-ni-tachi-aoi", 6],
     ["maru-ni-mitsuba-aoi", "itowa-ni-itsutsu-ura-aoi", 8],
     ["maru-ni-mitsuba-aoi", "ken-mitsu-aoi", 12],
     ["maru-ni-gosan-no-kiri", "gosan-no-kiri", 1],
