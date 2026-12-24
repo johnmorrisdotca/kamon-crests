@@ -9,4 +9,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `fukura-suzume` name | 부푼 참새 | ふくら雀 (ふくらすずめ) | Puffed sparrow |
 | `suzume-bishi` name | 참새 마름모 | 雀菱 (すずめびし) | Sparrow lozenge |
 | `mitsu-fukura-suzume` name | 부푼 참새 셋 | 三つふくら雀 (みつふくらすずめ) | Three puffed sparrows |
+| `iori-zasa-fukura-suzume` name | 조릿대 암자 아래의 부푼 참새 | 庵笹にふくら雀 (いおりざさにふくらすずめ) | Puffed sparrow under a bamboo-grass hut |
 | `yotsu-kan-fukura-suzume` name | 말린 띠 넷 안의 부푼 참새 | 四つ環ふくら雀 (よつかんふくらすずめ) | Puffed sparrow in four curled bands |

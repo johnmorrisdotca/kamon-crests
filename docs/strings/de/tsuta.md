@@ -14,6 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oni-tsuta` name | Dämonen-Efeu | 鬼蔦 (おにつた) | Ogre ivy |
 | `owari-tsuta` name | Großer geteilter Efeu | 大割蔦 (おおわりつた) | Large split ivy |
 | `tsuta-bishi` name | Efeuraute | 蔦菱 (つたびし) | Ivy lozenge |
+| `tsuta-bana` name | Efeublüten | 蔦花 (つたばな) | Ivy flowers |
 | `mitsu-tsuru-tsuta` name | Drei Efeublätter mit umschließenden Ranken | 三つ蔓蔦 (みつつるつた) | Three ivy leaves with enclosing vines |
 | `mitsu-tsuta` name | Drei nach innen gerichtete Efeublätter | 三つ蔦 (みつつた) | Three ivy leaves turned inward |
 | `itowa-ni-tsuta` name | Efeu im Fadenring | 糸輪に蔦 (いとわにつた) | Ivy in a thread ring |

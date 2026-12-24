@@ -20,6 +20,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-sori-bishi` name | Geschwungene Raute im Kreis | 丸に反り菱 (まるにそりびし) | Curved lozenge in a circle |
 | `chigai-bishi` name | Zwei verbundene Rautenringe | 違い菱 (ちがいびし) | Two linked lozenge rings |
 | `futatsu-bishi` name | Zwei Rauten | 二つ菱 (ふたつびし) | Two lozenges |
+| `komochi-bishi` name | Elternraute mit Kindraute | 子持ち菱 (こもちびし) | Parent and child lozenges |
 | `mitsu-matsukawa-bishi` name | Drei zusammengestellte Kiefernrindenrauten | 三つ松皮菱 (みつまつかわびし) | Three gathered pine-bark lozenges |
 | `mitsumori-sangai-bishi` name | Drei zusammengestellte dreistufige Rauten | 三つ盛り三階菱 (みつもりさんがいびし) | Three gathered three-tier lozenges |
 | `sangai-bishi` name | Dreistöckige Raute | 三階菱 (さんがいびし) | Three-storey lozenge |

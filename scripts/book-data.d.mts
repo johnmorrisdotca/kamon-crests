@@ -23,3 +23,5 @@ export function bookData(
 ): { cells: (Cell & { nameEn: string | null; status: State["status"]; ourId: string | null })[]; families: { ja: string; en: string | null }[] };
 
 export function bookSourceCell(source: BookSource | undefined): Location | null;
+
+export function secondBookCell(source: BookSource | undefined): Location | null;

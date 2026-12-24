@@ -41,6 +41,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `tsuta-bishi` construction | とがった五つの裂片で幅の広い菱形を作ります。横の裂片の先を左右の角にし、最も長い裂片を下へ向けます。 | Five toothed lobes form one broad ivy lozenge. The side lobe tips set the wide corners and the longest lobe points down. |
 | `tsuta-bishi` note | 図の左右の角は約296画素離れ、高さに約9画素の差があります。角の高さをそろえ、下の主脈を軸に左右の裂片を対称に描きました。 | The two corners are about 296 pixels apart and differ in height by about 9 pixels. Level them and mirror the paired lobes around the lower midrib. |
 | `tsuta-bishi` source, place | 左頁、三段目、右から二列目「蔦びし」 | left page, third row, second column from the right: 蔦びし |
+| `tsuta-bana` name | 蔦花 (つたばな) | Ivy flowers |
+| `tsuta-bana` construction | 丸のまわりに、先を外へ向けた花を五つ並べます。花は三つの丸い山を持ち、中心の丸へ向かって細くなります。どの花にも、白い輪と二本の白い線で、細い軸のついた丸いしべを一つ入れます。 | Five flowers stand round a disc, tips outward. Each has three round lobes and narrows to a throat at the disc. A white ring and two white lines cut a round stamen on a thin stalk into each flower. |
+| `tsuta-bana` source, place | 左頁、一段目、右から二列目「つた花」 | left page, first row, second column from the right: つた花 |
 | `mitsu-tsuru-tsuta` name | 三つ蔓蔦 (みつつるつた) | Three ivy leaves with enclosing vines |
 | `mitsu-tsuru-tsuta` construction | 丸い節から三本の茎を伸ばし、それぞれを先の巻いた二本の蔓に分けます。隣り合う蔓の先が、葉脈のある蔦の葉を一枚ずつ囲みます。 | Three stems radiate from a round joint and fork into curled vines. Each pair of neighbouring curls encloses a veined ivy leaf. |
 | `mitsu-tsuru-tsuta` note | 図の三本の茎は長さと角度が少しずつ違います。作図では分かれ目を120度ずつに置き、三枚の葉の大きさをそろえました。 | The print's three branches differ slightly in length and angle. Space the forks by 120° and set all three leaves to the same size. |

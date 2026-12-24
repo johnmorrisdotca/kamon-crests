@@ -18,6 +18,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futo-igeta` name | 太井桁 (ふといげた) | Thick well frame |
 | `futo-igeta` construction | 斜めの帯を二組交差させ、中央の菱のまわりで交互に上と下を通します。外側の各帯に短い折り返しを添えます。 | Cross two pairs of sloping bands. Let the bands alternate over and under around the central lozenge. Place a short folded return beside each outer run. |
 | `futo-igeta` source, place | 右頁、三段目、右から三列目「太いげた」（寸法を測り、コンパスと定規で描いたもの） | right page, third row, third column from the right: 太いげた (measured, and drawn with compass and ruler) |
+| `kokumochi-i` name | 石持ち井 (こくもちい) | Well frame on a black disc |
+| `kokumochi-i` construction | 黒い円を一つ描き、その縁を八か所、同じ間隔で丸く切り取ります。残った八つの出っ張りが、「井」の字の八つの端になります。 | Strike one black disc and cut eight round bites out of its rim at equal steps. The eight pieces of rim left between them are the eight ends of the character 井. |
+| `kokumochi-i` source, place | 右頁、一段目、右から三列目「こく持井」 | right page, first row, third column from the right: こく持井 |
 | `musubi-igeta` name | 結び井桁 (むすびいげた) | Knotted well frame |
 | `musubi-igeta` construction | 隅立ての四角の四辺を引き、それぞれを角の先までのばします。角の先で二本の辺は小さな円に沿って外へ曲がり、少し開きながら進み、半円で閉じて、同じしずく形の輪を四つ作ります。どの角でも、右上がりの辺が上を通り、その両側に細い白いすき間を残します。 | Rule the four sides of a square on its corners and run each on past its corners. Past each corner the two sides bend outward through a small circle, open a little and close round a half circle, so the cord makes four equal teardrop loops. At each corner the side that rises to the right passes over, with a narrow white gap on both sides of it. |
 | `musubi-igeta` source, place | 右頁、二段目、右から三列目「むすびいげた」（寸法を測り、コンパスと定規で描いたもの） | right page, second row, third column from the right: むすびいげた (measured, and drawn with compass and ruler) |

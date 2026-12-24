@@ -206,7 +206,7 @@ export { svg };
 }
 
 const { index: bookIndex, states: bookStates, links: bookLinks } = writeBookStates(built.map(({ def }) => ({ id: def.id, no: numbers[def.id], source: def.source, origin: def.variantSource === undefined ? "book" : "variant" })));
-if (bookLinks.unmatched.length > 0) throw new Error(`Crests from the book whose source is not a cell of the index: ${bookLinks.unmatched.join(", ")}`);
+if (bookLinks.unmatched.length > 0) throw new Error(`Crests from a book whose source is not a cell of it: ${bookLinks.unmatched.join(", ")}`);
 console.log(`book index: ${bookLinks.cells.size} cells linked to ${[...bookLinks.cells.values()].flat().length} crests from the book; ${bookLinks.shared.length} cells cited by more than one.`);
 writeCountDocuments(records, MOTIFS);
 
@@ -333,7 +333,7 @@ writeFileSync(
   "docs/catalogue.md",
   `# The catalogue
 
-${built.length} crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. \`No\` is a crest's catalogue number: given once, in this order, and never changed. \`Origin\` is \`book\` for a crest with a cell of its own in the 1892 crest book and \`variant\` for one with none (the record's \`origin\`); a variant's provenance names the cells its parts come from. Written by \`pnpm data\`; do not edit it by hand.
+${built.length} crests, in the order of the crest books: by chapter, then by family in the order of its reading, then in a family the base, the forms, the counts, the frames, the arrangements and the combinations. \`No\` is a crest's catalogue number: given once, in this order, and never changed. \`Origin\` is \`book\` for a crest with a cell of its own in the 1892 or the 1891 crest book and \`variant\` for one with none (the record's \`origin\`); a variant's provenance names the cells its parts come from. Written by \`pnpm data\`; do not edit it by hand.
 
 | No | Id | Origin | 日本語 | English | Family | Kind | Frame | Motifs | Bytes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

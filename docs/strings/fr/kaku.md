@@ -20,6 +20,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kasane-kaku` name | Carrés superposés | 重ね角 (かさねかく) | Stacked squares |
 | `komochi-kaku` name | Carré parent et carré enfant | 子持ち角 (こもちかく) | Parent and child squares |
 | `musubi-kaku` name | Carré noué | 結び角 (むすびかく) | Knotted square |
+| `yose-kaku` name | Carrés réunis | 寄せ角 (よせかく) | Gathered squares |
 | `kage-kaku` name | Carré en contour | 陰角 (かげかく) | Shadow square |
 | `maru-ni-uke` name | Carré dans quatre crochets dans un anneau | 丸にうけ (まるにうけ) | Square in four hooks in a ring |
 | `orikae` name | Carrés repliés | 折り替え (おりかえ) | Folded-over squares |

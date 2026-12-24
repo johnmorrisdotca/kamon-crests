@@ -86,6 +86,13 @@ test("a drawing opens its crest card in the Book tab and links back to the cell"
   await expect(grid(page).locator(`#${id(drawn)}`)).toBeFocused();
 });
 
+test("a crest from the 1891 book links to its frame at the National Diet Library", async ({ page }) => {
+  await page.goto("/?open=yose-kaku&lang=en");
+  await settleCard(page);
+  const link = page.getByTestId("detail-book").getByRole("link", { name: "In the 1891 book (frame 23)", exact: true });
+  await expect(link).toHaveAttribute("href", "https://dl.ndl.go.jp/pid/780551/1/23");
+});
+
 test("family, status and search narrow the book and survive reload", async ({ page }) => {
   const cells = await book(page);
   const picked = cells.find(({ status, family, reading }) => status === "drawn" && family && reading);

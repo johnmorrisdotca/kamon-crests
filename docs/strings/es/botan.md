@@ -14,6 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `karakusa-botan-bishi` name | Rombo de peonía con arabescos | 唐草牡丹菱 (からくさぼたんびし) | Arabesque peony lozenge |
 | `konoe-botan` name | Peonía Konoe | 近衛牡丹 (このえぼたん) | Konoe peony |
 | `maru-ni-hashiki-eda-botan` name | Rama de peonía sobre hojas en un círculo | 丸に葉敷き枝牡丹 (まるにはしきえだぼたん) | Peony branch over leaves in a circle |
+| `midare-botan` name | Peonía desordenada | 乱れ牡丹 (みだれぼたん) | Dishevelled peony |
 | `muko-botan` name | Peonía de frente | 向こう牡丹 (むこうぼたん) | Front-facing peony |
 | `neji-botan` name | Peonía retorcida | 捻じ牡丹 (ねじぼたん) | Twisted peony |
 | `owari-botan` name | Peonía dividida grande | 大割り牡丹 (おおわりぼたん) | Large split peony |

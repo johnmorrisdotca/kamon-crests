@@ -1,6 +1,6 @@
 ---
 name: crest-reviewer
-description: Strict reviewer for a new or changed kamon-crests crest. Checks the side-by-side sheet against the 1892 book cell, every construction rule, the licence rule (no shapes from Commons or modern drawings), the Japanese words, the checks and the commits. Use after a crest is built and before its pull request is opened. Reports; does not fix.
+description: Strict reviewer for a new or changed kamon-crests crest. Checks the side-by-side sheet against its book cell (1892 or 1891), every construction rule, the licence rule (no shapes from Commons or modern drawings), the Japanese words, the checks and the commits. Use after a crest is built and before its pull request is opened. Reports; does not fix.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

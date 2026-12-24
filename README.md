@@ -18,10 +18,10 @@ Every crest is described by its frame, its motif, how many of it there are and h
 
 <p align="center" lang="ja"><a href="https://johnmorrisdotca.github.io/kamon-crests/"><strong>試してみる →</strong></a> · <a href="https://johnmorrisdotca.github.io/kamon-crests/api.html">API リファレンス</a> · <a href="./docs/guides/ja/getting-started.md">はじめに</a> · <a href="#which-guide-do-i-need--どのガイドを読めばよいか">どのガイドを読めばよいか</a> · <a href="./docs/guides/ja/how-crests-are-constructed.md">家紋の作図</a> · <a href="https://johnmorrisdotca.github.io/kamon-crests/samurai/">武将とその家紋</a></p>
 
-<p align="center"><strong><!-- count:coverage-missing -->1,653<!-- /count --> crests are still waiting to be drawn, and you can draw one.</strong><br>
+<p align="center"><strong><!-- count:coverage-missing -->1,645<!-- /count --> crests are still waiting to be drawn, and you can draw one.</strong><br>
 Take a crest from the <a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22">draw a crest issues</a> (the <a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22good+first+issue%22">easy ones</a> to start, or a <a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3Asamurai">famous samurai's</a>), build it from the 1892 crest book with your favourite AI agent, and your name goes on it here and on the demo. <a href="./docs/guides/draw-a-crest.md"><strong>How to help →</strong></a></p>
 
-<p align="center" lang="ja"><strong>まだ描かれていない家紋が <!-- count:coverage-missing -->1,653<!-- /count --> 点あります。あなたもその一つを描けます。</strong><br><a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22">家紋を描く Issue</a> から一つ選んでください。<a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22good+first+issue%22">取りかかりやすいもの</a>や、<a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3Asamurai">有名な武将の家紋</a>もあります。使い慣れた AI エージェントと一緒に1892年の紋帳をもとに描くと、ここにもデモにも、描いた方として名前が載ります。 <a href="./docs/guides/ja/draw-a-crest.md"><strong>協力する方法 →</strong></a></p>
+<p align="center" lang="ja"><strong>まだ描かれていない家紋が <!-- count:coverage-missing -->1,645<!-- /count --> 点あります。あなたもその一つを描けます。</strong><br><a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22draw+a+crest%22">家紋を描く Issue</a> から一つ選んでください。<a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3A%22good+first+issue%22">取りかかりやすいもの</a>や、<a href="https://github.com/johnmorrisdotca/kamon-crests/issues?q=is%3Aopen+label%3Asamurai">有名な武将の家紋</a>もあります。使い慣れた AI エージェントと一緒に1892年の紋帳をもとに描くと、ここにもデモにも、描いた方として名前が載ります。 <a href="./docs/guides/ja/draw-a-crest.md"><strong>協力する方法 →</strong></a></p>
 
 <p align="center">
 <picture>
@@ -41,14 +41,14 @@ Take a crest from the <a href="https://github.com/johnmorrisdotca/kamon-crests/i
 <br><em lang="ja">スマートフォンで表示した日本語の家紋一覧です。</em>
 </p>
 
-Kamon Crests is the crest set a site can add when it wants a family crest as a real vector, not a clip-art picture: <!-- count:catalogue -->1445 crests<!-- /count -->, every one drawn for this package: the geometric ones from the construction (割付, *wari-tsuke*) that their shape is set out by, with the circles struck with a compass and the lines ruled, and the leaves and flowers vectorised from public-domain Meiji crest books and made exactly symmetric, at proportions and line weights that are the same from one crest to the next. Each crest is a module of its own, so a page carries only the crests it imports.
+Kamon Crests is the crest set a site can add when it wants a family crest as a real vector, not a clip-art picture: <!-- count:catalogue -->1482 crests<!-- /count -->, every one drawn for this package: the geometric ones from the construction (割付, *wari-tsuke*) that their shape is set out by, with the circles struck with a compass and the lines ruled, and the leaves and flowers vectorised from public-domain Meiji crest books and made exactly symmetric, at proportions and line weights that are the same from one crest to the next. Each crest is a module of its own, so a page carries only the crests it imports.
 
-Kamon Crests なら、サイトに家紋をクリップアートではなくベクター画像として載せられます。収録する<!-- count:catalogue-ja -->家紋1445点<!-- /count -->は、すべてこのパッケージのために描いたものです。幾何学的な紋は、その形を決める割付（わりつけ）に沿って、コンパスで円を描き、定規で線を引きます。葉や花の紋は、著作権の切れた明治の紋帳からベクター化し、正確な対称に整えています。比率と線の太さは、家紋どうしでそろえています。家紋ごとにモジュールが分かれているので、ページはインポートした家紋だけを読み込みます。
+Kamon Crests なら、サイトに家紋をクリップアートではなくベクター画像として載せられます。収録する<!-- count:catalogue-ja -->家紋1482点<!-- /count -->は、すべてこのパッケージのために描いたものです。幾何学的な紋は、その形を決める割付（わりつけ）に沿って、コンパスで円を描き、定規で線を引きます。葉や花の紋は、著作権の切れた明治の紋帳からベクター化し、正確な対称に整えています。比率と線の太さは、家紋どうしでそろえています。家紋ごとにモジュールが分かれているので、ページはインポートした家紋だけを読み込みます。
 
 ## The best of it / 特長
 
-- **Drawn from the construction, or from a period crest book.** A geometric crest is a handful of circles, arcs, lines and curves placed by the rules that crest has always been drawn by. A leaf or flower crest is vectorised from a public-domain crest book of 1892 at the National Diet Library, cleaned into smooth curves and mirrored or turned exactly, with the book, the frame and the place on the page cited for each ([provenance](./docs/provenance.md)). Nothing embeds a raster, and the paths are clean at any size ([how crests are constructed](./docs/guides/how-crests-are-constructed.md)).
-  <br>**割付に沿って描くか、当時の紋帳から描き起こします。** 幾何学的な家紋は、昔からの作図の決まりに従って、いくつかの円・弧・直線・曲線を配置して描きます。葉や花の家紋は、国立国会図書館にある著作権の切れた1892年の紋帳からベクター化し、なめらかな曲線に整えて、正確に反転または回転させます。家紋ごとに紋帳、コマ、紙面上の位置を[出典](./docs/provenance.md)に記しています。ラスター画像は埋め込まず、どんな大きさでもパスはきれいなままです。[家紋の作図](./docs/guides/ja/how-crests-are-constructed.md)もご覧ください。
+- **Drawn from the construction, or from a period crest book.** A geometric crest is a handful of circles, arcs, lines and curves placed by the rules that crest has always been drawn by. A leaf or flower crest is vectorised from a public-domain crest book of 1892 or 1891 at the National Diet Library, cleaned into smooth curves and mirrored or turned exactly, with the book, the frame and the place on the page cited for each ([provenance](./docs/provenance.md)). Nothing embeds a raster, and the paths are clean at any size ([how crests are constructed](./docs/guides/how-crests-are-constructed.md)).
+  <br>**割付に沿って描くか、当時の紋帳から描き起こします。** 幾何学的な家紋は、昔からの作図の決まりに従って、いくつかの円・弧・直線・曲線を配置して描きます。葉や花の家紋は、国立国会図書館にある著作権の切れた1892年か1891年の紋帳からベクター化し、なめらかな曲線に整えて、正確に反転または回転させます。家紋ごとに紋帳、コマ、紙面上の位置を[出典](./docs/provenance.md)に記しています。ラスター画像は埋め込まず、どんな大きさでもパスはきれいなままです。[家紋の作図](./docs/guides/ja/how-crests-are-constructed.md)もご覧ください。
 
 <p align="center">
 <picture>
@@ -146,8 +146,8 @@ Install the scoped name: an unscoped `kamon-crests` on npm, if there is one, is 
 
 ## Features / 機能
 
-- <!-- count:catalogue -->1445 crests<!-- /count -->: clan crests (Tokugawa, Takeda, Sanada, Oda, Shimazu, Hojo, Mori, Ashikaga and others), the paulownia and chrysanthemum, and the plants, animals, objects and plain shapes the crests are made of.
-  <br><!-- count:catalogue-ja -->家紋1445点<!-- /count -->を収録しています。徳川家、武田家、真田家、織田家、島津家、北条家、毛利家、足利家などの家紋、桐や菊の紋のほか、植物・動物・器物・単純な図形を図柄にした紋があります。
+- <!-- count:catalogue -->1482 crests<!-- /count -->: clan crests (Tokugawa, Takeda, Sanada, Oda, Shimazu, Hojo, Mori, Ashikaga and others), the paulownia and chrysanthemum, and the plants, animals, objects and plain shapes the crests are made of.
+  <br><!-- count:catalogue-ja -->家紋1482点<!-- /count -->を収録しています。徳川家、武田家、真田家、織田家、島津家、北条家、毛利家、足利家などの家紋、桐や菊の紋のほか、植物・動物・器物・単純な図形を図柄にした紋があります。
 - A vocabulary of parts, in English and Japanese with readings, and every crest described by it. Each part's name is also given in Chinese (Simplified and Traditional), German, French, Spanish and Korean.
   <br>部品の用語を日本語と英語でそろえ、読みも添えています。すべての家紋をこの用語で説明しています。部品名は、中国語（簡体字と繁体字）、ドイツ語、フランス語、スペイン語、韓国語でも表示できます。
 - A construction animation for every crest but the few still being redrawn, which are shown finished. It is plain SVG and CSS.
@@ -169,13 +169,13 @@ Install the scoped name: an unscoped `kamon-crests` on npm, if there is one, is 
 
 | What / 項目 | How many / 件数 |
 | --- | --- |
-| Crests<br>家紋 | 1445 |
-| Crests in a ring<br>輪の付いた家紋 | 345 |
-| Crests of a plant<br>植物紋 | 636 |
-| Crests of an animal<br>動物紋 | 133 |
-| Crests of a made thing<br>器物紋 | 472 |
-| Crests of a plain shape<br>図形紋 | 237 |
-| Motifs in the vocabulary<br>用語集の図柄 | 185 |
+| Crests<br>家紋 | 1482 |
+| Crests in a ring<br>輪の付いた家紋 | 349 |
+| Crests of a plant<br>植物紋 | 654 |
+| Crests of an animal<br>動物紋 | 138 |
+| Crests of a made thing<br>器物紋 | 484 |
+| Crests of a plain shape<br>図形紋 | 244 |
+| Motifs in the vocabulary<br>用語集の図柄 | 191 |
 | Crests with a present-day user, with its source<br>現在の使用者を出典付きで記録した家紋 | 3 |
 
 <p align="center">
@@ -333,8 +333,8 @@ The package guide explains [crest colour, background, and ring weights](./docs/g
 
 ## Limits / 制限
 
-- The catalogue is <!-- count:catalogue -->1445 crests<!-- /count -->, not the thousands that exist. Each is a well-known design; more are added by release.
-  <br>数千ある家紋のうち、ここで収録しているのは<!-- count:catalogue-ja -->家紋1445点<!-- /count -->です。どれもよく知られている図案で、リリースのたびに増えていきます。
+- The catalogue is <!-- count:catalogue -->1482 crests<!-- /count -->, not the thousands that exist. Each is a well-known design; more are added by release.
+  <br>数千ある家紋のうち、ここで収録しているのは<!-- count:catalogue-ja -->家紋1482点<!-- /count -->です。どれもよく知られている図案で、リリースのたびに増えていきます。
 - The drawings follow each design's usual construction and are this package's own: another maker's drawing of the same crest will differ in small things. That is how crests have always been: a crest is a design, and each maker draws it afresh.
   <br>このパッケージの図は、家紋ごとの一般的な作図に沿って独自に描いています。同じ家紋でも作者が違えば細部は少し違います。家紋はもともと図案で、作者ごとに描き起こすものです。
 - The families listed are the houses generally recorded as bearing a crest; many crests were borne by many houses.
@@ -393,9 +393,9 @@ The designs are centuries old. The drawings are made for this package, from each
 
 ### Using these crests / 家紋の利用について
 
-The traditional designs belong to no one, and every drawing in this package is made for it, under the MIT licence: drawn from the crest's own construction or, for the leaf and flower crests, vectorised from a public-domain crest book of 1892 and made exactly symmetric. None is copied from a modern crest book, a piece of software or a clip-art set, whose drawings are their own. Two notes, as facts and not as legal advice. Japan's Trademark Act, Article 4(1)(i), does not allow the imperial chrysanthemum crest (菊花紋章), or a mark like it, to be registered as a trademark. And the paulownia is the Government of Japan's emblem. Both are here for reference, not for use as anyone's brand. Company logos are never drawn: the `usedBy` field only states a relation, with its source. See [using these crests](./docs/guides/using-these-crests.md).
+The traditional designs belong to no one, and every drawing in this package is made for it, under the MIT licence: drawn from the crest's own construction or, for the leaf and flower crests, vectorised from a public-domain crest book of 1892 or 1891 and made exactly symmetric. None is copied from a modern crest book, a piece of software or a clip-art set, whose drawings are their own. Two notes, as facts and not as legal advice. Japan's Trademark Act, Article 4(1)(i), does not allow the imperial chrysanthemum crest (菊花紋章), or a mark like it, to be registered as a trademark. And the paulownia is the Government of Japan's emblem. Both are here for reference, not for use as anyone's brand. Company logos are never drawn: the `usedBy` field only states a relation, with its source. See [using these crests](./docs/guides/using-these-crests.md).
 
-伝統的な図案は誰のものでもありません。すべての図はこのパッケージのために描いたもので、MIT ライセンスです。家紋ごとの作図に沿って描き、葉や花の紋は著作権の切れた1892年の紋帳からベクター化して、正確な対称に整えています。現代の紋帳・ソフトウェア・クリップアートの図はそれぞれの作者のもので、ここには転用していません。以下の二点は事実の説明であり、法的な助言ではありません。日本の商標法第4条第1項第1号は、菊花紋章やそれに似た標章を商標として登録することを認めていません。また、桐は日本政府の紋章です。どちらも参考のために収録しており、ブランドに使うためのものではありません。企業のロゴは描いていません。`usedBy` には関係だけを出典付きで記しています。[家紋の利用について](./docs/guides/ja/using-these-crests.md)をご覧ください。
+伝統的な図案は誰のものでもありません。すべての図はこのパッケージのために描いたもので、MIT ライセンスです。家紋ごとの作図に沿って描き、葉や花の紋は著作権の切れた1892年か1891年の紋帳からベクター化して、正確な対称に整えています。現代の紋帳・ソフトウェア・クリップアートの図はそれぞれの作者のもので、ここには転用していません。以下の二点は事実の説明であり、法的な助言ではありません。日本の商標法第4条第1項第1号は、菊花紋章やそれに似た標章を商標として登録することを認めていません。また、桐は日本政府の紋章です。どちらも参考のために収録しており、ブランドに使うためのものではありません。企業のロゴは描いていません。`usedBy` には関係だけを出典付きで記しています。[家紋の利用について](./docs/guides/ja/using-these-crests.md)をご覧ください。
 
 ### The family / 関連パッケージ
 

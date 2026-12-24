@@ -9,4 +9,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `fukura-suzume` name | Gorrión esponjado | ふくら雀 (ふくらすずめ) | Puffed sparrow |
 | `suzume-bishi` name | Rombo de gorrión | 雀菱 (すずめびし) | Sparrow lozenge |
 | `mitsu-fukura-suzume` name | Tres gorriones esponjados | 三つふくら雀 (みつふくらすずめ) | Three puffed sparrows |
+| `iori-zasa-fukura-suzume` name | Gorrión esponjado bajo una cabaña de bambú enano | 庵笹にふくら雀 (いおりざさにふくらすずめ) | Puffed sparrow under a bamboo-grass hut |
 | `yotsu-kan-fukura-suzume` name | Gorrión esponjado en cuatro bandas enrolladas | 四つ環ふくら雀 (よつかんふくらすずめ) | Puffed sparrow in four curled bands |

@@ -9,5 +9,13 @@ export const SHINSEN_MONCHO: Omit<BookSource, "frame" | "place" | "read"> = {
   url: "https://dl.ndl.go.jp/pid/780550",
 };
 
+/** 明治新撰伊呂波分紋帳大全, edited by 新井藤治郎, published by 風祥堂, Tokyo, February 1891 (明治24年2月). NDL marks it 保護期間満了 (public domain). For a crest the 1892 book has no cell for. */
+export const MEIJI_MONCHO: Omit<BookSource, "frame" | "place" | "read"> = {
+  title: "明治新撰伊呂波分紋帳大全",
+  titleEn: "Meiji shinsen Iroha-wake monchō taizen (a complete new Meiji crest book in syllabary order), ed. Arai Tōjirō, Fūshōdō, 1891",
+  year: 1891,
+  url: "https://dl.ndl.go.jp/pid/780551",
+};
+
 /** The day the pages were read. */
 export const READ = "2026-11-24";

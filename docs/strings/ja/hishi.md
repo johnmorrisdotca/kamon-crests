@@ -59,6 +59,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `futatsu-bishi` name | 二つ菱 (ふたつびし) | Two lozenges |
 | `futatsu-bishi` construction | 同じ大きさの菱を二つ、一つを少し下にずらして重ねます。下の菱は上の菱の手前にあってそのまま残り、上の菱は、下の菱の縁との間に細い白線を残します。菱は中心から左右に90、上下に52で、二つの中心は50離れ、先は外の円の内側にあります。 | Two lozenges of one size, one a little below the other so that the lower one lies over the upper: the lower is whole, and the upper is left with a narrow white line between it and the edge of the lower. The lozenges are 90 wide to each side and 52 high, their centres 50 apart, so the tips stand inside the layout circle. |
 | `futatsu-bishi` source, place | 左頁、二段目、右から一列目「二ッひし」（上の菱に下の菱が重なった二つの菱。寸法を測り、コンパスと定規で描いたもの） | left page, second row, first column counted from the right: 二ッひし (two lozenges, the lower over the upper; measured, and drawn with compass and ruler) |
+| `komochi-bishi` name | 子持ち菱 (こもちびし) | Parent and child lozenges |
+| `komochi-bishi` construction | 太い菱形の枠の内側に、細い菱形の線を一本入れます。太い枠を親、細い線を子に見立てた形です。四つの輪郭は中心がそろい、どれも高さが幅の三分の二です。 | A broad lozenge band has a thin lozenge line inside it, the parent and its child. All four outlines share a centre and are two thirds as high as they are wide. |
+| `komochi-bishi` source, place | 右頁、一段目、右から一列目「子持いし」 | right page, first row, first column from the right: 子持いし |
 | `mitsu-matsukawa-bishi` name | 三つ松皮菱 (みつまつかわびし) | Three gathered pine-bark lozenges |
 | `mitsu-matsukawa-bishi` construction | 松皮菱を一つ上、二つ下に並べ、三つとも長い対角線を横にします。上の菱は下の二つの内側の段と重なり、間に細い白線を残します。 | Set one stepped pine-bark lozenge above two others. Their long diagonals all run horizontally. The top lozenge crosses the two lower ones at their inside steps, with narrow white seams. |
 | `mitsu-matsukawa-bishi` source, place | 左頁、三段目、右から一列目「三ッ松川ひし」（寸法を測り、コンパスと定規で描いたもの） | left page, third row, first column counted from the right: 三ッ松川ひし (measured, and drawn with compass and ruler) |

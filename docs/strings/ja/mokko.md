@@ -63,6 +63,9 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-tama-mokko` name | 丸に玉木瓜 (まるにたまもっこう) | Jewel quince blossom in a circle |
 | `maru-ni-tama-mokko` construction | 輪の中心で四枚の丸い花びらを合わせます。各花びらには三重の白い弧があり、定規で引いた二本のすき間の間で細くなります。左右の花びらは上下より長く伸びます。 | Four round petals meet at the centre of a ring. Each petal has three nested white arcs and narrows between two ruled seams. The side petals are longer than the upper and lower pair. |
 | `maru-ni-tama-mokko` source, place | 左頁、四段目、右から二列目「丸ニ玉木瓜」 | left page, fourth row, second column from the right: 丸ニ玉木瓜 |
+| `nakatsu-mokko` name | 中津木瓜 (なかつもっこう) | Nakatsu quince |
+| `nakatsu-mokko` construction | 四つの裂片を直線の四角にして、横長の十字に置きます。となり合う四角の間は、斜めの白い線で分けます。中央には、木瓜と同じ、端を巻いた四本の帯と四枚の花びらの花を置きます。 | The four lobes are straight-edged blocks set in a cross, wider than it is high. Slanting white lines part each block from the next. In the middle are the curled bands and the four-petalled flower of the plain quince blossom. |
+| `nakatsu-mokko` source, place | 右頁、二段目、右から一列目「中津木瓜」 | right page, second row, first column from the right: 中津木瓜 |
 | `ka` name | 窠 (か) | Melon-frame flower |
 | `ka` construction | 外円に沿って五つの幅広い裂片を置きます。各裂片には二つの丸い肩があり、その内側に両端を巻いた帯を置きます。短い白いしべと三つの丸い先端を持つ花びらが五枚あり、小さな円い中心を囲みます。 | Five broad lobes about the outside circle. Each lobe has two rounded shoulders and a curled band inside it. Five three-tipped petals, each with a short white stamen, meet around the small round heart. |
 | `ka` source, place | 右頁、四段目、右から二列目「くわ」（窠） | right page, fourth row, second column from the right: くわ (窠) |

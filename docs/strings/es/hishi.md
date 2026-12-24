@@ -20,6 +20,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-sori-bishi` name | Rombo curvo en un círculo | 丸に反り菱 (まるにそりびし) | Curved lozenge in a circle |
 | `chigai-bishi` name | Dos aros romboidales enlazados | 違い菱 (ちがいびし) | Two linked lozenge rings |
 | `futatsu-bishi` name | Dos rombos | 二つ菱 (ふたつびし) | Two lozenges |
+| `komochi-bishi` name | Rombo con rombo interior | 子持ち菱 (こもちびし) | Parent and child lozenges |
 | `mitsu-matsukawa-bishi` name | Tres rombos de corteza de pino juntos | 三つ松皮菱 (みつまつかわびし) | Three gathered pine-bark lozenges |
 | `mitsumori-sangai-bishi` name | Tres rombos de tres niveles agrupados | 三つ盛り三階菱 (みつもりさんがいびし) | Three gathered three-tier lozenges |
 | `sangai-bishi` name | Rombo de tres niveles | 三階菱 (さんがいびし) | Three-storey lozenge |

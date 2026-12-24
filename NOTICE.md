@@ -52,7 +52,7 @@ The code of this package is under the MIT licence (see [LICENSE](LICENSE)). So i
 
 A family crest is a design centuries old. No one owns the design, and a design is not a drawing: each maker draws it afresh from
 its rules, and each drawing is its maker's. The geometric crests in this package are drawn from their construction. The organic
-crests in the table below were vectorised from a crest book whose protection has expired. Outlines were cleaned of print noise
+crests in the lists below were vectorised from crest books whose protection has expired. Outlines were cleaned of print noise
 and ink spread. Symmetric parts were mirrored or turned exactly. No scan, crop or picture of the book is in the package or the repository: only the paths drawn from it, and this citation. The few crests
 listed under "Crests measured from present-day pictures" below are the exception: their drawings still carry proportions read, as numbers,
 from present-day pictures, some of them share-alike, and one of them, 千鳥, re-strikes a construction from a modern manual. No picture,
@@ -1094,6 +1094,50 @@ New crests are measured only from the 1892 crest book, cell by cell as listed he
 立烏帽子 (`tate-eboshi`) was measured from [frame 42 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/42) (left page, second row, fourth column from the right, 立ゑぼし), read on 2026-12-22. 1892年の紋帳42コマ（左頁、二段目、右から四列目）を2026年12月22日に読み、寸法を測りました。
 
 三つ茶の実 (`mitsu-cha-no-mi`) was measured from [frame 12 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/12) (left page, third row, third column from the right, 三ッ茶のみ), read on 2026-12-22. 1892年の紋帳12コマ（左頁、三段目、右から三列目）を2026年12月22日に読み、寸法を測りました。
+
+### The 1891 book
+
+明治新撰伊呂波分紋帳大全 (*Meiji shinsen Iroha-wake monchō taizen*), edited by 新井藤治郎 (Arai Tōjirō), published by 風祥堂 (Fūshōdō), Tokyo, 1891
+(明治24年), at the National Diet Library: [NDL 780551](https://dl.ndl.go.jp/pid/780551). The Library marks it 保護期間満了 (public domain). It is
+used only for crests the 1892 book has no cell for, and no scan or crop of it is in the package or the repository. The crests drawn from it:
+
+- 四つ違い石 (`yotsu-chigai-ishi`) was measured from [frame 8](https://dl.ndl.go.jp/pid/780551/1/8), right page, second row, third column from the right (四ツちがい石). Read 2026-12-24. / 2026年12月24日に8コマ右頁、二段目、右から三列目「四ツちがい石」を確認しました。
+- 子持ち菱 (`komochi-bishi`) was measured from [frame 42](https://dl.ndl.go.jp/pid/780551/1/42), right page, first row, first column from the right (子持いし). Read 2026-12-24. / 2026年12月24日に42コマ右頁、一段目、右から一列目「子持いし」を確認しました。
+- 寄せ角 (`yose-kaku`) was measured from [frame 23](https://dl.ndl.go.jp/pid/780551/1/23), right page, first row, second column from the right (よせ角). Read 2026-12-24. / 2026年12月24日に23コマ右頁、一段目、右から二列目「よせ角」を確認しました。
+- 石持ち井 (`kokumochi-i`) was measured from [frame 7](https://dl.ndl.go.jp/pid/780551/1/7), right page, first row, third column from the right (こく持井). Read 2026-12-24. / 2026年12月24日に7コマ右頁、一段目、右から三列目「こく持井」を確認しました。
+- 糸輪に割り四つ目 (`itowa-ni-wari-yotsume`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), right page, first row, first column from the right (糸わ割四ツ目). Read 2026-12-24. / 2026年12月24日に24コマ右頁、一段目、右から一列目「糸わ割四ツ目」を確認しました。
+- 中津木瓜 (`nakatsu-mokko`) was measured from [frame 44](https://dl.ndl.go.jp/pid/780551/1/44), right page, second row, first column from the right (中津木瓜). Read 2026-12-24. / 2026年12月24日に44コマ右頁、二段目、右から一列目「中津木瓜」を確認しました。
+- 三つ文銭 (`mitsu-bunsen`) was measured from [frame 44](https://dl.ndl.go.jp/pid/780551/1/44), left page, first row, second column from the right (文文銭). Read 2026-12-24. / 2026年12月24日に44コマ左頁、一段目、右から二列目「文文銭」を確認しました。
+- 三つ巴字 (`mitsu-tomoe-ji`) was measured from [frame 12](https://dl.ndl.go.jp/pid/780551/1/12), left page, first row, first column from the right (三ツ巴字). Read 2026-12-24. / 2026年12月24日に12コマ左頁、一段目、右から一列目「三ツ巴字」を確認しました。
+- 丸に井の字 (`maru-ni-i-no-kanji`) was measured from [frame 7](https://dl.ndl.go.jp/pid/780551/1/7), right page, second row, first column from the right (丸ニ井の字). Read 2026-12-24. / 2026年12月24日に7コマ右頁、二段目、右から一列目「丸ニ井の字」を確認しました。
+- 中輪に二つ鈴 (`chuwa-ni-futatsu-suzu`) was measured from [frame 45](https://dl.ndl.go.jp/pid/780551/1/45), right page, first row, first column from the right (中わ二ツすゞ). Read 2026-12-24. / 2026年12月24日に45コマ右頁、一段目、右から一列目「中わ二ツすゞ」を確認しました。
+- 割り角 (`wari-tsuno`) was measured from [frame 28](https://dl.ndl.go.jp/pid/780551/1/28), right page, first row, first column from the right (わりつの). Read 2026-12-24. / 2026年12月24日に28コマ右頁、一段目、右から一列目「わりつの」を確認しました。
+- 三つ盛り角 (`mitsumori-tsuno`) was measured from [frame 28](https://dl.ndl.go.jp/pid/780551/1/28), right page, first row, second column from the right (三ツもりつの). Read 2026-12-24. / 2026年12月24日に28コマ右頁、一段目、右から二列目「三ツもりつの」を確認しました。
+- 麻の花 (`asa-no-hana`) was measured from [frame 37](https://dl.ndl.go.jp/pid/780551/1/37), right page, second row, first column from the right (あさのはな). Read 2026-12-24. / 2026年12月24日に37コマ右頁、二段目、右から一列目「あさのはな」を確認しました。
+- 蔦花 (`tsuta-bana`) was measured from [frame 27](https://dl.ndl.go.jp/pid/780551/1/27), left page, first row, second column from the right (つた花). Read 2026-12-24. / 2026年12月24日に27コマ左頁、一段目、右から二列目「つた花」を確認しました。
+- 細輪に蓮華葉 (`hosowa-ni-renge-ha`) was measured from [frame 26](https://dl.ndl.go.jp/pid/780551/1/26), right page, first row, fourth column from the right (細わニれんけ葉). Read 2026-12-24. / 2026年12月24日に26コマ右頁、一段目、右から四列目「細わニれんけ葉」を確認しました。
+- 蛇の目鷹の羽 (`janome-takanoha`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780551/1/25), left page, first row, third column from the right (蛇の目たか). Read 2026-12-24. / 2026年12月24日に25コマ左頁、一段目、右から三列目「蛇の目たか」を確認しました。
+- 折れ鷹の羽 (`ore-takanoha`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780551/1/25), left page, second row, second column from the right (折たかの羽). Read 2026-12-24. / 2026年12月24日に25コマ左頁、二段目、右から二列目「折たかの羽」を確認しました。
+- 折れ葉柊 (`oreba-hiiragi`) was measured from [frame 43](https://dl.ndl.go.jp/pid/780551/1/43), left page, first row, second column from the right (おれ葉柊). Read 2026-12-24. / 2026年12月24日に43コマ左頁、一段目、右から二列目「おれ葉柊」を確認しました。
+- 変わり橘菱 (`kawari-tachibana-bishi`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), left page, second row, fifth column from the right (かわり橘びし). Read 2026-12-24. / 2026年12月24日に24コマ左頁、二段目、右から五列目「かわり橘びし」を確認しました。
+- 向かい橘菱 (`mukai-tachibana-bishi`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), left page, first row, second column from the right (むかい橘びし). Read 2026-12-24. / 2026年12月24日に24コマ左頁、一段目、右から二列目「むかい橘びし」を確認しました。
+- 浮線橘 (`fusen-tachibana`) was measured from [frame 24](https://dl.ndl.go.jp/pid/780551/1/24), left page, first row, fourth column from the right (ふせんたち花). Read 2026-12-24. / 2026年12月24日に24コマ左頁、一段目、右から四列目「ふせんたち花」を確認しました。
+- 杏葉橘 (`gyoyo-tachibana`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780551/1/25), right page, second row, second column from the right (きやうよう立花). Read 2026-12-24. / 2026年12月24日に25コマ右頁、二段目、右から二列目「きやうよう立花」を確認しました。
+- 立ち橘 (`tachi-tachibana`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780551/1/25), right page, second row, first column from the right (たち立花). Read 2026-12-24. / 2026年12月24日に25コマ右頁、二段目、右から一列目「たち立花」を確認しました。
+- 乱れ牡丹 (`midare-botan`) was measured from [frame 10](https://dl.ndl.go.jp/pid/780551/1/10), right page, second row, second column from the right (ミだれぼたん). Read 2026-12-24. / 2026年12月24日に10コマ右頁、二段目、右から二列目「ミだれぼたん」を確認しました。
+- 二股大根 (`futamata-daikon`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780551/1/25), right page, second row, third column from the right (二股大根). Read 2026-12-24. / 2026年12月24日に25コマ右頁、二段目、右から三列目「二股大根」を確認しました。
+- 鍵桐 (`kagi-giri`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), right page, second row, second column from the right (鍵きり). Read 2026-12-24. / 2026年12月24日に20コマ右頁、二段目、右から二列目「鍵きり」を確認しました。
+- 団扇桐 (`uchiwa-giri`) was measured from [frame 31](https://dl.ndl.go.jp/pid/780551/1/31), right page, second row, first column from the right (うちハきり). Read 2026-12-24. / 2026年12月24日に31コマ右頁、二段目、右から一列目「うちハきり」を確認しました。
+- 鐶桐 (`kan-giri`) was measured from [frame 32](https://dl.ndl.go.jp/pid/780551/1/32), right page, second row, fifth column from the right (くわんきり). Read 2026-12-24. / 2026年12月24日に32コマ右頁、二段目、右から五列目「くわんきり」を確認しました。
+- 桔梗桐 (`kikyo-giri`) was measured from [frame 40](https://dl.ndl.go.jp/pid/780551/1/40), right page, second row, fourth column from the right (桔梗きり). Read 2026-12-24. / 2026年12月24日に40コマ右頁、二段目、右から四列目「桔梗きり」を確認しました。
+- 利休桐 (`rikyu-giri`) was measured from [frame 39](https://dl.ndl.go.jp/pid/780551/1/39), right page, second row, fifth column from the right (利久ぎり). Read 2026-12-24. / 2026年12月24日に39コマ右頁、二段目、右から五列目「利久ぎり」を確認しました。
+- 熨斗桐 (`noshi-giri`) was measured from [frame 31](https://dl.ndl.go.jp/pid/780551/1/31), right page, first row, fifth column from the right (のしきり). Read 2026-12-24. / 2026年12月24日に31コマ右頁、一段目、右から五列目「のしきり」を確認しました。
+- 鷺桐 (`sagi-giri`) was measured from [frame 39](https://dl.ndl.go.jp/pid/780551/1/39), right page, first row, fifth column from the right (さぎきり). Read 2026-12-24. / 2026年12月24日に39コマ右頁、一段目、右から五列目「さぎきり」を確認しました。
+- 庵笹にふくら雀 (`iori-zasa-fukura-suzume`) was measured from [frame 38](https://dl.ndl.go.jp/pid/780551/1/38), left page, first row, fourth column from the right (いおりさゝふくらすゝめ). Read 2026-12-24. / 2026年12月24日に38コマ左頁、一段目、右から四列目「いおりさゝふくらすゝめ」を確認しました。
+- 唐桃兜 (`karamomo-kabuto`) was measured from [frame 23](https://dl.ndl.go.jp/pid/780551/1/23), left page, first row, second column from the right (唐もゝかぶと). Read 2026-12-24. / 2026年12月24日に23コマ左頁、一段目、右から二列目「唐もゝかぶと」を確認しました。
+- かし立兜 (`kashidate-kabuto`) was measured from [frame 23](https://dl.ndl.go.jp/pid/780551/1/23), right page, second row, fourth column from the right (かし立兜). Read 2026-12-24. / 2026年12月24日に23コマ右頁、二段目、右から四列目「かし立兜」を確認しました。
+- 御幣立兜 (`goheidate-kabuto`) was measured from [frame 23](https://dl.ndl.go.jp/pid/780551/1/23), left page, first row, first column from the right (ごへい立かぶと). Read 2026-12-24. / 2026年12月24日に23コマ左頁、一段目、右から一列目「ごへい立かぶと」を確認しました。
+- 飛龍立兜 (`hiryudate-kabuto`) was measured from [frame 23](https://dl.ndl.go.jp/pid/780551/1/23), left page, second row, first column from the right (ひりう立かぶと). Read 2026-12-24. / 2026年12月24日に23コマ左頁、二段目、右から一列目「ひりう立かぶと」を確認しました。
 
 ## Names, readings and houses
 

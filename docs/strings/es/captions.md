@@ -64,7 +64,9 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `ginkgo` | Hoja de ginkgo | 銀杏 | Ginkgo leaf |
 | part `maple` | Hoja de arce | 紅葉 | Maple leaf |
 | part `hemp-foliage` | Hoja de cáñamo | 麻の葉 | Hemp foliage |
+| part `hemp-flower` | Flor de cáñamo | 麻の花 | Hemp flower |
 | part `ivy` | Hoja de hiedra | 蔦 | Ivy leaf |
+| part `ivy-flower` | Flor de hiedra | 蔦の花 | Ivy flower |
 | part `gardenia` | Gardenia | 梔子 | Gardenia |
 | part `bracken` | Helecho | 蕨 | Bracken |
 | part `pear-section` | Corte de pera | 梨の切り口 | Pear cross-section |
@@ -107,6 +109,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `plover` | Chorlito | 千鳥 | Plover |
 | part `dove` | Paloma | 鳩 | Dove |
 | part `crane` | Grulla | 鶴 | Crane |
+| part `heron` | Garza | 鷺 | Heron |
 | part `phoenix` | Fénix | 鳳凰 | Phoenix |
 | part `hawk` | Halcón | 鷹 | Hawk |
 | part `perch` | Percha | 止まり木 | Perch |
@@ -129,6 +132,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `wheel` | Rueda de carro | 車 | Cart wheel |
 | part `ship` | Barco | 船 | Ship |
 | part `coin` | Moneda | 銭 | Coin |
+| part `bell` | Cascabel | 鈴 | Bell |
 | part `sacred-jewel` | Joya sagrada | 宝珠 | Sacred jewel |
 | part `well-frame` | Marco de pozo | 井桁 | Well frame |
 | part `key` | Llave | 鍵 | Key |
@@ -206,8 +210,10 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `sho-no-ji` | Carácter pequeño | 小の字 | Character small |
 | part `san-no-ji` | Carácter tres | 三の字 | Character three |
 | part `hon-no-ji` | Carácter origen | 本の字 | Character origin |
+| part `i-no-kanji` | Carácter pozo | 井の字 | Character well |
 | part `i-no-ji` | Hiragana i | いの字 | Hiragana i |
 | part `yama-no-ji` | Carácter montaña | 山の字 | Character mountain |
+| part `tomoe-no-ji` | Carácter tomoe | 巴の字 | Character tomoe |
 | part `star` | Estrella | 星 | Star |
 | part `diamond` | Rombo | 菱 | Diamond |
 | part `scale` | Escama | 鱗 | Scale |

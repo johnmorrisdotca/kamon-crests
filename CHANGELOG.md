@@ -6,6 +6,52 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [1.30.0] - 2026-12-24
+
+### Added
+
+- **四つ違い石 (`yotsu-chigai-ishi`).** Four squares on their corners, each lying over the next like a pinwheel. Measured from frame 8 of the 1891 crest book. 角を上下左右に向けた正方形を四つ、風車のように順に重ねた紋です。1891年の紋帳の8コマの図から寸法を取りました。
+- **子持ち菱 (`komochi-bishi`).** A broad lozenge band, the parent, surrounds a thin lozenge line, its child. Measured from frame 42 of the 1891 crest book. 太い菱形の枠を親、その内側の細い菱形の線を子に見立てた紋です。1891年の紋帳の42コマの図から寸法を取りました。
+- **寄せ角 (`yose-kaku`).** Two equal rectangles cross on the slant, every edge shown by a white line. Measured from frame 23 of the 1891 crest book. 同じ大きさの長方形を二つ斜めに交差させ、重なる辺もすべて白い線で見せた紋です。1891年の紋帳の23コマの図から寸法を取りました。
+- **石持ち井 (`kokumochi-i`).** A black disc with eight round bites in its rim, which leave the eight ends of the character 井. Measured from frame 7 of the 1891 crest book. 黒い円の縁を八か所丸く切り取り、「井」の字の八つの端を残した紋です。1891年の紋帳の7コマの図から寸法を取りました。
+- **糸輪に割り四つ目 (`itowa-ni-wari-yotsume`).** A white X cuts a disc into four quarters in a thread ring, each with half a square eye at the rim. Measured from frame 24 of the 1891 crest book. 糸輪の中の円を白いXの形の線で四つに割り、それぞれの縁に四角い目を半分入れた紋です。1891年の紋帳の24コマの図から寸法を取りました。
+- **中津木瓜 (`nakatsu-mokko`).** The quince blossom with straight-edged lobes set in a wide cross. Measured from frame 44 of the 1891 crest book. 木瓜の四つの裂片を直線の四角にして、横長の十字に置いた紋です。1891年の紋帳の44コマの図から寸法を取りました。
+- **三つ文銭 (`mitsu-bunsen`).** Three coins, one above two, each with a square hole and the brush character 文 above it. Measured from frame 44 of the 1891 crest book. 四角い穴の上に筆で書いた「文」の字を入れた銭を、上に一枚、下に二枚並べた紋です。1891年の紋帳の44コマの図から寸法を取りました。
+- **三つ巴字 (`mitsu-tomoe-ji`).** The character 巴 in square strokes on each of the three faces of a cube. Measured from frame 12 of the 1891 crest book. 立方体の三つの面に、角ばった「巴」の字を一つずつ入れた紋です。1891年の紋帳の12コマの図から寸法を取りました。
+- **丸に井の字 (`maru-ni-i-no-kanji`).** The brush character 井, a well, in a medium ring. Measured from frame 7 of the 1891 crest book. 中輪の中に、筆で書いた「井」の字を入れた紋です。1891年の紋帳の7コマの図から寸法を取りました。
+- **中輪に二つ鈴 (`chuwa-ni-futatsu-suzu`).** Two round bells in a medium ring, the right one lying over the left. Measured from frame 45 of the 1891 crest book. 中輪の中に丸い鈴を二つ、右の鈴を手前に重ねた紋です。1891年の紋帳の45コマの図から寸法を取りました。
+- **割り角 (`wari-tsuno`).** Two antlers face each other on a split round knob and make one circle. Measured from frame 28 of the 1891 crest book. 割れた丸いこぶの上で二本の角を向かい合わせ、一つの円にした紋です。1891年の紋帳の28コマの図から寸法を取りました。
+- **三つ盛り角 (`mitsumori-tsuno`).** Three antlers bent into loops stand round a black disc, with nine short lines fanned across each bend. Measured from frame 28 of the 1891 crest book. 輪のように曲げた角を三本、黒い円のまわりに置き、曲がったところに短い線を九本ずつ入れた紋です。1891年の紋帳の28コマの図から寸法を取りました。
+- **麻の花 (`asa-no-hana`).** Six broad petals of three round lobes spread round a small disc. Measured from frame 37 of the 1891 crest book. 先が三つの丸い山になった幅の広い花びらを、小さな丸のまわりに六枚並べた紋です。1891年の紋帳の37コマの図から寸法を取りました。
+- **蔦花 (`tsuta-bana`).** Five flowers of three round lobes stand round a disc, a round stamen in each. Measured from frame 27 of the 1891 crest book. 三つの丸い山を持つ花を丸のまわりに五つ並べ、それぞれに丸いしべを一つ入れた紋です。1891年の紋帳の27コマの図から寸法を取りました。
+- **細輪に蓮華葉 (`hosowa-ni-renge-ha`).** One lotus leaf, folded across the middle, in a thin ring. Measured from frame 26 of the 1891 crest book. 真ん中で折れた蓮の葉を一枚、細い輪の中に入れた紋です。1891年の紋帳の26コマの図から寸法を取りました。
+- **蛇の目鷹の羽 (`janome-takanoha`).** Three hawk feathers bend round to make one thick ring with a round hole. Measured from frame 25 of the 1891 crest book. 三枚の鷹の羽を曲げてつなぎ、丸い穴のあいた太い輪にした紋です。1891年の紋帳の25コマの図から寸法を取りました。
+- **折れ鷹の羽 (`ore-takanoha`).** One hawk feather folded over near its middle, its tip half in front. Measured from frame 25 of the 1891 crest book. 一枚の鷹の羽を真ん中あたりで二つに折り、先の半分を手前に出した紋です。1891年の紋帳の25コマの図から寸法を取りました。
+- **折れ葉柊 (`oreba-hiiragi`).** One holly leaf folded over near its middle, its spiny tip half in front. Measured from frame 43 of the 1891 crest book. 一枚の柊の葉を真ん中あたりで折り、とげのある先の半分を手前に出した紋です。1891年の紋帳の43コマの図から寸法を取りました。
+- **変わり橘菱 (`kawari-tachibana-bishi`).** One tachibana fruit stands upright in a diamond made of its own leaves. Measured from frame 24 of the 1891 crest book. 葉で形づくった菱形の中に、橘の実を一つまっすぐ立てた紋です。1891年の紋帳の24コマの図から寸法を取りました。
+- **向かい橘菱 (`mukai-tachibana-bishi`).** Two tachibana fruits meet tip to tip in a diamond made of their long leaves. Measured from frame 24 of the 1891 crest book. 長い葉で形づくった菱形の中で、二つの橘の実が先を向かい合わせた紋です。1891年の紋帳の24コマの図から寸法を取りました。
+- **浮線橘 (`fusen-tachibana`).** One tachibana fruit with curling tendrils and long leaves that rise round it in a circle. Measured from frame 24 of the 1891 crest book. 橘の実一つのまわりに、巻いたつると長い葉を円く立ち上げた紋です。1891年の紋帳の24コマの図から寸法を取りました。
+- **杏葉橘 (`gyoyo-tachibana`).** One tachibana fruit at the foot of a circle of large pointed leaves, with two small buds at the top. Measured from frame 25 of the 1891 crest book. 先のとがった大きな葉を重ねて円をつくり、下に橘の実を一つ、上に小さなつぼみを二つ置いた紋です。1891年の紋帳の25コマの図から寸法を取りました。
+- **立ち橘 (`tachi-tachibana`).** A tachibana tree with a spreading foot, one fruit on top and one on each side. Measured from frame 25 of the 1891 crest book. 根もとの広がった橘の木に、上に一つ、左右に一つずつ実をつけた紋です。1891年の紋帳の25コマの図から寸法を取りました。
+- **乱れ牡丹 (`midare-botan`).** A peony with uneven, frilled petals round one heart-shaped petal. Measured from frame 10 of the 1891 crest book. ハート形の花びら一枚のまわりに、大きさのそろわない波打つ花びらが開いた牡丹の紋です。1891年の紋帳の10コマの図から寸法を取りました。
+- **二股大根 (`futamata-daikon`).** One radish whose root splits into two legs, its leaves curling round to close the circle. Measured from frame 25 of the 1891 crest book. 根が二股に分かれた大根を一本描き、葉を丸く回して円の形にした紋です。1891年の紋帳の25コマの図から寸法を取りました。
+- **鍵桐 (`kagi-giri`).** Three keys stand side by side, their round bows linked in place of the paulownia's leaves. Measured from frame 20 of the 1891 crest book. 三本の鍵を立てて並べ、桐の葉の代わりに丸い持ち手をつないだ紋です。1891年の紋帳の20コマの図から寸法を取りました。
+- **団扇桐 (`uchiwa-giri`).** Three round fans stand in place of the paulownia's leaves, and their handles end in flowers. Measured from frame 31 of the 1891 crest book. 桐の葉の代わりに団扇を三つ置き、柄の先を花にした紋です。1891年の紋帳の31コマの図から寸法を取りました。
+- **鐶桐 (`kan-giri`).** Three curled drawer handles stand in place of the paulownia's leaves, with three stalks of pointed flowers above. Measured from frame 32 of the 1891 crest book. 桐の葉の代わりに、端が内に巻いた引き手の鐶を三つ置き、その上に花の茎を三本立てた紋です。1891年の紋帳の32コマの図から寸法を取りました。
+- **桔梗桐 (`kikyo-giri`).** Three bellflower petals, each with a smaller petal inside it, stand in place of the paulownia's leaves, with round buds on three stalks above. Measured from frame 40 of the 1891 crest book. 桐の葉の代わりに、内側に小さな花びらを描いた桔梗の花びらを三枚置き、その上の三本の茎に丸いつぼみを付けた紋です。1891年の紋帳の40コマの図から寸法を取りました。
+- **利休桐 (`rikyu-giri`).** Three leaves joined in one plain outline, with three small drops inside and three pointed buds above. Measured from frame 39 of the 1891 crest book. 三枚の葉をひとつの輪郭にまとめ、中に小さなしずくの形を三つ、上に先のとがったつぼみを三つ置いた紋です。1891年の紋帳の39コマの図から寸法を取りました。
+- **熨斗桐 (`noshi-giri`).** A tied bundle of noshi strips fans out in place of the paulownia's leaves, with round buds on three stalks above. Measured from frame 31 of the 1891 crest book. 桐の葉の代わりに束ね熨斗を広げ、その上の三本の茎に丸いつぼみを付けた紋です。1891年の紋帳の31コマの図から寸法を取りました。
+- **鷺桐 (`sagi-giri`).** Three herons take the place of the paulownia's leaves and flowers, with a new motif, the heron. Measured from frame 39 of the 1891 crest book. 三羽の鷺で桐の葉と花の形をつくった紋です。新しいモチーフ「鷺」も加えました。1891年の紋帳の39コマの図から寸法を取りました。
+- **庵笹にふくら雀 (`iori-zasa-fukura-suzume`).** A puffed sparrow sits under a small hut with a roof of five bamboo leaves and two jointed bamboo posts. Measured from frame 38 of the 1891 crest book. 五枚の笹の葉を屋根に、節のある竹を二本の柱にした庵の下に、ふくら雀を置いた紋です。1891年の紋帳の38コマの図から寸法を取りました。
+- **唐桃兜 (`karamomo-kabuto`).** A plain helmet whose tall bowl folds over at the top, with a scalloped brow plate, two turned-back flaps and a laced neck guard. Measured from frame 23 of the 1891 crest book. 鉢の先が前へ折れた無地の兜に、ふちが波形の額の板、左右の吹き返し、糸でおどしたしころを付けた紋です。1891年の紋帳の23コマの図から寸法を取りました。
+- **かし立兜 (`kashidate-kabuto`).** A helmet seen from the front with a ribbed bowl, an oak leaf standing out on each side, and a laced neck guard with solid feet. Measured from frame 23 of the 1891 crest book. 正面を向いた兜の紋です。筋の入った鉢の左右に柏の葉を一枚ずつ立て、糸でおどしたしころを左右に下げます。1891年の紋帳の23コマの図から寸法を取りました。
+- **御幣立兜 (`goheidate-kabuto`).** A helmet turned a little to one side, with a studded, ribbed bowl, a gohei paper standing on a rod over its brow, and a laced neck guard. Measured from frame 23 of the 1891 crest book. 少し横を向いた兜の紋です。筋と鋲のある鉢の前に、棒に付けた御幣を立て、糸でおどしたしころを左右に下げます。1891年の紋帳の23コマの図から寸法を取りました。
+- **飛龍立兜 (`hiryudate-kabuto`).** A helmet with a horned dragon's face on the front of its bowl, a feathered wing spread to the right, a row of studs below, and a laced neck guard. Measured from frame 23 of the 1891 crest book. 鉢の前に二本の角のある龍の顔を置き、右へ翼を広げた兜の紋です。龍の下には鋲を並べ、糸でおどしたしころを左右に下げます。1891年の紋帳の23コマの図から寸法を取りました。
+
+### Changed
+
+- **Crests can now come from a second public-domain crest book,** 明治新撰伊呂波分紋帳大全 of 1891 ([NDL 780551](https://dl.ndl.go.jp/pid/780551)), when the 1892 book has no cell for them. Each crest's provenance names its book. `origin: "book"` now means drawn from the crest's own cell in either book. 1892年の紋帳に図がない紋は、著作権の切れたもう一冊の紋帳『明治新撰伊呂波分紋帳大全』（1891年）からも描けるようになりました。どちらの紋帳から描いたかは、紋ごとの出典に書いています。`origin: "book"` は、どちらかの紋帳にある、その紋そのものの図から描いた紋という意味になりました。
+
 ### Fixed
 
 - **Ten cells of the 1892 crest book are listed under the right family,** so the Book page's family filter and the search find them. Nine had no family, and 抱き羽箒 (`daki-haboki`, embracing feather brushes) was listed under shells. 1892年の紋帳の10こまを正しい種類に入れました。紋帳のページの絞り込みと検索で見つかるようになりました。このうち9こまは種類がなく、残りの抱き羽箒は「貝」に入っていました。
@@ -2679,7 +2725,8 @@ The first release: the 61 crests, their parts, search, construction counts and t
 - **The demo's PNG size no longer touches its Download button.** The card's row of downloads has a gap and wraps on a narrow card, and a browser test holds every control on the card clear of the others at 1280 and at 390 wide.
 - **The parts chips show their part alone.** On a crest of one motif and no frame, the demo's Motif, Count and Arrangement chips all named the same shapes, so pressing one changed nothing, and the dimming went to the wrong shapes on a stepped drawing. Each chip now shows its own part: its shapes at full strength, the rest faint, and its own guides. Count shows one of the motif and then the turn; Arrangement shows the lines it is turned about and mirrored in; Frame says "No frame" when there is none. A second press or Esc shows the whole crest. "Draw this part" plays only that part's steps, and "More crests with this part" opens the catalogue narrowed to it.
 
-[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.29.0...HEAD
+[Unreleased]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.30.0...HEAD
+[1.30.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.29.0...v1.30.0
 [1.29.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.28.0...v1.29.0
 [1.28.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.27.0...v1.28.0
 [1.21.0]: https://github.com/johnmorrisdotca/kamon-crests/compare/v1.20.0...v1.21.0

@@ -9,19 +9,20 @@ families, for games and quizzes, for designers and teachers who want to show how
 vector beside a name.
 
 The subject is the historical crest. The source is a crest book of 1892 held by the National Diet Library
-([780550](https://dl.ndl.go.jp/pid/780550)), whose protection has expired. The README gives the number of crests drawn so far, and
+([780550](https://dl.ndl.go.jp/pid/780550)) and, for a crest it does not have, one of 1891
+([780551](https://dl.ndl.go.jp/pid/780551)). The protection of both has expired. The README gives the number of crests drawn so far, and
 [coverage.md](coverage.md) sets them against the names the crest books list, so that what is missing is as visible as what is drawn.
-Breadth comes first: every family in the book is represented before any one family is deepened.
+Breadth comes first: every family in the 1892 book is represented before any one family is deepened.
 
 ## Principles
 
-### One public-domain source
+### Public-domain sources only
 
 A crest's design is centuries old and belongs to no one, but a particular drawing of it belongs to whoever made it. Every new shape
-therefore comes from the 1892 book. Modern books, websites, fonts, clip art and share-alike pictures are not sources of shapes. The
+therefore comes from the 1892 book or, for a crest it does not have, the 1891 one. Modern books, websites, fonts, clip art and share-alike pictures are not sources of shapes. The
 drawings ship under the MIT licence, and each one's source is on record.
 
-A crest with no cell of its own in the book is a **variant**, assembled from parts drawn from book cells or from a plain geometric
+A crest with no cell of its own in either book is a **variant**, assembled from parts drawn from book cells or from a plain geometric
 construction, and marked `origin: "variant"` so that it can be filtered out. A few early drawings are the exception: they carry
 proportions read, as numbers, from present-day pictures, and one follows a modern manual's construction. [NOTICE.md](../NOTICE.md) names
 each one.

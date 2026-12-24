@@ -1,6 +1,6 @@
 ---
 name: draw-a-crest
-description: Draw one new crest for kamon-crests from its cell in the public-domain 1892 crest book (NDL 780550), as a compass-and-ruler construction, with its side-by-side sheet. Use when asked to draw, add or build a crest, or to take a "draw a crest" issue.
+description: Draw one new crest for kamon-crests from its cell in the public-domain 1892 crest book (NDL 780550) or, where that has none, the 1891 one (NDL 780551), as a compass-and-ruler construction, with its side-by-side sheet. Use when asked to draw, add or build a crest, or to take a "draw a crest" issue.
 ---
 
 # Draw a crest
@@ -10,7 +10,7 @@ Follow [docs/guides/draw-a-crest.md](../../../docs/guides/draw-a-crest.md); this
 ## 1. Know what you are drawing
 
 - The crest's Japanese name, romaji and tier, from `docs/coverage.md`.
-- Its cell in the 1892 book: frame, left or right page, row, column. If the person has not given it, help them find it: search `docs/provenance.md` for crests of the same family to find nearby frames. **If there is no book cell for the crest itself, it can only be a variant:** built from parts already drawn from book cells (a book-drawn motif in the package's standard ring, rule 6) or from a plain geometric construction, and marked with `variantSource` (English and Japanese: plainly that it has no cell, and the book cells of its parts). If its parts are not in the book either, stop and say so: it is not drawn.
+- Its cell in the 1892 book or, only if that has none, in the 1891 book: frame, left or right page, row, column. If the person has not given it, help them find it: search `docs/provenance.md` for crests of the same family to find nearby frames. **If neither book has a cell for the crest itself, it can only be a variant:** built from parts already drawn from book cells (a book-drawn motif in the package's standard ring, rule 6) or from a plain geometric construction, and marked with `variantSource` (English and Japanese: plainly that it has no cell, and the book cells of its parts). If its parts are not in the books either, stop and say so: it is not drawn.
 - The closest crest already drawn (search `docs/catalogue.md` and `scripts/crests/`). Read its build and follow its pattern; reuse its motif's build where the crest is that motif in a frame or another count.
 - The parts already drawn. `docs/parts-library.md` lists the small parts (leaves, buds, berries, stalks, joints, wings) in `scripts/crests/library/`, each from one of the book's simpler cells. A part the crest shares with another crest is that part, placed and sized, never a new drawing of it. If a part is missing, add it to the library from the simplest cell that shows it, then use it.
 

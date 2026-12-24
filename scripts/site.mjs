@@ -5,8 +5,9 @@ import { join } from "node:path";
 import process from "node:process";
 import { build } from "esbuild";
 
+import { ALL } from "./crests/index.ts";
 import { WORDS } from "./demo-words.ts";
-import { bookData } from "./book-data.mjs";
+import { bookData, secondBookCell } from "./book-data.mjs";
 import { coverage } from "./coverage-data.mjs";
 import { contributedBy } from "./contributors.mjs";
 import { latestReleases } from "./latest-data.mjs";
@@ -29,6 +30,7 @@ const bookFamilies = [
   ...MOTIF_FAMILIES,
 ];
 const book = bookData(bookIndex, MANIFEST, bookFamilies, bookStates, coverageList.entries);
+const secondBookFrames = Object.fromEntries(ALL.filter(({ source }) => secondBookCell(source) !== null).map(({ id: crest, source }) => [crest, source.frame]));
 const inlineJson = (value) => JSON.stringify(value).replace(/</g, "\\u003c");
 
 const latest = latestReleases(readFileSync(new URL("../CHANGELOG.md", import.meta.url), "utf8"), MANIFEST.map((record) => record.id));
@@ -51,8 +53,8 @@ const FRAME_TEXTS = {
   coverage: frameTexts("Drawn and still to draw", "The crests the crest books list, with the ones drawn and the ones still to draw.", "収録状況", "紋帳に載る家紋のうち、描いたものとこれから描くものを示します。"),
 };
 const FRAME_CREDITS = {
-  en: "Crest drawings made for this package (MIT), from the 1892 crest book.",
-  ja: "家紋の図は、1892年の紋帳をもとに、このパッケージのために描いたものです（MIT）。",
+  en: "Crest drawings made for this package (MIT), from crest books of 1892 and 1891.",
+  ja: "家紋の図は、1892年と1891年の紋帳をもとに、このパッケージのために描いたものです（MIT）。",
 };
 
 // The line is the header's last row, so it comes before the header closes.
@@ -94,7 +96,7 @@ const catalogue = `<section class="fam-panels" id="catalogue-panel" role="tabpan
           ${choices("count", "count", ["How many of the motif there are: every crest with three of something, for example.", "図柄の数を選びます。たとえば、三つのものを持つ家紋をすべて探せます。"])}
           ${choices("arrangement", "arrangement", ["How the motif is set out: alone, turned about the centre, crossed, hanging and so on.", "図柄の並べ方を選びます。単独、巡り、違い、下がりなどです。"])}
           ${choices("used", "used", ["Only the crests with a present-day user that a public source states.", "公開された出典に現在の使用者が書かれている家紋だけを表示します。"])}
-          ${choices("origin", "origin", ["Where the crest comes from: the crests with their own cell in the 1892 crest book, or the variants, which have none.", "家紋の出どころを選びます。1892年の紋帳に図がある紋（紋帳にある紋）か、図がない紋（紋帳にない紋）かです。"])}
+          ${choices("origin", "origin", ["Where the crest comes from: the crests drawn from their own cell in a crest book of 1892 or 1891, or the variants, which were not.", "家紋の出どころを選びます。1892年か1891年の紋帳にあるその紋そのものの図から描いた紋（紋帳にある紋）か、そうでない紋（紋帳にない紋）かです。"])}
           ${choices("grouped", "parts_group", ["Off to begin with: every crest has its own tile. On, a crest that is only another crest in a frame (a circle, a hexagon) is counted on the tile of the crest without the frame, as +N in frames. A crest that differs in more than its frame, such as a different count or arrangement or another motif added, always keeps its own tile.", "初期状態では、どの家紋も自分のタイルで表示されます。オンにすると、枠だけが違う家紋（丸に…、亀甲に…）は、枠のない家紋のタイルに「枠付き+N」としてまとめられます。数や配置が違う家紋、ほかの図柄を加えた家紋など、枠以外にも違いがある家紋は、いつも自分のタイルのままです。"])}
           </div>
           <p class="fam-empty" id="empty" data-testid="empty" hidden></p>
@@ -251,6 +253,7 @@ const page = (archived) => {
     "site:contributors": JSON.stringify(contributedBy()).replace(/</g, "\\u003c"),
     "site:scripts": `<script>${FAMILY_SCRIPT}</script>\n    ${partsScript("")}`,
     "site:book-links": inlineJson(book.links),
+    "site:second-book": inlineJson(secondBookFrames),
     "site:archived": inlineJson(archived),
     "site:book-data": inlineJson({ cells: book.cells, families: book.families, counts: book.counts }),
     "site:samurai-data": inlineJson(samuraiData),

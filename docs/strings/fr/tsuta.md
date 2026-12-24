@@ -14,6 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `oni-tsuta` name | Lierre denté | 鬼蔦 (おにつた) | Ogre ivy |
 | `owari-tsuta` name | Grand lierre divisé | 大割蔦 (おおわりつた) | Large split ivy |
 | `tsuta-bishi` name | Losange de lierre | 蔦菱 (つたびし) | Ivy lozenge |
+| `tsuta-bana` name | Fleurs de lierre | 蔦花 (つたばな) | Ivy flowers |
 | `mitsu-tsuru-tsuta` name | Trois feuilles de lierre entourées de vrilles | 三つ蔓蔦 (みつつるつた) | Three ivy leaves with enclosing vines |
 | `mitsu-tsuta` name | Trois feuilles de lierre tournées vers le centre | 三つ蔦 (みつつた) | Three ivy leaves turned inward |
 | `itowa-ni-tsuta` name | Lierre dans un anneau filiforme | 糸輪に蔦 (いとわにつた) | Ivy in a thread ring |

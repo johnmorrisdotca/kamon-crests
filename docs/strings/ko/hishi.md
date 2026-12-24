@@ -20,6 +20,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-sori-bishi` name | 원 안의 휜 마름모 | 丸に反り菱 (まるにそりびし) | Curved lozenge in a circle |
 | `chigai-bishi` name | 엇걸린 마름모 고리 둘 | 違い菱 (ちがいびし) | Two linked lozenge rings |
 | `futatsu-bishi` name | 마름모 둘 | 二つ菱 (ふたつびし) | Two lozenges |
+| `komochi-bishi` name | 어미와 새끼 마름모 | 子持ち菱 (こもちびし) | Parent and child lozenges |
 | `mitsu-matsukawa-bishi` name | 모은 소나무껍질 마름모 셋 | 三つ松皮菱 (みつまつかわびし) | Three gathered pine-bark lozenges |
 | `mitsumori-sangai-bishi` name | 모은 삼층 마름모 셋 | 三つ盛り三階菱 (みつもりさんがいびし) | Three gathered three-tier lozenges |
 | `sangai-bishi` name | 삼층 마름모 | 三階菱 (さんがいびし) | Three-storey lozenge |

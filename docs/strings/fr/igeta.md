@@ -8,6 +8,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `igeta` description | Forme de base de cette famille : Cadre de puits. Motifs : Bâtiment. | この系統の基本の紋は「井桁」です。題材は建物です。 | The base crest of this family is “Well frame”. Motifs: Building. |
 | `igeta` name | Cadre de puits | 井桁 (いげた) | Well frame |
 | `futo-igeta` name | Cadre de puits épais | 太井桁 (ふといげた) | Thick well frame |
+| `kokumochi-i` name | Cadre de puits sur disque noir | 石持ち井 (こくもちい) | Well frame on a black disc |
 | `musubi-igeta` name | Cadre de puits noué | 結び井桁 (むすびいげた) | Knotted well frame |
 | `mitsu-igeta` name | Trois cadres de puits | 三つ井桁 (みついげた) | Three well frames |
 | `maru-ni-igeta` name | Cadre de puits dans un cercle | 丸に井桁 (まるにいげた) | Well frame in a circle |

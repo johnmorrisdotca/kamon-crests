@@ -5,7 +5,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | Family | 日本語 | Crests |
 | --- | --- | --- |
 | [Aoi (hollyhock leaf)](aoi.md) | 葵 | 25 |
-| [Hemp](asa.md) | 麻 | 8 |
+| [Hemp](asa.md) | 麻 | 9 |
 | [Millet](awa.md) | 粟 | 4 |
 | [Ginkgo](icho.md) | 銀杏 | 13 |
 | [Rice](ine.md) | 稲 | 5 |
@@ -19,7 +19,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Karahana (arabesque flower)](karahana.md) | 唐花 | 15 |
 | [Balloon flower](kikyo.md) | 桔梗 | 24 |
 | [Chrysanthemum](kiku.md) | 菊 | 43 |
-| [Paulownia](kiri.md) | 桐 | 33 |
+| [Paulownia](kiri.md) | 桐 | 40 |
 | [Gardenia](kuchinashi.md) | 梔子 | 2 |
 | [Walnut](kurumi.md) | 胡桃 | 1 |
 | [Spatterdock (kōhone)](kohone.md) | 河骨 | 12 |
@@ -29,12 +29,12 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Cedar](sugi.md) | 杉 | 5 |
 | [Violet](sumire.md) | 菫 | 1 |
 | [China pink](sekichiku.md) | 石竹 | 6 |
-| [Radish (daikon)](daikon.md) | 大根 | 3 |
+| [Radish (daikon)](daikon.md) | 大根 | 4 |
 | [Bamboo](take.md) | 竹 | 5 |
-| [Tachibana citrus](tachibana.md) | 橘 | 16 |
+| [Tachibana citrus](tachibana.md) | 橘 | 21 |
 | [Tea fruit](cha-no-mi.md) | 茶の実 | 11 |
 | [Clove](choji.md) | 丁子 | 24 |
-| [Ivy](tsuta.md) | 蔦 | 16 |
+| [Ivy](tsuta.md) | 蔦 | 17 |
 | [Clematis](tessen.md) | 鉄線 | 6 |
 | [Chili pepper](togarashi.md) | 唐辛子 | 2 |
 | [Pear](nashi.md) | 梨 | 4 |
@@ -42,16 +42,16 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Pink (dianthus)](nadeshiko.md) | 撫子 | 6 |
 | [Nandina](nanten.md) | 南天 | 9 |
 | [Banana plant](basho.md) | 芭蕉 | 3 |
-| [Lotus](hasu.md) | 蓮 | 2 |
-| [Holly osmanthus](hiiragi.md) | 柊 | 9 |
+| [Lotus](hasu.md) | 蓮 | 3 |
+| [Holly osmanthus](hiiragi.md) | 柊 | 10 |
 | [Gourd](hyotan.md) | 瓢箪 | 8 |
 | [Wisteria](fuji.md) | 藤 | 19 |
-| [Peony](botan.md) | 牡丹 | 18 |
+| [Peony](botan.md) | 牡丹 | 19 |
 | [Mistletoe](hoya.md) | 寄生木 | 1 |
 | [Makuwa melon](makuwa.md) | 真桑 | 1 |
 | [Pine](matsu.md) | 松 | 30 |
 | [Myoga ginger](myoga.md) | 茗荷 | 12 |
-| [Quince blossom (mokko)](mokko.md) | 木瓜 | 25 |
+| [Quince blossom (mokko)](mokko.md) | 木瓜 | 26 |
 | [Kerria](yamabuki.md) | 山吹 | 5 |
 | [Orchid](ran.md) | 蘭 | 5 |
 | [Gentian](rindo.md) | 竜胆 | 13 |
@@ -61,12 +61,12 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Shell](kai.md) | 貝 | 10 |
 | [Turtle](kame.md) | 亀 | 6 |
 | [Wild goose](karigane.md) | 雁金 | 17 |
-| [Sparrow](suzume.md) | 雀 | 4 |
+| [Sparrow](suzume.md) | 雀 | 5 |
 | [Hawk](taka.md) | 鷹 | 3 |
-| [Hawk feather](takanoha.md) | 鷹の羽 | 14 |
+| [Hawk feather](takanoha.md) | 鷹の羽 | 16 |
 | [Plover](chidori.md) | 千鳥 | 2 |
 | [Butterfly](cho.md) | 蝶 | 29 |
-| [Horn](tsuno.md) | 角 | 4 |
+| [Horn](tsuno.md) | 角 | 6 |
 | [Swallow](tsubame.md) | 燕 | 1 |
 | [Crane](tsuru.md) | 鶴 | 14 |
 | [Dragonfly](tonbo.md) | 蜻蛉 | 1 |
@@ -99,7 +99,7 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Thread reel](kase.md) | 桛 | 2 |
 | [Metal ring](kanawa.md) | 金輪 | 3 |
 | [Bell (temple)](kane.md) | 鐘 | 2 |
-| [Helmet](kabuto.md) | 兜 | 5 |
+| [Helmet](kabuto.md) | 兜 | 9 |
 | [Sickle](kama.md) | 鎌 | 7 |
 | [Pot stand](kamashiki.md) | 釜敷 | 3 |
 | [Gion amulet](gion-mamori.md) | 祇園守 | 8 |
@@ -116,9 +116,10 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Shamisen bridge](shamigoma.md) | 三味駒 | 2 |
 | [Shogi piece](shogi-koma.md) | 将棋駒 | 3 |
 | [Hood](zukin.md) | 頭巾 | 3 |
+| [Bell](suzu.md) | 鈴 | 1 |
 | [Sandbar tray](suhama.md) | 州浜 | 6 |
 | [Charcoal](sumi.md) | 炭 | 1 |
-| [Coin](zeni.md) | 銭 | 6 |
+| [Coin](zeni.md) | 銭 | 7 |
 | [Treasure knot](takara-musubi.md) | 宝結び | 4 |
 | [Weaving beam](chigiri.md) | 榺 | 5 |
 | [Temple gong plate](choban.md) | 打板 | 8 |
@@ -146,13 +147,13 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [String-spun spool (ryūgo)](ryugo.md) | 輪鼓 | 7 |
 | [Dharma wheel (rinpo)](rinpo.md) | 輪宝 | 11 |
 | [Hermitage](iori.md) | 庵 | 1 |
-| [Well frame (square lattice)](igeta.md) | 井桁 | 10 |
+| [Well frame (square lattice)](igeta.md) | 井桁 | 11 |
 | [Well curb (diamond frame)](izutsu.md) | 井筒 | 13 |
 | [Torii gate](torii.md) | 鳥居 | 1 |
-| [Paving stones](ishidatami.md) | 石畳 | 7 |
+| [Paving stones](ishidatami.md) | 石畳 | 8 |
 | [Single bar](ichimonji.md) | 一文字 | 2 |
 | [Scale](uroko.md) | 鱗 | 7 |
-| [Square](kaku.md) | 角 | 20 |
+| [Square](kaku.md) | 角 | 21 |
 | [Basket eye](kagome.md) | 籠目 | 2 |
 | [Curled band](kan.md) | 環 | 7 |
 | [Tortoise shell](kikko.md) | 亀甲 | 16 |
@@ -162,16 +163,18 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | [Tomoe](tomoe.md) | 巴 | 22 |
 | [Flower lozenge](hanabishi.md) | 花菱 | 32 |
 | [Bar](hikiryo.md) | 引両 | 11 |
-| [Lozenge](hishi.md) | 菱 | 27 |
+| [Lozenge](hishi.md) | 菱 | 28 |
 | [Woven-ribbon pattern](fusen-ryo.md) | 浮線綾 | 1 |
 | [Manji](manji.md) | 卍 | 11 |
-| [Knot-eye](meyui.md) | 目結 | 23 |
+| [Knot-eye](meyui.md) | 目結 | 24 |
 | [Ring](wa.md) | 輪 | 17 |
 | [Linked rings](wachigai.md) | 輪違い | 12 |
+| [Character "well"](i-no-kanji.md) | 井 | 1 |
 | [Character "five"](go-no-ji.md) | 五の字 | 1 |
 | [Character "three"](san-no-ji.md) | 三の字 | 1 |
 | [Character ten](ju-no-ji.md) | 十の字 | 1 |
 | [Character "small"](sho-no-ji.md) | 小 | 1 |
+| [Character "tomoe"](tomoe-no-ji.md) | 巴の字 | 1 |
 | [Hiragana](hiragana.md) | ひらがな | 1 |
 | [Character "origin"](hon-no-ji.md) | 本 | 1 |
 | [Character "mountain"](yama-no-ji.md) | 山 | 4 |

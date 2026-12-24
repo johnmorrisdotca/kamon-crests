@@ -17,18 +17,22 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `hana-kiri` name | 꽃 오동나무 | 花桐 (はなぎり) | Star-flowered paulownia |
 | `kage-gosan-no-kiri` name | 윤곽선만 그린 오동나무, 3-5-3 | 陰五三桐 (かげごさんのきり) | Outlined paulownia, three-five-three |
 | `kage-goshichi-no-kiri` name | 윤곽선만 그린 오동나무, 5-7-5 | 陰五七桐 (かげごしちのきり) | Outlined paulownia, five-seven-five |
+| `kagi-giri` name | 오동 모양 열쇠 | 鍵桐 (かぎぎり) | Key paulownia |
 | `kiri-cho` name | 오동나무 나비 | 桐蝶 (きりちょう) | Paulownia butterfly |
 | `korin-kara-kiri` name | 고린 당오동나무 | 光琳唐桐 (こうりんからきり) | Kōrin-style Chinese paulownia |
 | `korin-kiri` name | 고린 오동나무 | 光琳桐 (こうりんぎり) | Korin paulownia |
 | `maru-ni-chukage-kiri` name | 원 안의 중간 윤곽선 오동나무 | 丸に中陰桐 (まるにちゅうかげぎり) | Mid-shadow paulownia in a circle |
 | `midare-kiri` name | 흐트러진 오동나무 | 乱れ桐 (みだれぎり) | Spreading paulownia |
+| `sagi-giri` name | 오동 모양 백로 | 鷺桐 (さぎぎり) | Heron paulownia |
 | `taiko-kiri` name | 다이코 오동나무 | 太閤桐 (たいこうぎり) | Taikō paulownia |
 | `taishu-giri` name | 쓰시마 오동 | 対州桐 (たいしゅうぎり) | Tsushima paulownia |
+| `uchiwa-giri` name | 오동 모양 둥근 부채 | 団扇桐 (うちわぎり) | Round-fan paulownia |
 | `uzumi-kiri` name | 꽃을 감춘 오동나무 | 埋み桐 (うずみぎり) | Buried-flower paulownia |
 | `maru-ni-gosan-no-kiri` name | 원 안의 오동나무 | 丸に五三桐 (まるにごさんのきり) | Paulownia in a circle |
 | `maru-ni-gosan-oni-kiri` name | 원 안의 톱니 오동나무, 3-5-3 | 丸に五三鬼桐 (まるにごさんおにきり) | Serrated paulownia, three-five-three, in a circle |
 | `maru-ni-goshichi-no-kiri` name | 원 안의 오동나무, 5-7-5 | 丸に五七桐 (まるにごしちのきり) | Five-seven-five paulownia in a circle |
 | `kiri-bishi` name | 오동나무 마름모 | 桐菱 (きりびし) | Paulownia lozenge |
+| `rikyu-giri` name | 리큐 오동 | 利休桐 (りきゅうぎり) | Rikyū paulownia |
 | `mukai-kiri-bishi` name | 마름모 안에 마주 보는 오동나무 | 向かい桐菱 (むかいきりびし) | Facing paulownias in a lozenge |
 | `wari-giri` name | 갈라진 오동나무 | 割り桐 (わりぎり) | Split paulownia |
 | `kiri-guruma` name | 톱니 오동나무 수레바퀴 | 桐車 (きりぐるま) | Serrated paulownia wheel |
@@ -37,5 +41,8 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `mitsu-wari-kiri` name | 삼등분한 오동나무 | 三つ割り桐 (みつわりぎり) | Three-part divided paulownia |
 | `hana-kiri-guruma` name | 오동꽃 수레바퀴 | 花桐車 (はなきりぐるま) | Paulownia flower wheel |
 | `kiri-no-to-guruma` name | 오동 꽃대 바퀴 | 桐のとう車 (きりのとうぐるま) | Wheel of paulownia flower stalks |
+| `kan-giri` name | 오동 모양 말린 띠 | 鐶桐 (かんぎり) | Drawer-handle paulownia |
+| `kikyo-giri` name | 오동 모양 도라지 | 桔梗桐 (ききょうぎり) | Bellflower paulownia |
+| `noshi-giri` name | 오동 모양 노시 | 熨斗桐 (のしぎり) | Noshi paulownia |
 | `kokumochi-gosan-no-kiri` name | 검은 원 위의 오동나무 3-5-3 | 石持ち五三桐 (こくもちごさんのきり) | Three-five-three paulownia on a black disc |
 | `kokumochi-jinuki-goshichi-no-kiri` name | 검은 원에서 도려낸 오동나무, 5-7-5 | 石持ち地抜き五七桐 (こくもちじぬきごしちのきり) | Five-seven-five paulownia cut out of a black disc |

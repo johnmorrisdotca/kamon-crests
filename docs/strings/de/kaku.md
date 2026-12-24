@@ -20,6 +20,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `kasane-kaku` name | Gestapelte Quadrate | 重ね角 (かさねかく) | Stacked squares |
 | `komochi-kaku` name | Elternquadrat mit Kindquadrat | 子持ち角 (こもちかく) | Parent and child squares |
 | `musubi-kaku` name | Geknotetes Quadrat | 結び角 (むすびかく) | Knotted square |
+| `yose-kaku` name | Zusammengestellte Quadrate | 寄せ角 (よせかく) | Gathered squares |
 | `kage-kaku` name | Quadrat in Umrissform | 陰角 (かげかく) | Shadow square |
 | `maru-ni-uke` name | Quadrat in vier Haken im Kreis | 丸にうけ (まるにうけ) | Square in four hooks in a ring |
 | `orikae` name | Umgefaltete Quadrate | 折り替え (おりかえ) | Folded-over squares |

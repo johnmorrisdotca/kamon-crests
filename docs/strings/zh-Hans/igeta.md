@@ -8,6 +8,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | family `igeta` description | 这一类别的基本纹样是“井字框”。题材：建筑。 | この系統の基本の紋は「井桁」です。題材は建物です。 | The base crest of this family is “Well frame”. Motifs: Building. |
 | `igeta` name | 井字框 | 井桁 (いげた) | Well frame |
 | `futo-igeta` name | 粗井框 | 太井桁 (ふといげた) | Thick well frame |
+| `kokumochi-i` name | 黑圆底上的井字框 | 石持ち井 (こくもちい) | Well frame on a black disc |
 | `musubi-igeta` name | 打结的井字框 | 結び井桁 (むすびいげた) | Knotted well frame |
 | `mitsu-igeta` name | 三个井字框 | 三つ井桁 (みついげた) | Three well frames |
 | `maru-ni-igeta` name | 圆框内的井字框 | 丸に井桁 (まるにいげた) | Well frame in a circle |

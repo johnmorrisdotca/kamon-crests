@@ -14,6 +14,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `karakusa-botan-bishi` name | 당초 모란 마름모 | 唐草牡丹菱 (からくさぼたんびし) | Arabesque peony lozenge |
 | `konoe-botan` name | 고노에 모란 | 近衛牡丹 (このえぼたん) | Konoe peony |
 | `maru-ni-hashiki-eda-botan` name | 원 안의 잎을 깐 모란 가지 | 丸に葉敷き枝牡丹 (まるにはしきえだぼたん) | Peony branch over leaves in a circle |
+| `midare-botan` name | 흐트러진 모란 | 乱れ牡丹 (みだれぼたん) | Dishevelled peony |
 | `muko-botan` name | 정면에서 본 모란 | 向こう牡丹 (むこうぼたん) | Front-facing peony |
 | `neji-botan` name | 비틀린 모란 | 捻じ牡丹 (ねじぼたん) | Twisted peony |
 | `owari-botan` name | 크게 갈라진 모란 | 大割り牡丹 (おおわりぼたん) | Large split peony |

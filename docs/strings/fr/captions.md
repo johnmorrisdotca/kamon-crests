@@ -64,7 +64,9 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `ginkgo` | Feuille de ginkgo | 銀杏 | Ginkgo leaf |
 | part `maple` | Feuille d'érable | 紅葉 | Maple leaf |
 | part `hemp-foliage` | Feuillage de chanvre | 麻の葉 | Hemp foliage |
+| part `hemp-flower` | Fleur de chanvre | 麻の花 | Hemp flower |
 | part `ivy` | Feuille de lierre | 蔦 | Ivy leaf |
+| part `ivy-flower` | Fleur de lierre | 蔦の花 | Ivy flower |
 | part `gardenia` | Gardénia | 梔子 | Gardenia |
 | part `bracken` | Fougère aigle | 蕨 | Bracken |
 | part `pear-section` | Section de poire | 梨の切り口 | Pear cross-section |
@@ -107,6 +109,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `plover` | Pluvier | 千鳥 | Plover |
 | part `dove` | Colombe | 鳩 | Dove |
 | part `crane` | Grue | 鶴 | Crane |
+| part `heron` | Héron | 鷺 | Heron |
 | part `phoenix` | Phénix | 鳳凰 | Phoenix |
 | part `hawk` | Faucon | 鷹 | Hawk |
 | part `perch` | Perchoir | 止まり木 | Perch |
@@ -129,6 +132,7 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `wheel` | Roue de char | 車 | Cart wheel |
 | part `ship` | Navire | 船 | Ship |
 | part `coin` | Pièce de monnaie | 銭 | Coin |
+| part `bell` | Grelot | 鈴 | Bell |
 | part `sacred-jewel` | Joyau sacré | 宝珠 | Sacred jewel |
 | part `well-frame` | Cadre de puits | 井桁 | Well frame |
 | part `key` | Clé | 鍵 | Key |
@@ -206,8 +210,10 @@ In captions, `{n}`, `{total}`, `{width}` and `{name}` mark numbers or part names
 | part `sho-no-ji` | Caractère « petit » | 小の字 | Character small |
 | part `san-no-ji` | Caractère « trois » | 三の字 | Character three |
 | part `hon-no-ji` | Caractère « origine » | 本の字 | Character origin |
+| part `i-no-kanji` | Caractère « puits » | 井の字 | Character well |
 | part `i-no-ji` | Hiragana « i » | いの字 | Hiragana i |
 | part `yama-no-ji` | Caractère « montagne » | 山の字 | Character mountain |
+| part `tomoe-no-ji` | Caractère « tomoe » | 巴の字 | Character tomoe |
 | part `star` | Étoile | 星 | Star |
 | part `diamond` | Losange | 菱 | Diamond |
 | part `scale` | Écaille | 鱗 | Scale |

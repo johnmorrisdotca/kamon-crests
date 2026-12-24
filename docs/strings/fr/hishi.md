@@ -20,6 +20,7 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `maru-ni-sori-bishi` name | Losange courbe dans un cercle | 丸に反り菱 (まるにそりびし) | Curved lozenge in a circle |
 | `chigai-bishi` name | Deux anneaux de losanges liés | 違い菱 (ちがいびし) | Two linked lozenge rings |
 | `futatsu-bishi` name | Deux losanges | 二つ菱 (ふたつびし) | Two lozenges |
+| `komochi-bishi` name | Losange parent et losange enfant | 子持ち菱 (こもちびし) | Parent and child lozenges |
 | `mitsu-matsukawa-bishi` name | Trois losanges en écorce de pin réunis | 三つ松皮菱 (みつまつかわびし) | Three gathered pine-bark lozenges |
 | `mitsumori-sangai-bishi` name | Trois losanges à trois étages réunis | 三つ盛り三階菱 (みつもりさんがいびし) | Three gathered three-tier lozenges |
 | `sangai-bishi` name | Losange à trois étages | 三階菱 (さんがいびし) | Three-storey lozenge |

@@ -9,4 +9,5 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `fukura-suzume` name | Aufgeplusterter Spatz | ふくら雀 (ふくらすずめ) | Puffed sparrow |
 | `suzume-bishi` name | Spatzenraute | 雀菱 (すずめびし) | Sparrow lozenge |
 | `mitsu-fukura-suzume` name | Drei aufgeplusterte Spatzen | 三つふくら雀 (みつふくらすずめ) | Three puffed sparrows |
+| `iori-zasa-fukura-suzume` name | Aufgeplusterter Spatz unter einer Hütte aus Zwergbambus | 庵笹にふくら雀 (いおりざさにふくらすずめ) | Puffed sparrow under a bamboo-grass hut |
 | `yotsu-kan-fukura-suzume` name | Aufgeplusterter Spatz in vier Bandringen | 四つ環ふくら雀 (よつかんふくらすずめ) | Puffed sparrow in four curled bands |

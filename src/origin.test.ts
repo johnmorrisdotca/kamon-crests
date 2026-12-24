@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 
 import { describe, expect, it } from "vitest";
 
-import { bookSourceCell } from "../scripts/book-data.mjs";
+import { bookSourceCell, secondBookCell } from "../scripts/book-data.mjs";
 import { match } from "../scripts/coverage-data.mjs";
 import { ALL } from "../scripts/crests/index";
 import { MANIFEST, manifest } from "./manifest";
@@ -20,7 +20,7 @@ describe("a crest's origin", () => {
     expect(manifest("janome")?.origin).toBe("book");
   });
 
-  it("marks the published crests the 1892 book has no cell for", () => {
+  it("marks the published crests that are not drawn from a cell of their own", () => {
     const marked = ["maru-ni-igeta", "kagome", "kikko-ni-katabami", "maru-ni-yamazakura", "maru-ni-mitsu-icho", "ogi", "hokake-bune", "mikazuki", "fuji-no-maru", "tonbo", "mukai-hashiai-karigane", "maru-ni-kikyo"];
     marked.push("maru-ni-hitotsu-bishi", "migi-futatsu-tomoe", "kumai-zasa", "gohonbone-ogi", "maru-ni-gohonbone-ogi", "maru-ni-daki-myoga", "maru-ni-mitsumori-kikko-ni-hanabishi");
     marked.push("torii", "maru-ni-mitsuba-aoi", "maru-ni-tachi-aoi", "ichimonji", "yahazu", "maru-ni-yahazu", "shichiyo", "maru-ni-shichiyo", "futatsu-hikiryo", "mitsu-hikiryo", "maru-ni-mitsu-hikiryo");
@@ -33,9 +33,17 @@ describe("a crest's origin", () => {
   });
 
   it("names the book cell of every crest from the book in its source", () => {
-    const unsourced = ALL.filter((def) => def.variantSource === undefined && bookSourceCell(def.source) === null).map((def) => def.id);
+    const unsourced = ALL.filter((def) => def.variantSource === undefined && bookSourceCell(def.source) === null && secondBookCell(def.source) === null).map((def) => def.id);
 
     expect(unsourced).toEqual([]);
+  });
+
+  it("draws at most one crest from a cell of the 1891 book, and none that is a variant", () => {
+    const cited = ALL.filter((def) => secondBookCell(def.source) !== null);
+    const cells = cited.map((def) => Object.values(secondBookCell(def.source) ?? {}).join("-"));
+
+    expect(new Set(cells).size).toBe(cells.length);
+    expect(cited.filter((def) => def.variantSource !== undefined).map((def) => def.id)).toEqual([]);
   });
 
   it("has a variantSource that says plainly, in both languages, that the crest has no cell of its own", () => {

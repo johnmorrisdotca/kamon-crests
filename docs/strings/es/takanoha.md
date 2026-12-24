@@ -15,10 +15,12 @@ Written by `pnpm data`. Corrections go in the source. [Review index](README.md).
 | `sanmai-chigai-takanoha` name | Tres plumas de halcón cruzadas | 三枚違い鷹の羽 (さんまいちがいたかのは) | Three crossed hawk feathers |
 | `maru-ni-chigai-takanoha` name | Plumas de halcón cruzadas en un círculo | 丸に違い鷹の羽 (まるにちがいたかのは) | Crossed hawk feathers in a circle |
 | `maru-ni-hitotsu-takanoha` name | Una pluma de halcón en un círculo | 丸に一つ鷹の羽 (まるにひとつたかのは) | One hawk feather in a circle |
+| `ore-takanoha` name | Pluma de halcón doblada | 折れ鷹の羽 (おれたかのは) | Folded hawk feather |
 | `daki-takanoha` name | Plumas de halcón abrazadas | 抱き鷹の羽 (だきたかのは) | Embracing hawk feathers |
 | `maru-ni-daki-takanoha` name | Plumas de halcón abrazadas en un círculo | 丸に抱き鷹の羽 (まるにだきたかのは) | Embracing hawk feathers in a circle |
 | `maru-ni-narabi-takanoha` name | Dos plumas de halcón, lado a lado, en un círculo | 丸に並び鷹の羽 (まるにならびたかのは) | Two hawk feathers side by side in a circle |
 | `fusen-takanoha` name | Plumas de halcón de línea flotante | 浮線鷹の羽 (ふせんたかのは) | Floating-line hawk feathers |
+| `janome-takanoha` name | Plumas de halcón en ojo de serpiente | 蛇の目鷹の羽 (じゃのめたかのは) | Snake's eye of hawk feathers |
 | `maru-ni-sanmai-takanoha` name | Tres plumas de halcón en un círculo | 丸に三枚鷹の羽 (まるにさんまいたかのは) | Three hawk feathers in a circle |
 | `sanbon-narabi-takanoha` name | Tres plumas de halcón, lado a lado | 三本並び鷹の羽 (さんぼんならびたかのは) | Three hawk feathers side by side |
 | `yatsu-takanoha` name | Ocho plumas de halcón | 八つ鷹の羽 (やつたかのは) | Eight hawk feathers |

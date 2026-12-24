@@ -4,10 +4,13 @@ import { readFileSync, writeFileSync } from "node:fs";
 const bookFile = (name) => new URL("../docs/coverage/" + name, import.meta.url);
 const readBookFile = (name) => JSON.parse(readFileSync(bookFile(name), "utf8"));
 const bookId = "https://dl.ndl.go.jp/pid/780550";
-const ordinal = { first: 1, second: 2, third: 3, fourth: 4, top: 1, bottom: 4 };
+const secondBookId = "https://dl.ndl.go.jp/pid/780551";
+const ordinal = { first: 1, second: 2, third: 3, fourth: 4, fifth: 5, top: 1, bottom: 4 };
 const kanjiNumber = { 一: 1, 二: 2, 三: 3, 四: 4 };
 const pagePosition = /^(?:the )?(left|right)(?:-hand)? page,?\s+(?:the )?(?:(first|second|third|fourth|top|bottom) row|row ([1-4])),?\s+(?:the )?(?:(first|second|third|fourth) (?:column|cell)\b|(leftmost|rightmost) (?:column|cell)\b|cell at the page's (left|right) edge)/iu;
 const japanesePosition = /^([左右])頁[、の]([一二三四])段目[、の]?右から([一二三四])(?:列目|つめ)/u;
+
+const secondPosition = /^(right|left) page, (first|second) row, (first|second|third|fourth|fifth) column from the right\b/u;
 
 export const bookCellKey = ({ frame, page, row, col }) => [frame, page, row, col].join("-");
 export const bookPageKey = ({ frame, page }) => frame + page;
@@ -30,6 +33,15 @@ export function bookSourceCell(source) {
     return { frame: source.frame, page: side === "右" ? "R" : "L", row: kanjiNumber[row], col: kanjiNumber[col] };
   }
   return null;
+}
+
+/** The cell a source from the 1891 book cites, or null. Its crests are on frames 5 to 45, and a page has two rows of five. */
+export function secondBookCell(source) {
+  if (source?.url !== secondBookId || source.frame < 5 || source.frame > 45) return null;
+  const position = secondPosition.exec(source.place.en);
+  if (position === null) return null;
+  const [, side, row, col] = position;
+  return { frame: source.frame, page: side === "right" ? "R" : "L", row: ordinal[row], col: ordinal[col] };
 }
 
 export const emptyBookCounts = () => ({ cells: 0, drawn: 0, missing: 0, held: 0 });
@@ -73,12 +85,12 @@ export function bookStates(index, catalogue, heldCells) {
   return { cells, counts: { totals, frames, pages } };
 }
 
-/** The crests from the book, by the cell each cites: `cells` (cell key to ids, lowest number first), `unmatched` (a crest whose cell is not in the index), `shared` (a cell two or more cite). */
+/** The crests from the 1892 book, by the cell each cites (a crest from the 1891 book is left out): `cells` (cell key to ids, lowest number first), `unmatched` (a crest whose cell is not in the index), `shared` (a cell two or more cite). */
 export function bookLinks(index, catalogue) {
   const indexed = new Set(index.map(bookCellKey));
   const cells = new Map();
   const unmatched = [];
-  for (const record of [...catalogue].filter((one) => one.origin !== "variant").sort((a, b) => a.no - b.no)) {
+  for (const record of [...catalogue].filter((one) => one.origin !== "variant" && secondBookCell(one.source) === null).sort((a, b) => a.no - b.no)) {
     const location = bookSourceCell(record.source);
     const key = location === null ? null : bookCellKey(location);
     if (key === null || !indexed.has(key)) unmatched.push(record.id);
