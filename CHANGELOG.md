@@ -11,6 +11,7 @@ All notable changes to this project are written here. The format follows
 - **四つ違い石 (`yotsu-chigai-ishi`).** Four squares on their corners, each lying over the next like a pinwheel. Measured from frame 8 of the 1891 crest book. 角を上下左右に向けた正方形を四つ、風車のように順に重ねた紋です。1891年の紋帳の8コマの図から寸法を取りました。
 - **子持ち菱 (`komochi-bishi`).** A broad lozenge band with a thin lozenge line inside it. Measured from frame 42 of the 1891 crest book. 太い菱形の枠の内側に、細い菱形の線を一本入れた紋です。1891年の紋帳の42コマの図から寸法を取りました。
 - **寄せ角 (`yose-kaku`).** Two equal rectangles cross on the slant, every edge shown by a white line. Measured from frame 23 of the 1891 crest book. 同じ大きさの長方形を二つ斜めに交差させ、重なる辺もすべて白い線で見せた紋です。1891年の紋帳の23コマの図から寸法を取りました。
+- **石持ち井 (`kokumochi-i`).** A black disc with eight round bites in its rim, which leave the eight ends of the character 井. Measured from frame 7 of the 1891 crest book. 黒い円の縁を八か所丸く切り取り、「井」の字の八つの端を残した紋です。1891年の紋帳の7コマの図から寸法を取りました。
 
 ### Changed
 

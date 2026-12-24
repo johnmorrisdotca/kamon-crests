@@ -1449,6 +1449,7 @@ export default {
     "yotsu-chigai-ishi": "엇갈린 돌 넷",
     "komochi-bishi": "어미와 새끼 마름모",
     "yose-kaku": "모아 붙인 네모",
+    "kokumochi-i": "검은 원 위의 우물 틀",
   },
   families: {
     "hagoita": "하고이타",

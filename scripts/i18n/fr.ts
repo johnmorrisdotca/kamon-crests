@@ -1449,6 +1449,7 @@ export default {
     "yotsu-chigai-ishi": "Quatre pavés entrelacés",
     "komochi-bishi": "Losange parent et losange enfant",
     "yose-kaku": "Carrés rassemblés",
+    "kokumochi-i": "Cadre de puits sur disque noir",
   },
   families: {
     "hagoita": "Raquette de volant",

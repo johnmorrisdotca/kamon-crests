@@ -1449,6 +1449,7 @@ export default {
     "yotsu-chigai-ishi": "Vier verschränkte Pflastersteine",
     "komochi-bishi": "Elternraute mit Kindraute",
     "yose-kaku": "Zusammengestellte Quadrate",
+    "kokumochi-i": "Brunnenrahmen auf schwarzer Scheibe",
   },
   families: {
     "hagoita": "Federballschläger",

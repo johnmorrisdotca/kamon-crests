@@ -1449,6 +1449,7 @@ export default {
     "yotsu-chigai-ishi": "Cuatro losas entrelazadas",
     "komochi-bishi": "Rombo con rombo interior",
     "yose-kaku": "Cuadrados reunidos",
+    "kokumochi-i": "Marco de pozo sobre disco negro",
   },
   families: {
     "hagoita": "Pala de volante",

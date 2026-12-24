@@ -1449,6 +1449,7 @@ export default {
     "yotsu-chigai-ishi": "四塊交錯的石板",
     "komochi-bishi": "子母菱形",
     "yose-kaku": "聚合的方形",
+    "kokumochi-i": "黑圓底上的井字框",
   },
   families: {
     "hagoita": "羽子板",
