@@ -104,6 +104,7 @@ const choiceRow = (host: HTMLElement, choices: Choice[], current: string, onPick
 };
 
 const render = () => {
+  document.title = `Kamon Crests 家紋${language.lang === "ja" ? "：" : " — "}${say("cov_title")}`;
   if (state.family !== null && !ENTRIES.some((one) => one.key === state.family)) state.family = null;
   if (state.family !== null && state.chapter !== "all" && !state.family.startsWith(`${state.chapter}/`)) state.family = null;
   if (state.family !== null && state.chapter === "all") state.chapter = state.family.split("/")[0];

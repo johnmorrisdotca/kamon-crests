@@ -44,3 +44,18 @@ for (const lang of ["en", "ja"]) {
     expect(errors).toEqual([]);
   });
 }
+
+const TITLES = {
+  "/": ["Japanese family crests as SVG", "SVGで描いた日本の家紋"],
+  "/build/": ["Build your own crest", "自分だけの家紋をつくる"],
+  "/coverage/": ["Coverage", "収録状況"],
+  "/search.html": ["Search", "検索"],
+};
+for (const [path, [en, ja]] of Object.entries(TITLES)) {
+  test(`names the tab of ${path} in the page's language`, async ({ page }) => {
+    await page.goto(`${path}?lang=ja`);
+    await expect(page).toHaveTitle(`Kamon Crests 家紋：${ja}`);
+    await page.goto(`${path}?lang=en`);
+    await expect(page).toHaveTitle(`Kamon Crests 家紋 — ${en}`);
+  });
+}
