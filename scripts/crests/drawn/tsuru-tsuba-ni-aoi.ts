@@ -1,5 +1,5 @@
 import type { Builder } from "../../construct/builder.ts";
-import { arcA, arcTo, carve, circleCircle, DEG, disc, lineCircle, mirrored, nearest, onCircle, reversed, rotated, seg, toPath, touch, vadd, vmul, vsub, vunit } from "../../construct/compass.ts";
+import { arcTo, carve, circleCircle, DEG, disc, lineCircle, mirrored, nearest, onCircle, reversed, rotated, seg, toPath, touch, vadd, vmul, vsub, vunit } from "../../construct/compass.ts";
 import type { Circle, Piece, Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { bookLeaf, fillBookLeaf } from "./aoi-book-leaf.ts";
