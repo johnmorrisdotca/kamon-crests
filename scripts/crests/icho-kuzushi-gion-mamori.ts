@@ -6,7 +6,7 @@ export const ichoKuzushiGionMamori = defineCrest({
   id: "icho-kuzushi-gion-mamori",
   name: { en: "Gion charm broken into ginkgo leaves", ja: "銀杏崩し祇園守" },
   reading: "いちょうくずしぎおんまもり",
-  romaji: "icho kuzushi gion mamori",
+  romaji: "ichō kuzushi gion mamori",
   frame: "none",
   motifs: [{ motif: "gion-amulet", count: 1, arrangement: "single" }, { motif: "ginkgo", count: 4, arrangement: "radial" }],
   families: [],

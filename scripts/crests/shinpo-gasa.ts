@@ -6,7 +6,7 @@ export const shinpoGasa = defineCrest({
   id: "shinpo-gasa",
   name: { en: "Sacred-treasure hat", ja: "神宝笠" },
   reading: "しんぽうがさ",
-  romaji: "shinpo gasa",
+  romaji: "shinpō gasa",
   frame: "none",
   motifs: [{ motif: "conical-hat", count: 1, arrangement: "single" }],
   families: [],

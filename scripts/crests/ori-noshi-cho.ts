@@ -6,7 +6,7 @@ export const oriNoshiCho = defineCrest({
   id: "ori-noshi-cho",
   name: { en: "Folded noshi butterfly", ja: "折り熨斗蝶" },
   reading: "おりのしちょう",
-  romaji: "ori noshi cho",
+  romaji: "ori noshi chō",
   frame: "none",
   motifs: [{ motif: "noshi", count: 1, arrangement: "single" }],
   families: [],

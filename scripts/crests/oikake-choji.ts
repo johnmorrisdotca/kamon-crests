@@ -6,7 +6,7 @@ export const oikakeChoji = defineCrest({
   id: "oikake-choji",
   name: { en: "Chasing cloves", ja: "追いかけ丁子" },
   reading: "おいかけちょうじ",
-  romaji: "oikake choji",
+  romaji: "oikake chōji",
   frame: "none",
   motifs: [{ motif: "clove", count: 3, arrangement: "radial" }],
   families: [],

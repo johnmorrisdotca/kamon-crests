@@ -6,7 +6,7 @@ export const miyakeRinpo = defineCrest({
   id: "miyake-rinpo",
   name: { en: "Miyake Dharma wheel", ja: "三宅輪宝" },
   reading: "みやけりんぽう",
-  romaji: "miyake rinpo",
+  romaji: "Miyake rinpō",
   frame: "none",
   motifs: [{ motif: "dharma-wheel", count: 1, arrangement: "single" }],
   families: [],

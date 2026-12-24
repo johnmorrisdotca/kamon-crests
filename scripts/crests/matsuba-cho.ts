@@ -6,7 +6,7 @@ export const matsubaCho = defineCrest({
   id: "matsuba-cho",
   name: { en: "Pine-needle butterfly", ja: "松葉蝶" },
   reading: "まつばちょう",
-  romaji: "matsuba cho",
+  romaji: "matsuba chō",
   frame: "none",
   motifs: [{ motif: "pine", count: 5, arrangement: "crossed" }],
   families: [],
