@@ -4,7 +4,7 @@ import { defineCrest } from "./util.ts";
 
 export const fusenHanaRyo = defineCrest({
   id: "fusen-hana-ryo",
-  name: { en: "Fusen flower roundel", ja: "浮線花綾" },
+  name: { en: "Floating-line flower roundel", ja: "浮線花綾" },
   reading: "ふせんはなりょう",
   romaji: "fusen hana-ryō",
   frame: "none",
