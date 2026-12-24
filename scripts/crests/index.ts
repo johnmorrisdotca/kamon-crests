@@ -899,4 +899,7 @@ modules.push(kokumochiI);
 import * as itowaNiWariYotsume from "./itowa-ni-wari-yotsume.ts";
 modules.push(itowaNiWariYotsume);
 
+import * as nakatsuMokko from "./nakatsu-mokko.ts";
+modules.push(nakatsuMokko);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

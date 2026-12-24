@@ -1451,6 +1451,7 @@ export default {
     "yose-kaku": "Carrés rassemblés",
     "kokumochi-i": "Cadre de puits sur disque noir",
     "itowa-ni-wari-yotsume": "Quatre yeux fendus dans un anneau filiforme",
+    "nakatsu-mokko": "Fleur de cognassier de Nakatsu",
   },
   families: {
     "hagoita": "Raquette de volant",

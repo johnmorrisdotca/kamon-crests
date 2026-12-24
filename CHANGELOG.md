@@ -13,6 +13,7 @@ All notable changes to this project are written here. The format follows
 - **寄せ角 (`yose-kaku`).** Two equal rectangles cross on the slant, every edge shown by a white line. Measured from frame 23 of the 1891 crest book. 同じ大きさの長方形を二つ斜めに交差させ、重なる辺もすべて白い線で見せた紋です。1891年の紋帳の23コマの図から寸法を取りました。
 - **石持ち井 (`kokumochi-i`).** A black disc with eight round bites in its rim, which leave the eight ends of the character 井. Measured from frame 7 of the 1891 crest book. 黒い円の縁を八か所丸く切り取り、「井」の字の八つの端を残した紋です。1891年の紋帳の7コマの図から寸法を取りました。
 - **糸輪に割り四つ目 (`itowa-ni-wari-yotsume`).** A white X cuts a disc into four quarters in a thread ring, each with half a square eye at the rim. Measured from frame 24 of the 1891 crest book. 糸輪の中の円を白いXの形の線で四つに割り、それぞれの縁に四角い目を半分入れた紋です。1891年の紋帳の24コマの図から寸法を取りました。
+- **中津木瓜 (`nakatsu-mokko`).** The quince blossom with straight-edged lobes set in a wide cross. Measured from frame 44 of the 1891 crest book. 木瓜の四つの裂片を直線の四角にして、横長の十字に置いた紋です。1891年の紋帳の44コマの図から寸法を取りました。
 
 ### Changed
 

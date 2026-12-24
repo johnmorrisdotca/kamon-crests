@@ -1451,6 +1451,7 @@ export default {
     "yose-kaku": "Cuadrados reunidos",
     "kokumochi-i": "Marco de pozo sobre disco negro",
     "itowa-ni-wari-yotsume": "Cuatro ojos divididos en un aro de hilo",
+    "nakatsu-mokko": "Flor de membrillo de Nakatsu",
   },
   families: {
     "hagoita": "Pala de volante",

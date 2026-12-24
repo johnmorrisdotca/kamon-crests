@@ -1451,6 +1451,7 @@ export default {
     "yose-kaku": "Zusammengestellte Quadrate",
     "kokumochi-i": "Brunnenrahmen auf schwarzer Scheibe",
     "itowa-ni-wari-yotsume": "Vier gespaltene Knotenaugen im Fadenring",
+    "nakatsu-mokko": "Nakatsu-Quittenblüte",
   },
   families: {
     "hagoita": "Federballschläger",
