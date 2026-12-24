@@ -1457,6 +1457,7 @@ export default {
     "fusen-tachibana": "부선(浮線) 다치바나",
     "gyoyo-tachibana": "행엽 다치바나",
     "tachi-tachibana": "세운 다치바나",
+    "midare-botan": "흐트러진 모란",
   },
   families: {
     "hagoita": "하고이타",

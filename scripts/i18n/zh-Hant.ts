@@ -1457,6 +1457,7 @@ export default {
     "fusen-tachibana": "浮線橘",
     "gyoyo-tachibana": "杏葉橘",
     "tachi-tachibana": "直立的橘",
+    "midare-botan": "凌亂的牡丹",
   },
   families: {
     "hagoita": "羽子板",

@@ -1457,6 +1457,7 @@ export default {
     "fusen-tachibana": "Tachibana mit Schwebelinien",
     "gyoyo-tachibana": "Tachibana als Geschirrblatt",
     "tachi-tachibana": "Stehende Tachibana",
+    "midare-botan": "Zerzauste Pfingstrose",
   },
   families: {
     "hagoita": "Federballschläger",
