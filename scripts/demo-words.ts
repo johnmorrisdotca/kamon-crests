@@ -369,7 +369,7 @@ const words = {
     moreText: "Add the package, import the crests a page shows, and every crest is a module of its own. The element draws one anywhere.",
   },
   ja: {
-    home_title: "日本の家紋のSVG",
+    home_title: "SVGで描いた日本の家紋",
     pitch: "日本の家紋を、割付（コンパスと定規の作図）から描いたSVGで収録しました。構成部品で検索でき、どの家紋も作図の過程をアニメーションで見られます。",
     name: "家紋（かもん）は、日本の家々の紋章です。",
     nameLink: "名前について",

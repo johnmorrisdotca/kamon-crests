@@ -46,7 +46,7 @@ for (const lang of ["en", "ja"]) {
 }
 
 const TITLES = {
-  "/": ["Japanese family crests as SVG", "日本の家紋のSVG"],
+  "/": ["Japanese family crests as SVG", "SVGで描いた日本の家紋"],
   "/build/": ["Build your own crest", "自分だけの家紋をつくる"],
   "/coverage/": ["Coverage", "収録状況"],
   "/search.html": ["Search", "検索"],

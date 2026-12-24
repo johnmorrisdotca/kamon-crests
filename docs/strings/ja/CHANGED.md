@@ -5,6 +5,6 @@ New and changed rows since `v1.29.0`.
 
 | Where | 日本語 | English |
 | --- | --- | --- |
-| demo `home_title` | 日本の家紋のSVG | Japanese family crests as SVG |
+| demo `home_title` | SVGで描いた日本の家紋 | Japanese family crests as SVG |
 | demo `nameLink` | 名前について | About the name |
 | demo `pageApi` | API | API |
