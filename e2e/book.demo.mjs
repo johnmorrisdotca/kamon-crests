@@ -119,15 +119,15 @@ test("family, status and search narrow the book and survive reload", async ({ pa
 
 test("Japanese labels, source location and status appear together", async ({ page }) => {
   const cells = await book(page);
-  const held = cells.find((cell) => cell.status === "held");
-  await page.goto(`/?tab=book&lang=ja&frame=${held.frame}&page=${held.page}&status=held`);
+  const open = cells.find((cell) => cell.status !== "drawn");
+  await page.goto(`/?tab=book&lang=ja&frame=${open.frame}&page=${open.page}&status=${open.status}`);
   await expect(page.locator("html")).toHaveAttribute("lang", "ja");
   await expect(page.getByRole("heading", { name: WORDS.ja.book_title })).toBeVisible();
-  await expect(page.getByRole("button", { name: `${held.frame}コマ目`, exact: true })).toHaveAttribute("aria-pressed", "true");
-  await expect(page.getByRole("link", { name: WORDS.ja.book_source })).toHaveAttribute("href", ndl(held.frame));
-  const tile = grid(page).locator(`#${id(held)}`);
-  await expect(tile.locator(".book-status")).toHaveText(WORDS.ja.book_status_held);
-  await expect(tile.locator(".book-cell-source")).toHaveText(`${held.frame}コマ目・${WORDS.ja[`book_page_${held.page}`]}・上から${held.row}段目・右から${held.col}列目`);
+  await expect(page.getByRole("button", { name: `${open.frame}コマ目`, exact: true })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByRole("link", { name: WORDS.ja.book_source })).toHaveAttribute("href", ndl(open.frame));
+  const tile = grid(page).locator(`#${id(open)}`);
+  await expect(tile.locator(".book-status")).toHaveText(WORDS.ja[`book_status_${open.status}`]);
+  await expect(tile.locator(".book-cell-source")).toHaveText(`${open.frame}コマ目・${WORDS.ja[`book_page_${open.page}`]}・上から${open.row}段目・右から${open.col}列目`);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(await page.evaluate(() => window.innerWidth));
 });
 
