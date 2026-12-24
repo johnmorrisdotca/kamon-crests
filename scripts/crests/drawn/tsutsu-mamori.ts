@@ -1,6 +1,6 @@
 import type { Builder } from "../../construct/builder.ts";
-import { carve, DEG, disc, mirrored, reversedRun, seg, thickArc, thickSeg } from "../../construct/compass.ts";
-import type { Region } from "../../construct/compass.ts";
+import { arcTo, carve, DEG, disc, mirrored, reversedRun, seg, shortArc, tangentCircle, thickArc, thickSeg, touch } from "../../construct/compass.ts";
+import type { Circle, Region, V } from "../../construct/compass.ts";
 import { C0, R } from "../../construct/geo.ts";
 import { fillPart, layerParts } from "../library/layers.ts";
 import { draftArc } from "./yuiwata.ts";
@@ -8,37 +8,44 @@ import { draftArc } from "./yuiwata.ts";
 const motif = "gion-amulet";
 const paper = 1.65;
 const bend = (from: number, to: number): Region => thickArc([0, 0], 92, 7, from * DEG, to * DEG);
-const cord = [bend(-74, 74), bend(106, 254)];
-const bead = [
-  draftArc([[4, 88], [5, 94], [11, 97]]),
-  draftArc([[11, 97], [20, 96], [23, 92]]),
-  draftArc([[23, 92], [19, 86], [11, 85]]),
-  draftArc([[11, 85], [5, 86], [4, 88]]),
+const cord = [bend(-68, 68), bend(112, 248)];
+const keeper = disc([27.5, 87.8], 5);
+// The larger bead is one egg: two round ends joined by two arcs of a wider compass.
+const fat: Circle = { c: [14.8, 88.6], r: 6 };
+const slim: Circle = { c: [7.6, 90.2], r: 4.6 };
+const above = tangentCircle(fat, -1, slim, -1, 24, [10, 70]);
+const below = tangentCircle(fat, -1, slim, -1, 24, [12, 110]);
+const bead: Region = [
+  shortArc(above, touch(above, slim), touch(above, fat)),
+  arcTo(fat, touch(above, fat), touch(below, fat), false),
+  shortArc(below, touch(below, fat), touch(below, slim)),
+  arcTo(slim, touch(below, slim), touch(above, slim), false),
 ];
-const keeper = disc([27, 88.4], 4.2);
 
 const sides: Region = [
-  draftArc([[-16, 70], [0, 77], [16, 70]]),
-  seg([16, 70], [16, -68]),
-  draftArc([[16, -68], [0, -75], [-16, -68]]),
-  seg([-16, -68], [-16, 70]),
+  draftArc([[-16.5, 73], [0, 80], [16.5, 73]]),
+  seg([16.5, 73], [16.5, -72]),
+  draftArc([[16.5, -72], [0, -79], [-16.5, -72]]),
+  seg([-16.5, -72], [-16.5, 73]),
 ];
-const lip = draftArc([[-16, 69], [0, 64], [16, 69]]);
-if (lip.t !== "A") throw new Error("The scroll's lip is an arc");
+/** A white line along the arc through three points, run a little past both ends so that it leaves no nick at the scroll's edge. */
+const across = (from: V, middle: V, to: V): Region => {
+  const line = draftArc([from, middle, to]);
+  if (line.t !== "A") throw new Error("A line across the scroll is an arc");
+  const past = Math.sign(line.a1 - line.a0) * 1.5 / line.r;
+
+  return thickArc(line.c, line.r, paper, line.a0 - past, line.a1 + past);
+};
 const spindle = [
-  thickSeg([0, 72], [0, 81], 4.8), disc([0, 81], 2.4),
-  thickSeg([0, -72], [0, -77], 4.8), disc([0, -77], 2.4),
+  thickSeg([0, 75], [0, 84], 4.8), disc([0, 84], 2.4),
+  thickSeg([0, -75], [0, -80.5], 4.8), disc([0, -80.5], 2.4),
 ];
-const scrollCuts = [
-  thickArc(lip.c, lip.r, paper, lip.a0, lip.a1),
-  thickSeg([2, 28], [16, 28], paper),
-  thickSeg([2, -30], [16, -30], paper),
-  thickSeg([2, 28], [2, -30], paper),
-];
-const scroll = carve([sides, ...spindle], scrollCuts);
-const join = [-2.5, 2.5].map((y) => draftArc([[-17, y + 1], [0, y - 1], [17, y + 1]]));
-const tie = join.flatMap((line) => line.t === "A" ? [thickArc(line.c, line.r, paper, line.a0, line.a1)] : []);
-const tied = carve([sides, ...spindle], [...scrollCuts, ...tie]);
+const slipEnds = [28, -30].map((y) => thickSeg([2 - paper / 2, y], [16.5, y], paper));
+const lipLine = across([-16.5, 73], [0, 67], [16.5, 73]);
+const scroll = carve([sides, ...spindle], [lipLine, ...slipEnds, thickSeg([2, 28], [2, -30], paper)]);
+// Three lines make the two stripes of the tie, the lower one wider. The slip runs under it.
+const tie = [5, 0, -7].map((y) => across([-16.5, y + 1.2], [0, y - 1.2], [16.5, y + 1.2]));
+const tied = carve([sides, ...spindle], [lipLine, ...slipEnds, thickSeg([2, 28], [2, 3.8], paper), thickSeg([2, -8.2], [2, -30], paper), ...tie]);
 
 export function build(c: Builder): void {
   c.precision(3);
