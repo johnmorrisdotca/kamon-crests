@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "kan-giri": "Rubans enroulés en forme de paulownia",
     "uchiwa-giri": "Éventails ronds en forme de paulownia",
     "kagi-giri": "Clés en forme de paulownia",
     "ken-janome": "Yeux de serpent à épées",

@@ -1103,6 +1103,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 
 - 鍵桐 (`kagi-giri`) was measured from [frame 20](https://dl.ndl.go.jp/pid/780551/1/20), right page, second row, second column from the right (鍵きり). Read 2026-12-24. / 2026年12月24日に20コマ右頁、二段目、右から二列目「鍵きり」を確認しました。
 - 団扇桐 (`uchiwa-giri`) was measured from [frame 31](https://dl.ndl.go.jp/pid/780551/1/31), right page, second row, first column from the right (うちハきり). Read 2026-12-24. / 2026年12月24日に31コマ右頁、二段目、右から一列目「うちハきり」を確認しました。
+- 鐶桐 (`kan-giri`) was measured from [frame 32](https://dl.ndl.go.jp/pid/780551/1/32), right page, second row, fifth column from the right (くわんきり). Read 2026-12-24. / 2026年12月24日に32コマ右頁、二段目、右から五列目「くわんきり」を確認しました。
 
 ## Names, readings and houses
 
