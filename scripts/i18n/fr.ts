@@ -1448,6 +1448,7 @@ export default {
     "sakari-no-botan": "Pivoine en pleine floraison",
     "yotsu-chigai-ishi": "Quatre pavés entrelacés",
     "komochi-bishi": "Losange parent et losange enfant",
+    "yose-kaku": "Carrés rassemblés",
   },
   families: {
     "hagoita": "Raquette de volant",

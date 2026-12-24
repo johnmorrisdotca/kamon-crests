@@ -890,4 +890,7 @@ modules.push(yotsuChigaiIshi);
 import * as komochiBishi from "./komochi-bishi.ts";
 modules.push(komochiBishi);
 
+import * as yoseKaku from "./yose-kaku.ts";
+modules.push(yoseKaku);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

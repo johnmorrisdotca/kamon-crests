@@ -1448,6 +1448,7 @@ export default {
     "sakari-no-botan": "Peonía en plena flor",
     "yotsu-chigai-ishi": "Cuatro losas entrelazadas",
     "komochi-bishi": "Rombo con rombo interior",
+    "yose-kaku": "Cuadrados reunidos",
   },
   families: {
     "hagoita": "Pala de volante",

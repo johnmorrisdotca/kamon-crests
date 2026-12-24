@@ -1448,6 +1448,7 @@ export default {
     "sakari-no-botan": "활짝 핀 모란",
     "yotsu-chigai-ishi": "엇갈린 돌 넷",
     "komochi-bishi": "어미와 새끼 마름모",
+    "yose-kaku": "모아 붙인 네모",
   },
   families: {
     "hagoita": "하고이타",

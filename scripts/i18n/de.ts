@@ -1448,6 +1448,7 @@ export default {
     "sakari-no-botan": "Pfingstrose in voller Blüte",
     "yotsu-chigai-ishi": "Vier verschränkte Pflastersteine",
     "komochi-bishi": "Elternraute mit Kindraute",
+    "yose-kaku": "Zusammengestellte Quadrate",
   },
   families: {
     "hagoita": "Federballschläger",

@@ -1448,6 +1448,7 @@ export default {
     "sakari-no-botan": "盛开的牡丹",
     "yotsu-chigai-ishi": "四块交错的石板",
     "komochi-bishi": "子母菱形",
+    "yose-kaku": "聚合的方形",
   },
   families: {
     "hagoita": "羽子板",
