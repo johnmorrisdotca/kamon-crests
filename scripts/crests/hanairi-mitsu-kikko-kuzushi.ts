@@ -12,9 +12,10 @@ export const hanairiMitsuKikkoKuzushi = defineCrest({
   families: [],
   aliases: ["三ッきつかうくづし"],
   construction: {
-    en: "Three regular hexagons of radius 48 meet at the centre and a 17-unit border follows their combined outline. Frame 41 gives the proportions of the border and the three-lobed petals and stamens of the central flower.",
-    ja: "半径48の正六角形三つを中心で合わせ、外側に幅17の縁を通します。縁の比率、中央の花の三つ山の花びらとしべは41コマの図から測りました。",
+    en: "Three regular hexagons joined at the middle, drawn as one thick outline. In the middle is a flower of three petals, each with three round lobes, round a small centre, with a stamen on each petal. The book calls this crest only 三ッきつかうくづし, three broken tortoise shells; “with a flower” (花入り) is our addition, to tell it from the crest of that name without one.",
+    ja: "三つの正六角形を中央で合わせ、外まわりを一本の太い帯にします。中央に花を置きます。花びらは三枚で、どれも丸い山が三つあり、小さな花芯を囲みます。花びらにはしべが一本ずつあります。紋帳には「三ッきつかうくづし」とだけあります。花のない同じ名の紋と区別するため、ここでは「花入り」を付けました。",
   },
+  measured: "Measured from frame 41. The three hexagons are made regular and equal, the two printed lines of the border are read as the edges of one solid band, and the three petals are made alike and turned at exact thirds.",
   source: {
     ...SHINSEN_MONCHO,
     frame: 41,

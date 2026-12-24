@@ -15,16 +15,18 @@ const boundary = (inset: number): Region => {
   return polygon(points);
 };
 
-const hub = 6;
+// Each petal is one round lobe between two others. The two side lobes just reach the seams, so a deep notch parts it from the next petal.
+const hub = 5.5;
 const lobes = [
-  { at: [0, 16] as V, radius: 18 },
-  { at: [0, 26] as V, radius: 10 },
-  { at: [-13, 15] as V, radius: 11 },
-  { at: [13, 15] as V, radius: 11 },
+  { at: [0, 0] as V, radius: 20 },
+  { at: [0, 24] as V, radius: 8.5 },
+  { at: [-13.2, 16.6] as V, radius: 7.8 },
+  { at: [13.2, 16.6] as V, radius: 7.8 },
 ];
 const tips = [-60, 60].map((angle): V => [40 * Math.sin(angle * DEG), 40 * Math.cos(angle * DEG)]);
+const stamen = 2.4;
 const cuts = [
-  ...tips.map((p) => thickSeg([0, 0], p, paper)), thickSeg([0, 6], [0, 19], paper), disc([0, 19], paper / 2),
+  ...tips.map((p) => thickSeg([0, 0], p, paper)), thickSeg([0, hub], [0, 14], stamen), disc([0, 14], stamen / 2),
 ];
 const petal = carveWhere(
   [...lobes.flatMap(({ at, radius }) => disc(at, radius)), ...disc([0, 0], hub + paper), ...cuts.flat()],
@@ -41,6 +43,6 @@ export function build(c: Builder): void {
   }
   c.guideSpokes(6);
   c.fill("tortoise-shell", toPath([boundary(0), boundary(17)], { k: 1 }), "evenodd");
-  c.fill("karahana", toPath([disc([0, 0], hub)], { k: 0.9, at: [0, 2] }));
-  for (const angle of [0, 120, 240]) c.fill("karahana", toPath(petal.map((loop) => turn(loop, -angle)), { k: 0.9, at: [0, 2] }), "evenodd");
+  c.fill("karahana", toPath([disc([0, 0], hub)], { k: 1 }));
+  for (const angle of [0, 120, 240]) c.fill("karahana", toPath(petal.map((loop) => turn(loop, -angle)), { k: 1 }), "evenodd");
 }
