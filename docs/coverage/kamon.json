@@ -39648,6 +39648,38 @@
   "houses": []
  },
  {
+  "ja": "違い羽箒",
+  "reading": "ちがいはぼうき",
+  "romaji": "chigai habōki",
+  "en": "Crossed feather brushes",
+  "chapter": "objects",
+  "family": "羽箒",
+  "familyReading": "はぼうき",
+  "familyEn": "Feather brush",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 7, left page, row 3, column 4 (name and drawing)"
+  ],
+  "houses": [],
+  "bookSpelling": "ちがひはほうき"
+ },
+ {
+  "ja": "抱き羽箒",
+  "reading": "だきはぼうき",
+  "romaji": "daki habōki",
+  "en": "Embracing feather brushes",
+  "chapter": "objects",
+  "family": "羽箒",
+  "familyReading": "はぼうき",
+  "familyEn": "Feather brush",
+  "tier": 3,
+  "sources": [
+   "伊呂波分新撰紋帳 (1892), NDL 780550 frame 7, left page, row 2, column 4 (name and drawing)"
+  ],
+  "houses": [],
+  "bookSpelling": "だき羽ほうき"
+ },
+ {
   "ja": "丸に瓶子",
   "reading": "まるにへいし",
   "romaji": "maru ni heishi",
