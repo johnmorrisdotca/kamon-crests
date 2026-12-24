@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "kagi-giri": "오동 모양 열쇠",
     "ken-janome": "칼끝을 곁들인 뱀눈",
     "yabure-asa-no-ha": "부서진 삼잎",
     "kuzushi-kikko-hanabishi": "변형한 귀갑 안의 꽃마름모",
