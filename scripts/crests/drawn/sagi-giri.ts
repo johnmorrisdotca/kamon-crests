@@ -20,7 +20,7 @@ const tip = (a: V, q: V, b: V, r: number): Mark[] => {
 
 // Half of the middle heron from the neck down: a wing, two tail feathers beside the middle one, and the middle one's half.
 const half: Mark[] = [
-  [8, 48], [9.4, 31], [16.4, 11.6], [31, -8], [41.6, -26], [45.8, -45], ...tip([45.8, -46], [45.4, -62], [30.4, -47], 4), [30.4, -47, 1],
+  [8, 48], [9.4, 31], [16.4, 11.6], [31.3, -8], [41.6, -26], [45.8, -45], ...tip([45.8, -46], [45.4, -62], [30.4, -47], 4), [30.4, -47, 1],
   [31.4, -62], ...tip([31.4, -62], [27.6, -85.4], [18, -69.5], 4.6), [18, -69.5], [11.6, -59.6, 1], [9.6, -72], ...tip([9.6, -72], [0, -92], [-9.6, -72], 5).slice(0, 1),
 ];
 const left = half.map(([x, y, corner]): Mark => [-x, y, corner]).reverse();
