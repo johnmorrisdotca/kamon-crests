@@ -16,5 +16,6 @@ export const tachiTachibana = defineCrest({
     en: "A little tachibana tree with three fruits, one on top and one on each side. The trunk spreads at the foot, a white line splits it up the middle, and it forks into a straight stem and two boughs. Each fruit comes to a point, points away from the trunk and has three rounded cuts side by side on its face. A small half-round bud and a pointed leaf sit at its base, with one more leaf on each side. The leaves have a white midrib.",
     ja: "上に一つ、左右に一つずつ、三つの実をつけた小さな橘の木です。幹は根元で広がり、真ん中を白い線で割ります。幹の上は、まっすぐな茎と左右の枝に分かれます。どの実も先がとがり、幹と反対の方を向きます。実の表面には、丸い切れ込みを三つ並べます。実のもとには半円の小さなつぼみと、とがった葉を一枚置き、両脇にも葉を一枚ずつつけます。葉には真ん中に白い筋を入れます。",
   },
+  placementBuild: { module: new URL("./drawn/tachi-tachibana.ts", import.meta.url), export: "tachiTachibanaBuild" },
   build: tachiTachibanaBuild,
 });

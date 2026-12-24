@@ -34,7 +34,8 @@ const leaf = (edge: Mark[], ...rib: Mark[]): Part => {
 const tree = both([
   [0, 40, 1], [3.8, 40, 1], [3.8, -18, 1], [10.6, -12.6], [19.6, -3, 1], [25, -8, 1], [19, -19], [15.8, -32], [15.2, -43], [16.8, -53], [20.6, -62.6], [26.4, -71.6], [33, -80], [39, -87.6, 1], [0, -87.6, 1],
 ]);
-const hanging = both([[0, 56, 1], [17.4, 56, 1], [16.6, 45], [13, 36.6], [7.6, 29.6], [0, 24, 1]]);
+const stalk = both([[0, 56, 1], [17.4, 56, 1], [16.6, 45], [13, 36.6], [7.6, 29.6], [0, 24, 1]]);
+const hanging: Part = { ink: carve([stalk], line([[0, 60, 1], [0, 28, 1]], W)), edge: stalk };
 const inward = leaf([[17, -4, 1], [22.4, 5], [29.6, 11.4], [39, 15.4, 1], [50, -2, 1], [40, -19, 1], [32.4, -16.6], [25, -11]], [19.6, -4, 1], [28, -3], [44, -2.5, 1]);
 const above = leaf([[42.6, 39.8, 1], [51, 36.6], [59, 30.4], [64.6, 23], [66, 14, 1], [50, 0, 1], [44, 10, 1], [38.2, 15.4, 1], [37.4, 24], [39.2, 32.6]], [44, 37, 1], [46.6, 30], [50.4, 18, 1]);
 const below = leaf([[45, -49.6, 1], [54.4, -42.6], [62, -34.6], [65.8, -26], [65, -15, 1], [50, 0, 1], [44, -12, 1], [38.8, -16.4, 1], [36.6, -24], [38, -34.6], [41, -42.4]], [45.8, -45, 1], [48, -36], [51, -24, 1]);
@@ -44,12 +45,9 @@ export const tachiTachibanaBuild = (c: Builder): void => {
   c.precision(4);
   c.guideCircle(C0, R);
   c.group(() => {
-    for (const loops of stacked([
-      { ink: carve([tree], line([[0, -31, 1], [0, -96, 1]], W)), edge: tree },
-      ...sides([inward, above, below, shoulder]),
-      { ink: carve([hanging], line([[0, 60, 1], [0, 28, 1]], W)), edge: hanging },
-      ...sides(fruit(0.88, 40.4, -2.5, 84.5)),
-      ...fruit(1, 0, 48.7, 0),
-    ], W)) c.fill(motif, toPath(loops, { k: 1 }), "evenodd");
+    const [trunk] = stacked([{ ink: carve([tree], line([[0, -31, 1], [0, -96, 1]], W)), edge: tree }, hanging, ...sides([inward])], W);
+    const side = stacked([inward, above, below, ...fruit(0.88, 40.4, -2.5, 84.5)], W);
+    const top = stacked([...sides([shoulder]), hanging, ...fruit(1, 0, 48.7, 0)], W);
+    for (const loops of [trunk, ...side, ...side.map((ink) => ink.map((loop) => loop.map(mirrored))), ...top]) c.fill(motif, toPath(loops, { k: 1 }), "evenodd");
   });
 };

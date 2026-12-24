@@ -16,5 +16,6 @@ export const gyoyoTachibana = defineCrest({
     en: "One tachibana fruit with a heart-shaped top stands at the foot of a circle, on a calyx of three round lobes. Large pointed leaves in layers fill the rest of the circle: one in the middle with a smaller one in front of it, one on each side of the fruit, one above that, and one rising to the top on each side. Two small buds lie on their sides in the gap at the top and face each other.",
     ja: "上がハート形にくぼんだ橘の実を、三つの丸い山のあるがくの上にのせ、円の下に置きます。円の残りは、先のとがった大きな葉を重ねて埋めます。真ん中に大きな葉が一枚、その手前に小さな葉が一枚立ち、左右には実の横、その上、いちばん上へ伸びるものと、三枚ずつ葉が並びます。上のすき間には、小さなつぼみが二つ、横向きに寝て向かい合います。",
   },
+  placementBuild: { module: new URL("./drawn/gyoyo-tachibana.ts", import.meta.url), export: "gyoyoTachibanaBuild" },
   build: gyoyoTachibanaBuild,
 });

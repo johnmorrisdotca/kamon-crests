@@ -16,5 +16,6 @@ export const fusenTachibana = defineCrest({
     en: "One tachibana fruit with a heart-shaped top sits low in a circle made by its own two long leaves, which rise from the foot of the stalk and close at the top. Two white lines run along each long leaf as its midrib. One pointed leaf stands on the fruit, a shorter leaf spreads on each side, and two tendrils arch over it and curl in where they meet.",
     ja: "上がハート形にくぼんだ橘の実を下寄りに置き、茎のもとから伸びる二枚の長い葉が左右から上へまわって円をつくります。長い葉には、二本の白い線で真ん中の筋を入れます。実の上に先のとがった葉が一枚立ち、左右に短い葉が広がります。二本のつるが葉の上で弓形になり、出合うところで内へ巻きます。",
   },
+  placementBuild: { module: new URL("./drawn/fusen-tachibana.ts", import.meta.url), export: "fusenTachibanaBuild" },
   build: fusenTachibanaBuild,
 });

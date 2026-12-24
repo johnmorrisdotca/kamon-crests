@@ -16,5 +16,6 @@ export const kawariTachibanaBishi = defineCrest({
     en: "One tachibana fruit with a heart-shaped top stands upright in the middle of a lozenge. A small bud sits in the dip and one pointed leaf rises over it; long leaves run from its top and foot to the side corners, and its stalk widens into the bottom corner. White lines part the leaves, three white arches mark the fruit, and three white marks at its foot show the calyx.",
     ja: "菱形の真ん中に、上がハート形にくぼんだ橘の実をまっすぐ立てます。くぼみに小さなつぼみをのせ、その上に先のとがった葉を一枚立てます。上と下から長い葉が左右の角へ伸びます。茎は下の角へ広がります。葉は白い線で分けます。実には白い弓形の線を三つ入れ、下の三つの白い点でへたを表します。",
   },
+  placementBuild: { module: new URL("./drawn/kawari-tachibana-bishi.ts", import.meta.url), export: "kawariTachibanaBishiBuild" },
   build: kawariTachibanaBishiBuild,
 });
