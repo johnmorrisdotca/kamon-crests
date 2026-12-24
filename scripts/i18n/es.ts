@@ -1,6 +1,18 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "hiryudate-kabuto": "Casco con dragón volador",
+    "goheidate-kabuto": "Casco con vara ritual gohei",
+    "kashidate-kabuto": "Casco con hojas de roble",
+    "karamomo-kabuto": "Casco en forma de melocotón chino",
+    "iori-zasa-fukura-suzume": "Gorrión esponjado bajo una cabaña de bambú enano",
+    "sagi-giri": "Garzas en forma de paulonia",
+    "noshi-giri": "Noshi en forma de paulonia",
+    "rikyu-giri": "Paulonia de Rikyū",
+    "kikyo-giri": "Campanilla china en forma de paulonia",
+    "kan-giri": "Bandas enrolladas en forma de paulonia",
+    "uchiwa-giri": "Abanicos redondos en forma de paulonia",
+    "kagi-giri": "Llaves en forma de paulonia",
     "ken-janome": "Ojo de serpiente con puntas de espada",
     "yabure-asa-no-ha": "Hoja de cáñamo rota",
     "kuzushi-kikko-hanabishi": "Rombo floral en un caparazón de tortuga modificado",

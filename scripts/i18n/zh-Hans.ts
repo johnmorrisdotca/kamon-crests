@@ -1,6 +1,18 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "hiryudate-kabuto": "立飞龙头盔",
+    "goheidate-kabuto": "立御币头盔",
+    "kashidate-kabuto": "立槲叶头盔",
+    "karamomo-kabuto": "唐桃头盔",
+    "iori-zasa-fukura-suzume": "竹叶庵下的圆鼓麻雀",
+    "sagi-giri": "鹭桐",
+    "noshi-giri": "熨斗桐",
+    "rikyu-giri": "利休桐",
+    "kikyo-giri": "桔梗桐",
+    "kan-giri": "环桐",
+    "uchiwa-giri": "团扇桐",
+    "kagi-giri": "钥匙桐",
     "ken-janome": "带剑的蛇目",
     "yabure-asa-no-ha": "破麻叶",
     "kuzushi-kikko-hanabishi": "变形龟甲花菱",

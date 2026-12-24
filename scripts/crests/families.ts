@@ -223,6 +223,9 @@ const FAMILIES_BY_ID = new Map(FAMILIES.map((one) => [one.id, one]));
 
 /** A crest's family when it is not the family of its first motif's: stars are the 星, the 七曜 and the 九曜 by their count and set. */
 const FAMILY_OF: Record<string, string> = {
+  "kagi-giri": "kiri",
+  "uchiwa-giri": "kiri",
+  "sagi-giri": "kiri",
   "ryo-mitsu-uroko": "ryu",
   "ryo-mitsu-ken-ni-ichi-no-ji": "ryu",
   "kan-mokko": "mokko",
@@ -471,6 +474,7 @@ const MOTIF_TAGS: Readonly<Record<string, readonly TagId[]>> = {
   sword: ["weapon"],
   stream: ["water"],
   perch: ["object"],
+  heron: ["bird"],
   mountain: ["mountain-and-land"],
   "sun-disc": ["sun-moon-and-stars"],
 };

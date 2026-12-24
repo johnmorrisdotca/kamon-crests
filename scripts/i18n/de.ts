@@ -1,6 +1,18 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "hiryudate-kabuto": "Helm mit fliegendem Drachen",
+    "goheidate-kabuto": "Helm mit Gohei-Ritualstab",
+    "kashidate-kabuto": "Helm mit Eichenblättern",
+    "karamomo-kabuto": "Helm in Form eines chinesischen Pfirsichs",
+    "iori-zasa-fukura-suzume": "Aufgeplusterter Spatz unter einer Hütte aus Zwergbambus",
+    "sagi-giri": "Reiher in Paulownienform",
+    "noshi-giri": "Noshi in Paulownienform",
+    "rikyu-giri": "Rikyū-Paulownie",
+    "kikyo-giri": "Ballonblume in Paulownienform",
+    "kan-giri": "Bandringe in Paulownienform",
+    "uchiwa-giri": "Fächer in Paulownienform",
+    "kagi-giri": "Schlüssel in Paulownienform",
     "ken-janome": "Schlangenauge mit Schwertspitzen",
     "yabure-asa-no-ha": "Zerbrochenes Hanfblatt",
     "kuzushi-kikko-hanabishi": "Blütenraute im abgewandelten Schildkrötenpanzer",

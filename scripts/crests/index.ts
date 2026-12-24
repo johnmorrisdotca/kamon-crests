@@ -957,5 +957,40 @@ modules.push(midareBotan);
 
 import * as futamataDaikon from "./futamata-daikon.ts";
 modules.push(futamataDaikon);
+import * as kagiGiri from "./kagi-giri.ts";
+modules.push(kagiGiri);
+
+import * as uchiwaGiri from "./uchiwa-giri.ts";
+modules.push(uchiwaGiri);
+
+import * as kanGiri from "./kan-giri.ts";
+modules.push(kanGiri);
+
+import * as kikyoGiri from "./kikyo-giri.ts";
+modules.push(kikyoGiri);
+
+import * as rikyuGiri from "./rikyu-giri.ts";
+modules.push(rikyuGiri);
+
+import * as noshiGiri from "./noshi-giri.ts";
+modules.push(noshiGiri);
+
+import * as sagiGiri from "./sagi-giri.ts";
+modules.push(sagiGiri);
+
+import * as ioriZasaFukuraSuzume from "./iori-zasa-fukura-suzume.ts";
+modules.push(ioriZasaFukuraSuzume);
+
+import * as karamomoKabuto from "./karamomo-kabuto.ts";
+modules.push(karamomoKabuto);
+
+import * as kashidateKabuto from "./kashidate-kabuto.ts";
+modules.push(kashidateKabuto);
+
+import * as goheidateKabuto from "./goheidate-kabuto.ts";
+modules.push(goheidateKabuto);
+
+import * as hiryudateKabuto from "./hiryudate-kabuto.ts";
+modules.push(hiryudateKabuto);
 
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

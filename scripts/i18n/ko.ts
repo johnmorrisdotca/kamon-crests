@@ -1,6 +1,18 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "hiryudate-kabuto": "비룡을 세운 투구",
+    "goheidate-kabuto": "고헤이를 세운 투구",
+    "kashidate-kabuto": "떡갈나무 잎을 세운 투구",
+    "karamomo-kabuto": "당복숭아 투구",
+    "iori-zasa-fukura-suzume": "조릿대 암자 아래의 부푼 참새",
+    "sagi-giri": "오동 모양 백로",
+    "noshi-giri": "오동 모양 노시",
+    "rikyu-giri": "리큐 오동",
+    "kikyo-giri": "오동 모양 도라지",
+    "kan-giri": "오동 모양 말린 띠",
+    "uchiwa-giri": "오동 모양 둥근 부채",
+    "kagi-giri": "오동 모양 열쇠",
     "ken-janome": "칼끝을 곁들인 뱀눈",
     "yabure-asa-no-ha": "부서진 삼잎",
     "kuzushi-kikko-hanabishi": "변형한 귀갑 안의 꽃마름모",
