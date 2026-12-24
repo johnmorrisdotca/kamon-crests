@@ -12,6 +12,7 @@ All notable changes to this project are written here. The format follows
 - **蔦花 (`tsuta-bana`).** Five flowers of three round lobes stand round a disc, a round stamen in each. Measured from frame 27 of the 1891 crest book. 三つの丸い山を持つ花を丸のまわりに五つ並べ、それぞれに丸いしべを一つ入れた紋です。1891年の紋帳の27コマの図から寸法を取りました。
 - **細輪に蓮華葉 (`hosowa-ni-renge-ha`).** One lotus leaf, folded across the middle, in a thin ring. Measured from frame 26 of the 1891 crest book. 真ん中で折れた蓮の葉を一枚、細い輪の中に入れた紋です。1891年の紋帳の26コマの図から寸法を取りました。
 - **蛇の目鷹の羽 (`janome-takanoha`).** Three hawk feathers bend round to make one thick ring with a round hole. Measured from frame 25 of the 1891 crest book. 三枚の鷹の羽を曲げてつなぎ、丸い穴のあいた太い輪にした紋です。1891年の紋帳の25コマの図から寸法を取りました。
+- **折れ鷹の羽 (`ore-takanoha`).** One hawk feather folded over near its middle, its tip half in front. Measured from frame 25 of the 1891 crest book. 一枚の鷹の羽を真ん中あたりで二つに折り、先の半分を手前に出した紋です。1891年の紋帳の25コマの図から寸法を取りました。
 
 ### Changed
 

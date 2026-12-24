@@ -1450,6 +1450,7 @@ export default {
     "tsuta-bana": "Efeublüten",
     "hosowa-ni-renge-ha": "Lotosblatt im dünnen Ring",
     "janome-takanoha": "Habichtsfedern als Schlangenauge",
+    "ore-takanoha": "Gefaltete Habichtsfeder",
   },
   families: {
     "hagoita": "Federballschläger",

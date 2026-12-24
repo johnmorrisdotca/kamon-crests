@@ -896,4 +896,7 @@ modules.push(hosowaNiRengeHa);
 import * as janomeTakanoha from "./janome-takanoha.ts";
 modules.push(janomeTakanoha);
 
+import * as oreTakanoha from "./ore-takanoha.ts";
+modules.push(oreTakanoha);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

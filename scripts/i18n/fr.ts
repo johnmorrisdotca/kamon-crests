@@ -1450,6 +1450,7 @@ export default {
     "tsuta-bana": "Fleurs de lierre",
     "hosowa-ni-renge-ha": "Feuille de lotus dans un anneau fin",
     "janome-takanoha": "Plumes de faucon en œil de serpent",
+    "ore-takanoha": "Plume de faucon repliée",
   },
   families: {
     "hagoita": "Raquette de volant",

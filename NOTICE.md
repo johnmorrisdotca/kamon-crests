@@ -1105,6 +1105,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 蔦花 (`tsuta-bana`) was measured from [frame 27](https://dl.ndl.go.jp/pid/780551/1/27), left page, first row, second column from the right (つた花). Read 2026-12-24. / 2026年12月24日に27コマ左頁、一段目、右から二列目「つた花」を確認しました。
 - 細輪に蓮華葉 (`hosowa-ni-renge-ha`) was measured from [frame 26](https://dl.ndl.go.jp/pid/780551/1/26), right page, first row, fourth column from the right (細わニれんけ葉). Read 2026-12-24. / 2026年12月24日に26コマ右頁、一段目、右から四列目「細わニれんけ葉」を確認しました。
 - 蛇の目鷹の羽 (`janome-takanoha`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780551/1/25), left page, first row, third column from the right (蛇の目たか). Read 2026-12-24. / 2026年12月24日に25コマ左頁、一段目、右から三列目「蛇の目たか」を確認しました。
+- 折れ鷹の羽 (`ore-takanoha`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780551/1/25), left page, second row, second column from the right (折たかの羽). Read 2026-12-24. / 2026年12月24日に25コマ左頁、二段目、右から二列目「折たかの羽」を確認しました。
 
 ## Names, readings and houses
 
