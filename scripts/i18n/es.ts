@@ -1458,6 +1458,7 @@ export default {
     "gyoyo-tachibana": "Tachibana en hoja de arnés",
     "tachi-tachibana": "Tachibana erguido",
     "midare-botan": "Peonía desordenada",
+    "futamata-daikon": "Daikon bifurcado",
   },
   families: {
     "hagoita": "Pala de volante",

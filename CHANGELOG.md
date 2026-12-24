@@ -20,6 +20,7 @@ All notable changes to this project are written here. The format follows
 - **杏葉橘 (`gyoyo-tachibana`).** One tachibana fruit at the foot of a circle of large pointed leaves, with two small buds at the top. Measured from frame 25 of the 1891 crest book. 先のとがった大きな葉を重ねて円をつくり、下に橘の実を一つ、上に小さなつぼみを二つ置いた紋です。1891年の紋帳の25コマの図から寸法を取りました。
 - **立ち橘 (`tachi-tachibana`).** A tachibana tree with a spreading foot, one fruit on top and one on each side. Measured from frame 25 of the 1891 crest book. 根もとの広がった橘の木に、上に一つ、左右に一つずつ実をつけた紋です。1891年の紋帳の25コマの図から寸法を取りました。
 - **乱れ牡丹 (`midare-botan`).** A peony with uneven, frilled petals round one heart-shaped petal. Measured from frame 10 of the 1891 crest book. ハート形の花びら一枚のまわりに、大きさのそろわない波打つ花びらが開いた牡丹の紋です。1891年の紋帳の10コマの図から寸法を取りました。
+- **二股大根 (`futamata-daikon`).** One radish whose root splits into two legs, its leaves curling round to close the circle. Measured from frame 25 of the 1891 crest book. 根が二股に分かれた大根を一本描き、葉を丸く回して円の形にした紋です。1891年の紋帳の25コマの図から寸法を取りました。
 
 ### Changed
 

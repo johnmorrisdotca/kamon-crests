@@ -1458,6 +1458,7 @@ export default {
     "gyoyo-tachibana": "Tachibana en feuille de harnais",
     "tachi-tachibana": "Tachibana dressé",
     "midare-botan": "Pivoine échevelée",
+    "futamata-daikon": "Daikon fourchu",
   },
   families: {
     "hagoita": "Raquette de volant",

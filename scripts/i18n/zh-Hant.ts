@@ -1458,6 +1458,7 @@ export default {
     "gyoyo-tachibana": "杏葉橘",
     "tachi-tachibana": "直立的橘",
     "midare-botan": "凌亂的牡丹",
+    "futamata-daikon": "分叉的白蘿蔔",
   },
   families: {
     "hagoita": "羽子板",

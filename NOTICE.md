@@ -1113,6 +1113,7 @@ used only for crests the 1892 book has no cell for, and no scan or crop of it is
 - 杏葉橘 (`gyoyo-tachibana`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780551/1/25), right page, second row, second column from the right (きやうよう立花). Read 2026-12-24. / 2026年12月24日に25コマ右頁、二段目、右から二列目「きやうよう立花」を確認しました。
 - 立ち橘 (`tachi-tachibana`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780551/1/25), right page, second row, first column from the right (たち立花). Read 2026-12-24. / 2026年12月24日に25コマ右頁、二段目、右から一列目「たち立花」を確認しました。
 - 乱れ牡丹 (`midare-botan`) was measured from [frame 10](https://dl.ndl.go.jp/pid/780551/1/10), right page, second row, second column from the right (ミだれぼたん). Read 2026-12-24. / 2026年12月24日に10コマ右頁、二段目、右から二列目「ミだれぼたん」を確認しました。
+- 二股大根 (`futamata-daikon`) was measured from [frame 25](https://dl.ndl.go.jp/pid/780551/1/25), right page, second row, third column from the right (二股大根). Read 2026-12-24. / 2026年12月24日に25コマ右頁、二段目、右から三列目「二股大根」を確認しました。
 
 ## Names, readings and houses
 

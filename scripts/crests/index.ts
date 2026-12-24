@@ -920,4 +920,7 @@ modules.push(tachiTachibana);
 import * as midareBotan from "./midare-botan.ts";
 modules.push(midareBotan);
 
+import * as futamataDaikon from "./futamata-daikon.ts";
+modules.push(futamataDaikon);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);

@@ -1458,6 +1458,7 @@ export default {
     "gyoyo-tachibana": "Tachibana als Geschirrblatt",
     "tachi-tachibana": "Stehende Tachibana",
     "midare-botan": "Zerzauste Pfingstrose",
+    "futamata-daikon": "Gegabelter Daikon",
   },
   families: {
     "hagoita": "Federballschläger",
