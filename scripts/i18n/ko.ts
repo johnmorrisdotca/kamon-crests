@@ -1430,7 +1430,7 @@ export default {
     "atamaawase-korin-mitsu-yama-no-ji": "머리를 맞댄 고린 「山」 자 셋",
     "chuwa-ni-tsuchiya-ishi": "중간 고리 안의 쓰치야 돌",
     "kawari-hanabishi-kuzushi": "자유롭게 그린 꽃마름모, 변형",
-    "oni-hanabishi": "톱니 꽃마름모",
+    "oni-hanabishi": "거친 꽃마름모",
     "yo-botan": "요 모란",
     "itsutsu-sakura-ikari": "벚꽃 모양 닻 다섯",
     "katabami-mitsu-ikari": "괭이밥 모양 닻 셋",

@@ -1430,7 +1430,7 @@ export default {
     "atamaawase-korin-mitsu-yama-no-ji": "Drei Kōrin-Bergzeichen, Köpfe zusammen",
     "chuwa-ni-tsuchiya-ishi": "Tsuchiya-Steine im mittleren Ring",
     "kawari-hanabishi-kuzushi": "Frei gezeichnete Blütenraute, Variante",
-    "oni-hanabishi": "Gezackte Blütenraute",
+    "oni-hanabishi": "Grobe Blütenraute",
     "yo-botan": "Yō-Pfingstrose",
     "itsutsu-sakura-ikari": "Fünf Anker als Kirschblüte",
     "katabami-mitsu-ikari": "Drei Anker in Sauerkleeform",

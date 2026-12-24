@@ -1430,7 +1430,7 @@ export default {
     "atamaawase-korin-mitsu-yama-no-ji": "头部相接的三个光琳“山”字",
     "chuwa-ni-tsuchiya-ishi": "中圈内的土屋石",
     "kawari-hanabishi-kuzushi": "自由变形的花菱，变体",
-    "oni-hanabishi": "锯齿花菱",
+    "oni-hanabishi": "粗壮花菱",
     "yo-botan": "Yō牡丹",
     "itsutsu-sakura-ikari": "五锚樱花",
     "katabami-mitsu-ikari": "酢浆草形三锚",

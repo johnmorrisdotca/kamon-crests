@@ -4,7 +4,7 @@ import { defineCrest } from "./util.ts";
 
 export const oniHanabishi = defineCrest({
   id: "oni-hanabishi",
-  name: { en: "Demon flower lozenge", ja: "鬼花菱" },
+  name: { en: "Rough flower lozenge", ja: "鬼花菱" },
   reading: "おにはなびし",
   romaji: "oni hanabishi",
   frame: "none",

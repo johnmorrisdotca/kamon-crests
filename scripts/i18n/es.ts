@@ -1430,7 +1430,7 @@ export default {
     "atamaawase-korin-mitsu-yama-no-ji": "Tres caracteres montaña de Kōrin, con las cabezas unidas",
     "chuwa-ni-tsuchiya-ishi": "Piedras de Tsuchiya en un aro medio",
     "kawari-hanabishi-kuzushi": "Rombo floral de trazo libre, variante",
-    "oni-hanabishi": "Rombo floral dentado",
+    "oni-hanabishi": "Rombo floral de pétalos puntiagudos",
     "yo-botan": "Peonía yō",
     "itsutsu-sakura-ikari": "Cinco anclas en forma de flor de cerezo",
     "katabami-mitsu-ikari": "Tres anclas en forma de acedera",
