@@ -1,6 +1,7 @@
 // Catalogue translations. Crest, family and chapter names are seeded by id from Hyakumon.
 export default {
   crests: {
+    "karamomo-kabuto": "唐桃头盔",
     "iori-zasa-fukura-suzume": "竹叶庵下的圆鼓麻雀",
     "sagi-giri": "鹭桐",
     "noshi-giri": "熨斗桐",

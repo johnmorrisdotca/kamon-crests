@@ -16,6 +16,7 @@ All notable changes to this project are written here. The format follows
 - **熨斗桐 (`noshi-giri`).** A tied bundle of noshi strips fans out in place of the paulownia's leaves, with round buds on three stalks above. Measured from frame 31 of the 1891 crest book. 桐の葉の代わりに束ね熨斗を広げ、その上の三本の茎に丸いつぼみを付けた紋です。1891年の紋帳の31コマの図から寸法を取りました。
 - **鷺桐 (`sagi-giri`).** Three herons take the place of the paulownia's leaves and flowers, with a new motif, the heron. Measured from frame 39 of the 1891 crest book. 三羽の鷺で桐の葉と花の形をつくった紋です。新しいモチーフ「鷺」も加えました。1891年の紋帳の39コマの図から寸法を取りました。
 - **庵笹にふくら雀 (`iori-zasa-fukura-suzume`).** A puffed sparrow sits under a small hut with a roof of five bamboo leaves and two jointed bamboo posts. Measured from frame 38 of the 1891 crest book. 五枚の笹の葉を屋根に、節のある竹を二本の柱にした庵の下に、ふくら雀を置いた紋です。1891年の紋帳の38コマの図から寸法を取りました。
+- **唐桃兜 (`karamomo-kabuto`).** A plain helmet whose tall bowl folds over at the top, with a scalloped brow plate, two turned-back flaps and a laced neck guard. Measured from frame 23 of the 1891 crest book. 鉢の先が前へ折れた無地の兜に、波形のふちの眉庇、左右の吹返、糸でおどした錣を付けた紋です。1891年の紋帳の23コマの図から寸法を取りました。
 
 ### Changed
 
