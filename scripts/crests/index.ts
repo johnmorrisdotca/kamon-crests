@@ -761,8 +761,8 @@ modules.push(tsukaiTaka);
 import * as ebaraMitsuZuru from "./ebara-mitsu-zuru.ts";
 modules.push(ebaraMitsuZuru);
 
-import * as rokkakuTakeSasaOriTsuru from "./rokkaku-take-sasa-ori-tsuru.ts";
-modules.push(rokkakuTakeSasaOriTsuru);
+import * as rokkakuTakeSasaOriZuru from "./rokkaku-take-sasa-ori-zuru.ts";
+modules.push(rokkakuTakeSasaOriZuru);
 
 import * as fusaKiriOgiMaru from "./fusa-kiri-ogi-maru.ts";
 modules.push(fusaKiriOgiMaru);

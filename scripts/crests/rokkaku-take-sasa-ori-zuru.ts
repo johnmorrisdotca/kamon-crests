@@ -1,9 +1,9 @@
 import { SHINSEN_MONCHO } from "./books.ts";
-import { rokkakuTakeSasaOriTsuruBuild } from "./traced/rokkaku-take-sasa-ori-tsuru.ts";
+import { rokkakuTakeSasaOriZuruBuild } from "./traced/rokkaku-take-sasa-ori-zuru.ts";
 import { defineCrest } from "./util.ts";
 
-export const rokkakuTakeSasaOriTsuru = defineCrest({
-  id: "rokkaku-take-sasa-ori-tsuru",
+export const rokkakuTakeSasaOriZuru = defineCrest({
+  id: "rokkaku-take-sasa-ori-zuru",
   name: { en: "Folded crane in a bamboo hexagon", ja: "六角竹笹折り鶴" },
   reading: "ろっかくたけささおりづる",
   romaji: "rokkaku take sasa ori zuru",
@@ -20,8 +20,8 @@ export const rokkakuTakeSasaOriTsuru = defineCrest({
   },
   measured: "The hexagon is about 300 pixels across in the cell. The six pieces and the folded figure in the middle are drawn where they are printed, with the wiggles smoothed; the six are not made alike. The folds and the neck are ruled straight, and small breaks in the printed outlines are closed. The lowest corner runs into the frame of the cell and is closed with short plain edges. The printed lines become white cuts 2 units wide.",
   construction: {
-    en: "Six thick pieces of bamboo, creased at the ends, make a hexagon. A crane folded from bamboo leaf stands in it, with its head bent to the left and its wings spread to both sides.",
-    ja: "端に折り目のある太い竹六本で六角を作ります。その中に、笹の葉で折った鶴が、頭を左へ曲げ、左右に翼を広げて立ちます。",
+    en: "Six thick pieces of bamboo, marked with joints and grain at the ends, make a hexagon. A crane folded from bamboo leaf stands in it, with its head bent to the left and its wings spread to both sides.",
+    ja: "端に節と筋のある太い竹六本で六角を作ります。その中に、笹の葉で折った鶴が、頭を左へ曲げ、左右に翼を広げて立ちます。",
   },
-  build: rokkakuTakeSasaOriTsuruBuild,
+  build: rokkakuTakeSasaOriZuruBuild,
 });

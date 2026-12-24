@@ -22,7 +22,7 @@ const above: Record<Ring, [Ring, (p: V) => boolean][]> = {
   left: [["middle", ([, y]) => y < 0], ["top", ([x, y]) => y - x > spread], ["right", ([, y]) => y > 0]],
 };
 
-export function itsutsuKanawaNakaBuild(c: Builder): void {
+export function nakairiItsutsuKanawaBuild(c: Builder): void {
   c.precision(3);
   c.guideCircle(C0, R);
   c.guideLine(onPage([0, R], plain), onPage([0, -R], plain));

@@ -1746,11 +1746,11 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 
 えばら三つ鶴 (`ebara-mitsu-zuru`) was vectorised from [frame 22 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/22) (right page, fourth row, second column from the right, ゑばら三ッつる), read on 2026-12-23. 1892年の紋帳22コマ（右頁、四段目、右から二列目「ゑばら三ッつる」）を2026年12月23日に読み、図の線を描き起こしました。
 
-六角竹笹折り鶴 (`rokkaku-take-sasa-ori-tsuru`) was vectorised from [frame 37 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/37) (left page, first row, third column from the right, 六角竹ささ折つる), read on 2026-12-23. 1892年の紋帳37コマ（左頁、一段目、右から三列目「六角竹ささ折つる」）を2026年12月23日に読み、図の線を描き起こしました。
+六角竹笹折り鶴 (`rokkaku-take-sasa-ori-zuru`) was vectorised from [frame 37 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/37) (left page, first row, third column from the right, 六角竹ささ折つる), read on 2026-12-23. 1892年の紋帳37コマ（左頁、一段目、右から三列目「六角竹ささ折つる」）を2026年12月23日に読み、図の線を描き起こしました。
 
 房きり扇丸 (`fusa-kiri-ogi-maru`) was vectorised from [frame 36 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/36) (right page, first row, third column from the right, 房きり扇丸), read on 2026-12-23. 1892年の紋帳36コマ（右頁、一段目、右から三列目「房きり扇丸」）を2026年12月23日に読み、図の線を描き起こしました。
 
-中入り五つ金輪 (`itsutsu-kanawa-naka`) was measured from [frame 16 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/16) (left page, second row, second column from the right, 五ッかなワ), read on 2026-12-23. 1892年の紋帳16コマ（左頁、二段目、右から二列目「五ッかなワ」）を2026年12月23日に読み、寸法を測りました。
+中入り五つ金輪 (`nakairi-itsutsu-kanawa`) was measured from [frame 16 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/16) (left page, second row, second column from the right, 五ッかなワ), read on 2026-12-23. 1892年の紋帳16コマ（左頁、二段目、右から二列目「五ッかなワ」）を2026年12月23日に読み、寸法を測りました。
 
 三つ割り窠 (`mitsuwari-ka`) was measured from [frame 28 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/28) (right page, first row, fourth column from the right, 三ッわりくわ), read on 2026-12-22. 1892年の紋帳28コマ（右頁、一段目、右から四列目「三ッわりくわ」）を2026年12月22日に読み、寸法を測りました。
 

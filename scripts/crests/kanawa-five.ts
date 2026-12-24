@@ -1,6 +1,6 @@
 import { SHINSEN_MONCHO } from "./books.ts";
 import * as drawn from "./drawn/kanawa-five.ts";
-import { itsutsuKanawaNakaBuild } from "./drawn/itsutsu-kanawa-naka.ts";
+import { nakairiItsutsuKanawaBuild } from "./drawn/nakairi-itsutsu-kanawa.ts";
 import { defineCrest } from "./util.ts";
 
 export const itsutsuKanawa = defineCrest({
@@ -21,8 +21,8 @@ export const itsutsuKanawa = defineCrest({
   build: drawn.itsutsuKanawaBuild,
 });
 
-export const itsutsuKanawaNaka = defineCrest({
-  id: "itsutsu-kanawa-naka",
+export const nakairiItsutsuKanawa = defineCrest({
+  id: "nakairi-itsutsu-kanawa",
   name: { en: "Five linked rings, one in the middle", ja: "中入り五つ金輪" },
   reading: "なかいりいつつかなわ",
   romaji: "nakairi itsutsu kanawa",
@@ -36,5 +36,5 @@ export const itsutsuKanawaNaka = defineCrest({
   },
   measured: "In the printed cell the whole design is about 151 pixels in radius. The rings are about 83 in radius to the outer edge and 70 to the inner edge, and the four outer centres lie about 67 from the middle. The five rings, a few pixels apart in size in the print, are made equal, and the four centres are made exactly square. Each over and under is taken from the print, crossing by crossing. The run of the bottom ring between its two crossings with the top ring lies against the top ring's own edge in the print, and is left hidden there.",
   source: { ...SHINSEN_MONCHO, frame: 16, place: { en: "left page, second row, second column from the right: 五ッかなワ", ja: "左頁、二段目、右から二列目「五ッかなワ」" }, read: "2026-12-23", measured: true },
-  build: itsutsuKanawaNakaBuild,
+  build: nakairiItsutsuKanawaBuild,
 });
