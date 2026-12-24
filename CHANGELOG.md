@@ -47,11 +47,24 @@ All notable changes to this project are written here. The format follows
 - **菊折り枝 (`kiku-ori-eda`).** A torn branch carries an open chrysanthemum, a half-open one and its leaves. Vectorised from frame 39 of the 1892 crest book. 折った枝に、開いた菊と半分開いた菊、葉が付く紋です。1892年の紋帳の39コマから描き起こしました。
 - **浮線花綾 (`fusen-hana-ryo`).** A flower with curled stamens stands between two winglike groups of petals. Vectorised from frame 32 of the 1892 crest book. 巻いたしべのある花を、羽のような花びらが両わきから囲む紋です。1892年の紋帳の32コマから描き起こしました。
 - **向かい備前蝶 (`mukai-bizen-cho`).** Two butterflies stand face to face, their forelegs joined and their feelers curled. Vectorised from frame 33 of the 1892 crest book. 二匹の蝶が前脚をつなぎ、触角を巻いて向かい合う紋です。1892年の紋帳の33コマから描き起こしました。
+- **三つ寄せ三つ葉竜胆 (`mitsu-yose-mitsuba-rindo`).** Three gentian sprays, each with three leaves and three flowers, meet at the centre. Vectorised from frame 13 of the 1892 crest book. 葉三枚と花三つの竜胆を、三組寄せ合わせた紋です。1892年の紋帳の13コマから描き起こしました。
+- **中輪に抱き沢瀉 (`chuwa-ni-daki-omodaka`).** Two arrowhead leaves embrace a flowering stem inside a medium ring, and their stalks cross behind its foot. Measured from frame 14 of the 1892 crest book. 中輪の中で、二枚の沢瀉の葉が花の茎を抱き、柄が茎の根元の後ろで交差する紋です。1892年の紋帳の14コマから測って描きました。
+- **下り亀 (`kudari-kame`).** A turtle hangs head down inside a round mantle of its own long hair. Vectorised from frame 19 of the 1892 crest book. 頭を下にした亀を、丸くまとまった長い蓑毛が包む紋です。1892年の紋帳の19コマから描き起こしました。
+- **使い鷹 (`tsukai-taka`).** A hawk used for hawking stands on a T-shaped perch, with a cord that ends in a bell-like ball and a tassel. Vectorised from frame 21 of the 1892 crest book. 鷹狩りに使う鷹が、丁字形の止まり木に立つ紋です。止まり木のひもの端には、鈴のような玉と房が付きます。1892年の紋帳の21コマから描き起こしました。
+- **えばら三つ鶴 (`ebara-mitsu-zuru`).** Three cranes, each with a small sprig in its bill, follow each other round a circle. Vectorised from frame 22 of the 1892 crest book. 小さな枝をくわえた三羽の鶴が、円を描いて互いを追う紋です。1892年の紋帳の22コマから描き起こしました。
+- **六角竹笹折り鶴 (`rokkaku-take-sasa-ori-tsuru`).** A folded crane stands inside a hexagon of six bamboo pieces. Vectorised from frame 37 of the 1892 crest book. 六本の竹で作った六角の中に、折り鶴が立つ紋です。1892年の紋帳の37コマから描き起こしました。
+- **房きり扇丸 (`fusa-kiri-ogi-maru`).** An open fan fills the top of a ring, and its two tassels meet below. Vectorised from frame 36 of the 1892 crest book. 開いた扇が輪の上半分を埋め、二つの房が下で向き合う紋です。1892年の紋帳の36コマから描き起こしました。
+- **中入り五つ金輪 (`itsutsu-kanawa-naka`).** Five equal rings link together, one of them in the middle. Measured from frame 16 of the 1892 crest book. 同じ大きさの金輪を五つ、一つを中央に置いて組んだ紋です。1892年の紋帳の16コマから測って描きました。
+- **三つ割り窠 (`mitsuwari-ka`).** One circle cuts three quinces in half, and straight white lines part their lobes. Measured from frame 28 of the 1892 crest book. 一つの円が三つの木瓜を半分に切り、まっすぐな白い線が裂片を分ける紋です。1892年の紋帳の28コマから測って描きました。
+- **筒守 (`tsutsu-mamori`).** Two scrolls cross over a thin ring and three level cords, inside a cord that ends in beads. Measured from frame 31 of the 1892 crest book. 二本の巻物が、細い輪と横のひも三本の上で交差する紋です。まわりのひもの端には玉が付きます。1892年の紋帳の31コマから測って描きました。
+- **花入り三つ亀甲崩し (`hanairi-mitsu-kikko-kuzushi`).** Three hexagons join in one thick outline round a flower of three petals. Measured from frame 41 of the 1892 crest book. 三つの六角形を一本の太い帯でつなぎ、中央に三枚の花びらの花を置く紋です。1892年の紋帳の41コマから測って描きました。
+- **建部蝶 (`takebe-cho`).** Two butterflies head to head, their wings making a diamond and their feelers crossing at both sides. Measured from frame 34 of the 1892 crest book. 二羽の蝶が上下で頭を向かい合わせ、羽で菱の形を作る紋です。触角は左右で交わります。1892年の紋帳の34コマから測って描きました。
 
 ### Fixed
 
 - **Two labels of the 1892 crest book are read correctly in the coverage list:** 堀田木瓜 (frame 44) and 三つ割り石畳 (frame 7). No crest changes. 収録状況の一覧で、1892年の紋帳の名前を二つ読み違えていたのを直しました（44コマの堀田木瓜、7コマの三つ割り石畳）。紋の形は変わりません。
 - **An arc that shrinks to a point no longer makes a guide circle without a centre.** No crest changes. 弧が点まで縮んだときに、中心のない補助線の円ができないようにしました。紋の形は変わりません。
+- **The note of 丸に抱き沢瀉 (`maru-ni-daki-omodaka`)** now says that frame 14 prints a ringed pair too, drawn differently. No crest changes. 丸に抱き沢瀉の注記に、14コマにも輪に入った抱き沢瀉の図があること（描き方はちがいます）を加えました。紋の形は変わりません。
 
 ## [1.27.0] - 2026-12-23
 
