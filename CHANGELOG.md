@@ -9,6 +9,26 @@ All notable changes to this project are written here. The format follows
 ### Added
 
 - **Eight crests can be found by another of their names:** 竹に雀 for 仙台笹 (`sendai-zasa`), 五本骨扇に月丸 and 佐竹扇 for 日の丸扇 (`hinomaru-ogi`), 折敷に三文字 for 隅切り角に三の字 (`sumikiri-kaku-ni-san-no-ji`), 隅立て四つ目 for 四つ目結 (`yotsume-yui`), 丸に一文字 for 丸に一の字 (`maru-ni-ichi-no-ji`), 唐花菱 for 花菱 (`hanabishi`), 対い鶴 for 向かい鶴 (`mukai-zuru`) and 筋違 and 直違 for 丹羽違い棒 (`niwa-chigai-bo`). 八つの家紋を、よく使われる別の名前でも探せるようにしました。
+- **違い矢尻 (`chigai-yajiri`).** Three round arrowheads and three forked ones alternate round a small disc. Vectorised from frame 29 of the 1892 crest book. 丸い矢尻三つと二股の矢尻三つを、小さな丸のまわりに交互に並べます。1892年の紋帳の29コマから描き起こしました。
+- **折り替え (`orikae`).** Squares nested one inside the other, each turned by an eighth, like a sheet folded in again and again. Measured from frame 14 of the 1892 crest book. 紙の角を何度も内へ折ったように、正方形を八分の一回転ずつ回しながら入れ子にします。1892年の紋帳の14コマの図から寸法を取りました。
+- **太史角 (`taishi-kaku`).** A wide solid rectangle with one short white line inside each side. Measured from frame 19 of the 1892 crest book. 横長の黒い四角の、四つの辺の内側に短い白い線を一本ずつ入れます。1892年の紋帳の19コマの図から寸法を取りました。
+- **草の藤輪 (`so-no-fuji-wa`).** A round ring whose opening has three round lobes. Measured from frame 15 of the 1892 crest book. 内側を三つの丸い花びら形に抜いた輪です。1892年の紋帳の15コマの図から寸法を取りました。
+- **離れ雪輪 (`hanare-yukiwa`).** A broad snow ring of eighteen bumps, with six round drops at its notches and a plain round opening. Measured from frame 15 of the 1892 crest book. 十八の丸い波と六つの小さな抜きがある、幅の広い雪輪です。中央は丸く抜けています。1892年の紋帳の15コマの図から寸法を取りました。
+- **糸輪に重ね山道 (`itowa-ni-kasane-yamamichi`).** A broad zigzag path and a narrow one lie one above the other across a thin ring. Measured from frame 29 of the 1892 crest book. 細い輪の中に、太い山道と細い山道を上下に重ねて渡します。1892年の紋帳の29コマの図から寸法を取りました。
+- **追いかけ丁子 (`oikake-choji`).** Three bent cloves follow one another in a circle. Vectorised from frame 12 of the 1892 crest book. 曲がった丁子が三つ、追いかけ合うように円く並びます。1892年の紋帳の12コマから描き起こしました。
+- **割り矢 (`wari-ya`).** Two half-feathered arrows with bent shafts cross, their feathers barred in three places. Vectorised from frame 29 of the 1892 crest book. 羽根が片側だけの曲がった矢を二本交差させ、羽根の三か所に線を入れます。1892年の紋帳の29コマから描き起こしました。
+- **松葉ちちりん (`matsuba-chichirin`).** One large pine cone on a bent branch, with needles spread on both sides behind it. Vectorised from frame 31 of the 1892 crest book. 曲がった枝に大きな松かさが一つ立ち、後ろの左右に松葉が広がります。1892年の紋帳の31コマから描き起こしました。
+- **二つ松葉ちちりん (`futatsu-matsuba-chichirin`).** Two bent pairs of pine needles circle and cross over one pine cone. Vectorised from frame 31 of the 1892 crest book. 曲がった松葉二組が輪になり、一つの松かさの上で交わります。1892年の紋帳の31コマから描き起こしました。
+- **ちちりん松葉菱 (`chichirin-matsuba-bishi`).** Pine needles spread from the top and the foot and meet as a diamond, with two small pine cones inside. Vectorised from frame 31 of the 1892 crest book. 上下から広がる松葉が左右で出合って菱形になり、中に小さな松かさが二つ向かい合います。1892年の紋帳の31コマから描き起こしました。
+- **虫喰い三本矢 (`mushikui-sanbon-ya`).** One upright and two slanting arrows, their feathers pierced with small holes as if worm-eaten. Vectorised from frame 29 of the 1892 crest book. まっすぐな矢一本と斜めの矢二本の羽根に、虫が喰ったような小さな穴を並べます。1892年の紋帳の29コマから描き起こしました。
+- **銀杏崩し祇園守 (`icho-kuzushi-gion-mamori`).** Crossed scrolls on a ring, with ginkgo leaves in place of the ribbons. Vectorised from frame 31 of the 1892 crest book. 輪の上で巻物が交わり、まわりの飾りを銀杏の葉に替えた祇園守です。1892年の紋帳の31コマから描き起こしました。
+- **神宝笠 (`shinpo-gasa`).** A wide hat with a cloth patterned with vines, loops of cord and two tassels. Vectorised from frame 16 of the 1892 crest book. 蔓模様の布を下げ、紐の輪と二つの房を付けた笠です。1892年の紋帳の16コマから描き起こしました。
+- **折り熨斗蝶 (`ori-noshi-cho`).** Three folded paper packets tied with cord in the shape of a butterfly. Vectorised from frame 26 of the 1892 crest book. 折った紙の包み三つを紐で結び、蝶の形にした熨斗です。1892年の紋帳の26コマから描き起こしました。
+- **三宅輪宝 (`miyake-rinpo`).** A wheel of eight faceted spokes, with eight round holes in its ring and twenty-four pointed teeth outside. Measured from frame 13 of the 1892 crest book. 面取りした八本の輻と、八つの穴がある輪、外側の二十四のとがりを持つ輪宝です。1892年の紋帳の13コマの図から寸法を取りました。
+- **角立て兜 (`tsunotate-kabuto`).** A samurai helmet with a pair of deer antlers and a laced neck guard. Vectorised from frame 19 of the 1892 crest book. 鹿の角を二本立て、しころを左右に広げた兜です。1892年の紋帳の19コマから描き起こしました。
+- **龍頭兜 (`tatsugashira-kabuto`).** A samurai helmet with a dragon's head between two broad horns. Vectorised from frame 19 of the 1892 crest book. 幅の広い二本の角の間に龍の頭を付けた兜です。1892年の紋帳の19コマから描き起こしました。
+- **追い崩し祇園守 (`oikuzushi-gion-mamori`).** Two tied scrolls with ribbons and leaves that chase one another round them. Vectorised from frame 32 of the 1892 crest book. 紐で結んだ二本の巻物のまわりを、帯と葉が追いかけるように回る祇園守です。1892年の紋帳の32コマから描き起こしました。
+- **松葉蝶 (`matsuba-cho`).** Pine needles bent into the shape of a butterfly. Vectorised from frame 31 of the 1892 crest book. 松葉を曲げて、蝶の形にした紋です。1892年の紋帳の31コマから描き起こしました。
 
 ### Fixed
 

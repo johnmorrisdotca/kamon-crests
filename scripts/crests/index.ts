@@ -686,4 +686,64 @@ modules.push(kikuNiMizu);
 import * as sendaiZasa from "./sendai-zasa.ts";
 modules.push(sendaiZasa);
 
+import * as chigaiYajiri from "./chigai-yajiri.ts";
+modules.push(chigaiYajiri);
+
+import * as orikae from "./orikae.ts";
+modules.push(orikae);
+
+import * as taishiKaku from "./taishi-kaku.ts";
+modules.push(taishiKaku);
+
+import * as soNoFujiWa from "./so-no-fuji-wa.ts";
+modules.push(soNoFujiWa);
+
+import * as hanareYukiwa from "./hanare-yukiwa.ts";
+modules.push(hanareYukiwa);
+
+import * as itowaNiKasaneYamamichi from "./itowa-ni-kasane-yamamichi.ts";
+modules.push(itowaNiKasaneYamamichi);
+
+import * as oikakeChoji from "./oikake-choji.ts";
+modules.push(oikakeChoji);
+
+import * as wariYa from "./wari-ya.ts";
+modules.push(wariYa);
+
+import * as matsubaChichirin from "./matsuba-chichirin.ts";
+modules.push(matsubaChichirin);
+
+import * as futatsuMatsubaChichirin from "./futatsu-matsuba-chichirin.ts";
+modules.push(futatsuMatsubaChichirin);
+
+import * as chichirinMatsubaBishi from "./chichirin-matsuba-bishi.ts";
+modules.push(chichirinMatsubaBishi);
+
+import * as mushikuiSanbonYa from "./mushikui-sanbon-ya.ts";
+modules.push(mushikuiSanbonYa);
+
+import * as ichoKuzushiGionMamori from "./icho-kuzushi-gion-mamori.ts";
+modules.push(ichoKuzushiGionMamori);
+
+import * as shinpoGasa from "./shinpo-gasa.ts";
+modules.push(shinpoGasa);
+
+import * as oriNoshiCho from "./ori-noshi-cho.ts";
+modules.push(oriNoshiCho);
+
+import * as miyakeRinpo from "./miyake-rinpo.ts";
+modules.push(miyakeRinpo);
+
+import * as tsunotateKabuto from "./tsunotate-kabuto.ts";
+modules.push(tsunotateKabuto);
+
+import * as tatsugashiraKabuto from "./tatsugashira-kabuto.ts";
+modules.push(tatsugashiraKabuto);
+
+import * as oikuzushiGionMamori from "./oikuzushi-gion-mamori.ts";
+modules.push(oikuzushiGionMamori);
+
+import * as matsubaCho from "./matsuba-cho.ts";
+modules.push(matsubaCho);
+
 export const ALL: CrestDef[] = modules.flatMap((m) => Object.values(m)).filter((v): v is CrestDef => typeof v === "object" && v !== null && "build" in v);
