@@ -8,7 +8,7 @@ export const kokumochiI = defineCrest({
   reading: "こくもちい",
   romaji: "kokumochi i",
   frame: "none",
-  motifs: [{ motif: "well-frame", count: 1, arrangement: "single" }, { motif: "black-disc", count: 1, arrangement: "single" }],
+  motifs: [{ motif: "well-frame", count: 1, arrangement: "single" }],
   families: [],
   aliases: ["こく持井", "石持井"],
   construction: {

@@ -12,5 +12,5 @@ export const kokumochiIBuild = (c: Builder): void => {
   c.guideCircle(C0, BITE_OUT);
   c.guideSpokes(8, 0, R);
   const bites = Array.from({ length: 8 }, (_, i) => disc(onCircle([0, 0], BITE_OUT, (90 - 45 * i) * DEG), BITE));
-  c.fill("black-disc", toPath(carve([disc([0, 0], R)], bites), { k: 1 }));
+  c.fill("well-frame", toPath(carve([disc([0, 0], R)], bites), { k: 1 }));
 };
