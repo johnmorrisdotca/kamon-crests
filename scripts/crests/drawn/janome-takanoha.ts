@@ -50,6 +50,6 @@ const feather = (): Region[] => {
 export const janomeTakanohaBuild = (c: Builder): void => {
   const one = feather();
   c.guideCircle(C0, R);
-  c.fill("frame", circle(C0, R).join(circle(C0, RIM + W / 2)), "evenodd");
+  c.fill(motif, circle(C0, R).join(circle(C0, RIM + W / 2)), "evenodd");
   for (const turn of [0, 120, 240]) c.fill(motif, toPath(one, { k: 1, turn }));
 };

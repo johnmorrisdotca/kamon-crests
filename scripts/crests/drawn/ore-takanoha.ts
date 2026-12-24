@@ -8,7 +8,7 @@ import { smoothRun, stripRun } from "../../construct/smooth-run.ts";
 import type { Mark } from "../../construct/smooth-run.ts";
 
 const motif = "hawk-feather";
-const k = 0.935;
+const k = 0.9168;
 const W = 2;
 const rule = (a: V, b: V): Region => thickSeg(a, b, W);
 const strip = (...marks: Mark[]): Region[] => stripRun(marks, W);
@@ -51,6 +51,7 @@ const footRims = [
 ].flat();
 
 export const oreTakanohaBuild = (c: Builder): void => {
+  c.precision(4);
   c.guideCircle(C0, R);
   c.group(() => {
     c.fill(motif, toPath(carve([front], [tipShaft, ...tipLines, ...tipBarbs, ...parting]), { k }), "evenodd");

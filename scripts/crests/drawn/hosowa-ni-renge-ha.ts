@@ -41,6 +41,7 @@ const lower = [
 ].flat();
 
 export const hosowaNiRengeHaBuild = (c: Builder): void => {
+  c.precision(4);
   c.ring("ring-thin");
   c.group(() => {
     c.fill(motif, toPath(carve([leaf], [...stripRun(FOLD, W), ...upper, ...lower]), { k: 1 }), "evenodd");

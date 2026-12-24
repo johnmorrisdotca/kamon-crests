@@ -7,7 +7,7 @@ import { smoothRun, stacked, stripRun } from "../../construct/smooth-run.ts";
 import type { Mark } from "../../construct/smooth-run.ts";
 
 const motif = "holly";
-const k = 0.935;
+const k = 0.9176;
 const W = 2;
 const vein = (...marks: Mark[]): Region[] => [...stripRun(marks, W), ...[marks[0], marks[marks.length - 1]].map(([x, y]) => disc([x, y], W / 2))];
 
@@ -43,6 +43,7 @@ const foldVeins = [
 ].flat();
 
 export const orebaHiiragiBuild = (c: Builder): void => {
+  c.precision(4);
   c.guideCircle(C0, R);
   c.group(() => {
     for (const loops of stacked([{ ink: carve([base], baseVeins) }, { ink: carve([fold], foldVeins), edge: fold }], W)) c.fill(motif, toPath(loops, { k }), "evenodd");
