@@ -27,6 +27,8 @@ import { type DemoLanguage, type Say, WORDS } from "../scripts/demo-words.js";
 // Who contributed each crest drawn outside the maintainer, written into the page by scripts/site.mjs.
 const CONTRIBUTED: Record<string, { name: string; github: string } | undefined> = JSON.parse(document.getElementById("contributors-data")?.textContent ?? "{}");
 const BOOK_LINKS: BookLinks = JSON.parse($("book-links").textContent!);
+// The frame of the 1891 book, for each crest drawn from it.
+const SECOND_BOOK: Record<string, number> = JSON.parse($("second-book").textContent!);
 const language = familyLanguage({ id: "kamon-crests", words: WORDS, onChange: () => render() });
 const say: Say = (key, values) => {
   // A key is never shown: a word the language lacks is said in English, and one English lacks too is an error the demo's tests fail on.
@@ -850,7 +852,8 @@ const fillDetail = async (id: string, { play = false, similar = false, push = fa
   $("detail-origin").hidden = record.origin !== "variant";
   $("detail-origin").textContent = `${say("origin_variant_mark")}: ${say("origin_variant_about")}`;
   const book = BOOK_LINKS[id] ?? [];
-  $("detail-book").hidden = book.length === 0;
+  const second = SECOND_BOOK[id];
+  $("detail-book").hidden = book.length === 0 && second === undefined;
   $("detail-book").replaceChildren(...book.map(({ href, frame, page, row, col }) => {
     const [one, place] = record.origin === "variant" ? ["book_parts", "book_parts_place"] : ["book_card", "book_card_place"];
     const name = book.length === 1 ? say(one) : say(place, { frame, page: say(`book_page_${page}`), row, col });
@@ -858,6 +861,7 @@ const fillDetail = async (id: string, { play = false, similar = false, push = fa
     query.searchParams.set("lang", language.lang);
     return make("a", { href: query.href, className: "fam-button", textContent: name });
   }));
+  if (second !== undefined) $("detail-book").append(make("a", { href: `https://dl.ndl.go.jp/pid/780551/1/${second}`, className: "fam-button", textContent: say("book_second_card", { frame: second }) }));
   // Who contributed it, for a crest drawn by someone outside the maintainer (scripts/contributors.mjs), linked to their GitHub.
   const by = CONTRIBUTED[record.id];
   $("detail-by").hidden = by === undefined;

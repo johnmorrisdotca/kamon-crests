@@ -5,8 +5,9 @@ import { join } from "node:path";
 import process from "node:process";
 import { build } from "esbuild";
 
+import { ALL } from "./crests/index.ts";
 import { WORDS } from "./demo-words.ts";
-import { bookData } from "./book-data.mjs";
+import { bookData, secondBookCell } from "./book-data.mjs";
 import { coverage } from "./coverage-data.mjs";
 import { contributedBy } from "./contributors.mjs";
 import { latestReleases } from "./latest-data.mjs";
@@ -29,6 +30,7 @@ const bookFamilies = [
   ...MOTIF_FAMILIES,
 ];
 const book = bookData(bookIndex, MANIFEST, bookFamilies, bookStates, coverageList.entries);
+const secondBookFrames = Object.fromEntries(ALL.filter(({ source }) => secondBookCell(source) !== null).map(({ id: crest, source }) => [crest, source.frame]));
 const inlineJson = (value) => JSON.stringify(value).replace(/</g, "\\u003c");
 
 const latest = latestReleases(readFileSync(new URL("../CHANGELOG.md", import.meta.url), "utf8"), MANIFEST.map((record) => record.id));
@@ -251,6 +253,7 @@ const page = (archived) => {
     "site:contributors": JSON.stringify(contributedBy()).replace(/</g, "\\u003c"),
     "site:scripts": `<script>${FAMILY_SCRIPT}</script>\n    ${partsScript("")}`,
     "site:book-links": inlineJson(book.links),
+    "site:second-book": inlineJson(secondBookFrames),
     "site:archived": inlineJson(archived),
     "site:book-data": inlineJson({ cells: book.cells, families: book.families, counts: book.counts }),
     "site:samurai-data": inlineJson(samuraiData),
