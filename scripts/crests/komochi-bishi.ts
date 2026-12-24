@@ -4,13 +4,13 @@ import { defineCrest } from "./util.ts";
 
 export const komochiBishi = defineCrest({
   id: "komochi-bishi",
-  name: { en: "Nested lozenge", ja: "子持ち菱" },
+  name: { en: "Parent and child lozenges", ja: "子持ち菱" },
   reading: "こもちびし",
   romaji: "komochi bishi",
   frame: "none",
   motifs: [{ motif: "diamond", count: 2, arrangement: "stacked" }],
   families: [],
-  aliases: ["parent and child lozenges", "子持菱"],
+  aliases: ["nested lozenge", "子持菱"],
   construction: {
     en: "A broad lozenge band has a thin lozenge line inside it, the parent and its child. All four outlines share a centre and are two thirds as high as they are wide.",
     ja: "太い菱形の枠の内側に、細い菱形の線を一本入れます。太い枠を親、細い線を子に見立てた形です。四つの輪郭は中心がそろい、どれも高さが幅の三分の二です。",

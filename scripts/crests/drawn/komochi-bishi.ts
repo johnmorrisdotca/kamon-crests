@@ -1,4 +1,4 @@
-// The nested lozenge from frame 42 of the 1891 crest book.
+// The parent and child lozenges from frame 42 of the 1891 crest book.
 import type { Builder } from "../../construct/builder.ts";
 import { seg, toPath } from "../../construct/compass.ts";
 import type { Region, V } from "../../construct/compass.ts";

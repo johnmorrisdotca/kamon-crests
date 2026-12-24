@@ -1,4 +1,4 @@
-// The three Bunsen coins from frame 44 of the 1891 crest book, the character 文 read from the coin at the lower left, where it is clearest.
+// The three bunsen coins from frame 44 of the 1891 crest book, the character 文 read from the coin at the lower left, where it is clearest.
 import type { Builder } from "../../construct/builder.ts";
 import { DEG, carve, disc, onCircle, toPath } from "../../construct/compass.ts";
 import type { V } from "../../construct/compass.ts";
