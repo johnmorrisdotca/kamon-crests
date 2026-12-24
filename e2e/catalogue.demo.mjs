@@ -374,7 +374,7 @@ test("filters by origin, and marks a variant on its tile and its card", async ({
   await page.goto("/?open=maru-ni-kikyo", { waitUntil: "domcontentloaded" });
   await settleCard(page);
   await expect(page.getByTestId("detail-origin")).toBeVisible();
-  await expect(page.getByTestId("detail-origin")).toContainText("Not in the 1892 crest book");
+  await expect(page.getByTestId("detail-origin")).toContainText("Not drawn from a cell of its own in a crest book");
 });
 
 test("switches to Japanese and back, naming crests and parts in each", async ({ page }) => {
