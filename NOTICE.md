@@ -1778,38 +1778,38 @@ development dependencies under their own licences (MIT and Apache-2.0), and none
 
 向かい備前蝶 (`mukai-bizen-cho`) was vectorised from [frame 33 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/33) (left page, fourth row, fourth column from the right, むかひ備前てふ), read on 2026-12-23. 1892年の紋帳33コマ（左頁、四段目、右から四列目「むかひ備前てふ」）を2026年12月23日に読み、図の線を描き起こしました。
 
-中輪に土屋石 (`chuwa-ni-tsuchiya-ishi`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (right page, second row, second column from the right, 中わニ土屋石 (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳7コマ（右頁、二段目、右から二列目「中わニ土屋石」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+中輪に土屋石 (`chuwa-ni-tsuchiya-ishi`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (right page, second row, second column from the right, 中わニ土屋石), read on 2026-12-23. 1892年の紋帳7コマ（右頁、二段目、右から二列目「中わニ土屋石」）を2026年12月23日に読み、寸法を測りました。
 
-変わり花菱崩し (`kawari-hanabishi-kuzushi`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (left page, third row, third column from the right, 花ひし崩 (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳8コマ（左頁、三段目、右から三列目「花ひし崩」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+変わり花菱崩し (`kawari-hanabishi-kuzushi`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (left page, third row, third column from the right, 花ひし崩), read on 2026-12-23. 1892年の紋帳8コマ（左頁、三段目、右から三列目「花ひし崩」）を2026年12月23日に読み、寸法を測りました。
 
-鬼花菱 (`oni-hanabishi`) was measured from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (right page, third row, second column from the right, おに花ひし (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳9コマ（右頁、三段目、右から二列目「おに花ひし」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+鬼花菱 (`oni-hanabishi`) was measured from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (right page, third row, second column from the right, おに花ひし), read on 2026-12-23. 1892年の紋帳9コマ（右頁、三段目、右から二列目「おに花ひし」）を2026年12月23日に読み、寸法を測りました。
 
-ようぼたん (`yo-botan`) was measured from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (left page, third row, first column from the right, えうぼたん (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳9コマ（左頁、三段目、右から一列目「えうぼたん」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+ようぼたん (`yo-botan`) was measured from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (left page, third row, first column from the right, えうぼたん), read on 2026-12-23. 1892年の紋帳9コマ（左頁、三段目、右から一列目「えうぼたん」）を2026年12月23日に読み、寸法を測りました。
 
-五つ桜碇 (`itsutsu-sakura-ikari`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, fourth row, first column from the right, 五ツ桜いかり (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳7コマ（左頁、四段目、右から一列目「五ツ桜いかり」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+五つ桜錨 (`itsutsu-sakura-ikari`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, fourth row, first column from the right, 五ツ桜いかり), read on 2026-12-23. 1892年の紋帳7コマ（左頁、四段目、右から一列目「五ツ桜いかり」）を2026年12月23日に読み、寸法を測りました。
 
-片喰三つ碇 (`katabami-mitsu-ikari`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, third row, first column from the right, かたばみ三ツいかり (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳7コマ（左頁、三段目、右から一列目「かたばみ三ツいかり」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+片喰三つ錨 (`katabami-mitsu-ikari`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, third row, first column from the right, かたばみ三ツいかり), read on 2026-12-23. 1892年の紋帳7コマ（左頁、三段目、右から一列目「かたばみ三ツいかり」）を2026年12月23日に読み、寸法を測りました。
 
-碇桐 (`ikari-giri`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (right page, first row, fourth column from the right, いかりぎり (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳7コマ（右頁、一段目、右から四列目「いかりぎり」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+錨桐 (`ikari-giri`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (right page, first row, fourth column from the right, いかりぎり), read on 2026-12-23. 1892年の紋帳7コマ（右頁、一段目、右から四列目「いかりぎり」）を2026年12月23日に読み、寸法を測りました。
 
-蔓花菱 (`tsuru-hanabishi`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (left page, third row, second column from the right, つる花びし (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳8コマ（左頁、三段目、右から二列目「つる花びし」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+蔓花菱 (`tsuru-hanabishi`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (left page, third row, second column from the right, つる花びし), read on 2026-12-23. 1892年の紋帳8コマ（左頁、三段目、右から二列目「つる花びし」）を2026年12月23日に読み、寸法を測りました。
 
-蔓銀杏菱 (`tsuru-icho-bishi`) was measured from [frame 5 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/5) (left page, second row, third column from the right, つるいてふびし (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳5コマ（左頁、二段目、右から三列目「つるいてふびし」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+蔓銀杏菱 (`tsuru-icho-bishi`) was measured from [frame 5 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/5) (left page, second row, third column from the right, つるいてふびし), read on 2026-12-23. 1892年の紋帳5コマ（左頁、二段目、右から三列目「つるいてふびし」）を2026年12月23日に読み、寸法を測りました。
 
-団扇打板 (`dansen-choban`) was measured from [frame 11 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/11) (left page, first row, third column from the right, だんせんちやうはん (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳11コマ（左頁、一段目、右から三列目「だんせんちやうはん」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+団扇打板 (`dansen-choban`) was measured from [frame 11 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/11) (left page, first row, third column from the right, だんせんちやうはん), read on 2026-12-23. 1892年の紋帳11コマ（左頁、一段目、右から三列目「だんせんちやうはん」）を2026年12月23日に読み、寸法を測りました。
 
-三つ割り打板 (`mitsu-wari-choban`) was measured from [frame 11 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/11) (left page, second row, fourth column from the right, 三ッわりちやうはん (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳11コマ（左頁、二段目、右から四列目「三ッわりちやうはん」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+三つ割り打板 (`mitsu-wari-choban`) was measured from [frame 11 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/11) (left page, second row, fourth column from the right, 三ッわりちやうはん), read on 2026-12-23. 1892年の紋帳11コマ（左頁、二段目、右から四列目「三ッわりちやうはん」）を2026年12月23日に読み、寸法を測りました。
 
-打板菱 (`choban-bishi`) was measured from [frame 11 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/11) (left page, fourth row, third column from the right, ちやうはんひし (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳11コマ（左頁、四段目、右から三列目「ちやうはんひし」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+打板菱 (`choban-bishi`) was measured from [frame 11 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/11) (left page, fourth row, third column from the right, ちやうはんひし), read on 2026-12-23. 1892年の紋帳11コマ（左頁、四段目、右から三列目「ちやうはんひし」）を2026年12月23日に読み、寸法を測りました。
 
-糸輪に打板菱 (`itowa-ni-choban-bishi`) was measured from [frame 11 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/11) (left page, first row, fourth column from the right, 糸わにちやうはん菱 (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳11コマ（左頁、一段目、右から四列目「糸わにちやうはん菱」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+糸輪に打板菱 (`itowa-ni-choban-bishi`) was measured from [frame 11 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/11) (left page, first row, fourth column from the right, 糸わにちやうはん菱), read on 2026-12-23. 1892年の紋帳11コマ（左頁、一段目、右から四列目「糸わにちやうはん菱」）を2026年12月23日に読み、寸法を測りました。
 
-雪輪形半鐘 (`yukiwa-gata-hansho`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, fourth row, fourth column from the right, 雪わがたはん (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳8コマ（右頁、四段目、右から四列目「雪わがたはん」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+雪輪形半鐘 (`yukiwa-gata-hansho`) was measured from [frame 8 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/8) (right page, fourth row, fourth column from the right, 雪わがたはん), read on 2026-12-23. 1892年の紋帳8コマ（右頁、四段目、右から四列目「雪わがたはん」）を2026年12月23日に読み、寸法を測りました。
 
-違い羽箒 (`chigai-haboki`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, third row, fourth column from the right, ちがひはほうき (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳7コマ（左頁、三段目、右から四列目「ちがひはほうき」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+違い羽箒 (`chigai-haboki`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, third row, fourth column from the right, ちがひはほうき), read on 2026-12-23. 1892年の紋帳7コマ（左頁、三段目、右から四列目「ちがひはほうき」）を2026年12月23日に読み、寸法を測りました。
 
-抱き羽箒 (`daki-haboki`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, second row, fourth column from the right, だき羽ほうき (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳7コマ（左頁、二段目、右から四列目「だき羽ほうき」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+抱き羽箒 (`daki-haboki`) was measured from [frame 7 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/7) (left page, second row, fourth column from the right, だき羽ほうき), read on 2026-12-23. 1892年の紋帳7コマ（左頁、二段目、右から四列目「だき羽ほうき」）を2026年12月23日に読み、寸法を測りました。
 
-丸に葉敷き枝牡丹 (`maru-ni-hashiki-eda-botan`) was measured from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (right page, third row, fourth column from the right, 丸ニ葉しき枝ぼたん (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳9コマ（右頁、三段目、右から四列目「丸ニ葉しき枝ぼたん」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+丸に葉敷き枝牡丹 (`maru-ni-hashiki-eda-botan`) was measured from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (right page, third row, fourth column from the right, 丸ニ葉しき枝ぼたん), read on 2026-12-23. 1892年の紋帳9コマ（右頁、三段目、右から四列目「丸ニ葉しき枝ぼたん」）を2026年12月23日に読み、寸法を測りました。
 
-盛りの牡丹 (`sakari-no-botan`) was measured from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (left page, first row, first column from the right, さかりのぼたん (measured, and drawn with compass and ruler)), read on 2026-12-23. 1892年の紋帳9コマ（左頁、一段目、右から一列目「さかりのぼたん」（寸法を測り、コンパスと定規で描いたもの））を2026年12月23日に読み、寸法を測りました。
+盛りの牡丹 (`sakari-no-botan`) was measured from [frame 9 of the 1892 crest book](https://dl.ndl.go.jp/pid/780550/1/9) (left page, first row, first column from the right, さかりのぼたん), read on 2026-12-23. 1892年の紋帳9コマ（左頁、一段目、右から一列目「さかりのぼたん」）を2026年12月23日に読み、寸法を測りました。
