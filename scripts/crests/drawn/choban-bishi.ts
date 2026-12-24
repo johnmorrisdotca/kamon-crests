@@ -20,13 +20,15 @@ const plate = both([
   [87, -7.3], [84.9, -11.5], [79.8, -14.9], [69.3, -17.2, 1], [65.1, -23.5], [59.1, -27.6], [52, -29.2, 1], [49.4, -35.1],
   [44.3, -39.9], [37, -43.2, 1], [33.3, -49.9], [26.5, -55.2], [17, -58.8, 1], [11, -66.1], [0, -72.5, 1],
 ]);
-const heart = both([[0, 49.5, 1], [6.4, 43.5], [7.7, 41.1], [7.5, 38.3], [6.4, 36.4], [4.8, 35.5], [2.8, 35.7], [1, 36.8], [0, 39, 1]]);
+const heart = both([[0, 49.5, 1], [6.4, 43.5], [7.7, 41.1], [7.5, 38.3], [6.4, 36.4], [4.8, 35.5], [2.8, 35.7], [0, 37.2, 1]]);
 
 const scroll = (marks: readonly Mark[]): Region[] => {
   const [x, y] = marks[marks.length - 1];
   const run = stripRun(place(marks), white);
   return [...run, disc(p(x, y), white / 2)];
 };
+const curl = scroll([[0.5, 34.4, 1], [0.8, 38], [1.8, 39.7], [2.8, 39.4]]);
+const opening = carve([heart], [...curl, ...curl.map((loop) => loop.map(mirrored))]);
 const core: V = [0, -33];
 const petal = (tip: number, wide: number, turn: number): Region[] => {
   const [cx, cy] = p(...core);
@@ -54,7 +56,7 @@ const middle = [...scroll([[0, -14, 1], [0, -3.6, 1]]), ...petal(18.8, 3.8, 0), 
 export const chobanBishiBuild = (c: Builder): void => {
   c.precision(3);
   c.guideCircle(C0, R);
-  const ink = carve([plate], [heart, ...right, ...right.map((loop) => loop.map(mirrored)), ...middle, disc(p(...core), 5.2 * k)]);
+  const ink = carve([plate], [...opening, ...right, ...right.map((loop) => loop.map(mirrored)), ...middle, disc(p(...core), 5.2 * k)]);
   c.group(() => {
     c.fill(motif, toPath(ink, { k: 1 }), "evenodd");
     c.fill(motif, toPath([disc(p(...core), 3.4 * k)], { k: 1 }));
