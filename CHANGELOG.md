@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- **Ten cells of the 1892 crest book are listed under the right family,** so the Book page's family filter and the search find them. Nine had no family, and 抱き羽箒 (`daki-haboki`, embracing feather brushes) was listed under shells. 1892年の紋帳の10こまを正しい種類に入れました。紋帳のページの絞り込みと検索で見つかるようになりました。このうち9こまは種類がなく、残りの抱き羽箒は「貝」に入っていました。
+
 ## [1.29.0] - 2026-12-24
 
 ### Changed

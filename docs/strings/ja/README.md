@@ -1020,14 +1020,12 @@ Written by `pnpm data`. Corrections go in the source. See [changes since the las
 | demo `book_family_三` | 三 | Character “three” |
 | demo `book_family_升` | 升 | Measuring box |
 | demo `book_family_守り` | 守り | Protective charms |
-| demo `book_family_槍` | 槍 | Spear |
 | demo `book_family_洲浜` | 洲浜 | Suhama |
 | demo `book_family_浮線綾` | 浮線綾 | Fusen ryō |
 | demo `book_family_源氏車` | 源氏車 | Genji cart wheel |
 | demo `book_family_琴爪` | 琴爪 | Koto plectrum |
 | demo `book_family_舟` | 舟 | Boat |
 | demo `book_family_駒` | 駒 | Shogi piece |
-| demo `book_family_鵯` | 鵯 | Bulbul |
 | demo `book_family_麻の葉` | 麻の葉 | Hemp leaf |
 | demo `book_status_drawn` | 描画済み | Drawn |
 | demo `book_status_missing` | 未描画 | Not yet drawn |
